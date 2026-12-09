@@ -4,88 +4,87 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <title>PoienSane · 站点导航</title>
+    <title>PoienSane · 站点</title>
     <meta name="description" content="PoienSane 的站点导航：写作、代码与各种实验，各自住在独立的地址下。" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="PoienSane · 站点导航" />
+    <meta property="og:title" content="PoienSane · 站点" />
     <meta property="og:description" content="PoienSane 的站点导航：写作、代码与各种实验，各自住在独立的地址下。" />
-    <meta name="theme-color" content="#fbf9f5" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23191a1c'/%3E%3Cpath d='M20 44c0-14 6-24 12-24s12 10 12 24' fill='none' stroke='%23f7f3ea' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='42' r='3.4' fill='%23f7f3ea'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f2328'/%3E%3Cpath d='M20 44c0-14 6-24 12-24s12 10 12 24' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='42' r='3.4' fill='%23ffffff'/%3E%3C/svg%3E"
     />
     <script>
-      // 尽早应用主题，避免首屏闪白
       (function () {
         try {
-          var saved = localStorage.getItem('poiensane.theme');
-          if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+          var t = localStorage.getItem('poiensane.theme');
+          if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
         } catch (e) {}
       })();
     </script>
     <style>
       :root {
         color-scheme: light dark;
-        --bg: #fbf9f5;
-        --bg-tint: #f3eee4;
-        --surface: rgba(255, 255, 255, 0.66);
-        --surface-hover: rgba(255, 255, 255, 0.92);
-        --fg: #1a1b1d;
-        --fg-soft: #4c4f55;
-        --muted: #8b8c90;
-        --line: rgba(26, 27, 29, 0.1);
-        --line-strong: rgba(26, 27, 29, 0.18);
-        --accent: #3a5b8c;
-        --accent-ink: #2c476f;
-        --accent-wash: rgba(58, 91, 140, 0.1);
-        --shadow-sm: 0 1px 2px rgba(24, 24, 28, 0.05);
-        --shadow-md: 0 2px 4px rgba(24, 24, 28, 0.04), 0 18px 40px -20px rgba(24, 24, 28, 0.28);
-        --radius: 20px;
+        --canvas: #ffffff;
+        --inset: #f6f8fa;
+        --inset-strong: #eef1f4;
+        --border: #d0d7de;
+        --border-soft: #e7ebef;
+        --fg: #1f2328;
+        --fg-muted: #59636e;
+        --fg-subtle: #6e7781;
+        --accent: #0969da;
+        --accent-fg: #0969da;
+        --accent-wash: rgba(9, 105, 218, 0.08);
+        --success: #1a7f37;
+        --radius: 14px;
+        --radius-sm: 10px;
         --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
-          "Microsoft YaHei", "Noto Sans SC", Roboto, Helvetica, Arial, sans-serif;
-        --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+          "Microsoft YaHei", "Noto Sans SC", Helvetica, Arial, sans-serif;
         --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
       }
 
       html[data-theme="dark"] {
-        --bg: #0e1013;
-        --bg-tint: #14171c;
-        --surface: rgba(255, 255, 255, 0.045);
-        --surface-hover: rgba(255, 255, 255, 0.075);
-        --fg: #e9e6e0;
-        --fg-soft: #b3b1ac;
-        --muted: #7d7f84;
-        --line: rgba(255, 255, 255, 0.09);
-        --line-strong: rgba(255, 255, 255, 0.18);
-        --accent: #9cbbeb;
-        --accent-ink: #b9d0f2;
-        --accent-wash: rgba(156, 187, 235, 0.14);
-        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-        --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.35), 0 22px 50px -24px rgba(0, 0, 0, 0.8);
+        --canvas: #0d1117;
+        --inset: #151b23;
+        --inset-strong: #1c232c;
+        --border: #30363d;
+        --border-soft: #21262d;
+        --fg: #e6edf3;
+        --fg-muted: #9198a1;
+        --fg-subtle: #848d97;
+        --accent: #4493f8;
+        --accent-fg: #4493f8;
+        --accent-wash: rgba(68, 147, 248, 0.12);
+        --success: #3fb950;
       }
 
       @media (prefers-color-scheme: dark) {
         :root:not([data-theme="light"]) {
-          --bg: #0e1013;
-          --bg-tint: #14171c;
-          --surface: rgba(255, 255, 255, 0.045);
-          --surface-hover: rgba(255, 255, 255, 0.075);
-          --fg: #e9e6e0;
-          --fg-soft: #b3b1ac;
-          --muted: #7d7f84;
-          --line: rgba(255, 255, 255, 0.09);
-          --line-strong: rgba(255, 255, 255, 0.18);
-          --accent: #9cbbeb;
-          --accent-ink: #b9d0f2;
-          --accent-wash: rgba(156, 187, 235, 0.14);
-          --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-          --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.35), 0 22px 50px -24px rgba(0, 0, 0, 0.8);
+          --canvas: #0d1117;
+          --inset: #151b23;
+          --inset-strong: #1c232c;
+          --border: #30363d;
+          --border-soft: #21262d;
+          --fg: #e6edf3;
+          --fg-muted: #9198a1;
+          --fg-subtle: #848d97;
+          --accent: #4493f8;
+          --accent-fg: #4493f8;
+          --accent-wash: rgba(68, 147, 248, 0.12);
+          --success: #3fb950;
         }
       }
 
-      * {
+      *,
+      *::before,
+      *::after {
         box-sizing: border-box;
+      }
+
+      [hidden] {
+        display: none !important;
       }
 
       html {
@@ -95,524 +94,501 @@
       body {
         margin: 0;
         min-height: 100vh;
-        padding: clamp(20px, 4vw, 40px) clamp(18px, 5vw, 32px) 48px;
         display: flex;
         flex-direction: column;
-        align-items: center;
-        background: var(--bg);
+        background: var(--canvas);
         color: var(--fg);
         font-family: var(--font-sans);
-        font-size: 15px;
-        line-height: 1.6;
+        font-size: 14px;
+        line-height: 1.55;
         -webkit-font-smoothing: antialiased;
-        text-rendering: optimizeLegibility;
-        overflow-x: hidden;
+        -moz-osx-font-smoothing: grayscale;
       }
 
-      /* 背景：柔和墨晕 + 极淡的噪点 */
-      body::before,
-      body::after {
-        content: "";
-        position: fixed;
-        inset: 0;
-        z-index: -1;
-        pointer-events: none;
+      ::selection {
+        background: var(--accent-wash);
       }
 
-      body::before {
-        background:
-          radial-gradient(58vw 46vw at 12% -8%, var(--accent-wash), transparent 62%),
-          radial-gradient(52vw 42vw at 92% 4%, rgba(171, 128, 84, 0.11), transparent 60%),
-          radial-gradient(70vw 60vw at 50% 118%, var(--bg-tint), transparent 68%);
-      }
-
-      body::after {
-        opacity: 0.32;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
-        mix-blend-mode: soft-light;
-      }
-
-      .shell {
-        width: 100%;
-        max-width: 1080px;
+      a {
+        color: inherit;
       }
 
       /* ---------- 顶栏 ---------- */
       .top {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: color-mix(in srgb, var(--canvas) 78%, transparent);
+        border-bottom: 1px solid var(--border-soft);
+        backdrop-filter: saturate(160%) blur(12px);
+        -webkit-backdrop-filter: saturate(160%) blur(12px);
+      }
+
+      .top-in {
+        max-width: 880px;
+        margin: 0 auto;
+        height: 52px;
+        padding: 0 20px;
         display: flex;
         align-items: center;
-        gap: 14px;
-        margin-bottom: clamp(56px, 11vh, 104px);
+        gap: 10px;
       }
 
       .brand {
         display: inline-flex;
         align-items: center;
-        gap: 11px;
-        color: var(--fg);
+        gap: 8px;
         text-decoration: none;
         font-weight: 600;
-        letter-spacing: 0.01em;
+        font-size: 14px;
+        letter-spacing: -0.005em;
+        border-radius: 8px;
+        padding: 3px 4px 3px 2px;
+        margin-left: -2px;
+        transition: background 0.15s ease;
       }
 
-      .brand-mark {
-        width: 30px;
-        height: 30px;
-        border-radius: 9px;
+      .brand:hover {
+        background: var(--inset);
+      }
+
+      .mark {
+        width: 24px;
+        height: 24px;
+        border-radius: 7px;
         display: grid;
         place-items: center;
-        color: var(--bg);
+        color: var(--canvas);
         background: var(--fg);
         flex: none;
       }
 
-      .brand-mark svg {
-        width: 16px;
-        height: 16px;
+      .mark svg {
+        width: 14px;
+        height: 14px;
+      }
+
+      .brand-slash {
+        color: var(--border);
+        font-weight: 400;
+        margin: 0 1px;
       }
 
       .brand-sub {
-        font-family: var(--font-mono);
-        font-size: 11px;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--muted);
-        padding-left: 12px;
-        margin-left: 2px;
-        border-left: 1px solid var(--line-strong);
+        color: var(--fg-muted);
+        font-weight: 500;
       }
 
       .top-actions {
         margin-left: auto;
         display: flex;
         align-items: center;
-        gap: 8px;
+        gap: 6px;
       }
 
-      .icon-btn {
-        width: 36px;
-        height: 36px;
-        display: grid;
-        place-items: center;
-        border-radius: 50%;
-        border: 1px solid var(--line);
-        background: transparent;
-        color: var(--fg-soft);
-        cursor: pointer;
-        transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
-      }
-
-      .icon-btn:hover {
+      .btn {
+        height: 30px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 0 10px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: var(--canvas);
         color: var(--fg);
-        background: var(--surface);
-        border-color: var(--line-strong);
+        font: inherit;
+        font-size: 12.5px;
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
       }
 
-      .icon-btn:active {
-        transform: scale(0.94);
+      .btn:hover {
+        background: var(--inset);
       }
 
-      .icon-btn svg {
-        width: 17px;
-        height: 17px;
+      .btn:active {
+        background: var(--inset-strong);
       }
 
-      .icon-btn .moon {
+      .btn svg {
+        width: 15px;
+        height: 15px;
+        color: var(--fg-muted);
+      }
+
+      .btn.icon-only {
+        width: 30px;
+        padding: 0;
+        justify-content: center;
+        border-color: transparent;
+        background: transparent;
+      }
+
+      .btn.icon-only:hover {
+        background: var(--inset);
+        border-color: var(--border-soft);
+      }
+
+      .btn.icon-only svg {
+        color: var(--fg-muted);
+      }
+
+      .btn .moon {
         display: none;
       }
 
-      html[data-theme="dark"] .icon-btn .moon {
+      html[data-theme="dark"] .btn .moon {
         display: block;
       }
 
-      html[data-theme="dark"] .icon-btn .sun {
+      html[data-theme="dark"] .btn .sun {
         display: none;
       }
 
       @media (prefers-color-scheme: dark) {
-        html:not([data-theme="light"]) .icon-btn .moon {
+        html:not([data-theme="light"]) .btn .moon {
           display: block;
         }
-        html:not([data-theme="light"]) .icon-btn .sun {
+        html:not([data-theme="light"]) .btn .sun {
           display: none;
         }
       }
 
-      /* ---------- 首屏 ---------- */
-      .eyebrow {
-        display: inline-flex;
-        align-items: center;
-        gap: 9px;
-        margin: 0 0 22px;
-        font-family: var(--font-mono);
-        font-size: 11px;
-        letter-spacing: 0.2em;
-        text-transform: uppercase;
-        color: var(--muted);
-      }
-
-      .eyebrow::before {
-        content: "";
-        width: 22px;
-        height: 1px;
-        background: var(--accent);
-        opacity: 0.7;
+      /* ---------- 内容 ---------- */
+      .wrap {
+        width: 100%;
+        max-width: 880px;
+        margin: 0 auto;
+        padding: clamp(28px, 5vw, 44px) 20px 0;
+        flex: 1;
       }
 
       h1 {
         margin: 0;
-        font-family: var(--font-serif);
-        font-weight: 600;
-        font-size: clamp(38px, 7.4vw, 68px);
-        line-height: 1.16;
-        letter-spacing: -0.015em;
-        max-width: 16em;
+        font-size: clamp(21px, 3.1vw, 26px);
+        font-weight: 650;
+        letter-spacing: -0.022em;
+        line-height: 1.35;
         text-wrap: balance;
+        max-width: 22em;
       }
 
-      h1 em {
-        font-style: normal;
-        color: var(--accent-ink);
-        background: linear-gradient(to top, var(--accent-wash) 0.34em, transparent 0.34em);
-        -webkit-box-decoration-break: clone;
-        box-decoration-break: clone;
-        padding: 0 0.04em;
+      h1 .soft {
+        color: var(--fg-subtle);
+        font-weight: 600;
+      }
+
+      .lede {
+        margin: 8px 0 0;
+        max-width: 46em;
+        font-size: 13.5px;
+        line-height: 1.7;
+        color: var(--fg-muted);
       }
 
       .lede code {
         font-family: var(--font-mono);
-        font-size: 0.88em;
+        font-size: 0.9em;
         padding: 1px 5px;
-        border-radius: 5px;
-        color: var(--accent-ink);
-        background: var(--accent-wash);
-      }
-
-      .lede {
-        margin: 26px 0 0;
-        max-width: 34em;
-        font-size: clamp(15px, 1.6vw, 17px);
-        line-height: 1.75;
-        color: var(--fg-soft);
-      }
-
-      /* ---------- 站点区 ---------- */
-      .sites {
-        margin-top: clamp(60px, 10vh, 96px);
-      }
-
-      .sites-head {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        padding-bottom: 16px;
-        border-bottom: 1px solid var(--line);
-        margin-bottom: 22px;
-      }
-
-      .sites-head h2 {
-        margin: 0;
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--fg-soft);
-        font-family: var(--font-mono);
-      }
-
-      .count {
-        font-family: var(--font-mono);
-        font-size: 11px;
-        color: var(--muted);
-        padding: 2px 8px;
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        line-height: 1.5;
-      }
-
-      .search-wrap {
-        margin-left: auto;
-        position: relative;
-        display: flex;
-        align-items: center;
-      }
-
-      .search-wrap svg {
-        position: absolute;
-        left: 11px;
-        width: 14px;
-        height: 14px;
-        color: var(--muted);
-        pointer-events: none;
-      }
-
-      #search {
-        width: 190px;
-        max-width: 46vw;
-        padding: 7px 10px 7px 31px;
-        font: inherit;
-        font-size: 13px;
+        border-radius: 6px;
         color: var(--fg);
-        background: var(--surface);
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        outline: none;
-        transition: border-color 0.18s ease, width 0.22s ease, background 0.18s ease;
+        background: var(--inset);
+        border: 1px solid var(--border-soft);
       }
 
-      #search::placeholder {
-        color: var(--muted);
-      }
-
-      #search:focus {
-        border-color: var(--accent);
-        background: var(--surface-hover);
-        width: 230px;
-      }
-
-      [hidden] {
-        display: none !important;
-      }
-
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
-        gap: 16px;
-      }
-
-      .card {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        padding: 24px 24px 20px;
-        border: 1px solid var(--line);
+      /* ---------- 站点面板 ---------- */
+      .panel {
+        margin-top: clamp(22px, 3.4vw, 30px);
+        border: 1px solid var(--border);
         border-radius: var(--radius);
-        background: var(--surface);
-        box-shadow: var(--shadow-sm);
-        color: inherit;
-        text-decoration: none;
+        background: var(--canvas);
         overflow: hidden;
-        isolation: isolate;
-        transition: transform 0.24s cubic-bezier(0.22, 0.68, 0.35, 1), border-color 0.24s ease,
-          box-shadow 0.24s ease, background 0.24s ease;
-        animation: rise 0.66s cubic-bezier(0.22, 0.68, 0.35, 1) backwards;
-        animation-delay: calc(var(--i, 0) * 70ms + 60ms);
       }
 
-      @supports (backdrop-filter: blur(2px)) {
-        .card {
-          backdrop-filter: blur(10px) saturate(1.05);
-        }
-      }
-
-      .card::before {
-        content: "";
-        position: absolute;
-        inset: -1px;
-        z-index: -1;
-        border-radius: inherit;
-        background: radial-gradient(120% 90% at 12% 0%, var(--accent-wash), transparent 58%);
-        opacity: 0;
-        transition: opacity 0.28s ease;
-      }
-
-      a.card:hover {
-        transform: translateY(-3px);
-        border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
-        box-shadow: var(--shadow-md);
-        background: var(--surface-hover);
-      }
-
-      a.card:hover::before {
-        opacity: 1;
-      }
-
-      a.card:active {
-        transform: translateY(-1px);
-      }
-
-      a.card:focus-visible {
-        outline: 2px solid var(--accent);
-        outline-offset: 3px;
-      }
-
-      .card-top {
+      .panel-head {
         display: flex;
-        align-items: flex-start;
-        gap: 10px;
-        margin-bottom: 18px;
+        align-items: center;
+        gap: 8px;
+        min-height: 38px;
+        padding: 6px 14px;
+        background: var(--inset);
+        border-bottom: 1px solid var(--border);
       }
 
-      .card-icon {
-        width: 40px;
-        height: 40px;
-        flex: none;
-        display: grid;
-        place-items: center;
-        border-radius: 12px;
-        color: var(--accent-ink);
-        background: var(--accent-wash);
-        border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
-        transition: transform 0.3s cubic-bezier(0.22, 0.68, 0.35, 1);
-      }
-
-      .card-icon svg {
-        width: 21px;
-        height: 21px;
-      }
-
-      a.card:hover .card-icon {
-        transform: rotate(-4deg) scale(1.04);
-      }
-
-      .status {
-        margin-left: auto;
+      .panel-head .title {
         display: inline-flex;
         align-items: center;
         gap: 6px;
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--fg);
+      }
+
+      .panel-head .title svg {
+        width: 14px;
+        height: 14px;
+        color: var(--fg-subtle);
+      }
+
+      .count {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 6px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--canvas);
         font-family: var(--font-mono);
         font-size: 10.5px;
-        letter-spacing: 0.06em;
-        color: var(--muted);
+        line-height: 1;
+        color: var(--fg-muted);
+      }
+
+      .panel-tools {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .updated {
+        font-size: 11.5px;
+        color: var(--fg-subtle);
         white-space: nowrap;
       }
 
-      .status::before {
-        content: "";
-        width: 5px;
-        height: 5px;
-        border-radius: 50%;
-        background: #4f9d6b;
-        box-shadow: 0 0 0 3px rgba(79, 157, 107, 0.16);
-      }
-
-      .card h3 {
-        margin: 0;
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.01em;
-        line-height: 1.3;
+      .search {
+        position: relative;
         display: flex;
-        align-items: baseline;
-        gap: 8px;
-        flex-wrap: wrap;
+        align-items: center;
       }
 
-      .card h3 span {
-        font-family: var(--font-mono);
-        font-size: 11.5px;
-        font-weight: 400;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--muted);
+      .search svg {
+        position: absolute;
+        left: 7px;
+        width: 12px;
+        height: 12px;
+        color: var(--fg-subtle);
+        pointer-events: none;
       }
 
-      .card-desc {
-        margin: 10px 0 0;
-        max-width: 62ch;
-        font-size: 13.5px;
-        line-height: 1.68;
-        color: var(--fg-soft);
+      .search input {
+        width: 150px;
+        height: 26px;
+        padding: 0 8px 0 24px;
+        font: inherit;
+        font-size: 12px;
+        color: var(--fg);
+        background: var(--canvas);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        outline: none;
+        transition: width 0.18s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .search input::placeholder {
+        color: var(--fg-subtle);
+      }
+
+      .search input:focus {
+        width: 190px;
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px var(--accent-wash);
+      }
+
+      /* ---------- 行 ---------- */
+      .row {
+        position: relative;
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 14px 14px 16px;
+        text-decoration: none;
+        color: inherit;
+        animation: fade 0.42s cubic-bezier(0.22, 0.68, 0.35, 1) backwards;
+        animation-delay: calc(var(--i, 0) * 55ms + 40ms);
+      }
+
+      .row + .row {
+        border-top: 1px solid var(--border-soft);
+      }
+
+      a.row {
+        transition: background 0.15s ease;
+      }
+
+      a.row:hover {
+        background: var(--inset);
+      }
+
+      a.row:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: -2px;
+      }
+
+      .row-icon {
+        width: 34px;
+        height: 34px;
+        flex: none;
+        display: grid;
+        place-items: center;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border-soft);
+        background: var(--inset);
+        color: var(--fg-muted);
+        transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      }
+
+      .row-icon svg {
+        width: 17px;
+        height: 17px;
+      }
+
+      a.row:hover .row-icon {
+        color: var(--accent-fg);
+        border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+        background: var(--accent-wash);
+      }
+
+      .row-main {
+        min-width: 0;
         flex: 1;
+      }
+
+      .row-title {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 7px;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: -0.005em;
+        line-height: 1.45;
+      }
+
+      .row-title .en {
+        font-weight: 400;
+        color: var(--fg-subtle);
+        font-size: 12px;
+        letter-spacing: 0.01em;
+      }
+
+      .path {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 400;
+        color: var(--fg-muted);
+        padding: 1px 6px;
+        border-radius: 6px;
+        background: var(--inset);
+        border: 1px solid var(--border-soft);
+      }
+
+      .live {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--fg-subtle);
+      }
+
+      .live::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--success);
+        box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--success) 16%, transparent);
+      }
+
+      .row-desc {
+        margin: 5px 0 0;
+        font-size: 12.5px;
+        line-height: 1.6;
+        color: var(--fg-muted);
+        max-width: 58em;
       }
 
       .tags {
         display: flex;
         flex-wrap: wrap;
-        gap: 6px;
-        margin: 18px 0 0;
+        gap: 5px;
+        margin: 9px 0 0;
         padding: 0;
         list-style: none;
       }
 
       .tags li {
-        font-size: 11.5px;
-        color: var(--muted);
-        padding: 3px 9px;
-        border: 1px solid var(--line);
+        font-size: 11px;
+        line-height: 1.6;
+        color: var(--fg-muted);
+        padding: 0 7px;
+        border: 1px solid var(--border-soft);
         border-radius: 999px;
-        background: color-mix(in srgb, var(--bg) 55%, transparent);
+        background: var(--canvas);
       }
 
-      .card-foot {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        margin-top: 20px;
-        padding-top: 14px;
-        border-top: 1px solid var(--line);
-        font-family: var(--font-mono);
-        font-size: 11.5px;
-        color: var(--muted);
+      a.row:hover .tags li {
+        background: var(--canvas);
       }
 
-      .card-foot .path {
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
-      }
-
-      .card-foot .go {
-        margin-left: auto;
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        color: var(--accent-ink);
-        white-space: nowrap;
-      }
-
-      .card-foot .go svg {
-        width: 13px;
-        height: 13px;
-        transition: transform 0.24s cubic-bezier(0.22, 0.68, 0.35, 1);
-      }
-
-      a.card:hover .go svg {
-        transform: translateX(3px);
-      }
-
-      /* 占位卡：为后续 /xxx 站点预留 */
-      .card--ghost {
-        border-style: dashed;
-        background: transparent;
-        box-shadow: none;
-        color: var(--muted);
-        justify-content: center;
-        min-height: 200px;
-      }
-
-      .card--ghost .card-icon {
-        color: var(--muted);
-        background: transparent;
-        border-color: var(--line);
-      }
-
-      .card--ghost h3 {
-        color: var(--fg-soft);
-        font-size: 16px;
-      }
-
-      .card--ghost .card-desc {
-        color: var(--muted);
-        font-size: 12.5px;
+      .arrow {
+        align-self: center;
         flex: none;
+        color: var(--fg-subtle);
+        display: grid;
+        place-items: center;
+        width: 26px;
+        height: 26px;
+        border-radius: 8px;
+        transition: color 0.15s ease, background 0.15s ease, transform 0.2s ease;
       }
 
-      @media (min-width: 1024px) {
-        .grid {
-          grid-template-columns: repeat(3, minmax(0, 1fr));
-        }
-        .grid > a.card:first-child {
-          grid-column: span 2;
-        }
+      .arrow svg {
+        width: 15px;
+        height: 15px;
+      }
+
+      a.row:hover .arrow {
+        color: var(--accent-fg);
+        background: var(--accent-wash);
+        transform: translateX(2px);
+      }
+
+      /* 占位行 */
+      .row--ghost {
+        color: var(--fg-subtle);
+        background: color-mix(in srgb, var(--inset) 45%, var(--canvas));
+      }
+
+      .row--ghost .row-icon {
+        border-style: dashed;
+        border-color: var(--border);
+        background: transparent;
+      }
+
+      .row--ghost .row-title {
+        color: var(--fg-muted);
+        font-weight: 500;
+      }
+
+      .row--ghost .row-desc {
+        margin-top: 3px;
+        font-size: 12px;
+        color: var(--fg-subtle);
       }
 
       .empty {
         display: none;
-        padding: 40px 0;
+        padding: 26px 16px;
         text-align: center;
-        color: var(--muted);
-        font-size: 13.5px;
+        font-size: 12.5px;
+        color: var(--fg-subtle);
       }
 
       .empty.show {
@@ -621,40 +597,52 @@
 
       /* ---------- 页脚 ---------- */
       .foot {
-        margin-top: clamp(64px, 10vh, 96px);
-        padding-top: 22px;
-        border-top: 1px solid var(--line);
+        max-width: 880px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 18px 20px 26px;
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        gap: 8px 16px;
-        font-size: 12.5px;
-        color: var(--muted);
+        gap: 6px 14px;
+        font-size: 11.5px;
+        color: var(--fg-subtle);
       }
 
       .foot a {
-        color: var(--fg-soft);
         text-decoration: none;
-        border-bottom: 1px solid transparent;
-        transition: color 0.18s ease, border-color 0.18s ease;
+        color: var(--fg-muted);
+        transition: color 0.15s ease;
       }
 
       .foot a:hover {
-        color: var(--fg);
-        border-bottom-color: var(--line-strong);
+        color: var(--accent-fg);
+        text-decoration: underline;
+        text-underline-offset: 2px;
       }
 
-      .foot .spacer {
+      .foot .sep {
+        color: var(--border);
+      }
+
+      .foot .right {
         margin-left: auto;
-        font-family: var(--font-mono);
-        font-size: 11px;
-        letter-spacing: 0.08em;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
       }
 
-      @keyframes rise {
+      .dot-sep {
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: var(--border);
+      }
+
+      @keyframes fade {
         from {
           opacity: 0;
-          transform: translateY(14px);
+          transform: translateY(4px);
         }
         to {
           opacity: 1;
@@ -673,55 +661,71 @@
       }
 
       @media (max-width: 620px) {
-        .brand-sub {
+        .top-in,
+        .wrap,
+        .foot {
+          padding-left: 14px;
+          padding-right: 14px;
+        }
+        .panel-head {
+          padding: 6px 12px;
+        }
+        .updated {
           display: none;
         }
-        .top {
-          margin-bottom: clamp(44px, 9vh, 72px);
+        .row {
+          padding: 12px 12px 12px 13px;
+          gap: 10px;
         }
-        .card {
-          padding: 20px 18px 16px;
+        .row-icon {
+          width: 30px;
+          height: 30px;
+          border-radius: 9px;
         }
-        .search-wrap {
+        .row-icon svg {
+          width: 15px;
+          height: 15px;
+        }
+        .row-title {
+          font-size: 13.5px;
+        }
+        .path {
+          font-size: 10.5px;
+        }
+        .tags li {
+          font-size: 10.5px;
+        }
+        .tags li:nth-child(n + 3) {
+          display: none;
+        }
+        .foot .right {
           margin-left: 0;
-          width: 100%;
         }
-        #search,
-        #search:focus {
-          width: 100%;
-          max-width: none;
-        }
-        .sites-head {
-          flex-wrap: wrap;
-        }
-        .foot .spacer {
+        .btn .label {
           display: none;
+        }
+        .btn.gh-link {
+          width: 30px;
+          padding: 0;
+          justify-content: center;
         }
       }
     </style>
   </head>
   <body>
-    <div class="shell">
-      <header class="top">
+    <header class="top">
+      <div class="top-in">
         <a class="brand" href="./">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
               <path d="M6 18c0-7 2.7-12 6-12s6 5 6 12" />
-              <circle cx="12" cy="17" r="1.7" fill="currentColor" stroke="none" />
+              <circle cx="12" cy="17" r="1.8" fill="currentColor" stroke="none" />
             </svg>
           </span>
-          PoienSane
+          PoienSane <span class="brand-slash">/</span> <span class="brand-sub">sites</span>
         </a>
-        <span class="brand-sub">Sites</span>
         <div class="top-actions">
-          <a class="icon-btn" href="https://github.com/PoienSane" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49l-.01-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.93.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.93.68 1.88l-.01 2.79c0 .27.18.6.69.49A10.24 10.24 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"
-              />
-            </svg>
-          </a>
-          <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深色模式" title="切换深浅色">
+          <button class="btn icon-only" id="theme-toggle" type="button" aria-label="切换深色模式" title="切换深浅色">
             <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4" />
               <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" />
@@ -730,52 +734,66 @@
               <path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z" />
             </svg>
           </button>
+          <a class="btn gh-link" href="https://github.com/PoienSane" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49l-.01-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.93.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.93.68 1.88l-.01 2.79c0 .27.18.6.69.49A10.24 10.24 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"
+              />
+            </svg>
+            <span class="label">GitHub</span>
+          </a>
         </div>
-      </header>
+      </div>
+    </header>
 
-      <main>
-        <section class="hero">
-          <p class="eyebrow">PoienSane · Index</p>
-          <h1>墨与代码<br />之间，<em>安放想法</em>。</h1>
-          <p class="lede">
-            这里是 PoienSane 的站点导航。写作、编程与各种小实验都住在各自的<code>/路径</code>下——
-            挑一个进去看看，新的站点也会陆续出现在这里。
-          </p>
-        </section>
+    <main class="wrap">
+      <h1>墨与代码之间，<span class="soft">安放想法。</span></h1>
+      <p class="lede">这里是 PoienSane 的站点导航。写作、编程与各种小实验，各自住在独立的 <code>/路径</code> 下。</p>
 
-        <section class="sites" aria-labelledby="sites-title">
-          <div class="sites-head">
-            <h2 id="sites-title">站点</h2>
-            <span class="count" id="count">1</span>
-            <div class="search-wrap" id="search-wrap" hidden>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <section class="panel" aria-labelledby="sites-title">
+        <div class="panel-head">
+          <span class="title" id="sites-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 3.5h9.5L20 8v12.5H6z" />
+              <path d="M15.5 3.5V8H20" />
+            </svg>
+            站点
+          </span>
+          <span class="count" id="count">1</span>
+          <div class="panel-tools">
+            <span class="updated">更新于 2026.12</span>
+            <div class="search" id="search-wrap" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
                 <circle cx="11" cy="11" r="7" />
-                <path d="m20 20-3.5-3.5" />
+                <path d="m20 20-3.6-3.6" />
               </svg>
-              <input id="search" type="search" placeholder="搜索站点…（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索站点" />
+              <input id="search" type="search" placeholder="搜索…" autocomplete="off" spellcheck="false" aria-label="搜索站点" />
             </div>
           </div>
+        </div>
 
-          <div class="grid" id="grid">
-            <a
-              class="card"
-              href="markdown/"
-              style="--i: 0"
-              data-key="墨序 moxu markdown 题解 编辑器 c++ 工作台 对拍 文件比较 数学公式"
-            >
-              <div class="card-top">
-                <span class="card-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H16l4 4v10.5A1.5 1.5 0 0 1 18.5 20h-13A1.5 1.5 0 0 1 4 18.5Z" />
-                    <path d="M15.5 4v4.5H20" />
-                    <path d="M8 13h6M8 16.5h4" />
-                  </svg>
-                </span>
-                <span class="status">在线</span>
+        <div class="rows" id="rows">
+          <a
+            class="row"
+            href="markdown/"
+            style="--i: 0"
+            data-key="墨序 moxu markdown 题解 编辑器 c++ 工作台 对拍 文件比较 数学公式"
+          >
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h8.5L19 8.5v10A1.5 1.5 0 0 1 17.5 20h-11A1.5 1.5 0 0 1 5 18.5Z" />
+                <path d="M14 4v5h5" />
+                <path d="M8.5 13.5h6M8.5 16.5h3.5" />
+              </svg>
+            </span>
+            <div class="row-main">
+              <div class="row-title">
+                墨序 <span class="en">Moxu</span>
+                <span class="path">/markdown</span>
+                <span class="live">在线</span>
               </div>
-              <h3>墨序 <span>Moxu</span></h3>
-              <p class="card-desc">
-                Markdown 题解编辑器与 C++ 工作台：写题解、写代码、跑样例、对拍、比较文件，全都在同一个页面里完成。
+              <p class="row-desc">
+                Markdown 题解编辑器与 C++ 工作台：写题解、跑样例、对拍、比较文件，都在同一个页面里完成。
               </p>
               <ul class="tags">
                 <li>Markdown</li>
@@ -783,41 +801,38 @@
                 <li>算法题解</li>
                 <li>数学公式</li>
               </ul>
-              <div class="card-foot">
-                <span class="path">poiensane.github.io/markdown</span>
-                <span class="go">
-                  打开
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h13M13 6l6 6-6 6" />
-                  </svg>
-                </span>
-              </div>
-            </a>
+            </div>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </span>
+          </a>
 
-            <div class="card card--ghost" style="--i: 1" aria-hidden="true">
-              <div class="card-top">
-                <span class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </span>
-              </div>
-              <h3>更多站点筹备中</h3>
-              <p class="card-desc">新的工具会以 /xxx 的形式陆续加入，这里会同步更新。</p>
+          <div class="row row--ghost" style="--i: 1">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <path d="M12 6v12M6 12h12" />
+              </svg>
+            </span>
+            <div class="row-main">
+              <div class="row-title">更多站点</div>
+              <p class="row-desc">新的工具会以 /xxx 的形式陆续加入。</p>
             </div>
           </div>
+        </div>
 
-          <p class="empty" id="empty">没有匹配的站点。</p>
-        </section>
-      </main>
+        <p class="empty" id="empty">没有匹配的站点。</p>
+      </section>
+    </main>
 
-      <footer class="foot">
-        <span>© <span id="year">2026</span> PoienSane</span>
-        <a href="https://github.com/PoienSane" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="markdown/">墨序</a>
-        <span class="spacer">Built by hand.</span>
-      </footer>
-    </div>
+    <footer class="foot">
+      <span>© <span id="year">2026</span> PoienSane</span>
+      <span class="sep">·</span>
+      <a href="markdown/">墨序</a>
+      <a href="https://github.com/PoienSane/PoienSane.github.io" target="_blank" rel="noopener noreferrer">源码</a>
+      <span class="right"><span class="dot-sep"></span> Built by hand</span>
+    </footer>
 
     <script>
       (function () {
@@ -829,59 +844,60 @@
           return root.dataset.theme || (media && media.matches ? 'dark' : 'light');
         }
 
-        function apply(theme) {
-          root.dataset.theme = theme;
-          try {
-            localStorage.setItem('poiensane.theme', theme);
-          } catch (e) {}
+        function label(theme) {
           toggle.setAttribute('aria-label', theme === 'dark' ? '切换到浅色模式' : '切换到深色模式');
         }
 
         toggle.addEventListener('click', function () {
-          apply(current() === 'dark' ? 'light' : 'dark');
+          var next = current() === 'dark' ? 'light' : 'dark';
+          root.dataset.theme = next;
+          try {
+            localStorage.setItem('poiensane.theme', next);
+          } catch (e) {}
+          label(next);
         });
 
-        toggle.setAttribute('aria-label', current() === 'dark' ? '切换到浅色模式' : '切换到深色模式');
+        label(current());
 
-        // 若用户未手动选择，跟随系统变化
         if (media && media.addEventListener) {
           media.addEventListener('change', function () {
-            if (!root.dataset.theme) {
-              toggle.setAttribute('aria-label', media.matches ? '切换到浅色模式' : '切换到深色模式');
-            }
+            if (!root.dataset.theme) label(media.matches ? 'dark' : 'light');
           });
         }
 
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // 站点数量与搜索（站点较多时才显示搜索框）
-        var cards = Array.prototype.slice.call(document.querySelectorAll('a.card'));
-        var ghosts = Array.prototype.slice.call(document.querySelectorAll('.card--ghost'));
-        document.getElementById('count').textContent = String(cards.length);
-
+        var rows = Array.prototype.slice.call(document.querySelectorAll('a.row'));
+        var ghosts = Array.prototype.slice.call(document.querySelectorAll('.row--ghost'));
         var wrap = document.getElementById('search-wrap');
         var input = document.getElementById('search');
         var empty = document.getElementById('empty');
 
-        if (cards.length >= 3) {
+        document.getElementById('count').textContent = String(rows.length);
+
+        function filter(q) {
+          var key = q.trim().toLowerCase();
+          var shown = 0;
+          rows.forEach(function (row) {
+            var hit = !key || (row.dataset.key || '').toLowerCase().indexOf(key) !== -1;
+            row.hidden = !hit;
+            if (hit) shown++;
+          });
+          ghosts.forEach(function (g) {
+            g.hidden = !!key;
+          });
+          empty.classList.toggle('show', shown === 0);
+        }
+
+        if (rows.length >= 3) {
           wrap.hidden = false;
           input.addEventListener('input', function () {
-            var q = input.value.trim().toLowerCase();
-            var shown = 0;
-            cards.forEach(function (card) {
-              var hit = !q || (card.dataset.key || '').toLowerCase().indexOf(q) !== -1;
-              card.hidden = !hit;
-              if (hit) shown++;
-            });
-            ghosts.forEach(function (g) {
-              g.hidden = !!q;
-            });
-            empty.classList.toggle('show', shown === 0);
+            filter(input.value);
           });
           input.addEventListener('keydown', function (e) {
             if (e.key === 'Escape') {
               input.value = '';
-              input.dispatchEvent(new Event('input'));
+              filter('');
               input.blur();
             }
           });
@@ -892,11 +908,6 @@
             }
           });
         }
-
-        // 键盘顺序：卡片 → 占位卡不参与 Tab
-        ghosts.forEach(function (g) {
-          g.removeAttribute('tabindex');
-        });
       })();
     </script>
   </body>
