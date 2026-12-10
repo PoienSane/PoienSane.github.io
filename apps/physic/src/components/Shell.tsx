@@ -4,10 +4,10 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 
 const NAV = [
-  { href: "/", label: "题库" },
-  { href: "/paper", label: "组卷" },
-  { href: "/wrong", label: "错题本" },
-  { href: "/stats", label: "数据" },
+  { href: "/", label: "题库", icon: "▤" },
+  { href: "/paper", label: "组卷", icon: "▧" },
+  { href: "/wrong", label: "错题本", icon: "◈" },
+  { href: "/stats", label: "数据", icon: "▥" },
 ];
 const THEMES = [
   ["light", "浅色", "☀"],
@@ -79,8 +79,8 @@ export default function Shell({ children }: { children: ReactNode }) {
 
   return (
     <>
-      <header className="glass noprint sticky top-0 z-40 border-b">
-        <div className="mx-auto flex h-14 max-w-[1240px] items-center gap-2 px-5 sm:px-6">
+      <header className="glass app-header noprint sticky top-0 z-40 border-b">
+        <div className="app-header-inner mx-auto flex h-14 max-w-[1440px] items-center gap-2 px-4 sm:px-6">
           <Link href="/" className="mr-1 flex items-center gap-2.5" style={{ color: "var(--fg)" }}>
             <span
               className="grid h-[27px] w-[27px] shrink-0 place-items-center rounded-[9px] text-[12.5px] font-bold text-white"
@@ -91,7 +91,7 @@ export default function Shell({ children }: { children: ReactNode }) {
             >
               物
             </span>
-            <span className="hidden text-[0.95rem] font-semibold tracking-[-0.015em] sm:inline">初中物理真题库</span>
+            <span className="brand-copy hidden sm:flex"><strong>物理题库</strong><small>PHYSICS WORKSPACE</small></span>
           </Link>
 
           <nav className="flex min-w-0 items-center gap-0.5 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
@@ -99,7 +99,7 @@ export default function Shell({ children }: { children: ReactNode }) {
               const on = n.href === "/" ? path === "/" : path === n.href || path.startsWith(n.href + "/");
               return (
                 <Link key={n.href} href={n.href} className={"navlink " + (on ? "act" : "")} aria-current={on ? "page" : undefined}>
-                  {n.label}
+                  <span className="nav-icon" aria-hidden>{n.icon}</span>{n.label}
                 </Link>
               );
             })}
@@ -144,9 +144,9 @@ export default function Shell({ children }: { children: ReactNode }) {
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1240px] px-5 py-7 sm:px-6 sm:py-8">{children}</main>
+      <main className="app-main mx-auto max-w-[1440px] px-4 py-4 sm:px-6 sm:py-5">{children}</main>
 
-      <footer className="noprint mx-auto max-w-[1240px] px-5 pb-12 pt-6 text-center text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
+      <footer className="noprint mx-auto max-w-[1440px] px-5 pb-8 pt-4 text-center text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
         题目来源于公开试卷与题库网站（精英家教网），仅供学习交流，版权归原作者所有，每题均附原题链接。
         <span className="mx-2 opacity-40">·</span>
         <a href="/" className="hover:underline">← 返回站点导航</a>
