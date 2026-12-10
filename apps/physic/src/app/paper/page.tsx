@@ -6,6 +6,7 @@ import { GRADES, unitsOfGrade } from "@/lib/units";
 import { choiceEqual } from "@/lib/grade";
 import { record } from "@/lib/store";
 import { apiGet } from "@/lib/api";
+import { PRESETS } from "@/lib/paper";
 
 const PRESET_LABEL: Record<string, string> = { unit: "单元测试", mid: "期中（前半册）", final: "期末（全册）", zhongkao: "中考模拟（全范围）" };
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
@@ -29,6 +30,7 @@ export default function PaperPage() {
   const [exam, setExam] = useState<null | { start: number; picks: Record<string, string[]>; submitted: boolean }>(null);
   const [left, setLeft] = useState(0);
   const [rev, setRev] = useState<Record<string, boolean>>({});
+  const [copied, setCopied] = useState(false);
 
   const units = useMemo(() => unitsOfGrade(grade), [grade]);
   useEffect(() => { if (!units.find((u) => u.name === unit)) setUnit(units[0]?.name ?? ""); }, [units, unit]);
@@ -68,95 +70,179 @@ export default function PaperPage() {
   const objective = all.filter((i) => i.q.options.length);
   const gotObj = exam?.submitted ? objective.filter((i) => choiceEqual(exam.picks[i.q.id] ?? [], i.q.choice_key)) : [];
   const sealTitle = school || paper?.meta.title || "";
+  const note = PRESETS[preset]?.note ?? "";
+
+  const share = async () => {
+    try { await navigator.clipboard.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 1600); } catch { /* 忽略 */ }
+  };
 
   return (
-    <div className="grid gap-3 lg:grid-cols-[280px_minmax(0,1fr)]">
-      <aside className="noprint flex h-fit flex-col gap-3 lg:sticky lg:top-14">
-        <div className="panel p-3">
-          <b>组卷参数</b>
-          <div className="mt-2 grid gap-2 text-[0.9rem]">
-            <label className="grid gap-0.5">试卷类型
-              <select className="select" value={preset} onChange={(e) => setPreset(e.target.value)}>{Object.entries(PRESET_LABEL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
+    <div className="grid items-start gap-6 lg:grid-cols-[320px_minmax(0,1fr)]">
+      {/* ---------------- 参数栏 ---------------- */}
+      <aside className="noprint flex h-fit flex-col gap-4 lg:sticky lg:top-[76px] lg:max-h-[calc(100vh-104px)] lg:overflow-y-auto thin-scroll">
+        <div className="panel">
+          <div className="panel-head"><b className="text-[0.95rem]">组卷参数</b><span className="chip">{PRESETS[preset]?.total ?? 100} 分 · {PRESETS[preset]?.minutes ?? 90} 分钟</span></div>
+          <div className="grid gap-3.5 p-4">
+            <label className="grid gap-1.5">
+              <span className="eyebrow">试卷类型</span>
+              <select className="select" value={preset} onChange={(e) => setPreset(e.target.value)}>
+                {Object.entries(PRESET_LABEL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+              </select>
             </label>
             {preset !== "zhongkao" && (
-              <label className="grid gap-0.5">年级 / 册（沪粤口径）
+              <label className="grid gap-1.5">
+                <span className="eyebrow">年级 / 册</span>
                 <select className="select" value={grade} onChange={(e) => setGrade(e.target.value)}>{GRADES.map((g) => <option key={g}>{g}</option>)}</select>
               </label>
             )}
             {preset === "unit" && (
-              <label className="grid gap-0.5">单元
+              <label className="grid gap-1.5">
+                <span className="eyebrow">单元</span>
                 <select className="select" value={unit} onChange={(e) => setUnit(e.target.value)}>{units.map((u) => <option key={u.key} value={u.name}>{u.name}</option>)}</select>
               </label>
             )}
-            <label className="grid gap-0.5">随机种子（相同参数+种子 = 相同试卷，链接可分享）
-              <div className="flex gap-1"><input className="input flex-1" type="number" value={seed} onChange={(e) => setSeed(Number(e.target.value))} /><button className="btn" onClick={() => setSeed(Math.floor(Math.random() * 1e9))}>🎲</button></div>
+            <label className="grid gap-1.5">
+              <span className="eyebrow">随机种子</span>
+              <div className="flex gap-2">
+                <input
+                  className="input flex-1 tabular-nums"
+                  type="number"
+                  inputMode="numeric"
+                  value={seed}
+                  onChange={(e) => setSeed(Number(e.target.value) || 0)}
+                />
+                <button className="btn" onClick={() => setSeed(Math.floor(Math.random() * 1e9))} title="换一个随机种子">🎲</button>
+              </div>
+              <span className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>相同参数 + 相同种子 = 同一份试卷，链接可分享。</span>
             </label>
-            <button className="btn pri justify-center" onClick={() => gen()} disabled={loading}>{loading ? "组卷中…" : "生成试卷"}</button>
+            <div className="flex gap-2">
+              <button className="btn pri flex-1" onClick={() => gen()} disabled={loading}>{loading ? "组卷中…" : "生成试卷"}</button>
+              <button className="btn" onClick={share} title="复制当前试卷链接">{copied ? "已复制" : "分享"}</button>
+            </div>
+            {note && <p className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>{note}</p>}
           </div>
         </div>
+
         {paper && (
-          <div className="panel p-3 text-[0.85rem]">
-            <b>蓝图符合度报告</b>
-            <div className="mt-1.5 grid gap-1">
-              <div>状态：<span className={"chip " + (paper.report.ok ? "ok" : "warn")}>{paper.report.ok ? "达标" : "有缺口"}</span> 总分 {paper.meta.total}</div>
-              <div style={{ color: "var(--mut)" }}>{paper.report.blueprint}</div>
-              <div>题型：{Object.entries(paper.report.byType).map(([k, v]) => `${k}${v}`).join(" / ")}</div>
-              <div>板块：{Object.entries(paper.report.byDomain).map(([k, v]) => `${k}${v}`).join(" / ")}</div>
-              <div>难度档：{Object.entries(paper.report.byLevel).sort().map(([k, v]) => `${k}×${v}`).join(" ")}（均值 {paper.report.avgDifficulty}）</div>
-              <div>卷面结构：{paper.report.structure}</div>
-              <div>知识点覆盖：单元 {paper.report.coverage.units}/{paper.report.coverage.unitTotal}，专题 {paper.report.coverage.topics}/{paper.report.coverage.topicTotal}</div>
-              <div>近似重复已过滤：{paper.report.duplicates} 处</div>
-              {paper.report.gaps.length > 0 && <div className="rounded-md p-2" style={{ background: "var(--warn-bg)", color: "var(--warn)" }}><b>缺口提示：</b><ul className="list-disc pl-4">{paper.report.gaps.map((g) => <li key={g}>{g}</li>)}</ul>题库在该范围内题量不足，已如实留空，不做凑数。</div>}
+          <div className="panel">
+            <div className="panel-head">
+              <b className="text-[0.95rem]">蓝图符合度</b>
+              <span className={"chip " + (paper.report.ok ? "ok" : "warn")}>{paper.report.ok ? "达标" : "有缺口"}</span>
+            </div>
+            <div className="grid gap-3 p-4">
+              <div className="grid grid-cols-3 gap-2">
+                <div className="stat"><b>{paper.meta.total}</b><span>总分</span></div>
+                <div className="stat"><b>{all.length}</b><span>题目数</span></div>
+                <div className="stat"><b>{paper.report.coverage.units}/{paper.report.coverage.unitTotal}</b><span>单元覆盖</span></div>
+              </div>
+              <div className="text-[0.82rem] leading-relaxed" style={{ color: "var(--mut)" }}>
+                <div><b style={{ color: "var(--fg)" }}>卷面</b> · {paper.report.structure}</div>
+                <div className="mt-1"><b style={{ color: "var(--fg)" }}>专题</b> · {paper.report.coverage.topics}/{paper.report.coverage.topicTotal} 已覆盖</div>
+                <div className="mt-1"><b style={{ color: "var(--fg)" }}>难度</b> · {paper.report.byLevel && Object.entries(paper.report.byLevel).sort().map(([k, v]) => `${k}×${v}`).join("  ")}</div>
+                <div className="mt-1"><b style={{ color: "var(--fg)" }}>去重</b> · 过滤近似重复 {paper.report.duplicates} 处</div>
+              </div>
+              <p className="text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>{paper.report.blueprint}</p>
+              {paper.report.gaps.length > 0 && (
+                <div className="rounded-[10px] p-3 text-[0.78rem]" style={{ background: "var(--warn-bg)", color: "var(--warn)" }}>
+                  <b>缺口提示</b>
+                  <ul className="mt-1 list-disc pl-4 leading-relaxed">{paper.report.gaps.map((g) => <li key={g}>{g}</li>)}</ul>
+                </div>
+              )}
             </div>
           </div>
         )}
+
         {paper && (
-          <div className="panel grid gap-2 p-3 text-[0.9rem]">
-            <b>输出</b>
-            <label className="grid gap-0.5">卷头名称（可自定义版式标题）<input className="input" placeholder={paper.meta.title} value={school} onChange={(e) => setSchool(e.target.value)} /></label>
-            <select className="select" value={view} onChange={(e) => setView(e.target.value as typeof view)}>
-              <option value="paper">仅试卷</option><option value="both">试卷 + 答案解析页</option><option value="key">仅答案 + 解析</option>
-            </select>
-            <label className="flex items-center gap-1.5"><input type="checkbox" checked={seal} onChange={(e) => setSeal(e.target.checked)} />左侧密封线</label>
-            <button className="btn pri justify-center" onClick={() => window.print()}>打印 / 导出 PDF（A4）</button>
-            <button className="btn justify-center" onClick={() => { setExam({ start: Date.now(), picks: {}, submitted: false }); setLeft(paper.meta.minutes * 60); window.scrollTo({ top: 0 }); }}>在线考试模式（{paper.meta.minutes} 分钟）</button>
-            <div className="text-[0.78rem]" style={{ color: "var(--mut)" }}>在打印对话框选择“另存为 PDF”，建议勾选“背景图形”，页脚页码由浏览器按 CSS @page 生成。试卷版式为通用仿名校样式，题目均为来源可追溯的公开真题，并非某校原卷。</div>
+          <div className="panel">
+            <div className="panel-head"><b className="text-[0.95rem]">输出</b></div>
+            <div className="grid gap-3 p-4">
+              <label className="grid gap-1.5">
+                <span className="eyebrow">卷头名称</span>
+                <input className="input" placeholder={paper.meta.title} value={school} onChange={(e) => setSchool(e.target.value)} />
+              </label>
+              <label className="grid gap-1.5">
+                <span className="eyebrow">版本</span>
+                <select className="select" value={view} onChange={(e) => setView(e.target.value as typeof view)}>
+                  <option value="paper">仅试卷</option><option value="both">试卷 + 答案解析</option><option value="key">仅答案解析</option>
+                </select>
+              </label>
+              <label className="flex items-center gap-2 text-[0.86rem]" style={{ color: "var(--mut)" }}>
+                <input type="checkbox" checked={seal} onChange={(e) => setSeal(e.target.checked)} /> 左侧密封线
+              </label>
+              <button className="btn pri" onClick={() => window.print()}>打印 / 导出 PDF（A4）</button>
+              <button className="btn" onClick={() => { setExam({ start: Date.now(), picks: {}, submitted: false }); setLeft(paper.meta.minutes * 60); window.scrollTo({ top: 0 }); }}>
+                在线考试模式（{paper.meta.minutes} 分钟）
+              </button>
+              <p className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
+                打印时选择“另存为 PDF”，建议勾选“背景图形”。卷面为通用仿名校版式，题目均来自可追溯的公开真题，并非某校原卷。
+              </p>
+            </div>
           </div>
         )}
       </aside>
 
+      {/* ---------------- 主区 ---------------- */}
       <section className="min-w-0">
-        {!paper && <div className="panel p-12 text-center" style={{ color: "var(--mut)" }}>{loading ? <div className="skeleton mx-auto h-40 max-w-md" /> : "选择类型与范围后点击“生成试卷”。"}</div>}
+        {!paper && (
+          <div className="panel grid place-items-center gap-3 px-6 py-24 text-center">
+            {loading ? <div className="skeleton h-56 w-full max-w-xl" /> : (
+              <>
+                <span className="grid h-12 w-12 place-items-center rounded-[14px] text-[1.2rem]" style={{ background: "var(--bg3)", color: "var(--mut)" }}>▤</span>
+                <div className="text-[1rem] font-medium">还没有生成试卷</div>
+                <p className="max-w-sm text-[0.86rem] leading-relaxed" style={{ color: "var(--mut)" }}>
+                  选好类型与范围后点“生成试卷”。填空按大题呈现，每道大题含 5 个以上小问，可导出 A4 打印版。
+                </p>
+              </>
+            )}
+          </div>
+        )}
+
         {paper && exam && (
-          <div className="mx-auto max-w-[900px]">
-            <div className="panel sticky top-12 z-30 mb-3 flex flex-wrap items-center gap-2 p-2">
-              <b>{paper.meta.title}</b>
-              <span className={"chip " + (left < 300 && !exam.submitted ? "bad" : "ac")}>⏱ {exam.submitted ? "已交卷" : `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`}</span>
-              <span className="flex flex-wrap gap-1">{all.map((it, i) => (
-                <a key={it.q.id} href={"#q-" + it.q.id} className={"chip " + (exam.picks[it.q.id]?.length ? "ac" : "")}>{i + 1}</a>
-              ))}</span>
-              <span className="ml-auto flex gap-1">
+          <div className="mx-auto max-w-[940px]">
+            <div className="panel sticky top-[76px] z-30 mb-4 flex flex-wrap items-center gap-2 px-3 py-2.5">
+              <b className="text-[0.92rem]">{paper.meta.title}</b>
+              <span className={"chip " + (left < 300 && !exam.submitted ? "bad" : "ac")}>
+                ⏱ {exam.submitted ? "已交卷" : `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`}
+              </span>
+              <span className="flex max-w-full flex-wrap gap-1">
+                {all.map((it, i) => (
+                  <a key={it.q.id} href={"#q-" + it.q.id} className={"chip " + (exam.picks[it.q.id]?.length ? "ac" : "")} style={{ minWidth: 26, justifyContent: "center" }}>{i + 1}</a>
+                ))}
+              </span>
+              <span className="ml-auto flex gap-2">
                 {!exam.submitted && <button className="btn sm pri" onClick={submit}>交卷</button>}
                 <button className="btn sm" onClick={() => setExam(null)}>退出</button>
               </span>
             </div>
             {exam.submitted && (
-              <div className="panel mb-3 p-3">
-                <b>作答报告</b>：选择题 {gotObj.length}/{objective.length} 题正确，得分 {gotObj.reduce((a, i) => a + i.score, 0)}/{objective.reduce((a, i) => a + i.score, 0)} 分；
-                用时 {Math.round((Date.now() - exam.start) / 60000)} 分钟。填空、实验、计算等主观题请对照下方答案自评（逐题点“我答对了/答错了”会计入错题本与薄弱点统计）。
+              <div className="panel mb-4 p-4 text-[0.88rem] leading-relaxed">
+                <b>作答报告</b>：选择题 {gotObj.length}/{objective.length} 题正确，客观题得分 {gotObj.reduce((a, i) => a + i.score, 0)}/{objective.reduce((a, i) => a + i.score, 0)} 分；
+                用时 {Math.round((Date.now() - exam.start) / 60000)} 分钟。填空、实验、计算等主观题请对照下方答案自评，逐题点“我答对了 / 答错了”会计入错题本与薄弱点统计。
               </div>
             )}
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col gap-4">
               {all.map((it, i) => (
                 <Fragment key={it.q.id}>
-                  <QuestionCard q={it.q} no={i + 1} exam={!exam.submitted} examPick={exam.picks[it.q.id]} onExamPick={(k) => setExam({ ...exam, picks: { ...exam.picks, [it.q.id]: k } })}
+                  <QuestionCard q={it.q} no={i + 1} exam={!exam.submitted} lock={exam.submitted} examPick={exam.picks[it.q.id]} onExamPick={(k) => setExam({ ...exam, picks: { ...exam.picks, [it.q.id]: k } })}
                     revealed={exam.submitted ? rev[it.q.id] ?? true : false} onToggle={() => setRev((r) => ({ ...r, [it.q.id]: !(r[it.q.id] ?? true) }))} hideMeta={!exam.submitted} />
                 </Fragment>
               ))}
             </div>
           </div>
         )}
-        {paper && !exam && <Sheet paper={paper} view={view} seal={seal} title={sealTitle} />}
+
+        {paper && !exam && (
+          <>
+            <div className="noprint mb-3 flex flex-wrap items-center justify-between gap-2 text-[0.82rem]" style={{ color: "var(--mut)" }}>
+              <span>{paper.meta.title} · {paper.meta.total} 分 · {paper.meta.minutes} 分钟</span>
+              <span className="flex gap-2">
+                <button className="btn sm" onClick={() => window.print()}>打印</button>
+                <button className="btn sm" onClick={share}>{copied ? "链接已复制" : "复制链接"}</button>
+              </span>
+            </div>
+            <Sheet paper={paper} view={view} seal={seal} title={sealTitle} />
+          </>
+        )}
       </section>
     </div>
   );
@@ -170,18 +256,23 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
       {view !== "key" && (
         <>
           <h1>{title}</h1>
-          <div className="mt-1 text-center text-[10pt]">科目：物理　满分：{paper.meta.total} 分　时间：{paper.meta.minutes} 分钟</div>
-          <div className="mt-2 flex justify-between text-[10pt]"><span>学校：__________</span><span>班级：________</span><span>姓名：________</span><span>学号：______</span></div>
-          <div className="mt-2 text-[9.5pt]"><b>考生须知：</b>1. 全卷共 {n} 题，满分 {paper.meta.total} 分，考试时间 {paper.meta.minutes} 分钟。2. 答案一律写在答题位置，字迹工整。3. 计算题须写出必要的文字说明、公式和演算步骤。</div>
+          <div className="mt-2 text-center text-[10pt]">科目：物理　满分：{paper.meta.total} 分　时间：{paper.meta.minutes} 分钟</div>
+          <div className="mt-3 flex justify-between text-[10pt]"><span>学校：__________</span><span>班级：________</span><span>姓名：________</span><span>学号：______</span></div>
+          <div className="mt-3 text-[9.5pt] leading-relaxed">
+            <b>考生须知：</b>1. 全卷共 {n} 题，满分 {paper.meta.total} 分，考试时间 {paper.meta.minutes} 分钟。2. 答案一律写在答题位置，字迹工整。3. 计算题须写出必要的文字说明、公式和演算步骤。
+          </div>
           <table className="score-tbl">
             <thead><tr><th>题号</th>{paper.sections.map((s) => <th key={s.title}>{s.title.split("、")[0]}</th>)}<th>总分</th></tr></thead>
-            <tbody><tr><td>满分</td>{paper.sections.map((s) => <td key={s.title}>{s.items.reduce((a, i) => a + i.score, 0)}</td>)}<td>{paper.meta.total}</td></tr><tr><td>得分</td>{paper.sections.map((s) => <td key={s.title}>&nbsp;</td>)}<td></td></tr></tbody>
+            <tbody>
+              <tr><td>满分</td>{paper.sections.map((s) => <td key={s.title}>{s.items.reduce((a, i) => a + i.score, 0)}</td>)}<td>{paper.meta.total}</td></tr>
+              <tr><td>得分</td>{paper.sections.map((s) => <td key={s.title}>&nbsp;</td>)}<td></td></tr>
+            </tbody>
           </table>
           {paper.sections.map((s) => {
             const sum = s.items.reduce((a, i) => a + i.score, 0);
             const even = s.items.every((i) => i.score === s.items[0].score);
             const head = s.groups
-              ? `本大题共 ${s.groups.length} 小题（${s.blanks} 空），每空约 ${s.each} 分，共 ${sum} 分`
+              ? `本大题共 ${s.groups.length} 小题（${s.blanks} 空），每空约 ${(sum / (s.blanks || 1)).toFixed(1).replace(/\.0$/, "")} 分，共 ${sum} 分`
               : `本大题共 ${s.items.length} 小题，${even ? `每小题 ${s.each} 分，` : ""}共 ${sum} 分`;
             return (
               <div key={s.title}>
@@ -220,8 +311,9 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
         </>
       )}
       {view !== "paper" && (
-        <div className={view === "both" ? "pagebreak" : ""}>
-          <h1>{title} · 参考答案与解析</h1>
+        <>
+          {view === "both" && <div className="pagebreak" />}
+          <h1 className="mt-6">参考答案与解析</h1>
           {paper.sections.map((s) => (
             <div key={s.title}>
               <h2>{s.title}</h2>
@@ -230,7 +322,7 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
                   <span className="no">{g.no}.</span>
                   <div className="min-w-0 flex-1">
                     {g.items.map((it, i) => (
-                      <div key={it.q.id} className="mb-1">
+                      <div key={it.q.id} className="mb-2">
                         <div><b>（{i + 1}）答案：</b><Html html={it.q.choice_key ? it.q.choice_key : it.q.answer} /></div>
                         {it.q.analysis && <div className="text-[9pt]"><b>解析：</b><Html html={it.q.analysis} /></div>}
                       </div>
@@ -250,7 +342,7 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
               ))}
             </div>
           ))}
-        </div>
+        </>
       )}
     </div>
   );

@@ -39,7 +39,7 @@
         --accent-wash: rgba(9, 105, 218, 0.08);
         --success: #1a7f37;
         --warn: #9a6700;
-        --radius: 14px;
+        --radius: 16px;
         --radius-sm: 10px;
         --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
           "Microsoft YaHei", "Noto Sans SC", Helvetica, Arial, sans-serif;
@@ -128,10 +128,10 @@
       }
 
       .top-in {
-        max-width: 880px;
+        max-width: 920px;
         margin: 0 auto;
-        height: 52px;
-        padding: 0 20px;
+        height: 58px;
+        padding: 0 24px;
         display: flex;
         align-items: center;
         gap: 10px;
@@ -140,10 +140,10 @@
       .brand {
         display: inline-flex;
         align-items: center;
-        gap: 8px;
+        gap: 9px;
         text-decoration: none;
         font-weight: 600;
-        font-size: 14px;
+        font-size: 14.5px;
         letter-spacing: -0.005em;
         border-radius: 8px;
         padding: 3px 4px 3px 2px;
@@ -190,12 +190,12 @@
       }
 
       .btn {
-        height: 30px;
+        height: 32px;
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        padding: 0 10px;
-        border-radius: 8px;
+        padding: 0 12px;
+        border-radius: 9px;
         border: 1px solid var(--border);
         background: var(--canvas);
         color: var(--fg);
@@ -262,18 +262,18 @@
       /* ---------- 内容 ---------- */
       .wrap {
         width: 100%;
-        max-width: 880px;
+        max-width: 920px;
         margin: 0 auto;
-        padding: clamp(28px, 5vw, 44px) 20px 0;
+        padding: clamp(44px, 6vw, 68px) 24px 0;
         flex: 1;
       }
 
       h1 {
         margin: 0;
-        font-size: clamp(21px, 3.1vw, 26px);
-        font-weight: 650;
-        letter-spacing: -0.022em;
-        line-height: 1.35;
+        font-size: clamp(26px, 3.5vw, 33px);
+        font-weight: 660;
+        letter-spacing: -0.028em;
+        line-height: 1.28;
         text-wrap: balance;
         max-width: 22em;
       }
@@ -284,10 +284,10 @@
       }
 
       .lede {
-        margin: 8px 0 0;
-        max-width: 46em;
-        font-size: 13.5px;
-        line-height: 1.7;
+        margin: 14px 0 0;
+        max-width: 44em;
+        font-size: 15px;
+        line-height: 1.75;
         color: var(--fg-muted);
       }
 
@@ -303,7 +303,7 @@
 
       /* ---------- 站点面板 ---------- */
       .panel {
-        margin-top: clamp(22px, 3.4vw, 30px);
+        margin-top: clamp(30px, 4vw, 42px);
         border: 1px solid var(--border);
         border-radius: var(--radius);
         background: var(--canvas);
@@ -313,9 +313,9 @@
       .panel-head {
         display: flex;
         align-items: center;
-        gap: 8px;
-        min-height: 38px;
-        padding: 6px 14px;
+        gap: 10px;
+        min-height: 46px;
+        padding: 10px 20px;
         background: var(--inset);
         border-bottom: 1px solid var(--border);
       }
@@ -323,9 +323,10 @@
       .panel-head .title {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
-        font-size: 12.5px;
+        gap: 7px;
+        font-size: 13px;
         font-weight: 600;
+        letter-spacing: 0.01em;
         color: var(--fg);
       }
 
@@ -380,9 +381,9 @@
       }
 
       .search input {
-        width: 150px;
-        height: 26px;
-        padding: 0 8px 0 24px;
+        width: 168px;
+        height: 30px;
+        padding: 0 10px 0 26px;
         font: inherit;
         font-size: 12px;
         color: var(--fg);
@@ -398,7 +399,7 @@
       }
 
       .search input:focus {
-        width: 190px;
+        width: 216px;
         border-color: var(--accent);
         box-shadow: 0 0 0 3px var(--accent-wash);
       }
@@ -408,8 +409,8 @@
         position: relative;
         display: flex;
         align-items: flex-start;
-        gap: 12px;
-        padding: 14px 14px 14px 16px;
+        gap: 16px;
+        padding: 20px 18px 20px 22px;
         text-decoration: none;
         color: inherit;
         animation: fade 0.42s cubic-bezier(0.22, 0.68, 0.35, 1) backwards;
@@ -434,8 +435,8 @@
       }
 
       .row-icon {
-        width: 34px;
-        height: 34px;
+        width: 38px;
+        height: 38px;
         flex: none;
         display: grid;
         place-items: center;
@@ -466,9 +467,9 @@
         display: flex;
         align-items: center;
         flex-wrap: wrap;
-        gap: 7px;
-        font-size: 14px;
-        font-weight: 600;
+        gap: 8px;
+        font-size: 15px;
+        font-weight: 620;
         letter-spacing: -0.005em;
         line-height: 1.45;
       }
@@ -476,8 +477,8 @@
       .row-title .en {
         font-weight: 400;
         color: var(--fg-subtle);
-        font-size: 12px;
-        letter-spacing: 0.01em;
+        font-size: 12.5px;
+        letter-spacing: 0.02em;
       }
 
       .path {
@@ -529,9 +530,9 @@
       }
 
       .row-desc {
-        margin: 5px 0 0;
-        font-size: 12.5px;
-        line-height: 1.6;
+        margin: 8px 0 0;
+        font-size: 13.5px;
+        line-height: 1.68;
         color: var(--fg-muted);
         max-width: 58em;
       }
@@ -539,17 +540,17 @@
       .tags {
         display: flex;
         flex-wrap: wrap;
-        gap: 5px;
-        margin: 9px 0 0;
+        gap: 6px;
+        margin: 12px 0 0;
         padding: 0;
         list-style: none;
       }
 
       .tags li {
-        font-size: 11px;
-        line-height: 1.6;
+        font-size: 11.5px;
+        line-height: 1.9;
         color: var(--fg-muted);
-        padding: 0 7px;
+        padding: 0 9px;
         border: 1px solid var(--border-soft);
         border-radius: 999px;
         background: var(--canvas);
@@ -607,9 +608,9 @@
 
       .empty {
         display: none;
-        padding: 26px 16px;
+        padding: 40px 20px;
         text-align: center;
-        font-size: 12.5px;
+        font-size: 13px;
         color: var(--fg-subtle);
       }
 
@@ -619,10 +620,10 @@
 
       /* ---------- 页脚 ---------- */
       .foot {
-        max-width: 880px;
+        max-width: 920px;
         width: 100%;
         margin: 0 auto;
-        padding: 18px 20px 26px;
+        padding: 28px 24px 44px;
         display: flex;
         flex-wrap: wrap;
         align-items: center;
@@ -686,8 +687,8 @@
         .top-in,
         .wrap,
         .foot {
-          padding-left: 14px;
-          padding-right: 14px;
+          padding-left: 18px;
+          padding-right: 18px;
         }
         .panel-head {
           padding: 6px 12px;
@@ -696,12 +697,12 @@
           display: none;
         }
         .row {
-          padding: 12px 12px 12px 13px;
-          gap: 10px;
+          padding: 16px 14px 16px 16px;
+          gap: 12px;
         }
         .row-icon {
-          width: 30px;
-          height: 30px;
+          width: 32px;
+          height: 32px;
           border-radius: 9px;
         }
         .row-icon svg {
