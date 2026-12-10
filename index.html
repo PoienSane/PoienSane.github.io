@@ -38,6 +38,7 @@
         --accent-fg: #0969da;
         --accent-wash: rgba(9, 105, 218, 0.08);
         --success: #1a7f37;
+        --warn: #9a6700;
         --radius: 14px;
         --radius-sm: 10px;
         --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
@@ -58,6 +59,7 @@
         --accent-fg: #4493f8;
         --accent-wash: rgba(68, 147, 248, 0.12);
         --success: #3fb950;
+        --warn: #d29922;
       }
 
       @media (prefers-color-scheme: dark) {
@@ -74,6 +76,7 @@
           --accent-fg: #4493f8;
           --accent-wash: rgba(68, 147, 248, 0.12);
           --success: #3fb950;
+          --warn: #d29922;
         }
       }
 
@@ -506,6 +509,25 @@
         box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--success) 16%, transparent);
       }
 
+      .soon {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--fg-subtle);
+      }
+
+      .soon::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--warn);
+        opacity: 0.85;
+        box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--warn) 14%, transparent);
+      }
+
       .row-desc {
         margin: 5px 0 0;
         font-size: 12.5px;
@@ -809,7 +831,25 @@
             </span>
           </a>
 
-          <div class="row row--ghost" style="--i: 1">
+          <div class="row" style="--i: 1">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8" />
+                <ellipse cx="12" cy="12" rx="3.2" ry="8" />
+                <path d="M4.6 9.2h14.8M4.6 14.8h14.8" />
+              </svg>
+            </span>
+            <div class="row-main">
+              <div class="row-title">
+                物理题库 <span class="en">Physic</span>
+                <span class="path">/physic</span>
+                <span class="soon">筹备中</span>
+              </div>
+              <p class="row-desc">初中物理真题库：多维筛选、随机刷题、智能组卷、A4 试卷打印。</p>
+            </div>
+          </div>
+
+          <div class="row row--ghost" style="--i: 2">
             <span class="row-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
                 <path d="M12 6v12M6 12h12" />
