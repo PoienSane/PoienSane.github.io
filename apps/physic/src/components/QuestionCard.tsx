@@ -112,6 +112,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
         </div>
       )}
 
+      {hideMeta && no !== undefined && <div className="exam-number">第 {no} 题</div>}
       <Html html={q.stem} />
 
       {isChoice && (

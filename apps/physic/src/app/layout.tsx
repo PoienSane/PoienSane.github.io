@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "katex/dist/katex.min.css";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/noto-sans-sc";
 import "./globals.css";
 import Shell from "@/components/Shell";
 
