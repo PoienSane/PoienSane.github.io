@@ -103,7 +103,9 @@ export default function PaperPage() {
               <div>题型：{Object.entries(paper.report.byType).map(([k, v]) => `${k}${v}`).join(" / ")}</div>
               <div>板块：{Object.entries(paper.report.byDomain).map(([k, v]) => `${k}${v}`).join(" / ")}</div>
               <div>难度档：{Object.entries(paper.report.byLevel).sort().map(([k, v]) => `${k}×${v}`).join(" ")}（均值 {paper.report.avgDifficulty}）</div>
-              <div>重复题：{paper.report.duplicates}（含近似重复过滤）</div>
+              <div>卷面结构：{paper.report.structure}</div>
+              <div>知识点覆盖：单元 {paper.report.coverage.units}/{paper.report.coverage.unitTotal}，专题 {paper.report.coverage.topics}/{paper.report.coverage.topicTotal}</div>
+              <div>近似重复已过滤：{paper.report.duplicates} 处</div>
               {paper.report.gaps.length > 0 && <div className="rounded-md p-2" style={{ background: "var(--warn-bg)", color: "var(--warn)" }}><b>缺口提示：</b><ul className="list-disc pl-4">{paper.report.gaps.map((g) => <li key={g}>{g}</li>)}</ul>题库在该范围内题量不足，已如实留空，不做凑数。</div>}
             </div>
           </div>
@@ -130,8 +132,8 @@ export default function PaperPage() {
             <div className="panel sticky top-12 z-30 mb-3 flex flex-wrap items-center gap-2 p-2">
               <b>{paper.meta.title}</b>
               <span className={"chip " + (left < 300 && !exam.submitted ? "bad" : "ac")}>⏱ {exam.submitted ? "已交卷" : `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`}</span>
-              <span className="flex flex-wrap gap-1">{all.map((it) => (
-                <a key={it.q.id} href={"#q-" + it.q.id} className={"chip " + (exam.picks[it.q.id]?.length ? "ac" : "")}>{it.no}</a>
+              <span className="flex flex-wrap gap-1">{all.map((it, i) => (
+                <a key={it.q.id} href={"#q-" + it.q.id} className={"chip " + (exam.picks[it.q.id]?.length ? "ac" : "")}>{i + 1}</a>
               ))}</span>
               <span className="ml-auto flex gap-1">
                 {!exam.submitted && <button className="btn sm pri" onClick={submit}>交卷</button>}
@@ -145,9 +147,9 @@ export default function PaperPage() {
               </div>
             )}
             <div className="flex flex-col gap-2">
-              {all.map((it) => (
+              {all.map((it, i) => (
                 <Fragment key={it.q.id}>
-                  <QuestionCard q={it.q} no={it.no} exam={!exam.submitted} examPick={exam.picks[it.q.id]} onExamPick={(k) => setExam({ ...exam, picks: { ...exam.picks, [it.q.id]: k } })}
+                  <QuestionCard q={it.q} no={i + 1} exam={!exam.submitted} examPick={exam.picks[it.q.id]} onExamPick={(k) => setExam({ ...exam, picks: { ...exam.picks, [it.q.id]: k } })}
                     revealed={exam.submitted ? rev[it.q.id] ?? true : false} onToggle={() => setRev((r) => ({ ...r, [it.q.id]: !(r[it.q.id] ?? true) }))} hideMeta={!exam.submitted} />
                 </Fragment>
               ))}
@@ -161,7 +163,7 @@ export default function PaperPage() {
 }
 
 function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper" | "key" | "both"; seal: boolean; title: string }) {
-  const n = paper.sections.reduce((a, s) => a + s.items.length, 0);
+  const n = paper.sections.reduce((a, s) => a + (s.groups ? s.groups.length : s.items.length), 0);
   return (
     <div className="sheet">
       {seal && <div className="sealline"><span>密　封　线　内　不　要　答　题</span></div>}
@@ -178,10 +180,27 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
           {paper.sections.map((s) => {
             const sum = s.items.reduce((a, i) => a + i.score, 0);
             const even = s.items.every((i) => i.score === s.items[0].score);
+            const head = s.groups
+              ? `本大题共 ${s.groups.length} 小题（${s.blanks} 空），每空约 ${s.each} 分，共 ${sum} 分`
+              : `本大题共 ${s.items.length} 小题，${even ? `每小题 ${s.each} 分，` : ""}共 ${sum} 分`;
             return (
               <div key={s.title}>
-                <h2>{s.title}（本大题共 {s.items.length} 小题，{even ? `每小题 ${s.each} 分，` : ""}共 {sum} 分）</h2>
-                {s.items.map((it) => (
+                <h2>{s.title}（{head}）</h2>
+                {s.groups?.map((g) => (
+                  <div key={g.no} className="pq long">
+                    <span className="no">{g.no}.</span>
+                    <div className="min-w-0 flex-1">
+                      {g.items.map((it, i) => (
+                        <div key={it.q.id} className="flex gap-1.5">
+                          <span className="whitespace-nowrap">（{i + 1}）</span>
+                          <div className="min-w-0 flex-1"><Html html={it.q.stem} /></div>
+                        </div>
+                      ))}
+                    </div>
+                    <span className="whitespace-nowrap text-[9pt]">（{g.score}分）</span>
+                  </div>
+                ))}
+                {!s.groups && s.items.map((it) => (
                   <div key={it.q.id} className={"pq " + (s.type === "计算" || s.type === "实验探究" || s.type === "综合分析" ? "long" : "")}>
                     <span className="no">{it.no}.</span>
                     <div className="min-w-0 flex-1">
@@ -206,7 +225,20 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
           {paper.sections.map((s) => (
             <div key={s.title}>
               <h2>{s.title}</h2>
-              {s.items.map((it) => (
+              {s.groups?.map((g) => (
+                <div key={g.no} className="pq long">
+                  <span className="no">{g.no}.</span>
+                  <div className="min-w-0 flex-1">
+                    {g.items.map((it, i) => (
+                      <div key={it.q.id} className="mb-1">
+                        <div><b>（{i + 1}）答案：</b><Html html={it.q.choice_key ? it.q.choice_key : it.q.answer} /></div>
+                        {it.q.analysis && <div className="text-[9pt]"><b>解析：</b><Html html={it.q.analysis} /></div>}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+              {!s.groups && s.items.map((it) => (
                 <div key={it.q.id} className="pq long">
                   <span className="no">{it.no}.</span>
                   <div className="min-w-0 flex-1">
