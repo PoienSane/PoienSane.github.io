@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
 import { clearAll, exportJSON, importJSON, toggleMastered, useStore } from "@/lib/store";
-import { apiGet } from "@/lib/api";
+import { loadBank } from "@/lib/data";
 
 export default function WrongPage() {
   const st = useStore();
@@ -20,9 +20,9 @@ export default function WrongPage() {
   useEffect(() => {
     if (!wrongIds.length) { setItems([]); return; }
     setLoading(true);
-    apiGet("/api/questions?limit=100&ids=" + wrongIds.slice(0, 100).join(","))
+    loadBank()
       .then((res) => {
-        const m = new Map(((res as { items: Q[] }).items).map((q) => [q.id, q]));
+        const m = new Map(res.map((q) => [q.id, q]));
         setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
       })
       .catch(() => setItems([]))
@@ -63,7 +63,7 @@ export default function WrongPage() {
           <button className="btn sm" onClick={() => file.current?.click()}>导入备份</button>
           <input ref={file} type="file" accept="application/json" hidden onChange={async (e) => {
             const f = e.target.files?.[0];
-            if (f) { try { importJSON(await f.text()); } catch { alert("备份文件无法解析"); } }
+            if (f && confirm("导入备份会覆盖当前本地学习数据，建议先导出备份。确定继续？")) { try { importJSON(await f.text()); } catch { alert("备份文件无法解析"); } }
             e.target.value = "";
           }} />
           <button className="btn sm" onClick={() => window.print()}>导出错题 PDF</button>
@@ -72,7 +72,7 @@ export default function WrongPage() {
       </header>
 
       <div className="noprint grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {([["已做", recs.length, ""], ["正确率", acc + "%", ""], ["待巩固错题", wrongIds.length, "bad"], ["收藏", st.fav.length, "ac"]] as const).map(([k, v, tone]) => (
+        {([["已做", recs.length, ""], ["最近作答正确率", acc + "%", ""], ["待巩固错题", wrongIds.length, "bad"], ["收藏", st.fav.length, "ac"]] as const).map(([k, v, tone]) => (
           <div key={k} className={"panel flex flex-col gap-1 px-5 py-4"}>
             <span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>{k}</span>
             <span className="text-[1.7rem] font-semibold leading-none tracking-[-0.02em] tabular-nums" style={{ color: tone === "bad" ? "var(--bad)" : tone === "ac" ? "var(--ac)" : "var(--fg)" }}>{v}</span>
@@ -82,7 +82,7 @@ export default function WrongPage() {
 
       <div className="noprint grid gap-4 lg:grid-cols-2">
         <section className="panel">
-          <div className="panel-head"><b className="text-[0.95rem]">各单元得分率</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>按作答次数排序</span></div>
+          <div className="panel-head"><b className="text-[0.95rem]">各单元最近作答正确率</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>按题目数排序</span></div>
           <div className="grid gap-3 p-4">
             {byUnit.length === 0 && (
               <div className="py-6 text-center text-[0.86rem]" style={{ color: "var(--mut)" }}>
@@ -123,7 +123,7 @@ export default function WrongPage() {
 
       <header className="flex items-baseline justify-between gap-3">
         <h2 className="text-[1.1rem] font-semibold">错题列表</h2>
-        <span className="text-[0.82rem]" style={{ color: "var(--subtle)" }}>{wrongIds.length} 题{wrongIds.length > 100 ? " · 仅展示最近 100 题" : ""}</span>
+        <span className="text-[0.82rem]" style={{ color: "var(--subtle)" }}>{wrongIds.length} 题</span>
       </header>
 
       <div className="flex flex-col gap-4">

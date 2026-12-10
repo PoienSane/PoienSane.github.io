@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
+import renderMathInElement from "katex/contrib/auto-render";
 import type { Q } from "@/lib/types";
 import { blankEqual, choiceEqual } from "@/lib/grade";
 import { record, setNote, toggleFav, toggleMastered, useStore } from "@/lib/store";
@@ -8,7 +9,14 @@ export const LV = ["", "L1", "L2 中档偏基础", "L3 中档", "L4 较难", "L5
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
 
 export function Html({ html, className = "" }: { html: string; className?: string }) {
-  return <div className={"qc " + className} dangerouslySetInnerHTML={{ __html: html }} />;
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (ref.current) renderMathInElement(ref.current, { delimiters: [
+      { left: "$$", right: "$$", display: true }, { left: "\\[", right: "\\]", display: true },
+      { left: "\\(", right: "\\)", display: false }, { left: "$", right: "$", display: false },
+    ], throwOnError: false, trust: false });
+  }, [html]);
+  return <div ref={ref} className={"qc " + className} dangerouslySetInnerHTML={{ __html: html }} />;
 }
 export function Dots({ lv }: { lv: number }) {
   return (
@@ -32,10 +40,11 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
   const [blanks, setBlanks] = useState<string[]>([]);
   const [blankRes, setBlankRes] = useState<boolean[] | null>(null);
   const t0 = useRef(Date.now());
+  const undoRecord = useRef<null | (() => boolean)>(null);
   const isChoice = q.options.length > 0;
   const multi = q.type === "多选";
   const fav = st.fav.includes(q.id), mastered = st.mastered.includes(q.id);
-  const done = (c: boolean) => { setJudged(c); record(q, c, Date.now() - t0.current); onDone?.(c); };
+  const done = (c: boolean) => { setJudged(c); undoRecord.current = record(q, c, Date.now() - t0.current); onDone?.(c); };
 
   const layout = useMemo(() => {
     const lens = q.options.map((o) => strip(o.html).trim().length);
@@ -144,6 +153,10 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
 
       {!exam && (
         <div className="mt-4 flex flex-wrap items-center gap-2">
+          {judged !== null && <button className="btn sm" onClick={() => {
+            if (undoRecord.current?.()) { setJudged(null); setPicked([]); setBlankRes(null); undoRecord.current = null; }
+            else alert("记录已在其他操作中更新，无法撤销。");
+          }}>撤销本次判定</button>}
           <button className="btn sm" onClick={onToggle} aria-expanded={revealed}>
             {revealed ? "收起答案解析" : "答案 / 解析"} <span className="kbd max-sm:hidden">Space</span>
           </button>

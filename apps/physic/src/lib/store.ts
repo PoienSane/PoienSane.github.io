@@ -42,10 +42,19 @@ export function useStore(): Store {
     () => empty,
   );
 }
-export function record(q: Q, correct: boolean, ms?: number) {
+export function record(q: Q, correct: boolean, ms?: number): () => boolean {
   load();
   const prev = state.rec[q.id];
   emit({ ...state, rec: { ...state.rec, [q.id]: { r: correct ? 1 : 0, t: Date.now(), topics: q.tags.topic_tags.slice(0, 3), unit: q.unit_name, lv: q.difficulty, type: q.type, n: (prev?.n ?? 0) + 1, ms } } });
+  const saved = state.rec[q.id];
+  return () => {
+    load();
+    if (state.rec[q.id] !== saved) return false;
+    const rec = { ...state.rec };
+    if (prev) rec[q.id] = prev; else delete rec[q.id];
+    emit({ ...state, rec });
+    return true;
+  };
 }
 const flip = (arr: string[], id: string) => (arr.includes(id) ? arr.filter((x) => x !== id) : [...arr, id]);
 export const toggleFav = (id: string) => { load(); emit({ ...state, fav: flip(state.fav, id) }); };
