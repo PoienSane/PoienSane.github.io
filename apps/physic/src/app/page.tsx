@@ -21,7 +21,7 @@ function qs(f: F, extra: Record<string, string | number> = {}, ids?: string[]) {
   if (f.img) p.set("img", f.img);
   if (f.q) p.set("q", f.q);
   if (f.src) p.set("hasSource", "1");
-  if (ids) p.set("ids", ids.length ? ids.slice(0, 300).join(",") : "none");
+  if (ids) p.set("ids", ids.length ? ids.join(",") : "none");
   Object.entries(extra).forEach(([k, v]) => p.set(k, String(v)));
   return p.toString();
 }
@@ -89,6 +89,8 @@ export default function Page() {
   const [pi, setPi] = useState(0);
   const [qtext, setQtext] = useState("");
   const [sideOpen, setSideOpen] = useState(false);
+  const [searchMode, setSearchMode] = useState<"exact" | "approximate">("exact");
+  const [loadError, setLoadError] = useState(false);
   const loadingRef = useRef(false);
   const requestRef = useRef(0);
   const sentinel = useRef<HTMLDivElement>(null);
@@ -99,6 +101,8 @@ export default function Page() {
     return undefined;
   }, [flag, st.fav, st.rec, st.mastered]);
   const idsKey = ids?.join(",");
+  const excluded = useMemo(() => hideDone ? Object.keys(st.rec) : [], [hideDone, st.rec]);
+  const excludeKey = excluded.join(",");
 
   useEffect(() => { apiGet("/api/meta").then((m) => setMeta(m as Meta)); }, []);
   useEffect(() => {
@@ -109,15 +113,16 @@ export default function Page() {
   }, []);
   useEffect(() => { const t = setTimeout(() => setF((x) => (x.q === qtext ? x : { ...x, q: qtext })), 250); return () => clearTimeout(t); }, [qtext]);
 
-  const key = qs(f, {}, ids) + "|" + mode + "|" + seed;
+  const key = qs(f, {}, ids) + "|" + mode + "|" + seed + "|" + excludeKey;
   const fetchPage = useCallback(async (offset: number, reset: boolean) => {
     if (loadingRef.current) return;
     loadingRef.current = true; setLoading(true);
     const request = ++requestRef.current;
     try {
       const lim = mode === "practice" ? 1 : 20;
-      const r = await apiGet("/api/questions?" + qs(f, { limit: lim, offset, ...(mode === "practice" ? { seed } : {}) }, ids)) as { total: number; items: Q[] };
+      const r = await apiGet("/api/questions?" + qs(f, { limit: lim, offset, ...(excluded.length ? { excludeIds: excludeKey } : {}), ...(mode === "practice" ? { seed } : {}) }, ids)) as { total: number; items: Q[]; searchMode: "exact" | "approximate" };
       if (request !== requestRef.current) return;
+      setLoadError(false); setSearchMode(r.searchMode);
       setTotal(r.total);
       setItems((p) => {
         if (reset) return r.items;
@@ -126,12 +131,12 @@ export default function Page() {
         return [...p, ...r.items.filter((x) => !seen.has(x.id))];
       });
       if (reset) setCur(0);
-    } finally { if (request === requestRef.current) { loadingRef.current = false; setLoading(false); } }
-  }, [f, ids, mode, seed]);
+    } catch { if (request === requestRef.current) setLoadError(true); } finally { if (request === requestRef.current) { loadingRef.current = false; setLoading(false); } }
+  }, [f, ids, mode, seed, excluded, excludeKey]);
   // 条件变化（筛选 / 搜索 / 模式 / 种子）时回到第一题，避免页码与内容错位
   // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => { loadingRef.current = false; setItems([]); setPi(0); fetchPage(0, true); }, [key, idsKey]);
-  useEffect(() => { if (mode === "practice" && pi > 0) { loadingRef.current = false; fetchPage(pi, true); } /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [pi]);
+  useEffect(() => { if (mode === "practice") { loadingRef.current = false; fetchPage(pi, true); } /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [pi]);
   useEffect(() => {
     if (mode !== "list" || !sentinel.current) return;
     const io = new IntersectionObserver((e) => { if (e[0].isIntersecting && items.length < total && !loadingRef.current) fetchPage(items.length, false); }, { rootMargin: "600px" });
@@ -139,7 +144,7 @@ export default function Page() {
     return () => io.disconnect();
   }, [items.length, total, mode, fetchPage]);
 
-  const shown = useMemo(() => (hideDone ? items.filter((q) => !st.rec[q.id]) : items), [items, hideDone, st.rec]);
+  const shown = items;
   useEffect(() => {
     if (cur > 0 && cur >= shown.length) setCur(Math.max(0, shown.length - 1));
   }, [shown.length, cur]);
@@ -178,7 +183,7 @@ export default function Page() {
   return (
     <div className="workspace">
       <div className="workspace-heading noprint">
-        <div className="workspace-title"><div className="workspace-kicker"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 题库</div><h1>找到下一道好题<span>。</span></h1><p>筛选、练习与复盘，让每一次学习都有迹可循。</p></div>
+        <div className="workspace-title"><div className="workspace-kicker"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 题库</div><h1>找到下一道好题</h1><p>筛选、练习与复盘，让每一次学习都有迹可循。</p></div>
         <div className="workspace-overview" aria-label="题库与学习概览">
           <div><span>题库收录</span><strong>{meta ? meta.total.toLocaleString() : "—"}</strong><small>道题目</small></div>
           <div><span>已练题目</span><strong>{Object.keys(st.rec).length}</strong><small>道 · 本机记录</small></div>
@@ -272,8 +277,8 @@ export default function Page() {
               <select className="select" value={dens} onChange={(e) => setDens(e.target.value as typeof dens)} aria-label="卡片密度" style={{ height: 32 }}>
                 <option value="compact">紧凑</option><option value="std">标准</option><option value="roomy">宽松</option>
               </select>
-              <button className="btn sm" onClick={() => { const all = shown.every((q) => rev[q.id]); setRev(Object.fromEntries(shown.map((q) => [q.id, !all]))); }}>
-                展开答案
+              <button className="btn sm" onClick={() => { const all = shown.every((q) => rev[q.id]); setRev(prev => ({ ...prev, ...Object.fromEntries(shown.map((q) => [q.id, !all])) })); }}>
+                {shown.length > 0 && shown.every(q => rev[q.id]) ? "收起答案" : "展开答案"}
               </button>
             </>
           )}
@@ -297,6 +302,8 @@ export default function Page() {
           <button className={flag === "wrong" ? "selected" : ""} onClick={() => setFlag(flag === "wrong" ? "" : "wrong")} aria-pressed={flag === "wrong"}>◈ 待巩固 <span>{Object.entries(st.rec).filter(([id, r]) => !r.r && !st.mastered.includes(id)).length}</span></button>
           <Link className="quick-paper" href="/paper">▧ 智能组卷 <span>↗</span></Link>
         </div>
+        {searchMode === "approximate" && f.q && <div className="search-note noprint">没有完全匹配的结果，以下为文字相近的题目，请核对题意。</div>}
+        {loadError && <div className="search-note noprint" role="alert">题库加载失败，请刷新页面重试。</div>}
         {mode === "practice" ? (
           <div className="mx-auto max-w-[860px]">
             <div className="noprint mb-3 flex flex-wrap items-center justify-between gap-2 text-[0.84rem]" style={{ color: "var(--mut)" }}>

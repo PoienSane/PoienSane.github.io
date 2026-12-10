@@ -45,7 +45,7 @@ export async function readStats(): Promise<Record<string, unknown> | null> {
 
 export interface Filter {
   grade?: string[]; type?: string[]; level?: string[]; domain?: string[]; unit?: string[]; topic?: string[]; method?: string[]; scene?: string[];
-  year?: string[]; region?: string[]; examType?: string[]; img?: string; q?: string; ids?: string[]; hasSource?: string;
+  year?: string[]; region?: string[]; examType?: string[]; img?: string; q?: string; ids?: string[]; excludeIds?: string[]; hasSource?: string;
 }
 const L = (s?: string | null) => (s ? s.split(",").filter(Boolean) : undefined);
 
@@ -54,7 +54,7 @@ export function parseFilter(sp: URLSearchParams): Filter {
     grade: L(sp.get("grade")), type: L(sp.get("type")), level: L(sp.get("level")), domain: L(sp.get("domain")), unit: L(sp.get("unit")),
     topic: L(sp.get("topic")), method: L(sp.get("method")), scene: L(sp.get("scene")), year: L(sp.get("year")), region: L(sp.get("region")),
     examType: L(sp.get("examType")), img: sp.get("img") ?? undefined, q: sp.get("q")?.trim() || undefined, ids: L(sp.get("ids")),
-    hasSource: sp.get("hasSource") ?? undefined,
+    excludeIds: L(sp.get("excludeIds")), hasSource: sp.get("hasSource") ?? undefined,
   };
 }
 
@@ -64,16 +64,17 @@ const searchCache = new WeakMap<Q, string>();
 function searchText(q: Q): string {
   let text = searchCache.get(q);
   if (text === undefined) {
-    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.unit_name ?? "", q.tags.topic_tags.join(" ")].join(" "));
+    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.unit_name ?? "", q.grade, q.type, q.source.site, q.source.region ?? "", String(q.source.year ?? ""), q.source.exam_type ?? "", q.tags.topic_tags.join(" "), q.tags.method_tags.join(" "), q.tags.scene_tags.join(" ")].join(" "));
     searchCache.set(q, text);
   }
   return text;
 }
+const SYNONYMS = [["电压表", "伏特表"], ["电流表", "安培表"], ["小灯泡", "灯泡"], ["滑动变阻器", "滑动电阻器"]];
 function searchScore(query: string, q: Q): number {
   const words = query.trim().split(/\s+/).map(normalizeSearch).filter(Boolean).slice(0, 8);
   if (!words.length) return 1;
   const text = searchText(q);
-  if (!words.every(w => text.includes(w))) return 0;
+  if (!words.every(w => text.includes(w) || (SYNONYMS.find(group => group.includes(w)) ?? []).some(alias => text.includes(alias)))) return 0;
   const phrase = normalizeSearch(query);
   return 1 + (text.includes(phrase) ? 10 : 0) + (normalizeSearch(q.id).includes(phrase) ? 50 : 0)
     + words.filter(w => normalizeSearch(q.tags.topic_tags.join(" ") + (q.unit_name ?? "")).includes(w)).length * 3;
@@ -97,7 +98,7 @@ function matches(f: Filter, q: Q): boolean {
   if (f.ids) {
     if (!f.ids.includes(q.id)) return false;
   }
-  if (f.q && !searchScore(f.q, q)) return false;
+  if (f.excludeIds?.includes(q.id)) return false;
   return true;
 }
 
@@ -116,15 +117,30 @@ export async function listQuestions(
   opts: { limit: number; offset: number; seed?: string; stripAnswers?: boolean },
 ) {
   const all = await loadBank();
-  const filtered = all.filter((q) => matches(f, q));
+  // 把题目 ID 集合预处理，避免大量收藏或错题导致逐题线性查找。
+  const included = f.ids && new Set(f.ids), excluded = f.excludeIds && new Set(f.excludeIds);
+  const rest = { ...f, ids: undefined, excludeIds: undefined };
+  const filtered = all.filter(q => (!included || included.has(q.id)) && (!excluded || !excluded.has(q.id)) && matches(rest, q));
+  let searchMode: "exact" | "approximate" = "exact";
+  let scored = filtered.map(q => ({ q, score: f.q ? searchScore(f.q, q) : 1 }));
+  if (f.q) {
+    let matched = scored.filter(x => x.score > 0);
+    // 整句无结果时才尝试连续中文双字片段；不混入精确结果，明确标注近似。
+    const query = normalizeSearch(f.q);
+    if (!matched.length && !/\s/.test(f.q) && /^[\u4e00-\u9fff]{4,32}$/.test(query)) {
+      const grams = [...new Set(Array.from({ length: query.length - 1 }, (_, i) => query.slice(i, i + 2)))];
+      matched = filtered.map(q => ({ q, score: grams.reduce((n, g) => n + (searchText(q).includes(g) ? 1 : 0), 0) }))
+        .filter(x => x.score >= Math.max(2, Math.ceil(grams.length * 0.75)));
+      if (matched.length) searchMode = "approximate";
+    }
+    scored = matched;
+  }
   const ordered = opts.seed
-    ? filtered
-        .map((q) => ({ q, h: hash32(opts.seed + q.id) }))
-        .sort((a, b) => a.h - b.h || (a.q.id < b.q.id ? -1 : 1))
-        .map((x) => x.q)
-    : [...filtered].sort((a, b) => (f.q ? searchScore(f.q, b) - searchScore(f.q, a) : 0) || (a.id < b.id ? -1 : 1));
-  const items = ordered.slice(opts.offset, opts.offset + opts.limit);
-  return { total: filtered.length, items: opts.stripAnswers ? items.map(stripAns) : items };
+    ? scored.map(x => ({ ...x, h: hash32(opts.seed + x.q.id) }))
+        .sort((a, b) => a.h - b.h || a.q.id.localeCompare(b.q.id))
+    : scored.sort((a, b) => b.score - a.score || a.q.id.localeCompare(b.q.id));
+  const items = ordered.slice(opts.offset, opts.offset + opts.limit).map(x => x.q);
+  return { total: scored.length, items: opts.stripAnswers ? items.map(stripAns) : items, searchMode };
 }
 
 export function stripAns(q: Q): Q {

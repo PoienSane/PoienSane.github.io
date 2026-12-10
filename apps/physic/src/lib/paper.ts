@@ -114,7 +114,7 @@ const DIFF_TARGET: Record<string, number> = { easy: 0.6, mid: 0.3, hard: 0.1 };
 const clsOf = (d: number) => (d <= 2 ? "easy" : d === 3 ? "mid" : "hard");
 
 function hamming(a: string | null, b: string | null) {
-  if (!a || !b) return 99;
+  if (!a || !b || !/^[0-9a-f]{16}$/i.test(a) || !/^[0-9a-f]{16}$/i.test(b)) return 99;
   let h = 0;
   for (let i = 0; i < 16; i += 8) {
     let x = (parseInt(a.slice(i, i + 8), 16) ^ parseInt(b.slice(i, i + 8), 16)) >>> 0;
@@ -269,6 +269,9 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
       const cur = (domainHits.get(r.domain) ?? 0) / Math.max(1, chosen.length);
       s += 6 * Math.max(0, target - cur);
     }
+    // 同等条件下优先可阅读、低复核风险的题；缺图不会被冒充成完整题。
+    if (r.q.quality_flags.some(f => f.startsWith("needs_review"))) s *= 0.6;
+    if ([r.q.stem, ...r.q.options.map(o => o.html)].some(h => h.includes("img-ph"))) s *= 0.75;
     // 同一大题内别扎堆同一单元
     s -= 0.9 * (sectionUnitHits.get(r.unit_name ?? "") ?? 0);
     return Math.max(0.05, s);
@@ -409,6 +412,8 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   /* ---------------- 报告 ---------------- */
 
   for (const b of built) gaps.push(...b.gaps);
+  const missingFigures = chosen.filter(r => [r.q.stem, ...r.q.options.map(o => o.html)].some(h => h.includes("img-ph"))).length;
+  if (missingFigures) gaps.push(`${missingFigures} 题的题干或选项缺图，请补齐并人工检查后再使用试卷`);
   const total = sections.reduce((a, s) => a + s.items.reduce((x, i) => x + i.score, 0), 0);
 
   const byType: Record<string, number> = {};

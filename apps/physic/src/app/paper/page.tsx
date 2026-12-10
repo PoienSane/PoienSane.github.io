@@ -79,7 +79,7 @@ export default function PaperPage() {
 
   return (
     <div className="paper-workspace">
-      <div className="section-heading noprint"><div><div className="workspace-kicker"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 组卷</div><h1>组建一份试卷<span>。</span></h1><p>选择范围与蓝图，生成可打印的练习卷。</p></div><span className="section-badge">▧ &nbsp; A4 打印 · 在线考试</span></div>
+      <div className="section-heading noprint"><div><div className="workspace-kicker"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 组卷</div><h1>组建一份试卷</h1><p>选择范围与蓝图，生成可打印的练习卷。</p></div><span className="section-badge">▧ &nbsp; A4 打印 · 在线考试</span></div>
       <div className="grid items-start gap-4 lg:grid-cols-[300px_minmax(0,1fr)]">
       {/* ---------------- 参数栏 ---------------- */}
       <aside className="noprint flex h-fit flex-col gap-4 lg:sticky lg:top-[76px] lg:max-h-[calc(100vh-104px)] lg:overflow-y-auto thin-scroll">

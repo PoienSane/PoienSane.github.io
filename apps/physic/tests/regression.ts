@@ -16,6 +16,7 @@ async function main() {
     assert.equal(choices.length, 12);
     assert.deepEqual(p.sections.map(s => s.items.length), [12, 2, 3, 2, 2]);
     assert.equal(p.meta.total, 100);
+    if (p.sections.some(s => s.items.some(i => i.q.stem.includes('img-ph')))) assert(p.report.gaps.some(g => g.includes('缺图')));
     const [_, drawings, blanks, calculations, experiments] = p.sections;
     assert(drawings.items.every(i => i.q.subs <= 1 && !/[①②③④⑤⑴⑵⑶]|[（(][1-9][）)]/.test(i.q.stem.replace(/<[^>]*>/g, ''))));
     assert(blanks.items.every(i => i.q.type === '填空' && (i.q.stem.match(/_{2,}|＿{2,}/g) ?? []).length >= 2));
@@ -37,6 +38,14 @@ async function main() {
   assert(a.total > 0);
   const scoped = await listQuestions({ q: '小灯泡 滑动变阻器', ids: ['q_626e124735'] }, { limit: 20, offset: 0 });
   assert.equal(scoped.total, 1);
+  const many = bank.slice(0, 400).map(q => q.id);
+  assert.equal((await listQuestions({ ids: many }, { limit: 20, offset: 0 })).total, 400);
+  assert.equal((await listQuestions({ excludeIds: many }, { limit: 20, offset: 0 })).total, bank.length - 400);
+  const close = await listQuestions({ q: '利用图甲测小灯泡的电压', ids: ['q_626e124735'] }, { limit: 20, offset: 0 });
+  assert.equal(close.searchMode, 'approximate'); assert.equal(close.items[0].id, 'q_626e124735');
+  const exact = await listQuestions({ q: '利用图甲测小灯泡的电阻', ids: ['q_626e124735'] }, { limit: 20, offset: 0 });
+  assert.equal(exact.searchMode, 'exact');
+  assert((await listQuestions({ q: '电压表' }, { limit: 20, offset: 0 })).total > 0);
   const b = await listQuestions({ q: 'q_626e124735' }, { limit: 20, offset: 0 });
   assert.equal(b.items[0].id, 'q_626e124735');
   console.log('题型纠正、30 个种子组卷、关键词与题号搜索通过');

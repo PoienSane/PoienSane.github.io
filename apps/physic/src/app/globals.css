@@ -536,3 +536,15 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
   .exam-number { color: var(--ac); font-size: .78rem; font-weight: 700; margin-bottom: 6px; }
   @media (max-width: 760px) { .blueprint-preview { padding: 15px; } .blueprint-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } .blueprint-item { padding: 9px 11px; } .blueprint-number { margin-bottom: 2px; } }
 }
+/* 题目正文使用站点自带字体；KaTeX 的数学字形保留其专用字体。 */
+.qc { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; font-weight: 400; letter-spacing: .005em; line-height: 1.62; }
+.sheet .qc { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; font-weight: 400; line-height: 1.58; }
+.qc .katex, .qc .katex * { letter-spacing: normal; }
+@media screen {
+  .card { padding: 14px 16px; }
+  .qc p { margin: .22em 0; }
+  .opts { gap: 5px 8px; margin-top: 8px; }
+  .opt { padding: 6px 9px; }
+  .ans { margin-top: 10px; }
+  .search-note { margin: 0 0 10px; padding: 8px 11px; background: var(--ac-bg); color: var(--ac); border-radius: 8px; font-size: .78rem; }
+}
