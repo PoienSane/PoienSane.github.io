@@ -177,7 +177,7 @@ export default function PaperPage() {
                 在线考试模式（{paper.meta.minutes} 分钟）
               </button>
               <p className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
-                打印时选择“另存为 PDF”，建议勾选“背景图形”。卷面为通用仿名校版式，题目均来自可追溯的公开真题，并非某校原卷。
+                打印时选择“另存为 PDF”，建议勾选“背景图形”。卷面为通用练习蓝图，题目附来源链接，并非某校原卷；题型和难度为规则识别，建议人工复核。
               </p>
             </div>
           </div>
@@ -187,14 +187,14 @@ export default function PaperPage() {
       {/* ---------------- 主区 ---------------- */}
       <section className="min-w-0">
         {!paper && (
-          <div className="panel grid place-items-center gap-3 px-6 py-16 text-center">
-            {loading ? <div className="skeleton h-56 w-full max-w-xl" /> : (
+          <div className="panel blueprint-preview">
+            {loading ? <div className="skeleton h-40 w-full" /> : (
               <>
-                <span className="grid h-12 w-12 place-items-center rounded-[14px] text-[1.2rem]" style={{ background: "var(--bg3)", color: "var(--mut)" }}>▤</span>
-                <div className="text-[1rem] font-medium">还没有生成试卷</div>
-                <p className="max-w-sm text-[0.86rem] leading-relaxed" style={{ color: "var(--mut)" }}>
-                  选好类型与范围后点“生成试卷”。填空按大题呈现，每道大题含 5 个以上小问，可导出 A4 打印版。
-                </p>
+                <div className="blueprint-head"><div><div className="workspace-kicker"><span className="status-dot" /> 卷面蓝图</div><h2>从一份完整的练习开始</h2><p>保留原题材料与小问，不把无关题目拼成大题。</p></div><span className="section-badge">{PRESETS[preset]?.total} 分 · {PRESETS[preset]?.minutes} 分钟</span></div>
+                <div className="blueprint-grid">
+                  {[["01", "单项选择", "12 题", "基础与综合"], ["02", "单问作图", "2 题", "独立作图"], ["03", "填空大题", "3 题", "每题多空"], ["04", "计算题", "2 题", "每题多问"], ["05", "综合实验", "2 题", "高难度 · 多空"]].map(([n, name, count, desc]) => <div className="blueprint-item" key={n}><span className="blueprint-number">{n}</span><b>{name}</b><strong>{count}</strong><small>{desc}</small></div>)}
+                </div>
+                <div className="blueprint-footer"><span>◈ &nbsp;选题范围不足时会明确提示，不以错题型凑数</span><span>通用练习蓝图 · 非某校原卷</span></div>
               </>
             )}
           </div>

@@ -1,23 +1,7 @@
 /**
- * 组卷引擎（纯前端，运行在内存题库上）
- *
- * 结构参照深圳初中物理（含深中/深实验一类学校）常见卷面：
- *   一、单项选择题      13×3  = 39
- *   二、填空题          2 道大题，每道 6 空（每空 1 分）
- *   三、作图题          2×2   = 4
- *   四、实验探究题      3 道大题（每道自带若干小问）
- *   五、计算题          2×6~8
- *   六、综合能力题      1 道大题
- *
- * 说明：来源数据没有「某校原卷」的元信息，这里的蓝图是公开卷面结构的归纳，
- * 用来约束题量、题型、分值、难度分布与知识点覆盖，不声称复刻任何一所学校的具体原卷。
- *
- * 选题策略（按优先级加权，seed 可复现）：
- *   1) 知识点覆盖缺口：单元/专题被用次数越少权重越高
- *   2) 难度缺口：按 易:L2 中:L3 难:L4-5 ≈ 6:3:1（按分值）动态补偿
- *   3) 板块缺口：中考模拟按 力/电/热/光/声/电磁 比例补偿
- *   4) 近似去重：simhash 汉明距离 ≤3 视为重复，直接跳过
- *   5) 同节内避免同一单元扎堆
+ * 静态题库组卷：12 单选、2 单问作图、3 填空大题、2 多问计算、2 高难度多空实验。
+ * 每条大题保持完整，不拼接无关材料。选择规则和难度均为启发式，不能替代人工审题。
+ * 题型或范围不足时显示缺口；不把缺题分数分摊到其他部分。固定种子可复现。
  */
 import { loadBank } from "./data";
 import { GRADES, unitsOfGrade } from "./units";
@@ -51,7 +35,7 @@ async function getPool(): Promise<Row[]> {
       grade: q.grade,
       simhash: q.simhash,
       topics: q.tags.topic_tags,
-      blanks: Math.max(1, q.blank_answers.length),
+      blanks: Math.max(q.blank_answers.length, (q.stem.replace(/<[^>]*>/g, "").match(/_{2,}|＿{2,}/g) ?? []).length),
     }));
   }
   return pool;
@@ -109,58 +93,21 @@ const S = (title: string, kind: Kind, types: string[], count: number, total: num
   ...extra,
 });
 
-const MID_SECTIONS: SectionSpec[] = [
-  S("一、单项选择题", "single", ["单选"], 13, 39),
-  S("二、填空题", "blankGroup", ["填空"], 2, 12, { blanksPer: 6, blanksMin: 5 }),
-  S("三、作图题", "single", ["作图"], 2, 4),
-  S("四、实验探究题", "item", ["实验探究"], 3, 18, { long: true }),
-  S("五、计算题", "item", ["计算"], 2, 15, { long: true }),
-  S("六、综合能力题", "item", ["综合分析"], 1, 12, { long: true }),
+// 每道填空/实验大题均来自一条完整原题，不把互不相关的题拼成伪大题。
+const sections = (unit = false): SectionSpec[] => [
+  S("一、单项选择题", "single", ["单选"], 12, unit ? 12 : 36),
+  S("二、作图题", "single", ["作图"], 2, 4),
+  S("三、填空题", "item", ["填空"], 3, unit ? 6 : 12),
+  S("四、计算题", "item", ["计算"], 2, unit ? 12 : 20, { long: true }),
+  S("五、综合实验题", "item", ["实验探究"], 2, unit ? 16 : 28, { long: true }),
 ];
-
+const NOTE = "通用练习蓝图：12 道单选、2 道单问作图、3 道填空大题、2 道多问计算、2 道高难度多空综合实验；不是某校原卷";
 export const PRESETS: Record<string, BP> = {
-  unit: {
-    title: "单元测试",
-    minutes: 40,
-    total: 50,
-    note: "单元测蓝图：选择 10 题，填空 1 道大题（6 空），作图 1 题，实验 1 题，计算 1 题",
-    sections: [
-      S("一、单项选择题", "single", ["单选"], 10, 20),
-      S("二、填空题", "blankGroup", ["填空"], 1, 8, { blanksPer: 6, blanksMin: 5 }),
-      S("三、作图题", "single", ["作图"], 1, 2),
-      S("四、实验探究题", "item", ["实验探究"], 1, 10, { long: true }),
-      S("五、计算题", "item", ["计算"], 1, 10, { long: true }),
-    ],
-  },
-  mid: {
-    title: "期中考试",
-    minutes: 90,
-    total: 100,
-    note: "期中蓝图（深中/深圳初中常见结构）：选择 13×3，填空 2 大题共 12 空，作图 2，实验 3，计算 2，综合 1",
-    sections: MID_SECTIONS,
-  },
-  final: {
-    title: "期末考试",
-    minutes: 90,
-    total: 100,
-    note: "期末蓝图（深中/深圳初中常见结构）：选择 13×3，填空 2 大题共 12 空，作图 2，实验 3，计算 2，综合 1",
-    sections: MID_SECTIONS,
-  },
-  zhongkao: {
-    title: "中考模拟",
-    minutes: 90,
-    total: 100,
-    note: "中考模拟蓝图：选择 12，填空 2 大题共 14 空，作图 2，实验 3，计算 2，综合 1；板块按 力/电/热/光/声/电磁 配比",
-    domainShare: { 力: 0.36, 电: 0.32, 热: 0.12, 光: 0.09, 声: 0.04, 电磁: 0.07 },
-    sections: [
-      S("一、单项选择题", "single", ["单选"], 12, 36),
-      S("二、填空题", "blankGroup", ["填空"], 2, 14, { blanksPer: 7, blanksMin: 5 }),
-      S("三、作图题", "single", ["作图"], 2, 4),
-      S("四、实验探究题", "item", ["实验探究"], 3, 20, { long: true }),
-      S("五、计算题", "item", ["计算"], 2, 16, { long: true }),
-      S("六、综合能力题", "item", ["综合分析"], 1, 10, { long: true }),
-    ],
-  },
+  unit: { title: "单元测试", minutes: 60, total: 50, note: NOTE, sections: sections(true) },
+  mid: { title: "期中考试", minutes: 90, total: 100, note: NOTE, sections: sections() },
+  final: { title: "期末考试", minutes: 90, total: 100, note: NOTE, sections: sections() },
+  zhongkao: { title: "中考模拟", minutes: 90, total: 100, note: NOTE, sections: sections(),
+    domainShare: { 力: 0.36, 电: 0.32, 热: 0.12, 光: 0.09, 声: 0.04, 电磁: 0.07 } },
 };
 
 const DIFF_TARGET: Record<string, number> = { easy: 0.6, mid: 0.3, hard: 0.1 };
@@ -235,9 +182,9 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const gu = unitsOfGrade(p.grade).map((u) => u.name);
     scopeUnits = p.preset === "unit" && p.unit ? [p.unit] : p.preset === "mid" ? gu.slice(0, Math.ceil(gu.length / 2)) : gu;
     scope = rows.filter((r) => r.unit_name && scopeUnits.includes(r.unit_name));
-    if (!scope.length) scope = rows.filter((r) => r.grade === p.grade);
   }
 
+  const scopeSet = new Set(scope);
   const used = new Set<string>();
   const chosen: Row[] = [];
   const unitHits = new Map<string, number>();
@@ -259,22 +206,36 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   const isObj = (types: string[]) => !types.some((t) => SUBJECTIVE.has(t));
 
   const candCache = new Map<string, Row[]>();
+  function eligible(r: Row, types: string[]): boolean {
+    if (!types.includes(r.type)) return false;
+    const text = r.q.stem.replace(/<[^>]*>/g, "");
+    if (r.type === "单选") return r.q.options.length === 4 && /^[A-D]$/.test(r.q.choice_key ?? "") && !r.q.options.some(o => /[（(][2-9][）)]/.test(o.html));
+    if (r.type === "作图") return r.q.subs <= 1 && text.length < 300 && /画|作图|连接/.test(text) && !/[①②③④⑤⑴⑵⑶]|[（(][1-9][）)]/.test(text) && !/解释|计算|求出|实验步骤|实验现象|写出|证明/.test(text);
+    if (r.type === "填空") return r.blanks >= 2 && r.q.options.length === 0;
+    const numbered = new Set(Array.from(text.matchAll(/[（(]([1-9])[）)]|([⑴⑵⑶⑷⑸])|([①②③④⑤])/g), m => m[1] || m[2] || m[3]));
+    if (r.type === "计算") return r.q.subs >= 2 && numbered.size >= 2 && r.q.options.length === 0;
+    if (r.type === "实验探究") return r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 4 && r.q.options.length === 0;
+    return true;
+  }
   function candsOf(types: string[]): Row[] {
     const key = types.join("|");
-    const hit = candCache.get(key);
-    if (hit) return hit;
-    // 选择题要求完整的四个选项与可判定答案；解析疑似吞入小问时宁缺毋滥。
-    const eligible = (r: Row) => types.includes(r.type) && (r.type !== "单选" || (
-      r.q.options.length === 4 && /^[A-D]$/.test(r.q.choice_key ?? "") &&
-      !r.q.options.some(o => /[（(][2-9][）)]/.test(o.html))
-    ));
-    let list = scope.filter(eligible);
-    if (!list.length && p.preset !== "zhongkao") {
-      list = rows.filter((r) => eligible(r) && r.grade === p.grade);
+    if (!candCache.has(key)) candCache.set(key, rows.filter(r => eligible(r, types)));
+    return candCache.get(key)!;
+  }
+  // 优先严格使用指定范围；只有当前范围候选不足时才逐步扩大，并记录每次扩展。
+  function candidates(types: string[], localGaps: string[], section: string): Row[] {
+    const all = candsOf(types).filter(r => !blocked(r));
+    const inScope = all.filter(r => scopeSet.has(r));
+    if (inScope.length) return inScope;
+    const grade = all.filter(r => r.grade === p.grade);
+    if (grade.length) {
+      if (!localGaps.includes(`${section}：范围内候选不足，已扩大到同年级`)) localGaps.push(`${section}：范围内候选不足，已扩大到同年级`);
+      return grade;
     }
-    if (!list.length) list = rows.filter(eligible);
-    candCache.set(key, list);
-    return list;
+    if (all.length && p.preset !== "zhongkao") {
+      if (!localGaps.includes(`${section}：同年级候选不足，已扩大到全题库`)) localGaps.push(`${section}：同年级候选不足，已扩大到全题库`);
+    }
+    return all;
   }
 
   /** 难度配额：客观题按已选题量算「应得」比例，欠配的难度整体系数上调 */
@@ -328,10 +289,6 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   for (const spec of bp.sections) {
     const localGaps: string[] = [];
 
-    const inScopeTypes = scope.filter((r) => spec.types.includes(r.type)).length;
-    if (!inScopeTypes && candsOf(spec.types).length) {
-      localGaps.push(`${spec.title}：本范围内无此题型，已从同年级其他单元调取`);
-    }
 
     if (spec.kind === "blankGroup") {
       const groups: Row[][] = [];
@@ -380,7 +337,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const picked: Row[] = [];
     const sectionUnits = new Map<string, number>();
     for (let i = 0; i < spec.count; i++) {
-      const cands = candsOf(spec.types).filter((r) => !blocked(r));
+      const cands = candidates(spec.types, localGaps, spec.title);
       if (!cands.length) {
         localGaps.push(`${spec.title}第${i + 1}题：题库内无可用候选`);
         continue;
@@ -406,16 +363,11 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   const sections: PaperSection[] = [];
   let no = 0;
 
-  const present = built.filter((b) => b.rows.length);
-  const specSum = present.reduce((a, b) => a + b.spec.total, 0) || 1;
+  // 缺题不把缺失分数悄悄挪给其他题；实际满分随完成度下降。
   const targetOf = new Map<Built, number>();
-  {
-    let acc = 0;
-    present.forEach((b, i) => {
-      const t = i === present.length - 1 ? Math.max(1, bp.total - acc) : Math.max(1, Math.round((b.spec.total / specSum) * bp.total));
-      acc += t;
-      targetOf.set(b, t);
-    });
+  for (const b of built) {
+    const count = b.spec.kind === "blankGroup" ? (b.groups?.length ?? 0) : b.rows.length;
+    targetOf.set(b, Math.round(b.spec.total * count / b.spec.count));
   }
 
   for (const b of built) {
@@ -513,7 +465,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
       avgDifficulty: chosen.length ? +(chosen.reduce((a, c) => a + c.difficulty, 0) / chosen.length).toFixed(2) : 0,
       duplicates: dupSkipped,
       gaps,
-      blueprint: `${bp.note}。客观题（选择/填空/作图）按题量难度 易:中:难 = ${objPct(0)}:${objPct(1)}:${objPct(2)}（目标 60:30:10）；全卷按题量 ${cntPct(0)}:${cntPct(1)}:${cntPct(2)}，按分值 ${scoreByCls.easy}:${scoreByCls.mid}:${scoreByCls.hard}；总分 ${total}/${bp.total}`,
+      blueprint: `${bp.note}。选择/填空/作图按题量难度 易:中:难 = ${objPct(0)}:${objPct(1)}:${objPct(2)}（目标 60:30:10）；全卷按题量 ${cntPct(0)}:${cntPct(1)}:${cntPct(2)}，按分值 ${scoreByCls.easy}:${scoreByCls.mid}:${scoreByCls.hard}；总分 ${total}/${bp.total}`,
       structure,
       coverage: {
         units: coveredUnits.size,
