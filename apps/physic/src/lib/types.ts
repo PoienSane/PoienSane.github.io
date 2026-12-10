@@ -17,10 +17,46 @@ export interface Q {
   has_img: boolean; images: { name: string; w: number; h: number }[];
   simhash: string; source_alt?: string[]; search: string;
 }
-export interface PaperItem { q: Q; score: number; no: number }
-export interface PaperSection { title: string; type: string; items: PaperItem[]; each: number }
+export interface PaperItem {
+  q: Q;
+  score: number;
+  /** 题号（大题号；填空大题内的各小问共用题号） */
+  no: number;
+  /** 填空题大题内的小问序号，1 起 */
+  sub?: number;
+  /** 该小问包含的空数 */
+  blanks?: number;
+}
+export interface PaperGroup {
+  no: number;
+  items: PaperItem[];
+  score: number;
+  blanks: number;
+}
+export interface PaperSection {
+  title: string;
+  type: string;
+  items: PaperItem[];
+  each: number;
+  /** 填空题等「一道大题含多个小问」的分组；其他题型为空 */
+  groups?: PaperGroup[];
+  /** blank = 每空分值，item = 每题分值 */
+  unit?: "blank" | "item";
+  blanks?: number;
+}
 export interface PaperResult {
   meta: { preset: string; seed: number; title: string; total: number; minutes: number; grade: string; units: string[] };
   sections: PaperSection[];
-  report: { ok: boolean; byType: Record<string, number>; byDomain: Record<string, number>; byLevel: Record<string, number>; avgDifficulty: number; duplicates: number; gaps: string[]; blueprint: string };
+  report: {
+    ok: boolean;
+    byType: Record<string, number>;
+    byDomain: Record<string, number>;
+    byLevel: Record<string, number>;
+    avgDifficulty: number;
+    duplicates: number;
+    gaps: string[];
+    blueprint: string;
+    structure: string;
+    coverage: { units: number; unitTotal: number; topics: number; topicTotal: number; missing: string[] };
+  };
 }
