@@ -20,24 +20,36 @@ if (!fs.existsSync(src)) {
 }
 
 const bank = JSON.parse(fs.readFileSync(src, "utf8"));
+const hasImgDir = fs.existsSync(path.join(dataDir, "img"));
 let replaced = 0;
+let ghosted = 0;
 const fix = (html) => {
   if (typeof html !== "string" || !html.includes("/api/img/")) return html;
   replaced += (html.match(/\/api\/img\//g) || []).length;
   return html.split("/api/img/").join(`${basePath}/img/`);
 };
+// 图片资源整体缺失时，直接把 <img> 换成占位，避免整页破图标
+const ghost = (html) => {
+  if (typeof html !== "string" || !html.includes("<img")) return html;
+  return html.replace(/<img\b[^>]*>/gi, () => {
+    ghosted++;
+    return '<span class="img-ph">题图暂未导入</span>';
+  });
+};
+const prep = (html) => (hasImgDir ? fix(html) : ghost(html));
 for (const q of bank) {
-  q.stem = fix(q.stem);
-  q.answer = fix(q.answer);
-  q.analysis = fix(q.analysis);
-  q.ans_text = fix(q.ans_text);
-  if (Array.isArray(q.options)) for (const o of q.options) o.html = fix(o.html);
+  q.stem = prep(q.stem);
+  q.answer = prep(q.answer);
+  q.analysis = prep(q.analysis);
+  q.ans_text = prep(q.ans_text);
+  if (Array.isArray(q.options)) for (const o of q.options) o.html = prep(o.html);
 }
 
 fs.mkdirSync(outData, { recursive: true });
 fs.writeFileSync(path.join(outData, "questions.json"), JSON.stringify(bank));
 const mb = (fs.statSync(path.join(outData, "questions.json")).size / 1024 / 1024).toFixed(1);
 console.log(`题库：${bank.length} 题，${replaced} 处图片引用已改写 → public/data/questions.json（${mb} MB）`);
+if (!hasImgDir) console.log(`图片缺失：${ghosted} 处 <img> 已替换为占位`);
 
 const imgSrc = path.join(dataDir, "img");
 if (fs.existsSync(imgSrc)) {
@@ -46,7 +58,7 @@ if (fs.existsSync(imgSrc)) {
   const n = fs.readdirSync(outImg).length;
   console.log(`图片：${n} 个文件 → public/img/`);
 } else {
-  console.warn("⚠ 未找到 data/img/：页面中的图片会 404（等图片资源到手后重新构建）");
+  console.warn("⚠ 未找到 data/img/：题图已用占位替代（图片资源到手后重新构建即可恢复）");
 }
 
 const statsSrc = path.join(dataDir, "reports", "stats.json");
