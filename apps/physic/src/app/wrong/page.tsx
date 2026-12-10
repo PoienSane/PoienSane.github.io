@@ -12,15 +12,21 @@ export default function WrongPage() {
   const [rev, setRev] = useState<Record<string, boolean>>({});
   const [loading, setLoading] = useState(false);
   const file = useRef<HTMLInputElement>(null);
-  const wrongIds = useMemo(() => Object.entries(st.rec).filter(([id, r]) => r.r === 0 && !st.mastered.includes(id)).sort((a, b) => b[1].t - a[1].t).map(([id]) => id), [st.rec, st.mastered]);
+  const wrongIds = useMemo(
+    () => Object.entries(st.rec).filter(([id, r]) => r.r === 0 && !st.mastered.includes(id)).sort((a, b) => b[1].t - a[1].t).map(([id]) => id),
+    [st.rec, st.mastered],
+  );
   const key = wrongIds.join(",");
   useEffect(() => {
     if (!wrongIds.length) { setItems([]); return; }
     setLoading(true);
-    apiGet("/api/questions?limit=100&ids=" + wrongIds.slice(0, 100).join(",")).then((res) => {
-      const m = new Map(((res as { items: Q[] }).items).map((q) => [q.id, q]));
-      setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
-    }).finally(() => setLoading(false));
+    apiGet("/api/questions?limit=100&ids=" + wrongIds.slice(0, 100).join(","))
+      .then((res) => {
+        const m = new Map(((res as { items: Q[] }).items).map((q) => [q.id, q]));
+        setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
+      })
+      .catch(() => setItems([]))
+      .finally(() => setLoading(false));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
@@ -37,50 +43,107 @@ export default function WrongPage() {
     return Object.entries(m).sort((a, b) => b[1].n - a[1].n);
   }, [recs]);
 
+  const download = () => {
+    const blob = new Blob([exportJSON()], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = "physbank-backup.json"; a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 3000);
+  };
+
   return (
-    <div className="mx-auto max-w-[980px]">
-      <div className="noprint panel mb-3 grid gap-3 p-3 md:grid-cols-[1fr_1fr]">
+    <div className="mx-auto flex max-w-[1040px] flex-col gap-6">
+      <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <b>学习报告</b>
-          <div className="mt-2 grid grid-cols-4 gap-2 text-center">
-            {[["已做", recs.length], ["正确率", acc + "%"], ["待巩固错题", wrongIds.length], ["收藏", st.fav.length]].map(([k, v]) => (
-              <div key={k} className="rounded-lg p-2" style={{ background: "var(--bg2)" }}><div className="text-xl font-semibold">{v}</div><div className="text-[0.78rem]" style={{ color: "var(--mut)" }}>{k}</div></div>
-            ))}
-          </div>
-          <div className="mt-3 text-[0.85rem]"><b>各单元得分率</b></div>
-          <div className="mt-1 grid gap-1">
-            {byUnit.length === 0 && <span style={{ color: "var(--mut)" }}>还没有作答记录，去<Link href="/">刷题</Link>吧。</span>}
-            {byUnit.slice(0, 8).map(([u, v]) => (
-              <div key={u} className="grid grid-cols-[150px_1fr_60px] items-center gap-2 text-[0.82rem]"><span className="truncate">{u}</span><div className="bar"><i style={{ width: `${(v.ok / v.n) * 100}%` }} /></div><span className="text-right">{v.ok}/{v.n}</span></div>
-            ))}
-          </div>
+          <h1 className="text-[1.45rem] font-semibold tracking-[-0.02em]">错题本与学习报告</h1>
+          <p className="mt-1 text-[0.88rem]" style={{ color: "var(--mut)" }}>数据保存在本浏览器，随时可导出备份或换设备导入。</p>
         </div>
-        <div>
-          <b>薄弱点（按专题错误率）</b>
-          <div className="mt-2 flex flex-wrap gap-1.5">
-            {weak.length === 0 && <span style={{ color: "var(--mut)" }}>暂无</span>}
-            {weak.map((w) => <Link key={w.t} href={`/?topic=${encodeURIComponent(w.t)}`} className="chip warn" style={{ textDecoration: "none" }}>{w.t} · 错{w.w}/{w.n} · 同专题再练 →</Link>)}
-          </div>
-          <div className="mt-4 flex flex-wrap gap-1.5">
-            <button className="btn sm" onClick={() => { const b = new Blob([exportJSON()], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "physbank-backup.json"; a.click(); }}>导出备份 JSON</button>
-            <button className="btn sm" onClick={() => file.current?.click()}>导入备份</button>
-            <input ref={file} type="file" accept="application/json" hidden onChange={async (e) => { const f = e.target.files?.[0]; if (f) { try { importJSON(await f.text()); } catch { alert("备份文件无法解析"); } } }} />
-            <button className="btn sm" onClick={() => window.print()}>导出错题 PDF</button>
-            <button className="btn sm" onClick={() => confirm("清空全部本地学习数据？") && clearAll()}>清空数据</button>
-          </div>
-          <p className="mt-2 text-[0.78rem]" style={{ color: "var(--mut)" }}>学习数据仅保存在本浏览器 localStorage，可导出备份。</p>
+        <div className="noprint flex flex-wrap gap-2">
+          <button className="btn sm" onClick={download}>导出备份</button>
+          <button className="btn sm" onClick={() => file.current?.click()}>导入备份</button>
+          <input ref={file} type="file" accept="application/json" hidden onChange={async (e) => {
+            const f = e.target.files?.[0];
+            if (f) { try { importJSON(await f.text()); } catch { alert("备份文件无法解析"); } }
+            e.target.value = "";
+          }} />
+          <button className="btn sm" onClick={() => window.print()}>导出错题 PDF</button>
+          <button className="btn sm" onClick={() => confirm("清空全部本地学习数据？") && clearAll()}>清空</button>
         </div>
+      </header>
+
+      <div className="noprint grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {([["已做", recs.length, ""], ["正确率", acc + "%", ""], ["待巩固错题", wrongIds.length, "bad"], ["收藏", st.fav.length, "ac"]] as const).map(([k, v, tone]) => (
+          <div key={k} className={"panel flex flex-col gap-1 px-5 py-4"}>
+            <span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>{k}</span>
+            <span className="text-[1.7rem] font-semibold leading-none tracking-[-0.02em] tabular-nums" style={{ color: tone === "bad" ? "var(--bad)" : tone === "ac" ? "var(--ac)" : "var(--fg)" }}>{v}</span>
+          </div>
+        ))}
       </div>
-      <h2 className="mb-2 font-semibold">错题本（{wrongIds.length}）</h2>
-      <div className="flex flex-col gap-2">
-        {loading && <div className="skeleton h-32" />}
+
+      <div className="noprint grid gap-4 lg:grid-cols-2">
+        <section className="panel">
+          <div className="panel-head"><b className="text-[0.95rem]">各单元得分率</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>按作答次数排序</span></div>
+          <div className="grid gap-3 p-4">
+            {byUnit.length === 0 && (
+              <div className="py-6 text-center text-[0.86rem]" style={{ color: "var(--mut)" }}>
+                还没有作答记录，去 <Link href="/" className="underline">刷题</Link> 吧。
+              </div>
+            )}
+            {byUnit.slice(0, 8).map(([u, v]) => {
+              const pct = Math.round((v.ok / v.n) * 100);
+              return (
+                <div key={u} className="grid grid-cols-[minmax(0,150px)_1fr_58px] items-center gap-3 text-[0.82rem]">
+                  <span className="truncate" title={u}>{u}</span>
+                  <div className="bar"><i style={{ width: `${Math.max(3, pct)}%`, background: pct < 60 ? "linear-gradient(90deg, #e8a1a5, var(--bad))" : undefined }} /></div>
+                  <span className="text-right tabular-nums" style={{ color: "var(--mut)" }}>{pct}%<span className="ml-1 opacity-60">{v.ok}/{v.n}</span></span>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        <section className="panel">
+          <div className="panel-head"><b className="text-[0.95rem]">薄弱点</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>点标签直接去练同专题</span></div>
+          <div className="p-4">
+            {weak.length === 0
+              ? <div className="py-6 text-center text-[0.86rem]" style={{ color: "var(--mut)" }}>暂无错题记录，继续保持。</div>
+              : <div className="flex flex-wrap gap-2">
+                  {weak.map((w) => (
+                    <Link key={w.t} href={`/?topic=${encodeURIComponent(w.t)}`} className="chip warn" style={{ textDecoration: "none", height: 30 }}>
+                      {w.t}<span className="num">错 {w.w}/{w.n} ↗</span>
+                    </Link>
+                  ))}
+                </div>}
+            <p className="mt-4 text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
+              错误率按专题聚合；“掌握”标记的题会从错题本移出，但仍保留历史记录。
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <header className="flex items-baseline justify-between gap-3">
+        <h2 className="text-[1.1rem] font-semibold">错题列表</h2>
+        <span className="text-[0.82rem]" style={{ color: "var(--subtle)" }}>{wrongIds.length} 题{wrongIds.length > 100 ? " · 仅展示最近 100 题" : ""}</span>
+      </header>
+
+      <div className="flex flex-col gap-4">
+        {loading && <div className="skeleton h-40" />}
         {items.map((q, i) => (
           <div key={q.id}>
             <QuestionCard q={q} no={i + 1} revealed={!!rev[q.id]} onToggle={() => setRev((r) => ({ ...r, [q.id]: !r[q.id] }))} />
-            <div className="noprint mt-1 text-right"><button className="btn sm" onClick={() => toggleMastered(q.id)}>✓ 已掌握，移出错题本</button></div>
+            <div className="mt-2 flex justify-end">
+              <button className="btn sm" onClick={() => toggleMastered(q.id)}>✓ 已掌握，移出错题本</button>
+            </div>
           </div>
         ))}
-        {!loading && !items.length && <div className="panel p-10 text-center" style={{ color: "var(--mut)" }}>错题本是空的。</div>}
+        {!loading && !items.length && (
+          <div className="panel flex flex-col items-center gap-2 px-6 py-16 text-center">
+            <span className="grid h-11 w-11 place-items-center rounded-full text-[1.1rem]" style={{ background: "var(--ok-bg)", color: "var(--ok)" }}>✓</span>
+            <div className="text-[0.95rem] font-medium">错题本是空的</div>
+            <p className="text-[0.84rem]" style={{ color: "var(--mut)" }}>答错的题会自动收进来，也可以把已掌握的题标记后从这里移出。</p>
+            <Link href="/" className="btn sm mt-1">去刷题</Link>
+          </div>
+        )}
       </div>
     </div>
   );

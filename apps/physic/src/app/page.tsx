@@ -11,11 +11,12 @@ type F = { grade: string[]; type: string[]; level: string[]; domain: string[]; u
 const EMPTY: F = { grade: [], type: [], level: [], domain: [], unit: [], topic: [], method: [], scene: [], year: [], examType: [], img: "", q: "", src: false };
 const GRADE_ORDER = ["八上", "八下", "九上", "九下", "中考综合"];
 const TYPE_ORDER = ["单选", "多选", "填空", "作图", "实验探究", "计算", "综合分析"];
-const LVN: Record<string, string> = { "2": "L2 中档偏基础", "3": "L3 中档", "4": "L4 较难", "5": "L5 压轴" };
+const LVN: Record<string, string> = { "2": "L2 · 中档偏基础", "3": "L3 · 中档", "4": "L4 · 较难", "5": "L5 · 压轴" };
+const FILTER_KEYS = ["grade", "type", "level", "domain", "unit", "topic", "method", "scene", "year", "examType"] as const;
 
 function qs(f: F, extra: Record<string, string | number> = {}, ids?: string[]) {
   const p = new URLSearchParams();
-  (["grade", "type", "level", "domain", "unit", "topic", "method", "scene", "year", "examType"] as const).forEach((k) => f[k].length && p.set(k, f[k].join(",")));
+  FILTER_KEYS.forEach((k) => f[k].length && p.set(k, f[k].join(",")));
   if (f.img) p.set("img", f.img);
   if (f.q) p.set("q", f.q);
   if (f.src) p.set("hasSource", "1");
@@ -24,7 +25,10 @@ function qs(f: F, extra: Record<string, string | number> = {}, ids?: string[]) {
   return p.toString();
 }
 
-function Group({ title, items, sel, onToggle, fmt, limit = 8, sort }: { title: string; items: KV[]; sel: string[]; onToggle: (k: string) => void; fmt?: (k: string) => string; limit?: number; sort?: string[] }) {
+function Group({ title, items, sel, onToggle, fmt, limit = 8, sort, hint }: {
+  title: string; items: KV[]; sel: string[]; onToggle: (k: string) => void;
+  fmt?: (k: string) => string; limit?: number; sort?: string[]; hint?: string;
+}) {
   const [all, setAll] = useState(false);
   const list = useMemo(() => {
     const l = [...items];
@@ -33,21 +37,37 @@ function Group({ title, items, sel, onToggle, fmt, limit = 8, sort }: { title: s
   }, [items, sort]);
   const shown = all ? list : list.slice(0, limit);
   if (!list.length) return null;
+  const hidden = list.length - limit;
   return (
-    <div className="mb-3">
-      <div className="mb-1 text-[0.72rem] font-semibold uppercase tracking-wider" style={{ color: "var(--mut)" }}>{title}</div>
-      <div className="flex flex-wrap gap-1">
+    <div className="side-group">
+      <div className="h">
+        <span className="eyebrow">{title}</span>
+        {hidden > 0 && (
+          <button className="btn sm ghost" onClick={() => setAll(!all)} style={{ height: 22, padding: "0 6px", fontSize: "0.74rem" }}>
+            {all ? "收起" : `+${hidden}`}
+          </button>
+        )}
+      </div>
+      <div className="chips">
         {shown.map((i) => {
           const k = String(i.k), on = sel.includes(k);
           return (
-            <button key={k} className={"chip " + (on ? "ac" : "")} style={on ? { borderColor: "var(--ac)" } : undefined} onClick={() => onToggle(k)}>
-              {fmt ? fmt(k) : k}<span className="ml-1 opacity-60">{i.n}</span>
+            <button key={k} className={"chip " + (on ? "ac" : "")} onClick={() => onToggle(k)} aria-pressed={on} title={hint}>
+              {fmt ? fmt(k) : k}<span className="num">{i.n}</span>
             </button>
           );
         })}
-        {list.length > limit && <button className="chip" onClick={() => setAll(!all)}>{all ? "收起" : `更多 ${list.length - limit}`}</button>}
       </div>
     </div>
+  );
+}
+
+function SearchIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden style={{ color: "var(--subtle)" }}>
+      <circle cx="7" cy="7" r="4.6" stroke="currentColor" strokeWidth="1.6" />
+      <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
   );
 }
 
@@ -95,10 +115,16 @@ export default function Page() {
       const lim = mode === "practice" ? 1 : 20;
       const r = await apiGet("/api/questions?" + qs(f, { limit: lim, offset, ...(mode === "practice" ? { seed } : {}) }, ids)) as { total: number; items: Q[] };
       setTotal(r.total);
-      setItems((p) => (reset ? r.items : [...p, ...r.items]));
+      setItems((p) => {
+        if (reset) return r.items;
+        // 防御性去重：快速滚动时可能用旧 offset 触发第二次分页
+        const seen = new Set(p.map((x) => x.id));
+        return [...p, ...r.items.filter((x) => !seen.has(x.id))];
+      });
       if (reset) setCur(0);
     } finally { loadingRef.current = false; setLoading(false); }
   }, [f, ids, mode, seed]);
+  // 条件变化（筛选 / 搜索 / 模式 / 种子）时回到第一题，避免页码与内容错位
   // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => { loadingRef.current = false; setItems([]); setPi(0); fetchPage(0, true); }, [key, idsKey]);
   useEffect(() => { if (mode === "practice" && pi > 0) { loadingRef.current = false; fetchPage(pi, true); } /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [pi]);
@@ -110,6 +136,9 @@ export default function Page() {
   }, [items.length, total, mode, fetchPage]);
 
   const shown = useMemo(() => (hideDone ? items.filter((q) => !st.rec[q.id]) : items), [items, hideDone, st.rec]);
+  useEffect(() => {
+    if (cur > 0 && cur >= shown.length) setCur(Math.max(0, shown.length - 1));
+  }, [shown.length, cur]);
   const curQ = mode === "practice" ? items[0] : shown[cur];
 
   useEffect(() => {
@@ -132,94 +161,168 @@ export default function Page() {
 
   const tog = (k: keyof F) => (v: string) => setF((x) => ({ ...x, [k]: (x[k] as string[]).includes(v) ? (x[k] as string[]).filter((y) => y !== v) : [...(x[k] as string[]), v] }));
   const onTag = (kind: string, v: string) => { setF((x) => ({ ...x, [kind]: [v] })); setMode("list"); };
-  const active = (["grade", "type", "level", "domain", "unit", "topic", "method", "scene", "year", "examType"] as const).flatMap((k) => f[k].map((v) => [k, v] as const));
-  const nFilters = active.length + (f.img ? 1 : 0) + (f.q ? 1 : 0) + (f.src ? 1 : 0) + (flag ? 1 : 0);
+  const active = FILTER_KEYS.flatMap((k) => f[k].map((v) => [k, v] as const));
+  const nFilters = active.length + (f.img ? 1 : 0) + (f.q ? 1 : 0) + (f.src ? 1 : 0) + (flag ? 1 : 0) + (hideDone ? 1 : 0);
   const dstyle = dens === "std" ? "" : "dens-" + dens;
+  const clearAll = () => { setF(EMPTY); setQtext(""); setFlag(""); setHideDone(false); };
+  const countLabel = loading && !items.length
+    ? "加载中…"
+    : nFilters > 0
+      ? `筛出 ${total.toLocaleString()} 题${meta ? ` · 全库 ${meta.total.toLocaleString()}` : ""}`
+      : `共 ${total.toLocaleString()} 题`;
 
   return (
-    <div className="grid gap-4 md:grid-cols-[264px_minmax(0,1fr)]">
-      <aside className={"panel noprint thin-scroll h-fit p-3 md:sticky md:top-[60px] md:max-h-[calc(100vh-5rem)] md:overflow-y-auto " + (sideOpen ? "" : "max-md:hidden")}>
-        <div className="mb-2 flex items-center justify-between">
-          <b>筛选</b>
-          {nFilters > 0 && <button className="btn sm" onClick={() => { setF(EMPTY); setQtext(""); setFlag(""); }}>清除 {nFilters}</button>}
+    <div className="grid items-start gap-6 lg:grid-cols-[288px_minmax(0,1fr)]">
+      {/* ---------------- 筛选栏 ---------------- */}
+      <aside
+        className={
+          "noprint thin-scroll panel h-fit p-0 lg:sticky lg:top-[76px] lg:max-h-[calc(100vh-104px)] lg:overflow-y-auto " +
+          (sideOpen ? "" : "max-lg:hidden")
+        }
+      >
+        <div className="panel-head lg:sticky lg:top-0 z-10" style={{ background: "var(--bg)", borderTopLeftRadius: "var(--r)", borderTopRightRadius: "var(--r)" }}>
+          <div className="flex items-baseline gap-2">
+            <b className="text-[0.95rem]">筛选</b>
+            {nFilters > 0 && <span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>{nFilters} 项生效</span>}
+          </div>
+          <div className="flex items-center gap-1">
+            {nFilters > 0 && <button className="btn sm ghost" onClick={clearAll}>清除</button>}
+            <button className="btn sm ghost lg:hidden" onClick={() => setSideOpen(false)} aria-label="收起筛选">✕</button>
+          </div>
         </div>
-        {meta ? (
-          <>
-            <Group title="年级 / 册(沪粤口径)" items={meta.grade} sel={f.grade} onToggle={tog("grade")} sort={GRADE_ORDER} />
-            <Group title="题型" items={meta.type} sel={f.type} onToggle={tog("type")} sort={TYPE_ORDER} />
-            <Group title="难度" items={meta.level} sel={f.level} onToggle={tog("level")} fmt={(k) => LVN[k] ?? k} />
-            <Group title="板块" items={meta.domain} sel={f.domain} onToggle={tog("domain")} />
-            <Group title="单元标签" items={meta.unit} sel={f.unit} onToggle={tog("unit")} limit={6} />
-            <Group title="专题标签" items={meta.topic} sel={f.topic} onToggle={tog("topic")} limit={12} />
-            <Group title="方法标签" items={meta.method} sel={f.method} onToggle={tog("method")} />
-            <Group title="情境标签" items={meta.scene} sel={f.scene} onToggle={tog("scene")} />
-            <Group title="题干标注年份" items={meta.year} sel={f.year} onToggle={tog("year")} limit={8} />
-            <Group title="考试类型(题干标注)" items={meta.examType} sel={f.examType} onToggle={tog("examType")} />
-          </>
-        ) : <div className="skeleton h-40" />}
-        <div className="mb-1 text-[0.72rem] font-semibold uppercase tracking-wider" style={{ color: "var(--mut)" }}>其他</div>
-        <div className="flex flex-wrap gap-1">
-          <button className={"chip " + (f.img === "1" ? "ac" : "")} onClick={() => setF({ ...f, img: f.img === "1" ? "" : "1" })}>有图</button>
-          <button className={"chip " + (f.img === "0" ? "ac" : "")} onClick={() => setF({ ...f, img: f.img === "0" ? "" : "0" })}>无图</button>
-          <button className={"chip " + (f.src ? "ac" : "")} onClick={() => setF({ ...f, src: !f.src })}>题干含年份来源</button>
-          <button className={"chip " + (flag === "fav" ? "ac" : "")} onClick={() => setFlag(flag === "fav" ? "" : "fav")}>★ 收藏 {st.fav.length}</button>
-          <button className={"chip " + (flag === "wrong" ? "ac" : "")} onClick={() => setFlag(flag === "wrong" ? "" : "wrong")}>错题</button>
-          <button className={"chip " + (hideDone ? "ac" : "")} onClick={() => setHideDone(!hideDone)}>排除已做</button>
+        <div className="px-4 pb-4 pt-1">
+          {meta ? (
+            <>
+              <Group title="年级 / 册" items={meta.grade} sel={f.grade} onToggle={tog("grade")} sort={GRADE_ORDER} hint="沪粤版口径，括号内为人教版对应册" />
+              <Group title="题型" items={meta.type} sel={f.type} onToggle={tog("type")} sort={TYPE_ORDER} />
+              <Group title="难度" items={meta.level} sel={f.level} onToggle={tog("level")} fmt={(k) => LVN[k] ?? k} />
+              <Group title="板块" items={meta.domain} sel={f.domain} onToggle={tog("domain")} />
+              <Group title="单元" items={meta.unit} sel={f.unit} onToggle={tog("unit")} limit={6} />
+              <Group title="专题" items={meta.topic} sel={f.topic} onToggle={tog("topic")} limit={10} />
+              <Group title="方法" items={meta.method} sel={f.method} onToggle={tog("method")} />
+              <Group title="情境" items={meta.scene} sel={f.scene} onToggle={tog("scene")} />
+              <Group title="题干年份" items={meta.year} sel={f.year} onToggle={tog("year")} limit={8} />
+              <Group title="考试类型" items={meta.examType} sel={f.examType} onToggle={tog("examType")} />
+            </>
+          ) : (
+            <div className="grid gap-3 pt-3">
+              <div className="skeleton h-6" /><div className="skeleton h-16" /><div className="skeleton h-6" /><div className="skeleton h-24" />
+            </div>
+          )}
+          <div className="side-group">
+            <div className="h"><span className="eyebrow">其他</span></div>
+            <div className="chips">
+              <button className={"chip " + (f.img === "1" ? "ac" : "")} onClick={() => setF({ ...f, img: f.img === "1" ? "" : "1" })}>有图</button>
+              <button className={"chip " + (f.img === "0" ? "ac" : "")} onClick={() => setF({ ...f, img: f.img === "0" ? "" : "0" })}>无图</button>
+              <button className={"chip " + (f.src ? "ac" : "")} onClick={() => setF({ ...f, src: !f.src })}>含年份来源</button>
+              <button className={"chip " + (flag === "fav" ? "ac" : "")} onClick={() => setFlag(flag === "fav" ? "" : "fav")}>★ 收藏<span className="num">{st.fav.length}</span></button>
+              <button className={"chip " + (flag === "wrong" ? "ac" : "")} onClick={() => setFlag(flag === "wrong" ? "" : "wrong")}>错题</button>
+              <button className={"chip " + (hideDone ? "ac" : "")} onClick={() => setHideDone(!hideDone)}>排除已做</button>
+            </div>
+          </div>
         </div>
       </aside>
 
+      {/* ---------------- 主区 ---------------- */}
       <section className="min-w-0">
-        <div className="panel noprint mb-3 flex flex-wrap items-center gap-2 px-2.5 py-2">
-          <button className="btn sm md:hidden" onClick={() => setSideOpen(!sideOpen)}>筛选</button>
-          <input className="input min-w-[180px] flex-1" placeholder="搜索题干 / 关键词（空格分隔多词）" value={qtext} onChange={(e) => setQtext(e.target.value)} />
-          <span style={{ color: "var(--mut)" }} className="text-[0.85rem]">{loading && !items.length ? "加载中…" : `${total.toLocaleString()} 题${meta ? ` / 共 ${meta.total.toLocaleString()}` : ""}`}</span>
-          <div className="flex gap-1">
-            <button className={"btn sm " + (mode === "list" ? "on" : "")} onClick={() => setMode("list")}>列表</button>
-            <button className={"btn sm " + (mode === "practice" ? "on" : "")} onClick={() => { setMode("practice"); setPi(0); setSeed(String(Math.random()).slice(2, 10)); }}>刷题 <span className="kbd">R</span></button>
+        <div className="panel noprint mb-5 flex flex-wrap items-center gap-2.5 px-3 py-2.5">
+          <button className="btn sm lg:hidden" onClick={() => setSideOpen(!sideOpen)} aria-expanded={sideOpen}>
+            筛选{nFilters > 0 && <span className="chip ac" style={{ height: 18, padding: "0 6px", fontSize: "0.72rem" }}>{nFilters}</span>}
+          </button>
+          <label className="relative min-w-[180px] flex-1">
+            <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2"><SearchIcon /></span>
+            <input
+              className="input w-full pl-9 pr-9"
+              placeholder="搜索题干、知识点、来源…（空格分隔多个词）"
+              value={qtext}
+              onChange={(e) => setQtext(e.target.value)}
+              onKeyDown={(e) => { if (e.key === "Escape") { setQtext(""); (e.target as HTMLInputElement).blur(); } }}
+              aria-label="搜索题目"
+            />
+            {qtext && (
+              <button
+                className="absolute right-1.5 top-1/2 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full"
+                style={{ color: "var(--subtle)", background: "transparent" }}
+                onClick={() => setQtext("")}
+                aria-label="清空搜索"
+              >✕</button>
+            )}
+          </label>
+          <span className="tabular-nums text-[0.82rem]" style={{ color: "var(--mut)" }}>{countLabel}</span>
+          <div className="seg" role="group" aria-label="浏览模式">
+            <button className={mode === "list" ? "on" : ""} onClick={() => setMode("list")} aria-pressed={mode === "list"}>列表</button>
+            <button className={mode === "practice" ? "on" : ""} onClick={() => { setMode("practice"); setPi(0); setSeed(String(Math.random()).slice(2, 10)); }} aria-pressed={mode === "practice"}>刷题</button>
           </div>
           {mode === "list" && (
             <>
-              <select className="select !py-0 text-[0.85rem]" value={dens} onChange={(e) => setDens(e.target.value as typeof dens)} aria-label="密度">
+              <select className="select" value={dens} onChange={(e) => setDens(e.target.value as typeof dens)} aria-label="卡片密度" style={{ height: 32 }}>
                 <option value="compact">紧凑</option><option value="std">标准</option><option value="roomy">宽松</option>
               </select>
-              <button className="btn sm" onClick={() => { const all = shown.every((q) => rev[q.id]); setRev(Object.fromEntries(shown.map((q) => [q.id, !all]))); }}>展开/收起全部答案</button>
+              <button className="btn sm" onClick={() => { const all = shown.every((q) => rev[q.id]); setRev(Object.fromEntries(shown.map((q) => [q.id, !all]))); }}>
+                展开答案
+              </button>
             </>
           )}
         </div>
+
         {active.length > 0 && (
-          <div className="noprint mb-2 flex flex-wrap gap-1">
-            {active.map(([k, v]) => <button key={k + v} className="chip ac" onClick={() => tog(k)(v)}>{v} ×</button>)}
+          <div className="noprint mb-4 flex flex-wrap items-center gap-1.5">
+            <span className="text-[0.78rem]" style={{ color: "var(--subtle)" }}>已选</span>
+            {active.map(([k, v]) => (
+              <button key={k + v} className="chip ac" onClick={() => tog(k)(v)} title="点击移除">{v}<span aria-hidden style={{ opacity: 0.6 }}>✕</span></button>
+            ))}
+            <button className="btn sm ghost" onClick={clearAll}>全部清除</button>
           </div>
         )}
 
         {mode === "practice" ? (
-          <div className="mx-auto max-w-[820px]">
-            <div className="noprint mb-2 flex items-center justify-between text-[0.85rem]" style={{ color: "var(--mut)" }}>
-              <span>随机刷题 · 第 {total ? pi + 1 : 0} / {total} 题（按当前筛选，不重复）</span>
-              <span className="flex gap-1"><button className="btn sm" disabled={pi === 0} onClick={() => setPi(pi - 1)}>← 上一题 <span className="kbd">K</span></button><button className="btn sm pri" onClick={() => setPi(Math.min(total - 1, pi + 1))}>下一题 <span className="kbd">J</span></button></span>
+          <div className="mx-auto max-w-[860px]">
+            <div className="noprint mb-3 flex flex-wrap items-center justify-between gap-2 text-[0.84rem]" style={{ color: "var(--mut)" }}>
+              <span>
+                随机刷题 · {total ? `${pi + 1} / ${total.toLocaleString()}` : "0 / 0"}
+                <span className="ml-2" style={{ color: "var(--subtle)" }}>按当前筛选，不重复</span>
+              </span>
+              <span className="flex gap-2">
+                <button className="btn sm" disabled={pi === 0} onClick={() => setPi(Math.max(0, pi - 1))}>← 上一题 <span className="kbd">K</span></button>
+                <button className="btn sm pri" disabled={total === 0 || pi >= total - 1} onClick={() => setPi(Math.min(total - 1, pi + 1))}>下一题 <span className="kbd">J</span></button>
+              </span>
             </div>
-            {items[0] ? <QuestionCard key={items[0].id} q={items[0]} focused revealed={!!rev[items[0].id]} onToggle={() => setRev((r) => ({ ...r, [items[0].id]: !r[items[0].id] }))} onTag={onTag} />
-              : loading ? <div className="skeleton h-48" /> : <Empty />}
-            <div className="mt-2 text-[0.8rem]" style={{ color: "var(--mut)" }}>
-              本次已做 {Object.keys(st.rec).length} 题 · 正确率 {Object.keys(st.rec).length ? Math.round((Object.values(st.rec).filter((r) => r.r).length / Object.keys(st.rec).length) * 100) : 0}%（全部历史记录）
+            {items[0]
+              ? <QuestionCard key={items[0].id} q={items[0]} focused revealed={!!rev[items[0].id]} onToggle={() => setRev((r) => ({ ...r, [items[0].id]: !r[items[0].id] }))} onTag={onTag} />
+              : loading ? <div className="skeleton h-64" /> : <Empty onClear={clearAll} />}
+            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.8rem]" style={{ color: "var(--subtle)" }}>
+              <span>本次已做 {Object.keys(st.rec).length} 题</span>
+              <span>正确率 {Object.keys(st.rec).length ? Math.round((Object.values(st.rec).filter((r) => r.r).length / Object.keys(st.rec).length) * 100) : 0}%（历史累计）</span>
+              <span>收藏 {st.fav.length}</span>
             </div>
           </div>
         ) : (
-          <div className={"flex flex-col gap-2.5 " + dstyle}>
+          <div className={"flex flex-col gap-4 " + dstyle}>
             {shown.map((q, i) => (
               <div key={q.id} onClick={() => setCur(i)}>
                 <QuestionCard q={q} focused={cur === i} revealed={!!rev[q.id]} onToggle={() => setRev((r) => ({ ...r, [q.id]: !r[q.id] }))} onTag={onTag} no={i + 1} />
               </div>
             ))}
-            {loading && <div className="skeleton h-40" />}
-            {!loading && !shown.length && <Empty />}
+            {loading && <div className="skeleton h-48" />}
+            {!loading && !shown.length && <Empty onClear={clearAll} />}
             <div ref={sentinel} className="h-4" />
+            {!loading && shown.length > 0 && shown.length >= total && (
+              <div className="py-6 text-center text-[0.8rem]" style={{ color: "var(--subtle)" }}>已经到底了 · 共 {total.toLocaleString()} 题</div>
+            )}
           </div>
         )}
       </section>
     </div>
   );
 }
-function Empty() {
-  return <div className="panel p-10 text-center" style={{ color: "var(--mut)" }}>没有符合条件的题目，试试清除部分筛选。</div>;
+
+function Empty({ onClear }: { onClear: () => void }) {
+  return (
+    <div className="panel flex flex-col items-center gap-3 px-6 py-16 text-center">
+      <span className="grid h-11 w-11 place-items-center rounded-full text-[1.1rem]" style={{ background: "var(--bg3)", color: "var(--mut)" }}>⌕</span>
+      <div className="text-[0.95rem] font-medium">没有符合条件的题目</div>
+      <div className="text-[0.84rem]" style={{ color: "var(--mut)" }}>试试减少几个筛选条件，或换个关键词。</div>
+      <button className="btn sm mt-1" onClick={onClear}>清除全部筛选</button>
+    </div>
+  );
 }

@@ -23,6 +23,18 @@ function emit(next: Store) {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {}
   subs.forEach((f) => f());
 }
+// 多个标签页同时使用时保持一致
+if (typeof window !== "undefined") {
+  window.addEventListener("storage", (e) => {
+    if (e.key !== KEY || !e.newValue) return;
+    try {
+      state = { ...empty, ...(JSON.parse(e.newValue) as Partial<Store>) };
+      loaded = true;
+      subs.forEach((f) => f());
+    } catch { /* 忽略损坏的数据 */ }
+  });
+}
+
 export function useStore(): Store {
   return useSyncExternalStore(
     (f) => { subs.add(f); return () => subs.delete(f); },
@@ -40,5 +52,15 @@ export const toggleFav = (id: string) => { load(); emit({ ...state, fav: flip(st
 export const toggleMastered = (id: string) => { load(); emit({ ...state, mastered: flip(state.mastered, id) }); };
 export const setNote = (id: string, v: string) => { load(); emit({ ...state, notes: { ...state.notes, [id]: v } }); };
 export const exportJSON = () => JSON.stringify(state, null, 1);
-export function importJSON(text: string) { load(); emit({ ...empty, ...JSON.parse(text) }); }
+export function importJSON(text: string) {
+  load();
+  const data = JSON.parse(text) as Partial<Store> | null;
+  if (!data || typeof data !== "object" || typeof data.rec !== "object") throw new Error("备份格式不对");
+  emit({
+    rec: data.rec ?? {},
+    fav: Array.isArray(data.fav) ? data.fav : [],
+    mastered: Array.isArray(data.mastered) ? data.mastered : [],
+    notes: data.notes && typeof data.notes === "object" ? data.notes : {},
+  });
+}
 export function clearAll() { load(); emit({ ...empty }); }

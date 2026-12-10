@@ -12,18 +12,20 @@ export function Html({ html, className = "" }: { html: string; className?: strin
 }
 export function Dots({ lv }: { lv: number }) {
   return (
-    <span className="inline-flex items-center gap-[2px]" title={LV[lv]}>
-      {[2, 3, 4, 5].map((i) => <i key={i} style={{ width: 5, height: 5, borderRadius: 3, background: i <= lv ? "var(--ac)" : "var(--bd)" }} />)}
+    <span className="inline-flex items-center gap-[3px]" title={LV[lv]} aria-label={LV[lv]}>
+      {[2, 3, 4, 5].map((i) => (
+        <i key={i} style={{ width: 5, height: 5, borderRadius: 3, background: i <= lv ? "var(--ac)" : "var(--bd)" }} />
+      ))}
     </span>
   );
 }
 
 interface Props {
   q: Q; focused?: boolean; revealed: boolean; onToggle: () => void; onTag?: (kind: string, v: string) => void;
-  onDone?: (c: boolean) => void; exam?: boolean; examPick?: string[]; onExamPick?: (k: string[]) => void; no?: number; hideMeta?: boolean;
+  onDone?: (c: boolean) => void; exam?: boolean; examPick?: string[]; onExamPick?: (k: string[]) => void; no?: number; hideMeta?: boolean; lock?: boolean;
 }
 
-export default function QuestionCard({ q, focused, revealed, onToggle, onTag, onDone, exam, examPick, onExamPick, no, hideMeta }: Props) {
+export default function QuestionCard({ q, focused, revealed, onToggle, onTag, onDone, exam, examPick, onExamPick, no, hideMeta, lock }: Props) {
   const st = useStore();
   const [picked, setPicked] = useState<string[]>([]);
   const [judged, setJudged] = useState<boolean | null>(null);
@@ -45,6 +47,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
 
   const cur = exam ? examPick ?? [] : picked;
   const choose = (k: string) => {
+    if (lock) return;
     if (exam) { onExamPick?.(multi ? (cur.includes(k) ? cur.filter((x) => x !== k) : [...cur, k]) : [k]); return; }
     if (judged !== null) return;
     if (multi) { setPicked((p) => (p.includes(k) ? p.filter((x) => x !== k) : [...p, k])); return; }
@@ -56,9 +59,10 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
     if (!focused || !isChoice || exam) return;
     const h = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement).tagName;
-      if (tag === "INPUT" || tag === "TEXTAREA" || e.metaKey || e.ctrlKey) return;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.metaKey || e.ctrlKey || e.altKey) return;
       const k = /^[1-6]$/.test(e.key) ? "ABCDEF"[+e.key - 1] : e.key.toUpperCase();
-      if (q.options.some((o) => o.key === k) && e.key.length === 1 && !(e.key === "f" || e.key === "F" || e.key === "m" || e.key === "M" || e.key === "r" || e.key === "R" || e.key === "j" || e.key === "k")) choose(k);
+      const reserved = ["F", "M", "R", "J", "K"];
+      if (!reserved.includes(k) && e.key.length === 1 && q.options.some((o) => o.key === k)) choose(k);
     };
     window.addEventListener("keydown", h);
     return () => window.removeEventListener("keydown", h);
@@ -78,79 +82,105 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
   };
   const s = q.source;
   const srcBits = [s.year, s.region, s.school, s.exam_type].filter(Boolean).join(" · ");
+  const needsReview = q.quality_flags.some((f) => f.startsWith("needs_review"));
 
   return (
     <article id={"q-" + q.id} className={"card " + (focused ? "focus" : "")}>
       {!hideMeta && (
-        <div className="mb-1.5 flex flex-wrap items-center gap-1.5 text-[0.8rem]">
-          {no !== undefined && <b>{no}.</b>}
-          <span className="mono" style={{ color: "var(--mut)" }}>{q.id}</span>
+        <div className="meta-row" style={{ color: "var(--mut)" }}>
+          {no !== undefined && <span className="no">{no}</span>}
+          <span className="mono" style={{ color: "var(--subtle)" }}>{q.id}</span>
           <button className="chip ac" onClick={() => onTag?.("type", q.type)}>{q.type}</button>
           <button className="chip" onClick={() => onTag?.("grade", q.grade)}>{q.grade}{q.grade_rj && q.grade_rj !== q.grade ? `（人教${q.grade_rj}）` : ""}</button>
-          <span className="chip"><Dots lv={q.difficulty} />&nbsp;{LV[q.difficulty]}</span>
+          <span className="chip" title={LV[q.difficulty]}><Dots lv={q.difficulty} />{LV[q.difficulty]}</span>
           {judged !== null && <span className={"chip " + (judged ? "ok" : "bad")}>{judged ? "答对" : "答错"}</span>}
-          {st.rec[q.id] && judged === null && <span className={"chip " + (st.rec[q.id].r ? "ok" : "bad")}>上次{st.rec[q.id].r ? "对" : "错"}·{st.rec[q.id].n}次</span>}
-          {q.quality_flags.some((f) => f.startsWith("needs_review")) && <span className="chip warn" title="标签置信度低，待人工复核">待复核</span>}
-          <span className="ml-auto flex gap-1">
-            <button className={"btn sm " + (fav ? "on" : "")} onClick={() => toggleFav(q.id)} title="收藏 (F)">{fav ? "★ 已收藏" : "☆ 收藏"}</button>
-            <button className={"btn sm " + (mastered ? "on" : "")} onClick={() => toggleMastered(q.id)} title="已掌握 (M)">{mastered ? "✓ 已掌握" : "掌握"}</button>
+          {st.rec[q.id] && judged === null && <span className={"chip " + (st.rec[q.id].r ? "ok" : "bad")}>上次{st.rec[q.id].r ? "对" : "错"} · {st.rec[q.id].n} 次</span>}
+          {needsReview && <span className="chip warn" title="标签置信度低，待人工复核">待复核</span>}
+          <span className="ml-auto flex gap-1.5">
+            <button className={"btn sm " + (fav ? "on" : "")} onClick={() => toggleFav(q.id)} title="收藏 (F)" aria-pressed={fav}>{fav ? "★ 已收藏" : "☆ 收藏"}</button>
+            <button className={"btn sm " + (mastered ? "on" : "")} onClick={() => toggleMastered(q.id)} title="标记已掌握 (M)" aria-pressed={mastered}>{mastered ? "✓ 已掌握" : "掌握"}</button>
           </span>
         </div>
       )}
+
       <Html html={q.stem} />
+
       {isChoice && (
         <div className={"opts " + layout}>
           {q.options.map((o) => (
-            <button key={o.key} className={"opt " + optCls(o.key)} onClick={() => choose(o.key)}>
-              <span className="k">{o.key}.</span><Html html={o.html} className="!leading-snug" />
+            <button key={o.key} className={"opt " + optCls(o.key)} onClick={() => choose(o.key)} aria-pressed={cur.includes(o.key)}>
+              <span className="k">{o.key}.</span><Html html={o.html} />
             </button>
           ))}
         </div>
       )}
+
       {!exam && isChoice && multi && judged === null && (
-        <div className="mt-1.5"><button className="btn sm pri" disabled={!picked.length} onClick={() => { done(choiceEqual(picked, q.choice_key)); if (!revealed) onToggle(); }}>提交多选</button></div>
+        <div className="mt-3">
+          <button className="btn sm pri" disabled={!picked.length} onClick={() => { done(choiceEqual(picked, q.choice_key)); if (!revealed) onToggle(); }}>
+            提交多选
+          </button>
+        </div>
       )}
+
       {!exam && !isChoice && q.blank_answers.length > 0 && (
-        <div className="mt-2 flex flex-wrap items-center gap-2">
+        <div className="mt-4 flex flex-wrap items-center gap-2.5">
           {q.blank_answers.map((_, i) => (
-            <label key={i} className="flex items-center gap-1 text-[0.85rem]">
+            <label key={i} className="flex items-center gap-1.5 text-[0.84rem]" style={{ color: "var(--mut)" }}>
               空{i + 1}
-              <input className={"input !w-28 " + (blankRes ? (blankRes[i] ? "!border-[var(--ok)]" : "!border-[var(--bad)]") : "")} value={blanks[i] ?? ""} disabled={blankRes !== null}
-                onChange={(e) => setBlanks((b) => { const n = [...b]; n[i] = e.target.value; return n; })} onKeyDown={(e) => e.key === "Enter" && blankRes === null && gradeBlanks()} />
+              <input
+                className={"input " + (blankRes ? (blankRes[i] ? "!border-[var(--ok)]" : "!border-[var(--bad)]") : "")}
+                style={{ width: 116, height: 30 }}
+                value={blanks[i] ?? ""}
+                disabled={blankRes !== null}
+                onChange={(e) => setBlanks((b) => { const n = [...b]; n[i] = e.target.value; return n; })}
+                onKeyDown={(e) => e.key === "Enter" && blankRes === null && gradeBlanks()}
+              />
             </label>
           ))}
           {blankRes === null && <button className="btn sm pri" onClick={gradeBlanks}>判分</button>}
         </div>
       )}
+
       {!exam && (
-        <div className="mt-2 flex flex-wrap items-center gap-1.5">
-          <button className="btn sm" onClick={onToggle}>{revealed ? "收起答案解析" : "答案 / 解析"} <span className="kbd">Space</span></button>
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <button className="btn sm" onClick={onToggle} aria-expanded={revealed}>
+            {revealed ? "收起答案解析" : "答案 / 解析"} <span className="kbd max-sm:hidden">Space</span>
+          </button>
           {!isChoice && q.blank_answers.length === 0 && judged === null && revealed && (
             <>
-              <span className="text-[0.8rem]" style={{ color: "var(--mut)" }}>对照参考答案自评：</span>
-              <button className="btn sm" onClick={() => done(true)}>✓ 我答对了</button>
-              <button className="btn sm" onClick={() => done(false)}>✗ 我答错了</button>
+              <span className="text-[0.8rem]" style={{ color: "var(--subtle)" }}>对照参考答案自评</span>
+              <button className="btn sm" onClick={() => done(true)}>✓ 答对了</button>
+              <button className="btn sm" onClick={() => done(false)}>✗ 答错了</button>
             </>
           )}
         </div>
       )}
+
       {revealed && !exam && (
         <div className="ans">
-          <h4>参考答案{q.quality_flags.includes("answer_from_analysis") ? "（取自来源解析中的“故选”）" : ""}</h4>
-          {isChoice ? <div className="font-semibold">{q.choice_key}</div> : <Html html={q.answer} />}
-          {q.analysis && <><h4 className="mt-2">解析</h4><Html html={q.analysis} /></>}
-          <textarea className="input mt-2 w-full text-[0.85rem]" rows={1} placeholder="笔记…" defaultValue={st.notes[q.id] ?? ""} onBlur={(e) => setNote(q.id, e.target.value)} />
+          <h4>参考答案{q.quality_flags.includes("answer_from_analysis") ? " · 取自来源解析“故选”" : ""}</h4>
+          {isChoice ? <div className="text-[1.02rem] font-semibold tracking-[0.06em]">{q.choice_key}</div> : <Html html={q.answer} />}
+          {q.analysis && <><h4 className="mt-4">解析</h4><Html html={q.analysis} /></>}
+          <textarea
+            className="input mt-3 w-full text-[0.85rem]"
+            rows={1}
+            placeholder="写点笔记，随手记下易错点…（自动保存）"
+            defaultValue={st.notes[q.id] ?? ""}
+            onBlur={(e) => setNote(q.id, e.target.value)}
+          />
         </div>
       )}
+
       {!hideMeta && (
-        <div className="mt-2 flex flex-wrap items-center gap-1 border-t pt-1.5 text-[0.78rem]" style={{ borderColor: "var(--bd)", color: "var(--mut)" }}>
+        <div className="card-foot" style={{ color: "var(--subtle)" }}>
           {q.unit_name && <button className="chip ac" onClick={() => onTag?.("unit", q.unit_name!)}>{q.unit_name}</button>}
-          {q.tags.topic_tags.slice(0, 5).map((t) => <button key={t} className="chip" onClick={() => onTag?.("topic", t)}>{t}</button>)}
+          {q.tags.topic_tags.slice(0, 4).map((t) => <button key={t} className="chip" onClick={() => onTag?.("topic", t)}>{t}</button>)}
           {q.tags.method_tags.slice(0, 2).map((t) => <button key={t} className="chip" onClick={() => onTag?.("method", t)}>{t}</button>)}
-          {q.tags.scene_tags.slice(0, 2).map((t) => <button key={t} className="chip" onClick={() => onTag?.("scene", t)}>{t}</button>)}
-          <span className="ml-auto">
-            来源：{s.site}{srcBits ? ` · ${srcBits}` : ""} · <a href={s.url} target="_blank" rel="noreferrer">原题 ↗</a>
-            {q.source_alt?.length ? ` · 另有${q.source_alt.length}处同题` : ""}
+          {q.tags.scene_tags.slice(0, 1).map((t) => <button key={t} className="chip" onClick={() => onTag?.("scene", t)}>{t}</button>)}
+          <span className="ml-auto text-[0.76rem]">
+            {s.site}{srcBits ? ` · ${srcBits}` : ""} · <a href={s.url} target="_blank" rel="noreferrer">原题 ↗</a>
+            {q.source_alt?.length ? ` · 另有 ${q.source_alt.length} 处同题` : ""}
           </span>
         </div>
       )}
