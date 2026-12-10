@@ -35,7 +35,7 @@ async function getPool(): Promise<Row[]> {
       grade: q.grade,
       simhash: q.simhash,
       topics: q.tags.topic_tags,
-      blanks: Math.max(q.blank_answers.length, (q.stem.replace(/<[^>]*>/g, "").match(/_{2,}|＿{2,}/g) ?? []).length),
+      blanks: (q.stem.replace(/<[^>]*>/g, "").match(/_{2,}|＿{2,}/g) ?? []).length,
     }));
   }
   return pool;
@@ -73,6 +73,7 @@ interface SectionSpec {
   blanksPer?: number;
   blanksMin?: number;
   long?: boolean;
+  variant?: "fillExperiment" | "hardExperiment";
 }
 
 interface BP {
@@ -97,11 +98,11 @@ const S = (title: string, kind: Kind, types: string[], count: number, total: num
 const sections = (unit = false): SectionSpec[] => [
   S("一、单项选择题", "single", ["单选"], 12, unit ? 12 : 36),
   S("二、作图题", "single", ["作图"], 2, 4),
-  S("三、填空题", "item", ["填空"], 3, unit ? 6 : 12),
+  S("三、实验填空题", "item", ["实验探究"], 3, unit ? 6 : 12, { variant: "fillExperiment" }),
   S("四、计算题", "item", ["计算"], 2, unit ? 12 : 20, { long: true }),
-  S("五、综合实验题", "item", ["实验探究"], 2, unit ? 16 : 28, { long: true }),
+  S("五、综合实验题", "item", ["实验探究"], 2, unit ? 16 : 28, { long: true, variant: "hardExperiment" }),
 ];
-const NOTE = "通用练习蓝图：12 道单选、2 道单问作图、3 道填空大题、2 道多问计算、2 道高难度多空综合实验；不是某校原卷";
+const NOTE = "通用练习蓝图：12 道单选、2 道单问作图、3 道实验填空大题（每题至少 5 空）、2 道多问计算、2 道高难度多空综合实验；不是某校原卷";
 export const PRESETS: Record<string, BP> = {
   unit: { title: "单元测试", minutes: 60, total: 50, note: NOTE, sections: sections(true) },
   mid: { title: "期中考试", minutes: 90, total: 100, note: NOTE, sections: sections() },
@@ -206,25 +207,26 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   const isObj = (types: string[]) => !types.some((t) => SUBJECTIVE.has(t));
 
   const candCache = new Map<string, Row[]>();
-  function eligible(r: Row, types: string[]): boolean {
-    if (!types.includes(r.type)) return false;
+  function eligible(r: Row, spec: SectionSpec): boolean {
+    if (!spec.types.includes(r.type)) return false;
     const text = r.q.stem.replace(/<[^>]*>/g, "");
     if (r.type === "单选") return r.q.options.length === 4 && /^[A-D]$/.test(r.q.choice_key ?? "") && !r.q.options.some(o => /[（(][2-9][）)]/.test(o.html));
     if (r.type === "作图") return r.q.subs <= 1 && text.length < 300 && /画|作图|连接/.test(text) && !/[①②③④⑤⑴⑵⑶]|[（(][1-9][）)]/.test(text) && !/解释|计算|求出|实验步骤|实验现象|写出|证明/.test(text);
     if (r.type === "填空") return r.blanks >= 2 && r.q.options.length === 0;
     const numbered = new Set(Array.from(text.matchAll(/[（(]([1-9])[）)]|([⑴⑵⑶⑷⑸])|([①②③④⑤])/g), m => m[1] || m[2] || m[3]));
     if (r.type === "计算") return r.q.subs >= 2 && numbered.size >= 2 && r.q.options.length === 0;
-    if (r.type === "实验探究") return r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 4 && r.q.options.length === 0;
+    if (spec.variant === "fillExperiment") return r.type === "实验探究" && r.difficulty < 5 && r.q.subs >= 2 && numbered.size >= 2 && r.blanks >= 5 && r.q.options.length === 0;
+    if (spec.variant === "hardExperiment") return r.type === "实验探究" && r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 5 && r.q.options.length === 0;
     return true;
   }
-  function candsOf(types: string[]): Row[] {
-    const key = types.join("|");
-    if (!candCache.has(key)) candCache.set(key, rows.filter(r => eligible(r, types)));
+  function candsOf(spec: SectionSpec): Row[] {
+    const key = spec.variant ?? spec.types.join("|");
+    if (!candCache.has(key)) candCache.set(key, rows.filter(r => eligible(r, spec)));
     return candCache.get(key)!;
   }
   // 优先严格使用指定范围；只有当前范围候选不足时才逐步扩大，并记录每次扩展。
-  function candidates(types: string[], localGaps: string[], section: string): Row[] {
-    const all = candsOf(types).filter(r => !blocked(r));
+  function candidates(spec: SectionSpec, localGaps: string[], section: string): Row[] {
+    const all = candsOf(spec).filter(r => !blocked(r));
     const inScope = all.filter(r => scopeSet.has(r));
     if (inScope.length) return inScope;
     const grade = all.filter(r => r.grade === p.grade);
@@ -303,7 +305,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
         let blanks = 0;
         let guard = 0;
         while (blanks < targetBlanks && guard++ < 40) {
-          const all = candsOf(spec.types).filter((r) => !blocked(r));
+          const all = candsOf(spec).filter((r) => !blocked(r));
           if (!all.length) break;
           // 只补不超过剩余空数的题，才能把大题空数压到目标值
           const fit = all.filter((r) => r.blanks <= targetBlanks - blanks);
@@ -340,7 +342,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const picked: Row[] = [];
     const sectionUnits = new Map<string, number>();
     for (let i = 0; i < spec.count; i++) {
-      const cands = candidates(spec.types, localGaps, spec.title);
+      const cands = candidates(spec, localGaps, spec.title);
       if (!cands.length) {
         localGaps.push(`${spec.title}第${i + 1}题：题库内无可用候选`);
         continue;
@@ -405,8 +407,9 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const n = b.rows.length;
     const scores = distribute(secTotal, b.rows.map(() => 1));
     const each = Math.min(...scores);
-    const items: PaperItem[] = b.rows.map((r, i) => ({ q: r.q, score: scores[i], no: ++no }));
-    sections.push({ title: b.spec.title, type: b.spec.types[0], each, unit: "item", items });
+    const items: PaperItem[] = b.rows.map((r, i) => ({ q: r.q, score: scores[i], no: ++no, ...(b.spec.variant ? { blanks: r.blanks } : {}) }));
+    sections.push({ title: b.spec.title, type: b.spec.variant === "fillExperiment" ? "实验填空" : b.spec.types[0], each, unit: "item", items,
+      ...(b.spec.variant ? { blanks: b.rows.reduce((sum, r) => sum + r.blanks, 0) } : {}) });
   }
 
   /* ---------------- 报告 ---------------- */
@@ -445,7 +448,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   const cntPct = (i: number) => pct([cntByCls.easy, cntByCls.mid, cntByCls.hard][i], chosen.length);
 
   const structure = sections
-    .map((s) => (s.groups ? `${s.title.replace(/^[一二三四五六七八九十]、/, "")}${s.groups.length}大题/${s.blanks}空` : `${s.title.replace(/^[一二三四五六七八九十]、/, "")}${s.items.length}题`))
+    .map((s) => (s.groups ? `${s.title.replace(/^[一二三四五六七八九十]、/, "")}${s.groups.length}大题/${s.blanks}空` : `${s.title.replace(/^[一二三四五六七八九十]、/, "")}${s.items.length}题${s.blanks ? `/${s.blanks}空` : ""}`))
     .join(" · ");
 
   const gradeLabel = p.preset === "zhongkao" ? "九年级" : p.grade;
@@ -470,7 +473,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
       avgDifficulty: chosen.length ? +(chosen.reduce((a, c) => a + c.difficulty, 0) / chosen.length).toFixed(2) : 0,
       duplicates: dupSkipped,
       gaps,
-      blueprint: `${bp.note}。选择/填空/作图按题量难度 易:中:难 = ${objPct(0)}:${objPct(1)}:${objPct(2)}（目标 60:30:10）；全卷按题量 ${cntPct(0)}:${cntPct(1)}:${cntPct(2)}，按分值 ${scoreByCls.easy}:${scoreByCls.mid}:${scoreByCls.hard}；总分 ${total}/${bp.total}`,
+      blueprint: `${bp.note}。选择/作图按题量难度 易:中:难 = ${objPct(0)}:${objPct(1)}:${objPct(2)}（目标 60:30:10）；全卷按题量 ${cntPct(0)}:${cntPct(1)}:${cntPct(2)}，按分值 ${scoreByCls.easy}:${scoreByCls.mid}:${scoreByCls.hard}；总分 ${total}/${bp.total}`,
       structure,
       coverage: {
         units: coveredUnits.size,
