@@ -8,3 +8,12 @@ next-env.d.ts
 # 构建期生成的静态数据
 public/data/
 public/img/
+
+# 上传的原始题图：不进 git（入库结果会复制到发布目录 physic/img/）
+data/cache/*
+!data/cache/README.md
+!data/cache/.gitkeep
+data/img/
+data/img.tmp/
+data/reports/image_map.json
+data/reports/image_ingest.json

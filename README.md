@@ -24,7 +24,9 @@ npm ci
 npm run build:site     # 生成静态数据 + next build + 同步到仓库根 physic/
 ```
 
-题库数据在 `apps/physic/data/`，流水线脚本在 `pipeline/`、`crawler/`、`scripts/`。题图（`data/img/`，约 15,466 个文件）尚未导入，页面暂以占位显示；放入后重新构建即可恢复。移植细节见 [`apps/physic/docs/PORTING.md`](apps/physic/docs/PORTING.md)。
+题库数据在 `apps/physic/data/`，流水线脚本在 `pipeline/`、`crawler/`、`scripts/`。移植细节见 [`apps/physic/docs/PORTING.md`](apps/physic/docs/PORTING.md)。
+
+**题目图片**：把题图丢进 `apps/physic/data/cache/`（文件名保持题库里的 hash 名最稳），重新 `npm run build:site` 即可自动认图、逐张替换 `<img>` 并复制到 `physic/img/`。匹配规则、缺图/冲突处理与自检见 [`apps/physic/docs/IMAGES.md`](apps/physic/docs/IMAGES.md)。未匹配到的图片只会把它自己换成「题图暂未导入」占位，不会错位或顶替成别的题图。
 
 墨序是一款运行在浏览器中的算法学习与写作工具。你可以用 Markdown 整理题解，在 C++ 工作台编写代码、管理样例和进行对拍，也可以通过函数画板、几何工具和文件比较辅助分析。
 
