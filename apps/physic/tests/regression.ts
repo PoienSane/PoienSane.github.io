@@ -2,6 +2,8 @@ import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { buildPaper } from '../src/lib/paper';
 import { listQuestions } from '../src/lib/data';
+import { apiGet } from '../src/lib/api';
+import type { PaperResult } from '../src/lib/types';
 import type { Q } from '../src/lib/types';
 const bank = JSON.parse(readFileSync('public/data/questions.json', 'utf8')) as Q[];
 globalThis.fetch = (async () => ({ ok: true, json: async () => bank })) as unknown as typeof fetch;
@@ -10,7 +12,7 @@ async function main() {
   assert.equal(q.type, '实验探究'); assert.equal(q.options.length, 0);
   assert.match(q.stem, /（3）/); assert.match(q.stem, /（4）/); assert.match(q.stem, /<table>/);
   assert.match(q.answer, /0.28/);
-  for (let seed = 0; seed < 30; seed++) {
+  for (const seed of [...Array.from({length: 30}, (_, i) => i), 1145141919810]) {
     const p = await buildPaper({ preset: 'zhongkao', grade: '九上', seed });
     const choices = p.sections[0].items;
     assert.equal(choices.length, 12);
@@ -19,9 +21,13 @@ async function main() {
     if (p.sections.some(s => s.items.some(i => i.q.stem.includes('img-ph')))) assert(p.report.gaps.some(g => g.includes('缺图')));
     const [_, drawings, blanks, calculations, experiments] = p.sections;
     assert(drawings.items.every(i => i.q.subs <= 1 && !/[①②③④⑤⑴⑵⑶]|[（(][1-9][）)]/.test(i.q.stem.replace(/<[^>]*>/g, ''))));
-    assert(blanks.items.every(i => i.q.type === '填空' && (i.q.stem.match(/_{2,}|＿{2,}/g) ?? []).length >= 2));
+    assert.equal(blanks.type, '实验填空');
+    assert(!blanks.groups);
+    assert(blanks.items.every(i => (i.blanks ?? 0) >= 5));
+    assert.equal(blanks.blanks, blanks.items.reduce((n, i) => n + (i.blanks ?? 0), 0));
+    assert(blanks.items.every(i => i.q.type === '实验探究' && i.q.difficulty < 5 && i.q.subs >= 2 && (i.q.stem.replace(/<[^>]*>/g, '').match(/_{2,}|＿{2,}/g) ?? []).length >= 5));
     assert(calculations.items.every(i => i.q.type === '计算' && i.q.subs >= 2));
-    assert(experiments.items.every(i => i.q.type === '实验探究' && i.q.difficulty === 5 && i.q.subs >= 3 && (i.q.stem.match(/_{2,}|＿{2,}/g) ?? []).length >= 4));
+    assert(experiments.items.every(i => i.q.type === '实验探究' && i.q.difficulty === 5 && i.q.subs >= 3 && (i.q.stem.replace(/<[^>]*>/g, '').match(/_{2,}|＿{2,}/g) ?? []).length >= 5));
     assert.equal(new Set(p.sections.flatMap(s => s.items.map(i => i.q.id))).size, 21);
     assert(choices.every(i => i.q.type === '单选' && i.q.options.length === 4 && /^[A-D]$/.test(i.q.choice_key ?? '') && !i.q.options.some(o => /[（(][2-9][）)]/.test(o.html))));
   }
@@ -32,8 +38,12 @@ async function main() {
     assert.deepEqual(first, second);
     assert.deepEqual(first.sections.map(s => s.items.length), [12, 2, 3, 2, 2]);
     assert.equal(first.meta.total, preset === 'unit' ? 50 : 100);
+    assert(first.sections[2].items.every(i => i.q.type === '实验探究' && (i.q.stem.replace(/<[^>]*>/g, '').match(/_{2,}|＿{2,}/g) ?? []).length >= 5));
     if (preset === 'unit') assert(first.report.gaps.some(g => g.includes('扩大到')));
   }
+  const direct = await buildPaper({ preset: 'zhongkao', grade: '九上', seed: 1145141919810 });
+  const viaApi = await apiGet('/api/paper?preset=zhongkao&grade=九上&seed=1145141919810') as PaperResult;
+  assert.deepEqual(viaApi, direct);
   const a = await listQuestions({ q: '小灯泡 滑动变阻器' }, { limit: 20, offset: 0 });
   assert(a.total > 0);
   const scoped = await listQuestions({ q: '小灯泡 滑动变阻器', ids: ['q_626e124735'] }, { limit: 20, offset: 0 });
@@ -48,6 +58,6 @@ async function main() {
   assert((await listQuestions({ q: '电压表' }, { limit: 20, offset: 0 })).total > 0);
   const b = await listQuestions({ q: 'q_626e124735' }, { limit: 20, offset: 0 });
   assert.equal(b.items[0].id, 'q_626e124735');
-  console.log('题型纠正、30 个种子组卷、关键词与题号搜索通过');
+  console.log('题型纠正、30 个种子及指定长种子组卷、关键词与题号搜索通过');
 }
 main().catch(e => { console.error(e); process.exitCode = 1; });

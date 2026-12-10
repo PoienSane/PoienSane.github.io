@@ -200,7 +200,7 @@ export default function PaperPage() {
               <>
                 <div className="blueprint-head"><div><div className="workspace-kicker"><span className="status-dot" /> 卷面蓝图</div><h2>从一份完整的练习开始</h2><p>保留原题材料与小问，不把无关题目拼成大题。</p></div><span className="section-badge">{PRESETS[preset]?.total} 分 · {PRESETS[preset]?.minutes} 分钟</span></div>
                 <div className="blueprint-grid">
-                  {[["01", "单项选择", "12 题", "基础与综合"], ["02", "单问作图", "2 题", "独立作图"], ["03", "填空大题", "3 题", "每题多空"], ["04", "计算题", "2 题", "每题多问"], ["05", "综合实验", "2 题", "高难度 · 多空"]].map(([n, name, count, desc]) => <div className="blueprint-item" key={n}><span className="blueprint-number">{n}</span><b>{name}</b><strong>{count}</strong><small>{desc}</small></div>)}
+                  {[["01", "单项选择", "12 题", "基础与综合"], ["02", "单问作图", "2 题", "独立作图"], ["03", "实验填空", "3 题", "每题至少 5 空"], ["04", "计算题", "2 题", "每题多问"], ["05", "综合实验", "2 题", "高难度 · 多空"]].map(([n, name, count, desc]) => <div className="blueprint-item" key={n}><span className="blueprint-number">{n}</span><b>{name}</b><strong>{count}</strong><small>{desc}</small></div>)}
                 </div>
                 <div className="blueprint-footer"><span>◈ &nbsp;选题范围不足时会明确提示，不以错题型凑数</span><span>通用练习蓝图 · 非某校原卷</span></div>
               </>
