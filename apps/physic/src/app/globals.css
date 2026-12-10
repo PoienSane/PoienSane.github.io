@@ -107,3 +107,11 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); }
   .sheet .sealline { position: fixed; }
   .sheet h1 { string-set: ptitle content(); }
 }
+
+/* 题图缺失占位（图片资源尚未导入时） */
+.img-ph {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 108px; min-height: 50px; margin: 2px 0; padding: 8px 12px;
+  border: 1px dashed var(--bd); border-radius: 6px;
+  background: var(--bg2); color: var(--mut); font-size: 0.78rem; line-height: 1.4;
+}
