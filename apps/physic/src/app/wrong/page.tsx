@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
 import { clearAll, exportJSON, importJSON, toggleMastered, useStore } from "@/lib/store";
+import { apiGet } from "@/lib/api";
 
 export default function WrongPage() {
   const st = useStore();
@@ -16,8 +17,8 @@ export default function WrongPage() {
   useEffect(() => {
     if (!wrongIds.length) { setItems([]); return; }
     setLoading(true);
-    fetch("/api/questions?limit=100&ids=" + wrongIds.slice(0, 100).join(",")).then((r) => r.json()).then((r) => {
-      const m = new Map((r.items as Q[]).map((q) => [q.id, q]));
+    apiGet("/api/questions?limit=100&ids=" + wrongIds.slice(0, 100).join(",")).then((res) => {
+      const m = new Map(((res as { items: Q[] }).items).map((q) => [q.id, q]));
       setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
     }).finally(() => setLoading(false));
     // eslint-disable-next-line react-hooks/exhaustive-deps

@@ -4,3 +4,7 @@ out/
 next-env.d.ts
 *.tsbuildinfo
 .DS_Store
+
+# 构建期生成的静态数据
+public/data/
+public/img/

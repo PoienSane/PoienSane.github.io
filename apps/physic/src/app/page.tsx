@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
 import { toggleFav, toggleMastered, useStore } from "@/lib/store";
+import { apiGet } from "@/lib/api";
 
 type KV = { k: string | number; n: number };
 interface Meta { total: number; withImg: number; withSourceTag: number; grade: KV[]; type: KV[]; level: KV[]; domain: KV[]; unit: KV[]; year: KV[]; examType: KV[]; topic: KV[]; method: KV[]; scene: KV[] }
@@ -77,7 +78,7 @@ export default function Page() {
   }, [flag, st.fav, st.rec, st.mastered]);
   const idsKey = ids?.join(",");
 
-  useEffect(() => { fetch("/api/meta").then((r) => r.json()).then(setMeta); }, []);
+  useEffect(() => { apiGet("/api/meta").then((m) => setMeta(m as Meta)); }, []);
   useEffect(() => {
     const sp = new URLSearchParams(location.search);
     const init: Partial<F> = {};
@@ -92,7 +93,7 @@ export default function Page() {
     loadingRef.current = true; setLoading(true);
     try {
       const lim = mode === "practice" ? 1 : 20;
-      const r = await fetch("/api/questions?" + qs(f, { limit: lim, offset, ...(mode === "practice" ? { seed } : {}) }, ids)).then((x) => x.json());
+      const r = await apiGet("/api/questions?" + qs(f, { limit: lim, offset, ...(mode === "practice" ? { seed } : {}) }, ids)) as { total: number; items: Q[] };
       setTotal(r.total);
       setItems((p) => (reset ? r.items : [...p, ...r.items]));
       if (reset) setCur(0);

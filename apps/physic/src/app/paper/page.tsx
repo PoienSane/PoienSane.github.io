@@ -5,6 +5,7 @@ import type { PaperResult, PaperItem } from "@/lib/types";
 import { GRADES, unitsOfGrade } from "@/lib/units";
 import { choiceEqual } from "@/lib/grade";
 import { record } from "@/lib/store";
+import { apiGet } from "@/lib/api";
 
 const PRESET_LABEL: Record<string, string> = { unit: "单元测试", mid: "期中（前半册）", final: "期末（全册）", zhongkao: "中考模拟（全范围）" };
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
@@ -36,7 +37,7 @@ export default function PaperPage() {
     const p = o ?? { preset, grade, unit, seed };
     setLoading(true); setExam(null);
     try {
-      const r: PaperResult = await fetch(`/api/paper?preset=${p.preset}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}`).then((x) => x.json());
+      const r = await apiGet(`/api/paper?preset=${p.preset}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}`) as PaperResult;
       setPaper(r);
       history.replaceState(null, "", `#preset=${p.preset}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}`);
     } finally { setLoading(false); }
