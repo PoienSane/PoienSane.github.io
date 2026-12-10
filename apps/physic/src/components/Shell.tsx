@@ -29,6 +29,21 @@ export default function Shell({ children }: { children: ReactNode }) {
     localStorage.setItem("pb.theme", theme);
     localStorage.setItem("pb.fs", String(fs));
   }, [theme, fs]);
+  // 题图资源尚未导入时，把 404 的图片换成占位提示，避免整页破图标
+  useEffect(() => {
+    const onErr = (e: Event) => {
+      const img = e.target as HTMLImageElement | null;
+      if (!img || img.tagName !== "IMG" || img.dataset.missing === "1") return;
+      img.dataset.missing = "1";
+      const ph = document.createElement("span");
+      ph.className = "img-ph";
+      ph.textContent = "题图暂未导入";
+      img.replaceWith(ph);
+    };
+    document.addEventListener("error", onErr, true);
+    return () => document.removeEventListener("error", onErr, true);
+  }, []);
+
   useEffect(() => {
     const click = (e: MouseEvent) => {
       const el = e.target as HTMLElement;
