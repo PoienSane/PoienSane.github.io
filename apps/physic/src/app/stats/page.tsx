@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { apiGet } from "@/lib/api";
 
 type KV = { k: string | number; n: number };
 interface Pipe { generated_at: string; pages_cached: number; parsed: number; answer_missing_pending: number; dropped: Record<string, number>; duplicates_merged: number; total_in_bank: number; with_source_tag: number; with_images: number; needs_review: number; broken_images: number; topics_under_15: string[] }
@@ -25,7 +26,7 @@ function Bars({ title, rows, total, warnBelow }: { title: string; rows: KV[]; to
 
 export default function Stats() {
   const [d, setD] = useState<Data | null>(null);
-  useEffect(() => { fetch("/api/stats").then((r) => r.json()).then(setD); }, []);
+  useEffect(() => { apiGet("/api/stats").then((r) => setD(r as Data)); }, []);
   if (!d) return <div className="skeleton h-60" />;
   const f = d.facets, p = d.pipeline;
   const T = f.total || 1;

@@ -25,7 +25,34 @@
 `server-api/` 不参与构建（静态导出不支持 Route Handlers），只作为接口语义的参考实现保留。
 `next.config.ts` 已改为 `output: "export"` + `basePath: "/physic"` + `trailingSlash: true`。
 
-## 二、还缺的文件（由 import 扫描得出，需要下一批提供）
+## 二、第二批已就位
+
+- 组件：`src/components/{Shell,QuestionCard}.tsx`
+- 领域库：`src/lib/{types,store,units,grade}.ts`、`src/lib/unit_mapping.json`
+- 数据：`data/questions.json`（5,239 题）、`data/pending.json`、`data/unit_mapping.json`
+- 数据库代码保留在 `src/db/`，静态版不再引用（仅作参考）
+
+静态化改造已完成：
+
+| 原服务端 | 现在 |
+| --- | --- |
+| `lib/data.ts`（PostgreSQL 查询） | 浏览器加载 `data/questions.json` 后内存筛选/排序/分页，`facets()` 实时聚合（约 50 ms） |
+| `lib/paper.ts`（SQL 取候选 + 回查） | 同一套蓝图/去重/缺口算法在内存题目池上运行，`mulberry32` seed 仍可复现 |
+| `fetch("/api/*")` | `lib/api.ts` 的 `apiGet(url)`，保留原查询串语义 |
+| `/api/img/<hash>.png` | 构建期改写为 `/physic/img/<hash>.png` |
+| `reports/stats.json` | 若有则复制；当前缺失，数据后台的流水线漏斗留空 |
+
+## 三、仍缺：图片资源
+
+题库里有 **17,089 处图片引用、15,466 个独立文件**（`data/img/<14位hash>.png`）。
+这批图片尚未提供，构建时会在 `data/img/` 缺失的情况下给出警告，页面中的图片会 404。
+图床/体积方案见下方「体积控制」。
+
+## 四、待补的流水线文件（可选）
+
+`crawler/`、`pipeline/`、`scripts/`、`data/reports/`、`data/cache/` —— 用于「一条命令重建题库」。
+
+## 五、原方案留档（静态化思路）
 
 组件：
 

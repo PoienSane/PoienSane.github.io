@@ -4,7 +4,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "build:site": "next build && node scripts/publish.mjs",
+    "build:site": "node scripts/prepare-data.mjs && next build && node scripts/publish.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
