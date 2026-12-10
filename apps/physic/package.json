@@ -4,9 +4,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "build:site": "node scripts/prepare-data.mjs && next build && node scripts/publish.mjs",
+    "build:site": "node scripts/ingest-images.mjs && node scripts/prepare-data.mjs && next build && node scripts/publish.mjs",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "ingest": "node scripts/ingest-images.mjs"
   },
   "dependencies": {
     "cheerio": "^1.2.0",
