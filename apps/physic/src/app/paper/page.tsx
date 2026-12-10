@@ -36,6 +36,7 @@ export default function PaperPage() {
   useEffect(() => { if (!units.find((u) => u.name === unit)) setUnit(units[0]?.name ?? ""); }, [units, unit]);
 
   const gen = useCallback(async (o?: { preset: string; grade: string; unit: string; seed: number }) => {
+    if (exam && !exam.submitted && !confirm("重新组卷会丢失当前考试作答，确定继续？")) return;
     const p = o ?? { preset, grade, unit, seed };
     setLoading(true); setExam(null);
     try {
@@ -43,7 +44,7 @@ export default function PaperPage() {
       setPaper(r);
       history.replaceState(null, "", `#preset=${p.preset}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}`);
     } finally { setLoading(false); }
-  }, [preset, grade, unit, seed]);
+  }, [preset, grade, unit, seed, exam]);
 
   useEffect(() => {
     const h = new URLSearchParams(location.hash.slice(1));
@@ -170,7 +171,7 @@ export default function PaperPage() {
                 <input type="checkbox" checked={seal} onChange={(e) => setSeal(e.target.checked)} /> 左侧密封线
               </label>
               <button className="btn pri" onClick={() => window.print()}>打印 / 导出 PDF（A4）</button>
-              <button className="btn" onClick={() => { setExam({ start: Date.now(), picks: {}, submitted: false }); setLeft(paper.meta.minutes * 60); window.scrollTo({ top: 0 }); }}>
+              <button className="btn" onClick={() => { if (exam && !confirm("开始新考试会丢失当前考试作答，确定继续？")) return; setExam({ start: Date.now(), picks: {}, submitted: false }); setLeft(paper.meta.minutes * 60); window.scrollTo({ top: 0 }); }}>
                 在线考试模式（{paper.meta.minutes} 分钟）
               </button>
               <p className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
@@ -211,13 +212,14 @@ export default function PaperPage() {
               </span>
               <span className="ml-auto flex gap-2">
                 {!exam.submitted && <button className="btn sm pri" onClick={submit}>交卷</button>}
-                <button className="btn sm" onClick={() => setExam(null)}>退出</button>
+                <button className="btn sm" onClick={() => { if (exam.submitted || confirm("返回试卷会丢失当前作答，确定退出？")) setExam(null); }}>返回试卷</button>
               </span>
             </div>
             {exam.submitted && (
               <div className="panel mb-4 p-4 text-[0.88rem] leading-relaxed">
                 <b>作答报告</b>：选择题 {gotObj.length}/{objective.length} 题正确，客观题得分 {gotObj.reduce((a, i) => a + i.score, 0)}/{objective.reduce((a, i) => a + i.score, 0)} 分；
-                用时 {Math.round((Date.now() - exam.start) / 60000)} 分钟。填空、实验、计算等主观题请对照下方答案自评，逐题点“我答对了 / 答错了”会计入错题本与薄弱点统计。
+                填空、实验、计算等主观题请对照下方答案自评；判定后可撤销。
+                <div className="mt-2"><b>需复查的选择题：</b>{objective.filter(it => !choiceEqual(exam.picks[it.q.id] ?? [], it.q.choice_key)).length === 0 ? "无" : objective.filter(it => !choiceEqual(exam.picks[it.q.id] ?? [], it.q.choice_key)).map(it => <a key={it.q.id} className="chip bad mr-1" href={"#q-" + it.q.id}>第 {all.indexOf(it) + 1} 题 · {exam.picks[it.q.id]?.join("") || "未答"} / {it.q.choice_key}</a>)}</div>
               </div>
             )}
             <div className="flex flex-col gap-4">

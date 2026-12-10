@@ -263,11 +263,16 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const key = types.join("|");
     const hit = candCache.get(key);
     if (hit) return hit;
-    let list = scope.filter((r) => types.includes(r.type));
+    // 选择题要求完整的四个选项与可判定答案；解析疑似吞入小问时宁缺毋滥。
+    const eligible = (r: Row) => types.includes(r.type) && (r.type !== "单选" || (
+      r.q.options.length === 4 && /^[A-D]$/.test(r.q.choice_key ?? "") &&
+      !r.q.options.some(o => /[（(][2-9][）)]/.test(o.html))
+    ));
+    let list = scope.filter(eligible);
     if (!list.length && p.preset !== "zhongkao") {
-      list = rows.filter((r) => types.includes(r.type) && r.grade === p.grade);
+      list = rows.filter((r) => eligible(r) && r.grade === p.grade);
     }
-    if (!list.length) list = rows.filter((r) => types.includes(r.type));
+    if (!list.length) list = rows.filter(eligible);
     candCache.set(key, list);
     return list;
   }

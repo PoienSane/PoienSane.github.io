@@ -92,10 +92,10 @@ body {
   background: var(--page);
   color: var(--fg);
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, "Noto Sans CJK SC", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  line-height: 1.65;
+  line-height: 1.5;
   text-rendering: optimizeLegibility;
   font-feature-settings: "kern" 1, "liga" 1;
   letter-spacing: -0.003em;
@@ -231,8 +231,8 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
 .navlink.act { color: var(--fg); background: var(--bg3); font-weight: 600; }
 
 /* ---------- 题目内容 ---------- */
-.qc { line-height: 1.72; word-break: break-word; font-size: 1rem; }
-.qc p { margin: 0.38em 0; }
+.qc { line-height: 1.52; word-break: break-word; font-size: 1rem; }
+.qc p { margin: 0.28em 0; }
 .qc img { max-width: 100%; height: auto; vertical-align: middle; cursor: zoom-in; border-radius: 6px; }
 .qc p.fig { text-align: center; margin: 0.7em 0; break-inside: avoid; }
 .qc p.fig img { display: inline-block; max-width: min(100%, 520px); }
@@ -393,3 +393,10 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* 紧凑阅读与搜索输入：显式覆盖表单默认内边距，避免图标压字 */
+.input.search-input { padding-left: 38px; padding-right: 38px; }
+.qc { overflow-wrap: anywhere; }
+.qc table { max-width: 100%; display: block; overflow-x: auto; }
+.qc .katex-display { overflow-x: auto; overflow-y: hidden; }
+@media print { .qc table { display: table; } .qc .katex-display { overflow: visible; } }

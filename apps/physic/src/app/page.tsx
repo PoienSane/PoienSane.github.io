@@ -89,6 +89,7 @@ export default function Page() {
   const [qtext, setQtext] = useState("");
   const [sideOpen, setSideOpen] = useState(false);
   const loadingRef = useRef(false);
+  const requestRef = useRef(0);
   const sentinel = useRef<HTMLDivElement>(null);
 
   const ids = useMemo(() => {
@@ -111,9 +112,11 @@ export default function Page() {
   const fetchPage = useCallback(async (offset: number, reset: boolean) => {
     if (loadingRef.current) return;
     loadingRef.current = true; setLoading(true);
+    const request = ++requestRef.current;
     try {
       const lim = mode === "practice" ? 1 : 20;
       const r = await apiGet("/api/questions?" + qs(f, { limit: lim, offset, ...(mode === "practice" ? { seed } : {}) }, ids)) as { total: number; items: Q[] };
+      if (request !== requestRef.current) return;
       setTotal(r.total);
       setItems((p) => {
         if (reset) return r.items;
@@ -122,7 +125,7 @@ export default function Page() {
         return [...p, ...r.items.filter((x) => !seen.has(x.id))];
       });
       if (reset) setCur(0);
-    } finally { loadingRef.current = false; setLoading(false); }
+    } finally { if (request === requestRef.current) { loadingRef.current = false; setLoading(false); } }
   }, [f, ids, mode, seed]);
   // 条件变化（筛选 / 搜索 / 模式 / 种子）时回到第一题，避免页码与内容错位
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -232,8 +235,8 @@ export default function Page() {
           <label className="relative min-w-[180px] flex-1">
             <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2"><SearchIcon /></span>
             <input
-              className="input w-full pl-9 pr-9"
-              placeholder="搜索题干、知识点、来源…（空格分隔多个词）"
+              className="input search-input w-full"
+              placeholder="搜索题干、知识点、题号（空格分隔）"
               value={qtext}
               onChange={(e) => setQtext(e.target.value)}
               onKeyDown={(e) => { if (e.key === "Escape") { setQtext(""); (e.target as HTMLInputElement).blur(); } }}

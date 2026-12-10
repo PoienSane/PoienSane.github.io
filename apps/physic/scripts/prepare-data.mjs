@@ -70,6 +70,14 @@ function prep(html) {
 }
 
 for (const q of bank) {
+  // 此题的 A/B 是实验小问的选项，原解析器误把其后的（3）（4）吞入 B。
+  if (q.id === "q_626e124735" && q.options.length === 2) {
+    q.stem += q.options.map(o => `<p>${o.key}. ${o.html}</p>`).join("");
+    q.options = [];
+    q.type = "实验探究";
+    q.choice_key = null;
+    q.quality_flags.push("needs_review_type_corrected");
+  }
   q.stem = prep(q.stem);
   q.answer = prep(q.answer);
   q.analysis = prep(q.analysis);

@@ -58,6 +58,27 @@ export function parseFilter(sp: URLSearchParams): Filter {
   };
 }
 
+// 本地检索：Unicode 归一化、忽略标点/空白；多词同时命中，题号与完整短语优先。
+const normalizeSearch = (s: string) => s.normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, "");
+const searchCache = new WeakMap<Q, string>();
+function searchText(q: Q): string {
+  let text = searchCache.get(q);
+  if (text === undefined) {
+    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.unit_name ?? "", q.tags.topic_tags.join(" ")].join(" "));
+    searchCache.set(q, text);
+  }
+  return text;
+}
+function searchScore(query: string, q: Q): number {
+  const words = query.trim().split(/\s+/).map(normalizeSearch).filter(Boolean).slice(0, 8);
+  if (!words.length) return 1;
+  const text = searchText(q);
+  if (!words.every(w => text.includes(w))) return 0;
+  const phrase = normalizeSearch(query);
+  return 1 + (text.includes(phrase) ? 10 : 0) + (normalizeSearch(q.id).includes(phrase) ? 50 : 0)
+    + words.filter(w => normalizeSearch(q.tags.topic_tags.join(" ") + (q.unit_name ?? "")).includes(w)).length * 3;
+}
+
 function matches(f: Filter, q: Q): boolean {
   if (f.grade && !f.grade.includes(q.grade)) return false;
   if (f.type && !f.type.includes(q.type)) return false;
@@ -76,12 +97,7 @@ function matches(f: Filter, q: Q): boolean {
   if (f.ids) {
     if (!f.ids.includes(q.id)) return false;
   }
-  if (f.q) {
-    const hay = (q.search || "").toLowerCase();
-    for (const w of f.q.split(/\s+/).filter(Boolean).slice(0, 5)) {
-      if (!hay.includes(w.replace(/[%_]/g, "").toLowerCase())) return false;
-    }
-  }
+  if (f.q && !searchScore(f.q, q)) return false;
   return true;
 }
 
@@ -106,7 +122,7 @@ export async function listQuestions(
         .map((q) => ({ q, h: hash32(opts.seed + q.id) }))
         .sort((a, b) => a.h - b.h || (a.q.id < b.q.id ? -1 : 1))
         .map((x) => x.q)
-    : [...filtered].sort((a, b) => (a.id < b.id ? -1 : 1));
+    : [...filtered].sort((a, b) => (f.q ? searchScore(f.q, b) - searchScore(f.q, a) : 0) || (a.id < b.id ? -1 : 1));
   const items = ordered.slice(opts.offset, opts.offset + opts.limit);
   return { total: filtered.length, items: opts.stripAnswers ? items.map(stripAns) : items };
 }
