@@ -1,4 +1,6 @@
 "use client";
+import "@fontsource-variable/noto-serif-sc";
+import "@fontsource-variable/source-serif-4";
 import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
 import QuestionCard, { Html } from "@/components/QuestionCard";
 import type { PaperResult, PaperItem } from "@/lib/types";
@@ -72,6 +74,12 @@ export default function PaperPage() {
   const gotObj = exam?.submitted ? objective.filter((i) => choiceEqual(exam.picks[i.q.id] ?? [], i.q.choice_key)) : [];
   const sealTitle = school || paper?.meta.title || "";
   const note = PRESETS[preset]?.note ?? "";
+
+  const printPaper = async () => {
+    // 等待页面上使用的字体下载完成，避免首次打开立即打印时回退为系统字体。
+    if (document.fonts) await document.fonts.ready;
+    window.print();
+  };
 
   const share = async () => {
     try { await navigator.clipboard.writeText(location.href); setCopied(true); setTimeout(() => setCopied(false), 1600); } catch { /* 忽略 */ }
@@ -172,7 +180,7 @@ export default function PaperPage() {
               <label className="flex items-center gap-2 text-[0.86rem]" style={{ color: "var(--mut)" }}>
                 <input type="checkbox" checked={seal} onChange={(e) => setSeal(e.target.checked)} /> 左侧密封线
               </label>
-              <button className="btn pri" onClick={() => window.print()}>打印 / 导出 PDF（A4）</button>
+              <button className="btn pri" onClick={printPaper}>打印 / 导出 PDF（A4）</button>
               <button className="btn" onClick={() => { if (exam && !confirm("开始新考试会丢失当前考试作答，确定继续？")) return; setExam({ start: Date.now(), picks: {}, submitted: false }); setLeft(paper.meta.minutes * 60); window.scrollTo({ top: 0 }); }}>
                 在线考试模式（{paper.meta.minutes} 分钟）
               </button>
@@ -240,7 +248,7 @@ export default function PaperPage() {
             <div className="noprint mb-3 flex flex-wrap items-center justify-between gap-2 text-[0.82rem]" style={{ color: "var(--mut)" }}>
               <span>{paper.meta.title} · {paper.meta.total} 分 · {paper.meta.minutes} 分钟</span>
               <span className="flex gap-2">
-                <button className="btn sm" onClick={() => window.print()}>打印</button>
+                <button className="btn sm" onClick={printPaper}>打印</button>
                 <button className="btn sm" onClick={share}>{copied ? "链接已复制" : "复制链接"}</button>
               </span>
             </div>
