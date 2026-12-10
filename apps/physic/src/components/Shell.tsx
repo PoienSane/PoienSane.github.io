@@ -14,13 +14,13 @@ const THEMES = [["light", "浅色"], ["dark", "深色"], ["sepia", "护眼"]] as
 export default function Shell({ children }: { children: ReactNode }) {
   const path = usePathname();
   const [theme, setTheme] = useState("light");
-  const [fs, setFs] = useState(14);
+  const [fs, setFs] = useState(15);
   const [zoom, setZoom] = useState<string | null>(null);
   const [help, setHelp] = useState(false);
 
   useEffect(() => {
     const t = localStorage.getItem("pb.theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    const f = Number(localStorage.getItem("pb.fs") || 14);
+    const f = Number(localStorage.getItem("pb.fs") || 15);
     setTheme(t); setFs(f);
   }, []);
   useEffect(() => {
@@ -62,19 +62,19 @@ export default function Shell({ children }: { children: ReactNode }) {
   return (
     <>
       <header className="noprint sticky top-0 z-40 border-b" style={{ background: "color-mix(in srgb, var(--bg) 88%, transparent)", backdropFilter: "blur(12px)", borderColor: "var(--bd)" }}>
-        <div className="mx-auto flex h-11 max-w-[1400px] items-center gap-2 px-3">
-          <Link href="/" className="mr-2 flex items-center gap-1.5 font-semibold" style={{ color: "var(--fg)" }}>
-            <span className="grid h-5 w-5 place-items-center rounded-md text-[11px] text-white" style={{ background: "var(--ac)" }}>物</span>
-            初中物理真题库
+        <div className="mx-auto flex h-12 max-w-[1180px] items-center gap-1.5 px-4">
+          <Link href="/" className="mr-1.5 flex items-center gap-2 font-semibold tracking-[-0.01em]" style={{ color: "var(--fg)" }}>
+            <span className="grid h-[22px] w-[22px] place-items-center rounded-[7px] text-[11.5px] font-bold text-white" style={{ background: "linear-gradient(140deg, var(--ac), color-mix(in srgb, var(--ac) 65%, #1f2328))" }}>物</span>
+            <span className="max-sm:hidden">初中物理真题库</span>
           </Link>
-          <nav className="flex gap-0.5">
+          <nav className="flex min-w-0 gap-0.5 overflow-x-auto whitespace-nowrap [scrollbar-width:none]">
             {NAV.map((n) => (
               <Link key={n.href} href={n.href} className={"navlink " + (path === n.href ? "act" : "")}>{n.label}</Link>
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-1">
-            <button className="btn sm" onClick={() => setFs((v) => Math.max(12, v - 1))} aria-label="减小字号">A−</button>
-            <button className="btn sm" onClick={() => setFs((v) => Math.min(20, v + 1))} aria-label="增大字号">A+</button>
+            <button className="btn sm max-sm:hidden" onClick={() => setFs((v) => Math.max(13, v - 1))} aria-label="减小字号">A−</button>
+            <button className="btn sm max-sm:hidden" onClick={() => setFs((v) => Math.min(20, v + 1))} aria-label="增大字号">A+</button>
             <select className="select !py-0 text-[0.85rem]" value={theme} onChange={(e) => setTheme(e.target.value)} aria-label="主题">
               {THEMES.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
             </select>
@@ -82,9 +82,11 @@ export default function Shell({ children }: { children: ReactNode }) {
           </div>
         </div>
       </header>
-      <main className="mx-auto max-w-[1400px] px-3 py-3">{children}</main>
-      <footer className="noprint mx-auto max-w-[1400px] px-3 pb-8 pt-2 text-center text-[0.8rem]" style={{ color: "var(--mut)" }}>
+      <main className="mx-auto max-w-[1180px] px-4 py-4">{children}</main>
+      <footer className="noprint mx-auto max-w-[1180px] px-4 pb-10 pt-4 text-center text-[0.78rem]" style={{ color: "var(--mut)" }}>
         题目来源于公开试卷/题库网站(精英家教网)，仅供学习交流，版权归原作者所有，侵权请联系删除。每题均附原题链接。
+        <span className="mx-2 opacity-50">·</span>
+        <a href="/" className="hover:underline">← 返回站点导航</a>
       </footer>
       {zoom && <div className="lightbox" onClick={() => setZoom(null)}><img src={zoom} alt="放大" /></div>}
       {help && (

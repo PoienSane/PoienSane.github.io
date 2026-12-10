@@ -10,9 +10,21 @@
 | --- | --- | --- |
 | `/` | 导航首页（站点入口） | `index.html` |
 | `/markdown` | 墨序 Moxu | `markdown/index.html` |
-| `/physic` | 初中物理真题库（筹备中） | `physic/`（源码在 `apps/physic`，构建产物发布到此） |
+| `/physic` | 初中物理真题库 · 组卷 · 刷题 | `physic/`（源码在 `apps/physic`，构建产物发布到此） |
 
 需要构建的站点（如 `/physic`）源码放在 `apps/<名字>`，构建产物同步到根目录同名文件夹；纯静态站点直接新建同名文件夹并放入 `index.html`。上线后，在根 `index.html` 的站点列表里加一行：`data-key` 用于搜索匹配，`--i` 控制入场动画次序，站点达到 3 个后搜索框会自动出现。
+
+### /physic
+
+初中物理真题库，5,239 道题，纯静态托管（原 Next.js + PostgreSQL 服务端形态已改造为构建期 JSON + 浏览器端筛选）。题库、组卷、错题本、数据后台四个页面；A4 试卷可在浏览器「打印 → 另存为 PDF」。
+
+```bash
+cd apps/physic
+npm ci
+npm run build:site     # 生成静态数据 + next build + 同步到仓库根 physic/
+```
+
+题库数据在 `apps/physic/data/`，流水线脚本在 `pipeline/`、`crawler/`、`scripts/`。题图（`data/img/`，约 15,466 个文件）尚未导入，页面暂以占位显示；放入后重新构建即可恢复。移植细节见 [`apps/physic/docs/PORTING.md`](apps/physic/docs/PORTING.md)。
 
 墨序是一款运行在浏览器中的算法学习与写作工具。你可以用 Markdown 整理题解，在 C++ 工作台编写代码、管理样例和进行对拍，也可以通过函数画板、几何工具和文件比较辅助分析。
 
