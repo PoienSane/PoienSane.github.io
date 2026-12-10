@@ -11,6 +11,7 @@ export default function WrongPage() {
   const [items, setItems] = useState<Q[]>([]);
   const [rev, setRev] = useState<Record<string, boolean>>({});
   const [loading, setLoading] = useState(false);
+  const [loadError, setLoadError] = useState(false);
   const file = useRef<HTMLInputElement>(null);
   const wrongIds = useMemo(
     () => Object.entries(st.rec).filter(([id, r]) => r.r === 0 && !st.mastered.includes(id)).sort((a, b) => b[1].t - a[1].t).map(([id]) => id),
@@ -18,15 +19,17 @@ export default function WrongPage() {
   );
   const key = wrongIds.join(",");
   useEffect(() => {
-    if (!wrongIds.length) { setItems([]); return; }
-    setLoading(true);
+    let active = true;
+    if (!wrongIds.length) { setItems([]); setLoading(false); setLoadError(false); return; }
+    setLoading(true); setLoadError(false);
     loadBank()
       .then((res) => {
         const m = new Map(res.map((q) => [q.id, q]));
-        setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
+        if (active) setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
       })
-      .catch(() => setItems([]))
-      .finally(() => setLoading(false));
+      .catch(() => { if (active) { setItems([]); setLoadError(true); } })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
@@ -35,7 +38,7 @@ export default function WrongPage() {
   const weak = useMemo(() => {
     const m: Record<string, { n: number; w: number }> = {};
     recs.forEach((r) => r.topics.forEach((t) => { (m[t] ||= { n: 0, w: 0 }).n++; if (!r.r) m[t].w++; }));
-    return Object.entries(m).map(([t, v]) => ({ t, ...v, rate: v.w / v.n })).filter((x) => x.w > 0).sort((a, b) => b.rate - a.rate || b.n - a.n).slice(0, 10);
+    return Object.entries(m).map(([t, v]) => ({ t, ...v, priority: v.w * (v.w + 1) / (v.n + 2) })).filter((x) => x.w > 0).sort((a, b) => b.priority - a.priority || b.w - a.w || a.t.localeCompare(b.t)).slice(0, 10);
   }, [recs]);
   const byUnit = useMemo(() => {
     const m: Record<string, { n: number; ok: number }> = {};
@@ -104,19 +107,19 @@ export default function WrongPage() {
         </section>
 
         <section className="panel">
-          <div className="panel-head"><b className="text-[0.95rem]">薄弱点</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>点标签直接去练同专题</span></div>
+          <div className="panel-head"><b className="text-[0.95rem]">薄弱点</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>按错题数与样本量排序，点标签练习</span></div>
           <div className="p-4">
             {weak.length === 0
               ? <div className="py-6 text-center text-[0.86rem]" style={{ color: "var(--mut)" }}>暂无错题记录，继续保持。</div>
               : <div className="flex flex-wrap gap-2">
                   {weak.map((w) => (
                     <Link key={w.t} href={`/?topic=${encodeURIComponent(w.t)}`} className="chip warn" style={{ textDecoration: "none", height: 30 }}>
-                      {w.t}<span className="num">错 {w.w}/{w.n} ↗</span>
+                      {w.t}<span className="num">错 {w.w}/{w.n}{w.n < 3 ? " · 样本少" : ""} ↗</span>
                     </Link>
                   ))}
                 </div>}
             <p className="mt-4 text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
-              错误率按专题聚合；“掌握”标记的题会从错题本移出，但仍保留历史记录。
+              基于每题最近一次作答，优先展示错题较多的专题；样本少时仅供参考，不代表真实掌握程度。“掌握”标记不会删除作答记录。
             </p>
           </div>
         </section>
@@ -137,7 +140,8 @@ export default function WrongPage() {
             </div>
           </div>
         ))}
-        {!loading && !items.length && (
+        {loadError && <div className="panel pad" role="alert">题库加载失败，请刷新页面重试；本机记录未被删除。</div>}
+        {!loading && !loadError && !items.length && (
           <div className="panel flex flex-col items-center gap-2 px-6 py-16 text-center">
             <span className="grid h-11 w-11 place-items-center rounded-full text-[1.1rem]" style={{ background: "var(--ok-bg)", color: "var(--ok)" }}>✓</span>
             <div className="text-[0.95rem] font-medium">错题本是空的</div>
