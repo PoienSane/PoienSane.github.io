@@ -79,15 +79,7 @@ export default function Shell({ children }: { children: ReactNode }) {
 
   return (
     <>
-      <header
-        className="noprint sticky top-0 z-40 border-b"
-        style={{
-          background: "color-mix(in srgb, var(--bg) 86%, transparent)",
-          backdropFilter: "saturate(180%) blur(16px)",
-          WebkitBackdropFilter: "saturate(180%) blur(16px)",
-          borderColor: "var(--bd2)",
-        }}
-      >
+      <header className="glass noprint sticky top-0 z-40 border-b">
         <div className="mx-auto flex h-14 max-w-[1240px] items-center gap-2 px-5 sm:px-6">
           <Link href="/" className="mr-1 flex items-center gap-2.5" style={{ color: "var(--fg)" }}>
             <span
