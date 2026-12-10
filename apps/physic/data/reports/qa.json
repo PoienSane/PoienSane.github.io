@@ -1,0 +1,1339 @@
+{
+ "generated_at": "2026-12-09T09:05:05.826Z",
+ "total": 5239,
+ "checks": {},
+ "failing_examples": {},
+ "images_referenced": 17089,
+ "images_broken": 0,
+ "katex": {
+  "note": "源站公式为图片，未产生 LaTeX，KaTeX 解析错误=0(无 LaTeX)；上下标以 <sub>/<sup> 渲染",
+  "parse_errors": 0
+ },
+ "answer_consistency": {
+  "comparable_choice_questions": 895,
+  "mismatches": 0,
+  "mismatch_list": []
+ },
+ "spot_check_5pct": {
+  "size": 262,
+  "ids": [
+   {
+    "id": "q_000c058288",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_000c058288ffbd9bb687c89fc8d759f8"
+   },
+   {
+    "id": "q_009949c056",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_009949c0569e313354f0847b9cd223f9"
+   },
+   {
+    "id": "q_015a83b771",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_015a83b771e09aa59a4007f1d6d14601"
+   },
+   {
+    "id": "q_0247182180",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_02471821801248375d9596d97d040eec"
+   },
+   {
+    "id": "q_03ad38ccc1",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_03ad38ccc1aafda4c8337dd033bf4777"
+   },
+   {
+    "id": "q_046a02797d",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_046a02797dfd8ff6a8dc1ab99fdcec65"
+   },
+   {
+    "id": "q_054e793720",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_054e793720bb086d53e06a53b48f1e23"
+   },
+   {
+    "id": "q_0679eedc25",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0679eedc25c892c8aa367f935d89854d"
+   },
+   {
+    "id": "q_07a582807b",
+    "type": "作图",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_07a582807b2a9a2cc1241a251a08162e"
+   },
+   {
+    "id": "q_08b152257c",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_08b152257c2d088ecb88fd0e122e61e9"
+   },
+   {
+    "id": "q_09a7793057",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_09a7793057677de9d97845677c89e7e5"
+   },
+   {
+    "id": "q_0ab6a792f4",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0ab6a792f4f5183310111e4646dcecc5"
+   },
+   {
+    "id": "q_0b82021759",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0b82021759496a91b567fc2f9e85730b"
+   },
+   {
+    "id": "q_0ca9dfcbb3",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0ca9dfcbb322a4c84906f2bee7aac1b3"
+   },
+   {
+    "id": "q_0d8f349653",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0d8f349653567e12c011bb5c0e51f97c"
+   },
+   {
+    "id": "q_0ea23a62a7",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0ea23a62a755a1748ef5b5571b831b52"
+   },
+   {
+    "id": "q_0fb066eb03",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_0fb066eb03312913dcaf5b0672e23341"
+   },
+   {
+    "id": "q_108b626128",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_108b626128416a33e029c40c2b6a0af3"
+   },
+   {
+    "id": "q_1151a3a810",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1151a3a8107e588e0ed801e7982099b8"
+   },
+   {
+    "id": "q_123b802346",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_123b802346602737a5a8fc4162ba390e"
+   },
+   {
+    "id": "q_133340df01",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_133340df01cf06ec65f0dd5f5b18beb7"
+   },
+   {
+    "id": "q_13cf3796ac",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_13cf3796ac4e97f8804051242ecb44d6"
+   },
+   {
+    "id": "q_14c2455188",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_14c2455188e52ab1eb547d8e68507475"
+   },
+   {
+    "id": "q_15daaada14",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_15daaada14701a43b1851161230431d8"
+   },
+   {
+    "id": "q_168b088865",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_168b08886525866c3cbaec938711c5c6"
+   },
+   {
+    "id": "q_176e522685",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_176e52268551dc90ad68ac9f07372caa"
+   },
+   {
+    "id": "q_1897498bb2",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1897498bb28603c7884d002e72f92b07"
+   },
+   {
+    "id": "q_1976f83b6f",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1976f83b6fda5f8f49f4db5bff96154d"
+   },
+   {
+    "id": "q_1a8896686e",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1a8896686e43986dea70e558e5a2b38c"
+   },
+   {
+    "id": "q_1b8366aebc",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1b8366aebc54d0c382cd31e9b3d75ec8"
+   },
+   {
+    "id": "q_1c89cc3c5f",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1c89cc3c5f1c94c2e779d8c3cf497898"
+   },
+   {
+    "id": "q_1d51836252",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1d51836252d63c9cae73969f5e66a0a2"
+   },
+   {
+    "id": "q_1e8576859e",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1e8576859edfdffe2336d50e3d3e6614"
+   },
+   {
+    "id": "q_1f4cf75572",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_1f4cf7557270db44cc8f87c89ed0e985"
+   },
+   {
+    "id": "q_209394f48f",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_209394f48f594fe87f46b91a8b99f11b"
+   },
+   {
+    "id": "q_21d9bdd419",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_21d9bdd4199395b3ee0efb2fc12aa64e"
+   },
+   {
+    "id": "q_230c602793",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_230c6027936fea51b57dc3a3967b9f0c"
+   },
+   {
+    "id": "q_23ee05cd0f",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_23ee05cd0f8c4a35d3da70b51d6b4a0b"
+   },
+   {
+    "id": "q_24dcd59433",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_24dcd59433c17fe276042c395a672813"
+   },
+   {
+    "id": "q_25f9f7a657",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_25f9f7a65712e72e39316b26bf5de2f4"
+   },
+   {
+    "id": "q_270ac6b022",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_270ac6b02277b1911a93be756ccab8f5"
+   },
+   {
+    "id": "q_27c00778c4",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_27c00778c42a2b514bb25c529ee3a853"
+   },
+   {
+    "id": "q_2892fd190d",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2892fd190dc5cdc2da3d1e297fb76129"
+   },
+   {
+    "id": "q_296d678cd0",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_296d678cd0c9d967279a956249bac74a"
+   },
+   {
+    "id": "q_2a51f162e9",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2a51f162e9a9c69986c93ccf44ab6ec1"
+   },
+   {
+    "id": "q_2bd91a4062",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2bd91a40622fb61fbc6ce877567ac135"
+   },
+   {
+    "id": "q_2c955b008c",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2c955b008cdecdb0eef7a3cf648fbb8d"
+   },
+   {
+    "id": "q_2d5027e010",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2d5027e010c658260dcebf189b30e543"
+   },
+   {
+    "id": "q_2e55e38c8c",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2e55e38c8c645865a3ba86871aa5d1af"
+   },
+   {
+    "id": "q_2f10f1ef4b",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_2f10f1ef4b12544d41ae4035e26d8060"
+   },
+   {
+    "id": "q_304501ee0e",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_304501ee0eaa768e2915a673c7a0f0ba"
+   },
+   {
+    "id": "q_313af90aae",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_313af90aae4572aa3cf4dd95e443d8d0"
+   },
+   {
+    "id": "q_3259ecf9a6",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3259ecf9a6aa5b9ae98d580b9174947a"
+   },
+   {
+    "id": "q_33199299c6",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_33199299c629acaa92633646d524207d"
+   },
+   {
+    "id": "q_33f2c13021",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_33f2c13021d50a9fca4bcf002d233f42"
+   },
+   {
+    "id": "q_3512695ab1",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3512695ab16174b04ebbad5fbcd1b16b"
+   },
+   {
+    "id": "q_3616e086b0",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3616e086b02fd92179cc54a5a22ca812"
+   },
+   {
+    "id": "q_36d49331d7",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_36d49331d75e26b057ffcf879819a7aa"
+   },
+   {
+    "id": "q_37f04b5c6d",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_37f04b5c6d63b8264a58f6f1efd64e88"
+   },
+   {
+    "id": "q_38e72981fd",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_38e72981fdf776254079a1eaca776b48"
+   },
+   {
+    "id": "q_39e441bcbf",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_39e441bcbf7e7506e3cc5079bf123eac"
+   },
+   {
+    "id": "q_3ad151566f",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ad151566f29022f6334b498ef990de8"
+   },
+   {
+    "id": "q_3bba8aecc3",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3bba8aecc3d9d6c6dd059734f374b378"
+   },
+   {
+    "id": "q_3cd2ec4d20",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3cd2ec4d20e96965399a4327d19e58f7"
+   },
+   {
+    "id": "q_3d8093e534",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3d8093e534fbbf1c0bfea797a4120d9e"
+   },
+   {
+    "id": "q_3ec96c6e53",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ec96c6e5368813e714f59c37284d163"
+   },
+   {
+    "id": "q_3ffa55abc0",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ffa55abc0776d90790c6c66890065ac"
+   },
+   {
+    "id": "q_4131548294",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_41315482949e45beadf8c5e346a9edd8"
+   },
+   {
+    "id": "q_426a609461",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_426a6094619171bbbceeb39805d66d4c"
+   },
+   {
+    "id": "q_43a62bca1a",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_43a62bca1ae4b6807d0fff2e8af8cbc5"
+   },
+   {
+    "id": "q_447fc28562",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_447fc285628d97f37bdcc3c646742597"
+   },
+   {
+    "id": "q_4561279687",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_45612796870aa54a9dd41b4f6836e57d"
+   },
+   {
+    "id": "q_46a0637a7c",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_46a0637a7ca7f66ec67c24372eb44acf"
+   },
+   {
+    "id": "q_479497c993",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_479497c9931f32330ca5a3c82c934211"
+   },
+   {
+    "id": "q_481f2a9ff5",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_481f2a9ff59375b458b9cca4f51c9753"
+   },
+   {
+    "id": "q_4924e3f4c7",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4924e3f4c7d71148e4f960221c82ee29"
+   },
+   {
+    "id": "q_4a06b3c83c",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4a06b3c83c741e52fedc380a2552e87e"
+   },
+   {
+    "id": "q_4aee1fd9d5",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4aee1fd9d5b3796032dc0df3e821580e"
+   },
+   {
+    "id": "q_4bccff4a7f",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4bccff4a7f15ff86f4145e1a795005e7"
+   },
+   {
+    "id": "q_4cd1744a85",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4cd1744a857f1da9e55627cd5b6ce5d6"
+   },
+   {
+    "id": "q_4db13623df",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4db13623dfb7ca724b7e250f1a2da9dc"
+   },
+   {
+    "id": "q_4e7f2e723f",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4e7f2e723f5d49a7b153e6b3767f72b6"
+   },
+   {
+    "id": "q_4f725e7fc7",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_4f725e7fc7131014c294168aa6e03395"
+   },
+   {
+    "id": "q_50a295ce40",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_50a295ce40aa7c8acfc9eed0c1898a14"
+   },
+   {
+    "id": "q_5192b15ee5",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5192b15ee567139b92c84eb635b6a717"
+   },
+   {
+    "id": "q_5244ee2906",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5244ee29067e182bee7474c0f97cd1bb"
+   },
+   {
+    "id": "q_52e3cd9dcc",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_52e3cd9dcc234e33ba63b8c1c0e4ccd4"
+   },
+   {
+    "id": "q_53b3abb26c",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_53b3abb26c56098f2b6a38dd93395e87"
+   },
+   {
+    "id": "q_5485e20bfc",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5485e20bfcde1b875e64f74269f55f7d"
+   },
+   {
+    "id": "q_55a4983dfd",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_55a4983dfd44132391333b93d5087201"
+   },
+   {
+    "id": "q_56dc9379f1",
+    "type": "作图",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_56dc9379f110f30bdf1cc0f0ff6a31e5"
+   },
+   {
+    "id": "q_57a3a0d7df",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_57a3a0d7df5541dc8e0479b6d6642a67"
+   },
+   {
+    "id": "q_588b8f80e1",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_588b8f80e10e36c668a957e13e1cd599"
+   },
+   {
+    "id": "q_599713a58d",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_599713a58d2d28ebe031e63b77c8376a"
+   },
+   {
+    "id": "q_5ae068b8a5",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5ae068b8a58390886b5946cb266f0fde"
+   },
+   {
+    "id": "q_5c73569011",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5c7356901114d6be0dc14a9f628514e7"
+   },
+   {
+    "id": "q_5d13ce1c5b",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5d13ce1c5b8d5b6ba3aa4356fb0aeeb1"
+   },
+   {
+    "id": "q_5e22b93e91",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5e22b93e91a584103a2febe80e51441d"
+   },
+   {
+    "id": "q_5f281d42eb",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_5f281d42eba401beb330ed41e0e54767"
+   },
+   {
+    "id": "q_6037814e18",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6037814e18bf1ecdbe3be4955d53a284"
+   },
+   {
+    "id": "q_60f8de86f8",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_60f8de86f89a3f6c59fc805ac4194ca2"
+   },
+   {
+    "id": "q_620c782d32",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_620c782d324a8d2aa080e0fccf265d63"
+   },
+   {
+    "id": "q_63571d7a3c",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_63571d7a3ce0574a66634877ca22ae87"
+   },
+   {
+    "id": "q_64275a83b9",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_64275a83b9069da486c59a357f674a2e"
+   },
+   {
+    "id": "q_652063c503",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_652063c503e63edc9ae005f223c11a5d"
+   },
+   {
+    "id": "q_662790e562",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_662790e562d1faace09c6ba14c92c652"
+   },
+   {
+    "id": "q_66d0882a83",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_66d0882a83ea57f109dab32f8ffa2c3d"
+   },
+   {
+    "id": "q_678c15d252",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_678c15d25238b02128b1595d0ff9291b"
+   },
+   {
+    "id": "q_6895cb7b18",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6895cb7b18b676a7a7fe683367d427e0"
+   },
+   {
+    "id": "q_696f6034be",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_696f6034be098a13cc6665f9a55d32cb"
+   },
+   {
+    "id": "q_6a5be15dc1",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6a5be15dc15dfcf04c76a7cbda0e0d16"
+   },
+   {
+    "id": "q_6b06a056e3",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6b06a056e3f6c3cf7450ea31330d8abe"
+   },
+   {
+    "id": "q_6bdf1e0131",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6bdf1e0131227ffe7ba3b8a4f679d975"
+   },
+   {
+    "id": "q_6cbe47cfb2",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6cbe47cfb2743b7d5b060a5b20ba62e4"
+   },
+   {
+    "id": "q_6d85bcd882",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d85bcd8824c76d1e0de5940540e6feb"
+   },
+   {
+    "id": "q_6ef4120421",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6ef4120421b4f3eb70aa74830d6fa3c2"
+   },
+   {
+    "id": "q_6fa079d39f",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_6fa079d39fa4067c40ca3958521dffd1"
+   },
+   {
+    "id": "q_7088fe9cb3",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7088fe9cb39a478e0d6e791e2b1c4aa4"
+   },
+   {
+    "id": "q_716a2cd1f1",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_716a2cd1f159d819ccd9d9ebd5245ec5"
+   },
+   {
+    "id": "q_7259a0eee4",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7259a0eee434efbd9d690c26865b627f"
+   },
+   {
+    "id": "q_736f239497",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_736f239497a34917117d181ac967bed6"
+   },
+   {
+    "id": "q_7405982b7c",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7405982b7c9fc517a9fb39f0c1759c0c"
+   },
+   {
+    "id": "q_753a7e0246",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_753a7e02468dfb21154f50144024318d"
+   },
+   {
+    "id": "q_7661997e6e",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7661997e6e03b465767b949178573f89"
+   },
+   {
+    "id": "q_776b35f712",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_776b35f71284415f8abf6573e3279cd7"
+   },
+   {
+    "id": "q_7890b1b0a2",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7890b1b0a2afc61276e6c115e6bc4f57"
+   },
+   {
+    "id": "q_799bc0d368",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_799bc0d3688591c2ffc17a57f3f6dff4"
+   },
+   {
+    "id": "q_7abfc12a02",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7abfc12a02cecb5203c255203f59f815"
+   },
+   {
+    "id": "q_7bcfbcbd96",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7bcfbcbd96c552c799e25c62edde2da0"
+   },
+   {
+    "id": "q_7cca75ba56",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7cca75ba56382fe75654ab0919b3dd3a"
+   },
+   {
+    "id": "q_7e167ebea0",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7e167ebea0199265a1d3ee20abdf2dd5"
+   },
+   {
+    "id": "q_7f1623352c",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_7f1623352cb530b080893e273a1432d6"
+   },
+   {
+    "id": "q_801a315f16",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_801a315f1662a54471c436a1e9b531e2"
+   },
+   {
+    "id": "q_80e2125b01",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_80e2125b017ab7e14ff4999be537edbc"
+   },
+   {
+    "id": "q_81a244e903",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_81a244e903c0a157f230dc7736435dbc"
+   },
+   {
+    "id": "q_823a0d6671",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_823a0d66715914fa3461ff4303a06ac9"
+   },
+   {
+    "id": "q_82efa18328",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_82efa1832876a5c375559d20d01c6207"
+   },
+   {
+    "id": "q_83c0455741",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_83c0455741be338261ecf7ce6870e6fd"
+   },
+   {
+    "id": "q_84193d9105",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_84193d9105fd7635121d872c3318dc8e"
+   },
+   {
+    "id": "q_84f5c12e04",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_84f5c12e04c5bf00d275b0d80e5848de"
+   },
+   {
+    "id": "q_86268af5ca",
+    "type": "作图",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_86268af5cabd7894e4a758d571457969"
+   },
+   {
+    "id": "q_876fb86aa9",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_876fb86aa9821c7bd2ebcafbb1f1480d"
+   },
+   {
+    "id": "q_891cfec107",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_891cfec107ce307b2ad75a8fe6506c90"
+   },
+   {
+    "id": "q_89f1ea36a6",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_89f1ea36a6c4d5aad617cbe7f90142b5"
+   },
+   {
+    "id": "q_8a72a56fec",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_8a72a56fecda459dd59130dcef8cd3e5"
+   },
+   {
+    "id": "q_8b07213df2",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_8b07213df238a92d57c409a6e9222a73"
+   },
+   {
+    "id": "q_8bf2ae38eb",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_8bf2ae38eb4095a51eb564bb1368ee58"
+   },
+   {
+    "id": "q_8cd467f1b0",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_8cd467f1b01ea2462de5c8737994c181"
+   },
+   {
+    "id": "q_8df66213b6",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_8df66213b6a939339db58871e9bf34aa"
+   },
+   {
+    "id": "q_8ef4087fff",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_8ef4087fffed75ac90aa1e59394afd7e"
+   },
+   {
+    "id": "q_90237d5cd8",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_90237d5cd84af888373333ab43952ddb"
+   },
+   {
+    "id": "q_91036bed1a",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_91036bed1a88ef45374b14bb455f9650"
+   },
+   {
+    "id": "q_91ee7bf794",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_91ee7bf7949b266fc57edc593120422e"
+   },
+   {
+    "id": "q_9321070086",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_93210700860f9a70513668a16694ebcd"
+   },
+   {
+    "id": "q_94082efdf6",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_94082efdf6c0f7b136471a0dbfd73aaa"
+   },
+   {
+    "id": "q_94f16535de",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_94f16535dea07bcf402d155f6aca413f"
+   },
+   {
+    "id": "q_9612795100",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_96127951000954c91c3b4adb623352b2"
+   },
+   {
+    "id": "q_9715c95348",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9715c9534811af7520ca09c7d1fb6f16"
+   },
+   {
+    "id": "q_97acf95f00",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_97acf95f0010c0bc53a915b9928f3ad7"
+   },
+   {
+    "id": "q_98ca776762",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_98ca776762facd16f2f829b01b4368c5"
+   },
+   {
+    "id": "q_9990b2254a",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9990b2254af332ff6b89296eae0ccd70"
+   },
+   {
+    "id": "q_9a54559921",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9a54559921056beef537de3b2e234d1a"
+   },
+   {
+    "id": "q_9b41bd70c2",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9b41bd70c2b0826880fab7d4398faf21"
+   },
+   {
+    "id": "q_9bfb2b5ed7",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9bfb2b5ed738c9bea33fe7d984f99a49"
+   },
+   {
+    "id": "q_9c9e7cdf1b",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9c9e7cdf1b5776cff5fe35f2a7e57f79"
+   },
+   {
+    "id": "q_9dd44d63c9",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9dd44d63c98973ba53e30c478d94b93a"
+   },
+   {
+    "id": "q_9e6ef3ec30",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9e6ef3ec30e7384c3779a4c6e710e9bd"
+   },
+   {
+    "id": "q_9f4cac76d9",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_9f4cac76d99b612a2cb494df15a19a62"
+   },
+   {
+    "id": "q_a0468b8125",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a0468b8125d8ff5922a57f2188039973"
+   },
+   {
+    "id": "q_a117937733",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a117937733ce9b4ecb99eabe6f1650ca"
+   },
+   {
+    "id": "q_a20a692df5",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a20a692df506366ead095b0afd84d0bf"
+   },
+   {
+    "id": "q_a310154a94",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a310154a941606faf12aa2294d2f5805"
+   },
+   {
+    "id": "q_a4344a9447",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a4344a9447fa6db71640465600323cc8"
+   },
+   {
+    "id": "q_a4eb24c0db",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a4eb24c0db0c29545831a5285df63c0a"
+   },
+   {
+    "id": "q_a61d1a62bc",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a61d1a62bcd82c090a734b5b0ae97dd2"
+   },
+   {
+    "id": "q_a7254f4ca2",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a7254f4ca25414be76740d9d6e8ce4bd"
+   },
+   {
+    "id": "q_a83bbceb93",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a83bbceb9392929f172f128f15688495"
+   },
+   {
+    "id": "q_a926a61c40",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_a926a61c40be2fb6364996c1e133dba2"
+   },
+   {
+    "id": "q_aa1c8ca03e",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_aa1c8ca03e6d0c77d3dce93f1e68a98d"
+   },
+   {
+    "id": "q_aad0c059e3",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_aad0c059e306b7e3807710c99d7f6739"
+   },
+   {
+    "id": "q_abbef27b2c",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_abbef27b2c96d679cf8293c6c870095a"
+   },
+   {
+    "id": "q_ad1d6ed4ed",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ad1d6ed4ed0a6900eafba6a8b89f5ee5"
+   },
+   {
+    "id": "q_ae9b49ae30",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ae9b49ae3056591c117652a6d439afcb"
+   },
+   {
+    "id": "q_af4b596db3",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_af4b596db3c83e930acd325166ba0856"
+   },
+   {
+    "id": "q_b0163f7446",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b0163f7446be155c27aa4772c832de63"
+   },
+   {
+    "id": "q_b0e9860c46",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b0e9860c46ec89524abf37262a17c6a6"
+   },
+   {
+    "id": "q_b20e626d30",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b20e626d305531a6586024629226aab3"
+   },
+   {
+    "id": "q_b2c0f5a2a5",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b2c0f5a2a598409fc33da2b03c9d3e86"
+   },
+   {
+    "id": "q_b411ad8c7d",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b411ad8c7d0229f2095f41c8ea07cba5"
+   },
+   {
+    "id": "q_b4d24bd057",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b4d24bd057efb5dd9ccb30213d417eda"
+   },
+   {
+    "id": "q_b5ad2701fb",
+    "type": "作图",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b5ad2701fb3c08d5f9358c00c0e2bd48"
+   },
+   {
+    "id": "q_b73f4d3419",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b73f4d34199ab474727346b616735c2e"
+   },
+   {
+    "id": "q_b86006b456",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b86006b456afeb4882be4d8f10667249"
+   },
+   {
+    "id": "q_b9892d3b66",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_b9892d3b66f69516c2d1597d425cbf21"
+   },
+   {
+    "id": "q_ba88de6203",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ba88de6203fede9884935e5354aa27eb"
+   },
+   {
+    "id": "q_bb856e2466",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_bb856e2466091a29ac5052e0aab032de"
+   },
+   {
+    "id": "q_bcbb001a12",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_bcbb001a1259cb2491b9c06f28d9cd63"
+   },
+   {
+    "id": "q_bd497e062a",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_bd497e062ac3b7cf4ded4c90a60e6500"
+   },
+   {
+    "id": "q_bec1083162",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_bec10831629bc2e6988a4b573ef87892"
+   },
+   {
+    "id": "q_bfc8f5aada",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_bfc8f5aadab17eb843d9207b6417be8c"
+   },
+   {
+    "id": "q_c092ad60ec",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c092ad60ec4cb178ec990f6035ce3f33"
+   },
+   {
+    "id": "q_c191d53dc1",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c191d53dc1052ad410e52ad211c617f3"
+   },
+   {
+    "id": "q_c2bb91427d",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c2bb91427de14f64d6bb1afe011f6c19"
+   },
+   {
+    "id": "q_c3e2f184bc",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c3e2f184bcc529c749618a0c337597a7"
+   },
+   {
+    "id": "q_c4b38bfbab",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c4b38bfbab59952f6b368050f344d6c6"
+   },
+   {
+    "id": "q_c6167ef214",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c6167ef214005adc37d38fa91e51590e"
+   },
+   {
+    "id": "q_c6fa2c6441",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c6fa2c6441880b598891126b3e690a85"
+   },
+   {
+    "id": "q_c78eaac83e",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c78eaac83e321ca42cca939f6de72e64"
+   },
+   {
+    "id": "q_c8e305b042",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c8e305b042d79532d4a34bdf8dfcc422"
+   },
+   {
+    "id": "q_c9bd9575ad",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_c9bd9575ad8974ee34484eb7155491ed"
+   },
+   {
+    "id": "q_cacc9a1d09",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_cacc9a1d0988bb5b2fe7160c886d7b53"
+   },
+   {
+    "id": "q_cb54a70430",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_cb54a704300f2e2bfb88c7ff4d317e83"
+   },
+   {
+    "id": "q_cc3fc1b3a5",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_cc3fc1b3a5ef94ff2a9000bcd0f97530"
+   },
+   {
+    "id": "q_cd609cca8b",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_cd609cca8b59293edb772105ce1067c9"
+   },
+   {
+    "id": "q_ce5ec96164",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ce5ec9616422ca35b2e29e2d9b33309b"
+   },
+   {
+    "id": "q_cf9992a3dc",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_cf9992a3dc93f0da0cfe5363f302ceec"
+   },
+   {
+    "id": "q_d09e0c2804",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d09e0c280459e64e37a750dc9bd99146"
+   },
+   {
+    "id": "q_d220e3a381",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d220e3a3818ce7bbc32783c7f6f4d33e"
+   },
+   {
+    "id": "q_d2f6b3f4b1",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d2f6b3f4b156214ba1f29be8f78b6a2c"
+   },
+   {
+    "id": "q_d3c9611ec5",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d3c9611ec5ff5e1e398d0be781c91144"
+   },
+   {
+    "id": "q_d4bf9183ba",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d4bf9183bad276d3b89c4bb95f4eb3c3"
+   },
+   {
+    "id": "q_d5a2847e73",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d5a2847e73effae7187a59a504a9316a"
+   },
+   {
+    "id": "q_d6a1a72b96",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d6a1a72b96f5b06a443c10be33a7f47a"
+   },
+   {
+    "id": "q_d79bf9ac51",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d79bf9ac514933e746df618c821ceb48"
+   },
+   {
+    "id": "q_d8278ddd77",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d8278ddd771c9528a84922b9fd01d2f4"
+   },
+   {
+    "id": "q_d8c284ba83",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d8c284ba834858b481229962b914f1a8"
+   },
+   {
+    "id": "q_d9e765d788",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_d9e765d788eaeb862abada1626f098a9"
+   },
+   {
+    "id": "q_db223a29b6",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_db223a29b68eebc4b2d91c1fd84d7230"
+   },
+   {
+    "id": "q_dc6f4c9170",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_dc6f4c91707705469f434e125adebbd4"
+   },
+   {
+    "id": "q_dda4de9925",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_dda4de9925738ff66632845608cf93dc"
+   },
+   {
+    "id": "q_de998a4e1a",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_de998a4e1acaf4be1e0bc897db797af3"
+   },
+   {
+    "id": "q_e00c4483a7",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e00c4483a71470905af69a30673962a6"
+   },
+   {
+    "id": "q_e0ea324f4f",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e0ea324f4f97b438fd65caacc2702bc1"
+   },
+   {
+    "id": "q_e1e9d1ad0a",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e1e9d1ad0a6bcf2a737de95ab14366f6"
+   },
+   {
+    "id": "q_e30dc2fbe4",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e30dc2fbe41e43093ed8ceca8560cf92"
+   },
+   {
+    "id": "q_e3fb9ce4dd",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e3fb9ce4ddd4e8ba94345a9b13dc999f"
+   },
+   {
+    "id": "q_e5180e4982",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e5180e49823fee0cb8f9e240559ac92b"
+   },
+   {
+    "id": "q_e610fc95e1",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e610fc95e19d3dd6dccb967b92180efe"
+   },
+   {
+    "id": "q_e7690ae906",
+    "type": "多选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e7690ae906196e192e18384e84b1f6a3"
+   },
+   {
+    "id": "q_e8b47a8dce",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e8b47a8dce8cb088eb4f6af306f830c9"
+   },
+   {
+    "id": "q_e9e4643c95",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_e9e4643c956c70a57ac0138b8b30b6e7"
+   },
+   {
+    "id": "q_eb343ccdd6",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_eb343ccdd6daaa8e10a097b082de109b"
+   },
+   {
+    "id": "q_ec1aee8e6e",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ec1aee8e6e208293224ba0c0ea05d3ed"
+   },
+   {
+    "id": "q_ed4e3f1d71",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ed4e3f1d71966cf29bbac9ca4cd40509"
+   },
+   {
+    "id": "q_ee6b788f59",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ee6b788f59abba7a64b4f21129f7b81f"
+   },
+   {
+    "id": "q_ef317d7faf",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ef317d7faff796bd9f6be9046f53fe05"
+   },
+   {
+    "id": "q_efefba78da",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_efefba78da014899a83a0eda9a8b7d7a"
+   },
+   {
+    "id": "q_f0d659de76",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f0d659de7685e5929cfd1ccaa57f0c9d"
+   },
+   {
+    "id": "q_f1f7f6b5c7",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1f7f6b5c77c50d09f70a643a853bcd4"
+   },
+   {
+    "id": "q_f2b133f965",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f2b133f9652e75c07c9143cd125eb5ee"
+   },
+   {
+    "id": "q_f3d6d7cd1d",
+    "type": "实验探究",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f3d6d7cd1d2fed2ab43a470556e1c0a1"
+   },
+   {
+    "id": "q_f505eaaef1",
+    "type": "计算",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f505eaaef16f46d5b16a3483c06bb2a6"
+   },
+   {
+    "id": "q_f5ff357092",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f5ff3570923f066e50525f466c0ed121"
+   },
+   {
+    "id": "q_f6c5d7c8c0",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f6c5d7c8c0126b206222985a489d9a92"
+   },
+   {
+    "id": "q_f76e6044b5",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f76e6044b5bf67c7d8435cdffbc41744"
+   },
+   {
+    "id": "q_f7f88d4e1f",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f7f88d4e1f8ad89bcf881e7d1c52a8c1"
+   },
+   {
+    "id": "q_f951a80524",
+    "type": "填空",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_f951a8052494ff5dd3a1cbb557330816"
+   },
+   {
+    "id": "q_fa2cf45808",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_fa2cf4580819e46b0e0ed55586837d30"
+   },
+   {
+    "id": "q_faef870351",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_faef870351f2578d5b2e46c310c1a2d2"
+   },
+   {
+    "id": "q_fc5ca3cac4",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_fc5ca3cac4dd9438cbfe5d50b3bf5994"
+   },
+   {
+    "id": "q_fda16ebd59",
+    "type": "综合分析",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_fda16ebd59ea2d0daf76212975887cd8"
+   },
+   {
+    "id": "q_ff08efc280",
+    "type": "单选",
+    "url": "https://www.1010jiajiao.com/czwl/shiti_id_ff08efc2809484c3b1675899c0f5782a"
+   }
+  ]
+ },
+ "exact_dup_remaining": 0,
+ "heuristic_script_pages": 9474,
+ "tag_coverage": 100,
+ "blank_structured": {
+  "fill_in_total": 673,
+  "auto_gradable": 561
+ }
+}

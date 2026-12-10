@@ -137,8 +137,8 @@ export default function Page() {
   const dstyle = dens === "std" ? "" : "dens-" + dens;
 
   return (
-    <div className="grid gap-3 md:grid-cols-[250px_minmax(0,1fr)]">
-      <aside className={"panel noprint h-fit p-3 md:sticky md:top-14 md:max-h-[calc(100vh-4.5rem)] md:overflow-y-auto " + (sideOpen ? "" : "max-md:hidden")}>
+    <div className="grid gap-4 md:grid-cols-[264px_minmax(0,1fr)]">
+      <aside className={"panel noprint thin-scroll h-fit p-3 md:sticky md:top-[60px] md:max-h-[calc(100vh-5rem)] md:overflow-y-auto " + (sideOpen ? "" : "max-md:hidden")}>
         <div className="mb-2 flex items-center justify-between">
           <b>筛选</b>
           {nFilters > 0 && <button className="btn sm" onClick={() => { setF(EMPTY); setQtext(""); setFlag(""); }}>清除 {nFilters}</button>}
@@ -169,7 +169,7 @@ export default function Page() {
       </aside>
 
       <section className="min-w-0">
-        <div className="panel noprint mb-3 flex flex-wrap items-center gap-2 p-2">
+        <div className="panel noprint mb-3 flex flex-wrap items-center gap-2 px-2.5 py-2">
           <button className="btn sm md:hidden" onClick={() => setSideOpen(!sideOpen)}>筛选</button>
           <input className="input min-w-[180px] flex-1" placeholder="搜索题干 / 关键词（空格分隔多词）" value={qtext} onChange={(e) => setQtext(e.target.value)} />
           <span style={{ color: "var(--mut)" }} className="text-[0.85rem]">{loading && !items.length ? "加载中…" : `${total.toLocaleString()} 题${meta ? ` / 共 ${meta.total.toLocaleString()}` : ""}`}</span>
@@ -193,7 +193,7 @@ export default function Page() {
         )}
 
         {mode === "practice" ? (
-          <div className="mx-auto max-w-[900px]">
+          <div className="mx-auto max-w-[820px]">
             <div className="noprint mb-2 flex items-center justify-between text-[0.85rem]" style={{ color: "var(--mut)" }}>
               <span>随机刷题 · 第 {total ? pi + 1 : 0} / {total} 题（按当前筛选，不重复）</span>
               <span className="flex gap-1"><button className="btn sm" disabled={pi === 0} onClick={() => setPi(pi - 1)}>← 上一题 <span className="kbd">K</span></button><button className="btn sm pri" onClick={() => setPi(Math.min(total - 1, pi + 1))}>下一题 <span className="kbd">J</span></button></span>
@@ -205,7 +205,7 @@ export default function Page() {
             </div>
           </div>
         ) : (
-          <div className={"flex flex-col gap-2 " + dstyle}>
+          <div className={"flex flex-col gap-2.5 " + dstyle}>
             {shown.map((q, i) => (
               <div key={q.id} onClick={() => setCur(i)}>
                 <QuestionCard q={q} focused={cur === i} revealed={!!rev[q.id]} onToggle={() => setRev((r) => ({ ...r, [q.id]: !r[q.id] }))} onTag={onTag} no={i + 1} />
