@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
@@ -175,7 +176,17 @@ export default function Page() {
       : `共 ${total.toLocaleString()} 题`;
 
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[288px_minmax(0,1fr)]">
+    <div className="workspace">
+      <div className="workspace-heading noprint">
+        <div className="workspace-title"><div className="workspace-kicker"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 题库</div><h1>找到下一道好题<span>。</span></h1><p>筛选、练习与复盘，让每一次学习都有迹可循。</p></div>
+        <div className="workspace-overview" aria-label="题库与学习概览">
+          <div><span>题库收录</span><strong>{meta ? meta.total.toLocaleString() : "—"}</strong><small>道题目</small></div>
+          <div><span>已练题目</span><strong>{Object.keys(st.rec).length}</strong><small>道 · 本机记录</small></div>
+          <div><span>待巩固</span><strong>{Object.entries(st.rec).filter(([id, r]) => !r.r && !st.mastered.includes(id)).length}</strong><small>道错题</small></div>
+          <Link href="/wrong" className="overview-link">查看学习报告 <span>↗</span></Link>
+        </div>
+      </div>
+      <div className="workspace-grid grid items-start gap-4 lg:grid-cols-[274px_minmax(0,1fr)]">
       {/* ---------------- 筛选栏 ---------------- */}
       <aside
         className={
@@ -185,7 +196,7 @@ export default function Page() {
       >
         <div className="panel-head lg:sticky lg:top-0 z-10" style={{ background: "var(--bg)", borderTopLeftRadius: "var(--r)", borderTopRightRadius: "var(--r)" }}>
           <div className="flex items-baseline gap-2">
-            <b className="text-[0.95rem]">筛选</b>
+            <b className="text-[0.95rem]">筛选题目</b>
             {nFilters > 0 && <span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>{nFilters} 项生效</span>}
           </div>
           <div className="flex items-center gap-1">
@@ -228,7 +239,7 @@ export default function Page() {
 
       {/* ---------------- 主区 ---------------- */}
       <section className="min-w-0">
-        <div className="panel noprint mb-5 flex flex-wrap items-center gap-2.5 px-3 py-2.5">
+        <div className="panel search-toolbar noprint mb-3 flex flex-wrap items-center gap-2 px-3 py-2.5">
           <button className="btn sm lg:hidden" onClick={() => setSideOpen(!sideOpen)} aria-expanded={sideOpen}>
             筛选{nFilters > 0 && <span className="chip ac" style={{ height: 18, padding: "0 6px", fontSize: "0.72rem" }}>{nFilters}</span>}
           </button>
@@ -278,6 +289,14 @@ export default function Page() {
           </div>
         )}
 
+        <div className="result-heading noprint"><div><span className="result-icon" aria-hidden>▤</span><strong>{mode === "practice" ? "专注练习" : "题目列表"}</strong><span className="result-count">{countLabel}</span></div><span className="result-hint">{mode === "practice" ? "按当前筛选随机练习" : "选择标签，可快速缩小范围"}</span></div>
+        <div className="quick-scopes noprint" role="group" aria-label="快捷题集">
+          <span className="quick-label">快捷题集</span>
+          <button className={flag === "" ? "selected" : ""} onClick={() => setFlag("")} aria-pressed={flag === ""}>全部题目</button>
+          <button className={flag === "fav" ? "selected" : ""} onClick={() => setFlag(flag === "fav" ? "" : "fav")} aria-pressed={flag === "fav"}>☆ 我的收藏 <span>{st.fav.length}</span></button>
+          <button className={flag === "wrong" ? "selected" : ""} onClick={() => setFlag(flag === "wrong" ? "" : "wrong")} aria-pressed={flag === "wrong"}>◈ 待巩固 <span>{Object.entries(st.rec).filter(([id, r]) => !r.r && !st.mastered.includes(id)).length}</span></button>
+          <Link className="quick-paper" href="/paper">▧ 智能组卷 <span>↗</span></Link>
+        </div>
         {mode === "practice" ? (
           <div className="mx-auto max-w-[860px]">
             <div className="noprint mb-3 flex flex-wrap items-center justify-between gap-2 text-[0.84rem]" style={{ color: "var(--mut)" }}>
@@ -294,13 +313,13 @@ export default function Page() {
               ? <QuestionCard key={items[0].id} q={items[0]} focused revealed={!!rev[items[0].id]} onToggle={() => setRev((r) => ({ ...r, [items[0].id]: !r[items[0].id] }))} onTag={onTag} />
               : loading ? <div className="skeleton h-64" /> : <Empty onClear={clearAll} />}
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.8rem]" style={{ color: "var(--subtle)" }}>
-              <span>本次已做 {Object.keys(st.rec).length} 题</span>
+              <span>累计已做 {Object.keys(st.rec).length} 题</span>
               <span>正确率 {Object.keys(st.rec).length ? Math.round((Object.values(st.rec).filter((r) => r.r).length / Object.keys(st.rec).length) * 100) : 0}%（历史累计）</span>
               <span>收藏 {st.fav.length}</span>
             </div>
           </div>
         ) : (
-          <div className={"flex flex-col gap-4 " + dstyle}>
+          <div className={"question-list flex flex-col gap-3 " + dstyle}>
             {shown.map((q, i) => (
               <div key={q.id} onClick={() => setCur(i)}>
                 <QuestionCard q={q} focused={cur === i} revealed={!!rev[q.id]} onToggle={() => setRev((r) => ({ ...r, [q.id]: !r[q.id] }))} onTag={onTag} no={i + 1} />
@@ -315,6 +334,7 @@ export default function Page() {
           </div>
         )}
       </section>
+      </div>
     </div>
   );
 }

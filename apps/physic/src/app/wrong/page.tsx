@@ -53,7 +53,8 @@ export default function WrongPage() {
 
   return (
     <div className="mx-auto flex max-w-[1040px] flex-col gap-6">
-      <header className="flex flex-wrap items-end justify-between gap-3">
+      <header className="report-header flex flex-wrap items-end justify-between gap-3">
+        <div className="report-eyebrow"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 学习复盘</div>
         <div>
           <h1 className="text-[1.45rem] font-semibold tracking-[-0.02em]">错题本与学习报告</h1>
           <p className="mt-1 text-[0.88rem]" style={{ color: "var(--mut)" }}>数据保存在本浏览器，随时可导出备份或换设备导入。</p>

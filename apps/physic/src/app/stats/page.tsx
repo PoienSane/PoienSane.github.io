@@ -62,7 +62,8 @@ export default function Stats() {
 
   return (
     <div className="flex flex-col gap-6">
-      <header className="flex flex-wrap items-end justify-between gap-3">
+      <header className="report-header flex flex-wrap items-end justify-between gap-3">
+        <div className="report-eyebrow"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 题库数据</div>
         <div>
           <h1 className="text-[1.45rem] font-semibold tracking-[-0.02em]">数据后台</h1>
           <p className="mt-1 text-[0.88rem]" style={{ color: "var(--mut)" }}>

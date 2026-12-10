@@ -78,7 +78,9 @@ export default function PaperPage() {
   };
 
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[320px_minmax(0,1fr)]">
+    <div className="paper-workspace">
+      <div className="section-heading noprint"><div><div className="workspace-kicker"><span className="status-dot" /> 学习工作台 <span className="workspace-divider">/</span> 组卷</div><h1>组建一份试卷<span>。</span></h1><p>选择范围与蓝图，生成可打印的练习卷。</p></div><span className="section-badge">▧ &nbsp; A4 打印 · 在线考试</span></div>
+      <div className="grid items-start gap-4 lg:grid-cols-[300px_minmax(0,1fr)]">
       {/* ---------------- 参数栏 ---------------- */}
       <aside className="noprint flex h-fit flex-col gap-4 lg:sticky lg:top-[76px] lg:max-h-[calc(100vh-104px)] lg:overflow-y-auto thin-scroll">
         <div className="panel">
@@ -185,7 +187,7 @@ export default function PaperPage() {
       {/* ---------------- 主区 ---------------- */}
       <section className="min-w-0">
         {!paper && (
-          <div className="panel grid place-items-center gap-3 px-6 py-24 text-center">
+          <div className="panel grid place-items-center gap-3 px-6 py-16 text-center">
             {loading ? <div className="skeleton h-56 w-full max-w-xl" /> : (
               <>
                 <span className="grid h-12 w-12 place-items-center rounded-[14px] text-[1.2rem]" style={{ background: "var(--bg3)", color: "var(--mut)" }}>▤</span>
@@ -246,6 +248,7 @@ export default function PaperPage() {
           </>
         )}
       </section>
+      </div>
     </div>
   );
 }
