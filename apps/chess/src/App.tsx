@@ -563,7 +563,7 @@ export default function App() {
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (editor || t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA") return;
+      if (editor || t.closest("[data-variation-preview], .variation-section") || t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA") return;
       if (e.key === "ArrowLeft") goto(Math.max(0, viewIdx - 1));
       else if (e.key === "ArrowRight") goto(Math.min(plies.length, viewIdx + 1));
       else if (e.key === "Home") goto(0);
@@ -944,6 +944,8 @@ export default function App() {
               onLatest={() => goto(plies.length)}
               isLatest={live}
               quickIncomplete={quickIncomplete === viewFen}
+              orientation={bottom}
+              theme={theme}
               focused={focusLine?.fen === viewFen ? focusLine.multipv : null}
               onFocusLine={multipv => setFocusLine(current => current?.fen === viewFen && current.multipv === multipv ? null : { fen: viewFen, multipv })}
             />

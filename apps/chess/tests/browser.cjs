@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
+const { Chess } = require('chess.js');
 (async () => {
   if (!process.env.CHROMIUM_PATH) throw new Error('请设置 CHROMIUM_PATH');
   const browser = await puppeteer.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage'] });
@@ -57,6 +58,42 @@ const path = require('node:path');
     await page.click('button[aria-label="聚焦第 2 条变例"]');
     assert.equal(await page.$eval('button[aria-label="聚焦第 2 条变例"]', e => e.getAttribute('aria-pressed')), 'true');
     assert.equal(await page.$$eval('svg polygon', e => e.length), 1);
+    await page.waitForSelector('.candidate-line:first-child .variation-move');
+    const mainPieces = () => page.$$eval('.aspect-square.touch-none > div.pointer-events-none.absolute > div[style*="background-image"]', els => els.map(el => [el.parentElement.getAttribute('style'), el.getAttribute('style')]));
+    const beforePreview = await mainPieces();
+    await page.hover('.candidate-line:first-child .variation-move');
+    await page.waitForSelector('[data-variation-preview]');
+    const previewText = await page.$eval('.variation-header span', e => e.innerText);
+    const san = previewText.split('·')[1].trim().replace(/^\d+\.(?:\.\.)?\s*/, '');
+    const game = new Chess(); game.loadPgn('1. d4 d5 2. c4 e6 *'); game.move(san);
+    assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), game.fen());
+    assert.equal(await page.$eval('.mini-piece-moving', e => getComputedStyle(e).animationName), 'mini-move');
+    await page.click('[aria-label="预览下一步"]');
+    const secondFen = await page.$eval('.mini-board', e => e.dataset.fen);
+    assert.notEqual(secondFen, game.fen());
+    await page.click('[aria-label="预览上一步"]');
+    assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), game.fen());
+    await page.focus('.variation-play');
+    await page.keyboard.press('ArrowRight');
+    assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), secondFen);
+    await page.keyboard.press('ArrowLeft');
+    assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), game.fen());
+    await page.click('.variation-play');
+    await page.waitForFunction(fen => document.querySelector('.mini-board')?.dataset.fen !== fen, {timeout: 5000}, game.fen());
+    assert.deepEqual(await mainPieces(), beforePreview);
+    await page.keyboard.press('Escape');
+    assert.equal(await page.$('[data-variation-preview]'), null);
+    const mobile = await browser.newPage();
+    try {
+      await mobile.setViewport({width: 320, height: 720, isMobile: true, hasTouch: true});
+      await mobile.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', { waitUntil: 'networkidle2' });
+      await mobile.waitForSelector('.candidate-line:first-child .variation-move', {timeout:45000});
+      await mobile.tap('.candidate-line:first-child .variation-move');
+      await mobile.waitForSelector('[data-variation-preview]');
+      const bounds = await mobile.$eval('[data-variation-preview]', el => { const r = el.getBoundingClientRect(); return {left:r.left, top:r.top, right:r.right, bottom:r.bottom, width:innerWidth, height:innerHeight}; });
+      assert(bounds.left >= 0 && bounds.top >= 0 && bounds.right <= bounds.width && bounds.bottom <= bounds.height);
+      await mobile.click('[aria-label="关闭变例预览"]');
+    } finally { await mobile.close(); }
     await click('查看走前局面');
     await page.waitForFunction(() => document.body.innerText.includes('返回最新局面'));
     await click('返回最新局面');
@@ -98,6 +135,6 @@ const path = require('node:path');
       }
     }
     assert.deepEqual(errors, []);
-    console.log('浏览器：引擎就绪、合法走棋及电脑应对、悔棋重做、PGN 粘贴与文件导入、键盘走棋和移动端宽度通过');
+    console.log('浏览器：真实引擎对局、点评、棋谱导入、变例悬停/动画/播放/触屏、键盘、主题及移动布局通过');
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });
