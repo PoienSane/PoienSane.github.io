@@ -107,7 +107,7 @@ export function classifyPly(
     if (!pairs.length) return null;
     [b, a] = pairs[0];
   }
-  if (!b.pv[0] || !Number.isFinite(b.cp) || !Number.isFinite(a.cp)) return null;
+  if (b.depth < 8 || a.depth < 8 || !b.pv[0] || !Number.isFinite(b.cp) || !Number.isFinite(a.cp)) return null;
   const sign = mover === "w" ? 1 : -1;
   const best = b.pv[0];
   const wpBefore = winPct(sign * b.cp);
