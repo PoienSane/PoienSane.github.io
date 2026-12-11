@@ -50,6 +50,7 @@ export const DEFAULT_SETTINGS: Settings = {
   depthCap: 22,
   reviewDepth: 16,
   arrows: true,
+  arrowCount: 1,
   legal: true,
   sound: true,
   coords: true,

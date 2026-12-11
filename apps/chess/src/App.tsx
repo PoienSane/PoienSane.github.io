@@ -18,6 +18,7 @@ import {
   materialInfo,
   replay,
   sqToIdx,
+  sanOf,
   tryMove,
   tryUci,
   turnOf,
@@ -25,7 +26,8 @@ import {
   validateFenStrict,
 } from "./lib/chessutil";
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL } from "./lib/config";
-import { classifyPly, hasSearchDepth, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { classifyPly, hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { useStableEvaluation } from "./lib/useStableEvaluation";
 import { planThink, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
@@ -46,6 +48,7 @@ function loadSettings(): Settings {
       if (!["w", "b", "r", "both"].includes(s.side)) s.side = DEFAULT_SETTINGS.side;
       if (!Number.isFinite(s.depthCap) || s.depthCap < 1 || s.depthCap > 99) s.depthCap = DEFAULT_SETTINGS.depthCap;
       if (![10, 12, 14, 16, 18, 20, 22, 24, 28, 32].includes(s.reviewDepth)) s.reviewDepth = DEFAULT_SETTINGS.reviewDepth;
+      if (![1, 3].includes(s.arrowCount)) s.arrowCount = DEFAULT_SETTINGS.arrowCount;
       if (![32, 64, 128].includes(s.hashMb)) s.hashMb = DEFAULT_SETTINGS.hashMb;
       if (![500, 850, 1400].includes(s.previewMs)) s.previewMs = DEFAULT_SETTINGS.previewMs;
       if (typeof s.moveAnimation !== "boolean") s.moveAnimation = DEFAULT_SETTINGS.moveAnimation;
@@ -96,7 +99,7 @@ export default function App() {
   const [selected, setSelected] = useState<string | null>(null);
   const [promo, setPromo] = useState<{ from: string; to: string } | null>(null);
   const [hint, setHint] = useState<string | null>(null);
-  const [focusLine, setFocusLine] = useState<{ fen: string; multipv: number } | null>(null);
+  const [focusLine, setFocusLine] = useState<{ fen: string; uci: string } | null>(null);
   const [thinking, setThinking] = useState<null | { start: number; plan?: ThinkPlan }>(null);
   const [nowT, setNowT] = useState(0);
   const [engineReady, setEngineReady] = useState(false);
@@ -179,7 +182,7 @@ export default function App() {
   }, [selected, canPlay, viewChess]);
 
   const recOf = (fen: string): EvalRec | undefined => evalsRef.current.get(fenKey(fen));
-  const viewRec = recOf(viewFen);
+  const viewRec = useStableEvaluation(viewFen, recOf(viewFen), running || !!reviewing);
   void tick;
 
   // 回合开始计时（用于记录你的用时）
@@ -338,7 +341,7 @@ export default function App() {
     if (info.pv.length === 0) return;
     const mateW = info.mate !== undefined ? sign * info.mate : undefined;
     const cp = info.mate !== undefined ? sign * (info.mate > 0 ? 1 : -1) * (10000 - Math.abs(info.mate) * 10) : sign * (info.cp ?? 0);
-    const wdl: [number, number, number] | undefined = info.wdl ? (sign === 1 ? info.wdl : [info.wdl[2], info.wdl[1], info.wdl[0]]) : undefined;
+    const wdl = wdlForWhite(info.wdl, turnOf(fen));
     const line: Line = { multipv: info.multipv, cp, mate: mateW, pv: info.pv, wdl, depth: info.depth };
     const idx = rec.lines.findIndex((l) => l.multipv === info.multipv);
     if (idx >= 0) {
@@ -366,7 +369,7 @@ export default function App() {
   // —— 实时分析当前查看的局面 ——
   const mpv = ANALYSIS_LEVELS[settings.analysisLevel].multipv;
   useEffect(() => {
-    if (!engineReady || reviewing) return;
+    if (!engineReady || reviewing) { setRunning(false); return; }
     const fen = viewFen;
     const { analyzer } = getEngines();
     let stale = false;
@@ -619,17 +622,21 @@ export default function App() {
     const showAnalysis = (settings.arrows || focusedHere) && settings.analysisLevel >= 1 && (!live || humanTurn || over || focusedHere);
     const showHint = hint !== null && hint === fenKey(viewFen) && live;
     if (!showAnalysis && !showHint) return out;
-    const n = showAnalysis ? (settings.analysisLevel === 1 ? 1 : settings.analysisLevel >= 4 ? 4 : 3) : 1;
-    const colors = ["#22c55e", "#3b82f6", "#f59e0b", "#a855f7"];
-    const focus = focusLine?.fen === viewFen ? focusLine.multipv : null;
-    const lines = focus === null ? viewRec.lines.slice(0, n) : viewRec.lines.filter(l => l.multipv === focus);
-    lines.forEach((l, i) => {
-      const u = l.pv[0];
-      if (!u) return;
+    const focusedUci = focusLine?.fen === viewFen ? focusLine.uci : null;
+    const n = showAnalysis ? (settings.analysisLevel === 1 ? 1 : settings.arrowCount) : 1;
+    const colors = ["#22c55e", "#3b82f6", "#f59e0b"];
+    // 只画同一搜索深度的候选，避免 MultiPV 不同深度交替到达时出现重复和错位。
+    const depth = viewRec.lines[0]?.depth;
+    const ucis = focusedUci ? [focusedUci] : viewRec.lines.filter((l, i) => i === 0 || l.depth === depth).slice(0, n).map(l => l.pv[0]).filter(Boolean);
+    const seen = new Set<string>();
+    ucis.forEach((u, i) => {
+      const squares = u.slice(0, 4);
+      if (squares.length !== 4 || seen.has(squares)) return;
+      seen.add(squares);
       out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.48 : 0.3, width: i === 0 ? 0.14 : 0.11 });
     });
     return out;
-  }, [viewRec, settings.arrows, settings.analysisLevel, live, humanTurn, over, hint, viewFen, focusLine]);
+  }, [viewRec, settings.arrows, settings.arrowCount, settings.analysisLevel, live, humanTurn, over, hint, viewFen, focusLine]);
 
   const mat = useMemo(() => materialInfo(pieces), [pieces]);
   const opening = useMemo(
@@ -960,6 +967,7 @@ export default function App() {
             ).map(([k, l, icon]) => (
               <button
                 key={k}
+                type="button" aria-pressed={tab === k}
                 onClick={() => setTab(k)}
                 className={`rounded-lg px-2 py-2 text-sm transition ${tab === k ? "bg-emerald-500 font-semibold text-white" : "text-zinc-300 hover:bg-white/10"}`}
               >
@@ -973,7 +981,8 @@ export default function App() {
               rec={viewRec}
               fen={viewFen}
               depthCap={settings.depthCap}
-              running={running}
+              running={running || !!reviewing}
+              reviewing={!!reviewing}
               last={analysisLast}
               opening={openingView}
               mat={mat}
@@ -986,8 +995,14 @@ export default function App() {
               theme={theme}
               previewMs={settings.previewMs}
               animate={settings.moveAnimation}
-              focused={focusLine?.fen === viewFen ? focusLine.multipv : null}
-              onFocusLine={multipv => setFocusLine(current => current?.fen === viewFen && current.multipv === multipv ? null : { fen: viewFen, multipv })}
+              focused={focusLine?.fen === viewFen ? (viewRec?.lines.find(line => line.pv[0] === focusLine.uci)?.multipv ?? null) : null}
+              locked={focusLine?.fen === viewFen}
+              lockedSan={focusLine?.fen === viewFen ? sanOf(viewFen, focusLine.uci) : null}
+              onClearFocus={() => setFocusLine(null)}
+              onFocusLine={multipv => {
+                const uci = viewRec?.lines.find(line => line.multipv === multipv)?.pv[0];
+                if (uci) setFocusLine(current => current?.fen === viewFen && current.uci === uci ? null : { fen: viewFen, uci });
+              }}
             />
           )}
           {tab === "moves" && (

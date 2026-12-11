@@ -48,6 +48,17 @@ export function EvalGraph({
   return (
     <svg
       ref={ref}
+      tabIndex={0}
+      role="slider"
+      aria-label="白方胜势估计曲线"
+      aria-valuemin={0} aria-valuemax={Math.max(0, n - 1)} aria-valuenow={current}
+      aria-valuetext={`第 ${current} 手后，${points[current] == null ? "未分析" : `白方胜势估计 ${points[current]!.toFixed(0)}%`}`}
+      onKeyDown={e => {
+        if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+        e.preventDefault(); e.stopPropagation();
+        const i = e.key === "Home" ? 0 : e.key === "End" ? n - 1 : current + (e.key === "ArrowLeft" ? -1 : 1);
+        onSelect(Math.max(0, Math.min(n - 1, i)));
+      }}
       viewBox={`0 0 ${W} ${H}`}
       preserveAspectRatio="none"
       className="eval-graph h-20 w-full cursor-pointer rounded bg-zinc-900 ring-1 ring-white/10"

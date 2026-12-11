@@ -115,6 +115,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
 
       <Section title="界面">
         <Toggle on={s.arrows} onChange={(v) => set({ arrows: v })} label="显示分析箭头" hint="标准以上挡位在棋盘上画出最佳着法" />
+        {s.arrows && <div><div className="mb-1 text-xs text-zinc-400">分析箭头数量</div><Seg<number> value={s.arrowCount} onChange={v => set({ arrowCount: v })} options={[{v: 1, label: "仅首选"}, {v: 3, label: "最多三条"}]} small /></div>}
         <Toggle on={s.legal} onChange={(v) => set({ legal: v })} label="显示合法落点" />
         <Toggle on={s.coords} onChange={(v) => set({ coords: v })} label="显示坐标" />
         <Toggle on={s.moveAnimation} onChange={(v) => set({ moveAnimation: v })} label="引擎落子动画" />

@@ -52,6 +52,7 @@ export interface Settings {
   depthCap: number;
   reviewDepth: number;
   arrows: boolean;
+  arrowCount: number;
   legal: boolean;
   sound: boolean;
   coords: boolean;

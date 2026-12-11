@@ -249,13 +249,15 @@ export default function Board({
 
       {/* 箭头 */}
       <svg className="pointer-events-none absolute inset-0 z-10 h-full w-full" viewBox="0 0 8 8">
-        {arrows.map((a, i) => {
+        {arrows.map((a) => {
           if (a.from === a.to) return null;
           const [x1, y1] = center(a.from);
           const [x2, y2] = center(a.to);
           return (
             <polygon
-              key={i}
+              key={`${a.from}-${a.to}`}
+              className="analysis-arrow"
+              data-from={a.from} data-to={a.to}
               points={arrowPath(x1, y1, x2, y2, a.width ?? 0.17)}
               fill={a.color}
               opacity={a.opacity ?? 0.8}
