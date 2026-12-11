@@ -1,0 +1,116 @@
+import { Chess } from "chess.js";
+import type { Color, EvalRec, Line, PieceType } from "./types";
+import { PIECE_ZH, pvToSan } from "./chessutil";
+
+/** 基于厘兵的胜势转换估计，非实际胜率或引擎 WDL。 */
+export const winPct = (cp: number) => 50 + 50 * (2 / (1 + Math.exp(-0.00368208 * cp)) - 1);
+
+export function scoreStr(l: Pick<Line, "cp" | "mate">): string {
+  if (l.mate !== undefined) return l.mate === 0 ? "将杀" : `${l.mate > 0 ? "" : "-"}#${Math.abs(l.mate)}`;
+  const v = l.cp / 100;
+  return (v > 0 ? "+" : "") + v.toFixed(2);
+}
+
+export function evalWords(l: Pick<Line, "cp" | "mate"> | undefined): { text: string; tone: "w" | "b" | "even" } {
+  if (!l) return { text: "—", tone: "even" };
+  if (l.mate !== undefined) {
+    if (l.mate === 0) return { text: l.cp > 0 ? "白方已将杀" : "黑方已将杀", tone: l.cp > 0 ? "w" : "b" };
+    return l.mate > 0
+      ? { text: `白方 ${l.mate} 步杀`, tone: "w" }
+      : { text: `黑方 ${-l.mate} 步杀`, tone: "b" };
+  }
+  const a = Math.abs(l.cp);
+  const side = l.cp > 0 ? "白方" : "黑方";
+  const tone = l.cp > 0 ? "w" : "b";
+  if (a < 25) return { text: "双方均势", tone: "even" };
+  if (a < 70) return { text: `${side}略占先手`, tone };
+  if (a < 150) return { text: `${side}稍优`, tone };
+  if (a < 300) return { text: `${side}明显优势`, tone };
+  if (a < 600) return { text: `${side}大优`, tone };
+  return { text: `${side}胜势`, tone };
+}
+
+export type Cls = "great" | "best" | "good" | "ok" | "inacc" | "mistake" | "blunder";
+export const CLS_META: Record<Cls, { zh: string; sym: string; color: string; bg: string }> = {
+  great: { zh: "强着（估计）", sym: "!", color: "text-sky-300", bg: "bg-sky-500/20" },
+  best: { zh: "最佳着法", sym: "★", color: "text-emerald-300", bg: "bg-emerald-500/20" },
+  good: { zh: "好棋", sym: "", color: "text-emerald-200", bg: "bg-emerald-500/10" },
+  ok: { zh: "尚可", sym: "", color: "text-slate-300", bg: "bg-slate-500/10" },
+  inacc: { zh: "不精确", sym: "?!", color: "text-yellow-300", bg: "bg-yellow-500/20" },
+  mistake: { zh: "失误", sym: "?", color: "text-orange-400", bg: "bg-orange-500/20" },
+  blunder: { zh: "严重失误", sym: "??", color: "text-red-400", bg: "bg-red-500/20" },
+};
+
+export interface PlyReview {
+  cls: Cls;
+  loss: number; // 胜势估计损失（百分点，经过局面修正）
+  bestUci?: string;
+  bestSan?: string;
+  wpBefore: number;
+  wpAfter: number;
+}
+
+export function classifyPly(
+  before: EvalRec | undefined,
+  after: EvalRec | undefined,
+  mover: Color,
+  uci: string,
+  fenBefore: string
+): PlyReview | null {
+  // 搜索过浅时不贴棋评标签。
+  if (!before || !after || !before.lines[0] || !after.lines[0] || before.depth < 8 || after.depth < 8) return null;
+  const sign = mover === "w" ? 1 : -1;
+  const b = before.lines[0];
+  const a = after.lines[0];
+  const best = b.pv[0];
+  const wpBefore = winPct(sign * b.cp);
+  const wpAfter = winPct(sign * a.cp);
+  let loss = Math.max(0, wpBefore - wpAfter);
+  if (uci === best) loss = 0;
+  else if (wpBefore >= 92 && wpAfter >= 85) loss *= 0.3; // 已经大优，不苛责
+  else if (wpBefore <= 8 && wpAfter <= 15) loss *= 0.5; // 已经大劣
+  let cls: Cls;
+  if (uci === best) {
+    const second = before.lines[1];
+    cls = second && second.depth >= 8 && Math.abs(second.depth - b.depth) <= 2 && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
+  } else if (loss < 2) cls = "good";
+  else if (loss < 5) cls = "ok";
+  else if (loss < 10) cls = "inacc";
+  else if (loss < 20) cls = "mistake";
+  else cls = "blunder";
+  return { cls, loss, bestUci: best, bestSan: pvToSan(fenBefore, [best], 1).replace(/^\d+[.…]+\s*/, ""), wpBefore, wpAfter };
+}
+
+export const moveAccuracy = (loss: number) => Math.max(0, Math.min(100, 103.1668 * Math.exp(-0.04354 * loss) - 3.1669));
+
+export function explainMove(fen: string, uci: string): string[] {
+  const out: string[] = [];
+  try {
+    const c = new Chess(fen);
+    const m = c.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci.length > 4 ? uci[4] : undefined });
+    if (m.flags.includes("k")) out.push("短易位（王翼）");
+    else if (m.flags.includes("q")) out.push("长易位（后翼）");
+    if (m.captured) {
+      out.push(`${m.flags.includes("e") ? "吃过路兵，" : ""}吃掉对方的${PIECE_ZH[m.captured as PieceType]}`);
+    }
+    if (m.promotion) out.push(`兵升变为${PIECE_ZH[m.promotion as PieceType]}`);
+    if (c.isCheckmate()) out.push("直接将杀！");
+    else if (c.isCheck()) out.push("将军，迫使对方应将");
+    if (!out.length) {
+      const pc = PIECE_ZH[m.piece as PieceType];
+      const ply = parseInt(fen.split(" ")[5] || "1");
+      if (m.piece === "p") out.push(ply <= 10 ? `兵走到 ${m.to}` : `推进兵到 ${m.to}`);
+      else if (ply <= 10) out.push(`${pc}走到 ${m.to}`);
+      else out.push(`${pc}走到 ${m.to}`);
+    }
+    if (!c.isGameOver() && c.moves().length === 0) out.push("");
+  } catch {
+    /* ignore */
+  }
+  return out.filter(Boolean);
+}
+
+export function accuracyOf(losses: number[]): number | null {
+  if (!losses.length) return null;
+  return losses.reduce((s, l) => s + moveAccuracy(l), 0) / losses.length;
+}

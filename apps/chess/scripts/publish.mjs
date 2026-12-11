@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const src = path.join(root, 'dist');
+const dest = path.resolve(root, '../../chess');
+if (!fs.existsSync(path.join(src, 'index.html'))) throw new Error('请先构建 chess/dist');
+fs.rmSync(dest, { recursive: true, force: true });
+fs.cpSync(src, dest, { recursive: true });
+console.log('棋弈大师已生成至 chess/');

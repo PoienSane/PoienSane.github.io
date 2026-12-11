@@ -1,0 +1,58 @@
+import type { Settings } from "./types";
+
+export interface Level {
+  name: string;
+  elo: string;
+  opts: Record<string, string | number | boolean>;
+  blurb: string;
+}
+
+export const LEVELS: Level[] = [
+  { name: "入门", elo: "≈ 800", opts: { UCI_LimitStrength: false, "Skill Level": 0 }, blurb: "较低技能参数，适合入门练习" },
+  { name: "初级", elo: "≈ 1100", opts: { UCI_LimitStrength: false, "Skill Level": 3 }, blurb: "较低技能参数" },
+  { name: "中级", elo: "≈ 1400", opts: { UCI_LimitStrength: true, UCI_Elo: 1400 }, blurb: "限制引擎等级参数" },
+  { name: "中高级", elo: "≈ 1700", opts: { UCI_LimitStrength: true, UCI_Elo: 1700 }, blurb: "限制引擎等级参数" },
+  { name: "业余强手", elo: "≈ 2000", opts: { UCI_LimitStrength: true, UCI_Elo: 2000 }, blurb: "限制引擎等级参数" },
+  { name: "专家", elo: "≈ 2300", opts: { UCI_LimitStrength: true, UCI_Elo: 2300 }, blurb: "限制引擎等级参数" },
+  { name: "国际大师", elo: "≈ 2600", opts: { UCI_LimitStrength: true, UCI_Elo: 2600 }, blurb: "限制引擎等级参数" },
+  { name: "特级大师", elo: "≈ 2900", opts: { UCI_LimitStrength: true, UCI_Elo: 2900 }, blurb: "限制引擎等级参数" },
+  { name: "Lite 全力", elo: "最高设置", opts: { UCI_LimitStrength: false, "Skill Level": 20 }, blurb: "单线程轻量网络，实际棋力取决于硬件与思考时间" },
+];
+
+export const FIXED_TIMES = [
+  { ms: 300, label: "0.3 秒" },
+  { ms: 1000, label: "1 秒" },
+  { ms: 3000, label: "3 秒" },
+  { ms: 6000, label: "6 秒" },
+  { ms: 12000, label: "12 秒" },
+];
+
+export const PACES = ["快棋手", "正常", "慢棋手"];
+export const PACE_MUL = [0.55, 1, 1.7];
+
+export const ANALYSIS_LEVELS = [
+  { name: "关闭", desc: "不显示任何分析（后台仍可用于「提示」）", multipv: 3 },
+  { name: "简洁", desc: "评估条 + 最佳着法", multipv: 3 },
+  { name: "标准", desc: "前 3 条变例 + 箭头 + 上一步点评", multipv: 3 },
+  { name: "详细", desc: "前 5 条变例、胜/和/负概率、着法解读、搜索数据、评估曲线", multipv: 5 },
+  { name: "专家", desc: "前 6 条长变例、每条变例胜势估计、历史深度稳定性、全部技术数据", multipv: 6 },
+];
+
+export const DEPTH_CAPS = [14, 18, 22, 26, 32, 99];
+
+export const DEFAULT_SETTINGS: Settings = {
+  level: 8,
+  humanLike: true,
+  pace: 1,
+  fixedMs: 1000,
+  analysisLevel: 3,
+  depthCap: 22,
+  reviewDepth: 16,
+  arrows: true,
+  legal: true,
+  sound: true,
+  coords: true,
+  userOnTop: false,
+  side: "w",
+  autoQueen: false,
+};

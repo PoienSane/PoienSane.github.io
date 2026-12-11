@@ -11,8 +11,22 @@
 | `/` | 导航首页（站点入口） | `index.html` |
 | `/markdown` | 墨序 Moxu | `markdown/index.html` |
 | `/physic` | 初中物理真题库 · 组卷 · 刷题 | `physic/`（源码在 `apps/physic`，构建产物发布到此） |
+| `/chess` | 棋弈大师：国际象棋人机对弈与复盘 | `apps/chess/`（源码）和 `chess/`（静态构建产物） |
 
 需要构建的站点（如 `/physic`）源码放在 `apps/<名字>`，构建产物同步到根目录同名文件夹；纯静态站点直接新建同名文件夹并放入 `index.html`。上线后，在根 `index.html` 的站点列表里加一行：`data-key` 用于搜索匹配，`--i` 控制入场动画次序，站点达到 3 个后搜索框会自动出现。
+
+### /chess
+
+国际象棋工作台：本地运行 Stockfish 19 Lite 单线程引擎，支持人机或双人对局、候选变例、局面编辑、FEN、PGN 导入导出及复盘。评估、胜势和棋评为引擎或规则估算；独立局面分析不包含完整的重复局面历史，不等同于实际胜率或人类等级分。
+
+```bash
+cd apps/chess
+npm ci
+npm run typecheck && npm test
+npm run build:site  # 生成 dist 并发布到仓库根 chess/
+```
+
+详细使用、测试方式和第三方许可证说明见 [`apps/chess/README.md`](apps/chess/README.md) 和 [`chess/licenses.html`](chess/licenses.html)。
 
 ### /physic
 
