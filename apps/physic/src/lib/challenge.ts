@@ -12,3 +12,26 @@ export function experimentSignals(q: Q): string[] {
   ];
   return rules.filter(([, match]) => match).map(([name]) => name);
 }
+
+/** 最后两处可见填空的局部线索，只读题干，不从答案或解析倒推难度。 */
+export function endingBlankSignals(q: Q): { blank: number; signals: string[] }[] {
+  const text = q.stem.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
+  const blanks = [...text.matchAll(/_{2,}|＿{2,}/g)];
+  return blanks.slice(-2).map((match, i) => {
+    const start = match.index!;
+    // 限制到同一句或同一小问，避免前面无关题干给简单尾空加分。
+    const before = text.slice(0, start);
+    const previousBlank = [...before.matchAll(/_{2,}|＿{2,}/g)].at(-1);
+    const boundary = Math.max(previousBlank ? previousBlank.index! + previousBlank[0].length - 1 : -1, before.lastIndexOf("。"), before.lastIndexOf("；"), before.lastIndexOf(";"), before.lastIndexOf("！"), before.lastIndexOf("？"));
+    let local = before.slice(boundary + 1).replace(/.*[（(][1-9][）)]/, "").replace(/.*[①②③④⑤⑴⑵⑶⑷⑸]/, "");
+    local = local.slice(-160);
+    const after = text.slice(start + match[0].length).split(/[。；;！？\n_＿]/, 1)[0].slice(0, 50);
+    const context = local + " 空 " + after;
+    const signals: string[] = [];
+    if (/表达式|关系式|推导|用.{0,30}(表示|表达)|[用由].{0,20}(字母|符号).{0,20}(表示|表达)/.test(context)) signals.push("表达式或推导");
+    if (/设计.{0,30}(方案|实验|步骤|电路)|(?:实验|测量|操作).{0,12}步骤|补全.{0,12}(方案|步骤|电路)|改进.{0,15}(方案|装置|实验)/.test(context)) signals.push("方案或步骤设计");
+    if (/(误差|偏大|偏小).{0,20}(原因|分析|影响|判断)|(?:分析|判断).{0,15}(误差|偏大|偏小)/.test(context)) signals.push("误差分析");
+    if (/(?:根据|利用|分析).{0,30}(?:数据|图像|图象|图线|曲线).{0,35}(?:计算|求出|求得|关系|规律|表达式)|(?:计算|求出|求得).{0,30}(?:数据|图像|图象|图线)/.test(context)) signals.push("数据或图像定量分析");
+    return { blank: blanks.length - Math.min(2, blanks.length) + i + 1, signals };
+  });
+}

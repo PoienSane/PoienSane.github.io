@@ -4,7 +4,7 @@
  * 题型或范围不足时显示缺口；不把缺题分数分摊到其他部分。固定种子可复现。
  */
 import { loadBank } from "./data";
-import { experimentSignals } from "./challenge";
+import { experimentSignals, endingBlankSignals } from "./challenge";
 import { GRADES, unitsOfGrade } from "./units";
 import type { Q, PaperResult, PaperSection, PaperGroup, PaperItem } from "./types";
 
@@ -20,6 +20,7 @@ interface Row {
   topics: string[];
   blanks: number;
   challenge: number;
+  ending: number;
 }
 
 let pool: Row[] | null = null;
@@ -39,6 +40,7 @@ async function getPool(): Promise<Row[]> {
       topics: q.tags.topic_tags,
       blanks: (q.stem.replace(/<[^>]*>/g, "").match(/_{2,}|＿{2,}/g) ?? []).length,
       challenge: q.type === "实验探究" ? experimentSignals(q).length : 0,
+      ending: q.type === "实验探究" ? endingBlankSignals(q).filter(b => b.signals.length > 0).length : 0,
     }));
   }
   return pool;
@@ -219,7 +221,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const numbered = new Set(Array.from(text.matchAll(/[（(]([1-9])[）)]|([⑴⑵⑶⑷⑸])|([①②③④⑤])/g), m => m[1] || m[2] || m[3]));
     if (r.type === "计算") return r.q.subs >= 2 && numbered.size >= 2 && r.q.options.length === 0;
     if (spec.variant === "fillExperiment") return r.type === "实验探究" && r.difficulty < 5 && r.q.subs >= 2 && numbered.size >= 2 && r.blanks >= 5 && r.q.options.length === 0;
-    if (spec.variant === "hardExperiment") return r.type === "实验探究" && r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 5 && r.challenge >= 2 && r.q.options.length === 0;
+    if (spec.variant === "hardExperiment") return r.type === "实验探究" && r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 5 && r.challenge >= 2 && r.ending >= 1 && r.q.options.length === 0;
     return true;
   }
   function candsOf(spec: SectionSpec): Row[] {
@@ -347,13 +349,13 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     for (let i = 0; i < spec.count; i++) {
       const cands = candidates(spec, localGaps, spec.title);
       if (!cands.length) {
-        localGaps.push(`${spec.title}第${i + 1}题：题库内无可用候选${spec.variant === "hardExperiment" ? "（需规则 L5、至少 5 空、3 小问和 2 类实验任务信号）" : ""}`);
+        localGaps.push(`${spec.title}第${i + 1}题：题库内无可用候选${spec.variant === "hardExperiment" ? "（需规则 L5、至少 5 空、3 小问、2 类实验任务信号和末两空至少 1 个进阶线索）" : ""}`);
         continue;
       }
       const scored = cands
         .map((r) => ({ r, w: scoreRow(r, sectionUnits, isObj(spec.types)) }))
-        // 压轴实验先按不同任务信号排序，再按覆盖度、质量和随机种子择题；不靠篇幅判难。
-        .sort((a, b) => (spec.variant === "hardExperiment" ? b.r.challenge - a.r.challenge : 0) || b.w - a.w || a.r.id.localeCompare(b.r.id))
+        // 压轴实验优先按最后两空的进阶线索排序，再按整题任务信号排序，再按覆盖度、质量和随机种子择题；不靠篇幅判难。
+        .sort((a, b) => (spec.variant === "hardExperiment" ? (b.r.ending - a.r.ending || b.r.challenge - a.r.challenge) : 0) || b.w - a.w || a.r.id.localeCompare(b.r.id))
         .slice(0, 10);
       const next = weightedPick(scored, (x) => x.w, rnd);
       if (!next) continue;

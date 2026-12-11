@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { buildPaper } from '../src/lib/paper';
-import { experimentSignals } from '../src/lib/challenge';
+import { experimentSignals, endingBlankSignals } from '../src/lib/challenge';
 import { listQuestions } from '../src/lib/data';
 import { apiGet } from '../src/lib/api';
 import type { PaperResult } from '../src/lib/types';
@@ -30,6 +30,7 @@ async function main() {
     assert(blanks.items.every(i => i.q.type === '实验探究' && i.q.difficulty < 5 && i.q.subs >= 2 && (i.q.stem.replace(/<[^>]*>/g, '').match(/_{2,}|＿{2,}/g) ?? []).length >= 5));
     assert(calculations.items.every(i => i.q.type === '计算' && i.q.subs >= 2));
     assert(experiments.items.every(i => experimentSignals(i.q).length >= 2));
+    assert(experiments.items.every(i => endingBlankSignals(i.q).some(b => b.signals.length > 0)));
     for (const item of experiments.items) { signalSum += experimentSignals(item.q).length; signalCount++; }
     assert(experiments.items.every(i => i.q.type === '实验探究' && i.q.difficulty === 5 && i.q.subs >= 3 && (i.q.stem.replace(/<[^>]*>/g, '').match(/_{2,}|＿{2,}/g) ?? []).length >= 5));
     assert.equal(new Set(p.sections.flatMap(s => s.items.map(i => i.q.id))).size, 21);
