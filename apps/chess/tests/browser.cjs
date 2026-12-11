@@ -9,6 +9,14 @@ const { Chess } = require('chess.js');
   if (!process.env.CHROMIUM_PATH) throw new Error('请设置 CHROMIUM_PATH');
   const browser = await puppeteer.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage'] });
   try {
+    // 引擎未响应时，界面和棋盘仍应独立呈现。
+    const slow = await browser.newPage();
+    try {
+      await slow.evaluateOnNewDocument(() => { window.Worker = class extends EventTarget { postMessage() {} terminate() {} }; });
+      await slow.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', { waitUntil: 'domcontentloaded', timeout: 30000 });
+      await slow.waitForSelector('.aspect-square.touch-none', {timeout: 15000});
+      assert.match(await slow.$eval('.engine-badge', el => el.innerText), /引擎载入中/);
+    } finally { await slow.close(); }
     const page = await browser.newPage();
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));

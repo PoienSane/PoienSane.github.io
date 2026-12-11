@@ -66,6 +66,9 @@ assert.match(positionLesson(g4.fenAfter)?.facts.join(' ') ?? '', /Qh4#/);
 assert.match(moveLesson(beforeG4, 'g2g4', null)?.warning ?? '', /Qh4#/);
 assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /深度不足/);
 assert.equal(moveLesson(START_FEN, 'e2e5', null), null);
+const offered = moveLesson('3rk3/8/8/8/8/8/8/3RK3 w - - 0 1', 'd1d2', null);
+assert.match(offered?.warning ?? '', /Rxd2.*不能仅凭/);
+
 const checked = new Chess('4k3/8/8/8/8/8/4R3/4K3 b - - 0 1');
 assert(planThink(checked, [], undefined, undefined, 1, true).tags.includes('应将'));
 const preview = variationSteps(START_FEN, ['e2e4', 'e7e5', 'g1f3', 'bad', 'b8c6']);

@@ -65,7 +65,12 @@ export function moveLesson(fenBefore: string, uci: string, review: PlyReview | n
       if (review.bestUci === uci) text += '这步与走前局面的引擎首选一致。';
       else if (review.bestSan) text += `走前引擎首选 ${review.bestSan}；回到走前局面比较双方后续。`;
     } else text += '棋评深度不足时暂不判断好坏。';
-    const mate = !c.isGameOver() ? c.moves().find(s => s.endsWith('#')) : undefined;
-    return { text, warning: mate ? `走后对方有一步将杀 ${mate}。` : undefined };
+    const replies = !c.isGameOver() ? c.moves({ verbose: true }) : [];
+    const mate = replies.find(reply => reply.san.endsWith('#'));
+    // 合法直接吃子只表明存在应对，不能断言该子无保护或对方能净得子力。
+    const capture = replies.find(reply => reply.to === m.to && !!reply.captured);
+    const warning = mate ? `走后对方有一步将杀 ${mate.san}。`
+      : capture ? `对方可以 ${capture.san} 吃掉刚走的子；还需计算后续，不能仅凭这一点判断得失。` : undefined;
+    return { text, warning };
   } catch { return null; }
 }
