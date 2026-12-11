@@ -9,10 +9,16 @@ interface Props {
   fen: string;
   depthCap: number;
   running: boolean;
-  last?: { san: string; color: Color; rev: PlyReview | null; byHuman: boolean } | null;
+  last?: { san: string; color: Color; rev: PlyReview | null; author: "human" | "engine" | "imported" } | null;
   opening?: string | null;
   mat: ReturnType<typeof materialInfo>;
   gameOver: boolean;
+  focused: number | null;
+  onFocusLine: (multipv: number) => void;
+  onPrevious: () => void;
+  onLatest: () => void;
+  isLatest: boolean;
+  quickIncomplete: boolean;
 }
 
 function WdlBar({ wdl }: { wdl: [number, number, number] }) {
@@ -35,7 +41,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
-export default function AnalysisPanel({ level, rec, fen, depthCap, running, last, opening, mat, gameOver }: Props) {
+export default function AnalysisPanel({ level, rec, fen, depthCap, running, last, opening, mat, gameOver, focused, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete }: Props) {
   if (level === 0) {
     return (
       <div className="space-y-2 p-4 text-sm text-zinc-300">
@@ -97,11 +103,12 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
       )}
       {rec?.terminal && <div className="rounded-xl bg-white/5 p-3 text-sm text-zinc-200">{rec.terminal}</div>}
 
+      {!isLatest && <button className="file-action" onClick={onLatest}>返回最新局面</button>}
       {/* 上一步点评 */}
       {level >= 2 && last && (
         <div className={`rounded-xl p-3 ring-1 ring-white/10 ${last.rev ? CLS_META[last.rev.cls].bg : "bg-white/5"}`}>
           <div className="text-xs text-zinc-400">
-            上一步 · {COLOR_ZH[last.color]}（{last.byHuman ? "你" : "引擎"}）
+            上一步 · {COLOR_ZH[last.color]}（{last.author === "human" ? "你" : last.author === "engine" ? "引擎" : "导入棋谱"}）
           </div>
           <div className="mt-0.5 flex items-center gap-2">
             <span className="text-lg font-bold text-white">{last.san}</span>
@@ -110,9 +117,11 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
                 {CLS_META[last.rev.cls].sym} {CLS_META[last.rev.cls].zh}
               </span>
             ) : (
-              <span className="text-xs text-zinc-500">（评估中…）</span>
+              <span className="text-xs text-zinc-500">{quickIncomplete || !running ? "深度不足，可运行全盘复盘" : "正在准备点评…"}</span>
             )}
           </div>
+          <div className="mt-2 flex flex-wrap gap-2"><button className="file-action" onClick={onPrevious}>查看走前局面</button></div>
+          {last.rev && <div className="mt-1 text-[11px] text-zinc-400">估算 · 前 {last.rev.depthBefore === 99 ? "终局" : `深度 ${last.rev.depthBefore}`} / 后 {last.rev.depthAfter === 99 ? "终局" : `深度 ${last.rev.depthAfter}`}</div>}
           {last.rev && last.rev.cls !== "best" && last.rev.cls !== "great" && last.rev.bestSan && (
             <div className="mt-1 text-sm text-zinc-300">
               更优着法：<b className="text-white">{last.rev.bestSan}</b>
@@ -129,10 +138,10 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
       {/* 变例 */}
       {level >= 2 && rec && (
         <div>
-          <div className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-zinc-400">候选变例（多线分析 × {nLines}）</div>
+          <div className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-zinc-400">候选变例 · 点击聚焦棋盘箭头</div>
           <div className="space-y-1.5">
             {rec.lines.slice(0, nLines).map((ln) => (
-              <div key={ln.multipv} className="rounded-lg bg-black/25 px-2.5 py-1.5 ring-1 ring-white/5">
+              <button type="button" key={ln.multipv} onClick={() => onFocusLine(ln.multipv)} aria-pressed={focused === ln.multipv} aria-label={`聚焦第 ${ln.multipv} 条变例`} className="candidate-line block w-full rounded-lg bg-black/25 px-2.5 py-1.5 text-left ring-1 ring-white/5">
                 <div className="flex items-start gap-2">
                   <span
                     className={`score-pill mt-0.5 min-w-[3.4rem] shrink-0 rounded px-1.5 py-0.5 text-center font-mono text-xs font-bold ${
@@ -154,13 +163,14 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
                     <span>白方胜势估计 {winPct(ln.cp).toFixed(0)}%</span>
                   </div>
                 )}
-              </div>
+              </button>
             ))}
           </div>
         </div>
       )}
 
-      {/* 局面信息 */}
+      {/* 把技术信息收起，让着法和点评保持优先。 */}
+      {level >= 3 && <details className="analysis-details"><summary>局面与搜索详情</summary>
       {level >= 3 && (
         <div className="grid grid-cols-2 gap-2 text-xs">
           <div className="rounded-lg bg-black/25 p-2.5 ring-1 ring-white/5">
@@ -206,7 +216,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
               <div key={i} className="flex justify-between border-b border-white/5 py-0.5 text-zinc-300">
                 <span className="text-zinc-500">d{h.d}</span>
                 <span>{sanOf(fen, h.best)}</span>
-                <span>{scoreStr({ cp: h.cp, mate: undefined })}</span>
+                <span>{scoreStr({ cp: h.cp, mate: h.mate })}</span>
               </div>
             ))}
           </div>
@@ -216,6 +226,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
         </div>
       )}
 
+      </details>}
       <p className="text-[11px] leading-relaxed text-zinc-500">
         当前挡位「{ANALYSIS_LEVELS[level].name}」：{ANALYSIS_LEVELS[level].desc}。评估为白方视角，+ 表示白方占优。棋评与胜势为规则估算，受深度与 lite 引擎限制，不是实际胜率。独立局面分析不含完整重复局面历史。
       </p>

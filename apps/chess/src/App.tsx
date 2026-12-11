@@ -93,12 +93,14 @@ export default function App() {
   const [selected, setSelected] = useState<string | null>(null);
   const [promo, setPromo] = useState<{ from: string; to: string } | null>(null);
   const [hint, setHint] = useState<string | null>(null);
+  const [focusLine, setFocusLine] = useState<{ fen: string; multipv: number } | null>(null);
   const [thinking, setThinking] = useState<null | { start: number; plan?: ThinkPlan }>(null);
   const [nowT, setNowT] = useState(0);
   const [engineReady, setEngineReady] = useState(false);
   const [engineErr, setEngineErr] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const [running, setRunning] = useState(false);
+  const [quickIncomplete, setQuickIncomplete] = useState<string | null>(null);
   const [reviewing, setReviewing] = useState<null | { done: number; total: number }>(null);
   const [tick, setTick] = useState(0);
   const [kick, setKick] = useState(0);
@@ -331,8 +333,8 @@ export default function App() {
       rec.time = info.time;
       rec.hashfull = info.hashfull;
       const lastH = rec.hist[rec.hist.length - 1];
-      if (!lastH || info.depth > lastH.d) rec.hist.push({ d: info.depth, best: info.pv[0], cp });
-      else if (info.depth === lastH.d) rec.hist[rec.hist.length - 1] = { d: info.depth, best: info.pv[0], cp };
+      if (!lastH || info.depth > lastH.d) rec.hist.push({ d: info.depth, best: info.pv[0], cp, mate: mateW });
+      else if (info.depth === lastH.d) rec.hist[rec.hist.length - 1] = { d: info.depth, best: info.pv[0], cp, mate: mateW };
     }
     evalsRef.current.set(key, rec);
     scheduleTick();
@@ -343,38 +345,44 @@ export default function App() {
   useEffect(() => {
     if (!engineReady || reviewing) return;
     const fen = viewFen;
-    const term = terminalRec(fen);
-    if (term) {
-      evalsRef.current.set(fenKey(fen), term);
-      scheduleTick();
-      setRunning(false);
-      return;
-    }
-    let legal = 0;
-    try {
-      legal = new Chess(fen).moves().length;
-    } catch {
-      return;
-    }
-    if (legal === 0) return;
-    const cap = settings.depthCap;
-    const existing = evalsRef.current.get(fenKey(fen));
-    if (existing && existing.depth >= cap && existing.lines.length >= Math.min(mpv, legal)) {
-      setRunning(false);
-      return;
-    }
     const { analyzer } = getEngines();
     let stale = false;
+    let handle: SearchHandle | undefined;
     setRunning(true);
-    const h = analyzer.search({ fen, multipv: mpv, depth: cap >= 99 ? undefined : cap }, (i) => { if (!stale) ingest(fen, i); });
-    h.promise.then(() => {
+    (async () => {
+      // 引擎落子很快时，前一局面可能还没分析到可点评的深度。
+      // 先给它一个有上限的快速搜索，再立即转回当前局面，不无限等待。
+      const previous = viewIdx > 0 && settings.analysisLevel >= 2 ? fens[viewIdx - 1] : null;
+      if (previous && !terminalRec(previous)) {
+        const prev = evalsRef.current.get(fenKey(previous));
+        if (!prev || prev.depth < 8) {
+          handle = analyzer.search({ fen: previous, multipv: 1, depth: 10, movetime: 1800 }, i => { if (!stale) ingest(previous, i); });
+          await handle.promise;
+          if (!stale && (evalsRef.current.get(fenKey(previous))?.depth ?? 0) < 8) setQuickIncomplete(fen);
+        }
+      }
+      if (stale) return;
+      const term = terminalRec(fen);
+      if (term) {
+        evalsRef.current.set(fenKey(fen), term);
+        scheduleTick();
+        setRunning(false);
+        return;
+      }
+      const legal = new Chess(fen).moves().length;
+      const cap = settings.depthCap;
+      const existing = evalsRef.current.get(fenKey(fen));
+      if (!legal || (existing && existing.depth >= cap && existing.lines.length >= Math.min(mpv, legal))) {
+        setRunning(false);
+        return;
+      }
+      handle = analyzer.search({ fen, multipv: mpv, depth: cap >= 99 ? undefined : cap }, i => { if (!stale) ingest(fen, i); });
+      await handle.promise;
       if (!stale) setRunning(false);
-    }).catch((err) => { if (!stale) { setRunning(false); setEngineErr(String(err)); } });
-    return () => {
-      stale = true;
-      h.stop();
-    };
-  }, [engineReady, viewFen, settings.depthCap, mpv, reviewing, ingest]);
+    })().catch(err => { if (!stale) { setRunning(false); setEngineErr(String(err)); } });
+    return () => { stale = true; handle?.stop(); };
+
+  }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, mpv, reviewing, ingest]);
 
   // —— 全盘复盘 ——
   const cancelReview = useCallback(() => {
@@ -569,18 +577,21 @@ export default function App() {
   const arrows: Arrow[] = useMemo(() => {
     const out: Arrow[] = [];
     if (!viewRec || viewRec.terminal) return out;
-    const showAnalysis = settings.arrows && settings.analysisLevel >= 1 && (!live || humanTurn || over);
+    const focusedHere = focusLine?.fen === viewFen;
+    const showAnalysis = (settings.arrows || focusedHere) && settings.analysisLevel >= 1 && (!live || humanTurn || over || focusedHere);
     const showHint = hint !== null && hint === fenKey(viewFen) && live;
     if (!showAnalysis && !showHint) return out;
     const n = showAnalysis ? (settings.analysisLevel === 1 ? 1 : settings.analysisLevel >= 4 ? 4 : 3) : 1;
     const colors = ["#22c55e", "#3b82f6", "#f59e0b", "#a855f7"];
-    viewRec.lines.slice(0, n).forEach((l, i) => {
+    const focus = focusLine?.fen === viewFen ? focusLine.multipv : null;
+    const lines = focus === null ? viewRec.lines.slice(0, n) : viewRec.lines.filter(l => l.multipv === focus);
+    lines.forEach((l, i) => {
       const u = l.pv[0];
       if (!u) return;
-      out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.85 : 0.55, width: i === 0 ? 0.18 : 0.13 });
+      out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.48 : 0.3, width: i === 0 ? 0.14 : 0.11 });
     });
     return out;
-  }, [viewRec, settings.arrows, settings.analysisLevel, live, humanTurn, over, hint, viewFen]);
+  }, [viewRec, settings.arrows, settings.analysisLevel, live, humanTurn, over, hint, viewFen, focusLine]);
 
   const mat = useMemo(() => materialInfo(pieces), [pieces]);
   const opening = useMemo(
@@ -677,7 +688,7 @@ export default function App() {
   }
 
   const analysisLast = lastPly
-    ? { san: lastPly.san, color: lastPly.color, rev: reviews[viewIdx - 1] ?? null, byHuman: lastPly.by === "human" }
+    ? { san: lastPly.san, color: lastPly.color, rev: reviews[viewIdx - 1] ?? null, author: lastPly.by }
     : null;
 
   const words = evalWords(viewRec?.lines[0]);
@@ -703,7 +714,7 @@ export default function App() {
       const parsed = new Chess(); parsed.loadPgn(input.trim());
       const moves = parsed.history({ verbose: true });
       const fen = moves[0]?.before ?? parsed.fen();
-      const records: Ply[] = moves.map(m => ({ san: m.san, uci: m.from + m.to + (m.promotion ?? ""), from: m.from, to: m.to, promotion: m.promotion, fenAfter: m.after, color: m.color, piece: m.piece, captured: m.captured, by: "human" }));
+      const records: Ply[] = moves.map(m => ({ san: m.san, uci: m.from + m.to + (m.promotion ?? ""), from: m.from, to: m.to, promotion: m.promotion, fenAfter: m.after, color: m.color, piece: m.piece, captured: m.captured, by: "imported" }));
       if (plies.length && !confirm("导入棋谱会替换当前对局，确定继续？")) return;
       resetCommon(); setStartFen(fen); setPlies(records); setHumanColor("both"); setKick(k => k + 1); setTab("moves");
       showToast(`已导入 ${records.length} 手；双方手动操作`);
@@ -901,7 +912,7 @@ export default function App() {
 
         {/* 右：面板 */}
         <section className="inspector min-w-0 self-start rounded-2xl bg-zinc-900/70 ring-1 ring-white/10 backdrop-blur">
-          <div className="sticky top-0 z-10 grid grid-cols-3 gap-1 border-b border-white/10 bg-zinc-900/95 p-1.5 backdrop-blur">
+          <div className="grid grid-cols-3 gap-1 border-b border-white/10 bg-zinc-900/95 p-1.5 backdrop-blur">
             {(
               [
                 ["analysis", "局面分析", "chart"],
@@ -929,6 +940,12 @@ export default function App() {
               opening={openingView}
               mat={mat}
               gameOver={over && live}
+              onPrevious={() => goto(viewIdx - 1)}
+              onLatest={() => goto(plies.length)}
+              isLatest={live}
+              quickIncomplete={quickIncomplete === viewFen}
+              focused={focusLine?.fen === viewFen ? focusLine.multipv : null}
+              onFocusLine={multipv => setFocusLine(current => current?.fen === viewFen && current.multipv === multipv ? null : { fen: viewFen, multipv })}
             />
           )}
           {tab === "moves" && (

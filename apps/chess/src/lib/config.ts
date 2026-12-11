@@ -31,8 +31,8 @@ export const PACES = ["快棋手", "正常", "慢棋手"];
 export const PACE_MUL = [0.55, 1, 1.7];
 
 export const ANALYSIS_LEVELS = [
-  { name: "关闭", desc: "不显示任何分析（后台仍可用于「提示」）", multipv: 3 },
-  { name: "简洁", desc: "评估条 + 最佳着法", multipv: 3 },
+  { name: "关闭", desc: "不显示任何分析（后台仍可用于「提示」）", multipv: 1 },
+  { name: "简洁", desc: "评估条 + 最佳着法", multipv: 1 },
   { name: "标准", desc: "前 3 条变例 + 箭头 + 上一步点评", multipv: 3 },
   { name: "详细", desc: "前 5 条变例、胜/和/负概率、着法解读、搜索数据、评估曲线", multipv: 5 },
   { name: "专家", desc: "前 6 条长变例、每条变例胜势估计、历史深度稳定性、全部技术数据", multipv: 6 },
