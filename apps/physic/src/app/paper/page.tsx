@@ -9,6 +9,7 @@ import { choiceEqual } from "@/lib/grade";
 import { record } from "@/lib/store";
 import { apiGet } from "@/lib/api";
 import { PRESETS } from "@/lib/paper";
+import { experimentSignals } from "@/lib/challenge";
 
 const PRESET_LABEL: Record<string, string> = { unit: "单元测试", mid: "期中（前半册）", final: "期末（全册）", zhongkao: "中考模拟（全范围）" };
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
@@ -151,8 +152,9 @@ export default function PaperPage() {
                 <div className="mt-1"><b style={{ color: "var(--fg)" }}>专题</b> · {paper.report.coverage.topics}/{paper.report.coverage.topicTotal} 已覆盖</div>
                 <div className="mt-1"><b style={{ color: "var(--fg)" }}>难度</b> · {paper.report.byLevel && Object.entries(paper.report.byLevel).sort().map(([k, v]) => `${k}×${v}`).join("  ")}</div>
                 <div className="mt-1"><b style={{ color: "var(--fg)" }}>去重</b> · 过滤近似重复 {paper.report.duplicates} 处</div>
+                {paper.sections.find(s => s.title.includes("综合实验"))?.items.map(it => <div className="mt-1" key={it.q.id}><b style={{ color: "var(--fg)" }}>第 {it.no} 题线索</b> · {experimentSignals(it.q).join("、")}</div>)}
               </div>
-              <p className="text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>{paper.report.blueprint}</p>
+              <p className="text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>{paper.report.blueprint} 实验任务线索仅供筛选参考，不代表真实考试难度。</p>
               {paper.report.gaps.length > 0 && (
                 <div className="rounded-[10px] p-3 text-[0.78rem]" style={{ background: "var(--warn-bg)", color: "var(--warn)" }}>
                   <b>缺口提示</b>
@@ -200,7 +202,7 @@ export default function PaperPage() {
               <>
                 <div className="blueprint-head"><div><div className="workspace-kicker"><span className="status-dot" /> 卷面蓝图</div><h2>从一份完整的练习开始</h2><p>保留原题材料与小问，不把无关题目拼成大题。</p></div><span className="section-badge">{PRESETS[preset]?.total} 分 · {PRESETS[preset]?.minutes} 分钟</span></div>
                 <div className="blueprint-grid">
-                  {[["01", "单项选择", "12 题", "基础与综合"], ["02", "单问作图", "2 题", "独立作图"], ["03", "实验填空", "3 题", "每题至少 5 空"], ["04", "计算题", "2 题", "每题多问"], ["05", "综合实验", "2 题", "高难度 · 多空"]].map(([n, name, count, desc]) => <div className="blueprint-item" key={n}><span className="blueprint-number">{n}</span><b>{name}</b><strong>{count}</strong><small>{desc}</small></div>)}
+                  {[["01", "单项选择", "12 题", "基础与综合"], ["02", "单问作图", "2 题", "独立作图"], ["03", "实验填空", "3 题", "每题至少 5 空"], ["04", "计算题", "2 题", "每题多问"], ["05", "综合实验", "2 题", "L5 · 多空 · 多任务"]].map(([n, name, count, desc]) => <div className="blueprint-item" key={n}><span className="blueprint-number">{n}</span><b>{name}</b><strong>{count}</strong><small>{desc}</small></div>)}
                 </div>
                 <div className="blueprint-footer"><span>◈ &nbsp;选题范围不足时会明确提示，不以错题型凑数</span><span>通用练习蓝图 · 非某校原卷</span></div>
               </>

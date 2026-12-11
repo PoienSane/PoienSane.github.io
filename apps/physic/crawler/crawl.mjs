@@ -7,6 +7,11 @@ import path from 'node:path';
 const TARGET = Number(process.argv[2] || 9000);
 const RPS = Number(process.argv[3] || process.env.CRAWL_RPS || 3);
 const CONC = 4;
+const OFFLINE = process.argv.includes('--offline');
+if (!Number.isSafeInteger(TARGET) || TARGET < 1 || !Number.isFinite(RPS) || RPS <= 0 || RPS > 3) {
+  console.error('目标页数须为正整数，RPS 须大于 0 且不超过 3');
+  process.exit(1);
+}
 const ROOT = path.resolve('data');
 const CACHE = path.join(ROOT, 'cache');
 fs.mkdirSync(CACHE, { recursive: true });
@@ -15,15 +20,25 @@ const BASE = 'https://www.1010jiajiao.com/czwl/shiti_id_';
 const dec = new TextDecoder('gbk');
 const idRe = /czwl\/shiti_id_([0-9a-f]{32})/g;
 
-const seen = new Set(fs.readdirSync(CACHE).map((f) => f.replace('.html', '')));
+const cacheFiles = fs.readdirSync(CACHE, { withFileTypes: true }).filter(e => e.isFile() && /^[0-9a-f]{32}\.html$/i.test(e.name)).map(e => e.name);
+const seen = new Set(cacheFiles.map(f => f.slice(0, -5).toLowerCase()));
 const frontier = new Set();
+const priority = new Map();
 const fails = new Map();
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
 function harvest(html) {
   let m;
   idRe.lastIndex = 0;
-  while ((m = idRe.exec(html))) if (!seen.has(m[1])) frontier.add(m[1]);
+  while ((m = idRe.exec(html))) {
+    const id = m[1].toLowerCase();
+    if (seen.has(id)) continue;
+    frontier.add(id);
+    // 仅用于发现顺序，不作为难度或原题真实性的证明。
+    const nearby = html.slice(Math.max(0, m.index - 160), Math.min(html.length, m.index + 240)).replace(/<[^>]*>/g, " ");
+    const points = (/压轴|综合实验|综合探究/.test(nearby) ? 3 : 0) + (/中考|期末|模拟/.test(nearby) ? 1 : 0) + (/实验|探究/.test(nearby) ? 1 : 0);
+    priority.set(id, Math.max(priority.get(id) || 0, points));
+  }
 }
 async function get(url) {
   const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-CN,zh;q=0.9' }, signal: AbortSignal.timeout(15000) });
@@ -35,8 +50,9 @@ async function get(url) {
 // 种子
 const seeds = ['https://www.1010jiajiao.com/czwl/index.php', 'https://www.1010jiajiao.com/timu3.php', 'https://www.1010jiajiao.com/xiti.php', 'https://www.1010jiajiao.com/timu.php', 'https://www.1010jiajiao.com/shiti/searchlist/'];
 // 断点续抓: 由缓存重建 frontier
-for (const f of fs.readdirSync(CACHE)) harvest(fs.readFileSync(path.join(CACHE, f), 'utf8'));
+for (const f of cacheFiles) harvest(fs.readFileSync(path.join(CACHE, f), 'utf8'));
 log(`cache=${seen.size} frontier=${frontier.size} target=${TARGET} rps=${RPS}`);
+if (OFFLINE) { log(`OFFLINE 本地候选 ${frontier.size}，其中 ${[...priority.values()].filter(n => n > 0).length} 条带发现线索；未访问网络`); process.exit(0); }
 if (frontier.size < 5) {
   for (const s of seeds) {
     try { harvest(await get(s)); } catch (e) { log('seed fail', s, e.message); }
@@ -55,14 +71,16 @@ async function throttle() {
 let blockedStreak = 0, ok = 0, bad = 0, stop = false;
 const t0 = Date.now();
 function pick() {
-  const arr = frontier.size > 3000 ? null : [...frontier];
-  let id;
-  if (arr) id = arr[Math.floor(Math.random() * arr.length)];
-  else { // 大集合: 取迭代器前若干个随机
-    const k = Math.floor(Math.random() * 50); const it = frontier.values(); let v;
-    for (let i = 0; i <= k; i++) v = it.next().value;
-    id = v;
+  // 小集合全量、大集合取前 100 个候选，优先包含压轴/实验等线索的链接。
+  const candidates = [];
+  for (const id of frontier) { candidates.push(id); if (candidates.length >= 100 && frontier.size > 3000) break; }
+  let best = -1, ties = [];
+  for (const id of candidates) {
+    const score = priority.get(id) || 0;
+    if (score > best) { best = score; ties = [id]; }
+    else if (score === best) ties.push(id);
   }
+  const id = ties[Math.floor(Math.random() * ties.length)];
   frontier.delete(id);
   return id;
 }

@@ -10,6 +10,17 @@ const DATA = path.resolve('data');
 const CACHE = path.join(DATA, 'cache');
 const IMG = path.join(DATA, 'img');
 const REP = path.join(DATA, 'reports');
+// 此流水线是整库重建，不是增量导入。空缓存或未经确认的覆盖必须在任何写入之前中止。
+const htmlFiles = fs.existsSync(CACHE) ? fs.readdirSync(CACHE, { withFileTypes: true })
+  .filter(e => e.isFile() && /^[0-9a-f]{32}\.html$/i.test(e.name)).map(e => e.name) : [];
+if (!htmlFiles.length) {
+  console.error('没有可用的原始题目 HTML，已中止，现有题库未更改。');
+  process.exit(1);
+}
+if (fs.existsSync(path.join(DATA, 'questions.json')) && !process.argv.includes('--replace-bank')) {
+  console.error('流水线会整库覆盖，不是增量导入；请先备份并核对完整缓存，再显式传入 --replace-bank。');
+  process.exit(1);
+}
 fs.mkdirSync(IMG, { recursive: true });
 fs.mkdirSync(REP, { recursive: true });
 const md5 = (b) => crypto.createHash('md5').update(b).digest('hex');
@@ -274,7 +285,7 @@ function parsePage(id, htmlText, mtime) {
 // ---------- 主流程 ----------
 const stats = { cached: 0, parsed: 0, drop: {}, level: {}, type: {}, answer_missing: 0 };
 const bump = (o, k) => (o[k] = (o[k] || 0) + 1);
-const files = fs.readdirSync(CACHE).filter((f) => f.endsWith('.html'));
+const files = htmlFiles;
 stats.cached = files.length;
 const cands = [];
 for (const f of files) {
