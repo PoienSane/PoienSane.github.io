@@ -74,6 +74,8 @@ const { Chess } = require('chess.js');
     const mainPieces = () => page.$$eval('.aspect-square.touch-none > div.pointer-events-none.absolute > div[style*="background-image"]', els => els.map(el => [el.parentElement.getAttribute('style'), el.getAttribute('style')]));
     const beforePreview = await mainPieces();
     await page.hover('.candidate-line:first-child .variation-move');
+    await new Promise(r => setTimeout(r, 200));
+    assert.equal(await page.$('[data-variation-preview]'), null, 'hover preview must not open immediately');
     await page.waitForSelector('[data-variation-preview]');
     const previewText = await page.$eval('.variation-header span', e => e.innerText);
     const san = previewText.split('·')[1].trim().replace(/^\d+\.(?:\.\.)?\s*/, '');

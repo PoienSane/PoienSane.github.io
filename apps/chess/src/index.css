@@ -363,3 +363,10 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .wdl-help { margin-top:4px; font-size:11px; color:#99aebd; line-height:1.4; }.wdl-help summary { cursor:pointer; width:max-content; border-radius:4px; }.wdl-help summary:hover { color:#d6e6ef; }.wdl-help p { margin:4px 0 1px; }
 .chess-app[data-theme="light"] .wdl-help { color:#61788a; }.chess-app[data-theme="light"] .wdl-help summary:hover { color:#2c5d78; }
 .chess-app summary:focus-visible { outline:2px solid #8bb8e7; outline-offset:2px; }
+
+/* 历史局面与棋评：在深浅主题下保持清晰的层次。 */
+.history-banner { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap; margin-bottom:.5rem; padding:.65rem .8rem; border:1px solid #5687b9; border-radius:.8rem; background:rgba(64,129,190,.16); color:var(--text-primary, inherit); font-size:.82rem; }
+.history-banner button { border:1px solid #5687b9; border-radius:.5rem; padding:.3rem .65rem; font-weight:600; cursor:pointer; }
+.history-banner button:hover { background:rgba(64,129,190,.2); }
+.move-change { margin-top:.55rem; padding:.55rem .65rem; border-radius:.6rem; background:rgba(120,145,170,.12); font-size:.8rem; line-height:1.5; }
+.move-change small { display:block; opacity:.72; font-size:.7rem; }

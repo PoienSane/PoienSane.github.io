@@ -633,7 +633,7 @@ export default function App() {
       const squares = u.slice(0, 4);
       if (squares.length !== 4 || seen.has(squares)) return;
       seen.add(squares);
-      out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.48 : 0.3, width: i === 0 ? 0.14 : 0.11 });
+      out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.48 : 0.3, width: i === 0 ? 0.16 : 0.125 });
     });
     return out;
   }, [viewRec, settings.arrows, settings.arrowCount, settings.analysisLevel, live, humanTurn, over, hint, viewFen, focusLine]);
@@ -684,7 +684,7 @@ export default function App() {
             </div>
             <div className="captured-pieces flex items-center">
               {lost.map((t, i) => (
-                <PieceImg key={i} piece={{ type: t, color: opp(color) }} className="-mr-1.5 h-4 w-4" />
+                <PieceImg key={i} piece={{ type: t, color: opp(color) }} className="-mr-1.5 h-5 w-5" />
               ))}
               {diff > 0 && <span className="ml-2.5 text-xs text-zinc-400">+{diff}</span>}
             </div>
@@ -795,6 +795,7 @@ export default function App() {
         {/* 左：棋盘 */}
         <section className="board-workspace min-w-0">
           <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span><Icon name="engine" /> 本地运行</span></div>
+          {!live && <div className="history-banner" role="status"><span><strong>历史局面</strong> · {viewIdx === 0 ? "初始局面" : `第 ${viewIdx} 手后 · ${plies[viewIdx - 1]?.san ?? ""}`} · 此时不能走棋</span><button type="button" onClick={() => goto(plies.length)}>返回最新局面</button></div>}
           <div className="game-status mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
 
           <PlayerBar color={opp(bottom)} />
@@ -807,7 +808,7 @@ export default function App() {
                 pieces={pieces}
                 orientation={bottom}
                 lastMove={lastPly}
-                animate={settings.moveAnimation && !!lastPly && lastPly.by === "engine"}
+                animate={settings.moveAnimation && live && !!lastPly && lastPly.by === "engine"}
                 animKey={viewIdx}
                 checkSq={checkSq}
                 selected={canPlay ? selected : null}
