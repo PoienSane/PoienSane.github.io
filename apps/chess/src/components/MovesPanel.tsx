@@ -1,5 +1,6 @@
 import type { Ply } from "../lib/types";
 import { CLS_META, accuracyOf, type PlyReview } from "../lib/analysis";
+import Icon from "./Icon";
 import { EvalGraph } from "./widgets";
 
 interface Props {
@@ -93,7 +94,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
 
   return (
     <div className="space-y-3 p-4">
-      {opening && <div className="rounded-lg bg-indigo-500/15 px-3 py-1.5 text-sm text-indigo-200 ring-1 ring-indigo-400/30">◇ {opening}</div>}
+      {opening && <div className="rounded-lg bg-indigo-500/15 px-3 py-1.5 text-sm text-indigo-200 ring-1 ring-indigo-400/30">{opening}</div>}
       <div>
         <div className="mb-1 flex items-center justify-between">
           <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">评估曲线（白方胜势估计）</span>
@@ -109,7 +110,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
           </button>
         ) : (
           <button onClick={onReview} disabled={plies.length === 0} className="btn flex-1 disabled:opacity-40">
-            ◇ 全盘复盘分析
+            <Icon name="review" /> 全盘复盘分析
           </button>
         )}
       </div>
@@ -142,10 +143,10 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
         )}
       </div>
       <div className="flex gap-1.5">
-        <button className="btn flex-1" onClick={() => onSelect(0)} aria-label="回到开局">|◀</button>
-        <button className="btn flex-1" onClick={() => onSelect(Math.max(0, view - 1))}>◀</button>
-        <button className="btn flex-1" onClick={() => onSelect(Math.min(plies.length, view + 1))}>▶</button>
-        <button className="btn flex-1" onClick={() => onSelect(plies.length)} aria-label="回到最新">▶|</button>
+        <button className="btn flex-1" onClick={() => onSelect(0)} aria-label="回到开局"><Icon name="first" /></button>
+        <button className="btn flex-1" onClick={() => onSelect(Math.max(0, view - 1))} aria-label="上一步"><Icon name="prev" /></button>
+        <button className="btn flex-1" onClick={() => onSelect(Math.min(plies.length, view + 1))} aria-label="下一步"><Icon name="next" /></button>
+        <button className="btn flex-1" onClick={() => onSelect(plies.length)} aria-label="回到最新"><Icon name="last" /></button>
       </div>
       <p className="text-[11px] leading-relaxed text-zinc-500">键盘 ← → 可逐步查看历史局面；回到最新一步后才能继续走棋。着法旁的数字是用时。</p>
     </div>

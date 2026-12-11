@@ -95,6 +95,8 @@ export default function Board({
   children,
 }: Props) {
   const ref = useRef<HTMLDivElement>(null);
+  const [keyboardSq, setKeyboardSq] = useState("e2");
+  const [keyboardActive, setKeyboardActive] = useState(false);
   const [drag, setDrag] = useState<{ from: string; piece: Piece; x: number; y: number; moved: boolean; wasSel: boolean; sx: number; sy: number } | null>(null);
 
   const sqFromPoint = (cx: number, cy: number): string | null => {
@@ -149,6 +151,26 @@ export default function Board({
   return (
     <div
       ref={ref}
+      tabIndex={0}
+      role="application"
+      aria-label={`国际象棋棋盘。方向键移动，回车或空格选择棋格。当前 ${keyboardSq}`}
+      onFocus={() => setKeyboardActive(true)}
+      onBlur={() => setKeyboardActive(false)}
+      onKeyDown={(e) => {
+        const delta: Record<string, [number, number]> = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+        if (delta[e.key]) {
+          e.preventDefault(); e.stopPropagation();
+          const { col, row } = colRow(sqToIdx(keyboardSq), orientation);
+          const [dx, dy] = delta[e.key];
+          const nextCol = Math.max(0, Math.min(7, col + dx));
+          const nextRow = Math.max(0, Math.min(7, row + dy));
+          const file = orientation === "w" ? nextCol : 7 - nextCol;
+          const rank = orientation === "w" ? 7 - nextRow : nextRow;
+          setKeyboardSq(idxToSq(rank * 8 + file));
+        } else if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault(); e.stopPropagation(); onSquareClick?.(keyboardSq);
+        }
+      }}
       className="relative aspect-square w-full select-none touch-none overflow-hidden rounded-md shadow-2xl shadow-black/50 ring-1 ring-black/40"
       onPointerDown={down}
       onPointerMove={move}
@@ -168,6 +190,7 @@ export default function Board({
         const isLast = lastMove && (lastMove.from === sq || lastMove.to === sq);
         return (
           <div key={i} className="absolute" style={{ ...sqStyle(i), background: light ? "#dedbd0" : "#879789" }}>
+            {keyboardActive && keyboardSq === sq && <div className="keyboard-square" />}
             {isLast && <div className="absolute inset-0" style={{ background: "rgba(219, 190, 99, 0.42)" }} />}
             {selected === sq && <div className="absolute inset-0" style={{ background: "rgba(94, 157, 130, 0.50)" }} />}
             {hintSq.includes(sq) && <div className="absolute inset-0" style={{ background: "rgba(56, 189, 248, 0.45)" }} />}

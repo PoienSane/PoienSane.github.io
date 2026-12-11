@@ -1,6 +1,9 @@
 // 先启动 npm run dev -- --host 0.0.0.0；CHROMIUM_PATH 指向本机 Chromium。
 const puppeteer = require('puppeteer-core');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 (async () => {
   if (!process.env.CHROMIUM_PATH) throw new Error('请设置 CHROMIUM_PATH');
   const browser = await puppeteer.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage'] });
@@ -33,13 +36,29 @@ const assert = require('node:assert/strict');
     await page.waitForFunction(() => document.body.innerText.includes('e4'), { timeout: 10000 });
     let prompts = 0;
     page.on('dialog', d => { prompts++; return d.type() === 'prompt' ? d.accept('[Event "Test"]\n\n1. e4 e5 2. Nf3 Nc6 *') : d.accept(); });
-    await click('导入 PGN');
+    await click('粘贴 PGN');
     await page.waitForFunction(() => document.body.innerText.includes('Nf3') && document.body.innerText.includes('Nc6'), { timeout: 10000 });
     assert.equal(prompts, 2); // 内容和替换确认
+    const fixture = path.join(os.tmpdir(), `chess-browser-${process.pid}.pgn`);
+    fs.writeFileSync(fixture, '1. d4 d5 2. c4 e6 *');
+    try {
+      const input = await page.$('input[type=file]'); assert(input);
+      await input.uploadFile(fixture);
+      await page.waitForFunction(() => document.body.innerText.includes('d4') && document.body.innerText.includes('c4'), { timeout: 10000 });
+      assert.equal(prompts, 3);
+    } finally { fs.rmSync(fixture, { force: true }); }
+    await page.reload({ waitUntil: 'networkidle2' });
+    await page.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), { timeout: 45000 });
+    await page.focus('[role="application"]');
+    await page.keyboard.press('Enter'); await page.keyboard.press('ArrowUp'); await page.keyboard.press('ArrowUp'); await page.keyboard.press('Enter');
+    await click('棋谱复盘');
+    await page.waitForFunction(() => document.body.innerText.includes('e4'), { timeout: 10000 });
+    assert(await page.$('svg.geo-icon'));
+    assert(!/[\u{1F300}-\u{1FAFF}]/u.test(await page.evaluate(() => document.body.innerText)));
     await page.setViewport({ width: 390, height: 844 });
     const dimensions = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, width: innerWidth }));
     assert.equal(dimensions.scroll, dimensions.width);
     assert.deepEqual(errors, []);
-    console.log('浏览器：引擎就绪、合法走棋及电脑应对、悔棋重做、PGN 导入和移动端宽度通过');
+    console.log('浏览器：引擎就绪、合法走棋及电脑应对、悔棋重做、PGN 粘贴与文件导入、键盘走棋和移动端宽度通过');
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });
