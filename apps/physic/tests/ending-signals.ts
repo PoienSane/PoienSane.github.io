@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import { endingBlankSignals } from '../src/lib/challenge';
+import type { Q } from '../src/lib/types';
+const signals = (stem: string) => endingBlankSignals({ stem } as Q);
+assert.deepEqual(signals('（1）写出表达式_____。（2）读数_____。（3）选填_____。').map(x => x.signals), [[], []]);
+assert.deepEqual(signals('（1）_____（2）_____（3）_____（4）实验方案中测量步骤是_____；（5）用字母R和I表示电阻的表达式为_____。').map(x => x.signals), [['方案或步骤设计'], ['表达式或推导']]);
+assert.deepEqual(signals('（1）_____（2）_____（3）_____（4）用字母表示表达式_____，再填写单位_____。').map(x => x.signals), [['表达式或推导'], []]);
+assert.deepEqual(signals('（1）_____（2）_____（3）_____（4）分析误差偏大的原因是_____。（5）根据图像数据计算求出电阻为_____。').map(x => x.signals), [['误差分析'], ['数据或图像定量分析']]);
+assert.deepEqual(signals('（1）_____（2）_____（3）_____（4）若数值偏大，选填“偏大”或“偏小”_____。（5）图像是_____。').map(x => x.signals), [[], []]);
+console.log('末两空局部线索与隔离检查通过');

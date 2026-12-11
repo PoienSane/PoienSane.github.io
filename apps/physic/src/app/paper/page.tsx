@@ -9,7 +9,7 @@ import { choiceEqual } from "@/lib/grade";
 import { record } from "@/lib/store";
 import { apiGet } from "@/lib/api";
 import { PRESETS } from "@/lib/paper";
-import { experimentSignals } from "@/lib/challenge";
+import { experimentSignals, endingBlankSignals } from "@/lib/challenge";
 
 const PRESET_LABEL: Record<string, string> = { unit: "单元测试", mid: "期中（前半册）", final: "期末（全册）", zhongkao: "中考模拟（全范围）" };
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
@@ -152,7 +152,7 @@ export default function PaperPage() {
                 <div className="mt-1"><b style={{ color: "var(--fg)" }}>专题</b> · {paper.report.coverage.topics}/{paper.report.coverage.topicTotal} 已覆盖</div>
                 <div className="mt-1"><b style={{ color: "var(--fg)" }}>难度</b> · {paper.report.byLevel && Object.entries(paper.report.byLevel).sort().map(([k, v]) => `${k}×${v}`).join("  ")}</div>
                 <div className="mt-1"><b style={{ color: "var(--fg)" }}>去重</b> · 过滤近似重复 {paper.report.duplicates} 处</div>
-                {paper.sections.find(s => s.title.includes("综合实验"))?.items.map(it => <div className="mt-1" key={it.q.id}><b style={{ color: "var(--fg)" }}>第 {it.no} 题线索</b> · {experimentSignals(it.q).join("、")}</div>)}
+                {paper.sections.find(s => s.title.includes("综合实验"))?.items.map(it => <div className="mt-1" key={it.q.id}><b style={{ color: "var(--fg)" }}>第 {it.no} 题线索</b> · {experimentSignals(it.q).join("、")}；末两空：{endingBlankSignals(it.q).filter(b => b.signals.length).map(b => `第 ${b.blank} 空 ${b.signals.join("、")}`).join("；") || "未识别到进阶线索"}</div>)}
               </div>
               <p className="text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>{paper.report.blueprint} 实验任务线索仅供筛选参考，不代表真实考试难度。</p>
               {paper.report.gaps.length > 0 && (
