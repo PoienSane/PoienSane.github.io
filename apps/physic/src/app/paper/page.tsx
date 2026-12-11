@@ -78,7 +78,20 @@ export default function PaperPage() {
 
   const printPaper = async () => {
     // 等待页面上使用的字体下载完成，避免首次打开立即打印时回退为系统字体。
-    if (document.fonts) await document.fonts.ready;
+    if (document.fonts) {
+      // 包含中文的可变字体按字符分包；打印前等待当前卷面使用的字形和数学字体完成加载。
+      const text = document.querySelector(".sheet")?.textContent ?? "物理试卷";
+      try {
+        await Promise.all([
+        document.fonts.load('400 10.5pt "Noto Serif SC Variable"', text),
+        document.fonts.load('400 10.5pt "Source Serif 4 Variable"', text),
+        document.fonts.load('700 16pt "Noto Sans SC Variable"', text),
+        ]);
+        await document.fonts.ready;
+      } catch {
+        if (!confirm("试卷字体加载失败，打印可能使用替代字体。仍要继续打印吗？")) return;
+      }
+    }
     window.print();
   };
 
@@ -187,7 +200,7 @@ export default function PaperPage() {
                 在线考试模式（{paper.meta.minutes} 分钟）
               </button>
               <p className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
-                打印时选择“另存为 PDF”，建议勾选“背景图形”。卷面为通用练习蓝图，题目附来源链接，并非某校原卷；题型和难度为规则识别，建议人工复核。
+                打印时选择 A4、纵向、缩放 100%（或默认），并关闭浏览器页眉页脚；移动端请横向滚动查看完整纸张。卷面为通用练习蓝图，题目附来源链接，并非某校原卷；题型和难度为规则识别，建议人工复核。
               </p>
             </div>
           </div>
@@ -254,7 +267,7 @@ export default function PaperPage() {
                 <button className="btn sm" onClick={share}>{copied ? "链接已复制" : "复制链接"}</button>
               </span>
             </div>
-            <Sheet paper={paper} view={view} seal={seal} title={sealTitle} />
+            <div className="sheet-scroll"><Sheet paper={paper} view={view} seal={seal} title={sealTitle} /></div>
           </>
         )}
       </section>
@@ -266,8 +279,8 @@ export default function PaperPage() {
 function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper" | "key" | "both"; seal: boolean; title: string }) {
   const n = paper.sections.reduce((a, s) => a + (s.groups ? s.groups.length : s.items.length), 0);
   return (
-    <div className="sheet">
-      {seal && <div className="sealline"><span>密　封　线　内　不　要　答　题</span></div>}
+    <div className={"sheet" + (seal ? " sheet-sealed" : "")}>
+      {seal && <div className="sealline" aria-hidden="true"><span>密封线内不要答题</span></div>}
       {view !== "key" && (
         <>
           <h1>{title}</h1>

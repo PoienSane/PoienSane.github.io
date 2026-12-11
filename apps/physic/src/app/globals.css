@@ -337,8 +337,8 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
 
 /* ---------- 试卷（屏幕预览 + A4 打印） ---------- */
 .sheet {
-  background: #fff; color: #000; width: 210mm; max-width: 100%; margin: 0 auto;
-  padding: 16mm 17mm; font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  background: #fff; color: #000; width: 210mm; max-width: none; box-sizing: border-box; margin: 0 auto;
+  padding: 14mm 12mm 16mm; font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 18px 48px -24px rgba(0, 0, 0, 0.3);
   border-radius: 2px; position: relative;
 }
@@ -352,25 +352,20 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
 .sheet .space.lg { height: 150px; }
 .sheet .score-tbl { border-collapse: collapse; margin: 10px auto; width: 100%; font-size: 10pt; }
 .sheet .score-tbl td, .sheet .score-tbl th { border: 1px solid #000; text-align: center; padding: 4px; }
-.sheet .sealline { position: absolute; left: 4mm; top: 0; bottom: 0; width: 8mm; display: flex; align-items: center; justify-content: center; border-right: 1px dashed #666; }
-.sheet .sealline span { writing-mode: vertical-rl; letter-spacing: 0.6em; font-size: 9pt; color: #444; }
+/* 单独预留 14mm 密封区，线与文字不占用题目正文。 */
+.sheet.sheet-sealed { padding-left: 26mm; }
+.sheet .sealline { position: absolute; left: 12mm; top: 14mm; height: 267mm; width: 10mm; display: flex; align-items: center; justify-content: center; border-right: 1px dashed #666; }
+.sheet .sealline span { writing-mode: vertical-rl; white-space: nowrap; letter-spacing: .2em; line-height: 1; font-size: 9pt; color: #444; }
 .sheet .pagebreak { break-before: page; }
-/* 手机上试卷按屏幕宽度缩放，避免内容被压到十几厘米的窄条 */
-@media (max-width: 720px) {
-  .sheet { padding: 22px 16px; }
-  .sheet .qc { font-size: 10pt; line-height: 1.7; }
-  .sheet h1 { font-size: 14pt; }
-  .sheet .score-tbl { font-size: 8.5pt; }
-  .sheet .score-tbl td, .sheet .score-tbl th { padding: 2px; }
-}
+/* 小屏保持 A4 排版宽度，横向滚动而不是重新排版。 */
+@media screen { .sheet-scroll { width: 100%; overflow-x: auto; padding-bottom: 8px; } }
 .sheet img { cursor: default; background: #fff !important; }
 @page { size: A4; margin: 14mm 12mm 16mm; @bottom-center { content: "第 " counter(page) " 页，共 " counter(pages) " 页"; font-size: 9pt; color: #444; } @top-right { content: string(ptitle); font-size: 8pt; color: #777; } }
 @media print {
-  html { font-size: 14px; }
   body { background: #fff !important; }
   .noprint { display: none !important; }
   .sheet { box-shadow: none; width: auto; padding: 0; margin: 0; }
-  .sheet .sealline { position: fixed; }
+  .sheet .sealline { position: fixed; left: 0; top: 0; bottom: 0; height: auto; }
   .sheet h1 { string-set: ptitle content(); }
 }
 
@@ -575,6 +570,11 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
 }
 .sheet .opt .k { color: #111; font-weight: 600; }
 .sheet .opts { gap: 2px 8px; margin-top: 4px; }
+.sheet .opts.cols4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sheet .opts.cols2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sheet .qc p { margin: .28em 0; }
+.sheet .qc table { display: table; }
+.sheet .qc .katex-display { overflow: visible; }
 .sheet .qc td, .sheet .qc th { color: #111; border-color: #222; }
 .sheet .img-ph { color: #555; border-color: #888; background: #fff; }
 .sheet .qc .katex { color: #111; }
@@ -585,7 +585,9 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
   .paper-workspace > .grid { display: block !important; }
   .app-main { max-width: none !important; padding: 0 !important; margin: 0 !important; }
   .paper-workspace, .paper-workspace section { width: auto; max-width: none; }
+  .sheet-scroll { overflow: visible; width: auto; }
   .sheet { width: auto; max-width: none; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
+  .sheet.sheet-sealed { padding-left: 14mm; }
   .sheet .opts.cols4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .sheet .opts.cols2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sheet h2 { break-after: avoid; }
