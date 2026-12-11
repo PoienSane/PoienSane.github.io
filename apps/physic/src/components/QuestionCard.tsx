@@ -5,7 +5,7 @@ import type { Q } from "@/lib/types";
 import { blankEqual, choiceEqual } from "@/lib/grade";
 import { record, setNote, toggleFav, toggleMastered, useStore } from "@/lib/store";
 
-export const LV = ["", "L1", "L2 中档偏基础", "L3 中档", "L4 较难", "L5 压轴"];
+export const LV = ["", "L1", "L2 中档偏基础", "L3 中档", "L4 较难", "L5 规则高档"];
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
 
 export function Html({ html, className = "" }: { html: string; className?: string }) {

@@ -28,6 +28,7 @@ export default function Shell({ children }: { children: ReactNode }) {
   const path = usePathname();
   const [theme, setTheme] = useState("light");
   const [fs, setFs] = useState(15.5);
+  const [appearanceReady, setAppearanceReady] = useState(false);
   const [zoom, setZoom] = useState<string | null>(null);
   const [help, setHelp] = useState(false);
 
@@ -36,19 +37,22 @@ export default function Shell({ children }: { children: ReactNode }) {
     const f = Number(localStorage.getItem("pb.fs") || 15.5);
     setTheme(["light", "dark", "sepia"].includes(t) ? t : "light");
     setFs(Number.isFinite(f) ? Math.min(20, Math.max(13, f)) : 15.5);
+    setAppearanceReady(true);
   }, []);
   useEffect(() => {
+    // 初始化前不得将默认值写回，否则首次挂载（尤其严格模式）会覆盖已保存的设置。
+    if (!appearanceReady) return;
     document.documentElement.dataset.theme = theme;
     document.documentElement.style.setProperty("--fs", fs + "px");
     localStorage.setItem("pb.theme", theme);
     localStorage.setItem("pb.fs", String(fs));
-  }, [theme, fs]);
+  }, [theme, fs, appearanceReady]);
 
   // 题图尚未导入：把加载失败的图片就地换成占位，避免整页破图标
   useEffect(() => {
     const onErr = (e: Event) => {
       const img = e.target as HTMLImageElement | null;
-      if (!img || img.tagName !== "IMG" || img.dataset.missing === "1") return;
+      if (!img || img.tagName !== "IMG" || !img.closest(".qc") || img.dataset.missing === "1") return;
       img.dataset.missing = "1";
       const ph = document.createElement("span");
       ph.className = "img-ph";
