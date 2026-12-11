@@ -108,3 +108,48 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .chess-app ::-webkit-scrollbar-thumb { background: #46515f; }
 @media (max-width: 640px) { .chess-header-inner { padding: 10px 12px; gap: 9px; } .home-link span, .brand-text h1 span { display:none; } .home-link { margin: 0; font-size: 18px; } .brand-text h1 { font-size: 14px; } .engine-badge { font-size: 10px; padding: 5px 7px; } .board-workspace { padding: 11px; } .workspace-heading { margin-bottom: 8px; } }
 @media (prefers-reduced-motion: reduce) { .sf-slide,.sf-pop { animation: none; } }
+
+/* 工作台第二版：统一线性图标与更紧凑的视觉节奏 */
+.geo-icon { width: 16px; height: 16px; flex: 0 0 auto; display: inline-block; }
+.chess-app { line-height: 1.4; background: #0c1016; }
+.chess-header-inner { min-height: 62px; padding-top: 7px; padding-bottom: 7px; }
+.home-link { display: inline-flex; align-items: center; gap: 5px; }
+.brand-mark { width: 38px; height: 38px; border-radius: 10px; }
+.brand-mark svg { width: 28px; height: 28px; }
+.brand-text p { margin-top: 2px; }
+.chess-layout { padding-top: 14px; gap: 14px; }
+.board-workspace { padding: 12px; }
+.workspace-heading { margin-bottom: 8px; }
+.workspace-heading h2 { margin-top: 1px; font-size: 15px; }
+.workspace-heading > span { display: inline-flex; align-items: center; gap: 4px; }
+.workspace-heading > span .geo-icon { width: 13px; height: 13px; }
+.board-workspace > .mb-2 { min-height: 30px; padding: 5px 10px; margin-bottom: 5px; border-radius: 8px; }
+.action-grid { display: grid; grid-template-columns: repeat(8,minmax(0,1fr)); gap: 5px; margin-top: 6px; }
+.chess-app .btn { min-height: 32px; padding: 5px 6px; gap: 4px; font-size: 12px; }
+.chess-app .btn .geo-icon { width: 15px; height: 15px; }
+.file-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-top: 6px; color: #9ba9b9; font-size: 11px; }
+.file-action { display: inline-flex; align-items: center; gap: 4px; padding: 5px 7px; border: 1px solid #303a47; border-radius: 6px; background: #1b222b; transition: background .15s, border-color .15s; }
+.file-action:hover { background: #27323f; border-color: #586b7f; }
+.file-action .geo-icon { width: 13px; height: 13px; }
+.opening-chip { background: #252e3b; color: #b9cee1; border: 1px solid #394a5b; border-radius: 6px; padding: 4px 7px; }
+.inspector > div:first-child { padding: 6px; gap: 4px; }
+.inspector > div:first-child button { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 7px 4px; font-size: 12px; }
+.inspector > div:first-child .geo-icon { width: 15px; height: 15px; }
+.inspector > div:not(:first-child) { padding: 12px; }
+.inspector .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-block-start: 10px; }
+.inspector .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-block-start: 14px; }
+.inspector .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-block-start: 9px; }
+.inspector .leading-relaxed { line-height: 1.48; }
+.inspector .text-4xl { font-size: 2rem; line-height: 1.05; }
+.result-icon { width: 28px; height: 28px; margin: 0 auto; color: #a4c4e4; }
+.keyboard-square { position: absolute; inset: 3px; border: 2px solid #446b9b; border-radius: 3px; z-index: 10; pointer-events: none; }
+@media (max-width: 640px) {
+  .chess-header-inner { min-height: 58px; }
+  .action-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .board-workspace { padding: 10px; }
+  .chess-layout { gap: 10px; padding-top: 10px; }
+}
+
+.file-upload { cursor: pointer; position: relative; overflow: hidden; }
+.file-upload:focus-within { outline: 2px solid #8bb8e7; outline-offset: 2px; }
+.file-upload input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }

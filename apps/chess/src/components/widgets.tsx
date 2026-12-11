@@ -6,14 +6,14 @@ export function EvalBar({ cp, mate, bottom, label }: { cp?: number; mate?: numbe
   const wp = cp === undefined ? 50 : mate !== undefined ? (cp > 0 ? 100 : 0) : winPct(cp);
   const whiteAtBottom = bottom === "w";
   return (
-    <div className="relative w-5 shrink-0 self-stretch overflow-hidden rounded bg-zinc-800 ring-1 ring-black/50 sm:w-6">
+    <div className="relative w-8 shrink-0 self-stretch overflow-hidden rounded bg-zinc-800 ring-1 ring-black/50" title={label ? `白方视角评估 ${label}` : "等待分析"}>
       <div
         className="absolute left-0 right-0 bg-zinc-100 transition-all duration-500"
         style={{ height: `${wp}%`, [whiteAtBottom ? "bottom" : "top"]: 0 }}
       />
       <div className="absolute left-0 right-0 top-1/2 h-px bg-red-500/60" />
       <span
-        className="absolute left-0 right-0 text-center text-[9px] font-bold leading-none sm:text-[10px]"
+        className="absolute left-0 right-0 text-center text-[8px] font-bold leading-none"
         style={wp >= 50 ? (whiteAtBottom ? { bottom: 4, color: "#27272a" } : { top: 4, color: "#27272a" }) : whiteAtBottom ? { top: 4, color: "#f4f4f5" } : { bottom: 4, color: "#f4f4f5" }}
       >
         {label}
@@ -70,6 +70,8 @@ export function Toggle({ on, onChange, label, hint }: { on: boolean; onChange: (
   return (
     <button
       type="button"
+      role="switch"
+      aria-checked={on}
       onClick={() => onChange(!on)}
       className="flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2 text-left transition hover:bg-white/5"
     >
@@ -100,6 +102,8 @@ export function Seg<T extends string | number | boolean>({
       {options.map((o) => (
         <button
           key={String(o.v)}
+          type="button"
+          aria-pressed={value === o.v}
           onClick={() => onChange(o.v)}
           className={`flex-1 whitespace-nowrap rounded-md px-2 ${small ? "py-1 text-xs" : "py-1.5 text-sm"} transition ${
             value === o.v ? "bg-emerald-500 font-semibold text-white shadow" : "text-zinc-300 hover:bg-white/10"

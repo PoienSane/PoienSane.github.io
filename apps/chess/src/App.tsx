@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Chess } from "chess.js";
 import Board, { PieceImg, type Arrow } from "./components/Board";
+import Icon from "./components/Icon";
 import AnalysisPanel from "./components/AnalysisPanel";
 import MovesPanel from "./components/MovesPanel";
 import SettingsPanel from "./components/SettingsPanel";
@@ -24,7 +25,7 @@ import {
   validateFenStrict,
 } from "./lib/chessutil";
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL } from "./lib/config";
-import { classifyPly, evalWords, scoreStr, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { classifyPly, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
 import { planThink, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
@@ -52,27 +53,6 @@ function loadSettings(): Settings {
     /* ignore */
   }
   return DEFAULT_SETTINGS;
-}
-
-function terminalRec(fen: string): EvalRec | null {
-  try {
-    const c = new Chess(fen);
-    let text = "";
-    let cp = 0;
-    let mate: number | undefined;
-    if (c.isCheckmate()) {
-      const loser = c.turn();
-      cp = loser === "w" ? -10000 : 10000;
-      mate = 0;
-      text = `将杀，${COLOR_ZH[opp(loser)]}获胜`;
-    } else if (c.isStalemate()) text = "逼和：行棋方无子可动，和棋";
-    else if (c.isInsufficientMaterial()) text = "子力不足，无法将杀，和棋";
-    else return null;
-    const line: Line = { multipv: 1, cp, mate, pv: [], depth: 99 };
-    return { fen, depth: 99, seldepth: 0, nodes: 0, nps: 0, time: 0, lines: [line], hist: [], terminal: text };
-  } catch {
-    return null;
-  }
 }
 
 export default function App() {
@@ -622,7 +602,7 @@ export default function App() {
       <div className="flex h-10 items-center justify-between gap-2 px-1">
         <div className="flex min-w-0 items-center gap-2">
           <div className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-lg ${color === "w" ? "bg-zinc-100 text-zinc-800" : "bg-zinc-800 text-zinc-100 ring-1 ring-white/20"}`}>
-            {isHuman ? "○" : "◇"}
+            <Icon name={isHuman ? "user" : "engine"} />
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5 truncate text-sm font-semibold text-zinc-100">
@@ -653,7 +633,7 @@ export default function App() {
   if (engineErr) {
     statusNode = (
       <span className="text-red-300">
-        ⚠ 引擎加载失败（{engineErr === "timeout" ? "超时" : engineErr}）。请使用最新版 Chrome / Edge / Safari / Firefox 刷新重试。
+        引擎加载失败（{engineErr === "timeout" ? "超时" : engineErr}）。请使用最新版 Chrome / Edge / Safari / Firefox 刷新重试。
       </span>
     );
   } else if (!engineReady) {
@@ -705,9 +685,9 @@ export default function App() {
     if (result) c.setHeader("Result", result.winner === "draw" ? "1/2-1/2" : result.winner === "w" ? "1-0" : "0-1");
     return c.pgn();
   };
-  const importPgn = () => {
-    const input = window.prompt("粘贴 PGN 棋谱（仅导入主变例）：");
+  const importPgnText = (input: string) => {
     if (!input?.trim()) return;
+    if (input.length > 1_000_000) { showToast("棋谱过大，请选择小于 1 MB 的文件"); return; }
     try {
       const parsed = new Chess(); parsed.loadPgn(input.trim());
       const moves = parsed.history({ verbose: true });
@@ -717,6 +697,10 @@ export default function App() {
       resetCommon(); setStartFen(fen); setPlies(records); setHumanColor("both"); setKick(k => k + 1); setTab("moves");
       showToast(`已导入 ${records.length} 手；双方手动操作`);
     } catch { showToast("棋谱无效，请检查 PGN 内容"); }
+  };
+  const importPgn = () => {
+    const input = window.prompt("粘贴 PGN 棋谱（仅导入主变例）：");
+    if (input) importPgnText(input);
   };
   const downloadPgn = () => {
     const url = URL.createObjectURL(new Blob([makePgn()], { type: "application/x-chess-pgn;charset=utf-8" }));
@@ -728,7 +712,7 @@ export default function App() {
     <div className="chess-app min-h-screen text-zinc-100">
       <header className="chess-header">
         <div className="chess-header-inner">
-          <a href="/" className="home-link" aria-label="返回站点导航">← <span>站点导航</span></a>
+          <a href="/" className="home-link" aria-label="返回站点导航"><Icon name="home" /><span>站点导航</span></a>
           <div className="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="5" y="5" width="22" height="22" rx="6"/><path d="M9 22h14M11 19h10l-2-4 2-5-5 3-4-3 1 5-2 4Z"/><circle cx="16" cy="16" r="1.3"/></svg></div>
           <div className="brand-text"><h1>棋弈大师 <span>CHESS STUDIO</span></h1><p>你的国际象棋工作台</p></div>
           <div className="engine-badge"><span className={engineReady && !engineErr ? "engine-dot ready" : "engine-dot"}/>{engineErr ? "引擎异常" : engineReady ? "引擎已就绪" : "引擎载入中"}</div>
@@ -737,7 +721,7 @@ export default function App() {
       <main className="chess-layout mx-auto grid max-w-[1280px] gap-5 p-3 sm:p-4 lg:grid-cols-[minmax(0,680px)_minmax(0,1fr)]">
         {/* 左：棋盘 */}
         <section className="board-workspace min-w-0">
-          <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span>◇ &nbsp; 本地运行</span></div>
+          <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span><Icon name="engine" /> 本地运行</span></div>
           <div className="mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
 
           <PlayerBar color={opp(bottom)} />
@@ -793,7 +777,7 @@ export default function App() {
                   <div className="absolute inset-0 z-30 flex items-center justify-center bg-black/45" onPointerDown={(e) => e.stopPropagation()}>
                     <div className="sf-pop mx-4 rounded-2xl bg-zinc-900/95 p-5 text-center shadow-2xl ring-1 ring-white/20">
                       <div className="text-3xl">
-                        {result.winner === "draw" ? "＝" : "◇"}
+                        <Icon name={result.winner === "draw" ? "draw" : "flag"} className="result-icon" />
                       </div>
                       <div className="mt-1 text-lg font-bold text-white">{result.text}</div>
                       <div className="mt-3 flex flex-wrap justify-center gap-2">
@@ -807,7 +791,7 @@ export default function App() {
                             runReview();
                           }}
                         >
-                          ◇ 复盘分析
+                          <Icon name="review" />复盘分析
                         </button>
                         {undoCount > 0 && (
                           <button className="btn" onClick={undo}>
@@ -824,42 +808,43 @@ export default function App() {
           <PlayerBar color={bottom} />
 
           {/* 控制按钮 */}
-          <div className="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-8">
-            <button className="btn" onClick={() => { if (!plies.length || confirm("开始新局会清除当前棋谱，确定继续？")) newGame(); }}>＋ 新局</button>
-            <button className="btn" onClick={undo} disabled={!undoCount}>↶ 悔棋</button>
-            <button className="btn" onClick={redoMove} disabled={!redo.length}>↷ 重做</button>
-            <button className="btn" onClick={flip}>⇅ 翻转</button>
-            <button className="btn" onClick={showHint} disabled={!canPlay}>◇ 提示</button>
-            <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both"}>＝ 求和</button>
-            <button className="btn" onClick={resign} disabled={over}>⚑ 认输</button>
-            <button className="btn" onClick={() => setEditor(true)}>⌗ 编辑</button>
+          <div className="action-grid">
+            <button className="btn" onClick={() => { if (!plies.length || confirm("开始新局会清除当前棋谱，确定继续？")) newGame(); }}><Icon name="plus" />新局</button>
+            <button className="btn" onClick={undo} disabled={!undoCount}><Icon name="undo" />悔棋</button>
+            <button className="btn" onClick={redoMove} disabled={!redo.length}><Icon name="redo" />重做</button>
+            <button className="btn" onClick={flip}><Icon name="flip" />翻转</button>
+            <button className="btn" onClick={showHint} disabled={!canPlay}><Icon name="hint" />提示</button>
+            <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both"}><Icon name="draw" />求和</button>
+            <button className="btn" onClick={resign} disabled={over}><Icon name="flag" />认输</button>
+            <button className="btn" onClick={() => setEditor(true)}><Icon name="edit" />编辑</button>
           </div>
 
-          <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-zinc-400">
+          <div className="file-actions">
             <button
-              className="rounded bg-white/5 px-2 py-1 hover:bg-white/10"
+              className="file-action"
               onClick={() => {
                 void copyText(viewFen, "当前局面 FEN");
               }}
             >
-              ⧉ 复制 FEN
+              <Icon name="copy" />复制 FEN
             </button>
             <button
-              className="rounded bg-white/5 px-2 py-1 hover:bg-white/10"
+              className="file-action"
               onClick={() => {
                 void copyText(makePgn(), "PGN");
               }}
             >
-              ⧉ 复制 PGN
+              <Icon name="copy" />复制 PGN
             </button>
             <button
-              className="rounded bg-white/5 px-2 py-1 hover:bg-white/10"
+              className="file-action"
               onClick={() => {
                 const f = window.prompt("粘贴 FEN 以从该局面开始：");
                 if (f && f.trim()) {
                   try {
                     const problem = validateFenStrict(f.trim());
                     if (problem) { showToast(problem); return; }
+                    if (plies.length && !confirm("输入局面会清除当前棋谱，确定继续？")) return;
                     newGame(new Chess(f.trim()).fen());
                   } catch {
                     showToast("FEN 无效");
@@ -867,11 +852,17 @@ export default function App() {
                 }
               }}
             >
-              ⌗ 输入 FEN
+              <Icon name="edit" />输入 FEN
             </button>
-            <button className="rounded bg-white/5 px-2 py-1 hover:bg-white/10" onClick={importPgn}>↥ 导入 PGN</button>
-            <button className="rounded bg-white/5 px-2 py-1 hover:bg-white/10" onClick={downloadPgn}>↓ 下载 PGN</button>
-            {openingView && <span className="rounded bg-indigo-500/15 px-2 py-1 text-indigo-200">◇ {openingView}</span>}
+            <button className="file-action" onClick={importPgn}><Icon name="upload" />粘贴 PGN</button>
+            <label className="file-action file-upload"><Icon name="file" />打开 PGN 文件<input type="file" accept=".pgn,text/plain,application/x-chess-pgn" aria-label="选择 PGN 文件" onChange={(e) => {
+              const input = e.currentTarget; const file = input.files?.[0]; input.value = "";
+              if (!file) return;
+              if (file.size > 1_000_000) { showToast("棋谱过大，请选择小于 1 MB 的文件"); return; }
+              file.text().then(importPgnText).catch(() => showToast("棋谱文件读取失败"));
+            }} /></label>
+            <button className="file-action" onClick={downloadPgn}><Icon name="download" />下载 PGN</button>
+            {openingView && <span className="opening-chip">{openingView}</span>}
             {settings.analysisLevel >= 1 && viewRec?.lines[0] && (
               <span className="ml-auto rounded bg-white/5 px-2 py-1">
                 {scoreStr(viewRec.lines[0])} · {words.text}
@@ -896,17 +887,17 @@ export default function App() {
           <div className="sticky top-0 z-10 grid grid-cols-3 gap-1 border-b border-white/10 bg-zinc-900/95 p-1.5 backdrop-blur">
             {(
               [
-                ["analysis", "◇ 局面分析"],
-                ["moves", "▤ 棋谱复盘"],
-                ["settings", "⚙ 偏好设置"],
+                ["analysis", "局面分析", "chart"],
+                ["moves", "棋谱复盘", "list"],
+                ["settings", "偏好设置", "settings"],
               ] as const
-            ).map(([k, l]) => (
+            ).map(([k, l, icon]) => (
               <button
                 key={k}
                 onClick={() => setTab(k)}
                 className={`rounded-lg px-2 py-2 text-sm transition ${tab === k ? "bg-emerald-500 font-semibold text-white" : "text-zinc-300 hover:bg-white/10"}`}
               >
-                {l}
+                <Icon name={icon} />{l}
               </button>
             ))}
           </div>

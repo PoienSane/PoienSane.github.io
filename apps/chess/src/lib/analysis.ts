@@ -1,6 +1,23 @@
 import { Chess } from "chess.js";
 import type { Color, EvalRec, Line, PieceType } from "./types";
-import { PIECE_ZH, pvToSan } from "./chessutil";
+import { PIECE_ZH, pvToSan, COLOR_ZH } from "./chessutil";
+
+/** FEN 可直接确认的终局；重复局面需要完整走法历史。 */
+export function terminalRec(fen: string): EvalRec | null {
+  try {
+    const c = new Chess(fen);
+    let text = ""; let cp = 0; let mate: number | undefined;
+    if (c.isCheckmate()) {
+      const winner = c.turn() === "w" ? "b" : "w";
+      cp = winner === "w" ? 10000 : -10000; mate = 0;
+      text = `将杀，${COLOR_ZH[winner]}获胜`;
+    } else if (c.isStalemate()) text = "逼和：行棋方无子可动，和棋";
+    else if (c.isInsufficientMaterial()) text = "子力不足，无法将杀，和棋";
+    else if (c.isDrawByFiftyMoves()) text = "五十回合无吃子或动兵，和棋";
+    else return null;
+    return { fen, depth: 99, seldepth: 0, nodes: 0, nps: 0, time: 0, lines: [{ multipv: 1, cp, mate, pv: [], depth: 99 }], hist: [], terminal: text };
+  } catch { return null; }
+}
 
 /** 基于厘兵的胜势转换估计，非实际胜率或引擎 WDL。 */
 export const winPct = (cp: number) => 50 + 50 * (2 / (1 + Math.exp(-0.00368208 * cp)) - 1);
@@ -33,7 +50,7 @@ export function evalWords(l: Pick<Line, "cp" | "mate"> | undefined): { text: str
 export type Cls = "great" | "best" | "good" | "ok" | "inacc" | "mistake" | "blunder";
 export const CLS_META: Record<Cls, { zh: string; sym: string; color: string; bg: string }> = {
   great: { zh: "强着（估计）", sym: "!", color: "text-sky-300", bg: "bg-sky-500/20" },
-  best: { zh: "最佳着法", sym: "★", color: "text-emerald-300", bg: "bg-emerald-500/20" },
+  best: { zh: "最佳着法", sym: "", color: "text-emerald-300", bg: "bg-emerald-500/20" },
   good: { zh: "好棋", sym: "", color: "text-emerald-200", bg: "bg-emerald-500/10" },
   ok: { zh: "尚可", sym: "", color: "text-slate-300", bg: "bg-slate-500/10" },
   inacc: { zh: "不精确", sym: "?!", color: "text-yellow-300", bg: "bg-yellow-500/20" },
@@ -59,6 +76,9 @@ export function classifyPly(
 ): PlyReview | null {
   // 搜索过浅时不贴棋评标签。
   if (!before || !after || !before.lines[0] || !after.lines[0] || before.depth < 8 || after.depth < 8) return null;
+  // 差距太大的搜索深度不应直接比较；真实终局是例外。
+  if (!before.terminal && !after.terminal && Math.abs(before.depth - after.depth) > 4) return null;
+  if (!before.lines[0].pv[0] || !Number.isFinite(before.lines[0].cp) || !Number.isFinite(after.lines[0].cp)) return null;
   const sign = mover === "w" ? 1 : -1;
   const b = before.lines[0];
   const a = after.lines[0];

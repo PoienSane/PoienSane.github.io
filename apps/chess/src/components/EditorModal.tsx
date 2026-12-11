@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import Icon from "./Icon";
 import Board, { PieceImg } from "./Board";
 import type { Color, Piece, PieceType } from "../lib/types";
 import { START_FEN, fenToPieces, piecesToFenBoard, sqToIdx, validateFenStrict } from "../lib/chessutil";
@@ -88,12 +89,12 @@ export default function EditorModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/70 p-3 backdrop-blur-sm sm:items-center">
+    <div role="dialog" aria-modal="true" aria-label="局面编辑器" className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/70 p-3 backdrop-blur-sm sm:items-center">
       <div className="w-full max-w-4xl rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/10 sm:p-6">
         <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-lg font-bold text-white">◇ 局面编辑器 — 从任意局面开始对弈</h2>
-          <button onClick={onClose} className="rounded-lg px-3 py-1 text-zinc-300 hover:bg-white/10">
-            ✕
+          <h2 className="text-lg font-bold text-white">局面编辑器 — 从任意局面开始对弈</h2>
+          <button onClick={onClose} aria-label="关闭编辑器" className="rounded-lg px-3 py-1 text-zinc-300 hover:bg-white/10">
+            <Icon name="close" />
           </button>
         </div>
         <div className="grid gap-5 md:grid-cols-[minmax(0,420px)_1fr]">
@@ -132,7 +133,7 @@ export default function EditorModal({
             <div className="flex flex-wrap gap-2">
               <button className="btn" onClick={() => setPieces(new Array(64).fill(null))}>清空</button>
               <button className="btn" onClick={() => load(START_FEN)}>标准开局</button>
-              <button className="btn" onClick={() => setFlip(flip === "w" ? "b" : "w")}>⇅ 翻转</button>
+              <button className="btn" onClick={() => setFlip(flip === "w" ? "b" : "w")}><Icon name="flip" />翻转</button>
               <select
                 className="btn !py-1"
                 value=""
@@ -187,10 +188,10 @@ export default function EditorModal({
               </div>
               <div className="mt-1 break-all font-mono text-[11px] text-zinc-500">{fen}</div>
             </div>
-            {err && <div className="rounded-lg bg-red-500/15 px-3 py-2 text-sm text-red-300">⚠ {err}</div>}
+            {err && <div className="rounded-lg bg-red-500/15 px-3 py-2 text-sm text-red-300">{err}</div>}
             <div className="flex gap-2 pt-1">
               <button onClick={apply} className="flex-1 rounded-xl bg-emerald-500 px-4 py-3 font-bold text-white shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400">
-                ▶ 从此局面开始对弈
+                <Icon name="play" />从此局面开始对弈
               </button>
               <button onClick={onClose} className="btn">取消</button>
             </div>

@@ -92,7 +92,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
             <span className="text-2xl font-bold text-white">{sanOf(fen, best)}</span>
             <span className="font-mono text-xs text-zinc-400">{best}</span>
           </div>
-          {level >= 3 && moveNames.length > 0 && <div className="mt-1 text-sm text-zinc-300">▸ {moveNames.join("；")}</div>}
+          {level >= 3 && moveNames.length > 0 && <div className="mt-1 text-sm text-zinc-300">{moveNames.join("；")}</div>}
         </div>
       )}
       {rec?.terminal && <div className="rounded-xl bg-white/5 p-3 text-sm text-zinc-200">{rec.terminal}</div>}

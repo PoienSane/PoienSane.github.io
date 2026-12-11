@@ -39,8 +39,8 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
             value={s.userOnTop}
             onChange={(v) => set({ userOnTop: v })}
             options={[
-              { v: false, label: "⬇ 下方（常规）" },
-              { v: true, label: "⬆ 上方（翻转）" },
+              { v: false, label: "下方（常规）" },
+              { v: true, label: "上方（翻转）" },
             ]}
           />
         </div>
