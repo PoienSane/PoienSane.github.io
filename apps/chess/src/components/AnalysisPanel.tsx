@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { positionLesson, moveLesson, candidateComparison } from "../lib/coach";
+import { positionLesson, moveLesson } from "../lib/coach";
 import { variationSteps } from "../lib/variation";
 import VariationLines from "./VariationLines";
 import type { Color, EvalRec } from "../lib/types";
@@ -63,7 +63,6 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
       </div>
     );
   }
-  const comparison = level >= 2 && rec ? candidateComparison(fen, rec.lines) : null;
   const l0 = rec?.lines[0];
   const words = evalWords(l0);
   const turn = turnOf(fen);
@@ -154,7 +153,6 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         <details className="forcing-list"><summary>查看合法强制着法</summary><p>将军：{position.checks.join("、") || "无"}</p><p>吃子：{position.captures.join("、") || "无"}</p><p>升变：{position.promotions.join("、") || "无"}</p><small>仅列出当前行棋方的合法着法，不代表这些着法一定有利；同一着法可出现在多个类别。</small></details>
         {continuation && <p>引擎示例：<strong>{continuation}</strong> <small>（当前搜索变例，可能变化）</small></p>}
       </section>}
-      {comparison && <details className="analysis-details candidate-comparison"><summary>比较前两条候选</summary><p>{comparison.summary}</p><p>{comparison.first} 与 {comparison.second} · 同深度引擎估计相差 {comparison.difference.toFixed(2)} 兵，不是实际胜率。{comparison.reply && ` 首选后引擎示例应对 ${comparison.reply}。`}</p><button type="button" className="file-action" onClick={() => onFocusLine(2)}>聚焦第二候选箭头</button></details>}
       {locked && <div className="arrow-lock"><span>箭头锁定：{lockedSan ?? "所选着法"}</span><button type="button" onClick={onClearFocus}>解除锁定</button></div>}
       {level >= 2 && rec && rec.lines.length > 0 && <VariationLines fen={fen} lines={rec.lines.slice(0, nLines)} focused={focused} onFocusLine={onFocusLine} orientation={orientation} theme={theme} previewMs={previewMs} animate={animate} />}
 

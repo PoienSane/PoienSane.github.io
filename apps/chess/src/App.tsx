@@ -274,7 +274,7 @@ export default function App() {
         setThinking({ start: t0, plan });
       }
       // 引擎立即搜索；分析就绪时用同一随机样本调整预算，不改变实际选招机制。
-      const needsAnalysis = !!plan && chess.moves().length > 1 && !hasPairedDepth(rec);
+      const needsAnalysis = !!plan && chess.moves().length > 1 && !hasPairedDepth(rec, 12, fen);
       let budget = plan ? plan.searchMs : 0;
       let hesitationExtra = 0;
       const tracker = plan ? new SearchHesitation(new Set(chess.moves({verbose:true}).map(m => m.from + m.to + (m.promotion ?? "")))) : null;
@@ -303,7 +303,7 @@ export default function App() {
       if (needsAnalysis) void (async () => {
         for (let i = 0; i < 14 && !cancelled && !searchDone && !stopRequested; i++) {
           const latest = evalsRef.current.get(fenKey(fen));
-          if (hasPairedDepth(latest)) {
+          if (hasPairedDepth(latest, 12, fen)) {
             const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
             if (!cancelled && !searchDone && !stopRequested) {
               const elapsedSearch = startedAt === null ? 0 : Math.max(0, performance.now() - startedAt);
@@ -323,12 +323,14 @@ export default function App() {
       if (cancelled) return;
       if (!res.best) {
         setThinking(null);
+        setEngineErr("引擎未返回合法着法，可以重试");
         return;
       }
       // 搜索结束立即落子，不再额外等待“表演时间”；搜索预算和所选棋力参数不变。
       const p = tryUci(fen, res.best);
       if (!p) {
         setThinking(null);
+        setEngineErr("引擎返回的着法与当前局面不符，可以重试");
         return;
       }
       p.by = "engine";
@@ -719,7 +721,7 @@ export default function App() {
   if (engineErr) {
     statusNode = (
       <span className="text-red-300">
-        引擎或分析异常（{engineErr === "timeout" ? "超时" : engineErr}）。请刷新重试；已得到的分析结果仍可查看。
+        引擎或分析异常（{engineErr === "timeout" ? "超时" : engineErr}）。请刷新重试；已得到的分析结果仍可查看。{!humanTurn && !over && engineReady && (engineErr.startsWith("引擎未返回") || engineErr.startsWith("引擎返回的着法")) && <button className="file-action ml-2" type="button" onClick={() => { setEngineErr(null); setKick(k => k + 1); }}>重试引擎走棋</button>}
       </span>
     );
   } else if (!engineReady) {

@@ -72,12 +72,8 @@ const { Chess } = require('chess.js');
     await page.$eval('.forcing-list summary', el => el.click());
     assert.match(await page.$eval('.forcing-list', el => el.innerText), /将军：.*吃子：/s);
     await page.waitForSelector('button[aria-label="聚焦第 2 条变例"]', { timeout: 30000 });
-    await page.waitForSelector('.candidate-comparison', {timeout: 30000});
-    await page.$eval('.candidate-comparison summary', el => el.click());
-    assert.match(await page.$eval('.candidate-comparison', el => el.innerText), /同深度引擎估计/);
-    await page.$eval('.candidate-comparison button', el => el.click());
-    assert.match(await page.$eval('.arrow-lock', el => el.innerText), /箭头锁定/);
-    await click('解除锁定');
+    assert.equal(await page.$('.candidate-comparison'), null);
+    assert(!await page.evaluate(() => document.body.innerText.includes('比较前两条候选')));
     await page.click('button[aria-label="聚焦第 2 条变例"]');
     assert.equal(await page.$eval('button[aria-label="聚焦第 2 条变例"]', e => e.getAttribute('aria-pressed')), 'true');
     assert.equal(await page.$$eval('svg polygon', e => e.length), 1);
@@ -347,6 +343,33 @@ const { Chess } = require('chess.js');
       assert(!await late.evaluate(() => document.body.innerText.includes('搜索首选多次变化')), 'stop 后不应重设计时计划');
       await late.waitForFunction(() => document.body.innerText.includes('轮到你走棋'), {timeout:10000});
     } finally { await late.close(); }
+
+    // 引擎返回空着法时显示可恢复错误；重试后仍由引擎落子。
+    const retry = await browser.newPage();
+    try {
+      await retry.evaluateOnNewDocument(() => {
+        localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'b', humanLike:true}));
+        let count = 0;
+        window.Worker = class extends EventTarget {
+          onmessage = null; onerror = null; onmessageerror = null; searches = 0;
+          constructor() { super(); this.id = count++; }
+          emit(data) { const e = new MessageEvent('message', {data}); this.onmessage?.(e); this.dispatchEvent(e); }
+          postMessage(cmd) {
+            if (cmd === 'uci') setTimeout(() => this.emit('uciok'), 0);
+            else if (cmd === 'isready') setTimeout(() => this.emit('readyok'), 0);
+            else if (typeof cmd === 'string' && cmd.startsWith('go') && this.id === 0) {
+              this.searches++;
+              setTimeout(() => this.emit(this.searches === 1 ? 'bestmove 0000' : 'bestmove e2e4'), 30);
+            } else if (cmd === 'stop' && this.id !== 0) setTimeout(() => this.emit('bestmove e2e4'), 0);
+          }
+          terminate() {}
+        };
+      });
+      await retry.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'domcontentloaded'});
+      await retry.waitForFunction(() => document.body.innerText.includes('引擎未返回合法着法'), {timeout:15000});
+      await retry.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.includes('重试引擎走棋')).click());
+      await retry.waitForFunction(() => document.body.innerText.includes('轮到你走棋') && !document.body.innerText.includes('引擎未返回合法着法'), {timeout:10000});
+    } finally { await retry.close(); }
 
     // 人为触发 Worker 异常：复盘必须退出并显示错误，不能无限停留在进度界面。
     const fault = await browser.newPage();

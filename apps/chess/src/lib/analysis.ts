@@ -137,8 +137,15 @@ export function classifyPly(
   else if (wpBefore <= 8 && wpAfter <= 15) loss *= 0.5; // 已经大劣
   let cls: Cls;
   if (uci === best) {
-    const second = before.lines[1];
-    cls = second && b === before.lines[0] && second.depth >= 8 && second.depth === b.depth && Number.isFinite(second.cp) && second.pv[0] !== best && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
+    const second = before.lines.find(line => line.multipv === 2);
+    let legalSecond = false;
+    if (second?.pv[0] && second.pv[0] !== best) {
+      try {
+        const u = second.pv[0];
+        legalSecond = !!new Chess(fenBefore).move({from:u.slice(0,2), to:u.slice(2,4), promotion:u[4]});
+      } catch { /* 不合法的次选不能用于判定强着 */ }
+    }
+    cls = second && legalSecond && b === before.lines[0] && second.depth >= 8 && second.depth === b.depth && Number.isFinite(second.cp) && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
   } else if (loss < 2) cls = "good";
   else if (loss < 5) cls = "ok";
   else if (loss < 10) cls = "inacc";

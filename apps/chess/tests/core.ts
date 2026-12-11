@@ -4,7 +4,7 @@ import { fenKey, fenToPieces, piecesToFenBoard, replay, START_FEN, tryMove, vali
 import { classifyPly, comparableSnapshots, hasSearchDepth, wdlForWhite, wdlPercent, scoreStr, terminalRec, winPct } from '../src/lib/analysis';
 import { parseInfo } from '../src/engine/uci';
 import { variationSteps } from '../src/lib/variation';
-import { reviewMoments, positionLesson, moveLesson, candidateComparison } from '../src/lib/coach';
+import { reviewMoments, positionLesson, moveLesson } from '../src/lib/coach';
 import { displayAction } from '../src/lib/viewPolicy';
 import { PlyReviewCache, nextIssue } from '../src/lib/reviewTools';
 import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget } from '../src/lib/humanlike';
@@ -33,15 +33,6 @@ assert.equal(classifyPly(rec(3, 0), rec(15, 0), 'w', 'e2e4', START_FEN), null);
 assert.equal(classifyPly(rec(22, 0), rec(8, 0), 'w', 'e2e4', START_FEN), null);
 const shallowLine = rec(12, 0); shallowLine.lines[0].depth = 7;
 assert.equal(classifyPly(shallowLine, rec(12, 0), 'w', 'e2e4', START_FEN), null);
-const compareLines = [{multipv:1, cp:30, depth:12, pv:['e2e4', 'e7e5']}, {multipv:2, cp:10, depth:12, pv:['d2d4']}];
-assert.equal(candidateComparison(START_FEN, compareLines)?.reply, 'e5');
-assert.equal(candidateComparison(START_FEN, compareLines)?.difference, .2);
-assert.equal(candidateComparison(START_FEN, [compareLines[0], {...compareLines[1], depth:11}]), null);
-assert.equal(candidateComparison(START_FEN, [compareLines[0], {...compareLines[1], pv:['e7e5']}]), null);
-assert.equal(candidateComparison(START_FEN, [compareLines[0], {...compareLines[1], mate:2}]), null);
-assert.equal(candidateComparison(START_FEN, [compareLines[0], {...compareLines[1], cp:50}]), null);
-const blackFen = e4.fenAfter;
-assert.equal(candidateComparison(blackFen, [{multipv:1, cp:-10, depth:12, pv:['e7e5']}, {multipv:2, cp:30, depth:12, pv:['c7c5']}])?.difference, .4);
 const partial = rec(22, 0); partial.lines.push({multipv: 2, cp: 0, pv:['d2d4'], depth: 8});
 assert(!hasSearchDepth(partial, 2, 16)); partial.lines[1].depth = 16; assert(hasSearchDepth(partial, 2, 16));
 partial.lines[1].multipv = 3; assert(!hasSearchDepth(partial, 2, 16));
@@ -100,6 +91,10 @@ const greatRec = rec(12, 0); greatRec.lines.push({multipv:2, cp:-1000, pv:['d2d4
 assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
 greatRec.lines[1].depth = 12;
 assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'great');
+greatRec.lines[1].pv = ['e7e5'];
+assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
+greatRec.lines[1].pv = [];
+assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
 assert.equal(smoothSearchBudget(2000, 800, 1000), 1400);
 assert.equal(smoothSearchBudget(2000, 800, 1800), 2000);
 assert.equal(smoothSearchBudget(2000, 2600, 1800), 2600);
@@ -145,6 +140,11 @@ assert.equal(tracker.observe(8, 1, 'd2d4'), false); // 同深度重复信息不�
 assert.equal(tracker.observe(9, 1, 'e7e5'), false); // 非法候选
 assert.equal(tracker.observe(9, 1, 'd2d4'), false);
 assert.equal(tracker.observe(10, 1, 'e2e4'), true);
+const faded = new SearchHesitation(new Set(['e2e4', 'd2d4']));
+faded.observe(8, 1, 'e2e4'); faded.observe(9, 1, 'd2d4');
+for (let d = 10; d <= 15; d++) assert.equal(faded.observe(d, 1, 'd2d4'), false);
+assert.equal(faded.observe(16, 1, 'e2e4'), false); // 早已消失的变化不应导致长考
+
 const deterministic = () => .5;
 const shortThink = planThink(new Chess(), [], undefined, undefined, 1, true, 0, deterministic);
 const strongThink = planThink(new Chess(), [], undefined, undefined, 1, true, 1, deterministic);
@@ -163,6 +163,10 @@ assert(plan(obvious).ms < plan(close).ms);
 const wrongDepth = {...obvious, lines:[obvious.lines[0], {...obvious.lines[1], depth:11}]};
 assert(!plan(wrongDepth).tags.includes('首选差距较大'));
 assert(hasPairedDepth(obvious)); assert(!hasPairedDepth(wrongDepth));
+assert(!hasPairedDepth({...obvious, fen:e4.fenAfter}, 12, START_FEN));
+assert(!hasPairedDepth({...obvious, lines:[obvious.lines[0], {...obvious.lines[1], pv:['e7e5']}]}));
+assert(!hasPairedDepth({...obvious, lines:[obvious.lines[0], {...obvious.lines[1], pv:['e2e4']}]}));
+
 assert(!plan({...obvious, fen:e4.fenAfter}).tags.includes('首选差距较大'));
 assert(!plan({...obvious, lines:[obvious.lines[0], {...obvious.lines[1], pv:['e7e5']}]}).tags.includes('首选差距较大'));
 assert(!plan({...obvious, lines:[obvious.lines[0], {...obvious.lines[1], mate:2}]}).tags.includes('首选差距较大'));
