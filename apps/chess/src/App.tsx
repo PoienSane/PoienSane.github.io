@@ -26,7 +26,8 @@ import {
   validateFenStrict,
 } from "./lib/chessutil";
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL, levelProfile } from "./lib/config";
-import { classifyPly, hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { PlyReviewCache } from "./lib/reviewTools";
 import { useStableEvaluation } from "./lib/useStableEvaluation";
 import { hasPairedDepth, planThink, SearchHesitation, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
@@ -116,6 +117,15 @@ export default function App() {
   const turnStart = useRef(performance.now());
   const reviewToken = useRef(0);
   const reviewHandle = useRef<SearchHandle | null>(null);
+  const reviewActive = useRef(false);
+  const reviewCache = useRef(new PlyReviewCache());
+  const cancelReview = useCallback(() => {
+    reviewActive.current = false;
+    reviewToken.current++;
+    reviewHandle.current?.stop();
+    reviewHandle.current = null;
+    setReviewing(null);
+  }, []);
 
   const scheduleTick = () => {
     if (tickTimer.current) return;
@@ -192,6 +202,7 @@ export default function App() {
 
   // —— 落子 ——
   const commitPly = useCallback((p: Ply, byHuman: boolean) => {
+    if (reviewActive.current) { cancelReview(); showToast("棋谱发生变化，复盘已停止；已有结果保留。"); }
     setPlies((prev) => [...prev, p]);
     setRedo([]);
     setSelected(null);
@@ -202,7 +213,7 @@ export default function App() {
       const chk = p.san.includes("#") || p.san.includes("+");
       playSound(p.san.includes("#") ? "end" : chk ? "check" : p.captured ? "capture" : "move");
     }
-  }, []);
+  }, [cancelReview]);
 
   const doHumanMove = (from: string, to: string, promotion?: string) => {
     const p = tryMove(viewFen, from, to, promotion);
@@ -312,11 +323,7 @@ export default function App() {
         setThinking(null);
         return;
       }
-      if (plan) {
-        const remain = plan.ms - (performance.now() - t0);
-        if (remain > 0) await sleep(remain);
-        if (cancelled) return;
-      }
+      // 搜索结束立即落子，不再额外等待“表演时间”；搜索预算和所选棋力参数不变。
       const p = tryUci(fen, res.best);
       if (!p) {
         setThinking(null);
@@ -425,14 +432,9 @@ export default function App() {
   }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, settings.hashMb, mpv, !!reviewing, ingest]);
 
   // —— 全盘复盘 ——
-  const cancelReview = useCallback(() => {
-    reviewToken.current++;
-    reviewHandle.current?.stop();
-    setReviewing(null);
-  }, []);
-
   const runReview = async () => {
-    if (!engineReady) return;
+    if (!engineReady || reviewActive.current) return;
+    reviewActive.current = true;
     setEngineErr(null);
     const token = ++reviewToken.current;
     const fs = [...fens];
@@ -476,13 +478,13 @@ export default function App() {
     } catch (err) {
       if (reviewToken.current === token) setEngineErr(`复盘未完成：${String(err)}`);
     } finally {
-      if (reviewToken.current === token) { reviewHandle.current = null; setReviewing(null); }
+      if (reviewToken.current === token) { reviewActive.current = false; reviewHandle.current = null; setReviewing(null); }
     }
   };
 
   // —— 点评数据 ——
   const reviews: (PlyReview | null)[] = useMemo(
-    () => plies.map((p, i) => classifyPly(recOf(fens[i]), recOf(fens[i + 1]), p.color, p.uci, fens[i])),
+    () => reviewCache.current.compute(plies, fens, recOf),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [plies, fens, tick]
   );
@@ -542,6 +544,7 @@ export default function App() {
 
   const redoMove = () => {
     if (!redo.length) return;
+    if (reviewActive.current) { cancelReview(); showToast("棋谱发生变化，复盘已停止；已有结果保留。"); }
     const take: Ply[] = [];
     let len = plies.length;
     for (const p of redo) {
@@ -1029,6 +1032,7 @@ export default function App() {
               points={points}
               onSelect={goto}
               onInspect={i => { goto(i); setTab("analysis"); }}
+              onAnalyze={() => setTab("analysis")}
               onReview={runReview}
               onCancelReview={cancelReview}
               reviewing={reviewing}
