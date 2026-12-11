@@ -1,6 +1,6 @@
 import VariationLines from "./VariationLines";
 import type { Color, EvalRec } from "../lib/types";
-import { CLS_META, evalWords, explainMove, scoreStr, winPct, type PlyReview } from "../lib/analysis";
+import { CLS_META, evalWords, explainMove, scoreStr, winPct, wdlPercent, type PlyReview } from "../lib/analysis";
 import { materialInfo, sanOf, turnOf, COLOR_ZH } from "../lib/chessutil";
 
 interface Props {
@@ -9,11 +9,15 @@ interface Props {
   fen: string;
   depthCap: number;
   running: boolean;
+  reviewing: boolean;
   last?: { san: string; color: Color; rev: PlyReview | null; author: "human" | "engine" | "imported" } | null;
   opening?: string | null;
   mat: ReturnType<typeof materialInfo>;
   gameOver: boolean;
   focused: number | null;
+  locked: boolean;
+  lockedSan: string | null;
+  onClearFocus: () => void;
   onFocusLine: (multipv: number) => void;
   onPrevious: () => void;
   onLatest: () => void;
@@ -26,26 +30,24 @@ interface Props {
 }
 
 function WdlBar({ wdl }: { wdl: [number, number, number] }) {
-  const [w, d, l] = wdl;
-  return (
-    <div>
-      <div className="wdl-bar flex h-5 overflow-hidden rounded text-[10px] font-bold leading-5 ring-1 ring-black/40">
-        <div className="bg-zinc-100 text-center text-zinc-800" style={{ width: `${w / 10}%` }}>{w >= 60 ? `${(w / 10).toFixed(0)}%` : ""}</div>
-        <div className="bg-zinc-500 text-center text-white" style={{ width: `${d / 10}%` }}>{d >= 60 ? `${(d / 10).toFixed(0)}%` : ""}</div>
-        <div className="bg-zinc-900 text-center text-white" style={{ width: `${l / 10}%` }}>{l >= 60 ? `${(l / 10).toFixed(0)}%` : ""}</div>
-      </div>
-      <div className="mt-0.5 flex justify-between text-[10px] text-zinc-400">
-        <span>白胜 {(w / 10).toFixed(1)}%</span>
-        <span>和 {(d / 10).toFixed(1)}%</span>
-        <span>黑胜 {(l / 10).toFixed(1)}%</span>
-      </div>
+  const values = wdlPercent(wdl);
+  if (!values) return null;
+  const [w, d, l] = values;
+  return <div className="wdl-summary" aria-label={`引擎模型估计：白胜 ${w.toFixed(1)}%，和棋 ${d.toFixed(1)}%，黑胜 ${l.toFixed(1)}%`}>
+    <div className="wdl-title"><span>胜和负 · 引擎模型估计</span><span>非实际胜率</span></div>
+    <div className="wdl-bar flex h-2 overflow-hidden rounded-full" aria-hidden="true">
+      <div className="wdl-white" style={{ width: `${w}%` }} />
+      <div className="wdl-draw" style={{ width: `${d}%` }} />
+      <div className="wdl-black" style={{ width: `${l}%` }} />
     </div>
-  );
+    <div className="wdl-labels"><span>白胜 {w.toFixed(1)}%</span><span>和 {d.toFixed(1)}%</span><span>黑胜 {l.toFixed(1)}%</span></div>
+    <details className="wdl-help"><summary>如何理解</summary><p>这是引擎模型对当前局面的估计，不是实际对局胜率。左侧评估条是根据分数换算的胜势，两者不是同一指标。</p></details>
+  </div>;
 }
 
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
-export default function AnalysisPanel({ level, rec, fen, depthCap, running, last, opening, mat, gameOver, focused, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme, previewMs, animate }: Props) {
+export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme, previewMs, animate }: Props) {
   if (level === 0) {
     return (
       <div className="space-y-2 p-4 text-sm text-zinc-300">
@@ -80,7 +82,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
         <div className="text-right text-xs text-zinc-400">
           <div className="flex items-center justify-end gap-1.5">
             {running && <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-emerald-400" />}
-            {gameOver ? "对局结束" : running ? "引擎计算中" : "分析完成"}
+            {gameOver ? "对局结束" : reviewing ? "全盘复盘中" : running ? "引擎计算中" : "分析完成"}
           </div>
           <div className="mt-0.5">
             深度 {rec?.depth ?? 0} / {depthCap >= 99 ? "∞" : depthCap}
@@ -91,6 +93,10 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
         </div>
       </div>
 
+
+      {level >= 2 && !rec?.terminal && (l0 && l0.depth >= 8 && wdlPercent(wdlW)
+        ? <WdlBar wdl={wdlW!} />
+        : <div className="wdl-summary wdl-pending"><span>胜和负 · 引擎模型估计</span><small>{l0 && l0.depth >= 8 ? "引擎未提供数据" : "等待至少 8 层搜索"}</small></div>)}
 
       {/* 最佳着法 */}
       {best && !gameOver && (
@@ -131,13 +137,13 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
         </div>
       )}
 
+      {locked && <div className="arrow-lock"><span>箭头锁定：{lockedSan ?? "所选着法"}</span><button type="button" onClick={onClearFocus}>解除锁定</button></div>}
       {level >= 2 && rec && rec.lines.length > 0 && <VariationLines fen={fen} lines={rec.lines.slice(0, nLines)} focused={focused} onFocusLine={onFocusLine} orientation={orientation} theme={theme} previewMs={previewMs} animate={animate} />}
 
       {/* 把技术信息收起，让着法和点评保持优先。 */}
       {level >= 3 && <details className="analysis-details"><summary>局面与搜索详情</summary>
       {last?.rev && <p className="mb-2 text-xs text-zinc-400">上一步胜势估计 {last.rev.wpBefore.toFixed(0)}% → {last.rev.wpAfter.toFixed(0)}% · 修正损失 {last.rev.loss.toFixed(1)} 点</p>}
       {moveNames.length > 1 && <p className="mb-2 text-xs text-zinc-400">着法说明：{moveNames.join("；")}</p>}
-      {wdlW && <div className="mb-2"><div className="mb-1 text-xs text-zinc-400">胜和负 · 引擎模型估计</div><WdlBar wdl={wdlW} /></div>}
       {level >= 3 && (
         <div className="grid grid-cols-2 gap-2 text-xs">
           <div className="rounded-lg bg-black/25 p-2.5 ring-1 ring-white/5">
@@ -198,7 +204,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
       )}
 
       </details>}
-      <p className="text-[11px] text-zinc-500">白方视角 · 棋评与胜和负为估计，不含重复局面历史。</p>
+      <p className="text-[11px] text-zinc-500">白方视角 · 显示约每秒更新，棋评和胜和负为估计，不含重复局面历史。</p>
     </div>
   );
 }

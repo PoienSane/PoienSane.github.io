@@ -58,6 +58,18 @@ const { Chess } = require('chess.js');
     await page.click('button[aria-label="聚焦第 2 条变例"]');
     assert.equal(await page.$eval('button[aria-label="聚焦第 2 条变例"]', e => e.getAttribute('aria-pressed')), 'true');
     assert.equal(await page.$$eval('svg polygon', e => e.length), 1);
+    await page.waitForFunction(() => document.querySelector('.wdl-summary')?.getAttribute('aria-label')?.includes('白胜'), {timeout:30000});
+    await page.$eval('.wdl-help summary', e => e.click());
+    assert.match(await page.$eval('.wdl-help', e => e.innerText), /不是实际对局胜率/);
+    const wdlLabel = await page.$eval('.wdl-summary', e => e.getAttribute('aria-label'));
+    const wdlNumbers = [...wdlLabel.matchAll(/([0-9.]+)%/g)].map(m => Number(m[1]));
+    assert.equal(wdlNumbers.length, 3); assert(Math.abs(wdlNumbers.reduce((a,b)=>a+b, 0) - 100) < .2);
+    assert.match(await page.$eval('.arrow-lock', e => e.innerText), /箭头锁定/);
+    const lockedArrow = await page.$eval('svg polygon', e => [e.dataset.from, e.dataset.to]);
+    await new Promise(resolve => setTimeout(resolve, 2200));
+    assert.deepEqual(await page.$eval('svg polygon', e => [e.dataset.from, e.dataset.to]), lockedArrow);
+    await click('解除锁定');
+    assert.equal(await page.$('.arrow-lock'), null);
     await page.waitForSelector('.candidate-line:first-child .variation-move');
     const mainPieces = () => page.$$eval('.aspect-square.touch-none > div.pointer-events-none.absolute > div[style*="background-image"]', els => els.map(el => [el.parentElement.getAttribute('style'), el.getAttribute('style')]));
     const beforePreview = await mainPieces();
@@ -101,7 +113,16 @@ const { Chess } = require('chess.js');
     } finally { await mobile.close(); }
     await click('查看走前局面');
     await page.waitForFunction(() => document.body.innerText.includes('返回最新局面'));
+    const beforeE6 = new Chess(); beforeE6.loadPgn('1. d4 d5 2. c4 *');
+    for (const [from, to] of await page.$$eval('svg polygon', es => es.map(e => [e.dataset.from, e.dataset.to]))) assert(new Chess(beforeE6.fen()).move({from, to}));
     await click('返回最新局面');
+    await click('棋谱复盘');
+    await page.$eval('.eval-graph', el => el.focus());
+    const graphBefore = await page.$eval('.eval-graph', e => Number(e.getAttribute('aria-valuenow')));
+    await page.keyboard.press('ArrowLeft');
+    await page.waitForFunction(n => Number(document.querySelector('.eval-graph')?.getAttribute('aria-valuenow')) === n - 1, {}, graphBefore);
+    await page.keyboard.press('ArrowRight');
+    await page.waitForFunction(n => Number(document.querySelector('.eval-graph')?.getAttribute('aria-valuenow')) === n, {}, graphBefore);
     await click('偏好设置');
     await page.select('[aria-label="全盘复盘深度"]', '10');
     await click('棋谱复盘');
@@ -159,11 +180,11 @@ const { Chess } = require('chess.js');
     // 参数可扩展且能持久保存，不改变旧有默认等级索引。
     await click('偏好设置');
     await page.evaluate(() => [...document.querySelectorAll('summary')].find(e => e.textContent.includes('更多棋力参数')).click());
-    await click('1550'); await click('64 MB'); await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.trim() === '慢').click());
+    await click('最多三条'); await click('1550'); await click('64 MB'); await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.trim() === '慢').click());
     await page.select('[aria-label="全盘复盘深度"]', '20');
     await page.reload({waitUntil:'networkidle2'});
     const savedSettings = await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')));
-    assert.equal(savedSettings.level, 10); assert.equal(savedSettings.hashMb, 64); assert.equal(savedSettings.previewMs, 1400); assert.equal(savedSettings.reviewDepth, 20);
+    assert.equal(savedSettings.level, 10); assert.equal(savedSettings.arrowCount, 3); assert.equal(savedSettings.hashMb, 64); assert.equal(savedSettings.previewMs, 1400); assert.equal(savedSettings.reviewDepth, 20);
 
     // 用真实引擎复盘实际将杀案例，教学提示必须能从棋规验证并跳转。
     const lesson = await browser.newPage();
@@ -180,6 +201,50 @@ const { Chess } = require('chess.js');
       await lesson.waitForFunction(() => document.querySelector('.inspector')?.innerText.includes('返回最新局面'));
     } finally { await lesson.close(); }
 
+    // 快速变化的引擎输出应合并为限频显示，结束时刷新最终值，不改变原始搜索。
+    const rapid = await browser.newPage();
+    try {
+      await rapid.evaluateOnNewDocument(() => {
+        window.Worker = class extends EventTarget {
+          onmessage = null; onerror = null; onmessageerror = null; timer = null;
+          emit(data) { const e = new MessageEvent('message', {data}); this.onmessage?.(e); this.dispatchEvent(e); }
+          postMessage(cmd) {
+            if (cmd === 'uci') setTimeout(() => this.emit('uciok'), 0);
+            else if (cmd === 'isready') setTimeout(() => this.emit('readyok'), 0);
+            else if (typeof cmd === 'string' && cmd.startsWith('go')) {
+              let i = 0;
+              this.timer = setInterval(() => {
+                i++; const move = i % 2 ? 'd2d4' : 'e2e4';
+                this.emit(`info depth ${8+i} seldepth ${8+i} multipv 1 score cp ${i} wdl 100 800 100 nodes 100 nps 1000 time ${i*100} pv ${move}`);
+                const other = i % 2 ? 'e2e4' : 'd2d4';
+                this.emit(`info depth ${8+i} seldepth ${8+i} multipv 2 score cp 0 wdl 90 800 110 nodes 100 nps 1000 time ${i*100} pv ${other}`);
+                if (i === 40) { clearInterval(this.timer); this.emit('bestmove e2e4'); }
+              }, 100);
+            } else if (cmd === 'stop') { clearInterval(this.timer); setTimeout(() => this.emit('bestmove e2e4'), 0); }
+          }
+          terminate() { clearInterval(this.timer); }
+        };
+      });
+      await rapid.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'networkidle2'});
+      await rapid.waitForSelector('.analysis-arrow', {timeout:15000});
+      const observed = await rapid.evaluate(() => new Promise(resolve => {
+        const changes = []; let previous = '';
+        const t = setInterval(() => { const a = document.querySelector('.analysis-arrow'); const next = a ? `${a.dataset.from}-${a.dataset.to}` : ''; if (next !== previous) { changes.push([performance.now(), next]); previous = next; } }, 50);
+        setTimeout(() => { clearInterval(t); resolve(changes); }, 1850);
+      }));
+      assert(observed.length <= 3, `快速输出导致过多箭头变化：${JSON.stringify(observed)}`);
+      for (let i = 1; i < observed.length; i++) assert(observed[i][0] - observed[i-1][0] >= 750, '箭头变化间隔过短');
+      await rapid.waitForSelector('button[aria-label="聚焦第 2 条变例"]');
+      await rapid.click('button[aria-label="聚焦第 2 条变例"]');
+      const chosen = await rapid.$eval('.analysis-arrow', e => `${e.dataset.from}-${e.dataset.to}`);
+      await new Promise(resolve => setTimeout(resolve, 1300));
+      assert.equal(await rapid.$eval('.analysis-arrow', e => `${e.dataset.from}-${e.dataset.to}`), chosen, '候选排序变化不应改变锁定箭头');
+      await rapid.evaluate(() => [...document.querySelectorAll('button')].find(e => e.textContent.includes('解除锁定')).click());
+      await rapid.waitForFunction(() => document.querySelector('.analysis-arrow')?.dataset.from === 'e2' && document.body.innerText.includes('分析完成'), {timeout:10000});
+      await rapid.emulateMediaFeatures([{name:'prefers-reduced-motion', value:'reduce'}]);
+      assert.equal(await rapid.$eval('.analysis-arrow', e => getComputedStyle(e).animationName), 'none');
+    } finally { await rapid.close(); }
+
     // 人为触发 Worker 异常：复盘必须退出并显示错误，不能无限停留在进度界面。
     const fault = await browser.newPage();
     try {
@@ -194,6 +259,6 @@ const { Chess } = require('chess.js');
       await fault.waitForFunction(() => !document.querySelector('.review-progress') && document.body.innerText.includes('测试故障'), {timeout:10000});
     } finally { await fault.close(); }
     assert.deepEqual(errors, []);
-    console.log('浏览器：真实引擎对局、复盘完成/取消与故障退出、教学提示、设置持久化、小棋盘交互、主题与移动布局通过');
+    console.log('浏览器：真实引擎对局、胜和负与箭头限频/锁定、复盘、键盘、触屏、主题与移动布局通过');
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });
