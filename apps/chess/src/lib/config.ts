@@ -28,6 +28,8 @@ export const LEVELS: Level[] = [
   { name: "Lite 全力", elo: "最高设置", opts: { UCI_LimitStrength: false, "Skill Level": 20 }, blurb: "单线程轻量网络，实际棋力取决于硬件与思考时间" },
   ...[1350, 1550, 1850, 2150, 2450, 2750, 3100, 3190].map(eloLevel),
   ...[1320, 1450, 1500, 1600, 1650, 1750, 1800, 1900, 1950, 2050, 2100, 2200, 2250, 2350, 2400, 2500, 2550, 2650, 2700, 2800, 2850, 2950, 3000, 3050, 3150].map(eloLevel),
+  ...Array.from({length: 37}, (_, i) => 1320 + i * 50).filter(elo => ![1320, 1350, 1400, 1450, 1500, 1550, 1600, 1650, 1700, 1750, 1800, 1850, 1900, 1950, 2000, 2050, 2100, 2150, 2200, 2250, 2300, 2350, 2400, 2450, 2500, 2550, 2600, 2650, 2700, 2750, 2800, 2850, 2900, 2950, 3000, 3050, 3100, 3150, 3190].includes(elo)).map(eloLevel),
+  ...Array.from({length: 19}, (_, i) => i + 1).filter(skill => skill !== 3).map(skill => ({ name: `技能 ${skill}`, elo: `技能 ${skill}`, opts: { UCI_LimitStrength: false, "Skill Level": skill }, blurb: "Stockfish Skill Level 参数，不代表实测等级分" })),
 ];
 
 export const FIXED_TIMES = [

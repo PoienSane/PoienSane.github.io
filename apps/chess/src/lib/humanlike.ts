@@ -37,6 +37,7 @@ export function planThink(
   const sign = turn === "w" ? 1 : -1;
   const moves = chess.moves({ verbose: true });
   const legal = moves.length;
+  const forcing = moves.filter(m => m.captured || m.promotion || m.san.includes("+") || m.san.includes("#")).length;
   const ply = plies.length;
   const pieces = chess.board().flat().filter(Boolean).length;
   const last = plies[plies.length - 1];
@@ -70,7 +71,7 @@ export function planThink(
   }
   const inBook =
     startIsStandard && ply <= 14 && openingName(plies.map((p) => p.san)) !== null && (evalStm === undefined || Math.abs(evalStm) < 90);
-  if ((ply < 6 || inBook) && !last?.captured) {
+  if (startIsStandard && (ply < 6 || inBook) && !last?.captured && forcing < 2) {
     tags.push("开局熟悉");
     return mk(450, 1700, "开局局面，较快应对", 0.05);
   }
@@ -90,6 +91,11 @@ export function planThink(
   // —— 关键程度打分 ——
   let c = 0.12;
   const reasons: string[] = [];
+  if (forcing >= 2) {
+    c += Math.min(0.18, forcing * 0.035);
+    tags.push("多种强制着法");
+    reasons.push(`有 ${forcing} 个合法将军、吃子或升变着法`);
+  }
   if (rec) {
     const h = rec.hist.filter((x) => x.d >= 8);
     let changes = 0;

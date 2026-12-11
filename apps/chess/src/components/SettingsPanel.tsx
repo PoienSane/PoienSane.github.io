@@ -17,6 +17,8 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
 );
 
 export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props) {
+  const eloLevels = LEVELS.map((l, i) => ({ l, i })).filter(({l}) => l.opts.UCI_LimitStrength === true).sort((a,b) => Number(a.l.opts.UCI_Elo) - Number(b.l.opts.UCI_Elo));
+  const eloIndex = eloLevels.findIndex(({i}) => i === s.level);
   return (
     <div className="settings-layout space-y-5 p-4">
       <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true">◇</span></div>
@@ -70,7 +72,10 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
         </div>
         <details className="analysis-details"><summary>更多棋力参数{(s.level >= 9) ? ` · ${LEVELS[s.level].name}` : ""}</summary>
           <p className="strength-help">UCI 参数从低到高排列；档位更密不代表实际棋力严格递增。</p>
-          <div className="strength-grid">{LEVELS.map((l, i) => ({ l, i })).filter(({i}) => i >= 9).sort((a,b) => Number(a.l.opts.UCI_Elo) - Number(b.l.opts.UCI_Elo)).map(({l, i}) => <button key={l.name} className={`strength-extra ${s.level === i ? "active" : ""}`} aria-pressed={s.level === i} onClick={() => set({ level: i })}>{l.elo.replace("UCI ", "")}</button>)}</div>
+          {eloIndex >= 0 && <div className="strength-slider"><label htmlFor="strength-range">微调棋力 <strong>{LEVELS[s.level].elo}</strong></label><input id="strength-range" type="range" min={0} max={eloLevels.length - 1} value={eloIndex} aria-label="微调 UCI 棋力" aria-valuetext={LEVELS[s.level].elo} onChange={e => set({level:eloLevels[Number(e.target.value)].i})} /></div>}
+          <div className="strength-grid">{LEVELS.map((l, i) => ({ l, i })).filter(({i,l}) => i >= 9 && l.opts.UCI_LimitStrength === true).sort((a,b) => Number(a.l.opts.UCI_Elo) - Number(b.l.opts.UCI_Elo)).map(({l, i}) => <button key={l.name} className={`strength-extra ${s.level === i ? "active" : ""}`} aria-pressed={s.level === i} onClick={() => set({ level: i })}>{l.elo.replace("UCI ", "")}</button>)}</div>
+          <div className="strength-subheading">Skill Level 参数</div>
+          <div className="strength-grid">{LEVELS.map((l, i) => ({ l, i })).filter(({i,l}) => i >= 9 && l.opts.UCI_LimitStrength === false).sort((a,b) => Number(a.l.opts["Skill Level"]) - Number(b.l.opts["Skill Level"])).map(({l, i}) => <button key={l.name} className={`strength-extra ${s.level === i ? "active" : ""}`} aria-pressed={s.level === i} onClick={() => set({level:i})}>{l.name}</button>)}</div>
         </details>
         <p className="text-xs text-zinc-400">{LEVELS[s.level].blurb}（下一步引擎走棋时生效）</p>
       </Section>

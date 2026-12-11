@@ -394,3 +394,19 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .chess-app[data-theme="light"] .settings-heading { color:#237052; }
 .chess-app[data-theme="light"] .settings-intro p { color:#607587; }
 @media (max-width: 360px) { .settings-section { padding:9px; } .strength-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+.strength-slider { display:grid; gap:5px; padding:6px 2px 10px; font-size:11px; }
+.strength-slider label { display:flex; justify-content:space-between; gap:10px; }
+.strength-slider input { width:100%; accent-color:#5ba98b; cursor:pointer; }
+.strength-subheading { margin:10px 2px 6px; font-size:11px; opacity:.8; }
+.forcing-list { margin-top:.45rem; padding:.4rem .55rem; border-radius:.5rem; background:rgba(120,145,170,.1); }
+.forcing-list summary { cursor:pointer; font-weight:600; }
+.forcing-list p { overflow-wrap:anywhere; }
+/* 工作台：将棋盘操作与侧栏导航分成清晰的两个视觉层级。 */
+.board-workspace, .inspector { border-radius:18px; }
+.inspector { overflow:hidden; }
+.inspector > div:first-child { padding:7px; }
+.inspector > div:first-child button { min-height:36px; border-radius:9px; }
+.action-grid { padding-top:4px; }
+.chess-app .action-grid .btn:first-child { border-color:#598b79; background:rgba(74,142,114,.18); }
+.chess-app[data-theme="light"] .action-grid .btn:first-child { border-color:#aacfc1; background:#e5f3ed; color:#205f4b; }
+@media (min-width: 1024px) { .chess-layout { grid-template-columns:minmax(0, 1.15fr) minmax(0, .95fr); align-items:start; } }
