@@ -10,15 +10,16 @@ interface Props {
 }
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
-  <section className="space-y-2">
-    <h3 className="text-xs font-semibold uppercase tracking-wider text-emerald-300/80">{title}</h3>
+  <section className="settings-section space-y-2">
+    <h3 className="settings-heading">{title}</h3>
     {children}
   </section>
 );
 
 export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props) {
   return (
-    <div className="space-y-5 p-4">
+    <div className="settings-layout space-y-5 p-4">
+      <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true">◇</span></div>
       <Section title="对局">
         <div>
           <div className="mb-1 text-xs text-zinc-400">我执（新对局时生效）</div>
@@ -56,6 +57,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
           {LEVELS.slice(0, 9).map((l, i) => (
             <button
               key={l.name}
+              type="button" aria-pressed={s.level === i}
               onClick={() => set({ level: i })}
               className={`rounded-lg px-1.5 py-2 text-center text-xs leading-tight transition ring-1 ${
                 s.level === i ? "bg-emerald-500/25 text-white ring-emerald-400" : "bg-white/5 text-zinc-300 ring-white/10 hover:bg-white/10"
@@ -67,7 +69,8 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
           ))}
         </div>
         <details className="analysis-details"><summary>更多棋力参数{(s.level >= 9) ? ` · ${LEVELS[s.level].name}` : ""}</summary>
-          <div className="grid grid-cols-4 gap-1.5">{LEVELS.slice(9).map((l, i) => <button key={l.name} className={`strength-extra ${s.level === i + 9 ? "active" : ""}`} aria-pressed={s.level === i + 9} onClick={() => set({ level: i + 9 })}>{l.elo.replace("UCI ", "")}</button>)}</div>
+          <p className="strength-help">UCI 参数从低到高排列；档位更密不代表实际棋力严格递增。</p>
+          <div className="strength-grid">{LEVELS.map((l, i) => ({ l, i })).filter(({i}) => i >= 9).sort((a,b) => Number(a.l.opts.UCI_Elo) - Number(b.l.opts.UCI_Elo)).map(({l, i}) => <button key={l.name} className={`strength-extra ${s.level === i ? "active" : ""}`} aria-pressed={s.level === i} onClick={() => set({ level: i })}>{l.elo.replace("UCI ", "")}</button>)}</div>
         </details>
         <p className="text-xs text-zinc-400">{LEVELS[s.level].blurb}（下一步引擎走棋时生效）</p>
       </Section>
@@ -77,7 +80,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
           on={s.humanLike}
           onChange={(v) => set({ humanLike: v })}
           label="拟真人模式"
-          hint="模拟用时节奏：遇到将军、复杂局面或威胁时倾向于多想；不模拟人类心理"
+          hint="根据局面和棋力参数调整思考节奏，着法仍由所选 Stockfish 参数决定；并非真人或真实段位模拟"
         />
         {s.humanLike ? (
           <div>
@@ -124,7 +127,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
       </Section>
 
       <p className="text-[11px] leading-relaxed text-zinc-500">
-        引擎：Stockfish 19（NNUE，lite 单线程 WASM）完全在浏览器本地运行，无需联网。限制棋力的等级使用 Stockfish 内置的 UCI_Elo 降级机制。
+        引擎：Stockfish 19（NNUE，lite 单线程 WASM）完全在浏览器本地运行，无需联网。限制棋力的等级使用 Stockfish 内置的 UCI_Elo 或 Skill Level 参数。
       </p>
     </div>
   );

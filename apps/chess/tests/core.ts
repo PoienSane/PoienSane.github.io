@@ -7,6 +7,7 @@ import { variationSteps } from '../src/lib/variation';
 import { reviewMoments, positionLesson, moveLesson, candidateComparison } from '../src/lib/coach';
 import { displayAction } from '../src/lib/viewPolicy';
 import { planThink } from '../src/lib/humanlike';
+import { LEVELS, levelProfile } from '../src/lib/config';
 import type { EvalRec } from '../src/lib/types';
 const e4 = tryMove(START_FEN, 'e2', 'e4');
 assert(e4 && e4.san === 'e4'); assert.equal(tryMove(START_FEN, 'e2', 'e5'), null);
@@ -79,6 +80,17 @@ const offered = moveLesson('3rk3/8/8/8/8/8/8/3RK3 w - - 0 1', 'd1d2', null);
 assert.match(offered?.warning ?? '', /Rxd2.*不能仅凭/);
 assert.match(moveLesson('4k3/3p4/8/4P3/8/8/8/4K3 b - - 0 1', 'd7d5', null)?.warning ?? '', /exd6/);
 
+const elos = LEVELS.filter(l => l.opts.UCI_LimitStrength === true).map(l => Number(l.opts.UCI_Elo)).sort((a,b) => a-b);
+assert.equal(new Set(elos).size, elos.length); assert.equal(elos[0], 1320); assert.equal(elos.at(-1), 3190);
+assert(elos.every((n, i) => i === 0 || n - elos[i-1] <= 100));
+assert.equal(LEVELS[10].opts.UCI_Elo, 1550); // 已保存的旧索引不能改变
+assert(levelProfile(LEVELS[10]) < levelProfile(LEVELS[8]));
+const deterministic = () => .5;
+const shortThink = planThink(new Chess(), [], undefined, undefined, 1, true, 0, deterministic);
+const strongThink = planThink(new Chess(), [], undefined, undefined, 1, true, 1, deterministic);
+const slowThink = planThink(new Chess(), [], undefined, undefined, 1.7, true, 1, deterministic);
+assert(shortThink.ms < strongThink.ms && strongThink.ms < slowThink.ms);
+assert(shortThink.searchMs <= shortThink.ms && strongThink.searchMs <= strongThink.ms);
 const checked = new Chess('4k3/8/8/8/8/8/4R3/4K3 b - - 0 1');
 assert(planThink(checked, [], undefined, undefined, 1, true).tags.includes('应将'));
 const preview = variationSteps(START_FEN, ['e2e4', 'e7e5', 'g1f3', 'bad', 'b8c6']);
