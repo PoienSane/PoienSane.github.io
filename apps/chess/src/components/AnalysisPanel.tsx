@@ -127,6 +127,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
               <span className="text-xs text-zinc-500">{quickIncomplete || !running ? "深度不足，可运行全盘复盘" : "正在准备点评…"}</span>
             )}
           </div>
+          {last.rev && <div className="move-change"><div>{COLOR_ZH[last.color]}方胜势估计 <strong>{last.rev.wpBefore.toFixed(1)}%</strong> → <strong>{last.rev.wpAfter.toFixed(1)}%</strong> <span>（{last.rev.wpAfter - last.rev.wpBefore >= 0 ? "+" : ""}{(last.rev.wpAfter - last.rev.wpBefore).toFixed(1)} 个百分点）</span></div><small>引擎评估换算，非实际获胜概率；前后搜索深度可能不同。</small></div>}
           <div className="mt-2 flex flex-wrap gap-2"><button className="file-action" onClick={onPrevious}>查看走前局面</button></div>
           {last.rev && <div className="mt-1 text-[11px] text-zinc-400">估算 · 前 {last.rev.depthBefore === 99 ? "终局" : `深度 ${last.rev.depthBefore}`} / 后 {last.rev.depthAfter === 99 ? "终局" : `深度 ${last.rev.depthAfter}`}</div>}
           {last.rev && last.rev.cls !== "best" && last.rev.cls !== "great" && last.rev.bestSan && (
@@ -137,12 +138,12 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         </div>
       )}
 
+      {level >= 2 && best && !gameOver && <details className="analysis-details"><summary>如何学习这个局面</summary><p className="text-xs leading-relaxed text-zinc-400">先自己寻找将军、吃子和对方威胁，再比较推荐着法 {sanOf(fen, best)}{moveNames.length ? `（${moveNames.join("；")}）` : ""}。停留在候选着法上可逐步查看引擎后续；尝试解释双方的应对，而不只记住第一步。引擎提示不等于已证明具体战术原因。</p></details>}
       {locked && <div className="arrow-lock"><span>箭头锁定：{lockedSan ?? "所选着法"}</span><button type="button" onClick={onClearFocus}>解除锁定</button></div>}
       {level >= 2 && rec && rec.lines.length > 0 && <VariationLines fen={fen} lines={rec.lines.slice(0, nLines)} focused={focused} onFocusLine={onFocusLine} orientation={orientation} theme={theme} previewMs={previewMs} animate={animate} />}
 
       {/* 把技术信息收起，让着法和点评保持优先。 */}
       {level >= 3 && <details className="analysis-details"><summary>局面与搜索详情</summary>
-      {last?.rev && <p className="mb-2 text-xs text-zinc-400">上一步胜势估计 {last.rev.wpBefore.toFixed(0)}% → {last.rev.wpAfter.toFixed(0)}% · 修正损失 {last.rev.loss.toFixed(1)} 点</p>}
       {moveNames.length > 1 && <p className="mb-2 text-xs text-zinc-400">着法说明：{moveNames.join("；")}</p>}
       {level >= 3 && (
         <div className="grid grid-cols-2 gap-2 text-xs">
