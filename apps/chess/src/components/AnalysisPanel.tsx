@@ -135,13 +135,13 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
               <span className="text-xs text-zinc-500">{quickIncomplete || !running ? "深度不足，可运行全盘复盘" : "正在准备点评…"}</span>
             )}
           </div>
-          {moveComment && <div className="move-comment" data-move-comment><p>{moveComment.text}</p>{moveComment.warning && <p className="move-warning">{moveComment.warning}</p>}</div>}
+          {moveComment && <div className="move-comment" data-move-comment><p>{moveComment.text}</p>{moveComment.warning && <p className="move-warning">{moveComment.warning}</p>}{moveComment.tips.length > 0 && <details className="move-lesson"><summary>学习提示</summary>{moveComment.tips.map(tip => <p key={tip}>{tip}</p>)}</details>}</div>}
           {last.rev && <div className="move-change"><div>{COLOR_ZH[last.color]}方胜势估计 <strong>{last.rev.wpBefore.toFixed(1)}%</strong> → <strong>{last.rev.wpAfter.toFixed(1)}%</strong> <span>（{last.rev.wpAfter - last.rev.wpBefore >= 0 ? "+" : ""}{(last.rev.wpAfter - last.rev.wpBefore).toFixed(1)} 个百分点）</span></div><small>引擎评估换算，非实际获胜概率；前后搜索深度可能不同。</small></div>}
           <div className="mt-2 flex flex-wrap gap-2"><button className="file-action" onClick={onPrevious}>查看走前局面</button></div>
           {last.rev && <div className="mt-1 text-[11px] text-zinc-400">估算 · 前 {last.rev.depthBefore === 99 ? "终局" : `深度 ${last.rev.depthBefore}`} / 后 {last.rev.depthAfter === 99 ? "终局" : `深度 ${last.rev.depthAfter}`}</div>}
           {last.rev && last.rev.cls !== "best" && last.rev.cls !== "great" && last.rev.bestSan && (
             <div className="mt-1 text-sm text-zinc-300">
-              更优着法：<b className="text-white">{last.rev.bestSan}</b>
+              走前引擎首选：<b className="text-white">{last.rev.bestSan}</b>
             </div>
           )}
         </div>

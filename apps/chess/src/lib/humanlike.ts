@@ -92,3 +92,18 @@ export function planThink(
     (reasons.length ? `：${reasons.slice(0, 2).join("；")}` : "");
   return finish(base, complexity, reason);
 }
+
+/** 只记录当前搜索的首条合法 PV，且每个深度最多记一次；不是对真人心理的判断。 */
+export class SearchHesitation {
+  private depth = 7;
+  private previous = "";
+  private changes = 0;
+  constructor(private legalMoves: Set<string>) {}
+  observe(depth: number, multipv: number, best: string | undefined): boolean {
+    if (multipv !== 1 || !Number.isInteger(depth) || depth <= this.depth || !best || !this.legalMoves.has(best)) return false;
+    this.depth = depth;
+    if (this.previous && this.previous !== best) this.changes++;
+    this.previous = best;
+    return this.changes >= 2;
+  }
+}

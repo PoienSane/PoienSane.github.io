@@ -28,7 +28,7 @@ import {
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL, levelProfile } from "./lib/config";
 import { classifyPly, hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
 import { useStableEvaluation } from "./lib/useStableEvaluation";
-import { hasPairedDepth, planThink, type ThinkPlan } from "./lib/humanlike";
+import { hasPairedDepth, planThink, SearchHesitation, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
 
@@ -265,6 +265,8 @@ export default function App() {
       // 引擎立即搜索；分析就绪时用同一随机样本调整预算，不改变实际选招机制。
       const needsAnalysis = !!plan && chess.moves().length > 1 && !hasPairedDepth(rec);
       let budget = plan ? plan.searchMs : 0;
+      let hesitationExtra = 0;
+      const tracker = plan ? new SearchHesitation(new Set(chess.moves({verbose:true}).map(m => m.from + m.to + (m.promotion ?? "")))) : null;
       let startedAt: number | null = null;
       const scheduleStop = () => {
         if (startedAt === null || !handle || cancelled || searchDone) return;
@@ -276,6 +278,15 @@ export default function App() {
         moves: plies.map((p) => p.uci),
         ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: s.fixedMs }),
         options: { ...LEVELS[s.level].opts, Hash: s.hashMb },
+      }, info => {
+        if (!plan || !tracker || cancelled || searchDone || hesitationExtra ||
+            !tracker.observe(info.depth, info.multipv, info.pv[0])) return;
+        // 搜索首选反复变化时只追加一次有限预算；不改写 Stockfish 最终着法。
+        hesitationExtra = Math.min(1200, budget * 0.25);
+        budget += hesitationExtra;
+        plan = { ...plan, searchMs: budget, ms: Math.max(plan.ms, budget / 0.9), reason: `${plan.reason}；搜索首选多次变化`, tags: [...plan.tags, "搜索首选变化"] };
+        setThinking({ start: t0, plan });
+        scheduleStop();
       });
       if (needsAnalysis) void (async () => {
         for (let i = 0; i < 14 && !cancelled && !searchDone; i++) {
@@ -283,8 +294,8 @@ export default function App() {
           if (hasPairedDepth(latest)) {
             const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
             if (!cancelled && !searchDone) {
-              plan = refined;
-              budget = refined.searchMs;
+              budget = refined.searchMs + hesitationExtra;
+              plan = hesitationExtra ? { ...refined, searchMs: budget, ms: Math.max(refined.ms, budget / 0.9), reason: `${refined.reason}；搜索首选多次变化`, tags: [...refined.tags, "搜索首选变化"] } : refined;
               setThinking({ start: t0, plan });
               scheduleStop();
             }

@@ -410,3 +410,9 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .chess-app .action-grid .btn:first-child { border-color:#598b79; background:rgba(74,142,114,.18); }
 .chess-app[data-theme="light"] .action-grid .btn:first-child { border-color:#aacfc1; background:#e5f3ed; color:#205f4b; }
 @media (min-width: 1024px) { .chess-layout { grid-template-columns:minmax(0, 1.15fr) minmax(0, .95fr); align-items:start; } }
+/* 紧凑的教学注释，不占据默认阅读空间。 */
+.move-lesson { margin-top:.35rem; color:inherit; }
+.move-lesson summary { cursor:pointer; font-size:.73rem; font-weight:600; opacity:.82; }
+.move-lesson p { margin-top:.25rem; font-size:.75rem; line-height:1.4; }
+.position-coach { padding:.65rem .7rem; }
+.inspector .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-block-start:7px; }
