@@ -17,6 +17,12 @@ export function hasPairedDepth(rec: EvalRec | undefined, minDepth = 12): boolean
   return !!a && !!b && a.depth >= minDepth && a.depth === b.depth;
 }
 
+/** 已经开始的搜索缩短预算时留出缓冲，避免临近截止突然落子。 */
+export function smoothSearchBudget(current: number, target: number, elapsed: number): number {
+  if (target >= current) return target;
+  return Math.max(target, current * 0.7, elapsed + 200);
+}
+
 /**
  * 使用规则事实和可比较的引擎快照估算节奏；不替引擎选择着法，也不模拟未经校准的失误率。
  * random 可注入，使同一步在后续分析到来时复用同一组随机波动。

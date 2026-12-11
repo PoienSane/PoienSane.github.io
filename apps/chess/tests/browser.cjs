@@ -315,6 +315,39 @@ const { Chess } = require('chess.js');
       assert(!await human.evaluate(() => window.__humanCommands.some(c => String(c).includes('searchmoves'))));
     } finally { await human.close(); }
 
+    // stop 已发出后迟到的引擎信息不能继续修改本步计时或理由。
+    const late = await browser.newPage();
+    try {
+      await late.evaluateOnNewDocument(() => {
+        localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'b', humanLike:true}));
+        let next = 0; window.__lateStopped = false;
+        window.Worker = class extends EventTarget {
+          onmessage = null; onerror = null; onmessageerror = null;
+          constructor() { super(); this.id = next++; }
+          emit(data) { const e = new MessageEvent('message', {data}); this.onmessage?.(e); this.dispatchEvent(e); }
+          postMessage(cmd) {
+            if (cmd === 'uci') setTimeout(() => this.emit('uciok'), 0);
+            else if (cmd === 'isready') setTimeout(() => this.emit('readyok'), 0);
+            else if (cmd === 'stop') {
+              if (this.id === 0) {
+                window.__lateStopped = true;
+                this.emit('info depth 8 multipv 1 score cp 0 pv e2e4');
+                this.emit('info depth 9 multipv 1 score cp 0 pv d2d4');
+                this.emit('info depth 10 multipv 1 score cp 0 pv e2e4');
+                setTimeout(() => this.emit('bestmove e2e4'), 350);
+              } else setTimeout(() => this.emit('bestmove e2e4'), 0);
+            }
+          }
+          terminate() {}
+        };
+      });
+      await late.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'domcontentloaded'});
+      await late.waitForFunction(() => window.__lateStopped, {timeout:15000});
+      await new Promise(r => setTimeout(r, 100));
+      assert(!await late.evaluate(() => document.body.innerText.includes('搜索首选多次变化')), 'stop 后不应重设计时计划');
+      await late.waitForFunction(() => document.body.innerText.includes('轮到你走棋'), {timeout:10000});
+    } finally { await late.close(); }
+
     // 人为触发 Worker 异常：复盘必须退出并显示错误，不能无限停留在进度界面。
     const fault = await browser.newPage();
     try {

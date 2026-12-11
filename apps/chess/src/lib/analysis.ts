@@ -88,6 +88,27 @@ export interface PlyReview {
   depthAfter: number;
 }
 
+/** 查找最高的共同可比深度（相差最多四层），避免对全部历史深度做笛卡尔积。 */
+export function comparableSnapshots(before: EvalRec, after: EvalRec): [Line, Line] | null {
+  const snapshots = (rec: EvalRec): Line[] => {
+    const byDepth = new Map<number, Line>();
+    const all = [rec.lines[0], ...rec.hist.map(h => ({ multipv: 1, depth: h.d, cp: h.cp, mate: h.mate, pv: [h.best] }))];
+    for (const l of all) if (l && l.depth >= 8 && Number.isFinite(l.cp) && l.pv[0] && !byDepth.has(l.depth)) byDepth.set(l.depth, l);
+    return [...byDepth.values()].sort((a,b) => a.depth - b.depth);
+  };
+  const a = snapshots(before), b = snapshots(after);
+  let j = 0, best: [Line, Line] | null = null;
+  for (const x of a) {
+    while (j < b.length && b[j].depth < x.depth) j++;
+    for (const y of [b[j - 1], b[j]]) {
+      if (!y || Math.abs(x.depth - y.depth) > 4) continue;
+      if (!best || Math.min(x.depth, y.depth) > Math.min(best[0].depth, best[1].depth) ||
+          (Math.min(x.depth, y.depth) === Math.min(best[0].depth, best[1].depth) && Math.abs(x.depth - y.depth) < Math.abs(best[0].depth - best[1].depth))) best = [x, y];
+    }
+  }
+  return best;
+}
+
 export function classifyPly(
   before: EvalRec | undefined,
   after: EvalRec | undefined,
@@ -101,11 +122,9 @@ export function classifyPly(
   let b = before.lines[0];
   let a = after.lines[0];
   if (!before.terminal && !after.terminal && Math.abs(b.depth - a.depth) > 4) {
-    const snapshots = (rec: EvalRec): Line[] => [rec.lines[0], ...rec.hist.map(h => ({ multipv: 1, depth: h.d, cp: h.cp, mate: h.mate, pv: [h.best] }))].filter(l => l.depth >= 8);
-    const pairs = snapshots(before).flatMap(x => snapshots(after).filter(y => Math.abs(x.depth - y.depth) <= 4).map(y => [x, y] as const));
-    pairs.sort((x, y) => Math.min(y[0].depth, y[1].depth) - Math.min(x[0].depth, x[1].depth) || Math.abs(x[0].depth - x[1].depth) - Math.abs(y[0].depth - y[1].depth));
-    if (!pairs.length) return null;
-    [b, a] = pairs[0];
+    const pair = comparableSnapshots(before, after);
+    if (!pair) return null;
+    [b, a] = pair;
   }
   if (b.depth < 8 || a.depth < 8 || !b.pv[0] || !Number.isFinite(b.cp) || !Number.isFinite(a.cp)) return null;
   const sign = mover === "w" ? 1 : -1;
@@ -119,7 +138,7 @@ export function classifyPly(
   let cls: Cls;
   if (uci === best) {
     const second = before.lines[1];
-    cls = second && b === before.lines[0] && second.depth >= 8 && Math.abs(second.depth - b.depth) <= 2 && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
+    cls = second && b === before.lines[0] && second.depth >= 8 && second.depth === b.depth && Number.isFinite(second.cp) && second.pv[0] !== best && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
   } else if (loss < 2) cls = "good";
   else if (loss < 5) cls = "ok";
   else if (loss < 10) cls = "inacc";
