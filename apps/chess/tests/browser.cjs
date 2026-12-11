@@ -268,6 +268,23 @@ const { Chess } = require('chess.js');
       assert.equal(await rapid.$eval('.analysis-arrow', e => getComputedStyle(e).animationName), 'none');
     } finally { await rapid.close(); }
 
+    // 拟人模式仍交由所选 UCI 棋力的真实引擎选择着法，不注入替代落子。
+    const human = await browser.newPage();
+    try {
+      await human.evaluateOnNewDocument(() => {
+        localStorage.setItem('chess-sf-settings-v1', JSON.stringify({level:10, humanLike:true, side:'w'}));
+        const Original = window.Worker; window.__humanCommands = [];
+        window.Worker = class extends Original { postMessage(cmd, ...rest) { window.__humanCommands.push(cmd); return super.postMessage(cmd, ...rest); } };
+      });
+      await human.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'networkidle2'});
+      await human.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), {timeout:45000});
+      await human.focus('[role="application"]');
+      await human.keyboard.press('Enter'); await human.keyboard.press('ArrowUp'); await human.keyboard.press('ArrowUp'); await human.keyboard.press('Enter');
+      await human.waitForFunction(() => window.__humanCommands.some(c => c === 'setoption name UCI_Elo value 1550') && window.__humanCommands.some(c => c === 'go infinite'), {timeout:15000});
+      await human.waitForFunction(() => window.__humanCommands.some(c => c === 'stop'), {timeout:20000});
+      assert(!await human.evaluate(() => window.__humanCommands.some(c => String(c).includes('searchmoves'))));
+    } finally { await human.close(); }
+
     // 人为触发 Worker 异常：复盘必须退出并显示错误，不能无限停留在进度界面。
     const fault = await browser.newPage();
     try {

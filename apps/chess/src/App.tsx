@@ -28,7 +28,7 @@ import {
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL, levelProfile } from "./lib/config";
 import { classifyPly, hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
 import { useStableEvaluation } from "./lib/useStableEvaluation";
-import { planThink, type ThinkPlan } from "./lib/humanlike";
+import { hasPairedDepth, planThink, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
 
@@ -255,13 +255,16 @@ export default function App() {
       let plan: ThinkPlan | undefined;
       const rec = evalsRef.current.get(fenKey(fen));
       const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
+      // 一步只采样一次，分析更新不应因重新抽随机数而无故延长或缩短。
+      const timingSamples = [Math.random(), Math.random(), Math.random()];
+      const timingRandom = () => { let i = 0; return () => timingSamples[i++ % timingSamples.length]; };
       if (s.humanLike) {
-        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]));
+        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
         setThinking({ start: t0, plan });
       }
-      // 拟人模式立即开始搜索；分析数据稍后就绪时只允许延长预算。
-      const needsAnalysis = !!plan && plan.crit >= 0.25 && plies.length >= 6 && (!rec || rec.depth < 12 || rec.lines.length < 2);
-      let budget = plan ? Math.max(plan.searchMs, needsAnalysis ? 1500 : 0) : 0;
+      // 引擎立即搜索；分析就绪时用同一随机样本调整预算，不改变实际选招机制。
+      const needsAnalysis = !!plan && chess.moves().length > 1 && !hasPairedDepth(rec);
+      let budget = plan ? plan.searchMs : 0;
       let startedAt: number | null = null;
       const scheduleStop = () => {
         if (startedAt === null || !handle || cancelled || searchDone) return;
@@ -277,9 +280,9 @@ export default function App() {
       if (needsAnalysis) void (async () => {
         for (let i = 0; i < 14 && !cancelled && !searchDone; i++) {
           const latest = evalsRef.current.get(fenKey(fen));
-          if (latest && latest.depth >= 12 && latest.lines.length >= 2) {
-            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]));
-            if (refined.searchMs > budget && !cancelled && !searchDone) {
+          if (hasPairedDepth(latest)) {
+            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
+            if (!cancelled && !searchDone) {
               plan = refined;
               budget = refined.searchMs;
               setThinking({ start: t0, plan });
