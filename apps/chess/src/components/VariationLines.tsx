@@ -13,7 +13,7 @@ function VariationRow({ fen, line, focused, expanded, onFocusLine, onLeave, show
   return <div className="candidate-line" onMouseLeave={onLeave}>
     <button type="button" onClick={() => onFocusLine(line.multipv)} aria-pressed={focused} aria-label={`聚焦第 ${line.multipv} 条变例`} title="聚焦此变例的棋盘箭头" className="variation-score">{scoreStr(line)}</button>
     <div className="variation-moves">
-      {steps.slice(0, expanded ? 16 : 6).map((step, i) => <span className="variation-token" key={`${i}-${step.uci}`}>
+      {steps.slice(0, expanded ? 16 : 6).map((step, i) => <span className="variation-token" key={i}>
         {step.label && <span className="variation-number">{step.label}</span>}
         <button type="button" className="variation-move" aria-label={`预览第 ${line.multipv} 条变例 ${step.label} ${step.san}`} onMouseEnter={e => show(e, steps, i, false)} onFocus={e => show(e, steps, i, true)} onClick={e => show(e, steps, i, true)}>{step.san}</button>
       </span>)}
