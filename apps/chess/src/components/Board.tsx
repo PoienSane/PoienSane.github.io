@@ -36,7 +36,7 @@ export function PieceImg({ piece, className = "" }: { piece: Piece; className?: 
     <div
       className={className}
       style={{
-        backgroundImage: `url(${PIECE_IMG[piece.color + piece.type]})`,
+        backgroundImage: `url("${PIECE_IMG[piece.color + piece.type]}")`,
         backgroundSize: "100% 100%",
       }}
     />
