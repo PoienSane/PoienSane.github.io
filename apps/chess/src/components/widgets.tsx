@@ -50,7 +50,7 @@ export function EvalGraph({
       ref={ref}
       viewBox={`0 0 ${W} ${H}`}
       preserveAspectRatio="none"
-      className="h-20 w-full cursor-pointer rounded bg-zinc-900 ring-1 ring-white/10"
+      className="eval-graph h-20 w-full cursor-pointer rounded bg-zinc-900 ring-1 ring-white/10"
       onClick={(e) => {
         const r = ref.current!.getBoundingClientRect();
         const x = (e.clientX - r.left) / r.width;
@@ -58,8 +58,8 @@ export function EvalGraph({
       }}
     >
       {segments.map((segment, i) => segment.length === 1
-        ? <circle key={i} cx={segment[0].x} cy={segment[0].y} r="2" fill="#b7c9dd" />
-        : <polyline key={i} points={segment.map(p => `${p.x},${p.y}`).join(" ")} fill="none" stroke="#b7c9dd" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />)}
+        ? <circle className="eval-point" key={i} cx={segment[0].x} cy={segment[0].y} r="2" fill="#b7c9dd" />
+        : <polyline className="eval-line" key={i} points={segment.map(p => `${p.x},${p.y}`).join(" ")} fill="none" stroke="#b7c9dd" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />)}
       <line x1="0" x2={W} y1={H / 2} y2={H / 2} stroke="#ef4444" strokeOpacity="0.5" strokeWidth="1" strokeDasharray="3 3" vectorEffect="non-scaling-stroke" />
       {n > 0 && <line x1={xs(current)} x2={xs(current)} y1="0" y2={H} stroke="#22d3ee" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />}
     </svg>

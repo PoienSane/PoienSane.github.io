@@ -41,9 +41,9 @@ export function planThink(
   const bm = best ? moves.find((m) => m.from + m.to + (m.promotion ?? "") === best) : undefined;
   const evalStm = l0 ? sign * l0.cp : undefined;
   const mateStm = l0?.mate !== undefined ? sign * l0.mate : undefined;
-  const gap = l0 && l1 ? sign * (l0.cp - l1.cp) : undefined;
+  const gap = l0 && l1 && l0.depth >= 8 && Math.abs(l0.depth - l1.depth) <= 2 ? sign * (l0.cp - l1.cp) : undefined;
   const prevStm = prevRec?.lines[0] ? sign * prevRec.lines[0].cp : undefined;
-  const drop = prevStm !== undefined && evalStm !== undefined ? prevStm - evalStm : 0;
+  const drop = prevStm !== undefined && evalStm !== undefined && rec && prevRec && Math.abs(rec.depth - prevRec.depth) <= 4 ? prevStm - evalStm : 0;
   const tags: string[] = [];
 
   const mk = (lo: number, hi: number, reason: string, crit: number): ThinkPlan => {
@@ -59,11 +59,15 @@ export function planThink(
     tags.push("看到杀棋");
     return mk(900, 2600, `发现 ${mateStm} 步杀棋，核对一遍就下`, 0.2);
   }
+  if (chess.inCheck()) {
+    tags.push("应将");
+    return mk(1800, 3800, "受到将军，需要检查合法应对", 0.45);
+  }
   const inBook =
     startIsStandard && ply <= 14 && openingName(plies.map((p) => p.san)) !== null && (evalStm === undefined || Math.abs(evalStm) < 90);
-  if (ply < 6 || inBook) {
+  if ((ply < 6 || inBook) && !last?.captured) {
     tags.push("开局熟悉");
-    return mk(450, 1700, "开局阶段，凭记忆快速应对", 0.05);
+    return mk(450, 1700, "开局局面，较快应对", 0.05);
   }
   if (last?.captured && bm && bm.to === last.to && bm.captured && (gap === undefined || gap > 70)) {
     tags.push("顺手吃回");

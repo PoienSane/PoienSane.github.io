@@ -1,6 +1,8 @@
+import { useMemo } from "react";
 import type { Ply } from "../lib/types";
 import { CLS_META, accuracyOf, type PlyReview } from "../lib/analysis";
 import Icon from "./Icon";
+import { reviewMoments } from "../lib/coach";
 import { EvalGraph } from "./widgets";
 
 interface Props {
@@ -10,14 +12,15 @@ interface Props {
   reviews: (PlyReview | null)[];
   points: (number | null)[]; // 白方胜势估计，长度 n+1
   onSelect: (i: number) => void;
+  onInspect: (i: number) => void;
   onReview: () => void;
   onCancelReview: () => void;
-  reviewing: null | { done: number; total: number };
+  reviewing: null | { done: number; total: number; depth: number; target: number; nps: number };
   opening?: string | null;
   showMarks: boolean;
 }
 
-export default function MovesPanel({ startFen, plies, view, reviews, points, onSelect, onReview, onCancelReview, reviewing, opening, showMarks }: Props) {
+export default function MovesPanel({ startFen, plies, view, reviews, points, onSelect, onInspect, onReview, onCancelReview, reviewing, opening, showMarks }: Props) {
   const startTurn = startFen.split(" ")[1] === "b" ? "b" : "w";
   const startNum = parseInt(startFen.split(" ")[5] || "1") || 1;
   // 构造行
@@ -39,6 +42,8 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
     });
     return arr;
   };
+  const moments = useMemo(() => reviewMoments(plies, reviews, [startFen, ...plies.map(p => p.fenAfter)]), [startFen, plies, reviews]);
+  const covered = reviews.filter(Boolean).length;
   const accW = accuracyOf(lossOf("w"));
   const accB = accuracyOf(lossOf("b"));
   const count = (c: "w" | "b") => {
@@ -114,11 +119,23 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
           </button>
         )}
       </div>
-      {reviewing && (
-        <div className="h-1.5 overflow-hidden rounded bg-white/10">
-          <div className="h-full bg-indigo-400 transition-all" style={{ width: `${(reviewing.done / Math.max(1, reviewing.total)) * 100}%` }} />
-        </div>
-      )}
+      {reviewing && <div className="review-progress" role="status">
+        <div className="review-progress-label"><span>局面 {Math.min(reviewing.done + 1, reviewing.total)} / {reviewing.total}</span><span>深度 {reviewing.depth} / {reviewing.target}{reviewing.nps ? ` · ${(reviewing.nps / 1000).toFixed(0)}k 节点/秒` : ""}</span></div>
+        <div className="h-1.5 overflow-hidden rounded bg-white/10"><div className="h-full bg-indigo-400 transition-all" style={{ width: `${((reviewing.done + Math.min(1, reviewing.depth / reviewing.target)) / Math.max(1, reviewing.total)) * 100}%` }} /></div>
+        <div className="review-progress-hint">深层搜索耗时不固定，可以随时停止；已完成的结果会保留。</div>
+      </div>}
+
+      {covered > 0 && <section className="coach-card" aria-label="复盘要点">
+        <div className="coach-heading"><b>复盘要点</b><span>已点评 {covered} / {plies.length} 手</span></div>
+        {moments.length ? <>
+          <p>优先比较这些变化，先看将军、吃子和直接威胁。</p>
+          <div className="coach-list">{moments.map(m => <button key={m.index} onClick={() => onInspect(m.index)} className="coach-moment">
+            <span><strong>{m.number} {m.move}</strong><small>{m.side} · 引擎候选 {m.alternative}</small></span><span className="coach-arrow" aria-hidden="true">›</span>
+            <span className="coach-cue">{m.warning ? `${m.warning}。` : ""}候选着法：{m.cue}；比较走后对方的应对。</span>
+          </button>)}</div>
+          <p>按估计损失排序；点开查看走前局面，原因需结合变例判断。</p>
+        </> : <p>已点评着法暂无达到提示门槛的偏差。{covered < plies.length ? "继续复盘可覆盖更多局面。" : "结果仅供参考。"}</p>}
+      </section>}
 
       {showMarks && (accW !== null || accB !== null) && (
         <div className="grid grid-cols-2 gap-2">

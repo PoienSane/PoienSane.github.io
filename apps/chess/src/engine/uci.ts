@@ -51,6 +51,7 @@ export interface SearchReq {
   depth?: number;
   movetime?: number;
   infinite?: boolean;
+  onStart?: () => void;
   options?: Record<string, string | number | boolean>;
 }
 export interface SearchResult {
@@ -67,6 +68,8 @@ export class UciEngine {
   private worker: Worker | null = null;
   private listeners = new Set<(l: string) => void>();
   private opts: Record<string, string> = {};
+  private failures = new Set<(e: Error) => void>();
+  private failure: Error | null = null;
   private tail: Promise<unknown> = Promise.resolve();
   private current: { stop: () => void } | null = null;
   ready: Promise<void>;
@@ -81,11 +84,21 @@ export class UciEngine {
       const line = typeof e.data === "string" ? e.data : String(e.data);
       this.listeners.forEach((fn) => fn(line));
     };
-    this.worker.onerror = (e) => console.error("[stockfish]", e);
+    this.worker.onerror = (e) => this.fail(new Error(`${this.name} 引擎异常：${e.message || "Worker 出错"}`));
+    this.worker.onmessageerror = () => this.fail(new Error(`${this.name} 引擎消息无法读取`));
     await this.command("uci", /^uciok/);
     this.send("setoption name Hash value 32");
+    this.opts.Hash = "32";
     this.send("setoption name UCI_ShowWDL value true");
     await this.command("isready", /^readyok/);
+  }
+
+  private fail(err: Error) {
+    if (this.failure) return;
+    this.failure = err;
+    this.worker?.terminate();
+    this.failures.forEach(fn => fn(err));
+    this.failures.clear();
   }
 
   private send(cmd: string) {
@@ -93,14 +106,14 @@ export class UciEngine {
   }
 
   private command(cmd: string, until: RegExp): Promise<void> {
-    return new Promise((resolve) => {
-      const fn = (l: string) => {
-        if (until.test(l)) {
-          this.listeners.delete(fn);
-          resolve();
-        }
-      };
+    return new Promise((resolve, reject) => {
+      if (this.failure) { reject(this.failure); return; }
+      const cleanup = () => { this.listeners.delete(fn); this.failures.delete(fail); clearTimeout(timer); };
+      const fn = (l: string) => { if (until.test(l)) { cleanup(); resolve(); } };
+      const fail = (err: Error) => { cleanup(); reject(err); };
+      const timer = window.setTimeout(() => this.fail(new Error(`${this.name} 引擎初始化超时`)), 30000);
       this.listeners.add(fn);
+      this.failures.add(fail);
       this.send(cmd);
     });
   }
@@ -122,15 +135,20 @@ export class UciEngine {
     let stopped = false;
     let started = false;
     let finished = false;
+    let stopTimer: number | undefined;
     const handle = {
       stop: () => {
         stopped = true;
-        if (started && !finished) this.send("stop");
+        if (started && !finished) {
+          this.send("stop");
+          if (stopTimer === undefined) stopTimer = window.setTimeout(() => this.fail(new Error(`${this.name} 引擎停止超时，请刷新页面`)), 5000);
+        }
       },
     };
     const promise = (async (): Promise<SearchResult> => {
       await this.ready;
       await prev;
+      if (this.failure) throw this.failure;
       if (stopped) return { best: null, infos: [] };
       started = true;
       const byPv = new Map<number, InfoLine>();
@@ -142,17 +160,18 @@ export class UciEngine {
       if (req.movetime) go += ` movetime ${Math.round(req.movetime)}`;
       if (req.depth) go += ` depth ${req.depth}`;
       if (!req.movetime && !req.depth) go += " infinite";
-      return await new Promise<SearchResult>((resolve) => {
+      return await new Promise<SearchResult>((resolve, reject) => {
+        const cleanup = () => { this.listeners.delete(fn); this.failures.delete(fail); if (stopTimer !== undefined) clearTimeout(stopTimer); finished = true; };
+        const fail = (err: Error) => { cleanup(); reject(err); };
         const fn = (l: string) => {
           if (l.startsWith("info ")) {
             const info = parseInfo(l);
             if (info) {
               byPv.set(info.multipv, info);
-              onInfo?.(info);
+              try { onInfo?.(info); } catch (err) { this.fail(new Error(`${this.name} 分析结果处理失败：${String(err)}`)); }
             }
           } else if (l.startsWith("bestmove")) {
-            this.listeners.delete(fn);
-            finished = true;
+            cleanup();
             const m = l.split(/\s+/);
             const best = m[1] && m[1] !== "(none)" && m[1] !== "0000" ? m[1] : null;
             const ponder = m[2] === "ponder" ? m[3] : undefined;
@@ -160,7 +179,9 @@ export class UciEngine {
           }
         };
         this.listeners.add(fn);
+        this.failures.add(fail);
         this.send(go);
+        try { req.onStart?.(); } catch (err) { this.fail(new Error(`${this.name} 启动处理失败：${String(err)}`)); }
       });
     })();
     this.current = handle;

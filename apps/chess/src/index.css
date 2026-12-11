@@ -309,3 +309,24 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .variation-controls { display:flex; align-items:center; justify-content:center; gap:8px; margin-top:8px; }.variation-play { min-width:56px; font-size:12px; }
 .variation-note { margin-top:5px; text-align:center; font-size:10px; color:#a1b0bd; }.variation-popover[data-theme="light"] .variation-note { color:#63788a; }
 @media (prefers-reduced-motion: reduce) { .mini-piece-moving { animation:none; } }
+.review-progress { padding: 4px 2px; }
+.review-progress-label { display:flex; flex-wrap:wrap; justify-content:space-between; gap:3px 8px; font-size:11px; color:#a7bac8; margin-bottom:5px; }
+.review-progress-hint { color:#8f9ead; font-size:11px; line-height:1.35; margin-top:5px; }
+.chess-app[data-theme="light"] .review-progress-label,.chess-app[data-theme="light"] .review-progress-hint { color:#566d80; }
+.setting-select { width:100%; padding:7px 10px; border:1px solid #465563; border-radius:8px; color:#e2eaf1; background:#25303a; }
+.chess-app[data-theme="light"] .setting-select { color:#253748; border-color:#c7d4df; background:#f1f5f8; }
+.strength-extra { padding:7px 4px; border-radius:7px; background:#ffffff0d; color:#cad5e0; font-size:12px; }
+.strength-extra.active { background:#245f50; box-shadow:inset 0 0 0 1px #70b59b; color:#fff; }
+.chess-app[data-theme="light"] .strength-extra { background:#edf2f6; color:#30475b; }
+.chess-app[data-theme="light"] .strength-extra.active { background:#cce5db; box-shadow:inset 0 0 0 1px #73a894; }
+.coach-card { padding:11px; border:1px solid #38514b; border-radius:11px; background:#1d2b29; }
+.coach-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px; color:#c9e8dc; font-size:13px; }
+.coach-heading span,.coach-card p { font-size:11px; line-height:1.4; color:#a8b9b5; }
+.coach-card p { margin:5px 0 0; }.coach-list { display:grid; gap:5px; margin-top:8px; }
+.coach-moment { display:grid; grid-template-columns:1fr auto; gap:2px 6px; width:100%; text-align:left; padding:7px 9px; border-radius:8px; background:#ffffff0b; color:#e5f1ec; }
+.coach-moment small { margin-left:8px; color:#a8c5b9; font-size:11px; }.coach-arrow { font-size:20px; line-height:1; }.coach-cue { grid-column:1/-1; font-size:11px; color:#a8b9b5; line-height:1.4; }
+.coach-moment:hover { background:#ffffff16; }
+.chess-app[data-theme="light"] .coach-card { background:#edf7f2; border-color:#c4ded1; }.chess-app[data-theme="light"] .coach-heading { color:#245844; }.chess-app[data-theme="light"] .coach-heading span,.chess-app[data-theme="light"] .coach-card p,.chess-app[data-theme="light"] .coach-cue { color:#526f62; }.chess-app[data-theme="light"] .coach-moment { background:#fff; color:#263e36; }.chess-app[data-theme="light"] .coach-moment small { color:#416e5a; }
+.chess-app[data-theme="light"] .eval-graph { background:#edf2f5; box-shadow:inset 0 0 0 1px #cedbe4; }
+.chess-app[data-theme="light"] .eval-graph .eval-line { stroke:#586f80; }
+.chess-app[data-theme="light"] .eval-graph .eval-point { fill:#586f80; }

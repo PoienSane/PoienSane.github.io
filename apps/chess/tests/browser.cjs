@@ -78,6 +78,11 @@ const { Chess } = require('chess.js');
     assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), secondFen);
     await page.keyboard.press('ArrowLeft');
     assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), game.fen());
+    await page.keyboard.press('ArrowLeft');
+    const initial = new Chess(); initial.loadPgn('1. d4 d5 2. c4 e6 *');
+    assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), initial.fen());
+    await page.keyboard.press('ArrowRight');
+    assert.equal(await page.$eval('.mini-board', e => e.dataset.fen), game.fen());
     await page.click('.variation-play');
     await page.waitForFunction(fen => document.querySelector('.mini-board')?.dataset.fen !== fen, {timeout: 5000}, game.fen());
     assert.deepEqual(await mainPieces(), beforePreview);
@@ -97,6 +102,23 @@ const { Chess } = require('chess.js');
     await click('查看走前局面');
     await page.waitForFunction(() => document.body.innerText.includes('返回最新局面'));
     await click('返回最新局面');
+    await click('偏好设置');
+    await page.select('[aria-label="全盘复盘深度"]', '10');
+    await click('棋谱复盘');
+    await click('全盘复盘分析');
+    await page.waitForFunction(() => !document.querySelector('.review-progress') && document.querySelector('.coach-heading')?.innerText.includes('4 / 4'), {timeout:90000});
+    assert(!await page.evaluate(() => document.body.innerText.includes('复盘未完成')));
+    await click('偏好设置');
+    await page.select('[aria-label="全盘复盘深度"]', '24');
+    await click('棋谱复盘');
+    await click('全盘复盘分析');
+    await page.waitForSelector('.review-progress');
+    assert.match(await page.$eval('.review-progress', e => e.innerText), /深度.*24/);
+    await click('停止复盘');
+    await page.waitForFunction(() => !document.querySelector('.review-progress'));
+    await click('偏好设置'); await page.select('[aria-label="全盘复盘深度"]', '10'); await click('棋谱复盘');
+    await click('全盘复盘分析');
+    await page.waitForFunction(() => !document.querySelector('.review-progress') && document.querySelector('.coach-heading')?.innerText.includes('4 / 4'), {timeout:90000});
     await page.reload({ waitUntil: 'networkidle2' });
     await page.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), { timeout: 45000 });
     await page.focus('[role="application"]');
@@ -134,7 +156,44 @@ const { Chess } = require('chess.js');
         }
       }
     }
+    // 参数可扩展且能持久保存，不改变旧有默认等级索引。
+    await click('偏好设置');
+    await page.evaluate(() => [...document.querySelectorAll('summary')].find(e => e.textContent.includes('更多棋力参数')).click());
+    await click('1550'); await click('64 MB'); await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.trim() === '慢').click());
+    await page.select('[aria-label="全盘复盘深度"]', '20');
+    await page.reload({waitUntil:'networkidle2'});
+    const savedSettings = await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')));
+    assert.equal(savedSettings.level, 10); assert.equal(savedSettings.hashMb, 64); assert.equal(savedSettings.previewMs, 1400); assert.equal(savedSettings.reviewDepth, 20);
+
+    // 用真实引擎复盘实际将杀案例，教学提示必须能从棋规验证并跳转。
+    const lesson = await browser.newPage();
+    try {
+      await lesson.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'networkidle2'});
+      await lesson.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), {timeout:45000});
+      lesson.on('dialog', d => d.accept('1. f3 e5 2. g4 Qh4#'));
+      const lessonClick = text => lesson.evaluate(t => [...document.querySelectorAll('button')].find(b => b.textContent.includes(t)).click(), text);
+      await lessonClick('粘贴 PGN'); await lessonClick('偏好设置');
+      await lesson.select('[aria-label="全盘复盘深度"]', '10');
+      await lessonClick('棋谱复盘'); await lessonClick('全盘复盘分析');
+      await lesson.waitForFunction(() => !document.querySelector('.review-progress') && document.querySelector('.coach-card')?.innerText.includes('Qh4#'), {timeout:90000});
+      await lesson.click('.coach-moment');
+      await lesson.waitForFunction(() => document.querySelector('.inspector')?.innerText.includes('返回最新局面'));
+    } finally { await lesson.close(); }
+
+    // 人为触发 Worker 异常：复盘必须退出并显示错误，不能无限停留在进度界面。
+    const fault = await browser.newPage();
+    try {
+      await fault.evaluateOnNewDocument(() => { const Original = window.Worker; window.__testWorkers = []; window.Worker = class extends Original { constructor(...args) { super(...args); window.__testWorkers.push(this); } }; });
+      await fault.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil: 'networkidle2'});
+      await fault.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), {timeout:45000});
+      fault.on('dialog', d => d.accept('1. e4 e5 2. Nf3 Nc6 *'));
+      await fault.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.includes('粘贴 PGN')).click());
+      await fault.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.includes('全盘复盘分析')).click());
+      await fault.waitForSelector('.review-progress');
+      await fault.evaluate(() => window.__testWorkers[1].dispatchEvent(new ErrorEvent('error', {message:'测试故障'})));
+      await fault.waitForFunction(() => !document.querySelector('.review-progress') && document.body.innerText.includes('测试故障'), {timeout:10000});
+    } finally { await fault.close(); }
     assert.deepEqual(errors, []);
-    console.log('浏览器：真实引擎对局、点评、棋谱导入、变例悬停/动画/播放/触屏、键盘、主题及移动布局通过');
+    console.log('浏览器：真实引擎对局、复盘完成/取消与故障退出、教学提示、设置持久化、小棋盘交互、主题与移动布局通过');
   } finally { await browser.close(); }
 })().catch(e => { console.error(e); process.exitCode = 1; });
