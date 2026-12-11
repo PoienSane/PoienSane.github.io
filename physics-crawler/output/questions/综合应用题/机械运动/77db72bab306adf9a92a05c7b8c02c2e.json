@@ -1,0 +1,49 @@
+{
+  "id": "77db72bab306adf9a92a05c7b8c02c2e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年广东省广州市天河区九年级（上）期末物理试卷（解析版）",
+  "year": "2010",
+  "province": "广东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "某电动观光车的技术参数如下表：<br><table><tbody><tr><td>空车质量</td><td>$1180\\,\\mathrm{kg}$</td><td>车身长度</td><td>$3.8\\,\\mathrm{m}$</td></tr><tr><td>满载人员</td><td>12人</td><td>电动机额定电压</td><td>$48\\,\\mathrm{V}$</td></tr><tr><td>满载时轮胎与地接触面积</td><td>$4\\times 250\\,\\mathrm{cm^{2}}$</td><td>最大车速</td><td>$45\\,\\mathrm{km/h}$</td></tr><tr><td>电动机效率</td><td>80%</td><td>平路连续行驶里程</td><td>$\\leq 80\\,\\mathrm{km}$</td></tr></tbody></table>根据以上技术参数，解答下列问题：（$g=10\\,\\mathrm{N/kg}$）<br>（1）求观光车在水平路面上以最大速度匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$所用的时间．<br>（2）设乘员质量平均为$60\\,\\mathrm{kg}$，求满载时车对水平路面的压强．<br>（3）若观光车在水平路面匀速行驶时受到的阻力为$2\\times 10^{3}\\,\\mathrm{N}$，求观光车匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$过程中，牵引力所做的功．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由表中数据找出汽车的速度，然后由速度公式的变形公式求出车的运动时间．<br>（2）先求出车对地面的压力，然后由压强公式求出车对地面的压强．<br>（3）由二力平衡条件求出车的牵引力，然后由功的公式求出牵引力的功．<br><em>解答：</em>解：（1）最大车速：$v=45\\,\\mathrm{km/h}=12.5\\,\\mathrm{m/s}$，<br>∵v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/0.png\">，<br>∴t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/2.png\">$=400\\,\\mathrm{s}$；<br>（2）车满载时对地的压力：<br>$F=G=mg=$（$m_{1}+m_{2}$）g=（$1180\\,\\mathrm{kg}+12\\times 60\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1.9\\times 10^{4}\\,\\mathrm{N}$，<br>车对地的压强：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/4.png\">$=1.9\\times 10^{5}\\,\\mathrm{Pa}$；<br>（3）汽车匀速运动，处于平衡状态，由平衡条件得：<br>牵引力$F=f=2\\times 10^{3}\\,\\mathrm{N}$，<br>牵引力做的功：<br>$W=Fs=2\\times 10^{3}\\,\\mathrm{N}\\times 5\\times 10^{3}\\,\\mathrm{m}=1\\times 10^{7}\\,\\mathrm{J}$；<br>答：（1）观光车在水平路面上以最大速度匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$所用的时间是$400\\,\\mathrm{s}$．<br>（2）乘员质量平均为$60\\,\\mathrm{kg}$，满载时车对水平路面的压强是$1.9\\times 10^{5}\\,\\mathrm{Pa}$．<br>（3）观光车在水平路面匀速行驶时受到的阻力为$2\\times 10^{3}\\,\\mathrm{N}$，观光车匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$过程中，牵引力所做的功$1\\times 10^{7}\\,\\mathrm{J}$．<br><em>点评：</em>本题考查了求车的行驶时间、车对地面的压强、牵引力做的功等问题，难度不大，熟练应用速度公式的变形公式、压强公式、功的公式即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某电动观光车的技术参数如下表：\n空车质量 | $1180\\,\\mathrm{kg}$ | 车身长度 | $3.8\\,\\mathrm{m}$ | \n满载人员 | 12人 | 电动机额定电压 | $48\\,\\mathrm{V}$ | \n满载时轮胎与地接触面积 | $4\\times 250\\,\\mathrm{cm^{2}}$ | 最大车速 | $45\\,\\mathrm{km/h}$ | \n电动机效率 | 80% | 平路连续行驶里程 | $\\leq 80\\,\\mathrm{km}$ | \n根据以上技术参数，解答下列问题：（$g=10\\,\\mathrm{N/kg}$）\n（1）求观光车在水平路面上以最大速度匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$所用的时间．\n（2）设乘员质量平均为$60\\,\\mathrm{kg}$，求满载时车对水平路面的压强．\n（3）若观光车在水平路面匀速行驶时受到的阻力为$2\\times 10^{3}\\,\\mathrm{N}$，求观光车匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$过程中，牵引力所做的功．",
+  "answerText": "分析：（1）由表中数据找出汽车的速度，然后由速度公式的变形公式求出车的运动时间．\n（2）先求出车对地面的压力，然后由压强公式求出车对地面的压强．\n（3）由二力平衡条件求出车的牵引力，然后由功的公式求出牵引力的功．\n解答：解：（1）最大车速：$v=45\\,\\mathrm{km/h}=12.5\\,\\mathrm{m/s}$，\n∵v=[图]，\n∴t=[图]$=$[图]$=400\\,\\mathrm{s}$；\n（2）车满载时对地的压力：\n$F=G=mg=$（$m_{1}+m_{2}$）g=（$1180\\,\\mathrm{kg}+12\\times 60\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1.9\\times 10^{4}\\,\\mathrm{N}$，\n车对地的压强：\nP=[图]$=$[图]$=1.9\\times 10^{5}\\,\\mathrm{Pa}$；\n（3）汽车匀速运动，处于平衡状态，由平衡条件得：\n牵引力$F=f=2\\times 10^{3}\\,\\mathrm{N}$，\n牵引力做的功：\n$W=Fs=2\\times 10^{3}\\,\\mathrm{N}\\times 5\\times 10^{3}\\,\\mathrm{m}=1\\times 10^{7}\\,\\mathrm{J}$；\n答：（1）观光车在水平路面上以最大速度匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$所用的时间是$400\\,\\mathrm{s}$．\n（2）乘员质量平均为$60\\,\\mathrm{kg}$，满载时车对水平路面的压强是$1.9\\times 10^{5}\\,\\mathrm{Pa}$．\n（3）观光车在水平路面匀速行驶时受到的阻力为$2\\times 10^{3}\\,\\mathrm{N}$，观光车匀速行驶$5\\times 10^{3}\\,\\mathrm{m}$过程中，牵引力所做的功$1\\times 10^{7}\\,\\mathrm{J}$．\n点评：本题考查了求车的行驶时间、车对地面的压强、牵引力做的功等问题，难度不大，熟练应用速度公式的变形公式、压强公式、功的公式即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/0.png",
+      "local": "images/5c/5c1308319270bfeb95e2fedede76b88ce2aaa6fe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/1.png",
+      "local": "images/65/65146d6bf743ea40e5a3df913cf6a2d2bad3aaf9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/2.png",
+      "local": "images/7b/7bc438f55a515baac99ce1b208eafbef607516e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/3.png",
+      "local": "images/9d/9dcfd26ef7ef21b88d66d3f022ed69875ca504fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181055608429083/SYS201311041810556084290026_DA/4.png",
+      "local": "images/0f/0f4f0668354e9fe389340d2bbd03d64f5d038ada.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_77db72bab306adf9a92a05c7b8c02c2e",
+  "textHash": "c333be9a7b811bc45355",
+  "crawledAt": "2026-12-11T14:00:35.142Z"
+}

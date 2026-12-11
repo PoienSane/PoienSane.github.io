@@ -1,0 +1,33 @@
+{
+  "id": "eb069ea176837a048bfe61e27117c5f1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（6分）如图所示，电源电压保持不变，$R1=10\\,\\mathrm{\\Omega }$。当闭合开关S，滑动变阻器滑片P从a端移到b端，两电表示数变化关系用图线段AB表示。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049272264577021_ST/SYS201712301049272264577021_ST.001.png\" width=\"372\" height=\"126\"></p><p>（1）电源电压。</p><p>（2）滑片P滑到ab中点时电压表的示数。</p>",
+  "options": [],
+  "answer": "（1）$6\\,\\mathrm{V}$ （2）$3\\,\\mathrm{V}$",
+  "analysis": "【解析】</p><p>试题分析：（1）当滑动变阻器的滑片在b端时，R1两端的电压为电源电压，电路中的电流最大为$0.6\\,\\mathrm{A}$，$R1=10$，则$U=I$ $R1=10$ $\\times 0.6\\,\\mathrm{A}=6\\,\\mathrm{V}$；</p><p>（2）从图像知，当滑片在a端时，电路中的电流最小为$0.2\\,\\mathrm{A}$，R2电压为$4\\,\\mathrm{V}$，则$R2=U2/I=4\\,\\mathrm{V}/0.2\\,\\mathrm{A}=20$ ，当滑片在ab中点时，接入电路中的电阻R’$=20$ $/2=10$ ，$R1=10$ </p><p>所以$R_{\\text{总}}=20$ ，$I=U_{\\text{总}}/R_{\\text{总}}=6\\,\\mathrm{V}/20$ $=0.3\\,\\mathrm{A}$</p><p>电压表测量R’的电压U’$=IR$’$=0.3\\,\\mathrm{A}\\times 10$ $=3\\,\\mathrm{V}$</p>",
+  "answerIsImage": false,
+  "stemText": "（6分）如图所示，电源电压保持不变，$R1=10\\,\\mathrm{\\Omega }$。当闭合开关S，滑动变阻器滑片P从a端移到b端，两电表示数变化关系用图线段AB表示。求：\n[图]\n（1）电源电压。\n（2）滑片P滑到ab中点时电压表的示数。",
+  "answerText": "（1）$6\\,\\mathrm{V}$ （2）$3\\,\\mathrm{V}$ 【解析】\n试题分析：（1）当滑动变阻器的滑片在b端时，R1两端的电压为电源电压，电路中的电流最大为$0.6\\,\\mathrm{A}$，$R1=10$，则$U=I$ $R1=10$ $\\times 0.6\\,\\mathrm{A}=6\\,\\mathrm{V}$；\n（2）从图像知，当滑片在a端时，电路中的电流最小为$0.2\\,\\mathrm{A}$，R2电压为$4\\,\\mathrm{V}$，则$R2=U2/I=4\\,\\mathrm{V}/0.2\\,\\mathrm{A}=20$ ，当滑片在ab中点时，接入电路中的电阻R’$=20$ $/2=10$ ，$R1=10$ \n所以$R_{\\text{总}}=20$ ，$I=U_{\\text{总}}/R_{\\text{总}}=6\\,\\mathrm{V}/20$ $=0.3\\,\\mathrm{A}$\n电压表测量R’的电压U’$=IR$’$=0.3\\,\\mathrm{A}\\times 10$ $=3\\,\\mathrm{V}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049272264577021_ST/SYS201712301049272264577021_ST.001.png",
+      "local": "images/cd/cd6b96990bb4a7d995fd0033dae08acc22cdb667.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eb069ea176837a048bfe61e27117c5f1",
+  "textHash": "fa029f536f1b0610132e",
+  "crawledAt": "2026-12-11T14:05:10.207Z"
+}

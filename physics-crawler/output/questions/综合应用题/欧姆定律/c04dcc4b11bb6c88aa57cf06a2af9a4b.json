@@ -1,0 +1,41 @@
+{
+  "id": "c04dcc4b11bb6c88aa57cf06a2af9a4b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年上海市长宁区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "在图（a）所示的电路中，电源电压为6伏且不变，滑动变阻器$\\mathrm{R_{2}}$标有“$50\\,\\mathrm{\\Omega }$ $3\\,\\mathrm{A}$”字样．闭合电键S后，电流表$\\mathrm{A_{1}}$的示数为0.6安．求：<br>①电阻$\\mathrm{R_{1}}$的阻值．<br>②将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，某电流表的示数如图（b）所示，10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能$\\mathrm{W_{2}}$．<br>③变阻器$\\mathrm{R_{2}}$所消耗的最大功率$\\mathrm{P_{2}}$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976019_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知电阻$\\mathrm{R_{1}}$两端的电压、流过电阻的电流，由欧姆定律可求出电阻阻值；<br>（2）两电阻并联接在电源两端，电源电压不变，电阻$\\mathrm{R_{1}}$阻值不变，流过电阻$\\mathrm{R_{1}}$的电流不变，根据图示电流表，求出流过电阻$\\mathrm{R_{2}}$的电流，然后由功的公式$W=UIt$求出滑动变阻器消耗的功率；<br>（3）流过滑动变阻器的电流最大时，滑动变阻器功率最大，求出流过滑动变阻器的最大电流，然后由$P=UI$求出滑动变阻器的最大功率．<br><em>解答：</em>解：①电阻$\\mathrm{R_{1}}$的阻值$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976019_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976019_DA/1.png\">$=10\\,\\mathrm{\\Omega }$，<br>答：电阻$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$．<br>②电阻$\\mathrm{R_{1}}$的电压不变，电阻$\\mathrm{R_{1}}$阻值不变，流过电阻$\\mathrm{R_{1}}$的电流不变为$0.6\\,\\mathrm{A}$，<br>电流表A测干路电流，大于$\\mathrm{A_{1}}$示数，即大于$0.6\\,\\mathrm{A}$；<br>图示电流表量程如果是$0.6\\,\\mathrm{A}$，则电流表示数是$0.2\\,\\mathrm{A}$，小于流过电阻$\\mathrm{R_{1}}$的电流，不符合题意；<br>则图示电流表的量程是$3\\,\\mathrm{A}$，示数是$1\\,\\mathrm{A}$，因为$\\mathrm{A_{1}}$的示数是$0.6\\,\\mathrm{A}$，则图示电流表是A，即干路电流$I=1\\,\\mathrm{A}$，<br>由并联电路特点知，流过滑动变阻器的电流$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>则电阻$\\mathrm{R_{2}}$在$10\\,\\mathrm{s}$内消耗的功率$W_{2}=UI_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=24\\,\\mathrm{J}$；<br>答：10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能是$24\\,\\mathrm{J}$．<br>③流过电流表A的最大电流为I′$=3\\,\\mathrm{A}$，则流过滑动变阻器$\\mathrm{R_{2}}$的最大电流$\\mathrm{I_{2}}$′$=I$′-$I_{1}=3.0\\,\\mathrm{A}-0.6\\,\\mathrm{A}=2.4\\,\\mathrm{A}$，2.4，<br>滑动变阻器$\\mathrm{R_{2}}$消耗的最大功率$P_{2}=UI_{2}$′$=6\\,\\mathrm{V}\\times 2.4\\,\\mathrm{A}=14.4\\,\\mathrm{W}$；<br>答：滑动变阻器$\\mathrm{R_{2}}$消耗的最大功率是$14.4\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了求导体的电阻、电流流过滑动变阻器时电流做的功、滑动变阻器的最大功率，熟练掌握并联电路的特点、功及功率公式、欧姆定律是解题的关键；本题②③的难点是根据题意求出流过滑动变阻器的电流．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图（a）所示的电路中，电源电压为6伏且不变，滑动变阻器$\\mathrm{R_{2}}$标有“$50\\,\\mathrm{\\Omega }$ $3\\,\\mathrm{A}$”字样．闭合电键S后，电流表$\\mathrm{A_{1}}$的示数为0.6安．求：\n①电阻$\\mathrm{R_{1}}$的阻值．\n②将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，某电流表的示数如图（b）所示，10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能$\\mathrm{W_{2}}$．\n③变阻器$\\mathrm{R_{2}}$所消耗的最大功率$\\mathrm{P_{2}}$．\n[图]",
+  "answerText": "分析：（1）已知电阻$\\mathrm{R_{1}}$两端的电压、流过电阻的电流，由欧姆定律可求出电阻阻值；\n（2）两电阻并联接在电源两端，电源电压不变，电阻$\\mathrm{R_{1}}$阻值不变，流过电阻$\\mathrm{R_{1}}$的电流不变，根据图示电流表，求出流过电阻$\\mathrm{R_{2}}$的电流，然后由功的公式$W=UIt$求出滑动变阻器消耗的功率；\n（3）流过滑动变阻器的电流最大时，滑动变阻器功率最大，求出流过滑动变阻器的最大电流，然后由$P=UI$求出滑动变阻器的最大功率．\n解答：解：①电阻$\\mathrm{R_{1}}$的阻值$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n答：电阻$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$．\n②电阻$\\mathrm{R_{1}}$的电压不变，电阻$\\mathrm{R_{1}}$阻值不变，流过电阻$\\mathrm{R_{1}}$的电流不变为$0.6\\,\\mathrm{A}$，\n电流表A测干路电流，大于$\\mathrm{A_{1}}$示数，即大于$0.6\\,\\mathrm{A}$；\n图示电流表量程如果是$0.6\\,\\mathrm{A}$，则电流表示数是$0.2\\,\\mathrm{A}$，小于流过电阻$\\mathrm{R_{1}}$的电流，不符合题意；\n则图示电流表的量程是$3\\,\\mathrm{A}$，示数是$1\\,\\mathrm{A}$，因为$\\mathrm{A_{1}}$的示数是$0.6\\,\\mathrm{A}$，则图示电流表是A，即干路电流$I=1\\,\\mathrm{A}$，\n由并联电路特点知，流过滑动变阻器的电流$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n则电阻$\\mathrm{R_{2}}$在$10\\,\\mathrm{s}$内消耗的功率$W_{2}=UI_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=24\\,\\mathrm{J}$；\n答：10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能是$24\\,\\mathrm{J}$．\n③流过电流表A的最大电流为I′$=3\\,\\mathrm{A}$，则流过滑动变阻器$\\mathrm{R_{2}}$的最大电流$\\mathrm{I_{2}}$′$=I$′-$I_{1}=3.0\\,\\mathrm{A}-0.6\\,\\mathrm{A}=2.4\\,\\mathrm{A}$，2.4，\n滑动变阻器$\\mathrm{R_{2}}$消耗的最大功率$P_{2}=UI_{2}$′$=6\\,\\mathrm{V}\\times 2.4\\,\\mathrm{A}=14.4\\,\\mathrm{W}$；\n答：滑动变阻器$\\mathrm{R_{2}}$消耗的最大功率是$14.4\\,\\mathrm{W}$．\n点评：本题考查了求导体的电阻、电流流过滑动变阻器时电流做的功、滑动变阻器的最大功率，熟练掌握并联电路的特点、功及功率公式、欧姆定律是解题的关键；本题②③的难点是根据题意求出流过滑动变阻器的电流．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976019_ST/images0.png",
+      "local": "images/9e/9e2f9bd523b670fe7b97e691d79c75fd1d754cba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976019_DA/0.png",
+      "local": "images/87/87cfa1a2a433d03800d0c4f0fb52515ee206fc8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976019_DA/1.png",
+      "local": "images/c1/c1f25b4e14243c862d7f86787920e9c18452a137.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 52,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c04dcc4b11bb6c88aa57cf06a2af9a4b",
+  "textHash": "1d06fa137afd2667d985",
+  "crawledAt": "2026-12-11T14:01:33.890Z"
+}

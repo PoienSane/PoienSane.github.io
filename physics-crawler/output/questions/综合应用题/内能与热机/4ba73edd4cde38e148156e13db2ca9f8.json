@@ -1,0 +1,49 @@
+{
+  "id": "4ba73edd4cde38e148156e13db2ca9f8",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年云南省德宏州陇川一中九年级（上）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "云南",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "现代家庭装修中浴室大多用燃气热水器提供热水，小芳家安装了燃气热水器．已知水进入热水器前的温度是$10^\\circ\\mathrm{C}$，洗澡时热水器输出热水的温度设定为$40^\\circ\\mathrm{C}$；水的密度$\\rho _{\\text{水}}=1.0\\times 10^{3}Kg/m^{3}$，水的比热容$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），如果小芳洗一次澡用热水$0.05\\,\\mathrm{m^{3}}$．求：<br>（1）所用热水的质量为多少？<br>（2）水从热水器中吸收多少热量？<br>（3）若天然气完全燃烧释放热量的70%被水吸收，需要消耗多少$m^{3}$的天然气？（天然气的热值$q=4\\times 10^{7}\\,\\mathrm{J/m^{3}}$，气体完全燃烧放出的热量的公式$Q=qV$，式中V表示燃烧气体的体积）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由$m=\\rho V$可以求出热水的质量；",
+  "analysis": "（2）由$Q_{\\text{吸}}=Cm$（$t-t_{}$）可以求出热水吸收的热量；<br>（3）据热水吸收的热量和天然气完全燃烧释放热量的吸收率，可得出天然气释放的热量，再利用$Q=qV$就能计算出天然气的体积．<br><em>解答：</em>解：<br>（1）∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/0.png\">，<br>∴热水的质量：$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.05\\,\\mathrm{m^{3}}=50\\,\\mathrm{kg}$；<br>（2）热水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times$（$40^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）$=6.3\\times 10^{6}\\,\\mathrm{J}$；<br>（3）天然气完全燃烧释放热量：<br>$Q_{\\text{放}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/2.png\">$=9\\times 10^{6}\\,\\mathrm{J}$<br>∵$Q_{\\text{放}}=Vq$，<br>∴需要天然气的体积：<br>V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/4.png\">$=0.225\\,\\mathrm{m^{3}}$．<br>答：（1）热水的质量是$50\\,\\mathrm{kg}$；<br>（2）水从热水器中吸收的热量是$6.3\\times 10^{6}\\,\\mathrm{J}$；<br>（3）需要消耗的天然气是$0.225\\,\\mathrm{m^{3}}$．<br><em>点评：</em>此题是一综合型的题目，涉及的力学、热学，包括密度的计算、热量的计算等，考查学生的综合应用能力及应用物理知识解决实际问题的能力，体现了物理与生活相联系的思想，属于难题．",
+  "answerIsImage": false,
+  "stemText": "现代家庭装修中浴室大多用燃气热水器提供热水，小芳家安装了燃气热水器．已知水进入热水器前的温度是$10^\\circ\\mathrm{C}$，洗澡时热水器输出热水的温度设定为$40^\\circ\\mathrm{C}$；水的密度$\\rho _{\\text{水}}=1.0\\times 10^{3}Kg/m^{3}$，水的比热容$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），如果小芳洗一次澡用热水$0.05\\,\\mathrm{m^{3}}$．求：\n（1）所用热水的质量为多少？\n（2）水从热水器中吸收多少热量？\n（3）若天然气完全燃烧释放热量的70%被水吸收，需要消耗多少$m^{3}$的天然气？（天然气的热值$q=4\\times 10^{7}\\,\\mathrm{J/m^{3}}$，气体完全燃烧放出的热量的公式$Q=qV$，式中V表示燃烧气体的体积）",
+  "answerText": "分析：（1）由$m=\\rho V$可以求出热水的质量； （2）由$Q_{\\text{吸}}=Cm$（$t-t_{}$）可以求出热水吸收的热量；\n（3）据热水吸收的热量和天然气完全燃烧释放热量的吸收率，可得出天然气释放的热量，再利用$Q=qV$就能计算出天然气的体积．\n解答：解：\n（1）∵$\\rho =$[图]，\n∴热水的质量：$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.05\\,\\mathrm{m^{3}}=50\\,\\mathrm{kg}$；\n（2）热水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times$（$40^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）$=6.3\\times 10^{6}\\,\\mathrm{J}$；\n（3）天然气完全燃烧释放热量：\n$Q_{\\text{放}}=$[图]$=$[图]$=9\\times 10^{6}\\,\\mathrm{J}$\n∵$Q_{\\text{放}}=Vq$，\n∴需要天然气的体积：\nV=[图]$=$[图]$=0.225\\,\\mathrm{m^{3}}$．\n答：（1）热水的质量是$50\\,\\mathrm{kg}$；\n（2）水从热水器中吸收的热量是$6.3\\times 10^{6}\\,\\mathrm{J}$；\n（3）需要消耗的天然气是$0.225\\,\\mathrm{m^{3}}$．\n点评：此题是一综合型的题目，涉及的力学、热学，包括密度的计算、热量的计算等，考查学生的综合应用能力及应用物理知识解决实际问题的能力，体现了物理与生活相联系的思想，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/0.png",
+      "local": "images/3f/3fe418a7206b80c5673c2a5d6f9d9cab2d72f56c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/1.png",
+      "local": "images/50/501f8fddcbf5d08d99abf1bdc86714dcd7af21b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/2.png",
+      "local": "images/79/79b0f5ac6377f096b5e3ece6bc53a935b8194cbc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/3.png",
+      "local": "images/4f/4ff4f10d867425811ee21df1262ce7269ef30ae6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182000807703944/SYS201311041820008077039031_DA/4.png",
+      "local": "images/45/45c8bb579dc9883c89658bc6f96cf4db1ae4ff97.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4ba73edd4cde38e148156e13db2ca9f8",
+  "textHash": "7e67c9505ddbd404a2db",
+  "crawledAt": "2026-12-11T13:46:35.638Z"
+}

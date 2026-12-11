@@ -1,0 +1,33 @@
+{
+  "id": "a95bae82af0f006ecdcdc4f6e8b643e5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电与磁",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "6．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201708/162/ed4c11d4.png\">如图所示，小乐用电动玩具中的小型直流电动机来提升重物，当把电动机接入电压U为3伏的电路中，电动机正常工作，测得此时电流表示数是$I_{2}=1.0\\,\\mathrm{A}$，且6秒钟将质量$m=1.2$千克的重物匀速提起1米，不计各种摩擦．（$g=10$牛/千克）求：<br>（1）电动机正常工作时的效率；<br>（2）电动机线圈的电阻r．",
+  "options": [],
+  "answer": "<b>分析</b> （1）利用$W=UIt$求消耗电能（电流做功），利用$W=Gh=mgh$求电动机做的有用功，利用效率公式求电动机正常工作时的效率；<br>（2）电流通过电动机做的额外功等于消耗的电能减去电动机做的有用功，再利用$Q=W_{\\text{额}}=I^{2}rt$求电动机线圈的电阻．</p><p><b>解答</b> 解：<br>（1）消耗电能：<br>$W_{\\text{电}}=UIt=3\\,\\mathrm{V}\\times 1.0\\,\\mathrm{A}\\times 6\\,\\mathrm{s}=18\\,\\mathrm{J}$，<br>电动机做的有用功：<br>$W_{\\text{有用}}=Gh=mgh=1.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 1\\,\\mathrm{m}=12\\,\\mathrm{J}$，<br>电动机正常工作时的效率：<br>$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{电}}}=\\frac{12J}{18J}\\times 100\\%\\approx 66.7\\%$；<br>（2）电流通过电动机做的额外功：<br>$W_{\\text{额}}=W_{\\text{电}}-W_{\\text{有用}}=18\\,\\mathrm{J}-12\\,\\mathrm{J}=6\\,\\mathrm{J}$，<br>由$W_{\\text{额}}=I^{2}rt$得电动机线圈的电阻：<br>r=$\\frac{{W}_{\\text{额}}}{{I}^{2}t}=\\frac{6J}{（1.0A）^{2}×6s}=1\\,\\mathrm{\\Omega }$．<br>答：（1）电动机正常工作时的效率为66.7%；<br>（2）电动机线圈的电阻为$1\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查了电功公式、效率公式、焦耳定律的应用，注意对于电动机电路，在电动机正常工作的情况下，不能运用欧姆定律求电动机线圈的电阻．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "6．[图]如图所示，小乐用电动玩具中的小型直流电动机来提升重物，当把电动机接入电压U为3伏的电路中，电动机正常工作，测得此时电流表示数是$I_{2}=1.0\\,\\mathrm{A}$，且6秒钟将质量$m=1.2$千克的重物匀速提起1米，不计各种摩擦．（$g=10$牛/千克）求：\n（1）电动机正常工作时的效率；\n（2）电动机线圈的电阻r．",
+  "answerText": "分析 （1）利用$W=UIt$求消耗电能（电流做功），利用$W=Gh=mgh$求电动机做的有用功，利用效率公式求电动机正常工作时的效率；\n（2）电流通过电动机做的额外功等于消耗的电能减去电动机做的有用功，再利用$Q=W_{\\text{额}}=I^{2}rt$求电动机线圈的电阻．\n解答 解：\n（1）消耗电能：\n$W_{\\text{电}}=UIt=3\\,\\mathrm{V}\\times 1.0\\,\\mathrm{A}\\times 6\\,\\mathrm{s}=18\\,\\mathrm{J}$，\n电动机做的有用功：\n$W_{\\text{有用}}=Gh=mgh=1.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 1\\,\\mathrm{m}=12\\,\\mathrm{J}$，\n电动机正常工作时的效率：\n$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{电}}}=\\frac{12J}{18J}\\times 100\\%\\approx 66.7\\%$；\n（2）电流通过电动机做的额外功：\n$W_{\\text{额}}=W_{\\text{电}}-W_{\\text{有用}}=18\\,\\mathrm{J}-12\\,\\mathrm{J}=6\\,\\mathrm{J}$，\n由$W_{\\text{额}}=I^{2}rt$得电动机线圈的电阻：\nr=$\\frac{{W}_{\\text{额}}}{{I}^{2}t}=\\frac{6J}{（1.0A）^{2}×6s}=1\\,\\mathrm{\\Omega }$．\n答：（1）电动机正常工作时的效率为66.7%；\n（2）电动机线圈的电阻为$1\\,\\mathrm{\\Omega }$．\n点评 本题考查了电功公式、效率公式、焦耳定律的应用，注意对于电动机电路，在电动机正常工作的情况下，不能运用欧姆定律求电动机线圈的电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201708/162/ed4c11d4.png",
+      "local": "images/d9/d9a97c736d3433fc7dcd93f4312f347f882556c4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a95bae82af0f006ecdcdc4f6e8b643e5",
+  "textHash": "60552be770ab9087835c",
+  "crawledAt": "2026-12-11T14:06:12.271Z"
+}

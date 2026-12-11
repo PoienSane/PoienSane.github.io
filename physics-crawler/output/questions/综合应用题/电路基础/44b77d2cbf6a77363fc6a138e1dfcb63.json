@@ -1,0 +1,73 @@
+{
+  "id": "44b77d2cbf6a77363fc6a138e1dfcb63",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "湖南省中考真题",
+  "year": "",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>投入使用才l7 年的长沙浏阳河大桥由于严重损坏于今年年初被拆除重建。导致大桥损坏的一个重要原因是过往车辆严重超载。新桥建设现已开始，为了能抓拍超载车辆，小明及其物理兴趣小组成员决定为大桥管理者设计一个“汽车超载记录器”来进行监控管理。如图甲为该超载记录器原理图。$R_{x}$为压敏电阻，当车辆驶入被监测路段时，其阻值随它受到的压力变化而变化，变化关系如图乙所示。当电压表示数达到或超过$4\\,\\mathrm{V}$ 时，继电器的衔铁被吸下，工作电路中的照相机就开始工作，抓拍超载车辆。已知电源电压$U=10\\,\\mathrm{V}$ ，电压表量程为0 ～$5\\,\\mathrm{V}$ ，线圈电阻$R_{0}=5$ $\\Omega$，保护电阻$R_{1}=10$ $\\Omega$，问：( 取$g=10\\,\\mathrm{N}$ ／kg) </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/2012082320554296736163.png\"></p><p>(1)若某车的质量为15t，静止时轮胎与路面接触的总面积为$0.3\\,\\mathrm{m^{2}}$，则静止时该车对路面的压强为多少?<br>(2)第(1)问中该车辆过桥时，电压表的示数是多少?<br>(3)该记录器所能记录的过桥车辆的最大质量是多少?</p>",
+  "options": [],
+  "answer": "解：(I) 静止时，$F=G=mg=15$ $\\times 10^{3}\\,\\mathrm{kg}$ $\\times 10\\,\\mathrm{N/kg}=1.5$ $\\times 10^{5}\\,\\mathrm{N}$ <br>则该车埘地面的压强： <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055431533446.png\"><br> (2)因为$F=G=1.5\\times 105\\,\\mathrm{N}$，<br>由图可得：$R_{x}=25\\,\\mathrm{\\Omega }$ <br> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055433104614.png\"><br>串联电路中电流处处相等<br>电压表的示数：<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055434262545.png\"><br> (3)当电压表满偏时即<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055435061017.png\">，此时记录的车辆质量为最大， <br> 电路中电流为<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055436172696.png\"><br>串联电路中电流处处相等 <br> 此时的总电阻<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055437272736.png\"><br>压敏电阻阻值为<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055438382833.png\"> <br>查图可得：<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055439381491.png\"><br> 因为<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055440361804.png\"> <br> 所以<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055441794274.png\"> <br>故该记录器能记录的最大质量是55t。<br> 说明：计算题其他解法只要合理均可给分",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "投入使用才l7 年的长沙浏阳河大桥由于严重损坏于今年年初被拆除重建。导致大桥损坏的一个重要原因是过往车辆严重超载。新桥建设现已开始，为了能抓拍超载车辆，小明及其物理兴趣小组成员决定为大桥管理者设计一个“汽车超载记录器”来进行监控管理。如图甲为该超载记录器原理图。$R_{x}$为压敏电阻，当车辆驶入被监测路段时，其阻值随它受到的压力变化而变化，变化关系如图乙所示。当电压表示数达到或超过$4\\,\\mathrm{V}$ 时，继电器的衔铁被吸下，工作电路中的照相机就开始工作，抓拍超载车辆。已知电源电压$U=10\\,\\mathrm{V}$ ，电压表量程为0 ～$5\\,\\mathrm{V}$ ，线圈电阻$R_{0}=5$ $\\Omega$，保护电阻$R_{1}=10$ $\\Omega$，问：( 取$g=10\\,\\mathrm{N}$ ／kg) \n [图]\n(1)若某车的质量为15t，静止时轮胎与路面接触的总面积为$0.3\\,\\mathrm{m^{2}}$，则静止时该车对路面的压强为多少?\n(2)第(1)问中该车辆过桥时，电压表的示数是多少?\n(3)该记录器所能记录的过桥车辆的最大质量是多少?",
+  "answerText": "解：(I) 静止时，$F=G=mg=15$ $\\times 10^{3}\\,\\mathrm{kg}$ $\\times 10\\,\\mathrm{N/kg}=1.5$ $\\times 10^{5}\\,\\mathrm{N}$ \n则该车埘地面的压强： [图]\n (2)因为$F=G=1.5\\times 105\\,\\mathrm{N}$，\n由图可得：$R_{x}=25\\,\\mathrm{\\Omega }$ \n [图]\n串联电路中电流处处相等\n电压表的示数：[图]\n (3)当电压表满偏时即[图]，此时记录的车辆质量为最大， \n 电路中电流为[图]\n串联电路中电流处处相等 \n 此时的总电阻[图]\n压敏电阻阻值为[图] \n查图可得：[图]\n 因为[图] \n 所以[图] \n故该记录器能记录的最大质量是55t。\n 说明：计算题其他解法只要合理均可给分",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/2012082320554296736163.png",
+      "local": "images/0d/0db03a831528b752aaa92e60edec85fbf93d3864.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055431533446.png",
+      "local": "images/e7/e7aa2b6c1086d6f02c6b170eb6a6e3fa53358f71.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055433104614.png",
+      "local": "images/17/1779a4e17dbef3b5635a397634441994f5a04266.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055434262545.png",
+      "local": "images/a8/a867abf22df9aa7c0d0259a20008bab723fa737f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055435061017.png",
+      "local": "images/a0/a020dd0eb5f4b6ca64254935fa92578109908a63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055436172696.png",
+      "local": "images/c9/c935eb73f33a35aef27403f3c39cffba043fee35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055437272736.png",
+      "local": "images/9f/9fb1dd25310af6e5f6dcd0ff0fa6373028cc6498.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055438382833.png",
+      "local": "images/45/459afd9ce9656af27dfc5f1e0ace5cb87a0f1ff6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055439381491.png",
+      "local": "images/be/bed13ddf9d3bbfce04c76d1122ec16ec71bbd758.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055440361804.png",
+      "local": "images/c0/c0ae4663596a9df0ef8fb899cea80495590d4f05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120823/201208232055441794274.png",
+      "local": "images/5b/5babe4690fa69b0522cc6bf0e544896529047caf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_44b77d2cbf6a77363fc6a138e1dfcb63",
+  "textHash": "cbff8ad5ddc0559b8cd9",
+  "crawledAt": "2026-12-11T13:52:36.317Z"
+}

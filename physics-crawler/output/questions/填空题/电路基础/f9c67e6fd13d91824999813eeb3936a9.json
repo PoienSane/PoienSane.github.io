@@ -1,0 +1,41 @@
+{
+  "id": "f9c67e6fd13d91824999813eeb3936a9",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年湖北省孝感市应城市郑家中学八年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在图所示的电路中，电源电压为$3\\,\\mathrm{V}$．闭合开关S，电流表①的示数为$1.2\\,\\mathrm{A}$，电流表②的示数为$0.3\\,\\mathrm{A}$，则通过$\\mathrm{R_{1}}$的电流是<u> </u>A，$\\mathrm{R_{2}}$的阻值是<u> </u>$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614012_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由图可知两电阻并联，$\\mathrm{A_{2}}$测量流过$\\mathrm{R_{2}}$的电流，$\\mathrm{A_{1}}$测量干路电流，则由并联电路的电流规律可得出通过$\\mathrm{R_{1}}$的电流；由欧姆定律可求得$\\mathrm{R_{2}}$的阻值．<br><em>解答：</em>解：由图及已知可得：干路电流$I=1.2\\,\\mathrm{A}$，通过$\\mathrm{R_{2}}$的电流$I_{2}=0.3\\,\\mathrm{A}$，则由并联电路的电流规律可得：<br>通过$\\mathrm{I_{1}}$的电流$I_{1}=I-I_{2}=1.2\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.9\\,\\mathrm{A}$；<br>由欧姆定律可得：<br>$\\mathrm{R_{2}}$的阻值$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614012_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614012_DA/1.png\">$=10\\,\\mathrm{\\Omega }$；<br>故答案为：0.9，10．<br><em>点评：</em>本题考查欧姆定律及并联电路的电流规律，要明确电流表在电路中的作用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图所示的电路中，电源电压为$3\\,\\mathrm{V}$．闭合开关S，电流表①的示数为$1.2\\,\\mathrm{A}$，电流表②的示数为$0.3\\,\\mathrm{A}$，则通过$\\mathrm{R_{1}}$的电流是 A，$\\mathrm{R_{2}}$的阻值是 $\\Omega$．\n[图]",
+  "answerText": "分析：由图可知两电阻并联，$\\mathrm{A_{2}}$测量流过$\\mathrm{R_{2}}$的电流，$\\mathrm{A_{1}}$测量干路电流，则由并联电路的电流规律可得出通过$\\mathrm{R_{1}}$的电流；由欧姆定律可求得$\\mathrm{R_{2}}$的阻值．\n解答：解：由图及已知可得：干路电流$I=1.2\\,\\mathrm{A}$，通过$\\mathrm{R_{2}}$的电流$I_{2}=0.3\\,\\mathrm{A}$，则由并联电路的电流规律可得：\n通过$\\mathrm{I_{1}}$的电流$I_{1}=I-I_{2}=1.2\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.9\\,\\mathrm{A}$；\n由欧姆定律可得：\n$\\mathrm{R_{2}}$的阻值$R_{2}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n故答案为：0.9，10．\n点评：本题考查欧姆定律及并联电路的电流规律，要明确电流表在电路中的作用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614012_ST/images0.png",
+      "local": "images/80/8048352d839fe6ef145f84d3f7d53d51ec33fbb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614012_DA/0.png",
+      "local": "images/24/242be4f6e94184e01884b66853c3e85b7e3077b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614012_DA/1.png",
+      "local": "images/f0/f0bc565bd487b36f96ebc63dc76fbd525460267b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f9c67e6fd13d91824999813eeb3936a9",
+  "textHash": "2948d79d568b7d17f154",
+  "crawledAt": "2026-12-11T14:01:00.446Z"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "eb7cbd407bc14c2734cb8ea63e9cba57",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年上海市松江区中考物理一模试卷（解析版）",
+  "year": "2013",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图9所示的电路中，电源电压不变．电阻$\\mathrm{R_{1}}$的阻值20欧，滑动变阻器$\\mathrm{R_{2}}$上标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，电流表A的示数为0.4安，电压表V的示数为10伏．求：<br>（1）电阻$\\mathrm{R_{2}}$连入电路的阻值；<br>（2）电源电压U；<br>（3）现有三个定值电阻，分别为A（40欧）、B（10欧）、C（4欧），请从中选择一个来替换电阻$\\mathrm{R_{1}}$，并选择合适的电表量程．要求：在移动变阻器滑片P的过程中，不更换电表量程，两电表的指针能达到满刻度处，且电路能正常工作．<br>①请选择电表使用的量程：电流表量程______安，电压表量程______伏；<br>②应选用电阻______（选填字母）代替电阻$\\mathrm{R_{1}}$；<br>③满足上述要求时，变阻器$\\mathrm{R_{2}}$连入电路的阻值范围．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻串联，电压表测滑动变阻器两端电压，电流表测电路电流；<br>（1）已知电压与电流，由欧姆定律可以求出滑动变阻器接入电路的阻值；<br>（2）由欧姆定律求出电阻$\\mathrm{R_{1}}$两端电压，由串联电路特点求出电源电压．<br>（3）①先根据题意确定两电表的量程，再分析当分析三电阻接在电路中时的电流及电压范围可得出应选择的电阻；<br>②根据电流表和电压表允许通过的最大值，分别利用欧姆定律求得对应的滑动变阻器的阻值，则范围可求．<br><em>解答：</em>解：（1）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/0.png\">，<br>∴滑动变阻器接入电路的阻值：<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/2.png\">$=25\\,\\mathrm{\\Omega }$；<br>（2）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/3.png\">，<br>∴电阻$\\mathrm{R_{1}}$两端电压$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$，<br>电源电压$U=U_{1}+U_{2}=8\\,\\mathrm{V}+10\\,\\mathrm{V}=18\\,\\mathrm{V}$；<br>（3）①②在移动变阻器滑片P的过程中，不更换电表量程，两电表的指针能达到满刻度处，<br>由于电源电压是$18\\,\\mathrm{V}$，因此电压表可选0～$15\\,\\mathrm{V}$量程；<br>若电阻选C：$4\\,\\mathrm{\\Omega }$时，电路最大电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/5.png\">$=4.5\\,\\mathrm{A}$＞$3\\,\\mathrm{A}$，因此不能选电阻C；<br>若选电阻A：$40\\,\\mathrm{\\Omega }$，电路最大电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/7.png\">$=0.45\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，<br>电流表不能达到最大值，故电阻不能选A，电阻只能选B：$10\\,\\mathrm{\\Omega }$；<br>电阻选B：$10\\,\\mathrm{\\Omega }$，电路最大电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/9.png\">$=1.8\\,\\mathrm{A}$＜$3\\,\\mathrm{A}$，则电流表应选0～$0.6\\,\\mathrm{A}$量程；<br>③∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/10.png\">，<br>∴电流最大时，即电路最小电阻：<br>$R_{\\text{最小}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/12.png\">$=30\\,\\mathrm{\\Omega }$，<br>$R_{\\text{2最小}}=R-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$；<br>电压表示数最大时，$U_{1}=U-U_{\\text{2最大}}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>此时电路电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/14.png\">$=0.3\\,\\mathrm{A}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/15.png\">，<br>∴滑动变阻器最大阻值：<br>$R_{\\text{2最大}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/16.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/17.png\">$=50\\,\\mathrm{\\Omega }$，<br>因此滑动变阻器R2接入电路的阻值范围是$20\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$；<br>答：（1）电阻$\\mathrm{R_{2}}$连入电路的阻值是$25\\,\\mathrm{\\Omega }$；<br>（2）电源电压是$18\\,\\mathrm{V}$；<br>（3）①0～0.6；0～15；②B；③滑动变阻器R2接入电路的阻值范围是$20\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题综合了欧姆定律、功率的计算及电压表电流表的使用等，单纯的知识点的应用上难度不大，但对学生分析能力及审题能力有较高要求，在平常学习中要注意培养认真审题的能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图9所示的电路中，电源电压不变．电阻$\\mathrm{R_{1}}$的阻值20欧，滑动变阻器$\\mathrm{R_{2}}$上标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，电流表A的示数为0.4安，电压表V的示数为10伏．求：\n（1）电阻$\\mathrm{R_{2}}$连入电路的阻值；\n（2）电源电压U；\n（3）现有三个定值电阻，分别为A（40欧）、B（10欧）、C（4欧），请从中选择一个来替换电阻$\\mathrm{R_{1}}$，并选择合适的电表量程．要求：在移动变阻器滑片P的过程中，不更换电表量程，两电表的指针能达到满刻度处，且电路能正常工作．\n①请选择电表使用的量程：电流表量程______安，电压表量程______伏；\n②应选用电阻______（选填字母）代替电阻$\\mathrm{R_{1}}$；\n③满足上述要求时，变阻器$\\mathrm{R_{2}}$连入电路的阻值范围．\n[图]",
+  "answerText": "分析：由电路图可知，两电阻串联，电压表测滑动变阻器两端电压，电流表测电路电流；\n（1）已知电压与电流，由欧姆定律可以求出滑动变阻器接入电路的阻值；\n（2）由欧姆定律求出电阻$\\mathrm{R_{1}}$两端电压，由串联电路特点求出电源电压．\n（3）①先根据题意确定两电表的量程，再分析当分析三电阻接在电路中时的电流及电压范围可得出应选择的电阻；\n②根据电流表和电压表允许通过的最大值，分别利用欧姆定律求得对应的滑动变阻器的阻值，则范围可求．\n解答：解：（1）∵I=[图]，\n∴滑动变阻器接入电路的阻值：\n$R_{2}=$[图]$=$[图]$=25\\,\\mathrm{\\Omega }$；\n（2）∵I=[图]，\n∴电阻$\\mathrm{R_{1}}$两端电压$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$，\n电源电压$U=U_{1}+U_{2}=8\\,\\mathrm{V}+10\\,\\mathrm{V}=18\\,\\mathrm{V}$；\n（3）①②在移动变阻器滑片P的过程中，不更换电表量程，两电表的指针能达到满刻度处，\n由于电源电压是$18\\,\\mathrm{V}$，因此电压表可选0～$15\\,\\mathrm{V}$量程；\n若电阻选C：$4\\,\\mathrm{\\Omega }$时，电路最大电流I=[图]$=$[图]$=4.5\\,\\mathrm{A}$＞$3\\,\\mathrm{A}$，因此不能选电阻C；\n若选电阻A：$40\\,\\mathrm{\\Omega }$，电路最大电流I=[图]$=$[图]$=0.45\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，\n电流表不能达到最大值，故电阻不能选A，电阻只能选B：$10\\,\\mathrm{\\Omega }$；\n电阻选B：$10\\,\\mathrm{\\Omega }$，电路最大电流I=[图]$=$[图]$=1.8\\,\\mathrm{A}$＜$3\\,\\mathrm{A}$，则电流表应选0～$0.6\\,\\mathrm{A}$量程；\n③∵I=[图]，\n∴电流最大时，即电路最小电阻：\n$R_{\\text{最小}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$，\n$R_{\\text{2最小}}=R-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$；\n电压表示数最大时，$U_{1}=U-U_{\\text{2最大}}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n此时电路电流I=[图]$=$[图]$=0.3\\,\\mathrm{A}$，\n∵I=[图]，\n∴滑动变阻器最大阻值：\n$R_{\\text{2最大}}=$[图]$=$[图]$=50\\,\\mathrm{\\Omega }$，\n因此滑动变阻器R2接入电路的阻值范围是$20\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$；\n答：（1）电阻$\\mathrm{R_{2}}$连入电路的阻值是$25\\,\\mathrm{\\Omega }$；\n（2）电源电压是$18\\,\\mathrm{V}$；\n（3）①0～0.6；0～15；②B；③滑动变阻器R2接入电路的阻值范围是$20\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$．\n点评：本题综合了欧姆定律、功率的计算及电压表电流表的使用等，单纯的知识点的应用上难度不大，但对学生分析能力及审题能力有较高要求，在平常学习中要注意培养认真审题的能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_ST/images0.png",
+      "local": "images/41/417a35cc6447e180d9ce7d9b5093d9f1fe1c3087.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/0.png",
+      "local": "images/cf/cffb04fb705c31eb694546558da1d90675d22055.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/1.png",
+      "local": "images/5f/5faa4229fcbebb45fb38638adeb723a5d93369b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/2.png",
+      "local": "images/af/af9a048dcc6ceec65dd545a29091f864e996328f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/3.png",
+      "local": "images/d8/d81f9e2de5ae5d5800383c0bf5df3e0661b461a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/4.png",
+      "local": "images/a2/a27088ceaf1ee918b01469ca93bad5081d076f8a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/5.png",
+      "local": "images/fe/fe457174655bcb990de908a23b78f36fc0b8b584.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/6.png",
+      "local": "images/9e/9ec9415edcec53da15d13870f53887de856e6577.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/7.png",
+      "local": "images/5c/5c489ac223f4c659d6ad1fd24cc8f9ddb4a01cb6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/8.png",
+      "local": "images/f6/f67f0b812bb2630de743aadc307ef1a70ddaba38.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/9.png",
+      "local": "images/fa/fa835553613079fbed8ec51ca735461713cd818c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/10.png",
+      "local": "images/57/57286756f7619ca7b15853cb8c12e94b2d41b1de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/11.png",
+      "local": "images/40/408205c8e022875693df016a892280ab5669c3df.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/12.png",
+      "local": "images/b2/b22f9fe567a70c75f4040eaf4c58178fbaa55b62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/13.png",
+      "local": "images/01/01c34f88e1442cca2b8a2bed8ae066825a56da35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/14.png",
+      "local": "images/c5/c5e7379dcbdda91d8eb7b029ca617da6953f16f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/15.png",
+      "local": "images/85/8545d90e0d67cc6f94ba7c5e41f2f1f1c2b5aad3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/16.png",
+      "local": "images/9f/9fbc8bf52d8020e86ec4eec7d1ae54aaf37878f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455021_DA/17.png",
+      "local": "images/20/208edb2ad10652317196b36300ab6953a39a46ab.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eb7cbd407bc14c2734cb8ea63e9cba57",
+  "textHash": "d59c0ea8fd89d0ac39d2",
+  "crawledAt": "2026-12-11T13:44:41.128Z"
+}

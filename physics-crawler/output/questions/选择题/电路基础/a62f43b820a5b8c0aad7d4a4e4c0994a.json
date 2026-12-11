@@ -1,0 +1,45 @@
+{
+  "id": "a62f43b820a5b8c0aad7d4a4e4c0994a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年浙江省金华市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某同学想用一只“$1.5\\,\\mathrm{V}$、$0.3\\,\\mathrm{A}$”的小灯泡制作一个简易手电筒，采用电压为$6\\,\\mathrm{V}$的蓄电池作电源．为了保证灯泡在使用时不至于因为电压太大而烧毁，该同学从实验室里找到了一捆标有“$1\\,\\mathrm{\\Omega /cm}$”的电阻线．该同学应如何利用这捆电阻线才能保证小灯泡正常发光（ ）<br>A．应并联一段$20\\,\\mathrm{cm}$长的电阻线<br>B．应串联一段$20\\,\\mathrm{cm}$长的电阻线<br>C．应并联一段$15\\,\\mathrm{cm}$长的电阻线<br>D．应串联一段$15\\,\\mathrm{cm}$长的电阻线",
+  "options": [],
+  "answer": "<em>分析：</em>要使灯正常发光，必须串联一个电阻分担$6\\,\\mathrm{V}-1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$的电压（$U_{2}=4.5\\,\\mathrm{V}$），此时电路中的电流可由铭牌求出，根据欧姆定律再求$\\mathrm{R_{2}}$，需要电阻线的长度．<br><em>解答：</em>解：由题知：$U_{2}=U-U_{1}=6\\,\\mathrm{V}-1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$<br>∵灯正常发光<br>∴$I=0.3\\,\\mathrm{A}$<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/0.png\"><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/1.png\"><br>故选D．<br><em>点评：</em>（1）若实际电压大于用电器的额定电压，就需要串联一个电阻去分担该用电器不能分担的电压；<br>（2）求$\\mathrm{R_{2}}$有多种方法：①求$\\mathrm{U_{2}}$、I，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/2.png\">；②知道U，求I，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/3.png\">，$R_{2}=R-R_{1}$；③求$\\mathrm{U_{2}}$，利用分压关系求$\\mathrm{R_{2}}$",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某同学想用一只“$1.5\\,\\mathrm{V}$、$0.3\\,\\mathrm{A}$”的小灯泡制作一个简易手电筒，采用电压为$6\\,\\mathrm{V}$的蓄电池作电源．为了保证灯泡在使用时不至于因为电压太大而烧毁，该同学从实验室里找到了一捆标有“$1\\,\\mathrm{\\Omega /cm}$”的电阻线．该同学应如何利用这捆电阻线才能保证小灯泡正常发光（ ）\nA．应并联一段$20\\,\\mathrm{cm}$长的电阻线\nB．应串联一段$20\\,\\mathrm{cm}$长的电阻线\nC．应并联一段$15\\,\\mathrm{cm}$长的电阻线\nD．应串联一段$15\\,\\mathrm{cm}$长的电阻线",
+  "answerText": "分析：要使灯正常发光，必须串联一个电阻分担$6\\,\\mathrm{V}-1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$的电压（$U_{2}=4.5\\,\\mathrm{V}$），此时电路中的电流可由铭牌求出，根据欧姆定律再求$\\mathrm{R_{2}}$，需要电阻线的长度．\n解答：解：由题知：$U_{2}=U-U_{1}=6\\,\\mathrm{V}-1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$\n∵灯正常发光\n∴$I=0.3\\,\\mathrm{A}$\n[图]\n[图]\n故选D．\n点评：（1）若实际电压大于用电器的额定电压，就需要串联一个电阻去分担该用电器不能分担的电压；\n（2）求$\\mathrm{R_{2}}$有多种方法：①求$\\mathrm{U_{2}}$、I，[图]；②知道U，求I，[图]，$R_{2}=R-R_{1}$；③求$\\mathrm{U_{2}}$，利用分压关系求$\\mathrm{R_{2}}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/0.png",
+      "local": "images/f2/f279ad574d58750c19eaeccc2edf122d2a7045ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/1.png",
+      "local": "images/70/707a659dc134b68be63e28c3b60403280887eef8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/2.png",
+      "local": "images/64/64a53bac8c7a14915cbd86f0458f06b7e51cc33b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580834251621/SYS201310231058083425162005_DA/3.png",
+      "local": "images/b1/b1e993c9e2e4d9618fa840ec860db91d81825152.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a62f43b820a5b8c0aad7d4a4e4c0994a",
+  "textHash": "f1135e8350b0ea8b71a5",
+  "crawledAt": "2026-12-11T13:47:22.854Z"
+}

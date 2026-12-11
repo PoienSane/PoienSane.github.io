@@ -1,0 +1,16 @@
+{
+  "targetTotal": 6000,
+  "minPerType": 500,
+  "maxPerType": 1800,
+  "concurrency": 5,
+  "scanConcurrency": 3,
+  "imageConcurrency": 6,
+  "delayMs": 150,
+  "famousFirstPages": 1500,
+  "maxScanPages": 30000,
+  "requestTimeoutMs": 25000,
+  "downloadImages": true,
+  "port": 8765,
+  "openBrowser": true,
+  "outputDir": "output"
+}

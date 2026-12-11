@@ -1,0 +1,49 @@
+{
+  "id": "87ab8b6707feb5f1553905be07bd2e69",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年四川省泸州市中考物理样卷（B卷）（解析版）",
+  "year": "2008",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "为了测量一个未知电阻的阻值，小明所在的实验小组设计了图甲所示的电路图，并按电路图甲将实验器材连接成如图乙所示的实验电路． 同小组的小亮在检查时认为，实验电路上有一根导线连接错了，建议小明改接．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_ST/images0.png\"><br>（1）请你在接错的那根线上打“$\\times$”；<br>（2）小明将电路改接正确后，合上开关，调节变阻器的滑片到某位置时，电压表和电流表的指针如图丙所示，则该电阻的阻值为______$\\Omega$．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）伏安法测电阻时，电压表应与待测电阻并联，据此分析电路，然后答题．<br>（2）由图丙所示电表确定电表量程与分度值，读出电表示数，然后由欧姆定律求出电阻阻值．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/images0.png\">解：（1）由图乙所示电路图可知，电压表并联在待测电阻与滑动变阻器串联电路两端，电压表连接错误，如图所示．<br>（2）由图乙所示电压表可知，电压表量程是0～$3\\,\\mathrm{V}$量程，分度值是$0.1\\,\\mathrm{V}$，电压表示数是$1.8\\,\\mathrm{V}$；由图示电流表可知，电流表量程是0～$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，电流表示数是$0.24\\,\\mathrm{A}$；<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/0.png\">，<br>∴电阻阻值R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/2.png\">$=7.5\\,\\mathrm{\\Omega }$．<br>故答案为：（1）如图所示；（2）7.5．<br><em>点评：</em>本题考查了查找电路连接错误、电表读数、求电阻等问题，对电表读数时，要先确定电表量程与分度值，然后再读数，读数时视线要与电表刻度线垂直．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为了测量一个未知电阻的阻值，小明所在的实验小组设计了图甲所示的电路图，并按电路图甲将实验器材连接成如图乙所示的实验电路． 同小组的小亮在检查时认为，实验电路上有一根导线连接错了，建议小明改接．[图]\n（1）请你在接错的那根线上打“$\\times$”；\n（2）小明将电路改接正确后，合上开关，调节变阻器的滑片到某位置时，电压表和电流表的指针如图丙所示，则该电阻的阻值为______$\\Omega$．",
+  "answerText": "分析：（1）伏安法测电阻时，电压表应与待测电阻并联，据此分析电路，然后答题．\n（2）由图丙所示电表确定电表量程与分度值，读出电表示数，然后由欧姆定律求出电阻阻值．\n解答：[图]解：（1）由图乙所示电路图可知，电压表并联在待测电阻与滑动变阻器串联电路两端，电压表连接错误，如图所示．\n（2）由图乙所示电压表可知，电压表量程是0～$3\\,\\mathrm{V}$量程，分度值是$0.1\\,\\mathrm{V}$，电压表示数是$1.8\\,\\mathrm{V}$；由图示电流表可知，电流表量程是0～$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，电流表示数是$0.24\\,\\mathrm{A}$；\n∵I=[图]，\n∴电阻阻值R=[图]$=$[图]$=7.5\\,\\mathrm{\\Omega }$．\n故答案为：（1）如图所示；（2）7.5．\n点评：本题考查了查找电路连接错误、电表读数、求电阻等问题，对电表读数时，要先确定电表量程与分度值，然后再读数，读数时视线要与电表刻度线垂直．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_ST/images0.png",
+      "local": "images/32/3245897b26f11a5fffa22ce7240ff4a7a0b740bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/images0.png",
+      "local": "images/cd/cdca947983cac91b35670d0515ed439060df96bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/0.png",
+      "local": "images/2d/2db94597e4feb003a12b81c206d376a617bb4ab7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/1.png",
+      "local": "images/04/044a766b4eeeeffd5a8bdf83d2fd7e770439bfb2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260007_DA/2.png",
+      "local": "images/3f/3f39e1a516a755aa9a013876969e30216879a8c8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_87ab8b6707feb5f1553905be07bd2e69",
+  "textHash": "1d24dca47eb69e77708f",
+  "crawledAt": "2026-12-11T13:55:18.287Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "68c4483112a56709bfb1c5aa0578486f",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201207/48/cb6fcff3.png\">（2012?徐州）如图所示的电路中，$\\mathrm{R_{0}}$为定值电阻，R为滑动变阻器．当滑动变阻器两端电压为$4\\,\\mathrm{V}$时，通过的电流为$0.2\\,\\mathrm{A}$，此时滑动变阻器接入电路的阻值是多大？改变滑动变阻器接入电路的阻值，当电流为$0.5\\,\\mathrm{A}$时，滑动变阻器消耗的功率为$0.5\\,\\mathrm{W}$，则定值电阻$\\mathrm{R_{0}}$的阻值是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，定值电阻与滑动变阻器串联，已知滑动变阻器两端的电压和通过的电流，根据欧姆定律求出此时接入电路的阻值，利用串联电路的电压特点和欧姆定律表示出电源的电压；<br>（2）改变滑动变阻器接入电路的阻值后，根据U=<table><tbody><tr><td>P</td></tr><tr><td>I</td></tr></tbody></table>得出此时滑动变阻器两端的电压，根据串联电路的电压特点和欧姆定律表示出电源的电压，利用电源的电压不变建立等式，即可求出定值电阻的阻值．</p><p><em>解答：</em>解：（1）当滑动变阻器两端电压为$4\\,\\mathrm{V}$时，滑动变阻器接入电路的电阻：<br>R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$；<br>电源的电压：<br>$U=I\\times R_{0}+U_{\\text{滑}}=0.2\\,\\mathrm{A}\\times R_{0}+4\\,\\mathrm{V}$；<br>（2）改变滑动变阻器接入电路的阻值后，滑动变阻器两端的电压：<br>$U_{\\text{滑}}$′$=$<table><tbody><tr><td>P滑</td></tr><tr><td>I′</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.5\\,\\mathrm{W}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=1\\,\\mathrm{V}$，<br>电源的电压：<br>$U=I$′$R_{0}+U_{\\text{滑}}$′$=0.5\\,\\mathrm{A}\\times R_{0}+1\\,\\mathrm{V}$，<br>∵电源的电压不变，<br>∴$0.2\\,\\mathrm{A}\\times R_{0}+4\\,\\mathrm{V}=0.5\\,\\mathrm{A}\\times R_{0}+1\\,\\mathrm{V}$<br>解得：$R_{0}=10\\,\\mathrm{\\Omega }$．<br>答：当滑动变阻器两端电压为$4\\,\\mathrm{V}$时接入电路的阻值是$20\\,\\mathrm{\\Omega }$，定值电阻$\\mathrm{R_{0}}$的阻值是$10\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是会根据电源的电压不变建立等式进行解答．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?徐州）如图所示的电路中，$\\mathrm{R_{0}}$为定值电阻，R为滑动变阻器．当滑动变阻器两端电压为$4\\,\\mathrm{V}$时，通过的电流为$0.2\\,\\mathrm{A}$，此时滑动变阻器接入电路的阻值是多大？改变滑动变阻器接入电路的阻值，当电流为$0.5\\,\\mathrm{A}$时，滑动变阻器消耗的功率为$0.5\\,\\mathrm{W}$，则定值电阻$\\mathrm{R_{0}}$的阻值是多大？",
+  "answerText": "分析：（1）由电路图可知，定值电阻与滑动变阻器串联，已知滑动变阻器两端的电压和通过的电流，根据欧姆定律求出此时接入电路的阻值，利用串联电路的电压特点和欧姆定律表示出电源的电压；\n（2）改变滑动变阻器接入电路的阻值后，根据U=P | \nI | \n得出此时滑动变阻器两端的电压，根据串联电路的电压特点和欧姆定律表示出电源的电压，利用电源的电压不变建立等式，即可求出定值电阻的阻值．\n解答：解：（1）当滑动变阻器两端电压为$4\\,\\mathrm{V}$时，滑动变阻器接入电路的电阻：\nR=U | \nI | \n$=$$4\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$；\n电源的电压：\n$U=I\\times R_{0}+U_{\\text{滑}}=0.2\\,\\mathrm{A}\\times R_{0}+4\\,\\mathrm{V}$；\n（2）改变滑动变阻器接入电路的阻值后，滑动变阻器两端的电压：\n$U_{\\text{滑}}$′$=$P滑 | \nI′ | \n$=$$0.5\\,\\mathrm{W}$ | \n$0.5\\,\\mathrm{A}$ | \n$=1\\,\\mathrm{V}$，\n电源的电压：\n$U=I$′$R_{0}+U_{\\text{滑}}$′$=0.5\\,\\mathrm{A}\\times R_{0}+1\\,\\mathrm{V}$，\n∵电源的电压不变，\n∴$0.2\\,\\mathrm{A}\\times R_{0}+4\\,\\mathrm{V}=0.5\\,\\mathrm{A}\\times R_{0}+1\\,\\mathrm{V}$\n解得：$R_{0}=10\\,\\mathrm{\\Omega }$．\n答：当滑动变阻器两端电压为$4\\,\\mathrm{V}$时接入电路的阻值是$20\\,\\mathrm{\\Omega }$，定值电阻$\\mathrm{R_{0}}$的阻值是$10\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是会根据电源的电压不变建立等式进行解答．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201207/48/cb6fcff3.png",
+      "local": "images/bd/bd368cb0b5f18c18a1a7112856328fd1384a8f0a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_68c4483112a56709bfb1c5aa0578486f",
+  "textHash": "b7c0f47a4aac24cabefb",
+  "crawledAt": "2026-12-11T14:06:31.482Z"
+}

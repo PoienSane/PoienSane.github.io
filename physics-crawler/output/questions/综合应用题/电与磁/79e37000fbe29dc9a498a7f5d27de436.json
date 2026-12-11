@@ -1,0 +1,33 @@
+{
+  "id": "79e37000fbe29dc9a498a7f5d27de436",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电与磁",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201107/29/77425c6a.png\">图是一电动机通过动滑轮提升重物的装置示意图．假设电源电压$380\\,\\mathrm{V}$保持不变，电动机线圈电阻为$1\\,\\mathrm{\\Omega }$，不考虑电动机各处摩擦．当电动机将$540\\,\\mathrm{kg}$重物匀速提升$16\\,\\mathrm{m}$的过程中，电路中的电流为$20\\,\\mathrm{A}$，动滑轮的机械效率为80%（$g=10\\,\\mathrm{N/kg}$）．则：<br>（1）电动机所施加的拉力F做的功是多少？<br>（2）电动机所施加的拉力F是多少？<br>（3）电动机线圈电阻的发热功率是多少？<br>（4）试从能量转化和守恒的角度，求电动机提升重物所用的时间．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用$W=Gh$求拉力做的有用功，知道动滑轮的效率，利用效率公式求拉力做的功（总功）；<br>（2）求出了拉力做的功，再求出拉力移动的距离，利用$W=Fs$求拉力的大小；<br>（3）知道电路中的电流和电动机线圈电阻，利用$P=I^{2}R$求电动机线圈电阻的发热功率；<br>（4）因能量守恒，电动机的输出功率等于拉力做功功率加上电动机发热功率，据此求出电动机的拉力做功的功率，再根据P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>求所用时间．</p><p><em>解答：</em>解：（1）拉力做的有用功：<br>$W_{\\text{有用}}=Gh=mgh=540\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 16\\,\\mathrm{m}=8.64\\times 10^{4}\\,\\mathrm{J}$，<br>∵$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%$，<br>∴拉力所做的功（总功）：<br>$W_{\\text{总}}=$<table><tbody><tr><td>W有用</td></tr><tr><td>$\\eta$</td></tr></tbody></table>$=$<table><tbody><tr><td>$8.64\\times 104\\,\\mathrm{J}$</td></tr><tr><td>80%</td></tr></tbody></table>$=1.08\\times 10^{5}\\,\\mathrm{J}$；<br>（2）由图知，$n=2$，<br>拉力移动的距离：<br>$s=2\\,\\mathrm{h}=2\\times 16\\,\\mathrm{m}=32\\,\\mathrm{m}$，<br>∵$W_{\\text{总}}=Fs$，<br>∴拉力大小：<br>F=<table><tbody><tr><td>W总</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.08\\times 105\\,\\mathrm{J}$</td></tr><tr><td>$32\\,\\mathrm{m}$</td></tr></tbody></table>$=3375\\,\\mathrm{N}$；<br>（3）电动机线圈电阻的发热功率：<br>$P_{\\text{热}}=I^{2}R=$（$20\\,\\mathrm{A}$）$^{2}\\times 1\\,\\mathrm{\\Omega }=400\\,\\mathrm{W}$，<br>（4）因能量守恒，电动机的拉力做功的功率为：<br>$P=P_{\\text{总}}-P_{\\text{热}}=20\\,\\mathrm{A}\\times 380\\,\\mathrm{V}-400\\,\\mathrm{W}=7.2\\times 10^{3}\\,\\mathrm{W}$，<br>∵P=<table><tbody><tr><td>W总</td></tr><tr><td>t</td></tr></tbody></table>，<br>∴电动机提升货物所用的时间：<br>t=<table><tbody><tr><td>W总</td></tr><tr><td>P</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.08\\times 105\\,\\mathrm{J}$</td></tr><tr><td>$7.2\\times 103\\,\\mathrm{W}$</td></tr></tbody></table>$=15\\,\\mathrm{s}$．<br>答：（1）电动机所施加的拉力F做的功是$1.08\\times 10^{5}\\,\\mathrm{J}$；<br>（2）电动机所施加的拉力F是$3375\\,\\mathrm{N}$；<br>（3）电动机线圈电阻的发热功率是$400\\,\\mathrm{W}$；<br>（4）电动机提升重物所用的时间为$15\\,\\mathrm{s}$．</p><p><em>点评：</em>本题是关于力学和电学的综合计算题，特别是要知道电动机不是纯电阻用电器，电流做功消耗的电能大部分转化为机械能、少部分转化为内能（发热）．本题知识点多、公式多，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]图是一电动机通过动滑轮提升重物的装置示意图．假设电源电压$380\\,\\mathrm{V}$保持不变，电动机线圈电阻为$1\\,\\mathrm{\\Omega }$，不考虑电动机各处摩擦．当电动机将$540\\,\\mathrm{kg}$重物匀速提升$16\\,\\mathrm{m}$的过程中，电路中的电流为$20\\,\\mathrm{A}$，动滑轮的机械效率为80%（$g=10\\,\\mathrm{N/kg}$）．则：\n（1）电动机所施加的拉力F做的功是多少？\n（2）电动机所施加的拉力F是多少？\n（3）电动机线圈电阻的发热功率是多少？\n（4）试从能量转化和守恒的角度，求电动机提升重物所用的时间．",
+  "answerText": "分析：（1）利用$W=Gh$求拉力做的有用功，知道动滑轮的效率，利用效率公式求拉力做的功（总功）；\n（2）求出了拉力做的功，再求出拉力移动的距离，利用$W=Fs$求拉力的大小；\n（3）知道电路中的电流和电动机线圈电阻，利用$P=I^{2}R$求电动机线圈电阻的发热功率；\n（4）因能量守恒，电动机的输出功率等于拉力做功功率加上电动机发热功率，据此求出电动机的拉力做功的功率，再根据P=W | \nt | \n求所用时间．\n解答：解：（1）拉力做的有用功：\n$W_{\\text{有用}}=Gh=mgh=540\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 16\\,\\mathrm{m}=8.64\\times 10^{4}\\,\\mathrm{J}$，\n∵$\\eta =$W有用 | \nW总 | \n$\\times 100\\%$，\n∴拉力所做的功（总功）：\n$W_{\\text{总}}=$W有用 | \n$\\eta$ | \n$=$$8.64\\times 104\\,\\mathrm{J}$ | \n80% | \n$=1.08\\times 10^{5}\\,\\mathrm{J}$；\n（2）由图知，$n=2$，\n拉力移动的距离：\n$s=2\\,\\mathrm{h}=2\\times 16\\,\\mathrm{m}=32\\,\\mathrm{m}$，\n∵$W_{\\text{总}}=Fs$，\n∴拉力大小：\nF=W总 | \ns | \n$=$$1.08\\times 105\\,\\mathrm{J}$ | \n$32\\,\\mathrm{m}$ | \n$=3375\\,\\mathrm{N}$；\n（3）电动机线圈电阻的发热功率：\n$P_{\\text{热}}=I^{2}R=$（$20\\,\\mathrm{A}$）$^{2}\\times 1\\,\\mathrm{\\Omega }=400\\,\\mathrm{W}$，\n（4）因能量守恒，电动机的拉力做功的功率为：\n$P=P_{\\text{总}}-P_{\\text{热}}=20\\,\\mathrm{A}\\times 380\\,\\mathrm{V}-400\\,\\mathrm{W}=7.2\\times 10^{3}\\,\\mathrm{W}$，\n∵P=W总 | \nt | \n，\n∴电动机提升货物所用的时间：\nt=W总 | \nP | \n$=$$1.08\\times 105\\,\\mathrm{J}$ | \n$7.2\\times 103\\,\\mathrm{W}$ | \n$=15\\,\\mathrm{s}$．\n答：（1）电动机所施加的拉力F做的功是$1.08\\times 10^{5}\\,\\mathrm{J}$；\n（2）电动机所施加的拉力F是$3375\\,\\mathrm{N}$；\n（3）电动机线圈电阻的发热功率是$400\\,\\mathrm{W}$；\n（4）电动机提升重物所用的时间为$15\\,\\mathrm{s}$．\n点评：本题是关于力学和电学的综合计算题，特别是要知道电动机不是纯电阻用电器，电流做功消耗的电能大部分转化为机械能、少部分转化为内能（发热）．本题知识点多、公式多，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201107/29/77425c6a.png",
+      "local": "images/7c/7c0bafb4082fe98b6ace3ec9ca7bd6a219f193e3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_79e37000fbe29dc9a498a7f5d27de436",
+  "textHash": "271d6a70c0e111177e77",
+  "crawledAt": "2026-12-11T14:01:20.788Z"
+}

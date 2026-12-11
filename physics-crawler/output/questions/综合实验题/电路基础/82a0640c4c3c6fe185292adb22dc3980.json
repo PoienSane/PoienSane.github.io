@@ -1,0 +1,69 @@
+{
+  "id": "82a0640c4c3c6fe185292adb22dc3980",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，是测量定值电Rx阻值的实验电路：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_ST/SYS202007190606354608708830_ST.001.png\" width=\"554\" height=\"160\"></p><p>（1）闭合开关，发现电流表有示数，电压表无示数，那么电路的故障是电阻Rx________。</p><p>（2）排除故障后，移动滑动变阻器的滑片，当电压表的示数为$2.4\\,\\mathrm{V}$时，电流表的示数如图乙所示，则电流表示数为________A，Rx的阻值为________$\\Omega$。</p><p>（3）另有同学们设计了如图丙所示的两种测量方案，己知方案中定值电阻的阻值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_ST/SYS202007190606354608708830_ST.002.png\" width=\"21\" height=\"25\" class=\"math-img\"></p><p>①方案一的电路中，闭合开关S，如果电压表V1和V2的读数分别为U1和U2，则电阻Rx的阻值表达式为Rx＝________；</p><p>②方案二的电路中，当滑动变阻器接入电路中的电阻不为零时，将S接到a时，读出电流表的示数I1；再将S接到b时，读出电流表的示数I2，由$I2Rx=I1R0$可得Rx，方案二是否正确：________（选填“正确”或“不正确”）。</p>",
+  "options": [],
+  "answer": "短接（短路） 0.24 , 10 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.001.png\" width=\"42\" height=\"46\"> 不正确",
+  "analysis": "【解析】</p><p>(1)[1]假设电阻Rx断路，这是一个串联电路，那么电路中会没有电流，电流表没有示数，这与题意不符合，所以不是Rx断路；假设电阻Rx短路，电压表会没有示数，电流表有示数，这与题意相符合，所以电路故障是电阻Rx短路；</p><p>(2)[2][3]从图乙可以看到，电流表的量程是0到$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，它的读数是$0.24\\,\\mathrm{A}$；电压表测的是Rx的电压，那么Rx的阻值为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.002.png\" width=\"159\" height=\"46\"></p><p>(3)[4]从图中可以看到，这是一个串联电路，电路中的电流大小是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.003.png\" width=\"47\" height=\"46\">，则电阻Rx的阻值表达式为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.004.png\" width=\"111\" height=\"46\"></p><p>[5]这种方案是不正确的；因为接a或接b时，电源电压都是不变的，设滑动变阻器的阻值是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.005.png\" width=\"25\" height=\"25\" class=\"math-img\">，那么可得到</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.006.png\" width=\"223\" height=\"27\"></p><p>则</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.007.png\" width=\"146\" height=\"51\">，</p><p>不是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.008.png\" width=\"67\" height=\"46\">。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，是测量定值电Rx阻值的实验电路：\n[图]\n（1）闭合开关，发现电流表有示数，电压表无示数，那么电路的故障是电阻Rx________。\n（2）排除故障后，移动滑动变阻器的滑片，当电压表的示数为$2.4\\,\\mathrm{V}$时，电流表的示数如图乙所示，则电流表示数为________A，Rx的阻值为________$\\Omega$。\n（3）另有同学们设计了如图丙所示的两种测量方案，己知方案中定值电阻的阻值为[图]\n①方案一的电路中，闭合开关S，如果电压表V1和V2的读数分别为U1和U2，则电阻Rx的阻值表达式为Rx＝________；\n②方案二的电路中，当滑动变阻器接入电路中的电阻不为零时，将S接到a时，读出电流表的示数I1；再将S接到b时，读出电流表的示数I2，由$I2Rx=I1R0$可得Rx，方案二是否正确：________（选填“正确”或“不正确”）。",
+  "answerText": "短接（短路） 0.24 , 10 [图] 不正确 【解析】\n(1)[1]假设电阻Rx断路，这是一个串联电路，那么电路中会没有电流，电流表没有示数，这与题意不符合，所以不是Rx断路；假设电阻Rx短路，电压表会没有示数，电流表有示数，这与题意相符合，所以电路故障是电阻Rx短路；\n(2)[2][3]从图乙可以看到，电流表的量程是0到$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，它的读数是$0.24\\,\\mathrm{A}$；电压表测的是Rx的电压，那么Rx的阻值为\n[图]\n(3)[4]从图中可以看到，这是一个串联电路，电路中的电流大小是[图]，则电阻Rx的阻值表达式为\n[图]\n[5]这种方案是不正确的；因为接a或接b时，电源电压都是不变的，设滑动变阻器的阻值是[图]，那么可得到\n[图]\n则\n[图]，\n不是[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_ST/SYS202007190606354608708830_ST.001.png",
+      "local": "images/e3/e395c0d462df67a73ac0750a5c16ae09020cf574.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_ST/SYS202007190606354608708830_ST.002.png",
+      "local": "images/4c/4c4170e05f0dbb45a14f5c4b12c4d19e3c6f8728.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.001.png",
+      "local": "images/03/03b299077f7284bd5e067f798d73109381dd2c58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.002.png",
+      "local": "images/43/43c33507f8f908180deec0a7dec3c19171a290f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.003.png",
+      "local": "images/4a/4af741ffb3f6331ccf3a625ec732b7d49d573392.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.004.png",
+      "local": "images/85/85fbb059cf2ca67a1f28171aa892ee2b7e4573a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.005.png",
+      "local": "images/62/622bb9e8134ce7b1862f70c977008f7761ad2662.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.006.png",
+      "local": "images/86/866dcd7230613fd44ed366f1da97fb40d13298f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.007.png",
+      "local": "images/f0/f021c0e5830971b503f624cd1e066f4942c81130.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/19/06/be646a30/SYS202007190606354608708830_DA/SYS202007190606354608708830_DA.008.png",
+      "local": "images/a7/a7e65eaca3a36e59b81316d2e579d9e3e877001c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_82a0640c4c3c6fe185292adb22dc3980",
+  "textHash": "44b55f92fedaf23f7e7a",
+  "crawledAt": "2026-12-11T14:09:02.531Z"
+}

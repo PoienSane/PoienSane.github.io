@@ -1,0 +1,33 @@
+{
+  "id": "b4546548e054d0d70d408b938b4034ba",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．把一段电阻丝弯成如图正方形，已知每边电阻均为10欧姆，则如图把AB两端接入电路时总电阻是多少？<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201611/45/54a9184d.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 由图可知，AD、DC、CB段电阻串联后再与AB段电阻并联，根据电阻的串联求出ADCB段的总电阻，利用电阻的并联求出电路的总电阻．</p><p><b>解答</b> 解：由图可知，AD、DC、CB段电阻串联后再与AB段电阻并联，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，ADCB段的总电阻：<br>$R_{ADCB}=R_{AD}+R_{DC}+R_{CB}=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，<br>因并联电路中总电阻的倒数等于各分电阻倒数之和，<br>所以，电路的总电阻：<br>R=$\\frac{{R}_{AB}{R}_{ADCB}}{{R}_{AB}+{R}_{ADCB}}=\\frac{10Ω×30Ω}{10Ω+30Ω}=7.5\\,\\mathrm{\\Omega }$．<br>答：把AB两端接入电路时总电阻是$7.5\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查了电阻的串联和电阻的并联，分清电路的连接方式是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．把一段电阻丝弯成如图正方形，已知每边电阻均为10欧姆，则如图把AB两端接入电路时总电阻是多少？\n[图]",
+  "answerText": "分析 由图可知，AD、DC、CB段电阻串联后再与AB段电阻并联，根据电阻的串联求出ADCB段的总电阻，利用电阻的并联求出电路的总电阻．\n解答 解：由图可知，AD、DC、CB段电阻串联后再与AB段电阻并联，\n因串联电路中总电阻等于各分电阻之和，\n所以，ADCB段的总电阻：\n$R_{ADCB}=R_{AD}+R_{DC}+R_{CB}=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，\n因并联电路中总电阻的倒数等于各分电阻倒数之和，\n所以，电路的总电阻：\nR=$\\frac{{R}_{AB}{R}_{ADCB}}{{R}_{AB}+{R}_{ADCB}}=\\frac{10Ω×30Ω}{10Ω+30Ω}=7.5\\,\\mathrm{\\Omega }$．\n答：把AB两端接入电路时总电阻是$7.5\\,\\mathrm{\\Omega }$．\n点评 本题考查了电阻的串联和电阻的并联，分清电路的连接方式是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201611/45/54a9184d.png",
+      "local": "images/82/8282ccef7a583f24b591bbada6c50759fda5890e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b4546548e054d0d70d408b938b4034ba",
+  "textHash": "e840fda8ba56fb9cd6d6",
+  "crawledAt": "2026-12-11T14:06:22.835Z"
+}

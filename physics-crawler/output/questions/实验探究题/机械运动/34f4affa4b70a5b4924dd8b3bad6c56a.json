@@ -1,0 +1,37 @@
+{
+  "id": "34f4affa4b70a5b4924dd8b3bad6c56a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2013?密云县二模）如图甲所示，动滑轮下面悬挂着物体A，在物体A下面悬挂着空心金属球B．当物体A和金属球B完全在水中以$0.2\\,\\mathrm{m/s}$的速度匀速上升的过程中，电动机对绳子的拉力为$\\mathrm{F_{1}}$，拉力$\\mathrm{F_{1}}$所做的功随时间变化的图象如图乙所示；当物体A在水外，空心金属球B在水内匀速上升的过程中，电动机对绳子的拉力为$\\mathrm{F_{2}}$，此过程中滑轮组的机械效率为$\\eta _{1}$，且$\\eta _{1}=80\\%$．当物体A和空心金属球B完全在空气中匀速上升的过程中，电动机对绳子的拉力为$\\mathrm{F_{3}}$，此过程中滑轮组的机械效率为$\\eta _{2}$，且$\\eta _{2}=90\\%$．已知：物体A的体积为$5\\times 10^{-3}\\,\\mathrm{m^{3}}$，空心金属球B受到的重力为$750\\,\\mathrm{N}$．不计绳重和摩擦及水的阻力，g取$10\\,\\mathrm{N/kg}$．求：物体A的密度．<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/20/bd840081.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>根据三种情况，将动滑轮及物体A、B看做一个整体进行受力分析，列出关系式；<br>根据图象得出第一种情况下$\\mathrm{F_{1}}$的功率，从而可以根据功及速度计算出$\\mathrm{F_{1}}$的值；<br>根据机械效率的公式根据后两种情况列出两个有关计算机械效率的关系式，联立便可求出$G_{A}$的重力，从而根据密度公式计算出其密度．</p><p><em>解答：</em>解：物体A和金属球B完全在水中匀速上升的过程中，受力情况如图a所示；<br>物体A在水外，空心金属球B在水内匀速上升的过程中，受力情况如图b所示；<br>物体A和空心金属球B完全在空气中匀速上升的过程中，受力情况如图c所示；<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/20/49e0c36c.png\"><br>由图象乙知，当$t=4\\,\\mathrm{s}$时，拉力$\\mathrm{F_{1}}$做的功为$360\\,\\mathrm{J}$，所以$P_{1}=$<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$360\\,\\mathrm{J}$</td></tr><tr><td>$4\\,\\mathrm{s}$</td></tr></tbody></table>$=90\\,\\mathrm{W}$；<br>由图甲知，滑轮组由两段绳子承担物重，所以：<br>$s=2\\,\\mathrm{h}$，$v_{F}=2v=2\\times 0.2\\,\\mathrm{m/s}=0.4\\,\\mathrm{m/s}$<br>又P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=Fv$，则：<br>$F_{1}=$<table><tbody><tr><td>P</td></tr><tr><td>v</td></tr></tbody></table>$=$<table><tbody><tr><td>$90\\,\\mathrm{W}$</td></tr><tr><td>$0.4\\,\\mathrm{m/s}$</td></tr></tbody></table>$=225\\,\\mathrm{N}$；<br>A浸没在水中受到的浮力：<br>$F_{\\text{浮A}}=\\rho _{\\text{水}}gV_{A}$<br>$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>$=50\\,\\mathrm{N}$<br>设动滑轮重为$\\mathrm{G_{0}}$，由图a知，<br>$G_{A}+G_{B}+G_{O}=F_{\\text{浮A}}+F_{\\text{浮B}}+2\\,\\mathrm{F}_{1}$<br>则：$G_{A}+750\\,\\mathrm{N}+G_{0}=50\\,\\mathrm{N}+F_{\\text{浮B}}+2\\times 225\\,\\mathrm{N}$<br>$F_{\\text{浮B}}=G_{A}+G_{0}+250\\,\\mathrm{N}$<br>当物体A在水外，空心金属球B在水内时，由图b知：<br>$G_{A}+G_{B}+G_{0}=F_{\\text{浮B}}+2\\,\\mathrm{F}_{2}$<br>$G_{A}+750\\,\\mathrm{N}+G_{0}=F_{\\text{浮B}}+2\\,\\mathrm{F}_{2}$<br>则$F_{2}=$<table><tbody><tr><td>$GA+750\\,\\mathrm{N}+G0-F_{\\text{浮}}B$</td></tr><tr><td>2</td></tr></tbody></table><br>$=$<table><tbody><tr><td>GA+750N+G0-(GA+G0+250N)</td></tr><tr><td>2</td></tr></tbody></table><br>$=250\\,\\mathrm{N}$<br>$\\eta _{1}=$<table><tbody><tr><td>($GA+GB-F_{\\text{浮}}B)h$</td></tr><tr><td>$F22\\,\\mathrm{h}$</td></tr></tbody></table><br>则：$80\\%=$<table><tbody><tr><td>GA+750N-(GA+G0+250N)</td></tr><tr><td>$2\\times 250\\,\\mathrm{N}$</td></tr></tbody></table><br>解得：$G_{0}=100\\,\\mathrm{N}$<br>当物体A和空心金属球B完全在空气中时，<br>$G_{0}+G_{A}+G_{B}=2\\,\\mathrm{F}_{3}$<br>则$F_{3}=$<table><tbody><tr><td>G0+GA+GB</td></tr><tr><td>2</td></tr></tbody></table><br>$=$<table><tbody><tr><td>100N+750N+GA</td></tr><tr><td>2</td></tr></tbody></table><br>$=$<table><tbody><tr><td>850N+GA</td></tr><tr><td>2</td></tr></tbody></table><br>$\\eta _{2}=$<table><tbody><tr><td>(GA+GB)h</td></tr><tr><td>$F32\\,\\mathrm{h}$</td></tr></tbody></table><br>则：$90\\%=$<table><tbody><tr><td>GA+750N</td></tr><tr><td><table><tbody><tr><td>850N+GA</td></tr><tr><td>2</td></tr></tbody></table>$\\times 2$</td></tr></tbody></table><br>解得：$G_{A}=150\\,\\mathrm{N}$<br>所以$\\rho _{A}=$<table><tbody><tr><td>mA</td></tr><tr><td>VA</td></tr></tbody></table>$=$<table><tbody><tr><td>GA</td></tr><tr><td>gVA</td></tr></tbody></table>$=$<table><tbody><tr><td>$150\\,\\mathrm{N}$</td></tr><tr><td>$10\\,\\mathrm{N/kg}\\times 5\\times 10-3\\,\\mathrm{m}3$</td></tr></tbody></table>$=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$<br>答：物体A的密度为$3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．</p><p><em>点评：</em>此题将浮力知识与滑轮组的机械效率结合在一起，增加了题目的难度，在分析过程中，注意三种不同的状况对物体进行受力分析，考查了浮力的计算、密度的计算及机械效率的计算，难度较大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2013?密云县二模）如图甲所示，动滑轮下面悬挂着物体A，在物体A下面悬挂着空心金属球B．当物体A和金属球B完全在水中以$0.2\\,\\mathrm{m/s}$的速度匀速上升的过程中，电动机对绳子的拉力为$\\mathrm{F_{1}}$，拉力$\\mathrm{F_{1}}$所做的功随时间变化的图象如图乙所示；当物体A在水外，空心金属球B在水内匀速上升的过程中，电动机对绳子的拉力为$\\mathrm{F_{2}}$，此过程中滑轮组的机械效率为$\\eta _{1}$，且$\\eta _{1}=80\\%$．当物体A和空心金属球B完全在空气中匀速上升的过程中，电动机对绳子的拉力为$\\mathrm{F_{3}}$，此过程中滑轮组的机械效率为$\\eta _{2}$，且$\\eta _{2}=90\\%$．已知：物体A的体积为$5\\times 10^{-3}\\,\\mathrm{m^{3}}$，空心金属球B受到的重力为$750\\,\\mathrm{N}$．不计绳重和摩擦及水的阻力，g取$10\\,\\mathrm{N/kg}$．求：物体A的密度．[图]",
+  "answerText": "分析：根据三种情况，将动滑轮及物体A、B看做一个整体进行受力分析，列出关系式；\n根据图象得出第一种情况下$\\mathrm{F_{1}}$的功率，从而可以根据功及速度计算出$\\mathrm{F_{1}}$的值；\n根据机械效率的公式根据后两种情况列出两个有关计算机械效率的关系式，联立便可求出$G_{A}$的重力，从而根据密度公式计算出其密度．\n解答：解：物体A和金属球B完全在水中匀速上升的过程中，受力情况如图a所示；\n物体A在水外，空心金属球B在水内匀速上升的过程中，受力情况如图b所示；\n物体A和空心金属球B完全在空气中匀速上升的过程中，受力情况如图c所示；\n[图]\n由图象乙知，当$t=4\\,\\mathrm{s}$时，拉力$\\mathrm{F_{1}}$做的功为$360\\,\\mathrm{J}$，所以$P_{1}=$W | \nt | \n$=$$360\\,\\mathrm{J}$ | \n$4\\,\\mathrm{s}$ | \n$=90\\,\\mathrm{W}$；\n由图甲知，滑轮组由两段绳子承担物重，所以：\n$s=2\\,\\mathrm{h}$，$v_{F}=2v=2\\times 0.2\\,\\mathrm{m/s}=0.4\\,\\mathrm{m/s}$\n又P=W | \nt | \n$=Fv$，则：\n$F_{1}=$P | \nv | \n$=$$90\\,\\mathrm{W}$ | \n$0.4\\,\\mathrm{m/s}$ | \n$=225\\,\\mathrm{N}$；\nA浸没在水中受到的浮力：\n$F_{\\text{浮A}}=\\rho _{\\text{水}}gV_{A}$\n$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n$=50\\,\\mathrm{N}$\n设动滑轮重为$\\mathrm{G_{0}}$，由图a知，\n$G_{A}+G_{B}+G_{O}=F_{\\text{浮A}}+F_{\\text{浮B}}+2\\,\\mathrm{F}_{1}$\n则：$G_{A}+750\\,\\mathrm{N}+G_{0}=50\\,\\mathrm{N}+F_{\\text{浮B}}+2\\times 225\\,\\mathrm{N}$\n$F_{\\text{浮B}}=G_{A}+G_{0}+250\\,\\mathrm{N}$\n当物体A在水外，空心金属球B在水内时，由图b知：\n$G_{A}+G_{B}+G_{0}=F_{\\text{浮B}}+2\\,\\mathrm{F}_{2}$\n$G_{A}+750\\,\\mathrm{N}+G_{0}=F_{\\text{浮B}}+2\\,\\mathrm{F}_{2}$\n则$F_{2}=$$GA+750\\,\\mathrm{N}+G0-F_{\\text{浮}}B$ | \n2 | \n$=$GA+750N+G0-(GA+G0+250N) | \n2 | \n$=250\\,\\mathrm{N}$\n$\\eta _{1}=$($GA+GB-F_{\\text{浮}}B)h$ | \n$F22\\,\\mathrm{h}$ | \n则：$80\\%=$GA+750N-(GA+G0+250N) | \n$2\\times 250\\,\\mathrm{N}$ | \n解得：$G_{0}=100\\,\\mathrm{N}$\n当物体A和空心金属球B完全在空气中时，\n$G_{0}+G_{A}+G_{B}=2\\,\\mathrm{F}_{3}$\n则$F_{3}=$G0+GA+GB | \n2 | \n$=$100N+750N+GA | \n2 | \n$=$850N+GA | \n2 | \n$\\eta _{2}=$(GA+GB)h | \n$F32\\,\\mathrm{h}$ | \n则：$90\\%=$GA+750N | \n850N+GA | \n2 | \n$\\times 2$ | \n解得：$G_{A}=150\\,\\mathrm{N}$\n所以$\\rho _{A}=$mA | \nVA | \n$=$GA | \ngVA | \n$=$$150\\,\\mathrm{N}$ | \n$10\\,\\mathrm{N/kg}\\times 5\\times 10-3\\,\\mathrm{m}3$ | \n$=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$\n答：物体A的密度为$3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评：此题将浮力知识与滑轮组的机械效率结合在一起，增加了题目的难度，在分析过程中，注意三种不同的状况对物体进行受力分析，考查了浮力的计算、密度的计算及机械效率的计算，难度较大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/20/bd840081.png",
+      "local": "images/5e/5e9b56abf489f2d172cffb0f4c1605e725457f22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/20/49e0c36c.png",
+      "local": "images/b8/b8baf62ba0e525f6aeea7a3ffed20cc7959bc3a0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 66,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_34f4affa4b70a5b4924dd8b3bad6c56a",
+  "textHash": "e4ffef865681e5099c89",
+  "crawledAt": "2026-12-11T14:03:04.004Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "72a5c1a1f173249601aa43b844e839a9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年初中毕业升学考试（山东淄博卷）物理（解析版）",
+  "year": "2013",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图所示的是一种太阳能路灯的电路示意图，光控开关S白天与a点接触，太阳能电池板给蓄电池充电；晚上与b点接触，蓄电池给路灯供电，太阳能电池板在晴天时每天可接收太阳能7.5 kw·h，能使 “$12\\,\\mathrm{V}$、$30\\,\\mathrm{W}$”的一盏路灯正常工作5天（路灯平均每天工作$10\\,\\mathrm{h}$），求：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023515703183322/SYS201309302353181448110521_ST.files/image001.png\"></p> <p>（1）路灯正常工作时的电阻；</p> <p>（2）正常工作时每盏灯每天消耗的电能；</p> <p>（3）太阳能电池板把光能转化为电能的效率</p>",
+  "options": [],
+  "answer": "（1）R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023515703183322/SYS201309302353181448110521_DA.files/image001.png\">$=4.8\\,\\mathrm{\\Omega }$（2分）</p> <p>（2）$W=Pt=0.03\\,\\mathrm{kW}\\times 10\\,\\mathrm{h}=0.3kWh$（2分）</p> <p>（3）$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023515703183322/SYS201309302353181448110521_DA.files/image002.png\">$=20\\%$。（2分）",
+  "analysis": "【解析】（1）由路灯的标号即可计算出它的电阻大小；</p> <p>（2）计算消耗的电能，需要知道功率和时间，功率就是灯泡的额定功率，时间为$10\\,\\mathrm{h}$，故利用电功的公式$W=Pt$可计算电能的大小；</p> <p>（3）效率等于有用的电能与总电能比值，故有用的电能就是让一盏灯工作5天，总电能为接收到的太阳能，二者相除即可得出效率来。</p> <p>考点：电阻、电功率、能量转换效率的简单计算。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的是一种太阳能路灯的电路示意图，光控开关S白天与a点接触，太阳能电池板给蓄电池充电；晚上与b点接触，蓄电池给路灯供电，太阳能电池板在晴天时每天可接收太阳能7.5 kw·h，能使 “$12\\,\\mathrm{V}$、$30\\,\\mathrm{W}$”的一盏路灯正常工作5天（路灯平均每天工作$10\\,\\mathrm{h}$），求：\n [图]\n （1）路灯正常工作时的电阻；\n （2）正常工作时每盏灯每天消耗的电能；\n （3）太阳能电池板把光能转化为电能的效率",
+  "answerText": "（1）R=[图]$=4.8\\,\\mathrm{\\Omega }$（2分）\n （2）$W=Pt=0.03\\,\\mathrm{kW}\\times 10\\,\\mathrm{h}=0.3kWh$（2分）\n （3）$\\eta =$[图]$=20\\%$。（2分） 【解析】（1）由路灯的标号即可计算出它的电阻大小；\n （2）计算消耗的电能，需要知道功率和时间，功率就是灯泡的额定功率，时间为$10\\,\\mathrm{h}$，故利用电功的公式$W=Pt$可计算电能的大小；\n （3）效率等于有用的电能与总电能比值，故有用的电能就是让一盏灯工作5天，总电能为接收到的太阳能，二者相除即可得出效率来。\n 考点：电阻、电功率、能量转换效率的简单计算。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023515703183322/SYS201309302353181448110521_ST.files/image001.png",
+      "local": "images/47/47807eacf03f6b443cb2619d41a3fb04d1e7d4d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023515703183322/SYS201309302353181448110521_DA.files/image001.png",
+      "local": "images/e0/e09397e7ca8ecf58bb29961b7a70d13288410734.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023515703183322/SYS201309302353181448110521_DA.files/image002.png",
+      "local": "images/4d/4daf269dbf8001252f4f1c5139847ebf2583e548.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_72a5c1a1f173249601aa43b844e839a9",
+  "textHash": "f53bbd7973c1b443b2f2",
+  "crawledAt": "2026-12-11T13:53:00.943Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "68f1f654f9d3bc7c7f9fe779655911de",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2008-2009学年重庆市巴南区全善学校九年级（上）期末物理试卷（解析版）",
+  "year": "2008",
+  "province": "重庆",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "一块冰内包有一小石块，放入盛有水的量筒内，正好悬浮于水中，此时量筒内的水面升高了$4.6\\,\\mathrm{cm}$，当冰完全熔化后，水面又下降了$0.44\\,\\mathrm{cm}$，设量筒内横截面积为$50\\,\\mathrm{cm^{2}}$，则该石块的密度是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>设整个冰块的体积为V，其中冰的体积为$\\mathrm{V_{1}}$，根据冰熔化为水时，质量保持不变，但体积减小，以体积的减少量作为等量关系，可列出方程，即可求出冰块中冰的体积；<br>利用冰的密度和体积求出冰的质量；<br>知道冰块（内有石块）悬浮，利用$V_{\\text{物}}=V_{\\text{排}}=s\\Delta h$求冰块的总体积，然后用总体积减去冰的体积即为石块的体积；<br>利用悬浮条件和阿基米德原理求石块和冰块的总重，再求总质量；用总质量减去冰块的质量即为石块的质量；<br>再利用密度公式即可求出石块的密度．<br><em>解答：</em>解：设整个冰块的体积为V，其中冰的体积为$\\mathrm{V_{1}}$，石块的体积为$\\mathrm{V_{2}}$；冰和石块的总质量为m，其中冰的质量为$m_{1}$，石块的质量为$m_{2}$．<br>由$V_{1}-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/0.png\">$=0.44\\,\\mathrm{cm}\\times 50\\,\\mathrm{cm^{2}}=22\\,\\mathrm{cm^{3}}$，得：<br>$V_{1}-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/1.png\">$V_{1}=22\\,\\mathrm{cm^{3}}$，<br>∴$V_{1}=220\\,\\mathrm{cm^{3}}$；<br>$m_{1}=\\rho _{\\text{冰}}\\,\\mathrm{V}_{1}=0.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 220\\times 10^{-6}\\,\\mathrm{m^{3}}=198\\times 10^{-3}\\,\\mathrm{kg}=198\\,\\mathrm{g}$．<br>冰块的总体积：<br>$V=4.6\\,\\mathrm{cm}\\times 50\\,\\mathrm{cm^{2}}=230\\,\\mathrm{cm^{3}}$，<br>石块的体积：<br>$V_{2}=V-V_{1}=230\\,\\mathrm{cm^{3}}-220\\,\\mathrm{cm^{3}}=10\\,\\mathrm{cm^{3}}$，<br>∵整个冰块悬浮，<br>∴$F_{\\text{浮}}=\\rho _{\\text{水}}v_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{水}}vg=G=mg$，<br>∴整个冰块的质量：<br>m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/2.png\">$=\\rho _{\\text{水}}\\,\\mathrm{V}=1\\,\\mathrm{g/cm^{3}}\\times 230\\,\\mathrm{cm^{3}}=230\\,\\mathrm{g}$；<br>冰块的质量：<br>$m_{2}=m-m_{1}=230\\,\\mathrm{g}-198\\,\\mathrm{g}=32\\,\\mathrm{g}$，<br>石块的密度：<br>$\\rho _{\\text{石}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/4.png\">$=3.2\\,\\mathrm{g/cm^{3}}=3.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：石块的密度是$3.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br><em>点评：</em>此题主要考查学生对密度的计算、密度公式的应用、物体的悬浮条件、阿基米德原理的了解与掌握，计算时注意单位统一，此题虽然涉及到的知识点不是很多，但是难度较大，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一块冰内包有一小石块，放入盛有水的量筒内，正好悬浮于水中，此时量筒内的水面升高了$4.6\\,\\mathrm{cm}$，当冰完全熔化后，水面又下降了$0.44\\,\\mathrm{cm}$，设量筒内横截面积为$50\\,\\mathrm{cm^{2}}$，则该石块的密度是多少？",
+  "answerText": "分析：设整个冰块的体积为V，其中冰的体积为$\\mathrm{V_{1}}$，根据冰熔化为水时，质量保持不变，但体积减小，以体积的减少量作为等量关系，可列出方程，即可求出冰块中冰的体积；\n利用冰的密度和体积求出冰的质量；\n知道冰块（内有石块）悬浮，利用$V_{\\text{物}}=V_{\\text{排}}=s\\Delta h$求冰块的总体积，然后用总体积减去冰的体积即为石块的体积；\n利用悬浮条件和阿基米德原理求石块和冰块的总重，再求总质量；用总质量减去冰块的质量即为石块的质量；\n再利用密度公式即可求出石块的密度．\n解答：解：设整个冰块的体积为V，其中冰的体积为$\\mathrm{V_{1}}$，石块的体积为$\\mathrm{V_{2}}$；冰和石块的总质量为m，其中冰的质量为$m_{1}$，石块的质量为$m_{2}$．\n由$V_{1}-$[图]$=0.44\\,\\mathrm{cm}\\times 50\\,\\mathrm{cm^{2}}=22\\,\\mathrm{cm^{3}}$，得：\n$V_{1}-$[图]$V_{1}=22\\,\\mathrm{cm^{3}}$，\n∴$V_{1}=220\\,\\mathrm{cm^{3}}$；\n$m_{1}=\\rho _{\\text{冰}}\\,\\mathrm{V}_{1}=0.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 220\\times 10^{-6}\\,\\mathrm{m^{3}}=198\\times 10^{-3}\\,\\mathrm{kg}=198\\,\\mathrm{g}$．\n冰块的总体积：\n$V=4.6\\,\\mathrm{cm}\\times 50\\,\\mathrm{cm^{2}}=230\\,\\mathrm{cm^{3}}$，\n石块的体积：\n$V_{2}=V-V_{1}=230\\,\\mathrm{cm^{3}}-220\\,\\mathrm{cm^{3}}=10\\,\\mathrm{cm^{3}}$，\n∵整个冰块悬浮，\n∴$F_{\\text{浮}}=\\rho _{\\text{水}}v_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{水}}vg=G=mg$，\n∴整个冰块的质量：\nm=[图]$=\\rho _{\\text{水}}\\,\\mathrm{V}=1\\,\\mathrm{g/cm^{3}}\\times 230\\,\\mathrm{cm^{3}}=230\\,\\mathrm{g}$；\n冰块的质量：\n$m_{2}=m-m_{1}=230\\,\\mathrm{g}-198\\,\\mathrm{g}=32\\,\\mathrm{g}$，\n石块的密度：\n$\\rho _{\\text{石}}=$[图]$=$[图]$=3.2\\,\\mathrm{g/cm^{3}}=3.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：石块的密度是$3.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评：此题主要考查学生对密度的计算、密度公式的应用、物体的悬浮条件、阿基米德原理的了解与掌握，计算时注意单位统一，此题虽然涉及到的知识点不是很多，但是难度较大，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/0.png",
+      "local": "images/25/2575df6fe296d80ed9cb12acd113cbdfaee5c845.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/1.png",
+      "local": "images/b9/b96e490e761e507756fda92ae86107a94d9de060.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/2.png",
+      "local": "images/65/65d9f50b380555f1b6bb427b49d641802f7223b0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/3.png",
+      "local": "images/7c/7cad7b61b11f8068f43240b9240d957e797cf717.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175258357688816/SYS201311041752583576888022_DA/4.png",
+      "local": "images/ca/ca4f6a387106c00eabef350c1182985e1b742b3f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_68f1f654f9d3bc7c7f9fe779655911de",
+  "textHash": "5d0d6223dba398a3234f",
+  "crawledAt": "2026-12-11T13:53:23.590Z"
+}

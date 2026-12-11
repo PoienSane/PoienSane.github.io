@@ -1,0 +1,37 @@
+{
+  "id": "0a89d983e3335377561704089e22478f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2013-2014江苏省南京市六合区九年级第一学期期末物理试卷（解析版）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某导体两端的电压为$6\\,\\mathrm{V}$时，通过的电流为$2\\,\\mathrm{A}$，则发热功率为<u> </u>W；当导体两端的电压为$0\\,\\mathrm{V}$时，导体的电阻为<u> </u>$\\Omega$．(假设电阻不受温度影响)</p>",
+  "options": [],
+  "answer": "12 3",
+  "analysis": "【解析】</p> <p>试题分析：功率的计算可以利用公式$P=UI$进行计算，电流通过导体做功就是发热，发热功率就是电功率，所以发热功率为$P=UI=6\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=12\\,\\mathrm{W}$。导体的电阻与导体的材料、长度、横截面积等因素有关，与导体两端的电压和导体中的电流无关，公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014042904022063164918/SYS201404290402487097799750_DA.files/image001.png\">只是电阻的计算式，不能说明电阻与导体的电压成正比，与电流成反比，根据导体两端的电压和电流可以算出电阻为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014042904022063164918/SYS201404290402487097799750_DA.files/image002.png\">，电压变化电阻不变。</p> <p>考点：电阻和功率的计算</p>",
+  "answerIsImage": false,
+  "stemText": "某导体两端的电压为$6\\,\\mathrm{V}$时，通过的电流为$2\\,\\mathrm{A}$，则发热功率为 W；当导体两端的电压为$0\\,\\mathrm{V}$时，导体的电阻为 $\\Omega$．(假设电阻不受温度影响)",
+  "answerText": "12 3 【解析】\n 试题分析：功率的计算可以利用公式$P=UI$进行计算，电流通过导体做功就是发热，发热功率就是电功率，所以发热功率为$P=UI=6\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=12\\,\\mathrm{W}$。导体的电阻与导体的材料、长度、横截面积等因素有关，与导体两端的电压和导体中的电流无关，公式[图]只是电阻的计算式，不能说明电阻与导体的电压成正比，与电流成反比，根据导体两端的电压和电流可以算出电阻为[图]，电压变化电阻不变。\n 考点：电阻和功率的计算",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014042904022063164918/SYS201404290402487097799750_DA.files/image001.png",
+      "local": "images/43/431ebdba2eec4604d565316e2dbd6738a44e75d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014042904022063164918/SYS201404290402487097799750_DA.files/image002.png",
+      "local": "images/96/96ae78bde70ce43ddfbb810a45f406034e078b4f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0a89d983e3335377561704089e22478f",
+  "textHash": "43ae092cfb6fdb6b80c9",
+  "crawledAt": "2026-12-11T13:46:50.201Z"
+}

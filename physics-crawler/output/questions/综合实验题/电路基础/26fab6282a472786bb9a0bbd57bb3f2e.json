@@ -1,0 +1,49 @@
+{
+  "id": "26fab6282a472786bb9a0bbd57bb3f2e",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲是用“伏安法”测量位置电阻Rx的实物电路图。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_ST/SYS201712301257099260597103_ST.001.png\" width=\"571\" height=\"157\"></p><p>（1）请用笔画线代替导线，将图甲中的实物电路连接完整。</p><p>（2）闭合开关前应将滑动变阻器的滑片移到 处；闭合开关，发现电流表几乎无示数，电压表指针明显偏转，则出现的故障可能是Rx 。</p><p>（3）排除故障后，闭合开关，当滑片移动到某位置时，电压表示数为2．$4\\,\\mathrm{V}$，电流表示数如图乙所示，其读数为 A，则未知电阻$Rx=$ $\\Omega$。</p><p>（4）若实验中电压表损坏，利用其他的原有器材也能测出未知电阻Rx的阻值，实验电路如图丙所示（滑动变阻器最大阻值为R0，电源电压未知且不变），请将下列相关实验步骤补充完整：</p><p>① 闭合开关S，将滑动变阻器的滑片P移到a端，记录电流表示数I1；</p><p>② 闭合开关S，将滑动变阻器的滑片P移到 ，记录电流表示数I2；</p><p>③ 写出待测电阻的表达式：$Rx=$ （用已知量和测量量符号表示）。</p>",
+  "options": [],
+  "answer": "（1）<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.001.png\" width=\"129\" height=\"113\">（2）最大阻值；断路；（3）0．24；10；（4）<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.002.png\" width=\"88\" height=\"47\">",
+  "analysis": "【解析】</p><p>试题分析： （1）由伏安法测电阻可的电路图为:</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.001.png\" width=\"129\" height=\"113\"></p><p>（2）闭合开关是，滑动变阻器应该滑到阻值最大的地方，闭合开关，发现电流表几乎无示数，则电路中出现断路，又因为电压表指针明显偏转，则出现的故障可能是Rx断路；（3）电流表量程为0．$02\\,\\mathrm{A}$，所以电流表示数为0．$24\\,\\mathrm{A}$，所以<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.003.png\" width=\"156\" height=\"41\">；（4）若实验中电压表损坏，利用图丙所示电路（滑动变阻器最大阻值为R0，电源电压未知且不变）测Rx的阻值，正确的操作步骤为： a、闭合开关S，将滑动变阻器的滑片P移到a端，记录电流表示数I1；Rx和R0并联，所以<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.004.png\" width=\"116\" height=\"47\">。b、闭合开关S，将滑动变阻器的滑片P移到b，记录电流表示数I2；Rx短路，所以电源电压$U=I2\\times R0$；综合解得<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.002.png\" width=\"88\" height=\"47\">．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲是用“伏安法”测量位置电阻Rx的实物电路图。\n[图]\n（1）请用笔画线代替导线，将图甲中的实物电路连接完整。\n（2）闭合开关前应将滑动变阻器的滑片移到 处；闭合开关，发现电流表几乎无示数，电压表指针明显偏转，则出现的故障可能是Rx 。\n（3）排除故障后，闭合开关，当滑片移动到某位置时，电压表示数为2．$4\\,\\mathrm{V}$，电流表示数如图乙所示，其读数为 A，则未知电阻$Rx=$ $\\Omega$。\n（4）若实验中电压表损坏，利用其他的原有器材也能测出未知电阻Rx的阻值，实验电路如图丙所示（滑动变阻器最大阻值为R0，电源电压未知且不变），请将下列相关实验步骤补充完整：\n① 闭合开关S，将滑动变阻器的滑片P移到a端，记录电流表示数I1；\n② 闭合开关S，将滑动变阻器的滑片P移到 ，记录电流表示数I2；\n③ 写出待测电阻的表达式：$Rx=$ （用已知量和测量量符号表示）。",
+  "answerText": "（1）[图]（2）最大阻值；断路；（3）0．24；10；（4）[图] 【解析】\n试题分析： （1）由伏安法测电阻可的电路图为:\n[图]\n（2）闭合开关是，滑动变阻器应该滑到阻值最大的地方，闭合开关，发现电流表几乎无示数，则电路中出现断路，又因为电压表指针明显偏转，则出现的故障可能是Rx断路；（3）电流表量程为0．$02\\,\\mathrm{A}$，所以电流表示数为0．$24\\,\\mathrm{A}$，所以[图]；（4）若实验中电压表损坏，利用图丙所示电路（滑动变阻器最大阻值为R0，电源电压未知且不变）测Rx的阻值，正确的操作步骤为： a、闭合开关S，将滑动变阻器的滑片P移到a端，记录电流表示数I1；Rx和R0并联，所以[图]。b、闭合开关S，将滑动变阻器的滑片P移到b，记录电流表示数I2；Rx短路，所以电源电压$U=I2\\times R0$；综合解得[图]．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_ST/SYS201712301257099260597103_ST.001.png",
+      "local": "images/e9/e9f298d6ea22fc38288db8934bb86cb2e306066a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.001.png",
+      "local": "images/f0/f034d2489b17de8b0301226cfb1544abc9ee6b3d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.002.png",
+      "local": "images/84/8417097aa676c6e3e83d1e77cfcc42e89dbdff40.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.003.png",
+      "local": "images/db/db97182014eb9272b9b3a58ff19d9360509094de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/c3ea716d/SYS201712301257099260597103_DA/SYS201712301257099260597103_DA.004.png",
+      "local": "images/bc/bc7aec72783cb7f349522f3c452a8297eb60ebf3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_26fab6282a472786bb9a0bbd57bb3f2e",
+  "textHash": "fb23d1c2de751f695d7b",
+  "crawledAt": "2026-12-11T14:12:01.398Z"
+}

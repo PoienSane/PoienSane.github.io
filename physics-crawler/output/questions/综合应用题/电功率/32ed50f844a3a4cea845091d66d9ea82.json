@@ -1,0 +1,33 @@
+{
+  "id": "32ed50f844a3a4cea845091d66d9ea82",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．小明家新购买了一个美的牌电热水壶，铭牌上标有如图甲所示的数据，于是小明对电热水壶进行了如下研究：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/288/609f5f32.png\"><br>（1）把这些水从$10^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$，水吸收的热量是$7.56\\times 10^{5}\\,\\mathrm{J}$（$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．<br>（2）小明烧水前观察到家里的电能表示数如图乙所示，他只让电热水壶正常工作，则水烧开后电能表的读数应为$2018.5\\,\\mathrm{kW}$•h．<br>（3）如家庭电路的实际电压为$200\\,\\mathrm{V}$，电热水壶的实际功率为$661.2\\,\\mathrm{W}$．",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道热水壶的容积（装满水的体积），利用密度公式求水的质量，利用吸热公式$Q_{\\text{吸}}=cm\\Delta t$可求水吸收的热量；<br>（2）已知电功率和通电时间根据$W=Pt$可求消耗的电能，单位换算后，加电能表的原示数可求．<br>（3）实际功率可利用P=$\\frac{{U}^{2}}{R}$及变形式计算．</p><p><b>解答</b> 解：（1）水的体积：$V=2\\,\\mathrm{L}=2\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>水的质量：<br>$m=\\rho V=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\times 10^{-3}\\,\\mathrm{m^{3}}=2\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm\\Delta t=cm$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）$=7.56\\times 10^{5}\\,\\mathrm{J}$；<br>（2）电路中消耗的电能：$W=Q=7.56\\times 10^{5}\\,\\mathrm{J}$，<br>烧水前电能表示数：<br>$W_{\\text{前}}=2018.3\\,\\mathrm{kW}$•$h+0.21\\,\\mathrm{kW}$•$h=0.21\\,\\mathrm{kW}$•h；<br>烧水后示数$W_{\\text{后}}=W_{\\text{前}}+Q=7.56\\times 10^{5}\\,\\mathrm{J}\\times\\frac{1}{3.6×1{0}^{6}}$kW•$h=2018.51\\,\\mathrm{kW}$•$h\\approx 2018.5\\,\\mathrm{kW}$•h；<br>（3）由P=$\\frac{{U}^{2}}{R}$得，电水壶的电阻：<br>R=$\\frac{{{U}_{\\text{额}}}^{2}}{{P}_{\\text{额}}}=\\frac{（220V）^{2}}{800W}=60.5\\,\\mathrm{\\Omega }$，<br>实际电压为$200\\,\\mathrm{V}$时，电水壶的实际功率：<br>$P_{\\text{实}}=\\frac{{{U}_{\\text{实}}}^{2}}{R}=\\frac{（200V）^{2}}{60.5Ω}\\approx 661.2\\,\\mathrm{W}$．<br>故答案为：（1）$7.56\\times 10^{5}$；（2）2018.5；（3）661.2．</p><p><b>点评</b> 本题考查用电器电阻、水吸收热量、实际功率的计算，本题关键：一是从铭牌得出相关信息，二是各公式及其公式变形的灵活运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．小明家新购买了一个美的牌电热水壶，铭牌上标有如图甲所示的数据，于是小明对电热水壶进行了如下研究：\n[图]\n（1）把这些水从$10^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$，水吸收的热量是$7.56\\times 10^{5}\\,\\mathrm{J}$（$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．\n（2）小明烧水前观察到家里的电能表示数如图乙所示，他只让电热水壶正常工作，则水烧开后电能表的读数应为$2018.5\\,\\mathrm{kW}$•h．\n（3）如家庭电路的实际电压为$200\\,\\mathrm{V}$，电热水壶的实际功率为$661.2\\,\\mathrm{W}$．",
+  "answerText": "分析 （1）知道热水壶的容积（装满水的体积），利用密度公式求水的质量，利用吸热公式$Q_{\\text{吸}}=cm\\Delta t$可求水吸收的热量；\n（2）已知电功率和通电时间根据$W=Pt$可求消耗的电能，单位换算后，加电能表的原示数可求．\n（3）实际功率可利用P=$\\frac{{U}^{2}}{R}$及变形式计算．\n解答 解：（1）水的体积：$V=2\\,\\mathrm{L}=2\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n水的质量：\n$m=\\rho V=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\times 10^{-3}\\,\\mathrm{m^{3}}=2\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm\\Delta t=cm$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）$=7.56\\times 10^{5}\\,\\mathrm{J}$；\n（2）电路中消耗的电能：$W=Q=7.56\\times 10^{5}\\,\\mathrm{J}$，\n烧水前电能表示数：\n$W_{\\text{前}}=2018.3\\,\\mathrm{kW}$•$h+0.21\\,\\mathrm{kW}$•$h=0.21\\,\\mathrm{kW}$•h；\n烧水后示数$W_{\\text{后}}=W_{\\text{前}}+Q=7.56\\times 10^{5}\\,\\mathrm{J}\\times\\frac{1}{3.6×1{0}^{6}}$kW•$h=2018.51\\,\\mathrm{kW}$•$h\\approx 2018.5\\,\\mathrm{kW}$•h；\n（3）由P=$\\frac{{U}^{2}}{R}$得，电水壶的电阻：\nR=$\\frac{{{U}_{\\text{额}}}^{2}}{{P}_{\\text{额}}}=\\frac{（220V）^{2}}{800W}=60.5\\,\\mathrm{\\Omega }$，\n实际电压为$200\\,\\mathrm{V}$时，电水壶的实际功率：\n$P_{\\text{实}}=\\frac{{{U}_{\\text{实}}}^{2}}{R}=\\frac{（200V）^{2}}{60.5Ω}\\approx 661.2\\,\\mathrm{W}$．\n故答案为：（1）$7.56\\times 10^{5}$；（2）2018.5；（3）661.2．\n点评 本题考查用电器电阻、水吸收热量、实际功率的计算，本题关键：一是从铭牌得出相关信息，二是各公式及其公式变形的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/288/609f5f32.png",
+      "local": "images/ef/efa7fd9c92e2286ee48a9251d1d3fe0e7b9966aa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_32ed50f844a3a4cea845091d66d9ea82",
+  "textHash": "ced39e471e3096dce6f1",
+  "crawledAt": "2026-12-11T14:09:24.550Z"
+}

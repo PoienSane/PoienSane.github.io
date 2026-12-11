@@ -1,0 +1,105 @@
+{
+  "id": "5f4b82a9564a5f34242d3614fb6e2074",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年四川省遂宁市射洪县中考物理模拟试卷（学优生）（解析版）",
+  "year": "2012",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某物理兴趣小组在课外实践活动中，制作了一个测量质量的电子秤，其原理如图中的虚线框所示，它主要有四部分构成：托盘和压力杠杆ABO，定值电阻$R_{}$，压力传感器R（电阻值会随所受压力大小发生变化的可变电阻，它随压力大小的变化关系如右图中的R-F图线），显示质量大小的仪表V（实质是电压表）．其中AB：$BO=4$：1．设托盘和杠杆组件的质量均可忽略不计，电源电压恒为$6\\,\\mathrm{V}$．（g取$10\\,\\mathrm{N/kg}$）<br>（1）托盘上不放物体时，电压表的示数如下图所示，则定值电阻$R_{}$的大小为多少？<br>（2）该电子秤能够称量的最大质量是多少？<br>（3）某同学在一玻璃缸中倒上半缸水，放在该电子秤托盘上，然后用弹簧秤通过细线竖直悬挂一物体，将物体完全浸没在水中（物体与玻璃缸壁无接触）后，读得电压表示数为$2\\,\\mathrm{V}$，弹簧秤示数为$F=14\\,\\mathrm{N}$，已知玻璃缸和水的总质量为$M=6.0Kg$．试求该物体在水中受到的浮力大小．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由图示电压表读出电压表示数，托盘不放物体时，压力传感器受到的压力为零，由R-F图象求出此时压力传感器的阻值，由串联电路特点求出压力传感器电压，由欧姆定律求出电路电流，最后由欧姆定律求出定值电阻阻值．<br>（2）传感器受到的压力最大时，所测物体质量最大，由R-F图象求出最大压力，然后由杠杆平衡条件求出所测物体的最大质量．<br>（3）根据电压表示数，由串联电路特点及欧姆定律求出压力传感器接入电路的阻值，<br>由R-F图象求出此时压力传感器受到的压力，然后由杠杆平衡条件求出托盘的压力，然后求出物体受到的浮力．<br><em>解答：</em>解：（1）由图示电压表可知，电压表示数$U_{}=1\\,\\mathrm{V}$，<br>由R-F图象可知，此时压力传感器阻值$R=30\\,\\mathrm{\\Omega }$，<br>压强传感器电压$U_{R}=U-U_{}=6\\,\\mathrm{V}-1\\,\\mathrm{V}=5\\,\\mathrm{V}$，<br>电路电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/2.png\">A，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/3.png\">，<br>∴电阻$R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/5.png\">$=6\\,\\mathrm{\\Omega }$；<br>（2）由R-F图象可知，压力传感器所能承受的最大压力$F=40\\,\\mathrm{N}$，<br>AB：$BO=4$：1，AO：$BO=5$：1，<br>由杠杆平衡条件得：$F\\times AO=mg\\times BO$，<br>则所测量的最大质量m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/7.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/8.png\">$=20\\,\\mathrm{kg}$；<br>（3）电压表示数$U_{}$′$=2\\,\\mathrm{V}$，此时压强传感器电压$U_{R}$′$=U-U_{}$′$=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>∵串联电路电流处处相等，I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/9.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/14.png\">，<br>传感器电阻阻值$R=2R_{}=2\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，<br>由R-F可知此时传感器受到压力F′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/15.png\">$\\times 12\\,\\mathrm{\\Omega }=16\\,\\mathrm{N}$，<br>由杠杆平衡条件得：F′$\\times AO=F_{B}\\times BO$，<br>即F′$\\times AO=F_{B}\\times BO$，$F_{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/16.png\">$=16\\,\\mathrm{N}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/17.png\">$=90\\,\\mathrm{N}$，<br>物体浸在水中受到的浮力等于它对水的压力，<br>由平衡条件得：$F_{B}=Mg+F_{\\text{浮}}$，<br>物体受到的浮力$F_{\\text{浮}}=F_{B}-Mg=90\\,\\mathrm{N}-6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=30\\,\\mathrm{N}$．<br>答：（1）定值电阻$R_{}$的大小为$6\\,\\mathrm{\\Omega }$．<br>（2）该电子秤能够称量的最大质量是$20\\,\\mathrm{kg}$．<br>（3）物体在水中受到的浮力大小为$30\\,\\mathrm{N}$．<br><em>点评：</em>本题难度较大，由R-F图象找出压力与电阻的关系、熟练应用串联电路特点及欧姆定律、杠杆平衡条件是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某物理兴趣小组在课外实践活动中，制作了一个测量质量的电子秤，其原理如图中的虚线框所示，它主要有四部分构成：托盘和压力杠杆ABO，定值电阻$R_{}$，压力传感器R（电阻值会随所受压力大小发生变化的可变电阻，它随压力大小的变化关系如右图中的R-F图线），显示质量大小的仪表V（实质是电压表）．其中AB：$BO=4$：1．设托盘和杠杆组件的质量均可忽略不计，电源电压恒为$6\\,\\mathrm{V}$．（g取$10\\,\\mathrm{N/kg}$）\n（1）托盘上不放物体时，电压表的示数如下图所示，则定值电阻$R_{}$的大小为多少？\n（2）该电子秤能够称量的最大质量是多少？\n（3）某同学在一玻璃缸中倒上半缸水，放在该电子秤托盘上，然后用弹簧秤通过细线竖直悬挂一物体，将物体完全浸没在水中（物体与玻璃缸壁无接触）后，读得电压表示数为$2\\,\\mathrm{V}$，弹簧秤示数为$F=14\\,\\mathrm{N}$，已知玻璃缸和水的总质量为$M=6.0Kg$．试求该物体在水中受到的浮力大小．\n[图]",
+  "answerText": "分析：（1）由图示电压表读出电压表示数，托盘不放物体时，压力传感器受到的压力为零，由R-F图象求出此时压力传感器的阻值，由串联电路特点求出压力传感器电压，由欧姆定律求出电路电流，最后由欧姆定律求出定值电阻阻值．\n（2）传感器受到的压力最大时，所测物体质量最大，由R-F图象求出最大压力，然后由杠杆平衡条件求出所测物体的最大质量．\n（3）根据电压表示数，由串联电路特点及欧姆定律求出压力传感器接入电路的阻值，\n由R-F图象求出此时压力传感器受到的压力，然后由杠杆平衡条件求出托盘的压力，然后求出物体受到的浮力．\n解答：解：（1）由图示电压表可知，电压表示数$U_{}=1\\,\\mathrm{V}$，\n由R-F图象可知，此时压力传感器阻值$R=30\\,\\mathrm{\\Omega }$，\n压强传感器电压$U_{R}=U-U_{}=6\\,\\mathrm{V}-1\\,\\mathrm{V}=5\\,\\mathrm{V}$，\n电路电流I=[图]$=$[图]$=$[图]A，\n∵I=[图]，\n∴电阻$R_{}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n（2）由R-F图象可知，压力传感器所能承受的最大压力$F=40\\,\\mathrm{N}$，\nAB：$BO=4$：1，AO：$BO=5$：1，\n由杠杆平衡条件得：$F\\times AO=mg\\times BO$，\n则所测量的最大质量m=[图]$=$[图]$\\times$[图]$=20\\,\\mathrm{kg}$；\n（3）电压表示数$U_{}$′$=2\\,\\mathrm{V}$，此时压强传感器电压$U_{R}$′$=U-U_{}$′$=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n∵串联电路电流处处相等，I=[图]，\n∴[图]$=$[图]$=$[图]$=$[图]$=$[图]，\n传感器电阻阻值$R=2R_{}=2\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，\n由R-F可知此时传感器受到压力F′$=$[图]$\\times 12\\,\\mathrm{\\Omega }=16\\,\\mathrm{N}$，\n由杠杆平衡条件得：F′$\\times AO=F_{B}\\times BO$，\n即F′$\\times AO=F_{B}\\times BO$，$F_{B}=$[图]$=16\\,\\mathrm{N}\\times$[图]$=90\\,\\mathrm{N}$，\n物体浸在水中受到的浮力等于它对水的压力，\n由平衡条件得：$F_{B}=Mg+F_{\\text{浮}}$，\n物体受到的浮力$F_{\\text{浮}}=F_{B}-Mg=90\\,\\mathrm{N}-6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=30\\,\\mathrm{N}$．\n答：（1）定值电阻$R_{}$的大小为$6\\,\\mathrm{\\Omega }$．\n（2）该电子秤能够称量的最大质量是$20\\,\\mathrm{kg}$．\n（3）物体在水中受到的浮力大小为$30\\,\\mathrm{N}$．\n点评：本题难度较大，由R-F图象找出压力与电阻的关系、熟练应用串联电路特点及欧姆定律、杠杆平衡条件是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_ST/images0.png",
+      "local": "images/70/7074454e79265fad77c78a4dbbbbe84fdd454804.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/0.png",
+      "local": "images/99/99103e9067db6ed11d5bfcf8eab77c8317aab8ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/1.png",
+      "local": "images/bb/bba2f2318009732e4925a1cb05779e23f99a5951.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/2.png",
+      "local": "images/05/0567cef3dcdbc5b82f88ca68baa856394c7c73b6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/3.png",
+      "local": "images/86/863deb8d14089eaa85cb2bc6d4f8834f98f02f79.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/4.png",
+      "local": "images/25/25a6b361f7b382041856450a813eb6c57233925e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/5.png",
+      "local": "images/60/6018f3c999ead444ca291aa74d8a202e9f7b0680.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/6.png",
+      "local": "images/f4/f4a320bc236c0f1da8ab5cf98751ffbca7ba211e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/7.png",
+      "local": "images/99/99fa756d218689df856f7cb3ec0df41c4cc8f5fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/8.png",
+      "local": "images/4e/4e87cdfba9d3ecae80fe91b61b417470b309a460.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/9.png",
+      "local": "images/89/89134638ca8efa8fe3bd150e6ce0c059f01dcbfe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/10.png",
+      "local": "images/0d/0dd4c6bf0623fe7856cfd681af2c01d20ac14500.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/11.png",
+      "local": "images/d6/d6edbe60c811754f006a74900a7fdee5a1bf8082.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/12.png",
+      "local": "images/de/de8aa917b686370e885311cce25546a4108de1d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/13.png",
+      "local": "images/05/054f4ddaf46c417e4f6e5891ac8a5abb67cc4d66.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/14.png",
+      "local": "images/c6/c69743d03940aa628f981fce94e287ea66513a0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/15.png",
+      "local": "images/ce/cea288544733306beaecff6161f13d877e0ef326.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/16.png",
+      "local": "images/11/111d8a6a7d54277d768f121b17cd6f784c88b4d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723897191078/SYS201310241507238971910019_DA/17.png",
+      "local": "images/5f/5fc562602faa4245c8aa4b78c1197a3b3a8a04f7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5f4b82a9564a5f34242d3614fb6e2074",
+  "textHash": "0c1c07fc0df9fff067c0",
+  "crawledAt": "2026-12-11T13:47:59.259Z"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "734a9b61b52fe014c465779605ee47fe",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省南京市白下区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有一种测量人的体重和身高的电子秤，其测体重部分的原理如图中的虚线框所示，它主<br>要由三部分构成：踏板和压力杠杆ABO，压力传感器R（电阻值会随所受压力大小发生变化的可变电阻），显示体重大小的仪表（实质是电流表）．其中AO：$BO=4$：1，压力传感器R表面能承受的最大压强为$2\\times 10^{6}\\,\\mathrm{Pa}$，且已知压力传感器R的电阻与所受压力的关系如下表所示．<br><table><tbody><tr><td>压力$F/N$</td><td></td><td>50</td><td>100</td><td>150</td><td>200</td><td>250</td><td>300</td><td>…</td></tr><tr><td>电阻$R/\\Omega$</td><td>300</td><td>270</td><td>240</td><td>210</td><td>180</td><td>150</td><td>120</td><td>…</td></tr></tbody></table>设踏板和杠杆组件的质量可以忽略不计，接通电源后，压力传感器两端的电压恒为$4.8\\,\\mathrm{V}$．请回答：<br>（1）踏板空载时，电流表读数是______mA．<br>（2）若压杆与压力传感器之间的接触面积是$2\\times 10^{-4}\\,\\mathrm{m^{2}}$，则该秤的最大称量值是多少Kg？<br>（3）为了把电流表A的表盘改装成电子秤表盘，我们需要确定踏板上人的体重G与电流表的示数I的关系．请你根据题中压力F与电阻R的相关信息，推导出电流表的示数I与体重G的关系式（要求写出主要的推导过程）．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）踏板空载时，通过表中信息可以得出电阻大小，利用欧姆定律可以求电流；<br>（2）利用压强公式求出压力传感器R表面能承受的最大压力，再根据杠杆的平衡条件求出该秤的最大称量值；<br>（3）已知人的体重G根据杠杆的平衡条件求出压力传感器R表面承受的压力，再根据压力传感器R的电阻与所受压力的关系求出压力和电阻的关系式，进一步求出压力传感器R的电阻，最后根据欧姆定律求出踏板上人的体重G与电流表的示数I的关系．<br><em>解答：</em>解：（1）踏板空载时电流表读数为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/1.png\">$=0.016\\,\\mathrm{A}=16\\,\\mathrm{mA}$；<br>（2）压力传感器R表面能承受的最大压力为$F=pS=2\\times 10^{6}\\,\\mathrm{Pa}\\times 2\\times 10^{-4}\\,\\mathrm{m^{2}}=400\\,\\mathrm{N}$，<br>根据$F\\times AO=F$′$\\times BO$得，<br>该秤的最大称量值为F′$=F\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/2.png\">$=400\\,\\mathrm{N}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/3.png\">$=1600\\,\\mathrm{N}$；<br>该秤的最大称量值m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/5.png\">$=160\\,\\mathrm{kg}$；<br>（3）根据$F\\times AO=F$′$\\times BO$得，人的体重G作用在压力传感器R表面上的压力为$F=G\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/7.png\">；<br>由表格数据可得压力传感器R的电阻与所受压力的关系为$R=300-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/8.png\">F，<br>故此时对应的电阻为300-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/9.png\">G，<br>所以此时电流表的示数为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/10.png\">．<br>答：（1）踏板空载时，电流表读数$16\\,\\mathrm{mA}$；<br>（2）该秤的最大称量值是$160\\,\\mathrm{kg}$；<br>（3）把电流表A的表盘改装成电子秤表盘时踏板上人的体重G与电流表的示数I的关系为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/11.png\">．<br><em>点评：</em>本题考查了杠杆的平衡条件的应用和欧姆定律的计算，关键是相关知识的灵活运用，难点是根据表格信息得出压力传感器R的电阻与所受压力的关系表达式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一种测量人的体重和身高的电子秤，其测体重部分的原理如图中的虚线框所示，它主\n要由三部分构成：踏板和压力杠杆ABO，压力传感器R（电阻值会随所受压力大小发生变化的可变电阻），显示体重大小的仪表（实质是电流表）．其中AO：$BO=4$：1，压力传感器R表面能承受的最大压强为$2\\times 10^{6}\\,\\mathrm{Pa}$，且已知压力传感器R的电阻与所受压力的关系如下表所示．\n压力$F/N$ | | 50 | 100 | 150 | 200 | 250 | 300 | … | \n电阻$R/\\Omega$ | 300 | 270 | 240 | 210 | 180 | 150 | 120 | … | \n设踏板和杠杆组件的质量可以忽略不计，接通电源后，压力传感器两端的电压恒为$4.8\\,\\mathrm{V}$．请回答：\n（1）踏板空载时，电流表读数是______mA．\n（2）若压杆与压力传感器之间的接触面积是$2\\times 10^{-4}\\,\\mathrm{m^{2}}$，则该秤的最大称量值是多少Kg？\n（3）为了把电流表A的表盘改装成电子秤表盘，我们需要确定踏板上人的体重G与电流表的示数I的关系．请你根据题中压力F与电阻R的相关信息，推导出电流表的示数I与体重G的关系式（要求写出主要的推导过程）．\n[图]",
+  "answerText": "分析：（1）踏板空载时，通过表中信息可以得出电阻大小，利用欧姆定律可以求电流；\n（2）利用压强公式求出压力传感器R表面能承受的最大压力，再根据杠杆的平衡条件求出该秤的最大称量值；\n（3）已知人的体重G根据杠杆的平衡条件求出压力传感器R表面承受的压力，再根据压力传感器R的电阻与所受压力的关系求出压力和电阻的关系式，进一步求出压力传感器R的电阻，最后根据欧姆定律求出踏板上人的体重G与电流表的示数I的关系．\n解答：解：（1）踏板空载时电流表读数为I=[图]$=$[图]$=0.016\\,\\mathrm{A}=16\\,\\mathrm{mA}$；\n（2）压力传感器R表面能承受的最大压力为$F=pS=2\\times 10^{6}\\,\\mathrm{Pa}\\times 2\\times 10^{-4}\\,\\mathrm{m^{2}}=400\\,\\mathrm{N}$，\n根据$F\\times AO=F$′$\\times BO$得，\n该秤的最大称量值为F′$=F\\times$[图]$=400\\,\\mathrm{N}\\times$[图]$=1600\\,\\mathrm{N}$；\n该秤的最大称量值m=[图]$=$[图]$=160\\,\\mathrm{kg}$；\n（3）根据$F\\times AO=F$′$\\times BO$得，人的体重G作用在压力传感器R表面上的压力为$F=G\\times$[图]$=$[图]；\n由表格数据可得压力传感器R的电阻与所受压力的关系为$R=300-$[图]F，\n故此时对应的电阻为300-[图]G，\n所以此时电流表的示数为I=[图]．\n答：（1）踏板空载时，电流表读数$16\\,\\mathrm{mA}$；\n（2）该秤的最大称量值是$160\\,\\mathrm{kg}$；\n（3）把电流表A的表盘改装成电子秤表盘时踏板上人的体重G与电流表的示数I的关系为I=[图]．\n点评：本题考查了杠杆的平衡条件的应用和欧姆定律的计算，关键是相关知识的灵活运用，难点是根据表格信息得出压力传感器R的电阻与所受压力的关系表达式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_ST/images0.png",
+      "local": "images/db/db88afbc7b87b8adf6c65a921204b2ba26e298c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/0.png",
+      "local": "images/48/480770bf492587a7f9b08f4a79638893e6a43e7c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/1.png",
+      "local": "images/12/12175b16e23ca44d5942801de8c9ba23f850c808.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/2.png",
+      "local": "images/da/daadced31d69648a50caaccda2a9c77f1f9b0350.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/3.png",
+      "local": "images/a3/a31362f7e39fceb16ed8f8d04760a0183ef3a5b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/4.png",
+      "local": "images/1f/1f2c3ec37d13a41119209a134d0b2f0f48dc4553.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/5.png",
+      "local": "images/5d/5d81809418cd7b40f42937b57b99020a40d7d294.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/6.png",
+      "local": "images/6d/6d9647974b421697e787ae9f8a5001036309ff20.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/7.png",
+      "local": "images/3c/3c50b0ef71dc185ce08bc00a0d2b89976ba82bf3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/8.png",
+      "local": "images/dd/dde5c0c09f7b891585bbaa2bebb7cc46b059bed3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/9.png",
+      "local": "images/8f/8fd54b26d98f4aef3d1f2f2c1cea9a95786f7ab4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/10.png",
+      "local": "images/88/88f2d448c8401540bc1ae34fff4703e337fdda25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514032_DA/11.png",
+      "local": "images/88/8874be6da2be7649ffd5586c86a02e784ac9984b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_734a9b61b52fe014c465779605ee47fe",
+  "textHash": "5912e766d534adaa78d0",
+  "crawledAt": "2026-12-11T13:52:04.216Z"
+}

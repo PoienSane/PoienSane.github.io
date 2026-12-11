@@ -1,0 +1,73 @@
+{
+  "id": "17aa3367bf05990106b0f5216695166d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年江苏省宿迁市沭阳县广宇学校九年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图，是一个电热毯示意电路图，$R_{}$是电热毯中的电阻丝，R是与电热毯电阻丝串联的电阻．电热毯上标有“$220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”字样，S是控制电热毯处于加热状态或保温状态的开关．<br>（1）试说明开关S断开时，电热毯是处于加热状态还是保温状态？<br>（2）求$R_{}$的阻值是多大？<br>（3）若要求保温时总功率为$40\\,\\mathrm{W}$，求电阻R的阻值是多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据上图S闭合时，电路中只有$R_{}$工作，S断开时，R与$R_{}$串联在电路中，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/0.png\">判断状态；<br>（2）由铭牌可知额定电压和额定功率，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/1.png\">求出$R_{}$的阻值；<br>（3）已知保温时的总功率，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/2.png\">求出此时电路的总电阻，再根据电阻的串联求出电阻R的阻值．<br><em>解答：</em>解：（1）开关S断开时，电热毯是处于保温状态．<br>因为如图所示当开关S断开时，$R_{}$与R串联，P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/4.png\">，<br>当S闭合时，R被短路，此时P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/5.png\">．<br>所以，闭合时的功率比断开时的大，因此S断开时，电热毯处于保温状态．<br>（2）$R_{}$的阻值：<br>$R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/7.png\">$=484\\,\\mathrm{\\Omega }$；<br>（3）保温时，电路的总电阻：<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/9.png\">$=1210\\,\\mathrm{\\Omega }$，<br>所以$R=R_{\\text{总}}-R_{}=1210\\,\\mathrm{\\Omega }-484\\,\\mathrm{\\Omega }=726\\,\\mathrm{\\Omega }$．<br>答：（1）开关S断开时，电热毯是处于保温状态；<br>（2）$R_{}$的阻值是$484\\,\\mathrm{\\Omega }$；<br>（3）电阻R的阻值是$726\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题主要考查学生对电功率的计算，串联电路的电压规律，电阻，电功计算公式的应用等知识点的理解和掌握，此题涉及的知识点较多，有点难度，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，是一个电热毯示意电路图，$R_{}$是电热毯中的电阻丝，R是与电热毯电阻丝串联的电阻．电热毯上标有“$220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”字样，S是控制电热毯处于加热状态或保温状态的开关．\n（1）试说明开关S断开时，电热毯是处于加热状态还是保温状态？\n（2）求$R_{}$的阻值是多大？\n（3）若要求保温时总功率为$40\\,\\mathrm{W}$，求电阻R的阻值是多大？\n[图]",
+  "answerText": "分析：（1）根据上图S闭合时，电路中只有$R_{}$工作，S断开时，R与$R_{}$串联在电路中，根据P=[图]判断状态；\n（2）由铭牌可知额定电压和额定功率，根据R=[图]求出$R_{}$的阻值；\n（3）已知保温时的总功率，根据R=[图]求出此时电路的总电阻，再根据电阻的串联求出电阻R的阻值．\n解答：解：（1）开关S断开时，电热毯是处于保温状态．\n因为如图所示当开关S断开时，$R_{}$与R串联，P=[图]$=$[图]，\n当S闭合时，R被短路，此时P=[图]．\n所以，闭合时的功率比断开时的大，因此S断开时，电热毯处于保温状态．\n（2）$R_{}$的阻值：\n$R_{}=$[图]$=$[图]$=484\\,\\mathrm{\\Omega }$；\n（3）保温时，电路的总电阻：\n$R_{\\text{总}}=$[图]$=$[图]$=1210\\,\\mathrm{\\Omega }$，\n所以$R=R_{\\text{总}}-R_{}=1210\\,\\mathrm{\\Omega }-484\\,\\mathrm{\\Omega }=726\\,\\mathrm{\\Omega }$．\n答：（1）开关S断开时，电热毯是处于保温状态；\n（2）$R_{}$的阻值是$484\\,\\mathrm{\\Omega }$；\n（3）电阻R的阻值是$726\\,\\mathrm{\\Omega }$．\n点评：本题主要考查学生对电功率的计算，串联电路的电压规律，电阻，电功计算公式的应用等知识点的理解和掌握，此题涉及的知识点较多，有点难度，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_ST/images0.png",
+      "local": "images/c0/c06a0ba119588803b2e7bf4b2c687ebe79e6d45a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/0.png",
+      "local": "images/ec/ec8d104172f6ea2682790b3d98382ee569f45fda.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/1.png",
+      "local": "images/5d/5dfb4e0809f07a13a82645a35ac85425a7d0ca5f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/2.png",
+      "local": "images/1f/1fe55f15120c1fd339f119d38f4066db2e4b648c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/3.png",
+      "local": "images/4c/4c1fcf41aab65bb5a018bd09bc92d134f23cfd81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/4.png",
+      "local": "images/98/98d4645faee3bcf75edc996482a5c7abdac2b7c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/5.png",
+      "local": "images/d3/d3eac3f01ee6853f143836ed225d179d6f05f9dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/6.png",
+      "local": "images/ac/ace49fcec6c9dd00eb2ec6538df71b96c53c5b66.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/7.png",
+      "local": "images/ce/ce7b1ff124b1b6924fe904bc392624a4ffb7207f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/8.png",
+      "local": "images/43/43ac5635c6c4c9e5c349df8b6cb2542aa13a032b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355369646439132/SYS201310271355369646439025_DA/9.png",
+      "local": "images/7e/7eb0410c68080182b274da400ce007d823880fbb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_17aa3367bf05990106b0f5216695166d",
+  "textHash": "2a3838e9bad9d435b6da",
+  "crawledAt": "2026-12-11T13:51:14.007Z"
+}

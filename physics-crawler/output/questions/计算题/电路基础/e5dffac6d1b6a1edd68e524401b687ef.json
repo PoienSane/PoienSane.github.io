@@ -1,0 +1,33 @@
+{
+  "id": "e5dffac6d1b6a1edd68e524401b687ef",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/34/4666cf8e.png\">（2008?玉溪模拟）如图所示，电源电压为$6\\,\\mathrm{V}$，$R_{1}=R_{2}=30\\,\\mathrm{\\Omega }$，求：<br>①当开关S断开时，电路中的总电阻、和$\\mathrm{R_{2}}$两端的电压；<br>②当开关S闭合时，电流表示数和$\\mathrm{R_{2}}$两端的电压．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，当开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，根据电阻的串联特点求出电路中的总电阻，根据欧姆定律求出电路中电流，进一步求出$\\mathrm{R_{2}}$两端的电压；当开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中电流，根据欧姆定律求出电流表的示数．</p><p><em>解答：</em>解：（1）当开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，<br>电路中的总电阻为$R=R_{1}+R_{2}=30\\,\\mathrm{\\Omega }+30\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，<br>电路中的电流为I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$60\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.1\\,\\mathrm{A}$，<br>$\\mathrm{R_{2}}$两端的电压为$U_{2}=IR_{2}=0.1\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；<br>当开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，<br>所以$\\mathrm{R_{2}}$两端的电压为0，<br>此时电路中的电流为I′$=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$30\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，即电流表的示数为$0.2\\,\\mathrm{A}$．<br>答：（1）当开关S断开时，电路中的总电阻为60欧；$\\mathrm{R_{2}}$两端的电压为$3\\,\\mathrm{V}$；<br>（2）当开关S闭合时，电流表示数为$0.2\\,\\mathrm{A}$；$\\mathrm{R_{2}}$两端的电压为0．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律的简单计算，以及电路的三种状态的应用，是一道较为基础的习题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?玉溪模拟）如图所示，电源电压为$6\\,\\mathrm{V}$，$R_{1}=R_{2}=30\\,\\mathrm{\\Omega }$，求：\n①当开关S断开时，电路中的总电阻、和$\\mathrm{R_{2}}$两端的电压；\n②当开关S闭合时，电流表示数和$\\mathrm{R_{2}}$两端的电压．",
+  "answerText": "分析：由电路图可知，当开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，根据电阻的串联特点求出电路中的总电阻，根据欧姆定律求出电路中电流，进一步求出$\\mathrm{R_{2}}$两端的电压；当开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中电流，根据欧姆定律求出电流表的示数．\n解答：解：（1）当开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，\n电路中的总电阻为$R=R_{1}+R_{2}=30\\,\\mathrm{\\Omega }+30\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，\n电路中的电流为I=U | \nR | \n$=$$6\\,\\mathrm{V}$ | \n$60\\,\\mathrm{\\Omega }$ | \n$=0.1\\,\\mathrm{A}$，\n$\\mathrm{R_{2}}$两端的电压为$U_{2}=IR_{2}=0.1\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；\n当开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，\n所以$\\mathrm{R_{2}}$两端的电压为0，\n此时电路中的电流为I′$=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$30\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，即电流表的示数为$0.2\\,\\mathrm{A}$．\n答：（1）当开关S断开时，电路中的总电阻为60欧；$\\mathrm{R_{2}}$两端的电压为$3\\,\\mathrm{V}$；\n（2）当开关S闭合时，电流表示数为$0.2\\,\\mathrm{A}$；$\\mathrm{R_{2}}$两端的电压为0．\n点评：本题考查了串联电路的特点和欧姆定律的简单计算，以及电路的三种状态的应用，是一道较为基础的习题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/34/4666cf8e.png",
+      "local": "images/76/760f21ae41451a76a6b60552a5af42afd8520312.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e5dffac6d1b6a1edd68e524401b687ef",
+  "textHash": "a982702423c805185a44",
+  "crawledAt": "2026-12-11T14:06:59.344Z"
+}

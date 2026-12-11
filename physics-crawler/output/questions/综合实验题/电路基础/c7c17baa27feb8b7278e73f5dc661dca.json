@@ -1,0 +1,57 @@
+{
+  "id": "c7c17baa27feb8b7278e73f5dc661dca",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009-2010学年北京市宣武区育才学校八年级（上）期末物理试卷（解析版）",
+  "year": "2009",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "小刚做测定小灯泡额定功率的实验，实验桌上备有下列器材：额定电压为$2.5\\,\\mathrm{V}$的小灯泡、电压未知的电源（两端电压不变）、阻值为R的定值电阻、滑动变阻器、电压表各一只、三个开关和导线若干．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_ST/images0.png\"><br>（1）小刚设计实验方案测量小灯泡的额定功率，小丽帮他连接了一部分实验电路（如图所示），请你按设计要求完成图所示的剩余部分实验电路的连接．<br>（2）请写出本实验主要测量步骤及所测物理量：按图连接电路，______．<br>（3）本实验中计算小灯泡额定功率的表达式P=______．",
+  "options": [],
+  "answer": "<em>分析：</em>测定灯泡的额定功率，需要测得灯泡的额定电压和额定电流．",
+  "analysis": "定值电阻R与灯泡串联，找电流相等，图中只有电压表，没有电流表，要借助已知定值电阻求得灯泡的电压．<br>当定值电阻与灯泡串联时，通过开关的闭合与断开，把电压表并联在灯泡两端，移动滑动变阻器滑片，使灯泡两端电压为$2.5\\,\\mathrm{V}$，保持滑动变阻器滑片位置不动，闭合断开开关，使电压表测灯泡正常工作时的灯泡与定值电阻两端的总电压．<br>求得定值电阻两端电压，求得定值电阻的电流，即灯泡的额定电流，根据$P=UI$计算灯泡的额定功率．<br><em>解答：</em>解：（1）通过开关的闭合与断开，电压表能测灯泡两端电压，能测灯泡与定值电阻两端电压，如图：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/images0.png\"><br>实验步骤：<br>闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，断开$\\mathrm{S_{2}}$，调节滑片P使电压表示数为$U_{1}=2.5\\,\\mathrm{V}$，并记录$\\mathrm{U_{1}}$；<br>断开$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，记录电压表示数$\\mathrm{U_{2}}$．<br> 串联电路电流相等，所以，$I=I_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/1.png\"><br>所以，灯泡的额定功率为：$P=UI=2.5\\,\\mathrm{V}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/3.png\">．<br>故答案为：（1）实验电路连接如图；<br>（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，断开$\\mathrm{S_{2}}$，调节滑片P使电压表示数为$U_{1}=2.5\\,\\mathrm{V}$，并记录$\\mathrm{U_{1}}$；断开$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，记录电压表示数$\\mathrm{U_{2}}$．<br>（3）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/4.png\">．<br><em>点评：</em>没有电压表，利用定值电阻和电流表以及其他元件测量电阻的阻值时，一般设计成并联电路，找电压相等列等式求出被测电阻；没有电流表，利用电压表和定值电阻以及其他元件测量电阻的阻值时，一般设计成串联电路，找电流相等列等式求出被测电阻．",
+  "answerIsImage": false,
+  "stemText": "小刚做测定小灯泡额定功率的实验，实验桌上备有下列器材：额定电压为$2.5\\,\\mathrm{V}$的小灯泡、电压未知的电源（两端电压不变）、阻值为R的定值电阻、滑动变阻器、电压表各一只、三个开关和导线若干．\n[图]\n（1）小刚设计实验方案测量小灯泡的额定功率，小丽帮他连接了一部分实验电路（如图所示），请你按设计要求完成图所示的剩余部分实验电路的连接．\n（2）请写出本实验主要测量步骤及所测物理量：按图连接电路，______．\n（3）本实验中计算小灯泡额定功率的表达式P=______．",
+  "answerText": "分析：测定灯泡的额定功率，需要测得灯泡的额定电压和额定电流． 定值电阻R与灯泡串联，找电流相等，图中只有电压表，没有电流表，要借助已知定值电阻求得灯泡的电压．\n当定值电阻与灯泡串联时，通过开关的闭合与断开，把电压表并联在灯泡两端，移动滑动变阻器滑片，使灯泡两端电压为$2.5\\,\\mathrm{V}$，保持滑动变阻器滑片位置不动，闭合断开开关，使电压表测灯泡正常工作时的灯泡与定值电阻两端的总电压．\n求得定值电阻两端电压，求得定值电阻的电流，即灯泡的额定电流，根据$P=UI$计算灯泡的额定功率．\n解答：解：（1）通过开关的闭合与断开，电压表能测灯泡两端电压，能测灯泡与定值电阻两端电压，如图：\n[图]\n实验步骤：\n闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，断开$\\mathrm{S_{2}}$，调节滑片P使电压表示数为$U_{1}=2.5\\,\\mathrm{V}$，并记录$\\mathrm{U_{1}}$；\n断开$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，记录电压表示数$\\mathrm{U_{2}}$．\n 串联电路电流相等，所以，$I=I_{}=$[图]$=$[图]\n所以，灯泡的额定功率为：$P=UI=2.5\\,\\mathrm{V}\\times$[图]$=$[图]．\n故答案为：（1）实验电路连接如图；\n（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，断开$\\mathrm{S_{2}}$，调节滑片P使电压表示数为$U_{1}=2.5\\,\\mathrm{V}$，并记录$\\mathrm{U_{1}}$；断开$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，记录电压表示数$\\mathrm{U_{2}}$．\n（3）[图]．\n点评：没有电压表，利用定值电阻和电流表以及其他元件测量电阻的阻值时，一般设计成并联电路，找电压相等列等式求出被测电阻；没有电流表，利用电压表和定值电阻以及其他元件测量电阻的阻值时，一般设计成串联电路，找电流相等列等式求出被测电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_ST/images0.png",
+      "local": "images/f7/f782ef73cea7817f458a504397fdded89e97f766.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/images0.png",
+      "local": "images/c7/c724198297150a5e3ff454741da53eca1820afd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/0.png",
+      "local": "images/ba/ba673f65fb02006bf93d519e25b0bc198c59dcd0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/1.png",
+      "local": "images/a8/a8524df70266a3af18689e926564329ab60eeab8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/2.png",
+      "local": "images/d5/d5a82b00890388bc75ff21e1b736c179c0acac9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/3.png",
+      "local": "images/15/15aa55791340cdd8bb4ae07a22bf9178d84bb275.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124954973544363/SYS201310291249549735443037_DA/4.png",
+      "local": "images/3c/3c4112cfcf36b0ddc5f3d8ed0bb5fe1c09d0ef21.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c7c17baa27feb8b7278e73f5dc661dca",
+  "textHash": "60e80ae3244e34bedee2",
+  "crawledAt": "2026-12-11T14:09:40.952Z"
+}

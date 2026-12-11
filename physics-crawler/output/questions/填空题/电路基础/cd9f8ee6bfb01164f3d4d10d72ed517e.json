@@ -1,0 +1,41 @@
+{
+  "id": "cd9f8ee6bfb01164f3d4d10d72ed517e",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年福建省厦门市同安区中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某测电笔中有一个阻值为$1100\\,\\mathrm{k\\Omega }$的高值阻值，这个电阻与发光氖管是<u> </u>联连接的；用它测家庭电路的火线时，氖管发光，这时通过人体的电流约为<u> </u>mA．",
+  "options": [],
+  "answer": "<em>分析：</em>要求解电流的大小可结合欧姆定律公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145417755480995/SYS201310241454177554809020_DA/0.png\">进行求解，家庭电路的额定电压是$220\\,\\mathrm{V}$；<br>电阻与氖管串联后的总电阻等于两者之和，它们并联后的总电阻小于最小的电阻，结合此规律判断它们的连接方式．<br><em>解答：</em>解：当用测电笔测火线时，电流需要经过人体，所以电流应该很小，因此电阻需要很大，故应该将高值电阻串联在电路中；<br>已知家庭额定电压为$220\\,\\mathrm{V}$，电阻为$1100\\,\\mathrm{k\\Omega }$，由欧姆定律公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145417755480995/SYS201310241454177554809020_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145417755480995/SYS201310241454177554809020_DA/2.png\">$=2\\times 10^{-4}\\,\\mathrm{A}=0.2\\,\\mathrm{mA}$；<br>故答案为：串，0.2．<br><em>点评：</em>此题考查的是结合欧姆定律公式判断用电器的连接方式，知道串联电路和并联电路的总阻值特点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某测电笔中有一个阻值为$1100\\,\\mathrm{k\\Omega }$的高值阻值，这个电阻与发光氖管是 联连接的；用它测家庭电路的火线时，氖管发光，这时通过人体的电流约为 mA．",
+  "answerText": "分析：要求解电流的大小可结合欧姆定律公式I=[图]进行求解，家庭电路的额定电压是$220\\,\\mathrm{V}$；\n电阻与氖管串联后的总电阻等于两者之和，它们并联后的总电阻小于最小的电阻，结合此规律判断它们的连接方式．\n解答：解：当用测电笔测火线时，电流需要经过人体，所以电流应该很小，因此电阻需要很大，故应该将高值电阻串联在电路中；\n已知家庭额定电压为$220\\,\\mathrm{V}$，电阻为$1100\\,\\mathrm{k\\Omega }$，由欧姆定律公式I=[图]$=$[图]$=2\\times 10^{-4}\\,\\mathrm{A}=0.2\\,\\mathrm{mA}$；\n故答案为：串，0.2．\n点评：此题考查的是结合欧姆定律公式判断用电器的连接方式，知道串联电路和并联电路的总阻值特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145417755480995/SYS201310241454177554809020_DA/0.png",
+      "local": "images/68/6882e43d2fab77d2e09878be76a294ac18bd526e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145417755480995/SYS201310241454177554809020_DA/1.png",
+      "local": "images/ff/ff258e8b1b91f0d67b6e76c11e18f5636cd70b28.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145417755480995/SYS201310241454177554809020_DA/2.png",
+      "local": "images/31/31a5d818a315a55612979197398d2bd31a5e6818.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cd9f8ee6bfb01164f3d4d10d72ed517e",
+  "textHash": "ac8174c489adbd13dda7",
+  "crawledAt": "2026-12-11T13:59:22.677Z"
+}

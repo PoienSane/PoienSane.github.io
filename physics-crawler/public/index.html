@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>初中物理题库爬虫 · 实时监视</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/vendor/katex/katex.min.css">
+<script defer src="/vendor/katex/katex.min.js"></script>
+<script defer src="/vendor/katex/contrib/auto-render.min.js"></script>
+<style>
+:root{--bg:#0f172a;--panel:#1e293b;--panel2:#162033;--line:#334155;--txt:#e2e8f0;--dim:#94a3b8;--ok:#34d399;--warn:#fbbf24;--err:#f87171;--info:#60a5fa;--acc:#818cf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:#0b1222;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;flex-wrap:wrap}
+header h1{font-size:18px;margin:0}
+.tabs button{background:none;border:0;color:var(--dim);padding:6px 14px;cursor:pointer;font-size:14px;border-bottom:2px solid transparent}
+.tabs button.on{color:#fff;border-color:var(--acc)}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:6px 14px;cursor:pointer;font-size:13px}
+.btn.gray{background:#475569}.btn.red{background:#dc2626}
+.pill{padding:2px 10px;border-radius:99px;font-size:12px;background:#334155}
+.pill.run{background:#065f46;color:#a7f3d0}.pill.pause{background:#78350f;color:#fde68a}.pill.done{background:#1e3a8a;color:#bfdbfe}
+main{padding:16px 20px}
+.grid{display:grid;grid-template-columns:340px 1fr 460px;gap:14px;align-items:start}
+@media(max-width:1300px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+.card h3{margin:0 0 10px;font-size:14px;color:#cbd5e1;display:flex;justify-content:space-between;align-items:center}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.kpi{background:var(--panel2);border-radius:8px;padding:10px}
+.kpi b{display:block;font-size:22px;color:#fff}.kpi span{color:var(--dim);font-size:12px}
+.bar{margin:7px 0}.bar .l{display:flex;justify-content:space-between;font-size:12px;color:#cbd5e1}
+.bar .t{height:8px;background:#0f172a;border-radius:99px;overflow:hidden;margin-top:3px}
+.bar .f{height:100%;background:linear-gradient(90deg,#6366f1,#22d3ee);transition:width .4s}
+.bar .f.full{background:linear-gradient(90deg,#10b981,#34d399)}
+#log{height:560px;overflow:auto;background:#0b1222;border-radius:8px;padding:8px 10px;font:12px/1.65 Consolas,monospace}
+#log div{white-space:pre-wrap;word-break:break-all}
+.lv-ok{color:var(--ok)}.lv-warn{color:var(--warn)}.lv-error{color:var(--err)}.lv-info{color:var(--info)}
+.t{color:#64748b;margin-right:6px}
+.q{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}
+.q .meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:11px;padding:1px 8px;border-radius:99px;background:#334155;color:#cbd5e1}
+.tag.A{background:#7c2d12;color:#fed7aa}.tag.B{background:#1e3a8a;color:#bfdbfe}.tag.type{background:#4c1d95;color:#ddd6fe}.tag.topic{background:#064e3b;color:#a7f3d0}
+.q .stem{font-size:14px}
+.q .stem img,.q .ans img,.q .opts img{max-width:100%;background:#fff;border-radius:4px;vertical-align:middle;margin:2px 0}
+.q img.math-img{display:inline;margin:0 2px;height:auto}
+.q .opts{margin:6px 0;padding-left:0;list-style:none}.q .opts li{margin:2px 0}
+.q .ans{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:#a7f3d0}
+.q .ana{color:#cbd5e1;margin-top:4px;font-size:13px}
+.q p{margin:4px 0}
+.q table{border-collapse:collapse;margin:6px 0}.q td,.q th{border:1px solid #64748b;padding:2px 8px}
+.src{font-size:12px;color:var(--dim);margin-top:6px}
+#recentQ{max-height:900px;overflow:auto}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+select,input[type=text]{background:#0f172a;color:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;margin:12px 0}
+.hide{display:none}
+.strip{display:flex;gap:6px;flex-wrap:wrap}.strip img{height:54px;border-radius:4px;background:#fff;border:1px solid #475569}
+.sm{font-size:12px;color:var(--dim)}
+</style>
+</head>
+<body>
+<header>
+  <h1>⚛ 初中物理题库爬虫</h1>
+  <span id="state" class="pill run">连接中…</span>
+  <div class="tabs"><button id="tabLive" class="on">实时监视</button><button id="tabBrowse">题库浏览</button></div>
+  <span style="flex:1"></span>
+  <span class="sm" id="elapsed"></span>
+  <button class="btn gray" id="bPause">暂停</button>
+  <button class="btn red" id="bStop">停止并保存</button>
+</header>
+<main>
+<section id="live">
+  <div class="grid">
+    <div>
+      <div class="card">
+        <h3>总进度 <span id="pct"></span></h3>
+        <div class="bar"><div class="t"><div class="f" id="totalBar" style="width:0"></div></div></div>
+        <div class="kpis" style="margin-top:10px">
+          <div class="kpi"><b id="kTotal">0</b><span>已采集题目</span></div>
+          <div class="kpi"><b id="kRate">0</b><span>题 / 分钟</span></div>
+          <div class="kpi"><b id="kImg">0</b><span>图片已下载</span></div>
+          <div class="kpi"><b id="kFormula">0</b><span>公式(KaTeX校验通过)</span></div>
+          <div class="kpi"><b id="kPages">0</b><span>已扫描列表页</span></div>
+          <div class="kpi"><b id="kQueue">0</b><span>待处理队列</span></div>
+        </div>
+        <div class="sm" style="margin-top:8px" id="phase"></div>
+      </div>
+      <div class="card"><h3>按题型 <span class="sm" id="typeHint"></span></h3><div id="types"></div></div>
+      <div class="card"><h3>按知识板块</h3><div id="topics"></div></div>
+      <div class="card"><h3>来源等级</h3><div id="tiers"></div></div>
+      <div class="card"><h3>网络情况</h3><div class="sm" id="net"></div></div>
+    </div>
+    <div>
+      <div class="card"><h3>实时日志 <label class="sm"><input type="checkbox" id="auto" checked> 自动滚动</label></h3><div id="log"></div></div>
+      <div class="card"><h3>最新下载的图片</h3><div class="strip" id="strip"></div></div>
+    </div>
+    <div>
+      <div class="card"><h3>刚爬到的题目（图文 + 公式渲染）</h3><div id="recentQ"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="browse" class="hide">
+  <div class="card">
+    <div class="filters">
+      <select id="fType"><option value="">全部题型</option></select>
+      <select id="fTopic"><option value="">全部板块</option></select>
+      <select id="fTier"><option value="">全部来源</option><option value="A">A 中考真题/名校</option><option value="B">B 学校试卷</option><option value="C">C 其它</option></select>
+      <select id="fImg"><option value="">图片不限</option><option value="1">仅含图片</option></select>
+      <input type="text" id="fKw" placeholder="关键词搜索…">
+      <button class="btn" id="bSearch">搜索</button>
+      <span class="sm" id="bTotal"></span>
+    </div>
+    <div id="bList"></div>
+    <div class="pager"><button class="btn gray" id="pPrev">上一页</button><span id="pNo"></span><button class="btn gray" id="pNext">下一页</button></div>
+  </div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let meta={types:[],topics:[]},stats=null,bpage=1,btotal=0;
+const DELIMS=[{left:'$',right:'$',display:false}];
+function fix(html){return (html||'').replace(/src="images\//g,'src="/files/images/')}
+function render(el){ if(window.renderMathInElement) try{renderMathInElement(el,{delimiters:DELIMS,throwOnError:false})}catch(e){} }
+function qCard(q){
+  const d=document.createElement('div');d.className='q';
+  const opts=(q.options||[]).map(o=>`<li><b>${o.label}.</b> ${fix(o.html)}</li>`).join('');
+  d.innerHTML=`<div class="meta"><span class="tag type">${q.type}</span><span class="tag topic">${q.topic}</span><span class="tag ${q.tier}">${q.tierDesc||q.tier}</span>${q.images?`<span class="tag">图×${q.images}</span>`:''}</div>
+  <div class="stem">${fix(q.stem)}</div>${opts?`<ul class="opts">${opts}</ul>`:''}
+  <div class="ans"><b>【答案】</b>${fix(q.answer)||'（见解析图）'}${q.analysis?`<div class="ana"><b>【解析】</b>${fix(q.analysis)}</div>`:''}</div>
+  <div class="src">来源：${q.source||'（站内未标注）'} ｜ <a style="color:#818cf8" target="_blank" href="${q.url}">原题页</a></div>`;
+  render(d);return d;
+}
+function bars(el,map,min,max,names){
+  el.innerHTML=names.map(n=>{const v=map[n]||0;const goal=min||0;const w=goal?Math.min(100,v/goal*100):0;
+    return `<div class="bar"><div class="l"><span>${n}</span><span>${v}${goal?' / '+goal:''}</span></div><div class="t"><div class="f ${goal&&v>=goal?'full':''}" style="width:${goal?w:Math.min(100,v/Math.max(1,stats.total)*100)}%"></div></div></div>`}).join('');
+}
+function fmt(s){s=Math.floor(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return `${h}时${m}分${s%60}秒`}
+function upd(s){
+  stats=s;
+  $('#kTotal').textContent=s.total;$('#kRate').textContent=s.rate;$('#kImg').textContent=s.imagesOk;$('#kFormula').textContent=(s.formulas-s.formulaFail)+(s.formulaFail?`（回退${s.formulaFail}）`:'');
+  $('#kPages').textContent=s.scannedPages;$('#kQueue').textContent=(s.queue||0)+(s.active?` (+${s.active}处理中)`:'');
+  const pct=Math.min(100,s.total/s.target*100);$('#totalBar').style.width=pct+'%';$('#pct').textContent=`${s.total} / ${s.target}（${pct.toFixed(1)}%）`;
+  $('#elapsed').textContent='已用时 '+fmt(s.elapsed);
+  $('#phase').textContent=s.finished?'✅ 已完成':(s.phase===1?'阶段①：优先收集 中考真题 / 名校 / 学校试卷来源的题目':'阶段②：全量补齐各题型数量');
+  bars($('#types'),s.perType,s.minPerType,s.maxPerType,meta.types);
+  $('#typeHint').textContent='目标：每题型 ≥'+s.minPerType;
+  bars($('#topics'),s.perTopic,0,0,meta.topics);
+  bars($('#tiers'),{'A 中考真题/名校':s.perTier.A,'B 学校试卷':s.perTier.B,'C 其它来源':s.perTier.C},0,0,['A 中考真题/名校','B 学校试卷','C 其它来源']);
+  $('#net').innerHTML=`请求数 ${s.requests} ｜ 失败/重试 ${s.httpErrors}<br>图片失败 ${s.imagesFail} ｜ 重复跳过 ${s.skippedDup}<br>配额已满跳过 ${s.skippedQuota} ｜ 无答案跳过 ${s.noAnswer}<br>当前自适应延迟 +${s.slowdown||0}ms`;
+  const st=$('#state');
+  if(s.finished){st.textContent='已完成';st.className='pill done'}
+  else if(s.stopped){st.textContent='已停止';st.className='pill done'}
+  else if(s.paused){st.textContent='已暂停';st.className='pill pause';$('#bPause').textContent='继续'}
+  else{st.textContent='爬取中';st.className='pill run';$('#bPause').textContent='暂停'}
+}
+function addLog(l){
+  const box=$('#log'),d=document.createElement('div');d.className='lv-'+l.level;
+  d.innerHTML=`<span class="t">${l.t}</span>`;d.appendChild(document.createTextNode(l.msg));box.appendChild(d);
+  while(box.children.length>600)box.removeChild(box.firstChild);
+  if($('#auto').checked)box.scrollTop=box.scrollHeight;
+}
+function addQ(q){const box=$('#recentQ');box.prepend(qCard(q));while(box.children.length>8)box.removeChild(box.lastChild)}
+function addImg(i){const s=$('#strip'),im=document.createElement('img');im.src='/files/'+i.rel;s.prepend(im);while(s.children.length>24)s.removeChild(s.lastChild)}
+
+const es=new EventSource('/events');
+es.addEventListener('init',e=>{const d=JSON.parse(e.data);meta=d.meta;
+  for(const t of meta.types)$('#fType').insertAdjacentHTML('beforeend',`<option>${t}</option>`);
+  for(const t of meta.topics)$('#fTopic').insertAdjacentHTML('beforeend',`<option>${t}</option>`);
+  upd(d.stats);d.logs.forEach(addLog);d.recent.forEach(addQ);
+  if(d.browseOnly){$('#tabBrowse').click();$('#tabLive').style.display='none';$('#bPause').style.display='none';$('#bStop').style.display='none';$('#state').textContent='浏览模式'}});
+es.addEventListener('stats',e=>upd(JSON.parse(e.data)));
+es.addEventListener('log',e=>addLog(JSON.parse(e.data)));
+es.addEventListener('question',e=>addQ(JSON.parse(e.data)));
+es.addEventListener('image',e=>addImg(JSON.parse(e.data)));
+es.onerror=()=>{$('#state').textContent='连接断开（程序已退出或重启中）';$('#state').className='pill pause'};
+
+$('#bPause').onclick=()=>fetch('/api/control',{method:'POST',body:JSON.stringify({action:stats&&stats.paused?'resume':'pause'})});
+$('#bStop').onclick=()=>{if(confirm('停止爬取并保存已有数据？下次运行会自动续爬。'))fetch('/api/control',{method:'POST',body:JSON.stringify({action:'stop'})})};
+$('#tabLive').onclick=()=>{$('#live').classList.remove('hide');$('#browse').classList.add('hide');$('#tabLive').classList.add('on');$('#tabBrowse').classList.remove('on')};
+$('#tabBrowse').onclick=()=>{$('#browse').classList.remove('hide');$('#live').classList.add('hide');$('#tabBrowse').classList.add('on');$('#tabLive').classList.remove('on');load(1)};
+async function load(p){
+  bpage=p;const qs=new URLSearchParams({page:p,size:10,type:$('#fType').value,topic:$('#fTopic').value,tier:$('#fTier').value,img:$('#fImg').value,q:$('#fKw').value});
+  const r=await (await fetch('/api/questions?'+qs)).json();btotal=r.total;
+  $('#bTotal').textContent=`共 ${r.total} 题`;$('#pNo').textContent=`第 ${r.page} / ${Math.max(1,Math.ceil(r.total/r.size))} 页`;
+  const box=$('#bList');box.innerHTML='';r.items.forEach(q=>box.appendChild(qCard(q)));window.scrollTo(0,0);
+}
+$('#bSearch').onclick=()=>load(1);$('#fKw').onkeydown=e=>{if(e.key==='Enter')load(1)};
+$('#pPrev').onclick=()=>bpage>1&&load(bpage-1);$('#pNext').onclick=()=>bpage<Math.ceil(btotal/10)&&load(bpage+1);
+</script>
+</body>
+</html>

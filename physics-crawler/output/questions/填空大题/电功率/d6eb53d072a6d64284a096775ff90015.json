@@ -1,0 +1,61 @@
+{
+  "id": "d6eb53d072a6d64284a096775ff90015",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江苏省南京市江宁区中考物理二模试卷（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "电子式电能表已开始走进千家万户，图所示为小明家装的电子式电能表的表盘（局部）．<br>（1）表盘上标注的“$220\\,\\mathrm{V}$”表示______、“$50\\,\\mathrm{Hz}$”表示______．<br>（2）表盘上“imp/kW?h”是电子式电能表的一个重要参数“脉冲输出”的单位，其数值表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁的次数．若某用电器单独接在该电能表上，用电器正常工作$5\\,\\mathrm{min}$，指示灯闪烁了160次，该用电器的额定功率是______W．<br>（3）小明同学家的电能表本月末抄表时的示数如图所示，若本月应交电费45元，且电价为0.5元/度，请在图中空格内填入上一次抄表时的示数．<br>（4）小明家室内已经安装了$60\\,\\mathrm{W}$的电灯4盏，$90\\,\\mathrm{W}$的电视机1台，一台的电功率是$120\\,\\mathrm{W}$的音响，这些用电器同时工作时，能否再让功率为$650\\,\\mathrm{W}$的电饭煲也正常工作？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）“$220\\,\\mathrm{V}$”表示这个电能表的额定电压，“$10\\,\\mathrm{A}$”表示电能表的标定电流，“$50\\,\\mathrm{Hz}$”表示这个电能表在频率为50赫的交流电路中使用．<br>（2）3200imp/kW?h，表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁3200次，可求指示灯闪烁了160次，消耗的电能，最后利用公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/0.png\">可求额定功率．<br>（3）已知本月应交电费和电价，可以知道本月消耗的电能，利用本月消耗的电能等于月末抄表示数减去月初抄表示数求得．<br>（4）根据公式$P=UI$先计算电路允许同时使用的最大功率，再计算出这些用电器同时工作时的总功率，二者进行比较．<br>如果允许的最大功率大于同时工作的总功率，则可以；否则不能．<br><em>解答：</em>解：（1）“$220\\,\\mathrm{V}$”表示这个电能表应该在$220\\,\\mathrm{V}$的电路中使用．<br>“$50\\,\\mathrm{Hz}$”表示这个电能表在50赫的交流电路中使用．<br>（2）由表盘知，该电能表的脉冲输出为3200imp/kW?h，表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁3200次，<br>故用电器工作$5\\,\\mathrm{min}$消耗的电能W=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/1.png\">kw?$h=0.05\\,\\mathrm{kW}$?$h=1.8\\times 10^{5}\\,\\mathrm{J}$，<br>用电器正常工作时间$t=5\\,\\mathrm{min}=300\\,\\mathrm{s}$，<br>用电器的额定功率$P_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/3.png\">$=600\\,\\mathrm{W}$．<br>（3）本月消耗的电能为：W′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/4.png\">kW?$h=90\\,\\mathrm{kW}$?h，<br>则月初抄表示数$=7624.1\\,\\mathrm{kW}$?$h-90\\,\\mathrm{kW}$?$h=7534.1\\,\\mathrm{kW}$?h；<br>即：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/images5.png\"><br>（4）电路允许同时使用的最大功率$P=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$．<br>用电器同时工作的总功率P′$=60\\,\\mathrm{W}\\times 4+90\\,\\mathrm{W}+120\\,\\mathrm{W}+650\\,\\mathrm{W}=1100\\,\\mathrm{W}$＜$2200\\,\\mathrm{W}$，<br>故能同时使用．<br>故答案为：（1）“额定电压是$220\\,\\mathrm{V}$”，“交流电的频率是$50\\,\\mathrm{Hz}$”；<br>（2）600；<br>（3）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/images6.png\"><br>（4）能用．<br><em>点评：</em>本题考查对电能表各参数的理解以及电功率和电能的计算，关键是对电能表各参数的正确理解以及公式及其变形的灵活运用，用电器工作时的总功率等于各用电器功率之和，还要知道各物理量单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电子式电能表已开始走进千家万户，图所示为小明家装的电子式电能表的表盘（局部）．\n（1）表盘上标注的“$220\\,\\mathrm{V}$”表示______、“$50\\,\\mathrm{Hz}$”表示______．\n（2）表盘上“imp/kW?h”是电子式电能表的一个重要参数“脉冲输出”的单位，其数值表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁的次数．若某用电器单独接在该电能表上，用电器正常工作$5\\,\\mathrm{min}$，指示灯闪烁了160次，该用电器的额定功率是______W．\n（3）小明同学家的电能表本月末抄表时的示数如图所示，若本月应交电费45元，且电价为0.5元/度，请在图中空格内填入上一次抄表时的示数．\n（4）小明家室内已经安装了$60\\,\\mathrm{W}$的电灯4盏，$90\\,\\mathrm{W}$的电视机1台，一台的电功率是$120\\,\\mathrm{W}$的音响，这些用电器同时工作时，能否再让功率为$650\\,\\mathrm{W}$的电饭煲也正常工作？\n[图]",
+  "answerText": "分析：（1）“$220\\,\\mathrm{V}$”表示这个电能表的额定电压，“$10\\,\\mathrm{A}$”表示电能表的标定电流，“$50\\,\\mathrm{Hz}$”表示这个电能表在频率为50赫的交流电路中使用．\n（2）3200imp/kW?h，表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁3200次，可求指示灯闪烁了160次，消耗的电能，最后利用公式P=[图]可求额定功率．\n（3）已知本月应交电费和电价，可以知道本月消耗的电能，利用本月消耗的电能等于月末抄表示数减去月初抄表示数求得．\n（4）根据公式$P=UI$先计算电路允许同时使用的最大功率，再计算出这些用电器同时工作时的总功率，二者进行比较．\n如果允许的最大功率大于同时工作的总功率，则可以；否则不能．\n解答：解：（1）“$220\\,\\mathrm{V}$”表示这个电能表应该在$220\\,\\mathrm{V}$的电路中使用．\n“$50\\,\\mathrm{Hz}$”表示这个电能表在50赫的交流电路中使用．\n（2）由表盘知，该电能表的脉冲输出为3200imp/kW?h，表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁3200次，\n故用电器工作$5\\,\\mathrm{min}$消耗的电能W=[图]kw?$h=0.05\\,\\mathrm{kW}$?$h=1.8\\times 10^{5}\\,\\mathrm{J}$，\n用电器正常工作时间$t=5\\,\\mathrm{min}=300\\,\\mathrm{s}$，\n用电器的额定功率$P_{\\text{额}}=$[图]$=$[图]$=600\\,\\mathrm{W}$．\n（3）本月消耗的电能为：W′$=$[图]kW?$h=90\\,\\mathrm{kW}$?h，\n则月初抄表示数$=7624.1\\,\\mathrm{kW}$?$h-90\\,\\mathrm{kW}$?$h=7534.1\\,\\mathrm{kW}$?h；\n即：\n[图]\n（4）电路允许同时使用的最大功率$P=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$．\n用电器同时工作的总功率P′$=60\\,\\mathrm{W}\\times 4+90\\,\\mathrm{W}+120\\,\\mathrm{W}+650\\,\\mathrm{W}=1100\\,\\mathrm{W}$＜$2200\\,\\mathrm{W}$，\n故能同时使用．\n故答案为：（1）“额定电压是$220\\,\\mathrm{V}$”，“交流电的频率是$50\\,\\mathrm{Hz}$”；\n（2）600；\n（3）\n[图]\n（4）能用．\n点评：本题考查对电能表各参数的理解以及电功率和电能的计算，关键是对电能表各参数的正确理解以及公式及其变形的灵活运用，用电器工作时的总功率等于各用电器功率之和，还要知道各物理量单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_ST/images0.png",
+      "local": "images/ab/ab431ab1a9356bc67ed132b6eda92d3f6c1eb935.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/0.png",
+      "local": "images/c4/c48e1f7b454826e492d36aede5187d235f48aa4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/1.png",
+      "local": "images/94/9494803087578b60343f2df87a0f2b2e64d5171a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/2.png",
+      "local": "images/d9/d9cbfa4dfc2f77b3ed306a498f80f9b45b0711c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/3.png",
+      "local": "images/1c/1c93e2aee32453e2877464f1714571af949fa25e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/4.png",
+      "local": "images/df/df2c2711713c34334f2d23551dd5d0859e72baef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/images5.png",
+      "local": "images/bd/bd0ba529ca34f00970896f413e043c88f0dba2ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212039447362/SYS201310240921203944736032_DA/images6.png",
+      "local": "images/7e/7e3f82fe748dd431a386c4c17c400eee21b23364.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d6eb53d072a6d64284a096775ff90015",
+  "textHash": "a5afd6866fb8110193b7",
+  "crawledAt": "2026-12-11T13:56:03.987Z"
+}

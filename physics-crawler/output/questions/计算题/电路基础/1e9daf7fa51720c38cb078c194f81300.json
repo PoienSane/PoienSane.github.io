@@ -1,0 +1,37 @@
+{
+  "id": "1e9daf7fa51720c38cb078c194f81300",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2013?密云县二模）在如图所示的电路中，电源两端电压不变．只闭合开关S时，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，电流表示数为$\\mathrm{I_{1}}$，电阻$\\mathrm{R_{1}}$的功率为$5\\,\\mathrm{W}$；当只闭合开关S、$\\mathrm{S_{1}}$时，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$'，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$'，电流表示数为$\\mathrm{I_{2}}$．已知：$8U_{1}=5U_{1}$'，$2U_{2}=5U_{2}$'．求：当只闭合开关S、$\\mathrm{S_{2}}$时，电阻$\\mathrm{R_{2}}$的功率．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/20/4e392c3b.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>先画出三种情况的等效电路图，根据欧姆定律分别表示出图1和图2中两电压的示数，利用电压表的示数关系得出等式即可求出$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$阻值之间的关系，再根据电源的电压不变结合电流关系求出$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$阻值之间的关系，进一步得出$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$阻值之间的关系，根据$P=I^{2}R$表示出图3中电阻$\\mathrm{R_{2}}$的功率结合电流关系和电阻关系即可求出其大小．</p><p><em>解答：</em>解：只闭合开关S时，等效电路图如图1所示；<br>只闭合开关S、$\\mathrm{S_{1}}$时，等效电路图如图2所示；<br>只闭合开关S、$\\mathrm{S_{2}}$时，等效电路图如图3所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/20/669649a6.png\"><br>图1和图2中，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴<table><tbody><tr><td>U1</td></tr><tr><td>U′1</td></tr></tbody></table>$=$<table><tbody><tr><td>I1R1</td></tr><tr><td>I2R1</td></tr></tbody></table>$=$<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>5</td></tr><tr><td>8</td></tr></tbody></table>，<br><table><tbody><tr><td>U2</td></tr><tr><td>U′2</td></tr></tbody></table>$=$<table><tbody><tr><td>I1(R2+R3)</td></tr><tr><td>I2R3</td></tr></tbody></table>$=$<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$\\times$<table><tbody><tr><td>R2+R3</td></tr><tr><td>R3</td></tr></tbody></table>$=$<table><tbody><tr><td>5</td></tr><tr><td>8</td></tr></tbody></table>$\\times$<table><tbody><tr><td>R2+R3</td></tr><tr><td>R3</td></tr></tbody></table>$=$<table><tbody><tr><td>5</td></tr><tr><td>2</td></tr></tbody></table>，<br>解得：$R_{2}=3R_{3}$，<br>∵电源的电压不变，<br>∴<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>R1+R3</td></tr><tr><td>R1+R2+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>R1+R3</td></tr><tr><td>R1+3R3+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>5</td></tr><tr><td>8</td></tr></tbody></table>，<br>解得：$R_{1}=4R_{3}$，$R_{2}=$<table><tbody><tr><td>3</td></tr><tr><td>4</td></tr></tbody></table>$\\mathrm{R_{1}}$，<br>图1和图3中，<br>∵电源的电压不变，<br>∴<table><tbody><tr><td>I1</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td>R2+R3</td></tr><tr><td>R1+R2+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>3R3+R3</td></tr><tr><td>4R3+3R3+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>，<br>图3中，<br>$P_{2}=I_{3}^{2}R_{2}=$（$2I_{1}$）$^{2}\\times$<table><tbody><tr><td>3</td></tr><tr><td>4</td></tr></tbody></table>$R_{1}=3I_{1}^{2}R_{1}=3\\times 5\\,\\mathrm{W}=15\\,\\mathrm{W}$．<br>答：当只闭合开关S、$\\mathrm{S_{2}}$时，电阻$\\mathrm{R_{2}}$的功率为$15\\,\\mathrm{W}$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是画出三种情况的等效电路图和利用好电源电压不变这一条件．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2013?密云县二模）在如图所示的电路中，电源两端电压不变．只闭合开关S时，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，电流表示数为$\\mathrm{I_{1}}$，电阻$\\mathrm{R_{1}}$的功率为$5\\,\\mathrm{W}$；当只闭合开关S、$\\mathrm{S_{1}}$时，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$'，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$'，电流表示数为$\\mathrm{I_{2}}$．已知：$8U_{1}=5U_{1}$'，$2U_{2}=5U_{2}$'．求：当只闭合开关S、$\\mathrm{S_{2}}$时，电阻$\\mathrm{R_{2}}$的功率．\n[图]",
+  "answerText": "分析：先画出三种情况的等效电路图，根据欧姆定律分别表示出图1和图2中两电压的示数，利用电压表的示数关系得出等式即可求出$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$阻值之间的关系，再根据电源的电压不变结合电流关系求出$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$阻值之间的关系，进一步得出$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$阻值之间的关系，根据$P=I^{2}R$表示出图3中电阻$\\mathrm{R_{2}}$的功率结合电流关系和电阻关系即可求出其大小．\n解答：解：只闭合开关S时，等效电路图如图1所示；\n只闭合开关S、$\\mathrm{S_{1}}$时，等效电路图如图2所示；\n只闭合开关S、$\\mathrm{S_{2}}$时，等效电路图如图3所示．\n[图]\n图1和图2中，\n∵I=U | \nR | \n，\n∴U1 | \nU′1 | \n$=$I1R1 | \nI2R1 | \n$=$I1 | \nI2 | \n$=$5 | \n8 | \n，\nU2 | \nU′2 | \n$=$I1(R2+R3) | \nI2R3 | \n$=$I1 | \nI2 | \n$\\times$R2+R3 | \nR3 | \n$=$5 | \n8 | \n$\\times$R2+R3 | \nR3 | \n$=$5 | \n2 | \n，\n解得：$R_{2}=3R_{3}$，\n∵电源的电压不变，\n∴I1 | \nI2 | \n$=$R1+R3 | \nR1+R2+R3 | \n$=$R1+R3 | \nR1+3R3+R3 | \n$=$5 | \n8 | \n，\n解得：$R_{1}=4R_{3}$，$R_{2}=$3 | \n4 | \n$\\mathrm{R_{1}}$，\n图1和图3中，\n∵电源的电压不变，\n∴I1 | \nI3 | \n$=$R2+R3 | \nR1+R2+R3 | \n$=$3R3+R3 | \n4R3+3R3+R3 | \n$=$1 | \n2 | \n，\n图3中，\n$P_{2}=I_{3}^{2}R_{2}=$（$2I_{1}$）$^{2}\\times$3 | \n4 | \n$R_{1}=3I_{1}^{2}R_{1}=3\\times 5\\,\\mathrm{W}=15\\,\\mathrm{W}$．\n答：当只闭合开关S、$\\mathrm{S_{2}}$时，电阻$\\mathrm{R_{2}}$的功率为$15\\,\\mathrm{W}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是画出三种情况的等效电路图和利用好电源电压不变这一条件．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/20/4e392c3b.png",
+      "local": "images/9c/9cb609317a2ed26ea404fcf489038fe799f99a76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/20/669649a6.png",
+      "local": "images/f9/f966825aa5e85677023e07a9186479663239fca2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 53,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1e9daf7fa51720c38cb078c194f81300",
+  "textHash": "9adab2be6450ab8926ea",
+  "crawledAt": "2026-12-11T14:03:04.040Z"
+}

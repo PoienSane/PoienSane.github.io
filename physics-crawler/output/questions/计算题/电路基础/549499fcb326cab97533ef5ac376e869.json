@@ -1,0 +1,37 @@
+{
+  "id": "549499fcb326cab97533ef5ac376e869",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2010?南通模拟）如图（a）所示的电路中，电源电压保持不变，闭合开关S后，滑动变阻器的滑片P由a端移动到b端时，测得电阻R两端的电压U与通过R的电流I的变化关系如图（b）所示．<br>求：（1）电源电压；<br>（2）变阻器的最大阻值；<br>（3）电压表<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/32/caa197d9.png\">示数的变化范围．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/31/a9fcc76f.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>由U-I图象可知当滑动变阻器的滑片在a（电阻不连入）和b（电阻全连入）两种情况下的电压值的电流值，利用欧姆定律和串联电路的特点求解．</p><p><em>解答：</em>解：（1）R与滑动变阻器串联，电压表V测R两端的电压，电压表$\\mathrm{V_{1}}$测滑动变阻器两端的电压．<br>当p滑至a端时，$R_{p}=0$，电路中最大电流，$I=1.5\\,\\mathrm{A}$，R两端的电压等于电源电压，∴$U=12\\,\\mathrm{V}$<br>（2）由（1）可得：<br>R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$1.5\\,\\mathrm{A}$</td></tr></tbody></table>$=8\\,\\mathrm{\\Omega }$，<br>当p滑至b端时，变阻器电阻$\\mathrm{R_{1}}$最大，电路中电流最小：$I_{\\text{小}}=0.5\\,\\mathrm{A}$，即：$I_{\\text{小}}=$<table><tbody><tr><td>U</td></tr><tr><td>R+R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$8\\,\\mathrm{\\Omega }+R1$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$<br>所以：$R_{1}=16\\,\\mathrm{\\Omega }$<br>（3）当p滑至a时，$U_{1}=0\\,\\mathrm{V}$，当p滑至b时，$\\mathrm{U_{1}}$?$=I_{1}R_{1}=0.5\\,\\mathrm{A}\\times 16\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$<br>所以，电压表$\\mathrm{V_{1}}$示数的变化范围为0～$8\\,\\mathrm{V}$<br>答：（1）电源的电压为$12\\,\\mathrm{V}$；<br>（2）滑动变阻器的最大阻值为$16\\,\\mathrm{\\Omega }$；<br>（3）电压表$\\mathrm{V_{1}}$示数的变化范围0～$8\\,\\mathrm{V}$．</p><p><em>点评：</em>分析电路图，得出滑动变阻器和定值电阻串联，利用好串联电路的特点和欧姆定律是基础，利用好从U-I图象得出的信息：知道P在a和b时，相应电压下通过导体的电流是本题关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2010?南通模拟）如图（a）所示的电路中，电源电压保持不变，闭合开关S后，滑动变阻器的滑片P由a端移动到b端时，测得电阻R两端的电压U与通过R的电流I的变化关系如图（b）所示．\n求：（1）电源电压；\n（2）变阻器的最大阻值；\n（3）电压表[图]示数的变化范围．\n[图]",
+  "answerText": "分析：由U-I图象可知当滑动变阻器的滑片在a（电阻不连入）和b（电阻全连入）两种情况下的电压值的电流值，利用欧姆定律和串联电路的特点求解．\n解答：解：（1）R与滑动变阻器串联，电压表V测R两端的电压，电压表$\\mathrm{V_{1}}$测滑动变阻器两端的电压．\n当p滑至a端时，$R_{p}=0$，电路中最大电流，$I=1.5\\,\\mathrm{A}$，R两端的电压等于电源电压，∴$U=12\\,\\mathrm{V}$\n（2）由（1）可得：\nR=U | \nI | \n$=$$12\\,\\mathrm{V}$ | \n$1.5\\,\\mathrm{A}$ | \n$=8\\,\\mathrm{\\Omega }$，\n当p滑至b端时，变阻器电阻$\\mathrm{R_{1}}$最大，电路中电流最小：$I_{\\text{小}}=0.5\\,\\mathrm{A}$，即：$I_{\\text{小}}=$U | \nR+R1 | \n$=$$12\\,\\mathrm{V}$ | \n$8\\,\\mathrm{\\Omega }+R1$ | \n$=0.5\\,\\mathrm{A}$\n所以：$R_{1}=16\\,\\mathrm{\\Omega }$\n（3）当p滑至a时，$U_{1}=0\\,\\mathrm{V}$，当p滑至b时，$\\mathrm{U_{1}}$?$=I_{1}R_{1}=0.5\\,\\mathrm{A}\\times 16\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$\n所以，电压表$\\mathrm{V_{1}}$示数的变化范围为0～$8\\,\\mathrm{V}$\n答：（1）电源的电压为$12\\,\\mathrm{V}$；\n（2）滑动变阻器的最大阻值为$16\\,\\mathrm{\\Omega }$；\n（3）电压表$\\mathrm{V_{1}}$示数的变化范围0～$8\\,\\mathrm{V}$．\n点评：分析电路图，得出滑动变阻器和定值电阻串联，利用好串联电路的特点和欧姆定律是基础，利用好从U-I图象得出的信息：知道P在a和b时，相应电压下通过导体的电流是本题关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/32/caa197d9.png",
+      "local": "images/89/897b98f7c9746ce12886764a0e21ea2368eb3c08.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/31/a9fcc76f.png",
+      "local": "images/2b/2b0d04dc1036d129bd3e940d39c03e07641ba70c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_549499fcb326cab97533ef5ac376e869",
+  "textHash": "907902ccd4e4cb0037d1",
+  "crawledAt": "2026-12-11T14:05:36.521Z"
+}

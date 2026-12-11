@@ -1,0 +1,61 @@
+{
+  "id": "6bb7d51145d85f0635b0678c46f704c5",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年四川省泸州市中考物理样卷（B卷）（解析版）",
+  "year": "2008",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，是大型电子地磅的电路图．R为定值电阻，阻值为$2\\,\\mathrm{\\Omega }$，R′为固定在竖直方向的均匀滑线变阻器，最大阻值为$6\\,\\mathrm{\\Omega }$，电源电压恒为$6\\,\\mathrm{V}$．未称重物时，滑片P位于A端，当称重物时，在压力作用下，滑片P由A端向B端滑动，且滑动的距离与物重成正比．若某次称量中，重物质量为20t时，电流表读数为$1.5\\,\\mathrm{A}$，求：<br>（1）该次称量中，滑动变阻器接入电路的电阻为多大？<br>（2）若另一次称量时，电流表读数为$1\\,\\mathrm{A}$，则重物质量多大？<br>（3）这个电子地磅允许称量的最大质量是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，滑动变阻器与R串联，电流表测电路中的电流，根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出滑动变阻器接入电路的电阻；<br>（2）当电流表读数为$1\\,\\mathrm{A}$时，根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出此时此时滑动变阻器接入电路的电阻，根据滑动的距离与物重成正比比较两次滑片滑动的距离即可求出此时重物的质量；<br>（3）比较最大称量时滑片滑动的距离和重物质量为20t时滑片移动的距离即可求出电子地磅允许称量的最大质量．<br><em>解答：</em>解：（1）由电路图可知，滑动变阻器与R串联，电流表测电路中的电流，<br>电路中的总电阻：<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/1.png\">$=4\\,\\mathrm{\\Omega }$，<br>滑动变阻器接入电路的电阻：<br>$R_{\\text{滑}}=R_{\\text{总}}-R=4\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=2\\,\\mathrm{\\Omega }$；<br>（2）当电流表的示数为I′$=1\\,\\mathrm{A}$时，<br>电路中的总电阻：<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/3.png\">$=6\\,\\mathrm{\\Omega }$，<br>滑动变阻器接入电路的电阻：<br>$R_{\\text{滑}}$′$=R_{\\text{总}}-R=6\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；<br>∵R′为固定在竖直方向的均匀滑线变阻器，<br>∴此时滑片滑动的距离是20t时滑片滑动距离的一半，此时物体的质量为20t的一半，<br>即此时重物质量m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/4.png\">$\\times 20\\,\\mathrm{t}=10\\,\\mathrm{t}$．<br>（3）最大测量时滑动变阻器接入电路的电阻为$0\\,\\mathrm{\\Omega }$，<br>∴此时滑片滑动的距离是20t时滑片滑动距离的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/5.png\">倍<br>电子地磅允许称量的最大质量$m_{\\text{最大}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/6.png\">$\\times 20\\,\\mathrm{t}=30\\,\\mathrm{t}$．<br>答：（1）该次称量中，滑动变阻器接入电路的电阻为$2\\,\\mathrm{\\Omega }$；<br>（2）电流表读数为$1\\,\\mathrm{A}$时，重物质量为10t；<br>（3）这个电子地磅允许称量的最大质量是30t．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是利用好“R′为固定在竖直方向的均匀滑线变阻器”和“滑动的距离与物重成正比”是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，是大型电子地磅的电路图．R为定值电阻，阻值为$2\\,\\mathrm{\\Omega }$，R′为固定在竖直方向的均匀滑线变阻器，最大阻值为$6\\,\\mathrm{\\Omega }$，电源电压恒为$6\\,\\mathrm{V}$．未称重物时，滑片P位于A端，当称重物时，在压力作用下，滑片P由A端向B端滑动，且滑动的距离与物重成正比．若某次称量中，重物质量为20t时，电流表读数为$1.5\\,\\mathrm{A}$，求：\n（1）该次称量中，滑动变阻器接入电路的电阻为多大？\n（2）若另一次称量时，电流表读数为$1\\,\\mathrm{A}$，则重物质量多大？\n（3）这个电子地磅允许称量的最大质量是多少？\n[图]",
+  "answerText": "分析：（1）由电路图可知，滑动变阻器与R串联，电流表测电路中的电流，根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出滑动变阻器接入电路的电阻；\n（2）当电流表读数为$1\\,\\mathrm{A}$时，根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出此时此时滑动变阻器接入电路的电阻，根据滑动的距离与物重成正比比较两次滑片滑动的距离即可求出此时重物的质量；\n（3）比较最大称量时滑片滑动的距离和重物质量为20t时滑片移动的距离即可求出电子地磅允许称量的最大质量．\n解答：解：（1）由电路图可知，滑动变阻器与R串联，电流表测电路中的电流，\n电路中的总电阻：\n$R_{\\text{总}}=$[图]$=$[图]$=4\\,\\mathrm{\\Omega }$，\n滑动变阻器接入电路的电阻：\n$R_{\\text{滑}}=R_{\\text{总}}-R=4\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=2\\,\\mathrm{\\Omega }$；\n（2）当电流表的示数为I′$=1\\,\\mathrm{A}$时，\n电路中的总电阻：\n$R_{\\text{总}}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$，\n滑动变阻器接入电路的电阻：\n$R_{\\text{滑}}$′$=R_{\\text{总}}-R=6\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；\n∵R′为固定在竖直方向的均匀滑线变阻器，\n∴此时滑片滑动的距离是20t时滑片滑动距离的一半，此时物体的质量为20t的一半，\n即此时重物质量m=[图]$\\times 20\\,\\mathrm{t}=10\\,\\mathrm{t}$．\n（3）最大测量时滑动变阻器接入电路的电阻为$0\\,\\mathrm{\\Omega }$，\n∴此时滑片滑动的距离是20t时滑片滑动距离的[图]倍\n电子地磅允许称量的最大质量$m_{\\text{最大}}=$[图]$\\times 20\\,\\mathrm{t}=30\\,\\mathrm{t}$．\n答：（1）该次称量中，滑动变阻器接入电路的电阻为$2\\,\\mathrm{\\Omega }$；\n（2）电流表读数为$1\\,\\mathrm{A}$时，重物质量为10t；\n（3）这个电子地磅允许称量的最大质量是30t．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是利用好“R′为固定在竖直方向的均匀滑线变阻器”和“滑动的距离与物重成正比”是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_ST/images0.png",
+      "local": "images/f7/f7581cc6fdc48ea868a58849c7eded00cc7a38d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/0.png",
+      "local": "images/a6/a6d942144ca5c8460881cf18511ebce60169e464.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/1.png",
+      "local": "images/79/7901a404d8e4e629138fbd0754f8e8fb6b324806.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/2.png",
+      "local": "images/ca/caa3e208d1ab5e93be37ba062272578ea14f816a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/3.png",
+      "local": "images/d2/d2034197e1e79a2f140d3a3d2acc7a1115859021.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/4.png",
+      "local": "images/98/988f4fa18e0af2048f7c80afc97e934eefa04063.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/5.png",
+      "local": "images/6d/6dd9e8346efa44beb1cc9ca3e8be439ac5954e6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642220826079/SYS201310241536422208260011_DA/6.png",
+      "local": "images/41/411cf23ed7d9b4a470500af207be7b9160d4adbb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6bb7d51145d85f0635b0678c46f704c5",
+  "textHash": "ffd024db2e01c886cb15",
+  "crawledAt": "2026-12-11T13:55:19.803Z"
+}

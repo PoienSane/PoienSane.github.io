@@ -1,0 +1,37 @@
+{
+  "id": "d631d3be8fa0477ae50b9a0e27ed7a64",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "河南省原名校2018届九年级下学期联考（一）物理试卷",
+  "year": "2018",
+  "province": "河南",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "<p>2018年初,一场寒潮席卷河南,某学校实验小组的学生对智能供暖展开了探究,设计了一个智能供暖器,电路如图所示,电源两端的电压为$220\\,\\mathrm{V},R1$和R2是两个供热电阻丝,S1、S2是温控开关,工作过程如下:当气温低于$25^\\circ\\mathrm{C}$时,S1、S2都闭合当气温等于或高于$25^\\circ\\mathrm{C}$时,S2断开,此时电流表的示数为$1\\,\\mathrm{A}$,电阻丝R1的电功率为$20\\,\\mathrm{W}($忽略温度对电阻丝的影响)。求:</p><p><img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2019091107061085281156/SYS201909110706161811549532_ST/SYS201909110706161811549532_ST.001.png\"></p><p>(1)电阻丝R2的阻值是多少?</p><p>(2)当气温低于$25^\\circ\\mathrm{C}$时,电路工作$0.5\\,\\mathrm{h}$消耗的电能是多少千瓦时?</p> 见解析所示 【解析】试题分析： （1）S2断开，此时R1和R2是串联的，$U=220\\,\\mathrm{V}$，电流表的示数为$I=lA$，电阻丝R1的电功率为$P1=20\\,\\mathrm{W}$，则$R=U/I=220\\,\\mathrm{V}/1\\,\\mathrm{A}=220\\,\\mathrm{\\Omega }$，，$R2=R$－$R1=220\\,\\mathrm{\\Omega }$－$20\\,\\mathrm{\\Omega }=200\\,\\mathrm{\\Omega }$。（2）当气温低于$25^\\circ\\mathrm{C}$时，S1、S2都闭合，$R1=20\\,\\mathrm{\\Omega }$接入电路，时间$t=1.5\\,\\mathrm{h}$，则，$W=Pt=2.42\\,\\mathrm{kW}\\times 1.5\\,\\mathrm{h}=3.63\\,\\mathrm{kW}\\cdot h$。",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic6/api/STDAIMG_CZWL_2019091107061085281156_SYS201909110706161811549532_630.png\">",
+  "analysis": "",
+  "answerIsImage": true,
+  "stemText": "2018年初,一场寒潮席卷河南,某学校实验小组的学生对智能供暖展开了探究,设计了一个智能供暖器,电路如图所示,电源两端的电压为$220\\,\\mathrm{V},R1$和R2是两个供热电阻丝,S1、S2是温控开关,工作过程如下:当气温低于$25^\\circ\\mathrm{C}$时,S1、S2都闭合当气温等于或高于$25^\\circ\\mathrm{C}$时,S2断开,此时电流表的示数为$1\\,\\mathrm{A}$,电阻丝R1的电功率为$20\\,\\mathrm{W}($忽略温度对电阻丝的影响)。求:\n[图]\n(1)电阻丝R2的阻值是多少?\n(2)当气温低于$25^\\circ\\mathrm{C}$时,电路工作$0.5\\,\\mathrm{h}$消耗的电能是多少千瓦时?\n 见解析所示 【解析】试题分析： （1）S2断开，此时R1和R2是串联的，$U=220\\,\\mathrm{V}$，电流表的示数为$I=lA$，电阻丝R1的电功率为$P1=20\\,\\mathrm{W}$，则$R=U/I=220\\,\\mathrm{V}/1\\,\\mathrm{A}=220\\,\\mathrm{\\Omega }$，，$R2=R$－$R1=220\\,\\mathrm{\\Omega }$－$20\\,\\mathrm{\\Omega }=200\\,\\mathrm{\\Omega }$。（2）当气温低于$25^\\circ\\mathrm{C}$时，S1、S2都闭合，$R1=20\\,\\mathrm{\\Omega }$接入电路，时间$t=1.5\\,\\mathrm{h}$，则，$W=Pt=2.42\\,\\mathrm{kW}\\times 1.5\\,\\mathrm{h}=3.63\\,\\mathrm{kW}\\cdot h$。",
+  "answerText": "[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2019091107061085281156/SYS201909110706161811549532_ST/SYS201909110706161811549532_ST.001.png",
+      "local": "images/6e/6e203ec38e1b6c478b77ac0d3df200e4e255e8c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/api/STDAIMG_CZWL_2019091107061085281156_SYS201909110706161811549532_630.png",
+      "local": "images/73/736d6632b5e928cb625ffd02738f277867c2fa71.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d631d3be8fa0477ae50b9a0e27ed7a64",
+  "textHash": "9faf3c6045bb630bb944",
+  "crawledAt": "2026-12-11T13:45:29.969Z"
+}

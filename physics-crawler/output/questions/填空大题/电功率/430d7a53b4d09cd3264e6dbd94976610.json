@@ -1,0 +1,97 @@
+{
+  "id": "430d7a53b4d09cd3264e6dbd94976610",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年福建省龙岩市中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "图甲是家庭常用的电热壶及其铭牌．<br>（1）电热壶外部能看到漂浮着红色浮球的透明水位计，顶部开有通气孔的水位计底部与电热壶内底相通，形成______，红色浮球指示壶内水量，其受到的浮力______（填“大于”、“等于”或“小于”）自身重力．图乙显示电热壶烧水的最大水量为$1.7\\,\\mathrm{L}$，现装水量为______L．图丙显示电热壶烧水的最小水量，当电热壶装有最小水量时，壶内的水______（填“会”或“不会”）浸没电热圈．<br>（2）图丁是电热壶通电用的三脚插头和三孔插座，则A孔接______，B孔接______．<br>（3）电热壶正常工作时的电流为多少安？电阻为多少欧？<br>（4）若电热壶现装水的初温为$20^\\circ\\mathrm{C}$，电热壶烧水效率为90%，通电正常工作$4.2\\,\\mathrm{min}$，问：<br>①电热壶内水的质量是多少千克？<br>②水能不能被烧开？<br>[$1\\,\\mathrm{L}=10^{-3}\\,\\mathrm{m^{3}}$，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，大气压为1标准大气压]<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）①要求会判断连通器的形状特征：上端开口底部相连通；",
+  "analysis": "②物体静止时受平衡力，如果此时只受两个力，这两个力大小相等、方向相反；<br> ③量筒或玻璃容器读数时，视线要和凹液面底部相平；<br>（2）道三孔插座的接线方式是左零、右火、上接地；<br>（3）知用电器铭牌可以依据导出式：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/0.png\">和R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/1.png\">求电流和电阻；<br>（4）①依据$m=\\rho V$计算质量；<br> ②依据电功率的定义式p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/2.png\">，推导出$W=Pt$，算出消耗的电能，再乘以效率，就是水吸收的热量，<br>再根据物体吸热公式：$Q_{\\text{吸}}=cm\\Delta t$．推导出$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/3.png\">，算出水升高的温度，再加上水的初温，如果能达到$100^\\circ\\mathrm{C}$就能烧开，达不到$100^\\circ\\mathrm{C}$就不能烧开．<br><em>解答：</em>解：<br>（1）电热水壶的水位计的本质是一个小容器，其顶部有通气孔，底部与壶内的水直接连接，符合连通器的结构特点，因此水位计中水位与壶内的水位是一致的；<br>红色浮球是漂浮在液面上的物体，所受浮力和重力二力平衡，因此大小相等；<br>水位计内液面和量筒内液面一样，呈凹形，读数时视线应与凹液面底部相平，底部对应$1.5\\,\\mathrm{L}$，所以读作$1.5\\,\\mathrm{L}$；<br>当壶内水面达到最小水量时，说明是安全的，水能够浸没电热圈．<br>故答案为：连通器；等于；1.5；会．<br><br>（2）安全用电要求三孔插座的接法是：右火、左零、上地．A是上边的孔，接地线，B是右边的孔，接火线．<br>故答案为：地线；火线．<br><br>（3）用电器的铭牌常标有额定电压和额定功率，根据这两个条件可以用导出式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/4.png\">和R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/5.png\">求出电流和电阻．<br>故解题过程为：<br>解：根据$P=UI$得：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/7.png\">$=5\\,\\mathrm{A}$；<br>根据$P=UI$，I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/8.png\">得：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/9.png\">，<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/11.png\">$=44\\,\\mathrm{\\Omega }$．<br>答：电热壶正常工作时的电流为$5\\,\\mathrm{A}$．电阻为$44\\,\\mathrm{\\Omega }$．<br><br>（4）因为已知壶内水的体积为$1.5\\,\\mathrm{L}$，又知道水的密度是$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，根据密度的公式导出$m=\\rho V$算出质量．<br>故解题过程为：<br>解：<br>①$1.5\\,\\mathrm{L}=1.5\\times 10^{-3}\\,\\mathrm{m^{3}}$．<br>根据$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/12.png\">得：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.5\\times 10^{-3}\\,\\mathrm{m^{3}}=1.5\\,\\mathrm{kg}$；<br>②$4.2\\,\\mathrm{min}=4.2\\times 60\\,\\mathrm{s}=252\\,\\mathrm{s}$．<br>根据p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/13.png\">得：<br>消耗的电能为：$W=Pt=1100\\,\\mathrm{W}\\times 252\\,\\mathrm{s}=277200\\,\\mathrm{J}$，<br>水吸收的热为：$Q_{\\text{吸}}=\\eta W=90\\%\\times 277200\\,\\mathrm{J}=249480\\,\\mathrm{J}$，<br>根据$Q_{\\text{吸}}=cm\\Delta t$得：<br>水升高的温度为：$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/14.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/15.png\">$=39.6^\\circ\\mathrm{C}$，<br>因为 $t=t_{}+\\Delta t=20^\\circ\\mathrm{C}+39.6^\\circ\\mathrm{C}=59.6^\\circ\\mathrm{C}$＜$100^\\circ\\mathrm{C}$，<br>所水不能被烧开．<br>答：水不能被烧开．<br><em>点评：</em>通过本题要求掌握的基础知识点有连通器的构造特点、二力平衡的条件、三孔插座的接线规则、量筒的读数规则；<br>本题涉及电学计算、密度计算、热学计算等，要求有必要的文字说明、必要的原始公式，带单位代入数据，格式清晰．",
+  "answerIsImage": false,
+  "stemText": "图甲是家庭常用的电热壶及其铭牌．\n（1）电热壶外部能看到漂浮着红色浮球的透明水位计，顶部开有通气孔的水位计底部与电热壶内底相通，形成______，红色浮球指示壶内水量，其受到的浮力______（填“大于”、“等于”或“小于”）自身重力．图乙显示电热壶烧水的最大水量为$1.7\\,\\mathrm{L}$，现装水量为______L．图丙显示电热壶烧水的最小水量，当电热壶装有最小水量时，壶内的水______（填“会”或“不会”）浸没电热圈．\n（2）图丁是电热壶通电用的三脚插头和三孔插座，则A孔接______，B孔接______．\n（3）电热壶正常工作时的电流为多少安？电阻为多少欧？\n（4）若电热壶现装水的初温为$20^\\circ\\mathrm{C}$，电热壶烧水效率为90%，通电正常工作$4.2\\,\\mathrm{min}$，问：\n①电热壶内水的质量是多少千克？\n②水能不能被烧开？\n[$1\\,\\mathrm{L}=10^{-3}\\,\\mathrm{m^{3}}$，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，大气压为1标准大气压]\n[图]",
+  "answerText": "分析：（1）①要求会判断连通器的形状特征：上端开口底部相连通； ②物体静止时受平衡力，如果此时只受两个力，这两个力大小相等、方向相反；\n ③量筒或玻璃容器读数时，视线要和凹液面底部相平；\n（2）道三孔插座的接线方式是左零、右火、上接地；\n（3）知用电器铭牌可以依据导出式：I=[图]和R=[图]求电流和电阻；\n（4）①依据$m=\\rho V$计算质量；\n ②依据电功率的定义式p=[图]，推导出$W=Pt$，算出消耗的电能，再乘以效率，就是水吸收的热量，\n再根据物体吸热公式：$Q_{\\text{吸}}=cm\\Delta t$．推导出$\\Delta t=$[图]，算出水升高的温度，再加上水的初温，如果能达到$100^\\circ\\mathrm{C}$就能烧开，达不到$100^\\circ\\mathrm{C}$就不能烧开．\n解答：解：\n（1）电热水壶的水位计的本质是一个小容器，其顶部有通气孔，底部与壶内的水直接连接，符合连通器的结构特点，因此水位计中水位与壶内的水位是一致的；\n红色浮球是漂浮在液面上的物体，所受浮力和重力二力平衡，因此大小相等；\n水位计内液面和量筒内液面一样，呈凹形，读数时视线应与凹液面底部相平，底部对应$1.5\\,\\mathrm{L}$，所以读作$1.5\\,\\mathrm{L}$；\n当壶内水面达到最小水量时，说明是安全的，水能够浸没电热圈．\n故答案为：连通器；等于；1.5；会．\n（2）安全用电要求三孔插座的接法是：右火、左零、上地．A是上边的孔，接地线，B是右边的孔，接火线．\n故答案为：地线；火线．\n（3）用电器的铭牌常标有额定电压和额定功率，根据这两个条件可以用导出式I=[图]和R=[图]求出电流和电阻．\n故解题过程为：\n解：根据$P=UI$得：\nI=[图]$=$[图]$=5\\,\\mathrm{A}$；\n根据$P=UI$，I=[图]得：\nP=[图]，\nR=[图]$=$[图]$=44\\,\\mathrm{\\Omega }$．\n答：电热壶正常工作时的电流为$5\\,\\mathrm{A}$．电阻为$44\\,\\mathrm{\\Omega }$．\n（4）因为已知壶内水的体积为$1.5\\,\\mathrm{L}$，又知道水的密度是$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，根据密度的公式导出$m=\\rho V$算出质量．\n故解题过程为：\n解：\n①$1.5\\,\\mathrm{L}=1.5\\times 10^{-3}\\,\\mathrm{m^{3}}$．\n根据$\\rho =$[图]得：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.5\\times 10^{-3}\\,\\mathrm{m^{3}}=1.5\\,\\mathrm{kg}$；\n②$4.2\\,\\mathrm{min}=4.2\\times 60\\,\\mathrm{s}=252\\,\\mathrm{s}$．\n根据p=[图]得：\n消耗的电能为：$W=Pt=1100\\,\\mathrm{W}\\times 252\\,\\mathrm{s}=277200\\,\\mathrm{J}$，\n水吸收的热为：$Q_{\\text{吸}}=\\eta W=90\\%\\times 277200\\,\\mathrm{J}=249480\\,\\mathrm{J}$，\n根据$Q_{\\text{吸}}=cm\\Delta t$得：\n水升高的温度为：$\\Delta t=$[图]$=$[图]$=39.6^\\circ\\mathrm{C}$，\n因为 $t=t_{}+\\Delta t=20^\\circ\\mathrm{C}+39.6^\\circ\\mathrm{C}=59.6^\\circ\\mathrm{C}$＜$100^\\circ\\mathrm{C}$，\n所水不能被烧开．\n答：水不能被烧开．\n点评：通过本题要求掌握的基础知识点有连通器的构造特点、二力平衡的条件、三孔插座的接线规则、量筒的读数规则；\n本题涉及电学计算、密度计算、热学计算等，要求有必要的文字说明、必要的原始公式，带单位代入数据，格式清晰．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_ST/images0.png",
+      "local": "images/5e/5ef2e3bbef016884af8ba6ba7c5afcac681118bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/0.png",
+      "local": "images/8c/8cec25e8c4b5dd43acf2431e80f106c1baafe9a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/1.png",
+      "local": "images/90/90dc6388631c7f8f53921332a62207a59b7834c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/2.png",
+      "local": "images/b0/b07bf7a8b36e5706fba748812b6d3512ec9e8edb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/3.png",
+      "local": "images/b5/b57a4339ba465d4de800a4e0640e4dc2739d39ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/4.png",
+      "local": "images/c2/c264f574cd153703fc86c4d59f75639374b497a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/5.png",
+      "local": "images/91/91ba39c9d01c4baf4e680e80ae0cbe18d861410b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/6.png",
+      "local": "images/a3/a3b811d337b81a84e97dd7a73f8479f8e8859b5b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/7.png",
+      "local": "images/98/9831e36b9fb039eeda1d8e073cfd9f43b62f58f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/8.png",
+      "local": "images/96/9646ddf25197c4cd342e23eddf5cfa03918a4340.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/9.png",
+      "local": "images/15/15f31bdb79a0430827565df7f116ca98a69e96f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/10.png",
+      "local": "images/74/7497ebc7ae9da0dc208fc5f6083a10fb5dde066e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/11.png",
+      "local": "images/96/96fe3b0e1ae3aa983f408982029ca2cbb29f29dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/12.png",
+      "local": "images/37/37d2c0276fa511f1f3ac33324c5bace494c8e8f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/13.png",
+      "local": "images/a3/a3278841b8fa47e1d0c5bcb689942629038fe47d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/14.png",
+      "local": "images/dd/dd5406721b09f026e991617cd2812355c761250b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010232009419/SYS201310231101023200941033_DA/15.png",
+      "local": "images/39/39b0713c84166d2c87ab6db815e74f5a5aedd771.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_430d7a53b4d09cd3264e6dbd94976610",
+  "textHash": "c03c96b519ceeb9f6e15",
+  "crawledAt": "2026-12-11T14:03:27.470Z"
+}

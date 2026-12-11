@@ -1,0 +1,41 @@
+{
+  "id": "bc6cb5cfdd1078e04c184d58fdde6135",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年甘肃省兰州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586038_ST/images0.png\">如图所示电路中，$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=2\\,\\mathrm{\\Omega }$，$R_{3}=2.8\\,\\mathrm{\\Omega }$，电源电压和灯的电阻恒定，当K与触点1、2分别接触时，电流表示数分别为$0.8\\,\\mathrm{A}$和$1.2\\,\\mathrm{A}$；当K与触点3接触时，灯泡恰能正常发光，求灯的额定电压及额定功率．",
+  "options": [],
+  "answer": "<em>分析：</em>当K与触点1、2分别接触时，根据电流表示数、电源电压、已知的阻值和灯泡的阻值列出两个关系式，求出电压电压和灯泡的电阻；<br>当K与触点3接触时，灯泡恰能正常发光，结合欧姆定律求出此时电路中的电流，即灯泡的额定电流；再根据$U=IR$和$P=UI$求出灯泡的额定电压和额定功率．<br><em>解答：</em>已知：$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=2\\,\\mathrm{\\Omega }$，$R_{3}=2.8\\,\\mathrm{\\Omega }$，$I_{1}=0.8\\,\\mathrm{A}$，$I_{2}=1.2\\,\\mathrm{A}$<br>求：$U_{L}$，$P_{L}$<br>解：当k接触点1时，$\\mathrm{R_{1}}$与灯L串联，∴$U=0.8\\times$（ $4+R_{L}$ ） ①<br> 当k接触点2时，$\\mathrm{R_{2}}$与灯L串联，∴$U=1.2\\times$（ $2+R_{L}$ ） ②<br> 解①②得：$U=4.8\\,\\mathrm{V}$，$R_{L}=2\\,\\mathrm{\\Omega }$；<br>当k接触点3时，$\\mathrm{R_{3}}$与灯L串联，<br>∵灯L恰好正常发光．<br>∴$I_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586038_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586038_DA/1.png\">$=1\\,\\mathrm{A}$<br>∴灯L的额定电压为：$U_{L}=I_{L}R_{L}=1\\,\\mathrm{A}\\times 2\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；<br> 灯L的额定电功率为：$P_{L}=U_{L}I_{L}=2\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=2\\,\\mathrm{W}$；<br> 答：灯的额定电压为$2\\,\\mathrm{V}$，灯的额定功率为$2\\,\\mathrm{W}$．<br><em>点评：</em>本题考查欧姆定律公式掌握情况，关键是公式及其变形的灵活运用，难点是知道开关在不同位置时电路的连接情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=2\\,\\mathrm{\\Omega }$，$R_{3}=2.8\\,\\mathrm{\\Omega }$，电源电压和灯的电阻恒定，当K与触点1、2分别接触时，电流表示数分别为$0.8\\,\\mathrm{A}$和$1.2\\,\\mathrm{A}$；当K与触点3接触时，灯泡恰能正常发光，求灯的额定电压及额定功率．",
+  "answerText": "分析：当K与触点1、2分别接触时，根据电流表示数、电源电压、已知的阻值和灯泡的阻值列出两个关系式，求出电压电压和灯泡的电阻；\n当K与触点3接触时，灯泡恰能正常发光，结合欧姆定律求出此时电路中的电流，即灯泡的额定电流；再根据$U=IR$和$P=UI$求出灯泡的额定电压和额定功率．\n解答：已知：$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=2\\,\\mathrm{\\Omega }$，$R_{3}=2.8\\,\\mathrm{\\Omega }$，$I_{1}=0.8\\,\\mathrm{A}$，$I_{2}=1.2\\,\\mathrm{A}$\n求：$U_{L}$，$P_{L}$\n解：当k接触点1时，$\\mathrm{R_{1}}$与灯L串联，∴$U=0.8\\times$（ $4+R_{L}$ ） ①\n 当k接触点2时，$\\mathrm{R_{2}}$与灯L串联，∴$U=1.2\\times$（ $2+R_{L}$ ） ②\n 解①②得：$U=4.8\\,\\mathrm{V}$，$R_{L}=2\\,\\mathrm{\\Omega }$；\n当k接触点3时，$\\mathrm{R_{3}}$与灯L串联，\n∵灯L恰好正常发光．\n∴$I_{L}=$[图]$=$[图]$=1\\,\\mathrm{A}$\n∴灯L的额定电压为：$U_{L}=I_{L}R_{L}=1\\,\\mathrm{A}\\times 2\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；\n 灯L的额定电功率为：$P_{L}=U_{L}I_{L}=2\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=2\\,\\mathrm{W}$；\n 答：灯的额定电压为$2\\,\\mathrm{V}$，灯的额定功率为$2\\,\\mathrm{W}$．\n点评：本题考查欧姆定律公式掌握情况，关键是公式及其变形的灵活运用，难点是知道开关在不同位置时电路的连接情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586038_ST/images0.png",
+      "local": "images/d2/d22297ac66ebca29bfa7f0f9ddc7332b949114d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586038_DA/0.png",
+      "local": "images/e9/e95eb6e5e30067a1de4fbcdc652ccfd197e3fb8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586038_DA/1.png",
+      "local": "images/43/43269736e63f8de5e2e57a71fa489b3b4df9df8f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bc6cb5cfdd1078e04c184d58fdde6135",
+  "textHash": "bc7aacb6f0abe9e454e9",
+  "crawledAt": "2026-12-11T13:50:08.988Z"
+}

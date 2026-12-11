@@ -1,0 +1,73 @@
+{
+  "id": "22ceac07f21f887f32dc638a9d0641a2",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明的爸爸给自家的小汽车安装了电加热座椅垫如图甲。小明研发发现该座椅垫有“高温”、“低温”、“关”三个档位，其电路示意图如图乙，电源电压为$12\\,\\mathrm{V}$，高温功率为$20\\,\\mathrm{W}$，低温功率为$9\\,\\mathrm{W}$．求：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_ST/SYS201906060821229575893671_ST.001.png\" width=\"253\" height=\"182\"></p><p>（1）座椅垫处于“低温”时，电路中的电流是多少？</p><p>（2）加热片R1的阻值是多少？</p><p>（3）座椅垫处于“高温”档时，$5\\,\\mathrm{min}$就可以将质量为$0.5\\,\\mathrm{kg}$的加热片从$10^\\circ\\mathrm{C}$加热到$35^\\circ\\mathrm{C}$．若不计热量损失，加热片材料的比热容是多少？</p>",
+  "options": [],
+  "answer": "（1）$0.75\\,\\mathrm{A}$（2）$8.8\\,\\mathrm{\\Omega }$（3）$0.48\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）",
+  "analysis": "【解析】</p><p>（1）由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.001.png\" width=\"48\" height=\"19\" class=\"math-img\"> 变形，根据<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.002.png\" width=\"38\" height=\"33\" class=\"math-img\">解题；</p><p>（2）根据串联电路的特点及<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.001.png\" width=\"48\" height=\"19\" class=\"math-img\"> 解题；</p><p>（3）不计热量损失，则W＝Q，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.003.png\" width=\"80\" height=\"19\" class=\"math-img\">求解。</p><p>(1)由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.001.png\" width=\"48\" height=\"19\" class=\"math-img\"> 可得：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.004.png\" width=\"166\" height=\"35\">；</p><p>(2)由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.001.png\" width=\"48\" height=\"19\" class=\"math-img\"> 和<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.002.png\" width=\"38\" height=\"33\" class=\"math-img\">可知：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.005.png\" width=\"172\" height=\"38\"> ，</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.006.png\" width=\"175\" height=\"38\"> ，R1与R2串联,则R1的电阻：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.007.png\" width=\"240\" height=\"22\">；</p><p>(3)消耗的电能：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.008.png\" width=\"256\" height=\"22\">，由题可知，不计热损失，则<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.009.png\" width=\"108\" height=\"19\" class=\"math-img\"> ，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.003.png\" width=\"80\" height=\"19\" class=\"math-img\"> 可得：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.010.png\" width=\"381\" height=\"33\"> </p><p>答案：（1）$0.75\\,\\mathrm{A}$（2）$8.8\\,\\mathrm{\\Omega }$（3）$0.48\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）</p>",
+  "answerIsImage": false,
+  "stemText": "小明的爸爸给自家的小汽车安装了电加热座椅垫如图甲。小明研发发现该座椅垫有“高温”、“低温”、“关”三个档位，其电路示意图如图乙，电源电压为$12\\,\\mathrm{V}$，高温功率为$20\\,\\mathrm{W}$，低温功率为$9\\,\\mathrm{W}$．求：\n[图]\n（1）座椅垫处于“低温”时，电路中的电流是多少？\n（2）加热片R1的阻值是多少？\n（3）座椅垫处于“高温”档时，$5\\,\\mathrm{min}$就可以将质量为$0.5\\,\\mathrm{kg}$的加热片从$10^\\circ\\mathrm{C}$加热到$35^\\circ\\mathrm{C}$．若不计热量损失，加热片材料的比热容是多少？",
+  "answerText": "（1）$0.75\\,\\mathrm{A}$（2）$8.8\\,\\mathrm{\\Omega }$（3）$0.48\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$） 【解析】\n（1）由[图] 变形，根据[图]解题；\n（2）根据串联电路的特点及[图] 解题；\n（3）不计热量损失，则W＝Q，由[图]求解。\n(1)由[图] 可得：[图]；\n(2)由[图] 和[图]可知：[图] ，\n[图] ，R1与R2串联,则R1的电阻：[图]；\n(3)消耗的电能：[图]，由题可知，不计热损失，则[图] ，由[图] 可得：[图] \n答案：（1）$0.75\\,\\mathrm{A}$（2）$8.8\\,\\mathrm{\\Omega }$（3）$0.48\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_ST/SYS201906060821229575893671_ST.001.png",
+      "local": "images/06/063caa565c381fadf695a525158ce9b7cf6ac9d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.001.png",
+      "local": "images/3a/3a06c8050e0206804901ec9d3b4bc91922230dc2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.002.png",
+      "local": "images/eb/eb349cfea5beacc59f6dc81aed55a4f8a5e953a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.003.png",
+      "local": "images/8c/8c3164e1b8a20abfe2ddde2193cb66de3c4d2305.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.004.png",
+      "local": "images/8e/8e5adb0eca08f9b9098a91554949214b1e696614.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.005.png",
+      "local": "images/5f/5f9c859f681f620b19a4c2274d213e81f3821219.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.006.png",
+      "local": "images/4a/4afdf4436e9b93d8631c6dac2b46d06070857a4e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.007.png",
+      "local": "images/14/14007e1a10f679645cfb12dbea41c1e267bb578a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.008.png",
+      "local": "images/95/95cc4609ec71e07eff39fa3a2b1228eec32e004b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.009.png",
+      "local": "images/8a/8af190e84294035ed2a50e40c472f57ea411d222.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/93011a2c/SYS201906060821229575893671_DA/SYS201906060821229575893671_DA.010.png",
+      "local": "images/36/36f44092fe34af5aff2ebadbc05ff0234857d943.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_22ceac07f21f887f32dc638a9d0641a2",
+  "textHash": "c3373739e02333e67392",
+  "crawledAt": "2026-12-11T14:02:22.172Z"
+}

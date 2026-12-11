@@ -1,0 +1,61 @@
+{
+  "id": "e0ef7ced9a998828d9f4563c9844ce9c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年浙江省杭州市中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲、乙所示为某型号电水壶的电路示意图及铭牌，R与$R_{}$产生的热能均能被水吸收，保温状态水温保持在$80^\\circ\\mathrm{C}$以上．回答下列问题：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_ST/images0.png\"><br>（l）保温状态下，开关$S_{}$、S分别处于什么状态？<br>（2）求电阻$R_{}$和R的阻值．<br>（3）$80^\\circ\\mathrm{C}$的一杯水，放在桌上自然冷却，每隔5分钟记录一次水温，得出丙图图线．从图中可以得出什么降温规律？<br>（4）一满壶$80^\\circ\\mathrm{C}$的水，自然冷却到室温，水释放的热量为多少？]．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/0.png\">分析，当电路中的电阻最大时，处于保温状态；",
+  "analysis": "（2）分析电路图，得出电热壶处于保温、加热状态时的电路组成，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/1.png\">和串联电路的电阻特点求$R_{}$和R；<br>（3）分析温度时间图象，得出降温规律；<br>（4）知道水的体积，利用密度公式求水的质量，再利用放热公式求水释收的热量．<br><em>解答：</em>解：（1）电水壶处于保温状态，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/2.png\">可知，此时电路中的电阻最大，$S_{}$断开、S闭合，R和$R_{}$串联；<br>（2）电水壶处于加热状态，只有R工作，所以<br>R的阻值：<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/4.png\">$=44\\,\\mathrm{\\Omega }$；<br>电水壶处于保温状态，R和$R_{}$串联<br>$R_{\\text{串}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/6.png\">$=1210\\,\\mathrm{\\Omega }$<br>∴$R_{}=R_{\\text{串}}-R=1210\\,\\mathrm{\\Omega }-44\\,\\mathrm{\\Omega }=1166\\,\\mathrm{\\Omega }$；<br>（3）由图丙得出，水的温度下降先快后慢；<br>（4）水的体积：<br>$v=0.5\\,\\mathrm{L}=0.5\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>水的质量：<br>$m=\\rho v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.5\\times 10^{-3}\\,\\mathrm{m^{3}}=0.5\\,\\mathrm{kg}$，<br>水释放的热量：<br>$Q_{\\text{放}}=cm_{\\text{水}}\\Delta t$<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）<br>$=1.26\\times 10^{5}\\,\\mathrm{J}$．<br>答：（l）保温状态下，开关$S_{}$断开、S闭合；<br>（2）电阻$R_{}$和R的阻值分别为$1166\\,\\mathrm{\\Omega }$、$44\\,\\mathrm{\\Omega }$；<br>（3）降温规律：先快后慢；<br>（4）水释放的热量为$1.26\\times 10^{5}\\,\\mathrm{J}$．<br><em>点评：</em>本题为电学和热学的综合计算题，考查了额定电压、额定功率、密度的计算、热量的计算、电功率的计算、串联电路的电阻特点，要会分析电路图、能从温度时间图象得出相关信息．",
+  "answerIsImage": false,
+  "stemText": "如图甲、乙所示为某型号电水壶的电路示意图及铭牌，R与$R_{}$产生的热能均能被水吸收，保温状态水温保持在$80^\\circ\\mathrm{C}$以上．回答下列问题：\n[图]\n（l）保温状态下，开关$S_{}$、S分别处于什么状态？\n（2）求电阻$R_{}$和R的阻值．\n（3）$80^\\circ\\mathrm{C}$的一杯水，放在桌上自然冷却，每隔5分钟记录一次水温，得出丙图图线．从图中可以得出什么降温规律？\n（4）一满壶$80^\\circ\\mathrm{C}$的水，自然冷却到室温，水释放的热量为多少？]．",
+  "answerText": "分析：（1）根据P=[图]分析，当电路中的电阻最大时，处于保温状态； （2）分析电路图，得出电热壶处于保温、加热状态时的电路组成，根据P=[图]和串联电路的电阻特点求$R_{}$和R；\n（3）分析温度时间图象，得出降温规律；\n（4）知道水的体积，利用密度公式求水的质量，再利用放热公式求水释收的热量．\n解答：解：（1）电水壶处于保温状态，根据P=[图]可知，此时电路中的电阻最大，$S_{}$断开、S闭合，R和$R_{}$串联；\n（2）电水壶处于加热状态，只有R工作，所以\nR的阻值：\nR=[图]$=$[图]$=44\\,\\mathrm{\\Omega }$；\n电水壶处于保温状态，R和$R_{}$串联\n$R_{\\text{串}}=$[图]$=$[图]$=1210\\,\\mathrm{\\Omega }$\n∴$R_{}=R_{\\text{串}}-R=1210\\,\\mathrm{\\Omega }-44\\,\\mathrm{\\Omega }=1166\\,\\mathrm{\\Omega }$；\n（3）由图丙得出，水的温度下降先快后慢；\n（4）水的体积：\n$v=0.5\\,\\mathrm{L}=0.5\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n水的质量：\n$m=\\rho v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.5\\times 10^{-3}\\,\\mathrm{m^{3}}=0.5\\,\\mathrm{kg}$，\n水释放的热量：\n$Q_{\\text{放}}=cm_{\\text{水}}\\Delta t$\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）\n$=1.26\\times 10^{5}\\,\\mathrm{J}$．\n答：（l）保温状态下，开关$S_{}$断开、S闭合；\n（2）电阻$R_{}$和R的阻值分别为$1166\\,\\mathrm{\\Omega }$、$44\\,\\mathrm{\\Omega }$；\n（3）降温规律：先快后慢；\n（4）水释放的热量为$1.26\\times 10^{5}\\,\\mathrm{J}$．\n点评：本题为电学和热学的综合计算题，考查了额定电压、额定功率、密度的计算、热量的计算、电功率的计算、串联电路的电阻特点，要会分析电路图、能从温度时间图象得出相关信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_ST/images0.png",
+      "local": "images/55/55b9640560334b326ff7fb4dd5f4a61a07fcfd34.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/0.png",
+      "local": "images/93/931de2dc2e5dbb0ea1d5e9898e73c160d08f74a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/1.png",
+      "local": "images/22/22046890d31e6646acdaa94c956fbe18bb97e5cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/2.png",
+      "local": "images/1c/1ccfd88d0852fe26f2190ad3a7780e654d1a011e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/3.png",
+      "local": "images/10/10d5dff06be0dd942f55c21e1b7c14a60a6754fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/4.png",
+      "local": "images/b2/b26123fcfab952ca46f08df9acd601e5f7451e7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/5.png",
+      "local": "images/74/74997b744dbcd3b8c555f2836c3829de09693327.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311011230989019/SYS201310231101123098901011_DA/6.png",
+      "local": "images/a9/a965abcf8a78cd57422a680b9a9fc11925215119.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e0ef7ced9a998828d9f4563c9844ce9c",
+  "textHash": "09d7835c32fa3656cd78",
+  "crawledAt": "2026-12-11T13:45:26.886Z"
+}

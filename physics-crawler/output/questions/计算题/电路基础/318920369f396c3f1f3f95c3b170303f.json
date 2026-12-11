@@ -1,0 +1,65 @@
+{
+  "id": "318920369f396c3f1f3f95c3b170303f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年上海市闸北区中考物理一模试卷（解析版）",
+  "year": "2009",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为5欧，滑动变阻器上标有“20欧 2安”，电源电压为9伏且不变．保持电流表的量程（0～0.6安）和电压表的量程（0～3伏）不变，闭合电键S，求：<br>（1）电流表的最小示数．<br>（2）如果将滑动变阻器的滑片移至中点，电压表的示数．<br>（3）滑动变阻器的阻值变化范围．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电阻$\\mathrm{R_{1}}$和滑动变阻器串联在电路中，当滑动变阻器滑片移至阻值最大处时，电路中电流最小，即电流表示数最小；<br>（2）当滑片在滑动变阻器的中点时，先求出总电阻，然后根据电源电源和总电阻求出电路中的电流，最后利用$U=IR$求出电阻$\\mathrm{R_{1}}$两端电压，即电压表的示数；<br>（3）当滑动变阻器的电阻全连入时，电路中的电流最小；当滑动变阻器连入的电阻减小时，电路中的电流增大；根据电流表的量程可知电路允许通过的最大电流为$0.6\\,\\mathrm{A}$，求出此时滑动变阻器连入的电阻值得出滑动变阻器的取值范围．<br><em>解答：</em>解：（1）当滑片在最右端时，电路中的电流最小，此时电路的总电阻：$R=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$，<br>故电流表的最小示数：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/1.png\">$=0.36\\,\\mathrm{A}$；<br>（2）当滑片在滑动变阻器的中点时，<br>总电阻：R′$=R_{1}+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/2.png\">$R_{2}=5\\,\\mathrm{\\Omega }+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/3.png\">$\\times 20\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$，<br>电路中的电流：I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/5.png\">$=0.6\\,\\mathrm{A}$，<br>电压表的示数：$U_{1}=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；<br>（3）当$I=0.6\\,\\mathrm{A}$，电压表的示数：$U_{1}=IR_{1}=0.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，没有超出电压表的量程，则滑动变阻器接入电路的最小电阻<br>$\\mathrm{R_{2}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/7.png\">$=10\\,\\mathrm{\\Omega }$，<br>∴滑动变阻器连入电阻范围：$10\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$．<br>答：（1）电流表的最小示数为$0.36\\,\\mathrm{A}$．<br>（2）如果将滑动变阻器的滑片移至中点，电压表的示数为$3\\,\\mathrm{V}$．<br>（3）滑动变阻器的阻值变化范围：$10\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$．<br><em>点评：</em>牢固掌握欧姆定律，并能结合串联电路的电流和电压规律灵活运用欧姆定律计算相关的物理量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为5欧，滑动变阻器上标有“20欧 2安”，电源电压为9伏且不变．保持电流表的量程（0～0.6安）和电压表的量程（0～3伏）不变，闭合电键S，求：\n（1）电流表的最小示数．\n（2）如果将滑动变阻器的滑片移至中点，电压表的示数．\n（3）滑动变阻器的阻值变化范围．\n[图]",
+  "answerText": "分析：（1）电阻$\\mathrm{R_{1}}$和滑动变阻器串联在电路中，当滑动变阻器滑片移至阻值最大处时，电路中电流最小，即电流表示数最小；\n（2）当滑片在滑动变阻器的中点时，先求出总电阻，然后根据电源电源和总电阻求出电路中的电流，最后利用$U=IR$求出电阻$\\mathrm{R_{1}}$两端电压，即电压表的示数；\n（3）当滑动变阻器的电阻全连入时，电路中的电流最小；当滑动变阻器连入的电阻减小时，电路中的电流增大；根据电流表的量程可知电路允许通过的最大电流为$0.6\\,\\mathrm{A}$，求出此时滑动变阻器连入的电阻值得出滑动变阻器的取值范围．\n解答：解：（1）当滑片在最右端时，电路中的电流最小，此时电路的总电阻：$R=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$，\n故电流表的最小示数：I=[图]$=$[图]$=0.36\\,\\mathrm{A}$；\n（2）当滑片在滑动变阻器的中点时，\n总电阻：R′$=R_{1}+$[图]$R_{2}=5\\,\\mathrm{\\Omega }+$[图]$\\times 20\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$，\n电路中的电流：I′$=$[图]$=$[图]$=0.6\\,\\mathrm{A}$，\n电压表的示数：$U_{1}=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；\n（3）当$I=0.6\\,\\mathrm{A}$，电压表的示数：$U_{1}=IR_{1}=0.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，没有超出电压表的量程，则滑动变阻器接入电路的最小电阻\n$\\mathrm{R_{2}}$′$=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n∴滑动变阻器连入电阻范围：$10\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$．\n答：（1）电流表的最小示数为$0.36\\,\\mathrm{A}$．\n（2）如果将滑动变阻器的滑片移至中点，电压表的示数为$3\\,\\mathrm{V}$．\n（3）滑动变阻器的阻值变化范围：$10\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$．\n点评：牢固掌握欧姆定律，并能结合串联电路的电流和电压规律灵活运用欧姆定律计算相关的物理量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_ST/images0.png",
+      "local": "images/a2/a2f7494e5a859eceb51a6fc6b7849ccb33287e7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/0.png",
+      "local": "images/56/56234dc9016e057d566462dcee38e3e88d890ae3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/1.png",
+      "local": "images/e5/e50ba85276185cbd05fcb23fb2cf50b4fecb8e3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/2.png",
+      "local": "images/b0/b09ea0b4f2ad059ab375bb1d880941c2ba86dc78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/3.png",
+      "local": "images/3f/3f2a884704b2799996ee5660169e2b9d2a751669.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/4.png",
+      "local": "images/7d/7d99957c8eb13f02fdfe1169dda71fe8ead3e22b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/5.png",
+      "local": "images/ac/acae7cf6825284bbc953751232c18947548dc0c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/6.png",
+      "local": "images/98/98f09eee20a7205b40439d915ac7e51451282eb9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841020_DA/7.png",
+      "local": "images/97/9747e9f88887cb1dd6fc1616ae3b614c03f8089c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_318920369f396c3f1f3f95c3b170303f",
+  "textHash": "df47eacf368818684557",
+  "crawledAt": "2026-12-11T13:56:27.554Z"
+}

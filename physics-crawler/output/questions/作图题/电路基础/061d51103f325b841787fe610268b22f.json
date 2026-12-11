@@ -1,0 +1,41 @@
+{
+  "id": "061d51103f325b841787fe610268b22f",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（7分）小阳想利用两块电流表和阻值已知的电阻R0测量电阻Rx的阻值。他选择了满足实验要求的器材，并连接了部分实验电路，如图所示。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/451e30c0/SYS201712301028190366114106_ST/SYS201712301028190366114106_ST.001.png\" width=\"225\" height=\"199\"></p><p>（1）请你帮小阳连接好电路；</p><p>（2）闭合开关S1、S2时，电流表A1和电流表A2的示数分别为I1、I2，请你用I1、I2和R0表示出Rx，$Rx=$ 。</p>",
+  "options": [],
+  "answer": "（1）如图所示 （2）$Rx=I2R0/I1$（其他解法正确均得分）</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/451e30c0/SYS201712301028190366114106_DA/SYS201712301028190366114106_DA.001.png\" width=\"222\" height=\"176\">",
+  "analysis": "【解析】</p><p>试题分析：实验中没有电压表，有两只电流表和阻值已知的电阻R0，可以设计成并联电路找电压相等；开关均闭合时两电流表分别测出两支路的电流，根据欧姆定律分别表示出两支路的电压，利用并联电路的电压特点得出等式即可求出电阻Rx的阻值．</p><p>（1）根据题意可知，两电阻并联，两开关分别控制两个支路，如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/451e30c0/SYS201712301028190366114106_DA/SYS201712301028190366114106_DA.002.png\" width=\"230\" height=\"189\"></p><p>（2）∵并联电路中各支路两端的电压相等，</p><p>∴根据欧姆定律可得：$I1Rx=I2R0$，解得：$Rx=I2R0/I1$</p>",
+  "answerIsImage": false,
+  "stemText": "（7分）小阳想利用两块电流表和阻值已知的电阻R0测量电阻Rx的阻值。他选择了满足实验要求的器材，并连接了部分实验电路，如图所示。\n[图]\n（1）请你帮小阳连接好电路；\n（2）闭合开关S1、S2时，电流表A1和电流表A2的示数分别为I1、I2，请你用I1、I2和R0表示出Rx，$Rx=$ 。",
+  "answerText": "（1）如图所示 （2）$Rx=I2R0/I1$（其他解法正确均得分）\n[图] 【解析】\n试题分析：实验中没有电压表，有两只电流表和阻值已知的电阻R0，可以设计成并联电路找电压相等；开关均闭合时两电流表分别测出两支路的电流，根据欧姆定律分别表示出两支路的电压，利用并联电路的电压特点得出等式即可求出电阻Rx的阻值．\n（1）根据题意可知，两电阻并联，两开关分别控制两个支路，如下图所示：\n[图]\n（2）∵并联电路中各支路两端的电压相等，\n∴根据欧姆定律可得：$I1Rx=I2R0$，解得：$Rx=I2R0/I1$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/451e30c0/SYS201712301028190366114106_ST/SYS201712301028190366114106_ST.001.png",
+      "local": "images/c3/c359baa0d084919ac6ef80a8efa46e91bc26674e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/451e30c0/SYS201712301028190366114106_DA/SYS201712301028190366114106_DA.001.png",
+      "local": "images/de/de09395f922abb0ad1eb9dbe03c8f34861c31d13.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/451e30c0/SYS201712301028190366114106_DA/SYS201712301028190366114106_DA.002.png",
+      "local": "images/0d/0d013edff5d80eea640b10ffade173ceff1a748d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_061d51103f325b841787fe610268b22f",
+  "textHash": "a0ccc0553bde512de103",
+  "crawledAt": "2026-12-11T14:07:26.445Z"
+}

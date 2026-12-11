@@ -1,0 +1,37 @@
+{
+  "id": "b0ffcf0764c627332d1a2ba089a92686",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>2014年4月14日，为寻找失联的MH370航班，启用了“蓝鳍金枪鱼﹣21”（简称“金枪鱼”）自主水下航行器进行深海搜寻．其外形与潜艇相似（如图所示），相关标准参数为：体积$1\\,\\mathrm{m}3$、质量$750\\,\\mathrm{kg}$，最大潜水深度$4500\\,\\mathrm{m}$，最大航速可达$7.5\\,\\mathrm{km/h}$（不考虑海水密度变化，密度$\\rho$取$1.0\\times 103\\,\\mathrm{kg/m}3$）． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/1f465ea3/SYS201708151020556244475570_ST/SYS201708151020556244475570_ST.001.png\" width=\"149\" height=\"97\"><br>（1）它在最大深度所受的海水的压强是多少？<br>（2）假设“金枪鱼”上有面积为$2\\times 10$﹣$3\\,\\mathrm{m}2$的探测窗口，该探测窗口在最大深度处承受海水的压力是多少？<br>（3）“金枪鱼”搜寻任务完成后，变为自重时恰能静止漂浮在海面上，此时它所受的浮力是多少？</p>",
+  "options": [],
+  "answer": "<br>（1）解：当它在海水中$4000\\,\\mathrm{m}$处时，承受海水的压强： </p><p>$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 4.5\\times 103\\,\\mathrm{m}=4.5\\times 107\\,\\mathrm{Pa}$；</p><p><br>（2）解：由p= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/1f465ea3/SYS201708151020556244475570_DA/SYS201708151020556244475570_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> 可得，探测窗承受的压力： </p><p>$F=pS=4.5\\times 107\\,\\mathrm{Pa}\\times 2\\times 10$﹣$3\\,\\mathrm{m}2=9\\times 104\\,\\mathrm{N}$．</p><p><br>（3）解：因为漂浮，所以所受浮力大小为： </p><p>$F_{\\text{浮}}=G=mg=750\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7500\\,\\mathrm{N}$．",
+  "analysis": "【解析】（1）知道水下航行器所处的深度，根据$p=\\rho gh$求出承受海水的压强；（2）利用$F=pS$求出探测窗口承受的压力；（3）由公式$G=mg$计算出重力，根据漂浮时浮力与重力相等的特点得出所受浮力的大小．</p>",
+  "answerIsImage": false,
+  "stemText": "2014年4月14日，为寻找失联的MH370航班，启用了“蓝鳍金枪鱼﹣21”（简称“金枪鱼”）自主水下航行器进行深海搜寻．其外形与潜艇相似（如图所示），相关标准参数为：体积$1\\,\\mathrm{m}3$、质量$750\\,\\mathrm{kg}$，最大潜水深度$4500\\,\\mathrm{m}$，最大航速可达$7.5\\,\\mathrm{km/h}$（不考虑海水密度变化，密度$\\rho$取$1.0\\times 103\\,\\mathrm{kg/m}3$）． [图]\n（1）它在最大深度所受的海水的压强是多少？\n（2）假设“金枪鱼”上有面积为$2\\times 10$﹣$3\\,\\mathrm{m}2$的探测窗口，该探测窗口在最大深度处承受海水的压力是多少？\n（3）“金枪鱼”搜寻任务完成后，变为自重时恰能静止漂浮在海面上，此时它所受的浮力是多少？",
+  "answerText": "（1）解：当它在海水中$4000\\,\\mathrm{m}$处时，承受海水的压强： \n$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 4.5\\times 103\\,\\mathrm{m}=4.5\\times 107\\,\\mathrm{Pa}$；\n（2）解：由p= [图] 可得，探测窗承受的压力： \n$F=pS=4.5\\times 107\\,\\mathrm{Pa}\\times 2\\times 10$﹣$3\\,\\mathrm{m}2=9\\times 104\\,\\mathrm{N}$．\n（3）解：因为漂浮，所以所受浮力大小为： \n$F_{\\text{浮}}=G=mg=750\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7500\\,\\mathrm{N}$． 【解析】（1）知道水下航行器所处的深度，根据$p=\\rho gh$求出承受海水的压强；（2）利用$F=pS$求出探测窗口承受的压力；（3）由公式$G=mg$计算出重力，根据漂浮时浮力与重力相等的特点得出所受浮力的大小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/1f465ea3/SYS201708151020556244475570_ST/SYS201708151020556244475570_ST.001.png",
+      "local": "images/a5/a5331679e11b14a24b2cc4305e132bc1397034a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/1f465ea3/SYS201708151020556244475570_DA/SYS201708151020556244475570_DA.001.png",
+      "local": "images/f4/f43d75c6aa9ad0dee23b42661b803194ab428b22.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b0ffcf0764c627332d1a2ba089a92686",
+  "textHash": "58222135de632a1c7f24",
+  "crawledAt": "2026-12-11T14:02:56.316Z"
+}

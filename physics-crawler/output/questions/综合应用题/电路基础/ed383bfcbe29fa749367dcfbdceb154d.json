@@ -1,0 +1,77 @@
+{
+  "id": "ed383bfcbe29fa749367dcfbdceb154d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2013?陆川县一模）如图所示，电源电压保持不变，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样，滑动变阻器$\\mathrm{R_{1}}$的阻值变化范围为0～$200\\,\\mathrm{\\Omega }$，定值电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$．（灯丝的电阻不随温度变化）<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500122432214151.png\"><br>（1）小灯泡L 的阻值为多少？<br>（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，小灯泡L 刚好正常发光，此时电流表的示数为多少？电源电压为多少？<br>（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，开关应怎样闭合或断开才能使电路的总功率最小，该最小功率为多少？<br>（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，开关应怎样闭合或断开才能使电路的总功率最大，该最大功率为多少？</p>",
+  "options": [],
+  "answer": "（1）小灯泡L的阻值为$12\\,\\mathrm{\\Omega }$；",
+  "analysis": "（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，此时电流表的示数为$1.1\\,\\mathrm{A}$，电源电压为$6\\,\\mathrm{V}$；<br>（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开才能使电路的总功率最小，该最小功率约为$0.17\\,\\mathrm{W}$；<br>（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合才能使电路的总功率最大，该最大功率为$3.6\\,\\mathrm{W}$．</p><p><br>试题分析：（1）知道灯泡的额定电压和额定功率，根据P=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224337336.png\">求出灯泡的电阻；<br>（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，灯泡与电阻$\\mathrm{R_{2}}$并联，电流表测干路电流，根据并联电路的电压特和灯泡正常发光时的电压和额定电压相等可知电源的电压，根据欧姆定律求出各支路的电流，利用并联电路的电流特点求出电流表的示数；<br>（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，滑动变阻器的最大阻值和灯泡串联时电路的总功率最小，根据串联电路的电阻特点和P=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224337336.png\">求出最小功率；<br>（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，电路只有$\\mathrm{R_{2}}$时电路的总功率最大，根据P=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224337336.png\">求出最大功率．<br>（1）根据P=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224337336.png\">可得，灯泡的电阻：<br>$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224400394.png\"><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224415584.png\">$=12\\,\\mathrm{\\Omega }$；<br>（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，灯泡与电阻$\\mathrm{R_{2}}$并联，电流表测干路电流，<br>∵并联电路中各支路两端的电压相等，且灯泡正常发光时的电压和额定电压相等，<br>∴电源的电压$U=U=U_{L}=6\\,\\mathrm{V}$，<br>∵I=，<br>∴$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224431336.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224446429.png\">$=0.6\\,\\mathrm{A}$，$I_{L}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224493326.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224509420.png\">$=0.5\\,\\mathrm{A}$，<br>∵并联电路中干路电流等于各支路电流之和，<br>∴此时电流表的示数：<br>$I=I_{L}+I_{2}=0.5\\,\\mathrm{A}+0.6\\,\\mathrm{A}=1.1\\,\\mathrm{A}$；<br>（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开才能使电路的总功率最滑动变阻器的最大阻值和灯泡串联时电路的总功率最小，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴电路的最小总功率：<br>$P_{min}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224524480.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224540775.png\">$\\approx 0.17\\,\\mathrm{W}$；<br>（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合才能使电路的总功率最大，此时电路为$\\mathrm{R_{2}}$的简单电路，<br>电路的最大总功率：<br>$P_{max}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224556361.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224571596.png\">$=3.6\\,\\mathrm{W}$．<br>点评：本题考查了串联电路和并联的电路的特点以及欧姆定律、电功率公式的应用，关键是开关闭合、断开时电路最大和最小功率的判断</p>",
+  "answerIsImage": false,
+  "stemText": "（2013?陆川县一模）如图所示，电源电压保持不变，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样，滑动变阻器$\\mathrm{R_{1}}$的阻值变化范围为0～$200\\,\\mathrm{\\Omega }$，定值电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$．（灯丝的电阻不随温度变化）\n[图]\n（1）小灯泡L 的阻值为多少？\n（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，小灯泡L 刚好正常发光，此时电流表的示数为多少？电源电压为多少？\n（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，开关应怎样闭合或断开才能使电路的总功率最小，该最小功率为多少？\n（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，开关应怎样闭合或断开才能使电路的总功率最大，该最大功率为多少？",
+  "answerText": "（1）小灯泡L的阻值为$12\\,\\mathrm{\\Omega }$； （2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，此时电流表的示数为$1.1\\,\\mathrm{A}$，电源电压为$6\\,\\mathrm{V}$；\n（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开才能使电路的总功率最小，该最小功率约为$0.17\\,\\mathrm{W}$；\n（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合才能使电路的总功率最大，该最大功率为$3.6\\,\\mathrm{W}$．\n试题分析：（1）知道灯泡的额定电压和额定功率，根据P=[图]求出灯泡的电阻；\n（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，灯泡与电阻$\\mathrm{R_{2}}$并联，电流表测干路电流，根据并联电路的电压特和灯泡正常发光时的电压和额定电压相等可知电源的电压，根据欧姆定律求出各支路的电流，利用并联电路的电流特点求出电流表的示数；\n（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，滑动变阻器的最大阻值和灯泡串联时电路的总功率最小，根据串联电路的电阻特点和P=[图]求出最小功率；\n（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，电路只有$\\mathrm{R_{2}}$时电路的总功率最大，根据P=[图]求出最大功率．\n（1）根据P=[图]可得，灯泡的电阻：\n$R_{L}=$[图][图]$=12\\,\\mathrm{\\Omega }$；\n（2）当S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片滑到a端时，灯泡与电阻$\\mathrm{R_{2}}$并联，电流表测干路电流，\n∵并联电路中各支路两端的电压相等，且灯泡正常发光时的电压和额定电压相等，\n∴电源的电压$U=U=U_{L}=6\\,\\mathrm{V}$，\n∵I=，\n∴$I_{2}=$[图]$=$[图]$=0.6\\,\\mathrm{A}$，$I_{L}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n∵并联电路中干路电流等于各支路电流之和，\n∴此时电流表的示数：\n$I=I_{L}+I_{2}=0.5\\,\\mathrm{A}+0.6\\,\\mathrm{A}=1.1\\,\\mathrm{A}$；\n（3）当滑动变阻器的滑片滑到b端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开才能使电路的总功率最滑动变阻器的最大阻值和灯泡串联时电路的总功率最小，\n∵串联电路中总电阻等于各分电阻之和，\n∴电路的最小总功率：\n$P_{min}=$[图]$=$[图]$\\approx 0.17\\,\\mathrm{W}$；\n（4）当滑动变阻器的滑片滑到a端，并保证电流表有示数时，开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合才能使电路的总功率最大，此时电路为$\\mathrm{R_{2}}$的简单电路，\n电路的最大总功率：\n$P_{max}=$[图]$=$[图]$=3.6\\,\\mathrm{W}$．\n点评：本题考查了串联电路和并联的电路的特点以及欧姆定律、电功率公式的应用，关键是开关闭合、断开时电路最大和最小功率的判断",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500122432214151.png",
+      "local": "images/7e/7e3b9a0ec7d99e229ca9a635f575ff72d40e672c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224337336.png",
+      "local": "images/78/78e640daac98cea6379662c82dbefae482839d27.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224400394.png",
+      "local": "images/a9/a91af59fd1be2bffec332c7f77950211224ecf11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224415584.png",
+      "local": "images/2c/2c271d26c7c32dc0d89dcb32ef8ba641cfbc572e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224431336.png",
+      "local": "images/f7/f7052471f4b8f8739adeafc7ecd947b1ea201c72.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224446429.png",
+      "local": "images/85/8537b815186833cc63e8e41250b077f50fbfc844.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224493326.png",
+      "local": "images/ac/ac2c4c4a584499f2ff84e3d5f697cf72635ad9a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224509420.png",
+      "local": "images/05/05e0f7116659400e5ee92f4e5e7fd17b38735f42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224524480.png",
+      "local": "images/00/000f05f934a0e5000874baf743fa56d603c58f51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224540775.png",
+      "local": "images/41/41de82fcfbdbd48227e870d2c1d24ec93ea81422.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224556361.png",
+      "local": "images/a5/a5aeac658933b0a22d3d8af89f2e3b2968cdc132.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001224571596.png",
+      "local": "images/1b/1bfd837036dbddfcdc29863255f614072c34d068.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ed383bfcbe29fa749367dcfbdceb154d",
+  "textHash": "a98b8f645f6697c3daf0",
+  "crawledAt": "2026-12-11T14:09:37.807Z"
+}

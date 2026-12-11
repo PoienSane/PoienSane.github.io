@@ -1,0 +1,65 @@
+{
+  "id": "bd6746938498fde75bce4571d3981fcc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2006-2007学年新人教版九年级（下）第三次月考物理试卷（解析版）",
+  "year": "2006",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在水平桌面上放置一空玻璃杯，它的底面积为$0.01\\,\\mathrm{m^{2}}$，它对桌面的压强为$200\\,\\mathrm{Pa}$．<br>（1） 求玻璃杯的质量．<br>（2） 在玻璃杯中装入$1\\,\\mathrm{kg}$水后，水对杯底的压强为$900\\,\\mathrm{Pa}$，求水的深度．<br>（3） 通过计算推测出玻璃杯的大致形状是图中a、b、c的哪一种？（$g=10\\,\\mathrm{N/kg}$，杯壁的厚度可忽略）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）要求质量，可由m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/0.png\">得出．因为$G=F$，所以根据压强和面积计算出压力，就知道了重力，从而能计算出质量．<br>（2）根据液体压强计算公式$p=\\rho gh$求解．<br>（3）由图可知，a的容积最大，c的容积最小，b是一个圆柱体，容积比a的小，比c的大．如果装一样多的水，a的水面高度最低，c的水面高度最高．<br>我们可用第二问中的$1\\,\\mathrm{kg}$水的深度和b玻璃杯中如果装$1\\,\\mathrm{kg}$水的深度进行比较，从而判断是哪一种．因为b的形状是圆柱体，它的容积$v=sh$，容易计算．<br><em>解答：</em>解：（1）玻璃杯对桌面的压力：由<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/1.png\">得：$F=ps=200P_{a}\\times 0.01\\,\\mathrm{m^{2}}=2\\,\\mathrm{N}$，<br>由于玻璃杯放在水平桌面上，所以玻璃杯的重力：$G=F=2\\,\\mathrm{N}$，<br>玻璃杯的质量：由$G=mg$得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/3.png\">$=0.2\\,\\mathrm{kg}$．<br>（2）由$p=\\rho gh$得：水的深度<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/5.png\">$=0.09\\,\\mathrm{m}$<br>（3）假设杯壁是竖直的，装入$1\\,\\mathrm{kg}$水后杯中水的深度应为：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/6.png\">$=0.1\\,\\mathrm{m}$<br>因为h'＞h，所以水杯是底小、口大，大致形状是图a．<br>答：（1）玻璃杯的质量是$0.2\\,\\mathrm{kg}$．（2）水的深度是$0.09\\,\\mathrm{m}$．（3）玻璃杯的大致形状是a．<br><em>点评：</em>本题应用压强的两个公式计算：p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/7.png\">和$p=\\rho gh$．注意液体压强的特点，液体压强与液体的重力无关．第三问用假设法去分析，平时要多积累特殊的解题方法．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在水平桌面上放置一空玻璃杯，它的底面积为$0.01\\,\\mathrm{m^{2}}$，它对桌面的压强为$200\\,\\mathrm{Pa}$．\n（1） 求玻璃杯的质量．\n（2） 在玻璃杯中装入$1\\,\\mathrm{kg}$水后，水对杯底的压强为$900\\,\\mathrm{Pa}$，求水的深度．\n（3） 通过计算推测出玻璃杯的大致形状是图中a、b、c的哪一种？（$g=10\\,\\mathrm{N/kg}$，杯壁的厚度可忽略）\n[图]",
+  "answerText": "分析：（1）要求质量，可由m=[图]得出．因为$G=F$，所以根据压强和面积计算出压力，就知道了重力，从而能计算出质量．\n（2）根据液体压强计算公式$p=\\rho gh$求解．\n（3）由图可知，a的容积最大，c的容积最小，b是一个圆柱体，容积比a的小，比c的大．如果装一样多的水，a的水面高度最低，c的水面高度最高．\n我们可用第二问中的$1\\,\\mathrm{kg}$水的深度和b玻璃杯中如果装$1\\,\\mathrm{kg}$水的深度进行比较，从而判断是哪一种．因为b的形状是圆柱体，它的容积$v=sh$，容易计算．\n解答：解：（1）玻璃杯对桌面的压力：由[图]得：$F=ps=200P_{a}\\times 0.01\\,\\mathrm{m^{2}}=2\\,\\mathrm{N}$，\n由于玻璃杯放在水平桌面上，所以玻璃杯的重力：$G=F=2\\,\\mathrm{N}$，\n玻璃杯的质量：由$G=mg$得：[图]$=$[图]$=0.2\\,\\mathrm{kg}$．\n（2）由$p=\\rho gh$得：水的深度[图]$=$[图]$=0.09\\,\\mathrm{m}$\n（3）假设杯壁是竖直的，装入$1\\,\\mathrm{kg}$水后杯中水的深度应为：[图]$=0.1\\,\\mathrm{m}$\n因为h'＞h，所以水杯是底小、口大，大致形状是图a．\n答：（1）玻璃杯的质量是$0.2\\,\\mathrm{kg}$．（2）水的深度是$0.09\\,\\mathrm{m}$．（3）玻璃杯的大致形状是a．\n点评：本题应用压强的两个公式计算：p=[图]和$p=\\rho gh$．注意液体压强的特点，液体压强与液体的重力无关．第三问用假设法去分析，平时要多积累特殊的解题方法．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_ST/images0.png",
+      "local": "images/ea/ea548743ab7b00c8b984a11adc7022b24f5e054a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/0.png",
+      "local": "images/79/79251f1b45c98f4cda4a6d44a6831047f72bce95.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/1.png",
+      "local": "images/98/9872a35572266db54afa842dde767f37b5d050d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/2.png",
+      "local": "images/f6/f641f618e8808d126cfbbe0c42badd54741933a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/3.png",
+      "local": "images/42/42ca4793e7af9a04e8036a93c7844ac1e4940a68.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/4.png",
+      "local": "images/af/af00c6a8404a4ee87c0767485f9524f46ecef9e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/5.png",
+      "local": "images/12/12117f641e71dae00628a8b71be92755a293c6c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/6.png",
+      "local": "images/b8/b8adb6f92fe57238ff4dfb3621085c7a61da80af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349514653252526/SYS201310271349514653252023_DA/7.png",
+      "local": "images/d8/d87238a81bfbb7f5bb821fe891edbe87dc64254d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bd6746938498fde75bce4571d3981fcc",
+  "textHash": "0f6f9b5a060c202631c0",
+  "crawledAt": "2026-12-11T13:58:16.293Z"
+}

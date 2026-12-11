@@ -1,0 +1,33 @@
+{
+  "id": "8979922b08b36d9be3e0d8bfb4550960",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年初中毕业升学考试（四川自贡卷）物理（解析版）",
+  "year": "2013",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，电源电压不变，闭合开关S，两灯均发光．一段时间后，一盏灯突然熄灭，而电流表和电压表的示数都不变，出现这一现象的原因可能是（ ）</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013091800571128537677/SYS201309180057223109654131_ST.files/image001.png\"></p> <p>A．灯$\\mathrm{L_{1}}$断路 B．灯$\\mathrm{L_{2}}$断路 C． 灯$\\mathrm{L_{1}}$短路 D．灯$\\mathrm{L_{2}}$短路</p>",
+  "options": [],
+  "answer": "A",
+  "analysis": "【解析】两盏灯为并联电路。灯$\\mathrm{L_{2}}$的电流不变，说明灯$\\mathrm{L_{2}}$既没有短路使电流增大也没有断路使电流变为0，答案BD错。灯$\\mathrm{L_{1}}$短路的话，会造成灯$\\mathrm{L_{2}}$也被短路，电流将不经过灯$\\mathrm{L_{2}}$从而使灯$\\mathrm{L_{2}}$也熄灭，电流变为0，不符合要求，C错。所以是A灯$\\mathrm{L_{1}}$断路，电压表测电源电压所以示数不变，电流表测另外一个支路电流，没有影响。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压不变，闭合开关S，两灯均发光．一段时间后，一盏灯突然熄灭，而电流表和电压表的示数都不变，出现这一现象的原因可能是（ ）\n [图]\n A．灯$\\mathrm{L_{1}}$断路 B．灯$\\mathrm{L_{2}}$断路 C． 灯$\\mathrm{L_{1}}$短路 D．灯$\\mathrm{L_{2}}$短路",
+  "answerText": "A 【解析】两盏灯为并联电路。灯$\\mathrm{L_{2}}$的电流不变，说明灯$\\mathrm{L_{2}}$既没有短路使电流增大也没有断路使电流变为0，答案BD错。灯$\\mathrm{L_{1}}$短路的话，会造成灯$\\mathrm{L_{2}}$也被短路，电流将不经过灯$\\mathrm{L_{2}}$从而使灯$\\mathrm{L_{2}}$也熄灭，电流变为0，不符合要求，C错。所以是A灯$\\mathrm{L_{1}}$断路，电压表测电源电压所以示数不变，电流表测另外一个支路电流，没有影响。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013091800571128537677/SYS201309180057223109654131_ST.files/image001.png",
+      "local": "images/96/9694a0effd9951ec6c6588bb8494c1993fcb9b31.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_8979922b08b36d9be3e0d8bfb4550960",
+  "textHash": "64372957b2f2e889f96f",
+  "crawledAt": "2026-12-11T13:57:17.311Z"
+}

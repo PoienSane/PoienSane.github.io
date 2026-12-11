@@ -1,0 +1,81 @@
+{
+  "id": "22e815f50b4dfd397fa49d18afe9e36b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年初中毕业升学考试（广东梅州卷）物理（解析版）",
+  "year": "2013",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图甲所示是某生产流水线的产品输送计数装置示意图．其中S为激光源；$\\mathrm{R_{2}}$为保护电阻；$\\mathrm{R_{1}}$为光敏电阻，每当产品从传送带上通过S与$\\mathrm{R_{1}}$之间时，射向光敏电阻的光线会被产品挡住，$\\mathrm{R_{1}}$阻值变大，现让水平传送带匀速前进，输送边长为$0.1\\,\\mathrm{m}$、质量为$0.6\\,\\mathrm{kg}$的正方体产品，光敏电阻两端的电压随时间变化的图象如图乙所示．</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_ST.files/image001.png\"></p> <p>（1）求此产品对传送带的压强（g取$10\\,\\mathrm{N/kg}$）；</p> <p>（2）从图中读出每一产品受到激光照射的时间，并求出产品的运动速度；</p> <p>（3）已知电源电压恒为$6\\,\\mathrm{V}$，保护电阻$\\mathrm{R_{2}}$的阻值为$40\\,\\mathrm{\\Omega }$，求传送带输送产品过程中光敏电阻$1\\,\\mathrm{h}$消耗的电能．</p>",
+  "options": [],
+  "answer": "(1)$600\\,\\mathrm{Pa}$ ($2)0.5\\,\\mathrm{m/s}$ ($3)720\\,\\mathrm{J}$",
+  "analysis": "【解析】（1）正方体产品边长$0.1\\,\\mathrm{m}$,那么底面积也就是在传送带上的接触面积就是<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image001.png\">，产品对传送带的压力就等于物体自身重力<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image002.png\">所以压强<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image003.png\"></p> <p>（2）光敏电阻和保护电阻串联，产品通过时，光敏电阻增大，光敏电阻两端电压变大，读乙图，在$0.4\\,\\mathrm{s}$到$0.6\\,\\mathrm{s}$时间内光敏电阻电压高，说明此时间段是产品通过挡住光照的时间，$t=.06\\,\\mathrm{s}-0.4\\,\\mathrm{s}=0.2\\,\\mathrm{s}$。已知产品边长为$0.1\\,\\mathrm{m}$，所以在$0.2\\,\\mathrm{s}$ 时间内通过的距离是边长$0.1\\,\\mathrm{m}$ .那么产品运动的速度<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image004.png\"></p> <p>(3)产品通过光敏电阻时，光敏电阻电压为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image005.png\">$=4v$，电源电压为$u=6v$，那么保护电阻的电压<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image006.png\">，电流<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image007.png\">，此时光敏电阻的功率为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image008.png\"></p> <p>没有产品通过光敏电阻时，光敏电阻电压为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image005.png\">$=2v$，电源电压为$u=6v$，那么保护电阻的电压<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image009.png\">，电流<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image010.png\">，此时光敏电阻的功率为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image011.png\"></p> <p>即光敏电阻的电功率一直都是0.2w.</p> <p>光敏电阻一小时消耗的电能<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image012.png\"></p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示是某生产流水线的产品输送计数装置示意图．其中S为激光源；$\\mathrm{R_{2}}$为保护电阻；$\\mathrm{R_{1}}$为光敏电阻，每当产品从传送带上通过S与$\\mathrm{R_{1}}$之间时，射向光敏电阻的光线会被产品挡住，$\\mathrm{R_{1}}$阻值变大，现让水平传送带匀速前进，输送边长为$0.1\\,\\mathrm{m}$、质量为$0.6\\,\\mathrm{kg}$的正方体产品，光敏电阻两端的电压随时间变化的图象如图乙所示．\n [图]\n （1）求此产品对传送带的压强（g取$10\\,\\mathrm{N/kg}$）；\n （2）从图中读出每一产品受到激光照射的时间，并求出产品的运动速度；\n （3）已知电源电压恒为$6\\,\\mathrm{V}$，保护电阻$\\mathrm{R_{2}}$的阻值为$40\\,\\mathrm{\\Omega }$，求传送带输送产品过程中光敏电阻$1\\,\\mathrm{h}$消耗的电能．",
+  "answerText": "(1)$600\\,\\mathrm{Pa}$ ($2)0.5\\,\\mathrm{m/s}$ ($3)720\\,\\mathrm{J}$ 【解析】（1）正方体产品边长$0.1\\,\\mathrm{m}$,那么底面积也就是在传送带上的接触面积就是[图]，产品对传送带的压力就等于物体自身重力[图]所以压强[图]\n （2）光敏电阻和保护电阻串联，产品通过时，光敏电阻增大，光敏电阻两端电压变大，读乙图，在$0.4\\,\\mathrm{s}$到$0.6\\,\\mathrm{s}$时间内光敏电阻电压高，说明此时间段是产品通过挡住光照的时间，$t=.06\\,\\mathrm{s}-0.4\\,\\mathrm{s}=0.2\\,\\mathrm{s}$。已知产品边长为$0.1\\,\\mathrm{m}$，所以在$0.2\\,\\mathrm{s}$ 时间内通过的距离是边长$0.1\\,\\mathrm{m}$ .那么产品运动的速度[图]\n (3)产品通过光敏电阻时，光敏电阻电压为[图]$=4v$，电源电压为$u=6v$，那么保护电阻的电压[图]，电流[图]，此时光敏电阻的功率为[图]\n 没有产品通过光敏电阻时，光敏电阻电压为[图]$=2v$，电源电压为$u=6v$，那么保护电阻的电压[图]，电流[图]，此时光敏电阻的功率为[图]\n 即光敏电阻的电功率一直都是0.2w.\n 光敏电阻一小时消耗的电能[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_ST.files/image001.png",
+      "local": "images/eb/ebe82b9cbf7053d68d8060243c7d09f0626e8a3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image001.png",
+      "local": "images/b0/b0ff5401dbedd413fcde692d1c30ce9ca2ebb24d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image002.png",
+      "local": "images/b2/b202ec6c7754a69d9d250706f0f0d20196b21cfd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image003.png",
+      "local": "images/f0/f0afcf0d502202c376ef6e42776deae4fc08d6f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image004.png",
+      "local": "images/34/342d8807f56fb081a500cdaff129412e07c4a245.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image005.png",
+      "local": "images/e8/e802b46e203f2960cd853a6a890b601681230120.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image006.png",
+      "local": "images/bf/bf7dbacea529cca730f26892dda84c8b9d6f12a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image007.png",
+      "local": "images/09/0933e72598ab015ed4320f50f71614808891ddf3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image008.png",
+      "local": "images/7d/7d88b67abb7346b659ab8b6e437b57e949956b4c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image009.png",
+      "local": "images/bb/bbaa66ca291587b2b193a77392fd563567efb66e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image010.png",
+      "local": "images/5d/5d051bc0105b9a573287adf0d7371b1c11a85522.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image011.png",
+      "local": "images/b5/b5325053800c63c791273e939e987bf7d2d4c1f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013093023582917788544/SYS201309302359532174636713_DA.files/image012.png",
+      "local": "images/31/3126c10cdc285118ccc8380de26f0b63113607e9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_22e815f50b4dfd397fa49d18afe9e36b",
+  "textHash": "3cd7c8983f8bd3d37501",
+  "crawledAt": "2026-12-11T13:48:32.982Z"
+}

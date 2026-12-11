@@ -1,0 +1,73 @@
+{
+  "id": "0135fec1cdfef51e3b0ec1cd434ba3eb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年湖南省岳阳市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "2011年3月26日晚8：00-9：00，岳阳与世界众多城市一起参与了“地球一小时”活动．活动倡议熄灭不必要的灯光，切断电视、电脑等电器电源，小明在活动宣传中了解到：只要电源插头没有拔掉，在待机状态下，每台电脑的功率为$5.8\\,\\mathrm{W}$，每台电视机的功率为$8.2\\,\\mathrm{W}$．<br>（1）小明所在小区有100台电脑和100台电视机，若再活动中均由原来的待机状态改为切断电源1小时，此举一共可节约电能多少焦耳．<br>（2）节约电能完全被水吸收，能使多少千克$20^\\circ\\mathrm{C}$的水升高到$60^\\circ\\mathrm{C}$？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$]<br>（3）标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”的电热水器正常工作，将与（2）问中质量相同的水升高相同的温度，需要$100\\,\\mathrm{min}$，该电热器的效率是多少？若用电高峰期，若此电热器的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率为多大？（电热器的电阻恒定，结果只保留一位小数）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）切断电源是用电器不消耗电能，待机时消耗电能，利用电能的计算公式$W=Pt$计算出100台电脑和100台电视机1小时消耗的电能，就是节约的电能；<br>（2）水吸收的热量等于节约的电能，再根据水的温度变化，利用$Q=Cm$（$t-t_{}$）的变形公式m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/0.png\">就可以算出水的质量；<br>（3）电热器的效率等于水吸收的热量和电热水器正常工作$100\\,\\mathrm{min}$消耗的电能的比值；根据电热水器的铭牌信息，利用R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/1.png\">计算出电阻，再利用$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/2.png\">计算出电热水器的实际功率．<br><em>解答：</em>解：（1）100台电脑和100台电视机1小时消耗的电能<br>$W=Pt=$（$5.8\\,\\mathrm{W}+8.2\\,\\mathrm{W}$）$\\times 100\\times 3600\\,\\mathrm{s}=5.04\\times 10^{6}\\,\\mathrm{J}$．<br>答：一共可节约电能$5.04\\times 10^{6}\\,\\mathrm{J}$．<br>（2）因为节约电能完全被水吸收，根据$Q=Cm$（$t-t_{}$）的变形得<br>水的质量m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/4.png\">$=30\\,\\mathrm{kg}$<br>答：节约电能完全被水吸收，能使$30\\,\\mathrm{kg}20^\\circ\\mathrm{C}$的水升高到$60^\\circ\\mathrm{C}$．<br>（3）①标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”的电热水器正常工作$100\\,\\mathrm{min}$消耗的总电能<br>$W_{\\text{电能}}=Pt=1000\\,\\mathrm{W}\\times 100\\times 60\\,\\mathrm{s}=6\\times 10^{6}\\,\\mathrm{J}$<br>∴该热水器的效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/5.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/6.png\">$\\times 100\\%=84\\%$．<br>②“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”表示电热水器的额定电压$U_{\\text{额}}=220\\,\\mathrm{V}$，额定功率$P_{\\text{额}}=1000\\,\\mathrm{W}$<br>∴电热器的电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/8.png\">$=48.4\\,\\mathrm{\\Omega }$<br>当实际电压$U_{\\text{实}}=200\\,\\mathrm{V}$时<br>电热器的实际功率P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/10.png\">$=826.4\\,\\mathrm{W}$<br>答：该电热器的效率是84%，若用电高峰期，若此电热器的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率是$826.4\\,\\mathrm{W}$．<br><em>点评：</em>本题计算量比较大，学生如果不细心，很容易出错，要求对其本的计算公式要掌握，尤其是公式中各字母表示的物理量以及单位．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2011年3月26日晚8：00-9：00，岳阳与世界众多城市一起参与了“地球一小时”活动．活动倡议熄灭不必要的灯光，切断电视、电脑等电器电源，小明在活动宣传中了解到：只要电源插头没有拔掉，在待机状态下，每台电脑的功率为$5.8\\,\\mathrm{W}$，每台电视机的功率为$8.2\\,\\mathrm{W}$．\n（1）小明所在小区有100台电脑和100台电视机，若再活动中均由原来的待机状态改为切断电源1小时，此举一共可节约电能多少焦耳．\n（2）节约电能完全被水吸收，能使多少千克$20^\\circ\\mathrm{C}$的水升高到$60^\\circ\\mathrm{C}$？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$]\n（3）标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”的电热水器正常工作，将与（2）问中质量相同的水升高相同的温度，需要$100\\,\\mathrm{min}$，该电热器的效率是多少？若用电高峰期，若此电热器的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率为多大？（电热器的电阻恒定，结果只保留一位小数）",
+  "answerText": "分析：（1）切断电源是用电器不消耗电能，待机时消耗电能，利用电能的计算公式$W=Pt$计算出100台电脑和100台电视机1小时消耗的电能，就是节约的电能；\n（2）水吸收的热量等于节约的电能，再根据水的温度变化，利用$Q=Cm$（$t-t_{}$）的变形公式m=[图]就可以算出水的质量；\n（3）电热器的效率等于水吸收的热量和电热水器正常工作$100\\,\\mathrm{min}$消耗的电能的比值；根据电热水器的铭牌信息，利用R=[图]计算出电阻，再利用$P_{\\text{实}}=$[图]计算出电热水器的实际功率．\n解答：解：（1）100台电脑和100台电视机1小时消耗的电能\n$W=Pt=$（$5.8\\,\\mathrm{W}+8.2\\,\\mathrm{W}$）$\\times 100\\times 3600\\,\\mathrm{s}=5.04\\times 10^{6}\\,\\mathrm{J}$．\n答：一共可节约电能$5.04\\times 10^{6}\\,\\mathrm{J}$．\n（2）因为节约电能完全被水吸收，根据$Q=Cm$（$t-t_{}$）的变形得\n水的质量m=[图]$=$[图]$=30\\,\\mathrm{kg}$\n答：节约电能完全被水吸收，能使$30\\,\\mathrm{kg}20^\\circ\\mathrm{C}$的水升高到$60^\\circ\\mathrm{C}$．\n（3）①标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”的电热水器正常工作$100\\,\\mathrm{min}$消耗的总电能\n$W_{\\text{电能}}=Pt=1000\\,\\mathrm{W}\\times 100\\times 60\\,\\mathrm{s}=6\\times 10^{6}\\,\\mathrm{J}$\n∴该热水器的效率$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=84\\%$．\n②“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”表示电热水器的额定电压$U_{\\text{额}}=220\\,\\mathrm{V}$，额定功率$P_{\\text{额}}=1000\\,\\mathrm{W}$\n∴电热器的电阻R=[图]$=$[图]$=48.4\\,\\mathrm{\\Omega }$\n当实际电压$U_{\\text{实}}=200\\,\\mathrm{V}$时\n电热器的实际功率P=[图]$=$[图]$=826.4\\,\\mathrm{W}$\n答：该电热器的效率是84%，若用电高峰期，若此电热器的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率是$826.4\\,\\mathrm{W}$．\n点评：本题计算量比较大，学生如果不细心，很容易出错，要求对其本的计算公式要掌握，尤其是公式中各字母表示的物理量以及单位．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/0.png",
+      "local": "images/a7/a76d4024cd1b2036e4496238e2c0d7b598f71f84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/1.png",
+      "local": "images/a1/a11fdee0298b779d626c1fe86ac0cc02c73051e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/2.png",
+      "local": "images/20/20be41e8efb0b1b67920e5b76187780ed7c2fb3c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/3.png",
+      "local": "images/39/39ad57a4dcc1659923f82dcedccdf6f77646a274.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/4.png",
+      "local": "images/ed/edd29924b92df60e5d48d7d1c917db5c52e5323f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/5.png",
+      "local": "images/46/4607a204cd0bba3e0dd555d66db0b0a1e25bcb36.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/6.png",
+      "local": "images/45/4528d05665ed9d30a5c02d7f8677db06373e3f98.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/7.png",
+      "local": "images/1d/1dd62d88d32182bb108c4fdb0c11190a4ff71ba5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/8.png",
+      "local": "images/52/52420c032af64e45af45260b85a22cc0c6093256.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/9.png",
+      "local": "images/1f/1fae391b26d601ba5eaa234095c3b7c313ba7287.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054787366482/SYS201310240905478736648032_DA/10.png",
+      "local": "images/de/de2903ab06d52b80f5d5f0e9cc6982fbbc32226b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 42,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0135fec1cdfef51e3b0ec1cd434ba3eb",
+  "textHash": "5e917bdc2eb308087de0",
+  "crawledAt": "2026-12-11T14:09:18.120Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2cb42b548fc67a1a1987251b008c28fe",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/55/11f2e264.png\">两艘科考船相距$10\\,\\mathrm{km}$，A船以$10\\,\\mathrm{km/h}$的速度从甲地开出，向乙地匀速前进．同时B船以$15\\,\\mathrm{km/h}$的速度从乙地开出，向甲地匀速前进．两船开出的同时，一只海鸥从甲地出发，以$60\\,\\mathrm{km/h}$的速度向乙地匀速飞行 当他遇到B船后立即以同样大小的速度反向飞行，遇到A船后再次反向飞行，如此反复．科学家在进行海洋科考时，常用到一个很大的浮筒（上面可以安装无线电接收器）．浮筒是由一个质量为$90\\,\\mathrm{kg}$的空心圆柱形铁罐制成的，铁罐高$2.1\\,\\mathrm{m}$，底面积$0.08\\,\\mathrm{m^{2}}$．某次科考中，将浮筒竖直漂浮在海面上，浮筒露出水面的高度（如图所示，不含无线电转播器的高度）为$0.6\\,\\mathrm{m}$．（$\\rho _{\\text{海水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）求：<br>（1）直到两船相遇时，海鸥一共飞行的路程；<br>（2）浮筒底部所受海水的压强；<br>（3）浮筒受到的浮力．",
+  "options": [],
+  "answer": "<b>分析</b> （1）海鸥飞行的时间与甲乙两船从出发到相遇用的时间相等，根据甲乙两船行驶的路程之和等于$10\\,\\mathrm{km}$，求出行驶的时间，再根据$s=vt$求出海鸥飞行的路程．<br>（2）求出浮筒底部距离水面的深度，利用$p=\\rho _{\\text{水}}gh$计算浮筒底部所受海水的压强；<br>（3）求出浮筒排开水的体积，利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$计算浮筒受的浮力．</p><p><b>解答</b> 解：（1）设两船从出发到相遇用的时间为t，则海鸥的飞行时间也是t，<br>当甲乙两船相遇时有：$s=s_{\\text{甲}}+s_{\\text{乙}}$，<br>由v=$\\frac{s}{t}$得$s=vt$，则$s=v_{\\text{甲}}\\,\\mathrm{t}+v_{\\text{乙}}\\,\\mathrm{t}$，<br>即：$10\\,\\mathrm{km}=10\\,\\mathrm{km/h}\\times t+15\\,\\mathrm{km/h}\\times t$，<br>解得，$t=0.4\\,\\mathrm{h}$．<br>海鸥飞行的路程：<br>$s_{\\text{鸟}}=v_{\\text{鸟}}\\,\\mathrm{t}=60\\,\\mathrm{km/h}\\times 0.4\\,\\mathrm{h}=24\\,\\mathrm{km}$．<br>（2）浮筒底部距离水面的深度：<br>$h=L-h$′$=2.1\\,\\mathrm{m}-0.6\\,\\mathrm{m}=1.5\\,\\mathrm{m}$，<br>浮筒底部所受海水的压强：<br>$p=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1.5\\,\\mathrm{m}=1.5\\times 10^{4}\\,\\mathrm{Pa}$；<br>（3）浮筒排开水的体积$V_{\\text{排}}=Sh=0.08\\,\\mathrm{m^{2}}\\times 1.5\\,\\mathrm{m}=0.12\\,\\mathrm{m^{3}}$，<br>浮筒受的浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m^{3}}=1200\\,\\mathrm{N}$．<br>答：（1）直到两船相遇时，海鸥一共飞行的路程为$24\\,\\mathrm{km}$；<br>（2）浮筒底部所受海水的压强为$1.5\\times 10^{4}\\,\\mathrm{Pa}$；<br>（3）浮筒受到的浮力为$1200\\,\\mathrm{N}$．</p><p><b>点评</b> 此题主要考查速度公式及其应用、液体压强和浮力大小的计算，难点在（1），关键知道甲乙两船运动的时间与海鸥飞行的时间相同，结合速度公式进行求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]两艘科考船相距$10\\,\\mathrm{km}$，A船以$10\\,\\mathrm{km/h}$的速度从甲地开出，向乙地匀速前进．同时B船以$15\\,\\mathrm{km/h}$的速度从乙地开出，向甲地匀速前进．两船开出的同时，一只海鸥从甲地出发，以$60\\,\\mathrm{km/h}$的速度向乙地匀速飞行 当他遇到B船后立即以同样大小的速度反向飞行，遇到A船后再次反向飞行，如此反复．科学家在进行海洋科考时，常用到一个很大的浮筒（上面可以安装无线电接收器）．浮筒是由一个质量为$90\\,\\mathrm{kg}$的空心圆柱形铁罐制成的，铁罐高$2.1\\,\\mathrm{m}$，底面积$0.08\\,\\mathrm{m^{2}}$．某次科考中，将浮筒竖直漂浮在海面上，浮筒露出水面的高度（如图所示，不含无线电转播器的高度）为$0.6\\,\\mathrm{m}$．（$\\rho _{\\text{海水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）求：\n（1）直到两船相遇时，海鸥一共飞行的路程；\n（2）浮筒底部所受海水的压强；\n（3）浮筒受到的浮力．",
+  "answerText": "分析 （1）海鸥飞行的时间与甲乙两船从出发到相遇用的时间相等，根据甲乙两船行驶的路程之和等于$10\\,\\mathrm{km}$，求出行驶的时间，再根据$s=vt$求出海鸥飞行的路程．\n（2）求出浮筒底部距离水面的深度，利用$p=\\rho _{\\text{水}}gh$计算浮筒底部所受海水的压强；\n（3）求出浮筒排开水的体积，利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$计算浮筒受的浮力．\n解答 解：（1）设两船从出发到相遇用的时间为t，则海鸥的飞行时间也是t，\n当甲乙两船相遇时有：$s=s_{\\text{甲}}+s_{\\text{乙}}$，\n由v=$\\frac{s}{t}$得$s=vt$，则$s=v_{\\text{甲}}\\,\\mathrm{t}+v_{\\text{乙}}\\,\\mathrm{t}$，\n即：$10\\,\\mathrm{km}=10\\,\\mathrm{km/h}\\times t+15\\,\\mathrm{km/h}\\times t$，\n解得，$t=0.4\\,\\mathrm{h}$．\n海鸥飞行的路程：\n$s_{\\text{鸟}}=v_{\\text{鸟}}\\,\\mathrm{t}=60\\,\\mathrm{km/h}\\times 0.4\\,\\mathrm{h}=24\\,\\mathrm{km}$．\n（2）浮筒底部距离水面的深度：\n$h=L-h$′$=2.1\\,\\mathrm{m}-0.6\\,\\mathrm{m}=1.5\\,\\mathrm{m}$，\n浮筒底部所受海水的压强：\n$p=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1.5\\,\\mathrm{m}=1.5\\times 10^{4}\\,\\mathrm{Pa}$；\n（3）浮筒排开水的体积$V_{\\text{排}}=Sh=0.08\\,\\mathrm{m^{2}}\\times 1.5\\,\\mathrm{m}=0.12\\,\\mathrm{m^{3}}$，\n浮筒受的浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m^{3}}=1200\\,\\mathrm{N}$．\n答：（1）直到两船相遇时，海鸥一共飞行的路程为$24\\,\\mathrm{km}$；\n（2）浮筒底部所受海水的压强为$1.5\\times 10^{4}\\,\\mathrm{Pa}$；\n（3）浮筒受到的浮力为$1200\\,\\mathrm{N}$．\n点评 此题主要考查速度公式及其应用、液体压强和浮力大小的计算，难点在（1），关键知道甲乙两船运动的时间与海鸥飞行的时间相同，结合速度公式进行求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/55/11f2e264.png",
+      "local": "images/f4/f46f924adc9c94a0a414cc7fd3b48b951a08d744.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2cb42b548fc67a1a1987251b008c28fe",
+  "textHash": "a7b21d0fe0c326fe1b92",
+  "crawledAt": "2026-12-11T14:09:38.860Z"
+}

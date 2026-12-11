@@ -1,0 +1,49 @@
+{
+  "id": "5075ef18e403a20dd56e95fe5e9d9355",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6ba801a2dd.png\">小刚同学想利用家里的电能表（如图所示），测量一下家里电磁炉的实际功率，他关闭了家里其他用电器，只让电磁炉单独工作，测得家里电能表的转盘$1\\,\\mathrm{min}$转了90r，则该电磁炉的实际功率为________W．如果他家的电能表现在的示数如图所示，则电磁炉单独连续使用30分钟后，其电能表的示数应该是________．</p>",
+  "options": [],
+  "answer": "1800 12877",
+  "analysis": "分析：（1）$3000r/kW$?h表示的是电路中每消耗$1\\,\\mathrm{kW}$?h的电能，电能表的转盘转3000r，或者表示电能表每转1r，电路中消耗<img src=\"https://thumb.zyjl.cn/pic5/latex/83994.png\">kW?h的电能，求出转盘转90r电路中消耗的电能．然后求出电磁炉的功率；<br>（2）根据$W=Pt$计算出在$30\\,\\mathrm{min}$内电磁炉消耗的电能，再与电能表上数据相加即可（注意电能表最后一位是小数）．<br>解答：（1）电能表每转1r，电路中消耗<img src=\"https://thumb.zyjl.cn/pic5/latex/83994.png\">kW?h的电能，<br>所以电能表转动90r，电路消耗的电能是：W=<img src=\"https://thumb.zyjl.cn/pic5/latex/254153.png\">kW?h，<br>∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\"><br>∴电磁炉的功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/277645.png\">$=1.8\\,\\mathrm{kW}=1800\\,\\mathrm{W}$；<br>（2）∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\"><br>∴在$30\\,\\mathrm{min}$内电磁炉消耗的电能为：<br>$W_{1}=Pt_{1}=1.8\\,\\mathrm{kW}\\times 0.5\\,\\mathrm{h}=0.9\\,\\mathrm{kW}$?h，<br>∴电能表的示数为：$1286.8\\,\\mathrm{kW}$?$h+0.9\\,\\mathrm{kW}$?$h=1287.7\\,\\mathrm{kW}$?h．<br>故答案为：1800；12877．<br>点评：本题考查了电能表的参数的理解与电能的求法，这是一类习题，一定要掌握此类型习题．",
+  "answerIsImage": false,
+  "stemText": "[图]小刚同学想利用家里的电能表（如图所示），测量一下家里电磁炉的实际功率，他关闭了家里其他用电器，只让电磁炉单独工作，测得家里电能表的转盘$1\\,\\mathrm{min}$转了90r，则该电磁炉的实际功率为________W．如果他家的电能表现在的示数如图所示，则电磁炉单独连续使用30分钟后，其电能表的示数应该是________．",
+  "answerText": "1800 12877 分析：（1）$3000r/kW$?h表示的是电路中每消耗$1\\,\\mathrm{kW}$?h的电能，电能表的转盘转3000r，或者表示电能表每转1r，电路中消耗[图]kW?h的电能，求出转盘转90r电路中消耗的电能．然后求出电磁炉的功率；\n（2）根据$W=Pt$计算出在$30\\,\\mathrm{min}$内电磁炉消耗的电能，再与电能表上数据相加即可（注意电能表最后一位是小数）．\n解答：（1）电能表每转1r，电路中消耗[图]kW?h的电能，\n所以电能表转动90r，电路消耗的电能是：W=[图]kW?h，\n∵P=[图]\n∴电磁炉的功率：\nP=[图]$=$[图]$=1.8\\,\\mathrm{kW}=1800\\,\\mathrm{W}$；\n（2）∵P=[图]\n∴在$30\\,\\mathrm{min}$内电磁炉消耗的电能为：\n$W_{1}=Pt_{1}=1.8\\,\\mathrm{kW}\\times 0.5\\,\\mathrm{h}=0.9\\,\\mathrm{kW}$?h，\n∴电能表的示数为：$1286.8\\,\\mathrm{kW}$?$h+0.9\\,\\mathrm{kW}$?$h=1287.7\\,\\mathrm{kW}$?h．\n故答案为：1800；12877．\n点评：本题考查了电能表的参数的理解与电能的求法，这是一类习题，一定要掌握此类型习题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6ba801a2dd.png",
+      "local": "images/76/76f779e50967fa18e0189fbbd2db17a26ac2a591.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/83994.png",
+      "local": "images/ee/ee7976b36690c1f201115c0fd9e438ad89cfc11d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/254153.png",
+      "local": "images/1d/1d2b87a8e714f3d8f12c58e5caebb63f4f045e2d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/277645.png",
+      "local": "images/c2/c24060e4bac5d1cad76597663ad159e85f847717.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5075ef18e403a20dd56e95fe5e9d9355",
+  "textHash": "61a215693e42ee7898f2",
+  "crawledAt": "2026-12-11T14:01:33.324Z"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "3e72b2bb51537d0d360be41a45af90cf",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年天津市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，某桥梁工程部门在一次工程作业中，利用汽车将重为G，高为$h_{}$的柱形实心铁块，从水深为$h_{1}$的河底竖直打捞上来．汽车速度为υ，且保持恒定．水的密度为$\\rho _{}$，铁的密度为$\\rho _{1}$．不计滑轮的摩擦和绳重，不考虑水的阻力和物体排开水的体积对水面高度的影响．请完成下列有关分析和计算．<br>（1）铁块上升过程中所受浮力的最大值；<br>（2）推导出自铁块上表面与水面相平升至整体刚露出水面的过程中，绳子的拉力随时间变化的关系式（从铁块上表面与水面相平时开始计时）<br>（3）在图中，定性画出铁块自河底升至滑轮处的过程中，绳子拉力的功率P随铁块上升高度h变化关系的图象．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_ST/images0.png\"> <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道铁块的重和铁的密度，利用密度公式和重力公式求铁块的体积；当铁块浸没水中时（排开水的体积等于铁块的体积），受到水的浮力最大，利用阿基米德原理求铁块上升过程中所受浮力的最大值；<br>（2）从铁块上表面与水面相平时开始计时，在时间为t时，铁块上升的高度（露出的高度）$\\Delta h=vt$，浸入的高度$h=h_{}-\\Delta h$，可求排开水的体积，利用$F=G-F_{\\text{浮}}$列出表达式；<br>（3）利用$F=G-F_{\\text{浮}}$求出铁块浸没在水中、露出水面到全露出、全露出水面后的拉力大小，又知道速度大小，利用P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/1.png\">$=Fv$求三过程的拉力功率，再作图．<br><em>解答：</em>解：（1）当铁块浸没水中时，受到水的浮力最大，<br>∵$G=\\rho _{1}v_{\\text{铁}}\\,\\mathrm{g}$，<br>铁块的体积：<br>$v_{\\text{铁}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/2.png\">，<br>当铁块浸没水中，排开水的体积：<br>$v_{\\text{排}}=v_{\\text{铁}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/3.png\">，<br>此时受到水的浮力：<br>$F_{\\text{浮}}=\\rho _{}v_{\\text{排}}\\,\\mathrm{g}=\\rho _{}$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/4.png\">g=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/5.png\">G；<br>（2）从铁块上表面与水面相平时开始计时，在时间为t时，<br>铁块上升的高度（露出的高度）：<br>$\\Delta h=vt$，<br>排开水的体积：<br>$v_{\\text{排}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/6.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/7.png\">，<br>此时受到水的浮力：<br>$F_{\\text{浮}}$′$=\\rho _{}v_{\\text{排}}$′$g=\\rho _{}$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/8.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/9.png\">g=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/10.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/11.png\">；<br>绳子的拉力：<br>F′$=G-F_{\\text{浮}}$′<br>$=G-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/12.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/13.png\"><br>$=G-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/14.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/15.png\">t；<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/images16.png\"><br>（3）铁块浸没在水中，拉力：<br>$F_{1}=G-F_{\\text{浮}}=G-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/16.png\">G，<br>拉力功率：<br>$P_{1}=F_{1}v=$（G-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/17.png\">G）v，<br>铁块从露出水面到全露出，拉力：<br>$F_{2}=G-F_{\\text{浮}}$′<br>$=G-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/18.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/19.png\">；<br>$=G-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/20.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/21.png\">t，<br>拉力功率：<br>$P_{2}=F_{2}v=$（G-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/22.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/23.png\">t）v=（G-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/24.png\">）v+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/25.png\">vt，<br>全露出水面后的拉力大小：<br>$F_{3}=G$，<br>拉力功率：<br>$P_{3}=F_{3}v=Gv$，<br>绳子拉力的功率P随铁块上升高度h变化关系的图象如右图所示．<br>答：（1）铁块上升过程中所受浮力的最大值为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/26.png\">G；<br>（2）绳子的拉力随时间变化的关系式为$F=G-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/27.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/28.png\">t；<br>（3）绳子拉力的功率P随铁块上升高度h变化关系的图象如图所示．<br><em>点评：</em>本题利用符号表示物理量，推导公式时要细心，用好下标；做好三种情况（铁块浸没在水中、露出水面到全露出、全露出水面后）下的受力分析是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，某桥梁工程部门在一次工程作业中，利用汽车将重为G，高为$h_{}$的柱形实心铁块，从水深为$h_{1}$的河底竖直打捞上来．汽车速度为υ，且保持恒定．水的密度为$\\rho _{}$，铁的密度为$\\rho _{1}$．不计滑轮的摩擦和绳重，不考虑水的阻力和物体排开水的体积对水面高度的影响．请完成下列有关分析和计算．\n（1）铁块上升过程中所受浮力的最大值；\n（2）推导出自铁块上表面与水面相平升至整体刚露出水面的过程中，绳子的拉力随时间变化的关系式（从铁块上表面与水面相平时开始计时）\n（3）在图中，定性画出铁块自河底升至滑轮处的过程中，绳子拉力的功率P随铁块上升高度h变化关系的图象．\n[图] [图]",
+  "answerText": "分析：（1）知道铁块的重和铁的密度，利用密度公式和重力公式求铁块的体积；当铁块浸没水中时（排开水的体积等于铁块的体积），受到水的浮力最大，利用阿基米德原理求铁块上升过程中所受浮力的最大值；\n（2）从铁块上表面与水面相平时开始计时，在时间为t时，铁块上升的高度（露出的高度）$\\Delta h=vt$，浸入的高度$h=h_{}-\\Delta h$，可求排开水的体积，利用$F=G-F_{\\text{浮}}$列出表达式；\n（3）利用$F=G-F_{\\text{浮}}$求出铁块浸没在水中、露出水面到全露出、全露出水面后的拉力大小，又知道速度大小，利用P=[图]$=$[图]$=Fv$求三过程的拉力功率，再作图．\n解答：解：（1）当铁块浸没水中时，受到水的浮力最大，\n∵$G=\\rho _{1}v_{\\text{铁}}\\,\\mathrm{g}$，\n铁块的体积：\n$v_{\\text{铁}}=$[图]，\n当铁块浸没水中，排开水的体积：\n$v_{\\text{排}}=v_{\\text{铁}}=$[图]，\n此时受到水的浮力：\n$F_{\\text{浮}}=\\rho _{}v_{\\text{排}}\\,\\mathrm{g}=\\rho _{}$[图]g=[图]G；\n（2）从铁块上表面与水面相平时开始计时，在时间为t时，\n铁块上升的高度（露出的高度）：\n$\\Delta h=vt$，\n排开水的体积：\n$v_{\\text{排}}$′$=$[图]$\\times$[图]，\n此时受到水的浮力：\n$F_{\\text{浮}}$′$=\\rho _{}v_{\\text{排}}$′$g=\\rho _{}$[图]$\\times$[图]g=[图]$\\times$[图]；\n绳子的拉力：\nF′$=G-F_{\\text{浮}}$′\n$=G-$[图]$\\times$[图]\n$=G-$[图]+[图]t；[图]\n（3）铁块浸没在水中，拉力：\n$F_{1}=G-F_{\\text{浮}}=G-$[图]G，\n拉力功率：\n$P_{1}=F_{1}v=$（G-[图]G）v，\n铁块从露出水面到全露出，拉力：\n$F_{2}=G-F_{\\text{浮}}$′\n$=G-$[图]$\\times$[图]；\n$=G-$[图]+[图]t，\n拉力功率：\n$P_{2}=F_{2}v=$（G-[图]+[图]t）v=（G-[图]）v+[图]vt，\n全露出水面后的拉力大小：\n$F_{3}=G$，\n拉力功率：\n$P_{3}=F_{3}v=Gv$，\n绳子拉力的功率P随铁块上升高度h变化关系的图象如右图所示．\n答：（1）铁块上升过程中所受浮力的最大值为[图]G；\n（2）绳子的拉力随时间变化的关系式为$F=G-$[图]+[图]t；\n（3）绳子拉力的功率P随铁块上升高度h变化关系的图象如图所示．\n点评：本题利用符号表示物理量，推导公式时要细心，用好下标；做好三种情况（铁块浸没在水中、露出水面到全露出、全露出水面后）下的受力分析是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_ST/images0.png",
+      "local": "images/4b/4b422ed2f1b26ea7e7f7ff0ad88a2ffc8fe52235.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_ST/images1.png",
+      "local": "images/03/03fed4984f6eddb1facd1975d72a3fca294d504f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/0.png",
+      "local": "images/10/10e4e6bd0047d9ce2c91bf4c156a5ce6f56db458.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/1.png",
+      "local": "images/02/02f3c5494e6d9a1fcda10e6e3bf51008c3ce9ac7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/2.png",
+      "local": "images/82/82df2bce5ceea4697ea104afb8e0b3a5cb02bc67.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/3.png",
+      "local": "images/c4/c4164c4b180406a7d27968dd01a6b3c897991985.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/4.png",
+      "local": "images/90/9085893e8889d3008e81fa086cb8c3387fc7f671.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/5.png",
+      "local": "images/f5/f52e855bbf1f1edaa00bd703ec76321b3883048b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/6.png",
+      "local": "images/52/5255251897f96f67e24d93e85d5e6db06915273f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/7.png",
+      "local": "images/5b/5bbdaf001017a44eb0954a8d600ddaa2ee9c46ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/8.png",
+      "local": "images/41/41d2ff280512f02a18e63bb24276871ea33adc22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/9.png",
+      "local": "images/ac/ac144693ea789b1915c3a91d374250525a9ffa05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/10.png",
+      "local": "images/e4/e4b4b9d8ffe72676ebf6d1ec9f79a60243506aa1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/11.png",
+      "local": "images/86/86568110203989dcaad0121949a4f1564d7b9d3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/12.png",
+      "local": "images/d5/d525ce4aa98ad184156e0d465ad2e3f36c683396.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/13.png",
+      "local": "images/2c/2c9c82d282e06b218f60ede3d4dee9400b764590.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/14.png",
+      "local": "images/01/01ffc1d46912dd90a9f285e754689412a4b47251.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/15.png",
+      "local": "images/60/60852ac851f25390727714f523b20cbff224cd9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/images16.png",
+      "local": "images/1e/1e7b1559465aff3328b63bea2f685aa2512c7916.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/16.png",
+      "local": "images/6a/6af29e87f93a63473b9f65076bef6c65c2c2fef4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/17.png",
+      "local": "images/59/5953018c8554a73f0cc7696d60eb5ae9b074620d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/18.png",
+      "local": "images/e9/e938fc813d130a9659b6eaa1bf57b05dd7738cb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/19.png",
+      "local": "images/04/04c0147fb1355db7e77fa2498136517d43c35602.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/20.png",
+      "local": "images/42/4289ba3b72378f2f76c4ff92cb661202dd52c770.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/21.png",
+      "local": "images/a2/a2a7dc7bb01f37b3d977ec5d07da6ad6dd50a5bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/22.png",
+      "local": "images/c2/c22baa8ad1fe4c308c13db0d53095efe3c42fe08.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/23.png",
+      "local": "images/75/75ea42e2c2e62ecb327b6fe511a54949f6b22373.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/24.png",
+      "local": "images/f2/f26c63244d1d329a794d3c73c5678a4b42c5688b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/25.png",
+      "local": "images/5b/5b6c72546d527afe3d0d08723947b3ef6427d3b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/26.png",
+      "local": "images/73/73db04cff58463bb19b71aeee4532ccf2cd6ac74.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/27.png",
+      "local": "images/70/7037cfb0391c5145569fd17833b3e049c0bb757e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044242309725/SYS201310231104424230972027_DA/28.png",
+      "local": "images/21/2172b89f281c0fde8083f49a5bc0fbf4a1cd53a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3e72b2bb51537d0d360be41a45af90cf",
+  "textHash": "81d25ea77108d9c1fc5e",
+  "crawledAt": "2026-12-11T14:01:11.900Z"
+}

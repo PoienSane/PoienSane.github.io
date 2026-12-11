@@ -1,0 +1,53 @@
+{
+  "id": "258f1db55e6a05f4470ad5d1cb40e187",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2006-2007学年江苏省无锡市江阴市南菁高级中学九年级（下）第一次月考物理试卷（解析版）",
+  "year": "2006",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "家用电熨斗为了适应不同衣料的熨烫需要，设计了调整温度的多档开关．使用时，转动旋钮即可使电熨斗达到需要的低温、中温或高温．图（甲）是电熨斗的电路图，图中电热丝$R_{1}=R_{2}=110\\,\\mathrm{\\Omega }$．旋转开关可以改变1、2、3、4四个接点的连接情况，如图（乙）中的A、B、C所示．问：<br>（1）图（乙）中的<u> </u>图表示电熨斗处于中温档；<br>（2）电熨斗在低温档工作时消耗的电功率$P_{\\text{低}}=$<u> </u>W；<br>（3）电熨斗在高温档工作时的等效电阻$R_{\\text{高}}=$<u> </u>$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>分析电路可知，A图两电阻并联，电阻最小，B图电路中只有一个电阻，C图两电阻串联，电阻最大，电压一定，电阻越大电流越小，相应的功率也越小，代入数值计算即可．<br><em>解答：</em>解：（1）分析可知电阻越大，温度越低，故A是高温档，B是中温档，C是低温档；<br>（2）C是低温档，两组串联，$R_{\\text{低}}=2\\times 110\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$，$P_{\\text{低}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/1.png\">$=220\\,\\mathrm{W}$；<br>（3）A是高温档，两相同电阻并联，总阻值是原来的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/2.png\">，故$R_{\\text{高}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/3.png\">$\\times 110\\,\\mathrm{\\Omega }=55\\,\\mathrm{\\Omega }$<br>故选B图，220，55．<br><em>点评：</em>本题重点考查电路的分析和应用，可记住一个结论n个R并联，等效电阻为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/4.png\">R．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "家用电熨斗为了适应不同衣料的熨烫需要，设计了调整温度的多档开关．使用时，转动旋钮即可使电熨斗达到需要的低温、中温或高温．图（甲）是电熨斗的电路图，图中电热丝$R_{1}=R_{2}=110\\,\\mathrm{\\Omega }$．旋转开关可以改变1、2、3、4四个接点的连接情况，如图（乙）中的A、B、C所示．问：\n（1）图（乙）中的 图表示电熨斗处于中温档；\n（2）电熨斗在低温档工作时消耗的电功率$P_{\\text{低}}=$ W；\n（3）电熨斗在高温档工作时的等效电阻$R_{\\text{高}}=$ $\\Omega$．\n[图]",
+  "answerText": "分析：分析电路可知，A图两电阻并联，电阻最小，B图电路中只有一个电阻，C图两电阻串联，电阻最大，电压一定，电阻越大电流越小，相应的功率也越小，代入数值计算即可．\n解答：解：（1）分析可知电阻越大，温度越低，故A是高温档，B是中温档，C是低温档；\n（2）C是低温档，两组串联，$R_{\\text{低}}=2\\times 110\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$，$P_{\\text{低}}=$[图]$=$[图]$=220\\,\\mathrm{W}$；\n（3）A是高温档，两相同电阻并联，总阻值是原来的[图]，故$R_{\\text{高}}=$[图]$\\times 110\\,\\mathrm{\\Omega }=55\\,\\mathrm{\\Omega }$\n故选B图，220，55．\n点评：本题重点考查电路的分析和应用，可记住一个结论n个R并联，等效电阻为[图]R．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_ST/images0.png",
+      "local": "images/62/627db5afbea9342eed68f84459d8901be5b3f44f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/0.png",
+      "local": "images/b5/b5abcbb76d978b00c5b192643e986e35c529862c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/1.png",
+      "local": "images/08/08d1056caf11bc0db5fc7bb116de950816b7c828.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/2.png",
+      "local": "images/6e/6e50f550fa68386f341e824605504cb7c6c92024.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/3.png",
+      "local": "images/3c/3c014e967bca362b78a0fdb3eefaa0077d20033f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251053701/SYS201310271349459251053014_DA/4.png",
+      "local": "images/70/70e82932deacf7dcc6ea95252f9c0a7f8650bbf4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_258f1db55e6a05f4470ad5d1cb40e187",
+  "textHash": "e5cf94e5040977c9a45a",
+  "crawledAt": "2026-12-11T14:06:52.955Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "afc7d555dc8a8aa4ae3c9c19389e3aa0",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲是研究弹簧测力计的示数F与物体A下表面离水面的距离h的关系实验装置，用弹簧测力计提着物体A，使其缓慢浸入水中（水未溢出），根据实验数据绘制了弹簧测力计的示数F与物体A的下表面浸入水中的深度h的关系图象（如图乙）。</p></strong><p>（1）物体A浸没在水中之前，弹簧测力计的示数随A向下运动距离的增加而减小，说明浮力与_____（选填“物体体积”或“排开液体体积”）有关；</p><p>（2）物体A浸没在水中后，所受的浮力为_____N，若某同学在使用弹簧测力计时，指针在零刻度线以上，该同学没有调零而直接进行测量，这样计算出的浮力值_____（选填“偏大”、“不变”或“偏小”）；</p><p>（3）结合实验数据，物体A的密度为_____$kg/m3$，圆柱体A的底面积为_____cm2；</p><p>（4）如果将盛水的柱形容器换成梯形容器，如图丙，再将A物体按上述操作进行实验，则物体放入水的过程中水对容器底部的压强增加量$\\Delta p$随h的变化图象是图丁中的_____（选填“A”或“B”）。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_ST/SYS201912110804207240815757_ST.001.png\" width=\"450\" height=\"111\"></p>",
+  "options": [],
+  "answer": "排开液体的体积 1 不变 $1.2\\times 10$ 20 A",
+  "analysis": "【解析】</p><p>（1）物体A浸没在水中之前，浸入水中深度越大排开水的体积越大，由称重法测浮力知道，F浮＝G﹣F示，由于弹簧测力计的示数减小，所以，受到的浮力增大，说明浮力与排开液体体积有关；</p><p>（2）由图乙知道，h＝0时弹簧测力计的示数即为物体A的重力：GA＝$1.2\\,\\mathrm{N}$，h＝$5\\,\\mathrm{cm}$时物体刚好浸没在液体中，弹簧测力计的示数F示＝$0.2\\,\\mathrm{N}$，则物体A浸没在水中后所受的浮力是：F浮＝GA﹣F示＝$1.2\\,\\mathrm{N}$﹣$0.2\\,\\mathrm{N}$＝$1\\,\\mathrm{N}$；若某同学在使用弹簧测力计时，指针在零刻度线以上，则相当于提前少加了示数，没有调零而直接进行测量，这样每次测量的结果偏小，都少加了示数，但浮力F浮＝GA﹣F示是两次测量结果之差，所以计算出的浮力值不变；</p><p>（3）当物体A完全浸没在水中时，由F浮＝$\\rho gV$排知道，故物体A的体积是：</p><p>VA＝V排＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.001.png\" width=\"109\" height=\"48\">﹣﹣﹣①</p><p>由G＝mg知道物体A的密度是：$\\rho A$＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.002.png\" width=\"64\" height=\"45\"> ﹣﹣﹣②</p><p>由①②得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.003.png\" width=\"116\" height=\"47\"> ﹣﹣﹣③</p><p>将已知量代入③得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.004.png\" width=\"107\" height=\"41\"> $\\times 1.0\\times 103\\,\\mathrm{kg/m}3$＝$1.2\\times 103\\,\\mathrm{kg/m}3$；</p><p>由①解得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.005.png\" width=\"201\" height=\"48\"> $=1.0\\times 10$﹣$4\\,\\mathrm{m}3$；</p><p>由于h＝$5\\,\\mathrm{cm}$时物体刚好浸没在液体中，所以圆柱体A的底面积是：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.006.png\" width=\"151\" height=\"44\"> ＝$2\\times 10$﹣$3\\,\\mathrm{m}2$＝$20\\,\\mathrm{cm}2$；</p><p>（4）物体A未浸没水中前，梯形容器与柱形容器相比较，A浸没水中的深度相同，排开水的体积相同，则缩口的梯形容器液面上升的高度较高一些，根据p＝$\\rho g\\Delta h$，则梯形容器水对容器底部的压强增加量$\\Delta p$更大一些，如下图所示，即A正确。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.007.png\" width=\"108\" height=\"135\"></p>",
+  "answerIsImage": false,
+  "stemText": "如图甲是研究弹簧测力计的示数F与物体A下表面离水面的距离h的关系实验装置，用弹簧测力计提着物体A，使其缓慢浸入水中（水未溢出），根据实验数据绘制了弹簧测力计的示数F与物体A的下表面浸入水中的深度h的关系图象（如图乙）。\n（1）物体A浸没在水中之前，弹簧测力计的示数随A向下运动距离的增加而减小，说明浮力与_____（选填“物体体积”或“排开液体体积”）有关；\n（2）物体A浸没在水中后，所受的浮力为_____N，若某同学在使用弹簧测力计时，指针在零刻度线以上，该同学没有调零而直接进行测量，这样计算出的浮力值_____（选填“偏大”、“不变”或“偏小”）；\n（3）结合实验数据，物体A的密度为_____$kg/m3$，圆柱体A的底面积为_____cm2；\n（4）如果将盛水的柱形容器换成梯形容器，如图丙，再将A物体按上述操作进行实验，则物体放入水的过程中水对容器底部的压强增加量$\\Delta p$随h的变化图象是图丁中的_____（选填“A”或“B”）。\n[图]",
+  "answerText": "排开液体的体积 1 不变 $1.2\\times 10$ 20 A 【解析】\n（1）物体A浸没在水中之前，浸入水中深度越大排开水的体积越大，由称重法测浮力知道，F浮＝G﹣F示，由于弹簧测力计的示数减小，所以，受到的浮力增大，说明浮力与排开液体体积有关；\n（2）由图乙知道，h＝0时弹簧测力计的示数即为物体A的重力：GA＝$1.2\\,\\mathrm{N}$，h＝$5\\,\\mathrm{cm}$时物体刚好浸没在液体中，弹簧测力计的示数F示＝$0.2\\,\\mathrm{N}$，则物体A浸没在水中后所受的浮力是：F浮＝GA﹣F示＝$1.2\\,\\mathrm{N}$﹣$0.2\\,\\mathrm{N}$＝$1\\,\\mathrm{N}$；若某同学在使用弹簧测力计时，指针在零刻度线以上，则相当于提前少加了示数，没有调零而直接进行测量，这样每次测量的结果偏小，都少加了示数，但浮力F浮＝GA﹣F示是两次测量结果之差，所以计算出的浮力值不变；\n（3）当物体A完全浸没在水中时，由F浮＝$\\rho gV$排知道，故物体A的体积是：\nVA＝V排＝[图]﹣﹣﹣①\n由G＝mg知道物体A的密度是：$\\rho A$＝[图] ﹣﹣﹣②\n由①②得：[图] ﹣﹣﹣③\n将已知量代入③得：[图] $\\times 1.0\\times 103\\,\\mathrm{kg/m}3$＝$1.2\\times 103\\,\\mathrm{kg/m}3$；\n由①解得：[图] $=1.0\\times 10$﹣$4\\,\\mathrm{m}3$；\n由于h＝$5\\,\\mathrm{cm}$时物体刚好浸没在液体中，所以圆柱体A的底面积是：[图] ＝$2\\times 10$﹣$3\\,\\mathrm{m}2$＝$20\\,\\mathrm{cm}2$；\n（4）物体A未浸没水中前，梯形容器与柱形容器相比较，A浸没水中的深度相同，排开水的体积相同，则缩口的梯形容器液面上升的高度较高一些，根据p＝$\\rho g\\Delta h$，则梯形容器水对容器底部的压强增加量$\\Delta p$更大一些，如下图所示，即A正确。\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_ST/SYS201912110804207240815757_ST.001.png",
+      "local": "images/9d/9d8d57273672e08ae4ab733b240996cd4e70a1d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.001.png",
+      "local": "images/67/676a82a45c08d153a6232ecbb4e1d27f85c365aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.002.png",
+      "local": "images/55/555ceccda0da7b912d97a97c13a0012d31ee4f30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.003.png",
+      "local": "images/3b/3b19b553a14bb84e7c1dff2462caee7baf0fe3a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.004.png",
+      "local": "images/4b/4b097d0208473ddb5c13e2cb041f74d5e7f9e03f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.005.png",
+      "local": "images/8f/8fc65ad82d429c8e40febef0d1a732f3331df0f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.006.png",
+      "local": "images/78/789af1bc21d1cb11fa1da5b58c6bb3704e55731e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/11/08/3021ddb5/SYS201912110804207240815757_DA/SYS201912110804207240815757_DA.007.png",
+      "local": "images/00/00ce84dc704cf86ddd326dc65ebe8aab1e801090.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_afc7d555dc8a8aa4ae3c9c19389e3aa0",
+  "textHash": "7a7bbd4a0426d18e1bdb",
+  "crawledAt": "2026-12-11T14:12:19.756Z"
+}

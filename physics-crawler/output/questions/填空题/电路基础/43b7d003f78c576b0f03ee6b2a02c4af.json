@@ -1,0 +1,53 @@
+{
+  "id": "43b7d003f78c576b0f03ee6b2a02c4af",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江苏省泰州市靖江市中考物理模拟试卷（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压不变，$R_{1}=10\\,\\mathrm{\\Omega }$．$R_{2}=15\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，甲、乙都是电压表，则$\\mathrm{R_{1}}$与 $\\mathrm{R_{2}}$的电压之比$\\mathrm{U_{1}}$：$U_{2}=$<u> </u>；当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，$\\mathrm{R_{1}}$与 $\\mathrm{R_{2}}$均能正常工作，则甲表测量的是<u> </u>，甲乙两表的示数之比为 $I_{\\text{甲}}$：$I_{\\text{乙}}=$<u> </u>．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，甲、乙都是电压表时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，甲电压表测$\\mathrm{R_{2}}$两端的电压，乙电压表侧电源的电压，根据串联电路电流、电压特点和欧姆定律求出两电表示数之比；<br>当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开且两电阻均能工作，即两表都是电流表，且两电阻并联，甲测干路电流，乙测$\\mathrm{R_{2}}$支路电流，根据欧姆定律求出各支路电流，进一步根据并联电路电流特点求出甲、乙两电流表的示数之比．<br><em>解答：</em>解：当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，甲、乙都是电压表时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，据串联电路中电流处处相等可知，<br>$U_{\\text{甲}}$：$U_{\\text{乙}}=IR_{2}$：I（$R_{1}+R_{2}$）$=15\\,\\mathrm{\\Omega }$：（$10\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }$）$=3$：5；<br>当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，两表都是电流表，且甲表测得是干路电流，乙表测得是$\\mathrm{R_{2}}$支路电流；且两电阻并联，据各并联支路的电压相等可知，<br>通过$\\mathrm{R_{1}}$支路的电流为$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/0.png\">，<br>通过$\\mathrm{R_{2}}$支路的电流为$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/1.png\">，<br>所以$I_{\\text{甲}}$：$I_{\\text{乙}}=$（$I_{1}+I_{2}$）：$I_{2}=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/2.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/3.png\">）：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/4.png\">$=$（$R_{1}+R_{2}$）：$R_{1}=$（$10\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }$）：$10\\,\\mathrm{\\Omega }=5$：2．<br>故答案为：3：5；干路电流；5：2．<br><em>点评：</em>本题考查了串联电路和并联电路的特点，以及欧姆定律的灵活运用，关键是开关闭合和断开时电路串并联的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压不变，$R_{1}=10\\,\\mathrm{\\Omega }$．$R_{2}=15\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，甲、乙都是电压表，则$\\mathrm{R_{1}}$与 $\\mathrm{R_{2}}$的电压之比$\\mathrm{U_{1}}$：$U_{2}=$ ；当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，$\\mathrm{R_{1}}$与 $\\mathrm{R_{2}}$均能正常工作，则甲表测量的是 ，甲乙两表的示数之比为 $I_{\\text{甲}}$：$I_{\\text{乙}}=$ ．\n[图]",
+  "answerText": "分析：当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，甲、乙都是电压表时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，甲电压表测$\\mathrm{R_{2}}$两端的电压，乙电压表侧电源的电压，根据串联电路电流、电压特点和欧姆定律求出两电表示数之比；\n当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开且两电阻均能工作，即两表都是电流表，且两电阻并联，甲测干路电流，乙测$\\mathrm{R_{2}}$支路电流，根据欧姆定律求出各支路电流，进一步根据并联电路电流特点求出甲、乙两电流表的示数之比．\n解答：解：当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，甲、乙都是电压表时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，据串联电路中电流处处相等可知，\n$U_{\\text{甲}}$：$U_{\\text{乙}}=IR_{2}$：I（$R_{1}+R_{2}$）$=15\\,\\mathrm{\\Omega }$：（$10\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }$）$=3$：5；\n当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，两表都是电流表，且甲表测得是干路电流，乙表测得是$\\mathrm{R_{2}}$支路电流；且两电阻并联，据各并联支路的电压相等可知，\n通过$\\mathrm{R_{1}}$支路的电流为$I_{1}=$[图]，\n通过$\\mathrm{R_{2}}$支路的电流为$I_{2}=$[图]，\n所以$I_{\\text{甲}}$：$I_{\\text{乙}}=$（$I_{1}+I_{2}$）：$I_{2}=$（[图]+[图]）：[图]$=$（$R_{1}+R_{2}$）：$R_{1}=$（$10\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }$）：$10\\,\\mathrm{\\Omega }=5$：2．\n故答案为：3：5；干路电流；5：2．\n点评：本题考查了串联电路和并联电路的特点，以及欧姆定律的灵活运用，关键是开关闭合和断开时电路串并联的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_ST/images0.png",
+      "local": "images/43/43f7596f01fa658d5696355f581ebe62ee54ffcc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/0.png",
+      "local": "images/40/400db453a071b57f9f5f0a284f7119b8bc349513.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/1.png",
+      "local": "images/07/0723aa9ab92e3f9ab561f514021f9f45db620edf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/2.png",
+      "local": "images/7a/7a29f2e5db190c4a904ed8100a012b3e29321aec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/3.png",
+      "local": "images/e9/e98f521afa540a5a31c201a2e244d5c09dfd0349.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141014437444297/SYS201310241410144374442017_DA/4.png",
+      "local": "images/b0/b02b950669eaf2efeaec5e33176c703d21163f5d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_43b7d003f78c576b0f03ee6b2a02c4af",
+  "textHash": "d6babc869e4d0e22831b",
+  "crawledAt": "2026-12-11T13:48:58.355Z"
+}

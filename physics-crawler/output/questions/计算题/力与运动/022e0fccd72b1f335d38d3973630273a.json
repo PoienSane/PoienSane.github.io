@@ -1,0 +1,41 @@
+{
+  "id": "022e0fccd72b1f335d38d3973630273a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "力与运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，将一块重$5\\,\\mathrm{N}$的物体用细线系着浸没在装有水的圆柱形容器中.容器中水面的高度由14 cm上升到$16\\,\\mathrm{cm}$。将物体在水中匀速缓慢提升$2\\,\\mathrm{cm}$，物体仍然处于浸没状态，拉力做功$0.02\\,\\mathrm{J}($物体与水的摩擦阻力忽略不计)，g取10 $N/kg$，求:</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/209920c8/SYS201904171024464025902247_ST/SYS201904171024464025902247_ST.001.png\" width=\"104\" height=\"124\"></p><p>(1)拉力的大小。</p><p>(2)物体浸没在水中时，容器底受到水的压强。</p><p>(3)容器中水的重力。</p>",
+  "options": [],
+  "answer": "($1)1\\,\\mathrm{N}(2)1600\\,\\mathrm{Pa}$ (3)28 N",
+  "analysis": "【解析】(1)W＝Fs得F＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/209920c8/SYS201904171024464025902247_DA/SYS201904171024464025902247_DA.001.png\" width=\"128\" height=\"33\" class=\"math-img\"> (2)容器底受到的水的压强：</p><p>p＝$\\rho gh$＝$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.16\\,\\mathrm{m}$＝$1600\\,\\mathrm{Pa}$，(3)物体受到的浮力：F浮＝G-F＝$5\\,\\mathrm{N}-1\\,\\mathrm{N}$＝$4\\,\\mathrm{N}$，G根据阿基米德原理可知物体排开水的重力是$4\\,\\mathrm{N},($在容器中的深度为$2\\,\\mathrm{cm}$)因为容器形状规则，所以可知$14\\,\\mathrm{cm}$深的水中的重力是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/209920c8/SYS201904171024464025902247_DA/SYS201904171024464025902247_DA.002.png\" width=\"67\" height=\"33\" class=\"math-img\">所以G＝$9\\,\\mathrm{N}$.</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，将一块重$5\\,\\mathrm{N}$的物体用细线系着浸没在装有水的圆柱形容器中.容器中水面的高度由14 cm上升到$16\\,\\mathrm{cm}$。将物体在水中匀速缓慢提升$2\\,\\mathrm{cm}$，物体仍然处于浸没状态，拉力做功$0.02\\,\\mathrm{J}($物体与水的摩擦阻力忽略不计)，g取10 $N/kg$，求:\n[图]\n(1)拉力的大小。\n(2)物体浸没在水中时，容器底受到水的压强。\n(3)容器中水的重力。",
+  "answerText": "($1)1\\,\\mathrm{N}(2)1600\\,\\mathrm{Pa}$ (3)28 N 【解析】(1)W＝Fs得F＝[图] (2)容器底受到的水的压强：\np＝$\\rho gh$＝$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.16\\,\\mathrm{m}$＝$1600\\,\\mathrm{Pa}$，(3)物体受到的浮力：F浮＝G-F＝$5\\,\\mathrm{N}-1\\,\\mathrm{N}$＝$4\\,\\mathrm{N}$，G根据阿基米德原理可知物体排开水的重力是$4\\,\\mathrm{N},($在容器中的深度为$2\\,\\mathrm{cm}$)因为容器形状规则，所以可知$14\\,\\mathrm{cm}$深的水中的重力是[图]所以G＝$9\\,\\mathrm{N}$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/209920c8/SYS201904171024464025902247_ST/SYS201904171024464025902247_ST.001.png",
+      "local": "images/f0/f022b51c77d242b38a02d454aba3147e223c9325.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/209920c8/SYS201904171024464025902247_DA/SYS201904171024464025902247_DA.001.png",
+      "local": "images/f7/f7cb5c68cf165ebf35c9095e83210024ff10e60f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/209920c8/SYS201904171024464025902247_DA/SYS201904171024464025902247_DA.002.png",
+      "local": "images/dc/dc8e93f592746624f7dfd0ae17e7052bd3bb563d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_022e0fccd72b1f335d38d3973630273a",
+  "textHash": "ffdadb1fe5aa5e81e010",
+  "crawledAt": "2026-12-11T14:06:58.372Z"
+}

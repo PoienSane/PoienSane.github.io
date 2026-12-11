@@ -1,0 +1,53 @@
+{
+  "id": "8aad5e831bde93e0672e325d4107c115",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一未知电源和电阻R组成的装置，如图所示。只有A、B两个接线柱可供接线测量，现手边有电流表和已知电阻$\\mathrm{R_{0}}$各一只，要求测出电源电压。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242003519432058.png\"><br> ①画出两个测量电路图。<br> ②简要测量步骤和需测的物理量为:<br> （a）__________<br> （b）__________<br> ③计算电源电压U的表达式为U=________。</p>",
+  "options": [],
+  "answer": "",
+  "analysis": "<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082420035341021712.png\"></p><p>解：①电流表接A、B两点，电路图如图：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242003546585482.png\"><br>电流表与$\\mathrm{R_{0}}$串联后接A、B两点；<br>电路图如图：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242003554075918.png\"><br>②（a）电流表接A、B两点，测出电流表示数$\\mathrm{I_{1}}$，<br>（b）电流表与$\\mathrm{R_{0}}$串联后接A、B两点，测出电流表示数$\\mathrm{I_{2}}$；<br>③电源电压$U=I_{1}R=I_{2}$（$R+R_{0}$），推出R=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824200356421529.png\">，<br>所以$U=I_{1}R=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824200357559564.png\">．<br>故答案为：电流表接A、B两点，测出电流表示数$\\mathrm{I_{1}}$；电流表与$\\mathrm{R_{0}}$串联后接A、B两点，测出电流表示数$\\mathrm{I_{2}}$；<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824200357559564.png\">．</p>",
+  "answerIsImage": true,
+  "stemText": "有一未知电源和电阻R组成的装置，如图所示。只有A、B两个接线柱可供接线测量，现手边有电流表和已知电阻$\\mathrm{R_{0}}$各一只，要求测出电源电压。\n[图]\n ①画出两个测量电路图。\n ②简要测量步骤和需测的物理量为:\n （a）__________\n （b）__________\n ③计算电源电压U的表达式为U=________。",
+  "answerText": "[图]\n解：①电流表接A、B两点，电路图如图：\n[图]\n电流表与$\\mathrm{R_{0}}$串联后接A、B两点；\n电路图如图：\n[图]\n②（a）电流表接A、B两点，测出电流表示数$\\mathrm{I_{1}}$，\n（b）电流表与$\\mathrm{R_{0}}$串联后接A、B两点，测出电流表示数$\\mathrm{I_{2}}$；\n③电源电压$U=I_{1}R=I_{2}$（$R+R_{0}$），推出R=[图]，\n所以$U=I_{1}R=$[图]．\n故答案为：电流表接A、B两点，测出电流表示数$\\mathrm{I_{1}}$；电流表与$\\mathrm{R_{0}}$串联后接A、B两点，测出电流表示数$\\mathrm{I_{2}}$；[图]．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242003519432058.png",
+      "local": "images/f8/f8fce6ef985ae448b8421e341c2aa7cad089e2de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082420035341021712.png",
+      "local": "images/58/58c3af187ccca9b240070cf3e14fc885f9372c1f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242003546585482.png",
+      "local": "images/8a/8afdc3fac30be32f3b5b7f327f8ec9f79250a404.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242003554075918.png",
+      "local": "images/05/0598254071b23d9598b18472b64aee64178049e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824200356421529.png",
+      "local": "images/93/933d06697ed0d9a741ba6aae825b6e04c44b86ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824200357559564.png",
+      "local": "images/f3/f3957a19800b61427d753250b68ec59a17f5fb7d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8aad5e831bde93e0672e325d4107c115",
+  "textHash": "6fdc45cbfd6182ac00d2",
+  "crawledAt": "2026-12-11T14:09:17.199Z"
+}

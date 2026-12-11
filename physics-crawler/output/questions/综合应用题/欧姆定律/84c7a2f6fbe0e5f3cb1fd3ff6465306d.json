@@ -1,0 +1,65 @@
+{
+  "id": "84c7a2f6fbe0e5f3cb1fd3ff6465306d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏扬州江都区九年级网上阅卷适应性调研考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小华家购买了一台饮水机，技术参数如下表，其工作电路如图所示，<i>S</i>$_{0}$是温控开关，可以自动控制饮水机的加热和保温状态。试问：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_ST.files/image001.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_ST.files/image002.png\"></p> <p>（1）请分析说明温控开关闭合时，饮水机处于加热还是保温状态。 </p> <p>（2）<i>R</i>$_{2}$的阻值是多少？</p> <p>（3）小华估计当时的水温为$20^\\circ\\mathrm{C}$，饮水机将水从$20^\\circ\\mathrm{C}$烧开需要吸收多少热量？需要多长时间？［$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），气压为1标准大气压，热量全部被水吸收］</p>",
+  "options": [],
+  "answer": "（1）当$\\mathrm{S_{0}}$闭合时总电阻小于$\\mathrm{S_{0}}$断开时总电阻，根据P＝$U^{2}/R$，所以$\\mathrm{S_{0}}$闭合时总功率大于$\\mathrm{S_{0}}$断开时总功率（分析合理即可） （1分） 加热状态 （1分）</p> <p>（2）电阻$R_{2}=1100\\,\\mathrm{\\Omega }$ （2分）</p> <p>（3）热量$Q=3.36\\times 10^{5}\\,\\mathrm{J}$ （2分） 时间$t=672\\,\\mathrm{s}=11.2\\,\\mathrm{min}$ （2分）",
+  "analysis": "【解析】</p> <p>试题分析：（1）$\\mathrm{S_{0}}$断开时，饮水机的功率为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image001.png\">；$\\mathrm{S_{0}}$闭合时，饮水机的功率为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image002.png\">；</p> <p>∵$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的并联，</p> <p>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image003.png\">，</p> <p>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image004.png\">，则温控开关$\\mathrm{S_{0}}$闭合时处于加热状态；</p> <p>（2）保温时的电阻为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image005.png\">；</p> <p>（3）水烧开需要吸收热量为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image006.png\"></p> <p>需要加热时间为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image007.png\">；</p> <p>考点：电功率的计算；热量的计算；欧姆定律的应用．</p> <p>点评：本题考查了并联电阻特点和电功率公式的应用，以及电阻、质量、吸热、加热时间的计算，关键是公式的灵活运用，计算过程中还要注意单位的换算．</p>",
+  "answerIsImage": false,
+  "stemText": "小华家购买了一台饮水机，技术参数如下表，其工作电路如图所示，S$_{0}$是温控开关，可以自动控制饮水机的加热和保温状态。试问：\n [图][图]\n （1）请分析说明温控开关闭合时，饮水机处于加热还是保温状态。 \n （2）R$_{2}$的阻值是多少？\n （3）小华估计当时的水温为$20^\\circ\\mathrm{C}$，饮水机将水从$20^\\circ\\mathrm{C}$烧开需要吸收多少热量？需要多长时间？［$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），气压为1标准大气压，热量全部被水吸收］",
+  "answerText": "（1）当$\\mathrm{S_{0}}$闭合时总电阻小于$\\mathrm{S_{0}}$断开时总电阻，根据P＝$U^{2}/R$，所以$\\mathrm{S_{0}}$闭合时总功率大于$\\mathrm{S_{0}}$断开时总功率（分析合理即可） （1分） 加热状态 （1分）\n （2）电阻$R_{2}=1100\\,\\mathrm{\\Omega }$ （2分）\n （3）热量$Q=3.36\\times 10^{5}\\,\\mathrm{J}$ （2分） 时间$t=672\\,\\mathrm{s}=11.2\\,\\mathrm{min}$ （2分） 【解析】\n 试题分析：（1）$\\mathrm{S_{0}}$断开时，饮水机的功率为[图]；$\\mathrm{S_{0}}$闭合时，饮水机的功率为[图]；\n ∵$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的并联，\n ∴[图]，\n ∴[图]，则温控开关$\\mathrm{S_{0}}$闭合时处于加热状态；\n （2）保温时的电阻为[图]；\n （3）水烧开需要吸收热量为[图]\n 需要加热时间为[图]；\n 考点：电功率的计算；热量的计算；欧姆定律的应用．\n 点评：本题考查了并联电阻特点和电功率公式的应用，以及电阻、质量、吸热、加热时间的计算，关键是公式的灵活运用，计算过程中还要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_ST.files/image001.png",
+      "local": "images/00/00f5d939f70312409ae780fa6512a48a5ee0fd01.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_ST.files/image002.png",
+      "local": "images/02/02ac0b57863db3d4c2130bf8705efa7af37ea0c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image001.png",
+      "local": "images/25/25c18fbb1924b9460ef17cde032d8a5865c8af02.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image002.png",
+      "local": "images/6f/6fe4b8cb20f3b0858632419e3fd8015f8af3614e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image003.png",
+      "local": "images/1f/1ff1f66c8d87925e917f8796c54450d22a63d64e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image004.png",
+      "local": "images/ad/adf5d666479e74db4f4ee12158e53940dff78bf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image005.png",
+      "local": "images/2f/2f83b2ae3cc6a6863949e55b93c5283a07a6f081.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image006.png",
+      "local": "images/8e/8e5c879fef6dc9409d30412b619362b6269e67d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848271298283133_DA.files/image007.png",
+      "local": "images/33/332bb5fcb52b6918c6d73b5444894a7a5b8fbfbd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_84c7a2f6fbe0e5f3cb1fd3ff6465306d",
+  "textHash": "62e13d6af88a91b93fcc",
+  "crawledAt": "2026-12-11T14:03:15.310Z"
+}

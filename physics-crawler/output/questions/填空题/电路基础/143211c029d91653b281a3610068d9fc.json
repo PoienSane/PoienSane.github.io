@@ -1,0 +1,41 @@
+{
+  "id": "143211c029d91653b281a3610068d9fc",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5286a6ff13173.png\">如图所示，电源电压为$10\\,\\mathrm{V}$，滑动变阻器的最大阻值为$8\\,\\mathrm{\\Omega }$，当滑动变阻器滑片在中央位置时，电流表的示数为$0.5\\,\\mathrm{A}$，则电压表的示数为________ V．若把滑片向左移动时，电阻R消耗的电功率将________．（填“变大”，“变小”或“不变”）</p>",
+  "options": [],
+  "answer": "8 变大",
+  "analysis": "分析：由电路图可知，电阻R与滑动变阻器串联，电压表测R两端的电压，电流表测电路中的电流；<br>（1）先求出滑动变阻器滑片在中央位置时接入电路中的电阻，又知道电路中的电流，根据欧姆定律求出滑动变阻器两端的电压，再根据串联电路的电压特点求出电压表的示数；<br>（2）根据滑片的移动确定接入电路中电阻的变化，根据欧姆定律可知电路中电流的变化，根据$P=I^{2}R$可知电阻R消耗的电功率．<br>解答：由电路图可知，电阻R与滑动变阻器串联，电压表测R两端的电压，电流表测电路中的电流；<br>（1）滑动变阻器接入电路中的电阻：<br>$R_{\\text{滑}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 8\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$，<br>根据欧姆定律可得，滑动变阻器两端的电压：<br>$U_{\\text{滑}}=IR_{\\text{滑}}=0.5\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，<br>∵串联电路中总电压等于各分电压之和，<br>∴电压表的示数：<br>$U_{R}=U-U_{\\text{滑}}=10\\,\\mathrm{V}-2\\,\\mathrm{V}=8\\,\\mathrm{V}$；<br>（2）滑片向左移动时，接入电路中的电阻变小，电路中的总电阻变小，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>∴电路中的电流变大，<br>∵$P=I^{2}R$，<br>∴电阻R消耗的电功率将变大．<br>故答案为：8；变大．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是明确滑动变阻器接入电路中的阻值．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压为$10\\,\\mathrm{V}$，滑动变阻器的最大阻值为$8\\,\\mathrm{\\Omega }$，当滑动变阻器滑片在中央位置时，电流表的示数为$0.5\\,\\mathrm{A}$，则电压表的示数为________ V．若把滑片向左移动时，电阻R消耗的电功率将________．（填“变大”，“变小”或“不变”）",
+  "answerText": "8 变大 分析：由电路图可知，电阻R与滑动变阻器串联，电压表测R两端的电压，电流表测电路中的电流；\n（1）先求出滑动变阻器滑片在中央位置时接入电路中的电阻，又知道电路中的电流，根据欧姆定律求出滑动变阻器两端的电压，再根据串联电路的电压特点求出电压表的示数；\n（2）根据滑片的移动确定接入电路中电阻的变化，根据欧姆定律可知电路中电流的变化，根据$P=I^{2}R$可知电阻R消耗的电功率．\n解答：由电路图可知，电阻R与滑动变阻器串联，电压表测R两端的电压，电流表测电路中的电流；\n（1）滑动变阻器接入电路中的电阻：\n$R_{\\text{滑}}=$[图]$\\times 8\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$，\n根据欧姆定律可得，滑动变阻器两端的电压：\n$U_{\\text{滑}}=IR_{\\text{滑}}=0.5\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，\n∵串联电路中总电压等于各分电压之和，\n∴电压表的示数：\n$U_{R}=U-U_{\\text{滑}}=10\\,\\mathrm{V}-2\\,\\mathrm{V}=8\\,\\mathrm{V}$；\n（2）滑片向左移动时，接入电路中的电阻变小，电路中的总电阻变小，\n∵I=[图]，\n∴电路中的电流变大，\n∵$P=I^{2}R$，\n∴电阻R消耗的电功率将变大．\n故答案为：8；变大．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是明确滑动变阻器接入电路中的阻值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5286a6ff13173.png",
+      "local": "images/ed/ed5e415b92a33b687392d8642a9b0b293745a437.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_143211c029d91653b281a3610068d9fc",
+  "textHash": "7a6b71873c850469fa55",
+  "crawledAt": "2026-12-11T14:03:35.028Z"
+}

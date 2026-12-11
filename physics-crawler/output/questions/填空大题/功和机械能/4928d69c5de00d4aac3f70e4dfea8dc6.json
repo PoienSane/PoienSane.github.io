@@ -1,0 +1,49 @@
+{
+  "id": "4928d69c5de00d4aac3f70e4dfea8dc6",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b298b4051.png\">工人师傅常利用斜面把重物搬运到汽车上，如图，车厢底板高度$h=1\\,\\mathrm{m}$，斜面长度$s=5\\,\\mathrm{m}$，用$400\\,\\mathrm{N}$的力沿着斜面把重$1600\\,\\mathrm{N}$的重物匀速拉到车上，在这个过程中，工人所做的有用功是________，斜面的机械效率是________，重物受到的摩擦力是________N．</p>",
+  "options": [],
+  "answer": "$1600\\,\\mathrm{J}$ 80% 80",
+  "analysis": "分析：人做的有用功是将物体沿斜面推上汽车，即将物体升高了h，故有用功为人克服重力做功，由$W=Gh$求解；<br>人做的总功为人的推力做功，由$W=Fs$求解，再利用机械效率公式求斜面的机械效率；<br>人做的额外功是人克服摩擦力做功，等于总功减去额外功，再利用$W_{\\text{额}}=fs$求摩擦力．<br>解答：人做的有用功：<br>$W_{\\text{有}}=Gh=1600\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=1600\\,\\mathrm{J}$；<br>人所做的总功：<br>$W_{\\text{总}}=Fs=400\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=2000\\,\\mathrm{J}$；<br>人做功的机械效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/510478.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/206613.png\">$\\times 100\\%=80\\%$；<br>$W_{\\text{总}}=W_{\\text{有}}+W_{\\text{额}}$<br>$Fs=Gh+fs$<br>$f=F-$<img src=\"https://thumb.zyjl.cn/pic5/latex/278911.png\">$=400\\,\\mathrm{N}-$<img src=\"https://thumb.zyjl.cn/pic5/latex/295764.png\">$=80\\,\\mathrm{N}$．<br>故答案为：$1600\\,\\mathrm{J}$；80%；80．<br>点评：本题考查斜面机械效率的计算，解答此题的关键是要知道使用斜面有用功（提升重物做功）、总功（推力做功）、额外功（克服摩擦做功）的意义．",
+  "answerIsImage": false,
+  "stemText": "[图]工人师傅常利用斜面把重物搬运到汽车上，如图，车厢底板高度$h=1\\,\\mathrm{m}$，斜面长度$s=5\\,\\mathrm{m}$，用$400\\,\\mathrm{N}$的力沿着斜面把重$1600\\,\\mathrm{N}$的重物匀速拉到车上，在这个过程中，工人所做的有用功是________，斜面的机械效率是________，重物受到的摩擦力是________N．",
+  "answerText": "$1600\\,\\mathrm{J}$ 80% 80 分析：人做的有用功是将物体沿斜面推上汽车，即将物体升高了h，故有用功为人克服重力做功，由$W=Gh$求解；\n人做的总功为人的推力做功，由$W=Fs$求解，再利用机械效率公式求斜面的机械效率；\n人做的额外功是人克服摩擦力做功，等于总功减去额外功，再利用$W_{\\text{额}}=fs$求摩擦力．\n解答：人做的有用功：\n$W_{\\text{有}}=Gh=1600\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=1600\\,\\mathrm{J}$；\n人所做的总功：\n$W_{\\text{总}}=Fs=400\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=2000\\,\\mathrm{J}$；\n人做功的机械效率：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=80\\%$；\n$W_{\\text{总}}=W_{\\text{有}}+W_{\\text{额}}$\n$Fs=Gh+fs$\n$f=F-$[图]$=400\\,\\mathrm{N}-$[图]$=80\\,\\mathrm{N}$．\n故答案为：$1600\\,\\mathrm{J}$；80%；80．\n点评：本题考查斜面机械效率的计算，解答此题的关键是要知道使用斜面有用功（提升重物做功）、总功（推力做功）、额外功（克服摩擦做功）的意义．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b298b4051.png",
+      "local": "images/3f/3fda73adbb7fd4cea239276cb9de5e741fe554a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510478.png",
+      "local": "images/c5/c5a0821d15a7f836fd53e7b09acef1852e3460b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/206613.png",
+      "local": "images/03/03d317f8b101ee35f2e06ed874a2fb51088577d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/278911.png",
+      "local": "images/fe/fe990e34c905d1e3e4282fd7a860c053bbbbf585.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/295764.png",
+      "local": "images/40/40aa8593debf627b3a551e24251813f859ea1ecb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4928d69c5de00d4aac3f70e4dfea8dc6",
+  "textHash": "17702fddbf6fc6eb5e35",
+  "crawledAt": "2026-12-11T14:08:42.376Z"
+}

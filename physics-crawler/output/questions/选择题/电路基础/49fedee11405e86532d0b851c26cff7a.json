@@ -1,0 +1,41 @@
+{
+  "id": "49fedee11405e86532d0b851c26cff7a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年内蒙古呼和浩特市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "内蒙古",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，小灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$都标有“$3\\,\\mathrm{V}$ $0.25\\,\\mathrm{A}$”的字样，电源由2节$1.5\\,\\mathrm{V}$的干电池串联而成，当S闭合后，下列说法正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318328539/SYS201310240912031832853008_ST/images0.png\"><br>A．$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$都能发光<br>B．电路将发生短路<br>C．去掉导线，能使$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$正常发光<br>D．只要移动一条导线的一个接线柱的头，就能使$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$并联",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电路有通路、断路、短路三种状态，小灯泡只有在通路的电路中才会发光；<br>（2）串联电路中，电流只有一条路径；并联电路中，电流有多条路径．<br><em>解答：</em>解：（1）由图可见，开关闭合后，电源的两极通过导线直接连接起来了，电源发生了短路，灯泡不能发光，而且可能会烧坏电源；<br>（2）去掉导线b，电路是个串联电路，如图1，但是灯泡的额定电压是$3\\,\\mathrm{V}$，电源电源也是$3\\,\\mathrm{V}$，根据串联电路电压的特点，小灯泡不能正常发光；<br>（3）把从电源正极出来连接到灯$\\mathrm{L_{2}}$右端的导线，改接到$\\mathrm{L_{2}}$的左端，就成了并联电路，如图2，此时灯泡两端的电压等于额定电压，灯泡能正常发光．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318328539/SYS201310240912031832853008_DA/images0.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318328539/SYS201310240912031832853008_DA/images1.png\"><br>故选BD．<br><em>点评：</em>本题考查了学生的电路分析识别能力，属于对电学基本技能的考查．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，小灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$都标有“$3\\,\\mathrm{V}$ $0.25\\,\\mathrm{A}$”的字样，电源由2节$1.5\\,\\mathrm{V}$的干电池串联而成，当S闭合后，下列说法正确的是（ ）\n[图]\nA．$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$都能发光\nB．电路将发生短路\nC．去掉导线，能使$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$正常发光\nD．只要移动一条导线的一个接线柱的头，就能使$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$并联",
+  "answerText": "分析：（1）电路有通路、断路、短路三种状态，小灯泡只有在通路的电路中才会发光；\n（2）串联电路中，电流只有一条路径；并联电路中，电流有多条路径．\n解答：解：（1）由图可见，开关闭合后，电源的两极通过导线直接连接起来了，电源发生了短路，灯泡不能发光，而且可能会烧坏电源；\n（2）去掉导线b，电路是个串联电路，如图1，但是灯泡的额定电压是$3\\,\\mathrm{V}$，电源电源也是$3\\,\\mathrm{V}$，根据串联电路电压的特点，小灯泡不能正常发光；\n（3）把从电源正极出来连接到灯$\\mathrm{L_{2}}$右端的导线，改接到$\\mathrm{L_{2}}$的左端，就成了并联电路，如图2，此时灯泡两端的电压等于额定电压，灯泡能正常发光．\n[图][图]\n故选BD．\n点评：本题考查了学生的电路分析识别能力，属于对电学基本技能的考查．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318328539/SYS201310240912031832853008_ST/images0.png",
+      "local": "images/bf/bf342549c4e744dae9a5a25339446a41104c4b69.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318328539/SYS201310240912031832853008_DA/images0.png",
+      "local": "images/ea/ea04185f4cc27736fd33c7cae8fb1848f46a1244.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318328539/SYS201310240912031832853008_DA/images1.png",
+      "local": "images/f6/f630a36d731d9da6626fc43928ad104284abc6e3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_49fedee11405e86532d0b851c26cff7a",
+  "textHash": "56a104c04145e74e92f4",
+  "crawledAt": "2026-12-11T13:55:56.500Z"
+}

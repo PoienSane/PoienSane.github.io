@@ -1,0 +1,73 @@
+{
+  "id": "a90bb317d293c8fd3b8b26cbbf9e93c9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一辆轿车在平直的高速公路上匀速行驶$1.8\\,\\mathrm{km}$，轿车上的速度表指示如图所示，求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_ST/SYS201702102251347153936918_ST.001.png\" width=\"135\" height=\"127\"><br>①若轿车行驶过程中发动机的输出功率（牵引力的功率）为$60\\,\\mathrm{kW}$，则该车行驶过程中受到的阻力是多大？<br>②如果在这段路程的行驶中，轿车消耗的汽油为$0.25\\,\\mathrm{kg}$，那么发动机的效率是多大？（q汽油$=4.6\\times 107\\,\\mathrm{J/kg}$）</p>",
+  "options": [],
+  "answer": "解：由速度表可知轿车的速度$v=90\\,\\mathrm{km/h}=25\\,\\mathrm{m/s}$，<br>根据v= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.001.png\" width=\"8\" height=\"32\" class=\"math-img\"> 可得，轿车行驶的时间：<br>t= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.002.png\" width=\"75\" height=\"32\" class=\"math-img\"> $=0.02\\,\\mathrm{h}=72\\,\\mathrm{s}$；<br>①根据P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.003.png\" width=\"48\" height=\"32\" class=\"math-img\"> $=Fv$可得，轿车的牵引力：<br>F= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.004.png\" width=\"88\" height=\"35\" class=\"math-img\"> $=2400\\,\\mathrm{N}$，<br>汽车做匀速运动，处于平衡状态，由平衡条件得：车所受的阻力$f=F=1600\\,\\mathrm{N}$；<br>答：该车行驶过程中受到的阻力是为$2400\\,\\mathrm{N}$．<br>②根据P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.005.png\" width=\"14\" height=\"32\" class=\"math-img\"> 可得，汽车做的功：<br>$W_{\\text{有用}}=Pt=60\\times 103\\,\\mathrm{W}\\times 72\\,\\mathrm{s}=4.32\\times 106\\,\\mathrm{J}$，<br>汽油释放的能量$Q=mq=0.25\\,\\mathrm{kg}\\times 4.6\\times 107\\,\\mathrm{J/kg}=1.15\\times 107\\,\\mathrm{J}$，<br>发动机的效率$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.006.png\" width=\"33\" height=\"35\" class=\"math-img\"> $\\times 100\\%=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.007.png\" width=\"66\" height=\"38\" class=\"math-img\"> $\\times 100\\%\\approx 37.6\\%$．<br>答：发动机的效率是37.6%．",
+  "analysis": "【解析】由速度表读出轿车的速度，然后由速度公式的变形公式t= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.001.png\" width=\"8\" height=\"32\" class=\"math-img\"> 求出轿车的行驶时间；由公式P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.008.png\" width=\"11\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.009.png\" width=\"15\" height=\"32\" class=\"math-img\"> $=Fv$的变形公式F= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.010.png\" width=\"9\" height=\"32\" class=\"math-img\"> 求出轿车的牵引力，然后根据汽车的运动状态求出该车受到的阻力；求出汽车做的功及汽油释放的能量，然后求出发动机的效率．<br>【考点精析】解答此题的关键在于理解功率的计算与测量的相关知识，掌握功率的计算： P $=$ $W/tW$ 表示功，单位是焦（J）. t表示时间 ，单位是秒（s） P表示功率，单位是瓦特（W）1 W= 1 $J/s$，以及对热机的概念和效率的理解，了解热机：将内能转化成机械能的机器，统称为热机．热机的效率：用来做有用功的那部分能量和燃料完全燃烧放出的能量之比，叫热机的效率．热机的效率是热机性能的一个重要指标．</p>",
+  "answerIsImage": false,
+  "stemText": "一辆轿车在平直的高速公路上匀速行驶$1.8\\,\\mathrm{km}$，轿车上的速度表指示如图所示，求： [图]\n①若轿车行驶过程中发动机的输出功率（牵引力的功率）为$60\\,\\mathrm{kW}$，则该车行驶过程中受到的阻力是多大？\n②如果在这段路程的行驶中，轿车消耗的汽油为$0.25\\,\\mathrm{kg}$，那么发动机的效率是多大？（q汽油$=4.6\\times 107\\,\\mathrm{J/kg}$）",
+  "answerText": "解：由速度表可知轿车的速度$v=90\\,\\mathrm{km/h}=25\\,\\mathrm{m/s}$，\n根据v= [图] 可得，轿车行驶的时间：\nt= [图] $=0.02\\,\\mathrm{h}=72\\,\\mathrm{s}$；\n①根据P= [图] $=Fv$可得，轿车的牵引力：\nF= [图] $=2400\\,\\mathrm{N}$，\n汽车做匀速运动，处于平衡状态，由平衡条件得：车所受的阻力$f=F=1600\\,\\mathrm{N}$；\n答：该车行驶过程中受到的阻力是为$2400\\,\\mathrm{N}$．\n②根据P= [图] 可得，汽车做的功：\n$W_{\\text{有用}}=Pt=60\\times 103\\,\\mathrm{W}\\times 72\\,\\mathrm{s}=4.32\\times 106\\,\\mathrm{J}$，\n汽油释放的能量$Q=mq=0.25\\,\\mathrm{kg}\\times 4.6\\times 107\\,\\mathrm{J/kg}=1.15\\times 107\\,\\mathrm{J}$，\n发动机的效率$\\eta =$ [图] $\\times 100\\%=$ [图] $\\times 100\\%\\approx 37.6\\%$．\n答：发动机的效率是37.6%． 【解析】由速度表读出轿车的速度，然后由速度公式的变形公式t= [图] 求出轿车的行驶时间；由公式P= [图] $=$ [图] $=Fv$的变形公式F= [图] 求出轿车的牵引力，然后根据汽车的运动状态求出该车受到的阻力；求出汽车做的功及汽油释放的能量，然后求出发动机的效率．\n【考点精析】解答此题的关键在于理解功率的计算与测量的相关知识，掌握功率的计算： P $=$ $W/tW$ 表示功，单位是焦（J）. t表示时间 ，单位是秒（s） P表示功率，单位是瓦特（W）1 W= 1 $J/s$，以及对热机的概念和效率的理解，了解热机：将内能转化成机械能的机器，统称为热机．热机的效率：用来做有用功的那部分能量和燃料完全燃烧放出的能量之比，叫热机的效率．热机的效率是热机性能的一个重要指标．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_ST/SYS201702102251347153936918_ST.001.png",
+      "local": "images/39/3932ae0491f4755a302ad0dfbe1e2bbf7b5930e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.001.png",
+      "local": "images/87/870d598835af9bbfee7bb560e22454fa1b8f3e00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.002.png",
+      "local": "images/eb/ebf9aa58501a6f6ce533e7f8acac6058d61ecd34.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.003.png",
+      "local": "images/e5/e58a75be34dc9a149d0c0692fbd61889008664ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.004.png",
+      "local": "images/50/50c02d4038283e0ee491d04725d360aa9a4664fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.005.png",
+      "local": "images/91/9116daf9ac717a61795d2c0a1214b2ea7d5bc12d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.006.png",
+      "local": "images/80/80dd7443c048196e8b541a79547448aaa2f46dca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.007.png",
+      "local": "images/29/2924243bf6d3f5dc608872b61ad7f26b0100c86e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.008.png",
+      "local": "images/b2/b2217aa20f8b3602d05185f89eb0aba5e6b43724.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.009.png",
+      "local": "images/f3/f3b1d0e7a07cf4b6ed9596b5516c8f22e79d9084.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/22/746472bf/SYS201702102251347153936918_DA/SYS201702102251347153936918_DA.010.png",
+      "local": "images/37/37a497f5aaa7709b415296dabadebea1b4123fc0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a90bb317d293c8fd3b8b26cbbf9e93c9",
+  "textHash": "ac87f07a3f681744f98c",
+  "crawledAt": "2026-12-11T14:06:21.048Z"
+}

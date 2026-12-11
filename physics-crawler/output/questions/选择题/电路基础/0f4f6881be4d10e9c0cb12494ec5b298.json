@@ -1,0 +1,45 @@
+{
+  "id": "0f4f6881be4d10e9c0cb12494ec5b298",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年湖南省郴州市中考物理试卷（解析版）",
+  "year": "2009",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小轿车上都装有一个用来提醒司机是否关好车门的指示灯．四个车门中只要有一个门没关好（相当于一个开关断开），该指示灯就会发光．如图所示的模似电路图符合要求的是（ ）<br>A．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images0.png\"><br>B．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images1.png\"><br>C．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images2.png\"><br>D．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images3.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>根据串并联电路的特点，以及开关在电路中的作用对各选项逐一分析，找出符合题意的选项．<br><em>解答：</em>解：A、四个门对应的开关与灯泡串联，当任何一个门未关闭时，指示灯都不会发光，相反当四个门关好时，指示灯发光，故A选项不合题意；<br>B、四个门对应的开关串联后与灯泡并联，当任何一个门未关闭时，指示灯都发光，当四个门关好时，指示灯被短路，定值电阻串联在干路中保护电路，故符合题意；<br>C、四个门中对应的一个开关在干路中，因此其它三个开关串联后与灯泡并联，因此当四个门都关好时，形成电源短路，故不合题意；<br>D、其中一个门对应的开关与灯泡串联，另外三个开关串联，串联后两路并联连接，当串联的三个开关对应的门关好后，会形成电源短路，因此不合题意．<br>故选 B．<br><em>点评：</em>识别电路的连接方式以及开关所起的作用是解答本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小轿车上都装有一个用来提醒司机是否关好车门的指示灯．四个车门中只要有一个门没关好（相当于一个开关断开），该指示灯就会发光．如图所示的模似电路图符合要求的是（ ）\nA．[图]\nB．[图]\nC．[图]\nD．[图]",
+  "answerText": "分析：根据串并联电路的特点，以及开关在电路中的作用对各选项逐一分析，找出符合题意的选项．\n解答：解：A、四个门对应的开关与灯泡串联，当任何一个门未关闭时，指示灯都不会发光，相反当四个门关好时，指示灯发光，故A选项不合题意；\nB、四个门对应的开关串联后与灯泡并联，当任何一个门未关闭时，指示灯都发光，当四个门关好时，指示灯被短路，定值电阻串联在干路中保护电路，故符合题意；\nC、四个门中对应的一个开关在干路中，因此其它三个开关串联后与灯泡并联，因此当四个门都关好时，形成电源短路，故不合题意；\nD、其中一个门对应的开关与灯泡串联，另外三个开关串联，串联后两路并联连接，当串联的三个开关对应的门关好后，会形成电源短路，因此不合题意．\n故选 B．\n点评：识别电路的连接方式以及开关所起的作用是解答本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images0.png",
+      "local": "images/0f/0f6be3fb796a0b7be640de9e72afb21d534a2998.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images1.png",
+      "local": "images/77/7780cdb6f8e12ccc0a51b8fd44a1e8376d7c0ca3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images2.png",
+      "local": "images/44/44e6621954071382c7cc9343218ade3b9e940b29.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153642221224286/SYS201310241536422212242017_ST/images3.png",
+      "local": "images/e2/e20dfc8cb5f6e36bf94bf185996ed9fc046b62e3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0f4f6881be4d10e9c0cb12494ec5b298",
+  "textHash": "41e47da1dca76ab4de41",
+  "crawledAt": "2026-12-11T13:51:05.791Z"
+}
