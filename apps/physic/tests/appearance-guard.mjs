@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const shell = fs.readFileSync('src/components/Shell.tsx', 'utf8');
+const init = shell.indexOf('localStorage.getItem("pb.theme")');
+const ready = shell.indexOf('setAppearanceReady(true)', init);
+const guard = shell.indexOf('if (!appearanceReady) return;', ready);
+const write = shell.indexOf('localStorage.setItem("pb.theme", theme)', guard);
+assert(init >= 0 && init < ready && ready < guard && guard < write);
+assert(shell.includes('[theme, fs, appearanceReady]'));
+assert(shell.includes('!img.closest(".qc")'));
+const question = fs.readFileSync('src/components/QuestionCard.tsx', 'utf8');
+const home = fs.readFileSync('src/app/page.tsx', 'utf8');
+assert(!question.includes('L5 压轴')); assert(!home.includes('L5 · 压轴'));
+console.log('外观设置初始化保护、题图范围和难度标签检查通过');

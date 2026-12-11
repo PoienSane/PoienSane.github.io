@@ -12,7 +12,7 @@ type F = { grade: string[]; type: string[]; level: string[]; domain: string[]; u
 const EMPTY: F = { grade: [], type: [], level: [], domain: [], unit: [], topic: [], method: [], scene: [], year: [], examType: [], img: "", q: "", src: false };
 const GRADE_ORDER = ["八上", "八下", "九上", "九下", "中考综合"];
 const TYPE_ORDER = ["单选", "多选", "填空", "作图", "实验探究", "计算", "综合分析"];
-const LVN: Record<string, string> = { "2": "L2 · 中档偏基础", "3": "L3 · 中档", "4": "L4 · 较难", "5": "L5 · 压轴" };
+const LVN: Record<string, string> = { "2": "L2 · 中档偏基础", "3": "L3 · 中档", "4": "L4 · 较难", "5": "L5 · 规则高档" };
 const FILTER_KEYS = ["grade", "type", "level", "domain", "unit", "topic", "method", "scene", "year", "examType"] as const;
 
 function qs(f: F, extra: Record<string, string | number> = {}, ids?: string[]) {
