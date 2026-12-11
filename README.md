@@ -26,7 +26,7 @@ npm run typecheck && npm test
 npm run build:site  # 生成 dist 并发布到仓库根 chess/
 ```
 
-棋评采用限时补算与相近深度快照，候选变例可点击聚焦棋盘箭头；搜索详情可展开。点评是估计，复杂局面可使用全盘复盘。
+棋评采用限时补算与相近深度快照，候选变例支持悬停或点选着法，在小棋盘逐步预览；分数按钮可聚焦箭头，搜索详情可展开。点评是估计，复杂局面可使用全盘复盘。
 
 详细使用、测试方式和第三方许可证说明见 [`apps/chess/README.md`](apps/chess/README.md) 和 [`chess/licenses.html`](chess/licenses.html)。
 
