@@ -222,9 +222,37 @@ const { Chess } = require('chess.js');
       await lesson.select('[aria-label="全盘复盘深度"]', '10');
       await lessonClick('棋谱复盘'); await lessonClick('全盘复盘分析');
       await lesson.waitForFunction(() => !document.querySelector('.review-progress') && document.querySelector('.coach-card')?.innerText.includes('Qh4#'), {timeout:90000});
+      await lesson.click('[aria-label="回到开局"]');
+      assert.equal(await lesson.$eval('.review-navigation button:nth-child(1)', b => b.disabled), true);
+      await lesson.waitForFunction(() => !document.querySelector('.review-navigation button:nth-child(2)').disabled);
+      await lessonClick('下一个问题');
+      const problemView = await lesson.$eval('.eval-graph', e => Number(e.getAttribute('aria-valuenow')));
+      assert(problemView > 0);
+      await lessonClick('查看本步点评');
+      assert.match(await lesson.$eval('.inspector', e => e.innerText), /上一步/);
+      await lessonClick('棋谱复盘');
       await lesson.click('.coach-moment');
       await lesson.waitForFunction(() => document.querySelector('.inspector')?.innerText.includes('返回最新局面'));
     } finally { await lesson.close(); }
+
+    // 复盘期间棋谱发生变化时，应立即取消旧快照，不能误报已完成。
+    const changing = await browser.newPage();
+    try {
+      await changing.setViewport({width:1400, height:1000});
+      await changing.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'networkidle2'});
+      await changing.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), {timeout:45000});
+      changing.on('dialog', d => d.accept('1. e4 e5 *'));
+      const clickOn = text => changing.evaluate(t => [...document.querySelectorAll('button')].find(b => b.textContent.includes(t)).click(), text);
+      await clickOn('粘贴 PGN'); await clickOn('偏好设置');
+      await changing.select('[aria-label="全盘复盘深度"]', '32');
+      await clickOn('棋谱复盘'); await clickOn('全盘复盘分析');
+      await changing.waitForSelector('.review-progress');
+      const rect = await (await changing.$('.aspect-square.touch-none')).boundingBox();
+      await changing.mouse.click(rect.x + 6.5 * rect.width / 8, rect.y + 7.5 * rect.height / 8);
+      await changing.mouse.click(rect.x + 5.5 * rect.width / 8, rect.y + 5.5 * rect.height / 8);
+      await changing.waitForFunction(() => !document.querySelector('.review-progress') && document.body.innerText.includes('棋谱发生变化，复盘已停止'), {timeout:10000});
+      assert.match(await changing.$eval('.inspector', e => e.innerText), /Nf3/);
+    } finally { await changing.close(); }
 
     // 快速变化的引擎输出应合并为限频显示，结束时刷新最终值，不改变原始搜索。
     const rapid = await browser.newPage();

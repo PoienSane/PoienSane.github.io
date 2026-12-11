@@ -416,3 +416,6 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .move-lesson p { margin-top:.25rem; font-size:.75rem; line-height:1.4; }
 .position-coach { padding:.65rem .7rem; }
 .inspector .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-block-start:7px; }
+.review-navigation { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; padding:8px; border:1px solid rgba(139,160,181,.22); border-radius:10px; background:rgba(120,145,170,.07); }
+.review-navigation small { grid-column:1/-1; color:#91a4b5; font-size:10px; line-height:1.4; }
+.chess-app[data-theme="light"] .review-navigation small { color:#586e80; }

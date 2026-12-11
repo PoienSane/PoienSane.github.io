@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import type { Ply } from "../lib/types";
 import { CLS_META, accuracyOf, type PlyReview } from "../lib/analysis";
 import Icon from "./Icon";
+import { nextIssue } from "../lib/reviewTools";
 import { reviewMoments } from "../lib/coach";
 import { EvalGraph } from "./widgets";
 
@@ -13,6 +14,7 @@ interface Props {
   points: (number | null)[]; // 白方胜势估计，长度 n+1
   onSelect: (i: number) => void;
   onInspect: (i: number) => void;
+  onAnalyze: () => void;
   onReview: () => void;
   onCancelReview: () => void;
   reviewing: null | { done: number; total: number; depth: number; target: number; nps: number };
@@ -20,7 +22,7 @@ interface Props {
   showMarks: boolean;
 }
 
-export default function MovesPanel({ startFen, plies, view, reviews, points, onSelect, onInspect, onReview, onCancelReview, reviewing, opening, showMarks }: Props) {
+export default function MovesPanel({ startFen, plies, view, reviews, points, onSelect, onInspect, onAnalyze, onReview, onCancelReview, reviewing, opening, showMarks }: Props) {
   const startTurn = startFen.split(" ")[1] === "b" ? "b" : "w";
   const startNum = parseInt(startFen.split(" ")[5] || "1") || 1;
   // 构造行
@@ -44,6 +46,8 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
   };
   const moments = useMemo(() => reviewMoments(plies, reviews, [startFen, ...plies.map(p => p.fenAfter)]), [startFen, plies, reviews]);
   const covered = reviews.filter(Boolean).length;
+  const previousIssue = nextIssue(reviews, view, -1);
+  const followingIssue = nextIssue(reviews, view, 1);
   const accW = accuracyOf(lossOf("w"));
   const accB = accuracyOf(lossOf("b"));
   const count = (c: "w" | "b") => {
@@ -123,6 +127,13 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
         <div className="review-progress-label"><span>局面 {Math.min(reviewing.done + 1, reviewing.total)} / {reviewing.total}</span><span>深度 {reviewing.depth} / {reviewing.target}{reviewing.nps ? ` · ${(reviewing.nps / 1000).toFixed(0)}k 节点/秒` : ""}</span></div>
         <div className="h-1.5 overflow-hidden rounded bg-white/10"><div className="h-full bg-indigo-400 transition-all" style={{ width: `${((reviewing.done + Math.min(1, reviewing.depth / reviewing.target)) / Math.max(1, reviewing.total)) * 100}%` }} /></div>
         <div className="review-progress-hint">深层搜索耗时不固定，可以随时停止；已完成的结果会保留。</div>
+      </div>}
+
+      {covered > 0 && <div className="review-navigation" aria-label="问题着法导航">
+        <button type="button" className="btn" disabled={previousIssue === null} onClick={() => previousIssue !== null && onSelect(previousIssue)}>上一个问题</button>
+        <button type="button" className="btn" disabled={followingIssue === null} onClick={() => followingIssue !== null && onSelect(followingIssue)}>下一个问题</button>
+        <button type="button" className="btn" disabled={view === 0} onClick={onAnalyze}>查看本步点评</button>
+        <small>按不精确及失误标签定位；未分析着法不会计入。</small>
       </div>}
 
       {covered > 0 && <section className="coach-card" aria-label="复盘要点">
