@@ -4,6 +4,7 @@
  * 题型或范围不足时显示缺口；不把缺题分数分摊到其他部分。固定种子可复现。
  */
 import { loadBank } from "./data";
+import { experimentSignals } from "./challenge";
 import { GRADES, unitsOfGrade } from "./units";
 import type { Q, PaperResult, PaperSection, PaperGroup, PaperItem } from "./types";
 
@@ -18,6 +19,7 @@ interface Row {
   simhash: string | null;
   topics: string[];
   blanks: number;
+  challenge: number;
 }
 
 let pool: Row[] | null = null;
@@ -36,6 +38,7 @@ async function getPool(): Promise<Row[]> {
       simhash: q.simhash,
       topics: q.tags.topic_tags,
       blanks: (q.stem.replace(/<[^>]*>/g, "").match(/_{2,}|＿{2,}/g) ?? []).length,
+      challenge: q.type === "实验探究" ? experimentSignals(q).length : 0,
     }));
   }
   return pool;
@@ -102,7 +105,7 @@ const sections = (unit = false): SectionSpec[] => [
   S("四、计算题", "item", ["计算"], 2, unit ? 12 : 20, { long: true }),
   S("五、综合实验题", "item", ["实验探究"], 2, unit ? 16 : 28, { long: true, variant: "hardExperiment" }),
 ];
-const NOTE = "通用练习蓝图：12 道单选、2 道单问作图、3 道实验填空大题（每题至少 5 空）、2 道多问计算、2 道高难度多空综合实验；不是某校原卷";
+const NOTE = "通用练习蓝图：12 道单选、2 道单问作图、3 道实验填空大题（每题至少 5 空）、2 道多问计算、2 道高难度多空综合实验（按题干任务信号优先，难度仍需人工复核）；不是某校原卷";
 export const PRESETS: Record<string, BP> = {
   unit: { title: "单元测试", minutes: 60, total: 50, note: NOTE, sections: sections(true) },
   mid: { title: "期中考试", minutes: 90, total: 100, note: NOTE, sections: sections() },
@@ -216,7 +219,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     const numbered = new Set(Array.from(text.matchAll(/[（(]([1-9])[）)]|([⑴⑵⑶⑷⑸])|([①②③④⑤])/g), m => m[1] || m[2] || m[3]));
     if (r.type === "计算") return r.q.subs >= 2 && numbered.size >= 2 && r.q.options.length === 0;
     if (spec.variant === "fillExperiment") return r.type === "实验探究" && r.difficulty < 5 && r.q.subs >= 2 && numbered.size >= 2 && r.blanks >= 5 && r.q.options.length === 0;
-    if (spec.variant === "hardExperiment") return r.type === "实验探究" && r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 5 && r.q.options.length === 0;
+    if (spec.variant === "hardExperiment") return r.type === "实验探究" && r.difficulty >= 5 && r.q.subs >= 3 && numbered.size >= 3 && r.blanks >= 5 && r.challenge >= 2 && r.q.options.length === 0;
     return true;
   }
   function candsOf(spec: SectionSpec): Row[] {
@@ -344,12 +347,13 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     for (let i = 0; i < spec.count; i++) {
       const cands = candidates(spec, localGaps, spec.title);
       if (!cands.length) {
-        localGaps.push(`${spec.title}第${i + 1}题：题库内无可用候选`);
+        localGaps.push(`${spec.title}第${i + 1}题：题库内无可用候选${spec.variant === "hardExperiment" ? "（需规则 L5、至少 5 空、3 小问和 2 类实验任务信号）" : ""}`);
         continue;
       }
       const scored = cands
         .map((r) => ({ r, w: scoreRow(r, sectionUnits, isObj(spec.types)) }))
-        .sort((a, b) => b.w - a.w)
+        // 压轴实验先按不同任务信号排序，再按覆盖度、质量和随机种子择题；不靠篇幅判难。
+        .sort((a, b) => (spec.variant === "hardExperiment" ? b.r.challenge - a.r.challenge : 0) || b.w - a.w || a.r.id.localeCompare(b.r.id))
         .slice(0, 10);
       const next = weightedPick(scored, (x) => x.w, rnd);
       if (!next) continue;
