@@ -75,21 +75,3 @@ export function moveLesson(fenBefore: string, uci: string, review: PlyReview | n
     return { text, warning, tips: teachingPrompts(m, c) };
   } catch { return null; }
 }
-
-/** 比较同深度、非将杀分数的两条合法候选；差距是引擎估计，不是概率。 */
-export function candidateComparison(fen: string, lines: import('./types').Line[]): { first: string; second: string; difference: number; summary: string; reply?: string } | null {
-  const first = lines.find(l => l.multipv === 1), second = lines.find(l => l.multipv === 2);
-  if (!first || !second || first.depth < 8 || first.depth !== second.depth || first.mate !== undefined || second.mate !== undefined || !Number.isFinite(first.cp) || !Number.isFinite(second.cp)) return null;
-  try {
-    const c = new Chess(fen), a = new Chess(fen), b = new Chess(fen);
-    const play = (chess: Chess, uci: string) => chess.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] });
-    if (!first.pv[0] || !second.pv[0] || first.pv[0] === second.pv[0]) return null;
-    const m1 = play(a, first.pv[0]), m2 = play(b, second.pv[0]);
-    const diff = (first.cp - second.cp) * (c.turn() === 'w' ? 1 : -1);
-    if (diff < 0) return null; // 排名与数据不同步时暂不比较
-    let reply: string | undefined;
-    if (first.pv[1]) { try { reply = play(a, first.pv[1]).san; } catch { /* 忽略无效后续 */ } }
-    const summary = diff < 30 ? '两条候选的引擎估计接近，可比较后续走法。' : diff < 100 ? '首选的引擎估计较高，值得比较对方应对。' : '首选领先较明显，建议逐步核对两条变例。';
-    return { first: m1.san, second: m2.san, difference: diff / 100, summary, reply };
-  } catch { return null; }
-}

@@ -1,4 +1,4 @@
-import type { Chess } from "chess.js";
+import { Chess } from "chess.js";
 import type { EvalRec, Ply } from "./types";
 import { openingName } from "./openings";
 import { fenKey } from "./chessutil";
@@ -12,9 +12,15 @@ export interface ThinkPlan {
 }
 
 /** 判断两条候选是否处于同一搜索深度，避免把增量输出的半成品当成可比较快照。 */
-export function hasPairedDepth(rec: EvalRec | undefined, minDepth = 12): boolean {
+export function hasPairedDepth(rec: EvalRec | undefined, minDepth = 12, expectedFen?: string): boolean {
   const a = rec?.lines.find(l => l.multipv === 1), b = rec?.lines.find(l => l.multipv === 2);
-  return !!a && !!b && a.depth >= minDepth && a.depth === b.depth;
+  if (!rec || (expectedFen && fenKey(rec.fen) !== fenKey(expectedFen)) || !a || !b || a.depth < minDepth || a.depth !== b.depth ||
+      !Number.isFinite(a.cp) || !Number.isFinite(b.cp) || !a.pv[0] || !b.pv[0] || a.pv[0] === b.pv[0]) return false;
+  try {
+    const board = new Chess(expectedFen ?? rec.fen);
+    const moves = new Set(board.moves({verbose:true}).map(m => m.from + m.to + (m.promotion ?? "")));
+    return moves.has(a.pv[0]) && moves.has(b.pv[0]);
+  } catch { return false; }
 }
 
 /** 已经开始的搜索缩短预算时留出缓冲，避免临近截止突然落子。 */
@@ -44,7 +50,7 @@ export function planThink(
     first!.mate === undefined && second!.mate === undefined && first!.pv[0] !== second!.pv[0];
   const rawGap = comparable ? sign * (first!.cp - second!.cp) : undefined;
   const gap = rawGap !== undefined && rawGap >= 0 ? rawGap : undefined;
-  const hist = samePosition ? (rec?.hist ?? []).filter(h => h.d >= 8 && legalUci.has(h.best)) : [];
+  const hist = samePosition ? (rec?.hist ?? []).filter(h => h.d >= 8 && legalUci.has(h.best)).slice(-5) : [];
   let switches = 0;
   for (let i = 1; i < hist.length; i++) if (hist[i].best !== hist[i - 1].best) switches++;
   const tags: string[] = [];
@@ -102,14 +108,15 @@ export function planThink(
 /** 只记录当前搜索的首条合法 PV，且每个深度最多记一次；不是对真人心理的判断。 */
 export class SearchHesitation {
   private depth = 7;
-  private previous = "";
-  private changes = 0;
+  private recent: string[] = [];
   constructor(private legalMoves: Set<string>) {}
   observe(depth: number, multipv: number, best: string | undefined): boolean {
     if (multipv !== 1 || !Number.isInteger(depth) || depth <= this.depth || !best || !this.legalMoves.has(best)) return false;
     this.depth = depth;
-    if (this.previous && this.previous !== best) this.changes++;
-    this.previous = best;
-    return this.changes >= 2;
+    this.recent.push(best);
+    if (this.recent.length > 5) this.recent.shift();
+    let changes = 0;
+    for (let i = 1; i < this.recent.length; i++) if (this.recent[i] !== this.recent[i - 1]) changes++;
+    return changes >= 2;
   }
 }
