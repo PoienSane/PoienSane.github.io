@@ -63,7 +63,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
         }`}
         title={c.ply.note ? `${c.ply.by === "engine" ? "引擎" : "你"}用时 ${((c.ply.ms ?? 0) / 1000).toFixed(1)}s — ${c.ply.note}` : meta?.zh}
       >
-        <span className="truncate">
+        <span className="move-san">
           {c.ply.san}
           {meta && <span className={`ml-1 font-bold ${meta.color}`}>{meta.sym}</span>}
         </span>
@@ -76,7 +76,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
 
   const summary = (label: string, acc: number | null, cnt: Record<string, number>) => (
     <div className="rounded-lg bg-black/25 p-2.5 ring-1 ring-white/5">
-      <div className="flex items-baseline justify-between">
+      <div className="summary-title flex items-baseline justify-between">
         <span className="text-xs text-zinc-400">{label}</span>
         <span className="text-lg font-bold text-white">{acc === null ? "—" : acc.toFixed(1) + "%"}</span>
       </div>
@@ -96,7 +96,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
     <div className="space-y-3 p-4">
       {opening && <div className="rounded-lg bg-indigo-500/15 px-3 py-1.5 text-sm text-indigo-200 ring-1 ring-indigo-400/30">{opening}</div>}
       <div>
-        <div className="mb-1 flex items-center justify-between">
+        <div className="graph-heading mb-1 flex items-center justify-between">
           <span className="text-xs font-semibold uppercase tracking-wider text-zinc-400">评估曲线（白方胜势估计）</span>
           <span className="text-[10px] text-zinc-500">点击跳转 · 未分析处留空</span>
         </div>

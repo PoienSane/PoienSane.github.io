@@ -19,7 +19,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
   const [w, d, l] = wdl;
   return (
     <div>
-      <div className="flex h-5 overflow-hidden rounded text-[10px] font-bold leading-5 ring-1 ring-black/40">
+      <div className="wdl-bar flex h-5 overflow-hidden rounded text-[10px] font-bold leading-5 ring-1 ring-black/40">
         <div className="bg-zinc-100 text-center text-zinc-800" style={{ width: `${w / 10}%` }}>{w >= 60 ? `${(w / 10).toFixed(0)}%` : ""}</div>
         <div className="bg-zinc-500 text-center text-white" style={{ width: `${d / 10}%` }}>{d >= 60 ? `${(d / 10).toFixed(0)}%` : ""}</div>
         <div className="bg-zinc-900 text-center text-white" style={{ width: `${l / 10}%` }}>{l >= 60 ? `${(l / 10).toFixed(0)}%` : ""}</div>
@@ -135,7 +135,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
               <div key={ln.multipv} className="rounded-lg bg-black/25 px-2.5 py-1.5 ring-1 ring-white/5">
                 <div className="flex items-start gap-2">
                   <span
-                    className={`mt-0.5 min-w-[3.4rem] shrink-0 rounded px-1.5 py-0.5 text-center font-mono text-xs font-bold ${
+                    className={`score-pill mt-0.5 min-w-[3.4rem] shrink-0 rounded px-1.5 py-0.5 text-center font-mono text-xs font-bold ${
                       (ln.mate !== undefined ? ln.mate > 0 : ln.cp > 0) ? "bg-zinc-100 text-zinc-900" : "bg-zinc-800 text-zinc-100 ring-1 ring-white/20"
                     }`}
                   >

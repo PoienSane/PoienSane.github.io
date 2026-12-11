@@ -34,3 +34,5 @@ npm run build:site            # 生成 dist 并同步到 ../../chess/
 ## 许可与源码
 
 Stockfish.js 使用 GPL-3.0，站点包含许可证及 [v19.0.1 对应源代码、构建脚本与 Lite 网络链接](../../chess/licenses.html)。chess.js、React、Inter 和 Noto Sans SC 的许可证见同一页面。其他依赖参见 `package-lock.json` 和各自许可证。本站引擎封装、UI 及构建方式在本目录；引擎文件本身未修改，运行时以 Blob Worker 和 data URL 提供 WASM。
+
+界面支持深色和浅色模式，首次跟随系统，手动选择保存在本地浏览器；内置 Inter 与 Noto Sans SC 字体。

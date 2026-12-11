@@ -58,6 +58,32 @@ const path = require('node:path');
     await page.setViewport({ width: 390, height: 844 });
     const dimensions = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, width: innerWidth }));
     assert.equal(dimensions.scroll, dimensions.width);
+    for (const theme of ['浅色模式', '深色模式']) {
+      await page.click(`button[aria-label="${theme}"]`);
+      const expected = theme === '浅色模式' ? 'light' : 'dark';
+      assert.equal(await page.$eval('.chess-app', el => el.dataset.theme), expected);
+      await page.reload({ waitUntil: 'networkidle2' });
+      assert.equal(await page.$eval('.chess-app', el => el.dataset.theme), expected);
+      for (const width of [320, 390, 1440]) {
+        await page.setViewport({ width, height: 900 });
+        for (const tab of ['局面分析', '棋谱复盘', '偏好设置']) {
+          await click(tab);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+          const clipped = await page.evaluate(() => [...document.querySelectorAll('button')].flatMap(el => {
+            const b = el.getBoundingClientRect(), style = getComputedStyle(el);
+            if (!b.width || !b.height || style.visibility === 'hidden') return [];
+            const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), bad = [];
+            while (walker.nextNode()) {
+              if (!walker.currentNode.textContent.trim()) continue;
+              const range = document.createRange(); range.selectNodeContents(walker.currentNode);
+              for (const r of range.getClientRects()) if (r.width && (r.left < b.left - 1 || r.right > b.right + 1 || r.top < b.top - 1 || r.bottom > b.bottom + 1)) bad.push(walker.currentNode.textContent.trim());
+            }
+            return bad;
+          }));
+          assert.deepEqual(clipped, [], `${theme} ${width}px ${tab} 按钮文字越界`);
+        }
+      }
+    }
     assert.deepEqual(errors, []);
     console.log('浏览器：引擎就绪、合法走棋及电脑应对、悔棋重做、PGN 粘贴与文件导入、键盘走棋和移动端宽度通过');
   } finally { await browser.close(); }

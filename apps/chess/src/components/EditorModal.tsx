@@ -90,7 +90,7 @@ export default function EditorModal({
 
   return (
     <div role="dialog" aria-modal="true" aria-label="局面编辑器" className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/70 p-3 backdrop-blur-sm sm:items-center">
-      <div className="w-full max-w-4xl rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/10 sm:p-6">
+      <div className="editor-card w-full max-w-4xl rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/10 sm:p-6">
         <div className="mb-4 flex items-center justify-between">
           <h2 className="text-lg font-bold text-white">局面编辑器 — 从任意局面开始对弈</h2>
           <button onClick={onClose} aria-label="关闭编辑器" className="rounded-lg px-3 py-1 text-zinc-300 hover:bg-white/10">
@@ -106,7 +106,7 @@ export default function EditorModal({
             <div>
               <div className="mb-1 text-xs text-zinc-400">选择棋子</div>
               {(["w", "b"] as Color[]).map((c) => (
-                <div key={c} className="mb-1 flex gap-1">
+                <div key={c} className="piece-tools mb-1 flex gap-1">
                   {TYPES.map((t) => {
                     const active = tool !== "erase" && tool.type === t && tool.color === c;
                     return (
