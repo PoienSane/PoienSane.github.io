@@ -53,7 +53,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
       <Section title="引擎棋力">
         <p className="text-xs leading-relaxed text-zinc-400">等级为引擎参数，不代表经过实测的真实等级分；当前使用单线程 Lite 版本。</p>
         <div className="grid grid-cols-3 gap-1.5">
-          {LEVELS.map((l, i) => (
+          {LEVELS.slice(0, 9).map((l, i) => (
             <button
               key={l.name}
               onClick={() => set({ level: i })}
@@ -66,6 +66,9 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
             </button>
           ))}
         </div>
+        <details className="analysis-details"><summary>更多棋力参数{(s.level >= 9) ? ` · ${LEVELS[s.level].name}` : ""}</summary>
+          <div className="grid grid-cols-4 gap-1.5">{LEVELS.slice(9).map((l, i) => <button key={l.name} className={`strength-extra ${s.level === i + 9 ? "active" : ""}`} aria-pressed={s.level === i + 9} onClick={() => set({ level: i + 9 })}>{l.elo.replace("UCI ", "")}</button>)}</div>
+        </details>
         <p className="text-xs text-zinc-400">{LEVELS[s.level].blurb}（下一步引擎走棋时生效）</p>
       </Section>
 
@@ -74,7 +77,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
           on={s.humanLike}
           onChange={(v) => set({ humanLike: v })}
           label="拟真人模式"
-          hint="像真人一样落子：简单局面秒下，关键局面长考，用时随局面动态变化"
+          hint="模拟用时节奏：遇到将军、复杂局面或威胁时倾向于多想；不模拟人类心理"
         />
         {s.humanLike ? (
           <div>
@@ -98,14 +101,23 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
         </div>
         <div>
           <div className="mb-1 text-xs text-zinc-400">全盘复盘深度</div>
-          <Seg<number> value={s.reviewDepth} onChange={(v) => set({ reviewDepth: v })} options={[12, 16, 20, 24].map((d) => ({ v: d, label: `${d}` }))} small />
+          <select className="setting-select" aria-label="全盘复盘深度" value={s.reviewDepth} onChange={e => set({ reviewDepth: Number(e.target.value) })}>{[10, 12, 14, 16, 18, 20, 22, 24, 28, 32].map(d => <option key={d} value={d}>{d} 层</option>)}</select>
         </div>
+      </Section>
+
+      <Section title="性能与预览">
+        <div className="text-xs text-zinc-400">引擎缓存（每个引擎；下次搜索生效）</div>
+        <Seg<number> value={s.hashMb} onChange={v => set({ hashMb: v })} options={[32, 64, 128].map(v => ({ v, label: `${v} MB` }))} small />
+        <p className="text-xs text-zinc-400">更大缓存可能减少重复搜索，但占用更多内存，不保证更快。低内存设备建议 32 MB。</p>
+        <div className="text-xs text-zinc-400">变例预览播放速度</div>
+        <Seg<number> value={s.previewMs} onChange={v => set({ previewMs: v })} options={[{ v: 500, label: "快" }, { v: 850, label: "正常" }, { v: 1400, label: "慢" }]} small />
       </Section>
 
       <Section title="界面">
         <Toggle on={s.arrows} onChange={(v) => set({ arrows: v })} label="显示分析箭头" hint="标准以上挡位在棋盘上画出最佳着法" />
         <Toggle on={s.legal} onChange={(v) => set({ legal: v })} label="显示合法落点" />
         <Toggle on={s.coords} onChange={(v) => set({ coords: v })} label="显示坐标" />
+        <Toggle on={s.moveAnimation} onChange={(v) => set({ moveAnimation: v })} label="引擎落子动画" />
         <Toggle on={s.sound} onChange={(v) => set({ sound: v })} label="落子音效" />
         <Toggle on={s.autoQueen} onChange={(v) => set({ autoQueen: v })} label="兵自动升后" hint="关闭则弹出升变选择" />
       </Section>

@@ -58,4 +58,7 @@ export interface Settings {
   userOnTop: boolean;
   side: "w" | "b" | "r" | "both";
   autoQueen: boolean;
+  hashMb: number;
+  previewMs: number;
+  moveAnimation: boolean;
 }

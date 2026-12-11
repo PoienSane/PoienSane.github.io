@@ -6,15 +6,20 @@ import wasmB64 from "./sf.wasm.b64.txt?raw";
 
 const PATTERN = "self.location.hash.substr(1)";
 
+let cachedSource: { src: string; hash: string } | null = null;
 export async function createStockfishWorker(): Promise<Worker> {
-  const dataUrl = "data:application/wasm;base64," + wasmB64.trim();
-  let src = sfSource;
-  let hash = "";
-  if (src.includes(PATTERN)) {
-    src = src.replace(PATTERN, () => JSON.stringify(encodeURIComponent(dataUrl)));
-  } else {
-    hash = "#" + encodeURIComponent(dataUrl);
+  if (!cachedSource) {
+    const dataUrl = "data:application/wasm;base64," + wasmB64.trim();
+    let src = sfSource;
+    let hash = "";
+    if (src.includes(PATTERN)) {
+      src = src.replace(PATTERN, () => JSON.stringify(encodeURIComponent(dataUrl)));
+    } else {
+      hash = "#" + encodeURIComponent(dataUrl);
+    }
+    cachedSource = { src, hash };
   }
+  const { src, hash } = cachedSource;
   const jsUrl = URL.createObjectURL(new Blob([src], { type: "text/javascript" }));
   try {
     const worker = new Worker(jsUrl + hash);

@@ -19,6 +19,12 @@ export function terminalRec(fen: string): EvalRec | null {
   } catch { return null; }
 }
 
+/** 每条所需变例都必须确实达到目标深度，缺失的 MultiPV 序号不能当作已完成。 */
+export function hasSearchDepth(rec: EvalRec | undefined, lines: number, depth: number): boolean {
+  if (!rec || lines < 1) return false;
+  return Array.from({ length: lines }, (_, i) => rec.lines.find(line => line.multipv === i + 1)).every(line => !!line && line.depth >= depth);
+}
+
 /** 基于厘兵的胜势转换估计，非实际胜率或引擎 WDL。 */
 export const winPct = (cp: number) => 50 + 50 * (2 / (1 + Math.exp(-0.00368208 * cp)) - 1);
 

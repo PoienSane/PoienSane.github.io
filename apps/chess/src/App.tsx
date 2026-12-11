@@ -25,7 +25,7 @@ import {
   validateFenStrict,
 } from "./lib/chessutil";
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL } from "./lib/config";
-import { classifyPly, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { classifyPly, hasSearchDepth, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
 import { planThink, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
@@ -45,7 +45,10 @@ function loadSettings(): Settings {
       if (![0, 1, 2].includes(s.pace)) s.pace = DEFAULT_SETTINGS.pace;
       if (!["w", "b", "r", "both"].includes(s.side)) s.side = DEFAULT_SETTINGS.side;
       if (!Number.isFinite(s.depthCap) || s.depthCap < 1 || s.depthCap > 99) s.depthCap = DEFAULT_SETTINGS.depthCap;
-      if (!Number.isFinite(s.reviewDepth) || s.reviewDepth < 1 || s.reviewDepth > 99) s.reviewDepth = DEFAULT_SETTINGS.reviewDepth;
+      if (![10, 12, 14, 16, 18, 20, 22, 24, 28, 32].includes(s.reviewDepth)) s.reviewDepth = DEFAULT_SETTINGS.reviewDepth;
+      if (![32, 64, 128].includes(s.hashMb)) s.hashMb = DEFAULT_SETTINGS.hashMb;
+      if (![500, 850, 1400].includes(s.previewMs)) s.previewMs = DEFAULT_SETTINGS.previewMs;
+      if (typeof s.moveAnimation !== "boolean") s.moveAnimation = DEFAULT_SETTINGS.moveAnimation;
       if (!Number.isFinite(s.fixedMs) || s.fixedMs < 100 || s.fixedMs > 120000) s.fixedMs = DEFAULT_SETTINGS.fixedMs;
       return s;
     }
@@ -101,7 +104,7 @@ export default function App() {
   const [toast, setToast] = useState<string | null>(null);
   const [running, setRunning] = useState(false);
   const [quickIncomplete, setQuickIncomplete] = useState<string | null>(null);
-  const [reviewing, setReviewing] = useState<null | { done: number; total: number }>(null);
+  const [reviewing, setReviewing] = useState<null | { done: number; total: number; depth: number; target: number; nps: number }>(null);
   const [tick, setTick] = useState(0);
   const [kick, setKick] = useState(0);
 
@@ -238,6 +241,8 @@ export default function App() {
     if (!engineReady || over || editor || humanColor === "both" || turn === humanColor) return;
     let cancelled = false;
     let handle: SearchHandle | undefined;
+    let searchTimer: number | undefined;
+    let searchDone = false;
     const { player } = getEngines();
     const fen = liveFen;
     const t0 = performance.now();
@@ -245,30 +250,46 @@ export default function App() {
     (async () => {
       setThinking({ start: t0 });
       let plan: ThinkPlan | undefined;
-      let searchMs = s.fixedMs;
+      const rec = evalsRef.current.get(fenKey(fen));
+      const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
       if (s.humanLike) {
-        if (plies.length >= 6) {
-          const key = fenKey(fen);
-          for (let i = 0; i < 14 && !cancelled; i++) {
-            const r = evalsRef.current.get(key);
-            if (r && r.depth >= 12 && r.lines.length >= 2) break;
-            await sleep(100);
-          }
-        }
-        if (cancelled) return;
-        const rec = evalsRef.current.get(fenKey(fen));
-        const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
         plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN);
         setThinking({ start: t0, plan });
-        searchMs = Math.max(250, plan.searchMs - (performance.now() - t0));
       }
+      // 拟人模式立即开始搜索；分析数据稍后就绪时只允许延长预算。
+      const needsAnalysis = !!plan && plies.length >= 6 && (!rec || rec.depth < 12 || rec.lines.length < 2);
+      let budget = plan ? Math.max(plan.searchMs, needsAnalysis ? 1500 : 0) : 0;
+      let startedAt: number | null = null;
+      const scheduleStop = () => {
+        if (startedAt === null || !handle || cancelled || searchDone) return;
+        if (searchTimer !== undefined) clearTimeout(searchTimer);
+        searchTimer = window.setTimeout(() => handle?.stop(), Math.max(0, budget - (performance.now() - startedAt!)));
+      };
       handle = player.search({
         fen: startFen,
         moves: plies.map((p) => p.uci),
-        movetime: searchMs,
-        options: LEVELS[s.level].opts,
+        ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: s.fixedMs }),
+        options: { ...LEVELS[s.level].opts, Hash: s.hashMb },
       });
+      if (needsAnalysis) void (async () => {
+        for (let i = 0; i < 14 && !cancelled && !searchDone; i++) {
+          const latest = evalsRef.current.get(fenKey(fen));
+          if (latest && latest.depth >= 12 && latest.lines.length >= 2) {
+            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN);
+            if (refined.searchMs > budget && !cancelled && !searchDone) {
+              plan = refined;
+              budget = refined.searchMs;
+              setThinking({ start: t0, plan });
+              scheduleStop();
+            }
+            break;
+          }
+          await sleep(100);
+        }
+      })();
       const res = await handle.promise;
+      searchDone = true;
+      if (searchTimer !== undefined) clearTimeout(searchTimer);
       if (cancelled) return;
       if (!res.best) {
         setThinking(null);
@@ -289,9 +310,11 @@ export default function App() {
       p.note = plan?.reason;
       setThinking(null);
       commitPly(p, false);
-    })().catch((err) => { if (!cancelled) { setThinking(null); setEngineErr(String(err)); } });
+    })().catch((err) => { searchDone = true; if (searchTimer !== undefined) clearTimeout(searchTimer); if (!cancelled) { setThinking(null); setEngineErr(String(err)); } });
     return () => {
       cancelled = true;
+      searchDone = true;
+      if (searchTimer !== undefined) clearTimeout(searchTimer);
       handle?.stop();
       setThinking(null);
     };
@@ -356,7 +379,7 @@ export default function App() {
       if (previous && !terminalRec(previous)) {
         const prev = evalsRef.current.get(fenKey(previous));
         if (!prev || prev.depth < 8) {
-          handle = analyzer.search({ fen: previous, multipv: 1, depth: 10, movetime: 1800 }, i => { if (!stale) ingest(previous, i); });
+          handle = analyzer.search({ fen: previous, multipv: 1, depth: 10, movetime: 1800, options: { Hash: settings.hashMb } }, i => { if (!stale) ingest(previous, i); });
           await handle.promise;
           if (!stale && (evalsRef.current.get(fenKey(previous))?.depth ?? 0) < 8) setQuickIncomplete(fen);
         }
@@ -372,17 +395,17 @@ export default function App() {
       const legal = new Chess(fen).moves().length;
       const cap = settings.depthCap;
       const existing = evalsRef.current.get(fenKey(fen));
-      if (!legal || (existing && existing.depth >= cap && existing.lines.length >= Math.min(mpv, legal))) {
+      if (!legal || hasSearchDepth(existing, Math.min(mpv, legal), cap)) {
         setRunning(false);
         return;
       }
-      handle = analyzer.search({ fen, multipv: mpv, depth: cap >= 99 ? undefined : cap }, i => { if (!stale) ingest(fen, i); });
+      handle = analyzer.search({ fen, multipv: mpv, depth: cap >= 99 ? undefined : cap, options: { Hash: settings.hashMb } }, i => { if (!stale) ingest(fen, i); });
       await handle.promise;
       if (!stale) setRunning(false);
     })().catch(err => { if (!stale) { setRunning(false); setEngineErr(String(err)); } });
     return () => { stale = true; handle?.stop(); };
 
-  }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, mpv, reviewing, ingest]);
+  }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, settings.hashMb, mpv, !!reviewing, ingest]);
 
   // —— 全盘复盘 ——
   const cancelReview = useCallback(() => {
@@ -393,36 +416,51 @@ export default function App() {
 
   const runReview = async () => {
     if (!engineReady) return;
+    setEngineErr(null);
     const token = ++reviewToken.current;
     const fs = [...fens];
     const depth = sRef.current.reviewDepth;
+    const hashMb = sRef.current.hashMb;
     const { analyzer } = getEngines();
-    setReviewing({ done: 0, total: fs.length });
-    for (let i = 0; i < fs.length; i++) {
-      if (reviewToken.current !== token) return;
-      const fen = fs[i];
-      const key = fenKey(fen);
-      const term = terminalRec(fen);
-      if (term) evalsRef.current.set(key, term);
-      else {
-        const rec = evalsRef.current.get(key);
-        let legal = 1;
-        try {
-          legal = new Chess(fen).moves().length;
-        } catch {
-          /* ignore */
+    setReviewing({ done: 0, total: fs.length, depth: 0, target: depth, nps: 0 });
+    try {
+      for (let i = 0; i < fs.length; i++) {
+        if (reviewToken.current !== token) return;
+        const fen = fs[i];
+        const key = fenKey(fen);
+        const term = terminalRec(fen);
+        if (term) evalsRef.current.set(key, term);
+        else {
+          const rec = evalsRef.current.get(key);
+          const legal = new Chess(fen).moves().length;
+          const needed = Math.min(2, legal);
+          if (legal > 0 && !hasSearchDepth(rec, needed, depth)) {
+            let lastUpdate = 0;
+            const h = analyzer.search({ fen, multipv: 2, depth, options: { Hash: hashMb } }, (inf) => {
+              if (reviewToken.current !== token) return;
+              ingest(fen, inf);
+              if (inf.multipv === 1 && performance.now() - lastUpdate >= 250) {
+                lastUpdate = performance.now();
+                setReviewing(prev => prev && reviewToken.current === token ? { ...prev, depth: inf.depth, nps: inf.nps } : prev);
+              }
+            });
+            reviewHandle.current = h;
+            const result = await h.promise;
+            if (reviewToken.current !== token) return;
+            if (!result.best) throw new Error(`第 ${i + 1} 个局面未返回着法，复盘已停止`);
+            const complete = evalsRef.current.get(key);
+            if (!hasSearchDepth(complete, needed, depth)) throw new Error(`第 ${i + 1} 个局面未达到 ${depth} 层，结果未计入完成`);
+          }
         }
-        if (legal > 0 && !(rec && rec.depth >= depth && rec.lines.length >= Math.min(2, legal))) {
-          const h = analyzer.search({ fen, multipv: 2, depth }, (inf) => ingest(fen, inf));
-          reviewHandle.current = h;
-          await h.promise;
-        }
+        if (reviewToken.current !== token) return;
+        setReviewing({ done: i + 1, total: fs.length, depth: 0, target: depth, nps: 0 });
+        scheduleTick();
       }
-      if (reviewToken.current !== token) return;
-      setReviewing({ done: i + 1, total: fs.length });
-      scheduleTick();
+    } catch (err) {
+      if (reviewToken.current === token) setEngineErr(`复盘未完成：${String(err)}`);
+    } finally {
+      if (reviewToken.current === token) { reviewHandle.current = null; setReviewing(null); }
     }
-    if (reviewToken.current === token) setReviewing(null);
   };
 
   // —— 点评数据 ——
@@ -655,7 +693,7 @@ export default function App() {
   if (engineErr) {
     statusNode = (
       <span className="text-red-300">
-        引擎加载失败（{engineErr === "timeout" ? "超时" : engineErr}）。请使用最新版 Chrome / Edge / Safari / Firefox 刷新重试。
+        引擎或分析异常（{engineErr === "timeout" ? "超时" : engineErr}）。请刷新重试；已得到的分析结果仍可查看。
       </span>
     );
   } else if (!engineReady) {
@@ -762,7 +800,7 @@ export default function App() {
                 pieces={pieces}
                 orientation={bottom}
                 lastMove={lastPly}
-                animate={!!lastPly && lastPly.by === "engine"}
+                animate={settings.moveAnimation && !!lastPly && lastPly.by === "engine"}
                 animKey={viewIdx}
                 checkSq={checkSq}
                 selected={canPlay ? selected : null}
@@ -946,6 +984,8 @@ export default function App() {
               quickIncomplete={quickIncomplete === viewFen}
               orientation={bottom}
               theme={theme}
+              previewMs={settings.previewMs}
+              animate={settings.moveAnimation}
               focused={focusLine?.fen === viewFen ? focusLine.multipv : null}
               onFocusLine={multipv => setFocusLine(current => current?.fen === viewFen && current.multipv === multipv ? null : { fen: viewFen, multipv })}
             />
@@ -958,6 +998,7 @@ export default function App() {
               reviews={reviews}
               points={points}
               onSelect={goto}
+              onInspect={i => { goto(i); setTab("analysis"); }}
               onReview={runReview}
               onCancelReview={cancelReview}
               reviewing={reviewing}

@@ -17,6 +17,7 @@ export const LEVELS: Level[] = [
   { name: "国际大师", elo: "≈ 2600", opts: { UCI_LimitStrength: true, UCI_Elo: 2600 }, blurb: "限制引擎等级参数" },
   { name: "特级大师", elo: "≈ 2900", opts: { UCI_LimitStrength: true, UCI_Elo: 2900 }, blurb: "限制引擎等级参数" },
   { name: "Lite 全力", elo: "最高设置", opts: { UCI_LimitStrength: false, "Skill Level": 20 }, blurb: "单线程轻量网络，实际棋力取决于硬件与思考时间" },
+  ...[1350, 1550, 1850, 2150, 2450, 2750, 3100, 3190].map(elo => ({ name: `参数 ${elo}`, elo: `UCI ${elo}`, opts: { UCI_LimitStrength: true, UCI_Elo: elo }, blurb: "UCI_Elo 参数，不代表实测等级分" })),
 ];
 
 export const FIXED_TIMES = [
@@ -55,4 +56,7 @@ export const DEFAULT_SETTINGS: Settings = {
   userOnTop: false,
   side: "w",
   autoQueen: false,
+  hashMb: 32,
+  previewMs: 850,
+  moveAnimation: true,
 };

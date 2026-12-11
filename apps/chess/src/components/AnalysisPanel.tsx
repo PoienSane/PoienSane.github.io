@@ -21,6 +21,8 @@ interface Props {
   quickIncomplete: boolean;
   orientation: Color;
   theme: "light" | "dark";
+  previewMs: number;
+  animate: boolean;
 }
 
 function WdlBar({ wdl }: { wdl: [number, number, number] }) {
@@ -43,7 +45,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
-export default function AnalysisPanel({ level, rec, fen, depthCap, running, last, opening, mat, gameOver, focused, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme }: Props) {
+export default function AnalysisPanel({ level, rec, fen, depthCap, running, last, opening, mat, gameOver, focused, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme, previewMs, animate }: Props) {
   if (level === 0) {
     return (
       <div className="space-y-2 p-4 text-sm text-zinc-300">
@@ -129,7 +131,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, last
         </div>
       )}
 
-      {level >= 2 && rec && rec.lines.length > 0 && <VariationLines fen={fen} lines={rec.lines.slice(0, nLines)} focused={focused} onFocusLine={onFocusLine} orientation={orientation} theme={theme} />}
+      {level >= 2 && rec && rec.lines.length > 0 && <VariationLines fen={fen} lines={rec.lines.slice(0, nLines)} focused={focused} onFocusLine={onFocusLine} orientation={orientation} theme={theme} previewMs={previewMs} animate={animate} />}
 
       {/* 把技术信息收起，让着法和点评保持优先。 */}
       {level >= 3 && <details className="analysis-details"><summary>局面与搜索详情</summary>
