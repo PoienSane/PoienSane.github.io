@@ -140,8 +140,8 @@ export class UciEngine {
       this.send(pos);
       let go = "go";
       if (req.movetime) go += ` movetime ${Math.round(req.movetime)}`;
-      else if (req.depth) go += ` depth ${req.depth}`;
-      else go += " infinite";
+      if (req.depth) go += ` depth ${req.depth}`;
+      if (!req.movetime && !req.depth) go += " infinite";
       return await new Promise<SearchResult>((resolve) => {
         const fn = (l: string) => {
           if (l.startsWith("info ")) {

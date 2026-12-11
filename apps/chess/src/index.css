@@ -266,3 +266,10 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .inspector > div:first-child { border-radius: 15px 15px 0 0; }
 .chess-app[data-theme="light"] .player-name [class~="text-emerald-300"] { color: #17654f; background: #deeee7; }
 .chess-app[data-theme="light"] .game-status [class~="text-emerald-300"] { color: #17654f; }
+.candidate-line { transition: background-color .15s, box-shadow .15s; }
+.candidate-line:hover { background-color: rgba(120,150,180,.15); }
+.candidate-line[aria-pressed="true"] { box-shadow: inset 0 0 0 1px #5ea68d; background-color: rgba(66,150,118,.16); }
+.chess-app[data-theme="light"] .candidate-line[aria-pressed="true"] { background-color: #d7ebe3; box-shadow: inset 0 0 0 1px #73a894; }
+.analysis-details > summary { cursor:pointer; color:#a4b2c2; font-size:12px; font-weight:600; padding:6px 0; }
+.analysis-details[open] > summary { margin-bottom:8px; }
+.chess-app[data-theme="light"] .analysis-details > summary { color:#52677d; }

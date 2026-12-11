@@ -24,7 +24,7 @@ export interface EvalRec {
   time: number;
   hashfull?: number;
   lines: Line[];
-  hist: { d: number; best: string; cp: number }[];
+  hist: { d: number; best: string; cp: number; mate?: number }[];
   terminal?: string;
 }
 
@@ -38,7 +38,7 @@ export interface Ply {
   color: Color;
   piece: PieceType;
   captured?: PieceType;
-  by: "human" | "engine";
+  by: "human" | "engine" | "imported";
   ms?: number; // 用时
   note?: string; // 引擎思考原因
 }

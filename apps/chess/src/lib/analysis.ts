@@ -50,7 +50,7 @@ export function evalWords(l: Pick<Line, "cp" | "mate"> | undefined): { text: str
 export type Cls = "great" | "best" | "good" | "ok" | "inacc" | "mistake" | "blunder";
 export const CLS_META: Record<Cls, { zh: string; sym: string; color: string; bg: string }> = {
   great: { zh: "强着（估计）", sym: "!", color: "text-sky-300", bg: "bg-sky-500/20" },
-  best: { zh: "最佳着法", sym: "", color: "text-emerald-300", bg: "bg-emerald-500/20" },
+  best: { zh: "引擎首选（估计）", sym: "", color: "text-emerald-300", bg: "bg-emerald-500/20" },
   good: { zh: "好棋", sym: "", color: "text-emerald-200", bg: "bg-emerald-500/10" },
   ok: { zh: "尚可", sym: "", color: "text-slate-300", bg: "bg-slate-500/10" },
   inacc: { zh: "不精确", sym: "?!", color: "text-yellow-300", bg: "bg-yellow-500/20" },
@@ -65,6 +65,8 @@ export interface PlyReview {
   bestSan?: string;
   wpBefore: number;
   wpAfter: number;
+  depthBefore: number;
+  depthAfter: number;
 }
 
 export function classifyPly(
@@ -76,12 +78,18 @@ export function classifyPly(
 ): PlyReview | null {
   // 搜索过浅时不贴棋评标签。
   if (!before || !after || !before.lines[0] || !after.lines[0] || before.depth < 8 || after.depth < 8) return null;
-  // 差距太大的搜索深度不应直接比较；真实终局是例外。
-  if (!before.terminal && !after.terminal && Math.abs(before.depth - after.depth) > 4) return null;
-  if (!before.lines[0].pv[0] || !Number.isFinite(before.lines[0].cp) || !Number.isFinite(after.lines[0].cp)) return null;
+  // 多线搜索持续加深时，回退到两边都曾达到的相近深度快照，避免点评一直消失。
+  let b = before.lines[0];
+  let a = after.lines[0];
+  if (!before.terminal && !after.terminal && Math.abs(b.depth - a.depth) > 4) {
+    const snapshots = (rec: EvalRec): Line[] => [rec.lines[0], ...rec.hist.map(h => ({ multipv: 1, depth: h.d, cp: h.cp, mate: h.mate, pv: [h.best] }))].filter(l => l.depth >= 8);
+    const pairs = snapshots(before).flatMap(x => snapshots(after).filter(y => Math.abs(x.depth - y.depth) <= 4).map(y => [x, y] as const));
+    pairs.sort((x, y) => Math.min(y[0].depth, y[1].depth) - Math.min(x[0].depth, x[1].depth) || Math.abs(x[0].depth - x[1].depth) - Math.abs(y[0].depth - y[1].depth));
+    if (!pairs.length) return null;
+    [b, a] = pairs[0];
+  }
+  if (!b.pv[0] || !Number.isFinite(b.cp) || !Number.isFinite(a.cp)) return null;
   const sign = mover === "w" ? 1 : -1;
-  const b = before.lines[0];
-  const a = after.lines[0];
   const best = b.pv[0];
   const wpBefore = winPct(sign * b.cp);
   const wpAfter = winPct(sign * a.cp);
@@ -92,13 +100,13 @@ export function classifyPly(
   let cls: Cls;
   if (uci === best) {
     const second = before.lines[1];
-    cls = second && second.depth >= 8 && Math.abs(second.depth - b.depth) <= 2 && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
+    cls = second && b === before.lines[0] && second.depth >= 8 && Math.abs(second.depth - b.depth) <= 2 && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
   } else if (loss < 2) cls = "good";
   else if (loss < 5) cls = "ok";
   else if (loss < 10) cls = "inacc";
   else if (loss < 20) cls = "mistake";
   else cls = "blunder";
-  return { cls, loss, bestUci: best, bestSan: pvToSan(fenBefore, [best], 1).replace(/^\d+[.…]+\s*/, ""), wpBefore, wpAfter };
+  return { cls, loss, bestUci: best, bestSan: pvToSan(fenBefore, [best], 1).replace(/^\d+[.…]+\s*/, ""), wpBefore, wpAfter, depthBefore: b.depth, depthAfter: a.depth };
 }
 
 export const moveAccuracy = (loss: number) => Math.max(0, Math.min(100, 103.1668 * Math.exp(-0.04354 * loss) - 3.1669));
