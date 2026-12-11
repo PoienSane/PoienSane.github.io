@@ -1,0 +1,965 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Chess } from "chess.js";
+import Board, { PieceImg, type Arrow } from "./components/Board";
+import AnalysisPanel from "./components/AnalysisPanel";
+import MovesPanel from "./components/MovesPanel";
+import SettingsPanel from "./components/SettingsPanel";
+import EditorModal from "./components/EditorModal";
+import { EvalBar } from "./components/widgets";
+import { getEngines, type InfoLine, type SearchHandle } from "./engine/uci";
+import type { Color, EvalRec, Line, Ply, Settings } from "./lib/types";
+import {
+  START_FEN,
+  fenKey,
+  fenToPieces,
+  gameStatus,
+  isPromotionMove,
+  materialInfo,
+  replay,
+  sqToIdx,
+  tryMove,
+  tryUci,
+  turnOf,
+  COLOR_ZH,
+  validateFenStrict,
+} from "./lib/chessutil";
+import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL } from "./lib/config";
+import { classifyPly, evalWords, scoreStr, winPct, CLS_META, type PlyReview } from "./lib/analysis";
+import { planThink, type ThinkPlan } from "./lib/humanlike";
+import { openingName } from "./lib/openings";
+import { playSound } from "./lib/sound";
+
+type Human = Color | "both";
+const opp = (c: Color): Color => (c === "w" ? "b" : "w");
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+function loadSettings(): Settings {
+  try {
+    const raw = localStorage.getItem("chess-sf-settings-v1");
+    if (raw) {
+      const saved = JSON.parse(raw) as Partial<Settings>;
+      const s = { ...DEFAULT_SETTINGS, ...saved };
+      if (!Number.isInteger(s.level) || s.level < 0 || s.level >= LEVELS.length) s.level = DEFAULT_SETTINGS.level;
+      if (!Number.isInteger(s.analysisLevel) || s.analysisLevel < 0 || s.analysisLevel >= ANALYSIS_LEVELS.length) s.analysisLevel = DEFAULT_SETTINGS.analysisLevel;
+      if (![0, 1, 2].includes(s.pace)) s.pace = DEFAULT_SETTINGS.pace;
+      if (!["w", "b", "r", "both"].includes(s.side)) s.side = DEFAULT_SETTINGS.side;
+      if (!Number.isFinite(s.depthCap) || s.depthCap < 1 || s.depthCap > 99) s.depthCap = DEFAULT_SETTINGS.depthCap;
+      if (!Number.isFinite(s.reviewDepth) || s.reviewDepth < 1 || s.reviewDepth > 99) s.reviewDepth = DEFAULT_SETTINGS.reviewDepth;
+      if (!Number.isFinite(s.fixedMs) || s.fixedMs < 100 || s.fixedMs > 120000) s.fixedMs = DEFAULT_SETTINGS.fixedMs;
+      return s;
+    }
+  } catch {
+    /* ignore */
+  }
+  return DEFAULT_SETTINGS;
+}
+
+function terminalRec(fen: string): EvalRec | null {
+  try {
+    const c = new Chess(fen);
+    let text = "";
+    let cp = 0;
+    let mate: number | undefined;
+    if (c.isCheckmate()) {
+      const loser = c.turn();
+      cp = loser === "w" ? -10000 : 10000;
+      mate = 0;
+      text = `将杀，${COLOR_ZH[opp(loser)]}获胜`;
+    } else if (c.isStalemate()) text = "逼和：行棋方无子可动，和棋";
+    else if (c.isInsufficientMaterial()) text = "子力不足，无法将杀，和棋";
+    else return null;
+    const line: Line = { multipv: 1, cp, mate, pv: [], depth: 99 };
+    return { fen, depth: 99, seldepth: 0, nodes: 0, nps: 0, time: 0, lines: [line], hist: [], terminal: text };
+  } catch {
+    return null;
+  }
+}
+
+export default function App() {
+  const [settings, setSettings] = useState<Settings>(loadSettings);
+  const sRef = useRef(settings);
+  sRef.current = settings;
+  const set = useCallback((p: Partial<Settings>) => setSettings((s) => ({ ...s, ...p })), []);
+  useEffect(() => {
+    try {
+      localStorage.setItem("chess-sf-settings-v1", JSON.stringify(settings));
+    } catch {
+      /* ignore */
+    }
+  }, [settings]);
+
+  const [startFen, setStartFen] = useState(START_FEN);
+  const [plies, setPlies] = useState<Ply[]>([]);
+  const [redo, setRedo] = useState<Ply[]>([]);
+  const [view, setView] = useState<number | null>(null);
+  const [humanColor, setHumanColor] = useState<Human>(() => {
+    const s = loadSettings().side;
+    return s === "r" ? (Math.random() < 0.5 ? "w" : "b") : s;
+  });
+  const [forced, setForced] = useState<{ text: string; winner: Color | "draw" } | null>(null);
+  const [tab, setTab] = useState<"analysis" | "moves" | "settings">("analysis");
+  const [editor, setEditor] = useState(false);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [promo, setPromo] = useState<{ from: string; to: string } | null>(null);
+  const [hint, setHint] = useState<string | null>(null);
+  const [thinking, setThinking] = useState<null | { start: number; plan?: ThinkPlan }>(null);
+  const [nowT, setNowT] = useState(0);
+  const [engineReady, setEngineReady] = useState(false);
+  const [engineErr, setEngineErr] = useState<string | null>(null);
+  const [toast, setToast] = useState<string | null>(null);
+  const [running, setRunning] = useState(false);
+  const [reviewing, setReviewing] = useState<null | { done: number; total: number }>(null);
+  const [tick, setTick] = useState(0);
+  const [kick, setKick] = useState(0);
+
+  const evalsRef = useRef<Map<string, EvalRec>>(new Map());
+  const tickTimer = useRef<number | null>(null);
+  const turnStart = useRef(performance.now());
+  const reviewToken = useRef(0);
+  const reviewHandle = useRef<SearchHandle | null>(null);
+
+  const scheduleTick = () => {
+    if (tickTimer.current) return;
+    tickTimer.current = window.setTimeout(() => {
+      tickTimer.current = null;
+      setTick((t) => t + 1);
+    }, 120);
+  };
+
+  const showToast = (m: string) => {
+    setToast(m);
+    window.setTimeout(() => setToast((cur) => (cur === m ? null : cur)), 2600);
+  };
+
+  // —— 引擎加载 ——
+  useEffect(() => {
+    const { player, analyzer } = getEngines();
+    let dead = false;
+    const to = window.setTimeout(() => {
+      if (!dead) setEngineErr((cur) => cur ?? "timeout");
+    }, 30000);
+    Promise.all([player.ready, analyzer.ready])
+      .then(() => { clearTimeout(to); if (!dead) { setEngineReady(true); setEngineErr(null); } })
+      .catch((e) => { clearTimeout(to); if (!dead) setEngineErr(String(e)); });
+    return () => {
+      dead = true;
+      clearTimeout(to);
+    };
+  }, []);
+  useEffect(() => {
+    if (engineReady) setEngineErr(null);
+  }, [engineReady]);
+
+  // —— 派生状态 ——
+  const chess = useMemo(() => replay(startFen, plies), [startFen, plies]);
+  const fens = useMemo(() => [startFen, ...plies.map((p) => p.fenAfter)], [startFen, plies]);
+  const status = useMemo(() => gameStatus(chess), [chess]);
+  const over = status.over || !!forced;
+  const result = forced ?? (status.over ? { text: status.text, winner: status.winner! } : null);
+  const turn = chess.turn();
+  const viewIdx = view ?? plies.length;
+  const live = view === null;
+  const viewFen = fens[Math.min(viewIdx, fens.length - 1)];
+  const liveFen = fens[fens.length - 1];
+  const humanTurn = humanColor === "both" || turn === humanColor;
+  const canPlay = live && !over && humanTurn && !editor;
+  const bottom: Color = humanColor === "both" ? (settings.userOnTop ? "b" : "w") : settings.userOnTop ? opp(humanColor) : humanColor;
+  const pieces = useMemo(() => fenToPieces(viewFen), [viewFen]);
+  const viewChess = useMemo(() => new Chess(viewFen), [viewFen]);
+  const lastPly = viewIdx > 0 ? plies[viewIdx - 1] : null;
+  const checkSq = useMemo(() => {
+    if (!viewChess.isCheck()) return null;
+    const t = viewChess.turn();
+    const i = pieces.findIndex((p) => p && p.type === "k" && p.color === t);
+    return i >= 0 ? "abcdefgh"[i % 8] + (Math.floor(i / 8) + 1) : null;
+  }, [viewChess, pieces]);
+  const targets = useMemo(() => {
+    if (!selected || !canPlay) return [];
+    try {
+      return viewChess.moves({ square: selected as never, verbose: true }).map((m) => ({ sq: m.to, capture: !!m.captured }));
+    } catch {
+      return [];
+    }
+  }, [selected, canPlay, viewChess]);
+
+  const recOf = (fen: string): EvalRec | undefined => evalsRef.current.get(fenKey(fen));
+  const viewRec = recOf(viewFen);
+  void tick;
+
+  // 回合开始计时（用于记录你的用时）
+  useEffect(() => {
+    turnStart.current = performance.now();
+  }, [plies.length, startFen]);
+
+  // —— 落子 ——
+  const commitPly = useCallback((p: Ply, byHuman: boolean) => {
+    setPlies((prev) => [...prev, p]);
+    setRedo([]);
+    setSelected(null);
+    setHint(null);
+    setPromo(null);
+    if (byHuman) setView(null);
+    if (sRef.current.sound) {
+      const chk = p.san.includes("#") || p.san.includes("+");
+      playSound(p.san.includes("#") ? "end" : chk ? "check" : p.captured ? "capture" : "move");
+    }
+  }, []);
+
+  const doHumanMove = (from: string, to: string, promotion?: string) => {
+    const p = tryMove(viewFen, from, to, promotion);
+    if (!p) {
+      setSelected(null);
+      return;
+    }
+    p.by = "human";
+    p.ms = performance.now() - turnStart.current;
+    commitPly(p, true);
+  };
+
+  const attemptMove = (from: string, to: string) => {
+    if (!canPlay) return;
+    if (isPromotionMove(viewFen, from, to)) {
+      if (settings.autoQueen) doHumanMove(from, to, "q");
+      else setPromo({ from, to });
+      return;
+    }
+    doHumanMove(from, to);
+  };
+
+  const onSquareClick = (sq: string) => {
+    if (!canPlay) {
+      setSelected(null);
+      return;
+    }
+    if (selected && targets.some((t) => t.sq === sq)) {
+      attemptMove(selected, sq);
+      return;
+    }
+    const pc = pieces[sqToIdx(sq)];
+    if (pc && pc.color === turn) setSelected(selected === sq ? null : sq);
+    else setSelected(null);
+  };
+
+  // —— 引擎走棋 ——
+  useEffect(() => {
+    if (!engineReady || over || editor || humanColor === "both" || turn === humanColor) return;
+    let cancelled = false;
+    let handle: SearchHandle | undefined;
+    const { player } = getEngines();
+    const fen = liveFen;
+    const t0 = performance.now();
+    const s = sRef.current;
+    (async () => {
+      setThinking({ start: t0 });
+      let plan: ThinkPlan | undefined;
+      let searchMs = s.fixedMs;
+      if (s.humanLike) {
+        if (plies.length >= 6) {
+          const key = fenKey(fen);
+          for (let i = 0; i < 14 && !cancelled; i++) {
+            const r = evalsRef.current.get(key);
+            if (r && r.depth >= 12 && r.lines.length >= 2) break;
+            await sleep(100);
+          }
+        }
+        if (cancelled) return;
+        const rec = evalsRef.current.get(fenKey(fen));
+        const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
+        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN);
+        setThinking({ start: t0, plan });
+        searchMs = Math.max(250, plan.searchMs - (performance.now() - t0));
+      }
+      handle = player.search({
+        fen: startFen,
+        moves: plies.map((p) => p.uci),
+        movetime: searchMs,
+        options: LEVELS[s.level].opts,
+      });
+      const res = await handle.promise;
+      if (cancelled) return;
+      if (!res.best) {
+        setThinking(null);
+        return;
+      }
+      if (plan) {
+        const remain = plan.ms - (performance.now() - t0);
+        if (remain > 0) await sleep(remain);
+        if (cancelled) return;
+      }
+      const p = tryUci(fen, res.best);
+      if (!p) {
+        setThinking(null);
+        return;
+      }
+      p.by = "engine";
+      p.ms = performance.now() - t0;
+      p.note = plan?.reason;
+      setThinking(null);
+      commitPly(p, false);
+    })().catch((err) => { if (!cancelled) { setThinking(null); setEngineErr(String(err)); } });
+    return () => {
+      cancelled = true;
+      handle?.stop();
+      setThinking(null);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [engineReady, over, editor, humanColor, chess, kick]);
+
+  useEffect(() => {
+    if (!thinking) return;
+    const id = window.setInterval(() => setNowT(performance.now()), 100);
+    return () => clearInterval(id);
+  }, [thinking]);
+
+  // —— 分析数据入库 ——
+  const ingest = useCallback((fen: string, info: InfoLine) => {
+    const key = fenKey(fen);
+    const sign = turnOf(fen) === "w" ? 1 : -1;
+    const old = evalsRef.current.get(key);
+    const rec: EvalRec = old
+      ? { ...old, lines: [...old.lines], hist: [...old.hist] }
+      : { fen, depth: 0, seldepth: 0, nodes: 0, nps: 0, time: 0, lines: [], hist: [] };
+    if (info.pv.length === 0) return;
+    const mateW = info.mate !== undefined ? sign * info.mate : undefined;
+    const cp = info.mate !== undefined ? sign * (info.mate > 0 ? 1 : -1) * (10000 - Math.abs(info.mate) * 10) : sign * (info.cp ?? 0);
+    const wdl: [number, number, number] | undefined = info.wdl ? (sign === 1 ? info.wdl : [info.wdl[2], info.wdl[1], info.wdl[0]]) : undefined;
+    const line: Line = { multipv: info.multipv, cp, mate: mateW, pv: info.pv, wdl, depth: info.depth };
+    const idx = rec.lines.findIndex((l) => l.multipv === info.multipv);
+    if (idx >= 0) {
+      if (rec.lines[idx].depth > info.depth) return;
+      rec.lines[idx] = line;
+    } else {
+      rec.lines.push(line);
+      rec.lines.sort((a, b) => a.multipv - b.multipv);
+    }
+    if (info.multipv === 1) {
+      rec.depth = Math.max(rec.depth, info.depth);
+      rec.seldepth = info.seldepth;
+      rec.nodes = info.nodes;
+      rec.nps = info.nps;
+      rec.time = info.time;
+      rec.hashfull = info.hashfull;
+      const lastH = rec.hist[rec.hist.length - 1];
+      if (!lastH || info.depth > lastH.d) rec.hist.push({ d: info.depth, best: info.pv[0], cp });
+      else if (info.depth === lastH.d) rec.hist[rec.hist.length - 1] = { d: info.depth, best: info.pv[0], cp };
+    }
+    evalsRef.current.set(key, rec);
+    scheduleTick();
+  }, []);
+
+  // —— 实时分析当前查看的局面 ——
+  const mpv = ANALYSIS_LEVELS[settings.analysisLevel].multipv;
+  useEffect(() => {
+    if (!engineReady || reviewing) return;
+    const fen = viewFen;
+    const term = terminalRec(fen);
+    if (term) {
+      evalsRef.current.set(fenKey(fen), term);
+      scheduleTick();
+      setRunning(false);
+      return;
+    }
+    let legal = 0;
+    try {
+      legal = new Chess(fen).moves().length;
+    } catch {
+      return;
+    }
+    if (legal === 0) return;
+    const cap = settings.depthCap;
+    const existing = evalsRef.current.get(fenKey(fen));
+    if (existing && existing.depth >= cap && existing.lines.length >= Math.min(mpv, legal)) {
+      setRunning(false);
+      return;
+    }
+    const { analyzer } = getEngines();
+    let stale = false;
+    setRunning(true);
+    const h = analyzer.search({ fen, multipv: mpv, depth: cap >= 99 ? undefined : cap }, (i) => { if (!stale) ingest(fen, i); });
+    h.promise.then(() => {
+      if (!stale) setRunning(false);
+    }).catch((err) => { if (!stale) { setRunning(false); setEngineErr(String(err)); } });
+    return () => {
+      stale = true;
+      h.stop();
+    };
+  }, [engineReady, viewFen, settings.depthCap, mpv, reviewing, ingest]);
+
+  // —— 全盘复盘 ——
+  const cancelReview = useCallback(() => {
+    reviewToken.current++;
+    reviewHandle.current?.stop();
+    setReviewing(null);
+  }, []);
+
+  const runReview = async () => {
+    if (!engineReady) return;
+    const token = ++reviewToken.current;
+    const fs = [...fens];
+    const depth = sRef.current.reviewDepth;
+    const { analyzer } = getEngines();
+    setReviewing({ done: 0, total: fs.length });
+    for (let i = 0; i < fs.length; i++) {
+      if (reviewToken.current !== token) return;
+      const fen = fs[i];
+      const key = fenKey(fen);
+      const term = terminalRec(fen);
+      if (term) evalsRef.current.set(key, term);
+      else {
+        const rec = evalsRef.current.get(key);
+        let legal = 1;
+        try {
+          legal = new Chess(fen).moves().length;
+        } catch {
+          /* ignore */
+        }
+        if (legal > 0 && !(rec && rec.depth >= depth && rec.lines.length >= Math.min(2, legal))) {
+          const h = analyzer.search({ fen, multipv: 2, depth }, (inf) => ingest(fen, inf));
+          reviewHandle.current = h;
+          await h.promise;
+        }
+      }
+      if (reviewToken.current !== token) return;
+      setReviewing({ done: i + 1, total: fs.length });
+      scheduleTick();
+    }
+    if (reviewToken.current === token) setReviewing(null);
+  };
+
+  // —— 点评数据 ——
+  const reviews: (PlyReview | null)[] = useMemo(
+    () => plies.map((p, i) => classifyPly(recOf(fens[i]), recOf(fens[i + 1]), p.color, p.uci, fens[i])),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [plies, fens, tick]
+  );
+  const points = useMemo(
+    () =>
+      fens.map((f) => {
+        const r = recOf(f);
+        return r && r.lines[0] ? winPct(r.lines[0].cp) : null;
+      }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [fens, tick]
+  );
+
+  // —— 操作 ——
+  const resetCommon = () => {
+    cancelReview();
+    setSelected(null);
+    setPromo(null);
+    setHint(null);
+    setView(null);
+    setForced(null);
+    setRedo([]);
+    setThinking(null);
+  };
+
+  const newGame = (fen = START_FEN, side: Settings["side"] = settings.side) => {
+    resetCommon();
+    setStartFen(fen);
+    setPlies([]);
+    setHumanColor(side === "r" ? (Math.random() < 0.5 ? "w" : "b") : side);
+    setKick((k) => k + 1);
+    setTab("analysis");
+  };
+
+  const undoCount = useMemo(() => {
+    if (plies.length === 0) return 0;
+    for (let n = 1; n <= plies.length; n++) {
+      const t = turnOf(fens[plies.length - n]);
+      if (humanColor === "both" || t === humanColor) return n;
+    }
+    return 0;
+  }, [plies, fens, humanColor]);
+
+  const undo = () => {
+    if (!undoCount) return;
+    cancelReview();
+    const removed = plies.slice(plies.length - undoCount);
+    setPlies(plies.slice(0, plies.length - undoCount));
+    setRedo((r) => [...removed, ...r]);
+    setForced(null);
+    setView(null);
+    setSelected(null);
+    setPromo(null);
+    setHint(null);
+    setKick((k) => k + 1);
+  };
+
+  const redoMove = () => {
+    if (!redo.length) return;
+    const take: Ply[] = [];
+    let len = plies.length;
+    for (const p of redo) {
+      take.push(p);
+      len++;
+      const fen = p.fenAfter;
+      if (humanColor === "both" || turnOf(fen) === humanColor) break;
+    }
+    setPlies([...plies, ...take]);
+    setRedo(redo.slice(take.length));
+    setView(null);
+    setSelected(null);
+    setHint(null);
+  };
+
+  const flip = () => set({ userOnTop: !settings.userOnTop });
+
+  const resign = () => {
+    if (over) return;
+    const loser: Color = humanColor === "both" ? turn : humanColor;
+    setForced({ text: `${COLOR_ZH[loser]}认输，${COLOR_ZH[opp(loser)]}获胜`, winner: opp(loser) });
+    cancelThinkingOnly();
+  };
+  const cancelThinkingOnly = () => setThinking(null);
+
+  const offerDraw = () => {
+    if (over || humanColor === "both") return;
+    const rec = recOf(liveFen);
+    const eng = opp(humanColor);
+    if (!rec || !rec.lines[0] || rec.depth < 10) {
+      showToast("引擎还在评估局面，请稍后再提和");
+      return;
+    }
+    const engCp = (eng === "w" ? 1 : -1) * rec.lines[0].cp;
+    const thr = 20 + (8 - settings.level) * 25;
+    if (engCp <= thr && plies.length >= 16) {
+      setForced({ text: "引擎接受了和棋提议 — 和棋", winner: "draw" });
+      showToast("引擎接受和棋");
+    } else if (plies.length < 16) showToast("引擎认为对局才刚开始，拒绝和棋");
+    else showToast("引擎认为自己更优，拒绝和棋");
+  };
+
+  const showHint = () => {
+    if (!canPlay) return;
+    setHint(fenKey(liveFen));
+    if (!viewRec) showToast("引擎正在分析，请稍候…");
+  };
+
+  const goto = (i: number) => {
+    setView(i >= plies.length ? null : Math.max(0, i));
+    setSelected(null);
+    setPromo(null);
+    setHint(null);
+  };
+
+  const swapSides = () => {
+    if (humanColor === "both") {
+      showToast("当前为双方都由你操作的模式");
+      return;
+    }
+    setHumanColor(opp(humanColor));
+    setSelected(null);
+    setKick((k) => k + 1);
+  };
+
+  const applyEditor = (fen: string, side: Settings["side"]) => {
+    if (plies.length && !confirm("应用新局面会清除当前棋谱，确定继续？")) return;
+    setEditor(false);
+    set({ side });
+    newGame(fen, side);
+  };
+
+  // 键盘
+  useEffect(() => {
+    const h = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement;
+      if (editor || t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA") return;
+      if (e.key === "ArrowLeft") goto(Math.max(0, viewIdx - 1));
+      else if (e.key === "ArrowRight") goto(Math.min(plies.length, viewIdx + 1));
+      else if (e.key === "Home") goto(0);
+      else if (e.key === "End") goto(plies.length);
+    };
+    window.addEventListener("keydown", h);
+    return () => window.removeEventListener("keydown", h);
+  });
+
+  // —— 箭头 ——
+  const arrows: Arrow[] = useMemo(() => {
+    const out: Arrow[] = [];
+    if (!viewRec || viewRec.terminal) return out;
+    const showAnalysis = settings.arrows && settings.analysisLevel >= 1 && (!live || humanTurn || over);
+    const showHint = hint !== null && hint === fenKey(viewFen) && live;
+    if (!showAnalysis && !showHint) return out;
+    const n = showAnalysis ? (settings.analysisLevel === 1 ? 1 : settings.analysisLevel >= 4 ? 4 : 3) : 1;
+    const colors = ["#22c55e", "#3b82f6", "#f59e0b", "#a855f7"];
+    viewRec.lines.slice(0, n).forEach((l, i) => {
+      const u = l.pv[0];
+      if (!u) return;
+      out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.85 : 0.55, width: i === 0 ? 0.18 : 0.13 });
+    });
+    return out;
+  }, [viewRec, settings.arrows, settings.analysisLevel, live, humanTurn, over, hint, viewFen]);
+
+  const mat = useMemo(() => materialInfo(pieces), [pieces]);
+  const opening = useMemo(
+    () => (startFen === START_FEN ? openingName(plies.slice(0, 24).map((p) => p.san)) : null),
+    [startFen, plies]
+  );
+  const openingView = useMemo(
+    () => (startFen === START_FEN ? openingName(plies.slice(0, viewIdx).map((p) => p.san)) : null),
+    [startFen, plies, viewIdx]
+  );
+
+  // —— 渲染辅助 ——
+  const evalLabel = viewRec?.lines[0]
+    ? viewRec.lines[0].mate !== undefined
+      ? viewRec.lines[0].mate === 0
+        ? "#"
+        : (viewRec.lines[0].mate > 0 ? "#" : "-#") + Math.abs(viewRec.lines[0].mate)
+      : scoreStr(viewRec.lines[0])
+    : "";
+
+  const elapsed = thinking ? Math.max(0, (nowT || performance.now()) - thinking.start) : 0;
+
+  const PlayerBar = ({ color }: { color: Color }) => {
+    const isHuman = humanColor === "both" || humanColor === color;
+    const lost = color === "w" ? mat.lostB : mat.lostW; // 该方吃掉的对方棋子
+    const diff = color === "w" ? mat.wVal - mat.bVal : mat.bVal - mat.wVal;
+    const engineThinking = !isHuman && thinking && !over;
+    const lv = LEVELS[settings.level];
+    return (
+      <div className="flex h-10 items-center justify-between gap-2 px-1">
+        <div className="flex min-w-0 items-center gap-2">
+          <div className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-lg ${color === "w" ? "bg-zinc-100 text-zinc-800" : "bg-zinc-800 text-zinc-100 ring-1 ring-white/20"}`}>
+            {isHuman ? "○" : "◇"}
+          </div>
+          <div className="min-w-0">
+            <div className="flex items-center gap-1.5 truncate text-sm font-semibold text-zinc-100">
+              {humanColor === "both" ? COLOR_ZH[color] : isHuman ? "你" : "Stockfish 19 Lite"}
+              {humanColor !== "both" && <span className="text-xs font-normal text-zinc-500">{COLOR_ZH[color]}</span>}
+              {!isHuman && (
+                <span className="rounded bg-emerald-500/15 px-1.5 py-0.5 text-[10px] font-medium text-emerald-300">
+                  {lv.name} {lv.elo}
+                </span>
+              )}
+              {engineThinking && <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-amber-400" />}
+            </div>
+            <div className="flex h-4 items-center">
+              {lost.map((t, i) => (
+                <PieceImg key={i} piece={{ type: t, color: opp(color) }} className="-mr-1.5 h-4 w-4" />
+              ))}
+              {diff > 0 && <span className="ml-2.5 text-xs text-zinc-400">+{diff}</span>}
+            </div>
+          </div>
+        </div>
+        {turn === color && !over && <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-zinc-300">走棋方</span>}
+      </div>
+    );
+  };
+
+  // 状态栏
+  let statusNode: React.ReactNode;
+  if (engineErr) {
+    statusNode = (
+      <span className="text-red-300">
+        ⚠ 引擎加载失败（{engineErr === "timeout" ? "超时" : engineErr}）。请使用最新版 Chrome / Edge / Safari / Firefox 刷新重试。
+      </span>
+    );
+  } else if (!engineReady) {
+    statusNode = <span className="text-amber-300">正在载入 Stockfish 19 Lite 引擎（NNUE，约 2MB）…</span>;
+  } else if (over) {
+    statusNode = <span className="font-semibold text-amber-300">{result?.text}</span>;
+  } else if (!live) {
+    statusNode = (
+      <span className="text-sky-300">
+        正在查看第 {viewIdx} 手后的局面 —{" "}
+        <button className="underline" onClick={() => goto(plies.length)}>
+          回到当前
+        </button>
+      </span>
+    );
+  } else if (humanTurn) {
+    statusNode = (
+      <span className="text-emerald-300">
+        {humanColor === "both" ? `轮到${COLOR_ZH[turn]}走棋` : "轮到你走棋"}
+        {chess.isCheck() && <b className="ml-2 text-red-400">将军！</b>}
+      </span>
+    );
+  } else {
+    statusNode = (
+      <span className="text-amber-200">
+        引擎思考中 <span className="font-mono">{(elapsed / 1000).toFixed(1)}s</span>
+        {thinking?.plan && <span className="ml-2 text-zinc-400">— {thinking.plan.reason}</span>}
+      </span>
+    );
+  }
+
+  const analysisLast = lastPly
+    ? { san: lastPly.san, color: lastPly.color, rev: reviews[viewIdx - 1] ?? null, byHuman: lastPly.by === "human" }
+    : null;
+
+  const words = evalWords(viewRec?.lines[0]);
+  const copyText = async (text: string, label: string) => {
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error("clipboard unavailable");
+      await navigator.clipboard.writeText(text);
+      showToast(`已复制${label}`);
+    } catch { showToast(`复制失败，请检查浏览器权限或使用安全连接`); }
+  };
+  const makePgn = () => {
+    const c = replay(startFen, plies);
+    c.setHeader("Event", "Chess workspace");
+    c.setHeader("White", humanColor === "both" ? "Human" : humanColor === "w" ? "Human" : "Stockfish 19 lite");
+    c.setHeader("Black", humanColor === "both" ? "Human" : humanColor === "b" ? "Human" : "Stockfish 19 lite");
+    if (result) c.setHeader("Result", result.winner === "draw" ? "1/2-1/2" : result.winner === "w" ? "1-0" : "0-1");
+    return c.pgn();
+  };
+  const importPgn = () => {
+    const input = window.prompt("粘贴 PGN 棋谱（仅导入主变例）：");
+    if (!input?.trim()) return;
+    try {
+      const parsed = new Chess(); parsed.loadPgn(input.trim());
+      const moves = parsed.history({ verbose: true });
+      const fen = moves[0]?.before ?? parsed.fen();
+      const records: Ply[] = moves.map(m => ({ san: m.san, uci: m.from + m.to + (m.promotion ?? ""), from: m.from, to: m.to, promotion: m.promotion, fenAfter: m.after, color: m.color, piece: m.piece, captured: m.captured, by: "human" }));
+      if (plies.length && !confirm("导入棋谱会替换当前对局，确定继续？")) return;
+      resetCommon(); setStartFen(fen); setPlies(records); setHumanColor("both"); setKick(k => k + 1); setTab("moves");
+      showToast(`已导入 ${records.length} 手；双方手动操作`);
+    } catch { showToast("棋谱无效，请检查 PGN 内容"); }
+  };
+  const downloadPgn = () => {
+    const url = URL.createObjectURL(new Blob([makePgn()], { type: "application/x-chess-pgn;charset=utf-8" }));
+    const a = document.createElement("a"); a.href = url; a.download = "chess-game.pgn"; a.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  return (
+    <div className="chess-app min-h-screen text-zinc-100">
+      <header className="chess-header">
+        <div className="chess-header-inner">
+          <a href="/" className="home-link" aria-label="返回站点导航">← <span>站点导航</span></a>
+          <div className="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="5" y="5" width="22" height="22" rx="6"/><path d="M9 22h14M11 19h10l-2-4 2-5-5 3-4-3 1 5-2 4Z"/><circle cx="16" cy="16" r="1.3"/></svg></div>
+          <div className="brand-text"><h1>棋弈大师 <span>CHESS STUDIO</span></h1><p>你的国际象棋工作台</p></div>
+          <div className="engine-badge"><span className={engineReady && !engineErr ? "engine-dot ready" : "engine-dot"}/>{engineErr ? "引擎异常" : engineReady ? "引擎已就绪" : "引擎载入中"}</div>
+        </div>
+      </header>
+      <main className="chess-layout mx-auto grid max-w-[1280px] gap-5 p-3 sm:p-4 lg:grid-cols-[minmax(0,680px)_minmax(0,1fr)]">
+        {/* 左：棋盘 */}
+        <section className="board-workspace min-w-0">
+          <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span>◇ &nbsp; 本地运行</span></div>
+          <div className="mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
+
+          <PlayerBar color={opp(bottom)} />
+          <div className="flex items-stretch gap-2">
+            {settings.analysisLevel >= 1 && (
+              <EvalBar cp={viewRec?.lines[0]?.cp} mate={viewRec?.lines[0]?.mate} bottom={bottom} label={evalLabel} />
+            )}
+            <div className="min-w-0 flex-1">
+              <Board
+                pieces={pieces}
+                orientation={bottom}
+                lastMove={lastPly}
+                animate={!!lastPly && lastPly.by === "engine"}
+                animKey={viewIdx}
+                checkSq={checkSq}
+                selected={canPlay ? selected : null}
+                targets={settings.legal ? targets : []}
+                arrows={arrows}
+                canDrag={(sq) => canPlay && pieces[sqToIdx(sq)]?.color === turn}
+                onPickup={(sq) => setSelected(sq)}
+                onSquareClick={onSquareClick}
+                onDrop={(f, t) => {
+                  if (targets.some((x) => x.sq === t)) attemptMove(f, t);
+                  else setSelected(null);
+                }}
+                showCoords={settings.coords}
+              >
+                {promo && (
+                  <div
+                    className="absolute inset-0 z-30 flex items-center justify-center bg-black/55"
+                    onPointerDown={(e) => e.stopPropagation()}
+                  >
+                    <div className="sf-pop rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/20">
+                      <div className="mb-2 text-center text-sm text-zinc-300">选择升变棋子</div>
+                      <div className="flex gap-2">
+                        {(["q", "r", "b", "n"] as const).map((t) => (
+                          <button
+                            key={t}
+                            className="h-16 w-16 rounded-xl bg-white/10 p-1 transition hover:bg-emerald-500/40"
+                            onClick={() => doHumanMove(promo.from, promo.to, t)}
+                          >
+                            <PieceImg piece={{ type: t, color: turn }} className="h-full w-full" />
+                          </button>
+                        ))}
+                      </div>
+                      <button className="mt-2 w-full text-xs text-zinc-400 hover:text-white" onClick={() => setPromo(null)}>
+                        取消
+                      </button>
+                    </div>
+                  </div>
+                )}
+                {over && live && result && (
+                  <div className="absolute inset-0 z-30 flex items-center justify-center bg-black/45" onPointerDown={(e) => e.stopPropagation()}>
+                    <div className="sf-pop mx-4 rounded-2xl bg-zinc-900/95 p-5 text-center shadow-2xl ring-1 ring-white/20">
+                      <div className="text-3xl">
+                        {result.winner === "draw" ? "＝" : "◇"}
+                      </div>
+                      <div className="mt-1 text-lg font-bold text-white">{result.text}</div>
+                      <div className="mt-3 flex flex-wrap justify-center gap-2">
+                        <button className="btn !bg-emerald-500 !text-white" onClick={() => newGame()}>
+                          再来一局
+                        </button>
+                        <button
+                          className="btn !bg-indigo-500/80 !text-white"
+                          onClick={() => {
+                            setTab("moves");
+                            runReview();
+                          }}
+                        >
+                          ◇ 复盘分析
+                        </button>
+                        {undoCount > 0 && (
+                          <button className="btn" onClick={undo}>
+                            悔棋
+                          </button>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                )}
+              </Board>
+            </div>
+          </div>
+          <PlayerBar color={bottom} />
+
+          {/* 控制按钮 */}
+          <div className="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-8">
+            <button className="btn" onClick={() => { if (!plies.length || confirm("开始新局会清除当前棋谱，确定继续？")) newGame(); }}>＋ 新局</button>
+            <button className="btn" onClick={undo} disabled={!undoCount}>↶ 悔棋</button>
+            <button className="btn" onClick={redoMove} disabled={!redo.length}>↷ 重做</button>
+            <button className="btn" onClick={flip}>⇅ 翻转</button>
+            <button className="btn" onClick={showHint} disabled={!canPlay}>◇ 提示</button>
+            <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both"}>＝ 求和</button>
+            <button className="btn" onClick={resign} disabled={over}>⚑ 认输</button>
+            <button className="btn" onClick={() => setEditor(true)}>⌗ 编辑</button>
+          </div>
+
+          <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-zinc-400">
+            <button
+              className="rounded bg-white/5 px-2 py-1 hover:bg-white/10"
+              onClick={() => {
+                void copyText(viewFen, "当前局面 FEN");
+              }}
+            >
+              ⧉ 复制 FEN
+            </button>
+            <button
+              className="rounded bg-white/5 px-2 py-1 hover:bg-white/10"
+              onClick={() => {
+                void copyText(makePgn(), "PGN");
+              }}
+            >
+              ⧉ 复制 PGN
+            </button>
+            <button
+              className="rounded bg-white/5 px-2 py-1 hover:bg-white/10"
+              onClick={() => {
+                const f = window.prompt("粘贴 FEN 以从该局面开始：");
+                if (f && f.trim()) {
+                  try {
+                    const problem = validateFenStrict(f.trim());
+                    if (problem) { showToast(problem); return; }
+                    newGame(new Chess(f.trim()).fen());
+                  } catch {
+                    showToast("FEN 无效");
+                  }
+                }
+              }}
+            >
+              ⌗ 输入 FEN
+            </button>
+            <button className="rounded bg-white/5 px-2 py-1 hover:bg-white/10" onClick={importPgn}>↥ 导入 PGN</button>
+            <button className="rounded bg-white/5 px-2 py-1 hover:bg-white/10" onClick={downloadPgn}>↓ 下载 PGN</button>
+            {openingView && <span className="rounded bg-indigo-500/15 px-2 py-1 text-indigo-200">◇ {openingView}</span>}
+            {settings.analysisLevel >= 1 && viewRec?.lines[0] && (
+              <span className="ml-auto rounded bg-white/5 px-2 py-1">
+                {scoreStr(viewRec.lines[0])} · {words.text}
+              </span>
+            )}
+          </div>
+          {lastPly && settings.analysisLevel >= 2 && reviews[viewIdx - 1] && lastPly.by === "human" && (
+            <div className={`mt-2 rounded-lg px-3 py-1.5 text-sm ring-1 ring-white/10 ${CLS_META[reviews[viewIdx - 1]!.cls].bg}`}>
+              你的 <b>{lastPly.san}</b>：
+              <span className={CLS_META[reviews[viewIdx - 1]!.cls].color}>
+                {CLS_META[reviews[viewIdx - 1]!.cls].sym} {CLS_META[reviews[viewIdx - 1]!.cls].zh}
+              </span>
+              {reviews[viewIdx - 1]!.bestSan && reviews[viewIdx - 1]!.cls !== "best" && reviews[viewIdx - 1]!.cls !== "great" && (
+                <span className="text-zinc-300">　（引擎首选 {reviews[viewIdx - 1]!.bestSan}）</span>
+              )}
+            </div>
+          )}
+        </section>
+
+        {/* 右：面板 */}
+        <section className="inspector min-w-0 self-start overflow-hidden rounded-2xl bg-zinc-900/70 ring-1 ring-white/10 backdrop-blur lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+          <div className="sticky top-0 z-10 grid grid-cols-3 gap-1 border-b border-white/10 bg-zinc-900/95 p-1.5 backdrop-blur">
+            {(
+              [
+                ["analysis", "◇ 局面分析"],
+                ["moves", "▤ 棋谱复盘"],
+                ["settings", "⚙ 偏好设置"],
+              ] as const
+            ).map(([k, l]) => (
+              <button
+                key={k}
+                onClick={() => setTab(k)}
+                className={`rounded-lg px-2 py-2 text-sm transition ${tab === k ? "bg-emerald-500 font-semibold text-white" : "text-zinc-300 hover:bg-white/10"}`}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+          {tab === "analysis" && (
+            <AnalysisPanel
+              level={settings.analysisLevel}
+              rec={viewRec}
+              fen={viewFen}
+              depthCap={settings.depthCap}
+              running={running}
+              last={analysisLast}
+              opening={openingView}
+              mat={mat}
+              gameOver={over && live}
+            />
+          )}
+          {tab === "moves" && (
+            <MovesPanel
+              startFen={startFen}
+              plies={plies}
+              view={viewIdx}
+              reviews={reviews}
+              points={points}
+              onSelect={goto}
+              onReview={runReview}
+              onCancelReview={cancelReview}
+              reviewing={reviewing}
+              opening={opening}
+              showMarks={true}
+            />
+          )}
+          {tab === "settings" && <SettingsPanel s={settings} set={set} onNewGame={() => { if (!plies.length || confirm("开始新局会清除当前棋谱，确定继续？")) newGame(); }} onSwapSides={swapSides} />}
+        </section>
+      </main>
+
+      <footer className="mx-auto max-w-[1280px] px-4 pb-6 pt-2 text-center text-[11px] text-zinc-600">
+        Stockfish 19 lite · chess.js · 计算在浏览器本地进行 · <a href="/chess/licenses.html" className="underline">开源许可与源码</a>
+      </footer>
+
+      {toast && (
+        <div className="sf-pop fixed bottom-5 left-1/2 z-[60] -translate-x-1/2 rounded-full bg-zinc-800 px-4 py-2 text-sm text-white shadow-xl ring-1 ring-white/20">
+          {toast}
+        </div>
+      )}
+
+      {editor && (
+        <EditorModal
+          initialFen={viewFen}
+          initialSide={settings.side}
+          onApply={applyEditor}
+          onClose={() => setEditor(false)}
+        />
+      )}
+    </div>
+  );
+}
