@@ -55,7 +55,18 @@ function loadSettings(): Settings {
   return DEFAULT_SETTINGS;
 }
 
+type Theme = "light" | "dark";
+function loadTheme(): Theme {
+  try {
+    const saved = localStorage.getItem("chess-theme-v1");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia?.("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  } catch { return "dark"; }
+}
+
 export default function App() {
+  const [theme, setTheme] = useState<Theme>(loadTheme);
+  useEffect(() => { try { localStorage.setItem("chess-theme-v1", theme); } catch { /* 可继续使用 */ } }, [theme]);
   const [settings, setSettings] = useState<Settings>(loadSettings);
   const sRef = useRef(settings);
   sRef.current = settings;
@@ -599,13 +610,13 @@ export default function App() {
     const engineThinking = !isHuman && thinking && !over;
     const lv = LEVELS[settings.level];
     return (
-      <div className="flex h-10 items-center justify-between gap-2 px-1">
+      <div className="playerbar flex items-center justify-between gap-2 px-1">
         <div className="flex min-w-0 items-center gap-2">
           <div className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-lg ${color === "w" ? "bg-zinc-100 text-zinc-800" : "bg-zinc-800 text-zinc-100 ring-1 ring-white/20"}`}>
             <Icon name={isHuman ? "user" : "engine"} />
           </div>
           <div className="min-w-0">
-            <div className="flex items-center gap-1.5 truncate text-sm font-semibold text-zinc-100">
+            <div className="player-name flex items-center gap-1.5 text-sm font-semibold text-zinc-100">
               {humanColor === "both" ? COLOR_ZH[color] : isHuman ? "你" : "Stockfish 19 Lite"}
               {humanColor !== "both" && <span className="text-xs font-normal text-zinc-500">{COLOR_ZH[color]}</span>}
               {!isHuman && (
@@ -615,7 +626,7 @@ export default function App() {
               )}
               {engineThinking && <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-amber-400" />}
             </div>
-            <div className="flex h-4 items-center">
+            <div className="captured-pieces flex items-center">
               {lost.map((t, i) => (
                 <PieceImg key={i} piece={{ type: t, color: opp(color) }} className="-mr-1.5 h-4 w-4" />
               ))}
@@ -709,20 +720,26 @@ export default function App() {
   };
 
   return (
-    <div className="chess-app min-h-screen text-zinc-100">
+    <div className="chess-app min-h-screen text-zinc-100" data-theme={theme}>
       <header className="chess-header">
         <div className="chess-header-inner">
           <a href="/" className="home-link" aria-label="返回站点导航"><Icon name="home" /><span>站点导航</span></a>
           <div className="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><rect x="5" y="5" width="22" height="22" rx="6"/><path d="M9 22h14M11 19h10l-2-4 2-5-5 3-4-3 1 5-2 4Z"/><circle cx="16" cy="16" r="1.3"/></svg></div>
           <div className="brand-text"><h1>棋弈大师 <span>CHESS STUDIO</span></h1><p>你的国际象棋工作台</p></div>
+          <div className="header-actions">
+            <div className="theme-switch" role="group" aria-label="主题模式">
+              <button type="button" aria-label="浅色模式" title="浅色模式" aria-pressed={theme === "light"} onClick={() => setTheme("light")}><Icon name="sun" /></button>
+              <button type="button" aria-label="深色模式" title="深色模式" aria-pressed={theme === "dark"} onClick={() => setTheme("dark")}><Icon name="moon" /></button>
+            </div>
           <div className="engine-badge"><span className={engineReady && !engineErr ? "engine-dot ready" : "engine-dot"}/>{engineErr ? "引擎异常" : engineReady ? "引擎已就绪" : "引擎载入中"}</div>
+          </div>
         </div>
       </header>
       <main className="chess-layout mx-auto grid max-w-[1280px] gap-5 p-3 sm:p-4 lg:grid-cols-[minmax(0,680px)_minmax(0,1fr)]">
         {/* 左：棋盘 */}
         <section className="board-workspace min-w-0">
           <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span><Icon name="engine" /> 本地运行</span></div>
-          <div className="mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
+          <div className="game-status mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
 
           <PlayerBar color={opp(bottom)} />
           <div className="flex items-stretch gap-2">
@@ -754,13 +771,13 @@ export default function App() {
                     className="absolute inset-0 z-30 flex items-center justify-center bg-black/55"
                     onPointerDown={(e) => e.stopPropagation()}
                   >
-                    <div className="sf-pop rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/20">
+                    <div className="promotion-card sf-pop rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/20">
                       <div className="mb-2 text-center text-sm text-zinc-300">选择升变棋子</div>
-                      <div className="flex gap-2">
+                      <div className="promotion-choices">
                         {(["q", "r", "b", "n"] as const).map((t) => (
                           <button
                             key={t}
-                            className="h-16 w-16 rounded-xl bg-white/10 p-1 transition hover:bg-emerald-500/40"
+                            className="promotion-choice rounded-xl bg-white/10 p-1 transition hover:bg-emerald-500/40"
                             onClick={() => doHumanMove(promo.from, promo.to, t)}
                           >
                             <PieceImg piece={{ type: t, color: turn }} className="h-full w-full" />
@@ -775,7 +792,7 @@ export default function App() {
                 )}
                 {over && live && result && (
                   <div className="absolute inset-0 z-30 flex items-center justify-center bg-black/45" onPointerDown={(e) => e.stopPropagation()}>
-                    <div className="sf-pop mx-4 rounded-2xl bg-zinc-900/95 p-5 text-center shadow-2xl ring-1 ring-white/20">
+                    <div className="game-result sf-pop mx-4 rounded-2xl bg-zinc-900/95 p-5 text-center shadow-2xl ring-1 ring-white/20">
                       <div className="text-3xl">
                         <Icon name={result.winner === "draw" ? "draw" : "flag"} className="result-icon" />
                       </div>
@@ -883,7 +900,7 @@ export default function App() {
         </section>
 
         {/* 右：面板 */}
-        <section className="inspector min-w-0 self-start overflow-hidden rounded-2xl bg-zinc-900/70 ring-1 ring-white/10 backdrop-blur lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+        <section className="inspector min-w-0 self-start rounded-2xl bg-zinc-900/70 ring-1 ring-white/10 backdrop-blur">
           <div className="sticky top-0 z-10 grid grid-cols-3 gap-1 border-b border-white/10 bg-zinc-900/95 p-1.5 backdrop-blur">
             {(
               [

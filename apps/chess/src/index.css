@@ -153,3 +153,116 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .file-upload { cursor: pointer; position: relative; overflow: hidden; }
 .file-upload:focus-within { outline: 2px solid #8bb8e7; outline-offset: 2px; }
 .file-upload input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+
+/* 自带字体用于整站和数字，避免等宽工具类退回系统字体。 */
+.chess-app, .chess-app button, .chess-app input, .chess-app select,
+.chess-app textarea, .chess-app .font-mono {
+  font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.chess-app { line-height: 1.34; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.header-actions .engine-badge { margin: 0; }
+.theme-switch { display: flex; gap: 2px; padding: 2px; border: 1px solid #343f4d; border-radius: 9px; background: #10161e; }
+.theme-switch button { display: grid; place-items: center; width: 29px; height: 27px; border-radius: 6px; color: #9eabba; }
+.theme-switch button[aria-pressed="true"] { color: #e8f0f8; background: #344152; }
+.theme-switch button:hover { color: #fff; }
+.playerbar { min-height: 40px; height: auto; padding-block: 3px; }
+.player-name { flex-wrap: wrap; overflow: visible; line-height: 1.3; }
+.captured-pieces { min-height: 0; flex-wrap: wrap; }
+.captured-pieces:empty { display: none; }
+.action-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.chess-app .btn { min-width: 0; white-space: normal; line-height: 1.25; text-align: center; }
+.file-action { line-height: 1.2; }
+.inspector .leading-relaxed { line-height: 1.38; }
+.inspector .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-block-start: 8px; }
+.inspector .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-block-start: 11px; }
+.inspector .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-block-start: 7px; }
+.summary-title, .graph-heading { flex-wrap: wrap; gap: 2px 8px; }
+.summary-title > span:last-child { white-space: nowrap; }
+.move-san { min-width: 0; overflow-wrap: anywhere; }
+.piece-tools { flex-wrap: wrap; }
+.promotion-card { max-width: calc(100% - 12px); padding: 12px; }
+.promotion-choices { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 6px; }
+.promotion-choice { width: clamp(36px, 11vw, 64px); aspect-ratio: 1; }
+.game-result { max-width: calc(100% - 16px); overflow-wrap: anywhere; }
+@media (min-width: 1200px) { .action-grid { grid-template-columns: repeat(8,minmax(0,1fr)); } }
+@media (max-width: 480px) {
+  .chess-header-inner { flex-wrap: wrap; gap: 6px 8px; }
+  .brand-text { flex: 1; }
+  .brand-text h1 { white-space: normal; }
+  .header-actions { gap: 5px; }
+  .header-actions .engine-badge { font-size: 10px; padding: 5px; }
+  .theme-switch button { width: 25px; height: 25px; }
+  .action-grid { gap: 4px; }
+  .inspector > div:first-child button { white-space: normal; line-height: 1.2; }
+}
+@media (max-width: 350px) {
+  .header-actions { width: 100%; justify-content: flex-end; }
+  .board-workspace { padding: 8px; }
+}
+
+/* 浅色纸面风格；棋盘、棋子、评估条和 WDL 本身保留语义颜色。 */
+.chess-app[data-theme="light"] { background: #eef1f5; color: #202b38; color-scheme: light; }
+.chess-app[data-theme="light"] .chess-header { background: rgba(255,255,255,.92); border-color: #d5dde6; }
+.chess-app[data-theme="light"] .home-link,
+.chess-app[data-theme="light"] .brand-text p { color: #586a7d; }
+.chess-app[data-theme="light"] .brand-text h1 { color: #1b2735; }
+.chess-app[data-theme="light"] .brand-text h1 span,
+.chess-app[data-theme="light"] .workspace-heading small { color: #65788c; }
+.chess-app[data-theme="light"] .brand-mark { background: #e7eef8; border-color: #bacce0; }
+.chess-app[data-theme="light"] .brand-mark svg { stroke: #3c658f; }
+.chess-app[data-theme="light"] .theme-switch { background: #e8edf3; border-color: #ced7e1; }
+.chess-app[data-theme="light"] .theme-switch button { color: #566a7d; }
+.chess-app[data-theme="light"] .theme-switch button[aria-pressed="true"] { background: #fff; color: #214c79; box-shadow: 0 1px 3px #172a3e26; }
+.chess-app[data-theme="light"] .engine-badge { color: #455c70; background: #f8fafc; border-color: #d4dde6; }
+.chess-app[data-theme="light"] .board-workspace,
+.chess-app[data-theme="light"] .inspector { background: #fff !important; border-color: #d5dde6; box-shadow: 0 6px 20px #273b5010 !important; }
+.chess-app[data-theme="light"] .inspector > div:first-child { background: #f3f6f9 !important; border-color: #d5dde6; }
+.chess-app[data-theme="light"] .inspector > div:first-child button { color: #4c5d6e; }
+.chess-app[data-theme="light"] .inspector > div:first-child button.bg-emerald-500 { background: #dce8f5 !important; border-color: #b9cfe3; color: #1e4b75; }
+.chess-app[data-theme="light"] .workspace-heading h2 { color: #243442; }
+.chess-app[data-theme="light"] .workspace-heading > span { color: #546a7d; border-color: #d1dce6; }
+.chess-app[data-theme="light"] .game-status { background: #eef4f9; box-shadow: inset 0 0 0 1px #d6e1eb; }
+.chess-app[data-theme="light"] .player-name { color: #202e3b; }
+.chess-app[data-theme="light"] .playerbar > span { color: #38566d; background: #e9f1f5; }
+.chess-app[data-theme="light"] .chess-layout .btn { color: #283b4d; background: #f3f6f9; border-color: #d0dae4; }
+.chess-app[data-theme="light"] .chess-layout .btn:hover:not(:disabled) { color: #173e63; background: #e6eef6; border-color: #9cb5cb; }
+.chess-app[data-theme="light"] .file-actions { color: #4b6175; }
+.chess-app[data-theme="light"] .file-action { background: #f6f8fb; border-color: #d5dfe9; }
+.chess-app[data-theme="light"] .file-action:hover { background: #e8f0f8; border-color: #a8bfd3; }
+.chess-app[data-theme="light"] .opening-chip { background: #edf3f9; color: #365c7b; border-color: #cdddea; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-white"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-zinc-100"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-zinc-200"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-zinc-300"] { color: #253748; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-zinc-400"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-zinc-500"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-zinc-600"] { color: #5b6d7e; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-black/25"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-black/30"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-black/40"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-white/5"] { background: #f1f5f8; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-emerald-500"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-emerald-500/25"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="bg-emerald-500/30"] { background: #cfe5dc; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card, .game-status) [class~="text-emerald-300"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-emerald-300/80"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-emerald-200"] { color: #17654f; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card, .game-status) [class~="text-sky-300"] { color: #245e91; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card, .game-status) [class~="text-amber-300"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card, .game-status) [class~="text-amber-200"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-yellow-300"] { color: #88540a; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card, .game-status) [class~="text-red-300"],
+.chess-app[data-theme="light"] :is(.inspector, .editor-card, .game-status) [class~="text-red-400"] { color: #a33135; }
+.chess-app[data-theme="light"] :is(.inspector, .editor-card) [class~="text-orange-400"] { color: #a24c18; }
+.chess-app[data-theme="light"] .inspector .wdl-bar [class~="text-white"],
+.chess-app[data-theme="light"] .inspector .score-pill[class~="bg-zinc-800"] { color: #fff; }
+.chess-app[data-theme="light"] .inspector .score-pill[class~="bg-zinc-100"] { color: #202b38; }
+.chess-app[data-theme="light"] .editor-card { background: #fff; color: #253748; }
+.chess-app[data-theme="light"] .game-result, .chess-app[data-theme="light"] .promotion-card { background: #fff; color: #253748; }
+.chess-app[data-theme="light"] .game-result [class~="text-white"], .chess-app[data-theme="light"] .promotion-card [class~="text-zinc-300"] { color: #253748; }
+.chess-app[data-theme="light"] footer { color: #627385; }
+.inspector > div:first-child { border-radius: 15px 15px 0 0; }
+.chess-app[data-theme="light"] .player-name [class~="text-emerald-300"] { color: #17654f; background: #deeee7; }
+.chess-app[data-theme="light"] .game-status [class~="text-emerald-300"] { color: #17654f; }
