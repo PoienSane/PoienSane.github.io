@@ -10,9 +10,7 @@ export interface ThinkPlan {
   crit: number; // 0-1 关键程度
 }
 
-const rnd = (a: number, b: number) => a + Math.random() * (b - a);
-// 近似对数正态抖动：真人思考时长有很大的随机性
-const jitter = (s = 0.4) => Math.exp((Math.random() + Math.random() + Math.random() - 1.5) * s * 1.6);
+
 
 /**
  * 模拟真人用时：
@@ -26,8 +24,15 @@ export function planThink(
   rec: EvalRec | undefined,
   prevRec: EvalRec | undefined,
   paceMul: number,
-  startIsStandard: boolean
+  startIsStandard: boolean,
+  profile = 0.5,
+  random: () => number = Math.random
 ): ThinkPlan {
+  const rnd = (a: number, b: number) => a + random() * (b - a);
+  const jitter = (s = 0.4) => Math.exp((random() + random() + random() - 1.5) * s * 1.6);
+  // 各档位只调整节奏，不使用未经校准的“真人失误率”。
+  const strengthPace = 0.85 + 0.3 * Math.max(0, Math.min(1, profile));
+  const effectivePace = paceMul * strengthPace;
   const turn = chess.turn();
   const sign = turn === "w" ? 1 : -1;
   const moves = chess.moves({ verbose: true });
@@ -41,23 +46,23 @@ export function planThink(
   const bm = best ? moves.find((m) => m.from + m.to + (m.promotion ?? "") === best) : undefined;
   const evalStm = l0 ? sign * l0.cp : undefined;
   const mateStm = l0?.mate !== undefined ? sign * l0.mate : undefined;
-  const gap = l0 && l1 && l0.depth >= 8 && Math.abs(l0.depth - l1.depth) <= 2 ? sign * (l0.cp - l1.cp) : undefined;
+  const gap = l0 && l1 && l0.depth >= 8 && l1.depth >= 8 && l0.mate === undefined && l1.mate === undefined && Math.abs(l0.depth - l1.depth) <= 2 ? sign * (l0.cp - l1.cp) : undefined;
   const prevStm = prevRec?.lines[0] ? sign * prevRec.lines[0].cp : undefined;
   const drop = prevStm !== undefined && evalStm !== undefined && rec && prevRec && Math.abs(rec.depth - prevRec.depth) <= 4 ? prevStm - evalStm : 0;
   const tags: string[] = [];
 
   const mk = (lo: number, hi: number, reason: string, crit: number): ThinkPlan => {
-    const ms = Math.max(350, rnd(lo, hi) * jitter(0.3) * paceMul);
+    const ms = Math.max(350, rnd(lo, hi) * jitter(0.3) * effectivePace);
     return { ms, searchMs: Math.max(250, ms * 0.8), reason, tags, crit };
   };
 
   if (legal === 1) {
     tags.push("唯一着法");
-    return mk(350, 900, "只有一步合法着法，几乎不用想", 0);
+    return mk(350, 900, "唯一合法着法，快速应对", 0);
   }
   if (mateStm !== undefined && mateStm > 0 && mateStm <= 3) {
     tags.push("看到杀棋");
-    return mk(900, 2600, `发现 ${mateStm} 步杀棋，核对一遍就下`, 0.2);
+    return mk(900, 2600, `引擎分析提示 ${mateStm} 步杀棋，模拟较快应对`, 0.2);
   }
   if (chess.inCheck()) {
     tags.push("应将");
@@ -71,7 +76,7 @@ export function planThink(
   }
   if (last?.captured && bm && bm.to === last.to && bm.captured && (gap === undefined || gap > 70)) {
     tags.push("顺手吃回");
-    return mk(700, 2000, "对方刚吃子，直接吃回，显而易见", 0.1);
+    return mk(700, 2000, "引擎候选包含吃回，模拟较快应对", 0.1);
   }
   if (evalStm !== undefined && evalStm > 650 && (mateStm === undefined || mateStm > 3)) {
     tags.push("大优转换");
@@ -106,15 +111,15 @@ export function planThink(
   if (gap !== undefined) {
     if (gap >= 40 && gap <= 380) {
       c += 0.22;
-      tags.push("只有一步好棋");
-      reasons.push(`最佳与次佳着法相差 ${(gap / 100).toFixed(1)} 分，必须选对`);
+      tags.push("候选差距");
+      reasons.push(`首选与次选估计相差 ${(gap / 100).toFixed(1)} 兵`);
     } else if (gap < 40) c += 0.08;
     else c -= 0.06;
   }
   if (drop > 90) {
     c += 0.2;
-    tags.push("遭遇威胁");
-    reasons.push("对手刚走出强着，局面评估骤降");
+    tags.push("评估变化");
+    reasons.push("前后局面引擎评估变化较大");
   }
   if (chess.inCheck()) c += 0.06;
   if (pieces >= 14 && pieces <= 30 && ply >= 8) c += 0.14;
@@ -132,7 +137,7 @@ export function planThink(
   if (pieces <= 6) c -= 0.1;
   c = Math.max(0, Math.min(1, c));
   const base = 1000 + 12500 * Math.pow(c, 1.6);
-  const ms = Math.min(22000 * paceMul, Math.max(500, base * jitter(0.4) * paceMul));
+  const ms = Math.min(22000 * effectivePace, Math.max(500, base * jitter(0.4) * effectivePace));
   const reason =
     c > 0.6
       ? "关键局面，深入思考：" + (reasons.slice(0, 2).join("；") || "局面复杂")

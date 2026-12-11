@@ -25,7 +25,7 @@ import {
   COLOR_ZH,
   validateFenStrict,
 } from "./lib/chessutil";
-import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL } from "./lib/config";
+import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL, levelProfile } from "./lib/config";
 import { classifyPly, hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
 import { useStableEvaluation } from "./lib/useStableEvaluation";
 import { planThink, type ThinkPlan } from "./lib/humanlike";
@@ -256,11 +256,11 @@ export default function App() {
       const rec = evalsRef.current.get(fenKey(fen));
       const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
       if (s.humanLike) {
-        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN);
+        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]));
         setThinking({ start: t0, plan });
       }
       // 拟人模式立即开始搜索；分析数据稍后就绪时只允许延长预算。
-      const needsAnalysis = !!plan && plies.length >= 6 && (!rec || rec.depth < 12 || rec.lines.length < 2);
+      const needsAnalysis = !!plan && plan.crit >= 0.25 && plies.length >= 6 && (!rec || rec.depth < 12 || rec.lines.length < 2);
       let budget = plan ? Math.max(plan.searchMs, needsAnalysis ? 1500 : 0) : 0;
       let startedAt: number | null = null;
       const scheduleStop = () => {
@@ -278,7 +278,7 @@ export default function App() {
         for (let i = 0; i < 14 && !cancelled && !searchDone; i++) {
           const latest = evalsRef.current.get(fenKey(fen));
           if (latest && latest.depth >= 12 && latest.lines.length >= 2) {
-            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN);
+            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]));
             if (refined.searchMs > budget && !cancelled && !searchDone) {
               plan = refined;
               budget = refined.searchMs;
@@ -562,7 +562,7 @@ export default function App() {
       return;
     }
     const engCp = (eng === "w" ? 1 : -1) * rec.lines[0].cp;
-    const thr = 20 + (8 - settings.level) * 25;
+    const thr = 20 + (1 - levelProfile(LEVELS[settings.level])) * 200;
     if (engCp <= thr && plies.length >= 16) {
       setForced({ text: "引擎接受了和棋提议 — 和棋", winner: "draw" });
       showToast("引擎接受和棋");

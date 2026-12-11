@@ -7,17 +7,27 @@ export interface Level {
   blurb: string;
 }
 
+function eloLevel(elo: number): Level {
+  return { name: `参数 ${elo}`, elo: `UCI ${elo}`, opts: { UCI_LimitStrength: true, UCI_Elo: elo }, blurb: "UCI_Elo 参数，不代表实测等级分" };
+}
+
+/** 基于参数的相对档位，仅用于拟人节奏，不是实测段位。 */
+export function levelProfile(level: Level): number {
+  if (level.opts.UCI_LimitStrength === true) return Math.max(0, Math.min(1, 0.16 + 0.79 * (Number(level.opts.UCI_Elo) - 1320) / (3190 - 1320)));
+  return Math.max(0, Math.min(1, Number(level.opts["Skill Level"]) === 20 ? 1 : Number(level.opts["Skill Level"]) / 30));
+}
 export const LEVELS: Level[] = [
-  { name: "入门", elo: "≈ 800", opts: { UCI_LimitStrength: false, "Skill Level": 0 }, blurb: "较低技能参数，适合入门练习" },
-  { name: "初级", elo: "≈ 1100", opts: { UCI_LimitStrength: false, "Skill Level": 3 }, blurb: "较低技能参数" },
-  { name: "中级", elo: "≈ 1400", opts: { UCI_LimitStrength: true, UCI_Elo: 1400 }, blurb: "限制引擎等级参数" },
-  { name: "中高级", elo: "≈ 1700", opts: { UCI_LimitStrength: true, UCI_Elo: 1700 }, blurb: "限制引擎等级参数" },
-  { name: "业余强手", elo: "≈ 2000", opts: { UCI_LimitStrength: true, UCI_Elo: 2000 }, blurb: "限制引擎等级参数" },
-  { name: "专家", elo: "≈ 2300", opts: { UCI_LimitStrength: true, UCI_Elo: 2300 }, blurb: "限制引擎等级参数" },
-  { name: "国际大师", elo: "≈ 2600", opts: { UCI_LimitStrength: true, UCI_Elo: 2600 }, blurb: "限制引擎等级参数" },
-  { name: "特级大师", elo: "≈ 2900", opts: { UCI_LimitStrength: true, UCI_Elo: 2900 }, blurb: "限制引擎等级参数" },
+  { name: "入门", elo: "技能 0", opts: { UCI_LimitStrength: false, "Skill Level": 0 }, blurb: "较低技能参数，适合入门练习" },
+  { name: "初级", elo: "技能 3", opts: { UCI_LimitStrength: false, "Skill Level": 3 }, blurb: "较低技能参数" },
+  { name: "中级", elo: "UCI 1400", opts: { UCI_LimitStrength: true, UCI_Elo: 1400 }, blurb: "限制引擎等级参数" },
+  { name: "中高级", elo: "UCI 1700", opts: { UCI_LimitStrength: true, UCI_Elo: 1700 }, blurb: "限制引擎等级参数" },
+  { name: "业余强手", elo: "UCI 2000", opts: { UCI_LimitStrength: true, UCI_Elo: 2000 }, blurb: "限制引擎等级参数" },
+  { name: "专家", elo: "UCI 2300", opts: { UCI_LimitStrength: true, UCI_Elo: 2300 }, blurb: "限制引擎等级参数" },
+  { name: "高级 2600", elo: "UCI 2600", opts: { UCI_LimitStrength: true, UCI_Elo: 2600 }, blurb: "限制引擎等级参数" },
+  { name: "高级 2900", elo: "UCI 2900", opts: { UCI_LimitStrength: true, UCI_Elo: 2900 }, blurb: "限制引擎等级参数" },
   { name: "Lite 全力", elo: "最高设置", opts: { UCI_LimitStrength: false, "Skill Level": 20 }, blurb: "单线程轻量网络，实际棋力取决于硬件与思考时间" },
-  ...[1350, 1550, 1850, 2150, 2450, 2750, 3100, 3190].map(elo => ({ name: `参数 ${elo}`, elo: `UCI ${elo}`, opts: { UCI_LimitStrength: true, UCI_Elo: elo }, blurb: "UCI_Elo 参数，不代表实测等级分" })),
+  ...[1350, 1550, 1850, 2150, 2450, 2750, 3100, 3190].map(eloLevel),
+  ...[1320, 1450, 1500, 1600, 1650, 1750, 1800, 1900, 1950, 2050, 2100, 2200, 2250, 2350, 2400, 2500, 2550, 2650, 2700, 2800, 2850, 2950, 3000, 3050, 3150].map(eloLevel),
 ];
 
 export const FIXED_TIMES = [
