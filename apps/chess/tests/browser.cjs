@@ -67,6 +67,8 @@ const { Chess } = require('chess.js');
     assert.match(await page.$eval('.inspector', e => e.innerText), /导入棋谱/);
     assert.match(await page.$eval('[data-move-comment]', e => e.innerText), /引擎首选|深度不足/);
     assert.match(await page.$eval('.position-coach', e => e.innerText), /合法着法/);
+    await page.$eval('.forcing-list summary', el => el.click());
+    assert.match(await page.$eval('.forcing-list', el => el.innerText), /将军：.*吃子：/s);
     await page.waitForSelector('button[aria-label="聚焦第 2 条变例"]', { timeout: 30000 });
     await page.waitForSelector('.candidate-comparison', {timeout: 30000});
     await page.$eval('.candidate-comparison summary', el => el.click());
@@ -201,7 +203,7 @@ const { Chess } = require('chess.js');
     // 参数可扩展且能持久保存，不改变旧有默认等级索引。
     await click('偏好设置');
     await page.evaluate(() => [...document.querySelectorAll('summary')].find(e => e.textContent.includes('更多棋力参数')).click());
-    await click('最多三条'); await click('1550'); await click('64 MB'); await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.trim() === '慢').click());
+    await click('最多三条'); await click('1550'); assert(await page.$('[aria-label="微调 UCI 棋力"]')); await click('64 MB'); await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.trim() === '慢').click());
     await page.select('[aria-label="全盘复盘深度"]', '20');
     await page.reload({waitUntil:'networkidle2'});
     const savedSettings = await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')));

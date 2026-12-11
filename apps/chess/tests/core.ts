@@ -73,6 +73,10 @@ assert.equal(positionLesson('invalid'), null);
 assert.equal(positionLesson('7k/6Q1/6K1/8/8/8/8/8 b - - 0 1'), null);
 assert.match(positionLesson('4k3/8/8/8/8/8/4R3/4K3 b - - 0 1')?.facts.join(' ') ?? '', /必须先解除将军/);
 assert.match(positionLesson(g4.fenAfter)?.facts.join(' ') ?? '', /Qh4#/);
+assert(positionLesson(g4.fenAfter)?.checks.includes('Qh4#'));
+assert.deepEqual(positionLesson(START_FEN)?.captures, []);
+assert(positionLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1')?.promotions.some(m => m.startsWith('a8=Q')));
+
 assert.match(moveLesson(beforeG4, 'g2g4', null)?.warning ?? '', /Qh4#/);
 assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /深度不足/);
 assert.equal(moveLesson(START_FEN, 'e2e5', null), null);
@@ -82,7 +86,8 @@ assert.match(moveLesson('4k3/3p4/8/4P3/8/8/8/4K3 b - - 0 1', 'd7d5', null)?.warn
 
 const elos = LEVELS.filter(l => l.opts.UCI_LimitStrength === true).map(l => Number(l.opts.UCI_Elo)).sort((a,b) => a-b);
 assert.equal(new Set(elos).size, elos.length); assert.equal(elos[0], 1320); assert.equal(elos.at(-1), 3190);
-assert(elos.every((n, i) => i === 0 || n - elos[i-1] <= 100));
+assert(elos.every((n, i) => i === 0 || n - elos[i-1] <= 50));
+assert.equal(LEVELS.filter(l => l.opts.UCI_LimitStrength === false).length, 21);
 assert.equal(LEVELS[10].opts.UCI_Elo, 1550); // 已保存的旧索引不能改变
 assert(levelProfile(LEVELS[10]) < levelProfile(LEVELS[8]));
 const deterministic = () => .5;
@@ -91,6 +96,8 @@ const strongThink = planThink(new Chess(), [], undefined, undefined, 1, true, 1,
 const slowThink = planThink(new Chess(), [], undefined, undefined, 1.7, true, 1, deterministic);
 assert(shortThink.ms < strongThink.ms && strongThink.ms < slowThink.ms);
 assert(shortThink.searchMs <= shortThink.ms && strongThink.searchMs <= strongThink.ms);
+const custom = new Chess('4k3/8/8/8/8/8/3p4/R3K2R w KQ - 0 1');
+assert(!planThink(custom, [], undefined, undefined, 1, false, .5, deterministic).tags.includes('开局熟悉'));
 const checked = new Chess('4k3/8/8/8/8/8/4R3/4K3 b - - 0 1');
 assert(planThink(checked, [], undefined, undefined, 1, true).tags.includes('应将'));
 const preview = variationSteps(START_FEN, ['e2e4', 'e7e5', 'g1f3', 'bad', 'b8c6']);

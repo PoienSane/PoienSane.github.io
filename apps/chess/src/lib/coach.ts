@@ -35,7 +35,7 @@ export function reviewMoments(plies: Ply[], reviews: (PlyReview | null)[], fens:
 }
 
 /** 规则事实：只列出当前行棋方真正合法的着法，不将潜在攻击断言为战术。 */
-export function positionLesson(fen: string): { facts: string[]; exercise: string } | null {
+export function positionLesson(fen: string): { facts: string[]; exercise: string; checks: string[]; captures: string[]; promotions: string[] } | null {
   try {
     const c = new Chess(fen);
     if (c.isGameOver()) return null;
@@ -50,7 +50,7 @@ export function positionLesson(fen: string): { facts: string[]; exercise: string
       if (checks.length) facts.push(`可将军 ${checks.length} 着，例如 ${checks[0].san}`);
       if (captures.length) facts.push(`可吃子 ${captures.length} 着，例如 ${captures[0].san}`);
     }
-    return { facts, exercise: mates.length ? '先找出将杀，再与引擎变例核对。' : c.isCheck() ? '比较应将着法，检查走后对方的将军和吃子。' : '先检查将军与吃子，计算对方最有力的应对，再比较引擎候选。' };
+    return { facts, checks: checks.map(m => m.san), captures: captures.map(m => m.san), promotions: moves.filter(m => m.promotion).map(m => m.san), exercise: mates.length ? '先找出将杀，再与引擎变例核对。' : c.isCheck() ? '比较应将着法，检查走后对方的将军和吃子。' : '先检查将军与吃子，计算对方最有力的应对，再比较引擎候选。' };
   } catch { return null; }
 }
 
