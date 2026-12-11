@@ -1,3 +1,6 @@
+import { useMemo } from "react";
+import { positionLesson, moveLesson } from "../lib/coach";
+import { variationSteps } from "../lib/variation";
 import VariationLines from "./VariationLines";
 import type { Color, EvalRec } from "../lib/types";
 import { CLS_META, evalWords, explainMove, scoreStr, winPct, wdlPercent, type PlyReview } from "../lib/analysis";
@@ -10,7 +13,7 @@ interface Props {
   depthCap: number;
   running: boolean;
   reviewing: boolean;
-  last?: { san: string; color: Color; rev: PlyReview | null; author: "human" | "engine" | "imported" } | null;
+  last?: { san: string; color: Color; uci: string; fenBefore: string; rev: PlyReview | null; author: "human" | "engine" | "imported" } | null;
   opening?: string | null;
   mat: ReturnType<typeof materialInfo>;
   gameOver: boolean;
@@ -48,6 +51,10 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
 export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme, previewMs, animate }: Props) {
+  const position = useMemo(() => level >= 2 ? positionLesson(fen) : null, [fen, level]);
+  const moveComment = useMemo(() => level >= 2 && last ? moveLesson(last.fenBefore, last.uci, last.rev) : null, [level, last?.fenBefore, last?.uci, last?.rev]);
+  const pvKey = rec?.lines[0]?.pv.slice(0, 4).join(" ") ?? "";
+  const continuation = useMemo(() => pvKey ? variationSteps(fen, pvKey.split(" "), 4).map(s => `${s.label}${s.label ? " " : ""}${s.san}`).join(" ") : "", [fen, pvKey]);
   if (level === 0) {
     return (
       <div className="space-y-2 p-4 text-sm text-zinc-300">
@@ -127,6 +134,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
               <span className="text-xs text-zinc-500">{quickIncomplete || !running ? "深度不足，可运行全盘复盘" : "正在准备点评…"}</span>
             )}
           </div>
+          {moveComment && <div className="move-comment" data-move-comment><p>{moveComment.text}</p>{moveComment.warning && <p className="move-warning">{moveComment.warning}</p>}</div>}
           {last.rev && <div className="move-change"><div>{COLOR_ZH[last.color]}方胜势估计 <strong>{last.rev.wpBefore.toFixed(1)}%</strong> → <strong>{last.rev.wpAfter.toFixed(1)}%</strong> <span>（{last.rev.wpAfter - last.rev.wpBefore >= 0 ? "+" : ""}{(last.rev.wpAfter - last.rev.wpBefore).toFixed(1)} 个百分点）</span></div><small>引擎评估换算，非实际获胜概率；前后搜索深度可能不同。</small></div>}
           <div className="mt-2 flex flex-wrap gap-2"><button className="file-action" onClick={onPrevious}>查看走前局面</button></div>
           {last.rev && <div className="mt-1 text-[11px] text-zinc-400">估算 · 前 {last.rev.depthBefore === 99 ? "终局" : `深度 ${last.rev.depthBefore}`} / 后 {last.rev.depthAfter === 99 ? "终局" : `深度 ${last.rev.depthAfter}`}</div>}
@@ -138,7 +146,12 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         </div>
       )}
 
-      {level >= 2 && best && !gameOver && <details className="analysis-details"><summary>如何学习这个局面</summary><p className="text-xs leading-relaxed text-zinc-400">先自己寻找将军、吃子和对方威胁，再比较推荐着法 {sanOf(fen, best)}{moveNames.length ? `（${moveNames.join("；")}）` : ""}。停留在候选着法上可逐步查看引擎后续；尝试解释双方的应对，而不只记住第一步。引擎提示不等于已证明具体战术原因。</p></details>}
+      {level >= 2 && position && <section className="position-coach" aria-label="局面点评">
+        <div className="position-coach-title">局面点评 <span>规则观察</span></div>
+        <div className="position-facts">{position.facts.map(fact => <span key={fact}>{fact}</span>)}</div>
+        <p>{position.exercise}</p>
+        {continuation && <p>引擎示例：<strong>{continuation}</strong> <small>（当前搜索变例，可能变化）</small></p>}
+      </section>}
       {locked && <div className="arrow-lock"><span>箭头锁定：{lockedSan ?? "所选着法"}</span><button type="button" onClick={onClearFocus}>解除锁定</button></div>}
       {level >= 2 && rec && rec.lines.length > 0 && <VariationLines fen={fen} lines={rec.lines.slice(0, nLines)} focused={focused} onFocusLine={onFocusLine} orientation={orientation} theme={theme} previewMs={previewMs} animate={animate} />}
 

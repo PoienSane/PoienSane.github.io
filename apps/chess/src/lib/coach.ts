@@ -33,3 +33,39 @@ export function reviewMoments(plies: Ply[], reviews: (PlyReview | null)[], fens:
       alternative: r.bestSan!, loss: r.loss, cue: explainMove(before, r.bestUci!)[0] ?? "比较后续变化" };
   });
 }
+
+/** 规则事实：只列出当前行棋方真正合法的着法，不将潜在攻击断言为战术。 */
+export function positionLesson(fen: string): { facts: string[]; exercise: string } | null {
+  try {
+    const c = new Chess(fen);
+    if (c.isGameOver()) return null;
+    const moves = c.moves({ verbose: true });
+    const checks = moves.filter(m => m.san.includes('+') || m.san.includes('#'));
+    const captures = moves.filter(m => !!m.captured);
+    const mates = moves.filter(m => m.san.includes('#'));
+    const facts = [`${c.turn() === 'w' ? '白方' : '黑方'}行棋 · ${moves.length} 个合法着法`];
+    if (c.isCheck()) facts.push('王正被将军，必须先解除将军');
+    if (mates.length) facts.push(`存在一步将杀：${mates.map(m => m.san).join('、')}`);
+    else {
+      if (checks.length) facts.push(`可将军 ${checks.length} 着，例如 ${checks[0].san}`);
+      if (captures.length) facts.push(`可吃子 ${captures.length} 着，例如 ${captures[0].san}`);
+    }
+    return { facts, exercise: mates.length ? '先找出将杀，再与引擎变例核对。' : c.isCheck() ? '比较应将着法，检查走后对方的将军和吃子。' : '先检查将军与吃子，计算对方最有力的应对，再比较引擎候选。' };
+  } catch { return null; }
+}
+
+/** 对走后局面的直接棋规观察，与引擎点评分开，不臆测落子意图。 */
+export function moveLesson(fenBefore: string, uci: string, review: PlyReview | null): { text: string; warning?: string } | null {
+  try {
+    const c = new Chess(fenBefore);
+    const m = c.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] });
+    const facts = explainMove(fenBefore, uci);
+    let text = `${m.san}：${facts.join('；')}。`;
+    if (review) {
+      if (review.bestUci === uci) text += '这步与走前局面的引擎首选一致。';
+      else if (review.bestSan) text += `走前引擎首选 ${review.bestSan}；回到走前局面比较双方后续。`;
+    } else text += '棋评深度不足时暂不判断好坏。';
+    const mate = !c.isGameOver() ? c.moves().find(s => s.endsWith('#')) : undefined;
+    return { text, warning: mate ? `走后对方有一步将杀 ${mate}。` : undefined };
+  } catch { return null; }
+}

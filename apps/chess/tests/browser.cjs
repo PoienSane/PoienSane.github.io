@@ -54,6 +54,8 @@ const { Chess } = require('chess.js');
     await click('局面分析');
     await page.waitForFunction(() => document.querySelector('.inspector')?.innerText.includes('估算 · 前'), { timeout: 45000 });
     assert.match(await page.$eval('.inspector', e => e.innerText), /导入棋谱/);
+    assert.match(await page.$eval('[data-move-comment]', e => e.innerText), /引擎首选|深度不足/);
+    assert.match(await page.$eval('.position-coach', e => e.innerText), /合法着法/);
     await page.waitForSelector('button[aria-label="聚焦第 2 条变例"]', { timeout: 30000 });
     await page.click('button[aria-label="聚焦第 2 条变例"]');
     assert.equal(await page.$eval('button[aria-label="聚焦第 2 条变例"]', e => e.getAttribute('aria-pressed')), 'true');

@@ -733,7 +733,7 @@ export default function App() {
   }
 
   const analysisLast = lastPly
-    ? { san: lastPly.san, color: lastPly.color, rev: reviews[viewIdx - 1] ?? null, author: lastPly.by }
+    ? { san: lastPly.san, color: lastPly.color, uci: lastPly.uci, fenBefore: fens[viewIdx - 1], rev: reviews[viewIdx - 1] ?? null, author: lastPly.by }
     : null;
 
   const words = evalWords(viewRec?.lines[0]);
