@@ -40,7 +40,14 @@ export function parseInfo(line: string): InfoLine | null {
       case "pv": info.pv = t.slice(i + 1); i = t.length; break;
     }
   }
-  if (info.cp === undefined && info.mate === undefined) return null;
+  // 不让残缺或异常的 UCI 行污染缓存、点评和拟人计时。
+  if (!Number.isInteger(info.depth) || info.depth < 1 || !Number.isInteger(info.multipv) || info.multipv < 1 ||
+      (info.cp === undefined && info.mate === undefined) ||
+      (info.cp !== undefined && !Number.isFinite(info.cp)) || (info.mate !== undefined && !Number.isFinite(info.mate)) ||
+      !info.pv.length || info.pv.some(move => !/^[a-h][1-8][a-h][1-8][qrbn]?$/.test(move))) return null;
+  for (const k of ["seldepth", "nodes", "nps", "time"] as const) if (!Number.isFinite(info[k]) || info[k] < 0) info[k] = 0;
+  if (info.hashfull !== undefined && (!Number.isFinite(info.hashfull) || info.hashfull < 0 || info.hashfull > 1000)) delete info.hashfull;
+  if (info.wdl && (info.wdl.some(v => !Number.isInteger(v) || v < 0 || v > 1000) || info.wdl.reduce((a,b) => a+b, 0) !== 1000)) delete info.wdl;
   return info;
 }
 

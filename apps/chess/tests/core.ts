@@ -6,7 +6,7 @@ import { parseInfo } from '../src/engine/uci';
 import { variationSteps } from '../src/lib/variation';
 import { reviewMoments, positionLesson, moveLesson, candidateComparison } from '../src/lib/coach';
 import { displayAction } from '../src/lib/viewPolicy';
-import { hasPairedDepth, planThink } from '../src/lib/humanlike';
+import { hasPairedDepth, planThink, SearchHesitation } from '../src/lib/humanlike';
 import { LEVELS, levelProfile } from '../src/lib/config';
 import type { EvalRec } from '../src/lib/types';
 const e4 = tryMove(START_FEN, 'e2', 'e4');
@@ -21,6 +21,11 @@ assert.equal(terminalRec(START_FEN), null);
 const info = parseInfo('info depth 12 multipv 1 score cp 34 nodes 20 nps 10 time 2 pv e2e4 e7e5');
 assert.equal(info?.cp, 34); assert.deepEqual(info?.pv, ['e2e4', 'e7e5']);
 assert.equal(parseInfo('info depth 12 score cp 3 lowerbound pv e2e4'), null);
+assert.equal(parseInfo('info depth 12 score cp NaN pv e2e4'), null);
+assert.equal(parseInfo('info depth 12 multipv 0 score cp 3 pv e2e4'), null);
+assert.equal(parseInfo('info depth 12 score cp 3 pv bad'), null);
+assert.equal(parseInfo('info depth 12 score cp 3 wdl 1 1 1 pv e2e4')?.wdl, undefined);
+
 assert.equal(scoreStr({cp: -123}), '-1.23'); assert(winPct(100) > winPct(0));
 const rec = (depth: number, cp: number): EvalRec => ({fen: START_FEN, depth, seldepth: 0,nodes: 0,nps: 0,time: 0,hist: [],lines:[{multipv: 1, cp, pv:['e2e4'], depth}]});
 assert.equal(classifyPly(rec(3, 0), rec(15, 0), 'w', 'e2e4', START_FEN), null);
@@ -79,6 +84,11 @@ assert(positionLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1')?.promotions.some(m => m.
 
 assert.match(moveLesson(beforeG4, 'g2g4', null)?.warning ?? '', /Qh4#/);
 assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /深度不足/);
+assert.match(moveLesson(START_FEN, 'e2e4', null)?.tips.join(' ') ?? '', /兵无法后退/);
+assert.match(moveLesson('r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1', 'e1g1', null)?.tips.join(' ') ?? '', /易位/);
+assert.match(moveLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1', 'a7a8q', null)?.tips.join(' ') ?? '', /升变/);
+assert.match(moveLesson('4k3/8/8/8/8/8/4R3/4K3 w - - 0 1', 'e2e7', null)?.tips.join(' ') ?? '', /应将/);
+
 assert.equal(moveLesson(START_FEN, 'e2e5', null), null);
 const offered = moveLesson('3rk3/8/8/8/8/8/8/3RK3 w - - 0 1', 'd1d2', null);
 assert.match(offered?.warning ?? '', /Rxd2.*不能仅凭/);
@@ -90,6 +100,14 @@ assert(elos.every((n, i) => i === 0 || n - elos[i-1] <= 50));
 assert.equal(LEVELS.filter(l => l.opts.UCI_LimitStrength === false).length, 21);
 assert.equal(LEVELS[10].opts.UCI_Elo, 1550); // 已保存的旧索引不能改变
 assert(levelProfile(LEVELS[10]) < levelProfile(LEVELS[8]));
+const tracker = new SearchHesitation(new Set(['e2e4', 'd2d4']));
+assert.equal(tracker.observe(7, 1, 'e2e4'), false);
+assert.equal(tracker.observe(8, 2, 'e2e4'), false);
+assert.equal(tracker.observe(8, 1, 'e2e4'), false);
+assert.equal(tracker.observe(8, 1, 'd2d4'), false); // 同深度重复信息不算犹豫
+assert.equal(tracker.observe(9, 1, 'e7e5'), false); // 非法候选
+assert.equal(tracker.observe(9, 1, 'd2d4'), false);
+assert.equal(tracker.observe(10, 1, 'e2e4'), true);
 const deterministic = () => .5;
 const shortThink = planThink(new Chess(), [], undefined, undefined, 1, true, 0, deterministic);
 const strongThink = planThink(new Chess(), [], undefined, undefined, 1, true, 1, deterministic);

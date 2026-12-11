@@ -1,6 +1,7 @@
 import { Chess } from "chess.js";
 import type { Ply } from "./types";
 import { explainMove, type PlyReview } from "./analysis";
+import { teachingPrompts } from "./lessonLibrary";
 
 export interface ReviewMoment {
   index: number;
@@ -55,7 +56,7 @@ export function positionLesson(fen: string): { facts: string[]; exercise: string
 }
 
 /** 对走后局面的直接棋规观察，与引擎点评分开，不臆测落子意图。 */
-export function moveLesson(fenBefore: string, uci: string, review: PlyReview | null): { text: string; warning?: string } | null {
+export function moveLesson(fenBefore: string, uci: string, review: PlyReview | null): { text: string; warning?: string; tips: string[] } | null {
   try {
     const c = new Chess(fenBefore);
     const m = c.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] });
@@ -71,7 +72,7 @@ export function moveLesson(fenBefore: string, uci: string, review: PlyReview | n
     const capture = replies.find(reply => !!reply.captured && (reply.to === m.to || (reply.flags.includes('e') && `${reply.to[0]}${reply.from[1]}` === m.to)));
     const warning = mate ? `走后对方有一步将杀 ${mate.san}。`
       : capture ? `对方可以 ${capture.san} 吃掉刚走的子；还需计算后续，不能仅凭这一点判断得失。` : undefined;
-    return { text, warning };
+    return { text, warning, tips: teachingPrompts(m, c) };
   } catch { return null; }
 }
 
