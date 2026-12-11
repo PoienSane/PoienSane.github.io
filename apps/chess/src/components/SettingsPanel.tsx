@@ -85,7 +85,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
           on={s.humanLike}
           onChange={(v) => set({ humanLike: v })}
           label="拟真人模式"
-          hint="根据局面和棋力参数调整思考节奏，着法仍由所选 Stockfish 参数决定；并非真人或真实段位模拟"
+          hint="根据合法应对、候选差距与评估变化调整时间；搜索结果和所选棋力参数决定着法，并非真实段位模拟"
         />
         {s.humanLike ? (
           <div>
