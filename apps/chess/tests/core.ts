@@ -1,13 +1,13 @@
 import assert from 'node:assert/strict';
 import { Chess } from 'chess.js';
 import { fenKey, fenToPieces, piecesToFenBoard, replay, START_FEN, tryMove, validateFenStrict } from '../src/lib/chessutil';
-import { classifyPly, hasSearchDepth, wdlForWhite, wdlPercent, scoreStr, terminalRec, winPct } from '../src/lib/analysis';
+import { classifyPly, comparableSnapshots, hasSearchDepth, wdlForWhite, wdlPercent, scoreStr, terminalRec, winPct } from '../src/lib/analysis';
 import { parseInfo } from '../src/engine/uci';
 import { variationSteps } from '../src/lib/variation';
 import { reviewMoments, positionLesson, moveLesson, candidateComparison } from '../src/lib/coach';
 import { displayAction } from '../src/lib/viewPolicy';
 import { PlyReviewCache, nextIssue } from '../src/lib/reviewTools';
-import { hasPairedDepth, planThink, SearchHesitation } from '../src/lib/humanlike';
+import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget } from '../src/lib/humanlike';
 import { LEVELS, levelProfile } from '../src/lib/config';
 import type { EvalRec } from '../src/lib/types';
 const e4 = tryMove(START_FEN, 'e2', 'e4');
@@ -84,6 +84,25 @@ assert.equal(nextIssue(reviewList, 2, 1), 4);
 assert.equal(nextIssue(reviewList, 4, 1), null);
 assert.equal(nextIssue(reviewList, 4, -1), 2);
 assert.equal(nextIssue(reviewList, 2, -1), null);
+// 对比优化前的穷举目标：优先最高共同深度，再选最接近的层数。
+let seed = 3129;
+const rand = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 2**32;
+for (let n = 0; n < 200; n++) {
+  const x = rec(8 + Math.floor(rand() * 35), 0), y = rec(8 + Math.floor(rand() * 35), 0);
+  for (let i = 0; i < 15; i++) { x.hist.push({d:8+Math.floor(rand()*35),cp:0,best:'e2e4'}); y.hist.push({d:8+Math.floor(rand()*35),cp:0,best:'e2e4'}); }
+  const depths = (r: EvalRec) => [r.lines[0].depth, ...r.hist.map(h => h.d)];
+  const brute = depths(x).flatMap(a => depths(y).filter(b => Math.abs(a-b)<=4).map(b => [a,b] as const)).sort((a,b) => Math.min(...b)-Math.min(...a) || Math.abs(a[0]-a[1])-Math.abs(b[0]-b[1]))[0];
+  const selected = comparableSnapshots(x,y);
+  if (!brute) assert.equal(selected, null);
+  else { assert(selected); assert.equal(Math.min(selected[0].depth,selected[1].depth), Math.min(...brute)); assert.equal(Math.abs(selected[0].depth-selected[1].depth), Math.abs(brute[0]-brute[1])); }
+}
+const greatRec = rec(12, 0); greatRec.lines.push({multipv:2, cp:-1000, pv:['d2d4'], depth:11});
+assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
+greatRec.lines[1].depth = 12;
+assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'great');
+assert.equal(smoothSearchBudget(2000, 800, 1000), 1400);
+assert.equal(smoothSearchBudget(2000, 800, 1800), 2000);
+assert.equal(smoothSearchBudget(2000, 2600, 1800), 2600);
 const moment = reviewMoments([e4], [{cls:'mistake', loss:12, bestUci:'d2d4', bestSan:'d4', wpBefore:50, wpAfter:38, depthBefore:12, depthAfter:12}], [START_FEN, e4.fenAfter]);
 assert.equal(moment.length, 1); assert.equal(moment[0].alternative, 'd4'); assert.match(moment[0].cue, /d4/);
 assert.equal(reviewMoments([e4], [null], [START_FEN, e4.fenAfter]).length, 0);

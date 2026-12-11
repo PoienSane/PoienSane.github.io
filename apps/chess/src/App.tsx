@@ -29,7 +29,7 @@ import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL, levelProfile } fro
 import { hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
 import { PlyReviewCache } from "./lib/reviewTools";
 import { useStableEvaluation } from "./lib/useStableEvaluation";
-import { hasPairedDepth, planThink, SearchHesitation, type ThinkPlan } from "./lib/humanlike";
+import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
 
@@ -279,10 +279,11 @@ export default function App() {
       let hesitationExtra = 0;
       const tracker = plan ? new SearchHesitation(new Set(chess.moves({verbose:true}).map(m => m.from + m.to + (m.promotion ?? "")))) : null;
       let startedAt: number | null = null;
+      let stopRequested = false;
       const scheduleStop = () => {
-        if (startedAt === null || !handle || cancelled || searchDone) return;
+        if (startedAt === null || !handle || cancelled || searchDone || stopRequested) return;
         if (searchTimer !== undefined) clearTimeout(searchTimer);
-        searchTimer = window.setTimeout(() => handle?.stop(), Math.max(0, budget - (performance.now() - startedAt!)));
+        searchTimer = window.setTimeout(() => { stopRequested = true; handle?.stop(); }, Math.max(0, budget - (performance.now() - startedAt!)));
       };
       handle = player.search({
         fen: startFen,
@@ -290,7 +291,7 @@ export default function App() {
         ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: s.fixedMs }),
         options: { ...LEVELS[s.level].opts, Hash: s.hashMb },
       }, info => {
-        if (!plan || !tracker || cancelled || searchDone || hesitationExtra ||
+        if (!plan || !tracker || cancelled || searchDone || stopRequested || hesitationExtra ||
             !tracker.observe(info.depth, info.multipv, info.pv[0])) return;
         // 搜索首选反复变化时只追加一次有限预算；不改写 Stockfish 最终着法。
         hesitationExtra = Math.min(1200, budget * 0.25);
@@ -300,13 +301,14 @@ export default function App() {
         scheduleStop();
       });
       if (needsAnalysis) void (async () => {
-        for (let i = 0; i < 14 && !cancelled && !searchDone; i++) {
+        for (let i = 0; i < 14 && !cancelled && !searchDone && !stopRequested; i++) {
           const latest = evalsRef.current.get(fenKey(fen));
           if (hasPairedDepth(latest)) {
             const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
-            if (!cancelled && !searchDone) {
-              budget = refined.searchMs + hesitationExtra;
-              plan = hesitationExtra ? { ...refined, searchMs: budget, ms: Math.max(refined.ms, budget / 0.9), reason: `${refined.reason}；搜索首选多次变化`, tags: [...refined.tags, "搜索首选变化"] } : refined;
+            if (!cancelled && !searchDone && !stopRequested) {
+              const elapsedSearch = startedAt === null ? 0 : Math.max(0, performance.now() - startedAt);
+              budget = smoothSearchBudget(budget, refined.searchMs + hesitationExtra, elapsedSearch);
+              plan = { ...refined, searchMs: budget, ms: Math.max(refined.ms, budget / 0.9), ...(hesitationExtra ? { reason: `${refined.reason}；搜索首选多次变化`, tags: [...refined.tags, "搜索首选变化"] } : {}) };
               setThinking({ start: t0, plan });
               scheduleStop();
             }
