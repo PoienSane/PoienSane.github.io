@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node scripts/test-core.mjs && node tests/publish.cjs",
     "test:browser": "node tests/browser.cjs",
-    "build:site": "vite build && node scripts/publish.mjs"
+    "build:site": "vite build && node scripts/publish.mjs",
+    "test:editor-ai": "node tests/editor-ai.cjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",

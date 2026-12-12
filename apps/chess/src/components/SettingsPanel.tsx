@@ -33,9 +33,11 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
               { v: "b", label: "黑方" },
               { v: "r", label: "随机" },
               { v: "both", label: "双方" },
+              { v: "ai", label: "AI 对战" },
             ]}
           />
         </div>
+        <div className="ai-config"><strong>AI 对战双方棋力</strong><p>选择 AI 对战后开新局；两方共用思考方式，参数仅代表引擎设置。</p>{(['w','b'] as const).map(color => <label key={color}>{color === 'w' ? '白方 AI' : '黑方 AI'}<select className="setting-select" aria-label={`${color === 'w' ? '白方' : '黑方'} AI 棋力`} value={color === 'w' ? s.aiWhiteLevel : s.aiBlackLevel} onChange={e => set(color === 'w' ? {aiWhiteLevel:Number(e.target.value)} : {aiBlackLevel:Number(e.target.value)})}>{LEVELS.map((l,i) => <option key={i} value={i}>{l.name} · {l.elo}</option>)}</select></label>)}</div>
         <div>
           <div className="mb-1 text-xs text-zinc-400">我的棋子在棋盘</div>
           <Seg<boolean>
