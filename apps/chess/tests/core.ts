@@ -1,5 +1,14 @@
 import assert from 'node:assert/strict';
 import { Chess } from 'chess.js';
+import { draftFromFen, draftFen, parseEditorFen, validateDraft, moveEditorPiece, swapEditorColors } from '../src/lib/editor';
+const customFen = 'r3k2r/8/8/3pP3/8/8/8/R3K2R w KQkq d6 17 42';
+const editorDraft = parseEditorFen(customFen);
+assert(editorDraft); assert.equal(draftFen(editorDraft), customFen);
+assert.equal(draftFen(swapEditorColors(swapEditorColors(editorDraft))), customFen);
+assert.match(validateDraft(moveEditorPiece(editorDraft, 'h1', 'h2')) ?? '', /易位权/);
+assert.match(validateDraft({ ...editorDraft, ep: 'a6' }) ?? '', /吃过路兵/);
+assert.equal(parseEditorFen('8/8/8/8/8/8/8/8 w - - 0 1'), null);
+assert.equal(parseEditorFen('r3k2r/8/8/3pP3/8/8/8/R3K2R w KQkq d6 17 0'), null);
 import { positionInsights } from '../src/lib/positionInsights';
 const facts = positionInsights(new Chess().fen());
 assert.equal(facts.length, 18);

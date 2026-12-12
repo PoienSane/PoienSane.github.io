@@ -34,7 +34,7 @@ import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget, type T
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
 
-type Human = Color | "both";
+type Human = Color | "both" | "ai";
 const opp = (c: Color): Color => (c === "w" ? "b" : "w");
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -47,7 +47,8 @@ function loadSettings(): Settings {
       if (!Number.isInteger(s.level) || s.level < 0 || s.level >= LEVELS.length) s.level = DEFAULT_SETTINGS.level;
       if (!Number.isInteger(s.analysisLevel) || s.analysisLevel < 0 || s.analysisLevel >= ANALYSIS_LEVELS.length) s.analysisLevel = DEFAULT_SETTINGS.analysisLevel;
       if (![0, 1, 2].includes(s.pace)) s.pace = DEFAULT_SETTINGS.pace;
-      if (!["w", "b", "r", "both"].includes(s.side)) s.side = DEFAULT_SETTINGS.side;
+      for (const key of ["aiWhiteLevel", "aiBlackLevel"] as const) if (!Number.isInteger(s[key]) || s[key] < 0 || s[key] >= LEVELS.length) s[key] = DEFAULT_SETTINGS[key];
+      if (!["w", "b", "r", "both", "ai"].includes(s.side)) s.side = DEFAULT_SETTINGS.side;
       if (!Number.isFinite(s.depthCap) || s.depthCap < 1 || s.depthCap > 99) s.depthCap = DEFAULT_SETTINGS.depthCap;
       if (![10, 12, 14, 16, 18, 20, 22, 24, 28, 32].includes(s.reviewDepth)) s.reviewDepth = DEFAULT_SETTINGS.reviewDepth;
       if (![1, 3].includes(s.arrowCount)) s.arrowCount = DEFAULT_SETTINGS.arrowCount;
@@ -97,6 +98,8 @@ export default function App() {
     const s = loadSettings().side;
     return s === "r" ? (Math.random() < 0.5 ? "w" : "b") : s;
   });
+  const [aiPaused, setAiPaused] = useState(() => loadSettings().side === "ai");
+  const aiStep = useRef(false);
   const [forced, setForced] = useState<{ text: string; winner: Color | "draw" } | null>(null);
   const [tab, setTab] = useState<"analysis" | "moves" | "settings">("analysis");
   const [editor, setEditor] = useState(false);
@@ -175,7 +178,7 @@ export default function App() {
   const liveFen = fens[fens.length - 1];
   const humanTurn = humanColor === "both" || turn === humanColor;
   const canPlay = live && !over && humanTurn && !editor;
-  const bottom: Color = humanColor === "both" ? (settings.userOnTop ? "b" : "w") : settings.userOnTop ? opp(humanColor) : humanColor;
+  const bottom: Color = (humanColor === "both" || humanColor === "ai") ? (settings.userOnTop ? "b" : "w") : settings.userOnTop ? opp(humanColor) : humanColor;
   const pieces = useMemo(() => fenToPieces(viewFen), [viewFen]);
   const viewChess = useMemo(() => new Chess(viewFen), [viewFen]);
   const lastPly = viewIdx > 0 ? plies[viewIdx - 1] : null;
@@ -255,7 +258,7 @@ export default function App() {
 
   // —— 引擎走棋 ——
   useEffect(() => {
-    if (!engineReady || over || editor || humanColor === "both" || turn === humanColor) return;
+    if (!engineReady || over || editor || humanColor === "both" || turn === humanColor || (humanColor === "ai" && aiPaused)) return;
     let cancelled = false;
     let handle: SearchHandle | undefined;
     let searchTimer: number | undefined;
@@ -266,6 +269,7 @@ export default function App() {
     const s = sRef.current;
     (async () => {
       setThinking({ start: t0 });
+      const engineLevel = LEVELS[humanColor === "ai" ? (turn === "w" ? s.aiWhiteLevel : s.aiBlackLevel) : s.level];
       let plan: ThinkPlan | undefined;
       const rec = evalsRef.current.get(fenKey(fen));
       const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
@@ -273,7 +277,7 @@ export default function App() {
       const timingSamples = [Math.random(), Math.random(), Math.random()];
       const timingRandom = () => { let i = 0; return () => timingSamples[i++ % timingSamples.length]; };
       if (s.humanLike) {
-        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
+        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(engineLevel), timingRandom());
         setThinking({ start: t0, plan });
       }
       // 引擎立即搜索；分析就绪时用同一随机样本调整预算，不改变实际选招机制。
@@ -292,7 +296,7 @@ export default function App() {
         fen: startFen,
         moves: plies.map((p) => p.uci),
         ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: s.fixedMs }),
-        options: { ...LEVELS[s.level].opts, Hash: s.hashMb },
+        options: { ...engineLevel.opts, Hash: s.hashMb },
       }, info => {
         if (!plan || !tracker || cancelled || searchDone || stopRequested || hesitationExtra ||
             !tracker.observe(info.depth, info.multipv, info.pv[0])) return;
@@ -307,7 +311,7 @@ export default function App() {
         for (let i = 0; i < 14 && !cancelled && !searchDone && !stopRequested; i++) {
           const latest = evalsRef.current.get(fenKey(fen));
           if (hasPairedDepth(latest, 12, fen)) {
-            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(LEVELS[s.level]), timingRandom());
+            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(engineLevel), timingRandom());
             if (!cancelled && !searchDone && !stopRequested) {
               const elapsedSearch = startedAt === null ? 0 : Math.max(0, performance.now() - startedAt);
               budget = smoothSearchBudget(budget, refined.searchMs + hesitationExtra, elapsedSearch);
@@ -336,6 +340,7 @@ export default function App() {
         setEngineErr("引擎返回的着法与当前局面不符，可以重试");
         return;
       }
+      if (humanColor === "ai" && aiStep.current) { aiStep.current = false; setAiPaused(true); }
       p.by = "engine";
       p.ms = performance.now() - t0;
       p.note = plan?.reason;
@@ -350,7 +355,7 @@ export default function App() {
       setThinking(null);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [engineReady, over, editor, humanColor, chess, kick]);
+  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick]);
 
   useEffect(() => {
     if (!thinking) return;
@@ -522,12 +527,15 @@ export default function App() {
     setStartFen(fen);
     setPlies([]);
     setHumanColor(side === "r" ? (Math.random() < 0.5 ? "w" : "b") : side);
+    aiStep.current = false;
+    setAiPaused(false);
     setKick((k) => k + 1);
     setTab("analysis");
   };
 
   const undoCount = useMemo(() => {
     if (plies.length === 0) return 0;
+    if (humanColor === "ai") return 1;
     for (let n = 1; n <= plies.length; n++) {
       const t = turnOf(fens[plies.length - n]);
       if (humanColor === "both" || t === humanColor) return n;
@@ -537,6 +545,7 @@ export default function App() {
 
   const undo = () => {
     if (!undoCount) return;
+    if (humanColor === "ai") setAiPaused(true);
     cancelReview();
     const removed = plies.slice(plies.length - undoCount);
     setPlies(plies.slice(0, plies.length - undoCount));
@@ -551,6 +560,7 @@ export default function App() {
 
   const redoMove = () => {
     if (!redo.length) return;
+    if (humanColor === "ai") setAiPaused(true);
     if (reviewActive.current) { cancelReview(); showToast("棋谱发生变化，复盘已停止；已有结果保留。"); }
     const take: Ply[] = [];
     let len = plies.length;
@@ -558,7 +568,7 @@ export default function App() {
       take.push(p);
       len++;
       const fen = p.fenAfter;
-      if (humanColor === "both" || turnOf(fen) === humanColor) break;
+      if (humanColor === "both" || humanColor === "ai" || turnOf(fen) === humanColor) break;
     }
     setPlies([...plies, ...take]);
     setRedo(redo.slice(take.length));
@@ -571,14 +581,14 @@ export default function App() {
 
   const resign = () => {
     if (over) return;
-    const loser: Color = humanColor === "both" ? turn : humanColor;
+    const loser: Color = humanColor === "both" || humanColor === "ai" ? turn : humanColor;
     setForced({ text: `${COLOR_ZH[loser]}认输，${COLOR_ZH[opp(loser)]}获胜`, winner: opp(loser) });
     cancelThinkingOnly();
   };
   const cancelThinkingOnly = () => setThinking(null);
 
   const offerDraw = () => {
-    if (over || humanColor === "both") return;
+    if (over || humanColor === "both" || humanColor === "ai") return;
     const rec = recOf(liveFen);
     const eng = opp(humanColor);
     if (!rec || !rec.lines[0] || rec.depth < 10) {
@@ -601,6 +611,7 @@ export default function App() {
   };
 
   const goto = (i: number) => {
+    if (humanColor === "ai" && i < plies.length) { aiStep.current = false; setAiPaused(true); }
     setView(i >= plies.length ? null : Math.max(0, i));
     setSelected(null);
     setPromo(null);
@@ -608,7 +619,7 @@ export default function App() {
   };
 
   const swapSides = () => {
-    if (humanColor === "both") {
+    if (humanColor === "both" || humanColor === "ai") {
       showToast("当前为双方都由你操作的模式");
       return;
     }
@@ -685,10 +696,10 @@ export default function App() {
 
   const PlayerBar = ({ color }: { color: Color }) => {
     const isHuman = humanColor === "both" || humanColor === color;
-    const lost = color === "w" ? mat.lostB : mat.lostW; // 该方吃掉的对方棋子
+    const lost = plies.slice(0, viewIdx).filter(p => p.color === color && p.captured).map(p => p.captured!); // 自定义起始局面不应显示虚构的吃子
     const diff = color === "w" ? mat.wVal - mat.bVal : mat.bVal - mat.wVal;
-    const engineThinking = !isHuman && thinking && !over;
-    const lv = LEVELS[settings.level];
+    const engineThinking = !isHuman && thinking && !over && color === turn;
+    const lv = LEVELS[humanColor === "ai" ? (color === "w" ? settings.aiWhiteLevel : settings.aiBlackLevel) : settings.level];
     return (
       <div className="playerbar flex items-center justify-between gap-2 px-1">
         <div className="flex min-w-0 items-center gap-2">
@@ -740,6 +751,8 @@ export default function App() {
         </button>
       </span>
     );
+  } else if (humanColor === "ai" && aiPaused) {
+    statusNode = <span className="text-amber-300">AI 对战已暂停 · {COLOR_ZH[turn]}待走</span>;
   } else if (humanTurn) {
     statusNode = (
       <span className="text-emerald-300">
@@ -771,8 +784,8 @@ export default function App() {
   const makePgn = () => {
     const c = replay(startFen, plies);
     c.setHeader("Event", "Chess workspace");
-    c.setHeader("White", humanColor === "both" ? "Human" : humanColor === "w" ? "Human" : "Stockfish 19 lite");
-    c.setHeader("Black", humanColor === "both" ? "Human" : humanColor === "b" ? "Human" : "Stockfish 19 lite");
+    c.setHeader("White", humanColor === "ai" ? `Stockfish 19 Lite (${LEVELS[settings.aiWhiteLevel].elo})` : humanColor === "both" ? "Human" : humanColor === "w" ? "Human" : "Stockfish 19 lite");
+    c.setHeader("Black", humanColor === "ai" ? `Stockfish 19 Lite (${LEVELS[settings.aiBlackLevel].elo})` : humanColor === "both" ? "Human" : humanColor === "b" ? "Human" : "Stockfish 19 lite");
     if (result) c.setHeader("Result", result.winner === "draw" ? "1/2-1/2" : result.winner === "w" ? "1-0" : "0-1");
     return c.pgn();
   };
@@ -913,10 +926,12 @@ export default function App() {
             <button className="btn" onClick={redoMove} disabled={!redo.length}><Icon name="redo" />重做</button>
             <button className="btn" onClick={flip}><Icon name="flip" />翻转</button>
             <button className="btn" onClick={showHint} disabled={!canPlay}><Icon name="hint" />提示</button>
-            <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both"}><Icon name="draw" />求和</button>
-            <button className="btn" onClick={resign} disabled={over}><Icon name="flag" />认输</button>
+            <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both" || humanColor === "ai"}><Icon name="draw" />求和</button>
+            <button className="btn" onClick={resign} disabled={over || humanColor === "ai"}><Icon name="flag" />认输</button>
             <button className="btn" onClick={() => setEditor(true)}><Icon name="edit" />编辑</button>
           </div>
+
+          {humanColor === "ai" && <div className="ai-match-controls"><span>AI 对战 · 白 {LEVELS[settings.aiWhiteLevel].elo} / 黑 {LEVELS[settings.aiBlackLevel].elo}</span><button className="btn" onClick={() => { aiStep.current = false; setAiPaused(p => !p); }} disabled={over}>{aiPaused ? "继续对战" : "暂停对战"}</button>{aiPaused && <button className="btn" disabled={over || !engineReady} onClick={() => { aiStep.current = true; setAiPaused(false); }}>走一步</button>}<small>悔棋或重做后自动暂停；棋力调整在下一步生效。</small></div>}
 
           <div className="file-actions">
             <button

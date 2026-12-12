@@ -45,6 +45,8 @@ export interface Ply {
 
 export interface Settings {
   level: number;
+  aiWhiteLevel: number;
+  aiBlackLevel: number;
   humanLike: boolean;
   pace: number; // 0 快 1 正常 2 慢
   fixedMs: number;
@@ -57,7 +59,7 @@ export interface Settings {
   sound: boolean;
   coords: boolean;
   userOnTop: boolean;
-  side: "w" | "b" | "r" | "both";
+  side: "w" | "b" | "r" | "both" | "ai";
   autoQueen: boolean;
   hashMb: number;
   previewMs: number;
