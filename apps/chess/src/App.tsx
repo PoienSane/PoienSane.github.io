@@ -215,7 +215,7 @@ export default function App() {
 
   // —— 落子 ——
   const commitPly = useCallback((p: Ply, byHuman: boolean) => {
-    if (reviewActive.current) { cancelReview(); showToast("棋谱发生变化，复盘已停止；已有结果保留。"); }
+    if (reviewActive.current) cancelReview();
     setPlies((prev) => [...prev, p]);
     setRedo([]);
     setSelected(null);
@@ -445,61 +445,62 @@ export default function App() {
 
   }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, settings.hashMb, mpv, !!reviewing, ingest]);
 
-  // Ratings use two completed searches at the same root, depth, single-PV and history.
+  // Cache is keyed by the full move history and engine settings, never just FEN.
   const reviewKey = (root: string, path: string[], depth: number, hash: number) => JSON.stringify([root, path, depth, hash]);
-  const runReview = async () => {
-    if (!engineReady || reviewActive.current || !plies.length) return;
-    reviewActive.current = true;
-    setEngineErr(null);
-    const token = ++reviewToken.current;
-    const moves = [...plies], fs = [...fens], root = startFen;
-    const depth = sRef.current.reviewDepth, hashMb = sRef.current.hashMb;
-    const { analyzer } = getEngines();
-    setReviewing({ done: 0, total: moves.length, depth: 0, target: depth, nps: 0 });
-    try {
-      for (let i = 0; i < moves.length; i++) {
-        if (reviewToken.current !== token) return;
-        const prefix = moves.slice(0, i).map(p => p.uci);
-        const key = reviewKey(root, [...prefix, moves[i].uci], depth, hashMb);
-        if (!reviewResults.current.has(key)) {
-          const search = async (restricted: boolean) => {
-            let lastUpdate = 0;
-            const h = analyzer.search({ fen: root, moves: prefix, multipv: 1, depth,
-              ...(restricted ? { searchmoves: [moves[i].uci] } : {}),
-              options: { Hash: hashMb, UCI_LimitStrength: false, "Skill Level": 20 } }, inf => {
-              if (reviewToken.current !== token) return;
-              if (!restricted) ingest(fs[i], inf);
-              if (inf.multipv === 1 && performance.now() - lastUpdate >= 250) {
-                lastUpdate = performance.now();
-                setReviewing(prev => prev && reviewToken.current === token ? { ...prev, depth: inf.depth, nps: inf.nps } : prev);
-              }
-            });
-            reviewHandle.current = h;
-            return h.promise;
-          };
-          const best = await search(false);
-          if (reviewToken.current !== token) return;
-          const actual = await search(true);
-          if (reviewToken.current !== token) return;
-          const result = actual.best === moves[i].uci ? classifyRootPair(best.infos.find(x => x.multipv === 1), actual.infos.find(x => x.multipv === 1), best.best, moves[i].uci, fs[i], depth) : null;
-          if (result) reviewResults.current.set(key, result);
-          // Unstable/mate/incomplete searches deliberately stay ungraded.
-        }
-        setReviewing({ done: i + 1, total: moves.length, depth: 0, target: depth, nps: 0 });
-        scheduleTick();
-      }
-    } catch (err) {
-      if (reviewToken.current === token) setEngineErr(`复盘未完成：${String(err)}`);
-    } finally {
-      if (reviewToken.current === token) { reviewActive.current = false; reviewHandle.current = null; setReviewing(null); }
-    }
-  };
-
-  // Repetition history and search settings are part of the cache key, unlike FEN-only display analysis.
   const reviews: (PlyReview | null)[] = useMemo(() => {
     const path: string[] = [];
     return plies.map(p => { path.push(p.uci); return reviewResults.current.get(reviewKey(startFen, path, settings.reviewDepth, settings.hashMb)) ?? null; });
   }, [startFen, plies, settings.reviewDepth, settings.hashMb, tick]);
+
+  // Analyse only the currently viewed move, after a short navigation debounce.
+  // Cancel immediately on position changes; incomplete, mate, or contradictory
+  // searches stay unrated rather than inventing a label.
+  useEffect(() => {
+    if (!engineReady || settings.analysisLevel === 0 || viewIdx < 1 || viewIdx > plies.length) return;
+    const i = viewIdx - 1, move = plies[i];
+    const prefix = plies.slice(0, i).map(p => p.uci);
+    const depth = settings.reviewDepth, hashMb = settings.hashMb;
+    const key = reviewKey(startFen, [...prefix, move.uci], depth, hashMb);
+    if (reviewResults.current.has(key)) return;
+    let disposed = false;
+    const timer = window.setTimeout(() => {
+      if (disposed) return;
+      reviewActive.current = true;
+      const token = ++reviewToken.current;
+      const { analyzer } = getEngines();
+      setReviewing({done: 0, total: 1, depth: 0, target: depth, nps: 0});
+      const search = async (restricted: boolean) => {
+        let lastUpdate = 0;
+        const h = analyzer.search({fen:startFen, moves:prefix, multipv:1, depth,
+          ...(restricted ? {searchmoves:[move.uci]} : {}),
+          options:{Hash:hashMb, UCI_LimitStrength:false, "Skill Level":20}}, inf => {
+          if (reviewToken.current === token && inf.multipv === 1 && performance.now() - lastUpdate >= 250) {
+            lastUpdate = performance.now();
+            setReviewing(prev => prev ? {...prev, depth:inf.depth, nps:inf.nps} : prev);
+          }
+        });
+        reviewHandle.current = h;
+        const deadline = window.setTimeout(() => h.stop(), 15000);
+        try { return await h.promise; } finally { window.clearTimeout(deadline); }
+      };
+      (async () => {
+        try {
+          const best = await search(false);
+          if (disposed || reviewToken.current !== token) return;
+          const actual = await search(true);
+          if (disposed || reviewToken.current !== token) return;
+          const result = actual.best === move.uci ? classifyRootPair(best.infos.find(x => x.multipv === 1), actual.infos.find(x => x.multipv === 1), best.best, move.uci, fens[i], depth) : null;
+          if (result) reviewResults.current.set(key, result);
+          scheduleTick();
+        } catch { /* Do not assign a grade if the search fails. */ }
+        finally {
+          if (reviewToken.current === token) { reviewActive.current = false; reviewHandle.current = null; setReviewing(null); }
+        }
+      })();
+    }, 350);
+    return () => { disposed = true; window.clearTimeout(timer); cancelReview(); };
+  }, [engineReady, settings.analysisLevel, settings.reviewDepth, settings.hashMb, startFen, plies, fens, viewIdx, cancelReview]);
+
   const points = useMemo(
     () =>
       fens.map((f) => {
@@ -561,7 +562,7 @@ export default function App() {
   const redoMove = () => {
     if (!redo.length) return;
     if (humanColor === "ai") setAiPaused(true);
-    if (reviewActive.current) { cancelReview(); showToast("棋谱发生变化，复盘已停止；已有结果保留。"); }
+    if (reviewActive.current) cancelReview();
     const take: Ply[] = [];
     let len = plies.length;
     for (const p of redo) {
@@ -914,7 +915,6 @@ export default function App() {
                           className="btn !bg-indigo-500/80 !text-white"
                           onClick={() => {
                             setTab("moves");
-                            runReview();
                           }}
                         >
                           <Icon name="review" />复盘分析
@@ -1002,17 +1002,11 @@ export default function App() {
               </span>
             )}
           </div>
-          {lastPly && settings.analysisLevel >= 2 && reviews[viewIdx - 1] && lastPly.by === "human" && (
-            <div className={`mt-2 rounded-lg px-3 py-1.5 text-sm ring-1 ring-white/10 ${CLS_META[reviews[viewIdx - 1]!.cls].bg}`}>
-              你的 <b>{lastPly.san}</b>：
-              <span className={CLS_META[reviews[viewIdx - 1]!.cls].color}>
-                {CLS_META[reviews[viewIdx - 1]!.cls].sym} {CLS_META[reviews[viewIdx - 1]!.cls].zh}
-              </span>
-              {reviews[viewIdx - 1]!.bestSan && reviews[viewIdx - 1]!.cls !== "best" && reviews[viewIdx - 1]!.cls !== "great" && (
-                <span className="text-zinc-300">　（引擎首选 {reviews[viewIdx - 1]!.bestSan}）</span>
-              )}
-            </div>
-          )}
+          {lastPly && settings.analysisLevel > 0 && <div className="move-grade" role="status" aria-live="polite">
+            <span>{lastPly.color === "w" ? "白方" : "黑方"} <b>{lastPly.san}</b></span>
+            {reviews[viewIdx - 1] ? <><strong className={CLS_META[reviews[viewIdx - 1]!.cls].color}>{CLS_META[reviews[viewIdx - 1]!.cls].sym} {CLS_META[reviews[viewIdx - 1]!.cls].zh}</strong>{reviews[viewIdx - 1]!.bestSan && reviews[viewIdx - 1]!.cls !== "best" && <span>引擎首选 {reviews[viewIdx - 1]!.bestSan}</span>}</> : <span>{reviewing ? "正在评价…" : engineReady ? "暂未评级" : "等待引擎"}</span>}
+            <small>引擎估计</small>
+          </div>}
         </section>
 
         {/* 右：面板 */}
@@ -1050,7 +1044,6 @@ export default function App() {
               onPrevious={() => goto(viewIdx - 1)}
               onLatest={() => goto(plies.length)}
               isLatest={live}
-              onReview={runReview}
               orientation={bottom}
               theme={theme}
               previewMs={settings.previewMs}
@@ -1075,9 +1068,6 @@ export default function App() {
               onSelect={goto}
               onInspect={i => { goto(i); setTab("analysis"); }}
               onAnalyze={() => setTab("analysis")}
-              onReview={runReview}
-              onCancelReview={cancelReview}
-              reviewing={reviewing}
               opening={opening}
               showMarks={true}
             />

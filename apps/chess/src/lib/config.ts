@@ -72,7 +72,7 @@ export const DEFAULT_SETTINGS: Settings = {
   fixedMs: 1000,
   analysisLevel: 3,
   depthCap: 22,
-  reviewDepth: 16,
+  reviewDepth: 12,
   arrows: true,
   arrowCount: 1,
   legal: true,

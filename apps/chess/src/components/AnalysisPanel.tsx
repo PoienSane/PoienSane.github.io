@@ -27,7 +27,6 @@ interface Props {
   onPrevious: () => void;
   onLatest: () => void;
   isLatest: boolean;
-  onReview: () => void;
   orientation: Color;
   theme: "light" | "dark";
   previewMs: number;
@@ -52,7 +51,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
-export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, onReview, orientation, theme, previewMs, animate }: Props) {
+export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, orientation, theme, previewMs, animate }: Props) {
   const facts = useMemo(() => level >= 2 ? positionInsights(fen) : [], [fen, level]);
   const position = useMemo(() => level >= 2 ? positionLesson(fen) : null, [fen, level]);
   const moveComment = useMemo(() => level >= 2 && last ? moveLesson(last.fenBefore, last.uci, last.rev) : null, [level, last?.fenBefore, last?.uci, last?.rev]);
@@ -82,7 +81,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
   })();
 
   return (
-    <div className="space-y-4 p-4">
+    <div className="space-y-3 p-3">
       {/* 评估总览 */}
       <div className="flex items-end justify-between gap-3">
         <div>
@@ -92,7 +91,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         <div className="text-right text-xs text-zinc-400">
           <div className="flex items-center justify-end gap-1.5">
             {running && <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-emerald-400" />}
-            {gameOver ? "对局结束" : reviewing ? "全盘复盘中" : running ? "引擎计算中" : rec ? "分析已暂停" : "等待分析"}
+            {gameOver ? "对局结束" : reviewing ? "当前着法评价中" : running ? "引擎计算中" : rec ? "分析已暂停" : "等待分析"}
           </div>
           <div className="mt-0.5">
             深度 {rec?.depth ?? 0} / {depthCap >= 99 ? "∞" : depthCap}
@@ -135,10 +134,9 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
                 {CLS_META[last.rev.cls].sym} {CLS_META[last.rev.cls].zh}
               </span>
             ) : (
-              <span className="text-xs text-zinc-500">{reviewing ? "同深度复盘中…" : "未评级：需要同深度复盘"}</span>
+              <span className="text-xs text-zinc-500">{reviewing ? "正在评价…" : "暂未评级（数据不足或不稳定）"}</span>
             )}
           </div>
-          {!last.rev && !reviewing && <button type="button" className="file-action mt-1" onClick={onReview}>开始同深度复盘</button>}
           {moveComment && <div className="move-comment" data-move-comment><p>{moveComment.text}</p>{moveComment.warning && <p className="move-warning">{moveComment.warning}</p>}{moveComment.tips.length > 0 && <details className="move-lesson"><summary>学习提示</summary>{moveComment.tips.map(tip => <p key={tip}>{tip}</p>)}</details>}</div>}
           {last.rev && <div className="move-change"><div>{COLOR_ZH[last.color]}胜势估计 · 首选 / 实战 <strong>{last.rev.wpBefore.toFixed(1)}%</strong> → <strong>{last.rev.wpAfter.toFixed(1)}%</strong> <span>（{last.rev.wpAfter - last.rev.wpBefore >= 0 ? "+" : ""}{(last.rev.wpAfter - last.rev.wpBefore).toFixed(1)} 个百分点）</span></div><small>同一走前局面、同深度单线搜索；为分数换算，不是实际获胜概率。</small></div>}
           <div className="mt-2 flex flex-wrap gap-2"><button className="file-action" onClick={onPrevious}>查看走前局面</button></div>
