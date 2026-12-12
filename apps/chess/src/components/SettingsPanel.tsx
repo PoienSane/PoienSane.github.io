@@ -17,8 +17,6 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
 );
 
 export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props) {
-  const eloLevels = LEVELS.map((l, i) => ({ l, i })).filter(({l}) => l.opts.UCI_LimitStrength === true).sort((a,b) => Number(a.l.opts.UCI_Elo) - Number(b.l.opts.UCI_Elo));
-  const eloIndex = eloLevels.findIndex(({i}) => i === s.level);
   return (
     <div className="settings-layout space-y-5 p-4">
       <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true">◇</span></div>
@@ -37,7 +35,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
             ]}
           />
         </div>
-        <div className="ai-config"><strong>AI 对战双方棋力</strong><p>选择 AI 对战后开新局；两方共用思考方式，参数仅代表引擎设置。</p>{(['w','b'] as const).map(color => <label key={color}>{color === 'w' ? '白方 AI' : '黑方 AI'}<select className="setting-select" aria-label={`${color === 'w' ? '白方' : '黑方'} AI 棋力`} value={color === 'w' ? s.aiWhiteLevel : s.aiBlackLevel} onChange={e => set(color === 'w' ? {aiWhiteLevel:Number(e.target.value)} : {aiBlackLevel:Number(e.target.value)})}>{LEVELS.map((l,i) => <option key={i} value={i}>{l.name} · {l.elo}</option>)}</select></label>)}</div>
+
         <div>
           <div className="mb-1 text-xs text-zinc-400">我的棋子在棋盘</div>
           <Seg<boolean>
@@ -56,30 +54,24 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
       </Section>
 
       <Section title="引擎棋力">
-        <p className="text-xs leading-relaxed text-zinc-400">等级为引擎参数，不代表经过实测的真实等级分；当前使用单线程 Lite 版本。</p>
-        <div className="grid grid-cols-3 gap-1.5">
-          {LEVELS.slice(0, 9).map((l, i) => (
-            <button
-              key={l.name}
-              type="button" aria-pressed={s.level === i}
-              onClick={() => set({ level: i })}
-              className={`rounded-lg px-1.5 py-2 text-center text-xs leading-tight transition ring-1 ${
-                s.level === i ? "bg-emerald-500/25 text-white ring-emerald-400" : "bg-white/5 text-zinc-300 ring-white/10 hover:bg-white/10"
-              }`}
-            >
-              <div className="font-semibold">{l.name}</div>
-              <div className="mt-0.5 font-mono text-[10px] text-zinc-400">{l.elo}</div>
-            </button>
-          ))}
-        </div>
-        <details className="analysis-details"><summary>更多棋力参数{(s.level >= 9) ? ` · ${LEVELS[s.level].name}` : ""}</summary>
-          <p className="strength-help">UCI 参数从低到高排列；档位更密不代表实际棋力严格递增。</p>
-          {eloIndex >= 0 && <div className="strength-slider"><label htmlFor="strength-range">微调棋力 <strong>{LEVELS[s.level].elo}</strong></label><input id="strength-range" type="range" min={0} max={eloLevels.length - 1} value={eloIndex} aria-label="微调 UCI 棋力" aria-valuetext={LEVELS[s.level].elo} onChange={e => set({level:eloLevels[Number(e.target.value)].i})} /></div>}
-          <div className="strength-grid">{LEVELS.map((l, i) => ({ l, i })).filter(({i,l}) => i >= 9 && l.opts.UCI_LimitStrength === true).sort((a,b) => Number(a.l.opts.UCI_Elo) - Number(b.l.opts.UCI_Elo)).map(({l, i}) => <button key={l.name} className={`strength-extra ${s.level === i ? "active" : ""}`} aria-pressed={s.level === i} onClick={() => set({ level: i })}>{l.elo.replace("UCI ", "")}</button>)}</div>
-          <div className="strength-subheading">Skill Level 参数</div>
-          <div className="strength-grid">{LEVELS.map((l, i) => ({ l, i })).filter(({i,l}) => i >= 9 && l.opts.UCI_LimitStrength === false).sort((a,b) => Number(a.l.opts["Skill Level"]) - Number(b.l.opts["Skill Level"])).map(({l, i}) => <button key={l.name} className={`strength-extra ${s.level === i ? "active" : ""}`} aria-pressed={s.level === i} onClick={() => set({level:i})}>{l.name}</button>)}</div>
-        </details>
-        <p className="text-xs text-zinc-400">{LEVELS[s.level].blurb}（下一步引擎走棋时生效）</p>
+        <p className="text-xs leading-relaxed text-zinc-400">棋力是引擎参数，并非实测等级分；使用单线程 Lite 引擎，调整在下一步生效。</p>
+        {s.side === "ai" ? (
+          <div className="ai-strengths">
+            {(["w", "b"] as const).map(color => <label key={color}>{color === "w" ? "白方" : "黑方"}棋力
+              <select className="setting-select" aria-label={`${color === "w" ? "白方" : "黑方"} AI 棋力`} value={color === "w" ? s.aiWhiteLevel : s.aiBlackLevel} onChange={e => set(color === "w" ? { aiWhiteLevel: Number(e.target.value) } : { aiBlackLevel: Number(e.target.value) })}>
+                {LEVELS.map((l, i) => <option key={i} value={i}>{l.name} · {l.elo}</option>)}
+              </select>
+            </label>)}
+            <p>双方共用下方的思考方式。</p>
+          </div>
+        ) : s.side !== "both" ? (
+          <label className="strength-select">对手棋力
+            <select className="setting-select" aria-label="对手棋力" value={s.level} onChange={e => set({ level: Number(e.target.value) })}>
+              {LEVELS.map((l, i) => <option key={i} value={i}>{l.name} · {l.elo}</option>)}
+            </select>
+            <span>{LEVELS[s.level].blurb}</span>
+          </label>
+        ) : <p className="text-xs text-zinc-400">双方手动走棋时无需设置对手棋力。</p>}
       </Section>
 
       <Section title="思考方式">

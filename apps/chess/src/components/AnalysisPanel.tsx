@@ -27,7 +27,7 @@ interface Props {
   onPrevious: () => void;
   onLatest: () => void;
   isLatest: boolean;
-  quickIncomplete: boolean;
+  onReview: () => void;
   orientation: Color;
   theme: "light" | "dark";
   previewMs: number;
@@ -52,7 +52,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
-export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme, previewMs, animate }: Props) {
+export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, onReview, orientation, theme, previewMs, animate }: Props) {
   const facts = useMemo(() => level >= 2 ? positionInsights(fen) : [], [fen, level]);
   const position = useMemo(() => level >= 2 ? positionLesson(fen) : null, [fen, level]);
   const moveComment = useMemo(() => level >= 2 && last ? moveLesson(last.fenBefore, last.uci, last.rev) : null, [level, last?.fenBefore, last?.uci, last?.rev]);
@@ -135,13 +135,14 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
                 {CLS_META[last.rev.cls].sym} {CLS_META[last.rev.cls].zh}
               </span>
             ) : (
-              <span className="text-xs text-zinc-500">{quickIncomplete || !running ? "深度不足，可运行全盘复盘" : "正在准备点评…"}</span>
+              <span className="text-xs text-zinc-500">{reviewing ? "同深度复盘中…" : "未评级：需要同深度复盘"}</span>
             )}
           </div>
+          {!last.rev && !reviewing && <button type="button" className="file-action mt-1" onClick={onReview}>开始同深度复盘</button>}
           {moveComment && <div className="move-comment" data-move-comment><p>{moveComment.text}</p>{moveComment.warning && <p className="move-warning">{moveComment.warning}</p>}{moveComment.tips.length > 0 && <details className="move-lesson"><summary>学习提示</summary>{moveComment.tips.map(tip => <p key={tip}>{tip}</p>)}</details>}</div>}
-          {last.rev && <div className="move-change"><div>{COLOR_ZH[last.color]}方胜势估计 <strong>{last.rev.wpBefore.toFixed(1)}%</strong> → <strong>{last.rev.wpAfter.toFixed(1)}%</strong> <span>（{last.rev.wpAfter - last.rev.wpBefore >= 0 ? "+" : ""}{(last.rev.wpAfter - last.rev.wpBefore).toFixed(1)} 个百分点）</span></div><small>引擎评估换算，非实际获胜概率；前后搜索深度可能不同。</small></div>}
+          {last.rev && <div className="move-change"><div>{COLOR_ZH[last.color]}胜势估计 · 首选 / 实战 <strong>{last.rev.wpBefore.toFixed(1)}%</strong> → <strong>{last.rev.wpAfter.toFixed(1)}%</strong> <span>（{last.rev.wpAfter - last.rev.wpBefore >= 0 ? "+" : ""}{(last.rev.wpAfter - last.rev.wpBefore).toFixed(1)} 个百分点）</span></div><small>同一走前局面、同深度单线搜索；为分数换算，不是实际获胜概率。</small></div>}
           <div className="mt-2 flex flex-wrap gap-2"><button className="file-action" onClick={onPrevious}>查看走前局面</button></div>
-          {last.rev && <div className="mt-1 text-[11px] text-zinc-400">估算 · 前 {last.rev.depthBefore === 99 ? "终局" : `深度 ${last.rev.depthBefore}`} / 后 {last.rev.depthAfter === 99 ? "终局" : `深度 ${last.rev.depthAfter}`}</div>}
+          {last.rev && <div className="mt-1 text-[11px] text-zinc-400">同局面配对 · 深度 {last.rev.depthBefore} / {last.rev.depthAfter}</div>}
           {last.rev && last.rev.cls !== "best" && last.rev.cls !== "great" && last.rev.bestSan && (
             <div className="mt-1 text-sm text-zinc-300">
               走前引擎首选：<b className="text-white">{last.rev.bestSan}</b>
