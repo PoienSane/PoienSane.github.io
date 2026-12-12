@@ -1,3 +1,4 @@
+import ReviewMoments from "./ReviewMoments";
 import { useMemo } from "react";
 import type { Ply } from "../lib/types";
 import { CLS_META, accuracyOf, type PlyReview } from "../lib/analysis";
@@ -136,17 +137,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
         <small>按不精确及失误标签定位；未分析着法不会计入。</small>
       </div>}
 
-      {covered > 0 && <section className="coach-card" aria-label="复盘要点">
-        <div className="coach-heading"><b>复盘要点</b><span>已点评 {covered} / {plies.length} 手</span></div>
-        {moments.length ? <>
-          <p>优先比较这些变化，先看将军、吃子和直接威胁。</p>
-          <div className="coach-list">{moments.map(m => <button key={m.index} onClick={() => onInspect(m.index)} className="coach-moment">
-            <span><strong>{m.number} {m.move}</strong><small>{m.side} · 引擎候选 {m.alternative}</small></span><span className="coach-arrow" aria-hidden="true">›</span>
-            <span className="coach-cue">{m.warning ? `${m.warning}。` : ""}候选着法：{m.cue}；比较走后对方的应对。</span>
-          </button>)}</div>
-          <p>按同深度配对估计损失排序；将杀或搜索不稳定时不评级，原因需结合变例判断。</p>
-        </> : <p>已点评着法暂无达到提示门槛的偏差。{covered < plies.length ? "继续复盘可覆盖更多局面。" : "结果仅供参考。"}</p>}
-      </section>}
+      {covered > 0 && <ReviewMoments moments={moments} covered={covered} total={plies.length} onInspect={onInspect} />}
 
       {showMarks && (accW !== null || accB !== null) && (
         <div className="grid grid-cols-2 gap-2">

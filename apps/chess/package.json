@@ -11,7 +11,8 @@
     "test": "node scripts/test-core.mjs && node tests/publish.cjs",
     "test:browser": "node tests/browser.cjs",
     "build:site": "vite build && node scripts/publish.mjs",
-    "test:editor-ai": "node tests/editor-ai.cjs"
+    "test:editor-ai": "node tests/editor-ai.cjs",
+    "test:review-style": "node tests/review-style.cjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",

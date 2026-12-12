@@ -1,3 +1,6 @@
+import Icon from "./Icon";
+import StrengthSelect from "./StrengthSelect";
+import { ENGINE_STYLES } from "../lib/engineStyle";
 import type { Settings } from "../lib/types";
 import { ANALYSIS_LEVELS, DEPTH_CAPS, FIXED_TIMES, LEVELS, PACES } from "../lib/config";
 import { Seg, Toggle } from "./widgets";
@@ -19,7 +22,7 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
 export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props) {
   return (
     <div className="settings-layout space-y-5 p-4">
-      <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true">◇</span></div>
+      <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true"><Icon name="settings" /></span></div>
       <Section title="对局">
         <div>
           <div className="mb-1 text-xs text-zinc-400">对局方式（立即应用到当前局面）</div>
@@ -58,23 +61,25 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
         {s.side === "ai" ? (
           <div className="ai-strengths">
             {(["w", "b"] as const).map(color => <label key={color}>{color === "w" ? "白方" : "黑方"}棋力
-              <select className="setting-select" aria-label={`${color === "w" ? "白方" : "黑方"} AI 棋力`} value={color === "w" ? s.aiWhiteLevel : s.aiBlackLevel} onChange={e => set(color === "w" ? { aiWhiteLevel: Number(e.target.value) } : { aiBlackLevel: Number(e.target.value) })}>
-                {LEVELS.map((l, i) => <option key={i} value={i}>{l.name} · {l.elo}</option>)}
-              </select>
+              <StrengthSelect label={`${color === "w" ? "白方" : "黑方"} AI 棋力`} value={color === "w" ? s.aiWhiteLevel : s.aiBlackLevel} onChange={n => set(color === "w" ? { aiWhiteLevel: n } : { aiBlackLevel: n })} />
             </label>)}
             <p>双方共用下方的思考方式。</p>
           </div>
         ) : s.side !== "both" ? (
           <label className="strength-select">对手棋力
-            <select className="setting-select" aria-label="对手棋力" value={s.level} onChange={e => set({ level: Number(e.target.value) })}>
-              {LEVELS.map((l, i) => <option key={i} value={i}>{l.name} · {l.elo}</option>)}
-            </select>
+            <StrengthSelect label="对手棋力" value={s.level} onChange={n => set({level:n})} />
             <span>{LEVELS[s.level].blurb}</span>
           </label>
         ) : <p className="text-xs text-zinc-400">双方手动走棋时无需设置对手棋力。</p>}
       </Section>
 
       <Section title="思考方式">
+        <label className="strength-select">棋风
+          <select className="setting-select" aria-label="引擎棋风" value={s.engineStyle} onChange={e => set({engineStyle: e.target.value as Settings["engineStyle"]})}>
+            {ENGINE_STYLES.map(x => <option key={x.value} value={x.value}>{x.label}</option>)}
+          </select>
+          <span>{ENGINE_STYLES.find(x => x.value === s.engineStyle)?.hint} 多候选同深度且分数接近时才生效，不能保证棋力更强。</span>
+        </label>
         <Toggle
           on={s.humanLike}
           onChange={(v) => set({ humanLike: v })}

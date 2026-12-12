@@ -31,6 +31,7 @@ assert.equal(pawnFacts.find(x => x.label === '孤兵')!.value, '白 1 · 黑 0')
 import { fenKey, fenToPieces, piecesToFenBoard, replay, START_FEN, tryMove, validateFenStrict } from '../src/lib/chessutil';
 import { classifyRootPair, hasSearchDepth, wdlForWhite, wdlPercent, scoreStr, terminalRec, winPct } from '../src/lib/analysis';
 import { parseInfo } from '../src/engine/uci';
+import { styledMove } from '../src/lib/engineStyle';
 import { variationSteps } from '../src/lib/variation';
 import { reviewMoments, positionLesson, moveLesson } from '../src/lib/coach';
 import { displayAction } from '../src/lib/viewPolicy';
@@ -77,6 +78,18 @@ assert.equal(displayAction({fen:'a', rec:undefined}, {fen:'a', rec:update}, true
 const line = (move: string, cp: number, depth = 12) => ({depth, seldepth: depth, multipv: 1, cp, nodes: 1, nps: 1, time: 1, pv: [move]});
 const best = line('e2e4', 50), played = line('d2d4', -200);
 assert.equal(classifyRootPair(best, best, 'e2e4', 'e2e4', START_FEN, 12)?.cls, 'best');
+const styleBest = {...line('e2e4', 30), multipv:1};
+const styleAlt = {...line('d2d4', 15), multipv:2};
+assert.equal(styledMove(START_FEN, 'e2e4', [styleBest, styleAlt], 'quiet'), 'e2e4');
+assert.equal(styledMove(START_FEN, 'e2e4', [styleBest, {...styleAlt, pv:['e7e5']}], 'exchange'), 'e2e4');
+const captureFen = '4k3/8/8/8/3p4/4P3/8/4K3 w - - 0 1';
+const normal = {...line('e1e2', 30), multipv:1};
+const capture = {...line('e3d4', 0), multipv:2};
+assert.equal(styledMove(captureFen, 'e1e2', [normal,capture], 'exchange'), 'e3d4');
+assert.equal(styledMove(captureFen, 'e1e2', [normal,{...capture,depth:11}], 'exchange'), 'e1e2');
+assert.equal(styledMove(captureFen, 'e1e2', [normal,{...capture,cp:-100}], 'exchange'), 'e1e2');
+assert.equal(styledMove(captureFen, 'e1e2', [normal,{...capture,mate:2}], 'exchange'), 'e1e2');
+assert.equal(styledMove(captureFen, 'e1e2', [normal,capture], 'balanced'), 'e1e2');
 const rated = classifyRootPair(best, played, 'e2e4', 'd2d4', START_FEN, 12);
 assert(rated && rated.loss > 0);
 assert.equal(classifyRootPair(best, {...played, depth: 11}, 'e2e4', 'd2d4', START_FEN, 12), null);

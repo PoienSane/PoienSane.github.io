@@ -12,6 +12,11 @@ export interface ReviewMoment {
   loss: number;
   cue: string;
   warning?: string;
+  before: string;
+  after: string;
+  bestUci: string;
+  playedUci: string;
+  depth: number;
 }
 
 /** 只根据已有棋评选复盘要点，不推断引擎未证明的战术原因。 */
@@ -20,8 +25,16 @@ export function reviewMoments(plies: Ply[], reviews: (PlyReview | null)[], fens:
     const r = reviews[index], before = fens[index];
     if (!r || !before || !r.bestUci || !r.bestSan || !Number.isFinite(r.loss) || r.loss < 2 || r.bestUci === p.uci) return [];
     return [{ p, index, r, before }];
-  }).sort((a, b) => b.r.loss - a.r.loss || a.index - b.index).slice(0, 3);
-  return ranked.map(({ p, index, r, before }) => {
+  }).sort((a, b) => b.r.loss - a.r.loss || a.index - b.index);
+  // Greedy diversity: keep the largest estimated loss first, then gently prefer
+  // a different side and avoid clustering adjacent moves when losses are close.
+  const selected: typeof ranked = [];
+  while (ranked.length && selected.length < 6) {
+    const weight = (x: typeof ranked[number]) => x.r.loss * (selected.some(y => y.p.color === x.p.color) ? .85 : 1) * (selected.some(y => Math.abs(y.index - x.index) <= 2) ? .7 : 1);
+    ranked.sort((a, b) => weight(b) - weight(a) || b.r.loss - a.r.loss || a.index - b.index);
+    selected.push(ranked.shift()!);
+  }
+  return selected.map(({ p, index, r, before }) => {
     let warning: string | undefined;
     try {
       // 这是规则可直接验证的事实，而不是推测失误原因。
@@ -31,7 +44,7 @@ export function reviewMoments(plies: Ply[], reviews: (PlyReview | null)[], fens:
     } catch { /* 无效局面不生成提示 */ }
     return { index, warning, move: p.san, side: p.color === "w" ? "白方" : "黑方",
       number: `${before.split(" ")[5]}${p.color === "w" ? "." : "…"}`,
-      alternative: r.bestSan!, loss: r.loss, cue: explainMove(before, r.bestUci!)[0] ?? "比较后续变化" };
+      alternative: r.bestSan!, before, after: p.fenAfter, bestUci: r.bestUci!, playedUci: p.uci, depth: r.depthBefore, loss: r.loss, cue: explainMove(before, r.bestUci!)[0] ?? "比较后续变化" };
   });
 }
 

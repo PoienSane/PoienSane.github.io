@@ -116,7 +116,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
             <span className="text-2xl font-bold text-white">{sanOf(fen, best)}</span>
           </div>
           {level >= 3 && moveNames.length > 0 && <div className="mt-1 text-xs text-zinc-400">{moveNames[0]}</div>}
-          {level >= 2 && <div className="mt-2 flex items-start gap-1 text-[11px] text-zinc-400"><Icon name="chart" /><span>{stable === null ? "搜索记录尚少，推荐可能变化。" : stable ? "最近几次搜索首选一致；仍可能随深度变化。" : "最近几次搜索首选有变化，可等待更深搜索再判断。"}</span></div>}
+          {level >= 2 && <div className="mt-2 flex items-start gap-1 text-[11px] text-zinc-400"><Icon name="chart" /><span>{stable === null ? "箭头为引擎候选，至少搜索 8 层才显示；不保证最优。" : stable ? "近期首选一致；箭头仍是引擎估计，不保证最优。" : "首选有变化；可等待更深搜索，仍不能保证最优。"}</span></div>}
         </div>
       )}
       {rec?.terminal && <div className="rounded-xl bg-white/5 p-3 text-sm text-zinc-200">{rec.terminal}</div>}
