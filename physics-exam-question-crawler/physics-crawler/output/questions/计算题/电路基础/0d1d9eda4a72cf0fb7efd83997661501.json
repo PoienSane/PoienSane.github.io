@@ -1,0 +1,33 @@
+{
+  "id": "0d1d9eda4a72cf0fb7efd83997661501",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528589d0cc3c8.png\">如图所示，当只闭合开关$\\mathrm{S_{1}}$时，电流表的读数为$0.24\\,\\mathrm{A}$；当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电流表的读数为$0.34\\,\\mathrm{A}$；当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$时，电流表的读数为$0.3\\,\\mathrm{A}$．求：通过灯泡$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流各是多少？</p>",
+  "options": [],
+  "answer": "解：<br>当闭合开关$\\mathrm{S_{1}}$时电流表测通过$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$<br>当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时电流表测通过$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的电流$\\mathrm{I_{12}}$<br>当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$时电流表测通过$\\mathrm{L_{1}}$、$\\mathrm{L_{3}}$的电流$\\mathrm{I_{13}}$<br>通过$\\mathrm{L_{2}}$的电流：<br>$I_{2}=I_{12}-I_{1}=0.34\\,\\mathrm{A}-0.24\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，<br>通过$\\mathrm{L_{3}}$的电流：<br>$I_{3}=I_{13}-I_{1}=0.3\\,\\mathrm{A}-0.24\\,\\mathrm{A}=0.06\\,\\mathrm{A}$<br>答：通过灯泡$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流分别是$0.1\\,\\mathrm{A}$、$0.06\\,\\mathrm{A}$．<br>分析：（1）掌握并联电路电流的特点：并联电路的干路电流等于各支路电流之和；<br>（2）分析开关的闭合和断开对电路的影响，确定电流表所测的电路并结合并联电路的电流特点进行解答．<br>点评：此题考查了并联电路电流规律的应用及计算，分析出各种情况下电路的连接及电流表所测的电路是解决此题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，当只闭合开关$\\mathrm{S_{1}}$时，电流表的读数为$0.24\\,\\mathrm{A}$；当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电流表的读数为$0.34\\,\\mathrm{A}$；当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$时，电流表的读数为$0.3\\,\\mathrm{A}$．求：通过灯泡$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流各是多少？",
+  "answerText": "解：\n当闭合开关$\\mathrm{S_{1}}$时电流表测通过$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$\n当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时电流表测通过$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的电流$\\mathrm{I_{12}}$\n当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$时电流表测通过$\\mathrm{L_{1}}$、$\\mathrm{L_{3}}$的电流$\\mathrm{I_{13}}$\n通过$\\mathrm{L_{2}}$的电流：\n$I_{2}=I_{12}-I_{1}=0.34\\,\\mathrm{A}-0.24\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，\n通过$\\mathrm{L_{3}}$的电流：\n$I_{3}=I_{13}-I_{1}=0.3\\,\\mathrm{A}-0.24\\,\\mathrm{A}=0.06\\,\\mathrm{A}$\n答：通过灯泡$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流分别是$0.1\\,\\mathrm{A}$、$0.06\\,\\mathrm{A}$．\n分析：（1）掌握并联电路电流的特点：并联电路的干路电流等于各支路电流之和；\n（2）分析开关的闭合和断开对电路的影响，确定电流表所测的电路并结合并联电路的电流特点进行解答．\n点评：此题考查了并联电路电流规律的应用及计算，分析出各种情况下电路的连接及电流表所测的电路是解决此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528589d0cc3c8.png",
+      "local": "images/8a/8a306fb00b39280c11eeaed14364ea4f202e96fa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0d1d9eda4a72cf0fb7efd83997661501",
+  "textHash": "93fdaf8b61accf26e96f",
+  "crawledAt": "2026-12-12T09:48:34.903Z"
+}

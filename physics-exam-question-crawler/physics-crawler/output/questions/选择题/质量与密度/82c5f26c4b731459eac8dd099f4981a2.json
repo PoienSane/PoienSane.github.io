@@ -1,0 +1,45 @@
+{
+  "id": "82c5f26c4b731459eac8dd099f4981a2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>科学家通过精确的计算发现：9 g水中约含有$3.01\\times 10^{23}$个水分子．请你根据这一数据，估算出每一个水分子体积的大约值是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$1.6\\times 10^{-4}$ $cm^{3}$"
+    },
+    {
+      "label": "B",
+      "html": "$1.49\\times 10^{-23}$ $cm^{3}$"
+    },
+    {
+      "label": "C",
+      "html": "$2.99\\times 10^{-23}$ $cm^{3}$"
+    },
+    {
+      "label": "D",
+      "html": "$9.22\\times 10^{-23}$ $cm^{3}$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "本题要求我们首先会用密度公式计算出9 g水的体积，然后猜想水分子是紧密排列的，用总体积除以总个数，就得到每个分子的体积了．",
+  "answerIsImage": false,
+  "stemText": "科学家通过精确的计算发现：9 g水中约含有$3.01\\times 10^{23}$个水分子．请你根据这一数据，估算出每一个水分子体积的大约值是",
+  "answerText": "C 本题要求我们首先会用密度公式计算出9 g水的体积，然后猜想水分子是紧密排列的，用总体积除以总个数，就得到每个分子的体积了．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_82c5f26c4b731459eac8dd099f4981a2",
+  "textHash": "8317b2980c3753df4703",
+  "crawledAt": "2026-12-12T09:19:53.185Z"
+}

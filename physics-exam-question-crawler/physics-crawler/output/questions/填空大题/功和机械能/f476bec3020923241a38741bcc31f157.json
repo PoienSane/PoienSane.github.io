@@ -1,0 +1,61 @@
+{
+  "id": "f476bec3020923241a38741bcc31f157",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小华用一个动滑轮提升一个重为$400\\,\\mathrm{N}$的物体，所用的竖直拉力为$250\\,\\mathrm{N}$，物体在$10\\,\\mathrm{s}$内匀速上升$1\\,\\mathrm{m}$，在此过程中，拉力做功为________J，拉力的功率为________W，物体上升的速度是为________$m/s$，该动滑轮的机械效率为________．</p>",
+  "options": [],
+  "answer": "500 50 0.1 80%",
+  "analysis": "分析：从题可知，使用的是一个动滑轮，则$n=2$，可利用$s=2\\,\\mathrm{h}$求出拉力移动的距离，知道拉力大小，可利用公式$W_{\\text{总}}=FS$计算拉力做的总功；知道运动时间，可利用公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">计算拉力的功率；知道物体上升的高度，可利用公式V=<img src=\"https://thumb.zyjl.cn/pic5/latex/19305.png\">计算物体上升的速度，再利用公式$W_{\\text{有用}}=Gh$计算有用功，最后利用机械效率的公式求动滑轮的机械效率．<br>解答：从题可知，使用的是一个动滑轮，而$h=1\\,\\mathrm{m}$，<br>则拉力移动的距离为：$s=2\\,\\mathrm{h}=2\\times 1\\,\\mathrm{m}=2\\,\\mathrm{m}$，<br>∵$F=250\\,\\mathrm{N}$，<br>∴拉力做的总功为：$W_{\\text{总}}=Fs=250\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=500\\,\\mathrm{J}$，<br>而$t=10\\,\\mathrm{s}$，<br>∴拉力做功的功率为：P=<img src=\"https://thumb.zyjl.cn/pic5/latex/122869.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/289195.png\">$=50\\,\\mathrm{W}$，<br>物体上升的速度为：V=<img src=\"https://thumb.zyjl.cn/pic5/latex/19305.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/175449.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176930.png\">$=0.1\\,\\mathrm{m/s}$，<br>使用动滑轮做的有用功为：$W_{\\text{有用}}=Gh=400\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=400\\,\\mathrm{J}$，<br>故滑轮组的机械效率为：$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168653.png\">$=80\\%$．<br>故答案为：500，50，0.1，80%．<br>点评：本题考查了学生对有用功、总功、功率公式、机械效率公式、滑轮组$s=nh$的理解和运用，理解并求出有用功和总功是本题的关键．滑轮组的题目要先确定滑轮的性质，判断滑轮绳子段数，然后确定G、F、S、h之间的关系进行计算．",
+  "answerIsImage": false,
+  "stemText": "小华用一个动滑轮提升一个重为$400\\,\\mathrm{N}$的物体，所用的竖直拉力为$250\\,\\mathrm{N}$，物体在$10\\,\\mathrm{s}$内匀速上升$1\\,\\mathrm{m}$，在此过程中，拉力做功为________J，拉力的功率为________W，物体上升的速度是为________$m/s$，该动滑轮的机械效率为________．",
+  "answerText": "500 50 0.1 80% 分析：从题可知，使用的是一个动滑轮，则$n=2$，可利用$s=2\\,\\mathrm{h}$求出拉力移动的距离，知道拉力大小，可利用公式$W_{\\text{总}}=FS$计算拉力做的总功；知道运动时间，可利用公式P=[图]计算拉力的功率；知道物体上升的高度，可利用公式V=[图]计算物体上升的速度，再利用公式$W_{\\text{有用}}=Gh$计算有用功，最后利用机械效率的公式求动滑轮的机械效率．\n解答：从题可知，使用的是一个动滑轮，而$h=1\\,\\mathrm{m}$，\n则拉力移动的距离为：$s=2\\,\\mathrm{h}=2\\times 1\\,\\mathrm{m}=2\\,\\mathrm{m}$，\n∵$F=250\\,\\mathrm{N}$，\n∴拉力做的总功为：$W_{\\text{总}}=Fs=250\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=500\\,\\mathrm{J}$，\n而$t=10\\,\\mathrm{s}$，\n∴拉力做功的功率为：P=[图]$=$[图]$=50\\,\\mathrm{W}$，\n物体上升的速度为：V=[图]$=$[图]$=$[图]$=0.1\\,\\mathrm{m/s}$，\n使用动滑轮做的有用功为：$W_{\\text{有用}}=Gh=400\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=400\\,\\mathrm{J}$，\n故滑轮组的机械效率为：$\\eta =$[图]$=$[图]$=80\\%$．\n故答案为：500，50，0.1，80%．\n点评：本题考查了学生对有用功、总功、功率公式、机械效率公式、滑轮组$s=nh$的理解和运用，理解并求出有用功和总功是本题的关键．滑轮组的题目要先确定滑轮的性质，判断滑轮绳子段数，然后确定G、F、S、h之间的关系进行计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19305.png",
+      "local": "images/fc/fc0368bd19da8342694b2223e43f9776164c0098.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/122869.png",
+      "local": "images/3e/3e880f270dba7760ebf7255e3b935dc3373013ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/289195.png",
+      "local": "images/b4/b449147a2ca4160b866709413bfff42e5418e06a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/175449.png",
+      "local": "images/d9/d9b03914f479444cc4e041d097494e1a20813a89.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176930.png",
+      "local": "images/fe/fe176f1115295434cc36bf0105a693a3c9b75863.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/26908.png",
+      "local": "images/fb/fb38618da42704cb0bf60275700df9b615af2a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168653.png",
+      "local": "images/93/930caa7cbc2cb5eebfea7672b1805f1369be6ca3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f476bec3020923241a38741bcc31f157",
+  "textHash": "c6eefb0549854e5b8616",
+  "crawledAt": "2026-12-12T08:47:21.015Z"
+}

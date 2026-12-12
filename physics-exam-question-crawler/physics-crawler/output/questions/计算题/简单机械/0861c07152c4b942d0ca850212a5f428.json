@@ -1,0 +1,53 @@
+{
+  "id": "0861c07152c4b942d0ca850212a5f428",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>山东临淄管仲纪念馆内有一口铜钟，质量为2t.2013年4月，一男子钻到钟下玩耍，其他游客转动铜钟导致悬挂钟的绳索被扭断，该男子被困于钟内．闻讯赶到的消防员们迅速组装好滑轮组、站在地面一起向下拉绳将铜钟吊起，该男子趁机从钟下爬出脱困．（g取$10\\,\\mathrm{N/kg}$）问： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_ST/SYS201708151016443979474324_ST.001.png\" width=\"84\" height=\"218\"><br>（l）消防员们站在地面一起向下拉绳将铜钟吊起，请画出最省力的绳子绕法．<br>【答案】解：承重绳子的有效股数越多越省力，滑轮组绕法如图所示．<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_ST/SYS201708151016443979474324_ST.002.png\" width=\"84\" height=\"216\"><br>（1）消防员们在绳子自由端共施加$4000\\,\\mathrm{N}$的力，使铜钟在$1\\,\\mathrm{min}$内匀速缓慢上升$60\\,\\mathrm{cm}$，请计算绳子自由端拉力做功的功率．<br>（2）此过程中滑轮组的机械效率是多少？</p>",
+  "options": [],
+  "answer": "<br>（1）解：由图示滑轮组可知，承重绳子的有效股数$n=6$， </p><p>绳子自由端移动的距离$s=nh=6\\times 0.6\\,\\mathrm{m}=3.6\\,\\mathrm{m}$，</p><p>拉力做的功$W=Fs=4000\\,\\mathrm{N}\\times 3.6\\,\\mathrm{m}=14400\\,\\mathrm{J}$，</p><p>拉力的功率P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.001.png\" width=\"14\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.002.png\" width=\"42\" height=\"32\" class=\"math-img\"> $=240\\,\\mathrm{W}$</p><p><br>（2）解：有用功$W_{\\text{有用}}=Gh=mgh=2000\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 0.6\\,\\mathrm{m}=12000\\,\\mathrm{J}$， </p><p>滑轮组的效率$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.003.png\" width=\"33\" height=\"35\" class=\"math-img\"> $\\times 100\\%=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.004.png\" width=\"42\" height=\"32\" class=\"math-img\"> $\\times 100\\%\\approx 83.3\\%$",
+  "analysis": "【解析】（1）人用力往下拉绳使铜钟升起，因此人的动力方向向下，重物运动方向向上，承重绳子的有效股数越多，拉力越小，绳子固定在定滑轮上，根据图示作出绳子的绕法．（2）求出绳子自由端移动的距离，然后由功的计算公式求出拉力的功，然后求出功率．（3）求出有用功，由效率公式求出滑轮组的机械效率．<br>【考点精析】根据题目的已知条件，利用滑轮组绳子拉力的计算和滑轮（组）的机械效率的相关知识可以得到问题的答案，需要掌握1、根据题意确定重物和动滑轮的重力由几段绳承担，用n 表示．2、确定重物的上升距离，和拉力F 的绳端的移动距离；重物的上升距离为:h则拉力F 的绳端的移动距离就是：nh；3、看是否计动滑轮的重力．（绳重与摩擦一般情况都不计）当不计动滑轮重力时，拉力F $=$ (1/n)G物 ；当计动滑轮重力时，拉力F $=$ (1/n)（G物 + G轮）；关于滑轮组机械效率的计算：W有用 $=$ $G\\cdot h$；W总 $=$ $F\\cdot s$； s $=$ $n\\cdot h$ （1）$\\eta =W$有用 / W总 （$2)\\eta =$ W有用 / W总 $=$ Gh/Fs $=$ Gh/nFh $=$ G/(nF)．</p>",
+  "answerIsImage": false,
+  "stemText": "山东临淄管仲纪念馆内有一口铜钟，质量为2t.2013年4月，一男子钻到钟下玩耍，其他游客转动铜钟导致悬挂钟的绳索被扭断，该男子被困于钟内．闻讯赶到的消防员们迅速组装好滑轮组、站在地面一起向下拉绳将铜钟吊起，该男子趁机从钟下爬出脱困．（g取$10\\,\\mathrm{N/kg}$）问： [图]\n（l）消防员们站在地面一起向下拉绳将铜钟吊起，请画出最省力的绳子绕法．\n【答案】解：承重绳子的有效股数越多越省力，滑轮组绕法如图所示．\n[图]\n（1）消防员们在绳子自由端共施加$4000\\,\\mathrm{N}$的力，使铜钟在$1\\,\\mathrm{min}$内匀速缓慢上升$60\\,\\mathrm{cm}$，请计算绳子自由端拉力做功的功率．\n（2）此过程中滑轮组的机械效率是多少？",
+  "answerText": "（1）解：由图示滑轮组可知，承重绳子的有效股数$n=6$， \n绳子自由端移动的距离$s=nh=6\\times 0.6\\,\\mathrm{m}=3.6\\,\\mathrm{m}$，\n拉力做的功$W=Fs=4000\\,\\mathrm{N}\\times 3.6\\,\\mathrm{m}=14400\\,\\mathrm{J}$，\n拉力的功率P= [图] $=$ [图] $=240\\,\\mathrm{W}$\n（2）解：有用功$W_{\\text{有用}}=Gh=mgh=2000\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 0.6\\,\\mathrm{m}=12000\\,\\mathrm{J}$， \n滑轮组的效率$\\eta =$ [图] $\\times 100\\%=$ [图] $\\times 100\\%\\approx 83.3\\%$ 【解析】（1）人用力往下拉绳使铜钟升起，因此人的动力方向向下，重物运动方向向上，承重绳子的有效股数越多，拉力越小，绳子固定在定滑轮上，根据图示作出绳子的绕法．（2）求出绳子自由端移动的距离，然后由功的计算公式求出拉力的功，然后求出功率．（3）求出有用功，由效率公式求出滑轮组的机械效率．\n【考点精析】根据题目的已知条件，利用滑轮组绳子拉力的计算和滑轮（组）的机械效率的相关知识可以得到问题的答案，需要掌握1、根据题意确定重物和动滑轮的重力由几段绳承担，用n 表示．2、确定重物的上升距离，和拉力F 的绳端的移动距离；重物的上升距离为:h则拉力F 的绳端的移动距离就是：nh；3、看是否计动滑轮的重力．（绳重与摩擦一般情况都不计）当不计动滑轮重力时，拉力F $=$ (1/n)G物 ；当计动滑轮重力时，拉力F $=$ (1/n)（G物 + G轮）；关于滑轮组机械效率的计算：W有用 $=$ $G\\cdot h$；W总 $=$ $F\\cdot s$； s $=$ $n\\cdot h$ （1）$\\eta =W$有用 / W总 （$2)\\eta =$ W有用 / W总 $=$ Gh/Fs $=$ Gh/nFh $=$ G/(nF)．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_ST/SYS201708151016443979474324_ST.001.png",
+      "local": "images/5e/5e370813febc8108605cfaf98b9f604d6433dd9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_ST/SYS201708151016443979474324_ST.002.png",
+      "local": "images/4b/4bc03bdafb6a2c1522dd403f4a82cb6300234314.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.001.png",
+      "local": "images/fe/fe431bb91699f235bed4373107f2f7c158872059.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.002.png",
+      "local": "images/0a/0a7ef634ad5ee5c7d230c3e090217cc0c30f5e58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.003.png",
+      "local": "images/bf/bf4e1629f73012a47ac9d5e074eec4e73097e29c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/8880acb2/SYS201708151016443979474324_DA/SYS201708151016443979474324_DA.004.png",
+      "local": "images/eb/eb43579792b5de5ede46b3f3d3d0e39147064cec.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0861c07152c4b942d0ca850212a5f428",
+  "textHash": "2944b5f5f627a0231388",
+  "crawledAt": "2026-12-12T09:40:11.820Z"
+}

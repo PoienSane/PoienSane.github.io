@@ -1,0 +1,61 @@
+{
+  "id": "d9f913e35b17e712a0953e3e5bb1566c",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6956cae491.png\">某工厂产品计数装置的示意图如图甲所示．P为激光源，$\\mathrm{R_{1}}$为光敏电阻（有光照射时，阻值变小），a、b两端接“示波器”（示波器对电路无影响），定值电阻$\\mathrm{R_{2}}$为$400\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$．水平传送带匀速运动，每当传送带上的产品通过激光束时，激光束会被产品挡住，示波器荧光屏上显示的$\\mathrm{R_{1}}$两端电压与时间的关系图象如图乙所示．试求：<br>（1）激光照射$\\mathrm{R_{1}}$时，$\\mathrm{R_{1}}$的阻值是多少？<br>（2）激光被产品挡住时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率是多少？<br>（3）从0时开始计时，经过$1\\,\\mathrm{min}$，传送带上通过计数装置的产品是多少个？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联．有激光照$\\mathrm{R_{1}}$时，由图象可得$U_{1}=2\\,\\mathrm{V}$，<br>$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>$I=_{}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185962.png\">$=0.01\\,\\mathrm{A}$，<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/20321.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185963.png\">$=200\\,\\mathrm{\\Omega }$．<br>（2）$\\mathrm{R_{1}}$无激光照时，由图象可得$\\mathrm{U_{1}}$′$=4\\,\\mathrm{V}$，<br>$\\mathrm{U_{2}}$′$=U-U_{1}$′$=6\\,\\mathrm{V}-4\\,\\mathrm{V}=2\\,\\mathrm{V}$，<br>I′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/428372.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185965.png\">$=0.005\\,\\mathrm{A}$，<br>$P=UI$′$=6\\,\\mathrm{V}\\times 0.005\\,\\mathrm{A}=0.03\\,\\mathrm{W}$．<br>（3）由图象可知：每经过$0.6\\,\\mathrm{s}$，就有一个产品通过计数装置．<br>n=<img src=\"https://thumb.zyjl.cn/pic5/latex/514797.png\">$=100$个．<br>答：（1）激光照射$R_{l}$时，$R_{l}$的阻值是$200\\,\\mathrm{\\Omega }$．<br>（2）激光被产品挡住时，$R_{l}$、$\\mathrm{R_{2}}$消耗的总功率是$0.03\\,\\mathrm{W}$．<br>（3）从0时开始计时，经过$1\\,\\mathrm{min}$，传送带上通过计数装置的产品是100个．<br>分析：有激光照射和无激光照射，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联．<br>（1）有激光照$\\mathrm{R_{1}}$时，由图象知$\\mathrm{R_{1}}$的电压$U_{1}=2\\,\\mathrm{V}$，求出$\\mathrm{R_{2}}$的电压，又知道电阻，根据欧姆定律，求出$\\mathrm{R_{2}}$的电流，根据串联电路电流处处相等，知道$\\mathrm{R_{1}}$的电压和电流，可以求出$\\mathrm{R_{1}}$的电阻．<br>（2）$\\mathrm{R_{1}}$无激光照时，由图象可得$\\mathrm{U_{1}}$′$=4\\,\\mathrm{V}$，求出$\\mathrm{R_{2}}$的电压，又知道$\\mathrm{R_{2}}$的电阻，根据欧姆定律，求出电路的电流，根据$P=UI$求出电功率．<br>（3）由图象可知：每经过$0.6\\,\\mathrm{s}$，就有一个产品通过计数装置，可以求出$1\\,\\mathrm{min}$通过的产品个数．<br>点评：本题考查了串联电路的电流特点、电压特点、功率特点、欧姆定律等几个重要知识点．<br>注意本题光敏电阻随光照而变化，能通过图象观察光敏电阻两端的电压变化．<br>本题体现了物理在生产中的重要应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某工厂产品计数装置的示意图如图甲所示．P为激光源，$\\mathrm{R_{1}}$为光敏电阻（有光照射时，阻值变小），a、b两端接“示波器”（示波器对电路无影响），定值电阻$\\mathrm{R_{2}}$为$400\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$．水平传送带匀速运动，每当传送带上的产品通过激光束时，激光束会被产品挡住，示波器荧光屏上显示的$\\mathrm{R_{1}}$两端电压与时间的关系图象如图乙所示．试求：\n（1）激光照射$\\mathrm{R_{1}}$时，$\\mathrm{R_{1}}$的阻值是多少？\n（2）激光被产品挡住时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率是多少？\n（3）从0时开始计时，经过$1\\,\\mathrm{min}$，传送带上通过计数装置的产品是多少个？",
+  "answerText": "解：（1）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联．有激光照$\\mathrm{R_{1}}$时，由图象可得$U_{1}=2\\,\\mathrm{V}$，\n$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n$I=_{}=$[图]$=0.01\\,\\mathrm{A}$，\n$R_{1}=$[图]$=$[图]$=200\\,\\mathrm{\\Omega }$．\n（2）$\\mathrm{R_{1}}$无激光照时，由图象可得$\\mathrm{U_{1}}$′$=4\\,\\mathrm{V}$，\n$\\mathrm{U_{2}}$′$=U-U_{1}$′$=6\\,\\mathrm{V}-4\\,\\mathrm{V}=2\\,\\mathrm{V}$，\nI′$=$[图]$=$[图]$=0.005\\,\\mathrm{A}$，\n$P=UI$′$=6\\,\\mathrm{V}\\times 0.005\\,\\mathrm{A}=0.03\\,\\mathrm{W}$．\n（3）由图象可知：每经过$0.6\\,\\mathrm{s}$，就有一个产品通过计数装置．\nn=[图]$=100$个．\n答：（1）激光照射$R_{l}$时，$R_{l}$的阻值是$200\\,\\mathrm{\\Omega }$．\n（2）激光被产品挡住时，$R_{l}$、$\\mathrm{R_{2}}$消耗的总功率是$0.03\\,\\mathrm{W}$．\n（3）从0时开始计时，经过$1\\,\\mathrm{min}$，传送带上通过计数装置的产品是100个．\n分析：有激光照射和无激光照射，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联．\n（1）有激光照$\\mathrm{R_{1}}$时，由图象知$\\mathrm{R_{1}}$的电压$U_{1}=2\\,\\mathrm{V}$，求出$\\mathrm{R_{2}}$的电压，又知道电阻，根据欧姆定律，求出$\\mathrm{R_{2}}$的电流，根据串联电路电流处处相等，知道$\\mathrm{R_{1}}$的电压和电流，可以求出$\\mathrm{R_{1}}$的电阻．\n（2）$\\mathrm{R_{1}}$无激光照时，由图象可得$\\mathrm{U_{1}}$′$=4\\,\\mathrm{V}$，求出$\\mathrm{R_{2}}$的电压，又知道$\\mathrm{R_{2}}$的电阻，根据欧姆定律，求出电路的电流，根据$P=UI$求出电功率．\n（3）由图象可知：每经过$0.6\\,\\mathrm{s}$，就有一个产品通过计数装置，可以求出$1\\,\\mathrm{min}$通过的产品个数．\n点评：本题考查了串联电路的电流特点、电压特点、功率特点、欧姆定律等几个重要知识点．\n注意本题光敏电阻随光照而变化，能通过图象观察光敏电阻两端的电压变化．\n本题体现了物理在生产中的重要应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6956cae491.png",
+      "local": "images/79/799a4d64aa0c6d871d18733298fc9063dde4efab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134422.png",
+      "local": "images/11/11c73f055b0775936e6edc539d5a090592453941.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185962.png",
+      "local": "images/1a/1a363499227690175d9f2563e7c193e888510131.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/20321.png",
+      "local": "images/fd/fd8ae614255a874ed582ba52b2ab5dde7ea5c928.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185963.png",
+      "local": "images/d7/d786fdcf562cd9d70482f46400569ebfebc2db47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/428372.png",
+      "local": "images/22/22939d3fa867e142b2662f2f23e2f3077b54d261.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185965.png",
+      "local": "images/6e/6e62103bd2ffe87e54ab33ff75e8e1a16f56ff54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/514797.png",
+      "local": "images/6b/6b4ee713f7512ff8b41628a801b8187ab0add0c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 57,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d9f913e35b17e712a0953e3e5bb1566c",
+  "textHash": "1f9c0e745f4ebfed02af",
+  "crawledAt": "2026-12-12T09:44:13.999Z"
+}

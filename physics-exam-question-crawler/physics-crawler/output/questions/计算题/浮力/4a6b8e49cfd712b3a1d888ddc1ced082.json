@@ -1,0 +1,33 @@
+{
+  "id": "4a6b8e49cfd712b3a1d888ddc1ced082",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>将一底面积为S cm2 的长方体木块用细线栓在空容器的底部，然后向容器中缓慢加水直到木块上表面与液面相平，如图甲所示，在此整个过程中，木块底部受到水的压强随容器中水的深度的变化如图乙所示，</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807523965363209_ST/SYS201909180807523965363209_ST.001.png\" width=\"290\" height=\"176\"></p><p>（1）求木块所受到的最大浮力为？</p><p>（2）细线对木块的最大拉力为？（设水的密度为$\\rho 0$）</p>",
+  "options": [],
+  "answer": "ρ0gS(h1+h3-h2)ρ0gS(h3-h2)",
+  "analysis": "【解析】</p><p>（1）根据图象可知，木块刚刚漂浮时，木块浸入水中的深度为L1＝$9\\,\\mathrm{cm}$；由于从$9\\,\\mathrm{cm}$到$16\\,\\mathrm{cm}$，木块一直处于漂浮，浸入水中的深度不变；当水面的高度为$16\\,\\mathrm{cm}$时细线刚好张紧，线的拉力为零；直到木块上表面与液面相平，此时水面的高度为$25\\,\\mathrm{cm}$；所以木块的高度：L＝$9\\,\\mathrm{cm}+$（$25\\,\\mathrm{cm}$﹣$16\\,\\mathrm{cm}$）＝$18\\,\\mathrm{cm}$＝$0.18\\,\\mathrm{m}$；则木块的体积：V木＝$S_{\\text{木}}\\,\\mathrm{L}$＝$0.01\\,\\mathrm{m}2\\times 0.18\\,\\mathrm{m}$＝$1.8\\times 10$﹣$3\\,\\mathrm{m}3$，木块全部淹没时受到的浮力最大为：F浮＝$\\rho _{\\text{水}}gV$排＝$\\rho _{\\text{水}}gV$木＝$1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 1.8\\times 10$﹣$3\\,\\mathrm{m}3$＝$18\\,\\mathrm{N}$；</p><p>（2）由图象可知，木块刚刚漂浮时木块底部受到水的压强为$900\\,\\mathrm{Pa}$，则木块的重力与水向上的压力（浮力）平衡，所以，木块重力：G＝F向上＝p向上S＝$900\\,\\mathrm{Pa}\\times 0.01\\,\\mathrm{m}2$＝$9\\,\\mathrm{N}$；直到木块上表面与液面相平时，木块受到的浮力最大，由力的平衡条件可得，细线对木块的最大拉力为：F拉＝F浮﹣G＝$18\\,\\mathrm{N}$﹣$9\\,\\mathrm{N}$＝$9\\,\\mathrm{N}$。</p>",
+  "answerIsImage": false,
+  "stemText": "将一底面积为S cm2 的长方体木块用细线栓在空容器的底部，然后向容器中缓慢加水直到木块上表面与液面相平，如图甲所示，在此整个过程中，木块底部受到水的压强随容器中水的深度的变化如图乙所示，\n[图]\n（1）求木块所受到的最大浮力为？\n（2）细线对木块的最大拉力为？（设水的密度为$\\rho 0$）",
+  "answerText": "ρ0gS(h1+h3-h2)ρ0gS(h3-h2) 【解析】\n（1）根据图象可知，木块刚刚漂浮时，木块浸入水中的深度为L1＝$9\\,\\mathrm{cm}$；由于从$9\\,\\mathrm{cm}$到$16\\,\\mathrm{cm}$，木块一直处于漂浮，浸入水中的深度不变；当水面的高度为$16\\,\\mathrm{cm}$时细线刚好张紧，线的拉力为零；直到木块上表面与液面相平，此时水面的高度为$25\\,\\mathrm{cm}$；所以木块的高度：L＝$9\\,\\mathrm{cm}+$（$25\\,\\mathrm{cm}$﹣$16\\,\\mathrm{cm}$）＝$18\\,\\mathrm{cm}$＝$0.18\\,\\mathrm{m}$；则木块的体积：V木＝$S_{\\text{木}}\\,\\mathrm{L}$＝$0.01\\,\\mathrm{m}2\\times 0.18\\,\\mathrm{m}$＝$1.8\\times 10$﹣$3\\,\\mathrm{m}3$，木块全部淹没时受到的浮力最大为：F浮＝$\\rho _{\\text{水}}gV$排＝$\\rho _{\\text{水}}gV$木＝$1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 1.8\\times 10$﹣$3\\,\\mathrm{m}3$＝$18\\,\\mathrm{N}$；\n（2）由图象可知，木块刚刚漂浮时木块底部受到水的压强为$900\\,\\mathrm{Pa}$，则木块的重力与水向上的压力（浮力）平衡，所以，木块重力：G＝F向上＝p向上S＝$900\\,\\mathrm{Pa}\\times 0.01\\,\\mathrm{m}2$＝$9\\,\\mathrm{N}$；直到木块上表面与液面相平时，木块受到的浮力最大，由力的平衡条件可得，细线对木块的最大拉力为：F拉＝F浮﹣G＝$18\\,\\mathrm{N}$﹣$9\\,\\mathrm{N}$＝$9\\,\\mathrm{N}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807523965363209_ST/SYS201909180807523965363209_ST.001.png",
+      "local": "images/c8/c8070027fd40f1bcbee20bd2a26325c1ef29fef3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4a6b8e49cfd712b3a1d888ddc1ced082",
+  "textHash": "3d7cdb48e0cc75ed64fb",
+  "crawledAt": "2026-12-12T09:37:01.047Z"
+}

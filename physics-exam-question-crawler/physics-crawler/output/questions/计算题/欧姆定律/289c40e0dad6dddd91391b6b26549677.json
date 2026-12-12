@@ -1,0 +1,77 @@
+{
+  "id": "289c40e0dad6dddd91391b6b26549677",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "月考题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>设计一个简单的电路，可选用的器材有：直流电源、定值电阻、滑动变阻器、小灯泡、开关和若干导线。要求：电源电压为$9\\,\\mathrm{V}$且保持不变，滑动变阻器的滑片无论怎样滑动，都能使标有\"$5\\,\\mathrm{V}$ $5\\,\\mathrm{W}$\"字样的小灯泡的实际功率在$1.25\\,\\mathrm{W}$～$5.0\\,\\mathrm{W}$的范围内变化(不考虑温度对电阻的影响)。请根据要求：<br>（1）在虚线框内画出你所设计的电路图。<br>（2）试确定定值电阻的阻值和滑动变阻器的最大阻值。</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/201206211111182664817.png\"></p>",
+  "options": [],
+  "answer": "(1)<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/201206211111182935737.png\">",
+  "analysis": "<p> (2)灯L的电阻：<em>R</em>L＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118317431.png\">＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118343487.png\">＝$5\\,\\mathrm{\\Omega }$<br><em>P</em>在<em>R</em>'左端时，滑动变阻器接入电路的电阻值为零，灯L的功率为最大，其值为$5\\,\\mathrm{W}$，<em>R</em>$_{1}$两端电压<em>U</em>$_{1}$＝<em>U</em>-<em>U</em>$_{L}=9\\,\\mathrm{V}-5\\,\\mathrm{V}$＝$4\\,\\mathrm{V}$ <br><em>R</em>$_{1}$＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118370493.png\">＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118897530.png\">＝$4\\,\\mathrm{\\Omega }$ <br><em>P</em>在<em>R</em>'右端时，滑动变阻器接入电路的电阻值为最大值，L的功率最小：<em>P</em>$_{L}$'＝$1.25\\,\\mathrm{W}$<br>此时L两端的电压为<em>U</em>$_{L}$'，由<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118919431.png\">＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118941429.png\">， 得<em>U</em>$_{L}$'＝$2.5\\,\\mathrm{V}$ <br>电流<em>I</em>′＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118964420.png\">＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118986455.png\">＝ $0.5\\,\\mathrm{A}$， <br>电路总电阻<em>R</em>$_{\\text{总}}$＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111119009331.png\">＝<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111119031419.png\">＝$18\\,\\mathrm{\\Omega }$ <br>所以滑动变阻器的最大阻值为：<em>R</em>'$_{max}$＝<em>R</em>$_{\\text{总}}$－<em>R</em>$_{1}$－<em>R</em>$_{L}$＝$9\\,\\mathrm{\\Omega }$ </p>",
+  "answerIsImage": false,
+  "stemText": "设计一个简单的电路，可选用的器材有：直流电源、定值电阻、滑动变阻器、小灯泡、开关和若干导线。要求：电源电压为$9\\,\\mathrm{V}$且保持不变，滑动变阻器的滑片无论怎样滑动，都能使标有\"$5\\,\\mathrm{V}$ $5\\,\\mathrm{W}$\"字样的小灯泡的实际功率在$1.25\\,\\mathrm{W}$～$5.0\\,\\mathrm{W}$的范围内变化(不考虑温度对电阻的影响)。请根据要求：\n（1）在虚线框内画出你所设计的电路图。\n（2）试确定定值电阻的阻值和滑动变阻器的最大阻值。\n [图]",
+  "answerText": "(1)[图] (2)灯L的电阻：RL＝[图]＝[图]＝$5\\,\\mathrm{\\Omega }$\nP在R'左端时，滑动变阻器接入电路的电阻值为零，灯L的功率为最大，其值为$5\\,\\mathrm{W}$，R$_{1}$两端电压U$_{1}$＝U-U$_{L}=9\\,\\mathrm{V}-5\\,\\mathrm{V}$＝$4\\,\\mathrm{V}$ \nR$_{1}$＝[图]＝[图]＝$4\\,\\mathrm{\\Omega }$ \nP在R'右端时，滑动变阻器接入电路的电阻值为最大值，L的功率最小：P$_{L}$'＝$1.25\\,\\mathrm{W}$\n此时L两端的电压为U$_{L}$'，由[图]＝[图]， 得U$_{L}$'＝$2.5\\,\\mathrm{V}$ \n电流I′＝[图]＝[图]＝ $0.5\\,\\mathrm{A}$， \n电路总电阻R$_{\\text{总}}$＝[图]＝[图]＝$18\\,\\mathrm{\\Omega }$ \n所以滑动变阻器的最大阻值为：R'$_{max}$＝R$_{\\text{总}}$－R$_{1}$－R$_{L}$＝$9\\,\\mathrm{\\Omega }$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/201206211111182664817.png",
+      "local": "images/f0/f07cbac30f2d294ce094ca68a24b72307315a65c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/201206211111182935737.png",
+      "local": "images/9f/9fd3ee4f5234550fad41be84c7c67b3abfa2f4f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118317431.png",
+      "local": "images/47/475e982bf96cd4ef4f057f5175e7f9f22e3ec7a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118343487.png",
+      "local": "images/ec/ecdd8bead1229bd13d09759946d307f020e6e6c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118370493.png",
+      "local": "images/f0/f077203e32f1fe8c99680a6ce5702849291b9abb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118897530.png",
+      "local": "images/d3/d3e50e6ed78bf3c8054636b0f360e2bfa8110d92.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118919431.png",
+      "local": "images/26/263f746a529dab3f38e536b6a086048e0f929635.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118941429.png",
+      "local": "images/a5/a573e425af8c8851fe82cfb499b1006728d6f473.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118964420.png",
+      "local": "images/4a/4a9ec336cc64a00f420fb28d31e5d8fb9fb03bf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111118986455.png",
+      "local": "images/ae/ae3f6924dd2f9f84f0da4a0a25e6b0b23f9e6c9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111119009331.png",
+      "local": "images/6d/6d6b4debfce008100971c272ab0e88b85ca61637.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120621/20120621111119031419.png",
+      "local": "images/d2/d21ef5c142a01f708bc7416e0c57e33c32833c58.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_289c40e0dad6dddd91391b6b26549677",
+  "textHash": "3e37bb66ee3ede8eba81",
+  "crawledAt": "2026-12-12T08:38:44.320Z"
+}

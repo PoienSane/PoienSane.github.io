@@ -1,0 +1,81 @@
+{
+  "id": "55520785d3d7252623e2c2c104b15ad2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，电源电压不变。闭合开关S，当滑片P置于变阻器的中点时，电压表的示数为$4\\,\\mathrm{V}$；当滑片P置于变阻器的b端时，电压表的示数变化了$2\\,\\mathrm{V}$，在$15\\,\\mathrm{s}$内定值电阻R1产生的热量为$60\\,\\mathrm{J}$．则下列结果不正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_ST/SYS201902251004112422804344_ST.001.png\" width=\"288\" height=\"185\"></p><p>A. 电源电压为$10\\,\\mathrm{V}$</p><p>B. R1的阻值为$6\\,\\mathrm{\\Omega }$</p><p>C. 滑动变阻器R2的最大阻值为$4.5\\,\\mathrm{\\Omega }$</p><p>D. R1先后两次消耗的电功率之比为16﹕9</p>",
+  "options": [],
+  "answer": "ABC",
+  "analysis": "【解析】由电路分析可知，定值电阻R1与滑动变阻器R2串联，电压表测R2两端的电压。（1）因串联电路中各处的电流相等，所以，当滑片在中点时，电流中电流：I1＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.001.png\" width=\"142\" height=\"51\">，因串联电路中总电压等于各分电压之和，所以，电源电压：U＝I1R1<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">UR＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.003.png\" width=\"37\" height=\"35\" class=\"math-img\">R1<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">$4\\,\\mathrm{V}$，当滑片滑到b端时，R接入电路的电阻变大，电压表示数应增大，即滑片滑到b点时，滑动变阻器两端电压为U2＝$4\\,\\mathrm{V}+2\\,\\mathrm{V}$＝$6\\,\\mathrm{V}$，此时电路中的电流：I2＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.004.png\" width=\"49\" height=\"38\" class=\"math-img\">，则电源电压：U＝I2R1<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">UR′＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.005.png\" width=\"37\" height=\"35\" class=\"math-img\">$R1+6\\,\\mathrm{V}$，因电源的电压不变，所以，<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.003.png\" width=\"37\" height=\"35\" class=\"math-img\">R1<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">$4\\,\\mathrm{V}$＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.005.png\" width=\"37\" height=\"35\" class=\"math-img\">R1<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">$6\\,\\mathrm{V}$，解得：R1＝R2，则电源的电压：U＝I1R1<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">UR＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.003.png\" width=\"37\" height=\"35\" class=\"math-img\">R2<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png\" width=\"22\" height=\"19\" class=\"math-img\">$4\\,\\mathrm{V}$＝$12\\,\\mathrm{V}$，故A错误；（2）当滑片滑到b点时，R1两端电压为U1＝$12\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}$＝$6\\,\\mathrm{V}$，由Q＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.006.png\" width=\"16\" height=\"36\" class=\"math-img\">t可得，R1的阻值：R1＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.007.png\" width=\"16\" height=\"41\">t＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.008.png\" width=\"33\" height=\"36\" class=\"math-img\">$\\times 15\\,\\mathrm{s}$＝$9\\,\\mathrm{\\Omega }$，故B错误；因R2＝R1，故R2的最大阻值为$9\\,\\mathrm{\\Omega }$，故C错误；（3）滑片在中点时和滑片在b点时，电路中的电流之比：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.009.png\" width=\"65\" height=\"63\">，R1先后两次消耗的电功率之比：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.010.png\" width=\"101\" height=\"44\">)2＝（<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.011.png\" width=\"9\" height=\"33\" class=\"math-img\">）2＝<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.012.png\" width=\"16\" height=\"33\" class=\"math-img\">，故D正确。故选：ABC。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压不变。闭合开关S，当滑片P置于变阻器的中点时，电压表的示数为$4\\,\\mathrm{V}$；当滑片P置于变阻器的b端时，电压表的示数变化了$2\\,\\mathrm{V}$，在$15\\,\\mathrm{s}$内定值电阻R1产生的热量为$60\\,\\mathrm{J}$．则下列结果不正确的是（ ）\n[图]\nA. 电源电压为$10\\,\\mathrm{V}$\nB. R1的阻值为$6\\,\\mathrm{\\Omega }$\nC. 滑动变阻器R2的最大阻值为$4.5\\,\\mathrm{\\Omega }$\nD. R1先后两次消耗的电功率之比为16﹕9",
+  "answerText": "ABC 【解析】由电路分析可知，定值电阻R1与滑动变阻器R2串联，电压表测R2两端的电压。（1）因串联电路中各处的电流相等，所以，当滑片在中点时，电流中电流：I1＝[图]，因串联电路中总电压等于各分电压之和，所以，电源电压：U＝I1R1[图]UR＝[图]R1[图]$4\\,\\mathrm{V}$，当滑片滑到b端时，R接入电路的电阻变大，电压表示数应增大，即滑片滑到b点时，滑动变阻器两端电压为U2＝$4\\,\\mathrm{V}+2\\,\\mathrm{V}$＝$6\\,\\mathrm{V}$，此时电路中的电流：I2＝[图]，则电源电压：U＝I2R1[图]UR′＝[图]$R1+6\\,\\mathrm{V}$，因电源的电压不变，所以，[图]R1[图]$4\\,\\mathrm{V}$＝[图]R1[图]$6\\,\\mathrm{V}$，解得：R1＝R2，则电源的电压：U＝I1R1[图]UR＝[图]R2[图]$4\\,\\mathrm{V}$＝$12\\,\\mathrm{V}$，故A错误；（2）当滑片滑到b点时，R1两端电压为U1＝$12\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}$＝$6\\,\\mathrm{V}$，由Q＝[图]t可得，R1的阻值：R1＝[图]t＝[图]$\\times 15\\,\\mathrm{s}$＝$9\\,\\mathrm{\\Omega }$，故B错误；因R2＝R1，故R2的最大阻值为$9\\,\\mathrm{\\Omega }$，故C错误；（3）滑片在中点时和滑片在b点时，电路中的电流之比：[图]，R1先后两次消耗的电功率之比：[图])2＝（[图]）2＝[图]，故D正确。故选：ABC。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_ST/SYS201902251004112422804344_ST.001.png",
+      "local": "images/f4/f448c424f30bce6e6fce94c0093c228078b1cf42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.001.png",
+      "local": "images/ac/acf2f04ae38ddd49e90a2ad7c6cbdaea6d3c1bf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.002.png",
+      "local": "images/cc/cc10fe8a075c4c055e0f9ca728ee49c3ea4b476f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.003.png",
+      "local": "images/96/96ed317dd7de52729b053106b80f6e390c70fcba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.004.png",
+      "local": "images/f3/f343710c2be244539dc78feef25cbbc9d83f3022.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.005.png",
+      "local": "images/97/9759847f3ca712c85270b2104a4d2edd8ed840ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.006.png",
+      "local": "images/b7/b79a98a07ffcd0dd9a0c0231013f882573dfe52c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.007.png",
+      "local": "images/37/37ffb9ccd6ffad86af890a56e3c278e992b71884.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.008.png",
+      "local": "images/3d/3dacca58406fb4b926bf78a1d1351f95b104f96c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.009.png",
+      "local": "images/52/52ef87fdef46b80556351d4fda4a1fb40d38cc7b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.010.png",
+      "local": "images/1d/1d6bef6d579f78d9ae49c2c62d5fc37eabc562f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.011.png",
+      "local": "images/ec/ec3d6d34392a8d5c1ac2209c9eb5a88b8307b50c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/2f9c81a1/SYS201902251004112422804344_DA/SYS201902251004112422804344_DA.012.png",
+      "local": "images/b2/b2c385db6acff8b1b1a72c2c93e5411a9b7cf170.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_55520785d3d7252623e2c2c104b15ad2",
+  "textHash": "f750c011fdb227282bbc",
+  "crawledAt": "2026-12-12T09:00:34.178Z"
+}

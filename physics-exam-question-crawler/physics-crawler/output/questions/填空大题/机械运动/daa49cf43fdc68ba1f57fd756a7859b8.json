@@ -1,0 +1,69 @@
+{
+  "id": "daa49cf43fdc68ba1f57fd756a7859b8",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "机械运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年山东省聊城市东阿四中中考物理模拟试卷（三）（解析版）",
+  "year": "2012",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "电动自行车给人们出行带来了很大的方便，同时具有对环境污染小，节约能源等优点，是人们短途出行较喜爱交通工具之一．右图是某品牌电动车，它最大运行速度可达36Km/h，额定电压 $36\\,\\mathrm{V}$，电动机额定功率$200\\,\\mathrm{W}$，最大输出电流$10\\,\\mathrm{A}$，净重20Kg，最大载重量100Kg，电池容量“20Ah”．<br>（1）电动自行车行驶时电动机将电能转化为______能和少量的______能．<br>（2）若车胎与地面的接触面积为$20\\,\\mathrm{cm^{2}}$，当电动车最大载重量时对地面的压强是多少？<br>（3）若质量为40Kg的小明骑着电动车在水平地面上行驶时，电机刚好以额定功率和最大车速行驶，摩擦阻力为总重的1/60，且电源电压恒定不变，则电动车的效率是多大？此电动车在这样路面上的能行驶的最大路程是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电动车消耗了电能而产生了动能及有少量的发热现象产生，故可知能量的转化方向；<br>（2）已知车对地面的压力及接触面积，则由压强公式可求得压强；<br>（3）车匀速行驶，故电机输出的牵引力等于阻力，则求得阻力的功率，即可求得电动车的效率；根据电池的容量及输出的电流，可求得能持续骑行的时间，则由速度公式可求得最大路程．<br><em>解答：</em>解：（1）电动车行驶中消耗了电能，增加了物体的动能，即机械能；同时有少量的内能产生； <br>（2）最大载重时，车的重量为$G=mg=$（$20\\,\\mathrm{kg}+100\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1200\\,\\mathrm{N}$；<br>则产生的压强P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/1.png\">$=6\\times 10^{5}\\,\\mathrm{Pa}$；<br>（3）电动车的最大速度$v=36\\,\\mathrm{km/h}=10\\,\\mathrm{m/s}$；<br>摩擦力f=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/3.png\">$\\times$（$40\\,\\mathrm{kg}+20\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/4.png\">$\\times 600\\,\\mathrm{N}=10\\,\\mathrm{N}$；<br>设时间为t，则摩擦力的功$W_{f}=Fvt=10\\,\\mathrm{N}\\times 10\\,\\mathrm{m/s}\\times t=100\\,\\mathrm{t}$；<br>总功$W=Pt=200\\,\\mathrm{t}$； 则有用功$W_{\\text{有}}=W-W_{f}=100\\,\\mathrm{t}$； <br>则电动车的效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/5.png\">$\\times 100\\%=50\\%$；<br>（3）电机能输出的总功$W=UIt=Uq$<br>则能持续的时间t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/8.png\">$=3.6\\,\\mathrm{h}$；<br>则最大行程$S=vt=36\\,\\mathrm{km/h}\\times 3.6\\,\\mathrm{h}=129.6Km$；<br>答：（1）机械；内；（2）压强为$6\\times 10^{5}\\,\\mathrm{Pa}$；（3）电动车的效率为50%；最大行程为$129.6\\,\\mathrm{km}$．<br><em>点评：</em>本题要求明确能量的转化方向，并能正确利用能量守恒关系求解相关问题，要注意理解电池容量的含义．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电动自行车给人们出行带来了很大的方便，同时具有对环境污染小，节约能源等优点，是人们短途出行较喜爱交通工具之一．右图是某品牌电动车，它最大运行速度可达36Km/h，额定电压 $36\\,\\mathrm{V}$，电动机额定功率$200\\,\\mathrm{W}$，最大输出电流$10\\,\\mathrm{A}$，净重20Kg，最大载重量100Kg，电池容量“20Ah”．\n（1）电动自行车行驶时电动机将电能转化为______能和少量的______能．\n（2）若车胎与地面的接触面积为$20\\,\\mathrm{cm^{2}}$，当电动车最大载重量时对地面的压强是多少？\n（3）若质量为40Kg的小明骑着电动车在水平地面上行驶时，电机刚好以额定功率和最大车速行驶，摩擦阻力为总重的1/60，且电源电压恒定不变，则电动车的效率是多大？此电动车在这样路面上的能行驶的最大路程是多少？\n[图]",
+  "answerText": "分析：（1）电动车消耗了电能而产生了动能及有少量的发热现象产生，故可知能量的转化方向；\n（2）已知车对地面的压力及接触面积，则由压强公式可求得压强；\n（3）车匀速行驶，故电机输出的牵引力等于阻力，则求得阻力的功率，即可求得电动车的效率；根据电池的容量及输出的电流，可求得能持续骑行的时间，则由速度公式可求得最大路程．\n解答：解：（1）电动车行驶中消耗了电能，增加了物体的动能，即机械能；同时有少量的内能产生； \n（2）最大载重时，车的重量为$G=mg=$（$20\\,\\mathrm{kg}+100\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1200\\,\\mathrm{N}$；\n则产生的压强P=[图]$=$[图]$=6\\times 10^{5}\\,\\mathrm{Pa}$；\n（3）电动车的最大速度$v=36\\,\\mathrm{km/h}=10\\,\\mathrm{m/s}$；\n摩擦力f=[图]$=$[图]$\\times$（$40\\,\\mathrm{kg}+20\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=$[图]$\\times 600\\,\\mathrm{N}=10\\,\\mathrm{N}$；\n设时间为t，则摩擦力的功$W_{f}=Fvt=10\\,\\mathrm{N}\\times 10\\,\\mathrm{m/s}\\times t=100\\,\\mathrm{t}$；\n总功$W=Pt=200\\,\\mathrm{t}$； 则有用功$W_{\\text{有}}=W-W_{f}=100\\,\\mathrm{t}$； \n则电动车的效率$\\eta =$[图]$\\times 100\\%=50\\%$；\n（3）电机能输出的总功$W=UIt=Uq$\n则能持续的时间t=[图]$=$[图]$=$[图]$=3.6\\,\\mathrm{h}$；\n则最大行程$S=vt=36\\,\\mathrm{km/h}\\times 3.6\\,\\mathrm{h}=129.6Km$；\n答：（1）机械；内；（2）压强为$6\\times 10^{5}\\,\\mathrm{Pa}$；（3）电动车的效率为50%；最大行程为$129.6\\,\\mathrm{km}$．\n点评：本题要求明确能量的转化方向，并能正确利用能量守恒关系求解相关问题，要注意理解电池容量的含义．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_ST/images0.png",
+      "local": "images/24/241372debd906e5bd1f17210d417fd3ca2979c40.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/0.png",
+      "local": "images/d4/d4ab30660979b9c4418a809b38cebe8c551106cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/1.png",
+      "local": "images/49/493319864e3f8fff29f6f71776614f2003c3c7d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/2.png",
+      "local": "images/b0/b0ba4d9da9d0808b0fed2b37c90f97c71634ebd9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/3.png",
+      "local": "images/a3/a35dcae80d0dec085c89067b1203409185fbf368.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/4.png",
+      "local": "images/49/49e9bdced30174dadc729adaf1169207fdb68829.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/5.png",
+      "local": "images/61/614995f76cbbe03e1e052097f3f7211549216276.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/6.png",
+      "local": "images/49/49e6431b0c481e8a98bac5367a5fc2b14e50ea62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/7.png",
+      "local": "images/78/78f27fb2059cce921719272e2887b0a7e9f6072b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521027_DA/8.png",
+      "local": "images/29/29bebaadf19dace4af86aea1aacaf6e99037b7c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_daa49cf43fdc68ba1f57fd756a7859b8",
+  "textHash": "55134dbcc2ddef219b20",
+  "crawledAt": "2026-12-11T14:01:49.757Z"
+}

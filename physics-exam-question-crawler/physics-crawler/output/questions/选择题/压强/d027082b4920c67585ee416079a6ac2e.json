@@ -1,0 +1,57 @@
+{
+  "id": "d027082b4920c67585ee416079a6ac2e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012-2013学年北京市东城区九年级上学期期末考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "<p>如图所示，在台秤上放上截面积$400\\,\\mathrm{cm^{2}}$的盛有水的柱形水槽，水深为$10\\,\\mathrm{cm}$，台秤示数为5 kg。固定在支架上的弹簧测力计下方悬挂着边长为10 cm的正方体金属块，金属块的密度$\\rho =3\\times 10^{3}$ $kg/m^{3}$。当金属块浸入水中的深度为4 cm时(水未溢出)，下列说法正确的是（g取10 N/ kg）</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_ST.files/image001.png\"></p> <p>A．弹簧测力计的示数是30Ｎ</p> <p>B．台秤的示数是5.6 kg</p> <p>C．台秤受到的压强增加了$200\\,\\mathrm{Pa}$</p> <p>D．水槽底所受水的压强增加了$100\\,\\mathrm{Pa}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p> <p>试题分析：先求出金属块的体积和排开液体的体积，根据密度公式求出金属块的质量，根据阿基米德原理求出金属块受到的浮力，利用称重法求出弹簧测力计的示数；分别对金属块和台秤受力分析，根据力的平衡条件得出弹簧测力计示数和台秤示数的关系，进一步求出台秤的示数；知道台秤受到压力的增加量，利用压强公式求出台秤受到的压强增加的量；根据题意求出水槽内水上升的高度，利用液体压强公式求出水槽底所受水的压强增加量。</p> <p>金属块的体积：$V=L^{3}=$（$10\\,\\mathrm{cm}$）$^{3}=10^{3}\\,\\mathrm{cm^{3}}=10^{3}\\,\\mathrm{m^{3}}$，金属块排开水的体积：$V_{\\text{排}}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 4\\,\\mathrm{cm}=400\\,\\mathrm{cm^{3}}=4\\times 10^{4}\\,\\mathrm{m^{3}}$，∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image001.png\">，∴金属块的质量：$m=\\rho V=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10^{3}\\,\\mathrm{m^{3}}=3\\,\\mathrm{kg}$，金属块受到的浮力：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10^{4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$，∵$F_{\\text{浮}}=G$ F′，∴弹簧测力计的示数：F′$=G$ $F_{\\text{浮}}=mg$ $F_{\\text{浮}}=3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}$ $4\\,\\mathrm{N}=26\\,\\mathrm{N}$，故A不正确；对金属受力分析可知：金属受竖直向下的重力、竖直向上弹簧测力计的拉力和浮力，由平衡条件得：$G_{\\text{铝}}=F$′+$F_{\\text{浮}}$，对台秤受力分析可知：受水槽及水竖直向下的重力，金属块向下给水的压力$F_{\\text{压}}=F_{\\text{浮}}$，由平衡条件得：台秤的支持力$F_{N}=G+F_{\\text{浮}}$，∵台秤受到的压力和对水槽的支持力一对相互作用力，且$G=mg$∴台秤受到的压力即台秤的示数：$m_{\\text{台秤}}=m+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image002.png\">$=5\\,\\mathrm{kg}+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image003.png\">$=5.4\\,\\mathrm{kg}$，故B不正确；台秤受到的压力增加量$\\Delta F=F_{\\text{浮}}=4\\,\\mathrm{N}$，台秤受到的压强增加量：$\\Delta p=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image004.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image005.png\">$=100\\,\\mathrm{Pa}$，故C不正确；液体上升的高度：</p> <p>$\\Delta h=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image006.png\">$=0.01\\,\\mathrm{m}$，水槽底所受水的压强增加了：$\\Delta p$′$=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m}=100\\,\\mathrm{Pa}$，故D正确。</p> <p>故选D。</p> <p>考点：压强、浮力 </p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，在台秤上放上截面积$400\\,\\mathrm{cm^{2}}$的盛有水的柱形水槽，水深为$10\\,\\mathrm{cm}$，台秤示数为5 kg。固定在支架上的弹簧测力计下方悬挂着边长为10 cm的正方体金属块，金属块的密度$\\rho =3\\times 10^{3}$ $kg/m^{3}$。当金属块浸入水中的深度为4 cm时(水未溢出)，下列说法正确的是（g取10 N/ kg）\n [图]\n A．弹簧测力计的示数是30Ｎ\n B．台秤的示数是5.6 kg\n C．台秤受到的压强增加了$200\\,\\mathrm{Pa}$\n D．水槽底所受水的压强增加了$100\\,\\mathrm{Pa}$",
+  "answerText": "D 【解析】\n 试题分析：先求出金属块的体积和排开液体的体积，根据密度公式求出金属块的质量，根据阿基米德原理求出金属块受到的浮力，利用称重法求出弹簧测力计的示数；分别对金属块和台秤受力分析，根据力的平衡条件得出弹簧测力计示数和台秤示数的关系，进一步求出台秤的示数；知道台秤受到压力的增加量，利用压强公式求出台秤受到的压强增加的量；根据题意求出水槽内水上升的高度，利用液体压强公式求出水槽底所受水的压强增加量。\n 金属块的体积：$V=L^{3}=$（$10\\,\\mathrm{cm}$）$^{3}=10^{3}\\,\\mathrm{cm^{3}}=10^{3}\\,\\mathrm{m^{3}}$，金属块排开水的体积：$V_{\\text{排}}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 4\\,\\mathrm{cm}=400\\,\\mathrm{cm^{3}}=4\\times 10^{4}\\,\\mathrm{m^{3}}$，∵$\\rho =$[图]，∴金属块的质量：$m=\\rho V=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10^{3}\\,\\mathrm{m^{3}}=3\\,\\mathrm{kg}$，金属块受到的浮力：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10^{4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$，∵$F_{\\text{浮}}=G$ F′，∴弹簧测力计的示数：F′$=G$ $F_{\\text{浮}}=mg$ $F_{\\text{浮}}=3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}$ $4\\,\\mathrm{N}=26\\,\\mathrm{N}$，故A不正确；对金属受力分析可知：金属受竖直向下的重力、竖直向上弹簧测力计的拉力和浮力，由平衡条件得：$G_{\\text{铝}}=F$′+$F_{\\text{浮}}$，对台秤受力分析可知：受水槽及水竖直向下的重力，金属块向下给水的压力$F_{\\text{压}}=F_{\\text{浮}}$，由平衡条件得：台秤的支持力$F_{N}=G+F_{\\text{浮}}$，∵台秤受到的压力和对水槽的支持力一对相互作用力，且$G=mg$∴台秤受到的压力即台秤的示数：$m_{\\text{台秤}}=m+$[图]$=5\\,\\mathrm{kg}+$[图]$=5.4\\,\\mathrm{kg}$，故B不正确；台秤受到的压力增加量$\\Delta F=F_{\\text{浮}}=4\\,\\mathrm{N}$，台秤受到的压强增加量：$\\Delta p=$[图]$=$[图]$=100\\,\\mathrm{Pa}$，故C不正确；液体上升的高度：\n $\\Delta h=$[图]$=0.01\\,\\mathrm{m}$，水槽底所受水的压强增加了：$\\Delta p$′$=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m}=100\\,\\mathrm{Pa}$，故D正确。\n 故选D。\n 考点：压强、浮力",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_ST.files/image001.png",
+      "local": "images/91/91dcaf3c33f2faebd1b9c5973151580670de1d9f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image001.png",
+      "local": "images/0a/0a30501f073a50c76542c988e3af5284a64bcf95.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image002.png",
+      "local": "images/11/1190571ec7ecad1a93b381d1139d421870343bfe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image003.png",
+      "local": "images/a4/a4165ea4efea7390ccd5c69f7526f7cb837f85c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image004.png",
+      "local": "images/eb/eb5881ae53019847342d6647f8dc865f4dcd610e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image005.png",
+      "local": "images/da/da8ad18ec8dd85e0a4186a264fc0c2585700553d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651487599244875_DA.files/image006.png",
+      "local": "images/65/65912d3c8b7f6a19779f426632ab46c17006eaa0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d027082b4920c67585ee416079a6ac2e",
+  "textHash": "f228ebb6cd2f7413e001",
+  "crawledAt": "2026-12-12T09:18:41.333Z"
+}

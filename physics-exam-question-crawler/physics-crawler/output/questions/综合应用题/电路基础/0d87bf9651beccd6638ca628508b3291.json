@@ -1,0 +1,65 @@
+{
+  "id": "0d87bf9651beccd6638ca628508b3291",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年天津市津南区中考物理一模试卷（解析版）",
+  "year": "2010",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "下表为一台电烤箱的铭牌，其内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．电烤箱工作时电路要么处于A状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开；要么处于B状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$也闭合．<br><table><tbody><tr><td colspan=\"3\">$\\times \\times$牌电烤箱</td></tr><tr><td colspan=\"2\">额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td rowspan=\"2\">额定<br>功率</td><td>高温挡</td><td>$1100\\,\\mathrm{W}$</td></tr><tr><td>低温挡</td><td>$440\\,\\mathrm{W}$</td></tr><tr><td colspan=\"2\">电源频率</td><td>$50\\,\\mathrm{Hz}$</td></tr></tbody></table>（1）判断高温档对应______状态（填A状态或B状态）；<br>（2）计算电路中$\\mathrm{R_{1}}$的阻值；<br>（3）当电烤箱在低温挡正常工作时，计算电路中的电流．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/0.png\">结合电路图可知，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为$\\mathrm{R_{1}}$的简单电路，电路中的电阻最小，电热丝的电功率最大，据此确定电烤箱的高温档；<br>（2）由电烤箱铭牌找出电烤箱的额定电压与高温挡的额定功率，由带功率的变形公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/1.png\">可以求出电阻$\\mathrm{R_{1}}$的阻值；<br>（3）已知电烤箱的低温档位和额定电压，根据$P=UI$求出此时电路中的电流．<br><em>解答：</em>解：<br>（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为$\\mathrm{R_{1}}$的简单电路，电路中的电阻最小，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/2.png\">可知此时电路中的电功率最大，即为高温档位；<br>（2）根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/3.png\">可得：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/5.png\">$=44\\,\\mathrm{\\Omega }$；<br>（3）当电烤箱在低温档正常工作时，<br>电路中的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/7.png\">$=2\\,\\mathrm{A}$．<br>答：（1）B；<br>（2）电路中$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$；<br>（3）当电烤箱在低温挡正常工作时，电路中的电流$2\\,\\mathrm{A}$．<br><em>点评：</em>本题考查了电功率公式的灵活运用，关键是电路图的动态分析和铭牌参数含义的理解与掌握．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "下表为一台电烤箱的铭牌，其内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．电烤箱工作时电路要么处于A状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开；要么处于B状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$也闭合．\n$\\times \\times$牌电烤箱 | \n额定电压 | $220\\,\\mathrm{V}$ | \n额定\n功率 | 高温挡 | $1100\\,\\mathrm{W}$ | \n低温挡 | $440\\,\\mathrm{W}$ | \n电源频率 | $50\\,\\mathrm{Hz}$ | \n（1）判断高温档对应______状态（填A状态或B状态）；\n（2）计算电路中$\\mathrm{R_{1}}$的阻值；\n（3）当电烤箱在低温挡正常工作时，计算电路中的电流．\n[图]",
+  "answerText": "分析：（1）根据P=[图]结合电路图可知，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为$\\mathrm{R_{1}}$的简单电路，电路中的电阻最小，电热丝的电功率最大，据此确定电烤箱的高温档；\n（2）由电烤箱铭牌找出电烤箱的额定电压与高温挡的额定功率，由带功率的变形公式R=[图]可以求出电阻$\\mathrm{R_{1}}$的阻值；\n（3）已知电烤箱的低温档位和额定电压，根据$P=UI$求出此时电路中的电流．\n解答：解：\n（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为$\\mathrm{R_{1}}$的简单电路，电路中的电阻最小，根据P=[图]可知此时电路中的电功率最大，即为高温档位；\n（2）根据P=[图]可得：\n$R_{1}=$[图]$=$[图]$=44\\,\\mathrm{\\Omega }$；\n（3）当电烤箱在低温档正常工作时，\n电路中的电流I=[图]$=$[图]$=2\\,\\mathrm{A}$．\n答：（1）B；\n（2）电路中$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$；\n（3）当电烤箱在低温挡正常工作时，电路中的电流$2\\,\\mathrm{A}$．\n点评：本题考查了电功率公式的灵活运用，关键是电路图的动态分析和铭牌参数含义的理解与掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_ST/images0.png",
+      "local": "images/87/87c8d3fe123265908182c5b668753e6deb3a59ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/0.png",
+      "local": "images/56/5648c4f9e591ab20b6759485ad25aa41f586890f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/1.png",
+      "local": "images/29/296862d234d3f8560978cb4459a985d9ff601a85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/2.png",
+      "local": "images/d1/d1ff44ca9a4f29c5ec4799572d26bc8c6ff89121.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/3.png",
+      "local": "images/55/555d983672d33baecadeb0f41adf85b4c778ac81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/4.png",
+      "local": "images/a0/a0deab4dcdf428511aefeb1de93ed22b0f58a206.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/5.png",
+      "local": "images/0a/0a175edc7f1a70dc1887de28f2144c5eec3ec9a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/6.png",
+      "local": "images/46/46afff0cc0409418f6cd4a55a299409a56458ab7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144603629759552/SYS201310241446036297595025_DA/7.png",
+      "local": "images/4a/4a8497ce889aa66e2de185df3d4342725b75593b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0d87bf9651beccd6638ca628508b3291",
+  "textHash": "073e394c7d79bf6a3caf",
+  "crawledAt": "2026-12-11T14:05:57.255Z"
+}

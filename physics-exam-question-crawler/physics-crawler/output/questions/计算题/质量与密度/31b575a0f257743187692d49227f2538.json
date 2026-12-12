@@ -1,0 +1,65 @@
+{
+  "id": "31b575a0f257743187692d49227f2538",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年北京市海淀区八年级（下）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "将边长是$10\\,\\mathrm{cm}$的实心立方体木块轻轻地放入盛满水的大水槽内．待木块静止时，从水槽中溢出了$600\\,\\mathrm{g}$水，g取$10\\,\\mathrm{N/kg}$，求：<br>（1）木块受到的浮力；<br>（2）木块的密度；<br>（3）木块下表面受到的水的压强．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知木块静止时溢出水的质量，则可根据阿基米德原理知道木块受到的浮力；<br>（2）先算出木块排开水的体积，然后比较木块的体积和排水体积即可知道木块在水中静止时处于漂浮状态，当物体漂浮时$F_{\\text{浮}}=G$，由此我们就可以算出木块的质量，最后根据密度公式即可算出木块的密度；<br>（3）木块漂浮时水对木块下表面的压力等于木块受到的浮力，所以要算木块下表面受到的水的压强，可根据压强公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/0.png\">算出．<br><em>解答：</em>解：（1）木块排出水的重力：$G_{\\text{排}}=m_{\\text{排}}\\,\\mathrm{g}=0.6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$，<br>由阿基米德原理可知：$F_{\\text{浮}}=G_{\\text{排}}=6\\,\\mathrm{N}$；<br>（2）木块排开水的体积：$V_{\\text{排水}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/2.png\">$=600\\,\\mathrm{cm^{3}}$，<br>木块的体积：$V_{\\text{木}}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}=1000\\,\\mathrm{cm^{3}}$，<br>因为$V_{\\text{排水}}$＜$V_{\\text{木}}$，<br>所以木块在水中静止时处于漂浮状态，<br>因为漂浮时浮力等于重力，<br>则$G_{\\text{木}}=F_{\\text{浮}}=6\\,\\mathrm{N}$，<br>木块的质量：$m_{\\text{木}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/4.png\">$=0.6\\,\\mathrm{kg}$，<br>木块的密度：$\\rho _{\\text{木}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/6.png\">$=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）木块下表面受到的压力等于木块受到的浮力，<br>所以木块下表面受到水的压强：P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/8.png\">$=600\\,\\mathrm{Pa}$．<br>答：（1）木块受到的浮力是$6\\,\\mathrm{N}$．<br>（2）木块的密度是$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>（3）木块下表面受到水的压强是$600\\,\\mathrm{Pa}$．<br><em>点评：</em>本题综合考查了学生对浮力知识、密度知识、压强知识的掌握和了解．其中在计算第（3）问时，也可以先根据木块的排水体积（浸入水中体积）和木块底面积算出木块浸入水中的长度，然后根据液体压强公式$P=\\rho gh$就可以算出木块下表面受到水的压强．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将边长是$10\\,\\mathrm{cm}$的实心立方体木块轻轻地放入盛满水的大水槽内．待木块静止时，从水槽中溢出了$600\\,\\mathrm{g}$水，g取$10\\,\\mathrm{N/kg}$，求：\n（1）木块受到的浮力；\n（2）木块的密度；\n（3）木块下表面受到的水的压强．",
+  "answerText": "分析：（1）已知木块静止时溢出水的质量，则可根据阿基米德原理知道木块受到的浮力；\n（2）先算出木块排开水的体积，然后比较木块的体积和排水体积即可知道木块在水中静止时处于漂浮状态，当物体漂浮时$F_{\\text{浮}}=G$，由此我们就可以算出木块的质量，最后根据密度公式即可算出木块的密度；\n（3）木块漂浮时水对木块下表面的压力等于木块受到的浮力，所以要算木块下表面受到的水的压强，可根据压强公式P=[图]算出．\n解答：解：（1）木块排出水的重力：$G_{\\text{排}}=m_{\\text{排}}\\,\\mathrm{g}=0.6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$，\n由阿基米德原理可知：$F_{\\text{浮}}=G_{\\text{排}}=6\\,\\mathrm{N}$；\n（2）木块排开水的体积：$V_{\\text{排水}}=$[图]$=$[图]$=600\\,\\mathrm{cm^{3}}$，\n木块的体积：$V_{\\text{木}}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}=1000\\,\\mathrm{cm^{3}}$，\n因为$V_{\\text{排水}}$＜$V_{\\text{木}}$，\n所以木块在水中静止时处于漂浮状态，\n因为漂浮时浮力等于重力，\n则$G_{\\text{木}}=F_{\\text{浮}}=6\\,\\mathrm{N}$，\n木块的质量：$m_{\\text{木}}=$[图]$=$[图]$=0.6\\,\\mathrm{kg}$，\n木块的密度：$\\rho _{\\text{木}}=$[图]$=$[图]$=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）木块下表面受到的压力等于木块受到的浮力，\n所以木块下表面受到水的压强：P=[图]$=$[图]$=600\\,\\mathrm{Pa}$．\n答：（1）木块受到的浮力是$6\\,\\mathrm{N}$．\n（2）木块的密度是$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n（3）木块下表面受到水的压强是$600\\,\\mathrm{Pa}$．\n点评：本题综合考查了学生对浮力知识、密度知识、压强知识的掌握和了解．其中在计算第（3）问时，也可以先根据木块的排水体积（浸入水中体积）和木块底面积算出木块浸入水中的长度，然后根据液体压强公式$P=\\rho gh$就可以算出木块下表面受到水的压强．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/0.png",
+      "local": "images/d4/d4e354fc54a1e4e15e20b3a5e8c207872086498a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/1.png",
+      "local": "images/13/13eafb9b24849f28c123012647a878c9ae3dda4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/2.png",
+      "local": "images/4b/4be597ac049163dda327673345c84cf122af1e8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/3.png",
+      "local": "images/45/4520de1c78d8c0f35c8b244ab83d672c00642841.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/4.png",
+      "local": "images/00/000f1b5ff19644b1944ce81bb20fd431f280c138.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/5.png",
+      "local": "images/ad/adfbe75299b146c1ee9ef50acdb812057a016748.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/6.png",
+      "local": "images/48/48acd291717489084e44507a770ed0e6ca6c7a8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/7.png",
+      "local": "images/05/05c080cd669a0542576efc157156e911e5be0997.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508034_DA/8.png",
+      "local": "images/9b/9b415123b37d1dfeee4213217f8b7eeea85be8c3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_31b575a0f257743187692d49227f2538",
+  "textHash": "e0999cdb0a07ee11a85e",
+  "crawledAt": "2026-12-12T09:44:38.980Z"
+}

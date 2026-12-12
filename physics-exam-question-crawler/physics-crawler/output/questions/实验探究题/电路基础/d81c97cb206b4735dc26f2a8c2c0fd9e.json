@@ -1,0 +1,45 @@
+{
+  "id": "d81c97cb206b4735dc26f2a8c2c0fd9e",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小萱想利用一块电流表和阻值已知的电阻$\\mathrm{R_{0}}$测量未知电阻$R_{X}$的阻值。小萱选择了满足实验要求的实验器材，并连接了部分实验电路，如图所示。<br>（1）为了测量未知电阻$R_{X}$的阻值，请你只添加两根导线将实物电路图补充完整。<br>（2）请你将正确的操作步骤补充完整：连接好电路后，只闭合开关$\\mathrm{S_{2}}$，读出电流表的示数$\\mathrm{I_{1}}$；<u> </u>，读出电流表的示数$\\mathrm{I_{2}}$，并记录$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$的数据；<br>（3）请你用$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$和$\\mathrm{R_{0}}$表示未知电阻$R_{X}$。$R_{X}$＝<u> </u>，并记录。<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/6a/0/1lgft3.jpg\"></p>",
+  "options": [],
+  "answer": "<i>（1）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/1f/b/hofho.png\">（2）开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时， （3）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/bd/c/joixn1.jpg\"></i></p> <p>解析<i>试题分析：（1）使已知定值电阻和被测电阻串联，电流表串联在电路中，测串联电路的电流．再把被测电阻短路，只有已知电阻接在电路中，测此时电路的电流。<br>根据两种电路状态下电源电压相等求解。如图<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/1f/b/hofho.png\"><br>（2）只闭合开关$\\mathrm{S_{2}}$，读出电流表的示数$\\mathrm{I_{1}}$；开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，读出电流表的示数$\\mathrm{I_{2}}$。<br>（3）根据电路两种状态电源电压相等，所以，$\\mathrm{I_{1}}$（$R_{0}+R_{X}$）$=I_{2}R_{0}$，所以，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/05/9/flsgk1.jpg\"><br>考点：欧姆定律的应用</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小萱想利用一块电流表和阻值已知的电阻$\\mathrm{R_{0}}$测量未知电阻$R_{X}$的阻值。小萱选择了满足实验要求的实验器材，并连接了部分实验电路，如图所示。\n（1）为了测量未知电阻$R_{X}$的阻值，请你只添加两根导线将实物电路图补充完整。\n（2）请你将正确的操作步骤补充完整：连接好电路后，只闭合开关$\\mathrm{S_{2}}$，读出电流表的示数$\\mathrm{I_{1}}$； ，读出电流表的示数$\\mathrm{I_{2}}$，并记录$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$的数据；\n（3）请你用$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$和$\\mathrm{R_{0}}$表示未知电阻$R_{X}$。$R_{X}$＝ ，并记录。\n[图]",
+  "answerText": "（1）[图]（2）开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时， （3）[图]\n 解析试题分析：（1）使已知定值电阻和被测电阻串联，电流表串联在电路中，测串联电路的电流．再把被测电阻短路，只有已知电阻接在电路中，测此时电路的电流。\n根据两种电路状态下电源电压相等求解。如图\n[图]\n（2）只闭合开关$\\mathrm{S_{2}}$，读出电流表的示数$\\mathrm{I_{1}}$；开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，读出电流表的示数$\\mathrm{I_{2}}$。\n（3）根据电路两种状态电源电压相等，所以，$\\mathrm{I_{1}}$（$R_{0}+R_{X}$）$=I_{2}R_{0}$，所以，[图]\n考点：欧姆定律的应用",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/6a/0/1lgft3.jpg",
+      "local": "images/6e/6e1ae58f69cd929d6e20deefe32b28970ecd3c2f.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/1f/b/hofho.png",
+      "local": "images/94/9433201fc039e37a780c45c0722990a1912c29d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/bd/c/joixn1.jpg",
+      "local": "images/8e/8e5b1bcfd42b66831604130940e0adab295959ed.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/05/9/flsgk1.jpg",
+      "local": "images/7f/7f292d41a12ced3873dd822b09c47940f4fbd077.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d81c97cb206b4735dc26f2a8c2c0fd9e",
+  "textHash": "03840d53bcda8d4e5b8d",
+  "crawledAt": "2026-12-12T09:30:36.997Z"
+}

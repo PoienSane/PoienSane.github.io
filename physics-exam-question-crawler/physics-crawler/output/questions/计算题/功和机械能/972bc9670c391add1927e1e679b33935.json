@@ -1,0 +1,33 @@
+{
+  "id": "972bc9670c391add1927e1e679b33935",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201607/139/9690cebe.png\">如图所示，一辆汽车通过滑轮组将重为$6\\times 10^{3}\\,\\mathrm{N}$的重物从$12\\,\\mathrm{m}$深的井中匀速拉至井口，用时$18\\,\\mathrm{s}$．已知汽车重$3\\times 10^{4}\\,\\mathrm{N}$，汽车对绳子的拉力为$2.5\\times 10^{3}\\,\\mathrm{N}$，汽车受到的阻力为车重的0.1倍．将重物从井底拉至井口的过程中，求：<br>（1）滑轮组对重物做的功；<br>（2）滑轮组的机械效率；<br>（3）汽车牵引力的功率．",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道重物的重力和提升的高度，根据$W=Gh$求出滑轮组对重物做的功；<br>（2）由图可知滑轮组绳子的有效股数，根据$s=nh$求出绳端移动的距离，根据$W=Fs$求出汽车对滑轮组做的功，根据$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%$求出滑轮组的机械效率；<br>（3）根据$f=0.1G$求出汽车受到的阻力，汽车的牵引力等于受到的阻力和绳子的拉力之和，根据$W=Fs$求出汽车牵引力做的功，根据P=$\\frac{W}{t}$求出汽车牵引力的功率．</p><p><b>解答</b> 解：（1）滑轮组对重物做的功：<br>$W_{\\text{有}}=G_{\\text{物}}\\,\\mathrm{h}=6\\times 10^{3}\\,\\mathrm{N}\\times 12\\,\\mathrm{m}=7.2\\times 10^{4}\\,\\mathrm{J}$；<br>（2）由图可知，$n=3$，则绳端移动的距离：<br>$s=nh=3\\times 12\\,\\mathrm{m}=36\\,\\mathrm{m}$，<br>汽车对滑轮组做的功：<br>$W_{\\text{总}}=Fs=2.5\\times 10^{3}\\,\\mathrm{N}\\times 36\\,\\mathrm{m}=9\\times 10^{4}\\,\\mathrm{J}$，<br>滑轮组的机械效率：<br>$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{7.2×1{0}^{4}J}{9×1{0}^{4}J}\\times 100\\%=80\\%$；<br>（3）汽车受到的阻力：<br>$f=0.1G_{\\text{车}}=0.1\\times 3\\times 10^{4}\\,\\mathrm{N}=3\\times 10^{3}\\,\\mathrm{N}$，<br>汽车的牵引力：<br>$F_{\\text{牵}}=F+f=2.5\\times 10^{3}\\,\\mathrm{N}+3\\times 10^{3}\\,\\mathrm{N}=5.5\\times 10^{3}\\,\\mathrm{N}$，<br>汽车牵引力做的功：<br>$W_{\\text{牵}}=F_{\\text{牵}}\\,\\mathrm{s}=5.5\\times 10^{3}\\,\\mathrm{N}\\times 36\\,\\mathrm{m}=1.98\\times 10^{5}\\,\\mathrm{J}$，<br>汽车牵引力的功率：<br>P=$\\frac{{W}_{\\text{总}}}{t}=\\frac{1.98×1{0}^{5}J}{18s}=1.1\\times 10^{4}\\,\\mathrm{W}$．<br>答：（1）滑轮组对重物做的功为$7.2\\times 10^{4}\\,\\mathrm{J}$；<br>（2）滑轮组的机械效率为80%；<br>（3）汽车牵引力的功率为$1.1\\times 10^{4}\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查了功、功率、机械效率的计算，明确有用功和总功是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．[图]如图所示，一辆汽车通过滑轮组将重为$6\\times 10^{3}\\,\\mathrm{N}$的重物从$12\\,\\mathrm{m}$深的井中匀速拉至井口，用时$18\\,\\mathrm{s}$．已知汽车重$3\\times 10^{4}\\,\\mathrm{N}$，汽车对绳子的拉力为$2.5\\times 10^{3}\\,\\mathrm{N}$，汽车受到的阻力为车重的0.1倍．将重物从井底拉至井口的过程中，求：\n（1）滑轮组对重物做的功；\n（2）滑轮组的机械效率；\n（3）汽车牵引力的功率．",
+  "answerText": "分析 （1）知道重物的重力和提升的高度，根据$W=Gh$求出滑轮组对重物做的功；\n（2）由图可知滑轮组绳子的有效股数，根据$s=nh$求出绳端移动的距离，根据$W=Fs$求出汽车对滑轮组做的功，根据$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%$求出滑轮组的机械效率；\n（3）根据$f=0.1G$求出汽车受到的阻力，汽车的牵引力等于受到的阻力和绳子的拉力之和，根据$W=Fs$求出汽车牵引力做的功，根据P=$\\frac{W}{t}$求出汽车牵引力的功率．\n解答 解：（1）滑轮组对重物做的功：\n$W_{\\text{有}}=G_{\\text{物}}\\,\\mathrm{h}=6\\times 10^{3}\\,\\mathrm{N}\\times 12\\,\\mathrm{m}=7.2\\times 10^{4}\\,\\mathrm{J}$；\n（2）由图可知，$n=3$，则绳端移动的距离：\n$s=nh=3\\times 12\\,\\mathrm{m}=36\\,\\mathrm{m}$，\n汽车对滑轮组做的功：\n$W_{\\text{总}}=Fs=2.5\\times 10^{3}\\,\\mathrm{N}\\times 36\\,\\mathrm{m}=9\\times 10^{4}\\,\\mathrm{J}$，\n滑轮组的机械效率：\n$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{7.2×1{0}^{4}J}{9×1{0}^{4}J}\\times 100\\%=80\\%$；\n（3）汽车受到的阻力：\n$f=0.1G_{\\text{车}}=0.1\\times 3\\times 10^{4}\\,\\mathrm{N}=3\\times 10^{3}\\,\\mathrm{N}$，\n汽车的牵引力：\n$F_{\\text{牵}}=F+f=2.5\\times 10^{3}\\,\\mathrm{N}+3\\times 10^{3}\\,\\mathrm{N}=5.5\\times 10^{3}\\,\\mathrm{N}$，\n汽车牵引力做的功：\n$W_{\\text{牵}}=F_{\\text{牵}}\\,\\mathrm{s}=5.5\\times 10^{3}\\,\\mathrm{N}\\times 36\\,\\mathrm{m}=1.98\\times 10^{5}\\,\\mathrm{J}$，\n汽车牵引力的功率：\nP=$\\frac{{W}_{\\text{总}}}{t}=\\frac{1.98×1{0}^{5}J}{18s}=1.1\\times 10^{4}\\,\\mathrm{W}$．\n答：（1）滑轮组对重物做的功为$7.2\\times 10^{4}\\,\\mathrm{J}$；\n（2）滑轮组的机械效率为80%；\n（3）汽车牵引力的功率为$1.1\\times 10^{4}\\,\\mathrm{W}$．\n点评 本题考查了功、功率、机械效率的计算，明确有用功和总功是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201607/139/9690cebe.png",
+      "local": "images/fa/fa7a2e70e1c067888d5177c919037e379ed9d73c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_972bc9670c391add1927e1e679b33935",
+  "textHash": "bd38009eea20fdb8db21",
+  "crawledAt": "2026-12-12T09:48:16.072Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "60d174b052f81052d550289e5e86e6a8",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201502/171/9e240cd9.png\">在如图所示的电路中，闭合开关S，电流表$\\mathrm{A_{1}}$的示数为$0.9\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为$0.3\\,\\mathrm{A}$，$\\mathrm{R_{2}}$的阻值是$10\\,\\mathrm{\\Omega }$，则电源电压为$3\\,\\mathrm{V}$，$\\mathrm{R_{1}}$的阻值是$5\\,\\mathrm{\\Omega }$．",
+  "options": [],
+  "answer": "<b>分析</b> 分析清楚电路结构，应用并联电路特点求出通过电阻的电流，然后应用欧姆定律求出电源电压与电阻阻值．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{2}}$测通过$\\mathrm{R_{2}}$的电流，电流表$\\mathrm{A_{1}}$测干路电流．<br>由I=$\\frac{U}{R}$可知，电源电压：$U=I_{2}R_{2}=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，<br>通过$\\mathrm{R_{1}}$的电流：$I_{1}=I-I_{2}=0.9\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.6\\,\\mathrm{A}$，<br>由I=$\\frac{U}{R}$可知，电阻阻值：$R_{1}=\\frac{U}{{I}_{1}}=\\frac{3V}{0.6A}=5\\,\\mathrm{\\Omega }$；<br>故答案为：3；5．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律以及电功公式的应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．[图]在如图所示的电路中，闭合开关S，电流表$\\mathrm{A_{1}}$的示数为$0.9\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为$0.3\\,\\mathrm{A}$，$\\mathrm{R_{2}}$的阻值是$10\\,\\mathrm{\\Omega }$，则电源电压为$3\\,\\mathrm{V}$，$\\mathrm{R_{1}}$的阻值是$5\\,\\mathrm{\\Omega }$．",
+  "answerText": "分析 分析清楚电路结构，应用并联电路特点求出通过电阻的电流，然后应用欧姆定律求出电源电压与电阻阻值．\n解答 解：由电路图可知，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{2}}$测通过$\\mathrm{R_{2}}$的电流，电流表$\\mathrm{A_{1}}$测干路电流．\n由I=$\\frac{U}{R}$可知，电源电压：$U=I_{2}R_{2}=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，\n通过$\\mathrm{R_{1}}$的电流：$I_{1}=I-I_{2}=0.9\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.6\\,\\mathrm{A}$，\n由I=$\\frac{U}{R}$可知，电阻阻值：$R_{1}=\\frac{U}{{I}_{1}}=\\frac{3V}{0.6A}=5\\,\\mathrm{\\Omega }$；\n故答案为：3；5．\n点评 本题考查了并联电路的特点和欧姆定律以及电功公式的应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201502/171/9e240cd9.png",
+      "local": "images/a0/a0a7b765b48ebb4a68f2885ff74446d48fe36b8f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_60d174b052f81052d550289e5e86e6a8",
+  "textHash": "57bc27b952edb98969f7",
+  "crawledAt": "2026-12-12T09:15:35.933Z"
+}

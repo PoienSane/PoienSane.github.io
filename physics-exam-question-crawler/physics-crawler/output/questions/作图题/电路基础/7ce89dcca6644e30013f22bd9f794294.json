@@ -1,0 +1,41 @@
+{
+  "id": "7ce89dcca6644e30013f22bd9f794294",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>细心的同学已经发现用“伏安法测电阻”和“伏安法测功率”所用的电路相同．就请你在下面方框中画出这个电路图．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6973208556.png\"></p>",
+  "options": [],
+  "answer": "<em></em>解：电压表与电阻并联，电流表与电阻串联，注意电表的正负接线柱的连接；滑动变阻器按一上一下的原则串联在电路中，如图：<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d697322e07d.png\"><br>分析：（1）用电流表测通过电阻中的电流，用电压表测电阻两端的电压，利用R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">来计算电阻的方法叫做伏安法测电阻．为了测量准确，利用滑动变阻器改变电阻两端的电压，进行多次测量．<br>（2）用电流表测通过电阻中的电流，用电压表测电阻两端的电压，利用$P=UI$来计算电功率，利用滑动变阻器改变电阻两端的电压，可以测量电阻在不同电压下的电功率．<br>点评：本题考查了利用伏安法设计电路图的能力．这是一个电学中常画的一个电路图，一定要记准确．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "细心的同学已经发现用“伏安法测电阻”和“伏安法测功率”所用的电路相同．就请你在下面方框中画出这个电路图．\n[图]",
+  "answerText": "解：电压表与电阻并联，电流表与电阻串联，注意电表的正负接线柱的连接；滑动变阻器按一上一下的原则串联在电路中，如图：\n[图]\n分析：（1）用电流表测通过电阻中的电流，用电压表测电阻两端的电压，利用R=[图]来计算电阻的方法叫做伏安法测电阻．为了测量准确，利用滑动变阻器改变电阻两端的电压，进行多次测量．\n（2）用电流表测通过电阻中的电流，用电压表测电阻两端的电压，利用$P=UI$来计算电功率，利用滑动变阻器改变电阻两端的电压，可以测量电阻在不同电压下的电功率．\n点评：本题考查了利用伏安法设计电路图的能力．这是一个电学中常画的一个电路图，一定要记准确．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6973208556.png",
+      "local": "images/45/4565477a8a6fffb1031b388a2e56a19cb2b7301a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d697322e07d.png",
+      "local": "images/06/06da0a0de66483779c9032e07af2b09304b71160.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7ce89dcca6644e30013f22bd9f794294",
+  "textHash": "f2ad07306339df79f4c4",
+  "crawledAt": "2026-12-12T08:47:21.140Z"
+}

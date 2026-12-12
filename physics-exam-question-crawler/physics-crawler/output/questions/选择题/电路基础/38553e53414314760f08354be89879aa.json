@@ -1,0 +1,54 @@
+{
+  "id": "38553e53414314760f08354be89879aa",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a05becdc4.png\">如图所示，电源电压U保持不变，在甲、乙两处分别接入电压表，闭合开关S，测得$U_{\\text{甲}}$：$U_{\\text{乙}}=1$：3；断开开关S，拆去电压表，并在甲、乙两处分别接入电流表，此时$I_{\\text{甲}}$：$I_{\\text{乙}}$是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "3：1"
+    },
+    {
+      "label": "B",
+      "html": "1：3"
+    },
+    {
+      "label": "C",
+      "html": "1：1"
+    },
+    {
+      "label": "D",
+      "html": "4：3"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：在甲、乙两处分别接入电压表时，两电阻串联在电路中，通过的电流相等．<br>甲表测的是$\\mathrm{R_{1}}$两端的电压，乙表测的是$\\mathrm{R_{2}}$两端的电压．<br>根据公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">，可以求出两电阻阻值之比．<br>在甲、乙两处分别接入电流表时，两电阻并联在电路中，电阻两端的电压相等．<br>甲表测的是通过$\\mathrm{R_{2}}$的电流，乙表测的是通过$\\mathrm{R_{1}}$的电流，可以求出电流之比．<br>解答：在甲、乙两处分别接入电压表时，通过的电流相等．已知$U_{\\text{甲}}$：$U_{\\text{乙}}=1$：3，可得$\\mathrm{R_{1}}$：$R_{2}=1$：3；<br>在甲、乙两处分别接入电流表时，电阻两端的电压相等．已知$\\mathrm{R_{1}}$：$R_{2}=1$：3，可得$I_{\\text{甲}}$：$I_{\\text{乙}}=1$：3；<br>故选B．<br>点评：此题考查了串联电路和并联电路中电流和电压的关系，以及电流表和电压表的使用，是结合课本知识的简单题型．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压U保持不变，在甲、乙两处分别接入电压表，闭合开关S，测得$U_{\\text{甲}}$：$U_{\\text{乙}}=1$：3；断开开关S，拆去电压表，并在甲、乙两处分别接入电流表，此时$I_{\\text{甲}}$：$I_{\\text{乙}}$是",
+  "answerText": "B 分析：在甲、乙两处分别接入电压表时，两电阻串联在电路中，通过的电流相等．\n甲表测的是$\\mathrm{R_{1}}$两端的电压，乙表测的是$\\mathrm{R_{2}}$两端的电压．\n根据公式R=[图]，可以求出两电阻阻值之比．\n在甲、乙两处分别接入电流表时，两电阻并联在电路中，电阻两端的电压相等．\n甲表测的是通过$\\mathrm{R_{2}}$的电流，乙表测的是通过$\\mathrm{R_{1}}$的电流，可以求出电流之比．\n解答：在甲、乙两处分别接入电压表时，通过的电流相等．已知$U_{\\text{甲}}$：$U_{\\text{乙}}=1$：3，可得$\\mathrm{R_{1}}$：$R_{2}=1$：3；\n在甲、乙两处分别接入电流表时，电阻两端的电压相等．已知$\\mathrm{R_{1}}$：$R_{2}=1$：3，可得$I_{\\text{甲}}$：$I_{\\text{乙}}=1$：3；\n故选B．\n点评：此题考查了串联电路和并联电路中电流和电压的关系，以及电流表和电压表的使用，是结合课本知识的简单题型．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a05becdc4.png",
+      "local": "images/12/126d87bc1c99e2c66cc433077b3cf0e15b1800dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_38553e53414314760f08354be89879aa",
+  "textHash": "9faabc0716f9d6e14dd2",
+  "crawledAt": "2026-12-12T09:52:42.134Z"
+}

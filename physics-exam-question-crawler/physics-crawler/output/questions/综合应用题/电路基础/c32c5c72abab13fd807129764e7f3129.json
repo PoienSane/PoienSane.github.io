@@ -1,0 +1,33 @@
+{
+  "id": "c32c5c72abab13fd807129764e7f3129",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一种电饭锅（如图甲），它上面的铭牌如图乙所示，内部电路如图丙所示．$\\mathrm{R_{1}}$是加热电阻，$\\mathrm{R_{2}}$是限流电阻，$\\mathrm{R_{2}}$的阻值为$484\\,\\mathrm{\\Omega }$．煮饭时接通$220\\,\\mathrm{V}$电源，闭合手动开关$\\mathrm{S_{1}}$，电饭锅处在加热状态．当锅内食物温度达到$103^\\circ\\mathrm{C}$时，开关$\\mathrm{S_{1}}$会自动断开，断开后若无外力作用则不会自动闭合．$\\mathrm{S_{2}}$是一个自动温控开关，当锅内食物温度达到$80^\\circ\\mathrm{C}$时会自动断开，温度低于$70^\\circ\\mathrm{C}$时会自动闭合．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/33/9ccae4f9.png\"><br>（1）若接通电源后没有闭合开关$\\mathrm{S_{1}}$，那么电饭锅不能不能（填“能”或“不能”）能将饭煮熟．因为当锅内温度达到$80^\\circ\\mathrm{C}$时，$\\mathrm{S_{2}S_{2}}$自动断开，电饭锅进入保温保温状态（选填“保温”或“加热”）． 在一个标准大气压下，$\\mathrm{S_{1}}$不会不会（选填“会”或“不会”）自动断开．<br>（2）在加热情况下，求$\\mathrm{R_{1}}$的阻值．<br>（3）在保温情况下，电饭锅消耗的电功率是多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）开关$\\mathrm{S_{1}}$断开时，电阻$\\mathrm{R_{2}}$与$\\mathrm{R_{1}}$串联；开关$\\mathrm{S_{1}}$闭合，$\\mathrm{R_{2}}$短路，电路中只有$\\mathrm{R_{1}}$工作．两种情况下的总功率用P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>分析．液体沸点随气压的增大而升高．<br>（2）已知电饭锅的额定电压和额定功率，利用R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>可以得出$\\mathrm{R_{1}}$的阻值．<br>（3）已知保温状态下两个电阻串联，此时电饭锅的功率用P=<table><tbody><tr><td>U2</td></tr><tr><td>R </td></tr></tbody></table>计算．</p><p><em>解答：</em>解：<br>（1）电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，电路消耗的总功率为$P_{\\text{串}}=$<table><tbody><tr><td>U2</td></tr><tr><td>R1+R2</td></tr></tbody></table><br>$\\mathrm{R_{1}}$单独工作时，电路消耗的功率为$P_{1}=$<table><tbody><tr><td>U2</td></tr><tr><td>R1</td></tr></tbody></table><br>所以$\\mathrm{P_{1}}$＞$P_{\\text{串}}$，即只有$\\mathrm{R_{1}}$工作时为加热状态．<br>在一标准气压下水的沸点为$100^\\circ\\mathrm{C}$，开关$\\mathrm{S_{1}}$需要在$103^\\circ\\mathrm{C}$才会断开．<br>（2）电阻$\\mathrm{R_{1}}$的阻值为$R_{1}=$<table><tbody><tr><td>U2</td></tr><tr><td>P </td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$1000\\,\\mathrm{W}$</td></tr></tbody></table>$=48.4\\,\\mathrm{\\Omega }$<br>（3）保温状态下电路的总电阻为$R=R_{1}+R_{2}=48.4\\,\\mathrm{\\Omega }+484\\,\\mathrm{\\Omega }=532.4\\,\\mathrm{\\Omega }$<br>电饭锅的保温功率为$P_{\\text{保}}=$<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$532.4\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$\\approx 90.9\\,\\mathrm{W}$<br>答：<br>（1）不能； $\\mathrm{S_{2}}$； 保温； 不会 <br>（2）在加热状态下电阻$\\mathrm{R_{1}}$的阻值为$48.4\\,\\mathrm{\\Omega }$； <br> （3）保温状态电饭锅的功率约为$90.9\\,\\mathrm{W}$．</p><p><em>点评：</em>对档位较多的用电器，判断具体的档位也就是判断功率的大小．判断用电器功率大小一般用P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一种电饭锅（如图甲），它上面的铭牌如图乙所示，内部电路如图丙所示．$\\mathrm{R_{1}}$是加热电阻，$\\mathrm{R_{2}}$是限流电阻，$\\mathrm{R_{2}}$的阻值为$484\\,\\mathrm{\\Omega }$．煮饭时接通$220\\,\\mathrm{V}$电源，闭合手动开关$\\mathrm{S_{1}}$，电饭锅处在加热状态．当锅内食物温度达到$103^\\circ\\mathrm{C}$时，开关$\\mathrm{S_{1}}$会自动断开，断开后若无外力作用则不会自动闭合．$\\mathrm{S_{2}}$是一个自动温控开关，当锅内食物温度达到$80^\\circ\\mathrm{C}$时会自动断开，温度低于$70^\\circ\\mathrm{C}$时会自动闭合．\n[图]\n（1）若接通电源后没有闭合开关$\\mathrm{S_{1}}$，那么电饭锅不能不能（填“能”或“不能”）能将饭煮熟．因为当锅内温度达到$80^\\circ\\mathrm{C}$时，$\\mathrm{S_{2}S_{2}}$自动断开，电饭锅进入保温保温状态（选填“保温”或“加热”）． 在一个标准大气压下，$\\mathrm{S_{1}}$不会不会（选填“会”或“不会”）自动断开．\n（2）在加热情况下，求$\\mathrm{R_{1}}$的阻值．\n（3）在保温情况下，电饭锅消耗的电功率是多少？",
+  "answerText": "分析：（1）开关$\\mathrm{S_{1}}$断开时，电阻$\\mathrm{R_{2}}$与$\\mathrm{R_{1}}$串联；开关$\\mathrm{S_{1}}$闭合，$\\mathrm{R_{2}}$短路，电路中只有$\\mathrm{R_{1}}$工作．两种情况下的总功率用P=U2 | \nR | \n分析．液体沸点随气压的增大而升高．\n（2）已知电饭锅的额定电压和额定功率，利用R=U2 | \nP | \n可以得出$\\mathrm{R_{1}}$的阻值．\n（3）已知保温状态下两个电阻串联，此时电饭锅的功率用P=U2 | \nR | \n计算．\n解答：解：\n（1）电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，电路消耗的总功率为$P_{\\text{串}}=$U2 | \nR1+R2 | \n$\\mathrm{R_{1}}$单独工作时，电路消耗的功率为$P_{1}=$U2 | \nR1 | \n所以$\\mathrm{P_{1}}$＞$P_{\\text{串}}$，即只有$\\mathrm{R_{1}}$工作时为加热状态．\n在一标准气压下水的沸点为$100^\\circ\\mathrm{C}$，开关$\\mathrm{S_{1}}$需要在$103^\\circ\\mathrm{C}$才会断开．\n（2）电阻$\\mathrm{R_{1}}$的阻值为$R_{1}=$U2 | \nP | \n$=$($220\\,\\mathrm{V})2$ | \n$1000\\,\\mathrm{W}$ | \n$=48.4\\,\\mathrm{\\Omega }$\n（3）保温状态下电路的总电阻为$R=R_{1}+R_{2}=48.4\\,\\mathrm{\\Omega }+484\\,\\mathrm{\\Omega }=532.4\\,\\mathrm{\\Omega }$\n电饭锅的保温功率为$P_{\\text{保}}=$U2 | \nR | \n$=$($220\\,\\mathrm{V})2$ | \n$532.4\\,\\mathrm{\\Omega }$ | \n$\\approx 90.9\\,\\mathrm{W}$\n答：\n（1）不能； $\\mathrm{S_{2}}$； 保温； 不会 \n（2）在加热状态下电阻$\\mathrm{R_{1}}$的阻值为$48.4\\,\\mathrm{\\Omega }$； \n （3）保温状态电饭锅的功率约为$90.9\\,\\mathrm{W}$．\n点评：对档位较多的用电器，判断具体的档位也就是判断功率的大小．判断用电器功率大小一般用P=U2 | \nR | \n．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/33/9ccae4f9.png",
+      "local": "images/c9/c9b223dbcedb2a8a46978ed74a71f9449f61f962.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 50,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c32c5c72abab13fd807129764e7f3129",
+  "textHash": "ddea442aae18f2bb060f",
+  "crawledAt": "2026-12-12T09:31:22.972Z"
+}

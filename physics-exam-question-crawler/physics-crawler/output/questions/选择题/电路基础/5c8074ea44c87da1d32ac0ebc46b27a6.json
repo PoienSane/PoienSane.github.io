@@ -1,0 +1,50 @@
+{
+  "id": "5c8074ea44c87da1d32ac0ebc46b27a6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a3159fe8f.png\">如图所示，电源电压为6v，电压表读数为2.5v，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$\\mathrm{L_{1}}$两端的电压为$2.5\\,\\mathrm{V}$"
+    },
+    {
+      "label": "B",
+      "html": "$\\mathrm{L_{1}}$两端的电压为$3.5\\,\\mathrm{V}$"
+    },
+    {
+      "label": "C",
+      "html": "$\\mathrm{L_{2}}$两端的电压为$3.5\\,\\mathrm{V}$"
+    },
+    {
+      "label": "D",
+      "html": "A与C说法都正确"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：明确电压表所测电压是哪部分电路两端的电压；应用串联电路的电压规律可得到$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的电压．<br>解答：图中电压表是测量灯泡$\\mathrm{L_{2}}$两端的电压$\\mathrm{U_{2}}$，示数即$\\mathrm{L_{2}}$的电压，即$U_{2}=2.5\\,\\mathrm{V}$；<br>串联电路中的电压规律为：$U=U_{1}+U_{2}$；故灯泡$\\mathrm{L_{1}}$两端的电压为：$U_{1}=U-U_{2}=6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$；<br>故B正确；ACD错误；<br>故选B．<br>点评：明确电压表的作用及串联电路的电压规律是解答此题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压为6v，电压表读数为2.5v，则",
+  "answerText": "B 分析：明确电压表所测电压是哪部分电路两端的电压；应用串联电路的电压规律可得到$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的电压．\n解答：图中电压表是测量灯泡$\\mathrm{L_{2}}$两端的电压$\\mathrm{U_{2}}$，示数即$\\mathrm{L_{2}}$的电压，即$U_{2}=2.5\\,\\mathrm{V}$；\n串联电路中的电压规律为：$U=U_{1}+U_{2}$；故灯泡$\\mathrm{L_{1}}$两端的电压为：$U_{1}=U-U_{2}=6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$；\n故B正确；ACD错误；\n故选B．\n点评：明确电压表的作用及串联电路的电压规律是解答此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a3159fe8f.png",
+      "local": "images/80/806c45b3d48e5ea40bbe13268a7aff2f73421833.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5c8074ea44c87da1d32ac0ebc46b27a6",
+  "textHash": "3808c7c7114c2346b8c4",
+  "crawledAt": "2026-12-12T09:36:32.998Z"
+}

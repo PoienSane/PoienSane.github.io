@@ -1,0 +1,49 @@
+{
+  "id": "d19242bee4c1be976bc9e05964687a21",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江苏省扬州中学树人学校中考物理三模试卷（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示的电路中，电源两端电压为$4.5\\,\\mathrm{V}$并保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$20\\,\\mathrm{\\Omega }$．电压表接入电路的量程（0～3）V，电流表的接入电路量程（0～0.6）A．当开关S闭合，滑动变阻器的滑片P在滑动的过程中，有下列几种说法，其中正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_ST/images0.png\"><br>A．滑动变阻器的阻值变化范围为$5\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$<br>B．电流表的示数变化范围为$0.15\\,\\mathrm{A}$～$0.45\\,\\mathrm{A}$<br>C．电压表的示数变化范围为$1.5\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$<br>D．电路消耗的总功率的变化范围为$0.675\\,\\mathrm{W}$～$2.7\\,\\mathrm{W}$",
+  "options": [],
+  "answer": "<em>分析：</em>滑动变阻器$\\mathrm{R_{1}}$跟定值电阻$\\mathrm{R_{2}}$串联，电压表测量定值电阻两端的电压，根据串联电路的分压原理（电阻越大，电阻两端的电压越高），当电压表的示数最小时，变阻器接入电路的电阻最大；当电流表的示数达到最大值时，变阻器接入电路的电阻最小；根据欧姆定律的应用可分别电路中的总电阻和滑动变阻器接入电路中的电阻值，同时可以确定电压表示数、电流表示数以及电路中总功率的变化．<br><em>解答：</em>解：电源两端电压为$4.5\\,\\mathrm{V}$保持不变，定值电阻为$10\\,\\mathrm{\\Omega }$；由题意知当<br>当电压表的最大测量值为$3\\,\\mathrm{V}$时，此时定值电阻$\\mathrm{R_{1}}$两端的电压$U_{1}=3\\,\\mathrm{V}$，电路中的电流$I_{1}=I=I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/1.png\">$=0.3\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，因此电路中的最大电流为$0.3\\,\\mathrm{A}$；故滑动变阻器接入电路中的最小电阻$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/2.png\">$=5\\,\\mathrm{\\Omega }$；电路消耗的最大功率$P=UI=4.5\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.35\\,\\mathrm{W}$．<br>当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，即$\\mathrm{I_{1}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/3.png\">$=0.15\\,\\mathrm{A}$；电压表示数也为最小值，即$\\mathrm{U_{1}}$′$=I_{1}$′$R_{1}=0.15\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{V}$；电路消耗的最小功率<br>P′$=UI_{1}$′$=4.5\\,\\mathrm{V}\\times 0.15\\,\\mathrm{A}=0.675\\,\\mathrm{W}$．<br>由上述可知，滑动变阻器的阻值变化范围为$5\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$，故A选项正确；<br>电流表的示数变化范围为$0.15\\,\\mathrm{A}$～$0.3\\,\\mathrm{A}$．故B选项错误；<br>电压表的示数变化范围为$1.5\\,\\mathrm{V}$～$3\\,\\mathrm{V}$，故C选项错误；<br>电路消耗的总功率的变化范围为$0.675\\,\\mathrm{W}$～$1.35\\,\\mathrm{W}$，故D选项错误．<br>故选A．<br><em>点评：</em>本题考查串联电路中电压、电流以及功率、滑动变阻器接入电路电阻的计算，注意求阻值范围时，根据电流表和电压表的最大值进行计算，并且会灵活运用欧姆定律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源两端电压为$4.5\\,\\mathrm{V}$并保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$20\\,\\mathrm{\\Omega }$．电压表接入电路的量程（0～3）V，电流表的接入电路量程（0～0.6）A．当开关S闭合，滑动变阻器的滑片P在滑动的过程中，有下列几种说法，其中正确的是（ ）\n[图]\nA．滑动变阻器的阻值变化范围为$5\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$\nB．电流表的示数变化范围为$0.15\\,\\mathrm{A}$～$0.45\\,\\mathrm{A}$\nC．电压表的示数变化范围为$1.5\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$\nD．电路消耗的总功率的变化范围为$0.675\\,\\mathrm{W}$～$2.7\\,\\mathrm{W}$",
+  "answerText": "分析：滑动变阻器$\\mathrm{R_{1}}$跟定值电阻$\\mathrm{R_{2}}$串联，电压表测量定值电阻两端的电压，根据串联电路的分压原理（电阻越大，电阻两端的电压越高），当电压表的示数最小时，变阻器接入电路的电阻最大；当电流表的示数达到最大值时，变阻器接入电路的电阻最小；根据欧姆定律的应用可分别电路中的总电阻和滑动变阻器接入电路中的电阻值，同时可以确定电压表示数、电流表示数以及电路中总功率的变化．\n解答：解：电源两端电压为$4.5\\,\\mathrm{V}$保持不变，定值电阻为$10\\,\\mathrm{\\Omega }$；由题意知当\n当电压表的最大测量值为$3\\,\\mathrm{V}$时，此时定值电阻$\\mathrm{R_{1}}$两端的电压$U_{1}=3\\,\\mathrm{V}$，电路中的电流$I_{1}=I=I_{2}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，因此电路中的最大电流为$0.3\\,\\mathrm{A}$；故滑动变阻器接入电路中的最小电阻$R_{2}=$[图]$=5\\,\\mathrm{\\Omega }$；电路消耗的最大功率$P=UI=4.5\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.35\\,\\mathrm{W}$．\n当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，即$\\mathrm{I_{1}}$′$=$[图]$=0.15\\,\\mathrm{A}$；电压表示数也为最小值，即$\\mathrm{U_{1}}$′$=I_{1}$′$R_{1}=0.15\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{V}$；电路消耗的最小功率\nP′$=UI_{1}$′$=4.5\\,\\mathrm{V}\\times 0.15\\,\\mathrm{A}=0.675\\,\\mathrm{W}$．\n由上述可知，滑动变阻器的阻值变化范围为$5\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$，故A选项正确；\n电流表的示数变化范围为$0.15\\,\\mathrm{A}$～$0.3\\,\\mathrm{A}$．故B选项错误；\n电压表的示数变化范围为$1.5\\,\\mathrm{V}$～$3\\,\\mathrm{V}$，故C选项错误；\n电路消耗的总功率的变化范围为$0.675\\,\\mathrm{W}$～$1.35\\,\\mathrm{W}$，故D选项错误．\n故选A．\n点评：本题考查串联电路中电压、电流以及功率、滑动变阻器接入电路电阻的计算，注意求阻值范围时，根据电流表和电压表的最大值进行计算，并且会灵活运用欧姆定律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_ST/images0.png",
+      "local": "images/04/0452f4acae5c66a71aa429cb8f904542241e7f4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/0.png",
+      "local": "images/89/896830c499f5c8746139ce3bf3b1dba2884c6043.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/1.png",
+      "local": "images/7f/7f8de5fe933ed3a2b7e9b7ea288a00bb29efd688.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/2.png",
+      "local": "images/5f/5fb2961fdbc733045b69edf846b1af4bd1d6fbac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013960656/SYS201310241528430139606011_DA/3.png",
+      "local": "images/99/99bcce847665ba9511df9141b6b738a093645761.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d19242bee4c1be976bc9e05964687a21",
+  "textHash": "922b5c379d1ccc505c76",
+  "crawledAt": "2026-12-11T13:52:31.096Z"
+}

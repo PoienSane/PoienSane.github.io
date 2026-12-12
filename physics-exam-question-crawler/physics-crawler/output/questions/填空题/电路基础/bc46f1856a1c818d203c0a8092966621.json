@@ -1,0 +1,89 @@
+{
+  "id": "bc46f1856a1c818d203c0a8092966621",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a873d16b1.png\">在如图1所示的电路中，电源电压为18伏且保持不变，滑动变阻器$\\mathrm{R_{2}}$上标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样，两电压表的规格相同．闭合电键S后，电流表示数为0.8安，电压表$\\mathrm{V_{2}}$的示数为$14\\,\\mathrm{V}$． 求：<br>①电阻$\\mathrm{R_{1}}$的阻值；<br>②请用定值电阻$\\mathrm{R_{0}}$来代替电阻$\\mathrm{R_{1}}$．要求：移动变阻器的滑片P，使电压表$\\mathrm{V_{1}}$和$\\mathrm{V_{2}}$的指针分别都能处于如图2所示的位置，且电路正常工作．求：<br>第一，符合上述条件的定值电阻$\\mathrm{R_{0}}$的范围是________欧<br>第二，满足上述要求时，若定值电阻$\\mathrm{R_{0}}$分别取最小和最大阻值连入电路，在两种情况下各自电流表示数的最小值．（写明必要理由）</p>",
+  "options": [],
+  "answer": "12～25",
+  "analysis": "分析：（1）由电路图可知，两电阻串联，电压表$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$两端的电压，$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值．<br>（2）先根据电压表可能的量程读出电压表的示数，根据欧姆定律判断两电压表示数的变化，并结合滑动变阻器允许通过的最大电流、最大阻值确定符合上述条件的定值电阻$\\mathrm{R_{0}}$的范围；再根据电阻的串联和欧姆定律求出各自电流表示数的最小值．<br>解答：①∵$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，<br>∴$U_{1}=U-U_{2}=18\\,\\mathrm{V}-14\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/20321.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/230126.png\">$=5\\,\\mathrm{\\Omega }$；<br>②第一：电压表V的指针处于图（b）所示位置时，两电压表的值可取$1.2\\,\\mathrm{V}$或$6\\,\\mathrm{V}$，<br>根据欧姆定律可知，$\\mathrm{R_{2}}$越小，电流越大，$\\mathrm{V_{1}}$越大，电流最大为$1\\,\\mathrm{A}$；<br>当$\\mathrm{R_{2}}$电压为$6\\,\\mathrm{V}$，得到$\\mathrm{R_{0}}$最小值：<br>$R_{0\\,\\mathrm{min}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539949.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539950.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539951.png\">$=12\\,\\mathrm{\\Omega }$；<br>当$\\mathrm{R_{2}}$最大为50欧姆，$\\mathrm{R_{0}}$电压为$6\\,\\mathrm{V}$时，$\\mathrm{R_{0}}$的阻值最大，电路中的电流：<br>I″$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/226538.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/206301.png\">$=0.24\\,\\mathrm{A}$，<br>$R_{0max}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539952.png\"><img src=\"https://thumb.zyjl.cn/pic5/latex/398183.png\">$=25\\,\\mathrm{\\Omega }$；<br>故符合上述条件的定值电阻$\\mathrm{R_{0}}$最小阻值为$12\\,\\mathrm{\\Omega }$，最大阻值为$25\\,\\mathrm{\\Omega }$；<br>第二：当$\\mathrm{R_{0}}$为12欧，$\\mathrm{R_{2}}$为最大值50欧时，<br>电流表示数的最小值：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168739.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539953.png\">$\\approx 0.29\\,\\mathrm{A}$；<br>当$\\mathrm{R_{0}}$为25欧，$\\mathrm{R_{2}}$为最大值50欧时，<br>电流表示数的最小值：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539954.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539955.png\">$=0.24\\,\\mathrm{A}$．<br>答：①电阻$\\mathrm{R_{1}}$的阻值为$5\\,\\mathrm{\\Omega }$；<br>②第一，符合上述条件的定值电阻$\\mathrm{R_{0}}$的范围是12～25；<br>第二，两种情况下各自电流表示数的最小值分别为$0.29\\,\\mathrm{A}$、$0.24\\,\\mathrm{A}$．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是公式及其变形式的灵活应用，难点是定值电阻$\\mathrm{R_{0}}$来替换电阻$\\mathrm{R_{1}}$时最大和最小值的判断，是一道难度较大的习题．",
+  "answerIsImage": false,
+  "stemText": "[图]在如图1所示的电路中，电源电压为18伏且保持不变，滑动变阻器$\\mathrm{R_{2}}$上标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样，两电压表的规格相同．闭合电键S后，电流表示数为0.8安，电压表$\\mathrm{V_{2}}$的示数为$14\\,\\mathrm{V}$． 求：\n①电阻$\\mathrm{R_{1}}$的阻值；\n②请用定值电阻$\\mathrm{R_{0}}$来代替电阻$\\mathrm{R_{1}}$．要求：移动变阻器的滑片P，使电压表$\\mathrm{V_{1}}$和$\\mathrm{V_{2}}$的指针分别都能处于如图2所示的位置，且电路正常工作．求：\n第一，符合上述条件的定值电阻$\\mathrm{R_{0}}$的范围是________欧\n第二，满足上述要求时，若定值电阻$\\mathrm{R_{0}}$分别取最小和最大阻值连入电路，在两种情况下各自电流表示数的最小值．（写明必要理由）",
+  "answerText": "12～25 分析：（1）由电路图可知，两电阻串联，电压表$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$两端的电压，$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值．\n（2）先根据电压表可能的量程读出电压表的示数，根据欧姆定律判断两电压表示数的变化，并结合滑动变阻器允许通过的最大电流、最大阻值确定符合上述条件的定值电阻$\\mathrm{R_{0}}$的范围；再根据电阻的串联和欧姆定律求出各自电流表示数的最小值．\n解答：①∵$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，\n∴$U_{1}=U-U_{2}=18\\,\\mathrm{V}-14\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n$R_{1}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$；\n②第一：电压表V的指针处于图（b）所示位置时，两电压表的值可取$1.2\\,\\mathrm{V}$或$6\\,\\mathrm{V}$，\n根据欧姆定律可知，$\\mathrm{R_{2}}$越小，电流越大，$\\mathrm{V_{1}}$越大，电流最大为$1\\,\\mathrm{A}$；\n当$\\mathrm{R_{2}}$电压为$6\\,\\mathrm{V}$，得到$\\mathrm{R_{0}}$最小值：\n$R_{0\\,\\mathrm{min}}=$[图]$=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n当$\\mathrm{R_{2}}$最大为50欧姆，$\\mathrm{R_{0}}$电压为$6\\,\\mathrm{V}$时，$\\mathrm{R_{0}}$的阻值最大，电路中的电流：\nI″$=$[图]$=$[图]$=0.24\\,\\mathrm{A}$，\n$R_{0max}=$[图][图]$=25\\,\\mathrm{\\Omega }$；\n故符合上述条件的定值电阻$\\mathrm{R_{0}}$最小阻值为$12\\,\\mathrm{\\Omega }$，最大阻值为$25\\,\\mathrm{\\Omega }$；\n第二：当$\\mathrm{R_{0}}$为12欧，$\\mathrm{R_{2}}$为最大值50欧时，\n电流表示数的最小值：\nI=[图]$=$[图]$=$[图]$\\approx 0.29\\,\\mathrm{A}$；\n当$\\mathrm{R_{0}}$为25欧，$\\mathrm{R_{2}}$为最大值50欧时，\n电流表示数的最小值：\nI=[图]$=$[图]$=$[图]$=0.24\\,\\mathrm{A}$．\n答：①电阻$\\mathrm{R_{1}}$的阻值为$5\\,\\mathrm{\\Omega }$；\n②第一，符合上述条件的定值电阻$\\mathrm{R_{0}}$的范围是12～25；\n第二，两种情况下各自电流表示数的最小值分别为$0.29\\,\\mathrm{A}$、$0.24\\,\\mathrm{A}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是公式及其变形式的灵活应用，难点是定值电阻$\\mathrm{R_{0}}$来替换电阻$\\mathrm{R_{1}}$时最大和最小值的判断，是一道难度较大的习题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a873d16b1.png",
+      "local": "images/56/566f55ec1a3e0d50b7c13a217f936dc3af587641.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/20321.png",
+      "local": "images/fd/fd8ae614255a874ed582ba52b2ab5dde7ea5c928.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/230126.png",
+      "local": "images/67/675d13b715ac79a1cb5e2a885c5faf14eb5272ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539949.png",
+      "local": "images/91/916411d7bf3b590b210a831d1a88e6f2b088f54d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539950.png",
+      "local": "images/ce/cecd73b76a84ff16b454bbfd920d9b3cb2cc4f09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539951.png",
+      "local": "images/85/853063fb5118188d81fc23eeb6e960c6ef8f83b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/226538.png",
+      "local": "images/6f/6f37768e1ae54e69d546d3c892e23051233d716a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/206301.png",
+      "local": "images/3c/3ce5701511f222dced4ea54c14669033ab640842.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539952.png",
+      "local": "images/69/698ed74e12a7e169a4ee400dae2bbcbcc11e8c20.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/398183.png",
+      "local": "images/ff/ff29d817fb09c4de914150ffb1fc2ba1eff29baf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168739.png",
+      "local": "images/71/71e9b3db246f071a03d64352baeb408b63089425.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539953.png",
+      "local": "images/78/78f012abaca7e0f89616ddc14ecacf650389354e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539954.png",
+      "local": "images/52/52bafd041abf429d3e7de8a19c324ec637fb5f9d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539955.png",
+      "local": "images/a0/a0d56de9f7cd17e16faaa7601431f74dfdf8d4bf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 66,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_bc46f1856a1c818d203c0a8092966621",
+  "textHash": "19c7859124829af71e82",
+  "crawledAt": "2026-12-11T14:03:51.207Z"
+}

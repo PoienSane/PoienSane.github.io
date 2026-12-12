@@ -1,0 +1,49 @@
+{
+  "id": "7f3e06b1b118e2adf42f6ba5b97807a3",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省无锡市中考模拟物理试卷（八）（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "现有一个电阻元件Z，可能是由金属材料制成的，它的电阻随温度的升高而增大，也可能是由某种半导体材料制成的，其电阻随温度的升高而减小．现用图示电路对其进行测试，其中R为定值电阻，电源电压可调，实验中从0开始逐渐增大电源电压，测得通过Z的电流与加在它两端的电压数据如表所示：<br><table><tbody><tr><td>$U/V$</td><td>0.0</td><td>0.2</td><td>0.5</td><td>1.0</td><td>1.5</td><td>2.0</td><td>2.5</td><td>3.0</td></tr><tr><td>$I/A$</td><td>0.000</td><td>0.050</td><td>0.100</td><td>0.150</td><td>0.180</td><td>0.195</td><td>0.200</td><td>0.205</td></tr></tbody></table>利用这些数据绘出Z的I-U曲线如图所示．请根据表中数据和图线解决下列问题：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_ST/images0.png\"><br>（1）Z是由______（金属/半导体） 材料制成的．当Z两端电压为$1.5\\,\\mathrm{V}$时，Z消耗的电功率是______W；<br>（2）当电源电压为$U=3.5\\,\\mathrm{V}$时，电流表的读数为$0.200\\,\\mathrm{A}$，求定值电阻R的阻值；<br>（3）当电源电压调到某一适当值时，元件Z与定值电阻R消耗的电功率相等，求此时电源电压．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由表中数据，根据欧姆定律和$P=UI$分别求出电阻、电功率的大小，即可得出Z是由什么材料制成的；再根据图象读出电压表为$1.5\\,\\mathrm{V}$时对应的电流，根据$P=UI$求出Z消耗的电功率．<br>（2）先从图象中读出电流表的示数为$0.200\\,\\mathrm{A}$时电压表的示数，再根据串联电路的电压特点求出R两端的电压，最后根据欧姆定律求出定值电阻R的阻值．<br>（3）方法一、根据串联电路各处的电流相等和$P=UI$可知Z、R两端的电压相等，作出R的电流随电压变化的I-U图象，由图可知两图的交叉点即为符合要求电压，再根据串联电路的电压特点求出电源的电压；<br>方法二、根据串联电路各处的电流相等和$P=I^{2}R$可知Z、R的电阻相等，由图象可知Z两端的电压为$0.5\\,\\mathrm{V}$、通过的电流为$0.1\\,\\mathrm{A}$时Z、R的电阻相等，再根据串联电路的电压特点求出电源的电压．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/images0.png\">解：（1）由表中数据可知：<br>对应的电阻为：$4\\,\\mathrm{\\Omega }$、$5\\,\\mathrm{\\Omega }$、$6.7\\,\\mathrm{\\Omega }$、$8.3\\,\\mathrm{\\Omega }$、$10.3\\,\\mathrm{\\Omega }$、$12.5\\,\\mathrm{\\Omega }$、$14.5\\,\\mathrm{\\Omega }$；<br>对应的电功率为：$0.01\\,\\mathrm{W}$、$0.05\\,\\mathrm{W}$、$0.15\\,\\mathrm{W}$、$0.27\\,\\mathrm{W}$、$0.39\\,\\mathrm{W}$、$0.5\\,\\mathrm{W}$、$0.615\\,\\mathrm{W}$；<br>由以上数据可知：电热功率越来越大，而电阻越来越大，说明电阻随温度的升高而变大，所以是金属材料制成的，当Z两端电压为$1.5\\,\\mathrm{V}$时消耗的电功率为$0.27\\,\\mathrm{W}$．<br>（2）电流表的读数为$0.200\\,\\mathrm{A}$，从表格 （或图象）查得Z两端电压$U_{Z}=2.5\\,\\mathrm{V}$．<br>则$U_{R}=U-U_{Z}=3.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=1.0\\,\\mathrm{V}$，<br>定值电阻R的阻值为R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/0.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/1.png\">$=5\\,\\mathrm{\\Omega }$．<br>（3）解法一：<br>∵R与Z串联，<br>∴$I_{Z}=I_{R}$，<br>又∵$P_{R}=P_{Z}$，$P=IU$，<br>∴$U_{R}=U_{Z}$，<br>如图，作出R的电流随电压变化的I-U图象．满足条件的工作点应是图中两图象的交点，<br>由图象可知：$I_{Z}=I_{R}=0.1\\,\\mathrm{A}$，$U_{R}=U_{Z}=0.5\\,\\mathrm{V}$<br>∴电源电压$U=U_{R}+U_{Z}=1.0\\,\\mathrm{V}$<br>解法二：<br>∵R与Z串联，<br>∴$I_{Z}=I_{R}$，<br>∵$P_{R}=P_{Z}$，$P=IR^{2}$，<br>∴$R_{R}=R_{Z}$，<br>由图象可知：$I_{Z}=0.1\\,\\mathrm{A}$，$U_{Z}=0.5\\,\\mathrm{V}$时，R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/2.png\">$=5\\,\\mathrm{\\Omega }=R_{R}$，<br>电源电压$U=U_{R}+U_{Z}=IR+U_{R}=0.1\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }+0.5\\,\\mathrm{V}=1.0\\,\\mathrm{V}$．<br>答：（1）金属；0.27；<br>（2）定值电阻R的阻值为$5\\,\\mathrm{\\Omega }$；<br>（3）当元件Z与定值电阻R消耗的电功率相等时电源电压为$1.0\\,\\mathrm{V}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是根据数据判断Z制成的材料，难点是元件Z与定值电阻R消耗的电功率相等时电压和电流的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "现有一个电阻元件Z，可能是由金属材料制成的，它的电阻随温度的升高而增大，也可能是由某种半导体材料制成的，其电阻随温度的升高而减小．现用图示电路对其进行测试，其中R为定值电阻，电源电压可调，实验中从0开始逐渐增大电源电压，测得通过Z的电流与加在它两端的电压数据如表所示：\n$U/V$ | 0.0 | 0.2 | 0.5 | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 | \n$I/A$ | 0.000 | 0.050 | 0.100 | 0.150 | 0.180 | 0.195 | 0.200 | 0.205 | \n利用这些数据绘出Z的I-U曲线如图所示．请根据表中数据和图线解决下列问题：\n[图]\n（1）Z是由______（金属/半导体） 材料制成的．当Z两端电压为$1.5\\,\\mathrm{V}$时，Z消耗的电功率是______W；\n（2）当电源电压为$U=3.5\\,\\mathrm{V}$时，电流表的读数为$0.200\\,\\mathrm{A}$，求定值电阻R的阻值；\n（3）当电源电压调到某一适当值时，元件Z与定值电阻R消耗的电功率相等，求此时电源电压．",
+  "answerText": "分析：（1）由表中数据，根据欧姆定律和$P=UI$分别求出电阻、电功率的大小，即可得出Z是由什么材料制成的；再根据图象读出电压表为$1.5\\,\\mathrm{V}$时对应的电流，根据$P=UI$求出Z消耗的电功率．\n（2）先从图象中读出电流表的示数为$0.200\\,\\mathrm{A}$时电压表的示数，再根据串联电路的电压特点求出R两端的电压，最后根据欧姆定律求出定值电阻R的阻值．\n（3）方法一、根据串联电路各处的电流相等和$P=UI$可知Z、R两端的电压相等，作出R的电流随电压变化的I-U图象，由图可知两图的交叉点即为符合要求电压，再根据串联电路的电压特点求出电源的电压；\n方法二、根据串联电路各处的电流相等和$P=I^{2}R$可知Z、R的电阻相等，由图象可知Z两端的电压为$0.5\\,\\mathrm{V}$、通过的电流为$0.1\\,\\mathrm{A}$时Z、R的电阻相等，再根据串联电路的电压特点求出电源的电压．\n解答：[图]解：（1）由表中数据可知：\n对应的电阻为：$4\\,\\mathrm{\\Omega }$、$5\\,\\mathrm{\\Omega }$、$6.7\\,\\mathrm{\\Omega }$、$8.3\\,\\mathrm{\\Omega }$、$10.3\\,\\mathrm{\\Omega }$、$12.5\\,\\mathrm{\\Omega }$、$14.5\\,\\mathrm{\\Omega }$；\n对应的电功率为：$0.01\\,\\mathrm{W}$、$0.05\\,\\mathrm{W}$、$0.15\\,\\mathrm{W}$、$0.27\\,\\mathrm{W}$、$0.39\\,\\mathrm{W}$、$0.5\\,\\mathrm{W}$、$0.615\\,\\mathrm{W}$；\n由以上数据可知：电热功率越来越大，而电阻越来越大，说明电阻随温度的升高而变大，所以是金属材料制成的，当Z两端电压为$1.5\\,\\mathrm{V}$时消耗的电功率为$0.27\\,\\mathrm{W}$．\n（2）电流表的读数为$0.200\\,\\mathrm{A}$，从表格 （或图象）查得Z两端电压$U_{Z}=2.5\\,\\mathrm{V}$．\n则$U_{R}=U-U_{Z}=3.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=1.0\\,\\mathrm{V}$，\n定值电阻R的阻值为R=[图][图]$=5\\,\\mathrm{\\Omega }$．\n（3）解法一：\n∵R与Z串联，\n∴$I_{Z}=I_{R}$，\n又∵$P_{R}=P_{Z}$，$P=IU$，\n∴$U_{R}=U_{Z}$，\n如图，作出R的电流随电压变化的I-U图象．满足条件的工作点应是图中两图象的交点，\n由图象可知：$I_{Z}=I_{R}=0.1\\,\\mathrm{A}$，$U_{R}=U_{Z}=0.5\\,\\mathrm{V}$\n∴电源电压$U=U_{R}+U_{Z}=1.0\\,\\mathrm{V}$\n解法二：\n∵R与Z串联，\n∴$I_{Z}=I_{R}$，\n∵$P_{R}=P_{Z}$，$P=IR^{2}$，\n∴$R_{R}=R_{Z}$，\n由图象可知：$I_{Z}=0.1\\,\\mathrm{A}$，$U_{Z}=0.5\\,\\mathrm{V}$时，R=[图]$=5\\,\\mathrm{\\Omega }=R_{R}$，\n电源电压$U=U_{R}+U_{Z}=IR+U_{R}=0.1\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }+0.5\\,\\mathrm{V}=1.0\\,\\mathrm{V}$．\n答：（1）金属；0.27；\n（2）定值电阻R的阻值为$5\\,\\mathrm{\\Omega }$；\n（3）当元件Z与定值电阻R消耗的电功率相等时电源电压为$1.0\\,\\mathrm{V}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是根据数据判断Z制成的材料，难点是元件Z与定值电阻R消耗的电功率相等时电压和电流的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_ST/images0.png",
+      "local": "images/2b/2be08ef892ee886550b8a235057ececbff870bad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/images0.png",
+      "local": "images/51/515be4af53560a3bc6566fa4277a89ed8d7d09ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/0.png",
+      "local": "images/4b/4b2549120f443afa709bf150b69758fc8ade7e20.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/1.png",
+      "local": "images/bd/bd1058655d713ba17bba6bd9123f98a6a9676cfe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949342900435/SYS201310241409493429004026_DA/2.png",
+      "local": "images/4f/4f66f9d8c32ee0593a954e42afb08b0a2a54c94f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 50,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7f3e06b1b118e2adf42f6ba5b97807a3",
+  "textHash": "91ed0acb66ff343dd1d2",
+  "crawledAt": "2026-12-12T09:29:56.614Z"
+}

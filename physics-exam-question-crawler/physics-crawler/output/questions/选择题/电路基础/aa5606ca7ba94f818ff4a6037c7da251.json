@@ -1,0 +1,69 @@
+{
+  "id": "aa5606ca7ba94f818ff4a6037c7da251",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年天津市东丽区中考物理一模试卷（解析版）",
+  "year": "2010",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某同学在没有电压表的情况下，利用电流表和已知阻值的定值电阻$R_{}$，测量未知电阻Rx阻值，如图中可实现测量$R_{x}$阻值的正确电路图是（ ）<br>A．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images0.png\"><br>B．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images1.png\"><br>C．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images2.png\"><br>D．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images3.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>伏安法测电阻的实验原理是R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/0.png\">，分析各实验电路图，逐一分析各实验电路图，看能不能测出U、I，从而做出判断．<br><em>解答：</em>解：A、开关s接上面接线柱，由电流表读出电流值$I_{}$，由欧姆定律得电源电压$U=I_{}R_{}$；然后开关s接下面的接线柱，读出电流表示数I，待测电阻阻值$R_{X}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/1.png\">，此图可测出待测电阻阻值，故A正确．<br>B、该实验电路图测不出待测电阻两端的电压，不能测出待测电阻的阻值，故B错误．<br>C、开关s接上面接线柱，由电流表读出电流值$I_{}$，由欧姆定律得电源电压$U=I_{}R_{}$；然后开关s接下面的接线柱，读出电流表示数I，I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/2.png\">，待测电阻$R_{X}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/3.png\">，故C正确．<br>D、开关断开，读出电流表示数I，电源电压$U=I$（$R_{X}+R_{}$） ①，闭合开关s，只有电测电阻RX接入电路，读出电流表示数I'，$U=I$'$R_{X}$ ②，<br>由①②解得：$R_{X}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/4.png\">，故D正确．<br>故选ACD．<br><em>点评：</em>本题考查了电阻的测量，要知道：伏安法测电阻的实验原理是R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/5.png\">，测出待测电阻两端的电压U、流过电阻的电流I，是测待测电阻的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某同学在没有电压表的情况下，利用电流表和已知阻值的定值电阻$R_{}$，测量未知电阻Rx阻值，如图中可实现测量$R_{x}$阻值的正确电路图是（ ）\nA．[图]\nB．[图]\nC．[图]\nD．[图]",
+  "answerText": "分析：伏安法测电阻的实验原理是R=[图]，分析各实验电路图，逐一分析各实验电路图，看能不能测出U、I，从而做出判断．\n解答：解：A、开关s接上面接线柱，由电流表读出电流值$I_{}$，由欧姆定律得电源电压$U=I_{}R_{}$；然后开关s接下面的接线柱，读出电流表示数I，待测电阻阻值$R_{X}=$[图]，此图可测出待测电阻阻值，故A正确．\nB、该实验电路图测不出待测电阻两端的电压，不能测出待测电阻的阻值，故B错误．\nC、开关s接上面接线柱，由电流表读出电流值$I_{}$，由欧姆定律得电源电压$U=I_{}R_{}$；然后开关s接下面的接线柱，读出电流表示数I，I=[图]，待测电阻$R_{X}=$[图]，故C正确．\nD、开关断开，读出电流表示数I，电源电压$U=I$（$R_{X}+R_{}$） ①，闭合开关s，只有电测电阻RX接入电路，读出电流表示数I'，$U=I$'$R_{X}$ ②，\n由①②解得：$R_{X}=$[图]，故D正确．\n故选ACD．\n点评：本题考查了电阻的测量，要知道：伏安法测电阻的实验原理是R=[图]，测出待测电阻两端的电压U、流过电阻的电流I，是测待测电阻的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images0.png",
+      "local": "images/bb/bb6d4e697a3db29c2709a3a5e0ae1bd8c16d134c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images1.png",
+      "local": "images/fa/fab20d096adbbf2b5b982749c5e5ef788ce192a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images2.png",
+      "local": "images/df/dfb043a36643846a0392f0b56ebec967b5cb1e90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_ST/images3.png",
+      "local": "images/11/11b88e1bdef30225c1fccd19d86cd9151ec38050.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/0.png",
+      "local": "images/72/72dba3b244b5dca7183fade4fd5831ffdca35058.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/1.png",
+      "local": "images/39/393d2187334c92bf6fba974de7ac5244bd8aac25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/2.png",
+      "local": "images/8a/8a4963900627de2de4f0d6f32abf717b6dbff8fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/3.png",
+      "local": "images/2b/2ba5b8e01722b8e9f6bbeb0f6c975153b8bd03ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/4.png",
+      "local": "images/4f/4f618786da99978a54f9e80ca831c0a3ec2d4474.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409222659796659/SYS201310240922265979665012_DA/5.png",
+      "local": "images/cd/cd4e99b32bb52de53ee248907566b65cca84ae6d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aa5606ca7ba94f818ff4a6037c7da251",
+  "textHash": "c886815a61800866176f",
+  "crawledAt": "2026-12-12T08:44:53.767Z"
+}

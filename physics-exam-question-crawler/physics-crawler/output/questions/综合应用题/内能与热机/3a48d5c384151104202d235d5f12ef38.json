@@ -1,0 +1,61 @@
+{
+  "id": "3a48d5c384151104202d235d5f12ef38",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年黑龙江省哈尔滨市中考物理试卷（解析版）",
+  "year": "2008",
+  "province": "黑龙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某建筑工地使用如图所示装置搬运建筑材料．已知柴油机的效率是40%，柴油的热值是$4\\times 10^{7}\\,\\mathrm{J/kg}$，用此装置将一块重为$3200\\,\\mathrm{N}$的建筑材料提升$5\\,\\mathrm{m}$．历时$4\\,\\mathrm{s}$，消耗的柴油为$4\\,\\mathrm{g}$<br>（1）$4\\,\\mathrm{g}$柴油完全燃烧放出多少热量？柴油机的输出功率多大？<br>（2）提升这块建筑材料做的有用功是多少？整个装置的效率多大？<br>（3）请对该工地采用此装置施工的合理性进行评价．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用公式$Q_{\\text{放}}=mq$直接代入进行求解$4\\,\\mathrm{g}$柴油完全燃烧放出多少热量．因已知柴油机的效率是40%，所以柴油机对外做功W等于$40\\%Q_{\\text{放}}$，即可利用公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/0.png\">进行求解柴油机的输出功率．<br>（2）提升建筑材料做的有用功可用公式$W_{\\text{有用}}=Gh$求解，所以可将求得数据代入公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/1.png\">得到整个装置的效率．<br>（3）对其进行评价，主要是从装置的结构特点出发，从功率角度或从效率角度均可，也可由其他角度评价．<br><em>解答：</em>解：<br>（1）柴油燃烧放出的热量：$Q_{\\text{放}}=mq=4\\times 10^{-3}\\,\\mathrm{kg}\\times 4\\times 10^{7}\\,\\mathrm{J/kg}=1.6\\times 10^{5}\\,\\mathrm{J}$<br>柴油机的输出功率：P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/4.png\">$=1.6\\times 10^{4}\\,\\mathrm{W}$<br>（2）提升建筑材料做的有用功：$W_{\\text{有用}}=Gh=3200\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=1.6\\times 10^{4}\\,\\mathrm{J}$<br>整个装置的效率：$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/6.png\">$=10\\%$<br>（3）从使用方面评价：整个装置效率过低；能源利用率较低<br>从配置方面评价：功率不匹配；大马拉小车<br>答：（1）$4\\,\\mathrm{g}$柴油完全燃烧放出$1.6\\times 10^{5}\\,\\mathrm{J}$的热量，柴油机的输出功率是$1.6\\times 10^{4}\\,\\mathrm{W}$．<br>（2）提升这块建筑材料做的有用功是$1.6\\times 10^{4}\\,\\mathrm{J}$．<br>（3）从使用方面评价：整个装置效率过低，能源利用率较低；从配置方面评价：功率不匹配，大马拉小车．<br><em>点评：</em>本题前面的计算属于基础类的公式应用题，若说此题的亮点，应该是第三问，若从合理角度答：使用定滑轮改变了力的方向，操作方便，也是可以的．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某建筑工地使用如图所示装置搬运建筑材料．已知柴油机的效率是40%，柴油的热值是$4\\times 10^{7}\\,\\mathrm{J/kg}$，用此装置将一块重为$3200\\,\\mathrm{N}$的建筑材料提升$5\\,\\mathrm{m}$．历时$4\\,\\mathrm{s}$，消耗的柴油为$4\\,\\mathrm{g}$\n（1）$4\\,\\mathrm{g}$柴油完全燃烧放出多少热量？柴油机的输出功率多大？\n（2）提升这块建筑材料做的有用功是多少？整个装置的效率多大？\n（3）请对该工地采用此装置施工的合理性进行评价．\n[图]",
+  "answerText": "分析：（1）利用公式$Q_{\\text{放}}=mq$直接代入进行求解$4\\,\\mathrm{g}$柴油完全燃烧放出多少热量．因已知柴油机的效率是40%，所以柴油机对外做功W等于$40\\%Q_{\\text{放}}$，即可利用公式P=[图]进行求解柴油机的输出功率．\n（2）提升建筑材料做的有用功可用公式$W_{\\text{有用}}=Gh$求解，所以可将求得数据代入公式$\\eta =$[图]得到整个装置的效率．\n（3）对其进行评价，主要是从装置的结构特点出发，从功率角度或从效率角度均可，也可由其他角度评价．\n解答：解：\n（1）柴油燃烧放出的热量：$Q_{\\text{放}}=mq=4\\times 10^{-3}\\,\\mathrm{kg}\\times 4\\times 10^{7}\\,\\mathrm{J/kg}=1.6\\times 10^{5}\\,\\mathrm{J}$\n柴油机的输出功率：P=[图]$=$[图]$=$[图]$=1.6\\times 10^{4}\\,\\mathrm{W}$\n（2）提升建筑材料做的有用功：$W_{\\text{有用}}=Gh=3200\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=1.6\\times 10^{4}\\,\\mathrm{J}$\n整个装置的效率：$\\eta =$[图]$=$[图]$=10\\%$\n（3）从使用方面评价：整个装置效率过低；能源利用率较低\n从配置方面评价：功率不匹配；大马拉小车\n答：（1）$4\\,\\mathrm{g}$柴油完全燃烧放出$1.6\\times 10^{5}\\,\\mathrm{J}$的热量，柴油机的输出功率是$1.6\\times 10^{4}\\,\\mathrm{W}$．\n（2）提升这块建筑材料做的有用功是$1.6\\times 10^{4}\\,\\mathrm{J}$．\n（3）从使用方面评价：整个装置效率过低，能源利用率较低；从配置方面评价：功率不匹配，大马拉小车．\n点评：本题前面的计算属于基础类的公式应用题，若说此题的亮点，应该是第三问，若从合理角度答：使用定滑轮改变了力的方向，操作方便，也是可以的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_ST/images0.png",
+      "local": "images/12/12e4f102769441f20e1988121eb1bf47eb120791.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/0.png",
+      "local": "images/58/584f7ae89e759d1fb0edb50ffb30813cb8ec635c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/1.png",
+      "local": "images/8a/8adbcac798e1c4feb4d022e8f46d181bab1bec8f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/2.png",
+      "local": "images/ae/aeacdf214ad2c697fa4c2718d3e73f8efd91fdcb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/3.png",
+      "local": "images/8d/8d3ad3ebadec63ffdfd10a305c5d9b28be773589.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/4.png",
+      "local": "images/ce/cef52837cc0a40c2c898475f84147ef28a82cf6a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/5.png",
+      "local": "images/c5/c5d53eca61cb241ebb97f17fa50537fbd66fbc6e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311075768838396/SYS201310231107576883839027_DA/6.png",
+      "local": "images/0d/0dc32c7a6964a1c8660afb8bb2611c722326ac28.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3a48d5c384151104202d235d5f12ef38",
+  "textHash": "9dca3393c34bd8c319cc",
+  "crawledAt": "2026-12-12T09:32:02.023Z"
+}

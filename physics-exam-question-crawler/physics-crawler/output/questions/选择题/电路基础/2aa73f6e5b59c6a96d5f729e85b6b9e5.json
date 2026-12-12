@@ -1,0 +1,45 @@
+{
+  "id": "2aa73f6e5b59c6a96d5f729e85b6b9e5",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．小亮找到两只外形相同但标记模糊不清的定值电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$，他在只有一只电流表或一只电压表的情况下设计以下四个电路图，其中仅通过开关的通断就能够比较出$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$阻值大小的（ ）<table><tbody><tr><td></td><td>A．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/274/a6a3d7ac.png\"></td><td></td><td>B．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/274/d93e7436.png\"></td><td></td><td>C．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/274/bb1f010d.png\"></td><td></td><td>D．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/274/1c0af486.png\"></td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 首先对各个电路图进行分析，看电压表、电流的位置，然后根据串联、并联电路的电压、电流规律分析即可做出选择．</p><p><b>解答</b> 解：A、A图中电流表测$\\mathrm{R_{2}}$的电流，根据电流表的示数可求得电源电压和$\\mathrm{R_{2}}$的阻值，但不能求得$\\mathrm{R_{1}}$的阻值，因此不能比较$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$阻值大小；故A错误<br>B、两电阻串联，电流表测电路中的电流，当S闭合，根据电流表的示数可求得电源电压，但不能比较$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$阻值大小；故B错误；<br>C、当S闭合S′断开，电压表测$\\mathrm{R_{1}}$两端电压，当S′闭合S断开，电压表测$\\mathrm{R_{2}}$两端电压，单独闭合开关S和S'总有一次电压表正负接线柱接反，故C错误；<br>D、断开开关S电压表测$\\mathrm{R_{1}}$两端电压，闭合开关S，$\\mathrm{R_{2}}$被短路电压表测电源电压．$U-U_{1}=U_{2}$，比较$\\mathrm{U_{1}}$和$\\mathrm{U_{2}}$大小即可比较$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$大小；故D正确．<br>故选D．</p><p><b>点评</b> 本题考查了串、并联电路的设计，明确串、并联电路中电压与电阻的关系，利用串、并联电路电压的特点和欧姆定律来求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．小亮找到两只外形相同但标记模糊不清的定值电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$，他在只有一只电流表或一只电压表的情况下设计以下四个电路图，其中仅通过开关的通断就能够比较出$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$阻值大小的（ ） | A． | [图] | | B． | [图] | | C． | [图] | | D． | [图] |",
+  "answerText": "分析 首先对各个电路图进行分析，看电压表、电流的位置，然后根据串联、并联电路的电压、电流规律分析即可做出选择．\n解答 解：A、A图中电流表测$\\mathrm{R_{2}}$的电流，根据电流表的示数可求得电源电压和$\\mathrm{R_{2}}$的阻值，但不能求得$\\mathrm{R_{1}}$的阻值，因此不能比较$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$阻值大小；故A错误\nB、两电阻串联，电流表测电路中的电流，当S闭合，根据电流表的示数可求得电源电压，但不能比较$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$阻值大小；故B错误；\nC、当S闭合S′断开，电压表测$\\mathrm{R_{1}}$两端电压，当S′闭合S断开，电压表测$\\mathrm{R_{2}}$两端电压，单独闭合开关S和S'总有一次电压表正负接线柱接反，故C错误；\nD、断开开关S电压表测$\\mathrm{R_{1}}$两端电压，闭合开关S，$\\mathrm{R_{2}}$被短路电压表测电源电压．$U-U_{1}=U_{2}$，比较$\\mathrm{U_{1}}$和$\\mathrm{U_{2}}$大小即可比较$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$大小；故D正确．\n故选D．\n点评 本题考查了串、并联电路的设计，明确串、并联电路中电压与电阻的关系，利用串、并联电路电压的特点和欧姆定律来求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/274/a6a3d7ac.png",
+      "local": "images/53/5358d9b3bb7fc1c1cf18ca979c60416b2c3ca026.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/274/d93e7436.png",
+      "local": "images/95/950fcaf6b57f3092e8660c7e653892de5394cccc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/274/bb1f010d.png",
+      "local": "images/04/04660dada4b8a6a2e659122c18d884f156005699.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/274/1c0af486.png",
+      "local": "images/d7/d7f30eb5f019908abcc8b54bda8644bb3db11ccc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2aa73f6e5b59c6a96d5f729e85b6b9e5",
+  "textHash": "d23303656d638988b610",
+  "crawledAt": "2026-12-12T09:13:55.694Z"
+}

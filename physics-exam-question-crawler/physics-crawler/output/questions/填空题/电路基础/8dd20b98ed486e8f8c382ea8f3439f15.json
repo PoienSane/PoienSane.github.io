@@ -1,0 +1,33 @@
+{
+  "id": "8dd20b98ed486e8f8c382ea8f3439f15",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "1．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201511/165/42be247d.png\">如图所示，电源两端电压不变，电阻$R_{l}$的阻值为$2\\,\\mathrm{\\Omega }$．闭合开关S，当滑动变阻器的滑片P位于A点时，电压表$V_{l}$的示数为$15\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数为$4\\,\\mathrm{V}$．当滑动变阻器的滑片P位于B点时，电压表$V_{l}$的示数为$12\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数为$8\\,\\mathrm{V}$．则电阻$\\mathrm{R_{2}}$的阻值是$6\\,\\mathrm{\\Omega }$．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，三电阻串联，电压表$\\mathrm{V_{1}}$测定值电阻$\\mathrm{R_{1}}$与滑动变阻器两端的电压之和，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$两端的电压之和．<br>根据串联电路的电压特点和欧姆定律分别表示出两种情况下电源的电压，联立等式即可求出电阻$\\mathrm{R_{2}}$的阻值．</p><p><b>解答</b> 解：<br>由电路图可知，三电阻串联，电压表$\\mathrm{V_{1}}$测定值电阻$\\mathrm{R_{1}}$与滑动变阻器两端的电压之和，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$两端的电压之和．<br>因串联电路中总电压等于各分电压之和，<br>所以，当滑动变阻器的滑片P位于A点时，<br>$U=U_{V1}+I_{1}R_{2}=15\\,\\mathrm{V}+I_{1}R_{2}$…①<br>$U_{V2}=I_{1}$（$R_{1}+R_{2}$）…②<br>当滑动变阻器的滑片P位于B点时，<br>$U=U_{V1}$′+$I_{2}R_{2}=12\\,\\mathrm{V}+I_{2}R_{2}$…③<br>$U_{V2}$′$=I_{2}$（$R_{1}+R_{2}$）…④<br>由①③两式可得：<br>$15\\,\\mathrm{V}+I_{1}R_{2}=12\\,\\mathrm{V}+I_{2}R_{2}$，<br>即：（$I_{2}-I_{1}$）$R_{2}=3\\,\\mathrm{V}$…⑤<br>由④-②两式可得：<br>（$I_{1}-I_{2}$）（$R_{1}+R_{2}$）$=8\\,\\mathrm{V}-4\\,\\mathrm{V}=4\\,\\mathrm{V}$…⑤<br>由⑤⑥两式可得：<br>$R_{2}=3R_{1}=3\\times 2\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$．<br>故答案为：6．</p><p><b>点评</b> 解决本题的关键是能灵活的运用串联电路的特点和欧姆定律列出电源的电压以及电压表示数的表达式；对于此类型未知量较多，条件较少的题目，一般采用列方程解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "1．[图]如图所示，电源两端电压不变，电阻$R_{l}$的阻值为$2\\,\\mathrm{\\Omega }$．闭合开关S，当滑动变阻器的滑片P位于A点时，电压表$V_{l}$的示数为$15\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数为$4\\,\\mathrm{V}$．当滑动变阻器的滑片P位于B点时，电压表$V_{l}$的示数为$12\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数为$8\\,\\mathrm{V}$．则电阻$\\mathrm{R_{2}}$的阻值是$6\\,\\mathrm{\\Omega }$．",
+  "answerText": "分析 由电路图可知，三电阻串联，电压表$\\mathrm{V_{1}}$测定值电阻$\\mathrm{R_{1}}$与滑动变阻器两端的电压之和，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$两端的电压之和．\n根据串联电路的电压特点和欧姆定律分别表示出两种情况下电源的电压，联立等式即可求出电阻$\\mathrm{R_{2}}$的阻值．\n解答 解：\n由电路图可知，三电阻串联，电压表$\\mathrm{V_{1}}$测定值电阻$\\mathrm{R_{1}}$与滑动变阻器两端的电压之和，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$两端的电压之和．\n因串联电路中总电压等于各分电压之和，\n所以，当滑动变阻器的滑片P位于A点时，\n$U=U_{V1}+I_{1}R_{2}=15\\,\\mathrm{V}+I_{1}R_{2}$…①\n$U_{V2}=I_{1}$（$R_{1}+R_{2}$）…②\n当滑动变阻器的滑片P位于B点时，\n$U=U_{V1}$′+$I_{2}R_{2}=12\\,\\mathrm{V}+I_{2}R_{2}$…③\n$U_{V2}$′$=I_{2}$（$R_{1}+R_{2}$）…④\n由①③两式可得：\n$15\\,\\mathrm{V}+I_{1}R_{2}=12\\,\\mathrm{V}+I_{2}R_{2}$，\n即：（$I_{2}-I_{1}$）$R_{2}=3\\,\\mathrm{V}$…⑤\n由④-②两式可得：\n（$I_{1}-I_{2}$）（$R_{1}+R_{2}$）$=8\\,\\mathrm{V}-4\\,\\mathrm{V}=4\\,\\mathrm{V}$…⑤\n由⑤⑥两式可得：\n$R_{2}=3R_{1}=3\\times 2\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$．\n故答案为：6．\n点评 解决本题的关键是能灵活的运用串联电路的特点和欧姆定律列出电源的电压以及电压表示数的表达式；对于此类型未知量较多，条件较少的题目，一般采用列方程解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201511/165/42be247d.png",
+      "local": "images/37/375a80673823dbc41de4b78d459575bc7d9d06f6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8dd20b98ed486e8f8c382ea8f3439f15",
+  "textHash": "935073113d4f799906c5",
+  "crawledAt": "2026-12-12T09:00:20.981Z"
+}

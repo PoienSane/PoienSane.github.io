@@ -1,0 +1,33 @@
+{
+  "id": "03bf413b81c39ca90abf2496c81a8365",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>研究杠杆平衡条件的实验，下图中画出了三次实验的情况，每次实验的两个力中以使杠杆逆时针转动的力为动力，杠杆两相邻刻度线间的距离相等，每个钩码质量相等，根据图示情况，在下面表格中吧第 2、3次的实验数据填写完整．<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201212/63/364edf72.png\"><br> <table> <tbody> <tr> <td>实验次数</td> <td>动力（N）</td> <td>动力臂（m）</td> <td>阻力（N）</td> <td>阻力臂（m）</td></tr> <tr> <td>1</td> <td>0.49</td> <td>0.2</td> <td>0.98</td> <td>0.1</td></tr> <tr> <td>2</td> <td>0.98</td> <td>0.15</td> <td> </td> <td> </td></tr> <tr> <td>3</td> <td> </td> <td>0.05</td> <td>0.98</td> <td>0.25</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "<em>分析：</em>杠杆两相邻刻度线间的距离相等，每个钩码质量相等，根据表中第一次实验数据分析出每一个钩码的重力和杠杆一格的长度值，再根据图2中的钩码个数求出阻力，根据挂钩码处的格数计算出其阻力臂；第三次实验中，根据杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$计算出动力$\\mathrm{F_{1}}$．</p><p><em>解答：</em>解：由图（1）（2）（3）所示以及表格中的数据可知：每个钩码的重力为$G=0.49\\,\\mathrm{N}$；杠杆中每一格的长度$L=0.05\\,\\mathrm{m}$；<br>所以图（2）中的阻力$F_{2}=3\\times 0.49\\,\\mathrm{N}=1.47\\,\\mathrm{N}$，力臂$L_{2}=2\\times 0.05\\,\\mathrm{m}=0.1\\,\\mathrm{m}$；<br>第三次实验中的数据和杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$可得：<br>动力：$F_{1}=$<table><tbody><tr><td>$F2\\,\\mathrm{L}2$</td></tr><tr><td>L1</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.98\\,\\mathrm{N}\\times 0.25\\,\\mathrm{m}$</td></tr><tr><td>$0.05\\,\\mathrm{m}$</td></tr></tbody></table>$=4.9\\,\\mathrm{N}$．<br>表格如下：<br> <table> <tbody> <tr> <td>实验次数</td> <td>动力（N）</td> <td>动力臂（m）</td> <td>阻力（N）</td> <td>阻力臂（m）</td></tr> <tr> <td>1</td> <td>0.49</td> <td>0.2</td> <td>0.98</td> <td>0.1</td></tr> <tr> <td>2</td> <td>0.98</td> <td>0.15</td> <td> 1.47</td> <td>0.1 </td></tr> <tr> <td>3</td> <td> 4.9</td> <td>0.05</td> <td>0.98</td> <td>0.25</td></tr></tbody></table></p><p><em>点评：</em>学会从图中读出实验数据，能从表中已有数据换算出一个钩码的重力与杠杆上每一格的长度是解决此题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "研究杠杆平衡条件的实验，下图中画出了三次实验的情况，每次实验的两个力中以使杠杆逆时针转动的力为动力，杠杆两相邻刻度线间的距离相等，每个钩码质量相等，根据图示情况，在下面表格中吧第 2、3次的实验数据填写完整．[图]\n 实验次数 | 动力（N） | 动力臂（m） | 阻力（N） | 阻力臂（m） | \n 1 | 0.49 | 0.2 | 0.98 | 0.1 | \n 2 | 0.98 | 0.15 | | | \n 3 | | 0.05 | 0.98 | 0.25 |",
+  "answerText": "分析：杠杆两相邻刻度线间的距离相等，每个钩码质量相等，根据表中第一次实验数据分析出每一个钩码的重力和杠杆一格的长度值，再根据图2中的钩码个数求出阻力，根据挂钩码处的格数计算出其阻力臂；第三次实验中，根据杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$计算出动力$\\mathrm{F_{1}}$．\n解答：解：由图（1）（2）（3）所示以及表格中的数据可知：每个钩码的重力为$G=0.49\\,\\mathrm{N}$；杠杆中每一格的长度$L=0.05\\,\\mathrm{m}$；\n所以图（2）中的阻力$F_{2}=3\\times 0.49\\,\\mathrm{N}=1.47\\,\\mathrm{N}$，力臂$L_{2}=2\\times 0.05\\,\\mathrm{m}=0.1\\,\\mathrm{m}$；\n第三次实验中的数据和杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$可得：\n动力：$F_{1}=$$F2\\,\\mathrm{L}2$ | \nL1 | \n$=$$0.98\\,\\mathrm{N}\\times 0.25\\,\\mathrm{m}$ | \n$0.05\\,\\mathrm{m}$ | \n$=4.9\\,\\mathrm{N}$．\n表格如下：\n 实验次数 | 动力（N） | 动力臂（m） | 阻力（N） | 阻力臂（m） | \n 1 | 0.49 | 0.2 | 0.98 | 0.1 | \n 2 | 0.98 | 0.15 | 1.47 | 0.1 | \n 3 | 4.9 | 0.05 | 0.98 | 0.25 | \n点评：学会从图中读出实验数据，能从表中已有数据换算出一个钩码的重力与杠杆上每一格的长度是解决此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201212/63/364edf72.png",
+      "local": "images/31/31f9090a7e4a9577bafd362d3fa4638003c8fbd1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_03bf413b81c39ca90abf2496c81a8365",
+  "textHash": "822d09027c4af07d2aab",
+  "crawledAt": "2026-12-12T09:30:02.235Z"
+}

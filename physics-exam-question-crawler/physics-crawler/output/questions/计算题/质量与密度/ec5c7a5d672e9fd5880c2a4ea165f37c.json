@@ -1,0 +1,37 @@
+{
+  "id": "ec5c7a5d672e9fd5880c2a4ea165f37c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>重力为0.735牛的实心物体漂浮在水面上，露出水面的体积为$2.5\\times 10^{-5}$米$^{3}$．求：<br>（1）物体排开水的体积．<br>（2）物体的密度．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）物体漂浮在水面上，所以$F_{\\text{浮}}=G_{\\text{物}}$；<br>由阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$ 得：<img src=\"https://thumb.zyjl.cn/pic5/latex/513116.png\">；<br>（2）$V_{\\text{物}}=V_{\\text{排}}+V_{\\text{露}}=7.5\\times 10^{-5}\\,\\mathrm{m^{3}}+2.5\\times 10^{-5}\\,\\mathrm{m^{3}}=10^{-4}\\,\\mathrm{m^{3}}$；<br><img src=\"https://thumb.zyjl.cn/pic5/latex/513117.png\">．<br>答：（1）物体排开水的体积是$7.5\\times 10^{-5}\\,\\mathrm{m^{3}}$．<br>（2）物体的密度是$0.75\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>分析：（1）求体积先利用物体浮沉条件计算出浮力，然后再利用阿基米德原理计算；<br>（2）求物体的密度，先计算出物体的体积，物体的体积等于排开液体的体积+露出液面的体积；<br>再计算物体质量，物体的质量利用重力与质量的关系公式计算．<br>点评：本题考查的知识点多，物体漂浮的条件，阿基米德原理，密度公式，质量与重力的关系等难度大，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "重力为0.735牛的实心物体漂浮在水面上，露出水面的体积为$2.5\\times 10^{-5}$米$^{3}$．求：\n（1）物体排开水的体积．\n（2）物体的密度．",
+  "answerText": "解：（1）物体漂浮在水面上，所以$F_{\\text{浮}}=G_{\\text{物}}$；\n由阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$ 得：[图]；\n（2）$V_{\\text{物}}=V_{\\text{排}}+V_{\\text{露}}=7.5\\times 10^{-5}\\,\\mathrm{m^{3}}+2.5\\times 10^{-5}\\,\\mathrm{m^{3}}=10^{-4}\\,\\mathrm{m^{3}}$；\n[图]．\n答：（1）物体排开水的体积是$7.5\\times 10^{-5}\\,\\mathrm{m^{3}}$．\n（2）物体的密度是$0.75\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n分析：（1）求体积先利用物体浮沉条件计算出浮力，然后再利用阿基米德原理计算；\n（2）求物体的密度，先计算出物体的体积，物体的体积等于排开液体的体积+露出液面的体积；\n再计算物体质量，物体的质量利用重力与质量的关系公式计算．\n点评：本题考查的知识点多，物体漂浮的条件，阿基米德原理，密度公式，质量与重力的关系等难度大，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513116.png",
+      "local": "images/11/117878c1086dde8fc6dca40c907c499638ac6631.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513117.png",
+      "local": "images/ec/ec2fe787f194f813f6636484767c1fadbbe204e6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ec5c7a5d672e9fd5880c2a4ea165f37c",
+  "textHash": "5d1d1fff88b62d15c7c6",
+  "crawledAt": "2026-12-11T14:05:45.583Z"
+}

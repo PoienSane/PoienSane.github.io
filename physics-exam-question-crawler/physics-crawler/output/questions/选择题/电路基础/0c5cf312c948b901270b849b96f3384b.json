@@ -1,0 +1,33 @@
+{
+  "id": "0c5cf312c948b901270b849b96f3384b",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "2．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/82/2cffaa34.png\">如图所示的电路中，电源电压保持不变，当滑动变阻器的滑片P向右滑动时，电流表$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$的变化量分别为$\\Delta I$和$\\Delta I_{1}$，则（ ）<table><tbody><tr><td></td><td>A．</td><td>$\\Delta I_{1}$＞$\\Delta I$</td><td></td><td>B．</td><td>$\\Delta I_{1}$＜$\\Delta I$</td></tr><tr><td></td><td>C．</td><td>$\\Delta I_{1}=\\Delta I$</td><td></td><td>D．</td><td>条件不足，无法判断</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 根据并联电路的特点：各用电器独立工作、互不影响可知$\\mathrm{R_{1}}$支路电流的变化；根据并联电路的电流特点可知电流表$\\mathrm{A_{2}}$与电流表$\\mathrm{A_{1}}$示数的差值的变化．</p><p><b>解答</b> 解：<br>由图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$\\mathrm{A_{1}}$测干路电流，$\\mathrm{A_{2}}$测$\\mathrm{R_{1}}$电流，<br>并联电路各用电器独立工作、互不影响，<br>所以当滑动变阻器的滑片P向右移动时，接入电路电阻变大，通过$\\mathrm{R_{1}}$支路电流变小，通过$\\mathrm{R_{2}}$支路的电流不变，<br>又因为并联电路中干路电流等于各支路电流之和，<br>所以电流表$\\mathrm{A_{1}}$与电流表$\\mathrm{A_{2}}$示数的差值等于通过$\\mathrm{R_{2}}$支路的电流，即两电流表的变化量是相等的．<br>故选C．</p><p><b>点评</b> 本题考查了学生对欧姆定律及其变形公式的掌握和运用，分析电路图得出电路的连接方式和两表的测量对象是本题的突破口，灵活运用并联特点和欧姆定律是关键",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2．[图]如图所示的电路中，电源电压保持不变，当滑动变阻器的滑片P向右滑动时，电流表$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$的变化量分别为$\\Delta I$和$\\Delta I_{1}$，则（ ） | A． | $\\Delta I_{1}$＞$\\Delta I$ | | B． | $\\Delta I_{1}$＜$\\Delta I$ | \n | C． | $\\Delta I_{1}=\\Delta I$ | | D． | 条件不足，无法判断 |",
+  "answerText": "分析 根据并联电路的特点：各用电器独立工作、互不影响可知$\\mathrm{R_{1}}$支路电流的变化；根据并联电路的电流特点可知电流表$\\mathrm{A_{2}}$与电流表$\\mathrm{A_{1}}$示数的差值的变化．\n解答 解：\n由图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$\\mathrm{A_{1}}$测干路电流，$\\mathrm{A_{2}}$测$\\mathrm{R_{1}}$电流，\n并联电路各用电器独立工作、互不影响，\n所以当滑动变阻器的滑片P向右移动时，接入电路电阻变大，通过$\\mathrm{R_{1}}$支路电流变小，通过$\\mathrm{R_{2}}$支路的电流不变，\n又因为并联电路中干路电流等于各支路电流之和，\n所以电流表$\\mathrm{A_{1}}$与电流表$\\mathrm{A_{2}}$示数的差值等于通过$\\mathrm{R_{2}}$支路的电流，即两电流表的变化量是相等的．\n故选C．\n点评 本题考查了学生对欧姆定律及其变形公式的掌握和运用，分析电路图得出电路的连接方式和两表的测量对象是本题的突破口，灵活运用并联特点和欧姆定律是关键",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/82/2cffaa34.png",
+      "local": "images/6c/6c0a0901203db91e25c7158342c1cb7421129d25.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0c5cf312c948b901270b849b96f3384b",
+  "textHash": "84011fca89b0575230eb",
+  "crawledAt": "2026-12-12T09:27:40.222Z"
+}

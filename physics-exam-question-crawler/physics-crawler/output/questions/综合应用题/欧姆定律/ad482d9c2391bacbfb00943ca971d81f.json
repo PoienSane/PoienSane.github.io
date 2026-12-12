@@ -1,0 +1,61 @@
+{
+  "id": "ad482d9c2391bacbfb00943ca971d81f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压一定，已知灯泡L标有“$6\\,\\mathrm{V}$，$7.2\\,\\mathrm{W}$”字样（灯丝电阻不受温度影响），$R1=10\\,\\mathrm{\\Omega }$。当S、S1闭合，且滑片P在a端时，灯正常发光：当S、S2闭合，且P在滑动变阻器中点处时，电流表示数为$0.2\\,\\mathrm{A}$。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_ST/SYS202008290605492043211953_ST.001.png\" width=\"192\" height=\"137\"></p><p>（1）灯泡L的电阻；</p><p>（2）灯泡L正常发光$5\\,\\mathrm{min}$，消耗的电能；</p><p>（3）滑动变阻器Rx的最大值；</p><p>（4）通过对S、S1、S2的控制和调节滑动变阻器，可使电路所消耗的总功率最小，请计算出电路总功率的最小值。</p>",
+  "options": [],
+  "answer": "($1)5\\,\\mathrm{\\Omega }$；($2)2160\\,\\mathrm{J}$；($3)40\\,\\mathrm{\\Omega }$；($4)0.72\\,\\mathrm{W}$。",
+  "analysis": "【解析】</p><p>(1)灯泡L标有“$6\\,\\mathrm{V}$，$7.2\\,\\mathrm{W}$”字样，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.001.png\" width=\"58\" height=\"48\">可得，灯泡L的电阻阻值：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.002.png\" width=\"153\" height=\"48\">；</p><p>(2)灯泡L正常发光$5\\,\\mathrm{min}$，消耗的电能：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.003.png\" width=\"212\" height=\"19\">；</p><p>(3)由电路图知，当S、S1闭合，且滑片P在a端时，</p><p>$Rx=0$，</p><p>灯正常发光，所以电源电压：</p><p>U＝UL＝$6\\,\\mathrm{V}$，</p><p>当S、S2闭合，R1与Rx串联，P在滑动变阻器中点处时，电流表测电路中的电流，由串联电路特点和欧姆定律可得总电阻：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.004.png\" width=\"121\" height=\"42\">，</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.005.png\" width=\"126\" height=\"42\">，</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.006.png\" width=\"62\" height=\"25\" class=\"math-img\">；</p><p>(4)因为</p><p>RL＜R1，</p><p>所以当闭合S、S2，并且滑片在b端时，R1与Rx的最大阻值串联，电路的总电阻最大，总功率最小，电路总功率的最小值：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.007.png\" width=\"244\" height=\"48\">。</p><p>答：(1)灯泡L的电阻是$5\\,\\mathrm{\\Omega }$；</p><p>(2)灯泡L正常发光$5\\,\\mathrm{min}$，消耗的电能是$2160\\,\\mathrm{J}$；</p><p>(3)滑动变阻器Rx的最大值是$40\\,\\mathrm{\\Omega }$；</p><p>(4)电路总功率的最小值是$0.72\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压一定，已知灯泡L标有“$6\\,\\mathrm{V}$，$7.2\\,\\mathrm{W}$”字样（灯丝电阻不受温度影响），$R1=10\\,\\mathrm{\\Omega }$。当S、S1闭合，且滑片P在a端时，灯正常发光：当S、S2闭合，且P在滑动变阻器中点处时，电流表示数为$0.2\\,\\mathrm{A}$。求：\n[图]\n（1）灯泡L的电阻；\n（2）灯泡L正常发光$5\\,\\mathrm{min}$，消耗的电能；\n（3）滑动变阻器Rx的最大值；\n（4）通过对S、S1、S2的控制和调节滑动变阻器，可使电路所消耗的总功率最小，请计算出电路总功率的最小值。",
+  "answerText": "($1)5\\,\\mathrm{\\Omega }$；($2)2160\\,\\mathrm{J}$；($3)40\\,\\mathrm{\\Omega }$；($4)0.72\\,\\mathrm{W}$。 【解析】\n(1)灯泡L标有“$6\\,\\mathrm{V}$，$7.2\\,\\mathrm{W}$”字样，由[图]可得，灯泡L的电阻阻值：\n[图]；\n(2)灯泡L正常发光$5\\,\\mathrm{min}$，消耗的电能：\n[图]；\n(3)由电路图知，当S、S1闭合，且滑片P在a端时，\n$Rx=0$，\n灯正常发光，所以电源电压：\nU＝UL＝$6\\,\\mathrm{V}$，\n当S、S2闭合，R1与Rx串联，P在滑动变阻器中点处时，电流表测电路中的电流，由串联电路特点和欧姆定律可得总电阻：\n[图]，\n[图]，\n[图]；\n(4)因为\nRL＜R1，\n所以当闭合S、S2，并且滑片在b端时，R1与Rx的最大阻值串联，电路的总电阻最大，总功率最小，电路总功率的最小值：\n[图]。\n答：(1)灯泡L的电阻是$5\\,\\mathrm{\\Omega }$；\n(2)灯泡L正常发光$5\\,\\mathrm{min}$，消耗的电能是$2160\\,\\mathrm{J}$；\n(3)滑动变阻器Rx的最大值是$40\\,\\mathrm{\\Omega }$；\n(4)电路总功率的最小值是$0.72\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_ST/SYS202008290605492043211953_ST.001.png",
+      "local": "images/c4/c410daa79fa2479a43878d067bf09902b43e07a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.001.png",
+      "local": "images/6a/6aba3eced4765b1fdb2dbf7a2124cd38a4a358f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.002.png",
+      "local": "images/7a/7a20e27ebb0233076c91b8fd08c449780158f740.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.003.png",
+      "local": "images/b4/b4a6c155214ec2c0d2fc972b7ea58a4c9881bd41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.004.png",
+      "local": "images/a9/a92ef8e05629e5ca279fda89fcc161d674ce7279.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.005.png",
+      "local": "images/bc/bc2c25cda6b1b27063f0f77521166efee48bead1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.006.png",
+      "local": "images/f1/f1989dec70b11ea5ced2f778e4cf9d139ad221cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605492043211953_DA/SYS202008290605492043211953_DA.007.png",
+      "local": "images/c4/c42bcf6d78a222f2e2c3b15b7fba1abe63d7414a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ad482d9c2391bacbfb00943ca971d81f",
+  "textHash": "f7fa81f8d5769d46b065",
+  "crawledAt": "2026-12-12T09:27:44.854Z"
+}

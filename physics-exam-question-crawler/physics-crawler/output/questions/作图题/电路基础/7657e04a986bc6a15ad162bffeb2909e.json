@@ -1,0 +1,41 @@
+{
+  "id": "7657e04a986bc6a15ad162bffeb2909e",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>实验桌上有如下实验器材：稳压电源一个（电源电压不作为已知）、阻值已知的定值电阻$\\mathrm{R_{0}}$一个，滑动变阻器一个，电流表、电压表各一块，开关一个，导线若干．请选用上述实验器材设计一个实验，证明“电源电压U保持不变时，定值电阻$\\mathrm{R_{0}}$消耗的电功率$\\mathrm{P_{0}}$跟通过它的电流I的关系为：$P_{0}=aI^{2}$（a为常数）．画出实验电路图，写出实验步骤，并设计实验数据记录表．</p>",
+  "options": [],
+  "answer": "<em></em>解：电路图<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a83ed043b.png\"><br>实验步骤：<br>（1）将电压表、电流表调零，按照电路图连接电路．<br>（2）闭合开关，调节滑动变阻器，用电流表测出通过电阻$\\mathrm{R_{0}}$的电流I，用电压表测出$\\mathrm{R_{0}}$两端的电压U，并将I、U、$\\mathrm{R_{0}}$的数据记录在表格中．<br>（3）仿照步骤（2），分别调节滑动变阻器在不同位置，再做5次实验，分别测出5组I、U的值并记录每次的I、U、$\\mathrm{R_{0}}$的数据于表格中．<br>（4）依据$P_{0}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/250875.png\">计算出每次$\\mathrm{R_{0}}$的电功率记录在表格中．<br>$\\mathrm{P_{0}}$与I关系数据记录表<br><table><tbody><tr><td>$I/A$</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>$U/V$</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>$R/\\Omega$</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>$P_{0}/W$</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table><br>分析：根据实验目的可知定值电阻与滑动变阻器串联，电流表测电路的总电流，电压表测定值电阻两端的电压；调节滑动变阻器的阻值，改变定值电阻两端的电压和通过的电流，多次测量，把相应的实验数据记录在实验记录表中．最后利用P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">计出定值电阻$\\mathrm{R_{0}}$消耗的电功率并记录在实验数据记录表中．<br>点评：本题通过作图、设计实验步骤和实验记录表考查了学生的实验设计能力，以及通过实验验证了电功率计算式的正确性，加强了学生对公式的理解和掌握．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "实验桌上有如下实验器材：稳压电源一个（电源电压不作为已知）、阻值已知的定值电阻$\\mathrm{R_{0}}$一个，滑动变阻器一个，电流表、电压表各一块，开关一个，导线若干．请选用上述实验器材设计一个实验，证明“电源电压U保持不变时，定值电阻$\\mathrm{R_{0}}$消耗的电功率$\\mathrm{P_{0}}$跟通过它的电流I的关系为：$P_{0}=aI^{2}$（a为常数）．画出实验电路图，写出实验步骤，并设计实验数据记录表．",
+  "answerText": "解：电路图\n[图]\n实验步骤：\n（1）将电压表、电流表调零，按照电路图连接电路．\n（2）闭合开关，调节滑动变阻器，用电流表测出通过电阻$\\mathrm{R_{0}}$的电流I，用电压表测出$\\mathrm{R_{0}}$两端的电压U，并将I、U、$\\mathrm{R_{0}}$的数据记录在表格中．\n（3）仿照步骤（2），分别调节滑动变阻器在不同位置，再做5次实验，分别测出5组I、U的值并记录每次的I、U、$\\mathrm{R_{0}}$的数据于表格中．\n（4）依据$P_{0}=$[图]计算出每次$\\mathrm{R_{0}}$的电功率记录在表格中．\n$\\mathrm{P_{0}}$与I关系数据记录表\n$I/A$ | | | | | | | \n$U/V$ | | | | | | | \n$R/\\Omega$ | | | | | | | \n$P_{0}/W$ | | | | | | | \n分析：根据实验目的可知定值电阻与滑动变阻器串联，电流表测电路的总电流，电压表测定值电阻两端的电压；调节滑动变阻器的阻值，改变定值电阻两端的电压和通过的电流，多次测量，把相应的实验数据记录在实验记录表中．最后利用P=[图]计出定值电阻$\\mathrm{R_{0}}$消耗的电功率并记录在实验数据记录表中．\n点评：本题通过作图、设计实验步骤和实验记录表考查了学生的实验设计能力，以及通过实验验证了电功率计算式的正确性，加强了学生对公式的理解和掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a83ed043b.png",
+      "local": "images/e4/e46fbc1bc898f6d1da85cf16f8fbf9e5bc51a635.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/250875.png",
+      "local": "images/60/60aed5ec3838511a409cad7cb8ee68afab16098b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_7657e04a986bc6a15ad162bffeb2909e",
+  "textHash": "7b8a3afef3890223abb7",
+  "crawledAt": "2026-12-12T10:01:55.353Z"
+}

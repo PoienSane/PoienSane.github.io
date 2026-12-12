@@ -1,0 +1,33 @@
+{
+  "id": "b7ec7dac5329285ee44120ac4c2001f4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/34/8e6afec6.png\">（2012?延庆县二模）如图所示，杠杆AB的A点挂边长为$10\\,\\mathrm{cm}$的正方体C，B点挂体积为$2000\\,\\mathrm{cm^{3}}$实心小球D，AO：$OB=1$：2，杠杆在水平位置平衡时，D静止在空中，C对水平地面的压强为$p_{1}$；若将小球D浸没在某种液体中（未接触到容器底），杠杆在水平位置平衡时，C对水平地面的压强$p_{2}$比 $p_{1}$增大了$4000\\,\\mathrm{Pa}$，A点受到竖直向下的拉力为$10\\,\\mathrm{N}$，则下列选项正确的是（g取$10\\,\\mathrm{N/kg}$）（ ）</p><p>A．小球D浸没在某种液体中受到的浮力为20NB．小球D浸没在某种液体中受到的浮力为40NC．该液体的密度是$2.0\\times 10^{3}\\,\\mathrm{kg/m}^{3}D$．小球D的密度是$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由题知，当D球浸没液体前后，杠杆都在水平位置平衡，可知杠杆两端减小的拉力和力臂的乘积相等，即$\\Delta F_{A}\\times OA=\\Delta F_{B}\\times OB=F_{\\text{浮}}\\times OB$，而杠杆右端减小的拉力$\\Delta F_{B}=F_{\\text{浮}}$，可得$\\Delta F_{A}\\times OA=F_{\\text{浮}}\\times OB$，①<br>由题知，物体C对地面的压强增加值$\\Delta p$，求出受力面积，利用压强公式求出地面增加的压力，而地面增加的压力等于杠杆A端减小的拉力$\\Delta F_{A}$代入上面①式可求D球受到液体的浮力；再根据阿基米德原理求出液体的密度；<br>知道D球浸没液体中后A端拉力，根据杠杆平衡条件求B端受到拉力，而D球浸没液体中受到的重力等于浮力加上拉力，<br>即：$G_{D}=\\rho _{D}\\,\\mathrm{V}_{D}\\,\\mathrm{g}=F_{\\text{浮}}+F_{B}$′，据此求出D球的密度．</p><p><em>解答：</em>解：如图，杠杆原来平衡，当D球浸没液体中时，杠杆仍平衡，由此可知杠杆两端减小的拉力和力臂的乘积相等，<br>即：$\\Delta F_{A}\\times OA=\\Delta F_{B}\\times OB=F_{\\text{浮}}\\times OB$，<br>杠杆右端减小的拉力：<br>$\\Delta F_{B}=F_{\\text{浮}}$，<br>∴$\\Delta F_{A}\\times OA=F_{\\text{浮}}\\times OB$，-------①<br>由题知，物体C对地面的压强增加值$\\Delta p=4000\\,\\mathrm{Pa}$，<br>∵p=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>，$s=0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=0.01\\,\\mathrm{m}_{2}$，<br>∴地面增加的压力：<br>$\\Delta F_{\\text{压}}=\\Delta ps=4000\\,\\mathrm{Pa}\\times 0.01\\,\\mathrm{m^{2}}=40\\,\\mathrm{N}$，<br>杠杆A端减小的拉力：<br>$\\Delta F_{A}=\\Delta F_{\\text{压}}=40\\,\\mathrm{N}$，代入①式得：<br>$F_{\\text{浮}}=$<table><tbody><tr><td>$\\Delta FA\\times OA$</td></tr><tr><td>OB</td></tr></tbody></table>$=$<table><tbody><tr><td>$40\\,\\mathrm{N}\\times 1$</td></tr><tr><td>2</td></tr></tbody></table>$=20\\,\\mathrm{N}$，故A正确、B错；<br>∵$F_{\\text{浮}}=\\rho _{\\text{液}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{液}}\\,\\mathrm{V}_{D}\\,\\mathrm{g}$，<br>∴$\\rho _{\\text{液}}=$<table><tbody><tr><td>F浮</td></tr><tr><td>VDg</td></tr></tbody></table>$=$<table><tbody><tr><td>$20\\,\\mathrm{N}$</td></tr><tr><td>$2000\\times 10-6\\,\\mathrm{m}3\\times 10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，故C错；<br>D球浸没液体中后，A端拉力：<br>$F_{A}$′$=10\\,\\mathrm{N}$，<br>∵杠杆在水平位置平衡，<br>∴$\\Delta F_{A}$′$\\times OA=\\Delta F_{B}$′$\\times OB$，<br>∴$F_{B}$′$=$<table><tbody><tr><td>$\\Delta F$′$A\\times OA$</td></tr><tr><td>OB</td></tr></tbody></table>$=$<table><tbody><tr><td>$10\\,\\mathrm{N}\\times 1$</td></tr><tr><td>2</td></tr></tbody></table>$=5\\,\\mathrm{N}$，<br>∵D球浸没液体中受到的重力等于浮力加上拉力，<br>即：$G_{D}=F_{\\text{浮}}+F_{B}$′，<br>∵$G_{D}=\\rho _{D}\\,\\mathrm{V}_{D}\\,\\mathrm{g}$，<br>∴$\\rho _{D}=$<table><tbody><tr><td>$F_{\\text{浮}}+F$′B</td></tr><tr><td>VDg</td></tr></tbody></table>$=$<table><tbody><tr><td>$20\\,\\mathrm{N}+5\\,\\mathrm{N}$</td></tr><tr><td>$2000\\times 10-6\\,\\mathrm{m}3\\times 10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=1.25\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，故D错．<br>故选A．</p><p><em>点评：</em>本题为力学综合题，考查了学生对密度公式、重力公式、压强公式、阿基米德原理、杠杆平衡条件、同一直线上力的合成的掌握和运用，要求灵活选用公式求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?延庆县二模）如图所示，杠杆AB的A点挂边长为$10\\,\\mathrm{cm}$的正方体C，B点挂体积为$2000\\,\\mathrm{cm^{3}}$实心小球D，AO：$OB=1$：2，杠杆在水平位置平衡时，D静止在空中，C对水平地面的压强为$p_{1}$；若将小球D浸没在某种液体中（未接触到容器底），杠杆在水平位置平衡时，C对水平地面的压强$p_{2}$比 $p_{1}$增大了$4000\\,\\mathrm{Pa}$，A点受到竖直向下的拉力为$10\\,\\mathrm{N}$，则下列选项正确的是（g取$10\\,\\mathrm{N/kg}$）（ ）\nA．小球D浸没在某种液体中受到的浮力为20NB．小球D浸没在某种液体中受到的浮力为40NC．该液体的密度是$2.0\\times 10^{3}\\,\\mathrm{kg/m}^{3}D$．小球D的密度是$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$",
+  "answerText": "分析：由题知，当D球浸没液体前后，杠杆都在水平位置平衡，可知杠杆两端减小的拉力和力臂的乘积相等，即$\\Delta F_{A}\\times OA=\\Delta F_{B}\\times OB=F_{\\text{浮}}\\times OB$，而杠杆右端减小的拉力$\\Delta F_{B}=F_{\\text{浮}}$，可得$\\Delta F_{A}\\times OA=F_{\\text{浮}}\\times OB$，①\n由题知，物体C对地面的压强增加值$\\Delta p$，求出受力面积，利用压强公式求出地面增加的压力，而地面增加的压力等于杠杆A端减小的拉力$\\Delta F_{A}$代入上面①式可求D球受到液体的浮力；再根据阿基米德原理求出液体的密度；\n知道D球浸没液体中后A端拉力，根据杠杆平衡条件求B端受到拉力，而D球浸没液体中受到的重力等于浮力加上拉力，\n即：$G_{D}=\\rho _{D}\\,\\mathrm{V}_{D}\\,\\mathrm{g}=F_{\\text{浮}}+F_{B}$′，据此求出D球的密度．\n解答：解：如图，杠杆原来平衡，当D球浸没液体中时，杠杆仍平衡，由此可知杠杆两端减小的拉力和力臂的乘积相等，\n即：$\\Delta F_{A}\\times OA=\\Delta F_{B}\\times OB=F_{\\text{浮}}\\times OB$，\n杠杆右端减小的拉力：\n$\\Delta F_{B}=F_{\\text{浮}}$，\n∴$\\Delta F_{A}\\times OA=F_{\\text{浮}}\\times OB$，-------①\n由题知，物体C对地面的压强增加值$\\Delta p=4000\\,\\mathrm{Pa}$，\n∵p=F | \ns | \n，$s=0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=0.01\\,\\mathrm{m}_{2}$，\n∴地面增加的压力：\n$\\Delta F_{\\text{压}}=\\Delta ps=4000\\,\\mathrm{Pa}\\times 0.01\\,\\mathrm{m^{2}}=40\\,\\mathrm{N}$，\n杠杆A端减小的拉力：\n$\\Delta F_{A}=\\Delta F_{\\text{压}}=40\\,\\mathrm{N}$，代入①式得：\n$F_{\\text{浮}}=$$\\Delta FA\\times OA$ | \nOB | \n$=$$40\\,\\mathrm{N}\\times 1$ | \n2 | \n$=20\\,\\mathrm{N}$，故A正确、B错；\n∵$F_{\\text{浮}}=\\rho _{\\text{液}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{液}}\\,\\mathrm{V}_{D}\\,\\mathrm{g}$，\n∴$\\rho _{\\text{液}}=$F浮 | \nVDg | \n$=$$20\\,\\mathrm{N}$ | \n$2000\\times 10-6\\,\\mathrm{m}3\\times 10\\,\\mathrm{N/kg}$ | \n$=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，故C错；\nD球浸没液体中后，A端拉力：\n$F_{A}$′$=10\\,\\mathrm{N}$，\n∵杠杆在水平位置平衡，\n∴$\\Delta F_{A}$′$\\times OA=\\Delta F_{B}$′$\\times OB$，\n∴$F_{B}$′$=$$\\Delta F$′$A\\times OA$ | \nOB | \n$=$$10\\,\\mathrm{N}\\times 1$ | \n2 | \n$=5\\,\\mathrm{N}$，\n∵D球浸没液体中受到的重力等于浮力加上拉力，\n即：$G_{D}=F_{\\text{浮}}+F_{B}$′，\n∵$G_{D}=\\rho _{D}\\,\\mathrm{V}_{D}\\,\\mathrm{g}$，\n∴$\\rho _{D}=$$F_{\\text{浮}}+F$′B | \nVDg | \n$=$$20\\,\\mathrm{N}+5\\,\\mathrm{N}$ | \n$2000\\times 10-6\\,\\mathrm{m}3\\times 10\\,\\mathrm{N/kg}$ | \n$=1.25\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，故D错．\n故选A．\n点评：本题为力学综合题，考查了学生对密度公式、重力公式、压强公式、阿基米德原理、杠杆平衡条件、同一直线上力的合成的掌握和运用，要求灵活选用公式求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/34/8e6afec6.png",
+      "local": "images/94/94b5c846c37f2571cd8067ab09505e7b20348e9d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 55,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b7ec7dac5329285ee44120ac4c2001f4",
+  "textHash": "9f9002918e84954dbc8b",
+  "crawledAt": "2026-12-12T09:07:15.128Z"
+}

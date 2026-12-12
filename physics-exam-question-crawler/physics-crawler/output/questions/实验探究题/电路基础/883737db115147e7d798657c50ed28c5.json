@@ -1,0 +1,41 @@
+{
+  "id": "883737db115147e7d798657c50ed28c5",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201507/229/055bcdc0.png\">（1）张明有一个标准电压表，它有0～$3\\,\\mathrm{V}$和0～$15\\,\\mathrm{V}$两个量程．用它测量由两节干电池串联组成的电池组的电压时，接线正确，但他读出的读数是$10\\,\\mathrm{V}$，这显然是错误的．<br>①请你说出他出现错误的原因．<br>②实际电压应是多大？<br>（2）如图所示的电路中，当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，电压表的示数为$6\\,\\mathrm{V}$，当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{2}}$闭合时，电压表两极对调后示数为$3\\,\\mathrm{V}$．求：<br>①电源电压是多少？<br>②当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，电压表的示数为多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）①由于电源是两节干电池串联组成的电压，所以电源电压最多只有$3\\,\\mathrm{V}$，而该同学读出的示数是$10\\,\\mathrm{V}$，显然是错误的．造成读数错误的原因就是他读数时误将$3\\,\\mathrm{V}$量程按$15\\,\\mathrm{V}$量程进行读数了．②电压表的两个量程之间的关系正好是5倍的关系：当指针指在某一刻度时，对应的示数有两个，按$15\\,\\mathrm{V}$量程进行的读数是按$3\\,\\mathrm{V}$量程进行读数的5倍．<br>（2）当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，两灯泡串联，电压表测$\\mathrm{L_{1}}$两端的电压；当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{2}}$闭合时，两灯泡串联，电压表测$\\mathrm{L_{2}}$两端的电压；<br>①根据串联电路的电压特点求出电源的电压；<br>②当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，电路为$\\mathrm{L_{1}}$的简单电路，电压表测电源的电压．</p><p><b>解答</b> 解：（1）①两节干电池串联，其最大电压为$3\\,\\mathrm{V}$，不可能是$10\\,\\mathrm{V}$．因此其错误是电压表所选的量程是$0-3\\,\\mathrm{V}$，他读数时误将$0-3\\,\\mathrm{V}$量程按$0-15\\,\\mathrm{V}$量程读数；<br>②实际电压用$10\\,\\mathrm{V}$除以5，则实际电压应为$2\\,\\mathrm{V}$．<br>（2）①当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201301/19/5f22549b.png\"><br>两灯泡串联，电压表测$\\mathrm{L_{1}}$两端的电压，<br>所以$U_{1}=6\\,\\mathrm{V}$，<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{2}}$闭合时，两灯泡串联，电压表测$\\mathrm{L_{2}}$两端的电压，<br>所以$U_{2}=3\\,\\mathrm{V}$，<br>电源的电压$U=U_{1}+U_{2}=6\\,\\mathrm{V}+3\\,\\mathrm{V}=9\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201301/19/c6126e65.png\"><br>电路为$\\mathrm{L_{1}}$的简单电路，电压表测电源的电压，<br>所以此时电压表的示数为$9\\,\\mathrm{V}$．<br>答：（1）①他出现错误的原因是：他读数时误将$0-3\\,\\mathrm{V}$量程按$0-15\\,\\mathrm{V}$量程读数；②实际电压应是$2\\,\\mathrm{V}$．<br>（2）①电源电压为$9\\,\\mathrm{V}$；②当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，电压表的示数为$9\\,\\mathrm{V}$．</p><p><b>点评</b> （1）本题主要考查电压表的读数，由于电压表有两个量程，所以在读数时一定要先看量程确认分度值后再进行读数．<br>（2）本题考查了串联电路的电压特点，关键时开关闭合、断开时电路连接方式的判断和电压表所测电路原件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]（1）张明有一个标准电压表，它有0～$3\\,\\mathrm{V}$和0～$15\\,\\mathrm{V}$两个量程．用它测量由两节干电池串联组成的电池组的电压时，接线正确，但他读出的读数是$10\\,\\mathrm{V}$，这显然是错误的．\n①请你说出他出现错误的原因．\n②实际电压应是多大？\n（2）如图所示的电路中，当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，电压表的示数为$6\\,\\mathrm{V}$，当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{2}}$闭合时，电压表两极对调后示数为$3\\,\\mathrm{V}$．求：\n①电源电压是多少？\n②当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，电压表的示数为多少？",
+  "answerText": "分析 （1）①由于电源是两节干电池串联组成的电压，所以电源电压最多只有$3\\,\\mathrm{V}$，而该同学读出的示数是$10\\,\\mathrm{V}$，显然是错误的．造成读数错误的原因就是他读数时误将$3\\,\\mathrm{V}$量程按$15\\,\\mathrm{V}$量程进行读数了．②电压表的两个量程之间的关系正好是5倍的关系：当指针指在某一刻度时，对应的示数有两个，按$15\\,\\mathrm{V}$量程进行的读数是按$3\\,\\mathrm{V}$量程进行读数的5倍．\n（2）当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，两灯泡串联，电压表测$\\mathrm{L_{1}}$两端的电压；当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{2}}$闭合时，两灯泡串联，电压表测$\\mathrm{L_{2}}$两端的电压；\n①根据串联电路的电压特点求出电源的电压；\n②当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，电路为$\\mathrm{L_{1}}$的简单电路，电压表测电源的电压．\n解答 解：（1）①两节干电池串联，其最大电压为$3\\,\\mathrm{V}$，不可能是$10\\,\\mathrm{V}$．因此其错误是电压表所选的量程是$0-3\\,\\mathrm{V}$，他读数时误将$0-3\\,\\mathrm{V}$量程按$0-15\\,\\mathrm{V}$量程读数；\n②实际电压用$10\\,\\mathrm{V}$除以5，则实际电压应为$2\\,\\mathrm{V}$．\n（2）①当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，\n[图]\n两灯泡串联，电压表测$\\mathrm{L_{1}}$两端的电压，\n所以$U_{1}=6\\,\\mathrm{V}$，\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{2}}$闭合时，两灯泡串联，电压表测$\\mathrm{L_{2}}$两端的电压，\n所以$U_{2}=3\\,\\mathrm{V}$，\n电源的电压$U=U_{1}+U_{2}=6\\,\\mathrm{V}+3\\,\\mathrm{V}=9\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，\n[图]\n电路为$\\mathrm{L_{1}}$的简单电路，电压表测电源的电压，\n所以此时电压表的示数为$9\\,\\mathrm{V}$．\n答：（1）①他出现错误的原因是：他读数时误将$0-3\\,\\mathrm{V}$量程按$0-15\\,\\mathrm{V}$量程读数；②实际电压应是$2\\,\\mathrm{V}$．\n（2）①电源电压为$9\\,\\mathrm{V}$；②当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，电压表的示数为$9\\,\\mathrm{V}$．\n点评 （1）本题主要考查电压表的读数，由于电压表有两个量程，所以在读数时一定要先看量程确认分度值后再进行读数．\n（2）本题考查了串联电路的电压特点，关键时开关闭合、断开时电路连接方式的判断和电压表所测电路原件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201507/229/055bcdc0.png",
+      "local": "images/e9/e94b7d8753c9a6d4e425b29c8762ca286378a7bb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201301/19/5f22549b.png",
+      "local": "images/c7/c7b2b2453ef4b46eab18ff29cd72054d6149940d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201301/19/c6126e65.png",
+      "local": "images/12/12ac4da692766c233d0333279d85168e93aa5338.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 63,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_883737db115147e7d798657c50ed28c5",
+  "textHash": "b3ebedc530afbb191753",
+  "crawledAt": "2026-12-12T09:33:47.135Z"
+}

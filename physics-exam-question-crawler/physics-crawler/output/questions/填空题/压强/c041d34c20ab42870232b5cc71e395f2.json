@@ -1,0 +1,41 @@
+{
+  "id": "c041d34c20ab42870232b5cc71e395f2",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "2011年初中物理阶梯训练：压强（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "图中的U型压强计，金属盒未没入水中时，两管中水面相平，当金属盒没入水中A点时，U型管两边水面的高度差为$10\\,\\mathrm{cm}$．若将容器中的水改为密度为$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$的酒精，金属盒仍置于A点，则U型管中的水面高度差应为 <u> </u>cm，此时A点的压强为 <u> </u>Pa．（取$g=1ON/kg$）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310591270346827/SYS201310231059127034682004_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>因为金属盒仍置于A点，装水的时候压强大，装酒精的时候小，显示在U型管上，容器内装水时液面高度差大，根据液体压强公式求解．<br><em>解答：</em>解：金属盒置于水中A点，<br>当容器内装水时<br>$p_{\\text{水}}=\\rho _{\\text{水}}gh_{A}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h_{\\text{水}}----$①<br>当容器内装酒精时<br>$p_{\\text{酒}}=\\rho _{\\text{酒}}gh_{A}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h$′$_{\\text{水}}-------$②<br>由①②式得：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310591270346827/SYS201310231059127034682004_DA/0.png\"><br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310591270346827/SYS201310231059127034682004_DA/1.png\"><br>$p_{\\text{酒}}=\\rho _{\\text{酒}}gh_{A}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h$′$_{\\text{水}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 8\\times 10^{-2}\\,\\mathrm{m}=800\\,\\mathrm{Pa}$<br>故答案为：8，800<br><em>点评：</em>会利用压强计来测量液体内某点的压强：$p=\\rho _{\\text{液}}gh=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h$′$_{\\text{水}}$（$\\Delta h$为U型管的高度差）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图中的U型压强计，金属盒未没入水中时，两管中水面相平，当金属盒没入水中A点时，U型管两边水面的高度差为$10\\,\\mathrm{cm}$．若将容器中的水改为密度为$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$的酒精，金属盒仍置于A点，则U型管中的水面高度差应为 cm，此时A点的压强为 Pa．（取$g=1ON/kg$）\n[图]",
+  "answerText": "分析：因为金属盒仍置于A点，装水的时候压强大，装酒精的时候小，显示在U型管上，容器内装水时液面高度差大，根据液体压强公式求解．\n解答：解：金属盒置于水中A点，\n当容器内装水时\n$p_{\\text{水}}=\\rho _{\\text{水}}gh_{A}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h_{\\text{水}}----$①\n当容器内装酒精时\n$p_{\\text{酒}}=\\rho _{\\text{酒}}gh_{A}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h$′$_{\\text{水}}-------$②\n由①②式得：\n[图]\n∴[图]\n$p_{\\text{酒}}=\\rho _{\\text{酒}}gh_{A}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h$′$_{\\text{水}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 8\\times 10^{-2}\\,\\mathrm{m}=800\\,\\mathrm{Pa}$\n故答案为：8，800\n点评：会利用压强计来测量液体内某点的压强：$p=\\rho _{\\text{液}}gh=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h$′$_{\\text{水}}$（$\\Delta h$为U型管的高度差）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310591270346827/SYS201310231059127034682004_ST/images0.png",
+      "local": "images/81/81219e237bd0748ce1ccab78bf64bd025e8e664e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310591270346827/SYS201310231059127034682004_DA/0.png",
+      "local": "images/09/093ffbcdf7a4521582b413daa2a831817db0e8bb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310591270346827/SYS201310231059127034682004_DA/1.png",
+      "local": "images/ef/efa8f05a2279f0e6904ecbad5dad48c97eb648af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c041d34c20ab42870232b5cc71e395f2",
+  "textHash": "7547d45d6dfc1bf42ded",
+  "crawledAt": "2026-12-12T09:08:20.947Z"
+}

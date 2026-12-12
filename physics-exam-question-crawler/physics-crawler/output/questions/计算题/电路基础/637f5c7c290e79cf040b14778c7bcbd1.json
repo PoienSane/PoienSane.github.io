@@ -1,0 +1,33 @@
+{
+  "id": "637f5c7c290e79cf040b14778c7bcbd1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201704/168/3f5d488d.png\">如图所示，电源两端电压为$12\\,\\mathrm{V}$并保持不变，电阻$\\mathrm{R_{1}}$的阻值为$8\\,\\mathrm{\\Omega }$．当开关S闭合时，电压表示数为$4\\,\\mathrm{V}$．<br>求：（1）电阻$\\mathrm{R_{2}}$的阻值；<br>（2）电阻$\\mathrm{R_{1}}$在$1\\,\\mathrm{min}$内消耗的电功$\\mathrm{W_{1}}$．",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据串联电路的特点，求R2两端电压，由R=$\\frac{U}{I}$求解；<br>（2）由$W=UIt$求电阻$\\mathrm{R_{1}}$消耗的电能，注意单位的换算．</p><p><b>解答</b> 解：（1）由图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端电压$U_{2}=4\\,\\mathrm{V}$，<br>$\\mathrm{R_{1}}$两端电压：$U_{1}=U-U_{2}=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$，<br>通过$\\mathrm{R_{1}}$的电流：$I_{1}=\\frac{{U}_{1}}{{R}_{1}}=\\frac{8V}{8Ω}=1\\,\\mathrm{A}$，<br>串联电路中电流处处相等：$I_{2}=I_{1}=1\\,\\mathrm{A}$，<br>$\\mathrm{R_{2}}$的电阻：$R_{2}=\\frac{{U}_{2}}{{I}_{2}}=\\frac{4V}{1A}=4\\,\\mathrm{\\Omega }$；<br>（2）电阻$\\mathrm{R_{1}}$在$1\\,\\mathrm{min}$内消耗的电能：<br>$W_{1}=U_{1}I_{1}\\,\\mathrm{t}=8\\,\\mathrm{V}\\times 1\\,\\mathrm{A}\\times 1\\times 60$ $s=480\\,\\mathrm{J}$．<br>答：（1）电阻$\\mathrm{R_{2}}$的阻值为$4\\,\\mathrm{\\Omega }$；<br>（2）电阻$\\mathrm{R_{1}}$在$1\\,\\mathrm{min}$内消耗的电功为$480\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查是串联电路规律的运用，要掌握欧姆定律和电功率的公式，难度不大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]如图所示，电源两端电压为$12\\,\\mathrm{V}$并保持不变，电阻$\\mathrm{R_{1}}$的阻值为$8\\,\\mathrm{\\Omega }$．当开关S闭合时，电压表示数为$4\\,\\mathrm{V}$．\n求：（1）电阻$\\mathrm{R_{2}}$的阻值；\n（2）电阻$\\mathrm{R_{1}}$在$1\\,\\mathrm{min}$内消耗的电功$\\mathrm{W_{1}}$．",
+  "answerText": "分析 （1）根据串联电路的特点，求R2两端电压，由R=$\\frac{U}{I}$求解；\n（2）由$W=UIt$求电阻$\\mathrm{R_{1}}$消耗的电能，注意单位的换算．\n解答 解：（1）由图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端电压$U_{2}=4\\,\\mathrm{V}$，\n$\\mathrm{R_{1}}$两端电压：$U_{1}=U-U_{2}=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$，\n通过$\\mathrm{R_{1}}$的电流：$I_{1}=\\frac{{U}_{1}}{{R}_{1}}=\\frac{8V}{8Ω}=1\\,\\mathrm{A}$，\n串联电路中电流处处相等：$I_{2}=I_{1}=1\\,\\mathrm{A}$，\n$\\mathrm{R_{2}}$的电阻：$R_{2}=\\frac{{U}_{2}}{{I}_{2}}=\\frac{4V}{1A}=4\\,\\mathrm{\\Omega }$；\n（2）电阻$\\mathrm{R_{1}}$在$1\\,\\mathrm{min}$内消耗的电能：\n$W_{1}=U_{1}I_{1}\\,\\mathrm{t}=8\\,\\mathrm{V}\\times 1\\,\\mathrm{A}\\times 1\\times 60$ $s=480\\,\\mathrm{J}$．\n答：（1）电阻$\\mathrm{R_{2}}$的阻值为$4\\,\\mathrm{\\Omega }$；\n（2）电阻$\\mathrm{R_{1}}$在$1\\,\\mathrm{min}$内消耗的电功为$480\\,\\mathrm{J}$．\n点评 本题考查是串联电路规律的运用，要掌握欧姆定律和电功率的公式，难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201704/168/3f5d488d.png",
+      "local": "images/8a/8abb21ed16e8b5aae6e9150690f40cedcc4f65a9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_637f5c7c290e79cf040b14778c7bcbd1",
+  "textHash": "58484bf627f1bf5dd003",
+  "crawledAt": "2026-12-11T14:06:59.874Z"
+}

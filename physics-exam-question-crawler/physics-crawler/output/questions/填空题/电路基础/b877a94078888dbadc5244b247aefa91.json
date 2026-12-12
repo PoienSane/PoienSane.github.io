@@ -1,0 +1,33 @@
+{
+  "id": "b877a94078888dbadc5244b247aefa91",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示电路中，R0为定值电阻，R1为滑动变阻器．图乙是该滑动变阻器消耗的电功率与电流关系的图象．则该滑动变阻器的最大值是 ________ $\\Omega$，电源电压是 ________ V．</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/5c8a2776/SYS201905120903267475798721_ST/SYS201905120903267475798721_ST.001.png\" width=\"356\" height=\"165\"></p>",
+  "options": [],
+  "answer": "5012",
+  "analysis": "【解析】</p><p>由电路图知道，R0与R1 串联，电压表测R1 两端的电压，电流表测电路中的电流，当滑动变阻器接入电路中的电阻最大时，电路中的电流最小；由图乙知道，电路中的最小电流是$I=0.2\\,\\mathrm{A}$时，R1 的电功率P1 $=2\\,\\mathrm{W}$，由$P=I2$ R知道滑动变阻器的最大阻值是：R1 $=P1/I2=2\\,\\mathrm{W}/(0.2\\,\\mathrm{A})2=50\\,\\mathrm{\\Omega }$；由图象知道，当电路中的电流I′$=0.4\\,\\mathrm{A}$时，R1 的电功率P1′$=3.2\\,\\mathrm{W}$，此时R1 接入电路的电阻是：R1′$=P1$′/(I′$)2=3.2\\,\\mathrm{W}/(0.4\\,\\mathrm{A})2=20\\,\\mathrm{\\Omega }$；又因为串联电路中总电阻等于各分电阻之和，所以，由$I=U/R$知道，电源的电压是：$U=I$′（R0 +R1′）$=0.4\\,\\mathrm{A}\\times$（R0 +$20\\,\\mathrm{\\Omega }$），当电路中的电流$I=0.2\\,\\mathrm{A}$时，电源的电压：$U=I$（R0 +R1 ）$=0.1\\,\\mathrm{A}\\times$（R0 +$50\\,\\mathrm{\\Omega }$），</p><p>由于电源的电压不变，所以，$0.2\\,\\mathrm{A}\\times$（R0 +$20\\,\\mathrm{\\Omega }$）$=0.1\\,\\mathrm{A}\\times$（R0 +$50\\,\\mathrm{\\Omega }$），故R0 $=10\\,\\mathrm{\\Omega }$，电源的电压是：$U=I$（R0 +R1 ）$=0.2\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+50\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示电路中，R0为定值电阻，R1为滑动变阻器．图乙是该滑动变阻器消耗的电功率与电流关系的图象．则该滑动变阻器的最大值是 ________ $\\Omega$，电源电压是 ________ V．\n[图]",
+  "answerText": "5012 【解析】\n由电路图知道，R0与R1 串联，电压表测R1 两端的电压，电流表测电路中的电流，当滑动变阻器接入电路中的电阻最大时，电路中的电流最小；由图乙知道，电路中的最小电流是$I=0.2\\,\\mathrm{A}$时，R1 的电功率P1 $=2\\,\\mathrm{W}$，由$P=I2$ R知道滑动变阻器的最大阻值是：R1 $=P1/I2=2\\,\\mathrm{W}/(0.2\\,\\mathrm{A})2=50\\,\\mathrm{\\Omega }$；由图象知道，当电路中的电流I′$=0.4\\,\\mathrm{A}$时，R1 的电功率P1′$=3.2\\,\\mathrm{W}$，此时R1 接入电路的电阻是：R1′$=P1$′/(I′$)2=3.2\\,\\mathrm{W}/(0.4\\,\\mathrm{A})2=20\\,\\mathrm{\\Omega }$；又因为串联电路中总电阻等于各分电阻之和，所以，由$I=U/R$知道，电源的电压是：$U=I$′（R0 +R1′）$=0.4\\,\\mathrm{A}\\times$（R0 +$20\\,\\mathrm{\\Omega }$），当电路中的电流$I=0.2\\,\\mathrm{A}$时，电源的电压：$U=I$（R0 +R1 ）$=0.1\\,\\mathrm{A}\\times$（R0 +$50\\,\\mathrm{\\Omega }$），\n由于电源的电压不变，所以，$0.2\\,\\mathrm{A}\\times$（R0 +$20\\,\\mathrm{\\Omega }$）$=0.1\\,\\mathrm{A}\\times$（R0 +$50\\,\\mathrm{\\Omega }$），故R0 $=10\\,\\mathrm{\\Omega }$，电源的电压是：$U=I$（R0 +R1 ）$=0.2\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+50\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/5c8a2776/SYS201905120903267475798721_ST/SYS201905120903267475798721_ST.001.png",
+      "local": "images/9a/9a29446c07485a3e4d4381711f0d925360fdc00b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b877a94078888dbadc5244b247aefa91",
+  "textHash": "db89f94d74bf6b534d38",
+  "crawledAt": "2026-12-12T09:07:03.430Z"
+}

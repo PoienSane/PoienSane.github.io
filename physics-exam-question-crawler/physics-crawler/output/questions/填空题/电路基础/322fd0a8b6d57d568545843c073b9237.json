@@ -1,0 +1,33 @@
+{
+  "id": "322fd0a8b6d57d568545843c073b9237",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示的电路中，电流表A2测的是_____的电流，若闭合开关后发现两个电流表的指针摆幅相同（如图乙所示），且此时通过L1的电流大小为$1.6\\,\\mathrm{A}$，则电流表A2的示数为_____A。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/29/06/01b82ffd/SYS202007290606142772790149_ST/SYS202007290606142772790149_ST.001.png\" width=\"442\" height=\"175\"></p>",
+  "options": [],
+  "answer": "L2 0.4",
+  "analysis": "【解析】</p><p>[1]根据图示可知，灯L1与灯L2并联，电流表A1测干路电流I，电流表A2测L2电流I2；</p><p>[2]根据电流表的量程、分度值以及指针的位置，结合并联电路电流特点，当两电流表指针偏转角度相同，电流表A1示数应为电流表A2示数的5倍，即I＝5I2．根据并联电路特点，干路电流I等于通过灯泡L1的电流I1和通过L2的电流I2的和，I＝I1+I2，即：</p><p>5I2＝$1.6\\,\\mathrm{A}+I2$；</p><p>解得I2＝$0.4\\,\\mathrm{A}$，即电流表A2的示数为$0.4\\,\\mathrm{A}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的电路中，电流表A2测的是_____的电流，若闭合开关后发现两个电流表的指针摆幅相同（如图乙所示），且此时通过L1的电流大小为$1.6\\,\\mathrm{A}$，则电流表A2的示数为_____A。\n[图]",
+  "answerText": "L2 0.4 【解析】\n[1]根据图示可知，灯L1与灯L2并联，电流表A1测干路电流I，电流表A2测L2电流I2；\n[2]根据电流表的量程、分度值以及指针的位置，结合并联电路电流特点，当两电流表指针偏转角度相同，电流表A1示数应为电流表A2示数的5倍，即I＝5I2．根据并联电路特点，干路电流I等于通过灯泡L1的电流I1和通过L2的电流I2的和，I＝I1+I2，即：\n5I2＝$1.6\\,\\mathrm{A}+I2$；\n解得I2＝$0.4\\,\\mathrm{A}$，即电流表A2的示数为$0.4\\,\\mathrm{A}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/29/06/01b82ffd/SYS202007290606142772790149_ST/SYS202007290606142772790149_ST.001.png",
+      "local": "images/6a/6acfbed73f0647d6fc8159b20a1e49cae92e84cc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_322fd0a8b6d57d568545843c073b9237",
+  "textHash": "cb91e7478cf3797fd422",
+  "crawledAt": "2026-12-12T09:35:02.536Z"
+}

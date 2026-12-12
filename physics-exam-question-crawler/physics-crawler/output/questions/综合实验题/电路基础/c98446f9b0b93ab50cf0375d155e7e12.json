@@ -1,0 +1,69 @@
+{
+  "id": "c98446f9b0b93ab50cf0375d155e7e12",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江西省南昌市中考物理模拟试卷（二）（解析版）",
+  "year": "2009",
+  "province": "江西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小辉同学测定小灯泡电功率的实验如下：<br>器材：一只额定电压为$2.5\\,\\mathrm{V}$、电阻约$5\\,\\mathrm{\\Omega }$的小灯泡，一个电压为$3.0\\,\\mathrm{V}$的电源，一只量程为$3\\,\\mathrm{V}$的电压表，一个开关，一个滑动变阻器，导线若干．另可供选择的器材：<br>A．量程为$300\\,\\mathrm{mA}$的电流表 B．量程为$O.6\\,\\mathrm{A}$的电流表 C．量程为$3\\,\\mathrm{A}$的电流表<br>①为保证进行比较准确的测量和实验顺利进行，电流表应选______．（填序号）<br>②实验中测得灯泡两端的电压U和通过灯泡的电流I如下表，其中第3次和第6次测量的电流$\\mathrm{I_{3}}$和$\\mathrm{I_{6}}$的数值漏记．<br><table><tbody><tr><td>实验次数</td><td> 1</td><td> 2</td><td> 3</td><td> 4</td><td> 5</td><td> 6</td><td> 7</td></tr><tr><td> $U/V$</td><td> O.80</td><td>1.2O</td><td>1.60</td><td>2．OO</td><td>2.40</td><td>2.50</td><td> 3．OO</td></tr><tr><td> $I/A$</td><td> O.2O</td><td> O.29</td><td> $\\mathrm{I_{3}}$</td><td>O.44</td><td>O.51</td><td> $\\mathrm{I_{6}}$</td><td> O.57</td></tr><tr><td> $P/W$</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>平均功率</td><td colspan=\"7\"></td></tr></tbody></table>③在完整记录了实验数据之后，实验小组的同学对数据进行了进一步的分析，求出了每一次测量状态时小灯泡的电阻值，他们发现了小灯泡的电阻变化有个特点，这个特点是______．<br>④假设所有实验操作都是正确规范的，记录在表中的数据都比较准确，则第3次测量的电流值$\\mathrm{I_{3}}$是下列哪一个值比较合理？______．（填序号）<br>A．$O.33\\,\\mathrm{A}$ B．$O.35\\,\\mathrm{A}$ C．$O.37\\,\\mathrm{A}$ D．$O.40\\,\\mathrm{A}$<br>⑤第6次测量时电流表指针位置如图所示，小灯泡的额定电功率是______W．<br>⑥该实验的表格设计不合理的是：______．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）小灯泡的电流在$0.2\\,\\mathrm{A}$至$0.6\\,\\mathrm{A}$之间，根据小灯泡的电流值结合所给器材选择量程合适的电流表．<br>（3）根据表中每组数据计算R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/0.png\">，求出R值，分析数据可发现小灯泡电阻变化的特点．<br>（4）小灯泡的电阻值随所加电压的增加而逐渐变大，电压为$1.60\\,\\mathrm{V}$时的电阻值比电压为$1.20\\,\\mathrm{V}$时的电阻值大，比电压为$2.00\\,\\mathrm{V}$时小，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/1.png\">经过计算，作出选择．<br>（5）由图读出电流值I，然后由公式$P=UI$可求出小灯泡的额定功率．<br>（6）小灯的功率随电压值U的变化而变化，在不同电压下功率不同，求小灯泡的平均功率没有意义．<br><em>解答：</em>解：（1）小灯泡的电流在$0.2\\,\\mathrm{A}$至$0.6\\,\\mathrm{A}$之间，选量程为$0.6\\,\\mathrm{A}$的电流表比较合适，故选B．<br>（3）根据表中数据用公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/2.png\">计算后发现，随电压U的增大，小灯泡电阻R不断增大．故小灯泡的电阻变化特点是：电阻随电压增大而增大．<br>（4）由公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/3.png\">，计算可得：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/5.png\">$\\approx 4.14\\,\\mathrm{\\Omega }$，$R_{4}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/7.png\">$\\approx 4.55\\,\\mathrm{\\Omega }$，由于小灯泡电阻随电压增大而增大，当电压为$1.60\\,\\mathrm{V}$时，电阻在$4.14\\,\\mathrm{\\Omega }$与$4.55\\,\\mathrm{\\Omega }$间，阻值约为$4.3\\,\\mathrm{\\Omega }$，则电流$I_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/8.png\">$=0.372\\,\\mathrm{A}$，故电流值为$0.37\\,\\mathrm{A}$，选C较合理．<br>（5）由图示电流表表盘可读出$I_{6}=0.52\\,\\mathrm{A}$，小灯泡的额定功率$P=U_{6}I_{6}=2.50\\,\\mathrm{V}\\times 0.52\\,\\mathrm{A}=1.3\\,\\mathrm{W}$．<br>（6）小灯泡的功率P随电压值U的变化而变化，在不同电压U下小灯泡的功率P不同，求不同电压下不同功率的平均值没有意义．所以实验的表格设计不合理的是：平均功率的计算．<br>故答案为：①B；③电阻随电压增大而增大；④C；⑤1.3；⑥平均功率的计算．<br><em>点评：</em>本题考查了：实验器材的选择、欧姆定律的应用、电流表的读数、分析总结实验规律、求功率等知识点，考查的知识点较多，要求学生有较强的能力，试题难度较大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小辉同学测定小灯泡电功率的实验如下：\n器材：一只额定电压为$2.5\\,\\mathrm{V}$、电阻约$5\\,\\mathrm{\\Omega }$的小灯泡，一个电压为$3.0\\,\\mathrm{V}$的电源，一只量程为$3\\,\\mathrm{V}$的电压表，一个开关，一个滑动变阻器，导线若干．另可供选择的器材：\nA．量程为$300\\,\\mathrm{mA}$的电流表 B．量程为$O.6\\,\\mathrm{A}$的电流表 C．量程为$3\\,\\mathrm{A}$的电流表\n①为保证进行比较准确的测量和实验顺利进行，电流表应选______．（填序号）\n②实验中测得灯泡两端的电压U和通过灯泡的电流I如下表，其中第3次和第6次测量的电流$\\mathrm{I_{3}}$和$\\mathrm{I_{6}}$的数值漏记．\n实验次数 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | \n $U/V$ | O.80 | 1.2O | 1.60 | 2．OO | 2.40 | 2.50 | 3．OO | \n $I/A$ | O.2O | O.29 | $\\mathrm{I_{3}}$ | O.44 | O.51 | $\\mathrm{I_{6}}$ | O.57 | \n $P/W$ | | | | | | | | \n平均功率 | | \n③在完整记录了实验数据之后，实验小组的同学对数据进行了进一步的分析，求出了每一次测量状态时小灯泡的电阻值，他们发现了小灯泡的电阻变化有个特点，这个特点是______．\n④假设所有实验操作都是正确规范的，记录在表中的数据都比较准确，则第3次测量的电流值$\\mathrm{I_{3}}$是下列哪一个值比较合理？______．（填序号）\nA．$O.33\\,\\mathrm{A}$ B．$O.35\\,\\mathrm{A}$ C．$O.37\\,\\mathrm{A}$ D．$O.40\\,\\mathrm{A}$\n⑤第6次测量时电流表指针位置如图所示，小灯泡的额定电功率是______W．\n⑥该实验的表格设计不合理的是：______．\n[图]",
+  "answerText": "分析：（1）小灯泡的电流在$0.2\\,\\mathrm{A}$至$0.6\\,\\mathrm{A}$之间，根据小灯泡的电流值结合所给器材选择量程合适的电流表．\n（3）根据表中每组数据计算R=[图]，求出R值，分析数据可发现小灯泡电阻变化的特点．\n（4）小灯泡的电阻值随所加电压的增加而逐渐变大，电压为$1.60\\,\\mathrm{V}$时的电阻值比电压为$1.20\\,\\mathrm{V}$时的电阻值大，比电压为$2.00\\,\\mathrm{V}$时小，根据R=[图]经过计算，作出选择．\n（5）由图读出电流值I，然后由公式$P=UI$可求出小灯泡的额定功率．\n（6）小灯的功率随电压值U的变化而变化，在不同电压下功率不同，求小灯泡的平均功率没有意义．\n解答：解：（1）小灯泡的电流在$0.2\\,\\mathrm{A}$至$0.6\\,\\mathrm{A}$之间，选量程为$0.6\\,\\mathrm{A}$的电流表比较合适，故选B．\n（3）根据表中数据用公式R=[图]计算后发现，随电压U的增大，小灯泡电阻R不断增大．故小灯泡的电阻变化特点是：电阻随电压增大而增大．\n（4）由公式R=[图]，计算可得：$R_{2}=$[图]$=$[图]$\\approx 4.14\\,\\mathrm{\\Omega }$，$R_{4}=$[图]$=$[图]$\\approx 4.55\\,\\mathrm{\\Omega }$，由于小灯泡电阻随电压增大而增大，当电压为$1.60\\,\\mathrm{V}$时，电阻在$4.14\\,\\mathrm{\\Omega }$与$4.55\\,\\mathrm{\\Omega }$间，阻值约为$4.3\\,\\mathrm{\\Omega }$，则电流$I_{3}=$[图]$=0.372\\,\\mathrm{A}$，故电流值为$0.37\\,\\mathrm{A}$，选C较合理．\n（5）由图示电流表表盘可读出$I_{6}=0.52\\,\\mathrm{A}$，小灯泡的额定功率$P=U_{6}I_{6}=2.50\\,\\mathrm{V}\\times 0.52\\,\\mathrm{A}=1.3\\,\\mathrm{W}$．\n（6）小灯泡的功率P随电压值U的变化而变化，在不同电压U下小灯泡的功率P不同，求不同电压下不同功率的平均值没有意义．所以实验的表格设计不合理的是：平均功率的计算．\n故答案为：①B；③电阻随电压增大而增大；④C；⑤1.3；⑥平均功率的计算．\n点评：本题考查了：实验器材的选择、欧姆定律的应用、电流表的读数、分析总结实验规律、求功率等知识点，考查的知识点较多，要求学生有较强的能力，试题难度较大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_ST/images0.png",
+      "local": "images/44/44c59ffe99d91dc5cab294c051cb568d7645e7de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/0.png",
+      "local": "images/a4/a43b21963e3c29f4715d03a700447818284cc596.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/1.png",
+      "local": "images/87/874528a0dadc1b58fd81a04276145810feb273ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/2.png",
+      "local": "images/f3/f3e3f99ff08fd9045527d44e1a1c802065b8f89d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/3.png",
+      "local": "images/68/687ae106cab34187e96112f4c86a6b5cc5247fb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/4.png",
+      "local": "images/cd/cd042a299187d975f0e0efe7ef7fd1da4ea4cb4f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/5.png",
+      "local": "images/92/9257a6dcf7e1222c9a1414203df0c4aac12fd399.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/6.png",
+      "local": "images/b0/b0e1ccf67b366286148ee6b6cdde354576305d85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/7.png",
+      "local": "images/ad/ad6ce6abb2eec66b9115618beedbaa7a3b22dbe9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122877596978/SYS201310240912287759697025_DA/8.png",
+      "local": "images/6e/6e53f7481671d5321d6cb9a87a8dda517345930d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c98446f9b0b93ab50cf0375d155e7e12",
+  "textHash": "c91156ada3ceb580df7f",
+  "crawledAt": "2026-12-12T08:42:42.087Z"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "7807fd11214caf94af24a7524712d390",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bfb362158.png\">如图所示，电源电压恒定，已知$\\mathrm{R_{1}}$：$R_{2}=2$：1．当开关S闭合时，电流表$\\mathrm{A_{1}}$与$\\mathrm{A_{2}}$的读数之比为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "1：3"
+    },
+    {
+      "label": "B",
+      "html": "3：1"
+    },
+    {
+      "label": "C",
+      "html": "2：3"
+    },
+    {
+      "label": "D",
+      "html": "3：2"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：由电路图可知，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测量通过$\\mathrm{R_{2}}$的电流，电流表$\\mathrm{A_{2}}$测量干路电流；利用欧姆定律和并联电路的电流关系求出两电流表的示数之比．<br>解答：∵电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，<br>∴$U_{1}=U_{2}=U$，I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/19371.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/134420.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">，<br>∵$I=I_{1}+I_{2}$，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/312746.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207945.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/228466.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168.png\">，<br>即电流表$\\mathrm{A_{1}}$与$\\mathrm{A_{2}}$读数之比为2：3．<br>故选C．<br>点评：本题考查了学生对欧姆定律、并联电路的电流和电压特点的掌握和运用，分析电路图确认两电阻的连接方式和两个电流表的测量对象是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压恒定，已知$\\mathrm{R_{1}}$：$R_{2}=2$：1．当开关S闭合时，电流表$\\mathrm{A_{1}}$与$\\mathrm{A_{2}}$的读数之比为",
+  "answerText": "C 分析：由电路图可知，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测量通过$\\mathrm{R_{2}}$的电流，电流表$\\mathrm{A_{2}}$测量干路电流；利用欧姆定律和并联电路的电流关系求出两电流表的示数之比．\n解答：∵电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，\n∴$U_{1}=U_{2}=U$，I=[图]，\n∴[图]$=$[图]$=$[图]，\n∵$I=I_{1}+I_{2}$，\n∴[图]$=$[图]$=$[图]$=$[图]，\n即电流表$\\mathrm{A_{1}}$与$\\mathrm{A_{2}}$读数之比为2：3．\n故选C．\n点评：本题考查了学生对欧姆定律、并联电路的电流和电压特点的掌握和运用，分析电路图确认两电阻的连接方式和两个电流表的测量对象是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bfb362158.png",
+      "local": "images/fd/fd56dcd22edece1537e46be3d9d17d4c5d644e64.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19371.png",
+      "local": "images/99/99433701452cdfd9a28822de13f82d864c0d493c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134420.png",
+      "local": "images/0d/0d47b35bf046d8a1f6458b23064eff9b5a9de3e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/312746.png",
+      "local": "images/b3/b3b58ad38635ff860bc3180a9b211b62c4df8d61.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207945.png",
+      "local": "images/c2/c222aceafd349e28bf150bc482ef9be411c90ec4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228466.png",
+      "local": "images/fb/fb3606e1d0907ee2beac8565fab4fcc1fd324916.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168.png",
+      "local": "images/9a/9a82013086c9ad9f36e605f4bb617baefe02fba8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7807fd11214caf94af24a7524712d390",
+  "textHash": "dd91d7a1738158348823",
+  "crawledAt": "2026-12-12T08:48:40.380Z"
+}

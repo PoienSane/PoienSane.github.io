@@ -1,0 +1,33 @@
+{
+  "id": "cffb893c9c6982af0ae01c8035a3735e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>【江苏省无锡市丁蜀学区2017届九年级上学期第三次月考】两只定值电阻，甲标有“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，乙标有“$15\\,\\mathrm{\\Omega }$ $0.6\\,\\mathrm{A}$”，把它们串联起来接入电路，电路两端允许加的最高电压是 （ ）</p></strong><p>A．$10\\,\\mathrm{V}$ B．$15\\,\\mathrm{V}$ C．$19\\,\\mathrm{V}$ D．$25\\,\\mathrm{V}$</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>串联电路处处电流相等，为了不损坏电阻，比较两电阻允许通过的最大电流，选其中较小的电流，然后根据电阻的串联特点和欧姆定律求出该串联电路两端允许加的最高电压．两定值电阻串联起来时，因串联电路中各处的电流相等，所以，为了让每一个电阻都工作，电路中允许通过的最大电流$I=I2=0.6\\,\\mathrm{A}$，因串联电路中总电阻等于各分电阻之和，所以，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402515769483906_DA/SYS201712301402515769483906_DA.001.png\" width=\"44\" height=\"41\">可得，该串联电路两端允许加的最高电压：$U=I$（R1+R2）$=0.6\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }$）$=15\\,\\mathrm{V}$．故选B．</p>",
+  "answerIsImage": false,
+  "stemText": "【江苏省无锡市丁蜀学区2017届九年级上学期第三次月考】两只定值电阻，甲标有“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，乙标有“$15\\,\\mathrm{\\Omega }$ $0.6\\,\\mathrm{A}$”，把它们串联起来接入电路，电路两端允许加的最高电压是 （ ）\nA．$10\\,\\mathrm{V}$ B．$15\\,\\mathrm{V}$ C．$19\\,\\mathrm{V}$ D．$25\\,\\mathrm{V}$",
+  "answerText": "B 【解析】\n串联电路处处电流相等，为了不损坏电阻，比较两电阻允许通过的最大电流，选其中较小的电流，然后根据电阻的串联特点和欧姆定律求出该串联电路两端允许加的最高电压．两定值电阻串联起来时，因串联电路中各处的电流相等，所以，为了让每一个电阻都工作，电路中允许通过的最大电流$I=I2=0.6\\,\\mathrm{A}$，因串联电路中总电阻等于各分电阻之和，所以，由[图]可得，该串联电路两端允许加的最高电压：$U=I$（R1+R2）$=0.6\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }$）$=15\\,\\mathrm{V}$．故选B．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402515769483906_DA/SYS201712301402515769483906_DA.001.png",
+      "local": "images/cd/cd45443deb7dd5492b51a92836454608adece8bd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cffb893c9c6982af0ae01c8035a3735e",
+  "textHash": "b13e654f0678481ea24e",
+  "crawledAt": "2026-12-12T08:53:40.850Z"
+}

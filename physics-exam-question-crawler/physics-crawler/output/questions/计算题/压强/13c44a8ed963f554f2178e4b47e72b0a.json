@@ -1,0 +1,45 @@
+{
+  "id": "13c44a8ed963f554f2178e4b47e72b0a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有水的平底桶放在水平地面上，水和桶的总质量是31.5 kg，桶的底面积是$750\\,\\mathrm{cm^{2}}$，水深$40\\,\\mathrm{cm}$，求：<br>（1）桶对地面的压强多大？<br>（2）若手向上提水桶的力为295牛，则此时桶对地面的压力、压强和水对桶底的压强分别为多大？（g取$10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "解：（1）桶对地面的压力$F=G=mg=31.5\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=315\\,\\mathrm{N}$，<br>桶对地面的压强P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/325166.png\">$=4.2\\times 10^{3}\\,\\mathrm{Pa}$．<br>答：桶对地面的压强为$4.2\\times 10^{3}\\,\\mathrm{Pa}$．<br>（2）此时桶对地面的压力$F_{1}=G-F_{\\text{拉}}=315\\,\\mathrm{N}-295\\,\\mathrm{N}=20\\,\\mathrm{N}$，<br>此时桶对地面的压强$P_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/308595.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/325167.png\">$=266.67\\,\\mathrm{Pa}$，<br>水对桶底的压强$P_{\\text{底}}=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.4\\,\\mathrm{m}=4\\times 10^{3}\\,\\mathrm{Pa}$．<br>答：此时桶对地面的压力、压强和水对桶底的压强分别为$20\\,\\mathrm{N}$、$266.67\\,\\mathrm{Pa}$、$4\\times 10^{3}\\,\\mathrm{Pa}$．<br>分析：（1）在水平面上压力等于物体自身的重力，根据公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">可求桶对地面的压强．<br>（2）重力减去向上的拉力等于此时桶对地面的压力，根据公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">可求此时桶对地面的压强，利用公式$P=\\rho gh$可求水对桶底的压强．<br>点评：本题考查重力、压力、压强的计算，关键是公式减去变形的灵活运用，要知道在水平面上压力等于物体自身的重力，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有水的平底桶放在水平地面上，水和桶的总质量是31.5 kg，桶的底面积是$750\\,\\mathrm{cm^{2}}$，水深$40\\,\\mathrm{cm}$，求：\n（1）桶对地面的压强多大？\n（2）若手向上提水桶的力为295牛，则此时桶对地面的压力、压强和水对桶底的压强分别为多大？（g取$10\\,\\mathrm{N/kg}$）",
+  "answerText": "解：（1）桶对地面的压力$F=G=mg=31.5\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=315\\,\\mathrm{N}$，\n桶对地面的压强P=[图]$=$[图]$=4.2\\times 10^{3}\\,\\mathrm{Pa}$．\n答：桶对地面的压强为$4.2\\times 10^{3}\\,\\mathrm{Pa}$．\n（2）此时桶对地面的压力$F_{1}=G-F_{\\text{拉}}=315\\,\\mathrm{N}-295\\,\\mathrm{N}=20\\,\\mathrm{N}$，\n此时桶对地面的压强$P_{1}=$[图]$=$[图]$=266.67\\,\\mathrm{Pa}$，\n水对桶底的压强$P_{\\text{底}}=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.4\\,\\mathrm{m}=4\\times 10^{3}\\,\\mathrm{Pa}$．\n答：此时桶对地面的压力、压强和水对桶底的压强分别为$20\\,\\mathrm{N}$、$266.67\\,\\mathrm{Pa}$、$4\\times 10^{3}\\,\\mathrm{Pa}$．\n分析：（1）在水平面上压力等于物体自身的重力，根据公式P=[图]可求桶对地面的压强．\n（2）重力减去向上的拉力等于此时桶对地面的压力，根据公式P=[图]可求此时桶对地面的压强，利用公式$P=\\rho gh$可求水对桶底的压强．\n点评：本题考查重力、压力、压强的计算，关键是公式减去变形的灵活运用，要知道在水平面上压力等于物体自身的重力，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/325166.png",
+      "local": "images/b2/b2899368cbeae55cc5664504f546b003a15f4558.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/308595.png",
+      "local": "images/a0/a049ac1fa32c8d4132dd62f3f4aabf3ab3bad190.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/325167.png",
+      "local": "images/0f/0ff7df3adf49a470e7d1ec91ab7d1fe3b3ccdf5c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_13c44a8ed963f554f2178e4b47e72b0a",
+  "textHash": "dd2ab4859c91f8a22491",
+  "crawledAt": "2026-12-12T09:57:27.000Z"
+}

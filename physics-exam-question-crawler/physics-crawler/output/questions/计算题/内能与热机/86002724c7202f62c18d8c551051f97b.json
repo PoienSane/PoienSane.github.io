@@ -1,0 +1,53 @@
+{
+  "id": "86002724c7202f62c18d8c551051f97b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>液化气炉是人们目前比较普遍使用的炉具，而电磁炉则是新一代的智能炉具．为了比较它们的耗能费用，小华同学进行了调查，搜集到如下两组数据．若小华家每天所需热量相当于把$30\\,\\mathrm{kg}$的水从$15^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．通过计算，你认为使用哪种炉具较经济？（水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）） </p></strong><table><tbody><tr><td colspan=\"2\"><p>液化气炉（用气）</p></td><td colspan=\"2\"><p>电磁炉（用电）</p></td></tr><tr><td><p>热效率</p></td><td><p>50%</p></td><td><p>热效率</p></td><td><p>90%</p></td></tr><tr><td><p>液化气每瓶净重</p></td><td><p>$15\\,\\mathrm{kg}$</p></td><td><p>额定电压</p></td><td><p>$220\\,\\mathrm{V}$</p></td></tr><tr><td><p>液化气热值</p></td><td><p>$3.54\\times 107\\,\\mathrm{J/kg}$</p></td><td><p>额定功率</p></td><td><p>$800\\,\\mathrm{W}$</p></td></tr><tr><td><p>当地液化气价格</p></td><td><p>70元/瓶</p></td><td><p>当地市电价格</p></td><td><p>0.5元/kWh</p></td></tr></tbody></table>",
+  "options": [],
+  "answer": "解：水吸收的热量： $Q_{\\text{水吸}}=cm\\Delta t$<br>$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 30\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$15^\\circ\\mathrm{C}$）$=1.071\\times 107\\,\\mathrm{J}$，<br>若用液化气，液化气完全燃烧放出的热量：<br>$Q_{\\text{放}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.001.png\" width=\"39\" height=\"45\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.002.png\" width=\"84\" height=\"44\"> $=2.142\\times 107\\,\\mathrm{J}$，<br>由$Q_{\\text{放}}=mq$得需要液化气质量：<br>m= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.003.png\" width=\"29\" height=\"45\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.004.png\" width=\"105\" height=\"47\"> $\\approx 0.6\\,\\mathrm{kg}$，<br>使用液化气费用：$0.6\\,\\mathrm{kg}\\times 70$元$/15\\,\\mathrm{kg}=2.8$元；<br>若用电磁炉，消耗的电能：<br>W= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.005.png\" width=\"39\" height=\"45\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.006.png\" width=\"84\" height=\"44\"> $=1.19\\times 107\\,\\mathrm{J}\\approx 3.31kWh$，<br>需要电费：3.31度$\\times 0.5$元$/kWh=1.655$元，<br>可见，使用电磁炉费用更低，更经济．<br>答：通过计算得出使用电磁炉费用更低，更经济．",
+  "analysis": "【解析】知道水的质量、比热容、初温和末温，利用$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量．若用液化气，利用效率公式求出液化气完全燃烧放出的热量，又知道液化气的热值，利用$Q_{\\text{放}}=mq$求需要液化气质量，知道液化气价格，可求使用液化气费用；若用电磁炉，利用效率公式求消耗的电能，知道电价，可求需要电费，通过比较得出使用液化气费用低还是使用电磁炉费用低．<br>【考点精析】利用热量的计算和燃料的热值对题目进行判断即可得到答案，需要熟知热量的计算： ① Q吸 $=$ $cm\\Delta t$升$=cm(t-t0)$ （Q吸是吸收热量，单位是焦耳；c 是物体比热，单位是：焦/(千克?$^\\circ\\mathrm{C}$)；m是质量；t0 是初始温度；t 是后来的温度． ）② Q放 $=cm\\Delta t$降$=cm(t0-t)$ ③ Q吸 $=$ Q放；热值（q ）：1千克某种燃料完全燃烧放出的热量，单位是：焦耳/千克．燃料燃烧放出热量计算：Q放 $=qm$；（Q放 是热量，单位是：焦耳；q是燃烧值，单位是：焦/千克；m 是质量，单位是：千克．</p>",
+  "answerIsImage": false,
+  "stemText": "液化气炉是人们目前比较普遍使用的炉具，而电磁炉则是新一代的智能炉具．为了比较它们的耗能费用，小华同学进行了调查，搜集到如下两组数据．若小华家每天所需热量相当于把$30\\,\\mathrm{kg}$的水从$15^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．通过计算，你认为使用哪种炉具较经济？（水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）） \n液化气炉（用气）\n | 电磁炉（用电）\n | \n热效率\n | 50%\n | 热效率\n | 90%\n | \n液化气每瓶净重\n | $15\\,\\mathrm{kg}$\n | 额定电压\n | $220\\,\\mathrm{V}$\n | \n液化气热值\n | $3.54\\times 107\\,\\mathrm{J/kg}$\n | 额定功率\n | $800\\,\\mathrm{W}$\n | \n当地液化气价格\n | 70元/瓶\n | 当地市电价格\n | 0.5元/kWh\n |",
+  "answerText": "解：水吸收的热量： $Q_{\\text{水吸}}=cm\\Delta t$\n$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 30\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$15^\\circ\\mathrm{C}$）$=1.071\\times 107\\,\\mathrm{J}$，\n若用液化气，液化气完全燃烧放出的热量：\n$Q_{\\text{放}}=$ [图] $=$ [图] $=2.142\\times 107\\,\\mathrm{J}$，\n由$Q_{\\text{放}}=mq$得需要液化气质量：\nm= [图] $=$ [图] $\\approx 0.6\\,\\mathrm{kg}$，\n使用液化气费用：$0.6\\,\\mathrm{kg}\\times 70$元$/15\\,\\mathrm{kg}=2.8$元；\n若用电磁炉，消耗的电能：\nW= [图] $=$ [图] $=1.19\\times 107\\,\\mathrm{J}\\approx 3.31kWh$，\n需要电费：3.31度$\\times 0.5$元$/kWh=1.655$元，\n可见，使用电磁炉费用更低，更经济．\n答：通过计算得出使用电磁炉费用更低，更经济． 【解析】知道水的质量、比热容、初温和末温，利用$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量．若用液化气，利用效率公式求出液化气完全燃烧放出的热量，又知道液化气的热值，利用$Q_{\\text{放}}=mq$求需要液化气质量，知道液化气价格，可求使用液化气费用；若用电磁炉，利用效率公式求消耗的电能，知道电价，可求需要电费，通过比较得出使用液化气费用低还是使用电磁炉费用低．\n【考点精析】利用热量的计算和燃料的热值对题目进行判断即可得到答案，需要熟知热量的计算： ① Q吸 $=$ $cm\\Delta t$升$=cm(t-t0)$ （Q吸是吸收热量，单位是焦耳；c 是物体比热，单位是：焦/(千克?$^\\circ\\mathrm{C}$)；m是质量；t0 是初始温度；t 是后来的温度． ）② Q放 $=cm\\Delta t$降$=cm(t0-t)$ ③ Q吸 $=$ Q放；热值（q ）：1千克某种燃料完全燃烧放出的热量，单位是：焦耳/千克．燃料燃烧放出热量计算：Q放 $=qm$；（Q放 是热量，单位是：焦耳；q是燃烧值，单位是：焦/千克；m 是质量，单位是：千克．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.001.png",
+      "local": "images/0e/0e162990737517bd36d78b2fcf939fbb2a35cd4d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.002.png",
+      "local": "images/9d/9d67c60bbd6401688f60b96a6232659a289090a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.003.png",
+      "local": "images/de/de5b54d7b0fc794b4e8d06a1e893d3076d72e186.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.004.png",
+      "local": "images/3d/3d5c6e98f0656275a23145fa7684bc9dbd117619.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.005.png",
+      "local": "images/03/037214cc954443b36b96990534c5eceb179dd7a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254344096550082_DA/SYS201708151254344096550082_DA.006.png",
+      "local": "images/df/dfb01e8cc810167223b6a35717e38ed2e324d09c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_86002724c7202f62c18d8c551051f97b",
+  "textHash": "ce78a103b6409364460c",
+  "crawledAt": "2026-12-12T09:37:38.738Z"
+}

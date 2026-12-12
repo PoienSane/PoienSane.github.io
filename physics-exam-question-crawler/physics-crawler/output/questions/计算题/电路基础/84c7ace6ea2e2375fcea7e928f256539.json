@@ -1,0 +1,33 @@
+{
+  "id": "84c7ace6ea2e2375fcea7e928f256539",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b52164002.png\">如图所示，电源电压不变，电阻$\\mathrm{R_{1}}$为$30\\,\\mathrm{\\Omega }$，电流表示数为$0.2\\,\\mathrm{A}$．闭合开关后，电流表示数变为$0.5\\,\\mathrm{A}$．求：<br>（1）电源电压；<br>（2）电阻$\\mathrm{R_{2}}$的电功率．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）$U=U_{2}=U_{1}=I_{1}R_{1}=0.2\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$．<br>答：电源电压为$6\\,\\mathrm{V}$．<br>（2）$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，<br>$P_{2}=U_{2}I_{2}=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$．<br>答：电阻$\\mathrm{R_{2}}$的电功率为$1.8\\,\\mathrm{W}$．<br>分析：（1）从图可知，S断开时，电路中只有$\\mathrm{R_{1}}$，已知电阻和电流，可利用公式$U_{1}=I_{1}R_{1}$计算电压．<br>（2）闭合开关后，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，可利用公式$I_{2}=I-I_{1}$计算电流，再利用公式$P_{2}=U_{2}I_{2}$计算电功率．<br>点评：本题考查的知识点是对电路状态的判断，以及根据并联电路的特点结合欧姆定律来计算电压和电流，并可以根据题意选择合适的计算电功率的公式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压不变，电阻$\\mathrm{R_{1}}$为$30\\,\\mathrm{\\Omega }$，电流表示数为$0.2\\,\\mathrm{A}$．闭合开关后，电流表示数变为$0.5\\,\\mathrm{A}$．求：\n（1）电源电压；\n（2）电阻$\\mathrm{R_{2}}$的电功率．",
+  "answerText": "解：（1）$U=U_{2}=U_{1}=I_{1}R_{1}=0.2\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$．\n答：电源电压为$6\\,\\mathrm{V}$．\n（2）$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，\n$P_{2}=U_{2}I_{2}=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$．\n答：电阻$\\mathrm{R_{2}}$的电功率为$1.8\\,\\mathrm{W}$．\n分析：（1）从图可知，S断开时，电路中只有$\\mathrm{R_{1}}$，已知电阻和电流，可利用公式$U_{1}=I_{1}R_{1}$计算电压．\n（2）闭合开关后，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，可利用公式$I_{2}=I-I_{1}$计算电流，再利用公式$P_{2}=U_{2}I_{2}$计算电功率．\n点评：本题考查的知识点是对电路状态的判断，以及根据并联电路的特点结合欧姆定律来计算电压和电流，并可以根据题意选择合适的计算电功率的公式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b52164002.png",
+      "local": "images/94/942764bedba68b2d41026bcfa072e0c15dea6e94.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_84c7ace6ea2e2375fcea7e928f256539",
+  "textHash": "44507c88c77f618a4bd8",
+  "crawledAt": "2026-12-12T09:08:41.405Z"
+}

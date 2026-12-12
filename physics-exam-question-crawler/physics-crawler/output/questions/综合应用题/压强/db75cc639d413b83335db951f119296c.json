@@ -1,0 +1,61 @@
+{
+  "id": "db75cc639d413b83335db951f119296c",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b58268ad7.png\">如图所示，边长分别为0.2米和0.3米的实心正方体A、B放置在水平地面上，物体A的密度为$2\\times 10^{3}$千克/米$^{3}$，物体B的质量为13.5千克．求：<br>（1）物体A对水平地面的压强．<br>（2）物体B的密度．<br>（3）在保持物体A、B原有放置方式的情况下，为了使A、B对地面的压强相等，甲同学的方案是：在两个正方体上方均放置一个重力为G的物体，乙同学的方案是：在两个正方体上方沿水平方向截取相同高度$\\Delta h$．①你认为________同学的方案是可行的．②确定方案后，请计算该方案下所放置的物体重力G或截取的相同高度$\\Delta h$．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）∵正方体对水平地面的压强p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168655.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168656.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/210524.png\">$=\\rho gL$，<br>∴物体A对水平地面的压强：<br>$p_{A}=\\rho _{A}gL_{A}=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=3920\\,\\mathrm{Pa}$；<br>（2）物体B的密度：<br>$\\rho _{B}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/226472.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/386125.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/386126.png\">$=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）物体B对水平地面的压强：<br>$p_{B}=\\rho _{B}gL_{B}=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.3\\,\\mathrm{m}=1470\\,\\mathrm{Pa}$＜$p_{A}$，<br>∵两个正方体上方均放置一个重力为G的物体时，增加的压力相等，且$S_{A}$＜$S_{B}$，<br>∴物体A对水平地面的压强还是大于物体B对水平地面的压强，故甲方案不可行，即乙方案可行；<br>∵$p_{A}$′$=p_{B}$′<br>∴$\\rho _{A}\\,\\mathrm{g}$（$L_{A}-\\Delta h$）$=\\rho _{B}\\,\\mathrm{g}$（$L_{B}-\\Delta h$），<br>$2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times$（$0.2\\,\\mathrm{m}-\\Delta h$）$=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times$（$0.3\\,\\mathrm{m}-\\Delta h$）<br>解得：$\\Delta h\\approx 0.17\\,\\mathrm{m}$．<br>答：（1）物体A对水平地面的压强为$3920\\,\\mathrm{Pa}$；<br>（2）物体B的密度为$0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）乙；截取的相同高度$\\Delta h$约为$0.17\\,\\mathrm{m}$．<br>分析：（1）正方体对水平地面的压强p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168655.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168656.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/210524.png\">$=\\rho gL$，据此求出物体A对水平地面的压强；<br>（2）先求出物体B的体积，根据密度公式求出物体B的密度；<br>（3）求出物体B对水平地面的压强可知小于物体A的压强，两个正方体上方均放置一个重力为G的物体时，增加的压力相等，物体A的受力面积小于物体B的受力面积，A增大的压强大于B增大的压强，故甲方案不可行，再根据$p=\\rho gL$表述出剩余部分的压强即可得出答案．<br>点评：本题考查了压强和密度的计算，关键是根据压力的变化和受力面积之间的关系判断出甲方案不可行，要注意规则均匀物体（如正方体、圆柱体）对水平面的压强可以利用$p=\\rho gh$进行计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，边长分别为0.2米和0.3米的实心正方体A、B放置在水平地面上，物体A的密度为$2\\times 10^{3}$千克/米$^{3}$，物体B的质量为13.5千克．求：\n（1）物体A对水平地面的压强．\n（2）物体B的密度．\n（3）在保持物体A、B原有放置方式的情况下，为了使A、B对地面的压强相等，甲同学的方案是：在两个正方体上方均放置一个重力为G的物体，乙同学的方案是：在两个正方体上方沿水平方向截取相同高度$\\Delta h$．①你认为________同学的方案是可行的．②确定方案后，请计算该方案下所放置的物体重力G或截取的相同高度$\\Delta h$．",
+  "answerText": "解：（1）∵正方体对水平地面的压强p=[图]$=$[图]$=$[图]$=$[图]$=\\rho gL$，\n∴物体A对水平地面的压强：\n$p_{A}=\\rho _{A}gL_{A}=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=3920\\,\\mathrm{Pa}$；\n（2）物体B的密度：\n$\\rho _{B}=$[图]$=$[图]$=$[图]$=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）物体B对水平地面的压强：\n$p_{B}=\\rho _{B}gL_{B}=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.3\\,\\mathrm{m}=1470\\,\\mathrm{Pa}$＜$p_{A}$，\n∵两个正方体上方均放置一个重力为G的物体时，增加的压力相等，且$S_{A}$＜$S_{B}$，\n∴物体A对水平地面的压强还是大于物体B对水平地面的压强，故甲方案不可行，即乙方案可行；\n∵$p_{A}$′$=p_{B}$′\n∴$\\rho _{A}\\,\\mathrm{g}$（$L_{A}-\\Delta h$）$=\\rho _{B}\\,\\mathrm{g}$（$L_{B}-\\Delta h$），\n$2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times$（$0.2\\,\\mathrm{m}-\\Delta h$）$=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times$（$0.3\\,\\mathrm{m}-\\Delta h$）\n解得：$\\Delta h\\approx 0.17\\,\\mathrm{m}$．\n答：（1）物体A对水平地面的压强为$3920\\,\\mathrm{Pa}$；\n（2）物体B的密度为$0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）乙；截取的相同高度$\\Delta h$约为$0.17\\,\\mathrm{m}$．\n分析：（1）正方体对水平地面的压强p=[图]$=$[图]$=$[图]$=$[图]$=\\rho gL$，据此求出物体A对水平地面的压强；\n（2）先求出物体B的体积，根据密度公式求出物体B的密度；\n（3）求出物体B对水平地面的压强可知小于物体A的压强，两个正方体上方均放置一个重力为G的物体时，增加的压力相等，物体A的受力面积小于物体B的受力面积，A增大的压强大于B增大的压强，故甲方案不可行，再根据$p=\\rho gL$表述出剩余部分的压强即可得出答案．\n点评：本题考查了压强和密度的计算，关键是根据压力的变化和受力面积之间的关系判断出甲方案不可行，要注意规则均匀物体（如正方体、圆柱体）对水平面的压强可以利用$p=\\rho gh$进行计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b58268ad7.png",
+      "local": "images/c2/c291f6864fc5db471ccc9220686e20597dd6dbb1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168655.png",
+      "local": "images/54/5414d0c658cdc7e1a981270359dff3f16e80efc4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168656.png",
+      "local": "images/64/645e47879d3daa3a1d7c958953bdfdb4b828c176.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/210524.png",
+      "local": "images/53/53e48305b844fb595104c75819de60ee3f95327b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/226472.png",
+      "local": "images/11/111ac581257ce9a589e30bd4d7b2af0da2f5662b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/386125.png",
+      "local": "images/14/14dc33a183d8cc2b4f59de79a756390ef91f5150.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/386126.png",
+      "local": "images/f6/f6598db1f4d64549e87fa98abc7b244151545e81.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_db75cc639d413b83335db951f119296c",
+  "textHash": "e0ecbee7868147900b1d",
+  "crawledAt": "2026-12-12T09:55:51.398Z"
+}

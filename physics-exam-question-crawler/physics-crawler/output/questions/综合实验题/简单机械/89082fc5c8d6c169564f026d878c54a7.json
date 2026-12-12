@@ -1,0 +1,41 @@
+{
+  "id": "89082fc5c8d6c169564f026d878c54a7",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/103/395d8194.png\">（2009?松北区二模）下表是某实验小组在探究“滑轮组机械效率与物重关系”的实验中所记录的数据：<br> <table> <tbody> <tr> <td><br>试验次数</td> <td><br>钩码重$G/N$</td> <td>钩码上升高度$h/m$</td> <td>拉力$F/N$</td> <td>绳端移动距离$s/m$</td> <td>机械效率$\\eta$</td></tr> <tr> <td><br>1</td> <td><br>1</td> <td><br>0.1</td> <td><br>0.6</td> <td><br>0.3</td> <td>55.6%</td></tr> <tr> <td><br>2</td> <td><br>2</td> <td><br>0.1</td> <td><br>1.0</td> <td><br>0.3</td> <td></td></tr> <tr> <td><br>3</td> <td><br>3</td> <td><br>0.1</td> <td><br>1.2</td> <td><br>0.3</td> <td></td></tr></tbody></table>（1）请你根据表中数据在图甲中用笔画线代替绳子组装滑轮组．<br>（2）计算出后两次滑轮组的机械效率，并填入表格中．<br>（3）分析实验数据可得出的结论为同一滑轮组，所提升的物重越重，机械效率越高同一滑轮组，所提升的物重越重，机械效率越高．<br>（4）小组还想探究“滑轮组机械效率与绳子的绕法是否有关”，请你对比甲的绕法在图乙中画出能够探究出此问题的滑轮组绕法及挂上相应的物重．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据绳端移动距离s与物体上升高度h之间的关系，判断出承担物重的绳子段数，缠绕滑轮组；<br>（2）根据$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$\\times 100\\%$计算出机械效率填入表格中；<br>（3）分析表格中的机械效率及钩码重的变化，得出滑轮组机械效率与被提升物体重力之间的关系；<br>（4）分别从动滑轮和定滑轮开始绕线，并且提升相同的重物．</p><p><em>解答：</em>解：（1）由表格中数据知，$s=3\\,\\mathrm{h}$，可知滑轮组由3段绳子承担物重，所以应从动滑轮绕起，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/15/8e213946.png\"><br>（2）$\\eta _{2}=$<table><tbody><tr><td>$G2\\,\\mathrm{h}2$</td></tr><tr><td>$F2\\,\\mathrm{s}2$</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$2\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}$</td></tr><tr><td>$1\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}$</td></tr></tbody></table>$\\times 100\\%=66.7\\%$；<br>$\\eta _{3}=$<table><tbody><tr><td>$G3\\,\\mathrm{h}3$</td></tr><tr><td>$F3\\,\\mathrm{s}3$</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$3\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}$</td></tr><tr><td>$1.2\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}$</td></tr></tbody></table>$\\times 100\\%=83.3\\%$；<br>（3）由实验中数据知，使用同一滑轮组，被提升的钩码越重，滑轮组的机械效率越高；<br>（4）想探究“滑轮组机械效率与绳子的绕法是否有关”，应改变滑轮组的绕线，但被提升物体的重力相同，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/15/83c4cd20.png\">．<br>故答案为：（1）见上图；（2）66.7%；83.3%；（3）同一滑轮组，所提升的物重越重，机械效率越高；（4）见上图．</p><p><em>点评：</em>此题是探究“滑轮组机械效率与物重关系”的实验，考查了滑轮组的绕线、机械效率的计算及对实验数据的分析，得出了影响滑轮组机械效率的因素之一，被提升的物体重力，滑轮组的机械效率还与动滑轮的重力有关．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2009?松北区二模）下表是某实验小组在探究“滑轮组机械效率与物重关系”的实验中所记录的数据：\n试验次数 | \n钩码重$G/N$ | 钩码上升高度$h/m$ | 拉力$F/N$ | 绳端移动距离$s/m$ | 机械效率$\\eta$ | \n1 | \n1 | \n0.1 | \n0.6 | \n0.3 | 55.6% | \n2 | \n2 | \n0.1 | \n1.0 | \n0.3 | | \n3 | \n3 | \n0.1 | \n1.2 | \n0.3 | | \n（1）请你根据表中数据在图甲中用笔画线代替绳子组装滑轮组．\n（2）计算出后两次滑轮组的机械效率，并填入表格中．\n（3）分析实验数据可得出的结论为同一滑轮组，所提升的物重越重，机械效率越高同一滑轮组，所提升的物重越重，机械效率越高．\n（4）小组还想探究“滑轮组机械效率与绳子的绕法是否有关”，请你对比甲的绕法在图乙中画出能够探究出此问题的滑轮组绕法及挂上相应的物重．",
+  "answerText": "分析：（1）根据绳端移动距离s与物体上升高度h之间的关系，判断出承担物重的绳子段数，缠绕滑轮组；\n（2）根据$\\eta =$W有用 | \nW总 | \n$\\times 100\\%=$Gh | \nFs | \n$\\times 100\\%$计算出机械效率填入表格中；\n（3）分析表格中的机械效率及钩码重的变化，得出滑轮组机械效率与被提升物体重力之间的关系；\n（4）分别从动滑轮和定滑轮开始绕线，并且提升相同的重物．\n解答：解：（1）由表格中数据知，$s=3\\,\\mathrm{h}$，可知滑轮组由3段绳子承担物重，所以应从动滑轮绕起，如图所示：\n[图]\n（2）$\\eta _{2}=$$G2\\,\\mathrm{h}2$ | \n$F2\\,\\mathrm{s}2$ | \n$\\times 100\\%=$$2\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}$ | \n$1\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}$ | \n$\\times 100\\%=66.7\\%$；\n$\\eta _{3}=$$G3\\,\\mathrm{h}3$ | \n$F3\\,\\mathrm{s}3$ | \n$\\times 100\\%=$$3\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}$ | \n$1.2\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}$ | \n$\\times 100\\%=83.3\\%$；\n（3）由实验中数据知，使用同一滑轮组，被提升的钩码越重，滑轮组的机械效率越高；\n（4）想探究“滑轮组机械效率与绳子的绕法是否有关”，应改变滑轮组的绕线，但被提升物体的重力相同，如图所示：\n[图]．\n故答案为：（1）见上图；（2）66.7%；83.3%；（3）同一滑轮组，所提升的物重越重，机械效率越高；（4）见上图．\n点评：此题是探究“滑轮组机械效率与物重关系”的实验，考查了滑轮组的绕线、机械效率的计算及对实验数据的分析，得出了影响滑轮组机械效率的因素之一，被提升的物体重力，滑轮组的机械效率还与动滑轮的重力有关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/103/395d8194.png",
+      "local": "images/af/af9d02e14a5fbf958b37ffdb44d66b95ae386293.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/15/8e213946.png",
+      "local": "images/7b/7b64173ce0fe290f9b6b2bbff9ad7d62e3f6bade.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/15/83c4cd20.png",
+      "local": "images/61/615fc507b3c1551dfa26cefca3d4382f757595b4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89082fc5c8d6c169564f026d878c54a7",
+  "textHash": "2dce16b22765369c4fe5",
+  "crawledAt": "2026-12-11T14:09:11.618Z"
+}

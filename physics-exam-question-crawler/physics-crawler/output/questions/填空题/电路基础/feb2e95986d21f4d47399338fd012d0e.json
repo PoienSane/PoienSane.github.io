@@ -1,0 +1,65 @@
+{
+  "id": "feb2e95986d21f4d47399338fd012d0e",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b3dceccbf.png\">滑动变阻器铭牌“$2\\,\\mathrm{A}$ $18\\,\\mathrm{\\Omega }$”，电源电压为4.5伏，如图．滑动触头在中点时，安培表示数为________，当滑动触头P移至$AP=$<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">AB，安培表示数为________．</p>",
+  "options": [],
+  "answer": "$1\\,\\mathrm{A}$ $1.125\\,\\mathrm{A}$",
+  "analysis": "分析：由电路图可知，$R_{AP}$与$R_{PB}$并联，电流表测干路电流；根据欧姆定律求出各支路的电流，根据并联电路的电流特点求出电流表的示数．<br>解答：当滑动触头在中点时，$R_{AP}=R_{PB}=9\\,\\mathrm{\\Omega }$，<br>所以电流表的示数$I=I_{AP}+I_{PB}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/577695.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/577696.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/577697.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/577697.png\">$=1\\,\\mathrm{A}$；<br>当滑动触头P移至$AP=$<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">AB时，$R_{AP}$′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">R=<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">$\\times 18\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$，$R_{PB}$′$=R-R_{AP}$′$=18\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，<br>电流表的示数I′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/577698.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/577699.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231379.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/478334.png\">$=1.125\\,\\mathrm{A}$．<br>故答案为：$1\\,\\mathrm{A}$；$1.125\\,\\mathrm{A}$．<br>点评：本题考查了并联电路的特点和欧姆定律的计算，关键是电路图串并联的辨别和相关知识的灵活运用．",
+  "answerIsImage": false,
+  "stemText": "[图]滑动变阻器铭牌“$2\\,\\mathrm{A}$ $18\\,\\mathrm{\\Omega }$”，电源电压为4.5伏，如图．滑动触头在中点时，安培表示数为________，当滑动触头P移至$AP=$[图]AB，安培表示数为________．",
+  "answerText": "$1\\,\\mathrm{A}$ $1.125\\,\\mathrm{A}$ 分析：由电路图可知，$R_{AP}$与$R_{PB}$并联，电流表测干路电流；根据欧姆定律求出各支路的电流，根据并联电路的电流特点求出电流表的示数．\n解答：当滑动触头在中点时，$R_{AP}=R_{PB}=9\\,\\mathrm{\\Omega }$，\n所以电流表的示数$I=I_{AP}+I_{PB}=$[图]+[图]$=$[图]+[图]$=1\\,\\mathrm{A}$；\n当滑动触头P移至$AP=$[图]AB时，$R_{AP}$′$=$[图]R=[图]$\\times 18\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$，$R_{PB}$′$=R-R_{AP}$′$=18\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，\n电流表的示数I′$=$[图]+[图]$=$[图]+[图]$=1.125\\,\\mathrm{A}$．\n故答案为：$1\\,\\mathrm{A}$；$1.125\\,\\mathrm{A}$．\n点评：本题考查了并联电路的特点和欧姆定律的计算，关键是电路图串并联的辨别和相关知识的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b3dceccbf.png",
+      "local": "images/c6/c60736fac33a9bb63d21cfa8374f641e9907dfb8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/577695.png",
+      "local": "images/7d/7dcae80747ee9ff41696757c245db66799aba5c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/577696.png",
+      "local": "images/15/156bdcada205aabd4c5af974bb64ffe7dd89a572.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/577697.png",
+      "local": "images/d0/d08e95dda9ea77f498f7602fdbfdd7334b128768.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/577698.png",
+      "local": "images/09/0991b6c60982bde5b0e074f67c495f611bfc6874.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/577699.png",
+      "local": "images/91/91dd80cde0f92a5171b2968e5aee5b8be5c26b00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231379.png",
+      "local": "images/cd/cd208b0ee0f2159e7d5bac9f5fcd2f20e396348e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/478334.png",
+      "local": "images/ff/ff1f0b24f3a752541ff5c3be4a853e72410c9ba8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_feb2e95986d21f4d47399338fd012d0e",
+  "textHash": "00a04c7190f970d60f09",
+  "crawledAt": "2026-12-12T09:16:27.872Z"
+}

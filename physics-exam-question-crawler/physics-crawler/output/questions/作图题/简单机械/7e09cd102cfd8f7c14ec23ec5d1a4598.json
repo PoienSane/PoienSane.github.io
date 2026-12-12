@@ -1,0 +1,37 @@
+{
+  "id": "7e09cd102cfd8f7c14ec23ec5d1a4598",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "17．动滑轮实质上是一个省力杠杆，请在图中作出动力和阻力的力臂，并证明：$F_{1}=\\frac{1}{2}\\mathrm{F_{2}}$．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/23/2c465476.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 动滑轮实质是一个动力臂为阻力臂二倍的杠杆，动力臂为滑轮的直径，阻力臂为滑轮的半径．然后根据杠杆平衡条件证明．</p><p><b>解答</b> 解：如图，点O是支点，支点到动力作用线的距离是动力臂，如图中$\\mathrm{L_{1}}$所示；支点到阻力作用线的距离是阻力臂，如图中$\\mathrm{L_{2}}$所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201108/53/e64a6d6c.png\"><br>证明：设动滑轮的半径为r，<br>因为$L_{1}=2r$，$L_{2}=r$，<br>所以$L_{1}=2\\,\\mathrm{L}_{2}$，<br>根据杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$<br>所以$F_{1}\\times 2\\,\\mathrm{L}_{2}=F_{2}\\,\\mathrm{L}_{2}$，<br>则$F_{1}=\\frac{1}{2}\\mathrm{F_{2}}$．</p><p><b>点评</b> （1）本题考查了力臂的基本画法，力臂是支点到力作用线的距离，是一条垂线段；<br>（2）考查了动滑轮的实质：动滑轮实质是一个动力臂为阻力臂二倍的杠杆，故省一半力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "17．动滑轮实质上是一个省力杠杆，请在图中作出动力和阻力的力臂，并证明：$F_{1}=\\frac{1}{2}\\mathrm{F_{2}}$．\n[图]",
+  "answerText": "分析 动滑轮实质是一个动力臂为阻力臂二倍的杠杆，动力臂为滑轮的直径，阻力臂为滑轮的半径．然后根据杠杆平衡条件证明．\n解答 解：如图，点O是支点，支点到动力作用线的距离是动力臂，如图中$\\mathrm{L_{1}}$所示；支点到阻力作用线的距离是阻力臂，如图中$\\mathrm{L_{2}}$所示：\n[图]\n证明：设动滑轮的半径为r，\n因为$L_{1}=2r$，$L_{2}=r$，\n所以$L_{1}=2\\,\\mathrm{L}_{2}$，\n根据杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$\n所以$F_{1}\\times 2\\,\\mathrm{L}_{2}=F_{2}\\,\\mathrm{L}_{2}$，\n则$F_{1}=\\frac{1}{2}\\mathrm{F_{2}}$．\n点评 （1）本题考查了力臂的基本画法，力臂是支点到力作用线的距离，是一条垂线段；\n（2）考查了动滑轮的实质：动滑轮实质是一个动力臂为阻力臂二倍的杠杆，故省一半力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/23/2c465476.png",
+      "local": "images/87/8794e74f41a36b93e67fb45426c19e9285101a9d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201108/53/e64a6d6c.png",
+      "local": "images/b3/b30160d6bf2cc0ce4e635149f7e87649ded529e8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7e09cd102cfd8f7c14ec23ec5d1a4598",
+  "textHash": "3486e8dc6ffef1a992f1",
+  "crawledAt": "2026-12-12T09:25:03.639Z"
+}

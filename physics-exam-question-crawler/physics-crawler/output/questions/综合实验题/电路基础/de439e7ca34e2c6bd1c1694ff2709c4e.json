@@ -1,0 +1,69 @@
+{
+  "id": "de439e7ca34e2c6bd1c1694ff2709c4e",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>【2016四川绵阳卷】小凯和小明为了弄清一个未知电阻的阻值，小凯将未知电阻、电流表、电压表、滑动变阻器、开关和电源连接成了如图甲所示的电路，小凯正准备闭合开关时，旁边的小明急忙拦住他，说线接错了。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_ST/SYS201712301317500040721995_ST.001.png\" width=\"465\" height=\"152\"></p><p>①小是发现只要改接一根导线就可以连接正确，请你检查一下电路，指出改接的是 导线。（选填：a、b、c、d、e、f、g）</p><p>②故障排除后，电阻两端的电压表示数如图乙所示，其读数为 V。（保留两位小数）</p><p>③小凯在实验中通过调节滑动变阻器滑片，测出通过电阻R的不同电流和对应的电压值，如下表所示；</p><p><table><tbody><tr><td>$U/V$</td><td>0．5</td><td>1．0</td><td>1．6</td><td>1．9</td><td>2．5</td></tr><tr><td>$I/A$</td><td>0．1</td><td>0．2</td><td>0．3</td><td>0．4</td><td>0．5</td></tr></tbody></table></p><p>根据表中数据在图丙中画出电阻R的I—U关系图像。</p><p>④由③中图像求出该电阻的阻值为 $\\Omega$。（保留一位小数）</p><p>⑤将图甲所示电路改成如图丁所示电路，电源电压保持不变，已知R1:R2:R3＝2:1:1，测得开关S断开时R2中的电流为I，消耗功率为P；则开关S闭合后，R1中的电流值为 ，R3消耗的功率为 。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_ST/SYS201712301317500040721995_ST.002.png\" width=\"113\" height=\"88\"></p>",
+  "options": [],
+  "answer": "①d ②1．4 ③</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.001.png\" width=\"140\" height=\"150\"></p><p>④5．0 ⑤6/5I 9/25P",
+  "analysis": "【解析】①利用伏安法测电阻，电压表应并联在被测电阻两端，电流表串联在电路中，图甲中电流表与未知电阻并联，电压表串联在电路中，连接错误。按电流路径从电源正极→b→c→e→d→g→a→电源负极。改接的是导线d。②电压表所用量程是0~$3\\,\\mathrm{V}$，分度值为0．$1\\,\\mathrm{V}$，所以图乙电压表读数为1．$4\\,\\mathrm{V}$。③根据实验数据，用描点法画出电阻R的I—U关系图像。④利用多次测量求平均值的方法可得：R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.002.png\" width=\"364\" height=\"41\">$\\Omega$。⑤由题知，开关S断开时，R1、R2串联，串联电路的电流为I，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.003.png\" width=\"124\" height=\"45\">。R2消耗的功率为$P=I2R2$。当开关S闭合后，R2、R3并联后再与R1串联，电路的总电阻为$R_{\\text{总}}=R1+R2$∥$R3=2R2+$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.004.png\" width=\"16\" height=\"41\">$R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.005.png\" width=\"16\" height=\"41\">R 2，则通过R1的电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.006.png\" width=\"143\" height=\"61\">，因为$R2=R3$，通过R3的电流为$I3=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.004.png\" width=\"16\" height=\"41\">$I1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.007.png\" width=\"24\" height=\"41\">，R3消耗的功率$P3=I32R3=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.008.png\" width=\"168\" height=\"41\">。</p>",
+  "answerIsImage": false,
+  "stemText": "【2016四川绵阳卷】小凯和小明为了弄清一个未知电阻的阻值，小凯将未知电阻、电流表、电压表、滑动变阻器、开关和电源连接成了如图甲所示的电路，小凯正准备闭合开关时，旁边的小明急忙拦住他，说线接错了。\n[图]\n①小是发现只要改接一根导线就可以连接正确，请你检查一下电路，指出改接的是 导线。（选填：a、b、c、d、e、f、g）\n②故障排除后，电阻两端的电压表示数如图乙所示，其读数为 V。（保留两位小数）\n③小凯在实验中通过调节滑动变阻器滑片，测出通过电阻R的不同电流和对应的电压值，如下表所示；\n$U/V$ | 0．5 | 1．0 | 1．6 | 1．9 | 2．5 | \n$I/A$ | 0．1 | 0．2 | 0．3 | 0．4 | 0．5 | \n根据表中数据在图丙中画出电阻R的I—U关系图像。\n④由③中图像求出该电阻的阻值为 $\\Omega$。（保留一位小数）\n⑤将图甲所示电路改成如图丁所示电路，电源电压保持不变，已知R1:R2:R3＝2:1:1，测得开关S断开时R2中的电流为I，消耗功率为P；则开关S闭合后，R1中的电流值为 ，R3消耗的功率为 。\n[图]",
+  "answerText": "①d ②1．4 ③\n[图]\n④5．0 ⑤6/5I 9/25P 【解析】①利用伏安法测电阻，电压表应并联在被测电阻两端，电流表串联在电路中，图甲中电流表与未知电阻并联，电压表串联在电路中，连接错误。按电流路径从电源正极→b→c→e→d→g→a→电源负极。改接的是导线d。②电压表所用量程是0~$3\\,\\mathrm{V}$，分度值为0．$1\\,\\mathrm{V}$，所以图乙电压表读数为1．$4\\,\\mathrm{V}$。③根据实验数据，用描点法画出电阻R的I—U关系图像。④利用多次测量求平均值的方法可得：R=[图]$\\Omega$。⑤由题知，开关S断开时，R1、R2串联，串联电路的电流为I，[图]。R2消耗的功率为$P=I2R2$。当开关S闭合后，R2、R3并联后再与R1串联，电路的总电阻为$R_{\\text{总}}=R1+R2$∥$R3=2R2+$[图]$R2=$[图]R 2，则通过R1的电流[图]，因为$R2=R3$，通过R3的电流为$I3=$[图]$I1=$[图]，R3消耗的功率$P3=I32R3=$[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_ST/SYS201712301317500040721995_ST.001.png",
+      "local": "images/0c/0caf060d057f5e65d3c94dbea3303dfbe3947a18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_ST/SYS201712301317500040721995_ST.002.png",
+      "local": "images/a1/a172c214d33279fd4c3849ba131d23631b0c88a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.001.png",
+      "local": "images/ef/ef7090e9ad43833fcc210491918768be0a9e98fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.002.png",
+      "local": "images/9b/9b04feaf35b480ce589b66e78ff129d17c2d1ce2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.003.png",
+      "local": "images/91/91c7c4ccb489a006ead3bcec9b4d55cba146c97d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.004.png",
+      "local": "images/c5/c5e1ebcc05c4fbc647a026efd19c25502b47f7ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.005.png",
+      "local": "images/49/49b6a6113ce0895eb1a1b2638c001d34bc6d3cfe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.006.png",
+      "local": "images/9b/9b8e3ed6904ebdc55b69d5b4c2c3e5b52d223fdd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.007.png",
+      "local": "images/20/209cce133c1baa15f6bf382e5b97d3c74ef05b67.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/1f04bfae/SYS201712301317500040721995_DA/SYS201712301317500040721995_DA.008.png",
+      "local": "images/93/93f09c34796ba6206a9d286f15c85860008100c9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_de439e7ca34e2c6bd1c1694ff2709c4e",
+  "textHash": "28b8950c65d8913d683f",
+  "crawledAt": "2026-12-11T14:10:43.623Z"
+}

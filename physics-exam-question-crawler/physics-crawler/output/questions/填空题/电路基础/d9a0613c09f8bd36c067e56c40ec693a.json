@@ -1,0 +1,41 @@
+{
+  "id": "d9a0613c09f8bd36c067e56c40ec693a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年四川省内江市资中县马鞍中学九年级（上）期中物理试卷（解析版）",
+  "year": "2010",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，电源电压恒定，当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电压表的示数为$3\\,\\mathrm{V}$；当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电压表的示数为$4.5\\,\\mathrm{V}$，则灯$\\mathrm{L_{1}}$两端电压为<u> </u>V，灯$\\mathrm{L_{2}}$两端电压为<u> </u>V，电源电压为<u> </u>V．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181100455121560/SYS201311041811004551215014_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>判断出开关不同状态时，电压表是并联在了哪个电灯的两端后，由串联电路的电压特点分析计算．<br><em>解答：</em>解：当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，如图甲：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181100455121560/SYS201311041811004551215014_DA/images0.png\"><br>电压表并联在了$\\mathrm{L_{2}}$的两端，故$\\mathrm{L_{2}}$的电压为$3\\,\\mathrm{V}$；<br>当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，如图乙：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181100455121560/SYS201311041811004551215014_DA/images1.png\"><br>电压表并联在了电源的两端，故电源电压为$4.5\\,\\mathrm{V}$，则$\\mathrm{L_{1}}$两端的电压$U_{1}=U-U_{2}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$．<br>故本题答案为：1.5；3；4.5．<br><em>点评：</em>本题考查了电压表的使用和串联电路的电压的特点：电路两端的总电压等于各用电器两端电压之和．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压恒定，当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电压表的示数为$3\\,\\mathrm{V}$；当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电压表的示数为$4.5\\,\\mathrm{V}$，则灯$\\mathrm{L_{1}}$两端电压为 V，灯$\\mathrm{L_{2}}$两端电压为 V，电源电压为 V．\n[图]",
+  "answerText": "分析：判断出开关不同状态时，电压表是并联在了哪个电灯的两端后，由串联电路的电压特点分析计算．\n解答：解：当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，如图甲：\n[图]\n电压表并联在了$\\mathrm{L_{2}}$的两端，故$\\mathrm{L_{2}}$的电压为$3\\,\\mathrm{V}$；\n当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，如图乙：\n[图]\n电压表并联在了电源的两端，故电源电压为$4.5\\,\\mathrm{V}$，则$\\mathrm{L_{1}}$两端的电压$U_{1}=U-U_{2}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$．\n故本题答案为：1.5；3；4.5．\n点评：本题考查了电压表的使用和串联电路的电压的特点：电路两端的总电压等于各用电器两端电压之和．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181100455121560/SYS201311041811004551215014_ST/images0.png",
+      "local": "images/b9/b95d2bb899f94a998a2a550ed030888df277dc5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181100455121560/SYS201311041811004551215014_DA/images0.png",
+      "local": "images/c0/c055c445e5427f664c17e552ac6feb478837c563.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181100455121560/SYS201311041811004551215014_DA/images1.png",
+      "local": "images/b7/b7a7ec70bd8dcba156bc31d19a72a1e54dc003d5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d9a0613c09f8bd36c067e56c40ec693a",
+  "textHash": "36bc97d7c68e5b2e9102",
+  "crawledAt": "2026-12-11T13:52:20.155Z"
+}

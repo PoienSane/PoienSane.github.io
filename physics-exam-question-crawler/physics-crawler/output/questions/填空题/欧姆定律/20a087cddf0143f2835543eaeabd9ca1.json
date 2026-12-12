@@ -1,0 +1,33 @@
+{
+  "id": "20a087cddf0143f2835543eaeabd9ca1",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "12．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/12/92aa41b6.png\">一段粗细均匀的电阻丝电阻值为$16\\,\\mathrm{\\Omega }$，将它围成一个封闭的圆圈，如图所示，则A、B两点间的电阻为$3\\,\\mathrm{\\Omega }$．若加在AB间电压为$1.8\\,\\mathrm{V}$，则通过四分之一圆弧段电阻丝的电流为$0.45\\,\\mathrm{A}$．",
+  "options": [],
+  "answer": "<b>分析</b> 知道粗细均匀电阻丝的总电阻可求$\\frac{1}{4}$弧长和$\\frac{1}{4}$弧长电阻丝的阻值，根据电阻的并联求出A、B两点间的电阻，根据并联电路的电压特点和欧姆定律求出通过四分之一圆弧段电阻丝的电流．</p><p><b>解答</b> 解：因电阻丝的粗细均匀，且总电阻为$16\\,\\mathrm{\\Omega }$，<br>所以，$\\frac{1}{4}$弧长电阻丝的阻值$R_{1}=\\frac{1}{4}\\times 16\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$，$\\frac{1}{4}$弧长电阻丝的阻值$R_{2}=\\frac{3}{4}\\times 16\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，<br>因并联电路中总电阻的倒数等于各分电阻倒数之和，<br>所以，A、B两点间的电阻：<br>$R_{AB}=\\frac{{R}_{1}{R}_{2}}{{R}_{1}+{R}_{2}}=\\frac{4Ω×12Ω}{4Ω+12Ω}=3\\,\\mathrm{\\Omega }$，<br>因并联电路中各支路两端的电压相等，<br>所以，通过四分之一圆弧段电阻丝的电流：<br>$I_{1}=\\frac{U}{{R}_{1}}=\\frac{1.8V}{4Ω}=0.45\\,\\mathrm{A}$．<br>故答案为：3；0.45．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律的应用，会确定两圆弧的电阻是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "12．[图]一段粗细均匀的电阻丝电阻值为$16\\,\\mathrm{\\Omega }$，将它围成一个封闭的圆圈，如图所示，则A、B两点间的电阻为$3\\,\\mathrm{\\Omega }$．若加在AB间电压为$1.8\\,\\mathrm{V}$，则通过四分之一圆弧段电阻丝的电流为$0.45\\,\\mathrm{A}$．",
+  "answerText": "分析 知道粗细均匀电阻丝的总电阻可求$\\frac{1}{4}$弧长和$\\frac{1}{4}$弧长电阻丝的阻值，根据电阻的并联求出A、B两点间的电阻，根据并联电路的电压特点和欧姆定律求出通过四分之一圆弧段电阻丝的电流．\n解答 解：因电阻丝的粗细均匀，且总电阻为$16\\,\\mathrm{\\Omega }$，\n所以，$\\frac{1}{4}$弧长电阻丝的阻值$R_{1}=\\frac{1}{4}\\times 16\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$，$\\frac{1}{4}$弧长电阻丝的阻值$R_{2}=\\frac{3}{4}\\times 16\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，\n因并联电路中总电阻的倒数等于各分电阻倒数之和，\n所以，A、B两点间的电阻：\n$R_{AB}=\\frac{{R}_{1}{R}_{2}}{{R}_{1}+{R}_{2}}=\\frac{4Ω×12Ω}{4Ω+12Ω}=3\\,\\mathrm{\\Omega }$，\n因并联电路中各支路两端的电压相等，\n所以，通过四分之一圆弧段电阻丝的电流：\n$I_{1}=\\frac{U}{{R}_{1}}=\\frac{1.8V}{4Ω}=0.45\\,\\mathrm{A}$．\n故答案为：3；0.45．\n点评 本题考查了并联电路的特点和欧姆定律的应用，会确定两圆弧的电阻是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/12/92aa41b6.png",
+      "local": "images/df/df3d3b54a200148859d2d080507851fc2c1acb91.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_20a087cddf0143f2835543eaeabd9ca1",
+  "textHash": "a773e8702d4b05762a06",
+  "crawledAt": "2026-12-12T09:55:43.061Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "b50cad222983146e41fcc7aec6c58c17",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>、有一泡沫块漂浮在水面上，它有<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202332242386.png\">的体积露出水面，则它的密度为____千克／米$^{3}$。当一质量为0．4千克的水鸟停在该泡沫块上时，泡沫块刚好完全浸没在水中，则该泡沫块的体积为_______<u> </u>米$^{3}$</p>",
+  "options": [],
+  "answer": "$0.25\\times 10^{3}$ $5.33\\times 10^{-4}$",
+  "analysis": "<p>（1）题目未告知泡沫块的质量和体积，无法直接用密度公式来求解，因此要从已知的条件入手分析；已知：“泡沫块漂浮在水面上”、“有 <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333193385.png\">的体积露出水面”，那么可联想到 物体的浮沉条件和浮力公式 两个知识点；首先由泡沫块漂浮，可得到$G=F_{\\text{浮}}$，即：$\\rho _{\\text{泡沫}}gV=\\rho _{\\text{水}}gV_{\\text{排}}$；而根据第二个已知条件，可得出泡沫块的体积V与其浸入水中的体积$V_{\\text{排}}$之间的关系，将其代入上面的等式中，即可得到$\\rho _{\\text{泡沫}}$、$\\rho _{\\text{水}}$之间的比例关系，由此得解．<br>（2）水鸟“停在”泡沫块上，说明此时泡沫块处于静止状态，受平衡力的作用；那么在竖直方向上，水鸟的重力与泡沫块的重力之和恰好等于泡沫块完全浸没时受到的浮力，可以此等量关系，列式求出泡沫块的密度．<br>解答：解：设泡沫块的体积为V，则其漂浮在水面上时，浸入水中的体积为：$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333505303.png\">V．<br>（1）由于泡沫块漂浮在水面上，其重力和受到的浮力相等，即：$G=F_{\\text{浮}}$，得：<br>$\\rho _{\\text{泡沫}}gV=\\rho _{\\text{水}}gV_{\\text{排}}$，即：$\\rho _{\\text{泡沫}}\\,\\mathrm{V}=\\rho _{\\text{水}}$?<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333505303.png\">V；<br>化简得：$\\rho _{\\text{泡沫}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333505303.png\">$\\rho _{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333505303.png\">$\\times 1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}=0.25\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>（2）当一质量为0.4千克的水鸟停在该泡沫块上时，泡沫块刚好完全浸没在水中；<br>那么此时水鸟和泡沫块的总重恰好与泡沫块完全浸没时受到的浮力相等，即：$G+G_{\\text{水鸟}}=F_{\\text{浮}}$′，得：<br>$\\rho _{\\text{泡沫}}gV+G_{\\text{水鸟}}=\\rho _{\\text{水}}gV$，即：$\\rho _{\\text{泡沫}}gV+4\\,\\mathrm{N}=\\rho _{\\text{水}}gV$，<br>代入数值，得：$0.25\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times V+4\\,\\mathrm{N}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times V$，<br>解得：$V\\approx 5.3\\times 10^{-4}\\,\\mathrm{m^{3}}$．<br>故答案为：$0.25\\times 10^{3}$，$5.3\\times 10^{-4}$．</p>",
+  "answerIsImage": false,
+  "stemText": "、有一泡沫块漂浮在水面上，它有[图]的体积露出水面，则它的密度为____千克／米$^{3}$。当一质量为0．4千克的水鸟停在该泡沫块上时，泡沫块刚好完全浸没在水中，则该泡沫块的体积为_______ 米$^{3}$",
+  "answerText": "$0.25\\times 10^{3}$ $5.33\\times 10^{-4}$ （1）题目未告知泡沫块的质量和体积，无法直接用密度公式来求解，因此要从已知的条件入手分析；已知：“泡沫块漂浮在水面上”、“有 [图]的体积露出水面”，那么可联想到 物体的浮沉条件和浮力公式 两个知识点；首先由泡沫块漂浮，可得到$G=F_{\\text{浮}}$，即：$\\rho _{\\text{泡沫}}gV=\\rho _{\\text{水}}gV_{\\text{排}}$；而根据第二个已知条件，可得出泡沫块的体积V与其浸入水中的体积$V_{\\text{排}}$之间的关系，将其代入上面的等式中，即可得到$\\rho _{\\text{泡沫}}$、$\\rho _{\\text{水}}$之间的比例关系，由此得解．\n（2）水鸟“停在”泡沫块上，说明此时泡沫块处于静止状态，受平衡力的作用；那么在竖直方向上，水鸟的重力与泡沫块的重力之和恰好等于泡沫块完全浸没时受到的浮力，可以此等量关系，列式求出泡沫块的密度．\n解答：解：设泡沫块的体积为V，则其漂浮在水面上时，浸入水中的体积为：$V_{\\text{排}}=$[图]V．\n（1）由于泡沫块漂浮在水面上，其重力和受到的浮力相等，即：$G=F_{\\text{浮}}$，得：\n$\\rho _{\\text{泡沫}}gV=\\rho _{\\text{水}}gV_{\\text{排}}$，即：$\\rho _{\\text{泡沫}}\\,\\mathrm{V}=\\rho _{\\text{水}}$?[图]V；\n化简得：$\\rho _{\\text{泡沫}}=$[图]$\\rho _{\\text{水}}=$[图]$\\times 1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}=0.25\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n（2）当一质量为0.4千克的水鸟停在该泡沫块上时，泡沫块刚好完全浸没在水中；\n那么此时水鸟和泡沫块的总重恰好与泡沫块完全浸没时受到的浮力相等，即：$G+G_{\\text{水鸟}}=F_{\\text{浮}}$′，得：\n$\\rho _{\\text{泡沫}}gV+G_{\\text{水鸟}}=\\rho _{\\text{水}}gV$，即：$\\rho _{\\text{泡沫}}gV+4\\,\\mathrm{N}=\\rho _{\\text{水}}gV$，\n代入数值，得：$0.25\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times V+4\\,\\mathrm{N}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times V$，\n解得：$V\\approx 5.3\\times 10^{-4}\\,\\mathrm{m^{3}}$．\n故答案为：$0.25\\times 10^{3}$，$5.3\\times 10^{-4}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202332242386.png",
+      "local": "images/41/410ef3bae72ab17882536b86daf68e336bfd3225.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333193385.png",
+      "local": "images/18/184a5b2429101f16422afcd07718aa177acd8f59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202333505303.png",
+      "local": "images/51/51bb29a01256e666cb8996a70c0b7b9a664314f7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b50cad222983146e41fcc7aec6c58c17",
+  "textHash": "31511ba67d6620597bb8",
+  "crawledAt": "2026-12-12T09:14:40.648Z"
+}

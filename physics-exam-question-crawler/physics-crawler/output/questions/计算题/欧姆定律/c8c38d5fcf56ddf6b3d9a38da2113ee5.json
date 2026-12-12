@@ -1,0 +1,81 @@
+{
+  "id": "c8c38d5fcf56ddf6b3d9a38da2113ee5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年北京五中分校八年级（下）月考物理试卷（解析版）",
+  "year": "2010",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示，电源电压不变，滑片P分别在a、b两点时，电压表的示数之比是4：3，当P在a点时，电阻$\\mathrm{R_{1}}$和滑动变阻器接入的电阻之比为1：5，求：<br>（1）P在a点与在b点时电流$I_{a}$与$I_{b}$之比；<br>（2）P在a点与在b点时滑动变阻器接入电路的阻值之比．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>无论滑片在a点还是b点，都是定值电阻$\\mathrm{R_{1}}$和滑动变阻器串联．<br>（1）电阻$\\mathrm{R_{1}}$阻值不变，滑片在不同位置时电流的变化取决于两端电压的变化；<br>（2）已知P在a点时电阻$\\mathrm{R_{1}}$和滑动变阻器接入的电阻之比，可以得到定值电阻$\\mathrm{R_{1}}$和滑动变阻器接入电阻$R_{a}$的大小关系；电压表测量的是定值电阻$\\mathrm{R_{1}}$两端电压，滑片在a点时，电压表的示数等于电路电流和电阻值的乘积，其中电路电流用I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/0.png\">计算；滑片在b点时电压表的示数计算同上．利用比例式得出滑片在a、b两点时滑动变阻器分别接入电路的电阻$R_{a}$、$R_{b}$与定值电阻$\\mathrm{R_{1}}$的比例关系，将两者相除即可．<br><em>解答：</em>解：<br>（1）由欧姆定律知，通过定值电阻$\\mathrm{R_{1}}$的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/1.png\">，电阻不变，所以滑片在a、b两点的电流之比就等于电阻两端电压之比．即<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/4.png\">．<br>（2）当P在a点时，电阻$\\mathrm{R_{1}}$和滑动变阻器接入的电阻之比为1：5，所以滑动变阻器接入电路电阻$R_{a}=5R_{1}$①；<br>滑片P在a点时，电压表的示数$U_{a}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/5.png\">$\\mathrm{R_{1}}$滑片在b点时，电压表的示数$Ub=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/6.png\">$\\mathrm{R_{1}}$；<br>根据题意得<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/8.png\"><br>化简得$3R_{b}=R_{1}+4R_{a}$②<br>将①代入②得$R_{b}=7R_{1}$；<br>所以P在a点与在b点时滑动变阻器接入电路的阻值之比为<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/11.png\"><br>答：<br>（1）P在a点与在b点时电流$I_{a}$与$I_{b}$之比4：3；<br>（2）P在a点与在b点时滑动变阻器接入电路的阻值之比5：7．<br><em>点评：</em>此题难度较大，特别是第二小题，解决的关键是根据前后两次电压表示数之比得出滑动变阻器接入电路电阻与定值电阻之间的比例关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压不变，滑片P分别在a、b两点时，电压表的示数之比是4：3，当P在a点时，电阻$\\mathrm{R_{1}}$和滑动变阻器接入的电阻之比为1：5，求：\n（1）P在a点与在b点时电流$I_{a}$与$I_{b}$之比；\n（2）P在a点与在b点时滑动变阻器接入电路的阻值之比．\n[图]",
+  "answerText": "分析：无论滑片在a点还是b点，都是定值电阻$\\mathrm{R_{1}}$和滑动变阻器串联．\n（1）电阻$\\mathrm{R_{1}}$阻值不变，滑片在不同位置时电流的变化取决于两端电压的变化；\n（2）已知P在a点时电阻$\\mathrm{R_{1}}$和滑动变阻器接入的电阻之比，可以得到定值电阻$\\mathrm{R_{1}}$和滑动变阻器接入电阻$R_{a}$的大小关系；电压表测量的是定值电阻$\\mathrm{R_{1}}$两端电压，滑片在a点时，电压表的示数等于电路电流和电阻值的乘积，其中电路电流用I=[图]计算；滑片在b点时电压表的示数计算同上．利用比例式得出滑片在a、b两点时滑动变阻器分别接入电路的电阻$R_{a}$、$R_{b}$与定值电阻$\\mathrm{R_{1}}$的比例关系，将两者相除即可．\n解答：解：\n（1）由欧姆定律知，通过定值电阻$\\mathrm{R_{1}}$的电流I=[图]，电阻不变，所以滑片在a、b两点的电流之比就等于电阻两端电压之比．即\n[图]$=$[图]$=$[图]．\n（2）当P在a点时，电阻$\\mathrm{R_{1}}$和滑动变阻器接入的电阻之比为1：5，所以滑动变阻器接入电路电阻$R_{a}=5R_{1}$①；\n滑片P在a点时，电压表的示数$U_{a}=$[图]$\\mathrm{R_{1}}$滑片在b点时，电压表的示数$Ub=$[图]$\\mathrm{R_{1}}$；\n根据题意得\n[图]$=$[图]\n化简得$3R_{b}=R_{1}+4R_{a}$②\n将①代入②得$R_{b}=7R_{1}$；\n所以P在a点与在b点时滑动变阻器接入电路的阻值之比为\n[图]$=$[图]$=$[图]\n答：\n（1）P在a点与在b点时电流$I_{a}$与$I_{b}$之比4：3；\n（2）P在a点与在b点时滑动变阻器接入电路的阻值之比5：7．\n点评：此题难度较大，特别是第二小题，解决的关键是根据前后两次电压表示数之比得出滑动变阻器接入电路电阻与定值电阻之间的比例关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_ST/images0.png",
+      "local": "images/a2/a244c8809fd819dede37f4924548404d50141068.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/0.png",
+      "local": "images/d7/d71c83d575b95e02c6e26d7527fdc781420e4af9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/1.png",
+      "local": "images/49/491f6d34d3b67a656bd7e92e7a13754e3ddc2038.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/2.png",
+      "local": "images/a5/a553ef33b03ddfc551c67d530c84c14dc6cfcc46.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/3.png",
+      "local": "images/ae/ae6ef6ea8e05725ff5f2d83f626bd40e989ae326.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/4.png",
+      "local": "images/fd/fdbb07508cacc93b727369e1a6efcf41699743e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/5.png",
+      "local": "images/18/184cdaddb9f301c673ffdd3d40fdc9fecd2660c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/6.png",
+      "local": "images/5b/5b66b8bec9a6c4a43cb453fdbab9901a0f5fb838.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/7.png",
+      "local": "images/4f/4f3b874e3fdfb5dcbca0ed255f79ee21d06a6243.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/8.png",
+      "local": "images/41/41d63fb2b8e19a3d0624546009a49f76c58e7dc6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/9.png",
+      "local": "images/8a/8a0dc1343a6a2d85bdc2c04b3b8addb050938b1f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/10.png",
+      "local": "images/f2/f2b25de070de57a4cdb525c06ae5461fc7e23480.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121033_DA/11.png",
+      "local": "images/08/0834474407bd53f04d0a49dd30f58b535db6e8f8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c8c38d5fcf56ddf6b3d9a38da2113ee5",
+  "textHash": "d2f5c91cd5016de4d31b",
+  "crawledAt": "2026-12-12T09:26:18.294Z"
+}

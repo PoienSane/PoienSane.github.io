@@ -1,0 +1,50 @@
+{
+  "id": "250c44f86226a649a21c5ed216b63f52",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d697c8cc502.png\">如图所示，要使电路中的灯泡$\\mathrm{L_{2}}$发光，必须闭合的开关是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$\\mathrm{S_{2}}$"
+    },
+    {
+      "label": "B",
+      "html": "$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$"
+    },
+    {
+      "label": "C",
+      "html": "$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$"
+    },
+    {
+      "label": "D",
+      "html": "$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：要使用电器工作，必须使用电器形成通路，满足灯泡$\\mathrm{L_{2}}$形成通路进行解答．<br>解答：要使灯泡$\\mathrm{L_{2}}$发光，至少把$\\mathrm{L_{2}}$两端接到电源上，如果只闭合$\\mathrm{S_{2}}$，就可以使$\\mathrm{L_{2}}$与电源连接成通路；若再闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，不影响灯泡$\\mathrm{L_{2}}$的连接关系．所以要使灯泡$\\mathrm{L_{2}}$发光，必须闭合的开关为$\\mathrm{S_{2}}$．<br>故选A．<br>点评：在认识简单电路时，一要看懂电路中各用电器的连接情况，二要会通过开关的闭合来控制电路．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，要使电路中的灯泡$\\mathrm{L_{2}}$发光，必须闭合的开关是",
+  "answerText": "A 分析：要使用电器工作，必须使用电器形成通路，满足灯泡$\\mathrm{L_{2}}$形成通路进行解答．\n解答：要使灯泡$\\mathrm{L_{2}}$发光，至少把$\\mathrm{L_{2}}$两端接到电源上，如果只闭合$\\mathrm{S_{2}}$，就可以使$\\mathrm{L_{2}}$与电源连接成通路；若再闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，不影响灯泡$\\mathrm{L_{2}}$的连接关系．所以要使灯泡$\\mathrm{L_{2}}$发光，必须闭合的开关为$\\mathrm{S_{2}}$．\n故选A．\n点评：在认识简单电路时，一要看懂电路中各用电器的连接情况，二要会通过开关的闭合来控制电路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d697c8cc502.png",
+      "local": "images/16/164e70d4d514dadec6f30626c7958188d39c92ee.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_250c44f86226a649a21c5ed216b63f52",
+  "textHash": "75aa0fd844c37ff91ec2",
+  "crawledAt": "2026-12-12T09:37:20.920Z"
+}

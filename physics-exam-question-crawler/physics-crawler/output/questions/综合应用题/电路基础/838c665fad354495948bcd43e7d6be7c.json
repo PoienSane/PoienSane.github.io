@@ -1,0 +1,33 @@
+{
+  "id": "838c665fad354495948bcd43e7d6be7c",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2011?巴中）如图所示电路，电源电压不变，$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，$R_{3}=30\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电流表的示数为$0.4\\,\\mathrm{A}$．求：<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201210/18/a778ffab.png\"><br>（1）电源电压；<br>（2）当$S_{l}$，$\\mathrm{S_{2}}$都断开时，电流表的示数；<br>（3）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都闭合时，电流表的示数．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）首先分析开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时电路的连接情况为$\\mathrm{R_{2}}$一个电阻单独接入电路，可以用$U=IR$计算电源电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电路连接情况为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的串联电路，A的示数可用电源电压除以串联总电阻求得；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}R_{3}}$的并联电路，电流表A为$\\mathrm{R_{2}}$的支路电流，电源电压除以$\\mathrm{R_{2}}$就可求得．</p><p><em>解答：</em>解：①开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，只有$\\mathrm{R_{3}}$接入电路，电流表的示数通过电阻$\\mathrm{R_{3}}$的电流，<br>：$U=I_{3}R_{3}=0.4\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；<br>②当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}R_{3}}$串联接入电路：<br>I′$=$<table><tbody><tr><td>U</td></tr><tr><td>R1+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }+30\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$；<br>③当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}R_{3}}$并联接入电路：电流表A为$\\mathrm{R_{2}}$的支路电流，<br>因电阻$\\mathrm{R_{3}}$两端的电压仍为电源电压，所以通过的电流为$0.4\\,\\mathrm{A}$．<br>答：（1）电源电压$12\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，电流表的读数$0.3\\,\\mathrm{A}$；<br>（3）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电流表的读数是$0.4\\,\\mathrm{A}$．</p><p><em>点评：</em>弄清开关的断开、闭合造成的电路的连接形式的变化是解决本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2011?巴中）如图所示电路，电源电压不变，$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，$R_{3}=30\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电流表的示数为$0.4\\,\\mathrm{A}$．求：[图]\n（1）电源电压；\n（2）当$S_{l}$，$\\mathrm{S_{2}}$都断开时，电流表的示数；\n（3）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都闭合时，电流表的示数．",
+  "answerText": "分析：（1）首先分析开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时电路的连接情况为$\\mathrm{R_{2}}$一个电阻单独接入电路，可以用$U=IR$计算电源电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电路连接情况为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的串联电路，A的示数可用电源电压除以串联总电阻求得；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}R_{3}}$的并联电路，电流表A为$\\mathrm{R_{2}}$的支路电流，电源电压除以$\\mathrm{R_{2}}$就可求得．\n解答：解：①开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，只有$\\mathrm{R_{3}}$接入电路，电流表的示数通过电阻$\\mathrm{R_{3}}$的电流，\n：$U=I_{3}R_{3}=0.4\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；\n②当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}R_{3}}$串联接入电路：\nI′$=$U | \nR1+R3 | \n$=$$12\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }+30\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$；\n③当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}R_{3}}$并联接入电路：电流表A为$\\mathrm{R_{2}}$的支路电流，\n因电阻$\\mathrm{R_{3}}$两端的电压仍为电源电压，所以通过的电流为$0.4\\,\\mathrm{A}$．\n答：（1）电源电压$12\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，电流表的读数$0.3\\,\\mathrm{A}$；\n（3）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电流表的读数是$0.4\\,\\mathrm{A}$．\n点评：弄清开关的断开、闭合造成的电路的连接形式的变化是解决本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201210/18/a778ffab.png",
+      "local": "images/06/06b8987f37116be16067e8f07e1c06253639e00d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_838c665fad354495948bcd43e7d6be7c",
+  "textHash": "87efd08aa7e582cc8feb",
+  "crawledAt": "2026-12-12T08:57:45.834Z"
+}

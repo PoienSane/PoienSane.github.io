@@ -1,0 +1,49 @@
+{
+  "id": "a90fd647e021886478b90ed6df5e3275",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>现有两个电压表、一个电源、一个已知阻值为R0的电阻、一个开关和一些导线，要用以上器材测出未知阻值的电阻Rx ． 要求： </p></strong><p>（1）在下面虚线框内分别画出两种不同方法的电路图__________； </p><p>方法一、 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_ST/SYS201905110909471635855481_ST.001.png\" width=\"158\" height=\"107\">方法二、 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_ST/SYS201905110909471635855481_ST.001.png\" width=\"158\" height=\"107\"></p><p>（2）如果实验中电压表V1、V2的读数分别为U1、U2， 请在横线写出对应的电阻Rx的表达式． </p><p>方法一的$Rx1=$________； </p><p>方法二的$Rx2=$________．</p>",
+  "options": [],
+  "answer": "方法一：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.001.jpeg\" width=\"124\" height=\"71\">方法二：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.002.jpeg\" width=\"128\" height=\"65\"></p><p>方法一的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.003.png\" width=\"107\" height=\"43\">方法二的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.004.png\" width=\"76\" height=\"43\">",
+  "analysis": "【解析】</p><p>本题中由于只给了两只电压表，无法直接用欧姆定律求解，故可以利用串联电路的电压特点求得Rx上的电压；由已知R0的电压可求得电流，则即可由欧姆定律求出电阻Rx．</p><p>方法一：将两电阻串联，电压表V1测总电压，V2测R0上的电压，则可由串联电路的电压规律求得Rx上的电压，即$Ux=U1-U2$；</p><p>由欧姆定律求得R0的电流，$I=U2/R0$；</p><p>则$Rx1=(U1-U2)R0/U2$；</p><p>方法二，将两电阻串联，电压表V1与RX并联，V2与R0并联，则可求得RX两端的电压为U1，串联电路中的电流为$I=U2/R0$，则：$Rx2=U1/U2R0$</p>",
+  "answerIsImage": false,
+  "stemText": "现有两个电压表、一个电源、一个已知阻值为R0的电阻、一个开关和一些导线，要用以上器材测出未知阻值的电阻Rx ． 要求： \n（1）在下面虚线框内分别画出两种不同方法的电路图__________； \n方法一、 [图]方法二、 [图]\n（2）如果实验中电压表V1、V2的读数分别为U1、U2， 请在横线写出对应的电阻Rx的表达式． \n方法一的$Rx1=$________； \n方法二的$Rx2=$________．",
+  "answerText": "方法一：[图]方法二：[图]\n方法一的[图]方法二的[图] 【解析】\n本题中由于只给了两只电压表，无法直接用欧姆定律求解，故可以利用串联电路的电压特点求得Rx上的电压；由已知R0的电压可求得电流，则即可由欧姆定律求出电阻Rx．\n方法一：将两电阻串联，电压表V1测总电压，V2测R0上的电压，则可由串联电路的电压规律求得Rx上的电压，即$Ux=U1-U2$；\n由欧姆定律求得R0的电流，$I=U2/R0$；\n则$Rx1=(U1-U2)R0/U2$；\n方法二，将两电阻串联，电压表V1与RX并联，V2与R0并联，则可求得RX两端的电压为U1，串联电路中的电流为$I=U2/R0$，则：$Rx2=U1/U2R0$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_ST/SYS201905110909471635855481_ST.001.png",
+      "local": "images/75/7540609907febf72c83b76c3c2638195a2d62561.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.001.jpeg",
+      "local": "images/fb/fb44d422843cba839e801434f7aab306613f083f.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.002.jpeg",
+      "local": "images/a4/a4d2e6a9770edbc074a3840da262d7c9da53adba.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.003.png",
+      "local": "images/b0/b087e13729b3b5f93b40b9f5a6543a66a9ec65cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/11/09/527d550b/SYS201905110909471635855481_DA/SYS201905110909471635855481_DA.004.png",
+      "local": "images/b9/b9fca6ce18820b09bb115fe530ef79f3e54a9a4e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a90fd647e021886478b90ed6df5e3275",
+  "textHash": "a89927a9d69c928c1095",
+  "crawledAt": "2026-12-12T09:39:33.988Z"
+}

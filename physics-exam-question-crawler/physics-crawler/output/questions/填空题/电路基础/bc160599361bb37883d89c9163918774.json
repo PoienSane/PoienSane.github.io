@@ -1,0 +1,33 @@
+{
+  "id": "bc160599361bb37883d89c9163918774",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52854f4e53997.png\">一个能吹冷热风的电吹风的简化电路如图所示．图中A是吹风机，B是电热丝．若闭合开关________，吹出的是冷风；若闭合开关________，吹出的热风．（两空均选填“$\\mathrm{S_{1}}$”、“$\\mathrm{S_{2}}$”或“$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$”）</p>",
+  "options": [],
+  "answer": "$\\mathrm{S_{1}}$ $\\mathrm{S_{1}}$ 和$\\mathrm{S_{2}}$<br>分析：吹风机A的作用是吹出风，电热丝B的作用是产生热，只有A工作时吹出的风是冷风，A和B同时工作时吹出的是热风．<br>解答：这是A和B组成的并联电路，$\\mathrm{S_{1}}$在干路上，$\\mathrm{S_{2}}$在B所在的支路上．<br>当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，B所在支路没有接通，只有A工作，吹出的是冷风；<br>当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，A与B并联，同时工作，吹出的是热风；<br>当$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，A、B两用电器都不工作．<br>故答案为：$\\mathrm{S_{1}}$、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$．<br>点评：解答本题要掌握干路开关控制所有用电器，支路开关控制本支路用电器．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]一个能吹冷热风的电吹风的简化电路如图所示．图中A是吹风机，B是电热丝．若闭合开关________，吹出的是冷风；若闭合开关________，吹出的热风．（两空均选填“$\\mathrm{S_{1}}$”、“$\\mathrm{S_{2}}$”或“$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$”）",
+  "answerText": "$\\mathrm{S_{1}}$ $\\mathrm{S_{1}}$ 和$\\mathrm{S_{2}}$\n分析：吹风机A的作用是吹出风，电热丝B的作用是产生热，只有A工作时吹出的风是冷风，A和B同时工作时吹出的是热风．\n解答：这是A和B组成的并联电路，$\\mathrm{S_{1}}$在干路上，$\\mathrm{S_{2}}$在B所在的支路上．\n当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，B所在支路没有接通，只有A工作，吹出的是冷风；\n当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，A与B并联，同时工作，吹出的是热风；\n当$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，A、B两用电器都不工作．\n故答案为：$\\mathrm{S_{1}}$、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$．\n点评：解答本题要掌握干路开关控制所有用电器，支路开关控制本支路用电器．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52854f4e53997.png",
+      "local": "images/c6/c6f145c583ac24f9bf1afd2fa97d37a590cd35c6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bc160599361bb37883d89c9163918774",
+  "textHash": "055dedfc3217a6d34b1a",
+  "crawledAt": "2026-12-12T08:40:04.744Z"
+}

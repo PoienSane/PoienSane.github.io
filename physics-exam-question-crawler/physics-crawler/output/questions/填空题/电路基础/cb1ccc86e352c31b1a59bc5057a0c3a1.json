@@ -1,0 +1,33 @@
+{
+  "id": "cb1ccc86e352c31b1a59bc5057a0c3a1",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bdd555b06.png\">如图所示电路中两个灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$是________联．$\\mathrm{A_{1}}$是测量________电流，$\\mathrm{A_{2}}$是测________的电流．</p>",
+  "options": [],
+  "answer": "并 $\\mathrm{L_{1}}$ 干路",
+  "analysis": "分析：并联电路中电流有两条或多条电流路径；根据电流的路径可以看出，该电路中两灯并联连接，电流表$\\mathrm{A_{1}}$测量$\\mathrm{L_{1}}$的电流，电流表$\\mathrm{A_{2}}$测量干路电流．<br>解答：开关闭合后，电流从电源正极流出，通过电流表$\\mathrm{A_{2}}$分为两路，然后又汇合共同流入负极，因此两灯并联连接，且两灯电流都经过$\\mathrm{A_{2}}$，故其测的是干路电流；对于$\\mathrm{A_{1}}$来说，只有$\\mathrm{L_{1}}$的电流，故其只测的是$\\mathrm{L_{1}}$的电流．<br>故答案是：并；$\\mathrm{L_{1}}$；干路．<br>点评：在串、并联电路的判断中，分析清电流的路径是非常关键的．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中两个灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$是________联．$\\mathrm{A_{1}}$是测量________电流，$\\mathrm{A_{2}}$是测________的电流．",
+  "answerText": "并 $\\mathrm{L_{1}}$ 干路 分析：并联电路中电流有两条或多条电流路径；根据电流的路径可以看出，该电路中两灯并联连接，电流表$\\mathrm{A_{1}}$测量$\\mathrm{L_{1}}$的电流，电流表$\\mathrm{A_{2}}$测量干路电流．\n解答：开关闭合后，电流从电源正极流出，通过电流表$\\mathrm{A_{2}}$分为两路，然后又汇合共同流入负极，因此两灯并联连接，且两灯电流都经过$\\mathrm{A_{2}}$，故其测的是干路电流；对于$\\mathrm{A_{1}}$来说，只有$\\mathrm{L_{1}}$的电流，故其只测的是$\\mathrm{L_{1}}$的电流．\n故答案是：并；$\\mathrm{L_{1}}$；干路．\n点评：在串、并联电路的判断中，分析清电流的路径是非常关键的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bdd555b06.png",
+      "local": "images/a1/a1ec420b8d640b1d61dbb3083cc1b17f56e5892d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cb1ccc86e352c31b1a59bc5057a0c3a1",
+  "textHash": "9826f13f1b404c29e4a6",
+  "crawledAt": "2026-12-12T09:00:51.997Z"
+}

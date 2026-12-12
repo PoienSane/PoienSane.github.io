@@ -1,0 +1,53 @@
+{
+  "id": "d09d7f962332f3824b7234e2a5b51bb2",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲是用伏安法测未知电阻R的实验图。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_ST/SYS202006270607036169930414_ST.001.png\" width=\"567\" height=\"169\"></p><p>（1）闭合开关，将滑片P向右滑动时，此时电压表示数为$12\\,\\mathrm{V}$，电流表示数如图乙所示，则未知电阻R=______。调节滑动变阻器多次测量在此实验中的目的是_______________________。</p><p>（2）该同学又设计了如图丙所示的测量电路同样可以测量未知电阻Rx，其中R0是定值电阻。请在空格内把实验步骤补充完整。</p><p>① __________________________，用电压表测出电源的电压U；</p><p>② __________________________，用电压表测出待测电阻Rx两端的电压为U1；</p><p>③ 请用测量值U、U1和已知量R0来表达Rx $=$_____________。</p>",
+  "options": [],
+  "answer": "40 多组取平均值减小误差 同时闭合开关S、S1 闭合开关S、断开S1 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.001.png\" width=\"49\" height=\"45\">R0",
+  "analysis": "【解析】</p><p>(1)[1]由图乙知，电流表的量程为$00.6\\,\\mathrm{A}$，示数为$0.3\\,\\mathrm{A}$，由欧姆定律，则电阻：</p><p>R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.002.png\" width=\"71\" height=\"41\">$=40\\,\\mathrm{\\Omega }$；</p><p>[2]调节滑动变阻器多次测量在此实验中的目的是通过改变未知电阻两端的电压，进而改变通过它的电流，从而得出多组阻值，然后多组取平均值减小误差；</p><p>(3) [3]同时闭合开关S、S1，用电压表测出电源的电压U；</p><p>[4]闭合开关S、断开S1，用电压表测出待测电阻Rx两端的电压为U1；</p><p>③因串联电路中总电压等于各分电压之和，所以,R0两端的电压：</p><p>$U0=UUx=UU1$，</p><p>所以</p><p>I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.003.png\" width=\"25\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.004.png\" width=\"49\" height=\"45\">，</p><p>因串联电路中各处的电流相等，</p><p>所以</p><p>$Rx=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.005.png\" width=\"87\" height=\"65\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.001.png\" width=\"49\" height=\"45\">R0。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲是用伏安法测未知电阻R的实验图。\n[图]\n（1）闭合开关，将滑片P向右滑动时，此时电压表示数为$12\\,\\mathrm{V}$，电流表示数如图乙所示，则未知电阻R=______。调节滑动变阻器多次测量在此实验中的目的是_______________________。\n（2）该同学又设计了如图丙所示的测量电路同样可以测量未知电阻Rx，其中R0是定值电阻。请在空格内把实验步骤补充完整。\n① __________________________，用电压表测出电源的电压U；\n② __________________________，用电压表测出待测电阻Rx两端的电压为U1；\n③ 请用测量值U、U1和已知量R0来表达Rx $=$_____________。",
+  "answerText": "40 多组取平均值减小误差 同时闭合开关S、S1 闭合开关S、断开S1 [图]R0 【解析】\n(1)[1]由图乙知，电流表的量程为$00.6\\,\\mathrm{A}$，示数为$0.3\\,\\mathrm{A}$，由欧姆定律，则电阻：\nR=[图]$=40\\,\\mathrm{\\Omega }$；\n[2]调节滑动变阻器多次测量在此实验中的目的是通过改变未知电阻两端的电压，进而改变通过它的电流，从而得出多组阻值，然后多组取平均值减小误差；\n(3) [3]同时闭合开关S、S1，用电压表测出电源的电压U；\n[4]闭合开关S、断开S1，用电压表测出待测电阻Rx两端的电压为U1；\n③因串联电路中总电压等于各分电压之和，所以,R0两端的电压：\n$U0=UUx=UU1$，\n所以\nI=[图]$=$[图]，\n因串联电路中各处的电流相等，\n所以\n$Rx=$[图]$=$[图]R0。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_ST/SYS202006270607036169930414_ST.001.png",
+      "local": "images/f3/f3f49fba4571327e46b0159acceb72a719dcb2c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.001.png",
+      "local": "images/a5/a5c0041c766a6f3ba882af19ba78912ed49b0334.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.002.png",
+      "local": "images/0f/0f5b26ff1506da92b0ceba9a7978c7b245ed882e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.003.png",
+      "local": "images/13/135d446c60e50dcfe2cf440176c8a5e82fe860c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.004.png",
+      "local": "images/1d/1d43568bf6d63f7b76462ede7d9c38d9e14b55fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/27/06/056b3969/SYS202006270607036169930414_DA/SYS202006270607036169930414_DA.005.png",
+      "local": "images/fd/fda77d495c0f071239e35a6bbffd23bb05c50b39.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d09d7f962332f3824b7234e2a5b51bb2",
+  "textHash": "dd8b64c940d1e794525a",
+  "crawledAt": "2026-12-12T09:21:25.062Z"
+}

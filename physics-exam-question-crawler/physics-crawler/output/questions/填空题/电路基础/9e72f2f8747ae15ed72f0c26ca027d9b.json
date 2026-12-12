@@ -1,0 +1,33 @@
+{
+  "id": "9e72f2f8747ae15ed72f0c26ca027d9b",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201209/51/41a2f078.png\">如图所示电路，三个电阻串联在一电路中，$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{3}=8\\,\\mathrm{\\Omega }$，电压表$\\mathrm{V_{1}}$的示数为$14\\,\\mathrm{V}$，$\\mathrm{V_{2}}$的示数为$2\\,\\mathrm{V}$，则$\\mathrm{R_{2}}$的电阻是（ ）</p><p>A．$2\\Omega B$．$1\\Omega C$．$4\\Omega D$．$3\\,\\mathrm{\\Omega }$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，电压表$\\mathrm{V_{2}}$测电阻$\\mathrm{R_{2}}$两端电压，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联总电压，由串联电路特点求出电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$的电压，然后由欧姆定律求出电路电流，最后由欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．</p><p><em>解答：</em>解：电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$的电压$U=U_{V1}-U_{V2}=14\\,\\mathrm{V}-2\\,\\mathrm{V}=12\\,\\mathrm{V}$，<br>电路电流I=<table><tbody><tr><td>U</td></tr><tr><td>R1+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$4\\,\\mathrm{\\Omega }+8\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=1\\,\\mathrm{A}$，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，∴电阻$\\mathrm{R_{2}}$的阻值$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>UV2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$1\\,\\mathrm{A}$</td></tr></tbody></table>$=2\\,\\mathrm{\\Omega }$；<br>故选A．</p><p><em>点评：</em>本题考查了求电阻阻值，分析清楚电路结构是正确解题的前提，熟练应用串联电路特点、欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，三个电阻串联在一电路中，$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{3}=8\\,\\mathrm{\\Omega }$，电压表$\\mathrm{V_{1}}$的示数为$14\\,\\mathrm{V}$，$\\mathrm{V_{2}}$的示数为$2\\,\\mathrm{V}$，则$\\mathrm{R_{2}}$的电阻是（ ）\nA．$2\\Omega B$．$1\\Omega C$．$4\\Omega D$．$3\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：由电路图可知，电压表$\\mathrm{V_{2}}$测电阻$\\mathrm{R_{2}}$两端电压，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联总电压，由串联电路特点求出电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$的电压，然后由欧姆定律求出电路电流，最后由欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．\n解答：解：电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$的电压$U=U_{V1}-U_{V2}=14\\,\\mathrm{V}-2\\,\\mathrm{V}=12\\,\\mathrm{V}$，\n电路电流I=U | \nR1+R3 | \n$=$$12\\,\\mathrm{V}$ | \n$4\\,\\mathrm{\\Omega }+8\\,\\mathrm{\\Omega }$ | \n$=1\\,\\mathrm{A}$，\n∵I=U | \nR | \n，∴电阻$\\mathrm{R_{2}}$的阻值$R_{2}=$U2 | \nI | \n$=$UV2 | \nI | \n$=$$2\\,\\mathrm{V}$ | \n$1\\,\\mathrm{A}$ | \n$=2\\,\\mathrm{\\Omega }$；\n故选A．\n点评：本题考查了求电阻阻值，分析清楚电路结构是正确解题的前提，熟练应用串联电路特点、欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201209/51/41a2f078.png",
+      "local": "images/0b/0b20187eeff5f1803f2f6732b6a224433462a751.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9e72f2f8747ae15ed72f0c26ca027d9b",
+  "textHash": "8ed9716ee870bb2a9390",
+  "crawledAt": "2026-12-12T09:37:28.408Z"
+}

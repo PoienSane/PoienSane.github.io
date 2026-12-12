@@ -1,0 +1,53 @@
+{
+  "id": "55a2364d14a69c1ec1e4b10bb3ac684a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2006年湖北省黄冈市中考物理试卷（大钢卷）（解析版）",
+  "year": "2006",
+  "province": "湖北",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图是吴林泽利用U形压强计改装成的测液体密度的密度计．A为固定支架，其作用是保证橡皮膜在不同的液体中深度均为$1\\,\\mathrm{cm}$．U形管盛水，其右管标有刻度值，为了便于读数，在U形管右管有一个指示液面位置（刻度值）的质量为$1\\,\\mathrm{g}$的实心红色浮标，刚好有一半体积浸没在水中．未测量时，U形管水面刚好与a相平，读数时，读取浮标所对的刻度值即可．（$g=10\\,\\mathrm{N/kg}$）求：<br>（1）浮标受到的浮力 <br>（2）浮标的密度<br>（3）当橡皮膜放入某液体中，浮标指示在b处，ab之间的距离为$1\\,\\mathrm{cm}$，计算b处的刻度值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）要解决此题要利用物体处于漂浮状态时物体所受的浮力等于物体自身的重力的特点．浮标在水中漂浮，浮力等于自身的重力．<br>（2）已知浮力等于重力，根据此等式列出关系式，进一步求出浮标的密度．<br>（3）当橡皮膜放入某液体中，浮标指示在b处，ab之间的距离为$1\\,\\mathrm{cm}$，可知道U形管左管液面下降$1\\,\\mathrm{cm}$，右管液面上升$1\\,\\mathrm{cm}$，即U形管内两管液面差为2个$1\\,\\mathrm{cm}$，利用液体压强公式求出两管底部的压强差即为橡皮膜放入某液体时中所受的压强．橡皮膜处的液体压强又等于$P_{\\text{液}}=\\rho _{\\text{液}}gh$′（$\\rho _{\\text{液}}$为液体的密度，h′为橡皮膜处的深度．）即可求出液体的密度，也就是b处的刻度值．<br><em>解答：</em>解：（1）浮标受到的浮力$F_{\\text{浮}}=G=mg=1\\times 10^{-3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=0.01\\,\\mathrm{N}$；<br>答：浮标受到的浮力为$0.01\\,\\mathrm{N}$．<br>（2）∵$F_{\\text{浮=}}G_{\\text{浮标}}$<br>∴$\\rho _{\\text{水}}\\,\\mathrm{g}$ <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/0.png\">$=\\rho _{\\text{浮}}gV$，<br>∴$\\rho _{\\text{浮标}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/1.png\">$\\rho _{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/2.png\">$\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=500\\,\\mathrm{kg/m^{3}}$．<br>答：浮标的密度为$500\\,\\mathrm{kg/m^{3}}$．<br>（3）橡皮膜处的液体压强的大小$P_{\\text{液}}=\\Delta P_{\\text{水}}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h=\\rho _{\\text{水}}\\,\\mathrm{g}2\\,\\mathrm{h}=10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2\\times 0.01\\,\\mathrm{m}=200\\,\\mathrm{Pa}$．<br>∵$P_{\\text{液}}=\\rho _{\\text{液}}gh$′，<br>∴b处的刻度值为$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/4.png\">$=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：b处的刻度值为为$2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br><em>点评：</em>本题考查浮力、压强、液体密度的计算，关键是公式及其变形的灵活运用，还要学会从题目所给信息中找到有用的数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图是吴林泽利用U形压强计改装成的测液体密度的密度计．A为固定支架，其作用是保证橡皮膜在不同的液体中深度均为$1\\,\\mathrm{cm}$．U形管盛水，其右管标有刻度值，为了便于读数，在U形管右管有一个指示液面位置（刻度值）的质量为$1\\,\\mathrm{g}$的实心红色浮标，刚好有一半体积浸没在水中．未测量时，U形管水面刚好与a相平，读数时，读取浮标所对的刻度值即可．（$g=10\\,\\mathrm{N/kg}$）求：\n（1）浮标受到的浮力 \n（2）浮标的密度\n（3）当橡皮膜放入某液体中，浮标指示在b处，ab之间的距离为$1\\,\\mathrm{cm}$，计算b处的刻度值．\n[图]",
+  "answerText": "分析：（1）要解决此题要利用物体处于漂浮状态时物体所受的浮力等于物体自身的重力的特点．浮标在水中漂浮，浮力等于自身的重力．\n（2）已知浮力等于重力，根据此等式列出关系式，进一步求出浮标的密度．\n（3）当橡皮膜放入某液体中，浮标指示在b处，ab之间的距离为$1\\,\\mathrm{cm}$，可知道U形管左管液面下降$1\\,\\mathrm{cm}$，右管液面上升$1\\,\\mathrm{cm}$，即U形管内两管液面差为2个$1\\,\\mathrm{cm}$，利用液体压强公式求出两管底部的压强差即为橡皮膜放入某液体时中所受的压强．橡皮膜处的液体压强又等于$P_{\\text{液}}=\\rho _{\\text{液}}gh$′（$\\rho _{\\text{液}}$为液体的密度，h′为橡皮膜处的深度．）即可求出液体的密度，也就是b处的刻度值．\n解答：解：（1）浮标受到的浮力$F_{\\text{浮}}=G=mg=1\\times 10^{-3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=0.01\\,\\mathrm{N}$；\n答：浮标受到的浮力为$0.01\\,\\mathrm{N}$．\n（2）∵$F_{\\text{浮=}}G_{\\text{浮标}}$\n∴$\\rho _{\\text{水}}\\,\\mathrm{g}$ [图]$=\\rho _{\\text{浮}}gV$，\n∴$\\rho _{\\text{浮标}}=$[图]$\\rho _{\\text{水}}=$[图]$\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=500\\,\\mathrm{kg/m^{3}}$．\n答：浮标的密度为$500\\,\\mathrm{kg/m^{3}}$．\n（3）橡皮膜处的液体压强的大小$P_{\\text{液}}=\\Delta P_{\\text{水}}=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h=\\rho _{\\text{水}}\\,\\mathrm{g}2\\,\\mathrm{h}=10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2\\times 0.01\\,\\mathrm{m}=200\\,\\mathrm{Pa}$．\n∵$P_{\\text{液}}=\\rho _{\\text{液}}gh$′，\n∴b处的刻度值为$\\rho _{\\text{液}}=$[图]$=$[图]$=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：b处的刻度值为为$2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评：本题考查浮力、压强、液体密度的计算，关键是公式及其变形的灵活运用，还要学会从题目所给信息中找到有用的数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_ST/images0.png",
+      "local": "images/10/105a86983c3f87f305e0d5944de9ef3d9d1f6b3d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/0.png",
+      "local": "images/30/30f3450372ef1c289bac1eab177bb5b2b17e4e94.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/1.png",
+      "local": "images/68/68d7590c000752f4743a622c0dee93f443a530c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/2.png",
+      "local": "images/17/172f6e2a1102242ad2ebeac8846c6ce7fb232a8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/3.png",
+      "local": "images/c1/c166186f6ae689abe93c811c47acae78642b5889.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409081473306192/SYS201310240908147330619018_DA/4.png",
+      "local": "images/a2/a2a6d8676a60ebe4a840bdd27a9ca713ad345cc5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_55a2364d14a69c1ec1e4b10bb3ac684a",
+  "textHash": "58d9ed58f1c1ab823901",
+  "crawledAt": "2026-12-12T08:52:41.496Z"
+}

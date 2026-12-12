@@ -1,0 +1,57 @@
+{
+  "id": "2826122e99000cdf6d0f58d95e76941a",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6aacbb0349.png\">如图，为某电热水器的电路图，$\\mathrm{R_{1}}$为发热板，当热水器处于加热状态时，水迅速被加热；达到预热温度后，S自动切换到另一档，处于保温状态．<br>（1）说明S分别接a、b时，热水器对应的工作状态；<br>（2）若热水器加热时的功率为$550\\,\\mathrm{W}$，保温时发热板的功率为$88\\,\\mathrm{W}$，求电阻$\\mathrm{R_{2}}$；<br>（3）当S接a时，电路$5\\,\\mathrm{min}$内消耗的电能．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）S接a时，电功率最小，饮水机处于保温状态，<br>S接b时，电功率最大，饮水机处于加热状态．<br>（2）加热时：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208147.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231218.png\">$=88\\,\\mathrm{\\Omega }$，<br>保温时：<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208145.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/332374.png\">$=550\\,\\mathrm{\\Omega }$，<br>所以：$R_{2}=R_{\\text{总}}-R_{1}=550\\,\\mathrm{\\Omega }-88\\,\\mathrm{\\Omega }=462\\,\\mathrm{\\Omega }$；<br>（3）S接a时电路在$5\\,\\mathrm{min}$内消耗的电能：<br>$W=P_{\\text{保温}}\\,\\mathrm{t}=88\\,\\mathrm{W}\\times 5\\times 60\\,\\mathrm{s}=2.64\\times 10^{4}\\,\\mathrm{J}$．<br>答：（1）S接a时处于保温状态；S接b时处于加热状态；<br>（2）电阻$\\mathrm{R_{2}}$的阻值为$462\\,\\mathrm{\\Omega }$；<br>（3）当S接a时电路$5\\,\\mathrm{min}$内消耗的电能$2.64\\times 10^{4}\\,\\mathrm{J}$．<br>分析：（1）根据公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">可知，电路电阻越大，消耗的电功率越小，S接a时，两电阻串联，电路电阻最大，电功率最小，S接b时，电路电阻最小，电功率最大．<br>（2）已知饮水机加热时的功率和保温时的功率，根据公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">可求$\\mathrm{R_{1}}$的阻值和保温时的总电阻，根据电阻的串联特点求出$\\mathrm{R_{2}}$的阻值．<br>（3）根据$W=Pt$求出当S接a时电路在$5\\,\\mathrm{min}$内消耗的电能．<br>点评：本题考查电阻、电流、消耗电能等的计算，关键是公式及其变形的灵活运用，难点是知道开关在不同位置时电路的连接情况，这也是本题的难点，还要知道串联电路电流和电压的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，为某电热水器的电路图，$\\mathrm{R_{1}}$为发热板，当热水器处于加热状态时，水迅速被加热；达到预热温度后，S自动切换到另一档，处于保温状态．\n（1）说明S分别接a、b时，热水器对应的工作状态；\n（2）若热水器加热时的功率为$550\\,\\mathrm{W}$，保温时发热板的功率为$88\\,\\mathrm{W}$，求电阻$\\mathrm{R_{2}}$；\n（3）当S接a时，电路$5\\,\\mathrm{min}$内消耗的电能．",
+  "answerText": "解：（1）S接a时，电功率最小，饮水机处于保温状态，\nS接b时，电功率最大，饮水机处于加热状态．\n（2）加热时：\n$R_{1}=$[图]$=$[图]$=88\\,\\mathrm{\\Omega }$，\n保温时：\n$R_{\\text{总}}=$[图]$=$[图]$=550\\,\\mathrm{\\Omega }$，\n所以：$R_{2}=R_{\\text{总}}-R_{1}=550\\,\\mathrm{\\Omega }-88\\,\\mathrm{\\Omega }=462\\,\\mathrm{\\Omega }$；\n（3）S接a时电路在$5\\,\\mathrm{min}$内消耗的电能：\n$W=P_{\\text{保温}}\\,\\mathrm{t}=88\\,\\mathrm{W}\\times 5\\times 60\\,\\mathrm{s}=2.64\\times 10^{4}\\,\\mathrm{J}$．\n答：（1）S接a时处于保温状态；S接b时处于加热状态；\n（2）电阻$\\mathrm{R_{2}}$的阻值为$462\\,\\mathrm{\\Omega }$；\n（3）当S接a时电路$5\\,\\mathrm{min}$内消耗的电能$2.64\\times 10^{4}\\,\\mathrm{J}$．\n分析：（1）根据公式P=[图]可知，电路电阻越大，消耗的电功率越小，S接a时，两电阻串联，电路电阻最大，电功率最小，S接b时，电路电阻最小，电功率最大．\n（2）已知饮水机加热时的功率和保温时的功率，根据公式R=[图]可求$\\mathrm{R_{1}}$的阻值和保温时的总电阻，根据电阻的串联特点求出$\\mathrm{R_{2}}$的阻值．\n（3）根据$W=Pt$求出当S接a时电路在$5\\,\\mathrm{min}$内消耗的电能．\n点评：本题考查电阻、电流、消耗电能等的计算，关键是公式及其变形的灵活运用，难点是知道开关在不同位置时电路的连接情况，这也是本题的难点，还要知道串联电路电流和电压的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6aacbb0349.png",
+      "local": "images/5b/5b9270b8e04ccbf1fa7c54f1cb5dbee11347b6bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208147.png",
+      "local": "images/12/122b41792eae98a1a466c4082a2c90ce14ac8f8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231218.png",
+      "local": "images/4a/4adb1741ea960c6e87033d3771bd72b6f3482777.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208145.png",
+      "local": "images/3c/3cfa14d8e416bbde2732090c09a8e6f4baf2e20d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/332374.png",
+      "local": "images/ea/ea00e180bc3b0ef3db40a28986d66b9e8bed304f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19319.png",
+      "local": "images/f3/f331095a704444685d2b124ebfecc19b37e3c316.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2826122e99000cdf6d0f58d95e76941a",
+  "textHash": "215676a2aa5ec65d0fe1",
+  "crawledAt": "2026-12-11T14:09:54.500Z"
+}

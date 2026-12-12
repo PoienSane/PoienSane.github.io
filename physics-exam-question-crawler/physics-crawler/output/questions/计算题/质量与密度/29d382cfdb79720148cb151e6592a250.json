@@ -1,0 +1,33 @@
+{
+  "id": "29d382cfdb79720148cb151e6592a250",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201502/165/e1836948.png\">如图所示，轻质杠杆AB可绕O点转动，在A、B两端分别挂有边长为$10\\,\\mathrm{cm}$．重力为$30\\,\\mathrm{N}$的完全相同的两个正方体C、D．OA：$OB=4$：3，当物体C浸入水中且露出水面的高度为$1\\,\\mathrm{cm}$时，杠杆水平静止，A、B两端的绳子均不可伸长且均处于张紧状态（$g=10\\,\\mathrm{N/kg}$）求：<br>（1）物体C的密度；<br>（2）杠杆B端受到绳子的拉力；<br>（3）物体D对地面的压强．",
+  "options": [],
+  "answer": "<b>分析</b> （1）求出体积，根据$\\rho =\\frac{m}{V}$求出物体密度；<br>（2）求出物体C排开水的体积，根据阿基米德原理求浮力；结合受力分析求A端受到绳子的拉力；利用杠杆平衡条件求拉力$F_{B}$；<br>（3）根据受力分析利用力平衡求出压力，利用压强公式求出压强．</p><p><b>解答</b> 解：（1）物体C的体积：$V=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}=1000\\,\\mathrm{cm^{3}}=0.001\\,\\mathrm{m^{3}}$，<br>则物体C的密度：$\\rho =\\frac{m}{V}=\\frac{\\frac{30N}{10N/kg}}{0.001{m}^{3}}=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>（2）物体C排开水的体积：$V_{\\text{排}}=$（0.1 m）$^{2}\\times$（$0.1\\,\\mathrm{m}-0.01\\,\\mathrm{m}$）$=9\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>则受到的浮力：$F_{\\text{浮c}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 9\\times 10^{-4}\\,\\mathrm{m^{3}}=9\\,\\mathrm{N}$；<br>则$F_{A}=G-F_{\\text{浮}}=30\\,\\mathrm{N}-9\\,\\mathrm{N}=21\\,\\mathrm{N}$．<br>由$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$ 得：<br>$F_{A}OA=F_{B}OB$，<br>则$F_{B}=\\frac{OA}{OB}F_{A}=\\frac{4}{3}\\times 21\\,\\mathrm{N}=28\\,\\mathrm{N}$，<br>（3）$F_{\\text{压}}=F_{\\text{支}}=G-F_{B}=30\\,\\mathrm{N}-28\\,\\mathrm{N}=2\\,\\mathrm{N}$；<br>p=$\\frac{{F}_{\\text{压}}}{S}=\\frac{2N}{（0.1m）^{2}}=200\\,\\mathrm{Pa}$．<br>答：（1）物体C的密度是$3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（2）杠杆B端受到绳子的拉力是$28\\,\\mathrm{N}$；<br>（3）物体D对地面的压强$200\\,\\mathrm{Pa}$．</p><p><b>点评</b> 此题为力学综合题，主要考查了浮力、压强和阿基米德原理的应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示，轻质杠杆AB可绕O点转动，在A、B两端分别挂有边长为$10\\,\\mathrm{cm}$．重力为$30\\,\\mathrm{N}$的完全相同的两个正方体C、D．OA：$OB=4$：3，当物体C浸入水中且露出水面的高度为$1\\,\\mathrm{cm}$时，杠杆水平静止，A、B两端的绳子均不可伸长且均处于张紧状态（$g=10\\,\\mathrm{N/kg}$）求：\n（1）物体C的密度；\n（2）杠杆B端受到绳子的拉力；\n（3）物体D对地面的压强．",
+  "answerText": "分析 （1）求出体积，根据$\\rho =\\frac{m}{V}$求出物体密度；\n（2）求出物体C排开水的体积，根据阿基米德原理求浮力；结合受力分析求A端受到绳子的拉力；利用杠杆平衡条件求拉力$F_{B}$；\n（3）根据受力分析利用力平衡求出压力，利用压强公式求出压强．\n解答 解：（1）物体C的体积：$V=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}=1000\\,\\mathrm{cm^{3}}=0.001\\,\\mathrm{m^{3}}$，\n则物体C的密度：$\\rho =\\frac{m}{V}=\\frac{\\frac{30N}{10N/kg}}{0.001{m}^{3}}=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n（2）物体C排开水的体积：$V_{\\text{排}}=$（0.1 m）$^{2}\\times$（$0.1\\,\\mathrm{m}-0.01\\,\\mathrm{m}$）$=9\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n则受到的浮力：$F_{\\text{浮c}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 9\\times 10^{-4}\\,\\mathrm{m^{3}}=9\\,\\mathrm{N}$；\n则$F_{A}=G-F_{\\text{浮}}=30\\,\\mathrm{N}-9\\,\\mathrm{N}=21\\,\\mathrm{N}$．\n由$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$ 得：\n$F_{A}OA=F_{B}OB$，\n则$F_{B}=\\frac{OA}{OB}F_{A}=\\frac{4}{3}\\times 21\\,\\mathrm{N}=28\\,\\mathrm{N}$，\n（3）$F_{\\text{压}}=F_{\\text{支}}=G-F_{B}=30\\,\\mathrm{N}-28\\,\\mathrm{N}=2\\,\\mathrm{N}$；\np=$\\frac{{F}_{\\text{压}}}{S}=\\frac{2N}{（0.1m）^{2}}=200\\,\\mathrm{Pa}$．\n答：（1）物体C的密度是$3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（2）杠杆B端受到绳子的拉力是$28\\,\\mathrm{N}$；\n（3）物体D对地面的压强$200\\,\\mathrm{Pa}$．\n点评 此题为力学综合题，主要考查了浮力、压强和阿基米德原理的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201502/165/e1836948.png",
+      "local": "images/a9/a938ea16b5ecc4387a5236855974215b0607f112.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_29d382cfdb79720148cb151e6592a250",
+  "textHash": "a70ea65dece1333fd43c",
+  "crawledAt": "2026-12-12T09:15:36.744Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "2a1aa234f4a3499d177c3806141d09b5",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>将“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的两只灯泡 L1和L2串联后接在电源两端，不考虑温度对灯丝电阻的影响，则（ ）</p></strong><p>A. 电源电压为$12\\,\\mathrm{V}$时，两只灯泡均能正常发光</p><p>B. 两个灯泡发光时，灯泡 L1比灯泡 L2亮一些</p><p>C. 灯泡发光时，电路中允许通过的最大电流为$0.5\\,\\mathrm{A}$</p><p>D. 灯泡 L1正常发光时，灯泡 L2的实际功率是$1.5\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "BCD",
+  "analysis": "【解析】试题分析：由$P=UI$可得，两灯泡的额定电流分别为：</p><p>$I1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.001.png\" width=\"8\" height=\"15\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.002.png\" width=\"7\" height=\"12\" class=\"math-img\">$=0.5\\,\\mathrm{A}$，$I2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.003.png\" width=\"8\" height=\"15\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.004.png\" width=\"7\" height=\"12\" class=\"math-img\">$=1\\,\\mathrm{A}$，</p><p>由I=可得，两灯泡的电阻分别为：</p><p>$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.005.png\" width=\"8\" height=\"15\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.006.png\" width=\"12\" height=\"12\" class=\"math-img\">$=12\\,\\mathrm{\\Omega }$，$R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.007.png\" width=\"8\" height=\"15\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.008.png\" width=\"7\" height=\"12\" class=\"math-img\">$=6\\,\\mathrm{\\Omega }$；</p><p>（1）因两灯泡的额定电流不相等，</p><p>所以，两只灯泡不可能同时正常发光，故A错误；</p><p>（2）因串联电路中各处的电流相等，</p><p>所以，能正常发光的灯泡为额定电流较小的L1，电路中的最大电流$I=I1=0.5\\,\\mathrm{A}$，故C正确；</p><p>因灯泡的亮暗取决于实际功率的大小，</p><p>所以，由$P=I2R$可知，L1的电阻大，实际功率大，灯泡较亮，故B正确；</p><p>灯泡L2的实际功率：</p><p>$P2=I2R2=$（$0.5\\,\\mathrm{A}$）$2\\times 6\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{W}$，故D正确．</p><p>故选BCD．</p>",
+  "answerIsImage": false,
+  "stemText": "将“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的两只灯泡 L1和L2串联后接在电源两端，不考虑温度对灯丝电阻的影响，则（ ）\nA. 电源电压为$12\\,\\mathrm{V}$时，两只灯泡均能正常发光\nB. 两个灯泡发光时，灯泡 L1比灯泡 L2亮一些\nC. 灯泡发光时，电路中允许通过的最大电流为$0.5\\,\\mathrm{A}$\nD. 灯泡 L1正常发光时，灯泡 L2的实际功率是$1.5\\,\\mathrm{W}$",
+  "answerText": "BCD 【解析】试题分析：由$P=UI$可得，两灯泡的额定电流分别为：\n$I1=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，$I2=$[图]$=$[图]$=1\\,\\mathrm{A}$，\n由I=可得，两灯泡的电阻分别为：\n$R1=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，$R2=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n（1）因两灯泡的额定电流不相等，\n所以，两只灯泡不可能同时正常发光，故A错误；\n（2）因串联电路中各处的电流相等，\n所以，能正常发光的灯泡为额定电流较小的L1，电路中的最大电流$I=I1=0.5\\,\\mathrm{A}$，故C正确；\n因灯泡的亮暗取决于实际功率的大小，\n所以，由$P=I2R$可知，L1的电阻大，实际功率大，灯泡较亮，故B正确；\n灯泡L2的实际功率：\n$P2=I2R2=$（$0.5\\,\\mathrm{A}$）$2\\times 6\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{W}$，故D正确．\n故选BCD．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.001.png",
+      "local": "images/f8/f8c0d3e190f865c573210b8978cef44d1ea990c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.002.png",
+      "local": "images/d3/d3ad1bf841d49ebbee1a957d1dd664cf47a1fd84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.003.png",
+      "local": "images/0c/0ca650f4e81078645fe694636703c9d4c7dfbddb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.004.png",
+      "local": "images/ea/ea43a46b53812ac31d8ff76dd32d73f7729de03f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.005.png",
+      "local": "images/d8/d8b1b9e103cbe1df3a04a1b1d40381a3cf8942f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.006.png",
+      "local": "images/e2/e2a9d8f97eb49b44a0930737ba208bfebf358c52.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.007.png",
+      "local": "images/cf/cfc20c77296a40019a168aadf52a3be57d61999b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/8033a1dc/SYS201712301308571356694550_DA/SYS201712301308571356694550_DA.008.png",
+      "local": "images/77/7742b27a6b8d6a7547dfab573990b94890fa5de5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2a1aa234f4a3499d177c3806141d09b5",
+  "textHash": "a5962b18a35a8c27729e",
+  "crawledAt": "2026-12-12T09:04:35.107Z"
+}

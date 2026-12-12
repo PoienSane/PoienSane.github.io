@@ -1,0 +1,54 @@
+{
+  "id": "b5a9bff3f523c8cf5f68212afd228058",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>若$2\\,\\mathrm{min}$内通过小灯泡的电量约为24C，利用电流表测通过小灯泡的电流时，应选择的量程是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "0～$0.6\\,\\mathrm{A}$"
+    },
+    {
+      "label": "B",
+      "html": "0～$3\\,\\mathrm{A}$"
+    },
+    {
+      "label": "C",
+      "html": "哪个量程都可以"
+    },
+    {
+      "label": "D",
+      "html": "无法确定"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：知道通过灯泡的电量和通电时间，根据电流的电流的定义式求出电路，然后确定电流表的量程．<br>解答：通过灯泡的电流为：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/176967.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/304691.png\">$=0.2\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，<br>所以，电流表的量程选0～$0.6\\,\\mathrm{A}$．<br>故选A．<br>点评：本题考查了电流表量程的选择，关键是利用好电流的定义式，是一道基础题目．",
+  "answerIsImage": false,
+  "stemText": "若$2\\,\\mathrm{min}$内通过小灯泡的电量约为24C，利用电流表测通过小灯泡的电流时，应选择的量程是",
+  "answerText": "A 分析：知道通过灯泡的电量和通电时间，根据电流的电流的定义式求出电路，然后确定电流表的量程．\n解答：通过灯泡的电流为：\nI=[图]$=$[图]$=0.2\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，\n所以，电流表的量程选0～$0.6\\,\\mathrm{A}$．\n故选A．\n点评：本题考查了电流表量程的选择，关键是利用好电流的定义式，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176967.png",
+      "local": "images/ce/ce5019ce3d7da3a12b9b3fc4dfd428489712a681.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/304691.png",
+      "local": "images/91/9197151c4a85385ab3bb2b70b84585d8bc094bd9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b5a9bff3f523c8cf5f68212afd228058",
+  "textHash": "1d7f5f71e86bb7e0cdf5",
+  "crawledAt": "2026-12-12T09:26:42.809Z"
+}

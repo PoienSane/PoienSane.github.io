@@ -1,0 +1,45 @@
+{
+  "id": "292c0656778d32ef21fb2bd64f8eb514",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "14．某档案馆的保密室进出门有下列要求：甲、乙两资料员必须同时用各自的钥匙才会使灯亮，然后才能进入保密室（$S_{\\text{甲}}$、$S_{\\text{乙}}$分别表示甲、乙两资料员的钥匙）；而馆长只要用自己的钥匙就能使灯亮，然后就能进入保密室（$S_{\\text{馆长}}$表示馆长的钥匙）．下列电路中符合上述要求的是（ ）<table><tbody><tr><td></td><td>A．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/246/275f96f9.png\"></td><td></td><td>B．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/246/70f7d7ff.png\"></td><td></td><td>C．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/246/b77da12e.png\"></td><td></td><td>D．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/246/a18bd3bb.png\"></td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 根据串并联电路的关系判断甲、乙两资料员开关之间的关系和馆长钥匙之间关系，然后判断灯泡的位置即可得出答案．</p><p><b>解答</b> 解：由题意可知，馆长和甲、乙两资料员中的一个同时用各自的钥匙才会使灯亮，说明甲、乙能不独立工作、相互影响，即甲乙为串联，而馆长只要用自己的钥匙就能使灯亮，说明馆长与甲、乙之间互不影响，所以，与甲、乙之间并联，灯泡位于干路，故C符合题意．<br>故选C．</p><p><b>点评</b> 本题考查串并联电路的特点，根据题意得出三个开关连接的方式和灯泡的位置是解决本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "14．某档案馆的保密室进出门有下列要求：甲、乙两资料员必须同时用各自的钥匙才会使灯亮，然后才能进入保密室（$S_{\\text{甲}}$、$S_{\\text{乙}}$分别表示甲、乙两资料员的钥匙）；而馆长只要用自己的钥匙就能使灯亮，然后就能进入保密室（$S_{\\text{馆长}}$表示馆长的钥匙）．下列电路中符合上述要求的是（ ） | A． | [图] | | B． | [图] | | C． | [图] | | D． | [图] |",
+  "answerText": "分析 根据串并联电路的关系判断甲、乙两资料员开关之间的关系和馆长钥匙之间关系，然后判断灯泡的位置即可得出答案．\n解答 解：由题意可知，馆长和甲、乙两资料员中的一个同时用各自的钥匙才会使灯亮，说明甲、乙能不独立工作、相互影响，即甲乙为串联，而馆长只要用自己的钥匙就能使灯亮，说明馆长与甲、乙之间互不影响，所以，与甲、乙之间并联，灯泡位于干路，故C符合题意．\n故选C．\n点评 本题考查串并联电路的特点，根据题意得出三个开关连接的方式和灯泡的位置是解决本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/246/275f96f9.png",
+      "local": "images/45/45a23d1298fa1a479ec6d43ea58146ea6de7489e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/246/70f7d7ff.png",
+      "local": "images/e7/e75983e012cae58d8e736debbee6e7af71766efb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/246/b77da12e.png",
+      "local": "images/cb/cbb0d5c7ff2e13377a107a4e62af81d827237665.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/246/a18bd3bb.png",
+      "local": "images/de/dee04756bf340213e290e1eb55140ab924c11c3b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_292c0656778d32ef21fb2bd64f8eb514",
+  "textHash": "fa413f561c49536691be",
+  "crawledAt": "2026-12-12T08:42:24.071Z"
+}

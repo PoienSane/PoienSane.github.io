@@ -1,0 +1,57 @@
+{
+  "id": "5872687a6c4aebc403be7e8610f79a9f",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一个电热水壶，铭牌部分参数如下：额定电压$220\\,\\mathrm{V}$，额定功率模糊不清．正常工作情况下烧开满壶水需要$5\\,\\mathrm{min}$，水吸收的热量为$132000\\,\\mathrm{J}$，其额定功率为________W，电阻是________$\\Omega$．若实际电压为$198\\,\\mathrm{V}$，通过电热水壶的电流是________A，$1\\,\\mathrm{min}$内电热水壶产生的热量是________J．（假设电阻不随温度改变且热量没有损失）</p>",
+  "options": [],
+  "answer": "440 110 1.8 21384",
+  "analysis": "分析：（1）已知电热水壶做的功及做功时间，由功率公式可以求出电热水壶的功率；<br>（2）已知额定电压与额定功率，由电功率的变形公式可以求出电热水壶的电阻；<br>（3）已知电压与电热水壶的电阻，由欧姆定律可以求出通过电热水壶的电流；<br>（4）由公式$W=UIt$可以求出电热水壶产生的热量．<br>解答：（1）电热水壶的额定功率P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/275295.png\">$=440\\,\\mathrm{W}$；<br>（2）∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">，∴电热水壶的电阻R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/245365.png\">$110\\,\\mathrm{\\Omega }$；<br>（3）通过电热水壶的电流I=<img src=\"https://thumb.zyjl.cn/pic5/latex/237852.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/275296.png\">$=1.8\\,\\mathrm{A}$；<br>（4）$1\\,\\mathrm{min}$内产生的热量$Q=W=U_{\\text{实}}It=198\\,\\mathrm{V}\\times 1.8\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=21384\\,\\mathrm{J}$．<br>故答案为：440；110；1.8；21384．<br>点评：本题是一道基础题，熟练应用电功率公式及其变形公式、欧姆定律、电功公式即可正确解题．",
+  "answerIsImage": false,
+  "stemText": "一个电热水壶，铭牌部分参数如下：额定电压$220\\,\\mathrm{V}$，额定功率模糊不清．正常工作情况下烧开满壶水需要$5\\,\\mathrm{min}$，水吸收的热量为$132000\\,\\mathrm{J}$，其额定功率为________W，电阻是________$\\Omega$．若实际电压为$198\\,\\mathrm{V}$，通过电热水壶的电流是________A，$1\\,\\mathrm{min}$内电热水壶产生的热量是________J．（假设电阻不随温度改变且热量没有损失）",
+  "answerText": "440 110 1.8 21384 分析：（1）已知电热水壶做的功及做功时间，由功率公式可以求出电热水壶的功率；\n（2）已知额定电压与额定功率，由电功率的变形公式可以求出电热水壶的电阻；\n（3）已知电压与电热水壶的电阻，由欧姆定律可以求出通过电热水壶的电流；\n（4）由公式$W=UIt$可以求出电热水壶产生的热量．\n解答：（1）电热水壶的额定功率P=[图]$=$[图]$=440\\,\\mathrm{W}$；\n（2）∵P=[图]，∴电热水壶的电阻R=[图]$=$[图]$110\\,\\mathrm{\\Omega }$；\n（3）通过电热水壶的电流I=[图]$=$[图]$=1.8\\,\\mathrm{A}$；\n（4）$1\\,\\mathrm{min}$内产生的热量$Q=W=U_{\\text{实}}It=198\\,\\mathrm{V}\\times 1.8\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=21384\\,\\mathrm{J}$．\n故答案为：440；110；1.8；21384．\n点评：本题是一道基础题，熟练应用电功率公式及其变形公式、欧姆定律、电功公式即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/275295.png",
+      "local": "images/97/97802217a3496996f64ac2b3d33a3de37dd56b47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19319.png",
+      "local": "images/f3/f331095a704444685d2b124ebfecc19b37e3c316.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/245365.png",
+      "local": "images/21/215b446af429a3967b6e83946f44f6f8bdc7eaba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/237852.png",
+      "local": "images/8c/8c1a0f8cdf5e0841668b9433b06a7f7002382c53.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/275296.png",
+      "local": "images/0d/0d0fff02f72862dd65de485bf5a60dfde4838c5c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5872687a6c4aebc403be7e8610f79a9f",
+  "textHash": "2ced14e1de013341289f",
+  "crawledAt": "2026-12-12T09:20:10.733Z"
+}

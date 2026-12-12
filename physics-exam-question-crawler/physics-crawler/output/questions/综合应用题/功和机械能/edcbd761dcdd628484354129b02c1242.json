@@ -1,0 +1,33 @@
+{
+  "id": "edcbd761dcdd628484354129b02c1242",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/16/db311d8b.png\">（2011?西城区模拟）重力为$700\\,\\mathrm{N}$的工人站在水平地面上，用如图所示的滑轮组匀速提升物体A．绳子能够承受的最大拉力为$500\\,\\mathrm{N}$．不计绳重和轴摩擦．当用竖直向下的拉力$\\mathrm{F_{1}}$在1分钟内把重$1200\\,\\mathrm{N}$的物体匀速提升$6\\,\\mathrm{m}$的过程中，滑轮组的机械效率是75%．<br>（1）求拉力$\\mathrm{F_{1}}$的功率$\\mathrm{P_{1}}$和动滑轮的总重$G_{\\text{动}}$；<br>（2）求此滑轮组的最大机械效率．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由图可知，承担物重的绳子股数$n=4$，则$s=4\\,\\mathrm{h}$．<br>（1）知道滑轮组的机械效率、物重、拉力大小，利用$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>G h </td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>G h </td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G </td></tr><tr><td>nF</td></tr></tbody></table>求拉力大小；求出拉力移动速度，利用$P=Fv$求拉力功率；不计绳重和轴摩擦，利用F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{轮}}$）求动滑轮重；<br>（2）当拉力最大时，提升的物体最重，滑轮组机械效率最高．利用F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{轮}}$）求提升物体的重力，再利用$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>G h </td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>G h </td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G </td></tr><tr><td>nF</td></tr></tbody></table>求最大机械效率．</p><p><em>解答：</em>解：由图知，$n=4$，<br>（1）∵$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>GAhA</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>GAhA</td></tr><tr><td>F4hA</td></tr></tbody></table>$=$<table><tbody><tr><td>GA</td></tr><tr><td>4F</td></tr></tbody></table>，<br>∴$F_{1}=$<table><tbody><tr><td>GA</td></tr><tr><td>$4\\eta$</td></tr></tbody></table>$=$<table><tbody><tr><td>$1200\\,\\mathrm{N}$</td></tr><tr><td>$4\\times 0.75$</td></tr></tbody></table>$=400\\,\\mathrm{N}$，<br>拉力移动速度：<br>$v_{1}=$<table><tbody><tr><td>s</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{m}\\times 4$</td></tr><tr><td>$60\\,\\mathrm{s}$</td></tr></tbody></table>$=0.4\\,\\mathrm{m/s}$，<br>$P_{1}=F_{1}v_{1}=400\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m/s}=160\\,\\mathrm{W}$；<br>∵不计绳重和轴摩擦，<br>∴$F_{1}=$<table><tbody><tr><td>1</td></tr><tr><td>4</td></tr></tbody></table>（$G_{A}+G_{\\text{轮}}$），<br>∴$G_{\\text{轮}}=4\\,\\mathrm{F}_{1}-G_{A}=4\\times 400\\,\\mathrm{N}-1200\\,\\mathrm{N}=400\\,\\mathrm{N}$，<br>（2）当拉力达到$F_{M}=500\\,\\mathrm{N}$时，滑轮组机械效率最高．<br>∵$F_{M}=$<table><tbody><tr><td>1</td></tr><tr><td>4</td></tr></tbody></table>（$G_{B}+G_{\\text{轮}}$），<br>∴此时提升物体的重力：<br>$G_{B}=4\\,\\mathrm{F}_{M}-G_{\\text{轮}}=4\\times 500\\,\\mathrm{N}-400\\,\\mathrm{N}=1600\\,\\mathrm{N}$，<br>$\\eta _{M}=$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>GBh</td></tr><tr><td>FMs</td></tr></tbody></table>$=$<table><tbody><tr><td>GBh</td></tr><tr><td>FM4h</td></tr></tbody></table>$=$<table><tbody><tr><td>GB</td></tr><tr><td>4FM</td></tr></tbody></table>$=$<table><tbody><tr><td>$1600\\,\\mathrm{N}$</td></tr><tr><td>$4\\times 500\\,\\mathrm{N}$</td></tr></tbody></table>$=80\\%$．<br>答：（1）求拉力$\\mathrm{F_{1}}$的功率为$160\\,\\mathrm{W}$、动滑轮的总重为$400\\,\\mathrm{N}$；<br>（2）此滑轮组的最大机械效率为80%．</p><p><em>点评：</em>本题关键：一是利用好使用滑轮组时，不计绳重和轴摩擦，F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{轮}}$）；二是利用好功率推导公式$P=Fv$；三是利用好$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>G h </td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>G h </td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G </td></tr><tr><td>nF</td></tr></tbody></table>．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2011?西城区模拟）重力为$700\\,\\mathrm{N}$的工人站在水平地面上，用如图所示的滑轮组匀速提升物体A．绳子能够承受的最大拉力为$500\\,\\mathrm{N}$．不计绳重和轴摩擦．当用竖直向下的拉力$\\mathrm{F_{1}}$在1分钟内把重$1200\\,\\mathrm{N}$的物体匀速提升$6\\,\\mathrm{m}$的过程中，滑轮组的机械效率是75%．\n（1）求拉力$\\mathrm{F_{1}}$的功率$\\mathrm{P_{1}}$和动滑轮的总重$G_{\\text{动}}$；\n（2）求此滑轮组的最大机械效率．",
+  "answerText": "分析：由图可知，承担物重的绳子股数$n=4$，则$s=4\\,\\mathrm{h}$．\n（1）知道滑轮组的机械效率、物重、拉力大小，利用$\\eta =$W有用 | \nW总 | \n$=$G h | \nFs | \n$=$G h | \nFnh | \n$=$G | \nnF | \n求拉力大小；求出拉力移动速度，利用$P=Fv$求拉力功率；不计绳重和轴摩擦，利用F=1 | \nn | \n（$G+G_{\\text{轮}}$）求动滑轮重；\n（2）当拉力最大时，提升的物体最重，滑轮组机械效率最高．利用F=1 | \nn | \n（$G+G_{\\text{轮}}$）求提升物体的重力，再利用$\\eta =$W有用 | \nW总 | \n$=$G h | \nFs | \n$=$G h | \nFnh | \n$=$G | \nnF | \n求最大机械效率．\n解答：解：由图知，$n=4$，\n（1）∵$\\eta =$W有用 | \nW总 | \n$=$GAhA | \nFs | \n$=$GAhA | \nF4hA | \n$=$GA | \n4F | \n，\n∴$F_{1}=$GA | \n$4\\eta$ | \n$=$$1200\\,\\mathrm{N}$ | \n$4\\times 0.75$ | \n$=400\\,\\mathrm{N}$，\n拉力移动速度：\n$v_{1}=$s | \nt | \n$=$$6\\,\\mathrm{m}\\times 4$ | \n$60\\,\\mathrm{s}$ | \n$=0.4\\,\\mathrm{m/s}$，\n$P_{1}=F_{1}v_{1}=400\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m/s}=160\\,\\mathrm{W}$；\n∵不计绳重和轴摩擦，\n∴$F_{1}=$1 | \n4 | \n（$G_{A}+G_{\\text{轮}}$），\n∴$G_{\\text{轮}}=4\\,\\mathrm{F}_{1}-G_{A}=4\\times 400\\,\\mathrm{N}-1200\\,\\mathrm{N}=400\\,\\mathrm{N}$，\n（2）当拉力达到$F_{M}=500\\,\\mathrm{N}$时，滑轮组机械效率最高．\n∵$F_{M}=$1 | \n4 | \n（$G_{B}+G_{\\text{轮}}$），\n∴此时提升物体的重力：\n$G_{B}=4\\,\\mathrm{F}_{M}-G_{\\text{轮}}=4\\times 500\\,\\mathrm{N}-400\\,\\mathrm{N}=1600\\,\\mathrm{N}$，\n$\\eta _{M}=$W有用 | \nW总 | \n$=$GBh | \nFMs | \n$=$GBh | \nFM4h | \n$=$GB | \n4FM | \n$=$$1600\\,\\mathrm{N}$ | \n$4\\times 500\\,\\mathrm{N}$ | \n$=80\\%$．\n答：（1）求拉力$\\mathrm{F_{1}}$的功率为$160\\,\\mathrm{W}$、动滑轮的总重为$400\\,\\mathrm{N}$；\n（2）此滑轮组的最大机械效率为80%．\n点评：本题关键：一是利用好使用滑轮组时，不计绳重和轴摩擦，F=1 | \nn | \n（$G+G_{\\text{轮}}$）；二是利用好功率推导公式$P=Fv$；三是利用好$\\eta =$W有用 | \nW总 | \n$=$G h | \nFs | \n$=$G h | \nFnh | \n$=$G | \nnF | \n．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/16/db311d8b.png",
+      "local": "images/27/27b095a5a00a846ee8a6238e7283b49cb5f4d7f1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 62,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_edcbd761dcdd628484354129b02c1242",
+  "textHash": "02cff57b6f7e32053b7c",
+  "crawledAt": "2026-12-12T09:37:29.069Z"
+}

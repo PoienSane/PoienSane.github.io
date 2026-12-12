@@ -1,0 +1,41 @@
+{
+  "id": "abad0c7c2a7a2ac71c9eaad38b193408",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年江苏扬州中学教育集团树人学校中考二模物理试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>某建筑工地从相距$1000\\,\\mathrm{m}$处的$220\\,\\mathrm{V}$电源线上引来两根相同的导线作为乙地照明用电源，并在工地安装了一只合适的标有“3000R/kwh”单相电能表，当接入1盏标有“$220\\,\\mathrm{V}$ $500\\,\\mathrm{W}$”的白炽灯时发现灯的亮度较暗，检查员为确认灯泡两端的实际电压和导线电阻，做了这样的测试：让这盏灯发光，发现$45\\,\\mathrm{s}$内电能表转盘恰好转过12圈（灯泡电阻保持不变，电压对电能表记录没有影响），试求：</p> <p>（1）灯泡发光的实际功率；</p> <p>（2）加在灯泡两端的实际电压；</p> <p>（3）$1\\,\\mathrm{km}$长导线的电阻值。</p>",
+  "options": [],
+  "answer": "（1）$W=1.44\\times 10^{4}$ J， $P=320\\,\\mathrm{W}$（2）$R_{L}$ $=96.8\\,\\mathrm{\\Omega }$ ，$U=176\\,\\mathrm{V}$ （3）$R_{\\text{线}}=24.2\\,\\mathrm{\\Omega }$ ，</p> <p>12.1Ω/Km",
+  "analysis": "【解析】根据电能表转的圈数求出灯消耗的电能，然后由功率公式求出灯泡的实际功率．</p> <p>由题意知，灯泡的额定电压是$220\\,\\mathrm{V}$，额定功率是$500\\,\\mathrm{W}$，由电功率的变形公式$R=U^{2}/P$ </p> <p>求出灯泡电阻；已经求出灯泡的实际功率，由电功率公式$P=U^{2}/R$ </p> <p>的变形公式U= <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118193207463218/SYS201209111820106044709049_DA.files/image001.png\">求出灯泡的实际电压．由电功率的变形公式$I=P$ /U 求出流过灯泡的电流，由串联电路特点求出导线上损失的电压，最后由欧姆定律求出导线电阻．（1）电灯消耗的电能$W=1\\,\\mathrm{kW}$•h /3000R $\\times 12R=0.004\\,\\mathrm{kW}$•$h=1.44\\times 10^{4}\\,\\mathrm{J}$，</p> <p>灯泡的实际功率$P_{\\text{实}}=W/$ t $=1.44\\times 10^{4}\\,\\mathrm{J}/$ $45\\,\\mathrm{s}$ $=320\\,\\mathrm{W}$，</p> <p>（2）灯泡电阻$R_{L}=U$ $^{2}/P$ $=(220\\,\\mathrm{V})^{2}/$ $500\\,\\mathrm{W}$ $=96.8\\,\\mathrm{\\Omega }$，</p> <p>加在灯泡两端的实际电压</p> <p>$U_{\\text{实}}=$ <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118193207463218/SYS201209111820106044709049_DA.files/image002.png\"> $=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118193207463218/SYS201209111820106044709049_DA.files/image003.png\"> $=176\\,\\mathrm{V}$，</p> <p>（3）导线电流$I=P_{\\text{实}}$ $/U_{\\text{实}}$ $=320\\,\\mathrm{W}$ $176\\,\\mathrm{V}$ $\\approx 1.8\\,\\mathrm{A}$，</p> <p>导线上损失的电压$U_{\\text{线}}=U-U_{\\text{实}}=220\\,\\mathrm{V}-176\\,\\mathrm{V}=44\\,\\mathrm{V}$，</p> <p>导线总电阻$R_{\\text{总}}=U_{\\text{线/}}$ I $=44\\,\\mathrm{V}/$ $1.8\\,\\mathrm{A}$ $\\approx 24.4\\,\\mathrm{\\Omega }$，</p> <p>$1\\,\\mathrm{km}$长导线的电阻$R_{\\text{线}}=24.4\\,\\mathrm{\\Omega }/2$ $=12.2\\,\\mathrm{\\Omega }$，</p>",
+  "answerIsImage": false,
+  "stemText": "某建筑工地从相距$1000\\,\\mathrm{m}$处的$220\\,\\mathrm{V}$电源线上引来两根相同的导线作为乙地照明用电源，并在工地安装了一只合适的标有“3000R/kwh”单相电能表，当接入1盏标有“$220\\,\\mathrm{V}$ $500\\,\\mathrm{W}$”的白炽灯时发现灯的亮度较暗，检查员为确认灯泡两端的实际电压和导线电阻，做了这样的测试：让这盏灯发光，发现$45\\,\\mathrm{s}$内电能表转盘恰好转过12圈（灯泡电阻保持不变，电压对电能表记录没有影响），试求：\n （1）灯泡发光的实际功率；\n （2）加在灯泡两端的实际电压；\n （3）$1\\,\\mathrm{km}$长导线的电阻值。",
+  "answerText": "（1）$W=1.44\\times 10^{4}$ J， $P=320\\,\\mathrm{W}$（2）$R_{L}$ $=96.8\\,\\mathrm{\\Omega }$ ，$U=176\\,\\mathrm{V}$ （3）$R_{\\text{线}}=24.2\\,\\mathrm{\\Omega }$ ，\n 12.1Ω/Km 【解析】根据电能表转的圈数求出灯消耗的电能，然后由功率公式求出灯泡的实际功率．\n 由题意知，灯泡的额定电压是$220\\,\\mathrm{V}$，额定功率是$500\\,\\mathrm{W}$，由电功率的变形公式$R=U^{2}/P$ \n 求出灯泡电阻；已经求出灯泡的实际功率，由电功率公式$P=U^{2}/R$ \n 的变形公式U= [图]求出灯泡的实际电压．由电功率的变形公式$I=P$ /U 求出流过灯泡的电流，由串联电路特点求出导线上损失的电压，最后由欧姆定律求出导线电阻．（1）电灯消耗的电能$W=1\\,\\mathrm{kW}$•h /3000R $\\times 12R=0.004\\,\\mathrm{kW}$•$h=1.44\\times 10^{4}\\,\\mathrm{J}$，\n 灯泡的实际功率$P_{\\text{实}}=W/$ t $=1.44\\times 10^{4}\\,\\mathrm{J}/$ $45\\,\\mathrm{s}$ $=320\\,\\mathrm{W}$，\n （2）灯泡电阻$R_{L}=U$ $^{2}/P$ $=(220\\,\\mathrm{V})^{2}/$ $500\\,\\mathrm{W}$ $=96.8\\,\\mathrm{\\Omega }$，\n 加在灯泡两端的实际电压\n $U_{\\text{实}}=$ [图] $=$[图] $=176\\,\\mathrm{V}$，\n （3）导线电流$I=P_{\\text{实}}$ $/U_{\\text{实}}$ $=320\\,\\mathrm{W}$ $176\\,\\mathrm{V}$ $\\approx 1.8\\,\\mathrm{A}$，\n 导线上损失的电压$U_{\\text{线}}=U-U_{\\text{实}}=220\\,\\mathrm{V}-176\\,\\mathrm{V}=44\\,\\mathrm{V}$，\n 导线总电阻$R_{\\text{总}}=U_{\\text{线/}}$ I $=44\\,\\mathrm{V}/$ $1.8\\,\\mathrm{A}$ $\\approx 24.4\\,\\mathrm{\\Omega }$，\n $1\\,\\mathrm{km}$长导线的电阻$R_{\\text{线}}=24.4\\,\\mathrm{\\Omega }/2$ $=12.2\\,\\mathrm{\\Omega }$，",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118193207463218/SYS201209111820106044709049_DA.files/image001.png",
+      "local": "images/d5/d5b5b017195fb90047029dd1fe46b45ac2300e18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118193207463218/SYS201209111820106044709049_DA.files/image002.png",
+      "local": "images/7d/7d054a5cb342ab58813903e61cae458a5f0adcfa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118193207463218/SYS201209111820106044709049_DA.files/image003.png",
+      "local": "images/8d/8d1207a5e0dc4f76420bf856cfca0b7e70cb708a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_abad0c7c2a7a2ac71c9eaad38b193408",
+  "textHash": "6d562295ecde72a4c2e7",
+  "crawledAt": "2026-12-12T09:53:00.085Z"
+}

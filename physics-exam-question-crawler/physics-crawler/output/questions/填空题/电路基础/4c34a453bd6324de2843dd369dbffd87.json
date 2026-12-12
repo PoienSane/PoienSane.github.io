@@ -1,0 +1,33 @@
+{
+  "id": "4c34a453bd6324de2843dd369dbffd87",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "12．图1所示的电路中，电压表所用的量程不明，当开关闭合后，$\\mathrm{V_{1}}$和$\\mathrm{V_{2}}$的示数分别如图2（a）、（b）所示．则$\\mathrm{V_{1}}$用的量程是0～$15\\,\\mathrm{V}$，$\\mathrm{V_{2}}$用的量程是0～$3\\,\\mathrm{V}$，小灯泡$\\mathrm{L_{1}}$上的电压是$3.5\\,\\mathrm{V}$，灯$\\mathrm{L_{1}}$的功率和灯$\\mathrm{L_{2}}$的功率之比为7：5；若将它们并联在电路中，则在相同时间内，灯$\\mathrm{L_{1}}$消耗的电能和灯$\\mathrm{L_{2}}$消耗的电能之比为5：7（灯丝电阻不变）．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/9/d2b01f52.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 此电路为串联电路．$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$两端的电压之和等于$\\mathrm{V_{1}}$的示数，$\\mathrm{V_{2}}$的示数为$\\mathrm{L_{2}}$两端的电压．$\\mathrm{V_{1}}$的示数大于$\\mathrm{V_{2}}$的示数．若$\\mathrm{V_{2}}$选择0～$15\\,\\mathrm{V}$的量程，则$\\mathrm{V_{1}}$的示数总比$\\mathrm{V_{2}}$小，不符合题意．所以$\\mathrm{V_{2}}$应选择0～$3\\,\\mathrm{V}$的量程，$\\mathrm{V_{1}}$选择0～$15\\,\\mathrm{V}$的量程．$\\mathrm{L_{1}}$两端的电压应为$\\mathrm{V_{1}}$示数与$\\mathrm{V_{2}}$示数之差．</p><p><b>解答</b> 解：由图知，两灯泡串联，$\\mathrm{V_{1}}$测量总电压，$\\mathrm{V_{2}}$测量$\\mathrm{L_{2}}$两端的电压，$\\mathrm{V_{1}}$的示数应大于$\\mathrm{V_{2}}$的示数，观察图中两电压表的示数，可知$\\mathrm{V_{1}}$应选择0～$15\\,\\mathrm{V}$的量程，读数为$6\\,\\mathrm{V}$，<br>$\\mathrm{V_{2}}$应选择0～$3\\,\\mathrm{V}$的量程，读数为$2.5\\,\\mathrm{V}$．$\\mathrm{L_{1}}$两端的电压为两电压表示数之差，既：$6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$．<br>因为串联，所以电流相等，则$\\mathrm{U_{1}}$：$U_{2}=\\frac{I{R}_{1}}{I{R}_{2}}=R_{1}$：$\\mathrm{R_{2}}$；<br>所以$\\mathrm{R_{1}}$：$R_{2}=U_{1}$：$U_{2}=3.5\\,\\mathrm{V}$：$2.5\\,\\mathrm{V}=7$：5；<br>电功率之比：$\\mathrm{P_{1}}$：$P_{2}=\\frac{{U}_{1}I}{{U}_{2}I}=\\frac{{U}_{1}}{{U}_{2}}=7$：5；<br>并联时，电压相等，相同时间电流做功之比：<br>$\\mathrm{W_{1}}$：$W_{2}=\\frac{{U}^{2}}{{R}_{1}}$t：$\\frac{{U}^{2}}{{R}_{2}}t=R_{2}$：$R_{1}=5$：7．<br>故答案为：0～15；0～3；$3.5\\,\\mathrm{V}$；7：5；5：7．</p><p><b>点评</b> 此题综合考查了串联电路中分压的关系、欧姆定律的应用、电功率和电功公式的应用及电压表量程的选取和读数，在分析时要根据串联或并联的特点选择合适的公式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "12．图1所示的电路中，电压表所用的量程不明，当开关闭合后，$\\mathrm{V_{1}}$和$\\mathrm{V_{2}}$的示数分别如图2（a）、（b）所示．则$\\mathrm{V_{1}}$用的量程是0～$15\\,\\mathrm{V}$，$\\mathrm{V_{2}}$用的量程是0～$3\\,\\mathrm{V}$，小灯泡$\\mathrm{L_{1}}$上的电压是$3.5\\,\\mathrm{V}$，灯$\\mathrm{L_{1}}$的功率和灯$\\mathrm{L_{2}}$的功率之比为7：5；若将它们并联在电路中，则在相同时间内，灯$\\mathrm{L_{1}}$消耗的电能和灯$\\mathrm{L_{2}}$消耗的电能之比为5：7（灯丝电阻不变）．\n[图]",
+  "answerText": "分析 此电路为串联电路．$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$两端的电压之和等于$\\mathrm{V_{1}}$的示数，$\\mathrm{V_{2}}$的示数为$\\mathrm{L_{2}}$两端的电压．$\\mathrm{V_{1}}$的示数大于$\\mathrm{V_{2}}$的示数．若$\\mathrm{V_{2}}$选择0～$15\\,\\mathrm{V}$的量程，则$\\mathrm{V_{1}}$的示数总比$\\mathrm{V_{2}}$小，不符合题意．所以$\\mathrm{V_{2}}$应选择0～$3\\,\\mathrm{V}$的量程，$\\mathrm{V_{1}}$选择0～$15\\,\\mathrm{V}$的量程．$\\mathrm{L_{1}}$两端的电压应为$\\mathrm{V_{1}}$示数与$\\mathrm{V_{2}}$示数之差．\n解答 解：由图知，两灯泡串联，$\\mathrm{V_{1}}$测量总电压，$\\mathrm{V_{2}}$测量$\\mathrm{L_{2}}$两端的电压，$\\mathrm{V_{1}}$的示数应大于$\\mathrm{V_{2}}$的示数，观察图中两电压表的示数，可知$\\mathrm{V_{1}}$应选择0～$15\\,\\mathrm{V}$的量程，读数为$6\\,\\mathrm{V}$，\n$\\mathrm{V_{2}}$应选择0～$3\\,\\mathrm{V}$的量程，读数为$2.5\\,\\mathrm{V}$．$\\mathrm{L_{1}}$两端的电压为两电压表示数之差，既：$6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$．\n因为串联，所以电流相等，则$\\mathrm{U_{1}}$：$U_{2}=\\frac{I{R}_{1}}{I{R}_{2}}=R_{1}$：$\\mathrm{R_{2}}$；\n所以$\\mathrm{R_{1}}$：$R_{2}=U_{1}$：$U_{2}=3.5\\,\\mathrm{V}$：$2.5\\,\\mathrm{V}=7$：5；\n电功率之比：$\\mathrm{P_{1}}$：$P_{2}=\\frac{{U}_{1}I}{{U}_{2}I}=\\frac{{U}_{1}}{{U}_{2}}=7$：5；\n并联时，电压相等，相同时间电流做功之比：\n$\\mathrm{W_{1}}$：$W_{2}=\\frac{{U}^{2}}{{R}_{1}}$t：$\\frac{{U}^{2}}{{R}_{2}}t=R_{2}$：$R_{1}=5$：7．\n故答案为：0～15；0～3；$3.5\\,\\mathrm{V}$；7：5；5：7．\n点评 此题综合考查了串联电路中分压的关系、欧姆定律的应用、电功率和电功公式的应用及电压表量程的选取和读数，在分析时要根据串联或并联的特点选择合适的公式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/9/d2b01f52.png",
+      "local": "images/26/2603fd8615b9c459fe747e941c0e3394f5d3c596.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 65,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4c34a453bd6324de2843dd369dbffd87",
+  "textHash": "9bc51a29db143243b288",
+  "crawledAt": "2026-12-12T09:20:52.206Z"
+}

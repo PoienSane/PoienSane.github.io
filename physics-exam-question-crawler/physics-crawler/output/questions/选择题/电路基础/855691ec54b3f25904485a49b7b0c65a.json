@@ -1,0 +1,69 @@
+{
+  "id": "855691ec54b3f25904485a49b7b0c65a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路中，电源电压不变，R1为定值电阻，R2为滑动变阻器（a、b为其两端点）闭合开关S，当滑片P在某一端点时，电流表示数为$0.1\\,\\mathrm{A}$．R2消耗的电功率为$1\\,\\mathrm{W}$；当滑片P移动至某一位置时，电流表示数为$0.4\\,\\mathrm{A}$，R2消耗的电功率为$1.6\\,\\mathrm{W}$，则当滑片P从a移到b时</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_ST/SYS201908310808340977136785_ST.001.png\" width=\"102\" height=\"78\"></p><p>A. 电流表示数变化了0.6 A</p><p>B. 电压表示数变化了6 V</p><p>C. R1消耗的电功率变化了$5\\,\\mathrm{W}$</p><p>D. 电路消耗的总功率变化了6 W</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>由电路图可知，R1与R2串联，电压表测R2两端的电压，电流表测电路中的电流。</p><p>因当滑片P在某一端点时电流表示数$0.1\\,\\mathrm{A}$小于当滑片P移动至某一位置时电流表示数$0.4\\,\\mathrm{A}$，所以滑片P在该端点时接入电路的阻值最大，即滑片位于b端，</p><p>由P＝UI可得，R2两端的电压：</p><p>U2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.001.png\" width=\"15\" height=\"38\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.002.png\" width=\"27\" height=\"33\" class=\"math-img\">＝$10\\,\\mathrm{V}$，</p><p>由I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.003.png\" width=\"10\" height=\"33\" class=\"math-img\">可得，滑动变阻器的最大阻值：</p><p>R2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.004.png\" width=\"16\" height=\"38\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.005.png\" width=\"27\" height=\"33\" class=\"math-img\">＝$100\\,\\mathrm{\\Omega }$，</p><p>因串联电路中总电压等于各分电压之和，</p><p>所以，电源电压：U＝I1R1+U2＝$0.1\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}$；</p><p>当滑片P移动至某一位置时，电流表示数为$0.4\\,\\mathrm{A}$，滑动变阻器两端的电压：</p><p>U2′＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.006.png\" width=\"15\" height=\"41\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.007.png\" width=\"31\" height=\"33\" class=\"math-img\">＝$4\\,\\mathrm{V}$，</p><p>所以电源电压：U＝I2R1+U2′＝$0.4\\,\\mathrm{A}\\times R1+4\\,\\mathrm{V}$，</p><p>因电源的电压不变，所以，$0.1\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}$＝$0.4\\,\\mathrm{A}\\times R1+4\\,\\mathrm{V}$，</p><p>解得：R1＝$20\\,\\mathrm{\\Omega }$，</p><p>电源电压：U＝I1R1+U2＝$0.1\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }+10\\,\\mathrm{V}$＝$12\\,\\mathrm{V}$；</p><p>当P在a端时，R2连入阻值为0，则电压表的示数为0，电路为R1的简单电路；</p><p>电流表最大示数：</p><p>I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.008.png\" width=\"15\" height=\"35\" class=\"math-img\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.009.png\" width=\"25\" height=\"33\" class=\"math-img\">＝$0.6\\,\\mathrm{A}$，</p><p>R1消耗的电功率与电路消耗的总功率相等，</p><p>所以P1＝P＝UI＝$12\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}$＝$7.2\\,\\mathrm{W}$；</p><p>当P在b端时，电路中的电流I′＝$0.1\\,\\mathrm{A}$，电压表示数U2＝$10\\,\\mathrm{V}$，</p><p>R1消耗的电功率：P1′＝（I′）2R1＝（$0.1\\,\\mathrm{A}$）$2\\times 20\\,\\mathrm{\\Omega }$＝$0.2\\,\\mathrm{W}$，</p><p>电路消耗的总功率：P′＝UI′＝$12\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}$＝$1.2\\,\\mathrm{W}$，</p><p>则当滑片P从a移到b的过程中：</p><p>电流表示数变化了$\\Delta I$＝I﹣I′＝$0.6\\,\\mathrm{A}$﹣$0.1\\,\\mathrm{A}$＝$0.5\\,\\mathrm{A}$，故A错误；</p><p>电压表变化了$\\Delta U2$＝$10\\,\\mathrm{V}$﹣$0\\,\\mathrm{V}$＝$10\\,\\mathrm{V}$，故B错误；</p><p>R1消耗的电功率变化了$\\Delta P1$＝P1﹣P1′＝$7.2\\,\\mathrm{W}$﹣$0.2\\,\\mathrm{W}$＝$7\\,\\mathrm{W}$，故C错误；</p><p>电路消耗的总功率变化了$\\Delta P$＝P﹣P′＝$7.2\\,\\mathrm{W}$﹣$1.2\\,\\mathrm{W}$＝$6\\,\\mathrm{W}$，故D正确。</p><p>故选：D。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，电源电压不变，R1为定值电阻，R2为滑动变阻器（a、b为其两端点）闭合开关S，当滑片P在某一端点时，电流表示数为$0.1\\,\\mathrm{A}$．R2消耗的电功率为$1\\,\\mathrm{W}$；当滑片P移动至某一位置时，电流表示数为$0.4\\,\\mathrm{A}$，R2消耗的电功率为$1.6\\,\\mathrm{W}$，则当滑片P从a移到b时\n[图]\nA. 电流表示数变化了0.6 A\nB. 电压表示数变化了6 V\nC. R1消耗的电功率变化了$5\\,\\mathrm{W}$\nD. 电路消耗的总功率变化了6 W",
+  "answerText": "D 【解析】\n由电路图可知，R1与R2串联，电压表测R2两端的电压，电流表测电路中的电流。\n因当滑片P在某一端点时电流表示数$0.1\\,\\mathrm{A}$小于当滑片P移动至某一位置时电流表示数$0.4\\,\\mathrm{A}$，所以滑片P在该端点时接入电路的阻值最大，即滑片位于b端，\n由P＝UI可得，R2两端的电压：\nU2＝[图]$=$[图]＝$10\\,\\mathrm{V}$，\n由I＝[图]可得，滑动变阻器的最大阻值：\nR2＝[图]$=$[图]＝$100\\,\\mathrm{\\Omega }$，\n因串联电路中总电压等于各分电压之和，\n所以，电源电压：U＝I1R1+U2＝$0.1\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}$；\n当滑片P移动至某一位置时，电流表示数为$0.4\\,\\mathrm{A}$，滑动变阻器两端的电压：\nU2′＝[图]＝[图]＝$4\\,\\mathrm{V}$，\n所以电源电压：U＝I2R1+U2′＝$0.4\\,\\mathrm{A}\\times R1+4\\,\\mathrm{V}$，\n因电源的电压不变，所以，$0.1\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}$＝$0.4\\,\\mathrm{A}\\times R1+4\\,\\mathrm{V}$，\n解得：R1＝$20\\,\\mathrm{\\Omega }$，\n电源电压：U＝I1R1+U2＝$0.1\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }+10\\,\\mathrm{V}$＝$12\\,\\mathrm{V}$；\n当P在a端时，R2连入阻值为0，则电压表的示数为0，电路为R1的简单电路；\n电流表最大示数：\nI＝[图]＝[图]＝$0.6\\,\\mathrm{A}$，\nR1消耗的电功率与电路消耗的总功率相等，\n所以P1＝P＝UI＝$12\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}$＝$7.2\\,\\mathrm{W}$；\n当P在b端时，电路中的电流I′＝$0.1\\,\\mathrm{A}$，电压表示数U2＝$10\\,\\mathrm{V}$，\nR1消耗的电功率：P1′＝（I′）2R1＝（$0.1\\,\\mathrm{A}$）$2\\times 20\\,\\mathrm{\\Omega }$＝$0.2\\,\\mathrm{W}$，\n电路消耗的总功率：P′＝UI′＝$12\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}$＝$1.2\\,\\mathrm{W}$，\n则当滑片P从a移到b的过程中：\n电流表示数变化了$\\Delta I$＝I﹣I′＝$0.6\\,\\mathrm{A}$﹣$0.1\\,\\mathrm{A}$＝$0.5\\,\\mathrm{A}$，故A错误；\n电压表变化了$\\Delta U2$＝$10\\,\\mathrm{V}$﹣$0\\,\\mathrm{V}$＝$10\\,\\mathrm{V}$，故B错误；\nR1消耗的电功率变化了$\\Delta P1$＝P1﹣P1′＝$7.2\\,\\mathrm{W}$﹣$0.2\\,\\mathrm{W}$＝$7\\,\\mathrm{W}$，故C错误；\n电路消耗的总功率变化了$\\Delta P$＝P﹣P′＝$7.2\\,\\mathrm{W}$﹣$1.2\\,\\mathrm{W}$＝$6\\,\\mathrm{W}$，故D正确。\n故选：D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_ST/SYS201908310808340977136785_ST.001.png",
+      "local": "images/3c/3c767971f4e16c33ad818c956ecbdd87a3adcc26.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.001.png",
+      "local": "images/79/79c97afd077729e2b140ce52a3edd04d8ad6b1cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.002.png",
+      "local": "images/92/922bbe0cc9332b0e05ad0cb7d97ae3abad61b89f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.003.png",
+      "local": "images/30/3021fe7eecc53fe0c24b8af295399da0d0774e55.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.004.png",
+      "local": "images/9f/9f5d665ddd843276db5b6bbf557addc066eee413.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.005.png",
+      "local": "images/d5/d5878bc4176ed8991381da244f8f6c55143ad545.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.006.png",
+      "local": "images/17/172326ba72f211f17b23206d88d7462ec69529ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.007.png",
+      "local": "images/ed/eda6863e22b9604ccf3f451d7fa263a0bdebac35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.008.png",
+      "local": "images/06/0670350bca0d119de18a48d40065b9db050e52e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/31/08/ad0846f4/SYS201908310808340977136785_DA/SYS201908310808340977136785_DA.009.png",
+      "local": "images/72/72adec754ab09af36249b5a10adb89de619743fb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_855691ec54b3f25904485a49b7b0c65a",
+  "textHash": "c803a86c2fd6ba88c209",
+  "crawledAt": "2026-12-12T09:53:21.347Z"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "3289f7685c25b34c3bd7c46b142cef50",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在电源电压不变的某一电路中，接入一个可调温的电热器，电热器内部有两根阻值不相等的电热丝．当两根电热丝串联使用时，电热器消耗的电功率为$220\\,\\mathrm{W}$；当只使用其中一根阻值较大的电热丝时，电热器消耗的电功率为$330\\,\\mathrm{W}$．若将两根电热丝并联使用，则电热器消耗的电功率为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$770\\,\\mathrm{W}$"
+    },
+    {
+      "label": "B",
+      "html": "$880\\,\\mathrm{W}$"
+    },
+    {
+      "label": "C",
+      "html": "$990\\,\\mathrm{W}$"
+    },
+    {
+      "label": "D",
+      "html": "$1100\\,\\mathrm{W}$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：已知两根电热丝串联使用时电热器消耗的总功率，可利用公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">求出两根电热丝串联后的总电阻；又已知只使用其中一根阻值较大的电热丝时电热器消耗的功率，可利用公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">求出阻值较大的电热丝的电阻，即可求出阻值较小的电热丝的电阻，再利用公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">求出阻值较小的电热丝的功率．则可求出两根电热丝并联使用时电热器消耗的总功率．<br>解答：当两根电热丝串联使用时，则<br>$R_{\\text{串}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/258421.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/258422.png\">$=220\\,\\mathrm{\\Omega }$，<br>当只使用其中一根阻值较大的电热丝时，则<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/508644.png\">$\\approx 146.7\\,\\mathrm{\\Omega }$，<br>故$R_{2}=R_{\\text{串}}-R_{1}=220\\,\\mathrm{\\Omega }-146.7\\,\\mathrm{\\Omega }=73.3\\,\\mathrm{\\Omega }$，<br>两根电热丝并联使用，<br>$P_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19015.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/508645.png\">$\\approx 660\\,\\mathrm{W}$，<br>$P_{\\text{并}}=P_{1}+P_{2}=330\\,\\mathrm{W}+660\\,\\mathrm{W}=990\\,\\mathrm{W}$．<br>故选C．<br>点评：本题考查电阻和功率的计算，关键是选择合适的电功率计算公式以及其变形的灵活应用．",
+  "answerIsImage": false,
+  "stemText": "在电源电压不变的某一电路中，接入一个可调温的电热器，电热器内部有两根阻值不相等的电热丝．当两根电热丝串联使用时，电热器消耗的电功率为$220\\,\\mathrm{W}$；当只使用其中一根阻值较大的电热丝时，电热器消耗的电功率为$330\\,\\mathrm{W}$．若将两根电热丝并联使用，则电热器消耗的电功率为",
+  "answerText": "C 分析：已知两根电热丝串联使用时电热器消耗的总功率，可利用公式R=[图]求出两根电热丝串联后的总电阻；又已知只使用其中一根阻值较大的电热丝时电热器消耗的功率，可利用公式R=[图]求出阻值较大的电热丝的电阻，即可求出阻值较小的电热丝的电阻，再利用公式P=[图]求出阻值较小的电热丝的功率．则可求出两根电热丝并联使用时电热器消耗的总功率．\n解答：当两根电热丝串联使用时，则\n$R_{\\text{串}}=$[图]$=$[图]$=220\\,\\mathrm{\\Omega }$，\n当只使用其中一根阻值较大的电热丝时，则\n$R_{1}=$[图]$=$[图]$\\approx 146.7\\,\\mathrm{\\Omega }$，\n故$R_{2}=R_{\\text{串}}-R_{1}=220\\,\\mathrm{\\Omega }-146.7\\,\\mathrm{\\Omega }=73.3\\,\\mathrm{\\Omega }$，\n两根电热丝并联使用，\n$P_{2}=$[图]$=$[图]$\\approx 660\\,\\mathrm{W}$，\n$P_{\\text{并}}=P_{1}+P_{2}=330\\,\\mathrm{W}+660\\,\\mathrm{W}=990\\,\\mathrm{W}$．\n故选C．\n点评：本题考查电阻和功率的计算，关键是选择合适的电功率计算公式以及其变形的灵活应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19319.png",
+      "local": "images/f3/f331095a704444685d2b124ebfecc19b37e3c316.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/258421.png",
+      "local": "images/3a/3a48f050436453ad30940e388728bd7b638b1c2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/258422.png",
+      "local": "images/9a/9ab8c81b3ce6bee1b027ea8b757ae964f41d4f6d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176769.png",
+      "local": "images/81/81e089a4cda8e97458fb140b7ecc9114a5881f16.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/508644.png",
+      "local": "images/d4/d49fdf7dba5dd10a781f195fc68ae3687233d6b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19015.png",
+      "local": "images/06/06bb43f477709ed10793923403239abc80b01395.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/508645.png",
+      "local": "images/e4/e48421f65ee5751eb8c5a404668c097aed142f49.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_3289f7685c25b34c3bd7c46b142cef50",
+  "textHash": "aab4044c6e318bb59dd4",
+  "crawledAt": "2026-12-12T09:54:19.622Z"
+}

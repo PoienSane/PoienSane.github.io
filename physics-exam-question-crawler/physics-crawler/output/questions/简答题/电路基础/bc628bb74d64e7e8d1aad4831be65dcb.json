@@ -1,0 +1,41 @@
+{
+  "id": "bc628bb74d64e7e8d1aad4831be65dcb",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年重庆市万盛区中考物理模拟试卷（解析版）",
+  "year": "2007",
+  "province": "重庆",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，当电源电压为$4\\,\\mathrm{V}$时，电压表的示数为$1\\,\\mathrm{V}$．当电源电压增至$12\\,\\mathrm{V}$时，电流表的示数为$0.5\\,\\mathrm{A}$．求电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070018_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路电流，电压表测电阻$\\mathrm{R_{1}}$两端的电压；根据串联电路特点与欧姆定律列方程，然后解方程求出两电阻的阻值．<br><em>解答：</em>解：（1）电源电压$U=4\\,\\mathrm{V}$时，$U=U_{1}+I_{1}R_{2}$，$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070018_DA/0.png\">，即：$4\\,\\mathrm{V}=1\\,\\mathrm{V}+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070018_DA/1.png\">$\\times R_{2}$，则$R_{2}=3R_{1}$①；<br>（2）电源电压U′$=12\\,\\mathrm{V}$时，则U′$=I$′（$R_{1}+R_{2}$），即：$12\\,\\mathrm{V}=0.5\\,\\mathrm{A}\\times$（$R_{1}+R_{2}$） ②，<br>把①代入②，解得：$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=18\\,\\mathrm{\\Omega }$．<br>答：电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为$6\\,\\mathrm{\\Omega }$与$18\\,\\mathrm{\\Omega }$．<br><em>点评：</em>分析清楚电路结构、明确电路结构，熟练应用串联电路的特点及欧姆定律是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，当电源电压为$4\\,\\mathrm{V}$时，电压表的示数为$1\\,\\mathrm{V}$．当电源电压增至$12\\,\\mathrm{V}$时，电流表的示数为$0.5\\,\\mathrm{A}$．求电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值．\n[图]",
+  "answerText": "分析：由电路图知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路电流，电压表测电阻$\\mathrm{R_{1}}$两端的电压；根据串联电路特点与欧姆定律列方程，然后解方程求出两电阻的阻值．\n解答：解：（1）电源电压$U=4\\,\\mathrm{V}$时，$U=U_{1}+I_{1}R_{2}$，$I_{1}=$[图]，即：$4\\,\\mathrm{V}=1\\,\\mathrm{V}+$[图]$\\times R_{2}$，则$R_{2}=3R_{1}$①；\n（2）电源电压U′$=12\\,\\mathrm{V}$时，则U′$=I$′（$R_{1}+R_{2}$），即：$12\\,\\mathrm{V}=0.5\\,\\mathrm{A}\\times$（$R_{1}+R_{2}$） ②，\n把①代入②，解得：$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=18\\,\\mathrm{\\Omega }$．\n答：电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为$6\\,\\mathrm{\\Omega }$与$18\\,\\mathrm{\\Omega }$．\n点评：分析清楚电路结构、明确电路结构，熟练应用串联电路的特点及欧姆定律是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070018_ST/images0.png",
+      "local": "images/27/27daca9246d8ebed0156f23373bac992f24c1532.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070018_DA/0.png",
+      "local": "images/51/516930cf0f4025842cfda57d191a1334e97302d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070018_DA/1.png",
+      "local": "images/3f/3f8785e518ce6d45309f855f3c64901a973530bb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bc628bb74d64e7e8d1aad4831be65dcb",
+  "textHash": "d8930fdd0cf3128a1e90",
+  "crawledAt": "2026-12-12T08:58:40.564Z"
+}

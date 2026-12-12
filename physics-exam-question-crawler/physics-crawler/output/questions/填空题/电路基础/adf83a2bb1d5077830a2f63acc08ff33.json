@@ -1,0 +1,49 @@
+{
+  "id": "adf83a2bb1d5077830a2f63acc08ff33",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年广东省汕尾市河田中学九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2010",
+  "province": "广东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "有一个“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的小灯泡，如果接在$36\\,\\mathrm{V}$的电源并要求能使其正常发光，必须<u> </u>联一个<u> </u>$\\Omega$的电阻，这个电阻消耗的电功率是<u> </u>W．",
+  "options": [],
+  "answer": "<em>分析：</em>已知灯泡的额定电压和额定功率，根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/0.png\">可求正常发光时的电流，现在电源电压大于灯泡的额定电压，需要串联一个电阻分压，串联电阻两端的电压等于电源电压与灯泡额定电压之差，再利用欧姆定律求出串联电阻的阻值，再利用公式$P=UI$求出这个电阻消耗的电功率．<br><em>解答：</em>解：灯泡正常发光时的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/2.png\">$=0.5\\,\\mathrm{A}$，串联电阻两端的电压$U_{1}=U-U_{L}=36\\,\\mathrm{V}-12\\,\\mathrm{V}=24\\,\\mathrm{V}$，<br>所以串联电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/4.png\">$=48\\,\\mathrm{\\Omega }$，<br>这个电阻消耗的电功率是$P=U_{1}I=24\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=12\\,\\mathrm{W}$．<br>故答案为：串；48；12．<br><em>点评：</em>本题考查电流、电压、电阻和电功率的计算，关键是公式及其变形的灵活运用，要知道串联分压的道理．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一个“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的小灯泡，如果接在$36\\,\\mathrm{V}$的电源并要求能使其正常发光，必须 联一个 $\\Omega$的电阻，这个电阻消耗的电功率是 W．",
+  "answerText": "分析：已知灯泡的额定电压和额定功率，根据公式I=[图]可求正常发光时的电流，现在电源电压大于灯泡的额定电压，需要串联一个电阻分压，串联电阻两端的电压等于电源电压与灯泡额定电压之差，再利用欧姆定律求出串联电阻的阻值，再利用公式$P=UI$求出这个电阻消耗的电功率．\n解答：解：灯泡正常发光时的电流I=[图]$=$[图]$=0.5\\,\\mathrm{A}$，串联电阻两端的电压$U_{1}=U-U_{L}=36\\,\\mathrm{V}-12\\,\\mathrm{V}=24\\,\\mathrm{V}$，\n所以串联电阻R=[图]$=$[图]$=48\\,\\mathrm{\\Omega }$，\n这个电阻消耗的电功率是$P=U_{1}I=24\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=12\\,\\mathrm{W}$．\n故答案为：串；48；12．\n点评：本题考查电流、电压、电阻和电功率的计算，关键是公式及其变形的灵活运用，要知道串联分压的道理．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/0.png",
+      "local": "images/8c/8c7468c2fd83fedfab6afb0081d2d75e3b30be60.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/1.png",
+      "local": "images/92/924663486e2d08053023ef32cb193ea079aea792.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/2.png",
+      "local": "images/f6/f62dfe9bc3d7845191d5ee50f0e0aa65873221e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/3.png",
+      "local": "images/db/db9286277d85cc52e278597a896cf7cb95277bb7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180655266114164/SYS201311041806552661141017_DA/4.png",
+      "local": "images/11/11c6191937c811194d5f9cad2199770f5e59c0fa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_adf83a2bb1d5077830a2f63acc08ff33",
+  "textHash": "8f661d74c1ba2ee91ee1",
+  "crawledAt": "2026-12-12T08:44:58.978Z"
+}

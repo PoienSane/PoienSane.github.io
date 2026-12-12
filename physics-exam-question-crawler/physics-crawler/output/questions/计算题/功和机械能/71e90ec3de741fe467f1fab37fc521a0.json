@@ -1,0 +1,33 @@
+{
+  "id": "71e90ec3de741fe467f1fab37fc521a0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/77/ea5af8e6.png\">在某建筑工地上，工人用如图所示的滑轮组将重为$1200\\,\\mathrm{N}$的建筑材料从地面运到高$20\\,\\mathrm{m}$的楼上，手竖直向上的拉力是$500\\,\\mathrm{N}$，在这个过裎中，求：<br>（1）工人做的额外功是多少？<br>（2）滑轮组的机械效率是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$W=Gh$求出有用功，根据$s=3\\,\\mathrm{h}$求出拉力移动距离，根据$W=Fs$求出总功，减去有用功即为额外功；<br>（2）根据$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>求出机械效率．</p><p><em>解答：</em>已知：建筑材料重力$G=1200\\,\\mathrm{N}$，高度$h=20\\,\\mathrm{m}$，拉力$F=500\\,\\mathrm{N}$，$n=3$<br>求：（1）工人做的额外功$W_{\\text{额}}=$？（2）滑轮组的机械效率$\\eta =$？<br>解：（1）有用功：<br>$W_{\\text{有用}}=Gh=1200\\,\\mathrm{N}\\times 20\\,\\mathrm{m}=24000\\,\\mathrm{J}$；<br>拉力移动距离：<br>$s=3\\,\\mathrm{h}=3\\times 20\\,\\mathrm{m}=60\\,\\mathrm{m}$，<br>总功：<br>$W_{\\text{总}}=Fs=500\\,\\mathrm{N}\\times 60\\,\\mathrm{m}=30000\\,\\mathrm{J}$，<br>额外功：<br>$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=30000\\,\\mathrm{J}-24000\\,\\mathrm{J}=6000\\,\\mathrm{J}$；<br>（2）滑轮组的机械效率：<br>$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$24000\\,\\mathrm{J}$</td></tr><tr><td>$30000\\,\\mathrm{J}$</td></tr></tbody></table>$\\times 100\\%=80\\%$．<br>答：（1）工人做的额外功为$6000\\,\\mathrm{J}$；<br>（2）滑轮组的机械效率为80%．</p><p><em>点评：</em>此题主要考查的是学生对有用功、总功、额外功、机械效率计算公式的理解和掌握，基础性题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在某建筑工地上，工人用如图所示的滑轮组将重为$1200\\,\\mathrm{N}$的建筑材料从地面运到高$20\\,\\mathrm{m}$的楼上，手竖直向上的拉力是$500\\,\\mathrm{N}$，在这个过裎中，求：\n（1）工人做的额外功是多少？\n（2）滑轮组的机械效率是多大？",
+  "answerText": "分析：（1）根据$W=Gh$求出有用功，根据$s=3\\,\\mathrm{h}$求出拉力移动距离，根据$W=Fs$求出总功，减去有用功即为额外功；\n（2）根据$\\eta =$W有用 | \nW总 | \n求出机械效率．\n解答：已知：建筑材料重力$G=1200\\,\\mathrm{N}$，高度$h=20\\,\\mathrm{m}$，拉力$F=500\\,\\mathrm{N}$，$n=3$\n求：（1）工人做的额外功$W_{\\text{额}}=$？（2）滑轮组的机械效率$\\eta =$？\n解：（1）有用功：\n$W_{\\text{有用}}=Gh=1200\\,\\mathrm{N}\\times 20\\,\\mathrm{m}=24000\\,\\mathrm{J}$；\n拉力移动距离：\n$s=3\\,\\mathrm{h}=3\\times 20\\,\\mathrm{m}=60\\,\\mathrm{m}$，\n总功：\n$W_{\\text{总}}=Fs=500\\,\\mathrm{N}\\times 60\\,\\mathrm{m}=30000\\,\\mathrm{J}$，\n额外功：\n$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=30000\\,\\mathrm{J}-24000\\,\\mathrm{J}=6000\\,\\mathrm{J}$；\n（2）滑轮组的机械效率：\n$\\eta =$W有用 | \nW总 | \n$\\times 100\\%=$$24000\\,\\mathrm{J}$ | \n$30000\\,\\mathrm{J}$ | \n$\\times 100\\%=80\\%$．\n答：（1）工人做的额外功为$6000\\,\\mathrm{J}$；\n（2）滑轮组的机械效率为80%．\n点评：此题主要考查的是学生对有用功、总功、额外功、机械效率计算公式的理解和掌握，基础性题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/77/ea5af8e6.png",
+      "local": "images/35/3573e45acc2c94506a0ef84642c0392992eb1443.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_71e90ec3de741fe467f1fab37fc521a0",
+  "textHash": "7c6b7f7e02fc0a390649",
+  "crawledAt": "2026-12-12T08:54:52.555Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "18b9d779dd9f51fedb20c700e9cadf00",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201210/17/13fdc232.png\">如图甲所示是小明同学安装的家用调光灯电路图，所用灯泡如图乙字样，滑动变阻器的最大阻值为$1210\\,\\mathrm{\\Omega }$，求：<br>（1）分析当滑动变阻器滑片向右滑动时，灯泡亮度变化情况．<br>（2）灯泡正常工作$10\\,\\mathrm{h}$，消耗的电能是多少kW?h．<br>（3）该灯泡正常发光时的电阻和电流．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，灯泡与滑动变阻器串联，根据滑片的移动可知电路中电阻的变化，根据欧姆定律可知电路中电流的变化，再根据$P=I^{2}R$可知灯泡实际功率的变化，根据灯泡的亮暗取决于实际功率的大小可知灯泡亮度的变化；<br>（2）灯泡正常工作时的功率和额定功率相等，根据$W=Pt$求出灯泡正常工作$10\\,\\mathrm{h}$消耗的电能；<br>（3）根据$P=UI$求出灯泡正常发光时的电流，再根据欧姆定律求出灯泡的电阻．</p><p><em>解答：</em>解：（1）由电路图可知，灯泡与滑动变阻器串联，<br>当滑动变阻器滑片向右滑动时，接入电路中的电阻变大，电路中的总电阻变大，<br>根据欧姆定律可知，电路中的电流变小，根据$P=I^{2}R$可知灯泡的实际功率变小，灯泡变暗；<br>（2）灯泡正常工作时的功率$P=40\\,\\mathrm{W}=0.04KW$，<br>正常工作$10\\,\\mathrm{h}$消耗的电能$W=Pt=0.04KW\\times 10\\,\\mathrm{h}=0.4KW$?h；<br>（3）根据$P=UI$可得：<br>灯泡正常工作时的电流I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$40\\,\\mathrm{W}$</td></tr><tr><td>$220\\,\\mathrm{V}$</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>11</td></tr></tbody></table>$A\\approx 0.18\\,\\mathrm{A}$，<br>根据I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可得：<br>灯泡的电阻R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$220\\,\\mathrm{V}$</td></tr><tr><td><table><tbody><tr><td>2</td></tr><tr><td>11</td></tr></tbody></table>A</td></tr></tbody></table>$=1210\\,\\mathrm{\\Omega }$．<br>答：（1）当滑动变阻器滑片向右滑动时，灯泡变暗；<br>（2）灯泡正常工作$10\\,\\mathrm{h}$，消耗的电能是0.4KW?h；<br>（3）该灯泡正常发光时的电阻为$1210\\,\\mathrm{\\Omega }$，电流约为$0.18\\,\\mathrm{A}$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式、电功公式的灵活应用，关键是知道灯泡正常工作时的功率和额定功率相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示是小明同学安装的家用调光灯电路图，所用灯泡如图乙字样，滑动变阻器的最大阻值为$1210\\,\\mathrm{\\Omega }$，求：\n（1）分析当滑动变阻器滑片向右滑动时，灯泡亮度变化情况．\n（2）灯泡正常工作$10\\,\\mathrm{h}$，消耗的电能是多少kW?h．\n（3）该灯泡正常发光时的电阻和电流．",
+  "answerText": "分析：（1）由电路图可知，灯泡与滑动变阻器串联，根据滑片的移动可知电路中电阻的变化，根据欧姆定律可知电路中电流的变化，再根据$P=I^{2}R$可知灯泡实际功率的变化，根据灯泡的亮暗取决于实际功率的大小可知灯泡亮度的变化；\n（2）灯泡正常工作时的功率和额定功率相等，根据$W=Pt$求出灯泡正常工作$10\\,\\mathrm{h}$消耗的电能；\n（3）根据$P=UI$求出灯泡正常发光时的电流，再根据欧姆定律求出灯泡的电阻．\n解答：解：（1）由电路图可知，灯泡与滑动变阻器串联，\n当滑动变阻器滑片向右滑动时，接入电路中的电阻变大，电路中的总电阻变大，\n根据欧姆定律可知，电路中的电流变小，根据$P=I^{2}R$可知灯泡的实际功率变小，灯泡变暗；\n（2）灯泡正常工作时的功率$P=40\\,\\mathrm{W}=0.04KW$，\n正常工作$10\\,\\mathrm{h}$消耗的电能$W=Pt=0.04KW\\times 10\\,\\mathrm{h}=0.4KW$?h；\n（3）根据$P=UI$可得：\n灯泡正常工作时的电流I=P | \nU | \n$=$$40\\,\\mathrm{W}$ | \n$220\\,\\mathrm{V}$ | \n$=$2 | \n11 | \n$A\\approx 0.18\\,\\mathrm{A}$，\n根据I=U | \nR | \n可得：\n灯泡的电阻R=U | \nI | \n$=$$220\\,\\mathrm{V}$ | \n2 | \n11 | \nA | \n$=1210\\,\\mathrm{\\Omega }$．\n答：（1）当滑动变阻器滑片向右滑动时，灯泡变暗；\n（2）灯泡正常工作$10\\,\\mathrm{h}$，消耗的电能是0.4KW?h；\n（3）该灯泡正常发光时的电阻为$1210\\,\\mathrm{\\Omega }$，电流约为$0.18\\,\\mathrm{A}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式、电功公式的灵活应用，关键是知道灯泡正常工作时的功率和额定功率相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201210/17/13fdc232.png",
+      "local": "images/9a/9a799e31c76fb16ab5dcc597a2c862c7268407f1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_18b9d779dd9f51fedb20c700e9cadf00",
+  "textHash": "7436d5452fc4b01e0bee",
+  "crawledAt": "2026-12-11T14:05:58.152Z"
+}

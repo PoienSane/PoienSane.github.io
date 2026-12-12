@@ -1,0 +1,82 @@
+{
+  "id": "4f5bba7185eb4efe7e4d274fb1243ccd",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小洪与小明多次百米赛跑，每次都比小明提前$10\\,\\mathrm{m}$到达终点，现在让小洪后退$10\\,\\mathrm{m}$，仍让小明站在原起跑点处，同时起跑，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "同时到达终点"
+    },
+    {
+      "label": "B",
+      "html": "小洪先到达终点"
+    },
+    {
+      "label": "C",
+      "html": "小明先到达终点"
+    },
+    {
+      "label": "D",
+      "html": "无法确定"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：根据小洪与小明多次百米赛跑，每次都比小明提前$10\\,\\mathrm{m}$到达终点，可求出二人的速度，再利用第2次比赛时，速度不变，可分别求出二人所用时间，然后即可得出答案．<br>解答：设小洪用时t，则速度为$v_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203031.png\">，<br>小明的速度为 $v_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203032.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203033.png\">，<br>第2次比赛时，因为速度不变<br>小洪用时 t′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/395803.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/204731.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/25378.png\">t，<br>小明用时t″$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203035.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/204733.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/730.png\">t，<br>因为<img src=\"https://thumb.zyjl.cn/pic5/latex/25378.png\">＜<img src=\"https://thumb.zyjl.cn/pic5/latex/730.png\">，<br>所以小洪用时少于小明．因此还是小洪先到达终点．<br>故选B．<br>点评：解答此题的关键是学生要明确小洪跑$100\\,\\mathrm{m}$所用时间和小明跑$90\\,\\mathrm{m}$所用时间相同，然后可求出二人速度，这也是此题的突破点，再比较第2次比赛时二人所用的时间就可以了．",
+  "answerIsImage": false,
+  "stemText": "小洪与小明多次百米赛跑，每次都比小明提前$10\\,\\mathrm{m}$到达终点，现在让小洪后退$10\\,\\mathrm{m}$，仍让小明站在原起跑点处，同时起跑，则",
+  "answerText": "B 分析：根据小洪与小明多次百米赛跑，每次都比小明提前$10\\,\\mathrm{m}$到达终点，可求出二人的速度，再利用第2次比赛时，速度不变，可分别求出二人所用时间，然后即可得出答案．\n解答：设小洪用时t，则速度为$v_{1}=$[图]，\n小明的速度为 $v_{2}=$[图]$=$[图]，\n第2次比赛时，因为速度不变\n小洪用时 t′$=$[图]$=$[图]$=$[图]t，\n小明用时t″$=$[图]$=$[图]$=$[图]t，\n因为[图]＜[图]，\n所以小洪用时少于小明．因此还是小洪先到达终点．\n故选B．\n点评：解答此题的关键是学生要明确小洪跑$100\\,\\mathrm{m}$所用时间和小明跑$90\\,\\mathrm{m}$所用时间相同，然后可求出二人速度，这也是此题的突破点，再比较第2次比赛时二人所用的时间就可以了．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203031.png",
+      "local": "images/a2/a22482a415cd373dc2499902a8beb8ae18429cee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203032.png",
+      "local": "images/89/89d73ccc35a1412f55c87e5704d8549db2d2dc66.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203033.png",
+      "local": "images/3e/3e4fd812ab6d6949310ae6406e7f008587da118d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/395803.png",
+      "local": "images/7f/7f8678a4d647389634d9513a737e2a82f56c8d80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/204731.png",
+      "local": "images/61/61b613947e7358b92df3862144cf3417f5821012.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/25378.png",
+      "local": "images/3e/3e7b9027aedc9d27e03dd4e6db245025e3141477.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203035.png",
+      "local": "images/e1/e1504e8706ba0ae05c2b460680807df67aef89aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/204733.png",
+      "local": "images/f1/f107172cf4392a8698d364f039e8348bb99b08c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/730.png",
+      "local": "images/23/23488cbe84dd90ac91eb2638df02080efc4fa6e5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4f5bba7185eb4efe7e4d274fb1243ccd",
+  "textHash": "bc233e30a23ca8f72170",
+  "crawledAt": "2026-12-12T09:16:30.289Z"
+}

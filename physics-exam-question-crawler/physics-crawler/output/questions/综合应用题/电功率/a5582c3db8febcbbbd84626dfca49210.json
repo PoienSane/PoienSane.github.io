@@ -1,0 +1,33 @@
+{
+  "id": "a5582c3db8febcbbbd84626dfca49210",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201506/17/01cc9b23.png\">小明对家中的用电设备进行了观察和思考．<br>（1）电风扇转动时，叶片与空气摩擦带上“电”，由于带电体具有轻小物体的性质，所以容易粘上灰尘．断开开关，电风扇不会立即停止转动，这是由于惯性．<br>（2）家用电热水壶的铭牌如表所示，小明将电热水壶装满初温为$20^\\circ\\mathrm{C}$的水，在一标准大气压下将水烧开，则水吸收的热量是$3.36\\times 10^{5}\\,\\mathrm{J}$．若烧水过程中，小明家的电路上仅电热水壶工作，电能表指示灯闪烁了400imp，则电热水壶的工作效率是74.7%．<br><table><tbody><tr><td colspan=\"2\"> XX牌电热水壶</td></tr><tr><td> 额定电压</td><td> $220\\,\\mathrm{V}$</td></tr><tr><td> 额定功率</td><td> $1210\\,\\mathrm{W}$ </td></tr><tr><td> 最大容量</td><td> $1\\,\\mathrm{L}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> （1）物体具有吸引轻小物体的性质叫物体带电；物体具有的保持运动状态不变的性质叫惯性；<br>（2）知道水的体积，根据密度的变形公式求出水的质量，然后根据$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量；“3200imp/kW•h”表示每消耗$1\\,\\mathrm{kW}$•h的电能，电能表指示灯闪烁了3200imp，据此求出表闪烁400imp消耗的电能，利用$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%$求出电热水壶的热效率．</p><p><b>解答</b> 解：<br>（1）带电体具有吸引轻小物体的性质，电风扇转动时，叶片与空气摩擦带上“电”，所以容易吸引灰尘．断开开关，电风扇由于具有惯性，保持原来的转动状态，不会立即停止转动．<br>（2）由$\\rho =\\frac{m}{V}$可知，水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$；<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm\\Delta t$<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）<br>$=3.36\\times 10^{5}\\,\\mathrm{J}$；<br>电热水壶消耗的电能：<br>W=$\\frac{400}{3200}$kW•$h=0.125\\,\\mathrm{kW}$•$h=0.125\\times 3.6\\times 10^{6}\\,\\mathrm{J}=4.5\\times 10^{5}\\,\\mathrm{J}$；<br>电热水壶的热效率：<br>$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%=\\frac{3.36×1{0}^{5}J}{4.5×1{0}^{5}J}\\times 100\\%=74.7\\%$．<br>故答案为：（1）轻小物体；惯性；（2）$3.36\\times 10^{5}$；74.7%．</p><p><b>点评</b> 本题考查了物体带电性质、惯性、密度公式和吸热公式的应用、以及效率的计算，难点在第二问，理解并利用好电能表的参数“3200imp/kW•h”是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]小明对家中的用电设备进行了观察和思考．\n（1）电风扇转动时，叶片与空气摩擦带上“电”，由于带电体具有轻小物体的性质，所以容易粘上灰尘．断开开关，电风扇不会立即停止转动，这是由于惯性．\n（2）家用电热水壶的铭牌如表所示，小明将电热水壶装满初温为$20^\\circ\\mathrm{C}$的水，在一标准大气压下将水烧开，则水吸收的热量是$3.36\\times 10^{5}\\,\\mathrm{J}$．若烧水过程中，小明家的电路上仅电热水壶工作，电能表指示灯闪烁了400imp，则电热水壶的工作效率是74.7%．\n XX牌电热水壶 | \n 额定电压 | $220\\,\\mathrm{V}$ | \n 额定功率 | $1210\\,\\mathrm{W}$ | \n 最大容量 | $1\\,\\mathrm{L}$ |",
+  "answerText": "分析 （1）物体具有吸引轻小物体的性质叫物体带电；物体具有的保持运动状态不变的性质叫惯性；\n（2）知道水的体积，根据密度的变形公式求出水的质量，然后根据$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量；“3200imp/kW•h”表示每消耗$1\\,\\mathrm{kW}$•h的电能，电能表指示灯闪烁了3200imp，据此求出表闪烁400imp消耗的电能，利用$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%$求出电热水壶的热效率．\n解答 解：\n（1）带电体具有吸引轻小物体的性质，电风扇转动时，叶片与空气摩擦带上“电”，所以容易吸引灰尘．断开开关，电风扇由于具有惯性，保持原来的转动状态，不会立即停止转动．\n（2）由$\\rho =\\frac{m}{V}$可知，水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$；\n水吸收的热量：\n$Q_{\\text{吸}}=cm\\Delta t$\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）\n$=3.36\\times 10^{5}\\,\\mathrm{J}$；\n电热水壶消耗的电能：\nW=$\\frac{400}{3200}$kW•$h=0.125\\,\\mathrm{kW}$•$h=0.125\\times 3.6\\times 10^{6}\\,\\mathrm{J}=4.5\\times 10^{5}\\,\\mathrm{J}$；\n电热水壶的热效率：\n$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%=\\frac{3.36×1{0}^{5}J}{4.5×1{0}^{5}J}\\times 100\\%=74.7\\%$．\n故答案为：（1）轻小物体；惯性；（2）$3.36\\times 10^{5}$；74.7%．\n点评 本题考查了物体带电性质、惯性、密度公式和吸热公式的应用、以及效率的计算，难点在第二问，理解并利用好电能表的参数“3200imp/kW•h”是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201506/17/01cc9b23.png",
+      "local": "images/19/19e72c0c1b32ed3add0dad76a7feb7be490446ba.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a5582c3db8febcbbbd84626dfca49210",
+  "textHash": "d57c48a19dd85833d9cb",
+  "crawledAt": "2026-12-11T14:10:14.148Z"
+}

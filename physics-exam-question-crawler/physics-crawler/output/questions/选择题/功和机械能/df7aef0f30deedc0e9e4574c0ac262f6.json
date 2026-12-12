@@ -1,0 +1,69 @@
+{
+  "id": "df7aef0f30deedc0e9e4574c0ac262f6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某建筑工地上，工人师傅用卷扬机、滑轮组和桶组成的装置将砂石从深坑中以速度v匀速运至地面，如图所示。已知卷扬机的输出功率为P ，桶重为G1，砂石重为G2，在t时间内将砂石匀速竖直提高h，此过程中该装置的机械效率为$\\eta$（不计绳重和摩擦），下列判断正确的是 </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.001.png\" width=\"123\" height=\"157\"></p><p>A. 卷扬机加在绳子自由端的拉力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.002.png\" width=\"47\" height=\"33\" class=\"math-img\"></p><p>B. 卷扬机加在绳子自由端的拉力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.003.png\" width=\"47\" height=\"35\" class=\"math-img\"></p><p>C. 动滑轮的重力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.004.png\" width=\"130\" height=\"33\" class=\"math-img\"></p><p>D. 动滑轮的重力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.005.png\" width=\"130\" height=\"35\" class=\"math-img\"></p>",
+  "options": [],
+  "answer": "ACD",
+  "analysis": "【解析】</p><p>（1）卷扬机的输出功率为P，即拉力F做功的功率为P，利用$W=Pt$求拉力做的总功；由图知，$n=2$，拉力端移动距离$s=2\\,\\mathrm{h}$，拉力做的总功$W=Fs$，联立可得拉力大小；</p><p>（2）根据滑轮组的机械效率得到卷扬机加在绳子自由端的拉力；</p><p>（3）不计绳重和摩擦，$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=Pt-G2\\,\\mathrm{h}$，而额外功$W_{\\text{额}}=$（G1+G动）h，据此求动滑轮重力；</p><p>（4）不计绳重和摩擦，该装置的机械效率<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.001.png\" width=\"368\" height=\"38\">，据此求动滑轮重力。</p><p>A、卷扬机的输出功率为P，即拉力F做功的功率为P，拉力做的总功：$W_{\\text{总}}=Pt$，---------①</p><p>由图知，$n=2$，则拉力端移动的距离$s=2\\,\\mathrm{h}$，拉力做的总功：$W_{\\text{总}}=Fs=F\\times 2\\,\\mathrm{h}=2Fh$，----------②</p><p>由①②可得拉力：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.002.png\" width=\"47\" height=\"33\" class=\"math-img\">，故A正确；</p><p>B、克服砂石重力做的功为有用功，该装置的机械效率：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.003.png\" width=\"183\" height=\"38\">，故B错误；</p><p>C、不计绳重和摩擦，克服桶和动滑轮重力做的功为额外功，则有：$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=Pt-G2\\,\\mathrm{h}=$（G1+G动）h，则动滑轮的重力：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.004.png\" width=\"121\" height=\"33\" class=\"math-img\">，故C正确；</p><p>D、不计绳重和摩擦，该装置的机械效率：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.001.png\" width=\"368\" height=\"38\">，动滑轮的重力：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.005.png\" width=\"122\" height=\"35\" class=\"math-img\">，故D正确。</p><p>故选ACD。</p>",
+  "answerIsImage": false,
+  "stemText": "某建筑工地上，工人师傅用卷扬机、滑轮组和桶组成的装置将砂石从深坑中以速度v匀速运至地面，如图所示。已知卷扬机的输出功率为P ，桶重为G1，砂石重为G2，在t时间内将砂石匀速竖直提高h，此过程中该装置的机械效率为$\\eta$（不计绳重和摩擦），下列判断正确的是 \n[图]\nA. 卷扬机加在绳子自由端的拉力[图]\nB. 卷扬机加在绳子自由端的拉力[图]\nC. 动滑轮的重力[图]\nD. 动滑轮的重力[图]",
+  "answerText": "ACD 【解析】\n（1）卷扬机的输出功率为P，即拉力F做功的功率为P，利用$W=Pt$求拉力做的总功；由图知，$n=2$，拉力端移动距离$s=2\\,\\mathrm{h}$，拉力做的总功$W=Fs$，联立可得拉力大小；\n（2）根据滑轮组的机械效率得到卷扬机加在绳子自由端的拉力；\n（3）不计绳重和摩擦，$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=Pt-G2\\,\\mathrm{h}$，而额外功$W_{\\text{额}}=$（G1+G动）h，据此求动滑轮重力；\n（4）不计绳重和摩擦，该装置的机械效率[图]，据此求动滑轮重力。\nA、卷扬机的输出功率为P，即拉力F做功的功率为P，拉力做的总功：$W_{\\text{总}}=Pt$，---------①\n由图知，$n=2$，则拉力端移动的距离$s=2\\,\\mathrm{h}$，拉力做的总功：$W_{\\text{总}}=Fs=F\\times 2\\,\\mathrm{h}=2Fh$，----------②\n由①②可得拉力：[图]，故A正确；\nB、克服砂石重力做的功为有用功，该装置的机械效率：[图]，故B错误；\nC、不计绳重和摩擦，克服桶和动滑轮重力做的功为额外功，则有：$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=Pt-G2\\,\\mathrm{h}=$（G1+G动）h，则动滑轮的重力：[图]，故C正确；\nD、不计绳重和摩擦，该装置的机械效率：[图]，动滑轮的重力：[图]，故D正确。\n故选ACD。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.001.png",
+      "local": "images/dc/dcada9451f363d415badc543c8d60bf93aa05ba2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.002.png",
+      "local": "images/9f/9f7f5aa915c5e498f6eb79043d6ec8cd5c35728d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.003.png",
+      "local": "images/8c/8c3c64847084c4aaf2a9665ec21244fddf1c21a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.004.png",
+      "local": "images/70/7081e2e5654318077a916a7f67344bf1d76c468b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_ST/SYS201905290836304272954932_ST.005.png",
+      "local": "images/55/550c7040d621ec94b55d9be0fe0a988d58eba914.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.001.png",
+      "local": "images/1b/1b6754498a4ab7e74f550cd49f037673102b09ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.002.png",
+      "local": "images/90/90097e72c41d4b2085819975ff638585714802d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.003.png",
+      "local": "images/85/8503aa2c59f471b8dfa791e3e09ae75ccd5fedf4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.004.png",
+      "local": "images/28/2808cb62182098c9cbe455b4c1c57abb93e1537e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836304272954932_DA/SYS201905290836304272954932_DA.005.png",
+      "local": "images/7e/7e89fd8fad87e3c74ed7b0f5997dedd5e7bcfc8f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_df7aef0f30deedc0e9e4574c0ac262f6",
+  "textHash": "a0c1cb75fef6e9b8f5a8",
+  "crawledAt": "2026-12-12T09:12:42.156Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "c045ad02d2498072f6e5a094f8f414d4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285d87526b31.png\">中国移动公司的抢险队作为第一支到达灾区的移动通信抢险队，队员们用鲜血和生命架起了一条条抗震救灾的无形生命线，为抗震救灾提供了强有力的通信保障．如图13所示，在通讯线路的抢修现场，起重机正将一箱箱设备吊装到$3\\,\\mathrm{m}$高的施工台上，其中起重臂下的钢绳是绕在一个动滑轮上的，若每箱设备均重$4000\\,\\mathrm{N}$，施工台距地面的高度为$3\\,\\mathrm{m}$，如果起重机沿竖直方向匀速提升一箱设备时，动滑轮上每段钢绳的拉力为$2500\\,\\mathrm{N}$，在忽略钢绳重和摩擦的情况下．<br>（1）起重机提升一箱设备时，对箱子做的有用功是多少？<br>（2）动滑轮在提升这箱设备时的机械效率多大？<br>（3）在安全操作的前提下，为了节省时间，加快施工进度，起重机同时将两箱设备以$0.1\\,\\mathrm{m/s}$的速度匀速提升到施工台，求这种情况下，动滑轮上钢绳自由端拉力的功率为多大？</p>",
+  "options": [],
+  "answer": "解：（1）对箱子所做的有用功$W_{\\text{有用}}=Gh=4000\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=1.2\\times 10^{4}\\,\\mathrm{J}$．<br>答：对箱子做的有用功是$1.2\\times 10^{4}\\,\\mathrm{J}$．<br>（2）钢绳自由端移动的距离$S=2\\,\\mathrm{h}=2\\times 3\\,\\mathrm{m}=6\\,\\mathrm{m}$<br>总功：$W_{\\text{总}}=Fs=2500\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=1.5\\times 10^{4}\\,\\mathrm{J}$．<br>机械效率：$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/278648.png\">$\\times 100\\%=80\\%$．<br>答：动滑轮在提升这箱设备时的机械效率为80%．<br>（3）提升一箱重物时F=<img src=\"https://thumb.zyjl.cn/pic5/latex/278644.png\"><br>动滑轮重：$G_{\\text{轮}}=2\\,\\mathrm{F}-G_{\\text{物}}=2\\times 2500\\,\\mathrm{N}-4000\\,\\mathrm{N}=1000\\,\\mathrm{N}$．<br>提升两箱重物时绳子自由端的拉力<br>F′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/357200.png\">$=4500\\,\\mathrm{N}$<br>拉力的功率：P=<img src=\"https://thumb.zyjl.cn/pic5/latex/233221.png\">$=F$′$V=4500\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m/s}\\times 2=900\\,\\mathrm{W}$．<br>答：钢绳自由端拉力的功率为$900\\,\\mathrm{W}$．<br>分析：已知每箱设备重和提升高度可求做的有用功，已知每段钢绳拉力可求总拉力，绳子段数已知，可求拉力的距离，从而求出总功，有用功除以总功就是机械效率，根据总重和物体重求出滑轮重，从而求出提升两箱重物时绳子自由端的拉力，已知速度可求功率．<br>点评：本题考查功和功率的计算，有用功和总功的计算，机械效率的计算．考查面较广．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]中国移动公司的抢险队作为第一支到达灾区的移动通信抢险队，队员们用鲜血和生命架起了一条条抗震救灾的无形生命线，为抗震救灾提供了强有力的通信保障．如图13所示，在通讯线路的抢修现场，起重机正将一箱箱设备吊装到$3\\,\\mathrm{m}$高的施工台上，其中起重臂下的钢绳是绕在一个动滑轮上的，若每箱设备均重$4000\\,\\mathrm{N}$，施工台距地面的高度为$3\\,\\mathrm{m}$，如果起重机沿竖直方向匀速提升一箱设备时，动滑轮上每段钢绳的拉力为$2500\\,\\mathrm{N}$，在忽略钢绳重和摩擦的情况下．\n（1）起重机提升一箱设备时，对箱子做的有用功是多少？\n（2）动滑轮在提升这箱设备时的机械效率多大？\n（3）在安全操作的前提下，为了节省时间，加快施工进度，起重机同时将两箱设备以$0.1\\,\\mathrm{m/s}$的速度匀速提升到施工台，求这种情况下，动滑轮上钢绳自由端拉力的功率为多大？",
+  "answerText": "解：（1）对箱子所做的有用功$W_{\\text{有用}}=Gh=4000\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=1.2\\times 10^{4}\\,\\mathrm{J}$．\n答：对箱子做的有用功是$1.2\\times 10^{4}\\,\\mathrm{J}$．\n（2）钢绳自由端移动的距离$S=2\\,\\mathrm{h}=2\\times 3\\,\\mathrm{m}=6\\,\\mathrm{m}$\n总功：$W_{\\text{总}}=Fs=2500\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=1.5\\times 10^{4}\\,\\mathrm{J}$．\n机械效率：$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=80\\%$．\n答：动滑轮在提升这箱设备时的机械效率为80%．\n（3）提升一箱重物时F=[图]\n动滑轮重：$G_{\\text{轮}}=2\\,\\mathrm{F}-G_{\\text{物}}=2\\times 2500\\,\\mathrm{N}-4000\\,\\mathrm{N}=1000\\,\\mathrm{N}$．\n提升两箱重物时绳子自由端的拉力\nF′$=$[图]$=4500\\,\\mathrm{N}$\n拉力的功率：P=[图]$=F$′$V=4500\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m/s}\\times 2=900\\,\\mathrm{W}$．\n答：钢绳自由端拉力的功率为$900\\,\\mathrm{W}$．\n分析：已知每箱设备重和提升高度可求做的有用功，已知每段钢绳拉力可求总拉力，绳子段数已知，可求拉力的距离，从而求出总功，有用功除以总功就是机械效率，根据总重和物体重求出滑轮重，从而求出提升两箱重物时绳子自由端的拉力，已知速度可求功率．\n点评：本题考查功和功率的计算，有用功和总功的计算，机械效率的计算．考查面较广．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285d87526b31.png",
+      "local": "images/f2/f2561e1f745d6a8136cb4ad9b30c11b3ce68d5d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/26908.png",
+      "local": "images/fb/fb38618da42704cb0bf60275700df9b615af2a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/278648.png",
+      "local": "images/d3/d32cf39c6e3fe4dbee6119290cdcf2f604af1846.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/278644.png",
+      "local": "images/62/621c3398a57754b28fa76f9a0efe89b350abfb12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/357200.png",
+      "local": "images/57/57fa657d53318591592519ab1cb5f55300ad920c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/233221.png",
+      "local": "images/fe/fe843d8cd29014ad5c8892d607892e2f73eec35f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c045ad02d2498072f6e5a094f8f414d4",
+  "textHash": "5f08f9e61ec1f02bb176",
+  "crawledAt": "2026-12-11T14:08:36.825Z"
+}

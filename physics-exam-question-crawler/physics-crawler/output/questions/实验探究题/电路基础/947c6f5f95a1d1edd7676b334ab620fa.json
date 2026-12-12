@@ -1,0 +1,65 @@
+{
+  "id": "947c6f5f95a1d1edd7676b334ab620fa",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009-2010学年重庆市沙坪坝区南开中学九年级（下）月考物理试卷（三月）（解析版）",
+  "year": "2009",
+  "province": "重庆",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "目前国家提出全民共建资源节约型社会，小明同学试着设计了一个可控制灯泡亮度的节能电路，电路如图，其中滑动变阻器标有“$40\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，小灯泡标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样．当闭合开关，调节滑片P到变阻器的中点时，小灯泡恰好正常发光．（灯丝电阻和电源电压不变）<br>（1）小灯泡正常发光时，电流表的示数是多大？<br>（2）请你求出小灯泡的灯丝电阻和电源电压；<br>（3）现小明将a、b间换成标有“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的小灯泡，保持滑片P的位置不动，闭合开关后发现此小灯泡不能正常发光．试通过计算说明，要使小灯泡正常发光，滑片P应向那一端移动？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电功率公式先算出小灯泡的额定电流，在串联电路中小灯泡正常发光，小灯泡的额定电流就是电流表的示数；<br>（2）根据灯泡的额定功率与额定电压算出灯泡的电阻，灯泡的电压与滑动变阻器的电压之和就为电源电压；<br>（3）先算出灯泡的额定电流，要使换上的灯泡正常发光，就要知道它的额定电流也就是电路中的电流，滑动变阻器的电压为电源电压与灯泡正常发光的差，就会求出灯泡正常发光时，滑动变阻器的电阻，根据图示，就知道滑片应向什么方向移动．<br><em>解答：</em>解：（1）小灯泡的额定电流为$I_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/1.png\">$=0.5\\,\\mathrm{A}$，<br>由于灯泡与滑动变阻器串联在电路中，灯泡正常发光，灯泡的额定电流就是电流表的示数，那么电流表的示数为$0.5\\,\\mathrm{A}$，<br>答：小灯泡正常发光时，电流表的示数是$0.5\\,\\mathrm{A}$．<br>（2）$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/3.png\">$=12\\,\\mathrm{\\Omega }$，<br>$U_{\\text{总}}=U_{L}+U_{P}=U_{L}+I_{\\text{额}}R_{\\text{额}}=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=16\\,\\mathrm{V}$，<br>答：小灯泡的灯丝电阻$12\\,\\mathrm{\\Omega }$，电源电压为$16\\,\\mathrm{V}$．<br>（3）$I_{\\text{额}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/5.png\">$A=0.67\\,\\mathrm{A}$，<br>$U_{P}=U-U_{\\text{额}}=16\\,\\mathrm{V}-6\\,\\mathrm{V}=10\\,\\mathrm{V}$，<br>$R_{P}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/7.png\">$=15\\,\\mathrm{\\Omega }$，因为RP′$=15\\,\\mathrm{\\Omega }$＜$RP=20\\,\\mathrm{\\Omega }$，所以滑片向左移．<br>答：向左移至大约$15\\,\\mathrm{\\Omega }$处，小灯泡就能正常发光．<br><em>点评：</em>本题考查的知识点较多，有电功率公式的计算和串联电路的知识，属于常见的考试类型．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "目前国家提出全民共建资源节约型社会，小明同学试着设计了一个可控制灯泡亮度的节能电路，电路如图，其中滑动变阻器标有“$40\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，小灯泡标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样．当闭合开关，调节滑片P到变阻器的中点时，小灯泡恰好正常发光．（灯丝电阻和电源电压不变）\n（1）小灯泡正常发光时，电流表的示数是多大？\n（2）请你求出小灯泡的灯丝电阻和电源电压；\n（3）现小明将a、b间换成标有“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的小灯泡，保持滑片P的位置不动，闭合开关后发现此小灯泡不能正常发光．试通过计算说明，要使小灯泡正常发光，滑片P应向那一端移动？\n[图]",
+  "answerText": "分析：（1）根据电功率公式先算出小灯泡的额定电流，在串联电路中小灯泡正常发光，小灯泡的额定电流就是电流表的示数；\n（2）根据灯泡的额定功率与额定电压算出灯泡的电阻，灯泡的电压与滑动变阻器的电压之和就为电源电压；\n（3）先算出灯泡的额定电流，要使换上的灯泡正常发光，就要知道它的额定电流也就是电路中的电流，滑动变阻器的电压为电源电压与灯泡正常发光的差，就会求出灯泡正常发光时，滑动变阻器的电阻，根据图示，就知道滑片应向什么方向移动．\n解答：解：（1）小灯泡的额定电流为$I_{\\text{额}}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n由于灯泡与滑动变阻器串联在电路中，灯泡正常发光，灯泡的额定电流就是电流表的示数，那么电流表的示数为$0.5\\,\\mathrm{A}$，\n答：小灯泡正常发光时，电流表的示数是$0.5\\,\\mathrm{A}$．\n（2）$R_{L}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，\n$U_{\\text{总}}=U_{L}+U_{P}=U_{L}+I_{\\text{额}}R_{\\text{额}}=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=16\\,\\mathrm{V}$，\n答：小灯泡的灯丝电阻$12\\,\\mathrm{\\Omega }$，电源电压为$16\\,\\mathrm{V}$．\n（3）$I_{\\text{额}}$′$=$[图]$=$[图]$A=0.67\\,\\mathrm{A}$，\n$U_{P}=U-U_{\\text{额}}=16\\,\\mathrm{V}-6\\,\\mathrm{V}=10\\,\\mathrm{V}$，\n$R_{P}$′$=$[图]$=$[图]$=15\\,\\mathrm{\\Omega }$，因为RP′$=15\\,\\mathrm{\\Omega }$＜$RP=20\\,\\mathrm{\\Omega }$，所以滑片向左移．\n答：向左移至大约$15\\,\\mathrm{\\Omega }$处，小灯泡就能正常发光．\n点评：本题考查的知识点较多，有电功率公式的计算和串联电路的知识，属于常见的考试类型．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_ST/images0.png",
+      "local": "images/ed/edafc17615e2f0eb13c3b261f5afc5bd35ea0de8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/0.png",
+      "local": "images/44/449ed91deadc3f33399457872d6b1097018a9de3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/1.png",
+      "local": "images/f2/f203df862f169029be1f82bbe26b349da82e485e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/2.png",
+      "local": "images/96/965d4561f468c984a179a596833beafd81e9d683.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/3.png",
+      "local": "images/4e/4e5f8444f23aa16dcb6066cb6c117949a4d4c160.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/4.png",
+      "local": "images/b2/b2f4a9b3d4f424e37199136fdaffdfed95a19b96.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/5.png",
+      "local": "images/b3/b39598c6758ec976e00fc4e27d2c2513491686a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/6.png",
+      "local": "images/ea/eaaef8b9dc68fdc67817b4c8c9bb85f085f497fe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012022_DA/7.png",
+      "local": "images/4f/4fb93330ad964101436556d98383b0feaa609f24.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_947c6f5f95a1d1edd7676b334ab620fa",
+  "textHash": "9bc8882d658a6f2155bc",
+  "crawledAt": "2026-12-12T09:43:53.817Z"
+}

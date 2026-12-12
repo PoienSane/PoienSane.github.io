@@ -1,0 +1,41 @@
+{
+  "id": "3950d2d342130b8e1996b7c7368bdb61",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，R0为定值电阻，闭合开关后，当滑片P在某两点之间滑动时，电流表的示数变化范围是0.5～$1.5\\,\\mathrm{A}$，电压表的示数变化范围是3～$6\\,\\mathrm{V}$．小明通过推算，得出四个结论，其中错误的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/eb260a15/SYS201712301443097393401158_ST/SYS201712301443097393401158_ST.001.png\" width=\"98\" height=\"94\"></p><p>A. 定值电阻R0的阻值为$3\\,\\mathrm{\\Omega }$</p><p>B. 变阻器连入电路的电阻变化范围为2～$12\\,\\mathrm{\\Omega }$</p><p>C. 电路消耗的总功率的变化范围为$3.75\\,\\mathrm{W}$～$11.25\\,\\mathrm{W}$</p><p>D. 实验中R0两端的电压变化范围为$2\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】由电路图可知，电阻R0与滑动变阻器串联，电压表测滑动变阻器两端的电压，电流表测电路中的电流。当电路中的电流为$0.5\\,\\mathrm{A}$时，电压表的示数为$6\\,\\mathrm{V}$，此时滑动变阻器连入电路的阻值最大<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/eb260a15/SYS201712301443097393401158_DA/SYS201712301443097393401158_DA.001.png\" width=\"117\" height=\"41\">；当电路中的电流为$1.5\\,\\mathrm{A}$时，电压表的示数为$3\\,\\mathrm{V}$，此时滑动变阻器连入电路的阻值最小<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/eb260a15/SYS201712301443097393401158_DA/SYS201712301443097393401158_DA.002.png\" width=\"109\" height=\"41\">，所以变阻器连入电路的电阻变化范围为2～$12\\,\\mathrm{\\Omega }$，故B正确。</p><p>因为串联电路中各处的电流相等，且总电压等于各分电压之和，</p><p>所以电源的电压$U=I1R0+U_{\\text{滑}}=0.5\\,\\mathrm{A}\\times R0+6\\,\\mathrm{V}$…….①</p><p>当电路中的电流为$1.5\\,\\mathrm{A}$时，电压表的示数为$3\\,\\mathrm{V}$，</p><p>电源的电压：$U=I2R0+U$滑′$=1.5\\,\\mathrm{A}\\times R0+3\\,\\mathrm{V}$……….②</p><p>因为电源的电压不变，由①②可得：$0.5\\,\\mathrm{A}\\times R0+6\\,\\mathrm{V}=1.5\\,\\mathrm{A}\\times R0+3\\,\\mathrm{V}$， 解得：$R0=3\\,\\mathrm{\\Omega }$，故A正确。</p><p>电源的电压$U=1.5\\,\\mathrm{A}\\times R0+3\\,\\mathrm{V}=1.5\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }+3\\,\\mathrm{V}=7.5\\,\\mathrm{V}$，</p><p>由$P=UI$可得，电路消耗的总功率$P_{\\text{小}}=UI$小$=7.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=3.75\\,\\mathrm{W}$，$P_{\\text{大}}=UI$大$=7.5\\,\\mathrm{V}\\times 1.5\\,\\mathrm{A}=11.25\\,\\mathrm{W}$，所以电路消耗的总功率的变化范围为$3.75\\,\\mathrm{W}$～$11.25\\,\\mathrm{W}$，故C正确。</p><p>根据串联电路的电压关系，R0两端电压$U0=U-UR$，因此R0两端的电压变化范围为$1.5\\,\\mathrm{V}$~$4.5\\,\\mathrm{V}$，故D错误。</p><p>答案为D。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，R0为定值电阻，闭合开关后，当滑片P在某两点之间滑动时，电流表的示数变化范围是0.5～$1.5\\,\\mathrm{A}$，电压表的示数变化范围是3～$6\\,\\mathrm{V}$．小明通过推算，得出四个结论，其中错误的是（ ）\n[图]\nA. 定值电阻R0的阻值为$3\\,\\mathrm{\\Omega }$\nB. 变阻器连入电路的电阻变化范围为2～$12\\,\\mathrm{\\Omega }$\nC. 电路消耗的总功率的变化范围为$3.75\\,\\mathrm{W}$～$11.25\\,\\mathrm{W}$\nD. 实验中R0两端的电压变化范围为$2\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$",
+  "answerText": "D 【解析】由电路图可知，电阻R0与滑动变阻器串联，电压表测滑动变阻器两端的电压，电流表测电路中的电流。当电路中的电流为$0.5\\,\\mathrm{A}$时，电压表的示数为$6\\,\\mathrm{V}$，此时滑动变阻器连入电路的阻值最大[图]；当电路中的电流为$1.5\\,\\mathrm{A}$时，电压表的示数为$3\\,\\mathrm{V}$，此时滑动变阻器连入电路的阻值最小[图]，所以变阻器连入电路的电阻变化范围为2～$12\\,\\mathrm{\\Omega }$，故B正确。\n因为串联电路中各处的电流相等，且总电压等于各分电压之和，\n所以电源的电压$U=I1R0+U_{\\text{滑}}=0.5\\,\\mathrm{A}\\times R0+6\\,\\mathrm{V}$…….①\n当电路中的电流为$1.5\\,\\mathrm{A}$时，电压表的示数为$3\\,\\mathrm{V}$，\n电源的电压：$U=I2R0+U$滑′$=1.5\\,\\mathrm{A}\\times R0+3\\,\\mathrm{V}$……….②\n因为电源的电压不变，由①②可得：$0.5\\,\\mathrm{A}\\times R0+6\\,\\mathrm{V}=1.5\\,\\mathrm{A}\\times R0+3\\,\\mathrm{V}$， 解得：$R0=3\\,\\mathrm{\\Omega }$，故A正确。\n电源的电压$U=1.5\\,\\mathrm{A}\\times R0+3\\,\\mathrm{V}=1.5\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }+3\\,\\mathrm{V}=7.5\\,\\mathrm{V}$，\n由$P=UI$可得，电路消耗的总功率$P_{\\text{小}}=UI$小$=7.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=3.75\\,\\mathrm{W}$，$P_{\\text{大}}=UI$大$=7.5\\,\\mathrm{V}\\times 1.5\\,\\mathrm{A}=11.25\\,\\mathrm{W}$，所以电路消耗的总功率的变化范围为$3.75\\,\\mathrm{W}$～$11.25\\,\\mathrm{W}$，故C正确。\n根据串联电路的电压关系，R0两端电压$U0=U-UR$，因此R0两端的电压变化范围为$1.5\\,\\mathrm{V}$~$4.5\\,\\mathrm{V}$，故D错误。\n答案为D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/eb260a15/SYS201712301443097393401158_ST/SYS201712301443097393401158_ST.001.png",
+      "local": "images/df/dff88dc315b01da31a9cf4a1f3aa0321bcfb81e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/eb260a15/SYS201712301443097393401158_DA/SYS201712301443097393401158_DA.001.png",
+      "local": "images/0c/0ca21a0b58e7abf8a55f3b8eb79fba841674b105.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/eb260a15/SYS201712301443097393401158_DA/SYS201712301443097393401158_DA.002.png",
+      "local": "images/b4/b47f378463333fa4ccfbcbbbe436b923cb6c1402.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3950d2d342130b8e1996b7c7368bdb61",
+  "textHash": "8e89eec14306fcdcaf78",
+  "crawledAt": "2026-12-12T09:53:24.165Z"
+}

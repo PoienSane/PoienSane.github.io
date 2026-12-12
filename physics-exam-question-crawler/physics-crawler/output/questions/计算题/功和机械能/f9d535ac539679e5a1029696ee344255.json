@@ -1,0 +1,41 @@
+{
+  "id": "f9d535ac539679e5a1029696ee344255",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c81b70f17.png\">如图所示，工人用$240\\,\\mathrm{N}$的拉力拉绳使水中的小船匀速靠岸，用$10\\,\\mathrm{min}$将绳子拉下$60\\,\\mathrm{m}$，已知小船重$1.8\\times 10^{4}\\,\\mathrm{N}$，小船行进中受到的阻力是它所受重力的0.01倍，则：<br>（1）工人拉绳时做功的功率是多少？<br>（2）此装置的机械效率为多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：由题知：$F_{\\text{人}}=240\\,\\mathrm{N}$，$s=60\\,\\mathrm{m}$，$t=10\\,\\mathrm{min}=600\\,\\mathrm{s}$<br>（1）工人做功$W_{\\text{总}}=F_{\\text{人}}\\,\\mathrm{s}=240\\,\\mathrm{N}\\times 60\\,\\mathrm{m}=14400\\,\\mathrm{J}$<br>功率P=<img src=\"https://thumb.zyjl.cn/pic5/latex/509922.png\">；<br>（2）$F_{\\text{阻}}=0.01G_{\\text{船}}=0.01\\times 1.8\\times 10^{4}\\,\\mathrm{N}=180\\,\\mathrm{N}$<br>克服阻力做功$W_{\\text{有}}=F_{\\text{阻}}\\,\\mathrm{s}=180\\,\\mathrm{N}\\times 60\\,\\mathrm{m}=10800\\,\\mathrm{J}$<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/509923.png\">；<br>答：（1）工人拉绳时做功的功率是$24\\,\\mathrm{W}$；（2）此装置的机械效率为75%．<br>分析：由图知：（1）两个滑轮都是定滑轮，由工人的拉力和绳子拉下的距离求出工人做功，再功率公式求出工人的功率．<br>（2）克服阻力做的功为有用功，工人做功为总功，由机械效率的公式求出$\\eta$．<br>点评：本题为机械效率的题目，计算有用功与总功是关键，再由时间求功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，工人用$240\\,\\mathrm{N}$的拉力拉绳使水中的小船匀速靠岸，用$10\\,\\mathrm{min}$将绳子拉下$60\\,\\mathrm{m}$，已知小船重$1.8\\times 10^{4}\\,\\mathrm{N}$，小船行进中受到的阻力是它所受重力的0.01倍，则：\n（1）工人拉绳时做功的功率是多少？\n（2）此装置的机械效率为多少？",
+  "answerText": "解：由题知：$F_{\\text{人}}=240\\,\\mathrm{N}$，$s=60\\,\\mathrm{m}$，$t=10\\,\\mathrm{min}=600\\,\\mathrm{s}$\n（1）工人做功$W_{\\text{总}}=F_{\\text{人}}\\,\\mathrm{s}=240\\,\\mathrm{N}\\times 60\\,\\mathrm{m}=14400\\,\\mathrm{J}$\n功率P=[图]；\n（2）$F_{\\text{阻}}=0.01G_{\\text{船}}=0.01\\times 1.8\\times 10^{4}\\,\\mathrm{N}=180\\,\\mathrm{N}$\n克服阻力做功$W_{\\text{有}}=F_{\\text{阻}}\\,\\mathrm{s}=180\\,\\mathrm{N}\\times 60\\,\\mathrm{m}=10800\\,\\mathrm{J}$\n$\\eta =$[图]；\n答：（1）工人拉绳时做功的功率是$24\\,\\mathrm{W}$；（2）此装置的机械效率为75%．\n分析：由图知：（1）两个滑轮都是定滑轮，由工人的拉力和绳子拉下的距离求出工人做功，再功率公式求出工人的功率．\n（2）克服阻力做的功为有用功，工人做功为总功，由机械效率的公式求出$\\eta$．\n点评：本题为机械效率的题目，计算有用功与总功是关键，再由时间求功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c81b70f17.png",
+      "local": "images/83/83f603e922f5cdea70d4eab1d45fd0566d8edb45.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/509922.png",
+      "local": "images/28/2837facc429491db619b02cff0548dde70dbbe62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/509923.png",
+      "local": "images/8c/8ceb35ebc0f82d851db1351e81442990c285a3ab.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_f9d535ac539679e5a1029696ee344255",
+  "textHash": "8f07fff1c693cf5adb8b",
+  "crawledAt": "2026-12-12T09:55:06.736Z"
+}

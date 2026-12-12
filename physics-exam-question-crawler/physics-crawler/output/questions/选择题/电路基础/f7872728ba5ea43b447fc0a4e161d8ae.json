@@ -1,0 +1,33 @@
+{
+  "id": "f7872728ba5ea43b447fc0a4e161d8ae",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，当开关闭合时，电路中的电流为$1\\,\\mathrm{A}$，电压表V的示数是$10\\,\\mathrm{V}$，定值电阻R的阻值为$4\\,\\mathrm{\\Omega }$，电动机M的线圈电阻为$0.5\\,\\mathrm{\\Omega }$，下列说法正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610119988113891_ST/SYS201807171610119988113891_ST.001.png\" width=\"137\" height=\"106\"></p><p>A. 电压表V1的示数为$4\\,\\mathrm{V}$ B. 通电$1\\,\\mathrm{min}$电流通过电动机产生的热量是$30\\,\\mathrm{J}$</p><p>C. 电路消耗的总功率是$6\\,\\mathrm{W}$ D. 通电$1\\,\\mathrm{min}$电流通过电动机输出的机械能是$360\\,\\mathrm{J}$</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】分析电路图可得电路为电动机与电阻组成的串联电路，电压表V测量电源电压，电压表V1测量电动机两端的电压，当开关闭合时，电路中的电流为$1\\,\\mathrm{A}$，电压表V的示数是$10\\,\\mathrm{V}$，即电源电压为$10\\,\\mathrm{V}$，定值电阻R的阻值为$4\\,\\mathrm{\\Omega }$，由欧姆定律可得定值电阻两端电压$UR=IR=1\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，电动机两端电压$UM=U-UR=10\\,\\mathrm{V}-4\\,\\mathrm{V}=6\\,\\mathrm{V}$；即电压表V1的示数为$6\\,\\mathrm{V}$，A说法错误；因电动机M的线圈电阻为$0.5\\,\\mathrm{\\Omega }$，通电$1\\,\\mathrm{min}$电流通过电动机产生的热量$Q=I2RMt=$（$1\\,\\mathrm{A}$）$2\\times 0.5\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=30\\,\\mathrm{J}$，B说法正确；电路消耗的总功率$P_{\\text{总}}=UI=10\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=10\\,\\mathrm{W},C$说法错误；通电$1\\,\\mathrm{min}$电流通过电动机输出的机械能$W_{\\text{机}}=W-Q=UIt-30\\,\\mathrm{J}=10\\,\\mathrm{V}\\times 1\\,\\mathrm{A}\\times 60\\,\\mathrm{s}-30\\,\\mathrm{J}=570\\,\\mathrm{J}$，D说法错误；答案选B。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，当开关闭合时，电路中的电流为$1\\,\\mathrm{A}$，电压表V的示数是$10\\,\\mathrm{V}$，定值电阻R的阻值为$4\\,\\mathrm{\\Omega }$，电动机M的线圈电阻为$0.5\\,\\mathrm{\\Omega }$，下列说法正确的是（ ）\n[图]\nA. 电压表V1的示数为$4\\,\\mathrm{V}$ B. 通电$1\\,\\mathrm{min}$电流通过电动机产生的热量是$30\\,\\mathrm{J}$\nC. 电路消耗的总功率是$6\\,\\mathrm{W}$ D. 通电$1\\,\\mathrm{min}$电流通过电动机输出的机械能是$360\\,\\mathrm{J}$",
+  "answerText": "B 【解析】分析电路图可得电路为电动机与电阻组成的串联电路，电压表V测量电源电压，电压表V1测量电动机两端的电压，当开关闭合时，电路中的电流为$1\\,\\mathrm{A}$，电压表V的示数是$10\\,\\mathrm{V}$，即电源电压为$10\\,\\mathrm{V}$，定值电阻R的阻值为$4\\,\\mathrm{\\Omega }$，由欧姆定律可得定值电阻两端电压$UR=IR=1\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，电动机两端电压$UM=U-UR=10\\,\\mathrm{V}-4\\,\\mathrm{V}=6\\,\\mathrm{V}$；即电压表V1的示数为$6\\,\\mathrm{V}$，A说法错误；因电动机M的线圈电阻为$0.5\\,\\mathrm{\\Omega }$，通电$1\\,\\mathrm{min}$电流通过电动机产生的热量$Q=I2RMt=$（$1\\,\\mathrm{A}$）$2\\times 0.5\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=30\\,\\mathrm{J}$，B说法正确；电路消耗的总功率$P_{\\text{总}}=UI=10\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=10\\,\\mathrm{W},C$说法错误；通电$1\\,\\mathrm{min}$电流通过电动机输出的机械能$W_{\\text{机}}=W-Q=UIt-30\\,\\mathrm{J}=10\\,\\mathrm{V}\\times 1\\,\\mathrm{A}\\times 60\\,\\mathrm{s}-30\\,\\mathrm{J}=570\\,\\mathrm{J}$，D说法错误；答案选B。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610119988113891_ST/SYS201807171610119988113891_ST.001.png",
+      "local": "images/6e/6e81df0b21496b262f74b58ad5be9a53d18f823e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f7872728ba5ea43b447fc0a4e161d8ae",
+  "textHash": "30d520751f1167453c34",
+  "crawledAt": "2026-12-12T09:19:44.946Z"
+}

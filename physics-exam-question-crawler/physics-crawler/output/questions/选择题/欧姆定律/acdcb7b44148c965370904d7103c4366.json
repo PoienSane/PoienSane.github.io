@@ -1,0 +1,66 @@
+{
+  "id": "acdcb7b44148c965370904d7103c4366",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>甲、乙两电阻分别接在电压比是2：1的电路中，已知它们的电阻之比是2：3，则通过它们的电流之比是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "1：1"
+    },
+    {
+      "label": "B",
+      "html": "2：1"
+    },
+    {
+      "label": "C",
+      "html": "4：3"
+    },
+    {
+      "label": "D",
+      "html": "3：1"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：已知甲、乙两电阻的电压之比和电阻之比，根据欧姆定律求出通过它们的电流之比．<br>解答：通过甲、乙两电阻的电流之比为：<br>$I_{\\text{甲}}$：$I_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207435.png\">：<img src=\"https://thumb.zyjl.cn/pic5/latex/207436.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207437.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/207438.png\">$=2\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/33.png\">$=3$．<br>故选D．<br>点评：本题考查了欧姆定律的灵活运用，是一道较为简单的应用题．",
+  "answerIsImage": false,
+  "stemText": "甲、乙两电阻分别接在电压比是2：1的电路中，已知它们的电阻之比是2：3，则通过它们的电流之比是",
+  "answerText": "D 分析：已知甲、乙两电阻的电压之比和电阻之比，根据欧姆定律求出通过它们的电流之比．\n解答：通过甲、乙两电阻的电流之比为：\n$I_{\\text{甲}}$：$I_{\\text{乙}}=$[图]：[图]$=$[图]$\\times$[图]$=2\\times$[图]$=3$．\n故选D．\n点评：本题考查了欧姆定律的灵活运用，是一道较为简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207435.png",
+      "local": "images/ca/ca726e5efbc7d23365db4fdb843e32ebe73abcfa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207436.png",
+      "local": "images/03/03a546ec8dd9a038d5a7f25addeb0a4337766e3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207437.png",
+      "local": "images/4f/4f6636e663837c3a56b57043c5acf2417843f49c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207438.png",
+      "local": "images/1c/1c8d4f7ea6f142ed6a2609a4317b5dbffa14817a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/33.png",
+      "local": "images/a6/a6e5f010b8817cac5867391696147ae1b98a4d3e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_acdcb7b44148c965370904d7103c4366",
+  "textHash": "a0d722854bd064c0ab8d",
+  "crawledAt": "2026-12-12T09:53:37.648Z"
+}

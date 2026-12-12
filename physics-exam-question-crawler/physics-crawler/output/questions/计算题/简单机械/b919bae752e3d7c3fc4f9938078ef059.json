@@ -1,0 +1,41 @@
+{
+  "id": "b919bae752e3d7c3fc4f9938078ef059",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明在探究利用杠杆做功的实践活动中，把重G为$15\\,\\mathrm{N}$的重物挂在杠杆的中点，用手竖直提起棒的一端，使物体缓慢匀速提升，如图所示．<br>（1）不计杠杆自身重力和摩擦，求拉力F的大小？<br>（2）如杠杆是一根重为$5\\,\\mathrm{N}$、质量均匀的硬棒，若在$2\\,\\mathrm{s}$内将重物提升了$0.1\\,\\mathrm{m}$，则小明使用杠杆所做的有用功是多大？机械效率是多大？拉力的功率是多大？<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250021314938397.png\"></p>",
+  "options": [],
+  "answer": "（1）$7.5\\,\\mathrm{N}$ （2）$1.5\\,\\mathrm{J}$ 75% $1\\,\\mathrm{W}$</p><p><br>试题分析：这是一个杠杆，物体挂在杠杆中点，物体对杠杆的拉力为阻力，拉力为动力，动力臂是阻力臂的2倍，根据杠杆平衡条件，可以求出拉力F的大小。<br>由杠杆原理可知：$FL_{1}=GL_{2}$，即$F/G=L_{2}/L_{1}=1/2$，F=\"$G/2=7.5\\,\\mathrm{N}$\" <br>在杠杆中人的拉力做功是总功，克服物体的重力做功是有用功，$W_{\\text{有用}}=Gh=15\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=1.5\\,\\mathrm{J}$，杠杆的重力作用在杠杆的中点，克服杠杆重力做功是额外功，$W_{\\text{额外}}=G_{\\text{杆}}\\,\\mathrm{h}=5\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.5\\,\\mathrm{J}$，$W_{\\text{总}}=$ $W_{\\text{有用}}+W_{\\text{额外}}=1.5\\,\\mathrm{J}+0.5\\,\\mathrm{J}=2\\,\\mathrm{J}$，杠杆的机械效率为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250021315081583.png\"> 。拉力的功率为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002131524996.png\">。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明在探究利用杠杆做功的实践活动中，把重G为$15\\,\\mathrm{N}$的重物挂在杠杆的中点，用手竖直提起棒的一端，使物体缓慢匀速提升，如图所示．\n（1）不计杠杆自身重力和摩擦，求拉力F的大小？\n（2）如杠杆是一根重为$5\\,\\mathrm{N}$、质量均匀的硬棒，若在$2\\,\\mathrm{s}$内将重物提升了$0.1\\,\\mathrm{m}$，则小明使用杠杆所做的有用功是多大？机械效率是多大？拉力的功率是多大？\n[图]",
+  "answerText": "（1）$7.5\\,\\mathrm{N}$ （2）$1.5\\,\\mathrm{J}$ 75% $1\\,\\mathrm{W}$\n试题分析：这是一个杠杆，物体挂在杠杆中点，物体对杠杆的拉力为阻力，拉力为动力，动力臂是阻力臂的2倍，根据杠杆平衡条件，可以求出拉力F的大小。\n由杠杆原理可知：$FL_{1}=GL_{2}$，即$F/G=L_{2}/L_{1}=1/2$，F=\"$G/2=7.5\\,\\mathrm{N}$\" \n在杠杆中人的拉力做功是总功，克服物体的重力做功是有用功，$W_{\\text{有用}}=Gh=15\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=1.5\\,\\mathrm{J}$，杠杆的重力作用在杠杆的中点，克服杠杆重力做功是额外功，$W_{\\text{额外}}=G_{\\text{杆}}\\,\\mathrm{h}=5\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.5\\,\\mathrm{J}$，$W_{\\text{总}}=$ $W_{\\text{有用}}+W_{\\text{额外}}=1.5\\,\\mathrm{J}+0.5\\,\\mathrm{J}=2\\,\\mathrm{J}$，杠杆的机械效率为[图] 。拉力的功率为[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250021314938397.png",
+      "local": "images/85/855506a1b11241e3efe9569797c7ab2e1f320c6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250021315081583.png",
+      "local": "images/98/980a894f3d6942949fe108cf7a271b275f85b220.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002131524996.png",
+      "local": "images/3f/3fbc2a9ae29871a0a7eb21550379c466cbddc4d0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b919bae752e3d7c3fc4f9938078ef059",
+  "textHash": "d5e16a3dd96a56916016",
+  "crawledAt": "2026-12-12T08:54:38.367Z"
+}

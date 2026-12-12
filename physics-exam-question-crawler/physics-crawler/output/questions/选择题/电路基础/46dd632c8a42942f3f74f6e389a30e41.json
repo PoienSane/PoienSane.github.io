@@ -1,0 +1,70 @@
+{
+  "id": "46dd632c8a42942f3f74f6e389a30e41",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c68da3a75.png\">在图所示的电路中，电源电压保持不变，电阻$\\mathrm{R_{1}}$为10欧，$\\mathrm{R_{2}}$为20欧，$\\mathrm{R_{3}}$的阻值不等于零．当断开电键K时，电压表的示数为6伏，当闭合电键K时，电压表的示数可能是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "11伏"
+    },
+    {
+      "label": "B",
+      "html": "10伏"
+    },
+    {
+      "label": "C",
+      "html": "9伏"
+    },
+    {
+      "label": "D",
+      "html": "8伏"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：由电路图可知：<br>（1）当S断开时，由电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$组成串联电路；根据欧姆定律和串联电路电压特点，表示出电源的电压；<br>（2）当S闭合时，电阻$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$组成串联电路；根据欧姆定律和串联电路电压特点，表示出电源的电压；<br>联立方程可得电压表示数的表达式，利用极限发求出电压表的示数取值范围，即可解决本题．<br>解答：当S断开时，由电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$组成串联电路；<br>电源的电压为：<br>U=<img src=\"https://thumb.zyjl.cn/pic5/latex/134422.png\">（ $R_{1}+R_{2}+R_{3}$），即U=<img src=\"https://thumb.zyjl.cn/pic5/latex/19018.png\">（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }+R_{3}$）------①<br>当S闭合时，电阻$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$组成串联电路；<br>电源的电压为：<br>U=<img src=\"https://thumb.zyjl.cn/pic5/latex/428372.png\">（$R_{2}+R_{3}$），即U=<img src=\"https://thumb.zyjl.cn/pic5/latex/574465.png\">（$20\\,\\mathrm{\\Omega }+R_{3}$）----------------②<br>由①②可得：$\\mathrm{U_{2}}$′$=6\\,\\mathrm{V}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/574466.png\"><br>当$\\mathrm{R_{3}}$→0时，$\\mathrm{U_{2}}$′$=9\\,\\mathrm{V}$<br>当$\\mathrm{R_{3}}$→∞时，$\\mathrm{U_{2}}$′$=6\\,\\mathrm{V}$<br>∴S闭合后电压表取值范围为$6\\,\\mathrm{V}$＜$\\mathrm{U_{2}}$′＜$9\\,\\mathrm{V}$，<br>故选D．<br>点评：这是一道求电压取值范围的习题，从题目中所给的条件可知定值电阻$\\mathrm{R_{3}}$阻值未知，其限制条件为$\\mathrm{R_{3}}$＞0，本题求在开关S闭合后电压表示数的取值范围．",
+  "answerIsImage": false,
+  "stemText": "[图]在图所示的电路中，电源电压保持不变，电阻$\\mathrm{R_{1}}$为10欧，$\\mathrm{R_{2}}$为20欧，$\\mathrm{R_{3}}$的阻值不等于零．当断开电键K时，电压表的示数为6伏，当闭合电键K时，电压表的示数可能是",
+  "answerText": "D 分析：由电路图可知：\n（1）当S断开时，由电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$组成串联电路；根据欧姆定律和串联电路电压特点，表示出电源的电压；\n（2）当S闭合时，电阻$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$组成串联电路；根据欧姆定律和串联电路电压特点，表示出电源的电压；\n联立方程可得电压表示数的表达式，利用极限发求出电压表的示数取值范围，即可解决本题．\n解答：当S断开时，由电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$组成串联电路；\n电源的电压为：\nU=[图]（ $R_{1}+R_{2}+R_{3}$），即U=[图]（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }+R_{3}$）------①\n当S闭合时，电阻$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$组成串联电路；\n电源的电压为：\nU=[图]（$R_{2}+R_{3}$），即U=[图]（$20\\,\\mathrm{\\Omega }+R_{3}$）----------------②\n由①②可得：$\\mathrm{U_{2}}$′$=6\\,\\mathrm{V}+$[图]\n当$\\mathrm{R_{3}}$→0时，$\\mathrm{U_{2}}$′$=9\\,\\mathrm{V}$\n当$\\mathrm{R_{3}}$→∞时，$\\mathrm{U_{2}}$′$=6\\,\\mathrm{V}$\n∴S闭合后电压表取值范围为$6\\,\\mathrm{V}$＜$\\mathrm{U_{2}}$′＜$9\\,\\mathrm{V}$，\n故选D．\n点评：这是一道求电压取值范围的习题，从题目中所给的条件可知定值电阻$\\mathrm{R_{3}}$阻值未知，其限制条件为$\\mathrm{R_{3}}$＞0，本题求在开关S闭合后电压表示数的取值范围．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c68da3a75.png",
+      "local": "images/ab/ab34aaf639ae26fcd43f6d4d9769f0dd9a3647ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134422.png",
+      "local": "images/11/11c73f055b0775936e6edc539d5a090592453941.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19018.png",
+      "local": "images/f7/f796c503735cf7d7b51fe46a4787d3be987db0ec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/428372.png",
+      "local": "images/22/22939d3fa867e142b2662f2f23e2f3077b54d261.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/574465.png",
+      "local": "images/8c/8c48baa897d8e2c95a206f09d82d9db7fda91d1c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/574466.png",
+      "local": "images/2c/2ce494a630f9ac9d7606a32132d7f5f32aec83e7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_46dd632c8a42942f3f74f6e389a30e41",
+  "textHash": "995f922885aea9ca6a4c",
+  "crawledAt": "2026-12-12T10:03:40.600Z"
+}

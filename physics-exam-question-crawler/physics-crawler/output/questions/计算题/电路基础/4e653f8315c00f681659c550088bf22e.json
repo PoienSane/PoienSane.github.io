@@ -1,0 +1,69 @@
+{
+  "id": "4e653f8315c00f681659c550088bf22e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a4bb4217d.png\">如图，电源电压保持不变，当$\\mathrm{S_{1}}$ $\\mathrm{S_{2}}$都闭合时，灯L正常发光；只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，电流表的读数为$0.2\\,\\mathrm{A}$，电压表的示数为$2\\,\\mathrm{V}$，电路的总功率为$2.4\\,\\mathrm{W}$．<br>求：<br>（1）灯泡的额定电压；<br>（2）电阻R的阻值；<br>（3）灯泡的额定功率（设灯丝电阻不受温度的影响）．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）当只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，灯泡与电阻R串联，电压表测灯泡两端的电压，电流表测电路中的电流，<br>灯泡的电阻：<br>$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208747.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119183.png\">$=10\\,\\mathrm{\\Omega }$，<br>电源的电压：<br>U=<img src=\"https://thumb.zyjl.cn/pic5/latex/241578.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/515149.png\">$=12\\,\\mathrm{V}$；<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为灯泡L的简单电路，<br>∵灯泡正常发光，<br>∴灯泡的额定电压$U_{\\text{L额}}=U=12\\,\\mathrm{V}$．<br>（2）当只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，灯泡与电阻R串联，<br>电阻R两端的电压$U_{R}=U-U_{L}=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$，<br>R=<img src=\"https://thumb.zyjl.cn/pic5/latex/177210.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/233671.png\">$=50\\,\\mathrm{\\Omega }$．<br>（3）灯泡的额定功率：<br>$P_{\\text{L额}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/515150.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/261666.png\">$=14.4\\,\\mathrm{W}$．<br>答：（1）灯泡的额定电压为$12\\,\\mathrm{V}$；<br>（2）电阻R的阻值为$50\\,\\mathrm{\\Omega }$；<br>（3）灯泡的额定功率为$14.4\\,\\mathrm{W}$．<br>分析：（1）当只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，灯泡与电阻R串联，电压表测灯泡两端的电压，电流表测电路中的电流，根据欧姆定律求出灯泡的电阻，根据$P=UI$和电路的总功率求出电源的电压；当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为灯泡L的简单电路，根据额定电压下灯泡正常发光可知灯泡的额定电压．<br>（2）根据串联电路的电压特点求出只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时电阻两端的电压，然后根据欧姆定律求出电阻R的阻值．<br>（3）根据P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">求出灯泡的额定功率．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活运用，关键是开关闭合、断开时电路连接方式的判断和知道灯泡正常发光时的电压和额定电压相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，电源电压保持不变，当$\\mathrm{S_{1}}$ $\\mathrm{S_{2}}$都闭合时，灯L正常发光；只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，电流表的读数为$0.2\\,\\mathrm{A}$，电压表的示数为$2\\,\\mathrm{V}$，电路的总功率为$2.4\\,\\mathrm{W}$．\n求：\n（1）灯泡的额定电压；\n（2）电阻R的阻值；\n（3）灯泡的额定功率（设灯丝电阻不受温度的影响）．",
+  "answerText": "解：（1）当只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，灯泡与电阻R串联，电压表测灯泡两端的电压，电流表测电路中的电流，\n灯泡的电阻：\n$R_{L}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n电源的电压：\nU=[图]$=$[图]$=12\\,\\mathrm{V}$；\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为灯泡L的简单电路，\n∵灯泡正常发光，\n∴灯泡的额定电压$U_{\\text{L额}}=U=12\\,\\mathrm{V}$．\n（2）当只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，灯泡与电阻R串联，\n电阻R两端的电压$U_{R}=U-U_{L}=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$，\nR=[图]$=$[图]$=50\\,\\mathrm{\\Omega }$．\n（3）灯泡的额定功率：\n$P_{\\text{L额}}=$[图]$=$[图]$=14.4\\,\\mathrm{W}$．\n答：（1）灯泡的额定电压为$12\\,\\mathrm{V}$；\n（2）电阻R的阻值为$50\\,\\mathrm{\\Omega }$；\n（3）灯泡的额定功率为$14.4\\,\\mathrm{W}$．\n分析：（1）当只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，灯泡与电阻R串联，电压表测灯泡两端的电压，电流表测电路中的电流，根据欧姆定律求出灯泡的电阻，根据$P=UI$和电路的总功率求出电源的电压；当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路为灯泡L的简单电路，根据额定电压下灯泡正常发光可知灯泡的额定电压．\n（2）根据串联电路的电压特点求出只闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时电阻两端的电压，然后根据欧姆定律求出电阻R的阻值．\n（3）根据P=[图]求出灯泡的额定功率．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活运用，关键是开关闭合、断开时电路连接方式的判断和知道灯泡正常发光时的电压和额定电压相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a4bb4217d.png",
+      "local": "images/3f/3f53805947b139b0c27fc90396591e372b6c6653.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208747.png",
+      "local": "images/2f/2f3b2e92ac48bbdcac8f77d2462a798dc7f8ca52.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119183.png",
+      "local": "images/02/023ebc6da1df03c7484ee280be13b46748900959.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241578.png",
+      "local": "images/58/58ab6eb99a28d829a70a58ffca371ecb5b66b551.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515149.png",
+      "local": "images/70/700fb4e2c6912d150210a947023b16ec4f62e936.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177210.png",
+      "local": "images/42/42c03725fec0d8bbfcd2ac9e9b6d67afc9480bcf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/233671.png",
+      "local": "images/2a/2a5279aa186624a29d4afba329b3c170e3258757.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515150.png",
+      "local": "images/7f/7f7954fdc4864f0e455724a965e4a6c92710ebf4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/261666.png",
+      "local": "images/62/62929608a5270f466e743e552ba9cfbd262f6c72.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4e653f8315c00f681659c550088bf22e",
+  "textHash": "19c0d4a1e83934ce4e78",
+  "crawledAt": "2026-12-12T09:20:56.197Z"
+}

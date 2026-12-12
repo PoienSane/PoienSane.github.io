@@ -1,0 +1,53 @@
+{
+  "id": "497431d459cce4be448d72552fd92d72",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年江苏省泰州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有一种电加热恒温箱，工作原理如图1所示．控制电路由电压为$U_{1}=9\\,\\mathrm{V}$的电源、开关、电磁继电器（线圈电阻不计）、电阻箱$R_{}$和热敏电阻$\\mathrm{R_{1}}$组成；工作电路由电压为$U_{2}=220\\,\\mathrm{V}$的电源和电阻为$R_{2}=44\\,\\mathrm{\\Omega }$的电热丝组成．其中，电磁继电器只有当线圈中电流达到$60\\,\\mathrm{mA}$时，衔铁才吸合，切断工作电路；热敏电阻$\\mathrm{R_{1}}$的阻值随温度变化关系如图2所示．<br>（1）求电热丝工作时的功率和在$10\\,\\mathrm{min}$内产生的热量．<br>（2）如果恒温箱的温度设定为$50^\\circ\\mathrm{C}$，求电阻箱$R_{}$应接入电路的阻值．<br>（3）若要提高恒温箱的设定温度，电阻箱$R_{}$接入电路的阻值应调大还是调小？简要说明理由．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道工作电路的电压和电热丝的电阻，利用P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/0.png\">求电热丝工作时的功率；又知道工作时间，利用$Q=W=Pt$求加热$10\\,\\mathrm{min}$产生的热量；<br>（2）恒温箱的温度为$50^\\circ\\mathrm{C}$，从图乙的出热敏电阻的阻值，此时电路中的电流为$60\\,\\mathrm{mA}$，衔铁被吸合，切断工作电路，又知道控制电路的电压，利用欧姆定律求电阻箱连入电阻的阻值；<br>（3）从图乙可知，要提高恒温箱的设定温度，就要减小热敏电阻的阻值；但为了使衔铁吸合工作电流即线圈中的电流仍为$60\\,\\mathrm{mA}$，根据欧姆定律就要增大电阻箱连入的电阻值，即$R_{}$的阻值必须调大．<br><em>解答：</em>解：（1）电热丝工作时的功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/2.png\">$=1100\\,\\mathrm{W}$，<br>在$10\\,\\mathrm{min}$内产生的热量：<br>$Q=W=Pt=1100\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$；<br>（2）如果恒温箱的温度设定为$50^\\circ\\mathrm{C}$，由图乙可知，热敏电阻的阻值$R_{1}=100\\,\\mathrm{\\Omega }$，<br>由题知，此时控制电路的电流$I=60\\,\\mathrm{mA}=0.06\\,\\mathrm{A}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/3.png\">，即：$0.06\\,\\mathrm{A}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/4.png\">，<br>∴电阻箱$R_{}$应接入电路的阻值：<br>$R_{}=50\\,\\mathrm{\\Omega }$；<br>（3）若要提高恒温箱的设定温度，由图乙知道，热敏电阻的阻值$\\mathrm{R_{1}}$将减小，衔铁吸合工作电流即线圈中的电流仍需$60\\,\\mathrm{mA}$，即要求控制电路中的总电阻不变，所以$R_{}$的阻值必须调大．<br>答：（1）求电热丝工作时的功率为$1100\\,\\mathrm{W}$，在$10\\,\\mathrm{min}$内产生的热量为$6.6\\times 10^{5}\\,\\mathrm{J}$．<br>（2）电阻箱$R_{}$应接入电路的阻值为$50\\,\\mathrm{\\Omega }$；<br>（3）为了让衔铁吸合工作电流即线圈中的电流仍需$60\\,\\mathrm{mA}$，$R_{}$的阻值必须调大．<br><em>点评：</em>本题题干大、看起来复杂，属于“纸老虎”型题目，分析时从题目要求入手，需要什么条件再从题干中寻找，一般都很容易．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一种电加热恒温箱，工作原理如图1所示．控制电路由电压为$U_{1}=9\\,\\mathrm{V}$的电源、开关、电磁继电器（线圈电阻不计）、电阻箱$R_{}$和热敏电阻$\\mathrm{R_{1}}$组成；工作电路由电压为$U_{2}=220\\,\\mathrm{V}$的电源和电阻为$R_{2}=44\\,\\mathrm{\\Omega }$的电热丝组成．其中，电磁继电器只有当线圈中电流达到$60\\,\\mathrm{mA}$时，衔铁才吸合，切断工作电路；热敏电阻$\\mathrm{R_{1}}$的阻值随温度变化关系如图2所示．\n（1）求电热丝工作时的功率和在$10\\,\\mathrm{min}$内产生的热量．\n（2）如果恒温箱的温度设定为$50^\\circ\\mathrm{C}$，求电阻箱$R_{}$应接入电路的阻值．\n（3）若要提高恒温箱的设定温度，电阻箱$R_{}$接入电路的阻值应调大还是调小？简要说明理由．\n[图]",
+  "answerText": "分析：（1）知道工作电路的电压和电热丝的电阻，利用P=[图]求电热丝工作时的功率；又知道工作时间，利用$Q=W=Pt$求加热$10\\,\\mathrm{min}$产生的热量；\n（2）恒温箱的温度为$50^\\circ\\mathrm{C}$，从图乙的出热敏电阻的阻值，此时电路中的电流为$60\\,\\mathrm{mA}$，衔铁被吸合，切断工作电路，又知道控制电路的电压，利用欧姆定律求电阻箱连入电阻的阻值；\n（3）从图乙可知，要提高恒温箱的设定温度，就要减小热敏电阻的阻值；但为了使衔铁吸合工作电流即线圈中的电流仍为$60\\,\\mathrm{mA}$，根据欧姆定律就要增大电阻箱连入的电阻值，即$R_{}$的阻值必须调大．\n解答：解：（1）电热丝工作时的功率：\nP=[图]$=$[图]$=1100\\,\\mathrm{W}$，\n在$10\\,\\mathrm{min}$内产生的热量：\n$Q=W=Pt=1100\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$；\n（2）如果恒温箱的温度设定为$50^\\circ\\mathrm{C}$，由图乙可知，热敏电阻的阻值$R_{1}=100\\,\\mathrm{\\Omega }$，\n由题知，此时控制电路的电流$I=60\\,\\mathrm{mA}=0.06\\,\\mathrm{A}$，\n∵I=[图]，即：$0.06\\,\\mathrm{A}=$[图]，\n∴电阻箱$R_{}$应接入电路的阻值：\n$R_{}=50\\,\\mathrm{\\Omega }$；\n（3）若要提高恒温箱的设定温度，由图乙知道，热敏电阻的阻值$\\mathrm{R_{1}}$将减小，衔铁吸合工作电流即线圈中的电流仍需$60\\,\\mathrm{mA}$，即要求控制电路中的总电阻不变，所以$R_{}$的阻值必须调大．\n答：（1）求电热丝工作时的功率为$1100\\,\\mathrm{W}$，在$10\\,\\mathrm{min}$内产生的热量为$6.6\\times 10^{5}\\,\\mathrm{J}$．\n（2）电阻箱$R_{}$应接入电路的阻值为$50\\,\\mathrm{\\Omega }$；\n（3）为了让衔铁吸合工作电流即线圈中的电流仍需$60\\,\\mathrm{mA}$，$R_{}$的阻值必须调大．\n点评：本题题干大、看起来复杂，属于“纸老虎”型题目，分析时从题目要求入手，需要什么条件再从题干中寻找，一般都很容易．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_ST/images0.png",
+      "local": "images/22/22d514535f76cd37b6e68556799d948107aaeb56.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/0.png",
+      "local": "images/04/048912c199ceed6901c78fa1fbc9bf711d28909b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/1.png",
+      "local": "images/0d/0d1e219351bda985d473de2c5037c8c6e1000398.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/2.png",
+      "local": "images/d8/d8f3c66897c3f38d3dbc812a76209d00f6c2f269.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/3.png",
+      "local": "images/3f/3fb34e9b32db7a3566ab2fb8e316d1f39e202a70.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821029_DA/4.png",
+      "local": "images/9d/9d3fc22b36c61fabcfb867d93a04aa2e01f064db.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_497431d459cce4be448d72552fd92d72",
+  "textHash": "9e2c6779ef84496547c2",
+  "crawledAt": "2026-12-12T09:25:25.560Z"
+}

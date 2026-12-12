@@ -1,0 +1,65 @@
+{
+  "id": "aa26640e438befb49a1eb9f2e7825500",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年北京市昌平区八年级（上）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图，用细线系着一实心金属铝块，将其放入装有某种液体的圆柱形容器中，容器中的液体深度由$20\\,\\mathrm{cm}$上升<br>到$21\\,\\mathrm{cm}$，这时细线对铝块拉力为$9.5\\,\\mathrm{N}$，金属铝块的体积为$500\\,\\mathrm{cm^{3}}$，容器所受的重力大小和容器壁的厚度均忽<br>略不计，$\\rho _{\\text{铝}}=2.7\\times 10^{3}$ $kg/m^{3}$试求：（g取$10\\,\\mathrm{N/kg}$）<br>（1）铝块受到的重力是多少？<br>（2）铝块在液体中受到的浮力是多少？<br>（2）剪断细线，铝块沉底静止后，容器对水平支持面的压强大小是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知铝块的密度和体积，可以得到质量，然后利用公式$G=mg$得到铝块的重力；<br>（2）已知铝块的重力和细线的拉力，利用称重法得到铝块受到的浮力；<br>（3）由图知铝块浸没液体中，求出了浮力，知道排开液体的体积（铝块的体积），利用$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$求液体的密度；根据排开液体的体积和液体上升的高度，可求容器的底面积，再求出液体的体积，进一步求出液体的重力；容器对水平地面的压力等于铝块和液体的重力，根据公式p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/0.png\">可求容器对水平地面的压强．<br><em>解答：</em>已知：$\\rho _{\\text{铝}}=2.7\\times 10^{3}$ $kg/m^{3}$ $V_{\\text{铝}}=500\\,\\mathrm{cm^{3}}=5\\times 10^{-4\\,\\mathrm{m}3}$ $g=10\\,\\mathrm{N/kg}$ $F=9.5\\,\\mathrm{N}$ $h_{1}=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$ $h_{2}=21\\,\\mathrm{cm}=0.21\\,\\mathrm{m}$<br>求：（1）G=？（2）$F_{\\text{浮}}=$？（3）$p_{\\text{总}}=$？<br>解：<br>（1）∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/1.png\">，<br>∴铝块受到的重力为$G=mg=\\rho _{\\text{铝}}\\,\\mathrm{V}_{\\text{铝}}\\,\\mathrm{g}=2.7\\times 10^{3}$ $kg/m^{3}\\times 5\\times 10^{-4\\,\\mathrm{m}3}\\times 10\\,\\mathrm{N/kg}=13.5\\,\\mathrm{N}$；<br>（2）铝块受到的浮力为$F_{\\text{浮}}=G-F=13.5\\,\\mathrm{N}-9.5\\,\\mathrm{N}=4\\,\\mathrm{N}$；<br> （3）∵$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$，<br>即：$\\rho _{\\text{液}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$；<br>∴$\\rho _{\\text{液}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>容器底面积：S=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/4.png\">$=0.05\\,\\mathrm{m^{2}}$，<br>液体的体积：<br>$V_{\\text{液}}=Sh=0.05\\,\\mathrm{m^{2}}\\times 0.2\\,\\mathrm{m}=0.01\\,\\mathrm{m^{3}}$，<br>液体的重力：<br>$G_{\\text{液}}=m_{\\text{液}}\\,\\mathrm{g}=\\rho _{\\text{液}}gV_{\\text{液}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m^{3}}=80\\,\\mathrm{N}$，<br>容器对水平地面压强为$p_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/7.png\">$=1870\\,\\mathrm{Pa}$．<br>答：（1）铝块受到的重力为$13.5\\,\\mathrm{N}$；<br>（2）铝块在液体中受到的浮力为$4\\,\\mathrm{N}$；<br>（3）剪断细线，铝块沉底静止后，容器对水平支持面的压强为$1870\\,\\mathrm{Pa}$．<br><em>点评：</em>本题考查密度、浮力、重力、压强等的计算，关键是公式及其变形的灵活运用，要知道在水平地面压力等于物体自身的重力，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，用细线系着一实心金属铝块，将其放入装有某种液体的圆柱形容器中，容器中的液体深度由$20\\,\\mathrm{cm}$上升\n到$21\\,\\mathrm{cm}$，这时细线对铝块拉力为$9.5\\,\\mathrm{N}$，金属铝块的体积为$500\\,\\mathrm{cm^{3}}$，容器所受的重力大小和容器壁的厚度均忽\n略不计，$\\rho _{\\text{铝}}=2.7\\times 10^{3}$ $kg/m^{3}$试求：（g取$10\\,\\mathrm{N/kg}$）\n（1）铝块受到的重力是多少？\n（2）铝块在液体中受到的浮力是多少？\n（2）剪断细线，铝块沉底静止后，容器对水平支持面的压强大小是多少？\n[图]",
+  "answerText": "分析：（1）已知铝块的密度和体积，可以得到质量，然后利用公式$G=mg$得到铝块的重力；\n（2）已知铝块的重力和细线的拉力，利用称重法得到铝块受到的浮力；\n（3）由图知铝块浸没液体中，求出了浮力，知道排开液体的体积（铝块的体积），利用$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$求液体的密度；根据排开液体的体积和液体上升的高度，可求容器的底面积，再求出液体的体积，进一步求出液体的重力；容器对水平地面的压力等于铝块和液体的重力，根据公式p=[图]可求容器对水平地面的压强．\n解答：已知：$\\rho _{\\text{铝}}=2.7\\times 10^{3}$ $kg/m^{3}$ $V_{\\text{铝}}=500\\,\\mathrm{cm^{3}}=5\\times 10^{-4\\,\\mathrm{m}3}$ $g=10\\,\\mathrm{N/kg}$ $F=9.5\\,\\mathrm{N}$ $h_{1}=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$ $h_{2}=21\\,\\mathrm{cm}=0.21\\,\\mathrm{m}$\n求：（1）G=？（2）$F_{\\text{浮}}=$？（3）$p_{\\text{总}}=$？\n解：\n（1）∵$\\rho =$[图]，\n∴铝块受到的重力为$G=mg=\\rho _{\\text{铝}}\\,\\mathrm{V}_{\\text{铝}}\\,\\mathrm{g}=2.7\\times 10^{3}$ $kg/m^{3}\\times 5\\times 10^{-4\\,\\mathrm{m}3}\\times 10\\,\\mathrm{N/kg}=13.5\\,\\mathrm{N}$；\n（2）铝块受到的浮力为$F_{\\text{浮}}=G-F=13.5\\,\\mathrm{N}-9.5\\,\\mathrm{N}=4\\,\\mathrm{N}$；\n （3）∵$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$，\n即：$\\rho _{\\text{液}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$；\n∴$\\rho _{\\text{液}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n容器底面积：S=[图]$=$[图]$=$[图]$=0.05\\,\\mathrm{m^{2}}$，\n液体的体积：\n$V_{\\text{液}}=Sh=0.05\\,\\mathrm{m^{2}}\\times 0.2\\,\\mathrm{m}=0.01\\,\\mathrm{m^{3}}$，\n液体的重力：\n$G_{\\text{液}}=m_{\\text{液}}\\,\\mathrm{g}=\\rho _{\\text{液}}gV_{\\text{液}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m^{3}}=80\\,\\mathrm{N}$，\n容器对水平地面压强为$p_{\\text{总}}=$[图]$=$[图]$=$[图]$=1870\\,\\mathrm{Pa}$．\n答：（1）铝块受到的重力为$13.5\\,\\mathrm{N}$；\n（2）铝块在液体中受到的浮力为$4\\,\\mathrm{N}$；\n（3）剪断细线，铝块沉底静止后，容器对水平支持面的压强为$1870\\,\\mathrm{Pa}$．\n点评：本题考查密度、浮力、重力、压强等的计算，关键是公式及其变形的灵活运用，要知道在水平地面压力等于物体自身的重力，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_ST/images0.png",
+      "local": "images/36/36d68998776daad2490358cfffd5aa28e061e4a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/0.png",
+      "local": "images/0b/0b5b2985e1de6f046bf79d1a3d485b309cce6a22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/1.png",
+      "local": "images/fd/fdfc857756cc53c7ca259818967a6f7ba33d88a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/2.png",
+      "local": "images/69/698c0c5a779f4e1c3b1f312589065a07073eb34a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/3.png",
+      "local": "images/b2/b2d5621609820c642bf18254aa7f3775e3899005.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/4.png",
+      "local": "images/c4/c4b3060432635e7ed451f9cf5f397916555bad82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/5.png",
+      "local": "images/3e/3e2bd3bb4598fa717f9cc13565407d277ded6306.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/6.png",
+      "local": "images/27/273533ff2118a1edc5b3df51328b92e34a770dfe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577037_DA/7.png",
+      "local": "images/22/2258d43d9c91566f943faf2d65e20eac46bbc046.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aa26640e438befb49a1eb9f2e7825500",
+  "textHash": "6d40980e0a7312756b72",
+  "crawledAt": "2026-12-12T09:40:17.835Z"
+}

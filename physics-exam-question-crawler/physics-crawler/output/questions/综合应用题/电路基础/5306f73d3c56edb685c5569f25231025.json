@@ -1,0 +1,37 @@
+{
+  "id": "5306f73d3c56edb685c5569f25231025",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是某家用电熨斗。电路原理如图乙，R1、R2为发热体，R1的阻值为$110\\,\\mathrm{\\Omega }$，通过S1、S2实现温度控制。电源电压为电熨斗的额定电压$220\\,\\mathrm{V}$，电熨斗消耗的最大功率为$660\\,\\mathrm{W}$。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/23/09/05d60f64/SYS201904230915003684285987_ST/SYS201904230915003684285987_ST.001.png\" width=\"354\" height=\"106\"></p><p>（1）只闭合S1，求通过R1的电流；</p><p>（2）只闭合S2，求R2在$60\\,\\mathrm{s}$内产生的热量；</p><p>（3）为适应更多衣料，小明对电路做了改造（如图丙）。当电熨斗控制开关S1、S2处于原低温工作状态不变时，移动滑片P，相应发热体的功率可在原功率的25%~100%之间变化。求滑动变阻器最大阻值至少为多少？</p>",
+  "options": [],
+  "answer": "（1）$2\\,\\mathrm{A}$；（2）$13200\\,\\mathrm{J}$。（3）$220\\,\\mathrm{\\Omega }$。",
+  "analysis": "【解析】</p><p>（1）由图乙知道，只闭合S1 时，为R1 的简单电路，由$I=U/R$知道，此时通过R1 的电流是：I1 $=U/R1=220\\,\\mathrm{V}/110\\,\\mathrm{\\Omega }=2\\,\\mathrm{A}$；</p><p>（2）由图乙知道，当只闭合S1 时，为R2的简单电路；当闭合S1、S2 时，R1与R2 并联，电路的总电阻最小，电路的总电流最大，且电路的最大总电流是：$I=P/U=660\\,\\mathrm{W}/220\\,\\mathrm{V}=3\\,\\mathrm{A}$，由$P=UI=U2R$知道，此时电熨斗消耗的功率最大，由于并联电路中各支路独立工作、互不影响，所以，此时通过R1 的电流仍是：I1 $=2\\,\\mathrm{A}$，所以，当只闭合S2 时通过R2 的电流是：I2 $=I-I1$ $=3\\,\\mathrm{A}-2\\,\\mathrm{A}=1\\,\\mathrm{A}$，所以，R2 在$60\\,\\mathrm{s}$内产生的热量：Q2 $=W2$ $=UI2$ $t=220\\,\\mathrm{V}\\times 1\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=1.32\\times 104$ J。</p><p>（3）由于I1＞I2，所以，当只闭合S2时，图乙电路中的电流最小，电熨斗的电功率最小，即处于低温工作状态，且R2 的阻值是：R2 $=U/I2=220\\,\\mathrm{V}/1\\,\\mathrm{A}=220\\,\\mathrm{\\Omega }$，</p><p>由图丙知道，控制电熨斗原低温工作状态不变时，应只闭合S2 ，电路为R2 与滑动变阻器串联，若发热体的功率为原功率的25%，则滑动变阻器要完全接入电路中，由串联电路的特点知道，此时电路的电流是：I2′$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/23/09/05d60f64/SYS201904230915003684285987_DA/SYS201904230915003684285987_DA.001.png\" width=\"321\" height=\"45\"> </p><p>此时电路的总电阻是：$R=U/I2$′$=220\\,\\mathrm{V}/0.5\\,\\mathrm{A}=440\\,\\mathrm{\\Omega }$，</p><p>因为串联电路中总电阻等于各分电阻之和，所以，滑动变阻器最大阻值是：</p><p>R滑 $=R-R2$ $=440\\,\\mathrm{\\Omega }-220\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是某家用电熨斗。电路原理如图乙，R1、R2为发热体，R1的阻值为$110\\,\\mathrm{\\Omega }$，通过S1、S2实现温度控制。电源电压为电熨斗的额定电压$220\\,\\mathrm{V}$，电熨斗消耗的最大功率为$660\\,\\mathrm{W}$。\n[图]\n（1）只闭合S1，求通过R1的电流；\n（2）只闭合S2，求R2在$60\\,\\mathrm{s}$内产生的热量；\n（3）为适应更多衣料，小明对电路做了改造（如图丙）。当电熨斗控制开关S1、S2处于原低温工作状态不变时，移动滑片P，相应发热体的功率可在原功率的25%~100%之间变化。求滑动变阻器最大阻值至少为多少？",
+  "answerText": "（1）$2\\,\\mathrm{A}$；（2）$13200\\,\\mathrm{J}$。（3）$220\\,\\mathrm{\\Omega }$。 【解析】\n（1）由图乙知道，只闭合S1 时，为R1 的简单电路，由$I=U/R$知道，此时通过R1 的电流是：I1 $=U/R1=220\\,\\mathrm{V}/110\\,\\mathrm{\\Omega }=2\\,\\mathrm{A}$；\n（2）由图乙知道，当只闭合S1 时，为R2的简单电路；当闭合S1、S2 时，R1与R2 并联，电路的总电阻最小，电路的总电流最大，且电路的最大总电流是：$I=P/U=660\\,\\mathrm{W}/220\\,\\mathrm{V}=3\\,\\mathrm{A}$，由$P=UI=U2R$知道，此时电熨斗消耗的功率最大，由于并联电路中各支路独立工作、互不影响，所以，此时通过R1 的电流仍是：I1 $=2\\,\\mathrm{A}$，所以，当只闭合S2 时通过R2 的电流是：I2 $=I-I1$ $=3\\,\\mathrm{A}-2\\,\\mathrm{A}=1\\,\\mathrm{A}$，所以，R2 在$60\\,\\mathrm{s}$内产生的热量：Q2 $=W2$ $=UI2$ $t=220\\,\\mathrm{V}\\times 1\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=1.32\\times 104$ J。\n（3）由于I1＞I2，所以，当只闭合S2时，图乙电路中的电流最小，电熨斗的电功率最小，即处于低温工作状态，且R2 的阻值是：R2 $=U/I2=220\\,\\mathrm{V}/1\\,\\mathrm{A}=220\\,\\mathrm{\\Omega }$，\n由图丙知道，控制电熨斗原低温工作状态不变时，应只闭合S2 ，电路为R2 与滑动变阻器串联，若发热体的功率为原功率的25%，则滑动变阻器要完全接入电路中，由串联电路的特点知道，此时电路的电流是：I2′$=$[图] \n此时电路的总电阻是：$R=U/I2$′$=220\\,\\mathrm{V}/0.5\\,\\mathrm{A}=440\\,\\mathrm{\\Omega }$，\n因为串联电路中总电阻等于各分电阻之和，所以，滑动变阻器最大阻值是：\nR滑 $=R-R2$ $=440\\,\\mathrm{\\Omega }-220\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/23/09/05d60f64/SYS201904230915003684285987_ST/SYS201904230915003684285987_ST.001.png",
+      "local": "images/87/87749a47c7c64541aa6bbe17b8f1b4f021776393.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/23/09/05d60f64/SYS201904230915003684285987_DA/SYS201904230915003684285987_DA.001.png",
+      "local": "images/4c/4c5cb1859a99c417fc0a842fd8431259f9e51dcf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5306f73d3c56edb685c5569f25231025",
+  "textHash": "ba370d0faf7246872be5",
+  "crawledAt": "2026-12-12T09:15:12.861Z"
+}

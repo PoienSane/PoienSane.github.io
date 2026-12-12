@@ -1,0 +1,85 @@
+{
+  "id": "0df7e74d4e22ce8d4df2582b229c831c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年广东省广州市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图，重为$3.2\\times 10^{4}\\,\\mathrm{N}$的卡车，经过一段水平路面，再以$9.6\\times 10^{4}\\,\\mathrm{W}$的功率沿与水平地面成$30^\\circ$角的斜坡匀速向上爬行．已知车轮与地面接触的总面积为$0.5\\,\\mathrm{m^{2}}$，斜坡的机械效率为80%．求卡车：<br>（1）对水平路面的压强；<br>（2）爬坡时的牵引力；<br>（3）爬坡时的速度．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）在水平面上压力等于物体的重力，已知车轮与地面接触的总面积，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/0.png\">可求对水平路面受到的压强．<br>（2）已知机械效率，根据公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/1.png\">可求有用功和总功的关系式，因为斜面倾角为$30^\\circ$，从而得出斜面高度和长度的关系，根据以上关系式求出斜面的长度的表达式，根据公式$W=FS$求出牵引力．<br>（3）已知牵引力和牵引力做功的功率，根据公式V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/2.png\">可求爬坡时的速度．<br><em>解答：</em>解：（1）对水平路面的压强P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/5.png\">$=6.4\\times 10^{4}\\,\\mathrm{Pa}$．<br>答：对水平路面的压强为$6.4\\times 10^{4}\\,\\mathrm{Pa}$．<br>（2）因为$W_{\\text{有}}=W_{\\text{总}}\\times \\eta$①<br>$W_{\\text{有}}=Gh$②<br>斜面长度$S=2\\,\\mathrm{h}$（倾角为$30^\\circ$）③<br>由①～③得<br>S=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/6.png\">，<br>∴$F_{\\text{引}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/7.png\">$=W_{\\text{总}}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/10.png\">$=2\\times 10^{4}\\,\\mathrm{N}$．<br>答：爬坡时的牵引力为$2\\times 10^{4}\\,\\mathrm{N}$．<br>（3）由$P=F_{\\text{引}}v$<br>所以爬坡时的速度v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/12.png\">$=4.8\\,\\mathrm{m/s}$．<br>答：爬坡时的速度为$4.8\\,\\mathrm{m/s}$．<br><em>点评：</em>本题考查压强、牵引力和速度的计算，关键是公式及其变形的灵活运用，还要知道在水平面上压力等于物体自身的重力和斜面的应用原理．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，重为$3.2\\times 10^{4}\\,\\mathrm{N}$的卡车，经过一段水平路面，再以$9.6\\times 10^{4}\\,\\mathrm{W}$的功率沿与水平地面成$30^\\circ$角的斜坡匀速向上爬行．已知车轮与地面接触的总面积为$0.5\\,\\mathrm{m^{2}}$，斜坡的机械效率为80%．求卡车：\n（1）对水平路面的压强；\n（2）爬坡时的牵引力；\n（3）爬坡时的速度．\n[图]",
+  "answerText": "分析：（1）在水平面上压力等于物体的重力，已知车轮与地面接触的总面积，根据公式P=[图]可求对水平路面受到的压强．\n（2）已知机械效率，根据公式$\\eta =$[图]可求有用功和总功的关系式，因为斜面倾角为$30^\\circ$，从而得出斜面高度和长度的关系，根据以上关系式求出斜面的长度的表达式，根据公式$W=FS$求出牵引力．\n（3）已知牵引力和牵引力做功的功率，根据公式V=[图]可求爬坡时的速度．\n解答：解：（1）对水平路面的压强P=[图]$=$[图]$=$[图]$=6.4\\times 10^{4}\\,\\mathrm{Pa}$．\n答：对水平路面的压强为$6.4\\times 10^{4}\\,\\mathrm{Pa}$．\n（2）因为$W_{\\text{有}}=W_{\\text{总}}\\times \\eta$①\n$W_{\\text{有}}=Gh$②\n斜面长度$S=2\\,\\mathrm{h}$（倾角为$30^\\circ$）③\n由①～③得\nS=[图]，\n∴$F_{\\text{引}}=$[图]$=W_{\\text{总}}\\times$[图]$=$[图]$=$[图]$=2\\times 10^{4}\\,\\mathrm{N}$．\n答：爬坡时的牵引力为$2\\times 10^{4}\\,\\mathrm{N}$．\n（3）由$P=F_{\\text{引}}v$\n所以爬坡时的速度v=[图]$=$[图]$=4.8\\,\\mathrm{m/s}$．\n答：爬坡时的速度为$4.8\\,\\mathrm{m/s}$．\n点评：本题考查压强、牵引力和速度的计算，关键是公式及其变形的灵活运用，还要知道在水平面上压力等于物体自身的重力和斜面的应用原理．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_ST/images0.png",
+      "local": "images/2a/2af58b877e4bcad1dfe491b83ef965315f95603f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/0.png",
+      "local": "images/6c/6c5c382d12fd263550fa3fbfaadbf753958b854e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/1.png",
+      "local": "images/01/01fd854125446d0b6d5f4bba307c26684991b86e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/2.png",
+      "local": "images/ba/baa4f310eb074eb36b0d66f9cd1dd0ac98efd8d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/3.png",
+      "local": "images/a9/a9c514e4f20b7713106328e933240cc3111c7f6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/4.png",
+      "local": "images/75/75118cd47779f5b9517d94275c7b111f846bec24.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/5.png",
+      "local": "images/b2/b218b8ffd8826beeab317d72718a03b6689b1d4b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/6.png",
+      "local": "images/c2/c2596eed95ddb2a4fd0f157274b240f0ccf2e742.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/7.png",
+      "local": "images/69/69b4c0f8208bcf79100b9ef623ee64fe734d3356.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/8.png",
+      "local": "images/d7/d7c93fdf3b95b4493f59e93f227d12e4d50dfa92.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/9.png",
+      "local": "images/c3/c35232e89c73fec3f088a076fc2a4c1b1f370992.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/10.png",
+      "local": "images/12/12761065a3b87b8456e278d208f8b25042fc2de0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/11.png",
+      "local": "images/78/783bcedfbf30d2262baca5e0544904bd7ea0f557.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114020_DA/12.png",
+      "local": "images/f7/f76ea5674269319769b515b402b388b31ec14a0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0df7e74d4e22ce8d4df2582b229c831c",
+  "textHash": "4bdabce86933a871eef2",
+  "crawledAt": "2026-12-11T13:55:47.957Z"
+}

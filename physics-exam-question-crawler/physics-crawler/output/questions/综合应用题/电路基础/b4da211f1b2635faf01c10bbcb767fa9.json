@@ -1,0 +1,45 @@
+{
+  "id": "b4da211f1b2635faf01c10bbcb767fa9",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年四川省广安市邻水县中考物理模拟试卷（三）（解析版）",
+  "year": "2011",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "2010年世博会全面使用一种名叫LED灯的新型节能灯．使用LED灯比旧式灯泡节能90%，且发出光的颜色会随电压的变化而变化（见下表）．图乙是世博会的吉祥物--“海宝”，夜晚在LED灯的照射下，能呈现出不同的颜色，形象十分可爱．<br><table><tbody><tr><td>LED灯两端电压（V）</td><td>流过LED灯电流（mA）</td><td>LED灯的颜色</td></tr><tr><td>1.8</td><td>20</td><td>红</td></tr><tr><td>2.4</td><td>20</td><td>黄</td></tr><tr><td>3.2</td><td>20</td><td>蓝</td></tr></tbody></table>（1）根据表中数据，当LED灯发出红光时，消耗的电功率是______瓦．<br>（2）把一个LED灯接入如上图甲所示的电路中，已知电源电压为5伏且保持不变，电阻R为90欧姆．闭合开关后，毫安表（比安培表更精确的电流表）的读数为20毫安，通过计算说明此时LED灯发出什么颜色的光？<br>（3）有一座“海宝”的质量为$2.0\\times 10^{3}$千克，与水平地面的接触面积为0.4米$^{2}$，求此“海宝”对地面的压强（g取10牛/千克）．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由表中数据可知当发红光时LED两端的电压及通过灯的电流，故由功率公式可求得电功率； <br>（2）由欧姆定律可求得电阻R两端的电压，则由串联电路的规律可求得灯两端的电压，则由上表可知灯的颜色；<br>（3）由物体的质量可求得物体对地面的压力，则由压强公式可求得“海宝”对地面的压强．<br><em>解答：</em>解：（1）由图可知，LED灯发红光时，电压为$U=1.8\\,\\mathrm{V}$，电流为$I=0.02\\,\\mathrm{A}$．则灯泡消耗的功率$P=UI=1.8\\,\\mathrm{V}\\times 0.02\\,\\mathrm{A}=0.036\\,\\mathrm{W}$；<br>故答案为：0.036．<br>（2）由I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_DA/0.png\">得$U_{R}=IR=0.02\\,\\mathrm{A}\\times 90\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{V}$，<br>$U_{LED}=5\\,\\mathrm{V}-1.8\\,\\mathrm{V}=3.2\\,\\mathrm{V}$，<br>查表得LED灯发出蓝光．<br>答：此时LED灯发出蓝光．<br>（3）$F=G=mg=2.0\\times 10^{3}Kg\\times 10\\,\\mathrm{N/kg}=2.0\\times 10^{4}\\,\\mathrm{N}$，<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_DA/2.png\">，<br>$=5\\times 10^{4}\\,\\mathrm{Pa}$．<br>答：此“海宝”对地面的压强$5\\times 10^{4}\\,\\mathrm{Pa}$．<br><em>点评：</em>本题考查学生在生活实践中物理知识的应用，应注意合理地构建物理模型，灵活地选择物理规律和公式解答问题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2010年世博会全面使用一种名叫LED灯的新型节能灯．使用LED灯比旧式灯泡节能90%，且发出光的颜色会随电压的变化而变化（见下表）．图乙是世博会的吉祥物--“海宝”，夜晚在LED灯的照射下，能呈现出不同的颜色，形象十分可爱．\nLED灯两端电压（V） | 流过LED灯电流（mA） | LED灯的颜色 | \n1.8 | 20 | 红 | \n2.4 | 20 | 黄 | \n3.2 | 20 | 蓝 | \n（1）根据表中数据，当LED灯发出红光时，消耗的电功率是______瓦．\n（2）把一个LED灯接入如上图甲所示的电路中，已知电源电压为5伏且保持不变，电阻R为90欧姆．闭合开关后，毫安表（比安培表更精确的电流表）的读数为20毫安，通过计算说明此时LED灯发出什么颜色的光？\n（3）有一座“海宝”的质量为$2.0\\times 10^{3}$千克，与水平地面的接触面积为0.4米$^{2}$，求此“海宝”对地面的压强（g取10牛/千克）．\n[图]",
+  "answerText": "分析：（1）由表中数据可知当发红光时LED两端的电压及通过灯的电流，故由功率公式可求得电功率； \n（2）由欧姆定律可求得电阻R两端的电压，则由串联电路的规律可求得灯两端的电压，则由上表可知灯的颜色；\n（3）由物体的质量可求得物体对地面的压力，则由压强公式可求得“海宝”对地面的压强．\n解答：解：（1）由图可知，LED灯发红光时，电压为$U=1.8\\,\\mathrm{V}$，电流为$I=0.02\\,\\mathrm{A}$．则灯泡消耗的功率$P=UI=1.8\\,\\mathrm{V}\\times 0.02\\,\\mathrm{A}=0.036\\,\\mathrm{W}$；\n故答案为：0.036．\n（2）由I=[图]得$U_{R}=IR=0.02\\,\\mathrm{A}\\times 90\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{V}$，\n$U_{LED}=5\\,\\mathrm{V}-1.8\\,\\mathrm{V}=3.2\\,\\mathrm{V}$，\n查表得LED灯发出蓝光．\n答：此时LED灯发出蓝光．\n（3）$F=G=mg=2.0\\times 10^{3}Kg\\times 10\\,\\mathrm{N/kg}=2.0\\times 10^{4}\\,\\mathrm{N}$，\nP=[图]$=$[图]，\n$=5\\times 10^{4}\\,\\mathrm{Pa}$．\n答：此“海宝”对地面的压强$5\\times 10^{4}\\,\\mathrm{Pa}$．\n点评：本题考查学生在生活实践中物理知识的应用，应注意合理地构建物理模型，灵活地选择物理规律和公式解答问题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_ST/images0.png",
+      "local": "images/2d/2d90343e2613b8d591fca296ef62f7e655e00203.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_DA/0.png",
+      "local": "images/ba/ba7b3458637eb699713b881853d6bd3a3c27f480.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_DA/1.png",
+      "local": "images/c5/c54ec74c8a00449d10acfe3fb5180b38b72b2668.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409153165210514/SYS201310240915316521051032_DA/2.png",
+      "local": "images/6c/6cc7549e39e2279b222e755ea1d6e77ac94989e9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b4da211f1b2635faf01c10bbcb767fa9",
+  "textHash": "236298bc0202790dc82c",
+  "crawledAt": "2026-12-12T09:20:13.616Z"
+}

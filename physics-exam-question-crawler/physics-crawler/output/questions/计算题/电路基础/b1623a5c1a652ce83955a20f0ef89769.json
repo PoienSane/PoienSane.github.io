@@ -1,0 +1,37 @@
+{
+  "id": "b1623a5c1a652ce83955a20f0ef89769",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年辽宁省大连市中考物理二模试卷（解析版）",
+  "year": "2010",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某高温高压蒸汽消毒锅的简化电路图如如图所示．其中A是温度表（可等效为一只电流表），用来指示锅内的温度；$R_{o}$为$5\\,\\mathrm{\\Omega }$的定值电阻；$R_{x}$为热敏电阻，用来探测锅内的温度，其阻值与温度的关系如下表．<br><table><tbody><tr><td>锅内温度$T/^\\circ\\mathrm{C}$</td><td>50 </td><td> 65</td><td>80 </td><td> 95</td><td> 110</td><td>125 </td><td> 140</td><td>…</td></tr><tr><td>$R_{x}/\\Omega$</td><td>50 </td><td> 30</td><td> 20</td><td> 15</td><td> 10</td><td> 7</td><td> 5</td><td>…</td></tr></tbody></table>试求：<br>（1）当锅内温度为$80^\\circ\\mathrm{C}$时，电路中的电流是$0.24\\,\\mathrm{A}$．则电源电压是多少？<br>（2）当锅内温度为$110^\\circ\\mathrm{C}$时，电路中的电流是多少？热敏电阻$R_{x}$的电功率是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054786586488/SYS201310240905478658648022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）$R_{o}$和$R_{x}$串联在电路中，当锅内温度为$80^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$20\\,\\mathrm{\\Omega }$，电路总电阻为$25\\,\\mathrm{\\Omega }$，根据欧姆定律可计算电源电压是多少．<br>（2）当锅内温度为$110^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$10\\,\\mathrm{\\Omega }$，电路总电阻为$15\\,\\mathrm{\\Omega }$，根据欧姆定律可计算电路中的电流是多少，根据电功率公式可计算热敏电阻$R_{x}$的电功率是多少．<br><em>解答：</em>解：（1）当锅内温度为$80^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$20\\,\\mathrm{\\Omega }$，<br>$R=R_{o}+R_{x}=20\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$<br>$U=IR=0.24\\,\\mathrm{A}\\times 25\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$<br>答：电源电压是$6\\,\\mathrm{V}$．<br>（2）当锅内温度为$110^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$10\\,\\mathrm{\\Omega }$，<br>$R=R_{o}+R_{x}=10\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054786586488/SYS201310240905478658648022_DA/0.png\"><br>$P_{x}=I^{2}R_{x}=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=1.6\\,\\mathrm{W}$<br>答：电路中的电流是$0.4\\,\\mathrm{A}$，热敏电阻$R_{x}$的电功率是$1.6\\,\\mathrm{W}$．<br><em>点评：</em>本题考查学生对串联电路电流和电阻特点的掌握以及运用欧姆定律和电功率公式的变形计算相应的物理量的能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某高温高压蒸汽消毒锅的简化电路图如如图所示．其中A是温度表（可等效为一只电流表），用来指示锅内的温度；$R_{o}$为$5\\,\\mathrm{\\Omega }$的定值电阻；$R_{x}$为热敏电阻，用来探测锅内的温度，其阻值与温度的关系如下表．\n锅内温度$T/^\\circ\\mathrm{C}$ | 50 | 65 | 80 | 95 | 110 | 125 | 140 | … | \n$R_{x}/\\Omega$ | 50 | 30 | 20 | 15 | 10 | 7 | 5 | … | \n试求：\n（1）当锅内温度为$80^\\circ\\mathrm{C}$时，电路中的电流是$0.24\\,\\mathrm{A}$．则电源电压是多少？\n（2）当锅内温度为$110^\\circ\\mathrm{C}$时，电路中的电流是多少？热敏电阻$R_{x}$的电功率是多少？\n[图]",
+  "answerText": "分析：（1）$R_{o}$和$R_{x}$串联在电路中，当锅内温度为$80^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$20\\,\\mathrm{\\Omega }$，电路总电阻为$25\\,\\mathrm{\\Omega }$，根据欧姆定律可计算电源电压是多少．\n（2）当锅内温度为$110^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$10\\,\\mathrm{\\Omega }$，电路总电阻为$15\\,\\mathrm{\\Omega }$，根据欧姆定律可计算电路中的电流是多少，根据电功率公式可计算热敏电阻$R_{x}$的电功率是多少．\n解答：解：（1）当锅内温度为$80^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$20\\,\\mathrm{\\Omega }$，\n$R=R_{o}+R_{x}=20\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$\n$U=IR=0.24\\,\\mathrm{A}\\times 25\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$\n答：电源电压是$6\\,\\mathrm{V}$．\n（2）当锅内温度为$110^\\circ\\mathrm{C}$时，$R_{x}$接入电路的电阻为$10\\,\\mathrm{\\Omega }$，\n$R=R_{o}+R_{x}=10\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$\nI=[图]\n$P_{x}=I^{2}R_{x}=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=1.6\\,\\mathrm{W}$\n答：电路中的电流是$0.4\\,\\mathrm{A}$，热敏电阻$R_{x}$的电功率是$1.6\\,\\mathrm{W}$．\n点评：本题考查学生对串联电路电流和电阻特点的掌握以及运用欧姆定律和电功率公式的变形计算相应的物理量的能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054786586488/SYS201310240905478658648022_ST/images0.png",
+      "local": "images/5f/5f8cb03e21e40b556fd4dbf58f92fb1232d6185d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409054786586488/SYS201310240905478658648022_DA/0.png",
+      "local": "images/60/6034b4900aba28c662d902b8ff17520f4550db11.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b1623a5c1a652ce83955a20f0ef89769",
+  "textHash": "d2ab5da3006a6116d341",
+  "crawledAt": "2026-12-12T10:05:25.491Z"
+}

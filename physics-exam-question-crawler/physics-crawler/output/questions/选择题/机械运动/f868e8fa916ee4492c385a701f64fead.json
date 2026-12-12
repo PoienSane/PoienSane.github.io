@@ -1,0 +1,74 @@
+{
+  "id": "f868e8fa916ee4492c385a701f64fead",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某人坐在船上从河的上游A地顺水漂流到下游B地的时间为t，若此人划着小船从A地到B地所用的时间为<img src=\"https://thumb.zyjl.cn/pic5/latex/581.png\">，保持船对水的速度不变，则下列说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "在静水中行驶同样的距离需要时间为<img src=\"https://thumb.zyjl.cn/pic5/latex/168.png\">t"
+    },
+    {
+      "label": "B",
+      "html": "在静水中行驶同样的距离需要时间为<img src=\"https://thumb.zyjl.cn/pic5/latex/7600.png\">"
+    },
+    {
+      "label": "C",
+      "html": "船在A、B两地往返所用时间等于在静水中往返同样距离所用的时间"
+    },
+    {
+      "label": "D",
+      "html": "船在A、B两地往返所用时间小于在静水中往返同样距离所用的时间"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：顺水漂流时船的速度等于水流的速度，顺水划船时，船的速度等于船在静水中的速度与水流的速度之和；逆水划船时，船的速度等于船在静水中的速度与水流速度之差．<br>解答：从A到B船漂流时所用的时间为t=<img src=\"https://thumb.zyjl.cn/pic5/latex/511899.png\">；顺水划船时所用的时间<img src=\"https://thumb.zyjl.cn/pic5/latex/581.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/511900.png\">；<br>整理可得<img src=\"https://thumb.zyjl.cn/pic5/latex/511901.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7600.png\">；所以船在静水中行驶同样的距离需要时间为<img src=\"https://thumb.zyjl.cn/pic5/latex/7600.png\">；<br>从B到A所用时间为$t_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/511902.png\">$=t$；<br>船在A、B两地往返所用时间等于在静水中行驶2倍的距离所用的时间．<br>故选B．<br>点评：本题考查时间的静水，关键是速度公式的应用，难点是知道船在静水、顺水和逆水中的行驶速度．",
+  "answerIsImage": false,
+  "stemText": "某人坐在船上从河的上游A地顺水漂流到下游B地的时间为t，若此人划着小船从A地到B地所用的时间为[图]，保持船对水的速度不变，则下列说法正确的是",
+  "answerText": "B 分析：顺水漂流时船的速度等于水流的速度，顺水划船时，船的速度等于船在静水中的速度与水流的速度之和；逆水划船时，船的速度等于船在静水中的速度与水流速度之差．\n解答：从A到B船漂流时所用的时间为t=[图]；顺水划船时所用的时间[图]$=$[图]；\n整理可得[图]$=$[图]；所以船在静水中行驶同样的距离需要时间为[图]；\n从B到A所用时间为$t_{1}=$[图]$=t$；\n船在A、B两地往返所用时间等于在静水中行驶2倍的距离所用的时间．\n故选B．\n点评：本题考查时间的静水，关键是速度公式的应用，难点是知道船在静水、顺水和逆水中的行驶速度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/581.png",
+      "local": "images/c3/c34b5373a392e9bededacd8579c576ffb133bd76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168.png",
+      "local": "images/9a/9a82013086c9ad9f36e605f4bb617baefe02fba8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/7600.png",
+      "local": "images/12/12174f6b0114d81c57d36a30a983949b07395ad6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511899.png",
+      "local": "images/38/38c4d95fc1d4959d0d9f9a6c448b81f93cd09cd4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511900.png",
+      "local": "images/e8/e8ec41047dc27245b9fa67154b661c1c83c0938a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511901.png",
+      "local": "images/ec/ec32f3d7a9825696500c46f5dba55902032214f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511902.png",
+      "local": "images/e4/e43e0032e848a8adc4e205090e4b69b6a5f3c19f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f868e8fa916ee4492c385a701f64fead",
+  "textHash": "a191012e24bb174e0bbf",
+  "crawledAt": "2026-12-12T09:35:35.201Z"
+}

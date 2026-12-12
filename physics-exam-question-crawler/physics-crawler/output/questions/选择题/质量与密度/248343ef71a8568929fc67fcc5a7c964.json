@@ -1,0 +1,70 @@
+{
+  "id": "248343ef71a8568929fc67fcc5a7c964",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>冰的密度是$0.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，把质量为540克的水冻成冰，关于它们的质量和体积变化的说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "质量增大60克，体积不变"
+    },
+    {
+      "label": "B",
+      "html": "质量不变，体积增大60厘米$^{3}$"
+    },
+    {
+      "label": "C",
+      "html": "质量减小60克，体积减小60厘米$^{3}$"
+    },
+    {
+      "label": "D",
+      "html": "质量不变，体积减小60厘米$^{3}$"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：根据物体的质量不随形状、状态和空间位置的改变而改变分析水结冰后的质量变化，然后根据V=<img src=\"https://thumb.zyjl.cn/pic5/latex/44965.png\"> 分别求出水的体积和冰的体积，再比较体积的变化情况，即可做出选择．<br>解答：因为物体不随质量的改变而改变，因此水的质量等于冰的质量，即$540\\,\\mathrm{g}$；由$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">得<br>$V_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19293.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/254956.png\">$=540\\,\\mathrm{cm^{3}}$，<br>水结冰后，冰的体积$V_{\\text{冰}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/172243.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/254955.png\">$=0.6\\times 10^{-3}\\,\\mathrm{m^{3}}$；<br>$V_{\\text{冰}}$＞$V_{\\text{水}}$，所以水结冰后，其体积是增大了．<br>$\\Delta V=V_{\\text{冰}}-V_{\\text{水}}=0.6\\times 10^{-3}\\,\\mathrm{m^{3}}-0.54\\times 10^{-3}\\,\\mathrm{m^{3}}=0.06\\times 10^{-3}\\,\\mathrm{m^{3}}=6\\times 10^{-5}\\,\\mathrm{m^{3}}=60\\,\\mathrm{cm^{3}}$，<br>故选B．<br>点评：本题考查密度公式的灵活应用，知道质量是物质的固有属性，不随物体的形状、状态以及空间位置的改变而改变是解答本题的关键．",
+  "answerIsImage": false,
+  "stemText": "冰的密度是$0.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，把质量为540克的水冻成冰，关于它们的质量和体积变化的说法正确的是",
+  "answerText": "B 分析：根据物体的质量不随形状、状态和空间位置的改变而改变分析水结冰后的质量变化，然后根据V=[图] 分别求出水的体积和冰的体积，再比较体积的变化情况，即可做出选择．\n解答：因为物体不随质量的改变而改变，因此水的质量等于冰的质量，即$540\\,\\mathrm{g}$；由$\\rho =$[图]得\n$V_{\\text{水}}=$[图]$=$[图]$=540\\,\\mathrm{cm^{3}}$，\n水结冰后，冰的体积$V_{\\text{冰}}=$[图]$=$[图]$=0.6\\times 10^{-3}\\,\\mathrm{m^{3}}$；\n$V_{\\text{冰}}$＞$V_{\\text{水}}$，所以水结冰后，其体积是增大了．\n$\\Delta V=V_{\\text{冰}}-V_{\\text{水}}=0.6\\times 10^{-3}\\,\\mathrm{m^{3}}-0.54\\times 10^{-3}\\,\\mathrm{m^{3}}=0.06\\times 10^{-3}\\,\\mathrm{m^{3}}=6\\times 10^{-5}\\,\\mathrm{m^{3}}=60\\,\\mathrm{cm^{3}}$，\n故选B．\n点评：本题考查密度公式的灵活应用，知道质量是物质的固有属性，不随物体的形状、状态以及空间位置的改变而改变是解答本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/44965.png",
+      "local": "images/f0/f02fe2886a5b46d1b18518406bfd8c0ce1b1ee19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19293.png",
+      "local": "images/7a/7a4470761000f1d26eeedaf31ef8321e61705003.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/254956.png",
+      "local": "images/fa/fabed445b1be05f016b9fad09fe6a5d845737aa7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/172243.png",
+      "local": "images/ba/ba0dcee6db9c066ee443f1ef4d2be4afdb986c12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/254955.png",
+      "local": "images/86/86b0df512bb8c81c7ea50ff359ac9e4920165ff4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_248343ef71a8568929fc67fcc5a7c964",
+  "textHash": "e058271a4c74aaa0f8fc",
+  "crawledAt": "2026-12-12T09:31:49.267Z"
+}

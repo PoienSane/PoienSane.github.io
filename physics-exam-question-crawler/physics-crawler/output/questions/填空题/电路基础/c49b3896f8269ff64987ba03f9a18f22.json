@@ -1,0 +1,41 @@
+{
+  "id": "c49b3896f8269ff64987ba03f9a18f22",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年山西省太原市八年级（下）第四次测评物理试卷（解析版）",
+  "year": "2010",
+  "province": "山西",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小明在做连接电动机的实验时，所用的电源电压是$6\\,\\mathrm{V}$保持不变．偶然中他发现当电动机不转时，电流表的示数是$0.5\\,\\mathrm{A}$，当电动机转起来时，电流表的示数是$0.1\\,\\mathrm{A}$，则此电动机线圈的电阻是<u> </u>$\\Omega$，转动时消耗的发热功率是<u> </u>W，总功率是<u> </u>W．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电动机未转时，电路可视作纯电阻电路，已知此时的工作电流和电源电压，由欧姆定律可求得线圈的电阻．<br>（2）电动机转动时，电路为非纯电阻电路，根据$P=UI$求出总功率，根据$P=I^{2}R$求出发热功率．<br><em>解答：</em>解：（1）电动机未转时，电源电压为$U=6\\,\\mathrm{V}$，电流为$I_{1}=0.5\\,\\mathrm{A}$，此时为纯电阻电路，适用欧姆定律；<br>则，线圈电阻 R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736017_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736017_DA/1.png\">$=12\\,\\mathrm{\\Omega }$．<br>（2）电动机转动时，电路为非纯电阻电路；<br>总功率为：$P_{\\text{总}}=UI_{2}=6\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.6\\,\\mathrm{W}$；<br>发热功率为：$P_{\\text{损}}=I_{2}^{2}R=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.12\\,\\mathrm{W}$．<br>故答案为：12；0.12；0.6．<br><em>点评：</em>此题主要考查的是欧姆定律和电功率计算公式的应用，由于牵涉到纯电阻和非纯电阻电路，难度有所增加；<br>需要注意的是：欧姆定律是在纯电阻电路中得出的，所以它的应用有一定的局限性，即只适用于纯电阻电路．<br>在非纯电阻电路中，计算电功率必须用：$P=UI=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736017_DA/2.png\">，计算电功必须用：$W=Pt=UIt$，计算电热必须用：$Q=I^{2}Rt$（焦耳定律）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明在做连接电动机的实验时，所用的电源电压是$6\\,\\mathrm{V}$保持不变．偶然中他发现当电动机不转时，电流表的示数是$0.5\\,\\mathrm{A}$，当电动机转起来时，电流表的示数是$0.1\\,\\mathrm{A}$，则此电动机线圈的电阻是 $\\Omega$，转动时消耗的发热功率是 W，总功率是 W．",
+  "answerText": "分析：（1）电动机未转时，电路可视作纯电阻电路，已知此时的工作电流和电源电压，由欧姆定律可求得线圈的电阻．\n（2）电动机转动时，电路为非纯电阻电路，根据$P=UI$求出总功率，根据$P=I^{2}R$求出发热功率．\n解答：解：（1）电动机未转时，电源电压为$U=6\\,\\mathrm{V}$，电流为$I_{1}=0.5\\,\\mathrm{A}$，此时为纯电阻电路，适用欧姆定律；\n则，线圈电阻 R=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$．\n（2）电动机转动时，电路为非纯电阻电路；\n总功率为：$P_{\\text{总}}=UI_{2}=6\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.6\\,\\mathrm{W}$；\n发热功率为：$P_{\\text{损}}=I_{2}^{2}R=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.12\\,\\mathrm{W}$．\n故答案为：12；0.12；0.6．\n点评：此题主要考查的是欧姆定律和电功率计算公式的应用，由于牵涉到纯电阻和非纯电阻电路，难度有所增加；\n需要注意的是：欧姆定律是在纯电阻电路中得出的，所以它的应用有一定的局限性，即只适用于纯电阻电路．\n在非纯电阻电路中，计算电功率必须用：$P=UI=$[图]，计算电功必须用：$W=Pt=UIt$，计算电热必须用：$Q=I^{2}Rt$（焦耳定律）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736017_DA/0.png",
+      "local": "images/67/671bc9396f98bfa20ca6dcc490f0519470d93212.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736017_DA/1.png",
+      "local": "images/14/146a34cab6fc162a9c262c3ccdffeaaaa831342a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736017_DA/2.png",
+      "local": "images/d7/d7223a7b0712f8303b17b202e435b78d5699ba7b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c49b3896f8269ff64987ba03f9a18f22",
+  "textHash": "2f188af9e4979bcc3784",
+  "crawledAt": "2026-12-12T09:11:24.848Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "6329e3c10afb20995c6edcb4eb822f4a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285575f099af.png\">如图所示，用一滑轮组拉着重$8\\times 10^{4}\\,\\mathrm{N}$的汽车沿水平方向匀速移动，汽车所受阻力是车重的0.03倍，绳自由端的拉力为$1000\\,\\mathrm{N}$，当汽车前进$1\\,\\mathrm{m}$时，求：<br>（1）滑轮组的机械效率；<br>（2）额外功的大小．</p>",
+  "options": [],
+  "answer": "解：（1）汽车所受阻力$f=0.03G=0.03\\times 8\\times 10^{4}\\,\\mathrm{N}=2400\\,\\mathrm{N}$．<br>有用功$W_{\\text{有用}}=fS=2400\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=2400\\,\\mathrm{J}$．<br>总功$W_{\\text{总}}=FnS=1000\\,\\mathrm{N}\\times 3\\times 1\\,\\mathrm{m}=3000\\,\\mathrm{J}$．<br>滑轮组的机械效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/410400.png\">$=80\\%$<br>答：滑轮组的机械效率为80%．<br>（2）$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=3000\\,\\mathrm{J}-2400\\,\\mathrm{J}=600\\,\\mathrm{J}$．<br>答：额外功为$600\\,\\mathrm{J}$．<br>分析：（1）因为匀速运动，汽车所受拉力等于阻力力，根据阻力与车重的关系求出阻力，阻力与汽车移动距离的乘积等于对汽车做的有用功，动滑轮上有三段绳子，拉力与绳子自由端移动距离的乘积等于总功，有用功除以总功等于机械效率．<br>（2）总功减去有用功即为额外功．<br>点评：本题考查汽车所受阻力的计算，有用功、总功、额外功、机械效率的关系．解此题的关键是求出有用功和总功．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，用一滑轮组拉着重$8\\times 10^{4}\\,\\mathrm{N}$的汽车沿水平方向匀速移动，汽车所受阻力是车重的0.03倍，绳自由端的拉力为$1000\\,\\mathrm{N}$，当汽车前进$1\\,\\mathrm{m}$时，求：\n（1）滑轮组的机械效率；\n（2）额外功的大小．",
+  "answerText": "解：（1）汽车所受阻力$f=0.03G=0.03\\times 8\\times 10^{4}\\,\\mathrm{N}=2400\\,\\mathrm{N}$．\n有用功$W_{\\text{有用}}=fS=2400\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=2400\\,\\mathrm{J}$．\n总功$W_{\\text{总}}=FnS=1000\\,\\mathrm{N}\\times 3\\times 1\\,\\mathrm{m}=3000\\,\\mathrm{J}$．\n滑轮组的机械效率$\\eta =$[图]$=80\\%$\n答：滑轮组的机械效率为80%．\n（2）$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=3000\\,\\mathrm{J}-2400\\,\\mathrm{J}=600\\,\\mathrm{J}$．\n答：额外功为$600\\,\\mathrm{J}$．\n分析：（1）因为匀速运动，汽车所受拉力等于阻力力，根据阻力与车重的关系求出阻力，阻力与汽车移动距离的乘积等于对汽车做的有用功，动滑轮上有三段绳子，拉力与绳子自由端移动距离的乘积等于总功，有用功除以总功等于机械效率．\n（2）总功减去有用功即为额外功．\n点评：本题考查汽车所受阻力的计算，有用功、总功、额外功、机械效率的关系．解此题的关键是求出有用功和总功．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285575f099af.png",
+      "local": "images/14/1411cbd2153a2d32f1be3a3a09a7f7ba57c0ac42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/410400.png",
+      "local": "images/04/04300a285c1152a637388b3c9fe9e9a7289e4e6c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6329e3c10afb20995c6edcb4eb822f4a",
+  "textHash": "d8f62924a7d36d64db72",
+  "crawledAt": "2026-12-11T14:03:05.660Z"
+}

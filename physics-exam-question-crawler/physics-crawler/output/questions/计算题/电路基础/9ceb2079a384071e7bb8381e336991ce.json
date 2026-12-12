@@ -1,0 +1,49 @@
+{
+  "id": "9ceb2079a384071e7bb8381e336991ce",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省盐城市滨海县中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲所示电路，电源电压保持不变．闭合开关S，调节滑动变阻器阻值从最大变化到最小，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$中的某个电阻其“I-U”关系图线如图乙所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_ST/images0.png\"><br>求：<br>（1）电源电压；<br>（2）定值电阻$\\mathrm{R_{1}}$的阻值；<br>（3）滑动变阻器$\\mathrm{R_{2}}$的阻值变化范围．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图知：定值电阻$\\mathrm{R_{1}}$与滑动变阻器$\\mathrm{R_{2}}$串联，由U-I图象可知，随电阻两端的电压增大，电路电流的增大，结合电路图可知，图示U-I图象是电阻$\\mathrm{R_{1}}$的U-I图象；<br>（2）由U-I图象找出对应的两组U与I值，根据欧姆定律及串联电路的特点列方程，可求出电源电压、定值电阻$\\mathrm{R_{1}}$阻值、滑动变阻器$\\mathrm{R_{2}}$的最大阻值；<br>（3）由串联电路的特点及欧姆定律可求出滑动变阻器滑片在移动时的通过滑动变阻器的电流和两端的电压．<br><em>解答：</em>解：（1）由图象可知，电压和电流值没有为零的坐标，故乙图为$\\mathrm{R_{1}}$的“I-U”图象，<br>∴当滑片P在最左端时，$\\mathrm{R_{1}}$两端的电压即为电源的电压$U=6\\,\\mathrm{V}$．<br>答：电源电压为$6\\,\\mathrm{V}$．<br>（2）当滑片P在最左端时，$U_{1}=6\\,\\mathrm{V}$，$I_{1}=0.6\\,\\mathrm{A}$；<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/1.png\">$=10\\,\\mathrm{\\Omega }$．<br>答：定值电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$．<br>（3）由图可知，当滑片在最右端时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，$I_{2}=0.2\\,\\mathrm{A}$，<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/3.png\">$=30\\,\\mathrm{\\Omega }$，<br>∴$R_{2}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$．<br>答：滑动变阻器$\\mathrm{R_{2}}$的阻值变化范围为0～$20\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查滑动变阻器的电流和电压的规律以及滑动变阻器的使用，关键是欧姆定律的应用，难点是根据图象结合电路图得出U-I图象表示的对象并能正确的分析图象．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲所示电路，电源电压保持不变．闭合开关S，调节滑动变阻器阻值从最大变化到最小，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$中的某个电阻其“I-U”关系图线如图乙所示．\n[图]\n求：\n（1）电源电压；\n（2）定值电阻$\\mathrm{R_{1}}$的阻值；\n（3）滑动变阻器$\\mathrm{R_{2}}$的阻值变化范围．",
+  "answerText": "分析：（1）由电路图知：定值电阻$\\mathrm{R_{1}}$与滑动变阻器$\\mathrm{R_{2}}$串联，由U-I图象可知，随电阻两端的电压增大，电路电流的增大，结合电路图可知，图示U-I图象是电阻$\\mathrm{R_{1}}$的U-I图象；\n（2）由U-I图象找出对应的两组U与I值，根据欧姆定律及串联电路的特点列方程，可求出电源电压、定值电阻$\\mathrm{R_{1}}$阻值、滑动变阻器$\\mathrm{R_{2}}$的最大阻值；\n（3）由串联电路的特点及欧姆定律可求出滑动变阻器滑片在移动时的通过滑动变阻器的电流和两端的电压．\n解答：解：（1）由图象可知，电压和电流值没有为零的坐标，故乙图为$\\mathrm{R_{1}}$的“I-U”图象，\n∴当滑片P在最左端时，$\\mathrm{R_{1}}$两端的电压即为电源的电压$U=6\\,\\mathrm{V}$．\n答：电源电压为$6\\,\\mathrm{V}$．\n（2）当滑片P在最左端时，$U_{1}=6\\,\\mathrm{V}$，$I_{1}=0.6\\,\\mathrm{A}$；\n∴$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$．\n答：定值电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$．\n（3）由图可知，当滑片在最右端时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，$I_{2}=0.2\\,\\mathrm{A}$，\n$R_{\\text{总}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$，\n∴$R_{2}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$．\n答：滑动变阻器$\\mathrm{R_{2}}$的阻值变化范围为0～$20\\,\\mathrm{\\Omega }$．\n点评：本题考查滑动变阻器的电流和电压的规律以及滑动变阻器的使用，关键是欧姆定律的应用，难点是根据图象结合电路图得出U-I图象表示的对象并能正确的分析图象．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_ST/images0.png",
+      "local": "images/ac/ace743274f65d3d53f305d2d5dc65cde04f7d69d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/0.png",
+      "local": "images/08/08c22eeaa13761af5002cdd82ab62105ef4502c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/1.png",
+      "local": "images/97/97b73ec978abb8d137d27b3c96478f82856e3b28.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/2.png",
+      "local": "images/52/52a7d1faf2984ab9ecd308d18f093b0931a37d28.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047022_DA/3.png",
+      "local": "images/84/842120d5d29a1b27db7beed5368700aa7e0bc27f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9ceb2079a384071e7bb8381e336991ce",
+  "textHash": "bd0870c0d205286a1258",
+  "crawledAt": "2026-12-11T13:54:56.528Z"
+}

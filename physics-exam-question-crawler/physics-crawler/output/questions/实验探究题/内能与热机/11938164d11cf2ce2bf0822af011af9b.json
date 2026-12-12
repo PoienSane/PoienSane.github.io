@@ -1,0 +1,45 @@
+{
+  "id": "11938164d11cf2ce2bf0822af011af9b",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>洒精是实验室里常用的燃料，现用酒精灯来加热水，若洒精完全燃烧产生的热量有50%被水吸收，现在把$0.5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水加热到$100^\\circ C$，需要燃烧多少克酒精？[$q_{\\text{酒精}}=3\\times 10^{7}\\,\\mathrm{J/kg}$，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）</p>",
+  "options": [],
+  "answer": "<em></em>解：把$0.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$所吸收的热量为：<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（100-20）$^\\circ\\mathrm{C}=1.68\\times 10^{5}\\,\\mathrm{J}$；<br>∵酒精燃烧放出的热量只有50%被水吸收，∴$Q_{\\text{放}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208325.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208326.png\">$=3.36\\times 10^{5}\\,\\mathrm{J}$．<br>要产生此热量需要完全燃烧的酒精质量可由热量公式$Q=qm$变形可得：m=<img src=\"https://thumb.zyjl.cn/pic5/latex/177048.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208327.png\">$=0.0112\\,\\mathrm{kg}=11.2\\,\\mathrm{g}$．<br>答：燃烧$11.2\\,\\mathrm{g}$的酒精．<br>分析：水吸收的热量可结合公式$Q=cm\\Delta t$求解，然后可利用公式$Q=qm$变形求解所需的燃料质量．<br>点评：此类问题是考查对燃料热值的理解，并会结合热量公式进行计算相关的物理量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "洒精是实验室里常用的燃料，现用酒精灯来加热水，若洒精完全燃烧产生的热量有50%被水吸收，现在把$0.5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水加热到$100^\\circ C$，需要燃烧多少克酒精？[$q_{\\text{酒精}}=3\\times 10^{7}\\,\\mathrm{J/kg}$，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）",
+  "answerText": "解：把$0.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$所吸收的热量为：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（100-20）$^\\circ\\mathrm{C}=1.68\\times 10^{5}\\,\\mathrm{J}$；\n∵酒精燃烧放出的热量只有50%被水吸收，∴$Q_{\\text{放}}=$[图]$=$[图]$=3.36\\times 10^{5}\\,\\mathrm{J}$．\n要产生此热量需要完全燃烧的酒精质量可由热量公式$Q=qm$变形可得：m=[图]$=$[图]$=0.0112\\,\\mathrm{kg}=11.2\\,\\mathrm{g}$．\n答：燃烧$11.2\\,\\mathrm{g}$的酒精．\n分析：水吸收的热量可结合公式$Q=cm\\Delta t$求解，然后可利用公式$Q=qm$变形求解所需的燃料质量．\n点评：此类问题是考查对燃料热值的理解，并会结合热量公式进行计算相关的物理量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208325.png",
+      "local": "images/44/44677d3a69a8e8585bdb16bceee3af6c032a8932.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208326.png",
+      "local": "images/8d/8de2b821805dfe8d0746a9b878b4f3ecea38b5f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177048.png",
+      "local": "images/ba/ba424e6a4c6c4d756b7619d5a3f96f7ec01426b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208327.png",
+      "local": "images/6c/6c790b1bc5eb4b9e227aed3a4a08e1b4630ac88c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_11938164d11cf2ce2bf0822af011af9b",
+  "textHash": "041f8a0815222771797f",
+  "crawledAt": "2026-12-11T14:06:32.606Z"
+}

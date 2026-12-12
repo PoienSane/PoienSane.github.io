@@ -1,0 +1,33 @@
+{
+  "id": "af884caa4de7c17aee3c10d0778b6227",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009-2010学年江苏省无锡市北塘区九年级（上）期中物理试卷（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图是我国西部某地区风力发电的外景．该地区空气密度为1.3㎏$/m^{3}$，一台风车的轮叶转动时可以形成面积为$100\\,\\mathrm{m^{2}}$的圆面．下表给出了在不同风速下一台风车获得的能量．<br><table><tbody><tr><td>平均风速（$m/s$）</td><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td></tr><tr><td>$1\\,\\mathrm{s}$内获得的能量（$\\times 10^{4}\\,\\mathrm{J}$）</td><td>4</td><td>8</td><td>12</td><td>16</td><td>20</td><td>24</td></tr></tbody></table>（1）对表格进行分析，你发现风车获得的能量与风速有什么定量的关系？<br>（2）若此地平均风速为$15\\,\\mathrm{m/s}$，1台这样的风车$10\\,\\mathrm{min}$获得的风能是多少？这么多能量能否把$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$？（请计算分析后回答）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181154762537526/SYS201311041811547625375034_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）分析表中数据发现，风车获得的能量随风速的增大而增大，并且成倍数的增加，据此回答；<br>（2）已知风速为$15\\,\\mathrm{m/s}$时，每秒获得的能量和风车工作时间，可以求出10分钟获得的风能；再根据吸热公式$Q_{\\text{吸}}=cm\\Delta t$求$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$吸收的热量然后与风能进行比较即可得出正确结果．<br><em>解答：</em>解：（1）由表中数据可知，风车获得的能量随风速的增大而增大，并且成倍数的增加，所以风车获得的能量与风速成正比关系；<br>（2）由表中数据可知，当平均风速为$15\\,\\mathrm{m/s}$时，每秒获得的能量为$12\\times 10^{4}\\,\\mathrm{J}$，<br>所以10分钟获得的风能为：$W=12\\times 10^{4}\\,\\mathrm{J}\\times 10\\times 60\\,\\mathrm{s}=7.2\\times 10^{7}\\,\\mathrm{J}$，<br>$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$吸收的热量：$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 100\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{7}\\,\\mathrm{J}$＜$7.2\\times 10^{7}\\,\\mathrm{J}$；<br>所以获得的风能能把$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．<br>答：（1）风车获得的能量与风速成正比例关系；<br>（2）获得的风能是$7.2\\times 10^{7}\\,\\mathrm{J}$；能．<br><em>点评：</em>本题考查消耗电能、产生能量、效率、热量的计算，关键是公式及其变形的灵活运用；要学会从题目所给信息中找到有用的数据，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图是我国西部某地区风力发电的外景．该地区空气密度为1.3㎏$/m^{3}$，一台风车的轮叶转动时可以形成面积为$100\\,\\mathrm{m^{2}}$的圆面．下表给出了在不同风速下一台风车获得的能量．\n平均风速（$m/s$） | 5 | 10 | 15 | 20 | 25 | 30 | \n$1\\,\\mathrm{s}$内获得的能量（$\\times 10^{4}\\,\\mathrm{J}$） | 4 | 8 | 12 | 16 | 20 | 24 | \n（1）对表格进行分析，你发现风车获得的能量与风速有什么定量的关系？\n（2）若此地平均风速为$15\\,\\mathrm{m/s}$，1台这样的风车$10\\,\\mathrm{min}$获得的风能是多少？这么多能量能否把$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$？（请计算分析后回答）\n[图]",
+  "answerText": "分析：（1）分析表中数据发现，风车获得的能量随风速的增大而增大，并且成倍数的增加，据此回答；\n（2）已知风速为$15\\,\\mathrm{m/s}$时，每秒获得的能量和风车工作时间，可以求出10分钟获得的风能；再根据吸热公式$Q_{\\text{吸}}=cm\\Delta t$求$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$吸收的热量然后与风能进行比较即可得出正确结果．\n解答：解：（1）由表中数据可知，风车获得的能量随风速的增大而增大，并且成倍数的增加，所以风车获得的能量与风速成正比关系；\n（2）由表中数据可知，当平均风速为$15\\,\\mathrm{m/s}$时，每秒获得的能量为$12\\times 10^{4}\\,\\mathrm{J}$，\n所以10分钟获得的风能为：$W=12\\times 10^{4}\\,\\mathrm{J}\\times 10\\times 60\\,\\mathrm{s}=7.2\\times 10^{7}\\,\\mathrm{J}$，\n$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$吸收的热量：$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 100\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{7}\\,\\mathrm{J}$＜$7.2\\times 10^{7}\\,\\mathrm{J}$；\n所以获得的风能能把$100\\,\\mathrm{kg}$的水从初温$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．\n答：（1）风车获得的能量与风速成正比例关系；\n（2）获得的风能是$7.2\\times 10^{7}\\,\\mathrm{J}$；能．\n点评：本题考查消耗电能、产生能量、效率、热量的计算，关键是公式及其变形的灵活运用；要学会从题目所给信息中找到有用的数据，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181154762537526/SYS201311041811547625375034_ST/images0.png",
+      "local": "images/46/466b0616f9cf1b0de0c097f8641beb721b1aa4ff.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_af884caa4de7c17aee3c10d0778b6227",
+  "textHash": "4b3b6831be0f21bebd07",
+  "crawledAt": "2026-12-12T09:05:28.061Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a8173124967f2eb9905c69ebc6020ab9",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年重庆市巴蜀中学中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "重庆",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有两只标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的灯泡，灯泡在它两端不超过额定电压时，电流随电压的变化关系如图所示，将它们串联起来接到家庭电路中，消耗的总功率（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_ST/images0.png\"><br>A．大于$20\\,\\mathrm{W}$<br>B．等于$20\\,\\mathrm{W}$<br>C．小于$20\\,\\mathrm{W}$<br>D．等于$40\\,\\mathrm{W}$",
+  "options": [],
+  "answer": "<em>分析：</em>要解决此题，需要掌握电功率的计算公式及推导公式：$P=UI=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/0.png\">$=I^{2}R$．同时要会对公式进行变形．<br>要知道两个电阻串联的总电阻为各串联电阻的总电阻之和，灯泡阻随温度的升高而增大．若将两个电阻串联，则$P_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/1.png\">，由于两个灯泡串联时，它们两端的电压将低于其额定电压，而不能正常工作，所以电阻将小于正常工作时的电阻．<br><em>解答：</em>解：根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/2.png\">得，R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/4.png\">$=1210\\,\\mathrm{\\Omega }$，<br>两个电阻串联，则$P_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/5.png\">，由于两个灯泡串联时，它们两端的电压将低于其额定电压，而不能正常工作，根据图象，其电阻将小于正常工作时的电阻，所以串联后的总电阻小于$2\\times 1210\\,\\mathrm{\\Omega }$，它们两端的总电压仍为$220\\,\\mathrm{V}$，所以消耗的总功率将大于$P_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/7.png\">$=20\\,\\mathrm{W}$，<br>故选A．<br><em>点评：</em>此题主要考查了电功率的计算问题，一定要熟练掌握有关功率的计算公式及推导公式，解决此题的关键还在于搞清两个电阻串联时其总电阻小于它们的2倍．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有两只标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的灯泡，灯泡在它两端不超过额定电压时，电流随电压的变化关系如图所示，将它们串联起来接到家庭电路中，消耗的总功率（ ）\n[图]\nA．大于$20\\,\\mathrm{W}$\nB．等于$20\\,\\mathrm{W}$\nC．小于$20\\,\\mathrm{W}$\nD．等于$40\\,\\mathrm{W}$",
+  "answerText": "分析：要解决此题，需要掌握电功率的计算公式及推导公式：$P=UI=$[图]$=I^{2}R$．同时要会对公式进行变形．\n要知道两个电阻串联的总电阻为各串联电阻的总电阻之和，灯泡阻随温度的升高而增大．若将两个电阻串联，则$P_{\\text{总}}=$[图]，由于两个灯泡串联时，它们两端的电压将低于其额定电压，而不能正常工作，所以电阻将小于正常工作时的电阻．\n解答：解：根据公式P=[图]得，R=[图]$=$[图]$=1210\\,\\mathrm{\\Omega }$，\n两个电阻串联，则$P_{\\text{总}}=$[图]，由于两个灯泡串联时，它们两端的电压将低于其额定电压，而不能正常工作，根据图象，其电阻将小于正常工作时的电阻，所以串联后的总电阻小于$2\\times 1210\\,\\mathrm{\\Omega }$，它们两端的总电压仍为$220\\,\\mathrm{V}$，所以消耗的总功率将大于$P_{\\text{总}}=$[图]$=$[图]$=20\\,\\mathrm{W}$，\n故选A．\n点评：此题主要考查了电功率的计算问题，一定要熟练掌握有关功率的计算公式及推导公式，解决此题的关键还在于搞清两个电阻串联时其总电阻小于它们的2倍．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_ST/images0.png",
+      "local": "images/d2/d234302fe39ceebc6c18e2b72a551ccfee4715bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/0.png",
+      "local": "images/12/1201f99ed5478bd24bf8e5c1a7f37ae6e93389d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/1.png",
+      "local": "images/ca/cac613c5c666b30adee75043c286136e966f0530.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/2.png",
+      "local": "images/f4/f47f322bf7eb6ba2c35b18e45a325327d197a7eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/3.png",
+      "local": "images/a6/a67e7bc8828eb9a037a08a3993b6bd2d40fb3b84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/4.png",
+      "local": "images/5b/5b6107149eb4501b5589e6b40b1073be3e4addf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/5.png",
+      "local": "images/20/20f84cd16040a3a965f6a0a39dc89b9f4f1c623a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/6.png",
+      "local": "images/b4/b4313d97da37aba2ff297f36f7998e341550b972.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946006_DA/7.png",
+      "local": "images/3b/3bbaad03b1e1a5c29bdb5575ad265e7b8b4a1e9a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a8173124967f2eb9905c69ebc6020ab9",
+  "textHash": "bf362403bf6a0caa9b82",
+  "crawledAt": "2026-12-12T09:30:34.937Z"
+}

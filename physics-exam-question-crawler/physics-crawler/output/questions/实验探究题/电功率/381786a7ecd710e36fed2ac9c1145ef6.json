@@ -1,0 +1,77 @@
+{
+  "id": "381786a7ecd710e36fed2ac9c1145ef6",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某品牌电热水壶如图所示．其铭牌如下表，在1个标准大气压下．让该壶正常工作，用时$10\\,\\mathrm{min}$将$2\\,\\mathrm{kg}$初温为$20^\\circ\\mathrm{C}$的水烧开[水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]．求<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_ST/SYS201804082205545507694612_ST.001.png\" width=\"214\" height=\"178\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_ST/SYS201804082205545507694612_ST.002.png\" width=\"80\" height=\"113\"><br>（1）水吸收的热量．<br>（2）这次烧水的效率<br>（3）在用电高峰期，小红用标有“1 $200r/kWh$”字样的电能表测量电热水壶加热时的实际耗电情况，发现电能表转盘$5\\,\\mathrm{min}$内转过了100转．此时电路的实际功率是多大？电路实际电压是多大？</p>",
+  "options": [],
+  "answer": "<br>（1）解:在1个标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，则水吸收的热量：<br>$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.72\\times 105\\,\\mathrm{J}$<br>答：水吸收的热量为$6.72\\times 105\\,\\mathrm{J}$<br>（2）解:由 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.001.png\" width=\"39\" height=\"22\" class=\"math-img\"> 可得，正常加热$10\\,\\mathrm{min}$消耗的电能：<br>$W=Pt$′$=1210\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=7.26\\times 105\\,\\mathrm{J}$，<br>电热水壶的效率： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.002.png\" width=\"264\" height=\"30\"><br>答：这次烧水的效率为92.6%<br>（3）解:$1200r/kWh$表示每消耗1kWh的电能，电能表的转盘就转过1200r，<br>所以，电能表的转盘转过100r消耗的电能： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.003.png\" width=\"155\" height=\"24\" class=\"math-img\"> ，<br>此时电路的实际功率： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.004.png\" width=\"202\" height=\"51\"><br>电热水壶的额定加热功率为$1210\\,\\mathrm{W}$，由 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.005.png\" width=\"42\" height=\"26\" class=\"math-img\"> 可得，电热水壶的电阻：<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.006.png\" width=\"153\" height=\"30\" class=\"math-img\"><br>由 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.005.png\" width=\"42\" height=\"26\" class=\"math-img\"> 可得，电路实际电压： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.007.png\" width=\"205\" height=\"13\"><br>答：此时电路的实际功率是$1000\\,\\mathrm{W}$，电路实际电压是$200\\,\\mathrm{V}$",
+  "analysis": "【解析】（1）根据$Q_{\\text{吸}}=cm$（t-t0）计算水吸收的热量；<br>（2）由$W=Pt$计算消耗的电能，由$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.008.png\" width=\"23\" height=\"36\" class=\"math-img\">$\\times 100\\%$计算电热水壶的效率；<br>（3）由参数$1200r/kWh$计算出电能表的转盘转过100r消耗的电能，根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.009.png\" width=\"15\" height=\"22\" class=\"math-img\">计算电路的实际功率，根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.010.png\" width=\"17\" height=\"26\" class=\"math-img\">计算电热水壶的电阻，从而计算电路实际电压．</p>",
+  "answerIsImage": false,
+  "stemText": "某品牌电热水壶如图所示．其铭牌如下表，在1个标准大气压下．让该壶正常工作，用时$10\\,\\mathrm{min}$将$2\\,\\mathrm{kg}$初温为$20^\\circ\\mathrm{C}$的水烧开[水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]．求\n[图][图]\n（1）水吸收的热量．\n（2）这次烧水的效率\n（3）在用电高峰期，小红用标有“1 $200r/kWh$”字样的电能表测量电热水壶加热时的实际耗电情况，发现电能表转盘$5\\,\\mathrm{min}$内转过了100转．此时电路的实际功率是多大？电路实际电压是多大？",
+  "answerText": "（1）解:在1个标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，则水吸收的热量：\n$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.72\\times 105\\,\\mathrm{J}$\n答：水吸收的热量为$6.72\\times 105\\,\\mathrm{J}$\n（2）解:由 [图] 可得，正常加热$10\\,\\mathrm{min}$消耗的电能：\n$W=Pt$′$=1210\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=7.26\\times 105\\,\\mathrm{J}$，\n电热水壶的效率： [图]\n答：这次烧水的效率为92.6%\n（3）解:$1200r/kWh$表示每消耗1kWh的电能，电能表的转盘就转过1200r，\n所以，电能表的转盘转过100r消耗的电能： [图] ，\n此时电路的实际功率： [图]\n电热水壶的额定加热功率为$1210\\,\\mathrm{W}$，由 [图] 可得，电热水壶的电阻：\n[图]\n由 [图] 可得，电路实际电压： [图]\n答：此时电路的实际功率是$1000\\,\\mathrm{W}$，电路实际电压是$200\\,\\mathrm{V}$ 【解析】（1）根据$Q_{\\text{吸}}=cm$（t-t0）计算水吸收的热量；\n（2）由$W=Pt$计算消耗的电能，由$\\eta =$[图]$\\times 100\\%$计算电热水壶的效率；\n（3）由参数$1200r/kWh$计算出电能表的转盘转过100r消耗的电能，根据P=[图]计算电路的实际功率，根据P=[图]计算电热水壶的电阻，从而计算电路实际电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_ST/SYS201804082205545507694612_ST.001.png",
+      "local": "images/ae/ae2783505938819d20ceb643d9ee674c3acd69f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_ST/SYS201804082205545507694612_ST.002.png",
+      "local": "images/24/24a58c68bef8892b87c311639373828bf9b8bdc4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.001.png",
+      "local": "images/cd/cd9e3fb1b726813391228bd08d8dd251dfdb9f19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.002.png",
+      "local": "images/0f/0f35c55ccbd05064b616ff707d99bb73f8e8573b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.003.png",
+      "local": "images/c7/c7506ae3abcfb35747049289d3abc601bdaed89b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.004.png",
+      "local": "images/77/7725e3e2ff09b3205f8b1721cfe7a996309ce78a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.005.png",
+      "local": "images/53/53f0b2cd4729a5f4ef380530b4db9bf8601b0999.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.006.png",
+      "local": "images/8a/8acdc51f9f7ee4adda52506973d51c057ba35998.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.007.png",
+      "local": "images/14/14d1a6d73057f8aa1a4e07f9da76a962ca15b8fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.008.png",
+      "local": "images/6e/6e20008a9bc2a2545593ca75318520f3aaa2e169.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.009.png",
+      "local": "images/61/61efe5c9046e1d521170ce3a9a22d82addb4a892.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/baab1feb/SYS201804082205545507694612_DA/SYS201804082205545507694612_DA.010.png",
+      "local": "images/29/29a39215d3f02f5a9129b7888292e01b0cf95711.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_381786a7ecd710e36fed2ac9c1145ef6",
+  "textHash": "82adae5600089e4fb48e",
+  "crawledAt": "2026-12-12T09:50:57.844Z"
+}

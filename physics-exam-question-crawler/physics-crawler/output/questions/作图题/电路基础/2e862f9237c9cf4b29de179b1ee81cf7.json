@@ -1,0 +1,41 @@
+{
+  "id": "2e862f9237c9cf4b29de179b1ee81cf7",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "18．请用笔线代替导线在如图1所示的电路中连线，使电键控制两盏灯，电流表只测量灯$\\mathrm{L_{1}}$的电流，且通过$\\mathrm{L_{1}}$的电流为$0.4\\,\\mathrm{A}$，并在右侧的方框中画出它的电路图（要求同上）．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201511/166/5604a71e.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 根据要求“电流表只测通过$\\mathrm{L_{1}}$中的电流”，则灯$\\mathrm{L_{1}}$和灯$\\mathrm{L_{2}}$并联，电流表与$\\mathrm{L_{1}}$串联，根据通过$\\mathrm{L_{1}}$的电流判断电流表的量程，开关在干路上，据此连接．</p><p><b>解答</b> 解：由题知，电流表只测量灯$\\mathrm{L_{1}}$的电流，灯$\\mathrm{L_{1}}$和灯$\\mathrm{L_{2}}$并联，开关应是干路开关，电流表与$\\mathrm{L_{1}}$串联．由于通过$\\mathrm{L_{1}}$的电流为$0.4\\,\\mathrm{A}$，则电流表量程为0～$0.6\\,\\mathrm{A}$，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201512/121/2beaaff6.png\"><br>电路图如下：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201512/121/a161c3fc.png\"></p><p><b>点评</b> 本题考查根据题意连接实物电路图以及画出电路图，根据题意得出各电路元件的连接方式，要注意电路图和实物图一一对应．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "18．请用笔线代替导线在如图1所示的电路中连线，使电键控制两盏灯，电流表只测量灯$\\mathrm{L_{1}}$的电流，且通过$\\mathrm{L_{1}}$的电流为$0.4\\,\\mathrm{A}$，并在右侧的方框中画出它的电路图（要求同上）．\n[图]",
+  "answerText": "分析 根据要求“电流表只测通过$\\mathrm{L_{1}}$中的电流”，则灯$\\mathrm{L_{1}}$和灯$\\mathrm{L_{2}}$并联，电流表与$\\mathrm{L_{1}}$串联，根据通过$\\mathrm{L_{1}}$的电流判断电流表的量程，开关在干路上，据此连接．\n解答 解：由题知，电流表只测量灯$\\mathrm{L_{1}}$的电流，灯$\\mathrm{L_{1}}$和灯$\\mathrm{L_{2}}$并联，开关应是干路开关，电流表与$\\mathrm{L_{1}}$串联．由于通过$\\mathrm{L_{1}}$的电流为$0.4\\,\\mathrm{A}$，则电流表量程为0～$0.6\\,\\mathrm{A}$，如图所示：\n[图]\n电路图如下：\n[图]\n点评 本题考查根据题意连接实物电路图以及画出电路图，根据题意得出各电路元件的连接方式，要注意电路图和实物图一一对应．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201511/166/5604a71e.png",
+      "local": "images/b7/b75e58807e35d3267b9821302e71a1544e55f7c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201512/121/2beaaff6.png",
+      "local": "images/9f/9fd03acde0bce5f8caec4c04a52465c334b95782.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201512/121/a161c3fc.png",
+      "local": "images/49/49c3891a39326048137d93b4aec444915f67bc00.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2e862f9237c9cf4b29de179b1ee81cf7",
+  "textHash": "1ca9ee9637ef7fbf38f5",
+  "crawledAt": "2026-12-12T09:24:43.640Z"
+}

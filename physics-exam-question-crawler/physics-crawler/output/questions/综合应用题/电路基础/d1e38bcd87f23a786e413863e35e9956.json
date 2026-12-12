@@ -1,0 +1,65 @@
+{
+  "id": "d1e38bcd87f23a786e413863e35e9956",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，是某种电加热器的简化电路示意图（图中1、2、3、4为触点，S为旋转型开关，实现关、低、高档的转换）．阅读该加热器说明书可知：水箱容积$2\\,\\mathrm{L}$，额定电压$220\\,\\mathrm{V}$，加热时的功率$400\\,\\mathrm{W}$，低温档的功率$40\\,\\mathrm{W}$．试问：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_ST/SYS201712301248379447665066_ST.001.png\" width=\"121\" height=\"106\"></p><p>（1）当旋转型开关S置于2、3触点处时，电路处于高温档还是低温档？此时电路中的电流为多大？（计算结果保留两位小数）</p><p>（2）R1的电阻值是多大？</p><p>（3）该电加热器在高温档时加热效率为80%，若将装满水箱的水从$20^\\circ\\mathrm{C}$加热至$100^\\circ\\mathrm{C}$，需要多长时间？（$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$）</p>",
+  "options": [],
+  "answer": "（1）当旋转型开关S置于2、3触点处时，电路处于低温档；此时电路中的电流为$0.18\\,\\mathrm{A}$；</p><p>（2）R1的电阻值是$121\\,\\mathrm{\\Omega }$；</p><p>（3）需要$35\\,\\mathrm{min}$",
+  "analysis": "【解析】试题分析：（1）当旋转型开关S置于2、3触点处时，R1、R2串联，电路中的总电阻最大，由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.001.png\" width=\"8\" height=\"14\" class=\"math-img\">可知，功率最小，据此可知电路所处状态；然后根据$P=UI$的变形公式求出电路中电流的大小；</p><p>（2）当开关拨到2、4和1、3位置时，电路为R1的基本电路，由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.001.png\" width=\"8\" height=\"14\" class=\"math-img\">可知，功率最大，据此可知电路所处状态；再利用P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.001.png\" width=\"8\" height=\"14\" class=\"math-img\">的变形公式求出R1的电阻值；</p><p>（3）根据密度公式变形求得水的质量，根据$Q=cm\\Delta t$求得水吸收的热量，根据效率公式求出消耗的电能，根据P=求得时间．</p><p>解：（1）当旋转型开关S置于2、3触点处时，R1、R2串联，电路中的总电阻最大，由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.002.png\" width=\"8\" height=\"14\" class=\"math-img\">可知，功率最小，因此电路处于低温档；</p><p>由$P=UI$可知，此时电路中的电流：$I==$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.003.png\" width=\"12\" height=\"12\" class=\"math-img\">$\\approx 0.18\\,\\mathrm{A}$；</p><p>（2）当开关拨到2、4和1、3位置时，电路为R1的基本电路，由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.002.png\" width=\"8\" height=\"14\" class=\"math-img\">可知，功率最大，因此电路处于高温档；则R1的电阻值：$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.004.png\" width=\"8\" height=\"14\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.005.png\" width=\"20\" height=\"14\" class=\"math-img\">$=121\\,\\mathrm{\\Omega }$；</p><p>（3）由$\\rho =$可得，装满水箱的水后水的质量$m=\\rho V=1.0\\times 103\\,\\mathrm{kg/m}3\\times 2\\times 10$﹣$3\\,\\mathrm{m}3=2\\,\\mathrm{kg}$，</p><p>水从$20^\\circ\\mathrm{C}$加热至$100^\\circ\\mathrm{C}$吸收的热量：</p><p>$Q=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.72\\times 105\\,\\mathrm{J}$，</p><p>由$\\eta =$，可得，电加热器在高温档时消耗的电能：</p><p>W=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.006.png\" width=\"7\" height=\"12\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.007.png\" width=\"29\" height=\"14\" class=\"math-img\">$=8.4\\times 105\\,\\mathrm{J}$，</p><p>由P=可得水从$20^\\circ\\mathrm{C}$加热至$100^\\circ\\mathrm{C}$，需要时间：</p><p>$t==$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.008.png\" width=\"27\" height=\"14\" class=\"math-img\">$=2.1\\times 103\\,\\mathrm{s}=35\\,\\mathrm{min}$；</p><p>答：（1）当旋转型开关S置于2、3触点处时，电路处于低温档；此时电路中的电流为$0.18\\,\\mathrm{A}$；</p><p>（2）R1的电阻值是$121\\,\\mathrm{\\Omega }$；</p><p>（3）需要$35\\,\\mathrm{min}$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，是某种电加热器的简化电路示意图（图中1、2、3、4为触点，S为旋转型开关，实现关、低、高档的转换）．阅读该加热器说明书可知：水箱容积$2\\,\\mathrm{L}$，额定电压$220\\,\\mathrm{V}$，加热时的功率$400\\,\\mathrm{W}$，低温档的功率$40\\,\\mathrm{W}$．试问：\n[图]\n（1）当旋转型开关S置于2、3触点处时，电路处于高温档还是低温档？此时电路中的电流为多大？（计算结果保留两位小数）\n（2）R1的电阻值是多大？\n（3）该电加热器在高温档时加热效率为80%，若将装满水箱的水从$20^\\circ\\mathrm{C}$加热至$100^\\circ\\mathrm{C}$，需要多长时间？（$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$）",
+  "answerText": "（1）当旋转型开关S置于2、3触点处时，电路处于低温档；此时电路中的电流为$0.18\\,\\mathrm{A}$；\n（2）R1的电阻值是$121\\,\\mathrm{\\Omega }$；\n（3）需要$35\\,\\mathrm{min}$ 【解析】试题分析：（1）当旋转型开关S置于2、3触点处时，R1、R2串联，电路中的总电阻最大，由P=[图]可知，功率最小，据此可知电路所处状态；然后根据$P=UI$的变形公式求出电路中电流的大小；\n（2）当开关拨到2、4和1、3位置时，电路为R1的基本电路，由P=[图]可知，功率最大，据此可知电路所处状态；再利用P=[图]的变形公式求出R1的电阻值；\n（3）根据密度公式变形求得水的质量，根据$Q=cm\\Delta t$求得水吸收的热量，根据效率公式求出消耗的电能，根据P=求得时间．\n解：（1）当旋转型开关S置于2、3触点处时，R1、R2串联，电路中的总电阻最大，由P=[图]可知，功率最小，因此电路处于低温档；\n由$P=UI$可知，此时电路中的电流：$I==$[图]$\\approx 0.18\\,\\mathrm{A}$；\n（2）当开关拨到2、4和1、3位置时，电路为R1的基本电路，由P=[图]可知，功率最大，因此电路处于高温档；则R1的电阻值：$R1=$[图]$=$[图]$=121\\,\\mathrm{\\Omega }$；\n（3）由$\\rho =$可得，装满水箱的水后水的质量$m=\\rho V=1.0\\times 103\\,\\mathrm{kg/m}3\\times 2\\times 10$﹣$3\\,\\mathrm{m}3=2\\,\\mathrm{kg}$，\n水从$20^\\circ\\mathrm{C}$加热至$100^\\circ\\mathrm{C}$吸收的热量：\n$Q=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.72\\times 105\\,\\mathrm{J}$，\n由$\\eta =$，可得，电加热器在高温档时消耗的电能：\nW=[图]$=$[图]$=8.4\\times 105\\,\\mathrm{J}$，\n由P=可得水从$20^\\circ\\mathrm{C}$加热至$100^\\circ\\mathrm{C}$，需要时间：\n$t==$[图]$=2.1\\times 103\\,\\mathrm{s}=35\\,\\mathrm{min}$；\n答：（1）当旋转型开关S置于2、3触点处时，电路处于低温档；此时电路中的电流为$0.18\\,\\mathrm{A}$；\n（2）R1的电阻值是$121\\,\\mathrm{\\Omega }$；\n（3）需要$35\\,\\mathrm{min}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_ST/SYS201712301248379447665066_ST.001.png",
+      "local": "images/63/63418dea1a7c343b96ae04c627f849b76330b08c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.001.png",
+      "local": "images/e4/e4f0a9960bf9f41765b7535ba1058b75bccee2f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.002.png",
+      "local": "images/06/065884fbd333abc4494b7db86588be8d174a34d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.003.png",
+      "local": "images/57/57f696cead6f6fcb353c5e2120d30c02c7957dfd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.004.png",
+      "local": "images/49/494f08f46045df4b32b1eb6607f11e930fad65b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.005.png",
+      "local": "images/a3/a3a924b08723e446d643a810dfd4547b67a793b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.006.png",
+      "local": "images/6f/6f375aab8940e4a9a767bec1898327f157bc7f47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.007.png",
+      "local": "images/fa/faace9ea8fdd6a9e549d5058c5320860d7981fe8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248379447665066_DA/SYS201712301248379447665066_DA.008.png",
+      "local": "images/db/db0d6cab43b8279ea2e1a84efba345445f729302.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d1e38bcd87f23a786e413863e35e9956",
+  "textHash": "86158f0d4f862e085765",
+  "crawledAt": "2026-12-12T09:36:37.710Z"
+}

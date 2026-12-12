@@ -1,0 +1,77 @@
+{
+  "id": "f51b50dd16a90d2ae888dea37e7ddd55",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某同学利用电源、电流表、电压表、电键、标有“<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.001.png\" width=\"32\" height=\"19\" class=\"math-img\"> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.002.png\" width=\"22\" height=\"19\" class=\"math-img\">”字样的滑动变阻器和若干导线测定小灯泡的额定功率，小灯泡的额定电压为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.003.png\" width=\"24\" height=\"19\" class=\"math-img\">伏．该同学实验步骤正确，实验数据记录在下表中．当电键刚闭合时，电流表和电压表的示数分别为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.004.png\" width=\"24\" height=\"19\" class=\"math-img\">安、<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.005.png\" width=\"11\" height=\"19\" class=\"math-img\">伏，此时小灯泡较暗．当滑动变阻器的滑片恰好在中点上（即变阻器连入电路的电阻为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.006.png\" width=\"21\" height=\"19\" class=\"math-img\">欧），小灯正常发光．他继续移动变阻器的滑片到端点时，电流表的示数为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.007.png\" width=\"24\" height=\"19\" class=\"math-img\">安，小灯比正常发光时要亮．请将下表填写完整，并计算出小灯的功率和电阻． </p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.008.png\" width=\"526\" height=\"132\"></p>",
+  "options": [],
+  "answer": "见解析所示",
+  "analysis": "【解析】</p><p>实验前滑动变阻器处于最大阻值处，且滑动变阻器与灯泡串联，根据欧姆定律先求出滑动变阻器两端的电压，电源的电压和小灯泡的电阻，利用$P=UI$求出此时小灯泡的电功率；当滑动变阻器的滑片恰好在中点上时，小灯泡正常工作，可知此时滑动变阻器接入电路的阻值和小灯泡两端的电压，求出此时滑动变阻器两端的电压，根据欧姆定律求出此时电路中的电流，再求出小灯泡的电功率和电阻值；当移动变阻器的滑片到端点时，电路中只有小灯泡自己工作，可知小灯泡两端的电压和电源的电压相等，电流表测通过小灯泡的电流，求出小灯泡的电功率和电阻值。</p><p>在测定小灯泡额定功率的实验前，滑动变阻器处于阻值最大处，$R=20\\,\\mathrm{\\Omega }$；</p><p>闭合开关，灯泡两端的电压为$2\\,\\mathrm{V}$，通过的电流为$0.2\\,\\mathrm{A}$，</p><p>滑动变阻器与灯泡串联，滑动变阻器两端的电压：$UR=IR=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，</p><p>电源的电压：$U=UL+UR=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$，</p><p>此时小灯泡的功率：$P=UI=2\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.4\\,\\mathrm{W}$，</p><p>此时小灯泡的电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.001.png\" width=\"152\" height=\"35\" class=\"math-img\">，</p><p>当滑动变阻器的滑片恰好在中点上，变阻器连入电路的电阻R′$=10\\,\\mathrm{\\Omega }$，</p><p>小灯正常发光，小灯泡两端的电压UL′$=3.8\\,\\mathrm{V}$，</p><p>此时滑动变阻器两端的电压：UR′$=U-UL$′$=6\\,\\mathrm{V}-3.8\\,\\mathrm{V}=2.2\\,\\mathrm{V}$，</p><p>电路中的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.002.png\" width=\"159\" height=\"42\">，</p><p>小灯泡的功率：P′$=UL$′I′$=3.8\\,\\mathrm{V}\\times 0.22\\,\\mathrm{A}=0.836\\,\\mathrm{W}$，</p><p>小灯泡此时的电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.003.png\" width=\"188\" height=\"42\">，</p><p>当移动变阻器的滑片到端点时，电路中只有小灯泡自己工作，</p><p>此时小灯泡两端的电压：U″$=U=6\\,\\mathrm{V}$，电流I″$=0.3\\,\\mathrm{A}$，</p><p>灯泡的电功率：PL″$=U$″I″$=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$</p><p>小灯泡的电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.004.png\" width=\"157\" height=\"42\">。</p>",
+  "answerIsImage": false,
+  "stemText": "某同学利用电源、电流表、电压表、电键、标有“[图] [图]”字样的滑动变阻器和若干导线测定小灯泡的额定功率，小灯泡的额定电压为[图]伏．该同学实验步骤正确，实验数据记录在下表中．当电键刚闭合时，电流表和电压表的示数分别为[图]安、[图]伏，此时小灯泡较暗．当滑动变阻器的滑片恰好在中点上（即变阻器连入电路的电阻为[图]欧），小灯正常发光．他继续移动变阻器的滑片到端点时，电流表的示数为[图]安，小灯比正常发光时要亮．请将下表填写完整，并计算出小灯的功率和电阻． \n[图]",
+  "answerText": "见解析所示 【解析】\n实验前滑动变阻器处于最大阻值处，且滑动变阻器与灯泡串联，根据欧姆定律先求出滑动变阻器两端的电压，电源的电压和小灯泡的电阻，利用$P=UI$求出此时小灯泡的电功率；当滑动变阻器的滑片恰好在中点上时，小灯泡正常工作，可知此时滑动变阻器接入电路的阻值和小灯泡两端的电压，求出此时滑动变阻器两端的电压，根据欧姆定律求出此时电路中的电流，再求出小灯泡的电功率和电阻值；当移动变阻器的滑片到端点时，电路中只有小灯泡自己工作，可知小灯泡两端的电压和电源的电压相等，电流表测通过小灯泡的电流，求出小灯泡的电功率和电阻值。\n在测定小灯泡额定功率的实验前，滑动变阻器处于阻值最大处，$R=20\\,\\mathrm{\\Omega }$；\n闭合开关，灯泡两端的电压为$2\\,\\mathrm{V}$，通过的电流为$0.2\\,\\mathrm{A}$，\n滑动变阻器与灯泡串联，滑动变阻器两端的电压：$UR=IR=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，\n电源的电压：$U=UL+UR=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$，\n此时小灯泡的功率：$P=UI=2\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.4\\,\\mathrm{W}$，\n此时小灯泡的电阻：[图]，\n当滑动变阻器的滑片恰好在中点上，变阻器连入电路的电阻R′$=10\\,\\mathrm{\\Omega }$，\n小灯正常发光，小灯泡两端的电压UL′$=3.8\\,\\mathrm{V}$，\n此时滑动变阻器两端的电压：UR′$=U-UL$′$=6\\,\\mathrm{V}-3.8\\,\\mathrm{V}=2.2\\,\\mathrm{V}$，\n电路中的电流：[图]，\n小灯泡的功率：P′$=UL$′I′$=3.8\\,\\mathrm{V}\\times 0.22\\,\\mathrm{A}=0.836\\,\\mathrm{W}$，\n小灯泡此时的电阻：[图]，\n当移动变阻器的滑片到端点时，电路中只有小灯泡自己工作，\n此时小灯泡两端的电压：U″$=U=6\\,\\mathrm{V}$，电流I″$=0.3\\,\\mathrm{A}$，\n灯泡的电功率：PL″$=U$″I″$=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$\n小灯泡的电阻：[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.001.png",
+      "local": "images/db/db035f5a1b87e74e3c28f57076687745e8eb97e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.002.png",
+      "local": "images/f5/f589231993ee6f5b798b9b5c4d230a7bd967ec0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.003.png",
+      "local": "images/15/1500f56dfbb498062d88d794954e173e3a1bb703.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.004.png",
+      "local": "images/84/84ac90e70b94c08bc15259dfe606af8812270776.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.005.png",
+      "local": "images/09/09ba58ede83a4bb470a1048afc3abd9ddbbfcecd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.006.png",
+      "local": "images/44/4414d3db4bba6852ec40a7ea1cb851bc997a66e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.007.png",
+      "local": "images/5c/5c52ef356a754070bdabf895c652a4af74ad975f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_ST/SYS201905130901179310822171_ST.008.png",
+      "local": "images/8a/8a844df3f81c7770043366a3b2966335da0825cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.001.png",
+      "local": "images/d3/d3c1adb345cd8cbe629cb6955ebed34b71cae139.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.002.png",
+      "local": "images/80/8039ec13ae22900e4870b1d68322028aaffdc0a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.003.png",
+      "local": "images/6d/6db055e2ce7198008d450816e6a60e97cfd0632b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901179310822171_DA/SYS201905130901179310822171_DA.004.png",
+      "local": "images/2c/2cb5531ff39958b2f79c79ba4f0156e7e382da9c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f51b50dd16a90d2ae888dea37e7ddd55",
+  "textHash": "58571c6daf6daa218983",
+  "crawledAt": "2026-12-12T09:31:03.219Z"
+}

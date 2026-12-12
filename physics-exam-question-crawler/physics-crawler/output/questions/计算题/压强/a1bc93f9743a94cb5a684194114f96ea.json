@@ -1,0 +1,53 @@
+{
+  "id": "a1bc93f9743a94cb5a684194114f96ea",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>质量为$2\\,\\mathrm{kg}$，底面积为$0.01\\,\\mathrm{m^{2}}$的容器放在水平地面上，容器盛有质量为$8\\,\\mathrm{kg}$的酒精（酒精的密度为$0.8\\times 10^{3}$ $kg/m^{3}$）．<br>求：（1）酒精的体积为多少？<br>（2）液面下$0.1\\,\\mathrm{m}$处酒精产生的压强为多少？<br>（3）容器对地面的压强为多少？（取$g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "解：<br>（1）∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">，<br>∴酒精的体积为：<br>$V_{\\text{酒}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/202352.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/466671.png\">$=0.01\\,\\mathrm{m^{3}}$；<br>（2）液面下0.1 m处，酒精产生的压强为：<br>$p_{\\text{酒}}=\\rho _{\\text{酒}}gh=0.8\\times 10^{3}$ $kg/m^{3}\\times 10\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}=800\\,\\mathrm{Pa}$；<br>（3）容器对地面的压力为：<br>$F=G_{\\text{总}}=$（$m_{\\text{容器}}+m_{\\text{酒精}}$）g=（ $2\\,\\mathrm{kg}+8\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=100\\,\\mathrm{N}$，<br>容器对地面的压强为：<br>p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/305062.png\">$=10000\\,\\mathrm{Pa}$．<br>答：（1）酒精的体积为$0.01\\,\\mathrm{m^{3}}$；<br>（2）液面下$0.1\\,\\mathrm{m}$处酒精产生的压强为$800\\,\\mathrm{Pa}$；<br>（3）容器对地面的压强为$10000\\,\\mathrm{Pa}$．<br>分析：（1）已知酒精的质量和密度，利用密度公式变形V=<img src=\"https://thumb.zyjl.cn/pic5/latex/44965.png\">即可求出酒精的体积；<br>（2）已知酒精液面的深度．利用液体压强公式$p=\\rho gh$即可求出液面下$0.1\\,\\mathrm{m}$处酒精产生的压强；<br>（3）可利用重力公式分别求出容器和容器内酒精的重力，由题意可知，此时容器对地面的压力等于容器与容器内酒精的重力之和，然后利用压强公式p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">即可求出容器对地面的压强．<br>点评：本题涉及到压强公式、液体压强公式、重力公式、密度公式及其变形式的灵活运用，综合性较强，但都是基础知识，需要熟练掌握．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "质量为$2\\,\\mathrm{kg}$，底面积为$0.01\\,\\mathrm{m^{2}}$的容器放在水平地面上，容器盛有质量为$8\\,\\mathrm{kg}$的酒精（酒精的密度为$0.8\\times 10^{3}$ $kg/m^{3}$）．\n求：（1）酒精的体积为多少？\n（2）液面下$0.1\\,\\mathrm{m}$处酒精产生的压强为多少？\n（3）容器对地面的压强为多少？（取$g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "解：\n（1）∵$\\rho =$[图]，\n∴酒精的体积为：\n$V_{\\text{酒}}=$[图]$=$[图]$=0.01\\,\\mathrm{m^{3}}$；\n（2）液面下0.1 m处，酒精产生的压强为：\n$p_{\\text{酒}}=\\rho _{\\text{酒}}gh=0.8\\times 10^{3}$ $kg/m^{3}\\times 10\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}=800\\,\\mathrm{Pa}$；\n（3）容器对地面的压力为：\n$F=G_{\\text{总}}=$（$m_{\\text{容器}}+m_{\\text{酒精}}$）g=（ $2\\,\\mathrm{kg}+8\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=100\\,\\mathrm{N}$，\n容器对地面的压强为：\np=[图]$=$[图]$=10000\\,\\mathrm{Pa}$．\n答：（1）酒精的体积为$0.01\\,\\mathrm{m^{3}}$；\n（2）液面下$0.1\\,\\mathrm{m}$处酒精产生的压强为$800\\,\\mathrm{Pa}$；\n（3）容器对地面的压强为$10000\\,\\mathrm{Pa}$．\n分析：（1）已知酒精的质量和密度，利用密度公式变形V=[图]即可求出酒精的体积；\n（2）已知酒精液面的深度．利用液体压强公式$p=\\rho gh$即可求出液面下$0.1\\,\\mathrm{m}$处酒精产生的压强；\n（3）可利用重力公式分别求出容器和容器内酒精的重力，由题意可知，此时容器对地面的压力等于容器与容器内酒精的重力之和，然后利用压强公式p=[图]即可求出容器对地面的压强．\n点评：本题涉及到压强公式、液体压强公式、重力公式、密度公式及其变形式的灵活运用，综合性较强，但都是基础知识，需要熟练掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/202352.png",
+      "local": "images/7f/7fb6c02f21ae147f33d4b856624065f28d02ca1c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/466671.png",
+      "local": "images/08/08f90b7928af6014e9f10dbd4c858cf70c2a4bb7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/305062.png",
+      "local": "images/56/5640759f15fb24f52de9c4bf6e9237bfc61d522d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/44965.png",
+      "local": "images/f0/f02fe2886a5b46d1b18518406bfd8c0ce1b1ee19.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a1bc93f9743a94cb5a684194114f96ea",
+  "textHash": "d2390cbbb07de0c51c05",
+  "crawledAt": "2026-12-12T09:23:19.077Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "91e5c1a7646dd85d49b2974a834a63fe",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>水的比热容为$4.2\\times 10^{3}$焦/（千克?$^\\circ\\mathrm{C}$），无烟煤的热值是$3\\times 10^{7}$焦/千克，2.1千克无烟煤完全燃烧，将可以放出________焦的热量，这些热量能使________千克$40^\\circ\\mathrm{C}$的水烧开（$100^\\circ\\mathrm{C}$）（不计热损失）．</p>",
+  "options": [],
+  "answer": "$6.3\\times 10^{7}$ 250",
+  "analysis": "分析：根据公式$Q_{\\text{放}}=mq$，将已知数据代入公式，便可得出结论．<br>水吸收的热量等于无烟煤放出的热量，根据$Q_{\\text{吸}}=cm\\Delta t$得，m=<img src=\"https://thumb.zyjl.cn/pic5/latex/372801.png\">，代入数据便可求出水的质量．<br>解答：$Q_{\\text{放}}=mq=2.1\\,\\mathrm{kg}\\times 3\\times 10^{7}\\,\\mathrm{J/kg}=6.3\\times 10^{7}\\,\\mathrm{J}$，<br>∵$Q_{\\text{吸}}=cm\\Delta t$，<br>∴$m_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/372802.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/372803.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/372804.png\">$=250\\,\\mathrm{kg}$<br>故答案为：$6.3\\times 10^{7}$；250．<br>点评：此题主要考查了有关热量的计算和对燃料燃烧放热公式的应用．在热学计算中：$Q=cm\\Delta t$与$Q_{\\text{放}}=mq$．",
+  "answerIsImage": false,
+  "stemText": "水的比热容为$4.2\\times 10^{3}$焦/（千克?$^\\circ\\mathrm{C}$），无烟煤的热值是$3\\times 10^{7}$焦/千克，2.1千克无烟煤完全燃烧，将可以放出________焦的热量，这些热量能使________千克$40^\\circ\\mathrm{C}$的水烧开（$100^\\circ\\mathrm{C}$）（不计热损失）．",
+  "answerText": "$6.3\\times 10^{7}$ 250 分析：根据公式$Q_{\\text{放}}=mq$，将已知数据代入公式，便可得出结论．\n水吸收的热量等于无烟煤放出的热量，根据$Q_{\\text{吸}}=cm\\Delta t$得，m=[图]，代入数据便可求出水的质量．\n解答：$Q_{\\text{放}}=mq=2.1\\,\\mathrm{kg}\\times 3\\times 10^{7}\\,\\mathrm{J/kg}=6.3\\times 10^{7}\\,\\mathrm{J}$，\n∵$Q_{\\text{吸}}=cm\\Delta t$，\n∴$m_{\\text{水}}=$[图]$=$[图]$=$[图]$=250\\,\\mathrm{kg}$\n故答案为：$6.3\\times 10^{7}$；250．\n点评：此题主要考查了有关热量的计算和对燃料燃烧放热公式的应用．在热学计算中：$Q=cm\\Delta t$与$Q_{\\text{放}}=mq$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/372801.png",
+      "local": "images/7a/7ae708c424bc7e70dcc44a0719761cd1c636ef58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/372802.png",
+      "local": "images/3e/3ee0f0f158bb255b939ad9df3bdbb17b2e69752a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/372803.png",
+      "local": "images/ff/ff259b514e22d76ae5aef7ce15824b6292fd425b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/372804.png",
+      "local": "images/2e/2eda0b28845d9d80ea7d4957340a3d9629008752.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_91e5c1a7646dd85d49b2974a834a63fe",
+  "textHash": "64cde88c516b655aac69",
+  "crawledAt": "2026-12-12T08:48:42.670Z"
+}

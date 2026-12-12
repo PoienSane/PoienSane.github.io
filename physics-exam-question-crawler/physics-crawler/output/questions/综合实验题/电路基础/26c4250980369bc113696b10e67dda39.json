@@ -1,0 +1,41 @@
+{
+  "id": "26c4250980369bc113696b10e67dda39",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>学校科技小组的同学发现实验室有一只标有“XkΩ”的电阻（X 为模糊不清的一个数字），为了测出这只电阻的阻值，老师又给他们如下器材：两节干电池（电压未知）、电压表 V （$03\\,\\mathrm{V}$ 量程且内阻不能忽略）一块、已知阻值电阻 R0 一个，一个单刀双掷开关</p></strong><p>S1 和一个单刀单掷开关 S2 及若干导线。要求： </p><p>（1）画出实验电路图；</p><p>（____________________） </p><p>（2）写出主要的实验步骤和需要测量的物理量；_______________ </p><p>（3）写出待测电阻 Rx 的数学表达式（用已知量和测量量表示）。_____________</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.001.png\" width=\"108\" height=\"91\"> 见解析 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.002.png\" width=\"118\" height=\"38\" class=\"math-img\">",
+  "analysis": "【解析】</p><p>（1）由题意知，未知电阻的阻值很大，可用电阻与电压表串联来设计实验，故设计电路图如图：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.001.png\" width=\"108\" height=\"91\"></p><p>（2）步骤：闭合开关S1，开关S2向上打，读出此时电压表示数U1；闭合开关S1，开关S2向下打，读出此时电压表示数U2；</p><p>（3）根据分压原理有：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.003.png\" width=\"155\" height=\"38\" class=\"math-img\">因U、U1、U2、R0为已知量，可求出待测电阻；<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.002.png\" width=\"118\" height=\"38\" class=\"math-img\"></p>",
+  "answerIsImage": false,
+  "stemText": "学校科技小组的同学发现实验室有一只标有“XkΩ”的电阻（X 为模糊不清的一个数字），为了测出这只电阻的阻值，老师又给他们如下器材：两节干电池（电压未知）、电压表 V （$03\\,\\mathrm{V}$ 量程且内阻不能忽略）一块、已知阻值电阻 R0 一个，一个单刀双掷开关\nS1 和一个单刀单掷开关 S2 及若干导线。要求： \n（1）画出实验电路图；\n（____________________） \n（2）写出主要的实验步骤和需要测量的物理量；_______________ \n（3）写出待测电阻 Rx 的数学表达式（用已知量和测量量表示）。_____________",
+  "answerText": "[图] 见解析 [图] 【解析】\n（1）由题意知，未知电阻的阻值很大，可用电阻与电压表串联来设计实验，故设计电路图如图：[图]\n（2）步骤：闭合开关S1，开关S2向上打，读出此时电压表示数U1；闭合开关S1，开关S2向下打，读出此时电压表示数U2；\n（3）根据分压原理有：[图]因U、U1、U2、R0为已知量，可求出待测电阻；[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.001.png",
+      "local": "images/0d/0d595e9904c5b794dd38cb992b3c965cfa88f4db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.002.png",
+      "local": "images/8c/8c39bf4b1e37a0c4a28f205cbcbc6559d8cf9e4b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/18/08/d94e46a3/SYS201909180807519589993332_DA/SYS201909180807519589993332_DA.003.png",
+      "local": "images/f4/f4a0b47558b3ebd2e2ea4f9f9e684b9071edf24b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_26c4250980369bc113696b10e67dda39",
+  "textHash": "9760f88abb9c2dd5e880",
+  "crawledAt": "2026-12-12T09:37:02.503Z"
+}

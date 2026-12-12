@@ -1,0 +1,49 @@
+{
+  "id": "b1366ff3996b7e8851b199f0036449fe",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5285248c8e907.png\">航天员进行失重或微重力训练时，用到的方法是在地面用浮力水槽让宇航员产生漂然感觉．浮力水槽模拟失重的原理是，通过增减配重和漂浮器，使宇航员悬浮在水中，获得模拟失重的感觉和效应．如图所示．质量为$75\\,\\mathrm{kg}$的宇航员，若所带配重及所着模拟宇航服质量为$25\\,\\mathrm{kg}$，人自身的密度设为$1.05\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>求：<br>（1）宇航员在浮力水槽中训练时所受的浮力；<br>（2）宇航员在水面以下$2\\,\\mathrm{m}$深时受到水的压强；<br>（3）宇航员每只脚着地的面积为$200\\,\\mathrm{cm^{2}}$，解除配重并脱下模拟宇航服直接站在蓄有$4\\,\\mathrm{m}$深水的池底，对池底的压强多大？</p>",
+  "options": [],
+  "answer": "解：（1）∵人悬浮，<br>∴$F_{\\text{浮}}=G_{\\text{总}}=m_{\\text{人}}\\,\\mathrm{g}+m_{\\text{物}}\\,\\mathrm{g}=$（$75\\,\\mathrm{kg}+25\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1000\\,\\mathrm{N}$，<br>（2）$p=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2\\,\\mathrm{m}=2\\times 10^{4}\\,\\mathrm{Pa}$，<br>（3）脱去宇航服解除配重后，人的体积：<br>$V_{\\text{人}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/279617.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/332872.png\">$=7.14\\times 10^{-2}\\,\\mathrm{m^{3}}$，<br>此时人所受浮力：<br>F'$_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{人}}\\,\\mathrm{g}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 7.14\\times 10^{-2}\\,\\mathrm{m^{3}}=714\\,\\mathrm{N}$，<br>人站在池底，对池底的压力：<br>$F=G_{\\text{人}}-F_{\\text{浮}}=750\\,\\mathrm{N}-714\\,\\mathrm{N}=36\\,\\mathrm{N}$，<br>人双脚站在池底，对池底的压强：<br>p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/332873.png\">$=900\\,\\mathrm{Pa}$．<br>答：（1）宇航员在浮力水槽中训练时所受的浮力为$1000\\,\\mathrm{N}$；<br>（2）宇航员在水面以下$2\\,\\mathrm{m}$深时受到水的压强为$2\\times 10^{4}\\,\\mathrm{Pa}$；<br>（3）宇航员对池底的压强为$900\\,\\mathrm{Pa}$．<br>分析：（1）知道人和配重的质量，利用重力公式求总重，因为宇航员悬浮，利用物体的悬浮条件求宇航员受到的浮力；<br>（2）知道宇航员所处的深度，利用液体压强公式求宇航员受到水的压强；<br>（3）利用密度公式求人体的体积（浸没水中排开水的体积），利用阿基米德原理求宇航员受到水的浮力，从而求出宇航员对池底的压力，再根据液体压强公式求宇航员对池底的压强．<br>点评：本题为力学综合题，考查了学生对密度公式、重力公式、阿基米德原理、液体压强公式、压强定义式的掌握和运用，计算时要求灵活运用公式，并注意单位统一．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]航天员进行失重或微重力训练时，用到的方法是在地面用浮力水槽让宇航员产生漂然感觉．浮力水槽模拟失重的原理是，通过增减配重和漂浮器，使宇航员悬浮在水中，获得模拟失重的感觉和效应．如图所示．质量为$75\\,\\mathrm{kg}$的宇航员，若所带配重及所着模拟宇航服质量为$25\\,\\mathrm{kg}$，人自身的密度设为$1.05\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n求：\n（1）宇航员在浮力水槽中训练时所受的浮力；\n（2）宇航员在水面以下$2\\,\\mathrm{m}$深时受到水的压强；\n（3）宇航员每只脚着地的面积为$200\\,\\mathrm{cm^{2}}$，解除配重并脱下模拟宇航服直接站在蓄有$4\\,\\mathrm{m}$深水的池底，对池底的压强多大？",
+  "answerText": "解：（1）∵人悬浮，\n∴$F_{\\text{浮}}=G_{\\text{总}}=m_{\\text{人}}\\,\\mathrm{g}+m_{\\text{物}}\\,\\mathrm{g}=$（$75\\,\\mathrm{kg}+25\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1000\\,\\mathrm{N}$，\n（2）$p=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2\\,\\mathrm{m}=2\\times 10^{4}\\,\\mathrm{Pa}$，\n（3）脱去宇航服解除配重后，人的体积：\n$V_{\\text{人}}=$[图]$=$[图]$=7.14\\times 10^{-2}\\,\\mathrm{m^{3}}$，\n此时人所受浮力：\nF'$_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{人}}\\,\\mathrm{g}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 7.14\\times 10^{-2}\\,\\mathrm{m^{3}}=714\\,\\mathrm{N}$，\n人站在池底，对池底的压力：\n$F=G_{\\text{人}}-F_{\\text{浮}}=750\\,\\mathrm{N}-714\\,\\mathrm{N}=36\\,\\mathrm{N}$，\n人双脚站在池底，对池底的压强：\np=[图]$=$[图]$=900\\,\\mathrm{Pa}$．\n答：（1）宇航员在浮力水槽中训练时所受的浮力为$1000\\,\\mathrm{N}$；\n（2）宇航员在水面以下$2\\,\\mathrm{m}$深时受到水的压强为$2\\times 10^{4}\\,\\mathrm{Pa}$；\n（3）宇航员对池底的压强为$900\\,\\mathrm{Pa}$．\n分析：（1）知道人和配重的质量，利用重力公式求总重，因为宇航员悬浮，利用物体的悬浮条件求宇航员受到的浮力；\n（2）知道宇航员所处的深度，利用液体压强公式求宇航员受到水的压强；\n（3）利用密度公式求人体的体积（浸没水中排开水的体积），利用阿基米德原理求宇航员受到水的浮力，从而求出宇航员对池底的压力，再根据液体压强公式求宇航员对池底的压强．\n点评：本题为力学综合题，考查了学生对密度公式、重力公式、阿基米德原理、液体压强公式、压强定义式的掌握和运用，计算时要求灵活运用公式，并注意单位统一．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5285248c8e907.png",
+      "local": "images/4e/4e3cdb1da253475e280539d0a6db928f5254459c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/279617.png",
+      "local": "images/4a/4a3e2c4f6285b8d9a9d259ac4b01e6ff3725bdb0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/332872.png",
+      "local": "images/8b/8b653616a65398a9fce31cbdcc31c5c1bc5a5350.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/332873.png",
+      "local": "images/9f/9fe30779be632764b812f224c347b750d0d204e9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b1366ff3996b7e8851b199f0036449fe",
+  "textHash": "16f2760a453e9fb656a4",
+  "crawledAt": "2026-12-12T08:49:40.652Z"
+}

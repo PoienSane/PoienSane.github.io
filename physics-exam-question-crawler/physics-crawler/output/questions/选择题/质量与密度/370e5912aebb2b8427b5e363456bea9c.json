@@ -1,0 +1,86 @@
+{
+  "id": "370e5912aebb2b8427b5e363456bea9c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a54a10b3b.png\">如图甲所示，底面积为$50\\,\\mathrm{cm^{2}}$的圆柱形玻璃筒中装有一定量的水，放在水平台面上，底面积为$10\\,\\mathrm{cm^{2}}$的圆柱形物体A浸没在水中，细绳对物体的拉力为$F_{\\text{拉}}$．如图乙所示，当物体A有<img src=\"https://thumb.zyjl.cn/pic5/latex/335.png\">的体积露出水面时，作用在物体A上的竖直向上的拉力为$4\\,\\mathrm{N}$，筒中水的深度比图甲中水的深度下降了$0.4\\,\\mathrm{cm}$，此时，物体A所受的浮力为$F_{\\text{浮}}$，水在物体A底面处产生的压强为p．g取$10\\,\\mathrm{N/kg}$，悬挂物体的细绳的质量忽略不计．</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$F_{\\text{拉}}$的大小为$4.8\\,\\mathrm{N}$"
+    },
+    {
+      "label": "B",
+      "html": "$F_{\\text{浮}}$的大小为$0.2\\,\\mathrm{N}$"
+    },
+    {
+      "label": "C",
+      "html": "$\\rho _{A}$的大小为$8\\,\\mathrm{g/cm^{3}}$"
+    },
+    {
+      "label": "D",
+      "html": "p的大小为$300\\,\\mathrm{Pa}$"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：当物体A有<img src=\"https://thumb.zyjl.cn/pic5/latex/335.png\">的体积露出水面时，筒中水的深度比图甲中水的深度下降了$0.4\\,\\mathrm{cm}$，可求出A的体积；进一步求出A的高度，根据公式$P=\\rho gh$求出水在物体A底面处产生的压强；根据浮力公式求出A完全浸没时受到的浮力和<img src=\"https://thumb.zyjl.cn/pic5/latex/335.png\">的体积露出水面时受到的浮力；根据拉力的大小求出A的重力；进一步求出A的质量，根据密度公式求出A的密度．<br>解答：由题意可得：<img src=\"https://thumb.zyjl.cn/pic5/latex/335.png\">$V=S_{\\text{容}}\\Delta h$；<br>所以A的体积$V=S_{\\text{容}}\\Delta h\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/259.png\">$=50\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.004\\,\\mathrm{m}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/259.png\">$=5\\times 10^{-5}\\,\\mathrm{m^{3}}$；<br>A的高度h=<img src=\"https://thumb.zyjl.cn/pic5/latex/395661.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/395662.png\">$=0.05\\,\\mathrm{m}$；<br>当物体A有<img src=\"https://thumb.zyjl.cn/pic5/latex/335.png\">的体积露出水面时，水在物体A底面处产生的压强为$P=\\rho g$<img src=\"https://thumb.zyjl.cn/pic5/latex/14.png\">$h=1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/14.png\">$\\times 0.05\\,\\mathrm{m}=300\\,\\mathrm{Pa}$；<br>此时物体A所受的浮力为$F_{\\text{浮}}=\\rho g$<img src=\"https://thumb.zyjl.cn/pic5/latex/14.png\">$V=1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/14.png\">$\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=0.3\\,\\mathrm{N}$；<br>物体A的重力为$G=F+F_{\\text{浮}}=4\\,\\mathrm{N}+0.3\\,\\mathrm{N}=4.3\\,\\mathrm{N}$；A的质量m=<img src=\"https://thumb.zyjl.cn/pic5/latex/168646.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/395663.png\">$=0.43\\,\\mathrm{kg}$；<br>A的密度$\\rho _{A}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/395664.png\">$=8.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}=8.6\\,\\mathrm{g/cm^{3}}$；<br>A全部浸没水中细绳对物体的拉力为$F_{\\text{拉}}=G-F_{\\text{浮1}}=G-\\rho gV=4.3\\,\\mathrm{N}-1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=3.8\\,\\mathrm{N}$；<br>故选D．<br>点评：本题考查体积、液体压强、浮力、密度等的计算，关键是公式及其变形的灵活运用，难点是对物体进行受力分析．",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示，底面积为$50\\,\\mathrm{cm^{2}}$的圆柱形玻璃筒中装有一定量的水，放在水平台面上，底面积为$10\\,\\mathrm{cm^{2}}$的圆柱形物体A浸没在水中，细绳对物体的拉力为$F_{\\text{拉}}$．如图乙所示，当物体A有[图]的体积露出水面时，作用在物体A上的竖直向上的拉力为$4\\,\\mathrm{N}$，筒中水的深度比图甲中水的深度下降了$0.4\\,\\mathrm{cm}$，此时，物体A所受的浮力为$F_{\\text{浮}}$，水在物体A底面处产生的压强为p．g取$10\\,\\mathrm{N/kg}$，悬挂物体的细绳的质量忽略不计．",
+  "answerText": "D 分析：当物体A有[图]的体积露出水面时，筒中水的深度比图甲中水的深度下降了$0.4\\,\\mathrm{cm}$，可求出A的体积；进一步求出A的高度，根据公式$P=\\rho gh$求出水在物体A底面处产生的压强；根据浮力公式求出A完全浸没时受到的浮力和[图]的体积露出水面时受到的浮力；根据拉力的大小求出A的重力；进一步求出A的质量，根据密度公式求出A的密度．\n解答：由题意可得：[图]$V=S_{\\text{容}}\\Delta h$；\n所以A的体积$V=S_{\\text{容}}\\Delta h\\times$[图]$=50\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.004\\,\\mathrm{m}\\times$[图]$=5\\times 10^{-5}\\,\\mathrm{m^{3}}$；\nA的高度h=[图]$=$[图]$=0.05\\,\\mathrm{m}$；\n当物体A有[图]的体积露出水面时，水在物体A底面处产生的压强为$P=\\rho g$[图]$h=1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$[图]$\\times 0.05\\,\\mathrm{m}=300\\,\\mathrm{Pa}$；\n此时物体A所受的浮力为$F_{\\text{浮}}=\\rho g$[图]$V=1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$[图]$\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=0.3\\,\\mathrm{N}$；\n物体A的重力为$G=F+F_{\\text{浮}}=4\\,\\mathrm{N}+0.3\\,\\mathrm{N}=4.3\\,\\mathrm{N}$；A的质量m=[图]$=$[图]$=0.43\\,\\mathrm{kg}$；\nA的密度$\\rho _{A}=$[图]$=$[图]$=8.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}=8.6\\,\\mathrm{g/cm^{3}}$；\nA全部浸没水中细绳对物体的拉力为$F_{\\text{拉}}=G-F_{\\text{浮1}}=G-\\rho gV=4.3\\,\\mathrm{N}-1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=3.8\\,\\mathrm{N}$；\n故选D．\n点评：本题考查体积、液体压强、浮力、密度等的计算，关键是公式及其变形的灵活运用，难点是对物体进行受力分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a54a10b3b.png",
+      "local": "images/b4/b45be3e8f50046ace2482057cc2d4fd989c8fdc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/335.png",
+      "local": "images/48/484dfed6fcdbf9fd3d8076cf914b48efd9758ea7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/259.png",
+      "local": "images/01/01f764f25c8e828890197187e39d736f0b22cf62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/395661.png",
+      "local": "images/54/54178c52ba738db82ece721625e185e0fc69ecd1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/395662.png",
+      "local": "images/cc/cca5e47cc6de4c0e28f62dec975ac30d42a57d73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/14.png",
+      "local": "images/11/11111ed0f9d48e7d4d41dee526dba0a5a92016e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168646.png",
+      "local": "images/da/dae1acbb8ca9cd0c1886c4829707955fbbea16e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/395663.png",
+      "local": "images/4e/4ec4e7f23110b3d2942a31f8f024d1caeb2d8a55.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/395664.png",
+      "local": "images/b9/b95d83e124520a42ce638e667c681a131ca97a16.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_370e5912aebb2b8427b5e363456bea9c",
+  "textHash": "9e75971c81b26b19168f",
+  "crawledAt": "2026-12-12T09:29:58.218Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "00c14fba0e051f4ab2348b110aad6c45",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201209/46/2eb6eb55.png\">如图所示，电源电压$12\\,\\mathrm{V}$且保持不变，电阻$R_{1}=20\\,\\mathrm{\\Omega }$．求：<br>（1）当开关S闭合，滑动变阻器滑片P位于中点时，电压表示数为$8\\,\\mathrm{V}$，那么滑动变阻器的最大阻值是多少？<br>（2）当滑片P在B端时，电压表和电流表的示数各是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，电阻$\\mathrm{R_{1}}$与滑动变阻器串联，电流表测电路电流，电压表测滑动变阻器两端电压；<br>（1）由串联电路特点求出电阻$\\mathrm{R_{1}}$两端电压，由欧姆定律求出电流电流，然后由欧姆定律求出滑动变阻器的阻值．<br>（2）由串联电路特点及欧姆定律求出电压表与电流表示数．</p><p><em>解答：</em>解：（1）当开关S闭合，滑动变阻器滑片P位于中点时，<br>$\\mathrm{R_{1}}$两端电压为$U_{1}=U-U_{\\text{滑}}=12\\,\\mathrm{V}-8\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>电路中的电流为$I_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>滑动变阻器接入电路的阻值<table><tbody><tr><td>R2</td></tr><tr><td>2</td></tr></tbody></table>$=$<table><tbody><tr><td>U滑</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$8\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=40\\,\\mathrm{\\Omega }$，<br>滑动变阻器的最大阻值是$R_{2}=80\\,\\mathrm{\\Omega }$；<br>（2）当滑片P在B端时，电流表的示数为I=<table><tbody><tr><td>U</td></tr><tr><td>R1+R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }+80\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.12\\,\\mathrm{A}$，<br>电压表示数为$\\mathrm{U_{2}}$′$=IR_{2}=0.12\\,\\mathrm{A}\\times 80\\,\\mathrm{\\Omega }=9.6\\,\\mathrm{V}$；<br>答：（1）滑动变阻器的最大阻值是$80\\,\\mathrm{\\Omega }$．<br>（2）当滑片P在B端时，电压表示数是$9.6\\,\\mathrm{V}$，电流表示数是$0.12\\,\\mathrm{A}$．</p><p><em>点评：</em>本题考查了求电阻、电压表与电流表示数问题，分析清楚电路结构、熟练应用串联电路特点及欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压$12\\,\\mathrm{V}$且保持不变，电阻$R_{1}=20\\,\\mathrm{\\Omega }$．求：\n（1）当开关S闭合，滑动变阻器滑片P位于中点时，电压表示数为$8\\,\\mathrm{V}$，那么滑动变阻器的最大阻值是多少？\n（2）当滑片P在B端时，电压表和电流表的示数各是多大？",
+  "answerText": "分析：由电路图可知，电阻$\\mathrm{R_{1}}$与滑动变阻器串联，电流表测电路电流，电压表测滑动变阻器两端电压；\n（1）由串联电路特点求出电阻$\\mathrm{R_{1}}$两端电压，由欧姆定律求出电流电流，然后由欧姆定律求出滑动变阻器的阻值．\n（2）由串联电路特点及欧姆定律求出电压表与电流表示数．\n解答：解：（1）当开关S闭合，滑动变阻器滑片P位于中点时，\n$\\mathrm{R_{1}}$两端电压为$U_{1}=U-U_{\\text{滑}}=12\\,\\mathrm{V}-8\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n电路中的电流为$I_{1}=$U1 | \nR1 | \n$=$$4\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，\n滑动变阻器接入电路的阻值R2 | \n2 | \n$=$U滑 | \nI | \n$=$$8\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=40\\,\\mathrm{\\Omega }$，\n滑动变阻器的最大阻值是$R_{2}=80\\,\\mathrm{\\Omega }$；\n（2）当滑片P在B端时，电流表的示数为I=U | \nR1+R2 | \n$=$$12\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }+80\\,\\mathrm{\\Omega }$ | \n$=0.12\\,\\mathrm{A}$，\n电压表示数为$\\mathrm{U_{2}}$′$=IR_{2}=0.12\\,\\mathrm{A}\\times 80\\,\\mathrm{\\Omega }=9.6\\,\\mathrm{V}$；\n答：（1）滑动变阻器的最大阻值是$80\\,\\mathrm{\\Omega }$．\n（2）当滑片P在B端时，电压表示数是$9.6\\,\\mathrm{V}$，电流表示数是$0.12\\,\\mathrm{A}$．\n点评：本题考查了求电阻、电压表与电流表示数问题，分析清楚电路结构、熟练应用串联电路特点及欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201209/46/2eb6eb55.png",
+      "local": "images/c8/c89aa05f148239c0f2d53be204141a3e4d1ab5c9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_00c14fba0e051f4ab2348b110aad6c45",
+  "textHash": "6f0b66232c2a57c152c1",
+  "crawledAt": "2026-12-12T08:42:54.269Z"
+}

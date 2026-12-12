@@ -1,0 +1,57 @@
+{
+  "id": "9f6f8dd072f47f7409a5d012b95c5914",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小乐想利用一块电流表和阻值已知的电阻R0测量电阻RX的阻值。小乐选择了满足实验要求的电源、电流表，并连接了部分实验电路，如图所示。</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_ST/SYS201905120905162651431266_ST.001.png\" width=\"229\" height=\"169\"></p><p>（1）请你帮助小乐完成图所示的实验电路的连接。</p><p>（2）若闭合开关S1、断开开关S2时，电流表的示数为I1；若同时闭合开关S1、S2时，电流表示数I2。请用I1、I2和R0表示RX。<img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_ST/SYS201905120905162651431266_ST.002.png\" width=\"35\" height=\"24\" class=\"math-img\"> 。（2分）</p>",
+  "options": [],
+  "answer": "（1）实物电路连接如图6 （1分）</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.001.png\" width=\"164\" height=\"188\"></p><p>（2） RX＝<img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.002.png\" width=\"44\" height=\"43\">R0 （2分）",
+  "analysis": "【解析】</p><p>试题实验中没有电压表，电阻R0、Rx已经串联在电路中，通过开关闭合与断开，使电路处于两种状态，利用电源电压保持不变，测出两种状态下电路中的电流，再利用欧姆定律求出电源的电源，求出电路中的总电阻，再根据电阻的串联特点求出电阻Rx的阻值。</p><p>（1）开关S2与Rx并联，如图所示：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.003.png\" width=\"241\" height=\"195\"></p><p>（2）若同时闭合开关S1、S2时，电路为R0的简单电路，电流表示数I2，则电源的电源$U=I2R0$；</p><p>若闭合开关S1、断开开关S2时，电路为R0、Rx串联，电流表的示数为I1，则电路中的总电阻<img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.004.png\" width=\"86\" height=\"38\" class=\"math-img\">；</p><p>所以，<img src=\"https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.005.png\" width=\"167\" height=\"38\">。</p>",
+  "answerIsImage": false,
+  "stemText": "小乐想利用一块电流表和阻值已知的电阻R0测量电阻RX的阻值。小乐选择了满足实验要求的电源、电流表，并连接了部分实验电路，如图所示。\n[图]\n（1）请你帮助小乐完成图所示的实验电路的连接。\n（2）若闭合开关S1、断开开关S2时，电流表的示数为I1；若同时闭合开关S1、S2时，电流表示数I2。请用I1、I2和R0表示RX。[图] 。（2分）",
+  "answerText": "（1）实物电路连接如图6 （1分）\n[图]\n（2） RX＝[图]R0 （2分） 【解析】\n试题实验中没有电压表，电阻R0、Rx已经串联在电路中，通过开关闭合与断开，使电路处于两种状态，利用电源电压保持不变，测出两种状态下电路中的电流，再利用欧姆定律求出电源的电源，求出电路中的总电阻，再根据电阻的串联特点求出电阻Rx的阻值。\n（1）开关S2与Rx并联，如图所示：\n[图]\n（2）若同时闭合开关S1、S2时，电路为R0的简单电路，电流表示数I2，则电源的电源$U=I2R0$；\n若闭合开关S1、断开开关S2时，电路为R0、Rx串联，电流表的示数为I1，则电路中的总电阻[图]；\n所以，[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_ST/SYS201905120905162651431266_ST.001.png",
+      "local": "images/cd/cd62e8f8f066e47ff3df0e1b809972bf3acdfb30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_ST/SYS201905120905162651431266_ST.002.png",
+      "local": "images/d6/d6c80b89e21e25573f9f6c1dce0226ad1e0ead73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.001.png",
+      "local": "images/7b/7b8e979555148fb62f067f2d611b1dc2f889aad2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.002.png",
+      "local": "images/a5/a5ea8d3197be226df170814bf56b1ea6cd35b38e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.003.png",
+      "local": "images/bd/bd4d72f419e07c417f9f4af29b74a2055420b833.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.004.png",
+      "local": "images/d5/d5f3954578ee95359d916cccaf87f465928c494f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/12/09/161741c2/SYS201905120905162651431266_DA/SYS201905120905162651431266_DA.005.png",
+      "local": "images/ee/eea2d0ee2704f6fb62fa55f4776f05f04c49cb3c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9f6f8dd072f47f7409a5d012b95c5914",
+  "textHash": "3583a56b893f32cb6091",
+  "crawledAt": "2026-12-12T08:59:09.901Z"
+}

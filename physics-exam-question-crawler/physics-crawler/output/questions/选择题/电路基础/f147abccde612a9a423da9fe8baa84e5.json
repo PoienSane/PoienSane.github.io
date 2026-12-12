@@ -1,0 +1,53 @@
+{
+  "id": "f147abccde612a9a423da9fe8baa84e5",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "1．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/3f5f40d7.png\">如图所示，电源电压不变，$\\mathrm{R_{1}}$为定值电阻，$\\mathrm{R_{2}}$为滑动变阻器．当开关闭合后，滑片P向右移时，下列说法中正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/e98d661c.png\">的示数变大</td><td></td><td>B．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/4514c5a1.png\">的示数变大</td><td></td><td>C．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/d8b0bd0a.png\">和 <img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/8fef51e0.png\">的比值变大</td><td></td><td>D．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/8ef33a63.png\">的示数变大</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，根据滑片的移动可知接入电路中电阻的变化，根据欧姆定律可知电路中电流的变化和$\\mathrm{R_{1}}$两端的电压变化，根据串联电路的电压特点可知$\\mathrm{R_{2}}$两端的电压变化，根据欧姆定律结合$\\mathrm{R_{1}}$的阻值可知电压表$\\mathrm{V_{1}}$与电流表A示数的比值变化．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，<br>当开关闭合后，滑片P向右移时，接入电路中的电阻变大，电路中的总电阻变大，<br>由I=$\\frac{U}{R}$可知，电路中的电流变小，即电流表A的示数变小，故D错误；<br>由$U=IR$可知，$\\mathrm{R_{1}}$两端的电压变小，即电压表$\\mathrm{V_{1}}$的示数变小，故A错误；<br>因串联电路中总电压等于各分电压之和，<br>所以，$\\mathrm{R_{2}}$两端的电压变大，即电压表$\\mathrm{V_{2}}$的示数变大，故B正确；<br>由R=$\\frac{U}{I}$可知，电压表$\\mathrm{V_{1}}$与电流表A示数的比值等于定值电阻$\\mathrm{R_{1}}$的阻值，则$\\mathrm{V_{1}}$与A的比值不变，故C错误．<br>故选B．</p><p><b>点评</b> 本题考查了电路的动态分析，涉及到串联电路的特点和欧姆定律的应用，分清电路的连接方式和电表所测的电路元件是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "1．[图]如图所示，电源电压不变，$\\mathrm{R_{1}}$为定值电阻，$\\mathrm{R_{2}}$为滑动变阻器．当开关闭合后，滑片P向右移时，下列说法中正确的是（ ） | A． | [图]的示数变大 | | B． | [图]的示数变大 | | C． | [图]和 [图]的比值变大 | | D． | [图]的示数变大 |",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，根据滑片的移动可知接入电路中电阻的变化，根据欧姆定律可知电路中电流的变化和$\\mathrm{R_{1}}$两端的电压变化，根据串联电路的电压特点可知$\\mathrm{R_{2}}$两端的电压变化，根据欧姆定律结合$\\mathrm{R_{1}}$的阻值可知电压表$\\mathrm{V_{1}}$与电流表A示数的比值变化．\n解答 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，\n当开关闭合后，滑片P向右移时，接入电路中的电阻变大，电路中的总电阻变大，\n由I=$\\frac{U}{R}$可知，电路中的电流变小，即电流表A的示数变小，故D错误；\n由$U=IR$可知，$\\mathrm{R_{1}}$两端的电压变小，即电压表$\\mathrm{V_{1}}$的示数变小，故A错误；\n因串联电路中总电压等于各分电压之和，\n所以，$\\mathrm{R_{2}}$两端的电压变大，即电压表$\\mathrm{V_{2}}$的示数变大，故B正确；\n由R=$\\frac{U}{I}$可知，电压表$\\mathrm{V_{1}}$与电流表A示数的比值等于定值电阻$\\mathrm{R_{1}}$的阻值，则$\\mathrm{V_{1}}$与A的比值不变，故C错误．\n故选B．\n点评 本题考查了电路的动态分析，涉及到串联电路的特点和欧姆定律的应用，分清电路的连接方式和电表所测的电路元件是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/3f5f40d7.png",
+      "local": "images/fa/fadb4edfd0f06e5bc635d7f218069e46b34c903b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/e98d661c.png",
+      "local": "images/bc/bc7399511ca7d6c5d949c5793fb417ec914e0397.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/4514c5a1.png",
+      "local": "images/c6/c626d1672a3c3a1dcfae211f3265337408bfc98e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/d8b0bd0a.png",
+      "local": "images/eb/eb87eb52c449d1d9079170683b2a3622eaa7a4d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/8fef51e0.png",
+      "local": "images/34/3451e686bea0f1e1f8487b064fd400c2649184bb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/8ef33a63.png",
+      "local": "images/3b/3b023710b54dd7adc68431d26ff1af3a09f5ba4e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f147abccde612a9a423da9fe8baa84e5",
+  "textHash": "6e0bee7fa4b26703f7dd",
+  "crawledAt": "2026-12-12T09:59:00.761Z"
+}

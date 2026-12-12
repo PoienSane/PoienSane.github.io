@@ -1,0 +1,33 @@
+{
+  "id": "e1492d3c35926d4908ef3460a3a213a0",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "19．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/77/d3cc0d91.png\">2015年国庆节，小林同学家电能表的示数为40536，2015年12月31日电能表的示数如图所示，求：<br>（1）小林家2015年最后三个月消耗的电能是多少？<br>（2）小林家的电器同时工作时的总功率不能超过多少？<br>（3）小林家的电热水器是“海尔ES80H-E9（E）”，容积$80\\,\\mathrm{L}$，最大电功率为$3000\\,\\mathrm{W}$，若小林用电热水其将$80\\,\\mathrm{L}$，$10^\\circ\\mathrm{C}$的冷水加热到$45^\\circ\\mathrm{C}$时洗澡，至少需要加热多少h？（$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），假定热水器的效率为100%，结果保留一位小数）",
+  "options": [],
+  "answer": "<b>分析</b> （1）电能表显示的数字中最后一位是小数，单位为kW•h，两次示数只差即为小林家2015年最后三个月消耗的电能；<br>（2）由电能表的参数可知工作电压和允许工作的最大电流，根据$P=UI$求出电能表允许用电器工作的最大总功率；<br>（3）知道加热水的体积，根据$m=\\rho V$求出加热水的质量，根据$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量，因热水器的效率为100%，根据$W=Q_{\\text{吸}}=Pt$求出需要的最少加热时间．</p><p><b>解答</b> 解：（1）小林家2015年最后三个月消耗的电能：<br>$W=4353.6\\,\\mathrm{kW}$•$h-4053.6\\,\\mathrm{kW}$•$h=300\\,\\mathrm{kW}$•h；<br>（2）由电能表的参数可知，工作电压$U=220\\,\\mathrm{V}$，允许工作的最大电流$I=40\\,\\mathrm{A}$，<br>电能表允许用电器工作的最大总功率：<br>$P_{\\text{大}}=UI=220\\,\\mathrm{V}\\times 40\\,\\mathrm{A}=8800\\,\\mathrm{W}$；<br>（3）加热水的体积：<br>$V=80\\,\\mathrm{L}=80\\,\\mathrm{dm^{3}}=0.08\\,\\mathrm{m^{3}}$，<br>由$\\rho =\\frac{m}{V}$可得，加热水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.08\\,\\mathrm{m^{3}}=80\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 80\\,\\mathrm{kg}\\times$（$45^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）<br>$=1.176\\times 10^{7}\\,\\mathrm{J}$，<br>因热水器的效率为100%，<br>所以，消耗的电能W′$=Q_{\\text{吸}}=1.176\\times 10^{7}\\,\\mathrm{J}$，<br>由P=$\\frac{W}{t}$可得，需要的最少加热时间：<br>t′$=\\frac{W′}{P}=\\frac{1.176×1{0}^{7}J}{3000W}=3290\\,\\mathrm{s}\\approx 1.1\\,\\mathrm{h}$．<br>答：（1）小林家2015年最后三个月消耗的电能是$300\\,\\mathrm{kW}$•h；<br>（2）小林家的电器同时工作时的总功率不能超过$8800\\,\\mathrm{W}$；<br>（3）至少需要加热$1.1\\,\\mathrm{h}$．</p><p><b>点评</b> 本题考查了电能表的读数和电功率计算以及密度公式、吸热公式、电功公式的综合应用，关键是电能表参数含义的理解与掌握，计算过程要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "19．[图]2015年国庆节，小林同学家电能表的示数为40536，2015年12月31日电能表的示数如图所示，求：\n（1）小林家2015年最后三个月消耗的电能是多少？\n（2）小林家的电器同时工作时的总功率不能超过多少？\n（3）小林家的电热水器是“海尔ES80H-E9（E）”，容积$80\\,\\mathrm{L}$，最大电功率为$3000\\,\\mathrm{W}$，若小林用电热水其将$80\\,\\mathrm{L}$，$10^\\circ\\mathrm{C}$的冷水加热到$45^\\circ\\mathrm{C}$时洗澡，至少需要加热多少h？（$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），假定热水器的效率为100%，结果保留一位小数）",
+  "answerText": "分析 （1）电能表显示的数字中最后一位是小数，单位为kW•h，两次示数只差即为小林家2015年最后三个月消耗的电能；\n（2）由电能表的参数可知工作电压和允许工作的最大电流，根据$P=UI$求出电能表允许用电器工作的最大总功率；\n（3）知道加热水的体积，根据$m=\\rho V$求出加热水的质量，根据$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量，因热水器的效率为100%，根据$W=Q_{\\text{吸}}=Pt$求出需要的最少加热时间．\n解答 解：（1）小林家2015年最后三个月消耗的电能：\n$W=4353.6\\,\\mathrm{kW}$•$h-4053.6\\,\\mathrm{kW}$•$h=300\\,\\mathrm{kW}$•h；\n（2）由电能表的参数可知，工作电压$U=220\\,\\mathrm{V}$，允许工作的最大电流$I=40\\,\\mathrm{A}$，\n电能表允许用电器工作的最大总功率：\n$P_{\\text{大}}=UI=220\\,\\mathrm{V}\\times 40\\,\\mathrm{A}=8800\\,\\mathrm{W}$；\n（3）加热水的体积：\n$V=80\\,\\mathrm{L}=80\\,\\mathrm{dm^{3}}=0.08\\,\\mathrm{m^{3}}$，\n由$\\rho =\\frac{m}{V}$可得，加热水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.08\\,\\mathrm{m^{3}}=80\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 80\\,\\mathrm{kg}\\times$（$45^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）\n$=1.176\\times 10^{7}\\,\\mathrm{J}$，\n因热水器的效率为100%，\n所以，消耗的电能W′$=Q_{\\text{吸}}=1.176\\times 10^{7}\\,\\mathrm{J}$，\n由P=$\\frac{W}{t}$可得，需要的最少加热时间：\nt′$=\\frac{W′}{P}=\\frac{1.176×1{0}^{7}J}{3000W}=3290\\,\\mathrm{s}\\approx 1.1\\,\\mathrm{h}$．\n答：（1）小林家2015年最后三个月消耗的电能是$300\\,\\mathrm{kW}$•h；\n（2）小林家的电器同时工作时的总功率不能超过$8800\\,\\mathrm{W}$；\n（3）至少需要加热$1.1\\,\\mathrm{h}$．\n点评 本题考查了电能表的读数和电功率计算以及密度公式、吸热公式、电功公式的综合应用，关键是电能表参数含义的理解与掌握，计算过程要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/77/d3cc0d91.png",
+      "local": "images/35/35365447d705199b5bde5156e5887e655909d481.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e1492d3c35926d4908ef3460a3a213a0",
+  "textHash": "aa9e1cea62ace3a8fbc8",
+  "crawledAt": "2026-12-12T09:57:57.638Z"
+}

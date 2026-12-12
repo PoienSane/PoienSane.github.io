@@ -1,0 +1,41 @@
+{
+  "id": "21e60e413b76befa1527f002fc92000f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有关资料表明：人体出汗或潮湿时的电阻为200—$800\\,\\mathrm{\\Omega }$；人体中电流超过$30\\,\\mathrm{mA}$时将会造成生命危险。若某人身体潮湿时的电阻为$500\\,\\mathrm{\\Omega }$，则当他接触电压为$220\\,\\mathrm{V}$的照明电路时，通过他的电流为____mA。请你根据计算结果为下图配上解说词：______ <br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419313761810081.png\"></p>",
+  "options": [],
+  "answer": "440、湿手触摸电器很危险",
+  "analysis": "<p>分析：已知电压和电阻，可用欧姆定律计算电流，然后比较电流的大小，判断是否安全．<br>解答：解；人身体潮湿时的电阻$R=500\\,\\mathrm{\\Omega }$，照明电路的电压$U=220\\,\\mathrm{V}$，<br>I=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824193138117368.png\"> $=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824193138757694.png\"> $=0.44\\,\\mathrm{A}=440\\,\\mathrm{mA}$．<br>∵$440\\,\\mathrm{mA}$＞$30\\,\\mathrm{mA}$<br>∴会造成生命危险，请不要用湿手按开关．<br>故答案为：440；请不要用湿手按开关（其他合理也可）．</p>",
+  "answerIsImage": false,
+  "stemText": "有关资料表明：人体出汗或潮湿时的电阻为200—$800\\,\\mathrm{\\Omega }$；人体中电流超过$30\\,\\mathrm{mA}$时将会造成生命危险。若某人身体潮湿时的电阻为$500\\,\\mathrm{\\Omega }$，则当他接触电压为$220\\,\\mathrm{V}$的照明电路时，通过他的电流为____mA。请你根据计算结果为下图配上解说词：______ \n[图]",
+  "answerText": "440、湿手触摸电器很危险 分析：已知电压和电阻，可用欧姆定律计算电流，然后比较电流的大小，判断是否安全．\n解答：解；人身体潮湿时的电阻$R=500\\,\\mathrm{\\Omega }$，照明电路的电压$U=220\\,\\mathrm{V}$，\nI=[图] $=$[图] $=0.44\\,\\mathrm{A}=440\\,\\mathrm{mA}$．\n∵$440\\,\\mathrm{mA}$＞$30\\,\\mathrm{mA}$\n∴会造成生命危险，请不要用湿手按开关．\n故答案为：440；请不要用湿手按开关（其他合理也可）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419313761810081.png",
+      "local": "images/ed/eda95cb3620278360b7ca8d96fa9464431a7bf37.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824193138117368.png",
+      "local": "images/3e/3e77ce0cb220b7966dc804dee000ba814c53da38.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824193138757694.png",
+      "local": "images/77/77233531efaacaea9c2007e028073a17ce65839e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_21e60e413b76befa1527f002fc92000f",
+  "textHash": "87ceecbcaf8063eb3f8a",
+  "crawledAt": "2026-12-12T09:44:15.798Z"
+}

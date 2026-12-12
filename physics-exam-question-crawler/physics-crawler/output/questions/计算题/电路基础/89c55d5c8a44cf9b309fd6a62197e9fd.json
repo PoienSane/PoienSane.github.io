@@ -1,0 +1,53 @@
+{
+  "id": "89c55d5c8a44cf9b309fd6a62197e9fd",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年辽宁省盘锦市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图甲所示的电路中，灯L标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”字样，小灯泡的电流随电压的变化曲线如图乙所示．求：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_ST/images0.png\"><br>（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$同时闭合时，灯L正常发光，电流表示数为$1.3\\,\\mathrm{A}$，$\\mathrm{R_{1}}$的阻值为多少？<br>（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，电流表示数为$0.5\\,\\mathrm{A}$，则灯的实际功率有多大？$\\mathrm{R_{2}}$的阻值为多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$同时闭合时，灯泡与电阻$\\mathrm{R_{1}}$并联，电流表测干路电流，根据灯泡正常发光可知电源的电压，由图象可知通过灯泡的电流，再根据并联电路的电流特点求出通过$\\mathrm{R_{1}}$的电流，最后利用欧姆定律求出$\\mathrm{R_{1}}$的阻值；<br>（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$与灯泡串联，电流表测电路中的电流，由图象可知灯泡两端的电压，根据串联电路的电压特点求出电阻$\\mathrm{R_{2}}$两端的电压，再根据欧姆定律求出$\\mathrm{R_{2}}$的阻值．<br><em>解答：</em>解：（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$同时闭合时，灯泡与电阻$\\mathrm{R_{1}}$并联，电流表测干路电流，<br>∵灯L正常发光，<br>∴电源的电压$U=U_{L}=6\\,\\mathrm{V}$，<br>由图象可知，通过灯泡支路的电流$I_{L}=1\\,\\mathrm{A}$，<br>∵并联电路干路电流等于各支路电流之和，<br>∴通过电阻$\\mathrm{R_{1}}$的电流$I_{1}=I-I_{L}=1.3\\,\\mathrm{A}-1\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/0.png\">，<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/2.png\">$=20\\,\\mathrm{\\Omega }$；<br>（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$与灯泡串联，电流表测电路中的电流，<br>由图象可知，此时灯泡两端的电压$U_{L}$′$=2\\,\\mathrm{V}$，<br>电阻$\\mathrm{R_{2}}$两端的电压$U_{2}=U-U_{L}$′$=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/4.png\">$=8\\,\\mathrm{\\Omega }$．<br>答：（1）$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{R_{2}}$的阻值为$8\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了串联电路和并联电路的特点以及欧姆定律的应用，关键是开关闭合、断开时电路串并联的判断和电流表所测电路元件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图甲所示的电路中，灯L标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”字样，小灯泡的电流随电压的变化曲线如图乙所示．求：[图]\n（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$同时闭合时，灯L正常发光，电流表示数为$1.3\\,\\mathrm{A}$，$\\mathrm{R_{1}}$的阻值为多少？\n（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，电流表示数为$0.5\\,\\mathrm{A}$，则灯的实际功率有多大？$\\mathrm{R_{2}}$的阻值为多少？",
+  "answerText": "分析：（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$同时闭合时，灯泡与电阻$\\mathrm{R_{1}}$并联，电流表测干路电流，根据灯泡正常发光可知电源的电压，由图象可知通过灯泡的电流，再根据并联电路的电流特点求出通过$\\mathrm{R_{1}}$的电流，最后利用欧姆定律求出$\\mathrm{R_{1}}$的阻值；\n（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$与灯泡串联，电流表测电路中的电流，由图象可知灯泡两端的电压，根据串联电路的电压特点求出电阻$\\mathrm{R_{2}}$两端的电压，再根据欧姆定律求出$\\mathrm{R_{2}}$的阻值．\n解答：解：（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$同时闭合时，灯泡与电阻$\\mathrm{R_{1}}$并联，电流表测干路电流，\n∵灯L正常发光，\n∴电源的电压$U=U_{L}=6\\,\\mathrm{V}$，\n由图象可知，通过灯泡支路的电流$I_{L}=1\\,\\mathrm{A}$，\n∵并联电路干路电流等于各支路电流之和，\n∴通过电阻$\\mathrm{R_{1}}$的电流$I_{1}=I-I_{L}=1.3\\,\\mathrm{A}-1\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，\n∵I=[图]，\n∴$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$与灯泡串联，电流表测电路中的电流，\n由图象可知，此时灯泡两端的电压$U_{L}$′$=2\\,\\mathrm{V}$，\n电阻$\\mathrm{R_{2}}$两端的电压$U_{2}=U-U_{L}$′$=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n$R_{2}=$[图]$=$[图]$=8\\,\\mathrm{\\Omega }$．\n答：（1）$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{R_{2}}$的阻值为$8\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路和并联电路的特点以及欧姆定律的应用，关键是开关闭合、断开时电路串并联的判断和电流表所测电路元件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_ST/images0.png",
+      "local": "images/78/78b5712f37d6a848bc3abab505317cd48309ad51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/0.png",
+      "local": "images/a6/a69094386b921d17ed3e2233012af96a531dbf2a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/1.png",
+      "local": "images/0c/0ccc2781f874c17b2c45e46f6c113ac67307fa98.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/2.png",
+      "local": "images/39/3966e3738813f034d8c4d88798a59414f66a2b9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/3.png",
+      "local": "images/85/853ab3b72169a4ae02dc450d8fa8512f74f8f346.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837025_DA/4.png",
+      "local": "images/67/67e9be268a6a10e5bf3db90c7b157a2310afd0ed.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89c55d5c8a44cf9b309fd6a62197e9fd",
+  "textHash": "5002c57bff40240f7931",
+  "crawledAt": "2026-12-12T09:31:17.895Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "b2c4665118630416ca855caf716f2e55",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201605/115/4c8b96a1.png\">如图甲所示，水平面上有一个质量为$50\\,\\mathrm{g}$，底面积为$5\\times 10^{-2}\\,\\mathrm{m^{2}}$的圆柱形薄壁容器，容器中装有质量为$500\\,\\mathrm{g}$的水，现将一个质量分布均匀、体积为$5.0\\times 10^{-5}\\,\\mathrm{m^{3}}$的物块（不吸水）放入容器中，物块漂浮在水面上，物块浸入水中的体积为$4.0\\times 10^{-5}\\,\\mathrm{m^{3}}$．（g取$10\\,\\mathrm{N/kg}$，水的密度$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br>（1）求物块受到的浮力大小； <br>（2）求物块的密度； <br>（3）用力缓慢向下压物块使其恰好完全浸没在水中（水未溢出），如图乙，求此时水对容器底的压强．",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知浸入水中的物块体积（排开水的体积），利用阿基米德原理求所受浮力．<br>（2）由于物块漂浮在水面上，根据漂浮条件可知物块的重力，求出质量，利用$\\rho =\\frac{m}{V}$求出物块的密度；<br>（3）利用$\\rho =\\frac{m}{V}$求出水的体积，即可求出物块使其恰好完全浸没在水中，水和物块的总体积，已知容器底面积求出水的深度h，根据$p=\\rho gh$即可求出水对容器底的压强．</p><p><b>解答</b> 解：（1）已知$V_{\\text{排}}=4.0\\times 10^{-5}\\,\\mathrm{m^{3}}$，<br>则$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10^{-5}\\,\\mathrm{m^{3}}=0.4\\,\\mathrm{N}$．<br>（2）由于物块漂浮在水面上，则物块的重力$G=F_{\\text{浮}}=0.4\\,\\mathrm{N}$，<br>则质量m=$\\frac{G}{g}=\\frac{0.4N}{10N/kg}=0.04\\,\\mathrm{kg}$；<br>物块的密度$\\rho =\\frac{m}{V}=\\frac{0.04kg}{5.0×1{0}^{-5}{m}^{3}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）由$\\rho =\\frac{m}{V}$得水的体积为$V_{\\text{水}}=\\frac{{m}_{\\text{水}}}{{ρ}_{\\text{水}}}=\\frac{0.5kg}{1.0×1{0}^{3}kg/{m}^{3}}=5\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>物块使其恰好完全浸没在水中，水和物块的总体积$V=V_{\\text{水}}+V_{\\text{物}}=5\\times 10^{-4}\\,\\mathrm{m^{3}}+5\\times 10^{-5}\\,\\mathrm{m^{3}}=5.5\\times 10^{-4}\\,\\mathrm{m^{3}}$<br>则水的深度为h=$\\frac{V}{S}=\\frac{5.5×1{0}^{-4}{m}^{3}}{5.0×1{0}^{-2}{m}^{2}}=0.011\\,\\mathrm{m}$，<br>所以水对容器底的压强：<br>$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.011\\,\\mathrm{m}=110\\,\\mathrm{Pa}$．<br>答：（1）物块受到的浮力大小为$0.4\\,\\mathrm{N}$；<br>（2）物块的密度为$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）此时水对容器底的压强$110\\,\\mathrm{Pa}$．</p><p><b>点评</b> 本题考查漂浮条件、阿基米德原理和压强公式的应用，这是中考必考题型，要熟练应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．[图]如图甲所示，水平面上有一个质量为$50\\,\\mathrm{g}$，底面积为$5\\times 10^{-2}\\,\\mathrm{m^{2}}$的圆柱形薄壁容器，容器中装有质量为$500\\,\\mathrm{g}$的水，现将一个质量分布均匀、体积为$5.0\\times 10^{-5}\\,\\mathrm{m^{3}}$的物块（不吸水）放入容器中，物块漂浮在水面上，物块浸入水中的体积为$4.0\\times 10^{-5}\\,\\mathrm{m^{3}}$．（g取$10\\,\\mathrm{N/kg}$，水的密度$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n（1）求物块受到的浮力大小； \n（2）求物块的密度； \n（3）用力缓慢向下压物块使其恰好完全浸没在水中（水未溢出），如图乙，求此时水对容器底的压强．",
+  "answerText": "分析 （1）已知浸入水中的物块体积（排开水的体积），利用阿基米德原理求所受浮力．\n（2）由于物块漂浮在水面上，根据漂浮条件可知物块的重力，求出质量，利用$\\rho =\\frac{m}{V}$求出物块的密度；\n（3）利用$\\rho =\\frac{m}{V}$求出水的体积，即可求出物块使其恰好完全浸没在水中，水和物块的总体积，已知容器底面积求出水的深度h，根据$p=\\rho gh$即可求出水对容器底的压强．\n解答 解：（1）已知$V_{\\text{排}}=4.0\\times 10^{-5}\\,\\mathrm{m^{3}}$，\n则$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10^{-5}\\,\\mathrm{m^{3}}=0.4\\,\\mathrm{N}$．\n（2）由于物块漂浮在水面上，则物块的重力$G=F_{\\text{浮}}=0.4\\,\\mathrm{N}$，\n则质量m=$\\frac{G}{g}=\\frac{0.4N}{10N/kg}=0.04\\,\\mathrm{kg}$；\n物块的密度$\\rho =\\frac{m}{V}=\\frac{0.04kg}{5.0×1{0}^{-5}{m}^{3}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）由$\\rho =\\frac{m}{V}$得水的体积为$V_{\\text{水}}=\\frac{{m}_{\\text{水}}}{{ρ}_{\\text{水}}}=\\frac{0.5kg}{1.0×1{0}^{3}kg/{m}^{3}}=5\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n物块使其恰好完全浸没在水中，水和物块的总体积$V=V_{\\text{水}}+V_{\\text{物}}=5\\times 10^{-4}\\,\\mathrm{m^{3}}+5\\times 10^{-5}\\,\\mathrm{m^{3}}=5.5\\times 10^{-4}\\,\\mathrm{m^{3}}$\n则水的深度为h=$\\frac{V}{S}=\\frac{5.5×1{0}^{-4}{m}^{3}}{5.0×1{0}^{-2}{m}^{2}}=0.011\\,\\mathrm{m}$，\n所以水对容器底的压强：\n$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.011\\,\\mathrm{m}=110\\,\\mathrm{Pa}$．\n答：（1）物块受到的浮力大小为$0.4\\,\\mathrm{N}$；\n（2）物块的密度为$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）此时水对容器底的压强$110\\,\\mathrm{Pa}$．\n点评 本题考查漂浮条件、阿基米德原理和压强公式的应用，这是中考必考题型，要熟练应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201605/115/4c8b96a1.png",
+      "local": "images/51/51ae0ba6abff665bdf3e09ca8cfa600ca172aa8b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b2c4665118630416ca855caf716f2e55",
+  "textHash": "ca1e3868eed4793b77a4",
+  "crawledAt": "2026-12-12T09:00:47.354Z"
+}

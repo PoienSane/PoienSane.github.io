@@ -1,0 +1,37 @@
+{
+  "id": "ba777f1c6082736236fa1c76f4f88877",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201502/193/f4e7215f.png\">综合作图-小玉房间内的电路：<br>闭合开关$\\mathrm{S_{1}}$，天花板上的灯$\\mathrm{L_{1}}$亮；再将单刀双掷开关$\\mathrm{S_{2}}$拨到a时，学习桌上的台灯$\\mathrm{L_{2}}$亮；拨到b时，台灯灭，床头灯$\\mathrm{L_{3}}$亮，且亮度可调，<br>断开开关$\\mathrm{S_{1}}$所有灯都灭．现在，给你一个电源、一个单刀单掷开关，一个单刀双掷开关、3 个灯泡、一个滑动变阻器和若干导线，请设计一个可以实现房间内的灯工作情况的电路，将电路图画在方框内．",
+  "options": [],
+  "answer": "<b>分析</b> 闭合开关$\\mathrm{S_{1}}$，天花板的灯$\\mathrm{L_{1}}$亮；当单刀双掷开关$\\mathrm{S_{2}}$拨到a处，台灯$\\mathrm{L_{2}}$就亮，；单刀双掷开关拨到b处，床头灯$\\mathrm{L_{3}}$亮，且亮度可以调节，说明与滑动变阻器串联；断开开关$\\mathrm{S_{1}}$所有灯都灭，说明开关$\\mathrm{S_{1}}$在干路上．</p><p><b>解答</b> 解：<br>开关$\\mathrm{S_{1}}$在干路上，灯泡$\\mathrm{L_{1}}$，与单刀双掷开关控制的电路并联，单刀双掷开关控制电路为灯泡$\\mathrm{L_{2}}$，再与床头灯与滑动变阻器串联后并联．如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/168/ac4f90a5.png\">．</p><p><b>点评</b> 解决本题的关键是会根据要求判断电路元件的连接方式和设计出正确的电路，会用元件符号画出正确的电路图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]综合作图-小玉房间内的电路：\n闭合开关$\\mathrm{S_{1}}$，天花板上的灯$\\mathrm{L_{1}}$亮；再将单刀双掷开关$\\mathrm{S_{2}}$拨到a时，学习桌上的台灯$\\mathrm{L_{2}}$亮；拨到b时，台灯灭，床头灯$\\mathrm{L_{3}}$亮，且亮度可调，\n断开开关$\\mathrm{S_{1}}$所有灯都灭．现在，给你一个电源、一个单刀单掷开关，一个单刀双掷开关、3 个灯泡、一个滑动变阻器和若干导线，请设计一个可以实现房间内的灯工作情况的电路，将电路图画在方框内．",
+  "answerText": "分析 闭合开关$\\mathrm{S_{1}}$，天花板的灯$\\mathrm{L_{1}}$亮；当单刀双掷开关$\\mathrm{S_{2}}$拨到a处，台灯$\\mathrm{L_{2}}$就亮，；单刀双掷开关拨到b处，床头灯$\\mathrm{L_{3}}$亮，且亮度可以调节，说明与滑动变阻器串联；断开开关$\\mathrm{S_{1}}$所有灯都灭，说明开关$\\mathrm{S_{1}}$在干路上．\n解答 解：\n开关$\\mathrm{S_{1}}$在干路上，灯泡$\\mathrm{L_{1}}$，与单刀双掷开关控制的电路并联，单刀双掷开关控制电路为灯泡$\\mathrm{L_{2}}$，再与床头灯与滑动变阻器串联后并联．如图所示：\n[图]．\n点评 解决本题的关键是会根据要求判断电路元件的连接方式和设计出正确的电路，会用元件符号画出正确的电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201502/193/f4e7215f.png",
+      "local": "images/92/92bf67a4c635028743dfbfa85ad1e5883265398a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/168/ac4f90a5.png",
+      "local": "images/c2/c2a4a97709f85c8e51dde8987575c8ca2c053db6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ba777f1c6082736236fa1c76f4f88877",
+  "textHash": "56cbf4daedc4d731dd68",
+  "crawledAt": "2026-12-12T09:29:19.311Z"
+}

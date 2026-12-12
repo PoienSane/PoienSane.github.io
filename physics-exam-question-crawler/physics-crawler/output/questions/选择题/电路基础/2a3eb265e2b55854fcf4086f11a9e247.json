@@ -1,0 +1,33 @@
+{
+  "id": "2a3eb265e2b55854fcf4086f11a9e247",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201101/8/7032c984.png\">电路装置如如图所示，X为$0.5\\,\\mathrm{\\Omega }$的保险丝，电路中串联二个同为$8\\,\\mathrm{V}$、$32\\,\\mathrm{W}$的电灯泡，分别为$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$，假设流经电灯泡的电流为$4\\,\\mathrm{A}$，且电池与导线的电阻可忽略不计，则下列何者为电池给输出的总电功率？（电功率$P=I^{2}R=U^{2}/R$）（ ）</p> <table><tbody><tr><td>A、$18\\,\\mathrm{W}$</td><td>B、$64\\,\\mathrm{W}$</td><td>C、$72\\,\\mathrm{W}$</td><td>D、$80\\,\\mathrm{W}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>首先根据灯泡额定电压和额定功率计算出灯泡的电阻，然后用电源电压除以总电阻计算电路的电流，最后用$P=I^{2}R$计算总功率．</p><p><em>解答：</em>解：灯泡电阻：$R_{L}=$<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>$=$<table><tbody><tr><td>($8\\,\\mathrm{V})2$</td></tr><tr><td>$32\\,\\mathrm{W}$</td></tr></tbody></table>$=2\\,\\mathrm{\\Omega }$，<br>电路总电阻：$R=0.5\\,\\mathrm{\\Omega }+2\\times 2\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{\\Omega }$，<br>总功率：$P=I^{2}R=$（$4\\,\\mathrm{A}$）$^{2}\\times 4.5\\,\\mathrm{\\Omega }=72\\,\\mathrm{W}$，<br>故选C．</p><p><em>点评：</em>本题目就是看学生对电功率相关公式能否灵活掌握，不管是串联电路还是并联电路，只要按部就班的来，题目不难解出，关键是学生要先判断出电路的串并联状况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]电路装置如如图所示，X为$0.5\\,\\mathrm{\\Omega }$的保险丝，电路中串联二个同为$8\\,\\mathrm{V}$、$32\\,\\mathrm{W}$的电灯泡，分别为$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$，假设流经电灯泡的电流为$4\\,\\mathrm{A}$，且电池与导线的电阻可忽略不计，则下列何者为电池给输出的总电功率？（电功率$P=I^{2}R=U^{2}/R$）（ ）\n A、$18\\,\\mathrm{W}$ | B、$64\\,\\mathrm{W}$ | C、$72\\,\\mathrm{W}$ | D、$80\\,\\mathrm{W}$ |",
+  "answerText": "分析：首先根据灯泡额定电压和额定功率计算出灯泡的电阻，然后用电源电压除以总电阻计算电路的电流，最后用$P=I^{2}R$计算总功率．\n解答：解：灯泡电阻：$R_{L}=$U2 | \nP | \n$=$($8\\,\\mathrm{V})2$ | \n$32\\,\\mathrm{W}$ | \n$=2\\,\\mathrm{\\Omega }$，\n电路总电阻：$R=0.5\\,\\mathrm{\\Omega }+2\\times 2\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{\\Omega }$，\n总功率：$P=I^{2}R=$（$4\\,\\mathrm{A}$）$^{2}\\times 4.5\\,\\mathrm{\\Omega }=72\\,\\mathrm{W}$，\n故选C．\n点评：本题目就是看学生对电功率相关公式能否灵活掌握，不管是串联电路还是并联电路，只要按部就班的来，题目不难解出，关键是学生要先判断出电路的串并联状况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201101/8/7032c984.png",
+      "local": "images/ed/ed72c0557dbcfde61f558b8d8db7afbc960db159.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2a3eb265e2b55854fcf4086f11a9e247",
+  "textHash": "443b94370da9ca246ede",
+  "crawledAt": "2026-12-12T09:38:59.327Z"
+}

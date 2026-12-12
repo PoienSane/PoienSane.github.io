@@ -1,0 +1,69 @@
+{
+  "id": "31055ea9cd09cf801dabd3257cf93a21",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明利用如图甲所示的电路探究“电流与电阻的关系”，已知电源电压U为$6\\,\\mathrm{V}$且保持不变，实验用到的电阻R的阻值分别为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$、$20\\,\\mathrm{\\Omega }$、$25\\,\\mathrm{\\Omega }$．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_ST/SYS201912050805114189253689_ST.001.png\" width=\"584\" height=\"149\"></p><p>(1)按照图甲电路，用笔画线代替导线将图乙实物电路连接完整．</p><p>（______）</p><p>(2)开始实验，改变R的阻值，调节滑动变阻器，使电压表示数保持不变，记下电流表的示数，得到如图丙所示的电流I随电阻R变化的关系图像．</p><p>①小明将$5\\,\\mathrm{\\Omega }$的电阻接入电路，闭合开关，发现电流表有示数，电压表无示数，电路中的故障可能是_____．</p><p>②排除故障，小明将$5\\,\\mathrm{\\Omega }$定值电阻更换为$10\\,\\mathrm{\\Omega }$定值电阻再闭合开关，他们应该将滑动变阻器的阻值调_____(选填“大”或“小”)直到电压表示数为_____V，再记录电流表示数。</p><p>③观察图像丙可知，小明选用的滑动变阻器最大阻值至少为_____$\\Omega$．</p><p>④由图像丙可以得出的结论是_____．</p><p>(3)完成上述实验后，小明又利用上述部分器材重新设计了电路(增加了一个开关)如图丁所示，测量另一只小灯泡的额定功率，已知这只小灯泡正常工作的电流为I1．请完成实验步骤：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_ST/SYS201912050805114189253689_ST.002.png\" width=\"247\" height=\"123\"></p><p>①只闭合开关S1，移动滑动变阻器R2的滑片，_____；</p><p>②只闭合开关S2，_____，读出电流表的示数为I2；</p><p>③则小灯泡的额定功率表达式为$P_{\\text{额}}=$_____．(已知电源电压U，用已知物理量符号表示)</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.001.png\" width=\"254\" height=\"144\"> R短路 大 2.5 35 当电压一定时，电流与电阻成反比例 使电流表示数为I1 保持滑动变阻器R2的滑片不动 I12(<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.002.png\" width=\"20\" height=\"45\">-<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.003.png\" width=\"21\" height=\"45\">)或I1(U-<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.004.png\" width=\"28\" height=\"45\">)或UI1-<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.005.png\" width=\"32\" height=\"48\">",
+  "analysis": "【解析】</p><p>（1）滑动变阻器按一上一下的原则串联在电路中，所以应将滑动变阻器的上方接线柱相连组成电路，根据电路图电压表与电阻R并联，如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.001.png\" width=\"254\" height=\"144\"></p><p>（2）①小明将$5\\,\\mathrm{\\Omega }$的电阻接入电路，闭合开关，发现电流表有示数，说明电路是通路，电压表无示数，说明无电流通过电压表，电路中的故障可能是电阻R短路；</p><p>②在用$10\\,\\mathrm{\\Omega }$电阻替换$5\\,\\mathrm{\\Omega }$电阻后，由于$10\\,\\mathrm{\\Omega }$电阻两端的电压变大，所以应增大滑动变阻器接入电路中的电阻，减小电路中的电流，使电压表的示数达到$2.5\\,\\mathrm{V}$；</p><p>③根据串联电路分压的知识，当电阻$R=25\\,\\mathrm{\\Omega }$时，滑动变阻器的阻值最大，由图象知，此时电路中的电流为$0.1\\,\\mathrm{A}$；由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.006.png\" width=\"20\" height=\"41\">得，$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.007.png\" width=\"29\" height=\"43\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.008.png\" width=\"39\" height=\"41\">$=60\\,\\mathrm{\\Omega }$，所以$R_{\\text{滑}}=R_{\\text{总}}R=60\\,\\mathrm{\\Omega }25\\,\\mathrm{\\Omega }=35\\,\\mathrm{\\Omega }$；</p><p>④分析图丙图象，曲线上每点对应的电流和电阻的乘积都等于$2.5\\,\\mathrm{V}$，由此得出结论：电压一定时，导体中的电流与电阻成反比；</p><p>（3）完成上述实验后，小明又利用上述部分器材重新设计了电路(增加了一个开关)如图丁所示，测量另一只小灯泡的额定功率，已知这只小灯泡正常工作的电流为I1，请完成实验步骤：</p><p>①只闭合开关S1，移动滑动变阻器R2的滑片，使电流表示数为I1；此时电路总电阻$R_{\\text{总}}=RL+R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.002.png\" width=\"20\" height=\"45\">；</p><p>②只闭合开关S2，保持滑动变阻器滑片位置不变，读出电流表的示数为I2；此时滑动变阻器的阻值$R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.003.png\" width=\"21\" height=\"45\">；</p><p>③小灯泡额定功率的表达式$P_{\\text{额}}=I12RL=I12($<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.002.png\" width=\"20\" height=\"45\">-<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.003.png\" width=\"21\" height=\"45\">)，或$P_{\\text{额}}=I1(U-$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.004.png\" width=\"28\" height=\"45\">)，或$P_{\\text{额}}=UI1-$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.005.png\" width=\"32\" height=\"48\">。</p>",
+  "answerIsImage": false,
+  "stemText": "小明利用如图甲所示的电路探究“电流与电阻的关系”，已知电源电压U为$6\\,\\mathrm{V}$且保持不变，实验用到的电阻R的阻值分别为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$、$20\\,\\mathrm{\\Omega }$、$25\\,\\mathrm{\\Omega }$．\n[图]\n(1)按照图甲电路，用笔画线代替导线将图乙实物电路连接完整．\n（______）\n(2)开始实验，改变R的阻值，调节滑动变阻器，使电压表示数保持不变，记下电流表的示数，得到如图丙所示的电流I随电阻R变化的关系图像．\n①小明将$5\\,\\mathrm{\\Omega }$的电阻接入电路，闭合开关，发现电流表有示数，电压表无示数，电路中的故障可能是_____．\n②排除故障，小明将$5\\,\\mathrm{\\Omega }$定值电阻更换为$10\\,\\mathrm{\\Omega }$定值电阻再闭合开关，他们应该将滑动变阻器的阻值调_____(选填“大”或“小”)直到电压表示数为_____V，再记录电流表示数。\n③观察图像丙可知，小明选用的滑动变阻器最大阻值至少为_____$\\Omega$．\n④由图像丙可以得出的结论是_____．\n(3)完成上述实验后，小明又利用上述部分器材重新设计了电路(增加了一个开关)如图丁所示，测量另一只小灯泡的额定功率，已知这只小灯泡正常工作的电流为I1．请完成实验步骤：\n[图]\n①只闭合开关S1，移动滑动变阻器R2的滑片，_____；\n②只闭合开关S2，_____，读出电流表的示数为I2；\n③则小灯泡的额定功率表达式为$P_{\\text{额}}=$_____．(已知电源电压U，用已知物理量符号表示)",
+  "answerText": "[图] R短路 大 2.5 35 当电压一定时，电流与电阻成反比例 使电流表示数为I1 保持滑动变阻器R2的滑片不动 I12([图]-[图])或I1(U-[图])或UI1-[图] 【解析】\n（1）滑动变阻器按一上一下的原则串联在电路中，所以应将滑动变阻器的上方接线柱相连组成电路，根据电路图电压表与电阻R并联，如下图所示：\n[图]\n（2）①小明将$5\\,\\mathrm{\\Omega }$的电阻接入电路，闭合开关，发现电流表有示数，说明电路是通路，电压表无示数，说明无电流通过电压表，电路中的故障可能是电阻R短路；\n②在用$10\\,\\mathrm{\\Omega }$电阻替换$5\\,\\mathrm{\\Omega }$电阻后，由于$10\\,\\mathrm{\\Omega }$电阻两端的电压变大，所以应增大滑动变阻器接入电路中的电阻，减小电路中的电流，使电压表的示数达到$2.5\\,\\mathrm{V}$；\n③根据串联电路分压的知识，当电阻$R=25\\,\\mathrm{\\Omega }$时，滑动变阻器的阻值最大，由图象知，此时电路中的电流为$0.1\\,\\mathrm{A}$；由I=[图]得，$R_{\\text{总}}=$[图]$=$[图]$=60\\,\\mathrm{\\Omega }$，所以$R_{\\text{滑}}=R_{\\text{总}}R=60\\,\\mathrm{\\Omega }25\\,\\mathrm{\\Omega }=35\\,\\mathrm{\\Omega }$；\n④分析图丙图象，曲线上每点对应的电流和电阻的乘积都等于$2.5\\,\\mathrm{V}$，由此得出结论：电压一定时，导体中的电流与电阻成反比；\n（3）完成上述实验后，小明又利用上述部分器材重新设计了电路(增加了一个开关)如图丁所示，测量另一只小灯泡的额定功率，已知这只小灯泡正常工作的电流为I1，请完成实验步骤：\n①只闭合开关S1，移动滑动变阻器R2的滑片，使电流表示数为I1；此时电路总电阻$R_{\\text{总}}=RL+R2=$[图]；\n②只闭合开关S2，保持滑动变阻器滑片位置不变，读出电流表的示数为I2；此时滑动变阻器的阻值$R2=$[图]；\n③小灯泡额定功率的表达式$P_{\\text{额}}=I12RL=I12($[图]-[图])，或$P_{\\text{额}}=I1(U-$[图])，或$P_{\\text{额}}=UI1-$[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_ST/SYS201912050805114189253689_ST.001.png",
+      "local": "images/ba/bab16b9d62bb5a7d25ef0b5df6fa2d6d00a8a82f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_ST/SYS201912050805114189253689_ST.002.png",
+      "local": "images/48/48c4803a9896c477f45f62dcd8a798cd758d3717.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.001.png",
+      "local": "images/64/64c298a84095fc31305dbb26c54af5bc63c3188a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.002.png",
+      "local": "images/ae/ae7752524047a27abcdf995994f8b9826ecc32e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.003.png",
+      "local": "images/b2/b2afa31c26feb0dd864676efc9cef9dd10def025.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.004.png",
+      "local": "images/2e/2e601c99695d2d78b1c93d760e9b4246dc6af213.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.005.png",
+      "local": "images/f0/f031ef0b7e0c6c3afcd8305b09bb7ed5cbc069d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.006.png",
+      "local": "images/1e/1e90b19f122043d06e3597c7ae4b4d530c2844bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.007.png",
+      "local": "images/f0/f0f16fba0b3625dda0f0c9fcb267aa43ff4da39e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/05/08/234d530d/SYS201912050805114189253689_DA/SYS201912050805114189253689_DA.008.png",
+      "local": "images/78/78f3cdac4a1f9ee4af9235358f371d598d99c549.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_31055ea9cd09cf801dabd3257cf93a21",
+  "textHash": "0cdea917551738db5898",
+  "crawledAt": "2026-12-11T14:07:30.384Z"
+}

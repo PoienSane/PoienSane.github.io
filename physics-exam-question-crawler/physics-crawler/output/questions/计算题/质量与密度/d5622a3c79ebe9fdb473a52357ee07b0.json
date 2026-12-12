@@ -1,0 +1,73 @@
+{
+  "id": "d5622a3c79ebe9fdb473a52357ee07b0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69b43e5239.png\">如图，用弹簧秤称出空桶重$1\\,\\mathrm{N}$，用弹簧秤称出石块在空气中的重量为$7.5\\,\\mathrm{N}$，把石块全部浸没在水中时，溢水杯中溢出的水流入小桶．用弹簧秤称出小桶和水的总重量为$4\\,\\mathrm{N}$．求（g取$10\\,\\mathrm{N/kg}$）<br>（1）该小桶中水的体积？<br>（2）该石块的密度？</p>",
+  "options": [],
+  "answer": "<em></em>已知：$G_{0}=1\\,\\mathrm{N}$ $G_{\\text{总}}=4\\,\\mathrm{N}$ $\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ $G_{\\text{石}}=7.5\\,\\mathrm{N}$ $g=10\\,\\mathrm{N/kg}$<br>求：<br>（1）$V_{\\text{溢}}=$？<br>（2）$\\rho _{\\text{石}}=$？<br>解：<br>（1）小桶中的水重$G_{\\text{水}}=G_{\\text{总}}-G_{0}=4\\,\\mathrm{N}-1\\,\\mathrm{N}=3\\,\\mathrm{N}$<br>∵$G=mg$<br>∴小桶中水的质量：<br>$m_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208195.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249793.png\">$=0.3\\,\\mathrm{kg}$<br>∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">，<br>∴小桶中水的体积：<br>$V_{\\text{溢水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19293.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/289898.png\">$=3\\times 10^{-4\\,\\mathrm{m}3}$；<br>（2）∵$G=mg$<br>∴石头的质量：<br>$m_{\\text{石}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/301431.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/335826.png\">$=0.75\\,\\mathrm{kg}$<br>石头的体积为$V_{\\text{石}}=V_{\\text{溢水}}=3\\times 10^{-4\\,\\mathrm{m}3}$；<br>∴石头的密度为$\\rho _{\\text{石}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/172248.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/515019.png\">$=2.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：<br>（1）小桶中水的体积为$3\\times 10^{-4\\,\\mathrm{m}3}$；<br>（2）石头的密度为$2.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>分析：（1）已知桶重和桶与水的总重，两者之差是桶中水的重；求出水重，可以得到水的质量；又知道水的密度，利用公式V=<img src=\"https://thumb.zyjl.cn/pic5/latex/44965.png\">得到桶中水的体积；<br>（2）已知石块的重力，可以得到其质量；排开水的体积等于石头的体积，已知石头的质量和体积，利用公式$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">得到石头的密度．<br>点评：此题考查的是阿基米德原理的验证过程，也为我们提供了已知利用弹簧测力计和水测量固体密度的方法，综合性较强，需要熟练掌握密度、浮力的有关规律或计算公式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，用弹簧秤称出空桶重$1\\,\\mathrm{N}$，用弹簧秤称出石块在空气中的重量为$7.5\\,\\mathrm{N}$，把石块全部浸没在水中时，溢水杯中溢出的水流入小桶．用弹簧秤称出小桶和水的总重量为$4\\,\\mathrm{N}$．求（g取$10\\,\\mathrm{N/kg}$）\n（1）该小桶中水的体积？\n（2）该石块的密度？",
+  "answerText": "已知：$G_{0}=1\\,\\mathrm{N}$ $G_{\\text{总}}=4\\,\\mathrm{N}$ $\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ $G_{\\text{石}}=7.5\\,\\mathrm{N}$ $g=10\\,\\mathrm{N/kg}$\n求：\n（1）$V_{\\text{溢}}=$？\n（2）$\\rho _{\\text{石}}=$？\n解：\n（1）小桶中的水重$G_{\\text{水}}=G_{\\text{总}}-G_{0}=4\\,\\mathrm{N}-1\\,\\mathrm{N}=3\\,\\mathrm{N}$\n∵$G=mg$\n∴小桶中水的质量：\n$m_{\\text{水}}=$[图]$=$[图]$=0.3\\,\\mathrm{kg}$\n∵$\\rho =$[图]，\n∴小桶中水的体积：\n$V_{\\text{溢水}}=$[图]$=$[图]$=3\\times 10^{-4\\,\\mathrm{m}3}$；\n（2）∵$G=mg$\n∴石头的质量：\n$m_{\\text{石}}=$[图]$=$[图]$=0.75\\,\\mathrm{kg}$\n石头的体积为$V_{\\text{石}}=V_{\\text{溢水}}=3\\times 10^{-4\\,\\mathrm{m}3}$；\n∴石头的密度为$\\rho _{\\text{石}}=$[图]$=$[图]$=2.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：\n（1）小桶中水的体积为$3\\times 10^{-4\\,\\mathrm{m}3}$；\n（2）石头的密度为$2.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n分析：（1）已知桶重和桶与水的总重，两者之差是桶中水的重；求出水重，可以得到水的质量；又知道水的密度，利用公式V=[图]得到桶中水的体积；\n（2）已知石块的重力，可以得到其质量；排开水的体积等于石头的体积，已知石头的质量和体积，利用公式$\\rho =$[图]得到石头的密度．\n点评：此题考查的是阿基米德原理的验证过程，也为我们提供了已知利用弹簧测力计和水测量固体密度的方法，综合性较强，需要熟练掌握密度、浮力的有关规律或计算公式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69b43e5239.png",
+      "local": "images/ad/ad2ffd1633d01cb2ae117624c9a74d691457dc5b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208195.png",
+      "local": "images/17/172b43a4d3e72122d3398ac278a98e3230c6afb7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249793.png",
+      "local": "images/f7/f717d77c9103ffe85e761fd22024cda9a9e6d3a4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19293.png",
+      "local": "images/7a/7a4470761000f1d26eeedaf31ef8321e61705003.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/289898.png",
+      "local": "images/66/6659544548153cfff34df84e78f6b8d137c7d4e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/301431.png",
+      "local": "images/2b/2bdcf98a7b570e887a6d4c8ecc65fb1bb5760009.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/335826.png",
+      "local": "images/dc/dce5c769ee0ef64a9e1e755df6d9bf295f7dbc95.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/172248.png",
+      "local": "images/0a/0acf83291f5efc446c0aa0b26117531c6f1e583b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515019.png",
+      "local": "images/d1/d107335ae84590c84eb257e398927703b969ed6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/44965.png",
+      "local": "images/f0/f02fe2886a5b46d1b18518406bfd8c0ce1b1ee19.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d5622a3c79ebe9fdb473a52357ee07b0",
+  "textHash": "f2504bb9ff9323dc6e8e",
+  "crawledAt": "2026-12-12T09:27:59.442Z"
+}

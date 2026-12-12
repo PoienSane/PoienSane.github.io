@@ -1,0 +1,65 @@
+{
+  "id": "d8e0c558938f9a19e7371f4e0d7f482e",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>取一支$10\\,\\mathrm{cm}$长的圆柱形蜡烛，竖立在水平桌面中间，蜡烛对桌面的压强是Pa ， 若在蜡烛下端缠绕一段铅丝，竖立放在水中静止时恰好有 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_ST/SYS201708151032026466514603_ST.001.png\" width=\"16\" height=\"32\" class=\"math-img\"> 体积露出水面（容器中的水足够深）．点燃蜡烛让它燃烧，当燃烧到蜡烛上端恰好与水面相平时，蜡烛剩下的长度是cm（铅丝的体积忽略不计，蜡烛的密度为$0.8\\times 103\\,\\mathrm{kg/m}3$ ， 水的密度为$1.0\\times 103\\,\\mathrm{kg/m}3$）．</p>",
+  "options": [],
+  "answer": "800；5",
+  "analysis": "【解析】解：（1）因为蜡烛是圆柱形，蜡烛对桌面的压强P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.002.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.003.png\" width=\"20\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.004.png\" width=\"25\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.005.png\" width=\"31\" height=\"32\" class=\"math-img\"> $=\\rho gh=0.8\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}=800\\,\\mathrm{Pa}$，（2）$F_{\\text{浮}}=G$蜡+G铅丝 ， 设未燃烧时蜡烛的长度为h，燃烧至与水面相平时蜡烛的长度为h′，蜡烛的体积$V=sh$，未燃烧时$\\rho _{\\text{水}}gV$排$=\\rho$蜡gV蜡+G铅丝 ， $\\rho _{\\text{水}}\\,\\mathrm{g}$（ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.006.png\" width=\"16\" height=\"32\" class=\"math-img\"> sh）$=\\rho$蜡g（sh）+G铅丝…①，燃烧相平时，$\\rho _{\\text{水}}\\,\\mathrm{g}$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.007.png\" width=\"29\" height=\"26\" class=\"math-img\"> $=\\rho$蜡g <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.008.png\" width=\"29\" height=\"26\" class=\"math-img\"> +G铅丝 ， $\\rho _{\\text{水}}\\,\\mathrm{g}$（sh′）$=\\rho$蜡g（sh′）+G铅丝…②由①﹣②$\\rho _{\\text{水}}\\,\\mathrm{g}$（ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.006.png\" width=\"16\" height=\"32\" class=\"math-img\"> sh）﹣$\\rho _{\\text{水}}\\,\\mathrm{g}$（sh′）$=\\rho$蜡g（sh）﹣$\\rho$蜡g（sh′），即$\\rho$水 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.006.png\" width=\"16\" height=\"32\" class=\"math-img\"> h﹣$\\rho _{\\text{水}}\\,\\mathrm{h}$′$=\\rho$蜡h﹣$\\rho$蜡h′…③，将$h=10\\,\\mathrm{cm}=0.1\\,\\mathrm{m}$，$\\rho$蜡$=0.8\\times 103\\,\\mathrm{kg/m}3$ ， 代入③解得h′$=5\\,\\mathrm{cm}=0.05\\,\\mathrm{m}$． 所以答案是：800；5．<br>【考点精析】掌握压强的大小及其计算和阿基米德原理是解答本题的根本，需要知道压强的计算公式及单位：公式：p $=F/s$ ,p表示压强，F表示压力，S表示受力面积压力的单位是 N，面积的单位是 m2, 压强的单位是 $N/m2$,叫做帕斯卡，记作Pa ．$1\\,\\mathrm{Pa}=1\\,\\mathrm{N/m}2$．(帕斯卡单位很小，一粒平放的西瓜子对水平面的压强大约为$20\\,\\mathrm{Pa}$）；阿基米德原理：浸在液体中的物体受到向上的浮力，浮力的大小等于物体排开的液体所受的重力．这个规律叫做阿基米德原理，即 $F_{\\text{浮}}=$ G排 $=\\rho _{\\text{液}}gv$排．</p>",
+  "answerIsImage": false,
+  "stemText": "取一支$10\\,\\mathrm{cm}$长的圆柱形蜡烛，竖立在水平桌面中间，蜡烛对桌面的压强是Pa ， 若在蜡烛下端缠绕一段铅丝，竖立放在水中静止时恰好有 [图] 体积露出水面（容器中的水足够深）．点燃蜡烛让它燃烧，当燃烧到蜡烛上端恰好与水面相平时，蜡烛剩下的长度是cm（铅丝的体积忽略不计，蜡烛的密度为$0.8\\times 103\\,\\mathrm{kg/m}3$ ， 水的密度为$1.0\\times 103\\,\\mathrm{kg/m}3$）．",
+  "answerText": "800；5 【解析】解：（1）因为蜡烛是圆柱形，蜡烛对桌面的压强P= [图] $=$ [图] $=$ [图] $=$ [图] $=$ [图] $=\\rho gh=0.8\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}=800\\,\\mathrm{Pa}$，（2）$F_{\\text{浮}}=G$蜡+G铅丝 ， 设未燃烧时蜡烛的长度为h，燃烧至与水面相平时蜡烛的长度为h′，蜡烛的体积$V=sh$，未燃烧时$\\rho _{\\text{水}}gV$排$=\\rho$蜡gV蜡+G铅丝 ， $\\rho _{\\text{水}}\\,\\mathrm{g}$（ [图] sh）$=\\rho$蜡g（sh）+G铅丝…①，燃烧相平时，$\\rho _{\\text{水}}\\,\\mathrm{g}$ [图] $=\\rho$蜡g [图] +G铅丝 ， $\\rho _{\\text{水}}\\,\\mathrm{g}$（sh′）$=\\rho$蜡g（sh′）+G铅丝…②由①﹣②$\\rho _{\\text{水}}\\,\\mathrm{g}$（ [图] sh）﹣$\\rho _{\\text{水}}\\,\\mathrm{g}$（sh′）$=\\rho$蜡g（sh）﹣$\\rho$蜡g（sh′），即$\\rho$水 [图] h﹣$\\rho _{\\text{水}}\\,\\mathrm{h}$′$=\\rho$蜡h﹣$\\rho$蜡h′…③，将$h=10\\,\\mathrm{cm}=0.1\\,\\mathrm{m}$，$\\rho$蜡$=0.8\\times 103\\,\\mathrm{kg/m}3$ ， 代入③解得h′$=5\\,\\mathrm{cm}=0.05\\,\\mathrm{m}$． 所以答案是：800；5．\n【考点精析】掌握压强的大小及其计算和阿基米德原理是解答本题的根本，需要知道压强的计算公式及单位：公式：p $=F/s$ ,p表示压强，F表示压力，S表示受力面积压力的单位是 N，面积的单位是 m2, 压强的单位是 $N/m2$,叫做帕斯卡，记作Pa ．$1\\,\\mathrm{Pa}=1\\,\\mathrm{N/m}2$．(帕斯卡单位很小，一粒平放的西瓜子对水平面的压强大约为$20\\,\\mathrm{Pa}$）；阿基米德原理：浸在液体中的物体受到向上的浮力，浮力的大小等于物体排开的液体所受的重力．这个规律叫做阿基米德原理，即 $F_{\\text{浮}}=$ G排 $=\\rho _{\\text{液}}gv$排．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_ST/SYS201708151032026466514603_ST.001.png",
+      "local": "images/49/498ea28901e5eae67b214fd6bef312081e51bd77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.001.png",
+      "local": "images/48/4888d74aa951e50c73c6d6690e0431596ef66386.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.002.png",
+      "local": "images/73/734b45ccab44b10c2c6ff60aef2ccacccdd91681.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.003.png",
+      "local": "images/ed/ed030772d6d84ce60974b3a9950d01728f5de1d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.004.png",
+      "local": "images/01/0183dfcd4b914f0e356f675798f2eaf3de0110f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.005.png",
+      "local": "images/1f/1f5ab7b156ec9e15a1f01263e7a721229c16773b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.006.png",
+      "local": "images/76/763e022d0eec033cf005a7eb55ab02d8fb8347a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.007.png",
+      "local": "images/1a/1a391705b6dff50899940bd067fb1436f3dedabd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032026466514603_DA/SYS201708151032026466514603_DA.008.png",
+      "local": "images/20/207ad1deeda60f17e9cb5635ff9b0be587ac8633.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d8e0c558938f9a19e7371f4e0d7f482e",
+  "textHash": "5b6d1614ccce18b9f186",
+  "crawledAt": "2026-12-12T09:51:33.985Z"
+}

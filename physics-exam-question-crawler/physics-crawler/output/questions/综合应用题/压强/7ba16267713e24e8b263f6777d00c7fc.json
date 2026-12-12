@@ -1,0 +1,53 @@
+{
+  "id": "7ba16267713e24e8b263f6777d00c7fc",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第15章 电功和电热》2010年单元测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "下面是HG2003型家用蒸汽电熨斗示意图和其铭牌．使用时水箱中的水滴入被加热的底板气室迅速汽化产生向下的蒸汽．（g取$10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>额定电压</td><td>220v</td><td>功能</td><td>汽熨、干熨</td></tr><tr><td>额定频率</td><td>$50\\,\\mathrm{H}_{Z}$</td><td>蒸汽方式</td><td>滴下式</td></tr><tr><td>额定功率</td><td>1000w</td><td>质量</td><td>$1.3\\,\\mathrm{kg}$</td></tr><tr><td>底板面积</td><td>$160\\,\\mathrm{cm^{2}}$</td><td>放置方式</td><td>自立式</td></tr></tbody></table>（1）某师傅在使用电熨斗干熨衣服时，用了$19\\,\\mathrm{N}$向下的力压熨斗，在此过程中，衣服受到的压强是多大？<br>（2）用电熨斗汽熨时先预热，使金属底板的温度从$20^\\circ\\mathrm{C}$升高到$220^\\circ\\mathrm{C}$，此时，温控开关会自动切断．已知底板的质量为$1\\,\\mathrm{kg}$，铁的比热容为$0.46\\times 10^{3}\\,\\mathrm{J}/$．问蒸汽电熨斗预热时底板吸收多少热量？<br>（3）汽熨时，水滴入汽室，由于水升温汽化带走热量，当底板温度降到$190^\\circ\\mathrm{C}$时，温控开关自动闭合；当加热到$220^\\circ\\mathrm{C}$时又断开，如此反复．若蒸汽电熨斗大体按照图所示的程序工作，$10\\,\\mathrm{min}$熨一件衣服共消耗多少电能？<br> <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_ST/images0.png\"><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）计算衣服受到的压强压强，已知受力面积和压力，利用压强的计算公式p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/0.png\">计算即可；<br>（2）计算蒸汽电熨斗预热时底板吸收的热量Q，已知初温和末温、比热容、底板的质量，可以利用热量的计算公式$Q=cm\\Delta t$计算；<br>（3）要计算消耗的电能，已知电熨斗的额定功率、通电时间，利用电功的计算公式$W=pt$计算．<br><em>解答：</em>解：（1）$m=1.3\\,\\mathrm{kg}$，$F=19\\,\\mathrm{N}$，$S=160\\,\\mathrm{cm^{2}}=1.6\\times 10^{-2}\\,\\mathrm{m^{2}}$；<br>电熨斗熨衣服时，对衣服的压力为$F_{1}=G+F=mg+F=1.3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}+19\\,\\mathrm{N}=32\\,\\mathrm{N}$；<br>则衣服受到的压强 p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/2.png\">$=2000\\,\\mathrm{Pa}$．<br>（2）$m_{1}=1\\,\\mathrm{kg}$，$c=0.46\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）<br>则$Q_{\\text{吸}}=cm_{1}$（$t-t_{}$）$=0.46\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$220^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=9.2\\times 10^{4}\\,\\mathrm{J}$．<br>（3）由于$P=1000\\,\\mathrm{W}$，t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/3.png\">$=450\\,\\mathrm{s}$．所以$W=Pt=1000\\,\\mathrm{W}\\times 450\\,\\mathrm{s}=4.5\\times 10^{5}\\,\\mathrm{J}$．<br>答：（1）衣服受到的压强是$2000\\,\\mathrm{Pa}$；<br>（2）蒸汽电熨斗预热时底板吸收$9.2\\times 10^{4}\\,\\mathrm{J}$热量；<br>（3）$10\\,\\mathrm{min}$熨一件衣服共消耗$4.5\\times 10^{5}\\,\\mathrm{J}$电能．<br><em>点评：</em>本题是一道信息题，解决此类问题的关键是善于从题目中找到有用的信息，结合相应的计算公式计算．算过程注意面积单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "下面是HG2003型家用蒸汽电熨斗示意图和其铭牌．使用时水箱中的水滴入被加热的底板气室迅速汽化产生向下的蒸汽．（g取$10\\,\\mathrm{N/kg}$）\n额定电压 | 220v | 功能 | 汽熨、干熨 | \n额定频率 | $50\\,\\mathrm{H}_{Z}$ | 蒸汽方式 | 滴下式 | \n额定功率 | 1000w | 质量 | $1.3\\,\\mathrm{kg}$ | \n底板面积 | $160\\,\\mathrm{cm^{2}}$ | 放置方式 | 自立式 | \n（1）某师傅在使用电熨斗干熨衣服时，用了$19\\,\\mathrm{N}$向下的力压熨斗，在此过程中，衣服受到的压强是多大？\n（2）用电熨斗汽熨时先预热，使金属底板的温度从$20^\\circ\\mathrm{C}$升高到$220^\\circ\\mathrm{C}$，此时，温控开关会自动切断．已知底板的质量为$1\\,\\mathrm{kg}$，铁的比热容为$0.46\\times 10^{3}\\,\\mathrm{J}/$．问蒸汽电熨斗预热时底板吸收多少热量？\n（3）汽熨时，水滴入汽室，由于水升温汽化带走热量，当底板温度降到$190^\\circ\\mathrm{C}$时，温控开关自动闭合；当加热到$220^\\circ\\mathrm{C}$时又断开，如此反复．若蒸汽电熨斗大体按照图所示的程序工作，$10\\,\\mathrm{min}$熨一件衣服共消耗多少电能？\n [图]\n[图]",
+  "answerText": "分析：（1）计算衣服受到的压强压强，已知受力面积和压力，利用压强的计算公式p=[图]计算即可；\n（2）计算蒸汽电熨斗预热时底板吸收的热量Q，已知初温和末温、比热容、底板的质量，可以利用热量的计算公式$Q=cm\\Delta t$计算；\n（3）要计算消耗的电能，已知电熨斗的额定功率、通电时间，利用电功的计算公式$W=pt$计算．\n解答：解：（1）$m=1.3\\,\\mathrm{kg}$，$F=19\\,\\mathrm{N}$，$S=160\\,\\mathrm{cm^{2}}=1.6\\times 10^{-2}\\,\\mathrm{m^{2}}$；\n电熨斗熨衣服时，对衣服的压力为$F_{1}=G+F=mg+F=1.3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}+19\\,\\mathrm{N}=32\\,\\mathrm{N}$；\n则衣服受到的压强 p=[图]$=$[图]$=2000\\,\\mathrm{Pa}$．\n（2）$m_{1}=1\\,\\mathrm{kg}$，$c=0.46\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）\n则$Q_{\\text{吸}}=cm_{1}$（$t-t_{}$）$=0.46\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$220^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=9.2\\times 10^{4}\\,\\mathrm{J}$．\n（3）由于$P=1000\\,\\mathrm{W}$，t=[图]$=450\\,\\mathrm{s}$．所以$W=Pt=1000\\,\\mathrm{W}\\times 450\\,\\mathrm{s}=4.5\\times 10^{5}\\,\\mathrm{J}$．\n答：（1）衣服受到的压强是$2000\\,\\mathrm{Pa}$；\n（2）蒸汽电熨斗预热时底板吸收$9.2\\times 10^{4}\\,\\mathrm{J}$热量；\n（3）$10\\,\\mathrm{min}$熨一件衣服共消耗$4.5\\times 10^{5}\\,\\mathrm{J}$电能．\n点评：本题是一道信息题，解决此类问题的关键是善于从题目中找到有用的信息，结合相应的计算公式计算．算过程注意面积单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_ST/images0.png",
+      "local": "images/74/742d77d3276ccb51abe8a0dbc8667106223c4b5f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_ST/images1.png",
+      "local": "images/4e/4e1253c8334f75cbdd99a6d49756c6bae00a48b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/0.png",
+      "local": "images/be/be95e4feccc8841957909a7f84163835a063ea19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/1.png",
+      "local": "images/ae/aee47aa1b8a45128c782e6de645fad9a2f18df31.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/2.png",
+      "local": "images/d2/d27b15544c381dc80b67dac3000537e1dba85614.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466028_DA/3.png",
+      "local": "images/1d/1d89a4c63a8c9996d578b83698fe2b826f87faa0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7ba16267713e24e8b263f6777d00c7fc",
+  "textHash": "245c19448bb1a317cbbb",
+  "crawledAt": "2026-12-12T09:36:23.588Z"
+}

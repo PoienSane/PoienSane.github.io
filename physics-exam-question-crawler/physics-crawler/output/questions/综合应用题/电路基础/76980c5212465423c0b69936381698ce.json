@@ -1,0 +1,69 @@
+{
+  "id": "76980c5212465423c0b69936381698ce",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年实验中学八年级（下）期中物理质量检测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示，小灯泡L标有“$6\\,\\mathrm{V}$、$6\\,\\mathrm{W}$”字样，$R_{1}=3\\,\\mathrm{\\Omega }$．当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，电流表示数为$1.6\\,\\mathrm{A}$，这时小灯泡L正常发光．求：<br>（1）电源电压U．<br>（2）电阻$\\mathrm{R_{2}}$的阻值．<br>（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开时，小灯泡L消耗的功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>三个开关处于不同的状态，会影响电路的连接方式，准确分析电路的连接是关键，另外熟练运用欧姆定律知识和电功率知识也至关重要；将以上知识灵活运用、融会贯通，便可解决此题．<br><em>解答：</em>解：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，电路变为$\\mathrm{R_{2}}$与L并联，$\\mathrm{R_{1}}$发生短路；<br>此时灯泡正常发光，所以电源电压即为灯泡的额定电压：$U=U_{\\text{额}}=6\\,\\mathrm{V}$；<br>（2）灯泡中的电流：$I_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/1.png\">$=1\\,\\mathrm{A}$；<br>$\\mathrm{R_{2}}$中电流：$I_{2}=I-I_{\\text{额}}=1.6\\,\\mathrm{A}-1\\,\\mathrm{A}=0.6\\,\\mathrm{A}$；<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/3.png\">$=10\\,\\mathrm{\\Omega }$；<br>（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开时，电路变为$\\mathrm{R_{1}}$与L串联；<br>$R_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/5.png\">$=6\\,\\mathrm{\\Omega }$；<br>电路总电阻为：$R=R_{1}+R_{\\text{灯}}=3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }=9\\,\\mathrm{\\Omega }$；<br>电路的电流为：$I_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/7.png\">A；<br>灯泡的实际功率为：$P_{\\text{实}}=I_{\\text{实}}^{2}R_{\\text{灯}}=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/8.png\">A）$^{2}\\times 6\\,\\mathrm{\\Omega }=2.7\\,\\mathrm{W}$；<br>答：（1）电源电压U为$6\\,\\mathrm{V}$．<br>（2）电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$．<br>（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开时，小灯泡L消耗的功率为$2.7\\,\\mathrm{W}$．<br><em>点评：</em>此题考查了对电路的分析能力，对用电器发生短路要有准确的判断；还考查了电功率以及欧姆定律的综合应用；灵活运用以上知识就可顺利解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，小灯泡L标有“$6\\,\\mathrm{V}$、$6\\,\\mathrm{W}$”字样，$R_{1}=3\\,\\mathrm{\\Omega }$．当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，电流表示数为$1.6\\,\\mathrm{A}$，这时小灯泡L正常发光．求：\n（1）电源电压U．\n（2）电阻$\\mathrm{R_{2}}$的阻值．\n（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开时，小灯泡L消耗的功率．\n[图]",
+  "answerText": "分析：三个开关处于不同的状态，会影响电路的连接方式，准确分析电路的连接是关键，另外熟练运用欧姆定律知识和电功率知识也至关重要；将以上知识灵活运用、融会贯通，便可解决此题．\n解答：解：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，电路变为$\\mathrm{R_{2}}$与L并联，$\\mathrm{R_{1}}$发生短路；\n此时灯泡正常发光，所以电源电压即为灯泡的额定电压：$U=U_{\\text{额}}=6\\,\\mathrm{V}$；\n（2）灯泡中的电流：$I_{\\text{额}}=$[图]$=$[图]$=1\\,\\mathrm{A}$；\n$\\mathrm{R_{2}}$中电流：$I_{2}=I-I_{\\text{额}}=1.6\\,\\mathrm{A}-1\\,\\mathrm{A}=0.6\\,\\mathrm{A}$；\n$R_{2}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开时，电路变为$\\mathrm{R_{1}}$与L串联；\n$R_{\\text{灯}}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n电路总电阻为：$R=R_{1}+R_{\\text{灯}}=3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }=9\\,\\mathrm{\\Omega }$；\n电路的电流为：$I_{\\text{实}}=$[图]$=$[图]A；\n灯泡的实际功率为：$P_{\\text{实}}=I_{\\text{实}}^{2}R_{\\text{灯}}=$（[图]A）$^{2}\\times 6\\,\\mathrm{\\Omega }=2.7\\,\\mathrm{W}$；\n答：（1）电源电压U为$6\\,\\mathrm{V}$．\n（2）电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$．\n（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开时，小灯泡L消耗的功率为$2.7\\,\\mathrm{W}$．\n点评：此题考查了对电路的分析能力，对用电器发生短路要有准确的判断；还考查了电功率以及欧姆定律的综合应用；灵活运用以上知识就可顺利解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_ST/images0.png",
+      "local": "images/e1/e13a26e11d3bddc15e9fc4cd7fb5d8f986ded384.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/0.png",
+      "local": "images/af/af081e2364fcb6caf469509202f20cae18fe30b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/1.png",
+      "local": "images/5e/5ed399de1ed26c9f035f1d4c050648070c8839a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/2.png",
+      "local": "images/c3/c36932c31ed9654e3f46528340d6a022a0d98eeb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/3.png",
+      "local": "images/76/76e8a0c7673bd13c8dec715466f5a02e1c788db1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/4.png",
+      "local": "images/16/161ed18ea23261065e8d57c57e20234bee5988ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/5.png",
+      "local": "images/d1/d136665f3f47a0285aed9ff0fc0a53672e0aaab7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/6.png",
+      "local": "images/29/29ae61986cf8614518362800fbd9994fa81dab13.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/7.png",
+      "local": "images/ca/cae3b2bdafca3e469c5e8ee988745e284da2b5ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788025_DA/8.png",
+      "local": "images/85/85c8162791fc95274676c096960af0eebfea8b70.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_76980c5212465423c0b69936381698ce",
+  "textHash": "1b60e4ce9ad782b11698",
+  "crawledAt": "2026-12-12T09:01:33.963Z"
+}

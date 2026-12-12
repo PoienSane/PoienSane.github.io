@@ -1,0 +1,33 @@
+{
+  "id": "5ba05ca001f8bfad667d1def8dd12cb7",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/65/ecaaae46.png\">如图所示，电键闭合时，电流表示数为0.3安，电压表示数为4.5伏，当电键断开时，电流表示数为0安，电压表示数为4.5伏．导体电阻为15欧．",
+  "options": [],
+  "answer": "<b>分析</b> 根据欧姆定律I=$\\frac{U}{R}$，求出电阻，分析电压表测量对像，根据电压表电阻大的特点进行解题．</p><p><b>解答</b> 解：由题可知，当电键闭合时，电压表测电源电压$U=4.5\\,\\mathrm{V}$，电流表测电路电流I；<br>由图可知，当电键断开时，电压表还是测电源电压，故示数为$4.5\\,\\mathrm{V}$，此时电压表与电流表串联在电路中，由于电压表的电阻特大，根据I=$\\frac{U}{R}$可知，电路中的电流即电流表的示数几乎为零，导体电阻R=$\\frac{U}{I}=\\frac{4.5V}{0.3A}=15\\,\\mathrm{\\Omega }$；<br>故答案为：0； 4.5；15．</p><p><b>点评</b> 本题考查的是欧姆定律的运用，要理解电压表电阻大的特点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示，电键闭合时，电流表示数为0.3安，电压表示数为4.5伏，当电键断开时，电流表示数为0安，电压表示数为4.5伏．导体电阻为15欧．",
+  "answerText": "分析 根据欧姆定律I=$\\frac{U}{R}$，求出电阻，分析电压表测量对像，根据电压表电阻大的特点进行解题．\n解答 解：由题可知，当电键闭合时，电压表测电源电压$U=4.5\\,\\mathrm{V}$，电流表测电路电流I；\n由图可知，当电键断开时，电压表还是测电源电压，故示数为$4.5\\,\\mathrm{V}$，此时电压表与电流表串联在电路中，由于电压表的电阻特大，根据I=$\\frac{U}{R}$可知，电路中的电流即电流表的示数几乎为零，导体电阻R=$\\frac{U}{I}=\\frac{4.5V}{0.3A}=15\\,\\mathrm{\\Omega }$；\n故答案为：0； 4.5；15．\n点评 本题考查的是欧姆定律的运用，要理解电压表电阻大的特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/65/ecaaae46.png",
+      "local": "images/88/88982174241df319bfce2456a402eb89d2801a1b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5ba05ca001f8bfad667d1def8dd12cb7",
+  "textHash": "886e51a2615ed7f416bc",
+  "crawledAt": "2026-12-12T09:51:58.754Z"
+}

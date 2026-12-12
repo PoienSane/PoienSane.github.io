@@ -1,0 +1,45 @@
+{
+  "id": "5edc69747755120b984b1a27530a3b48",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528676b17705e.png\">如图所示，M为一块边长比为3：1的均匀矩形薄电阻合金片．若先将它按图（a）方连接在A、B之间，测得A、B间的电阻为R，然后将它按图（b）方式接在C、D之间，则C、D间的电阻值为________．</p>",
+  "options": [],
+  "answer": "9R",
+  "analysis": "分析：（1）影响电阻大小的因素是材料、长度、横截面积，另外还有温度，一般情况下不考虑温度的影响；<br>（2）电阻的材料称为电阻率$\\rho$，长度为L，横截面积为S，则导体的电阻R=<img src=\"https://thumb.zyjl.cn/pic5/latex/288077.png\">．<br>解答：（1）按图（a）方式接在A、B之间时，设电阻率为$\\rho$，长度为L，横截面积为S，则此时AB间电阻R=<img src=\"https://thumb.zyjl.cn/pic5/latex/288077.png\">；<br>（2）按图（b）方式接在C、D之间时，电阻率不变仍为$\\rho$，长度为$3\\,\\mathrm{L}$，横截面积为<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">S，则此时CD间电阻R′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/288078.png\">$=9\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/288077.png\">$=9R$．<br>故答案为：9R．<br>点评：本题考查影响电阻大小的因素材料、长度、横截面积，当这几个因素变化时，导体的电阻就会相应的变化．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，M为一块边长比为3：1的均匀矩形薄电阻合金片．若先将它按图（a）方连接在A、B之间，测得A、B间的电阻为R，然后将它按图（b）方式接在C、D之间，则C、D间的电阻值为________．",
+  "answerText": "9R 分析：（1）影响电阻大小的因素是材料、长度、横截面积，另外还有温度，一般情况下不考虑温度的影响；\n（2）电阻的材料称为电阻率$\\rho$，长度为L，横截面积为S，则导体的电阻R=[图]．\n解答：（1）按图（a）方式接在A、B之间时，设电阻率为$\\rho$，长度为L，横截面积为S，则此时AB间电阻R=[图]；\n（2）按图（b）方式接在C、D之间时，电阻率不变仍为$\\rho$，长度为$3\\,\\mathrm{L}$，横截面积为[图]S，则此时CD间电阻R′$=$[图]$=9\\times$[图]$=9R$．\n故答案为：9R．\n点评：本题考查影响电阻大小的因素材料、长度、横截面积，当这几个因素变化时，导体的电阻就会相应的变化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528676b17705e.png",
+      "local": "images/a5/a5cdfdfde8df929c0925fa2dcf680065be85848d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288077.png",
+      "local": "images/ef/efa2d62159aff51482652274c059bb0a8f26d6cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288078.png",
+      "local": "images/b8/b82eab900c441e0fc97f3a9c2e859cef27e677d1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5edc69747755120b984b1a27530a3b48",
+  "textHash": "d42f824741a7e304424b",
+  "crawledAt": "2026-12-12T09:50:35.793Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "641bdbe65b0cea5f286fdb1a245d9837",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>汽车以$15\\,\\mathrm{m/s}$的速度向对面的山崖驶去，在距山崖某处汽车鸣笛，$4\\,\\mathrm{s}$后司机听到了回声，求司机听到声音时汽车与山崖的距离．（$V_{\\text{声}}=340\\,\\mathrm{m/s}$）</p>",
+  "options": [],
+  "answer": "解：汽车行驶的速度$v_{1}=15\\,\\mathrm{m/s}$，<br>在$t=4\\,\\mathrm{s}$的时间内，汽车行驶的距离：<br>$s_{1}=v_{1}\\,\\mathrm{t}=15\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=60\\,\\mathrm{m}$，<br>声音传播的距离：<br>$s_{2}=v_{2}\\,\\mathrm{t}=340\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=1360\\,\\mathrm{m}$，<br>设司机鸣笛时汽车到山崖的距离为s，<br>则：$2\\,\\mathrm{s}=s_{1}+s_{2}$，<br>∴s=<img src=\"https://thumb.zyjl.cn/pic5/latex/203052.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/261606.png\">$=710\\,\\mathrm{m}$，<br>司机听到回声时，汽车到山崖的距离：<br>s′$=s-s_{1}=710\\,\\mathrm{m}-60\\,\\mathrm{m}=650\\,\\mathrm{m}$．<br>答：司机听到声音时汽车与山崖的距离为$650\\,\\mathrm{m}$．<br>分析：司机鸣笛后，声音传到山崖返回汽车时，汽车以$15\\,\\mathrm{m/s}$的速度已经前行了$4\\,\\mathrm{s}$，在这段时间内，声音和汽车行驶的路程之和是司机鸣笛时汽车到山崖距离的2倍，根据速度公式求出司机鸣笛时汽车到山崖的距离，减去汽车行驶的距离即可．<br>点评：本题考查了速度公式及回声测距离的应用，关键是弄清声音和汽车行驶的路程之和是按喇叭时汽车与山崖距离的2倍．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "汽车以$15\\,\\mathrm{m/s}$的速度向对面的山崖驶去，在距山崖某处汽车鸣笛，$4\\,\\mathrm{s}$后司机听到了回声，求司机听到声音时汽车与山崖的距离．（$V_{\\text{声}}=340\\,\\mathrm{m/s}$）",
+  "answerText": "解：汽车行驶的速度$v_{1}=15\\,\\mathrm{m/s}$，\n在$t=4\\,\\mathrm{s}$的时间内，汽车行驶的距离：\n$s_{1}=v_{1}\\,\\mathrm{t}=15\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=60\\,\\mathrm{m}$，\n声音传播的距离：\n$s_{2}=v_{2}\\,\\mathrm{t}=340\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=1360\\,\\mathrm{m}$，\n设司机鸣笛时汽车到山崖的距离为s，\n则：$2\\,\\mathrm{s}=s_{1}+s_{2}$，\n∴s=[图]$=$[图]$=710\\,\\mathrm{m}$，\n司机听到回声时，汽车到山崖的距离：\ns′$=s-s_{1}=710\\,\\mathrm{m}-60\\,\\mathrm{m}=650\\,\\mathrm{m}$．\n答：司机听到声音时汽车与山崖的距离为$650\\,\\mathrm{m}$．\n分析：司机鸣笛后，声音传到山崖返回汽车时，汽车以$15\\,\\mathrm{m/s}$的速度已经前行了$4\\,\\mathrm{s}$，在这段时间内，声音和汽车行驶的路程之和是司机鸣笛时汽车到山崖距离的2倍，根据速度公式求出司机鸣笛时汽车到山崖的距离，减去汽车行驶的距离即可．\n点评：本题考查了速度公式及回声测距离的应用，关键是弄清声音和汽车行驶的路程之和是按喇叭时汽车与山崖距离的2倍．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203052.png",
+      "local": "images/94/94159587d05cbe71fc7d8b48ae7bc8cd4942ab3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/261606.png",
+      "local": "images/d4/d4e60f0b76ba7e4c8cbc7b81b9e655b479232a20.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_641bdbe65b0cea5f286fdb1a245d9837",
+  "textHash": "1f10d63805b2a68e536e",
+  "crawledAt": "2026-12-12T09:48:34.668Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "b4f46e9a57afe80eed43c0d408df366f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201610/197/1598bc5b.png\">如图所示，$R=12\\,\\mathrm{\\Omega }$，小灯泡L的电阻为$6\\,\\mathrm{\\Omega }$，接通开关S后，电流表的示数为$3\\,\\mathrm{A}$．求：<br>（1）电路的总电阻是多少？<br>（2）加在灯泡L两端的电压是多少？<br>（3）通电1分钟，电阻R产生多少热量？<br>（4）通电1小时灯泡消耗多少度电？",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，R与L并联，电流表测干路电流．<br>（1）根据电阻的并联求出电路中的总电阻；<br>（2）根据欧姆定律求出电源的电压即为灯泡L两端的电压；<br>（3）根据$Q=W=\\frac{{U}^{2}}{R}$t求出通电$1\\,\\mathrm{min}$电阻R产生的热量；<br>（4）根据$P=UI=\\frac{{U}^{2}}{R}$求出小灯泡的大功率，利用$W=Pt$求出通电1小时灯泡消耗的电能．</p><p><b>解答</b> 解：由电路图可知，R与L并联，电流表测干路电流．<br>（1）并联电路中总电阻的倒数等于各分电阻倒数之和，<br>所以，电路的总电阻：<br>$R_{\\text{总}}=\\frac{R{R}_{L}}{R+{R}_{L}}=\\frac{12Ω×6Ω}{12Ω+6Ω}=4\\,\\mathrm{\\Omega }$；<br>（2）并联电路中各支路两端的电压相等，<br>所以，由I=$\\frac{U}{R}$可得，加在灯泡L两端的电压：<br>$U_{L}=U_{R}=U=IR_{\\text{总}}=3\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；<br>（3）通电1分钟，电阻R产生的热量：<br>$Q_{R}=I_{R}^{2}Rt=\\frac{{{U}_{R}}^{2}}{R}$t=$\\frac{（12V）^{2}}{12Ω}\\times 60\\,\\mathrm{s}=720\\,\\mathrm{J}$；<br>（4）灯泡的大功率：<br>$P_{L}=U_{L}I_{L}=\\frac{{{U}_{L}}^{2}}{{R}_{L}}=\\frac{（12V）^{2}}{6Ω}=24\\,\\mathrm{W}=0.024\\,\\mathrm{kW}$，<br>由P=$\\frac{W}{t}$可得，通电1小时灯泡消耗的电能：<br>$W_{L}=P_{L}\\,\\mathrm{t}=0.024\\,\\mathrm{kW}\\times 1\\,\\mathrm{h}=0.024\\,\\mathrm{kW}$•$h=0.024$度．<br>答：（1）电路的总电阻是$4\\,\\mathrm{\\Omega }$；<br>（2）加在灯泡L两端的电压是$12\\,\\mathrm{V}$；<br>（3）通电1分钟，电阻R产生$720\\,\\mathrm{J}$的热量；<br>（4）通电1小时灯泡消耗0.024度电．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律、焦耳定律、电功率公式的灵活应用，是一道较为简单的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]如图所示，$R=12\\,\\mathrm{\\Omega }$，小灯泡L的电阻为$6\\,\\mathrm{\\Omega }$，接通开关S后，电流表的示数为$3\\,\\mathrm{A}$．求：\n（1）电路的总电阻是多少？\n（2）加在灯泡L两端的电压是多少？\n（3）通电1分钟，电阻R产生多少热量？\n（4）通电1小时灯泡消耗多少度电？",
+  "answerText": "分析 由电路图可知，R与L并联，电流表测干路电流．\n（1）根据电阻的并联求出电路中的总电阻；\n（2）根据欧姆定律求出电源的电压即为灯泡L两端的电压；\n（3）根据$Q=W=\\frac{{U}^{2}}{R}$t求出通电$1\\,\\mathrm{min}$电阻R产生的热量；\n（4）根据$P=UI=\\frac{{U}^{2}}{R}$求出小灯泡的大功率，利用$W=Pt$求出通电1小时灯泡消耗的电能．\n解答 解：由电路图可知，R与L并联，电流表测干路电流．\n（1）并联电路中总电阻的倒数等于各分电阻倒数之和，\n所以，电路的总电阻：\n$R_{\\text{总}}=\\frac{R{R}_{L}}{R+{R}_{L}}=\\frac{12Ω×6Ω}{12Ω+6Ω}=4\\,\\mathrm{\\Omega }$；\n（2）并联电路中各支路两端的电压相等，\n所以，由I=$\\frac{U}{R}$可得，加在灯泡L两端的电压：\n$U_{L}=U_{R}=U=IR_{\\text{总}}=3\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；\n（3）通电1分钟，电阻R产生的热量：\n$Q_{R}=I_{R}^{2}Rt=\\frac{{{U}_{R}}^{2}}{R}$t=$\\frac{（12V）^{2}}{12Ω}\\times 60\\,\\mathrm{s}=720\\,\\mathrm{J}$；\n（4）灯泡的大功率：\n$P_{L}=U_{L}I_{L}=\\frac{{{U}_{L}}^{2}}{{R}_{L}}=\\frac{（12V）^{2}}{6Ω}=24\\,\\mathrm{W}=0.024\\,\\mathrm{kW}$，\n由P=$\\frac{W}{t}$可得，通电1小时灯泡消耗的电能：\n$W_{L}=P_{L}\\,\\mathrm{t}=0.024\\,\\mathrm{kW}\\times 1\\,\\mathrm{h}=0.024\\,\\mathrm{kW}$•$h=0.024$度．\n答：（1）电路的总电阻是$4\\,\\mathrm{\\Omega }$；\n（2）加在灯泡L两端的电压是$12\\,\\mathrm{V}$；\n（3）通电1分钟，电阻R产生$720\\,\\mathrm{J}$的热量；\n（4）通电1小时灯泡消耗0.024度电．\n点评 本题考查了并联电路的特点和欧姆定律、焦耳定律、电功率公式的灵活应用，是一道较为简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201610/197/1598bc5b.png",
+      "local": "images/c0/c0093f6a81be9ba65cef13b28d72ada19ac312f4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b4f46e9a57afe80eed43c0d408df366f",
+  "textHash": "c6edf1b7f4245f9bf835",
+  "crawledAt": "2026-12-12T09:45:50.380Z"
+}

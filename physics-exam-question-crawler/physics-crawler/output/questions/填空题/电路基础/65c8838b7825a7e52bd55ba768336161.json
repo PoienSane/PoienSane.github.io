@@ -1,0 +1,33 @@
+{
+  "id": "65c8838b7825a7e52bd55ba768336161",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/34/32b95adc.png\">（2008?丰台区二模）如图所示电路，电源电压保持不变，L是标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，R是滑动变阻器．闭合开关$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，滑片P位于中点时，灯泡L恰好正常发光，电压表V的示数为$\\mathrm{U_{1}}$；当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P滑至b端时，电流表示数为$1.5\\,\\mathrm{A}$，电压表V的示数为$\\mathrm{U_{2}}$；$\\mathrm{U_{1}}$：$U_{2}=1$：2，下列选项正确的是（ ）</p><p>A．滑动变阻器的变化范围是0～$12\\Omega B$．滑动变阻器的变化范围是0～$24\\Omega C$．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于a端时，灯泡L仍能正常工作D．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于b端时，$\\mathrm{R_{1}}$消耗的实际电功率是$6\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>当闭合开关$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，灯泡L与滑动变阻器$R_{ap}$串联，电压表测滑动变阻器两端的电压，根据串联电路的电流特点和I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>求出电路中电流，根据欧姆定律和串联电路电压特点表示出电源的电压和电压表的示数；<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P滑至b端时，$\\mathrm{R_{1}}$与滑动变阻器$R_{ab}$并联，电压表测电源的电压，利用电压表两次的示数关系求出电源的电压，进一步求出滑动变阻器的最大阻值，再根据欧姆定律求出通过滑动变阻器的电流，利用并联电路电流特点求出通过$\\mathrm{R_{1}}$的电流，根据$P=UI$求出$\\mathrm{R_{1}}$消耗的实际电功率；<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于a端时，灯泡L与滑动变阻器器$R_{ab}$并联，根据灯泡分得的电压和灯泡的额定电压比较判断此时灯泡是否能正常工作．</p><p><em>解答：</em>解：当闭合开关$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，灯泡L与滑动变阻器$R_{ap}$串联，电压表测滑动变阻器两端的电压，<br>灯泡正常工作时，电路中的电流为$I_{L}=$<table><tbody><tr><td>PL</td></tr><tr><td>UL</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>此时电源的电压为$U=U_{L}+U_{ap}=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>R-------①<br>电压表的示数为$U_{1}=U-U_{L}=U-6\\,\\mathrm{V}----------------$②<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P滑至b端时，$\\mathrm{R_{1}}$与滑动变阻器$R_{ab}$并联，电压表测电源的电压，<br>即$U_{2}=U--------------------------------$③<br>因$\\mathrm{U_{1}}$：$U_{2}=1$：2，所以$U=12\\,\\mathrm{V}$，代入①式得$R=24\\,\\mathrm{\\Omega }$；<br>此时通过滑动变阻器的电流为$I_{ab}=$<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$24\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>通过$\\mathrm{R_{1}}$的电流为$I_{1}=I-I_{ab}=1.5\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$，<br>$\\mathrm{R_{1}}$消耗的实际电功率为$P_{1}=UI_{1}=12\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=12\\,\\mathrm{W}$；<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于a端时，灯泡L与滑动变阻器器$R_{ab}$并联，<br>此时灯泡两端的电压为$12\\,\\mathrm{V}$，远大于灯泡正常工作时的电压$6\\,\\mathrm{V}$，<br>所以此时灯泡不能正常工作．<br>故选B．</p><p><em>点评：</em>本题考查了串联电路和并联电路的特点，以及欧姆定律、电功率公式的计算，难点是滑动变阻器和开关的动态分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?丰台区二模）如图所示电路，电源电压保持不变，L是标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，R是滑动变阻器．闭合开关$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，滑片P位于中点时，灯泡L恰好正常发光，电压表V的示数为$\\mathrm{U_{1}}$；当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P滑至b端时，电流表示数为$1.5\\,\\mathrm{A}$，电压表V的示数为$\\mathrm{U_{2}}$；$\\mathrm{U_{1}}$：$U_{2}=1$：2，下列选项正确的是（ ）\nA．滑动变阻器的变化范围是0～$12\\Omega B$．滑动变阻器的变化范围是0～$24\\Omega C$．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于a端时，灯泡L仍能正常工作D．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于b端时，$\\mathrm{R_{1}}$消耗的实际电功率是$6\\,\\mathrm{W}$",
+  "answerText": "分析：当闭合开关$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，灯泡L与滑动变阻器$R_{ap}$串联，电压表测滑动变阻器两端的电压，根据串联电路的电流特点和I=P | \nU | \n求出电路中电流，根据欧姆定律和串联电路电压特点表示出电源的电压和电压表的示数；\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P滑至b端时，$\\mathrm{R_{1}}$与滑动变阻器$R_{ab}$并联，电压表测电源的电压，利用电压表两次的示数关系求出电源的电压，进一步求出滑动变阻器的最大阻值，再根据欧姆定律求出通过滑动变阻器的电流，利用并联电路电流特点求出通过$\\mathrm{R_{1}}$的电流，根据$P=UI$求出$\\mathrm{R_{1}}$消耗的实际电功率；\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于a端时，灯泡L与滑动变阻器器$R_{ab}$并联，根据灯泡分得的电压和灯泡的额定电压比较判断此时灯泡是否能正常工作．\n解答：解：当闭合开关$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，灯泡L与滑动变阻器$R_{ap}$串联，电压表测滑动变阻器两端的电压，\n灯泡正常工作时，电路中的电流为$I_{L}=$PL | \nUL | \n$=$$3\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=0.5\\,\\mathrm{A}$，\n此时电源的电压为$U=U_{L}+U_{ap}=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times$1 | \n2 | \nR-------①\n电压表的示数为$U_{1}=U-U_{L}=U-6\\,\\mathrm{V}----------------$②\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P滑至b端时，$\\mathrm{R_{1}}$与滑动变阻器$R_{ab}$并联，电压表测电源的电压，\n即$U_{2}=U--------------------------------$③\n因$\\mathrm{U_{1}}$：$U_{2}=1$：2，所以$U=12\\,\\mathrm{V}$，代入①式得$R=24\\,\\mathrm{\\Omega }$；\n此时通过滑动变阻器的电流为$I_{ab}=$U | \nR | \n$=$$12\\,\\mathrm{V}$ | \n$24\\,\\mathrm{\\Omega }$ | \n$=0.5\\,\\mathrm{A}$，\n通过$\\mathrm{R_{1}}$的电流为$I_{1}=I-I_{ab}=1.5\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$，\n$\\mathrm{R_{1}}$消耗的实际电功率为$P_{1}=UI_{1}=12\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=12\\,\\mathrm{W}$；\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片P位于a端时，灯泡L与滑动变阻器器$R_{ab}$并联，\n此时灯泡两端的电压为$12\\,\\mathrm{V}$，远大于灯泡正常工作时的电压$6\\,\\mathrm{V}$，\n所以此时灯泡不能正常工作．\n故选B．\n点评：本题考查了串联电路和并联电路的特点，以及欧姆定律、电功率公式的计算，难点是滑动变阻器和开关的动态分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/34/32b95adc.png",
+      "local": "images/58/58383352954df71db27139738012feaa68559caa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 72,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_65c8838b7825a7e52bd55ba768336161",
+  "textHash": "bf23a8db83e3a9943087",
+  "crawledAt": "2026-12-12T09:07:14.929Z"
+}

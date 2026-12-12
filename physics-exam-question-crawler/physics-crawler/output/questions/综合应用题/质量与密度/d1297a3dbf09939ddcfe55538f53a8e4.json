@@ -1,0 +1,41 @@
+{
+  "id": "d1297a3dbf09939ddcfe55538f53a8e4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年江西省中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "江西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "长岭风电场系江西省已建成规模最大的风力电场，场址位于九江市庐山区海会镇，年上网电量约为6915万kW?h．该风力电厂技术先进，在机房监视屏上可以看到各风电机组工作情况，如图所示，其中CLA-08机组，显示风速为$4\\,\\mathrm{m/s}$，发电功率为$135\\,\\mathrm{kW}$；若该地区空气密度为$1.3\\,\\mathrm{kg/m^{3}}$，一台风车的轮叶转动时按有效扫风面积为$100\\,\\mathrm{m^{2}}$的圆面计算，则：<br>（1）$1\\,\\mathrm{min}$内有多少kg的空气冲击这台风车轮叶转动形成的有效圆面？<br>（2）这台风车工作$1\\,\\mathrm{h}$输出的电能是多少kW?h？相当于完全燃烧多少kg的煤？（煤的热值为$3\\times 10^{7}\\,\\mathrm{J/kg}$）<br>（3）从机房监视屏上，可以发现什么规律？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115051351790/SYS201310240911505135179020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知风速和时间以及有效扫风面积，利用公式$V=Sh=Svt$可求空气的体积；再利用公式$m=\\rho V$求出空气的质量；<br>（2）已知发电功率和工作时间，根据公式$W=Pt$可求输出的电能；再利用公式$Q=qm$求出完全燃烧煤的质量；<br>（3）从机房监视屏上，可以发现当风速为$6.88\\,\\mathrm{m/s}$时，功率为398kw；风速为$6.33\\,\\mathrm{m/s}$时，功率为375kw；风速为$2.83\\,\\mathrm{m/s}$时，功率为8kw；从一上可以得出结论．<br><em>解答：</em>解：（1）空气的体积$V=Sh=SV_{\\text{风}}\\,\\mathrm{t}=100\\,\\mathrm{m^{2}}\\times 4\\,\\mathrm{m/s}\\times 60\\,\\mathrm{s}=24000\\,\\mathrm{m^{3}}$；<br>空气的质量$m=\\rho V=1.3\\,\\mathrm{kg/m^{3}}\\times 24000\\,\\mathrm{m^{3}}=3.12\\times 10^{4}\\,\\mathrm{kg}$；<br>答：$1\\,\\mathrm{min}$内有$3.12\\times 10^{4}\\,\\mathrm{kg}$的空气冲击这台风车轮叶转动形成的有效圆面；<br>（2）这台风车工作$1\\,\\mathrm{h}$输出的电能是$W=Pt=135kw\\times 1\\,\\mathrm{h}=135kw$?$h=4.86\\times 10^{8}\\,\\mathrm{J}$；<br>相当于燃烧煤的质量$m_{\\text{煤}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115051351790/SYS201310240911505135179020_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115051351790/SYS201310240911505135179020_DA/1.png\">$=16.2\\,\\mathrm{kg}$；<br>答：这台风车工作$1\\,\\mathrm{h}$输出的电能是$135\\,\\mathrm{kW}$?h；相当于完全燃烧$16.2\\,\\mathrm{kg}$煤放出的热量；<br>（3）从机房监视屏上，可以发现：风机的发电功率与风速有关；风速越大，发电功率越大．<br><em>点评：</em>本题考查和风力发电有关的知识，要学会灵活应用各种公式；关键是能从题目所给信息中找到有用的数据，再就是告诉我们风力发电即环保又节能，是一种新型能源．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "长岭风电场系江西省已建成规模最大的风力电场，场址位于九江市庐山区海会镇，年上网电量约为6915万kW?h．该风力电厂技术先进，在机房监视屏上可以看到各风电机组工作情况，如图所示，其中CLA-08机组，显示风速为$4\\,\\mathrm{m/s}$，发电功率为$135\\,\\mathrm{kW}$；若该地区空气密度为$1.3\\,\\mathrm{kg/m^{3}}$，一台风车的轮叶转动时按有效扫风面积为$100\\,\\mathrm{m^{2}}$的圆面计算，则：\n（1）$1\\,\\mathrm{min}$内有多少kg的空气冲击这台风车轮叶转动形成的有效圆面？\n（2）这台风车工作$1\\,\\mathrm{h}$输出的电能是多少kW?h？相当于完全燃烧多少kg的煤？（煤的热值为$3\\times 10^{7}\\,\\mathrm{J/kg}$）\n（3）从机房监视屏上，可以发现什么规律？\n[图]",
+  "answerText": "分析：（1）已知风速和时间以及有效扫风面积，利用公式$V=Sh=Svt$可求空气的体积；再利用公式$m=\\rho V$求出空气的质量；\n（2）已知发电功率和工作时间，根据公式$W=Pt$可求输出的电能；再利用公式$Q=qm$求出完全燃烧煤的质量；\n（3）从机房监视屏上，可以发现当风速为$6.88\\,\\mathrm{m/s}$时，功率为398kw；风速为$6.33\\,\\mathrm{m/s}$时，功率为375kw；风速为$2.83\\,\\mathrm{m/s}$时，功率为8kw；从一上可以得出结论．\n解答：解：（1）空气的体积$V=Sh=SV_{\\text{风}}\\,\\mathrm{t}=100\\,\\mathrm{m^{2}}\\times 4\\,\\mathrm{m/s}\\times 60\\,\\mathrm{s}=24000\\,\\mathrm{m^{3}}$；\n空气的质量$m=\\rho V=1.3\\,\\mathrm{kg/m^{3}}\\times 24000\\,\\mathrm{m^{3}}=3.12\\times 10^{4}\\,\\mathrm{kg}$；\n答：$1\\,\\mathrm{min}$内有$3.12\\times 10^{4}\\,\\mathrm{kg}$的空气冲击这台风车轮叶转动形成的有效圆面；\n（2）这台风车工作$1\\,\\mathrm{h}$输出的电能是$W=Pt=135kw\\times 1\\,\\mathrm{h}=135kw$?$h=4.86\\times 10^{8}\\,\\mathrm{J}$；\n相当于燃烧煤的质量$m_{\\text{煤}}=$[图]$=$[图]$=16.2\\,\\mathrm{kg}$；\n答：这台风车工作$1\\,\\mathrm{h}$输出的电能是$135\\,\\mathrm{kW}$?h；相当于完全燃烧$16.2\\,\\mathrm{kg}$煤放出的热量；\n（3）从机房监视屏上，可以发现：风机的发电功率与风速有关；风速越大，发电功率越大．\n点评：本题考查和风力发电有关的知识，要学会灵活应用各种公式；关键是能从题目所给信息中找到有用的数据，再就是告诉我们风力发电即环保又节能，是一种新型能源．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115051351790/SYS201310240911505135179020_ST/images0.png",
+      "local": "images/e8/e8f3d09cf10130f1ab4313ca1f5142480eb16565.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115051351790/SYS201310240911505135179020_DA/0.png",
+      "local": "images/3c/3c9eefa1dc5c54247aaff2e4dcf6e01dcf9efaa1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115051351790/SYS201310240911505135179020_DA/1.png",
+      "local": "images/f7/f768fe558656e1ba337341fd75c755ba4239e2ba.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d1297a3dbf09939ddcfe55538f53a8e4",
+  "textHash": "d9efebef4a40e9d1b8f1",
+  "crawledAt": "2026-12-11T14:09:39.844Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "822e85ea89b0cfd2f74324caf072b0d3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路，电源电压恒定，当开关S闭合时（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/06/20/22/ad2bb98e/SYS201806202236172816138759_ST/SYS201806202236172816138759_ST.001.png\" width=\"117\" height=\"119\"></p><p>A. A示数变小，V示数变大 B. A示数变大，V示数不变</p><p>C. A示数不变，V示数变小 D. A示数不变，V示数变大</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】试题分析：①首先分析电路，当开关S断开时，电路中只有电阻R2，电压表测量的是电源电压，电流表测量电路中的电流；</p><p>开关S闭合后，电阻R1和R2组成并联电路，电压表测量并联电路两端的电压，电流表测量干路电流；</p><p>②根据并联电路的电压规律分析电压表的示数变化；根据并联电路的电流规律分析电流表的示数变化．</p><p>解：</p><p>S断开时，R1被断路，电路中只有R2，V测电源电压，A测总电流；S闭合后，R1和R2并联，V依然测电源电压，A测总电流．并联电路总电阻小于任何支路中的电阻，故总电阻变小，总电流变大．</p><p>故选：B．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路，电源电压恒定，当开关S闭合时（ ）\n[图]\nA. A示数变小，V示数变大 B. A示数变大，V示数不变\nC. A示数不变，V示数变小 D. A示数不变，V示数变大",
+  "answerText": "B 【解析】试题分析：①首先分析电路，当开关S断开时，电路中只有电阻R2，电压表测量的是电源电压，电流表测量电路中的电流；\n开关S闭合后，电阻R1和R2组成并联电路，电压表测量并联电路两端的电压，电流表测量干路电流；\n②根据并联电路的电压规律分析电压表的示数变化；根据并联电路的电流规律分析电流表的示数变化．\n解：\nS断开时，R1被断路，电路中只有R2，V测电源电压，A测总电流；S闭合后，R1和R2并联，V依然测电源电压，A测总电流．并联电路总电阻小于任何支路中的电阻，故总电阻变小，总电流变大．\n故选：B．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/06/20/22/ad2bb98e/SYS201806202236172816138759_ST/SYS201806202236172816138759_ST.001.png",
+      "local": "images/ac/acc8bcc467c7cba37722aa806f84d272f3dc59c3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_822e85ea89b0cfd2f74324caf072b0d3",
+  "textHash": "3f5d48ce48ffd48dd467",
+  "crawledAt": "2026-12-12T09:26:57.518Z"
+}

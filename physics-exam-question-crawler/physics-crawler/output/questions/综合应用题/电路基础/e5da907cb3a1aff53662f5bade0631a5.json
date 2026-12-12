@@ -1,0 +1,37 @@
+{
+  "id": "e5da907cb3a1aff53662f5bade0631a5",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/8/17292db6.png\">（2012?石景山区二模）如图所示，电源两端电压保持不变，当只断开开关$\\mathrm{S_{1}}$时，电流表的示数为$\\mathrm{I_{1}}$，电阻$\\mathrm{R_{2}}$的电功率为$\\mathrm{P_{2}}$，总功率为$P_{\\text{总}}$；当只断开开关$\\mathrm{S_{2}}$时，滑动变阻器的滑片P在A点时，变阻器连入电路的电阻为$R_{A}$，此时电流表的示数为$\\mathrm{I_{2}}$，电阻$\\mathrm{R_{2}}$的电功率为P′$_{2}$，总功率为P′$_{\\text{总}}$；当只闭合开关S时，滑动变阻器的滑片P在B点时，变阻器接入电路的电阻为$R_{B}$，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，电流表的示数为$\\mathrm{I_{3}}$．<br>已知：$P_{\\text{总}}=6\\,\\mathrm{W}$，$\\mathrm{P_{2}}$：$\\mathrm{P_{2}}$，$=4$：1，$\\mathrm{U_{1}}$：$U_{2}=4$：3，$\\mathrm{I_{2}}$：$I_{3}=9$：8．<br>求：<br>（1）$P_{\\text{总}}$′；<br>（2）$\\mathrm{I_{1}}$：$\\mathrm{I_{3}}$；<br>（3）$R_{A}$：$R_{B}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）分析电路结构，画出电路的等效电路图；<br>（2）根据功率公式$P=I^{2}R$及$P=UI$利用比值法求出$P_{\\text{总}}$′；<br>（3）根据电流$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$、$\\mathrm{I_{3}}$间的关系，求出$\\mathrm{I_{1}}$：$\\mathrm{I_{3}}$；<br>（4）根据串联电路的特点、欧姆定律，利用比值法，求出$R_{A}$：$R_{B}$．</p><p><em>解答：</em>解：当只断开$\\mathrm{S_{1}}$时，等效电路如图1所示；当P在A点，只断开$\\mathrm{S_{2}}$时，等效电路如图2所示；<br>当P在B点，只闭合S时，等效电路如图3所示；<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/8/9b8badb0.png\"><br>（1）只断开开关$\\mathrm{S_{1}}$时与只断开开关$\\mathrm{S_{2}}$时，<br>电阻$\\mathrm{R_{2}}$的电功率之比为：<table><tbody><tr><td>P2</td></tr><tr><td>P′2</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>I</td><td>21</td></tr></tbody></table>R2</td></tr><tr><td><table><tbody><tr><td>I</td><td>22</td></tr></tbody></table>R2</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>I</td><td>21</td></tr></tbody></table></td></tr><tr><td><table><tbody><tr><td>I</td><td>22</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td>4</td></tr><tr><td>1</td></tr></tbody></table>，则<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table> ①，<br>总功率之比为：<table><tbody><tr><td>P总</td></tr><tr><td>P′总</td></tr></tbody></table>$=$<table><tbody><tr><td>UI1</td></tr><tr><td>UI2</td></tr></tbody></table>$=$<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table>，P′$_{\\text{总}}=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$P_{\\text{总}}=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$\\times 6\\,\\mathrm{W}=3\\,\\mathrm{W}$，<br>答：$P_{\\text{总}}$′$=3\\,\\mathrm{W}$．<br>（2）由题意得：<table><tbody><tr><td>I2</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td>9</td></tr><tr><td>8</td></tr></tbody></table> ②，由①②解得：<table><tbody><tr><td>I1</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td>9</td></tr><tr><td>4</td></tr></tbody></table>，<br>答：$\\mathrm{I_{1}}$：$I_{3}=9$：4．<br>（3）设电源电压为U，由欧姆定律得：<br><table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>U</td></tr><tr><td>R1+ R2</td></tr></tbody></table></td></tr><tr><td><table><tbody><tr><td>U</td></tr><tr><td>RA +R2</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td>RA+R2</td></tr><tr><td>R1+R2</td></tr></tbody></table> ③<br><table><tbody><tr><td>I2</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>U</td></tr><tr><td>RA+R2</td></tr></tbody></table></td></tr><tr><td><table><tbody><tr><td>U</td></tr><tr><td>R1+RB+R2</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td>R1+RB +R2</td></tr><tr><td>RA+R2</td></tr></tbody></table> ④<br><table><tbody><tr><td>U1</td></tr><tr><td>U2</td></tr></tbody></table>$=$<table><tbody><tr><td>I3( R1+RB)</td></tr><tr><td>I3(RB+R2) </td></tr></tbody></table>$=$<table><tbody><tr><td>R1+RB</td></tr><tr><td>RB+R2</td></tr></tbody></table> ⑤<br>由③④⑤解得：<table><tbody><tr><td>RA</td></tr><tr><td>RB</td></tr></tbody></table>$=$<table><tbody><tr><td>7</td></tr><tr><td>5</td></tr></tbody></table><br>答：$R_{A}$：$R_{B}=7$：5．</p><p><em>点评：</em>本题综合性较强，考查的内容较多，可以根据开关的状态判断电路的连接情况，可以把复杂的电路进行简化，并充分理解串联分压这一特点，会用电功率公式计算，本题难点是，要用到电功率的变形公式：$P=I^{2}R$和P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>求解，需要注意的是：$P=I^{2}R$和P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>这两个公式在电功率计算题里要经常用到．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?石景山区二模）如图所示，电源两端电压保持不变，当只断开开关$\\mathrm{S_{1}}$时，电流表的示数为$\\mathrm{I_{1}}$，电阻$\\mathrm{R_{2}}$的电功率为$\\mathrm{P_{2}}$，总功率为$P_{\\text{总}}$；当只断开开关$\\mathrm{S_{2}}$时，滑动变阻器的滑片P在A点时，变阻器连入电路的电阻为$R_{A}$，此时电流表的示数为$\\mathrm{I_{2}}$，电阻$\\mathrm{R_{2}}$的电功率为P′$_{2}$，总功率为P′$_{\\text{总}}$；当只闭合开关S时，滑动变阻器的滑片P在B点时，变阻器接入电路的电阻为$R_{B}$，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，电流表的示数为$\\mathrm{I_{3}}$．\n已知：$P_{\\text{总}}=6\\,\\mathrm{W}$，$\\mathrm{P_{2}}$：$\\mathrm{P_{2}}$，$=4$：1，$\\mathrm{U_{1}}$：$U_{2}=4$：3，$\\mathrm{I_{2}}$：$I_{3}=9$：8．\n求：\n（1）$P_{\\text{总}}$′；\n（2）$\\mathrm{I_{1}}$：$\\mathrm{I_{3}}$；\n（3）$R_{A}$：$R_{B}$．",
+  "answerText": "分析：（1）分析电路结构，画出电路的等效电路图；\n（2）根据功率公式$P=I^{2}R$及$P=UI$利用比值法求出$P_{\\text{总}}$′；\n（3）根据电流$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$、$\\mathrm{I_{3}}$间的关系，求出$\\mathrm{I_{1}}$：$\\mathrm{I_{3}}$；\n（4）根据串联电路的特点、欧姆定律，利用比值法，求出$R_{A}$：$R_{B}$．\n解答：解：当只断开$\\mathrm{S_{1}}$时，等效电路如图1所示；当P在A点，只断开$\\mathrm{S_{2}}$时，等效电路如图2所示；\n当P在B点，只闭合S时，等效电路如图3所示；\n[图]\n（1）只断开开关$\\mathrm{S_{1}}$时与只断开开关$\\mathrm{S_{2}}$时，\n电阻$\\mathrm{R_{2}}$的电功率之比为：P2 | \nP′2 | \n$=$I | 21 | \nR2 | \nI | 22 | \nR2 | \n$=$I | 21 | \n | \nI | 22 | \n | \n$=$4 | \n1 | \n，则I1 | \nI2 | \n$=$2 | \n1 | \n ①，\n总功率之比为：P总 | \nP′总 | \n$=$UI1 | \nUI2 | \n$=$I1 | \nI2 | \n$=$2 | \n1 | \n，P′$_{\\text{总}}=$1 | \n2 | \n$P_{\\text{总}}=$1 | \n2 | \n$\\times 6\\,\\mathrm{W}=3\\,\\mathrm{W}$，\n答：$P_{\\text{总}}$′$=3\\,\\mathrm{W}$．\n（2）由题意得：I2 | \nI3 | \n$=$9 | \n8 | \n ②，由①②解得：I1 | \nI3 | \n$=$9 | \n4 | \n，\n答：$\\mathrm{I_{1}}$：$I_{3}=9$：4．\n（3）设电源电压为U，由欧姆定律得：\nI1 | \nI2 | \n$=$U | \nR1+ R2 | \n | \nU | \nRA +R2 | \n | \n$=$RA+R2 | \nR1+R2 | \n ③\nI2 | \nI3 | \n$=$U | \nRA+R2 | \n | \nU | \nR1+RB+R2 | \n | \n$=$R1+RB +R2 | \nRA+R2 | \n ④\nU1 | \nU2 | \n$=$I3( R1+RB) | \nI3(RB+R2) | \n$=$R1+RB | \nRB+R2 | \n ⑤\n由③④⑤解得：RA | \nRB | \n$=$7 | \n5 | \n答：$R_{A}$：$R_{B}=7$：5．\n点评：本题综合性较强，考查的内容较多，可以根据开关的状态判断电路的连接情况，可以把复杂的电路进行简化，并充分理解串联分压这一特点，会用电功率公式计算，本题难点是，要用到电功率的变形公式：$P=I^{2}R$和P=U2 | \nR | \n求解，需要注意的是：$P=I^{2}R$和P=U2 | \nR | \n这两个公式在电功率计算题里要经常用到．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/8/17292db6.png",
+      "local": "images/a7/a7ab262394ffe4ac12708f18dc259471603f0934.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/8/9b8badb0.png",
+      "local": "images/a9/a9d971c5154cd8bcfb9be7f1d8257bd37b78f7c3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 72,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e5da907cb3a1aff53662f5bade0631a5",
+  "textHash": "bdfb86d35c44fdbf123a",
+  "crawledAt": "2026-12-12T09:45:52.044Z"
+}

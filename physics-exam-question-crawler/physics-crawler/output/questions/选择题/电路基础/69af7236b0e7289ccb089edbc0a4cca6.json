@@ -1,0 +1,50 @@
+{
+  "id": "69af7236b0e7289ccb089edbc0a4cca6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，开关S闭合后，移动滑动变阻器的滑片P，下列各物理中大小发生改变的是<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201404/5343aac9f2c3f.png\"></p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电源的电压"
+    },
+    {
+      "label": "B",
+      "html": "小灯泡的额定功率"
+    },
+    {
+      "label": "C",
+      "html": "小灯泡的实际功率"
+    },
+    {
+      "label": "D",
+      "html": "小灯泡的额定电压"
+    }
+  ],
+  "answer": "C",
+  "analysis": "本题考查电功率与欧姆定律的应用，关键是公式的应用，从电路图中可以看出，灯泡与滑动变阻器串联，当滑片移动时，滑动变阻器接入电路的电阻发生变化，根据欧姆定律可知电路电流发生变化，结合公式$P=I^{2}R$可知灯泡的实际功率发生变化。灯泡的额定电压和额定功率以及电源电压是不变的。故选C。",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，开关S闭合后，移动滑动变阻器的滑片P，下列各物理中大小发生改变的是\n[图]",
+  "answerText": "C 本题考查电功率与欧姆定律的应用，关键是公式的应用，从电路图中可以看出，灯泡与滑动变阻器串联，当滑片移动时，滑动变阻器接入电路的电阻发生变化，根据欧姆定律可知电路电流发生变化，结合公式$P=I^{2}R$可知灯泡的实际功率发生变化。灯泡的额定电压和额定功率以及电源电压是不变的。故选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201404/5343aac9f2c3f.png",
+      "local": "images/ac/ac9b32616055c1ab26c580c5f09d83897b1f0576.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_69af7236b0e7289ccb089edbc0a4cca6",
+  "textHash": "f11f85570a493c190e28",
+  "crawledAt": "2026-12-12T09:52:58.931Z"
+}

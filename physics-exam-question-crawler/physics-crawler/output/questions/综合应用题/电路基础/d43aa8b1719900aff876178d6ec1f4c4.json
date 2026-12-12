@@ -1,0 +1,49 @@
+{
+  "id": "d43aa8b1719900aff876178d6ec1f4c4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>为了防止酒驾事故的出现，酒精测试仪已被广泛应用．交警使用的某型号酒精测试仪的工作原理如图所示．电源电压恒为$8\\,\\mathrm{V}$，传感器电阻R2的电阻值随酒精气体浓度的增大而减小，当酒精气体的浓度为0时，R2的电阻为$60\\,\\mathrm{\\Omega }$．使用前要通过调零旋扭（即滑动变阻器R1的滑片）对酒精测试仪进行调零，此时电压表的为$6\\,\\mathrm{V}$．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_ST/SYS201906020827418231417364_ST.001.png\" width=\"158\" height=\"86\"></p><p>（1）电压表的示数为$6\\,\\mathrm{V}$时，电流表的示数为多少？</p><p>（2）电压表的示数为$6\\,\\mathrm{V}$时，滑动变阻器R1的电阻值为多少？</p><p>（3）调零后，R1的电阻保持不变．某驾驶员对着酒精测试仪吹气$10\\,\\mathrm{s}$，若电流表的示数达到$0.2\\,\\mathrm{A}$，表明驾驶员酒驾，此时电压表的示数为多少？</p>",
+  "options": [],
+  "answer": "（1）$0.1\\,\\mathrm{A}$ （2）$20\\,\\mathrm{\\Omega }$ （3）$4\\,\\mathrm{V}$",
+  "analysis": "【解析】由电路图可知，R1与R2串联，电压表测R2两端的电压，电流表测电路中的电流．</p><p>（1）当酒精气体的浓度为0时，R2的电阻为$60\\,\\mathrm{\\Omega }$，此时电压表的示数为$6\\,\\mathrm{V}$，</p><p>因为串联电路中各处的电流相等，故根据欧姆定律可得，电流表的示数：I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.001.png\" width=\"27\" height=\"47\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.002.png\" width=\"34\" height=\"35\" class=\"math-img\">$=0.1\\,\\mathrm{A}$；</p><p>（2）因为串联电路中总电压等于各分电压之和，所以此时R1两端的电压：$U1=U$－$U2=8\\,\\mathrm{V}$－$6\\,\\mathrm{V}=4\\,\\mathrm{V}$，</p><p>故滑动变阻器R1的电阻值$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.003.png\" width=\"25\" height=\"43\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.004.png\" width=\"34\" height=\"35\" class=\"math-img\">$=20\\,\\mathrm{\\Omega }$；</p><p>（3）调零后，R1的电阻保持不变，此时变阻器两端的电压：U1′$=I$′$R1=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，</p><p>所以电压表的示数：U2′$=U$﹣U1′$=8\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=4\\,\\mathrm{V}$．</p><p>（1）已知电压表的示数，电阻R2的大小，相除即可得电流的大小，它就是电流表的示数；（2）由于电源电压已知，故可求变阻器的两端电压，再根据电流的大小求出变阻器连入电路的阻值；（3）题中变阻器的阻值不变，已知电路中的电流，故可求变阻器的两端电压，再由电源电压减去这个值，就是电压表的示数。</p>",
+  "answerIsImage": false,
+  "stemText": "为了防止酒驾事故的出现，酒精测试仪已被广泛应用．交警使用的某型号酒精测试仪的工作原理如图所示．电源电压恒为$8\\,\\mathrm{V}$，传感器电阻R2的电阻值随酒精气体浓度的增大而减小，当酒精气体的浓度为0时，R2的电阻为$60\\,\\mathrm{\\Omega }$．使用前要通过调零旋扭（即滑动变阻器R1的滑片）对酒精测试仪进行调零，此时电压表的为$6\\,\\mathrm{V}$．\n[图]\n（1）电压表的示数为$6\\,\\mathrm{V}$时，电流表的示数为多少？\n（2）电压表的示数为$6\\,\\mathrm{V}$时，滑动变阻器R1的电阻值为多少？\n（3）调零后，R1的电阻保持不变．某驾驶员对着酒精测试仪吹气$10\\,\\mathrm{s}$，若电流表的示数达到$0.2\\,\\mathrm{A}$，表明驾驶员酒驾，此时电压表的示数为多少？",
+  "answerText": "（1）$0.1\\,\\mathrm{A}$ （2）$20\\,\\mathrm{\\Omega }$ （3）$4\\,\\mathrm{V}$ 【解析】由电路图可知，R1与R2串联，电压表测R2两端的电压，电流表测电路中的电流．\n（1）当酒精气体的浓度为0时，R2的电阻为$60\\,\\mathrm{\\Omega }$，此时电压表的示数为$6\\,\\mathrm{V}$，\n因为串联电路中各处的电流相等，故根据欧姆定律可得，电流表的示数：I=[图]$=$[图]$=0.1\\,\\mathrm{A}$；\n（2）因为串联电路中总电压等于各分电压之和，所以此时R1两端的电压：$U1=U$－$U2=8\\,\\mathrm{V}$－$6\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n故滑动变阻器R1的电阻值$R1=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n（3）调零后，R1的电阻保持不变，此时变阻器两端的电压：U1′$=I$′$R1=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，\n所以电压表的示数：U2′$=U$﹣U1′$=8\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=4\\,\\mathrm{V}$．\n（1）已知电压表的示数，电阻R2的大小，相除即可得电流的大小，它就是电流表的示数；（2）由于电源电压已知，故可求变阻器的两端电压，再根据电流的大小求出变阻器连入电路的阻值；（3）题中变阻器的阻值不变，已知电路中的电流，故可求变阻器的两端电压，再由电源电压减去这个值，就是电压表的示数。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_ST/SYS201906020827418231417364_ST.001.png",
+      "local": "images/78/785dfc6ba5ab451338ace3085a08dc6a41d41189.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.001.png",
+      "local": "images/3d/3dce3a94bbcd23608f921902d4b9e0a63389245c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.002.png",
+      "local": "images/03/034e5e6980b78f80747a9377761611eb03e6cfbc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.003.png",
+      "local": "images/12/12d1a8a40599c7ff16f129bc6defd98cd799f73f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/02/08/e620a03b/SYS201906020827418231417364_DA/SYS201906020827418231417364_DA.004.png",
+      "local": "images/51/51c8c0bf9b7328b6404fd4e5d0fe33c23a2dd7e6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d43aa8b1719900aff876178d6ec1f4c4",
+  "textHash": "410cec6857f3f0a453c6",
+  "crawledAt": "2026-12-11T14:06:00.553Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "e04900f270cbe376cf69708ce946bca5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年云南省昆明三中、滇池中学八年级（下）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "云南",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示，一个空茶壶质量为$0.5\\,\\mathrm{kg}$，放在水平桌面上，茶壶与桌面的接触面积为$0.01\\,\\mathrm{m^{2}}$，用茶壶盛满水后质量为$1\\,\\mathrm{kg}$，水的深度为$12\\,\\mathrm{cm}$．（茶壶壁的厚度忽略不计）<br>求：（1）空茶壶对桌面的压强；<br>（2）茶壶盛满水后对桌面的压力；<br>（3）水对茶壶底部的压强；<br>（4）水对茶壶底部的压力．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知空茶壶的质量，根据公式$G=mg$可求其重力，在水平面上压力等于物体自身的重力，茶壶的底面积已知，根据公式p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/0.png\">可求茶壶对桌面的压强．<br>（2）已知空茶壶和壶中水的质量，根据公式$G=mg$可求出总重力，在水平面上压力等于茶壶和水的总重力．<br>（3）利用液体压强公式先求出水对壶底的压强，再利用公式$F=pS$求出水对茶壶底部的压力．<br><em>解答：</em>解：（1）空茶壶对水平桌面的压强：：P<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/4.png\">$=490\\,\\mathrm{Pa}$；<br>（2）茶壶盛满水后对桌面的压力：$F=G_{\\text{总}}=m_{\\text{总}}\\,\\mathrm{g}=$（$0.5\\,\\mathrm{kg}+1\\,\\mathrm{kg}$）$\\times 9.8\\,\\mathrm{N/kg}=14.7\\,\\mathrm{N}$；<br>（3）水对茶壶底部的压强：P′$=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1176\\,\\mathrm{Pa}$；<br>（4）水对茶壶底部的压力：F′$=P$′$S=1176\\,\\mathrm{Pa}\\times 0.01\\,\\mathrm{m^{2}}=11.76\\,\\mathrm{N}$．<br>答：（1）空茶壶对桌面的压强为$490\\,\\mathrm{Pa}$；<br>（2）茶壶盛满水后对桌面的压力为$14.7\\,\\mathrm{N}$；<br>（3）水对茶壶底部的压强为$1176\\,\\mathrm{Pa}$；<br>（4）水对茶壶底部的压力为$11.76\\,\\mathrm{N}$．<br><em>点评：</em>本题考查重力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，最容易出错的是受力面积的判断，本题给出了水平桌面的面积，这是一个陷阱，受力面积指的是两个物体相互接触的面积，所以做题的时候一定要注意，还要注意解题过程中单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，一个空茶壶质量为$0.5\\,\\mathrm{kg}$，放在水平桌面上，茶壶与桌面的接触面积为$0.01\\,\\mathrm{m^{2}}$，用茶壶盛满水后质量为$1\\,\\mathrm{kg}$，水的深度为$12\\,\\mathrm{cm}$．（茶壶壁的厚度忽略不计）\n求：（1）空茶壶对桌面的压强；\n（2）茶壶盛满水后对桌面的压力；\n（3）水对茶壶底部的压强；\n（4）水对茶壶底部的压力．\n[图]",
+  "answerText": "分析：（1）已知空茶壶的质量，根据公式$G=mg$可求其重力，在水平面上压力等于物体自身的重力，茶壶的底面积已知，根据公式p=[图]可求茶壶对桌面的压强．\n（2）已知空茶壶和壶中水的质量，根据公式$G=mg$可求出总重力，在水平面上压力等于茶壶和水的总重力．\n（3）利用液体压强公式先求出水对壶底的压强，再利用公式$F=pS$求出水对茶壶底部的压力．\n解答：解：（1）空茶壶对水平桌面的压强：：P[图]$=$[图]$=$[图]$=$[图]$=490\\,\\mathrm{Pa}$；\n（2）茶壶盛满水后对桌面的压力：$F=G_{\\text{总}}=m_{\\text{总}}\\,\\mathrm{g}=$（$0.5\\,\\mathrm{kg}+1\\,\\mathrm{kg}$）$\\times 9.8\\,\\mathrm{N/kg}=14.7\\,\\mathrm{N}$；\n（3）水对茶壶底部的压强：P′$=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1176\\,\\mathrm{Pa}$；\n（4）水对茶壶底部的压力：F′$=P$′$S=1176\\,\\mathrm{Pa}\\times 0.01\\,\\mathrm{m^{2}}=11.76\\,\\mathrm{N}$．\n答：（1）空茶壶对桌面的压强为$490\\,\\mathrm{Pa}$；\n（2）茶壶盛满水后对桌面的压力为$14.7\\,\\mathrm{N}$；\n（3）水对茶壶底部的压强为$1176\\,\\mathrm{Pa}$；\n（4）水对茶壶底部的压力为$11.76\\,\\mathrm{N}$．\n点评：本题考查重力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，最容易出错的是受力面积的判断，本题给出了水平桌面的面积，这是一个陷阱，受力面积指的是两个物体相互接触的面积，所以做题的时候一定要注意，还要注意解题过程中单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_ST/images0.png",
+      "local": "images/7c/7cdfffc3391a967eaf26c3247133940ff7d99730.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/0.png",
+      "local": "images/38/38caba86b5279d5d71a5a1320a55a82f10e1ba7a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/1.png",
+      "local": "images/61/61a8ef1f856255c788c961d41c4983167dd3e0c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/2.png",
+      "local": "images/ed/ed0d7c29df83284cc0698de3b28a54f36c868d82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/3.png",
+      "local": "images/99/99923580fb6a4af4c3cd2bc66d04d26c8a8c188c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161259472928675/SYS201310281612594729286025_DA/4.png",
+      "local": "images/0c/0c7d60e11bdf72f7a96c00abb9935719ff2ca514.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e04900f270cbe376cf69708ce946bca5",
+  "textHash": "e1e5cb56e9378c5f4478",
+  "crawledAt": "2026-12-12T09:35:58.720Z"
+}

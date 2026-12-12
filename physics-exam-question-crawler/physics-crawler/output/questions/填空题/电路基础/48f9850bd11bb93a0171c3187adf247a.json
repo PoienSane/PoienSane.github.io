@@ -1,0 +1,69 @@
+{
+  "id": "48f9850bd11bb93a0171c3187adf247a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省淮安市中考物理模拟试卷（四）（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "把$5\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{1}}$与$10\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{2}}$串联接在一电压不变的电源上，如果通过电阻$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$，则其两端的电压是<u> </u> V，所接电源的电压为<u> </u> V．<br>若把$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$分别串联、并联或单独连接到该电源上，则电路中的最大功率为<u> </u> W．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$U=IR$即可求出电阻$\\mathrm{R_{1}}$两端的电压和电源电压；<br>（2）已知电源电压不变，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/0.png\">可知，要想电路功率最大，电路电阻必须最小，根据串联、并联电阻的特点可知，电阻并联时电路的总电阻最小，所以求出并联的总电阻，进一步求出电路中的最大功率．<br><em>解答：</em>解：<br>（1）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/1.png\">，<br>∴电阻$\\mathrm{R_{1}}$两端的电压：$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；<br>电源电压：$U=IR=0.4\\,\\mathrm{A}\\times$（$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$；<br>（2）两电阻并联时，电阻最小、电路功率最大，<br>∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/3.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/4.png\"><br>∴$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/7.png\">$\\Omega$，<br>电路中的最大功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/9.png\">$=10.8\\,\\mathrm{W}$．<br>故答案为：2；6；10.8．<br><em>点评：</em>本题考查电压、电阻和电功率的计算，关键是公式及其变形的灵活运用，难点是判断出电阻并联时总电阻最小，电路功率最大，重点是知道串、并联电路电阻的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "把$5\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{1}}$与$10\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{2}}$串联接在一电压不变的电源上，如果通过电阻$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$，则其两端的电压是 V，所接电源的电压为 V．\n若把$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$分别串联、并联或单独连接到该电源上，则电路中的最大功率为 W．",
+  "answerText": "分析：（1）根据$U=IR$即可求出电阻$\\mathrm{R_{1}}$两端的电压和电源电压；\n（2）已知电源电压不变，根据公式P=[图]可知，要想电路功率最大，电路电阻必须最小，根据串联、并联电阻的特点可知，电阻并联时电路的总电阻最小，所以求出并联的总电阻，进一步求出电路中的最大功率．\n解答：解：\n（1）∵I=[图]，\n∴电阻$\\mathrm{R_{1}}$两端的电压：$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；\n电源电压：$U=IR=0.4\\,\\mathrm{A}\\times$（$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$；\n（2）两电阻并联时，电阻最小、电路功率最大，\n∵[图]$=$[图]+[图]\n∴$R_{\\text{并}}=$[图]$=$[图]$=$[图]$\\Omega$，\n电路中的最大功率：\nP=[图]$=$[图]$=10.8\\,\\mathrm{W}$．\n故答案为：2；6；10.8．\n点评：本题考查电压、电阻和电功率的计算，关键是公式及其变形的灵活运用，难点是判断出电阻并联时总电阻最小，电路功率最大，重点是知道串、并联电路电阻的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/0.png",
+      "local": "images/de/defa9cf7651f683950a8f36d4b82a80b6b493eee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/1.png",
+      "local": "images/e3/e3181c92b7e6b9d7d22201653bee9bf96d12e4d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/2.png",
+      "local": "images/58/583383d2c8c0918eb98a8a3f0bbfbdc4e7c423f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/3.png",
+      "local": "images/c4/c44ca46235499acc655b79dfd4a60006045ba97f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/4.png",
+      "local": "images/22/227fa496d8b013fbd569a14e9fdb288451f83806.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/5.png",
+      "local": "images/8a/8aee0555d6cd2da9666433045776b80d6765581f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/6.png",
+      "local": "images/1b/1b9d5fc61de4b737031ee3eae3bd4727fa75f85f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/7.png",
+      "local": "images/5f/5f9dd042e2dc543b6bc1cb9c33ed5b3c861f2206.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/8.png",
+      "local": "images/98/988ac732e53e59e65ff40eeb4c1d102ad2b1cab2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150104999896958/SYS201310241501049998969015_DA/9.png",
+      "local": "images/2f/2f00bc479e2d48c24081020b2b96492ef17f0613.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_48f9850bd11bb93a0171c3187adf247a",
+  "textHash": "ac316a0a81998398f23f",
+  "crawledAt": "2026-12-11T13:49:14.480Z"
+}

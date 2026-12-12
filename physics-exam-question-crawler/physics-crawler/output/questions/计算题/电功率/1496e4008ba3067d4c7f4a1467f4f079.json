@@ -1,0 +1,33 @@
+{
+  "id": "1496e4008ba3067d4c7f4a1467f4f079",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/15/65373c47.png\">右表是小丽家新购进的一种国产电热水器的说明书．请你根据说明书上的有关数据帮助小丽计算：<br>（1）该电热水器正常工作时每分钟耗电为多少焦？<br>（2）该电热水器正常工作时的电流为多大？<br>（3）将电热水器装满水加热，使水温由$25^\\circ\\mathrm{C}$升高到$45^\\circ\\mathrm{C}$，则加热过程需要的时间为多少分钟？[水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由说明书可看出额定功率、容量，则由欧姆定律和功率公式可求出电功和电流；由水的比热可求出加热所用的时间．</p><p><em>解答：</em>解：（1）由图知：功率$P=2500\\,\\mathrm{W}$，则由：$W=Pt=2500\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=1.5\\times 10^{5}\\,\\mathrm{J}$；<br>（2）由欧姆定律知：I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=11.4\\,\\mathrm{A}$<br>（3）由能量守恒知：$Q_{\\text{吸}}=Cm\\Delta t=50\\times 10^{-3}\\,\\mathrm{m^{3}}\\times 1.0\\times 10^{3}Kg/m3\\times$（$45^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=4.2\\times 10^{6}\\,\\mathrm{J}$．<br>则：t=<table><tbody><tr><td>Q吸</td></tr><tr><td>P</td></tr></tbody></table>$=1680\\,\\mathrm{s}=28\\,\\mathrm{min}$<br>答：（1）每分钟耗电$1.5\\times 10^{5}\\,\\mathrm{J}$，（2）正常工作时电流为$11.4\\,\\mathrm{A}$，（3）需要加热28分钟．</p><p><em>点评：</em>说明书是了解电器的最基本的方法，由说明书知道用电器的功率和电压即可以求出耗电量，由能量守恒结合热量计算电器的效率及烧水做饭的时间．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]右表是小丽家新购进的一种国产电热水器的说明书．请你根据说明书上的有关数据帮助小丽计算：\n（1）该电热水器正常工作时每分钟耗电为多少焦？\n（2）该电热水器正常工作时的电流为多大？\n（3）将电热水器装满水加热，使水温由$25^\\circ\\mathrm{C}$升高到$45^\\circ\\mathrm{C}$，则加热过程需要的时间为多少分钟？[水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]",
+  "answerText": "分析：由说明书可看出额定功率、容量，则由欧姆定律和功率公式可求出电功和电流；由水的比热可求出加热所用的时间．\n解答：解：（1）由图知：功率$P=2500\\,\\mathrm{W}$，则由：$W=Pt=2500\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=1.5\\times 10^{5}\\,\\mathrm{J}$；\n（2）由欧姆定律知：I=P | \nU | \n$=11.4\\,\\mathrm{A}$\n（3）由能量守恒知：$Q_{\\text{吸}}=Cm\\Delta t=50\\times 10^{-3}\\,\\mathrm{m^{3}}\\times 1.0\\times 10^{3}Kg/m3\\times$（$45^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=4.2\\times 10^{6}\\,\\mathrm{J}$．\n则：t=Q吸 | \nP | \n$=1680\\,\\mathrm{s}=28\\,\\mathrm{min}$\n答：（1）每分钟耗电$1.5\\times 10^{5}\\,\\mathrm{J}$，（2）正常工作时电流为$11.4\\,\\mathrm{A}$，（3）需要加热28分钟．\n点评：说明书是了解电器的最基本的方法，由说明书知道用电器的功率和电压即可以求出耗电量，由能量守恒结合热量计算电器的效率及烧水做饭的时间．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/15/65373c47.png",
+      "local": "images/7c/7c1df572e576f76d556797a2545ffc6349e5ed69.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1496e4008ba3067d4c7f4a1467f4f079",
+  "textHash": "8a7abb9bc5ac8142dfe6",
+  "crawledAt": "2026-12-12T09:02:32.420Z"
+}

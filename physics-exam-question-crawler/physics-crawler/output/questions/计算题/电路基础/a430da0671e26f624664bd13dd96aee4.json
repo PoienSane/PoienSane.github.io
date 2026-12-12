@@ -1,0 +1,65 @@
+{
+  "id": "a430da0671e26f624664bd13dd96aee4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，灯L上标有“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”字样，开关S闭合，滑片P移至a端时，电流表的示数为$1\\,\\mathrm{A}$，且灯L正常发光。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023530166327.png\"><br>①滑动变阻器的最大阻值是多少？<br>②当开关断开，滑片P移至b端时，电流表的示数为$0.25\\,\\mathrm{A}$，此时灯泡的实际功率为多大？<br>③当开关断开，滑片P移至b端时，在$1\\,\\mathrm{min}$内变阻器消耗的电能为多大？</p>",
+  "options": [],
+  "answer": "①$12\\,\\mathrm{\\Omega }$ ②$0.75\\,\\mathrm{W}$ ③$45\\,\\mathrm{J}$</p><p><br>试题分析：①S闭合，P在a时，小灯泡与滑动变阻器并联，由于小灯泡正常发光，所以电源电压为$6\\,\\mathrm{V}$，通过灯丝的电流为：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023530321187.png\">，<br>则通过滑动变阻器的电流为：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353047797.png\">，<br>滑动变阻器的最大阻值为：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023530631135.png\">，<br>由于两条支路电流相等，所以灯丝电阻<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353078633.png\"><br>②当开关断开，滑片P移至b端时，小灯泡与滑动变阻器串联，小灯泡消耗的功率为：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023531101360.png\"><br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353110463.png\">且电流相等，<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353125797.png\"><br>在$1\\,\\mathrm{min}$内变阻器消耗的电能为：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023531411095.png\">",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，灯L上标有“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”字样，开关S闭合，滑片P移至a端时，电流表的示数为$1\\,\\mathrm{A}$，且灯L正常发光。\n[图]\n①滑动变阻器的最大阻值是多少？\n②当开关断开，滑片P移至b端时，电流表的示数为$0.25\\,\\mathrm{A}$，此时灯泡的实际功率为多大？\n③当开关断开，滑片P移至b端时，在$1\\,\\mathrm{min}$内变阻器消耗的电能为多大？",
+  "answerText": "①$12\\,\\mathrm{\\Omega }$ ②$0.75\\,\\mathrm{W}$ ③$45\\,\\mathrm{J}$\n试题分析：①S闭合，P在a时，小灯泡与滑动变阻器并联，由于小灯泡正常发光，所以电源电压为$6\\,\\mathrm{V}$，通过灯丝的电流为：[图]，\n则通过滑动变阻器的电流为：[图]，\n滑动变阻器的最大阻值为：[图]，\n由于两条支路电流相等，所以灯丝电阻[图]\n②当开关断开，滑片P移至b端时，小灯泡与滑动变阻器串联，小灯泡消耗的功率为：\n[图]\n[图]且电流相等，[图]\n在$1\\,\\mathrm{min}$内变阻器消耗的电能为：[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023530166327.png",
+      "local": "images/67/67142ae40484829774856326e2e288f6830d1f89.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023530321187.png",
+      "local": "images/44/443f7da7f688e16458a49d7d85d09158e9a92293.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353047797.png",
+      "local": "images/30/30898b0e9c59a7802ffc02efb7af26352074004f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023530631135.png",
+      "local": "images/72/72f83a1aaf21e932887ee616b65200956e9c0a24.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353078633.png",
+      "local": "images/09/09f9191e7f6d0d6cc0ac4890d06e8732281af42f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023531101360.png",
+      "local": "images/61/612922a17e987da8bff6cc72f66c79d29761b3dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353110463.png",
+      "local": "images/89/899aeaae4120998c8d61a5d53f6fcefcc68bf8a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002353125797.png",
+      "local": "images/24/243b6aa427cd8cfe0ed30c186eb1a3fe9dbd52d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023531411095.png",
+      "local": "images/e5/e56eaf657e761ba74f0905131e4b430e9ae7a083.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a430da0671e26f624664bd13dd96aee4",
+  "textHash": "eaf094363f63163f21c6",
+  "crawledAt": "2026-12-12T09:36:29.573Z"
+}

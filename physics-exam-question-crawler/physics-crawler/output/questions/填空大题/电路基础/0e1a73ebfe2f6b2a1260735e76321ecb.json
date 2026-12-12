@@ -1,0 +1,37 @@
+{
+  "id": "0e1a73ebfe2f6b2a1260735e76321ecb",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一段导体两端电压是$4\\,\\mathrm{V}$，导体中的电流是$1\\,\\mathrm{A}$，若通过导体的电流是$250\\,\\mathrm{mA}$，则导体两端的电压是________．若两端电压为0，则通过的电流是________，该导体的电阻是________．</p>",
+  "options": [],
+  "answer": "$1\\,\\mathrm{V}$ 0 $4\\,\\mathrm{\\Omega }$",
+  "analysis": "分析：已知电压与电流，利用R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">即可求出电阻值，电阻大小与加在两端的电压和通过的电流无关电阻不变，再根据欧姆定律求出通过导体的电流是$250\\,\\mathrm{mA}$时两端的电压，当加在导体两端的电压为0时，根据欧姆定律可得电流也为0．<br>解答：根据欧姆定律可得，导体的电阻为：<br>R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19368.png\">$=4\\,\\mathrm{\\Omega }$；<br>∵导体的电阻与它两端的电压和通过的电流无关，<br>∴导体的电阻为4欧不变，<br>当通过导体的电流是$250\\,\\mathrm{mA}$时，导体两端的电压：<br>U′$=I$′$R=0.25\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$；<br>当导体两端的电压为0时，通过导体的电流也为0．<br>故答案为：$1\\,\\mathrm{V}$；0；$4\\,\\mathrm{\\Omega }$．<br>点评：本题考查了欧姆定律的简单计算，关键是知道电阻的大小与长度、橫截面积以及材料有关，与电压、电流无关．",
+  "answerIsImage": false,
+  "stemText": "一段导体两端电压是$4\\,\\mathrm{V}$，导体中的电流是$1\\,\\mathrm{A}$，若通过导体的电流是$250\\,\\mathrm{mA}$，则导体两端的电压是________．若两端电压为0，则通过的电流是________，该导体的电阻是________．",
+  "answerText": "$1\\,\\mathrm{V}$ 0 $4\\,\\mathrm{\\Omega }$ 分析：已知电压与电流，利用R=[图]即可求出电阻值，电阻大小与加在两端的电压和通过的电流无关电阻不变，再根据欧姆定律求出通过导体的电流是$250\\,\\mathrm{mA}$时两端的电压，当加在导体两端的电压为0时，根据欧姆定律可得电流也为0．\n解答：根据欧姆定律可得，导体的电阻为：\nR=[图]$=$[图]$=4\\,\\mathrm{\\Omega }$；\n∵导体的电阻与它两端的电压和通过的电流无关，\n∴导体的电阻为4欧不变，\n当通过导体的电流是$250\\,\\mathrm{mA}$时，导体两端的电压：\nU′$=I$′$R=0.25\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$；\n当导体两端的电压为0时，通过导体的电流也为0．\n故答案为：$1\\,\\mathrm{V}$；0；$4\\,\\mathrm{\\Omega }$．\n点评：本题考查了欧姆定律的简单计算，关键是知道电阻的大小与长度、橫截面积以及材料有关，与电压、电流无关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19368.png",
+      "local": "images/d3/d378b8e99bf3718418d5a62d4ba5fdef3540e12a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0e1a73ebfe2f6b2a1260735e76321ecb",
+  "textHash": "0bb61ce9ecb81681fd34",
+  "crawledAt": "2026-12-12T08:51:29.892Z"
+}

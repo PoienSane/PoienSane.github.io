@@ -1,0 +1,61 @@
+{
+  "id": "9f62a3f71f7f864c70b0743f970c382d",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省南京市六合区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "标有“$2\\,\\mathrm{V}$ $1\\,\\mathrm{W}$”字样的小灯泡和标有“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样的滑动变阻器连接在如图所示的电路中，其中电源电压为$6\\,\\mathrm{V}$，电流表的量程为“0～$0.6\\,\\mathrm{A}$”，电压表的量程为“0～$3\\,\\mathrm{V}$”，设小灯泡电阻不变．闭合开关，移动滑动变阻器的滑片，电流表、电压表示数的范围是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_ST/images0.png\"><br>A．0.25 A～0.6 A 1.0 V～2.0 V<br>B．0.30 A～0.5 A 1.0 V～l.5 V<br>C．0.25 A～0.5 A 1.5 V～2.0 V<br>D．0.25 A～0.5 A 1.0 V～2.0 V",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由灯泡铭牌信息可知灯泡的额定电压及额定功率，根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/0.png\">求出灯泡的额定电流，根据欧姆定律求出灯泡的电阻；<br>（2）因灯泡、滑动变阻器及电流表串联，电压表测灯泡两端的电压，滑动变阻器阻值从零开始变大的过程中，电路中电流变小；在移动滑片过程中应保证电流表、灯泡及滑动变阻器都能安全工作，则可得出各表的变化范围．<br><em>解答：</em>解：（1）由灯泡铭牌可得，灯泡的额定电压为$2\\,\\mathrm{V}$，即电压表最大不得超过$2\\,\\mathrm{V}$；<br>由功率公式$P=UI$得：<br>灯泡的额定电流$I_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/2.png\">$=0.5\\,\\mathrm{A}$，故电路中电流最大不得超过$0.5\\,\\mathrm{A}$；<br>灯泡的电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/4.png\">$=4\\,\\mathrm{\\Omega }$；<br>（2）当滑动变阻器接入电阻最大时，电路中电流最小，<br>由欧姆定律可得：<br>最小电流$I_{\\text{最小}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/6.png\">$=0.25\\,\\mathrm{A}$，<br>此时灯泡两端的电压也为最小值，<br>其值为：$U_{\\text{最小}}=I_{\\text{最小}}R=0.25\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$；<br>所以电流表范围为$0.25\\,\\mathrm{A}$～$0.5\\,\\mathrm{A}$；电压表范围为$1\\,\\mathrm{V}$～$2\\,\\mathrm{V}$；<br>故选D．<br><em>点评：</em>本题重点在于把握各电器的额定电压或最大限制电流，不能让每个电器超过其限制值；同时根据滑动变阻器的变化引起的电压或电流的变化进行分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "标有“$2\\,\\mathrm{V}$ $1\\,\\mathrm{W}$”字样的小灯泡和标有“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样的滑动变阻器连接在如图所示的电路中，其中电源电压为$6\\,\\mathrm{V}$，电流表的量程为“0～$0.6\\,\\mathrm{A}$”，电压表的量程为“0～$3\\,\\mathrm{V}$”，设小灯泡电阻不变．闭合开关，移动滑动变阻器的滑片，电流表、电压表示数的范围是（ ）\n[图]\nA．0.25 A～0.6 A 1.0 V～2.0 V\nB．0.30 A～0.5 A 1.0 V～l.5 V\nC．0.25 A～0.5 A 1.5 V～2.0 V\nD．0.25 A～0.5 A 1.0 V～2.0 V",
+  "answerText": "分析：（1）由灯泡铭牌信息可知灯泡的额定电压及额定功率，根据I=[图]求出灯泡的额定电流，根据欧姆定律求出灯泡的电阻；\n（2）因灯泡、滑动变阻器及电流表串联，电压表测灯泡两端的电压，滑动变阻器阻值从零开始变大的过程中，电路中电流变小；在移动滑片过程中应保证电流表、灯泡及滑动变阻器都能安全工作，则可得出各表的变化范围．\n解答：解：（1）由灯泡铭牌可得，灯泡的额定电压为$2\\,\\mathrm{V}$，即电压表最大不得超过$2\\,\\mathrm{V}$；\n由功率公式$P=UI$得：\n灯泡的额定电流$I_{L}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，故电路中电流最大不得超过$0.5\\,\\mathrm{A}$；\n灯泡的电阻R=[图]$=$[图]$=4\\,\\mathrm{\\Omega }$；\n（2）当滑动变阻器接入电阻最大时，电路中电流最小，\n由欧姆定律可得：\n最小电流$I_{\\text{最小}}=$[图]$=$[图]$=0.25\\,\\mathrm{A}$，\n此时灯泡两端的电压也为最小值，\n其值为：$U_{\\text{最小}}=I_{\\text{最小}}R=0.25\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$；\n所以电流表范围为$0.25\\,\\mathrm{A}$～$0.5\\,\\mathrm{A}$；电压表范围为$1\\,\\mathrm{V}$～$2\\,\\mathrm{V}$；\n故选D．\n点评：本题重点在于把握各电器的额定电压或最大限制电流，不能让每个电器超过其限制值；同时根据滑动变阻器的变化引起的电压或电流的变化进行分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_ST/images0.png",
+      "local": "images/5f/5fb386a95d7c4bfa893f22e050f67394a9891ceb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/0.png",
+      "local": "images/c2/c2012e6b65f8b8d467d8acec5f1513ce2608cc5f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/1.png",
+      "local": "images/2e/2e0562215889ba661ce56abaf927aec7b03cbfdc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/2.png",
+      "local": "images/92/92150292e83b9ec601b4f1b334eea68a5d0e00c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/3.png",
+      "local": "images/e9/e9c8cd6beadadc52e6ab29dfb1b176cc28d1aa1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/4.png",
+      "local": "images/3b/3b1a3c3721cb953a77e2e1ac3f7dd1b0b7d46d9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/5.png",
+      "local": "images/da/daa80bc4459e046c05ca32a2ddfa0761feff5c8f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725342497301/SYS201310241427253424973011_DA/6.png",
+      "local": "images/64/64685ecc8f0580731778e49cd0aca0ffb8c1b9ea.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9f62a3f71f7f864c70b0743f970c382d",
+  "textHash": "30fc0206ac424a25faf2",
+  "crawledAt": "2026-12-12T08:39:11.569Z"
+}

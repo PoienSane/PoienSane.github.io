@@ -1,0 +1,81 @@
+{
+  "id": "6f64e1045ccb27cb0353c67c1f4f5fa1",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年湖南省岳阳市三校中考物理一模试卷（解析版）",
+  "year": "2009",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "将标有“$6\\,\\mathrm{V}$、$6\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”的两盏灯串联后，电路中允许通过的最大电流为<u> </u>A，此时电路中总功率为<u> </u>W，若将它们串联后接在电压为$6\\,\\mathrm{V}$的电源上，此时它们消耗的总功率为<u> </u>W．",
+  "options": [],
+  "answer": "<em>分析：</em>已知灯泡的额定电压和额定功率，根据公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/0.png\">可求灯泡的电阻，根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/1.png\">可求灯泡的额定电流，将它们串联后使用，电路中允许通过的最大电流是两个灯泡额定电流最小的那一个；根据$P=I^{2}R$求出此时电路中总功率；根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/2.png\">和电阻的串联特点求出它们串联后接在电压为$6\\,\\mathrm{V}$的电源上时消耗的总功率．<br><em>解答：</em>解：甲灯电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/4.png\">$=6\\,\\mathrm{\\Omega }$，额定电流$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/6.png\">$=1\\,\\mathrm{A}$，<br>乙灯电阻$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/8.png\">$=12\\,\\mathrm{\\Omega }$，额定电流$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/10.png\">$=0.5\\,\\mathrm{A}$，<br>将它们串联后使用，电路中允许通过的最大电流是两个灯泡额定电流最小的$0.5\\,\\mathrm{A}$；<br>此时电路中总功率为$P=I^{2}$（$R_{1}+R_{2}$）$=$（$0.5\\,\\mathrm{A}$）$^{2}\\times$（$6\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }$）$=4.5\\,\\mathrm{W}$；<br>若将它们串联后接在电压为$6\\,\\mathrm{V}$的电源上，<br>此时它们消耗的总功率为P′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/12.png\">$=2\\,\\mathrm{W}$． <br>故答案为：0.5；4.5；2．<br><em>点评：</em>本题考查了串联电路电阻特点和电功率公式的灵活应用，允许通过的电流选最小的是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将标有“$6\\,\\mathrm{V}$、$6\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”的两盏灯串联后，电路中允许通过的最大电流为 A，此时电路中总功率为 W，若将它们串联后接在电压为$6\\,\\mathrm{V}$的电源上，此时它们消耗的总功率为 W．",
+  "answerText": "分析：已知灯泡的额定电压和额定功率，根据公式R=[图]可求灯泡的电阻，根据公式I=[图]可求灯泡的额定电流，将它们串联后使用，电路中允许通过的最大电流是两个灯泡额定电流最小的那一个；根据$P=I^{2}R$求出此时电路中总功率；根据P=[图]和电阻的串联特点求出它们串联后接在电压为$6\\,\\mathrm{V}$的电源上时消耗的总功率．\n解答：解：甲灯电阻$R_{1}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$，额定电流$I_{1}=$[图]$=$[图]$=1\\,\\mathrm{A}$，\n乙灯电阻$R_{2}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，额定电流$I_{2}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n将它们串联后使用，电路中允许通过的最大电流是两个灯泡额定电流最小的$0.5\\,\\mathrm{A}$；\n此时电路中总功率为$P=I^{2}$（$R_{1}+R_{2}$）$=$（$0.5\\,\\mathrm{A}$）$^{2}\\times$（$6\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }$）$=4.5\\,\\mathrm{W}$；\n若将它们串联后接在电压为$6\\,\\mathrm{V}$的电源上，\n此时它们消耗的总功率为P′$=$[图]$=$[图]$=2\\,\\mathrm{W}$． \n故答案为：0.5；4.5；2．\n点评：本题考查了串联电路电阻特点和电功率公式的灵活应用，允许通过的电流选最小的是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/0.png",
+      "local": "images/61/61731a2da9e511b29800a58e8c09940e5aa17603.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/1.png",
+      "local": "images/52/529c25a18fe934b9599c34ca4a40bca83cb89528.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/2.png",
+      "local": "images/14/1465223f739b83ddcb8db5239bab8a5b21ae148b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/3.png",
+      "local": "images/90/90e1d32368997415319599e40f9d1b7081909cbb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/4.png",
+      "local": "images/50/50c7368e4e6079aa016bb7e74cdbf1d824bb0cb9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/5.png",
+      "local": "images/b4/b444242f4e24eb7c7d7b1ead501a1bb544e5e307.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/6.png",
+      "local": "images/79/79d28c10923e5b2ac2be2f0f57bec2f29c5d01d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/7.png",
+      "local": "images/d0/d0e7e10fd7f6a5a2fca8ce0a68e0fb8dd6ce77e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/8.png",
+      "local": "images/2d/2d1a8ebd33187d58a71faa36cadc8f022c67e4a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/9.png",
+      "local": "images/67/6710c48c059d1e3eb00cf2eba9f492f5669bf10a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/10.png",
+      "local": "images/84/84d3a325ccdacf4b7dab9145eb4aad6e883bb4b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/11.png",
+      "local": "images/ed/ed1d7603c7e034114d291f8472b3bbee6f842797.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409230746117950/SYS201310240923074611795025_DA/12.png",
+      "local": "images/4c/4caacff43638cd21f98667a92c3d9edf61676989.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6f64e1045ccb27cb0353c67c1f4f5fa1",
+  "textHash": "27c1177f8598af0a4344",
+  "crawledAt": "2026-12-12T08:55:37.443Z"
+}

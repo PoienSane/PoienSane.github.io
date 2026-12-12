@@ -1,0 +1,45 @@
+{
+  "id": "9ef69a538825e5ec3d7dccde449689c0",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年四川省南充市阆中中学九年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小明家的电能表标有“$220\\,\\mathrm{V}$ 5（10）A $2500r/kWh$”的字样，则他家中同时工作的用电器的总功率不能超过<u> </u>W．当小明家只有一盏电灯工作时，$3\\,\\mathrm{min}$内转盘正好转过5圈，则这段时间内该电灯消耗的电能是<u> </u>J，它的电功率为<u> </u>W．",
+  "options": [],
+  "answer": "<em>分析：</em>电能表的读数最后一位是小数；",
+  "analysis": "已知电能表的额定电压和最大电流，根据公式$P=UI$可求电路的最大功率；<br>已知电能表每消耗1kw?h的电能，转盘就转过2500r；可求转动5r消耗的电能；<br>根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/0.png\">求出电功率．<br><em>解答：</em>解：<br>家中用电器的总功率不能超过$P_{\\text{大}}=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$；<br>转过5r消耗的电能W=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/1.png\">kw?$h\\times 5=2\\times 10^{-3}kw$?$h=7200\\,\\mathrm{J}$；<br>电功率P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/3.png\">$=40\\,\\mathrm{W}$；<br>故答案为：2200；7200；40．<br><em>点评：</em>本题考查消耗电能、电功率的计算，关键是公式及其变形的灵活运用；难点是对电能表各个参数物理意义的正确理解；解题过程中要注意单位的换算．",
+  "answerIsImage": false,
+  "stemText": "小明家的电能表标有“$220\\,\\mathrm{V}$ 5（10）A $2500r/kWh$”的字样，则他家中同时工作的用电器的总功率不能超过 W．当小明家只有一盏电灯工作时，$3\\,\\mathrm{min}$内转盘正好转过5圈，则这段时间内该电灯消耗的电能是 J，它的电功率为 W．",
+  "answerText": "分析：电能表的读数最后一位是小数； 已知电能表的额定电压和最大电流，根据公式$P=UI$可求电路的最大功率；\n已知电能表每消耗1kw?h的电能，转盘就转过2500r；可求转动5r消耗的电能；\n根据公式P=[图]求出电功率．\n解答：解：\n家中用电器的总功率不能超过$P_{\\text{大}}=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$；\n转过5r消耗的电能W=[图]kw?$h\\times 5=2\\times 10^{-3}kw$?$h=7200\\,\\mathrm{J}$；\n电功率P=[图]$=$[图]$=40\\,\\mathrm{W}$；\n故答案为：2200；7200；40．\n点评：本题考查消耗电能、电功率的计算，关键是公式及其变形的灵活运用；难点是对电能表各个参数物理意义的正确理解；解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/0.png",
+      "local": "images/5f/5fa37b5a16354fa1422e42148914f1b569a8f9f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/1.png",
+      "local": "images/5f/5f5cd16d3a55f6230dbb5092b4f79f0862c59782.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/2.png",
+      "local": "images/7f/7f0f7925a2c993b4a260620c1ccbd71234a39271.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355170986472146/SYS201310271355170986472020_DA/3.png",
+      "local": "images/bd/bd23414eab05f1705d5f3a6732b1b15471588149.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9ef69a538825e5ec3d7dccde449689c0",
+  "textHash": "1ab1360b1dd23c99a714",
+  "crawledAt": "2026-12-12T10:00:58.957Z"
+}

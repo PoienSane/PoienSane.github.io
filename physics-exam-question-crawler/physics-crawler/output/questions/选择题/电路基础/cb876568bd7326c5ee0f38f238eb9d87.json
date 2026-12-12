@@ -1,0 +1,41 @@
+{
+  "id": "cb876568bd7326c5ee0f38f238eb9d87",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江苏省南京市玄武区中考物理二模试卷（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在图1的电路中，电源电压为$9\\,\\mathrm{V}$且保持不变，电流表的量程为“0～$0.6\\,\\mathrm{A}$”，电压表的量程为“0～$15\\,\\mathrm{V}$”，灯泡上标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”字样，灯泡电流随电压变化关系如图2所示，则（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234724696941/SYS201310240923472469694011_ST/images0.png\"><br>A．灯泡正常发光时，电压表的示数为$3\\,\\mathrm{V}$<br>B．当电流表示数为$0.6\\,\\mathrm{A}$时，小灯泡消耗的电功率为$2.16\\,\\mathrm{W}$<br>C．滑动变阻器接入电路中的最小阻值为$3\\,\\mathrm{\\Omega }$<br>D．此电路消耗的最大电功率为$5.4\\,\\mathrm{W}$",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，灯泡L与滑动变阻器R串联，电压表测R两端的电压，电流表测电路中的电流；根据图象可知灯泡正常工作时的额定电流，并与电流表的量程相比较得出电路的最大电流；由图象读出最大电流时，灯泡两端的电压，根据串联电路电压特点和欧姆定律求出滑动变阻器接入电路的最小阻值，根据$P=UI$分别求出小灯泡消耗的电功率和电路消耗的最大电功率．<br><em>解答：</em>解：由图象可知，当灯泡正常发光（$U_{L}=6\\,\\mathrm{V}$）时，电路中的电流为$1\\,\\mathrm{A}$＞$0.6\\,\\mathrm{A}$，<br>∴电路中的最大电流$=0.6\\,\\mathrm{A}$，<br>∴灯泡不能正常发光，电压表的示数不可能为$3\\,\\mathrm{V}$；<br>由图象可知，当$I_{\\text{最大}}=0.6\\,\\mathrm{A}$，$U_{L}=2\\,\\mathrm{V}$，<br>∴$U_{R}=U-U_{L}=9\\,\\mathrm{V}-2\\,\\mathrm{V}=7\\,\\mathrm{V}$，<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234724696941/SYS201310240923472469694011_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234724696941/SYS201310240923472469694011_DA/1.png\">$\\approx 11.7\\,\\mathrm{\\Omega }$，<br>小灯泡消耗的电功率$P_{L}=U_{L}I_{L}=2\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=1.2\\,\\mathrm{W}$；<br>电路消耗的最大电功率$P_{\\text{最大}}=UI_{\\text{最大}}=9\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=5.4\\,\\mathrm{W}$．<br>故选D．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额定电流和电流表的量程确定电路中的最大电流，这也是学生比较容易出错的地方．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图1的电路中，电源电压为$9\\,\\mathrm{V}$且保持不变，电流表的量程为“0～$0.6\\,\\mathrm{A}$”，电压表的量程为“0～$15\\,\\mathrm{V}$”，灯泡上标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”字样，灯泡电流随电压变化关系如图2所示，则（ ）\n[图]\nA．灯泡正常发光时，电压表的示数为$3\\,\\mathrm{V}$\nB．当电流表示数为$0.6\\,\\mathrm{A}$时，小灯泡消耗的电功率为$2.16\\,\\mathrm{W}$\nC．滑动变阻器接入电路中的最小阻值为$3\\,\\mathrm{\\Omega }$\nD．此电路消耗的最大电功率为$5.4\\,\\mathrm{W}$",
+  "answerText": "分析：由电路图可知，灯泡L与滑动变阻器R串联，电压表测R两端的电压，电流表测电路中的电流；根据图象可知灯泡正常工作时的额定电流，并与电流表的量程相比较得出电路的最大电流；由图象读出最大电流时，灯泡两端的电压，根据串联电路电压特点和欧姆定律求出滑动变阻器接入电路的最小阻值，根据$P=UI$分别求出小灯泡消耗的电功率和电路消耗的最大电功率．\n解答：解：由图象可知，当灯泡正常发光（$U_{L}=6\\,\\mathrm{V}$）时，电路中的电流为$1\\,\\mathrm{A}$＞$0.6\\,\\mathrm{A}$，\n∴电路中的最大电流$=0.6\\,\\mathrm{A}$，\n∴灯泡不能正常发光，电压表的示数不可能为$3\\,\\mathrm{V}$；\n由图象可知，当$I_{\\text{最大}}=0.6\\,\\mathrm{A}$，$U_{L}=2\\,\\mathrm{V}$，\n∴$U_{R}=U-U_{L}=9\\,\\mathrm{V}-2\\,\\mathrm{V}=7\\,\\mathrm{V}$，\nR=[图]$=$[图]$\\approx 11.7\\,\\mathrm{\\Omega }$，\n小灯泡消耗的电功率$P_{L}=U_{L}I_{L}=2\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=1.2\\,\\mathrm{W}$；\n电路消耗的最大电功率$P_{\\text{最大}}=UI_{\\text{最大}}=9\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=5.4\\,\\mathrm{W}$．\n故选D．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额定电流和电流表的量程确定电路中的最大电流，这也是学生比较容易出错的地方．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234724696941/SYS201310240923472469694011_ST/images0.png",
+      "local": "images/37/37fd6bf87f3684c4df4441e0e1f8b09899072943.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234724696941/SYS201310240923472469694011_DA/0.png",
+      "local": "images/cd/cd870b2beb57f9a833355a5713c5709566605b72.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234724696941/SYS201310240923472469694011_DA/1.png",
+      "local": "images/c4/c473087e531df07f66b6da5d12a8e9eb8f37db87.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cb876568bd7326c5ee0f38f238eb9d87",
+  "textHash": "a8fa6a23de61aebccb43",
+  "crawledAt": "2026-12-12T09:04:33.735Z"
+}

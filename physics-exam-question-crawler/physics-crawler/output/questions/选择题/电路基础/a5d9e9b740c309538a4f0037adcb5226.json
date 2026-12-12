@@ -1,0 +1,50 @@
+{
+  "id": "a5d9e9b740c309538a4f0037adcb5226",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b51fd8827.png\">李浩同学按照如图所示的电路连接电路时，误将电流表接到电压表的位置，电压表接到电流表的位置，结果将导致</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电流表被烧坏"
+    },
+    {
+      "label": "B",
+      "html": "电源被烧坏"
+    },
+    {
+      "label": "C",
+      "html": "电压表被烧坏"
+    },
+    {
+      "label": "D",
+      "html": "电灯不亮"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：利用电流表和电压表的电阻大小分析，电压表电阻无限大（相当于开路），电流表的电阻很小（相当于一根导线）．<br>解答：电流表与电压表位置互换后，电压表串联在电路中，电流表与灯并联；因为电压表的电阻无限大，电路中电流很小，所以电灯不亮，也不会烧坏灯、电流表和电压表．<br>故选D．<br>点评：电流表与电压表位置互换后，不会烧坏两表，电流表示数几乎为0，电压表有示数（为电源电压），灯不亮．",
+  "answerIsImage": false,
+  "stemText": "[图]李浩同学按照如图所示的电路连接电路时，误将电流表接到电压表的位置，电压表接到电流表的位置，结果将导致",
+  "answerText": "D 分析：利用电流表和电压表的电阻大小分析，电压表电阻无限大（相当于开路），电流表的电阻很小（相当于一根导线）．\n解答：电流表与电压表位置互换后，电压表串联在电路中，电流表与灯并联；因为电压表的电阻无限大，电路中电流很小，所以电灯不亮，也不会烧坏灯、电流表和电压表．\n故选D．\n点评：电流表与电压表位置互换后，不会烧坏两表，电流表示数几乎为0，电压表有示数（为电源电压），灯不亮．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b51fd8827.png",
+      "local": "images/e9/e9fa547ea3bd54e06b23e638538a8530e34b2cf7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a5d9e9b740c309538a4f0037adcb5226",
+  "textHash": "9224a9b457af551478c4",
+  "crawledAt": "2026-12-12T09:08:42.935Z"
+}

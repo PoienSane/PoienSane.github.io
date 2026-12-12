@@ -1,0 +1,33 @@
+{
+  "id": "2d90916b9e64c3fd2e9bb42ffb025f81",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>水的比热容较大，生活中，我们常用水来加热或散热，例如：冬天常用热水袋取暖，把质量为2Kg，温度为$90^\\circ\\mathrm{C}$的热水装入热水袋中，到温度降为$30^\\circ\\mathrm{C}$的时侯，这些水放出了________J的热量；如果用相同质量，相同温度的沙来取暖，沙会冷得________（填“快些”或“慢些”）．</p>",
+  "options": [],
+  "answer": "$5.04\\times 10^{5}$ 快些",
+  "analysis": "分析：已知水的比热容、质量和温度变化，可利用公式$Q=Cm\\Delta t$计算热量；要想比较哪一种物质温度变化快，可利用公式$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19275.png\">进行分析．<br>解答：<br>∵$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$m=2\\,\\mathrm{kg}$，$\\Delta t=t_{0}-t=90^\\circ\\mathrm{C}-30^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}$，<br>∴$Q=C_{\\text{水}}\\,\\mathrm{m}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times 60^\\circ\\mathrm{C}=5.04\\times 10^{5}\\,\\mathrm{J}$；<br>又∵$C_{\\text{沙}}$＜$C_{\\text{水}}$，$m_{\\text{水}}=m_{\\text{沙}}$，$Q_{\\text{水}}=Q_{\\text{沙}}$，<br>∴由公式$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19275.png\">可知，<br>由于沙的比热容小于水的比热容，所以沙的温度变化比水大，沙会冷的快些．<br>故答案为：$5.04\\times 10^{5}\\,\\mathrm{J}$，快些．<br>点评：本题考查学生对热量公式的掌握和运用，以及利用热量的变形公式$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19275.png\">进行分析．",
+  "answerIsImage": false,
+  "stemText": "水的比热容较大，生活中，我们常用水来加热或散热，例如：冬天常用热水袋取暖，把质量为2Kg，温度为$90^\\circ\\mathrm{C}$的热水装入热水袋中，到温度降为$30^\\circ\\mathrm{C}$的时侯，这些水放出了________J的热量；如果用相同质量，相同温度的沙来取暖，沙会冷得________（填“快些”或“慢些”）．",
+  "answerText": "$5.04\\times 10^{5}$ 快些 分析：已知水的比热容、质量和温度变化，可利用公式$Q=Cm\\Delta t$计算热量；要想比较哪一种物质温度变化快，可利用公式$\\Delta t=$[图]进行分析．\n解答：\n∵$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$m=2\\,\\mathrm{kg}$，$\\Delta t=t_{0}-t=90^\\circ\\mathrm{C}-30^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}$，\n∴$Q=C_{\\text{水}}\\,\\mathrm{m}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times 60^\\circ\\mathrm{C}=5.04\\times 10^{5}\\,\\mathrm{J}$；\n又∵$C_{\\text{沙}}$＜$C_{\\text{水}}$，$m_{\\text{水}}=m_{\\text{沙}}$，$Q_{\\text{水}}=Q_{\\text{沙}}$，\n∴由公式$\\Delta t=$[图]可知，\n由于沙的比热容小于水的比热容，所以沙的温度变化比水大，沙会冷的快些．\n故答案为：$5.04\\times 10^{5}\\,\\mathrm{J}$，快些．\n点评：本题考查学生对热量公式的掌握和运用，以及利用热量的变形公式$\\Delta t=$[图]进行分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19275.png",
+      "local": "images/52/52adb2c3842ee688db8df3ca0080110d8aadaf05.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2d90916b9e64c3fd2e9bb42ffb025f81",
+  "textHash": "5e2dc25c724f05b67dcb",
+  "crawledAt": "2026-12-12T09:18:01.272Z"
+}

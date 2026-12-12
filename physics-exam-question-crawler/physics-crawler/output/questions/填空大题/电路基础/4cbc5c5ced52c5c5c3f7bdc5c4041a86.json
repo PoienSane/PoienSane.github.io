@@ -1,0 +1,53 @@
+{
+  "id": "4cbc5c5ced52c5c5c3f7bdc5c4041a86",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”和“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的字样，它们中________的电阻大些，若灯丝的长度相同，________灯丝粗些．若将两灯并联起来，接在某一电源上，则两灯的电压之比是________，电流之比是________，实际消耗的功率之比是________，较亮的灯是________．</p>",
+  "options": [],
+  "answer": "$\\mathrm{L_{1}}$ $\\mathrm{L_{2}}$ 1：1 2：3 2：3 $\\mathrm{L_{2}}$<br>分析：由灯的铭牌可知两灯的额定电压和额定功率，根据欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">和$P=UI$可得R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19320.png\">，从而确定两灯灯丝电阻的大小关系，灯丝都是由钨做成，若长度相同，根据影响电阻大小的因素可知钨丝的粗细；若并联在同一电源上，可求电压、电流、实际功率关系，而灯的亮度取决于灯的实际功率，从而判断哪个灯较亮．<br>解答：∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，$P=UI$，<br>∴R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19320.png\">，<br>∵两灯的额定电压相同，$\\mathrm{L_{1}}$的额定功率比$\\mathrm{L_{2}}$的额定功率小，<br>∴$\\mathrm{L_{1}}$的电阻比$\\mathrm{L_{2}}$的电阻大；<br>∵灯丝都是由钨做成，长度相同，<br>∴$\\mathrm{L_{1}}$的灯丝横截面积比$\\mathrm{L_{2}}$的小，即$\\mathrm{L_{2}}$的灯丝粗些；<br>若将两灯并联接在某一电源上，<br>$\\mathrm{U_{1}}$：$U_{2}=1$：1，<br>$\\mathrm{I_{1}}$：$I_{2}=R_{2}$：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/34759.png\">：<img src=\"https://thumb.zyjl.cn/pic5/latex/176839.png\">$=2$：3，<br>$\\mathrm{P_{1}}$：$P_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19014.png\">：<img src=\"https://thumb.zyjl.cn/pic5/latex/19015.png\">$=R_{2}$：$R_{1}=2$：3，<br>∴$\\mathrm{L_{2}}$比$\\mathrm{L_{1}}$亮．<br>故答案为：$\\mathrm{L_{1}}$，$\\mathrm{L_{2}}$，1：1，2：3，2：3，$\\mathrm{L_{2}}$．<br>点评：本题考查了学生对欧姆定律、电功率公式、并联电路特点的掌握和运用，要求灵活选用公式推导．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”和“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的字样，它们中________的电阻大些，若灯丝的长度相同，________灯丝粗些．若将两灯并联起来，接在某一电源上，则两灯的电压之比是________，电流之比是________，实际消耗的功率之比是________，较亮的灯是________．",
+  "answerText": "$\\mathrm{L_{1}}$ $\\mathrm{L_{2}}$ 1：1 2：3 2：3 $\\mathrm{L_{2}}$\n分析：由灯的铭牌可知两灯的额定电压和额定功率，根据欧姆定律I=[图]和$P=UI$可得R=[图]，从而确定两灯灯丝电阻的大小关系，灯丝都是由钨做成，若长度相同，根据影响电阻大小的因素可知钨丝的粗细；若并联在同一电源上，可求电压、电流、实际功率关系，而灯的亮度取决于灯的实际功率，从而判断哪个灯较亮．\n解答：∵I=[图]，$P=UI$，\n∴R=[图]，\n∵两灯的额定电压相同，$\\mathrm{L_{1}}$的额定功率比$\\mathrm{L_{2}}$的额定功率小，\n∴$\\mathrm{L_{1}}$的电阻比$\\mathrm{L_{2}}$的电阻大；\n∵灯丝都是由钨做成，长度相同，\n∴$\\mathrm{L_{1}}$的灯丝横截面积比$\\mathrm{L_{2}}$的小，即$\\mathrm{L_{2}}$的灯丝粗些；\n若将两灯并联接在某一电源上，\n$\\mathrm{U_{1}}$：$U_{2}=1$：1，\n$\\mathrm{I_{1}}$：$I_{2}=R_{2}$：$R_{1}=$[图]：[图]$=2$：3，\n$\\mathrm{P_{1}}$：$P_{2}=$[图]：[图]$=R_{2}$：$R_{1}=2$：3，\n∴$\\mathrm{L_{2}}$比$\\mathrm{L_{1}}$亮．\n故答案为：$\\mathrm{L_{1}}$，$\\mathrm{L_{2}}$，1：1，2：3，2：3，$\\mathrm{L_{2}}$．\n点评：本题考查了学生对欧姆定律、电功率公式、并联电路特点的掌握和运用，要求灵活选用公式推导．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19320.png",
+      "local": "images/37/377b7c7ea03108591294fde9b6ea04266a23be51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/34759.png",
+      "local": "images/e2/e26966a74d1b43a9370b20ca2caab41c1fe0ffeb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176839.png",
+      "local": "images/9c/9c069c7d4608e2c3a6990f7a62679fe200696fbb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19014.png",
+      "local": "images/95/95f8eaa3ecada6cad6388730bcf756261132495c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19015.png",
+      "local": "images/06/06bb43f477709ed10793923403239abc80b01395.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4cbc5c5ced52c5c5c3f7bdc5c4041a86",
+  "textHash": "b63d9cd06ea1bc24962f",
+  "crawledAt": "2026-12-12T08:41:08.258Z"
+}

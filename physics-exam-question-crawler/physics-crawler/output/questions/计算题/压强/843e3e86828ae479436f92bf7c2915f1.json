@@ -1,0 +1,33 @@
+{
+  "id": "843e3e86828ae479436f92bf7c2915f1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201602/38/29b2c797.png\">一个正方体物体的边长为L，浸没在某种液体中时的情况如图，物体上表面到液面的距离为h，液体的密度为$\\rho$，求：<br>（1）物体上表面所受液体的压强和压力；<br>（2）物体下表面所受液体的压强和压力；<br>（3）请利用浮力产生的原因，推导出阿基米德原理．",
+  "options": [],
+  "answer": "<b>分析</b> 根据液体压强公式$p=\\rho gh$、压强公式的变形公式$F=pS$、浮力公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，推导证明．</p><p><b>解答</b> 解：（1）物体上表面到液面的距离为h，则：<br>上表面受到的压强为$p_{1}=\\rho gh$，<br>根据p=$\\frac{F}{S}$可得受到的压力为$F_{1}=p_{1}S=\\rho ghL^{2}$；<br>（2）物体下表面所处的深度h′$=h+L$，则下表面受到的液体压强为$p_{2}=\\rho gh$′$=\\rho g$（h+L），受到的压力为$F_{2}=p_{2}S=\\rho g$（h+L）$L^{2}$；<br>（3）因此液体对正方体产生一个向上的压力和向下的压力不相等，<br>压力差$F_{\\text{浮}}=\\Delta F=F_{2}-F_{1}=\\rho g$（h+L）$L^{2}-\\rho ghL^{2}=\\rho gL^{3}=\\rho gV=\\rho gV_{\\text{排}}$．</p><p><b>点评</b> 本题考查了：液体压强公式$P=\\rho gh$、压强公式的变形公式$F=pS$、浮力公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，理解公式的意义，推导证明过程难度不大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．[图]一个正方体物体的边长为L，浸没在某种液体中时的情况如图，物体上表面到液面的距离为h，液体的密度为$\\rho$，求：\n（1）物体上表面所受液体的压强和压力；\n（2）物体下表面所受液体的压强和压力；\n（3）请利用浮力产生的原因，推导出阿基米德原理．",
+  "answerText": "分析 根据液体压强公式$p=\\rho gh$、压强公式的变形公式$F=pS$、浮力公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，推导证明．\n解答 解：（1）物体上表面到液面的距离为h，则：\n上表面受到的压强为$p_{1}=\\rho gh$，\n根据p=$\\frac{F}{S}$可得受到的压力为$F_{1}=p_{1}S=\\rho ghL^{2}$；\n（2）物体下表面所处的深度h′$=h+L$，则下表面受到的液体压强为$p_{2}=\\rho gh$′$=\\rho g$（h+L），受到的压力为$F_{2}=p_{2}S=\\rho g$（h+L）$L^{2}$；\n（3）因此液体对正方体产生一个向上的压力和向下的压力不相等，\n压力差$F_{\\text{浮}}=\\Delta F=F_{2}-F_{1}=\\rho g$（h+L）$L^{2}-\\rho ghL^{2}=\\rho gL^{3}=\\rho gV=\\rho gV_{\\text{排}}$．\n点评 本题考查了：液体压强公式$P=\\rho gh$、压强公式的变形公式$F=pS$、浮力公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，理解公式的意义，推导证明过程难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201602/38/29b2c797.png",
+      "local": "images/4f/4f37a2ee574632f10cfea4e474d74092baa178b6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_843e3e86828ae479436f92bf7c2915f1",
+  "textHash": "1e78c7055dbeb2530716",
+  "crawledAt": "2026-12-12T09:27:02.943Z"
+}

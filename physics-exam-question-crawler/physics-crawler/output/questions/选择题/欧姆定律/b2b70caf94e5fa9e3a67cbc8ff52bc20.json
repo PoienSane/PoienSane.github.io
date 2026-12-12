@@ -1,0 +1,41 @@
+{
+  "id": "b2b70caf94e5fa9e3a67cbc8ff52bc20",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年江苏省常州市西藏民族中学八年级（下）第二次段考物理试卷（一）（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示的四个电路中，电源电压U相同，$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，电路消耗的总功率由大到小的顺序是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350006_ST/images0.png\"><br>A．甲、乙、丙、丁<br>B．丁、丙、乙、甲<br>C．丁、甲、乙、丙<br>D．丙、乙、甲、丁",
+  "options": [],
+  "answer": "<em>分析：</em>要判断电路的总功率大小，需要先分析四个电路的总电阻大小．",
+  "analysis": "两个电阻串联时，总电阻比任何一个电阻都大；两个电阻并联时，总电阻比任何一个电阻都小．<br>因为电源电压都相同，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350006_DA/0.png\">可知，电阻越小功率越大．<br><em>解答：</em>解：因为电阻并联时阻值最小，串联时阻值最大．阻值由小到大依次是：丁、甲、乙、丙．<br>由 P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350006_DA/1.png\">可知，电阻越小，功率越大；电功率由大到小依次是：丁、甲、乙、丙．<br>故选C．<br><em>点评：</em>本题主要考查电阻的串联和并联以及电功率的公式，解答时要先分析电阻大小关系，再根据电功率的公式分析电功率大小关系．",
+  "answerIsImage": false,
+  "stemText": "如图所示的四个电路中，电源电压U相同，$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，电路消耗的总功率由大到小的顺序是（ ）\n[图]\nA．甲、乙、丙、丁\nB．丁、丙、乙、甲\nC．丁、甲、乙、丙\nD．丙、乙、甲、丁",
+  "answerText": "分析：要判断电路的总功率大小，需要先分析四个电路的总电阻大小． 两个电阻串联时，总电阻比任何一个电阻都大；两个电阻并联时，总电阻比任何一个电阻都小．\n因为电源电压都相同，根据公式P=[图]可知，电阻越小功率越大．\n解答：解：因为电阻并联时阻值最小，串联时阻值最大．阻值由小到大依次是：丁、甲、乙、丙．\n由 P=[图]可知，电阻越小，功率越大；电功率由大到小依次是：丁、甲、乙、丙．\n故选C．\n点评：本题主要考查电阻的串联和并联以及电功率的公式，解答时要先分析电阻大小关系，再根据电功率的公式分析电功率大小关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350006_ST/images0.png",
+      "local": "images/cc/cc0598c50fc6971c2eddf50ac5d59ff51ebf5c22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350006_DA/0.png",
+      "local": "images/40/40940c121db90d81acbcef9b9c6a8d9f24b9d654.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350006_DA/1.png",
+      "local": "images/3b/3b8308c5925a5c9dd297f2083860123cefab53b8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b2b70caf94e5fa9e3a67cbc8ff52bc20",
+  "textHash": "6287b4b4745f05debcdb",
+  "crawledAt": "2026-12-11T13:49:44.541Z"
+}

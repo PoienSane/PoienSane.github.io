@@ -1,0 +1,33 @@
+{
+  "id": "c5a826d91e7e84d00c860c4e471b2641",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "9．一个圆柱形容器放在水平桌面上，如图甲所示，容器中立放着一个均匀实心圆柱体M，现慢慢向容器中加水，加入的水对容器底的压强$p_{\\text{水}}$与所加水的质量m的关系如图丙所示，容器足够高，在整个过程中无水溢出，M的底面始终与容器中的水面平行．当加入的水等于$3\\,\\mathrm{kg}$时，物体M刚好漂浮且露出水面的高度为$4\\,\\mathrm{cm}$，如图乙所示（已知$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．求：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201605/170/794b84c7.png\"><br>（1）求圆柱体M刚好漂浮时容器中水的深度；<br>（2）求圆柱体M的密度；<br>（3）当容器中加入足够多的水后，把正方体放在圆柱体M上，圆柱体刚好浸没，则该正方体的重力为多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）圆柱体M刚好漂浮时加入的水等于$3\\,\\mathrm{kg}$时，由图读出此时的水的压强，利用$p=\\rho gh$求出水的深度；<br>（2）根据物体M刚好漂浮且露在水面外的长度和水的深度，即可求出M的高度H，<br>物体M刚好漂浮时浮力与重力，利用阿基米德原理和密度公式列出等式即可求出M的密度$\\rho _{M}$；<br>（3）利用$p=\\rho gh$求出此时水的深度，根据加入的水等于$7\\,\\mathrm{kg}$与$3\\,\\mathrm{kg}$时压强的变化和所加水的质量m的变化求出圆柱体的底面积．然后可求圆柱体的体积，圆柱体刚好浸没在水中时，圆柱体重加上正方体重等于圆柱体受到的浮力，据此求正方体重力．</p><p><b>解答</b> 解：（1）当加入的水$m_{\\text{水}}=3\\,\\mathrm{kg}$时，$p_{\\text{水}}=0.6\\times 10^{3}\\,\\mathrm{Pa}$，<br>由$p=\\rho gh$可得，水的深度h=$\\frac{{p}_{\\text{水}}}{{ρ}_{\\text{水}}g}=\\frac{0.6×1{0}^{3}Pa}{1.0×1{0}^{3}kg/{m}^{3}×10N/kg}=0.06\\,\\mathrm{m}=6\\,\\mathrm{cm}$；<br>（2）由于物体M刚好漂浮且露出水面的高度为$4\\,\\mathrm{cm}$，则物体M的高度$H=h+h_{\\text{露}}=6\\,\\mathrm{cm}+4\\,\\mathrm{cm}=10\\,\\mathrm{cm}$；<br>由漂浮条件可知：$F_{\\text{浮}}=G$，<br>即：$\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{物}}\\,\\mathrm{V}_{\\text{物}}\\,\\mathrm{g}$，<br>则$\\rho _{\\text{水}}Sh_{\\text{浸}}\\,\\mathrm{g}=\\rho _{\\text{物}}SHg$，<br>所以$\\rho _{\\text{物}}=\\frac{{h}_{\\text{浸}}}{H}\\rho _{\\text{水}}=\\frac{6cm}{10cm}\\times 1\\times 10^{3}$ $kg/m^{3}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）由$\\rho =\\frac{m}{V}$可得，<br>$3\\,\\mathrm{kg}$水的体积$V_{\\text{水}}=\\frac{{m}_{\\text{水}}}{{ρ}_{\\text{水}}}=\\frac{3kg}{1.0×1{0}^{3}kg/{m}^{3}}=3\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>圆柱体周围的水的底面积$S_{\\text{水}}=\\frac{{V}_{\\text{水}}}{h}=\\frac{3×1{0}^{-3}{m}^{3}}{0.06m}=0.05\\,\\mathrm{m^{2}}$，<br>由于加入的水等于$7\\,\\mathrm{kg}$与$3\\,\\mathrm{kg}$时压强分别为$1.0\\times 10^{3}\\,\\mathrm{Pa}$、$0.6\\times 10^{3}\\,\\mathrm{Pa}$，<br>由p=$\\frac{F}{S}=\\frac{G}{S}$得：<br>容器的底面积S=$\\frac{△G}{△p}=\\frac{△mg}{△p}=\\frac{（7kg-3kg）×10N/kg}{1.0×1{0}^{3}Pa-0.6×1{0}^{3}Pa}=0.1\\,\\mathrm{m^{2}}$．<br>圆柱体的底面积$S_{\\text{圆柱体}}=S-S_{\\text{水}}=0.1\\,\\mathrm{m^{2}}-0.05\\,\\mathrm{m^{2}}=0.05\\,\\mathrm{m^{2}}$，<br>则圆柱体的体积$V=Sh=0.05\\,\\mathrm{m^{2}}\\times 0.1\\,\\mathrm{m}=0.005\\,\\mathrm{m^{3}}$，<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.005\\,\\mathrm{m^{3}}=50\\,\\mathrm{N}$<br>圆柱体M的重力$G_{M}=mg=\\rho Vg=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.005\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=30\\,\\mathrm{N}$，<br>$G_{\\text{正方体}}=F_{\\text{浮}}-G_{M}=50\\,\\mathrm{N}-30\\,\\mathrm{N}=20\\,\\mathrm{N}$．<br>答：（1）圆柱体M刚好漂浮时容器中水的深度为$6\\,\\mathrm{cm}$；<br>（2）圆柱体M的密度为$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）该正方体的重力为$20\\,\\mathrm{N}$．</p><p><b>点评</b> 本题考查了学生对密度公式、液体压强公式、压强定义式的掌握和运用，难点根据水的压强的增加量和加水的质量求出底面积．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "9．一个圆柱形容器放在水平桌面上，如图甲所示，容器中立放着一个均匀实心圆柱体M，现慢慢向容器中加水，加入的水对容器底的压强$p_{\\text{水}}$与所加水的质量m的关系如图丙所示，容器足够高，在整个过程中无水溢出，M的底面始终与容器中的水面平行．当加入的水等于$3\\,\\mathrm{kg}$时，物体M刚好漂浮且露出水面的高度为$4\\,\\mathrm{cm}$，如图乙所示（已知$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．求：\n[图]\n（1）求圆柱体M刚好漂浮时容器中水的深度；\n（2）求圆柱体M的密度；\n（3）当容器中加入足够多的水后，把正方体放在圆柱体M上，圆柱体刚好浸没，则该正方体的重力为多少？",
+  "answerText": "分析 （1）圆柱体M刚好漂浮时加入的水等于$3\\,\\mathrm{kg}$时，由图读出此时的水的压强，利用$p=\\rho gh$求出水的深度；\n（2）根据物体M刚好漂浮且露在水面外的长度和水的深度，即可求出M的高度H，\n物体M刚好漂浮时浮力与重力，利用阿基米德原理和密度公式列出等式即可求出M的密度$\\rho _{M}$；\n（3）利用$p=\\rho gh$求出此时水的深度，根据加入的水等于$7\\,\\mathrm{kg}$与$3\\,\\mathrm{kg}$时压强的变化和所加水的质量m的变化求出圆柱体的底面积．然后可求圆柱体的体积，圆柱体刚好浸没在水中时，圆柱体重加上正方体重等于圆柱体受到的浮力，据此求正方体重力．\n解答 解：（1）当加入的水$m_{\\text{水}}=3\\,\\mathrm{kg}$时，$p_{\\text{水}}=0.6\\times 10^{3}\\,\\mathrm{Pa}$，\n由$p=\\rho gh$可得，水的深度h=$\\frac{{p}_{\\text{水}}}{{ρ}_{\\text{水}}g}=\\frac{0.6×1{0}^{3}Pa}{1.0×1{0}^{3}kg/{m}^{3}×10N/kg}=0.06\\,\\mathrm{m}=6\\,\\mathrm{cm}$；\n（2）由于物体M刚好漂浮且露出水面的高度为$4\\,\\mathrm{cm}$，则物体M的高度$H=h+h_{\\text{露}}=6\\,\\mathrm{cm}+4\\,\\mathrm{cm}=10\\,\\mathrm{cm}$；\n由漂浮条件可知：$F_{\\text{浮}}=G$，\n即：$\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{物}}\\,\\mathrm{V}_{\\text{物}}\\,\\mathrm{g}$，\n则$\\rho _{\\text{水}}Sh_{\\text{浸}}\\,\\mathrm{g}=\\rho _{\\text{物}}SHg$，\n所以$\\rho _{\\text{物}}=\\frac{{h}_{\\text{浸}}}{H}\\rho _{\\text{水}}=\\frac{6cm}{10cm}\\times 1\\times 10^{3}$ $kg/m^{3}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）由$\\rho =\\frac{m}{V}$可得，\n$3\\,\\mathrm{kg}$水的体积$V_{\\text{水}}=\\frac{{m}_{\\text{水}}}{{ρ}_{\\text{水}}}=\\frac{3kg}{1.0×1{0}^{3}kg/{m}^{3}}=3\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n圆柱体周围的水的底面积$S_{\\text{水}}=\\frac{{V}_{\\text{水}}}{h}=\\frac{3×1{0}^{-3}{m}^{3}}{0.06m}=0.05\\,\\mathrm{m^{2}}$，\n由于加入的水等于$7\\,\\mathrm{kg}$与$3\\,\\mathrm{kg}$时压强分别为$1.0\\times 10^{3}\\,\\mathrm{Pa}$、$0.6\\times 10^{3}\\,\\mathrm{Pa}$，\n由p=$\\frac{F}{S}=\\frac{G}{S}$得：\n容器的底面积S=$\\frac{△G}{△p}=\\frac{△mg}{△p}=\\frac{（7kg-3kg）×10N/kg}{1.0×1{0}^{3}Pa-0.6×1{0}^{3}Pa}=0.1\\,\\mathrm{m^{2}}$．\n圆柱体的底面积$S_{\\text{圆柱体}}=S-S_{\\text{水}}=0.1\\,\\mathrm{m^{2}}-0.05\\,\\mathrm{m^{2}}=0.05\\,\\mathrm{m^{2}}$，\n则圆柱体的体积$V=Sh=0.05\\,\\mathrm{m^{2}}\\times 0.1\\,\\mathrm{m}=0.005\\,\\mathrm{m^{3}}$，\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.005\\,\\mathrm{m^{3}}=50\\,\\mathrm{N}$\n圆柱体M的重力$G_{M}=mg=\\rho Vg=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.005\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=30\\,\\mathrm{N}$，\n$G_{\\text{正方体}}=F_{\\text{浮}}-G_{M}=50\\,\\mathrm{N}-30\\,\\mathrm{N}=20\\,\\mathrm{N}$．\n答：（1）圆柱体M刚好漂浮时容器中水的深度为$6\\,\\mathrm{cm}$；\n（2）圆柱体M的密度为$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）该正方体的重力为$20\\,\\mathrm{N}$．\n点评 本题考查了学生对密度公式、液体压强公式、压强定义式的掌握和运用，难点根据水的压强的增加量和加水的质量求出底面积．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201605/170/794b84c7.png",
+      "local": "images/03/03870b191c2bccc750c26ce96637ff3822bef27a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 62,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c5a826d91e7e84d00c860c4e471b2641",
+  "textHash": "002481fe5ae02ecff42f",
+  "crawledAt": "2026-12-12T09:00:45.481Z"
+}

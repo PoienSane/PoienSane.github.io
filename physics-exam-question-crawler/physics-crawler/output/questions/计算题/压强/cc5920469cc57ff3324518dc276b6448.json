@@ -1,0 +1,33 @@
+{
+  "id": "cc5920469cc57ff3324518dc276b6448",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6953be0fb1.png\">我国长江三峡工程是当今世界最大的水利枢纽工程．至2006年6月1日，三峡蓄水达海拔$135\\,\\mathrm{m}$水位，如图所示．三峡大坝设有23个泄洪深孔，深孔横截面积$63\\,\\mathrm{m^{2}}$．（取 $g=10\\,\\mathrm{N/kg}$）求：<br>（1）设坝区河底海拔高$50\\,\\mathrm{m}$，当水位达$135\\,\\mathrm{m}$时，三峡大坝所受长江水的最大压强多大？<br>（2）设三峡大坝各深孔同时泄洪，水流速$v=20\\,\\mathrm{m/s}$，该大坝每秒钟泄下的洪水是多少吨？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）当水位达$135\\,\\mathrm{m}$时，三峡大坝最大水深$h=135\\,\\mathrm{m}-50\\,\\mathrm{m}=85\\,\\mathrm{m}$，<br>大坝最底处压强最大，$p_{\\text{大}}=\\rho _{\\text{水}}gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 85\\,\\mathrm{m}=8.5\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）每秒钟泄下的洪水体积：<br>$V=63\\,\\mathrm{m^{2}}\\times 23\\times 20\\,\\mathrm{m}=28980\\,\\mathrm{m^{3}}$，<br>每秒钟泄下的洪水质量：<br>$m=\\rho _{\\text{水}}\\,\\mathrm{V}=28980\\,\\mathrm{m^{3}}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=28980\\times 10^{3}\\,\\mathrm{kg}=28980\\,\\mathrm{t}$．<br>答：（1）三峡大坝所受长江水的最大压强为$8.5\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）该大坝每秒钟泄下的洪水是28980t．<br>分析：（1）求出水深h，大坝最底处压强最大，利用液体压强公式求三峡大坝所受长江水的最大压强；<br>（2）先求出每秒泄下洪水的体积，再利用密度公式求泄下洪水的质量．<br>点评：本题考查了学生对液体压强公式、密度公式的掌握和应用，分析题图确定水深h是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]我国长江三峡工程是当今世界最大的水利枢纽工程．至2006年6月1日，三峡蓄水达海拔$135\\,\\mathrm{m}$水位，如图所示．三峡大坝设有23个泄洪深孔，深孔横截面积$63\\,\\mathrm{m^{2}}$．（取 $g=10\\,\\mathrm{N/kg}$）求：\n（1）设坝区河底海拔高$50\\,\\mathrm{m}$，当水位达$135\\,\\mathrm{m}$时，三峡大坝所受长江水的最大压强多大？\n（2）设三峡大坝各深孔同时泄洪，水流速$v=20\\,\\mathrm{m/s}$，该大坝每秒钟泄下的洪水是多少吨？",
+  "answerText": "解：（1）当水位达$135\\,\\mathrm{m}$时，三峡大坝最大水深$h=135\\,\\mathrm{m}-50\\,\\mathrm{m}=85\\,\\mathrm{m}$，\n大坝最底处压强最大，$p_{\\text{大}}=\\rho _{\\text{水}}gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 85\\,\\mathrm{m}=8.5\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）每秒钟泄下的洪水体积：\n$V=63\\,\\mathrm{m^{2}}\\times 23\\times 20\\,\\mathrm{m}=28980\\,\\mathrm{m^{3}}$，\n每秒钟泄下的洪水质量：\n$m=\\rho _{\\text{水}}\\,\\mathrm{V}=28980\\,\\mathrm{m^{3}}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=28980\\times 10^{3}\\,\\mathrm{kg}=28980\\,\\mathrm{t}$．\n答：（1）三峡大坝所受长江水的最大压强为$8.5\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）该大坝每秒钟泄下的洪水是28980t．\n分析：（1）求出水深h，大坝最底处压强最大，利用液体压强公式求三峡大坝所受长江水的最大压强；\n（2）先求出每秒泄下洪水的体积，再利用密度公式求泄下洪水的质量．\n点评：本题考查了学生对液体压强公式、密度公式的掌握和应用，分析题图确定水深h是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6953be0fb1.png",
+      "local": "images/43/43537f102f54f76b58b137234ceeb8dca929dcc3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cc5920469cc57ff3324518dc276b6448",
+  "textHash": "6bf434b23ca2497b1bdb",
+  "crawledAt": "2026-12-12T08:55:34.023Z"
+}

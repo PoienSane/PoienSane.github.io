@@ -1,0 +1,41 @@
+{
+  "id": "3d4a72d74eed487aeb5a16e65a1c67dc",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路中，电源电压保持不变，当滑动变阻器的滑键P自a向b移动过程中，图中各电表示数变化的情况是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_ST/SYS201905190911467848589316_ST.001.png\" width=\"145\" height=\"93\"></p><p>A. A、A1、A2变大，V变小。 B. A、A1、V变大，A2变小。</p><p>C. A、A2、V变小，A1变大。 D. A、A1、V变小，A2变大。</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>当滑动变阻器的滑键P自a向b移动过程中，滑动变阻器接入电路的电阻变大，由电阻并联的特点知，R1、R2并联后的总电阻变大，再与R3串联后的总电阻也变大，根据欧姆定律<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_DA/SYS201905190911467848589316_DA.001.png\" width=\"38\" height=\"33\" class=\"math-img\">可知，该支路的电流变小，故电流表A的示数变小；</p><p>电流变小，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_DA/SYS201905190911467848589316_DA.002.png\" width=\"52\" height=\"19\" class=\"math-img\">知，R3两端的电压变小，故电压表V的示数变小；</p><p>根据串联电路总电压等于各分电压之和可知，R1、R2并联后两端的电压变大，</p><p>再根据欧姆定律<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_DA/SYS201905190911467848589316_DA.001.png\" width=\"38\" height=\"33\" class=\"math-img\">可知，通过R1支路的电流变大，电流表A1的示数变大；</p><p>因并联电路干路电流等于各支路电流之和，电流表A的示数变小，则电流表A2的示数一定变小。</p><p>故C正确，ABD错误。</p><p>故选C。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，电源电压保持不变，当滑动变阻器的滑键P自a向b移动过程中，图中各电表示数变化的情况是\n[图]\nA. A、A1、A2变大，V变小。 B. A、A1、V变大，A2变小。\nC. A、A2、V变小，A1变大。 D. A、A1、V变小，A2变大。",
+  "answerText": "C 【解析】\n当滑动变阻器的滑键P自a向b移动过程中，滑动变阻器接入电路的电阻变大，由电阻并联的特点知，R1、R2并联后的总电阻变大，再与R3串联后的总电阻也变大，根据欧姆定律[图]可知，该支路的电流变小，故电流表A的示数变小；\n电流变小，根据[图]知，R3两端的电压变小，故电压表V的示数变小；\n根据串联电路总电压等于各分电压之和可知，R1、R2并联后两端的电压变大，\n再根据欧姆定律[图]可知，通过R1支路的电流变大，电流表A1的示数变大；\n因并联电路干路电流等于各支路电流之和，电流表A的示数变小，则电流表A2的示数一定变小。\n故C正确，ABD错误。\n故选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_ST/SYS201905190911467848589316_ST.001.png",
+      "local": "images/f2/f2fc56da890a5c52751f8feb106f81b182426b7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_DA/SYS201905190911467848589316_DA.001.png",
+      "local": "images/ae/aedebd8a67a0f83a4089f7aec58d265b88aa8a42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/19/09/60b35714/SYS201905190911467848589316_DA/SYS201905190911467848589316_DA.002.png",
+      "local": "images/3e/3e742266dc268043f7bfbddf32caceb565095428.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3d4a72d74eed487aeb5a16e65a1c67dc",
+  "textHash": "d419b14743c6d407fe4f",
+  "crawledAt": "2026-12-12T09:07:43.653Z"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "c21678cd06a537498526e6697c91e846",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图，电源电压恒定，闭合开关S，滑片P从左端移动到右端的过程中，电流表示数由I1变到I2，电压表示数变化量的绝对值为$\\Delta U$，则下列说法正确的是 </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.001.png\" width=\"169\" height=\"129\"></p><p>A. 电阻R2的阻值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.002.png\" width=\"32\" height=\"35\" class=\"math-img\"></p><p>B. 电阻R1的功率变化量为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.003.png\" width=\"87\" height=\"22\" class=\"math-img\"></p><p>C. 整个电路的功率变化范围为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.004.png\" width=\"32\" height=\"41\">～<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.005.png\" width=\"39\" height=\"38\" class=\"math-img\"></p><p>D. 电源电压为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.006.png\" width=\"32\" height=\"38\" class=\"math-img\"></p>",
+  "options": [],
+  "answer": "BC",
+  "analysis": "【解析】</p><p>（1）闭合开关S，电流表测电路中电流，V测R2两端电压，滑片P在左端时，电路为R1的简单电路，滑片P在右端时，R1、R2串联，由于滑片P在左端时，电压表V示数为零，则滑片P在右端时电压表V测R2两端电压，所以，电压表示数变化量为R1、R2串联时R2两端电压；据此即可利用欧姆定律求出R2的阻值；<br>（2）根据串联电路特点和欧姆定律先得出电源电压的表达式；然后解得电源电压；<br>（3）利用$P=I2R$求出R1的功率变化量；<br>（4）利用$P=UI$求出总功率变化范围。</p><p>（1）闭合开关S，滑片P在左端时，电路为R1的简单电路，则电路中电流为I1，电压表V示数为零，滑片P在右端时，R1、R2串联，则电路中电流为I2，电压表V测R2两端电压，所以电压表示数变化量为R2两端电压，即$U2=\\Delta U$；根据欧姆定律可得电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.001.png\" width=\"92\" height=\"38\" class=\"math-img\">，故A错误；</p><p>（2）根据串联电路特点和欧姆定律得：</p><p>滑片P在左端时，电源电压$U=I1R1--------------$①</p><p>滑片P在右端时，电源电压$U=I2R1+U2=I2R1+\\Delta U----------$②</p><p>解①②得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.002.png\" width=\"71\" height=\"35\" class=\"math-img\">，电源电压<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.003.png\" width=\"117\" height=\"38\" class=\"math-img\">，故D错误；</p><p>（3）R1的功率变化量<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.004.png\" width=\"506\" height=\"35\">，故B正确；</p><p>（4）滑片P在左端时，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.005.png\" width=\"222\" height=\"42\">，</p><p>滑片P在右端时，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.006.png\" width=\"227\" height=\"38\">，</p><p>所以总功率变化范围为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.007.png\" width=\"34\" height=\"42\">-<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.008.png\" width=\"39\" height=\"38\" class=\"math-img\">，故C正确。</p><p>故选BC。</p>",
+  "answerIsImage": false,
+  "stemText": "如图，电源电压恒定，闭合开关S，滑片P从左端移动到右端的过程中，电流表示数由I1变到I2，电压表示数变化量的绝对值为$\\Delta U$，则下列说法正确的是 \n[图]\nA. 电阻R2的阻值为[图]\nB. 电阻R1的功率变化量为[图]\nC. 整个电路的功率变化范围为[图]～[图]\nD. 电源电压为[图]",
+  "answerText": "BC 【解析】\n（1）闭合开关S，电流表测电路中电流，V测R2两端电压，滑片P在左端时，电路为R1的简单电路，滑片P在右端时，R1、R2串联，由于滑片P在左端时，电压表V示数为零，则滑片P在右端时电压表V测R2两端电压，所以，电压表示数变化量为R1、R2串联时R2两端电压；据此即可利用欧姆定律求出R2的阻值；\n（2）根据串联电路特点和欧姆定律先得出电源电压的表达式；然后解得电源电压；\n（3）利用$P=I2R$求出R1的功率变化量；\n（4）利用$P=UI$求出总功率变化范围。\n（1）闭合开关S，滑片P在左端时，电路为R1的简单电路，则电路中电流为I1，电压表V示数为零，滑片P在右端时，R1、R2串联，则电路中电流为I2，电压表V测R2两端电压，所以电压表示数变化量为R2两端电压，即$U2=\\Delta U$；根据欧姆定律可得电阻[图]，故A错误；\n（2）根据串联电路特点和欧姆定律得：\n滑片P在左端时，电源电压$U=I1R1--------------$①\n滑片P在右端时，电源电压$U=I2R1+U2=I2R1+\\Delta U----------$②\n解①②得：[图]，电源电压[图]，故D错误；\n（3）R1的功率变化量[图]，故B正确；\n（4）滑片P在左端时，[图]，\n滑片P在右端时，[图]，\n所以总功率变化范围为[图]-[图]，故C正确。\n故选BC。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.001.png",
+      "local": "images/b7/b7a9f9b46fb797dbd1c0662cd31d8276637826bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.002.png",
+      "local": "images/d3/d3e262c1e06bbf0fa97bef38ec6de492a997909e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.003.png",
+      "local": "images/b3/b3327684995d7108eed3ca39dde2d12f8815b5f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.004.png",
+      "local": "images/c4/c47f1ceebcf231e709905c2786bcec804a67e9b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.005.png",
+      "local": "images/ff/ff67bac2b98551c7c3da631e435bf9654eb9246b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_ST/SYS201905290836290309330682_ST.006.png",
+      "local": "images/11/11aea017f40df492ec98358277b1e1a774775683.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.001.png",
+      "local": "images/0f/0f22b3aa7062a850d9efcd52767d7e0ecabfb440.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.002.png",
+      "local": "images/63/631dd47907fc4d079a0575ff1d520488d0f2d3e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.003.png",
+      "local": "images/22/227e41bb0e2bf59daf1f65d2ef6721b0bc9f968b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.004.png",
+      "local": "images/31/318f5b982880c27de92d2ccd8fdf366d37439464.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.005.png",
+      "local": "images/16/162bec271d4af3e7034c3eba831e0bdcc93a6787.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.006.png",
+      "local": "images/36/36942c8525af662aef6a8f03eab38ded59818f46.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.007.png",
+      "local": "images/1e/1e92893da049bf84dc282a66dca33e3940ea0daf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/29/08/694425d0/SYS201905290836290309330682_DA/SYS201905290836290309330682_DA.008.png",
+      "local": "images/b7/b7b7b31c06ff5b40c50280cef48139764f2e515e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c21678cd06a537498526e6697c91e846",
+  "textHash": "29c036ccef4984dab880",
+  "crawledAt": "2026-12-12T09:12:30.619Z"
+}

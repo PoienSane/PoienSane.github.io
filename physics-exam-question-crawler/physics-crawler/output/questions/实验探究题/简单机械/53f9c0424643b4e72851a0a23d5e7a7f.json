@@ -1,0 +1,49 @@
+{
+  "id": "53f9c0424643b4e72851a0a23d5e7a7f",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5284885c4dd91.png\">在探究“斜面的机械效率高低与斜面的粗糙程度有什么关系”的实验中，用沿斜面向上的力F拉动小车，使小车从斜面底端匀速运动到斜面顶端，如图所示．多次改变斜面的粗糙程度，部分实验数据记录在下面的表格中，根据表格中数据回答下列问题：<br><table><tbody><tr><td>斜面粗糙程度</td><td>物重<br>$G/N$</td><td>斜面高度$h/m$</td><td>沿斜面拉力$F/N$</td><td>斜面长<br>$S/m$</td><td>有用功<br>$W_{\\text{有}}/J$</td><td>总功<br>$W_{\\text{总}}/J$</td><td>机械效率$\\eta$（%）</td></tr><tr><td>很粗糙</td><td>1</td><td>0.5</td><td>0.7</td><td>1</td><td>0.5</td><td>0.7</td><td>71</td></tr><tr><td>较粗糙</td><td>1</td><td>0.5</td><td>0.65</td><td>1</td><td>0.5</td><td>0.65</td><td>77</td></tr><tr><td>稍粗糙</td><td>1</td><td>0.5</td><td>0.6</td><td>1</td><td></td><td></td><td></td></tr></tbody></table>（1）当斜面粗糙程度“稍粗糙”时，做的有用功为______J；拉力F做的总功为______J：斜面的机械效率为______%（小数位参照表中相关数据）．<br>（2）通过对上述实验数据的分析，可以获得该实验探究的初步结论是：斜面的机械效率跟斜面的粗糙程度______（选填“有关”或“无关”），斜面粗糙程度越小，斜面的机械效率越______（选填“高”或“低”）．<br>（3）当斜面粗糙程度为“很粗糙”时，物体在斜面上运动时受到的摩擦力是______ N．</p>",
+  "options": [],
+  "answer": "解：（1）由表中实验数据可知，$W_{\\text{有}}=Gh=1\\,\\mathrm{N}\\times 0.5\\,\\mathrm{m}=0.5\\,\\mathrm{J}$，总功$W_{\\text{总}}=Fs=0.6\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=0.6\\,\\mathrm{J}$；$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/291892.png\">$\\times 100\\%\\approx 83.3\\%$；<br>（2）由表中实验数据可知，斜面的机械效率跟斜面的粗糙程度有关，斜面粗糙程度越小，斜面的机械效率越高；<br>（3）当斜面粗糙程度为“很粗糙”时摩擦力的功$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有}}=0.7\\,\\mathrm{J}-0.5\\,\\mathrm{J}=0.2\\,\\mathrm{J}$，<br>∵$W_{\\text{额}}=fs$，<br>∴摩擦力f=<img src=\"https://thumb.zyjl.cn/pic5/latex/245606.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/379895.png\">$=0.2\\,\\mathrm{N}$．<br>故答案为：（1）0.5；0.6；83.3；（2）有关；高；（3）0.2．<br>分析：（1）由$W=Fs$可以求出有用功与总功，然后由效率公式求出斜面的效率．<br>（2）分析表中实验数据，然后得出结论．<br>（3）总功与有用功之差是额外功（克服摩擦力的功），然后由功的公式的变形公式求出摩擦力．<br>点评：熟练应用功的计算公式，知道有用功、总功与摩擦力功间的关系，认真分析表中实验数据即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在探究“斜面的机械效率高低与斜面的粗糙程度有什么关系”的实验中，用沿斜面向上的力F拉动小车，使小车从斜面底端匀速运动到斜面顶端，如图所示．多次改变斜面的粗糙程度，部分实验数据记录在下面的表格中，根据表格中数据回答下列问题：\n斜面粗糙程度 | 物重\n$G/N$ | 斜面高度$h/m$ | 沿斜面拉力$F/N$ | 斜面长\n$S/m$ | 有用功\n$W_{\\text{有}}/J$ | 总功\n$W_{\\text{总}}/J$ | 机械效率$\\eta$（%） | \n很粗糙 | 1 | 0.5 | 0.7 | 1 | 0.5 | 0.7 | 71 | \n较粗糙 | 1 | 0.5 | 0.65 | 1 | 0.5 | 0.65 | 77 | \n稍粗糙 | 1 | 0.5 | 0.6 | 1 | | | | \n（1）当斜面粗糙程度“稍粗糙”时，做的有用功为______J；拉力F做的总功为______J：斜面的机械效率为______%（小数位参照表中相关数据）．\n（2）通过对上述实验数据的分析，可以获得该实验探究的初步结论是：斜面的机械效率跟斜面的粗糙程度______（选填“有关”或“无关”），斜面粗糙程度越小，斜面的机械效率越______（选填“高”或“低”）．\n（3）当斜面粗糙程度为“很粗糙”时，物体在斜面上运动时受到的摩擦力是______ N．",
+  "answerText": "解：（1）由表中实验数据可知，$W_{\\text{有}}=Gh=1\\,\\mathrm{N}\\times 0.5\\,\\mathrm{m}=0.5\\,\\mathrm{J}$，总功$W_{\\text{总}}=Fs=0.6\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=0.6\\,\\mathrm{J}$；$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%\\approx 83.3\\%$；\n（2）由表中实验数据可知，斜面的机械效率跟斜面的粗糙程度有关，斜面粗糙程度越小，斜面的机械效率越高；\n（3）当斜面粗糙程度为“很粗糙”时摩擦力的功$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有}}=0.7\\,\\mathrm{J}-0.5\\,\\mathrm{J}=0.2\\,\\mathrm{J}$，\n∵$W_{\\text{额}}=fs$，\n∴摩擦力f=[图]$=$[图]$=0.2\\,\\mathrm{N}$．\n故答案为：（1）0.5；0.6；83.3；（2）有关；高；（3）0.2．\n分析：（1）由$W=Fs$可以求出有用功与总功，然后由效率公式求出斜面的效率．\n（2）分析表中实验数据，然后得出结论．\n（3）总功与有用功之差是额外功（克服摩擦力的功），然后由功的公式的变形公式求出摩擦力．\n点评：熟练应用功的计算公式，知道有用功、总功与摩擦力功间的关系，认真分析表中实验数据即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5284885c4dd91.png",
+      "local": "images/72/727dfcc5b63028fc3ceb55a839a7e5531e54d9cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18755.png",
+      "local": "images/8a/8af67f68daf3310c62ff08da7b5a13543f64b2b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/291892.png",
+      "local": "images/9e/9eb00eab978e2996241f123a56d10eccc6b668f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/245606.png",
+      "local": "images/53/530ab1174a34f9ba41f4aeb8d4080afe8c34aaf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/379895.png",
+      "local": "images/7f/7fb019f60ea180ef8c77acca6976567d4027df5b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_53f9c0424643b4e72851a0a23d5e7a7f",
+  "textHash": "52ad0fc54a4b93ff4828",
+  "crawledAt": "2026-12-12T09:53:46.677Z"
+}

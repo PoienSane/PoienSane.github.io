@@ -1,0 +1,53 @@
+{
+  "id": "99b8ff48c8e9576dad5714240601ef70",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bc29e502e.png\">在图中，A、B、C为三条引出线，由三个阻值相等的电阻组成，现用装有电池和电流表的检测器连接AB时，电流表示数I，当检测器与BC连接时，电流表的示数为<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">；当检测器与AC连接时，电流表的示数为<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">，试画出方框里的电路图．</p>",
+  "options": [],
+  "answer": "<em></em>解：如图所示<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bc2a17e16.png\"><br>分析：接AB时电流为I，AB间有一个电阻，接BC时电流为<img src=\"https://thumb.zyjl.cn/pic5/latex/255839.png\">，则BC间的阻值为AB间电阻的二倍，即两个电阻串联，接AC时，电流为<img src=\"https://thumb.zyjl.cn/pic5/latex/387143.png\">，则AC间的阻值为AB间的三倍，即三个电阻串联．<br>点评：会设计串联电路和并联电路，会设计出符合要求电路图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在图中，A、B、C为三条引出线，由三个阻值相等的电阻组成，现用装有电池和电流表的检测器连接AB时，电流表示数I，当检测器与BC连接时，电流表的示数为[图]；当检测器与AC连接时，电流表的示数为[图]，试画出方框里的电路图．",
+  "answerText": "解：如图所示\n[图]\n分析：接AB时电流为I，AB间有一个电阻，接BC时电流为[图]，则BC间的阻值为AB间电阻的二倍，即两个电阻串联，接AC时，电流为[图]，则AC间的阻值为AB间的三倍，即三个电阻串联．\n点评：会设计串联电路和并联电路，会设计出符合要求电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bc29e502e.png",
+      "local": "images/e2/e27d8d778c0fb3aaf2ab6ea1ab53c4f80e0c54d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bc2a17e16.png",
+      "local": "images/44/44d81db444acb0c6a6ec821e63d5b15b5dd3f84a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/255839.png",
+      "local": "images/14/14debf3e89c5fa5e58e9e98ac3f4562a2d7da05e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/387143.png",
+      "local": "images/11/11262eee9409e1fb415ed5b8b1f5b38cd5769f5f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_99b8ff48c8e9576dad5714240601ef70",
+  "textHash": "05fed2f817c568d6f8b1",
+  "crawledAt": "2026-12-12T08:58:38.773Z"
+}

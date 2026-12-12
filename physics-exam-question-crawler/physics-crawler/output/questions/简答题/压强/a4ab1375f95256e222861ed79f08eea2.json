@@ -1,0 +1,69 @@
+{
+  "id": "a4ab1375f95256e222861ed79f08eea2",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，一个质量为$500\\,\\mathrm{g}$，底面积为$100\\,\\mathrm{cm}2$的圆柱体容器（容器壁的厚度忽略不计）放在水平桌面的中央，容器中装有$1000\\,\\mathrm{cm}3$水，将一个重$5\\,\\mathrm{N}$的实心长方体A挂在弹簧测力计上，然后竖直浸入水中，当物体A刚好浸没在水中时（水未溢出且没有接触到容器底），弹簧测力计的读数为$3\\,\\mathrm{N}$，则此时水对容器底部的压力是 N，容器对水平桌面的压强是 Pa．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_ST/SYS201712301251166527506165_ST.001.png\" width=\"43\" height=\"160\"></p>",
+  "options": [],
+  "answer": "12；1700",
+  "analysis": "【解析】</p><p>试题分析：（1）根据称重法求出长方体浸没时物体所受的浮力，根据$F_{\\text{浮}}=\\rho gV$排求出长方体排开水的体积，长方体排开水的体积和原来水的体积之和即为总体积，根据$V=Sh$求出容器内水的深度，根据$p=\\rho gh$求出水对容器底部的压强，根据$F=pS$求出水对容器底的压强；</p><p>（2）根据$\\rho =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\">求出水的质量，根据$G=mg$求出水的重力和容器的重力，把容器、水以及长方体A看做整体，受到竖直向下容器、水、长方体A的重力和竖直向上的拉力、支持力的作用处于平衡状态，</p><p>根据力的平衡条件求出桌面对容器的支持力，支持力和容器最桌面的压力是一对相互作用力，二力大小相等，根据p=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.002.png\" width=\"13\" height=\"35\" class=\"math-img\">求出容器对桌面的压强．</p><p>解：（1）长方体浸没时物体所受的浮力：</p><p>$F_{\\text{浮}}=G$﹣F′$=5\\,\\mathrm{N}$﹣$3\\,\\mathrm{N}=2\\,\\mathrm{N}$，</p><p>由$F_{\\text{浮}}=\\rho gV$排可得，长方体排开水的体积：</p><p>$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.003.png\" width=\"29\" height=\"42\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.004.png\" width=\"182\" height=\"41\">$=2\\times 10$﹣$4\\,\\mathrm{m}3=200\\,\\mathrm{cm}3$，</p><p>容器内水的深度：</p><p>h=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.005.png\" width=\"63\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.006.png\" width=\"124\" height=\"46\">$=12\\,\\mathrm{cm}=0.12\\,\\mathrm{m}$，</p><p>水对容器底部的压强：</p><p>$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1200\\,\\mathrm{Pa}$，</p><p>由p=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.002.png\" width=\"13\" height=\"35\" class=\"math-img\">可得，水对容器底的压力：</p><p>$F=pS=1200\\,\\mathrm{Pa}\\times 100\\times 10$﹣$4\\,\\mathrm{m}2=12\\,\\mathrm{N}$；</p><p>（2）由$\\rho =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.007.png\" width=\"13\" height=\"35\" class=\"math-img\">可得，水的质量：</p><p>$m_{\\text{水}}=\\rho V_{\\text{水}}\\,\\mathrm{g}=1.0\\,\\mathrm{g/cm}3\\times 1000\\,\\mathrm{cm}3=1000\\,\\mathrm{g}=1\\,\\mathrm{kg}$，</p><p>水的重力：</p><p>$G_{\\text{水}}=m_{\\text{水}}\\,\\mathrm{g}=1\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=10\\,\\mathrm{N}$，</p><p>容器的重力：</p><p>G容$=m$容$g=500\\times 10$﹣$3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=5\\,\\mathrm{N}$，</p><p>把容器、水以及长方体A看做整体，受到竖直向下容器、水、长方体A的重力和竖直向上的拉力、支持力的作用处于平衡状态，</p><p>由力的平衡条件可得：</p><p>$G_{\\text{水}}+G$容+$G=F$′+F支持，</p><p>桌面对容器的支持力：</p><p>F支持$=G_{\\text{水}}+G$容+G﹣F′$=10\\,\\mathrm{N}+5\\,\\mathrm{N}+5\\,\\mathrm{N}$﹣$3\\,\\mathrm{N}=17\\,\\mathrm{N}$，</p><p>因支持力和容器最桌面的压力是一对相互作用力，</p><p>所以，容器对桌面的压力：</p><p>F′$=F$支持$=17\\,\\mathrm{N}$，</p><p>容器对桌面的压强：</p><p>p′$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.008.png\" width=\"29\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.009.png\" width=\"103\" height=\"41\">$=1700\\,\\mathrm{Pa}$．</p><p>故答案为：12；1700．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，一个质量为$500\\,\\mathrm{g}$，底面积为$100\\,\\mathrm{cm}2$的圆柱体容器（容器壁的厚度忽略不计）放在水平桌面的中央，容器中装有$1000\\,\\mathrm{cm}3$水，将一个重$5\\,\\mathrm{N}$的实心长方体A挂在弹簧测力计上，然后竖直浸入水中，当物体A刚好浸没在水中时（水未溢出且没有接触到容器底），弹簧测力计的读数为$3\\,\\mathrm{N}$，则此时水对容器底部的压力是 N，容器对水平桌面的压强是 Pa．\n[图]",
+  "answerText": "12；1700 【解析】\n试题分析：（1）根据称重法求出长方体浸没时物体所受的浮力，根据$F_{\\text{浮}}=\\rho gV$排求出长方体排开水的体积，长方体排开水的体积和原来水的体积之和即为总体积，根据$V=Sh$求出容器内水的深度，根据$p=\\rho gh$求出水对容器底部的压强，根据$F=pS$求出水对容器底的压强；\n（2）根据$\\rho =$[图]求出水的质量，根据$G=mg$求出水的重力和容器的重力，把容器、水以及长方体A看做整体，受到竖直向下容器、水、长方体A的重力和竖直向上的拉力、支持力的作用处于平衡状态，\n根据力的平衡条件求出桌面对容器的支持力，支持力和容器最桌面的压力是一对相互作用力，二力大小相等，根据p=[图]求出容器对桌面的压强．\n解：（1）长方体浸没时物体所受的浮力：\n$F_{\\text{浮}}=G$﹣F′$=5\\,\\mathrm{N}$﹣$3\\,\\mathrm{N}=2\\,\\mathrm{N}$，\n由$F_{\\text{浮}}=\\rho gV$排可得，长方体排开水的体积：\n$V_{\\text{排}}=$[图]$=$[图]$=2\\times 10$﹣$4\\,\\mathrm{m}3=200\\,\\mathrm{cm}3$，\n容器内水的深度：\nh=[图]$=$[图]$=12\\,\\mathrm{cm}=0.12\\,\\mathrm{m}$，\n水对容器底部的压强：\n$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1200\\,\\mathrm{Pa}$，\n由p=[图]可得，水对容器底的压力：\n$F=pS=1200\\,\\mathrm{Pa}\\times 100\\times 10$﹣$4\\,\\mathrm{m}2=12\\,\\mathrm{N}$；\n（2）由$\\rho =$[图]可得，水的质量：\n$m_{\\text{水}}=\\rho V_{\\text{水}}\\,\\mathrm{g}=1.0\\,\\mathrm{g/cm}3\\times 1000\\,\\mathrm{cm}3=1000\\,\\mathrm{g}=1\\,\\mathrm{kg}$，\n水的重力：\n$G_{\\text{水}}=m_{\\text{水}}\\,\\mathrm{g}=1\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=10\\,\\mathrm{N}$，\n容器的重力：\nG容$=m$容$g=500\\times 10$﹣$3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=5\\,\\mathrm{N}$，\n把容器、水以及长方体A看做整体，受到竖直向下容器、水、长方体A的重力和竖直向上的拉力、支持力的作用处于平衡状态，\n由力的平衡条件可得：\n$G_{\\text{水}}+G$容+$G=F$′+F支持，\n桌面对容器的支持力：\nF支持$=G_{\\text{水}}+G$容+G﹣F′$=10\\,\\mathrm{N}+5\\,\\mathrm{N}+5\\,\\mathrm{N}$﹣$3\\,\\mathrm{N}=17\\,\\mathrm{N}$，\n因支持力和容器最桌面的压力是一对相互作用力，\n所以，容器对桌面的压力：\nF′$=F$支持$=17\\,\\mathrm{N}$，\n容器对桌面的压强：\np′$=$[图]$=$[图]$=1700\\,\\mathrm{Pa}$．\n故答案为：12；1700．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_ST/SYS201712301251166527506165_ST.001.png",
+      "local": "images/47/470c3dcdb784262e79862ea9af16de31cde3675e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.001.png",
+      "local": "images/e1/e169e26cf993eca37b2fd03e324bc5ebde53640f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.002.png",
+      "local": "images/ca/ca3e2878c08579416b9830bc5d454ea14b859a25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.003.png",
+      "local": "images/73/733f24d6d1cc931e8667616313904de6ecd9fd97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.004.png",
+      "local": "images/da/dab7b37d3b43a4c4dcf9eea8b044bed8afaa8c09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.005.png",
+      "local": "images/e9/e9609b809cebcbdce280cfe23e3238df5e2c39e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.006.png",
+      "local": "images/6a/6a2ea270a31c8b698a7c4dbf37cc0ebaef8146eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.007.png",
+      "local": "images/c9/c9197b4c87106b10e26fce2796cc35636a787bc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.008.png",
+      "local": "images/70/70c20b611032139ba8a5e099f5e67fecd023f26b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251166527506165_DA/SYS201712301251166527506165_DA.009.png",
+      "local": "images/c5/c569a4786da5776b31a253c1b8f898f395b9bb40.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a4ab1375f95256e222861ed79f08eea2",
+  "textHash": "eb4775dd044a4068d775",
+  "crawledAt": "2026-12-12T09:54:28.035Z"
+}

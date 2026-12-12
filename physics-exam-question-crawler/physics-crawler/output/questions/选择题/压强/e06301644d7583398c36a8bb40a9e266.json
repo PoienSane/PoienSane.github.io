@@ -1,0 +1,53 @@
+{
+  "id": "e06301644d7583398c36a8bb40a9e266",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012-2013学年北京市东城区九年级上学期期末考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "<p>如图所示的杠杆质量不计，每小格的长度相等。物体A是边长为$0.1\\,\\mathrm{m}$的正方体。当杠杆右侧挂一个重$4\\,\\mathrm{N}$的物体B时杠杆平衡。此时物体A对水平桌面的压强为$300\\,\\mathrm{Pa}$。下列说法正确的是</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_ST.files/image001.png\"></p> <p>A．物体A受到的支持力为$2\\,\\mathrm{N}$</p> <p>B．物体A受到的重力为$3\\,\\mathrm{N}$</p> <p>C．物体B向右移动1小格，物体A受到的拉力增大$2\\,\\mathrm{N}$</p> <p>D．物体B向右移动1小格，物体A受到桌面的支持力减小$1\\,\\mathrm{N}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p> <p>试题分析：由图知杠杠两边力的力臂关系，知道A对桌面的压强，求出A的底面积，利用压强公式求A对桌面的压力，而该压力等于A的重力减去杠杠的拉力，根据杠杠的平衡条件可得关于A的重$G_{A}$和B的重$G_{B}$的方程，解出物体A受到的支持力和重力；向右移动一格后，知道杠杠两边力的力臂关系，同理可得关于A的重$G_{A}$和$_{B}$的重$G_{B}$的方程；解出物体A受到的拉力，进而求出拉力增大的数值和物体A受到桌面的支持力减小的值。</p> <p>（1）由图知，OM：$ON=4$：$2=2$：1，</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image001.png\"></p> <p>∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image002.png\">，∴A对桌面的压力：$F_{\\text{压}}=pS=300\\,\\mathrm{Pa}\\times 0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=3\\,\\mathrm{N}$，即物体A受到的支持力为$3\\,\\mathrm{N}$，故A错误；又∵A对桌面的压力等于A的重力减去杠杠的拉力，即$F_{\\text{压}}=G_{A}$ $F_{M}$，∴$F_{M}=G_{A}$ $F_{\\text{压}}=G_{A}$ $3\\,\\mathrm{N}$，</p> <p>∵杠杠平衡，∴$F_{M}\\times OM=G_{B}\\times ON$，∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image003.png\">，</p> <p>即：$G_{A}$ $3\\,\\mathrm{N}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image004.png\">$G_{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image004.png\">$\\times 4\\,\\mathrm{N}=2\\,\\mathrm{N}$，所以$G_{A}=5\\,\\mathrm{N}$，故B错误；</p> <p>（2）当物体B向右移动一格后，OM：ON′$=4$：3，∵杠杠平衡，∴$F_{M}$′$\\times OM=G_{B}\\times ON$′，∴$F_{M}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image005.png\">$G_{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image005.png\">$\\times 4\\,\\mathrm{N}=3\\,\\mathrm{N}$，所以物体A受到的拉力增大$3\\,\\mathrm{N}$ $2\\,\\mathrm{N}=1\\,\\mathrm{N}$，故C错误；所以物体A受到桌面的支持力减小$1\\,\\mathrm{N}$，故D正确。</p> <p>故选D。</p> <p>考点：力的综合 </p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的杠杆质量不计，每小格的长度相等。物体A是边长为$0.1\\,\\mathrm{m}$的正方体。当杠杆右侧挂一个重$4\\,\\mathrm{N}$的物体B时杠杆平衡。此时物体A对水平桌面的压强为$300\\,\\mathrm{Pa}$。下列说法正确的是\n [图]\n A．物体A受到的支持力为$2\\,\\mathrm{N}$\n B．物体A受到的重力为$3\\,\\mathrm{N}$\n C．物体B向右移动1小格，物体A受到的拉力增大$2\\,\\mathrm{N}$\n D．物体B向右移动1小格，物体A受到桌面的支持力减小$1\\,\\mathrm{N}$",
+  "answerText": "D 【解析】\n 试题分析：由图知杠杠两边力的力臂关系，知道A对桌面的压强，求出A的底面积，利用压强公式求A对桌面的压力，而该压力等于A的重力减去杠杠的拉力，根据杠杠的平衡条件可得关于A的重$G_{A}$和B的重$G_{B}$的方程，解出物体A受到的支持力和重力；向右移动一格后，知道杠杠两边力的力臂关系，同理可得关于A的重$G_{A}$和$_{B}$的重$G_{B}$的方程；解出物体A受到的拉力，进而求出拉力增大的数值和物体A受到桌面的支持力减小的值。\n （1）由图知，OM：$ON=4$：$2=2$：1，\n [图]\n ∵[图]，∴A对桌面的压力：$F_{\\text{压}}=pS=300\\,\\mathrm{Pa}\\times 0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=3\\,\\mathrm{N}$，即物体A受到的支持力为$3\\,\\mathrm{N}$，故A错误；又∵A对桌面的压力等于A的重力减去杠杠的拉力，即$F_{\\text{压}}=G_{A}$ $F_{M}$，∴$F_{M}=G_{A}$ $F_{\\text{压}}=G_{A}$ $3\\,\\mathrm{N}$，\n ∵杠杠平衡，∴$F_{M}\\times OM=G_{B}\\times ON$，∴[图]，\n 即：$G_{A}$ $3\\,\\mathrm{N}=$[图]$G_{B}=$[图]$\\times 4\\,\\mathrm{N}=2\\,\\mathrm{N}$，所以$G_{A}=5\\,\\mathrm{N}$，故B错误；\n （2）当物体B向右移动一格后，OM：ON′$=4$：3，∵杠杠平衡，∴$F_{M}$′$\\times OM=G_{B}\\times ON$′，∴$F_{M}$′$=$[图]$G_{B}=$[图]$\\times 4\\,\\mathrm{N}=3\\,\\mathrm{N}$，所以物体A受到的拉力增大$3\\,\\mathrm{N}$ $2\\,\\mathrm{N}=1\\,\\mathrm{N}$，故C错误；所以物体A受到桌面的支持力减小$1\\,\\mathrm{N}$，故D正确。\n 故选D。\n 考点：力的综合",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_ST.files/image001.png",
+      "local": "images/c9/c90b57d7235e6d5f54ffda8d4898f65dabccfec0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image001.png",
+      "local": "images/c8/c85435592c4c345dfb6e35a48917a7930552a71c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image002.png",
+      "local": "images/e5/e52244ae8f0fba01cd04a946d7e6d1a6224a462e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image003.png",
+      "local": "images/e0/e02e111daadbf300afce2b52ebdc5355dac4c0b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image004.png",
+      "local": "images/42/42a5d823253542d58c6b38959d6312c861f5156d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014022406504496679937/SYS201402240651433978965159_DA.files/image005.png",
+      "local": "images/b6/b63753830f02da8bd16fb2ba1b00af0424a42e1c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e06301644d7583398c36a8bb40a9e266",
+  "textHash": "2cc979c7ac6e9daaefa2",
+  "crawledAt": "2026-12-12T09:18:40.716Z"
+}

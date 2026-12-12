@@ -1,0 +1,33 @@
+{
+  "id": "1bcab91b8091d46c4c550a739c6ae8f3",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2008?昌平区一模）某兴趣小组利用图甲所示电路进行如下的探究活动．当闭合开关$\\mathrm{S_{1}}$、断开开关$\\mathrm{S_{2}}$时，调节电源电压，得到下表中三组数据；当断开开关$\\mathrm{S_{1}}$、闭合开关$\\mathrm{S_{2}}$时，调节电源电压进行有关测量，根据记录灯泡L的电压和电流的数据绘制成电压和电流的关系图象（如图乙）；同时闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$，调节电源电压，当灯泡L的功率为$1\\,\\mathrm{W}$时，R与$R_{L}$的总功率是$1.6251.625\\,\\mathrm{W}$．<br> <table> <tbody> <tr> <td>次数<br>物理量</td> <td>1</td> <td>2</td> <td>3</td></tr> <tr> <td>$U/V$</td> <td>2</td> <td>4</td> <td>5</td></tr> <tr> <td>$I/A$</td> <td>0.2</td> <td>0.38</td> <td>0.52</td></tr></tbody></table><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201106/28/2d2e7517.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>闭合开关$\\mathrm{S_{1}}$、断开开关$\\mathrm{S_{2}}$时，电路中只有R，可利用表格中的数据并结合公式R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>计算电阻的阻值，同时闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$，电阻R和L并联，利用灯泡L电压和电流的关系图象，判断当灯泡L的功率为$1\\,\\mathrm{W}$时，通过灯泡的电流和灯泡两端的电压，再利用公式P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>计算R的电功率，最后利用公式$P=PR+PL$计算总功率．</p><p><em>解答：</em>解：从表格中可知，$R_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>I1</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$，$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.38\\,\\mathrm{A}$</td></tr></tbody></table>$\\approx 10.5\\,\\mathrm{\\Omega }$，$R_{3}=$<table><tbody><tr><td>U3</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td>$5\\,\\mathrm{V}$</td></tr><tr><td>$0.52\\,\\mathrm{A}$</td></tr></tbody></table>$\\approx 9.6\\,\\mathrm{\\Omega }$，<br>R=<table><tbody><tr><td>R1+ R2+R3</td></tr><tr><td>3</td></tr></tbody></table>$=$<table><tbody><tr><td>$10\\,\\mathrm{\\Omega }+10.5\\,\\mathrm{\\Omega }+9.6\\,\\mathrm{\\Omega }$</td></tr><tr><td>3</td></tr></tbody></table>$\\approx 10\\,\\mathrm{\\Omega }$，<br>从关系图可知，<br>当灯泡L的功率为$1\\,\\mathrm{W}$时，通过灯泡的电流为$0.4\\,\\mathrm{A}$，灯泡两端的电压为$2.5\\,\\mathrm{V}$，<br>又因为电阻R和L并联，<br>所以$U=U_{R}=U_{L}=2.5\\,\\mathrm{V}$，<br>$P_{R}=$<table><tbody><tr><td>UR2</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>($2.5\\,\\mathrm{V})2$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.625\\,\\mathrm{W}$，<br>$P=P_{L}+P_{R}=1\\,\\mathrm{W}+0.625\\,\\mathrm{W}=1.625\\,\\mathrm{W}$．<br>故答案为：1.625．</p><p><em>点评：</em>本题考查了利用公式R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>计算电阻，以及利用公式P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>计算电功率，并可以从图象中读取有用的信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2008?昌平区一模）某兴趣小组利用图甲所示电路进行如下的探究活动．当闭合开关$\\mathrm{S_{1}}$、断开开关$\\mathrm{S_{2}}$时，调节电源电压，得到下表中三组数据；当断开开关$\\mathrm{S_{1}}$、闭合开关$\\mathrm{S_{2}}$时，调节电源电压进行有关测量，根据记录灯泡L的电压和电流的数据绘制成电压和电流的关系图象（如图乙）；同时闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$，调节电源电压，当灯泡L的功率为$1\\,\\mathrm{W}$时，R与$R_{L}$的总功率是$1.6251.625\\,\\mathrm{W}$．\n 次数\n物理量 | 1 | 2 | 3 | \n $U/V$ | 2 | 4 | 5 | \n $I/A$ | 0.2 | 0.38 | 0.52 | \n[图]",
+  "answerText": "分析：闭合开关$\\mathrm{S_{1}}$、断开开关$\\mathrm{S_{2}}$时，电路中只有R，可利用表格中的数据并结合公式R=U | \nI | \n计算电阻的阻值，同时闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$，电阻R和L并联，利用灯泡L电压和电流的关系图象，判断当灯泡L的功率为$1\\,\\mathrm{W}$时，通过灯泡的电流和灯泡两端的电压，再利用公式P=U2 | \nR | \n计算R的电功率，最后利用公式$P=PR+PL$计算总功率．\n解答：解：从表格中可知，$R_{1}=$U1 | \nI1 | \n$=$$2\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$，$R_{2}=$U2 | \nI2 | \n$=$$4\\,\\mathrm{V}$ | \n$0.38\\,\\mathrm{A}$ | \n$\\approx 10.5\\,\\mathrm{\\Omega }$，$R_{3}=$U3 | \nI3 | \n$=$$5\\,\\mathrm{V}$ | \n$0.52\\,\\mathrm{A}$ | \n$\\approx 9.6\\,\\mathrm{\\Omega }$，\nR=R1+ R2+R3 | \n3 | \n$=$$10\\,\\mathrm{\\Omega }+10.5\\,\\mathrm{\\Omega }+9.6\\,\\mathrm{\\Omega }$ | \n3 | \n$\\approx 10\\,\\mathrm{\\Omega }$，\n从关系图可知，\n当灯泡L的功率为$1\\,\\mathrm{W}$时，通过灯泡的电流为$0.4\\,\\mathrm{A}$，灯泡两端的电压为$2.5\\,\\mathrm{V}$，\n又因为电阻R和L并联，\n所以$U=U_{R}=U_{L}=2.5\\,\\mathrm{V}$，\n$P_{R}=$UR2 | \nR | \n$=$($2.5\\,\\mathrm{V})2$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=0.625\\,\\mathrm{W}$，\n$P=P_{L}+P_{R}=1\\,\\mathrm{W}+0.625\\,\\mathrm{W}=1.625\\,\\mathrm{W}$．\n故答案为：1.625．\n点评：本题考查了利用公式R=U | \nI | \n计算电阻，以及利用公式P=U2 | \nR | \n计算电功率，并可以从图象中读取有用的信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201106/28/2d2e7517.png",
+      "local": "images/d4/d4356ac78f1a5cbfb2fcfe01d5852f276f5fded2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_1bcab91b8091d46c4c550a739c6ae8f3",
+  "textHash": "856298cf2a5342905b75",
+  "crawledAt": "2026-12-12T09:08:11.072Z"
+}

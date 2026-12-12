@@ -1,0 +1,41 @@
+{
+  "id": "1c629f0bd2725d562a32e0f75ca1b59b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>电动自行车越来越受到人们的青睐，不少人用电动自行车替代了摩托车．电动自行车使用前要先对车上的蓄电池充电；骑行时，蓄电池对车上的电动机供电，电动机为车提供动力．下表是某品牌电动自行车的一些主要技术参数：<br><table><tbody><tr><td>最高车速</td><td>$\\leq 30\\,\\mathrm{km/h}$</td><td>一次充电连续行驶里程</td><td>$50\\,\\mathrm{km}$</td></tr><tr><td>蓄电池工作电压</td><td>36v</td><td>充电时间</td><td>$8\\,\\mathrm{h}$</td></tr><tr><td>一次充电耗电量</td><td>0.6kw?h</td><td>电动机效率</td><td>75%</td></tr><tr><td>质量</td><td>$40\\,\\mathrm{kg}$</td><td>最大骑行噪声</td><td>$\\leq 62dB$</td></tr></tbody></table>若质量是$60\\,\\mathrm{kg}$的人骑电动自行车在水平路面上以$6\\,\\mathrm{m/s}$的速度匀速行驶时，受到的阻力是人与车总重的0.02倍，$g=10\\,\\mathrm{N/kg}$，求：<br>（1）行驶$10\\,\\mathrm{min}$，电动自行车前进的路程．<br>（2）在$10\\,\\mathrm{min}$内，电动机对自行车做的功．<br>（3）在$10\\,\\mathrm{min}$内，电动机消耗了多少电能．</p>",
+  "options": [],
+  "answer": "解：（1）$v=6\\,\\mathrm{m/s}$，$t=10\\,\\mathrm{min}=600\\,\\mathrm{s}$，<br>∴$s=vt=6\\,\\mathrm{m/s}\\times 600\\,\\mathrm{s}=3600\\,\\mathrm{m}$．<br>（2）$m_{\\text{车}}=40\\,\\mathrm{kg}$，$m_{\\text{人}}60\\,\\mathrm{kg}$，<br>∴人和车的总重力G=（$m_{\\text{车}}+m_{\\text{人}}$）g=（$40\\,\\mathrm{kg}+60\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1000\\,\\mathrm{N}$，<br>∴牵引力$F=f=0.02G=0.02\\times 1000\\,\\mathrm{N}=20\\,\\mathrm{N}$，<br>电动机对自行车做的功$W=Fs=20\\,\\mathrm{N}\\times 3600\\,\\mathrm{m}=72000\\,\\mathrm{J}$．<br>（3）$W_{\\text{电}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/209075.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/409169.png\">$=96000\\,\\mathrm{J}$．<br>答：（1）行驶$10\\,\\mathrm{min}$，电动自行车前进的路程为$3600\\,\\mathrm{m}$．<br>（2）在$10\\,\\mathrm{min}$内，电动机对自行车做的功为$72000\\,\\mathrm{J}$．<br>（3）在$10\\,\\mathrm{min}$内，电动机消耗了多少电能96000．<br>分析：（1）已知速度和行驶时间，可利用$s=vt$求出行驶的路程．<br>（2）已知自行车和人的质量，可利用重力公式$G=mg$求出人和自行车的总重力，又已知自行车行驶时受到的阻力是人与车总重的0.02倍，可求出所受的阻力．自行车匀速行驶时牵引力与阻力是一对平衡力，可得牵引力的大小，可再利用功的计算公式$W=Fs$求出所做的功．<br>（3）已知电动机的效率，可利用公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/268979.png\">，求出消耗的电能．<br>点评：本题综合性很强，考查了速度公式、功的计算公式、效率公式的综合应用．解题过程中注意各物理量的单位要对应．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电动自行车越来越受到人们的青睐，不少人用电动自行车替代了摩托车．电动自行车使用前要先对车上的蓄电池充电；骑行时，蓄电池对车上的电动机供电，电动机为车提供动力．下表是某品牌电动自行车的一些主要技术参数：\n最高车速 | $\\leq 30\\,\\mathrm{km/h}$ | 一次充电连续行驶里程 | $50\\,\\mathrm{km}$ | \n蓄电池工作电压 | 36v | 充电时间 | $8\\,\\mathrm{h}$ | \n一次充电耗电量 | 0.6kw?h | 电动机效率 | 75% | \n质量 | $40\\,\\mathrm{kg}$ | 最大骑行噪声 | $\\leq 62dB$ | \n若质量是$60\\,\\mathrm{kg}$的人骑电动自行车在水平路面上以$6\\,\\mathrm{m/s}$的速度匀速行驶时，受到的阻力是人与车总重的0.02倍，$g=10\\,\\mathrm{N/kg}$，求：\n（1）行驶$10\\,\\mathrm{min}$，电动自行车前进的路程．\n（2）在$10\\,\\mathrm{min}$内，电动机对自行车做的功．\n（3）在$10\\,\\mathrm{min}$内，电动机消耗了多少电能．",
+  "answerText": "解：（1）$v=6\\,\\mathrm{m/s}$，$t=10\\,\\mathrm{min}=600\\,\\mathrm{s}$，\n∴$s=vt=6\\,\\mathrm{m/s}\\times 600\\,\\mathrm{s}=3600\\,\\mathrm{m}$．\n（2）$m_{\\text{车}}=40\\,\\mathrm{kg}$，$m_{\\text{人}}60\\,\\mathrm{kg}$，\n∴人和车的总重力G=（$m_{\\text{车}}+m_{\\text{人}}$）g=（$40\\,\\mathrm{kg}+60\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1000\\,\\mathrm{N}$，\n∴牵引力$F=f=0.02G=0.02\\times 1000\\,\\mathrm{N}=20\\,\\mathrm{N}$，\n电动机对自行车做的功$W=Fs=20\\,\\mathrm{N}\\times 3600\\,\\mathrm{m}=72000\\,\\mathrm{J}$．\n（3）$W_{\\text{电}}=$[图]$=$[图]$=96000\\,\\mathrm{J}$．\n答：（1）行驶$10\\,\\mathrm{min}$，电动自行车前进的路程为$3600\\,\\mathrm{m}$．\n（2）在$10\\,\\mathrm{min}$内，电动机对自行车做的功为$72000\\,\\mathrm{J}$．\n（3）在$10\\,\\mathrm{min}$内，电动机消耗了多少电能96000．\n分析：（1）已知速度和行驶时间，可利用$s=vt$求出行驶的路程．\n（2）已知自行车和人的质量，可利用重力公式$G=mg$求出人和自行车的总重力，又已知自行车行驶时受到的阻力是人与车总重的0.02倍，可求出所受的阻力．自行车匀速行驶时牵引力与阻力是一对平衡力，可得牵引力的大小，可再利用功的计算公式$W=Fs$求出所做的功．\n（3）已知电动机的效率，可利用公式$\\eta =$[图]，求出消耗的电能．\n点评：本题综合性很强，考查了速度公式、功的计算公式、效率公式的综合应用．解题过程中注意各物理量的单位要对应．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/209075.png",
+      "local": "images/0e/0e4e4553251739bda6468aab3a104a0ba28fcde8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/409169.png",
+      "local": "images/2f/2f52a99a846ad68e69c9cfc76bee0ace1e087cb0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/268979.png",
+      "local": "images/0f/0f504bbf6aed2423dd8752b610bdccfd48ec02b0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_1c629f0bd2725d562a32e0f75ca1b59b",
+  "textHash": "c9bd0c756118e7bd8f87",
+  "crawledAt": "2026-12-12T09:23:57.283Z"
+}

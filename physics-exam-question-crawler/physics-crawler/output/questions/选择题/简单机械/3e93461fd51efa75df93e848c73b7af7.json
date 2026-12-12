@@ -1,0 +1,50 @@
+{
+  "id": "3e93461fd51efa75df93e848c73b7af7",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6956c21b80.png\">一根轻质杠杆OB，一端固定在O点，可以在竖直面内转动，装置如图所示．已知OA：$OB=1$：2，$G=19.6\\,\\mathrm{N}$，当弹簧秤的读数为$4.9\\,\\mathrm{N}$时，轻质杠杆刚好水平平衡，则A点所挂重物受的浮力为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$14.7\\,\\mathrm{N}$"
+    },
+    {
+      "label": "B",
+      "html": "$9.8\\,\\mathrm{N}$"
+    },
+    {
+      "label": "C",
+      "html": "$4.9\\,\\mathrm{N}$"
+    },
+    {
+      "label": "D",
+      "html": "$2.45\\,\\mathrm{N}$"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：该题是与杠杆平衡条件和力的合成有关的题目，对浸入液体中的物体运用二力平衡，二力合成知识进行受力分析可知，$F_{\\text{浮}}+F_{\\text{拉}}=G$．<br>要使杠杆平衡，作用在杠杆上的两个力（用力点、支点和阻力点）的大小跟它们的力臂成反比．动力$\\times$动力臂$=$阻力$\\times$阻力臂．题目中的杠杆是处于平衡状态的．也就是$F_{\\text{弹簧秤}}$?$OB=$（$G-F_{\\text{浮}}$）?OA．<br>解答：根据题意可知，$F_{\\text{弹簧秤}}$?$OB=$（$G-F_{\\text{浮}}$）?OA，代入数据，4.9?$2=$（$G-F_{\\text{浮}}$）?1．<br>解得，$G-F_{\\text{浮}}=9.8$（N）<br>由$F_{\\text{浮}}+F_{\\text{拉}}=G$可得，$F_{\\text{浮}}=19.6-9.8=9.8$（N）．故选B<br>点评：要注意轻质杠杆，是不考虑杠杆所受到的重力的．",
+  "answerIsImage": false,
+  "stemText": "[图]一根轻质杠杆OB，一端固定在O点，可以在竖直面内转动，装置如图所示．已知OA：$OB=1$：2，$G=19.6\\,\\mathrm{N}$，当弹簧秤的读数为$4.9\\,\\mathrm{N}$时，轻质杠杆刚好水平平衡，则A点所挂重物受的浮力为",
+  "answerText": "B 分析：该题是与杠杆平衡条件和力的合成有关的题目，对浸入液体中的物体运用二力平衡，二力合成知识进行受力分析可知，$F_{\\text{浮}}+F_{\\text{拉}}=G$．\n要使杠杆平衡，作用在杠杆上的两个力（用力点、支点和阻力点）的大小跟它们的力臂成反比．动力$\\times$动力臂$=$阻力$\\times$阻力臂．题目中的杠杆是处于平衡状态的．也就是$F_{\\text{弹簧秤}}$?$OB=$（$G-F_{\\text{浮}}$）?OA．\n解答：根据题意可知，$F_{\\text{弹簧秤}}$?$OB=$（$G-F_{\\text{浮}}$）?OA，代入数据，4.9?$2=$（$G-F_{\\text{浮}}$）?1．\n解得，$G-F_{\\text{浮}}=9.8$（N）\n由$F_{\\text{浮}}+F_{\\text{拉}}=G$可得，$F_{\\text{浮}}=19.6-9.8=9.8$（N）．故选B\n点评：要注意轻质杠杆，是不考虑杠杆所受到的重力的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6956c21b80.png",
+      "local": "images/af/af73a3b0804f51c07beeedbfd649719cc8d7958a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3e93461fd51efa75df93e848c73b7af7",
+  "textHash": "d8815548899175ff3cb2",
+  "crawledAt": "2026-12-12T09:44:13.903Z"
+}

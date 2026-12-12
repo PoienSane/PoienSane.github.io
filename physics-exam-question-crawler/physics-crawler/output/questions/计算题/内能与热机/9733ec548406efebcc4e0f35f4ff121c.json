@@ -1,0 +1,53 @@
+{
+  "id": "9733ec548406efebcc4e0f35f4ff121c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>常见的家用热水器有太阳能热水器、电热水器、燃气热水器．若使用太阳能热水器将$12\\,\\mathrm{L}$水由$20^\\circ\\mathrm{C}$加热到$45^\\circ\\mathrm{C}$，则水需要吸收太阳能J；若改用功率为“$220\\,\\mathrm{V}$，$1000\\,\\mathrm{W}$”的电热水器正常加热，则需要加热s；若用燃气热水器加热，则需要完全燃烧m3的燃气．（已知水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），燃气的热值为$4.2\\times 107\\,\\mathrm{J/m}3$；不考虑能量转换过程中的损失）</p></strong>",
+  "options": [],
+  "answer": "$1.26\\times 106$；1260；0.3",
+  "analysis": "【解析】解：（1）水的体积$V=12\\,\\mathrm{L}=12\\,\\mathrm{dm}3=0.012\\,\\mathrm{m}3$ ， 由$\\rho =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.001.png\" width=\"12\" height=\"32\" class=\"math-img\"> 得水的质量：<br>$m=\\rho V=1\\times 103\\,\\mathrm{kg/m}3\\times 0.012\\,\\mathrm{m}3=12\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 12\\,\\mathrm{kg}\\times$（$45^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=1.26\\times 106\\,\\mathrm{J}$，<br>即水吸收的太阳能为$1.26\\times 106\\,\\mathrm{J}$；（2）用电热水器加热时消耗的电能$W=Q_{\\text{吸}}=1.26\\times 106\\,\\mathrm{J}$，<br>由P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.002.png\" width=\"14\" height=\"32\" class=\"math-img\"> 可得加热时间：t= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.003.png\" width=\"14\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.004.png\" width=\"66\" height=\"35\" class=\"math-img\"> $=1260\\,\\mathrm{s}$；（3）燃烧燃气放出的热量$Q_{\\text{放}}=Q_{\\text{吸}}=1.26\\times 106\\,\\mathrm{J}$，<br>由$Q_{\\text{放}}=Vq$可得，需要燃气的体积：<br>V= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.005.png\" width=\"28\" height=\"42\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.006.png\" width=\"81\" height=\"38\" class=\"math-img\"> $=0.3\\,\\mathrm{m}3$ ． <br>所以答案是：$1.26\\times 106$；1260；0.3．<br>【考点精析】本题主要考查了燃料的热值的相关知识点，需要掌握热值（q ）：1千克某种燃料完全燃烧放出的热量，单位是：焦耳/千克．燃料燃烧放出热量计算：Q放 $=qm$；（Q放 是热量，单位是：焦耳；q是燃烧值，单位是：焦/千克；m 是质量，单位是：千克才能正确解答此题．</p>",
+  "answerIsImage": false,
+  "stemText": "常见的家用热水器有太阳能热水器、电热水器、燃气热水器．若使用太阳能热水器将$12\\,\\mathrm{L}$水由$20^\\circ\\mathrm{C}$加热到$45^\\circ\\mathrm{C}$，则水需要吸收太阳能J；若改用功率为“$220\\,\\mathrm{V}$，$1000\\,\\mathrm{W}$”的电热水器正常加热，则需要加热s；若用燃气热水器加热，则需要完全燃烧m3的燃气．（已知水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），燃气的热值为$4.2\\times 107\\,\\mathrm{J/m}3$；不考虑能量转换过程中的损失）",
+  "answerText": "$1.26\\times 106$；1260；0.3 【解析】解：（1）水的体积$V=12\\,\\mathrm{L}=12\\,\\mathrm{dm}3=0.012\\,\\mathrm{m}3$ ， 由$\\rho =$ [图] 得水的质量：\n$m=\\rho V=1\\times 103\\,\\mathrm{kg/m}3\\times 0.012\\,\\mathrm{m}3=12\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 12\\,\\mathrm{kg}\\times$（$45^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=1.26\\times 106\\,\\mathrm{J}$，\n即水吸收的太阳能为$1.26\\times 106\\,\\mathrm{J}$；（2）用电热水器加热时消耗的电能$W=Q_{\\text{吸}}=1.26\\times 106\\,\\mathrm{J}$，\n由P= [图] 可得加热时间：t= [图] $=$ [图] $=1260\\,\\mathrm{s}$；（3）燃烧燃气放出的热量$Q_{\\text{放}}=Q_{\\text{吸}}=1.26\\times 106\\,\\mathrm{J}$，\n由$Q_{\\text{放}}=Vq$可得，需要燃气的体积：\nV= [图] $=$ [图] $=0.3\\,\\mathrm{m}3$ ． \n所以答案是：$1.26\\times 106$；1260；0.3．\n【考点精析】本题主要考查了燃料的热值的相关知识点，需要掌握热值（q ）：1千克某种燃料完全燃烧放出的热量，单位是：焦耳/千克．燃料燃烧放出热量计算：Q放 $=qm$；（Q放 是热量，单位是：焦耳；q是燃烧值，单位是：焦/千克；m 是质量，单位是：千克才能正确解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.001.png",
+      "local": "images/05/0533675f7a50379789a1a9ebbe2c5cff4b2afd35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.002.png",
+      "local": "images/63/63233fb991ab2ee582dcb8e65585f66e46b62128.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.003.png",
+      "local": "images/21/21427efc53c42c70f5b60a8f715fe6c4b4a267f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.004.png",
+      "local": "images/67/6736280e541749ff3010246a5b94f98449806540.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.005.png",
+      "local": "images/9a/9a49fcc2f970d2a812fcc2ac1dd3b2250eb3dce3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116048164413119_DA/SYS201702110116048164413119_DA.006.png",
+      "local": "images/d4/d4908a191e530507815767c9f10cdbf8c37e9d8d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9733ec548406efebcc4e0f35f4ff121c",
+  "textHash": "b94a1bfe76d0d5b2e8a0",
+  "crawledAt": "2026-12-12T09:52:17.988Z"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "45cafcd490dee0078b2c6fe921a95360",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在图甲所示的电路中，已知电源为电压可调的直流学生电源，灯泡<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.001.png\" width=\"18\" height=\"22\" class=\"math-img\">的额定电压为$8\\,\\mathrm{V}$，灯泡<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.002.png\" width=\"18\" height=\"22\" class=\"math-img\">的额定电压为$6\\,\\mathrm{V}$，图乙是灯泡<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.002.png\" width=\"18\" height=\"22\" class=\"math-img\">的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.003.png\" width=\"37\" height=\"19\" class=\"math-img\">图象。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.004.png\" width=\"239\" height=\"123\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.005.png\" width=\"25\" height=\"19\" class=\"math-img\">当开关S接a时，电压表的示数为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.006.png\" width=\"35\" height=\"19\" class=\"math-img\">，电流表的示数为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.007.png\" width=\"35\" height=\"19\" class=\"math-img\">，求定值电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.008.png\" width=\"20\" height=\"22\" class=\"math-img\">的阻值。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.009.png\" width=\"25\" height=\"19\" class=\"math-img\">开关S接a时，调节电源电压，使灯泡<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.001.png\" width=\"18\" height=\"22\" class=\"math-img\">正常发光，此时<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.008.png\" width=\"20\" height=\"22\" class=\"math-img\">消耗的功率为$1\\,\\mathrm{W}$，求灯泡<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.001.png\" width=\"18\" height=\"22\" class=\"math-img\">的额定功率。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.010.png\" width=\"25\" height=\"19\" class=\"math-img\">开关S接b时，通过调节电源电压可使电路允许达到的最大总功率是多少？</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.001.png\" width=\"51\" height=\"19\" class=\"math-img\">。<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.002.png\" width=\"25\" height=\"19\" class=\"math-img\"> $4\\,\\mathrm{W}$。<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.003.png\" width=\"25\" height=\"19\" class=\"math-img\"> $6\\,\\mathrm{W}$。",
+  "analysis": "【解析】（1）由电路图知道，当开关S接a时，灯泡L1 与电阻R0 串联，电压表测量R0的电压，电流表测量的是整个电路中的电流，此时U0 $=1.2\\,\\mathrm{V}$，$I=0.3\\,\\mathrm{A}$，所以电阻R0 的阻值是：R0 $=U0/I=1.2\\,\\mathrm{V}/0.3\\,\\mathrm{A}=4\\,\\mathrm{\\Omega }$；</p><p>（2）当开关S接a时，由灯泡L1 正常发光知道，此时灯泡L1 两端的电压为额定电压，即U1 $=8\\,\\mathrm{V}$，又因为R0 消耗的功率为P0 $=1\\,\\mathrm{W}$，由$P=I2R$知道，此时电路中的电流是：I0 $=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.004.png\" width=\"71\" height=\"42\">$=0.5\\,\\mathrm{A}$，因为灯泡L1 与电阻R0 串联，所以，灯泡L1 的额定功率是：P1 $=U1$ I1 $=$ U1 I0 $=8\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=4\\,\\mathrm{W}$。</p><p>（3）开关S接b时，灯泡灯泡L1与电阻L2串联，若灯泡L2 正常发光，由图像知道，此时电路在的电流是$0.6\\,\\mathrm{A}$，大约L1的额定电流，是不允许的；所以由（2）知道，当灯泡L1 正常发光时，电路中的电流是：I1 $=I2$ $=0.5\\,\\mathrm{A}$，从灯泡L2 的U-I图象知道，此时，灯泡L2 两端的电压是U2 $=4\\,\\mathrm{V}$，所以电源电压是：$U=U1$ +U2 $=8\\,\\mathrm{V}+4\\,\\mathrm{V}=12\\,\\mathrm{V}$，</p><p>故电路允许达到的最大总功率是：$P_{\\text{总}}=UI1$ $=12\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=6\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "在图甲所示的电路中，已知电源为电压可调的直流学生电源，灯泡[图]的额定电压为$8\\,\\mathrm{V}$，灯泡[图]的额定电压为$6\\,\\mathrm{V}$，图乙是灯泡[图]的[图]图象。\n[图]\n[图]当开关S接a时，电压表的示数为[图]，电流表的示数为[图]，求定值电阻[图]的阻值。\n[图]开关S接a时，调节电源电压，使灯泡[图]正常发光，此时[图]消耗的功率为$1\\,\\mathrm{W}$，求灯泡[图]的额定功率。\n[图]开关S接b时，通过调节电源电压可使电路允许达到的最大总功率是多少？",
+  "answerText": "[图]。[图] $4\\,\\mathrm{W}$。[图] $6\\,\\mathrm{W}$。 【解析】（1）由电路图知道，当开关S接a时，灯泡L1 与电阻R0 串联，电压表测量R0的电压，电流表测量的是整个电路中的电流，此时U0 $=1.2\\,\\mathrm{V}$，$I=0.3\\,\\mathrm{A}$，所以电阻R0 的阻值是：R0 $=U0/I=1.2\\,\\mathrm{V}/0.3\\,\\mathrm{A}=4\\,\\mathrm{\\Omega }$；\n（2）当开关S接a时，由灯泡L1 正常发光知道，此时灯泡L1 两端的电压为额定电压，即U1 $=8\\,\\mathrm{V}$，又因为R0 消耗的功率为P0 $=1\\,\\mathrm{W}$，由$P=I2R$知道，此时电路中的电流是：I0 $=$[图]$=0.5\\,\\mathrm{A}$，因为灯泡L1 与电阻R0 串联，所以，灯泡L1 的额定功率是：P1 $=U1$ I1 $=$ U1 I0 $=8\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=4\\,\\mathrm{W}$。\n（3）开关S接b时，灯泡灯泡L1与电阻L2串联，若灯泡L2 正常发光，由图像知道，此时电路在的电流是$0.6\\,\\mathrm{A}$，大约L1的额定电流，是不允许的；所以由（2）知道，当灯泡L1 正常发光时，电路中的电流是：I1 $=I2$ $=0.5\\,\\mathrm{A}$，从灯泡L2 的U-I图象知道，此时，灯泡L2 两端的电压是U2 $=4\\,\\mathrm{V}$，所以电源电压是：$U=U1$ +U2 $=8\\,\\mathrm{V}+4\\,\\mathrm{V}=12\\,\\mathrm{V}$，\n故电路允许达到的最大总功率是：$P_{\\text{总}}=UI1$ $=12\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=6\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.001.png",
+      "local": "images/45/45c4b2b98bcb123c03b8d3d08106a6262214e7e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.002.png",
+      "local": "images/1f/1f5a48003dd118bdbb8c6268331e4312e7888247.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.003.png",
+      "local": "images/43/430b46c3dfae328efff1607ab8b44441115a5df1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.004.png",
+      "local": "images/b7/b72375b3e10fc72ba7e27eb4cba7a17b5ba126c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.005.png",
+      "local": "images/57/574b1747945991eea93aa3501337a02ec98e85ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.006.png",
+      "local": "images/98/98e678e3cb04968408471311caa78b77cc0f1182.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.007.png",
+      "local": "images/34/3426869f74ca63b492a3bf00c219e5bed7e052ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.008.png",
+      "local": "images/32/320d63f8669be140b79d30552023b6984430183f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.009.png",
+      "local": "images/60/60793d3224ed3301edf2724536b6828e54010e44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_ST/SYS201904161026146564801480_ST.010.png",
+      "local": "images/9e/9e57d8efa94996ef6512d7f40249872239d2115c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.001.png",
+      "local": "images/f4/f4cc63333ab80699dc2b7b37d6351c0b9251c069.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.002.png",
+      "local": "images/ca/ca1dface6ceff01c3fd7963cc6247ac68877aca8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.003.png",
+      "local": "images/7f/7ff74c0e2b85291b488871c432ed0696b3d98caf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026146564801480_DA/SYS201904161026146564801480_DA.004.png",
+      "local": "images/cf/cf635ef143f15289e620fa634e0308f13e884a8b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_45cafcd490dee0078b2c6fe921a95360",
+  "textHash": "360b12937145122e65fd",
+  "crawledAt": "2026-12-12T09:00:36.198Z"
+}

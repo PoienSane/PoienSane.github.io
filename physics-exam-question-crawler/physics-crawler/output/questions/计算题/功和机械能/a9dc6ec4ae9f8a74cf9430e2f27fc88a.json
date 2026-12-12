@@ -1,0 +1,33 @@
+{
+  "id": "a9dc6ec4ae9f8a74cf9430e2f27fc88a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "2．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201511/166/be89fb9a.png\">小伟用如图所示滑轮组提升$480\\,\\mathrm{N}$的重物G，绳子自由端的拉力F为$200\\,\\mathrm{N}$．重物在$10\\,\\mathrm{s}$内匀速上升了$3\\,\\mathrm{m}$．求：<br>（1）该滑轮组机械效率$\\eta$？<br>（2）小伟所做总功的功率P？<br>（3）若将重物增重至$600\\,\\mathrm{N}$，则该滑轮组机械效率将变成多少（不计绳重和摩擦）？",
+  "options": [],
+  "answer": "<b>分析</b> 由图知，承担物重的绳子股数$n=3$，则$s=3\\,\\mathrm{h}$，<br>（1）知道物体重和拉力大小，利用效率公式$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}=\\frac{G}{nF}$求滑轮组的机械效率；<br>（2）求出拉力端移动的距离，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力的功率；<br>（3）摩擦不计、动滑轮重不变，额外功不变；可利用$\\eta =\\frac{G}{G+{G}_{\\text{动}}}$计算机械效率．</p><p><b>解答</b> 解：<br>（1）由$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{Fnh}=\\frac{G}{nF}$得，<br>滑轮组的机械效率：$\\eta =\\frac{G}{nF}\\times 100\\%=\\frac{480N}{3×200N}\\times 100\\%=80\\%$；<br>（2）由图知，$n=3$，绳子自由端移动距离$s=3\\,\\mathrm{h}=3\\times 3\\,\\mathrm{m}=9\\,\\mathrm{m}$，<br>拉力做功：$W_{\\text{总}}=Fs=200\\,\\mathrm{N}\\times 9\\,\\mathrm{m}=1800\\,\\mathrm{J}$，<br>拉力的功率：P=$\\frac{{W}_{\\text{总}}}{t}=\\frac{1800J}{10s}=180\\,\\mathrm{W}$；<br>（3）由F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）得，<br>动滑轮重力$G_{\\text{动}}=nF-G=3\\times 200\\,\\mathrm{N}-480\\,\\mathrm{N}=120\\,\\mathrm{N}$，<br>物重$G_{2}=600\\,\\mathrm{N}$时，机械效率：$\\eta _{2}=\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{{W}_{\\text{有}}}{{W}_{\\text{有}}+{W}_{\\text{额}}}=\\frac{Gh}{Gh+{G}_{\\text{动}}h}=\\frac{{G}_{2}}{{G}_{2}+{G}_{\\text{动}}}=\\frac{600N}{600N+120N}\\times 100\\%\\approx 83.3\\%$．<br>答：（1）该滑轮组机械效率为80%；<br>（2）小伟所做总功的功率是$180\\,\\mathrm{W}$；<br>（3）若将重物增重至$600\\,\\mathrm{N}$，则该滑轮组机械效率将变成83.3%．</p><p><b>点评</b> 本题考查了有用功、总功、功率、机械效率的计算，本题关键：一是知道改变机械效率的方法（增大提升重物的重、减少摩擦、机械重），二是承担物重的绳子股数的确定（直接从动滑轮上引出的绳子股数）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2．[图]小伟用如图所示滑轮组提升$480\\,\\mathrm{N}$的重物G，绳子自由端的拉力F为$200\\,\\mathrm{N}$．重物在$10\\,\\mathrm{s}$内匀速上升了$3\\,\\mathrm{m}$．求：\n（1）该滑轮组机械效率$\\eta$？\n（2）小伟所做总功的功率P？\n（3）若将重物增重至$600\\,\\mathrm{N}$，则该滑轮组机械效率将变成多少（不计绳重和摩擦）？",
+  "answerText": "分析 由图知，承担物重的绳子股数$n=3$，则$s=3\\,\\mathrm{h}$，\n（1）知道物体重和拉力大小，利用效率公式$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}=\\frac{G}{nF}$求滑轮组的机械效率；\n（2）求出拉力端移动的距离，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力的功率；\n（3）摩擦不计、动滑轮重不变，额外功不变；可利用$\\eta =\\frac{G}{G+{G}_{\\text{动}}}$计算机械效率．\n解答 解：\n（1）由$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{Fnh}=\\frac{G}{nF}$得，\n滑轮组的机械效率：$\\eta =\\frac{G}{nF}\\times 100\\%=\\frac{480N}{3×200N}\\times 100\\%=80\\%$；\n（2）由图知，$n=3$，绳子自由端移动距离$s=3\\,\\mathrm{h}=3\\times 3\\,\\mathrm{m}=9\\,\\mathrm{m}$，\n拉力做功：$W_{\\text{总}}=Fs=200\\,\\mathrm{N}\\times 9\\,\\mathrm{m}=1800\\,\\mathrm{J}$，\n拉力的功率：P=$\\frac{{W}_{\\text{总}}}{t}=\\frac{1800J}{10s}=180\\,\\mathrm{W}$；\n（3）由F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）得，\n动滑轮重力$G_{\\text{动}}=nF-G=3\\times 200\\,\\mathrm{N}-480\\,\\mathrm{N}=120\\,\\mathrm{N}$，\n物重$G_{2}=600\\,\\mathrm{N}$时，机械效率：$\\eta _{2}=\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{{W}_{\\text{有}}}{{W}_{\\text{有}}+{W}_{\\text{额}}}=\\frac{Gh}{Gh+{G}_{\\text{动}}h}=\\frac{{G}_{2}}{{G}_{2}+{G}_{\\text{动}}}=\\frac{600N}{600N+120N}\\times 100\\%\\approx 83.3\\%$．\n答：（1）该滑轮组机械效率为80%；\n（2）小伟所做总功的功率是$180\\,\\mathrm{W}$；\n（3）若将重物增重至$600\\,\\mathrm{N}$，则该滑轮组机械效率将变成83.3%．\n点评 本题考查了有用功、总功、功率、机械效率的计算，本题关键：一是知道改变机械效率的方法（增大提升重物的重、减少摩擦、机械重），二是承担物重的绳子股数的确定（直接从动滑轮上引出的绳子股数）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201511/166/be89fb9a.png",
+      "local": "images/51/51b69c14fa3f6a046e212f3c8940415fef9c4350.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 52,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a9dc6ec4ae9f8a74cf9430e2f27fc88a",
+  "textHash": "08ee62f1a5e244860550",
+  "crawledAt": "2026-12-12T09:24:43.195Z"
+}

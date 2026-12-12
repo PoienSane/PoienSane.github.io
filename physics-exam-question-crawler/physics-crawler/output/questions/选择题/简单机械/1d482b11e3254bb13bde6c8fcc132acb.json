@@ -1,0 +1,66 @@
+{
+  "id": "1d482b11e3254bb13bde6c8fcc132acb",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6abeb32436.png\">如图所示，AOB为一杠杆，O为支点，杠杆重不计，$AO=OB$．在杠杆右端A处用细绳悬挂重为G的物体，当AO段处于水平位置时，为保持杠杆平衡，需在B端施加最小的力为$\\mathrm{F_{1}}$；当BO段在水平位置时保持杠杆平衡，这时在B端施加最小的力为$\\mathrm{F_{2}}$，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$\\mathrm{F_{1}}$＜$\\mathrm{F_{2}}$"
+    },
+    {
+      "label": "B",
+      "html": "$\\mathrm{F_{1}}$＞$\\mathrm{F_{2}}$"
+    },
+    {
+      "label": "C",
+      "html": "$F_{1}=F_{2}$"
+    },
+    {
+      "label": "D",
+      "html": "无法比较"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：（1）当AO段处于水平位置时，过B做OB的垂线，得动力作用线，则OB为最长动力臂，沿这个方向施加力，最省力，据杠杆平衡平衡条件求$\\mathrm{F_{1}}$；<br>（2）当BO段在水平位置时保持杠杆平衡，这时在B端沿竖直向下用力，动力臂最长，最省力，据杠杆平衡平衡条件求$\\mathrm{F_{2}}$，最后进行比较$\\mathrm{F_{1}F_{2}}$的大小．<br>解答：<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6abeb597b1.png\">解：（1）当AO段处于水平位置时，如左图所示最省力，<br>∵$F_{1}\\,\\mathrm{L}_{OB}=GL_{OA}$∴$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/570279.png\">$=G$；<br>（2）当OB段处于水平位置时，如右图所示最省力，<br>∵$F_{2}\\,\\mathrm{L}_{OB}=GL_{OC}$∴$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/570280.png\">$=G\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/452776.png\"><br>∵$L_{OC}$＜$L_{OB}$∴$\\mathrm{F_{2}}$＜G<br>∴$\\mathrm{F_{1}}$＞$\\mathrm{F_{2}}$；<br>故选B．<br>点评：能理解何时最省力（连接支点O和动力作用点B，并做连线的垂线，得出动力作用线，这样用力，动力臂最长，最省力）是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，AOB为一杠杆，O为支点，杠杆重不计，$AO=OB$．在杠杆右端A处用细绳悬挂重为G的物体，当AO段处于水平位置时，为保持杠杆平衡，需在B端施加最小的力为$\\mathrm{F_{1}}$；当BO段在水平位置时保持杠杆平衡，这时在B端施加最小的力为$\\mathrm{F_{2}}$，则",
+  "answerText": "B 分析：（1）当AO段处于水平位置时，过B做OB的垂线，得动力作用线，则OB为最长动力臂，沿这个方向施加力，最省力，据杠杆平衡平衡条件求$\\mathrm{F_{1}}$；\n（2）当BO段在水平位置时保持杠杆平衡，这时在B端沿竖直向下用力，动力臂最长，最省力，据杠杆平衡平衡条件求$\\mathrm{F_{2}}$，最后进行比较$\\mathrm{F_{1}F_{2}}$的大小．\n解答：[图]解：（1）当AO段处于水平位置时，如左图所示最省力，\n∵$F_{1}\\,\\mathrm{L}_{OB}=GL_{OA}$∴$F_{1}=$[图]$=G$；\n（2）当OB段处于水平位置时，如右图所示最省力，\n∵$F_{2}\\,\\mathrm{L}_{OB}=GL_{OC}$∴$F_{2}=$[图]$=G\\times$[图]\n∵$L_{OC}$＜$L_{OB}$∴$\\mathrm{F_{2}}$＜G\n∴$\\mathrm{F_{1}}$＞$\\mathrm{F_{2}}$；\n故选B．\n点评：能理解何时最省力（连接支点O和动力作用点B，并做连线的垂线，得出动力作用线，这样用力，动力臂最长，最省力）是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6abeb32436.png",
+      "local": "images/9c/9c3ecd0ec46228e555841388e7896f65eff5317a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6abeb597b1.png",
+      "local": "images/2d/2df01d3bc37b2ac657657650f550a681f146a203.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/570279.png",
+      "local": "images/08/082be65f5c14845843d14e054ad6233be08a549b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/570280.png",
+      "local": "images/2f/2f751d40121a850b9e0b113307e191c47fedc132.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/452776.png",
+      "local": "images/15/1570a34ad3bb6b011f79f8f46c08e9ecab16a0c0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1d482b11e3254bb13bde6c8fcc132acb",
+  "textHash": "cb30de93afbfa3554d85",
+  "crawledAt": "2026-12-12T08:57:55.674Z"
+}

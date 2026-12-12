@@ -1,0 +1,65 @@
+{
+  "id": "0797f09c1722badbd605fb6391776d6b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有电阻$R_{1}=1.8\\,\\mathrm{\\Omega }$，$R_{2}=1.2\\,\\mathrm{\\Omega }$，$R_{3}=0.72\\,\\mathrm{\\Omega }$，请你用简便方法求出三个电阻并联的电阻是多少欧姆，并写出过程．</p>",
+  "options": [],
+  "answer": "答：∵三电阻并联，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/58382.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/209099.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/433628.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/433629.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/433630.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/433631.png\">，<br>∴R=<img src=\"https://thumb.zyjl.cn/pic5/latex/433632.png\">$=0.36\\,\\mathrm{\\Omega }$．<br>分析：根据并联电阻的特点计算，即并联电路总电阻的倒数等于各支路电阻倒数之和．<br>点评：本题考查了学生对电阻的并联特点的掌握和运用，最基本的方法可能就是最简单的方法．注意单位的代入过程（易错点）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有电阻$R_{1}=1.8\\,\\mathrm{\\Omega }$，$R_{2}=1.2\\,\\mathrm{\\Omega }$，$R_{3}=0.72\\,\\mathrm{\\Omega }$，请你用简便方法求出三个电阻并联的电阻是多少欧姆，并写出过程．",
+  "answerText": "答：∵三电阻并联，\n∴[图]$=$[图]+[图]+[图]$=$[图]+[图]+[图]$=$[图]，\n∴R=[图]$=0.36\\,\\mathrm{\\Omega }$．\n分析：根据并联电阻的特点计算，即并联电路总电阻的倒数等于各支路电阻倒数之和．\n点评：本题考查了学生对电阻的并联特点的掌握和运用，最基本的方法可能就是最简单的方法．注意单位的代入过程（易错点）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58382.png",
+      "local": "images/fb/fb5f2543c01c2efb17c7ae3b85adaff451f321e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134423.png",
+      "local": "images/d1/d155a47ca297439a4559df8c70ee3d10b0986bd1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134424.png",
+      "local": "images/85/85bafee1e5631a5d412ec130f638f05292b192f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/209099.png",
+      "local": "images/30/30d2a6199d041f1af7d124d9553c940913cfaf0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/433628.png",
+      "local": "images/ad/ad8944f13eac0890833930d144fd6e64a7516dee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/433629.png",
+      "local": "images/95/956b0673cff596ac32d4c8347130ef87f3f239e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/433630.png",
+      "local": "images/14/147b7eeff55f3c83ef27c20a070a5b0e83312334.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/433631.png",
+      "local": "images/20/20d247d16852dbc50ec808e7694a1b5910f46351.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/433632.png",
+      "local": "images/ad/ad65cc0ee1bbb63e212d4ef5b04c950f9455f0b2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0797f09c1722badbd605fb6391776d6b",
+  "textHash": "3867678a27f61adb5032",
+  "crawledAt": "2026-12-12T09:47:47.253Z"
+}

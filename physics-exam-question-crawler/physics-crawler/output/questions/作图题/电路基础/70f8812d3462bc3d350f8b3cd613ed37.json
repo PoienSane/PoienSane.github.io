@@ -1,0 +1,41 @@
+{
+  "id": "70f8812d3462bc3d350f8b3cd613ed37",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（1）在如图所示电路中的“○”内，填入电流表或电压表的符号，要求两灯都能工作，并在图上标出电流表、<br>电压表的“+”、“-”接线柱．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284863acc007.png\"><br>（2）如图所示，在方框内分别填入小灯泡和电流表的元件符号，使电路正常工作．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284863adc07c.png\"><br>（3）在如图电路中，有一根导线尚未连接，请用笔线代替导线补上，补上后使电键S能同时控制两盏灯．</p>",
+  "options": [],
+  "answer": "解：（1）由图可知，甲表与灯泡并联，乙表与电源串联，所以甲为电压表，其上端为正极，下端为负极；乙为电流表，其上端为负极，下端为正极；<br>（2）电流表的阻值很小，连在电路中相当于一条导线，所以只能连在上面，下面的为灯泡，这样两只灯泡是并联的；<br>（3）要使电键S能同时控制两盏灯，则灯2的另一端要连在电键的左端；<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284863b03223.png\"><br>分析：解决此题要知道电流表要串联在被测电路中，电压表要并联在被测电路中；电流表的阻值很小，电压表的阻值很大．<br>点评：解决此题要根据题意结合电流表和电压表的使用方法进行解答．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（1）在如图所示电路中的“○”内，填入电流表或电压表的符号，要求两灯都能工作，并在图上标出电流表、\n电压表的“+”、“-”接线柱．\n[图]\n（2）如图所示，在方框内分别填入小灯泡和电流表的元件符号，使电路正常工作．\n[图]\n（3）在如图电路中，有一根导线尚未连接，请用笔线代替导线补上，补上后使电键S能同时控制两盏灯．",
+  "answerText": "解：（1）由图可知，甲表与灯泡并联，乙表与电源串联，所以甲为电压表，其上端为正极，下端为负极；乙为电流表，其上端为负极，下端为正极；\n（2）电流表的阻值很小，连在电路中相当于一条导线，所以只能连在上面，下面的为灯泡，这样两只灯泡是并联的；\n（3）要使电键S能同时控制两盏灯，则灯2的另一端要连在电键的左端；\n[图]\n分析：解决此题要知道电流表要串联在被测电路中，电压表要并联在被测电路中；电流表的阻值很小，电压表的阻值很大．\n点评：解决此题要根据题意结合电流表和电压表的使用方法进行解答．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284863acc007.png",
+      "local": "images/c0/c0e56348c17fcf2f8d26b63e216e06e4245c31db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284863adc07c.png",
+      "local": "images/e7/e75973373d4a595e10ef286ad43f50a9e3686dd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284863b03223.png",
+      "local": "images/e8/e8dd413ceaff82b5e67fc07a7ee78d04b57bbdc4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_70f8812d3462bc3d350f8b3cd613ed37",
+  "textHash": "eaf913214e35aed5c4b0",
+  "crawledAt": "2026-12-12T09:06:44.990Z"
+}

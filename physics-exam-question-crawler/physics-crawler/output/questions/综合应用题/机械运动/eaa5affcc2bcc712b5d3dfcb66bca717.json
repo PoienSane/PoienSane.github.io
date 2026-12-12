@@ -1,0 +1,33 @@
+{
+  "id": "eaa5affcc2bcc712b5d3dfcb66bca717",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，是一小型起重机吊起货物的图片，货物挂在动滑轮的下端，绳子的自由端通过安装在起重机上的卷扬机竖直向上拉动，最右端是为了防止吊起货物时起重机向左倾倒而挂的配重.起重机吊起重物时主要结构可简化成如图乙所示.已知AB、CD、DE水平且长度为$1\\,\\mathrm{m}$，BC段的水平距离CF也为$1\\,\\mathrm{m}$，前轮与地的接触点在B点的正下方，后轮与地的接触点在D点的正下方，起重机的自重（含配重）为$3\\times 104\\,\\mathrm{N}$，重心在CD中点．起重机的钢丝绳重和滑轮与轴之间的摩擦不计，g取$10\\,\\mathrm{N/kg}$．</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/03/21/10/8c04f349/SYS201903211004261233264536_ST/SYS201903211004261233264536_ST.001.png\" width=\"286\" height=\"138\"></p><p>（1）为使起重机吊起货物时不发生倾倒，求起重机最多能吊起货物的质量m；</p><p>（2）当起重机吊起质量$m1=2\\times 102\\,\\mathrm{kg}$的物体以$v=0.5\\,\\mathrm{m/s}$的速度匀速上升时，卷扬机的输出功率$P1=1.1\\,\\mathrm{kW}$．求此时滑轮组的机械效率$\\eta$；</p><p>（3）当起重机吊起质量$m2=3\\times 102\\,\\mathrm{kg}$的物体仍以$v=0.5\\,\\mathrm{m/s}$的速度匀速上升时，求卷扬机的输出功率P2．</p>",
+  "options": [],
+  "answer": "见解析所示",
+  "analysis": "【解析】（1）由乙图知道起重机相当于一个杠杆，根据杠杆的平衡条件及题意知道：</p><p>m货$g\\times AB=G$起重机 $\\times$（FC+CD/2），即m货$\\times 10\\,\\mathrm{N/kg}\\times 1\\,\\mathrm{m}=3\\times 104$ $N\\times$（$1\\,\\mathrm{m}+1\\,\\mathrm{m}/2$），</p><p>所以起重机最多能吊起货物的质量是：m $=4.5\\times 103$ kg；</p><p>（2）设起重机提起重物的时间是t，则此时滑轮组的机械效率是：$\\eta =W_{\\text{有}}/W_{\\text{总}}\\times 100\\%=Gvt/P1\\,\\mathrm{t}\\times 100\\%=2\\times 102\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m/s}/1.1\\times 103\\,\\mathrm{W}\\times 100\\%\\approx 90.9\\%$；</p><p>（2）由图甲知道滑轮组绳子的有绳子段数是：$n=4$，所以钢绳自由端速度是：vF $=4v$，</p><p>当提起质量m1 物体时，卷扬机的输出功率是P1，且P1 $=F4v$，即$F=P1/4v=1.1\\times 103\\,\\mathrm{W}/0.5\\,\\mathrm{m/s}\\times 4=550\\,\\mathrm{N}$，</p><p>由于起重机的钢丝绳重和滑轮与轴之间的摩擦不计，当提起质量是m1物体时，F=（G+G动）/4，$G_{\\text{动}}=4\\,\\mathrm{F}-G=4\\times 550\\,\\mathrm{N}-2\\times 102$ $kg\\times 10\\,\\mathrm{N/kg}=200\\,\\mathrm{N}$，</p><p>当提起质量为m2 物体的时钢绳自由端拉力：F′$=$（G′+G动）$/4=$（$3\\times 102$ $kg\\times 10\\,\\mathrm{N/kg}+200\\,\\mathrm{N}$）$/4=800\\,\\mathrm{N}$，</p><p>所以，此时卷扬机的输出功率是：P2 $=F$′$\\times 4v=800\\,\\mathrm{N}\\times 4\\times 0.5\\,\\mathrm{m/s}=1600\\,\\mathrm{W}$</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，是一小型起重机吊起货物的图片，货物挂在动滑轮的下端，绳子的自由端通过安装在起重机上的卷扬机竖直向上拉动，最右端是为了防止吊起货物时起重机向左倾倒而挂的配重.起重机吊起重物时主要结构可简化成如图乙所示.已知AB、CD、DE水平且长度为$1\\,\\mathrm{m}$，BC段的水平距离CF也为$1\\,\\mathrm{m}$，前轮与地的接触点在B点的正下方，后轮与地的接触点在D点的正下方，起重机的自重（含配重）为$3\\times 104\\,\\mathrm{N}$，重心在CD中点．起重机的钢丝绳重和滑轮与轴之间的摩擦不计，g取$10\\,\\mathrm{N/kg}$．\n[图]\n（1）为使起重机吊起货物时不发生倾倒，求起重机最多能吊起货物的质量m；\n（2）当起重机吊起质量$m1=2\\times 102\\,\\mathrm{kg}$的物体以$v=0.5\\,\\mathrm{m/s}$的速度匀速上升时，卷扬机的输出功率$P1=1.1\\,\\mathrm{kW}$．求此时滑轮组的机械效率$\\eta$；\n（3）当起重机吊起质量$m2=3\\times 102\\,\\mathrm{kg}$的物体仍以$v=0.5\\,\\mathrm{m/s}$的速度匀速上升时，求卷扬机的输出功率P2．",
+  "answerText": "见解析所示 【解析】（1）由乙图知道起重机相当于一个杠杆，根据杠杆的平衡条件及题意知道：\nm货$g\\times AB=G$起重机 $\\times$（FC+CD/2），即m货$\\times 10\\,\\mathrm{N/kg}\\times 1\\,\\mathrm{m}=3\\times 104$ $N\\times$（$1\\,\\mathrm{m}+1\\,\\mathrm{m}/2$），\n所以起重机最多能吊起货物的质量是：m $=4.5\\times 103$ kg；\n（2）设起重机提起重物的时间是t，则此时滑轮组的机械效率是：$\\eta =W_{\\text{有}}/W_{\\text{总}}\\times 100\\%=Gvt/P1\\,\\mathrm{t}\\times 100\\%=2\\times 102\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m/s}/1.1\\times 103\\,\\mathrm{W}\\times 100\\%\\approx 90.9\\%$；\n（2）由图甲知道滑轮组绳子的有绳子段数是：$n=4$，所以钢绳自由端速度是：vF $=4v$，\n当提起质量m1 物体时，卷扬机的输出功率是P1，且P1 $=F4v$，即$F=P1/4v=1.1\\times 103\\,\\mathrm{W}/0.5\\,\\mathrm{m/s}\\times 4=550\\,\\mathrm{N}$，\n由于起重机的钢丝绳重和滑轮与轴之间的摩擦不计，当提起质量是m1物体时，F=（G+G动）/4，$G_{\\text{动}}=4\\,\\mathrm{F}-G=4\\times 550\\,\\mathrm{N}-2\\times 102$ $kg\\times 10\\,\\mathrm{N/kg}=200\\,\\mathrm{N}$，\n当提起质量为m2 物体的时钢绳自由端拉力：F′$=$（G′+G动）$/4=$（$3\\times 102$ $kg\\times 10\\,\\mathrm{N/kg}+200\\,\\mathrm{N}$）$/4=800\\,\\mathrm{N}$，\n所以，此时卷扬机的输出功率是：P2 $=F$′$\\times 4v=800\\,\\mathrm{N}\\times 4\\times 0.5\\,\\mathrm{m/s}=1600\\,\\mathrm{W}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/03/21/10/8c04f349/SYS201903211004261233264536_ST/SYS201903211004261233264536_ST.001.png",
+      "local": "images/83/83e9a66daf8bf0da278a69e741bda52c942b195a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_eaa5affcc2bcc712b5d3dfcb66bca717",
+  "textHash": "0adcff785fdeacb53810",
+  "crawledAt": "2026-12-11T14:02:28.433Z"
+}

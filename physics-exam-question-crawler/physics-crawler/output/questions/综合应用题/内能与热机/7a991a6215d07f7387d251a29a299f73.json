@@ -1,0 +1,33 @@
+{
+  "id": "7a991a6215d07f7387d251a29a299f73",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图是某太阳能热水器，向其中注入 $50\\,\\mathrm{kg}$ 的水，阳光照射一段时间后，水温从 $20^\\circ\\mathrm{C}$升 高到 $60^\\circ\\mathrm{C}$，水的比热容是 $4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），试求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/12/10/6a3cd824/SYS201808121006189341615837_ST/SYS201808121006189341615837_ST.001.png\" width=\"150\" height=\"135\"></p><p>（1）这段时间该热水器中的水吸收的热量是多少？</p><p>（2）如果这段时间该太阳能热水器接收到太阳辐射的热量是 $2.8\\times 107\\,\\mathrm{J}$，则这段时间该热水器的效率是多少？</p><p>（3）若用煤燃烧来提供 $2.8\\times 107\\,\\mathrm{J}$ 的热量，需完全燃烧多少质量的煤？（煤的热值约为$3.5\\times 107\\,\\mathrm{J/kg}$）</p>",
+  "options": [],
+  "answer": "$8.4\\times 106\\,\\mathrm{J}$ 30％ $0.8\\,\\mathrm{kg}$",
+  "analysis": "【解析】（1）根据题意知道，水的质量$m=50\\,\\mathrm{kg}$、水的初温$t0=20^\\circ\\mathrm{C}$，末温$t=60^\\circ\\mathrm{C}$，水的比热容是 $c=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）</p><p>所以热水器中的水吸收的热量：$Q_{\\text{吸}}=cm$（t-t0）$=4.2\\times 103$ J/（$kg^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times$（$60^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 106$ J；</p><p>（2）该热水器的效率：$\\eta =Q_{\\text{吸}}/Q\\times 100\\%=8.4\\times 106\\,\\mathrm{J}/2.8\\times 107\\,\\mathrm{J}\\times 100\\%=30\\%$；</p><p>（3）若用煤燃烧来提供热量$Q=2.8\\times 107$ J，</p><p>由$Q_{\\text{放}}=mq$知道需完全燃烧的煤的质量：m煤$=Q_{\\text{放}}/q=2.8\\times 107\\,\\mathrm{J}/3.5\\times 107\\,\\mathrm{J/kg}=0.8\\,\\mathrm{kg}$</p>",
+  "answerIsImage": false,
+  "stemText": "如图是某太阳能热水器，向其中注入 $50\\,\\mathrm{kg}$ 的水，阳光照射一段时间后，水温从 $20^\\circ\\mathrm{C}$升 高到 $60^\\circ\\mathrm{C}$，水的比热容是 $4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），试求：\n[图]\n（1）这段时间该热水器中的水吸收的热量是多少？\n（2）如果这段时间该太阳能热水器接收到太阳辐射的热量是 $2.8\\times 107\\,\\mathrm{J}$，则这段时间该热水器的效率是多少？\n（3）若用煤燃烧来提供 $2.8\\times 107\\,\\mathrm{J}$ 的热量，需完全燃烧多少质量的煤？（煤的热值约为$3.5\\times 107\\,\\mathrm{J/kg}$）",
+  "answerText": "$8.4\\times 106\\,\\mathrm{J}$ 30％ $0.8\\,\\mathrm{kg}$ 【解析】（1）根据题意知道，水的质量$m=50\\,\\mathrm{kg}$、水的初温$t0=20^\\circ\\mathrm{C}$，末温$t=60^\\circ\\mathrm{C}$，水的比热容是 $c=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）\n所以热水器中的水吸收的热量：$Q_{\\text{吸}}=cm$（t-t0）$=4.2\\times 103$ J/（$kg^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times$（$60^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 106$ J；\n（2）该热水器的效率：$\\eta =Q_{\\text{吸}}/Q\\times 100\\%=8.4\\times 106\\,\\mathrm{J}/2.8\\times 107\\,\\mathrm{J}\\times 100\\%=30\\%$；\n（3）若用煤燃烧来提供热量$Q=2.8\\times 107$ J，\n由$Q_{\\text{放}}=mq$知道需完全燃烧的煤的质量：m煤$=Q_{\\text{放}}/q=2.8\\times 107\\,\\mathrm{J}/3.5\\times 107\\,\\mathrm{J/kg}=0.8\\,\\mathrm{kg}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/12/10/6a3cd824/SYS201808121006189341615837_ST/SYS201808121006189341615837_ST.001.png",
+      "local": "images/5d/5d522951aa5815758a21de13a89d70073d64b4f3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7a991a6215d07f7387d251a29a299f73",
+  "textHash": "a0756d9637ca9b11f5d1",
+  "crawledAt": "2026-12-12T09:42:47.373Z"
+}

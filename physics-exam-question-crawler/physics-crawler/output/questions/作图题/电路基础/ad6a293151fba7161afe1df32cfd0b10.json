@@ -1,0 +1,65 @@
+{
+  "id": "ad6a293151fba7161afe1df32cfd0b10",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某实验小组的同学用图甲所示的器材测量小灯泡的电阻。已知待测小灯泡额定电压为$3.8\\,\\mathrm{V}$，小灯泡的额定功率估计在$1.0\\,\\mathrm{W}$左右。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_ST/SYS201906060821519756617297_ST.001.png\" width=\"523\" height=\"176\"></p><p>（1）连接电流表时应选用的量程是_____（选填“0～$0.6\\,\\mathrm{A}$”或“0～$3\\,\\mathrm{A}$”）</p><p>（2）做出相应的电路图在图丙的虚线框内</p><p>（_________）</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_ST/SYS201906060821519756617297_ST.002.png\" width=\"200\" height=\"159\"></p><p>（3）连接好电路后，调节滑动变阻器，使电流表、电压表的指针如图乙所示，求出此时小灯泡的阻值为_____$\\Omega$</p>",
+  "options": [],
+  "answer": "0～$0.6\\,\\mathrm{A}$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.001.png\" width=\"174\" height=\"108\"> 17.5",
+  "analysis": "【解析】</p><p>（1）根据灯泡的额定电压确定电压表的量程，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.002.png\" width=\"48\" height=\"19\" class=\"math-img\"> 求出灯泡额定电流的大约值，从而确定电流表的量程；</p><p>（2）将灯泡、电流表以及滑动变阻器串联连接，电压表并联在灯泡两端，注意滑动变阻器按一上一下原则接线；</p><p>（3）根据电表的量程和分度值读出示数，利用欧姆定律求出小灯泡的电阻。</p><p>（1）因为灯泡的额定电压为$3.8\\,\\mathrm{V}$，故电压表选择0～$15\\,\\mathrm{V}$的量程；由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.002.png\" width=\"48\" height=\"19\" class=\"math-img\">可知，灯泡的额定电流约为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.003.png\" width=\"160\" height=\"33\" class=\"math-img\">，故电流表选择0～$0.6\\,\\mathrm{A}$的量程；</p><p>（2）根据欧姆定律测量小灯泡的电阻，将灯泡、电流表滑动变阻器串联连接，电压表并联在灯泡两端，如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.004.png\" width=\"162\" height=\"104\"></p><p>（3）电压表的量程为0～$15\\,\\mathrm{V}$，分度值为$0.5\\,\\mathrm{V}$，灯泡两端的电压为$3.5\\,\\mathrm{V}$，</p><p>电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，通过灯泡的电流为$0.2\\,\\mathrm{A}$，</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.005.png\" width=\"38\" height=\"33\" class=\"math-img\">可得，灯泡的电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.006.png\" width=\"153\" height=\"33\" class=\"math-img\">。</p><p>故答案为：(1). 0～$0.6\\,\\mathrm{A}$ (2). <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.007.png\" width=\"174\" height=\"108\"> (3). 17.5</p><p>。</p>",
+  "answerIsImage": false,
+  "stemText": "某实验小组的同学用图甲所示的器材测量小灯泡的电阻。已知待测小灯泡额定电压为$3.8\\,\\mathrm{V}$，小灯泡的额定功率估计在$1.0\\,\\mathrm{W}$左右。\n[图]\n（1）连接电流表时应选用的量程是_____（选填“0～$0.6\\,\\mathrm{A}$”或“0～$3\\,\\mathrm{A}$”）\n（2）做出相应的电路图在图丙的虚线框内\n（_________）\n[图]\n（3）连接好电路后，调节滑动变阻器，使电流表、电压表的指针如图乙所示，求出此时小灯泡的阻值为_____$\\Omega$",
+  "answerText": "0～$0.6\\,\\mathrm{A}$ [图] 17.5 【解析】\n（1）根据灯泡的额定电压确定电压表的量程，根据[图] 求出灯泡额定电流的大约值，从而确定电流表的量程；\n（2）将灯泡、电流表以及滑动变阻器串联连接，电压表并联在灯泡两端，注意滑动变阻器按一上一下原则接线；\n（3）根据电表的量程和分度值读出示数，利用欧姆定律求出小灯泡的电阻。\n（1）因为灯泡的额定电压为$3.8\\,\\mathrm{V}$，故电压表选择0～$15\\,\\mathrm{V}$的量程；由[图]可知，灯泡的额定电流约为：[图]，故电流表选择0～$0.6\\,\\mathrm{A}$的量程；\n（2）根据欧姆定律测量小灯泡的电阻，将灯泡、电流表滑动变阻器串联连接，电压表并联在灯泡两端，如下图所示：\n[图]\n（3）电压表的量程为0～$15\\,\\mathrm{V}$，分度值为$0.5\\,\\mathrm{V}$，灯泡两端的电压为$3.5\\,\\mathrm{V}$，\n电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，通过灯泡的电流为$0.2\\,\\mathrm{A}$，\n由[图]可得，灯泡的电阻[图]。\n故答案为：(1). 0～$0.6\\,\\mathrm{A}$ (2). [图] (3). 17.5\n。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_ST/SYS201906060821519756617297_ST.001.png",
+      "local": "images/45/457cf854769ae1c5c3e0a5a402a4c9d7c4743740.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_ST/SYS201906060821519756617297_ST.002.png",
+      "local": "images/88/8806cd5d6447335cbf4f594804ad4d9ff89e3d58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.001.png",
+      "local": "images/15/151a5484d7fbf64c42624ace702981e30ae75583.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.002.png",
+      "local": "images/88/8809b2560361478d2aa6e94faeb0abd46e3e2e53.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.003.png",
+      "local": "images/62/629b2db80e6a7228f8d75053a9e6b4acced2e4c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.004.png",
+      "local": "images/fa/fad6a4865931d8480cada3266d84eb882b348162.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.005.png",
+      "local": "images/d5/d5fd50b0384666695e3d79e90fe4731454d49e61.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.006.png",
+      "local": "images/ff/ff83171b611f04c6e97ba352b466e558ed59b673.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821519756617297_DA/SYS201906060821519756617297_DA.007.png",
+      "local": "images/49/49309dd62d02f4b41a8c459d13ad9dadc27d8183.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ad6a293151fba7161afe1df32cfd0b10",
+  "textHash": "7f506f79c9a94eb55984",
+  "crawledAt": "2026-12-12T09:37:52.718Z"
+}

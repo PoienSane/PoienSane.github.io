@@ -1,0 +1,69 @@
+{
+  "id": "de494d6b186b9ccbe1a416d219bca70d",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省盐城市东台市中考物理仿真考试试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图是搬运工人用滑轮组将仓库中的货物沿水平轨道拉出的示意图．已知货物的质量为$600\\,\\mathrm{kg}$，所受轨道的摩擦力为其重力的0.1倍，滑轮组的机械效率为75%．若人以$0.5\\,\\mathrm{m/s}$的速度匀速前行，经$100\\,\\mathrm{s}$将货物拉出仓库，g取$10\\,\\mathrm{N/kg}$．求在此过程中：<br>（1）人做的有用功为多大？<br>（2）人的拉力为多大？<br>（3）人拉力的功率为多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由图知，滑轮组$n=2$，",
+  "analysis": "（1）知道人的移动速度和移动的时间，利用速度公式求人移动的距离（拉力移动的距离）s，根据$s=2\\,\\mathrm{s}$′求货物移动的距离s′；知道货物的质量，利用重力公式求货物重，求出货物受到的摩擦力；再利用$W=fs$′求人做的有用功；<br>（2）求出了有用功，知道滑轮组的机械效率，利用效率公式求人做的总功，再根据$W=Fs$求拉力大小；<br>（3）知道做功时间，利用功率公式求人拉力的功率．<br><em>解答：</em>解：（1）人移动的距离：$s=vt=0.5\\,\\mathrm{m/s}\\times 100\\,\\mathrm{s}=50\\,\\mathrm{m}$，<br>∵使用该滑轮组，$n=2$，<br>∴货物移动的距离：s′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/0.png\">s=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/1.png\">$\\times 50\\,\\mathrm{m}=25\\,\\mathrm{m}$，<br>货物重：$G=mg=600\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6000\\,\\mathrm{N}$，<br>∵货物受到的摩擦力为其重力的0.1倍，<br>∴货物受到的摩擦力：$f=0.1G=0.1\\times 6000\\,\\mathrm{N}=600\\,\\mathrm{N}$，<br>人做的有用功：<br>$W_{\\text{有用}}=fs$′$=600\\,\\mathrm{N}\\times 25\\,\\mathrm{m}=1.5\\times 10^{4}\\,\\mathrm{J}$；<br>（2）∵$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/2.png\"><br>∴$W_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/4.png\">$=2\\times 10^{4}\\,\\mathrm{J}$，<br>又∵$W_{\\text{总}}=Fs$，<br>∴拉力大小：<br>F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/6.png\">$=400\\,\\mathrm{N}$；<br>（3）拉力做功功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/8.png\">$=200\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了重力的计算、功的计算、功率的计算、机械效率的计算，本题关键：一是使用滑轮组n的确定（从动滑轮上直接引出的绳子股数），二是本题有用功不是提升重物做功，而是克服摩擦做功．",
+  "answerIsImage": false,
+  "stemText": "如图是搬运工人用滑轮组将仓库中的货物沿水平轨道拉出的示意图．已知货物的质量为$600\\,\\mathrm{kg}$，所受轨道的摩擦力为其重力的0.1倍，滑轮组的机械效率为75%．若人以$0.5\\,\\mathrm{m/s}$的速度匀速前行，经$100\\,\\mathrm{s}$将货物拉出仓库，g取$10\\,\\mathrm{N/kg}$．求在此过程中：\n（1）人做的有用功为多大？\n（2）人的拉力为多大？\n（3）人拉力的功率为多大？\n[图]",
+  "answerText": "分析：由图知，滑轮组$n=2$， （1）知道人的移动速度和移动的时间，利用速度公式求人移动的距离（拉力移动的距离）s，根据$s=2\\,\\mathrm{s}$′求货物移动的距离s′；知道货物的质量，利用重力公式求货物重，求出货物受到的摩擦力；再利用$W=fs$′求人做的有用功；\n（2）求出了有用功，知道滑轮组的机械效率，利用效率公式求人做的总功，再根据$W=Fs$求拉力大小；\n（3）知道做功时间，利用功率公式求人拉力的功率．\n解答：解：（1）人移动的距离：$s=vt=0.5\\,\\mathrm{m/s}\\times 100\\,\\mathrm{s}=50\\,\\mathrm{m}$，\n∵使用该滑轮组，$n=2$，\n∴货物移动的距离：s′$=$[图]s=[图]$\\times 50\\,\\mathrm{m}=25\\,\\mathrm{m}$，\n货物重：$G=mg=600\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6000\\,\\mathrm{N}$，\n∵货物受到的摩擦力为其重力的0.1倍，\n∴货物受到的摩擦力：$f=0.1G=0.1\\times 6000\\,\\mathrm{N}=600\\,\\mathrm{N}$，\n人做的有用功：\n$W_{\\text{有用}}=fs$′$=600\\,\\mathrm{N}\\times 25\\,\\mathrm{m}=1.5\\times 10^{4}\\,\\mathrm{J}$；\n（2）∵$\\eta =$[图]\n∴$W_{\\text{总}}=$[图]$=$[图]$=2\\times 10^{4}\\,\\mathrm{J}$，\n又∵$W_{\\text{总}}=Fs$，\n∴拉力大小：\nF=[图]$=$[图]$=400\\,\\mathrm{N}$；\n（3）拉力做功功率：\nP=[图]$=$[图]$=200\\,\\mathrm{W}$．\n点评：本题考查了重力的计算、功的计算、功率的计算、机械效率的计算，本题关键：一是使用滑轮组n的确定（从动滑轮上直接引出的绳子股数），二是本题有用功不是提升重物做功，而是克服摩擦做功．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_ST/images0.png",
+      "local": "images/f7/f772a6d24a4ac321c0ca691d8b1812c28aa1f93c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/0.png",
+      "local": "images/3a/3a15db3f691a62f2d36ab42b2d1dfd794d4e5c91.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/1.png",
+      "local": "images/59/59dcb0a94d04116204f0d8454ae79d9cbd588098.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/2.png",
+      "local": "images/9c/9c18ca04a25e64b9b506988ebdb7b58e8a2b756b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/3.png",
+      "local": "images/51/515ff9a55d1d9b8c2b3aa163c82f21ca9f7b4e47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/4.png",
+      "local": "images/a1/a10b0435b997fcd6eb5f4f4694cd3510927157e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/5.png",
+      "local": "images/52/522e777a5e955d5152c285a49c2246eaf97bdba5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/6.png",
+      "local": "images/a6/a6a76fc6afa538be465b2c161ec693147a9ecdf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/7.png",
+      "local": "images/11/1117f0a172bd666bb76adb832ee945368f6f12dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080024_DA/8.png",
+      "local": "images/3e/3e3754e228a0e380e3b7deda86e96b3deef347cc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_de494d6b186b9ccbe1a416d219bca70d",
+  "textHash": "6d4c37c74871e447e96c",
+  "crawledAt": "2026-12-12T09:47:38.395Z"
+}

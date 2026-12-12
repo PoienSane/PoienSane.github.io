@@ -1,0 +1,73 @@
+{
+  "id": "8f24b17eee74a846a3bd2d720d8f02e4",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某同学在没有电流表的情况下，利用电压表和已知阻值的定值电阻R0 ， 测量未知电阻Rx阻值，图中不能实现测量Rx阻值的电路图是（ ）<br>A.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.001.png\" width=\"99\" height=\"75\"><br>B.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.002.png\" width=\"99\" height=\"66\"><br>C.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.003.png\" width=\"99\" height=\"68\"><br>D.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.004.png\" width=\"99\" height=\"74\"></p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】解：A、当开关闭合时，R0短路，电压表测电源电压，设此时示数为U1 ， 当开关断开时，R0与RX串联，电压表测RX的电压，设此时示数为U2 ， 则此时R0两端的电压为U1﹣U2 ． <br>根据串联电路电流处处相等可列出等式： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.001.png\" width=\"40\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.002.png\" width=\"16\" height=\"37\" class=\"math-img\"> ，推导得出$RX=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.003.png\" width=\"40\" height=\"37\" class=\"math-img\"> R0 ， 故此电路可以测出RX阻值．<br>B、当开关闭合时，RX被短路，电压表测电源电压，当开关断开时，RX与R0串联，电压表仍测电源电压，无法推导出通过RX的电流，故此电路不能测出RX阻值．<br>C、当开关掷到1档时，只有RX接入电路，电压表示数等于电源电压，设此时示数为U1 ， 当开关掷到2档时，RX与R0串联，电压表测RX的电压，设此时示数为U2 ， 则此时R0两端电压为U1﹣U2 ． <br>根据串联电路电流处处相等可列出等式： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.002.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.001.png\" width=\"40\" height=\"37\" class=\"math-img\"> ，推导得出$RX=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.003.png\" width=\"40\" height=\"37\" class=\"math-img\"> R0 ， 故此电路可以测出RX阻值．<br>D、当开关掷到1档时，只有R0接入电路，电压表示数等于电源电压，设此时示数为U1 ， 当开关掷到2档时，RX与R0串联，电压表测R0的电压，设此时示数为U2 ， 则此时RX两端电压为U1﹣U2 ． <br>根据串联电路电流处处相等可列出等式： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.004.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.005.png\" width=\"40\" height=\"37\" class=\"math-img\"> ，推导得出$RX=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.006.png\" width=\"40\" height=\"37\" class=\"math-img\"> R0 ， 故此电路可以测出RX阻值．<br>故选B．<br>测量电阻的原理为R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.007.png\" width=\"10\" height=\"32\" class=\"math-img\"> ，已知电压表测量的电压，并利用已知阻值的R0和开关的控制，推导出通过RX中的电流是分析的关键．</p>",
+  "answerIsImage": false,
+  "stemText": "某同学在没有电流表的情况下，利用电压表和已知阻值的定值电阻R0 ， 测量未知电阻Rx阻值，图中不能实现测量Rx阻值的电路图是（ ）\nA.[图]\nB.[图]\nC.[图]\nD.[图]",
+  "answerText": "B 【解析】解：A、当开关闭合时，R0短路，电压表测电源电压，设此时示数为U1 ， 当开关断开时，R0与RX串联，电压表测RX的电压，设此时示数为U2 ， 则此时R0两端的电压为U1﹣U2 ． \n根据串联电路电流处处相等可列出等式： [图] $=$ [图] ，推导得出$RX=$ [图] R0 ， 故此电路可以测出RX阻值．\nB、当开关闭合时，RX被短路，电压表测电源电压，当开关断开时，RX与R0串联，电压表仍测电源电压，无法推导出通过RX的电流，故此电路不能测出RX阻值．\nC、当开关掷到1档时，只有RX接入电路，电压表示数等于电源电压，设此时示数为U1 ， 当开关掷到2档时，RX与R0串联，电压表测RX的电压，设此时示数为U2 ， 则此时R0两端电压为U1﹣U2 ． \n根据串联电路电流处处相等可列出等式： [图] $=$ [图] ，推导得出$RX=$ [图] R0 ， 故此电路可以测出RX阻值．\nD、当开关掷到1档时，只有R0接入电路，电压表示数等于电源电压，设此时示数为U1 ， 当开关掷到2档时，RX与R0串联，电压表测R0的电压，设此时示数为U2 ， 则此时RX两端电压为U1﹣U2 ． \n根据串联电路电流处处相等可列出等式： [图] $=$ [图] ，推导得出$RX=$ [图] R0 ， 故此电路可以测出RX阻值．\n故选B．\n测量电阻的原理为R= [图] ，已知电压表测量的电压，并利用已知阻值的R0和开关的控制，推导出通过RX中的电流是分析的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.001.png",
+      "local": "images/b2/b24223b61c7f32bd29290bac95ad1e1dc7590f56.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.002.png",
+      "local": "images/a6/a64f0cbb20886147c415a7792d25a9eb2b15da25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.003.png",
+      "local": "images/9e/9eac3ff9c98a079a058ba8e9920d7fa48a1b55cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_ST/SYS201702111800477562710205_ST.004.png",
+      "local": "images/d0/d0ecc2b371773f13f20b99c5e28f85c90d5fc05d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.001.png",
+      "local": "images/14/1483d0676b02438059e5fe9672b7734be7a0a244.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.002.png",
+      "local": "images/67/67c44509221cf2f2a0fb90dcdcd1ea1f8f24972b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.003.png",
+      "local": "images/4b/4b17418a4bd6bc7ed165dbdece2aad4c3e7f6803.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.004.png",
+      "local": "images/d8/d893eb6e1545dcb2f4275e67c772e13e1ed437c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.005.png",
+      "local": "images/48/48ac8c35a85029b353ac4243c3f4de7357d4c393.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.006.png",
+      "local": "images/3d/3de506806afec80f8cf1c9806d0b45c31b62ed1f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/18/4d2f0a8b/SYS201702111800477562710205_DA/SYS201702111800477562710205_DA.007.png",
+      "local": "images/02/021c7db070cce935ea8f493a00739e07db5d544b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8f24b17eee74a846a3bd2d720d8f02e4",
+  "textHash": "7609751de7e890a94f4c",
+  "crawledAt": "2026-12-12T09:14:12.016Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "9b58cd6241e8799fd3fcffb686870508",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5285053056a1b.png\">底面积为$50\\,\\mathrm{cm^{2}}$的平底圆柱形容器内盛满某种液体后，放置于水平桌面的中央（容器壁厚度不计），已知液体的压强与深度的关系如图1所示．现用轻质细线提起一个质量为$80\\,\\mathrm{g}$的实心球缓慢浸没于容器内的液体中，如图2所示，待球静止后，擦干容器外壁，已知细线给球的拉力为$0.5\\,\\mathrm{N}$，剪断细线，实心球下沉到容器底部，此时容器对桌面的压强比只盛满液体容器对桌面的压强增大了________pa．（g取$10\\,\\mathrm{N}$∥kg）</p>",
+  "options": [],
+  "answer": "100",
+  "analysis": "分析：当剪断细线实心球下沉到容器底部时，对桌面的压力比只盛满液体对桌面的压力增大值为细线给球的拉力，再利用压强公式求出容器对桌面压强的增大值．<br>解答：剪断细线，实心球下沉到容器底部时，<br>容器对桌面的压力增大值：<br>$\\Delta F_{\\text{压}}=F_{\\text{线}}=0.5\\,\\mathrm{N}$，<br>容器对桌面的压强增大值：<br>$\\Delta p=$<img src=\"https://thumb.zyjl.cn/pic5/latex/428614.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/301265.png\">$=100\\,\\mathrm{Pa}$．<br>故答案为：100．<br>点评：本题考查了压强的计算，关键是知道剪断细线、实心球下沉到容器底部时对桌面压力的变化量等于细线对小球的拉力．",
+  "answerIsImage": false,
+  "stemText": "[图]底面积为$50\\,\\mathrm{cm^{2}}$的平底圆柱形容器内盛满某种液体后，放置于水平桌面的中央（容器壁厚度不计），已知液体的压强与深度的关系如图1所示．现用轻质细线提起一个质量为$80\\,\\mathrm{g}$的实心球缓慢浸没于容器内的液体中，如图2所示，待球静止后，擦干容器外壁，已知细线给球的拉力为$0.5\\,\\mathrm{N}$，剪断细线，实心球下沉到容器底部，此时容器对桌面的压强比只盛满液体容器对桌面的压强增大了________pa．（g取$10\\,\\mathrm{N}$∥kg）",
+  "answerText": "100 分析：当剪断细线实心球下沉到容器底部时，对桌面的压力比只盛满液体对桌面的压力增大值为细线给球的拉力，再利用压强公式求出容器对桌面压强的增大值．\n解答：剪断细线，实心球下沉到容器底部时，\n容器对桌面的压力增大值：\n$\\Delta F_{\\text{压}}=F_{\\text{线}}=0.5\\,\\mathrm{N}$，\n容器对桌面的压强增大值：\n$\\Delta p=$[图]$=$[图]$=100\\,\\mathrm{Pa}$．\n故答案为：100．\n点评：本题考查了压强的计算，关键是知道剪断细线、实心球下沉到容器底部时对桌面压力的变化量等于细线对小球的拉力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5285053056a1b.png",
+      "local": "images/cb/cbb7007d80c998a9f1b4f4fff61f8b2dafd4f799.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/428614.png",
+      "local": "images/20/2079e8da8bb11f88598506877bafddf40abc819a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/301265.png",
+      "local": "images/34/343d8dc9c776fb4930cce210dcbea6dfeac84b51.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9b58cd6241e8799fd3fcffb686870508",
+  "textHash": "770febba4d2ab6b6afa8",
+  "crawledAt": "2026-12-12T09:47:48.839Z"
+}

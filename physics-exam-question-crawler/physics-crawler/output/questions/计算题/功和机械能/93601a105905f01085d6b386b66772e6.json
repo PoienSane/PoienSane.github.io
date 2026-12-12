@@ -1,0 +1,41 @@
+{
+  "id": "93601a105905f01085d6b386b66772e6",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>个人用图示装置在$10\\,\\mathrm{s}$内将质量为$45\\,\\mathrm{kg}$的货物匀速提升$2\\,\\mathrm{m}$，此过程中拉力的功率为$120\\,\\mathrm{W}$。（g取$10\\,\\mathrm{N/kg}$）求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/06/23/10/a1f95fbd/SYS201806231007050468879955_ST/SYS201806231007050468879955_ST.001.png\" width=\"93\" height=\"93\"></p><p>（1）有用功；</p><p>（2）滑轮组的机械效率；</p><p>（3）若工人用此装置匀速提升其他货物，测得拉力大小为$300\\,\\mathrm{N}$，额外功占总功的20%，工人提升货物的重。</p>",
+  "options": [],
+  "answer": "有用功为$900\\,\\mathrm{J}$ 滑轮组的机械效率为75% 工人提升货物的重为$720\\,\\mathrm{N}$",
+  "analysis": "【解析】（1）货物的重力：$G=mg=45\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=450\\,\\mathrm{N}$；有用功：$W_{\\text{有用}}=Gh=450\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=900\\,\\mathrm{J}$；（2）拉力做的总功：$W_{\\text{总}}=Pt=120\\,\\mathrm{W}\\times 10\\,\\mathrm{s}=1200\\,\\mathrm{J}$；滑轮组的机械效率：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/06/23/10/a1f95fbd/SYS201806231007050468879955_DA/SYS201806231007050468879955_DA.001.png\" width=\"300\" height=\"38\">；（3）由图可知$n=3$，已知额外功占总功的20%，则此时的机械效率$\\eta$′$=1-20\\%=80\\%$；此时的机械效率：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/06/23/10/a1f95fbd/SYS201806231007050468879955_DA/SYS201806231007050468879955_DA.002.png\" width=\"183\" height=\"38\">，所以提升物体的重力：$G=\\eta$′$nF=80\\%\\times 3\\times 300\\,\\mathrm{N}=720\\,\\mathrm{N}$。</p>",
+  "answerIsImage": false,
+  "stemText": "个人用图示装置在$10\\,\\mathrm{s}$内将质量为$45\\,\\mathrm{kg}$的货物匀速提升$2\\,\\mathrm{m}$，此过程中拉力的功率为$120\\,\\mathrm{W}$。（g取$10\\,\\mathrm{N/kg}$）求：\n[图]\n（1）有用功；\n（2）滑轮组的机械效率；\n（3）若工人用此装置匀速提升其他货物，测得拉力大小为$300\\,\\mathrm{N}$，额外功占总功的20%，工人提升货物的重。",
+  "answerText": "有用功为$900\\,\\mathrm{J}$ 滑轮组的机械效率为75% 工人提升货物的重为$720\\,\\mathrm{N}$ 【解析】（1）货物的重力：$G=mg=45\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=450\\,\\mathrm{N}$；有用功：$W_{\\text{有用}}=Gh=450\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=900\\,\\mathrm{J}$；（2）拉力做的总功：$W_{\\text{总}}=Pt=120\\,\\mathrm{W}\\times 10\\,\\mathrm{s}=1200\\,\\mathrm{J}$；滑轮组的机械效率：[图]；（3）由图可知$n=3$，已知额外功占总功的20%，则此时的机械效率$\\eta$′$=1-20\\%=80\\%$；此时的机械效率：[图]，所以提升物体的重力：$G=\\eta$′$nF=80\\%\\times 3\\times 300\\,\\mathrm{N}=720\\,\\mathrm{N}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/06/23/10/a1f95fbd/SYS201806231007050468879955_ST/SYS201806231007050468879955_ST.001.png",
+      "local": "images/73/73b43fd97fac1a3ecb3078e92486bfaea8e24cef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/06/23/10/a1f95fbd/SYS201806231007050468879955_DA/SYS201806231007050468879955_DA.001.png",
+      "local": "images/e0/e0ece18e31d155b16a38f7e054aae652ea53d087.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/06/23/10/a1f95fbd/SYS201806231007050468879955_DA/SYS201806231007050468879955_DA.002.png",
+      "local": "images/e0/e074b599a2a8ce68047fde1c2f43859da404aeca.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_93601a105905f01085d6b386b66772e6",
+  "textHash": "b1826ccc825b8b7c6c2e",
+  "crawledAt": "2026-12-12T09:06:06.914Z"
+}

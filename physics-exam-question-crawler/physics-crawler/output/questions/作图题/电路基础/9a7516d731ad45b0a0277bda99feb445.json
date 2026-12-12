@@ -1,0 +1,45 @@
+{
+  "id": "9a7516d731ad45b0a0277bda99feb445",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在下图中，要求$\\mathrm{L_{1}}$、 $\\mathrm{L_{2}}$串联，用电流表测量电路中的电流(约为$0.4\\,\\mathrm{A}$)，电 压表测量灯泡$\\mathrm{L_{1}}$两端的电压，开关控制整个电路，将符合要求的电路图画在虚线框内，并用笔画线表示导线将右下图中各个元件连接起来。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408241952368379270.png\"><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419523771025854.png\"></p>",
+  "options": [],
+  "answer": ".略",
+  "analysis": "<p>分析：已知两灯并联，则电路总的连接方式为并联；开关控制整个电路，说明了开关连在干路中；．<br>变阻器调节$\\mathrm{L_{2}}$的亮度，说明了变阻器与灯$\\mathrm{L_{2}}$串联在同一支路中；<br>而电压表测量灯$\\mathrm{L_{1}}$两端的电压，说明电压表与$\\mathrm{L_{1}}$并联；<br>用电流表测量干路中的电流，说明电流表位于的干路上．<br>同时在连接实物图时，要注意两点：<br>①电压表、电流表量程的选择，以及“+”进“-”出的接线要求；<br>②滑动变阻器的连接方法：“一上一下”．<br>解答：解：先将电池组、开关串联起来，然后分成两路：<br>一路接入滑动变阻器（一上一下）和灯$\\mathrm{L_{2}}$，然后回到电源的负极，另一路接入灯$\\mathrm{L_{1}}$；<br>两路汇合一起经电流表，然后回到电源的负极；<br>再将电压表并联在灯$\\mathrm{L_{1}}$的两端，由于电源电压为$3\\,\\mathrm{V}$，所以选择0～$3\\,\\mathrm{V}$的量程；<br>由于干路中的电流约为$0.4\\,\\mathrm{A}$，所以电流表选择0～$0.6\\,\\mathrm{A}$的量程．<br>然后根据实物图来画出相应的电路图，如下：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419523849012542.png\"><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419523922329430.png\"></p>",
+  "answerIsImage": false,
+  "stemText": "在下图中，要求$\\mathrm{L_{1}}$、 $\\mathrm{L_{2}}$串联，用电流表测量电路中的电流(约为$0.4\\,\\mathrm{A}$)，电 压表测量灯泡$\\mathrm{L_{1}}$两端的电压，开关控制整个电路，将符合要求的电路图画在虚线框内，并用笔画线表示导线将右下图中各个元件连接起来。\n[图][图]",
+  "answerText": ".略 分析：已知两灯并联，则电路总的连接方式为并联；开关控制整个电路，说明了开关连在干路中；．\n变阻器调节$\\mathrm{L_{2}}$的亮度，说明了变阻器与灯$\\mathrm{L_{2}}$串联在同一支路中；\n而电压表测量灯$\\mathrm{L_{1}}$两端的电压，说明电压表与$\\mathrm{L_{1}}$并联；\n用电流表测量干路中的电流，说明电流表位于的干路上．\n同时在连接实物图时，要注意两点：\n①电压表、电流表量程的选择，以及“+”进“-”出的接线要求；\n②滑动变阻器的连接方法：“一上一下”．\n解答：解：先将电池组、开关串联起来，然后分成两路：\n一路接入滑动变阻器（一上一下）和灯$\\mathrm{L_{2}}$，然后回到电源的负极，另一路接入灯$\\mathrm{L_{1}}$；\n两路汇合一起经电流表，然后回到电源的负极；\n再将电压表并联在灯$\\mathrm{L_{1}}$的两端，由于电源电压为$3\\,\\mathrm{V}$，所以选择0～$3\\,\\mathrm{V}$的量程；\n由于干路中的电流约为$0.4\\,\\mathrm{A}$，所以电流表选择0～$0.6\\,\\mathrm{A}$的量程．\n然后根据实物图来画出相应的电路图，如下：\n[图][图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408241952368379270.png",
+      "local": "images/0b/0bc646b9ca251735d6081484fe61ffa6f203143e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419523771025854.png",
+      "local": "images/9b/9b79089d8a6f5b500dafdf0ca8bc1bed16c54eef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419523849012542.png",
+      "local": "images/43/43b28d6b62000087d02ff68e79daa6f947a388e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082419523922329430.png",
+      "local": "images/b7/b735f63a927bed972bcd370ac59e4add9a46e3af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "应用设计题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9a7516d731ad45b0a0277bda99feb445",
+  "textHash": "f5e97dee5392b73263e3",
+  "crawledAt": "2026-12-12T09:21:38.305Z"
+}

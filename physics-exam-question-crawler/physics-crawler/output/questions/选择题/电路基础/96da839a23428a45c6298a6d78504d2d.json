@@ -1,0 +1,54 @@
+{
+  "id": "96da839a23428a45c6298a6d78504d2d",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a2de0292c.png\">如图所示电路，电源电压保持不变，开关s闭合时，两只灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$正常发光，若其中一只灯泡灯丝突然烧断，则下列关于电流表和电压表的示数变化判断正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电流表示数减小电压表示数增大"
+    },
+    {
+      "label": "B",
+      "html": "电流表示数不变电压表示数减小"
+    },
+    {
+      "label": "C",
+      "html": "电流表示数减小电压表示数不变"
+    },
+    {
+      "label": "D",
+      "html": "电流表示数增大电压表示数不变"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：开关s闭合时，两只灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$正常发光，并且两灯泡并联，电压表测量电源电压，电流表测量干路电流，当一只灯泡灯丝突然烧断后，另一只灯泡两端的电压不变，所以正常发光，此时电路电阻增大，根据公式I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可知电路电流的变化．<br>解答：因为电压表测量电源电压，所以当一只灯泡灯丝突然烧断后，电源电压不变，电压表示数也不变，此时电路电阻变大，根据公式I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可知电路电流变小，也就是说电流表示数变小．<br>故选C．<br>点评：本题考查欧姆定律及其公式变形的应用，关键是明白电流表和电压表时测量那部分的电流和电压，难点是知道并联电路电阻的规律．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，电源电压保持不变，开关s闭合时，两只灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$正常发光，若其中一只灯泡灯丝突然烧断，则下列关于电流表和电压表的示数变化判断正确的是",
+  "answerText": "C 分析：开关s闭合时，两只灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$正常发光，并且两灯泡并联，电压表测量电源电压，电流表测量干路电流，当一只灯泡灯丝突然烧断后，另一只灯泡两端的电压不变，所以正常发光，此时电路电阻增大，根据公式I=[图]可知电路电流的变化．\n解答：因为电压表测量电源电压，所以当一只灯泡灯丝突然烧断后，电源电压不变，电压表示数也不变，此时电路电阻变大，根据公式I=[图]可知电路电流变小，也就是说电流表示数变小．\n故选C．\n点评：本题考查欧姆定律及其公式变形的应用，关键是明白电流表和电压表时测量那部分的电流和电压，难点是知道并联电路电阻的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a2de0292c.png",
+      "local": "images/bd/bdf2c0b1b335bf170c99535f0e6c348f475d33ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_96da839a23428a45c6298a6d78504d2d",
+  "textHash": "2003a61045fe67533f37",
+  "crawledAt": "2026-12-12T08:46:30.469Z"
+}

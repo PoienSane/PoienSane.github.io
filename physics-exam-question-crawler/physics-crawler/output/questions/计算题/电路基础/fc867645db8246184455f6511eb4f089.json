@@ -1,0 +1,53 @@
+{
+  "id": "fc867645db8246184455f6511eb4f089",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年广东省东莞市中考物理模拟试卷（一）（解析版）",
+  "year": "2012",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示的电路，“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的灯泡$\\mathrm{L_{1}}$和滑动变阻器$\\mathrm{R_{2}}$串联，$\\mathrm{R_{2}}$的最大电阻值为$8\\,\\mathrm{\\Omega }$，当P滑到a端时灯泡正常发光，求：<br>（1）灯泡$\\mathrm{L_{1}}$的电阻多大？<br>（2）当P滑到b端时，灯泡的实际功率多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由灯泡的铭牌可知额定电压和额定功率，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/0.png\">求出灯泡$\\mathrm{L_{1}}$的电阻．<br>（2）当P滑到a端时，灯泡正常发光可知电源的电压；当P滑到b端时，$\\mathrm{L_{1}}$和$\\mathrm{R_{2}}$的最大阻值串联，根据电阻的串联特点和欧姆定律求出电路中的电流，根据$P=I^{2}R$求出此时灯泡的实际功率．<br><em>解答：</em>解：（1）灯泡的电阻：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/2.png\">$=12\\,\\mathrm{\\Omega }$；<br>（2）∵P滑到a端时灯泡正常发光，<br>∴电源的电压$U=6\\,\\mathrm{V}$；<br>当P滑至b端时，<br>∵$\\mathrm{L_{1}}$和$\\mathrm{R_{2}}$串联，<br>∴$R=R_{1}+R_{2}=12\\,\\mathrm{\\Omega }+8\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，<br>电路中的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/4.png\">$=0.3\\,\\mathrm{A}$，<br>∴此时灯泡的实际功率$P_{\\text{实}}=I^{2}R_{1}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=1.08\\,\\mathrm{W}$．<br>答：（1）灯泡$\\mathrm{L_{1}}$的电阻为$12\\,\\mathrm{\\Omega }$；<br>（2）当P滑到b端时，灯泡的实际功率为$1.08\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了电阻的串联特点和欧姆定律、电功率公式的灵活应用，关键是知道灯泡正常工作时的电压和额定电压相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路，“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的灯泡$\\mathrm{L_{1}}$和滑动变阻器$\\mathrm{R_{2}}$串联，$\\mathrm{R_{2}}$的最大电阻值为$8\\,\\mathrm{\\Omega }$，当P滑到a端时灯泡正常发光，求：\n（1）灯泡$\\mathrm{L_{1}}$的电阻多大？\n（2）当P滑到b端时，灯泡的实际功率多大？\n[图]",
+  "answerText": "分析：（1）由灯泡的铭牌可知额定电压和额定功率，根据R=[图]求出灯泡$\\mathrm{L_{1}}$的电阻．\n（2）当P滑到a端时，灯泡正常发光可知电源的电压；当P滑到b端时，$\\mathrm{L_{1}}$和$\\mathrm{R_{2}}$的最大阻值串联，根据电阻的串联特点和欧姆定律求出电路中的电流，根据$P=I^{2}R$求出此时灯泡的实际功率．\n解答：解：（1）灯泡的电阻：\n$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n（2）∵P滑到a端时灯泡正常发光，\n∴电源的电压$U=6\\,\\mathrm{V}$；\n当P滑至b端时，\n∵$\\mathrm{L_{1}}$和$\\mathrm{R_{2}}$串联，\n∴$R=R_{1}+R_{2}=12\\,\\mathrm{\\Omega }+8\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，\n电路中的电流I=[图]$=$[图]$=0.3\\,\\mathrm{A}$，\n∴此时灯泡的实际功率$P_{\\text{实}}=I^{2}R_{1}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=1.08\\,\\mathrm{W}$．\n答：（1）灯泡$\\mathrm{L_{1}}$的电阻为$12\\,\\mathrm{\\Omega }$；\n（2）当P滑到b端时，灯泡的实际功率为$1.08\\,\\mathrm{W}$．\n点评：本题考查了电阻的串联特点和欧姆定律、电功率公式的灵活应用，关键是知道灯泡正常工作时的电压和额定电压相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_ST/images0.png",
+      "local": "images/ee/ee1b50613b54cd2f8bece6ce48ee61add080965c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/0.png",
+      "local": "images/ea/eaadfe887dae69eacaf0ac89b6ae32926e3b8200.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/1.png",
+      "local": "images/a0/a039487601c987e8dead01617469611a1635b103.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/2.png",
+      "local": "images/68/68bbc457f01253b4f4195c1169e3b59926d69d15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/3.png",
+      "local": "images/77/778c4b544bf0de4f857f8b48e00e9635117a3082.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749019_DA/4.png",
+      "local": "images/d1/d17d95186fe57233acb2ee4e5fa9dc938f991d3a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fc867645db8246184455f6511eb4f089",
+  "textHash": "c19bd86cc994ca00cc56",
+  "crawledAt": "2026-12-12T10:01:14.015Z"
+}

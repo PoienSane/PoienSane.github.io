@@ -1,0 +1,65 @@
+{
+  "id": "e036dae10f3c84216e62e76fb8ee31ac",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528589cfc4952.png\">在图中所示的电路中，电阻$R_{1}=30$欧，滑动变阻器$\\mathrm{R_{2}}$标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，电流表的量程为0～0.6安，电压表的量程为0～15伏．闭合电键S后，移动滑动变阻器的滑片处于某一位置时，电压表的示数为9伏，电流表的示数为0.5安．<br>求：（1）此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值；<br>（2）电源电压；<br>（3）为了保证两个电表都能正常工作，滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值范围．</p>",
+  "options": [],
+  "answer": "解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{2}}$两端的电压．<br>（1）根据欧姆定律可得：<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176662.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176709.png\">$=18\\,\\mathrm{\\Omega }$；<br>（2）电阻$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=I_{1}R_{1}=0.5\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=15\\,\\mathrm{V}$，<br>∵串联电路中的总电压等于各分电压之和，<br>∴电源的电压：<br>$U=U_{1}+U_{2}=15\\,\\mathrm{V}+9\\,\\mathrm{V}=24\\,\\mathrm{V}$；<br>（3）当电流表的示数为$0.6\\,\\mathrm{A}$时滑动变阻器接入电路的电阻最小，此时电路中的总电阻：<br>R=<img src=\"https://thumb.zyjl.cn/pic5/latex/267765.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/229556.png\">$=40\\,\\mathrm{\\Omega }$，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴滑动变阻器接入电路中的最小值：<br>$R_{2\\,\\mathrm{min}}=R-R_{1}=40\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$，<br>当电压表的示数为$15\\,\\mathrm{V}$时滑动变阻器接入电路中的电阻最大，此时$\\mathrm{R_{1}}$两端的电压：<br>$U_{1\\,\\mathrm{min}}=U-U_{2max}=24\\,\\mathrm{V}-15\\,\\mathrm{V}=9\\,\\mathrm{V}$，<br>电路中的电流：<br>$I_{min}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/356031.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/306960.png\">$=0.3\\,\\mathrm{A}$，<br>滑动变阻器接入电路中的最大阻值：<br>$R_{2max}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/227587.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/236306.png\">$=50\\,\\mathrm{\\Omega }$，<br>故滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值范围为$10\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$．<br>答：（1）此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值为$18\\,\\mathrm{\\Omega }$；<br>（2）电源电压为$24\\,\\mathrm{V}$；<br>（3）为了保证两个电表都能正常工作，滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值范围为$10\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$．<br>分析：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{2}}$两端的电压．<br>（1）根据欧姆定律求出此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值；<br>（2）根据欧姆定律求出电阻$\\mathrm{R_{1}}$两端的电压，利用串联电路的电压特点求出电源的电压；<br>（3）当电流表的示数为$0.6\\,\\mathrm{A}$时滑动变阻器接入电路的电阻最小，根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出其大小；当电压表的示数为$15\\,\\mathrm{V}$时滑动变阻器接入电路中的电阻最大，根据串联电路的电压特点求出定值电阻两端的电压，利用欧姆定律求出电路中的电流，再利用欧姆定律求出滑动变阻器$\\mathrm{R_{2}}$接入电路的最大值，即可得出$\\mathrm{R_{2}}$接入电路的阻值范围．<br>点评：本题考查了串联电路的特点和欧姆定律的灵活应用，关键是知道电流表的示数最大时滑动变阻器接入电路中的电阻最小、当电压表的示数最大时滑动变阻器接入电路中的电阻最大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在图中所示的电路中，电阻$R_{1}=30$欧，滑动变阻器$\\mathrm{R_{2}}$标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，电流表的量程为0～0.6安，电压表的量程为0～15伏．闭合电键S后，移动滑动变阻器的滑片处于某一位置时，电压表的示数为9伏，电流表的示数为0.5安．\n求：（1）此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值；\n（2）电源电压；\n（3）为了保证两个电表都能正常工作，滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值范围．",
+  "answerText": "解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{2}}$两端的电压．\n（1）根据欧姆定律可得：\n$R_{2}=$[图]$=$[图]$=18\\,\\mathrm{\\Omega }$；\n（2）电阻$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=I_{1}R_{1}=0.5\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=15\\,\\mathrm{V}$，\n∵串联电路中的总电压等于各分电压之和，\n∴电源的电压：\n$U=U_{1}+U_{2}=15\\,\\mathrm{V}+9\\,\\mathrm{V}=24\\,\\mathrm{V}$；\n（3）当电流表的示数为$0.6\\,\\mathrm{A}$时滑动变阻器接入电路的电阻最小，此时电路中的总电阻：\nR=[图]$=$[图]$=40\\,\\mathrm{\\Omega }$，\n∵串联电路中总电阻等于各分电阻之和，\n∴滑动变阻器接入电路中的最小值：\n$R_{2\\,\\mathrm{min}}=R-R_{1}=40\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$，\n当电压表的示数为$15\\,\\mathrm{V}$时滑动变阻器接入电路中的电阻最大，此时$\\mathrm{R_{1}}$两端的电压：\n$U_{1\\,\\mathrm{min}}=U-U_{2max}=24\\,\\mathrm{V}-15\\,\\mathrm{V}=9\\,\\mathrm{V}$，\n电路中的电流：\n$I_{min}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$，\n滑动变阻器接入电路中的最大阻值：\n$R_{2max}=$[图]$=$[图]$=50\\,\\mathrm{\\Omega }$，\n故滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值范围为$10\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$．\n答：（1）此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值为$18\\,\\mathrm{\\Omega }$；\n（2）电源电压为$24\\,\\mathrm{V}$；\n（3）为了保证两个电表都能正常工作，滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值范围为$10\\,\\mathrm{\\Omega }$～$50\\,\\mathrm{\\Omega }$．\n分析：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{2}}$两端的电压．\n（1）根据欧姆定律求出此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值；\n（2）根据欧姆定律求出电阻$\\mathrm{R_{1}}$两端的电压，利用串联电路的电压特点求出电源的电压；\n（3）当电流表的示数为$0.6\\,\\mathrm{A}$时滑动变阻器接入电路的电阻最小，根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出其大小；当电压表的示数为$15\\,\\mathrm{V}$时滑动变阻器接入电路中的电阻最大，根据串联电路的电压特点求出定值电阻两端的电压，利用欧姆定律求出电路中的电流，再利用欧姆定律求出滑动变阻器$\\mathrm{R_{2}}$接入电路的最大值，即可得出$\\mathrm{R_{2}}$接入电路的阻值范围．\n点评：本题考查了串联电路的特点和欧姆定律的灵活应用，关键是知道电流表的示数最大时滑动变阻器接入电路中的电阻最小、当电压表的示数最大时滑动变阻器接入电路中的电阻最大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528589cfc4952.png",
+      "local": "images/c2/c2bc6219bea8dc91e7494479494f2ffcfa8f5ff0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176662.png",
+      "local": "images/f7/f7ff65f0da6ce72765c75936538512717644efa8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176709.png",
+      "local": "images/4c/4ca40ad12dc4f2b5ba69c2d945436e00608a22f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/267765.png",
+      "local": "images/f4/f45e8f9dbed5a1c8126faf7c1b99dff112d29484.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/229556.png",
+      "local": "images/a5/a5c053b2a4b0484496b7adf9c6d4f688bb0db2eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/356031.png",
+      "local": "images/78/78e9c61c75d729af662af3bcf9b86ff2bd25687e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/306960.png",
+      "local": "images/17/17bc352aa7f5f7c1d6653bcd80e83cccb431bd92.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/227587.png",
+      "local": "images/7f/7fb80ec9c2cbbc9fcc63c517e012badc17261925.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/236306.png",
+      "local": "images/d9/d9f73e62a834fcabe716948b5e5b72b7dc7078fd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e036dae10f3c84216e62e76fb8ee31ac",
+  "textHash": "64d0f2de245a87ca0beb",
+  "crawledAt": "2026-12-12T09:48:34.187Z"
+}

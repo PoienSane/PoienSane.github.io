@@ -1,0 +1,33 @@
+{
+  "id": "fadf615bb8c9c80d0d15243c6317f22c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>2000年8月12日，俄罗斯“库尔斯克”号核潜艇在巴伦支海遇难．救援人员在艇内发现了记录潜艇各种信息的“黑盒子”，其某一部件外壳上三个电压表的示数分别为U1、U2、U3，三个电流表的示数分别为I1、I2、I3，它的内部结构如图所示，以下对各数据的分析正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/321188dc/SYS201712301431072093864940_ST/SYS201712301431072093864940_ST.001.png\" width=\"125\" height=\"95\"></p><p>A. $U1=U2=U3$ B. $I1=I2=I3$ C. $U1=U2+U3$ D. $I1=I2+I3$</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】由电路图可知，电阻R1、R2串联，三个电流表测量串联电路中的电流，根据串联电路各处的电流相等，三个电流表的示数相同，即$I1=I2=I3$。</p><p>电压表V1测量R1两端的电压U1，电压表V2测量R2两端的电压U2，电压表V3测量R1和R1串联两端的总电压U3，所以$U1+U2=U3$。故B正确为答案。</p>",
+  "answerIsImage": false,
+  "stemText": "2000年8月12日，俄罗斯“库尔斯克”号核潜艇在巴伦支海遇难．救援人员在艇内发现了记录潜艇各种信息的“黑盒子”，其某一部件外壳上三个电压表的示数分别为U1、U2、U3，三个电流表的示数分别为I1、I2、I3，它的内部结构如图所示，以下对各数据的分析正确的是（ ）\n[图]\nA. $U1=U2=U3$ B. $I1=I2=I3$ C. $U1=U2+U3$ D. $I1=I2+I3$",
+  "answerText": "B 【解析】由电路图可知，电阻R1、R2串联，三个电流表测量串联电路中的电流，根据串联电路各处的电流相等，三个电流表的示数相同，即$I1=I2=I3$。\n电压表V1测量R1两端的电压U1，电压表V2测量R2两端的电压U2，电压表V3测量R1和R1串联两端的总电压U3，所以$U1+U2=U3$。故B正确为答案。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/321188dc/SYS201712301431072093864940_ST/SYS201712301431072093864940_ST.001.png",
+      "local": "images/d4/d4fe4761ca94f30ce8659c339bfc467e5e232a09.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fadf615bb8c9c80d0d15243c6317f22c",
+  "textHash": "126e2e0090710f8ade67",
+  "crawledAt": "2026-12-12T09:50:01.140Z"
+}

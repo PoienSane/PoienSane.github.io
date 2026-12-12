@@ -1,0 +1,53 @@
+{
+  "id": "648beeecc426dc41eea86e0bda2b5313",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲是利用压敏电阻的特性来测算压力大小的电路装置，其构造有托盘、压力传感器R，电流计G（量程$600\\,\\mathrm{mA}$），托盘质量忽略不计．该压敏电阻随压力的变化关系式为：$R=100$﹣20F（F和R的单位分别是N和$\\Omega$），电源电压为$6\\,\\mathrm{V}$，某次测量一物体，电流计示数为$500\\,\\mathrm{mA}$，已知该物体与托盘的接触面积为$4\\,\\mathrm{cm}2$ ， 它对托盘的压强是 ． 在电路中串联定值电阻可以起到保护电路的作用，如图乙．当电阻Rˊ接入后，该装置所测的压力范围将（填“变大“、“变小“或“不变“）． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_ST/SYS201708151330496292502454_ST.001.png\" width=\"238\" height=\"118\"></p>",
+  "options": [],
+  "answer": "$1.1\\times 104\\,\\mathrm{Pa}$；变大",
+  "analysis": "【解析】解：（1）某次测量时电流计的示数I′$=500\\,\\mathrm{mA}=0.5\\,\\mathrm{A}$， 由欧姆定律可得，此时压力传感器R的阻值为：R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.002.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=12\\,\\mathrm{\\Omega }$；<br>又因为压敏电阻随压力的变化关系式为：$R=100$﹣20F，即$12=100$﹣20F′，<br>所以，该物体对托盘的压力：F′$=4.4\\,\\mathrm{N}$，<br>已知$S=4\\,\\mathrm{cm}2=4\\times 10$﹣$4\\,\\mathrm{m}2$ ， <br>则物体对托盘的压强为：p= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.003.png\" width=\"13\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.004.png\" width=\"67\" height=\"35\" class=\"math-img\"> $=1.1\\times 104\\,\\mathrm{Pa}$．（2）由于电源电压不变，当电流计G达到满刻度$600\\,\\mathrm{mA}$时，电路中的最小总电阻不变；当电路中接入电阻Rˊ后，压力传感器R和电阻Rˊ串联，根据串联电路的电阻特点可知，压力传感器R的最小电阻减小；则根据$R=100$﹣20F可得$F=5$﹣ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.005.png\" width=\"16\" height=\"32\" class=\"math-img\"> ，可知压敏电阻受到的压力变大；所以该装置所测的压力范围变大．<br>所以答案是：$1.1\\times 104\\,\\mathrm{Pa}$；变大．<br>【考点精析】根据题目的已知条件，利用压强的大小及其计算和欧姆定律及其应用的相关知识可以得到问题的答案，需要掌握压强的计算公式及单位：公式：p $=F/s$ ,p表示压强，F表示压力，S表示受力面积压力的单位是 N，面积的单位是 m2, 压强的单位是 $N/m2$,叫做帕斯卡，记作Pa ．$1\\,\\mathrm{Pa}=1\\,\\mathrm{N/m}2$．(帕斯卡单位很小，一粒平放的西瓜子对水平面的压强大约为$20\\,\\mathrm{Pa}$）；欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲是利用压敏电阻的特性来测算压力大小的电路装置，其构造有托盘、压力传感器R，电流计G（量程$600\\,\\mathrm{mA}$），托盘质量忽略不计．该压敏电阻随压力的变化关系式为：$R=100$﹣20F（F和R的单位分别是N和$\\Omega$），电源电压为$6\\,\\mathrm{V}$，某次测量一物体，电流计示数为$500\\,\\mathrm{mA}$，已知该物体与托盘的接触面积为$4\\,\\mathrm{cm}2$ ， 它对托盘的压强是 ． 在电路中串联定值电阻可以起到保护电路的作用，如图乙．当电阻Rˊ接入后，该装置所测的压力范围将（填“变大“、“变小“或“不变“）． [图]",
+  "answerText": "$1.1\\times 104\\,\\mathrm{Pa}$；变大 【解析】解：（1）某次测量时电流计的示数I′$=500\\,\\mathrm{mA}=0.5\\,\\mathrm{A}$， 由欧姆定律可得，此时压力传感器R的阻值为：R= [图] $=$ [图] $=12\\,\\mathrm{\\Omega }$；\n又因为压敏电阻随压力的变化关系式为：$R=100$﹣20F，即$12=100$﹣20F′，\n所以，该物体对托盘的压力：F′$=4.4\\,\\mathrm{N}$，\n已知$S=4\\,\\mathrm{cm}2=4\\times 10$﹣$4\\,\\mathrm{m}2$ ， \n则物体对托盘的压强为：p= [图] $=$ [图] $=1.1\\times 104\\,\\mathrm{Pa}$．（2）由于电源电压不变，当电流计G达到满刻度$600\\,\\mathrm{mA}$时，电路中的最小总电阻不变；当电路中接入电阻Rˊ后，压力传感器R和电阻Rˊ串联，根据串联电路的电阻特点可知，压力传感器R的最小电阻减小；则根据$R=100$﹣20F可得$F=5$﹣ [图] ，可知压敏电阻受到的压力变大；所以该装置所测的压力范围变大．\n所以答案是：$1.1\\times 104\\,\\mathrm{Pa}$；变大．\n【考点精析】根据题目的已知条件，利用压强的大小及其计算和欧姆定律及其应用的相关知识可以得到问题的答案，需要掌握压强的计算公式及单位：公式：p $=F/s$ ,p表示压强，F表示压力，S表示受力面积压力的单位是 N，面积的单位是 m2, 压强的单位是 $N/m2$,叫做帕斯卡，记作Pa ．$1\\,\\mathrm{Pa}=1\\,\\mathrm{N/m}2$．(帕斯卡单位很小，一粒平放的西瓜子对水平面的压强大约为$20\\,\\mathrm{Pa}$）；欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_ST/SYS201708151330496292502454_ST.001.png",
+      "local": "images/7e/7e9fd669bfb620a3a00ea8c71fc82347fed959b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.001.png",
+      "local": "images/82/828e3100719787345a0ea52dec2279cbbb24920d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.002.png",
+      "local": "images/91/91aadd7eba5f9671c4cbc656f2ebf341c5bebfc1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.003.png",
+      "local": "images/f8/f86f7d8726f4cf88df137f8b8870807d1a83964a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.004.png",
+      "local": "images/aa/aad58ce90787cb07e2cc9b31113487fe1681fcf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/7fec80b1/SYS201708151330496292502454_DA/SYS201708151330496292502454_DA.005.png",
+      "local": "images/fb/fb102c2dd71f10fd14f6273c4ed274896c244534.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_648beeecc426dc41eea86e0bda2b5313",
+  "textHash": "36e1bab21ad3bbcb7c17",
+  "crawledAt": "2026-12-12T08:44:04.233Z"
+}

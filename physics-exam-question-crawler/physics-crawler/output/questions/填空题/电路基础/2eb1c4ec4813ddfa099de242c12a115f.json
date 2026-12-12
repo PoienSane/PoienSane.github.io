@@ -1,0 +1,33 @@
+{
+  "id": "2eb1c4ec4813ddfa099de242c12a115f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "17．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201706/130/eef988c5.png\">某款迷你电饭煲有加热和保温两档．其电路如图所示，已知$R_{1}=88\\,\\mathrm{\\Omega }$，$R_{2}=2112\\,\\mathrm{\\Omega }$．开关S置于2（选填“1”或“2”）时是保温挡，保温$10\\,\\mathrm{min}$产生的热量是$13200\\,\\mathrm{J}$．",
+  "options": [],
+  "answer": "<b>分析</b> 根据公式P=$\\frac{{U}^{2}}{R}$判定保温档时开关的位置；根据$Q=W=\\frac{{U}^{2}}{R}$t求出产生的热量．</p><p><b>解答</b> 解：开关接1时，电阻$\\mathrm{R_{2}}$被短路，电路中只有$R_{1}=88\\,\\mathrm{\\Omega }$；开关接2时，电阻$\\mathrm{R_{2}}$和$\\mathrm{R_{1}}$；串联接入电路中，电路的总电阻为$R=R_{1}+R_{2}=88\\,\\mathrm{\\Omega }+2112\\,\\mathrm{\\Omega }=2200\\,\\mathrm{\\Omega }$；<br>在电压不变的情况下，根据公式P=$\\frac{{U}^{2}}{R}$可知，开关接2时功率小，为保温档；<br>保温$10\\,\\mathrm{min}$产生的热量为：<br>$Q=W=\\frac{{U}^{2}}{R}$t=$\\frac{{（220V）}^{2}}{2200Ω}\\times 600\\,\\mathrm{s}=13200\\,\\mathrm{J}$．<br>故答案为：2；13200．</p><p><b>点评</b> 本题考查串联电路特点、欧姆定律的应用以及热量的计算，关键是分析开关闭合与断开时电路的连接情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "17．[图]某款迷你电饭煲有加热和保温两档．其电路如图所示，已知$R_{1}=88\\,\\mathrm{\\Omega }$，$R_{2}=2112\\,\\mathrm{\\Omega }$．开关S置于2（选填“1”或“2”）时是保温挡，保温$10\\,\\mathrm{min}$产生的热量是$13200\\,\\mathrm{J}$．",
+  "answerText": "分析 根据公式P=$\\frac{{U}^{2}}{R}$判定保温档时开关的位置；根据$Q=W=\\frac{{U}^{2}}{R}$t求出产生的热量．\n解答 解：开关接1时，电阻$\\mathrm{R_{2}}$被短路，电路中只有$R_{1}=88\\,\\mathrm{\\Omega }$；开关接2时，电阻$\\mathrm{R_{2}}$和$\\mathrm{R_{1}}$；串联接入电路中，电路的总电阻为$R=R_{1}+R_{2}=88\\,\\mathrm{\\Omega }+2112\\,\\mathrm{\\Omega }=2200\\,\\mathrm{\\Omega }$；\n在电压不变的情况下，根据公式P=$\\frac{{U}^{2}}{R}$可知，开关接2时功率小，为保温档；\n保温$10\\,\\mathrm{min}$产生的热量为：\n$Q=W=\\frac{{U}^{2}}{R}$t=$\\frac{{（220V）}^{2}}{2200Ω}\\times 600\\,\\mathrm{s}=13200\\,\\mathrm{J}$．\n故答案为：2；13200．\n点评 本题考查串联电路特点、欧姆定律的应用以及热量的计算，关键是分析开关闭合与断开时电路的连接情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201706/130/eef988c5.png",
+      "local": "images/b4/b444aa7a96e75c61e3922e0fbbeda54356679253.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2eb1c4ec4813ddfa099de242c12a115f",
+  "textHash": "390f1254881127a1df0d",
+  "crawledAt": "2026-12-12T09:01:02.164Z"
+}

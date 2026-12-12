@@ -1,0 +1,37 @@
+{
+  "id": "051b03a53f58a30de13811f3ee223e0d",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路中，电源电压保持不变，闭合开关S，当滑动变阻器的滑片P向右移动时，其中变小的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/2001d776/SYS201712301440448704393429_ST/SYS201712301440448704393429_ST.001.jpeg\" width=\"141\" height=\"107\"></p><p>A．电压表V的示数</p><p>B．电流表A1的示数</p><p>C．电压表V与电流表A示数的比值</p><p>D．电压表V与电流表A示数的乘积</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>试题分析：由电路图可知，R1与R2并联，电流表A1测R1支路的电流，电流表A测干路电流，电压表测电源的电压；因电源电压保持不变，所以，滑片移动时，电压表V的示数不变，故A不符合题意；因并联电路中各支路独立工作、互不影响，所以，滑片移动时，通过R1的电流不变，即电流表A1的示数不变，故B不符合题意；当滑动变阻器的滑片P向右移动时，接入电路中的电阻变大，由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/2001d776/SYS201712301440448704393429_DA/SYS201712301440448704393429_DA.001.jpeg\" width=\"13\" height=\"35\" class=\"math-img\">可知，通过R2的电流变小，因并联电路中干路电流等于各支路电流之和，所以，干路电流变小，即电流表A的示数变小，因电压表V的示数不变、电流表A的示数变小，所以，电压表V与电流表A示数的比值变大，电压表V与电流表A示数的乘积变小，故C不符合题意、D符合题意；故应选D。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压保持不变，闭合开关S，当滑动变阻器的滑片P向右移动时，其中变小的是（ ）\n[图]\nA．电压表V的示数\nB．电流表A1的示数\nC．电压表V与电流表A示数的比值\nD．电压表V与电流表A示数的乘积",
+  "answerText": "D 【解析】\n试题分析：由电路图可知，R1与R2并联，电流表A1测R1支路的电流，电流表A测干路电流，电压表测电源的电压；因电源电压保持不变，所以，滑片移动时，电压表V的示数不变，故A不符合题意；因并联电路中各支路独立工作、互不影响，所以，滑片移动时，通过R1的电流不变，即电流表A1的示数不变，故B不符合题意；当滑动变阻器的滑片P向右移动时，接入电路中的电阻变大，由I=[图]可知，通过R2的电流变小，因并联电路中干路电流等于各支路电流之和，所以，干路电流变小，即电流表A的示数变小，因电压表V的示数不变、电流表A的示数变小，所以，电压表V与电流表A示数的比值变大，电压表V与电流表A示数的乘积变小，故C不符合题意、D符合题意；故应选D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/2001d776/SYS201712301440448704393429_ST/SYS201712301440448704393429_ST.001.jpeg",
+      "local": "images/ee/ee6af423e8d99de8054b39c8f6b304435b5b7dd0.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/2001d776/SYS201712301440448704393429_DA/SYS201712301440448704393429_DA.001.jpeg",
+      "local": "images/de/decb1dd4886284ed940b002132633a77bf006f2f.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_051b03a53f58a30de13811f3ee223e0d",
+  "textHash": "a6708f5120f45a0b4e61",
+  "crawledAt": "2026-12-12T09:31:40.659Z"
+}

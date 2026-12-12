@@ -1,0 +1,61 @@
+{
+  "id": "e0c8a209a91f0dfce9213cfd4f50f772",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>现代生物医学研究使用的细菌培养箱内的温度需要精确测控，测控的方法之一是用热敏电阻来探测温度．如图甲所示的电路，将热敏电阻R0置于细菌培养箱内，其余都置于箱外．这样既可以通过电流表的示数来表示箱内温度，又可以通过电压表的示数来表示箱内温度．已知该电路中电源电压是$12\\,\\mathrm{V}$，定值电阻$\\mathrm{R_{1}}$的阻值是$200\\,\\mathrm{\\Omega }$．热敏电阻$\\mathrm{R_{0}}$的阻值随温度变化的关系如图乙所示．求：</p> <p>（1）当培养箱内的温度降低时，电流表的示数如何变化？</p> <p>（2）当培养箱内的温度为$40^\\circ\\mathrm{C}$时，电压表的示数是多大？</p> <p>（3）已知电流表的量程是$0-30\\,\\mathrm{mA}$，电压表的量程是$0-8\\,\\mathrm{V}$，则此电路能够测量的最高温度是多大？此时热敏电阻$\\mathrm{R_{0}}$消耗的电功率是多大？</p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image036.jpg\"><br></p>",
+  "options": [],
+  "answer": "（1）因为热敏电阻的阻值随温度的升高而减小，所以当温度降低时，热敏电阻的阻值增大，电路中的总电阻增大，电路中的电流减小，故电流表的示数减小．</p> <p>答：当培养箱内的温度降低时电流表的示数会减小；</p> <p>（2）<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image015.gif\">从图象中可以看出，温度为$40^\\circ\\mathrm{C}$时，热敏电阻的阻值为$400\\,\\mathrm{\\Omega }$，</p> <p>电路中的电流为$I=_{}=_{}=0.02\\,\\mathrm{A}$，</p> <p>电压表的示数为 $U_{1}=IR_{1}=0.02\\,\\mathrm{A}\\times 200\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．</p> <p>答：当培养箱内的温度为$40^\\circ\\mathrm{C}$时电压表的示数为$4\\,\\mathrm{V}$；</p> <p>（3）当电压表的示数为$U_{1}=8\\,\\mathrm{V}$时，</p> <p>此时电路中的电流为$I=_{}=_{}=0.04\\,\\mathrm{A}=40\\,\\mathrm{mA}$＞$30\\,\\mathrm{mA}$；</p> <p>当$I_{m}=30\\,\\mathrm{mA}$时，电路的总电阻为$R_{\\text{总}}=_{}=_{}=400\\,\\mathrm{\\Omega }$，</p> <p>热敏电阻的阻值为$R_{0}=R$﹣$R_{1}=400\\,\\mathrm{\\Omega }$﹣$200\\,\\mathrm{\\Omega }=200\\,\\mathrm{\\Omega }$，由图可知$t=60^\\circ\\mathrm{C}$，</p> <p>此时热敏电阻$\\mathrm{R_{0}}$消耗的电功率为$P_{0}=I^{2}R_{0}=$（$0.03\\,\\mathrm{A}$）$^{2}\\times 200\\,\\mathrm{\\Omega }=0.18\\,\\mathrm{W}$．</p> <p>答：电路能够测量的最高温度为$60^\\circ\\mathrm{C}$；此时热敏电阻$\\mathrm{R_{0}}$消耗的电功率为$0.18\\,\\mathrm{W}$．</p> <p> <br>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "现代生物医学研究使用的细菌培养箱内的温度需要精确测控，测控的方法之一是用热敏电阻来探测温度．如图甲所示的电路，将热敏电阻R0置于细菌培养箱内，其余都置于箱外．这样既可以通过电流表的示数来表示箱内温度，又可以通过电压表的示数来表示箱内温度．已知该电路中电源电压是$12\\,\\mathrm{V}$，定值电阻$\\mathrm{R_{1}}$的阻值是$200\\,\\mathrm{\\Omega }$．热敏电阻$\\mathrm{R_{0}}$的阻值随温度变化的关系如图乙所示．求：\n （1）当培养箱内的温度降低时，电流表的示数如何变化？\n （2）当培养箱内的温度为$40^\\circ\\mathrm{C}$时，电压表的示数是多大？\n （3）已知电流表的量程是$0-30\\,\\mathrm{mA}$，电压表的量程是$0-8\\,\\mathrm{V}$，则此电路能够测量的最高温度是多大？此时热敏电阻$\\mathrm{R_{0}}$消耗的电功率是多大？\n [图]",
+  "answerText": "（1）因为热敏电阻的阻值随温度的升高而减小，所以当温度降低时，热敏电阻的阻值增大，电路中的总电阻增大，电路中的电流减小，故电流表的示数减小．\n 答：当培养箱内的温度降低时电流表的示数会减小；\n （2）[图]从图象中可以看出，温度为$40^\\circ\\mathrm{C}$时，热敏电阻的阻值为$400\\,\\mathrm{\\Omega }$，\n 电路中的电流为$I=_{}=_{}=0.02\\,\\mathrm{A}$，\n 电压表的示数为 $U_{1}=IR_{1}=0.02\\,\\mathrm{A}\\times 200\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．\n 答：当培养箱内的温度为$40^\\circ\\mathrm{C}$时电压表的示数为$4\\,\\mathrm{V}$；\n （3）当电压表的示数为$U_{1}=8\\,\\mathrm{V}$时，\n 此时电路中的电流为$I=_{}=_{}=0.04\\,\\mathrm{A}=40\\,\\mathrm{mA}$＞$30\\,\\mathrm{mA}$；\n 当$I_{m}=30\\,\\mathrm{mA}$时，电路的总电阻为$R_{\\text{总}}=_{}=_{}=400\\,\\mathrm{\\Omega }$，\n 热敏电阻的阻值为$R_{0}=R$﹣$R_{1}=400\\,\\mathrm{\\Omega }$﹣$200\\,\\mathrm{\\Omega }=200\\,\\mathrm{\\Omega }$，由图可知$t=60^\\circ\\mathrm{C}$，\n 此时热敏电阻$\\mathrm{R_{0}}$消耗的电功率为$P_{0}=I^{2}R_{0}=$（$0.03\\,\\mathrm{A}$）$^{2}\\times 200\\,\\mathrm{\\Omega }=0.18\\,\\mathrm{W}$．\n 答：电路能够测量的最高温度为$60^\\circ\\mathrm{C}$；此时热敏电阻$\\mathrm{R_{0}}$消耗的电功率为$0.18\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image036.jpg",
+      "local": "images/9b/9b7fe24657d45be1f878ced8501ce0ddf1f3e8be.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image015.gif",
+      "local": "images/81/816300ef64b0fedffee0b4768851a56392706fc6.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image051.gif",
+      "local": "images/32/3270b88c44b9fb9c34cb5cd3c50a4a7192c8e98e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image052.gif",
+      "local": "images/29/29ebc451deb0fd50c3ad2fedeffcb77994d1ea0c.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image053.gif",
+      "local": "images/bf/bf9cc852700cb84bfb8d483a1d6173e63267fa24.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image054.gif",
+      "local": "images/dd/dda5c7b30806d806d280ff41b8585dc07384e3f1.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image055.gif",
+      "local": "images/43/430fc25bd898b6c28a7330b8c555a7f341951ac4.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/04/20/2015060420465268903557.files/image056.gif",
+      "local": "images/5f/5fce9b1409c3e14cfcab2a70ac4928e20e08ce23.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e0c8a209a91f0dfce9213cfd4f50f772",
+  "textHash": "73bf30258de923636c5e",
+  "crawledAt": "2026-12-12T09:50:07.838Z"
+}

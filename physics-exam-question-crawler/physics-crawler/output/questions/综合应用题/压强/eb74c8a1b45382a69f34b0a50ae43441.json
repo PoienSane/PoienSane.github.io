@@ -1,0 +1,65 @@
+{
+  "id": "eb74c8a1b45382a69f34b0a50ae43441",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年湖北省黄冈市中考物理试卷（解析版）",
+  "year": "2013",
+  "province": "湖北",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "图甲为加油站加油系统示意图，油罐容积为$30\\,\\mathrm{m^{3}}$，为了降低油品损耗，保证油罐运行安全，在油罐顶部安装有调节油罐内外压力平衡的呼吸阀．其中吸气阀（图乙）管口面积为$2\\times 10^{-3}\\,\\mathrm{m^{2}}$，重力不计的吸气阀盖在$0.6\\,\\mathrm{N}$的恒力作用下堵住吸气管口．加油时，加油机内油泵自动启动，加油枪流量控制为$Q=5\\times 10^{-4}\\,\\mathrm{m^{3}/s}$；（$\\rho _{\\text{油}}$取$0.8\\times 10^{3}$ $kg/m^{3}$，外界大气压取$10^{5}\\,\\mathrm{Pa}$，$g=10\\,\\mathrm{N/kg}$） <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_ST/images0.png\"><br>（1）某次加油时，加油枪口高出油罐油面$3\\,\\mathrm{m}$，所加油的体积为$2.5\\times 10^{-2}\\,\\mathrm{m^{3}}$，则加油系统克服油的重力做了多少功？（不考虑油面的变化）<br>（2）若加油枪口横截面积为$4\\times 10^{-4}\\,\\mathrm{m^{2}}$，则加油时油在油枪口处流速是多少米/秒？<br>（3）若油罐中油的体积为$10.04\\,\\mathrm{m^{3}}$，罐内气体压强与其体积关系如下表所示（吸气阀未打开前气体质量、温度保持不变），则在加油多长时间后，吸气阀会立即打开？<table><tbody><tr><td>油罐的气体体积（$m^{3}$）</td><td>…</td><td>19.96</td><td>19.98</td><td>20</td><td>20.02</td><td>20.04</td><td>…</td></tr><tr><td>油罐的气体压强（Pa）</td><td>…</td><td>99900</td><td>99800</td><td>99700</td><td>99600</td><td>99500</td><td>…</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道所加油的体积，利用$G=\\rho Vg$求所加油的重力，再利用$W=Gh$求加油系统克服油的重力做的功；<br>（2）知道加油枪流量Q和加油枪口横截面积S，利用v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/0.png\">求油在油枪口处流速；<br>（3）当吸气阀刚好打开时，对阀盖进行受力分析，则$F_{\\text{外}}=F_{\\text{内}}+F_{}$，即$p_{\\text{外}}S_{2}=p_{\\text{内}}S_{2}+F_{}$，据此可求罐内压强；分析表中数据，可得当吸气阀刚好打开时，油罐中气体的体积，求出此时油罐中油的体积，进而求出要加油的体积，又知道加油枪流量Q，利用t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/1.png\">求要加油的时间．<br><em>解答：</em>解：<br>（1）∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/2.png\">，$G=mg$，<br>∴所加油的重力：<br>$G=\\rho _{\\text{油}}Vg=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2.5\\times 10\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=200\\,\\mathrm{N}$，<br>加油系统克服油的重力做的功为：<br>$W=Gh=200\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=600\\,\\mathrm{J}$；<br>（2）油在油枪口处流速为：<br>v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/4.png\">$=1.25\\,\\mathrm{m/s}$；<br>（3）当吸气阀刚好打开时，对于阀盖，有：<br>$F_{\\text{外}}=F_{\\text{内}}+F_{}$，<br>∵p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/5.png\">，<br>∴$F=pS$，<br>∴$p_{\\text{外}}S_{2}=p_{\\text{内}}S_{2}+F_{}$<br>即：$10^{5}\\,\\mathrm{Pa}\\times 2\\times 10^{-3}\\,\\mathrm{m^{2}}=p_{\\text{内}}\\times 2\\times 10^{-3}\\,\\mathrm{m^{2}}+0.6\\,\\mathrm{N}$，<br>解得：$p_{\\text{内}}=99700\\,\\mathrm{Pa}$；<br>根据表中数据可知，当吸气阀刚好打开时，油罐中气体的体积为$20\\,\\mathrm{m^{3}}$，<br>则此时油罐中油的体积：<br>$V_{1}=30\\,\\mathrm{m^{3}}-20\\,\\mathrm{m^{3}}=10\\,\\mathrm{m^{3}}$，<br>要加油的体积为$V_{2}=10.04\\,\\mathrm{m^{3}}-10\\,\\mathrm{m^{3}}=0.04\\,\\mathrm{m^{3}}$，<br>要加油的时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/7.png\">$=80\\,\\mathrm{s}$．<br> 答：（1）加油系统克服油的重力做了$600\\,\\mathrm{J}$的功；<br>（2）加油时油在油枪口处流速是$1.25\\,\\mathrm{m/s}$；<br>（3）在加油$80\\,\\mathrm{s}$后，吸气阀会立即打开．<br><em>点评：</em>本题以给汽车加油为物理情景，考查了学生对密度公式、重力公式、功的公式、压强公式的掌握和运用，本题关键：对阀盖进行受力分析得出$F_{\\text{外}}=F_{\\text{内}}+F_{}$，求出罐内压强，并用好表中数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图甲为加油站加油系统示意图，油罐容积为$30\\,\\mathrm{m^{3}}$，为了降低油品损耗，保证油罐运行安全，在油罐顶部安装有调节油罐内外压力平衡的呼吸阀．其中吸气阀（图乙）管口面积为$2\\times 10^{-3}\\,\\mathrm{m^{2}}$，重力不计的吸气阀盖在$0.6\\,\\mathrm{N}$的恒力作用下堵住吸气管口．加油时，加油机内油泵自动启动，加油枪流量控制为$Q=5\\times 10^{-4}\\,\\mathrm{m^{3}/s}$；（$\\rho _{\\text{油}}$取$0.8\\times 10^{3}$ $kg/m^{3}$，外界大气压取$10^{5}\\,\\mathrm{Pa}$，$g=10\\,\\mathrm{N/kg}$） [图]\n（1）某次加油时，加油枪口高出油罐油面$3\\,\\mathrm{m}$，所加油的体积为$2.5\\times 10^{-2}\\,\\mathrm{m^{3}}$，则加油系统克服油的重力做了多少功？（不考虑油面的变化）\n（2）若加油枪口横截面积为$4\\times 10^{-4}\\,\\mathrm{m^{2}}$，则加油时油在油枪口处流速是多少米/秒？\n（3）若油罐中油的体积为$10.04\\,\\mathrm{m^{3}}$，罐内气体压强与其体积关系如下表所示（吸气阀未打开前气体质量、温度保持不变），则在加油多长时间后，吸气阀会立即打开？油罐的气体体积（$m^{3}$） | … | 19.96 | 19.98 | 20 | 20.02 | 20.04 | … | \n油罐的气体压强（Pa） | … | 99900 | 99800 | 99700 | 99600 | 99500 | … |",
+  "answerText": "分析：（1）知道所加油的体积，利用$G=\\rho Vg$求所加油的重力，再利用$W=Gh$求加油系统克服油的重力做的功；\n（2）知道加油枪流量Q和加油枪口横截面积S，利用v=[图]求油在油枪口处流速；\n（3）当吸气阀刚好打开时，对阀盖进行受力分析，则$F_{\\text{外}}=F_{\\text{内}}+F_{}$，即$p_{\\text{外}}S_{2}=p_{\\text{内}}S_{2}+F_{}$，据此可求罐内压强；分析表中数据，可得当吸气阀刚好打开时，油罐中气体的体积，求出此时油罐中油的体积，进而求出要加油的体积，又知道加油枪流量Q，利用t=[图]求要加油的时间．\n解答：解：\n（1）∵$\\rho =$[图]，$G=mg$，\n∴所加油的重力：\n$G=\\rho _{\\text{油}}Vg=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2.5\\times 10\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=200\\,\\mathrm{N}$，\n加油系统克服油的重力做的功为：\n$W=Gh=200\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=600\\,\\mathrm{J}$；\n（2）油在油枪口处流速为：\nv=[图]$=$[图]$=1.25\\,\\mathrm{m/s}$；\n（3）当吸气阀刚好打开时，对于阀盖，有：\n$F_{\\text{外}}=F_{\\text{内}}+F_{}$，\n∵p=[图]，\n∴$F=pS$，\n∴$p_{\\text{外}}S_{2}=p_{\\text{内}}S_{2}+F_{}$\n即：$10^{5}\\,\\mathrm{Pa}\\times 2\\times 10^{-3}\\,\\mathrm{m^{2}}=p_{\\text{内}}\\times 2\\times 10^{-3}\\,\\mathrm{m^{2}}+0.6\\,\\mathrm{N}$，\n解得：$p_{\\text{内}}=99700\\,\\mathrm{Pa}$；\n根据表中数据可知，当吸气阀刚好打开时，油罐中气体的体积为$20\\,\\mathrm{m^{3}}$，\n则此时油罐中油的体积：\n$V_{1}=30\\,\\mathrm{m^{3}}-20\\,\\mathrm{m^{3}}=10\\,\\mathrm{m^{3}}$，\n要加油的体积为$V_{2}=10.04\\,\\mathrm{m^{3}}-10\\,\\mathrm{m^{3}}=0.04\\,\\mathrm{m^{3}}$，\n要加油的时间：\nt=[图]$=$[图]$=80\\,\\mathrm{s}$．\n 答：（1）加油系统克服油的重力做了$600\\,\\mathrm{J}$的功；\n（2）加油时油在油枪口处流速是$1.25\\,\\mathrm{m/s}$；\n（3）在加油$80\\,\\mathrm{s}$后，吸气阀会立即打开．\n点评：本题以给汽车加油为物理情景，考查了学生对密度公式、重力公式、功的公式、压强公式的掌握和运用，本题关键：对阀盖进行受力分析得出$F_{\\text{外}}=F_{\\text{内}}+F_{}$，求出罐内压强，并用好表中数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_ST/images0.png",
+      "local": "images/ff/ffd5ff378d247f598dd8991b2feb534e12f17b98.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/0.png",
+      "local": "images/cc/cc90d631c84129338ee5845e291f4490041ec5b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/1.png",
+      "local": "images/b6/b6bfe3cca418004affcbedbe93061f72029727a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/2.png",
+      "local": "images/1c/1c520837296c8aa00041c7184e03e9ff9638fc14.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/3.png",
+      "local": "images/0c/0c11169c54add535f5cb2db0db90ec046163353e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/4.png",
+      "local": "images/31/3129cf600ca0604caac93b9d0be5b5485dbe7f1c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/5.png",
+      "local": "images/16/163fd74c5eb594a9e4632353c4e5d54ea6bec616.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/6.png",
+      "local": "images/a1/a1a0e6a7a1a84bf80f122729fe79bc37d259e4af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151346020079912/SYS201310241513460200799020_DA/7.png",
+      "local": "images/fa/fa36a55f7a72e6fe985652d40aa912e1d386dfaa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_eb74c8a1b45382a69f34b0a50ae43441",
+  "textHash": "40afc50415e4d61a6c25",
+  "crawledAt": "2026-12-11T14:07:26.127Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2eca3e2f1545a62d3216c648389b9ec5",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《13.6 安全用电》2010年同步练习（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "某居民用户的总保险丝（熔断电流为5 A）熔断了，经检查，在保险丝熔断前，他家仅用了三盏电灯，总功率为120 W，未使用其他大功率用电器，则保险丝熔断是由于<u> </u>造成电路上电流过大而引起的．",
+  "options": [],
+  "answer": "<em>分析：</em>造成保险丝熔断的原因是电流过大，而造成电流过大的原因有两个：一是总功率过大；二是短路．<br>知道总功率和电压，求出总电流小于保险丝的熔断电流，不是总功率过大造成的．<br><em>解答：</em>解：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175707174459050/SYS201311041757071744590003_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175707174459050/SYS201311041757071744590003_DA/1.png\">$\\approx 0.55\\,\\mathrm{A}$＜$5\\,\\mathrm{A}$，<br>电路中的总电流小于保险丝的熔断电流，所以，保险丝熔断不是总功率过大造成的．<br>所以是电路中短路造成的．<br>故答案为：短路．<br><em>点评：</em>本题从保险丝熔断的原因开始，利用顺藤摸瓜的方法，找出原因．<br>思路：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175707174459050/SYS201311041757071744590003_DA/2.png\">→电流过大→保险丝熔断，采用排除法，找出对应的原因．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某居民用户的总保险丝（熔断电流为5 A）熔断了，经检查，在保险丝熔断前，他家仅用了三盏电灯，总功率为120 W，未使用其他大功率用电器，则保险丝熔断是由于 造成电路上电流过大而引起的．",
+  "answerText": "分析：造成保险丝熔断的原因是电流过大，而造成电流过大的原因有两个：一是总功率过大；二是短路．\n知道总功率和电压，求出总电流小于保险丝的熔断电流，不是总功率过大造成的．\n解答：解：I=[图]$=$[图]$\\approx 0.55\\,\\mathrm{A}$＜$5\\,\\mathrm{A}$，\n电路中的总电流小于保险丝的熔断电流，所以，保险丝熔断不是总功率过大造成的．\n所以是电路中短路造成的．\n故答案为：短路．\n点评：本题从保险丝熔断的原因开始，利用顺藤摸瓜的方法，找出原因．\n思路：[图]→电流过大→保险丝熔断，采用排除法，找出对应的原因．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175707174459050/SYS201311041757071744590003_DA/0.png",
+      "local": "images/53/531795dd9b79456ae375c410d0251f2eae41d08c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175707174459050/SYS201311041757071744590003_DA/1.png",
+      "local": "images/25/259dc3afe76ffa1dacaffed922fce232521fa42a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175707174459050/SYS201311041757071744590003_DA/2.png",
+      "local": "images/8d/8d12c90e1b43791f859681f72b0c7c21a532a6eb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2eca3e2f1545a62d3216c648389b9ec5",
+  "textHash": "fcad2550d390df920c41",
+  "crawledAt": "2026-12-12T09:19:35.445Z"
+}

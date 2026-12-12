@@ -1,0 +1,61 @@
+{
+  "id": "961de2c2ada400ff76d69872bca66a50",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>在图所示的电路中，AB间接一电压恒定的电源E，当在CD间接入电阻R3时，电阻R1、R2、R3消耗的电功率相等；若撤去R3后，在CD间分别接入电压表、电流表时，其示数分别为U1、I1 ． 现把电源E接在CD间，把电压表、电流表再分别接入AB间时，电压表、电流表的示数分别为U2、I2 ， 则U1：$U2=$ ________，I1：$I2=$ ________</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_ST/SYS201807171609574537762831_ST.001.png\" width=\"145\" height=\"66\"></p>",
+  "options": [],
+  "answer": "5：4 1：1",
+  "analysis": "【解析】（1）当在CD间接入电阻R3时，电阻R2、R3串联后再与R1并联。电阻R1、R2、R3消耗的电功率相等；根据$P=I2R$可得$R2=R3$，</p><p>因为电阻R1与R2和R3串联的总电阻并联，所以R1两端的电压与电阻R2、R3串联后两端的电压相等，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.001.png\" width=\"52\" height=\"44\">可得： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.002.png\" width=\"144\" height=\"48\">，所以$R1=4R2$.</p><p>（2）AB间接一电压恒定的电源E，在CD间分别接入电压表时，则电压表测电源电压，示数为$U1=E$；在CD间分别接入电流表时，电流表测R2支路的电流，示数为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.003.png\" width=\"51\" height=\"45\">；</p><p>（3）把电源E接在CD间，把电压表接入AB间时，电阻R1、R2串联，电压表测电阻R1两端的电压，则<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.004.png\" width=\"101\" height=\"45\">；把电流表接入AB间时，因为电流表相当于导线的作用，所以将电阻R1短路，电路中只有电阻R2，电流表示数为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.005.png\" width=\"53\" height=\"45\">；</p><p>因此<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.006.png\" width=\"345\" height=\"45\">；电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.007.png\" width=\"139\" height=\"45\">.</p>",
+  "answerIsImage": false,
+  "stemText": "在图所示的电路中，AB间接一电压恒定的电源E，当在CD间接入电阻R3时，电阻R1、R2、R3消耗的电功率相等；若撤去R3后，在CD间分别接入电压表、电流表时，其示数分别为U1、I1 ． 现把电源E接在CD间，把电压表、电流表再分别接入AB间时，电压表、电流表的示数分别为U2、I2 ， 则U1：$U2=$ ________，I1：$I2=$ ________\n[图]",
+  "answerText": "5：4 1：1 【解析】（1）当在CD间接入电阻R3时，电阻R2、R3串联后再与R1并联。电阻R1、R2、R3消耗的电功率相等；根据$P=I2R$可得$R2=R3$，\n因为电阻R1与R2和R3串联的总电阻并联，所以R1两端的电压与电阻R2、R3串联后两端的电压相等，根据[图]可得： [图]，所以$R1=4R2$.\n（2）AB间接一电压恒定的电源E，在CD间分别接入电压表时，则电压表测电源电压，示数为$U1=E$；在CD间分别接入电流表时，电流表测R2支路的电流，示数为[图]；\n（3）把电源E接在CD间，把电压表接入AB间时，电阻R1、R2串联，电压表测电阻R1两端的电压，则[图]；把电流表接入AB间时，因为电流表相当于导线的作用，所以将电阻R1短路，电路中只有电阻R2，电流表示数为[图]；\n因此[图]；电流[图].",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_ST/SYS201807171609574537762831_ST.001.png",
+      "local": "images/a6/a6375e5a9b1f19bf9ccd0a41779b24000516fdf7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.001.png",
+      "local": "images/e6/e6ee5e03465d04baa56b55a66f5917fd42ca2f25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.002.png",
+      "local": "images/47/478d78992de14c033d21f5e54eca281c7017ee54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.003.png",
+      "local": "images/ee/ee97e721faaf0c7068d031605154fb80eab41b7e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.004.png",
+      "local": "images/14/14db1ba51ba6b509490c960119e5079461dd07b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.005.png",
+      "local": "images/aa/aa455dcf5c811b15a4a9d1a3797c80ed7b0e4350.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.006.png",
+      "local": "images/f2/f2978cd5d599ed56338ad8a62c44547bd4bd0e5b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/dbf9c7bf/SYS201807171609574537762831_DA/SYS201807171609574537762831_DA.007.png",
+      "local": "images/ba/ba9c530faa50efb7ac28a65eb3806f7205c4816f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_961de2c2ada400ff76d69872bca66a50",
+  "textHash": "eb566cad272bf5a40044",
+  "crawledAt": "2026-12-12T09:29:42.354Z"
+}

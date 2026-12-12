@@ -1,0 +1,45 @@
+{
+  "id": "dcae73b51bda126ee00014ef916dab6b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年江苏省海门市九年级中考适应性考试物理试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图甲所示的电路中，电源电压不变．闭合开关后，滑片由<i>b</i>端向<i>a</i>端移动过程中，电压表示数<i>U</i>与电流表示数<i>I</i>的关系如图乙所示．求：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_ST.files/image001.png\"></p> <p>（1）电源电压<i>U</i>和定值电阻<i>R</i>的阻值；</p> <p>（2）滑动变阻器的最大阻值；</p> <p>（3）电路总功率的最大值．</p>",
+  "options": [],
+  "answer": "（1）$6\\,\\mathrm{V}$，$12\\,\\mathrm{\\Omega }$（2）$48\\,\\mathrm{\\Omega }$（3）$3\\,\\mathrm{W}$",
+  "analysis": "【解析】（1）当变阻器的滑片接在<i>a</i>端时，电流最大，电压表的示数就是电源的电压，即</p> <p> <i>U</i>$=6\\,\\mathrm{V}$ （2分）</p> <p> <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_DA.files/image001.png\"> （2分）</p> <p> （2）当变阻器的滑片接在<i>b</i>端时，电流最小，电路的总电阻</p> <p> <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_DA.files/image002.png\"> （2分）</p> <p> 滑动变阻器的最大阻值</p> <p> <i>R</i>$_{m}=$<i>R</i>$_{\\text{总}}$－<i>R</i>$=60\\,\\mathrm{\\Omega }$－$12\\,\\mathrm{\\Omega }=48\\,\\mathrm{\\Omega }$ （1分）</p> <p> （3）当电路电流最大时，总功率最大</p> <p> <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_DA.files/image003.png\"> （2分）</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的电路中，电源电压不变．闭合开关后，滑片由b端向a端移动过程中，电压表示数U与电流表示数I的关系如图乙所示．求：\n [图]\n （1）电源电压U和定值电阻R的阻值；\n （2）滑动变阻器的最大阻值；\n （3）电路总功率的最大值．",
+  "answerText": "（1）$6\\,\\mathrm{V}$，$12\\,\\mathrm{\\Omega }$（2）$48\\,\\mathrm{\\Omega }$（3）$3\\,\\mathrm{W}$ 【解析】（1）当变阻器的滑片接在a端时，电流最大，电压表的示数就是电源的电压，即\n U$=6\\,\\mathrm{V}$ （2分）\n [图] （2分）\n （2）当变阻器的滑片接在b端时，电流最小，电路的总电阻\n [图] （2分）\n 滑动变阻器的最大阻值\n R$_{m}=$R$_{\\text{总}}$－R$=60\\,\\mathrm{\\Omega }$－$12\\,\\mathrm{\\Omega }=48\\,\\mathrm{\\Omega }$ （1分）\n （3）当电路电流最大时，总功率最大\n [图] （2分）",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_ST.files/image001.png",
+      "local": "images/ad/ada148aeed5b0269b49f5435568acd3c9483f8ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_DA.files/image001.png",
+      "local": "images/71/7160eaec76a907c77d0a59d7e8f1fe69f2cc0ce9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_DA.files/image002.png",
+      "local": "images/59/5925e3b92b3416d7d651cd031915ebcc7caa301c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012091118270308288881/SYS201209111827353298693488_DA.files/image003.png",
+      "local": "images/94/942f0dda9e194936a07c18f2555132bece98ec24.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dcae73b51bda126ee00014ef916dab6b",
+  "textHash": "599132331f9e38075203",
+  "crawledAt": "2026-12-12T09:05:34.392Z"
+}

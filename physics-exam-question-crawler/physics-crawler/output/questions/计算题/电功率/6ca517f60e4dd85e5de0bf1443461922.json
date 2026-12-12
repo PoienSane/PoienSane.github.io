@@ -1,0 +1,37 @@
+{
+  "id": "6ca517f60e4dd85e5de0bf1443461922",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>超声波在海水中的传播速度为$1500\\,\\mathrm{m/s}$，如果从某处海面竖直向海底发出的超声波经$4\\,\\mathrm{s}$返回海面．该处海水的深度是多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：超声波从海面传到海底的时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 4\\,\\mathrm{s}=2\\,\\mathrm{s}$，<br>∵v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">，<br>∴此处海的深度：<br>$s=vt=1500\\,\\mathrm{m/s}\\times 2\\,\\mathrm{s}=3000\\,\\mathrm{m}$．<br>答：该处海水的深度是$3000\\,\\mathrm{m}$．<br>分析：先求出超声波从海面传到海底的时间，再根据速度公式v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">就可求出此处海水的深度．<br>点评：本题考查了速度公式和回声测距离的应用，弄清超声波从海面传到海底的时间（单趟距离）是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "超声波在海水中的传播速度为$1500\\,\\mathrm{m/s}$，如果从某处海面竖直向海底发出的超声波经$4\\,\\mathrm{s}$返回海面．该处海水的深度是多少？",
+  "answerText": "解：超声波从海面传到海底的时间：\nt=[图]$\\times 4\\,\\mathrm{s}=2\\,\\mathrm{s}$，\n∵v=[图]，\n∴此处海的深度：\n$s=vt=1500\\,\\mathrm{m/s}\\times 2\\,\\mathrm{s}=3000\\,\\mathrm{m}$．\n答：该处海水的深度是$3000\\,\\mathrm{m}$．\n分析：先求出超声波从海面传到海底的时间，再根据速度公式v=[图]就可求出此处海水的深度．\n点评：本题考查了速度公式和回声测距离的应用，弄清超声波从海面传到海底的时间（单趟距离）是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6ca517f60e4dd85e5de0bf1443461922",
+  "textHash": "0eaa3589e24bb3d340a9",
+  "crawledAt": "2026-12-12T09:08:40.314Z"
+}

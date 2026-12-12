@@ -1,0 +1,37 @@
+{
+  "id": "12f5a725845ec59fbeecdcd52d667809",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>甲同学在井口说话，经过1秒钟之后听到回声，则井深为________．</p>",
+  "options": [],
+  "answer": "$170\\,\\mathrm{m}$",
+  "analysis": "分析：先求出说话声从井口地方传到井底的时间，再根据速度公式v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">计算出井的深度．<br>解答：<br>说话声传播到井底的时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 1\\,\\mathrm{s}=0.5\\,\\mathrm{s}$，<br>∵v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">，<br>∴井底深度：<br>$s=vt=340\\,\\mathrm{m/s}\\times 0.5\\,\\mathrm{s}=170\\,\\mathrm{m}$．<br>故答案为：170．<br>点评：本题考查了速度公式的计算及回声测距离的应用，确定声音从井口传到井底的时间（单趟用时）是解题的关键．",
+  "answerIsImage": false,
+  "stemText": "甲同学在井口说话，经过1秒钟之后听到回声，则井深为________．",
+  "answerText": "$170\\,\\mathrm{m}$ 分析：先求出说话声从井口地方传到井底的时间，再根据速度公式v=[图]计算出井的深度．\n解答：\n说话声传播到井底的时间：\nt=[图]$\\times 1\\,\\mathrm{s}=0.5\\,\\mathrm{s}$，\n∵v=[图]，\n∴井底深度：\n$s=vt=340\\,\\mathrm{m/s}\\times 0.5\\,\\mathrm{s}=170\\,\\mathrm{m}$．\n故答案为：170．\n点评：本题考查了速度公式的计算及回声测距离的应用，确定声音从井口传到井底的时间（单趟用时）是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_12f5a725845ec59fbeecdcd52d667809",
+  "textHash": "d55811770ca865e8f941",
+  "crawledAt": "2026-12-12T08:39:22.216Z"
+}

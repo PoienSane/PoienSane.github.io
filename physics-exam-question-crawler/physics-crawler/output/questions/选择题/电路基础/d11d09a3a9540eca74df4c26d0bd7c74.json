@@ -1,0 +1,37 @@
+{
+  "id": "d11d09a3a9540eca74df4c26d0bd7c74",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压保持不变，闭合开关S后，当滑动变阻器R2的滑片P向左移动时，电流表和电压表示数的变化情况是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/612a14c2/SYS201712301303032467139374_ST/SYS201712301303032467139374_ST.001.png\" width=\"156\" height=\"128\"></p><p>A．电流表的示数变小，电压表的示数变大</p><p>B．电流表的示数变小，电压表的示数变小</p><p>C．电流表的示数变大，电压表的示数变大</p><p>D．电流表的示数变大，电压表的示数变小</p>",
+  "options": [],
+  "answer": "A",
+  "analysis": "【解析】</p><p>试题分析：从图可知，定值电阻和滑动变阻器组成的是串联电路，电流表测量的是整个电路中的电流，电压表测量的是滑动变阻器两端的电压．因为定值电阻和滑动变阻器串联，当滑动变阻器的滑片向左移动时，连入电路中的电阻变大，即电路中的总电阻R变大；∵电源电压保持不变∴由公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/612a14c2/SYS201712301303032467139374_DA/SYS201712301303032467139374_DA.001.png\" width=\"44\" height=\"41\">可知，电路中的电流I变小,由公式$U1=IR1$可知，定值电阻两端的电压变小，因此滑动变阻器两端的电压变大；故电流表的示数变小，电压表的示数变大．故选 A．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，闭合开关S后，当滑动变阻器R2的滑片P向左移动时，电流表和电压表示数的变化情况是（ ）\n[图]\nA．电流表的示数变小，电压表的示数变大\nB．电流表的示数变小，电压表的示数变小\nC．电流表的示数变大，电压表的示数变大\nD．电流表的示数变大，电压表的示数变小",
+  "answerText": "A 【解析】\n试题分析：从图可知，定值电阻和滑动变阻器组成的是串联电路，电流表测量的是整个电路中的电流，电压表测量的是滑动变阻器两端的电压．因为定值电阻和滑动变阻器串联，当滑动变阻器的滑片向左移动时，连入电路中的电阻变大，即电路中的总电阻R变大；∵电源电压保持不变∴由公式[图]可知，电路中的电流I变小,由公式$U1=IR1$可知，定值电阻两端的电压变小，因此滑动变阻器两端的电压变大；故电流表的示数变小，电压表的示数变大．故选 A．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/612a14c2/SYS201712301303032467139374_ST/SYS201712301303032467139374_ST.001.png",
+      "local": "images/f0/f056f7bf1b952b6a87187c98246956f918600e1a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/612a14c2/SYS201712301303032467139374_DA/SYS201712301303032467139374_DA.001.png",
+      "local": "images/d6/d6fc4df0e43b0ad5a787a1a92e058d2b3d8841ef.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d11d09a3a9540eca74df4c26d0bd7c74",
+  "textHash": "6609ded8d57fe5fed4b5",
+  "crawledAt": "2026-12-12T08:53:50.643Z"
+}

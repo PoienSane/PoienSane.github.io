@@ -1,0 +1,65 @@
+{
+  "id": "b61c1587b082f5082c95b9ef4a895875",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是小明家电热水壶内部的简化电路图，其中R 为加热管，R 为限流电阻，只有加热管放出的热量能被水吸收。S1是温控开关（也叫防干烧开关），S、S2是手动开关，调节S、S2可以使电热水壶分别处于加热和保温状态，下表是该电热水壶的铭牌。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_ST/SYS201902201006173383218986_ST.001.png\" width=\"176\" height=\"196\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_ST/SYS201902201006173383218986_ST.002.png\" width=\"281\" height=\"117\"></p><p>(1)加热水壶处于加热状态时，手动开关S、S2应处于什么状态？正常工作时，通过加热管R1的电流为多少？_________</p><p>(2)电热水壶正常工作，在1标准大气压下，将一满壶初温为$20^\\circ\\mathrm{C}$的水烧开，水需要吸收多少热量？______[$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]</p><p>(3)水烧开后，让电热水壶处于保温状态，若$R2=165\\,\\mathrm{\\Omega }$，则电热水壶的保温功率为多少？______</p><p>(4)小明发现在晚上用电高峰时烧开一壶水比白天用时长，晚上他进行了测量，关掉家里其他电器，仅电热水壶工作，他观察到家里电能表（如图乙）$1\\,\\mathrm{min}$转盘转了40转，则晚上烧水时电热水壶的实际功率为多少？________</p>",
+  "options": [],
+  "answer": "$4\\,\\mathrm{A}$ $5.04\\times 105\\,\\mathrm{J}$ $55\\,\\mathrm{W}$ $800\\,\\mathrm{W}$",
+  "analysis": "【解析】（1）由电路图可知，当S1、S、S2都闭合时，R2短路，电路只有R1工作；当开S、S1闭合、S2断开时，两电阻串联；根据串联电阻的规律，根据P＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.001.png\" width=\"16\" height=\"36\" class=\"math-img\">，当电路只有R1工作时功率大，为加热状态，即手动开关S、S2都闭合时，电热水壶处于加热状态；根据表中数据可知，电热水壶的额定功率为$880\\,\\mathrm{W}$，由P＝UI，正常工作时，通过加热管R1的电流为：I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.002.png\" width=\"66\" height=\"35\" class=\"math-img\">＝$4\\,\\mathrm{A}$；（2）由表中数据知，一满壶水的体积为$1.5\\,\\mathrm{L}$，根据$\\rho$＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.003.png\" width=\"12\" height=\"33\" class=\"math-img\">，其质量为：m＝$\\rho V$＝$1.0\\times 103\\,\\mathrm{kg/m}3\\times 1.5\\times 10$﹣$3\\,\\mathrm{m}3$＝$1.5\\,\\mathrm{kg}$，在1标准大气压下，将一满壶初温为$20^\\circ\\mathrm{C}$的水烧开，水升温$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$＝$80^\\circ\\mathrm{C}$．水需要吸收多少热量：Q＝$c_{\\text{水}}\\,\\mathrm{m}\\Delta t$＝$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times 80^\\circ\\mathrm{C}$＝$5.04\\times 105\\,\\mathrm{J}$；（3）由欧姆定律I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.004.png\" width=\"10\" height=\"33\" class=\"math-img\">，根据（1）知，加热管电阻：R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.005.png\" width=\"58\" height=\"33\" class=\"math-img\">＝$55\\,\\mathrm{\\Omega }$，当开S1、S3闭合、S2断开时，两电阻串联，电路处于保温状态，根据电阻的串联，此时 电路的电阻：R串联＝R2+R1＝$165\\,\\mathrm{\\Omega }+55\\,\\mathrm{\\Omega }$＝$220\\,\\mathrm{\\Omega }$，由欧姆定律，此时电路中的电流：I′＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.006.png\" width=\"64\" height=\"35\" class=\"math-img\">＝$1\\,\\mathrm{A}$，则电热水壶的保温功率，即R1的功率：P保＝I′2R1＝（$1\\,\\mathrm{A}$）$2\\times 55\\,\\mathrm{\\Omega }$＝$55\\,\\mathrm{W}$；（4）如图乙电能表上标有$3000r/kWh$，表示电能表转盘每转3000圈消耗1度电，则转40转消耗的电能为：W＝$\\times 40kWh$＝$\\times 3.6\\times 106\\,\\mathrm{J}$＝$4.8\\times 103\\,\\mathrm{J}$，$1\\,\\mathrm{min}$转盘转了40转，晚上烧水时电热水壶的实际功率为：P实＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.007.png\" width=\"89\" height=\"33\" class=\"math-img\">＝$800\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是小明家电热水壶内部的简化电路图，其中R 为加热管，R 为限流电阻，只有加热管放出的热量能被水吸收。S1是温控开关（也叫防干烧开关），S、S2是手动开关，调节S、S2可以使电热水壶分别处于加热和保温状态，下表是该电热水壶的铭牌。\n[图][图]\n(1)加热水壶处于加热状态时，手动开关S、S2应处于什么状态？正常工作时，通过加热管R1的电流为多少？_________\n(2)电热水壶正常工作，在1标准大气压下，将一满壶初温为$20^\\circ\\mathrm{C}$的水烧开，水需要吸收多少热量？______[$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]\n(3)水烧开后，让电热水壶处于保温状态，若$R2=165\\,\\mathrm{\\Omega }$，则电热水壶的保温功率为多少？______\n(4)小明发现在晚上用电高峰时烧开一壶水比白天用时长，晚上他进行了测量，关掉家里其他电器，仅电热水壶工作，他观察到家里电能表（如图乙）$1\\,\\mathrm{min}$转盘转了40转，则晚上烧水时电热水壶的实际功率为多少？________",
+  "answerText": "$4\\,\\mathrm{A}$ $5.04\\times 105\\,\\mathrm{J}$ $55\\,\\mathrm{W}$ $800\\,\\mathrm{W}$ 【解析】（1）由电路图可知，当S1、S、S2都闭合时，R2短路，电路只有R1工作；当开S、S1闭合、S2断开时，两电阻串联；根据串联电阻的规律，根据P＝[图]，当电路只有R1工作时功率大，为加热状态，即手动开关S、S2都闭合时，电热水壶处于加热状态；根据表中数据可知，电热水壶的额定功率为$880\\,\\mathrm{W}$，由P＝UI，正常工作时，通过加热管R1的电流为：I＝[图]＝$4\\,\\mathrm{A}$；（2）由表中数据知，一满壶水的体积为$1.5\\,\\mathrm{L}$，根据$\\rho$＝[图]，其质量为：m＝$\\rho V$＝$1.0\\times 103\\,\\mathrm{kg/m}3\\times 1.5\\times 10$﹣$3\\,\\mathrm{m}3$＝$1.5\\,\\mathrm{kg}$，在1标准大气压下，将一满壶初温为$20^\\circ\\mathrm{C}$的水烧开，水升温$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$＝$80^\\circ\\mathrm{C}$．水需要吸收多少热量：Q＝$c_{\\text{水}}\\,\\mathrm{m}\\Delta t$＝$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times 80^\\circ\\mathrm{C}$＝$5.04\\times 105\\,\\mathrm{J}$；（3）由欧姆定律I＝[图]，根据（1）知，加热管电阻：R1＝[图]＝$55\\,\\mathrm{\\Omega }$，当开S1、S3闭合、S2断开时，两电阻串联，电路处于保温状态，根据电阻的串联，此时 电路的电阻：R串联＝R2+R1＝$165\\,\\mathrm{\\Omega }+55\\,\\mathrm{\\Omega }$＝$220\\,\\mathrm{\\Omega }$，由欧姆定律，此时电路中的电流：I′＝[图]＝$1\\,\\mathrm{A}$，则电热水壶的保温功率，即R1的功率：P保＝I′2R1＝（$1\\,\\mathrm{A}$）$2\\times 55\\,\\mathrm{\\Omega }$＝$55\\,\\mathrm{W}$；（4）如图乙电能表上标有$3000r/kWh$，表示电能表转盘每转3000圈消耗1度电，则转40转消耗的电能为：W＝$\\times 40kWh$＝$\\times 3.6\\times 106\\,\\mathrm{J}$＝$4.8\\times 103\\,\\mathrm{J}$，$1\\,\\mathrm{min}$转盘转了40转，晚上烧水时电热水壶的实际功率为：P实＝[图]＝$800\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_ST/SYS201902201006173383218986_ST.001.png",
+      "local": "images/33/33ce4cf232ebc2037bed998df02ee149ea59afc9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_ST/SYS201902201006173383218986_ST.002.png",
+      "local": "images/12/12eb8e207b1947ac053ed06d373e1ed9af68f72a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.001.png",
+      "local": "images/41/41d43d3c9ff56ad438c3f6e276c683250dce2169.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.002.png",
+      "local": "images/73/73890b93a82a873a3ad60a2a21bebe9a381a9ce2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.003.png",
+      "local": "images/c8/c8afed2501ed4aede1c75b2c21957a9f64497127.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.004.png",
+      "local": "images/9c/9c496d62442044ffcb9f0248b2f05843686f15ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.005.png",
+      "local": "images/c1/c140b49b54a42e375c80bcbbc5cb460e462b672d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.006.png",
+      "local": "images/4d/4db1a96dcc634db84cd087d4a10f348140b413cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/20/10/c289a516/SYS201902201006173383218986_DA/SYS201902201006173383218986_DA.007.png",
+      "local": "images/4a/4ad78398c9c76111750912818f1b661debdbdd17.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b61c1587b082f5082c95b9ef4a895875",
+  "textHash": "94f31bd99b3e34e38c95",
+  "crawledAt": "2026-12-12T09:01:27.377Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "72c5a7fa96daaaf41b9cbacd79f04e58",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201507/223/d113ec64.png\">如图所示放在水平桌面上的一个杯子重$1\\,\\mathrm{N}$，底面积为$0.01\\,\\mathrm{m^{2}}$，杯中装有重$6\\,\\mathrm{N}$、深度为$0.05\\,\\mathrm{m}$的水，杯壁厚度不计．（$g=10\\,\\mathrm{N/kg}$，$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）试求：<br>（1）水对杯子底部的压强．<br>（2）杯子对桌面的压强．",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道水深，利用液体压强公式$p=\\rho gh$求水对杯子底产生的压强；<br>（2）知道杯子内水的质量，根据$G=mg$求出水的重力，杯子对桌面的压力等于水和杯子内水的重力之和，利用p=$\\frac{F}{S}$求出杯子对桌面的压强．</p><p><b>解答</b> 解：（1）水对杯子底产生的压强：<br>$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.05\\,\\mathrm{m}=500\\,\\mathrm{Pa}$；<br>（2）杯子对桌面的压力：<br>$F=G_{\\text{水}}+G_{\\text{杯子}}=6\\,\\mathrm{N}+1\\,\\mathrm{N}=7\\,\\mathrm{N}$，<br>杯子对桌面的压强：<br>p′$=\\frac{F}{S}=\\frac{7N}{0.01{m}^{2}}=700\\,\\mathrm{Pa}$．<br>答：（1）水对杯子底部的压强为$500\\,\\mathrm{Pa}$；<br>（2）杯子对桌面的压强为$700\\,\\mathrm{Pa}$．</p><p><b>点评</b> 本题考查学生对液体压强和固体压强计算的理解和掌握，不规则的容器所装水的重力不等于水对容器底的压力，这是计算液体压强应注意的地方．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．[图]如图所示放在水平桌面上的一个杯子重$1\\,\\mathrm{N}$，底面积为$0.01\\,\\mathrm{m^{2}}$，杯中装有重$6\\,\\mathrm{N}$、深度为$0.05\\,\\mathrm{m}$的水，杯壁厚度不计．（$g=10\\,\\mathrm{N/kg}$，$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）试求：\n（1）水对杯子底部的压强．\n（2）杯子对桌面的压强．",
+  "answerText": "分析 （1）知道水深，利用液体压强公式$p=\\rho gh$求水对杯子底产生的压强；\n（2）知道杯子内水的质量，根据$G=mg$求出水的重力，杯子对桌面的压力等于水和杯子内水的重力之和，利用p=$\\frac{F}{S}$求出杯子对桌面的压强．\n解答 解：（1）水对杯子底产生的压强：\n$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.05\\,\\mathrm{m}=500\\,\\mathrm{Pa}$；\n（2）杯子对桌面的压力：\n$F=G_{\\text{水}}+G_{\\text{杯子}}=6\\,\\mathrm{N}+1\\,\\mathrm{N}=7\\,\\mathrm{N}$，\n杯子对桌面的压强：\np′$=\\frac{F}{S}=\\frac{7N}{0.01{m}^{2}}=700\\,\\mathrm{Pa}$．\n答：（1）水对杯子底部的压强为$500\\,\\mathrm{Pa}$；\n（2）杯子对桌面的压强为$700\\,\\mathrm{Pa}$．\n点评 本题考查学生对液体压强和固体压强计算的理解和掌握，不规则的容器所装水的重力不等于水对容器底的压力，这是计算液体压强应注意的地方．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201507/223/d113ec64.png",
+      "local": "images/07/07c0c40b17c0088cb68bf41b88d0ae5da3bb3112.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_72c5a7fa96daaaf41b9cbacd79f04e58",
+  "textHash": "0dd4d4b88ec2a8d6e334",
+  "crawledAt": "2026-12-12T09:57:39.389Z"
+}

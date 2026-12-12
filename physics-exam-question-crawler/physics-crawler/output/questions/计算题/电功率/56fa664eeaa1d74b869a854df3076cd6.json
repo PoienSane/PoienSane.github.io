@@ -1,0 +1,33 @@
+{
+  "id": "56fa664eeaa1d74b869a854df3076cd6",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2014-2015学年江苏省南通市崇川区初三3月月考物理卷（解析版）",
+  "year": "2014",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示是某家用电热水壶及铭牌，如图乙所示是它的工作简化电路（R1和R2都是发热电阻），其中S是温度自动控制开关，当温度升高到一定值时，电热水壶自动切换到保温状态。（不计温度对电阻的影响）求：</p><p><img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015061406111298317934/SYS201506140611380309491454_ST/SYS201506140611380309491454_ST.001.png\"></p><p>（1）电热水壶加热时，电路中的电流是多少？</p><p>（2）电阻丝R1的阻值多大？</p><p>（3）电热水壶保温$11\\,\\mathrm{min}$时，电阻R1所消耗的电能是多少？</p>",
+  "options": [],
+  "answer": "（1）$5\\,\\mathrm{A}$ （2）$440\\,\\mathrm{\\Omega }$ （3）$6\\times 104\\,\\mathrm{J}$",
+  "analysis": "【解析】</p><p>试题分析： (1)当温度自动控制开关S接2时，电热水壶处于加入状态，只有R2接入电路，消耗功率$1100\\,\\mathrm{W}$，根据公式$P=UI$得$I=P/U=5\\,\\mathrm{A}$。</p><p>（2）电阻丝R2的阻值$R2=U2/P$加热$=44\\,\\mathrm{\\Omega }$，当温度自动控制开关S接1时，R1与R2串联接入电路，总功率为$100\\,\\mathrm{W}$，根据公式$P=UI$和$I=U/R$得：串联电路的总电阻$R=U2/P$加热$=484\\,\\mathrm{\\Omega }$，所以电阻丝$R1=R-R2=440\\,\\mathrm{\\Omega }$.</p><p>(3)电热水壶处于保温状态时，电流$I=P$保温$/U=5/11\\,\\mathrm{A}$，保温$11\\,\\mathrm{min}$时，R1消耗的电能$W=P1\\,\\mathrm{t}=I2R1\\,\\mathrm{t}=6\\times 104\\,\\mathrm{J}$</p><p>考点：电路分析 电功率的计算 </p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示是某家用电热水壶及铭牌，如图乙所示是它的工作简化电路（R1和R2都是发热电阻），其中S是温度自动控制开关，当温度升高到一定值时，电热水壶自动切换到保温状态。（不计温度对电阻的影响）求：\n[图]\n（1）电热水壶加热时，电路中的电流是多少？\n（2）电阻丝R1的阻值多大？\n（3）电热水壶保温$11\\,\\mathrm{min}$时，电阻R1所消耗的电能是多少？",
+  "answerText": "（1）$5\\,\\mathrm{A}$ （2）$440\\,\\mathrm{\\Omega }$ （3）$6\\times 104\\,\\mathrm{J}$ 【解析】\n试题分析： (1)当温度自动控制开关S接2时，电热水壶处于加入状态，只有R2接入电路，消耗功率$1100\\,\\mathrm{W}$，根据公式$P=UI$得$I=P/U=5\\,\\mathrm{A}$。\n（2）电阻丝R2的阻值$R2=U2/P$加热$=44\\,\\mathrm{\\Omega }$，当温度自动控制开关S接1时，R1与R2串联接入电路，总功率为$100\\,\\mathrm{W}$，根据公式$P=UI$和$I=U/R$得：串联电路的总电阻$R=U2/P$加热$=484\\,\\mathrm{\\Omega }$，所以电阻丝$R1=R-R2=440\\,\\mathrm{\\Omega }$.\n(3)电热水壶处于保温状态时，电流$I=P$保温$/U=5/11\\,\\mathrm{A}$，保温$11\\,\\mathrm{min}$时，R1消耗的电能$W=P1\\,\\mathrm{t}=I2R1\\,\\mathrm{t}=6\\times 104\\,\\mathrm{J}$\n考点：电路分析 电功率的计算",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015061406111298317934/SYS201506140611380309491454_ST/SYS201506140611380309491454_ST.001.png",
+      "local": "images/7a/7a81b3c5ab981e602ead28eb27fc03fa931e8bea.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_56fa664eeaa1d74b869a854df3076cd6",
+  "textHash": "4306a081c0696e2ebb83",
+  "crawledAt": "2026-12-12T09:14:03.408Z"
+}

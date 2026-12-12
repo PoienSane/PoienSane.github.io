@@ -1,0 +1,66 @@
+{
+  "id": "fadb84ab83662ba465397ca7527de7d2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c1a41ca64.png\">如图所示电路中电流表$\\mathrm{A_{1}}$示数为$0.5\\,\\mathrm{A}$．电流表$\\mathrm{A_{2}}$的示数为$0.8\\,\\mathrm{A}$，L是标有额定功率$6\\,\\mathrm{W}$字样的小灯泡，刚好正常发光，则以下判断正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电源输出功率为$15.6\\,\\mathrm{W}$"
+    },
+    {
+      "label": "B",
+      "html": "电阻R消耗功率为$15.6\\,\\mathrm{W}$"
+    },
+    {
+      "label": "C",
+      "html": "电阻R的阻值为$10\\,\\mathrm{\\Omega }$"
+    },
+    {
+      "label": "D",
+      "html": "小灯泡L两端的电压为$10\\,\\mathrm{V}$"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：由于L是正常发光的，故得到的电压是额定电压，由$P=UI$变形后计算出电源电压，再由欧姆定律计算电阻的阻值和分析各个选项．<br>解答：电灯和电阻是并联的，两端的电压相等，$\\mathrm{A_{1}}$测灯的电流，$\\mathrm{A_{1}}$测电阻的电流，由于L是正常发光的，则电源的电压U=<img src=\"https://thumb.zyjl.cn/pic5/latex/576859.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/379150.png\">$=12\\,\\mathrm{V}$，<br>电阻的功率$P_{R}=UI_{R}=12\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}=9.6\\,\\mathrm{W}$．<br>A、说法正确，电源的功率$P=P_{L}+P_{R}=6\\,\\mathrm{W}+9.6\\,\\mathrm{W}=15.6\\,\\mathrm{W}$．<br>B、说法错误，电阻的功率是$9.6\\,\\mathrm{W}$．<br>C、说法错误，电阻的阻值R=<img src=\"https://thumb.zyjl.cn/pic5/latex/168717.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/228511.png\">$=15\\,\\mathrm{\\Omega }$．<br>D、说法错误，电阻两端的电压是$12\\,\\mathrm{V}$．<br>故选A．<br>点评：本题考查了并联电路的特点、由电功率公式和欧姆定律的计算，需要对四对选项都进行计算后，才能得出正确的结论．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中电流表$\\mathrm{A_{1}}$示数为$0.5\\,\\mathrm{A}$．电流表$\\mathrm{A_{2}}$的示数为$0.8\\,\\mathrm{A}$，L是标有额定功率$6\\,\\mathrm{W}$字样的小灯泡，刚好正常发光，则以下判断正确的是",
+  "answerText": "A 分析：由于L是正常发光的，故得到的电压是额定电压，由$P=UI$变形后计算出电源电压，再由欧姆定律计算电阻的阻值和分析各个选项．\n解答：电灯和电阻是并联的，两端的电压相等，$\\mathrm{A_{1}}$测灯的电流，$\\mathrm{A_{1}}$测电阻的电流，由于L是正常发光的，则电源的电压U=[图]$=$[图]$=12\\,\\mathrm{V}$，\n电阻的功率$P_{R}=UI_{R}=12\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}=9.6\\,\\mathrm{W}$．\nA、说法正确，电源的功率$P=P_{L}+P_{R}=6\\,\\mathrm{W}+9.6\\,\\mathrm{W}=15.6\\,\\mathrm{W}$．\nB、说法错误，电阻的功率是$9.6\\,\\mathrm{W}$．\nC、说法错误，电阻的阻值R=[图]$=$[图]$=15\\,\\mathrm{\\Omega }$．\nD、说法错误，电阻两端的电压是$12\\,\\mathrm{V}$．\n故选A．\n点评：本题考查了并联电路的特点、由电功率公式和欧姆定律的计算，需要对四对选项都进行计算后，才能得出正确的结论．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c1a41ca64.png",
+      "local": "images/6c/6c3851ee764cbc6319b0b3241be5b95302e19951.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/576859.png",
+      "local": "images/1b/1b70ac79188e9612697e72d639de3acca2986dc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/379150.png",
+      "local": "images/9f/9f779d53af509592531f45be54fd343636094a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168717.png",
+      "local": "images/90/901780a46112c6b8b4459e0eb599211744257aa5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228511.png",
+      "local": "images/aa/aa085a0a80dd1f2fef8f917ab321242cbcf251df.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fadb84ab83662ba465397ca7527de7d2",
+  "textHash": "8495d3361e5845c7b793",
+  "crawledAt": "2026-12-12T09:31:48.277Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2683d0050f0de9a023b84c62ff5c3ef8",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年重庆市巴蜀中学中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "重庆",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小刚用如图甲所示电路来探究电流与电压的关系，闭合开关S，将滑动变阻器的滑片P从a端移至b端，电流表和电压表的示数变化关系如图乙所示，由图象可得，定值电阻$\\mathrm{R_{1}}$的阻值是<u> </u>?．实验时，电源电压保持$5\\,\\mathrm{V}$不变，当滑片P位于a端时，滑动变阻器消耗的电功率是<u> </u>W，此时，电阻$\\mathrm{R_{1}}$在$10\\,\\mathrm{min}$内产生的热量为<u> </u>J．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>根据图象中的任何一组数据，都能求出$\\mathrm{R_{1}}$的电阻值．<br>串联电路的电阻起分担电压的作用，电阻越大分担的电压越大，当滑片P位于a端时，滑动变阻器全部接入，分担的电压最大，定值电阻分担的电压最小为$1\\,\\mathrm{V}$．由电源电压和$\\mathrm{R_{1}}$的电压，求出滑动变阻器的电压，又能在图象中找到此时的电流是$0.1\\,\\mathrm{A}$，即可求出功率．<br>当滑片P位于a端时，知道$\\mathrm{R_{1}}$的电压、电流和通电时间，可以求出产生的电热．<br><em>解答：</em>解：当P在b端时$R_{2}=0\\,\\mathrm{\\Omega }$，<br>所以$\\mathrm{R_{1}}$的阻值为：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_DA/1.png\">$=10\\,\\mathrm{\\Omega }$．<br>当滑动变阻器的滑片移到a端时，$U_{2}=U_{\\text{总}}-U_{1}=5\\,\\mathrm{V}-1\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>由图象知，当$\\mathrm{R_{1}}$的电压是$1\\,\\mathrm{V}$时，电流为$0.1\\,\\mathrm{A}$，根据串联电路的电流处处相等，<br>∴$I_{2}=I_{1}=0.1\\,\\mathrm{A}$，<br>∴$P_{2}=U_{2}I_{2}=4\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.4\\,\\mathrm{W}$．<br>$Q_{1}=W_{1}=U_{1}It=1\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}\\times 600\\,\\mathrm{s}=60\\,\\mathrm{J}$<br>故答案为：10；0.4；60．<br><em>点评：</em>根据图象能搜寻有用数据，运用公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_DA/2.png\">解决问题．知道其中任何两个量，会求出第三个量．<br>掌握串联电路的电流和电压特点．<br>在纯电阻电路中，电能全部转化为内能时，根据$Q=W=UIt$计算电热．在非纯电阻电路中，电能大于内能，注意区分纯电阻电路和非纯电阻电路．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小刚用如图甲所示电路来探究电流与电压的关系，闭合开关S，将滑动变阻器的滑片P从a端移至b端，电流表和电压表的示数变化关系如图乙所示，由图象可得，定值电阻$\\mathrm{R_{1}}$的阻值是 ?．实验时，电源电压保持$5\\,\\mathrm{V}$不变，当滑片P位于a端时，滑动变阻器消耗的电功率是 W，此时，电阻$\\mathrm{R_{1}}$在$10\\,\\mathrm{min}$内产生的热量为 J．\n[图]",
+  "answerText": "分析：根据图象中的任何一组数据，都能求出$\\mathrm{R_{1}}$的电阻值．\n串联电路的电阻起分担电压的作用，电阻越大分担的电压越大，当滑片P位于a端时，滑动变阻器全部接入，分担的电压最大，定值电阻分担的电压最小为$1\\,\\mathrm{V}$．由电源电压和$\\mathrm{R_{1}}$的电压，求出滑动变阻器的电压，又能在图象中找到此时的电流是$0.1\\,\\mathrm{A}$，即可求出功率．\n当滑片P位于a端时，知道$\\mathrm{R_{1}}$的电压、电流和通电时间，可以求出产生的电热．\n解答：解：当P在b端时$R_{2}=0\\,\\mathrm{\\Omega }$，\n所以$\\mathrm{R_{1}}$的阻值为：$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$．\n当滑动变阻器的滑片移到a端时，$U_{2}=U_{\\text{总}}-U_{1}=5\\,\\mathrm{V}-1\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n由图象知，当$\\mathrm{R_{1}}$的电压是$1\\,\\mathrm{V}$时，电流为$0.1\\,\\mathrm{A}$，根据串联电路的电流处处相等，\n∴$I_{2}=I_{1}=0.1\\,\\mathrm{A}$，\n∴$P_{2}=U_{2}I_{2}=4\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.4\\,\\mathrm{W}$．\n$Q_{1}=W_{1}=U_{1}It=1\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}\\times 600\\,\\mathrm{s}=60\\,\\mathrm{J}$\n故答案为：10；0.4；60．\n点评：根据图象能搜寻有用数据，运用公式[图]解决问题．知道其中任何两个量，会求出第三个量．\n掌握串联电路的电流和电压特点．\n在纯电阻电路中，电能全部转化为内能时，根据$Q=W=UIt$计算电热．在非纯电阻电路中，电能大于内能，注意区分纯电阻电路和非纯电阻电路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_ST/images0.png",
+      "local": "images/d5/d5a4a3fdbcd8b72909638b3bd694e306ee7e5638.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_DA/0.png",
+      "local": "images/fd/fd6df79bb070c8d8cd27f275d5f8d83296428aba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_DA/1.png",
+      "local": "images/06/066d40d35bb8993d3e6f2311effde0b93a4a886d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142725341394637/SYS201310241427253413946009_DA/2.png",
+      "local": "images/ca/ca09f9d22fcd3d408e59f3852614ae110eb8dc02.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2683d0050f0de9a023b84c62ff5c3ef8",
+  "textHash": "fdfb35cb4aa004b48d36",
+  "crawledAt": "2026-12-12T09:30:34.896Z"
+}

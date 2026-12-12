@@ -1,0 +1,33 @@
+{
+  "id": "b1d847f008520b385db8dbebd369836d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "7．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/253/7ec41acf.png\">质量为0.3千克的容器，其形状、规格如图所示．将它放在水平桌面中央，再将$2.4\\times 10^{-3}$米$^{3}$的水倒入该容器中．求：<br>（1）容器装水前对桌面的压强．<br>（2）在容器内又投入总体积为$1\\times 10^{-3}$米$^{3}$的实心金属颗粒，金属颗粒均沉底，这些金属颗粒所受的浮力．<br>（3）金属颗粒投入前后，水对容器底部压强的增加量．",
+  "options": [],
+  "answer": "<b>分析</b> （1）先求出上下容器的底面积，然后根据$G=mg$求出容器的重力，即对桌面的压力，再根据p=$\\frac{F}{S}$求出容器装水前对桌面的压强；<br>（2）根据阿基米德原理的变形公式求出金属颗粒受到的浮力；<br>（3）分别求出上下容器的容积，然后根据金属颗粒和水的总体积与两容器的容积比较可求出液面变化的高度，再根据$p=\\rho g\\Delta h$求出水对容器底部压强的增加量．</p><p><b>解答</b> 解：（1）容器与桌面的接触面积：$S_{1}=0.3\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=0.03\\,\\mathrm{m^{2}}$，$S_{2}=0.1\\,\\mathrm{m}\\times =0.01\\,\\mathrm{m^{2}}$；<br>空容器对桌面的压力：$F=G=mg=0.3\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=2.94\\,\\mathrm{N}$，<br>容器装水前对桌面的压强：p=$\\frac{F}{{S}_{1}}=\\frac{2.94N}{0.03{m}^{2}}=98\\,\\mathrm{Pa}$；<br>（2）金属颗粒所受的浮力：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 1.0\\times 10^{-3}\\,\\mathrm{m^{3}}=9.8\\,\\mathrm{N}$；<br>（3）$V_{1}=0.3\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=3\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>$V_{2}=0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}\\times 0.2\\,\\mathrm{m}=2\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>$V_{\\text{水}}+V_{\\text{金}}=2.4\\times 10^{-3}\\,\\mathrm{m^{3}}+1.0\\times 10^{-3}\\,\\mathrm{m^{3}}=3.4\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>因为$\\mathrm{V_{1}}$＜（$V_{\\text{水}}+V_{\\text{金}}$）＜$\\mathrm{V_{2}}$，所以：<br>$\\Delta h=\\frac{{V}_{1}-{V}_{\\text{水}}}{{S}_{1}}$+$\\frac{{V}_{\\text{金}}-（{V}_{1}-{V}_{\\text{水}}）}{{S}_{2}}=\\frac{3×1{0}^{-3}{m}^{3}-2.4×1{0}^{-3}{m}^{3}}{0.03{m}^{2}}$+$\\frac{1×1{0}^{-3}{m}^{3}-（3×1{0}^{-3}{m}^{3}-2.4×1{0}^{-3}{m}^{3}）}{0.01{m}^{2}}=0.06\\,\\mathrm{m}$；<br>金属颗粒投入前后，水对容器底部压强的增加量：<br>$\\Delta p=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.06\\,\\mathrm{m}=588\\,\\mathrm{Pa}$．<br>答：（1）容器装水前对桌面的压强为$98\\,\\mathrm{Pa}$．<br>（2）金属颗粒所受的浮力为$9.8\\,\\mathrm{N}$．<br>（3）金属颗粒投入前后，水对容器底部压强的增加量为$588\\,\\mathrm{Pa}$．</p><p><b>点评</b> 本题考查重力、浮力以及压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，对处理液体压强和固体压强，处理的方法不同，利用的公式也不同．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "7．[图]质量为0.3千克的容器，其形状、规格如图所示．将它放在水平桌面中央，再将$2.4\\times 10^{-3}$米$^{3}$的水倒入该容器中．求：\n（1）容器装水前对桌面的压强．\n（2）在容器内又投入总体积为$1\\times 10^{-3}$米$^{3}$的实心金属颗粒，金属颗粒均沉底，这些金属颗粒所受的浮力．\n（3）金属颗粒投入前后，水对容器底部压强的增加量．",
+  "answerText": "分析 （1）先求出上下容器的底面积，然后根据$G=mg$求出容器的重力，即对桌面的压力，再根据p=$\\frac{F}{S}$求出容器装水前对桌面的压强；\n（2）根据阿基米德原理的变形公式求出金属颗粒受到的浮力；\n（3）分别求出上下容器的容积，然后根据金属颗粒和水的总体积与两容器的容积比较可求出液面变化的高度，再根据$p=\\rho g\\Delta h$求出水对容器底部压强的增加量．\n解答 解：（1）容器与桌面的接触面积：$S_{1}=0.3\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=0.03\\,\\mathrm{m^{2}}$，$S_{2}=0.1\\,\\mathrm{m}\\times =0.01\\,\\mathrm{m^{2}}$；\n空容器对桌面的压力：$F=G=mg=0.3\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=2.94\\,\\mathrm{N}$，\n容器装水前对桌面的压强：p=$\\frac{F}{{S}_{1}}=\\frac{2.94N}{0.03{m}^{2}}=98\\,\\mathrm{Pa}$；\n（2）金属颗粒所受的浮力：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 1.0\\times 10^{-3}\\,\\mathrm{m^{3}}=9.8\\,\\mathrm{N}$；\n（3）$V_{1}=0.3\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}=3\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n$V_{2}=0.1\\,\\mathrm{m}\\times 0.1\\,\\mathrm{m}\\times 0.2\\,\\mathrm{m}=2\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n$V_{\\text{水}}+V_{\\text{金}}=2.4\\times 10^{-3}\\,\\mathrm{m^{3}}+1.0\\times 10^{-3}\\,\\mathrm{m^{3}}=3.4\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n因为$\\mathrm{V_{1}}$＜（$V_{\\text{水}}+V_{\\text{金}}$）＜$\\mathrm{V_{2}}$，所以：\n$\\Delta h=\\frac{{V}_{1}-{V}_{\\text{水}}}{{S}_{1}}$+$\\frac{{V}_{\\text{金}}-（{V}_{1}-{V}_{\\text{水}}）}{{S}_{2}}=\\frac{3×1{0}^{-3}{m}^{3}-2.4×1{0}^{-3}{m}^{3}}{0.03{m}^{2}}$+$\\frac{1×1{0}^{-3}{m}^{3}-（3×1{0}^{-3}{m}^{3}-2.4×1{0}^{-3}{m}^{3}）}{0.01{m}^{2}}=0.06\\,\\mathrm{m}$；\n金属颗粒投入前后，水对容器底部压强的增加量：\n$\\Delta p=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.06\\,\\mathrm{m}=588\\,\\mathrm{Pa}$．\n答：（1）容器装水前对桌面的压强为$98\\,\\mathrm{Pa}$．\n（2）金属颗粒所受的浮力为$9.8\\,\\mathrm{N}$．\n（3）金属颗粒投入前后，水对容器底部压强的增加量为$588\\,\\mathrm{Pa}$．\n点评 本题考查重力、浮力以及压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，对处理液体压强和固体压强，处理的方法不同，利用的公式也不同．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/253/7ec41acf.png",
+      "local": "images/ec/ec8488250497dd5fb5277a26ae76f468d95da632.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b1d847f008520b385db8dbebd369836d",
+  "textHash": "175aa0a034c5282bfa51",
+  "crawledAt": "2026-12-12T09:04:38.858Z"
+}

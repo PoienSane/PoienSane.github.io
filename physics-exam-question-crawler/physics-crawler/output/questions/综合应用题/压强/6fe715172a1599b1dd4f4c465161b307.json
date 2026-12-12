@@ -1,0 +1,33 @@
+{
+  "id": "6fe715172a1599b1dd4f4c465161b307",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/143/ac4903b2.png\">2014年11月2日在巢湖举行第三届环巢湖全国自行车赛，运动员赵华质量为$70\\,\\mathrm{kg}$，参加了小组选拔赛．如图为他比赛用车，其相关数据如表所示：<br><table><tbody><tr><td>车架材料</td><td>碳纤维</td></tr><tr><td>车架材料体积$/cm^{3}$</td><td>2500</td></tr><tr><td>车架质量/kg</td><td>4.5</td></tr><tr><td>整车质量/kg</td><td>10</td></tr><tr><td>单轮接触面积$/cm^{2}$</td><td>4</td></tr></tbody></table>（1）若碳纤维车的车胎气压为6个标准大气压，车胎的橡胶表面积约为$0.4\\,\\mathrm{m^{2}}$，则车轮胎所受的压力是多大？（1个标准大气压为$1\\times 10^{5}\\,\\mathrm{Pa}$）<br>（2）计算比赛中的自行车对地面的压强；<br>（3）赵华往某路段匀速骑行$30\\,\\mathrm{km}$，耗时$50\\,\\mathrm{min}$，若该路段阻力为总重力的0.02倍，求他的骑行功率．",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知压与受力面积，由压强公式可以求出压力．<br>（2）地面所受的压力等于车子和运动员的重力，由压强公式可求地面受到的压强．<br>（3）根据运动员骑着一辆山地自行车在平直公路上匀速行驶，先判断出运动员克服阻力所做的功W，应用功率公式可以求出功率．</p><p><b>解答</b> 解：（1）由p=$\\frac{F}{S}$可知，轮胎受到的压力：<br>$F=pS=1\\times 10^{5}\\,\\mathrm{Pa}\\times 6\\times 0.4\\,\\mathrm{m^{2}}=2.4\\times 10^{5}\\,\\mathrm{N}$；<br>（2）地面所受的压力：<br>$F=G=mg=$（$10\\,\\mathrm{kg}+70\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=800\\,\\mathrm{N}$；<br>地面受到的压强：<br>p=$\\frac{F}{S}=\\frac{800N}{4×1{0}^{-4}{m}^{2}×2}=1\\times 10^{6}\\,\\mathrm{Pa}$．<br>（3）运动员的质量约$70\\,\\mathrm{kg}$，运动员与车的总重力：<br>$G=mg=$（$70\\,\\mathrm{kg}+10\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=800\\,\\mathrm{N}$，<br>骑自行车克服阻力所做的功：<br>$W=fs=0.02Gs=0.02\\times 800\\,\\mathrm{N}\\times 3\\times 10^{4}\\,\\mathrm{m}=480000\\,\\mathrm{J}$<br>功率为P=$\\frac{W}{t}=\\frac{480000J}{60s×50}=160\\,\\mathrm{W}$；<br>答：（1）车轮胎所受的压力是$2.4\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）比赛中的自行车对地面的压强$1\\times 10^{6}\\,\\mathrm{Pa}$；<br>（3）他的骑行功率$160\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查质量、重力、压力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上物体对水平面的压力等于物体自身的重力，解题过程中要注意单位的换算．还要知道从表中提取有用的信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]2014年11月2日在巢湖举行第三届环巢湖全国自行车赛，运动员赵华质量为$70\\,\\mathrm{kg}$，参加了小组选拔赛．如图为他比赛用车，其相关数据如表所示：\n车架材料 | 碳纤维 | \n车架材料体积$/cm^{3}$ | 2500 | \n车架质量/kg | 4.5 | \n整车质量/kg | 10 | \n单轮接触面积$/cm^{2}$ | 4 | \n（1）若碳纤维车的车胎气压为6个标准大气压，车胎的橡胶表面积约为$0.4\\,\\mathrm{m^{2}}$，则车轮胎所受的压力是多大？（1个标准大气压为$1\\times 10^{5}\\,\\mathrm{Pa}$）\n（2）计算比赛中的自行车对地面的压强；\n（3）赵华往某路段匀速骑行$30\\,\\mathrm{km}$，耗时$50\\,\\mathrm{min}$，若该路段阻力为总重力的0.02倍，求他的骑行功率．",
+  "answerText": "分析 （1）已知压与受力面积，由压强公式可以求出压力．\n（2）地面所受的压力等于车子和运动员的重力，由压强公式可求地面受到的压强．\n（3）根据运动员骑着一辆山地自行车在平直公路上匀速行驶，先判断出运动员克服阻力所做的功W，应用功率公式可以求出功率．\n解答 解：（1）由p=$\\frac{F}{S}$可知，轮胎受到的压力：\n$F=pS=1\\times 10^{5}\\,\\mathrm{Pa}\\times 6\\times 0.4\\,\\mathrm{m^{2}}=2.4\\times 10^{5}\\,\\mathrm{N}$；\n（2）地面所受的压力：\n$F=G=mg=$（$10\\,\\mathrm{kg}+70\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=800\\,\\mathrm{N}$；\n地面受到的压强：\np=$\\frac{F}{S}=\\frac{800N}{4×1{0}^{-4}{m}^{2}×2}=1\\times 10^{6}\\,\\mathrm{Pa}$．\n（3）运动员的质量约$70\\,\\mathrm{kg}$，运动员与车的总重力：\n$G=mg=$（$70\\,\\mathrm{kg}+10\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=800\\,\\mathrm{N}$，\n骑自行车克服阻力所做的功：\n$W=fs=0.02Gs=0.02\\times 800\\,\\mathrm{N}\\times 3\\times 10^{4}\\,\\mathrm{m}=480000\\,\\mathrm{J}$\n功率为P=$\\frac{W}{t}=\\frac{480000J}{60s×50}=160\\,\\mathrm{W}$；\n答：（1）车轮胎所受的压力是$2.4\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）比赛中的自行车对地面的压强$1\\times 10^{6}\\,\\mathrm{Pa}$；\n（3）他的骑行功率$160\\,\\mathrm{W}$．\n点评 本题考查质量、重力、压力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上物体对水平面的压力等于物体自身的重力，解题过程中要注意单位的换算．还要知道从表中提取有用的信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/143/ac4903b2.png",
+      "local": "images/a4/a42f0e9944a7757edabfe899ed4814ec80597d28.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6fe715172a1599b1dd4f4c465161b307",
+  "textHash": "39fb838fa01d74ea9def",
+  "crawledAt": "2026-12-11T14:08:44.538Z"
+}

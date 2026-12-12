@@ -1,0 +1,37 @@
+{
+  "id": "d44fcd4eb9b96ed1bbf02181f4a3678c",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如果质量是50 kg的物体恰好在水中悬浮，此物体的体积约为_____ $m^{3}$。此物体在空气中所受浮力是_____。（取g=\"10\" $N/kg$，$\\rho _{\\text{空气}}=$\"1.3\" kg/ $m^{3}$）</p>",
+  "options": [],
+  "answer": "$5\\times 10^{-2}$ $0.65\\,\\mathrm{N}$",
+  "analysis": "<p>分析：（1）根据物体恰好在水中悬浮可知，此时物体受到的浮力和自身的重力相等，利用根据阿基米德原理求出物体排开水的体积即为物体的体积；<br>（2）根据阿基米德原理求出此物体在空气中所受浮力．<br>解答：解：（1）∵物体恰好在水中悬浮，<br>∴$F_{\\text{浮}}=G$，即$\\rho _{\\text{水}}gV_{\\text{排}}=mg$；<br>则$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202328061605.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202328950947.png\">$=0.05\\,\\mathrm{m^{3}}$；<br>故物体的体积$V=V_{\\text{排}}=0.05\\,\\mathrm{m^{3}}$．<br>（2）物体在空气中所受浮力：<br>$F_{\\text{浮}}$′$=\\rho _{\\text{空气}}gV=1.3\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.05\\,\\mathrm{m^{3}}=0.65\\,\\mathrm{N}$．<br>故答案为：0.05；$0.65\\,\\mathrm{N}$．</p>",
+  "answerIsImage": false,
+  "stemText": "如果质量是50 kg的物体恰好在水中悬浮，此物体的体积约为_____ $m^{3}$。此物体在空气中所受浮力是_____。（取g=\"10\" $N/kg$，$\\rho _{\\text{空气}}=$\"1.3\" kg/ $m^{3}$）",
+  "answerText": "$5\\times 10^{-2}$ $0.65\\,\\mathrm{N}$ 分析：（1）根据物体恰好在水中悬浮可知，此时物体受到的浮力和自身的重力相等，利用根据阿基米德原理求出物体排开水的体积即为物体的体积；\n（2）根据阿基米德原理求出此物体在空气中所受浮力．\n解答：解：（1）∵物体恰好在水中悬浮，\n∴$F_{\\text{浮}}=G$，即$\\rho _{\\text{水}}gV_{\\text{排}}=mg$；\n则$V_{\\text{排}}=$[图]$=$[图]$=0.05\\,\\mathrm{m^{3}}$；\n故物体的体积$V=V_{\\text{排}}=0.05\\,\\mathrm{m^{3}}$．\n（2）物体在空气中所受浮力：\n$F_{\\text{浮}}$′$=\\rho _{\\text{空气}}gV=1.3\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.05\\,\\mathrm{m^{3}}=0.65\\,\\mathrm{N}$．\n故答案为：0.05；$0.65\\,\\mathrm{N}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202328061605.png",
+      "local": "images/f8/f84cba549ce684de2f1c96decf7c15188c49a4ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202328950947.png",
+      "local": "images/36/36d6a62caf7aa5bd2406278f2e8f5b2dc6357ced.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d44fcd4eb9b96ed1bbf02181f4a3678c",
+  "textHash": "a9f46b2928b146795dbb",
+  "crawledAt": "2026-12-12T09:14:39.650Z"
+}

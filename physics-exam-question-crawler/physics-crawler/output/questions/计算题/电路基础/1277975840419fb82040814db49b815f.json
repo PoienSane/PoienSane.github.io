@@ -1,0 +1,37 @@
+{
+  "id": "1277975840419fb82040814db49b815f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>在如图所示的电路中，电源电压为16伏且保持不变，电阻R1的阻值为10欧，滑动变阻器R2上标有“$50\\,\\mathrm{\\Omega }$ 2Α”字样．闭合电键S后，电路中的电流为0.4安．求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/cead2a1e/SYS201712301135547225183993_ST/SYS201712301135547225183993_ST.001.png\" width=\"114\" height=\"121\"></p><p>（1）电压表V1的示数U1．</p><p>（2）通电10秒，电流通过变阻器R2所做的功W2．</p>",
+  "options": [],
+  "answer": "（1）电压表V1的示数U1为$4\\,\\mathrm{V}$．</p><p>（2）通电10秒电流通过变阻器R2所做的功W2为$48\\,\\mathrm{J}$．",
+  "analysis": "【解析】试题分析：（1）已知电流与电阻，应用欧姆定律可以求出电压表示数．</p><p>（2）由串联电路特点求出电阻两端电压，由$W=UIt$求出电功公式．</p><p>解：</p><p>由图电路R1与滑动变阻器R2串联，电压表V1和V2分别测两电阻的电压，</p><p>（1）串联电路中电流处处相等，</p><p>所以：$I=I1=I2=0.4\\,\\mathrm{A}$，</p><p>由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/cead2a1e/SYS201712301135547225183993_DA/SYS201712301135547225183993_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">可得：</p><p>$U1=I1R1=10\\,\\mathrm{\\Omega }\\times 0.4\\,\\mathrm{A}=4\\,\\mathrm{V}$；</p><p>（2）串联电路中总电压等于各部分电路两端电压之和，</p><p>所以：$U2=U$﹣$U1=16\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=12\\,\\mathrm{V}$，</p><p>通电10秒电流通过变阻器R2所做的功：</p><p>$W2=U2I2\\,\\mathrm{t}=12\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=48\\,\\mathrm{J}$．</p><p>答：（1）电压表V1的示数U1为$4\\,\\mathrm{V}$．</p><p>（2）通电10秒电流通过变阻器R2所做的功W2为$48\\,\\mathrm{J}$．</p>",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电源电压为16伏且保持不变，电阻R1的阻值为10欧，滑动变阻器R2上标有“$50\\,\\mathrm{\\Omega }$ 2Α”字样．闭合电键S后，电路中的电流为0.4安．求：\n[图]\n（1）电压表V1的示数U1．\n（2）通电10秒，电流通过变阻器R2所做的功W2．",
+  "answerText": "（1）电压表V1的示数U1为$4\\,\\mathrm{V}$．\n（2）通电10秒电流通过变阻器R2所做的功W2为$48\\,\\mathrm{J}$． 【解析】试题分析：（1）已知电流与电阻，应用欧姆定律可以求出电压表示数．\n（2）由串联电路特点求出电阻两端电压，由$W=UIt$求出电功公式．\n解：\n由图电路R1与滑动变阻器R2串联，电压表V1和V2分别测两电阻的电压，\n（1）串联电路中电流处处相等，\n所以：$I=I1=I2=0.4\\,\\mathrm{A}$，\n由I=[图]可得：\n$U1=I1R1=10\\,\\mathrm{\\Omega }\\times 0.4\\,\\mathrm{A}=4\\,\\mathrm{V}$；\n（2）串联电路中总电压等于各部分电路两端电压之和，\n所以：$U2=U$﹣$U1=16\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=12\\,\\mathrm{V}$，\n通电10秒电流通过变阻器R2所做的功：\n$W2=U2I2\\,\\mathrm{t}=12\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=48\\,\\mathrm{J}$．\n答：（1）电压表V1的示数U1为$4\\,\\mathrm{V}$．\n（2）通电10秒电流通过变阻器R2所做的功W2为$48\\,\\mathrm{J}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/cead2a1e/SYS201712301135547225183993_ST/SYS201712301135547225183993_ST.001.png",
+      "local": "images/b6/b68325f3fe2c70200dc3e33f4909ef268c2d066e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/cead2a1e/SYS201712301135547225183993_DA/SYS201712301135547225183993_DA.001.png",
+      "local": "images/9c/9c6eac7df370674126a28a0f65db3246e5165a59.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1277975840419fb82040814db49b815f",
+  "textHash": "ec64ffde08c263a9c925",
+  "crawledAt": "2026-12-12T09:23:52.037Z"
+}

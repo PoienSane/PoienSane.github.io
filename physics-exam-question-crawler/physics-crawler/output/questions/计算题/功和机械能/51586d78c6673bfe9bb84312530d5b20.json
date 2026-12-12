@@ -1,0 +1,73 @@
+{
+  "id": "51586d78c6673bfe9bb84312530d5b20",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省淮安市中考物理最后一模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "置于水平地面上的圆柱体石柱（如图甲），高为$0.5\\,\\mathrm{m}$，横截面积为$0.1\\,\\mathrm{m^{2}}$，质量为$150\\,\\mathrm{kg}$，g取$10\\,\\mathrm{N/kg}$．求：<br>（1）石柱的密度；<br>（2）石柱对水平地面的压强；<br>（3）若用图乙所示的滑轮组在$10\\,\\mathrm{s}$内匀速将石柱提升$1\\,\\mathrm{m}$，所用拉力F为$600\\,\\mathrm{N}$，求滑轮组的机械效率和拉力F的功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知石柱的质量，求出石柱的体积，根据密度公式求石柱的密度；",
+  "analysis": "（2）已知石柱的质量，利用$G=mg$求石柱重力，石柱对地面的压力等于其自身的重力；知道横截面积（地面的受力面积），根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/0.png\">可求石柱对水平地面的压强；<br>（3）根据公式$W=FS$可求做的总功，根据公式$W=Gh$可求做的有用功，有用功与总功的比值就是滑轮组的机械效率；再利用公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/1.png\">可求拉力F的功率．<br><em>解答：</em>解：（1）石柱的体积$V=Sh=0.1\\,\\mathrm{m^{2}}\\times 0.5\\,\\mathrm{m}=0.05\\,\\mathrm{m^{3}}$，<br>石柱的密度：<br>$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/3.png\">$=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>答：石柱的密度为$3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（2）石柱重力$G=mg=150$㎏$\\times 10\\,\\mathrm{N}/$㎏$=1500\\,\\mathrm{N}$；<br>石柱对水平地面的压强：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/5.png\">$=1.5\\times 10^{4}\\,\\mathrm{Pa}$；<br>答：石柱对水平地面的压强为$1.5\\times 10^{4}\\,\\mathrm{Pa}$；<br>（3）由图知，$n=3$，$s=3\\,\\mathrm{h}=3\\times 1\\,\\mathrm{m}=3\\,\\mathrm{m}$，<br>$W_{\\text{有}}=Gh=1500\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=1500\\,\\mathrm{J}$；<br>$W_{\\text{总}}=Fs=600\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=1800\\,\\mathrm{J}$；<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/7.png\">$\\approx 83.3\\%$；<br>$P_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/9.png\">$=180\\,\\mathrm{W}$．<br>答：滑轮组的机械效率为83.3%；拉力F的功率为$180\\,\\mathrm{W}$．<br><em>点评：</em>本题考查密度、重力、压强、有用功、总功、机械效率、功率的计算，关键是公式及其变形的灵活运用，要知道在水平面上物体对水平面的压力等于物体自身的重力．",
+  "answerIsImage": false,
+  "stemText": "置于水平地面上的圆柱体石柱（如图甲），高为$0.5\\,\\mathrm{m}$，横截面积为$0.1\\,\\mathrm{m^{2}}$，质量为$150\\,\\mathrm{kg}$，g取$10\\,\\mathrm{N/kg}$．求：\n（1）石柱的密度；\n（2）石柱对水平地面的压强；\n（3）若用图乙所示的滑轮组在$10\\,\\mathrm{s}$内匀速将石柱提升$1\\,\\mathrm{m}$，所用拉力F为$600\\,\\mathrm{N}$，求滑轮组的机械效率和拉力F的功率．\n[图]",
+  "answerText": "分析：（1）已知石柱的质量，求出石柱的体积，根据密度公式求石柱的密度； （2）已知石柱的质量，利用$G=mg$求石柱重力，石柱对地面的压力等于其自身的重力；知道横截面积（地面的受力面积），根据公式P=[图]可求石柱对水平地面的压强；\n（3）根据公式$W=FS$可求做的总功，根据公式$W=Gh$可求做的有用功，有用功与总功的比值就是滑轮组的机械效率；再利用公式P=[图]可求拉力F的功率．\n解答：解：（1）石柱的体积$V=Sh=0.1\\,\\mathrm{m^{2}}\\times 0.5\\,\\mathrm{m}=0.05\\,\\mathrm{m^{3}}$，\n石柱的密度：\n$\\rho =$[图]$=$[图]$=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n答：石柱的密度为$3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（2）石柱重力$G=mg=150$㎏$\\times 10\\,\\mathrm{N}/$㎏$=1500\\,\\mathrm{N}$；\n石柱对水平地面的压强：\nP=[图]$=$[图]$=1.5\\times 10^{4}\\,\\mathrm{Pa}$；\n答：石柱对水平地面的压强为$1.5\\times 10^{4}\\,\\mathrm{Pa}$；\n（3）由图知，$n=3$，$s=3\\,\\mathrm{h}=3\\times 1\\,\\mathrm{m}=3\\,\\mathrm{m}$，\n$W_{\\text{有}}=Gh=1500\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=1500\\,\\mathrm{J}$；\n$W_{\\text{总}}=Fs=600\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=1800\\,\\mathrm{J}$；\n$\\eta =$[图]$=$[图]$\\approx 83.3\\%$；\n$P_{\\text{总}}=$[图]$=$[图]$=180\\,\\mathrm{W}$．\n答：滑轮组的机械效率为83.3%；拉力F的功率为$180\\,\\mathrm{W}$．\n点评：本题考查密度、重力、压强、有用功、总功、机械效率、功率的计算，关键是公式及其变形的灵活运用，要知道在水平面上物体对水平面的压力等于物体自身的重力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_ST/images0.png",
+      "local": "images/43/43fcbb91d2cb41a0c4867504f6554fcaaedcfa6a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/0.png",
+      "local": "images/76/76bba68cae44767c855e7826d3346915d7b97d18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/1.png",
+      "local": "images/70/701bc9bb7c981d82f068c5c8decf29a474f9caf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/2.png",
+      "local": "images/ae/ae3e6f867da30cd7bbfd33234df2747c940ef2a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/3.png",
+      "local": "images/fe/fe0c9b62fc8733629ca23b721dec50d5317b2984.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/4.png",
+      "local": "images/05/05002e2ae4407361ba6c166620b29271ca823e41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/5.png",
+      "local": "images/df/dfdedbbd1b2ca7d200b56d366d0ace79107ee0e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/6.png",
+      "local": "images/8e/8e8d3c34396a9daf458cef2657961b688ac0d6c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/7.png",
+      "local": "images/1a/1a29d969489045fb550d8711894b0fb3779fc3cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/8.png",
+      "local": "images/eb/eb6df91872106eba6969298ae4665e30f559fbd9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885497330/SYS201310241430338854973027_DA/9.png",
+      "local": "images/71/71e853f6d3f2cceeba7c5381332d868aea729400.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_51586d78c6673bfe9bb84312530d5b20",
+  "textHash": "558c6ccd7f542e7c2d5c",
+  "crawledAt": "2026-12-11T13:50:48.114Z"
+}

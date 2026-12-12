@@ -1,0 +1,69 @@
+{
+  "id": "523bf3ebef03cefb6296b4b094a85269",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省盐城市滨海县中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图是一款消防应急照明灯，右图是它的铭牌．当外部电路有电时应急灯不亮，停电时应急灯正常发光．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_ST/images0.png\"><br>（1）小朱同学想知道应急灯的两个灯泡是怎么连接的，他将应急灯中的任一个灯泡断开，另一个灯泡仍然发光，则应急灯的两个灯泡是______联的（填“串”或“并”）．<br>（2）每个应急灯正常发光时的电流是______A，电阻是______$\\Omega$．<br>（3）应急灯的电池充满电后，可以让两个灯持续正常发光______小时？（铭牌中“电池：$6\\,\\mathrm{V}$ 2500mAh”的“2500mAh“表示电池充满电后，以$2500\\,\\mathrm{mA}$电流可持续放电1小时．）<br>（4）小未尝试用电磁继电器设计了一个应急灯电路图（以一个灯为例），图中电磁继电器相当于一个______（填“开关”或“电源”）；他在设计时粗心大意，丢了一根导线，如图所示，C点应该和触点______（填“A”或“B”）相连．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）串联电路电流只有一条路径，各用电器相互影响；并联电路电流有多条路径，各用电器互不影响．<br>（2）已知灯泡的额定电压U和额定功率P，根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/0.png\">可以计算出电流，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/1.png\">计算；<br>（3）两灯泡并联，根据并联电流特点计算出总电流，结合“2500mAh”的意义进行相关计算；<br>（4）电磁继电器的本质是一个开关，结合电磁继电器的工作过程，根据停电时应急灯才发光的特点连接合适的触点．<br><em>解答：</em>解：（1）将应急灯中的任一个灯泡断开，另一个灯泡仍然发光，两灯泡互不影响，所以是并联的；<br>答：应急灯的两个灯泡是并联．<br>（2）每个灯泡的额定电压$U=6\\,\\mathrm{V}$，额定功率$P=3\\,\\mathrm{W}$<br>∴每盏灯的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/3.png\">$=0.5\\,\\mathrm{A}$<br>电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/5.png\">$=12\\,\\mathrm{\\Omega }$<br>答：每个应急灯正常发光时的电流是$0.5\\,\\mathrm{A}$，电阻是$12\\,\\mathrm{\\Omega }$．<br>（3）两灯泡并联，总电流$I_{\\text{总}}=2I=2\\times 0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$，电池充满电后总电量$Q=2500mAh=2.5Ah$，<br>∴应急灯能持续发光的时间为t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/7.png\">$=2.5\\,\\mathrm{h}$<br>答：应急灯的电池充满电后，可以让两个灯持续正常发光$2.5\\,\\mathrm{h}$．<br>（4）由图可见，内部电路缺少开关，电磁继电器相当于一个开关；当外部电路有电时，电磁铁有磁性把衔铁吸下来，BA接通，应急灯不亮，停电时电磁铁无磁性，触点BC接通，应急灯正常发光，所以C点应该和触点B相连．<br>答：电磁继电器相当于一个开关，C点应该和触点B相连．<br><em>点评：</em>本题以应急灯入手考查电路连接、电流电阻的计算、电磁继电器工作原理的内容，综合性比较强，学生需要掌握的知识点也比较多，是一道考查能力的好题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图是一款消防应急照明灯，右图是它的铭牌．当外部电路有电时应急灯不亮，停电时应急灯正常发光．\n[图]\n（1）小朱同学想知道应急灯的两个灯泡是怎么连接的，他将应急灯中的任一个灯泡断开，另一个灯泡仍然发光，则应急灯的两个灯泡是______联的（填“串”或“并”）．\n（2）每个应急灯正常发光时的电流是______A，电阻是______$\\Omega$．\n（3）应急灯的电池充满电后，可以让两个灯持续正常发光______小时？（铭牌中“电池：$6\\,\\mathrm{V}$ 2500mAh”的“2500mAh“表示电池充满电后，以$2500\\,\\mathrm{mA}$电流可持续放电1小时．）\n（4）小未尝试用电磁继电器设计了一个应急灯电路图（以一个灯为例），图中电磁继电器相当于一个______（填“开关”或“电源”）；他在设计时粗心大意，丢了一根导线，如图所示，C点应该和触点______（填“A”或“B”）相连．\n[图]",
+  "answerText": "分析：（1）串联电路电流只有一条路径，各用电器相互影响；并联电路电流有多条路径，各用电器互不影响．\n（2）已知灯泡的额定电压U和额定功率P，根据I=[图]可以计算出电流，根据R=[图]计算；\n（3）两灯泡并联，根据并联电流特点计算出总电流，结合“2500mAh”的意义进行相关计算；\n（4）电磁继电器的本质是一个开关，结合电磁继电器的工作过程，根据停电时应急灯才发光的特点连接合适的触点．\n解答：解：（1）将应急灯中的任一个灯泡断开，另一个灯泡仍然发光，两灯泡互不影响，所以是并联的；\n答：应急灯的两个灯泡是并联．\n（2）每个灯泡的额定电压$U=6\\,\\mathrm{V}$，额定功率$P=3\\,\\mathrm{W}$\n∴每盏灯的电流I=[图]$=$[图]$=0.5\\,\\mathrm{A}$\n电阻R=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$\n答：每个应急灯正常发光时的电流是$0.5\\,\\mathrm{A}$，电阻是$12\\,\\mathrm{\\Omega }$．\n（3）两灯泡并联，总电流$I_{\\text{总}}=2I=2\\times 0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$，电池充满电后总电量$Q=2500mAh=2.5Ah$，\n∴应急灯能持续发光的时间为t=[图]$=$[图]$=2.5\\,\\mathrm{h}$\n答：应急灯的电池充满电后，可以让两个灯持续正常发光$2.5\\,\\mathrm{h}$．\n（4）由图可见，内部电路缺少开关，电磁继电器相当于一个开关；当外部电路有电时，电磁铁有磁性把衔铁吸下来，BA接通，应急灯不亮，停电时电磁铁无磁性，触点BC接通，应急灯正常发光，所以C点应该和触点B相连．\n答：电磁继电器相当于一个开关，C点应该和触点B相连．\n点评：本题以应急灯入手考查电路连接、电流电阻的计算、电磁继电器工作原理的内容，综合性比较强，学生需要掌握的知识点也比较多，是一道考查能力的好题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_ST/images0.png",
+      "local": "images/d0/d050f89c459b81790bcebc0bba0b2cf9cc23d6a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_ST/images1.png",
+      "local": "images/4e/4ea7e385cf1e7b2d33d1283cdd155380c280cff6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/0.png",
+      "local": "images/75/758dbeed6978a318b3ecb9fb29c554067d5bbade.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/1.png",
+      "local": "images/5e/5e957d85a3089711d15e6e0418bbbc75d72d30e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/2.png",
+      "local": "images/15/1583d0f9e11fd7bd26483966f47c6fce07602e33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/3.png",
+      "local": "images/57/57e7ca1662ba6a3fa007cbd629be3e5023634098.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/4.png",
+      "local": "images/cf/cffb9d0a54c099b21559fd9dd41f24e848bd3630.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/5.png",
+      "local": "images/13/133a99b2908ac4a90ef47e80e0611818ec8d33f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/6.png",
+      "local": "images/50/5014ebc3dc3adcdb012ff46480e132ff6e67d4c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143019582804750/SYS201310241430195828047026_DA/7.png",
+      "local": "images/7d/7db4e811b987587e846ffa6984dbe24ef5c0c1f2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_523bf3ebef03cefb6296b4b094a85269",
+  "textHash": "6807a9d1a11a7aff15c2",
+  "crawledAt": "2026-12-11T13:54:58.424Z"
+}

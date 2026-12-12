@@ -1,0 +1,33 @@
+{
+  "id": "ef381acb3c0fa64c2c920c1691822abb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201305/40/f232b10a.png\">（2013?福州质检）如图所示电路，电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$．闭合开关S后，电流表的示数为$1\\,\\mathrm{A}$，通过电阻$\\mathrm{R_{1}}$的电流为$0.6\\,\\mathrm{A}$，则电源电压是多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻并联，电流表测干路电流，根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，利用并联电路的电压特点和欧姆定律求出电源的电压．</p><p><em>解答：</em>解：由电路图可知，两电阻并联，电流表测干路电流，<br>∵并联电路中干路电流等于各支路电流之和，<br>∴通过$\\mathrm{R_{2}}$的电流：<br>$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>∵并联电路中各支路两端的电压相等，<br>∴根据欧姆定律可得，电源的电压：<br>$U=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．<br>答：电源电压为$4\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了并联电路的特点和欧姆定律的应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?福州质检）如图所示电路，电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$．闭合开关S后，电流表的示数为$1\\,\\mathrm{A}$，通过电阻$\\mathrm{R_{1}}$的电流为$0.6\\,\\mathrm{A}$，则电源电压是多少？",
+  "answerText": "分析：由电路图可知，两电阻并联，电流表测干路电流，根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，利用并联电路的电压特点和欧姆定律求出电源的电压．\n解答：解：由电路图可知，两电阻并联，电流表测干路电流，\n∵并联电路中干路电流等于各支路电流之和，\n∴通过$\\mathrm{R_{2}}$的电流：\n$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n∵并联电路中各支路两端的电压相等，\n∴根据欧姆定律可得，电源的电压：\n$U=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．\n答：电源电压为$4\\,\\mathrm{V}$．\n点评：本题考查了并联电路的特点和欧姆定律的应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201305/40/f232b10a.png",
+      "local": "images/80/808627570a7fc14fdb0c3cb7cb370f3b45e35cd3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ef381acb3c0fa64c2c920c1691822abb",
+  "textHash": "c6a3f535a452ea41d858",
+  "crawledAt": "2026-12-12T09:22:21.727Z"
+}

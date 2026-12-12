@@ -1,0 +1,57 @@
+{
+  "id": "13a8c19b0c3eff4b7f55987055e95460",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2006年辽宁省沈阳市中考物理试卷（解析版）",
+  "year": "2006",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "禽流感过后，为了扶持养鸡业，某市开展科技下乡活动，自制了如图所示的由温度开关控制的加热保温装置，以提供适合小鸡孵化的环境温度，提高孵化率．其中电热器$\\mathrm{R_{1}}$上标有“$220\\,\\mathrm{V}$ $1100\\,\\mathrm{W}$”字样，定值电阻$\\mathrm{R_{2}}$的阻值为$836\\,\\mathrm{\\Omega }$，灯L为指示灯．当温度低于某一温度时，温控开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$自动闭合，装置处于加热状态；当温度高于某一温度时，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$自动断开，装置处干保温状态．（不考虑温度对电阻的影响）<br>求：（1）电热器$\\mathrm{R_{1}}$的阻值．<br>（2）加热时，$1\\,\\mathrm{min}$内$\\mathrm{R_{1}}$放出的热量．<br>（3）保温时，电路中的电流．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电热器的额定电压和额定功率，根据$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/0.png\">，计算电阻．<br>（2）加热时，$\\mathrm{R_{1}}$与L并联在$220\\,\\mathrm{V}$的电压下，$\\mathrm{R_{1}}$正常工作，根据$Q_{\\text{放}}=W=Pt$，计算$\\mathrm{R_{1}}$放出的热量．<br>（3）保温时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在$220\\,\\mathrm{V}$的电压下，计算总电阻，又知电源电压，根据欧姆定律计算电路电流．<br><em>解答：</em>解：（1）由I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/1.png\">，$P=UI$得：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/3.png\">$=44\\,\\mathrm{\\Omega }$．<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，<br>消耗的电能全部转化为内能：$Q_{\\text{放}}=W=P_{1}\\,\\mathrm{t}=1100\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=6.6\\times 10^{4}\\,\\mathrm{J}$．<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，<br>$R_{\\text{串}}=R_{1}+R_{2}=44\\,\\mathrm{\\Omega }+836\\,\\mathrm{\\Omega }=880\\,\\mathrm{\\Omega }$，<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/5.png\">$=0.25\\,\\mathrm{A}$．<br>答：（1）电热器$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$．<br>（2）加热时，$1\\,\\mathrm{min}$内$\\mathrm{R_{1}}$放出的热为$6.6\\times 10^{4}\\,\\mathrm{J}$．<br>（3）保温时，电路中的电流为$0.25\\,\\mathrm{A}$．<br><em>点评：</em>（1）根据用电器的额定电压和额定功率计算电阻，是很常用的方法，一般情况下，求出的电阻是非常有用的．<br>（2）本题还考查了电功的计算，串联电路中电阻的计算，欧姆定律等，本题属于中档题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "禽流感过后，为了扶持养鸡业，某市开展科技下乡活动，自制了如图所示的由温度开关控制的加热保温装置，以提供适合小鸡孵化的环境温度，提高孵化率．其中电热器$\\mathrm{R_{1}}$上标有“$220\\,\\mathrm{V}$ $1100\\,\\mathrm{W}$”字样，定值电阻$\\mathrm{R_{2}}$的阻值为$836\\,\\mathrm{\\Omega }$，灯L为指示灯．当温度低于某一温度时，温控开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$自动闭合，装置处于加热状态；当温度高于某一温度时，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$自动断开，装置处干保温状态．（不考虑温度对电阻的影响）\n求：（1）电热器$\\mathrm{R_{1}}$的阻值．\n（2）加热时，$1\\,\\mathrm{min}$内$\\mathrm{R_{1}}$放出的热量．\n（3）保温时，电路中的电流．\n[图]",
+  "answerText": "分析：（1）由电热器的额定电压和额定功率，根据$R_{1}=$[图]，计算电阻．\n（2）加热时，$\\mathrm{R_{1}}$与L并联在$220\\,\\mathrm{V}$的电压下，$\\mathrm{R_{1}}$正常工作，根据$Q_{\\text{放}}=W=Pt$，计算$\\mathrm{R_{1}}$放出的热量．\n（3）保温时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在$220\\,\\mathrm{V}$的电压下，计算总电阻，又知电源电压，根据欧姆定律计算电路电流．\n解答：解：（1）由I=[图]，$P=UI$得：\n$R_{1}=$[图]$=$[图]$=44\\,\\mathrm{\\Omega }$．\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，\n消耗的电能全部转化为内能：$Q_{\\text{放}}=W=P_{1}\\,\\mathrm{t}=1100\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=6.6\\times 10^{4}\\,\\mathrm{J}$．\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，\n$R_{\\text{串}}=R_{1}+R_{2}=44\\,\\mathrm{\\Omega }+836\\,\\mathrm{\\Omega }=880\\,\\mathrm{\\Omega }$，\nI=[图]$=$[图]$=0.25\\,\\mathrm{A}$．\n答：（1）电热器$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$．\n（2）加热时，$1\\,\\mathrm{min}$内$\\mathrm{R_{1}}$放出的热为$6.6\\times 10^{4}\\,\\mathrm{J}$．\n（3）保温时，电路中的电流为$0.25\\,\\mathrm{A}$．\n点评：（1）根据用电器的额定电压和额定功率计算电阻，是很常用的方法，一般情况下，求出的电阻是非常有用的．\n（2）本题还考查了电功的计算，串联电路中电阻的计算，欧姆定律等，本题属于中档题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_ST/images0.png",
+      "local": "images/64/64c96bd354cdadb1aac1077db34b1a1c83a596a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/0.png",
+      "local": "images/6a/6afecf2d0bfe0ba5e34eaeb8747cf3e69f089cee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/1.png",
+      "local": "images/d5/d5b2dbd98abb52a308105a8e44cc0c3ee1174d9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/2.png",
+      "local": "images/06/06f599ea746086f422a4aa5c5029d0acd61babb0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/3.png",
+      "local": "images/ba/bac732455e06206deb63c03c7975201f55d13539.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/4.png",
+      "local": "images/1a/1ab97a2c87fb4410b2d65f45288514e37084e18d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844030_DA/5.png",
+      "local": "images/0f/0f40538c205a8593a56b3232c07bac548833816e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 42,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_13a8c19b0c3eff4b7f55987055e95460",
+  "textHash": "8d64dadcc15a9fa5939b",
+  "crawledAt": "2026-12-12T09:18:51.703Z"
+}

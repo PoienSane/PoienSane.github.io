@@ -1,0 +1,33 @@
+{
+  "id": "7eb5ec59db113a9a45315129b4e6f564",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201305/41/3dc11a47.png\">（2013?海陵区模拟）图甲是一个拉力计的原理图，硬质金属弹簧右端和金属滑片P固定在一起（弹簧的电阻不计，P与$\\mathrm{R_{1}}$间的摩擦不计），$\\mathrm{R_{0}}$是定值电阻，ab是一根长$4\\,\\mathrm{cm}$的均匀电阻丝，其阻值为$40\\,\\mathrm{\\Omega }$，电源电压$U=6\\,\\mathrm{V}$，电流表的量程0～$0.6\\,\\mathrm{A}$．请回答：<br>（1）为保护电流表，$\\mathrm{R_{0}}$的阻值至少为$1010\\,\\mathrm{\\Omega }$．<br>（2）若$R_{0}=20\\,\\mathrm{\\Omega }$，当拉环不受力时，滑片处于a端，闭合开关S后电流表的读数是多少？<br>（3）若$R_{0}=20\\,\\mathrm{\\Omega }$，已知该弹簧伸长的长度$\\Delta L$与所受拉力F间的关系如图乙所示，通过计算说明，开关S闭合后，当电流表指针指在$0.2\\,\\mathrm{A}$处时，作用在拉环上水平向右的拉力是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电流表的量程可知电路中的最大电流，当电阻丝接入电路中的电阻为0时，$\\mathrm{R_{0}}$的阻值最小，根据欧姆定律求出最小值；<br>（2）当拉环不受力时，$\\mathrm{R_{0}}$与$\\mathrm{R_{1}}$的最大阻值串联，根据串联电路的电阻特点和欧姆定律求出电流表的示数；<br>（3）根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出此时电阻丝接入电路的电阻的阻值，根据题意求出连入电路中的电阻线长度，求出弹簧的伸长量，再由乙图得出拉力大小．</p><p><em>解答：</em>解：（1）由电流表的量程可知电路中的最大电流$I_{max}=0.6\\,\\mathrm{A}$，当电阻丝接入电路中的电阻为0时，$\\mathrm{R_{0}}$的阻值最小，<br>根据欧姆定律可得，$\\mathrm{R_{0}}$的最小值：<br>$R_{0\\,\\mathrm{min}}=$<table><tbody><tr><td>U</td></tr><tr><td>Imax</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>（2）$R_{0}=20\\,\\mathrm{\\Omega }$，当拉环不受力时，$\\mathrm{R_{0}}$与$\\mathrm{R_{1}}$的最大阻值串联，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴根据欧姆定律可得，电路中的电流：<br>$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R0+R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.1\\,\\mathrm{A}$；<br>（2）当电流表指针指在$0.2\\,\\mathrm{A}$处时，电路中的总电阻：<br>R=<table><tbody><tr><td>U</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$，<br>电阻丝接入电路的电阻：<br>$\\mathrm{R_{1}}$′$=R-R_{0}=30\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$，<br>$\\mathrm{R_{1}}$连入电路中的长度为$1\\,\\mathrm{cm}$，<br>滑片向右移动的距离$\\Delta L=4\\,\\mathrm{cm}-1\\,\\mathrm{cm}=3\\,\\mathrm{cm}$，<br>由图乙知，作用在拉环上的力$F=300\\,\\mathrm{N}$．<br>答：（1）10；<br>（2）若$R_{0}=20\\,\\mathrm{\\Omega }$，当拉环不受力时，滑片处于a端，闭合开关S后电流表的读数是$0.1\\,\\mathrm{A}$；<br>（3）当电流表指针指在$0.2\\,\\mathrm{A}$处时，作用在拉环上水平向右的拉力是$300\\,\\mathrm{N}$．</p><p><em>点评：</em>理解由于滑片的移动，当连入电阻最小时，电流表的示数最大；当连入电阻最大时，电流表的示数最小，会在不同状态下利用欧姆定律是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?海陵区模拟）图甲是一个拉力计的原理图，硬质金属弹簧右端和金属滑片P固定在一起（弹簧的电阻不计，P与$\\mathrm{R_{1}}$间的摩擦不计），$\\mathrm{R_{0}}$是定值电阻，ab是一根长$4\\,\\mathrm{cm}$的均匀电阻丝，其阻值为$40\\,\\mathrm{\\Omega }$，电源电压$U=6\\,\\mathrm{V}$，电流表的量程0～$0.6\\,\\mathrm{A}$．请回答：\n（1）为保护电流表，$\\mathrm{R_{0}}$的阻值至少为$1010\\,\\mathrm{\\Omega }$．\n（2）若$R_{0}=20\\,\\mathrm{\\Omega }$，当拉环不受力时，滑片处于a端，闭合开关S后电流表的读数是多少？\n（3）若$R_{0}=20\\,\\mathrm{\\Omega }$，已知该弹簧伸长的长度$\\Delta L$与所受拉力F间的关系如图乙所示，通过计算说明，开关S闭合后，当电流表指针指在$0.2\\,\\mathrm{A}$处时，作用在拉环上水平向右的拉力是多大？",
+  "answerText": "分析：（1）根据电流表的量程可知电路中的最大电流，当电阻丝接入电路中的电阻为0时，$\\mathrm{R_{0}}$的阻值最小，根据欧姆定律求出最小值；\n（2）当拉环不受力时，$\\mathrm{R_{0}}$与$\\mathrm{R_{1}}$的最大阻值串联，根据串联电路的电阻特点和欧姆定律求出电流表的示数；\n（3）根据欧姆定律求出电路中的总电阻，再根据电阻的串联求出此时电阻丝接入电路的电阻的阻值，根据题意求出连入电路中的电阻线长度，求出弹簧的伸长量，再由乙图得出拉力大小．\n解答：解：（1）由电流表的量程可知电路中的最大电流$I_{max}=0.6\\,\\mathrm{A}$，当电阻丝接入电路中的电阻为0时，$\\mathrm{R_{0}}$的阻值最小，\n根据欧姆定律可得，$\\mathrm{R_{0}}$的最小值：\n$R_{0\\,\\mathrm{min}}=$U | \nImax | \n$=$$6\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n（2）$R_{0}=20\\,\\mathrm{\\Omega }$，当拉环不受力时，$\\mathrm{R_{0}}$与$\\mathrm{R_{1}}$的最大阻值串联，\n∵串联电路中总电阻等于各分电阻之和，\n∴根据欧姆定律可得，电路中的电流：\n$I_{1}=$U | \nR0+R1 | \n$=$$6\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }$ | \n$=0.1\\,\\mathrm{A}$；\n（2）当电流表指针指在$0.2\\,\\mathrm{A}$处时，电路中的总电阻：\nR=U | \nI2 | \n$=$$6\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=30\\,\\mathrm{\\Omega }$，\n电阻丝接入电路的电阻：\n$\\mathrm{R_{1}}$′$=R-R_{0}=30\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$，\n$\\mathrm{R_{1}}$连入电路中的长度为$1\\,\\mathrm{cm}$，\n滑片向右移动的距离$\\Delta L=4\\,\\mathrm{cm}-1\\,\\mathrm{cm}=3\\,\\mathrm{cm}$，\n由图乙知，作用在拉环上的力$F=300\\,\\mathrm{N}$．\n答：（1）10；\n（2）若$R_{0}=20\\,\\mathrm{\\Omega }$，当拉环不受力时，滑片处于a端，闭合开关S后电流表的读数是$0.1\\,\\mathrm{A}$；\n（3）当电流表指针指在$0.2\\,\\mathrm{A}$处时，作用在拉环上水平向右的拉力是$300\\,\\mathrm{N}$．\n点评：理解由于滑片的移动，当连入电阻最小时，电流表的示数最大；当连入电阻最大时，电流表的示数最小，会在不同状态下利用欧姆定律是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201305/41/3dc11a47.png",
+      "local": "images/a7/a75c11146d02c089e2dd4b0d9f454a407b7dc72d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7eb5ec59db113a9a45315129b4e6f564",
+  "textHash": "541f368d84de1dcd7081",
+  "crawledAt": "2026-12-11T14:08:37.639Z"
+}

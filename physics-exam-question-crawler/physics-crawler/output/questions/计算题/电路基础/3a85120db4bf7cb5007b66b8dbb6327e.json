@@ -1,0 +1,33 @@
+{
+  "id": "3a85120db4bf7cb5007b66b8dbb6327e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/37/80a0f78e.png\">（2000?安徽）如图所示电路中的电源电压不变，电阻$R=10\\,\\mathrm{\\Omega }$，闭合开关S后，电流表的读数为I，当将一个阻值为$1010\\,\\mathrm{\\Omega }$的电阻与电阻R并并联时，电流表的读数将变为2 I．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>电路电流变大，所以电路电阻应该变小．根据串联和并联电路的电阻规律可知应给R并联一个电阻，结合欧姆定律可计算并联的电阻为多少时电流会变为原来的二倍．</p><p><em>解答：</em>解：根据欧姆定律电流表的示数变为原来的2倍，电源电压不变，总电阻应为原来的二分之一．根据并联电路的电阻规律可知两个等值电阻R并联总电阻等于<table><tbody><tr><td>R</td></tr><tr><td>2</td></tr></tbody></table>，所以应并联一个阻值为$10\\,\\mathrm{\\Omega }$的电阻．<br>故答案为：10，并．</p><p><em>点评：</em>本题考查学生对欧姆定律和并联电路的电阻规律的掌握程度和运用能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2000?安徽）如图所示电路中的电源电压不变，电阻$R=10\\,\\mathrm{\\Omega }$，闭合开关S后，电流表的读数为I，当将一个阻值为$1010\\,\\mathrm{\\Omega }$的电阻与电阻R并并联时，电流表的读数将变为2 I．",
+  "answerText": "分析：电路电流变大，所以电路电阻应该变小．根据串联和并联电路的电阻规律可知应给R并联一个电阻，结合欧姆定律可计算并联的电阻为多少时电流会变为原来的二倍．\n解答：解：根据欧姆定律电流表的示数变为原来的2倍，电源电压不变，总电阻应为原来的二分之一．根据并联电路的电阻规律可知两个等值电阻R并联总电阻等于R | \n2 | \n，所以应并联一个阻值为$10\\,\\mathrm{\\Omega }$的电阻．\n故答案为：10，并．\n点评：本题考查学生对欧姆定律和并联电路的电阻规律的掌握程度和运用能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/37/80a0f78e.png",
+      "local": "images/4c/4c75d177ce880431c583b88b0f3b4bb90836c08d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3a85120db4bf7cb5007b66b8dbb6327e",
+  "textHash": "95357e7560408d5637a0",
+  "crawledAt": "2026-12-12T09:28:32.276Z"
+}

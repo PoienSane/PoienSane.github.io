@@ -1,0 +1,37 @@
+{
+  "id": "39d667f86462c584289c6b3bb587b3d1",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "14．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201610/176/62656fec.png\">如图是一个正方体木块，有一小甲壳虫在木块上爬行，设甲壳虫匀速爬行，且速度$V=2$厘米/秒．现知该甲壳虫从a点爬到c点用最短时间为10$\\sqrt{2}$秒，则正立方体的边长为0.2米．若甲壳虫从a爬向f点，所用最短时间为22.4秒．",
+  "options": [],
+  "answer": "<b>分析</b> 利用v=$\\frac{s}{t}$求出ac的长，然后根据勾股定理求出边长；根据图形是立方体得出最短路径只有一种情况，利用勾股定理求出即可，然后再利用速度公式计算所用最短时间．</p><p><b>解答</b> 解：根据v=$\\frac{s}{t}$可得，ac的长为$s=vt=2\\,\\mathrm{cm/s}\\times 10\\sqrt{2}s=20\\sqrt{2}$cm，<br>设正立方体的边长为L，则$s^{2}=2\\,\\mathrm{L^{2}}$，<br>即$（20\\sqrt{2}）^{2}=2\\,\\mathrm{L^{2}}$，<br>解得，$L=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$；<br>如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201610/216/1c46ee89.png\"><br>若甲壳虫从a爬向f点，最短距离为s′$=af=\\sqrt{（20cm）^{2}+（40cm）^{2}}=20\\sqrt{5}$cm，<br>则所用最短时间为t′$=\\frac{s′}{v}=\\frac{20\\sqrt{5}cm}{2cm/s}=10\\sqrt{5}s=22.4\\,\\mathrm{s}$．<br>故答案为：0.2；22.4．</p><p><b>点评</b> 此题主要考查了速度公式及其应用，涉及到平面展开图最短路径问题以及勾股定理的应用，得出正确的展开图是解决问题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "14．[图]如图是一个正方体木块，有一小甲壳虫在木块上爬行，设甲壳虫匀速爬行，且速度$V=2$厘米/秒．现知该甲壳虫从a点爬到c点用最短时间为10$\\sqrt{2}$秒，则正立方体的边长为0.2米．若甲壳虫从a爬向f点，所用最短时间为22.4秒．",
+  "answerText": "分析 利用v=$\\frac{s}{t}$求出ac的长，然后根据勾股定理求出边长；根据图形是立方体得出最短路径只有一种情况，利用勾股定理求出即可，然后再利用速度公式计算所用最短时间．\n解答 解：根据v=$\\frac{s}{t}$可得，ac的长为$s=vt=2\\,\\mathrm{cm/s}\\times 10\\sqrt{2}s=20\\sqrt{2}$cm，\n设正立方体的边长为L，则$s^{2}=2\\,\\mathrm{L^{2}}$，\n即$（20\\sqrt{2}）^{2}=2\\,\\mathrm{L^{2}}$，\n解得，$L=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$；\n如图所示：\n[图]\n若甲壳虫从a爬向f点，最短距离为s′$=af=\\sqrt{（20cm）^{2}+（40cm）^{2}}=20\\sqrt{5}$cm，\n则所用最短时间为t′$=\\frac{s′}{v}=\\frac{20\\sqrt{5}cm}{2cm/s}=10\\sqrt{5}s=22.4\\,\\mathrm{s}$．\n故答案为：0.2；22.4．\n点评 此题主要考查了速度公式及其应用，涉及到平面展开图最短路径问题以及勾股定理的应用，得出正确的展开图是解决问题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201610/176/62656fec.png",
+      "local": "images/1e/1e7f00ecffccc1de1667ae3e50f767590dff342f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201610/216/1c46ee89.png",
+      "local": "images/1a/1ab8653719095d19099def8b3ed22007b46b6c8f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_39d667f86462c584289c6b3bb587b3d1",
+  "textHash": "e717b1bddea485e0c88e",
+  "crawledAt": "2026-12-12T09:06:16.659Z"
+}

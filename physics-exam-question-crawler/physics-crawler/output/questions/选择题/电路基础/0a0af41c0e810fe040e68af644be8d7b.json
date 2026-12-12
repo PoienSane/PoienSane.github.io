@@ -1,0 +1,50 @@
+{
+  "id": "0a0af41c0e810fe040e68af644be8d7b",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d693f253beb.png\">如图所示，a、b、c、d为电路的四个连接点，下面判断错误的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "c与d接，b与c接，灯$\\mathrm{L_{1}}$亮，灯$\\mathrm{L_{2}}$不亮"
+    },
+    {
+      "label": "B",
+      "html": "c与b接，d与a接，电源将被烧坏"
+    },
+    {
+      "label": "C",
+      "html": "a与b接，c与d接，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$都亮"
+    },
+    {
+      "label": "D",
+      "html": "c与b接，b与d接，灯$\\mathrm{L_{1}}$亮，灯$\\mathrm{L_{2}}$不亮"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：（1）连通的电路叫通路，断开的电路叫做断路，若电流不经过用电器，而是经过导线直接回到电源正负极的电路称为短路；<br>（2）在该题中，当灯泡中有电流通过时就会发光，若没有电流通过时，灯泡就不会发光．<br>解答：A、该题中，若c与d接，b与c接，此时电流不通过灯泡$\\mathrm{L_{2}}$，而是直接经过$\\mathrm{L_{1}}$，故灯$\\mathrm{L_{1}}$亮，灯$\\mathrm{L_{2}}$不亮，故该选项不符合题意；<br>B、c与b接，d与a接，此时灯泡$\\mathrm{L_{1}}$发生短路，但该电路中仍有灯泡$\\mathrm{L_{2}}$，所以不会烧坏电源，故该选项符合题意；<br>C、a与b接，c与d接，两灯泡并联，故灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$都亮，故该选项不符合题意；<br>D、c与b接，b与d接，灯泡$\\mathrm{L_{2}}$发生短路，但该电路中仍有灯泡$\\mathrm{L_{1}}$，故灯$\\mathrm{L_{1}}$亮，灯$\\mathrm{L_{2}}$不亮，所以该选项不符合题意；<br>故选B．<br>点评：根据要求正确判断通路、短路以及断路是解决该题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，a、b、c、d为电路的四个连接点，下面判断错误的是",
+  "answerText": "B 分析：（1）连通的电路叫通路，断开的电路叫做断路，若电流不经过用电器，而是经过导线直接回到电源正负极的电路称为短路；\n（2）在该题中，当灯泡中有电流通过时就会发光，若没有电流通过时，灯泡就不会发光．\n解答：A、该题中，若c与d接，b与c接，此时电流不通过灯泡$\\mathrm{L_{2}}$，而是直接经过$\\mathrm{L_{1}}$，故灯$\\mathrm{L_{1}}$亮，灯$\\mathrm{L_{2}}$不亮，故该选项不符合题意；\nB、c与b接，d与a接，此时灯泡$\\mathrm{L_{1}}$发生短路，但该电路中仍有灯泡$\\mathrm{L_{2}}$，所以不会烧坏电源，故该选项符合题意；\nC、a与b接，c与d接，两灯泡并联，故灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$都亮，故该选项不符合题意；\nD、c与b接，b与d接，灯泡$\\mathrm{L_{2}}$发生短路，但该电路中仍有灯泡$\\mathrm{L_{1}}$，故灯$\\mathrm{L_{1}}$亮，灯$\\mathrm{L_{2}}$不亮，所以该选项不符合题意；\n故选B．\n点评：根据要求正确判断通路、短路以及断路是解决该题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d693f253beb.png",
+      "local": "images/48/48f47f25e025a96a054a5fd68ec987a402e14043.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0a0af41c0e810fe040e68af644be8d7b",
+  "textHash": "564d82b9a53c78bad86d",
+  "crawledAt": "2026-12-12T09:52:05.050Z"
+}

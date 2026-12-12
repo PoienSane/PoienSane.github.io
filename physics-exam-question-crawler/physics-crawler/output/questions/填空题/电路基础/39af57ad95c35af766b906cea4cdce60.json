@@ -1,0 +1,45 @@
+{
+  "id": "39af57ad95c35af766b906cea4cdce60",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年湖南省长沙市中考物理模拟试卷（五）（解析版）",
+  "year": "2009",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有一种彩灯的规格是“$50\\,\\mathrm{V}$ $25\\,\\mathrm{W}$”，若要将它们接在220 V的电路中，则至少需要串联<u> </u>个这样的灯泡，此时每个灯泡的实际功率是<u> </u>W．",
+  "options": [],
+  "answer": "<em>分析：</em>至少灯数n的求解：n个相同的彩灯串联接在$220\\,\\mathrm{V}$电路中，每个彩灯两端电压$U\\leq 50\\,\\mathrm{V}$，由此可以求出n，以及此时的电流I，又因为灯电阻R可求，也就可以求出每盏彩灯的实际功率．<br><em>解答：</em>解：每盏彩灯电阻：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/0.png\"><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/1.png\"><br>$n\\geq 4.4$<br>由此可知实际上至少串联5只这样的彩灯；<br>此时，$R_{\\text{总}}=5\\times 100\\,\\mathrm{\\Omega }=500\\,\\mathrm{\\Omega }$<br>所以：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/2.png\"><br>每盏彩灯的实际功率：<br>$P=I^{2}R=$（$0.44\\,\\mathrm{A}$）$^{2}\\times 100\\,\\mathrm{\\Omega }=19.36\\,\\mathrm{W}$<br>故答案为：19.36．<br><em>点评：</em>从“$50\\,\\mathrm{V}$ $25\\,\\mathrm{W}$”可以求灯的电阻，应熟练掌握；至少彩灯盏数的求法是关键（除不开取5不取4）；求串联时的实际功率最好用$P=I^{2}R$（因为电流只有一个值，用$P=UI$和<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/3.png\">时电压有三个$\\mathrm{U_{1}U_{2}U}$容易出错）",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一种彩灯的规格是“$50\\,\\mathrm{V}$ $25\\,\\mathrm{W}$”，若要将它们接在220 V的电路中，则至少需要串联 个这样的灯泡，此时每个灯泡的实际功率是 W．",
+  "answerText": "分析：至少灯数n的求解：n个相同的彩灯串联接在$220\\,\\mathrm{V}$电路中，每个彩灯两端电压$U\\leq 50\\,\\mathrm{V}$，由此可以求出n，以及此时的电流I，又因为灯电阻R可求，也就可以求出每盏彩灯的实际功率．\n解答：解：每盏彩灯电阻：[图]\n[图]\n$n\\geq 4.4$\n由此可知实际上至少串联5只这样的彩灯；\n此时，$R_{\\text{总}}=5\\times 100\\,\\mathrm{\\Omega }=500\\,\\mathrm{\\Omega }$\n所以：[图]\n每盏彩灯的实际功率：\n$P=I^{2}R=$（$0.44\\,\\mathrm{A}$）$^{2}\\times 100\\,\\mathrm{\\Omega }=19.36\\,\\mathrm{W}$\n故答案为：19.36．\n点评：从“$50\\,\\mathrm{V}$ $25\\,\\mathrm{W}$”可以求灯的电阻，应熟练掌握；至少彩灯盏数的求法是关键（除不开取5不取4）；求串联时的实际功率最好用$P=I^{2}R$（因为电流只有一个值，用$P=UI$和[图]时电压有三个$\\mathrm{U_{1}U_{2}U}$容易出错）",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/0.png",
+      "local": "images/6d/6d467c847024cc811a20c4b81f193fed5e066c04.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/1.png",
+      "local": "images/36/36f7d946970cc8e634f49d8fa712e2300038fb1a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/2.png",
+      "local": "images/38/3829e2fd75c0a0f8c84911626f7707e0c6b1d66d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409172303315055/SYS201310240917230331505015_DA/3.png",
+      "local": "images/43/437c9bfa63f59e6c5ff475e9691202c47d31cc52.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_39af57ad95c35af766b906cea4cdce60",
+  "textHash": "7da4321992c22e8af592",
+  "crawledAt": "2026-12-12T08:43:50.035Z"
+}

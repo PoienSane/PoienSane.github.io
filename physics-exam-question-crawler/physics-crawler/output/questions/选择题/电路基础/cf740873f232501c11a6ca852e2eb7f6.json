@@ -1,0 +1,49 @@
+{
+  "id": "cf740873f232501c11a6ca852e2eb7f6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压为$3\\,\\mathrm{V}$且保持不变，滑动变阻器R标有“$15\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”的字样。当滑动变阻器的滑片P在最右端时，闭合开关S，通过灯泡的电流为$0.4\\,\\mathrm{A}$，移动滑动变阻器的滑片P，在电路安全工作的情况下，下列说法正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_ST/SYS202011040605100724463791_ST.001.png\" width=\"219\" height=\"207\"></p><p>A.向左移动滑动变阻器的滑片P时灯泡变暗</p><p>B.滑片P在最右端时通过干路中的电流是$0.6\\,\\mathrm{A}$</p><p>C.R接入电路的阻值变化范围是5~$15\\,\\mathrm{\\Omega }$</p><p>D.电路总电阻的最大值为$5\\,\\mathrm{\\Omega }$</p>",
+  "options": [],
+  "answer": "BD",
+  "analysis": "【解析】</p><p>A．由电路图可知，滑动变阻器与灯泡并联，由于并联电路独立工作、互不影响，所以滑片的移动不能改变灯泡的亮暗，故A错误；</p><p>BCD．当滑片位于右端时，滑动变阻器接入电路中的电阻最大，由于并联电路中各支路两端的电压相等，则通过滑动变阻器的最小电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.001.png\" width=\"172\" height=\"47\"></p><p>则干路的最小电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.002.png\" width=\"245\" height=\"25\"></p><p>由滑动变阻器的铭牌可知，允许通过的最大电流为$1\\,\\mathrm{A}$，根据欧姆定律可得滑动变阻器的最小电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.003.png\" width=\"153\" height=\"46\"></p><p>所以R接入电路的阻值变化范围是3~$15\\,\\mathrm{\\Omega }$；</p><p>由于当滑动变阻器接入电路中的电阻最大时电路中的电阻最大，干路电流最小，所以根据欧姆定律可得，电路中最大总电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.004.png\" width=\"174\" height=\"46\"></p><p>故BD项正确，C项错误。</p><p>故选BD。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$3\\,\\mathrm{V}$且保持不变，滑动变阻器R标有“$15\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”的字样。当滑动变阻器的滑片P在最右端时，闭合开关S，通过灯泡的电流为$0.4\\,\\mathrm{A}$，移动滑动变阻器的滑片P，在电路安全工作的情况下，下列说法正确的是（ ）\n[图]\nA.向左移动滑动变阻器的滑片P时灯泡变暗\nB.滑片P在最右端时通过干路中的电流是$0.6\\,\\mathrm{A}$\nC.R接入电路的阻值变化范围是5~$15\\,\\mathrm{\\Omega }$\nD.电路总电阻的最大值为$5\\,\\mathrm{\\Omega }$",
+  "answerText": "BD 【解析】\nA．由电路图可知，滑动变阻器与灯泡并联，由于并联电路独立工作、互不影响，所以滑片的移动不能改变灯泡的亮暗，故A错误；\nBCD．当滑片位于右端时，滑动变阻器接入电路中的电阻最大，由于并联电路中各支路两端的电压相等，则通过滑动变阻器的最小电流为\n[图]\n则干路的最小电流为\n[图]\n由滑动变阻器的铭牌可知，允许通过的最大电流为$1\\,\\mathrm{A}$，根据欧姆定律可得滑动变阻器的最小电阻为\n[图]\n所以R接入电路的阻值变化范围是3~$15\\,\\mathrm{\\Omega }$；\n由于当滑动变阻器接入电路中的电阻最大时电路中的电阻最大，干路电流最小，所以根据欧姆定律可得，电路中最大总电阻为\n[图]\n故BD项正确，C项错误。\n故选BD。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_ST/SYS202011040605100724463791_ST.001.png",
+      "local": "images/99/99ddb6113c2fb62ce3135244cab29f12917c0000.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.001.png",
+      "local": "images/00/00826323ef0ff1038561ac616019b33e06e9ca59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.002.png",
+      "local": "images/ac/acbe2dd474942825d733af1166c559e626ef61a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.003.png",
+      "local": "images/19/198c5cbb103817c3cde8e556c3103ac4547e307e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605100724463791_DA/SYS202011040605100724463791_DA.004.png",
+      "local": "images/ec/ecdd3f39047f2799d9c9d7293c850ca69c35698d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cf740873f232501c11a6ca852e2eb7f6",
+  "textHash": "a23afae3038916636a89",
+  "crawledAt": "2026-12-12T09:03:15.001Z"
+}

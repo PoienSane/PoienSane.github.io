@@ -1,0 +1,41 @@
+{
+  "id": "fd75b21a68e93f4378671b80f4e60381",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012-2013学年江苏省无锡市宜兴实验学校九年级5月中考适应性考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "<p>如图是小汽车上一个显示车门关闭状况的电路，每个车门相当于一个开关，<i>D</i>是一个功率很小的发光二极管，把它装在仪表盘上作指示灯，<i>R</i>是定值电阻。下列分析正确的是</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060912245678618150/SYS201306091225328173359285_ST.files/image001.png\"></p> <p>A．指示灯亮，提醒驾驶员四个车门都已关好</p> <p>B．指示灯不亮，说明至少有一个车门未关好</p> <p>C．要使电路节能，<i>R</i>的阻值应尽可能小</p> <p>D．要使电路节能，<i>R</i>的阻值应尽可能大</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p> <p>试题分析：由图可知，四个开关和灯泡并联，只要四个车门中有一个没有关好，指示灯就会发光；当四个车门都关好，发光二极管D被短路而不亮，故A、B错误；</p> <p>要使电路节能，根据：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060912245678618150/SYS201306091225328173359285_DA.files/image001.png\">，电路中电流应尽可能小些，再根据<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060912245678618150/SYS201306091225328173359285_DA.files/image002.png\">，所以电路中的电阻应量大些，故<i>R</i>的阻值应尽可能大，故C错误；D正确。</p> <p>故选D。</p> <p>考点：电路结构分析；电功率的判断。</p> <p>点评：电路短路状态的实际应用，要学会灵活处理．最容易出错的地方是任意一个开关断开时灯泡都发光，和我们平时接触到的开关闭合灯泡发光正好相反。</p>",
+  "answerIsImage": false,
+  "stemText": "如图是小汽车上一个显示车门关闭状况的电路，每个车门相当于一个开关，D是一个功率很小的发光二极管，把它装在仪表盘上作指示灯，R是定值电阻。下列分析正确的是\n [图]\n A．指示灯亮，提醒驾驶员四个车门都已关好\n B．指示灯不亮，说明至少有一个车门未关好\n C．要使电路节能，R的阻值应尽可能小\n D．要使电路节能，R的阻值应尽可能大",
+  "answerText": "D 【解析】\n 试题分析：由图可知，四个开关和灯泡并联，只要四个车门中有一个没有关好，指示灯就会发光；当四个车门都关好，发光二极管D被短路而不亮，故A、B错误；\n 要使电路节能，根据：[图]，电路中电流应尽可能小些，再根据[图]，所以电路中的电阻应量大些，故R的阻值应尽可能大，故C错误；D正确。\n 故选D。\n 考点：电路结构分析；电功率的判断。\n 点评：电路短路状态的实际应用，要学会灵活处理．最容易出错的地方是任意一个开关断开时灯泡都发光，和我们平时接触到的开关闭合灯泡发光正好相反。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060912245678618150/SYS201306091225328173359285_ST.files/image001.png",
+      "local": "images/35/35ac7c6353f68bf02854e3645c161c73d7714eb1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060912245678618150/SYS201306091225328173359285_DA.files/image001.png",
+      "local": "images/e0/e09457f61ffee089ef075a0956d082dac41f7b30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060912245678618150/SYS201306091225328173359285_DA.files/image002.png",
+      "local": "images/1e/1eb31b4f4f159a31920e9fd5bfeea3b1c4018cac.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fd75b21a68e93f4378671b80f4e60381",
+  "textHash": "94cf0b0553a55b461fa8",
+  "crawledAt": "2026-12-11T13:49:54.658Z"
+}

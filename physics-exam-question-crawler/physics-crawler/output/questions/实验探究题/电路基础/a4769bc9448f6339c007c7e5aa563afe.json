@@ -1,0 +1,61 @@
+{
+  "id": "a4769bc9448f6339c007c7e5aa563afe",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江苏省南通市海门市东洲中学中考物理模拟试卷（四）（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "用电压表和电流表可以测未知导体R的电阻值（即伏安法测电阻），图a为一种测量方案的原理图．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_ST/images0.png\"><br>（1）某次实验时电压表和电流表的读数如图b所示，电压表的读数为______V，电流表的读数为______A，则电阻的测量值R=______$\\Omega$；<br>（2）考虑到电压表的电阻对电路的影响，必然会给测量结果带来误差，那么用这种方案测量出来的电阻值______（选填“大于”、“小于”或“等于”）电阻的真实值，其原因是：______．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电压表和电流表的读数：首先确定使用的量程，然后确定每一个大格和每一个小格代表的示数．<br>知道电压和电流，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/0.png\">计算电阻．<br>（2）电压表测量R两端电压U，电流表测量R与电压表的总电流I，总电流大于R中的电流．根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/1.png\">，测量值会偏小．<br><em>解答：</em>解：（1）电压表使用的0～$3\\,\\mathrm{V}$量程，每一个大格代表$1\\,\\mathrm{V}$，每一个小格代表$0.1\\,\\mathrm{V}$，电压为$1.6\\,\\mathrm{V}$．<br>电流表使用的0～$0.6\\,\\mathrm{A}$量程，每一个大格代表$0.2\\,\\mathrm{A}$，每一个小格代表$0.02\\,\\mathrm{A}$，电流为$0.5\\,\\mathrm{A}$，<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/3.png\">$=3.2\\,\\mathrm{\\Omega }$．<br>（2）电压表测量R的实际电压U，电流表测量R与电压表的总电流I，总电流大于R的实际电流，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/4.png\">可知，测量值比真实值偏小．<br>故答案为：（1）1.6，0.5，3.2；<br>（2）小于，电流表实际测量的是通过待测电阻和电压表的总电流，即电流偏大，而电压是准确的，由R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/5.png\">可知，电阻的测量值小于真实值．<br><em>点评：</em>伏安法测电阻的实验有两种接法：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/images6.png\"><br>考虑电流表和电压表内阻时，<br>甲图：电压表测电流表和R的总电压，测量值偏大，电流表测R的实际电流，测量值偏大．<br>乙图：电压表测R的实际电压，电流表测R与电压表的总电流，测量的电流值偏大，测量值偏小．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "用电压表和电流表可以测未知导体R的电阻值（即伏安法测电阻），图a为一种测量方案的原理图．\n[图]\n（1）某次实验时电压表和电流表的读数如图b所示，电压表的读数为______V，电流表的读数为______A，则电阻的测量值R=______$\\Omega$；\n（2）考虑到电压表的电阻对电路的影响，必然会给测量结果带来误差，那么用这种方案测量出来的电阻值______（选填“大于”、“小于”或“等于”）电阻的真实值，其原因是：______．",
+  "answerText": "分析：（1）电压表和电流表的读数：首先确定使用的量程，然后确定每一个大格和每一个小格代表的示数．\n知道电压和电流，根据R=[图]计算电阻．\n（2）电压表测量R两端电压U，电流表测量R与电压表的总电流I，总电流大于R中的电流．根据R=[图]，测量值会偏小．\n解答：解：（1）电压表使用的0～$3\\,\\mathrm{V}$量程，每一个大格代表$1\\,\\mathrm{V}$，每一个小格代表$0.1\\,\\mathrm{V}$，电压为$1.6\\,\\mathrm{V}$．\n电流表使用的0～$0.6\\,\\mathrm{A}$量程，每一个大格代表$0.2\\,\\mathrm{A}$，每一个小格代表$0.02\\,\\mathrm{A}$，电流为$0.5\\,\\mathrm{A}$，\nR=[图]$=$[图]$=3.2\\,\\mathrm{\\Omega }$．\n（2）电压表测量R的实际电压U，电流表测量R与电压表的总电流I，总电流大于R的实际电流，根据R=[图]可知，测量值比真实值偏小．\n故答案为：（1）1.6，0.5，3.2；\n（2）小于，电流表实际测量的是通过待测电阻和电压表的总电流，即电流偏大，而电压是准确的，由R=[图]可知，电阻的测量值小于真实值．\n点评：伏安法测电阻的实验有两种接法：\n[图]\n考虑电流表和电压表内阻时，\n甲图：电压表测电流表和R的总电压，测量值偏大，电流表测R的实际电流，测量值偏大．\n乙图：电压表测R的实际电压，电流表测R与电压表的总电流，测量的电流值偏大，测量值偏小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_ST/images0.png",
+      "local": "images/83/83b9c0fb706c1b2e1a476c251c7c755d9073093b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/0.png",
+      "local": "images/55/551d6d2b32bcda8ac6ab51c43987cc2e32a1cfad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/1.png",
+      "local": "images/ad/ad03fb830c6540ce135008fdb0d95ddc3d0459e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/2.png",
+      "local": "images/fc/fcc663284b8c0565ee991e438b20ec7755d1cd33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/3.png",
+      "local": "images/c3/c343c976d8130ad2ffe11ea2629171bc77c306f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/4.png",
+      "local": "images/31/31d62cb3c10fbd0822ec83bf3acb9ee6688e032d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/5.png",
+      "local": "images/26/26999f21adc2ab56c856f74ed8641ad7b18c41da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783019_DA/images6.png",
+      "local": "images/d6/d647d7c97017902136279158d49f562f1474656b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a4769bc9448f6339c007c7e5aa563afe",
+  "textHash": "678b5666260f004e7e43",
+  "crawledAt": "2026-12-12T08:54:44.219Z"
+}

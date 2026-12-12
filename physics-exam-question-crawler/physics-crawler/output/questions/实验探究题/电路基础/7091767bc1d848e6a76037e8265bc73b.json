@@ -1,0 +1,49 @@
+{
+  "id": "7091767bc1d848e6a76037e8265bc73b",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>【$2016\\cdot$南宁卷】某校科技小组设计了如图甲所示的而汽车转向灯电路模型原理图，接通相应指示灯后，该指示灯会亮（正常发光）、暗（微弱发光）交替闪烁。电路中电源电压$12\\,\\mathrm{V}$不变，指示灯的规格均为“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”，R0为定值电阻，左转或右转指示灯单独闪烁时，电压表两端实际电压随时间的变化规律如图乙所示。设指示灯的电阻不变，电磁铁线圈及衔铁的电阻值不计。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_ST/SYS201712301318556838318447_ST.001.png\" width=\"576\" height=\"197\"></p><p>（1）指示灯的电阻；</p><p>（2）转向开关S与触点“3”和“4”接通时，指示灯正常发光状态下通过衔铁的电流；</p><p>（3）转向开关S与触点“2”和“3”接通时，指示灯微弱发光状态下的实际电功率；</p><p>（4）转向开关S与触点“4”和“5”接通时，指示灯交替闪烁工作$1\\,\\mathrm{min}$消耗的电能。</p>",
+  "options": [],
+  "answer": "（1）$24\\,\\mathrm{\\Omega }$；（2）$1\\,\\mathrm{A}$；（3）0．$24\\,\\mathrm{W}$；（4）244．$8\\,\\mathrm{J}$",
+  "analysis": "【解析】（1）由题意得$P_{\\text{额}}=6\\,\\mathrm{W}$，$U_{\\text{额}}=12\\,\\mathrm{V}$</p><p>因为$P_{\\text{额}}=$ $U_{\\text{额}}I$额，所以<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.001.png\" width=\"115\" height=\"49\">； 则<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.002.png\" width=\"165\" height=\"49\"></p><p>（2）由题意（图乙）可知在两指示灯L1和L2正常发光的的状态下，R0被短路，电路中只有L1和L2并联，所以电路总电阻$R=0$．$5\\times R$灯$=12\\,\\mathrm{\\Omega }$ ，则通过衔铁的电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.003.png\" width=\"123\" height=\"41\">；</p><p>（3）转向开关S与触点“2”和“3”接通时，指示灯微弱发光状态下，指示灯L1与R0串联，此时由图乙可得电压表示数$U1=9$．$6\\,\\mathrm{V}$，则电路中电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.004.png\" width=\"216\" height=\"47\"></p><p>此时L1的实际电功率为P=（U-U1）$I1=2$．$4\\,\\mathrm{V}\\times 0$．$1\\,\\mathrm{A}=0$．$24\\,\\mathrm{W}$</p><p>（4）由乙图可知，指示灯闪烁的周期为0．$3\\,\\mathrm{s}$，其中0．$2\\,\\mathrm{s}$为正常发光，0．$1\\,\\mathrm{s}$为微弱发光。</p><p>在一个周期内：正常发光0．$2\\,\\mathrm{s}$消耗的电能为$W1=0$．$2P_{\\text{额}}=0$．$2\\times 6\\,\\mathrm{J}=1$．$2\\,\\mathrm{J}$</p><p>微弱发光0．$1\\,\\mathrm{s}$消耗的电能为$W2=0$．$1P=0$．$1\\times 0$．$24\\,\\mathrm{J}=0$．$024\\,\\mathrm{J}$</p><p>所以一个周期内消耗的总电能为W周$=$ W1+ $W2=1$．$224\\,\\mathrm{J}$</p><p>所以$1\\,\\mathrm{min}$内总消耗的电能为$W_{\\text{总}}=200\\,\\mathrm{W}$周$=244$．$8\\,\\mathrm{J}$ ．</p>",
+  "answerIsImage": false,
+  "stemText": "【$2016\\cdot$南宁卷】某校科技小组设计了如图甲所示的而汽车转向灯电路模型原理图，接通相应指示灯后，该指示灯会亮（正常发光）、暗（微弱发光）交替闪烁。电路中电源电压$12\\,\\mathrm{V}$不变，指示灯的规格均为“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”，R0为定值电阻，左转或右转指示灯单独闪烁时，电压表两端实际电压随时间的变化规律如图乙所示。设指示灯的电阻不变，电磁铁线圈及衔铁的电阻值不计。求：\n[图]\n（1）指示灯的电阻；\n（2）转向开关S与触点“3”和“4”接通时，指示灯正常发光状态下通过衔铁的电流；\n（3）转向开关S与触点“2”和“3”接通时，指示灯微弱发光状态下的实际电功率；\n（4）转向开关S与触点“4”和“5”接通时，指示灯交替闪烁工作$1\\,\\mathrm{min}$消耗的电能。",
+  "answerText": "（1）$24\\,\\mathrm{\\Omega }$；（2）$1\\,\\mathrm{A}$；（3）0．$24\\,\\mathrm{W}$；（4）244．$8\\,\\mathrm{J}$ 【解析】（1）由题意得$P_{\\text{额}}=6\\,\\mathrm{W}$，$U_{\\text{额}}=12\\,\\mathrm{V}$\n因为$P_{\\text{额}}=$ $U_{\\text{额}}I$额，所以[图]； 则[图]\n（2）由题意（图乙）可知在两指示灯L1和L2正常发光的的状态下，R0被短路，电路中只有L1和L2并联，所以电路总电阻$R=0$．$5\\times R$灯$=12\\,\\mathrm{\\Omega }$ ，则通过衔铁的电流[图]；\n（3）转向开关S与触点“2”和“3”接通时，指示灯微弱发光状态下，指示灯L1与R0串联，此时由图乙可得电压表示数$U1=9$．$6\\,\\mathrm{V}$，则电路中电流[图]\n此时L1的实际电功率为P=（U-U1）$I1=2$．$4\\,\\mathrm{V}\\times 0$．$1\\,\\mathrm{A}=0$．$24\\,\\mathrm{W}$\n（4）由乙图可知，指示灯闪烁的周期为0．$3\\,\\mathrm{s}$，其中0．$2\\,\\mathrm{s}$为正常发光，0．$1\\,\\mathrm{s}$为微弱发光。\n在一个周期内：正常发光0．$2\\,\\mathrm{s}$消耗的电能为$W1=0$．$2P_{\\text{额}}=0$．$2\\times 6\\,\\mathrm{J}=1$．$2\\,\\mathrm{J}$\n微弱发光0．$1\\,\\mathrm{s}$消耗的电能为$W2=0$．$1P=0$．$1\\times 0$．$24\\,\\mathrm{J}=0$．$024\\,\\mathrm{J}$\n所以一个周期内消耗的总电能为W周$=$ W1+ $W2=1$．$224\\,\\mathrm{J}$\n所以$1\\,\\mathrm{min}$内总消耗的电能为$W_{\\text{总}}=200\\,\\mathrm{W}$周$=244$．$8\\,\\mathrm{J}$ ．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_ST/SYS201712301318556838318447_ST.001.png",
+      "local": "images/fc/fc73296d5121b8d46dce40ddb3a68b63ad728ada.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.001.png",
+      "local": "images/16/167a49775ac83c03ef3500694caa57f4f467fadd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.002.png",
+      "local": "images/ac/ac6e3b79d6667ebeada659d502a2d77189378f5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.003.png",
+      "local": "images/1c/1c47e579cfe5936f469bff55fa0d030a222c0878.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/2118e2df/SYS201712301318556838318447_DA/SYS201712301318556838318447_DA.004.png",
+      "local": "images/38/3842780791b7cfdf194ca162e743f95cd4be2dae.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7091767bc1d848e6a76037e8265bc73b",
+  "textHash": "b2daa72ee97c97213db4",
+  "crawledAt": "2026-12-12T09:35:40.785Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "0164cfeae9c0160591626bca67fbbdaa",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第14章 欧姆定律》2010年提高测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$，则合上开关S后，A示数为<u> </u>A，$\\mathrm{V_{1}}$的示数为<u> </u>V，$\\mathrm{V_{2}}$的示数为<u> </u>V．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175747617856217/SYS201311041757476178562007_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>先由欧姆定律求出电路中的电流，即电流表的读数，由$U_{1}=IR_{1}$计算出$\\mathrm{R_{1}}$两端的电压，由$U_{2}=IR_{2}$计算出$\\mathrm{R_{2}}$两端的电压，分别为两个电压表的读数．<br><em>解答：</em>解：电路中的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175747617856217/SYS201311041757476178562007_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175747617856217/SYS201311041757476178562007_DA/1.png\">$=0.4\\,\\mathrm{A}$，$\\mathrm{R_{1}}$两端的电压$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，<br>$\\mathrm{R_{2}}$两端的电压$U_{2}=IR_{2}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．<br>故本题答案为：0.4；2；4．<br><em>点评：</em>本题考查了串联电路的电阻特点和由欧姆定律计算电流和电压．串联电路中各电阻之和等于总电阻．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$，则合上开关S后，A示数为 A，$\\mathrm{V_{1}}$的示数为 V，$\\mathrm{V_{2}}$的示数为 V．\n[图]",
+  "answerText": "分析：先由欧姆定律求出电路中的电流，即电流表的读数，由$U_{1}=IR_{1}$计算出$\\mathrm{R_{1}}$两端的电压，由$U_{2}=IR_{2}$计算出$\\mathrm{R_{2}}$两端的电压，分别为两个电压表的读数．\n解答：解：电路中的电流I=[图]$=$[图]$=0.4\\,\\mathrm{A}$，$\\mathrm{R_{1}}$两端的电压$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，\n$\\mathrm{R_{2}}$两端的电压$U_{2}=IR_{2}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．\n故本题答案为：0.4；2；4．\n点评：本题考查了串联电路的电阻特点和由欧姆定律计算电流和电压．串联电路中各电阻之和等于总电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175747617856217/SYS201311041757476178562007_ST/images0.png",
+      "local": "images/4f/4f2f647bf068ae1965a7ee35df35f68f4ffee306.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175747617856217/SYS201311041757476178562007_DA/0.png",
+      "local": "images/44/44236b93bba8913be3cf9b360e7a779210cf5ab2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175747617856217/SYS201311041757476178562007_DA/1.png",
+      "local": "images/dd/dd95e6a6bd4da8bc69e4332ff2ea600e5b896cc8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0164cfeae9c0160591626bca67fbbdaa",
+  "textHash": "209c20e914af9d94c37d",
+  "crawledAt": "2026-12-12T09:26:49.029Z"
+}

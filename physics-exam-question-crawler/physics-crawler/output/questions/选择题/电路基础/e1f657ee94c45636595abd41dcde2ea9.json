@@ -1,0 +1,73 @@
+{
+  "id": "e1f657ee94c45636595abd41dcde2ea9",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压恒为$6\\,\\mathrm{V}$，电流表的量程为“0~$0.6\\,\\mathrm{A}$”，电压表量程“0~$3\\,\\mathrm{V}$”，滑动变阻器的规格为“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，灯泡L标有“$3\\,\\mathrm{V}$ $0.9\\,\\mathrm{W}$”字样（忽略灯丝电阻变化）。在实验中为了保证所有元件的安全，下列判断不正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_ST/SYS202007220644436271758363_ST.001.png\" width=\"244\" height=\"123\"></p><p>A.该电路中，变阻器R接入电路的阻值变化范围为0~$20\\,\\mathrm{\\Omega }$</p><p>B.该电路消耗的总功率的变化范围为1.2~$3.6\\,\\mathrm{W}$</p><p>C.该电路中，电流表示数的变化范围为0.2~$0.6\\,\\mathrm{A}$</p><p>D.该电路中，电灯消耗功率的变化范围为0.4~$0.9\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "ABC",
+  "analysis": "【解析】</p><p>由电路图可知，滑动变阻器R与灯泡L串联，电压表测灯泡L两端电压，电流表测电路电流。</p><p>(1)由$P=UI$可得，灯泡正常发光时的电流</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.001.png\" width=\"176\" height=\"48\"></p><p>因串联电路各处的电流相等，且电流表的量程为“0~$0.6\\,\\mathrm{A}$”， 滑动变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，所以电流表的最大示数为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.002.png\" width=\"69\" height=\"25\" class=\"math-img\"></p><p>此时滑动变阻器接入电路中的电阻最小，灯泡消耗的电功率最大，电路消耗的总功率最大，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.003.png\" width=\"44\" height=\"42\">可得灯泡的电阻和电路总电阻分别为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.004.png\" width=\"161\" height=\"48\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.005.png\" width=\"145\" height=\"47\"></p><p>因串联电路中总电阻等于分电阻之和，所以，滑动变阻器接入电路的最小阻值</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.006.png\" width=\"211\" height=\"24\"></p><p>滑动变阻器的电阻允许调节范围是$10\\,\\mathrm{\\Omega }$~$20\\,\\mathrm{\\Omega }$，故A错误，符合题意；</p><p>该电路的最大功率</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.007.png\" width=\"197\" height=\"25\"></p><p>(2)当滑动变阻器接入电路中的电阻最大时，电流表的示数最小，电路消耗的功率和灯泡消耗的功率最小，此时电路中的电流</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.008.png\" width=\"219\" height=\"45\"></p><p>所以电流表示数的变化范围是0.2~$0.3\\,\\mathrm{A}$，故C错误，符合题意；</p><p>灯泡消耗的最小功率</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.009.png\" width=\"227\" height=\"31\"></p><p>所以电灯消耗功率的变化范围为0.4~$0.9\\,\\mathrm{W}$，故D正确，不符合题意；</p><p>电路消耗的最小功率</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.010.png\" width=\"196\" height=\"25\"></p><p>所以该电路消耗的总功率的变化范围为1.2~$1.8\\,\\mathrm{W}$，故B错误，符合题意。</p><p>故选ABC。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压恒为$6\\,\\mathrm{V}$，电流表的量程为“0~$0.6\\,\\mathrm{A}$”，电压表量程“0~$3\\,\\mathrm{V}$”，滑动变阻器的规格为“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，灯泡L标有“$3\\,\\mathrm{V}$ $0.9\\,\\mathrm{W}$”字样（忽略灯丝电阻变化）。在实验中为了保证所有元件的安全，下列判断不正确的是（ ）\n[图]\nA.该电路中，变阻器R接入电路的阻值变化范围为0~$20\\,\\mathrm{\\Omega }$\nB.该电路消耗的总功率的变化范围为1.2~$3.6\\,\\mathrm{W}$\nC.该电路中，电流表示数的变化范围为0.2~$0.6\\,\\mathrm{A}$\nD.该电路中，电灯消耗功率的变化范围为0.4~$0.9\\,\\mathrm{W}$",
+  "answerText": "ABC 【解析】\n由电路图可知，滑动变阻器R与灯泡L串联，电压表测灯泡L两端电压，电流表测电路电流。\n(1)由$P=UI$可得，灯泡正常发光时的电流\n[图]\n因串联电路各处的电流相等，且电流表的量程为“0~$0.6\\,\\mathrm{A}$”， 滑动变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，所以电流表的最大示数为\n[图]\n此时滑动变阻器接入电路中的电阻最小，灯泡消耗的电功率最大，电路消耗的总功率最大，由[图]可得灯泡的电阻和电路总电阻分别为\n[图]\n[图]\n因串联电路中总电阻等于分电阻之和，所以，滑动变阻器接入电路的最小阻值\n[图]\n滑动变阻器的电阻允许调节范围是$10\\,\\mathrm{\\Omega }$~$20\\,\\mathrm{\\Omega }$，故A错误，符合题意；\n该电路的最大功率\n[图]\n(2)当滑动变阻器接入电路中的电阻最大时，电流表的示数最小，电路消耗的功率和灯泡消耗的功率最小，此时电路中的电流\n[图]\n所以电流表示数的变化范围是0.2~$0.3\\,\\mathrm{A}$，故C错误，符合题意；\n灯泡消耗的最小功率\n[图]\n所以电灯消耗功率的变化范围为0.4~$0.9\\,\\mathrm{W}$，故D正确，不符合题意；\n电路消耗的最小功率\n[图]\n所以该电路消耗的总功率的变化范围为1.2~$1.8\\,\\mathrm{W}$，故B错误，符合题意。\n故选ABC。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_ST/SYS202007220644436271758363_ST.001.png",
+      "local": "images/b8/b8878cb5cf65c65643a6780259d8b748774e2d7a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.001.png",
+      "local": "images/e7/e79ae3ce10e52706840ec247062e44fafec1c886.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.002.png",
+      "local": "images/f6/f66f2160398351e312a1ec2daf9d96b57c7a024e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.003.png",
+      "local": "images/7b/7b65bff67e426218dfc0e5015a7d7b46c5c51396.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.004.png",
+      "local": "images/c9/c917b5db05b3a6b68990a59ff53aea32584e17d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.005.png",
+      "local": "images/a1/a18f02858e899e153b63c420817324d5d39673ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.006.png",
+      "local": "images/4a/4a7d6583649bd442fae054ddacfd09dde38eb95b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.007.png",
+      "local": "images/84/84dd6b91d3a1d8cb1d1f9070bcab20c0d92c71f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.008.png",
+      "local": "images/7c/7c9e2834c619e8ac8e8793ff657d509293046b35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.009.png",
+      "local": "images/3d/3d5f8634f47262a56dda4e63edcfd9fb140abecc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/c3e26946/SYS202007220644436271758363_DA/SYS202007220644436271758363_DA.010.png",
+      "local": "images/27/27750dc511779eaaab23d0278572c076a143161a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e1f657ee94c45636595abd41dcde2ea9",
+  "textHash": "13a498be38e380c0d5e9",
+  "crawledAt": "2026-12-12T09:04:07.315Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "e8a4ce3bc0093e4f1350cc4a4be78540",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年四川省遂宁中学九年级（下）段考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示的电路中，电源电压$U=4.5\\,\\mathrm{V}$，且保持不变，电阻$R_{1}=5\\,\\mathrm{\\Omega }$，变阻器$\\mathrm{R_{2}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$．该电路中，变阻器接入电路的阻值范围是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_ST/images0.png\"><br>A．$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$<br>B．$O\\Omega$～$20\\,\\mathrm{\\Omega }$<br>C．$2.5\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$<br>D．$0\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当滑动变阻器连入电阻最小，电路中电流最大，由电流表的量程$0-0.6\\,\\mathrm{A}$可知，$I\\leq 0.6\\,\\mathrm{A}$，即：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/0.png\">，求出连入最小电阻；<br>（2）当连入电阻最大，滑动变阻器分压最大，由电压表的量程$0-3\\,\\mathrm{V}$可知，$U_{2}\\leq 3\\,\\mathrm{V}$，求出当$U_{2}=3\\,\\mathrm{V}$时连入的电阻值就是滑动变阻器要连入的最大值：利用串联电路的分压关系<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/1.png\">求出连入最大电阻．<br><em>解答：</em>解：（1）由题知$I\\leq 0.6\\,\\mathrm{A}$，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/2.png\">，<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/3.png\"><br>∴$R_{\\text{小}}=2.5\\,\\mathrm{\\Omega }$；<br>（2）由电压表的量程$0-3\\,\\mathrm{V}$可知，$U_{2}\\leq 3\\,\\mathrm{V}$，<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/4.png\"><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/5.png\"><br>∴$R_{\\text{大}}=10\\,\\mathrm{\\Omega }$；<br>所以滑动变阻器连入电阻范围：$2.5\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }$，<br>故选A．<br><em>点评：</em>熟练利用欧姆定律和串联电路的分压关系是本题关键，利用欧姆定律注意三量同体．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压$U=4.5\\,\\mathrm{V}$，且保持不变，电阻$R_{1}=5\\,\\mathrm{\\Omega }$，变阻器$\\mathrm{R_{2}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$．该电路中，变阻器接入电路的阻值范围是（ ）\n[图]\nA．$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$\nB．$O\\Omega$～$20\\,\\mathrm{\\Omega }$\nC．$2.5\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$\nD．$0\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：（1）当滑动变阻器连入电阻最小，电路中电流最大，由电流表的量程$0-0.6\\,\\mathrm{A}$可知，$I\\leq 0.6\\,\\mathrm{A}$，即：[图]，求出连入最小电阻；\n（2）当连入电阻最大，滑动变阻器分压最大，由电压表的量程$0-3\\,\\mathrm{V}$可知，$U_{2}\\leq 3\\,\\mathrm{V}$，求出当$U_{2}=3\\,\\mathrm{V}$时连入的电阻值就是滑动变阻器要连入的最大值：利用串联电路的分压关系[图]求出连入最大电阻．\n解答：解：（1）由题知$I\\leq 0.6\\,\\mathrm{A}$，[图]，\n[图]\n∴$R_{\\text{小}}=2.5\\,\\mathrm{\\Omega }$；\n（2）由电压表的量程$0-3\\,\\mathrm{V}$可知，$U_{2}\\leq 3\\,\\mathrm{V}$，\n[图]\n[图]\n∴$R_{\\text{大}}=10\\,\\mathrm{\\Omega }$；\n所以滑动变阻器连入电阻范围：$2.5\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }$，\n故选A．\n点评：熟练利用欧姆定律和串联电路的分压关系是本题关键，利用欧姆定律注意三量同体．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_ST/images0.png",
+      "local": "images/3e/3ea3229bc90cca9b4e80cd9932f807cb259d1668.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/0.png",
+      "local": "images/29/29d20bf632bdd9fad85e3221f8d70efeee2c7288.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/1.png",
+      "local": "images/f0/f08a808247c777c76e13b4f65665548e203976d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/2.png",
+      "local": "images/85/85fc5188252be1be6a7f5b49b8b7651b43be2a28.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/3.png",
+      "local": "images/17/17c291c35a63ad6c5996675c5eb004394473fcd4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/4.png",
+      "local": "images/34/34576f5c263794358fe33a79dd92ade6eebe03e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987015_DA/5.png",
+      "local": "images/bb/bb3abeec473afe76275b54d7b23ceb2636d24fa2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e8a4ce3bc0093e4f1350cc4a4be78540",
+  "textHash": "ea509e1651da16e943bf",
+  "crawledAt": "2026-12-12T09:45:44.987Z"
+}

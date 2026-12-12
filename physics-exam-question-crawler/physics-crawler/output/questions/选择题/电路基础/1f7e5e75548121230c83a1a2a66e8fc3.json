@@ -1,0 +1,65 @@
+{
+  "id": "1f7e5e75548121230c83a1a2a66e8fc3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市门头沟区中考一模物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，电源两端电压为$6\\,\\mathrm{V}$且保持不变，当只闭合开关$\\mathrm{S_{1}}$时，电流表的示数为$0.5\\,\\mathrm{A}$；只闭合开关$\\mathrm{S_{2}}$时，电流表的示数为$0.2\\,\\mathrm{A}$；只闭合$\\mathrm{S_{3}}$时，电流表的示数为$0.6\\,\\mathrm{A}$。下列说法正确的是</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_ST.files/image001.png\"></p> <p>A. 只断开开关$\\mathrm{S_{2}}$时，电流表的示数为$1.1\\,\\mathrm{A}$ </p> <p>B. 电阻<i>R</i>$_{1}$＝$8\\,\\mathrm{W}$，<i>R</i>$_{2}$＝$10\\,\\mathrm{W}$</p> <p>C. 只闭合开关$\\mathrm{S_{2}}$时，电阻<i>R</i>$_{3}$消耗的电功率是$0.4\\,\\mathrm{W}$ </p> <p>D. 三个开关都闭合时，电流表的示数为$1.85\\,\\mathrm{A}$， </p>",
+  "options": [],
+  "answer": "ACD",
+  "analysis": "【解析】</p> <p>试题分析：（1）当只闭合开关$\\mathrm{S_{1}}$时，电路为$\\mathrm{R_{1}}$的简单电路，</p> <p>所以<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image001.png\">；</p> <p>（2）当只闭合$\\mathrm{S_{3}}$时，电路为$\\mathrm{R_{3}}$的简单电路，</p> <p>所以<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image002.png\">；</p> <p>（3）当只闭合开关$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，</p> <p>电路中的总电阻为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image003.png\">，</p> <p>所以<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image004.png\">，B错误</p> <p>此时电阻$\\mathrm{R_{3}}$消耗的电功率<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image005.png\">，C正确；</p> <p>（4）只断开开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联，</p> <p>因此时$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$两端的电压仍为$6\\,\\mathrm{V}$，</p> <p>所以此时电流表的示数为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image006.png\">，A正确；</p> <p>（5）三个开关都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$并联，</p> <p>因此时$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$两端的电压仍为$6\\,\\mathrm{V}$，</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image007.png\"></p> <p>所以此时电流表的示数为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image008.png\">，D正确。</p> <p>故选ACD．</p> <p>考点：电功率的计算；欧姆定律的应用．</p> <p>点评：本题考查了串联电路和并联电路的特点，以及欧姆定律、电功率公式的灵活应用；关键是电路图中开关的闭合、断开时三电阻状态的辨别．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源两端电压为$6\\,\\mathrm{V}$且保持不变，当只闭合开关$\\mathrm{S_{1}}$时，电流表的示数为$0.5\\,\\mathrm{A}$；只闭合开关$\\mathrm{S_{2}}$时，电流表的示数为$0.2\\,\\mathrm{A}$；只闭合$\\mathrm{S_{3}}$时，电流表的示数为$0.6\\,\\mathrm{A}$。下列说法正确的是\n [图]\n A. 只断开开关$\\mathrm{S_{2}}$时，电流表的示数为$1.1\\,\\mathrm{A}$ \n B. 电阻R$_{1}$＝$8\\,\\mathrm{W}$，R$_{2}$＝$10\\,\\mathrm{W}$\n C. 只闭合开关$\\mathrm{S_{2}}$时，电阻R$_{3}$消耗的电功率是$0.4\\,\\mathrm{W}$ \n D. 三个开关都闭合时，电流表的示数为$1.85\\,\\mathrm{A}$，",
+  "answerText": "ACD 【解析】\n 试题分析：（1）当只闭合开关$\\mathrm{S_{1}}$时，电路为$\\mathrm{R_{1}}$的简单电路，\n 所以[图]；\n （2）当只闭合$\\mathrm{S_{3}}$时，电路为$\\mathrm{R_{3}}$的简单电路，\n 所以[图]；\n （3）当只闭合开关$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，\n 电路中的总电阻为[图]，\n 所以[图]，B错误\n 此时电阻$\\mathrm{R_{3}}$消耗的电功率[图]，C正确；\n （4）只断开开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联，\n 因此时$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$两端的电压仍为$6\\,\\mathrm{V}$，\n 所以此时电流表的示数为[图]，A正确；\n （5）三个开关都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$并联，\n 因此时$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$两端的电压仍为$6\\,\\mathrm{V}$，\n [图]\n 所以此时电流表的示数为[图]，D正确。\n 故选ACD．\n 考点：电功率的计算；欧姆定律的应用．\n 点评：本题考查了串联电路和并联电路的特点，以及欧姆定律、电功率公式的灵活应用；关键是电路图中开关的闭合、断开时三电阻状态的辨别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_ST.files/image001.png",
+      "local": "images/0e/0e08d696d3a65cb3cafe95888c8f244c5201dea9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image001.png",
+      "local": "images/0f/0fc423a6228fed761c502f07cf0493aca8c6eb1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image002.png",
+      "local": "images/31/319a20348658b8caeef521b88b091296143d36d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image003.png",
+      "local": "images/bb/bb9186da992ad41758af598b686ca486801da18c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image004.png",
+      "local": "images/80/80258bca0c665934e219913318ac60192e11c8cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image005.png",
+      "local": "images/9e/9e822dca1f7de8e21c05bf6ef42a7f9f18f8d7b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image006.png",
+      "local": "images/d7/d70b54400b9bf07f9dbcc3e567c39224e01b8ac5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image007.png",
+      "local": "images/7e/7e7223205f95ccb003fbec51dbb42c4e0fd3707d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060509290133303054/SYS201306050929315830876280_DA.files/image008.png",
+      "local": "images/b7/b7b0cbac18b0e7d2457aff252c9f4eecc7babe5e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1f7e5e75548121230c83a1a2a66e8fc3",
+  "textHash": "d485244923190dbe6011",
+  "crawledAt": "2026-12-12T09:30:07.268Z"
+}

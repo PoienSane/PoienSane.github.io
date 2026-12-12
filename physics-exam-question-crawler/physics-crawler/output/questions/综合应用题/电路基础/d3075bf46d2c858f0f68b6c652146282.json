@@ -1,0 +1,33 @@
+{
+  "id": "d3075bf46d2c858f0f68b6c652146282",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/113/2815ebf4.png\">如图所示，电源电压不变，$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，小灯泡L的电阻$R_{L}=10\\,\\mathrm{\\Omega }$，小灯泡的额定电压为$3.8\\,\\mathrm{V}$．求：<br>（1）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$两端的电压为$2\\,\\mathrm{V}$，通过$\\mathrm{R_{2}}$的电流多大？<br>（2）电源电压是多少？<br>（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，小灯泡是否正常发光？此时通过小灯泡的电流是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）（2）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，根据欧姆定律求出通过$\\mathrm{R_{2}}$的电流，根据串联电路的电流、电阻特点和欧姆定律求出电源的电压；<br>（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，根据并联电路的电压特点可知灯泡两端的电压，然后与灯泡的额定电压相比较判断是否正常发光，再根据欧姆定律求出通过灯泡的电流．</p><p><em>解答：</em>解：（1）（2）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，<br>根据欧姆定律可得，通过$\\mathrm{R_{2}}$的电流：<br>$I_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.1\\,\\mathrm{A}$，<br>∵串联电路中各处的电流相等，且总电阻等于各分电阻之和，<br>∴电源的电压：<br>$U=I$（$R_{1}+R_{2}$）$=I_{2}$（$R_{1}+R_{2}$）$=0.1\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=3\\,\\mathrm{V}$；<br>（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，<br>∵并联电路中各支路两端的电压相等，<br>∴此时灯泡两端的电压为$3\\,\\mathrm{V}$＜$3.8\\,\\mathrm{V}$，则灯泡不能正常发光，<br>此时通过灯泡的电流：<br>$I_{L}=$<table><tbody><tr><td>U</td></tr><tr><td>RL</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$．<br>答：（1）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$两端的电压为$2\\,\\mathrm{V}$，通过$\\mathrm{R_{2}}$的电流为$0.1\\,\\mathrm{A}$；<br>（2）电源电压是$3\\,\\mathrm{V}$；<br>（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，小灯泡不能正常发光，此时通过小灯泡的电流是$0.3\\,\\mathrm{A}$．</p><p><em>点评：</em>本题考查了串联电路和并联电路的特点以及欧姆定律的应用，关键是开关闭合、断开时电路串并联的辨别．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压不变，$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，小灯泡L的电阻$R_{L}=10\\,\\mathrm{\\Omega }$，小灯泡的额定电压为$3.8\\,\\mathrm{V}$．求：\n（1）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$两端的电压为$2\\,\\mathrm{V}$，通过$\\mathrm{R_{2}}$的电流多大？\n（2）电源电压是多少？\n（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，小灯泡是否正常发光？此时通过小灯泡的电流是多大？",
+  "answerText": "分析：（1）（2）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，根据欧姆定律求出通过$\\mathrm{R_{2}}$的电流，根据串联电路的电流、电阻特点和欧姆定律求出电源的电压；\n（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，根据并联电路的电压特点可知灯泡两端的电压，然后与灯泡的额定电压相比较判断是否正常发光，再根据欧姆定律求出通过灯泡的电流．\n解答：解：（1）（2）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，\n根据欧姆定律可得，通过$\\mathrm{R_{2}}$的电流：\n$I_{2}=$U2 | \nR2 | \n$=$$2\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=0.1\\,\\mathrm{A}$，\n∵串联电路中各处的电流相等，且总电阻等于各分电阻之和，\n∴电源的电压：\n$U=I$（$R_{1}+R_{2}$）$=I_{2}$（$R_{1}+R_{2}$）$=0.1\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=3\\,\\mathrm{V}$；\n（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，\n∵并联电路中各支路两端的电压相等，\n∴此时灯泡两端的电压为$3\\,\\mathrm{V}$＜$3.8\\,\\mathrm{V}$，则灯泡不能正常发光，\n此时通过灯泡的电流：\n$I_{L}=$U | \nRL | \n$=$$3\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$．\n答：（1）当S闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$两端的电压为$2\\,\\mathrm{V}$，通过$\\mathrm{R_{2}}$的电流为$0.1\\,\\mathrm{A}$；\n（2）电源电压是$3\\,\\mathrm{V}$；\n（3）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，小灯泡不能正常发光，此时通过小灯泡的电流是$0.3\\,\\mathrm{A}$．\n点评：本题考查了串联电路和并联电路的特点以及欧姆定律的应用，关键是开关闭合、断开时电路串并联的辨别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/113/2815ebf4.png",
+      "local": "images/3e/3e904c28ed24d5fb31a210773f923ea55a943d53.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 56,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d3075bf46d2c858f0f68b6c652146282",
+  "textHash": "101fedb456f0be8b52f2",
+  "crawledAt": "2026-12-12T09:48:48.824Z"
+}

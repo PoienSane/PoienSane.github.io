@@ -1,0 +1,45 @@
+{
+  "id": "38d70d0286126aa3b7ac94a912151265",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年湖南省衡阳市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有一带高低档的电加热器，其工作电路可简化如图所示，其中$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=5\\,\\mathrm{\\Omega }$，闭合开关后，通过$\\mathrm{R_{1}}$的电流为$2\\,\\mathrm{A}$，求：<br>（1）$\\mathrm{R_{1}}$两端的电压．<br>（2）$\\mathrm{R_{2}}$消耗的电功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道电阻$\\mathrm{R_{1}}$的阻值和通过电阻$\\mathrm{R_{1}}$的电流，可利用公式$U=IR$计算出电阻$\\mathrm{R_{1}}$两端的电压．<br>（2）从图可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，可利用并联电路电压的特点判断出电阻$\\mathrm{R_{2}}$两端的电压，而电热器为纯电阻，又知道电阻$\\mathrm{R_{2}}$的阻值，可利用公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_DA/0.png\">计算出电阻$\\mathrm{R_{2}}$消耗的电功率．<br><em>解答：</em>解：<br>（1）∵$R_{1}=10\\,\\mathrm{\\Omega }$，$I_{1}=2\\,\\mathrm{A}$，<br>∴电阻$\\mathrm{R_{1}}$两端的电压为：$U_{1}=I_{1}R_{1}=2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=20\\,\\mathrm{V}$．<br>（2）∵电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，<br>∴电阻$\\mathrm{R_{2}}$两端的电压为：$U_{2}=U_{1}=20\\,\\mathrm{V}$，<br>而电热器为纯电阻，<br>∴电阻$\\mathrm{R_{2}}$消耗的电功率为：$P_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_DA/2.png\">$=80\\,\\mathrm{W}$．<br>答：（1）$\\mathrm{R_{1}}$两端的电压为$20\\,\\mathrm{V}$．<br>（2）$\\mathrm{R_{2}}$消耗的电功率为$80\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了欧姆定律的应用和电功率的计算，关键是公式及其变形的灵活运用，还要知道并联电路中电压的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一带高低档的电加热器，其工作电路可简化如图所示，其中$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=5\\,\\mathrm{\\Omega }$，闭合开关后，通过$\\mathrm{R_{1}}$的电流为$2\\,\\mathrm{A}$，求：\n（1）$\\mathrm{R_{1}}$两端的电压．\n（2）$\\mathrm{R_{2}}$消耗的电功率．\n[图]",
+  "answerText": "分析：（1）知道电阻$\\mathrm{R_{1}}$的阻值和通过电阻$\\mathrm{R_{1}}$的电流，可利用公式$U=IR$计算出电阻$\\mathrm{R_{1}}$两端的电压．\n（2）从图可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，可利用并联电路电压的特点判断出电阻$\\mathrm{R_{2}}$两端的电压，而电热器为纯电阻，又知道电阻$\\mathrm{R_{2}}$的阻值，可利用公式P=[图]计算出电阻$\\mathrm{R_{2}}$消耗的电功率．\n解答：解：\n（1）∵$R_{1}=10\\,\\mathrm{\\Omega }$，$I_{1}=2\\,\\mathrm{A}$，\n∴电阻$\\mathrm{R_{1}}$两端的电压为：$U_{1}=I_{1}R_{1}=2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=20\\,\\mathrm{V}$．\n（2）∵电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，\n∴电阻$\\mathrm{R_{2}}$两端的电压为：$U_{2}=U_{1}=20\\,\\mathrm{V}$，\n而电热器为纯电阻，\n∴电阻$\\mathrm{R_{2}}$消耗的电功率为：$P_{2}=$[图]$=$[图]$=80\\,\\mathrm{W}$．\n答：（1）$\\mathrm{R_{1}}$两端的电压为$20\\,\\mathrm{V}$．\n（2）$\\mathrm{R_{2}}$消耗的电功率为$80\\,\\mathrm{W}$．\n点评：本题考查了欧姆定律的应用和电功率的计算，关键是公式及其变形的灵活运用，还要知道并联电路中电压的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_ST/images0.png",
+      "local": "images/92/92b464abd146870e430417b6eb67895c655df646.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_DA/0.png",
+      "local": "images/2a/2ad4e2054d9b553b74fc47ccfa5d03c2d83a27f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_DA/1.png",
+      "local": "images/49/49d74b46db49308791998ac60369bec1329ea65a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860029_DA/2.png",
+      "local": "images/f1/f1833005b3f7e35d2dd9c6633551f5971948aabe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_38d70d0286126aa3b7ac94a912151265",
+  "textHash": "75c11c9670473cb7dcc7",
+  "crawledAt": "2026-12-12T09:06:27.294Z"
+}

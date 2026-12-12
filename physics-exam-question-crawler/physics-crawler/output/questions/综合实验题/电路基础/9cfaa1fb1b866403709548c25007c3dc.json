@@ -1,0 +1,53 @@
+{
+  "id": "9cfaa1fb1b866403709548c25007c3dc",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明同学利用如图甲所示的电路来测量一个未知电阻的大小(电源电压$3\\,\\mathrm{V}$,滑动变阻器标有“$20\\,\\mathrm{\\Omega },1\\,\\mathrm{A}$”字样). </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_ST/SYS201807171610141638699811_ST.001.png\" width=\"367\" height=\"155\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_ST/SYS201807171610141638699811_ST.002.png\" width=\"152\" height=\"143\"></p><p> (1)如图甲所示,闭合开关后,发现电流表有示数,电压表示数为零,则电路故障可能是__________. </p><p>(2)断开开关,排除故障后再闭合开关,当滑动变阻器的滑片向左移动到某一位置时,电压表的示数为$1.2\\,\\mathrm{V}$,电流表的示数如图乙所示,则图甲中未知电阻的阻值大小为 _______$\\Omega$. </p><p>(3)小明同学又设计了如图丙所示的电路,同样可以测量未知电阻Rx的大小,其中R0是已知阻值的定值电阻,请在空格内把实验步骤补充完整: </p><p>①闭合S、S1 ,用电压表测出电源的电压记为U； </p><p>②______________ ,再用电压表测出待测电阻Rx两端的电压记为U1；</p><p>(4)请用测量值U、U1和已知阻值的电阻R0的符号写出待测电阻Rx的表达式:$Rx=$______________.</p>",
+  "options": [],
+  "answer": "未知电阻Rx短路 4 断开S1 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.001.png\" width=\"49\" height=\"45\">",
+  "analysis": "【解析】伏安法测未知电阻阻值实验中，闭合开关后,发现电流表有示数,说明电路是通路状态，电压表示数为零,说明电压表并联部分出现短路，当电压表示数为$1.2\\,\\mathrm{V}$时，图中电流表示数为$0.3\\,\\mathrm{A}$，则未知电阻 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.002.png\" width=\"132\" height=\"41\">； 丙图中，闭合S、S1 ,用电压表测出电源的电压记为U；断开S1，再用电压表测出待测电阻Rx两端的电压记为U1；则R0两端电压为U-U1；</p><p>由串联电路电流相等得<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.003.png\" width=\"85\" height=\"45\">；解得 $Rx=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.004.png\" width=\"49\" height=\"45\">。</p>",
+  "answerIsImage": false,
+  "stemText": "小明同学利用如图甲所示的电路来测量一个未知电阻的大小(电源电压$3\\,\\mathrm{V}$,滑动变阻器标有“$20\\,\\mathrm{\\Omega },1\\,\\mathrm{A}$”字样). \n[图][图]\n (1)如图甲所示,闭合开关后,发现电流表有示数,电压表示数为零,则电路故障可能是__________. \n(2)断开开关,排除故障后再闭合开关,当滑动变阻器的滑片向左移动到某一位置时,电压表的示数为$1.2\\,\\mathrm{V}$,电流表的示数如图乙所示,则图甲中未知电阻的阻值大小为 _______$\\Omega$. \n(3)小明同学又设计了如图丙所示的电路,同样可以测量未知电阻Rx的大小,其中R0是已知阻值的定值电阻,请在空格内把实验步骤补充完整: \n①闭合S、S1 ,用电压表测出电源的电压记为U； \n②______________ ,再用电压表测出待测电阻Rx两端的电压记为U1；\n(4)请用测量值U、U1和已知阻值的电阻R0的符号写出待测电阻Rx的表达式:$Rx=$______________.",
+  "answerText": "未知电阻Rx短路 4 断开S1 [图] 【解析】伏安法测未知电阻阻值实验中，闭合开关后,发现电流表有示数,说明电路是通路状态，电压表示数为零,说明电压表并联部分出现短路，当电压表示数为$1.2\\,\\mathrm{V}$时，图中电流表示数为$0.3\\,\\mathrm{A}$，则未知电阻 [图]； 丙图中，闭合S、S1 ,用电压表测出电源的电压记为U；断开S1，再用电压表测出待测电阻Rx两端的电压记为U1；则R0两端电压为U-U1；\n由串联电路电流相等得[图]；解得 $Rx=$ [图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_ST/SYS201807171610141638699811_ST.001.png",
+      "local": "images/87/87333df57af336aa01241374a47e9b85241f6db7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_ST/SYS201807171610141638699811_ST.002.png",
+      "local": "images/9a/9a7ff8c10dc1106f8a6040fe047432852bdfeb32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.001.png",
+      "local": "images/1a/1afb03c49c7845b08b8a873e88c33b9c1a71adad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.002.png",
+      "local": "images/c0/c01b62accc70775494092e05cd48efa1064d9da2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.003.png",
+      "local": "images/de/de23a2aeb183e7b8e1417a0289d33de8f7cee258.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610141638699811_DA/SYS201807171610141638699811_DA.004.png",
+      "local": "images/e6/e6509d1b41013dc8ae4e5a5f63ae4e5684eac781.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9cfaa1fb1b866403709548c25007c3dc",
+  "textHash": "c7625aba0ee49ba575ae",
+  "crawledAt": "2026-12-12T09:19:43.228Z"
+}

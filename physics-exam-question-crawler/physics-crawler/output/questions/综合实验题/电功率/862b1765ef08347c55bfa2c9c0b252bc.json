@@ -1,0 +1,49 @@
+{
+  "id": "862b1765ef08347c55bfa2c9c0b252bc",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6be7f4fca6.png\">发光二极管是一种发展前景非常好的高亮度节能照明灯具，并在2010年上海世博会上得到了大量的使用．学校电子制作兴趣小组用“$2.5\\,\\mathrm{V}$，$10\\,\\mathrm{mA}$”的发光二极管制作一个可以调节亮度的手电筒，电源电压是$4.5\\,\\mathrm{V}$，电路如图所示：<br>（1）发光二极管正常发光时消耗的电功率是多少？此时，变阻器连入电路的阻值是多少？<br>（2）实验发现，3只发光二极管正常发光的亮度与1只“$2.5\\,\\mathrm{V}$，$0.3\\,\\mathrm{A}$”的小灯泡正常发光时的亮度相当，试计算在正常发光的情况下，小灯泡和发光二极管亮度相当时，小灯泡的电功率是发光二极管电功率的几倍？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）正常发光时消耗的电功率为$P_{LED}=U_{LED}I=2.5\\,\\mathrm{V}\\times 0.01\\,\\mathrm{A}=0.025\\,\\mathrm{W}$，<br>变阻器两端的电压为U′$=U-U_{LED}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，<br>变阻器接入电路的电阻R=<img src=\"https://thumb.zyjl.cn/pic5/latex/255476.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185963.png\">$=200\\,\\mathrm{\\Omega }$；<br>（2）小灯泡的电功率为$P_{\\text{灯}}=U_{\\text{灯}}I_{\\text{灯}}=2.5\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.75\\,\\mathrm{W}$，<br>3只发光二极管正常发光电功率为$P_{\\text{总}}=3P_{LED}=3\\times 0.025\\,\\mathrm{W}=0.075\\,\\mathrm{W}$<br>所以<img src=\"https://thumb.zyjl.cn/pic5/latex/510260.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510261.png\">$=10$，<br>即小灯泡的电功率是发光二极管电功率的10倍．<br>答：（1）发光二极管正常发光时消耗的电功率为$0.025\\,\\mathrm{W}$，变阻器连入电路的阻值为$200\\,\\mathrm{\\Omega }$；<br>（2）小灯泡的电功率是发光二极管电功率的10倍．<br>分析：（1）根据发光二极管的铭牌可知额定电流和额定电压，根据$P=UI$求出正常发光时消耗的电功率；再根据串联电路的电压特点求出变阻器两端的电压，最后利用欧姆定律求出变阻器连入电路的阻值．<br>（2）根据$P=UI$求出小灯泡的电功率，然后求出与3只发光二极管正常发光电功率比值即可．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是公式及规律的灵活运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]发光二极管是一种发展前景非常好的高亮度节能照明灯具，并在2010年上海世博会上得到了大量的使用．学校电子制作兴趣小组用“$2.5\\,\\mathrm{V}$，$10\\,\\mathrm{mA}$”的发光二极管制作一个可以调节亮度的手电筒，电源电压是$4.5\\,\\mathrm{V}$，电路如图所示：\n（1）发光二极管正常发光时消耗的电功率是多少？此时，变阻器连入电路的阻值是多少？\n（2）实验发现，3只发光二极管正常发光的亮度与1只“$2.5\\,\\mathrm{V}$，$0.3\\,\\mathrm{A}$”的小灯泡正常发光时的亮度相当，试计算在正常发光的情况下，小灯泡和发光二极管亮度相当时，小灯泡的电功率是发光二极管电功率的几倍？",
+  "answerText": "解：（1）正常发光时消耗的电功率为$P_{LED}=U_{LED}I=2.5\\,\\mathrm{V}\\times 0.01\\,\\mathrm{A}=0.025\\,\\mathrm{W}$，\n变阻器两端的电压为U′$=U-U_{LED}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，\n变阻器接入电路的电阻R=[图]$=$[图]$=200\\,\\mathrm{\\Omega }$；\n（2）小灯泡的电功率为$P_{\\text{灯}}=U_{\\text{灯}}I_{\\text{灯}}=2.5\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.75\\,\\mathrm{W}$，\n3只发光二极管正常发光电功率为$P_{\\text{总}}=3P_{LED}=3\\times 0.025\\,\\mathrm{W}=0.075\\,\\mathrm{W}$\n所以[图]$=$[图]$=10$，\n即小灯泡的电功率是发光二极管电功率的10倍．\n答：（1）发光二极管正常发光时消耗的电功率为$0.025\\,\\mathrm{W}$，变阻器连入电路的阻值为$200\\,\\mathrm{\\Omega }$；\n（2）小灯泡的电功率是发光二极管电功率的10倍．\n分析：（1）根据发光二极管的铭牌可知额定电流和额定电压，根据$P=UI$求出正常发光时消耗的电功率；再根据串联电路的电压特点求出变阻器两端的电压，最后利用欧姆定律求出变阻器连入电路的阻值．\n（2）根据$P=UI$求出小灯泡的电功率，然后求出与3只发光二极管正常发光电功率比值即可．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是公式及规律的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6be7f4fca6.png",
+      "local": "images/54/544ab90fbe2c83a7942cb34624b84547be0873ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/255476.png",
+      "local": "images/63/63a6a3af1895a946c3dbe55c9a6241a67bebfe55.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185963.png",
+      "local": "images/d7/d786fdcf562cd9d70482f46400569ebfebc2db47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510260.png",
+      "local": "images/44/44fdb242047ed80437c49d26d7e7c3bff985c42c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510261.png",
+      "local": "images/32/32f5359a0b96ec4bc23747721fa51d16f0eb4c59.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_862b1765ef08347c55bfa2c9c0b252bc",
+  "textHash": "dd8775c560f53ee96f43",
+  "crawledAt": "2026-12-11T14:07:20.250Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "a920f432533f53b20cfdb83b70be635e",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>安徽的某个中学生为了提高学生的创新能力，进行创新实验课，课上每个学生手里面有这样一个电表，它满偏时的电流为$2\\,\\mathrm{mA}$，满偏时的电压为20mV，要求：</p></strong><p>（1）将这个表改装成量程为0﹣$3\\,\\mathrm{V}$的电压表；</p><p>（2）将这个表改装成0﹣$0.6\\,\\mathrm{A}$的电流表．你能帮助这个同学完成这次比赛吗？通过计算得出设计方案．（任选一问即可）</p>",
+  "options": [],
+  "answer": "见解析",
+  "analysis": "【解析】</p><p>试题分析：（1）由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\">可得，电表的内阻：</p><p>$Rg=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.002.png\" width=\"22\" height=\"47\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.003.png\" width=\"87\" height=\"47\">$=10\\,\\mathrm{\\Omega }$，</p><p>把电流表改装成0～$3\\,\\mathrm{V}$电压表需要串联一个分压电阻，</p><p>因电表的满偏电流表不变，</p><p>所以，电路中的电阻：</p><p>R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.004.png\" width=\"22\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.005.png\" width=\"79\" height=\"41\">$=1500\\,\\mathrm{\\Omega }$，</p><p>因串联电路中总电阻等于各分电阻之和，</p><p>所以，串联电阻的阻值：</p><p>R串$=R$﹣$Rg=1500\\,\\mathrm{\\Omega }$﹣$10\\,\\mathrm{\\Omega }=1490\\,\\mathrm{\\Omega }$；</p><p>（2）把电流计改装成电压表需要串联一个分流电阻，</p><p>因并联电路中干路电流等于各支路电流之和，</p><p>所以，并联电阻分得的电流：</p><p>I并$=I$﹣$Ig=0.6\\,\\mathrm{A}$﹣$2\\times 10$﹣$3\\,\\mathrm{A}=0.598\\,\\mathrm{A}$，</p><p>因并联电路中各支路两端的电压相等，</p><p>所以，I并R并$=IgRg$，</p><p>即$0.598\\,\\mathrm{A}\\times R$并$=2\\times 10$﹣$3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }$，</p><p>解得：R并$\\approx 0.0344\\,\\mathrm{\\Omega }$．</p><p>答：通过计算可知，改装成量程为0～$3\\,\\mathrm{V}$的电压表，应该串联一个$1490\\,\\mathrm{\\Omega }$的电阻；改装成0～$0.6\\,\\mathrm{A}$的电流表应该并联一个$0.0344\\,\\mathrm{\\Omega }$的电阻．</p>",
+  "answerIsImage": false,
+  "stemText": "安徽的某个中学生为了提高学生的创新能力，进行创新实验课，课上每个学生手里面有这样一个电表，它满偏时的电流为$2\\,\\mathrm{mA}$，满偏时的电压为20mV，要求：\n（1）将这个表改装成量程为0﹣$3\\,\\mathrm{V}$的电压表；\n（2）将这个表改装成0﹣$0.6\\,\\mathrm{A}$的电流表．你能帮助这个同学完成这次比赛吗？通过计算得出设计方案．（任选一问即可）",
+  "answerText": "见解析 【解析】\n试题分析：（1）由I=[图]可得，电表的内阻：\n$Rg=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n把电流表改装成0～$3\\,\\mathrm{V}$电压表需要串联一个分压电阻，\n因电表的满偏电流表不变，\n所以，电路中的电阻：\nR=[图]$=$[图]$=1500\\,\\mathrm{\\Omega }$，\n因串联电路中总电阻等于各分电阻之和，\n所以，串联电阻的阻值：\nR串$=R$﹣$Rg=1500\\,\\mathrm{\\Omega }$﹣$10\\,\\mathrm{\\Omega }=1490\\,\\mathrm{\\Omega }$；\n（2）把电流计改装成电压表需要串联一个分流电阻，\n因并联电路中干路电流等于各支路电流之和，\n所以，并联电阻分得的电流：\nI并$=I$﹣$Ig=0.6\\,\\mathrm{A}$﹣$2\\times 10$﹣$3\\,\\mathrm{A}=0.598\\,\\mathrm{A}$，\n因并联电路中各支路两端的电压相等，\n所以，I并R并$=IgRg$，\n即$0.598\\,\\mathrm{A}\\times R$并$=2\\times 10$﹣$3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }$，\n解得：R并$\\approx 0.0344\\,\\mathrm{\\Omega }$．\n答：通过计算可知，改装成量程为0～$3\\,\\mathrm{V}$的电压表，应该串联一个$1490\\,\\mathrm{\\Omega }$的电阻；改装成0～$0.6\\,\\mathrm{A}$的电流表应该并联一个$0.0344\\,\\mathrm{\\Omega }$的电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.001.png",
+      "local": "images/ed/edc77b7f91b452509a41b692cb040475a8fa025b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.002.png",
+      "local": "images/b5/b57391f03bcefe28b328d63baaf06479b58730fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.003.png",
+      "local": "images/a9/a9c080b668dce3c2d9d6dbff875a339c4db0a86d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.004.png",
+      "local": "images/cd/cdb7c4684a65c7428283b661ba195a681c544cf5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/a2c9f9ff/SYS201712301259289786155241_DA/SYS201712301259289786155241_DA.005.png",
+      "local": "images/60/60eb748740a5abe18af0e8ef2333a4c9aa0ebff6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a920f432533f53b20cfdb83b70be635e",
+  "textHash": "cccbd62f5a0fe2eef988",
+  "crawledAt": "2026-12-12T09:13:50.859Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dd8032b76b785d970d929b1e845f40eb",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有两个电阻，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，如果把它们串联接入电路中，则通过它们的电流之比$\\mathrm{I_{1}}$：$I_{2}=$________，它们消耗的电功率之比$\\mathrm{P_{1}}$：$P_{2}=$________．</p>",
+  "options": [],
+  "answer": "1：1 1：2",
+  "analysis": "分析：根据串联电路的特点求出流过电阻的电流之比；根据电路的电流特点及功率公式$P=I^{2}R$求出它们的功率之比．<br>解答：（1）串联电路的电流处处相等，则两电阻串联时，通过它们的电流之比$\\mathrm{I_{1}}$：$I_{2}=1$：1；<br>（2）两电阻串联时，电阻消耗的功率之比<img src=\"https://thumb.zyjl.cn/pic5/latex/19369.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/250816.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/34795.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/267774.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">；<br>故答案为：1：1；1：2．<br>点评：本题考查了串联电路电流特点、功率公式的应用，熟练掌握串联电路的特点及功率公式是正确解题的关键．",
+  "answerIsImage": false,
+  "stemText": "有两个电阻，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，如果把它们串联接入电路中，则通过它们的电流之比$\\mathrm{I_{1}}$：$I_{2}=$________，它们消耗的电功率之比$\\mathrm{P_{1}}$：$P_{2}=$________．",
+  "answerText": "1：1 1：2 分析：根据串联电路的特点求出流过电阻的电流之比；根据电路的电流特点及功率公式$P=I^{2}R$求出它们的功率之比．\n解答：（1）串联电路的电流处处相等，则两电阻串联时，通过它们的电流之比$\\mathrm{I_{1}}$：$I_{2}=1$：1；\n（2）两电阻串联时，电阻消耗的功率之比[图]$=$[图]$=$[图]$=$[图]$=$[图]；\n故答案为：1：1；1：2．\n点评：本题考查了串联电路电流特点、功率公式的应用，熟练掌握串联电路的特点及功率公式是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19369.png",
+      "local": "images/2e/2e11348d535dc9833728d6045b3ddb0e11c77d23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/250816.png",
+      "local": "images/ce/ce9d3d20fa92eadc32db0cea6a0753b70f6fdfa3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/34795.png",
+      "local": "images/c6/c6d60b66c3c420a9fc0c3ff97b4348530f43af23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/267774.png",
+      "local": "images/19/19f0c2159f8721a1fe453022124fc86885856302.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_dd8032b76b785d970d929b1e845f40eb",
+  "textHash": "afd01de269c1228bd7e8",
+  "crawledAt": "2026-12-11T14:03:23.192Z"
+}

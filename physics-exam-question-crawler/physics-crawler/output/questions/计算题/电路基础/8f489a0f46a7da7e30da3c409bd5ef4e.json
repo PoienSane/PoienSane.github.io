@@ -1,0 +1,33 @@
+{
+  "id": "8f489a0f46a7da7e30da3c409bd5ef4e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201512/238/e62c7921.png\">如图所示，把两个小灯泡接入由四节干电池（每节干电池的电压为$1.5\\,\\mathrm{V}$）组成的电源两端，闭合开关，电流表A的示数是$1.2\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数是$0.4\\,\\mathrm{A}$，则通过灯泡$\\mathrm{L_{1}}$的电流和$\\mathrm{L_{2}}$两端的电压分别是多少？",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，两灯泡并联，电流表A测干路电流．根据并联电路的电流特点流过灯泡$\\mathrm{L_{1}}$的电流，根据并联电路的电压特点可知$\\mathrm{L_{2}}$两端的电压．</p><p><b>解答</b> 解：由电路图可知，两灯泡并联，电流表测干路电流．<br>因并联电路中干路电流等于各支路电流之和，<br>所以，流过灯泡$\\mathrm{L_{1}}$的电流：<br>$I_{1}=I-I_{1}=1.2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=0.8\\,\\mathrm{A}$，<br>因并联电路中各支路两端的电压相等，<br>所以，$\\mathrm{L_{2}}$两端的电压：<br>$U_{2}=U=4\\times 1.5\\,\\mathrm{V}=6\\,\\mathrm{V}$．<br>答：流过灯泡$\\mathrm{L_{1}}$的电流是$0.8\\,\\mathrm{A}$；$\\mathrm{L_{2}}$两端的电压是$6\\,\\mathrm{V}$．</p><p><b>点评</b> 本题考查了并联电路的电压特点和并联电路电路的电流特点，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]如图所示，把两个小灯泡接入由四节干电池（每节干电池的电压为$1.5\\,\\mathrm{V}$）组成的电源两端，闭合开关，电流表A的示数是$1.2\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数是$0.4\\,\\mathrm{A}$，则通过灯泡$\\mathrm{L_{1}}$的电流和$\\mathrm{L_{2}}$两端的电压分别是多少？",
+  "answerText": "分析 由电路图可知，两灯泡并联，电流表A测干路电流．根据并联电路的电流特点流过灯泡$\\mathrm{L_{1}}$的电流，根据并联电路的电压特点可知$\\mathrm{L_{2}}$两端的电压．\n解答 解：由电路图可知，两灯泡并联，电流表测干路电流．\n因并联电路中干路电流等于各支路电流之和，\n所以，流过灯泡$\\mathrm{L_{1}}$的电流：\n$I_{1}=I-I_{1}=1.2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=0.8\\,\\mathrm{A}$，\n因并联电路中各支路两端的电压相等，\n所以，$\\mathrm{L_{2}}$两端的电压：\n$U_{2}=U=4\\times 1.5\\,\\mathrm{V}=6\\,\\mathrm{V}$．\n答：流过灯泡$\\mathrm{L_{1}}$的电流是$0.8\\,\\mathrm{A}$；$\\mathrm{L_{2}}$两端的电压是$6\\,\\mathrm{V}$．\n点评 本题考查了并联电路的电压特点和并联电路电路的电流特点，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201512/238/e62c7921.png",
+      "local": "images/2c/2c08472b16c2031c1797959a799dfb8e8d606b86.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8f489a0f46a7da7e30da3c409bd5ef4e",
+  "textHash": "f5a4937da23948837000",
+  "crawledAt": "2026-12-12T09:43:47.036Z"
+}

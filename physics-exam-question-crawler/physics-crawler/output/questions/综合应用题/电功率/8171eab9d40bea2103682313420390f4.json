@@ -1,0 +1,53 @@
+{
+  "id": "8171eab9d40bea2103682313420390f4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年江苏省苏州市吴中区横泾中学中考物理模拟试卷（解析版）",
+  "year": "2008",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "华扬1870系列太刚能热水器的数据如下表<br><table><tbody><tr><td>真空管直径$\\times$长度（mm）</td><td>$70\\times 1800$</td><td>规格（支管）</td><td>15</td></tr><tr><td>外形尺寸（mm）</td><td>$1840\\times 1597\\times 1765$</td><td>保温层（mm）</td><td>60</td></tr><tr><td>水箱容量（L）</td><td>150</td><td>采光面积（$m^{2}$）</td><td>2.1</td></tr></tbody></table>（1）已知我市向着阳光的地方每平方米的面积在$1\\,\\mathrm{h}$内得到的太阳辐射能平均为 $3\\times 10^{6}\\,\\mathrm{J}$．若每天接收太阳能的时间以$8\\,\\mathrm{h}$计算．热水器能把接收到的太阳能的50%转变成水的内能．则正常情况下一天内该热水器能把初温为$20^\\circ\\mathrm{C}$的一箱水加热到多少摄氏度？[已知$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$]<br>（2）如果换用一台标有“$220\\,\\mathrm{V}$ $1500\\,\\mathrm{W}$”的电热水器在额定电压下工作，把同样的一箱水加热升高相同的温度需要多长时间？<br>（3）如果电价为0.54元/kW?h．照此计算每月（按30天）可节省多少电费？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由题干提供条件可以求$8\\,\\mathrm{h}$水吸收的热量，再利用吸热公式求水的温度变化值；<br>（2）已知要产生的热量，即电流要做的功，因为电热水器在额定电压下工作，所以电功率为额定功率，利用功率公式求通电时间；<br>（3）由题知$W=Q_{\\text{吸}}$，求出消耗的电能，按电价计算每月（按30天）可节省多少电费．<br><em>解答：</em>解：（1）水的质量：<br>$m=\\rho v=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 150\\times 10^{-3}\\,\\mathrm{m^{3}}=150\\,\\mathrm{kg}$，<br>由题知，在$8\\,\\mathrm{h}$内水吸热：<br>$Q_{\\text{吸}}=3\\times 10^{6}\\,\\mathrm{J}\\times 2.1\\times 8\\times 50\\%=2.52\\times 10^{7}\\,\\mathrm{J}$，<br>∵$Q_{\\text{吸}}=cm\\Delta t$<br>∴$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/1.png\">$=40^\\circ\\mathrm{C}$，<br>∴能把水加热到：<br>$t=t_{}+20^\\circ\\mathrm{C}=40^\\circ\\mathrm{C}+20^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}$；<br>（2）∵电热水器在额定电压下工作，<br>∴电热水的电功率：<br>$P=P_{\\text{额}}=1500\\,\\mathrm{W}$，<br>又∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/2.png\"><br>∴t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/5.png\">$=16800\\,\\mathrm{s}=4\\,\\mathrm{h}40\\,\\mathrm{min}$；<br>（3）可节约电能：<br>$W=Q_{\\text{吸}}=2.52\\times 10^{7}\\,\\mathrm{J}=7\\,\\mathrm{kW}$?h，<br>每月可节约电费：<br>0.54元$\\times 7\\times 30=113.4$元．<br>答：（1）正常情况下一天内该热水器能把初温为$20^\\circ\\mathrm{C}$的一箱水加热到$60^\\circ\\mathrm{C}$；<br>（2）如果换用电热水器，把同样的一箱水加热升高相同的温度需要$4\\,\\mathrm{h}40\\,\\mathrm{min}$；<br>（3）如果电价为0.54元/kW?h．照此计算每月（按30天）可节省电费1113.4元．<br><em>点评：</em>本题为一道热学和电学的综合计算题，考查了学生对吸热公式$Q_{\\text{吸}}=cm\\Delta t$、电功率公式、电费计算方法的掌握和运用，从说明书中得到相关信息是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "华扬1870系列太刚能热水器的数据如下表\n真空管直径$\\times$长度（mm） | $70\\times 1800$ | 规格（支管） | 15 | \n外形尺寸（mm） | $1840\\times 1597\\times 1765$ | 保温层（mm） | 60 | \n水箱容量（L） | 150 | 采光面积（$m^{2}$） | 2.1 | \n（1）已知我市向着阳光的地方每平方米的面积在$1\\,\\mathrm{h}$内得到的太阳辐射能平均为 $3\\times 10^{6}\\,\\mathrm{J}$．若每天接收太阳能的时间以$8\\,\\mathrm{h}$计算．热水器能把接收到的太阳能的50%转变成水的内能．则正常情况下一天内该热水器能把初温为$20^\\circ\\mathrm{C}$的一箱水加热到多少摄氏度？[已知$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$]\n（2）如果换用一台标有“$220\\,\\mathrm{V}$ $1500\\,\\mathrm{W}$”的电热水器在额定电压下工作，把同样的一箱水加热升高相同的温度需要多长时间？\n（3）如果电价为0.54元/kW?h．照此计算每月（按30天）可节省多少电费？",
+  "answerText": "分析：（1）由题干提供条件可以求$8\\,\\mathrm{h}$水吸收的热量，再利用吸热公式求水的温度变化值；\n（2）已知要产生的热量，即电流要做的功，因为电热水器在额定电压下工作，所以电功率为额定功率，利用功率公式求通电时间；\n（3）由题知$W=Q_{\\text{吸}}$，求出消耗的电能，按电价计算每月（按30天）可节省多少电费．\n解答：解：（1）水的质量：\n$m=\\rho v=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 150\\times 10^{-3}\\,\\mathrm{m^{3}}=150\\,\\mathrm{kg}$，\n由题知，在$8\\,\\mathrm{h}$内水吸热：\n$Q_{\\text{吸}}=3\\times 10^{6}\\,\\mathrm{J}\\times 2.1\\times 8\\times 50\\%=2.52\\times 10^{7}\\,\\mathrm{J}$，\n∵$Q_{\\text{吸}}=cm\\Delta t$\n∴$\\Delta t=$[图]$=$[图]$=40^\\circ\\mathrm{C}$，\n∴能把水加热到：\n$t=t_{}+20^\\circ\\mathrm{C}=40^\\circ\\mathrm{C}+20^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}$；\n（2）∵电热水器在额定电压下工作，\n∴电热水的电功率：\n$P=P_{\\text{额}}=1500\\,\\mathrm{W}$，\n又∵[图]\n∴t=[图]$=$[图]$=$[图]$=16800\\,\\mathrm{s}=4\\,\\mathrm{h}40\\,\\mathrm{min}$；\n（3）可节约电能：\n$W=Q_{\\text{吸}}=2.52\\times 10^{7}\\,\\mathrm{J}=7\\,\\mathrm{kW}$?h，\n每月可节约电费：\n0.54元$\\times 7\\times 30=113.4$元．\n答：（1）正常情况下一天内该热水器能把初温为$20^\\circ\\mathrm{C}$的一箱水加热到$60^\\circ\\mathrm{C}$；\n（2）如果换用电热水器，把同样的一箱水加热升高相同的温度需要$4\\,\\mathrm{h}40\\,\\mathrm{min}$；\n（3）如果电价为0.54元/kW?h．照此计算每月（按30天）可节省电费1113.4元．\n点评：本题为一道热学和电学的综合计算题，考查了学生对吸热公式$Q_{\\text{吸}}=cm\\Delta t$、电功率公式、电费计算方法的掌握和运用，从说明书中得到相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/0.png",
+      "local": "images/37/37a61169a3967de02907b5f0989194a64572c864.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/1.png",
+      "local": "images/01/0180bd52c9b19e7f6172d55590250971e3c6f77b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/2.png",
+      "local": "images/4d/4d0222ce53323d12f9ca6c16cac977b616fcabf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/3.png",
+      "local": "images/dd/ddabe52da421955abe7033ff51f2887b1530f76e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/4.png",
+      "local": "images/fc/fc002368e69ed61e45a7d183c575ac33019f5ce1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671590616/SYS201310240911567159061030_DA/5.png",
+      "local": "images/7a/7af11422b9f2b19faa12ffa67e6390827c6baf8e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8171eab9d40bea2103682313420390f4",
+  "textHash": "4999a9e1891558abc015",
+  "crawledAt": "2026-12-11T14:07:50.367Z"
+}

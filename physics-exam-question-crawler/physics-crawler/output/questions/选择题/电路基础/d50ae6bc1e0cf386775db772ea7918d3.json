@@ -1,0 +1,50 @@
+{
+  "id": "d50ae6bc1e0cf386775db772ea7918d3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69a7a4d108.png\">如图所示，小红同学在做电学实验时，误将电流表和电压表的位置接反了，则可能出现的现象是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "两表会被烧坏"
+    },
+    {
+      "label": "B",
+      "html": "电流表不会被烧坏，电压表会"
+    },
+    {
+      "label": "C",
+      "html": "两表不会被烧坏"
+    },
+    {
+      "label": "D",
+      "html": "电压表不会被烧坏，电流表会"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：电压表的内阻较大，电流表的内阻较小，电压表串联使用时，电路中的电流很小．<br>解答：由图可知：电流表并联在电源的两端，由于电流表的内阻很小，会发生短路，可能会损坏电流表和电源；电压表和灯泡由于与电流表并联，被电流表短路，不会损坏．<br>故选D．<br>点评：本题考查了短路的危害和电压表的内阻很大和电流表的内阻很小的特点．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，小红同学在做电学实验时，误将电流表和电压表的位置接反了，则可能出现的现象是",
+  "answerText": "D 分析：电压表的内阻较大，电流表的内阻较小，电压表串联使用时，电路中的电流很小．\n解答：由图可知：电流表并联在电源的两端，由于电流表的内阻很小，会发生短路，可能会损坏电流表和电源；电压表和灯泡由于与电流表并联，被电流表短路，不会损坏．\n故选D．\n点评：本题考查了短路的危害和电压表的内阻很大和电流表的内阻很小的特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69a7a4d108.png",
+      "local": "images/cc/ccb50282909c31287def25ecd3f51776fee69d20.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d50ae6bc1e0cf386775db772ea7918d3",
+  "textHash": "4bb32e5683bba5b22e1c",
+  "crawledAt": "2026-12-12T09:29:14.565Z"
+}

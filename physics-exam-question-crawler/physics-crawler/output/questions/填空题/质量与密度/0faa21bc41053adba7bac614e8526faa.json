@@ -1,0 +1,57 @@
+{
+  "id": "0faa21bc41053adba7bac614e8526faa",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6953a045ae.png\">如图所示，质量为$540\\,\\mathrm{g}$的凹形铝槽，放入底面积为$100\\,\\mathrm{cm^{2}}$的圆柱形液体中，铝槽浮在液面上，槽口恰好与液面相平，这时液面上升了$2.7\\,\\mathrm{cm}$，若使铝槽沉入液体中，则沉入前后液体对容器底部的压强变化$\\Delta P=$________Pa．（已知$\\rho _{\\text{铝}}=2.7\\times 10^{3}$ $kg/m^{3}$ $g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "140",
+  "analysis": "分析：（1）知道铝槽的质量，利用重力公式求铝槽重，又因为铝槽漂浮，利用漂浮条件求铝槽受到的浮力；<br>（2）知道液面上升的高度，可求排开水的体积，利用阿基米德原理求液体的密度；<br>（3）知道铝槽质量和密度，求铝的体积，也就知道铝槽浸没液体中排开液体的体积，又知道容器底面积，求液面上升的高度，和铝槽漂浮时上升的高度比较，利用液体压强公式求沉入前后液体对容器底的压强变化值．<br>解答：（1）∵铝槽漂浮，<br>∴铝槽受到的浮力：<br>$F_{\\text{浮}}=G=mg=0.54\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=5.4\\,\\mathrm{N}$；<br>（2）由题知，铝槽排开水的体积：<br>$v_{\\text{排}}=sh=100\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.027\\,\\mathrm{m}=2.7\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>∵$F_{\\text{浮}}=\\rho _{\\text{液}}v_{\\text{排}}\\,\\mathrm{g}$，<br>∴液体的密度：<br>$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/379289.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/557477.png\">$=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）铝槽浸没时排开液体的体积：<br>$v_{\\text{排}}$′$=v_{\\text{铝}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176940.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/443224.png\">$=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>液面上升的高度：<br>h′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/557478.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/443226.png\">$=0.02\\,\\mathrm{m}$，<br>沉入前后液面变化值：<br>$\\Delta h=h-h$′$=0.027\\,\\mathrm{m}-0.02\\,\\mathrm{m}=0.007\\,\\mathrm{m}$<br>沉入前后液体对容器底的压强变化值：<br>$\\Delta p=\\rho _{\\text{液}}\\,\\mathrm{g}\\Delta h=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.007\\,\\mathrm{m}=140\\,\\mathrm{Pa}$．<br>故答案为：140．<br>点评：本题考查了学生对密度公式、重力公式、液体压强公式、阿基米德原理、物体的漂浮条件的掌握和运用，本题关键：一是公式的灵活运用、计算时的单位统一，二是铝槽沉入前后深度的变化值的确定．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，质量为$540\\,\\mathrm{g}$的凹形铝槽，放入底面积为$100\\,\\mathrm{cm^{2}}$的圆柱形液体中，铝槽浮在液面上，槽口恰好与液面相平，这时液面上升了$2.7\\,\\mathrm{cm}$，若使铝槽沉入液体中，则沉入前后液体对容器底部的压强变化$\\Delta P=$________Pa．（已知$\\rho _{\\text{铝}}=2.7\\times 10^{3}$ $kg/m^{3}$ $g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "140 分析：（1）知道铝槽的质量，利用重力公式求铝槽重，又因为铝槽漂浮，利用漂浮条件求铝槽受到的浮力；\n（2）知道液面上升的高度，可求排开水的体积，利用阿基米德原理求液体的密度；\n（3）知道铝槽质量和密度，求铝的体积，也就知道铝槽浸没液体中排开液体的体积，又知道容器底面积，求液面上升的高度，和铝槽漂浮时上升的高度比较，利用液体压强公式求沉入前后液体对容器底的压强变化值．\n解答：（1）∵铝槽漂浮，\n∴铝槽受到的浮力：\n$F_{\\text{浮}}=G=mg=0.54\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=5.4\\,\\mathrm{N}$；\n（2）由题知，铝槽排开水的体积：\n$v_{\\text{排}}=sh=100\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.027\\,\\mathrm{m}=2.7\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n∵$F_{\\text{浮}}=\\rho _{\\text{液}}v_{\\text{排}}\\,\\mathrm{g}$，\n∴液体的密度：\n$\\rho _{\\text{液}}=$[图]$=$[图]$=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）铝槽浸没时排开液体的体积：\n$v_{\\text{排}}$′$=v_{\\text{铝}}=$[图]$=$[图]$=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n液面上升的高度：\nh′$=$[图]$=$[图]$=0.02\\,\\mathrm{m}$，\n沉入前后液面变化值：\n$\\Delta h=h-h$′$=0.027\\,\\mathrm{m}-0.02\\,\\mathrm{m}=0.007\\,\\mathrm{m}$\n沉入前后液体对容器底的压强变化值：\n$\\Delta p=\\rho _{\\text{液}}\\,\\mathrm{g}\\Delta h=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.007\\,\\mathrm{m}=140\\,\\mathrm{Pa}$．\n故答案为：140．\n点评：本题考查了学生对密度公式、重力公式、液体压强公式、阿基米德原理、物体的漂浮条件的掌握和运用，本题关键：一是公式的灵活运用、计算时的单位统一，二是铝槽沉入前后深度的变化值的确定．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6953a045ae.png",
+      "local": "images/82/82d13c5529a9d0452e661045db161062e7613fd9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/379289.png",
+      "local": "images/a1/a1616a64ab1f325fb8c57c98a0ed71ea0330966e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/557477.png",
+      "local": "images/d8/d8d3eb1aff7c263457115e0018a4b113ace249c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176940.png",
+      "local": "images/de/de64099501a930f34c6d27afb072711e16dcd87f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/443224.png",
+      "local": "images/3a/3a77d346c9318b55badbb9a57d987dedff2fce68.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/557478.png",
+      "local": "images/cf/cff710e32f841d0725a1cd3bd45297406a6ff1e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/443226.png",
+      "local": "images/ed/ed96145c972034c1610912d5dfaf487227061f85.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0faa21bc41053adba7bac614e8526faa",
+  "textHash": "bc3b66247df1be51f540",
+  "crawledAt": "2026-12-12T08:55:35.214Z"
+}

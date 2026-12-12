@@ -1,0 +1,85 @@
+{
+  "id": "eac2762cda2ca0852da8a0ea4a84973d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年贵州省黔西南州顶兴学校中考物理模拟试卷（一）（解析版）",
+  "year": "2013",
+  "province": "贵州",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "电压力锅集高压锅和电饭锅于一体，既安全又节能，“美的”牌某型号电压力锅铭牌如下表所示．其工作原理如图所示，A为密闭锅体，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$分别是主加热器和保温加热器，L是用来指示电压力锅保温状态的发光二极管（电阻忽略不计），$\\mathrm{S_{1}}$为电源开关．闭合开关$\\mathrm{S_{1}}$后，电路通过$\\mathrm{R_{1}}$对电压力锅加热，当锅内水温达到$105^\\circ\\mathrm{C}$时，锅体向下移动，压力开关$\\mathrm{S_{2}}$与触点a断开，与b点接通，电路通过$\\mathrm{R_{2}}$对电压力锅保温．求：<br>（1）电压力锅正常加热工作时，通过加热电阻$\\mathrm{R_{1}}$的电流是多大？<br>（2）电压力锅进入保温状态时，家庭电路电压发生变化降为$198\\,\\mathrm{V}$，此时保温电阻$\\mathrm{R_{2}}$消耗的实际电功率是多大？<br>（3）用该电压力锅对$2\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水正常加热到$69.5^\\circ\\mathrm{C}$，电压力锅加热的时间是多少？已知消耗的电能有90%被用来给水加热．水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$：<br><table><tbody><tr><td colspan=\"3\">美的电压力锅</td></tr><tr><td>额定电压</td><td colspan=\"2\">$220\\,\\mathrm{V}$</td></tr><tr><td rowspan=\"2\">额定功率</td><td>加热</td><td>$1100\\,\\mathrm{W}$</td></tr><tr><td>保温</td><td>$20\\,\\mathrm{W}$</td></tr><tr><td>电源频率</td><td colspan=\"2\">$50\\,\\mathrm{Hz}$</td></tr></tbody></table><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知加热时电压力锅的功率和电压，根据$P=UI$求出通过加热电阻$\\mathrm{R_{1}}$的电流；<br>（2）发光二极管电阻忽略不计时，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/0.png\">求出电阻$\\mathrm{R_{2}}$的电阻，再根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/1.png\">求出家庭电路电压变化为$198\\,\\mathrm{V}$时的实际功率；<br>（3）根据$Q=cm\\Delta t$表示出水吸收的热量，根据题意得出加热时电饭锅释放的热量，再根据$W=Pt$求出加热时间．<br><em>解答：</em>解：（1）由$P=UI$得电压力锅正常加热的电流：<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/3.png\">$=5\\,\\mathrm{A}$；<br>（2）由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/4.png\">得：<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/6.png\">$=2420\\,\\mathrm{\\Omega }$，<br>电饭锅实际消耗的电功率：<br>$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/8.png\">$=16.2\\,\\mathrm{W}$；<br>（3）水吸收的热量：$Q_{\\text{吸}}=cm$（$t-t_{}$）<br>由加热消耗的电能90%被水吸收有：$Q_{\\text{吸}}=0.9\\,\\mathrm{W}_{\\text{电}}$，<br>根据$W=Pt$得：<br>加热时间t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/12.png\">$=420\\,\\mathrm{s}$．<br>答：（1）电压力锅正常加热工作时，通过加热电阻$\\mathrm{R_{1}}$的电流是$5\\,\\mathrm{A}$；<br>（2）电压力锅进入保温状态时，家庭电路电压发生变化降为$198\\,\\mathrm{V}$，此时保温电阻$\\mathrm{R_{2}}$消耗的实际电功率是$16.2\\,\\mathrm{W}$；<br>（3）用该电压力锅对$2\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水正常加热到$69.5^\\circ\\mathrm{C}$，电压力锅加热的时间是$420\\,\\mathrm{s}$．<br><em>点评：</em>本题考查了电功与热量的简单计算，涉及到吸热公式、电功率公式和效率公式的灵活应用，会分析电饭锅加热时和保温时的电路是解决本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电压力锅集高压锅和电饭锅于一体，既安全又节能，“美的”牌某型号电压力锅铭牌如下表所示．其工作原理如图所示，A为密闭锅体，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$分别是主加热器和保温加热器，L是用来指示电压力锅保温状态的发光二极管（电阻忽略不计），$\\mathrm{S_{1}}$为电源开关．闭合开关$\\mathrm{S_{1}}$后，电路通过$\\mathrm{R_{1}}$对电压力锅加热，当锅内水温达到$105^\\circ\\mathrm{C}$时，锅体向下移动，压力开关$\\mathrm{S_{2}}$与触点a断开，与b点接通，电路通过$\\mathrm{R_{2}}$对电压力锅保温．求：\n（1）电压力锅正常加热工作时，通过加热电阻$\\mathrm{R_{1}}$的电流是多大？\n（2）电压力锅进入保温状态时，家庭电路电压发生变化降为$198\\,\\mathrm{V}$，此时保温电阻$\\mathrm{R_{2}}$消耗的实际电功率是多大？\n（3）用该电压力锅对$2\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水正常加热到$69.5^\\circ\\mathrm{C}$，电压力锅加热的时间是多少？已知消耗的电能有90%被用来给水加热．水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$：\n美的电压力锅 | \n额定电压 | $220\\,\\mathrm{V}$ | \n额定功率 | 加热 | $1100\\,\\mathrm{W}$ | \n保温 | $20\\,\\mathrm{W}$ | \n电源频率 | $50\\,\\mathrm{Hz}$ | \n[图]",
+  "answerText": "分析：（1）已知加热时电压力锅的功率和电压，根据$P=UI$求出通过加热电阻$\\mathrm{R_{1}}$的电流；\n（2）发光二极管电阻忽略不计时，根据P=[图]求出电阻$\\mathrm{R_{2}}$的电阻，再根据P=[图]求出家庭电路电压变化为$198\\,\\mathrm{V}$时的实际功率；\n（3）根据$Q=cm\\Delta t$表示出水吸收的热量，根据题意得出加热时电饭锅释放的热量，再根据$W=Pt$求出加热时间．\n解答：解：（1）由$P=UI$得电压力锅正常加热的电流：\n$I_{1}=$[图]$=$[图]$=5\\,\\mathrm{A}$；\n（2）由P=[图]得：\n$R_{2}=$[图]$=$[图]$=2420\\,\\mathrm{\\Omega }$，\n电饭锅实际消耗的电功率：\n$P_{\\text{实}}=$[图]$=$[图]$=16.2\\,\\mathrm{W}$；\n（3）水吸收的热量：$Q_{\\text{吸}}=cm$（$t-t_{}$）\n由加热消耗的电能90%被水吸收有：$Q_{\\text{吸}}=0.9\\,\\mathrm{W}_{\\text{电}}$，\n根据$W=Pt$得：\n加热时间t=[图]$=$[图]$=$[图]$=$[图]$=420\\,\\mathrm{s}$．\n答：（1）电压力锅正常加热工作时，通过加热电阻$\\mathrm{R_{1}}$的电流是$5\\,\\mathrm{A}$；\n（2）电压力锅进入保温状态时，家庭电路电压发生变化降为$198\\,\\mathrm{V}$，此时保温电阻$\\mathrm{R_{2}}$消耗的实际电功率是$16.2\\,\\mathrm{W}$；\n（3）用该电压力锅对$2\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水正常加热到$69.5^\\circ\\mathrm{C}$，电压力锅加热的时间是$420\\,\\mathrm{s}$．\n点评：本题考查了电功与热量的简单计算，涉及到吸热公式、电功率公式和效率公式的灵活应用，会分析电饭锅加热时和保温时的电路是解决本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_ST/images0.png",
+      "local": "images/6c/6c60350b01068efb4c9367e84d9c38e644f1c4d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/0.png",
+      "local": "images/ee/eee73436d6caf45dc3036666dadc61e960503504.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/1.png",
+      "local": "images/88/8835de4ff4af2605fc2d17b727cfed655ad83a9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/2.png",
+      "local": "images/12/12338960e0131ea66d3ff14bb48a3d1b60650d61.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/3.png",
+      "local": "images/d7/d735f92a6bd999cfbc4dd5793905e3e3cfc21ae9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/4.png",
+      "local": "images/88/882d9fb88e6c9711f446ab20ee6675c79bc21da2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/5.png",
+      "local": "images/9f/9f410cdc8a89df0792cc9ebd963a58512ad8903a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/6.png",
+      "local": "images/98/983f6478595b245625a02f09cf0c43f7e8b9e0ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/7.png",
+      "local": "images/94/94a546b6613d5ae321d7105da6ab3e63f0550831.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/8.png",
+      "local": "images/0c/0c072d846d25afe62ae7cffb18197e77f1bf9994.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/9.png",
+      "local": "images/1d/1d3e3b003eb179f7d122c62252394e8b97644450.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/10.png",
+      "local": "images/c8/c8a6f4efdec3abdd1dcb9bb243aae1e718c196eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/11.png",
+      "local": "images/e3/e3d4fa2df18454e57d329d700c7374850ca63f45.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574021_DA/12.png",
+      "local": "images/00/00ddb3662b0b10b31f502a1bc8a123eecef42fee.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 52,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eac2762cda2ca0852da8a0ea4a84973d",
+  "textHash": "8203de0358adedbb4c61",
+  "crawledAt": "2026-12-12T09:32:41.102Z"
+}

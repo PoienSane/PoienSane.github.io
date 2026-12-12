@@ -1,0 +1,37 @@
+{
+  "id": "3ec412dac8ba8e3b33d6e95cf41bad5e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284bc38e18d8.png\">如图所示，某人用动滑轮提起质量为$50\\,\\mathrm{kg}$的重物匀速升高$2\\,\\mathrm{m}$，求拉力F所做的功为多少．（不计摩擦和动滑轮重）</p>",
+  "options": [],
+  "answer": "已知：$m=50\\,\\mathrm{kg}$，$h=2\\,\\mathrm{m}$，$g=9.8\\,\\mathrm{N/kg}$，$n=2$<br>求：W<br>解：$G=mg=50\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=490\\,\\mathrm{N}$<br><img src=\"https://thumb.zyjl.cn/pic5/latex/453411.png\"><br>答：拉力F做的功为$980\\,\\mathrm{J}$．<br>分析：先计算出物重，并且知道在理想情况下动滑轮省一半的力，拉力F就可求出；再由物体被提高$2\\,\\mathrm{m}$，用$W=FS$即可求出F做的功．<br>点评：牢记重力和功的计算公式，并能够应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，某人用动滑轮提起质量为$50\\,\\mathrm{kg}$的重物匀速升高$2\\,\\mathrm{m}$，求拉力F所做的功为多少．（不计摩擦和动滑轮重）",
+  "answerText": "已知：$m=50\\,\\mathrm{kg}$，$h=2\\,\\mathrm{m}$，$g=9.8\\,\\mathrm{N/kg}$，$n=2$\n求：W\n解：$G=mg=50\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=490\\,\\mathrm{N}$\n[图]\n答：拉力F做的功为$980\\,\\mathrm{J}$．\n分析：先计算出物重，并且知道在理想情况下动滑轮省一半的力，拉力F就可求出；再由物体被提高$2\\,\\mathrm{m}$，用$W=FS$即可求出F做的功．\n点评：牢记重力和功的计算公式，并能够应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284bc38e18d8.png",
+      "local": "images/fb/fb172ba3d1005e0fb5cc6b3d454f3a2c7dc6f858.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/453411.png",
+      "local": "images/d8/d868fa158273f59fbc366d816506a0e354fe4ed1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ec412dac8ba8e3b33d6e95cf41bad5e",
+  "textHash": "7ebaae337d6f564e8a89",
+  "crawledAt": "2026-12-12T09:31:25.220Z"
+}

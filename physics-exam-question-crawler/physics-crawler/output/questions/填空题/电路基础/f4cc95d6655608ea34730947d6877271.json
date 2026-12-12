@@ -1,0 +1,45 @@
+{
+  "id": "f4cc95d6655608ea34730947d6877271",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年江苏省南京市六合区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图1所示，电源电压保持不变，小灯泡的额定电压为$12\\,\\mathrm{V}$．闭合开关S后，当滑片P从最右端滑到最左端的过程中，小灯泡的I-U关系图象如图2所示．则小灯泡的额定功率为<u> </u>W，电源电压为<u> </u>V，滑动变阻器的最大阻值为<u> </u>$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>①已知灯泡的额定电压，从图象中找到灯泡在额定电压下的电流，利用公式$P=UI$得到额定功率；<br>②当滑动变阻器滑片位于最左端时，滑动变阻器处于断路状态，电源电压也就是灯泡两端电压；<br>③当滑片位于最右端时，滑动变阻器接入电路电阻最大．已知此时灯泡两端电压和电源电压，可以得到滑动变阻器两端电压；已知此时灯泡电流，也就是通过滑动变阻器的电流；已知滑动变阻器两端电压和通过的电流，利用R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_DA/0.png\">得到滑动变阻器最大阻值．<br><em>解答：</em>解：<br>①由图象知，在灯泡两端电压为$U_{\\text{额}}=12\\,\\mathrm{V}$时，通过的电流为$I_{\\text{额}}=2\\,\\mathrm{A}$<br>所以灯泡的额定功率为$P_{\\text{额}}=U_{\\text{额}}I_{\\text{额}}=12\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=24\\,\\mathrm{W}$；<br>②当滑片位于最左端时，滑动变阻器阻值为0，此时灯泡两端电压等于电源电压<br>所以电源电压为$U=U_{\\text{额}}=12\\,\\mathrm{V}$；<br>③当滑片在最右端时，滑动变阻器全部接入电路，由图象知，此时灯泡两端电压为$U_{L}=3\\,\\mathrm{V}$，电路电流为$I=1\\,\\mathrm{A}$<br>所以滑动变阻器两端电压为$U_{R}=U-U_{L}=12\\,\\mathrm{V}-3\\,\\mathrm{V}=9\\,\\mathrm{V}$<br>滑动变阻器的最大阻值为R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_DA/2.png\">$=9\\,\\mathrm{\\Omega }$．<br>故答案为：24；12；9．<br><em>点评：</em>求解滑动变阻器最大阻值时，不要利用串联电路导体两端电压与其阻值成正比这一规律，原因是灯泡电阻不是确定的．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图1所示，电源电压保持不变，小灯泡的额定电压为$12\\,\\mathrm{V}$．闭合开关S后，当滑片P从最右端滑到最左端的过程中，小灯泡的I-U关系图象如图2所示．则小灯泡的额定功率为 W，电源电压为 V，滑动变阻器的最大阻值为 $\\Omega$．\n[图]",
+  "answerText": "分析：①已知灯泡的额定电压，从图象中找到灯泡在额定电压下的电流，利用公式$P=UI$得到额定功率；\n②当滑动变阻器滑片位于最左端时，滑动变阻器处于断路状态，电源电压也就是灯泡两端电压；\n③当滑片位于最右端时，滑动变阻器接入电路电阻最大．已知此时灯泡两端电压和电源电压，可以得到滑动变阻器两端电压；已知此时灯泡电流，也就是通过滑动变阻器的电流；已知滑动变阻器两端电压和通过的电流，利用R=[图]得到滑动变阻器最大阻值．\n解答：解：\n①由图象知，在灯泡两端电压为$U_{\\text{额}}=12\\,\\mathrm{V}$时，通过的电流为$I_{\\text{额}}=2\\,\\mathrm{A}$\n所以灯泡的额定功率为$P_{\\text{额}}=U_{\\text{额}}I_{\\text{额}}=12\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=24\\,\\mathrm{W}$；\n②当滑片位于最左端时，滑动变阻器阻值为0，此时灯泡两端电压等于电源电压\n所以电源电压为$U=U_{\\text{额}}=12\\,\\mathrm{V}$；\n③当滑片在最右端时，滑动变阻器全部接入电路，由图象知，此时灯泡两端电压为$U_{L}=3\\,\\mathrm{V}$，电路电流为$I=1\\,\\mathrm{A}$\n所以滑动变阻器两端电压为$U_{R}=U-U_{L}=12\\,\\mathrm{V}-3\\,\\mathrm{V}=9\\,\\mathrm{V}$\n滑动变阻器的最大阻值为R=[图]$=$[图]$=9\\,\\mathrm{\\Omega }$．\n故答案为：24；12；9．\n点评：求解滑动变阻器最大阻值时，不要利用串联电路导体两端电压与其阻值成正比这一规律，原因是灯泡电阻不是确定的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_ST/images0.png",
+      "local": "images/67/6746915ad1bd28f8959d6d83c5ab762e831fbb39.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_DA/0.png",
+      "local": "images/ca/ca4a475990aaf34c6885066c992be36e775622be.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_DA/1.png",
+      "local": "images/18/182e19fe609c0ff1e3ec7642910599f67d656d60.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151721660784419/SYS201310241517216607844023_DA/2.png",
+      "local": "images/d5/d504b14e0eb2e9aa1507b09228cf315e079098b3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f4cc95d6655608ea34730947d6877271",
+  "textHash": "21772bd4368619597fef",
+  "crawledAt": "2026-12-12T08:53:15.612Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "1a635d602b897a8ce588c396fc942435",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年北京市昌平区八年级（上）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图，质量均匀的实心长方体木块A，其高为$30\\,\\mathrm{cm}$，与水平地面的接触面积为$0.2\\,\\mathrm{m^{2}}$，密度为$0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．（g取$10\\,\\mathrm{N/kg}$）<br>（1）木块A的质量是多少？<br>（2）如图乙，圆柱形容器C内盛有某种液体B，已知距液面$20\\,\\mathrm{cm}$深处的容器底受到的压强是$1600\\,\\mathrm{Pa}$．液体B的密度是多少？<br>（3）不改变图1乙容器C和容器中装有的液体质量，把圆柱形容器放到木块A上，如图丙，已知圆柱形容器底面积为$1000\\,\\mathrm{cm^{2}}$（圆柱形容器壁的厚度忽略不计），没有放入液体前容器自身质量为$10\\,\\mathrm{kg}$，此种情况下，木块A对地面的压强是多少？<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据题意求出木块A的体积，再根据密度公式求出木块A的质量；",
+  "analysis": "（2）知道液体B的深度和压强，根据$p=\\rho gh$求出液体B的密度；<br>（3）根据体积公式和密度公式求出C容器中液体B的质量，当把圆柱形容器放到木块A上时对地面的压力等于三者的重力之和，根据$G=mg$求出其大小，再根据压强公式求出此时对地面的压强．<br><em>解答：</em>解：（1）木块A的体积：<br>$V_{A}=S_{A}\\,\\mathrm{h}_{A}=0.2\\,\\mathrm{m^{2}}\\times 30\\times 10^{-2}\\,\\mathrm{m}=0.06\\,\\mathrm{m^{3}}$，<br>由$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/0.png\">可得，木块A的质量：<br>$m_{A}=\\rho _{A}\\,\\mathrm{V}_{A}=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.06\\,\\mathrm{m^{3}}=30\\,\\mathrm{kg}$；<br>（2）∵$p=\\rho gh$，<br>∴$\\rho _{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/2.png\">$=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）C容器中液体B的质量：<br>$m_{B}=\\rho _{B}\\,\\mathrm{V}_{B}=\\rho _{B}S_{C}\\,\\mathrm{h}_{B}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1000\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 20\\times 10^{-2}\\,\\mathrm{m}=16\\,\\mathrm{kg}$，<br>把圆柱形容器放到木块A上时，对地面的压力：<br>$F=G=$（$m_{A}+m_{B}+m_{c}$）g=（$30\\,\\mathrm{kg}+16\\,\\mathrm{kg}+10\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=560\\,\\mathrm{N}$，<br>木块A对地面的压强：<br>$p_{A}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/4.png\">$=2800\\,\\mathrm{Pa}$．<br>答：（1）木块A的质量是$30\\,\\mathrm{kg}$；<br>（2）液体B的密度是$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）把圆柱形容器放到木块A上时，木块A对地面的压强是$2800\\,\\mathrm{Pa}$．<br><em>点评：</em>本题考查了密度公式、液体压强公式、固体压强公式以及重力公式和体积公式的应用，关键是当把圆柱形容器放到木块A上时对地面的压力等于木块A、液体B、容器C的重力之和，计算过程要注意单位的换算．",
+  "answerIsImage": false,
+  "stemText": "如图，质量均匀的实心长方体木块A，其高为$30\\,\\mathrm{cm}$，与水平地面的接触面积为$0.2\\,\\mathrm{m^{2}}$，密度为$0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．（g取$10\\,\\mathrm{N/kg}$）\n（1）木块A的质量是多少？\n（2）如图乙，圆柱形容器C内盛有某种液体B，已知距液面$20\\,\\mathrm{cm}$深处的容器底受到的压强是$1600\\,\\mathrm{Pa}$．液体B的密度是多少？\n（3）不改变图1乙容器C和容器中装有的液体质量，把圆柱形容器放到木块A上，如图丙，已知圆柱形容器底面积为$1000\\,\\mathrm{cm^{2}}$（圆柱形容器壁的厚度忽略不计），没有放入液体前容器自身质量为$10\\,\\mathrm{kg}$，此种情况下，木块A对地面的压强是多少？\n[图]",
+  "answerText": "分析：（1）根据题意求出木块A的体积，再根据密度公式求出木块A的质量； （2）知道液体B的深度和压强，根据$p=\\rho gh$求出液体B的密度；\n（3）根据体积公式和密度公式求出C容器中液体B的质量，当把圆柱形容器放到木块A上时对地面的压力等于三者的重力之和，根据$G=mg$求出其大小，再根据压强公式求出此时对地面的压强．\n解答：解：（1）木块A的体积：\n$V_{A}=S_{A}\\,\\mathrm{h}_{A}=0.2\\,\\mathrm{m^{2}}\\times 30\\times 10^{-2}\\,\\mathrm{m}=0.06\\,\\mathrm{m^{3}}$，\n由$\\rho =$[图]可得，木块A的质量：\n$m_{A}=\\rho _{A}\\,\\mathrm{V}_{A}=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.06\\,\\mathrm{m^{3}}=30\\,\\mathrm{kg}$；\n（2）∵$p=\\rho gh$，\n∴$\\rho _{B}=$[图]$=$[图]$=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）C容器中液体B的质量：\n$m_{B}=\\rho _{B}\\,\\mathrm{V}_{B}=\\rho _{B}S_{C}\\,\\mathrm{h}_{B}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1000\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 20\\times 10^{-2}\\,\\mathrm{m}=16\\,\\mathrm{kg}$，\n把圆柱形容器放到木块A上时，对地面的压力：\n$F=G=$（$m_{A}+m_{B}+m_{c}$）g=（$30\\,\\mathrm{kg}+16\\,\\mathrm{kg}+10\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=560\\,\\mathrm{N}$，\n木块A对地面的压强：\n$p_{A}=$[图]$=$[图]$=2800\\,\\mathrm{Pa}$．\n答：（1）木块A的质量是$30\\,\\mathrm{kg}$；\n（2）液体B的密度是$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）把圆柱形容器放到木块A上时，木块A对地面的压强是$2800\\,\\mathrm{Pa}$．\n点评：本题考查了密度公式、液体压强公式、固体压强公式以及重力公式和体积公式的应用，关键是当把圆柱形容器放到木块A上时对地面的压力等于木块A、液体B、容器C的重力之和，计算过程要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_ST/images0.png",
+      "local": "images/cd/cde2e5b94be5a16663d63520a456a83669f4d12d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/0.png",
+      "local": "images/fa/faa38a6ed77c5febd034273b63e70dc67501f0f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/1.png",
+      "local": "images/03/0360b9dce9375ac8d41976931c23060a7d549c81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/2.png",
+      "local": "images/ec/ec63b6ad035816b2eaa3431e856eadb8532a3416.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/3.png",
+      "local": "images/e8/e822ab90cb50c3e290cce763bf0a36abf7534ed6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124821202257703/SYS201310291248212022577036_DA/4.png",
+      "local": "images/8f/8f98c98586b3c43723d2b6d3ee512b481b020db3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1a635d602b897a8ce588c396fc942435",
+  "textHash": "70e3c6b4f269a6cc876b",
+  "crawledAt": "2026-12-12T09:40:16.844Z"
+}

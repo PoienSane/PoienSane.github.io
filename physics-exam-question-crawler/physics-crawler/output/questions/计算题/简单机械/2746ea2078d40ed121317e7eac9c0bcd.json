@@ -1,0 +1,33 @@
+{
+  "id": "2746ea2078d40ed121317e7eac9c0bcd",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "7．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201507/116/6061671f.png\">学校的建筑工地有一块$6000\\,\\mathrm{N}$的重物．现用如图所示的滑轮组匀速提升，在重物上升$0.8\\,\\mathrm{m}$的过程中，该滑轮组的机械效率为80%．（不计滑轮组摩擦及绳重）则：<br>（1）拉力F为多大？<br>（2）动滑轮重为多少？<br>（3）若提升的重物增加$1500\\,\\mathrm{N}$，则此时滑轮组效率为多大？<br>（解答要求：要写出依据的主要公式或变形公式，要有数据代入和运算结果）",
+  "options": [],
+  "answer": "<b>分析</b> （1）首先利用公式$W_{\\text{有}}=Gh$求出有用功，然后利用$W_{\\text{总}}=\\frac{W}{η}$求出总功；再根据图示读出提升动滑轮绳子的段数n，利用$S=nh$和F=$\\frac{{W}_{\\text{总}}}{s}$即可求出拉力F；<br>（2）不计滑轮组摩擦及绳重，则有F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）求出动滑轮的重力；<br>（3）根据$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{G′}{G′+{G}_{\\text{动}}}\\times 100\\%$即可求出此时滑轮组的机械效率．</p><p><b>解答</b> 解：<br>（1）有用功：$W_{\\text{有}}=Gh=6000\\,\\mathrm{N}\\times 0.8\\,\\mathrm{m}=4800\\,\\mathrm{J}$，<br>由$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}$可得，总功：$W_{\\text{总}}=\\frac{{W}_{\\text{有}}}{η}=$\\frac{4800J}{80%}$=6000\\,\\mathrm{J}$，<br>从图中可以看出$n=3$，则$s=3\\,\\mathrm{h}=3\\times 0.8\\,\\mathrm{m}=2.4\\,\\mathrm{m}$，<br>拉力：F=$\\frac{{W}_{\\text{总}}}{s}=\\frac{6000J}{2.4m}=2500\\,\\mathrm{N}$．<br>（2）由F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）可得，$2500\\,\\mathrm{N}=\\frac{1}{3}$（$6000\\,\\mathrm{N}+G_{\\text{动}}$）<br>则动滑轮的重：$G_{\\text{动}}=1500\\,\\mathrm{N}$．<br>（3）滑轮组效率：<br>$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{G′}{G′+{G}_{\\text{动}}}\\times 100\\%=\\frac{6000N+1500N}{6000N+1500N+1500N}\\times 100\\%\\approx 83\\%$．<br>答：（1）拉力F为$2500\\,\\mathrm{N}$；<br>（2）动滑轮重为$1500\\,\\mathrm{N}$；<br>（3）若重物增加$1500\\,\\mathrm{N}$，则此时滑轮组效率为83%．</p><p><b>点评</b> 本题考查滑轮组绳子拉力的计算、机械效率的计算，滑轮组的机械效率与动滑轮的重以及被提升的物体的重力有关，因此提高机械效率时我们可以减小动滑轮的重，增加被提升的物体的重．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "7．[图]学校的建筑工地有一块$6000\\,\\mathrm{N}$的重物．现用如图所示的滑轮组匀速提升，在重物上升$0.8\\,\\mathrm{m}$的过程中，该滑轮组的机械效率为80%．（不计滑轮组摩擦及绳重）则：\n（1）拉力F为多大？\n（2）动滑轮重为多少？\n（3）若提升的重物增加$1500\\,\\mathrm{N}$，则此时滑轮组效率为多大？\n（解答要求：要写出依据的主要公式或变形公式，要有数据代入和运算结果）",
+  "answerText": "分析 （1）首先利用公式$W_{\\text{有}}=Gh$求出有用功，然后利用$W_{\\text{总}}=\\frac{W}{η}$求出总功；再根据图示读出提升动滑轮绳子的段数n，利用$S=nh$和F=$\\frac{{W}_{\\text{总}}}{s}$即可求出拉力F；\n（2）不计滑轮组摩擦及绳重，则有F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）求出动滑轮的重力；\n（3）根据$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{G′}{G′+{G}_{\\text{动}}}\\times 100\\%$即可求出此时滑轮组的机械效率．\n解答 解：\n（1）有用功：$W_{\\text{有}}=Gh=6000\\,\\mathrm{N}\\times 0.8\\,\\mathrm{m}=4800\\,\\mathrm{J}$，\n由$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}$可得，总功：$W_{\\text{总}}=\\frac{{W}_{\\text{有}}}{η}=$\\frac{4800J}{80%}$=6000\\,\\mathrm{J}$，\n从图中可以看出$n=3$，则$s=3\\,\\mathrm{h}=3\\times 0.8\\,\\mathrm{m}=2.4\\,\\mathrm{m}$，\n拉力：F=$\\frac{{W}_{\\text{总}}}{s}=\\frac{6000J}{2.4m}=2500\\,\\mathrm{N}$．\n（2）由F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）可得，$2500\\,\\mathrm{N}=\\frac{1}{3}$（$6000\\,\\mathrm{N}+G_{\\text{动}}$）\n则动滑轮的重：$G_{\\text{动}}=1500\\,\\mathrm{N}$．\n（3）滑轮组效率：\n$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{G′}{G′+{G}_{\\text{动}}}\\times 100\\%=\\frac{6000N+1500N}{6000N+1500N+1500N}\\times 100\\%\\approx 83\\%$．\n答：（1）拉力F为$2500\\,\\mathrm{N}$；\n（2）动滑轮重为$1500\\,\\mathrm{N}$；\n（3）若重物增加$1500\\,\\mathrm{N}$，则此时滑轮组效率为83%．\n点评 本题考查滑轮组绳子拉力的计算、机械效率的计算，滑轮组的机械效率与动滑轮的重以及被提升的物体的重力有关，因此提高机械效率时我们可以减小动滑轮的重，增加被提升的物体的重．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201507/116/6061671f.png",
+      "local": "images/76/76fa4012098f9120aa999a6cb78ad5dbc491d5ce.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 1,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2746ea2078d40ed121317e7eac9c0bcd",
+  "textHash": "ea5293c9d176b012fbd8",
+  "crawledAt": "2026-12-12T10:05:33.116Z"
+}

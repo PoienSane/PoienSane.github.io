@@ -1,0 +1,33 @@
+{
+  "id": "c13596b6ab9f8b72f1cb1a44dfce4e20",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某型号电水壶的铭牌如下表，图是电水壶的电路图，R为加热器，温控器S是一个双金属片温控开关，随温度变化闭合或断开，从而实现了自动控制保温和加热两种状态。加热器电阻变化忽略不计，则：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500035842839342.png\"><br>(1)当S闭合时，电水壶处于<u> </u>状态，电阻$\\mathrm{R_{0}}$的作用是<u> </u>。<br>(2)若电水壶的效率为84%，现将一满壶$23^\\circ\\mathrm{C}$的水在标准大气压下烧开至少需要多长时间?[水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}$／($kg\\cdot ^\\circ\\mathrm{C}$)]。<br>(3)当电水壶处于保温状态时，通过加热器的电流是$0.2\\,\\mathrm{A}$，此时电阻$\\mathrm{R_{0}}$的电功率是多少?</p>",
+  "options": [],
+  "answer": "（1）加热 分压（或限流） （2）$700\\,\\mathrm{s}$ （3）$42.24\\,\\mathrm{W}$ </p><p><br>试题分析：（1）当S闭合时，电水壶处于加热状态，电阻$\\mathrm{R_{0}}$的作用是分压（或限流）。 <br>（2）满壶水的质量为：$m=\\rho v=$\"1000\" $kg/m^{3}\\times 0.002$ $m^{3}=$\"2\" kg <br>烧开需要吸收的热量为：$Q_{\\text{吸}}=cm(t_{2}-t_{1})=4200\\,\\mathrm{J}/(kg\\cdot ^\\circ\\mathrm{C})\\times 2$ $kg\\times (100^\\circ\\mathrm{C}-23^\\circ\\mathrm{C})=646800\\,\\mathrm{J}$ <br>由$\\eta Q=$ $Q_{\\text{吸}}$，可得$\\eta Pt=$ $Q_{\\text{吸}}$，故t= $Q_{\\text{吸}}/$（$\\eta P$）$=646800\\,\\mathrm{J}/$（$0.84\\times 1100\\,\\mathrm{W}$）$=700\\,\\mathrm{s}$ <br>（3）由$P=U^{2}/R$，可得加热器的电阻为：R= $U^{2}/P=$（$220\\,\\mathrm{V}$）$^{2}/1100\\,\\mathrm{W}=44\\,\\mathrm{\\Omega }$ <br>当水壶处于保温状态时，加热器两端的电压为：$U_{1}=IR=0.2\\,\\mathrm{A}\\times 44\\,\\mathrm{\\Omega }=8.8\\,\\mathrm{V}$ <br>电阻$\\mathrm{R_{0}}$两端的电压为：$U_{0}=U-U_{1}=$\"$220\\,\\mathrm{V}-8.8\\,\\mathrm{V}=211.2$\" V <br>故电阻$\\mathrm{R_{0}}$的电功率为：$P_{0}=U_{0}I=$\"211.2\" $V\\times 0.2\\,\\mathrm{A}=42.24\\,\\mathrm{W}$ <br>或：由$P=U^{2}/R$，可得加热器的电阻为：R= $U^{2}/P=$（$220\\,\\mathrm{V}$）$^{2}/1100\\,\\mathrm{W}=44\\,\\mathrm{\\Omega }$ <br>当水壶处于保温状态时，<br>电路消耗的总功率为：P= $UI=220\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=$\"$44\\,\\mathrm{W}$\" <br>加热器消耗的电功率为：$P_{1}=U_{1}1=I^{2}R=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=$\"$1.76\\,\\mathrm{W}$\" <br>则电阻$\\mathrm{R_{0}}$的电功率为：$P_{0}=$\" P-\" $P_{1}=$\"$44\\,\\mathrm{W}-1.76\\,\\mathrm{W}=42.24\\,\\mathrm{W}$\" <br>点评：在此题中注意当S闭合时，限流电阻被短接，电路中的电阻较小所以电水壶处于加热状态。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某型号电水壶的铭牌如下表，图是电水壶的电路图，R为加热器，温控器S是一个双金属片温控开关，随温度变化闭合或断开，从而实现了自动控制保温和加热两种状态。加热器电阻变化忽略不计，则：\n[图]\n(1)当S闭合时，电水壶处于 状态，电阻$\\mathrm{R_{0}}$的作用是 。\n(2)若电水壶的效率为84%，现将一满壶$23^\\circ\\mathrm{C}$的水在标准大气压下烧开至少需要多长时间?[水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}$／($kg\\cdot ^\\circ\\mathrm{C}$)]。\n(3)当电水壶处于保温状态时，通过加热器的电流是$0.2\\,\\mathrm{A}$，此时电阻$\\mathrm{R_{0}}$的电功率是多少?",
+  "answerText": "（1）加热 分压（或限流） （2）$700\\,\\mathrm{s}$ （3）$42.24\\,\\mathrm{W}$ \n试题分析：（1）当S闭合时，电水壶处于加热状态，电阻$\\mathrm{R_{0}}$的作用是分压（或限流）。 \n（2）满壶水的质量为：$m=\\rho v=$\"1000\" $kg/m^{3}\\times 0.002$ $m^{3}=$\"2\" kg \n烧开需要吸收的热量为：$Q_{\\text{吸}}=cm(t_{2}-t_{1})=4200\\,\\mathrm{J}/(kg\\cdot ^\\circ\\mathrm{C})\\times 2$ $kg\\times (100^\\circ\\mathrm{C}-23^\\circ\\mathrm{C})=646800\\,\\mathrm{J}$ \n由$\\eta Q=$ $Q_{\\text{吸}}$，可得$\\eta Pt=$ $Q_{\\text{吸}}$，故t= $Q_{\\text{吸}}/$（$\\eta P$）$=646800\\,\\mathrm{J}/$（$0.84\\times 1100\\,\\mathrm{W}$）$=700\\,\\mathrm{s}$ \n（3）由$P=U^{2}/R$，可得加热器的电阻为：R= $U^{2}/P=$（$220\\,\\mathrm{V}$）$^{2}/1100\\,\\mathrm{W}=44\\,\\mathrm{\\Omega }$ \n当水壶处于保温状态时，加热器两端的电压为：$U_{1}=IR=0.2\\,\\mathrm{A}\\times 44\\,\\mathrm{\\Omega }=8.8\\,\\mathrm{V}$ \n电阻$\\mathrm{R_{0}}$两端的电压为：$U_{0}=U-U_{1}=$\"$220\\,\\mathrm{V}-8.8\\,\\mathrm{V}=211.2$\" V \n故电阻$\\mathrm{R_{0}}$的电功率为：$P_{0}=U_{0}I=$\"211.2\" $V\\times 0.2\\,\\mathrm{A}=42.24\\,\\mathrm{W}$ \n或：由$P=U^{2}/R$，可得加热器的电阻为：R= $U^{2}/P=$（$220\\,\\mathrm{V}$）$^{2}/1100\\,\\mathrm{W}=44\\,\\mathrm{\\Omega }$ \n当水壶处于保温状态时，\n电路消耗的总功率为：P= $UI=220\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=$\"$44\\,\\mathrm{W}$\" \n加热器消耗的电功率为：$P_{1}=U_{1}1=I^{2}R=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=$\"$1.76\\,\\mathrm{W}$\" \n则电阻$\\mathrm{R_{0}}$的电功率为：$P_{0}=$\" P-\" $P_{1}=$\"$44\\,\\mathrm{W}-1.76\\,\\mathrm{W}=42.24\\,\\mathrm{W}$\" \n点评：在此题中注意当S闭合时，限流电阻被短接，电路中的电阻较小所以电水壶处于加热状态。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500035842839342.png",
+      "local": "images/93/93387ee051a2f1a6f6ebce234e6032f08fe566c7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c13596b6ab9f8b72f1cb1a44dfce4e20",
+  "textHash": "5666d07982cde6304ccd",
+  "crawledAt": "2026-12-12T09:52:02.758Z"
+}

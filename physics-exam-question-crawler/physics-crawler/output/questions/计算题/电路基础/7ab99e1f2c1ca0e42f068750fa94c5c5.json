@@ -1,0 +1,69 @@
+{
+  "id": "7ab99e1f2c1ca0e42f068750fa94c5c5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图21所示，已知小灯泡<i>L</i>$_{1}$的额定电压为$2\\,\\mathrm{V}$，<i>L</i>$_{2}$的额定电压为$6\\,\\mathrm{V}$，电源电压保持不变。当开关<i>S</i>$_{1}$和<i>S</i>$_{4}$闭合，<i>S</i>$_{2}$和<i>S</i>$_{3}$断开时，电压表示数为$5\\,\\mathrm{V}$，<i>L</i>$_{1}$实际消耗的<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image001.gif\">功率为其额定功率的$_{}$；当开关<i>S</i>$_{1}$和<i>S</i>$_{2}$闭合，<i>S</i>$_{3}$和<i>S</i>$_{4}$断开时，电压表的示数为$3\\,\\mathrm{V}$；当开关<i>S</i>$_{1}$和<i>S</i>$_{3}$闭合，<i>S</i>$_{2}$和<i>S</i>$_{4}$断开时，电流表的示数为$0.5\\,\\mathrm{A}$。设温度对电阻的影响可以不计，求<i>L</i>$_{2}$的额定功率为多少？当<i>S</i>$_{1}$<i>S</i>$_{2}$<i>S</i>$_{4}$均闭合，<i>S</i>$_{3}$断开时，$1\\,\\mathrm{min}$内电流产生的热量为多少？</p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image025.gif\"><br></p>",
+  "options": [],
+  "answer": "解：设电源电压为U</p> <p>因为$P=UI$ ，$I=U/R$ ，$Q=I^{2}Rt$ (以上每写对一个公式给，最多给2分)</p> <p>所以，当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{4}}$闭合，$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$断开时，R与$\\mathrm{L_{1}}$串联（$\\mathrm{L_{2}}$短路），依题意有：</p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image041.jpg\">$_{}$ </p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image043.jpg\"></p> <p>$U=U_{1}+5=1\\,\\mathrm{V}+5\\,\\mathrm{V}=6\\,\\mathrm{V}$ </p> <p>$U_{1}=I_{1}R_{1}$ ①</p> <p>$U-U_{2}=I_{1}R$ ② </p> <p>当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{3}}$和$\\mathrm{S_{4}}$断开时，R与$\\mathrm{L_{2}}$串联，依题意有：</p> <p>U_{2}=I_{2}R_{2}_{③}</p> <p>$U-U_{2}=I_{2}R$ ④ </p> <p>由①、②_{、}_{③}_{和}④得</p> <p>$_{}$ ⑤ </p> <p>当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$和$\\mathrm{S_{4}}$断开时，$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$串联，依题意有：</p> <p> <i> </i><i>$R_{1}+R$</i>$_{2}=$ $_{}$ ⑥<i> <img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image001.gif\"> </i></p> <p> 由③、④ 、⑤和⑥得：$R=R_{2}=10$ $\\Omega$ </p> <p> $\\mathrm{L_{2}}$的额定功率</p> <p> $_{}$ </p> <p>当$\\mathrm{S_{1}S_{2}S_{4}}$均闭合，$\\mathrm{S_{3}}$断开时，$\\mathrm{L_{1}L_{2}}$被短路，依题意有：</p> <p>$1\\,\\mathrm{min}$内电流产生的热量</p> <p> $_{}$ <br>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图21所示，已知小灯泡L$_{1}$的额定电压为$2\\,\\mathrm{V}$，L$_{2}$的额定电压为$6\\,\\mathrm{V}$，电源电压保持不变。当开关S$_{1}$和S$_{4}$闭合，S$_{2}$和S$_{3}$断开时，电压表示数为$5\\,\\mathrm{V}$，L$_{1}$实际消耗的[图]功率为其额定功率的$_{}$；当开关S$_{1}$和S$_{2}$闭合，S$_{3}$和S$_{4}$断开时，电压表的示数为$3\\,\\mathrm{V}$；当开关S$_{1}$和S$_{3}$闭合，S$_{2}$和S$_{4}$断开时，电流表的示数为$0.5\\,\\mathrm{A}$。设温度对电阻的影响可以不计，求L$_{2}$的额定功率为多少？当S$_{1}$S$_{2}$S$_{4}$均闭合，S$_{3}$断开时，$1\\,\\mathrm{min}$内电流产生的热量为多少？\n [图]",
+  "answerText": "解：设电源电压为U\n 因为$P=UI$ ，$I=U/R$ ，$Q=I^{2}Rt$ (以上每写对一个公式给，最多给2分)\n 所以，当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{4}}$闭合，$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$断开时，R与$\\mathrm{L_{1}}$串联（$\\mathrm{L_{2}}$短路），依题意有：\n [图]$_{}$ \n [图]\n $U=U_{1}+5=1\\,\\mathrm{V}+5\\,\\mathrm{V}=6\\,\\mathrm{V}$ \n $U_{1}=I_{1}R_{1}$ ①\n $U-U_{2}=I_{1}R$ ② \n 当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{3}}$和$\\mathrm{S_{4}}$断开时，R与$\\mathrm{L_{2}}$串联，依题意有：\n U_{2}=I_{2}R_{2}_{③}\n $U-U_{2}=I_{2}R$ ④ \n 由①、②_{、}_{③}_{和}④得\n $_{}$ ⑤ \n 当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$和$\\mathrm{S_{4}}$断开时，$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$串联，依题意有：\n $R_{1}+R$$_{2}=$ $_{}$ ⑥ [图] \n 由③、④ 、⑤和⑥得：$R=R_{2}=10$ $\\Omega$ \n $\\mathrm{L_{2}}$的额定功率\n $_{}$ \n 当$\\mathrm{S_{1}S_{2}S_{4}}$均闭合，$\\mathrm{S_{3}}$断开时，$\\mathrm{L_{1}L_{2}}$被短路，依题意有：\n $1\\,\\mathrm{min}$内电流产生的热量\n $_{}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image001.gif",
+      "local": "images/f3/f3a5ff329a56e2e2c7610239f99bf8e8e93aa358.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image024.gif",
+      "local": "images/78/78905e8b42d5e03234dd18c0a30f296e2ff1fa62.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image025.gif",
+      "local": "images/b1/b1535ab2e146d5e207020e73e1ebb1ff688d20a0.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image041.jpg",
+      "local": "images/06/06500dfb713a45e846bb0e2f61e7032d173c142e.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image042.gif",
+      "local": "images/19/1919ed50e78a3c06972fd21b8a49ca6f06ecde8c.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image043.jpg",
+      "local": "images/cf/cf4bbb4b14aa0b0d06c0451ad7bbefa25ccb66ed.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image044.gif",
+      "local": "images/ec/ec0a721485d104eb7f81a37be385b6c94e55abd2.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image045.gif",
+      "local": "images/82/820bc14ef41d8b6e3842249c438ac11c29207915.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image046.gif",
+      "local": "images/7c/7cf20d6a7504daf7e37a9dd18a323a53d1abf24e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/11/25/17/2014112517362084622564.files/image047.gif",
+      "local": "images/89/89b71a9a4e0a85fd231c30b38773d3c7aa04bee3.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 65,
+  "formulaFailed": 2,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_7ab99e1f2c1ca0e42f068750fa94c5c5",
+  "textHash": "78b756684273ef7f02c2",
+  "crawledAt": "2026-12-12T09:11:59.241Z"
+}

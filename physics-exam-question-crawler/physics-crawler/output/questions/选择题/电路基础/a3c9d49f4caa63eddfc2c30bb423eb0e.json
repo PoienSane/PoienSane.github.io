@@ -1,0 +1,33 @@
+{
+  "id": "a3c9d49f4caa63eddfc2c30bb423eb0e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小高同学在做电学实验时，按如图所示连接电路，电源电压不变，闭合开关后，灯L1、L2都发光，一段时间后，其中一盏灯突然熄灭，而电流表、电压表的示数都不变．产生这一现象的原因是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/25/08/e36ec121/SYS201908250809274405725450_ST/SYS201908250809274405725450_ST.001.png\" width=\"152\" height=\"76\"></p><p>A．灯L1短路B．灯L2短路C．灯L1断路D．灯L2断路</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】观察电路图，两盏灯是并联关系，电压表测量的支路电压等于电源电压，电流表测量灯L2电流，结果电流表示数不变，说明灯L2这个支路没有变化，既没有短路也没有短路，答案BD错。如果灯L1短路，那么灯L1不会亮，而且和灯L2并联，灯L2也会被短路，两个灯都不会亮，A错。灯L1断路的情况会使得灯L1不亮，电路总电流减小，但是电压表测量电源电压不会变，电流表测量灯L2这个支路电流也不会变化，C对。</p>",
+  "answerIsImage": false,
+  "stemText": "小高同学在做电学实验时，按如图所示连接电路，电源电压不变，闭合开关后，灯L1、L2都发光，一段时间后，其中一盏灯突然熄灭，而电流表、电压表的示数都不变．产生这一现象的原因是（ ）\n[图]\nA．灯L1短路B．灯L2短路C．灯L1断路D．灯L2断路",
+  "answerText": "C 【解析】观察电路图，两盏灯是并联关系，电压表测量的支路电压等于电源电压，电流表测量灯L2电流，结果电流表示数不变，说明灯L2这个支路没有变化，既没有短路也没有短路，答案BD错。如果灯L1短路，那么灯L1不会亮，而且和灯L2并联，灯L2也会被短路，两个灯都不会亮，A错。灯L1断路的情况会使得灯L1不亮，电路总电流减小，但是电压表测量电源电压不会变，电流表测量灯L2这个支路电流也不会变化，C对。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/25/08/e36ec121/SYS201908250809274405725450_ST/SYS201908250809274405725450_ST.001.png",
+      "local": "images/1b/1b9d60ac2325ad0c0963ce87386e12cb487e3039.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a3c9d49f4caa63eddfc2c30bb423eb0e",
+  "textHash": "84268816a9971ac92cf4",
+  "crawledAt": "2026-12-12T09:28:22.297Z"
+}

@@ -1,0 +1,165 @@
+{
+  "id": "42ef5aa27d48254ad6cef249230b5b97",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年北京市海淀区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "如图所示电路中，电源两端电压保持不变，滑动变阻器的最大阻值为R．当开关S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P移到A端时，电阻$\\mathrm{R_{2}}$的电功率为$\\mathrm{P_{2}}$，电流表的示数为$\\mathrm{I_{1}}$；当开关S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时（滑片P位置不变），电阻$\\mathrm{R_{2}}$的电功率为$\\mathrm{P_{2}}$'，电流表的示数为$\\mathrm{I_{2}}$，且$\\mathrm{P_{2}}$：$\\mathrm{P_{2}}$'$=16$：25；当开关S闭合，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开，滑动变阻器的滑片P移到某点C（图中未画出）时，滑动变阻器接入电路的电阻为$R_{C}$，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，已知$\\mathrm{U_{1}}$：$U_{2}=1$：2，这时$\\mathrm{R_{2}}$的电功率为$9\\,\\mathrm{W}$，$R_{C}$的电功率为$3\\,\\mathrm{W}$．<br>（1）求$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值；<br>（2）求$R_{A}$与$R_{C}$的比值；<br>（3）若通过闭合或断开开关及移动滑动变阻器的滑片P，使电路的电功率达到最大，求此时的电功率$P_{m}$．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>先画出三种情况的等效电路图：",
+  "analysis": "（1）根据$P=I^{2}R$分别表示出图1和图2中电阻$\\mathrm{R_{2}}$的电功率，结合功率之比即可求出两电路的电流关系；<br>（2）根据串联电路的特点和欧姆定律表示出图1和图2中电源的电压，利用电源的电压不变和电流关系得出电阻之间的关系，根据串联电路的电流特点和欧姆定律表示出图3中两电压表的示数，利用示数关系求出电阻之间的关系，再根据$P=I^{2}R$表示出$\\mathrm{R_{2}}$和$R_{C}$消耗的电功率即可求出两电阻的阻值关系，联立以上等式即可求出电阻之间的关系；<br>（3）根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/0.png\">可知，当开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路中的总电阻最小，电路的电功率最大，根据串联电路的特点和欧姆定律表示出图3、图4中电源的电压结合电阻关系求出电流关系，根据$P=I^{2}R$表示出图4中的总功率结合电流关系和电阻关系即可求出此时的电功率$P_{m}$．<br><em>解答：</em>解：当开关S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P移到A端时，等效电路图如图1所示；<br>当开关S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时（滑片P位置不变），等效电路图如图2所示；<br>当开关S闭合，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开，滑动变阻器的滑片P移到某点C时，等效电路图如图3所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/images1.png\"><br>（1）图甲和图乙中，<br>∵$P=I^{2}R$，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/2.png\">$=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/3.png\">）$^{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/4.png\">，<br>解得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/6.png\">；<br>（2）∵电源的电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/9.png\">，<br>整理可得：$5R_{1}+R_{2}=4R_{A}----------------$①<br>图3中，<br>∵串联电路中各处的电流相等，且I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/10.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/14.png\">，<br>整理可得：$2R_{1}+R_{C}=R_{2}----------------$②<br>∵$P=I^{2}R$，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/15.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/16.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/17.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/18.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/19.png\">---------③<br>由①②③可得：$R_{2}=3R_{C}$，$R_{1}=R_{C}$，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/20.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/21.png\">；<br>（3）由于电源的电压一定，当开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路中的总电阻最小，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/22.png\">可知电路的电功率最大，<br>此时等效电路图如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/images24.png\"><br>图3和图4中，<br>∵电源的电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/23.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/24.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/25.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/26.png\">，<br>图4中，<br>$P_{max}=I_{4}^{2}R_{2}=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/27.png\">$\\mathrm{I_{3}}$）$^{2}R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/28.png\">$I_{3}^{2}R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/29.png\">$\\times P_{R2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/30.png\">$\\times 9\\,\\mathrm{W}=25\\,\\mathrm{W}$．<br>答：（1）$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值为4：5；<br>（2）$R_{A}$与$R_{C}$的比值为2：1；<br>（3）通过闭合或断开开关及移动滑动变阻器的滑片P，使电路的电功率达到最大，此时的电功率为$25\\,\\mathrm{W}$．<br><em>点评：</em>本题是有关串联电路特点和欧姆定律、电功率的综合计算题目，在解题过程中，注意电路的分析，根据已知条件分析出各种情况下的等效电路图，同时要注意在串联电路中各物理量之间的关系，结合题目中给出的已知条件进行解决．",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，电源两端电压保持不变，滑动变阻器的最大阻值为R．当开关S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P移到A端时，电阻$\\mathrm{R_{2}}$的电功率为$\\mathrm{P_{2}}$，电流表的示数为$\\mathrm{I_{1}}$；当开关S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时（滑片P位置不变），电阻$\\mathrm{R_{2}}$的电功率为$\\mathrm{P_{2}}$'，电流表的示数为$\\mathrm{I_{2}}$，且$\\mathrm{P_{2}}$：$\\mathrm{P_{2}}$'$=16$：25；当开关S闭合，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开，滑动变阻器的滑片P移到某点C（图中未画出）时，滑动变阻器接入电路的电阻为$R_{C}$，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，已知$\\mathrm{U_{1}}$：$U_{2}=1$：2，这时$\\mathrm{R_{2}}$的电功率为$9\\,\\mathrm{W}$，$R_{C}$的电功率为$3\\,\\mathrm{W}$．\n（1）求$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值；\n（2）求$R_{A}$与$R_{C}$的比值；\n（3）若通过闭合或断开开关及移动滑动变阻器的滑片P，使电路的电功率达到最大，求此时的电功率$P_{m}$．\n[图]",
+  "answerText": "分析：先画出三种情况的等效电路图： （1）根据$P=I^{2}R$分别表示出图1和图2中电阻$\\mathrm{R_{2}}$的电功率，结合功率之比即可求出两电路的电流关系；\n（2）根据串联电路的特点和欧姆定律表示出图1和图2中电源的电压，利用电源的电压不变和电流关系得出电阻之间的关系，根据串联电路的电流特点和欧姆定律表示出图3中两电压表的示数，利用示数关系求出电阻之间的关系，再根据$P=I^{2}R$表示出$\\mathrm{R_{2}}$和$R_{C}$消耗的电功率即可求出两电阻的阻值关系，联立以上等式即可求出电阻之间的关系；\n（3）根据P=[图]可知，当开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路中的总电阻最小，电路的电功率最大，根据串联电路的特点和欧姆定律表示出图3、图4中电源的电压结合电阻关系求出电流关系，根据$P=I^{2}R$表示出图4中的总功率结合电流关系和电阻关系即可求出此时的电功率$P_{m}$．\n解答：解：当开关S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P移到A端时，等效电路图如图1所示；\n当开关S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时（滑片P位置不变），等效电路图如图2所示；\n当开关S闭合，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开，滑动变阻器的滑片P移到某点C时，等效电路图如图3所示．\n[图]\n（1）图甲和图乙中，\n∵$P=I^{2}R$，\n∴[图]$=$[图]$=$（[图]）$^{2}=$[图]，\n解得：[图]$=$[图]；\n（2）∵电源的电压不变，\n∴[图]$=$[图]$=$[图]，\n整理可得：$5R_{1}+R_{2}=4R_{A}----------------$①\n图3中，\n∵串联电路中各处的电流相等，且I=[图]，\n∴[图]$=$[图]$=$[图]$=$[图]，\n整理可得：$2R_{1}+R_{C}=R_{2}----------------$②\n∵$P=I^{2}R$，\n∴[图]$=$[图]$=$[图]$=$[图]$=$[图]---------③\n由①②③可得：$R_{2}=3R_{C}$，$R_{1}=R_{C}$，[图]$=$[图]；\n（3）由于电源的电压一定，当开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路中的总电阻最小，根据P=[图]可知电路的电功率最大，\n此时等效电路图如下图所示：\n[图]\n图3和图4中，\n∵电源的电压不变，\n∴[图]$=$[图]$=$[图]$=$[图]，\n图4中，\n$P_{max}=I_{4}^{2}R_{2}=$（[图]$\\mathrm{I_{3}}$）$^{2}R_{2}=$[图]$I_{3}^{2}R_{2}=$[图]$\\times P_{R2}=$[图]$\\times 9\\,\\mathrm{W}=25\\,\\mathrm{W}$．\n答：（1）$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值为4：5；\n（2）$R_{A}$与$R_{C}$的比值为2：1；\n（3）通过闭合或断开开关及移动滑动变阻器的滑片P，使电路的电功率达到最大，此时的电功率为$25\\,\\mathrm{W}$．\n点评：本题是有关串联电路特点和欧姆定律、电功率的综合计算题目，在解题过程中，注意电路的分析，根据已知条件分析出各种情况下的等效电路图，同时要注意在串联电路中各物理量之间的关系，结合题目中给出的已知条件进行解决．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_ST/images0.png",
+      "local": "images/7b/7b1cd60091c360a93f5888e497459ae8a1032391.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/0.png",
+      "local": "images/9a/9a3910f55ba2b261f0b0959612ea2e5802f19de7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/images1.png",
+      "local": "images/4e/4ebb9d94863a649d1770677fa0f43e1b64862591.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/1.png",
+      "local": "images/34/34e52ad265b6f9524143655566c5ef63717bcc95.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/2.png",
+      "local": "images/d6/d619bb47aa2454a2a59aa3f2f42d392bd5e7bd04.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/3.png",
+      "local": "images/2b/2beb95dbe56ed4b0dbb6feb8f24efbc107822d5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/4.png",
+      "local": "images/7c/7c608b2db039edc7e62fd6955f23349a206822fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/5.png",
+      "local": "images/2c/2c09f281e65ed4bfcc17f9e41609108558910261.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/6.png",
+      "local": "images/36/36d5cf6d63a3ece5cfd80879601273ec6a8c0abe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/7.png",
+      "local": "images/67/677041dd2da71a703a9069f16509c2fcc93c92a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/8.png",
+      "local": "images/e8/e8467d531f8d3da5d112d43cacefaf204d00e94b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/9.png",
+      "local": "images/22/22f180bee033f0f6d72329852435329d2f9646f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/10.png",
+      "local": "images/e7/e7e9bc7a7a3747c761451c5d971fa0f3a8f8091d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/11.png",
+      "local": "images/c4/c485cd7b1f679b0f893fc73b4ec77d59f3e0de2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/12.png",
+      "local": "images/56/56968e5f276927a26d94ca95253488b524aadd88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/13.png",
+      "local": "images/00/00e8f9dd472f95536b195eecf4b64c0a532bea9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/14.png",
+      "local": "images/aa/aa6ff0894ee919c371268b35075cdd078ffd489c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/15.png",
+      "local": "images/e5/e5da9d3a075c2922ab5c8c3da90d36cca6cccbba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/16.png",
+      "local": "images/b0/b0f54c0bd58d9c5c6095f2604d2ffa743cf93ee5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/17.png",
+      "local": "images/9b/9bc116cfe48958d4cf4c29812b4f11cb8b61a75d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/18.png",
+      "local": "images/7f/7f0031874ab4fd4fc5ff333209f622c23f34f13d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/19.png",
+      "local": "images/ca/ca8089b26c74b0512330ee0d0fbd389696d18909.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/20.png",
+      "local": "images/0b/0b8f7e0f295efda8ccdabd6f1cc1a6ec4ba75eb5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/21.png",
+      "local": "images/fb/fb895c2a0f95ad2fd8ee6e26d7f4a9f105f74541.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/22.png",
+      "local": "images/47/4756dd31e2b7e252be5a9ee4be2edc3ffaf3f23e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/images24.png",
+      "local": "images/1e/1ef4506d64e3ce7845450f4dfd289509c880b4ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/23.png",
+      "local": "images/39/399eecf268d377bd1cb3fbcdfe39020129397249.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/24.png",
+      "local": "images/c6/c6373bfaa23ba525ec58e45d4092c490948be8e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/25.png",
+      "local": "images/ec/ec84d63c0cb8da814735d45e91e4189b0e8f77c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/26.png",
+      "local": "images/23/230a817931e8c965d4afd8623e1561de137052f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/27.png",
+      "local": "images/eb/eb63ef64c5096888fb8d0f1049f3017101bfd505.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/28.png",
+      "local": "images/89/8930db89a8aa6dd34b69117d66dffcc37c15c53c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/29.png",
+      "local": "images/4e/4e6460878c198b0184fbc1b904ba593ba2b08b06.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152125329543247/SYS201310241521253295432037_DA/30.png",
+      "local": "images/92/9229a8b6c5362785e83c461573e278b799992184.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 82,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_42ef5aa27d48254ad6cef249230b5b97",
+  "textHash": "ad05dcb86c60cc9f1a5a",
+  "crawledAt": "2026-12-12T09:58:01.192Z"
+}

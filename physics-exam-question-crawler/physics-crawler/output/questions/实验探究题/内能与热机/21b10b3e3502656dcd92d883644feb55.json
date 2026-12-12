@@ -1,0 +1,37 @@
+{
+  "id": "21b10b3e3502656dcd92d883644feb55",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小聪做“观察水的沸腾”实验时，用了$2.5\\,\\mathrm{g}$的酒精将$250\\,\\mathrm{g}$的水从$60^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$，水的比热容是$4.2\\times 10^{3}\\,\\mathrm{J}/$（㎏?$^\\circ\\mathrm{C}$） 酒精的热值$3.0\\times 10^{7}\\,\\mathrm{J}/$㎏<br>问：<br>（1）水吸收的热量是多少J？<br>（2）酒精完全燃烧放出的热量是多少J？<br>（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率是多少？</p>",
+  "options": [],
+  "answer": "已知：$m_{\\text{酒}}=2.5\\,\\mathrm{g}=2.5\\times 10^{-3}\\,\\mathrm{kg}$，$m_{\\text{水}}=250\\,\\mathrm{g}=0.25\\,\\mathrm{kg}$，$t_{1}=60^\\circ\\mathrm{C}$，$t_{2}=100^\\circ\\mathrm{C}$，$c=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$q=3.0\\times 10^{7}\\,\\mathrm{J/kg}$<br>求：（1）水吸收的热量$Q_{\\text{吸}}$，（2）酒精完全燃烧放出的热量$Q_{\\text{放}}$，（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率$\\eta$<br>解：（1）水吸收的热量：<br>$Q_{\\text{吸}}=cm_{\\text{水}}$（$t_{2}-t_{1}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.25\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-60^\\circ\\mathrm{C}$）$=4.2\\times 10^{4}\\,\\mathrm{J}$；<br>（2）酒精完全燃烧放出的热量：<br>$Q_{\\text{放}}=m_{\\text{酒}}q=2.5\\times 10^{-3}\\,\\mathrm{kg}\\times 3.0\\times 10^{7}\\,\\mathrm{J/kg}=7.5\\times 10^{4}\\,\\mathrm{J}$；<br>（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/256976.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/344648.png\">$\\times 100\\%=56\\%$．<br>答：（1）水吸收的热量是$4.2\\times 10^{4}\\,\\mathrm{J}$；<br>（2）酒精完全燃烧放出的热量是$7.5\\times 10^{4}\\,\\mathrm{J}$；<br>（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率是56%．<br>分析：（1）已知水的质量、水的初温和末温、水的比热容，根据$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量；<br>（2）知道酒精的质量和燃料的热值，根据$Q=mq$求出酒精完全燃烧放出的热量；<br>（3）水吸收的热量除去酒精完全燃烧所放出的热量即可得出百分率．<br>点评：本题考查了吸热公式、燃料放出热量和效率的计算，计算过程要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小聪做“观察水的沸腾”实验时，用了$2.5\\,\\mathrm{g}$的酒精将$250\\,\\mathrm{g}$的水从$60^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$，水的比热容是$4.2\\times 10^{3}\\,\\mathrm{J}/$（㎏?$^\\circ\\mathrm{C}$） 酒精的热值$3.0\\times 10^{7}\\,\\mathrm{J}/$㎏\n问：\n（1）水吸收的热量是多少J？\n（2）酒精完全燃烧放出的热量是多少J？\n（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率是多少？",
+  "answerText": "已知：$m_{\\text{酒}}=2.5\\,\\mathrm{g}=2.5\\times 10^{-3}\\,\\mathrm{kg}$，$m_{\\text{水}}=250\\,\\mathrm{g}=0.25\\,\\mathrm{kg}$，$t_{1}=60^\\circ\\mathrm{C}$，$t_{2}=100^\\circ\\mathrm{C}$，$c=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$q=3.0\\times 10^{7}\\,\\mathrm{J/kg}$\n求：（1）水吸收的热量$Q_{\\text{吸}}$，（2）酒精完全燃烧放出的热量$Q_{\\text{放}}$，（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率$\\eta$\n解：（1）水吸收的热量：\n$Q_{\\text{吸}}=cm_{\\text{水}}$（$t_{2}-t_{1}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.25\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-60^\\circ\\mathrm{C}$）$=4.2\\times 10^{4}\\,\\mathrm{J}$；\n（2）酒精完全燃烧放出的热量：\n$Q_{\\text{放}}=m_{\\text{酒}}q=2.5\\times 10^{-3}\\,\\mathrm{kg}\\times 3.0\\times 10^{7}\\,\\mathrm{J/kg}=7.5\\times 10^{4}\\,\\mathrm{J}$；\n（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=56\\%$．\n答：（1）水吸收的热量是$4.2\\times 10^{4}\\,\\mathrm{J}$；\n（2）酒精完全燃烧放出的热量是$7.5\\times 10^{4}\\,\\mathrm{J}$；\n（3）水吸收的热量占酒精完全燃烧所放出的热量的百分率是56%．\n分析：（1）已知水的质量、水的初温和末温、水的比热容，根据$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量；\n（2）知道酒精的质量和燃料的热值，根据$Q=mq$求出酒精完全燃烧放出的热量；\n（3）水吸收的热量除去酒精完全燃烧所放出的热量即可得出百分率．\n点评：本题考查了吸热公式、燃料放出热量和效率的计算，计算过程要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/256976.png",
+      "local": "images/96/96030d06b75c974220a8bbdbde18c0be1fc9c340.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/344648.png",
+      "local": "images/03/0371d37f64db5ccfb60f87a89e70735f273295f1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_21b10b3e3502656dcd92d883644feb55",
+  "textHash": "4d993aa88f22411cfeb8",
+  "crawledAt": "2026-12-12T09:25:58.818Z"
+}

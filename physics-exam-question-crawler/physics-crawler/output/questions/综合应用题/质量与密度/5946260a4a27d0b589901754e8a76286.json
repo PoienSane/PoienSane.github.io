@@ -1,0 +1,37 @@
+{
+  "id": "5946260a4a27d0b589901754e8a76286",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/16/7741a765.png\">（2010?密云县二模）小成用滑轮组打捞水中物体A，工作时小成站在长方体水泥块B上．当物体完全在水中以$0.2\\,\\mathrm{m/s}$的速度匀速上升时，小成竖直向下拉绳的力为$\\mathrm{F_{1}}$，此时滑轮组的机械效率为80%，水泥块B对水平地面的压强为$p_{1}$，当物体完全在空气中匀速上升时，小成竖直向下拉绳的力为$\\mathrm{F_{2}}$，此时滑轮组的机械效率为84%，水泥块B对水平地面的压强为$p_{2}$．已知：物体A的体积为$2.5\\times 10^{-2}\\,\\mathrm{m^{3}}$，$p_{1}$：$p_{2}=4$：3，小成的质量为$64\\,\\mathrm{kg}$．不计绳重和摩擦，g取$10\\,\\mathrm{N/kg}$．求：<br>（1）物体A的密度．<br>（2）物体A完全在水中被匀速提升时，拉力F1的功率P．<br>（3）水泥块B的质量．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>当A在水中匀速上升时，对A和动滑轮进行受力分析，对小成和水泥块B看作一个整体进行受力分析；物体A完全在空气中匀速上升时，将动滑轮和物体A看作一个整体，将小成和水泥块B看作一个整体，进行受力分析；列出等式求出物体A的密度；<br>拉力$\\mathrm{F_{1}}$的功率和水泥块B的质量．</p><p><em>解答：</em>解：物体A完全在水中匀速上升时，将动滑轮和物体A看作一个整体，受力情况如图4所示．将小成和水泥块B看作一个整体，受力情况如图5所示．<br>物体A完全在空气中匀速上升时，将动滑轮和物体A看作一个整体，受力情况如图6所示．将小成和水泥块B看作一个整体，受力情况如图7所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/16/ec1dfd62.png\"> <br>（1）A在水中所受浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{A}=1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2.5\\times 10^{-2}\\,\\mathrm{m^{3}}=250\\,\\mathrm{N}$；<br>$80\\%=$<table><tbody><tr><td>GA-F浮</td></tr><tr><td>$GA-F_{\\text{浮}}+G$动</td></tr></tbody></table>$=$<table><tbody><tr><td>GA-250N</td></tr><tr><td>GA-250N+G动</td></tr></tbody></table>…①；<br>$84\\%=$<table><tbody><tr><td>GA</td></tr><tr><td>GA+G动</td></tr></tbody></table>…②；<br>由①②式可得：$G_{A}=1050\\,\\mathrm{N}$；$m_{A}=105\\,\\mathrm{kg}$；$G_{\\text{动}}=220\\,\\mathrm{N}$；$m_{\\text{动}}=20\\,\\mathrm{kg}$；<br>$\\rho _{A}=$<table><tbody><tr><td>mA</td></tr><tr><td>V</td></tr></tbody></table>$=$<table><tbody><tr><td>$105\\,\\mathrm{kg}$</td></tr><tr><td>$2.5\\times 10-2\\,\\mathrm{m}3$</td></tr></tbody></table>$=4.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>答：物体A的密度为$4.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（2）$2\\,\\mathrm{F}_{1}+F_{\\text{浮}}=G_{\\text{动}}+G_{A}$；<br>$2\\,\\mathrm{F}_{1}+250\\,\\mathrm{N}=G_{\\text{动}}+G_{A}$；…③<br>$2\\,\\mathrm{F}_{2}=G_{\\text{动}}+G_{A}$；…④<br>$F_{1}+N_{1}=G_{\\text{人}}+G_{B}$；<br>$F_{1}+N_{1}=640\\,\\mathrm{N}+G_{B}$；…⑤<br>$F_{2}+N_{2}=G_{\\text{人}}+G_{B}$；<br>$F_{2}+N_{2}=640\\,\\mathrm{N}+G_{B}$；…⑥<br>将$G_{A}=1050\\,\\mathrm{N}$、$G_{\\text{动}}=200\\,\\mathrm{N}$代入③得：<br>$F_{1}=500\\,\\mathrm{N}$；<br>拉力$\\mathrm{F_{1}}$的功率$P=F_{1}\\,\\mathrm{V}=500\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m/s}=200\\,\\mathrm{W}$；<br>答：拉力$\\mathrm{F_{1}}$的功率为$200\\,\\mathrm{W}$；<br>（3）将$G_{A}=1050\\,\\mathrm{N}$、$G_{\\text{动}}=200\\,\\mathrm{N}$代入④得：<br>$F_{2}=625\\,\\mathrm{N}$；<br>由⑤⑥式得$F_{1}-F_{2}=N_{2}-N_{1}$；…⑤<br>由$p_{1}$：$p_{2}=4$：3可得$\\mathrm{N_{1}}$：$N_{2}=4$：3；<br>所以$N_{1}=$<table><tbody><tr><td>4</td></tr><tr><td>3</td></tr></tbody></table>$\\mathrm{N_{2}}$；<br>将$F_{1}=500\\,\\mathrm{N}$；$N_{1}=$<table><tbody><tr><td>4</td></tr><tr><td>3</td></tr></tbody></table>$\\mathrm{N_{2}}$；<br>代入⑤式得：<br>$N_{1}=500\\,\\mathrm{N}$；<br>$G_{B}=360\\,\\mathrm{N}$；<br>水泥块B的质量$m_{B}=$<table><tbody><tr><td>GB</td></tr><tr><td>g</td></tr></tbody></table>$=$<table><tbody><tr><td>$360\\,\\mathrm{N}$</td></tr><tr><td>$10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=36\\,\\mathrm{kg}$．<br>答：水泥块B的质量为$36\\,\\mathrm{kg}$．</p><p><em>点评：</em>本题考查密度、拉力、质量的计算，关键是公式及其变形的灵活运用，难点是对物体进行受力分析，本题比较复杂，解题过程中一定要仔细认真．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2010?密云县二模）小成用滑轮组打捞水中物体A，工作时小成站在长方体水泥块B上．当物体完全在水中以$0.2\\,\\mathrm{m/s}$的速度匀速上升时，小成竖直向下拉绳的力为$\\mathrm{F_{1}}$，此时滑轮组的机械效率为80%，水泥块B对水平地面的压强为$p_{1}$，当物体完全在空气中匀速上升时，小成竖直向下拉绳的力为$\\mathrm{F_{2}}$，此时滑轮组的机械效率为84%，水泥块B对水平地面的压强为$p_{2}$．已知：物体A的体积为$2.5\\times 10^{-2}\\,\\mathrm{m^{3}}$，$p_{1}$：$p_{2}=4$：3，小成的质量为$64\\,\\mathrm{kg}$．不计绳重和摩擦，g取$10\\,\\mathrm{N/kg}$．求：\n（1）物体A的密度．\n（2）物体A完全在水中被匀速提升时，拉力F1的功率P．\n（3）水泥块B的质量．",
+  "answerText": "分析：当A在水中匀速上升时，对A和动滑轮进行受力分析，对小成和水泥块B看作一个整体进行受力分析；物体A完全在空气中匀速上升时，将动滑轮和物体A看作一个整体，将小成和水泥块B看作一个整体，进行受力分析；列出等式求出物体A的密度；\n拉力$\\mathrm{F_{1}}$的功率和水泥块B的质量．\n解答：解：物体A完全在水中匀速上升时，将动滑轮和物体A看作一个整体，受力情况如图4所示．将小成和水泥块B看作一个整体，受力情况如图5所示．\n物体A完全在空气中匀速上升时，将动滑轮和物体A看作一个整体，受力情况如图6所示．将小成和水泥块B看作一个整体，受力情况如图7所示．\n[图] \n（1）A在水中所受浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{A}=1000\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2.5\\times 10^{-2}\\,\\mathrm{m^{3}}=250\\,\\mathrm{N}$；\n$80\\%=$GA-F浮 | \n$GA-F_{\\text{浮}}+G$动 | \n$=$GA-250N | \nGA-250N+G动 | \n…①；\n$84\\%=$GA | \nGA+G动 | \n…②；\n由①②式可得：$G_{A}=1050\\,\\mathrm{N}$；$m_{A}=105\\,\\mathrm{kg}$；$G_{\\text{动}}=220\\,\\mathrm{N}$；$m_{\\text{动}}=20\\,\\mathrm{kg}$；\n$\\rho _{A}=$mA | \nV | \n$=$$105\\,\\mathrm{kg}$ | \n$2.5\\times 10-2\\,\\mathrm{m}3$ | \n$=4.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n答：物体A的密度为$4.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（2）$2\\,\\mathrm{F}_{1}+F_{\\text{浮}}=G_{\\text{动}}+G_{A}$；\n$2\\,\\mathrm{F}_{1}+250\\,\\mathrm{N}=G_{\\text{动}}+G_{A}$；…③\n$2\\,\\mathrm{F}_{2}=G_{\\text{动}}+G_{A}$；…④\n$F_{1}+N_{1}=G_{\\text{人}}+G_{B}$；\n$F_{1}+N_{1}=640\\,\\mathrm{N}+G_{B}$；…⑤\n$F_{2}+N_{2}=G_{\\text{人}}+G_{B}$；\n$F_{2}+N_{2}=640\\,\\mathrm{N}+G_{B}$；…⑥\n将$G_{A}=1050\\,\\mathrm{N}$、$G_{\\text{动}}=200\\,\\mathrm{N}$代入③得：\n$F_{1}=500\\,\\mathrm{N}$；\n拉力$\\mathrm{F_{1}}$的功率$P=F_{1}\\,\\mathrm{V}=500\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m/s}=200\\,\\mathrm{W}$；\n答：拉力$\\mathrm{F_{1}}$的功率为$200\\,\\mathrm{W}$；\n（3）将$G_{A}=1050\\,\\mathrm{N}$、$G_{\\text{动}}=200\\,\\mathrm{N}$代入④得：\n$F_{2}=625\\,\\mathrm{N}$；\n由⑤⑥式得$F_{1}-F_{2}=N_{2}-N_{1}$；…⑤\n由$p_{1}$：$p_{2}=4$：3可得$\\mathrm{N_{1}}$：$N_{2}=4$：3；\n所以$N_{1}=$4 | \n3 | \n$\\mathrm{N_{2}}$；\n将$F_{1}=500\\,\\mathrm{N}$；$N_{1}=$4 | \n3 | \n$\\mathrm{N_{2}}$；\n代入⑤式得：\n$N_{1}=500\\,\\mathrm{N}$；\n$G_{B}=360\\,\\mathrm{N}$；\n水泥块B的质量$m_{B}=$GB | \ng | \n$=$$360\\,\\mathrm{N}$ | \n$10\\,\\mathrm{N/kg}$ | \n$=36\\,\\mathrm{kg}$．\n答：水泥块B的质量为$36\\,\\mathrm{kg}$．\n点评：本题考查密度、拉力、质量的计算，关键是公式及其变形的灵活运用，难点是对物体进行受力分析，本题比较复杂，解题过程中一定要仔细认真．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/16/7741a765.png",
+      "local": "images/80/8067877915420946f362ecbf157617d26e44e28b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/16/ec1dfd62.png",
+      "local": "images/7f/7fedd7050fa91f46ca37b260ee6f27f7b7bfa5ef.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 61,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5946260a4a27d0b589901754e8a76286",
+  "textHash": "6bfa2ad317871ad0175f",
+  "crawledAt": "2026-12-12T09:01:07.581Z"
+}

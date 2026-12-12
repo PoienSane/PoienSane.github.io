@@ -1,0 +1,37 @@
+{
+  "id": "f7a84865d61a5af25014836b1ffd4a39",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图为电路元件A和B的I-U图象，根据图象提供的信息，选出正确的选项<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500174212520282.png\"><table><tbody><tr><td>A．元件A的阻值为$10\\,\\mathrm{\\Omega }$</td></tr><tr><td>B．原件B的阻值为$40\\,\\mathrm{\\Omega }$</td></tr><tr><td>C．若将它们并联，接在$4.0\\,\\mathrm{V}$的电源上，电路中的总电流为$0.35\\,\\mathrm{A}$</td></tr><tr><td>D．若将它们串联，接在某电源上，电路中的总电流是$0.15\\,\\mathrm{A}$，电源电压是$3\\,\\mathrm{V}$</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "<p><br>试题分析：根据欧姆定律<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001742141507.png\">可知，当导体电阻一定时，导体中的电流与电压成正比，所以导体A是定值电阻，其阻值可以通过图像中某一组数据算出，如当电压为$3\\,\\mathrm{V}$时，电流为$0.15\\,\\mathrm{A}$，元件A的电阻为$20\\,\\mathrm{\\Omega }$。而导体B的电阻随着电压的增大而减小，不同电压时电阻不同。若把它们并联在$4\\,\\mathrm{V}$的电源上，并联各支路两端电压都等于电源电压，总电流等于各支路电流之和，由图可知，当$U=4\\,\\mathrm{V}$时，$I_{A}=0.2\\,\\mathrm{A}$，$I_{B}=0.15\\,\\mathrm{A}$，干路电流为$0.35\\,\\mathrm{A}$。若把它们串联接到电路中，串联电流处处相等，电源电压等于各部分电路两端电压之和，由图可知，当$I=0.15\\,\\mathrm{A}$时，$U_{A}=3\\,\\mathrm{V}$，$U_{B}=4\\,\\mathrm{V}$，电源电压$U=7\\,\\mathrm{V}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图为电路元件A和B的I-U图象，根据图象提供的信息，选出正确的选项\n[图]A．元件A的阻值为$10\\,\\mathrm{\\Omega }$ | \nB．原件B的阻值为$40\\,\\mathrm{\\Omega }$ | \nC．若将它们并联，接在$4.0\\,\\mathrm{V}$的电源上，电路中的总电流为$0.35\\,\\mathrm{A}$ | \nD．若将它们串联，接在某电源上，电路中的总电流是$0.15\\,\\mathrm{A}$，电源电压是$3\\,\\mathrm{V}$ |",
+  "answerText": "C \n试题分析：根据欧姆定律[图]可知，当导体电阻一定时，导体中的电流与电压成正比，所以导体A是定值电阻，其阻值可以通过图像中某一组数据算出，如当电压为$3\\,\\mathrm{V}$时，电流为$0.15\\,\\mathrm{A}$，元件A的电阻为$20\\,\\mathrm{\\Omega }$。而导体B的电阻随着电压的增大而减小，不同电压时电阻不同。若把它们并联在$4\\,\\mathrm{V}$的电源上，并联各支路两端电压都等于电源电压，总电流等于各支路电流之和，由图可知，当$U=4\\,\\mathrm{V}$时，$I_{A}=0.2\\,\\mathrm{A}$，$I_{B}=0.15\\,\\mathrm{A}$，干路电流为$0.35\\,\\mathrm{A}$。若把它们串联接到电路中，串联电流处处相等，电源电压等于各部分电路两端电压之和，由图可知，当$I=0.15\\,\\mathrm{A}$时，$U_{A}=3\\,\\mathrm{V}$，$U_{B}=4\\,\\mathrm{V}$，电源电压$U=7\\,\\mathrm{V}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500174212520282.png",
+      "local": "images/4d/4dade843f267a7dfe89d6b05834d35b55eb79768.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001742141507.png",
+      "local": "images/b8/b8fedcbe28a65cb16ffc77e696fb6a9c1435a13e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f7a84865d61a5af25014836b1ffd4a39",
+  "textHash": "2132953b38850409d8a2",
+  "crawledAt": "2026-12-12T08:46:03.168Z"
+}

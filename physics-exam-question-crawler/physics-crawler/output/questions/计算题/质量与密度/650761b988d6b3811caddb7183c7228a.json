@@ -1,0 +1,53 @@
+{
+  "id": "650761b988d6b3811caddb7183c7228a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年福建省厦门市思明区中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "新材料碳纤维以其高强度、高耐热、密度小等卓越的物理性能，最早被应用于军事、航天等领域，现已逐步进入民用领域．图是首次应用碳纤维的兰博基尼概念跑车．<br>（1）该跑车的总质量是$996\\,\\mathrm{kg}$，车轮与地面的接触总面积是$0.08\\,\\mathrm{m^{2}}$，当跑车静止放在水平展台上时，对台面的压强是多少？<br>（2）未用新材料前，跑车的车身壳体部分采用钢材料制造，质量为$93.6\\,\\mathrm{kg}$，当这部分改用碳纤维制造后，质量减少了多少千克？<br>（$\\rho _{\\text{钢}}=7.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$\\rho _{\\text{碳纤维}}=1.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）跑车静止放在水平展台上时，对水平展台的压力和自身的重力相等，根据$G=mg$求出其大小，然后利用压强公式求出对台面的压强；<br>（2）根据密度公式先求出所需钢材的体积即为新材料的体积，再根据密度公式求出所需新材料的质量，两者之差即为减少的质量．<br><em>解答：</em>已知：$m_{1}=996\\,\\mathrm{kg}$，$m_{2}=93.6\\,\\mathrm{kg}$，$S=0.08\\,\\mathrm{m^{2}}$，$\\rho _{\\text{钢}}=7.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$\\rho _{\\text{碳纤维}}=1.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$g=9.8\\,\\mathrm{N/kg}$<br>求：（1）跑车静止放在水平展台上时对台面的压强p；<br>（2）跑车的车身壳体部分采用碳纤维制造比钢材料制造减少的质量$\\Delta m$<br>解：（1）跑车静止放在水平展台上时，对台面的压力：<br>$F=G=m_{1}\\,\\mathrm{g}=996\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=9760.8\\,\\mathrm{N}$，<br>对台面的压强：<br>p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/1.png\">$=122010\\,\\mathrm{Pa}$；<br>（2）根据$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/2.png\">可得，钢材的体积：<br>$V_{\\text{钢}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/4.png\">$=1.2\\times 10^{-2}\\,\\mathrm{m^{3}}$，<br>所需碳纤维的体积：<br>$V_{\\text{碳}}=V_{\\text{钢}}=1.2\\times 10^{-2}\\,\\mathrm{m^{3}}$，<br>所需碳纤维的质量：<br>$m_{\\text{碳}}=\\rho _{\\text{碳}}\\,\\mathrm{V}_{\\text{碳}}=1.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.2\\times 10^{-2}$ $m^{3}=21.6$ kg，<br>减少的质量：<br>$\\Delta m=m_{\\text{钢}}-m_{\\text{碳}}=93.6\\,\\mathrm{kg}-21.6\\,\\mathrm{kg}=72\\,\\mathrm{kg}$．<br>答：（1）当跑车静止放在水平展台上时，对台面的压强是$122010\\,\\mathrm{Pa}$；<br>（2）当这部分改用碳纤维制造后，质量减少了72千克．<br><em>点评：</em>本题考查了压强公式、密度公式、重力公式的灵活应用，关键是知道水平面上物体的压力和自身的重力相等以及采用钢材和采用碳纤维时车身壳体部分的体积相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "新材料碳纤维以其高强度、高耐热、密度小等卓越的物理性能，最早被应用于军事、航天等领域，现已逐步进入民用领域．图是首次应用碳纤维的兰博基尼概念跑车．\n（1）该跑车的总质量是$996\\,\\mathrm{kg}$，车轮与地面的接触总面积是$0.08\\,\\mathrm{m^{2}}$，当跑车静止放在水平展台上时，对台面的压强是多少？\n（2）未用新材料前，跑车的车身壳体部分采用钢材料制造，质量为$93.6\\,\\mathrm{kg}$，当这部分改用碳纤维制造后，质量减少了多少千克？\n（$\\rho _{\\text{钢}}=7.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$\\rho _{\\text{碳纤维}}=1.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n[图]",
+  "answerText": "分析：（1）跑车静止放在水平展台上时，对水平展台的压力和自身的重力相等，根据$G=mg$求出其大小，然后利用压强公式求出对台面的压强；\n（2）根据密度公式先求出所需钢材的体积即为新材料的体积，再根据密度公式求出所需新材料的质量，两者之差即为减少的质量．\n解答：已知：$m_{1}=996\\,\\mathrm{kg}$，$m_{2}=93.6\\,\\mathrm{kg}$，$S=0.08\\,\\mathrm{m^{2}}$，$\\rho _{\\text{钢}}=7.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$\\rho _{\\text{碳纤维}}=1.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$g=9.8\\,\\mathrm{N/kg}$\n求：（1）跑车静止放在水平展台上时对台面的压强p；\n（2）跑车的车身壳体部分采用碳纤维制造比钢材料制造减少的质量$\\Delta m$\n解：（1）跑车静止放在水平展台上时，对台面的压力：\n$F=G=m_{1}\\,\\mathrm{g}=996\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=9760.8\\,\\mathrm{N}$，\n对台面的压强：\np=[图]$=$[图]$=122010\\,\\mathrm{Pa}$；\n（2）根据$\\rho =$[图]可得，钢材的体积：\n$V_{\\text{钢}}=$[图]$=$[图]$=1.2\\times 10^{-2}\\,\\mathrm{m^{3}}$，\n所需碳纤维的体积：\n$V_{\\text{碳}}=V_{\\text{钢}}=1.2\\times 10^{-2}\\,\\mathrm{m^{3}}$，\n所需碳纤维的质量：\n$m_{\\text{碳}}=\\rho _{\\text{碳}}\\,\\mathrm{V}_{\\text{碳}}=1.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.2\\times 10^{-2}$ $m^{3}=21.6$ kg，\n减少的质量：\n$\\Delta m=m_{\\text{钢}}-m_{\\text{碳}}=93.6\\,\\mathrm{kg}-21.6\\,\\mathrm{kg}=72\\,\\mathrm{kg}$．\n答：（1）当跑车静止放在水平展台上时，对台面的压强是$122010\\,\\mathrm{Pa}$；\n（2）当这部分改用碳纤维制造后，质量减少了72千克．\n点评：本题考查了压强公式、密度公式、重力公式的灵活应用，关键是知道水平面上物体的压力和自身的重力相等以及采用钢材和采用碳纤维时车身壳体部分的体积相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_ST/images0.png",
+      "local": "images/94/946637203989c790b1ca332416ad73237710573b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/0.png",
+      "local": "images/a9/a935babcb659a93b74bd27e4f83faf8f8a835858.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/1.png",
+      "local": "images/83/83e631a48a56263dfcb0684539b229cee8a7d0e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/2.png",
+      "local": "images/e7/e7f62fd490551919d840af66f9eb5ed14e7faa18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/3.png",
+      "local": "images/86/8673745decebc510194b14a33dbc1d4322df9ad7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691031_DA/4.png",
+      "local": "images/61/61db2f1f682342edcf3b985c0b29526e806de239.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_650761b988d6b3811caddb7183c7228a",
+  "textHash": "850581509d43afa30193",
+  "crawledAt": "2026-12-12T09:49:46.479Z"
+}

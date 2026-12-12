@@ -1,0 +1,33 @@
+{
+  "id": "ba632b35be36fe3bab14a93d2c2d9359",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201307/25/c78f32cb.png\">（2013?广东模拟）小波班上有一台饮水机，它的铭牌如下表，工作电路如图所示，$\\mathrm{S_{0}}$是温控开关，可以自动控制饮水机的加热或保温状态．<br> <table> <tbody> <tr> <td>热水箱容量</td> <td>$1.5\\,\\mathrm{L}$</td></tr> <tr> <td>额定电压</td> <td>$220\\,\\mathrm{V}$</td></tr> <tr> <td>加热功率</td> <td>$550\\,\\mathrm{W}$</td></tr></tbody></table>（1）将$2\\,\\mathrm{kg}$的水从$25^\\circ\\mathrm{C}$加热到$85^\\circ\\mathrm{C}$，水吸收的热量是多少？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]<br>（2）若在保温状态下，饮水机消耗的功率是$44\\,\\mathrm{W}$，则$\\mathrm{R_{2}}$的阻值是多少？<br>（3）饮水机在加热状态下将$2\\,\\mathrm{kg}$的水从$25^\\circ\\mathrm{C}$加热到$85^\\circ\\mathrm{C}$时正常工作了$20\\,\\mathrm{min}$，则饮水机消耗的电能是多少？饮水机的效率为多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道水的质量、比热容、初温和末温，根据公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量；<br>（2）由电路图可知，温控开关断开时，电路为$\\mathrm{R_{2}}$的简单电路，此时电路中的总电阻最大，电功率最小，饮水机处于保温状态，根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>求出$\\mathrm{R_{2}}$的阻值；<br>（3）根据$W=Pt$求出加热时$20\\,\\mathrm{min}$消耗的电能，水吸收的热量和消耗电能的比值即为饮水机的效率．</p><p><em>解答：</em>解：（1）水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$85^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=5.04\\times 10^{5}\\,\\mathrm{J}$；<br>（2）由P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>可得，$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>P保温</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$44\\,\\mathrm{W}$</td></tr></tbody></table>$=1100\\,\\mathrm{\\Omega }$；<br>（3）饮水机加热$20\\,\\mathrm{min}$消耗的电能：<br>$W_{\\text{电}}=P_{\\text{加热}}\\,\\mathrm{t}=550\\,\\mathrm{W}\\times 20\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$，<br>饮水机的效率：<br>$\\eta =$<table><tbody><tr><td>Q吸</td></tr><tr><td>W电</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$5.04\\times 105\\,\\mathrm{J}$</td></tr><tr><td>$6.6\\times 105\\,\\mathrm{J}$</td></tr></tbody></table>$\\times 100\\%\\approx 76.36\\%$．<br>答：（1）将$2\\,\\mathrm{kg}$的水从$25^\\circ\\mathrm{C}$加热到$85^\\circ\\mathrm{C}$，水吸收的热量是$5.04\\times 10^{5}\\,\\mathrm{J}$；<br>（2）$\\mathrm{R_{2}}$的阻值是$1100\\,\\mathrm{\\Omega }$；<br>（3）饮水机消耗的电能是$6.6\\times 10^{5}\\,\\mathrm{J}$，饮水机的效率约为76.36%．</p><p><em>点评：</em>本题考查了学生对吸热公式、电功率公式、电功公式、效率公式的掌握和运用，是一道电学与热学的综合应用题，与生活实际相联系，属于中考常见题型．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?广东模拟）小波班上有一台饮水机，它的铭牌如下表，工作电路如图所示，$\\mathrm{S_{0}}$是温控开关，可以自动控制饮水机的加热或保温状态．\n 热水箱容量 | $1.5\\,\\mathrm{L}$ | \n 额定电压 | $220\\,\\mathrm{V}$ | \n 加热功率 | $550\\,\\mathrm{W}$ | \n（1）将$2\\,\\mathrm{kg}$的水从$25^\\circ\\mathrm{C}$加热到$85^\\circ\\mathrm{C}$，水吸收的热量是多少？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]\n（2）若在保温状态下，饮水机消耗的功率是$44\\,\\mathrm{W}$，则$\\mathrm{R_{2}}$的阻值是多少？\n（3）饮水机在加热状态下将$2\\,\\mathrm{kg}$的水从$25^\\circ\\mathrm{C}$加热到$85^\\circ\\mathrm{C}$时正常工作了$20\\,\\mathrm{min}$，则饮水机消耗的电能是多少？饮水机的效率为多少？",
+  "answerText": "分析：（1）知道水的质量、比热容、初温和末温，根据公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量；\n（2）由电路图可知，温控开关断开时，电路为$\\mathrm{R_{2}}$的简单电路，此时电路中的总电阻最大，电功率最小，饮水机处于保温状态，根据P=U2 | \nR | \n求出$\\mathrm{R_{2}}$的阻值；\n（3）根据$W=Pt$求出加热时$20\\,\\mathrm{min}$消耗的电能，水吸收的热量和消耗电能的比值即为饮水机的效率．\n解答：解：（1）水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$85^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=5.04\\times 10^{5}\\,\\mathrm{J}$；\n（2）由P=U2 | \nR | \n可得，$\\mathrm{R_{2}}$的阻值：\n$R_{2}=$U2 | \nP保温 | \n$=$($220\\,\\mathrm{V})2$ | \n$44\\,\\mathrm{W}$ | \n$=1100\\,\\mathrm{\\Omega }$；\n（3）饮水机加热$20\\,\\mathrm{min}$消耗的电能：\n$W_{\\text{电}}=P_{\\text{加热}}\\,\\mathrm{t}=550\\,\\mathrm{W}\\times 20\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$，\n饮水机的效率：\n$\\eta =$Q吸 | \nW电 | \n$\\times 100\\%=$$5.04\\times 105\\,\\mathrm{J}$ | \n$6.6\\times 105\\,\\mathrm{J}$ | \n$\\times 100\\%\\approx 76.36\\%$．\n答：（1）将$2\\,\\mathrm{kg}$的水从$25^\\circ\\mathrm{C}$加热到$85^\\circ\\mathrm{C}$，水吸收的热量是$5.04\\times 10^{5}\\,\\mathrm{J}$；\n（2）$\\mathrm{R_{2}}$的阻值是$1100\\,\\mathrm{\\Omega }$；\n（3）饮水机消耗的电能是$6.6\\times 10^{5}\\,\\mathrm{J}$，饮水机的效率约为76.36%．\n点评：本题考查了学生对吸热公式、电功率公式、电功公式、效率公式的掌握和运用，是一道电学与热学的综合应用题，与生活实际相联系，属于中考常见题型．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201307/25/c78f32cb.png",
+      "local": "images/28/287e278414bf4ce2c980aadf114112c99e58b5f6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ba632b35be36fe3bab14a93d2c2d9359",
+  "textHash": "64543093cfe432441704",
+  "crawledAt": "2026-12-12T08:43:35.885Z"
+}

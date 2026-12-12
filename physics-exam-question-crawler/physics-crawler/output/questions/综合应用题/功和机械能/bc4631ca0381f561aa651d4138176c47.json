@@ -1,0 +1,169 @@
+{
+  "id": "bc4631ca0381f561aa651d4138176c47",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年四川省遂宁市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲是某品牌电饭锅的电路原理图，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是安装在同一发热盘中的发热电阻丝，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$为指示灯，$\\mathrm{S_{2}}$是温控开关，当锅内温度达到$103^\\circ\\mathrm{C}$时$\\mathrm{S_{2}}$自动跳转．红灯亮、绿灯灭，表示正在加热；绿灯亮、红灯灭，表示电饭锅处于保温状态．$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$电阻都很大，在以下计算中可近似地将其看成开路；$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$耗电功率很小，可以忽略不计，电路原理图可近似等效成乙图．<br>一用户观察发现，该电饭锅铭牌标有“$220\\,\\mathrm{V}$ 加热功率1000w”，在家中其它用电器都断开的情况下，用其加热$2\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水时，标有“2000imp/kw?h”的电能表指示灯一分钟闪烁了30次．已知水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$，1kw?$h=3.6\\times 10^{6}\\,\\mathrm{J}$，不考虑电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$阻值随温度的变化．<br>请根据以上信息解答以下问题：<br>①将这些水在1标准大气压下烧开，水吸收了多少热量？<br>②加热过程中电饭锅的实际功率是多大？<br>③如果电饭锅消耗的电能有80%被水吸收，烧开这些水用了多少时间？<br>④测得电饭锅保温时的功率是加热时功率的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_ST/0.png\">，则$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之比是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$Q=cm\\Delta t$求出将这些水在1标准大气压下烧开时吸收的热量；<br>（2）先求出电饭锅1分钟消耗的电能，再根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/0.png\">求出加热过程中电饭锅的实际功率；<br>（3）根据热效率公式求出电流做的总功，再根据t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/1.png\">求出烧开这些水用的时间；<br>（4）由等效电路图可知，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，电饭锅处于加热状态，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联；当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，电饭锅处于保温状态，只有$\\mathrm{R_{1}}$工作；方法一、先根据并联电路的电阻特点求出总电阻，再根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/2.png\">表示出总功率，再根据保温时的功率表示出此时的电阻$\\mathrm{R_{1}}$，从而求出两电阻之间的关系；方法二、根据并联电路的功率关系求出两电阻之间的功率关系，再根据并联电路的电压特点和P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/3.png\">求出两电阻之间的关系．<br><em>解答：</em>解：（1）1标准大气压下烧开水时吸收的热量为：<br>$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=6.72\\times 10^{5}\\,\\mathrm{J}$；<br>（2）电饭锅1分钟消耗的电能为：<br>W=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/4.png\">$\\times 3.6\\times 10^{6}\\,\\mathrm{J}=5.4\\times 10^{4}\\,\\mathrm{J}$，<br>加热过程中电饭锅的实际功率为：<br>$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/6.png\">$=900\\,\\mathrm{W}$；<br>（3）∵$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/7.png\">$=80\\%$，<br>∴$W_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/9.png\">$=8.4\\times 10^{5}\\,\\mathrm{J}$，<br>∵$W=Pt$，<br>∴t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/11.png\">$\\approx 933\\,\\mathrm{s}\\approx 15.6\\,\\mathrm{min}$；<br>（4）（方法一）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，电饭锅处于加热状态，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，<br>∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/13.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/14.png\">，<br>∴R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/15.png\">，<br>∴$P_{\\text{加热}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/16.png\">，<br>当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，电饭锅处于保温状态，只有$\\mathrm{R_{1}}$工作，<br>∴$P_{\\text{保温}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/17.png\">，<br>∵$P_{\\text{保温}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/18.png\">$P_{\\text{加热}}$<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/19.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/20.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/21.png\">，<br>∴$R_{1}=10R$，<br>∴$R_{1}=10\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/22.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/23.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/24.png\">；<br>（方法二）保温时$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，只有$\\mathrm{R_{1}}$工作，功率$\\mathrm{P_{1}}$；加热时$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，$\\mathrm{R_{1}}$功率仍为$\\mathrm{P_{1}}$、$\\mathrm{R_{2}}$功率$\\mathrm{P_{2}}$． <br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/25.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/26.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/27.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/28.png\">，<br>又P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/29.png\">，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$电压相等，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/30.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/31.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/32.png\">．<br>答：（1）将这些水在1标准大气压下烧开水吸收的热量为$6.72\\times 10^{5}\\,\\mathrm{J}$；<br>（2）加热过程中电饭锅的实际功率为$900\\,\\mathrm{W}$；<br>（3）如果电饭锅消耗的电能有80%被水吸收烧开这些水用的时间为$15.6\\,\\mathrm{min}$；<br>（4）$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之比为9：1．<br><em>点评：</em>本题考查了热量、电功、电功率、吸热效率、并联电路的特点和电功率的计算，涉及到热学和电学部分的知识点多，综合性强、易错、属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲是某品牌电饭锅的电路原理图，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是安装在同一发热盘中的发热电阻丝，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$为指示灯，$\\mathrm{S_{2}}$是温控开关，当锅内温度达到$103^\\circ\\mathrm{C}$时$\\mathrm{S_{2}}$自动跳转．红灯亮、绿灯灭，表示正在加热；绿灯亮、红灯灭，表示电饭锅处于保温状态．$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$电阻都很大，在以下计算中可近似地将其看成开路；$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$耗电功率很小，可以忽略不计，电路原理图可近似等效成乙图．\n一用户观察发现，该电饭锅铭牌标有“$220\\,\\mathrm{V}$ 加热功率1000w”，在家中其它用电器都断开的情况下，用其加热$2\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水时，标有“2000imp/kw?h”的电能表指示灯一分钟闪烁了30次．已知水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$，1kw?$h=3.6\\times 10^{6}\\,\\mathrm{J}$，不考虑电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$阻值随温度的变化．\n请根据以上信息解答以下问题：\n①将这些水在1标准大气压下烧开，水吸收了多少热量？\n②加热过程中电饭锅的实际功率是多大？\n③如果电饭锅消耗的电能有80%被水吸收，烧开这些水用了多少时间？\n④测得电饭锅保温时的功率是加热时功率的[图]，则$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之比是多少？\n[图]",
+  "answerText": "分析：（1）根据$Q=cm\\Delta t$求出将这些水在1标准大气压下烧开时吸收的热量；\n（2）先求出电饭锅1分钟消耗的电能，再根据P=[图]求出加热过程中电饭锅的实际功率；\n（3）根据热效率公式求出电流做的总功，再根据t=[图]求出烧开这些水用的时间；\n（4）由等效电路图可知，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，电饭锅处于加热状态，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联；当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，电饭锅处于保温状态，只有$\\mathrm{R_{1}}$工作；方法一、先根据并联电路的电阻特点求出总电阻，再根据P=[图]表示出总功率，再根据保温时的功率表示出此时的电阻$\\mathrm{R_{1}}$，从而求出两电阻之间的关系；方法二、根据并联电路的功率关系求出两电阻之间的功率关系，再根据并联电路的电压特点和P=[图]求出两电阻之间的关系．\n解答：解：（1）1标准大气压下烧开水时吸收的热量为：\n$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=6.72\\times 10^{5}\\,\\mathrm{J}$；\n（2）电饭锅1分钟消耗的电能为：\nW=[图]$\\times 3.6\\times 10^{6}\\,\\mathrm{J}=5.4\\times 10^{4}\\,\\mathrm{J}$，\n加热过程中电饭锅的实际功率为：\n$P_{\\text{实}}=$[图]$=$[图]$=900\\,\\mathrm{W}$；\n（3）∵$\\eta =$[图]$=80\\%$，\n∴$W_{\\text{总}}=$[图]$=$[图]$=8.4\\times 10^{5}\\,\\mathrm{J}$，\n∵$W=Pt$，\n∴t=[图]$=$[图]$\\approx 933\\,\\mathrm{s}\\approx 15.6\\,\\mathrm{min}$；\n（4）（方法一）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，电饭锅处于加热状态，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，\n∵[图]$=$[图]+[图]，\n∴R=[图]，\n∴$P_{\\text{加热}}=$[图]，\n当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，电饭锅处于保温状态，只有$\\mathrm{R_{1}}$工作，\n∴$P_{\\text{保温}}=$[图]，\n∵$P_{\\text{保温}}=$[图]$P_{\\text{加热}}$\n∴[图]$=$[图]$\\times$[图]，\n∴$R_{1}=10R$，\n∴$R_{1}=10\\times$[图]，\n∴[图]$=$[图]；\n（方法二）保温时$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，只有$\\mathrm{R_{1}}$工作，功率$\\mathrm{P_{1}}$；加热时$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，$\\mathrm{R_{1}}$功率仍为$\\mathrm{P_{1}}$、$\\mathrm{R_{2}}$功率$\\mathrm{P_{2}}$． \n∴[图]$=$[图]，\n∴[图]$=$[图]，\n又P=[图]，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$电压相等，\n∴[图]$=$[图]$=$[图]．\n答：（1）将这些水在1标准大气压下烧开水吸收的热量为$6.72\\times 10^{5}\\,\\mathrm{J}$；\n（2）加热过程中电饭锅的实际功率为$900\\,\\mathrm{W}$；\n（3）如果电饭锅消耗的电能有80%被水吸收烧开这些水用的时间为$15.6\\,\\mathrm{min}$；\n（4）$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之比为9：1．\n点评：本题考查了热量、电功、电功率、吸热效率、并联电路的特点和电功率的计算，涉及到热学和电学部分的知识点多，综合性强、易错、属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_ST/0.png",
+      "local": "images/71/7122acc53a11b504d0b979989d8a0a1c751d0eb6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_ST/images1.png",
+      "local": "images/73/73f43bc94b2d13baeef8dfa1507a37aa9d633bb0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/0.png",
+      "local": "images/54/54b8b0d1e1bc448016cc20f7de319a2b827e9653.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/1.png",
+      "local": "images/f3/f3dc1d00a4d765db17d92033a1f2356de1a134e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/2.png",
+      "local": "images/85/853405d94f4d5059652ec8c198e527878426b4da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/3.png",
+      "local": "images/32/322e64df0594aaeb8c61f51e330748a4e79b2c41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/4.png",
+      "local": "images/40/4036381c14f6b0f9ea2b8c71ecdb7d8d651867b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/5.png",
+      "local": "images/8e/8eea8fc67d4a42e0a5f6059c4acf0f3a0a4b745b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/6.png",
+      "local": "images/50/502b13ca5b1e34fc8975f021e619bfa9c804a692.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/7.png",
+      "local": "images/30/303f292ee627e603262e5c68e71d2a0d2a75609a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/8.png",
+      "local": "images/45/45205d5f146c0e451ad389872efaaf901400531f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/9.png",
+      "local": "images/c3/c36bca044c8924394c9f50a3153ba6481bb33cc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/10.png",
+      "local": "images/1b/1b5298b193409b231e2e5274f8c06d19f9e44132.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/11.png",
+      "local": "images/cf/cfa1c00528ea1562f241210e6cdd43587f4e9b00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/12.png",
+      "local": "images/c3/c325f192c5d4570cd6b23a2fe8f4a03f983b9eca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/13.png",
+      "local": "images/68/68ee96223d5ac6fdabfa6ad32e055e01f60a44c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/14.png",
+      "local": "images/94/94ff2290d562c71cd2090a30665350dff1aa3ee9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/15.png",
+      "local": "images/e1/e1fc21fd3b525774197232e749cacff05d9a2d99.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/16.png",
+      "local": "images/02/025a77f7937492bd6820ef63f6d9130a2a454346.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/17.png",
+      "local": "images/6f/6fe2bfcd7409716ab35bf85453798da29ec48c2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/18.png",
+      "local": "images/09/097bfc8bb51826e2534dab8684115e5486c50bf8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/19.png",
+      "local": "images/20/20219fbae56242ccc2e36c8386039db6419aaad5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/20.png",
+      "local": "images/e2/e2ecc11b2071df0f596608c77c0da842896d19e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/21.png",
+      "local": "images/0d/0db370a84e772c5a89de42a2b08488a1f413832c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/22.png",
+      "local": "images/c9/c90d9dc95934ec39a26efbca3fe118c183ca8b97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/23.png",
+      "local": "images/b5/b535bf6894283d79801722c7a9b6e7b72770b4c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/24.png",
+      "local": "images/0e/0ec46dbdcb4178adaddc380998ee78ac58abb984.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/25.png",
+      "local": "images/53/53e2ac94c3bc5c941caec87c3a243f553e270d8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/26.png",
+      "local": "images/b1/b1329b530ca44519f46c5eccdb2c83bee5e7e915.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/27.png",
+      "local": "images/5b/5bc9c4f240292ab2d7db1856d654221de0f0de98.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/28.png",
+      "local": "images/04/0418372ded4d3b0251f7edec48b09efe7dda375e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/29.png",
+      "local": "images/95/953c6edc68d7ff597663ad8a2035f60b84e3cf14.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/30.png",
+      "local": "images/66/6672bd48c3320d0e8247dbbf1ae9cb119bede2a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/31.png",
+      "local": "images/42/42246047ab975d42ec81bfd1374f3d54815ae585.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918023_DA/32.png",
+      "local": "images/8b/8b5da64677673681310e12f0b2ec5404004172c2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 88,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bc4631ca0381f561aa651d4138176c47",
+  "textHash": "25c4392766d7c06765d7",
+  "crawledAt": "2026-12-11T13:51:52.362Z"
+}

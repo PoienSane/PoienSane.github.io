@@ -1,0 +1,85 @@
+{
+  "id": "0c5deb7a87e35377359775b207f649f6",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009-2010学年重庆市沙坪坝区南开中学九年级（下）月考物理试卷（三月）（解析版）",
+  "year": "2009",
+  "province": "重庆",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小红同学自制了一个卡通福娃，她想用亮度可调节的红、绿灯做它的眼睛．她选用规格“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的红灯和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的绿灯及“$18\\,\\mathrm{\\Omega }$ $1.5\\,\\mathrm{A}$”的滑动变阻器等元件设计了如下电路．当闭合开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、滑动变阻器的滑片P移至b端时，两灯都正常发光（电源电压不变）．<br>问：<br>（1）电源电压为多少伏？<br>（2）两灯都正常发光时电流表的示数为多少？<br>（3）S、$\\mathrm{S_{2}}$闭合、$\\mathrm{S_{1}}$断开，电流表示数为$0.25\\,\\mathrm{A}$时．滑动变阻器连入电路的电阻为多少？<br>（4）该电路中最大电功率和最小电功率分别为多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>本题主要考查以下几方面的知识点：",
+  "analysis": "（1）灯泡铭牌的意义：“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”是指灯泡正常发光时的额定电压为$6\\,\\mathrm{V}$，额定功率为$3\\,\\mathrm{W}$．<br>（2）简化电路的方法：简化电路时通常将开路部分和短路部分去掉．当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合、滑片P在b端时，$R_{1}=0$，两灯并联；当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，变阻器$\\mathrm{R_{1}}$与$L_{\\text{绿}}$串联．<br>（3）极值功率的判断方法：在电源电压一定的情况下，由公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/0.png\">可知在电路电阻最小时功率最大，在电路电阻最大时，功率最小．所以有：当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P在b端时，滑动变阻器的电阻为0，两灯并联并且两灯都正常发光，此时总电阻最小，电路中的电功率最大； 当S、$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑片P在a端时，滑动变阻器与红灯串联，此时总电阻最大，电路中的电功率最小．<br><em>解答：</em>解；（1）S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合、滑片P在b端时，两灯并联，$R_{1}=0$，因为两灯都正常发光，所以电源电压$U=6\\,\\mathrm{V}$．<br>（2）两灯都正常发光时，两灯两端的电压等于其额定电压，两灯的电功率等于其额定功率，红灯通过的电流为：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/2.png\">$=0.5\\,\\mathrm{A}$；<br>绿灯通过的电流为，<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/4.png\">，<br>电流表A的示数为干路中的电路流：$I=I_{\\text{红}}+I_{\\text{绿}}=0.5\\,\\mathrm{A}+1\\,\\mathrm{A}=1.5\\,\\mathrm{A}$；<br><br>（3）当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，变阻器$\\mathrm{R_{1}}$与$L_{\\text{绿}}$串联．<br> $R_{\\text{绿}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/6.png\">$=6\\,\\mathrm{\\Omega }$，<br>串联电路的总电阻，<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/8.png\">$=24\\,\\mathrm{\\Omega }$，<br>滑动变阻器连入电路的电阻$R_{1}=R-R_{\\text{绿}}=24\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }=18\\,\\mathrm{\\Omega }$；<br><br>（4）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P在b端时，滑动变阻器的电阻为0，两灯并联并且两灯都正常发光，此时总电阻最小，电路中的电功率最大，$P_{\\text{大}}=6\\,\\mathrm{W}+3\\,\\mathrm{W}=9\\,\\mathrm{W}$；<br>当S、$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑片P在a端时，滑动变阻器与红灯串联，此时总电阻最大，电路中的电功率最小，此时 <br>$R_{1}=18\\,\\mathrm{\\Omega }$，$R_{\\text{红}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/10.png\">$=12\\,\\mathrm{\\Omega }$，<br>最小功率，$P_{\\text{小}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/12.png\">$=1.2\\,\\mathrm{W}$．<br>答：（1）电源电压为$6\\,\\mathrm{V}$．<br>（2）两灯都正常发光时电流表的示数为$1.5\\,\\mathrm{A}$．<br>（3）S、$\\mathrm{S_{2}}$闭合、$\\mathrm{S_{1}}$断开，电流表示数为$0.25\\,\\mathrm{A}$时．滑动变阻器连入电路的电阻为$18\\,\\mathrm{\\Omega }$．<br>（4）该电路中最大电功率和最小电功率分别为$9\\,\\mathrm{W}$、$1.2\\,\\mathrm{W}$．<br><em>点评：</em>本题属于一道电学综合题，考查了电路的判断、欧姆定律、电功和电功率等，体现了新课标中加强学生应用所学知识分析和解决问题的能力及综合思维能力．",
+  "answerIsImage": false,
+  "stemText": "小红同学自制了一个卡通福娃，她想用亮度可调节的红、绿灯做它的眼睛．她选用规格“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的红灯和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的绿灯及“$18\\,\\mathrm{\\Omega }$ $1.5\\,\\mathrm{A}$”的滑动变阻器等元件设计了如下电路．当闭合开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、滑动变阻器的滑片P移至b端时，两灯都正常发光（电源电压不变）．\n问：\n（1）电源电压为多少伏？\n（2）两灯都正常发光时电流表的示数为多少？\n（3）S、$\\mathrm{S_{2}}$闭合、$\\mathrm{S_{1}}$断开，电流表示数为$0.25\\,\\mathrm{A}$时．滑动变阻器连入电路的电阻为多少？\n（4）该电路中最大电功率和最小电功率分别为多少？\n[图]",
+  "answerText": "分析：本题主要考查以下几方面的知识点： （1）灯泡铭牌的意义：“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”是指灯泡正常发光时的额定电压为$6\\,\\mathrm{V}$，额定功率为$3\\,\\mathrm{W}$．\n（2）简化电路的方法：简化电路时通常将开路部分和短路部分去掉．当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合、滑片P在b端时，$R_{1}=0$，两灯并联；当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，变阻器$\\mathrm{R_{1}}$与$L_{\\text{绿}}$串联．\n（3）极值功率的判断方法：在电源电压一定的情况下，由公式[图]可知在电路电阻最小时功率最大，在电路电阻最大时，功率最小．所以有：当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P在b端时，滑动变阻器的电阻为0，两灯并联并且两灯都正常发光，此时总电阻最小，电路中的电功率最大； 当S、$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑片P在a端时，滑动变阻器与红灯串联，此时总电阻最大，电路中的电功率最小．\n解答：解；（1）S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合、滑片P在b端时，两灯并联，$R_{1}=0$，因为两灯都正常发光，所以电源电压$U=6\\,\\mathrm{V}$．\n（2）两灯都正常发光时，两灯两端的电压等于其额定电压，两灯的电功率等于其额定功率，红灯通过的电流为：\n[图]$=$[图]$=0.5\\,\\mathrm{A}$；\n绿灯通过的电流为，\n[图]$=$[图]，\n电流表A的示数为干路中的电路流：$I=I_{\\text{红}}+I_{\\text{绿}}=0.5\\,\\mathrm{A}+1\\,\\mathrm{A}=1.5\\,\\mathrm{A}$；\n（3）当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，变阻器$\\mathrm{R_{1}}$与$L_{\\text{绿}}$串联．\n $R_{\\text{绿}}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$，\n串联电路的总电阻，\nR=[图]$=$[图]$=24\\,\\mathrm{\\Omega }$，\n滑动变阻器连入电路的电阻$R_{1}=R-R_{\\text{绿}}=24\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }=18\\,\\mathrm{\\Omega }$；\n（4）当S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片P在b端时，滑动变阻器的电阻为0，两灯并联并且两灯都正常发光，此时总电阻最小，电路中的电功率最大，$P_{\\text{大}}=6\\,\\mathrm{W}+3\\,\\mathrm{W}=9\\,\\mathrm{W}$；\n当S、$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑片P在a端时，滑动变阻器与红灯串联，此时总电阻最大，电路中的电功率最小，此时 \n$R_{1}=18\\,\\mathrm{\\Omega }$，$R_{\\text{红}}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，\n最小功率，$P_{\\text{小}}=$[图]$=$[图]$=1.2\\,\\mathrm{W}$．\n答：（1）电源电压为$6\\,\\mathrm{V}$．\n（2）两灯都正常发光时电流表的示数为$1.5\\,\\mathrm{A}$．\n（3）S、$\\mathrm{S_{2}}$闭合、$\\mathrm{S_{1}}$断开，电流表示数为$0.25\\,\\mathrm{A}$时．滑动变阻器连入电路的电阻为$18\\,\\mathrm{\\Omega }$．\n（4）该电路中最大电功率和最小电功率分别为$9\\,\\mathrm{W}$、$1.2\\,\\mathrm{W}$．\n点评：本题属于一道电学综合题，考查了电路的判断、欧姆定律、电功和电功率等，体现了新课标中加强学生应用所学知识分析和解决问题的能力及综合思维能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_ST/images0.png",
+      "local": "images/9d/9d20bf0c4cc877d4d673a7cc543a48d0a3d1b0d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/0.png",
+      "local": "images/86/86bbfc0dc722311a543e9e9fc920f8ec10a8ae81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/1.png",
+      "local": "images/93/933f95efb216708ace3e31978bbd8d5502d6ccc5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/2.png",
+      "local": "images/e0/e0fee802c09e0e019665bf1bd007dd51be68dcd6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/3.png",
+      "local": "images/6b/6bfc98f9061a431530d498a4661ad535e875fefc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/4.png",
+      "local": "images/4a/4a07f82eb7b56095bccac931fae8c83b34439b04.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/5.png",
+      "local": "images/d1/d1ecb0b93500bc37426cb1f738e71f29deb222e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/6.png",
+      "local": "images/df/df4ded5c00ca3c9678f997607c4162d7d3495e55.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/7.png",
+      "local": "images/28/28f6814cd6f0661f04244297914a2f5d4ddb86e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/8.png",
+      "local": "images/5a/5ac365f1d7a9e3d980a04372276a26ec4ae892d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/9.png",
+      "local": "images/a0/a07ccb723066582fd061620e65b4e73b27842aae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/10.png",
+      "local": "images/8a/8a3164b1f233d94f090ada3693a8007b20366092.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/11.png",
+      "local": "images/f8/f8d05efbc65a76169d1565b5d9c12a3b8aed7602.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349093120012956/SYS201310271349093120012023_DA/12.png",
+      "local": "images/d8/d8efe14ecb96d2d7a6eb3ac283b9a69bc4311721.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 64,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0c5deb7a87e35377359775b207f649f6",
+  "textHash": "85fdbe3a21ab8d9e48f4",
+  "crawledAt": "2026-12-12T09:43:52.752Z"
+}

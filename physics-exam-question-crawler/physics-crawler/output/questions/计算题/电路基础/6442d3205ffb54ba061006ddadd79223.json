@@ -1,0 +1,45 @@
+{
+  "id": "6442d3205ffb54ba061006ddadd79223",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284f09587b28.png\">如图所示，$\\mathrm{R_{1}}$的电阻为$20\\,\\mathrm{\\Omega }$，当开关S闭合后电流表A的示数为$2.7\\,\\mathrm{A}$，电流表$\\mathrm{A_{1}}$的示数为$1.8\\,\\mathrm{A}$．求：<br>（1）电源的电压<br>（2）电阻$\\mathrm{R_{2}}$的电阻值．</p>",
+  "options": [],
+  "answer": "解：（1）电源电压$U=I_{1}R_{1}=1.8\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=36\\,\\mathrm{V}$．<br>答：电源电压为$36\\,\\mathrm{V}$．<br>（2）通过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I-I_{1}=2.7\\,\\mathrm{A}-1.8\\,\\mathrm{A}=0.9\\,\\mathrm{A}$，<br>电阻$\\mathrm{R_{2}}$的电阻值$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19298.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/376106.png\">$=40\\,\\mathrm{\\Omega }$．<br>答：电阻$\\mathrm{R_{2}}$的电阻值为$40\\,\\mathrm{\\Omega }$．<br>分析：（1）已知两电阻并联，电流表A测量总电流，电流表$\\mathrm{A_{1}}$测量通过电阻$\\mathrm{R_{1}}$的电流，根据公式$U=IR$可求电源电压．<br>（2）总电流减去通过电阻$\\mathrm{R_{1}}$的电流就是通过电阻$\\mathrm{R_{2}}$的电流，根据公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">可求电阻$\\mathrm{R_{2}}$的电阻值．<br>点评：本题考查电压、电流和电阻的计算，关键是欧姆定律及其变形的灵活运用，重点记住并联电路电流和电压的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，$\\mathrm{R_{1}}$的电阻为$20\\,\\mathrm{\\Omega }$，当开关S闭合后电流表A的示数为$2.7\\,\\mathrm{A}$，电流表$\\mathrm{A_{1}}$的示数为$1.8\\,\\mathrm{A}$．求：\n（1）电源的电压\n（2）电阻$\\mathrm{R_{2}}$的电阻值．",
+  "answerText": "解：（1）电源电压$U=I_{1}R_{1}=1.8\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=36\\,\\mathrm{V}$．\n答：电源电压为$36\\,\\mathrm{V}$．\n（2）通过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I-I_{1}=2.7\\,\\mathrm{A}-1.8\\,\\mathrm{A}=0.9\\,\\mathrm{A}$，\n电阻$\\mathrm{R_{2}}$的电阻值$R_{2}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$．\n答：电阻$\\mathrm{R_{2}}$的电阻值为$40\\,\\mathrm{\\Omega }$．\n分析：（1）已知两电阻并联，电流表A测量总电流，电流表$\\mathrm{A_{1}}$测量通过电阻$\\mathrm{R_{1}}$的电流，根据公式$U=IR$可求电源电压．\n（2）总电流减去通过电阻$\\mathrm{R_{1}}$的电流就是通过电阻$\\mathrm{R_{2}}$的电流，根据公式R=[图]可求电阻$\\mathrm{R_{2}}$的电阻值．\n点评：本题考查电压、电流和电阻的计算，关键是欧姆定律及其变形的灵活运用，重点记住并联电路电流和电压的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284f09587b28.png",
+      "local": "images/cd/cdda12eb2ca81c63b6257271741fde0c7746e333.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19298.png",
+      "local": "images/f1/f1da3088ac02ddc3c52d673d361c95b5f62b59ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/376106.png",
+      "local": "images/48/48e2446ec707adb48fba7f05f6443b2c25a46d10.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6442d3205ffb54ba061006ddadd79223",
+  "textHash": "8b83e36e4cc287a7feed",
+  "crawledAt": "2026-12-12T09:08:17.125Z"
+}

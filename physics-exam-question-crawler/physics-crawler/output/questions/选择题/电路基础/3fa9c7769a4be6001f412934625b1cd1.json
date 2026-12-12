@@ -1,0 +1,37 @@
+{
+  "id": "3fa9c7769a4be6001f412934625b1cd1",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路中，两只电压表的指针均指在刻度盘正中央，以下判断中正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/28/08/b9fc4be2/SYS201905280841345146716546_ST/SYS201905280841345146716546_ST.001.png\" width=\"232\" height=\"101\"></p><p>A. 通过R1的电流小于通过R2的电流</p><p>B. R1两端的电压与R2两端的电压相等</p><p>C. 相同时间R1消耗的电能小于R2消耗的电能</p><p>D. R1的电阻值大于R2的电阻值</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>（1）由电路图可知，R1与R2串联，滑动变阻器串联，两电压表分别测R1、R2两端的电压；根据串联电路的电流关系可知通过两电阻的电流关系；（2）根据图可知两电压表的量程不同，但指针的位置相同，据此可知它们的电压关系；（3）根据$W=UIt$可知它们消耗的电能关系；（4）根据欧姆定律可知两电阻的阻值关系．</p><p>A. 因R1与R2串联,所以通过R1的电流等于通过R2的电流，故A选项不正确；</p><p>B. 因两电压表的指针位置相同,但R2两端电压表的量程比R1两端的量程大,所以R1两端的电压小于R2两端的电压，故B选项不正确；</p><p>C. 根据$W=UIt$可知,相同时间内R1消耗的电能小于R2消耗的电能，故C选项正确。D. 根据R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/28/08/b9fc4be2/SYS201905280841345146716546_DA/SYS201905280841345146716546_DA.001.png\" width=\"10\" height=\"33\" class=\"math-img\">可知,R1电阻值小于R2电阻值，故D选项不正确；</p><p>故选C.</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，两只电压表的指针均指在刻度盘正中央，以下判断中正确的是\n[图]\nA. 通过R1的电流小于通过R2的电流\nB. R1两端的电压与R2两端的电压相等\nC. 相同时间R1消耗的电能小于R2消耗的电能\nD. R1的电阻值大于R2的电阻值",
+  "answerText": "C 【解析】\n（1）由电路图可知，R1与R2串联，滑动变阻器串联，两电压表分别测R1、R2两端的电压；根据串联电路的电流关系可知通过两电阻的电流关系；（2）根据图可知两电压表的量程不同，但指针的位置相同，据此可知它们的电压关系；（3）根据$W=UIt$可知它们消耗的电能关系；（4）根据欧姆定律可知两电阻的阻值关系．\nA. 因R1与R2串联,所以通过R1的电流等于通过R2的电流，故A选项不正确；\nB. 因两电压表的指针位置相同,但R2两端电压表的量程比R1两端的量程大,所以R1两端的电压小于R2两端的电压，故B选项不正确；\nC. 根据$W=UIt$可知,相同时间内R1消耗的电能小于R2消耗的电能，故C选项正确。D. 根据R=[图]可知,R1电阻值小于R2电阻值，故D选项不正确；\n故选C.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/28/08/b9fc4be2/SYS201905280841345146716546_ST/SYS201905280841345146716546_ST.001.png",
+      "local": "images/1e/1ecaa3e4b360116effe78438479705f03656f073.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/28/08/b9fc4be2/SYS201905280841345146716546_DA/SYS201905280841345146716546_DA.001.png",
+      "local": "images/12/12ad16c6e6dd2cef762a14453b925d6c5abe5e9f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3fa9c7769a4be6001f412934625b1cd1",
+  "textHash": "f86cbd9cec2d18a9f2a6",
+  "crawledAt": "2026-12-12T10:02:28.913Z"
+}

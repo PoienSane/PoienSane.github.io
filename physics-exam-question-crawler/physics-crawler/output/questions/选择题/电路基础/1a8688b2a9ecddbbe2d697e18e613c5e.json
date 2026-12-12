@@ -1,0 +1,50 @@
+{
+  "id": "1a8688b2a9ecddbbe2d697e18e613c5e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6ac155e6c0.png\">如图所示，下列说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电流表、电压表的连接都是错误的"
+    },
+    {
+      "label": "B",
+      "html": "S，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电流表测$\\mathrm{L_{2}}$中的电流强度"
+    },
+    {
+      "label": "C",
+      "html": "S，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电流表测$\\mathrm{L_{1}}$中的电流强度"
+    },
+    {
+      "label": "D",
+      "html": "S，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电压表只能测量$\\mathrm{L_{2}}$两端的电压"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：电流表必须和用电器串联，电压表必须和用电器并联．<br>解答：A、电流表的连接是正确的，它和灯$\\mathrm{L_{2}}$串联，电压表的连接是正确的，它与灯泡并联<br>B、S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电路中有两条支路，其中电流表是与灯$\\mathrm{L_{2}}$串联，测$\\mathrm{L_{2}}$的电流强度 所以B正确，C错<br>D、S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，两灯并联，所以电压表与两灯都为并联，既测$\\mathrm{L_{2}}$两端电压也测$\\mathrm{L_{1}}$两端电压．<br>故选B．<br>点评：本题考查了电流表和电压表的使用．在辨别电流表串联、电压表并联和分析串、并联电路时学生可以采用电流法去分析．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，下列说法正确的是",
+  "answerText": "B 分析：电流表必须和用电器串联，电压表必须和用电器并联．\n解答：A、电流表的连接是正确的，它和灯$\\mathrm{L_{2}}$串联，电压表的连接是正确的，它与灯泡并联\nB、S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，电路中有两条支路，其中电流表是与灯$\\mathrm{L_{2}}$串联，测$\\mathrm{L_{2}}$的电流强度 所以B正确，C错\nD、S、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，两灯并联，所以电压表与两灯都为并联，既测$\\mathrm{L_{2}}$两端电压也测$\\mathrm{L_{1}}$两端电压．\n故选B．\n点评：本题考查了电流表和电压表的使用．在辨别电流表串联、电压表并联和分析串、并联电路时学生可以采用电流法去分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6ac155e6c0.png",
+      "local": "images/e2/e2bb56b190b80ed817127d800efd109d8ead1232.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_1a8688b2a9ecddbbe2d697e18e613c5e",
+  "textHash": "b87a26869d76a79f6c62",
+  "crawledAt": "2026-12-12T09:47:32.391Z"
+}

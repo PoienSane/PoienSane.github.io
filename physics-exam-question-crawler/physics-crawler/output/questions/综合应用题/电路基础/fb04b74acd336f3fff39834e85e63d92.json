@@ -1,0 +1,33 @@
+{
+  "id": "fb04b74acd336f3fff39834e85e63d92",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201402/2/a5ea6e32.png\">在如图所示电路中，电源电压可在3～6伏范围内调节．<br>①当通过滑动变阴器$\\mathrm{R_{2}}$的电流为0.4安时，$\\mathrm{R_{2}}$两端的电压为2伏，求变阻器$\\mathrm{R_{2}}$连入电路的阻值．<br>②若要使电路中电流可在0.2～0.6安范围内调节．求所用定值电阻的最大阻值$\\mathrm{R_{1}}$．<br>③现有标有“$10\\,\\mathrm{\\Omega }2\\,\\mathrm{A}$”、“$20\\,\\mathrm{\\Omega }0.5\\,\\mathrm{A}$”和“$50\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$”字样的变阻器各一个，当电源电压为6伏且不变时，请选择符合电路电流及电阻$\\mathrm{R_{1}}$最大阻值要求的变阻器．<br>（a）选择标有 字样的变阻器．<br>（b）求出所选用的变阻器连入电路的阻值范围．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）直接根据欧姆定律的变形公式即可求出变阻器$\\mathrm{R_{2}}$连入电路的阻值．<br>（2）当滑动变阻器接入电路的阻值为零时，电路中的电流最大，当电源电压最大时，根据欧姆定律的变形公式即可求出定值电阻的最大值；<br>（3）（a）当电路中的电流最小时，根据欧姆定律和串联电路电阻的特点求出滑动变阻器接入电路的最大阻值，然后根据滑动变阻器接入电路的最大阻值和电路中的最大电流确定滑动变阻器的规格；<br>（b）根据电路中的最大电流和最小电流确定滑动变阻器接入电路的阻值，滑动变阻器接入电路的阻值最小，据电路电流的变化范围及电源电压，可以得到电路总电阻的变化范围；根据电路总电阻的范围和滑动变阻器的规格，确定选择的滑动变阻器及其接入电路的电阻．</p><p><em>解答：</em>解：（1）∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table><br>∴变阻器$\\mathrm{R_{2}}$连入电路的阻值：$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$；<br>（2）当电路中的电流为$0.2\\,\\mathrm{A}$，电源电压为$6\\,\\mathrm{V}$时，定值电阻的阻值最大；<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table><br>∴定值电阻的最大值：$R_{1}=$<table><tbody><tr><td>U最大</td></tr><tr><td>I最大</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>（3）（a）当电路电流为$I_{\\text{最小}}=0.2\\,\\mathrm{A}$时，电路总电阻为$R_{\\text{最大}}=$<table><tbody><tr><td>U</td></tr><tr><td>I最小</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$，<br>所以选择的滑动变阻器的最小阻值不小于$30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，并且允许通过的最大电流为$0.6\\,\\mathrm{A}$，故“$50\\,\\mathrm{\\Omega }$ 1Α”的滑动变阻器符合要求；<br>（b）当电路中的电流最小时，滑动变阻器接入电路的阻值最大，即$20\\,\\mathrm{\\Omega }$；<br>当电路中的电流最大时，滑动变阻器接入电路的阻值为零；<br>故滑动变阻器接入电路阻值的范围为$0\\leq R_{\\text{变}}\\leq 20\\,\\mathrm{\\Omega }$．<br>答：①变阻器$\\mathrm{R_{2}}$连入电路的阻值为$5\\,\\mathrm{\\Omega }$．<br>②若要使电路中电流可在0.2～0.6安范围内调节，定值电阻的最大阻值为$10\\,\\mathrm{\\Omega }$．<br>③现有标有“$10\\,\\mathrm{\\Omega }2\\,\\mathrm{A}$”、“$20\\,\\mathrm{\\Omega }0.5\\,\\mathrm{A}$”和“$50\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$”字样的变阻器各一个，当电源电压为6伏且不变时，请选择符合电路电流及电阻$\\mathrm{R_{1}}$最大阻值要求的变阻器．<br>（a）$50\\,\\mathrm{\\Omega }$ 1Α．<br>（b）变阻器连入电路的阻值范围为$0\\leq R_{\\text{变}}\\leq 20\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>此题考查的是串联电路的特点和欧姆定律的应用，其中根据电路电流确定滑动变阻器有一定的难度，解决的关键是明确对应关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示电路中，电源电压可在3～6伏范围内调节．\n①当通过滑动变阴器$\\mathrm{R_{2}}$的电流为0.4安时，$\\mathrm{R_{2}}$两端的电压为2伏，求变阻器$\\mathrm{R_{2}}$连入电路的阻值．\n②若要使电路中电流可在0.2～0.6安范围内调节．求所用定值电阻的最大阻值$\\mathrm{R_{1}}$．\n③现有标有“$10\\,\\mathrm{\\Omega }2\\,\\mathrm{A}$”、“$20\\,\\mathrm{\\Omega }0.5\\,\\mathrm{A}$”和“$50\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$”字样的变阻器各一个，当电源电压为6伏且不变时，请选择符合电路电流及电阻$\\mathrm{R_{1}}$最大阻值要求的变阻器．\n（a）选择标有 字样的变阻器．\n（b）求出所选用的变阻器连入电路的阻值范围．",
+  "answerText": "分析：（1）直接根据欧姆定律的变形公式即可求出变阻器$\\mathrm{R_{2}}$连入电路的阻值．\n（2）当滑动变阻器接入电路的阻值为零时，电路中的电流最大，当电源电压最大时，根据欧姆定律的变形公式即可求出定值电阻的最大值；\n（3）（a）当电路中的电流最小时，根据欧姆定律和串联电路电阻的特点求出滑动变阻器接入电路的最大阻值，然后根据滑动变阻器接入电路的最大阻值和电路中的最大电流确定滑动变阻器的规格；\n（b）根据电路中的最大电流和最小电流确定滑动变阻器接入电路的阻值，滑动变阻器接入电路的阻值最小，据电路电流的变化范围及电源电压，可以得到电路总电阻的变化范围；根据电路总电阻的范围和滑动变阻器的规格，确定选择的滑动变阻器及其接入电路的电阻．\n解答：解：（1）∵I=U | \nR | \n∴变阻器$\\mathrm{R_{2}}$连入电路的阻值：$R_{2}=$U2 | \nI2 | \n$=$$2\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$；\n（2）当电路中的电流为$0.2\\,\\mathrm{A}$，电源电压为$6\\,\\mathrm{V}$时，定值电阻的阻值最大；\n∵I=U | \nR | \n∴定值电阻的最大值：$R_{1}=$U最大 | \nI最大 | \n$=$$6\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n（3）（a）当电路电流为$I_{\\text{最小}}=0.2\\,\\mathrm{A}$时，电路总电阻为$R_{\\text{最大}}=$U | \nI最小 | \n$=$$6\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=30\\,\\mathrm{\\Omega }$，\n所以选择的滑动变阻器的最小阻值不小于$30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，并且允许通过的最大电流为$0.6\\,\\mathrm{A}$，故“$50\\,\\mathrm{\\Omega }$ 1Α”的滑动变阻器符合要求；\n（b）当电路中的电流最小时，滑动变阻器接入电路的阻值最大，即$20\\,\\mathrm{\\Omega }$；\n当电路中的电流最大时，滑动变阻器接入电路的阻值为零；\n故滑动变阻器接入电路阻值的范围为$0\\leq R_{\\text{变}}\\leq 20\\,\\mathrm{\\Omega }$．\n答：①变阻器$\\mathrm{R_{2}}$连入电路的阻值为$5\\,\\mathrm{\\Omega }$．\n②若要使电路中电流可在0.2～0.6安范围内调节，定值电阻的最大阻值为$10\\,\\mathrm{\\Omega }$．\n③现有标有“$10\\,\\mathrm{\\Omega }2\\,\\mathrm{A}$”、“$20\\,\\mathrm{\\Omega }0.5\\,\\mathrm{A}$”和“$50\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$”字样的变阻器各一个，当电源电压为6伏且不变时，请选择符合电路电流及电阻$\\mathrm{R_{1}}$最大阻值要求的变阻器．\n（a）$50\\,\\mathrm{\\Omega }$ 1Α．\n（b）变阻器连入电路的阻值范围为$0\\leq R_{\\text{变}}\\leq 20\\,\\mathrm{\\Omega }$．\n点评：此题考查的是串联电路的特点和欧姆定律的应用，其中根据电路电流确定滑动变阻器有一定的难度，解决的关键是明确对应关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201402/2/a5ea6e32.png",
+      "local": "images/52/5265c5c04150778728a006eaae879edb4134d9c0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 42,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_fb04b74acd336f3fff39834e85e63d92",
+  "textHash": "e1cf90269f76fb36c3a2",
+  "crawledAt": "2026-12-12T09:00:23.585Z"
+}

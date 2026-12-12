@@ -1,0 +1,41 @@
+{
+  "id": "a90cd8148e7728be12fd0f72fc7e3c33",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52850542a30eb.png\">如图所示，小红把地面一只装满水的桶提起$0.3\\,\\mathrm{m}$后，沿水平路面向前走了$10\\,\\mathrm{m}$．若桶重$10\\,\\mathrm{N}$，容积$1\\times 10^{-2}\\,\\mathrm{m^{3}}$，（本题g取$10\\,\\mathrm{N/kg}$）求：<br>（1）装满水后，桶中水的重力是多少？（$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br>（2）提水时，若提把与手的接触面积为$1\\times 10^{-3}\\,\\mathrm{m^{2}}$，则手承受多大的压强？<br>（3）对两种情况下人提水桶做功作出了判断．若判断正确，请在表中右边的空格处打“√”，否则就打“$\\times$”．<br><table><tbody><tr><td>情况1</td><td>从地面提起水桶时，人对桶做了功</td><td> </td></tr><tr><td>情况2</td><td>沿水平路面前进时，人对桶做了功</td><td> </td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "解：（1）装满水后桶中水的质量：<br>$m=\\rho V=1\\times 10^{3}$ $kg/m^{3}\\times 1\\times 10^{-2}$ $m^{3}=10\\,\\mathrm{kg}$，<br>水的重力：<br>$G=mg=10\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=100\\,\\mathrm{N}$；<br>（2）桶对手的压力：<br>$F=G+G$′$=100\\,\\mathrm{N}+10\\,\\mathrm{N}=110\\,\\mathrm{N}$，<br>手承受多大的压强：<br>P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/433626.png\">$=1.1\\times 10^{5}\\,\\mathrm{Pa}$；<br>（3）从地面提起水桶时，人要克服水和桶竖直方向的重力做功，所以人对桶做了功；<br>沿水平路面匀速前进时，人施加的力是竖直方向的，而运动的距离是水平方向的，所以此过程人对桶不做功．<br><table><tbody><tr><td>情况1</td><td>从地面提起水桶时，人对桶做了功</td><td>√</td></tr><tr><td>情况2</td><td>沿水平路面匀速前进时，人对桶做了功</td><td>$\\times$</td></tr></tbody></table>答：（1）装满水后，桶中水的重力是$100\\,\\mathrm{N}$；<br>（2）提水时，手承受的压强为$1.1\\times 10^{5}\\,\\mathrm{Pa}$；<br>（3）如上表所示．<br>分析：（1）已知桶的容积，根据密度公式求出装满水后桶中水的质量，再根据$G=mg$求出重力；<br>（2）提水时，桶对手的压力等于水和桶的重力之和，利用压强公式求出手承受的压强；<br>（3）根据做功的条件：一是物体受到力的作用，二是物体在这个力的方向上通过一定的距离，二者缺一不可进行分析解答．<br>点评：本题考查了质量、重力、压力、压强、是否做功的判断，涉及的知识点较大，综合性强，要注意三种不做功的情况：一是有力没距离；二是有距离没力；三是有力有距离，但力的方向与通过距离相互垂直．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，小红把地面一只装满水的桶提起$0.3\\,\\mathrm{m}$后，沿水平路面向前走了$10\\,\\mathrm{m}$．若桶重$10\\,\\mathrm{N}$，容积$1\\times 10^{-2}\\,\\mathrm{m^{3}}$，（本题g取$10\\,\\mathrm{N/kg}$）求：\n（1）装满水后，桶中水的重力是多少？（$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n（2）提水时，若提把与手的接触面积为$1\\times 10^{-3}\\,\\mathrm{m^{2}}$，则手承受多大的压强？\n（3）对两种情况下人提水桶做功作出了判断．若判断正确，请在表中右边的空格处打“√”，否则就打“$\\times$”．\n情况1 | 从地面提起水桶时，人对桶做了功 | | \n情况2 | 沿水平路面前进时，人对桶做了功 | |",
+  "answerText": "解：（1）装满水后桶中水的质量：\n$m=\\rho V=1\\times 10^{3}$ $kg/m^{3}\\times 1\\times 10^{-2}$ $m^{3}=10\\,\\mathrm{kg}$，\n水的重力：\n$G=mg=10\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=100\\,\\mathrm{N}$；\n（2）桶对手的压力：\n$F=G+G$′$=100\\,\\mathrm{N}+10\\,\\mathrm{N}=110\\,\\mathrm{N}$，\n手承受多大的压强：\nP=[图]$=$[图]$=1.1\\times 10^{5}\\,\\mathrm{Pa}$；\n（3）从地面提起水桶时，人要克服水和桶竖直方向的重力做功，所以人对桶做了功；\n沿水平路面匀速前进时，人施加的力是竖直方向的，而运动的距离是水平方向的，所以此过程人对桶不做功．\n情况1 | 从地面提起水桶时，人对桶做了功 | √ | \n情况2 | 沿水平路面匀速前进时，人对桶做了功 | $\\times$ | \n答：（1）装满水后，桶中水的重力是$100\\,\\mathrm{N}$；\n（2）提水时，手承受的压强为$1.1\\times 10^{5}\\,\\mathrm{Pa}$；\n（3）如上表所示．\n分析：（1）已知桶的容积，根据密度公式求出装满水后桶中水的质量，再根据$G=mg$求出重力；\n（2）提水时，桶对手的压力等于水和桶的重力之和，利用压强公式求出手承受的压强；\n（3）根据做功的条件：一是物体受到力的作用，二是物体在这个力的方向上通过一定的距离，二者缺一不可进行分析解答．\n点评：本题考查了质量、重力、压力、压强、是否做功的判断，涉及的知识点较大，综合性强，要注意三种不做功的情况：一是有力没距离；二是有距离没力；三是有力有距离，但力的方向与通过距离相互垂直．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52850542a30eb.png",
+      "local": "images/3d/3d097485757a3a257d16c9439e5b8a9ed580db2a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/433626.png",
+      "local": "images/ce/ce5f93b67fbac0e6a3a6f85a251035e502c162dc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a90cd8148e7728be12fd0f72fc7e3c33",
+  "textHash": "9bee6ac40e6c6a1e4966",
+  "crawledAt": "2026-12-12T09:47:46.751Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cc55b7d140db4b754ac99ee77028d0dc",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "《第6章 欧姆定律》2012年单元测试卷（资中县马鞍中学）（解析版）",
+  "year": "2012",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如右图滑动变阻器的电阻为$200\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$的电阻为$50\\,\\mathrm{\\Omega }$，电源电压为$10\\,\\mathrm{V}$保持不变，当滑动变阻器的滑片从a滑到b时，电压表的读数变化范围是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181114751999530/SYS201311041811147519995006_ST/images0.png\"><br>A．$2\\,\\mathrm{V}$～0<br>B．$10\\,\\mathrm{V}$～$0\\,\\mathrm{V}$<br>C．$10\\,\\mathrm{V}$～$2\\,\\mathrm{V}$<br>D．$5\\,\\mathrm{V}$～$1\\,\\mathrm{V}$",
+  "options": [],
+  "answer": "<em>分析：</em>根据电路图可知电阻R′、$\\mathrm{R_{2}}$串联；电压表测量电阻$\\mathrm{R_{2}}$和滑动变阻器滑片P到b之间的电压，由欧姆定律可知，滑片P到b之间的电阻越大，电压表的示数越大；当滑动变阻器的滑片P在a点时，电压表的示数最大，此时电压表测量的是电源的电压；当滑动变阻器的滑片P在b点时，电压表的示数最小，根据欧姆定律，先求出此时电路中的电流，再求出电压表的示数．<br><em>解答：</em>解：由电路图可知：电阻R′、$\\mathrm{R_{1}}$串联；<br>由$U=IR$可知：电流不变时，滑片P到b之间的电阻越大，电压表的示数越大；<br>当滑动变阻器的滑片P在a点时，电压表的示数最大，此时电压表测量电源的电压，即$U_{\\text{最大}}=10\\,\\mathrm{V}$；<br>当滑动变阻器的滑片P在b点时，电压表测$\\mathrm{R_{2}}$两端的电压，此时电压表的示数最小，<br>此时电路中的电流：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181114751999530/SYS201311041811147519995006_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181114751999530/SYS201311041811147519995006_DA/1.png\">$=0.04\\,\\mathrm{A}$；<br>电压表的示数：<br>$U_{\\text{最小}}=IR_{2}=0.04\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，<br>所以电压表示数的变化范围$10\\,\\mathrm{V}$～$2\\,\\mathrm{V}$．<br>故选C．<br><em>点评：</em>解决本题的关键是找到电压表的示数最大、最小时滑动变阻器滑片所处的位置，抓住这一关键，运用欧姆定律进行计算就不难解决．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如右图滑动变阻器的电阻为$200\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$的电阻为$50\\,\\mathrm{\\Omega }$，电源电压为$10\\,\\mathrm{V}$保持不变，当滑动变阻器的滑片从a滑到b时，电压表的读数变化范围是（ ）\n[图]\nA．$2\\,\\mathrm{V}$～0\nB．$10\\,\\mathrm{V}$～$0\\,\\mathrm{V}$\nC．$10\\,\\mathrm{V}$～$2\\,\\mathrm{V}$\nD．$5\\,\\mathrm{V}$～$1\\,\\mathrm{V}$",
+  "answerText": "分析：根据电路图可知电阻R′、$\\mathrm{R_{2}}$串联；电压表测量电阻$\\mathrm{R_{2}}$和滑动变阻器滑片P到b之间的电压，由欧姆定律可知，滑片P到b之间的电阻越大，电压表的示数越大；当滑动变阻器的滑片P在a点时，电压表的示数最大，此时电压表测量的是电源的电压；当滑动变阻器的滑片P在b点时，电压表的示数最小，根据欧姆定律，先求出此时电路中的电流，再求出电压表的示数．\n解答：解：由电路图可知：电阻R′、$\\mathrm{R_{1}}$串联；\n由$U=IR$可知：电流不变时，滑片P到b之间的电阻越大，电压表的示数越大；\n当滑动变阻器的滑片P在a点时，电压表的示数最大，此时电压表测量电源的电压，即$U_{\\text{最大}}=10\\,\\mathrm{V}$；\n当滑动变阻器的滑片P在b点时，电压表测$\\mathrm{R_{2}}$两端的电压，此时电压表的示数最小，\n此时电路中的电流：I=[图]$=$[图]$=0.04\\,\\mathrm{A}$；\n电压表的示数：\n$U_{\\text{最小}}=IR_{2}=0.04\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，\n所以电压表示数的变化范围$10\\,\\mathrm{V}$～$2\\,\\mathrm{V}$．\n故选C．\n点评：解决本题的关键是找到电压表的示数最大、最小时滑动变阻器滑片所处的位置，抓住这一关键，运用欧姆定律进行计算就不难解决．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181114751999530/SYS201311041811147519995006_ST/images0.png",
+      "local": "images/2a/2a06e448467500f15e23c55f795e0ac463a4c4d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181114751999530/SYS201311041811147519995006_DA/0.png",
+      "local": "images/22/226c6b8aa362e3d7976ecca364156f0cb920ebd6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181114751999530/SYS201311041811147519995006_DA/1.png",
+      "local": "images/62/629e42677b405b6c7c7a3e01c8758223af8acec0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cc55b7d140db4b754ac99ee77028d0dc",
+  "textHash": "1f39cbab5e2af3044b92",
+  "crawledAt": "2026-12-12T09:45:08.585Z"
+}

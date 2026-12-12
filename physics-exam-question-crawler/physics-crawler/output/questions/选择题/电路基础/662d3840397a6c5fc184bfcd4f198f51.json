@@ -1,0 +1,41 @@
+{
+  "id": "662d3840397a6c5fc184bfcd4f198f51",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年广东省广州市凤凰城中英文学校八年级（下）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "广东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，电源电压保持不变，当滑动变阻器的滑片向右移动时，电流表和电压表示数变化，判断正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160456791856619/SYS201310281604567918566008_ST/images0.png\"><br>A．电流表和电压表的示数都变小<br>B．电流表示数变小，电压表示数变大<br>C．电流表示数变小，电压表示数不变<br>D．电流表示数变大，电压表示数不变",
+  "options": [],
+  "answer": "<em>分析：</em>分析电路图，确认电路的连接方式和电压表测量哪个电阻两端的电压，利用串联电路的分压关系和欧姆定律分析两表的示数变化．<br><em>解答：</em>解：如图，∵$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，电压表测量$\\mathrm{R_{2}}$两端的电压，<br>∴$U=U_{1}+U_{2}$；<br>当滑片P向右移动时，滑动变阻器连入的电阻变大，总电阻增大，<br>∵电源电压U保持不变<br>∴由欧姆定律<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160456791856619/SYS201310281604567918566008_DA/0.png\">可知，电路中的电流变小，得出电流表的示数变小．<br>由串联电路的分压关系<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160456791856619/SYS201310281604567918566008_DA/1.png\">可知，电阻越大，分压越大，滑动变阻器两端的电压变大，得出电压表的示数变大．<br>故选B．<br><em>点评：</em>本题考查了欧姆定律、串联电路的分压关系、滑动变阻器的变阻原理、电路的动态分析，虽知识点多，但都属于基础知识，难度不大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，当滑动变阻器的滑片向右移动时，电流表和电压表示数变化，判断正确的是（ ）\n[图]\nA．电流表和电压表的示数都变小\nB．电流表示数变小，电压表示数变大\nC．电流表示数变小，电压表示数不变\nD．电流表示数变大，电压表示数不变",
+  "answerText": "分析：分析电路图，确认电路的连接方式和电压表测量哪个电阻两端的电压，利用串联电路的分压关系和欧姆定律分析两表的示数变化．\n解答：解：如图，∵$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，电压表测量$\\mathrm{R_{2}}$两端的电压，\n∴$U=U_{1}+U_{2}$；\n当滑片P向右移动时，滑动变阻器连入的电阻变大，总电阻增大，\n∵电源电压U保持不变\n∴由欧姆定律[图]可知，电路中的电流变小，得出电流表的示数变小．\n由串联电路的分压关系[图]可知，电阻越大，分压越大，滑动变阻器两端的电压变大，得出电压表的示数变大．\n故选B．\n点评：本题考查了欧姆定律、串联电路的分压关系、滑动变阻器的变阻原理、电路的动态分析，虽知识点多，但都属于基础知识，难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160456791856619/SYS201310281604567918566008_ST/images0.png",
+      "local": "images/c4/c472c614e3e80ea2a954c5b853d43050070faa72.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160456791856619/SYS201310281604567918566008_DA/0.png",
+      "local": "images/b4/b4ea8d3988933d43db8939076789ff712a87673a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160456791856619/SYS201310281604567918566008_DA/1.png",
+      "local": "images/7f/7f8476155350741ed92ec46c089b241212adbbc7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_662d3840397a6c5fc184bfcd4f198f51",
+  "textHash": "cd089989e6c6e810a7dd",
+  "crawledAt": "2026-12-12T09:19:47.319Z"
+}

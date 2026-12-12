@@ -1,0 +1,37 @@
+{
+  "id": "f5052c9bc6a2c23b9fcec171f85128f4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年初中毕业升学考试（甘肃庆阳卷）物理（解析版）",
+  "year": "2013",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>在图甲所示的电路中，电源电压为6伏且保持不变，滑动变阻器$\\mathrm{R_{1}}$标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样。闭合开关S后，电流表$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$的示数分别如图乙所示。求：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013082012465133342297/SYS201308201247370619769183_ST.files/image001.png\"></p> <p>⑴电阻$\\mathrm{R_{2}}$的阻值。</p> <p>⑵通电10秒钟，电流通过电阻$\\mathrm{R_{2}}$所做的功$\\mathrm{W_{2}}$。</p> <p>⑶重新移动滑动变阻器$\\mathrm{R_{1}}$的滑片P，使两个电流表指针偏离零刻度的角度恰好相同，求此时变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$。</p>",
+  "options": [],
+  "answer": "⑴$7.5\\,\\mathrm{\\Omega }$⑵$48\\,\\mathrm{J}$⑶$1.2\\,\\mathrm{W}$",
+  "analysis": "【解析】⑴电流表$\\mathrm{A_{1}}$的示数为$0.4\\,\\mathrm{A}$；电流表$\\mathrm{A_{2}}$的示数为$1.2\\,\\mathrm{A}$，</p> <p>电阻$\\mathrm{R_{2}}$中的电流$I_{2}=I$－$I_{1}=1.2\\,\\mathrm{A}$－$0.4\\,\\mathrm{A}=$ $0.8\\,\\mathrm{A}$，$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013082012465133342297/SYS201308201247370619769183_DA.files/image001.png\">$=7.5\\,\\mathrm{\\Omega }$ </p> <p>⑵$W_{2}=U_{2}I_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=48\\,\\mathrm{J}$</p> <p>⑶当两个电流表指针偏离零刻度的角度恰 好相同时，电流表$\\mathrm{A_{2}}$的示数是电流表$\\mathrm{A_{1}}$示数的5倍。故此时电阻$\\mathrm{R_{1}}$中的电流与电阻$\\mathrm{R_{2}}$中的电流之比为1:4，由于电阻$\\mathrm{R_{2}}$的阻值和电压不变，电阻$\\mathrm{R_{2}}$中的电流不变，$I_{2}=0.8\\,\\mathrm{A}$，</p> <p>故电阻$\\mathrm{R_{1}}$中的电流$I_{1}=0.2\\,\\mathrm{A}$，$P_{1}=U_{1}I_{1}=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=$\"$1.2\\,\\mathrm{W}$\" </p> <p>（1）由图知两表的量程，则根据表盘可知电表的最小刻度，则可读出两表的示数；则图可知两电阻并联，A1测通过R1的电流，A2测干路电流；则由串联电路的电流规律可知通过R2的电流，则由欧姆定律可求得电阻R2的阻值；</p> <p>（2）由焦耳定律$Q=I^{2}Rt$可求得10S内电流对$\\mathrm{R_{2}}$做的功．</p> <p>（3）因电流表$\\mathrm{A_{1}}$是测量$\\mathrm{R_{1}}$这条支路的电流$\\mathrm{I_{1}}$′，量程应为0～0.6安，电流表$\\mathrm{A_{2}}$是测量干路的电流I′，量程应为0～3安，则当两个电流表指针偏离零刻度的角度恰好相同时，电流表$\\mathrm{A_{2}}$的示数是电流表$\\mathrm{A_{1}}$示数的5倍，∴I′$=5I_{1}$′，即$\\mathrm{I_{1}}$′+$I_{2}=5I_{1}$′，由于电阻$\\mathrm{R_{2}}$的阻值和电压不变，则电阻$\\mathrm{R_{2}}$中的电流不变为$0.8\\,\\mathrm{A}$，则$\\mathrm{I_{1}}$′+$0.8\\,\\mathrm{A}=5I_{1}$′，∴$\\mathrm{I_{1}}$′$=0.2\\,\\mathrm{A}$；∴变阻器$\\mathrm{R_{1}}$消耗的功率为：$P_{1}=UI_{1}$′$=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．</p> <p>解答此类题目首先要明确电路的结构类型，再根据不同电路的不同规律利用欧姆定律求解即可。 </p> <p>【考点】欧姆定律的应用；并联电路的电流规律；电功的计算；电功率的计算．</p>",
+  "answerIsImage": false,
+  "stemText": "在图甲所示的电路中，电源电压为6伏且保持不变，滑动变阻器$\\mathrm{R_{1}}$标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样。闭合开关S后，电流表$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$的示数分别如图乙所示。求：\n [图]\n ⑴电阻$\\mathrm{R_{2}}$的阻值。\n ⑵通电10秒钟，电流通过电阻$\\mathrm{R_{2}}$所做的功$\\mathrm{W_{2}}$。\n ⑶重新移动滑动变阻器$\\mathrm{R_{1}}$的滑片P，使两个电流表指针偏离零刻度的角度恰好相同，求此时变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$。",
+  "answerText": "⑴$7.5\\,\\mathrm{\\Omega }$⑵$48\\,\\mathrm{J}$⑶$1.2\\,\\mathrm{W}$ 【解析】⑴电流表$\\mathrm{A_{1}}$的示数为$0.4\\,\\mathrm{A}$；电流表$\\mathrm{A_{2}}$的示数为$1.2\\,\\mathrm{A}$，\n 电阻$\\mathrm{R_{2}}$中的电流$I_{2}=I$－$I_{1}=1.2\\,\\mathrm{A}$－$0.4\\,\\mathrm{A}=$ $0.8\\,\\mathrm{A}$，$R_{2}=$[图]$=7.5\\,\\mathrm{\\Omega }$ \n ⑵$W_{2}=U_{2}I_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=48\\,\\mathrm{J}$\n ⑶当两个电流表指针偏离零刻度的角度恰 好相同时，电流表$\\mathrm{A_{2}}$的示数是电流表$\\mathrm{A_{1}}$示数的5倍。故此时电阻$\\mathrm{R_{1}}$中的电流与电阻$\\mathrm{R_{2}}$中的电流之比为1:4，由于电阻$\\mathrm{R_{2}}$的阻值和电压不变，电阻$\\mathrm{R_{2}}$中的电流不变，$I_{2}=0.8\\,\\mathrm{A}$，\n 故电阻$\\mathrm{R_{1}}$中的电流$I_{1}=0.2\\,\\mathrm{A}$，$P_{1}=U_{1}I_{1}=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=$\"$1.2\\,\\mathrm{W}$\" \n （1）由图知两表的量程，则根据表盘可知电表的最小刻度，则可读出两表的示数；则图可知两电阻并联，A1测通过R1的电流，A2测干路电流；则由串联电路的电流规律可知通过R2的电流，则由欧姆定律可求得电阻R2的阻值；\n （2）由焦耳定律$Q=I^{2}Rt$可求得10S内电流对$\\mathrm{R_{2}}$做的功．\n （3）因电流表$\\mathrm{A_{1}}$是测量$\\mathrm{R_{1}}$这条支路的电流$\\mathrm{I_{1}}$′，量程应为0～0.6安，电流表$\\mathrm{A_{2}}$是测量干路的电流I′，量程应为0～3安，则当两个电流表指针偏离零刻度的角度恰好相同时，电流表$\\mathrm{A_{2}}$的示数是电流表$\\mathrm{A_{1}}$示数的5倍，∴I′$=5I_{1}$′，即$\\mathrm{I_{1}}$′+$I_{2}=5I_{1}$′，由于电阻$\\mathrm{R_{2}}$的阻值和电压不变，则电阻$\\mathrm{R_{2}}$中的电流不变为$0.8\\,\\mathrm{A}$，则$\\mathrm{I_{1}}$′+$0.8\\,\\mathrm{A}=5I_{1}$′，∴$\\mathrm{I_{1}}$′$=0.2\\,\\mathrm{A}$；∴变阻器$\\mathrm{R_{1}}$消耗的功率为：$P_{1}=UI_{1}$′$=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．\n 解答此类题目首先要明确电路的结构类型，再根据不同电路的不同规律利用欧姆定律求解即可。 \n 【考点】欧姆定律的应用；并联电路的电流规律；电功的计算；电功率的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013082012465133342297/SYS201308201247370619769183_ST.files/image001.png",
+      "local": "images/c9/c9862b91e326110505d31c8540bd4abd9a7caa61.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013082012465133342297/SYS201308201247370619769183_DA.files/image001.png",
+      "local": "images/23/234be44376961de0e7dbb6a422ef300c133c341a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 58,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f5052c9bc6a2c23b9fcec171f85128f4",
+  "textHash": "7cdf359b02baf40b009a",
+  "crawledAt": "2026-12-12T09:07:31.208Z"
+}

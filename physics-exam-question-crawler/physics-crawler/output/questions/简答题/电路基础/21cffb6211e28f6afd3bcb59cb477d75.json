@@ -1,0 +1,41 @@
+{
+  "id": "21cffb6211e28f6afd3bcb59cb477d75",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某电灯正常工作时，灯的两端电压为$24\\,\\mathrm{V}$，电灯中通过的电流为$0.5\\,\\mathrm{A}$．若把它接在$36\\,\\mathrm{V}$的电源上，要使灯正常工作，需要串联一个多大的电阻？</p>",
+  "options": [],
+  "answer": "<em></em>解：∵$36\\,\\mathrm{V}$的电源电压高于灯泡的额定电压；<br>∴需要串联一个电阻，则串联电阻分得的电压为：U′$=U-U_{L}=36\\,\\mathrm{V}-24\\,\\mathrm{V}=12\\,\\mathrm{V}$；<br>电流为I′$=I_{L}=0.5\\,\\mathrm{A}$，<br>∴R′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/227988.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177126.png\">$=24\\,\\mathrm{\\Omega }$．<br>答：需要串联一个$24\\,\\mathrm{\\Omega }$的电阻．<br>分析：因为电源电压高于灯泡的额定电压，应采用串联分压，即可根据串联电路的电压特点确定需要串联的电阻的电压和电流，根据R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">即可求出．<br>点评：本题考查串联电路的分压作用，会灵活运用欧姆定律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某电灯正常工作时，灯的两端电压为$24\\,\\mathrm{V}$，电灯中通过的电流为$0.5\\,\\mathrm{A}$．若把它接在$36\\,\\mathrm{V}$的电源上，要使灯正常工作，需要串联一个多大的电阻？",
+  "answerText": "解：∵$36\\,\\mathrm{V}$的电源电压高于灯泡的额定电压；\n∴需要串联一个电阻，则串联电阻分得的电压为：U′$=U-U_{L}=36\\,\\mathrm{V}-24\\,\\mathrm{V}=12\\,\\mathrm{V}$；\n电流为I′$=I_{L}=0.5\\,\\mathrm{A}$，\n∴R′$=$[图]$=$[图]$=24\\,\\mathrm{\\Omega }$．\n答：需要串联一个$24\\,\\mathrm{\\Omega }$的电阻．\n分析：因为电源电压高于灯泡的额定电压，应采用串联分压，即可根据串联电路的电压特点确定需要串联的电阻的电压和电流，根据R=[图]即可求出．\n点评：本题考查串联电路的分压作用，会灵活运用欧姆定律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/227988.png",
+      "local": "images/88/88951cc3586573cbd6d2aedb398262b12a84a5c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177126.png",
+      "local": "images/cc/cc0361dd83bfe247c6449f237b5c28bf19ac1f54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_21cffb6211e28f6afd3bcb59cb477d75",
+  "textHash": "99c201e7ea96ec987b19",
+  "crawledAt": "2026-12-11T14:01:32.327Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "89cf61b15b864b54f8d851a1ee7e501b",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "17．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201501/276/46e315b3.png\">LED（发光二极管简称LED）是人类继爱迪生发明白炽灯之后最伟大的发明之一，它是一种新型节能、环保的光源产品．如图甲是一种常见的LED手电筒，发光元件由5个发光二极管并联组成，每个发光二极管的额定电流为$30\\,\\mathrm{mA}$，如图乙是LED灯与$50\\,\\mathrm{\\Omega }$的定值电阻R串联，它的能量是由可反复充电使用的电池提供，且LED 灯发光的颜色会随其两端电压的变化而变化，如表格所示．下列选项正确的是（ ）<br><table><tbody><tr><td>LED灯两端的电压/V</td><td>2</td><td>2.4</td><td>3.2</td></tr><tr><td>LED灯的颜色</td><td>红</td><td>黄</td><td>蓝</td></tr></tbody></table><table><tbody><tr><td></td><td>A．</td><td>LED灯发光时是将电能转化为光能</td></tr><tr><td></td><td>B．</td><td>这种LED手电筒正常工作时的总电流为$0.15\\,\\mathrm{A}$</td></tr><tr><td></td><td>C．</td><td>如图乙所示，已知电源电压为$4.2\\,\\mathrm{V}$，且保持不变，闭合开关S，当毫安表（为读数更精确的电流表）的读数为$20\\,\\mathrm{mA}$时，LED灯发出黄光</td></tr><tr><td></td><td>D．</td><td>如图乙所示，已知电源电压为$4.2\\,\\mathrm{V}$，且保持不变，闭合开关S，R的实际功率为$0.08\\,\\mathrm{W}$，此时LED灯通电$10\\,\\mathrm{min}$消耗的电能为$52.8\\,\\mathrm{J}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> A、LED灯能发光主要使用的材料是半导体，在工作时将电能转化成光能．<br>B、根据并联电路中干路电流等于各支路电流之和求出正常工作时的总电流．<br>C、一个LED与$50\\,\\mathrm{\\Omega }$的定值电阻R串联，知道电路中的电流，根据欧姆定律求出定值电阻两端的电压，根据串联电路的电压特点求出灯泡两端的电压，然后由表格信息得出LED灯发光的颜色；<br>D、根据$P=I^{2}R$求出电阻R的电功率为$0.08\\,\\mathrm{W}$时电路中的电流，根据欧姆定律求出电阻R两端的电压，根据串联电路的电压特点求出LED灯两端的电压，根据$W=UIt$求出LED灯通电$10\\,\\mathrm{min}$消耗的电能．</p><p><b>解答</b> 解：A、LED灯发光时是将电能转化为光能，故A正确；<br>B、因为5个LED并联，所以正常工作时的总电流为$I=5I_{1}=5\\times 30\\,\\mathrm{mA}=150\\,\\mathrm{mA}=0.15\\,\\mathrm{A}$，故B正确．<br>C、一个LED与$50\\,\\mathrm{\\Omega }$的定值电阻R串联，由I=$\\frac{U}{R}$可得，定值电阻R两端的电压：$U_{R}=IR=20\\times 10^{-3}\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$，因串联电路中总电压等于各分电压之和，所以，LED灯两端的电压：$U_{LED}=U-U_{R}=4.2\\,\\mathrm{V}-1\\,\\mathrm{V}=3.2\\,\\mathrm{V}$，由表格数据可知，此时LED灯发出蓝色的光，故C错误；<br>D、当电阻R的电功率为$0.08\\,\\mathrm{W}$时，由$P=I^{2}R$可得，电路中的电流：<br>I′$=\\sqrt{\\frac{{P}_{R}}{R}}=\\sqrt{\\frac{0.08W}{50Ω}}=0.04\\,\\mathrm{A}$，<br>电阻R两端的电压：<br>$U_{R}$′$=I$′$R=0.04\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，<br>LED灯两端的电压：<br>$U_{LED}$′$=U-U_{R}$′$=4.2\\,\\mathrm{V}-2\\,\\mathrm{V}=2.2\\,\\mathrm{V}$，<br>LED灯通电$10\\,\\mathrm{min}$消耗的电能：<br>$W=U_{LED}$′I′$t=2.2\\,\\mathrm{V}\\times 0.04\\,\\mathrm{A}\\times 10\\times 60\\,\\mathrm{s}=52.8\\,\\mathrm{J}$，故D正确．<br>故选：ABD．</p><p><b>点评</b> 本题考查了能量的转化、并联电路的电流特点和串联电路的特点、欧姆定律、电功率公式、电功公式的灵活应用，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "17．[图]LED（发光二极管简称LED）是人类继爱迪生发明白炽灯之后最伟大的发明之一，它是一种新型节能、环保的光源产品．如图甲是一种常见的LED手电筒，发光元件由5个发光二极管并联组成，每个发光二极管的额定电流为$30\\,\\mathrm{mA}$，如图乙是LED灯与$50\\,\\mathrm{\\Omega }$的定值电阻R串联，它的能量是由可反复充电使用的电池提供，且LED 灯发光的颜色会随其两端电压的变化而变化，如表格所示．下列选项正确的是（ ）\nLED灯两端的电压/V | 2 | 2.4 | 3.2 | \nLED灯的颜色 | 红 | 黄 | 蓝 | \n | A． | LED灯发光时是将电能转化为光能 | \n | B． | 这种LED手电筒正常工作时的总电流为$0.15\\,\\mathrm{A}$ | \n | C． | 如图乙所示，已知电源电压为$4.2\\,\\mathrm{V}$，且保持不变，闭合开关S，当毫安表（为读数更精确的电流表）的读数为$20\\,\\mathrm{mA}$时，LED灯发出黄光 | \n | D． | 如图乙所示，已知电源电压为$4.2\\,\\mathrm{V}$，且保持不变，闭合开关S，R的实际功率为$0.08\\,\\mathrm{W}$，此时LED灯通电$10\\,\\mathrm{min}$消耗的电能为$52.8\\,\\mathrm{J}$ |",
+  "answerText": "分析 A、LED灯能发光主要使用的材料是半导体，在工作时将电能转化成光能．\nB、根据并联电路中干路电流等于各支路电流之和求出正常工作时的总电流．\nC、一个LED与$50\\,\\mathrm{\\Omega }$的定值电阻R串联，知道电路中的电流，根据欧姆定律求出定值电阻两端的电压，根据串联电路的电压特点求出灯泡两端的电压，然后由表格信息得出LED灯发光的颜色；\nD、根据$P=I^{2}R$求出电阻R的电功率为$0.08\\,\\mathrm{W}$时电路中的电流，根据欧姆定律求出电阻R两端的电压，根据串联电路的电压特点求出LED灯两端的电压，根据$W=UIt$求出LED灯通电$10\\,\\mathrm{min}$消耗的电能．\n解答 解：A、LED灯发光时是将电能转化为光能，故A正确；\nB、因为5个LED并联，所以正常工作时的总电流为$I=5I_{1}=5\\times 30\\,\\mathrm{mA}=150\\,\\mathrm{mA}=0.15\\,\\mathrm{A}$，故B正确．\nC、一个LED与$50\\,\\mathrm{\\Omega }$的定值电阻R串联，由I=$\\frac{U}{R}$可得，定值电阻R两端的电压：$U_{R}=IR=20\\times 10^{-3}\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$，因串联电路中总电压等于各分电压之和，所以，LED灯两端的电压：$U_{LED}=U-U_{R}=4.2\\,\\mathrm{V}-1\\,\\mathrm{V}=3.2\\,\\mathrm{V}$，由表格数据可知，此时LED灯发出蓝色的光，故C错误；\nD、当电阻R的电功率为$0.08\\,\\mathrm{W}$时，由$P=I^{2}R$可得，电路中的电流：\nI′$=\\sqrt{\\frac{{P}_{R}}{R}}=\\sqrt{\\frac{0.08W}{50Ω}}=0.04\\,\\mathrm{A}$，\n电阻R两端的电压：\n$U_{R}$′$=I$′$R=0.04\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，\nLED灯两端的电压：\n$U_{LED}$′$=U-U_{R}$′$=4.2\\,\\mathrm{V}-2\\,\\mathrm{V}=2.2\\,\\mathrm{V}$，\nLED灯通电$10\\,\\mathrm{min}$消耗的电能：\n$W=U_{LED}$′I′$t=2.2\\,\\mathrm{V}\\times 0.04\\,\\mathrm{A}\\times 10\\times 60\\,\\mathrm{s}=52.8\\,\\mathrm{J}$，故D正确．\n故选：ABD．\n点评 本题考查了能量的转化、并联电路的电流特点和串联电路的特点、欧姆定律、电功率公式、电功公式的灵活应用，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201501/276/46e315b3.png",
+      "local": "images/0d/0d22bdb0a8e50ee752879d400189e03faff4f92b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89cf61b15b864b54f8d851a1ee7e501b",
+  "textHash": "a47e959688dc26a22c58",
+  "crawledAt": "2026-12-12T09:23:16.763Z"
+}

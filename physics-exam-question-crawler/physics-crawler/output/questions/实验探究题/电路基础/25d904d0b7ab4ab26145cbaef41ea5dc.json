@@ -1,0 +1,57 @@
+{
+  "id": "25d904d0b7ab4ab26145cbaef41ea5dc",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52862e0a6b59d.png\">小明同学利用电压表和电流表测定待测电阻$R_{x}$的阻值，他按下面正确的步骤进行实验：<br>设计实验：小明根据伏安法测电阻的原理设计了正确的电路图．<br>实验器材：<br>电源（电压保持不变）、滑动变阻器（铭牌上标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样）、电流表、电压表、待测电阻$R_{x}$、开关、导线若干．<br>进行实验与收集处理数据：<br>（1）如图是他实验时的电路，但连接不完整，请你帮他完成电路的连接 （要求滑片向右移，电压表示数变大）．<br>（2）在连接实物电路时，闭合开关前应把滑动变阻器的滑片位置调到______（填写“C”或“D”）端．<br>（3）闭合开关S，观察到电压表和电流表示数分别为$1.7\\,\\mathrm{V}$和$0.14\\,\\mathrm{A}$．继续实验又测得两组数据，记录表格中． 则该同学所用电源电压为______V．<br>（4）实验中测出电阻$R_{x}$的阻值为______$\\Omega$．<br><table><tbody><tr><td>实验次数</td><td>电压/V</td><td>电流/A</td><td>电阻$/\\Omega$</td></tr><tr><td>1</td><td>1.7</td><td>0.14</td><td>12.1</td></tr><tr><td>2</td><td>2.2</td><td>0.18</td><td>12.2</td></tr><tr><td>3</td><td>2.5</td><td>0.20</td><td>12.5</td></tr></tbody></table>（5）该同学设想进行第4次实验：调节滑动变阻器的滑片，使电压表的示数为$1.5\\,\\mathrm{V}$，事实上实验没有做成功，其主要原因是______．</p>",
+  "options": [],
+  "answer": "解：（1）用线把滑动变阻器的b接线柱与电流表$0.6\\,\\mathrm{A}$接线柱相连，电路图如图示．<br>（2）滑动变阻器阻值应最大，由电路图知：滑片应放在C处．<br>（3）闭合开关S，滑动变阻器阻值$R_{\\text{滑}}=20\\,\\mathrm{\\Omega }$，此时，电路电流$I=0.14\\,\\mathrm{A}$，待测电阻电压$U_{RX}=1.7\\,\\mathrm{V}$，由欧姆定律得，滑动变阻器两端电压$U_{\\text{滑}}=IR_{\\text{滑}}=0.14\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=2.8\\,\\mathrm{V}$，电源电压$U=U_{RX}+U_{\\text{滑}}=1.7\\,\\mathrm{V}+2.8\\,\\mathrm{V}=4.5\\,\\mathrm{V}$．<br>（4）待测电阻$R_{x}$的阻值$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/258737.png\">$\\approx 12.3\\,\\mathrm{\\Omega }$．<br>（5）电压表的示数为$U_{RX}=1.5VH$时，滑动变阻器电压$U_{\\text{滑}}=U-U_{RX}=4.5\\,\\mathrm{V}-1.5\\,\\mathrm{V}=3\\,\\mathrm{V}$，电路电流I=<img src=\"https://thumb.zyjl.cn/pic5/latex/319004.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/258738.png\">$\\approx 0.12\\,\\mathrm{A}$，<br>此时滑动变阻器阻值$R_{\\text{滑}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176811.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/251274.png\">$=25\\,\\mathrm{\\Omega }$，而滑动变阻器最大阻值为$20\\,\\mathrm{\\Omega }$，不能满足实验要求，即滑动变阻器阻值太小．<br>故答案为：（1）电路图如图示；（2）C；（3）4.5；（4）12.3；（5）滑动变阻器的最大阻值偏小．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/52862e0a84d14.png\"><br>分析：（1）滑动变阻器与电流连接不完整；要求滑片向右移，电压表示数变大，由电路图知应用滑动变阻器的b接线柱．<br>（2）连接实物电路时，闭合开关前应把滑动变阻器的滑片移到阻值最大位置处．<br>（3）已知电路电流I，待测电阻两端的电压$U_{RX}$，由$U=IR$可求出滑动变阻器两端的电压$U_{\\text{滑}}$，则电源电压$U=U_{RX}+U_{\\text{滑}}$．<br>（4）求出3个测量值的平均值，即待测电阻的阻值．<br>（5）已知电压表示数，由欧姆定律求出电路电流I；由串联电路的特点求出滑动变阻器两端的电压$U_{\\text{滑}}$，由欧姆定律求出此时滑动变阻器的阻值，看滑动变阻器能不能满足实验要求；得出结论．<br>点评：应理清求电源电压的思路：①由题意知滑动变阻器阻值$R_{\\text{滑}}$；②由题意知待测电阻电压$U_{RX}$；③由题意知电路电流I；<br>④由欧姆定律求出滑动变阻器电压$U_{\\text{滑}}$；⑤电源电压$U=U_{\\text{滑}}+U_{RX}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]小明同学利用电压表和电流表测定待测电阻$R_{x}$的阻值，他按下面正确的步骤进行实验：\n设计实验：小明根据伏安法测电阻的原理设计了正确的电路图．\n实验器材：\n电源（电压保持不变）、滑动变阻器（铭牌上标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样）、电流表、电压表、待测电阻$R_{x}$、开关、导线若干．\n进行实验与收集处理数据：\n（1）如图是他实验时的电路，但连接不完整，请你帮他完成电路的连接 （要求滑片向右移，电压表示数变大）．\n（2）在连接实物电路时，闭合开关前应把滑动变阻器的滑片位置调到______（填写“C”或“D”）端．\n（3）闭合开关S，观察到电压表和电流表示数分别为$1.7\\,\\mathrm{V}$和$0.14\\,\\mathrm{A}$．继续实验又测得两组数据，记录表格中． 则该同学所用电源电压为______V．\n（4）实验中测出电阻$R_{x}$的阻值为______$\\Omega$．\n实验次数 | 电压/V | 电流/A | 电阻$/\\Omega$ | \n1 | 1.7 | 0.14 | 12.1 | \n2 | 2.2 | 0.18 | 12.2 | \n3 | 2.5 | 0.20 | 12.5 | \n（5）该同学设想进行第4次实验：调节滑动变阻器的滑片，使电压表的示数为$1.5\\,\\mathrm{V}$，事实上实验没有做成功，其主要原因是______．",
+  "answerText": "解：（1）用线把滑动变阻器的b接线柱与电流表$0.6\\,\\mathrm{A}$接线柱相连，电路图如图示．\n（2）滑动变阻器阻值应最大，由电路图知：滑片应放在C处．\n（3）闭合开关S，滑动变阻器阻值$R_{\\text{滑}}=20\\,\\mathrm{\\Omega }$，此时，电路电流$I=0.14\\,\\mathrm{A}$，待测电阻电压$U_{RX}=1.7\\,\\mathrm{V}$，由欧姆定律得，滑动变阻器两端电压$U_{\\text{滑}}=IR_{\\text{滑}}=0.14\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=2.8\\,\\mathrm{V}$，电源电压$U=U_{RX}+U_{\\text{滑}}=1.7\\,\\mathrm{V}+2.8\\,\\mathrm{V}=4.5\\,\\mathrm{V}$．\n（4）待测电阻$R_{x}$的阻值$R_{x}=$[图]$\\approx 12.3\\,\\mathrm{\\Omega }$．\n（5）电压表的示数为$U_{RX}=1.5VH$时，滑动变阻器电压$U_{\\text{滑}}=U-U_{RX}=4.5\\,\\mathrm{V}-1.5\\,\\mathrm{V}=3\\,\\mathrm{V}$，电路电流I=[图]$=$[图]$\\approx 0.12\\,\\mathrm{A}$，\n此时滑动变阻器阻值$R_{\\text{滑}}=$[图]$=$[图]$=25\\,\\mathrm{\\Omega }$，而滑动变阻器最大阻值为$20\\,\\mathrm{\\Omega }$，不能满足实验要求，即滑动变阻器阻值太小．\n故答案为：（1）电路图如图示；（2）C；（3）4.5；（4）12.3；（5）滑动变阻器的最大阻值偏小．\n[图]\n分析：（1）滑动变阻器与电流连接不完整；要求滑片向右移，电压表示数变大，由电路图知应用滑动变阻器的b接线柱．\n（2）连接实物电路时，闭合开关前应把滑动变阻器的滑片移到阻值最大位置处．\n（3）已知电路电流I，待测电阻两端的电压$U_{RX}$，由$U=IR$可求出滑动变阻器两端的电压$U_{\\text{滑}}$，则电源电压$U=U_{RX}+U_{\\text{滑}}$．\n（4）求出3个测量值的平均值，即待测电阻的阻值．\n（5）已知电压表示数，由欧姆定律求出电路电流I；由串联电路的特点求出滑动变阻器两端的电压$U_{\\text{滑}}$，由欧姆定律求出此时滑动变阻器的阻值，看滑动变阻器能不能满足实验要求；得出结论．\n点评：应理清求电源电压的思路：①由题意知滑动变阻器阻值$R_{\\text{滑}}$；②由题意知待测电阻电压$U_{RX}$；③由题意知电路电流I；\n④由欧姆定律求出滑动变阻器电压$U_{\\text{滑}}$；⑤电源电压$U=U_{\\text{滑}}+U_{RX}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52862e0a6b59d.png",
+      "local": "images/61/61bcddeaba3c7dc87644fa8ba89cb0005604f959.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/258737.png",
+      "local": "images/ca/ca74df59684acc6e78e6e383d6e697f5de6470e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/319004.png",
+      "local": "images/14/144e4db0f7243cd03638d708f8f362035693df63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/258738.png",
+      "local": "images/c5/c56b70eaa445026255431ef5270f653c7da54cdc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176811.png",
+      "local": "images/51/51c512300c9e134f45bd6489a017713da4d3fe43.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/251274.png",
+      "local": "images/03/0304ee8595a1c4376f09368082d5319550bdd38b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/52862e0a84d14.png",
+      "local": "images/9e/9e164b113e2bb151fa4155b3ef07c8a02e2a4a94.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_25d904d0b7ab4ab26145cbaef41ea5dc",
+  "textHash": "e5d9ffe8d2f4b39bf4d5",
+  "crawledAt": "2026-12-12T09:01:53.953Z"
+}

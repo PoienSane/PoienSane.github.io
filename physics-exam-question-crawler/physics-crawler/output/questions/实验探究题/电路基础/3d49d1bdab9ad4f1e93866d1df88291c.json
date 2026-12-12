@@ -1,0 +1,53 @@
+{
+  "id": "3d49d1bdab9ad4f1e93866d1df88291c",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年江西省吉安市吉州区八年级（下）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "江西",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "现代家庭电器化程度越来越高，用电安全是一个十分突出的问题．下表提供了一组人体电阻数据．<br><table><tbody><tr><td>测量项目</td><td>完全干燥时</td><td>出汗或潮湿时</td></tr><tr><td>手与手之间电阻</td><td>$200\\,\\mathrm{k\\Omega }$</td><td>$5\\,\\mathrm{k\\Omega }$</td></tr><tr><td>手与脚之间电阻</td><td>$300\\,\\mathrm{k\\Omega }$</td><td>$8.8\\,\\mathrm{k\\Omega }$</td></tr><tr><td>手与塑料鞋底之间电阻</td><td>$8000\\,\\mathrm{k\\Omega }$</td><td>$10\\,\\mathrm{k\\Omega }$</td></tr></tbody></table>如图所示，用电器R接在电压为$220\\,\\mathrm{V}$的电源上时，消耗电功率是$1100\\,\\mathrm{W}$，电路中还有额定电流为$10\\,\\mathrm{A}$的保险丝．则：<br>（1）保险丝是由______大，______低的铅锑合金组成．<br>（2）只有用电器R接入电路时，通过熔断丝的电流为多少？<br>（3）一个潮湿的人，赤脚站在地上，由于不小心，手接触火线，发生触电事故，则看，通过人体的电流是多少（上表电阻数据仅适用于此人）？<br>（4）保险丝能不能救人命？为什么？<br><br><img src=\"http://img.manfen5.com/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）保险丝的作用是：在电路电流过大时，能够自动熔断，切断电路．保险丝是由电阻率大、熔点低的铅锑合金制成．<br>（2）已知电阻消耗的功率和两端电压，利用公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/0.png\">得到通过熔断丝是电流．<br>（3）由统计数据中得到此人的电阻，通过人体的电流利用欧姆定律得出．<br>（4）将电路总电流与保险丝的额定电流进行比较，即小于熔断丝的额定电流时，熔断丝则不会断，相反会被烧断．<br><em>解答：</em>解：<br>（1）保险丝是由电阻率大、熔点低的铅锑合金组成．<br>故答案为：电阻率；熔点；<br>（2）通过熔断丝的电流为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/2.png\">$=5\\,\\mathrm{A}$．<br>答：通过熔断丝的电流为$5\\,\\mathrm{A}$．<br>（3）由数据知，此时人体电阻大约为$R=8800\\,\\mathrm{\\Omega }$<br>所以通过人体的电流为$I_{\\text{人}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/4.png\">$=0.025\\,\\mathrm{A}$．<br>答：通过人体的电流为$0.025\\,\\mathrm{A}$．<br>（4）通过保险丝的电流为$I_{\\text{总}}=5\\,\\mathrm{A}+0.025\\,\\mathrm{A}=5.025\\,\\mathrm{A}$<br>人触电时干路的电流未达到保险丝的额定电流，因此，保险丝不熔断．所以保险丝不能救人的命．<br>答：保险丝不能救人的命．<br>人触电时干路的电流未达到保险丝的额定电流，因此，保险丝不熔断．<br><em>点评：</em>知道潮湿的空气也能够影响电阻的大小，在实际生活中增强安全用电意识．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "现代家庭电器化程度越来越高，用电安全是一个十分突出的问题．下表提供了一组人体电阻数据．\n测量项目 | 完全干燥时 | 出汗或潮湿时 | \n手与手之间电阻 | $200\\,\\mathrm{k\\Omega }$ | $5\\,\\mathrm{k\\Omega }$ | \n手与脚之间电阻 | $300\\,\\mathrm{k\\Omega }$ | $8.8\\,\\mathrm{k\\Omega }$ | \n手与塑料鞋底之间电阻 | $8000\\,\\mathrm{k\\Omega }$ | $10\\,\\mathrm{k\\Omega }$ | \n如图所示，用电器R接在电压为$220\\,\\mathrm{V}$的电源上时，消耗电功率是$1100\\,\\mathrm{W}$，电路中还有额定电流为$10\\,\\mathrm{A}$的保险丝．则：\n（1）保险丝是由______大，______低的铅锑合金组成．\n（2）只有用电器R接入电路时，通过熔断丝的电流为多少？\n（3）一个潮湿的人，赤脚站在地上，由于不小心，手接触火线，发生触电事故，则看，通过人体的电流是多少（上表电阻数据仅适用于此人）？\n（4）保险丝能不能救人命？为什么？\n[图]",
+  "answerText": "分析：（1）保险丝的作用是：在电路电流过大时，能够自动熔断，切断电路．保险丝是由电阻率大、熔点低的铅锑合金制成．\n（2）已知电阻消耗的功率和两端电压，利用公式I=[图]得到通过熔断丝是电流．\n（3）由统计数据中得到此人的电阻，通过人体的电流利用欧姆定律得出．\n（4）将电路总电流与保险丝的额定电流进行比较，即小于熔断丝的额定电流时，熔断丝则不会断，相反会被烧断．\n解答：解：\n（1）保险丝是由电阻率大、熔点低的铅锑合金组成．\n故答案为：电阻率；熔点；\n（2）通过熔断丝的电流为I=[图]$=$[图]$=5\\,\\mathrm{A}$．\n答：通过熔断丝的电流为$5\\,\\mathrm{A}$．\n（3）由数据知，此时人体电阻大约为$R=8800\\,\\mathrm{\\Omega }$\n所以通过人体的电流为$I_{\\text{人}}=$[图]$=$[图]$=0.025\\,\\mathrm{A}$．\n答：通过人体的电流为$0.025\\,\\mathrm{A}$．\n（4）通过保险丝的电流为$I_{\\text{总}}=5\\,\\mathrm{A}+0.025\\,\\mathrm{A}=5.025\\,\\mathrm{A}$\n人触电时干路的电流未达到保险丝的额定电流，因此，保险丝不熔断．所以保险丝不能救人的命．\n答：保险丝不能救人的命．\n人触电时干路的电流未达到保险丝的额定电流，因此，保险丝不熔断．\n点评：知道潮湿的空气也能够影响电阻的大小，在实际生活中增强安全用电意识．",
+  "images": [
+    {
+      "url": "http://img.manfen5.com/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_ST/images0.png",
+      "local": null
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/0.png",
+      "local": "images/39/3972cea4906f0b16ada71157c57a7f62906a3290.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/1.png",
+      "local": "images/a9/a9bb91a59472e08fcf3150b4308ea84c95c4d3c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/2.png",
+      "local": "images/53/53a6f7a84907740534942d47e78ba2cd54c54837.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/3.png",
+      "local": "images/d2/d2c022ef13f7c1f79eae3c346a4def05df0e583b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160631661851779/SYS201310281606316618517015_DA/4.png",
+      "local": "images/9b/9bbabc6b37e1ecee709ae075a841004f34527c72.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_3d49d1bdab9ad4f1e93866d1df88291c",
+  "textHash": "7b09cb9c3858982aaaa9",
+  "crawledAt": "2026-12-12T09:43:37.497Z"
+}

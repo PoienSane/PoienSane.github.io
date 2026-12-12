@@ -1,0 +1,41 @@
+{
+  "id": "c89a8731f529e5741caf59d24fe3a588",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "9．如图甲所示，电源电压恒定不变，$R_{1}=10\\,\\mathrm{\\Omega }$，开关S闭合，<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201706/125/c7b99383.png\">的示数为$6\\,\\mathrm{V}$，电流表<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201706/125/277371fb.png\">的示数如图乙所示，则$\\mathrm{R_{2}}$的功率为$7.2\\,\\mathrm{W}$；通电$1\\,\\mathrm{min}$，$\\mathrm{R_{1}}$产生的热量为$864\\,\\mathrm{J}$．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201706/137/adb1942d.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图知两电阻串联，电流表测电路中电流，电压表测$\\mathrm{R_{2}}$两端电压，由图乙读出电路中电流，由$P=UI$计算$\\mathrm{R_{2}}$的功率；由$Q=I^{2}Rt$计算产生热量．</p><p><b>解答</b> 解：由图甲电路知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中电流，电压表测$\\mathrm{R_{2}}$两端电压，<br>串联电路中电流处处相等，由图乙知，电流表使用$0-3\\,\\mathrm{A}$量程，分度值$0.1\\,\\mathrm{A}$，所以电路中的电流$I=I_{1}=I_{2}=1.2\\,\\mathrm{A}$，<br>电压表示数$6\\,\\mathrm{V}$，即$\\mathrm{R_{2}}$两端电压$U_{2}=6\\,\\mathrm{V}$，<br>$\\mathrm{R_{2}}$的功率：$P_{2}=U_{2}I_{2}=6\\,\\mathrm{V}\\times 1.2\\,\\mathrm{A}=7.2\\,\\mathrm{W}$；<br>通电$1\\,\\mathrm{min}$，$\\mathrm{R_{1}}$产生的热量：<br>$Q_{1}=I_{1}^{2}R_{1}\\,\\mathrm{t}=$（$1.2\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=864\\,\\mathrm{J}$．<br>故答案为：7.2；864．</p><p><b>点评</b> 本题考查了串联电路特点、电功率和焦耳定律公式的应用，正确分析电路、读出电流表示数是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "9．如图甲所示，电源电压恒定不变，$R_{1}=10\\,\\mathrm{\\Omega }$，开关S闭合，[图]的示数为$6\\,\\mathrm{V}$，电流表[图]的示数如图乙所示，则$\\mathrm{R_{2}}$的功率为$7.2\\,\\mathrm{W}$；通电$1\\,\\mathrm{min}$，$\\mathrm{R_{1}}$产生的热量为$864\\,\\mathrm{J}$．\n[图]",
+  "answerText": "分析 由电路图知两电阻串联，电流表测电路中电流，电压表测$\\mathrm{R_{2}}$两端电压，由图乙读出电路中电流，由$P=UI$计算$\\mathrm{R_{2}}$的功率；由$Q=I^{2}Rt$计算产生热量．\n解答 解：由图甲电路知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中电流，电压表测$\\mathrm{R_{2}}$两端电压，\n串联电路中电流处处相等，由图乙知，电流表使用$0-3\\,\\mathrm{A}$量程，分度值$0.1\\,\\mathrm{A}$，所以电路中的电流$I=I_{1}=I_{2}=1.2\\,\\mathrm{A}$，\n电压表示数$6\\,\\mathrm{V}$，即$\\mathrm{R_{2}}$两端电压$U_{2}=6\\,\\mathrm{V}$，\n$\\mathrm{R_{2}}$的功率：$P_{2}=U_{2}I_{2}=6\\,\\mathrm{V}\\times 1.2\\,\\mathrm{A}=7.2\\,\\mathrm{W}$；\n通电$1\\,\\mathrm{min}$，$\\mathrm{R_{1}}$产生的热量：\n$Q_{1}=I_{1}^{2}R_{1}\\,\\mathrm{t}=$（$1.2\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=864\\,\\mathrm{J}$．\n故答案为：7.2；864．\n点评 本题考查了串联电路特点、电功率和焦耳定律公式的应用，正确分析电路、读出电流表示数是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201706/125/c7b99383.png",
+      "local": "images/a0/a0721c9ba33b067233199dd4bbd524dc92ed4be3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201706/125/277371fb.png",
+      "local": "images/bd/bdd3f1547a5551c2f9251243f18dff4fe9597881.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201706/137/adb1942d.png",
+      "local": "images/aa/aa5c7f54f2cc09a54819af61b237f057a62004d1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c89a8731f529e5741caf59d24fe3a588",
+  "textHash": "1f531501f306b0d4284f",
+  "crawledAt": "2026-12-12T09:49:11.778Z"
+}

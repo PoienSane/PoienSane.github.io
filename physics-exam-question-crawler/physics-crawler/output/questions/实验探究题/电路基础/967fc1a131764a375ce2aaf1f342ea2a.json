@@ -1,0 +1,33 @@
+{
+  "id": "967fc1a131764a375ce2aaf1f342ea2a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201301/23/479da2fd.png\">如图甲所示请问：<br>（1）电灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的连接方式 <br>（2）电流表$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$各自测量谁的电流？<br>（3）两只电流表的示数分别由乙中两图读得，求电灯$\\mathrm{L_{1}}$中的电流．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据串联电路和并联电路的定义：元件首尾相连是串联；元件两端分别连在一起是并联．<br>根据电流表和被测用电器串联判断．<br>（3）读出两个电流表的示数．然后根据并联电路的电流关系，可求出通过$\\mathrm{L_{1}}$的电流．</p><p><em>解答：</em>解：（1）因为两灯的两端是分别连在一起的，所以两灯的连接方式是并联．<br>（2）由图可知：电流表$\\mathrm{A_{1}}$串联在干路上，所以测的是干路电流，电流表$\\mathrm{A_{2}}$与$\\mathrm{L_{2}}$串联，测的是通过$\\mathrm{L_{2}}$的电流．<br>（3）∵电流表$\\mathrm{A_{1}}$测量的是干路电流，电流表$\\mathrm{A_{2}}$测量的$\\mathrm{L_{2}}$是电流，干路电流大于支路电流．<br>∴电流表$\\mathrm{A_{1}}$选的是$0-3\\,\\mathrm{A}$的量程，分度值是$0.1\\,\\mathrm{A}$，读数是$1.2\\,\\mathrm{A}$；电流表$\\mathrm{A_{2}}$选的是$0-0.6\\,\\mathrm{A}$的量程，分度值是$0.02\\,\\mathrm{A}$，读数是$O.5\\,\\mathrm{A}$；<br>所以电灯$\\mathrm{L_{1}}$中的电流$I_{1}=I-I_{2}=1.5\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$．<br>答：（1）电灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的连接方式是并联； <br>（2）电流表$\\mathrm{A_{1}}$测量的是干路电流，电流表$\\mathrm{A_{2}}$测量的$\\mathrm{L_{2}}$是电流；<br>（3）电灯$\\mathrm{L_{1}}$中的电流为$1\\,\\mathrm{A}$．</p><p><em>点评：</em>本题主要考查了电流表的读数方法，并联电路的电流关系．易错点是学生在做题时有可能误认为电流表$\\mathrm{A_{1}}$测的是$\\mathrm{L_{1}}$电流．辨别串并联的方法有：定义法，电流法，节点法，断路法．我们最常用的方法是电流法．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示请问：\n（1）电灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的连接方式 \n（2）电流表$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$各自测量谁的电流？\n（3）两只电流表的示数分别由乙中两图读得，求电灯$\\mathrm{L_{1}}$中的电流．",
+  "answerText": "分析：（1）根据串联电路和并联电路的定义：元件首尾相连是串联；元件两端分别连在一起是并联．\n根据电流表和被测用电器串联判断．\n（3）读出两个电流表的示数．然后根据并联电路的电流关系，可求出通过$\\mathrm{L_{1}}$的电流．\n解答：解：（1）因为两灯的两端是分别连在一起的，所以两灯的连接方式是并联．\n（2）由图可知：电流表$\\mathrm{A_{1}}$串联在干路上，所以测的是干路电流，电流表$\\mathrm{A_{2}}$与$\\mathrm{L_{2}}$串联，测的是通过$\\mathrm{L_{2}}$的电流．\n（3）∵电流表$\\mathrm{A_{1}}$测量的是干路电流，电流表$\\mathrm{A_{2}}$测量的$\\mathrm{L_{2}}$是电流，干路电流大于支路电流．\n∴电流表$\\mathrm{A_{1}}$选的是$0-3\\,\\mathrm{A}$的量程，分度值是$0.1\\,\\mathrm{A}$，读数是$1.2\\,\\mathrm{A}$；电流表$\\mathrm{A_{2}}$选的是$0-0.6\\,\\mathrm{A}$的量程，分度值是$0.02\\,\\mathrm{A}$，读数是$O.5\\,\\mathrm{A}$；\n所以电灯$\\mathrm{L_{1}}$中的电流$I_{1}=I-I_{2}=1.5\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$．\n答：（1）电灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的连接方式是并联； \n（2）电流表$\\mathrm{A_{1}}$测量的是干路电流，电流表$\\mathrm{A_{2}}$测量的$\\mathrm{L_{2}}$是电流；\n（3）电灯$\\mathrm{L_{1}}$中的电流为$1\\,\\mathrm{A}$．\n点评：本题主要考查了电流表的读数方法，并联电路的电流关系．易错点是学生在做题时有可能误认为电流表$\\mathrm{A_{1}}$测的是$\\mathrm{L_{1}}$电流．辨别串并联的方法有：定义法，电流法，节点法，断路法．我们最常用的方法是电流法．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201301/23/479da2fd.png",
+      "local": "images/9f/9fe2cd5c3a4e646fb5b04faa9be50fcec33cfba2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_967fc1a131764a375ce2aaf1f342ea2a",
+  "textHash": "b0dd942bd8f4d0c126d2",
+  "crawledAt": "2026-12-12T09:18:44.632Z"
+}

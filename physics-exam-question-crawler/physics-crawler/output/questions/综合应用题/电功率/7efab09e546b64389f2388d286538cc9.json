@@ -1,0 +1,49 @@
+{
+  "id": "7efab09e546b64389f2388d286538cc9",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年全国初中应用物理知识竞赛应征试卷（解析版）",
+  "year": "2008",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在一次课外活动中，小悦同学对家用电磁炉进行了相关的观察和研究，并记录了电磁炉及她家电能表的有关数据，如下表：<br><table><tbody><tr><td>观察对象</td><td>有关记录</td><td>研究活动</td></tr><tr><td>电磁炉的铭牌</td><td>$U_{\\text{额}}=220\\,\\mathrm{V}$<br>$P_{\\text{额}}=1kw$</td><td rowspan=\"2\">（1）用电磁炉加热一壶水：<br>（水的质量$m=2\\,\\mathrm{kg}$，初温$t=30^\\circ\\mathrm{C}$）<br>（2）关闭家里其他用电器，只将该电磁炉接入电路烧水，观察电能表，表盘在$5\\,\\mathrm{min}$内转了150r，此时用温度计测得水的温度为$50^\\circ\\mathrm{C}$．</td></tr><tr><td>电能表的铭牌</td><td>$220\\,\\mathrm{V}$ 10（40）A<br>$50\\,\\mathrm{Hz}$ 2000r/kw?h</td></tr></tbody></table>已知水的比热容为$c=4.2\\times 10^{3}\\,\\mathrm{J}/$，吸热公式为$Q=cm\\Delta t$，请你根据小悦同学在活动中获得的有关资料，求解在这段时间内：<br>（1）水所吸收的热量；<br>（2）电磁炉的实际功率；<br>（3）电磁炉烧水的效率．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）水吸收的热量根据公式$Q=cm\\Delta t$可求．",
+  "analysis": "（2）由电能表的参数和电能表的转数可求消耗的电能，根据公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/0.png\">可求实际功率．<br>（3）电磁炉烧水的效率等于水吸收的热量与电磁炉消耗电能的比值．<br><em>解答：</em>解：（1）$Q=cm\\Delta t=4.2\\times 10^{3}\\times J/kg\\cdot ^\\circ\\mathrm{C}\\times 2\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}-30^\\circ\\mathrm{C}$）$=1.68\\times 10^{5}\\,\\mathrm{J}$．<br>答：水所吸收的热量$1.68\\times 10^{5}\\,\\mathrm{J}$．<br>（2）电磁炉消耗电能<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/1.png\">$=2.7\\times 10^{5}\\,\\mathrm{J}$．<br>所用时间<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/2.png\">；<br>电磁炉的实际功率<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/3.png\">．<br>答：电磁炉的实际功率为0.9kw．<br>（3）电磁炉烧水的效率<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/4.png\">．<br>答：电磁炉烧水的效率为62.2%．<br><em>点评：</em>本题考查水吸收热量和电磁炉消耗电能的关系，关键是比较二者的大小，释放的热量没有被全部吸收；再就是要学会分析电能表的参数．",
+  "answerIsImage": false,
+  "stemText": "在一次课外活动中，小悦同学对家用电磁炉进行了相关的观察和研究，并记录了电磁炉及她家电能表的有关数据，如下表：\n观察对象 | 有关记录 | 研究活动 | \n电磁炉的铭牌 | $U_{\\text{额}}=220\\,\\mathrm{V}$\n$P_{\\text{额}}=1kw$ | （1）用电磁炉加热一壶水：\n（水的质量$m=2\\,\\mathrm{kg}$，初温$t=30^\\circ\\mathrm{C}$）\n（2）关闭家里其他用电器，只将该电磁炉接入电路烧水，观察电能表，表盘在$5\\,\\mathrm{min}$内转了150r，此时用温度计测得水的温度为$50^\\circ\\mathrm{C}$． | \n电能表的铭牌 | $220\\,\\mathrm{V}$ 10（40）A\n$50\\,\\mathrm{Hz}$ 2000r/kw?h | \n已知水的比热容为$c=4.2\\times 10^{3}\\,\\mathrm{J}/$，吸热公式为$Q=cm\\Delta t$，请你根据小悦同学在活动中获得的有关资料，求解在这段时间内：\n（1）水所吸收的热量；\n（2）电磁炉的实际功率；\n（3）电磁炉烧水的效率．",
+  "answerText": "分析：（1）水吸收的热量根据公式$Q=cm\\Delta t$可求． （2）由电能表的参数和电能表的转数可求消耗的电能，根据公式[图]可求实际功率．\n（3）电磁炉烧水的效率等于水吸收的热量与电磁炉消耗电能的比值．\n解答：解：（1）$Q=cm\\Delta t=4.2\\times 10^{3}\\times J/kg\\cdot ^\\circ\\mathrm{C}\\times 2\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}-30^\\circ\\mathrm{C}$）$=1.68\\times 10^{5}\\,\\mathrm{J}$．\n答：水所吸收的热量$1.68\\times 10^{5}\\,\\mathrm{J}$．\n（2）电磁炉消耗电能[图]$=2.7\\times 10^{5}\\,\\mathrm{J}$．\n所用时间[图]；\n电磁炉的实际功率[图]．\n答：电磁炉的实际功率为0.9kw．\n（3）电磁炉烧水的效率[图]．\n答：电磁炉烧水的效率为62.2%．\n点评：本题考查水吸收热量和电磁炉消耗电能的关系，关键是比较二者的大小，释放的热量没有被全部吸收；再就是要学会分析电能表的参数．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/0.png",
+      "local": "images/48/484280b1be3b9a5b66a8095af6dfa5ff91862416.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/1.png",
+      "local": "images/53/531e4dfd1fa022b738644ad28f07affc16b3c715.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/2.png",
+      "local": "images/98/981a345e6011843d0fce00388b69c8cc6070ae82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/3.png",
+      "local": "images/65/65c8ad994a5f1684555ef7f67f3dc18414f56c3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354303564687838/SYS201310271354303564687021_DA/4.png",
+      "local": "images/51/511df5e3fccb07f994796ac37b2c3a90e658d7a1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7efab09e546b64389f2388d286538cc9",
+  "textHash": "dd395dddef798f8bc9a2",
+  "crawledAt": "2026-12-12T09:05:05.036Z"
+}

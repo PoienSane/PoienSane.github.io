@@ -1,0 +1,57 @@
+{
+  "id": "d0e99150f477997ca9345043fcfe9564",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，电源电压恒为$5\\,\\mathrm{V}$，小灯泡L的I-U图像如图乙所示。电阻R1为$50\\,\\mathrm{\\Omega }$，电流表的量程为0—$0.6\\,\\mathrm{A}$，电压表的量程为$0-3\\,\\mathrm{V}$。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_ST/SYS202002280808172528282429_ST.001.png\" width=\"436\" height=\"179\"></p><p>（1）当开关S1、S2、S3都闭合时，通过R1的电流是多少？</p><p>（2）只闭合开关S3，移动滑片P，当R2接入电路的阻值为其最大阻值的1/4时，电流表的示数为$0.2\\,\\mathrm{A}$，滑动变阻器的最大阻值是多少？</p><p>（3）在保证各元件安全的条件下，电路消耗的最小功率是多少？</p>",
+  "options": [],
+  "answer": "（1）$0.1\\,\\mathrm{A}$；（2）$20\\,\\mathrm{\\Omega }$；（3）$0.36\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>（1）．如图电路，当开关S1、S2、S3都闭合时，滑动变阻器被短路，小灯泡L和电阻R1并联在电源两端，电源电压为$5\\,\\mathrm{V}$，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.001.png\" width=\"44\" height=\"42\">得，通过R1的电流是：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.002.png\" width=\"144\" height=\"46\">；</p><p>（2）．只闭合开关S3，小灯泡L和滑动变阻器串联在电路中，电流表的示数为$0.2\\,\\mathrm{A}$，由图乙知，此时灯两端电压为$4\\,\\mathrm{V}$，则滑动变阻器两端电压为：</p><p>$U_{\\text{滑}}=U-UL=5\\,\\mathrm{V}-4\\,\\mathrm{V}=1\\,\\mathrm{V}$，</p><p>滑动变阻器接入电路的电阻为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.003.png\" width=\"153\" height=\"43\">；</p><p>此时R2接入电路的阻值为其最大阻值1/4时，所以滑动变阻器的最大电阻为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.004.png\" width=\"190\" height=\"26\">；</p><p>（3）．根据图乙得，小灯泡的最大电阻为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.005.png\" width=\"162\" height=\"46\">，且电源电压为$5\\,\\mathrm{V}$，所以灯泡在实际电路中电阻小于$24\\,\\mathrm{\\Omega }$，R1电阻较大为$50\\,\\mathrm{\\Omega }$，分析电路知，当R1与滑动变阻器串联，且滑动变阻器接入电路电阻最大时，功率最小，则电路消耗最小功率为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.006.png\" width=\"255\" height=\"54\">。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，电源电压恒为$5\\,\\mathrm{V}$，小灯泡L的I-U图像如图乙所示。电阻R1为$50\\,\\mathrm{\\Omega }$，电流表的量程为0—$0.6\\,\\mathrm{A}$，电压表的量程为$0-3\\,\\mathrm{V}$。\n[图]\n（1）当开关S1、S2、S3都闭合时，通过R1的电流是多少？\n（2）只闭合开关S3，移动滑片P，当R2接入电路的阻值为其最大阻值的1/4时，电流表的示数为$0.2\\,\\mathrm{A}$，滑动变阻器的最大阻值是多少？\n（3）在保证各元件安全的条件下，电路消耗的最小功率是多少？",
+  "answerText": "（1）$0.1\\,\\mathrm{A}$；（2）$20\\,\\mathrm{\\Omega }$；（3）$0.36\\,\\mathrm{W}$ 【解析】\n（1）．如图电路，当开关S1、S2、S3都闭合时，滑动变阻器被短路，小灯泡L和电阻R1并联在电源两端，电源电压为$5\\,\\mathrm{V}$，根据[图]得，通过R1的电流是：\n[图]；\n（2）．只闭合开关S3，小灯泡L和滑动变阻器串联在电路中，电流表的示数为$0.2\\,\\mathrm{A}$，由图乙知，此时灯两端电压为$4\\,\\mathrm{V}$，则滑动变阻器两端电压为：\n$U_{\\text{滑}}=U-UL=5\\,\\mathrm{V}-4\\,\\mathrm{V}=1\\,\\mathrm{V}$，\n滑动变阻器接入电路的电阻为：[图]；\n此时R2接入电路的阻值为其最大阻值1/4时，所以滑动变阻器的最大电阻为：\n[图]；\n（3）．根据图乙得，小灯泡的最大电阻为：[图]，且电源电压为$5\\,\\mathrm{V}$，所以灯泡在实际电路中电阻小于$24\\,\\mathrm{\\Omega }$，R1电阻较大为$50\\,\\mathrm{\\Omega }$，分析电路知，当R1与滑动变阻器串联，且滑动变阻器接入电路电阻最大时，功率最小，则电路消耗最小功率为：\n[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_ST/SYS202002280808172528282429_ST.001.png",
+      "local": "images/cb/cbf1379be81668d5850458a137d374d49216053c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.001.png",
+      "local": "images/6a/6a17117883421ea92a8900f1451e10ee3744f1da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.002.png",
+      "local": "images/76/76a8e068bbaddc8cdc366a741c4cedf03df7108d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.003.png",
+      "local": "images/26/26b5480f2999722980a798fcf6b60e0f5f58df07.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.004.png",
+      "local": "images/1e/1e625d1f22d6d669ff78aad677c2280cb030e321.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.005.png",
+      "local": "images/eb/eb05e4d0241d322c33b78e656e0d6e8252625905.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/28/08/1a3163ee/SYS202002280808172528282429_DA/SYS202002280808172528282429_DA.006.png",
+      "local": "images/e9/e97f933c0fb3e4b9818f99e4f9241c38d113e273.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d0e99150f477997ca9345043fcfe9564",
+  "textHash": "a1042b5e8d7a3075614e",
+  "crawledAt": "2026-12-12T09:52:35.663Z"
+}

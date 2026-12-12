@@ -1,0 +1,45 @@
+{
+  "id": "6d52a2ce7658a6a7722faecdab675eb3",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小阳利用磁敏电阻为他的自行车设计了一个速度计，磁铁固定在自行车的辐条上，磁敏电阻固定在自行车的后车架上，安装示意图如图甲，工作电路如图乙，已知电源电压为$6\\,\\mathrm{V}$恒定不变。当磁铁与磁敏电阻Rs靠得最近时阻值为$200\\,\\mathrm{\\Omega }$，磁铁与磁敏电阻Rs离得最远时阻值为$400\\,\\mathrm{\\Omega }$，靠近或远离时的实际电阻在这两者之间变化；当R0两端电压不低于</p></strong><p>$4.5\\,\\mathrm{V}$时电子计数器就能有效计数，低于$4.5\\,\\mathrm{V}$就不能产生计数，车轮每转动一圈就计数一</p><p>次。保证电子计数器有效工作，电阻R0最小阻值为 $\\Omega$。某次行驶中，小明发</p><p>现5分钟恰好完整计数了300次，车轮的周长为$3\\,\\mathrm{m}$，则这段时间内自行车行驶的平均速</p><p>度为 km／h。</p><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_ST/SYS201712301505379149886695_ST.001.png\" width=\"334\" height=\"124\"></p>",
+  "options": [],
+  "answer": "600 ，10.8",
+  "analysis": "【解析】（1）由图可知，定值电阻R0和磁敏电阻Rx串联在电路中，电子计数器实质是电压表，与定值电阻R0并联，是测量定值电阻R0两端的电压，由题意可知，当磁敏电阻Rx等于$200\\,\\mathrm{\\Omega }$时，电子计数器（电压表）示数为$4.5\\,\\mathrm{V}$，定值电阻有最小值，因串联电路中总电压等于各分电压之和，所以，Rx两端的电压：$Ux=U-U0=6\\,\\mathrm{V}-4.5\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，因串联电路中各处的电流相等，所以，电路中的电流：<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_DA/SYS201712301505379149886695_DA.001.png\" width=\"204\" height=\"38\">，定值电阻的最小值：<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_DA/SYS201712301505379149886695_DA.002.png\" width=\"204\" height=\"41\">；（2）$t=5\\,\\mathrm{min}=300\\,\\mathrm{s}$完整计数了300次，则自行车行驶的路程：$s=300\\times 3\\,\\mathrm{m}=900\\,\\mathrm{m}$，自行车的平均速度：<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_DA/SYS201712301505379149886695_DA.003.png\" width=\"246\" height=\"33\">．故答案为：600；10.8．</p>",
+  "answerIsImage": false,
+  "stemText": "小阳利用磁敏电阻为他的自行车设计了一个速度计，磁铁固定在自行车的辐条上，磁敏电阻固定在自行车的后车架上，安装示意图如图甲，工作电路如图乙，已知电源电压为$6\\,\\mathrm{V}$恒定不变。当磁铁与磁敏电阻Rs靠得最近时阻值为$200\\,\\mathrm{\\Omega }$，磁铁与磁敏电阻Rs离得最远时阻值为$400\\,\\mathrm{\\Omega }$，靠近或远离时的实际电阻在这两者之间变化；当R0两端电压不低于\n$4.5\\,\\mathrm{V}$时电子计数器就能有效计数，低于$4.5\\,\\mathrm{V}$就不能产生计数，车轮每转动一圈就计数一\n次。保证电子计数器有效工作，电阻R0最小阻值为 $\\Omega$。某次行驶中，小明发\n现5分钟恰好完整计数了300次，车轮的周长为$3\\,\\mathrm{m}$，则这段时间内自行车行驶的平均速\n度为 km／h。\n[图]",
+  "answerText": "600 ，10.8 【解析】（1）由图可知，定值电阻R0和磁敏电阻Rx串联在电路中，电子计数器实质是电压表，与定值电阻R0并联，是测量定值电阻R0两端的电压，由题意可知，当磁敏电阻Rx等于$200\\,\\mathrm{\\Omega }$时，电子计数器（电压表）示数为$4.5\\,\\mathrm{V}$，定值电阻有最小值，因串联电路中总电压等于各分电压之和，所以，Rx两端的电压：$Ux=U-U0=6\\,\\mathrm{V}-4.5\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，因串联电路中各处的电流相等，所以，电路中的电流：[图]，定值电阻的最小值：[图]；（2）$t=5\\,\\mathrm{min}=300\\,\\mathrm{s}$完整计数了300次，则自行车行驶的路程：$s=300\\times 3\\,\\mathrm{m}=900\\,\\mathrm{m}$，自行车的平均速度：[图]．故答案为：600；10.8．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_ST/SYS201712301505379149886695_ST.001.png",
+      "local": "images/36/3635a73fea8a8de2b27ae5ad1f6fddffddd3a740.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_DA/SYS201712301505379149886695_DA.001.png",
+      "local": "images/fa/fabfa81dcaee1a9785d67b2daf736e7e0f57759d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_DA/SYS201712301505379149886695_DA.002.png",
+      "local": "images/83/83dace168420ed5c4985cb60d870e79e6bbb8d0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/15/a23c4c4d/SYS201712301505379149886695_DA/SYS201712301505379149886695_DA.003.png",
+      "local": "images/10/10b2183c1f8f19a0c29faf84b0ba0deca694fc4c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6d52a2ce7658a6a7722faecdab675eb3",
+  "textHash": "c66b87113b437955d4f8",
+  "crawledAt": "2026-12-12T09:41:11.035Z"
+}

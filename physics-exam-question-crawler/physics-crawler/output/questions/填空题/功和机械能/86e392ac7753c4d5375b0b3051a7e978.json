@@ -1,0 +1,33 @@
+{
+  "id": "86e392ac7753c4d5375b0b3051a7e978",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "20．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201704/221/28e00ef6.png\">用如图所示的滑轮组，将重为 $16\\,\\mathrm{N}$ 的物体以$0.2\\,\\mathrm{m/s}$ 的速度匀速提升，滑轮组的机械效率为 80%，若不计绳重及摩擦，拉力 F 为$10\\,\\mathrm{N}$，拉力的功率为$4\\,\\mathrm{W}$，动滑轮的重力为$4\\,\\mathrm{N}$．当所提物体的重力增大时，该滑轮组的效率将增大（选填“增大”、“减小”或“不变”）",
+  "options": [],
+  "answer": "<b>分析</b> （1）由图可知滑轮组绳子的有效股数，根据滑轮组的机械效率$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{Gh}{Fs}\\times 100\\%=\\frac{Gh}{Fnh}\\times 100\\%=\\frac{G}{nF}\\times 100\\%$求出拉力的大小；<br>（2）根据$v_{\\text{绳}}=nv_{\\text{物}}$求出绳端移动的速度，根据P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$求出拉力F的功率；<br>（3）不计绳重及摩擦，根据F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）求出动滑轮的重力；<br>（4）不计绳重及摩擦，克服物体重力所做的功为有用功，克服动滑轮重力和物体重力所做的功为总功，根据$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%$得出滑轮组机械效率的表达式，然后分析重力变化时其机械效率的变化．</p><p><b>解答</b> 解：（1）由图可知，$n=2$，滑轮组的机械效率：<br>$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{Gh}{Fs}\\times 100\\%=\\frac{Gh}{Fnh}\\times 100\\%=\\frac{G}{nF}\\times 100\\%=\\frac{16N}{2×F}\\times 100\\%=80\\%$，<br>解得：$F=10\\,\\mathrm{N}$；<br>（2）绳端移动的速度：<br>$v_{\\text{绳}}=nv_{\\text{物}}=2\\times 0.2\\,\\mathrm{m/s}=0.4\\,\\mathrm{m/s}$，<br>拉力F的功率：<br>P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv_{\\text{绳}}=10\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m/s}=4\\,\\mathrm{W}$；<br>（3）不计绳重及摩擦，由F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）可得，动滑轮的重力：<br>$G_{\\text{动}}=nF-G=2\\times 10\\,\\mathrm{N}-16\\,\\mathrm{N}=4\\,\\mathrm{N}$；<br>（4）不计绳重及摩擦，克服物体重力所做的功为有用功，克服动滑轮重力和物体重力所做的功为总功，则滑轮组的机械效率：<br>$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{Gh}{（G+{G}_{\\text{动}}）h}\\times 100\\%=\\frac{1}{1+\\frac{{G}_{\\text{动}}}{G}}\\times 100\\%$，<br>当物重G增大时，1+$\\frac{{G}_{\\text{动}}}{G}$变小，则$\\frac{1}{1+\\frac{{G}_{\\text{动}}}{G}}$变大，即滑轮组的机械效率增大．<br>故答案为：10；4；4；增大．</p><p><b>点评</b> 本题考查了滑轮组机械效率公式、功率公式、滑轮组绳子拉力公式的应用，灵活的利用滑轮组机械效率公式是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "20．[图]用如图所示的滑轮组，将重为 $16\\,\\mathrm{N}$ 的物体以$0.2\\,\\mathrm{m/s}$ 的速度匀速提升，滑轮组的机械效率为 80%，若不计绳重及摩擦，拉力 F 为$10\\,\\mathrm{N}$，拉力的功率为$4\\,\\mathrm{W}$，动滑轮的重力为$4\\,\\mathrm{N}$．当所提物体的重力增大时，该滑轮组的效率将增大（选填“增大”、“减小”或“不变”）",
+  "answerText": "分析 （1）由图可知滑轮组绳子的有效股数，根据滑轮组的机械效率$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{Gh}{Fs}\\times 100\\%=\\frac{Gh}{Fnh}\\times 100\\%=\\frac{G}{nF}\\times 100\\%$求出拉力的大小；\n（2）根据$v_{\\text{绳}}=nv_{\\text{物}}$求出绳端移动的速度，根据P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$求出拉力F的功率；\n（3）不计绳重及摩擦，根据F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）求出动滑轮的重力；\n（4）不计绳重及摩擦，克服物体重力所做的功为有用功，克服动滑轮重力和物体重力所做的功为总功，根据$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%$得出滑轮组机械效率的表达式，然后分析重力变化时其机械效率的变化．\n解答 解：（1）由图可知，$n=2$，滑轮组的机械效率：\n$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{Gh}{Fs}\\times 100\\%=\\frac{Gh}{Fnh}\\times 100\\%=\\frac{G}{nF}\\times 100\\%=\\frac{16N}{2×F}\\times 100\\%=80\\%$，\n解得：$F=10\\,\\mathrm{N}$；\n（2）绳端移动的速度：\n$v_{\\text{绳}}=nv_{\\text{物}}=2\\times 0.2\\,\\mathrm{m/s}=0.4\\,\\mathrm{m/s}$，\n拉力F的功率：\nP=$\\frac{W}{t}=\\frac{Fs}{t}=Fv_{\\text{绳}}=10\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m/s}=4\\,\\mathrm{W}$；\n（3）不计绳重及摩擦，由F=$\\frac{1}{n}$（$G+G_{\\text{动}}$）可得，动滑轮的重力：\n$G_{\\text{动}}=nF-G=2\\times 10\\,\\mathrm{N}-16\\,\\mathrm{N}=4\\,\\mathrm{N}$；\n（4）不计绳重及摩擦，克服物体重力所做的功为有用功，克服动滑轮重力和物体重力所做的功为总功，则滑轮组的机械效率：\n$\\eta =\\frac{{W}_{\\text{有}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{Gh}{（G+{G}_{\\text{动}}）h}\\times 100\\%=\\frac{1}{1+\\frac{{G}_{\\text{动}}}{G}}\\times 100\\%$，\n当物重G增大时，1+$\\frac{{G}_{\\text{动}}}{G}$变小，则$\\frac{1}{1+\\frac{{G}_{\\text{动}}}{G}}$变大，即滑轮组的机械效率增大．\n故答案为：10；4；4；增大．\n点评 本题考查了滑轮组机械效率公式、功率公式、滑轮组绳子拉力公式的应用，灵活的利用滑轮组机械效率公式是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201704/221/28e00ef6.png",
+      "local": "images/5d/5de2e0b23761efa9698493f0ec0afdc7805957bd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 54,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_86e392ac7753c4d5375b0b3051a7e978",
+  "textHash": "ac9c2f5ae4b9cae74e48",
+  "crawledAt": "2026-12-12T09:10:59.126Z"
+}

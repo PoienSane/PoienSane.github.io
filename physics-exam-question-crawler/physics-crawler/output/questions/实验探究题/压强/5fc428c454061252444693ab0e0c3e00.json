@@ -1,0 +1,85 @@
+{
+  "id": "5fc428c454061252444693ab0e0c3e00",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>2018年日照进入高铁时代，青日连铁路的贯通，鲁南高速铁路的飞速建设。为日照人民的出行提供了便利。鲁南高速铁路，东起日照，向西经临沂、曲阜、济宁、菏泽，与河南省兰考南站接轨，全长$494\\,\\mathrm{km}$，其中曲阜东至临沂北长度$139\\,\\mathrm{km}$，临沂北至日照奎山站长度$102\\,\\mathrm{km}$，设计行车速度为$350\\,\\mathrm{km/h}$。下面是CRH380A型列车参数($g=10\\,\\mathrm{N/kg}$)：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_ST/SYS201905270839050862880690_ST.001.png\" width=\"541\" height=\"164\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_ST/SYS201905270839050862880690_ST.002.png\" width=\"111\" height=\"73\"></p><p>（1）等建成通车后，一辆CRH380A从日照奎山到曲阜东站共用时$42\\,\\mathrm{min}$,求该车的平均速度？</p><p>（2）在列车高速运行时，为何出现升力系数？。当列车满载静止在车站时，假设与轨道的总接触面积为$0.5\\,\\mathrm{m}2$,试求此时列车对轨道的压强是多少Pa？</p><p>（3）列车在某一路段以$349.2\\,\\mathrm{km/h}$的速度匀速直线运动，牵引功率为4850kw,求此时列车受到的平均阻力是多少N?</p>",
+  "options": [],
+  "answer": "$344\\,\\mathrm{km/h}$ $7.68\\times 106\\,\\mathrm{Pa}$ $5\\times 104\\,\\mathrm{N}$",
+  "analysis": "【解析】</p><p>（1）根据题意求出日照奎山到曲阜东站的距离，再利用公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.001.png\" width=\"38\" height=\"33\" class=\"math-img\">求平均速度；</p><p>（2）利用流体流速与压强的关系解释产生升力系数的原因；</p><p>根据列车的总质量求总重力，压力等于重力，再根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.002.png\" width=\"40\" height=\"33\" class=\"math-img\">求压强；</p><p>（3）知道速度和功率，可以利用<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.003.png\" width=\"52\" height=\"19\" class=\"math-img\">，求牵引力，且牵引力与阻力平衡，可得结果。</p><p>（1）日照奎山到曲阜东站提距离为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.004.png\" width=\"228\" height=\"19\">，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.001.png\" width=\"38\" height=\"33\" class=\"math-img\">得该车的平均速度：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.005.png\" width=\"188\" height=\"43\">。</p><p>（2）在列车高速运行时，由于列车是流线型，上部突起，下部平直，空气流过上表面时流速快，压强小，下部空气流速小，压强大，压强差产生压力差，故出现升力系数；</p><p>列车的总重力，即对轨道的压力为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.006.png\" width=\"391\" height=\"23\">，列车与轨道的总接触面积为$0.5\\,\\mathrm{m}2$，则列车对轨道的压强是：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.007.png\" width=\"246\" height=\"39\">；</p><p>（3）列车的速度：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.008.png\" width=\"185\" height=\"19\">；牵引功率为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.009.png\" width=\"211\" height=\"23\">,</p><p>根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.010.png\" width=\"119\" height=\"33\" class=\"math-img\">得，牵引力大小为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.011.png\" width=\"220\" height=\"36\">，</p><p>匀速直线运动时，受力平衡，所以阻力为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.012.png\" width=\"131\" height=\"23\" class=\"math-img\">。</p>",
+  "answerIsImage": false,
+  "stemText": "2018年日照进入高铁时代，青日连铁路的贯通，鲁南高速铁路的飞速建设。为日照人民的出行提供了便利。鲁南高速铁路，东起日照，向西经临沂、曲阜、济宁、菏泽，与河南省兰考南站接轨，全长$494\\,\\mathrm{km}$，其中曲阜东至临沂北长度$139\\,\\mathrm{km}$，临沂北至日照奎山站长度$102\\,\\mathrm{km}$，设计行车速度为$350\\,\\mathrm{km/h}$。下面是CRH380A型列车参数($g=10\\,\\mathrm{N/kg}$)：\n[图]\n[图]\n（1）等建成通车后，一辆CRH380A从日照奎山到曲阜东站共用时$42\\,\\mathrm{min}$,求该车的平均速度？\n（2）在列车高速运行时，为何出现升力系数？。当列车满载静止在车站时，假设与轨道的总接触面积为$0.5\\,\\mathrm{m}2$,试求此时列车对轨道的压强是多少Pa？\n（3）列车在某一路段以$349.2\\,\\mathrm{km/h}$的速度匀速直线运动，牵引功率为4850kw,求此时列车受到的平均阻力是多少N?",
+  "answerText": "$344\\,\\mathrm{km/h}$ $7.68\\times 106\\,\\mathrm{Pa}$ $5\\times 104\\,\\mathrm{N}$ 【解析】\n（1）根据题意求出日照奎山到曲阜东站的距离，再利用公式[图]求平均速度；\n（2）利用流体流速与压强的关系解释产生升力系数的原因；\n根据列车的总质量求总重力，压力等于重力，再根据[图]求压强；\n（3）知道速度和功率，可以利用[图]，求牵引力，且牵引力与阻力平衡，可得结果。\n（1）日照奎山到曲阜东站提距离为：[图]，根据[图]得该车的平均速度：\n[图]。\n（2）在列车高速运行时，由于列车是流线型，上部突起，下部平直，空气流过上表面时流速快，压强小，下部空气流速小，压强大，压强差产生压力差，故出现升力系数；\n列车的总重力，即对轨道的压力为：[图]，列车与轨道的总接触面积为$0.5\\,\\mathrm{m}2$，则列车对轨道的压强是：\n[图]；\n（3）列车的速度：[图]；牵引功率为[图],\n根据[图]得，牵引力大小为：\n[图]，\n匀速直线运动时，受力平衡，所以阻力为：[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_ST/SYS201905270839050862880690_ST.001.png",
+      "local": "images/96/960bdd7ca9b7aeb26ef180612bbf3f600f862b63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_ST/SYS201905270839050862880690_ST.002.png",
+      "local": "images/e9/e99769cbdd12ade0a4ba2bc684df4eddc41cff88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.001.png",
+      "local": "images/ed/ed71c3f8e2b2f10ad70d1b05c3bd5fb7c028e14a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.002.png",
+      "local": "images/e9/e95b2be82121a27fff48028bf36e6545dd8d28f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.003.png",
+      "local": "images/de/de3b16a700e9a954e9c42f3be4e42e7d690fdeeb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.004.png",
+      "local": "images/dd/dd75ac3a06fc82235e5a6b90bf1914d0a8f2322a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.005.png",
+      "local": "images/54/54570a28b55e422697caba64de55d3d18329021f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.006.png",
+      "local": "images/b7/b71aa0d75c4c08b944dd0979a7ef9dd0609eab43.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.007.png",
+      "local": "images/79/79b064adfb6c5390ee151ecd4cc4896ccb01f0ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.008.png",
+      "local": "images/da/da007ccbcdbbaaba1bf755b69192fc3ee9d85864.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.009.png",
+      "local": "images/79/792d787ea7b6f5c60fd4109e791fd7b9991ee747.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.010.png",
+      "local": "images/36/36765f943668c9115ed2d5767a0289b1289df5ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.011.png",
+      "local": "images/c0/c08169077970e4210e16e50a1ba7ee391ffd294e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839050862880690_DA/SYS201905270839050862880690_DA.012.png",
+      "local": "images/41/419d1047396b02012738ef0f81bd65da2ead0e66.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5fc428c454061252444693ab0e0c3e00",
+  "textHash": "75a4201f88d75be0b269",
+  "crawledAt": "2026-12-12T09:23:39.135Z"
+}

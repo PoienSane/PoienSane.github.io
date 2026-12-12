@@ -1,0 +1,37 @@
+{
+  "id": "a12cae6eef678eae2d94233b421e9da1",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/41/ed5e2c9d.png\">这是一个带有指示灯的插座，开关断开时，灯不亮，插座不供电；开关闭合时，指示灯亮，插座供电；但如果指示灯损坏，开关闭合插座仍可供电，按安全用电要求完成电路图．",
+  "options": [],
+  "answer": "<b>分析</b> 在电路中开关与用电器通常是串联关系；根据电路工作的需要，使用电器之间并联，使开关可以控制用电器，据此进行连接．</p><p><b>解答</b> 解：由题可知，插座的指示灯由开关进行控制，所以它们之间是串联的；<br>插座开关应该同时控制指示灯和插孔，而指示灯和插孔应该并联，因此连接时，从火线先进开关，再分别连接指示灯和插孔，并且插孔注意左零右火，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/41/7f4778b3.png\">．</p><p><b>点评</b> 本题主要考查了对常见播线板的连接情况的掌握，注意辨别它们的连接方式，并且能看懂和画出相应的连接图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]这是一个带有指示灯的插座，开关断开时，灯不亮，插座不供电；开关闭合时，指示灯亮，插座供电；但如果指示灯损坏，开关闭合插座仍可供电，按安全用电要求完成电路图．",
+  "answerText": "分析 在电路中开关与用电器通常是串联关系；根据电路工作的需要，使用电器之间并联，使开关可以控制用电器，据此进行连接．\n解答 解：由题可知，插座的指示灯由开关进行控制，所以它们之间是串联的；\n插座开关应该同时控制指示灯和插孔，而指示灯和插孔应该并联，因此连接时，从火线先进开关，再分别连接指示灯和插孔，并且插孔注意左零右火，如图所示：\n[图]．\n点评 本题主要考查了对常见播线板的连接情况的掌握，注意辨别它们的连接方式，并且能看懂和画出相应的连接图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/41/ed5e2c9d.png",
+      "local": "images/c1/c1c50e61c7cfe47d9fb571d4c4628102db7d4d52.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/41/7f4778b3.png",
+      "local": "images/e3/e3df79f609ca37b1a9d6ee420ebf88d006ac34cf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "作图题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a12cae6eef678eae2d94233b421e9da1",
+  "textHash": "0625573ed937c4ab1d43",
+  "crawledAt": "2026-12-12T09:13:48.024Z"
+}

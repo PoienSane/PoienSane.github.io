@@ -1,0 +1,37 @@
+{
+  "id": "5b3f6b1e8e2defda2d7d908b1ad68d48",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/20/3ca04081.png\">（2012?顺义区一模）在图所示的电路中，电源两端的电压不变．闭合开关S，当滑动变阻器接入电路中的电阻为$R_{A}$时，电压表示数为$4\\,\\mathrm{V}$，电流表示数为$\\mathrm{I_{1}}$，电阻$\\mathrm{R_{1}}$与滑动变阻器消耗的电功率之和为$\\mathrm{P_{1}}$；当滑动变阻器接入电路中的电阻为$R_{B}$时，电压表示数为$8\\,\\mathrm{V}$，电流表示数为$\\mathrm{I_{2}}$，电阻$\\mathrm{R_{1}}$与滑动变阻器消耗的电功率之和为$\\mathrm{P_{2}}$．已知：$P_{1}=P_{2}$，电阻$\\mathrm{R_{1}}$：$R_{2}=1$：5．求：<br>（1）电阻$R_{A}$与$R_{B}$的比值；<br>（2）电源两端的电压U．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>先画出两中情况的电路图；<br>（1）已知两种情况电阻$\\mathrm{R_{1}}$与滑动变阻器消耗的电功率之和相等，根据$P=UI$求出两种情况下的电流关系，根据串联电路电阻关系和欧姆定律结合电压表的示数得出电阻$\\mathrm{R_{1}}$、$R_{A}$、$R_{B}$之间的关系，再电源的电压不变和已知条件得出$R_{A}$、$\\mathrm{R_{1}}$之间的关系，进一步得出电阻$R_{A}$与$R_{B}$的比值．<br>（2）根据串联电路电阻的分压特点求出电源的电压．</p><p><em>解答：</em>解：闭合开关S，当滑动变阻器接入电路中的电阻为$R_{A}$时，等效电路如图甲所示；当滑动变阻器接入电路中的电阻为$R_{B}$时，等效电路如图乙所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/20/c4860f75.png\"><br>（1）由图甲、乙得：$P_{1}=U_{1}I_{1}$，$P_{2}=U_{2}I_{2}$<br>∵$P_{1}=P_{2}$∴<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>U2</td></tr><tr><td>U1</td></tr></tbody></table>$=$<table><tbody><tr><td>$8\\,\\mathrm{V}$</td></tr><tr><td>$4\\,\\mathrm{V}$</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table>，<br>∵$U_{1}=I_{1}$（$R_{1}+R_{A}$），$U_{2}=I_{2}$（$R_{1}+R_{B}$）<br>∴<table><tbody><tr><td>U1</td></tr><tr><td>U2</td></tr></tbody></table>$=$<table><tbody><tr><td>I1(R1+RA)</td></tr><tr><td>I2(R1+RB)</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table>$\\times$<table><tbody><tr><td>(R1+RA)</td></tr><tr><td>(R1+RB)</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$8\\,\\mathrm{V}$</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>，<br>∴$3R_{1}+4R_{A}=R_{B}---------------------$①<br>∵电源两端电压不变，<br>∴<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>R1+RB+R2</td></tr><tr><td>R1+RA+R2</td></tr></tbody></table>$=$<table><tbody><tr><td>R1+3R1+4RA+5R1</td></tr><tr><td>R1+RA+5R1</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table><br>∴$2R_{A}=3R_{1}------------------------$②<br>将②式代入①式解得：<table><tbody><tr><td>RA</td></tr><tr><td>RB</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>6</td></tr></tbody></table>；<br>（2）由图甲得：<table><tbody><tr><td>U1</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>R1+RA</td></tr><tr><td>R1+RA+R2</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>，<br>解得：$U=12\\,\\mathrm{V}$．<br>答：（1）电阻$R_{A}$与$R_{B}$的比值为1：6；<br>（2）电源两端的电压$12\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了串联电路的特点和电功率公式、欧姆定律的应用，但难点在于公式联立求解上，很多同学最怕这种全是用字母代替的题目，不过只要能做到思路清晰是可以顺利求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?顺义区一模）在图所示的电路中，电源两端的电压不变．闭合开关S，当滑动变阻器接入电路中的电阻为$R_{A}$时，电压表示数为$4\\,\\mathrm{V}$，电流表示数为$\\mathrm{I_{1}}$，电阻$\\mathrm{R_{1}}$与滑动变阻器消耗的电功率之和为$\\mathrm{P_{1}}$；当滑动变阻器接入电路中的电阻为$R_{B}$时，电压表示数为$8\\,\\mathrm{V}$，电流表示数为$\\mathrm{I_{2}}$，电阻$\\mathrm{R_{1}}$与滑动变阻器消耗的电功率之和为$\\mathrm{P_{2}}$．已知：$P_{1}=P_{2}$，电阻$\\mathrm{R_{1}}$：$R_{2}=1$：5．求：\n（1）电阻$R_{A}$与$R_{B}$的比值；\n（2）电源两端的电压U．",
+  "answerText": "分析：先画出两中情况的电路图；\n（1）已知两种情况电阻$\\mathrm{R_{1}}$与滑动变阻器消耗的电功率之和相等，根据$P=UI$求出两种情况下的电流关系，根据串联电路电阻关系和欧姆定律结合电压表的示数得出电阻$\\mathrm{R_{1}}$、$R_{A}$、$R_{B}$之间的关系，再电源的电压不变和已知条件得出$R_{A}$、$\\mathrm{R_{1}}$之间的关系，进一步得出电阻$R_{A}$与$R_{B}$的比值．\n（2）根据串联电路电阻的分压特点求出电源的电压．\n解答：解：闭合开关S，当滑动变阻器接入电路中的电阻为$R_{A}$时，等效电路如图甲所示；当滑动变阻器接入电路中的电阻为$R_{B}$时，等效电路如图乙所示．\n[图]\n（1）由图甲、乙得：$P_{1}=U_{1}I_{1}$，$P_{2}=U_{2}I_{2}$\n∵$P_{1}=P_{2}$∴I1 | \nI2 | \n$=$U2 | \nU1 | \n$=$$8\\,\\mathrm{V}$ | \n$4\\,\\mathrm{V}$ | \n$=$2 | \n1 | \n，\n∵$U_{1}=I_{1}$（$R_{1}+R_{A}$），$U_{2}=I_{2}$（$R_{1}+R_{B}$）\n∴U1 | \nU2 | \n$=$I1(R1+RA) | \nI2(R1+RB) | \n$=$2 | \n1 | \n$\\times$(R1+RA) | \n(R1+RB) | \n$=$$4\\,\\mathrm{V}$ | \n$8\\,\\mathrm{V}$ | \n$=$1 | \n2 | \n，\n∴$3R_{1}+4R_{A}=R_{B}---------------------$①\n∵电源两端电压不变，\n∴I1 | \nI2 | \n$=$R1+RB+R2 | \nR1+RA+R2 | \n$=$R1+3R1+4RA+5R1 | \nR1+RA+5R1 | \n$=$2 | \n1 | \n∴$2R_{A}=3R_{1}------------------------$②\n将②式代入①式解得：RA | \nRB | \n$=$1 | \n6 | \n；\n（2）由图甲得：U1 | \nU | \n$=$R1+RA | \nR1+RA+R2 | \n$=$1 | \n3 | \n，\n解得：$U=12\\,\\mathrm{V}$．\n答：（1）电阻$R_{A}$与$R_{B}$的比值为1：6；\n（2）电源两端的电压$12\\,\\mathrm{V}$．\n点评：本题考查了串联电路的特点和电功率公式、欧姆定律的应用，但难点在于公式联立求解上，很多同学最怕这种全是用字母代替的题目，不过只要能做到思路清晰是可以顺利求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/20/3ca04081.png",
+      "local": "images/59/595c8d07292c830ab84286634f4c66b471874323.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/20/c4860f75.png",
+      "local": "images/79/794fa6ca893cf979bc2e102a958e2c0ba13ff728.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 57,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5b3f6b1e8e2defda2d7d908b1ad68d48",
+  "textHash": "6a0bfb7f86c11fbff00f",
+  "crawledAt": "2026-12-12T09:45:51.368Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "9b77eaecf2e60517732457abb7ed0eb3",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图是一个温度可调的育苗箱电路，电源电压为$36\\,\\mathrm{V}$，且保持不变。发热电阻R1的阻值为$40\\,\\mathrm{\\Omega }$，R2为滑动变阻器。闭合开关S，将滑动变阻器的滑片P移到a端时，R1的功率最大；将滑片P移到b端时，电路中的电流是$0.4\\,\\mathrm{A}$．试求：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_ST/SYS201901041646075741612069_ST.001.png\" width=\"200\" height=\"117\"></p><p>（1）R1的最大功率是多少？</p><p>（2）滑动变阻器R2的最大阻值是多少？</p><p>（3）将滑片P移到某一位置，R2两端电压为$16\\,\\mathrm{V}$时，通电$5\\,\\mathrm{min}$，电流对整个电路做的功是多少？</p>",
+  "options": [],
+  "answer": "（1）$32.4\\,\\mathrm{W}$；（2）$50\\,\\mathrm{\\Omega }$；（3）$5400\\,\\mathrm{J}$。",
+  "analysis": "【解析】(1)当滑片P在a端时,电路中只有R1,所以R1两端电压就是电源电压；</p><p>则P1最大＝<img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.001.png\" width=\"92\" height=\"52\">＝$32.4\\,\\mathrm{W}$；(2)当滑片位于b端时,滑动变阻器全部连入电路,且与R1串联，</p><p>根据I＝<img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.002.png\" width=\"20\" height=\"41\">可得：此时电路中的总电阻R总＝<img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.003.png\" width=\"71\" height=\"45\">＝$90\\,\\mathrm{\\Omega }$，根据串联电路的总电阻等于各电阻之和可知：滑动变阻器的最大阻值R滑＝$R_{\\text{总}}R1$＝$90\\,\\mathrm{\\Omega }40\\,\\mathrm{\\Omega }$＝$50\\,\\mathrm{\\Omega }$；(3)将滑片P移到某一位置,R2两端电压为$16\\,\\mathrm{V}$时，根据串联电路的总电压等于各电阻两端的电压之和可知：</p><p>U1＝UU2＝$36\\,\\mathrm{V}16\\,\\mathrm{V}$＝$20\\,\\mathrm{V}$，则电流I＝<img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.004.png\" width=\"71\" height=\"45\"> ＝$0.5\\,\\mathrm{A}$，</p><p>则W＝UIt＝$36\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 5\\times 60\\,\\mathrm{s}$＝$5400\\,\\mathrm{J}$.</p>",
+  "answerIsImage": false,
+  "stemText": "如图是一个温度可调的育苗箱电路，电源电压为$36\\,\\mathrm{V}$，且保持不变。发热电阻R1的阻值为$40\\,\\mathrm{\\Omega }$，R2为滑动变阻器。闭合开关S，将滑动变阻器的滑片P移到a端时，R1的功率最大；将滑片P移到b端时，电路中的电流是$0.4\\,\\mathrm{A}$．试求：\n[图]\n（1）R1的最大功率是多少？\n（2）滑动变阻器R2的最大阻值是多少？\n（3）将滑片P移到某一位置，R2两端电压为$16\\,\\mathrm{V}$时，通电$5\\,\\mathrm{min}$，电流对整个电路做的功是多少？",
+  "answerText": "（1）$32.4\\,\\mathrm{W}$；（2）$50\\,\\mathrm{\\Omega }$；（3）$5400\\,\\mathrm{J}$。 【解析】(1)当滑片P在a端时,电路中只有R1,所以R1两端电压就是电源电压；\n则P1最大＝[图]＝$32.4\\,\\mathrm{W}$；(2)当滑片位于b端时,滑动变阻器全部连入电路,且与R1串联，\n根据I＝[图]可得：此时电路中的总电阻R总＝[图]＝$90\\,\\mathrm{\\Omega }$，根据串联电路的总电阻等于各电阻之和可知：滑动变阻器的最大阻值R滑＝$R_{\\text{总}}R1$＝$90\\,\\mathrm{\\Omega }40\\,\\mathrm{\\Omega }$＝$50\\,\\mathrm{\\Omega }$；(3)将滑片P移到某一位置,R2两端电压为$16\\,\\mathrm{V}$时，根据串联电路的总电压等于各电阻两端的电压之和可知：\nU1＝UU2＝$36\\,\\mathrm{V}16\\,\\mathrm{V}$＝$20\\,\\mathrm{V}$，则电流I＝[图] ＝$0.5\\,\\mathrm{A}$，\n则W＝UIt＝$36\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 5\\times 60\\,\\mathrm{s}$＝$5400\\,\\mathrm{J}$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_ST/SYS201901041646075741612069_ST.001.png",
+      "local": "images/b1/b1e0f6fb14fcbb076631e2f843cfc96e3e4f864e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.001.png",
+      "local": "images/90/90d54f1448da831f50bc97b6621263e68b61fc47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.002.png",
+      "local": "images/0f/0f72faa8b8848945892693bcbcc148b9d8d8118f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.003.png",
+      "local": "images/1b/1b779357e6a2d70c9d96acbdebbb178c73791d82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/7946a81c/SYS201901041646075741612069_DA/SYS201901041646075741612069_DA.004.png",
+      "local": "images/c2/c2eec78b2dd1cacf3b7d2556cfabe27f5542bbb6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9b77eaecf2e60517732457abb7ed0eb3",
+  "textHash": "f76bfcd4f3974d713a1b",
+  "crawledAt": "2026-12-12T09:49:28.451Z"
+}

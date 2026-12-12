@@ -1,0 +1,33 @@
+{
+  "id": "2c554eb59a5430b03a3d33062cf31a2a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明利用如图所示的电路测量未知电阻 Rx的阻值。已知电源电压恒定，定值电阻 R0的阻值为 $10\\,\\mathrm{\\Omega }$，开关 S 断开时电压表的示数为 $1\\,\\mathrm{V}$，开关 S 闭合时电压表的示数为 $3\\,\\mathrm{V}$。则该电源的电压为 _______V，未知电阻 R x 的阻值为 _______$\\Omega$。开关 S 断开时，流过电阻 R x 的电流为_______A。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/e71840d3/SYS201712301310411870932366_ST/SYS201712301310411870932366_ST.001.png\" width=\"123\" height=\"100\"></p>",
+  "options": [],
+  "answer": "3 20 0.1",
+  "analysis": "【解析】试题分析：由题意可知，当开关S闭合时，只有电阻R0接入电路，电压表示数为电源电压，所以可知电源电压为$3\\,\\mathrm{V}$；当开关S断开时，两电阻是串联的，电压表测电阻R0两端的电压示数为$1\\,\\mathrm{V}$，可知此时电阻Rx端的电压为$2\\,\\mathrm{V}$，电路中的电流为$1\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=0$．$1\\,\\mathrm{A}$，所以可得电阻Rx的阻值为$2\\,\\mathrm{V}/0$．$1\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "小明利用如图所示的电路测量未知电阻 Rx的阻值。已知电源电压恒定，定值电阻 R0的阻值为 $10\\,\\mathrm{\\Omega }$，开关 S 断开时电压表的示数为 $1\\,\\mathrm{V}$，开关 S 闭合时电压表的示数为 $3\\,\\mathrm{V}$。则该电源的电压为 _______V，未知电阻 R x 的阻值为 _______$\\Omega$。开关 S 断开时，流过电阻 R x 的电流为_______A。\n[图]",
+  "answerText": "3 20 0.1 【解析】试题分析：由题意可知，当开关S闭合时，只有电阻R0接入电路，电压表示数为电源电压，所以可知电源电压为$3\\,\\mathrm{V}$；当开关S断开时，两电阻是串联的，电压表测电阻R0两端的电压示数为$1\\,\\mathrm{V}$，可知此时电阻Rx端的电压为$2\\,\\mathrm{V}$，电路中的电流为$1\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=0$．$1\\,\\mathrm{A}$，所以可得电阻Rx的阻值为$2\\,\\mathrm{V}/0$．$1\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/e71840d3/SYS201712301310411870932366_ST/SYS201712301310411870932366_ST.001.png",
+      "local": "images/09/09f46a6592a1834fb013d291177107cbb03d3fb6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2c554eb59a5430b03a3d33062cf31a2a",
+  "textHash": "a312c4c784720232edf1",
+  "crawledAt": "2026-12-12T09:17:00.817Z"
+}

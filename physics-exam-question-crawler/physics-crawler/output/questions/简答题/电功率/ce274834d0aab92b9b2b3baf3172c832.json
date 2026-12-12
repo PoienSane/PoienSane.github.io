@@ -1,0 +1,33 @@
+{
+  "id": "ce274834d0aab92b9b2b3baf3172c832",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/73/78d05360.png\">学习了电能的知识后，小燕观察了家中的电能表的规格如图所示．她家同时使用的用电器总功率不能超过$44004400\\,\\mathrm{W}$，本月初抄表数如图所示，若本月应交电费55元，且电价为0.55元/度，则本月末抄表的示数为5752.85752.8KW?h．她家本月消耗的这些电能可供一盏“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”字样的白炽灯连续工作$25002500\\,\\mathrm{h}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>从电能表上可以得知，电能表的额定电压和标定电流，根据公式$P=UI$可求最大功率，已知本月上交的电费和电费的单价，可求消耗的电能，加上月初的电能表的示数就是电能表月末的示数，根据公式t=<table><tbody><tr><td>W</td></tr><tr><td>P</td></tr></tbody></table>可求白炽灯的工作时间．</p><p><em>解答：</em>解：她家同时使用的用电器总功率不能超过$P=UI=220\\,\\mathrm{V}\\times 20\\,\\mathrm{A}=4400\\,\\mathrm{W}$，<br>本月消耗的电能W=<table><tbody><tr><td>55元</td></tr><tr><td>0.55元/kw?h</td></tr></tbody></table>$=100kw$?h，月末的示数为5652.8kw?h+100kw?$h=5752.8kw$?h；<br>这些电能可供一盏“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”字样的白炽灯连续工作t=<table><tbody><tr><td>W</td></tr><tr><td>P1</td></tr></tbody></table>$=$<table><tbody><tr><td>100kw?h</td></tr><tr><td>0.04kw</td></tr></tbody></table>$=2500\\,\\mathrm{h}$；<br>故答案为4400；5752.8；2500．</p><p><em>点评：</em>本题考查对电能表参数的理解和电功率以及工作时间的计算，关键是能正确读出电能表的示数．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]学习了电能的知识后，小燕观察了家中的电能表的规格如图所示．她家同时使用的用电器总功率不能超过$44004400\\,\\mathrm{W}$，本月初抄表数如图所示，若本月应交电费55元，且电价为0.55元/度，则本月末抄表的示数为5752.85752.8KW?h．她家本月消耗的这些电能可供一盏“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”字样的白炽灯连续工作$25002500\\,\\mathrm{h}$．",
+  "answerText": "分析：从电能表上可以得知，电能表的额定电压和标定电流，根据公式$P=UI$可求最大功率，已知本月上交的电费和电费的单价，可求消耗的电能，加上月初的电能表的示数就是电能表月末的示数，根据公式t=W | \nP | \n可求白炽灯的工作时间．\n解答：解：她家同时使用的用电器总功率不能超过$P=UI=220\\,\\mathrm{V}\\times 20\\,\\mathrm{A}=4400\\,\\mathrm{W}$，\n本月消耗的电能W=55元 | \n0.55元/kw?h | \n$=100kw$?h，月末的示数为5652.8kw?h+100kw?$h=5752.8kw$?h；\n这些电能可供一盏“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”字样的白炽灯连续工作t=W | \nP1 | \n$=$100kw?h | \n0.04kw | \n$=2500\\,\\mathrm{h}$；\n故答案为4400；5752.8；2500．\n点评：本题考查对电能表参数的理解和电功率以及工作时间的计算，关键是能正确读出电能表的示数．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/73/78d05360.png",
+      "local": "images/bd/bdbcb8bc2b739c33bd42cdce11354944520dd1cc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ce274834d0aab92b9b2b3baf3172c832",
+  "textHash": "46bc736d90932e30023e",
+  "crawledAt": "2026-12-12T09:49:54.947Z"
+}

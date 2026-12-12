@@ -1,0 +1,33 @@
+{
+  "id": "c26984654ade9be398144de12a62f332",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/94/fa1e8da4.png\">如图所示，是某工地用的滑轮组匀速提升重量为$400\\,\\mathrm{kg}$的物体，在重物上升$1\\,\\mathrm{m}$的过程中，拉力F的功率为$2500\\,\\mathrm{W}$，此时滑轮组的机械效率为80%．（$g=10\\,\\mathrm{N/kg}$）<br>求：（1）滑轮组做的有用功；<br>（2）拉力F的速度．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>解：（1）本题中提升重物做的功是有用功，已知物体物质量$400\\,\\mathrm{kg}$，根据$G=mg$可求出重力，又知重物上升$1\\,\\mathrm{m}$，根据$W=Gh$可求出有用功；<br>（2）求出有用功，又知滑轮组的机械效率为80%，根据$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%$变形可求出总功，由图可知，绳子自由端移动的距离$S=3\\,\\mathrm{h}$，再根据$W=FS$变形求出绳子自由端的拉力F，然后根据$P=FV$变形求出拉力F的速度V．</p><p><em>解答：</em>解：（1）物体重力：<br>$G=mg=400\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=4000\\,\\mathrm{N}$，<br>滑轮组做的有用功：<br>$W_{\\text{有用}}=Gh=4000\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=4000\\,\\mathrm{J}$；<br>（2）根据$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%$变形可得：<br>$W_{\\text{总}}=$<table><tbody><tr><td>W有用</td></tr><tr><td>$\\eta$</td></tr></tbody></table>$=$<table><tbody><tr><td>$4000\\,\\mathrm{J}$</td></tr><tr><td>80%</td></tr></tbody></table>$=5000\\,\\mathrm{J}$，<br>绳子自由端移动的距离：<br>$S=3\\,\\mathrm{h}=3\\times 1\\,\\mathrm{m}=3\\,\\mathrm{m}$，<br>根据$W=FS$变形得：<br>绳子自由端的拉力：<br>F=<table><tbody><tr><td>W总</td></tr><tr><td>S</td></tr></tbody></table>$=$<table><tbody><tr><td>$5000\\,\\mathrm{J}$</td></tr><tr><td>$3\\,\\mathrm{m}$</td></tr></tbody></table>$=$<table><tbody><tr><td>5000</td></tr><tr><td>3</td></tr></tbody></table>N，<br>根据$P=FV$变形得：<br>拉力F的速度：<br>V=<table><tbody><tr><td>P</td></tr><tr><td>F</td></tr></tbody></table>$=$<table><tbody><tr><td>$2500\\,\\mathrm{W}$</td></tr><tr><td><table><tbody><tr><td>5000</td></tr><tr><td>3</td></tr></tbody></table>N</td></tr></tbody></table>$=1.5\\,\\mathrm{m/s}$．<br>答：（1）滑轮组做的有用功是$4000\\,\\mathrm{J}$；<br>（2）拉力F的速度是$1.5\\,\\mathrm{m/s}$．</p><p><em>点评：</em>本题结合滑轮组考查了有用功、额外功、总功、机械效率和功率的有关计算，综合性较强，考查的知识面比较广，特别是第二问还是有一定难度的．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，是某工地用的滑轮组匀速提升重量为$400\\,\\mathrm{kg}$的物体，在重物上升$1\\,\\mathrm{m}$的过程中，拉力F的功率为$2500\\,\\mathrm{W}$，此时滑轮组的机械效率为80%．（$g=10\\,\\mathrm{N/kg}$）\n求：（1）滑轮组做的有用功；\n（2）拉力F的速度．",
+  "answerText": "分析：解：（1）本题中提升重物做的功是有用功，已知物体物质量$400\\,\\mathrm{kg}$，根据$G=mg$可求出重力，又知重物上升$1\\,\\mathrm{m}$，根据$W=Gh$可求出有用功；\n（2）求出有用功，又知滑轮组的机械效率为80%，根据$\\eta =$W有用 | \nW总 | \n$\\times 100\\%$变形可求出总功，由图可知，绳子自由端移动的距离$S=3\\,\\mathrm{h}$，再根据$W=FS$变形求出绳子自由端的拉力F，然后根据$P=FV$变形求出拉力F的速度V．\n解答：解：（1）物体重力：\n$G=mg=400\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=4000\\,\\mathrm{N}$，\n滑轮组做的有用功：\n$W_{\\text{有用}}=Gh=4000\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=4000\\,\\mathrm{J}$；\n（2）根据$\\eta =$W有用 | \nW总 | \n$\\times 100\\%$变形可得：\n$W_{\\text{总}}=$W有用 | \n$\\eta$ | \n$=$$4000\\,\\mathrm{J}$ | \n80% | \n$=5000\\,\\mathrm{J}$，\n绳子自由端移动的距离：\n$S=3\\,\\mathrm{h}=3\\times 1\\,\\mathrm{m}=3\\,\\mathrm{m}$，\n根据$W=FS$变形得：\n绳子自由端的拉力：\nF=W总 | \nS | \n$=$$5000\\,\\mathrm{J}$ | \n$3\\,\\mathrm{m}$ | \n$=$5000 | \n3 | \nN，\n根据$P=FV$变形得：\n拉力F的速度：\nV=P | \nF | \n$=$$2500\\,\\mathrm{W}$ | \n5000 | \n3 | \nN | \n$=1.5\\,\\mathrm{m/s}$．\n答：（1）滑轮组做的有用功是$4000\\,\\mathrm{J}$；\n（2）拉力F的速度是$1.5\\,\\mathrm{m/s}$．\n点评：本题结合滑轮组考查了有用功、额外功、总功、机械效率和功率的有关计算，综合性较强，考查的知识面比较广，特别是第二问还是有一定难度的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/94/fa1e8da4.png",
+      "local": "images/9c/9c48365ef6e02db6bb8e67edaf15690dd3614337.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c26984654ade9be398144de12a62f332",
+  "textHash": "8b881003f0140d9bb72d",
+  "crawledAt": "2026-12-12T09:32:45.038Z"
+}

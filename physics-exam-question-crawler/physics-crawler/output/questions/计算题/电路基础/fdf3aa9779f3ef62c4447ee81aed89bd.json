@@ -1,0 +1,101 @@
+{
+  "id": "fdf3aa9779f3ef62c4447ee81aed89bd",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市房山区中考物理二模试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示的电路中，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，滑动变阻器滑片P滑到B端时，电灯消耗的电功率为其额定功率的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_ST/0.png\">，电压表示数为$\\mathrm{U_{1}}$，$\\mathrm{R_{2}}$的功率为$4.8\\,\\mathrm{W}$；保持开关状态不变，将滑片P滑到中点，同时适当调节电源电压旋钮，使电灯消耗的功率是其额定功率的1.2倍（电灯没有损坏），电压表示数为$\\mathrm{U_{2}}$；保持滑动变阻器滑片P不动，适当调节电源电压旋钮，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{4}}$断开时，电流表示数为$0.6\\,\\mathrm{A}$．已知滑动变阻器的最大阻值$R_{1}=20\\,\\mathrm{\\Omega }$，$R_{L}$：$R_{2}=1$：3，$\\mathrm{U_{1}}$：$U_{2}=5$：6． 设灯丝电阻不变，求：<br>（1）电阻$\\mathrm{R_{2}}$的阻值；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合、$\\mathrm{S_{4}}$断开时，电流通过滑动变阻器比电流通过电阻$\\mathrm{R_{2}}$做功快多少．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当$\\mathrm{S_{1}S_{4}}$闭合，$\\mathrm{S_{2}S_{3}}$断开，滑片P滑到B端时，灯泡和$\\mathrm{R_{2}}$、滑动变阻器的最大阻值$\\mathrm{R_{1}}$串联，电压表测$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电压之和；根据滑片P在B端和中点时，灯泡的实际功率求出两电路的电流之比，再根据电压表示数求出电阻$\\mathrm{R_{2}}$的阻值；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合、$\\mathrm{S_{4}}$断开时，灯泡、$\\mathrm{R_{2}}$和滑片在中点时的滑动变阻器并联，电流表测通过灯泡和$\\mathrm{R_{2}}$的电流之和；根据并联电路电阻的分流特点求出通过它们的电流大小，进一步根据欧姆定律求出电源的电压，再根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/0.png\">分别求出滑动变阻器和电阻$\\mathrm{R_{2}}$的功率，进一步求出答案．<br><em>解答：</em>解：$\\mathrm{S_{1}S_{4}}$闭合，$\\mathrm{S_{2}S_{3}}$断开，滑片P滑到B端时，等效电路如图（1），滑片P滑到中点，等效电路如图（2），<br>$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{4}}$断开，滑片P滑到中点，等效电路如图（3）．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/images1.png\"><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/images2.png\"><br>由图（1）得灯泡的实际功率为：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/1.png\">$P_{e}=I_{1}^{2}R_{L}------------------$①<br>由图（2）得灯泡的实际功率为：<br>$1.2P_{e}=I_{2}^{2}R_{L}------------------$②<br>由①②两式得<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/3.png\">，<br>又<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/6.png\">，<br>解得：$R_{2}=30\\,\\mathrm{\\Omega }$；<br>（2）根据电流表的示数可得$I_{L}+I_{2}$′$=0.6\\,\\mathrm{A}$，<br>又<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/9.png\">，<br>解得通过电阻$\\mathrm{R_{2}}$的电流为$\\mathrm{I_{2}}$′$=0.15\\,\\mathrm{A}$，<br>此时电源的电压为$U_{\\text{总}}=I_{2}$′$R_{2}=0.15\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{V}$，<br>所以$\\Delta P=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/10.png\">-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/12.png\">-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/13.png\">$=1.35\\,\\mathrm{W}$．<br>答：电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；通过滑动变阻器比电流通过电阻$\\mathrm{R_{2}}$做功快$1.35\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了开关断开和闭合对电路和用电器的影响，以及对电功率和欧姆定律的应用，注意电流做功的快慢是指电功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$闭合，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开时，滑动变阻器滑片P滑到B端时，电灯消耗的电功率为其额定功率的[图]，电压表示数为$\\mathrm{U_{1}}$，$\\mathrm{R_{2}}$的功率为$4.8\\,\\mathrm{W}$；保持开关状态不变，将滑片P滑到中点，同时适当调节电源电压旋钮，使电灯消耗的功率是其额定功率的1.2倍（电灯没有损坏），电压表示数为$\\mathrm{U_{2}}$；保持滑动变阻器滑片P不动，适当调节电源电压旋钮，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{4}}$断开时，电流表示数为$0.6\\,\\mathrm{A}$．已知滑动变阻器的最大阻值$R_{1}=20\\,\\mathrm{\\Omega }$，$R_{L}$：$R_{2}=1$：3，$\\mathrm{U_{1}}$：$U_{2}=5$：6． 设灯丝电阻不变，求：\n（1）电阻$\\mathrm{R_{2}}$的阻值；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合、$\\mathrm{S_{4}}$断开时，电流通过滑动变阻器比电流通过电阻$\\mathrm{R_{2}}$做功快多少．\n[图]",
+  "answerText": "分析：（1）当$\\mathrm{S_{1}S_{4}}$闭合，$\\mathrm{S_{2}S_{3}}$断开，滑片P滑到B端时，灯泡和$\\mathrm{R_{2}}$、滑动变阻器的最大阻值$\\mathrm{R_{1}}$串联，电压表测$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电压之和；根据滑片P在B端和中点时，灯泡的实际功率求出两电路的电流之比，再根据电压表示数求出电阻$\\mathrm{R_{2}}$的阻值；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合、$\\mathrm{S_{4}}$断开时，灯泡、$\\mathrm{R_{2}}$和滑片在中点时的滑动变阻器并联，电流表测通过灯泡和$\\mathrm{R_{2}}$的电流之和；根据并联电路电阻的分流特点求出通过它们的电流大小，进一步根据欧姆定律求出电源的电压，再根据P=[图]分别求出滑动变阻器和电阻$\\mathrm{R_{2}}$的功率，进一步求出答案．\n解答：解：$\\mathrm{S_{1}S_{4}}$闭合，$\\mathrm{S_{2}S_{3}}$断开，滑片P滑到B端时，等效电路如图（1），滑片P滑到中点，等效电路如图（2），\n$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{4}}$断开，滑片P滑到中点，等效电路如图（3）．\n[图]\n[图]\n由图（1）得灯泡的实际功率为：\n[图]$P_{e}=I_{1}^{2}R_{L}------------------$①\n由图（2）得灯泡的实际功率为：\n$1.2P_{e}=I_{2}^{2}R_{L}------------------$②\n由①②两式得[图]$=$[图]，\n又[图]$=$[图]$=$[图]，\n解得：$R_{2}=30\\,\\mathrm{\\Omega }$；\n（2）根据电流表的示数可得$I_{L}+I_{2}$′$=0.6\\,\\mathrm{A}$，\n又[图]$=$[图]$=$[图]，\n解得通过电阻$\\mathrm{R_{2}}$的电流为$\\mathrm{I_{2}}$′$=0.15\\,\\mathrm{A}$，\n此时电源的电压为$U_{\\text{总}}=I_{2}$′$R_{2}=0.15\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{V}$，\n所以$\\Delta P=$[图]-[图]$=$[图]-[图]$=1.35\\,\\mathrm{W}$．\n答：电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；通过滑动变阻器比电流通过电阻$\\mathrm{R_{2}}$做功快$1.35\\,\\mathrm{W}$．\n点评：本题考查了开关断开和闭合对电路和用电器的影响，以及对电功率和欧姆定律的应用，注意电流做功的快慢是指电功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_ST/0.png",
+      "local": "images/9e/9e15f4b843a40b894ea129bf65edc5741a1c8293.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_ST/images1.png",
+      "local": "images/73/73c72dcbb143464f25f9da9b9e912c9ec6eda6e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/0.png",
+      "local": "images/a8/a8023f678f15581c282a7d0ff364ca290618dcb9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/images1.png",
+      "local": "images/19/19c50510208f52b6011d042dd2c8d16428ca9f5c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/images2.png",
+      "local": "images/26/26fd2dc9a348c8bff4c995171ad8229f3914f61f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/1.png",
+      "local": "images/ed/edf6ab3b1a4cd67792c848269e366f7c79fcc1b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/2.png",
+      "local": "images/2d/2d0745981a918a37dea7fffb6370be1819843340.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/3.png",
+      "local": "images/e2/e2c042b8cd03e5b5fcf61a482120c0e97d24f5c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/4.png",
+      "local": "images/d4/d429e67ec9d7bdfb1b7b5f6a9b32d77ce3c851cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/5.png",
+      "local": "images/20/2030f74731749e5ad22da817b41e0dcb3e03743a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/6.png",
+      "local": "images/1e/1e4ed013432619f6ca14999e8d39a8a1a6a502ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/7.png",
+      "local": "images/94/94b54119f240a6b0eb1eac37e70f8c28d947d181.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/8.png",
+      "local": "images/28/28b47319a1d654cb141a941baab1a23583eecd9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/9.png",
+      "local": "images/16/1660a9a86e520e7ae5075b8178de3a76830aaa73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/10.png",
+      "local": "images/d6/d68c6fb80e5271a745eede69af5fc61cdc359dfd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/11.png",
+      "local": "images/90/902623af94de52bc7f71d2e40fcf39685b2369c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/12.png",
+      "local": "images/f0/f00a147ec1c559fcbe19bce9a3525435b7bc4439.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882037_DA/13.png",
+      "local": "images/fc/fc381b9e050ac94ea8171473e874aa070dde4d65.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 66,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fdf3aa9779f3ef62c4447ee81aed89bd",
+  "textHash": "3da7d3e2c27a9b63fa59",
+  "crawledAt": "2026-12-12T09:11:52.526Z"
+}

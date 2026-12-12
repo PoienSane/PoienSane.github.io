@@ -1,0 +1,45 @@
+{
+  "id": "11bdf44651dff7bb5b04d04b762485f7",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>电阻R1上标有“1.5 A 6 $\\Omega$”字样，其中“1.5 A”是允许通过R1的最大______，R2上标有“1 A 10 $\\Omega$”字样，将R1和R2并联在电路中，电路两端最多允许加______V电压，此时电路消耗的总功率是______W。</p>",
+  "options": [],
+  "answer": "电流 9 21.6",
+  "analysis": "<p>点拨：电阻上标的1.5 A和1 A表示允许通过的最大电流，若电流超过此值，电阻将被烧坏；两电阻允许加的最大电压分别为U1＝I1R1＝1.5 $A\\times 6$ $\\Omega$＝9 V，U2＝I2R<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image003.gif\">2＝1 $A\\times 10$ $\\Omega$＝10 V。两电阻并联时，电压相等，故电压不超过9 V时，两电阻都不会被烧坏，所以将R1和R2并联时，电路两端最多允许加9 V的电压；此时<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image033.gif\">两电阻的功率分别为</p> <p>P1＝<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image034.gif\">＝13.5 W，</p> <p>P2＝<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image035.gif\">＝8.1 W，所以此时该电路中消耗的总功率为</p> <p>P＝P1＋P2＝13.5 W＋8.1 W＝21.6 W。</p> <p> <br></p>",
+  "answerIsImage": false,
+  "stemText": "电阻R1上标有“1.5 A 6 $\\Omega$”字样，其中“1.5 A”是允许通过R1的最大______，R2上标有“1 A 10 $\\Omega$”字样，将R1和R2并联在电路中，电路两端最多允许加______V电压，此时电路消耗的总功率是______W。",
+  "answerText": "电流 9 21.6 点拨：电阻上标的1.5 A和1 A表示允许通过的最大电流，若电流超过此值，电阻将被烧坏；两电阻允许加的最大电压分别为U1＝I1R1＝1.5 $A\\times 6$ $\\Omega$＝9 V，U2＝I2R[图]2＝1 $A\\times 10$ $\\Omega$＝10 V。两电阻并联时，电压相等，故电压不超过9 V时，两电阻都不会被烧坏，所以将R1和R2并联时，电路两端最多允许加9 V的电压；此时[图]两电阻的功率分别为\n P1＝[图]＝13.5 W，\n P2＝[图]＝8.1 W，所以此时该电路中消耗的总功率为\n P＝P1＋P2＝13.5 W＋8.1 W＝21.6 W。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image003.gif",
+      "local": "images/62/6219bc630c7e0bdfd03f6959c6eea474fceb4c3e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image033.gif",
+      "local": "images/67/673d931f5cd0af4dca5886d3616433750ebe69ad.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image034.gif",
+      "local": "images/2e/2ef4dd495766f9782e803b052899291a532ca5d0.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/07/23/00/2014072300201111952528.files/image035.gif",
+      "local": "images/a9/a95f306c3e780e0cc68666d86c5bf15a79033ae3.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_11bdf44651dff7bb5b04d04b762485f7",
+  "textHash": "2e4ad2256cf3215d424c",
+  "crawledAt": "2026-12-12T09:03:41.788Z"
+}

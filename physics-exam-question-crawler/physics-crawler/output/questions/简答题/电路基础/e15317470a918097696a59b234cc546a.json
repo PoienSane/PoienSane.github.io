@@ -1,0 +1,37 @@
+{
+  "id": "e15317470a918097696a59b234cc546a",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．在图电路中的O内填上适当电表，使S闭合时两灯均发光，且两电表均有读数．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201508/95/ddde4f8e.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 根据电流通过的路径以及电流表串联在电路中，电压表并联在电路中将空缺处完成．</p><p><b>解答</b> 解：根据电路图可知，两个灯泡无法形成串联电路，因此两灯泡并联；即电流从电源正极出发，分别经过支路$\\mathrm{L_{1}}$和支路$\\mathrm{L_{2}}$、以及下面的圈，然后两路汇合，共同回到电源负极，因此上面圈为电流表，下面圈为电压表．如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201509/105/d337708a.png\"></p><p><b>点评</b> 本题考查电路图的分析，关键是明白电路中各个用电器的连接方式，明白电压表要并联使用和电流表要串联使用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．在图电路中的O内填上适当电表，使S闭合时两灯均发光，且两电表均有读数．\n[图]",
+  "answerText": "分析 根据电流通过的路径以及电流表串联在电路中，电压表并联在电路中将空缺处完成．\n解答 解：根据电路图可知，两个灯泡无法形成串联电路，因此两灯泡并联；即电流从电源正极出发，分别经过支路$\\mathrm{L_{1}}$和支路$\\mathrm{L_{2}}$、以及下面的圈，然后两路汇合，共同回到电源负极，因此上面圈为电流表，下面圈为电压表．如下图所示：\n[图]\n点评 本题考查电路图的分析，关键是明白电路中各个用电器的连接方式，明白电压表要并联使用和电流表要串联使用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201508/95/ddde4f8e.png",
+      "local": "images/ed/edca948d6580ca484a51af9eb9fdf0829adf01e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201509/105/d337708a.png",
+      "local": "images/af/af158759a8a052f8a0b4e4c23b7ac1fd5278c82e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e15317470a918097696a59b234cc546a",
+  "textHash": "105714152bc39ba04fc6",
+  "crawledAt": "2026-12-12T08:52:49.905Z"
+}

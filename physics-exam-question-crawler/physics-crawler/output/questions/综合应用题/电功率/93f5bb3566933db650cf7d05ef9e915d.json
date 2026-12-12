@@ -1,0 +1,49 @@
+{
+  "id": "93f5bb3566933db650cf7d05ef9e915d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年浙江省十校九年级5月联考物理试卷（解析版）",
+  "year": "2010",
+  "province": "浙江",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>地铁可以缓解城市公交运输压力，某学校综合实践活动小组的同学们收集到地铁机车和公交汽车在某段运行区间内的相关数据如下：</p> <table> <tbody><tr> <td> <p>$\\times \\times$型号</p> <p>地铁机车</p> </td> <td> <p>地铁电力机车</p> <p>功率$10^{6}\\,\\mathrm{W}$</p> </td> <td> <p>平均速度60 km／h</p> </td> <td> <p>牵引力$5\\times 10^{4}$ N</p> </td> <td> <p>额定载客量500人</p> </td> </tr> <tr> <td> <p>$\\times \\times$型号</p> <p>公交汽车</p> </td> <td> <p>燃油热值</p> <p>$4x10^{7}$ J／kg</p> </td> <td> <p>平均速度15 km／h</p> </td> <td> <p>牵引力3000 N</p> </td> <td> <p>额定载客量40人</p> </td> </tr> </tbody></table> <p>（1）甲、乙两地铁站相距1.8 km，地铁运行需要消耗多少电能？</p> <p>（2）若公交汽车每千米消耗燃油$0.3\\,\\mathrm{kg}$，当地铁机车和公交汽车都行驶1.8 km，地铁机车和公交汽车的效率各是多少？</p> <p>（3）根据题中获得的信息，从物理学角度谈一谈地铁作为交通工具的优点．（写出两条即可）</p>",
+  "options": [],
+  "answer": "（1）$30\\,\\mathrm{kW}\\cdot h$（或$1.08\\times 10^{8}\\,\\mathrm{J}$） （2）机车效率： 83.3％汽车效率： 25％（3）①速度快(或节省运行时间)；②能量转化效率高；③乘客人均消耗能量较少(或节能)；④无废气污染(或环保)．",
+  "analysis": "【解析】知道地铁的运行速度和路程，利用速度公式求运行时间；又知道地铁电力机车的功率，利用$W=Pt$求消耗的电能；求出公交汽车行驶$1.8\\,\\mathrm{km}$消耗燃油，计算燃油燃烧放出的热量（总能量），知道牵引力和移动的距离，计算出牵引力做功（有用能量），再利用效率公式求汽车效率；从节能、环保、省时等方面分析．</p> <p>（1）运行时间：t $=$ <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image001.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image002.png\">$=$ $0.03\\,\\mathrm{h}$（或$108\\,\\mathrm{s}$）</p> <p> 消耗电能：W $=$ Pt $=$ $10^{6}\\times 10^{-3}\\,\\mathrm{kW}\\times 0.03\\,\\mathrm{h}$ $=$ $30\\,\\mathrm{kW}\\cdot h$（或$1.08\\times 10^{8}\\,\\mathrm{J}$）</p> <p> （2）机车效率：<i>$\\eta =FS/W=5$</i>$\\times 10^{4}\\,\\mathrm{N}\\times 1.8\\times 10^{3}\\,\\mathrm{m}/1.08\\times 10^{8}\\,\\mathrm{J}=$ 83.3％</p> <p>燃油放热：Q $=$ mq $=$ $0.3\\,\\mathrm{kg/km}\\times 1.8\\,\\mathrm{km}\\times 4\\times 10^{7}\\,\\mathrm{J/kg}$ $=$ $2.16\\times 10^{7}\\,\\mathrm{J}$</p> <p> 汽车效率：<i>$\\eta$</i> $=$ <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image003.png\">$=$ <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image004.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image005.png\">$=$ 25％</p> <p>（3）①速度快(或节省运行时间)；②能量转化效率高；③乘客人均消耗能量较少(或节能)；④无废气污染(或环保)．</p>",
+  "answerIsImage": false,
+  "stemText": "地铁可以缓解城市公交运输压力，某学校综合实践活动小组的同学们收集到地铁机车和公交汽车在某段运行区间内的相关数据如下：\n $\\times \\times$型号\n 地铁机车\n | 地铁电力机车\n 功率$10^{6}\\,\\mathrm{W}$\n | 平均速度60 km／h\n | 牵引力$5\\times 10^{4}$ N\n | 额定载客量500人\n | \n $\\times \\times$型号\n 公交汽车\n | 燃油热值\n $4x10^{7}$ J／kg\n | 平均速度15 km／h\n | 牵引力3000 N\n | 额定载客量40人\n | \n （1）甲、乙两地铁站相距1.8 km，地铁运行需要消耗多少电能？\n （2）若公交汽车每千米消耗燃油$0.3\\,\\mathrm{kg}$，当地铁机车和公交汽车都行驶1.8 km，地铁机车和公交汽车的效率各是多少？\n （3）根据题中获得的信息，从物理学角度谈一谈地铁作为交通工具的优点．（写出两条即可）",
+  "answerText": "（1）$30\\,\\mathrm{kW}\\cdot h$（或$1.08\\times 10^{8}\\,\\mathrm{J}$） （2）机车效率： 83.3％汽车效率： 25％（3）①速度快(或节省运行时间)；②能量转化效率高；③乘客人均消耗能量较少(或节能)；④无废气污染(或环保)． 【解析】知道地铁的运行速度和路程，利用速度公式求运行时间；又知道地铁电力机车的功率，利用$W=Pt$求消耗的电能；求出公交汽车行驶$1.8\\,\\mathrm{km}$消耗燃油，计算燃油燃烧放出的热量（总能量），知道牵引力和移动的距离，计算出牵引力做功（有用能量），再利用效率公式求汽车效率；从节能、环保、省时等方面分析．\n （1）运行时间：t $=$ [图]$=$[图]$=$ $0.03\\,\\mathrm{h}$（或$108\\,\\mathrm{s}$）\n 消耗电能：W $=$ Pt $=$ $10^{6}\\times 10^{-3}\\,\\mathrm{kW}\\times 0.03\\,\\mathrm{h}$ $=$ $30\\,\\mathrm{kW}\\cdot h$（或$1.08\\times 10^{8}\\,\\mathrm{J}$）\n （2）机车效率：$\\eta =FS/W=5$$\\times 10^{4}\\,\\mathrm{N}\\times 1.8\\times 10^{3}\\,\\mathrm{m}/1.08\\times 10^{8}\\,\\mathrm{J}=$ 83.3％\n 燃油放热：Q $=$ mq $=$ $0.3\\,\\mathrm{kg/km}\\times 1.8\\,\\mathrm{km}\\times 4\\times 10^{7}\\,\\mathrm{J/kg}$ $=$ $2.16\\times 10^{7}\\,\\mathrm{J}$\n 汽车效率：$\\eta$ $=$ [图]$=$ [图]$=$[图]$=$ 25％\n （3）①速度快(或节省运行时间)；②能量转化效率高；③乘客人均消耗能量较少(或节能)；④无废气污染(或环保)．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image001.png",
+      "local": "images/9b/9beb89addd906f445e68c624b8ca3126a09d27ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image002.png",
+      "local": "images/ec/ec0a14706b75d83cf43c3d73f95379a17026d1ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image003.png",
+      "local": "images/f9/f975208cbf582410413bbfe39f46659a0410b98e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image004.png",
+      "local": "images/c3/c3003a5bb12a82136766223868322ca382828ca1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012082811021192689752/SYS201208281103180222814508_DA.files/image005.png",
+      "local": "images/3b/3b169dd303152056f5399ca9dd687d32d26f8483.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_93f5bb3566933db650cf7d05ef9e915d",
+  "textHash": "d27e82bd37d20e060015",
+  "crawledAt": "2026-12-11T14:02:56.222Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "277f3d3e2c9a0022a333462ecc1fbf8a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201703/121/fa7d023d.png\">如图，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样，与电阻R串联接在电源电压为$9\\,\\mathrm{V}$的电路中，当开关S闭合时，通过R的电流是$0.3\\,\\mathrm{A}$，若灯丝电阻不变，求：<br>（1）电阻R的阻值；<br>（2）小灯泡的实际功率．",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道灯泡的额定电压和额定功率，根据$P=UI=\\frac{{U}^{2}}{R}$求出灯泡的电阻；由电路图可知，灯泡L与电阻R串联，根据欧姆定律求出电路中的总电阻，利用电阻的串联求出电阻R的阻值；<br>（2）根据$P=I^{2}R$求出小灯泡的实际功率．</p><p><b>解答</b> 解：（1）由$P=UI=\\frac{{U}^{2}}{R}$可得，灯泡的电阻：<br>$R_{L}=\\frac{{{U}_{L}}^{2}}{{P}_{L}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$；<br>由电路图可知，灯泡L与电阻R串联，<br>由I=$\\frac{U}{R}$可得，电路中的总电阻：<br>$R_{\\text{总}}=\\frac{U}{I}=\\frac{6V}{0.3A}=20\\,\\mathrm{\\Omega }$，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，电阻R的阻值：<br>$R=R_{\\text{总}}-R_{L}=20\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$；<br>（2）小灯泡的实际功率：<br>$P=I^{2}R=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=1.08\\,\\mathrm{W}$．<br>答：（1）电阻R的阻值为$8\\,\\mathrm{\\Omega }$；<br>（2）小灯泡的实际功率为$1.08\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，是一道较为简单的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样，与电阻R串联接在电源电压为$9\\,\\mathrm{V}$的电路中，当开关S闭合时，通过R的电流是$0.3\\,\\mathrm{A}$，若灯丝电阻不变，求：\n（1）电阻R的阻值；\n（2）小灯泡的实际功率．",
+  "answerText": "分析 （1）知道灯泡的额定电压和额定功率，根据$P=UI=\\frac{{U}^{2}}{R}$求出灯泡的电阻；由电路图可知，灯泡L与电阻R串联，根据欧姆定律求出电路中的总电阻，利用电阻的串联求出电阻R的阻值；\n（2）根据$P=I^{2}R$求出小灯泡的实际功率．\n解答 解：（1）由$P=UI=\\frac{{U}^{2}}{R}$可得，灯泡的电阻：\n$R_{L}=\\frac{{{U}_{L}}^{2}}{{P}_{L}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$；\n由电路图可知，灯泡L与电阻R串联，\n由I=$\\frac{U}{R}$可得，电路中的总电阻：\n$R_{\\text{总}}=\\frac{U}{I}=\\frac{6V}{0.3A}=20\\,\\mathrm{\\Omega }$，\n因串联电路中总电阻等于各分电阻之和，\n所以，电阻R的阻值：\n$R=R_{\\text{总}}-R_{L}=20\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$；\n（2）小灯泡的实际功率：\n$P=I^{2}R=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=1.08\\,\\mathrm{W}$．\n答：（1）电阻R的阻值为$8\\,\\mathrm{\\Omega }$；\n（2）小灯泡的实际功率为$1.08\\,\\mathrm{W}$．\n点评 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，是一道较为简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201703/121/fa7d023d.png",
+      "local": "images/b6/b6b7c4da9c8467ab205310e1a33dde9d7213e1ee.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_277f3d3e2c9a0022a333462ecc1fbf8a",
+  "textHash": "ce69f2b0795a1a2beab8",
+  "crawledAt": "2026-12-12T09:50:31.864Z"
+}

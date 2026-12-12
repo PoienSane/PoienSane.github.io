@@ -1,0 +1,61 @@
+{
+  "id": "b41bd2de6b3d81294604aa08448edae7",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压和灯L的电阻保持不变，定值电阻R1＝$20\\,\\mathrm{\\Omega }$，灯L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样。电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$15\\,\\mathrm{V}$，求：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_ST/SYS201908030808223332106313_ST.001.png\" width=\"188\" height=\"139\"></p><p>（1）灯泡L的电阻为多少？</p><p>（2）将滑动变阻器的滑片移到b端，闭合开关S1、S2、S3时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.4\\,\\mathrm{A}$，滑动变阻器R2的最大阻值为多少？</p><p>（3）在确保电路安全的情况下，电路消耗的最小功率与最大电功率之比为多少？（不考虑电路中无电流通过的情况）。</p>",
+  "options": [],
+  "answer": "（1）$12\\,\\mathrm{\\Omega }$；（2）$60\\,\\mathrm{\\Omega }$；（3）5：36。",
+  "analysis": "【解析】</p><p>（1）根据$P=UI$可得，灯泡的额定电流：<img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.001.png\" width=\"166\" height=\"38\">，</p><p>根据欧姆定律可得，灯泡的电阻：<img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.002.png\" width=\"161\" height=\"38\">；</p><p>（2）将滑动变阻器的滑片移到b端，闭合开关S1、S2、S3时，R与滑动变阻器的最大值并联，电流表测干路电流；因为并联电路中各支路两端的电压相等，因此电压表测电源电压为$6\\,\\mathrm{V}$；</p><p>则通过R的电流：<img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.003.png\" width=\"144\" height=\"33\" class=\"math-img\">；</p><p>因为并联电路中干路电流等于各支路电流之和，所以通过滑动变阻器的电流：</p><p>$Iab=I$﹣$IR=0.4\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.1\\,\\mathrm{A}$；</p><p>由<img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.004.png\" width=\"38\" height=\"33\" class=\"math-img\">可得，滑动变阻器的最大阻值：<img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.005.png\" width=\"160\" height=\"35\" class=\"math-img\">；</p><p>（3）当电流表示数为$0.6\\,\\mathrm{A}$时，电路中的功率最大，即最大功率：</p><p>P最大$=UI$最大$=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=3.6\\,\\mathrm{W}$；</p><p>当开关S2闭合，S1、S3断开，滑动变阻器与灯泡串联，并且滑动滑动变阻器接入电路在阻值最大时，电路消耗的功率最小，此时电路电流：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.006.png\" width=\"231\" height=\"35\">；</p><p>则电路中的最小功率：<img src=\"https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.007.png\" width=\"249\" height=\"33\">；</p><p>故P最小：P最大$=0.5\\,\\mathrm{W}$：$3.6\\,\\mathrm{W}=5$：36。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压和灯L的电阻保持不变，定值电阻R1＝$20\\,\\mathrm{\\Omega }$，灯L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样。电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$15\\,\\mathrm{V}$，求：\n[图]\n（1）灯泡L的电阻为多少？\n（2）将滑动变阻器的滑片移到b端，闭合开关S1、S2、S3时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.4\\,\\mathrm{A}$，滑动变阻器R2的最大阻值为多少？\n（3）在确保电路安全的情况下，电路消耗的最小功率与最大电功率之比为多少？（不考虑电路中无电流通过的情况）。",
+  "answerText": "（1）$12\\,\\mathrm{\\Omega }$；（2）$60\\,\\mathrm{\\Omega }$；（3）5：36。 【解析】\n（1）根据$P=UI$可得，灯泡的额定电流：[图]，\n根据欧姆定律可得，灯泡的电阻：[图]；\n（2）将滑动变阻器的滑片移到b端，闭合开关S1、S2、S3时，R与滑动变阻器的最大值并联，电流表测干路电流；因为并联电路中各支路两端的电压相等，因此电压表测电源电压为$6\\,\\mathrm{V}$；\n则通过R的电流：[图]；\n因为并联电路中干路电流等于各支路电流之和，所以通过滑动变阻器的电流：\n$Iab=I$﹣$IR=0.4\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.1\\,\\mathrm{A}$；\n由[图]可得，滑动变阻器的最大阻值：[图]；\n（3）当电流表示数为$0.6\\,\\mathrm{A}$时，电路中的功率最大，即最大功率：\nP最大$=UI$最大$=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=3.6\\,\\mathrm{W}$；\n当开关S2闭合，S1、S3断开，滑动变阻器与灯泡串联，并且滑动滑动变阻器接入电路在阻值最大时，电路消耗的功率最小，此时电路电流：\n[图]；\n则电路中的最小功率：[图]；\n故P最小：P最大$=0.5\\,\\mathrm{W}$：$3.6\\,\\mathrm{W}=5$：36。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_ST/SYS201908030808223332106313_ST.001.png",
+      "local": "images/c5/c58895d42d82419a96a02aeaee12460db2dcb569.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.001.png",
+      "local": "images/95/95a4f01cd9d639d21fbc73f6256e41507846b9e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.002.png",
+      "local": "images/30/30940ea0091f6f091208c06bfbd5258702fd146d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.003.png",
+      "local": "images/ab/abf9b1d41f7f03cfdc85296b0d22ef9e69dfc0d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.004.png",
+      "local": "images/68/68f566150d6accace2d24f1637ba55187cfdf978.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.005.png",
+      "local": "images/d5/d53f25012aa9966bd08656d5e937cf5d8130d924.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.006.png",
+      "local": "images/4a/4a05f9db625f6d152f4207df905a68d81ec6ac4e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/08/03/08/438b4c38/SYS201908030808223332106313_DA/SYS201908030808223332106313_DA.007.png",
+      "local": "images/46/46e80a1c5984d0c0517f6d548a190e0033d8e103.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b41bd2de6b3d81294604aa08448edae7",
+  "textHash": "e993f6a7e8709e11a1f3",
+  "crawledAt": "2026-12-12T09:43:55.708Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "f7c34ce9cfa7a3585d9958e30b8749b8",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压保持$12\\,\\mathrm{V}$不变，L是标有“$12\\,\\mathrm{V}$，$6\\,\\mathrm{W}$”字样的小灯泡，其电阻不随温度变化，R＝$20\\,\\mathrm{\\Omega }$.</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_ST/SYS201712301357588123151326_ST.001.png\" width=\"160\" height=\"146\"></p><p>（1）当S1、S2闭合，S2断开，且滑片P位于滑动变阻器R0的中点时，电流表示数为$0.4\\,\\mathrm{A}$,求滑动变阻器R0的最大阻值。</p><p>（2）当S、S1、S2都闭合，且滑征P位于a端时，求电流表的示数。</p><p>（3）要使电路的总功率最小，请指出开关S、S1、S2的开闭情况和滑片P的位置，并求出电路的最小功率。</p>",
+  "options": [],
+  "answer": "（1）$12\\,\\mathrm{\\Omega }$ （2）$1.1\\,\\mathrm{A}$ （3）$4.5\\,\\mathrm{W}$",
+  "analysis": "【解析】解：（1）当S、S1闭合，S2断开，且滑片P位于滑动变阻器R0的中点时，灯泡与滑动变阻器串联，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.001.png\" width=\"41\" height=\"41\">可得，电路的总电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.002.png\" width=\"149\" height=\"41\">，</p><p>灯泡的电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.003.png\" width=\"169\" height=\"51\">，</p><p>所以滑动变阻器连入电路的阻值<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.004.png\" width=\"211\" height=\"25\">.</p><p>所以滑动变阻器R0的最大阻值 $R0=2$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.005.png\" width=\"20\" height=\"25\" class=\"math-img\">$=2\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$。</p><p>（2）当S、S1、S2都闭合，且滑片P位于a端时，灯泡与R并联，电流表测干路电流，</p><p>并联电路中各支路两端的电压相等，所以两支路电流分别为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.006.png\" width=\"148\" height=\"45\"> ， <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.007.png\" width=\"144\" height=\"41\"></p><p>根据并联电路干路的电流等于各支路电流之和，所以电流表示数为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.008.png\" width=\"205\" height=\"24\"></p><p>（3）由于<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.009.png\" width=\"36\" height=\"24\" class=\"math-img\">，当S、S1闭合，S2断开，且滑片P位于b端时，灯泡与R0串联时，电路中的总电阻最大，总功率最小。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.010.png\" width=\"225\" height=\"48\"> </p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持$12\\,\\mathrm{V}$不变，L是标有“$12\\,\\mathrm{V}$，$6\\,\\mathrm{W}$”字样的小灯泡，其电阻不随温度变化，R＝$20\\,\\mathrm{\\Omega }$.\n[图]\n（1）当S1、S2闭合，S2断开，且滑片P位于滑动变阻器R0的中点时，电流表示数为$0.4\\,\\mathrm{A}$,求滑动变阻器R0的最大阻值。\n（2）当S、S1、S2都闭合，且滑征P位于a端时，求电流表的示数。\n（3）要使电路的总功率最小，请指出开关S、S1、S2的开闭情况和滑片P的位置，并求出电路的最小功率。",
+  "answerText": "（1）$12\\,\\mathrm{\\Omega }$ （2）$1.1\\,\\mathrm{A}$ （3）$4.5\\,\\mathrm{W}$ 【解析】解：（1）当S、S1闭合，S2断开，且滑片P位于滑动变阻器R0的中点时，灯泡与滑动变阻器串联，根据[图]可得，电路的总电阻[图]，\n灯泡的电阻[图]，\n所以滑动变阻器连入电路的阻值[图].\n所以滑动变阻器R0的最大阻值 $R0=2$[图]$=2\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$。\n（2）当S、S1、S2都闭合，且滑片P位于a端时，灯泡与R并联，电流表测干路电流，\n并联电路中各支路两端的电压相等，所以两支路电流分别为：\n[图] ， [图]\n根据并联电路干路的电流等于各支路电流之和，所以电流表示数为\n[图]\n（3）由于[图]，当S、S1闭合，S2断开，且滑片P位于b端时，灯泡与R0串联时，电路中的总电阻最大，总功率最小。\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_ST/SYS201712301357588123151326_ST.001.png",
+      "local": "images/06/066880ffee37e0480727721c66b43815b65e9d8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.001.png",
+      "local": "images/11/11a77981c8ae080eeb77ea537c0241e496eb5444.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.002.png",
+      "local": "images/e1/e12d02b523789addded36ce08ed14300122c27ec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.003.png",
+      "local": "images/88/887284b2578b03c5f204dbe2dd56a563b121e3aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.004.png",
+      "local": "images/e3/e34d4bd5f4fd08d95ad80e50b13eaf9a12f579a4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.005.png",
+      "local": "images/36/36a6c19d86dcd4cdcc511f276af5511b5bbcfae8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.006.png",
+      "local": "images/8b/8b7e5f69c99b70d97e5a429b055fbc2c5ae79009.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.007.png",
+      "local": "images/46/46cc7cd7dbf92acffe51d7addb826c597e3d7f1e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.008.png",
+      "local": "images/cd/cd8936fe03b3fe8d3f8bb99326c8defe71a7fd6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.009.png",
+      "local": "images/9d/9d8a86409e0e0a8950e6481b6a28918b1253bdf5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/b0a1f6a4/SYS201712301357588123151326_DA/SYS201712301357588123151326_DA.010.png",
+      "local": "images/07/0731070459a3ce2fc09aed6fa6792cded4855a8e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_f7c34ce9cfa7a3585d9958e30b8749b8",
+  "textHash": "31bbc3723451fca2f0e9",
+  "crawledAt": "2026-12-12T09:02:41.304Z"
+}

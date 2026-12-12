@@ -1,0 +1,101 @@
+{
+  "id": "e23e9a0dc44b07205ececa05bd05882f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年四川省乐山市市中区中考适应性考试物理试卷（解析版）",
+  "year": "2013",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "一只标有“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”的小灯泡，接在如图所示的电路中，设电源电压和灯丝电阻均不变，求：<br>（1）小灯泡正常发光时的电阻是多少？<br>（2）当滑动变阻器连入电路中的电阻为$6\\,\\mathrm{\\Omega }$时，闭合开关后小灯泡恰能正常发光，求电源电压是多少？<br>（3）如果换一电源及额定电压为$8\\,\\mathrm{V}$的灯泡，当闭合开关S，滑动变阻器的滑片P滑到中点c时，灯泡正常发光，此时灯泡的电功率为P，当滑片P滑到b端时，灯泡的实际功率为P′，已知P：P′$=16$：9，求所换电源的电压？（设所换电源电压和灯丝电阻均不变 ）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由灯泡的铭牌可知额定电压和额定功率，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/0.png\">求出灯泡的电阻．<br>（2）先根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/1.png\">求出灯泡正常发光时的电流，再根据电阻的串联特点和欧姆定律求出电源的电压．<br><em>解答：</em>解：（1）灯泡的电阻：<br>$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/3.png\">$=12\\,\\mathrm{\\Omega }$；<br>（2）因此时灯泡正常发光，<br>所以电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/5.png\">$=0.5\\,\\mathrm{A}$，<br>电源的电压：<br>$U=I$（$R_{L}+R_{P}$）$=0.5\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$；<br>（3）当闭合开关S，滑动变阻器的滑片P滑到中点c时，等效电路图如图1所示；<br>当滑片P滑到b端时，等效电路图如图2所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/images6.png\"><br>∵P：P′$=16$：9，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/8.png\">，<br>解得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/10.png\">；<br>∵电源的电压不变，<br>∴I（$R_{L}+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/11.png\">$R_{AP}$）$=I$′（$R_{L}+R_{AP}$）<br>解得：$R_{L}=R_{AP}$，<br>由图1可得：<br>电源的电压$U=I$（$R_{L}+$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/12.png\">$R_{AP}$）$=I\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/13.png\">$R_{AP}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/14.png\">$U_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/15.png\">$\\times 8\\,\\mathrm{V}=12\\,\\mathrm{V}$．<br>答：（1）小灯泡正常发光时的电阻为$12\\,\\mathrm{\\Omega }$；<br>（2）电源电压为$9\\,\\mathrm{V}$；<br>（3）所换电源的电压为$12\\,\\mathrm{V}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是公式及其变形式的灵活运用；本题的难度在于换电源以后，能根据电功率关系和电源的电压不变得出电阻之间的关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一只标有“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”的小灯泡，接在如图所示的电路中，设电源电压和灯丝电阻均不变，求：\n（1）小灯泡正常发光时的电阻是多少？\n（2）当滑动变阻器连入电路中的电阻为$6\\,\\mathrm{\\Omega }$时，闭合开关后小灯泡恰能正常发光，求电源电压是多少？\n（3）如果换一电源及额定电压为$8\\,\\mathrm{V}$的灯泡，当闭合开关S，滑动变阻器的滑片P滑到中点c时，灯泡正常发光，此时灯泡的电功率为P，当滑片P滑到b端时，灯泡的实际功率为P′，已知P：P′$=16$：9，求所换电源的电压？（设所换电源电压和灯丝电阻均不变 ）\n[图]",
+  "answerText": "分析：（1）由灯泡的铭牌可知额定电压和额定功率，根据R=[图]求出灯泡的电阻．\n（2）先根据I=[图]求出灯泡正常发光时的电流，再根据电阻的串联特点和欧姆定律求出电源的电压．\n解答：解：（1）灯泡的电阻：\n$R_{L}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n（2）因此时灯泡正常发光，\n所以电路中的电流：\nI=[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n电源的电压：\n$U=I$（$R_{L}+R_{P}$）$=0.5\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$；\n（3）当闭合开关S，滑动变阻器的滑片P滑到中点c时，等效电路图如图1所示；\n当滑片P滑到b端时，等效电路图如图2所示．\n[图]\n∵P：P′$=16$：9，\n∴[图]$=$[图]$=$[图]，\n解得：[图]$=$[图]；\n∵电源的电压不变，\n∴I（$R_{L}+$[图]$R_{AP}$）$=I$′（$R_{L}+R_{AP}$）\n解得：$R_{L}=R_{AP}$，\n由图1可得：\n电源的电压$U=I$（$R_{L}+$[图]$R_{AP}$）$=I\\times$[图]$R_{AP}=$[图]$U_{L}=$[图]$\\times 8\\,\\mathrm{V}=12\\,\\mathrm{V}$．\n答：（1）小灯泡正常发光时的电阻为$12\\,\\mathrm{\\Omega }$；\n（2）电源电压为$9\\,\\mathrm{V}$；\n（3）所换电源的电压为$12\\,\\mathrm{V}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是公式及其变形式的灵活运用；本题的难度在于换电源以后，能根据电功率关系和电源的电压不变得出电阻之间的关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_ST/images0.png",
+      "local": "images/e4/e4cff7d56c3dfecf4c5c61aca7645e371f573067.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/0.png",
+      "local": "images/99/99d4d1eef337bb4a746eca9bd7dfa0d330c2088c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/1.png",
+      "local": "images/0d/0d1da14ff9fbfb95d2cd5937c5b4f9471e82d22b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/2.png",
+      "local": "images/08/08cdfd152df7146b60c26b91a0593427d3dee63e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/3.png",
+      "local": "images/a8/a8c42282547899e1efd5f3ebf888245e193dbd45.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/4.png",
+      "local": "images/e0/e0e3d83cf8d8e091b382d2b110e9455d1eb6f7c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/5.png",
+      "local": "images/ec/ec30234f11782e6b4e69fdefa7bd5808c6835742.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/images6.png",
+      "local": "images/79/79d60dd9e7fe77f4ce6d2fb98b28194f8d7fb2ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/6.png",
+      "local": "images/cf/cf2388cddf66228f20650ef6a3932a6c075a9db2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/7.png",
+      "local": "images/44/445efdf30d4332537c466af30cfcb5e57efcbd94.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/8.png",
+      "local": "images/02/02504883e7d3dc0d8314d0ad45eae21d471921a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/9.png",
+      "local": "images/8d/8d8980f608ea38c7bbb05e1535eaa960c14ee9fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/10.png",
+      "local": "images/59/595e58d843943a6e0255c41fdd240b28d2a44358.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/11.png",
+      "local": "images/5d/5dab7b50aa298703283387779fb4865b3d2e3eb7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/12.png",
+      "local": "images/d2/d20095d45da4e9d6acd21c0f628e0a3c4274703f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/13.png",
+      "local": "images/ec/ec2f79158aa25038baa38311ecdad71f9cb52fa2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/14.png",
+      "local": "images/15/150d63dfac18e2b563a1aca555928d2649d45ecb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153919448568649/SYS201310241539194485686025_DA/15.png",
+      "local": "images/1f/1fe54d718f239f5c669b20ef4e91ddb6e54f1a24.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e23e9a0dc44b07205ececa05bd05882f",
+  "textHash": "27e0a7d1d525d009b5e5",
+  "crawledAt": "2026-12-12T09:35:12.017Z"
+}

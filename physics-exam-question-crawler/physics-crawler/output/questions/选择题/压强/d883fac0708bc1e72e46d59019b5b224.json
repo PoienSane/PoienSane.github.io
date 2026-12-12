@@ -1,0 +1,54 @@
+{
+  "id": "d883fac0708bc1e72e46d59019b5b224",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69ed7a8ee5.png\">由同种材料做成的三个高度相同但底面积不同实心圆柱体A、B、C竖直放置在水平面上，如图所示，他们对水平面的压强大小关系是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$p_{A}$＞$p_{B}$＞$p_{C}$"
+    },
+    {
+      "label": "B",
+      "html": "$p_{A}$＜$p_{B}$＜$p_{C}$"
+    },
+    {
+      "label": "C",
+      "html": "$p_{A}=p_{B}=p_{C}$"
+    },
+    {
+      "label": "D",
+      "html": "无法判断"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：压强是单位面积上受到的压力，公式是p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">．从公式可以看出，压强大小与两个因素有关：①压力大小，②受力面积大小．压力相同时，受力面积小的压强大；受力面积相同时，压力大的压强大．<br>而该题中，要判断他们对水平面的压强大小关系，我们不能直接用公式p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">去分析了．理由是这三个实心圆柱体的压力和受力面积都不相同，无法直接得出它们的压强大小关系．<br>所以我们就需要对公式p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">进行变形．因为这三个圆柱体都竖直放在水平面上，所以它们对地面的压力F等于它们的重力G，而重力$G=mg$，质量$m=\\rho v$，体积$V=Sh$，这样我们就得出了$F=\\rho shg$，然后我们将$F=\\rho shg$代入p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">，这样就可以把S从公式中消除，公式就变为：$p=\\rho gh$，最后用这个公式就可以分析出压强大小了．<br>解答：圆柱体的体积：$V=sh$，<br>圆柱体的质量：$m=\\rho V=\\rho sh$，<br>圆柱体对地面的压力：$F=G=mg=\\rho shg$，<br>圆柱体对地面的压强：p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=\\rho gh$<br>因为这三个圆柱体的材料相同，即密度相同，高度也相同，所以它们对地面的压强大小是相等的．<br>故选 C<br>点评：p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">是计算压强的普适公式，对于形状规则的固体来说，也可以用$p=\\rho gh$来计算固体压强，",
+  "answerIsImage": false,
+  "stemText": "[图]由同种材料做成的三个高度相同但底面积不同实心圆柱体A、B、C竖直放置在水平面上，如图所示，他们对水平面的压强大小关系是",
+  "answerText": "C 分析：压强是单位面积上受到的压力，公式是p=[图]．从公式可以看出，压强大小与两个因素有关：①压力大小，②受力面积大小．压力相同时，受力面积小的压强大；受力面积相同时，压力大的压强大．\n而该题中，要判断他们对水平面的压强大小关系，我们不能直接用公式p=[图]去分析了．理由是这三个实心圆柱体的压力和受力面积都不相同，无法直接得出它们的压强大小关系．\n所以我们就需要对公式p=[图]进行变形．因为这三个圆柱体都竖直放在水平面上，所以它们对地面的压力F等于它们的重力G，而重力$G=mg$，质量$m=\\rho v$，体积$V=Sh$，这样我们就得出了$F=\\rho shg$，然后我们将$F=\\rho shg$代入p=[图]，这样就可以把S从公式中消除，公式就变为：$p=\\rho gh$，最后用这个公式就可以分析出压强大小了．\n解答：圆柱体的体积：$V=sh$，\n圆柱体的质量：$m=\\rho V=\\rho sh$，\n圆柱体对地面的压力：$F=G=mg=\\rho shg$，\n圆柱体对地面的压强：p=[图]$=\\rho gh$\n因为这三个圆柱体的材料相同，即密度相同，高度也相同，所以它们对地面的压强大小是相等的．\n故选 C\n点评：p=[图]是计算压强的普适公式，对于形状规则的固体来说，也可以用$p=\\rho gh$来计算固体压强，",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69ed7a8ee5.png",
+      "local": "images/58/58d06e6259f9759d29f5aa701c269f17e2641390.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d883fac0708bc1e72e46d59019b5b224",
+  "textHash": "5da4b2d8682a63eb6e93",
+  "crawledAt": "2026-12-12T10:01:10.979Z"
+}

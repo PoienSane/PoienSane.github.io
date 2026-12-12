@@ -1,0 +1,33 @@
+{
+  "id": "0ab34fbf0faa380964b54c1ac918a213",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201602/48/063247b6.png\">小龙根据简单机械知识设计一个较复杂的杠杆和滑轮组成的风动组件系统，如图所示，每个横杆都是水平的，杆$\\mathrm{B_{1}}$和定滑轮$\\mathrm{C_{2}}$和$\\mathrm{C_{4}}$悬挂在天花板上，$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$是由密度不同材料组成的风动球，测力计与地面相连接，忽略所有杠杆、滑轮、细绳质量及绳和滑轮之间的摩擦．（$g=10\\,\\mathrm{N/kg}$）<br>①若弹簧测力计的示数为$10\\,\\mathrm{N}$．那么物块E和两个钩码D的质量分别是多少kg？<br>②若横杠杆$\\mathrm{B_{1}}$、$\\mathrm{B_{2}}$和$\\mathrm{B_{3}}$从悬线到右端的距离是悬线到左端的3倍，则$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$的质量分别是多少？",
+  "options": [],
+  "answer": "<b>分析</b> 利用杠杆平衡条件和物体处于平衡时合力为零即可分别解答．</p><p><b>解答</b> 解：①若弹簧测力计的示数为$10\\,\\mathrm{N}$．滑轮$\\mathrm{C_{2}}$、$\\mathrm{C_{4}}$是定滑轮，则通过滑轮的绳子的拉力为$F=10\\,\\mathrm{N}$，<br>对于滑轮$\\mathrm{C_{3}}$，根据力的平衡可知：E的重力为$G_{E}=2\\,\\mathrm{F}=2\\times 10\\,\\mathrm{N}=20\\,\\mathrm{N}$；则质量为$m_{E}=\\frac{{G}_{E}}{g}=\\frac{20N}{10N/kg}=2\\,\\mathrm{kg}$；<br>对于滑轮$\\mathrm{C_{1}}$，根据力的平衡可知：两个钩码D的重力为$G_{D}=2\\,\\mathrm{F}=2\\times 10\\,\\mathrm{N}=20\\,\\mathrm{N}$；则质量为$m_{D}=\\frac{{G}_{D}}{g}=\\frac{20N}{10N/kg}=2\\,\\mathrm{kg}$；<br>②对于横杠杆$\\mathrm{B_{3}}$，根据杠杆平衡条件得：$G_{A3}\\,\\mathrm{L}_{\\text{左}}=FL_{\\text{右}}$，则$G_{A3}=\\frac{F{L}_{\\text{右}}}{{L}_{\\text{左}}}=\\frac{10N×3}{1}=30\\,\\mathrm{N}$，质量$m_{A3}=\\frac{{G}_{A3}}{g}=\\frac{30N}{10N/kg}=3\\,\\mathrm{kg}$；<br>对于横杠杆$\\mathrm{B_{2}}$，右端受到的拉力为$F_{2}=G_{A3}+F=30\\,\\mathrm{N}+10\\,\\mathrm{N}=40\\,\\mathrm{N}$，<br>根据杠杆平衡条件得：$G_{A2}\\,\\mathrm{L}_{\\text{左}}=F_{2}\\,\\mathrm{L}_{\\text{右}}$，则$G_{A2}=\\frac{{F}_{2}{L}_{\\text{右}}}{{L}_{\\text{左}}}=\\frac{40N×3}{1}=120\\,\\mathrm{N}$，质量$m_{A2}=\\frac{{G}_{A2}}{g}=\\frac{120N}{10N/kg}=12\\,\\mathrm{kg}$；<br>对于横杠杆$\\mathrm{B_{1}}$，右端受到的拉力为$F_{1}=G_{A2}+F_{2}=120\\,\\mathrm{N}+40\\,\\mathrm{N}=160\\,\\mathrm{N}$，<br>根据杠杆平衡条件得：$G_{A1}\\,\\mathrm{L}_{\\text{左}}=F_{1}\\,\\mathrm{L}_{\\text{右}}$，则$G_{A1}=\\frac{{F}_{1}{L}_{\\text{右}}}{{L}_{\\text{左}}}=\\frac{160N×3}{1}=480\\,\\mathrm{N}$，质量$m_{A1}=\\frac{{G}_{A1}}{g}=\\frac{480N}{10N/kg}=48\\,\\mathrm{kg}$．<br>答：①物块E和两个钩码D的质量都是$2\\,\\mathrm{kg}$；<br>②$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$的质量分别是$48\\,\\mathrm{kg}$、$12\\,\\mathrm{kg}$、$3\\,\\mathrm{kg}$．</p><p><b>点评</b> 本题考查学生对不同机械特点的熟悉情况，力争会用、巧用杠杆平衡条件和平衡力的合力为零的特点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．[图]小龙根据简单机械知识设计一个较复杂的杠杆和滑轮组成的风动组件系统，如图所示，每个横杆都是水平的，杆$\\mathrm{B_{1}}$和定滑轮$\\mathrm{C_{2}}$和$\\mathrm{C_{4}}$悬挂在天花板上，$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$是由密度不同材料组成的风动球，测力计与地面相连接，忽略所有杠杆、滑轮、细绳质量及绳和滑轮之间的摩擦．（$g=10\\,\\mathrm{N/kg}$）\n①若弹簧测力计的示数为$10\\,\\mathrm{N}$．那么物块E和两个钩码D的质量分别是多少kg？\n②若横杠杆$\\mathrm{B_{1}}$、$\\mathrm{B_{2}}$和$\\mathrm{B_{3}}$从悬线到右端的距离是悬线到左端的3倍，则$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$的质量分别是多少？",
+  "answerText": "分析 利用杠杆平衡条件和物体处于平衡时合力为零即可分别解答．\n解答 解：①若弹簧测力计的示数为$10\\,\\mathrm{N}$．滑轮$\\mathrm{C_{2}}$、$\\mathrm{C_{4}}$是定滑轮，则通过滑轮的绳子的拉力为$F=10\\,\\mathrm{N}$，\n对于滑轮$\\mathrm{C_{3}}$，根据力的平衡可知：E的重力为$G_{E}=2\\,\\mathrm{F}=2\\times 10\\,\\mathrm{N}=20\\,\\mathrm{N}$；则质量为$m_{E}=\\frac{{G}_{E}}{g}=\\frac{20N}{10N/kg}=2\\,\\mathrm{kg}$；\n对于滑轮$\\mathrm{C_{1}}$，根据力的平衡可知：两个钩码D的重力为$G_{D}=2\\,\\mathrm{F}=2\\times 10\\,\\mathrm{N}=20\\,\\mathrm{N}$；则质量为$m_{D}=\\frac{{G}_{D}}{g}=\\frac{20N}{10N/kg}=2\\,\\mathrm{kg}$；\n②对于横杠杆$\\mathrm{B_{3}}$，根据杠杆平衡条件得：$G_{A3}\\,\\mathrm{L}_{\\text{左}}=FL_{\\text{右}}$，则$G_{A3}=\\frac{F{L}_{\\text{右}}}{{L}_{\\text{左}}}=\\frac{10N×3}{1}=30\\,\\mathrm{N}$，质量$m_{A3}=\\frac{{G}_{A3}}{g}=\\frac{30N}{10N/kg}=3\\,\\mathrm{kg}$；\n对于横杠杆$\\mathrm{B_{2}}$，右端受到的拉力为$F_{2}=G_{A3}+F=30\\,\\mathrm{N}+10\\,\\mathrm{N}=40\\,\\mathrm{N}$，\n根据杠杆平衡条件得：$G_{A2}\\,\\mathrm{L}_{\\text{左}}=F_{2}\\,\\mathrm{L}_{\\text{右}}$，则$G_{A2}=\\frac{{F}_{2}{L}_{\\text{右}}}{{L}_{\\text{左}}}=\\frac{40N×3}{1}=120\\,\\mathrm{N}$，质量$m_{A2}=\\frac{{G}_{A2}}{g}=\\frac{120N}{10N/kg}=12\\,\\mathrm{kg}$；\n对于横杠杆$\\mathrm{B_{1}}$，右端受到的拉力为$F_{1}=G_{A2}+F_{2}=120\\,\\mathrm{N}+40\\,\\mathrm{N}=160\\,\\mathrm{N}$，\n根据杠杆平衡条件得：$G_{A1}\\,\\mathrm{L}_{\\text{左}}=F_{1}\\,\\mathrm{L}_{\\text{右}}$，则$G_{A1}=\\frac{{F}_{1}{L}_{\\text{右}}}{{L}_{\\text{左}}}=\\frac{160N×3}{1}=480\\,\\mathrm{N}$，质量$m_{A1}=\\frac{{G}_{A1}}{g}=\\frac{480N}{10N/kg}=48\\,\\mathrm{kg}$．\n答：①物块E和两个钩码D的质量都是$2\\,\\mathrm{kg}$；\n②$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$的质量分别是$48\\,\\mathrm{kg}$、$12\\,\\mathrm{kg}$、$3\\,\\mathrm{kg}$．\n点评 本题考查学生对不同机械特点的熟悉情况，力争会用、巧用杠杆平衡条件和平衡力的合力为零的特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201602/48/063247b6.png",
+      "local": "images/5c/5c9762d75406f223f2ed2b36c557adbf9e19dc19.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 77,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0ab34fbf0faa380964b54c1ac918a213",
+  "textHash": "0c47e59f29f1ddaf27c9",
+  "crawledAt": "2026-12-12T08:43:19.618Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c06033f9d7b57e03db0023963777e218",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "17．如图所示电阻的连接，若从A点流入的电流为2安．则：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/22/384074fe.png\"><br>（1）A、B两点间的总电阻为4欧．<br>（2）图中阻值为2欧的那个电阻流过的电流为0.25安．",
+  "options": [],
+  "answer": "<b>分析</b> 利用等效替代法对电路图进行分割，在利用电阻的串联特点和并联特点，从电路图的右侧向左逐一分析，找出电路连接的规律，电流的分配特点求出图中阻值为$2\\,\\mathrm{\\Omega }$的那个电阻的电流．</p><p><b>解答</b> <img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201112/51/1ab1102f.png\">解：（1）如图，从图1中红色虚线断开电路，右边的部分分离出来得到图2，<br>则CD两点间的等效电阻为：两个$1\\,\\mathrm{\\Omega }$和$2\\,\\mathrm{\\Omega }$串联后的电阻为$4\\,\\mathrm{\\Omega }$，再与$4\\,\\mathrm{\\Omega }$的电阻并联，得到的电阻为$2\\,\\mathrm{\\Omega }$，<br>这个等效电阻接回断点，将构成与图1红色虚线右部分完全同样的支路，<br>故A、B两点间的总电阻为$4\\,\\mathrm{\\Omega }$；<br>（2）对于图2，两条支路的电阻值都是$4\\,\\mathrm{\\Omega }$，若有一电流I从C点流入，则两条支路各分得$\\frac{1}{2}$I的电流，<br>所以，电流若从A流入，则经过图1中的E、F、G三点都会平分一次电流，经过了3点，则平分了3次，<br>A点流入$2\\,\\mathrm{A}$电流，到E点平分出$\\frac{2}{2}A=1\\,\\mathrm{A}$电流，<br>到F点平分出$\\frac{1}{2}A=0.5\\,\\mathrm{A}$电流，<br>到G点平分出$\\frac{0.5}{2}A=0.25\\,\\mathrm{A}$电流，<br>即流经阻值为2欧姆的电阻只有$0.25\\,\\mathrm{A}$电流．<br>故答案为：（1）4；（2）0.25．</p><p><b>点评</b> 本题考查了电阻和电流的计算，关键是弄清电路中各电阻的连接情况，难点是利用等效替代法对电路分流特点的分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "17．如图所示电阻的连接，若从A点流入的电流为2安．则：\n[图]\n（1）A、B两点间的总电阻为4欧．\n（2）图中阻值为2欧的那个电阻流过的电流为0.25安．",
+  "answerText": "分析 利用等效替代法对电路图进行分割，在利用电阻的串联特点和并联特点，从电路图的右侧向左逐一分析，找出电路连接的规律，电流的分配特点求出图中阻值为$2\\,\\mathrm{\\Omega }$的那个电阻的电流．\n解答 [图]解：（1）如图，从图1中红色虚线断开电路，右边的部分分离出来得到图2，\n则CD两点间的等效电阻为：两个$1\\,\\mathrm{\\Omega }$和$2\\,\\mathrm{\\Omega }$串联后的电阻为$4\\,\\mathrm{\\Omega }$，再与$4\\,\\mathrm{\\Omega }$的电阻并联，得到的电阻为$2\\,\\mathrm{\\Omega }$，\n这个等效电阻接回断点，将构成与图1红色虚线右部分完全同样的支路，\n故A、B两点间的总电阻为$4\\,\\mathrm{\\Omega }$；\n（2）对于图2，两条支路的电阻值都是$4\\,\\mathrm{\\Omega }$，若有一电流I从C点流入，则两条支路各分得$\\frac{1}{2}$I的电流，\n所以，电流若从A流入，则经过图1中的E、F、G三点都会平分一次电流，经过了3点，则平分了3次，\nA点流入$2\\,\\mathrm{A}$电流，到E点平分出$\\frac{2}{2}A=1\\,\\mathrm{A}$电流，\n到F点平分出$\\frac{1}{2}A=0.5\\,\\mathrm{A}$电流，\n到G点平分出$\\frac{0.5}{2}A=0.25\\,\\mathrm{A}$电流，\n即流经阻值为2欧姆的电阻只有$0.25\\,\\mathrm{A}$电流．\n故答案为：（1）4；（2）0.25．\n点评 本题考查了电阻和电流的计算，关键是弄清电路中各电阻的连接情况，难点是利用等效替代法对电路分流特点的分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/22/384074fe.png",
+      "local": "images/3e/3ef45c619e396c41f73bc760d0453e9b9fc7845e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201112/51/1ab1102f.png",
+      "local": "images/eb/ebe0654e6a377e636424920d700e016b1eeaedb7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c06033f9d7b57e03db0023963777e218",
+  "textHash": "8359678abe8a98ce189c",
+  "crawledAt": "2026-12-12T09:34:57.145Z"
+}

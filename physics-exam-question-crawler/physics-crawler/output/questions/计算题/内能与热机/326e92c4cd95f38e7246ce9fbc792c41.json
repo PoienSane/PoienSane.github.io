@@ -1,0 +1,37 @@
+{
+  "id": "326e92c4cd95f38e7246ce9fbc792c41",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2006年江苏省南通市中考物理试卷（解析版）",
+  "year": "2006",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小明家最近安装了一台太阳能热水器，容积为$80\\,\\mathrm{L}$装满水．<br>（1）热水器中水的质量是多少？<br>（2）水温升高$50^\\circ\\mathrm{C}$需吸收多少热量？产生这些热量需完全燃烧多少煤气？<br>[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，$q_{\\text{煤气}}=4.2\\times 10^{7}\\,\\mathrm{J/kg}$]",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由题意知水的体积，利用密度公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044241731296/SYS201310231104424173129026_DA/0.png\">计算质量；",
+  "analysis": "（2）已知水的质量、比热容、温度的变化量求热量，利用热量公式$Q=cm\\Delta t$计算热量．<br>然后根据吸热等于放热，利用热量公式$Q=qm$计算出煤气的质量．<br><em>解答：</em>解：（1）水的质量$m=\\rho v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 80\\times 10^{-3}\\,\\mathrm{m^{3}}=80\\,\\mathrm{kg}$；<br>（2）水吸收的热量$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 80\\,\\mathrm{kg}\\times 50^\\circ\\mathrm{C}=1.68\\times 10^{7}\\,\\mathrm{J}$；<br>需要完全燃烧的煤气<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044241731296/SYS201310231104424173129026_DA/1.png\">．<br>答：（1）热水器中水的质量是$80\\,\\mathrm{kg}$；<br>（2）水温升高$50^\\circ\\mathrm{C}$需吸收$1.68\\times 10^{7}\\,\\mathrm{J}$热量，产生这些热量需完全燃烧$0.4\\,\\mathrm{kg}$的煤气．<br><em>点评：</em>本题考查了密度公式和热量公式的运用和计算能力，计算过程要注意单位换算，$80\\,\\mathrm{L}=80\\times 10^{-3}\\,\\mathrm{m^{3}}$．",
+  "answerIsImage": false,
+  "stemText": "小明家最近安装了一台太阳能热水器，容积为$80\\,\\mathrm{L}$装满水．\n（1）热水器中水的质量是多少？\n（2）水温升高$50^\\circ\\mathrm{C}$需吸收多少热量？产生这些热量需完全燃烧多少煤气？\n[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，$q_{\\text{煤气}}=4.2\\times 10^{7}\\,\\mathrm{J/kg}$]",
+  "answerText": "分析：（1）由题意知水的体积，利用密度公式[图]计算质量； （2）已知水的质量、比热容、温度的变化量求热量，利用热量公式$Q=cm\\Delta t$计算热量．\n然后根据吸热等于放热，利用热量公式$Q=qm$计算出煤气的质量．\n解答：解：（1）水的质量$m=\\rho v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 80\\times 10^{-3}\\,\\mathrm{m^{3}}=80\\,\\mathrm{kg}$；\n（2）水吸收的热量$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 80\\,\\mathrm{kg}\\times 50^\\circ\\mathrm{C}=1.68\\times 10^{7}\\,\\mathrm{J}$；\n需要完全燃烧的煤气[图]．\n答：（1）热水器中水的质量是$80\\,\\mathrm{kg}$；\n（2）水温升高$50^\\circ\\mathrm{C}$需吸收$1.68\\times 10^{7}\\,\\mathrm{J}$热量，产生这些热量需完全燃烧$0.4\\,\\mathrm{kg}$的煤气．\n点评：本题考查了密度公式和热量公式的运用和计算能力，计算过程要注意单位换算，$80\\,\\mathrm{L}=80\\times 10^{-3}\\,\\mathrm{m^{3}}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044241731296/SYS201310231104424173129026_DA/0.png",
+      "local": "images/c3/c3df3a28959fbc432551e13fddcafb443d821750.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311044241731296/SYS201310231104424173129026_DA/1.png",
+      "local": "images/97/9789ec424102c41f7151b5eb705276f46ee49f36.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_326e92c4cd95f38e7246ce9fbc792c41",
+  "textHash": "05db5d48ba28c26acaf0",
+  "crawledAt": "2026-12-11T14:06:29.759Z"
+}

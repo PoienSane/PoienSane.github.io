@@ -1,0 +1,58 @@
+{
+  "id": "b70f8105ae58a0dd864e88972bae4159",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bff452c09.png\">如图是研究杠杆平衡条件的实验装置，要想使杠杆平衡，A处钩码应挂</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "1个"
+    },
+    {
+      "label": "B",
+      "html": "2个"
+    },
+    {
+      "label": "C",
+      "html": "3个"
+    },
+    {
+      "label": "D",
+      "html": "6个"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：从图中可知，左边有两个钩码，挂在离支点第三个格的位置，右边A点在离支点第二个格的位置，根据杠杆的平衡条件可知A处钩码应挂的个数．<br>解答：左边两个钩码，我们可以认为动力是$2\\,\\mathrm{N}$，动力臂为$3\\,\\mathrm{cm}$，右边阻力臂为$2\\,\\mathrm{cm}$，根据公式$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$可得：<br>$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/264200.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/462570.png\">$=3\\,\\mathrm{N}$，<br>所以应该挂3个．<br>故选C．<br>点评：本题考查杠杆平衡条件的应用，关键是判断动力臂、动力和阻力臂的大小．",
+  "answerIsImage": false,
+  "stemText": "[图]如图是研究杠杆平衡条件的实验装置，要想使杠杆平衡，A处钩码应挂",
+  "answerText": "C 分析：从图中可知，左边有两个钩码，挂在离支点第三个格的位置，右边A点在离支点第二个格的位置，根据杠杆的平衡条件可知A处钩码应挂的个数．\n解答：左边两个钩码，我们可以认为动力是$2\\,\\mathrm{N}$，动力臂为$3\\,\\mathrm{cm}$，右边阻力臂为$2\\,\\mathrm{cm}$，根据公式$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$可得：\n$F_{2}=$[图]$=$[图]$=3\\,\\mathrm{N}$，\n所以应该挂3个．\n故选C．\n点评：本题考查杠杆平衡条件的应用，关键是判断动力臂、动力和阻力臂的大小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bff452c09.png",
+      "local": "images/1d/1d18a09f6037d4ee97eee128dcdbe1e301ac7a84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/264200.png",
+      "local": "images/47/47a83f7988eea7e0ae17f15f33f050da32eee6d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/462570.png",
+      "local": "images/b1/b14459237df522d35349456ebe3b2d4ae3fccdb1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b70f8105ae58a0dd864e88972bae4159",
+  "textHash": "4ee049aca4ad2166c66c",
+  "crawledAt": "2026-12-12T09:38:11.136Z"
+}

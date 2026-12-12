@@ -1,0 +1,57 @@
+{
+  "id": "1295a83e8edb402c0fcd3405445df57f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲中标有“$2.7\\,\\mathrm{V}$”字样小灯泡的电流电压关系如图乙所示。定值电阻$R1=10\\,\\mathrm{\\Omega }$．R2由三段材料不同、横截面积相同的均匀直导体EF、FG、GH连接而成（总长度为$35\\,\\mathrm{cm}$），其中一段是铜导体，其电阻可忽略不计，另两段导体的阻值与自身长度成正比，P是与R2接触良好并能移动的滑动触头。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_ST/SYS201905270842219626416049_ST.001.png\" width=\"432\" height=\"108\"></p><p>（1）小灯泡正常发光时电阻多大？</p><p>（2）若只闭合S、S1时，电流表示数I与P向左移动距离x之间的关系如图丙所示。①当$x=20\\,\\mathrm{cm}$时，电路消耗的电功率多大？②导体GH间电阻多大？</p><p>（3）若只闭合S与S2，为确保灯丝不被烧坏，滑片P向左移动距离x的变化范围？</p>",
+  "options": [],
+  "answer": "（1）$9\\,\\mathrm{\\Omega }$；（2）①$2.4\\,\\mathrm{W}$；②$15\\,\\mathrm{\\Omega }$；（3）$x\\leq 9\\,\\mathrm{cm}$。",
+  "analysis": "【解析】</p><p>（1）由图乙知当灯泡两端的电压为$2.7\\,\\mathrm{V}$时的电流，根据R＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.001.png\" width=\"10\" height=\"33\" class=\"math-img\">算出灯泡的电阻；</p><p>（2）只闭合S、S1时R1与R2串联，当滑动变阻器接入电路的电阻为零时，电路中电流最大．根据图象读出电路中最大电流．根据欧姆定律求出电源的电压．当滑动变阻器接入电路的电阻最大时，电路中电流最小．根据图象读出电路中最小电流．根据欧姆定律求出变阻器的最大阻值．由图象可知滑片P从H端移到E端时出现拐点，据此确定GH、FG、EF的长度．滑片位于铜导线段时电流不变，据此确定铜导线的长度．根据图象得出滑片P位于F点时电路中的电流，根据欧姆定律求总电阻，根据电阻串联的特点求解总电阻和EF段电阻、GH导体的电阻．</p><p>（3）只闭合S、S1时灯泡与R2串联，当灯正常发光时灯两端电压为$2.7\\,\\mathrm{V}$，根据串联电路电流的规律算出滑动变阻器的电压，根据欧姆定律算出和动能正确的电阻，根据REF＝$5\\,\\mathrm{\\Omega }$，RGH＝$15\\,\\mathrm{\\Omega }$，算出GH段接入电路电阻和未接入电路部分电阻，由图象可知GH部分每$1\\,\\mathrm{cm}$长的电阻，算出x的变化范围．</p><p>(1)由图乙知当灯泡两端的电压为$2.7\\,\\mathrm{V}$时的电流为$0.3\\,\\mathrm{A}$，灯泡的电阻为：R＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.002.png\" width=\"53\" height=\"33\" class=\"math-img\">＝$9\\,\\mathrm{\\Omega }$；</p><p>(2)只闭合S、S1时R1与R2串联，由图丙可知当滑片在E处时电流最大为I＝$0.6\\,\\mathrm{A}$，所以电源电压U＝IR＝$0.6\\times 10\\,\\mathrm{\\Omega }$＝$6\\,\\mathrm{V}$；①如图丙所示：当x＝$20\\,\\mathrm{cm}$处时，I＝$0.4\\,\\mathrm{A}$，电路消耗的电功率：P＝UI＝$2.4\\,\\mathrm{W}$ ②由图象可知当滑片在H点时的电流为$0.2\\,\\mathrm{A}$；R1两端的电压为：U1＝IR1＝$0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }$＝$2\\,\\mathrm{V}$,滑片在H点时的电阻为：RH＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.003.png\" width=\"78\" height=\"38\" class=\"math-img\">＝$20\\,\\mathrm{\\Omega }$；滑片P从H端移到E端时出现拐点，由图象可知：GH＝$15\\,\\mathrm{cm}$，FG＝$25\\,\\mathrm{cm}15\\,\\mathrm{cm}$＝$10\\,\\mathrm{cm}$，EF＝$35\\,\\mathrm{cm}25\\,\\mathrm{cm}$＝$10\\,\\mathrm{cm}$，中间一段电流无变化，故FG是铜导线.由图象可知,当滑片P位于F点时,电路中电流I＝$0.4\\,\\mathrm{A}$,则总电阻为R′总＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.004.png\" width=\"53\" height=\"33\" class=\"math-img\">＝$15\\,\\mathrm{\\Omega }$,则EF段电阻为REF＝R′总R1＝$15\\,\\mathrm{\\Omega }10\\,\\mathrm{\\Omega }$＝5Ω,EF导体每$1\\,\\mathrm{cm}$的电阻为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.005.png\" width=\"18\" height=\"33\" class=\"math-img\">＝0.5,GH导体的电阻RGH＝REHREF＝$20\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$15\\,\\mathrm{\\Omega }$；</p><p>(3)只闭合S、S1时灯泡与R2串联，当灯正常发光时灯两端电压为$2.7\\,\\mathrm{V}$，所以滑动变阻器U2＝UUL＝$6\\,\\mathrm{V}2.7\\,\\mathrm{V}$＝$3.3\\,\\mathrm{V}$，滑动变阻器的电阻为：R2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.006.png\" width=\"58\" height=\"35\" class=\"math-img\">＝$11\\,\\mathrm{\\Omega }$；而REF＝5Ω,RGH＝$15\\,\\mathrm{\\Omega }$,所以GH段接入电路电阻为$11\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$6\\,\\mathrm{\\Omega }$,未接入电路部分电阻为$9\\,\\mathrm{\\Omega }$,由GH＝$15\\,\\mathrm{cm}$、RGH＝$15\\,\\mathrm{\\Omega }$知，GH部分每$1\\,\\mathrm{cm}$长电阻为$1\\,\\mathrm{\\Omega }$，故$x9\\,\\mathrm{cm}$.</p><p>答：(1)小灯泡正常发光时电阻$9\\,\\mathrm{\\Omega }$；</p><p>(2)①当x＝$20\\,\\mathrm{cm}$时，电路消耗的电功率$2.4\\,\\mathrm{W}$；②导体GH间电阻$15\\,\\mathrm{\\Omega }$</p><p>(3)若只闭合S与S2，为确保灯丝不被烧坏，滑片P向左移动距离x的变化范围是$x9\\,\\mathrm{cm}$.</p>",
+  "answerIsImage": false,
+  "stemText": "图甲中标有“$2.7\\,\\mathrm{V}$”字样小灯泡的电流电压关系如图乙所示。定值电阻$R1=10\\,\\mathrm{\\Omega }$．R2由三段材料不同、横截面积相同的均匀直导体EF、FG、GH连接而成（总长度为$35\\,\\mathrm{cm}$），其中一段是铜导体，其电阻可忽略不计，另两段导体的阻值与自身长度成正比，P是与R2接触良好并能移动的滑动触头。\n[图]\n（1）小灯泡正常发光时电阻多大？\n（2）若只闭合S、S1时，电流表示数I与P向左移动距离x之间的关系如图丙所示。①当$x=20\\,\\mathrm{cm}$时，电路消耗的电功率多大？②导体GH间电阻多大？\n（3）若只闭合S与S2，为确保灯丝不被烧坏，滑片P向左移动距离x的变化范围？",
+  "answerText": "（1）$9\\,\\mathrm{\\Omega }$；（2）①$2.4\\,\\mathrm{W}$；②$15\\,\\mathrm{\\Omega }$；（3）$x\\leq 9\\,\\mathrm{cm}$。 【解析】\n（1）由图乙知当灯泡两端的电压为$2.7\\,\\mathrm{V}$时的电流，根据R＝[图]算出灯泡的电阻；\n（2）只闭合S、S1时R1与R2串联，当滑动变阻器接入电路的电阻为零时，电路中电流最大．根据图象读出电路中最大电流．根据欧姆定律求出电源的电压．当滑动变阻器接入电路的电阻最大时，电路中电流最小．根据图象读出电路中最小电流．根据欧姆定律求出变阻器的最大阻值．由图象可知滑片P从H端移到E端时出现拐点，据此确定GH、FG、EF的长度．滑片位于铜导线段时电流不变，据此确定铜导线的长度．根据图象得出滑片P位于F点时电路中的电流，根据欧姆定律求总电阻，根据电阻串联的特点求解总电阻和EF段电阻、GH导体的电阻．\n（3）只闭合S、S1时灯泡与R2串联，当灯正常发光时灯两端电压为$2.7\\,\\mathrm{V}$，根据串联电路电流的规律算出滑动变阻器的电压，根据欧姆定律算出和动能正确的电阻，根据REF＝$5\\,\\mathrm{\\Omega }$，RGH＝$15\\,\\mathrm{\\Omega }$，算出GH段接入电路电阻和未接入电路部分电阻，由图象可知GH部分每$1\\,\\mathrm{cm}$长的电阻，算出x的变化范围．\n(1)由图乙知当灯泡两端的电压为$2.7\\,\\mathrm{V}$时的电流为$0.3\\,\\mathrm{A}$，灯泡的电阻为：R＝[图]＝$9\\,\\mathrm{\\Omega }$；\n(2)只闭合S、S1时R1与R2串联，由图丙可知当滑片在E处时电流最大为I＝$0.6\\,\\mathrm{A}$，所以电源电压U＝IR＝$0.6\\times 10\\,\\mathrm{\\Omega }$＝$6\\,\\mathrm{V}$；①如图丙所示：当x＝$20\\,\\mathrm{cm}$处时，I＝$0.4\\,\\mathrm{A}$，电路消耗的电功率：P＝UI＝$2.4\\,\\mathrm{W}$ ②由图象可知当滑片在H点时的电流为$0.2\\,\\mathrm{A}$；R1两端的电压为：U1＝IR1＝$0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }$＝$2\\,\\mathrm{V}$,滑片在H点时的电阻为：RH＝[图]＝$20\\,\\mathrm{\\Omega }$；滑片P从H端移到E端时出现拐点，由图象可知：GH＝$15\\,\\mathrm{cm}$，FG＝$25\\,\\mathrm{cm}15\\,\\mathrm{cm}$＝$10\\,\\mathrm{cm}$，EF＝$35\\,\\mathrm{cm}25\\,\\mathrm{cm}$＝$10\\,\\mathrm{cm}$，中间一段电流无变化，故FG是铜导线.由图象可知,当滑片P位于F点时,电路中电流I＝$0.4\\,\\mathrm{A}$,则总电阻为R′总＝[图]＝$15\\,\\mathrm{\\Omega }$,则EF段电阻为REF＝R′总R1＝$15\\,\\mathrm{\\Omega }10\\,\\mathrm{\\Omega }$＝5Ω,EF导体每$1\\,\\mathrm{cm}$的电阻为[图]＝0.5,GH导体的电阻RGH＝REHREF＝$20\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$15\\,\\mathrm{\\Omega }$；\n(3)只闭合S、S1时灯泡与R2串联，当灯正常发光时灯两端电压为$2.7\\,\\mathrm{V}$，所以滑动变阻器U2＝UUL＝$6\\,\\mathrm{V}2.7\\,\\mathrm{V}$＝$3.3\\,\\mathrm{V}$，滑动变阻器的电阻为：R2＝[图]＝$11\\,\\mathrm{\\Omega }$；而REF＝5Ω,RGH＝$15\\,\\mathrm{\\Omega }$,所以GH段接入电路电阻为$11\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$6\\,\\mathrm{\\Omega }$,未接入电路部分电阻为$9\\,\\mathrm{\\Omega }$,由GH＝$15\\,\\mathrm{cm}$、RGH＝$15\\,\\mathrm{\\Omega }$知，GH部分每$1\\,\\mathrm{cm}$长电阻为$1\\,\\mathrm{\\Omega }$，故$x9\\,\\mathrm{cm}$.\n答：(1)小灯泡正常发光时电阻$9\\,\\mathrm{\\Omega }$；\n(2)①当x＝$20\\,\\mathrm{cm}$时，电路消耗的电功率$2.4\\,\\mathrm{W}$；②导体GH间电阻$15\\,\\mathrm{\\Omega }$\n(3)若只闭合S与S2，为确保灯丝不被烧坏，滑片P向左移动距离x的变化范围是$x9\\,\\mathrm{cm}$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_ST/SYS201905270842219626416049_ST.001.png",
+      "local": "images/fc/fc4cb4fb29ee843aedb60c0aa5733044f9e9bb9f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.001.png",
+      "local": "images/3f/3f5abbac933a661509a94897c55cb9bd0100be42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.002.png",
+      "local": "images/3e/3e2e0e68ae2b8a4784f4a506608fbbe0325237c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.003.png",
+      "local": "images/34/34d48894ea8b4894f7c03b166f4faead7dc0a8fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.004.png",
+      "local": "images/b4/b4ecbe3f60e81d9a84dd9a26e7b56c3fb6e8e9a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.005.png",
+      "local": "images/31/31aca3d92b81f652e219ed7c5c161cd13b7a4fe7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/36a68f9b/SYS201905270842219626416049_DA/SYS201905270842219626416049_DA.006.png",
+      "local": "images/17/174e39344a2eb2a2167cc8aca2aa3a2d5e309656.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 55,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1295a83e8edb402c0fcd3405445df57f",
+  "textHash": "82771e9a8ac6faee711c",
+  "crawledAt": "2026-12-11T14:10:01.692Z"
+}

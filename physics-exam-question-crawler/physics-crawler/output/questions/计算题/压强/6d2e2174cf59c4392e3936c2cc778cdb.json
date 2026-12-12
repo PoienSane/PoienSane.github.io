@@ -1,0 +1,49 @@
+{
+  "id": "6d2e2174cf59c4392e3936c2cc778cdb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>汽车是我们熟悉的交通运输工具，利用汽车进行运输，提高了工作效率，减轻了劳动强度．某型号的运输车的部分参数如下表．<br><table><tbody><tr><td>车体质量</td><td>15t</td><td rowspan=\"2\">每个轮胎与地面的接触面积</td><td rowspan=\"2\">$0.05\\,\\mathrm{m^{2}}$</td></tr><tr><td>最大装载质量</td><td>20t</td></tr><tr><td>汽车轮数</td><td>10</td><td>功率</td><td>$140\\,\\mathrm{kW}$</td></tr></tbody></table>（1）试求汽车满载时对地面的压强是多大？（g取$10\\,\\mathrm{N/kg}$）<br>（2）当这辆车满载时，以$140\\,\\mathrm{kW}$的功率匀速行驶．已知沙场到建筑工地的距离为$180\\,\\mathrm{km}$，汽车运行中受到的阻力是车重的0.02倍，试求汽车从沙场到达建筑工地运行的时间．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）汽车与货物总质量为：<br>$m_{\\text{总}}=20\\,\\mathrm{t}+15\\,\\mathrm{t}=35\\,\\mathrm{t}=35\\times 10^{3}Kg$．<br>汽车与货物总重力为：<br>$G_{\\text{总}}=m_{\\text{总}}\\,\\mathrm{g}=35\\times 10^{3}Kg\\times 10\\,\\mathrm{N/kg}=3.5\\times 10^{5}\\,\\mathrm{N}$．<br>汽车对路面的压强为：<br>P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513352.png\">$=1.75\\times 10^{5}\\,\\mathrm{Pa}$．<br>（2）$s=180Km=180\\times 10^{3}\\,\\mathrm{m}$，$=m_{\\text{满}}\\,\\mathrm{g}=3.5\\times 10^{4}Kg\\times 10\\,\\mathrm{N/kg}=3.5\\times 10^{5}\\,\\mathrm{N}$，<br>汽车满载时受到的阻力：<br>$f=0.02G_{\\text{满}}=0.02\\times 3.5\\times 10^{5}\\,\\mathrm{N}=7000\\,\\mathrm{N}$<br>汽车从沙场到达建筑工地做的功为：<br>$W=FS=7000\\,\\mathrm{N}\\times 180\\times 10^{3}\\,\\mathrm{m}=1.26\\times 10^{9}\\,\\mathrm{J}$．<br>汽车正常行驶的功率为$p=140\\,\\mathrm{kW}=140000\\,\\mathrm{W}$<br>根据公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">得到<br>汽车正常行驶到达建筑工地所需时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513353.png\">$=9\\times 10^{3}\\,\\mathrm{s}=2.5\\,\\mathrm{h}$．<br>答：（1）若该车车厢内装有$12\\,\\mathrm{m^{3}}$的沙子，汽车对水平路面的压强是$9\\times 10^{5}\\,\\mathrm{Pa}$．<br>（2）汽车从沙场到达建筑工地运行的时间是$2.5\\,\\mathrm{h}$．<br>分析：（1）先根据质量算出车与沙的总重力，汽车对水平路面的压力等于车满载时的总重力，再利用压强公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">求出压强．<br>（2）先计算出做功多少，再计算出时间，相比较即可得出结论．<br>点评：本题考查了重力、压力、压强、功的计算，关键要注意公式的灵活运用和受力面积为4轮子与地面的接触面积，还要注意计算过程中单位的统一．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "汽车是我们熟悉的交通运输工具，利用汽车进行运输，提高了工作效率，减轻了劳动强度．某型号的运输车的部分参数如下表．\n车体质量 | 15t | 每个轮胎与地面的接触面积 | $0.05\\,\\mathrm{m^{2}}$ | \n最大装载质量 | 20t | \n汽车轮数 | 10 | 功率 | $140\\,\\mathrm{kW}$ | \n（1）试求汽车满载时对地面的压强是多大？（g取$10\\,\\mathrm{N/kg}$）\n（2）当这辆车满载时，以$140\\,\\mathrm{kW}$的功率匀速行驶．已知沙场到建筑工地的距离为$180\\,\\mathrm{km}$，汽车运行中受到的阻力是车重的0.02倍，试求汽车从沙场到达建筑工地运行的时间．",
+  "answerText": "解：（1）汽车与货物总质量为：\n$m_{\\text{总}}=20\\,\\mathrm{t}+15\\,\\mathrm{t}=35\\,\\mathrm{t}=35\\times 10^{3}Kg$．\n汽车与货物总重力为：\n$G_{\\text{总}}=m_{\\text{总}}\\,\\mathrm{g}=35\\times 10^{3}Kg\\times 10\\,\\mathrm{N/kg}=3.5\\times 10^{5}\\,\\mathrm{N}$．\n汽车对路面的压强为：\nP=[图]$=$[图]$=1.75\\times 10^{5}\\,\\mathrm{Pa}$．\n（2）$s=180Km=180\\times 10^{3}\\,\\mathrm{m}$，$=m_{\\text{满}}\\,\\mathrm{g}=3.5\\times 10^{4}Kg\\times 10\\,\\mathrm{N/kg}=3.5\\times 10^{5}\\,\\mathrm{N}$，\n汽车满载时受到的阻力：\n$f=0.02G_{\\text{满}}=0.02\\times 3.5\\times 10^{5}\\,\\mathrm{N}=7000\\,\\mathrm{N}$\n汽车从沙场到达建筑工地做的功为：\n$W=FS=7000\\,\\mathrm{N}\\times 180\\times 10^{3}\\,\\mathrm{m}=1.26\\times 10^{9}\\,\\mathrm{J}$．\n汽车正常行驶的功率为$p=140\\,\\mathrm{kW}=140000\\,\\mathrm{W}$\n根据公式P=[图]得到\n汽车正常行驶到达建筑工地所需时间：\nt=[图]$=$[图]$=9\\times 10^{3}\\,\\mathrm{s}=2.5\\,\\mathrm{h}$．\n答：（1）若该车车厢内装有$12\\,\\mathrm{m^{3}}$的沙子，汽车对水平路面的压强是$9\\times 10^{5}\\,\\mathrm{Pa}$．\n（2）汽车从沙场到达建筑工地运行的时间是$2.5\\,\\mathrm{h}$．\n分析：（1）先根据质量算出车与沙的总重力，汽车对水平路面的压力等于车满载时的总重力，再利用压强公式P=[图]求出压强．\n（2）先计算出做功多少，再计算出时间，相比较即可得出结论．\n点评：本题考查了重力、压力、压强、功的计算，关键要注意公式的灵活运用和受力面积为4轮子与地面的接触面积，还要注意计算过程中单位的统一．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513352.png",
+      "local": "images/ef/efb2af5b10ef6732e4d3981a7b253ab88b491867.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18769.png",
+      "local": "images/37/37f9d5ca4a903846090efe06dbfc3a3da58f8527.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513353.png",
+      "local": "images/e6/e6d128cb04351d871ce1ddd0203ecc28a27a7cdb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d2e2174cf59c4392e3936c2cc778cdb",
+  "textHash": "ce7a80b152b4f695591e",
+  "crawledAt": "2026-12-12T09:14:42.473Z"
+}

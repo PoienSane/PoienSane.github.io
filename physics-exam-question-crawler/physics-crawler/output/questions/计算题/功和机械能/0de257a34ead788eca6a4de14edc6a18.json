@@ -1,0 +1,33 @@
+{
+  "id": "0de257a34ead788eca6a4de14edc6a18",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201611/138/a834c48f.png\">用如图所示的滑轮组，将$480\\,\\mathrm{N}$的物体以$0.2\\,\\mathrm{m/s}$的速度匀速提升$1\\,\\mathrm{m}$，拉力F为$200\\,\\mathrm{N}$（不计摩擦和绳重），求：<br>（1）滑轮组的机械效率；<br>（2）拉力做功的功率；<br>（3）若用该滑轮组将重$600\\,\\mathrm{N}$的物体匀速提升$2\\,\\mathrm{m}$时，拉力做的功．",
+  "options": [],
+  "answer": "<b>分析</b> （1）利用$W=Gh$求拉力做的有用功；由图可知$n=3$，拉力端移动距离$s=3\\,\\mathrm{h}$，利用$W=Fs$求拉力做的总功，再利用效率公式求滑轮组的机械效率；<br>（2）利用t=$\\frac{s}{v}$求做功时间，再利用P=$\\frac{W}{t}$求拉力做功的功率；<br>（3）不计摩擦和绳重，拉力F=$\\frac{1}{3}$（$G+G_{\\text{动}}$），据此求动滑轮的重力；不计绳重和摩擦，再利用F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）求当用此滑轮组提起$600\\,\\mathrm{N}$的物体时的拉力，求出拉力端移动距离，再利用$W=Fs$求此时拉力做的功．</p><p><b>解答</b> 解：<br>（1）做的有用功：<br>$W_{\\text{有用}}=Gh=480\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=480\\,\\mathrm{J}$，<br>由图可知，$n=3$，拉力端移动距离：$s=3\\,\\mathrm{h}=3\\times 1\\,\\mathrm{m}=3\\,\\mathrm{m}$，<br>拉力做的总功：<br>$W_{\\text{总}}=Fs=200\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=600\\,\\mathrm{J}$，<br>滑轮组的机械效率：<br>$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{480J}{600J}\\times 100\\%=80\\%$；<br>（2）做功时间t=$\\frac{h}{v}=\\frac{1m}{0.2m/s}=5\\,\\mathrm{s}$，<br>拉力做功的功率：<br>P=$\\frac{{W}_{\\text{总}}}{t}=\\frac{600J}{5s}=120\\,\\mathrm{W}$；<br>（3）不计摩擦和绳重，拉力F=$\\frac{1}{3}$（$G+G_{\\text{动}}$），则动滑轮的重力：<br>$G_{\\text{动}}=3\\,\\mathrm{F}-G=3\\times 200\\,\\mathrm{N}-480\\,\\mathrm{N}=120\\,\\mathrm{N}$，<br>不计绳重和摩擦，当用此滑轮组提起$600\\,\\mathrm{N}$的物体时，拉力：<br>F′$=\\frac{1}{3}$（G′+$G_{\\text{动}}$）$=\\frac{1}{3}$（$600\\,\\mathrm{N}+120\\,\\mathrm{N}$）$=240\\,\\mathrm{N}$，<br>拉力端移动的距离：<br>s′$=3\\,\\mathrm{h}$′$=3\\times 2\\,\\mathrm{m}=6\\,\\mathrm{m}$，<br>拉力做的功：<br>$W_{\\text{总}}$′$=F$′s′$=240\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=1440\\,\\mathrm{J}$．<br>答：（1）滑轮组的机械效率为80%；<br>（2）拉力做功的功率为$120\\,\\mathrm{W}$；<br>（3）若用该滑轮组将重$600\\,\\mathrm{N}$的物体匀速提升$2\\,\\mathrm{m}$时，拉力做的功为$1440\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了使用滑轮组有用功、总功、功率、机械效率的计算，要利用好关系式：不计摩擦和绳重，拉力F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．[图]用如图所示的滑轮组，将$480\\,\\mathrm{N}$的物体以$0.2\\,\\mathrm{m/s}$的速度匀速提升$1\\,\\mathrm{m}$，拉力F为$200\\,\\mathrm{N}$（不计摩擦和绳重），求：\n（1）滑轮组的机械效率；\n（2）拉力做功的功率；\n（3）若用该滑轮组将重$600\\,\\mathrm{N}$的物体匀速提升$2\\,\\mathrm{m}$时，拉力做的功．",
+  "answerText": "分析 （1）利用$W=Gh$求拉力做的有用功；由图可知$n=3$，拉力端移动距离$s=3\\,\\mathrm{h}$，利用$W=Fs$求拉力做的总功，再利用效率公式求滑轮组的机械效率；\n（2）利用t=$\\frac{s}{v}$求做功时间，再利用P=$\\frac{W}{t}$求拉力做功的功率；\n（3）不计摩擦和绳重，拉力F=$\\frac{1}{3}$（$G+G_{\\text{动}}$），据此求动滑轮的重力；不计绳重和摩擦，再利用F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）求当用此滑轮组提起$600\\,\\mathrm{N}$的物体时的拉力，求出拉力端移动距离，再利用$W=Fs$求此时拉力做的功．\n解答 解：\n（1）做的有用功：\n$W_{\\text{有用}}=Gh=480\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=480\\,\\mathrm{J}$，\n由图可知，$n=3$，拉力端移动距离：$s=3\\,\\mathrm{h}=3\\times 1\\,\\mathrm{m}=3\\,\\mathrm{m}$，\n拉力做的总功：\n$W_{\\text{总}}=Fs=200\\,\\mathrm{N}\\times 3\\,\\mathrm{m}=600\\,\\mathrm{J}$，\n滑轮组的机械效率：\n$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{480J}{600J}\\times 100\\%=80\\%$；\n（2）做功时间t=$\\frac{h}{v}=\\frac{1m}{0.2m/s}=5\\,\\mathrm{s}$，\n拉力做功的功率：\nP=$\\frac{{W}_{\\text{总}}}{t}=\\frac{600J}{5s}=120\\,\\mathrm{W}$；\n（3）不计摩擦和绳重，拉力F=$\\frac{1}{3}$（$G+G_{\\text{动}}$），则动滑轮的重力：\n$G_{\\text{动}}=3\\,\\mathrm{F}-G=3\\times 200\\,\\mathrm{N}-480\\,\\mathrm{N}=120\\,\\mathrm{N}$，\n不计绳重和摩擦，当用此滑轮组提起$600\\,\\mathrm{N}$的物体时，拉力：\nF′$=\\frac{1}{3}$（G′+$G_{\\text{动}}$）$=\\frac{1}{3}$（$600\\,\\mathrm{N}+120\\,\\mathrm{N}$）$=240\\,\\mathrm{N}$，\n拉力端移动的距离：\ns′$=3\\,\\mathrm{h}$′$=3\\times 2\\,\\mathrm{m}=6\\,\\mathrm{m}$，\n拉力做的功：\n$W_{\\text{总}}$′$=F$′s′$=240\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=1440\\,\\mathrm{J}$．\n答：（1）滑轮组的机械效率为80%；\n（2）拉力做功的功率为$120\\,\\mathrm{W}$；\n（3）若用该滑轮组将重$600\\,\\mathrm{N}$的物体匀速提升$2\\,\\mathrm{m}$时，拉力做的功为$1440\\,\\mathrm{J}$．\n点评 本题考查了使用滑轮组有用功、总功、功率、机械效率的计算，要利用好关系式：不计摩擦和绳重，拉力F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201611/138/a834c48f.png",
+      "local": "images/2c/2ca06e314d9438ba7ebdae590c051fb594060c59.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 57,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0de257a34ead788eca6a4de14edc6a18",
+  "textHash": "479b1706f656c227214f",
+  "crawledAt": "2026-12-12T09:22:20.454Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "89c75352ea0357e6bd569a26720b0d43",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年中考总复习专题：串、并联电路中电流的关系、电压电阻（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "张燕同学连接的电路如图所示，她使用的电源是$12\\,\\mathrm{V}$的蓄电池，当她闭合开关后，电压表的示数为$4\\,\\mathrm{V}$，关于电动机两端的电压，下列说法中正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311054954844025/SYS201310231105495484402004_ST/images0.png\"><br>A．$4\\,\\mathrm{V}$<br>B．$8\\,\\mathrm{V}$<br>C．$12\\,\\mathrm{V}$<br>D．$16\\,\\mathrm{V}$",
+  "options": [],
+  "answer": "<em>分析：</em>分析电路图可知：灯泡与电动机是串联，电压表测灯泡两端的电压；再根据串联电路中总电压等于各用电器电压之和即可求解．<br><em>解答：</em>解：由图可知：灯泡与电动机是串联，电压表测灯泡两端的电压．<br>又知：电源电压是$12\\,\\mathrm{V}$，即$U_{\\text{总}}=12\\,\\mathrm{V}$；电压表的示数为$4\\,\\mathrm{V}$，即$U_{L}=4\\,\\mathrm{V}$；<br>根据串联电路的总电压等于各用电器电压之和可得：$U_{\\text{总}}=U_{L}+U_{\\text{电动机}}$；<br>则$U_{\\text{电动机}}=U_{\\text{总}}-U_{L}=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$．<br>故选B．<br><em>点评：</em>解决此题的关键是根据串联电路的电压规律进行分析．同时要会通过电路图来确认两用电器的连接方式和电压表的测量对象．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "张燕同学连接的电路如图所示，她使用的电源是$12\\,\\mathrm{V}$的蓄电池，当她闭合开关后，电压表的示数为$4\\,\\mathrm{V}$，关于电动机两端的电压，下列说法中正确的是（ ）\n[图]\nA．$4\\,\\mathrm{V}$\nB．$8\\,\\mathrm{V}$\nC．$12\\,\\mathrm{V}$\nD．$16\\,\\mathrm{V}$",
+  "answerText": "分析：分析电路图可知：灯泡与电动机是串联，电压表测灯泡两端的电压；再根据串联电路中总电压等于各用电器电压之和即可求解．\n解答：解：由图可知：灯泡与电动机是串联，电压表测灯泡两端的电压．\n又知：电源电压是$12\\,\\mathrm{V}$，即$U_{\\text{总}}=12\\,\\mathrm{V}$；电压表的示数为$4\\,\\mathrm{V}$，即$U_{L}=4\\,\\mathrm{V}$；\n根据串联电路的总电压等于各用电器电压之和可得：$U_{\\text{总}}=U_{L}+U_{\\text{电动机}}$；\n则$U_{\\text{电动机}}=U_{\\text{总}}-U_{L}=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$．\n故选B．\n点评：解决此题的关键是根据串联电路的电压规律进行分析．同时要会通过电路图来确认两用电器的连接方式和电压表的测量对象．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311054954844025/SYS201310231105495484402004_ST/images0.png",
+      "local": "images/f2/f2d34c75de0bbc5b0994d0d5b481b2282ab407d0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89c75352ea0357e6bd569a26720b0d43",
+  "textHash": "8edbea87151a17276a62",
+  "crawledAt": "2026-12-12T10:04:43.984Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "03ad60f7dfa21d3a27d3a9eb4538cba8",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示是小明设计的调光灯电路图，他将粗细均匀的镍铬合金丝AB通过滑片P连入电路，小灯泡L的额定电压为$U0=6\\,\\mathrm{V}$．闭合开关S后，滑片P从镍铬合金丝左端A滑到右端B的过程中，小灯泡的I﹣U关系图像如图乙所示；设镍铬合金丝AB的阻值不随温度变化．求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_ST/SYS201707192058377672947907_ST.001.png\" width=\"350\" height=\"137\"><br>（1）小灯泡的额定功率P0；<br>（2）AB的最大阻值R；<br>（3）当镍铬合金丝AB连入电路部分的电阻$R1=2\\,\\mathrm{\\Omega }$、小灯泡L消耗功率为$P=4\\,\\mathrm{W}$时小灯泡灯丝的电阻R2 ．</p>",
+  "options": [],
+  "answer": "<br>（1）解：由甲图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压，电流表测电路中的电流． </p><p>当滑片P在B端时，由图得知电源电压与小灯泡额定电压相等为$6\\,\\mathrm{V}$，对应的电流为$1\\,\\mathrm{A}$，</p><p>所以小灯泡的额定功率：$PL=ULIL=6\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=6\\,\\mathrm{W}$</p><p><br>（2）解：当滑片P在A端时，由图得小灯泡两端的电压为$1.5\\,\\mathrm{V}$，电流$I_{\\text{小}}=0.5\\,\\mathrm{A}$， </p><p>因串联电路中总电压等于各分电压之和，</p><p>所以，电阻丝两端电压：</p><p>$UAB=U$﹣UL′$=6\\,\\mathrm{V}$﹣$1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$，</p><p>由I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> 可得，电阻丝AB的电阻：</p><p>R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.002.png\" width=\"23\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.003.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=9\\,\\mathrm{\\Omega }$</p><p><br>（3）解：因串联电路中总电阻等于各分电阻之和， </p><p>所以，当镍铬合金丝AB连入电路部分的电阻$R1=2\\,\\mathrm{\\Omega }$时电路中的电流：</p><p>I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.004.png\" width=\"44\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.005.png\" width=\"47\" height=\"35\" class=\"math-img\"> ，</p><p>此时灯泡消耗的电功率：</p><p>$P=I2R2=$（ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.005.png\" width=\"47\" height=\"35\" class=\"math-img\"> ）$2R2=4\\,\\mathrm{W}$，</p><p>整理可得：R22﹣$5\\,\\mathrm{\\Omega }\\times R2+4\\,\\mathrm{\\Omega }2=0$，</p><p>解得：$R2=4\\,\\mathrm{\\Omega }$，或$R2=1\\,\\mathrm{\\Omega }$，</p><p>当滑片位于B端时和A端时，灯泡的电阻分别为：</p><p>$RL=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.006.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.007.png\" width=\"17\" height=\"32\" class=\"math-img\"> $=6\\,\\mathrm{\\Omega }$，RL′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.008.png\" width=\"18\" height=\"40\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.009.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=3\\,\\mathrm{\\Omega }$，</p><p>则小灯泡L消耗功率为$P=4\\,\\mathrm{W}$时，$3\\,\\mathrm{\\Omega }$＜R2＜$6\\,\\mathrm{\\Omega }$，即$R2=4\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】由甲图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压，电流表测电路中的电流．（1）从图像上找到灯泡的额定电压对应的电流，根据公式$P=UI$求出灯泡的额定功率．（2）从图像上找到当AB完全接入电路时，灯泡对应的电压和电流，因为电阻AB与灯泡串联，从而得出通过电阻AB的电流，根据串联分压的特点求出AB两端的电压，根据欧姆定律求出电阻丝AB的阻值．（3）根据电阻的串联和欧姆定律表示出电路中的电流，根据$P=I2R$表示出灯泡消耗的电功率，然后解方程求出灯泡的电阻；根据欧姆定律求出滑片位于B端时和A端时灯泡的电阻，进一步确定灯泡电阻的阻值．<br>【考点精析】认真审题，首先需要了解欧姆定律及其应用(欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）)，还要掌握电功率的计算公式(计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R)的相关知识才是答题的关键．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示是小明设计的调光灯电路图，他将粗细均匀的镍铬合金丝AB通过滑片P连入电路，小灯泡L的额定电压为$U0=6\\,\\mathrm{V}$．闭合开关S后，滑片P从镍铬合金丝左端A滑到右端B的过程中，小灯泡的I﹣U关系图像如图乙所示；设镍铬合金丝AB的阻值不随温度变化．求： [图]\n（1）小灯泡的额定功率P0；\n（2）AB的最大阻值R；\n（3）当镍铬合金丝AB连入电路部分的电阻$R1=2\\,\\mathrm{\\Omega }$、小灯泡L消耗功率为$P=4\\,\\mathrm{W}$时小灯泡灯丝的电阻R2 ．",
+  "answerText": "（1）解：由甲图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压，电流表测电路中的电流． \n当滑片P在B端时，由图得知电源电压与小灯泡额定电压相等为$6\\,\\mathrm{V}$，对应的电流为$1\\,\\mathrm{A}$，\n所以小灯泡的额定功率：$PL=ULIL=6\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=6\\,\\mathrm{W}$\n（2）解：当滑片P在A端时，由图得小灯泡两端的电压为$1.5\\,\\mathrm{V}$，电流$I_{\\text{小}}=0.5\\,\\mathrm{A}$， \n因串联电路中总电压等于各分电压之和，\n所以，电阻丝两端电压：\n$UAB=U$﹣UL′$=6\\,\\mathrm{V}$﹣$1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$，\n由I= [图] 可得，电阻丝AB的电阻：\nR= [图] $=$ [图] $=9\\,\\mathrm{\\Omega }$\n（3）解：因串联电路中总电阻等于各分电阻之和， \n所以，当镍铬合金丝AB连入电路部分的电阻$R1=2\\,\\mathrm{\\Omega }$时电路中的电流：\nI= [图] $=$ [图] ，\n此时灯泡消耗的电功率：\n$P=I2R2=$（ [图] ）$2R2=4\\,\\mathrm{W}$，\n整理可得：R22﹣$5\\,\\mathrm{\\Omega }\\times R2+4\\,\\mathrm{\\Omega }2=0$，\n解得：$R2=4\\,\\mathrm{\\Omega }$，或$R2=1\\,\\mathrm{\\Omega }$，\n当滑片位于B端时和A端时，灯泡的电阻分别为：\n$RL=$ [图] $=$ [图] $=6\\,\\mathrm{\\Omega }$，RL′$=$ [图] $=$ [图] $=3\\,\\mathrm{\\Omega }$，\n则小灯泡L消耗功率为$P=4\\,\\mathrm{W}$时，$3\\,\\mathrm{\\Omega }$＜R2＜$6\\,\\mathrm{\\Omega }$，即$R2=4\\,\\mathrm{\\Omega }$ 【解析】由甲图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压，电流表测电路中的电流．（1）从图像上找到灯泡的额定电压对应的电流，根据公式$P=UI$求出灯泡的额定功率．（2）从图像上找到当AB完全接入电路时，灯泡对应的电压和电流，因为电阻AB与灯泡串联，从而得出通过电阻AB的电流，根据串联分压的特点求出AB两端的电压，根据欧姆定律求出电阻丝AB的阻值．（3）根据电阻的串联和欧姆定律表示出电路中的电流，根据$P=I2R$表示出灯泡消耗的电功率，然后解方程求出灯泡的电阻；根据欧姆定律求出滑片位于B端时和A端时灯泡的电阻，进一步确定灯泡电阻的阻值．\n【考点精析】认真审题，首先需要了解欧姆定律及其应用(欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）)，还要掌握电功率的计算公式(计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R)的相关知识才是答题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_ST/SYS201707192058377672947907_ST.001.png",
+      "local": "images/04/0466f20db7ce0beae3eb4a31fe0f220a750101ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.001.png",
+      "local": "images/b9/b90badbe72e7896e2769f9cbcfe64f6eb7be32bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.002.png",
+      "local": "images/06/06025e7697237bb70c6634b39a1239653b8bae0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.003.png",
+      "local": "images/db/dbd36ea128cbb5d4ff8a6e4fca7a715dd6b2da83.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.004.png",
+      "local": "images/50/5080018bc5374e3bf237677f4a153cfb61667812.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.005.png",
+      "local": "images/79/7967e025c8b43ea7716ab124154502554f232baa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.006.png",
+      "local": "images/56/56631da49f44f047dd4ee527d0e75c702fe2033c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.007.png",
+      "local": "images/20/204913ba712c73ffe38ec41b70f584270ec0ab7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.008.png",
+      "local": "images/f0/f0f8bf445228afe7ba37f4e73ea0023c6c1c6c22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058377672947907_DA/SYS201707192058377672947907_DA.009.png",
+      "local": "images/98/983d3d4e01c6971ab256ee5425ea818009a88d40.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_03ad60f7dfa21d3a27d3a9eb4538cba8",
+  "textHash": "8bf7e09545fe233ca100",
+  "crawledAt": "2026-12-12T10:03:59.780Z"
+}

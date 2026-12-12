@@ -1,0 +1,33 @@
+{
+  "id": "d97e6dfb05e1b2f31f62c3dd7d5f3c47",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201509/153/9ca4fb3a.png\">如图所示，电源电压为$10\\,\\mathrm{V}$．当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接B时，电流表的示数为$1\\,\\mathrm{A}$；当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接B时，电流表的示数是$0.2\\,\\mathrm{A}$．求：<br>（1）$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值各是多少？<br>（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，电路消耗的总功率是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接B时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测通过$\\mathrm{R_{1}}$的电流，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值；当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接B时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，利用欧姆定律求出电路中的总电阻，再利用电阻的串联求出$\\mathrm{R_{2}}$的阻值；<br>（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，根据电阻的并联求出电路中的总电阻，利用P=$\\frac{{U}^{2}}{R}$求出电路消耗的总功率．</p><p><b>解答</b> 解：（1）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接B时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测通过$\\mathrm{R_{1}}$的电流，<br>由I=$\\frac{U}{R}$可得，$\\mathrm{R_{1}}$的阻值：<br>$R_{1}=\\frac{U}{{I}_{1}}=\\frac{10V}{1A}=10\\,\\mathrm{\\Omega }$，<br>当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接B时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，<br>电路中的总电阻：<br>$R_{\\text{总}}=\\frac{U}{{I}_{2}}=\\frac{10V}{0.2A}=50\\,\\mathrm{\\Omega }$，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=R_{\\text{总}}-R_{1}=50\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，<br>因并联电路中总电阻的倒数等于各分电阻倒数之和，<br>所以，电路中的总电阻：<br>R=$\\frac{{R}_{1}{R}_{2}}{{R}_{1}+{R}_{2}}=\\frac{10Ω×40Ω}{10Ω+40Ω}=8\\,\\mathrm{\\Omega }$，<br>电路消耗的总功率：<br>P=$\\frac{{U}^{2}}{R}=\\frac{（10V）^{2}}{8Ω}=12.5\\,\\mathrm{W}$．<br>答：（1）$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值依次为$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$；<br>（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，电路消耗的总功率是$12.5\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查了串并联电路的特点和欧姆定律、电功率公式的应用，关键是开关闭合、断开时电路串并联的辨别．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]如图所示，电源电压为$10\\,\\mathrm{V}$．当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接B时，电流表的示数为$1\\,\\mathrm{A}$；当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接B时，电流表的示数是$0.2\\,\\mathrm{A}$．求：\n（1）$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值各是多少？\n（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，电路消耗的总功率是多少？",
+  "answerText": "分析 （1）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接B时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测通过$\\mathrm{R_{1}}$的电流，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值；当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接B时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，利用欧姆定律求出电路中的总电阻，再利用电阻的串联求出$\\mathrm{R_{2}}$的阻值；\n（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，根据电阻的并联求出电路中的总电阻，利用P=$\\frac{{U}^{2}}{R}$求出电路消耗的总功率．\n解答 解：（1）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接B时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测通过$\\mathrm{R_{1}}$的电流，\n由I=$\\frac{U}{R}$可得，$\\mathrm{R_{1}}$的阻值：\n$R_{1}=\\frac{U}{{I}_{1}}=\\frac{10V}{1A}=10\\,\\mathrm{\\Omega }$，\n当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接B时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，\n电路中的总电阻：\n$R_{\\text{总}}=\\frac{U}{{I}_{2}}=\\frac{10V}{0.2A}=50\\,\\mathrm{\\Omega }$，\n因串联电路中总电阻等于各分电阻之和，\n所以，$\\mathrm{R_{2}}$的阻值：\n$R_{2}=R_{\\text{总}}-R_{1}=50\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，\n因并联电路中总电阻的倒数等于各分电阻倒数之和，\n所以，电路中的总电阻：\nR=$\\frac{{R}_{1}{R}_{2}}{{R}_{1}+{R}_{2}}=\\frac{10Ω×40Ω}{10Ω+40Ω}=8\\,\\mathrm{\\Omega }$，\n电路消耗的总功率：\nP=$\\frac{{U}^{2}}{R}=\\frac{（10V）^{2}}{8Ω}=12.5\\,\\mathrm{W}$．\n答：（1）$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值依次为$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$；\n（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接A时，电路消耗的总功率是$12.5\\,\\mathrm{W}$．\n点评 本题考查了串并联电路的特点和欧姆定律、电功率公式的应用，关键是开关闭合、断开时电路串并联的辨别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201509/153/9ca4fb3a.png",
+      "local": "images/4e/4e445d2f325f5559eac612a5fe3dc4ab690248b8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 67,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d97e6dfb05e1b2f31f62c3dd7d5f3c47",
+  "textHash": "f16bb9a807788b148ad5",
+  "crawledAt": "2026-12-12T09:26:07.351Z"
+}

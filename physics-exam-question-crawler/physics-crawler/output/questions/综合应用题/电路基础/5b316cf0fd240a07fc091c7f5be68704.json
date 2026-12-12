@@ -1,0 +1,117 @@
+{
+  "id": "5b316cf0fd240a07fc091c7f5be68704",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "专项题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，电源电压和定值电阻$R_{x}$都未知，$\\mathrm{R_{1}}$是调节范围足够大的电阻箱，$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$的电阻值分别是3R和6R，闭合开关S后，当电阻箱电阻值调节为R时电流表读数为$\\mathrm{I_{0}}$，当电阻箱电阻值再调节为6R时电流表读数为<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150855310939.png\">．求：<br>（1）计算电阻箱电阻值调节为R时$\\mathrm{R_{3}}$的电功率；<br>（2）电源电压和定值电阻Rx的阻值；<br>（3）如果在电路中A、B两点间接入一个电压表，不断改变电阻箱的阻值，将会得到一系列电压表和电流表的读数，请在乙图的坐标系U﹣I中定性地画出电压表和电流表的读数所反映的图线．</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/2012062315085567011853.png\"></p>",
+  "options": [],
+  "answer": "（1）由题意知：当电阻箱电阻值调节为R时电流表读数为$\\mathrm{I_{0}}$，<br>并联电压$U_{\\text{并}}=I_{0}R_{2}=3I_{0}R$，$\\mathrm{R_{3}}$的电功率P=<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508559281279.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508564611781.png\">$=1.5I_{0}^{2}R$．<br>（2）设电源电压为U，当电阻箱$R_{1}=R$时电流表读数为$\\mathrm{I_{0}}$，由欧姆定律得：<br>$I_{0}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508569701712.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508587312101.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508594814438.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508597184365.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509006163721.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509007982540.png\"><br>即：$I_{0}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509009321663.png\">①<br>当电阻箱电阻值调节为R'$_{1}=6R$时电流表读数为<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150901202939.png\">，由欧姆定律得：<br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150901668939.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509021751235.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509025151416.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509026803096.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509028622851.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509031962417.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509035211798.png\"><br>即：<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150903801939.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509039841798.png\">②<br>由①②解得：$R_{X}=12R$，$U=22.5I_{0}R$．<br>（3）电源电压U不变，调节电阻箱阻值变小，电路总电阻变小，由欧姆定律知：电路电流I变大，$U_{X}=IR_{X}$变大，电压表示数$U_{V}=U$﹣$U_{X}$减小，电压表读数与电流表的读数关系图象如图所示．<br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509042133875.png\">",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压和定值电阻$R_{x}$都未知，$\\mathrm{R_{1}}$是调节范围足够大的电阻箱，$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$的电阻值分别是3R和6R，闭合开关S后，当电阻箱电阻值调节为R时电流表读数为$\\mathrm{I_{0}}$，当电阻箱电阻值再调节为6R时电流表读数为[图]．求：\n（1）计算电阻箱电阻值调节为R时$\\mathrm{R_{3}}$的电功率；\n（2）电源电压和定值电阻Rx的阻值；\n（3）如果在电路中A、B两点间接入一个电压表，不断改变电阻箱的阻值，将会得到一系列电压表和电流表的读数，请在乙图的坐标系U﹣I中定性地画出电压表和电流表的读数所反映的图线．\n [图]",
+  "answerText": "（1）由题意知：当电阻箱电阻值调节为R时电流表读数为$\\mathrm{I_{0}}$，\n并联电压$U_{\\text{并}}=I_{0}R_{2}=3I_{0}R$，$\\mathrm{R_{3}}$的电功率P=[图]$=$[图]$=1.5I_{0}^{2}R$．\n（2）设电源电压为U，当电阻箱$R_{1}=R$时电流表读数为$\\mathrm{I_{0}}$，由欧姆定律得：\n$I_{0}=$[图]$=$[图]$=$[图]$=$[图]$=$[图]$=$[图]\n即：$I_{0}=$[图]①\n当电阻箱电阻值调节为R'$_{1}=6R$时电流表读数为[图]，由欧姆定律得：\n[图]$=$[图]$=$[图]$=$[图]$=$[图]$=$[图]$=$[图]\n即：[图]$=$[图]②\n由①②解得：$R_{X}=12R$，$U=22.5I_{0}R$．\n（3）电源电压U不变，调节电阻箱阻值变小，电路总电阻变小，由欧姆定律知：电路电流I变大，$U_{X}=IR_{X}$变大，电压表示数$U_{V}=U$﹣$U_{X}$减小，电压表读数与电流表的读数关系图象如图所示．\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150855310939.png",
+      "local": "images/f5/f5bb34c85458c40bd139a49f3f2c5a21e17fbd83.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/2012062315085567011853.png",
+      "local": "images/7f/7f87a3362d0be51060f5850193e9dec60822bcfa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508559281279.png",
+      "local": "images/1f/1f011bd47590336c81619912c5c05942fc917c42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508564611781.png",
+      "local": "images/42/42fd599e8d9684eb0935140144ae5c3b704ef1cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508569701712.png",
+      "local": "images/d0/d047e0a385fe0ff469ff3078b816c23b0ff5aead.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508587312101.png",
+      "local": "images/9f/9f02c0e32409e1ced38cbc4a0434b14dfb24de59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508594814438.png",
+      "local": "images/93/932ab61d25fb2324917c82ff83683c27aaed70f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231508597184365.png",
+      "local": "images/97/9713c7699a32c7bb6bbe588780651761c97dceff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509006163721.png",
+      "local": "images/ac/ac40cfbbecb6f6020b8db801fc8385e3a54e38c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509007982540.png",
+      "local": "images/06/0606567a75fef1fffd650a62a72918b9dbd91de7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509009321663.png",
+      "local": "images/a2/a272182f14b01be53e797c572a803013121ce895.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150901202939.png",
+      "local": "images/46/46e1f7f8ef59835ea9733d71ef7315c696f888b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150901668939.png",
+      "local": "images/5b/5b663f0c7d2a7cceb6500a2114722d60e8e4eeb6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509021751235.png",
+      "local": "images/44/4496ad6cbbf6e472d4f61d2e2a65502c4a542735.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509025151416.png",
+      "local": "images/d4/d4c609a03d9f418f219801d96f7113ab717d3512.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509026803096.png",
+      "local": "images/23/23451e0a6b5abdd93ca5f52cd11fecd9366aed4b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509028622851.png",
+      "local": "images/86/862165620a0139d5a161f97a87f899c4dd85dd0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509031962417.png",
+      "local": "images/5e/5e1c2579c8cf134257dee68dffc234de195348f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509035211798.png",
+      "local": "images/8d/8dcff5cac6d5b660a859b5de8f9e6e44023f62a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623150903801939.png",
+      "local": "images/72/72824d00f89d03819111788fe91f4c8073defdf1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509039841798.png",
+      "local": "images/5e/5ea503e87da5e132a23e39d2d8dc1e5e1585fcb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231509042133875.png",
+      "local": "images/1f/1f687acf2a1fe0353f47a0af13d3ad4781dc02ac.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5b316cf0fd240a07fc091c7f5be68704",
+  "textHash": "21046c539a4a73faff92",
+  "crawledAt": "2026-12-12T08:38:42.908Z"
+}

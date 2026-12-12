@@ -1,0 +1,53 @@
+{
+  "id": "6c0943b55a875e61c67b354655ffd8a6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，R 为定值电阻．闭合开关后，当滑片P 在某两点 之间滑动时，电流表示数变化范围是$0.5\\,\\mathrm{A}$～$1.5\\,\\mathrm{A}$，电压表示数变化范围是$6\\,\\mathrm{V}$～$3\\,\\mathrm{V}$．则下列几种情况中说法不正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_ST/images0.png\"><br>A．变阻器连入电路的电阻变化范围为$12\\,\\mathrm{\\Omega }$～$2\\,\\mathrm{\\Omega }$<br>B．电源电压为$7.5\\,\\mathrm{V}$<br>C．实验中R两端的电压变化范围为$2\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$<br>D．R的电阻为$3\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，定值电阻和滑动变阻器串联，电压表测量的是滑动变阻器两端的电压，电流表测电路中的电流；已知电压和电流表的示数变化范围，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/0.png\">即可求出变阻器接入电路电阻的范围；根据串联电路的特点和欧姆定律表示出电源的电压，根据电源的电压不变得出等式，解之即可求出定值电阻R的阻值和电源电压；知道电流表示数变化范围和电阻R的阻值，利用$U=IR$即可求出电阻R两端的电压变化范围．<br><em>解答：</em>解：由电路图可知，电压表测量的是滑动变阻器两端的电压，<br>∵电流表示数变化范围是$0.5\\,\\mathrm{A}$～$1.5\\,\\mathrm{A}$，电压表示数变化范围是$6\\,\\mathrm{V}$～$3\\,\\mathrm{V}$．<br>∴R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/2.png\">$=2\\,\\mathrm{\\Omega }$，R′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/4.png\">$=12\\,\\mathrm{\\Omega }$，<br>则滑动变阻器连入电路的电阻变化范围为$12\\,\\mathrm{\\Omega }$～$2\\,\\mathrm{\\Omega }$．<br>∵定值电阻和滑动变阻器串联，<br>∴电源电压$U_{\\text{总}}=U_{\\text{滑}}+U_{R}$，<br>即$U_{\\text{总}}=3\\,\\mathrm{V}+1.5\\,\\mathrm{A}\\times R$，$U_{\\text{总}}=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R$，<br>∵电源的电压不变，<br>∴$3\\,\\mathrm{V}+1.5\\,\\mathrm{A}\\times R=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R$，<br>解得：$R=3\\,\\mathrm{\\Omega }$．<br>把$R=3\\,\\mathrm{\\Omega }$代入①式得：$U_{\\text{总}}=7.5\\,\\mathrm{V}$．<br>电流表示数变化范围是$0.5\\,\\mathrm{A}$～$1.5\\,\\mathrm{A}$，而$R=3\\,\\mathrm{\\Omega }$，<br>∴$U_{R}=IR=1.5\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{V}$，$U_{R}$′$=I$′$R=0.5\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{V}$，<br>则R两端的电压变化范围是$1.5\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$．<br>故选C．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是对电路连接情况的判断和滑动变阻器的使用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，R 为定值电阻．闭合开关后，当滑片P 在某两点 之间滑动时，电流表示数变化范围是$0.5\\,\\mathrm{A}$～$1.5\\,\\mathrm{A}$，电压表示数变化范围是$6\\,\\mathrm{V}$～$3\\,\\mathrm{V}$．则下列几种情况中说法不正确的是（ ）\n[图]\nA．变阻器连入电路的电阻变化范围为$12\\,\\mathrm{\\Omega }$～$2\\,\\mathrm{\\Omega }$\nB．电源电压为$7.5\\,\\mathrm{V}$\nC．实验中R两端的电压变化范围为$2\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$\nD．R的电阻为$3\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：由电路图可知，定值电阻和滑动变阻器串联，电压表测量的是滑动变阻器两端的电压，电流表测电路中的电流；已知电压和电流表的示数变化范围，根据R=[图]即可求出变阻器接入电路电阻的范围；根据串联电路的特点和欧姆定律表示出电源的电压，根据电源的电压不变得出等式，解之即可求出定值电阻R的阻值和电源电压；知道电流表示数变化范围和电阻R的阻值，利用$U=IR$即可求出电阻R两端的电压变化范围．\n解答：解：由电路图可知，电压表测量的是滑动变阻器两端的电压，\n∵电流表示数变化范围是$0.5\\,\\mathrm{A}$～$1.5\\,\\mathrm{A}$，电压表示数变化范围是$6\\,\\mathrm{V}$～$3\\,\\mathrm{V}$．\n∴R=[图]$=$[图]$=2\\,\\mathrm{\\Omega }$，R′$=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，\n则滑动变阻器连入电路的电阻变化范围为$12\\,\\mathrm{\\Omega }$～$2\\,\\mathrm{\\Omega }$．\n∵定值电阻和滑动变阻器串联，\n∴电源电压$U_{\\text{总}}=U_{\\text{滑}}+U_{R}$，\n即$U_{\\text{总}}=3\\,\\mathrm{V}+1.5\\,\\mathrm{A}\\times R$，$U_{\\text{总}}=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R$，\n∵电源的电压不变，\n∴$3\\,\\mathrm{V}+1.5\\,\\mathrm{A}\\times R=6\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R$，\n解得：$R=3\\,\\mathrm{\\Omega }$．\n把$R=3\\,\\mathrm{\\Omega }$代入①式得：$U_{\\text{总}}=7.5\\,\\mathrm{V}$．\n电流表示数变化范围是$0.5\\,\\mathrm{A}$～$1.5\\,\\mathrm{A}$，而$R=3\\,\\mathrm{\\Omega }$，\n∴$U_{R}=IR=1.5\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{V}$，$U_{R}$′$=I$′$R=0.5\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{V}$，\n则R两端的电压变化范围是$1.5\\,\\mathrm{V}$～$4.5\\,\\mathrm{V}$．\n故选C．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是对电路连接情况的判断和滑动变阻器的使用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_ST/images0.png",
+      "local": "images/40/40c829ad84ae0c3fe43782f78270e27ce860cbb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/0.png",
+      "local": "images/02/02aba78f57a57fc2a3e737fe31c77771f122bc2d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/1.png",
+      "local": "images/e9/e9bb0d994fe0fa7778b0656a4dbc968895333b73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/2.png",
+      "local": "images/fb/fbdba3e8206b90053ee49013161c25887de51207.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/3.png",
+      "local": "images/06/0627806d33d0fa400ed50c96c93e0f196051cb98.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960015_DA/4.png",
+      "local": "images/e8/e8711f79e2bd4ab1b2f7f5ca4d2bfd6088adb3b4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6c0943b55a875e61c67b354655ffd8a6",
+  "textHash": "7c4fd870adbfd7b4d8eb",
+  "crawledAt": "2026-12-12T10:00:15.986Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cbca90950e107cfcd3cf2dee3a91e79e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压为12v，且保持不变。已知滑动变阻器的最大阻值为$24\\,\\mathrm{\\Omega },R0$为未知阻值的定值电阻，小灯泡标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，求：</p> <p>（1） 灯泡的电阻和正常工作时的电流各是多少？</p> <p>（2） 当S闭合，S1S2都断开时，要使小灯泡正常发光，滑动变阻器接入电路的阻值为多大？</p> <p>（3） 当S闭合，S1S2都断开时，滑动变阻器的滑片滑到什么位置时，小灯泡的亮度最暗？此时小灯泡的实际功率是多少？</p> <p>（4） S、S1S2都闭合时，调节滑动变阻器的滑片，使电路中的总功率最小，且最小功率为$12\\,\\mathrm{W}$,求R2的阻值。</p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2014/07/04/23/2014070423591064722678.files/image029.jpg\"></p>",
+  "options": [],
+  "answer": "（1）<i>R</i>$_{L}=$<i> U</i>$_{\\text{额}}^{2}/$<i> P</i>$_{\\text{额}}=(6\\,\\mathrm{V})$ $^{2}/3\\,\\mathrm{W}=12\\,\\mathrm{\\Omega }$ <i>I</i>$_{\\text{额}}=$<i> P</i>$_{\\text{额}}/$<i>U</i>$_{\\text{额}}=3\\,\\mathrm{W}$／$6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$</p> <p>（2）当S闭合，<i> S</i>$_{1}$</p> <p><i>S</i>$_{2}$都断开时，灯L和滑动变阻器串联。</p> <p><i>U</i>$_{\\text{滑}}=$<i>U</i>- <i>U</i>$_{\\text{额}}=12\\,\\mathrm{V}-6\\,\\mathrm{V}=6\\,\\mathrm{V}$ R= <i>U</i>$_{\\text{滑}}/$<i>I</i>$_{\\text{额}}=6\\,\\mathrm{V}/0.5\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$</p> <p>(3) b 0.33</p> <p>（4）当S、<i>S</i>$_{1}$<i>S</i>$_{2}$都闭合时，灯L被短路，滑动变阻器和<i>R</i>$_{0}$并联。因电路中的总功率最小，所以滑动变阻器接入电路的阻值最大。</p> <p> <i>I</i>$_{\\text{总}}$ $=$<i> P</i>/<i>U</i>$=18\\,\\mathrm{W}/12\\,\\mathrm{V}=1.5\\,\\mathrm{A}$</p> <p> <i>I</i>$_{\\text{滑}}=$<i>U</i>/<i> R</i>$_{\\text{最大}}=12\\,\\mathrm{V}/24\\,\\mathrm{\\Omega }=0.5\\,\\mathrm{A}$</p> <p> <i>I</i>$_{R0}=$<i> I</i>$_{\\text{总}}-$ <i>I</i>$_{\\text{滑}}=1\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$</p> <p> <i>R</i>$_{0}=$<i>U</i>/<i> I</i>$_{R0}=12\\,\\mathrm{V}/1\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$</p> <p> <br>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为12v，且保持不变。已知滑动变阻器的最大阻值为$24\\,\\mathrm{\\Omega },R0$为未知阻值的定值电阻，小灯泡标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，求：\n （1） 灯泡的电阻和正常工作时的电流各是多少？\n （2） 当S闭合，S1S2都断开时，要使小灯泡正常发光，滑动变阻器接入电路的阻值为多大？\n （3） 当S闭合，S1S2都断开时，滑动变阻器的滑片滑到什么位置时，小灯泡的亮度最暗？此时小灯泡的实际功率是多少？\n （4） S、S1S2都闭合时，调节滑动变阻器的滑片，使电路中的总功率最小，且最小功率为$12\\,\\mathrm{W}$,求R2的阻值。\n [图]",
+  "answerText": "（1）R$_{L}=$ U$_{\\text{额}}^{2}/$ P$_{\\text{额}}=(6\\,\\mathrm{V})$ $^{2}/3\\,\\mathrm{W}=12\\,\\mathrm{\\Omega }$ I$_{\\text{额}}=$ P$_{\\text{额}}/$U$_{\\text{额}}=3\\,\\mathrm{W}$／$6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$\n （2）当S闭合， S$_{1}$\n S$_{2}$都断开时，灯L和滑动变阻器串联。\n U$_{\\text{滑}}=$U- U$_{\\text{额}}=12\\,\\mathrm{V}-6\\,\\mathrm{V}=6\\,\\mathrm{V}$ R= U$_{\\text{滑}}/$I$_{\\text{额}}=6\\,\\mathrm{V}/0.5\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$\n (3) b 0.33\n （4）当S、S$_{1}$S$_{2}$都闭合时，灯L被短路，滑动变阻器和R$_{0}$并联。因电路中的总功率最小，所以滑动变阻器接入电路的阻值最大。\n I$_{\\text{总}}$ $=$ P/U$=18\\,\\mathrm{W}/12\\,\\mathrm{V}=1.5\\,\\mathrm{A}$\n I$_{\\text{滑}}=$U/ R$_{\\text{最大}}=12\\,\\mathrm{V}/24\\,\\mathrm{\\Omega }=0.5\\,\\mathrm{A}$\n I$_{R0}=$ I$_{\\text{总}}-$ I$_{\\text{滑}}=1\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1\\,\\mathrm{A}$\n R$_{0}=$U/ I$_{R0}=12\\,\\mathrm{V}/1\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2014/07/04/23/2014070423591064722678.files/image029.jpg",
+      "local": "images/c1/c1c0cbc0c253e24ffbd2ef91905f2a399571a483.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cbca90950e107cfcd3cf2dee3a91e79e",
+  "textHash": "82bc709b8d7597893505",
+  "crawledAt": "2026-12-12T09:59:13.386Z"
+}

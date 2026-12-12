@@ -1,0 +1,33 @@
+{
+  "id": "bd9432f93cd9663e856328ea0c206fdf",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/9/bba319df.png\">如图电路中，电源电压为$6\\,\\mathrm{V}$不变，滑动变阻器$\\mathrm{R_{2}}$的阻值变化范围是$0-20\\,\\mathrm{\\Omega }$，两只电流表的量程均为$0.6\\,\\mathrm{A}$．当开关S闭合，滑动变阻器的滑片P置于最左端时，电流表$\\mathrm{A_{1}}$的示数是$0.4\\,\\mathrm{A}$．<br>（1）求$\\mathrm{R_{1}}$的阻值；<br>（2）在保证电流表安全的条件下，电路允许消耗的最大功率是多大？<br>（3）在保证电流表安全的条件下，滑动变阻器连入电路的电阻不得小于何值？",
+  "options": [],
+  "answer": "<b>分析</b> （1）分析电路连接，根据并联电路的特点求出$\\mathrm{R_{1}}$的电流及两端电压，由欧姆定律解题；<br>（2）根据并联电路中干路上的电流等于各支路电流之和的特点确定电流表$\\mathrm{A_{1}}$的最大电流，由$P=UI$求最大功率；<br>（3）先根据$\\mathrm{A_{1}}$量程确定干路上的最大电流，根据并联电路的特点，计算$\\mathrm{R_{2}}$的最大电流，由欧姆定律求解．</p><p><b>解答</b> 解：（1）由图可知，R1与R2并联，电流表A1测干路电流$I=0.4\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$电流$\\mathrm{I_{2}}$，<br>滑动变阻器的滑片P置于最左端时，其接入电路的电阻最大，$R_{\\text{大}}=20\\,\\mathrm{\\Omega }$，<br>通过$\\mathrm{R_{2}}$的电流$I_{2}=\\frac{U}{{R}_{\\text{大}}}=\\frac{6V}{20Ω}=0.3\\,\\mathrm{A}$，<br>$\\mathrm{R_{1}}$的电阻：$R_{1}=\\frac{U}{{I}_{1}}=\\frac{U}{I-{I}_{2}}=\\frac{6V}{0.4A-0.3A}=60\\,\\mathrm{\\Omega }$；<br>（2）由两只电流表的量程均为$0.6\\,\\mathrm{A}$可知，干路上最大电流为$I_{\\text{大}}=0.6\\,\\mathrm{A}$<br>电路最大功率：$P=UI_{\\text{大}}=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=3.6\\,\\mathrm{W}$；<br>（3）由图可知，电流$\\mathrm{A_{1}}$最大示数$I_{\\text{大}}=0.6\\,\\mathrm{A}$，<br>通过$\\mathrm{R_{1}}$的电流：$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{60Ω}=0.1\\,\\mathrm{A}$<br>通过$\\mathrm{R_{2}}$的最大电流：I'$_{2}=I_{\\text{大}}-I_{1}=0.6\\,\\mathrm{A}-0.1\\,\\mathrm{A}=0.5\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$<br>$\\mathrm{R_{2}}$接入电路的最小值：$R_{\\text{小}}=\\frac{U}{I{'}_{2}}=\\frac{6V}{0.5A}=12\\,\\mathrm{\\Omega }$．<br> 答：（1）$\\mathrm{R_{1}}$的阻值为$60\\,\\mathrm{\\Omega }$；<br>（2）在保证电流表安全的条件下，电路允许消耗的最大功率是$3.6\\,\\mathrm{W}$；<br>（3）在保证电流表安全的条件下，滑动变阻器连入电路的电阻不得小于$12\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 学生能运用欧姆定律进行正确的计算并能根据计算的结果合理的选择滑动变阻器接入电路的电阻，保障电路的安全．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]如图电路中，电源电压为$6\\,\\mathrm{V}$不变，滑动变阻器$\\mathrm{R_{2}}$的阻值变化范围是$0-20\\,\\mathrm{\\Omega }$，两只电流表的量程均为$0.6\\,\\mathrm{A}$．当开关S闭合，滑动变阻器的滑片P置于最左端时，电流表$\\mathrm{A_{1}}$的示数是$0.4\\,\\mathrm{A}$．\n（1）求$\\mathrm{R_{1}}$的阻值；\n（2）在保证电流表安全的条件下，电路允许消耗的最大功率是多大？\n（3）在保证电流表安全的条件下，滑动变阻器连入电路的电阻不得小于何值？",
+  "answerText": "分析 （1）分析电路连接，根据并联电路的特点求出$\\mathrm{R_{1}}$的电流及两端电压，由欧姆定律解题；\n（2）根据并联电路中干路上的电流等于各支路电流之和的特点确定电流表$\\mathrm{A_{1}}$的最大电流，由$P=UI$求最大功率；\n（3）先根据$\\mathrm{A_{1}}$量程确定干路上的最大电流，根据并联电路的特点，计算$\\mathrm{R_{2}}$的最大电流，由欧姆定律求解．\n解答 解：（1）由图可知，R1与R2并联，电流表A1测干路电流$I=0.4\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$电流$\\mathrm{I_{2}}$，\n滑动变阻器的滑片P置于最左端时，其接入电路的电阻最大，$R_{\\text{大}}=20\\,\\mathrm{\\Omega }$，\n通过$\\mathrm{R_{2}}$的电流$I_{2}=\\frac{U}{{R}_{\\text{大}}}=\\frac{6V}{20Ω}=0.3\\,\\mathrm{A}$，\n$\\mathrm{R_{1}}$的电阻：$R_{1}=\\frac{U}{{I}_{1}}=\\frac{U}{I-{I}_{2}}=\\frac{6V}{0.4A-0.3A}=60\\,\\mathrm{\\Omega }$；\n（2）由两只电流表的量程均为$0.6\\,\\mathrm{A}$可知，干路上最大电流为$I_{\\text{大}}=0.6\\,\\mathrm{A}$\n电路最大功率：$P=UI_{\\text{大}}=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=3.6\\,\\mathrm{W}$；\n（3）由图可知，电流$\\mathrm{A_{1}}$最大示数$I_{\\text{大}}=0.6\\,\\mathrm{A}$，\n通过$\\mathrm{R_{1}}$的电流：$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{60Ω}=0.1\\,\\mathrm{A}$\n通过$\\mathrm{R_{2}}$的最大电流：I'$_{2}=I_{\\text{大}}-I_{1}=0.6\\,\\mathrm{A}-0.1\\,\\mathrm{A}=0.5\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$\n$\\mathrm{R_{2}}$接入电路的最小值：$R_{\\text{小}}=\\frac{U}{I{'}_{2}}=\\frac{6V}{0.5A}=12\\,\\mathrm{\\Omega }$．\n 答：（1）$\\mathrm{R_{1}}$的阻值为$60\\,\\mathrm{\\Omega }$；\n（2）在保证电流表安全的条件下，电路允许消耗的最大功率是$3.6\\,\\mathrm{W}$；\n（3）在保证电流表安全的条件下，滑动变阻器连入电路的电阻不得小于$12\\,\\mathrm{\\Omega }$．\n点评 学生能运用欧姆定律进行正确的计算并能根据计算的结果合理的选择滑动变阻器接入电路的电阻，保障电路的安全．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/9/bba319df.png",
+      "local": "images/dd/dd1a1ff91985f6f0c718921535e0c7319575f48f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 55,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bd9432f93cd9663e856328ea0c206fdf",
+  "textHash": "7c45e5218654d15cfee4",
+  "crawledAt": "2026-12-12T09:20:51.914Z"
+}

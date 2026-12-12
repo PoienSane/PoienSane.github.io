@@ -1,0 +1,45 @@
+{
+  "id": "add8a8f12bec7cbebb4eaad187c7538c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，弹簧测力计下面悬挂一个重$16\\,\\mathrm{N}$的物体，当把物体浸没在水中时，弹簧测力计示数为$10\\,\\mathrm{N}$，此时容器内水的深度为$0.3\\,\\mathrm{m}$（$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$ ， $g=10\\,\\mathrm{N/kg}$），求：<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_ST/SYS201802231818434895369146_ST.001.png\" width=\"136\" height=\"146\"><br>（1）水对容器底部的压强；<br>（2）物体受到水的浮力；<br>（3）物体排开水的体积。</p>",
+  "options": [],
+  "answer": "<br>（1）解：水对容器底部的压强：$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.3\\,\\mathrm{m}=3000\\,\\mathrm{Pa}$；</p><p>答：水对容器底部的压强为$3000\\,\\mathrm{Pa}$；</p><p><br>（2）解：物体受到水的浮力：$F_{\\text{浮}}=G-F_{\\text{拉}}=16\\,\\mathrm{N}-10\\,\\mathrm{N}=6\\,\\mathrm{N}$；</p><p>答：物体受到的水浮力为$6\\,\\mathrm{N}$；</p><p><br>（3）解：由$F_{\\text{浮}}=\\rho gV$排可得，物体排开水的体积：$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_DA/SYS201802231818434895369146_DA.001.png\" width=\"34\" height=\"39\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_DA/SYS201802231818434895369146_DA.002.png\" width=\"116\" height=\"35\" class=\"math-img\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_DA/SYS201802231818434895369146_DA.003.png\" width=\"97\" height=\"22\" class=\"math-img\"> ．</p><p>答：物体排开水的体积为$6\\times 10-4\\,\\mathrm{m}3$．",
+  "analysis": "【解析】（1）根据$P=\\rho gh$求解；</p><p>（2）根据$F_{\\text{浮}}=G-F$拉求解；</p><p>（3）根据$F_{\\text{浮}}=\\rho gV$排求解。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，弹簧测力计下面悬挂一个重$16\\,\\mathrm{N}$的物体，当把物体浸没在水中时，弹簧测力计示数为$10\\,\\mathrm{N}$，此时容器内水的深度为$0.3\\,\\mathrm{m}$（$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$ ， $g=10\\,\\mathrm{N/kg}$），求：\n[图]\n（1）水对容器底部的压强；\n（2）物体受到水的浮力；\n（3）物体排开水的体积。",
+  "answerText": "（1）解：水对容器底部的压强：$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.3\\,\\mathrm{m}=3000\\,\\mathrm{Pa}$；\n答：水对容器底部的压强为$3000\\,\\mathrm{Pa}$；\n（2）解：物体受到水的浮力：$F_{\\text{浮}}=G-F_{\\text{拉}}=16\\,\\mathrm{N}-10\\,\\mathrm{N}=6\\,\\mathrm{N}$；\n答：物体受到的水浮力为$6\\,\\mathrm{N}$；\n（3）解：由$F_{\\text{浮}}=\\rho gV$排可得，物体排开水的体积：$V_{\\text{排}}=$[图]$=$[图][图] ．\n答：物体排开水的体积为$6\\times 10-4\\,\\mathrm{m}3$． 【解析】（1）根据$P=\\rho gh$求解；\n（2）根据$F_{\\text{浮}}=G-F$拉求解；\n（3）根据$F_{\\text{浮}}=\\rho gV$排求解。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_ST/SYS201802231818434895369146_ST.001.png",
+      "local": "images/be/be77b1a0aebc5ce1f1639467f0cc5bbac53d84d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_DA/SYS201802231818434895369146_DA.001.png",
+      "local": "images/5b/5b019f6276e7b98700489e898674702024c17f45.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_DA/SYS201802231818434895369146_DA.002.png",
+      "local": "images/8e/8e19be73e6450b38e5284cb1acf8c6d900e42a12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/18/9bc890dc/SYS201802231818434895369146_DA/SYS201802231818434895369146_DA.003.png",
+      "local": "images/f5/f58bc84811f1eb805ff7599024257bdd1a58cd38.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_add8a8f12bec7cbebb4eaad187c7538c",
+  "textHash": "464cb5ca5e5d2c3b5149",
+  "crawledAt": "2026-12-12T09:00:18.804Z"
+}

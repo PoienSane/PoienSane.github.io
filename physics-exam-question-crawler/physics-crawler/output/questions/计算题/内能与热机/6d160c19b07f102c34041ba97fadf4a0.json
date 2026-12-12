@@ -1,0 +1,49 @@
+{
+  "id": "6d160c19b07f102c34041ba97fadf4a0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如表是某电水壶的铭牌，使用该电水壶把$1.2\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．[$C_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]求： <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_ST/SYS201707192058571793780825_ST.001.png\" width=\"164\" height=\"137\"><br>（1）水吸收的热量；<br>（2）若电水壶产生的热量有90%被水吸收，则此次电流做了多少功；<br>（3）若此次加热时间为$300\\,\\mathrm{s}$，通过计算说明此时电水壶是否正常工作？</p>",
+  "options": [],
+  "answer": "<br>（1）解：水的体积： </p><p>$V=1.2\\,\\mathrm{L}=1.2\\,\\mathrm{dm}3=1.2\\times 10$﹣$3\\,\\mathrm{m}3$，</p><p>由$\\rho =$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.001.png\" width=\"12\" height=\"32\" class=\"math-img\"> 可得，水质量：</p><p>$m=\\rho V=1.0\\times 103\\,\\mathrm{kg/m}3\\times 1.2\\times 10$﹣$3\\,\\mathrm{m}3=1.2\\,\\mathrm{kg}$，</p><p>则水吸收的热量：</p><p>$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 1.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$25^\\circ\\mathrm{C}$）$=3.78\\times 105\\,\\mathrm{J}$</p><p><br>（2）解：由$\\eta =$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.002.png\" width=\"20\" height=\"35\" class=\"math-img\"> $\\times 100\\%$可得，电流做的功： </p><p>W= <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.003.png\" width=\"20\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.004.png\" width=\"66\" height=\"35\" class=\"math-img\"> $=4.2\\times 105\\,\\mathrm{J}$</p><p><br>（3）解：假设电热水壶正常加热$300\\,\\mathrm{s}$，电流做的功：$W=Pt=1500\\,\\mathrm{W}\\times 300\\,\\mathrm{s}=4.5\\times 105\\,\\mathrm{J}$＞$4.2\\times 105\\,\\mathrm{J}$，故此时电水壶不是正常工作",
+  "analysis": "【解析】（1）知道水的体积，根据$m=\\rho V$求出水的质量，又知道水的初温、末温以及比热容，根据$Q_{\\text{吸}}=cm$（t﹣t0）求出水吸收的热量；（2）根据$\\eta =$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.002.png\" width=\"20\" height=\"35\" class=\"math-img\"> $\\times 100\\%$求出电流做的功；（3）根据$W=Pt$求出电流做的功，然后与（2）中计算的结果进行比较，从而确定电热水壶是否正常工作．</p>",
+  "answerIsImage": false,
+  "stemText": "如表是某电水壶的铭牌，使用该电水壶把$1.2\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．[$C_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]求： [图]\n（1）水吸收的热量；\n（2）若电水壶产生的热量有90%被水吸收，则此次电流做了多少功；\n（3）若此次加热时间为$300\\,\\mathrm{s}$，通过计算说明此时电水壶是否正常工作？",
+  "answerText": "（1）解：水的体积： \n$V=1.2\\,\\mathrm{L}=1.2\\,\\mathrm{dm}3=1.2\\times 10$﹣$3\\,\\mathrm{m}3$，\n由$\\rho =$ [图] 可得，水质量：\n$m=\\rho V=1.0\\times 103\\,\\mathrm{kg/m}3\\times 1.2\\times 10$﹣$3\\,\\mathrm{m}3=1.2\\,\\mathrm{kg}$，\n则水吸收的热量：\n$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 1.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$25^\\circ\\mathrm{C}$）$=3.78\\times 105\\,\\mathrm{J}$\n（2）解：由$\\eta =$ [图] $\\times 100\\%$可得，电流做的功： \nW= [图] $=$ [图] $=4.2\\times 105\\,\\mathrm{J}$\n（3）解：假设电热水壶正常加热$300\\,\\mathrm{s}$，电流做的功：$W=Pt=1500\\,\\mathrm{W}\\times 300\\,\\mathrm{s}=4.5\\times 105\\,\\mathrm{J}$＞$4.2\\times 105\\,\\mathrm{J}$，故此时电水壶不是正常工作 【解析】（1）知道水的体积，根据$m=\\rho V$求出水的质量，又知道水的初温、末温以及比热容，根据$Q_{\\text{吸}}=cm$（t﹣t0）求出水吸收的热量；（2）根据$\\eta =$ [图] $\\times 100\\%$求出电流做的功；（3）根据$W=Pt$求出电流做的功，然后与（2）中计算的结果进行比较，从而确定电热水壶是否正常工作．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_ST/SYS201707192058571793780825_ST.001.png",
+      "local": "images/d5/d58928815c89443656f9dd56f6916b8451d4e6e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.001.png",
+      "local": "images/bc/bc5a4be9f83da15c781eb31aaccaf83a930f7a2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.002.png",
+      "local": "images/94/948a2fdc746a8c876d2e240e6d951d1060618233.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.003.png",
+      "local": "images/19/193c9adaf2cb5d6ac5f845eda3384e223c24d1f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058571793780825_DA/SYS201707192058571793780825_DA.004.png",
+      "local": "images/ea/ea00b63cef8881a56813bd2f89c28790c8bfe036.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d160c19b07f102c34041ba97fadf4a0",
+  "textHash": "492f5aa2b87b42eaf948",
+  "crawledAt": "2026-12-12T08:50:41.653Z"
+}

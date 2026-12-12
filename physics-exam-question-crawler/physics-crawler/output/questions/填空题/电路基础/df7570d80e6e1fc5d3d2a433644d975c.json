@@ -1,0 +1,41 @@
+{
+  "id": "df7570d80e6e1fc5d3d2a433644d975c",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路是电热水壶的原理图，设电源电压保持不变，发热板$\\mathrm{R_{3}}$的额定功率为$540\\,\\mathrm{W}$，$10R_{1}=R_{2}$．当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电热水壶处于正常加热状态；当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，电热水壶处于保温状态．保温时发热板的实际功率是正常加热时的1/9，则保温状态时电阻$\\mathrm{R_{2}}$消耗的电功率为________W．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/52850b4d73735.png\"></p>",
+  "options": [],
+  "answer": "171.4",
+  "analysis": "分析：加热状态时，发热板$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联；保温状态时，发热板$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联；因电源的电压不变，根据欧姆定律分别表示出电源的电压，根据$P=I^{2}R$表示出发热板$\\mathrm{R_{3}}$两种状态下消耗的电功率，解方程得出电流之间的关系，再根据$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的电阻关系得出$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$之间的关系，最后根据$P=I^{2}R$求出保温状态时电阻$\\mathrm{R_{2}}$消耗的功率．<br>解答：当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，发热板$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联，电路中的电流为$\\mathrm{I_{1}}$；<br>则$U=I_{1}$（$R_{1}+R_{3}$）--------①<br>$I_{1}^{2}R_{3}=540\\,\\mathrm{W}------------$②<br>当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，发热板$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电路中的电流为$\\mathrm{I_{2}}$；<br>则$U=I_{2}$（$R_{2}+R_{3}$）--------③<br>$I_{2}^{2}R_{3}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/113.png\">$\\times 540\\,\\mathrm{W}=60\\,\\mathrm{W}------$④<br>由②④可得：$I_{1}=3I_{2}-----$⑤<br>由①②⑤和$10R_{1}=R_{2}$，可得：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/6482.png\">$\\mathrm{R_{3}}$，<br>所以保温状态时电阻$\\mathrm{R_{2}}$消耗的功率为：<br>$P=I_{2}^{2}R_{2}=I_{2}^{2}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/6482.png\">$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/6482.png\">$\\times 60\\,\\mathrm{W}\\approx 171.4\\,\\mathrm{W}$．<br>故答案为：171.4．<br>点评：本题考查了串联电路的特点和欧姆定律的应用，以及电功率公式的计算；关键是根据电路的关系和已知功率和电阻关系建立方程，利用比值关系求出电阻$\\mathrm{R_{2}}$消耗的功率．",
+  "answerIsImage": false,
+  "stemText": "如图所示电路是电热水壶的原理图，设电源电压保持不变，发热板$\\mathrm{R_{3}}$的额定功率为$540\\,\\mathrm{W}$，$10R_{1}=R_{2}$．当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电热水壶处于正常加热状态；当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，电热水壶处于保温状态．保温时发热板的实际功率是正常加热时的1/9，则保温状态时电阻$\\mathrm{R_{2}}$消耗的电功率为________W．\n[图]",
+  "answerText": "171.4 分析：加热状态时，发热板$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联；保温状态时，发热板$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联；因电源的电压不变，根据欧姆定律分别表示出电源的电压，根据$P=I^{2}R$表示出发热板$\\mathrm{R_{3}}$两种状态下消耗的电功率，解方程得出电流之间的关系，再根据$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的电阻关系得出$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$之间的关系，最后根据$P=I^{2}R$求出保温状态时电阻$\\mathrm{R_{2}}$消耗的功率．\n解答：当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，发热板$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联，电路中的电流为$\\mathrm{I_{1}}$；\n则$U=I_{1}$（$R_{1}+R_{3}$）--------①\n$I_{1}^{2}R_{3}=540\\,\\mathrm{W}------------$②\n当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，发热板$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电路中的电流为$\\mathrm{I_{2}}$；\n则$U=I_{2}$（$R_{2}+R_{3}$）--------③\n$I_{2}^{2}R_{3}=$[图]$\\times 540\\,\\mathrm{W}=60\\,\\mathrm{W}------$④\n由②④可得：$I_{1}=3I_{2}-----$⑤\n由①②⑤和$10R_{1}=R_{2}$，可得：$R_{2}=$[图]$\\mathrm{R_{3}}$，\n所以保温状态时电阻$\\mathrm{R_{2}}$消耗的功率为：\n$P=I_{2}^{2}R_{2}=I_{2}^{2}\\times$[图]$R_{3}=$[图]$\\times 60\\,\\mathrm{W}\\approx 171.4\\,\\mathrm{W}$．\n故答案为：171.4．\n点评：本题考查了串联电路的特点和欧姆定律的应用，以及电功率公式的计算；关键是根据电路的关系和已知功率和电阻关系建立方程，利用比值关系求出电阻$\\mathrm{R_{2}}$消耗的功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/52850b4d73735.png",
+      "local": "images/35/35834e873047416c3c93a6abd903c66f1473f077.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/113.png",
+      "local": "images/ac/acdddd976f191a19e1e2d81a06ff8ad615be34d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/6482.png",
+      "local": "images/de/de8862c7e0619b7914ced43529eeb8c554cb71cb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_df7570d80e6e1fc5d3d2a433644d975c",
+  "textHash": "fa9e6366675f9a59881b",
+  "crawledAt": "2026-12-12T09:29:27.129Z"
+}

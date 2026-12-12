@@ -1,0 +1,45 @@
+{
+  "id": "aa232e43be61b21a2fe0fa036fe1acab",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528572934943f.png\">（1）如图中的甲是用水来冷却热牛奶的示意图．图乙是记录牛奶、水的温度随时间变化的图象，图中表示热奶温度随时间变化的曲线应是______（填写“Ⅰ”或“Ⅱ”）；图中A点的物理意义是______．若水的质量为$1.5\\,\\mathrm{kg}$，在这个过程中水吸收的热量是多少？<br>（2）用蓄电池给某电器供电，当电流为$10\\,\\mathrm{A}$时可持续放电120S，现在把电流变为$2\\,\\mathrm{A}$，那么放电时间为多少秒？</p>",
+  "options": [],
+  "answer": "解：<br>（1）用水来冷却牛奶，热牛奶的温度是逐渐降低的，所以热牛奶温度随时间变化的曲线应是1；<br>A点温度为$18^\\circ\\mathrm{C}$，它是牛奶和水混合后的共同温度；<br>这个过程中水吸收的热量：<br>$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$18^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）$=5.04\\times 10^{4}\\,\\mathrm{J}$；<br>（2）第一种情况放电时，由I=<img src=\"https://thumb.zyjl.cn/pic5/latex/176967.png\">得：<br>$Q=It=10\\,\\mathrm{A}\\times 120S=1200\\,\\mathrm{C}$，<br>第二种情况放电时，由于电量不变，t′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/396376.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/396377.png\">$=600\\,\\mathrm{s}$．<br>故答案为：<br>（1）1；牛奶和水混合温度，混合温度是$18^\\circ\\mathrm{C}$吸收；在这个过程中水吸收的热量是$5.04\\times 10^{4}\\,\\mathrm{J}$；<br>（2）把电流变为$2\\,\\mathrm{A}$，那么放电时间为$600\\,\\mathrm{s}$．<br>分析：（1）图象可以告诉我们很多知识，用水来冷却牛奶，热牛奶的温度是逐渐降低的，所以温度随时间降低的是热牛奶的温度随时间图象；看图可以发现最后水和牛奶的温度将趋于一致，这个温度是它们进行热传递后的温度，即混合后的共同温度，在这个过程中水吸收的热量可以根据$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）求出．<br>（2）知道放电时间和放电电流，利用$Q=It$求蓄电池储存电量；把电流变为$2\\,\\mathrm{A}$，再利用公式t=<img src=\"https://thumb.zyjl.cn/pic5/latex/176967.png\">求放电时间．<br>点评：第一问主要考查了学生对于图象的分析能力，学生要能从图象上找到我们所需要的信息，另外就是吸热公式的应用．<br>第二问考查了电流定义式及其变形公式的掌握和运用，知道蓄电池储存电量相同是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（1）如图中的甲是用水来冷却热牛奶的示意图．图乙是记录牛奶、水的温度随时间变化的图象，图中表示热奶温度随时间变化的曲线应是______（填写“Ⅰ”或“Ⅱ”）；图中A点的物理意义是______．若水的质量为$1.5\\,\\mathrm{kg}$，在这个过程中水吸收的热量是多少？\n（2）用蓄电池给某电器供电，当电流为$10\\,\\mathrm{A}$时可持续放电120S，现在把电流变为$2\\,\\mathrm{A}$，那么放电时间为多少秒？",
+  "answerText": "解：\n（1）用水来冷却牛奶，热牛奶的温度是逐渐降低的，所以热牛奶温度随时间变化的曲线应是1；\nA点温度为$18^\\circ\\mathrm{C}$，它是牛奶和水混合后的共同温度；\n这个过程中水吸收的热量：\n$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$18^\\circ\\mathrm{C}-10^\\circ\\mathrm{C}$）$=5.04\\times 10^{4}\\,\\mathrm{J}$；\n（2）第一种情况放电时，由I=[图]得：\n$Q=It=10\\,\\mathrm{A}\\times 120S=1200\\,\\mathrm{C}$，\n第二种情况放电时，由于电量不变，t′$=$[图]$=$[图]$=600\\,\\mathrm{s}$．\n故答案为：\n（1）1；牛奶和水混合温度，混合温度是$18^\\circ\\mathrm{C}$吸收；在这个过程中水吸收的热量是$5.04\\times 10^{4}\\,\\mathrm{J}$；\n（2）把电流变为$2\\,\\mathrm{A}$，那么放电时间为$600\\,\\mathrm{s}$．\n分析：（1）图象可以告诉我们很多知识，用水来冷却牛奶，热牛奶的温度是逐渐降低的，所以温度随时间降低的是热牛奶的温度随时间图象；看图可以发现最后水和牛奶的温度将趋于一致，这个温度是它们进行热传递后的温度，即混合后的共同温度，在这个过程中水吸收的热量可以根据$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）求出．\n（2）知道放电时间和放电电流，利用$Q=It$求蓄电池储存电量；把电流变为$2\\,\\mathrm{A}$，再利用公式t=[图]求放电时间．\n点评：第一问主要考查了学生对于图象的分析能力，学生要能从图象上找到我们所需要的信息，另外就是吸热公式的应用．\n第二问考查了电流定义式及其变形公式的掌握和运用，知道蓄电池储存电量相同是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528572934943f.png",
+      "local": "images/29/298cd4b28c3da8ea3641908d77a26e5f9f563785.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176967.png",
+      "local": "images/ce/ce5019ce3d7da3a12b9b3fc4dfd428489712a681.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/396376.png",
+      "local": "images/ce/ce86d309d43bacf2d1d85375c6f9c62ca7e429ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/396377.png",
+      "local": "images/99/999d182ea6262f6b37a8b3ed849760c088cd6e5b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aa232e43be61b21a2fe0fa036fe1acab",
+  "textHash": "88ca97e922e7a6aa6e31",
+  "crawledAt": "2026-12-12T09:08:59.444Z"
+}

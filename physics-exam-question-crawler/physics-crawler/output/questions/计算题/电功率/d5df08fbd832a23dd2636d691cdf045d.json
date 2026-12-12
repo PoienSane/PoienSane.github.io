@@ -1,0 +1,33 @@
+{
+  "id": "d5df08fbd832a23dd2636d691cdf045d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．图甲是一种电热暖手宝，其主要参数如图乙所示．袋内通常用水来充当吸热或放热的物质，是因为水的比热容较大．使用前要先给其通电加热，当此电热暖手宝正常工作，暖手宝内水的温度由原来的$5^\\circ\\mathrm{C}$上升至$65^\\circ\\mathrm{C}$时，指示灯熄灭．<br><br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/80/d636f5fb.png\"><br>（1）暖手宝完成上述加热过程水需要吸收多少热量？<br>（2）暖手宝正常工作时加热丝的电阻是多少？<br>（3）若此暖手宝的电热效率是84%，在额定电压下完成上述加热过程需要多长时间？",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道水的体积，利用密度公式求水的质量，知道水温度的变化，根据热量的计算公式$Q_{\\text{吸}}=cm\\Delta t$计算出水吸收的热量；<br>（2）根据电阻的计算公式计算即可；<br>（3）若此暖手宝的电热效率是84%，所以$W\\times 84\\%$═$Q_{\\text{吸}}$，再根据$W=Pt$即可求出加热时间．</p><p><b>解答</b> 解：<br>（1）温度从$5^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$，此过程中水吸收的热量是<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$65^\\circ\\mathrm{C}-5^\\circ\\mathrm{C}$）$=2.52\\times 10^{5}\\,\\mathrm{J}$；<br>（2）暖手宝正常工作时的电阻R=$\\frac{{U}^{2}}{P}=\\frac{（220V）^{2}}{500W}=96.8\\,\\mathrm{\\Omega }$；<br>（3）因为$W\\times 84\\%$═$Q_{\\text{吸}}$，所以W=\\frac{{Q}_{吸}}{84%}$=$\\frac{2.52×1{0}^{5}J}{84%}$=3\\times 10^{5}\\,\\mathrm{J}$，<br>有因为$W=Pt$，所以t=$\\frac{W}{P}=\\frac{3×1{0}^{5}J}{500W}=600\\,\\mathrm{s}=10\\,\\mathrm{min}$．<br>答：暖手宝完成上述加热过程水需要吸收$2.52\\times 10^{5}\\,\\mathrm{J}$热量；<br>（2）暖手宝正常工作时加热丝的电阻是$96.8\\,\\mathrm{\\Omega }$；<br>（3）若此暖手宝的电热效率是84%，在额定电压下完成上述加热过程需要$10\\,\\mathrm{min}$．</p><p><b>点评</b> 本题由电热水袋入手考查相关的物理知识，关键是对公式的灵活运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．图甲是一种电热暖手宝，其主要参数如图乙所示．袋内通常用水来充当吸热或放热的物质，是因为水的比热容较大．使用前要先给其通电加热，当此电热暖手宝正常工作，暖手宝内水的温度由原来的$5^\\circ\\mathrm{C}$上升至$65^\\circ\\mathrm{C}$时，指示灯熄灭．\n[图]\n（1）暖手宝完成上述加热过程水需要吸收多少热量？\n（2）暖手宝正常工作时加热丝的电阻是多少？\n（3）若此暖手宝的电热效率是84%，在额定电压下完成上述加热过程需要多长时间？",
+  "answerText": "分析 （1）知道水的体积，利用密度公式求水的质量，知道水温度的变化，根据热量的计算公式$Q_{\\text{吸}}=cm\\Delta t$计算出水吸收的热量；\n（2）根据电阻的计算公式计算即可；\n（3）若此暖手宝的电热效率是84%，所以$W\\times 84\\%$═$Q_{\\text{吸}}$，再根据$W=Pt$即可求出加热时间．\n解答 解：\n（1）温度从$5^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$，此过程中水吸收的热量是\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$65^\\circ\\mathrm{C}-5^\\circ\\mathrm{C}$）$=2.52\\times 10^{5}\\,\\mathrm{J}$；\n（2）暖手宝正常工作时的电阻R=$\\frac{{U}^{2}}{P}=\\frac{（220V）^{2}}{500W}=96.8\\,\\mathrm{\\Omega }$；\n（3）因为$W\\times 84\\%$═$Q_{\\text{吸}}$，所以W=\\frac{{Q}_{吸}}{84%}$=$\\frac{2.52×1{0}^{5}J}{84%}$=3\\times 10^{5}\\,\\mathrm{J}$，\n有因为$W=Pt$，所以t=$\\frac{W}{P}=\\frac{3×1{0}^{5}J}{500W}=600\\,\\mathrm{s}=10\\,\\mathrm{min}$．\n答：暖手宝完成上述加热过程水需要吸收$2.52\\times 10^{5}\\,\\mathrm{J}$热量；\n（2）暖手宝正常工作时加热丝的电阻是$96.8\\,\\mathrm{\\Omega }$；\n（3）若此暖手宝的电热效率是84%，在额定电压下完成上述加热过程需要$10\\,\\mathrm{min}$．\n点评 本题由电热水袋入手考查相关的物理知识，关键是对公式的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/80/d636f5fb.png",
+      "local": "images/fe/fef10a112491410606ca0599ce82f2d7e309cba1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 2,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d5df08fbd832a23dd2636d691cdf045d",
+  "textHash": "a356d31cefbb48c4fcf0",
+  "crawledAt": "2026-12-11T14:06:49.930Z"
+}

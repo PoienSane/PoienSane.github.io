@@ -1,0 +1,53 @@
+{
+  "id": "0c29321f4b43e2f59174ef5179a1b2e7",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江西省景德镇市中考物理模拟试卷（五）（解析版）",
+  "year": "2012",
+  "province": "江西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "前些日子，小亮的妈妈买了一个“天际”牌自动电热水壶送给爷爷，其铭牌如右表．小亮为了给爷爷说明电热水壶的使用方法，他接水至800ml刻度，然后把壶放在加热座上，拨开开关，$5\\,\\mathrm{min}$后水烧开，水壶自动断电．已知水的初温为$20^\\circ\\mathrm{C}$．<br><table><tbody><tr><td colspan=\"2\">自动电热水壶</td></tr><tr><td>型号</td><td>ZDH100B</td></tr><tr><td>电源</td><td>$220\\,\\mathrm{V}$ $50\\,\\mathrm{Hz}$</td></tr><tr><td>额定功率</td><td>$1100\\,\\mathrm{W}$</td></tr><tr><td>容量</td><td>800ml</td></tr><tr><td>编号</td><td>H8017664</td></tr></tbody></table>（1）这壶水吸收的热量为多少？<br>（2）烧水时家中电压为$220\\,\\mathrm{V}$，求电热水壶的热效率．<br>（3）在用电高峰，电路中的实际电压降为$198\\,\\mathrm{V}$，这时电热水壶的实际功率为多大？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道水的体积，利用密度公式求水的质量，又知道水的初温和末温、水的比热容，根据吸热公式$Q_{\\text{吸}}=cm\\Delta t$计算出水吸收的热量（有用能量）；<br>（2）已知额定功率和通电时间，根据公式$W=Pt$求出消耗的电能（总能量）；水吸收的热量与消耗电能的比值就等于电热水壶的热效率；<br>（3）根据铭牌（额定电压、额定功率）求出电热水壶的电阻，再利用电功率公式求实际电压下的实际功率．<br><em>解答：</em>解：（1）水的质量：<br>$m=\\rho V=1\\,\\mathrm{g/cm^{3}}\\times 800\\,\\mathrm{cm^{3}}=800\\,\\mathrm{g}=0.8\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.8\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=2.688\\times 10^{5}\\,\\mathrm{J}$，<br>（2）电热水壶消耗的电能：<br>$W_{\\text{电}}=Pt=1100\\,\\mathrm{W}\\times 300\\,\\mathrm{s}=3.3\\times 10^{5}\\,\\mathrm{J}$，<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/1.png\">$\\approx 81.5\\%$；<br>（3）电热水壶的电阻：<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/3.png\">$=44\\,\\mathrm{\\Omega }$，<br>实际功率：<br>$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/5.png\">$=891\\,\\mathrm{W}$．<br>答：（1）这壶水吸收的热量为$2.688\\times 10^{5}\\,\\mathrm{J}$；<br>（2）烧水时家中电压为$220\\,\\mathrm{V}$，电热水壶的热效率为81.5%；<br>（3）在用电高峰，电路中的实际电压降为$198\\,\\mathrm{V}$，这时电热水壶的实际功率为$891\\,\\mathrm{W}$．<br><em>点评：</em>本题考查吸热公式、电功率公式以及热效率公式的应用，知识点多、联系实际生活，属于中考常见题型，从电热水壶铭牌得出相关信息是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "前些日子，小亮的妈妈买了一个“天际”牌自动电热水壶送给爷爷，其铭牌如右表．小亮为了给爷爷说明电热水壶的使用方法，他接水至800ml刻度，然后把壶放在加热座上，拨开开关，$5\\,\\mathrm{min}$后水烧开，水壶自动断电．已知水的初温为$20^\\circ\\mathrm{C}$．\n自动电热水壶 | \n型号 | ZDH100B | \n电源 | $220\\,\\mathrm{V}$ $50\\,\\mathrm{Hz}$ | \n额定功率 | $1100\\,\\mathrm{W}$ | \n容量 | 800ml | \n编号 | H8017664 | \n（1）这壶水吸收的热量为多少？\n（2）烧水时家中电压为$220\\,\\mathrm{V}$，求电热水壶的热效率．\n（3）在用电高峰，电路中的实际电压降为$198\\,\\mathrm{V}$，这时电热水壶的实际功率为多大？",
+  "answerText": "分析：（1）知道水的体积，利用密度公式求水的质量，又知道水的初温和末温、水的比热容，根据吸热公式$Q_{\\text{吸}}=cm\\Delta t$计算出水吸收的热量（有用能量）；\n（2）已知额定功率和通电时间，根据公式$W=Pt$求出消耗的电能（总能量）；水吸收的热量与消耗电能的比值就等于电热水壶的热效率；\n（3）根据铭牌（额定电压、额定功率）求出电热水壶的电阻，再利用电功率公式求实际电压下的实际功率．\n解答：解：（1）水的质量：\n$m=\\rho V=1\\,\\mathrm{g/cm^{3}}\\times 800\\,\\mathrm{cm^{3}}=800\\,\\mathrm{g}=0.8\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.8\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=2.688\\times 10^{5}\\,\\mathrm{J}$，\n（2）电热水壶消耗的电能：\n$W_{\\text{电}}=Pt=1100\\,\\mathrm{W}\\times 300\\,\\mathrm{s}=3.3\\times 10^{5}\\,\\mathrm{J}$，\n$\\eta =$[图]$=$[图]$\\approx 81.5\\%$；\n（3）电热水壶的电阻：\nR=[图]$=$[图]$=44\\,\\mathrm{\\Omega }$，\n实际功率：\n$P_{\\text{实}}=$[图]$=$[图]$=891\\,\\mathrm{W}$．\n答：（1）这壶水吸收的热量为$2.688\\times 10^{5}\\,\\mathrm{J}$；\n（2）烧水时家中电压为$220\\,\\mathrm{V}$，电热水壶的热效率为81.5%；\n（3）在用电高峰，电路中的实际电压降为$198\\,\\mathrm{V}$，这时电热水壶的实际功率为$891\\,\\mathrm{W}$．\n点评：本题考查吸热公式、电功率公式以及热效率公式的应用，知识点多、联系实际生活，属于中考常见题型，从电热水壶铭牌得出相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/0.png",
+      "local": "images/3a/3a30276ced1a18268906fc606a24d1f2e954a95e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/1.png",
+      "local": "images/ef/eff56449ee6a284489bef68caf2b248ecbbc5abd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/2.png",
+      "local": "images/87/87c4959412ce55f3ff83618f6a3cdc5c5f7b1e8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/3.png",
+      "local": "images/0d/0dcd98bb0ebe2c2669e551e236522a1d735a7ab3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/4.png",
+      "local": "images/b5/b5360e21a391092c69a22113718ed81a60b08810.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140351151792528/SYS201310241403511517925022_DA/5.png",
+      "local": "images/95/9548986cd085dc84118e2c6600fa6d59c5c57469.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0c29321f4b43e2f59174ef5179a1b2e7",
+  "textHash": "57096c45ae2fded71e84",
+  "crawledAt": "2026-12-12T10:01:57.510Z"
+}

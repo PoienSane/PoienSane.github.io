@@ -1,0 +1,33 @@
+{
+  "id": "431f57cefb3cf151ecffa69d2464e285",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>请你用电源一只，两只灯泡，开关和导线各若干，设计一个可实现串、并联相互转换的电路，画出电路图，并说明转换的方法．</p>",
+  "options": [],
+  "answer": "解：可先连成一个完整的串联电路，然后通过添加导线来完成并联电路，再在合适的位置补上开关；如图所示：<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284e0fa897e2.png\"><br>①仅闭合$\\mathrm{S_{1}}$时，两灯串联；<br>②断开开关$\\mathrm{S_{1}}$，同时闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$时，两灯并联．<br>分析：根据串并联电路的特点设计即可，在电路中可以增加开关来控制电路连接方式．<br>点评：会根据实物图画电路图，会按要求设计串联电路和并联电路．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "请你用电源一只，两只灯泡，开关和导线各若干，设计一个可实现串、并联相互转换的电路，画出电路图，并说明转换的方法．",
+  "answerText": "解：可先连成一个完整的串联电路，然后通过添加导线来完成并联电路，再在合适的位置补上开关；如图所示：\n[图]\n①仅闭合$\\mathrm{S_{1}}$时，两灯串联；\n②断开开关$\\mathrm{S_{1}}$，同时闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$时，两灯并联．\n分析：根据串并联电路的特点设计即可，在电路中可以增加开关来控制电路连接方式．\n点评：会根据实物图画电路图，会按要求设计串联电路和并联电路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284e0fa897e2.png",
+      "local": "images/32/327cca3508d84f21622e4996f457397975bd4367.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_431f57cefb3cf151ecffa69d2464e285",
+  "textHash": "90f28c5e6cd864719475",
+  "crawledAt": "2026-12-12T10:03:56.690Z"
+}

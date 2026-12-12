@@ -1,0 +1,33 @@
+{
+  "id": "bb7f94f0cc5b3ef0c3f9ec2d0d7d7c19",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．小明的妈妈为了改善早餐的营养，买了一台全自动豆浆机．下表是这个豆浆机的主要技术参数．如图甲所示是豆浆机的主要结构：中间部位是一个带动刀头的电动机，用来将原料进行粉碎打浆；外部是一个金属圆环形状的电热管，用来对液体加热煮沸．图乙是豆浆机正常工作做一次豆浆的过程中电热管和电动机交替工作时的“P-t”图象．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201507/214/bdb0e0de.png\"><br><table><tbody><tr><td>型 号</td><td>SYL-624</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>频 率</td><td>$50\\,\\mathrm{Hz}$</td></tr><tr><td>电动机功率</td><td>$120\\,\\mathrm{W}$</td></tr><tr><td>加热功率</td><td>$1210\\,\\mathrm{W}$</td></tr><tr><td>容 量</td><td>1000mL</td></tr></tbody></table>请解答下列问题：<br>（1）豆浆机正常加热时电热管的电阻是多少？<br>（2）豆浆机加热一次可以将$1\\,\\mathrm{kg}$的豆浆温度升高$40^\\circ\\mathrm{C}$，豆浆比热容按$4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）计算，该豆浆机加热时的效率是多少？<br>（3）豆浆机正常工作做一次豆浆，总共消耗的电能是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）豆浆机正常加热时的功率和额定功率相等，根据$P=UI=\\frac{{U}^{2}}{R}$求出电热管的电阻；<br>（2）知道豆浆的质量和比热容以及温度的变化量，根据$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出豆浆吸收的热量，由图象可知加热一次的时间，根据P=$\\frac{W}{t}$求出消耗的电能，利用$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%$求出该豆浆机加热时的效率；<br>（3）由图象可知加热管和电动机公式的时间，根据P=$\\frac{W}{t}$求出它们分别消耗的电能，两者之和即为总共消耗的电能．</p><p><b>解答</b> 解：（1）由$P=UI=\\frac{{U}^{2}}{R}$可得，豆浆机正常加热时电热管的电阻：<br>R=$\\frac{{U}^{2}}{{P}_{1}}=\\frac{（220V）^{2}}{1210W}=40\\,\\mathrm{\\Omega }$；<br>（2）豆浆吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times 40^\\circ\\mathrm{C}$<br>$=1.68\\times 10^{5}\\,\\mathrm{J}$，<br>由乙图可知，豆浆机加热一次时间：<br>$t=3\\,\\mathrm{min}=180\\,\\mathrm{s}$，<br>由P=$\\frac{W}{t}$可得，豆浆机消耗电能：<br>$W=Pt=1210\\,\\mathrm{W}\\times 180\\,\\mathrm{s}=2.178\\times 10^{5}\\,\\mathrm{J}$，<br>豆浆机加热时的效率：<br>$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%=\\frac{1.68×1{0}^{5}J}{2.178×1{0}^{5}J}\\times 100\\%\\approx 77.1\\%$；<br>（3）由乙图可知，加热时间$t_{1}=9\\,\\mathrm{min}=540\\,\\mathrm{s}$，电动机工作时间$t_{2}=2\\,\\mathrm{min}=120\\,\\mathrm{s}$，<br>加热消耗的功率：<br>$W_{1}=P_{1}\\,\\mathrm{t}_{1}=1210\\,\\mathrm{W}\\times 540\\,\\mathrm{s}=653400\\,\\mathrm{J}$，<br>电动机工作消耗的电能：<br>$W_{2}=P_{2}\\,\\mathrm{t}_{2}=120\\,\\mathrm{W}\\times 2\\times 60\\,\\mathrm{s}=14400\\,\\mathrm{J}$，<br>豆浆机正常工作做一次豆浆总共消耗的电能：<br>$W=W_{1}+W_{2}=653400\\,\\mathrm{J}+14400\\,\\mathrm{J}=667800\\,\\mathrm{J}$．<br>答：（1）豆浆机正常加热时电热管的电阻是$40\\,\\mathrm{\\Omega }$；<br>（2）该豆浆机加热时的效率是77.1%；<br>（3）豆浆机正常工作做一次豆浆，总共消耗的电能是$667800\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了电功与热量的综合计算，涉及到电功率公式、吸热公式、电功公式、效率公式的灵活应用，关键是从乙图中读出加热时间和电动机工作的时间．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．小明的妈妈为了改善早餐的营养，买了一台全自动豆浆机．下表是这个豆浆机的主要技术参数．如图甲所示是豆浆机的主要结构：中间部位是一个带动刀头的电动机，用来将原料进行粉碎打浆；外部是一个金属圆环形状的电热管，用来对液体加热煮沸．图乙是豆浆机正常工作做一次豆浆的过程中电热管和电动机交替工作时的“P-t”图象．\n[图]\n型 号 | SYL-624 | \n额定电压 | $220\\,\\mathrm{V}$ | \n频 率 | $50\\,\\mathrm{Hz}$ | \n电动机功率 | $120\\,\\mathrm{W}$ | \n加热功率 | $1210\\,\\mathrm{W}$ | \n容 量 | 1000mL | \n请解答下列问题：\n（1）豆浆机正常加热时电热管的电阻是多少？\n（2）豆浆机加热一次可以将$1\\,\\mathrm{kg}$的豆浆温度升高$40^\\circ\\mathrm{C}$，豆浆比热容按$4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）计算，该豆浆机加热时的效率是多少？\n（3）豆浆机正常工作做一次豆浆，总共消耗的电能是多少？",
+  "answerText": "分析 （1）豆浆机正常加热时的功率和额定功率相等，根据$P=UI=\\frac{{U}^{2}}{R}$求出电热管的电阻；\n（2）知道豆浆的质量和比热容以及温度的变化量，根据$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出豆浆吸收的热量，由图象可知加热一次的时间，根据P=$\\frac{W}{t}$求出消耗的电能，利用$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%$求出该豆浆机加热时的效率；\n（3）由图象可知加热管和电动机公式的时间，根据P=$\\frac{W}{t}$求出它们分别消耗的电能，两者之和即为总共消耗的电能．\n解答 解：（1）由$P=UI=\\frac{{U}^{2}}{R}$可得，豆浆机正常加热时电热管的电阻：\nR=$\\frac{{U}^{2}}{{P}_{1}}=\\frac{（220V）^{2}}{1210W}=40\\,\\mathrm{\\Omega }$；\n（2）豆浆吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times 40^\\circ\\mathrm{C}$\n$=1.68\\times 10^{5}\\,\\mathrm{J}$，\n由乙图可知，豆浆机加热一次时间：\n$t=3\\,\\mathrm{min}=180\\,\\mathrm{s}$，\n由P=$\\frac{W}{t}$可得，豆浆机消耗电能：\n$W=Pt=1210\\,\\mathrm{W}\\times 180\\,\\mathrm{s}=2.178\\times 10^{5}\\,\\mathrm{J}$，\n豆浆机加热时的效率：\n$\\eta =\\frac{{Q}_{\\text{吸}}}{W}\\times 100\\%=\\frac{1.68×1{0}^{5}J}{2.178×1{0}^{5}J}\\times 100\\%\\approx 77.1\\%$；\n（3）由乙图可知，加热时间$t_{1}=9\\,\\mathrm{min}=540\\,\\mathrm{s}$，电动机工作时间$t_{2}=2\\,\\mathrm{min}=120\\,\\mathrm{s}$，\n加热消耗的功率：\n$W_{1}=P_{1}\\,\\mathrm{t}_{1}=1210\\,\\mathrm{W}\\times 540\\,\\mathrm{s}=653400\\,\\mathrm{J}$，\n电动机工作消耗的电能：\n$W_{2}=P_{2}\\,\\mathrm{t}_{2}=120\\,\\mathrm{W}\\times 2\\times 60\\,\\mathrm{s}=14400\\,\\mathrm{J}$，\n豆浆机正常工作做一次豆浆总共消耗的电能：\n$W=W_{1}+W_{2}=653400\\,\\mathrm{J}+14400\\,\\mathrm{J}=667800\\,\\mathrm{J}$．\n答：（1）豆浆机正常加热时电热管的电阻是$40\\,\\mathrm{\\Omega }$；\n（2）该豆浆机加热时的效率是77.1%；\n（3）豆浆机正常工作做一次豆浆，总共消耗的电能是$667800\\,\\mathrm{J}$．\n点评 本题考查了电功与热量的综合计算，涉及到电功率公式、吸热公式、电功公式、效率公式的灵活应用，关键是从乙图中读出加热时间和电动机工作的时间．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201507/214/bdb0e0de.png",
+      "local": "images/b3/b369809ae4e6376431958c589a3feff84b03de75.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_bb7f94f0cc5b3ef0c3f9ec2d0d7d7c19",
+  "textHash": "dc1f05f13c07ccb53b01",
+  "crawledAt": "2026-12-12T08:53:44.377Z"
+}

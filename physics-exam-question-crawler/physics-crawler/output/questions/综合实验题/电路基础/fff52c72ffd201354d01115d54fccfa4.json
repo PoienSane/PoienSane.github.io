@@ -1,0 +1,89 @@
+{
+  "id": "fff52c72ffd201354d01115d54fccfa4",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏省扬州市仪征市大仪中学九年级（上）期末物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在“测定小灯泡的电功率”的实验中，小明同学选用的小灯泡的额定电压为$2.5\\,\\mathrm{V}$，电阻约为$8\\,\\mathrm{\\Omega }$，滑动变阻器的最大阻值为$10\\,\\mathrm{\\Omega }$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_ST/images0.png\"><br>（1）为顺利完成实验，现有电压为$4.5\\,\\mathrm{V}$和$6\\,\\mathrm{V}$的两电池组可供选择，则______．<br>A．只能选择$4.5\\,\\mathrm{V}$的电池组 B．只能选择$6\\,\\mathrm{V}$的电池组<br>C．两电池组均可选用 D．须将其变成$10.5\\,\\mathrm{V}$的电池组使用<br>（2）请用笔画线代替导线，按照图甲所示的电路图，将图乙中的实物电路连接完整（导线不得交叉，且要求闭合开关前滑动变阻器连入电路的电阻最大）．<br>（3）移动变阻器的滑片，使电压表的示数为$2.5\\,\\mathrm{V}$，此时电流表示数如图丙所示，其值为______A，小灯泡的额定功率为______W．<br>（4）小明的同学小惠在借助上述实验器材完成实验时，不小心将电流表损坏，由于没有多余的电流表更换，老师取走电流表，并拿来一个电阻箱代替滑动变阻器接在原电路中．<br>①闭合开关后，发现灯泡不发光，电压表的示数等于电源电压，则故障的原因可能是灯泡______（选填“短路”或“断路”）；<br>②排除故障后，当小灯泡在额定电压下工作时，电阻箱接入电路的阻值为$R_{}$，则计算小灯泡额定功率的表达式为______．（电源电压恒定不变）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）额定电压下灯泡的电压和额定电压相等，根据欧姆定律求出此时电路中电流的大约值，再根据串联电路的电压特点求出滑动变阻器两端的电压，根据欧姆定律求出滑动变阻器接入电路的电阻，最后结合滑动变阻器的最大阻值即可判断所需电源的电压．<br>（2）根据灯泡的额定电压和额定电流确定电表的量程，且电压表与灯泡并联，电流表与灯泡串联，滑动变阻器按一上一下的原则与开关串联．<br>（3）根据电流表的量程和分度值读出电流表的示数，根据$P=UI$求出小灯泡的额定功率．<br>（4）①电压表的示数等于电源电压，说明电压表串联在电路中测电源的电压，即电压表并联的部分断路；<br>②由题意可知，电阻箱与灯泡串联，根据串联电路的电压特点求出当小灯泡在额定电压下工作时电阻箱两端的电压，根据欧姆定律求出电路中的电流，根据$P=UI$得出小灯泡额定功率的表达式．<br><em>解答：</em>解：（1）由电路图可知，灯泡与滑动变阻器串联，<br>当灯泡正常发光时电路中的电流大约为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/2.png\">A，<br>若电源的电压$U=4.5\\,\\mathrm{V}$，则滑动变阻器两端的电压$U_{\\text{滑}}=U-U_{L}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，滑动变阻器接入电路的电阻$R_{\\text{滑}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/4.png\">$=6.4\\,\\mathrm{\\Omega }$＜$10\\,\\mathrm{\\Omega }$，此电源可用；<br>若电源的电压$U=6\\,\\mathrm{V}$，则滑动变阻器两端的电压$U_{\\text{滑}}=U-U_{L}=6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$，滑动变阻器接入电路的电阻$R_{\\text{滑}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/6.png\">$=11.2\\,\\mathrm{\\Omega }$＞$10\\,\\mathrm{\\Omega }$，故$6\\,\\mathrm{V}$或大于$6\\,\\mathrm{V}$的电源不可用；<br>故选A．<br>（2）灯泡的额定电压为$2.5\\,\\mathrm{V}$＜$3\\,\\mathrm{V}$，所以电压表的量程为0～$3\\,\\mathrm{V}$，且与灯泡并联；灯泡的额定电流大约为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/7.png\">A＜$0.6\\,\\mathrm{A}$，所以电流表的量程为0～$0.6\\,\\mathrm{A}$，且与灯泡串联；滑动变阻器按一上一下的原则与开关串联，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/images8.png\"><br>（3）电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，通过灯泡的电流为$0.28\\,\\mathrm{A}$，<br>灯泡的额定功率为$P=UI=2.5\\,\\mathrm{V}\\times 0.28\\,\\mathrm{A}=0.7\\,\\mathrm{W}$．<br>（4）①灯泡不发光，电压表的示数等于电源电压说明电压表串联在电路中测电源的电压，即电压表并联的灯泡断路；<br>②当小灯泡在额定电压下工作时，<br>电阻箱两端的电压$U_{\\text{电阻箱}}=U-U_{L}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，<br>电路中的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/9.png\">，<br>灯泡的额定功率$P=U_{L}I=2.5\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/11.png\">．<br>故答案为：（1）A；（2）如上图所示；（3）0.28；0.7；（4）①断路；②<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/12.png\">．<br><em>点评：</em>本题考查了“测定小灯泡的电功率”的实验，涉及到了电源的选择、电流表和电压表量程的选择、实物电路图的连接、电路故障的判断、欧姆定律和电功率公式的应用等，综合强，给解题带来了困难．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在“测定小灯泡的电功率”的实验中，小明同学选用的小灯泡的额定电压为$2.5\\,\\mathrm{V}$，电阻约为$8\\,\\mathrm{\\Omega }$，滑动变阻器的最大阻值为$10\\,\\mathrm{\\Omega }$．\n[图]\n（1）为顺利完成实验，现有电压为$4.5\\,\\mathrm{V}$和$6\\,\\mathrm{V}$的两电池组可供选择，则______．\nA．只能选择$4.5\\,\\mathrm{V}$的电池组 B．只能选择$6\\,\\mathrm{V}$的电池组\nC．两电池组均可选用 D．须将其变成$10.5\\,\\mathrm{V}$的电池组使用\n（2）请用笔画线代替导线，按照图甲所示的电路图，将图乙中的实物电路连接完整（导线不得交叉，且要求闭合开关前滑动变阻器连入电路的电阻最大）．\n（3）移动变阻器的滑片，使电压表的示数为$2.5\\,\\mathrm{V}$，此时电流表示数如图丙所示，其值为______A，小灯泡的额定功率为______W．\n（4）小明的同学小惠在借助上述实验器材完成实验时，不小心将电流表损坏，由于没有多余的电流表更换，老师取走电流表，并拿来一个电阻箱代替滑动变阻器接在原电路中．\n①闭合开关后，发现灯泡不发光，电压表的示数等于电源电压，则故障的原因可能是灯泡______（选填“短路”或“断路”）；\n②排除故障后，当小灯泡在额定电压下工作时，电阻箱接入电路的阻值为$R_{}$，则计算小灯泡额定功率的表达式为______．（电源电压恒定不变）",
+  "answerText": "分析：（1）额定电压下灯泡的电压和额定电压相等，根据欧姆定律求出此时电路中电流的大约值，再根据串联电路的电压特点求出滑动变阻器两端的电压，根据欧姆定律求出滑动变阻器接入电路的电阻，最后结合滑动变阻器的最大阻值即可判断所需电源的电压．\n（2）根据灯泡的额定电压和额定电流确定电表的量程，且电压表与灯泡并联，电流表与灯泡串联，滑动变阻器按一上一下的原则与开关串联．\n（3）根据电流表的量程和分度值读出电流表的示数，根据$P=UI$求出小灯泡的额定功率．\n（4）①电压表的示数等于电源电压，说明电压表串联在电路中测电源的电压，即电压表并联的部分断路；\n②由题意可知，电阻箱与灯泡串联，根据串联电路的电压特点求出当小灯泡在额定电压下工作时电阻箱两端的电压，根据欧姆定律求出电路中的电流，根据$P=UI$得出小灯泡额定功率的表达式．\n解答：解：（1）由电路图可知，灯泡与滑动变阻器串联，\n当灯泡正常发光时电路中的电流大约为I=[图]$=$[图]$=$[图]A，\n若电源的电压$U=4.5\\,\\mathrm{V}$，则滑动变阻器两端的电压$U_{\\text{滑}}=U-U_{L}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，滑动变阻器接入电路的电阻$R_{\\text{滑}}=$[图]$=$[图]$=6.4\\,\\mathrm{\\Omega }$＜$10\\,\\mathrm{\\Omega }$，此电源可用；\n若电源的电压$U=6\\,\\mathrm{V}$，则滑动变阻器两端的电压$U_{\\text{滑}}=U-U_{L}=6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$，滑动变阻器接入电路的电阻$R_{\\text{滑}}=$[图]$=$[图]$=11.2\\,\\mathrm{\\Omega }$＞$10\\,\\mathrm{\\Omega }$，故$6\\,\\mathrm{V}$或大于$6\\,\\mathrm{V}$的电源不可用；\n故选A．\n（2）灯泡的额定电压为$2.5\\,\\mathrm{V}$＜$3\\,\\mathrm{V}$，所以电压表的量程为0～$3\\,\\mathrm{V}$，且与灯泡并联；灯泡的额定电流大约为[图]A＜$0.6\\,\\mathrm{A}$，所以电流表的量程为0～$0.6\\,\\mathrm{A}$，且与灯泡串联；滑动变阻器按一上一下的原则与开关串联，如下图所示：\n[图]\n（3）电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，通过灯泡的电流为$0.28\\,\\mathrm{A}$，\n灯泡的额定功率为$P=UI=2.5\\,\\mathrm{V}\\times 0.28\\,\\mathrm{A}=0.7\\,\\mathrm{W}$．\n（4）①灯泡不发光，电压表的示数等于电源电压说明电压表串联在电路中测电源的电压，即电压表并联的灯泡断路；\n②当小灯泡在额定电压下工作时，\n电阻箱两端的电压$U_{\\text{电阻箱}}=U-U_{L}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，\n电路中的电流I=[图]$=$[图]，\n灯泡的额定功率$P=U_{L}I=2.5\\times$[图]$=$[图]．\n故答案为：（1）A；（2）如上图所示；（3）0.28；0.7；（4）①断路；②[图]．\n点评：本题考查了“测定小灯泡的电功率”的实验，涉及到了电源的选择、电流表和电压表量程的选择、实物电路图的连接、电路故障的判断、欧姆定律和电功率公式的应用等，综合强，给解题带来了困难．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_ST/images0.png",
+      "local": "images/e4/e477bb604e2b2ecf8f19a1037fda67d53234c76d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/0.png",
+      "local": "images/bb/bbecd13ee77facc9e53b4c320bd454773762e1a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/1.png",
+      "local": "images/ca/ca198018edca1d55e05eda6558518942052b2769.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/2.png",
+      "local": "images/39/390a9cf04c198c279b4626927933ee85f64fbf19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/3.png",
+      "local": "images/39/39548141d2b5e61da470824ef35b4d054f4a321c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/4.png",
+      "local": "images/71/717e6683c57c76c3bc937eb7677d871314bc1979.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/5.png",
+      "local": "images/0b/0b6f3c89c5e4b0fb1df3284bc52dd422db020d31.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/6.png",
+      "local": "images/7a/7acb1dc81da33b7a1deb681f6c9553f3d5bab40e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/7.png",
+      "local": "images/e2/e2fd6f596964c28d65ac7a85363b79b0d4829fa8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/images8.png",
+      "local": "images/18/18ddc4c7184018c75bf0776367eeab1d174681b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/8.png",
+      "local": "images/84/84301334e7c30162be423886e2d371d44211f040.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/9.png",
+      "local": "images/4b/4b874b65998599026d09f901bb9b4e6a283b0d61.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/10.png",
+      "local": "images/1b/1b6c8ee56fd1c9e72ad49c6cd43f22d146664be3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/11.png",
+      "local": "images/86/86e89bee92ef2865250b3476128b7c1912deb5e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660027_DA/12.png",
+      "local": "images/d9/d9e3f7a4d0579c7b1ce02e449994198512539761.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fff52c72ffd201354d01115d54fccfa4",
+  "textHash": "c911bd431927fdc0a0be",
+  "crawledAt": "2026-12-11T14:11:21.956Z"
+}

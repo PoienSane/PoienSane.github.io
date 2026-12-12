@@ -1,0 +1,54 @@
+{
+  "id": "e09dd2cdb80d3fc88a3553b386636761",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "声现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>甲物体1分钟振动18000次，乙物体2秒振动600次，则甲、乙两物体振动所发出声音的音调的高低是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "甲音调高"
+    },
+    {
+      "label": "B",
+      "html": "乙音调高"
+    },
+    {
+      "label": "C",
+      "html": "甲、乙音调相同"
+    },
+    {
+      "label": "D",
+      "html": "无法确定"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：频率是指一秒内物体振动的次数，频率越高，音调越高．<br>解答：甲振动的频率为<img src=\"https://thumb.zyjl.cn/pic5/latex/576677.png\">$=300\\,\\mathrm{Hz}$，<br>乙振动的频率为<img src=\"https://thumb.zyjl.cn/pic5/latex/252162.png\">$=300\\,\\mathrm{Hz}$，<br>所以甲、乙音调相同．<br>故选C．<br>点评：本题考查学生对影响音调因素的理解以及频率的计算，是一道基础题．",
+  "answerIsImage": false,
+  "stemText": "甲物体1分钟振动18000次，乙物体2秒振动600次，则甲、乙两物体振动所发出声音的音调的高低是",
+  "answerText": "C 分析：频率是指一秒内物体振动的次数，频率越高，音调越高．\n解答：甲振动的频率为[图]$=300\\,\\mathrm{Hz}$，\n乙振动的频率为[图]$=300\\,\\mathrm{Hz}$，\n所以甲、乙音调相同．\n故选C．\n点评：本题考查学生对影响音调因素的理解以及频率的计算，是一道基础题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/576677.png",
+      "local": "images/51/518bf41d9180be1ab9376ee3ba1fbbc35782297f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/252162.png",
+      "local": "images/f4/f4502ff4db72aa09539a7732f0f8863821ae9c2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e09dd2cdb80d3fc88a3553b386636761",
+  "textHash": "0cd099eb857896e60754",
+  "crawledAt": "2026-12-12T09:41:34.728Z"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "a4449d279c333f8595a3123a7a2fe1f6",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>与电阻有关的问题<br>a．小组测量小灯泡的电阻，设计的电路图中有1处错误，请你将错误之处圈出来，并改正在原图上．然后按照改正好的电路图，将没有完成的实物图连接好．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d698d5849d0.png\"><br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d698d5aef22.png\">b．运用改正后的实验电路进行实验，小马获得如下的数据：<table><tbody><tr><td>实验次数</td><td>$I/A$</td><td>$U/V$</td><td>$R/\\Omega$</td></tr><tr><td>1</td><td>0.30</td><td> </td><td> </td></tr><tr><td>2</td><td>0.24</td><td>1.7</td><td>7.1</td></tr><tr><td>3</td><td>0.20</td><td>1.4</td><td>7.0</td></tr></tbody></table>如图是第一次实验中电压表的表盘情况，上述表格中有2处不完整，请你填写完整：此时小灯泡的电功率为________W．<br>c．小马有一个电路盒，面板（如图》上有红、绿灯各一只，两个开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，一个电压表．在不打开盒子的情况下，他让小组其他同学探究盒内的电路结构．为此，小张做了如上表实验．根据实验情况，请你在方框内连接盒内电路的电路图：<table><tbody><tr><td colspan=\"2\">只闭合开关</td><td>$\\mathrm{S_{1}}$</td><td>$\\mathrm{S_{2}}$</td><td>$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$</td></tr><tr><td rowspan=\"2\">灯的发光情况</td><td>红灯</td><td>亮</td><td>不亮</td><td>亮</td></tr><tr><td>绿灯</td><td>亮</td><td>不亮</td><td>不亮</td></tr><tr><td colspan=\"2\">电压表示数</td><td>有一定示数$\\mathrm{U_{1}}$</td><td>没有示数</td><td>有一定示数$\\mathrm{U_{2}}$（$\\mathrm{U_{2}}$＞$\\mathrm{U_{1}}$）</td></tr></tbody></table><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d698d5d629e.png\"><br>d．小马将一个$O--16\\,\\mathrm{\\Omega }$的滑动变阻器和电流表如图甲所示连接在$6\\,\\mathrm{V}$的电源上，闭合开关．请你计算下列问题：<br>（1）当滑片P置于变阻器中点时，此时等效电路如图乙所示．电路中总电阻是多大？<br>（2）若电流表量程为$2\\,\\mathrm{A}$，则当变阻器滑片P在AB之间滑动时，$R_{ap}$的阻值变化范围是多少？<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d698d60b5e9.png\"></p>",
+  "options": [],
+  "answer": "<em></em>解：a、从电路图上不难发现，电压表测量的是小灯泡和滑动变阻器串联后的总电压，在该实验中电压表应该测量小灯泡两端的电压；电源有两节干电池串联而成电压为$1.5\\,\\mathrm{V}\\times 2=3\\,\\mathrm{V}$，因此电压表的量程选择$3\\,\\mathrm{V}$量程即可．<br>正确电路图如下<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d698d6380cd.png\"><br>b、从上图根据电压表量程可读出电压表示数为$2.1\\,\\mathrm{V}$，<br> 小灯泡功率$P=UI=2.1\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.63\\,\\mathrm{W}$．<br>c、：（1）①$\\mathrm{S_{1}}$断开时，两灯都不亮，整个电路都不工作，说明$\\mathrm{S_{1}}$处在通断整个电路的位置，做总开关；<br>②闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$时，灯都亮，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，绿灯$\\mathrm{L_{2}}$不亮，说明$\\mathrm{S_{2}}$对$\\mathrm{L_{2}}$起到了相反作用，故$\\mathrm{L_{2}}$与$\\mathrm{S_{2}}$并联；<br>因此两灯只能串联，否则$\\mathrm{S_{2}}$闭合时电源就会短路．<br>（2）根据电压表示数的变化情况，电压表测量的只能是红灯$\\mathrm{L_{1}}$两端的电压，与$\\mathrm{L_{1}}$并联<br>如图所示<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d698d663465.png\"><br>d、解：（1）电路总电阻R=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$R_{ap}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 8\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$．<br>（2）当$I=2\\,\\mathrm{A}$时，电路电阻R′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177325.png\">$=3\\,\\mathrm{\\Omega }$，<br>∵<img src=\"https://thumb.zyjl.cn/pic5/latex/208348.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\"><br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208376.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/263210.png\">，<br>解之：$R_{ap}=4\\,\\mathrm{\\Omega }$，$R_{ap}=12\\,\\mathrm{\\Omega }$．<br>故滑片P在AB之间滑动时，$R_{ap}$的阻值变化范围是$4\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．<br>答：（1）电路中总电阻是$4\\,\\mathrm{\\Omega }$．（2）$R_{ap}$的阻值变化范围是$4\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．<br>分析：a、在测量小灯泡电阻的实验中，电流表、滑动变阻器、小灯泡串联，电压表测量小灯泡两端的电压．<br>b、已知电压表的量程和分度值，可读出电压表示数，根据公式$P=UI$可求功率．<br>c、（1）利用串、并联电路的特点，结合表格中的开关断开或闭合时，红绿灯的亮灭情况，判断出开关的作用和位置以及电灯的连接方式；<br>（2）根据电压表示数，判断出电压表测量的对象，将电压表与被测量的灯并联．<br>d、（1）当滑片P 置于变阻器中点时，相当于两个电阻并联，且两并联电阻相等，阻值为滑动变阻器电阻的一半，从而求出电路中总电阻．<br>（2）根据公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">先求出当电流表示数为$2\\,\\mathrm{A}$时电路的总电阻，当变阻器滑片P在AB之间滑动时，把滑动变阻器的电阻分成两部分，根据并联电阻的特点求出两部分的电阻，从而求出$R_{ap}$的阻值变化范围．<br>点评：（1）考查对伏安法测电阻实验的掌握情况，实验中注意各电表的测量对象，以及量程的选择．<br>（2）电压表的读数以及电功率的计算，本题的关键是电压表的读数．<br>（3）设计电路图的关键是分析出电路中各用电器的连接情况，这是难点也是重点．<br>（4）计算电阻的关键是欧姆定律的应用和并联电阻的特点，难点是明白滑片移动过程中电阻的连接情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "与电阻有关的问题\na．小组测量小灯泡的电阻，设计的电路图中有1处错误，请你将错误之处圈出来，并改正在原图上．然后按照改正好的电路图，将没有完成的实物图连接好．\n[图]\n[图]b．运用改正后的实验电路进行实验，小马获得如下的数据：实验次数 | $I/A$ | $U/V$ | $R/\\Omega$ | \n1 | 0.30 | | | \n2 | 0.24 | 1.7 | 7.1 | \n3 | 0.20 | 1.4 | 7.0 | \n如图是第一次实验中电压表的表盘情况，上述表格中有2处不完整，请你填写完整：此时小灯泡的电功率为________W．\nc．小马有一个电路盒，面板（如图》上有红、绿灯各一只，两个开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，一个电压表．在不打开盒子的情况下，他让小组其他同学探究盒内的电路结构．为此，小张做了如上表实验．根据实验情况，请你在方框内连接盒内电路的电路图：只闭合开关 | $\\mathrm{S_{1}}$ | $\\mathrm{S_{2}}$ | $\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$ | \n灯的发光情况 | 红灯 | 亮 | 不亮 | 亮 | \n绿灯 | 亮 | 不亮 | 不亮 | \n电压表示数 | 有一定示数$\\mathrm{U_{1}}$ | 没有示数 | 有一定示数$\\mathrm{U_{2}}$（$\\mathrm{U_{2}}$＞$\\mathrm{U_{1}}$） | \n[图]\nd．小马将一个$O--16\\,\\mathrm{\\Omega }$的滑动变阻器和电流表如图甲所示连接在$6\\,\\mathrm{V}$的电源上，闭合开关．请你计算下列问题：\n（1）当滑片P置于变阻器中点时，此时等效电路如图乙所示．电路中总电阻是多大？\n（2）若电流表量程为$2\\,\\mathrm{A}$，则当变阻器滑片P在AB之间滑动时，$R_{ap}$的阻值变化范围是多少？\n[图]",
+  "answerText": "解：a、从电路图上不难发现，电压表测量的是小灯泡和滑动变阻器串联后的总电压，在该实验中电压表应该测量小灯泡两端的电压；电源有两节干电池串联而成电压为$1.5\\,\\mathrm{V}\\times 2=3\\,\\mathrm{V}$，因此电压表的量程选择$3\\,\\mathrm{V}$量程即可．\n正确电路图如下\n[图]\nb、从上图根据电压表量程可读出电压表示数为$2.1\\,\\mathrm{V}$，\n 小灯泡功率$P=UI=2.1\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.63\\,\\mathrm{W}$．\nc、：（1）①$\\mathrm{S_{1}}$断开时，两灯都不亮，整个电路都不工作，说明$\\mathrm{S_{1}}$处在通断整个电路的位置，做总开关；\n②闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$时，灯都亮，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，绿灯$\\mathrm{L_{2}}$不亮，说明$\\mathrm{S_{2}}$对$\\mathrm{L_{2}}$起到了相反作用，故$\\mathrm{L_{2}}$与$\\mathrm{S_{2}}$并联；\n因此两灯只能串联，否则$\\mathrm{S_{2}}$闭合时电源就会短路．\n（2）根据电压表示数的变化情况，电压表测量的只能是红灯$\\mathrm{L_{1}}$两端的电压，与$\\mathrm{L_{1}}$并联\n如图所示\n[图]\nd、解：（1）电路总电阻R=[图]$R_{ap}=$[图]$\\times 8\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$．\n（2）当$I=2\\,\\mathrm{A}$时，电路电阻R′$=$[图]$=$[图]$=3\\,\\mathrm{\\Omega }$，\n∵[图]$=$[图]+[图]\n∴[图]$=$[图]+[图]，\n解之：$R_{ap}=4\\,\\mathrm{\\Omega }$，$R_{ap}=12\\,\\mathrm{\\Omega }$．\n故滑片P在AB之间滑动时，$R_{ap}$的阻值变化范围是$4\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．\n答：（1）电路中总电阻是$4\\,\\mathrm{\\Omega }$．（2）$R_{ap}$的阻值变化范围是$4\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．\n分析：a、在测量小灯泡电阻的实验中，电流表、滑动变阻器、小灯泡串联，电压表测量小灯泡两端的电压．\nb、已知电压表的量程和分度值，可读出电压表示数，根据公式$P=UI$可求功率．\nc、（1）利用串、并联电路的特点，结合表格中的开关断开或闭合时，红绿灯的亮灭情况，判断出开关的作用和位置以及电灯的连接方式；\n（2）根据电压表示数，判断出电压表测量的对象，将电压表与被测量的灯并联．\nd、（1）当滑片P 置于变阻器中点时，相当于两个电阻并联，且两并联电阻相等，阻值为滑动变阻器电阻的一半，从而求出电路中总电阻．\n（2）根据公式R=[图]先求出当电流表示数为$2\\,\\mathrm{A}$时电路的总电阻，当变阻器滑片P在AB之间滑动时，把滑动变阻器的电阻分成两部分，根据并联电阻的特点求出两部分的电阻，从而求出$R_{ap}$的阻值变化范围．\n点评：（1）考查对伏安法测电阻实验的掌握情况，实验中注意各电表的测量对象，以及量程的选择．\n（2）电压表的读数以及电功率的计算，本题的关键是电压表的读数．\n（3）设计电路图的关键是分析出电路中各用电器的连接情况，这是难点也是重点．\n（4）计算电阻的关键是欧姆定律的应用和并联电阻的特点，难点是明白滑片移动过程中电阻的连接情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d698d5849d0.png",
+      "local": "images/81/81b38d3bc849bdcd7689808939d4dda5d3f398b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d698d5aef22.png",
+      "local": "images/9d/9dea724585b98c64f7a3b443960ed1940038dac6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d698d5d629e.png",
+      "local": "images/85/85c366d8e6a5f8dcbb05643a610cc4380d57f86b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d698d60b5e9.png",
+      "local": "images/9b/9b141f150cc7f9cc2f3d4f771fa11e20c87c64aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d698d6380cd.png",
+      "local": "images/7f/7fb13b7161168f1c356e196aad808b6c061f858f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d698d663465.png",
+      "local": "images/c4/c4e566ce1a251bc6afa6c13402cd54a24324a4d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177325.png",
+      "local": "images/04/040ad714784b4ff8cf94f55a6334daad1aff8c8a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208348.png",
+      "local": "images/dc/dc475a2e057a78651a786f0bd312278119011775.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134423.png",
+      "local": "images/d1/d155a47ca297439a4559df8c70ee3d10b0986bd1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134424.png",
+      "local": "images/85/85bafee1e5631a5d412ec130f638f05292b192f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208376.png",
+      "local": "images/8d/8d591f28f9fc879b81a2fe07c4442d53ffb3f02f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/263210.png",
+      "local": "images/c8/c8e62d1f9bcc79a1f366e398cd0ef3418fed5a1e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 55,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a4449d279c333f8595a3123a7a2fe1f6",
+  "textHash": "23cdec0e53ee6cc9d2e4",
+  "crawledAt": "2026-12-11T14:10:10.096Z"
+}

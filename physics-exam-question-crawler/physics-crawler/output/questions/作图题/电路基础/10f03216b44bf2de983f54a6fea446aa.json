@@ -1,0 +1,37 @@
+{
+  "id": "10f03216b44bf2de983f54a6fea446aa",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/127/c7a260f7.png\">如图所示是亮亮同学研究并联电路电流关系的实物连接图，在测完干路电流后，他还想测出其中一条支路中的电流，但觉得拆开电路再连接很麻烦，能不能在不拆开电路，在原电路上改动一根导线就可以测出其中一个支路的电流？如果能，请在图中需要改动的导线上打“$\\times$”后再画出该接的位置，此时能测出通过灯泡$\\mathrm{L_{2}L_{2}}$的电流．画出改动后电路的电路图．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>电流表与所测电路串联，要用电流表测一个支路电流，可以把电流表串联接入该支路．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/148/3c2192ec.png\">解：用电流表测支路电流，电流表应串联在该支路中，电路图如图所示，此时电流表测灯$\\mathrm{L_{2}}$的电流；<br>故答案为：电路图如图所示；$\\mathrm{L_{2}}$．</p><p><em>点评：</em>知道电流表的用法，飞翔鸟清楚电路图即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示是亮亮同学研究并联电路电流关系的实物连接图，在测完干路电流后，他还想测出其中一条支路中的电流，但觉得拆开电路再连接很麻烦，能不能在不拆开电路，在原电路上改动一根导线就可以测出其中一个支路的电流？如果能，请在图中需要改动的导线上打“$\\times$”后再画出该接的位置，此时能测出通过灯泡$\\mathrm{L_{2}L_{2}}$的电流．画出改动后电路的电路图．",
+  "answerText": "分析：电流表与所测电路串联，要用电流表测一个支路电流，可以把电流表串联接入该支路．\n解答：[图]解：用电流表测支路电流，电流表应串联在该支路中，电路图如图所示，此时电流表测灯$\\mathrm{L_{2}}$的电流；\n故答案为：电路图如图所示；$\\mathrm{L_{2}}$．\n点评：知道电流表的用法，飞翔鸟清楚电路图即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/127/c7a260f7.png",
+      "local": "images/9c/9c53f324f902046bb4d23f95ccc623c764aef76a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/148/3c2192ec.png",
+      "local": "images/6c/6cde32edfb6b7b068d1537baa779220456a2b519.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_10f03216b44bf2de983f54a6fea446aa",
+  "textHash": "a4236ae4c00925c814ad",
+  "crawledAt": "2026-12-12T09:54:31.098Z"
+}

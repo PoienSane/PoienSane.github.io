@@ -1,0 +1,53 @@
+{
+  "id": "0bc622c8d0ca6d36532d287a44bb5799",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是用伏安法测未知电阻R的实验图．</p></strong><p> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_ST/SYS201905040922349586344847_ST.001.png\" width=\"230\" height=\"138\"></p><p>（1）请用笔画线代替导线，将图甲中实物电路连接完整．____</p><p>（2）闭合开关，将滑片P向左滑动时，此时电压表示数为$2.4\\,\\mathrm{V}$，电流表示数如图乙所示，其读数为I=________A，则未知电阻R=________$\\Omega$． </p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_ST/SYS201905040922349586344847_ST.002.png\" width=\"150\" height=\"124\"></p><p>（3）若实验中只有一个电压表和一个已知电阻R0， 小明设计了如图丙所示的电路，同样可以测量未知电阻Rx，请在空格内将实验步骤补充完整． </p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_ST/SYS201905040922349586344847_ST.003.png\" width=\"134\" height=\"133\"></p><p>①闭合S、断开S1 ， 用电压表测出待测电阻Rx两端的电压为U1；</p><p>②________，用电压表测出电源的电压U；</p><p>③请写出用测量值U、U1及R0来表示Rx的表达式：$Rx=$________．</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_DA/SYS201905040922349586344847_DA.001.png\" width=\"266\" height=\"169\"> 0.3 8 再闭合开关S1 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_DA/SYS201905040922349586344847_DA.002.png\" width=\"38\" height=\"38\" class=\"math-img\">R0",
+  "analysis": "【解析】</p><p>试题（1）变阻器应串联在电路中，可将导线一端接在变阻器上端，另一端接在电阻R右端，如图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_DA/SYS201905040922349586344847_DA.003.jpeg\" width=\"180\" height=\"116\"></p><p>（2）读图可知，电流表的量程为0～$0.6\\,\\mathrm{A}$，其分度值为$0.02\\,\\mathrm{A}$，则电流表的示数为$0.3\\,\\mathrm{A}$，由公式$I=U/R$得，$R=U/I=2.4\\,\\mathrm{V}/0.3\\,\\mathrm{A}=8\\,\\mathrm{\\Omega }$；</p><p>（3）实验步骤：</p><p>①闭合开关S、断开S1，用电压表测出待测电阻Rx两端的电压为U1；</p><p>②闭合开关S、S1，用电压表测出电源的电压U2；</p><p>③因串联电路中总电压等于各分电压之和，所以，R0 两端的电压：$U0=U2-Ux=U-U1$，因串联电路中各处的电流相等，所以，$I=U0/R0=Ux/Rx$，即$UU1/R0=U1/Rx$，解得：$Rx=U1R0/U2U1$</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是用伏安法测未知电阻R的实验图．\n [图]\n（1）请用笔画线代替导线，将图甲中实物电路连接完整．____\n（2）闭合开关，将滑片P向左滑动时，此时电压表示数为$2.4\\,\\mathrm{V}$，电流表示数如图乙所示，其读数为I=________A，则未知电阻R=________$\\Omega$． \n[图]\n（3）若实验中只有一个电压表和一个已知电阻R0， 小明设计了如图丙所示的电路，同样可以测量未知电阻Rx，请在空格内将实验步骤补充完整． \n[图]\n①闭合S、断开S1 ， 用电压表测出待测电阻Rx两端的电压为U1；\n②________，用电压表测出电源的电压U；\n③请写出用测量值U、U1及R0来表示Rx的表达式：$Rx=$________．",
+  "answerText": "[图] 0.3 8 再闭合开关S1 [图]R0 【解析】\n试题（1）变阻器应串联在电路中，可将导线一端接在变阻器上端，另一端接在电阻R右端，如图所示：\n[图]\n（2）读图可知，电流表的量程为0～$0.6\\,\\mathrm{A}$，其分度值为$0.02\\,\\mathrm{A}$，则电流表的示数为$0.3\\,\\mathrm{A}$，由公式$I=U/R$得，$R=U/I=2.4\\,\\mathrm{V}/0.3\\,\\mathrm{A}=8\\,\\mathrm{\\Omega }$；\n（3）实验步骤：\n①闭合开关S、断开S1，用电压表测出待测电阻Rx两端的电压为U1；\n②闭合开关S、S1，用电压表测出电源的电压U2；\n③因串联电路中总电压等于各分电压之和，所以，R0 两端的电压：$U0=U2-Ux=U-U1$，因串联电路中各处的电流相等，所以，$I=U0/R0=Ux/Rx$，即$UU1/R0=U1/Rx$，解得：$Rx=U1R0/U2U1$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_ST/SYS201905040922349586344847_ST.001.png",
+      "local": "images/54/54ddccc6f9ac818edaf42d3f92c570f0de5c99db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_ST/SYS201905040922349586344847_ST.002.png",
+      "local": "images/44/44459be380ae8ad202693ad11134f9a754b8d827.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_ST/SYS201905040922349586344847_ST.003.png",
+      "local": "images/da/daaf9b5ec3c5df366f01e6de9905b78dc009cf6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_DA/SYS201905040922349586344847_DA.001.png",
+      "local": "images/d3/d3a0fa5ae6ca864f9d6829e91a3e00eeddbd0f13.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_DA/SYS201905040922349586344847_DA.002.png",
+      "local": "images/1a/1ad7c6e06b3651db6b371117740fdb41fae28bd4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/eddf56b9/SYS201905040922349586344847_DA/SYS201905040922349586344847_DA.003.jpeg",
+      "local": "images/af/af815d5d8fab4656e36e101de6442d0f473557db.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0bc622c8d0ca6d36532d287a44bb5799",
+  "textHash": "a8c5c79ca08c7ccd5109",
+  "crawledAt": "2026-12-11T14:07:33.430Z"
+}

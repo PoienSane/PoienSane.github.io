@@ -1,0 +1,53 @@
+{
+  "id": "6035b0b4e2660396e68e00f8d2620de1",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明的妈妈新买来一台电磁炉，好奇的小明立即翻开说明书：<br>电磁炉使用说明书<br>额定电压：$220\\,\\mathrm{V}$ 额定功率：$2200\\,\\mathrm{W}$<br>适用容器：底部平坦且底部直径12--28厘米的生铁锅、不锈铁锅、搪瓷锅…<br>安全须知：请单独使用$10\\,\\mathrm{A}$ 以上的擂座<br>（1）为什么要单独使用$10\\,\\mathrm{A}$ 以上的插座？请通过计算说明．<br>（2）小明想通过实验比较不同材料的电磁炉锅具的使用效果．家里现有如图四种锅具<br>小明计划选用其中的两个锅具烧水，你认为较合理的选择是______（填字母）<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5286777b7e0e4.png\"><br>（3）在1标准大气压下，小明用该电磁炉将一壶2.2千克的水从$20^\\circ\\mathrm{C}$烧至沸腾，需要多长时间？〔假定电磁炉消耗的电能全部转化为热能被水吸收．水的比热$C=4.2\\times 10^{3}$焦/（千克?$^\\circ\\mathrm{C}$）]．</p>",
+  "options": [],
+  "answer": "解：（1）∵$P=UI$，<br>∴电磁炉正常工作时的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19278.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/261096.png\">$=10\\,\\mathrm{A}$，<br>因为电磁炉正常工作时的电流为$10\\,\\mathrm{A}$，<br>插座的额定电流应大于这个正常电流值，<br>所以选择额定电流为$10\\,\\mathrm{A}$以上的插座．<br>（2）要选择比较就得利用控制变量法，控制其他物理量不变，<br>所以我们应选择直径相同只有材料不同的两锅，所以应选择AD<br>（3）水吸收的热量$Q=cm\\Delta t$<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）<br>$=7.392\\times 10^{5}\\,\\mathrm{J}$<br>∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">，<br>∴时间t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/287825.png\">$=336\\,\\mathrm{s}=5.6\\,\\mathrm{min}$<br>答：（1）因为电磁炉正常工作时的电流为$10\\,\\mathrm{A}$，插座的额定电流应大于这个正常电流值，所以选择额定电流为$10\\,\\mathrm{A}$以上的插座；（2）AD；（3）需要时间$5.6\\,\\mathrm{min}$．<br>分析：（1）求出电磁炉正常工作时的电流，然后答题．<br>（2）比较不同材料的电磁炉锅具的使用效果，应采用控制变量法，选用材料不同，受热面积相同的锅具．<br>（3）由热量公式求出水所吸收的热量，然后由电功率公式的变形公式求出加热时间．<br>点评：本题的题目新颖，但解答还是很基础简单，利用我们所学过的热量公式的计算联合电功、电功率的计算，题目便不难解出．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明的妈妈新买来一台电磁炉，好奇的小明立即翻开说明书：\n电磁炉使用说明书\n额定电压：$220\\,\\mathrm{V}$ 额定功率：$2200\\,\\mathrm{W}$\n适用容器：底部平坦且底部直径12--28厘米的生铁锅、不锈铁锅、搪瓷锅…\n安全须知：请单独使用$10\\,\\mathrm{A}$ 以上的擂座\n（1）为什么要单独使用$10\\,\\mathrm{A}$ 以上的插座？请通过计算说明．\n（2）小明想通过实验比较不同材料的电磁炉锅具的使用效果．家里现有如图四种锅具\n小明计划选用其中的两个锅具烧水，你认为较合理的选择是______（填字母）\n[图]\n（3）在1标准大气压下，小明用该电磁炉将一壶2.2千克的水从$20^\\circ\\mathrm{C}$烧至沸腾，需要多长时间？〔假定电磁炉消耗的电能全部转化为热能被水吸收．水的比热$C=4.2\\times 10^{3}$焦/（千克?$^\\circ\\mathrm{C}$）]．",
+  "answerText": "解：（1）∵$P=UI$，\n∴电磁炉正常工作时的电流：\nI=[图]$=$[图]$=10\\,\\mathrm{A}$，\n因为电磁炉正常工作时的电流为$10\\,\\mathrm{A}$，\n插座的额定电流应大于这个正常电流值，\n所以选择额定电流为$10\\,\\mathrm{A}$以上的插座．\n（2）要选择比较就得利用控制变量法，控制其他物理量不变，\n所以我们应选择直径相同只有材料不同的两锅，所以应选择AD\n（3）水吸收的热量$Q=cm\\Delta t$\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）\n$=7.392\\times 10^{5}\\,\\mathrm{J}$\n∵P=[图]，\n∴时间t=[图]$=$[图]$=336\\,\\mathrm{s}=5.6\\,\\mathrm{min}$\n答：（1）因为电磁炉正常工作时的电流为$10\\,\\mathrm{A}$，插座的额定电流应大于这个正常电流值，所以选择额定电流为$10\\,\\mathrm{A}$以上的插座；（2）AD；（3）需要时间$5.6\\,\\mathrm{min}$．\n分析：（1）求出电磁炉正常工作时的电流，然后答题．\n（2）比较不同材料的电磁炉锅具的使用效果，应采用控制变量法，选用材料不同，受热面积相同的锅具．\n（3）由热量公式求出水所吸收的热量，然后由电功率公式的变形公式求出加热时间．\n点评：本题的题目新颖，但解答还是很基础简单，利用我们所学过的热量公式的计算联合电功、电功率的计算，题目便不难解出．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5286777b7e0e4.png",
+      "local": "images/e1/e18f3c41dfd65558b357eb76d8dc945eb2cd044a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19278.png",
+      "local": "images/de/de753561065b1889733a1655317461d9a1a4c1a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/261096.png",
+      "local": "images/60/6070b216300986ee5e9128ff6e58e7f7c4c8b0ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18769.png",
+      "local": "images/37/37f9d5ca4a903846090efe06dbfc3a3da58f8527.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/287825.png",
+      "local": "images/e2/e244a52e90385887078a01bc474224d273d6a06a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6035b0b4e2660396e68e00f8d2620de1",
+  "textHash": "988374d88f59ba5c06d0",
+  "crawledAt": "2026-12-11T14:08:39.514Z"
+}

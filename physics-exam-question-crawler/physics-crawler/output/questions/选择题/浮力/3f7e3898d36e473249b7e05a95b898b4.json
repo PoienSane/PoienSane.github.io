@@ -1,0 +1,54 @@
+{
+  "id": "3f7e3898d36e473249b7e05a95b898b4",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/52861c6a14a08.png\">如图所示，用同一支密度计分别测量甲、乙两种液体的密度，下列说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "密度计在乙液体中所受的浮力大"
+    },
+    {
+      "label": "B",
+      "html": "乙液体的密度大于甲液体的密度"
+    },
+    {
+      "label": "C",
+      "html": "密度计上的刻度值上大下小"
+    },
+    {
+      "label": "D",
+      "html": "密度计在甲、乙两种液体中所受的浮力相等"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：A、根据漂浮时浮力等于重力进行分析；<br>B、根据$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19281.png\">进行判断；<br>C、密度计上的刻度代表了液体密度的大小；<br>D、根据漂浮时浮力等于重力进行分析．<br>解答：A、因为密度计在两种液体中都是漂浮，所以浮力等于重力，所以A错误；<br>B、由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得，$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19281.png\">，由A知，浮力相等，在甲中排开液体的体积小，所以甲的密度大于乙液体的密度，所以B错误；<br>C、由B知，甲所示的刻度大于乙图所示的刻度，所以密度计的刻度是上小下大，所以C说法错误；<br>D、由A知，密度计在甲、乙液体中所受的浮力相等，所以D正确．<br>故选D．<br>点评：此题考查了物体浮沉条件的应用及液体密度的比较，需掌握密度计测量液体密度的原理，根据漂浮时浮力与重力相等即在不同液体中的浮力不变得出不同液体的密度大小．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，用同一支密度计分别测量甲、乙两种液体的密度，下列说法正确的是",
+  "answerText": "D 分析：A、根据漂浮时浮力等于重力进行分析；\nB、根据$\\rho _{\\text{液}}=$[图]进行判断；\nC、密度计上的刻度代表了液体密度的大小；\nD、根据漂浮时浮力等于重力进行分析．\n解答：A、因为密度计在两种液体中都是漂浮，所以浮力等于重力，所以A错误；\nB、由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得，$\\rho _{\\text{液}}=$[图]，由A知，浮力相等，在甲中排开液体的体积小，所以甲的密度大于乙液体的密度，所以B错误；\nC、由B知，甲所示的刻度大于乙图所示的刻度，所以密度计的刻度是上小下大，所以C说法错误；\nD、由A知，密度计在甲、乙液体中所受的浮力相等，所以D正确．\n故选D．\n点评：此题考查了物体浮沉条件的应用及液体密度的比较，需掌握密度计测量液体密度的原理，根据漂浮时浮力与重力相等即在不同液体中的浮力不变得出不同液体的密度大小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/52861c6a14a08.png",
+      "local": "images/8c/8c6d7b56e54e96bb29fab6523062cecb7c083967.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19281.png",
+      "local": "images/ad/add72df8442286e7eb56a5d1f27b9906709da48e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_3f7e3898d36e473249b7e05a95b898b4",
+  "textHash": "3739298ed6d69786a15b",
+  "crawledAt": "2026-12-12T09:57:26.148Z"
+}

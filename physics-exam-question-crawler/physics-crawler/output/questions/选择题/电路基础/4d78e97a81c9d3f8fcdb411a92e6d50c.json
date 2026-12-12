@@ -1,0 +1,50 @@
+{
+  "id": "4d78e97a81c9d3f8fcdb411a92e6d50c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一个小电动机正常工作时，要求电源电压是$6\\,\\mathrm{V}$，若用干电池做电源，下列做法中符合要求的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "3节干电池串联"
+    },
+    {
+      "label": "B",
+      "html": "3节干电池并联"
+    },
+    {
+      "label": "C",
+      "html": "4节干电池串联"
+    },
+    {
+      "label": "D",
+      "html": "4节干电池并联"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：一节干电池的电压是$1.5\\,\\mathrm{V}$，串联电路电压的特点是：总电压等于各用电器两端的电压之和．<br>解答：一节干电池的电压是$1.5\\,\\mathrm{V}$，电动机要求的电压是$6\\,\\mathrm{V}$，根据串联电路电压的特点，需要的电池数量是：<br>n=<img src=\"https://thumb.zyjl.cn/pic5/latex/168694.png\">$=4$．<br>故选C．<br>点评：知道一节干电池的电压和串联电路电压的特点是解决本题的关键，是一道基础题．",
+  "answerIsImage": false,
+  "stemText": "一个小电动机正常工作时，要求电源电压是$6\\,\\mathrm{V}$，若用干电池做电源，下列做法中符合要求的是",
+  "answerText": "C 分析：一节干电池的电压是$1.5\\,\\mathrm{V}$，串联电路电压的特点是：总电压等于各用电器两端的电压之和．\n解答：一节干电池的电压是$1.5\\,\\mathrm{V}$，电动机要求的电压是$6\\,\\mathrm{V}$，根据串联电路电压的特点，需要的电池数量是：\nn=[图]$=4$．\n故选C．\n点评：知道一节干电池的电压和串联电路电压的特点是解决本题的关键，是一道基础题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168694.png",
+      "local": "images/62/62b51af705a95af09f7876f209b081156fdcdbb7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4d78e97a81c9d3f8fcdb411a92e6d50c",
+  "textHash": "811ab9859cdd8ea484e2",
+  "crawledAt": "2026-12-12T09:16:29.657Z"
+}

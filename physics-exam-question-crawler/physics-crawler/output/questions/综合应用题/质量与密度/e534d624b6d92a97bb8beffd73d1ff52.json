@@ -1,0 +1,33 @@
+{
+  "id": "e534d624b6d92a97bb8beffd73d1ff52",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图（a）所示，轻质薄壁圆柱形容器甲置于水平地面，底面积为2S，容器高0.2米，内盛0.15米深的水。<br>① 若容器的底面积为4×10^{-}^{2}米$^{2}$，求容器中水的质量m。<br>② 求0.1米深处水的压强p。<br>③ 现有面积为S、密度为$6r_{\\text{水}}$圆柱体乙，如图（b）所示，在乙上方沿水平方向切去高为$\\Delta h$的部分A（$\\Delta h$＜0.3米），如图（c）所示，将A放入容器甲中（A与甲底部没有密合），并将此时的容器置于剩余圆柱体B的上方中央。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250022196036127.png\"><br>（a）若要使水对容器底部的压强$p_{\\text{水}}$最大，求切去部分A高度的最小值$\\Delta h_{\\text{小}}$。<br>（b）若要使水对容器底部的压强$p_{\\text{水}}$与地面受到的压强$p_{\\text{地}}$的比值最大，求切去部分A高度$\\Delta h$的范围，并求比值$p_{\\text{水}}/p_{\\text{地}}$。</p>",
+  "options": [],
+  "answer": "① m＝$\\rho V$＝$10^{3}$千克/米^{3}×4×10^{-}^{2}米$^{2}\\times 0.15$米＝6千克<br>②p＝r gh＝$1\\times 10^{3}$千克/米$^{3}\\times 9.8$牛/千克$\\times 0.1$米＝980帕<br>③（a）2 $S\\times$（$0.2\\,\\mathrm{m}$－$0.15\\,\\mathrm{m}$）＝$S\\times \\Delta h_{\\text{小}}$ ，解得$\\Delta h_{\\text{小}}$＝$0.1\\,\\mathrm{m}$。（b）$p_{\\text{水}}$＝r gDh＝0.2r g<br>$p_{\\text{地}}$＝$F/S$＝（$G_{\\text{乙}}+G_{\\text{水}}$—$G_{\\text{溢}}$）/S＝2r g，$p_{\\text{水}}/p_{\\text{地}}$＝0.2r g/2r g＝1︰10，$Dh\\geq 0.2$米</p><p><br>试题分析：①由题意知容器中水的体积V= 4×10^{-}^{2}m^{2}×0.15m=0.6×10^{-}^{2}m^{3}，密度$\\rho =1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，水的质量m＝$\\rho V$＝1.0×10^{3}kg/m^{3}×0.6×10^{-}^{2}m^{3}＝$6\\,\\mathrm{kg}$。② 由题意知：水的密度$\\rho =1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，深度$h=0.1\\,\\mathrm{m}$，$g=9.8\\,\\mathrm{N/kg}$，则水产生的压强p＝r gh＝$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}$＝$980\\,\\mathrm{Pa}$。③（a）要使水对容器底部的压强$p_{\\text{水}}$最大，切去部分A高度的最小，则A放入后，容器中的水刚满，由题意知2 $S\\times$（$0.2\\,\\mathrm{m}$－$0.15\\,\\mathrm{m}$）＝$S\\times \\Delta h_{\\text{小}}$ ，解得$\\Delta h_{\\text{小}}$＝$0.1\\,\\mathrm{m}$。（b）要使水对容器底部的压强$p_{\\text{水}}$与地面受到的压强$p_{\\text{地}}$的比值最大，则使$p_{\\text{水}}$最大为$p_{\\text{水}}$＝r $gh_{\\text{最大}}$＝0.2r g，使$p_{\\text{地}}$最小，溢出的水最多，故切去部分A的高度范围为$Dh\\geq 0.2\\,\\mathrm{m}$，$p_{\\text{地}}$最小为$p_{\\text{地}}$＝$F/S$＝（$G_{\\text{乙}}+G_{\\text{水}}$—$G_{\\text{溢}}$）$/S=$（$0.3\\times 6\\rho Sg+0.15\\times 2\\rho Sg$－$0.1\\times \\rho Sg$）＝2r g，$p_{\\text{水}}/p_{\\text{地}}$＝0.2r g/2r g＝1︰10。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图（a）所示，轻质薄壁圆柱形容器甲置于水平地面，底面积为2S，容器高0.2米，内盛0.15米深的水。\n① 若容器的底面积为4×10^{-}^{2}米$^{2}$，求容器中水的质量m。\n② 求0.1米深处水的压强p。\n③ 现有面积为S、密度为$6r_{\\text{水}}$圆柱体乙，如图（b）所示，在乙上方沿水平方向切去高为$\\Delta h$的部分A（$\\Delta h$＜0.3米），如图（c）所示，将A放入容器甲中（A与甲底部没有密合），并将此时的容器置于剩余圆柱体B的上方中央。\n[图]\n（a）若要使水对容器底部的压强$p_{\\text{水}}$最大，求切去部分A高度的最小值$\\Delta h_{\\text{小}}$。\n（b）若要使水对容器底部的压强$p_{\\text{水}}$与地面受到的压强$p_{\\text{地}}$的比值最大，求切去部分A高度$\\Delta h$的范围，并求比值$p_{\\text{水}}/p_{\\text{地}}$。",
+  "answerText": "① m＝$\\rho V$＝$10^{3}$千克/米^{3}×4×10^{-}^{2}米$^{2}\\times 0.15$米＝6千克\n②p＝r gh＝$1\\times 10^{3}$千克/米$^{3}\\times 9.8$牛/千克$\\times 0.1$米＝980帕\n③（a）2 $S\\times$（$0.2\\,\\mathrm{m}$－$0.15\\,\\mathrm{m}$）＝$S\\times \\Delta h_{\\text{小}}$ ，解得$\\Delta h_{\\text{小}}$＝$0.1\\,\\mathrm{m}$。（b）$p_{\\text{水}}$＝r gDh＝0.2r g\n$p_{\\text{地}}$＝$F/S$＝（$G_{\\text{乙}}+G_{\\text{水}}$—$G_{\\text{溢}}$）/S＝2r g，$p_{\\text{水}}/p_{\\text{地}}$＝0.2r g/2r g＝1︰10，$Dh\\geq 0.2$米\n试题分析：①由题意知容器中水的体积V= 4×10^{-}^{2}m^{2}×0.15m=0.6×10^{-}^{2}m^{3}，密度$\\rho =1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，水的质量m＝$\\rho V$＝1.0×10^{3}kg/m^{3}×0.6×10^{-}^{2}m^{3}＝$6\\,\\mathrm{kg}$。② 由题意知：水的密度$\\rho =1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，深度$h=0.1\\,\\mathrm{m}$，$g=9.8\\,\\mathrm{N/kg}$，则水产生的压强p＝r gh＝$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}$＝$980\\,\\mathrm{Pa}$。③（a）要使水对容器底部的压强$p_{\\text{水}}$最大，切去部分A高度的最小，则A放入后，容器中的水刚满，由题意知2 $S\\times$（$0.2\\,\\mathrm{m}$－$0.15\\,\\mathrm{m}$）＝$S\\times \\Delta h_{\\text{小}}$ ，解得$\\Delta h_{\\text{小}}$＝$0.1\\,\\mathrm{m}$。（b）要使水对容器底部的压强$p_{\\text{水}}$与地面受到的压强$p_{\\text{地}}$的比值最大，则使$p_{\\text{水}}$最大为$p_{\\text{水}}$＝r $gh_{\\text{最大}}$＝0.2r g，使$p_{\\text{地}}$最小，溢出的水最多，故切去部分A的高度范围为$Dh\\geq 0.2\\,\\mathrm{m}$，$p_{\\text{地}}$最小为$p_{\\text{地}}$＝$F/S$＝（$G_{\\text{乙}}+G_{\\text{水}}$—$G_{\\text{溢}}$）$/S=$（$0.3\\times 6\\rho Sg+0.15\\times 2\\rho Sg$－$0.1\\times \\rho Sg$）＝2r g，$p_{\\text{水}}/p_{\\text{地}}$＝0.2r g/2r g＝1︰10。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250022196036127.png",
+      "local": "images/2b/2b34d8c1a4058cb77fbf7bfc25416b7187a90032.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 60,
+  "formulaFailed": 4,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e534d624b6d92a97bb8beffd73d1ff52",
+  "textHash": "25bf193d67cc707a0729",
+  "crawledAt": "2026-12-11T14:09:45.353Z"
+}

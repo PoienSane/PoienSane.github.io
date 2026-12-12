@@ -1,0 +1,33 @@
+{
+  "id": "a81e681100d13a56dd1e7b5b551cb0a1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示的电路中，电源电压不变，R0为定值电阻，R为电阻箱。闭合开关S后，调节电阻箱R的阻值，得到电压表示数U与电阻箱阻值R的变化关系如图乙所示，则可求出电源电压为 V，R0的阻值为 $\\Omega$。</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714071745304767_ST/SYS201712301714071745304767_ST.001.png\" width=\"415\" height=\"164\"></p>",
+  "options": [],
+  "answer": "12， 10",
+  "analysis": "【解析】试题分析：由电路图可知，电阻箱与定值电阻串联，电压表测量电阻箱两端电压；根据R-U图象可知，当电阻箱接入电路的电阻为$10\\,\\mathrm{\\Omega }$，对应的电压表示数为$6\\,\\mathrm{V}$时，</p><p>因此此时电路中的电流：$I1=U1/R1=6\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=0$．$6\\,\\mathrm{A}$；</p><p>则根据串联电路的电压特点可知：$U=I1R0+U1$ ①</p><p>当电阻箱接入电路的电阻为$20\\,\\mathrm{\\Omega }$，对应的电压表示数为$8\\,\\mathrm{V}$时，</p><p>因此此时电路中的电流：$I2=U2/R2=8\\,\\mathrm{V}/20\\,\\mathrm{\\Omega }=0$．$4\\,\\mathrm{A}$；</p><p>则根据串联电路的电压特点可知：$U=I2R0+U2$ ②</p><p>由①②得：$I1R0+U1=I2R0+U2$，</p><p>∴$R0=U2U1/I1I2=8\\,\\mathrm{V}6\\,\\mathrm{V}/0$．$6\\,\\mathrm{A}0$．$4\\,\\mathrm{A}=10\\,\\mathrm{\\Omega }$，</p><p>∴电源电压$U=I1R0+U1=0$．$6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }+6\\,\\mathrm{V}=12\\,\\mathrm{V}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的电路中，电源电压不变，R0为定值电阻，R为电阻箱。闭合开关S后，调节电阻箱R的阻值，得到电压表示数U与电阻箱阻值R的变化关系如图乙所示，则可求出电源电压为 V，R0的阻值为 $\\Omega$。\n[图]",
+  "answerText": "12， 10 【解析】试题分析：由电路图可知，电阻箱与定值电阻串联，电压表测量电阻箱两端电压；根据R-U图象可知，当电阻箱接入电路的电阻为$10\\,\\mathrm{\\Omega }$，对应的电压表示数为$6\\,\\mathrm{V}$时，\n因此此时电路中的电流：$I1=U1/R1=6\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=0$．$6\\,\\mathrm{A}$；\n则根据串联电路的电压特点可知：$U=I1R0+U1$ ①\n当电阻箱接入电路的电阻为$20\\,\\mathrm{\\Omega }$，对应的电压表示数为$8\\,\\mathrm{V}$时，\n因此此时电路中的电流：$I2=U2/R2=8\\,\\mathrm{V}/20\\,\\mathrm{\\Omega }=0$．$4\\,\\mathrm{A}$；\n则根据串联电路的电压特点可知：$U=I2R0+U2$ ②\n由①②得：$I1R0+U1=I2R0+U2$，\n∴$R0=U2U1/I1I2=8\\,\\mathrm{V}6\\,\\mathrm{V}/0$．$6\\,\\mathrm{A}0$．$4\\,\\mathrm{A}=10\\,\\mathrm{\\Omega }$，\n∴电源电压$U=I1R0+U1=0$．$6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }+6\\,\\mathrm{V}=12\\,\\mathrm{V}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714071745304767_ST/SYS201712301714071745304767_ST.001.png",
+      "local": "images/2b/2b009a73a68f107951471b93a726dece02d17186.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a81e681100d13a56dd1e7b5b551cb0a1",
+  "textHash": "7de4f97098e8284d1816",
+  "crawledAt": "2026-12-12T09:54:54.584Z"
+}

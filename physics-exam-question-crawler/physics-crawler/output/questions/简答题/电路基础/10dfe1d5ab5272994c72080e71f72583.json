@@ -1,0 +1,53 @@
+{
+  "id": "10dfe1d5ab5272994c72080e71f72583",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（1）根据实物图，在答题纸上画出它的电路图．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_ST/SYS201712301128303702585566_ST.001.png\" width=\"372\" height=\"121\"></p><p>（2）如图所示，电源电压为$6\\,\\mathrm{V}$保持不变．现有$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$电阻各一个，请你用其中两个在图中虚线框内连成电路，使图中的电流表的示数为$0.75\\,\\mathrm{A}$．要求在答题纸上画出电路图，并标明连入电路的电阻阻值．</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_ST/SYS201712301128303702585566_ST.002.png\" width=\"233\" height=\"127\"></p><p>（3）根据左图所示的电路图，用笔划线代替导线，将右图所示的实物图连接起来．（画在答题纸上．）</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_ST/SYS201712301128303702585566_ST.003.png\" width=\"389\" height=\"111\"></p>",
+  "options": [],
+  "answer": "见解析",
+  "analysis": "【解析】</p><p>试题分析：（1）从电源正极开始分路，一路经过灯泡L2，另一路经过开关和L1 ，然后共同经电流变回到电源负极；如图所示</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_DA/SYS201712301128303702585566_DA.001.png\" width=\"144\" height=\"97\"></p><p>（2）电源电压$U=6\\,\\mathrm{V}$，电路中电流$I=0.75\\,\\mathrm{A}$，因此图中虚线框内电路的总电阻为$R=U/I=6\\,\\mathrm{V}/0.75\\,\\mathrm{A}=8\\,\\mathrm{\\Omega }$，三个电阻$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$选任意两个串联都不符合要求，所以只能并联，</p><p>①$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$两个并联时，总电阻$R=5\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{\\Omega }/$（$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=3.3\\,\\mathrm{\\Omega }$，不符合要求；</p><p>②$5\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$两个并联时，总电阻$R=5\\,\\mathrm{\\Omega }\\times 40\\,\\mathrm{\\Omega }/$（$5\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }$）$=4.4\\,\\mathrm{\\Omega }$，不符合要求；</p><p>③$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$两个并联时，总电阻$R=10\\,\\mathrm{\\Omega }\\times 40\\,\\mathrm{\\Omega }/$（$10\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }$）$=8\\,\\mathrm{\\Omega }$，符合要求．</p><p>故虚线框内电路为$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$两个电阻并联，如下图</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_DA/SYS201712301128303702585566_DA.002.png\" width=\"204\" height=\"110\"></p><p>（3）两灯泡并联，电流表测干路电流，注意滑动变阻器接一上一下两个接线柱，电路图如图所示</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_DA/SYS201712301128303702585566_DA.003.png\" width=\"237\" height=\"97\"></p>",
+  "answerIsImage": false,
+  "stemText": "（1）根据实物图，在答题纸上画出它的电路图．\n[图]\n（2）如图所示，电源电压为$6\\,\\mathrm{V}$保持不变．现有$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$电阻各一个，请你用其中两个在图中虚线框内连成电路，使图中的电流表的示数为$0.75\\,\\mathrm{A}$．要求在答题纸上画出电路图，并标明连入电路的电阻阻值．\n[图]\n（3）根据左图所示的电路图，用笔划线代替导线，将右图所示的实物图连接起来．（画在答题纸上．）\n[图]",
+  "answerText": "见解析 【解析】\n试题分析：（1）从电源正极开始分路，一路经过灯泡L2，另一路经过开关和L1 ，然后共同经电流变回到电源负极；如图所示\n[图]\n（2）电源电压$U=6\\,\\mathrm{V}$，电路中电流$I=0.75\\,\\mathrm{A}$，因此图中虚线框内电路的总电阻为$R=U/I=6\\,\\mathrm{V}/0.75\\,\\mathrm{A}=8\\,\\mathrm{\\Omega }$，三个电阻$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$选任意两个串联都不符合要求，所以只能并联，\n①$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$两个并联时，总电阻$R=5\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{\\Omega }/$（$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=3.3\\,\\mathrm{\\Omega }$，不符合要求；\n②$5\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$两个并联时，总电阻$R=5\\,\\mathrm{\\Omega }\\times 40\\,\\mathrm{\\Omega }/$（$5\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }$）$=4.4\\,\\mathrm{\\Omega }$，不符合要求；\n③$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$两个并联时，总电阻$R=10\\,\\mathrm{\\Omega }\\times 40\\,\\mathrm{\\Omega }/$（$10\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }$）$=8\\,\\mathrm{\\Omega }$，符合要求．\n故虚线框内电路为$10\\,\\mathrm{\\Omega }$、$40\\,\\mathrm{\\Omega }$两个电阻并联，如下图\n[图]\n（3）两灯泡并联，电流表测干路电流，注意滑动变阻器接一上一下两个接线柱，电路图如图所示\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_ST/SYS201712301128303702585566_ST.001.png",
+      "local": "images/de/de45568784c647cd6c183ec1e2dd0213fcaf887c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_ST/SYS201712301128303702585566_ST.002.png",
+      "local": "images/44/44d04c46ebbadb812543222a76d6b918981eda4d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_ST/SYS201712301128303702585566_ST.003.png",
+      "local": "images/41/4128fc1967d9f97352fbe6cf966a23f27cafbb26.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_DA/SYS201712301128303702585566_DA.001.png",
+      "local": "images/17/1757a8316803b62cb237e0a43afda46a35c0095a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_DA/SYS201712301128303702585566_DA.002.png",
+      "local": "images/a9/a94b07c102c48de36648eb44fbb3d76ad79ed7ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b7319dd3/SYS201712301128303702585566_DA/SYS201712301128303702585566_DA.003.png",
+      "local": "images/75/75116c72b421fc45f8c12912c41af9d82f311d22.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_10dfe1d5ab5272994c72080e71f72583",
+  "textHash": "2cb7ee5e37d59b45a94a",
+  "crawledAt": "2026-12-12T08:39:13.195Z"
+}

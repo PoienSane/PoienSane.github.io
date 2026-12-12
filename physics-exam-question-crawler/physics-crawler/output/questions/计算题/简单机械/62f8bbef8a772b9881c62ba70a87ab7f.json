@@ -1,0 +1,33 @@
+{
+  "id": "62f8bbef8a772b9881c62ba70a87ab7f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201402/23/5304d275.png\">某型号液压汽车起重机当它吊起2t货物静止在空中时，如图所示，$L_{1}=2\\,\\mathrm{m}$，$L_{2}=6\\,\\mathrm{m}$，不计起重臂的自重，$F_{l}$应多大？（g取$10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>先分析起重臂已知的几个要素：知道阻力臂$\\mathrm{L_{2}}$、动力臂$\\mathrm{L_{1}}$，可求阻力$\\mathrm{F_{2}}$，根据杠杆平衡条件求起重机上动力$\\mathrm{F_{1}}$．</p><p><em>解答：</em>解：由题知，$F_{2}=G=mg=2\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\times 10^{4}\\,\\mathrm{N}$，<br>∵起重机吊起货物静止在空中（杠杆平衡），<br>∴$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$，<br>即：$F_{1}\\times 2\\,\\mathrm{m}=2\\times 10^{4}\\,\\mathrm{N}\\times 6\\,\\mathrm{m}$，<br>∴$F_{1}=6\\times 10^{4}\\,\\mathrm{N}$．<br>答：$F_{l}$应为$6\\times 10^{4}\\,\\mathrm{N}$．</p><p><em>点评：</em>本题考查了学生对杠杆平衡条件的掌握和运用，能据图找出起重臂的五要素是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某型号液压汽车起重机当它吊起2t货物静止在空中时，如图所示，$L_{1}=2\\,\\mathrm{m}$，$L_{2}=6\\,\\mathrm{m}$，不计起重臂的自重，$F_{l}$应多大？（g取$10\\,\\mathrm{N/kg}$）",
+  "answerText": "分析：先分析起重臂已知的几个要素：知道阻力臂$\\mathrm{L_{2}}$、动力臂$\\mathrm{L_{1}}$，可求阻力$\\mathrm{F_{2}}$，根据杠杆平衡条件求起重机上动力$\\mathrm{F_{1}}$．\n解答：解：由题知，$F_{2}=G=mg=2\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\times 10^{4}\\,\\mathrm{N}$，\n∵起重机吊起货物静止在空中（杠杆平衡），\n∴$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$，\n即：$F_{1}\\times 2\\,\\mathrm{m}=2\\times 10^{4}\\,\\mathrm{N}\\times 6\\,\\mathrm{m}$，\n∴$F_{1}=6\\times 10^{4}\\,\\mathrm{N}$．\n答：$F_{l}$应为$6\\times 10^{4}\\,\\mathrm{N}$．\n点评：本题考查了学生对杠杆平衡条件的掌握和运用，能据图找出起重臂的五要素是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201402/23/5304d275.png",
+      "local": "images/76/76d8893014f6bcaa5030bd6a251b4c372a11174f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_62f8bbef8a772b9881c62ba70a87ab7f",
+  "textHash": "ae2782bbbd34c6146268",
+  "crawledAt": "2026-12-12T08:49:55.684Z"
+}

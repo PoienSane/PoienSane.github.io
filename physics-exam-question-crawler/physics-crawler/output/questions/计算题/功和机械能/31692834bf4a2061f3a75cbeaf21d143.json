@@ -1,0 +1,33 @@
+{
+  "id": "31692834bf4a2061f3a75cbeaf21d143",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201507/189/495ce02c.png\">如图已知某斜面的长度为S、高度h、一物体所受摩擦力f、重力G、机械效率$\\eta$．用平行于斜面的力F将物体匀速拉到斜面顶端．试证明$f=F$（$1-\\eta$）．",
+  "options": [],
+  "answer": "<b>分析</b> 根据$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{{W}_{\\text{有用}}}{Fs}$求出有用功大小，再根据$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}$求出克服摩擦力做的额外功的大小，根据$W_{\\text{额}}=fs$求出摩擦力大小．</p><p><b>解答</b> 解：因为$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{{W}_{\\text{有用}}}{Fs}$，<br>所以$W_{\\text{有}}=\\eta W_{\\text{总}}=\\eta Fs$，<br>又因为$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}$<br>所以$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=Fs-\\eta Fs=$（$1-\\eta$）$Fs=fs$，<br>所以物体受到的摩擦力：$f=F$（$1-\\eta$）．</p><p><b>点评</b> 此题主要考查的是学生对机械效率、有用功、总功、额外功计算公式的理解和掌握，注意变形公式的熟练运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图已知某斜面的长度为S、高度h、一物体所受摩擦力f、重力G、机械效率$\\eta$．用平行于斜面的力F将物体匀速拉到斜面顶端．试证明$f=F$（$1-\\eta$）．",
+  "answerText": "分析 根据$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{{W}_{\\text{有用}}}{Fs}$求出有用功大小，再根据$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}$求出克服摩擦力做的额外功的大小，根据$W_{\\text{额}}=fs$求出摩擦力大小．\n解答 解：因为$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{{W}_{\\text{有用}}}{Fs}$，\n所以$W_{\\text{有}}=\\eta W_{\\text{总}}=\\eta Fs$，\n又因为$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}$\n所以$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有用}}=Fs-\\eta Fs=$（$1-\\eta$）$Fs=fs$，\n所以物体受到的摩擦力：$f=F$（$1-\\eta$）．\n点评 此题主要考查的是学生对机械效率、有用功、总功、额外功计算公式的理解和掌握，注意变形公式的熟练运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201507/189/495ce02c.png",
+      "local": "images/e6/e6bb5cb9319d5ae8da0f89877d33255f1fc4181a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_31692834bf4a2061f3a75cbeaf21d143",
+  "textHash": "d44bbdc78ca3a3360e7b",
+  "crawledAt": "2026-12-12T09:19:00.097Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ae9ffb6d97781164543663a5c9d318b7",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，电源电压保持不变，闭合开关S，电流表和电压表的都有示数．如果某时刻电路出现故障，两表的示数都变大了，那么故障可能是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/6f2034a3/SYS201904161027220771765060_ST/SYS201904161027220771765060_ST.001.png\" width=\"118\" height=\"98\"></p><p>A. 电阻R1短路B. 电阻R1断路</p><p>C. 电阻R2短路D. 电阻R2断路</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>A. 如图，电压表与电阻R1并联，所以电阻R1短路后，电压表也被短路，不会有示数，故A错误；</p><p>B. 电阻R1断路后，电压表串联在电路中，电压表通过R2连接在电源两端，所以电压表有示数且接近电源电压，但因为电压表的电阻很大，所以电路中电流减小，即电流表示数会减小，故B错误；</p><p>C. 电阻R2短路后，电压表测量电源电压，示数增大，电路中的总电阻减小，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/6f2034a3/SYS201904161027220771765060_DA/SYS201904161027220771765060_DA.001.png\" width=\"38\" height=\"33\" class=\"math-img\">可知，电流变大，即电流表示数变大，故C正确；</p><p>D. 电阻R2断路后，电路断路，两电阻示数都为零，故D错误；</p><p>故选C。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压保持不变，闭合开关S，电流表和电压表的都有示数．如果某时刻电路出现故障，两表的示数都变大了，那么故障可能是\n[图]\nA. 电阻R1短路B. 电阻R1断路\nC. 电阻R2短路D. 电阻R2断路",
+  "answerText": "C 【解析】\nA. 如图，电压表与电阻R1并联，所以电阻R1短路后，电压表也被短路，不会有示数，故A错误；\nB. 电阻R1断路后，电压表串联在电路中，电压表通过R2连接在电源两端，所以电压表有示数且接近电源电压，但因为电压表的电阻很大，所以电路中电流减小，即电流表示数会减小，故B错误；\nC. 电阻R2短路后，电压表测量电源电压，示数增大，电路中的总电阻减小，根据[图]可知，电流变大，即电流表示数变大，故C正确；\nD. 电阻R2断路后，电路断路，两电阻示数都为零，故D错误；\n故选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/6f2034a3/SYS201904161027220771765060_ST/SYS201904161027220771765060_ST.001.png",
+      "local": "images/49/497a6ef0bb8cb4c13d2eb6c367e0011797c65001.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/6f2034a3/SYS201904161027220771765060_DA/SYS201904161027220771765060_DA.001.png",
+      "local": "images/a4/a439aa07215c827d752817622e4b36ada1a646d9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ae9ffb6d97781164543663a5c9d318b7",
+  "textHash": "2500adc242a7fe89e8d3",
+  "crawledAt": "2026-12-12T09:27:45.777Z"
+}

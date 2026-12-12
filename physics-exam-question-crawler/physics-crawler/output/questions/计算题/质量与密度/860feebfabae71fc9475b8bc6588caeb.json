@@ -1,0 +1,33 @@
+{
+  "id": "860feebfabae71fc9475b8bc6588caeb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/29/fc0e372d.png\">（2008?海淀区一模）如图所示，光滑带槽的长木条AB（质量不计）可以绕支点O转动，木条的A端用竖直细绳连接在地板上，$OB=0.4\\,\\mathrm{m}$．在木条的B端通过细线悬挂一个高为$20\\,\\mathrm{cm}$的长方体木块，木块的密度为$0.8\\times 10^{3}$ $kg/m^{3}$．B端正下方放一盛水的溢水杯，水面恰到溢水口处．现将木块缓慢浸入溢水杯中，当木块底面浸到水下$10\\,\\mathrm{cm}$深处时，从溢水口处溢出$0.5\\,\\mathrm{N}$的水，杠杆处于水平平衡状态．然后让一质量为$100\\,\\mathrm{g}$的小球从B点沿槽向A端匀速运动，经$4\\,\\mathrm{s}$的时间，系在A端细绳的拉力恰好等于0，则小球的运动速度为$0.130.13\\,\\mathrm{m/s}$．（g取$10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>知道木块排开水重，利用阿基米德原理求木块受到的浮力，再根据$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$求排开水的体积；<br>此时木块浸入体积为木块体积的一半，可求木块的体积，又知道木块的密度，利用密度公式和重力公式求木块重；<br>根据$F_{B}+G=F_{\\text{浮}}$求杠杆B端受到的拉力$F_{B}$，再根据杠杆平衡条件得出关系式$F_{A}\\times OA=F_{B}\\times OB$；<br>知道小球的质量可求木块重，设小球的运动速度为v，则小球滚动的距离$s=vt$，可求当A端的拉力为0时，小球到O点距离（$s-OB=vt-OB=v\\times 4\\,\\mathrm{s}-0.4\\,\\mathrm{m}$），再根据杠杆平衡条件得出$G_{\\text{球}}\\times s$′$=F_{B}\\times OB$，据此求小球运动速度．</p><p><em>解答：</em>解：木块受到的浮力：<br>$F_{\\text{浮}}=G_{\\text{排}}=0.5\\,\\mathrm{N}$，<br>∵$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$，<br>∴木块浸入水中的体积：<br>$V_{\\text{浸}}=V_{\\text{排}}=$<table><tbody><tr><td>F浮</td></tr><tr><td>$\\rho _{\\text{水}}\\,\\mathrm{g}$</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.5\\,\\mathrm{N}$</td></tr><tr><td>$1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=5\\times 10^{-5}\\,\\mathrm{m^{3}}$，<br>∴木块的体积：<br>$V_{\\text{木}}=2\\,\\mathrm{V}_{\\text{浸}}=2\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=1\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>木块的质量：<br>$m=\\rho _{\\text{木}}\\,\\mathrm{V}_{\\text{木}}=0.8\\times 10^{3}$ $kg/m^{3}\\times 1\\times 10^{-4}\\,\\mathrm{m^{3}}=0.08\\,\\mathrm{kg}$，<br>木块重：<br>$G=mg=0.08\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=0.8\\,\\mathrm{N}$，<br>所以杠杆B端受到的拉力：<br>$F_{B}=G-F_{\\text{浮}}=0.8\\,\\mathrm{N}-0.5\\,\\mathrm{N}=0.3\\,\\mathrm{N}$，<br>∵杠杆平衡，<br>∴$F_{A}\\times OA=F_{B}\\times OB$，<br>小球的质量为：<br>$m_{\\text{球}}=100\\,\\mathrm{g}=0.1\\,\\mathrm{kg}$，<br>小球的重：<br>$G_{\\text{球}}=m_{\\text{球}}\\,\\mathrm{g}=0.1\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1\\,\\mathrm{N}$，<br>设小球的运动速度为v，<br>则小球滚动的距离$s=vt$，<br>当A端的拉力为0时，杠杆再次平衡，此时小球到O点距离：<br>s′$=s-OB=vt-OB=v\\times 4\\,\\mathrm{s}-0.4\\,\\mathrm{m}$，<br>∵杠杆平衡，<br>∴$G_{\\text{球}}\\times s$′$=F_{B}\\times OB$，<br>即：$1\\,\\mathrm{N}\\times$（$v\\times 4\\,\\mathrm{s}-0.4\\,\\mathrm{m}$）$=0.3\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m}$，<br>解得：<br>$v=0.13\\,\\mathrm{m/s}$．<br>故答案为：0.13．</p><p><em>点评：</em>本题考查了重力公式、密度公式、速度公式、阿基米德原理、杠杆平衡条件，知识点多、综合性强，计算时要求灵活选用公式，利用好杠杆两次平衡是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?海淀区一模）如图所示，光滑带槽的长木条AB（质量不计）可以绕支点O转动，木条的A端用竖直细绳连接在地板上，$OB=0.4\\,\\mathrm{m}$．在木条的B端通过细线悬挂一个高为$20\\,\\mathrm{cm}$的长方体木块，木块的密度为$0.8\\times 10^{3}$ $kg/m^{3}$．B端正下方放一盛水的溢水杯，水面恰到溢水口处．现将木块缓慢浸入溢水杯中，当木块底面浸到水下$10\\,\\mathrm{cm}$深处时，从溢水口处溢出$0.5\\,\\mathrm{N}$的水，杠杆处于水平平衡状态．然后让一质量为$100\\,\\mathrm{g}$的小球从B点沿槽向A端匀速运动，经$4\\,\\mathrm{s}$的时间，系在A端细绳的拉力恰好等于0，则小球的运动速度为$0.130.13\\,\\mathrm{m/s}$．（g取$10\\,\\mathrm{N/kg}$）",
+  "answerText": "分析：知道木块排开水重，利用阿基米德原理求木块受到的浮力，再根据$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$求排开水的体积；\n此时木块浸入体积为木块体积的一半，可求木块的体积，又知道木块的密度，利用密度公式和重力公式求木块重；\n根据$F_{B}+G=F_{\\text{浮}}$求杠杆B端受到的拉力$F_{B}$，再根据杠杆平衡条件得出关系式$F_{A}\\times OA=F_{B}\\times OB$；\n知道小球的质量可求木块重，设小球的运动速度为v，则小球滚动的距离$s=vt$，可求当A端的拉力为0时，小球到O点距离（$s-OB=vt-OB=v\\times 4\\,\\mathrm{s}-0.4\\,\\mathrm{m}$），再根据杠杆平衡条件得出$G_{\\text{球}}\\times s$′$=F_{B}\\times OB$，据此求小球运动速度．\n解答：解：木块受到的浮力：\n$F_{\\text{浮}}=G_{\\text{排}}=0.5\\,\\mathrm{N}$，\n∵$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$，\n∴木块浸入水中的体积：\n$V_{\\text{浸}}=V_{\\text{排}}=$F浮 | \n$\\rho _{\\text{水}}\\,\\mathrm{g}$ | \n$=$$0.5\\,\\mathrm{N}$ | \n$1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$ | \n$=5\\times 10^{-5}\\,\\mathrm{m^{3}}$，\n∴木块的体积：\n$V_{\\text{木}}=2\\,\\mathrm{V}_{\\text{浸}}=2\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=1\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n木块的质量：\n$m=\\rho _{\\text{木}}\\,\\mathrm{V}_{\\text{木}}=0.8\\times 10^{3}$ $kg/m^{3}\\times 1\\times 10^{-4}\\,\\mathrm{m^{3}}=0.08\\,\\mathrm{kg}$，\n木块重：\n$G=mg=0.08\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=0.8\\,\\mathrm{N}$，\n所以杠杆B端受到的拉力：\n$F_{B}=G-F_{\\text{浮}}=0.8\\,\\mathrm{N}-0.5\\,\\mathrm{N}=0.3\\,\\mathrm{N}$，\n∵杠杆平衡，\n∴$F_{A}\\times OA=F_{B}\\times OB$，\n小球的质量为：\n$m_{\\text{球}}=100\\,\\mathrm{g}=0.1\\,\\mathrm{kg}$，\n小球的重：\n$G_{\\text{球}}=m_{\\text{球}}\\,\\mathrm{g}=0.1\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1\\,\\mathrm{N}$，\n设小球的运动速度为v，\n则小球滚动的距离$s=vt$，\n当A端的拉力为0时，杠杆再次平衡，此时小球到O点距离：\ns′$=s-OB=vt-OB=v\\times 4\\,\\mathrm{s}-0.4\\,\\mathrm{m}$，\n∵杠杆平衡，\n∴$G_{\\text{球}}\\times s$′$=F_{B}\\times OB$，\n即：$1\\,\\mathrm{N}\\times$（$v\\times 4\\,\\mathrm{s}-0.4\\,\\mathrm{m}$）$=0.3\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m}$，\n解得：\n$v=0.13\\,\\mathrm{m/s}$．\n故答案为：0.13．\n点评：本题考查了重力公式、密度公式、速度公式、阿基米德原理、杠杆平衡条件，知识点多、综合性强，计算时要求灵活选用公式，利用好杠杆两次平衡是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/29/fc0e372d.png",
+      "local": "images/b8/b8927015d016e549b7a30d4dfadc3a1df858ff23.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 42,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_860feebfabae71fc9475b8bc6588caeb",
+  "textHash": "ecbf3a9df0742500b960",
+  "crawledAt": "2026-12-12T09:29:13.223Z"
+}

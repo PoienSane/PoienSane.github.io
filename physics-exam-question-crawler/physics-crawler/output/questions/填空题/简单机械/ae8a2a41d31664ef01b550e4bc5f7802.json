@@ -1,0 +1,37 @@
+{
+  "id": "ae8a2a41d31664ef01b550e4bc5f7802",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/528694fc7596e.png\">如图所示，$OA=6OB$，重物$G=300\\,\\mathrm{N}$，不考虑杠杆、滑轮和绳重及摩擦，要使装置平衡，需要的拉力F为________N．</p>",
+  "options": [],
+  "answer": "25",
+  "analysis": "分析：不考虑杠杆、滑轮和绳重及摩擦，根据杠杆平衡条件求出杠杆A端的作用力，然后根据动滑轮求出拉力F大小．<br>解答：由题知：不考虑杠杆、滑轮和绳重及摩擦，<br>由杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$得：<br>$F_{1}\\times OA=G\\times OB$，<br>即：$F_{1}\\times 6OB=300\\,\\mathrm{N}\\times OB$，<br>∴$F_{1}=50\\,\\mathrm{N}$．<br>用动滑轮拉动杠杆时，F=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 50\\,\\mathrm{N}=25\\,\\mathrm{N}$．<br>故答案为：25．<br>点评：在简单机械计算题中，一般有多个机械组合在一起，一般从机械的一端逐步分析，使复杂问题简单化．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，$OA=6OB$，重物$G=300\\,\\mathrm{N}$，不考虑杠杆、滑轮和绳重及摩擦，要使装置平衡，需要的拉力F为________N．",
+  "answerText": "25 分析：不考虑杠杆、滑轮和绳重及摩擦，根据杠杆平衡条件求出杠杆A端的作用力，然后根据动滑轮求出拉力F大小．\n解答：由题知：不考虑杠杆、滑轮和绳重及摩擦，\n由杠杆平衡条件$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$得：\n$F_{1}\\times OA=G\\times OB$，\n即：$F_{1}\\times 6OB=300\\,\\mathrm{N}\\times OB$，\n∴$F_{1}=50\\,\\mathrm{N}$．\n用动滑轮拉动杠杆时，F=[图]$F_{1}=$[图]$\\times 50\\,\\mathrm{N}=25\\,\\mathrm{N}$．\n故答案为：25．\n点评：在简单机械计算题中，一般有多个机械组合在一起，一般从机械的一端逐步分析，使复杂问题简单化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/528694fc7596e.png",
+      "local": "images/e0/e0290a733bcf3957d8d56e883b7176908660d879.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ae8a2a41d31664ef01b550e4bc5f7802",
+  "textHash": "a6862bea323a351b7543",
+  "crawledAt": "2026-12-12T10:05:48.707Z"
+}

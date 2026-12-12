@@ -1,0 +1,33 @@
+{
+  "id": "66d7e70f1f96ce47f4818e93a39266cb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201508/100/fe44b8f0.png\">如图是家用电热壶机铭牌，假设电热壶电阻丝电阻不变，水的比热容$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），水的密度为$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，求：<br>（1）电热壶电阻丝的电阻．<br>（2）不考虑热损失，电热壶正常工作时，把$1.1\\,\\mathrm{L}$水从$23^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$所需要的时间．<br>（3）当电压为$200\\,\\mathrm{V}$时，电热壶的实际功率．",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据公式P=$\\frac{{U}^{2}}{R}$结合额定功率和额定电压求出电阻；<br>（2）利用密度公式求出水的质量；结合吸热公式与功率公式，求出加热时间；<br>（3）根据P=$\\frac{{U}^{2}}{R}$求出实际功率．</p><p><b>解答</b> 解：（1）由电热壶的铭牌可知，额定功率$P=1210\\,\\mathrm{W}$，额定电压$U=220\\,\\mathrm{V}$，<br>由P=$\\frac{{U}^{2}}{R}$可得，电热壶电阻丝的电阻：<br>R=$\\frac{{U}^{2}}{P}=\\frac{（220V）^{2}}{1210W}=40\\,\\mathrm{\\Omega }$；<br>（2）水的体积：<br>$V=1.1\\,\\mathrm{L}=1.1\\times 10^{-3}$ $m^{3}$，<br>由$\\rho =\\frac{m}{V}$可得，水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.1\\times 10^{-3}$ $m^{3}=1.1\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1.1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.696\\times 10^{5}\\,\\mathrm{J}$，<br>因不考虑热损失，<br>所以，电热壶消耗的电能：<br>$W=Q_{\\text{吸}}=3.696\\times 10^{5}\\,\\mathrm{J}$，<br>电热壶正常工作时的功率为$1210\\,\\mathrm{W}$，由P=$\\frac{W}{t}$可得，加热时间：<br>t=$\\frac{W}{P}=\\frac{3.696×1{0}^{5}J}{1210W}\\approx 305\\,\\mathrm{s}$；<br>（3）当电压为$200\\,\\mathrm{V}$时，电热壶的实际功率：<br>$P_{\\text{实}}=\\frac{{U}_{\\text{实}}^{2}}{R}=\\frac{（200V）^{2}}{40Ω}=1000\\,\\mathrm{W}$．<br>答：（1）电热壶电阻丝的电阻为$40\\,\\mathrm{\\Omega }$；<br>（2）不考虑热损失，电热壶正常工作时，把$1\\,\\mathrm{L}$水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$需要$305\\,\\mathrm{s}$；<br>（3）当电压为$200\\,\\mathrm{V}$时，电热壶的实际功率为$1000\\,\\mathrm{W}$．</p><p><b>点评</b> 由电热水壶铭牌找出其额定电压与额定功率是正确解题的前提，熟练应用电功率的变形公式、吸热公式是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．[图]如图是家用电热壶机铭牌，假设电热壶电阻丝电阻不变，水的比热容$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），水的密度为$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，求：\n（1）电热壶电阻丝的电阻．\n（2）不考虑热损失，电热壶正常工作时，把$1.1\\,\\mathrm{L}$水从$23^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$所需要的时间．\n（3）当电压为$200\\,\\mathrm{V}$时，电热壶的实际功率．",
+  "answerText": "分析 （1）根据公式P=$\\frac{{U}^{2}}{R}$结合额定功率和额定电压求出电阻；\n（2）利用密度公式求出水的质量；结合吸热公式与功率公式，求出加热时间；\n（3）根据P=$\\frac{{U}^{2}}{R}$求出实际功率．\n解答 解：（1）由电热壶的铭牌可知，额定功率$P=1210\\,\\mathrm{W}$，额定电压$U=220\\,\\mathrm{V}$，\n由P=$\\frac{{U}^{2}}{R}$可得，电热壶电阻丝的电阻：\nR=$\\frac{{U}^{2}}{P}=\\frac{（220V）^{2}}{1210W}=40\\,\\mathrm{\\Omega }$；\n（2）水的体积：\n$V=1.1\\,\\mathrm{L}=1.1\\times 10^{-3}$ $m^{3}$，\n由$\\rho =\\frac{m}{V}$可得，水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.1\\times 10^{-3}$ $m^{3}=1.1\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1.1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.696\\times 10^{5}\\,\\mathrm{J}$，\n因不考虑热损失，\n所以，电热壶消耗的电能：\n$W=Q_{\\text{吸}}=3.696\\times 10^{5}\\,\\mathrm{J}$，\n电热壶正常工作时的功率为$1210\\,\\mathrm{W}$，由P=$\\frac{W}{t}$可得，加热时间：\nt=$\\frac{W}{P}=\\frac{3.696×1{0}^{5}J}{1210W}\\approx 305\\,\\mathrm{s}$；\n（3）当电压为$200\\,\\mathrm{V}$时，电热壶的实际功率：\n$P_{\\text{实}}=\\frac{{U}_{\\text{实}}^{2}}{R}=\\frac{（200V）^{2}}{40Ω}=1000\\,\\mathrm{W}$．\n答：（1）电热壶电阻丝的电阻为$40\\,\\mathrm{\\Omega }$；\n（2）不考虑热损失，电热壶正常工作时，把$1\\,\\mathrm{L}$水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$需要$305\\,\\mathrm{s}$；\n（3）当电压为$200\\,\\mathrm{V}$时，电热壶的实际功率为$1000\\,\\mathrm{W}$．\n点评 由电热水壶铭牌找出其额定电压与额定功率是正确解题的前提，熟练应用电功率的变形公式、吸热公式是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201508/100/fe44b8f0.png",
+      "local": "images/d1/d1c6855aab1398f1a7ea08fffaba832041eda262.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_66d7e70f1f96ce47f4818e93a39266cb",
+  "textHash": "a26df918dc6c989d3925",
+  "crawledAt": "2026-12-12T09:41:56.847Z"
+}

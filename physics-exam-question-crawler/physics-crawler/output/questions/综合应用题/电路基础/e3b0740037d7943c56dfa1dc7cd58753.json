@@ -1,0 +1,41 @@
+{
+  "id": "e3b0740037d7943c56dfa1dc7cd58753",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年上海市嘉定区八年级（上）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "上海",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在图（a）所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为20欧，变阻器$\\mathrm{R_{2}}$标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，闭合电键S后，电流表$\\mathrm{A_{1}}$的示数为0.3安．<br>①求电源电压值．<br>②将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，该电路中某电流表的示数如图（b）所示，求变阻器$\\mathrm{R_{2}}$连入电路的阻值．<br>③求变阻器$\\mathrm{R_{2}}$所消耗的最大功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联接在电源两端，已知电阻$\\mathrm{R_{1}}$的阻值与流过电阻的电流，由欧姆定律可以求出电源电压；<br>（2）根据电路连接情况，判断图示电流表测哪部分电路电流，并求出流过电阻$\\mathrm{R_{2}}$的电流，然后由欧姆定律求出电阻$\\mathrm{R_{2}}$阻值；<br>（3）电阻$\\mathrm{R_{2}}$两端电压不变，当流过电阻电流最大时，它消耗的功率最大，先求出最大电流，然后由$P=UI$求出电阻消耗的功率．<br><em>解答：</em>解：（1）电阻$\\mathrm{R_{1}}$的电压$U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，<br>电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，接在电源两端，所以电源电压$U=U_{2}=U_{1}=6\\,\\mathrm{V}$；<br>答：电源电压是$6\\,\\mathrm{V}$．<br>（2）由电路图知，电流表$\\mathrm{A_{1}}$测支路$\\mathrm{R_{1}}$电流，电流表$\\mathrm{A_{2}}$测干路电流，<br>由题意可判断得出：图b所示电流表是串联在干路上的电流表$\\mathrm{A_{2}}$，<br>且示数为$I=0.7\\,\\mathrm{A}$，所以流过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I-I_{1}=0.7\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>滑动变阻器接入电路的阻值$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165020_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165020_DA/1.png\">$=15\\,\\mathrm{\\Omega }$，<br>答：变阻器$\\mathrm{R_{2}}$连入电路的阻值是$15\\,\\mathrm{\\Omega }$．<br>（3）滑动变阻器允许通过的最大电流是$2\\,\\mathrm{A}$，<br>变阻器$\\mathrm{R_{2}}$所消耗的最大功率$P_{\\text{2最大}}=U_{2}I_{\\text{2最大}}=6\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=12\\,\\mathrm{W}$，<br>答：变阻器$\\mathrm{R_{2}}$所消耗的最大功率是$12\\,\\mathrm{W}$．<br><em>点评：</em>本题的综合性较强，不仅考查电流表的读数方法，还考查欧姆定律的应用、并联电路的电压规律和功率的计算．解答此类题目首先要明确电路的结构类型，再根据不同电路的不同规律利用欧姆定律求解即可．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图（a）所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为20欧，变阻器$\\mathrm{R_{2}}$标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，闭合电键S后，电流表$\\mathrm{A_{1}}$的示数为0.3安．\n①求电源电压值．\n②将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，该电路中某电流表的示数如图（b）所示，求变阻器$\\mathrm{R_{2}}$连入电路的阻值．\n③求变阻器$\\mathrm{R_{2}}$所消耗的最大功率．\n[图]",
+  "answerText": "分析：（1）由电路图知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联接在电源两端，已知电阻$\\mathrm{R_{1}}$的阻值与流过电阻的电流，由欧姆定律可以求出电源电压；\n（2）根据电路连接情况，判断图示电流表测哪部分电路电流，并求出流过电阻$\\mathrm{R_{2}}$的电流，然后由欧姆定律求出电阻$\\mathrm{R_{2}}$阻值；\n（3）电阻$\\mathrm{R_{2}}$两端电压不变，当流过电阻电流最大时，它消耗的功率最大，先求出最大电流，然后由$P=UI$求出电阻消耗的功率．\n解答：解：（1）电阻$\\mathrm{R_{1}}$的电压$U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，\n电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，接在电源两端，所以电源电压$U=U_{2}=U_{1}=6\\,\\mathrm{V}$；\n答：电源电压是$6\\,\\mathrm{V}$．\n（2）由电路图知，电流表$\\mathrm{A_{1}}$测支路$\\mathrm{R_{1}}$电流，电流表$\\mathrm{A_{2}}$测干路电流，\n由题意可判断得出：图b所示电流表是串联在干路上的电流表$\\mathrm{A_{2}}$，\n且示数为$I=0.7\\,\\mathrm{A}$，所以流过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I-I_{1}=0.7\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n滑动变阻器接入电路的阻值$R_{2}=$[图]$=$[图]$=15\\,\\mathrm{\\Omega }$，\n答：变阻器$\\mathrm{R_{2}}$连入电路的阻值是$15\\,\\mathrm{\\Omega }$．\n（3）滑动变阻器允许通过的最大电流是$2\\,\\mathrm{A}$，\n变阻器$\\mathrm{R_{2}}$所消耗的最大功率$P_{\\text{2最大}}=U_{2}I_{\\text{2最大}}=6\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=12\\,\\mathrm{W}$，\n答：变阻器$\\mathrm{R_{2}}$所消耗的最大功率是$12\\,\\mathrm{W}$．\n点评：本题的综合性较强，不仅考查电流表的读数方法，还考查欧姆定律的应用、并联电路的电压规律和功率的计算．解答此类题目首先要明确电路的结构类型，再根据不同电路的不同规律利用欧姆定律求解即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165020_ST/images0.png",
+      "local": "images/ed/ed0004e5eb2ed76225f7b34b355dad8847f36585.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165020_DA/0.png",
+      "local": "images/3b/3b5d370eb985dda5984789a9f9b76f008f950f81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165020_DA/1.png",
+      "local": "images/8d/8dbdacf2bd5d4e2ab4966e5fd77c70360e828ca2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e3b0740037d7943c56dfa1dc7cd58753",
+  "textHash": "c099e3558e391ed67db3",
+  "crawledAt": "2026-12-12T09:48:00.946Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dc62ec3a4bbc6e4ef89042b9bf73b30d",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年广东省佛山市禅城区中考物理科研试卷（4月份）（解析版）",
+  "year": "2010",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "若我们家里同时使用电饭锅和一盏日光灯，则流经自家电度表的电流有多大？（电饭锅的发热丝电阻约为$40\\,\\mathrm{\\Omega }$，日光灯约$1000\\,\\mathrm{\\Omega }$．）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）家庭电路的电压为$220\\,\\mathrm{V}$，各用电器并联，电能表在干路上；<br>（2）因电饭锅和日光灯是纯电阻用电器，根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/0.png\">的变形式求出通过各自的电流，再根据并联电路的电流特点求出流经自家电度表电流的大小．<br><em>解答：</em>解：通过电饭锅的电流为$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/2.png\">$=5.5\\,\\mathrm{A}$，<br>通过日光灯的电流为$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/4.png\">$=0.22\\,\\mathrm{A}$，<br>所以流经自家电度表的电流为$I=I1+I2=5.5\\,\\mathrm{A}+0.22\\,\\mathrm{A}=5.72\\,\\mathrm{A}$．<br>答：流经自家电度表的电流$5.72\\,\\mathrm{A}$．<br><em>点评：</em>本题考查了欧姆定律的简单计算，关键是知道家庭电路的电压为$220\\,\\mathrm{V}$、各用电器并联、电能表在干路上和电饭锅和日光灯是纯电阻用电器．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "若我们家里同时使用电饭锅和一盏日光灯，则流经自家电度表的电流有多大？（电饭锅的发热丝电阻约为$40\\,\\mathrm{\\Omega }$，日光灯约$1000\\,\\mathrm{\\Omega }$．）",
+  "answerText": "分析：（1）家庭电路的电压为$220\\,\\mathrm{V}$，各用电器并联，电能表在干路上；\n（2）因电饭锅和日光灯是纯电阻用电器，根据I=[图]的变形式求出通过各自的电流，再根据并联电路的电流特点求出流经自家电度表电流的大小．\n解答：解：通过电饭锅的电流为$I_{1}=$[图]$=$[图]$=5.5\\,\\mathrm{A}$，\n通过日光灯的电流为$I_{2}=$[图]$=$[图]$=0.22\\,\\mathrm{A}$，\n所以流经自家电度表的电流为$I=I1+I2=5.5\\,\\mathrm{A}+0.22\\,\\mathrm{A}=5.72\\,\\mathrm{A}$．\n答：流经自家电度表的电流$5.72\\,\\mathrm{A}$．\n点评：本题考查了欧姆定律的简单计算，关键是知道家庭电路的电压为$220\\,\\mathrm{V}$、各用电器并联、电能表在干路上和电饭锅和日光灯是纯电阻用电器．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/0.png",
+      "local": "images/f8/f83338829e6fcd361e8546cf7918cdac0c5357a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/1.png",
+      "local": "images/d4/d46e8652db566ec31367e090c4e1508942d11fc9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/2.png",
+      "local": "images/14/143587afc3b2ba00d41b1a6c2942a3489317e69d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/3.png",
+      "local": "images/23/2396560e46f640d6cf7e59b1b2202b2a0d84cb7b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409105019434406/SYS201310240910501943440020_DA/4.png",
+      "local": "images/42/42bd72e91a3fde1d6f9c71f8e2da3992fef00367.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dc62ec3a4bbc6e4ef89042b9bf73b30d",
+  "textHash": "bace9eb0259a24f84c47",
+  "crawledAt": "2026-12-12T09:19:32.732Z"
+}

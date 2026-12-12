@@ -1,0 +1,66 @@
+{
+  "id": "7383d0e3d88cc93d806b70e38a13c9cd",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>用水平力F将边长为a，重为G的正方体紧压地竖直墙壁上，则墙面受到的压强为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/15723.png\">"
+    },
+    {
+      "label": "B",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152238.png\">"
+    },
+    {
+      "label": "C",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152239.png\">"
+    },
+    {
+      "label": "D",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152242.png\">"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：木块静止时受到平衡力的作用，在水平方向上受到的压力和墙壁的支持力为一对平衡力；知道压力，求出受力面积，根据压强公式求墙壁受到的压强．<br>解答：压在竖直墙面上压力等于F，受力面积$S=a^{2}$，<br>竖直墙面受到的压强：<br>p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/152242.png\">．<br>故选D．<br>点评：本题主要考查学生对压强大小及其计算的理解和掌握，同时考查了固体对压力的传递特点的理解和掌握．",
+  "answerIsImage": false,
+  "stemText": "用水平力F将边长为a，重为G的正方体紧压地竖直墙壁上，则墙面受到的压强为",
+  "answerText": "D 分析：木块静止时受到平衡力的作用，在水平方向上受到的压力和墙壁的支持力为一对平衡力；知道压力，求出受力面积，根据压强公式求墙壁受到的压强．\n解答：压在竖直墙面上压力等于F，受力面积$S=a^{2}$，\n竖直墙面受到的压强：\np=[图]$=$[图]．\n故选D．\n点评：本题主要考查学生对压强大小及其计算的理解和掌握，同时考查了固体对压力的传递特点的理解和掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/15723.png",
+      "local": "images/22/224eacb54b57461d9a253eda5d6b9f5fa435d10a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152238.png",
+      "local": "images/24/24c36d09d38a0038dcc05e8feccb84b77f99e13e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152239.png",
+      "local": "images/3e/3e2b42173bc8d4db36a27be7092c3e57045b1f8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152242.png",
+      "local": "images/b6/b6c7b7f8934578c8757674315fa696da02dabc44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7383d0e3d88cc93d806b70e38a13c9cd",
+  "textHash": "a372c16bdf61582c4bc7",
+  "crawledAt": "2026-12-12T09:00:02.813Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ca02643deb1635a306e7d155698ce492",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>2010年10月26日，三峡工程水库试验性蓄水至$175\\,\\mathrm{m}$．有一块水平石板被淹没在水中，上表面距水面$50\\,\\mathrm{m}$，表面积为$1.5\\,\\mathrm{m^{2}}$，则石板上表面受到水的压强为________Pa，石板上表面受到水的压力为________N（g取$10\\,\\mathrm{N/kg}$）．</p>",
+  "options": [],
+  "answer": "$5\\times 10^{5}$ $7.5\\times 10^{5}$",
+  "analysis": "分析：（1）知道水平石板所处的深度，利用液体压强公式求$50\\,\\mathrm{m}$深处水产生的压强；<br>（2）求出$50\\,\\mathrm{m}$深处水产生的压强，再利用$F=pS$求$1.5\\,\\mathrm{m^{2}}$面积上受到水的压力大小．<br>解答：（1）由题知，$h=50\\,\\mathrm{m}$，<br>$p=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 50\\,\\mathrm{m}=5\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）∵p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">，<br>∴石板上表面受到水的压力：<br>$F=pS=5\\times 10^{5}\\,\\mathrm{Pa}\\times 1.5\\,\\mathrm{m^{2}}=7.5\\times 10^{5}\\,\\mathrm{N}$．<br>故答案为：$5\\times 10^{5}$；$7.5\\times 10^{5}$．<br>点评：本题考查了液体压强公式和压力的计算，关键是公式及其变形式的灵活运用，难度不大，是一道基础题目．",
+  "answerIsImage": false,
+  "stemText": "2010年10月26日，三峡工程水库试验性蓄水至$175\\,\\mathrm{m}$．有一块水平石板被淹没在水中，上表面距水面$50\\,\\mathrm{m}$，表面积为$1.5\\,\\mathrm{m^{2}}$，则石板上表面受到水的压强为________Pa，石板上表面受到水的压力为________N（g取$10\\,\\mathrm{N/kg}$）．",
+  "answerText": "$5\\times 10^{5}$ $7.5\\times 10^{5}$ 分析：（1）知道水平石板所处的深度，利用液体压强公式求$50\\,\\mathrm{m}$深处水产生的压强；\n（2）求出$50\\,\\mathrm{m}$深处水产生的压强，再利用$F=pS$求$1.5\\,\\mathrm{m^{2}}$面积上受到水的压力大小．\n解答：（1）由题知，$h=50\\,\\mathrm{m}$，\n$p=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 50\\,\\mathrm{m}=5\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）∵p=[图]，\n∴石板上表面受到水的压力：\n$F=pS=5\\times 10^{5}\\,\\mathrm{Pa}\\times 1.5\\,\\mathrm{m^{2}}=7.5\\times 10^{5}\\,\\mathrm{N}$．\n故答案为：$5\\times 10^{5}$；$7.5\\times 10^{5}$．\n点评：本题考查了液体压强公式和压力的计算，关键是公式及其变形式的灵活运用，难度不大，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ca02643deb1635a306e7d155698ce492",
+  "textHash": "051dd62904a0458d85ce",
+  "crawledAt": "2026-12-12T09:20:08.047Z"
+}

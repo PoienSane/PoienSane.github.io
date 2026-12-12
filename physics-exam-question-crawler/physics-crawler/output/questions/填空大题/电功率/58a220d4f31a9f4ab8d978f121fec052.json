@@ -1,0 +1,33 @@
+{
+  "id": "58a220d4f31a9f4ab8d978f121fec052",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201506/40/0b68a6fd.png\">小羽同学家新安装了如图甲所示是一种速热水龙头，商家广告称“1秒速热，无可匹敌”，图乙是它的电路简图．旋转手柄可使扇形开关S同时接触两个相邻触点，从而控制流出的水为冷水、温水或热水．已知$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是电热丝，其部分参数可参照铭牌所示，试回答或求解下列问题：<br><table><tbody><tr><td colspan=\"2\">品名：快速电热水龙头</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>温水功率</td><td>1.1kw</td></tr><tr><td>热水功率</td><td>2.8kw</td></tr><tr><td>出水温度</td><td>$30^\\circ\\mathrm{C}-60^\\circ\\mathrm{C}$</td></tr><tr><td>适用水压</td><td>0.04Mpa-0.4Mpa</td></tr></tbody></table>（1）试计算出温水时电路中的电流；<br>（2）计算出$\\mathrm{R_{1}}$的阻值；<br>（3）出热水时1秒消耗的电能；<br>（4）出热水时，若此速热水龙头1秒的流量为$30\\,\\mathrm{g}$，不计热量损失，可使水温升高多少摄氏度？水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知水龙头的额定电压和温水功率，利用公式I=$\\frac{P}{U}$计算出温水时电路中的电流；<br>（2）由电路简图可知，水龙头出温水时，只有$\\mathrm{R_{1}}$接入电路．已知额定电压和温水功率，利用公式R=$\\frac{{U}^{2}}{P}$得到$\\mathrm{R_{1}}$的阻值；<br>（3）已知水龙头热水功率和加热时间，利用公式$W=Pt$得到$1\\,\\mathrm{s}$消耗的电能；<br>（4）不计热量损失，水吸收的热量等于消耗的电能．已知热量、水的比热容及质量，利用$Q=cm\\Delta t$变形公式得到水温升高的温度．</p><p><b>解答</b> 解：<br>（1）因为$P=UI$，<br>所以流出水为温水时电路中的电$I_{\\text{温}}=\\frac{{P}_{\\text{温}}}{U}=\\frac{1100W}{220V}=5\\,\\mathrm{A}$；<br>（2）因为P=$\\frac{{U}^{2}}{R}$，<br>所以流出水为温水时电路中的电阻$R_{1}=\\frac{{U}^{2}}{{P}_{\\text{温}}}=\\frac{（220V）^{2}}{1100W}=44\\,\\mathrm{\\Omega }$；<br>（3）因为P=$\\frac{W}{t}$，<br>所以$1\\,\\mathrm{s}$消耗的电能$W=P_{\\text{热}}\\,\\mathrm{t}=2800\\,\\mathrm{W}\\times 1\\,\\mathrm{s}=2800\\,\\mathrm{J}$；<br>（4）若不计热量损失$W=Q_{\\text{吸}}$，<br>因为$Q_{\\text{吸}}=cm\\Delta t$，<br>所以$\\Delta t=\\frac{{Q}_{\\text{吸}}}{cm}=\\frac{2800J}{4.2×1{0}^{3}J/（kg•℃）×0.03kg}\\approx 22.22^\\circ\\mathrm{C}$．<br>答：<br>（1）出温水时电路中的电流为$5\\,\\mathrm{A}$；<br>（2）$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$；<br>（3）出热水时1秒消耗的电能为$2800\\,\\mathrm{J}$；<br>（4）出热水时可使水温升高$22.22^\\circ\\mathrm{C}$．</p><p><b>点评</b> 此题是一道电热综合题，考查了电功率变形公式和热量变形公式的应用，计算环节不复杂，是一道基础题．掌握基本公式及其变形，是正确解答此类问题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]小羽同学家新安装了如图甲所示是一种速热水龙头，商家广告称“1秒速热，无可匹敌”，图乙是它的电路简图．旋转手柄可使扇形开关S同时接触两个相邻触点，从而控制流出的水为冷水、温水或热水．已知$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是电热丝，其部分参数可参照铭牌所示，试回答或求解下列问题：\n品名：快速电热水龙头 | \n额定电压 | $220\\,\\mathrm{V}$ | \n温水功率 | 1.1kw | \n热水功率 | 2.8kw | \n出水温度 | $30^\\circ\\mathrm{C}-60^\\circ\\mathrm{C}$ | \n适用水压 | 0.04Mpa-0.4Mpa | \n（1）试计算出温水时电路中的电流；\n（2）计算出$\\mathrm{R_{1}}$的阻值；\n（3）出热水时1秒消耗的电能；\n（4）出热水时，若此速热水龙头1秒的流量为$30\\,\\mathrm{g}$，不计热量损失，可使水温升高多少摄氏度？水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）",
+  "answerText": "分析 （1）已知水龙头的额定电压和温水功率，利用公式I=$\\frac{P}{U}$计算出温水时电路中的电流；\n（2）由电路简图可知，水龙头出温水时，只有$\\mathrm{R_{1}}$接入电路．已知额定电压和温水功率，利用公式R=$\\frac{{U}^{2}}{P}$得到$\\mathrm{R_{1}}$的阻值；\n（3）已知水龙头热水功率和加热时间，利用公式$W=Pt$得到$1\\,\\mathrm{s}$消耗的电能；\n（4）不计热量损失，水吸收的热量等于消耗的电能．已知热量、水的比热容及质量，利用$Q=cm\\Delta t$变形公式得到水温升高的温度．\n解答 解：\n（1）因为$P=UI$，\n所以流出水为温水时电路中的电$I_{\\text{温}}=\\frac{{P}_{\\text{温}}}{U}=\\frac{1100W}{220V}=5\\,\\mathrm{A}$；\n（2）因为P=$\\frac{{U}^{2}}{R}$，\n所以流出水为温水时电路中的电阻$R_{1}=\\frac{{U}^{2}}{{P}_{\\text{温}}}=\\frac{（220V）^{2}}{1100W}=44\\,\\mathrm{\\Omega }$；\n（3）因为P=$\\frac{W}{t}$，\n所以$1\\,\\mathrm{s}$消耗的电能$W=P_{\\text{热}}\\,\\mathrm{t}=2800\\,\\mathrm{W}\\times 1\\,\\mathrm{s}=2800\\,\\mathrm{J}$；\n（4）若不计热量损失$W=Q_{\\text{吸}}$，\n因为$Q_{\\text{吸}}=cm\\Delta t$，\n所以$\\Delta t=\\frac{{Q}_{\\text{吸}}}{cm}=\\frac{2800J}{4.2×1{0}^{3}J/（kg•℃）×0.03kg}\\approx 22.22^\\circ\\mathrm{C}$．\n答：\n（1）出温水时电路中的电流为$5\\,\\mathrm{A}$；\n（2）$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$；\n（3）出热水时1秒消耗的电能为$2800\\,\\mathrm{J}$；\n（4）出热水时可使水温升高$22.22^\\circ\\mathrm{C}$．\n点评 此题是一道电热综合题，考查了电功率变形公式和热量变形公式的应用，计算环节不复杂，是一道基础题．掌握基本公式及其变形，是正确解答此类问题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201506/40/0b68a6fd.png",
+      "local": "images/04/04fa77d64faada9b2f5cf7294da8d756d6c692ab.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 42,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_58a220d4f31a9f4ab8d978f121fec052",
+  "textHash": "88ed53559fcd433bf15e",
+  "crawledAt": "2026-12-12T09:11:56.899Z"
+}

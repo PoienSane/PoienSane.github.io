@@ -1,0 +1,45 @@
+{
+  "id": "742aa1170f1c0f49c085bfd2c209895f",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5286c6933b10c.png\">如图所示，某人用$F=40\\,\\mathrm{N}$沿平行于斜面向上的推力匀速将一个$G=180\\,\\mathrm{N}$的物体推上高度$h=1\\,\\mathrm{m}$、长$L=6\\,\\mathrm{m}$的斜面，则该斜面的机械效率为 ________．在上推过程中所做的额外功为 ________J；物体所受到的摩擦力为 ________N．</p>",
+  "options": [],
+  "answer": "75% 60 10",
+  "analysis": "分析：由推力可求得总功，由重力可求得有用功，则由效率公式可求得机械效率；摩擦力的功即为额外功，则由功的公式可求得摩擦力．<br>解答：人对物体所做的总功$W_{\\text{总}}=FL=40\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=240\\,\\mathrm{J}$；<br>人对物体所做的有用功为$W_{\\text{有}}=Gh=180\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=180\\,\\mathrm{J}$<br>则机械效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/250239.png\">$=75\\%$；<br>额外功$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有}}=240\\,\\mathrm{J}-180\\,\\mathrm{J}=60\\,\\mathrm{J}$；<br>则摩擦力$Ff=$<img src=\"https://thumb.zyjl.cn/pic5/latex/240387.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/250240.png\">．<br>故答案为：75%，60，10．<br>点评：斜面模型中人对物体所做的有用功为$W_{\\text{有}}=Gh$，总功$W_{\\text{总}}=FL$．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，某人用$F=40\\,\\mathrm{N}$沿平行于斜面向上的推力匀速将一个$G=180\\,\\mathrm{N}$的物体推上高度$h=1\\,\\mathrm{m}$、长$L=6\\,\\mathrm{m}$的斜面，则该斜面的机械效率为 ________．在上推过程中所做的额外功为 ________J；物体所受到的摩擦力为 ________N．",
+  "answerText": "75% 60 10 分析：由推力可求得总功，由重力可求得有用功，则由效率公式可求得机械效率；摩擦力的功即为额外功，则由功的公式可求得摩擦力．\n解答：人对物体所做的总功$W_{\\text{总}}=FL=40\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=240\\,\\mathrm{J}$；\n人对物体所做的有用功为$W_{\\text{有}}=Gh=180\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=180\\,\\mathrm{J}$\n则机械效率$\\eta =$[图]$=75\\%$；\n额外功$W_{\\text{额}}=W_{\\text{总}}-W_{\\text{有}}=240\\,\\mathrm{J}-180\\,\\mathrm{J}=60\\,\\mathrm{J}$；\n则摩擦力$Ff=$[图]$=$[图]．\n故答案为：75%，60，10．\n点评：斜面模型中人对物体所做的有用功为$W_{\\text{有}}=Gh$，总功$W_{\\text{总}}=FL$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5286c6933b10c.png",
+      "local": "images/fc/fcffb25256b9e4ec04bf872e3eb514f3eb6d4d62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/250239.png",
+      "local": "images/cf/cff99274d445413ef36f14546897f848ecfefe34.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/240387.png",
+      "local": "images/25/25019856a672ee53ee569e757f3c0851634141f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/250240.png",
+      "local": "images/d4/d41e56f65ee641293cbcb46a98146533ce5b3bfc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_742aa1170f1c0f49c085bfd2c209895f",
+  "textHash": "65a225c04283877195a5",
+  "crawledAt": "2026-12-12T09:34:33.551Z"
+}

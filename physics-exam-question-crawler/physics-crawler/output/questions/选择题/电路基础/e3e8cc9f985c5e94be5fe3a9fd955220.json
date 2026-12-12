@@ -1,0 +1,37 @@
+{
+  "id": "e3e8cc9f985c5e94be5fe3a9fd955220",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012年山东省临沂市临沭县青云镇中心中学九年级物理综合试卷（一）（解析版）",
+  "year": "2012",
+  "province": "山东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "有$2\\,\\mathrm{\\Omega }$和$6\\,\\mathrm{\\Omega }$两个电阻串联在电路中，若$2\\,\\mathrm{\\Omega }$电阻两端电压是$4\\,\\mathrm{V}$，则通过$6\\,\\mathrm{\\Omega }$电阻的电流和其两端的电压分别是（ ）<br>A．$2\\,\\mathrm{A}$ $6\\,\\mathrm{V}$<br>B．$6\\,\\mathrm{A}$ $12\\,\\mathrm{V}$<br>C．$2\\,\\mathrm{A}$ $12\\,\\mathrm{V}$<br>D．$0.5\\,\\mathrm{A}$ $3\\,\\mathrm{V}$",
+  "options": [],
+  "answer": "<em>分析：</em>由欧姆定律可求得流过$2\\,\\mathrm{\\Omega }$电阻中的电流，由串联电路的电流特点可知流过$6\\,\\mathrm{\\Omega }$电阻中的电流，则由欧姆定律可求得$6\\,\\mathrm{\\Omega }$电阻两端的电压．<br><em>解答：</em>解：由欧姆定律得：$2\\,\\mathrm{\\Omega }$电阻上的电流$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214952726/SYS201310241358332149527000_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214952726/SYS201310241358332149527000_DA/1.png\">$=2\\,\\mathrm{A}$；<br>因两电阻串联，故$6\\,\\mathrm{\\Omega }$电阻上的电流也为$2\\,\\mathrm{A}$，<br>则其两端的电压$U=I_{1}R_{2}=2\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$<br>故选C．<br><em>点评：</em>本题串联电路的特点及欧姆定律的应用，只要明确电流相等即可顺利求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有$2\\,\\mathrm{\\Omega }$和$6\\,\\mathrm{\\Omega }$两个电阻串联在电路中，若$2\\,\\mathrm{\\Omega }$电阻两端电压是$4\\,\\mathrm{V}$，则通过$6\\,\\mathrm{\\Omega }$电阻的电流和其两端的电压分别是（ ）\nA．$2\\,\\mathrm{A}$ $6\\,\\mathrm{V}$\nB．$6\\,\\mathrm{A}$ $12\\,\\mathrm{V}$\nC．$2\\,\\mathrm{A}$ $12\\,\\mathrm{V}$\nD．$0.5\\,\\mathrm{A}$ $3\\,\\mathrm{V}$",
+  "answerText": "分析：由欧姆定律可求得流过$2\\,\\mathrm{\\Omega }$电阻中的电流，由串联电路的电流特点可知流过$6\\,\\mathrm{\\Omega }$电阻中的电流，则由欧姆定律可求得$6\\,\\mathrm{\\Omega }$电阻两端的电压．\n解答：解：由欧姆定律得：$2\\,\\mathrm{\\Omega }$电阻上的电流$I_{1}=$[图]$=$[图]$=2\\,\\mathrm{A}$；\n因两电阻串联，故$6\\,\\mathrm{\\Omega }$电阻上的电流也为$2\\,\\mathrm{A}$，\n则其两端的电压$U=I_{1}R_{2}=2\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$\n故选C．\n点评：本题串联电路的特点及欧姆定律的应用，只要明确电流相等即可顺利求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214952726/SYS201310241358332149527000_DA/0.png",
+      "local": "images/76/76267baee7197798282d5fa1ce624416f927a133.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214952726/SYS201310241358332149527000_DA/1.png",
+      "local": "images/6e/6ed8d51e306359f98a5b4000eca2cb095d35b111.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e3e8cc9f985c5e94be5fe3a9fd955220",
+  "textHash": "c009dfb949271c51f56e",
+  "crawledAt": "2026-12-11T13:46:00.863Z"
+}

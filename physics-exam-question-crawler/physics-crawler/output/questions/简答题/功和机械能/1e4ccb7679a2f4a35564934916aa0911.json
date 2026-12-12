@@ -1,0 +1,33 @@
+{
+  "id": "1e4ccb7679a2f4a35564934916aa0911",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/37/8d6553d3.png\">工业激光器所产生的热可由冷却用的水带走，如图所示，这是因为水的水流入激光器时的温度为$15^\\circ\\mathrm{C}$，流出时的温度为$75^\\circ\\mathrm{C}$．每秒钟有$10\\,\\mathrm{g}$的水流经激光器则冷却水每秒钟带走$25202520\\,\\mathrm{J}$热量．此时激光器输出光束的功率是$20\\,\\mathrm{W}$，则激光器输入功率为$25402540\\,\\mathrm{W}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>知道水的质量、水的初温和末温、水的比热容，利用吸热公式求水吸收的热量（冷却水每秒钟带走的热量）；<br>求出散热功率，知道输出功率，则输入功率等于散热功率加上输出功率．</p><p><em>解答：</em>解：冷却水每秒钟带走的热量：<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.01\\,\\mathrm{kg}\\times$（$75^\\circ\\mathrm{C}-15^\\circ\\mathrm{C}$）$=2520\\,\\mathrm{J}$，<br>散热功率：<br>$P_{\\text{热}}=$<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$2520\\,\\mathrm{J}$</td></tr><tr><td>1S</td></tr></tbody></table>$=2520\\,\\mathrm{W}$，<br>∴输入功率：<br>$P_{\\text{入}}=P_{\\text{出}}+P_{\\text{热}}=2520\\,\\mathrm{W}+20\\,\\mathrm{W}=2540\\,\\mathrm{W}$．<br>故答案为：$2520\\,\\mathrm{J}$，$2540\\,\\mathrm{W}$．</p><p><em>点评：</em>本题考查了热量的计算、功率的计算，属于基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]工业激光器所产生的热可由冷却用的水带走，如图所示，这是因为水的水流入激光器时的温度为$15^\\circ\\mathrm{C}$，流出时的温度为$75^\\circ\\mathrm{C}$．每秒钟有$10\\,\\mathrm{g}$的水流经激光器则冷却水每秒钟带走$25202520\\,\\mathrm{J}$热量．此时激光器输出光束的功率是$20\\,\\mathrm{W}$，则激光器输入功率为$25402540\\,\\mathrm{W}$．",
+  "answerText": "分析：知道水的质量、水的初温和末温、水的比热容，利用吸热公式求水吸收的热量（冷却水每秒钟带走的热量）；\n求出散热功率，知道输出功率，则输入功率等于散热功率加上输出功率．\n解答：解：冷却水每秒钟带走的热量：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.01\\,\\mathrm{kg}\\times$（$75^\\circ\\mathrm{C}-15^\\circ\\mathrm{C}$）$=2520\\,\\mathrm{J}$，\n散热功率：\n$P_{\\text{热}}=$Q | \nt | \n$=$$2520\\,\\mathrm{J}$ | \n1S | \n$=2520\\,\\mathrm{W}$，\n∴输入功率：\n$P_{\\text{入}}=P_{\\text{出}}+P_{\\text{热}}=2520\\,\\mathrm{W}+20\\,\\mathrm{W}=2540\\,\\mathrm{W}$．\n故答案为：$2520\\,\\mathrm{J}$，$2540\\,\\mathrm{W}$．\n点评：本题考查了热量的计算、功率的计算，属于基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/37/8d6553d3.png",
+      "local": "images/ab/ab2149fae1c1e81c02c936a2f1c5530c93dc137a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1e4ccb7679a2f4a35564934916aa0911",
+  "textHash": "1e1d512e094de01ab22a",
+  "crawledAt": "2026-12-12T09:58:10.693Z"
+}

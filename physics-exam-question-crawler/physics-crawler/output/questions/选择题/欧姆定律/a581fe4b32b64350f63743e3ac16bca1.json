@@ -1,0 +1,77 @@
+{
+  "id": "a581fe4b32b64350f63743e3ac16bca1",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江西省南昌市九年级（上）期中物理试卷（解析版）",
+  "year": "2012",
+  "province": "江西",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小丽设计了如图所示的简易电子距离测量仪，R是一根粗细均匀的电阻丝，其每厘米长的电阻为$0.5\\,\\mathrm{\\Omega }$，电路各部分均接触良好．物体M只能在导轨上做直线运动，并带动与之相连的金属滑片P移动，电压表示数可反映物体M移动的距离．开始测量前，将金属滑片P置于电阻丝中点，此时电压表和电流表示数分别为$1.5\\,\\mathrm{V}$和$0.2\\,\\mathrm{A}$．由此可知（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_ST/images0.png\"><br>A．电阻丝的总电阻为$7.5\\,\\mathrm{\\Omega }$<br>B．当电压表示数为$2\\,\\mathrm{V}$时，物体M向左移动了$5\\,\\mathrm{cm}$<br>C．当电压表示数为$1\\,\\mathrm{V}$时，物体M向左移动了$5\\,\\mathrm{m}$<br>D．若开始测量前，将金属滑片P置于电阻丝某端点，可测量的最大距离$30\\,\\mathrm{cm}$",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，电路为R的简单电路，电压表测变阻器右侧部分电阻两端的电压，电流表测电路中的电流；<br>（1）金属滑片P置于电阻丝中点时，根据欧姆定律求出变阻器接入电路的电阻，进一步求出电阻丝的最大阻值，根据题意求出电阻的总长度；．<br>（2）根据欧姆定律求出电压表的示数为$2\\,\\mathrm{V}$和$1\\,\\mathrm{V}$时对应的电阻，再根据题意求出物体M向左移动的距离．<br><em>解答：</em>解：（1）金属滑片P置于电阻丝中点时，<br>电阻丝接入电路的电阻$R_{\\text{中}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/1.png\">$=7.5\\,\\mathrm{\\Omega }$，<br>电阻丝的总电阻为$R=2R_{\\text{中}}=2\\times 7.5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$；<br>电阻丝的长度L=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/2.png\">$=30\\,\\mathrm{cm}$，<br>即当开始测量前，将金属滑片P置于电阻丝某端点，可测量的最大距离$30\\,\\mathrm{cm}$；<br>（2）当电压表示数为$2\\,\\mathrm{V}$时，接入电路的电阻R′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/4.png\">$=10\\,\\mathrm{\\Omega }$，<br>物体M位于L′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/5.png\">$=20\\,\\mathrm{cm}$，<br>故物体M向左移动了$\\Delta L=L$′-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/6.png\">$L=20\\,\\mathrm{cm}-15\\,\\mathrm{cm}=5\\,\\mathrm{cm}$；<br>（3）当电压表示数为$1\\,\\mathrm{V}$时，接入电路的电阻R″$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/8.png\">$=5\\,\\mathrm{\\Omega }$，<br>物体M位于L″$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/9.png\">$=10\\,\\mathrm{cm}$，<br>故物体M向右移动了$\\Delta L=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/10.png\">L-L″$=15\\,\\mathrm{cm}-10\\,\\mathrm{cm}=5\\,\\mathrm{cm}$；<br>故选BD．<br><em>点评：</em>本题考查了学生对欧姆定律的掌握和运用，本题关键是认识到滑动变阻器起不到变阻作用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小丽设计了如图所示的简易电子距离测量仪，R是一根粗细均匀的电阻丝，其每厘米长的电阻为$0.5\\,\\mathrm{\\Omega }$，电路各部分均接触良好．物体M只能在导轨上做直线运动，并带动与之相连的金属滑片P移动，电压表示数可反映物体M移动的距离．开始测量前，将金属滑片P置于电阻丝中点，此时电压表和电流表示数分别为$1.5\\,\\mathrm{V}$和$0.2\\,\\mathrm{A}$．由此可知（ ）\n[图]\nA．电阻丝的总电阻为$7.5\\,\\mathrm{\\Omega }$\nB．当电压表示数为$2\\,\\mathrm{V}$时，物体M向左移动了$5\\,\\mathrm{cm}$\nC．当电压表示数为$1\\,\\mathrm{V}$时，物体M向左移动了$5\\,\\mathrm{m}$\nD．若开始测量前，将金属滑片P置于电阻丝某端点，可测量的最大距离$30\\,\\mathrm{cm}$",
+  "answerText": "分析：由电路图可知，电路为R的简单电路，电压表测变阻器右侧部分电阻两端的电压，电流表测电路中的电流；\n（1）金属滑片P置于电阻丝中点时，根据欧姆定律求出变阻器接入电路的电阻，进一步求出电阻丝的最大阻值，根据题意求出电阻的总长度；．\n（2）根据欧姆定律求出电压表的示数为$2\\,\\mathrm{V}$和$1\\,\\mathrm{V}$时对应的电阻，再根据题意求出物体M向左移动的距离．\n解答：解：（1）金属滑片P置于电阻丝中点时，\n电阻丝接入电路的电阻$R_{\\text{中}}=$[图]$=$[图]$=7.5\\,\\mathrm{\\Omega }$，\n电阻丝的总电阻为$R=2R_{\\text{中}}=2\\times 7.5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$；\n电阻丝的长度L=[图]$=30\\,\\mathrm{cm}$，\n即当开始测量前，将金属滑片P置于电阻丝某端点，可测量的最大距离$30\\,\\mathrm{cm}$；\n（2）当电压表示数为$2\\,\\mathrm{V}$时，接入电路的电阻R′$=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n物体M位于L′$=$[图]$=20\\,\\mathrm{cm}$，\n故物体M向左移动了$\\Delta L=L$′-[图]$L=20\\,\\mathrm{cm}-15\\,\\mathrm{cm}=5\\,\\mathrm{cm}$；\n（3）当电压表示数为$1\\,\\mathrm{V}$时，接入电路的电阻R″$=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$，\n物体M位于L″$=$[图]$=10\\,\\mathrm{cm}$，\n故物体M向右移动了$\\Delta L=$[图]L-L″$=15\\,\\mathrm{cm}-10\\,\\mathrm{cm}=5\\,\\mathrm{cm}$；\n故选BD．\n点评：本题考查了学生对欧姆定律的掌握和运用，本题关键是认识到滑动变阻器起不到变阻作用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_ST/images0.png",
+      "local": "images/6d/6d93689aa2554cbce02cfb9179e2b2f11401c44e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/0.png",
+      "local": "images/9e/9ed33470328dc3c2b35eb5b4ee9c373e26a24a8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/1.png",
+      "local": "images/b9/b96aebb7ac28a0cb170b4cadf3d800a2a1c7b42c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/2.png",
+      "local": "images/37/37bddef6e6be08bb992e6cb6ffa5b751be104f64.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/3.png",
+      "local": "images/a3/a3d493bab303e1eab7f7b6424334087945455c1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/4.png",
+      "local": "images/3c/3ce07df03a0751f2aafc626bd3dfae2d0b9315dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/5.png",
+      "local": "images/4a/4a7bff85c8d14c48473561c2c0601bc9d81c6eac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/6.png",
+      "local": "images/16/165ce2d13c934f0f96e6c2115ba9444650fd8b87.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/7.png",
+      "local": "images/f2/f27ec40497b866e9a267bf45233a166e1638ed41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/8.png",
+      "local": "images/a9/a9d6465916bbe96558095dc78831680b37e9ad30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/9.png",
+      "local": "images/11/11438a4140776d959ba9c93966d99a0e0a7a7f1f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181441443115962/SYS201311041814414431159007_DA/10.png",
+      "local": "images/28/288f90ebfb536da56546493f16a163c9c0ab7434.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a581fe4b32b64350f63743e3ac16bca1",
+  "textHash": "765c809a2f6b12625b43",
+  "crawledAt": "2026-12-12T09:46:06.429Z"
+}

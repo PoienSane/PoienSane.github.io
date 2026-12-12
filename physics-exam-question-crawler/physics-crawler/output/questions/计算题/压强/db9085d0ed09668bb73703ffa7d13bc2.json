@@ -1,0 +1,33 @@
+{
+  "id": "db9085d0ed09668bb73703ffa7d13bc2",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201207/43/44ae6c06.png\">图中平底茶壶的质量是$0.4\\,\\mathrm{kg}$，底面积是$4\\times 10^{-3}\\,\\mathrm{m^{2}}$、内盛$0.6\\,\\mathrm{kg}$的开水，水面高度在图中已标出，放置在面积为$lm^{2}$的水平桌面中央．<br>试求：<br>（1）水对茶壶底部产生的压强和压力；<br>（2）茶壶对桌面的压力和压强．（$g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知壶内的水深，先用$P=\\rho _{\\text{水}}gh$计算水对壶底的压强，再用$F=PS$计算压力．<br>（2）算出壶和水的重力，即为茶壶对桌面的压力，再用P=<table><tbody><tr><td>F</td></tr><tr><td>S</td></tr></tbody></table>求压强．</p><p><em>解答：</em>解：（1）壶内水的深度$h=12\\,\\mathrm{cm}=0.12\\,\\mathrm{m}$，<br>水对壶底的压强$P=\\rho _{\\text{水}}gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1.2\\times 10^{3}\\,\\mathrm{Pa}$；<br>水对壶底的压力$F=PS=1.2\\times 10^{3}\\,\\mathrm{Pa}\\times 4\\times 10^{-3}\\,\\mathrm{m^{2}}=4.8\\,\\mathrm{N}$．<br>答：水对茶壶底部产生的压强是$1.2\\times 10^{3}\\,\\mathrm{Pa}$，压力是$4.8\\,\\mathrm{N}$．<br>（2）茶壶对桌面的压力等于水和壶的总重力：<br>F′$=G=$（$m_{\\text{水}}+m_{\\text{壶}}$）g=（$0.4\\,\\mathrm{kg}+0.6\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=10\\,\\mathrm{N}$，<br>P′$=$<table><tbody><tr><td>F′</td></tr><tr><td>S</td></tr></tbody></table>$=$<table><tbody><tr><td>$10\\,\\mathrm{N}$</td></tr><tr><td>$4\\times 10-3\\,\\mathrm{m}2$</td></tr></tbody></table>$=2500\\,\\mathrm{Pa}$．<br>答：茶壶对桌面的压力是$10\\,\\mathrm{N}$，压强为$2500\\,\\mathrm{Pa}$．</p><p><em>点评：</em>本题考查重力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，最容易出错的是受力面积的判断，本题给出了水平桌面的面积，这是一个陷阱，受力面积指的是两个物体相互接触的面积，所以做题的时候一定要注意．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]图中平底茶壶的质量是$0.4\\,\\mathrm{kg}$，底面积是$4\\times 10^{-3}\\,\\mathrm{m^{2}}$、内盛$0.6\\,\\mathrm{kg}$的开水，水面高度在图中已标出，放置在面积为$lm^{2}$的水平桌面中央．\n试求：\n（1）水对茶壶底部产生的压强和压力；\n（2）茶壶对桌面的压力和压强．（$g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "分析：（1）已知壶内的水深，先用$P=\\rho _{\\text{水}}gh$计算水对壶底的压强，再用$F=PS$计算压力．\n（2）算出壶和水的重力，即为茶壶对桌面的压力，再用P=F | \nS | \n求压强．\n解答：解：（1）壶内水的深度$h=12\\,\\mathrm{cm}=0.12\\,\\mathrm{m}$，\n水对壶底的压强$P=\\rho _{\\text{水}}gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1.2\\times 10^{3}\\,\\mathrm{Pa}$；\n水对壶底的压力$F=PS=1.2\\times 10^{3}\\,\\mathrm{Pa}\\times 4\\times 10^{-3}\\,\\mathrm{m^{2}}=4.8\\,\\mathrm{N}$．\n答：水对茶壶底部产生的压强是$1.2\\times 10^{3}\\,\\mathrm{Pa}$，压力是$4.8\\,\\mathrm{N}$．\n（2）茶壶对桌面的压力等于水和壶的总重力：\nF′$=G=$（$m_{\\text{水}}+m_{\\text{壶}}$）g=（$0.4\\,\\mathrm{kg}+0.6\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=10\\,\\mathrm{N}$，\nP′$=$F′ | \nS | \n$=$$10\\,\\mathrm{N}$ | \n$4\\times 10-3\\,\\mathrm{m}2$ | \n$=2500\\,\\mathrm{Pa}$．\n答：茶壶对桌面的压力是$10\\,\\mathrm{N}$，压强为$2500\\,\\mathrm{Pa}$．\n点评：本题考查重力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，最容易出错的是受力面积的判断，本题给出了水平桌面的面积，这是一个陷阱，受力面积指的是两个物体相互接触的面积，所以做题的时候一定要注意．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201207/43/44ae6c06.png",
+      "local": "images/b1/b116a6bd059085ce071d5d1fa48194cfbc673673.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_db9085d0ed09668bb73703ffa7d13bc2",
+  "textHash": "44030440ba62382ab9ed",
+  "crawledAt": "2026-12-12T08:49:38.420Z"
+}

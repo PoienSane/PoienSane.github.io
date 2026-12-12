@@ -1,0 +1,33 @@
+{
+  "id": "2fa4366cdb1d1310a843c46b77053197",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年重庆市涪陵十四中九年级（上）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "重庆",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图，放在水平桌面上的容器，侧壁上有一开口弯管，弯管内的液面高度$h_{1}=O.8\\,\\mathrm{m}$；其顶部和底部的面积均为$0.1\\,\\mathrm{m^{2}}$，顶部到底部的高度$h_{2}=0.6\\,\\mathrm{m}$，容器中的液体密度为$1.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，则液体对容器顶部的压力为______N．（g取$10\\,\\mathrm{N/kg}$）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181831058618270/SYS201311041818310586182025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>先求得与顶部等高的液面处的压强，再由$F=PS$求得压力．",
+  "analysis": "<em>解答：</em>解：由连通器原理可知，底部的压强与等高处的压强相等，即等于离最高液面$h=0.8\\,\\mathrm{m}-0.6\\,\\mathrm{m}=0.2\\,\\mathrm{m}$处的压强．<br>则$P=\\rho gh=1.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=2.4\\times 10^{3}\\,\\mathrm{Pa}$<br>压力为$F=Ps=2.4\\times 10^{3}\\,\\mathrm{Pa}\\times 0.1\\,\\mathrm{m^{2}}=240\\,\\mathrm{N}$<br>故答案为：240．<br><em>点评：</em>液体压强只和液柱的高度有关和液体的多少无关．",
+  "answerIsImage": false,
+  "stemText": "如图，放在水平桌面上的容器，侧壁上有一开口弯管，弯管内的液面高度$h_{1}=O.8\\,\\mathrm{m}$；其顶部和底部的面积均为$0.1\\,\\mathrm{m^{2}}$，顶部到底部的高度$h_{2}=0.6\\,\\mathrm{m}$，容器中的液体密度为$1.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，则液体对容器顶部的压力为______N．（g取$10\\,\\mathrm{N/kg}$）\n[图]",
+  "answerText": "分析：先求得与顶部等高的液面处的压强，再由$F=PS$求得压力． 解答：解：由连通器原理可知，底部的压强与等高处的压强相等，即等于离最高液面$h=0.8\\,\\mathrm{m}-0.6\\,\\mathrm{m}=0.2\\,\\mathrm{m}$处的压强．\n则$P=\\rho gh=1.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=2.4\\times 10^{3}\\,\\mathrm{Pa}$\n压力为$F=Ps=2.4\\times 10^{3}\\,\\mathrm{Pa}\\times 0.1\\,\\mathrm{m^{2}}=240\\,\\mathrm{N}$\n故答案为：240．\n点评：液体压强只和液柱的高度有关和液体的多少无关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181831058618270/SYS201311041818310586182025_ST/images0.png",
+      "local": "images/5b/5b69fe44cb503e2056321e80d4e54c1a3eb9e0cd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2fa4366cdb1d1310a843c46b77053197",
+  "textHash": "dc1b8d912b5ed46a7ea4",
+  "crawledAt": "2026-12-12T09:46:45.887Z"
+}

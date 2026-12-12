@@ -1,0 +1,49 @@
+{
+  "id": "1912f14250d4b17e101d551ce47cd707",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，一根质量分布均匀的木棒，质量为m，长度为L，竖直悬挂在转轴O处，在木棒最下端用一方向始终水平向右的拉力F缓慢将木棒拉动到与竖直方向夹角为$\\theta$的位置（转轴处摩擦不计），问：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_ST/SYS201712301214580435963976_ST.001.png\" width=\"145\" height=\"124\"></p><p>（1）在图中画出$\\theta =60^\\circ$时拉力F的力臂l，并计算力臂的大小．</p><p>（2）木棒的重力作用点在其长度二分之一处，随拉开角度$\\theta$的增加，拉力F将如何变化？并推导拉力F与角度$\\theta$的关系式．</p>",
+  "options": [],
+  "answer": "（1）F的力臂l见图，力臂的大小为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">L；</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.002.png\" width=\"145\" height=\"126\"></p><p>（2）木棒的重力作用点在其长度二分之一处，随拉开角度$\\theta$的增加，拉力F将变大，F与角度$\\theta$的关系式为F=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">Gtanθ．",
+  "analysis": "【解析】</p><p>试题分析：（1）力臂：支点到力的作用线的距离，由此作出F的力臂，并求出其大小．</p><p>（2）随拉开角度$\\theta$的增加，分析动力臂和阻力臂的变化情况，根据杠杆的平衡条件判断拉力的变化；</p><p>根据三角函数，表示出力臂，根据杠杆平衡条件表示出F与$\\theta$的关系式．</p><p>解：</p><p>（1）由题O为支点，沿力F的方向作出力的作用线，从O点作其垂线，垂线段长即F的力臂，如图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.002.png\" width=\"145\" height=\"126\">；</p><p>由题$\\theta =60^\\circ$，所以l=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.003.png\" width=\"10\" height=\"35\" class=\"math-img\">L．</p><p>（2）由题做出木棒这一杠杆的示意图如图：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.004.png\" width=\"145\" height=\"129\">，</p><p>由图可知随拉开角度$\\theta$的增加，l变小，LG变大，根据杠杆的平衡条件：$F1l1=F2l2$，阻力不变，所以动力F变大；</p><p>由图$l=cos\\theta L$，$LG=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">$sin\\theta L$，</p><p>根据杠杆的平衡条件有：$F\\times cos\\theta L=G\\times$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">$sin\\theta L$，</p><p>即：F=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">Gtanθ．</p><p>答：（1）F的力臂l见上图，力臂的大小为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">L；</p><p>（2）木棒的重力作用点在其长度二分之一处，随拉开角度$\\theta$的增加，拉力F将变大，F与角度$\\theta$的关系式为F=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">Gtanθ．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，一根质量分布均匀的木棒，质量为m，长度为L，竖直悬挂在转轴O处，在木棒最下端用一方向始终水平向右的拉力F缓慢将木棒拉动到与竖直方向夹角为$\\theta$的位置（转轴处摩擦不计），问：\n[图]\n（1）在图中画出$\\theta =60^\\circ$时拉力F的力臂l，并计算力臂的大小．\n（2）木棒的重力作用点在其长度二分之一处，随拉开角度$\\theta$的增加，拉力F将如何变化？并推导拉力F与角度$\\theta$的关系式．",
+  "answerText": "（1）F的力臂l见图，力臂的大小为[图]L；\n[图]\n（2）木棒的重力作用点在其长度二分之一处，随拉开角度$\\theta$的增加，拉力F将变大，F与角度$\\theta$的关系式为F=[图]Gtanθ． 【解析】\n试题分析：（1）力臂：支点到力的作用线的距离，由此作出F的力臂，并求出其大小．\n（2）随拉开角度$\\theta$的增加，分析动力臂和阻力臂的变化情况，根据杠杆的平衡条件判断拉力的变化；\n根据三角函数，表示出力臂，根据杠杆平衡条件表示出F与$\\theta$的关系式．\n解：\n（1）由题O为支点，沿力F的方向作出力的作用线，从O点作其垂线，垂线段长即F的力臂，如图所示：\n[图]；\n由题$\\theta =60^\\circ$，所以l=[图]L．\n（2）由题做出木棒这一杠杆的示意图如图：\n[图]，\n由图可知随拉开角度$\\theta$的增加，l变小，LG变大，根据杠杆的平衡条件：$F1l1=F2l2$，阻力不变，所以动力F变大；\n由图$l=cos\\theta L$，$LG=$[图]$sin\\theta L$，\n根据杠杆的平衡条件有：$F\\times cos\\theta L=G\\times$[图]$sin\\theta L$，\n即：F=[图]Gtanθ．\n答：（1）F的力臂l见上图，力臂的大小为[图]L；\n（2）木棒的重力作用点在其长度二分之一处，随拉开角度$\\theta$的增加，拉力F将变大，F与角度$\\theta$的关系式为F=[图]Gtanθ．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_ST/SYS201712301214580435963976_ST.001.png",
+      "local": "images/d4/d4d1e90111400bb94693a27760faa0f7a3183a71.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.001.png",
+      "local": "images/1e/1e69e5380cade8de6c6d44eac7d9d87eca9d28e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.002.png",
+      "local": "images/d4/d492bce28130d856be6a5bc6f556f7e26f9d57e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.003.png",
+      "local": "images/3b/3bb8c15de109acc0e298bfdeb6a4ae8a493ba69c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/260d7030/SYS201712301214580435963976_DA/SYS201712301214580435963976_DA.004.png",
+      "local": "images/cd/cd5ad4a0b2885c7a27434dd4da443829f9fe7081.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1912f14250d4b17e101d551ce47cd707",
+  "textHash": "f275653286f6e1064e5f",
+  "crawledAt": "2026-12-12T09:06:40.614Z"
+}

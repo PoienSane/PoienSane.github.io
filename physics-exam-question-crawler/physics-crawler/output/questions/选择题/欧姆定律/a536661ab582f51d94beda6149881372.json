@@ -1,0 +1,54 @@
+{
+  "id": "a536661ab582f51d94beda6149881372",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6956a9dc8c.png\">下图是一种自动测定油箱内油面高度的装置．R是滑动变阻器，它的金属滑片是杠杆的一端，从油量表（由电流表改装而成）指针所指的刻度，就可以知道油箱内油面的高度，当滑动变阻器的金属滑片上移时</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电路中的电流减小，油箱油面降低"
+    },
+    {
+      "label": "B",
+      "html": "电路中的电流减小，油箱油面升高"
+    },
+    {
+      "label": "C",
+      "html": "电路中的电流增大，油箱油面降低"
+    },
+    {
+      "label": "D",
+      "html": "电路中的电流增大，油箱油面升高"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：分析电流走向可知，变阻器R与定值电阻R′是串联在电路中，故油量表（电流表）示数I=<img src=\"https://thumb.zyjl.cn/pic5/latex/176668.png\">．而当油箱油面下降，油箱里的浮球跟着下降，变阻器的滑片就会上移，金属片连入电路中的长度就增加，阻值增大．<br>解答：当油箱油面下降，油箱里的浮球跟着下降，变阻器的滑片就会上移，金属片连入电路中的长度就增加，阻值增大．根据I=<img src=\"https://thumb.zyjl.cn/pic5/latex/176668.png\">可知变阻器R阻值增大，电路电流就会减小．<br>故选A．<br>点评：变阻器一节课后的习题中有各种形式的变阻器，本题也是其中之一，学习时要多加留意．",
+  "answerIsImage": false,
+  "stemText": "[图]下图是一种自动测定油箱内油面高度的装置．R是滑动变阻器，它的金属滑片是杠杆的一端，从油量表（由电流表改装而成）指针所指的刻度，就可以知道油箱内油面的高度，当滑动变阻器的金属滑片上移时",
+  "answerText": "A 分析：分析电流走向可知，变阻器R与定值电阻R′是串联在电路中，故油量表（电流表）示数I=[图]．而当油箱油面下降，油箱里的浮球跟着下降，变阻器的滑片就会上移，金属片连入电路中的长度就增加，阻值增大．\n解答：当油箱油面下降，油箱里的浮球跟着下降，变阻器的滑片就会上移，金属片连入电路中的长度就增加，阻值增大．根据I=[图]可知变阻器R阻值增大，电路电流就会减小．\n故选A．\n点评：变阻器一节课后的习题中有各种形式的变阻器，本题也是其中之一，学习时要多加留意．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6956a9dc8c.png",
+      "local": "images/df/df2a31039abc3c350b36e755d833f9e755399c5d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176668.png",
+      "local": "images/6a/6a22496a57744e8743678bda6c42c9e07391014d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a536661ab582f51d94beda6149881372",
+  "textHash": "a439534e55e1082433a9",
+  "crawledAt": "2026-12-12T09:44:15.479Z"
+}

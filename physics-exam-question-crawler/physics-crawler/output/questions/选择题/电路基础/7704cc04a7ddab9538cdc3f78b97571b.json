@@ -1,0 +1,45 @@
+{
+  "id": "7704cc04a7ddab9538cdc3f78b97571b",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>将材料、粗细相同，长短不同的两段电热丝串联起来，接在电路中，通电一段时间后，下面的说法中正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电热丝的电流相同，产生的热量相同"
+    },
+    {
+      "label": "B",
+      "html": "电热丝的电流相同，产生的热量不同"
+    },
+    {
+      "label": "C",
+      "html": "电热丝的电流不同，产生的热量相同"
+    },
+    {
+      "label": "D",
+      "html": "电热丝的电流不同，产生的热量不同"
+    }
+  ],
+  "answer": "B",
+  "analysis": "材料、粗细相同，长短不同的两段电热丝，由于长度不同，所以电阻不同，由于串联，电流相同，根据Q $=$\" I\" $^{2}R$ t，可知产生的热量不同。",
+  "answerIsImage": false,
+  "stemText": "将材料、粗细相同，长短不同的两段电热丝串联起来，接在电路中，通电一段时间后，下面的说法中正确的是",
+  "answerText": "B 材料、粗细相同，长短不同的两段电热丝，由于长度不同，所以电阻不同，由于串联，电流相同，根据Q $=$\" I\" $^{2}R$ t，可知产生的热量不同。",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7704cc04a7ddab9538cdc3f78b97571b",
+  "textHash": "d56cb4499747b20bf7a4",
+  "crawledAt": "2026-12-12T09:11:28.691Z"
+}

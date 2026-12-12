@@ -1,0 +1,33 @@
+{
+  "id": "efbdefbfc0ee9ff4e0550da469a9c209",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201107/29/65b24a49.png\">如图所示的电路，电源电压不变，滑动变阻器的最大阻值为$20\\,\\mathrm{\\Omega }$．闭合开关，当滑动变阻器的滑片P滑到a端时，小灯泡完全熄灭，电流表的示数为$0.3\\,\\mathrm{A}$；当滑动变阻器的滑片P滑到b端时，小灯泡恰好正常发光，电流表示数为$0.8\\,\\mathrm{A}$．<br>求：（1）电源电压．<br>（2）灯泡正常发光$1\\,\\mathrm{min}$消耗的电能．<br>（3）灯泡正常发光时，电路的总电阻．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当滑片滑到a端时，电流直接到达a点，不再经过小灯泡，灯泡L被短路，滑动变阻器全部接入，由欧姆定律可求得电源电压；<br>（2）当滑片滑到b端时，灯泡正常发光，灯泡两端电压等于电源电压，由并联电路的电流规律可求得通过灯泡L的电流，则由电功公式可求得$1\\,\\mathrm{min}$内消耗的电能；<br>（3）已求得电源电压及干路电流，由欧姆定律可求得总电阻．</p><p><em>解答：</em>解：（1）电源电压：$U=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）通过灯泡的电流：$I_{L}=I_{2}-I_{1}=0.8\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.5\\,\\mathrm{A}$；<br>灯泡消耗的电能：$W=UI_{L}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=180\\,\\mathrm{J}$； <br>（3）电路的总电阻：R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.8\\,\\mathrm{A}$</td></tr></tbody></table>$=7.5\\,\\mathrm{\\Omega }$； <br>答：（1）电源电压为$6\\,\\mathrm{V}$； （2）灯泡消耗的电能为$180\\,\\mathrm{J}$； （3）电路的总电阻为$7.5\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查欧姆定律、电功的计算，要注意题目中滑动变阻器的接法，需要明白当滑片接a时，L短路；当滑片接b点时，L与滑动变阻器的全部阻值并联．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示的电路，电源电压不变，滑动变阻器的最大阻值为$20\\,\\mathrm{\\Omega }$．闭合开关，当滑动变阻器的滑片P滑到a端时，小灯泡完全熄灭，电流表的示数为$0.3\\,\\mathrm{A}$；当滑动变阻器的滑片P滑到b端时，小灯泡恰好正常发光，电流表示数为$0.8\\,\\mathrm{A}$．\n求：（1）电源电压．\n（2）灯泡正常发光$1\\,\\mathrm{min}$消耗的电能．\n（3）灯泡正常发光时，电路的总电阻．",
+  "answerText": "分析：（1）当滑片滑到a端时，电流直接到达a点，不再经过小灯泡，灯泡L被短路，滑动变阻器全部接入，由欧姆定律可求得电源电压；\n（2）当滑片滑到b端时，灯泡正常发光，灯泡两端电压等于电源电压，由并联电路的电流规律可求得通过灯泡L的电流，则由电功公式可求得$1\\,\\mathrm{min}$内消耗的电能；\n（3）已求得电源电压及干路电流，由欧姆定律可求得总电阻．\n解答：解：（1）电源电压：$U=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）通过灯泡的电流：$I_{L}=I_{2}-I_{1}=0.8\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.5\\,\\mathrm{A}$；\n灯泡消耗的电能：$W=UI_{L}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=180\\,\\mathrm{J}$； \n（3）电路的总电阻：R=U | \nI | \n$=$$6\\,\\mathrm{V}$ | \n$0.8\\,\\mathrm{A}$ | \n$=7.5\\,\\mathrm{\\Omega }$； \n答：（1）电源电压为$6\\,\\mathrm{V}$； （2）灯泡消耗的电能为$180\\,\\mathrm{J}$； （3）电路的总电阻为$7.5\\,\\mathrm{\\Omega }$．\n点评：本题考查欧姆定律、电功的计算，要注意题目中滑动变阻器的接法，需要明白当滑片接a时，L短路；当滑片接b点时，L与滑动变阻器的全部阻值并联．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201107/29/65b24a49.png",
+      "local": "images/10/1096f165cd904e7c87698e3104da241164de5c8f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_efbdefbfc0ee9ff4e0550da469a9c209",
+  "textHash": "7da25aa7f83bc9a61152",
+  "crawledAt": "2026-12-11T14:01:21.336Z"
+}

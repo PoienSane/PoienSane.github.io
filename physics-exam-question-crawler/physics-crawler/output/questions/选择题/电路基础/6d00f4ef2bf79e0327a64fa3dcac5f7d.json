@@ -1,0 +1,41 @@
+{
+  "id": "6d00f4ef2bf79e0327a64fa3dcac5f7d",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压$U=12\\,\\mathrm{V}$，小灯泡L的额定电压为$6\\,\\mathrm{V}$，当滑动变阻器的滑片P移至中点时，小灯泡L正常发光；当滑片P移至最右端时，小灯泡L的实际功率为$2\\,\\mathrm{W}$．不考虑灯泡电阻的变化，下列说法正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610122781292529_ST/SYS201807171610122781292529_ST.001.png\" width=\"120\" height=\"88\"></p><p>A. 小灯泡正常工作时的电流为$0.5\\,\\mathrm{A}$</p><p>B. 滑动变阻器最大阻值为$8\\,\\mathrm{\\Omega }$</p><p>C. 小灯泡额定功率为$4.5\\,\\mathrm{W}$</p><p>D. 小灯泡正常工作电阻为$16\\,\\mathrm{\\Omega }$</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】图中的电路为灯泡与滑动变阻器串联电路，当滑动变阻器的滑片P移至中点时，小灯泡L正常发光；因小灯泡L的额定电压为$6\\,\\mathrm{V}$，电源电压$U=12\\,\\mathrm{V}$，故此时滑动变阻器两端电压也为$6\\,\\mathrm{V}$，可得滑动变阻器的最大阻值等于灯泡电阻的2倍，所以当滑片P移至最右端时，电路总电阻$R_{\\text{总}}=3RL$；电路的电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610122781292529_DA/SYS201807171610122781292529_DA.001.png\" width=\"56\" height=\"45\">此时小灯泡L的实际功率为$2\\,\\mathrm{W}$；可得$2\\,\\mathrm{W}=I2RL$；解得$RL=8\\,\\mathrm{\\Omega }$，D说法错误；小灯泡正常工作时的电流$IL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610122781292529_DA/SYS201807171610122781292529_DA.002.png\" width=\"81\" height=\"41\">，A说法错误；滑动变阻器最大阻值$R=2RL=2\\times 8\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$，B说法错误；小灯泡额定功率$PL=ULIL=6\\,\\mathrm{V}\\times 0.75\\,\\mathrm{A}=4.5\\,\\mathrm{W},C$说法正确；答案选C。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压$U=12\\,\\mathrm{V}$，小灯泡L的额定电压为$6\\,\\mathrm{V}$，当滑动变阻器的滑片P移至中点时，小灯泡L正常发光；当滑片P移至最右端时，小灯泡L的实际功率为$2\\,\\mathrm{W}$．不考虑灯泡电阻的变化，下列说法正确的是（ ）\n[图]\nA. 小灯泡正常工作时的电流为$0.5\\,\\mathrm{A}$\nB. 滑动变阻器最大阻值为$8\\,\\mathrm{\\Omega }$\nC. 小灯泡额定功率为$4.5\\,\\mathrm{W}$\nD. 小灯泡正常工作电阻为$16\\,\\mathrm{\\Omega }$",
+  "answerText": "C 【解析】图中的电路为灯泡与滑动变阻器串联电路，当滑动变阻器的滑片P移至中点时，小灯泡L正常发光；因小灯泡L的额定电压为$6\\,\\mathrm{V}$，电源电压$U=12\\,\\mathrm{V}$，故此时滑动变阻器两端电压也为$6\\,\\mathrm{V}$，可得滑动变阻器的最大阻值等于灯泡电阻的2倍，所以当滑片P移至最右端时，电路总电阻$R_{\\text{总}}=3RL$；电路的电流[图]此时小灯泡L的实际功率为$2\\,\\mathrm{W}$；可得$2\\,\\mathrm{W}=I2RL$；解得$RL=8\\,\\mathrm{\\Omega }$，D说法错误；小灯泡正常工作时的电流$IL=$[图]，A说法错误；滑动变阻器最大阻值$R=2RL=2\\times 8\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$，B说法错误；小灯泡额定功率$PL=ULIL=6\\,\\mathrm{V}\\times 0.75\\,\\mathrm{A}=4.5\\,\\mathrm{W},C$说法正确；答案选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610122781292529_ST/SYS201807171610122781292529_ST.001.png",
+      "local": "images/3a/3aa70ee12d60e93dfe79c28a8f297bfade6426d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610122781292529_DA/SYS201807171610122781292529_DA.001.png",
+      "local": "images/cf/cf26e3c62a5af06a328f5f2b305b473d8552305e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610122781292529_DA/SYS201807171610122781292529_DA.002.png",
+      "local": "images/51/51fbb69bc1a929b5800909b78fbc5ccef0faeb2f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d00f4ef2bf79e0327a64fa3dcac5f7d",
+  "textHash": "81049c41af324b08dda4",
+  "crawledAt": "2026-12-12T09:19:44.483Z"
+}

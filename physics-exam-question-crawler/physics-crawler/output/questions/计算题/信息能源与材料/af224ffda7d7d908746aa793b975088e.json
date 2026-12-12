@@ -1,0 +1,49 @@
+{
+  "id": "af224ffda7d7d908746aa793b975088e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "信息能源与材料",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年重庆市綦江县三江中学九年级（下）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "重庆",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "新能源太阳能的研发运用是当代科研课题的重点项目之一，重庆理工大的小明所在课外小组研制了一款太阳能汽车；如图，车上电池太阳能接收板的面积是$6\\,\\mathrm{m^{2}}$，它正对太阳时电池能够产生$120\\,\\mathrm{V}$的电压，并对车上电动机提供$6\\,\\mathrm{A}$的电流．而太阳光照射到地面时单位面积上的辐射功率为$1.0\\times 10^{3}$ $W/m^{2}$．求：<br>（1）太阳能电池板每分钟接收的太阳能是多少J？<br>（2）若汽车质量约为$600\\,\\mathrm{kg}$，汽车能达到的最大时速$90\\,\\mathrm{km/h}$，汽车行驶时受到的平均阻力为车重的0.002倍，则汽车受到的平均阻力是多少N？电动机将电能转化为机械能的效率是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道太阳光照射到地面时单位面积上的辐射功率、太阳能电池板的面积和时间，求太阳能电池板每分钟接收的太阳能；<br>（2）知道汽车的质量，利用重力公式$G=mg$求汽车重力，而汽车行驶时受到的平均阻力为车重的0.02倍，据此求汽车受到的平均阻力；而牵引力等于阻力；利用$P=Fv$可求转化为机械能的有用功率；<br>汽车电动机的总功率利用$P=UI$计算，再利用效率公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/0.png\">求动机将电能转化为机械能的效率．<br><em>解答：</em>解：<br>（1）太阳能电池板每分钟接收的太阳能：<br>$W=1.0\\times 10^{3}$ $W/m^{2}\\times 6\\,\\mathrm{m^{2}}\\times 60\\,\\mathrm{s}=3.6\\times 10^{5}\\,\\mathrm{J}$；<br>（2）汽车重力：<br>$G=mg=600\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=5880\\,\\mathrm{N}$，<br>汽车受到的阻力：<br>$f=0.002G=0.002\\times 5880\\,\\mathrm{N}=11.76\\,\\mathrm{N}$，<br>汽车牵引力：<br>$F=f=11.76\\,\\mathrm{N}$，<br>电动机转化为机械能的有用功率：<br>$P_{\\text{有用}}=Fv=11.76\\,\\mathrm{N}\\times 90\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/1.png\">$m/s=294\\,\\mathrm{W}$，<br>电动机的总功率：<br>$P_{\\text{总}}=UI=120\\,\\mathrm{V}\\times 6\\,\\mathrm{A}=720\\,\\mathrm{W}$，<br>电动机的效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/3.png\">$\\approx 40.8\\%$．<br>答：（1）太阳能电池板每分钟接收的太阳能是$3.6\\times 10^{5}\\,\\mathrm{J}$；<br>（2）汽车受到的平均阻力是$11.76\\,\\mathrm{N}$；电动机将电能转化为机械能的效率是40.8%．<br><em>点评：</em>本题以新型太阳能汽车为背景，考查了吸收太阳能的计算、效率的计算、功率的计算，题目新颖，激发了学生积极开发新能源的热情！",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "新能源太阳能的研发运用是当代科研课题的重点项目之一，重庆理工大的小明所在课外小组研制了一款太阳能汽车；如图，车上电池太阳能接收板的面积是$6\\,\\mathrm{m^{2}}$，它正对太阳时电池能够产生$120\\,\\mathrm{V}$的电压，并对车上电动机提供$6\\,\\mathrm{A}$的电流．而太阳光照射到地面时单位面积上的辐射功率为$1.0\\times 10^{3}$ $W/m^{2}$．求：\n（1）太阳能电池板每分钟接收的太阳能是多少J？\n（2）若汽车质量约为$600\\,\\mathrm{kg}$，汽车能达到的最大时速$90\\,\\mathrm{km/h}$，汽车行驶时受到的平均阻力为车重的0.002倍，则汽车受到的平均阻力是多少N？电动机将电能转化为机械能的效率是多少？\n[图]",
+  "answerText": "分析：（1）知道太阳光照射到地面时单位面积上的辐射功率、太阳能电池板的面积和时间，求太阳能电池板每分钟接收的太阳能；\n（2）知道汽车的质量，利用重力公式$G=mg$求汽车重力，而汽车行驶时受到的平均阻力为车重的0.02倍，据此求汽车受到的平均阻力；而牵引力等于阻力；利用$P=Fv$可求转化为机械能的有用功率；\n汽车电动机的总功率利用$P=UI$计算，再利用效率公式$\\eta =$[图]求动机将电能转化为机械能的效率．\n解答：解：\n（1）太阳能电池板每分钟接收的太阳能：\n$W=1.0\\times 10^{3}$ $W/m^{2}\\times 6\\,\\mathrm{m^{2}}\\times 60\\,\\mathrm{s}=3.6\\times 10^{5}\\,\\mathrm{J}$；\n（2）汽车重力：\n$G=mg=600\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=5880\\,\\mathrm{N}$，\n汽车受到的阻力：\n$f=0.002G=0.002\\times 5880\\,\\mathrm{N}=11.76\\,\\mathrm{N}$，\n汽车牵引力：\n$F=f=11.76\\,\\mathrm{N}$，\n电动机转化为机械能的有用功率：\n$P_{\\text{有用}}=Fv=11.76\\,\\mathrm{N}\\times 90\\times$[图]$m/s=294\\,\\mathrm{W}$，\n电动机的总功率：\n$P_{\\text{总}}=UI=120\\,\\mathrm{V}\\times 6\\,\\mathrm{A}=720\\,\\mathrm{W}$，\n电动机的效率：\n$\\eta =$[图]$=$[图]$\\approx 40.8\\%$．\n答：（1）太阳能电池板每分钟接收的太阳能是$3.6\\times 10^{5}\\,\\mathrm{J}$；\n（2）汽车受到的平均阻力是$11.76\\,\\mathrm{N}$；电动机将电能转化为机械能的效率是40.8%．\n点评：本题以新型太阳能汽车为背景，考查了吸收太阳能的计算、效率的计算、功率的计算，题目新颖，激发了学生积极开发新能源的热情！",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_ST/images0.png",
+      "local": "images/5f/5f90e3d1b76dd11167e0db37f48608fc699f56f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/0.png",
+      "local": "images/5f/5f5b7fbe0d00f49aadeb00937bd30248f5a5b268.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/1.png",
+      "local": "images/a2/a291fe354a386210eaf03bb48133d8c3b721511f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/2.png",
+      "local": "images/e9/e973b7a7b2d04903b24c7f777ec95364d174c8d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271355515434608530/SYS201310271355515434608020_DA/3.png",
+      "local": "images/2a/2adbac260c357be8ba732108f96f1365198da331.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_af224ffda7d7d908746aa793b975088e",
+  "textHash": "a6efaaecd20a211705e2",
+  "crawledAt": "2026-12-12T09:22:12.619Z"
+}

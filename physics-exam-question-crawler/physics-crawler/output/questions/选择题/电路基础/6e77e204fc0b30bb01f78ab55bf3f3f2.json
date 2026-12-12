@@ -1,0 +1,33 @@
+{
+  "id": "6e77e204fc0b30bb01f78ab55bf3f3f2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "锦江区模拟",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图，电源电压U不变，当滑动变阻器的滑片P向右移动时，则（ ）<table><tbody><tr><td>A．电流表示数变大，电压表示数变小</td></tr><tr><td>B．电流表示数变小，电压表示数变小</td></tr><tr><td>C．电流表示数变大，电压表示数不变</td></tr><tr><td>D．电流表示数变小，电压表示数不变</td></tr></tbody></table><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251939072493332.png\"></p>",
+  "options": [],
+  "answer": "∵电源电压不变，",
+  "analysis": "∴通过$\\mathrm{R_{1}}$的电流不变，电压表的示数不变；<br>当滑动变阻器的滑片P向右移动时，滑动变阻器连入的电阻变大，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table><br>∴本支路的电流变小，<br>∵并联电路中干路电流等于各支路电流之和，<br>∴干路电流变小，即电流表的示数变小．<br>故选D．</p>",
+  "answerIsImage": false,
+  "stemText": "如图，电源电压U不变，当滑动变阻器的滑片P向右移动时，则（ ）A．电流表示数变大，电压表示数变小 | \nB．电流表示数变小，电压表示数变小 | \nC．电流表示数变大，电压表示数不变 | \nD．电流表示数变小，电压表示数不变 | \n[图]",
+  "answerText": "∵电源电压不变， ∴通过$\\mathrm{R_{1}}$的电流不变，电压表的示数不变；\n当滑动变阻器的滑片P向右移动时，滑动变阻器连入的电阻变大，\n∵I=U | \nR | \n∴本支路的电流变小，\n∵并联电路中干路电流等于各支路电流之和，\n∴干路电流变小，即电流表的示数变小．\n故选D．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251939072493332.png",
+      "local": "images/40/40eb69d07c31550aab9c9fd5cb4e4c96f66a4d49.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6e77e204fc0b30bb01f78ab55bf3f3f2",
+  "textHash": "7aead6b7af242291d376",
+  "crawledAt": "2026-12-12T09:38:44.349Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "77f75c15a53d23214b9dd45a21dbd7e8",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201707/2/19a4f87b.png\">如图所示，阻值为$10\\,\\mathrm{\\Omega }$的电阻R与额定电压为$3.8\\,\\mathrm{V}$的电灯L 串联后，接在$4\\,\\mathrm{V}$电源两端．闭合开关S，测得电灯L的电功率为 $0.4\\,\\mathrm{W}$．则电阻R两端的电压为$2\\,\\mathrm{V}$，电灯L的额定功率为$1.444\\,\\mathrm{W}$．（不考虑温度对电阻的影响）",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，灯泡L与电阻R串联，根据电阻的串联和欧姆定律表示出电路中电流，根据$P=I^{2}R$表示出灯泡的电功率，解方程即可求出灯泡的电阻，进一步求出电阻R两端的电压，利用P=$\\frac{{U}^{2}}{R}$求出额定电压下灯泡的实际功率即为灯泡的额定功率．</p><p><b>解答</b> 解：由电路图可知，灯泡L与电阻R串联，<br>因串联电路中各处的电流相等，<br>所以，电路中的电流：<br>I=$\\frac{U}{R+{R}_{L}}=\\frac{4V}{10Ω+{R}_{L}}$，<br>则灯泡的电功率：<br>$P_{L}=I^{2}R_{L}=$（$\\frac{4V}{10Ω+{R}_{L}}$）$^{2}R_{L}=0.4\\,\\mathrm{W}$，<br>整理可得：$R_{L}^{2}-20\\,\\mathrm{\\Omega }\\times R_{L}+100\\,\\mathrm{\\Omega ^{2}}=0$，<br>解得：$R_{L}=10\\,\\mathrm{\\Omega }$，<br>所以，电阻R两端的电压：<br>$U_{R}=IR=\\frac{4V}{10Ω+{R}_{L}}$R=$\\frac{4V}{10Ω+10Ω}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，<br>因额定电压下灯泡的实际功率和额定功率相等，<br>所以，灯泡的额定功率：<br>$P_{\\text{L额}}=\\frac{{{U}_{\\text{L额}}}^{2}}{{R}_{L}}=\\frac{（3.8V）^{2}}{10Ω}=1.444\\,\\mathrm{W}$．<br>故答案为：2；1.444．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，要注意额定电压下灯泡的实际功率和额定功率相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示，阻值为$10\\,\\mathrm{\\Omega }$的电阻R与额定电压为$3.8\\,\\mathrm{V}$的电灯L 串联后，接在$4\\,\\mathrm{V}$电源两端．闭合开关S，测得电灯L的电功率为 $0.4\\,\\mathrm{W}$．则电阻R两端的电压为$2\\,\\mathrm{V}$，电灯L的额定功率为$1.444\\,\\mathrm{W}$．（不考虑温度对电阻的影响）",
+  "answerText": "分析 由电路图可知，灯泡L与电阻R串联，根据电阻的串联和欧姆定律表示出电路中电流，根据$P=I^{2}R$表示出灯泡的电功率，解方程即可求出灯泡的电阻，进一步求出电阻R两端的电压，利用P=$\\frac{{U}^{2}}{R}$求出额定电压下灯泡的实际功率即为灯泡的额定功率．\n解答 解：由电路图可知，灯泡L与电阻R串联，\n因串联电路中各处的电流相等，\n所以，电路中的电流：\nI=$\\frac{U}{R+{R}_{L}}=\\frac{4V}{10Ω+{R}_{L}}$，\n则灯泡的电功率：\n$P_{L}=I^{2}R_{L}=$（$\\frac{4V}{10Ω+{R}_{L}}$）$^{2}R_{L}=0.4\\,\\mathrm{W}$，\n整理可得：$R_{L}^{2}-20\\,\\mathrm{\\Omega }\\times R_{L}+100\\,\\mathrm{\\Omega ^{2}}=0$，\n解得：$R_{L}=10\\,\\mathrm{\\Omega }$，\n所以，电阻R两端的电压：\n$U_{R}=IR=\\frac{4V}{10Ω+{R}_{L}}$R=$\\frac{4V}{10Ω+10Ω}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，\n因额定电压下灯泡的实际功率和额定功率相等，\n所以，灯泡的额定功率：\n$P_{\\text{L额}}=\\frac{{{U}_{\\text{L额}}}^{2}}{{R}_{L}}=\\frac{（3.8V）^{2}}{10Ω}=1.444\\,\\mathrm{W}$．\n故答案为：2；1.444．\n点评 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，要注意额定电压下灯泡的实际功率和额定功率相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201707/2/19a4f87b.png",
+      "local": "images/bd/bd5083ea6dbcc141ce168906fcd3fa8c4f2b07f7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_77f75c15a53d23214b9dd45a21dbd7e8",
+  "textHash": "e3e60cdce85f920d2700",
+  "crawledAt": "2026-12-11T14:02:34.213Z"
+}

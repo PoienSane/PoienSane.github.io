@@ -1,0 +1,49 @@
+{
+  "id": "a89953e41eeca88d2904b6c567ce1b32",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，已知电源电压为3 V，R2为6 $\\Omega$，当S断开时，电流表的示数为0.3 A，如把S合上，电流表的示数为</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_ST/SYS201905310831235070477573_ST.001.png\" width=\"114\" height=\"68\"></p><p>A. 0.5 A B. 1 A C. 0.75 A D. 1.5 A</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>（1）当S断开时，两电阻串联，电流表测电路中的电流，根据欧姆定律求出电路中的总电阻，利用电阻的串联求出R1的阻值；</p><p>（2）当S闭合时，电路为R1的简单电路，电流表测电路中的电流，根据欧姆定律求出电流表的示数。</p><p>（1）当S断开时，两电阻串联，电流表测电路中的电流，</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.001.png\" width=\"38\" height=\"33\" class=\"math-img\">可得，电路中的总电阻：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.002.png\" width=\"139\" height=\"33\" class=\"math-img\">，</p><p>因串联电路中总电阻等于各分电阻之和，所以，R1的阻值：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.003.png\" width=\"210\" height=\"22\">；</p><p>（2）当S闭合时，R2被短路，电路为R1的简单电路，则电路中电流，即电流表的示数：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.004.png\" width=\"147\" height=\"35\" class=\"math-img\">。</p><p>故选：C。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，已知电源电压为3 V，R2为6 $\\Omega$，当S断开时，电流表的示数为0.3 A，如把S合上，电流表的示数为\n[图]\nA. 0.5 A B. 1 A C. 0.75 A D. 1.5 A",
+  "answerText": "C 【解析】\n（1）当S断开时，两电阻串联，电流表测电路中的电流，根据欧姆定律求出电路中的总电阻，利用电阻的串联求出R1的阻值；\n（2）当S闭合时，电路为R1的简单电路，电流表测电路中的电流，根据欧姆定律求出电流表的示数。\n（1）当S断开时，两电阻串联，电流表测电路中的电流，\n由[图]可得，电路中的总电阻：\n[图]，\n因串联电路中总电阻等于各分电阻之和，所以，R1的阻值：\n[图]；\n（2）当S闭合时，R2被短路，电路为R1的简单电路，则电路中电流，即电流表的示数：\n[图]。\n故选：C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_ST/SYS201905310831235070477573_ST.001.png",
+      "local": "images/d6/d62a1500b59be1e8eca0bb4eb7fe305463c713fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.001.png",
+      "local": "images/06/06a5d4046754c7196ef5f3806cbd2eaf9ab3a117.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.002.png",
+      "local": "images/ff/ff49e8fe57bf22ce5bfc2310e33902c4374ef743.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.003.png",
+      "local": "images/fc/fc98b62d3a14470e5cc898719c64f3eda99ef313.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831235070477573_DA/SYS201905310831235070477573_DA.004.png",
+      "local": "images/f6/f68bf2c74d358ea75efa0bfbd99dbc84296157c8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a89953e41eeca88d2904b6c567ce1b32",
+  "textHash": "bb445dac42407f527fe3",
+  "crawledAt": "2026-12-12T09:54:06.121Z"
+}

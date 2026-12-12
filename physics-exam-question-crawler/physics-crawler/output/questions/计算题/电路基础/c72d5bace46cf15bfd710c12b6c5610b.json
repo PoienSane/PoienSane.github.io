@@ -1,0 +1,65 @@
+{
+  "id": "c72d5bace46cf15bfd710c12b6c5610b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a4b8e675d.png\">如图所示，电源电压恒定，滑动变阻器$\\mathrm{R_{1}}$的最大阻值是20?，闭合s后，当滑动变阻器的滑片P移到中点位置时，电流表$A_{l}$的示数为$0.3\\,\\mathrm{A}$，电流表A的示数为$0.5\\,\\mathrm{A}$．求：<br>（1）电源电压；<br>（2）电阻$\\mathrm{R_{2}}$的值；<br>（3）当滑动变阻器的滑片P移到最右端时，求电流表A的示数．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）当滑动变阻器的滑片P移到中点位置时，$R_{1}=10$?与$\\mathrm{R_{2}}$并联<br>由<img src=\"https://thumb.zyjl.cn/pic5/latex/173623.png\">得：<br>$\\mathrm{R_{1}}$两端的电压$U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 10$?$=3\\,\\mathrm{V}$<br>电源电压$U=U_{1}=3\\,\\mathrm{V}$<br>（2）$\\mathrm{R_{2}}$两端的电压$U_{2}=U_{1}=3\\,\\mathrm{V}$<br>通过$\\mathrm{R_{2}}$的电流$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$<br>$\\mathrm{R_{2}}$的阻值<img src=\"https://thumb.zyjl.cn/pic5/latex/515146.png\">$\\Omega$<br>（3）当滑动变阻器的滑片P移到最右端时，$R_{1}=20$?与$\\mathrm{R_{2}}$并联<br>总电阻<img src=\"https://thumb.zyjl.cn/pic5/latex/515147.png\"><br>电流表A的示数<img src=\"https://thumb.zyjl.cn/pic5/latex/515148.png\"><br>答：（1）电源电压为$3\\,\\mathrm{V}$；<br>（2）电阻$\\mathrm{R_{2}}$的值为$15\\,\\mathrm{\\Omega }$；<br>（3）当滑动变阻器的滑片P移到最右端时，电流表A的示数为$0.35\\,\\mathrm{A}$．<br>分析：（1）根据当滑动变阻器的滑片P移到中点位置时，$R_{1}=10$?与$\\mathrm{R_{2}}$并联，利用由<img src=\"https://thumb.zyjl.cn/pic5/latex/173623.png\">变形求得$\\mathrm{R_{1}}$两端的电压即为电源电压．<br>（2）因为，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，所以$\\mathrm{R_{2}}$两端的电压$U_{2}=U_{1}=3\\,\\mathrm{V}$，利用由<img src=\"https://thumb.zyjl.cn/pic5/latex/173623.png\">变形得R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">即可求得$\\mathrm{R_{2}}$．<br>（3）当滑动变阻器的滑片P移到最右端时，$R_{1}=20$?与$\\mathrm{R_{2}}$并联，利用<img src=\"https://thumb.zyjl.cn/pic5/latex/58382.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">求出$R_{\\text{总}}$，再利用<img src=\"https://thumb.zyjl.cn/pic5/latex/173623.png\">即可求出电流表A的示数．<br>点评：此题考查了欧姆定律的应用，并联电路的电流规律，滑动变阻器的使用等知识点，这类题有一定拔高难度，要求我们对并联电路特点相当熟悉，并能灵活运用规律来解决．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压恒定，滑动变阻器$\\mathrm{R_{1}}$的最大阻值是20?，闭合s后，当滑动变阻器的滑片P移到中点位置时，电流表$A_{l}$的示数为$0.3\\,\\mathrm{A}$，电流表A的示数为$0.5\\,\\mathrm{A}$．求：\n（1）电源电压；\n（2）电阻$\\mathrm{R_{2}}$的值；\n（3）当滑动变阻器的滑片P移到最右端时，求电流表A的示数．",
+  "answerText": "解：（1）当滑动变阻器的滑片P移到中点位置时，$R_{1}=10$?与$\\mathrm{R_{2}}$并联\n由[图]得：\n$\\mathrm{R_{1}}$两端的电压$U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 10$?$=3\\,\\mathrm{V}$\n电源电压$U=U_{1}=3\\,\\mathrm{V}$\n（2）$\\mathrm{R_{2}}$两端的电压$U_{2}=U_{1}=3\\,\\mathrm{V}$\n通过$\\mathrm{R_{2}}$的电流$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$\n$\\mathrm{R_{2}}$的阻值[图]$\\Omega$\n（3）当滑动变阻器的滑片P移到最右端时，$R_{1}=20$?与$\\mathrm{R_{2}}$并联\n总电阻[图]\n电流表A的示数[图]\n答：（1）电源电压为$3\\,\\mathrm{V}$；\n（2）电阻$\\mathrm{R_{2}}$的值为$15\\,\\mathrm{\\Omega }$；\n（3）当滑动变阻器的滑片P移到最右端时，电流表A的示数为$0.35\\,\\mathrm{A}$．\n分析：（1）根据当滑动变阻器的滑片P移到中点位置时，$R_{1}=10$?与$\\mathrm{R_{2}}$并联，利用由[图]变形求得$\\mathrm{R_{1}}$两端的电压即为电源电压．\n（2）因为，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，所以$\\mathrm{R_{2}}$两端的电压$U_{2}=U_{1}=3\\,\\mathrm{V}$，利用由[图]变形得R=[图]即可求得$\\mathrm{R_{2}}$．\n（3）当滑动变阻器的滑片P移到最右端时，$R_{1}=20$?与$\\mathrm{R_{2}}$并联，利用[图]$=$[图]+[图]求出$R_{\\text{总}}$，再利用[图]即可求出电流表A的示数．\n点评：此题考查了欧姆定律的应用，并联电路的电流规律，滑动变阻器的使用等知识点，这类题有一定拔高难度，要求我们对并联电路特点相当熟悉，并能灵活运用规律来解决．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a4b8e675d.png",
+      "local": "images/49/490120b3a8b396ecaa26b29bb63dad5868abec5d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/173623.png",
+      "local": "images/a0/a08f5e153540d25cf6b2bc21c3f62e2298bc2a9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515146.png",
+      "local": "images/b0/b0bc053ac498407b45984e5b2cce595447978547.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515147.png",
+      "local": "images/23/23cc334f45bcd805fa4b5a0c07f15f9f43c09dc0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515148.png",
+      "local": "images/7c/7c00bd8b06dea04356ffcdac4b774c55733e3f9d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58382.png",
+      "local": "images/fb/fb5f2543c01c2efb17c7ae3b85adaff451f321e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134423.png",
+      "local": "images/d1/d155a47ca297439a4559df8c70ee3d10b0986bd1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134424.png",
+      "local": "images/85/85bafee1e5631a5d412ec130f638f05292b192f6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c72d5bace46cf15bfd710c12b6c5610b",
+  "textHash": "76c5a0b37ec385cf949b",
+  "crawledAt": "2026-12-12T09:20:57.271Z"
+}

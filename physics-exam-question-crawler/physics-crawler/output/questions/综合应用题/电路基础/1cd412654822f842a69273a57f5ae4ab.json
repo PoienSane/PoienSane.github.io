@@ -1,0 +1,33 @@
+{
+  "id": "1cd412654822f842a69273a57f5ae4ab",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201512/183/87cac807.png\">如图所示，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=3\\,\\mathrm{\\Omega }$，设灯丝的电阻不变，求：<br>（1）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，灯泡L恰好正常发光，求电源电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数是多少？<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电路中的总功率是多少？灯泡L在1分钟内消耗的电能是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，电路中只有灯泡L连入；则电源电压应等于灯泡两端的电压，由灯泡的铭牌信息可知灯泡的额定电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，由灯泡的铭牌信息利用功率公式可求得灯泡的额定电流，由欧姆定律可求得通过$\\mathrm{R_{1}}$的电流，则由并联电路的电流规律可求干路电流；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，灯泡与$\\mathrm{R_{2}}$串联，由功率公式R=$\\frac{{U}^{2}}{P}$可求得灯泡的电阻；然后求出串联的总阻值，由欧姆定律可求出电路中的电流，则由功率公式$P=UI$求消耗的总功率；<br>利用$W=I^{2}Rt$求出灯泡L在1分钟内消耗的电能．</p><p><b>解答</b> 解：（1）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，电路中只有灯泡L连入；此时灯泡正常发光，<br>则电源电压$U=U_{\\text{额}}=6\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，灯泡正常发光，<br>由$P=UI$得：通过灯泡的电流$I_{L}=\\frac{{P}_{\\text{额}}}{{U}_{\\text{额}}}=\\frac{3W}{6V}=0.5\\,\\mathrm{A}$；<br>由欧姆定律得：通过$\\mathrm{R_{1}}$的电流$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{6Ω}=1\\,\\mathrm{A}$，<br>由于并联电路干路电流等于各支路电流之和，<br>所以，$I=I_{L}+I_{1}=0.5\\,\\mathrm{A}+1\\,\\mathrm{A}=1.5\\,\\mathrm{A}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，灯泡与$\\mathrm{R_{2}}$串联，<br>由P=$\\frac{{U}^{2}}{R}$得：灯泡的电阻$R_{L}=\\frac{{U}_{\\text{额}}^{2}}{{P}_{\\text{额}}}=\\frac{（{6V）}^{2}}{3W}=12\\,\\mathrm{\\Omega }$；<br>此时电路中的总阻值为$R_{\\text{总}}=R_{L}+R_{2}=12\\,\\mathrm{\\Omega }+3\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$； <br>I=$\\frac{U}{{R}_{\\text{总}}}=\\frac{6V}{15Ω}=0.4\\,\\mathrm{A}$，<br>则总功率$P=UI=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=2.4\\,\\mathrm{W}$；<br>$W_{L}=I^{2}R_{L}\\,\\mathrm{t}=$（$0.4\\,\\mathrm{A}$）$\\times 12\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=115.2\\,\\mathrm{J}$．<br>答：（1）电源电压为$6\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数是$1.5\\,\\mathrm{A}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电路中的总功率是$2.4\\,\\mathrm{W}$，灯泡L在1分钟内消耗的电能是$115.2\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了欧姆定律及功率公式的应用，注意通过开关的通断明确电路的结构，同时应明确灯泡正常发光即工作在额定状态下．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=3\\,\\mathrm{\\Omega }$，设灯丝的电阻不变，求：\n（1）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，灯泡L恰好正常发光，求电源电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数是多少？\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电路中的总功率是多少？灯泡L在1分钟内消耗的电能是多少？",
+  "answerText": "分析 （1）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，电路中只有灯泡L连入；则电源电压应等于灯泡两端的电压，由灯泡的铭牌信息可知灯泡的额定电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，由灯泡的铭牌信息利用功率公式可求得灯泡的额定电流，由欧姆定律可求得通过$\\mathrm{R_{1}}$的电流，则由并联电路的电流规律可求干路电流；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，灯泡与$\\mathrm{R_{2}}$串联，由功率公式R=$\\frac{{U}^{2}}{P}$可求得灯泡的电阻；然后求出串联的总阻值，由欧姆定律可求出电路中的电流，则由功率公式$P=UI$求消耗的总功率；\n利用$W=I^{2}Rt$求出灯泡L在1分钟内消耗的电能．\n解答 解：（1）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$闭合时，电路中只有灯泡L连入；此时灯泡正常发光，\n则电源电压$U=U_{\\text{额}}=6\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与L并联，灯泡正常发光，\n由$P=UI$得：通过灯泡的电流$I_{L}=\\frac{{P}_{\\text{额}}}{{U}_{\\text{额}}}=\\frac{3W}{6V}=0.5\\,\\mathrm{A}$；\n由欧姆定律得：通过$\\mathrm{R_{1}}$的电流$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{6Ω}=1\\,\\mathrm{A}$，\n由于并联电路干路电流等于各支路电流之和，\n所以，$I=I_{L}+I_{1}=0.5\\,\\mathrm{A}+1\\,\\mathrm{A}=1.5\\,\\mathrm{A}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，灯泡与$\\mathrm{R_{2}}$串联，\n由P=$\\frac{{U}^{2}}{R}$得：灯泡的电阻$R_{L}=\\frac{{U}_{\\text{额}}^{2}}{{P}_{\\text{额}}}=\\frac{（{6V）}^{2}}{3W}=12\\,\\mathrm{\\Omega }$；\n此时电路中的总阻值为$R_{\\text{总}}=R_{L}+R_{2}=12\\,\\mathrm{\\Omega }+3\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$； \nI=$\\frac{U}{{R}_{\\text{总}}}=\\frac{6V}{15Ω}=0.4\\,\\mathrm{A}$，\n则总功率$P=UI=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=2.4\\,\\mathrm{W}$；\n$W_{L}=I^{2}R_{L}\\,\\mathrm{t}=$（$0.4\\,\\mathrm{A}$）$\\times 12\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=115.2\\,\\mathrm{J}$．\n答：（1）电源电压为$6\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数是$1.5\\,\\mathrm{A}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电路中的总功率是$2.4\\,\\mathrm{W}$，灯泡L在1分钟内消耗的电能是$115.2\\,\\mathrm{J}$．\n点评 本题考查了欧姆定律及功率公式的应用，注意通过开关的通断明确电路的结构，同时应明确灯泡正常发光即工作在额定状态下．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201512/183/87cac807.png",
+      "local": "images/52/528b57996376ca0f450baad46f1d85c8f951a576.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 67,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1cd412654822f842a69273a57f5ae4ab",
+  "textHash": "d077f582cb9d84a61897",
+  "crawledAt": "2026-12-12T10:02:48.689Z"
+}

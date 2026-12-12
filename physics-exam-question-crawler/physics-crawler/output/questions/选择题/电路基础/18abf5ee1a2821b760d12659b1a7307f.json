@@ -1,0 +1,62 @@
+{
+  "id": "18abf5ee1a2821b760d12659b1a7307f",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，哪一个电路图中的三个灯泡是并联的？</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6953a3bb9f.png\">"
+    },
+    {
+      "label": "B",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6953a619bc.png\">"
+    },
+    {
+      "label": "C",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6953a88ffe.png\">"
+    },
+    {
+      "label": "D",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6953aaf288.png\">"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：串联电路是将三个灯泡依次连接；并联电路是将三个灯泡并列连接；根据串联和并联电路的特点，结合选项闭合开关进行分析，找出符合题意的选项．．<br>解答：A、开关闭合后，电流从正极流出分为两路，一路依次流入$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$，另一路流入$\\mathrm{L_{1}}$，因此$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$串联后与$\\mathrm{L_{1}}$并联，是混联电路；<br>B、开关闭合，电流从正极流出分别流入$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$，然后电流汇合共同流回负极，因此$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$是并联连接；<br>C、开关闭合后，电流从正极流出分为两路，一路依次流入$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$，另一路流入$\\mathrm{L_{3}}$，因此是混联电路；<br>D、开关闭合后，电流从正极流出分为两路，一路依次流入$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$，另一路流入$\\mathrm{L_{1}}$，因此$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$并联后再与$\\mathrm{L_{1}}$串联，是混联电路．<br>故选B．<br>点评：本题考查电路的串并联，要求会识别基本的串并联电路．",
+  "answerIsImage": false,
+  "stemText": "如图所示，哪一个电路图中的三个灯泡是并联的？",
+  "answerText": "B 分析：串联电路是将三个灯泡依次连接；并联电路是将三个灯泡并列连接；根据串联和并联电路的特点，结合选项闭合开关进行分析，找出符合题意的选项．．\n解答：A、开关闭合后，电流从正极流出分为两路，一路依次流入$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$，另一路流入$\\mathrm{L_{1}}$，因此$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$串联后与$\\mathrm{L_{1}}$并联，是混联电路；\nB、开关闭合，电流从正极流出分别流入$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$，然后电流汇合共同流回负极，因此$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$是并联连接；\nC、开关闭合后，电流从正极流出分为两路，一路依次流入$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$，另一路流入$\\mathrm{L_{3}}$，因此是混联电路；\nD、开关闭合后，电流从正极流出分为两路，一路依次流入$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$，另一路流入$\\mathrm{L_{1}}$，因此$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$并联后再与$\\mathrm{L_{1}}$串联，是混联电路．\n故选B．\n点评：本题考查电路的串并联，要求会识别基本的串并联电路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6953a3bb9f.png",
+      "local": "images/ce/ceadf0e23505436d4504d2f29eab651ba0588cb8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6953a619bc.png",
+      "local": "images/ed/edb4398e65d57562343c548280677e2a404ea134.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6953a88ffe.png",
+      "local": "images/ea/ea40e7aaf08ef53d883ce1fd7c7c3d8bf3e8623f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6953aaf288.png",
+      "local": "images/77/77ba437c6f60a9fe3c558233916ab30a4005f4be.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_18abf5ee1a2821b760d12659b1a7307f",
+  "textHash": "428dd37b85914e138a8a",
+  "crawledAt": "2026-12-12T08:55:34.686Z"
+}

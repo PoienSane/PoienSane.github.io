@@ -1,0 +1,33 @@
+{
+  "id": "61e2d5fbfc989fc2058e24536ae741c0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201211/6/c87c2cb7.png\">在如图所示的电路中，已知$R_{1}=10\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$且恒定不变，要想求$\\mathrm{R_{2}}$的阻值，还缺少一个条件，请你补充条件并进行计算．（写出两种思路）<br>思路一：<br>补充条件电路中串联一个电流表电路中串联一个电流表．<br>解题过程：用电流表测出电路电流，然后由串联电路特点及欧姆定律求出$\\mathrm{R_{2}}$的阻值用电流表测出电路电流，然后由串联电路特点及欧姆定律求出$\\mathrm{R_{2}}$的阻值．<br>思路二：<br>补充条件：用两电压表分别测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$用两电压表分别测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$．<br>解题过程：由欧姆定律求出电路电流电流，然后由串联电路特点及欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值由欧姆定律求出电路电流电流，然后由串联电路特点及欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>要求电阻阻值，需要测出通过电阻的电流与电阻两端的电压，然后由欧姆定律求出电阻阻值；可以在电路中接入电流表或电压表，测出电流或电压，然后由串联电路特点与欧姆定律求出电阻阻值．</p><p><em>解答：</em>解：思路一：<br>补充条件：在电路中串联一个电流表；<br>解题过程：在电路中串联一只电流表，闭合开关，读出电流表示数I，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，∴电阻$\\mathrm{R_{1}}$的电压$U_{1}=IR_{1}$，<br>电阻$\\mathrm{R_{2}}$两端电压$U_{2}=U-U_{1}=U-IR_{1}$，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，∴电阻$\\mathrm{R_{2}}$的阻值$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>U-IR1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>I</td></tr></tbody></table>-$10\\,\\mathrm{\\Omega }$；<br>思路二：<br>补充条件：用两电压表分别测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$；<br>解题过程：用电压表测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$，<br>电路电流：I=<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>U1</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>，∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，∴电阻$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>U2</td></tr><tr><td><table><tbody><tr><td>U1</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td>$U2\\times 10\\,\\mathrm{\\Omega }$</td></tr><tr><td>U1</td></tr></tbody></table>；<br>故答案为：如上所述．</p><p><em>点评：</em>本题考查了测电阻的实验，知道测电阻的原理是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，已知$R_{1}=10\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$且恒定不变，要想求$\\mathrm{R_{2}}$的阻值，还缺少一个条件，请你补充条件并进行计算．（写出两种思路）\n思路一：\n补充条件电路中串联一个电流表电路中串联一个电流表．\n解题过程：用电流表测出电路电流，然后由串联电路特点及欧姆定律求出$\\mathrm{R_{2}}$的阻值用电流表测出电路电流，然后由串联电路特点及欧姆定律求出$\\mathrm{R_{2}}$的阻值．\n思路二：\n补充条件：用两电压表分别测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$用两电压表分别测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$．\n解题过程：由欧姆定律求出电路电流电流，然后由串联电路特点及欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值由欧姆定律求出电路电流电流，然后由串联电路特点及欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．",
+  "answerText": "分析：要求电阻阻值，需要测出通过电阻的电流与电阻两端的电压，然后由欧姆定律求出电阻阻值；可以在电路中接入电流表或电压表，测出电流或电压，然后由串联电路特点与欧姆定律求出电阻阻值．\n解答：解：思路一：\n补充条件：在电路中串联一个电流表；\n解题过程：在电路中串联一只电流表，闭合开关，读出电流表示数I，\n∵I=U | \nR | \n，∴电阻$\\mathrm{R_{1}}$的电压$U_{1}=IR_{1}$，\n电阻$\\mathrm{R_{2}}$两端电压$U_{2}=U-U_{1}=U-IR_{1}$，\n∵I=U | \nR | \n，∴电阻$\\mathrm{R_{2}}$的阻值$R_{2}=$U2 | \nI | \n$=$U-IR1 | \nI | \n$=$$6\\,\\mathrm{V}$ | \nI | \n-$10\\,\\mathrm{\\Omega }$；\n思路二：\n补充条件：用两电压表分别测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$；\n解题过程：用电压表测出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电压$\\mathrm{U_{1}}$与$\\mathrm{U_{2}}$，\n电路电流：I=U1 | \nR1 | \n$=$U1 | \n$10\\,\\mathrm{\\Omega }$ | \n，∵I=U | \nR | \n，∴电阻$R_{2}=$U2 | \nI | \n$=$U2 | \nU1 | \n$10\\,\\mathrm{\\Omega }$ | \n | \n$=$$U2\\times 10\\,\\mathrm{\\Omega }$ | \nU1 | \n；\n故答案为：如上所述．\n点评：本题考查了测电阻的实验，知道测电阻的原理是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201211/6/c87c2cb7.png",
+      "local": "images/6e/6ecfa88f58af9ca7cbded416453d0affa449ec86.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_61e2d5fbfc989fc2058e24536ae741c0",
+  "textHash": "727f446f5ced79945806",
+  "crawledAt": "2026-12-12T09:50:02.793Z"
+}

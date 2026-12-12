@@ -1,0 +1,54 @@
+{
+  "id": "d28731a1d18c19210420dcac9dd4aff4",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "光现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b5204731b.png\">如图所示，两个平面镜$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$平行竖直放置，两镜相距 S，物体 A在两镜之间，A在$\\mathrm{L_{1}}$中的像是 $\\mathrm{A_{1}}$，A在$\\mathrm{L_{2}}$中的像是 $\\mathrm{A_{2}}$．已知 $\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$相距$\\mathrm{S_{1}}$，当物体A在两镜之间移动时，A在两镜里成的像的距离$\\mathrm{S_{1}}$的变化情况是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "变小"
+    },
+    {
+      "label": "B",
+      "html": "不变"
+    },
+    {
+      "label": "C",
+      "html": "变大"
+    },
+    {
+      "label": "D",
+      "html": "不能确定"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：A点在两个平面镜之间，根据平面镜成像特点，分别画出A在两个平面镜成像位置，根据物像到平面镜的距离相等，求出无论A在平面镜的哪个位置，两个像点之间的距离$\\mathrm{S_{1}}$总是S的二倍．<br>解答：（1）根据平面镜成像中，物像到平面镜的距离相等，<br>所以$A_{1}O_{1}=AO_{1}$，$A_{2}O_{2}=AO_{2}$，<br>所以，$A_{1}\\,\\mathrm{A}=2AO_{1}$，$A_{2}\\,\\mathrm{A}=2AO_{2}$，<br>所以，$S_{1}=A_{1}\\,\\mathrm{A}_{2}=2AO_{1}+2AO_{2}=2$（$AO_{1}+AO_{2}$）$=2S$，<br>所以$S_{1}=2S$．<br>无论A点在两个平面镜的哪个位置，两个像点之间的距离都是相等的．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b5206fb18.png\"><br>故选B．<br>点评：掌握平面镜成像特点，平面镜成像特点是平面镜成像习题的重要依据，要着重掌握并能灵活运用．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，两个平面镜$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$平行竖直放置，两镜相距 S，物体 A在两镜之间，A在$\\mathrm{L_{1}}$中的像是 $\\mathrm{A_{1}}$，A在$\\mathrm{L_{2}}$中的像是 $\\mathrm{A_{2}}$．已知 $\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$相距$\\mathrm{S_{1}}$，当物体A在两镜之间移动时，A在两镜里成的像的距离$\\mathrm{S_{1}}$的变化情况是",
+  "answerText": "B 分析：A点在两个平面镜之间，根据平面镜成像特点，分别画出A在两个平面镜成像位置，根据物像到平面镜的距离相等，求出无论A在平面镜的哪个位置，两个像点之间的距离$\\mathrm{S_{1}}$总是S的二倍．\n解答：（1）根据平面镜成像中，物像到平面镜的距离相等，\n所以$A_{1}O_{1}=AO_{1}$，$A_{2}O_{2}=AO_{2}$，\n所以，$A_{1}\\,\\mathrm{A}=2AO_{1}$，$A_{2}\\,\\mathrm{A}=2AO_{2}$，\n所以，$S_{1}=A_{1}\\,\\mathrm{A}_{2}=2AO_{1}+2AO_{2}=2$（$AO_{1}+AO_{2}$）$=2S$，\n所以$S_{1}=2S$．\n无论A点在两个平面镜的哪个位置，两个像点之间的距离都是相等的．\n[图]\n故选B．\n点评：掌握平面镜成像特点，平面镜成像特点是平面镜成像习题的重要依据，要着重掌握并能灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b5204731b.png",
+      "local": "images/88/8839f23eda036d918f4d03ad7adf766b45db5321.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b5206fb18.png",
+      "local": "images/49/4929697ba3732a5ee6be88203eb92486d7532eaa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d28731a1d18c19210420dcac9dd4aff4",
+  "textHash": "e8f06436b213d6d040c4",
+  "crawledAt": "2026-12-12T09:08:42.015Z"
+}

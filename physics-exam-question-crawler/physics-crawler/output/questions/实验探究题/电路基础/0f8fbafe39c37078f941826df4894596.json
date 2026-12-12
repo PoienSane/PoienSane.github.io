@@ -1,0 +1,45 @@
+{
+  "id": "0f8fbafe39c37078f941826df4894596",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，电源电压恒定，R0为定值电阻．将滑动变阻器的滑片从a端滑到b端的过程中，电压表示数U与电流表示数I间的关系图象如图乙所示。 求：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_ST/SYS201712301239466035487462_ST.001.png\" width=\"325\" height=\"113\"></p><p>（1）滑动变阻器R的最大阻值。</p><p>（2）R0的阻值及电源电压。</p><p>（3）当滑片滑到滑动变阻器的中点时，电阻R0消耗的功率。</p>",
+  "options": [],
+  "answer": "（1）$20\\,\\mathrm{\\Omega }$ （2）$10\\,\\mathrm{\\Omega }$ $12\\,\\mathrm{V}$ （3）$3.6\\,\\mathrm{W}$",
+  "analysis": "【解析】试题分析：（1）当滑片位于a端时，R0与R串联，电流表测电路中的电流，电压表测R两端的电压，此时电路中的电流最小，由图乙可知，电路中的电流$I_{\\text{小}}=0.4\\,\\mathrm{A}$ $UR=8.0\\,\\mathrm{V}$</p><p>由<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_DA/SYS201712301239466035487462_DA.001.png\" width=\"44\" height=\"41\">可得，滑动变阻器的最大阻值：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_DA/SYS201712301239466035487462_DA.002.png\" width=\"149\" height=\"47\"></p><p>（2）因串联电路中总电阻等于各分电阻之和，所以，电源电压：$U=I$小（R0+R）$=0.4\\,\\mathrm{A}\\times$（$R0+20\\,\\mathrm{\\Omega }$），</p><p>当滑片位于b端时，电路为R0的简单电路，电路中的电流最大，由图乙可知，电路中最大电流$I_{\\text{大}}=1.2\\,\\mathrm{A}$</p><p>则电源的电压： $U=I_{\\text{大}}R0=1.2\\,\\mathrm{A}\\times R0$</p><p>因电源的电压不变，所以$0.4\\,\\mathrm{A}\\times$（$R0+20\\,\\mathrm{\\Omega }$）$=1.2\\,\\mathrm{A}\\times R0$</p><p>解得：$R0=10\\,\\mathrm{\\Omega }$</p><p>电源的电压 $U=I_{\\text{大}}R0=1.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$</p><p>（2）当滑片滑到变阻器的中点时，电路中的电流<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_DA/SYS201712301239466035487462_DA.003.png\" width=\"217\" height=\"61\"></p><p>根据$P=I2R0$，得$P=0.62\\times 10\\,\\mathrm{W}=3.6\\,\\mathrm{W}$</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，电源电压恒定，R0为定值电阻．将滑动变阻器的滑片从a端滑到b端的过程中，电压表示数U与电流表示数I间的关系图象如图乙所示。 求：\n[图]\n（1）滑动变阻器R的最大阻值。\n（2）R0的阻值及电源电压。\n（3）当滑片滑到滑动变阻器的中点时，电阻R0消耗的功率。",
+  "answerText": "（1）$20\\,\\mathrm{\\Omega }$ （2）$10\\,\\mathrm{\\Omega }$ $12\\,\\mathrm{V}$ （3）$3.6\\,\\mathrm{W}$ 【解析】试题分析：（1）当滑片位于a端时，R0与R串联，电流表测电路中的电流，电压表测R两端的电压，此时电路中的电流最小，由图乙可知，电路中的电流$I_{\\text{小}}=0.4\\,\\mathrm{A}$ $UR=8.0\\,\\mathrm{V}$\n由[图]可得，滑动变阻器的最大阻值：\n[图]\n（2）因串联电路中总电阻等于各分电阻之和，所以，电源电压：$U=I$小（R0+R）$=0.4\\,\\mathrm{A}\\times$（$R0+20\\,\\mathrm{\\Omega }$），\n当滑片位于b端时，电路为R0的简单电路，电路中的电流最大，由图乙可知，电路中最大电流$I_{\\text{大}}=1.2\\,\\mathrm{A}$\n则电源的电压： $U=I_{\\text{大}}R0=1.2\\,\\mathrm{A}\\times R0$\n因电源的电压不变，所以$0.4\\,\\mathrm{A}\\times$（$R0+20\\,\\mathrm{\\Omega }$）$=1.2\\,\\mathrm{A}\\times R0$\n解得：$R0=10\\,\\mathrm{\\Omega }$\n电源的电压 $U=I_{\\text{大}}R0=1.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$\n（2）当滑片滑到变阻器的中点时，电路中的电流[图]\n根据$P=I2R0$，得$P=0.62\\times 10\\,\\mathrm{W}=3.6\\,\\mathrm{W}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_ST/SYS201712301239466035487462_ST.001.png",
+      "local": "images/b8/b859ee01aecbe4dd1014907d4edd46d3af8b2e59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_DA/SYS201712301239466035487462_DA.001.png",
+      "local": "images/fc/fc5fd8bc802a0f44b17ad5b7b12d9816f672357f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_DA/SYS201712301239466035487462_DA.002.png",
+      "local": "images/83/83a5a5ce038e5201809dedee39e35d09412afea7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/12/2c6132f5/SYS201712301239466035487462_DA/SYS201712301239466035487462_DA.003.png",
+      "local": "images/a1/a1db45017120a31fa32427583d63ba76c427b35d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0f8fbafe39c37078f941826df4894596",
+  "textHash": "28ce789ba0cccd1da168",
+  "crawledAt": "2026-12-12T09:26:46.332Z"
+}

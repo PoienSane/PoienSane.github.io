@@ -1,0 +1,161 @@
+{
+  "id": "1c8ff4d7ad5131afe5164c7e6aac5318",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市房山区中考物理二模试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲所示，正方体A边长$0.2\\,\\mathrm{m}$，作为配重使用，杠杆OE：$OF=2$：3，某同学用这个装置和一个密闭容器D提取水中的圆柱体B，圆柱体B的体积是密闭容器D的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/0.png\">；旁边浮体C的体积是$0.1\\,\\mathrm{m^{3}}$，该同学站在浮体C上，总体积的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/1.png\">浸入水中；该同学用力拉动滑轮组绕绳自由端，手拉绳的功率P和密闭容器D匀速被提升的距离关系如图乙所示；密闭容器D上升速度$0.05\\,\\mathrm{m/s}$保持不变，密闭容器D被提出水后，圆柱体B从密闭容器D中取出放在浮体C的上面，同时手松开绳子时，浮体C露出水面的体积减少总体积的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/2.png\">；在提升全过程中，配重A始终没有离开地面．两个定滑轮总重$10\\,\\mathrm{N}$．（绳的重力，滑轮与轴的摩擦及水的阻力不计．$g=10\\,\\mathrm{N/kg}$），求：<br>（1）圆柱体B的重力；<br>（2）密闭容器D离开水面时，滑轮组提升重物B的机械效率；（百分号前面保留整数）；<br>（3）圆柱体B的密度；<br>（4）在提升全过程中配重A对地面的压强的最大变化量．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/images3.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由图象可知D完全露出水面时$\\mathrm{F_{1}}$的功率，知道D上升的速度，求出拉力端移动的速度，利用$P=Fv$求拉力大小；<br>把B放在C上，且放开手后，知道浮体C露出水面的体积减少总体积的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/0.png\">，可得$G_{B}+F_{1}=\\rho _{\\text{水}}\\,\\mathrm{g}$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/1.png\">$V_{C}$，据此求圆柱体B的重力；<br>（2）对圆柱体做的功为有用功利用$W=Gh$计算，拉力做的功为总功利用$W=Fs$计算，再利用效率公式求此装置的机械效率；<br>（3）绳的重力，滑轮与轴的摩擦及水的阻力不计，利用F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/2.png\">（$G_{B}+G_{D}+G_{\\text{轮}}$）求容器D和动滑轮总重，<br>由图可知，D未出水面时的功率，利用$P=Fv$求此时拉力，再根据F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/3.png\">（$G_{B}+G_{D}+G_{\\text{轮}}-F_{\\text{浮}}$）求此时容器D受浮力大小，<br>再根据阿基米德原理求容器D的体积，根据圆柱体B的体积是密闭容器D的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/4.png\">求圆柱体B的体积；利用$G=mg=\\rho vg$求圆柱体B的密度；<br>（4）有4股绳子提定滑轮，定滑轮对杠杆右端的最大拉力$F_{max}=4\\,\\mathrm{F}_{1}+G_{\\text{定}}$，由杠杆平衡条件$F_{max}\\times OF=F_{E1}\\times OE$求出杠杆左边的最大拉力；定滑轮对杠杆右端的最小拉力$F_{min}=4\\,\\mathrm{F}_{2}+G_{\\text{定}}$，由杠杆平衡条件求出杠杆左边的最小拉力；求出杠杆左边受到的拉力变化量，利用压强公式求配重A对地面的压强的最大变化量．<br><em>解答：</em>解：（1）由图象可知D完全露出水面时$\\mathrm{F_{1}}$的功率$P_{1}=12\\,\\mathrm{W}$，<br>∵$P_{1}=F_{1}v$<br>∴$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/6.png\">$=80\\,\\mathrm{N}$，<br>B放在C上，且放开手后，$G_{B}+F_{1}=\\rho _{\\text{水}}\\,\\mathrm{g}$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/7.png\">$V_{C}$，<br>∴$G_{B}=\\rho _{\\text{水}}\\,\\mathrm{g}$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/8.png\">$V_{C}-F_{1}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/9.png\">$\\times 0.1\\,\\mathrm{m^{3}}-80\\,\\mathrm{N}=200\\,\\mathrm{N}$；<br>（2）$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/12.png\">$\\approx 83\\%$；<br>（3）∵$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/13.png\">（$G_{B}+G_{D}+G_{\\text{轮}}$），<br>∴$G_{D}+G_{\\text{动}}=3\\,\\mathrm{F}_{1}-G_{B}=3\\times 80\\,\\mathrm{N}-200\\,\\mathrm{N}=40\\,\\mathrm{N}$；<br>D未出水面时的功率为$P_{2}=6\\,\\mathrm{W}$，拉力：$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/14.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/15.png\">$=40\\,\\mathrm{N}$；<br>又∵$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/16.png\">（$G_{B}+G_{D}+G_{\\text{轮}}-F_{\\text{浮}}$），<br>∴D受浮力$F_{\\text{浮}}=G_{B}+G_{D}+G_{\\text{动}}-3\\,\\mathrm{F}_{2}=200\\,\\mathrm{N}+40\\,\\mathrm{N}-3\\times 40\\,\\mathrm{N}=120\\,\\mathrm{N}$，<br>又∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{D}$，<br>∴$V_{D}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/17.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/18.png\">$=0.012\\,\\mathrm{m^{3}}$，<br>∴$V_{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/19.png\">$V_{D}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/20.png\">$\\times 0.012\\,\\mathrm{m^{3}}=0.004\\,\\mathrm{m^{3}}$，<br>∵$G=mg=\\rho vg$，<br>∴$\\rho _{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/21.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/22.png\">$=5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（4）定滑轮对杠杆右端的最大拉力：<br>$F_{max}=4\\,\\mathrm{F}_{1}+G_{\\text{定}}=4\\times 80\\,\\mathrm{N}+10\\,\\mathrm{N}=330\\,\\mathrm{N}$，<br>由杠杆平衡条件得：<br>$F_{max}\\times OF=F_{E1}\\times OE$，<br>∴$F_{E1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/23.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/24.png\">$=495\\,\\mathrm{N}$，<br>定滑轮对杠杆右端的最小拉力：<br>$F_{min}=4\\,\\mathrm{F}_{2}+G_{\\text{定}}=4\\times 40\\,\\mathrm{N}+10\\,\\mathrm{N}=170\\,\\mathrm{N}$，<br>由杠杆平衡条件得：<br>$F_{min}\\times OF=F_{E2}\\times OE$，<br>∴$F_{E2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/25.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/26.png\">$=255\\,\\mathrm{N}$，<br>配重A对地面的压强的最大变化量：$\\Delta p=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/27.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/28.png\">$=6000\\,\\mathrm{Pa}$．<br>答：（1）圆柱体B的重力为$200\\,\\mathrm{N}$；<br>（2）密闭容器D离开水面时，滑轮组提升重物B的机械效率为83%；<br>（3）圆柱体B的密度为$5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（4）在提升全过程中配重A对地面的压强的最大变化量为$6000\\,\\mathrm{Pa}$．<br><em>点评：</em>本题为力学综合题，分析时要求灵活选用公式，仔细分析题图明白题意、从图象得出相关信息是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，正方体A边长$0.2\\,\\mathrm{m}$，作为配重使用，杠杆OE：$OF=2$：3，某同学用这个装置和一个密闭容器D提取水中的圆柱体B，圆柱体B的体积是密闭容器D的[图]；旁边浮体C的体积是$0.1\\,\\mathrm{m^{3}}$，该同学站在浮体C上，总体积的[图]浸入水中；该同学用力拉动滑轮组绕绳自由端，手拉绳的功率P和密闭容器D匀速被提升的距离关系如图乙所示；密闭容器D上升速度$0.05\\,\\mathrm{m/s}$保持不变，密闭容器D被提出水后，圆柱体B从密闭容器D中取出放在浮体C的上面，同时手松开绳子时，浮体C露出水面的体积减少总体积的[图]；在提升全过程中，配重A始终没有离开地面．两个定滑轮总重$10\\,\\mathrm{N}$．（绳的重力，滑轮与轴的摩擦及水的阻力不计．$g=10\\,\\mathrm{N/kg}$），求：\n（1）圆柱体B的重力；\n（2）密闭容器D离开水面时，滑轮组提升重物B的机械效率；（百分号前面保留整数）；\n（3）圆柱体B的密度；\n（4）在提升全过程中配重A对地面的压强的最大变化量．\n[图]",
+  "answerText": "分析：（1）由图象可知D完全露出水面时$\\mathrm{F_{1}}$的功率，知道D上升的速度，求出拉力端移动的速度，利用$P=Fv$求拉力大小；\n把B放在C上，且放开手后，知道浮体C露出水面的体积减少总体积的[图]，可得$G_{B}+F_{1}=\\rho _{\\text{水}}\\,\\mathrm{g}$[图]$V_{C}$，据此求圆柱体B的重力；\n（2）对圆柱体做的功为有用功利用$W=Gh$计算，拉力做的功为总功利用$W=Fs$计算，再利用效率公式求此装置的机械效率；\n（3）绳的重力，滑轮与轴的摩擦及水的阻力不计，利用F=[图]（$G_{B}+G_{D}+G_{\\text{轮}}$）求容器D和动滑轮总重，\n由图可知，D未出水面时的功率，利用$P=Fv$求此时拉力，再根据F=[图]（$G_{B}+G_{D}+G_{\\text{轮}}-F_{\\text{浮}}$）求此时容器D受浮力大小，\n再根据阿基米德原理求容器D的体积，根据圆柱体B的体积是密闭容器D的[图]求圆柱体B的体积；利用$G=mg=\\rho vg$求圆柱体B的密度；\n（4）有4股绳子提定滑轮，定滑轮对杠杆右端的最大拉力$F_{max}=4\\,\\mathrm{F}_{1}+G_{\\text{定}}$，由杠杆平衡条件$F_{max}\\times OF=F_{E1}\\times OE$求出杠杆左边的最大拉力；定滑轮对杠杆右端的最小拉力$F_{min}=4\\,\\mathrm{F}_{2}+G_{\\text{定}}$，由杠杆平衡条件求出杠杆左边的最小拉力；求出杠杆左边受到的拉力变化量，利用压强公式求配重A对地面的压强的最大变化量．\n解答：解：（1）由图象可知D完全露出水面时$\\mathrm{F_{1}}$的功率$P_{1}=12\\,\\mathrm{W}$，\n∵$P_{1}=F_{1}v$\n∴$F_{1}=$[图]$=$[图]$=80\\,\\mathrm{N}$，\nB放在C上，且放开手后，$G_{B}+F_{1}=\\rho _{\\text{水}}\\,\\mathrm{g}$[图]$V_{C}$，\n∴$G_{B}=\\rho _{\\text{水}}\\,\\mathrm{g}$[图]$V_{C}-F_{1}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$[图]$\\times 0.1\\,\\mathrm{m^{3}}-80\\,\\mathrm{N}=200\\,\\mathrm{N}$；\n（2）$\\eta =$[图]$=$[图]$=$[图]$\\approx 83\\%$；\n（3）∵$F_{1}=$[图]（$G_{B}+G_{D}+G_{\\text{轮}}$），\n∴$G_{D}+G_{\\text{动}}=3\\,\\mathrm{F}_{1}-G_{B}=3\\times 80\\,\\mathrm{N}-200\\,\\mathrm{N}=40\\,\\mathrm{N}$；\nD未出水面时的功率为$P_{2}=6\\,\\mathrm{W}$，拉力：$F_{2}=$[图]$=$[图]$=40\\,\\mathrm{N}$；\n又∵$F_{1}=$[图]（$G_{B}+G_{D}+G_{\\text{轮}}-F_{\\text{浮}}$），\n∴D受浮力$F_{\\text{浮}}=G_{B}+G_{D}+G_{\\text{动}}-3\\,\\mathrm{F}_{2}=200\\,\\mathrm{N}+40\\,\\mathrm{N}-3\\times 40\\,\\mathrm{N}=120\\,\\mathrm{N}$，\n又∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{D}$，\n∴$V_{D}=$[图]$=$[图]$=0.012\\,\\mathrm{m^{3}}$，\n∴$V_{B}=$[图]$V_{D}=$[图]$\\times 0.012\\,\\mathrm{m^{3}}=0.004\\,\\mathrm{m^{3}}$，\n∵$G=mg=\\rho vg$，\n∴$\\rho _{B}=$[图]$=$[图]$=5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（4）定滑轮对杠杆右端的最大拉力：\n$F_{max}=4\\,\\mathrm{F}_{1}+G_{\\text{定}}=4\\times 80\\,\\mathrm{N}+10\\,\\mathrm{N}=330\\,\\mathrm{N}$，\n由杠杆平衡条件得：\n$F_{max}\\times OF=F_{E1}\\times OE$，\n∴$F_{E1}=$[图]$=$[图]$=495\\,\\mathrm{N}$，\n定滑轮对杠杆右端的最小拉力：\n$F_{min}=4\\,\\mathrm{F}_{2}+G_{\\text{定}}=4\\times 40\\,\\mathrm{N}+10\\,\\mathrm{N}=170\\,\\mathrm{N}$，\n由杠杆平衡条件得：\n$F_{min}\\times OF=F_{E2}\\times OE$，\n∴$F_{E2}=$[图]$=$[图]$=255\\,\\mathrm{N}$，\n配重A对地面的压强的最大变化量：$\\Delta p=$[图]$=$[图]$=6000\\,\\mathrm{Pa}$．\n答：（1）圆柱体B的重力为$200\\,\\mathrm{N}$；\n（2）密闭容器D离开水面时，滑轮组提升重物B的机械效率为83%；\n（3）圆柱体B的密度为$5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（4）在提升全过程中配重A对地面的压强的最大变化量为$6000\\,\\mathrm{Pa}$．\n点评：本题为力学综合题，分析时要求灵活选用公式，仔细分析题图明白题意、从图象得出相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/0.png",
+      "local": "images/eb/eb6a27d85ece4ac903d1f09788895cf52499014d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/1.png",
+      "local": "images/ed/ed35e6488144f57336bfd1e4f9da8d8fcd5d7a39.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/2.png",
+      "local": "images/89/8986c398e8d22d9ae73b7600d4b20da86ac701ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_ST/images3.png",
+      "local": "images/e4/e42eeec43dced0e1119fb61624ebc0b2022d3392.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/0.png",
+      "local": "images/f9/f97e97a6871d6832449cccd67bd6c1faad69abf1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/1.png",
+      "local": "images/d7/d758fb7eaaa460b0d8c63b92f0d14c44f60371bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/2.png",
+      "local": "images/db/dbe17445cf2cec6b76870f5de166d4c7a3da6b9d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/3.png",
+      "local": "images/76/7601809dd69ae47f1ccd4de5e7cf74eb42bf6db8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/4.png",
+      "local": "images/7a/7a0955779ed9c5946871c54e8cbfd3d563fc6e7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/5.png",
+      "local": "images/74/74101254b5bf1429d0a061ff5bf077da39e16cec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/6.png",
+      "local": "images/cb/cb9b196252cebbae4b8269ad6b4432fa300982b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/7.png",
+      "local": "images/40/40ef58785985747a97eaeefc87a23337fa9edfd2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/8.png",
+      "local": "images/41/4146265346ca740812b8199dd84a8f1e73f6fa62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/9.png",
+      "local": "images/aa/aabb273838db64cc3ccaf891c95fe25c7f8a0e0d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/10.png",
+      "local": "images/9d/9d66e116fbc30ce54389ce85a43e033a091cc49b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/11.png",
+      "local": "images/16/165386ae3c987633a2a5dd68eac1ec7bac2c259f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/12.png",
+      "local": "images/cd/cd01b8a2852b57c40b101181068c22fde02928b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/13.png",
+      "local": "images/f6/f65a84668039e8e6672de9ecaa2e600cfba03d71.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/14.png",
+      "local": "images/a1/a1cc4f9a025f16dcf47a9edbba8132af8a921978.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/15.png",
+      "local": "images/ce/ce92277c7a543dcdeb602a08a3a2bad1301a0a52.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/16.png",
+      "local": "images/45/457564aff4f03b307d51833430e99be728b5d2b0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/17.png",
+      "local": "images/be/be9dc8c8ca3202688cf91a64302e3c7c6f9f5a19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/18.png",
+      "local": "images/e5/e59332f2cfb205227c03870ae0814cb77ba87390.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/19.png",
+      "local": "images/bf/bf378b6755e8b258fa6357a76e8aafbbb28d5c5f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/20.png",
+      "local": "images/a3/a30a52ba8f53106f8ee022c89a47074fefd1636d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/21.png",
+      "local": "images/77/77f03311413c78aa3857073e6b860501863eda51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/22.png",
+      "local": "images/b1/b134d0761c34845cee1cb70a22dbb946cd1e97d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/23.png",
+      "local": "images/fb/fbc60c690e2096f10abc19c2bfcc5bb74c3e801b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/24.png",
+      "local": "images/1f/1f2911f384390e329045c903d1de1f58c68e5941.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/25.png",
+      "local": "images/31/312167f837039c350b2554da914491b37168d8af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/26.png",
+      "local": "images/3c/3c29b673210a86f3bb451a85f9a4b1707558cede.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/27.png",
+      "local": "images/8f/8f8e646ae1900b350d15cbd2dba11c57fb1b724b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409144787198824/SYS201310240914478719882038_DA/28.png",
+      "local": "images/6e/6e5ef5ab34364a086321b119faff9343dbc284c2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 71,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1c8ff4d7ad5131afe5164c7e6aac5318",
+  "textHash": "515efa16ab07710f3eb6",
+  "crawledAt": "2026-12-12T09:11:55.428Z"
+}

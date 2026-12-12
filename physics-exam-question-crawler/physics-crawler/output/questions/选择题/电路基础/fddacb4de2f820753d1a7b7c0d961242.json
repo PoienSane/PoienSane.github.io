@@ -1,0 +1,33 @@
+{
+  "id": "fddacb4de2f820753d1a7b7c0d961242",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "19．如图甲所示是小灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的电流随电压变化的图象．将它们按图乙所示接入电路中，闭合开关S，小灯泡$\\mathrm{L_{1}}$的实际电压为$2\\,\\mathrm{V}$，下面的说法中正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/210/b4feb22b.png\"><table><tbody><tr><td></td><td>A．</td><td>电流表的示数为$0.5\\,\\mathrm{A}$</td><td></td><td>B．</td><td>灯泡$\\mathrm{L_{1}}$比$\\mathrm{L_{2}}$亮</td></tr><tr><td></td><td>C．</td><td>电源电压为$3.5\\,\\mathrm{V}$</td><td></td><td>D．</td><td>电压为$1\\,\\mathrm{V}$时，灯泡$\\mathrm{L_{1}}$的功率为$0.25\\,\\mathrm{W}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据$P=UI$结合图象读出小灯泡$\\mathrm{L_{1}}$的实际功率为$1\\,\\mathrm{W}$时$\\mathrm{L_{1}}$两端的电压和通过的电流，根据并联电路的电压特点得出电源的电压和$\\mathrm{L_{2}}$两端的电压，从图象中读出通过$\\mathrm{L_{2}}$的电流，根据$P=UI$求出$\\mathrm{L_{2}}$的实际功率，进一步根据灯泡的亮暗取决于实际功率的大小判断亮暗的变化，根据并联电路的电流特点求出干路电流表的示数；<br>（2）根据图象读出电压为$1\\,\\mathrm{V}$时，通过灯泡$\\mathrm{L_{1}}$的电流，进一步得出其功率．</p><p><b>解答</b> 解：（1）由图象可知，当$\\mathrm{L_{1}}$两端的电压$U_{1}=2\\,\\mathrm{V}$，通过的电流$I_{1}=0.5\\,\\mathrm{A}$时，$\\mathrm{L_{1}}$的实际功率为$1\\,\\mathrm{W}$，<br>因并联电路中各支路两端的电压相等，<br>所以，电源的电压：<br>$U=U_{2}=U_{1}=2\\,\\mathrm{V}$，故C错误；<br>（2）由图象可知，通过$\\mathrm{L_{2}}$的电流$I_{2}=0.3\\,\\mathrm{A}$，<br>$\\mathrm{L_{2}}$的实际功率：<br>$P_{2}=U_{2}I_{2}=2\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.6\\,\\mathrm{W}$＜$1\\,\\mathrm{W}$，<br>（3）由灯泡的亮暗取决于实际功率的大小可知，灯泡$\\mathrm{L_{1}}$比$\\mathrm{L_{2}}$亮，故B正确；<br>因并联电路中干路电流等于各支路电流之和，<br>所以，干路电流表的示数：<br>$I=I_{1}+I_{2}=0.5\\,\\mathrm{A}+0.3\\,\\mathrm{A}=0.8\\,\\mathrm{A}$，故A错误；<br>（4）由图象可知电压为$1\\,\\mathrm{V}$时，通过灯泡$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$′$=0.3\\,\\mathrm{A}$，<br>则功率$\\mathrm{P_{1}}$′$=U_{1}$′$\\mathrm{I_{1}}$′$=1\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.3\\,\\mathrm{W}$，故D错误．<br>故选B．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据图象得出电压表和对应的电流．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "19．如图甲所示是小灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的电流随电压变化的图象．将它们按图乙所示接入电路中，闭合开关S，小灯泡$\\mathrm{L_{1}}$的实际电压为$2\\,\\mathrm{V}$，下面的说法中正确的是（ ）\n[图] | A． | 电流表的示数为$0.5\\,\\mathrm{A}$ | | B． | 灯泡$\\mathrm{L_{1}}$比$\\mathrm{L_{2}}$亮 | \n | C． | 电源电压为$3.5\\,\\mathrm{V}$ | | D． | 电压为$1\\,\\mathrm{V}$时，灯泡$\\mathrm{L_{1}}$的功率为$0.25\\,\\mathrm{W}$ |",
+  "answerText": "分析 （1）根据$P=UI$结合图象读出小灯泡$\\mathrm{L_{1}}$的实际功率为$1\\,\\mathrm{W}$时$\\mathrm{L_{1}}$两端的电压和通过的电流，根据并联电路的电压特点得出电源的电压和$\\mathrm{L_{2}}$两端的电压，从图象中读出通过$\\mathrm{L_{2}}$的电流，根据$P=UI$求出$\\mathrm{L_{2}}$的实际功率，进一步根据灯泡的亮暗取决于实际功率的大小判断亮暗的变化，根据并联电路的电流特点求出干路电流表的示数；\n（2）根据图象读出电压为$1\\,\\mathrm{V}$时，通过灯泡$\\mathrm{L_{1}}$的电流，进一步得出其功率．\n解答 解：（1）由图象可知，当$\\mathrm{L_{1}}$两端的电压$U_{1}=2\\,\\mathrm{V}$，通过的电流$I_{1}=0.5\\,\\mathrm{A}$时，$\\mathrm{L_{1}}$的实际功率为$1\\,\\mathrm{W}$，\n因并联电路中各支路两端的电压相等，\n所以，电源的电压：\n$U=U_{2}=U_{1}=2\\,\\mathrm{V}$，故C错误；\n（2）由图象可知，通过$\\mathrm{L_{2}}$的电流$I_{2}=0.3\\,\\mathrm{A}$，\n$\\mathrm{L_{2}}$的实际功率：\n$P_{2}=U_{2}I_{2}=2\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.6\\,\\mathrm{W}$＜$1\\,\\mathrm{W}$，\n（3）由灯泡的亮暗取决于实际功率的大小可知，灯泡$\\mathrm{L_{1}}$比$\\mathrm{L_{2}}$亮，故B正确；\n因并联电路中干路电流等于各支路电流之和，\n所以，干路电流表的示数：\n$I=I_{1}+I_{2}=0.5\\,\\mathrm{A}+0.3\\,\\mathrm{A}=0.8\\,\\mathrm{A}$，故A错误；\n（4）由图象可知电压为$1\\,\\mathrm{V}$时，通过灯泡$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$′$=0.3\\,\\mathrm{A}$，\n则功率$\\mathrm{P_{1}}$′$=U_{1}$′$\\mathrm{I_{1}}$′$=1\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.3\\,\\mathrm{W}$，故D错误．\n故选B．\n点评 本题考查了并联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据图象得出电压表和对应的电流．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/210/b4feb22b.png",
+      "local": "images/28/28ecd27d0cc2f9150f8c14dfb07b6120fa527336.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fddacb4de2f820753d1a7b7c0d961242",
+  "textHash": "c1701c1b975cb36d5969",
+  "crawledAt": "2026-12-12T09:12:16.044Z"
+}

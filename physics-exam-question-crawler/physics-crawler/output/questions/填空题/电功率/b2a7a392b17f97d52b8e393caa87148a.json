@@ -1,0 +1,37 @@
+{
+  "id": "b2a7a392b17f97d52b8e393caa87148a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年天津市河东区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在用电高峰时，某同学家的电压比$220\\,\\mathrm{V}$降低了10%，此时正在工作的“$220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”白炽灯的实际功率是<u> </u>W．若用“$220\\,\\mathrm{V}$ $20\\,\\mathrm{W}$”的节能灯代替“$220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”的白炽灯，每天正常工作$5\\,\\mathrm{h}$可节约电能<u> </u>J．",
+  "options": [],
+  "answer": "<em>分析：</em>首先计算出电压降低10%后，变为多少．此过程中要用到一个暗含的条件，就是白炽灯的电阻不变．从而根据实际电压计算出实际电功率．计算出白炽灯和节能灯用的电，便可求出节约多少电能．<br><em>解答：</em>解：电压为：$U_{\\text{实}}=220\\,\\mathrm{V}\\times$（1-10%）$=198\\,\\mathrm{V}$<br>小灯泡的电阻为：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885902516/SYS201310241430338859025020_DA/0.png\"><br>所以小灯泡的实际功率为：$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885902516/SYS201310241430338859025020_DA/1.png\"><br>节能灯比白炽灯一天节约：$\\Delta W=P_{1}\\,\\mathrm{t}-P_{2}\\,\\mathrm{t}=100\\,\\mathrm{W}\\times 5\\times 3600\\,\\mathrm{s}-20\\,\\mathrm{W}\\times 5\\times 3600\\,\\mathrm{s}=1.44\\times 10^{6}\\,\\mathrm{J}$<br>故答案为：81；$1.44\\times 10^{6}$．<br><em>点评：</em>此题主要考查了实际功率、电功的计算．并且考查了利用功率求电阻的计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在用电高峰时，某同学家的电压比$220\\,\\mathrm{V}$降低了10%，此时正在工作的“$220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”白炽灯的实际功率是 W．若用“$220\\,\\mathrm{V}$ $20\\,\\mathrm{W}$”的节能灯代替“$220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”的白炽灯，每天正常工作$5\\,\\mathrm{h}$可节约电能 J．",
+  "answerText": "分析：首先计算出电压降低10%后，变为多少．此过程中要用到一个暗含的条件，就是白炽灯的电阻不变．从而根据实际电压计算出实际电功率．计算出白炽灯和节能灯用的电，便可求出节约多少电能．\n解答：解：电压为：$U_{\\text{实}}=220\\,\\mathrm{V}\\times$（1-10%）$=198\\,\\mathrm{V}$\n小灯泡的电阻为：R=[图]\n所以小灯泡的实际功率为：$P_{\\text{实}}=$[图]\n节能灯比白炽灯一天节约：$\\Delta W=P_{1}\\,\\mathrm{t}-P_{2}\\,\\mathrm{t}=100\\,\\mathrm{W}\\times 5\\times 3600\\,\\mathrm{s}-20\\,\\mathrm{W}\\times 5\\times 3600\\,\\mathrm{s}=1.44\\times 10^{6}\\,\\mathrm{J}$\n故答案为：81；$1.44\\times 10^{6}$．\n点评：此题主要考查了实际功率、电功的计算．并且考查了利用功率求电阻的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885902516/SYS201310241430338859025020_DA/0.png",
+      "local": "images/52/52cb09df3f6ecb005a34c06e3385c38b50930bc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143033885902516/SYS201310241430338859025020_DA/1.png",
+      "local": "images/bf/bfe6a723d414e9f5ab3c30a913159f466cc27587.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b2a7a392b17f97d52b8e393caa87148a",
+  "textHash": "0d703177858a42122b72",
+  "crawledAt": "2026-12-11T13:46:14.065Z"
+}

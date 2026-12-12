@@ -1,0 +1,37 @@
+{
+  "id": "54014bfb3e2743fbbf6c416c4c0167f1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>S195型柴油机的部分技术规格如表所示：<br><table><tbody><tr><td>汽缸数</td><td>汽缸直径</td><td>额定功率</td><td>转速</td><td>燃油消耗率</td><td>冷却方式</td></tr><tr><td>1</td><td>$95\\,\\mathrm{mm}$</td><td>$8.8\\,\\mathrm{kW}$</td><td>$2000R/min$</td><td>$0.27\\,\\mathrm{kg}/$（kW?h）</td><td>蒸发水冷</td></tr></tbody></table>其中，“额定功率”是指柴油机正常工作时对外所做机械功的功率；“燃油消耗率”是指柴油机正常工作时，每输出$1\\,\\mathrm{kW}$?h的能量柴油机所消耗柴油的千克数．已知柴油的热值为$3.3\\times 10^{7}\\,\\mathrm{J/kg}$，水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）．<br>（1）若柴油机的水箱中贮有$10\\,\\mathrm{kg}$冷却水，当水的温度由$20^\\circ\\mathrm{C}$上升到$40^\\circ\\mathrm{C}$时，这些水所吸收的热量是多少焦？<br>（2）已知柴油机的效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/186264.png\">100%（式中W为柴油机在某段时间内对外所做的功，Q为它在这段时间内所消耗的柴油完全燃烧所产生的热量），则该柴油机正常工作时的效率约为多少？<br>（3）柴油机工作时，柴油燃烧所产生的内能，部分用于推动活塞做功，还有相当一部分热能损失，你知道有哪些形式的损耗吗？</p>",
+  "options": [],
+  "answer": "<em></em>解：<br>（1）水的质量$m_{\\text{水}}=10\\,\\mathrm{kg}$，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$t_{0}=20^\\circ\\mathrm{C}$，$t=40^\\circ\\mathrm{C}$<br>则水所吸收的热量为：<br>$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 10\\,\\mathrm{kg}\\times$（$40^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 10^{5}\\,\\mathrm{J}$．<br>（2）燃油消耗率为$0.27\\,\\mathrm{kg/kW}$?h，说明$W=1\\,\\mathrm{kW}$?$h=1\\times 10^{3}\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=3.6\\times 10^{6}\\,\\mathrm{J}$的时候，消耗柴油为$m_{\\text{油}}=0.27\\,\\mathrm{kg}$，则：<br>$Q_{\\text{放}}=m_{\\text{油}}q_{\\text{油}}=0.27\\,\\mathrm{kg}\\times 3.3\\times 10^{7}\\,\\mathrm{J/kg}=8.91\\times 10^{6}\\,\\mathrm{J}$<br>故该柴油机正常工作时的效率为：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/186264.png\">$100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/198979.png\">$\\approx 40.4\\%$．<br>（3）柴油机工作时，柴油燃烧所产生的内能，部分用于推动活塞做功，还有相当一部分热能损失，比如：散热损耗、机械损耗、废气损耗等．<br>答：（1）水所吸收的热量是$8.4\\times 10^{5}\\,\\mathrm{J}$．<br>（2）该柴油机正常工作时的效率约为40.4%．<br>（3）能量损耗形式有：散热损耗、机械损耗、废气损耗等．<br>分析：（1）求水吸收的热量，根据已知条件，可以直接用公式$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）求．<br>（2）要求该柴油机正常工作时的效率，可从燃油消耗率切入，假设输出$1\\,\\mathrm{kW}$?h的能量，则消耗可计算对应的消耗的柴油完全燃烧放出的热量，从而代入$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/186264.png\">100%进行求解．<br>（3）热损失的举例，关键是根据所学过的物理知识，结合实际情景去分析、思考．<br>点评：本题涉及到了热量的计算以及热机的效率，不论什么样的计算，基本公式的应用是基础，一定要熟练运用，同时，要特别注意第（2）题以假设为切入点的思考方法，这对同学们以后的学习和解题会有很大的用处．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "S195型柴油机的部分技术规格如表所示：\n汽缸数 | 汽缸直径 | 额定功率 | 转速 | 燃油消耗率 | 冷却方式 | \n1 | $95\\,\\mathrm{mm}$ | $8.8\\,\\mathrm{kW}$ | $2000R/min$ | $0.27\\,\\mathrm{kg}/$（kW?h） | 蒸发水冷 | \n其中，“额定功率”是指柴油机正常工作时对外所做机械功的功率；“燃油消耗率”是指柴油机正常工作时，每输出$1\\,\\mathrm{kW}$?h的能量柴油机所消耗柴油的千克数．已知柴油的热值为$3.3\\times 10^{7}\\,\\mathrm{J/kg}$，水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）．\n（1）若柴油机的水箱中贮有$10\\,\\mathrm{kg}$冷却水，当水的温度由$20^\\circ\\mathrm{C}$上升到$40^\\circ\\mathrm{C}$时，这些水所吸收的热量是多少焦？\n（2）已知柴油机的效率$\\eta =$[图]100%（式中W为柴油机在某段时间内对外所做的功，Q为它在这段时间内所消耗的柴油完全燃烧所产生的热量），则该柴油机正常工作时的效率约为多少？\n（3）柴油机工作时，柴油燃烧所产生的内能，部分用于推动活塞做功，还有相当一部分热能损失，你知道有哪些形式的损耗吗？",
+  "answerText": "解：\n（1）水的质量$m_{\\text{水}}=10\\,\\mathrm{kg}$，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$t_{0}=20^\\circ\\mathrm{C}$，$t=40^\\circ\\mathrm{C}$\n则水所吸收的热量为：\n$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 10\\,\\mathrm{kg}\\times$（$40^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 10^{5}\\,\\mathrm{J}$．\n（2）燃油消耗率为$0.27\\,\\mathrm{kg/kW}$?h，说明$W=1\\,\\mathrm{kW}$?$h=1\\times 10^{3}\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=3.6\\times 10^{6}\\,\\mathrm{J}$的时候，消耗柴油为$m_{\\text{油}}=0.27\\,\\mathrm{kg}$，则：\n$Q_{\\text{放}}=m_{\\text{油}}q_{\\text{油}}=0.27\\,\\mathrm{kg}\\times 3.3\\times 10^{7}\\,\\mathrm{J/kg}=8.91\\times 10^{6}\\,\\mathrm{J}$\n故该柴油机正常工作时的效率为：\n$\\eta =$[图]$100\\%=$[图]$\\approx 40.4\\%$．\n（3）柴油机工作时，柴油燃烧所产生的内能，部分用于推动活塞做功，还有相当一部分热能损失，比如：散热损耗、机械损耗、废气损耗等．\n答：（1）水所吸收的热量是$8.4\\times 10^{5}\\,\\mathrm{J}$．\n（2）该柴油机正常工作时的效率约为40.4%．\n（3）能量损耗形式有：散热损耗、机械损耗、废气损耗等．\n分析：（1）求水吸收的热量，根据已知条件，可以直接用公式$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}$（$t-t_{0}$）求．\n（2）要求该柴油机正常工作时的效率，可从燃油消耗率切入，假设输出$1\\,\\mathrm{kW}$?h的能量，则消耗可计算对应的消耗的柴油完全燃烧放出的热量，从而代入$\\eta =$[图]100%进行求解．\n（3）热损失的举例，关键是根据所学过的物理知识，结合实际情景去分析、思考．\n点评：本题涉及到了热量的计算以及热机的效率，不论什么样的计算，基本公式的应用是基础，一定要熟练运用，同时，要特别注意第（2）题以假设为切入点的思考方法，这对同学们以后的学习和解题会有很大的用处．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/186264.png",
+      "local": "images/b4/b4f76ceb4024020b51825f300068e85d4b514ba2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/198979.png",
+      "local": "images/f5/f544300ccace8b95959785a9a5bf9330385ddc99.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_54014bfb3e2743fbbf6c416c4c0167f1",
+  "textHash": "8b405af87e9bfe15542e",
+  "crawledAt": "2026-12-12T10:02:52.464Z"
+}

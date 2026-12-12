@@ -1,0 +1,73 @@
+{
+  "id": "b541f9240fda24600f053ec831968645",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压为$l0\\,\\mathrm{V}$，且保持不变，已知滑动变阻器的最大阻值为$25\\,\\mathrm{\\Omega }$，定值电阻R0为$20\\,\\mathrm{\\Omega }$，小灯泡上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_ST/SYS201707191836458804344925_ST.001.png\" width=\"193\" height=\"168\"><br>（1）灯泡的电阻和正常工作时的电流各是多少？<br>（2）当S闭合，S1、S2都断开时，要使灯泡正常发光，滑动变阻器连入电路中的阻值为多大？<br>（3）当S、S1、S2都闭合时，调节滑动变阻器滑片到何处时，整个电路消耗的总功率最小？这个最小功率是多少？</p>",
+  "options": [],
+  "answer": "<br>（1）解：灯泡电阻R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.001.png\" width=\"27\" height=\"44\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.002.png\" width=\"45\" height=\"47\"> $=12\\,\\mathrm{\\Omega }$； </p><p>灯泡正常工作时的电流I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.003.png\" width=\"20\" height=\"41\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.004.png\" width=\"29\" height=\"41\"> $=0.5\\,\\mathrm{A}$；</p><p>答：灯泡的电阻是$12\\,\\mathrm{\\Omega }$，灯泡正常工作时的电流是$0.5\\,\\mathrm{A}$</p><p><br>（2）解：当S闭合，S1、S2都断开时，滑动变阻器与灯泡串联， </p><p>灯泡正常发光时，$UL=6\\,\\mathrm{V}$，滑动变阻器两端的电压$U_{\\text{滑}}=U$﹣$UL=10\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}=4\\,\\mathrm{V}$，</p><p>滑动变阻器接入电路的阻值$R_{\\text{滑}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.005.png\" width=\"29\" height=\"43\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.006.png\" width=\"37\" height=\"41\"> $=8\\,\\mathrm{\\Omega }$；</p><p>答：当S闭合，S1、S2都断开时，要使灯泡正常发光，滑动变阻器连入电路中的阻值为$8\\,\\mathrm{\\Omega }$</p><p><br>（3）解：当S、S1、S2都闭合时，定值电阻R0与滑动变阻器并联，灯泡被短路， </p><p>滑动变阻器接入电路的阻值最大，即滑片在最左端时，整个电路消耗的电功率最小，此时：</p><p>P最小$=P0+P_{\\text{滑}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.007.png\" width=\"27\" height=\"48\"> + <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.008.png\" width=\"28\" height=\"49\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.009.png\" width=\"52\" height=\"47\"> + <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.010.png\" width=\"52\" height=\"47\"> $=9\\,\\mathrm{W}$；</p><p>答：当S、S1、S2都闭合时，调节滑动变阻器滑片到最左端时，整个电路消耗的总功率最小；这个最小功率是$9\\,\\mathrm{W}$",
+  "analysis": "【解析】（1）由题意知，灯泡额定电压是$6\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$，由电功率的变形公式可以求出灯泡的电阻与灯泡正常工作时的电流．（2）由电路图知，当S闭合，S1、S2都断开时，滑动变阻器与灯泡串联，由串联电路特点求出灯泡正常发光时滑动变阻器两端的电压，然后由欧姆定律求出滑动变阻器接入电路的阻值．（3）由电路图知，当S、S1、S2都闭合时，定值电阻R0与滑动变阻器并联，灯泡被短路，由串联电路特点求出并联电路的最大阻值，然后由电功率公式求出电路的最小功率．<br>【考点精析】关于本题考查的欧姆定律及其应用和电功率的计算公式，需要了解欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）；计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R才能得出正确答案．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$l0\\,\\mathrm{V}$，且保持不变，已知滑动变阻器的最大阻值为$25\\,\\mathrm{\\Omega }$，定值电阻R0为$20\\,\\mathrm{\\Omega }$，小灯泡上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，求： [图]\n（1）灯泡的电阻和正常工作时的电流各是多少？\n（2）当S闭合，S1、S2都断开时，要使灯泡正常发光，滑动变阻器连入电路中的阻值为多大？\n（3）当S、S1、S2都闭合时，调节滑动变阻器滑片到何处时，整个电路消耗的总功率最小？这个最小功率是多少？",
+  "answerText": "（1）解：灯泡电阻R= [图] $=$ [图] $=12\\,\\mathrm{\\Omega }$； \n灯泡正常工作时的电流I= [图] $=$ [图] $=0.5\\,\\mathrm{A}$；\n答：灯泡的电阻是$12\\,\\mathrm{\\Omega }$，灯泡正常工作时的电流是$0.5\\,\\mathrm{A}$\n（2）解：当S闭合，S1、S2都断开时，滑动变阻器与灯泡串联， \n灯泡正常发光时，$UL=6\\,\\mathrm{V}$，滑动变阻器两端的电压$U_{\\text{滑}}=U$﹣$UL=10\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n滑动变阻器接入电路的阻值$R_{\\text{滑}}=$ [图] $=$ [图] $=8\\,\\mathrm{\\Omega }$；\n答：当S闭合，S1、S2都断开时，要使灯泡正常发光，滑动变阻器连入电路中的阻值为$8\\,\\mathrm{\\Omega }$\n（3）解：当S、S1、S2都闭合时，定值电阻R0与滑动变阻器并联，灯泡被短路， \n滑动变阻器接入电路的阻值最大，即滑片在最左端时，整个电路消耗的电功率最小，此时：\nP最小$=P0+P_{\\text{滑}}=$ [图] + [图] $=$ [图] + [图] $=9\\,\\mathrm{W}$；\n答：当S、S1、S2都闭合时，调节滑动变阻器滑片到最左端时，整个电路消耗的总功率最小；这个最小功率是$9\\,\\mathrm{W}$ 【解析】（1）由题意知，灯泡额定电压是$6\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$，由电功率的变形公式可以求出灯泡的电阻与灯泡正常工作时的电流．（2）由电路图知，当S闭合，S1、S2都断开时，滑动变阻器与灯泡串联，由串联电路特点求出灯泡正常发光时滑动变阻器两端的电压，然后由欧姆定律求出滑动变阻器接入电路的阻值．（3）由电路图知，当S、S1、S2都闭合时，定值电阻R0与滑动变阻器并联，灯泡被短路，由串联电路特点求出并联电路的最大阻值，然后由电功率公式求出电路的最小功率．\n【考点精析】关于本题考查的欧姆定律及其应用和电功率的计算公式，需要了解欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）；计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R才能得出正确答案．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_ST/SYS201707191836458804344925_ST.001.png",
+      "local": "images/1f/1fb2304eb951452ab368f8c7c931a4a6e148fac1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.001.png",
+      "local": "images/47/47bd361219b5bfab1c6e4be3c348765a6f514fea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.002.png",
+      "local": "images/3e/3ed908c3ab9a00c364e73448990aafe4d1410286.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.003.png",
+      "local": "images/2b/2b5c8fd7a1c9dc743563ca576661c5e94328eb10.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.004.png",
+      "local": "images/6c/6cd848418b7c893b84e3f2397d5a1040058d756d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.005.png",
+      "local": "images/d8/d8123e39ef126880caba8be9efebf881a0519359.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.006.png",
+      "local": "images/6e/6e7cd8393b4b8050c395f9d0bb491cc2b7b68482.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.007.png",
+      "local": "images/00/009a42339f69ba8cfa50d420f02dc9b4e6d5a656.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.008.png",
+      "local": "images/bf/bfc7bb69e4b741c8b92e714e157cd6f66de9f885.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.009.png",
+      "local": "images/ae/aefffc8572e2d8fd1e1beaa33cdee56165ac759d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/87bbcbc9/SYS201707191836458804344925_DA/SYS201707191836458804344925_DA.010.png",
+      "local": "images/90/90387ec3929710525c978c4b49c840fe7f97fbd8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b541f9240fda24600f053ec831968645",
+  "textHash": "6d1597ba56db62fbcdf6",
+  "crawledAt": "2026-12-12T08:40:11.486Z"
+}

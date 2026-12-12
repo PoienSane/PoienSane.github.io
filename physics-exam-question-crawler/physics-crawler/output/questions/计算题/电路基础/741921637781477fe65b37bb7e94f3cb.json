@@ -1,0 +1,33 @@
+{
+  "id": "741921637781477fe65b37bb7e94f3cb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/29/b3b8b738.png\">（2008?海淀区一模）如图所示为自制的握力计的原理示意图，将滑动变阻器$\\mathrm{R_{1}}$的金属滑片与三股弹簧相连，弹簧的另一端通过保护电阻$\\mathrm{R_{2}}$接在电源的负极．手握测力计，当力在0～$500\\,\\mathrm{N}$范围变化时，可使$\\mathrm{R_{1}}$接入电路的电阻值在5～$15\\,\\mathrm{\\Omega }$范围内变化．已知$R_{2}=5\\,\\mathrm{\\Omega }$，电源两端电压为$6\\,\\mathrm{V}$且恒定不变（弹簧电阻可以忽略）．那么当握力达到最大值时，电流表的示数为$0.30.3\\,\\mathrm{A}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流；当握力达到最大值时，滑动变阻器接入电路的电阻为$15\\,\\mathrm{\\Omega }$，根据串联电路的电阻关系求出电路的总电阻，根据欧姆定律求出电路中的电流，即为电流表的示数．</p><p><em>解答：</em>解：由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，<br>由题意可知，当握力达到最大值时，$R_{1}=15\\,\\mathrm{\\Omega }$，<br>电路中的总电阻为$R=R_{1}+R_{2}=15\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，<br>电路中的电流为I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$，即电流表的示数为$0.3\\,\\mathrm{A}$．<br>故答案为：0.3．</p><p><em>点评：</em>本题考查了串联电路特点和欧姆定律的简单计算，关键是理解握力与滑动变阻器接入电路的电阻之间的关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?海淀区一模）如图所示为自制的握力计的原理示意图，将滑动变阻器$\\mathrm{R_{1}}$的金属滑片与三股弹簧相连，弹簧的另一端通过保护电阻$\\mathrm{R_{2}}$接在电源的负极．手握测力计，当力在0～$500\\,\\mathrm{N}$范围变化时，可使$\\mathrm{R_{1}}$接入电路的电阻值在5～$15\\,\\mathrm{\\Omega }$范围内变化．已知$R_{2}=5\\,\\mathrm{\\Omega }$，电源两端电压为$6\\,\\mathrm{V}$且恒定不变（弹簧电阻可以忽略）．那么当握力达到最大值时，电流表的示数为$0.30.3\\,\\mathrm{A}$．",
+  "answerText": "分析：由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流；当握力达到最大值时，滑动变阻器接入电路的电阻为$15\\,\\mathrm{\\Omega }$，根据串联电路的电阻关系求出电路的总电阻，根据欧姆定律求出电路中的电流，即为电流表的示数．\n解答：解：由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，\n由题意可知，当握力达到最大值时，$R_{1}=15\\,\\mathrm{\\Omega }$，\n电路中的总电阻为$R=R_{1}+R_{2}=15\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，\n电路中的电流为I=U | \nR | \n$=$$6\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$，即电流表的示数为$0.3\\,\\mathrm{A}$．\n故答案为：0.3．\n点评：本题考查了串联电路特点和欧姆定律的简单计算，关键是理解握力与滑动变阻器接入电路的电阻之间的关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/29/b3b8b738.png",
+      "local": "images/d6/d6cbb9f690daaf39cb63665d86db6e1e1e898631.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_741921637781477fe65b37bb7e94f3cb",
+  "textHash": "c31bf9fefed2cd107616",
+  "crawledAt": "2026-12-12T09:29:13.383Z"
+}

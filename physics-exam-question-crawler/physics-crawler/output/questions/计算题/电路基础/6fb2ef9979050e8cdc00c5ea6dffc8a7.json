@@ -1,0 +1,53 @@
+{
+  "id": "6fb2ef9979050e8cdc00c5ea6dffc8a7",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5285eeb7b9920.png\">普通电熨斗工作时可以看成一根电热丝，通电加热即可使用．强强同学把电熨斗串联一只“220 V 40 W”的灯泡，用来调节电熨斗的温度，方便熨烫不同衣物，如图所示．电熨斗的额定电压和额定功率分别为220 V、100 W．<br>（1）用物理知识分析开关S的通断对电熨斗温度的影响；<br>（2）计算在开关通断两种状态下电熨斗所消耗的电功率．</p>",
+  "options": [],
+  "answer": "解：（1）开关闭合时为“高温”状态，断开时为“低温”状态，<br>（2）当开关闭合时，灯泡被短路，电熨斗得到是额定电压，故此时的功率是它的额定功率为$100\\,\\mathrm{W}$；<br>∵$P=UI=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\"><br>∴电熨斗的电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18768.png\">$=484\\,\\mathrm{\\Omega }$<br>灯泡的电阻$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177103.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176839.png\">$=1210\\,\\mathrm{\\Omega }$<br>此时电路中的电流$I=U\\div$（$R_{1}+R_{2}$）$=220\\,\\mathrm{V}\\div$（$484\\,\\mathrm{\\Omega }+1210\\,\\mathrm{\\Omega }$）$\\approx 0.13\\,\\mathrm{A}$<br>此时电熨斗的实际功率$P_{1}=I^{2}R_{1}=$（$0.13\\,\\mathrm{A}$）$^{2}\\times 484\\,\\mathrm{\\Omega }\\approx 8.16\\,\\mathrm{W}$．<br>分析：（1）当开关闭合时，灯泡被短路，电熨斗得到是额定电压，正常工作，当开关断开时，灯泡串联入电路，电流变小，电熨斗的实际功率小于额定功率，温度较低．<br>（2）根据电功率的公式分别计算出电熨斗和灯泡的电阻后，由串联电路的特点计算．<br>点评：本题考查了电路的状态和电功率的计算，熟练掌握电功率的公式及其变形公式是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]普通电熨斗工作时可以看成一根电热丝，通电加热即可使用．强强同学把电熨斗串联一只“220 V 40 W”的灯泡，用来调节电熨斗的温度，方便熨烫不同衣物，如图所示．电熨斗的额定电压和额定功率分别为220 V、100 W．\n（1）用物理知识分析开关S的通断对电熨斗温度的影响；\n（2）计算在开关通断两种状态下电熨斗所消耗的电功率．",
+  "answerText": "解：（1）开关闭合时为“高温”状态，断开时为“低温”状态，\n（2）当开关闭合时，灯泡被短路，电熨斗得到是额定电压，故此时的功率是它的额定功率为$100\\,\\mathrm{W}$；\n∵$P=UI=$[图]\n∴电熨斗的电阻$R_{1}=$[图]$=$[图]$=484\\,\\mathrm{\\Omega }$\n灯泡的电阻$R_{2}=$[图]$=$[图]$=1210\\,\\mathrm{\\Omega }$\n此时电路中的电流$I=U\\div$（$R_{1}+R_{2}$）$=220\\,\\mathrm{V}\\div$（$484\\,\\mathrm{\\Omega }+1210\\,\\mathrm{\\Omega }$）$\\approx 0.13\\,\\mathrm{A}$\n此时电熨斗的实际功率$P_{1}=I^{2}R_{1}=$（$0.13\\,\\mathrm{A}$）$^{2}\\times 484\\,\\mathrm{\\Omega }\\approx 8.16\\,\\mathrm{W}$．\n分析：（1）当开关闭合时，灯泡被短路，电熨斗得到是额定电压，正常工作，当开关断开时，灯泡串联入电路，电流变小，电熨斗的实际功率小于额定功率，温度较低．\n（2）根据电功率的公式分别计算出电熨斗和灯泡的电阻后，由串联电路的特点计算．\n点评：本题考查了电路的状态和电功率的计算，熟练掌握电功率的公式及其变形公式是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5285eeb7b9920.png",
+      "local": "images/f6/f68df333976cffdb0b689fcda2e2f6b583b75ff1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176769.png",
+      "local": "images/81/81e089a4cda8e97458fb140b7ecc9114a5881f16.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18768.png",
+      "local": "images/42/4289d5b7286930f3a0f08ff199dfaa6184fa13c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177103.png",
+      "local": "images/f2/f2019b971b0ecbaef30cd21ab1767f97c0c33682.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176839.png",
+      "local": "images/9c/9c069c7d4608e2c3a6990f7a62679fe200696fbb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6fb2ef9979050e8cdc00c5ea6dffc8a7",
+  "textHash": "38f5a09651d7e91bf004",
+  "crawledAt": "2026-12-12T09:25:58.172Z"
+}

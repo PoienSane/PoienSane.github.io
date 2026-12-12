@@ -1,0 +1,37 @@
+{
+  "id": "0496558f34cbe2ca2cb391daf3be8934",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a4ae1959a.png\">如图所示，一艘轮船正在长江上航行，假设船体和货物总重为7500吨，江水的密度为$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$<br>（1）求船体浸在水面下的体积；<br>（2）请运用有关公式分析说明：这艘轮船从长江驶入大海时，船体是上浮还是下沉一些？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）∵轮船是漂浮，<br>∴$F_{\\text{浮}}=G=mg=7.5\\times 10^{6}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7.5\\times 10^{7}\\,\\mathrm{N}$，<br>∴船体浸在水面下的体积：<br>$v_{\\text{浸}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513824.png\">$=7.5\\times 10^{3}\\,\\mathrm{m^{3}}$；<br><br>（2）由于轮船从长江驶入大海始终是漂浮，<br>$F_{\\text{浮}}=G_{\\text{船}}$，<br>又∵$F_{\\text{浮}}=\\rho _{\\text{液}}v_{\\text{排}}\\,\\mathrm{g}$，<br>∴$\\rho _{\\text{江水}}v_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{海水}}v_{\\text{排}}$′g<br>∵$\\rho _{\\text{江水}}$＜$\\rho _{\\text{海水}}$，<br>∴$v_{\\text{排}}$＞$v_{\\text{排}}$′，<br>船体会上浮一些．<br>答：（1）船体浸在水面下的体积为$7.5\\times 10^{3}\\,\\mathrm{m^{3}}$；<br>（2）这艘轮船从长江驶入大海时，船体会上浮一些．<br>分析：（1）知道船体和货物总重，利用漂浮条件求船受到的浮力，再利用阿基米德原理求排开（浸入）水的体积；<br>（2）根据阿基米德原理的公式，浮力不变，分析当液体密度增大时，排开液体的体积的变化，得出是上浮还是下沉．<br>点评：本题考查了学生对物体漂浮条件和阿基米德原理的掌握和运用，综合性强，有难度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，一艘轮船正在长江上航行，假设船体和货物总重为7500吨，江水的密度为$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$\n（1）求船体浸在水面下的体积；\n（2）请运用有关公式分析说明：这艘轮船从长江驶入大海时，船体是上浮还是下沉一些？",
+  "answerText": "解：（1）∵轮船是漂浮，\n∴$F_{\\text{浮}}=G=mg=7.5\\times 10^{6}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7.5\\times 10^{7}\\,\\mathrm{N}$，\n∴船体浸在水面下的体积：\n$v_{\\text{浸}}=$[图]$=7.5\\times 10^{3}\\,\\mathrm{m^{3}}$；\n（2）由于轮船从长江驶入大海始终是漂浮，\n$F_{\\text{浮}}=G_{\\text{船}}$，\n又∵$F_{\\text{浮}}=\\rho _{\\text{液}}v_{\\text{排}}\\,\\mathrm{g}$，\n∴$\\rho _{\\text{江水}}v_{\\text{排}}\\,\\mathrm{g}=\\rho _{\\text{海水}}v_{\\text{排}}$′g\n∵$\\rho _{\\text{江水}}$＜$\\rho _{\\text{海水}}$，\n∴$v_{\\text{排}}$＞$v_{\\text{排}}$′，\n船体会上浮一些．\n答：（1）船体浸在水面下的体积为$7.5\\times 10^{3}\\,\\mathrm{m^{3}}$；\n（2）这艘轮船从长江驶入大海时，船体会上浮一些．\n分析：（1）知道船体和货物总重，利用漂浮条件求船受到的浮力，再利用阿基米德原理求排开（浸入）水的体积；\n（2）根据阿基米德原理的公式，浮力不变，分析当液体密度增大时，排开液体的体积的变化，得出是上浮还是下沉．\n点评：本题考查了学生对物体漂浮条件和阿基米德原理的掌握和运用，综合性强，有难度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a4ae1959a.png",
+      "local": "images/5e/5eb9a0c57f545c214ed4303dca5db0b6c6e5d662.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513824.png",
+      "local": "images/ba/baae86baa6b2d90296e07f47450dc7f5f9c032cf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0496558f34cbe2ca2cb391daf3be8934",
+  "textHash": "e5badf0f47fe374a1b54",
+  "crawledAt": "2026-12-12T09:28:35.190Z"
+}

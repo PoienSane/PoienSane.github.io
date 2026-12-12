@@ -1,0 +1,45 @@
+{
+  "id": "000a8a62f364a18c2cc551424dfc0b55",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "透镜及其应用",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在做“探究凸透镜成像的规律”的实验中发现，物距等于$6\\,\\mathrm{cm}$时，能成正立的像；物距等于$9\\,\\mathrm{cm}$时，能成倒立的像．则下列判断一定正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "物距为$8\\,\\mathrm{cm}$时成放大的实像"
+    },
+    {
+      "label": "B",
+      "html": "物距为$12\\,\\mathrm{cm}$时成放大的实像"
+    },
+    {
+      "label": "C",
+      "html": "物距为$16\\,\\mathrm{cm}$时成缩小的实像"
+    },
+    {
+      "label": "D",
+      "html": "物距为$18\\,\\mathrm{cm}$时成等大的实像"
+    }
+  ],
+  "answer": "B",
+  "analysis": "根据题目条件，u＝$6\\,\\mathrm{cm}$时成正立的像，也就是成虚像；u＝$9\\,\\mathrm{cm}$时成倒立的像，成的是实像．可以判断$6\\,\\mathrm{cm}$＜ｆ＜$9\\,\\mathrm{cm}$．<br>题目中A是不正确的，因为焦距有可能大于$8\\,\\mathrm{cm}$，而u＝$8\\,\\mathrm{cm}$有可能成放大的虚像．题目中B是正确的．因为u＝$12\\,\\mathrm{cm}$时，满足ｆ＜u＜2ｆ条件，成放大的实像．题目中C是不正确的．因为u＝$16\\,\\mathrm{cm}$时，物距可能小于2倍的焦距，而成放大的实像．题目中D是不正确的，因为u＝$18\\,\\mathrm{cm}$时，u＞2ｆ，应该成缩小的实像",
+  "answerIsImage": false,
+  "stemText": "在做“探究凸透镜成像的规律”的实验中发现，物距等于$6\\,\\mathrm{cm}$时，能成正立的像；物距等于$9\\,\\mathrm{cm}$时，能成倒立的像．则下列判断一定正确的是",
+  "answerText": "B 根据题目条件，u＝$6\\,\\mathrm{cm}$时成正立的像，也就是成虚像；u＝$9\\,\\mathrm{cm}$时成倒立的像，成的是实像．可以判断$6\\,\\mathrm{cm}$＜ｆ＜$9\\,\\mathrm{cm}$．\n题目中A是不正确的，因为焦距有可能大于$8\\,\\mathrm{cm}$，而u＝$8\\,\\mathrm{cm}$有可能成放大的虚像．题目中B是正确的．因为u＝$12\\,\\mathrm{cm}$时，满足ｆ＜u＜2ｆ条件，成放大的实像．题目中C是不正确的．因为u＝$16\\,\\mathrm{cm}$时，物距可能小于2倍的焦距，而成放大的实像．题目中D是不正确的，因为u＝$18\\,\\mathrm{cm}$时，u＞2ｆ，应该成缩小的实像",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_000a8a62f364a18c2cc551424dfc0b55",
+  "textHash": "48037cbbc3aca7da7b3e",
+  "crawledAt": "2026-12-12T08:41:35.637Z"
+}

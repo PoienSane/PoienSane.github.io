@@ -1,0 +1,33 @@
+{
+  "id": "4df0bdf5336602b057fd96776ded9e7c",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "下表是某电炒锅的铭牌，根据表中的信息回答下列问题：若家庭电路中的电压只有$198\\,\\mathrm{V}$，电炒锅工作$1\\,\\mathrm{h}$消耗的电能是<!--BA--><!--EA-->Kw?h．若家庭电路中只有电炒锅在烧水且正常工作，电炒锅产生的热量有70%被水吸收后水的温度升高了$30^\\circ\\mathrm{C}$，且如图中电能表的转盘正好转了300转，该电炒锅中水的质量为<!--BA--><!--EA-->Kg（水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$））<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201105/12/4a4ba633.png\"> <table> <tbody> <tr> <td colspan=\"2\">BC-65B电炒锅</td></tr> <tr> <td>额定电压</td> <td>$220\\,\\mathrm{V}$</td></tr> <tr> <td>额定功率</td> <td>$1100\\,\\mathrm{W}$</td></tr> <tr> <td>工作频率</td> <td>$50\\,\\mathrm{Hz}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>根据铭牌的信息可以求得电炒锅的电阻，当电炒锅的工作电压变化了，电阻是不变的，则可以根据W=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>t求得电炒锅工作$1\\,\\mathrm{h}$所消耗的电能；根据电能表的参数和转数即可求得电炒锅烧水时所消耗的电能，又知电炒锅是电热器，故消耗的电能全部转化成了热量，再根据$Q=cm\\Delta t$即可求得电炒锅中水的质量．</p><p><em>解答：</em>解：该电炒锅的电阻为：R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$1100\\,\\mathrm{W}$</td></tr></tbody></table>$=44\\,\\mathrm{\\Omega }$；<br>则在$198\\,\\mathrm{V}$电压下所消耗的电能为：$W_{1}=$<table><tbody><tr><td>U12</td></tr><tr><td>R</td></tr></tbody></table>$t_{1}=$<table><tbody><tr><td>($198\\,\\mathrm{V})2$</td></tr><tr><td>$44\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$\\times 3600\\,\\mathrm{s}=3207600\\,\\mathrm{J}=0.891Kw$?h；<br>电能表的转盘转300转所消耗的电能：$W_{2}=$<table><tbody><tr><td>电能表实际转数</td></tr><tr><td>电能表的参数</td></tr></tbody></table>$=$<table><tbody><tr><td>300R</td></tr><tr><td>3000R/Kw?h</td></tr></tbody></table>$=0.1Kw$?$h=360000\\,\\mathrm{J}$；<br>又知电炒锅是电热器，故$Q=W_{2}$；<br>∴电炒锅产生的热量：$Q_{1}=360000\\,\\mathrm{J}$；<br>则被水吸收的热量：$Q_{2}=360000\\,\\mathrm{J}\\times 70\\%=252000\\,\\mathrm{J}$；<br>由比热容公式：$Q=cm\\Delta t$可得：<br>m=<table><tbody><tr><td>Q2</td></tr><tr><td>$c\\Delta t$</td></tr></tbody></table>$=$<table><tbody><tr><td>$252000\\,\\mathrm{J}$</td></tr><tr><td>$4.2\\times 103\\,\\mathrm{J}/(Kg\\cdot ^\\circ\\mathrm{C})\\times 30^\\circ\\mathrm{C}$</td></tr></tbody></table>$=2Kg$．<br>故答案为：0.891；2．</p><p><em>点评：</em>本题考查了电能表的参数的理解与电能的求法以及水比热容的应用；在计算消耗电能是要抓住电阻是导体本身的属性，不随电压的改变而改变．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "下表是某电炒锅的铭牌，根据表中的信息回答下列问题：若家庭电路中的电压只有$198\\,\\mathrm{V}$，电炒锅工作$1\\,\\mathrm{h}$消耗的电能是Kw?h．若家庭电路中只有电炒锅在烧水且正常工作，电炒锅产生的热量有70%被水吸收后水的温度升高了$30^\\circ\\mathrm{C}$，且如图中电能表的转盘正好转了300转，该电炒锅中水的质量为Kg（水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$））[图] BC-65B电炒锅 | \n 额定电压 | $220\\,\\mathrm{V}$ | \n 额定功率 | $1100\\,\\mathrm{W}$ | \n 工作频率 | $50\\,\\mathrm{Hz}$ |",
+  "answerText": "分析：根据铭牌的信息可以求得电炒锅的电阻，当电炒锅的工作电压变化了，电阻是不变的，则可以根据W=U2 | \nR | \nt求得电炒锅工作$1\\,\\mathrm{h}$所消耗的电能；根据电能表的参数和转数即可求得电炒锅烧水时所消耗的电能，又知电炒锅是电热器，故消耗的电能全部转化成了热量，再根据$Q=cm\\Delta t$即可求得电炒锅中水的质量．\n解答：解：该电炒锅的电阻为：R=U2 | \nP | \n$=$($220\\,\\mathrm{V})2$ | \n$1100\\,\\mathrm{W}$ | \n$=44\\,\\mathrm{\\Omega }$；\n则在$198\\,\\mathrm{V}$电压下所消耗的电能为：$W_{1}=$U12 | \nR | \n$t_{1}=$($198\\,\\mathrm{V})2$ | \n$44\\,\\mathrm{\\Omega }$ | \n$\\times 3600\\,\\mathrm{s}=3207600\\,\\mathrm{J}=0.891Kw$?h；\n电能表的转盘转300转所消耗的电能：$W_{2}=$电能表实际转数 | \n电能表的参数 | \n$=$300R | \n3000R/Kw?h | \n$=0.1Kw$?$h=360000\\,\\mathrm{J}$；\n又知电炒锅是电热器，故$Q=W_{2}$；\n∴电炒锅产生的热量：$Q_{1}=360000\\,\\mathrm{J}$；\n则被水吸收的热量：$Q_{2}=360000\\,\\mathrm{J}\\times 70\\%=252000\\,\\mathrm{J}$；\n由比热容公式：$Q=cm\\Delta t$可得：\nm=Q2 | \n$c\\Delta t$ | \n$=$$252000\\,\\mathrm{J}$ | \n$4.2\\times 103\\,\\mathrm{J}/(Kg\\cdot ^\\circ\\mathrm{C})\\times 30^\\circ\\mathrm{C}$ | \n$=2Kg$．\n故答案为：0.891；2．\n点评：本题考查了电能表的参数的理解与电能的求法以及水比热容的应用；在计算消耗电能是要抓住电阻是导体本身的属性，不随电压的改变而改变．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201105/12/4a4ba633.png",
+      "local": "images/db/db9389391ddaafbd62db63fbda52d7197f34cbbe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4df0bdf5336602b057fd96776ded9e7c",
+  "textHash": "addcb165b0f8b199be70",
+  "crawledAt": "2026-12-12T09:24:24.429Z"
+}

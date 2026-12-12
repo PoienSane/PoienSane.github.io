@@ -1,0 +1,65 @@
+{
+  "id": "d9e38edf20df43cf1366734b3256cfe6",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小冉在探究“浮力大小与哪些因素有关”的实验中，用到如下器材：分度值为$0.1\\,\\mathrm{N}$的弹簧测力计，底面积为$5\\,\\mathrm{cm}2$高度为$6\\,\\mathrm{cm}$的实心圆柱体铜块，相同的大烧杯若干，水，密度未知的某种液体，细线等． <br><img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_ST/SYS201702111819595042390150_ST.001.png\" width=\"224\" height=\"130\"><br>（1）小冉进行了如图所示的实验：A步骤所示弹簧测力计的示数为N；用弹簧测力计挂着铜块缓慢地浸入液体中不同深度，步骤分别如图B、C、D、E、F所示（液体均未溢出），并将其示数记录在表中： </p><table><tbody><tr><td><p>实验步骤</p></td><td><p>B</p></td><td><p>C</p></td><td><p>D</p></td><td><p>E</p></td><td><p>F</p></td></tr><tr><td><p>弹簧测力计示数/N</p></td><td><p>2.6</p></td><td><p>2.5</p></td><td><p>2.4</p></td><td><p>2.4</p></td><td><p>2.3</p></td></tr></tbody></table><p><br>（2）实验步骤B中铜块所受浮力为N，分析实验步骤A、B、C、D，可以说明浮力大小跟有关；分析实验步骤A、E、F，可以说明浮力大小跟有关．<br>（3）小冉用表格中的数据算出了某种液体的密度是$kg/m3$（结果保留一位小数），还算出了步骤B中铜块下表面受到水的压强是Pa．<br>（4）小冉在步骤B的基础上继续探究：保持铜块下表面所处的位置不变，把弹簧测力计的拉环固定在铁架台上，缓慢向烧杯内加水，发现弹簧测力计的示数逐渐（选填“增大”或“减小”）；当所加水使铜块刚好浸没时（水未溢出），烧杯底部受到水的压强增加了Pa．（已知在一定范围内，弹簧受到的拉力每减少$0.1\\,\\mathrm{N}$，弹簧的长度就缩短$0.1\\,\\mathrm{cm}$）</p>",
+  "options": [],
+  "answer": "<br>（1）2.7<br>（2）0.1；排开液体的体积；液体的密度<br>（3）$1.3\\times 103$；200<br>（4）减小；420",
+  "analysis": "【解析】解：（1）测力计的分度值为$0.1\\,\\mathrm{N}$，由指针位置可知，A步骤所示弹簧测力计的示数为$2.7\\,\\mathrm{N}$；（2）由表格数据可知，在实验步骤B中拉力为$2.6\\,\\mathrm{N}$，则步骤B中铜块所受浮力$F_{\\text{浮}}=G$﹣$F_{\\text{拉}}=2.7\\,\\mathrm{N}$﹣$2.6\\,\\mathrm{N}=0.1\\,\\mathrm{N}$， <br>由A、B、C、D所示实验可知物体排开液体的体积越大，物体受到的浮力越大，由此可知：浸在同种液体中的物体所受浮力大小跟物体排开液体的体积有关．<br>由A、E、F，实验可知，物体排开液体体积相同而液体密度不同，物体受到的浮力不同，这说明物体排开相同体积的液体时，所受浮力大小根液体密度有关．（3）$V=5\\,\\mathrm{cm}2\\times 6\\,\\mathrm{cm}=30\\,\\mathrm{cm}3=3\\times 10$﹣$5\\,\\mathrm{m}3$ ， 浸没时，$V_{\\text{排}}=V$，<br>在F图中，F浮′$=G$﹣F′拉$=2.7\\,\\mathrm{N}$﹣$2.3\\,\\mathrm{N}=0.4\\,\\mathrm{N}$，<br>由$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得：<br>$\\rho _{\\text{液}}=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.001.png\" width=\"27\" height=\"39\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.002.png\" width=\"128\" height=\"35\" class=\"math-img\"> $\\approx 1.3\\times 103\\,\\mathrm{kg/m}3$；<br>由浮力产生的原因可知，骤B中铜块下表面受到水的压力$F=F_{\\text{浮}}=0.1\\,\\mathrm{N}$．<br>下表面受到水的压强p= <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.003.png\" width=\"9\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.004.png\" width=\"67\" height=\"35\" class=\"math-img\"> $=200\\,\\mathrm{Pa}$，<br>由B、C、D中数据可知，F拉逐渐减小，根据$F_{\\text{浮}}=G$﹣F拉可知，浮力增大，即下表面受到水的压力增大，受力面积不变，由p= <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.003.png\" width=\"9\" height=\"32\" class=\"math-img\"> 可知，p逐渐增大，即铜块下表面受到水的压强随着深度的增加逐渐增大；（4）缓慢向烧杯内加水，排开水的体积增大，根据$F_{\\text{浮}}=G$﹣F拉可知，弹簧测力计的示数逐渐减小；<br>由$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得：V′排$=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.005.png\" width=\"27\" height=\"39\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.006.png\" width=\"152\" height=\"35\" class=\"math-img\"> $=1\\times 10$﹣$5\\,\\mathrm{m}3$ ， <br>此时铜块浸入水的深度：<br>$h1=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.007.png\" width=\"22\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.008.png\" width=\"67\" height=\"38\" class=\"math-img\"> $=0.02\\,\\mathrm{m}=2\\,\\mathrm{cm}$，<br>由此当所加水使铜块刚好浸没时（水未溢出），所加水的深度，$h=6\\,\\mathrm{cm}$﹣$2\\,\\mathrm{cm}=4\\,\\mathrm{cm}=0.04\\,\\mathrm{m}$，<br>烧杯底部受到水的压强增加了$p1=\\rho _{\\text{水}}gh1=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.04\\,\\mathrm{m}=400\\,\\mathrm{Pa}$，<br>但由于在一定范围内，弹簧受到的拉力每减少$0.1\\,\\mathrm{N}$，弹簧的长度就缩短$0.1\\,\\mathrm{cm}$，因此<br>当所加水使铜块刚好浸没时（水未溢出），此时拉力减小$0.2\\,\\mathrm{N}$，则弹簧的长度缩短$0.2\\,\\mathrm{cm}=0.002\\,\\mathrm{m}$，因此还应该倒入$0.002\\,\\mathrm{m}$高度的水，<br>故$p2=\\rho _{\\text{水}}gh2=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.002\\,\\mathrm{m}=20\\,\\mathrm{Pa}$，<br>因此烧杯底部受到水的压强增加值$\\Delta p=p1+p2=400\\,\\mathrm{Pa}+20\\,\\mathrm{Pa}=420\\,\\mathrm{Pa}$．<br>所以答案是：（1）2.7；（2）0.1；排开液体的体积；液体的密度；（3）$1.3\\times 103$；200；（4）减小；420．<br>【考点精析】解答此题的关键在于理解探究浮力大小的实验的相关知识，掌握浸在液体中的物体受到的浮力大小与物体浸在液体中的体积和液体的密度有关．</p>",
+  "answerIsImage": false,
+  "stemText": "小冉在探究“浮力大小与哪些因素有关”的实验中，用到如下器材：分度值为$0.1\\,\\mathrm{N}$的弹簧测力计，底面积为$5\\,\\mathrm{cm}2$高度为$6\\,\\mathrm{cm}$的实心圆柱体铜块，相同的大烧杯若干，水，密度未知的某种液体，细线等． \n[图]\n（1）小冉进行了如图所示的实验：A步骤所示弹簧测力计的示数为N；用弹簧测力计挂着铜块缓慢地浸入液体中不同深度，步骤分别如图B、C、D、E、F所示（液体均未溢出），并将其示数记录在表中： \n实验步骤\n | B\n | C\n | D\n | E\n | F\n | \n弹簧测力计示数/N\n | 2.6\n | 2.5\n | 2.4\n | 2.4\n | 2.3\n | \n（2）实验步骤B中铜块所受浮力为N，分析实验步骤A、B、C、D，可以说明浮力大小跟有关；分析实验步骤A、E、F，可以说明浮力大小跟有关．\n（3）小冉用表格中的数据算出了某种液体的密度是$kg/m3$（结果保留一位小数），还算出了步骤B中铜块下表面受到水的压强是Pa．\n（4）小冉在步骤B的基础上继续探究：保持铜块下表面所处的位置不变，把弹簧测力计的拉环固定在铁架台上，缓慢向烧杯内加水，发现弹簧测力计的示数逐渐（选填“增大”或“减小”）；当所加水使铜块刚好浸没时（水未溢出），烧杯底部受到水的压强增加了Pa．（已知在一定范围内，弹簧受到的拉力每减少$0.1\\,\\mathrm{N}$，弹簧的长度就缩短$0.1\\,\\mathrm{cm}$）",
+  "answerText": "（1）2.7\n（2）0.1；排开液体的体积；液体的密度\n（3）$1.3\\times 103$；200\n（4）减小；420 【解析】解：（1）测力计的分度值为$0.1\\,\\mathrm{N}$，由指针位置可知，A步骤所示弹簧测力计的示数为$2.7\\,\\mathrm{N}$；（2）由表格数据可知，在实验步骤B中拉力为$2.6\\,\\mathrm{N}$，则步骤B中铜块所受浮力$F_{\\text{浮}}=G$﹣$F_{\\text{拉}}=2.7\\,\\mathrm{N}$﹣$2.6\\,\\mathrm{N}=0.1\\,\\mathrm{N}$， \n由A、B、C、D所示实验可知物体排开液体的体积越大，物体受到的浮力越大，由此可知：浸在同种液体中的物体所受浮力大小跟物体排开液体的体积有关．\n由A、E、F，实验可知，物体排开液体体积相同而液体密度不同，物体受到的浮力不同，这说明物体排开相同体积的液体时，所受浮力大小根液体密度有关．（3）$V=5\\,\\mathrm{cm}2\\times 6\\,\\mathrm{cm}=30\\,\\mathrm{cm}3=3\\times 10$﹣$5\\,\\mathrm{m}3$ ， 浸没时，$V_{\\text{排}}=V$，\n在F图中，F浮′$=G$﹣F′拉$=2.7\\,\\mathrm{N}$﹣$2.3\\,\\mathrm{N}=0.4\\,\\mathrm{N}$，\n由$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得：\n$\\rho _{\\text{液}}=$ [图] $=$ [图] $\\approx 1.3\\times 103\\,\\mathrm{kg/m}3$；\n由浮力产生的原因可知，骤B中铜块下表面受到水的压力$F=F_{\\text{浮}}=0.1\\,\\mathrm{N}$．\n下表面受到水的压强p= [图] $=$ [图] $=200\\,\\mathrm{Pa}$，\n由B、C、D中数据可知，F拉逐渐减小，根据$F_{\\text{浮}}=G$﹣F拉可知，浮力增大，即下表面受到水的压力增大，受力面积不变，由p= [图] 可知，p逐渐增大，即铜块下表面受到水的压强随着深度的增加逐渐增大；（4）缓慢向烧杯内加水，排开水的体积增大，根据$F_{\\text{浮}}=G$﹣F拉可知，弹簧测力计的示数逐渐减小；\n由$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得：V′排$=$ [图] $=$ [图] $=1\\times 10$﹣$5\\,\\mathrm{m}3$ ， \n此时铜块浸入水的深度：\n$h1=$ [图] $=$ [图] $=0.02\\,\\mathrm{m}=2\\,\\mathrm{cm}$，\n由此当所加水使铜块刚好浸没时（水未溢出），所加水的深度，$h=6\\,\\mathrm{cm}$﹣$2\\,\\mathrm{cm}=4\\,\\mathrm{cm}=0.04\\,\\mathrm{m}$，\n烧杯底部受到水的压强增加了$p1=\\rho _{\\text{水}}gh1=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.04\\,\\mathrm{m}=400\\,\\mathrm{Pa}$，\n但由于在一定范围内，弹簧受到的拉力每减少$0.1\\,\\mathrm{N}$，弹簧的长度就缩短$0.1\\,\\mathrm{cm}$，因此\n当所加水使铜块刚好浸没时（水未溢出），此时拉力减小$0.2\\,\\mathrm{N}$，则弹簧的长度缩短$0.2\\,\\mathrm{cm}=0.002\\,\\mathrm{m}$，因此还应该倒入$0.002\\,\\mathrm{m}$高度的水，\n故$p2=\\rho _{\\text{水}}gh2=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.002\\,\\mathrm{m}=20\\,\\mathrm{Pa}$，\n因此烧杯底部受到水的压强增加值$\\Delta p=p1+p2=400\\,\\mathrm{Pa}+20\\,\\mathrm{Pa}=420\\,\\mathrm{Pa}$．\n所以答案是：（1）2.7；（2）0.1；排开液体的体积；液体的密度；（3）$1.3\\times 103$；200；（4）减小；420．\n【考点精析】解答此题的关键在于理解探究浮力大小的实验的相关知识，掌握浸在液体中的物体受到的浮力大小与物体浸在液体中的体积和液体的密度有关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_ST/SYS201702111819595042390150_ST.001.png",
+      "local": "images/d8/d8d401ec588f8846870fb2664184f5111b1c64b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.001.png",
+      "local": "images/e1/e1bc02a15f9eadab8babd844d3ac1b2a135f9c3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.002.png",
+      "local": "images/e0/e0622b3f05db319915ae02d50f19e5a5ad050b42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.003.png",
+      "local": "images/62/621afcb61b16f89c84a6585625d3113071683608.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.004.png",
+      "local": "images/64/640d06e6e7175d8588ef919dd1e57beb1a70b5e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.005.png",
+      "local": "images/4d/4d276941311ba0b16285396c03d4e044192e6fd0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.006.png",
+      "local": "images/aa/aa4b3a344d0a21421f854712f3c7ea0ef5014235.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.007.png",
+      "local": "images/f8/f82072fbb066faf3f76f7a2aab0982ca3510523a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819595042390150_DA/SYS201702111819595042390150_DA.008.png",
+      "local": "images/f6/f67134e4f35cc16a4f686d81b3510d9f0a96b368.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d9e38edf20df43cf1366734b3256cfe6",
+  "textHash": "c386e9509b6864783b5a",
+  "crawledAt": "2026-12-12T09:32:53.533Z"
+}

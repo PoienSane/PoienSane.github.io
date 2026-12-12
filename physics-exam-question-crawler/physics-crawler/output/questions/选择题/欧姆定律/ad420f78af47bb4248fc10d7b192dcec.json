@@ -1,0 +1,45 @@
+{
+  "id": "ad420f78af47bb4248fc10d7b192dcec",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省第十六届初中物理竞赛模拟试卷（二）（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "图为一个电阻暗盒，盒内有三个电阻，A、B、C、D分别为四根引线，现在用万用电表测量电阻得到：$R_{AD}=2$欧，$R_{CD}=5$欧，$R_{AC}=3$欧，若用导线把B、D端连接后，测得A、C两端间电阻$R_{AC}=2$欧，如果不用导线把B、D端连接，则$R_{BD}$的大小为（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_ST/images0.png\"><br>A．10欧<br>B．9欧<br>C．8欧<br>D．7欧",
+  "options": [],
+  "answer": "<em>分析：</em>此题是纯电阻的黑盒问题，在分析时，要从阻值最小的两点开始，再结合电阻的串、并联规律按要求把其余电阻组合在一起．<br><em>解答：</em>解：由题意知：A、D两点间的阻值为$2\\,\\mathrm{\\Omega }$，因此先在A、D间连入阻值为$2\\,\\mathrm{\\Omega }$的定值电阻$\\mathrm{R_{1}}$；<br>A、C间的电阻为$3\\,\\mathrm{\\Omega }$，可直接接入一个阻值为$3\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{2}}$；<br>而C、D间的阻值为$5\\,\\mathrm{\\Omega }$，将上面两个电阻串联，正好符合要求，因此无需再另加电阻；<br>故如图1：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_DA/images0.png\"><br>用导线将B、D连接后，A、C间的阻值为$2\\,\\mathrm{\\Omega }$，<br>小于直接测量的A、C之间的阻值$3\\,\\mathrm{\\Omega }$，那么可考虑：<br>在A、C间又与原来的$3\\,\\mathrm{\\Omega }$的电阻并联了一个电阻，使现在A、C间的电阻为$2\\,\\mathrm{\\Omega }$，此电阻阻值为$6\\,\\mathrm{\\Omega }$；<br>这个$6\\,\\mathrm{\\Omega }$电阻值是在令B、D间的导线相连，使A、C间又增加的一条支路上的电阻值，如图2：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_DA/images1.png\"><br>由图可知：则在B、C之间连入$4\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{3}}$即可；<br>所以如果不用导线把B、D端连接，如图3：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_DA/images2.png\"><br>则$R_{BD}$的大小为：$R_{1}+R_{2}+R_{3}=2\\,\\mathrm{\\Omega }+3\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }=9\\,\\mathrm{\\Omega }$．<br><em>点评：</em>解答此类问题，一定要熟练掌握电阻的串并联规律；在分析纯电阻黑盒问题时，找好分析的次序和切入点是解决问题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图为一个电阻暗盒，盒内有三个电阻，A、B、C、D分别为四根引线，现在用万用电表测量电阻得到：$R_{AD}=2$欧，$R_{CD}=5$欧，$R_{AC}=3$欧，若用导线把B、D端连接后，测得A、C两端间电阻$R_{AC}=2$欧，如果不用导线把B、D端连接，则$R_{BD}$的大小为（ ）\n[图]\nA．10欧\nB．9欧\nC．8欧\nD．7欧",
+  "answerText": "分析：此题是纯电阻的黑盒问题，在分析时，要从阻值最小的两点开始，再结合电阻的串、并联规律按要求把其余电阻组合在一起．\n解答：解：由题意知：A、D两点间的阻值为$2\\,\\mathrm{\\Omega }$，因此先在A、D间连入阻值为$2\\,\\mathrm{\\Omega }$的定值电阻$\\mathrm{R_{1}}$；\nA、C间的电阻为$3\\,\\mathrm{\\Omega }$，可直接接入一个阻值为$3\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{2}}$；\n而C、D间的阻值为$5\\,\\mathrm{\\Omega }$，将上面两个电阻串联，正好符合要求，因此无需再另加电阻；\n故如图1：\n[图]\n用导线将B、D连接后，A、C间的阻值为$2\\,\\mathrm{\\Omega }$，\n小于直接测量的A、C之间的阻值$3\\,\\mathrm{\\Omega }$，那么可考虑：\n在A、C间又与原来的$3\\,\\mathrm{\\Omega }$的电阻并联了一个电阻，使现在A、C间的电阻为$2\\,\\mathrm{\\Omega }$，此电阻阻值为$6\\,\\mathrm{\\Omega }$；\n这个$6\\,\\mathrm{\\Omega }$电阻值是在令B、D间的导线相连，使A、C间又增加的一条支路上的电阻值，如图2：\n[图]\n由图可知：则在B、C之间连入$4\\,\\mathrm{\\Omega }$的电阻$\\mathrm{R_{3}}$即可；\n所以如果不用导线把B、D端连接，如图3：\n[图]\n则$R_{BD}$的大小为：$R_{1}+R_{2}+R_{3}=2\\,\\mathrm{\\Omega }+3\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }=9\\,\\mathrm{\\Omega }$．\n点评：解答此类问题，一定要熟练掌握电阻的串并联规律；在分析纯电阻黑盒问题时，找好分析的次序和切入点是解决问题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_ST/images0.png",
+      "local": "images/d9/d98e4ed56dbdb323e3f8b76a178f8b8469cdb7c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_DA/images0.png",
+      "local": "images/f8/f8b8c00bb758ab548cc9f6997616d4d8a9e8470a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_DA/images1.png",
+      "local": "images/b7/b74de9968e35f19ffe6ee3b79f885e2ec01cd96a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035044_DA/images2.png",
+      "local": "images/ad/add5d6d710c079e6df33678711c96e4ed4bd7a67.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ad420f78af47bb4248fc10d7b192dcec",
+  "textHash": "9c56969e7c909e0e3420",
+  "crawledAt": "2026-12-12T09:52:31.424Z"
+}

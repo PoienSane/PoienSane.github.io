@@ -1,0 +1,33 @@
+{
+  "id": "20268f97c78f3565f79dfa099e208c1f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/41/d3fac57d.png\">如图所示，是人们用牵引吊车从水中吊起物体A的情景，己知A的体积为$0.6\\,\\mathrm{m^{3}}$．当物体A浸没在水中以$0.1\\,\\mathrm{m/s}$的速度匀速上升时，吊车对地面的压强为$5.4\\times 10^{5}\\,\\mathrm{Pa}$，此时绳子自由端拉力的功率为$1200\\,\\mathrm{W}$，当物体A完全出水后在空中匀速上升时，吊车对地面的压强为$6.0\\times 10^{5}\\,\\mathrm{Pa}$，当动滑轮下不挂物体时，吊车对地面的压强为$4.5\\times 10^{5}\\,\\mathrm{Pa}$（g取$10\\,\\mathrm{N/kg}$，不计绳重及摩擦，不计水的阻力），求：<br>（1）物体A在水中所受的浮力．<br>（2）物体A浸没在水中匀速上升时绳子自由端的拉力．<br>（3）物体A的重力．",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知A的体积为$0.6\\,\\mathrm{m^{3}}$，当物体A浸没在水中，$V_{\\text{排}}=V=0.6\\,\\mathrm{m^{3}}$．利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$可求得物体A在水中所受的浮力；<br>（2）已知物体A浸没在水中匀速上升时绳子自由端控力的功率和物体运动的速度，根据P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$可求得绳子自由端的拉力；<br>（3）设吊车与地面的接触面积为S，根据吊车对地面的三次压强，列出等式，然后解方程即可求得物体A的重力．</p><p><b>解答</b> 解：（1）物体A在水中所受的浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.6\\,\\mathrm{m^{3}}=6\\times 10^{3}\\,\\mathrm{N}$；<br>（2）体A浸没在水中匀速上升时绳子自由端的速度v′$=3v=3\\times 0.1\\,\\mathrm{m/s}=0.3\\,\\mathrm{m/s}$，<br>由P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$可得，绳子自由端的拉力F=$\\frac{P}{v}=\\frac{1200W}{0.3m/s}=4000\\,\\mathrm{N}$；<br>（3）由F=$\\frac{1}{3}$（$G_{A}-F_{\\text{浮}}+G_{\\text{动}}$）$=4000\\,\\mathrm{N}$．可得，<br>$G_{A}+G_{\\text{动}}=12000\\,\\mathrm{N}+6000\\,\\mathrm{N}=18000\\,\\mathrm{N}----$①，<br>设吊车与地面的接触面积为S，由物体A浸没在水中以$0.1\\,\\mathrm{m/s}$的速度匀速上升时，吊车对地面的压强为$5.4\\times 10^{5}\\,\\mathrm{Pa}$，可得$\\frac{{G}_{\\text{车}}+3F}{S}=5.4\\times 10^{5}\\,\\mathrm{Pa}$，即$\\frac{{G}_{\\text{车}}+1.2×1{0}^{4}N}{S}=5.4\\times 10^{5}\\,\\mathrm{Pa}------$②，<br>由“当物体A完全出水后在空中匀速上升时，吊车对地面的压强为$6.0\\times 10^{5}\\,\\mathrm{Pa}$”，可得<br>$\\frac{{G}_{\\text{车}}+（{G}_{A}+{G}_{\\text{动}}）}{S}=6.0\\times 10^{5}\\,\\mathrm{Pa}------$③，<br>$\\frac{{G}_{\\text{车}}+{G}_{\\text{动}}}{S}=4.5\\times 10^{5}\\,\\mathrm{Pa}-----$④，<br>由①②③④解得$S=0.1\\,\\mathrm{m^{2}}$，$G_{\\text{车}}=4.2\\times 10^{4}\\,\\mathrm{N}$，<br>将$S=0.1\\,\\mathrm{m^{2}}$，$G_{\\text{车}}=4.2\\times 10^{4}\\,\\mathrm{N}$代入④可得$G_{\\text{动}}=3000\\,\\mathrm{N}$，<br>将$G_{\\text{动}}=0.3\\times 10^{4}\\,\\mathrm{N}$代入①，<br>$G_{A}=18000\\,\\mathrm{N}-G_{\\text{动}}=18000\\,\\mathrm{N}-3000\\,\\mathrm{N}=15000\\,\\mathrm{N}$．<br>答：（1）物体A在水中所受的浮力为$6\\times 10^{3}\\,\\mathrm{N}$．<br>（2）物体A浸没在水中匀速上升时绳子自由端的拉力为$4000\\,\\mathrm{N}$．<br>（3）物体A的重力为$15000\\,\\mathrm{N}$．</p><p><b>点评</b> 本题考查了浮力的计算、功率、使用滑轮组拉力的计算，计算时注意：不计绳重和摩擦，当物体A浸没在水中时拉力F=$\\frac{1}{3}$（$G-F_{\\text{浮}}+G_{\\text{动}}$）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]如图所示，是人们用牵引吊车从水中吊起物体A的情景，己知A的体积为$0.6\\,\\mathrm{m^{3}}$．当物体A浸没在水中以$0.1\\,\\mathrm{m/s}$的速度匀速上升时，吊车对地面的压强为$5.4\\times 10^{5}\\,\\mathrm{Pa}$，此时绳子自由端拉力的功率为$1200\\,\\mathrm{W}$，当物体A完全出水后在空中匀速上升时，吊车对地面的压强为$6.0\\times 10^{5}\\,\\mathrm{Pa}$，当动滑轮下不挂物体时，吊车对地面的压强为$4.5\\times 10^{5}\\,\\mathrm{Pa}$（g取$10\\,\\mathrm{N/kg}$，不计绳重及摩擦，不计水的阻力），求：\n（1）物体A在水中所受的浮力．\n（2）物体A浸没在水中匀速上升时绳子自由端的拉力．\n（3）物体A的重力．",
+  "answerText": "分析 （1）已知A的体积为$0.6\\,\\mathrm{m^{3}}$，当物体A浸没在水中，$V_{\\text{排}}=V=0.6\\,\\mathrm{m^{3}}$．利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$可求得物体A在水中所受的浮力；\n（2）已知物体A浸没在水中匀速上升时绳子自由端控力的功率和物体运动的速度，根据P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$可求得绳子自由端的拉力；\n（3）设吊车与地面的接触面积为S，根据吊车对地面的三次压强，列出等式，然后解方程即可求得物体A的重力．\n解答 解：（1）物体A在水中所受的浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.6\\,\\mathrm{m^{3}}=6\\times 10^{3}\\,\\mathrm{N}$；\n（2）体A浸没在水中匀速上升时绳子自由端的速度v′$=3v=3\\times 0.1\\,\\mathrm{m/s}=0.3\\,\\mathrm{m/s}$，\n由P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$可得，绳子自由端的拉力F=$\\frac{P}{v}=\\frac{1200W}{0.3m/s}=4000\\,\\mathrm{N}$；\n（3）由F=$\\frac{1}{3}$（$G_{A}-F_{\\text{浮}}+G_{\\text{动}}$）$=4000\\,\\mathrm{N}$．可得，\n$G_{A}+G_{\\text{动}}=12000\\,\\mathrm{N}+6000\\,\\mathrm{N}=18000\\,\\mathrm{N}----$①，\n设吊车与地面的接触面积为S，由物体A浸没在水中以$0.1\\,\\mathrm{m/s}$的速度匀速上升时，吊车对地面的压强为$5.4\\times 10^{5}\\,\\mathrm{Pa}$，可得$\\frac{{G}_{\\text{车}}+3F}{S}=5.4\\times 10^{5}\\,\\mathrm{Pa}$，即$\\frac{{G}_{\\text{车}}+1.2×1{0}^{4}N}{S}=5.4\\times 10^{5}\\,\\mathrm{Pa}------$②，\n由“当物体A完全出水后在空中匀速上升时，吊车对地面的压强为$6.0\\times 10^{5}\\,\\mathrm{Pa}$”，可得\n$\\frac{{G}_{\\text{车}}+（{G}_{A}+{G}_{\\text{动}}）}{S}=6.0\\times 10^{5}\\,\\mathrm{Pa}------$③，\n$\\frac{{G}_{\\text{车}}+{G}_{\\text{动}}}{S}=4.5\\times 10^{5}\\,\\mathrm{Pa}-----$④，\n由①②③④解得$S=0.1\\,\\mathrm{m^{2}}$，$G_{\\text{车}}=4.2\\times 10^{4}\\,\\mathrm{N}$，\n将$S=0.1\\,\\mathrm{m^{2}}$，$G_{\\text{车}}=4.2\\times 10^{4}\\,\\mathrm{N}$代入④可得$G_{\\text{动}}=3000\\,\\mathrm{N}$，\n将$G_{\\text{动}}=0.3\\times 10^{4}\\,\\mathrm{N}$代入①，\n$G_{A}=18000\\,\\mathrm{N}-G_{\\text{动}}=18000\\,\\mathrm{N}-3000\\,\\mathrm{N}=15000\\,\\mathrm{N}$．\n答：（1）物体A在水中所受的浮力为$6\\times 10^{3}\\,\\mathrm{N}$．\n（2）物体A浸没在水中匀速上升时绳子自由端的拉力为$4000\\,\\mathrm{N}$．\n（3）物体A的重力为$15000\\,\\mathrm{N}$．\n点评 本题考查了浮力的计算、功率、使用滑轮组拉力的计算，计算时注意：不计绳重和摩擦，当物体A浸没在水中时拉力F=$\\frac{1}{3}$（$G-F_{\\text{浮}}+G_{\\text{动}}$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/41/d3fac57d.png",
+      "local": "images/32/323a2786fcc19101a5b8409f7382f59c9748d1e6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 51,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_20268f97c78f3565f79dfa099e208c1f",
+  "textHash": "68fe9e90bec2aba27a07",
+  "crawledAt": "2026-12-12T09:09:33.099Z"
+}

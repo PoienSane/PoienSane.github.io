@@ -1,0 +1,33 @@
+{
+  "id": "eb45dd9117fa54d29387374154a19046",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年北京101中九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在图所示电路中，闭合开关S，移动滑动变阻器的滑片P，当电压表的示数为$6\\,\\mathrm{V}$ 时，电流表示数为$0.5\\,\\mathrm{A}$； 电压表的示数为$7.2\\,\\mathrm{V}$时，电流表的示数为$0.3\\,\\mathrm{A}$．则电阻$R_{}$为<u> </u>$\\Omega$，电源电压为<u> </u>V．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180533843735926/SYS201311041805338437359020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由题知，当电表的示数$\\mathrm{U_{1}}$为$6\\,\\mathrm{V}$ 时，电流表示数为$0.5\\,\\mathrm{A}$，根据欧姆定律和串联电路的电压关系可得：$U=IR_{}+U_{1}$；<br>同理，当电压表的示数为$7.2\\,\\mathrm{V}$时，电流表的示数为$0.3\\,\\mathrm{A}$，可得：$U=I$′$R_{}+U_{1}$′；联立方程组求解．<br><em>解答：</em>解：当电表的示数为$6\\,\\mathrm{V}$、电流表示数为$0.5\\,\\mathrm{A}$时，<br>即：$U_{1}=6\\,\\mathrm{V}$，$I=0.5\\,\\mathrm{A}$，<br>∵$U=U_{}+U_{1}$，$U_{}=IR_{}$，<br>∴$U=0.5\\,\\mathrm{A}\\times R_{}+6\\,\\mathrm{V}$；-----------①<br>当电表的示数为$7.2\\,\\mathrm{V}$、电流表示数为$0.3\\,\\mathrm{A}$时，<br>即：$\\mathrm{U_{1}}$′$=7.2\\,\\mathrm{V}$，I′$=0.3\\,\\mathrm{A}$，<br>∵$U=U_{}$′+$\\mathrm{U_{1}}$′，$U_{}$′$=I$′$R_{}$，<br>∴$U=0.3\\,\\mathrm{A}\\times R_{}+7.2\\,\\mathrm{V}$；-----------②<br>由①②联立方程组解得：<br>$U=9\\,\\mathrm{V}$，$R_{}=6\\,\\mathrm{\\Omega }$．<br>故答案为：6，9．<br><em>点评：</em>本题考查了学生对欧姆定律、串联电路电压关系的掌握和运用，根据串联电路的电压关系得出方程是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图所示电路中，闭合开关S，移动滑动变阻器的滑片P，当电压表的示数为$6\\,\\mathrm{V}$ 时，电流表示数为$0.5\\,\\mathrm{A}$； 电压表的示数为$7.2\\,\\mathrm{V}$时，电流表的示数为$0.3\\,\\mathrm{A}$．则电阻$R_{}$为 $\\Omega$，电源电压为 V．\n[图]",
+  "answerText": "分析：由题知，当电表的示数$\\mathrm{U_{1}}$为$6\\,\\mathrm{V}$ 时，电流表示数为$0.5\\,\\mathrm{A}$，根据欧姆定律和串联电路的电压关系可得：$U=IR_{}+U_{1}$；\n同理，当电压表的示数为$7.2\\,\\mathrm{V}$时，电流表的示数为$0.3\\,\\mathrm{A}$，可得：$U=I$′$R_{}+U_{1}$′；联立方程组求解．\n解答：解：当电表的示数为$6\\,\\mathrm{V}$、电流表示数为$0.5\\,\\mathrm{A}$时，\n即：$U_{1}=6\\,\\mathrm{V}$，$I=0.5\\,\\mathrm{A}$，\n∵$U=U_{}+U_{1}$，$U_{}=IR_{}$，\n∴$U=0.5\\,\\mathrm{A}\\times R_{}+6\\,\\mathrm{V}$；-----------①\n当电表的示数为$7.2\\,\\mathrm{V}$、电流表示数为$0.3\\,\\mathrm{A}$时，\n即：$\\mathrm{U_{1}}$′$=7.2\\,\\mathrm{V}$，I′$=0.3\\,\\mathrm{A}$，\n∵$U=U_{}$′+$\\mathrm{U_{1}}$′，$U_{}$′$=I$′$R_{}$，\n∴$U=0.3\\,\\mathrm{A}\\times R_{}+7.2\\,\\mathrm{V}$；-----------②\n由①②联立方程组解得：\n$U=9\\,\\mathrm{V}$，$R_{}=6\\,\\mathrm{\\Omega }$．\n故答案为：6，9．\n点评：本题考查了学生对欧姆定律、串联电路电压关系的掌握和运用，根据串联电路的电压关系得出方程是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180533843735926/SYS201311041805338437359020_ST/images0.png",
+      "local": "images/80/80919b1919680c2d99d7d3be4135e52e6b743d8a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eb45dd9117fa54d29387374154a19046",
+  "textHash": "39a62663878d1d2a774c",
+  "crawledAt": "2026-12-12T09:21:01.141Z"
+}

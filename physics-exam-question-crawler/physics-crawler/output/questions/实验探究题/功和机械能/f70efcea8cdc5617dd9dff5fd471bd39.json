@@ -1,0 +1,49 @@
+{
+  "id": "f70efcea8cdc5617dd9dff5fd471bd39",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52845b9851e63.png\">如图为“测量滑轮组机械效率”的实验装置，钩码总重$6\\,\\mathrm{N}$，弹簧测力计竖直向上匀速拉动细绳时的示数如图所示．（摩擦不计）<br>（1）若钩码在$3\\,\\mathrm{s}$内上升$0.3\\,\\mathrm{m}$，弹簧测力计拉力做功的功率为多大？<br>（2）该滑轮组的机械效率为多大？<br>（3）若在原来的钩码下再取下一个钩码，该滑轮组的机械效率将如何变化？（要求有相应的文字说明）</p>",
+  "options": [],
+  "answer": "解：（1）由图知$n=3$，$s=3\\,\\mathrm{h}=3\\times 0.3\\,\\mathrm{m}=0.9\\,\\mathrm{m}$，$F=2.4\\,\\mathrm{N}$，<br>$W_{\\text{总}}=Fs=2.4\\,\\mathrm{N}\\times 0.9\\,\\mathrm{m}=2.16\\,\\mathrm{J}$；<br>P=<img src=\"https://thumb.zyjl.cn/pic5/latex/122869.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/299344.png\">$=0.72\\,\\mathrm{W}$；<br>（2）$W_{\\text{有用}}=Gh=6\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}=1.8\\,\\mathrm{J}$；<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/299345.png\">$\\approx 83.3\\%$；<br>（3）由机械效率公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">可知，减少钩码的个数，减少了有用功，而额外功不变，所以机械效率减小．<br>答：（1）弹簧测力计拉力做功的功率为$0.72\\,\\mathrm{W}$；<br>（2）该滑轮组的机械效率为83.3%；<br>（3）减少钩码的个数，减少了有用功，而额外功不变，所以机械效率减小．<br>分析：（1）由图读出弹簧测力计的示数，即拉力；由滑轮组结构得出承担物重的绳子股数$n=3$，则$s=sh$，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力做功功率；<br>（2）求出有用功$W_{\\text{有用}}=Gh$，利用效率公式求该滑轮组的机械效率；<br>（3）额外功不变，改变的是有用功，利用机械效率公式分析即可知改变了有用功在总功中的比例．<br>点评：本题考查了有用功、总功、功率、机械效率的计算以及机械效率高低的分析，在初中了解影响滑轮组机械效率因素有提升物体的重和动滑轮的重即可．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图为“测量滑轮组机械效率”的实验装置，钩码总重$6\\,\\mathrm{N}$，弹簧测力计竖直向上匀速拉动细绳时的示数如图所示．（摩擦不计）\n（1）若钩码在$3\\,\\mathrm{s}$内上升$0.3\\,\\mathrm{m}$，弹簧测力计拉力做功的功率为多大？\n（2）该滑轮组的机械效率为多大？\n（3）若在原来的钩码下再取下一个钩码，该滑轮组的机械效率将如何变化？（要求有相应的文字说明）",
+  "answerText": "解：（1）由图知$n=3$，$s=3\\,\\mathrm{h}=3\\times 0.3\\,\\mathrm{m}=0.9\\,\\mathrm{m}$，$F=2.4\\,\\mathrm{N}$，\n$W_{\\text{总}}=Fs=2.4\\,\\mathrm{N}\\times 0.9\\,\\mathrm{m}=2.16\\,\\mathrm{J}$；\nP=[图]$=$[图]$=0.72\\,\\mathrm{W}$；\n（2）$W_{\\text{有用}}=Gh=6\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}=1.8\\,\\mathrm{J}$；\n$\\eta =$[图]$=$[图]$\\approx 83.3\\%$；\n（3）由机械效率公式$\\eta =$[图]可知，减少钩码的个数，减少了有用功，而额外功不变，所以机械效率减小．\n答：（1）弹簧测力计拉力做功的功率为$0.72\\,\\mathrm{W}$；\n（2）该滑轮组的机械效率为83.3%；\n（3）减少钩码的个数，减少了有用功，而额外功不变，所以机械效率减小．\n分析：（1）由图读出弹簧测力计的示数，即拉力；由滑轮组结构得出承担物重的绳子股数$n=3$，则$s=sh$，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力做功功率；\n（2）求出有用功$W_{\\text{有用}}=Gh$，利用效率公式求该滑轮组的机械效率；\n（3）额外功不变，改变的是有用功，利用机械效率公式分析即可知改变了有用功在总功中的比例．\n点评：本题考查了有用功、总功、功率、机械效率的计算以及机械效率高低的分析，在初中了解影响滑轮组机械效率因素有提升物体的重和动滑轮的重即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52845b9851e63.png",
+      "local": "images/e8/e80665abb3d7121095fdc6a186b0c82800d81715.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/122869.png",
+      "local": "images/3e/3e880f270dba7760ebf7255e3b935dc3373013ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/299344.png",
+      "local": "images/9f/9f71ee6b30bf417ae04e6b96e910d3b5f4534b7c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/26908.png",
+      "local": "images/fb/fb38618da42704cb0bf60275700df9b615af2a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/299345.png",
+      "local": "images/63/6306a0c31341e605fe8e4faa5e3d88be0d20ddea.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f70efcea8cdc5617dd9dff5fd471bd39",
+  "textHash": "0f5bcb4faa87efd93d68",
+  "crawledAt": "2026-12-12T09:30:05.828Z"
+}

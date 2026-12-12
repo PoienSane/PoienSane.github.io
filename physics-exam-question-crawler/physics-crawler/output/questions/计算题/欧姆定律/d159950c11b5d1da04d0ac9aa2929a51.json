@@ -1,0 +1,33 @@
+{
+  "id": "d159950c11b5d1da04d0ac9aa2929a51",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "专项题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图，滑动变阻器滑片置于a端时，A的示数为$0.8\\,\\mathrm{A}$，把滑片P置于b端时A的示数变为0.2 A；而V的示数改变了$8.4\\,\\mathrm{V}$，求出R的阻值和电源总电压及R′的最大阻值．</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120622/201206222059379405119.png\"></p>",
+  "options": [],
+  "answer": "当滑片置于a时，则由欧姆定律可得：$U=I_{1}R$代入数据得：$U=0.8\\,\\mathrm{A}\\times R$﹣﹣﹣（1）<br>当滑片置于b点时，$U=I_{2}$（R+R'）代入数据得：$U=0.2\\,\\mathrm{A}\\times$（R+R'）﹣﹣﹣﹣（2）<br>由欧姆定律得电压表的示数$U_{2}=I_{2}R$代入数据得：$U_{2}=0.2\\,\\mathrm{A}$ $\\times R$﹣﹣﹣﹣﹣﹣（3）<br>由题意得：U﹣$U_{2}=8.4\\,\\mathrm{V}$﹣﹣﹣﹣﹣﹣﹣（4）<br>则联立（1）、（3）、（4）可得：$0.8\\,\\mathrm{A}\\times R$﹣$0.2\\,\\mathrm{A}\\times R=8.4\\,\\mathrm{V}$ <br>则解得：$R=14\\,\\mathrm{\\Omega }$ ；<br>则将R代入（1）式得：$U=11.2\\,\\mathrm{V}$；<br>将电压代入（2）式得：R'$=42$ $\\Omega$；",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，滑动变阻器滑片置于a端时，A的示数为$0.8\\,\\mathrm{A}$，把滑片P置于b端时A的示数变为0.2 A；而V的示数改变了$8.4\\,\\mathrm{V}$，求出R的阻值和电源总电压及R′的最大阻值．\n [图]",
+  "answerText": "当滑片置于a时，则由欧姆定律可得：$U=I_{1}R$代入数据得：$U=0.8\\,\\mathrm{A}\\times R$﹣﹣﹣（1）\n当滑片置于b点时，$U=I_{2}$（R+R'）代入数据得：$U=0.2\\,\\mathrm{A}\\times$（R+R'）﹣﹣﹣﹣（2）\n由欧姆定律得电压表的示数$U_{2}=I_{2}R$代入数据得：$U_{2}=0.2\\,\\mathrm{A}$ $\\times R$﹣﹣﹣﹣﹣﹣（3）\n由题意得：U﹣$U_{2}=8.4\\,\\mathrm{V}$﹣﹣﹣﹣﹣﹣﹣（4）\n则联立（1）、（3）、（4）可得：$0.8\\,\\mathrm{A}\\times R$﹣$0.2\\,\\mathrm{A}\\times R=8.4\\,\\mathrm{V}$ \n则解得：$R=14\\,\\mathrm{\\Omega }$ ；\n则将R代入（1）式得：$U=11.2\\,\\mathrm{V}$；\n将电压代入（2）式得：R'$=42$ $\\Omega$；",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120622/201206222059379405119.png",
+      "local": "images/a2/a2d4565cb8093955a3e5601da53070583e18cbbe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d159950c11b5d1da04d0ac9aa2929a51",
+  "textHash": "53071d99c1158f17956d",
+  "crawledAt": "2026-12-12T08:38:43.056Z"
+}

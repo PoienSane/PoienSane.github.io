@@ -1,0 +1,98 @@
+{
+  "id": "e2014710a17b375dbeb2a2dcdbefd033",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b8180cbc8.png\">在如图所示的电路中，两定值电阻阻值分别为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$，滑动变阻器最大阻值为$\\mathrm{R_{2}}$，闭合开关后，当滑动变阻器的滑动头在滑动变阻器的中点位置a时，电流表示数为$\\mathrm{I_{1}}$，三只电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$、$\\mathrm{V_{3}}$示数分别为$\\mathrm{U_{1}}$、$\\mathrm{U_{2}}$、$\\mathrm{U_{3}}$；当滑动头向左滑滑到某位置b时，电流表示数为$\\mathrm{I_{2}}$，三只电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$、$\\mathrm{V_{3}}$的示数分别为$\\mathrm{U_{1}}$′、$\\mathrm{U_{2}}$′、$\\mathrm{U_{3}}$′，此过程中电流表示数变化的绝对值记为$\\Delta I$，三只电压表示数变化的绝对值分别记为$\\Delta U_{1}$、$\\Delta U_{2}$、$\\Delta U_{3}$，则下列说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$，$\\mathrm{U_{1}}$＜$\\mathrm{U_{1}}$′"
+    },
+    {
+      "label": "B",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152227.png\">，且<img src=\"https://thumb.zyjl.cn/pic5/latex/152229.png\">"
+    },
+    {
+      "label": "C",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152231.png\">，<img src=\"https://thumb.zyjl.cn/pic5/latex/152233.png\">"
+    },
+    {
+      "label": "D",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152236.png\">"
+    }
+  ],
+  "answer": "ABD",
+  "analysis": "分析：由电路图可知，三电阻串联，电流表测电路中的电流，$\\mathrm{V_{1}}$测滑动变阻器与$\\mathrm{R_{2}}$两端的电压之和，$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，$\\mathrm{V_{3}}$测滑动变阻器两端的电压；根据滑片的移动判断滑动变阻器接入电路电阻的变化，根据欧姆定律可知电路中电流的变化和$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电压变化，根据并联电路的电压特点可知$\\mathrm{V_{1}}$示数的变化；根据欧姆定律可知电压表和电流表的示数关系、电表示数变化的比值，根据电阻的串联特点可知它们电表变化量比值关系．<br>解答：A、当滑动头在滑动变阻器的中点位置a移到某位置b时，接入电路的电阻变大，电路的总电阻变大；<br>根据I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可知，电路中的电流变小，即$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$；<br>根据$U=IR$可知，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电压变大，<br>根据串联电路总电压等于各分电压之和可知，滑动变阻器与$\\mathrm{R_{2}}$两端的电压之和变小，即$\\mathrm{U_{1}}$＜$\\mathrm{U_{1}}$′，故A正确；<br>B、根据欧姆定律可知<img src=\"https://thumb.zyjl.cn/pic5/latex/119182.png\">$=R_{2}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/240436.png\">，因当滑动头在滑动变阻器的中点位置a移到某位置b时$\\mathrm{R_{3}}$增大，所以<img src=\"https://thumb.zyjl.cn/pic5/latex/119182.png\">＜<img src=\"https://thumb.zyjl.cn/pic5/latex/577055.png\">，故B选项正确；<br>C、因$U_{1}=U-U_{V1}$，$U_{3}=U-$（$U_{1}+U_{2}$），所以$\\Delta U_{1}=\\Delta U_{V1}$，$\\Delta U_{3}=\\Delta U_{1}+\\Delta U_{2}$，根据欧姆定律可知<img src=\"https://thumb.zyjl.cn/pic5/latex/216963.png\">$=R_{1}$，<img src=\"https://thumb.zyjl.cn/pic5/latex/271897.png\">$=R_{1}+R_{2}$，故C选项不正确；<br>D、因<img src=\"https://thumb.zyjl.cn/pic5/latex/271897.png\">$=R_{1}+R_{2}$，<img src=\"https://thumb.zyjl.cn/pic5/latex/151473.png\">$=R_{2}$，<img src=\"https://thumb.zyjl.cn/pic5/latex/216963.png\">$=R_{1}$，所以<img src=\"https://thumb.zyjl.cn/pic5/latex/271897.png\">-<img src=\"https://thumb.zyjl.cn/pic5/latex/151473.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/216963.png\">，故D选项正确．<br>故选ABD．<br>点评：本题考查了串联电路的特点和欧姆定律的应用，关键是根据串联电路的电压特点表示出各电压表的示数关系，进一步得出根据欧姆定律得出电压表和电流表示数变化量之间的关系．",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，两定值电阻阻值分别为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$，滑动变阻器最大阻值为$\\mathrm{R_{2}}$，闭合开关后，当滑动变阻器的滑动头在滑动变阻器的中点位置a时，电流表示数为$\\mathrm{I_{1}}$，三只电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$、$\\mathrm{V_{3}}$示数分别为$\\mathrm{U_{1}}$、$\\mathrm{U_{2}}$、$\\mathrm{U_{3}}$；当滑动头向左滑滑到某位置b时，电流表示数为$\\mathrm{I_{2}}$，三只电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$、$\\mathrm{V_{3}}$的示数分别为$\\mathrm{U_{1}}$′、$\\mathrm{U_{2}}$′、$\\mathrm{U_{3}}$′，此过程中电流表示数变化的绝对值记为$\\Delta I$，三只电压表示数变化的绝对值分别记为$\\Delta U_{1}$、$\\Delta U_{2}$、$\\Delta U_{3}$，则下列说法正确的是",
+  "answerText": "ABD 分析：由电路图可知，三电阻串联，电流表测电路中的电流，$\\mathrm{V_{1}}$测滑动变阻器与$\\mathrm{R_{2}}$两端的电压之和，$\\mathrm{V_{2}}$测$\\mathrm{R_{2}}$两端的电压，$\\mathrm{V_{3}}$测滑动变阻器两端的电压；根据滑片的移动判断滑动变阻器接入电路电阻的变化，根据欧姆定律可知电路中电流的变化和$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电压变化，根据并联电路的电压特点可知$\\mathrm{V_{1}}$示数的变化；根据欧姆定律可知电压表和电流表的示数关系、电表示数变化的比值，根据电阻的串联特点可知它们电表变化量比值关系．\n解答：A、当滑动头在滑动变阻器的中点位置a移到某位置b时，接入电路的电阻变大，电路的总电阻变大；\n根据I=[图]可知，电路中的电流变小，即$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$；\n根据$U=IR$可知，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电压变大，\n根据串联电路总电压等于各分电压之和可知，滑动变阻器与$\\mathrm{R_{2}}$两端的电压之和变小，即$\\mathrm{U_{1}}$＜$\\mathrm{U_{1}}$′，故A正确；\nB、根据欧姆定律可知[图]$=R_{2}+$[图]，因当滑动头在滑动变阻器的中点位置a移到某位置b时$\\mathrm{R_{3}}$增大，所以[图]＜[图]，故B选项正确；\nC、因$U_{1}=U-U_{V1}$，$U_{3}=U-$（$U_{1}+U_{2}$），所以$\\Delta U_{1}=\\Delta U_{V1}$，$\\Delta U_{3}=\\Delta U_{1}+\\Delta U_{2}$，根据欧姆定律可知[图]$=R_{1}$，[图]$=R_{1}+R_{2}$，故C选项不正确；\nD、因[图]$=R_{1}+R_{2}$，[图]$=R_{2}$，[图]$=R_{1}$，所以[图]-[图]$=$[图]，故D选项正确．\n故选ABD．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是根据串联电路的电压特点表示出各电压表的示数关系，进一步得出根据欧姆定律得出电压表和电流表示数变化量之间的关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b8180cbc8.png",
+      "local": "images/d7/d739bc7021c8acdd4388218faf407ccbd775e28c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152227.png",
+      "local": "images/3d/3ddb620541b8d1063a008d294cd7d2df0fcad654.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152229.png",
+      "local": "images/72/727162416c1602b5699964648ffc1509cf3c3af6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152231.png",
+      "local": "images/a3/a3064d9a8be5ad59bc05eb70467f81fc41aee269.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152233.png",
+      "local": "images/89/89553f8abe33f084e09735598aa9ebba3d142609.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152236.png",
+      "local": "images/eb/eb4d79cc111796a95316049c0650fda75198dca9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119182.png",
+      "local": "images/2a/2a75d219c3503e6a742beac20b22486e1bc8b32a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/240436.png",
+      "local": "images/8b/8b5fa02891df120fdf5047d921ecd20de3d03be3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/577055.png",
+      "local": "images/2d/2d43d6cc35ede90767cb303dd22e3051d337142e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/216963.png",
+      "local": "images/51/513652b11c7e7a11440e8a47841ce006c3675383.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/271897.png",
+      "local": "images/01/01a65da4608184934f5042c9420b2605c3cd23cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/151473.png",
+      "local": "images/36/364c7c7f1c7a7f96092cd68ed86641fc43279baf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 54,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e2014710a17b375dbeb2a2dcdbefd033",
+  "textHash": "92cd7f72b0c1e0010a80",
+  "crawledAt": "2026-12-12T09:00:04.504Z"
+}

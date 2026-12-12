@@ -1,0 +1,37 @@
+{
+  "id": "6b8fbb74b02ff04a18362bc6d7c34903",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "声现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>用超声测位仪向海底垂直发射声波，经过5秒后收到回波．如果海水中声音的平均传播速度为1500米/秒．求此处海水深多少米？</p>",
+  "options": [],
+  "answer": "已知：声音传播时间$t=5\\,\\mathrm{s}$，海水中声音的平均传播速度$v=1500\\,\\mathrm{m/s}$<br>求：海水深度h=？<br>解：∵v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">，<br>∴超声波来回总路程：$s=vt=1500\\,\\mathrm{m/s}\\times 5\\,\\mathrm{s}=7500\\,\\mathrm{m}$，<br>该处海深：h=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">s=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 7500\\,\\mathrm{m}=3750\\,\\mathrm{m}$．<br>答：此处海水深$3750\\,\\mathrm{m}$．<br>分析：用公式v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">算出超声波从发出到接收传播的总路程，除以2即可得到此处海深．<br>点评：超声波测距离利用的是声波的反射，速度乘以总时间算出的是来回的总路程，声源到障碍物的距离只为总路程的一半．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "用超声测位仪向海底垂直发射声波，经过5秒后收到回波．如果海水中声音的平均传播速度为1500米/秒．求此处海水深多少米？",
+  "answerText": "已知：声音传播时间$t=5\\,\\mathrm{s}$，海水中声音的平均传播速度$v=1500\\,\\mathrm{m/s}$\n求：海水深度h=？\n解：∵v=[图]，\n∴超声波来回总路程：$s=vt=1500\\,\\mathrm{m/s}\\times 5\\,\\mathrm{s}=7500\\,\\mathrm{m}$，\n该处海深：h=[图]s=[图]$\\times 7500\\,\\mathrm{m}=3750\\,\\mathrm{m}$．\n答：此处海水深$3750\\,\\mathrm{m}$．\n分析：用公式v=[图]算出超声波从发出到接收传播的总路程，除以2即可得到此处海深．\n点评：超声波测距离利用的是声波的反射，速度乘以总时间算出的是来回的总路程，声源到障碍物的距离只为总路程的一半．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6b8fbb74b02ff04a18362bc6d7c34903",
+  "textHash": "99f444c1a0a7066c8ff8",
+  "crawledAt": "2026-12-12T09:30:45.841Z"
+}

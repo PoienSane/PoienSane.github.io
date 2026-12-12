@@ -1,0 +1,37 @@
+{
+  "id": "a8dd856761173c1273bfffc689857c3e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "17．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201607/139/2744a671.png\">如图甲所示，将边长为$10\\,\\mathrm{cm}$的正方体合金块，用细绳挂在轻质杠杆的A点处，在B点施加力$F_{1}=20\\,\\mathrm{N}$时，杠杆在水平位置平衡，合金块对水平地面的压强恰好为$3\\times 10^{3}\\,\\mathrm{Pa}$，撤去$\\mathrm{F_{1}}$，在B点施加力$\\mathrm{F_{2}}$时（如图乙所示），合金块对地面的压强为0．（$OB=3OA$，g取$10\\,\\mathrm{N/kg}$）<br>（1）画出$\\mathrm{F_{2}}$的力臂．<br>（2）求合金块的质量．<br>（3）求$\\mathrm{F_{2}}$的大小．",
+  "options": [],
+  "answer": "<b>分析</b> （1）力臂的画法：①首先根据杠杆的示意图，确定杠杆的支点．②确定力的作用点和力的方向，画出力的作用线．③从支点向力的作用线作垂线，支点到垂足的距离就是力臂．<br>（2）根据合金块对地面的压强，可求出其对地面的压力，则等于地面对物体的支持力，根据杠杆平衡条件：$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$，求出A点对杠杆的拉力，合金块重，$G=F_{\\text{支}}+F_{\\text{拉}}$，再利用$G=mg$求解质量；<br>（3）根据直角三角形$30^\\circ$角对应的直角边等于斜边的一半（即杠杆OB长度的一半）；<br>可求得$\\mathrm{F_{2}}$的力臂，再根据杠杆平衡条件：$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$，将已知数据代入，便可求出$\\mathrm{F_{2}}$的大小．</p><p><b>解答</b> 解：（1）延长力$\\mathrm{F_{2}}$的作用线，然后过支点O向力的作用线引垂线段OC，即为其力臂$\\mathrm{L_{2}}$，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201506/207/775606d4.png\"><br>（2）由p=$\\frac{F}{S}$得，地面对合金块的支持力<br>$F_{\\text{支}}=F_{\\text{压}}=pS=3\\times 10^{3}\\,\\mathrm{Pa}\\times$（$0.1\\,\\mathrm{m}$）$^{2}=30\\,\\mathrm{N}$，<br>由杠杆平衡条件：$F_{\\text{动}}\\,\\mathrm{L}_{\\text{动}}=F_{\\text{阻}}\\,\\mathrm{L}_{\\text{阻}}$，得<br>杠杆在A点受到的拉力$F_{\\text{拉}}=\\frac{{L}_{OB}}{{L}_{OA}}\\times F_{1}=\\frac{3OA}{OA}\\times 20\\,\\mathrm{N}=60\\,\\mathrm{N}$，<br>合金块重，$G=F_{\\text{支}}+F_{\\text{拉}}=30\\,\\mathrm{N}+60\\,\\mathrm{N}=90\\,\\mathrm{N}$，<br>由$G=mg$得，合金块的质量m=$\\frac{G}{g}=\\frac{90N}{10N/kg}=9\\,\\mathrm{kg}$，<br>（3）由于$\\mathrm{F_{2}}$与OB的夹角为$30^\\circ$，所以$\\mathrm{F_{2}}$的力臂为$L_{2}=\\frac{1}{2}OB=\\frac{3}{2}$OA<br>由杠杆平衡条件：$F_{2}\\,\\mathrm{L}_{2}=GL_{OA}$，得<br>$F_{2}=\\frac{{L}_{OA}}{{L}_{2}}$G=$\\frac{OA}{\\frac{3}{2}OA}\\times 90\\,\\mathrm{N}=60\\,\\mathrm{N}$<br>答：（1）见解答图．<br>（2）合金块的质量为$9\\,\\mathrm{kg}$．<br>（3）$\\mathrm{F_{2}}$的大小为$60\\,\\mathrm{N}$．</p><p><b>点评</b> 此题考查了对物体的受力分析、力臂的画法、力的合成，同时考查了有关压强公式的应用及杠杆平衡条件的应用，是一道综合性题目．同时还要求具备一定的数学能力，对学生来说有一定的拔高难度，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "17．[图]如图甲所示，将边长为$10\\,\\mathrm{cm}$的正方体合金块，用细绳挂在轻质杠杆的A点处，在B点施加力$F_{1}=20\\,\\mathrm{N}$时，杠杆在水平位置平衡，合金块对水平地面的压强恰好为$3\\times 10^{3}\\,\\mathrm{Pa}$，撤去$\\mathrm{F_{1}}$，在B点施加力$\\mathrm{F_{2}}$时（如图乙所示），合金块对地面的压强为0．（$OB=3OA$，g取$10\\,\\mathrm{N/kg}$）\n（1）画出$\\mathrm{F_{2}}$的力臂．\n（2）求合金块的质量．\n（3）求$\\mathrm{F_{2}}$的大小．",
+  "answerText": "分析 （1）力臂的画法：①首先根据杠杆的示意图，确定杠杆的支点．②确定力的作用点和力的方向，画出力的作用线．③从支点向力的作用线作垂线，支点到垂足的距离就是力臂．\n（2）根据合金块对地面的压强，可求出其对地面的压力，则等于地面对物体的支持力，根据杠杆平衡条件：$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$，求出A点对杠杆的拉力，合金块重，$G=F_{\\text{支}}+F_{\\text{拉}}$，再利用$G=mg$求解质量；\n（3）根据直角三角形$30^\\circ$角对应的直角边等于斜边的一半（即杠杆OB长度的一半）；\n可求得$\\mathrm{F_{2}}$的力臂，再根据杠杆平衡条件：$F_{1}\\,\\mathrm{L}_{1}=F_{2}\\,\\mathrm{L}_{2}$，将已知数据代入，便可求出$\\mathrm{F_{2}}$的大小．\n解答 解：（1）延长力$\\mathrm{F_{2}}$的作用线，然后过支点O向力的作用线引垂线段OC，即为其力臂$\\mathrm{L_{2}}$，如图所示：\n[图]\n（2）由p=$\\frac{F}{S}$得，地面对合金块的支持力\n$F_{\\text{支}}=F_{\\text{压}}=pS=3\\times 10^{3}\\,\\mathrm{Pa}\\times$（$0.1\\,\\mathrm{m}$）$^{2}=30\\,\\mathrm{N}$，\n由杠杆平衡条件：$F_{\\text{动}}\\,\\mathrm{L}_{\\text{动}}=F_{\\text{阻}}\\,\\mathrm{L}_{\\text{阻}}$，得\n杠杆在A点受到的拉力$F_{\\text{拉}}=\\frac{{L}_{OB}}{{L}_{OA}}\\times F_{1}=\\frac{3OA}{OA}\\times 20\\,\\mathrm{N}=60\\,\\mathrm{N}$，\n合金块重，$G=F_{\\text{支}}+F_{\\text{拉}}=30\\,\\mathrm{N}+60\\,\\mathrm{N}=90\\,\\mathrm{N}$，\n由$G=mg$得，合金块的质量m=$\\frac{G}{g}=\\frac{90N}{10N/kg}=9\\,\\mathrm{kg}$，\n（3）由于$\\mathrm{F_{2}}$与OB的夹角为$30^\\circ$，所以$\\mathrm{F_{2}}$的力臂为$L_{2}=\\frac{1}{2}OB=\\frac{3}{2}$OA\n由杠杆平衡条件：$F_{2}\\,\\mathrm{L}_{2}=GL_{OA}$，得\n$F_{2}=\\frac{{L}_{OA}}{{L}_{2}}$G=$\\frac{OA}{\\frac{3}{2}OA}\\times 90\\,\\mathrm{N}=60\\,\\mathrm{N}$\n答：（1）见解答图．\n（2）合金块的质量为$9\\,\\mathrm{kg}$．\n（3）$\\mathrm{F_{2}}$的大小为$60\\,\\mathrm{N}$．\n点评 此题考查了对物体的受力分析、力臂的画法、力的合成，同时考查了有关压强公式的应用及杠杆平衡条件的应用，是一道综合性题目．同时还要求具备一定的数学能力，对学生来说有一定的拔高难度，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201607/139/2744a671.png",
+      "local": "images/63/638258edfd98c9a60918c5834066f3e0ad3329e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201506/207/775606d4.png",
+      "local": "images/c6/c607798821eefb30130fc80897f126430218c05b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a8dd856761173c1273bfffc689857c3e",
+  "textHash": "3ba73cd2afcbacd57489",
+  "crawledAt": "2026-12-12T09:48:15.913Z"
+}

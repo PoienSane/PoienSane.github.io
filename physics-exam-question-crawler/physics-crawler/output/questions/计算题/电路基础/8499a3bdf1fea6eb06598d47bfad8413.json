@@ -1,0 +1,37 @@
+{
+  "id": "8499a3bdf1fea6eb06598d47bfad8413",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/528600c23cc5f.png\">如图所示，闭合开关S，如果$\\mathrm{A_{1}}$ 示数为 $0.5\\,\\mathrm{A}$，$\\mathrm{A_{2}}$示数为$0.4\\,\\mathrm{A}$，$\\mathrm{A_{3}}$ 示数为$0.7\\,\\mathrm{A}$，则通过灯 $\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流为多少A？</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528600c259677.png\">解：（1）分析电路结构，画出等效电路图如图所示；",
+  "analysis": "（2）由并联电路的电流特点知：<br>$I_{L2}+I_{L3}=I_{A1}=0.5\\,\\mathrm{A}$ ①，<br>$I_{L1}+I_{L2}=I_{A2}=0.4\\,\\mathrm{A}$ ②，<br>$I_{L1}+I_{L2}+I_{L3}=I_{A3}=0.7\\,\\mathrm{A}$ ③，<br>由①②③解得：$I_{L1}=0.2\\,\\mathrm{A}$，$I_{L2}=0.2\\,\\mathrm{A}$，$I_{L3}=0.3\\,\\mathrm{A}$；<br>答：通过灯 $\\mathrm{L_{1}}$的电流是$0.2\\,\\mathrm{A}$，通过灯$\\mathrm{L_{2}}$的电流是$0.2\\,\\mathrm{A}$，通过灯$\\mathrm{L_{3}}$的电流是$0.3\\,\\mathrm{A}$．<br>分析：（1）分析电路结构，画出等效电路图；<br>（2）根据并联电路的电流特点求出流过各灯的电流．<br>点评：本题考查了并联电路的电流特点，分析电路结构、明确各电路元件的连接方式是正确解题的前提，<br>熟练掌握并联电路的特点是正确解题的关键；电路结构分析由一定的难度，分析电路结构时要认真、细心．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，闭合开关S，如果$\\mathrm{A_{1}}$ 示数为 $0.5\\,\\mathrm{A}$，$\\mathrm{A_{2}}$示数为$0.4\\,\\mathrm{A}$，$\\mathrm{A_{3}}$ 示数为$0.7\\,\\mathrm{A}$，则通过灯 $\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流为多少A？",
+  "answerText": "[图]解：（1）分析电路结构，画出等效电路图如图所示； （2）由并联电路的电流特点知：\n$I_{L2}+I_{L3}=I_{A1}=0.5\\,\\mathrm{A}$ ①，\n$I_{L1}+I_{L2}=I_{A2}=0.4\\,\\mathrm{A}$ ②，\n$I_{L1}+I_{L2}+I_{L3}=I_{A3}=0.7\\,\\mathrm{A}$ ③，\n由①②③解得：$I_{L1}=0.2\\,\\mathrm{A}$，$I_{L2}=0.2\\,\\mathrm{A}$，$I_{L3}=0.3\\,\\mathrm{A}$；\n答：通过灯 $\\mathrm{L_{1}}$的电流是$0.2\\,\\mathrm{A}$，通过灯$\\mathrm{L_{2}}$的电流是$0.2\\,\\mathrm{A}$，通过灯$\\mathrm{L_{3}}$的电流是$0.3\\,\\mathrm{A}$．\n分析：（1）分析电路结构，画出等效电路图；\n（2）根据并联电路的电流特点求出流过各灯的电流．\n点评：本题考查了并联电路的电流特点，分析电路结构、明确各电路元件的连接方式是正确解题的前提，\n熟练掌握并联电路的特点是正确解题的关键；电路结构分析由一定的难度，分析电路结构时要认真、细心．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/528600c23cc5f.png",
+      "local": "images/53/535cc6b81b51874bdd7dde5e67df9a95c78af6d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528600c259677.png",
+      "local": "images/f3/f3ee164eaf7f6a0fe8d64fea6c3dbddc61a1d117.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8499a3bdf1fea6eb06598d47bfad8413",
+  "textHash": "b1ad48f14242ea78459e",
+  "crawledAt": "2026-12-12T09:41:48.744Z"
+}

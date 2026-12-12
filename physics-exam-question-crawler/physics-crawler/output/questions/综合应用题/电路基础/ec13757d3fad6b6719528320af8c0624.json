@@ -1,0 +1,65 @@
+{
+  "id": "ec13757d3fad6b6719528320af8c0624",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年福建省厦门市思明区中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图1是水果自动筛选装置，它能将质量小于一定标准的水果自动剔除，其原理如下：传送带上的水果经过检测点时，使压敏电阻R的阻值发生变化，AB间的电压也随之发生改变，当$U_{AB}$＜$3\\,\\mathrm{V}$时，机械装置启动，将质量不达标的小水果推出传送带，实现自动筛选功能．已知：电源电压为$12\\,\\mathrm{V}$，$R_{}=20\\,\\mathrm{\\Omega }$，压敏电阻R的阻值随压力变化关系如图2所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_ST/images0.png\"><br>求：<br>（1）当检测点上没有水果时，电路中的电流是多大？<br>（2）该装置能够剔除质量小于多少千克的水果？<br>（3）不同等级的水果筛选的质量标准是不同的．请你对电路进行改进，使该装置能够方便地改设不同的筛选标准．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由图2可知，当检测点上没有水果时压敏电阻的阻值，根据电阻的串联和欧姆定律求出电路中的电流；<br>（2）根据欧姆定律求出当$U_{AB}=3\\,\\mathrm{V}$时电路中的电流，利用串联电路的电压特点求出R两端的电压，利用欧姆定律求出R的阻值，由图2得出对应水果的压力，水平面上水果的重力和压力相等，根据$G=mg$求出对应水果的质量即可得出答案；<br>（3）可以从电路的组装和器材的选择等方面提出改进的方法．<br><em>解答：</em>解：（1）由图2可知，当检测点上没有水果时，$R_{1}=100\\,\\mathrm{\\Omega }$，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴根据欧姆定律可得，此时电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/1.png\">$=0.1\\,\\mathrm{A}$；<br>（2）当$U_{}=3\\,\\mathrm{V}$时，电路中的电流：<br>$I_{1}=I_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/3.png\">$=0.15\\,\\mathrm{A}$，<br>∵串联电路中总电压等于各分电压之和，<br>∴压敏电阻两端的电压：<br>$U_{1}=U-U_{}=12\\,\\mathrm{V}-3\\,\\mathrm{V}=9\\,\\mathrm{V}$，<br>压敏电阻的阻值：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/5.png\">$=60\\,\\mathrm{\\Omega }$，<br>查图表得$F=G=1\\,\\mathrm{N}$，<br>由$G=mg$可得，水果的质量：<br>m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/7.png\">$=0.1\\,\\mathrm{kg}$，<br>所以该装置能够剔除质量小于$0.1\\,\\mathrm{kg}$的水果；<br>（3）将$R_{}$改为可调电阻，如滑动变阻器、电阻箱，也可将变阻器与电流表串联连入电路，方便调节时观测．<br>答：（1）当检测点上没有水果时，电路中的电流是$0.1\\,\\mathrm{A}$；<br>（2）该装置能够剔除质量小于1千克的水果；<br>（3）将$R_{}$改为可调电阻，如滑动变阻器、电阻箱，也可将变阻器与电流表串联连入电路，方便调节时观测．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是根据题意得出剔除水果时$R_{}$两端的电压和从图象中得出相关的信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图1是水果自动筛选装置，它能将质量小于一定标准的水果自动剔除，其原理如下：传送带上的水果经过检测点时，使压敏电阻R的阻值发生变化，AB间的电压也随之发生改变，当$U_{AB}$＜$3\\,\\mathrm{V}$时，机械装置启动，将质量不达标的小水果推出传送带，实现自动筛选功能．已知：电源电压为$12\\,\\mathrm{V}$，$R_{}=20\\,\\mathrm{\\Omega }$，压敏电阻R的阻值随压力变化关系如图2所示．\n[图]\n求：\n（1）当检测点上没有水果时，电路中的电流是多大？\n（2）该装置能够剔除质量小于多少千克的水果？\n（3）不同等级的水果筛选的质量标准是不同的．请你对电路进行改进，使该装置能够方便地改设不同的筛选标准．",
+  "answerText": "分析：（1）由图2可知，当检测点上没有水果时压敏电阻的阻值，根据电阻的串联和欧姆定律求出电路中的电流；\n（2）根据欧姆定律求出当$U_{AB}=3\\,\\mathrm{V}$时电路中的电流，利用串联电路的电压特点求出R两端的电压，利用欧姆定律求出R的阻值，由图2得出对应水果的压力，水平面上水果的重力和压力相等，根据$G=mg$求出对应水果的质量即可得出答案；\n（3）可以从电路的组装和器材的选择等方面提出改进的方法．\n解答：解：（1）由图2可知，当检测点上没有水果时，$R_{1}=100\\,\\mathrm{\\Omega }$，\n∵串联电路中总电阻等于各分电阻之和，\n∴根据欧姆定律可得，此时电路中的电流：\nI=[图]$=$[图]$=0.1\\,\\mathrm{A}$；\n（2）当$U_{}=3\\,\\mathrm{V}$时，电路中的电流：\n$I_{1}=I_{}=$[图]$=$[图]$=0.15\\,\\mathrm{A}$，\n∵串联电路中总电压等于各分电压之和，\n∴压敏电阻两端的电压：\n$U_{1}=U-U_{}=12\\,\\mathrm{V}-3\\,\\mathrm{V}=9\\,\\mathrm{V}$，\n压敏电阻的阻值：\n$R_{1}=$[图]$=$[图]$=60\\,\\mathrm{\\Omega }$，\n查图表得$F=G=1\\,\\mathrm{N}$，\n由$G=mg$可得，水果的质量：\nm=[图]$=$[图]$=0.1\\,\\mathrm{kg}$，\n所以该装置能够剔除质量小于$0.1\\,\\mathrm{kg}$的水果；\n（3）将$R_{}$改为可调电阻，如滑动变阻器、电阻箱，也可将变阻器与电流表串联连入电路，方便调节时观测．\n答：（1）当检测点上没有水果时，电路中的电流是$0.1\\,\\mathrm{A}$；\n（2）该装置能够剔除质量小于1千克的水果；\n（3）将$R_{}$改为可调电阻，如滑动变阻器、电阻箱，也可将变阻器与电流表串联连入电路，方便调节时观测．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是根据题意得出剔除水果时$R_{}$两端的电压和从图象中得出相关的信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_ST/images0.png",
+      "local": "images/3e/3ed8424338d3cbc54bd7ef5ac34352b158bf8939.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/0.png",
+      "local": "images/e3/e30cdb306066e513ed1f0ffb66e29c6496b55030.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/1.png",
+      "local": "images/af/af3cffa54bdbc5179535f61ef5e7696e813cf6f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/2.png",
+      "local": "images/90/902456a856a7e8cb1e8500bdc1e7b3c9664d0b6f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/3.png",
+      "local": "images/96/96fba2deba3d084b48942c2970d57d2d93d62142.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/4.png",
+      "local": "images/49/495d8c6807a7dbbc1d50d9f7e2fd1305be5bd7e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/5.png",
+      "local": "images/c6/c6ed1a47fefccfd54a579e4a5b6315a673f62d76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/6.png",
+      "local": "images/5f/5f9abfa7f7a4131bf8ba24c0f1ed13b90d4df387.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150743549269125/SYS201310241507435492691032_DA/7.png",
+      "local": "images/54/541dd2b6710480a5e410f4e3961ee4c77b36f8d2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ec13757d3fad6b6719528320af8c0624",
+  "textHash": "deae499fc4b6cfe1c068",
+  "crawledAt": "2026-12-12T09:49:47.158Z"
+}

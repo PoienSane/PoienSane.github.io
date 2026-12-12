@@ -1,0 +1,45 @@
+{
+  "id": "3b48416f664df2f094c31559ade6a263",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>将灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联在电路中，灯$\\mathrm{L_{1}}$较亮，灯$\\mathrm{L_{2}}$较暗，原因是$R_{1}&gt;R_{2}$，则通过这两盏灯的电流和灯两端的电压的关系，正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$I_{1}&gt;I_{2}$ $U_{1}&lt;U_{2}$"
+    },
+    {
+      "label": "B",
+      "html": "$I_{1}&lt;I_{2}$ $U_{1}=U_{2}$"
+    },
+    {
+      "label": "C",
+      "html": "$I_{I}=I_{2}$ $U_{1}&gt;U_{2}$"
+    },
+    {
+      "label": "D",
+      "html": "无法确定"
+    }
+  ],
+  "answer": "C",
+  "analysis": "$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，则流过$\\mathrm{L_{1}}$的电流$I_{I}$和流过$\\mathrm{L_{2}}$的电流$\\mathrm{I_{2}}$相等，即$I_{1}=I_{2}$。再根据欧姆定律的变形 $U=IR$ ，且$1_{1}=I_{2}$、$R_{1}&gt;R_{2}$；可得$U_{1}&gt;U_{2}$",
+  "answerIsImage": false,
+  "stemText": "将灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联在电路中，灯$\\mathrm{L_{1}}$较亮，灯$\\mathrm{L_{2}}$较暗，原因是$R_{1}>R_{2}$，则通过这两盏灯的电流和灯两端的电压的关系，正确的是",
+  "answerText": "C $\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，则流过$\\mathrm{L_{1}}$的电流$I_{I}$和流过$\\mathrm{L_{2}}$的电流$\\mathrm{I_{2}}$相等，即$I_{1}=I_{2}$。再根据欧姆定律的变形 $U=IR$ ，且$1_{1}=I_{2}$、$R_{1}>R_{2}$；可得$U_{1}>U_{2}$",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_3b48416f664df2f094c31559ade6a263",
+  "textHash": "1134a6eabcdbc9d2f4cd",
+  "crawledAt": "2026-12-12T10:01:22.592Z"
+}

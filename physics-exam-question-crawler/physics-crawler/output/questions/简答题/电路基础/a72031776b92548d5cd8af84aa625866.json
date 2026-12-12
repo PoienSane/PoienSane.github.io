@@ -1,0 +1,33 @@
+{
+  "id": "a72031776b92548d5cd8af84aa625866",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压保持不变，闭合开关S后，滑动变阻器$\\mathrm{R_{0}}$的滑片P在移动过程中，电压表的变化范围是0～$4\\,\\mathrm{V}$，电流表的变化范围是0.5～$1\\,\\mathrm{A}$．求：<br>（1）电阻R的阻值；<br>（2）$\\mathrm{R_{0}}$的最大阻值；<br>（3）电源的电压．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100900073503229.png\"></p>",
+  "options": [],
+  "answer": "由电路图可知，电阻R与滑动变阻器$\\mathrm{R_{0}}$串联，电压表测$\\mathrm{R_{0}}$两端的电压，电流表测电路中的电流．<br>（1）当滑动变阻器接入电路中的电阻为0时，电压表的示数为$0\\,\\mathrm{V}$，电流表的示数$I_{1}=1\\,\\mathrm{A}$最大，<br>由I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可得，电源的电压：<br>$U=I_{1}R=1\\,\\mathrm{A}\\times R$，<br>当滑动变阻器接入电路中的电阻最大时，电压表的示数$U_{0}=4\\,\\mathrm{V}$最大，电流表的示数$I_{2}=0.5\\,\\mathrm{A}$最小，<br>∵串联电路中总电压等于各分电压之和，<br>∴电源的电压：<br>$U=I_{2}R+U_{0}=0.5\\,\\mathrm{A}\\times R+4\\,\\mathrm{V}$，<br>∵电源的电压不变，<br>∴$0.5\\,\\mathrm{A}\\times R+4\\,\\mathrm{V}=1\\,\\mathrm{A}\\times R$，<br>解得：$R=8\\,\\mathrm{\\Omega }$；<br>（2）滑动变阻器的最大阻值：<br>$R_{0}=$<table><tbody><tr><td>U0</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=8\\,\\mathrm{\\Omega }$；<br>（3）电源的电压：<br>$U=I_{1}R=1\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$．<br>答：（1）电阻R的阻值为$8\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{R_{0}}$的最大阻值为$8\\,\\mathrm{\\Omega }$；<br>（3）电源的电压为$8\\,\\mathrm{V}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，闭合开关S后，滑动变阻器$\\mathrm{R_{0}}$的滑片P在移动过程中，电压表的变化范围是0～$4\\,\\mathrm{V}$，电流表的变化范围是0.5～$1\\,\\mathrm{A}$．求：\n（1）电阻R的阻值；\n（2）$\\mathrm{R_{0}}$的最大阻值；\n（3）电源的电压．\n[图]",
+  "answerText": "由电路图可知，电阻R与滑动变阻器$\\mathrm{R_{0}}$串联，电压表测$\\mathrm{R_{0}}$两端的电压，电流表测电路中的电流．\n（1）当滑动变阻器接入电路中的电阻为0时，电压表的示数为$0\\,\\mathrm{V}$，电流表的示数$I_{1}=1\\,\\mathrm{A}$最大，\n由I=U | \nR | \n可得，电源的电压：\n$U=I_{1}R=1\\,\\mathrm{A}\\times R$，\n当滑动变阻器接入电路中的电阻最大时，电压表的示数$U_{0}=4\\,\\mathrm{V}$最大，电流表的示数$I_{2}=0.5\\,\\mathrm{A}$最小，\n∵串联电路中总电压等于各分电压之和，\n∴电源的电压：\n$U=I_{2}R+U_{0}=0.5\\,\\mathrm{A}\\times R+4\\,\\mathrm{V}$，\n∵电源的电压不变，\n∴$0.5\\,\\mathrm{A}\\times R+4\\,\\mathrm{V}=1\\,\\mathrm{A}\\times R$，\n解得：$R=8\\,\\mathrm{\\Omega }$；\n（2）滑动变阻器的最大阻值：\n$R_{0}=$U0 | \nI2 | \n$=$$4\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=8\\,\\mathrm{\\Omega }$；\n（3）电源的电压：\n$U=I_{1}R=1\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$．\n答：（1）电阻R的阻值为$8\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{R_{0}}$的最大阻值为$8\\,\\mathrm{\\Omega }$；\n（3）电源的电压为$8\\,\\mathrm{V}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100900073503229.png",
+      "local": "images/41/4179ee84548cde1291ade7b8c3b466737b38f75d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a72031776b92548d5cd8af84aa625866",
+  "textHash": "ecdbb3772b35722d005c",
+  "crawledAt": "2026-12-12T09:28:33.500Z"
+}

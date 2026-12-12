@@ -1,0 +1,33 @@
+{
+  "id": "973ee430ba423aebe5b3670249da45c9",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/34/e87a33f2.png\">（2008?丰台区二模）如图所示电路，电源电压保持不变，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压分别是$2\\,\\mathrm{V}$、$10\\,\\mathrm{V}$．闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，调节滑动变阻器使其阻值为$12\\,\\mathrm{\\Omega }$时，两灯均正常发光；再闭合$\\mathrm{S_{2}}$，调节滑动变阻器使其阻值为$18\\,\\mathrm{\\Omega }$时，$\\mathrm{L_{2}}$仍能正常发光，下列选项正确的是（ ）</p><p>A．电流表示数变小，$\\mathrm{L_{1}}$正常发光时的阻值为$6\\Omega B$．电流表示数变大，$\\mathrm{L_{2}}$正常发光时的阻值为$18\\Omega C$．电流表示数不变，$\\mathrm{L_{1}}$正常发光时的阻值为$12\\Omega D$．电流表示数不变，$\\mathrm{L_{2}}$正常发光时的阻值为$30\\,\\mathrm{\\Omega }$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>开关$\\mathrm{S_{2}}$断开时，两盏灯和滑动变阻器串联，开关$\\mathrm{S_{2}}$闭合后，灯$\\mathrm{L_{1}}$被短路，灯$\\mathrm{L_{1}}$与滑动变阻器串联，根据$\\mathrm{L_{2}}$仍能正常发光，判断电路中电流的变化；利用电源电压保持不变，根据串联电路的电压特点和欧姆定律求出电源的电压，进一步根据R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>求出$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的阻值．</p><p><em>解答：</em>解：因电源的电压不变，无论断开还是闭合$\\mathrm{S_{2}}$，$\\mathrm{L_{2}}$能正常发光，则电路中的电流不变，即电流表的示数不变；<br>开关$\\mathrm{S_{2}}$断开时，两盏灯和滑动变阻器串联，则有$U=U_{1}+U_{2}+IR_{\\text{滑}}$<br>开关$\\mathrm{S_{2}}$闭合后，灯$\\mathrm{L_{1}}$与滑动变阻器串联，则有$U=U_{2}+IR_{\\text{滑}}$′<br>所以I=<table><tbody><tr><td>U1</td></tr><tr><td><table><tbody><tr><td>R</td><td>′滑</td></tr></tbody></table>-R滑</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$18\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>A，<br>$\\mathrm{L_{1}}$正常发光时的阻值为$R_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td><table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>A</td></tr></tbody></table>$=6\\,\\mathrm{\\Omega }$，<br>$\\mathrm{L_{2}}$正常发光时的阻值为$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$10\\,\\mathrm{V}$</td></tr><tr><td><table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>A</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$．<br>故选D．</p><p><em>点评：</em>本题主要考查识别电路、滑动变阻器的使用、电流表的使用、欧姆定律的应用，关键是根据灯泡正常发光时的电流不变，判断电路中的电流不变．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?丰台区二模）如图所示电路，电源电压保持不变，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压分别是$2\\,\\mathrm{V}$、$10\\,\\mathrm{V}$．闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，调节滑动变阻器使其阻值为$12\\,\\mathrm{\\Omega }$时，两灯均正常发光；再闭合$\\mathrm{S_{2}}$，调节滑动变阻器使其阻值为$18\\,\\mathrm{\\Omega }$时，$\\mathrm{L_{2}}$仍能正常发光，下列选项正确的是（ ）\nA．电流表示数变小，$\\mathrm{L_{1}}$正常发光时的阻值为$6\\Omega B$．电流表示数变大，$\\mathrm{L_{2}}$正常发光时的阻值为$18\\Omega C$．电流表示数不变，$\\mathrm{L_{1}}$正常发光时的阻值为$12\\Omega D$．电流表示数不变，$\\mathrm{L_{2}}$正常发光时的阻值为$30\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：开关$\\mathrm{S_{2}}$断开时，两盏灯和滑动变阻器串联，开关$\\mathrm{S_{2}}$闭合后，灯$\\mathrm{L_{1}}$被短路，灯$\\mathrm{L_{1}}$与滑动变阻器串联，根据$\\mathrm{L_{2}}$仍能正常发光，判断电路中电流的变化；利用电源电压保持不变，根据串联电路的电压特点和欧姆定律求出电源的电压，进一步根据R=U | \nI | \n求出$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的阻值．\n解答：解：因电源的电压不变，无论断开还是闭合$\\mathrm{S_{2}}$，$\\mathrm{L_{2}}$能正常发光，则电路中的电流不变，即电流表的示数不变；\n开关$\\mathrm{S_{2}}$断开时，两盏灯和滑动变阻器串联，则有$U=U_{1}+U_{2}+IR_{\\text{滑}}$\n开关$\\mathrm{S_{2}}$闭合后，灯$\\mathrm{L_{1}}$与滑动变阻器串联，则有$U=U_{2}+IR_{\\text{滑}}$′\n所以I=U1 | \nR | ′滑 | \n-R滑 | \n$=$$2\\,\\mathrm{V}$ | \n$18\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }$ | \n$=$1 | \n3 | \nA，\n$\\mathrm{L_{1}}$正常发光时的阻值为$R_{1}=$U1 | \nI | \n$=$$2\\,\\mathrm{V}$ | \n1 | \n3 | \nA | \n$=6\\,\\mathrm{\\Omega }$，\n$\\mathrm{L_{2}}$正常发光时的阻值为$R_{2}=$U2 | \nI | \n$=$$10\\,\\mathrm{V}$ | \n1 | \n3 | \nA | \n$=30\\,\\mathrm{\\Omega }$．\n故选D．\n点评：本题主要考查识别电路、滑动变阻器的使用、电流表的使用、欧姆定律的应用，关键是根据灯泡正常发光时的电流不变，判断电路中的电流不变．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/34/e87a33f2.png",
+      "local": "images/7c/7ce5b34df6b5b94c25ab0bfcc9b094f41fa6eae4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_973ee430ba423aebe5b3670249da45c9",
+  "textHash": "ba62ea7c813bf1ee9c02",
+  "crawledAt": "2026-12-12T09:07:15.288Z"
+}

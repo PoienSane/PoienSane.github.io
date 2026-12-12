@@ -1,0 +1,33 @@
+{
+  "id": "3f24c4ea487be91d1d056783e8d39fd3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/137/39e6d8ee.png\">在如图所示的电路中，电源电压保持不变，开关S闭合后，电流表指针明显偏转，电压表指针没有偏转，则此电路的故障是（ ）<table><tbody><tr><td></td><td>A．</td><td>滑动变阻器$\\mathrm{R_{1}}$短路</td><td></td><td>B．</td><td>电阻$\\mathrm{R_{2}}$短路</td></tr><tr><td></td><td>C．</td><td>滑动变阻器$\\mathrm{R_{1}}$断路</td><td></td><td>D．</td><td>电阻$\\mathrm{R_{2}}$断路</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，逐个分析每个选项找出符合要求的选项．</p><p><b>解答</b> 解：A．如果变阻器$\\mathrm{R_{1}}$短路，电压表测电源的电压，电流表测电路中的电流，故A不符合题意；<br>B．电阻$\\mathrm{R_{2}}$短路时，电压表被短路无示数，电流表指针明显偏转，故B符合题意；<br>C．变阻器$\\mathrm{R_{1}}$断路，电路断路，电压表和电流表均无示数，故C不符合题意；<br>D．电阻$\\mathrm{R_{2}}$断路，电路断路，电流表无示数，电压表测电源的电压，故D不符合题意．<br>故选B．</p><p><b>点评</b> 电路故障问题是电学测试中经常考查的问题．解决的一般步骤是将每个选项代入题目，根据应该出现的现象和题目中描述的现象进行对比，符合题意的即为正确答案．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]在如图所示的电路中，电源电压保持不变，开关S闭合后，电流表指针明显偏转，电压表指针没有偏转，则此电路的故障是（ ） | A． | 滑动变阻器$\\mathrm{R_{1}}$短路 | | B． | 电阻$\\mathrm{R_{2}}$短路 | \n | C． | 滑动变阻器$\\mathrm{R_{1}}$断路 | | D． | 电阻$\\mathrm{R_{2}}$断路 |",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，逐个分析每个选项找出符合要求的选项．\n解答 解：A．如果变阻器$\\mathrm{R_{1}}$短路，电压表测电源的电压，电流表测电路中的电流，故A不符合题意；\nB．电阻$\\mathrm{R_{2}}$短路时，电压表被短路无示数，电流表指针明显偏转，故B符合题意；\nC．变阻器$\\mathrm{R_{1}}$断路，电路断路，电压表和电流表均无示数，故C不符合题意；\nD．电阻$\\mathrm{R_{2}}$断路，电路断路，电流表无示数，电压表测电源的电压，故D不符合题意．\n故选B．\n点评 电路故障问题是电学测试中经常考查的问题．解决的一般步骤是将每个选项代入题目，根据应该出现的现象和题目中描述的现象进行对比，符合题意的即为正确答案．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/137/39e6d8ee.png",
+      "local": "images/8c/8c008740112ca7a29a9bc4322a6c8f90cb71452d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3f24c4ea487be91d1d056783e8d39fd3",
+  "textHash": "83dae74b2b7b3b129252",
+  "crawledAt": "2026-12-12T08:55:29.602Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "807a91ce139cee619261959bfc566416",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "力与运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>7、小明和小红用向上的力共同提起一桶水，已知桶和水共重$200\\,\\mathrm{N}$，小明的拉力为$120\\,\\mathrm{N}$，小红的拉力为$90\\,\\mathrm{N}$，那么这桶水所受的合力大小为$10\\,\\mathrm{N}$，方向竖直向上．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>本题为同一直线上的三力合成，在做题时应该首先对物体进行正确的受力分析：重力、小明的拉力、小红的拉力．然后求出任意两个力的合力后，用这个合力再与第三个力求合力．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201109/6/7409727f.png\">解：对水桶进行受力分析如下图：<br>向上的分别为小明的拉力$F_{1}=120\\,\\mathrm{N}$，和小红的拉力$F_{2}=90\\,\\mathrm{N}$，向下的是重力$G=200\\,\\mathrm{N}$．<br>先求小红和小明的拉力之和：$F=F_{1}+F_{2}=120\\,\\mathrm{N}+90\\,\\mathrm{N}=210\\,\\mathrm{N}$．<br>然后再求$F_{\\text{合}}=F-G=210\\,\\mathrm{N}-200\\,\\mathrm{N}=10\\,\\mathrm{N}$，方向与较大的拉力之和的方向相同为竖直向上．<br>故答案为：10，竖直向上．</p><p><em>点评：</em>此类型题目的解题关键是要正确的进行物体的受力分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "7、小明和小红用向上的力共同提起一桶水，已知桶和水共重$200\\,\\mathrm{N}$，小明的拉力为$120\\,\\mathrm{N}$，小红的拉力为$90\\,\\mathrm{N}$，那么这桶水所受的合力大小为$10\\,\\mathrm{N}$，方向竖直向上．",
+  "answerText": "分析：本题为同一直线上的三力合成，在做题时应该首先对物体进行正确的受力分析：重力、小明的拉力、小红的拉力．然后求出任意两个力的合力后，用这个合力再与第三个力求合力．\n解答：[图]解：对水桶进行受力分析如下图：\n向上的分别为小明的拉力$F_{1}=120\\,\\mathrm{N}$，和小红的拉力$F_{2}=90\\,\\mathrm{N}$，向下的是重力$G=200\\,\\mathrm{N}$．\n先求小红和小明的拉力之和：$F=F_{1}+F_{2}=120\\,\\mathrm{N}+90\\,\\mathrm{N}=210\\,\\mathrm{N}$．\n然后再求$F_{\\text{合}}=F-G=210\\,\\mathrm{N}-200\\,\\mathrm{N}=10\\,\\mathrm{N}$，方向与较大的拉力之和的方向相同为竖直向上．\n故答案为：10，竖直向上．\n点评：此类型题目的解题关键是要正确的进行物体的受力分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201109/6/7409727f.png",
+      "local": "images/ab/abba72c2ec418ae2d63c429504f4ca42968918f7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_807a91ce139cee619261959bfc566416",
+  "textHash": "4226eb17e2fe976758b4",
+  "crawledAt": "2026-12-11T14:03:38.006Z"
+}

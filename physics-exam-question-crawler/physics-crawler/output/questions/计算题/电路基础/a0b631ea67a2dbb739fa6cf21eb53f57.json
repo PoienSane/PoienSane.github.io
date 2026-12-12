@@ -1,0 +1,33 @@
+{
+  "id": "a0b631ea67a2dbb739fa6cf21eb53f57",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/52/0812858e.png\">如图所示电路，电源两端的电压为$6\\,\\mathrm{V}$且恒定不变，其中电阻$R_{1}=5\\,\\mathrm{\\Omega }$．当开关闭合后，电流表的示数为$0.2\\,\\mathrm{A}$．求：<br>（1）电阻$\\mathrm{R_{2}}$的阻值．<br>（2）通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量$\\mathrm{Q_{2}}$．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流．<br>（1）根据欧姆定律求出电路中的总电阻，利用电阻的串联求出电阻$\\mathrm{R_{2}}$的阻值；<br>（2）根据$Q=I^{2}Rt$求出通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流．<br>（1）由I=$\\frac{U}{R}$可得，电路中的总电阻：<br>R=$\\frac{U}{I}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，电阻$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=R-R_{1}=30\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$；<br>（2）通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量：<br>$Q_{2}=I^{2}R_{2}\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 25\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=10\\,\\mathrm{J}$．<br>答：（1）电阻$\\mathrm{R_{2}}$的阻值为$25\\,\\mathrm{\\Omega }$；<br>（2）通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量为$10\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律、焦耳定律的应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．[图]如图所示电路，电源两端的电压为$6\\,\\mathrm{V}$且恒定不变，其中电阻$R_{1}=5\\,\\mathrm{\\Omega }$．当开关闭合后，电流表的示数为$0.2\\,\\mathrm{A}$．求：\n（1）电阻$\\mathrm{R_{2}}$的阻值．\n（2）通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量$\\mathrm{Q_{2}}$．",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流．\n（1）根据欧姆定律求出电路中的总电阻，利用电阻的串联求出电阻$\\mathrm{R_{2}}$的阻值；\n（2）根据$Q=I^{2}Rt$求出通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量．\n解答 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流．\n（1）由I=$\\frac{U}{R}$可得，电路中的总电阻：\nR=$\\frac{U}{I}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$，\n因串联电路中总电阻等于各分电阻之和，\n所以，电阻$\\mathrm{R_{2}}$的阻值：\n$R_{2}=R-R_{1}=30\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$；\n（2）通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量：\n$Q_{2}=I^{2}R_{2}\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 25\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=10\\,\\mathrm{J}$．\n答：（1）电阻$\\mathrm{R_{2}}$的阻值为$25\\,\\mathrm{\\Omega }$；\n（2）通电10秒钟电阻$\\mathrm{R_{2}}$上产生的热量为$10\\,\\mathrm{J}$．\n点评 本题考查了串联电路的特点和欧姆定律、焦耳定律的应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/52/0812858e.png",
+      "local": "images/4d/4d9eb18c80bfc54de89d570ddc4d6ca1c83c4cfa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a0b631ea67a2dbb739fa6cf21eb53f57",
+  "textHash": "0f9686cb453a04360fcf",
+  "crawledAt": "2026-12-12T09:12:50.240Z"
+}

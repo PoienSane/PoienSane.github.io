@@ -1,0 +1,49 @@
+{
+  "id": "9ac8bcaf8909dc1a0e6137386d08d007",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年实验中学八年级（下）期中物理质量检测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "有一个标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，当把它接入$12\\,\\mathrm{V}$的电源时，要使其正常发光，应怎么办？（通过计算说明）请画出相应的电路图．",
+  "options": [],
+  "answer": "<em>分析：</em>由题意可知，电源电压大于灯泡的额定电压，故应串联一个电阻分压；由电压关系可知应分电压的数值，由欧姆定律可求得电路中的电流，则可求得串联电阻的阻值．<br><em>解答：</em>解：因电源电压大于灯泡的额定电压，故应串联一分压电阻进行分压；电路图如图：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/images0.png\"><br>串联电阻应分电压$U_{R}=U-U_{L}=12\\,\\mathrm{V}-6\\,\\mathrm{V}=6\\,\\mathrm{V}$；<br>由欧姆定律可得，电路中电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/1.png\">$=0.5\\,\\mathrm{A}$；<br>则串联电阻的阻值R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/3.png\">$=12\\,\\mathrm{\\Omega }$；<br>故应串联一个$12\\,\\mathrm{\\Omega }$的电阻．<br><em>点评：</em>本题考查串联电路的电流规律、欧姆定律的应用，要求能在学习中将相关的物理知识加以灵活应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一个标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，当把它接入$12\\,\\mathrm{V}$的电源时，要使其正常发光，应怎么办？（通过计算说明）请画出相应的电路图．",
+  "answerText": "分析：由题意可知，电源电压大于灯泡的额定电压，故应串联一个电阻分压；由电压关系可知应分电压的数值，由欧姆定律可求得电路中的电流，则可求得串联电阻的阻值．\n解答：解：因电源电压大于灯泡的额定电压，故应串联一分压电阻进行分压；电路图如图：\n[图]\n串联电阻应分电压$U_{R}=U-U_{L}=12\\,\\mathrm{V}-6\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n由欧姆定律可得，电路中电流I=[图]$=$[图]$=0.5\\,\\mathrm{A}$；\n则串联电阻的阻值R=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n故应串联一个$12\\,\\mathrm{\\Omega }$的电阻．\n点评：本题考查串联电路的电流规律、欧姆定律的应用，要求能在学习中将相关的物理知识加以灵活应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/images0.png",
+      "local": "images/b2/b259b58119a6c93012ca16209b783522b810c83f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/0.png",
+      "local": "images/63/63d58738543a386d063918390edb482c42662eed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/1.png",
+      "local": "images/1b/1ba9b98f28220e5774dc1972cd2e577a352662eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/2.png",
+      "local": "images/e1/e1a85eea6c50fd8aaebef15c3a88b74efc45f95f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788022_DA/3.png",
+      "local": "images/83/83670f7228c98f74776031932b0970a4addd7241.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9ac8bcaf8909dc1a0e6137386d08d007",
+  "textHash": "f3ad8e656f8fa9c1f4ed",
+  "crawledAt": "2026-12-12T09:01:32.152Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2c165b8cbc07ce8fd09361948ea3d571",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285ae3a3a949.png\">图示电路中，$R_{1}=10\\,\\mathrm{\\Omega }$，电源电压为$10\\,\\mathrm{V}$，且保持不变，电流表的量程为0～$3\\,\\mathrm{A}$，滑动变阻器的铭牌上标有“$2\\,\\mathrm{A}$ $20\\,\\mathrm{\\Omega }$”字样，则按操作规程，当开关S闭合时，电流表的示数应为________A；为保证电流表的安全使用，滑动变阻器连入电路中的电阻应不小于________$\\Omega$．</p>",
+  "options": [],
+  "answer": "1.5 5",
+  "analysis": "分析：要解决此题，需要掌握欧姆定律公式及其变形公式：I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">、R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">、$U=IR$；<br>掌握并联电路中电压和电流的特点：各支路两端的电压相等；干路电流等于各支路电流之和；<br>要知道滑动变阻器上“$2\\,\\mathrm{A}$ $20\\,\\mathrm{\\Omega }$”表示允许通过的最大电流是$2\\,\\mathrm{A}$、滑动变阻器的最大阻值是$20\\,\\mathrm{\\Omega }$；<br>当通过滑动变阻器的最大电流为$2\\,\\mathrm{A}$时，干路电流为$3\\,\\mathrm{A}$，求出此时滑动变阻器连入的最小阻值．<br>解答：∵$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，<br>∴$U_{1}=U_{2}=U=10\\,\\mathrm{V}$<img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285ae3a52aec.png\">，<br>按操作规程，当开关S闭合时，滑片在最右端，$\\mathrm{R_{2}}$的阻值最大为$20\\,\\mathrm{\\Omega }$，<br>干路中的电流为：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/18739.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/19017.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/244085.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/228192.png\">$=1.5\\,\\mathrm{A}$；<br>由题意知，滑动变阻器允许通过的电流为$2\\,\\mathrm{A}$，此时电路中的最大电流为$3\\,\\mathrm{A}$，<br>所以滑动变阻器允许的最小阻值为：$R_{\\text{最小}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/236304.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/259778.png\">$=5\\,\\mathrm{\\Omega }$．<br>故答案为：1.5，5．<br>点评：本题主要考查了滑动变阻器的使用、并联电路的特点、欧姆定律的灵活运用．难点是确定滑动变阻器连入的最小阻值．",
+  "answerIsImage": false,
+  "stemText": "[图]图示电路中，$R_{1}=10\\,\\mathrm{\\Omega }$，电源电压为$10\\,\\mathrm{V}$，且保持不变，电流表的量程为0～$3\\,\\mathrm{A}$，滑动变阻器的铭牌上标有“$2\\,\\mathrm{A}$ $20\\,\\mathrm{\\Omega }$”字样，则按操作规程，当开关S闭合时，电流表的示数应为________A；为保证电流表的安全使用，滑动变阻器连入电路中的电阻应不小于________$\\Omega$．",
+  "answerText": "1.5 5 分析：要解决此题，需要掌握欧姆定律公式及其变形公式：I=[图]、R=[图]、$U=IR$；\n掌握并联电路中电压和电流的特点：各支路两端的电压相等；干路电流等于各支路电流之和；\n要知道滑动变阻器上“$2\\,\\mathrm{A}$ $20\\,\\mathrm{\\Omega }$”表示允许通过的最大电流是$2\\,\\mathrm{A}$、滑动变阻器的最大阻值是$20\\,\\mathrm{\\Omega }$；\n当通过滑动变阻器的最大电流为$2\\,\\mathrm{A}$时，干路电流为$3\\,\\mathrm{A}$，求出此时滑动变阻器连入的最小阻值．\n解答：∵$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，\n∴$U_{1}=U_{2}=U=10\\,\\mathrm{V}$[图]，\n按操作规程，当开关S闭合时，滑片在最右端，$\\mathrm{R_{2}}$的阻值最大为$20\\,\\mathrm{\\Omega }$，\n干路中的电流为：\nI=[图]+[图]$=$[图]+[图]$=1.5\\,\\mathrm{A}$；\n由题意知，滑动变阻器允许通过的电流为$2\\,\\mathrm{A}$，此时电路中的最大电流为$3\\,\\mathrm{A}$，\n所以滑动变阻器允许的最小阻值为：$R_{\\text{最小}}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$．\n故答案为：1.5，5．\n点评：本题主要考查了滑动变阻器的使用、并联电路的特点、欧姆定律的灵活运用．难点是确定滑动变阻器连入的最小阻值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285ae3a3a949.png",
+      "local": "images/61/6120a49687079ced0ba2cf15a52fecd15625d5f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285ae3a52aec.png",
+      "local": "images/ab/ab3385ae12290b41ccac215552ef065a82307d03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18739.png",
+      "local": "images/d8/d866c9d29554a79d5fae14f83a5234c7a901e970.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19017.png",
+      "local": "images/1c/1c87ee164f8e0c58c70c80221691c6209f4f47ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/244085.png",
+      "local": "images/71/71dddb7d59af483142b6ecbf1de39f8f5e5e2b19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228192.png",
+      "local": "images/61/613eda2e67f9fcbd165114d9bb043bf5a2d478cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/236304.png",
+      "local": "images/5e/5e723b95b7345ea266fa9d3574e9f032629bb50c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/259778.png",
+      "local": "images/e7/e7a80abd5ec8f66b441d6f7df3da0017b101044b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2c165b8cbc07ce8fd09361948ea3d571",
+  "textHash": "1f366fd7f2bfbdab2619",
+  "crawledAt": "2026-12-12T09:41:03.901Z"
+}

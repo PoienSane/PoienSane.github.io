@@ -1,0 +1,105 @@
+{
+  "id": "c8c11eeaf1b9acdf71f662c9d4a173a2",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市顺义区中考物理二模试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压一定，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$为两个未知阻值的定值电阻，$\\mathrm{R_{3}}$是滑动变阻器．闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$后，$\\mathrm{R_{1}}$消耗的实际电功率$\\mathrm{P_{1}}$为$3.6\\,\\mathrm{W}$；闭合开关$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片P移到最右端时，$\\mathrm{R_{1}}$消耗的实际电功率为$\\mathrm{P_{1}}$´，$\\mathrm{P_{1}}$：$\\mathrm{P_{1}}$´$=9$：1，此时电流表读数为$0.2\\,\\mathrm{A}$，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$的读数分别为$\\mathrm{U_{1}}$和$\\mathrm{U_{2}}$，$\\mathrm{U_{1}}$：$U_{2}=7$：2，求：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_ST/images0.png\"><br>（1）$\\mathrm{R_{1}}$的阻值；<br>（2）电路中消耗的最小电功率．",
+  "options": [],
+  "answer": "<em>分析：</em>画出开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时和开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时的等效电路图；<br>（1）先根据已知$\\mathrm{R_{1}}$消耗的实际电功率之比求出图乙中消耗的电功率，然后利用$P=I^{2}R$求出$\\mathrm{R_{1}}$的阻值． <br>（2）根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/0.png\">可知，当电路中电阻最大即开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时电路消耗的电功率最小；先利用图甲、图乙中$\\mathrm{R_{1}}$消耗的实际电功率和$P=I^{2}R$求出两电路图的电流关系，再利用电源的电压不变和欧姆定律表示出电阻之间的关系，根据电压表的示数和欧姆定律表示出电阻关系，联立方程得出电阻的大小；最后利用电阻的串联特点和$P=I^{2}R$求出电路中消耗的最小电功率．<br><em>解答：</em>解：当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路如图甲所示；<br>当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时，电路如图乙所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/images1.png\"><br>（1）∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/2.png\">，$P_{1}=3.6\\,\\mathrm{W}$，<br>∴$\\mathrm{P_{1}}$´$=0.4\\,\\mathrm{W}$，<br>∵$P=I^{2}R$<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/4.png\">$=10\\,\\mathrm{\\Omega }$；<br>（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时，电路总电阻最大，消耗的电功率最小．<br>由图甲、图乙中$\\mathrm{R_{1}}$消耗的实际电功率和$P=I^{2}R$可知，<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/7.png\">，得<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/9.png\">，<br>∵电源的电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/12.png\">---------①<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/14.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/15.png\">-------②<br>由①②两式得：$R_{2}=4R_{1}=40\\,\\mathrm{\\Omega }$，$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/16.png\">$R_{2}=100\\,\\mathrm{\\Omega }$；<br>$R_{\\text{总}}=R_{1}+R_{2}+R_{3}=10\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }+100\\,\\mathrm{\\Omega }=150\\,\\mathrm{\\Omega }$，<br>$P_{min}=I_{2}^{2}R_{\\text{总}}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 150\\,\\mathrm{\\Omega }=6\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的计算，关键是公式及其变形式的灵活运用，难点是根据已知条件找出两种情况的联系建立方程进行求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压一定，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$为两个未知阻值的定值电阻，$\\mathrm{R_{3}}$是滑动变阻器．闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$后，$\\mathrm{R_{1}}$消耗的实际电功率$\\mathrm{P_{1}}$为$3.6\\,\\mathrm{W}$；闭合开关$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片P移到最右端时，$\\mathrm{R_{1}}$消耗的实际电功率为$\\mathrm{P_{1}}$´，$\\mathrm{P_{1}}$：$\\mathrm{P_{1}}$´$=9$：1，此时电流表读数为$0.2\\,\\mathrm{A}$，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$的读数分别为$\\mathrm{U_{1}}$和$\\mathrm{U_{2}}$，$\\mathrm{U_{1}}$：$U_{2}=7$：2，求：\n[图]\n（1）$\\mathrm{R_{1}}$的阻值；\n（2）电路中消耗的最小电功率．",
+  "answerText": "分析：画出开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时和开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时的等效电路图；\n（1）先根据已知$\\mathrm{R_{1}}$消耗的实际电功率之比求出图乙中消耗的电功率，然后利用$P=I^{2}R$求出$\\mathrm{R_{1}}$的阻值． \n（2）根据P=[图]可知，当电路中电阻最大即开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时电路消耗的电功率最小；先利用图甲、图乙中$\\mathrm{R_{1}}$消耗的实际电功率和$P=I^{2}R$求出两电路图的电流关系，再利用电源的电压不变和欧姆定律表示出电阻之间的关系，根据电压表的示数和欧姆定律表示出电阻关系，联立方程得出电阻的大小；最后利用电阻的串联特点和$P=I^{2}R$求出电路中消耗的最小电功率．\n解答：解：当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电路如图甲所示；\n当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时，电路如图乙所示．\n[图]\n（1）∵[图]$=$[图]，$P_{1}=3.6\\,\\mathrm{W}$，\n∴$\\mathrm{P_{1}}$´$=0.4\\,\\mathrm{W}$，\n∵$P=I^{2}R$\n∴$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n（2）当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P置于$\\mathrm{R_{3}}$最右端时，电路总电阻最大，消耗的电功率最小．\n由图甲、图乙中$\\mathrm{R_{1}}$消耗的实际电功率和$P=I^{2}R$可知，\n[图]$=$[图]$=$[图]，得[图]$=$[图]，\n∵电源的电压不变，\n∴[图]$=$[图]$=$[图]---------①\n[图]$=$[图]$=$[图]-------②\n由①②两式得：$R_{2}=4R_{1}=40\\,\\mathrm{\\Omega }$，$R_{3}=$[图]$R_{2}=100\\,\\mathrm{\\Omega }$；\n$R_{\\text{总}}=R_{1}+R_{2}+R_{3}=10\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }+100\\,\\mathrm{\\Omega }=150\\,\\mathrm{\\Omega }$，\n$P_{min}=I_{2}^{2}R_{\\text{总}}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 150\\,\\mathrm{\\Omega }=6\\,\\mathrm{W}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的计算，关键是公式及其变形式的灵活运用，难点是根据已知条件找出两种情况的联系建立方程进行求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_ST/images0.png",
+      "local": "images/9a/9a337859076e8f1832d0f270f2e7e815af89594b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/0.png",
+      "local": "images/a6/a6fb891b937e71706fbe81df195af7ec00da2739.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/images1.png",
+      "local": "images/8e/8eb144b7fd5d01676603615de2f961b3ff17edeb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/1.png",
+      "local": "images/1f/1f647e83391f92d84fc920563b534ef76d18366b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/2.png",
+      "local": "images/ae/ae681cf9e8ac069dec618a2fa3a13ade17bdb72f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/3.png",
+      "local": "images/5b/5b5abd899e435277acc095ce567283db05c04f12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/4.png",
+      "local": "images/15/15822a36b623f464e6966142a065dfe910933eef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/5.png",
+      "local": "images/ea/ea374625d49e88c06fcd7d9c4ad7845d38673905.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/6.png",
+      "local": "images/df/dfaa54e7a8f9e92a22226636c47c8a468b58711b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/7.png",
+      "local": "images/97/97e07de8a994a9a8f288ecf777787fb086c5b9eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/8.png",
+      "local": "images/5d/5dd59864bb2c2f41daa12d0405154bd1ed126298.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/9.png",
+      "local": "images/24/249d57304020ed88134181bfb3f882620085e9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/10.png",
+      "local": "images/2a/2a7440d032063cad049941cf273e1407945081a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/11.png",
+      "local": "images/1e/1ea1beaab94f2a7ad5c9cd461df981ba8cb3d0db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/12.png",
+      "local": "images/ec/ecf7d92d5e50dab264d6bbbb0924cc5a746a712d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/13.png",
+      "local": "images/9b/9beb01073c09024bba3909166b0e48b262ea8407.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/14.png",
+      "local": "images/5f/5fbb80c649f3ae33bce0453c8569de1fbaad144a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/15.png",
+      "local": "images/18/1892678cc6dd6e6e4fdd133dcb6354e7a5a0994b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409241259693331/SYS201310240924125969333021_DA/16.png",
+      "local": "images/82/8230cf9ad1be8ae3ff37415d54dc870a8d1ad17f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 69,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c8c11eeaf1b9acdf71f662c9d4a173a2",
+  "textHash": "b3d825a554e02d55cbec",
+  "crawledAt": "2026-12-12T10:00:10.299Z"
+}

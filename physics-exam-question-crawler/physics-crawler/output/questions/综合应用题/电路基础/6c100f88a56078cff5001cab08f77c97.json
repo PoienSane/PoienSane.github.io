@@ -1,0 +1,37 @@
+{
+  "id": "6c100f88a56078cff5001cab08f77c97",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/16/8e81932c.png\">（2011?西城区模拟）如图所示电路，电源两端电压和小灯泡的电阻保持不变，灯L上标有“$8\\,\\mathrm{V}$ $6.4\\,\\mathrm{W}$”字样．只闭合$\\mathrm{S_{1}}$时，电流表的示数$\\mathrm{I_{1}}$为$0.6\\,\\mathrm{A}$，电阻$\\mathrm{R_{1}}$消耗的功率为$\\mathrm{P_{1}}$；若$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片移到B端，电流表的示数$\\mathrm{I_{2}}$为$2\\,\\mathrm{A}$，电阻$\\mathrm{R_{1}}$消耗的功率为$\\mathrm{P_{1}}$′；已知：$\\mathrm{P_{1}}$：$\\mathrm{P_{1}}$′$=1$：9．<br>（1）求电源电压U；<br>（2）求变阻器的最大阻值$\\mathrm{R_{2}}$；<br>（3）若只闭合$\\mathrm{S_{2}}$时，电压表的量程选为0～$3\\,\\mathrm{V}$，电流表量程选为0～$3\\,\\mathrm{A}$，在保证电路正常工作的情况下，求滑动变阻器连入电路的最大阻值$R_{max}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>先画出三种情况的等效电路图；<br>（1）先根据灯泡的铭牌，利用R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>求出灯泡的电阻；根据甲、乙两图中电阻$\\mathrm{R_{1}}$消耗的功率和$P=I^{2}R$求出图乙中通过$\\mathrm{R_{1}}$的电流，再根据欧姆定律和总电压不变以及电流关系求出$\\mathrm{R_{1}}$的阻值，最后利用欧姆定律结合甲图求出电源的电压；<br>（2）由图乙可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，根据并联电路的电流特点求出通过变阻器的最大阻值的电流，根据欧姆定律求出其大小；<br>（3）根据串联电路的电压分压特点可知，当电压表的示数为$3\\,\\mathrm{V}$时滑动变阻器接入电路的电阻最大，再根据电阻的分压特点和串联电路的电压关系求出其最大值．</p><p><em>解答：</em>解：只闭合开关$\\mathrm{S_{1}}$，电路如图甲；<br>同时闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，将滑动变阻器$\\mathrm{R_{2}}$的滑片移至B端时，电路如图乙；<br>只闭合开关$\\mathrm{S_{2}}$，电路如图丙．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/16/95dd795b.png\"><br>（1）灯泡电阻$R_{L}=$<table><tbody><tr><td><table><tbody><tr><td>U</td><td>$2\\,\\mathrm{L}$</td></tr></tbody></table></td></tr><tr><td>PL</td></tr></tbody></table>$=$<table><tbody><tr><td>($8\\,\\mathrm{V})2$</td></tr><tr><td>$6.4\\,\\mathrm{W}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$，<br>在甲、乙两图中，电阻$\\mathrm{R_{1}}$不变，<br>所以<table><tbody><tr><td>P1</td></tr><tr><td><table><tbody><tr><td>P</td><td>′1</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>I</td><td>21</td></tr></tbody></table>R1</td></tr><tr><td><table><tbody><tr><td>I</td><td>24</td></tr></tbody></table>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>9</td></tr></tbody></table>，<br>解得<table><tbody><tr><td>I1</td></tr><tr><td>I4</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>，<br>$I_{4}=1.8\\,\\mathrm{A}$，<br>因总电压U不变，则<table><tbody><tr><td>I1</td></tr><tr><td>I4</td></tr></tbody></table>$=$<table><tbody><tr><td>R1</td></tr><tr><td>RL+R1</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>，<br>解得$R_{1}=5\\,\\mathrm{\\Omega }$，<br>电源的电压为：<br>$U=I_{1}$（$R_{L}+R_{1}$）$=0.6\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$；<br>（2）由图乙可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，<br>$I_{5}=I_{2}-I_{4}=2\\,\\mathrm{A}-1.8\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>$R_{2}=$<table><tbody><tr><td>U</td></tr><tr><td>I5</td></tr></tbody></table>$=$<table><tbody><tr><td>$9\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=45\\,\\mathrm{\\Omega }$；<br>（3）在丙图中，总电压$U=9\\,\\mathrm{V}$一定，当滑动变阻器连入电路的阻值最大时，滑动变阻器两端电压$U_{2}=3\\,\\mathrm{V}$．<br>$R_{max}=$<table><tbody><tr><td>U2</td></tr><tr><td>U-U2</td></tr></tbody></table>$R_{L}=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$9\\,\\mathrm{V}-3\\,\\mathrm{V}$</td></tr></tbody></table>$\\times 10\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$． <br>答：（1）求电源电压为$9\\,\\mathrm{V}$；<br>（2）求变阻器的最大阻值为$45\\,\\mathrm{\\Omega }$；<br>（3）若只闭合$\\mathrm{S_{2}}$时滑动变阻器连入电路的最大阻值为$5\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查了串并联电路的特点和欧姆定律、电功率公式的灵活运用，关键是开关闭合和断开时电路串并联的辨别，难点是电路中题中比例关系的应用和保证电路正常工作情况下的滑动变阻器两端电压的变化．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2011?西城区模拟）如图所示电路，电源两端电压和小灯泡的电阻保持不变，灯L上标有“$8\\,\\mathrm{V}$ $6.4\\,\\mathrm{W}$”字样．只闭合$\\mathrm{S_{1}}$时，电流表的示数$\\mathrm{I_{1}}$为$0.6\\,\\mathrm{A}$，电阻$\\mathrm{R_{1}}$消耗的功率为$\\mathrm{P_{1}}$；若$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合，滑片移到B端，电流表的示数$\\mathrm{I_{2}}$为$2\\,\\mathrm{A}$，电阻$\\mathrm{R_{1}}$消耗的功率为$\\mathrm{P_{1}}$′；已知：$\\mathrm{P_{1}}$：$\\mathrm{P_{1}}$′$=1$：9．\n（1）求电源电压U；\n（2）求变阻器的最大阻值$\\mathrm{R_{2}}$；\n（3）若只闭合$\\mathrm{S_{2}}$时，电压表的量程选为0～$3\\,\\mathrm{V}$，电流表量程选为0～$3\\,\\mathrm{A}$，在保证电路正常工作的情况下，求滑动变阻器连入电路的最大阻值$R_{max}$．",
+  "answerText": "分析：先画出三种情况的等效电路图；\n（1）先根据灯泡的铭牌，利用R=U2 | \nP | \n求出灯泡的电阻；根据甲、乙两图中电阻$\\mathrm{R_{1}}$消耗的功率和$P=I^{2}R$求出图乙中通过$\\mathrm{R_{1}}$的电流，再根据欧姆定律和总电压不变以及电流关系求出$\\mathrm{R_{1}}$的阻值，最后利用欧姆定律结合甲图求出电源的电压；\n（2）由图乙可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，根据并联电路的电流特点求出通过变阻器的最大阻值的电流，根据欧姆定律求出其大小；\n（3）根据串联电路的电压分压特点可知，当电压表的示数为$3\\,\\mathrm{V}$时滑动变阻器接入电路的电阻最大，再根据电阻的分压特点和串联电路的电压关系求出其最大值．\n解答：解：只闭合开关$\\mathrm{S_{1}}$，电路如图甲；\n同时闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，将滑动变阻器$\\mathrm{R_{2}}$的滑片移至B端时，电路如图乙；\n只闭合开关$\\mathrm{S_{2}}$，电路如图丙．\n[图]\n（1）灯泡电阻$R_{L}=$U | $2\\,\\mathrm{L}$ | \n | \nPL | \n$=$($8\\,\\mathrm{V})2$ | \n$6.4\\,\\mathrm{W}$ | \n$=10\\,\\mathrm{\\Omega }$，\n在甲、乙两图中，电阻$\\mathrm{R_{1}}$不变，\n所以P1 | \nP | ′1 | \n | \n$=$I | 21 | \nR1 | \nI | 24 | \nR1 | \n$=$1 | \n9 | \n，\n解得I1 | \nI4 | \n$=$1 | \n3 | \n，\n$I_{4}=1.8\\,\\mathrm{A}$，\n因总电压U不变，则I1 | \nI4 | \n$=$R1 | \nRL+R1 | \n$=$1 | \n3 | \n，\n解得$R_{1}=5\\,\\mathrm{\\Omega }$，\n电源的电压为：\n$U=I_{1}$（$R_{L}+R_{1}$）$=0.6\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$；\n（2）由图乙可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，\n$I_{5}=I_{2}-I_{4}=2\\,\\mathrm{A}-1.8\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n$R_{2}=$U | \nI5 | \n$=$$9\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=45\\,\\mathrm{\\Omega }$；\n（3）在丙图中，总电压$U=9\\,\\mathrm{V}$一定，当滑动变阻器连入电路的阻值最大时，滑动变阻器两端电压$U_{2}=3\\,\\mathrm{V}$．\n$R_{max}=$U2 | \nU-U2 | \n$R_{L}=$$3\\,\\mathrm{V}$ | \n$9\\,\\mathrm{V}-3\\,\\mathrm{V}$ | \n$\\times 10\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$． \n答：（1）求电源电压为$9\\,\\mathrm{V}$；\n（2）求变阻器的最大阻值为$45\\,\\mathrm{\\Omega }$；\n（3）若只闭合$\\mathrm{S_{2}}$时滑动变阻器连入电路的最大阻值为$5\\,\\mathrm{\\Omega }$．\n点评：本题考查了串并联电路的特点和欧姆定律、电功率公式的灵活运用，关键是开关闭合和断开时电路串并联的辨别，难点是电路中题中比例关系的应用和保证电路正常工作情况下的滑动变阻器两端电压的变化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/16/8e81932c.png",
+      "local": "images/d9/d98aad27f48b13a96eee60914234e54c7fb501de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/16/95dd795b.png",
+      "local": "images/f3/f3575591659ee9dbdb124e80aaa3b8aa71b2f7ea.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 73,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6c100f88a56078cff5001cab08f77c97",
+  "textHash": "f0961b537081e41343bc",
+  "crawledAt": "2026-12-12T09:37:28.878Z"
+}

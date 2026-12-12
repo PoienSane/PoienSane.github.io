@@ -1,0 +1,45 @@
+{
+  "id": "27edee04e18e3d04b188b7761cca8c7b",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年北京市房山区中考一模物理试卷（解析版）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图所示，已知电阻$\\mathrm{R_{1}}$＝$2R_{2}$，$5R_{2}$＝$\\mathrm{R_{3}}$，开关都断开时，通过电流表的电流为0。$5\\,\\mathrm{A}$，则开关都闭合时，通过电流表的电流为<u> </u>A。<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_ST.files/image001.png\"></p>",
+  "options": [],
+  "answer": "0.3",
+  "analysis": "【解析】</p> <p>试题分析：（1）分析电路结构，明确各电路元件的连接方式，画出等效电路图；</p> <p>（2）根据串联电路的特点及欧姆定律求出电源电压，然后根据欧姆定律求出电流表的示数。</p> <p>解：（1）开关都断开时，等效电路图如图甲所示，开关都闭合时，等效电路图如图乙所示；</p> <p>（2）如图甲所示，由串联电路特点及欧姆定律得：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_DA.files/image001.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_DA.files/image002.png\"></p> <p>电源电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$2R_{2}+R_{2}$）$=1.5R_{2}$， </p> <p>如图乙所示，电流表示数<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_DA.files/image003.png\"></p> <p>故答案为：0.3。</p> <p>考点：此题考查的是欧姆定律的计算。</p> <p>点评：本题考查了欧姆定律及串并联电路的特点，分析电路结构，画出等效电路图是正确解题的前提，熟练掌握欧姆定律是正确解题的关键。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，已知电阻$\\mathrm{R_{1}}$＝$2R_{2}$，$5R_{2}$＝$\\mathrm{R_{3}}$，开关都断开时，通过电流表的电流为0。$5\\,\\mathrm{A}$，则开关都闭合时，通过电流表的电流为 A。[图]",
+  "answerText": "0.3 【解析】\n 试题分析：（1）分析电路结构，明确各电路元件的连接方式，画出等效电路图；\n （2）根据串联电路的特点及欧姆定律求出电源电压，然后根据欧姆定律求出电流表的示数。\n 解：（1）开关都断开时，等效电路图如图甲所示，开关都闭合时，等效电路图如图乙所示；\n （2）如图甲所示，由串联电路特点及欧姆定律得：\n [图][图]\n 电源电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$2R_{2}+R_{2}$）$=1.5R_{2}$， \n 如图乙所示，电流表示数[图]\n 故答案为：0.3。\n 考点：此题考查的是欧姆定律的计算。\n 点评：本题考查了欧姆定律及串并联电路的特点，分析电路结构，画出等效电路图是正确解题的前提，熟练掌握欧姆定律是正确解题的关键。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_ST.files/image001.png",
+      "local": "images/60/60a8f89a15a99eff55b0f29349f21b45cbd37ace.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_DA.files/image001.png",
+      "local": "images/69/697006db2eaa2b58b34edc4a63c9a9644e3f9ce4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_DA.files/image002.png",
+      "local": "images/fd/fd2e4e0a416106eb0e77926359c5c4e8b3459545.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013040510293881258435/SYS201304051030154843286599_DA.files/image003.png",
+      "local": "images/65/65acc8581a34f5d11df93c540257f28ddd53bbe3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_27edee04e18e3d04b188b7761cca8c7b",
+  "textHash": "8432532c6cb1ce410c6b",
+  "crawledAt": "2026-12-12T09:15:44.317Z"
+}

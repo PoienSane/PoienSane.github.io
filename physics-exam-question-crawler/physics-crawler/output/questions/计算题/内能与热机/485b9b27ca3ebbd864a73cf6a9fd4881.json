@@ -1,0 +1,61 @@
+{
+  "id": "485b9b27ca3ebbd864a73cf6a9fd4881",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年辽宁省盘锦市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有一种电水壶，其铭牌如图，求：<br>（1）烧开一水壶初温为$20^\\circ\\mathrm{C}$的水，水吸收多少的热量？[水量为最大容量，$c=4.2\\times 10^{3}\\,\\mathrm{J}/$，气压为一标准大气压]<br>（2）电水壶正常工作的热效率为90%，烧开这样的一壶水需要多长时间？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）先根据水的密度和体积求出质量，再根据公式$Q_{\\text{吸}}=cm$（$t-t_{}$）求出水吸收的热量．<br>（2）效率就等于水吸收的热量与电流做功之比，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/1.png\">可算时间．<br><em>解答：</em>解：（1）根据$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/2.png\">可得：<br>壶内水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.5\\times 10^{3}\\,\\mathrm{m^{3}}=1.5\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=5.04\\times 10^{5}\\,\\mathrm{J}$；<br>（2）因为$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/4.png\">，<br>所以t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/6.png\">$=350\\,\\mathrm{s}$．<br>答：（1）烧开一水壶初温为$20^\\circ\\mathrm{C}$的水，水吸收多少的热量为$5.04\\times 10^{5}\\,\\mathrm{J}$；<br>（2）电水壶正常工作的热效率为90%，烧开这样的一壶水需要$350\\,\\mathrm{s}$．<br><em>点评：</em>本题考查了密度公式、热量公式、效率公式和电功率公式的灵活应用，关键是明白铭牌参数的含义，计算过程要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一种电水壶，其铭牌如图，求：\n（1）烧开一水壶初温为$20^\\circ\\mathrm{C}$的水，水吸收多少的热量？[水量为最大容量，$c=4.2\\times 10^{3}\\,\\mathrm{J}/$，气压为一标准大气压]\n（2）电水壶正常工作的热效率为90%，烧开这样的一壶水需要多长时间？\n[图]",
+  "answerText": "分析：（1）先根据水的密度和体积求出质量，再根据公式$Q_{\\text{吸}}=cm$（$t-t_{}$）求出水吸收的热量．\n（2）效率就等于水吸收的热量与电流做功之比，根据$\\eta =$[图]$=$[图]可算时间．\n解答：解：（1）根据$\\rho =$[图]可得：\n壶内水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1.5\\times 10^{3}\\,\\mathrm{m^{3}}=1.5\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=5.04\\times 10^{5}\\,\\mathrm{J}$；\n（2）因为$\\eta =$[图]$=$[图]，\n所以t=[图]$=$[图]$=350\\,\\mathrm{s}$．\n答：（1）烧开一水壶初温为$20^\\circ\\mathrm{C}$的水，水吸收多少的热量为$5.04\\times 10^{5}\\,\\mathrm{J}$；\n（2）电水壶正常工作的热效率为90%，烧开这样的一壶水需要$350\\,\\mathrm{s}$．\n点评：本题考查了密度公式、热量公式、效率公式和电功率公式的灵活应用，关键是明白铭牌参数的含义，计算过程要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_ST/images0.png",
+      "local": "images/ad/ad0b329543a9a1245b7b10788d7f7fb648959abe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/0.png",
+      "local": "images/8c/8c640ca7b2e9f6fa55193b9533bac18abd7a1409.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/1.png",
+      "local": "images/90/905d2209ef2abe462400a45baa6b2edbf678fee0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/2.png",
+      "local": "images/52/52ba41b417e46c2c35dc3c66f8ef7d3976515b22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/3.png",
+      "local": "images/7a/7a5f5765130ff48e4392aeb129a271b351375efb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/4.png",
+      "local": "images/4d/4dc0b57321fb5753596e29da1dabe0bb2c9c57ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/5.png",
+      "local": "images/9b/9b73a55eadfd2293239672976e74bf9328b721ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837024_DA/6.png",
+      "local": "images/ba/ba54d10dfe3b32cba5a971ab6459f93cfd2819a3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_485b9b27ca3ebbd864a73cf6a9fd4881",
+  "textHash": "363e14a9aa0353dbd2fe",
+  "crawledAt": "2026-12-12T09:31:17.341Z"
+}

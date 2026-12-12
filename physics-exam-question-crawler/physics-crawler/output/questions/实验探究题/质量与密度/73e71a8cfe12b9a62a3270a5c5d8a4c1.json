@@ -1,0 +1,69 @@
+{
+  "id": "73e71a8cfe12b9a62a3270a5c5d8a4c1",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年贵州省黔西南州顶兴学校中考物理模拟试卷（一）（解析版）",
+  "year": "2013",
+  "province": "贵州",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_ST/images0.png\">某大学的两位研究生设计发明了“都市蚂蚁”概念车如图所示，这款概念车小巧实用，有利于缓解城市交通拥堵．已知“都市蚂蚁”概念车的主要参数如下（$g=10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>质量$m/kg$</td><td>400</td></tr><tr><td>轮胎与地面的总接触面积$S/cm^{2}$</td><td>200</td></tr><tr><td>总体积$V/m^{3}$</td><td>0.75</td></tr></tbody></table>（1）若每位乘员的质量均为$50\\,\\mathrm{kg}$，求乘载两人的“都市蚂蚁”车对水平路面的压强为多大？<br>（2）若“都市蚂蚁”车发电机的输出功率为$1000\\,\\mathrm{W}$，匀速行驶$1\\times 10^{4}\\,\\mathrm{m}$过程中做功为$2\\times 10^{6}\\,\\mathrm{J}$．则在此过程中“都市蚂蚁”车受到的牵引力是多大？“都市蚂蚁”车的行驶速度多大？<br>（3）航模社的同学想将此车改进成“水陆两栖蚂蚁车”．上述乘载两人的“都市蚂蚁”车若能浮在水面上，求露出水面的体积是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）车对水平路面的压力等于两位乘员和车身的重力之和，根据$G=mg$求出其大小，然后根据p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/0.png\">求出车对水平路面的压强；<br>（2）已知匀速行驶$1\\times 10^{4}\\,\\mathrm{m}$过程中做的功，根据$W=Fs$求出车受到的牵引力，然后根据$P=Fv$求出车的行驶速度；<br>（3）车在水中处于漂浮状态，根据漂浮条件求出受到的浮力，再根据阿基米德原理求出排开水的体积，总体积减掉排开水的体积即为露出水面的体积．<br><em>解答：</em>解：（1）车对水平路面的压力：<br>$F=G=mg=$（$400\\,\\mathrm{kg}+2\\times 50\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=5000\\,\\mathrm{N}$，<br>车对水平路面的压强：<br>p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/2.png\">$=2.5\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）车受到的牵引力：<br>$F_{\\text{牵}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/4.png\">$=200\\,\\mathrm{N}$，<br>车行驶的速度：<br>v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/6.png\">$=5\\,\\mathrm{m/s}$；<br>（3）∵车在水中漂浮，<br>∴$F_{\\text{浮}}=G=5000\\,\\mathrm{N}$，<br>车排开水的体积：<br>$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/8.png\">$=0.5\\,\\mathrm{m^{3}}$，<br>露出水面的体积：<br>$V_{\\text{露}}=V-V_{\\text{排}}=0.75\\,\\mathrm{m^{3}}-0.5\\,\\mathrm{m^{3}}=0.25\\,\\mathrm{m^{3}}$．<br>答：（1）车对水平路面的压强为$2.5\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）车受到的牵引力是$200\\,\\mathrm{N}$，车的行驶速度为$5\\,\\mathrm{m/s}$；<br>（3）露出水面的体积是$0.25\\,\\mathrm{m^{3}}$．<br><em>点评：</em>本题考查了压强公式和做功公式、功率公式、物体浮沉条件、阿基米德原理的综合应用，涉及的知识点较大，但都是基本内容，只要认真做，不难解决．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某大学的两位研究生设计发明了“都市蚂蚁”概念车如图所示，这款概念车小巧实用，有利于缓解城市交通拥堵．已知“都市蚂蚁”概念车的主要参数如下（$g=10\\,\\mathrm{N/kg}$）\n质量$m/kg$ | 400 | \n轮胎与地面的总接触面积$S/cm^{2}$ | 200 | \n总体积$V/m^{3}$ | 0.75 | \n（1）若每位乘员的质量均为$50\\,\\mathrm{kg}$，求乘载两人的“都市蚂蚁”车对水平路面的压强为多大？\n（2）若“都市蚂蚁”车发电机的输出功率为$1000\\,\\mathrm{W}$，匀速行驶$1\\times 10^{4}\\,\\mathrm{m}$过程中做功为$2\\times 10^{6}\\,\\mathrm{J}$．则在此过程中“都市蚂蚁”车受到的牵引力是多大？“都市蚂蚁”车的行驶速度多大？\n（3）航模社的同学想将此车改进成“水陆两栖蚂蚁车”．上述乘载两人的“都市蚂蚁”车若能浮在水面上，求露出水面的体积是多少？",
+  "answerText": "分析：（1）车对水平路面的压力等于两位乘员和车身的重力之和，根据$G=mg$求出其大小，然后根据p=[图]求出车对水平路面的压强；\n（2）已知匀速行驶$1\\times 10^{4}\\,\\mathrm{m}$过程中做的功，根据$W=Fs$求出车受到的牵引力，然后根据$P=Fv$求出车的行驶速度；\n（3）车在水中处于漂浮状态，根据漂浮条件求出受到的浮力，再根据阿基米德原理求出排开水的体积，总体积减掉排开水的体积即为露出水面的体积．\n解答：解：（1）车对水平路面的压力：\n$F=G=mg=$（$400\\,\\mathrm{kg}+2\\times 50\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=5000\\,\\mathrm{N}$，\n车对水平路面的压强：\np=[图]$=$[图]$=2.5\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）车受到的牵引力：\n$F_{\\text{牵}}=$[图]$=$[图]$=200\\,\\mathrm{N}$，\n车行驶的速度：\nv=[图]$=$[图]$=5\\,\\mathrm{m/s}$；\n（3）∵车在水中漂浮，\n∴$F_{\\text{浮}}=G=5000\\,\\mathrm{N}$，\n车排开水的体积：\n$V_{\\text{排}}=$[图]$=$[图]$=0.5\\,\\mathrm{m^{3}}$，\n露出水面的体积：\n$V_{\\text{露}}=V-V_{\\text{排}}=0.75\\,\\mathrm{m^{3}}-0.5\\,\\mathrm{m^{3}}=0.25\\,\\mathrm{m^{3}}$．\n答：（1）车对水平路面的压强为$2.5\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）车受到的牵引力是$200\\,\\mathrm{N}$，车的行驶速度为$5\\,\\mathrm{m/s}$；\n（3）露出水面的体积是$0.25\\,\\mathrm{m^{3}}$．\n点评：本题考查了压强公式和做功公式、功率公式、物体浮沉条件、阿基米德原理的综合应用，涉及的知识点较大，但都是基本内容，只要认真做，不难解决．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_ST/images0.png",
+      "local": "images/30/30ebb66fd811c128376e7ebee539a96424e657a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/0.png",
+      "local": "images/ca/ca5d3a8c080766f52ec63a83ea1a664164ea4ae2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/1.png",
+      "local": "images/fc/fc7601ac5007e4f3482abcbdd763b101c3023212.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/2.png",
+      "local": "images/21/210312c10ee97510c5d71a7da91b45e6203d73e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/3.png",
+      "local": "images/63/6358512c90c4c1e59ab039f8baa1017eb6266032.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/4.png",
+      "local": "images/55/5574111e84e9a4b6b0b2719cae8175c9872f3360.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/5.png",
+      "local": "images/78/7874707f6270087e171698fce47a89c139a3a1d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/6.png",
+      "local": "images/21/21c6d3f20bdcb97a49f8571689654e770b7ea1d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/7.png",
+      "local": "images/fe/fef9d34ca0d874532f261f8e1d9e3c9a91ae9f44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150417932457468/SYS201310241504179324574019_DA/8.png",
+      "local": "images/f8/f84997f3bdfb6227af74987e32fb3c724e0995ee.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_73e71a8cfe12b9a62a3270a5c5d8a4c1",
+  "textHash": "538321c549185fa402fc",
+  "crawledAt": "2026-12-12T09:32:39.784Z"
+}

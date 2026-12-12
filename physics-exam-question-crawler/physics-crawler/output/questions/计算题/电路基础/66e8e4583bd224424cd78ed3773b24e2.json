@@ -1,0 +1,37 @@
+{
+  "id": "66e8e4583bd224424cd78ed3773b24e2",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/156/6137a002.png\">（2006?丰台区二模）如图所示的电路，只闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，电流表的示数为$\\mathrm{I_{1}}$；断开$\\mathrm{S_{1}}$，闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$和$\\mathrm{S_{4}}$时，电流表的示数为$\\mathrm{I_{2}}$；当闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，电阻$\\mathrm{R_{3}}$消耗的功率为$10\\,\\mathrm{W}$，已知$\\mathrm{I_{1}}$：$I_{2}=2$：3，$R_{3}=2R_{2}$，求：只闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路消耗的总功率．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>先画出三种情况的等效电路图，根据电阻的并联表示出图2中电路的总电阻，根据电压一定时总电流与总电阻成反比表示出图1和图2中电流即可求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值关系，根据$P=I^{2}R$求出图3中总功率和$\\mathrm{R_{3}}$功率之比，然后结合$\\mathrm{R_{3}}$消耗的电功率即可得出答案．</p><p><em>解答：</em>解：只闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，等效电路如图1所示；<br>当断开$\\mathrm{S_{1}}$，闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$和$\\mathrm{S_{4}}$时，等效电路如图2所示；<br>当闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路如图3所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/5/d28eba79.png\"><br>∵并联电路中总电阻的倒数等于各分电阻倒数之和，<br>∴图2中的总电阻：<br>R=<table><tbody><tr><td>R2R3</td></tr><tr><td>R2+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>$R2\\times 2R2$</td></tr><tr><td>R2+2R2</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>3</td></tr></tbody></table>$\\mathrm{R_{2}}$，<br>∵当电压一定时，总电流与总电阻成反比，<br>∴图1和图2中，有：<br><table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>R</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>2</td></tr><tr><td>3</td></tr></tbody></table>R2</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>3</td></tr></tbody></table>，<br>解得：$R_{1}=R_{2}$，<br>图3中，$P_{3}=10\\,\\mathrm{W}$，<br>∵串联电路中各处的电流相等，<br>∴<table><tbody><tr><td>P总</td></tr><tr><td>P3</td></tr></tbody></table>$=$<table><tbody><tr><td>I32(R1+R2+R3)</td></tr><tr><td>I32R3</td></tr></tbody></table>$=$<table><tbody><tr><td>R1+R2+R3</td></tr><tr><td>R3</td></tr></tbody></table>$=$<table><tbody><tr><td>R2+R2+2R2</td></tr><tr><td>2R2</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table>，<br>则$P_{\\text{总}}=2P_{3}=2\\times 10\\,\\mathrm{W}=20\\,\\mathrm{W}$．<br>答：只闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路消耗的总功率为$20\\,\\mathrm{W}$．</p><p><em>点评：</em>本题考查了并联电路和串联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是画出三种情况下的等效电路图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2006?丰台区二模）如图所示的电路，只闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，电流表的示数为$\\mathrm{I_{1}}$；断开$\\mathrm{S_{1}}$，闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$和$\\mathrm{S_{4}}$时，电流表的示数为$\\mathrm{I_{2}}$；当闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，电阻$\\mathrm{R_{3}}$消耗的功率为$10\\,\\mathrm{W}$，已知$\\mathrm{I_{1}}$：$I_{2}=2$：3，$R_{3}=2R_{2}$，求：只闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路消耗的总功率．",
+  "answerText": "分析：先画出三种情况的等效电路图，根据电阻的并联表示出图2中电路的总电阻，根据电压一定时总电流与总电阻成反比表示出图1和图2中电流即可求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值关系，根据$P=I^{2}R$求出图3中总功率和$\\mathrm{R_{3}}$功率之比，然后结合$\\mathrm{R_{3}}$消耗的电功率即可得出答案．\n解答：解：只闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，等效电路如图1所示；\n当断开$\\mathrm{S_{1}}$，闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$和$\\mathrm{S_{4}}$时，等效电路如图2所示；\n当闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路如图3所示．\n[图]\n∵并联电路中总电阻的倒数等于各分电阻倒数之和，\n∴图2中的总电阻：\nR=R2R3 | \nR2+R3 | \n$=$$R2\\times 2R2$ | \nR2+2R2 | \n$=$2 | \n3 | \n$\\mathrm{R_{2}}$，\n∵当电压一定时，总电流与总电阻成反比，\n∴图1和图2中，有：\nI1 | \nI2 | \n$=$R | \nR1 | \n$=$2 | \n3 | \nR2 | \nR1 | \n$=$2 | \n3 | \n，\n解得：$R_{1}=R_{2}$，\n图3中，$P_{3}=10\\,\\mathrm{W}$，\n∵串联电路中各处的电流相等，\n∴P总 | \nP3 | \n$=$I32(R1+R2+R3) | \nI32R3 | \n$=$R1+R2+R3 | \nR3 | \n$=$R2+R2+2R2 | \n2R2 | \n$=$2 | \n1 | \n，\n则$P_{\\text{总}}=2P_{3}=2\\times 10\\,\\mathrm{W}=20\\,\\mathrm{W}$．\n答：只闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{4}}$，断开$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路消耗的总功率为$20\\,\\mathrm{W}$．\n点评：本题考查了并联电路和串联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是画出三种情况下的等效电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/156/6137a002.png",
+      "local": "images/16/16aa7b5d3b0a2cd139d64fd3d97b43bf2190de64.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/5/d28eba79.png",
+      "local": "images/73/73342ee981f1baf3c5fb0a13206661df1bd0b18f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 55,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_66e8e4583bd224424cd78ed3773b24e2",
+  "textHash": "2c40d2d7d5f4e27d05a1",
+  "crawledAt": "2026-12-12T09:03:26.860Z"
+}

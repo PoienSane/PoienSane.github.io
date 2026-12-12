@@ -1,0 +1,45 @@
+{
+  "id": "815ab4a252854a60493b5a1ff5bd289b",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>铭牌上标有“$6\\,\\mathrm{V}$ $10\\,\\mathrm{\\Omega }$”的电铃，要串联一个________欧姆的电阻，才能使它在9伏特的电压下正常工作．</p>",
+  "options": [],
+  "answer": "5",
+  "analysis": "分析：（1）因电源电压大于电铃的额定电压，所以电铃要与电阻串联，电铃正确工作；<br>（2）由“$6\\,\\mathrm{V}$ $10\\,\\mathrm{\\Omega }$”根据I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可求出电路中的电流．再由电源电压和电流，根据$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/209131.png\">求出总电阻，减去电铃电阻就是串联的电阻值．<br>解答：电铃正常工作电流：I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18740.png\">$=0.6\\,\\mathrm{A}$．<br>总电阻：$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/209131.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/187709.png\">$=15\\,\\mathrm{\\Omega }$，<br>串联的电．阻：R′$=R_{\\text{总}}-R=15\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$．<br>故答案为：5．<br>点评：本题考查了欧姆定律的计算和电功的计算．也可以根据串联电路电压规律先求出电阻的电压，再求出电铃正常工作电流，求出电阻．",
+  "answerIsImage": false,
+  "stemText": "铭牌上标有“$6\\,\\mathrm{V}$ $10\\,\\mathrm{\\Omega }$”的电铃，要串联一个________欧姆的电阻，才能使它在9伏特的电压下正常工作．",
+  "answerText": "5 分析：（1）因电源电压大于电铃的额定电压，所以电铃要与电阻串联，电铃正确工作；\n（2）由“$6\\,\\mathrm{V}$ $10\\,\\mathrm{\\Omega }$”根据I=[图]可求出电路中的电流．再由电源电压和电流，根据$R_{\\text{总}}=$[图]求出总电阻，减去电铃电阻就是串联的电阻值．\n解答：电铃正常工作电流：I=[图]$=$[图]$=0.6\\,\\mathrm{A}$．\n总电阻：$R_{\\text{总}}=$[图]$=$[图]$=15\\,\\mathrm{\\Omega }$，\n串联的电．阻：R′$=R_{\\text{总}}-R=15\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$．\n故答案为：5．\n点评：本题考查了欧姆定律的计算和电功的计算．也可以根据串联电路电压规律先求出电阻的电压，再求出电铃正常工作电流，求出电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/209131.png",
+      "local": "images/25/25c2eb2be68cec4c2dca62545a4ed009d5ba8400.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18740.png",
+      "local": "images/c8/c8431ff9080180eddc188d0b17dadb93bc3c244c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/187709.png",
+      "local": "images/0b/0baf3f3f1865eb20abae07ea15fac26b1f2dd75a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_815ab4a252854a60493b5a1ff5bd289b",
+  "textHash": "47413bc5453df8703c0b",
+  "crawledAt": "2026-12-12T09:55:06.676Z"
+}

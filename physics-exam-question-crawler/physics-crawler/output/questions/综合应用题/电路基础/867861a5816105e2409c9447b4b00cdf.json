@@ -1,0 +1,77 @@
+{
+  "id": "867861a5816105e2409c9447b4b00cdf",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5286221e51c08.png\">两个小灯泡的额定电流相同，把它们接入图所示的电路中．当闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{2}}$时，调节滑动变阻器的滑片P的位置，使接入电路的灯泡正常发光，此时滑片P接M点，滑动变阻器的功率为$P_{M}$，电压表的示数是$U_{M}=4.5\\,\\mathrm{V}$；当闭合开关$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$时，调节滑动变阻器的滑片P的位置，使接入电路的灯泡正常发光，此时滑片P接N点，滑动变阻器的功率为$P_{N}$，电压表的示数是$U_{N}=3.5\\,\\mathrm{V}$；当闭合开关$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，调节滑动变阻器的滑片P在c点位置时，滑动变阻器的功率为$P_{c}$，电压表的示数是$Uc=3.5\\,\\mathrm{V}$，灯两端的电压为其额定电压的1/5．若$R=10$?，电源电压为$6\\,\\mathrm{V}$且保持不变，灯丝电阻不随温度改变．<br>求：（1）请分别画出三个物理过程的等效电路图；<br>（2）灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压；<br>（3）$P_{M}$：$P_{N}$；<br>（4）$P_{c}$．</p>",
+  "options": [],
+  "answer": "解：（1）当闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{2}}$时，调节滑动变阻器的滑片P的位置M点，等效电路图如图1所示；<br>当闭合开关$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$时，调节滑动变阻器的滑片P的位置N点，等效电路图如图2所示；<br>当闭合开关$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，调节滑动变阻器的滑片P在c点位置时，等效电路图如图3所示．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5286221e6580c.png\"><br>（2）∵串联电路中总电压等于各分电压之和，且灯泡正常发光，<br>∴灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压分别为：<br>图1中，$U_{L1}=U-U_{M}=6\\,\\mathrm{V}-4.5\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，<br>图2中，$U_{L2}=U-U_{N}=6\\,\\mathrm{V}-3.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$；<br>（3）∵两灯的额定电流相同，且灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光，<br>∴它们的电流相等，即$I_{1}=I_{2}$<br>∵$P=UI$，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/329226.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/329227.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19371.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/329228.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/43777.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/329229.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/1287.png\">；<br>（4）图3中，灯$\\mathrm{L_{2}}$两端的电压：<br>$U_{L2}$'$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/36.png\">$U_{L2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/36.png\">$\\times 2.5\\,\\mathrm{V}=0.5\\,\\mathrm{V}$，<br>电阻R两端的电压：<br>$U_{R}=U-U_{c}-U_{L2}$'$=6\\,\\mathrm{V}-3.5\\,\\mathrm{V}-0.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，<br>电路中的电流：<br>$I_{3}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119163.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/210485.png\">$=0.2\\,\\mathrm{A}$，<br>滑动变阻器的功率：<br>$P_{c}=U_{c}I_{3}=3.5\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.7\\,\\mathrm{W}$．<br>答：（1）三个物理过程的等效电路图如上图所示；<br>（2）灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压分别为$1.5\\,\\mathrm{V}$、$2.5\\,\\mathrm{V}$；<br>（3）$P_{M}$：$P_{N}$为9：7；<br>（4）$P_{C}$为$0.7\\,\\mathrm{W}$．<br>分析：（1）首先判断出电路的连接方法，图中有电压表，有电流表，首先对电压表采用“先摘除再复原”的处理方法，然后将电流表视作导线，再判断电路的连接方式．然后按照电流的流向做出等效电路图；<br>（2）灯泡正常发光时的电压和额定电压相等，根据串联电路的电压特点分别求出灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压；<br>（3）根据$P=UI$分别表示出图1和图2中滑动变阻器的电功率，结合两灯泡的额定电流相等和电压表的示数即可求出两者的功率之比；<br>（4）根据题意求出灯$\\mathrm{L_{2}}$两端的电压，利用串联电路的电压特点求出R两端的电压，利用欧姆定律求出电路中的电流，最后根据$P=UI$求出滑动变阻器的功率．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是画出三种情况的等效电路图以及利用好两个小灯泡的额定电流相同．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]两个小灯泡的额定电流相同，把它们接入图所示的电路中．当闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{2}}$时，调节滑动变阻器的滑片P的位置，使接入电路的灯泡正常发光，此时滑片P接M点，滑动变阻器的功率为$P_{M}$，电压表的示数是$U_{M}=4.5\\,\\mathrm{V}$；当闭合开关$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$时，调节滑动变阻器的滑片P的位置，使接入电路的灯泡正常发光，此时滑片P接N点，滑动变阻器的功率为$P_{N}$，电压表的示数是$U_{N}=3.5\\,\\mathrm{V}$；当闭合开关$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，调节滑动变阻器的滑片P在c点位置时，滑动变阻器的功率为$P_{c}$，电压表的示数是$Uc=3.5\\,\\mathrm{V}$，灯两端的电压为其额定电压的1/5．若$R=10$?，电源电压为$6\\,\\mathrm{V}$且保持不变，灯丝电阻不随温度改变．\n求：（1）请分别画出三个物理过程的等效电路图；\n（2）灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压；\n（3）$P_{M}$：$P_{N}$；\n（4）$P_{c}$．",
+  "answerText": "解：（1）当闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{2}}$时，调节滑动变阻器的滑片P的位置M点，等效电路图如图1所示；\n当闭合开关$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$，断开开关$\\mathrm{S_{1}}$时，调节滑动变阻器的滑片P的位置N点，等效电路图如图2所示；\n当闭合开关$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，调节滑动变阻器的滑片P在c点位置时，等效电路图如图3所示．\n[图]\n（2）∵串联电路中总电压等于各分电压之和，且灯泡正常发光，\n∴灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压分别为：\n图1中，$U_{L1}=U-U_{M}=6\\,\\mathrm{V}-4.5\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，\n图2中，$U_{L2}=U-U_{N}=6\\,\\mathrm{V}-3.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$；\n（3）∵两灯的额定电流相同，且灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光，\n∴它们的电流相等，即$I_{1}=I_{2}$\n∵$P=UI$，\n∴[图]$=$[图]$=$[图]$\\times$[图]$=$[图]$\\times$[图]$=$[图]；\n（4）图3中，灯$\\mathrm{L_{2}}$两端的电压：\n$U_{L2}$'$=$[图]$U_{L2}=$[图]$\\times 2.5\\,\\mathrm{V}=0.5\\,\\mathrm{V}$，\n电阻R两端的电压：\n$U_{R}=U-U_{c}-U_{L2}$'$=6\\,\\mathrm{V}-3.5\\,\\mathrm{V}-0.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，\n电路中的电流：\n$I_{3}=$[图]$=$[图]$=0.2\\,\\mathrm{A}$，\n滑动变阻器的功率：\n$P_{c}=U_{c}I_{3}=3.5\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.7\\,\\mathrm{W}$．\n答：（1）三个物理过程的等效电路图如上图所示；\n（2）灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压分别为$1.5\\,\\mathrm{V}$、$2.5\\,\\mathrm{V}$；\n（3）$P_{M}$：$P_{N}$为9：7；\n（4）$P_{C}$为$0.7\\,\\mathrm{W}$．\n分析：（1）首先判断出电路的连接方法，图中有电压表，有电流表，首先对电压表采用“先摘除再复原”的处理方法，然后将电流表视作导线，再判断电路的连接方式．然后按照电流的流向做出等效电路图；\n（2）灯泡正常发光时的电压和额定电压相等，根据串联电路的电压特点分别求出灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$的额定电压；\n（3）根据$P=UI$分别表示出图1和图2中滑动变阻器的电功率，结合两灯泡的额定电流相等和电压表的示数即可求出两者的功率之比；\n（4）根据题意求出灯$\\mathrm{L_{2}}$两端的电压，利用串联电路的电压特点求出R两端的电压，利用欧姆定律求出电路中的电流，最后根据$P=UI$求出滑动变阻器的功率．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是画出三种情况的等效电路图以及利用好两个小灯泡的额定电流相同．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5286221e51c08.png",
+      "local": "images/11/1105660e00bd532964a4191e3ab725fda8fb4304.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5286221e6580c.png",
+      "local": "images/19/194539f0b7cb0cc26ab9d986f037a3f4dd4a54e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/329226.png",
+      "local": "images/2a/2a9507737f0255bc0600bb21b76f2618dc03021b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/329227.png",
+      "local": "images/96/9679afb98cd99a7ac5bbcfdc9a8f7a404ca2b853.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19371.png",
+      "local": "images/99/99433701452cdfd9a28822de13f82d864c0d493c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/329228.png",
+      "local": "images/59/592ca5c4259e3ed629e153aa98662201b734a368.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/43777.png",
+      "local": "images/0c/0ca4b4b6d096436a45b599b1e9b2b422d9932aff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/329229.png",
+      "local": "images/d6/d693f7455f3698e56e99868ee69620adc29fd135.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1287.png",
+      "local": "images/75/7518c3aaee4cf9d7525667a79b74dfc014e82ba6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/36.png",
+      "local": "images/19/19379eb79582ab07fdd82a078fdab0d42db2b2d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119163.png",
+      "local": "images/4e/4e7ff21fb37a42ae8c237cdad37cb2ee45b4e1ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/210485.png",
+      "local": "images/b9/b955b5366dec6ae329168753e4350f002ce7cf82.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 69,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_867861a5816105e2409c9447b4b00cdf",
+  "textHash": "4b4706fe920dee998f5a",
+  "crawledAt": "2026-12-12T09:32:47.331Z"
+}

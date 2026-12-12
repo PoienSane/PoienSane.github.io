@@ -1,0 +1,50 @@
+{
+  "id": "f2cc6d58c9a8042d9c00f2201577179c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5286c69175fa0.png\">如图所示，连通器内盛有同种液体，液体对底部P、Q、R 三处的压强 </p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "P处最大"
+    },
+    {
+      "label": "B",
+      "html": "Q处最大"
+    },
+    {
+      "label": "C",
+      "html": "R处最大"
+    },
+    {
+      "label": "D",
+      "html": "大小相等"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：首先确定这个容器是连通器，连通器中装有同种液体处于静止状态时，液面是相平的，最后根据$p=\\rho gh$判断P、Q、R 三处的压强．<br>解答：该容器上端开口，底部连通，是连通器．<br>连通器中装有同种液体，液面是相平的，液体的深度相同．<br>液体深度相同，密度相同，根据$p=\\rho gh$，所以液体压强相同．<br>故选D．<br>点评：液体的压强只跟液体的深度和密度有关，跟液体的重力、容器的形状都没有关系．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，连通器内盛有同种液体，液体对底部P、Q、R 三处的压强",
+  "answerText": "D 分析：首先确定这个容器是连通器，连通器中装有同种液体处于静止状态时，液面是相平的，最后根据$p=\\rho gh$判断P、Q、R 三处的压强．\n解答：该容器上端开口，底部连通，是连通器．\n连通器中装有同种液体，液面是相平的，液体的深度相同．\n液体深度相同，密度相同，根据$p=\\rho gh$，所以液体压强相同．\n故选D．\n点评：液体的压强只跟液体的深度和密度有关，跟液体的重力、容器的形状都没有关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5286c69175fa0.png",
+      "local": "images/fd/fdf55f33931a9e761576869d8b898d83bc7ae04b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f2cc6d58c9a8042d9c00f2201577179c",
+  "textHash": "4ba1f60d246ca4521a5d",
+  "crawledAt": "2026-12-12T09:34:33.206Z"
+}

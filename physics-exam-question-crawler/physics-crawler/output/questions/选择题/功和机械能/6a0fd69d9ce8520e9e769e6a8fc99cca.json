@@ -1,0 +1,50 @@
+{
+  "id": "6a0fd69d9ce8520e9e769e6a8fc99cca",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在一次体育课上甲、乙两位同学进行抓杆比赛．甲同学从某一位置匀速抓杆到顶用时$9\\,\\mathrm{s}$，乙同学从同一位置匀速抓到杆到顶用时$10\\,\\mathrm{s}$，若甲、乙两同学的体重之比5：6，则他们的功率之比是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "4：3"
+    },
+    {
+      "label": "B",
+      "html": "3：4"
+    },
+    {
+      "label": "C",
+      "html": "27：25"
+    },
+    {
+      "label": "D",
+      "html": "25：27"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：知道爬杆上升的高度相同，和两同学的体重之比，利用功的公式求甲乙两同学爬杆做功的大小关系；又知道两同学的做功时间，根据功率公式得出他们的功率之比．<br>解答：∵甲、乙两同学从同一位置爬杆到顶端，<br>∴爬杆上升的高度h相同，<br>又∵$W=Gh$，甲、乙两同学的体重$\\mathrm{G_{1}}$：$G_{2}=5$：6，<br>∴甲、乙两同学爬杆做功：<br>$\\mathrm{W_{1}}$：$W_{2}=G_{1}\\,\\mathrm{h}$：$G_{2}\\,\\mathrm{h}=G_{1}$：$G_{2}=5$：6，<br>∵甲、乙两同学爬杆所用时间：<br>$t_{1}$：$t_{2}=9\\,\\mathrm{s}$：$10\\,\\mathrm{s}=9$：10，<br>∴甲、乙两同学爬杆做功功率：<br><img src=\"https://thumb.zyjl.cn/pic5/latex/488284.png\">．<br>故选D．<br>点评：本题考查了功的计算、功率的计算，灵活的选用公式是关键，属于易错题．",
+  "answerIsImage": false,
+  "stemText": "在一次体育课上甲、乙两位同学进行抓杆比赛．甲同学从某一位置匀速抓杆到顶用时$9\\,\\mathrm{s}$，乙同学从同一位置匀速抓到杆到顶用时$10\\,\\mathrm{s}$，若甲、乙两同学的体重之比5：6，则他们的功率之比是",
+  "answerText": "D 分析：知道爬杆上升的高度相同，和两同学的体重之比，利用功的公式求甲乙两同学爬杆做功的大小关系；又知道两同学的做功时间，根据功率公式得出他们的功率之比．\n解答：∵甲、乙两同学从同一位置爬杆到顶端，\n∴爬杆上升的高度h相同，\n又∵$W=Gh$，甲、乙两同学的体重$\\mathrm{G_{1}}$：$G_{2}=5$：6，\n∴甲、乙两同学爬杆做功：\n$\\mathrm{W_{1}}$：$W_{2}=G_{1}\\,\\mathrm{h}$：$G_{2}\\,\\mathrm{h}=G_{1}$：$G_{2}=5$：6，\n∵甲、乙两同学爬杆所用时间：\n$t_{1}$：$t_{2}=9\\,\\mathrm{s}$：$10\\,\\mathrm{s}=9$：10，\n∴甲、乙两同学爬杆做功功率：\n[图]．\n故选D．\n点评：本题考查了功的计算、功率的计算，灵活的选用公式是关键，属于易错题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/488284.png",
+      "local": "images/c1/c1dc68c63e0471d69fdd6a286eab22daf654fc1a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6a0fd69d9ce8520e9e769e6a8fc99cca",
+  "textHash": "fe4c92b30f70106d7010",
+  "crawledAt": "2026-12-12T09:27:09.865Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "3707d593d188623a77c2d5549adf04c7",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明同学要粗略测量自己上楼时的功率，下面所列的物理量中，不需要测量的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "他的质量"
+    },
+    {
+      "label": "B",
+      "html": "上楼时所走的路程"
+    },
+    {
+      "label": "C",
+      "html": "楼层的高度"
+    },
+    {
+      "label": "D",
+      "html": "上楼时所用的时间"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：上楼就是克服自身的重力做功；我们可以用台秤测出自身的质量，根据$G=mg$求出重力，用皮尺测出楼高，根据$W=Gh$求出上楼时所做的功，用秒表测出上楼的时间，根据P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">求出上楼的功率．<br>解答：自己上楼时的功率表达式为P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203043.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/206284.png\">，因此需要测量的物理量是小明的质量、楼层的高度、上楼时所用的时间．<br>故选B．<br>点评：本题考查了功率的测量实验，只要明白测量的原理即可得出所需要测量的物理量．",
+  "answerIsImage": false,
+  "stemText": "小明同学要粗略测量自己上楼时的功率，下面所列的物理量中，不需要测量的是",
+  "answerText": "B 分析：上楼就是克服自身的重力做功；我们可以用台秤测出自身的质量，根据$G=mg$求出重力，用皮尺测出楼高，根据$W=Gh$求出上楼时所做的功，用秒表测出上楼的时间，根据P=[图]求出上楼的功率．\n解答：自己上楼时的功率表达式为P=[图]$=$[图]$=$[图]，因此需要测量的物理量是小明的质量、楼层的高度、上楼时所用的时间．\n故选B．\n点评：本题考查了功率的测量实验，只要明白测量的原理即可得出所需要测量的物理量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203043.png",
+      "local": "images/b9/b995e2b5b53fd29df8a7e9dabbed4c5a8d6bfc43.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/206284.png",
+      "local": "images/1d/1de0c6884c866fce3105602c03ec031bf5aec784.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3707d593d188623a77c2d5549adf04c7",
+  "textHash": "14d615dab4e1b48c5840",
+  "crawledAt": "2026-12-12T09:23:08.884Z"
+}

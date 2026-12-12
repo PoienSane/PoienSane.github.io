@@ -1,0 +1,61 @@
+{
+  "id": "423cb159bb719e665a44b87b463caee3",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年湖北省天门市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "湖北",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小明跟爸爸去鱼塘钓鱼，爸爸告诉小明：当钓到大鱼时，不要立即把鱼拉出水面，要握着鱼杆不动，与鱼“相持”一段时间后，再把鱼拉出水面．$g=10\\,\\mathrm{N/kg}$，试求：<br>（1）若小明爸爸的质量为$60\\,\\mathrm{kg}$，一只脚的底面积为$120\\,\\mathrm{cm^{2}}$．当他站在旁边观看小明钓鱼时，对地面的压强为多少？<br>（2）鱼主要是通过“鱼鳔”来改变自身体积实现上浮和下沉的．若一条鱼的质量为$4\\,\\mathrm{kg}$，当它自由悬浮在水中时，鱼的体积为多少？<br>（3）小明钓到一条大鱼时，在与鱼“相持”的某段时间内，鱼杆静止不动，如图18所示．小明左手的拉力$F_{1}=200\\,\\mathrm{N}$，力臂$l_{1}=0.4\\,\\mathrm{m}$，$l_{2}=4\\,\\mathrm{m}$．此时钓鱼线对鱼杆的拉力$\\mathrm{F_{2}}$为多少（鱼杆所受重力不计）？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）爸爸对地面的压力等于他自身的重力，已知脚与地面的接触面积，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/0.png\">求出对地面的压强．<br>（2）当它自由悬浮在水中时，所受的浮力等于鱼自身的重力，根据阿基米德原理可求鱼排开水的体积，也就是鱼自身的体积．<br>（3）已知动力、动力臂、阻力臂，根据杠杆平衡条件可求钓鱼线对鱼杆的拉力．<br><em>解答：</em>解：（1）爸爸对地面的压力$F=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，<br>与地面的接触面积$S=120\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 2=240\\times 10^{-4}\\,\\mathrm{m^{2}}$，<br>对地面的压强为P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/2.png\">$=2.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>答：对地面的压强为$2.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>（2）鱼自由悬浮，则$F_{\\text{浮}}=G_{\\text{鱼}}=4\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=40\\,\\mathrm{N}$，<br>由阿基米德原理：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$<br>得：$V_{\\text{鱼}}=V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/4.png\">$=4\\times 10^{-3}\\,\\mathrm{m^{3}}$．<br>答：鱼的体积为$4\\times 10^{-3}\\,\\mathrm{m^{3}}$．<br>（3）根据杠杆平衡条件$F_{1}l_{1}=F_{2}l_{2}$，<br>得到$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/6.png\">$=20\\,\\mathrm{N}$．<br>答：．此时钓鱼线对鱼杆的拉力$\\mathrm{F_{2}}$为$20\\,\\mathrm{N}$．<br><em>点评：</em>本题考查压力、受力面积、压强、浮力、体积、阻力等的计算，关键是公式及其变形的灵活运用以及杠杆平衡条件的应用，还要知道在水平面上物体对地面的压力等于物体自身的重力，最容易出错的是人的脚与地面的接触面积，在站立时是两只脚着地，行走时是一只脚着地．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明跟爸爸去鱼塘钓鱼，爸爸告诉小明：当钓到大鱼时，不要立即把鱼拉出水面，要握着鱼杆不动，与鱼“相持”一段时间后，再把鱼拉出水面．$g=10\\,\\mathrm{N/kg}$，试求：\n（1）若小明爸爸的质量为$60\\,\\mathrm{kg}$，一只脚的底面积为$120\\,\\mathrm{cm^{2}}$．当他站在旁边观看小明钓鱼时，对地面的压强为多少？\n（2）鱼主要是通过“鱼鳔”来改变自身体积实现上浮和下沉的．若一条鱼的质量为$4\\,\\mathrm{kg}$，当它自由悬浮在水中时，鱼的体积为多少？\n（3）小明钓到一条大鱼时，在与鱼“相持”的某段时间内，鱼杆静止不动，如图18所示．小明左手的拉力$F_{1}=200\\,\\mathrm{N}$，力臂$l_{1}=0.4\\,\\mathrm{m}$，$l_{2}=4\\,\\mathrm{m}$．此时钓鱼线对鱼杆的拉力$\\mathrm{F_{2}}$为多少（鱼杆所受重力不计）？\n[图]",
+  "answerText": "分析：（1）爸爸对地面的压力等于他自身的重力，已知脚与地面的接触面积，根据公式P=[图]求出对地面的压强．\n（2）当它自由悬浮在水中时，所受的浮力等于鱼自身的重力，根据阿基米德原理可求鱼排开水的体积，也就是鱼自身的体积．\n（3）已知动力、动力臂、阻力臂，根据杠杆平衡条件可求钓鱼线对鱼杆的拉力．\n解答：解：（1）爸爸对地面的压力$F=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，\n与地面的接触面积$S=120\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 2=240\\times 10^{-4}\\,\\mathrm{m^{2}}$，\n对地面的压强为P=[图]$=$[图]$=2.5\\times 10^{4}\\,\\mathrm{Pa}$．\n答：对地面的压强为$2.5\\times 10^{4}\\,\\mathrm{Pa}$．\n（2）鱼自由悬浮，则$F_{\\text{浮}}=G_{\\text{鱼}}=4\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=40\\,\\mathrm{N}$，\n由阿基米德原理：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$\n得：$V_{\\text{鱼}}=V_{\\text{排}}=$[图]$=$[图]$=4\\times 10^{-3}\\,\\mathrm{m^{3}}$．\n答：鱼的体积为$4\\times 10^{-3}\\,\\mathrm{m^{3}}$．\n（3）根据杠杆平衡条件$F_{1}l_{1}=F_{2}l_{2}$，\n得到$F_{2}=$[图]$=$[图]$=20\\,\\mathrm{N}$．\n答：．此时钓鱼线对鱼杆的拉力$\\mathrm{F_{2}}$为$20\\,\\mathrm{N}$．\n点评：本题考查压力、受力面积、压强、浮力、体积、阻力等的计算，关键是公式及其变形的灵活运用以及杠杆平衡条件的应用，还要知道在水平面上物体对地面的压力等于物体自身的重力，最容易出错的是人的脚与地面的接触面积，在站立时是两只脚着地，行走时是一只脚着地．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_ST/images0.png",
+      "local": "images/2a/2a53b587b285454d461d3c1cbe51b89799588ff5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/0.png",
+      "local": "images/93/9371787c76249210d09d33cc0aa807ec1efdfc0e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/1.png",
+      "local": "images/10/10712a62d8ffa6d2af7fead45b05c95b4fb890c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/2.png",
+      "local": "images/87/87602cfba3d6298cf81315578c2985dc0e27ff67.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/3.png",
+      "local": "images/91/911f82c93e95f6b4a4d29970ffb1441814a38e3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/4.png",
+      "local": "images/4b/4b5bf1470f87c2b06b52e1555a323b789be9482e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/5.png",
+      "local": "images/c3/c3602b165e0efa834242f7372537a34a1a6af4e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409050387024393/SYS201310240905038702439022_DA/6.png",
+      "local": "images/05/05b332e2b7a3d4582f8960e511d40bfce14d2328.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_423cb159bb719e665a44b87b463caee3",
+  "textHash": "6eb82b31c8a9c61056db",
+  "crawledAt": "2026-12-12T09:56:49.611Z"
+}

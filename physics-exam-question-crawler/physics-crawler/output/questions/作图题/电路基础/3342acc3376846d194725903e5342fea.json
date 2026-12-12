@@ -1,0 +1,53 @@
+{
+  "id": "3342acc3376846d194725903e5342fea",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年湖北省仙桃市中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "湖北",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示是小明测量小灯泡电阻的实物连接图．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_ST/images0.png\"><br>（1）请你根据实物连接图，在虚线框内画出电路图．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_ST/images1.png\"><br>（2）若电路中除导线外其它元件均完好，且电压表和电流表已调零．当闭合开关后，发现电压表有示数，电流表示数为零，小灯泡不亮，则可判断导线 ______断路（选填连接导线旁的字母）．<br>（3）排除故障后，小明测量出小灯泡两端的电压为$2.5\\,\\mathrm{V}$时，通过小灯泡的电流如图所示，为 ______A，小灯泡的电阻为 ______$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_ST/images2.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从测量小灯泡电阻的实物图中可以看出，灯泡与滑动变阻器、电流表串联，电压表测量灯泡的电压．<br>（2）当闭合开关后，发现电压表有示数，电流表示数为零，小灯泡不亮，可能是灯泡断路或灯泡所在电路出现问题，已知灯泡完好，说明灯泡所在电路出现问题．说明电压表和灯泡、电流表共用的电路没有问题，afecb都没有问题，导线g与电压表相连也没有问题，问题出在导线d上．<br>（3）已知电流表的量程和分度值以及指针的位置，可以读出电流表的示数，根据欧姆定律可求灯泡的电阻．<br><em>解答：</em>解：（1）灯泡与滑动变阻器、电流表串联，电压表并联在灯泡两端，开关控制整个电路，电路图如答图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_DA/images0.png\"><br>（2）灯泡所在电路出现问题，但电压表有示数，说明电路afecbg都没有问题，问题出在导线d上，d断路后，电压表串联在电路中，所以电流表示数为0．<br>故答案为 d．<br>（3）电流表示数为$0.26\\,\\mathrm{A}$，灯泡电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_DA/1.png\">$\\approx 9.6\\,\\mathrm{\\Omega }$．<br>故答案为 0.26；9.6．<br><em>点评：</em>本题考查根据实物图画电路图，分析电路故障以及电流表的读数和欧姆定律的应用，难点是画电路图和分析线路故障，重点是欧姆定律的应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示是小明测量小灯泡电阻的实物连接图．\n[图]\n（1）请你根据实物连接图，在虚线框内画出电路图．\n[图]\n（2）若电路中除导线外其它元件均完好，且电压表和电流表已调零．当闭合开关后，发现电压表有示数，电流表示数为零，小灯泡不亮，则可判断导线 ______断路（选填连接导线旁的字母）．\n（3）排除故障后，小明测量出小灯泡两端的电压为$2.5\\,\\mathrm{V}$时，通过小灯泡的电流如图所示，为 ______A，小灯泡的电阻为 ______$\\Omega$．\n[图]",
+  "answerText": "分析：（1）从测量小灯泡电阻的实物图中可以看出，灯泡与滑动变阻器、电流表串联，电压表测量灯泡的电压．\n（2）当闭合开关后，发现电压表有示数，电流表示数为零，小灯泡不亮，可能是灯泡断路或灯泡所在电路出现问题，已知灯泡完好，说明灯泡所在电路出现问题．说明电压表和灯泡、电流表共用的电路没有问题，afecb都没有问题，导线g与电压表相连也没有问题，问题出在导线d上．\n（3）已知电流表的量程和分度值以及指针的位置，可以读出电流表的示数，根据欧姆定律可求灯泡的电阻．\n解答：解：（1）灯泡与滑动变阻器、电流表串联，电压表并联在灯泡两端，开关控制整个电路，电路图如答图所示：\n[图]\n（2）灯泡所在电路出现问题，但电压表有示数，说明电路afecbg都没有问题，问题出在导线d上，d断路后，电压表串联在电路中，所以电流表示数为0．\n故答案为 d．\n（3）电流表示数为$0.26\\,\\mathrm{A}$，灯泡电阻R=[图]$=$[图]$\\approx 9.6\\,\\mathrm{\\Omega }$．\n故答案为 0.26；9.6．\n点评：本题考查根据实物图画电路图，分析电路故障以及电流表的读数和欧姆定律的应用，难点是画电路图和分析线路故障，重点是欧姆定律的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_ST/images0.png",
+      "local": "images/76/76284a22752de458b0b05d33e9dd30b48d74ed3d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_ST/images1.png",
+      "local": "images/a1/a1a7ec7318d996c0d09efb6102e55d3b7795802c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_ST/images2.png",
+      "local": "images/73/73d4ca002543356d79a3a5b64411e340dc8d23fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_DA/images0.png",
+      "local": "images/48/4871a333a93a51729fc6288009d41ba91ecbdbdf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_DA/0.png",
+      "local": "images/24/24f668ec8306c5cd0402f17d2166bf70c72b03c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579019_DA/1.png",
+      "local": "images/9b/9b6b587b0e5156944a4c6755b1e50ba09a78656c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3342acc3376846d194725903e5342fea",
+  "textHash": "0f21bac5b0c6db1b2fe0",
+  "crawledAt": "2026-12-12T09:51:24.488Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "5729ef6a1e83a39831111b53bf4a8917",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年11月中考物理模拟试卷（18）（解析版）",
+  "year": "2012",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "演绎式探究：<br>叶子在研究影响动能大小的因素时，知道动能大小与物体的质量和速度有关．他想继续研究三者之间的关系，于是查阅资料得知：Ek与m、v的关系式$Ek=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_ST/0.png\">$mv^{2}$．<br>接着她又进行了如下实验：如图所示，将两个相同的小车分别放在两个相同的管道中，然后让速度相同的风和水流分别通过这两个管道$2\\,\\mathrm{s}$，小车分别被推动一段距离，实验记录的数据如下表所示：<br><table><tbody><tr><td>流体</td><td>风</td><td>水流</td></tr><tr><td>小车被推动的距离/cm</td><td>0.3</td><td>79</td></tr></tbody></table>（1）在相同的时间内、相同的面积上，小车从两种不同的能源上获得能量较多的是______．在单位时间内、单位面积上从某种能源中所获得的能量叫做能流密度．这是评价能源优劣的重要指标之一．一般来说，水能的能流密度比风能的能流密度______．<br>（2）若水的流速为v，密度是$\\rho$，请你推导出水能的能流密度A的表达式______．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）分析表格中的数据可知，在其他条件相同时，水流推动小车的距离大于风推动小车的距离，从而可知小车获得能量的大小关系和能流密度的大小关系．<br>（2）先根据流速和体积公式得出t时间内通过水的体积，根据密度公式求出通过水的质量，再表示出获得动能的表达式，最后根据能流密度的定义得出表达式．<br><em>解答：</em>解：（1）在其他条件相同时，水流推动小车的距离大于风推动小车的距离，所以相同的时间内、相同的面积上，小车获得能量较多的是水流；<br>小车从水流中获得的能量比风中较多，则水能的能流密度比风能的能流密度大．<br>（2）t时间内通过面积S水的质量$m=S$（vt）$\\rho$，<br>获得的动能为$E_{k}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/0.png\">$mv^{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/1.png\">$St\\rho v^{3}$，<br>水能的能流密度A=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/4.png\">$\\rho v^{3}$．<br>故答案为：（1）水流；大；（2）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/5.png\">$\\rho v^{3}$．<br><em>点评：</em>本题是一道信息给予题，能从题中得出相关动能和能流密度的关系是解决本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "演绎式探究：\n叶子在研究影响动能大小的因素时，知道动能大小与物体的质量和速度有关．他想继续研究三者之间的关系，于是查阅资料得知：Ek与m、v的关系式$Ek=$[图]$mv^{2}$．\n接着她又进行了如下实验：如图所示，将两个相同的小车分别放在两个相同的管道中，然后让速度相同的风和水流分别通过这两个管道$2\\,\\mathrm{s}$，小车分别被推动一段距离，实验记录的数据如下表所示：\n流体 | 风 | 水流 | \n小车被推动的距离/cm | 0.3 | 79 | \n（1）在相同的时间内、相同的面积上，小车从两种不同的能源上获得能量较多的是______．在单位时间内、单位面积上从某种能源中所获得的能量叫做能流密度．这是评价能源优劣的重要指标之一．一般来说，水能的能流密度比风能的能流密度______．\n（2）若水的流速为v，密度是$\\rho$，请你推导出水能的能流密度A的表达式______．\n[图]",
+  "answerText": "分析：（1）分析表格中的数据可知，在其他条件相同时，水流推动小车的距离大于风推动小车的距离，从而可知小车获得能量的大小关系和能流密度的大小关系．\n（2）先根据流速和体积公式得出t时间内通过水的体积，根据密度公式求出通过水的质量，再表示出获得动能的表达式，最后根据能流密度的定义得出表达式．\n解答：解：（1）在其他条件相同时，水流推动小车的距离大于风推动小车的距离，所以相同的时间内、相同的面积上，小车获得能量较多的是水流；\n小车从水流中获得的能量比风中较多，则水能的能流密度比风能的能流密度大．\n（2）t时间内通过面积S水的质量$m=S$（vt）$\\rho$，\n获得的动能为$E_{k}=$[图]$mv^{2}=$[图]$St\\rho v^{3}$，\n水能的能流密度A=[图]$=$[图]$=$[图]$\\rho v^{3}$．\n故答案为：（1）水流；大；（2）[图]$\\rho v^{3}$．\n点评：本题是一道信息给予题，能从题中得出相关动能和能流密度的关系是解决本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_ST/0.png",
+      "local": "images/0f/0fa75fb3841390f4b40281c13c987eb57648808e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_ST/images1.png",
+      "local": "images/fa/fa49fe24bb1ef6069e110f54cc8b0f619faffbac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/0.png",
+      "local": "images/de/de7fc771693cab8967ca61d0efa2ed334ca7b02a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/1.png",
+      "local": "images/23/2337d98e31086c4f32dd4aa9f8582bf6e84b5837.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/2.png",
+      "local": "images/fb/fb7b95f8a669630ead59905f04649338212465a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/3.png",
+      "local": "images/12/128974f6740202e573b178511cceeb2614cad987.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/4.png",
+      "local": "images/71/719a7da1ab4807f546ca8bd9bda2eddc8b6c858d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144723265076765/SYS201310241447232650767041_DA/5.png",
+      "local": "images/db/db74a417d77d66eafd7610184b0ad3f91ae53925.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5729ef6a1e83a39831111b53bf4a8917",
+  "textHash": "aa0819c91785a3a64249",
+  "crawledAt": "2026-12-12T09:08:54.360Z"
+}

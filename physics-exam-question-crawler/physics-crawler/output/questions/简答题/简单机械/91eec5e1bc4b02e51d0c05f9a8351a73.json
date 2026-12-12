@@ -1,0 +1,33 @@
+{
+  "id": "91eec5e1bc4b02e51d0c05f9a8351a73",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201212/43/141dc911.png\">用如图装置匀速提升重$100\\,\\mathrm{N}$的物体，手拉力为$60\\,\\mathrm{N}$，忽略摩擦，动滑轮重力为$2020\\,\\mathrm{N}$，滑轮的机械效率为83.3%83.3%，若所挂物体变成$200\\,\\mathrm{N}$，则机械效率为90.9%90.9%．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由图可知绳子的有效股数，忽略摩擦时，根据F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{动}}$）求出动滑轮的重力，再根据$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>求出滑轮组的机械效率；<br>（2）若所挂物体变成$200\\,\\mathrm{N}$时，再根据F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{动}}$）求出此时的拉力，利用$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>求出滑轮组的机械效率．</p><p><em>解答：</em>已知：$G=100\\,\\mathrm{N}$，$F=60\\,\\mathrm{N}$，G′$=200\\,\\mathrm{N}$，<br>求：（1）动滑轮的重力$G_{\\text{动}}$；（2）滑轮组的机械效率$\\eta$；（3）所挂物体变成$200\\,\\mathrm{N}$时机械效率$\\eta$′；<br>解：（1）动滑轮绳子的有效股数$n=2$，<br>根据F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{动}}$）可得：<br>动滑轮的重力$G_{\\text{动}}=nF-G=2\\times 60\\,\\mathrm{N}-100\\,\\mathrm{N}=20\\,\\mathrm{N}$；<br>（2）根据$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>可得：<br>滑轮组的机械效率：$\\eta =$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>$=$<table><tbody><tr><td>$100\\,\\mathrm{N}$</td></tr><tr><td>$2\\times 60\\,\\mathrm{N}$</td></tr></tbody></table>$\\approx 83.3\\%$；<br>（3）所挂物体变成$200\\,\\mathrm{N}$时，手的拉力：<br>F′$=$<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（G′+$G_{\\text{动}}$）$=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$\\times$（$200\\,\\mathrm{N}+20\\,\\mathrm{N}$）$=110\\,\\mathrm{N}$，<br>根据$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>可得，此时滑轮组的机械效率：<br>$\\eta$′$=$<table><tbody><tr><td>G′</td></tr><tr><td>nF′</td></tr></tbody></table>$=$<table><tbody><tr><td>$200\\,\\mathrm{N}$</td></tr><tr><td>$2\\times 110\\,\\mathrm{N}$</td></tr></tbody></table>$\\approx 90.9\\%$．<br>故答案为：20；83.3%；90.9%．</p><p><em>点评：</em>本题考查了动滑轮重力和滑轮组机械效率的计算，关键是知道忽略摩擦时F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G+G_{\\text{动}}$）和$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>公式的灵活应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]用如图装置匀速提升重$100\\,\\mathrm{N}$的物体，手拉力为$60\\,\\mathrm{N}$，忽略摩擦，动滑轮重力为$2020\\,\\mathrm{N}$，滑轮的机械效率为83.3%83.3%，若所挂物体变成$200\\,\\mathrm{N}$，则机械效率为90.9%90.9%．",
+  "answerText": "分析：（1）由图可知绳子的有效股数，忽略摩擦时，根据F=1 | \nn | \n（$G+G_{\\text{动}}$）求出动滑轮的重力，再根据$\\eta =$W有 | \nW总 | \n$=$Gh | \nFs | \n$=$Gh | \nFnh | \n$=$G | \nnF | \n求出滑轮组的机械效率；\n（2）若所挂物体变成$200\\,\\mathrm{N}$时，再根据F=1 | \nn | \n（$G+G_{\\text{动}}$）求出此时的拉力，利用$\\eta =$W有 | \nW总 | \n$=$Gh | \nFs | \n$=$Gh | \nFnh | \n$=$G | \nnF | \n求出滑轮组的机械效率．\n解答：已知：$G=100\\,\\mathrm{N}$，$F=60\\,\\mathrm{N}$，G′$=200\\,\\mathrm{N}$，\n求：（1）动滑轮的重力$G_{\\text{动}}$；（2）滑轮组的机械效率$\\eta$；（3）所挂物体变成$200\\,\\mathrm{N}$时机械效率$\\eta$′；\n解：（1）动滑轮绳子的有效股数$n=2$，\n根据F=1 | \nn | \n（$G+G_{\\text{动}}$）可得：\n动滑轮的重力$G_{\\text{动}}=nF-G=2\\times 60\\,\\mathrm{N}-100\\,\\mathrm{N}=20\\,\\mathrm{N}$；\n（2）根据$\\eta =$W有 | \nW总 | \n$=$Gh | \nFs | \n$=$Gh | \nFnh | \n$=$G | \nnF | \n可得：\n滑轮组的机械效率：$\\eta =$G | \nnF | \n$=$$100\\,\\mathrm{N}$ | \n$2\\times 60\\,\\mathrm{N}$ | \n$\\approx 83.3\\%$；\n（3）所挂物体变成$200\\,\\mathrm{N}$时，手的拉力：\nF′$=$1 | \nn | \n（G′+$G_{\\text{动}}$）$=$1 | \n2 | \n$\\times$（$200\\,\\mathrm{N}+20\\,\\mathrm{N}$）$=110\\,\\mathrm{N}$，\n根据$\\eta =$W有 | \nW总 | \n$=$Gh | \nFs | \n$=$Gh | \nFnh | \n$=$G | \nnF | \n可得，此时滑轮组的机械效率：\n$\\eta$′$=$G′ | \nnF′ | \n$=$$200\\,\\mathrm{N}$ | \n$2\\times 110\\,\\mathrm{N}$ | \n$\\approx 90.9\\%$．\n故答案为：20；83.3%；90.9%．\n点评：本题考查了动滑轮重力和滑轮组机械效率的计算，关键是知道忽略摩擦时F=1 | \nn | \n（$G+G_{\\text{动}}$）和$\\eta =$W有 | \nW总 | \n$=$Gh | \nFs | \n$=$Gh | \nFnh | \n$=$G | \nnF | \n公式的灵活应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201212/43/141dc911.png",
+      "local": "images/bb/bb97123a939d374f2977dc8d9b3207e658a2326c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 56,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_91eec5e1bc4b02e51d0c05f9a8351a73",
+  "textHash": "0275c3c69794f4019715",
+  "crawledAt": "2026-12-12T09:30:45.209Z"
+}

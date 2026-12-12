@@ -1,0 +1,33 @@
+{
+  "id": "f46d058f05ba75d66709107b9156896b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "20．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201501/238/c21a5dd0.png\">在如图所示的电路中，电源电压保持不变，电阻$\\mathrm{R_{1}}$的阻值为20欧．闭合电键S，电流表$\\mathrm{A_{1}}$的示数为0.3安，电流表$\\mathrm{A_{2}}$的示数为0.2安，求：<br>（1）电源电压U；<br>（2）电阻$\\mathrm{R_{2}}$的阻值；<br>（3）通电10秒钟，整个电路中消耗的电能$W_{\\text{总}}$．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，两电阻并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流．<br>（1）根据并联电路的电压特点和欧姆定律求出电源的电压；<br>（2）利用欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值；<br>（3）根据并联电路的电流特点求出干路电流，根据$W=UIt$求出通电$10\\,\\mathrm{s}$整个电路中消耗的电能．</p><p><b>解答</b> 解：由电路图可知，两电阻并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流．<br>（1）因并联电路中各支路两端的电压相等，<br>所以，由I=$\\frac{U}{R}$可得，电源的电压：<br>$U=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）电阻$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$；<br>（3）因并联电路中干路电流等于各支路电流之和，<br>所以，干路电流：<br>$I=I_{1}+I_{2}=0.3\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.5\\,\\mathrm{A}$，<br>通电$10\\,\\mathrm{s}$整个电路中消耗的电能：<br>$W_{\\text{总}}=UIt=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=30\\,\\mathrm{J}$．<br>答：（1）电源电压为$6\\,\\mathrm{V}$；<br>（2）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；<br>（3）通电10秒钟，整个电路中消耗的电能为$30\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了并联电路特点和欧姆定律、电功公式的应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "20．[图]在如图所示的电路中，电源电压保持不变，电阻$\\mathrm{R_{1}}$的阻值为20欧．闭合电键S，电流表$\\mathrm{A_{1}}$的示数为0.3安，电流表$\\mathrm{A_{2}}$的示数为0.2安，求：\n（1）电源电压U；\n（2）电阻$\\mathrm{R_{2}}$的阻值；\n（3）通电10秒钟，整个电路中消耗的电能$W_{\\text{总}}$．",
+  "answerText": "分析 由电路图可知，两电阻并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流．\n（1）根据并联电路的电压特点和欧姆定律求出电源的电压；\n（2）利用欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值；\n（3）根据并联电路的电流特点求出干路电流，根据$W=UIt$求出通电$10\\,\\mathrm{s}$整个电路中消耗的电能．\n解答 解：由电路图可知，两电阻并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流．\n（1）因并联电路中各支路两端的电压相等，\n所以，由I=$\\frac{U}{R}$可得，电源的电压：\n$U=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）电阻$\\mathrm{R_{2}}$的阻值：\n$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$；\n（3）因并联电路中干路电流等于各支路电流之和，\n所以，干路电流：\n$I=I_{1}+I_{2}=0.3\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.5\\,\\mathrm{A}$，\n通电$10\\,\\mathrm{s}$整个电路中消耗的电能：\n$W_{\\text{总}}=UIt=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=30\\,\\mathrm{J}$．\n答：（1）电源电压为$6\\,\\mathrm{V}$；\n（2）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；\n（3）通电10秒钟，整个电路中消耗的电能为$30\\,\\mathrm{J}$．\n点评 本题考查了并联电路特点和欧姆定律、电功公式的应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201501/238/c21a5dd0.png",
+      "local": "images/f2/f24130564c3ff475fe17ceb1d27b29a5d876daa0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f46d058f05ba75d66709107b9156896b",
+  "textHash": "808fc807c3f9a76eaf73",
+  "crawledAt": "2026-12-12T08:45:00.643Z"
+}

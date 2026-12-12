@@ -1,0 +1,33 @@
+{
+  "id": "b522e118de1e52ce2f26644cf2d23a91",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201210/12/f12b3215.png\">如图所示电路中，电源电压为$4.5\\,\\mathrm{V}$不变，电阻$\\mathrm{R_{1}}$标有“$6\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”，滑动变阻器$\\mathrm{R_{2}}$标有“$30\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，电流表量程为“$0-0.6\\,\\mathrm{A}$”，电压表量程为“$0-3\\,\\mathrm{V}$”，为了保护各电路元件，滑动变阻器$\\mathrm{R_{2}}$允许接入电路的阻值范围是多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>从电路图可知，滑动变阻器与电阻串联，电压表测量滑动变阻器两端的电压，电流表测量电路总电流，电流表示数最大为$0.6\\,\\mathrm{A}$，允许通过电阻$\\mathrm{R_{1}}$的最大电流为$0.5\\,\\mathrm{A}$，允许通过电阻$\\mathrm{R_{2}}$的最大电流为$1\\,\\mathrm{A}$，根据三个最大电流确定出电路中的最大电流，电压表示数最大为$3\\,\\mathrm{V}$，根据欧姆定律分别算出对应的滑动变阻器的阻值．</p><p><em>解答：</em>解：为了既不烧坏电流表，又不烧坏电阻，则电路中的最大电流为$I_{1}=0.5\\,\\mathrm{A}$时，<br>电阻$\\mathrm{R_{1}}$两端电压为$U_{1}=I_{1}R_{1}=0.5\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；<br>滑动变阻器两端的电压$U_{2}=U-U_{1}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，<br>所以滑动变阻器连入电路的电阻最小为$R_{\\text{小}}=$<table><tbody><tr><td>U2</td></tr><tr><td>I1</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.5\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=3\\,\\mathrm{\\Omega }$；<br>当电压表示数最大为$U_{\\text{大}}=3\\,\\mathrm{V}$时，<br>$\\mathrm{R_{1}}$两端电压为$\\mathrm{U_{1}}$′$=U-U_{\\text{大}}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，<br>电路电流为$I_{2}=$<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.5\\,\\mathrm{V}$</td></tr><tr><td>$6\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.25\\,\\mathrm{A}$，<br>滑动变阻器接入电路的电阻最大为$R_{\\text{大}}=$<table><tbody><tr><td>U大</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$0.25\\,\\mathrm{A}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$．<br>故滑动变阻器接入电路的阻值范围是$3\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．<br>答：滑动变阻器$\\mathrm{R_{2}}$允许接入电路的阻值范围是$3\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律应用；关键是确定滑动变阻器的取值范围，需要考虑电流表和电压表的安全使用问题，既不要超过电流表量程，又不烧坏电阻，还不超过电压表量程．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，电源电压为$4.5\\,\\mathrm{V}$不变，电阻$\\mathrm{R_{1}}$标有“$6\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”，滑动变阻器$\\mathrm{R_{2}}$标有“$30\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，电流表量程为“$0-0.6\\,\\mathrm{A}$”，电压表量程为“$0-3\\,\\mathrm{V}$”，为了保护各电路元件，滑动变阻器$\\mathrm{R_{2}}$允许接入电路的阻值范围是多少？",
+  "answerText": "分析：从电路图可知，滑动变阻器与电阻串联，电压表测量滑动变阻器两端的电压，电流表测量电路总电流，电流表示数最大为$0.6\\,\\mathrm{A}$，允许通过电阻$\\mathrm{R_{1}}$的最大电流为$0.5\\,\\mathrm{A}$，允许通过电阻$\\mathrm{R_{2}}$的最大电流为$1\\,\\mathrm{A}$，根据三个最大电流确定出电路中的最大电流，电压表示数最大为$3\\,\\mathrm{V}$，根据欧姆定律分别算出对应的滑动变阻器的阻值．\n解答：解：为了既不烧坏电流表，又不烧坏电阻，则电路中的最大电流为$I_{1}=0.5\\,\\mathrm{A}$时，\n电阻$\\mathrm{R_{1}}$两端电压为$U_{1}=I_{1}R_{1}=0.5\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；\n滑动变阻器两端的电压$U_{2}=U-U_{1}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，\n所以滑动变阻器连入电路的电阻最小为$R_{\\text{小}}=$U2 | \nI1 | \n$=$$1.5\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=3\\,\\mathrm{\\Omega }$；\n当电压表示数最大为$U_{\\text{大}}=3\\,\\mathrm{V}$时，\n$\\mathrm{R_{1}}$两端电压为$\\mathrm{U_{1}}$′$=U-U_{\\text{大}}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，\n电路电流为$I_{2}=$U1 | \nR1 | \n$=$$1.5\\,\\mathrm{V}$ | \n$6\\,\\mathrm{\\Omega }$ | \n$=0.25\\,\\mathrm{A}$，\n滑动变阻器接入电路的电阻最大为$R_{\\text{大}}=$U大 | \nI2 | \n$=$$3\\,\\mathrm{V}$ | \n$0.25\\,\\mathrm{A}$ | \n$=12\\,\\mathrm{\\Omega }$．\n故滑动变阻器接入电路的阻值范围是$3\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．\n答：滑动变阻器$\\mathrm{R_{2}}$允许接入电路的阻值范围是$3\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路的特点和欧姆定律应用；关键是确定滑动变阻器的取值范围，需要考虑电流表和电压表的安全使用问题，既不要超过电流表量程，又不烧坏电阻，还不超过电压表量程．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201210/12/f12b3215.png",
+      "local": "images/b7/b740c530a1a4b1184e9ef37ffbaf4e4c7597ccd8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b522e118de1e52ce2f26644cf2d23a91",
+  "textHash": "db201a27372d7ace3043",
+  "crawledAt": "2026-12-11T14:06:46.546Z"
+}

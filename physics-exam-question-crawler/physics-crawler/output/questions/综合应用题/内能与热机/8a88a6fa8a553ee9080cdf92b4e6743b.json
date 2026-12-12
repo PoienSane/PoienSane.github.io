@@ -1,0 +1,37 @@
+{
+  "id": "8a88a6fa8a553ee9080cdf92b4e6743b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012-2013学年江苏省无锡市九年级上学期期中考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>太阳能热水器是直接利用太阳能给水加热的装置，下表是小明家的太阳能热水器某天给初温为$25^\\circ\\mathrm{C}$的水在阳光照射下的相关信息</p> <table> <tbody><tr> <td> <p>太阳照射时间/</p> <p>h</p> </td> <td> <p>装水量/</p> <p>Kg</p> </td> <td> <p>吸热板面积/ $m^{2}$ </p> </td> <td> <p>水温升高到/</p> <p>$^\\circ\\mathrm{C}$</p> </td> <td> <p>水的比热容/J•（kg•$^\\circ\\mathrm{C}$）$^{-1}$</p> </td> <td> <p>太阳辐射功/ J•（$m^{2}$•h）$^{-1}$</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>100</p> </td> <td> <p>2.5</p> </td> <td> <p>75</p> </td> <td> <p>$4.2\\times 10^{3}$</p> </td> <td> <p>$1.68\\times 10^{6}$</p> </td> </tr> </tbody></table> <p>其中太阳辐射功率是指$1\\,\\mathrm{h}$内投射到$1\\,\\mathrm{m^{2}}$面积上的太阳能。</p> <p>求：</p> <p>（1）水在$10\\,\\mathrm{h}$内吸收的热量；</p> <p>（2）如果水吸收的热量用天然气来提供，需要完全燃烧多少$m^{3}$的天然气；（天然气的热值为$8.4\\times 10^{7}\\,\\mathrm{J/m^{3}}$，天然气完全燃烧放出的热量全部给水吸收）</p> <p>（3）该太阳能热水器的能量转化效率．</p>",
+  "options": [],
+  "answer": "($l)2.1\\times 10^{7}$焦耳 (2)0.25 $m^{3}$ (3)50%",
+  "analysis": "【解析】</p> <p>试题分析：由表中数据知道水的质量、水的比热容、水的温度升高值，利用吸热公式$Q_{\\text{吸}}=cm\\Delta t$求水吸收的热量（有用能量）；如果水吸收的热量用天然气来提供，即$Q_{\\text{放}}=Q_{\\text{吸}}$，再利用$Q_{\\text{放}}=vq$求需要完全燃烧多少天然气；由太阳辐射功率知道$1\\,\\mathrm{h}$内投射到$1\\,\\mathrm{m^{2}}$面积上的太阳能，据此求出$10\\,\\mathrm{h}$吸收的太阳能（总能量），再利用效率公式求太阳能热水器的能量转化效率．</p> <p>（1）水吸收的热量（有用能量）：</p> <p>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 100\\,\\mathrm{kg}\\times 50^\\circ\\mathrm{C}=2.1\\times 10^{7}\\,\\mathrm{J}$；</p> <p>（2）由题知，$Q_{\\text{放}}=vq=Q_{\\text{吸}}=2.1\\times 10^{7}\\,\\mathrm{J}$，</p> <p>需要天然气的体积：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013011112020427718889/SYS201301111203121990734069_DA.files/image001.png\">；</p> <p>（3）$10\\,\\mathrm{h}$太阳能热水器吸收的太阳能（总能量）：</p> <p>$Q_{\\text{总}}=1.68\\times 10^{6}\\,\\mathrm{J}/$（$m^{2}$•h）$\\times 2.5\\,\\mathrm{m^{2}}\\times 10\\,\\mathrm{h}=4.2\\times 10^{7}\\,\\mathrm{J}$，</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013011112020427718889/SYS201301111203121990734069_DA.files/image002.png\">．</p> <p>考点：本题考查太阳能热水器中的热量计算、能量利用效率、燃料的热值</p> <p>点评：解决本题的关键是对吸热公式、燃料完全燃烧放热公式、效率公式的掌握和运用，本题关键：一是能从题目提供的表格中得到相关信息，二是注意热值单位：固体、液体燃料（$J/kg$）和气体燃料$J/m^{3}$的区别．</p>",
+  "answerIsImage": false,
+  "stemText": "太阳能热水器是直接利用太阳能给水加热的装置，下表是小明家的太阳能热水器某天给初温为$25^\\circ\\mathrm{C}$的水在阳光照射下的相关信息\n 太阳照射时间/\n h\n | 装水量/\n Kg\n | 吸热板面积/ $m^{2}$ \n | 水温升高到/\n $^\\circ\\mathrm{C}$\n | 水的比热容/J•（kg•$^\\circ\\mathrm{C}$）$^{-1}$\n | 太阳辐射功/ J•（$m^{2}$•h）$^{-1}$\n | \n 10\n | 100\n | 2.5\n | 75\n | $4.2\\times 10^{3}$\n | $1.68\\times 10^{6}$\n | \n 其中太阳辐射功率是指$1\\,\\mathrm{h}$内投射到$1\\,\\mathrm{m^{2}}$面积上的太阳能。\n 求：\n （1）水在$10\\,\\mathrm{h}$内吸收的热量；\n （2）如果水吸收的热量用天然气来提供，需要完全燃烧多少$m^{3}$的天然气；（天然气的热值为$8.4\\times 10^{7}\\,\\mathrm{J/m^{3}}$，天然气完全燃烧放出的热量全部给水吸收）\n （3）该太阳能热水器的能量转化效率．",
+  "answerText": "($l)2.1\\times 10^{7}$焦耳 (2)0.25 $m^{3}$ (3)50% 【解析】\n 试题分析：由表中数据知道水的质量、水的比热容、水的温度升高值，利用吸热公式$Q_{\\text{吸}}=cm\\Delta t$求水吸收的热量（有用能量）；如果水吸收的热量用天然气来提供，即$Q_{\\text{放}}=Q_{\\text{吸}}$，再利用$Q_{\\text{放}}=vq$求需要完全燃烧多少天然气；由太阳辐射功率知道$1\\,\\mathrm{h}$内投射到$1\\,\\mathrm{m^{2}}$面积上的太阳能，据此求出$10\\,\\mathrm{h}$吸收的太阳能（总能量），再利用效率公式求太阳能热水器的能量转化效率．\n （1）水吸收的热量（有用能量）：\n $Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 100\\,\\mathrm{kg}\\times 50^\\circ\\mathrm{C}=2.1\\times 10^{7}\\,\\mathrm{J}$；\n （2）由题知，$Q_{\\text{放}}=vq=Q_{\\text{吸}}=2.1\\times 10^{7}\\,\\mathrm{J}$，\n 需要天然气的体积：\n [图]；\n （3）$10\\,\\mathrm{h}$太阳能热水器吸收的太阳能（总能量）：\n $Q_{\\text{总}}=1.68\\times 10^{6}\\,\\mathrm{J}/$（$m^{2}$•h）$\\times 2.5\\,\\mathrm{m^{2}}\\times 10\\,\\mathrm{h}=4.2\\times 10^{7}\\,\\mathrm{J}$，\n [图]．\n 考点：本题考查太阳能热水器中的热量计算、能量利用效率、燃料的热值\n 点评：解决本题的关键是对吸热公式、燃料完全燃烧放热公式、效率公式的掌握和运用，本题关键：一是能从题目提供的表格中得到相关信息，二是注意热值单位：固体、液体燃料（$J/kg$）和气体燃料$J/m^{3}$的区别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013011112020427718889/SYS201301111203121990734069_DA.files/image001.png",
+      "local": "images/a5/a5bed7623b256164b7e4afca6ccfa77fed4f633e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013011112020427718889/SYS201301111203121990734069_DA.files/image002.png",
+      "local": "images/84/847860b9b6755c987e9bb8349a2f7f3dc7f71a65.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8a88a6fa8a553ee9080cdf92b4e6743b",
+  "textHash": "a75f1e00e17583a0cc26",
+  "crawledAt": "2026-12-12T09:46:13.528Z"
+}

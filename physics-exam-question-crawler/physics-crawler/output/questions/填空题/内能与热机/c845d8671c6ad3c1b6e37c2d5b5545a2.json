@@ -1,0 +1,37 @@
+{
+  "id": "c845d8671c6ad3c1b6e37c2d5b5545a2",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一台单缸四冲程柴油机，飞轮转速为3600转/分，该柴油机活塞$1\\,\\mathrm{s}$对外做功________次．把它装在一辆汽车上，若其效率为40%，当它在某平直公路上匀速行驶时所用牵引力为1000牛，如果消耗$5\\,\\mathrm{kg}$的柴油可使它前进________ 米． （$q_{\\text{柴油}}=4.0\\times 10^{7}\\,\\mathrm{J/kg}$）</p>",
+  "options": [],
+  "answer": "30 $8\\times 10^{4}$",
+  "analysis": "分析：（1）内燃机一个工作循环活塞往复2次，曲轴转动2周，做功1次；<br>（2）利用$Q_{\\text{放}}=mq$计算燃料燃烧放出的热量，再利用效率公式求转化为的机械能，然后由功的变形公式求出汽车行驶的路程．<br>解答：（1）已知飞轮转速为$3600r/min=60r/s$，<br>∵一个工作循环活塞往复2次，曲轴转动2周，做功1次，<br>∴该柴油机$1\\,\\mathrm{s}$对外做功30次；<br>（2）柴油燃烧放出的热量：<br>$Q_{\\text{放}}=mq=5\\,\\mathrm{kg}\\times 4.0\\times 10^{7}\\,\\mathrm{J/kg}=2\\times 10^{8}\\,\\mathrm{J}$，<br>其转化的机械能为：$W=2\\times 10^{8}\\,\\mathrm{J}\\times 40\\%=8\\times 10^{7}\\,\\mathrm{J}$；<br>∵$W=Fs$，<br>∴汽车前进的路程s=<img src=\"https://thumb.zyjl.cn/pic5/latex/228817.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/468295.png\">$=8\\times 10^{4}$．<br>故答案为：30；$8\\times 10^{4}$．<br>点评：本题主要考查了内燃机的四冲程中做功次数与飞轮转数之间的关系．关键要搞清一个工作循环包括四个冲程，飞轮转两周，对外做功一次．",
+  "answerIsImage": false,
+  "stemText": "一台单缸四冲程柴油机，飞轮转速为3600转/分，该柴油机活塞$1\\,\\mathrm{s}$对外做功________次．把它装在一辆汽车上，若其效率为40%，当它在某平直公路上匀速行驶时所用牵引力为1000牛，如果消耗$5\\,\\mathrm{kg}$的柴油可使它前进________ 米． （$q_{\\text{柴油}}=4.0\\times 10^{7}\\,\\mathrm{J/kg}$）",
+  "answerText": "30 $8\\times 10^{4}$ 分析：（1）内燃机一个工作循环活塞往复2次，曲轴转动2周，做功1次；\n（2）利用$Q_{\\text{放}}=mq$计算燃料燃烧放出的热量，再利用效率公式求转化为的机械能，然后由功的变形公式求出汽车行驶的路程．\n解答：（1）已知飞轮转速为$3600r/min=60r/s$，\n∵一个工作循环活塞往复2次，曲轴转动2周，做功1次，\n∴该柴油机$1\\,\\mathrm{s}$对外做功30次；\n（2）柴油燃烧放出的热量：\n$Q_{\\text{放}}=mq=5\\,\\mathrm{kg}\\times 4.0\\times 10^{7}\\,\\mathrm{J/kg}=2\\times 10^{8}\\,\\mathrm{J}$，\n其转化的机械能为：$W=2\\times 10^{8}\\,\\mathrm{J}\\times 40\\%=8\\times 10^{7}\\,\\mathrm{J}$；\n∵$W=Fs$，\n∴汽车前进的路程s=[图]$=$[图]$=8\\times 10^{4}$．\n故答案为：30；$8\\times 10^{4}$．\n点评：本题主要考查了内燃机的四冲程中做功次数与飞轮转数之间的关系．关键要搞清一个工作循环包括四个冲程，飞轮转两周，对外做功一次．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228817.png",
+      "local": "images/77/773f6b8683731bc1b67cc61303e060d585676098.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/468295.png",
+      "local": "images/60/6034410d4e57007b3ed6cfb9f8f6f6019e1f0371.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c845d8671c6ad3c1b6e37c2d5b5545a2",
+  "textHash": "9eeffd8541d22b463fce",
+  "crawledAt": "2026-12-12T09:53:47.158Z"
+}

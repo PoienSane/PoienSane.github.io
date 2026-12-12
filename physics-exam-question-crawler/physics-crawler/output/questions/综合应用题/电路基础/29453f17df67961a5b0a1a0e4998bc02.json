@@ -1,0 +1,37 @@
+{
+  "id": "29453f17df67961a5b0a1a0e4998bc02",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201703/122/f5a61ba0.png\">如图所示的电路中，每个电池的电压为$3\\,\\mathrm{V}$，共有两节电池串联，不计电源电阻，已知$R_{2}=18\\,\\mathrm{\\Omega }$，$R_{5}=4\\,\\mathrm{\\Omega }$，电流表$\\mathrm{A_{1}}$的示数为$0.5\\,\\mathrm{A}$，$\\mathrm{A_{2}}$的示数为$0.3\\,\\mathrm{A}$，电压表示数为$3\\,\\mathrm{V}$，求：<br>（1）$\\mathrm{R_{3}}$的电阻值<br>（2）$\\mathrm{R_{2}}$两端的电压<br>（3）$\\mathrm{R_{1}}$、$\\mathrm{R_{4}}$的电阻值．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联后再与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联之后，它们再与$\\mathrm{R_{5}}$串联，电压表$\\mathrm{R_{3}}$两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路和$\\mathrm{R_{2}}$支路的电流之和，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路的电流．<br>（1）根据欧姆定律求出$\\mathrm{R_{3}}$的电阻值；<br>（2）根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，再根据欧姆定律求出$\\mathrm{R_{2}}$两端的电压；<br>（3）根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联的总电阻，利用电阻的串联求出$\\mathrm{R_{4}}$的阻值；根据串联电路的电压特点求出电源的电压，进一步求出$\\mathrm{R_{5}}$两端的电压，根据欧姆定律求出干路电流，利用并联电路的电流特点求出通过$\\mathrm{R_{1}}$的电流，利用并联电路的电流特点和欧姆定律求出$\\mathrm{R_{1}}$的阻值．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联后再与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联之后，它们再与$\\mathrm{R_{5}}$串联，电压表$\\mathrm{R_{3}}$两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路和$\\mathrm{R_{2}}$支路的电流之和，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路的电流，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201703/123/9a7c1768.png\"><br>（1）由I=$\\frac{U}{R}$可得，$\\mathrm{R_{3}}$的阻值：<br>$R_{3}=\\frac{{U}_{3}}{{I}_{A2}}=\\frac{3V}{0.3A}=10\\,\\mathrm{\\Omega }$；<br>（2）因并联电路中干路电流等于各支路电流之和，<br>所以，通过$\\mathrm{R_{2}}$的电流：<br>$I_{2}=I_{A1}-I_{A2}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>则$\\mathrm{R_{2}}$两端的电压：<br>$U_{2}=I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 18\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$；<br>（3）因并联电路中各支路两端的电压相等，<br>所以，$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路的总电阻：<br>$R_{34}=\\frac{{U}_{34}}{{I}_{A2}}=\\frac{{U}_{2}}{{I}_{A2}}=\\frac{3.6V}{0.3A}=12\\,\\mathrm{\\Omega }$，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，$\\mathrm{R_{4}}$的阻值：<br>$R_{4}=R_{34}-R_{3}=12\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=2\\,\\mathrm{\\Omega }$；<br>因串联电路中总电压等于各分电压之和，且每个电池的电压为$3\\,\\mathrm{V}$，<br>所以，电源的电压$U=2\\times 3\\,\\mathrm{V}=6\\,\\mathrm{V}$，<br>则$\\mathrm{R_{5}}$两端的电压：<br>$U_{5}=U-U_{2}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$，<br>电路中的总电流：<br>I=$\\frac{{U}_{5}}{{R}_{5}}=\\frac{2.4V}{4Ω}=0.6\\,\\mathrm{A}$，<br>通过$\\mathrm{R_{1}}$的电流：<br>$I_{1}=I-I_{A1}=0.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，<br>则$\\mathrm{R_{1}}$的电阻值：<br>$R_{1}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{{U}_{2}}{{I}_{1}}=\\frac{3.6V}{0.1A}=36\\,\\mathrm{\\Omega }$．<br>答：（1）$\\mathrm{R_{3}}$的电阻值为$10\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{R_{2}}$两端的电压为$3.6\\,\\mathrm{V}$；<br>（3）（2）$\\mathrm{R_{2}}$两端的电压<br>（3）$\\mathrm{R_{1}}$的电阻值为$36\\,\\mathrm{\\Omega }$，$\\mathrm{R_{4}}$的电阻值为$2\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查了串并联电路的特点和欧姆定律的应用，分清电路的连接方式和从题干中获取有用的信息是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．[图]如图所示的电路中，每个电池的电压为$3\\,\\mathrm{V}$，共有两节电池串联，不计电源电阻，已知$R_{2}=18\\,\\mathrm{\\Omega }$，$R_{5}=4\\,\\mathrm{\\Omega }$，电流表$\\mathrm{A_{1}}$的示数为$0.5\\,\\mathrm{A}$，$\\mathrm{A_{2}}$的示数为$0.3\\,\\mathrm{A}$，电压表示数为$3\\,\\mathrm{V}$，求：\n（1）$\\mathrm{R_{3}}$的电阻值\n（2）$\\mathrm{R_{2}}$两端的电压\n（3）$\\mathrm{R_{1}}$、$\\mathrm{R_{4}}$的电阻值．",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联后再与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联之后，它们再与$\\mathrm{R_{5}}$串联，电压表$\\mathrm{R_{3}}$两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路和$\\mathrm{R_{2}}$支路的电流之和，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路的电流．\n（1）根据欧姆定律求出$\\mathrm{R_{3}}$的电阻值；\n（2）根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，再根据欧姆定律求出$\\mathrm{R_{2}}$两端的电压；\n（3）根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联的总电阻，利用电阻的串联求出$\\mathrm{R_{4}}$的阻值；根据串联电路的电压特点求出电源的电压，进一步求出$\\mathrm{R_{5}}$两端的电压，根据欧姆定律求出干路电流，利用并联电路的电流特点求出通过$\\mathrm{R_{1}}$的电流，利用并联电路的电流特点和欧姆定律求出$\\mathrm{R_{1}}$的阻值．\n解答 解：由电路图可知，$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联后再与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联之后，它们再与$\\mathrm{R_{5}}$串联，电压表$\\mathrm{R_{3}}$两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路和$\\mathrm{R_{2}}$支路的电流之和，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路的电流，如下图所示：\n[图]\n（1）由I=$\\frac{U}{R}$可得，$\\mathrm{R_{3}}$的阻值：\n$R_{3}=\\frac{{U}_{3}}{{I}_{A2}}=\\frac{3V}{0.3A}=10\\,\\mathrm{\\Omega }$；\n（2）因并联电路中干路电流等于各支路电流之和，\n所以，通过$\\mathrm{R_{2}}$的电流：\n$I_{2}=I_{A1}-I_{A2}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n则$\\mathrm{R_{2}}$两端的电压：\n$U_{2}=I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 18\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$；\n（3）因并联电路中各支路两端的电压相等，\n所以，$\\mathrm{R_{3}}$与$\\mathrm{R_{4}}$串联支路的总电阻：\n$R_{34}=\\frac{{U}_{34}}{{I}_{A2}}=\\frac{{U}_{2}}{{I}_{A2}}=\\frac{3.6V}{0.3A}=12\\,\\mathrm{\\Omega }$，\n因串联电路中总电阻等于各分电阻之和，\n所以，$\\mathrm{R_{4}}$的阻值：\n$R_{4}=R_{34}-R_{3}=12\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=2\\,\\mathrm{\\Omega }$；\n因串联电路中总电压等于各分电压之和，且每个电池的电压为$3\\,\\mathrm{V}$，\n所以，电源的电压$U=2\\times 3\\,\\mathrm{V}=6\\,\\mathrm{V}$，\n则$\\mathrm{R_{5}}$两端的电压：\n$U_{5}=U-U_{2}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$，\n电路中的总电流：\nI=$\\frac{{U}_{5}}{{R}_{5}}=\\frac{2.4V}{4Ω}=0.6\\,\\mathrm{A}$，\n通过$\\mathrm{R_{1}}$的电流：\n$I_{1}=I-I_{A1}=0.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，\n则$\\mathrm{R_{1}}$的电阻值：\n$R_{1}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{{U}_{2}}{{I}_{1}}=\\frac{3.6V}{0.1A}=36\\,\\mathrm{\\Omega }$．\n答：（1）$\\mathrm{R_{3}}$的电阻值为$10\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{R_{2}}$两端的电压为$3.6\\,\\mathrm{V}$；\n（3）（2）$\\mathrm{R_{2}}$两端的电压\n（3）$\\mathrm{R_{1}}$的电阻值为$36\\,\\mathrm{\\Omega }$，$\\mathrm{R_{4}}$的电阻值为$2\\,\\mathrm{\\Omega }$．\n点评 本题考查了串并联电路的特点和欧姆定律的应用，分清电路的连接方式和从题干中获取有用的信息是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201703/122/f5a61ba0.png",
+      "local": "images/ee/eedd8697bc95e5a5870c3b27c3938c6590ce1f2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201703/123/9a7c1768.png",
+      "local": "images/da/da0f0d316497906690526c9bbeee26f9b8619154.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 96,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_29453f17df67961a5b0a1a0e4998bc02",
+  "textHash": "aec7c1a627768035b8e0",
+  "crawledAt": "2026-12-12T09:27:17.609Z"
+}

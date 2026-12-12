@@ -1,0 +1,33 @@
+{
+  "id": "f24f83dfe0cbb08360748f00fa6bc0f1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/17/ce8a1182.png\">（2013?沈阳一模）电动自行车以其环保、快捷、轻便的优势成为家庭常用的交通工具．如图所示的这辆电动车自身质量为$60\\,\\mathrm{kg}$，两个车轮与地面的总接触面积为$200\\,\\mathrm{cm^{2}}$，车胎能承受的最大压强为$2\\times 10^{5}\\,\\mathrm{Pa}$． （g取$10\\,\\mathrm{N/kg}$）<br>（1）该车的最大载重量是多少牛？<br>（2）若该车电机在低速档的输出功率为$100\\,\\mathrm{W}$时，可以在乎直的公路上以$18\\,\\mathrm{km/h}$的速度匀速行驶，则此时该车所受的阻力是多大？<br>（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做功多少焦耳？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道车胎能承受的最大压强和受力面积，根据压强公式求出该车对地面的最大压力即为该车和最大载重量的重力之和，然后减去辆电动车自身的重力即为最大载重量；<br>（2）该车的输出功率即为此时的机械功率，利用P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>Fs</td></tr><tr><td>t</td></tr></tbody></table>$=Fv$求出牵引力，匀速行驶时受到的阻力和牵引力是一对平衡力，利用二力平衡条件可知所受阻力的大小；<br>（3）根据$W=Fs$求出该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功．</p><p><em>解答：</em>已知：$p=2\\times 10^{5}\\,\\mathrm{Pa}$，$S=200\\,\\mathrm{cm^{2}}=0.02\\,\\mathrm{m^{2}}$，$m=60\\,\\mathrm{kg}$，$P=100\\,\\mathrm{W}$，$v=18\\,\\mathrm{km/h}=5\\,\\mathrm{m/s}$，$s=125\\,\\mathrm{km}=25000\\,\\mathrm{m}$，$g=10\\,\\mathrm{N/kg}$<br>求：（1）该车的最大载重量G；<br>（2）若该车电机在低速档的输出功率为$100\\,\\mathrm{W}$时，可以在乎直的公路上以$18\\,\\mathrm{km/h}$的速度匀速行驶，则此时该车所受的阻力f；<br>（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功W．<br>解：（1）∵p=<table><tbody><tr><td>F</td></tr><tr><td>S</td></tr></tbody></table>，<br>∴该车车胎能承受的最大压力：<br>$F=pS=2\\times 10^{5}\\,\\mathrm{Pa}\\times 0.02\\,\\mathrm{m^{2}}=4\\times 10^{3}\\,\\mathrm{N}$，<br>车自身的重力：<br>$G_{\\text{车}}=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，<br>∴该车的量大载重量为：<br>$G=G_{\\text{大}}-G_{\\text{车}}=4\\times 10^{3}\\,\\mathrm{N}-600\\,\\mathrm{N}=3.4\\times 10^{3}\\,\\mathrm{N}$；<br>（2）∵P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>Fs</td></tr><tr><td>t</td></tr></tbody></table>$=Fv$，<br>∴匀速行驶时，该车受到的牵引力：<br>F=<table><tbody><tr><td>P</td></tr><tr><td>v</td></tr></tbody></table>$=$<table><tbody><tr><td>$100\\,\\mathrm{W}$</td></tr><tr><td>$5\\,\\mathrm{m/s}$</td></tr></tbody></table>$=20\\,\\mathrm{N}$，<br>∵匀速行驶时，该车受到的牵引力和阻力是一对平衡力，<br>∴$f=F=20\\,\\mathrm{N}$；<br>（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功：<br>$W=fs=20\\,\\mathrm{N}\\times 25000\\,\\mathrm{m}=5\\times 10^{5}\\,\\mathrm{J}$．<br>答：（1）该车的最大载重量为$3.4\\times 10^{3}\\,\\mathrm{N}$；<br>（2）若该车电机在低速档的输出功率为$100\\,\\mathrm{W}$时，可以在乎直的公路上以$18\\,\\mathrm{km/h}$的速度匀速行驶，则此时该车所受的阻力为$20\\,\\mathrm{N}$；<br>（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功为$5\\times 10^{5}\\,\\mathrm{J}$．</p><p><em>点评：</em>本题考查了压强公式、重力公式、功率公式、做功公式以及二力平衡条件的应用，关键是知道该车的输出功率即为此时的机械功率和水平面上物体的压力与自身的重力相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?沈阳一模）电动自行车以其环保、快捷、轻便的优势成为家庭常用的交通工具．如图所示的这辆电动车自身质量为$60\\,\\mathrm{kg}$，两个车轮与地面的总接触面积为$200\\,\\mathrm{cm^{2}}$，车胎能承受的最大压强为$2\\times 10^{5}\\,\\mathrm{Pa}$． （g取$10\\,\\mathrm{N/kg}$）\n（1）该车的最大载重量是多少牛？\n（2）若该车电机在低速档的输出功率为$100\\,\\mathrm{W}$时，可以在乎直的公路上以$18\\,\\mathrm{km/h}$的速度匀速行驶，则此时该车所受的阻力是多大？\n（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做功多少焦耳？",
+  "answerText": "分析：（1）知道车胎能承受的最大压强和受力面积，根据压强公式求出该车对地面的最大压力即为该车和最大载重量的重力之和，然后减去辆电动车自身的重力即为最大载重量；\n（2）该车的输出功率即为此时的机械功率，利用P=W | \nt | \n$=$Fs | \nt | \n$=Fv$求出牵引力，匀速行驶时受到的阻力和牵引力是一对平衡力，利用二力平衡条件可知所受阻力的大小；\n（3）根据$W=Fs$求出该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功．\n解答：已知：$p=2\\times 10^{5}\\,\\mathrm{Pa}$，$S=200\\,\\mathrm{cm^{2}}=0.02\\,\\mathrm{m^{2}}$，$m=60\\,\\mathrm{kg}$，$P=100\\,\\mathrm{W}$，$v=18\\,\\mathrm{km/h}=5\\,\\mathrm{m/s}$，$s=125\\,\\mathrm{km}=25000\\,\\mathrm{m}$，$g=10\\,\\mathrm{N/kg}$\n求：（1）该车的最大载重量G；\n（2）若该车电机在低速档的输出功率为$100\\,\\mathrm{W}$时，可以在乎直的公路上以$18\\,\\mathrm{km/h}$的速度匀速行驶，则此时该车所受的阻力f；\n（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功W．\n解：（1）∵p=F | \nS | \n，\n∴该车车胎能承受的最大压力：\n$F=pS=2\\times 10^{5}\\,\\mathrm{Pa}\\times 0.02\\,\\mathrm{m^{2}}=4\\times 10^{3}\\,\\mathrm{N}$，\n车自身的重力：\n$G_{\\text{车}}=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，\n∴该车的量大载重量为：\n$G=G_{\\text{大}}-G_{\\text{车}}=4\\times 10^{3}\\,\\mathrm{N}-600\\,\\mathrm{N}=3.4\\times 10^{3}\\,\\mathrm{N}$；\n（2）∵P=W | \nt | \n$=$Fs | \nt | \n$=Fv$，\n∴匀速行驶时，该车受到的牵引力：\nF=P | \nv | \n$=$$100\\,\\mathrm{W}$ | \n$5\\,\\mathrm{m/s}$ | \n$=20\\,\\mathrm{N}$，\n∵匀速行驶时，该车受到的牵引力和阻力是一对平衡力，\n∴$f=F=20\\,\\mathrm{N}$；\n（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功：\n$W=fs=20\\,\\mathrm{N}\\times 25000\\,\\mathrm{m}=5\\times 10^{5}\\,\\mathrm{J}$．\n答：（1）该车的最大载重量为$3.4\\times 10^{3}\\,\\mathrm{N}$；\n（2）若该车电机在低速档的输出功率为$100\\,\\mathrm{W}$时，可以在乎直的公路上以$18\\,\\mathrm{km/h}$的速度匀速行驶，则此时该车所受的阻力为$20\\,\\mathrm{N}$；\n（3）若按此速度，该电动自行车行驶$25\\,\\mathrm{km}$克服阻力做的功为$5\\times 10^{5}\\,\\mathrm{J}$．\n点评：本题考查了压强公式、重力公式、功率公式、做功公式以及二力平衡条件的应用，关键是知道该车的输出功率即为此时的机械功率和水平面上物体的压力与自身的重力相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/17/ce8a1182.png",
+      "local": "images/7b/7b19131201786542cff9e3ebd25a1c4981cd1744.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f24f83dfe0cbb08360748f00fa6bc0f1",
+  "textHash": "4a3fa1589491d6330e9e",
+  "crawledAt": "2026-12-12T09:52:40.777Z"
+}

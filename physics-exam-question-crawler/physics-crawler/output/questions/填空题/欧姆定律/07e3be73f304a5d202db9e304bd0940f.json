@@ -1,0 +1,33 @@
+{
+  "id": "07e3be73f304a5d202db9e304bd0940f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>先将5个$10\\,\\mathrm{\\Omega }$的电阻串联，其等效电阻为$\\mathrm{R_{1}}$，再将5个$10\\,\\mathrm{\\Omega }$的电阻并联，其等效电阻为$\\mathrm{R_{2}}$，则$\\mathrm{R_{1}}$：$R_{2}=$________．</p>",
+  "options": [],
+  "answer": "25：1",
+  "analysis": "分析：根据串并联电路总电阻与各电阻的关系，分别求出阻值大小即可．<br>解答：5个$10\\,\\mathrm{\\Omega }$的电阻串联后的总电阻$R_{1}=5\\times 10\\,\\mathrm{\\Omega }=50\\,\\mathrm{\\Omega }$，<br>5个$10\\,\\mathrm{\\Omega }$的电阻并联后的总电阻<img src=\"https://thumb.zyjl.cn/pic5/latex/301819.png\">；<br>所以$\\mathrm{R_{1}}$：$R_{2}=50$：$2=25$：1．<br>故答案为：25：1<br>点评：知道串并联电路总电阻与各电阻的关系，并且会利用串并联电路电阻的特点求出总电阻的大小．",
+  "answerIsImage": false,
+  "stemText": "先将5个$10\\,\\mathrm{\\Omega }$的电阻串联，其等效电阻为$\\mathrm{R_{1}}$，再将5个$10\\,\\mathrm{\\Omega }$的电阻并联，其等效电阻为$\\mathrm{R_{2}}$，则$\\mathrm{R_{1}}$：$R_{2}=$________．",
+  "answerText": "25：1 分析：根据串并联电路总电阻与各电阻的关系，分别求出阻值大小即可．\n解答：5个$10\\,\\mathrm{\\Omega }$的电阻串联后的总电阻$R_{1}=5\\times 10\\,\\mathrm{\\Omega }=50\\,\\mathrm{\\Omega }$，\n5个$10\\,\\mathrm{\\Omega }$的电阻并联后的总电阻[图]；\n所以$\\mathrm{R_{1}}$：$R_{2}=50$：$2=25$：1．\n故答案为：25：1\n点评：知道串并联电路总电阻与各电阻的关系，并且会利用串并联电路电阻的特点求出总电阻的大小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/301819.png",
+      "local": "images/70/70795236140df5b1f788ddf05938d4bcf3c0b177.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_07e3be73f304a5d202db9e304bd0940f",
+  "textHash": "e6a4a3d5a3d37889b052",
+  "crawledAt": "2026-12-12T08:42:44.221Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "9d87203eafb47646ed9f383ef78d6e10",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某课外活动小组设计了一个用电压表的变化来反映环境温度变化的电路。如图甲所示，电源电压不变，定值电阻$R=20\\,\\mathrm{\\Omega }$，R1是热敏电阻，其阻值随温度变化的图像如图乙所示，闭合开关S后，求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/29e49484/SYS201712301055402505430661_ST/SYS201712301055402505430661_ST.001.jpeg\" width=\"448\" height=\"147\"></p><p>（1）当环境温度为$20^\\circ\\mathrm{C}$时，电压表示数为$2\\,\\mathrm{V}$，电源电压多大？此时R1的电功率是多少？</p><p>（2）如果将R、R1并联在该电路两端，当干路电流为$0.5\\,\\mathrm{A}$时，环境温度是多少？</p>",
+  "options": [],
+  "answer": "（1）$6\\,\\mathrm{V}$，$0.4\\,\\mathrm{W}$；（2）$30^\\circ\\mathrm{C}$",
+  "analysis": "【解析】试题分析：（1）当$t=20^\\circ\\mathrm{C}$时，由乙图可知$Rl=40\\,\\mathrm{\\Omega }$，电流为$Il=UR/R$，电源电压为$U=Il$（R+Rl），联解以上三个式式，可得$U=6\\,\\mathrm{V}$，Rl的功率$P=Il2Rl=0.4\\,\\mathrm{W}$；（2）通过R的电流$I2=U/R$，通过Rl的电流$I3=I_{\\text{总}}-I2$，$Rl=U/I3$，联立以上三个式子，可得$Rl=30\\,\\mathrm{\\Omega }$，由图查得温度为$30^\\circ\\mathrm{C}$。</p>",
+  "answerIsImage": false,
+  "stemText": "某课外活动小组设计了一个用电压表的变化来反映环境温度变化的电路。如图甲所示，电源电压不变，定值电阻$R=20\\,\\mathrm{\\Omega }$，R1是热敏电阻，其阻值随温度变化的图像如图乙所示，闭合开关S后，求：\n[图]\n（1）当环境温度为$20^\\circ\\mathrm{C}$时，电压表示数为$2\\,\\mathrm{V}$，电源电压多大？此时R1的电功率是多少？\n（2）如果将R、R1并联在该电路两端，当干路电流为$0.5\\,\\mathrm{A}$时，环境温度是多少？",
+  "answerText": "（1）$6\\,\\mathrm{V}$，$0.4\\,\\mathrm{W}$；（2）$30^\\circ\\mathrm{C}$ 【解析】试题分析：（1）当$t=20^\\circ\\mathrm{C}$时，由乙图可知$Rl=40\\,\\mathrm{\\Omega }$，电流为$Il=UR/R$，电源电压为$U=Il$（R+Rl），联解以上三个式式，可得$U=6\\,\\mathrm{V}$，Rl的功率$P=Il2Rl=0.4\\,\\mathrm{W}$；（2）通过R的电流$I2=U/R$，通过Rl的电流$I3=I_{\\text{总}}-I2$，$Rl=U/I3$，联立以上三个式子，可得$Rl=30\\,\\mathrm{\\Omega }$，由图查得温度为$30^\\circ\\mathrm{C}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/29e49484/SYS201712301055402505430661_ST/SYS201712301055402505430661_ST.001.jpeg",
+      "local": "images/14/141e36370431f10089451bf9f4e7d404feb823a8.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9d87203eafb47646ed9f383ef78d6e10",
+  "textHash": "b12b633347e17226f090",
+  "crawledAt": "2026-12-12T09:31:19.093Z"
+}

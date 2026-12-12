@@ -1,0 +1,33 @@
+{
+  "id": "7063a8440751ea06f5dc3e4a1bc5758d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201305/69/09ccf910.png\">小明同学利用活塞式抽水机吸水时，忽然想到用活塞抽水机吸水时所用压力与大气压和水的深度有关．他灵机一动，想测算一下地下水的深度，他找来刻度尺测出相关数据，（如图）并把一个空水桶用绳系在压柄末端，并使压柄处于水平位置，逐渐向桶内加水，当压柄开始匀速下落时取下，用杆称出桶与水总质量为$7.85\\,\\mathrm{kg}$．如果当时大气压为1标准大气压．活塞与筒壁摩擦不计$g=10\\,\\mathrm{N/kg}$，试计算地下水距地面的深度为多少米？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>以活塞抽水机的压柄为研究对象，O为支点，分析其受到的力和对应的力臂，右端为桶和水的压力，左端为活塞对柄的压力，并对活塞进行受力分析，活塞受大气向下的压力和水对其向上的压力，其合力便是作用在活塞上的力，最后根据杠杆平衡条件列出关系式；<br>其中气体对活塞的压力为$F=pS$；<br>水对活塞向上的压力为$F_{\\text{水}}=p_{\\text{水}}S=$（$p-\\rho _{\\text{水}}gH$）S，H为水被提升的高度．</p><p><em>解答：</em>解：桶与水重：$G=mg=7.85$㎏$\\times 10\\,\\mathrm{N}/$㎏$=78.5\\,\\mathrm{N}$<br>活塞面积：$S=3.14R^{2}=3.14\\times$（<table><tbody><tr><td>$10\\times 10-2\\,\\mathrm{m}$</td></tr><tr><td>2</td></tr></tbody></table>）$^{2}=0.00785\\,\\mathrm{m^{2}}$<br>设压柄末端为A，则压柄长为OA，设OC垂直于连杆，空气对活塞向下的压力为F，水对活塞向上的压力为f，根据杠杆平衡条件得：<br>$G\\times OA=$（F-f）$\\times OC$ ①<br>设水被汲取的高度为H，则f=（$p-\\rho _{\\text{水}}gH$）S<br>又因为$F=pS$，所以$F-f=\\rho _{\\text{水}}gHS$ ②<br>将②代入①得，$G\\times OA=\\rho _{\\text{水}}gHS\\times OC$；<br>代入数据：$78.5\\,\\mathrm{N}\\times 50\\,\\mathrm{cm}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times H\\times 0.00785\\,\\mathrm{m^{2}}\\times 10\\,\\mathrm{cm}$<br>解得$H=5\\,\\mathrm{m}$ <br>所以水深$H_{\\text{水}}=H-h=5\\,\\mathrm{m}-1\\,\\mathrm{m}=4\\,\\mathrm{m}$<br>答：地下水距地面的深度为$4\\,\\mathrm{m}$．</p><p><em>点评：</em>此题是有关杠杆平衡条件的应用，首先要掌握杠杆平衡条件，同时涉及到了有关重力的计算，压强、压力的计算，综合性较强．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]小明同学利用活塞式抽水机吸水时，忽然想到用活塞抽水机吸水时所用压力与大气压和水的深度有关．他灵机一动，想测算一下地下水的深度，他找来刻度尺测出相关数据，（如图）并把一个空水桶用绳系在压柄末端，并使压柄处于水平位置，逐渐向桶内加水，当压柄开始匀速下落时取下，用杆称出桶与水总质量为$7.85\\,\\mathrm{kg}$．如果当时大气压为1标准大气压．活塞与筒壁摩擦不计$g=10\\,\\mathrm{N/kg}$，试计算地下水距地面的深度为多少米？",
+  "answerText": "分析：以活塞抽水机的压柄为研究对象，O为支点，分析其受到的力和对应的力臂，右端为桶和水的压力，左端为活塞对柄的压力，并对活塞进行受力分析，活塞受大气向下的压力和水对其向上的压力，其合力便是作用在活塞上的力，最后根据杠杆平衡条件列出关系式；\n其中气体对活塞的压力为$F=pS$；\n水对活塞向上的压力为$F_{\\text{水}}=p_{\\text{水}}S=$（$p-\\rho _{\\text{水}}gH$）S，H为水被提升的高度．\n解答：解：桶与水重：$G=mg=7.85$㎏$\\times 10\\,\\mathrm{N}/$㎏$=78.5\\,\\mathrm{N}$\n活塞面积：$S=3.14R^{2}=3.14\\times$（$10\\times 10-2\\,\\mathrm{m}$ | \n2 | \n）$^{2}=0.00785\\,\\mathrm{m^{2}}$\n设压柄末端为A，则压柄长为OA，设OC垂直于连杆，空气对活塞向下的压力为F，水对活塞向上的压力为f，根据杠杆平衡条件得：\n$G\\times OA=$（F-f）$\\times OC$ ①\n设水被汲取的高度为H，则f=（$p-\\rho _{\\text{水}}gH$）S\n又因为$F=pS$，所以$F-f=\\rho _{\\text{水}}gHS$ ②\n将②代入①得，$G\\times OA=\\rho _{\\text{水}}gHS\\times OC$；\n代入数据：$78.5\\,\\mathrm{N}\\times 50\\,\\mathrm{cm}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times H\\times 0.00785\\,\\mathrm{m^{2}}\\times 10\\,\\mathrm{cm}$\n解得$H=5\\,\\mathrm{m}$ \n所以水深$H_{\\text{水}}=H-h=5\\,\\mathrm{m}-1\\,\\mathrm{m}=4\\,\\mathrm{m}$\n答：地下水距地面的深度为$4\\,\\mathrm{m}$．\n点评：此题是有关杠杆平衡条件的应用，首先要掌握杠杆平衡条件，同时涉及到了有关重力的计算，压强、压力的计算，综合性较强．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201305/69/09ccf910.png",
+      "local": "images/16/1623c1d565a543c1d01b12dc94e2d39a941e5f6a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7063a8440751ea06f5dc3e4a1bc5758d",
+  "textHash": "97ccebcf24227fdb66d5",
+  "crawledAt": "2026-12-11T14:06:53.810Z"
+}

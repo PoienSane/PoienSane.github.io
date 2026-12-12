@@ -1,0 +1,33 @@
+{
+  "id": "65dfcce01eefe9515c99ac33e93bdea7",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201307/73/e6fe1418.png\">（2009?营口）某居民小区门口的灯彻夜通明，既费电又影响周围居民的休息，为了保障小区安全，灯不能完全关闭．聪聪利用已学的电学知识，对门口的照明电路进行了重新设计．他将“$220\\,\\mathrm{V}$ $200\\,\\mathrm{W}$”的灯泡和阻值为$242\\,\\mathrm{\\Omega }$，的定值电阻及一个声控开关S，连成了如图所示的电路．当无人出入门口时，开关断开，灯光较暗，但能起到一定的照明作用；当有人出入门口时，开关闭合，灯泡就正常发光．（假定灯丝电阻不随温度变化）则：<br>（1）灯泡L的电阻是多少？<br>（2）开关断开时，通过电阻R的电流是多少？<br>（3）计算说明无人出入时和有人出入时，电路消耗的总功率哪个大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道灯泡的额定电压和额定功率，根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>求出灯泡的电阻；<br>（2）开关断开时，灯泡与电阻R串联，根据电阻的串联和欧姆定律求出电路中的电流即通过电阻R的电流；<br>（3）无人出入时，灯泡与电阻R串联，根据电阻的串联和P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>此时的电功率；有人出入时，灯泡两端的电压和额定电压相等，实际功率和额定功率相等，然后比较得出答案．</p><p><em>解答：</em>解：（1）由P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>可得，灯泡的电阻：<br>$R_{L}=$<table><tbody><tr><td>$U2\\,\\mathrm{L}$</td></tr><tr><td>PL</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$200\\,\\mathrm{W}$</td></tr></tbody></table>$=242\\,\\mathrm{\\Omega }$；<br>（2）开关断开时，通过电阻R的电流：<br>I=<table><tbody><tr><td>U</td></tr><tr><td>RL+R</td></tr></tbody></table>$=$<table><tbody><tr><td>$220\\,\\mathrm{V}$</td></tr><tr><td>$242\\,\\mathrm{\\Omega }+242\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$\\approx 0.45\\,\\mathrm{A}$；<br>（3）无人出入时，灯泡与电阻串联，电路消耗的总功率：<br>$P_{\\text{无}}=$<table><tbody><tr><td>U2</td></tr><tr><td>RL+R</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$242\\,\\mathrm{\\Omega }+242\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=100\\,\\mathrm{W}$，<br>有人出入时，灯泡两端的电压和额定电压相等，<br>$P_{\\text{有}}=P_{L}=200\\,\\mathrm{W}$＞$100\\,\\mathrm{W}$，<br>∴有人出入时电路消耗的总功率大．<br>答：（1）灯泡L的电阻是$242\\,\\mathrm{\\Omega }$；<br>（2）开关断开时，通过电阻R的电流约为$0.45\\,\\mathrm{A}$；<br>（3）有人出入时，电路消耗的总功率大．</p><p><em>点评：</em>本题考查了电阻的串联和欧姆定律、电功率公式的灵活应用，关键是知道额定电压下灯泡的实际功率和额定功率相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2009?营口）某居民小区门口的灯彻夜通明，既费电又影响周围居民的休息，为了保障小区安全，灯不能完全关闭．聪聪利用已学的电学知识，对门口的照明电路进行了重新设计．他将“$220\\,\\mathrm{V}$ $200\\,\\mathrm{W}$”的灯泡和阻值为$242\\,\\mathrm{\\Omega }$，的定值电阻及一个声控开关S，连成了如图所示的电路．当无人出入门口时，开关断开，灯光较暗，但能起到一定的照明作用；当有人出入门口时，开关闭合，灯泡就正常发光．（假定灯丝电阻不随温度变化）则：\n（1）灯泡L的电阻是多少？\n（2）开关断开时，通过电阻R的电流是多少？\n（3）计算说明无人出入时和有人出入时，电路消耗的总功率哪个大？",
+  "answerText": "分析：（1）知道灯泡的额定电压和额定功率，根据P=U2 | \nR | \n求出灯泡的电阻；\n（2）开关断开时，灯泡与电阻R串联，根据电阻的串联和欧姆定律求出电路中的电流即通过电阻R的电流；\n（3）无人出入时，灯泡与电阻R串联，根据电阻的串联和P=U2 | \nR | \n此时的电功率；有人出入时，灯泡两端的电压和额定电压相等，实际功率和额定功率相等，然后比较得出答案．\n解答：解：（1）由P=U2 | \nR | \n可得，灯泡的电阻：\n$R_{L}=$$U2\\,\\mathrm{L}$ | \nPL | \n$=$($220\\,\\mathrm{V})2$ | \n$200\\,\\mathrm{W}$ | \n$=242\\,\\mathrm{\\Omega }$；\n（2）开关断开时，通过电阻R的电流：\nI=U | \nRL+R | \n$=$$220\\,\\mathrm{V}$ | \n$242\\,\\mathrm{\\Omega }+242\\,\\mathrm{\\Omega }$ | \n$\\approx 0.45\\,\\mathrm{A}$；\n（3）无人出入时，灯泡与电阻串联，电路消耗的总功率：\n$P_{\\text{无}}=$U2 | \nRL+R | \n$=$($220\\,\\mathrm{V})2$ | \n$242\\,\\mathrm{\\Omega }+242\\,\\mathrm{\\Omega }$ | \n$=100\\,\\mathrm{W}$，\n有人出入时，灯泡两端的电压和额定电压相等，\n$P_{\\text{有}}=P_{L}=200\\,\\mathrm{W}$＞$100\\,\\mathrm{W}$，\n∴有人出入时电路消耗的总功率大．\n答：（1）灯泡L的电阻是$242\\,\\mathrm{\\Omega }$；\n（2）开关断开时，通过电阻R的电流约为$0.45\\,\\mathrm{A}$；\n（3）有人出入时，电路消耗的总功率大．\n点评：本题考查了电阻的串联和欧姆定律、电功率公式的灵活应用，关键是知道额定电压下灯泡的实际功率和额定功率相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201307/73/e6fe1418.png",
+      "local": "images/59/599cf2b70f664ba96ed042ce77e3fdfdd3e19d16.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_65dfcce01eefe9515c99ac33e93bdea7",
+  "textHash": "8523399ecf9b1982dd08",
+  "crawledAt": "2026-12-12T09:20:07.525Z"
+}

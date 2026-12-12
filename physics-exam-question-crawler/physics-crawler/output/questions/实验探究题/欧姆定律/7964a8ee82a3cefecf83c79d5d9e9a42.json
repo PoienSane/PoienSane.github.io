@@ -1,0 +1,53 @@
+{
+  "id": "7964a8ee82a3cefecf83c79d5d9e9a42",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年四川省泸州市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如甲图所示的电加热恒温箱，由控制电路和加热电路两部分构成，其中控制电路由$U_{1}=6\\,\\mathrm{V}$的电源、电磁继电器（线圈电阻忽略不计）、热敏电阻$\\mathrm{R_{1}}$和滑动变阻器$\\mathrm{R_{2}}$串联而成．加热电路由$U_{2}=220\\,\\mathrm{V}$的电源和$R_{}=48.4\\,\\mathrm{\\Omega }$的电热丝串联而成．恒温箱内包含了图中虚线框内的电热丝$R_{}$和热敏电阻$\\mathrm{R_{1}}$．乙图是热敏电阻$\\mathrm{R_{1}}$的阻值随温度变化的图象．当控制电路中的电流达到$0.05\\,\\mathrm{A}$时，衔铁被吸下来，触点处断开，加热电路停止工作，当控制电路中的电流小于$0.05\\,\\mathrm{A}$时，衔铁被弹回，触点处接通，加热电路正常工作，根据以上信息回答下列问题：<br>（1）当恒温箱中温度保持在$60^\\circ\\mathrm{C}$时，在乙图中读出对应的热敏电阻的阻值为多大？<br>（2）加热电路正常工作$1\\,\\mathrm{min}$，电热丝$R_{}$产生的电热是多少？<br>（3）通过调节控制电路中滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻，就能调节恒温箱中需要设定的不同温度．如果滑动变阻器$\\mathrm{R_{2}}$的最大电阻为$90\\,\\mathrm{\\Omega }$，该恒温箱能够设定的温度范围是多少？<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从乙图直接读出恒温箱中温度保持在$60^\\circ\\mathrm{C}$时热敏电阻的阻值；<br>（2）已知加热电路的电压和电阻，根据$Q=W=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/0.png\">t求出$1\\,\\mathrm{min}$电热丝$R_{}$产生的电热；<br>（3）根据欧姆定律求出电路中的总电阻，根据电阻的串联接合滑动变阻器的阻值求出热敏电阻的阻值范围，再由图乙得出对应的温度范围．<br><em>解答：</em>解：（1）当恒温箱中温度保持在$60^\\circ\\mathrm{C}$时，由乙图可知对应热敏电阻的阻值为$70\\,\\mathrm{\\Omega }$；<br>（2）加热电路正常工作$1\\,\\mathrm{min}$，电热丝$R_{}$产生的电热：<br>$Q=W=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/1.png\">t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/2.png\">$\\times 60\\,\\mathrm{s}=6\\times 10^{4}\\,\\mathrm{J}$；<br>（3）由题意可知，当$I=0.05\\,\\mathrm{A}$时，<br>电路中的电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/4.png\">$=120\\,\\mathrm{\\Omega }$，<br>当滑动变阻器接入电路的电阻为0时，<br>热敏电阻的阻值$R_{1}=120\\,\\mathrm{\\Omega }$，由乙图可知此时对应的温度为$30^\\circ\\mathrm{C}$，<br>当滑动变阻器接入电路的电阻为$90\\,\\mathrm{\\Omega }$时，<br>热敏电阻的阻值$R_{1}=R-R_{2}=120\\,\\mathrm{\\Omega }-90\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，由乙图可知此时对应的温度为$130^\\circ\\mathrm{C}$，<br>故该恒温箱能够设定的温度范围$30^\\circ\\mathrm{C}$～$130^\\circ\\mathrm{C}$．<br>答：（1）当恒温箱中温度保持在$60^\\circ\\mathrm{C}$时，对应的热敏电阻的阻值为$70\\,\\mathrm{\\Omega }$；<br>（2）加热电路正常工作$1\\,\\mathrm{min}$，电热丝$R_{}$产生的电热是$6\\times 10^{4}\\,\\mathrm{J}$；<br>（3）如果滑动变阻器$\\mathrm{R_{2}}$的最大电阻为$90\\,\\mathrm{\\Omega }$，该恒温箱能够设定的温度范围是$30^\\circ\\mathrm{C}$～$130^\\circ\\mathrm{C}$．<br><em>点评：</em>本题难度较大，既需要从电磁铁的性质上进行分析，还要对电磁继电器的原理进行分析．能从图乙得出相关信息、结合串联电路的特点和欧姆定律求解是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如甲图所示的电加热恒温箱，由控制电路和加热电路两部分构成，其中控制电路由$U_{1}=6\\,\\mathrm{V}$的电源、电磁继电器（线圈电阻忽略不计）、热敏电阻$\\mathrm{R_{1}}$和滑动变阻器$\\mathrm{R_{2}}$串联而成．加热电路由$U_{2}=220\\,\\mathrm{V}$的电源和$R_{}=48.4\\,\\mathrm{\\Omega }$的电热丝串联而成．恒温箱内包含了图中虚线框内的电热丝$R_{}$和热敏电阻$\\mathrm{R_{1}}$．乙图是热敏电阻$\\mathrm{R_{1}}$的阻值随温度变化的图象．当控制电路中的电流达到$0.05\\,\\mathrm{A}$时，衔铁被吸下来，触点处断开，加热电路停止工作，当控制电路中的电流小于$0.05\\,\\mathrm{A}$时，衔铁被弹回，触点处接通，加热电路正常工作，根据以上信息回答下列问题：\n（1）当恒温箱中温度保持在$60^\\circ\\mathrm{C}$时，在乙图中读出对应的热敏电阻的阻值为多大？\n（2）加热电路正常工作$1\\,\\mathrm{min}$，电热丝$R_{}$产生的电热是多少？\n（3）通过调节控制电路中滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻，就能调节恒温箱中需要设定的不同温度．如果滑动变阻器$\\mathrm{R_{2}}$的最大电阻为$90\\,\\mathrm{\\Omega }$，该恒温箱能够设定的温度范围是多少？[图]",
+  "answerText": "分析：（1）从乙图直接读出恒温箱中温度保持在$60^\\circ\\mathrm{C}$时热敏电阻的阻值；\n（2）已知加热电路的电压和电阻，根据$Q=W=$[图]t求出$1\\,\\mathrm{min}$电热丝$R_{}$产生的电热；\n（3）根据欧姆定律求出电路中的总电阻，根据电阻的串联接合滑动变阻器的阻值求出热敏电阻的阻值范围，再由图乙得出对应的温度范围．\n解答：解：（1）当恒温箱中温度保持在$60^\\circ\\mathrm{C}$时，由乙图可知对应热敏电阻的阻值为$70\\,\\mathrm{\\Omega }$；\n（2）加热电路正常工作$1\\,\\mathrm{min}$，电热丝$R_{}$产生的电热：\n$Q=W=$[图]t=[图]$\\times 60\\,\\mathrm{s}=6\\times 10^{4}\\,\\mathrm{J}$；\n（3）由题意可知，当$I=0.05\\,\\mathrm{A}$时，\n电路中的电阻R=[图]$=$[图]$=120\\,\\mathrm{\\Omega }$，\n当滑动变阻器接入电路的电阻为0时，\n热敏电阻的阻值$R_{1}=120\\,\\mathrm{\\Omega }$，由乙图可知此时对应的温度为$30^\\circ\\mathrm{C}$，\n当滑动变阻器接入电路的电阻为$90\\,\\mathrm{\\Omega }$时，\n热敏电阻的阻值$R_{1}=R-R_{2}=120\\,\\mathrm{\\Omega }-90\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，由乙图可知此时对应的温度为$130^\\circ\\mathrm{C}$，\n故该恒温箱能够设定的温度范围$30^\\circ\\mathrm{C}$～$130^\\circ\\mathrm{C}$．\n答：（1）当恒温箱中温度保持在$60^\\circ\\mathrm{C}$时，对应的热敏电阻的阻值为$70\\,\\mathrm{\\Omega }$；\n（2）加热电路正常工作$1\\,\\mathrm{min}$，电热丝$R_{}$产生的电热是$6\\times 10^{4}\\,\\mathrm{J}$；\n（3）如果滑动变阻器$\\mathrm{R_{2}}$的最大电阻为$90\\,\\mathrm{\\Omega }$，该恒温箱能够设定的温度范围是$30^\\circ\\mathrm{C}$～$130^\\circ\\mathrm{C}$．\n点评：本题难度较大，既需要从电磁铁的性质上进行分析，还要对电磁继电器的原理进行分析．能从图乙得出相关信息、结合串联电路的特点和欧姆定律求解是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_ST/images0.png",
+      "local": "images/63/63dcf59ad6de9fbe445f5dde764ac397aee52582.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/0.png",
+      "local": "images/29/29cee2da3e0d03cd827abe0e73f1a9a580fba305.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/1.png",
+      "local": "images/8c/8cf946dc620ebca35c1d9629ae933786ae336cd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/2.png",
+      "local": "images/34/34d41b16dd21d2ada97be931e1e7ee7f3c8e16c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/3.png",
+      "local": "images/31/313f902c61528a1d9de92ec1c462202baddf134b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949021_DA/4.png",
+      "local": "images/81/81888496de284f15e77c7c2ee6e13a0a01daefb1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7964a8ee82a3cefecf83c79d5d9e9a42",
+  "textHash": "9e937afc50cda05014d4",
+  "crawledAt": "2026-12-12T08:48:40.088Z"
+}

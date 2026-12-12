@@ -1,0 +1,37 @@
+{
+  "id": "1f1305edf7eca4d20cffd526ecb73657",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，两个盛有等高液体的圆柱形容器 A 和 B ，底面积不同（ S A ＜ S B ），液体对容器底部的压强相等．现将甲球浸没在 A 容器的液体中，乙球浸没在 B 容器的液体中，容器中均无液体溢出，若此时液体对各自容器底部的压力相等，则一定是（ ） </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/24/10/13cb4f1e/SYS201903241004210515493929_ST/SYS201903241004210515493929_ST.001.png\" width=\"189\" height=\"89\"></p><p>A. 甲球的质量小于乙球的质量</p><p>B. 甲球的质量大于乙球的质量</p><p>C. 甲球的体积小于乙球的体积</p><p>D. 甲球的体积大于乙球的体积</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】开始时,液体对容器底部的压强相等;即PA＝PB，深度h相同，根据液体的压强公式P＝$\\rho gh$可得容器内的液体密度$\\rho$相同；又SA&lt;SB,PA＝PB,根据压强的定义式P<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/24/10/13cb4f1e/SYS201903241004210515493929_DA/SYS201903241004210515493929_DA.001.png\" width=\"27\" height=\"33\" class=\"math-img\">,变形后得F＝PS;故有FA&lt;FB；后来,浸没甲、乙球后,液体对各自容器底部的压力相等,即FA＝FB;可见B容器内增大的液体压力小于A容器内增大的液体压力,即△FB&lt;△FA；根据F＝PS得：△pBSB&lt;△pASA;再根据p＝$\\rho gh$得：ρg△hBSB&lt;ρg△hASA;即△hBSB&lt;△hASA;即△VB&lt;△VA；又因为增大的体积$\\Delta V$就等于球的体积,即$\\Delta V$＝V球;故有$V_{\\text{乙}}&lt;V$甲；故D正确；C错误；由于两球的空心、实心情况不知，且两球的密度大小不知；故两球的质量大小关系不定；故AB错误；故选D.</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，两个盛有等高液体的圆柱形容器 A 和 B ，底面积不同（ S A ＜ S B ），液体对容器底部的压强相等．现将甲球浸没在 A 容器的液体中，乙球浸没在 B 容器的液体中，容器中均无液体溢出，若此时液体对各自容器底部的压力相等，则一定是（ ） \n[图]\nA. 甲球的质量小于乙球的质量\nB. 甲球的质量大于乙球的质量\nC. 甲球的体积小于乙球的体积\nD. 甲球的体积大于乙球的体积",
+  "answerText": "D 【解析】开始时,液体对容器底部的压强相等;即PA＝PB，深度h相同，根据液体的压强公式P＝$\\rho gh$可得容器内的液体密度$\\rho$相同；又SA<SB,PA＝PB,根据压强的定义式P[图],变形后得F＝PS;故有FA<FB；后来,浸没甲、乙球后,液体对各自容器底部的压力相等,即FA＝FB;可见B容器内增大的液体压力小于A容器内增大的液体压力,即△FB<△FA；根据F＝PS得：△pBSB<△pASA;再根据p＝$\\rho gh$得：ρg△hBSB<ρg△hASA;即△hBSB<△hASA;即△VB<△VA；又因为增大的体积$\\Delta V$就等于球的体积,即$\\Delta V$＝V球;故有$V_{\\text{乙}}<V$甲；故D正确；C错误；由于两球的空心、实心情况不知，且两球的密度大小不知；故两球的质量大小关系不定；故AB错误；故选D.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/24/10/13cb4f1e/SYS201903241004210515493929_ST/SYS201903241004210515493929_ST.001.png",
+      "local": "images/a5/a51232f9c9b0d254421df662a341c9a62987e8bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/24/10/13cb4f1e/SYS201903241004210515493929_DA/SYS201903241004210515493929_DA.001.png",
+      "local": "images/bc/bc97517106b6b28d39ab3b6ee752d569fee9e909.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_1f1305edf7eca4d20cffd526ecb73657",
+  "textHash": "c42978747613f309c1d2",
+  "crawledAt": "2026-12-12T08:45:38.101Z"
+}

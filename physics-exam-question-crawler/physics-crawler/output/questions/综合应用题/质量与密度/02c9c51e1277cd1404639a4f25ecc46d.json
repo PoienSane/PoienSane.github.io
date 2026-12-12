@@ -1,0 +1,33 @@
+{
+  "id": "02c9c51e1277cd1404639a4f25ecc46d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201209/14/96229f09.png\">你知道水陆两用坦克吗？<br>水陆两用坦克的车体比普通坦克要大，呈船形，能在水中浮动．有的利用特别的履带划水前进，有的用螺旋桨推进，有的用推进器喷水前进．<br>中国某型号的水陆两用坦克（如图所示），它的总质量22吨，配备发动机的额定功率420千瓦．所用燃料为93#汽油．有关参数如表中所示，其中汽油的热值表示每千克汽油完全燃烧放出的热量为$4.6\\times 10^{7}\\,\\mathrm{J}$，水上最大速度14千米∕小时，陆地最大速度54千米∕小时．<br> <table> <tbody> <tr> <td colspan=\"2\">水陆两用坦克</td> <td colspan=\"2\">93^{#}汽油</td></tr> <tr> <td>燃料</td> <td>汽油</td> <td>密度</td> <td>$0.7\\times 10^{3}$ $kg/m^{3}$</td></tr> <tr> <td>油箱容量</td> <td>$500\\,\\mathrm{L}$</td> <td>热值</td> <td>$4.6\\times 10^{7}\\,\\mathrm{J/kg}$</td></tr> <tr> <td>功率</td> <td>420KW</td> <td>价格</td> <td>6.70元/L</td></tr></tbody></table>请你根据短文中的信息，解答下列问题：（$g=10$牛∕千克）<br>（1）水陆两用坦克在水上航行时，排开水的体积约为22立方米，则所受的浮力约为多少牛．（$\\rho _{\\text{水}}=1.0\\times 10$千克∕米$^{3}$）<br>（2）该水陆两用坦克停在水平面上时，每条履带着地面积为2米$^{2}$，坦克对地面的压强是多少帕？<br>（3）该水陆两用坦克在陆地上以最大速度匀速行驶54千米（发动机正常工作），行驶过程中做了多少功？此过程水陆两用坦克的耗油量是多少L？（不计能量损失）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知坦克排开水的体积，根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$可求所受的浮力．<br>（2）坦克在水平面上，对地面的压力等于自身的重力，根据公式p=<table><tbody><tr><td>F</td></tr><tr><td>S</td></tr></tbody></table>可求坦克对地面的压强．<br>（3）已知发动机的额定功率和行驶速度，根据公式$P=Fv$可求牵引力的大小，知道行驶距离，利用$W=Fs$求行驶过程中做的功；不计能量损失，即$Q_{\\text{放}}=W$，利用$Q_{\\text{放}}=mq$求燃烧汽油的质量，再利用密度公式求燃烧汽油的体积（此过程水陆两用坦克的耗油量）．</p><p><em>解答：</em>解：<br>（1）所受浮力约为：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 22\\,\\mathrm{m^{3}}=2.2\\times 10^{5}\\,\\mathrm{N}$．<br>（2）坦克对地面的压力：<br>$F=G=mg=22\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.2\\times 10^{5}\\,\\mathrm{N}$，<br>坦克对地面的压强：<br>p=<table><tbody><tr><td>F</td></tr><tr><td>S</td></tr></tbody></table>$=$<table><tbody><tr><td></td><td><table><tbody><tr><td></td></tr><tr><td><table><tbody><tr><td>$2.2\\times 105\\,\\mathrm{N}$</td></tr><tr><td>$2\\times 2\\,\\mathrm{m}2$</td></tr></tbody></table></td></tr></tbody></table></td><td></td></tr></tbody></table>$=5.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>（3）在陆地上以最大速度：<br>$v=54\\,\\mathrm{km/h}=15\\,\\mathrm{m/s}$，<br>∵$P=Fv$，<br>∴行驶过程中受到的牵引力：<br>F=<table><tbody><tr><td>P</td></tr><tr><td>v</td></tr></tbody></table>$=$<table><tbody><tr><td>$420000\\,\\mathrm{W}$</td></tr><tr><td>$15\\,\\mathrm{m/s}$</td></tr></tbody></table>$=28000\\,\\mathrm{N}$，<br>行驶过程中做的功：<br>$W=Fs=28000\\,\\mathrm{N}\\times 54000\\,\\mathrm{m}=1.512\\times 10^{9}\\,\\mathrm{J}$，<br>由题知，不计能量损失，即$Q_{\\text{放}}=W=1.512\\times 10^{9}\\,\\mathrm{J}$，<br>∵$Q_{\\text{放}}=mq$，<br>∴此过程燃烧汽油的质量：<br>m=<table><tbody><tr><td>Q放</td></tr><tr><td>q</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.512\\times 109\\,\\mathrm{J}$</td></tr><tr><td>$4.6\\times 107\\,\\mathrm{J/kg}$</td></tr></tbody></table>$\\approx 32.9\\,\\mathrm{kg}$，<br>燃烧汽油的体积：<br>V=<table><tbody><tr><td>m</td></tr><tr><td>$\\rho$油</td></tr></tbody></table>$=$<table><tbody><tr><td>$32.9\\,\\mathrm{kg}$</td></tr><tr><td>$0.7\\times 103\\,\\mathrm{kg/m}3$</td></tr></tbody></table>$=47\\times 10^{-3}\\,\\mathrm{m^{3}}=47\\,\\mathrm{L}$．<br>答：（1）水陆两用坦克在水上航行时，排开水的体积约为22立方米，所受的浮力约为$2.2\\times 10^{5}\\,\\mathrm{N}$．<br>（2）坦克对地面的压强是$5.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>（3）该水陆两用坦克在陆地上以最大速度匀速行驶$54\\,\\mathrm{km}$，行驶过程中做了$1.512\\times 1O^{9}\\,\\mathrm{J}$的功；此过程水陆两用坦克的耗油量是$47\\,\\mathrm{L}$．</p><p><em>点评：</em>本题为力学综合题，考查学生对压强公式、阿基米德原理、漂浮条件、密度公式、燃料完全燃烧放热公式的掌握和运用，知识点多、综合性强，关键是公式及其变形的灵活运用，要知道在水平面上物体对地面的压力等于物体自身的重力，解题过程中还要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]你知道水陆两用坦克吗？\n水陆两用坦克的车体比普通坦克要大，呈船形，能在水中浮动．有的利用特别的履带划水前进，有的用螺旋桨推进，有的用推进器喷水前进．\n中国某型号的水陆两用坦克（如图所示），它的总质量22吨，配备发动机的额定功率420千瓦．所用燃料为93#汽油．有关参数如表中所示，其中汽油的热值表示每千克汽油完全燃烧放出的热量为$4.6\\times 10^{7}\\,\\mathrm{J}$，水上最大速度14千米∕小时，陆地最大速度54千米∕小时．\n 水陆两用坦克 | 93^{#}汽油 | \n 燃料 | 汽油 | 密度 | $0.7\\times 10^{3}$ $kg/m^{3}$ | \n 油箱容量 | $500\\,\\mathrm{L}$ | 热值 | $4.6\\times 10^{7}\\,\\mathrm{J/kg}$ | \n 功率 | 420KW | 价格 | 6.70元/L | \n请你根据短文中的信息，解答下列问题：（$g=10$牛∕千克）\n（1）水陆两用坦克在水上航行时，排开水的体积约为22立方米，则所受的浮力约为多少牛．（$\\rho _{\\text{水}}=1.0\\times 10$千克∕米$^{3}$）\n（2）该水陆两用坦克停在水平面上时，每条履带着地面积为2米$^{2}$，坦克对地面的压强是多少帕？\n（3）该水陆两用坦克在陆地上以最大速度匀速行驶54千米（发动机正常工作），行驶过程中做了多少功？此过程水陆两用坦克的耗油量是多少L？（不计能量损失）",
+  "answerText": "分析：（1）已知坦克排开水的体积，根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$可求所受的浮力．\n（2）坦克在水平面上，对地面的压力等于自身的重力，根据公式p=F | \nS | \n可求坦克对地面的压强．\n（3）已知发动机的额定功率和行驶速度，根据公式$P=Fv$可求牵引力的大小，知道行驶距离，利用$W=Fs$求行驶过程中做的功；不计能量损失，即$Q_{\\text{放}}=W$，利用$Q_{\\text{放}}=mq$求燃烧汽油的质量，再利用密度公式求燃烧汽油的体积（此过程水陆两用坦克的耗油量）．\n解答：解：\n（1）所受浮力约为：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 22\\,\\mathrm{m^{3}}=2.2\\times 10^{5}\\,\\mathrm{N}$．\n（2）坦克对地面的压力：\n$F=G=mg=22\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.2\\times 10^{5}\\,\\mathrm{N}$，\n坦克对地面的压强：\np=F | \nS | \n$=$ | | \n$2.2\\times 105\\,\\mathrm{N}$ | \n$2\\times 2\\,\\mathrm{m}2$ | \n | \n | | \n$=5.5\\times 10^{4}\\,\\mathrm{Pa}$．\n（3）在陆地上以最大速度：\n$v=54\\,\\mathrm{km/h}=15\\,\\mathrm{m/s}$，\n∵$P=Fv$，\n∴行驶过程中受到的牵引力：\nF=P | \nv | \n$=$$420000\\,\\mathrm{W}$ | \n$15\\,\\mathrm{m/s}$ | \n$=28000\\,\\mathrm{N}$，\n行驶过程中做的功：\n$W=Fs=28000\\,\\mathrm{N}\\times 54000\\,\\mathrm{m}=1.512\\times 10^{9}\\,\\mathrm{J}$，\n由题知，不计能量损失，即$Q_{\\text{放}}=W=1.512\\times 10^{9}\\,\\mathrm{J}$，\n∵$Q_{\\text{放}}=mq$，\n∴此过程燃烧汽油的质量：\nm=Q放 | \nq | \n$=$$1.512\\times 109\\,\\mathrm{J}$ | \n$4.6\\times 107\\,\\mathrm{J/kg}$ | \n$\\approx 32.9\\,\\mathrm{kg}$，\n燃烧汽油的体积：\nV=m | \n$\\rho$油 | \n$=$$32.9\\,\\mathrm{kg}$ | \n$0.7\\times 103\\,\\mathrm{kg/m}3$ | \n$=47\\times 10^{-3}\\,\\mathrm{m^{3}}=47\\,\\mathrm{L}$．\n答：（1）水陆两用坦克在水上航行时，排开水的体积约为22立方米，所受的浮力约为$2.2\\times 10^{5}\\,\\mathrm{N}$．\n（2）坦克对地面的压强是$5.5\\times 10^{4}\\,\\mathrm{Pa}$．\n（3）该水陆两用坦克在陆地上以最大速度匀速行驶$54\\,\\mathrm{km}$，行驶过程中做了$1.512\\times 1O^{9}\\,\\mathrm{J}$的功；此过程水陆两用坦克的耗油量是$47\\,\\mathrm{L}$．\n点评：本题为力学综合题，考查学生对压强公式、阿基米德原理、漂浮条件、密度公式、燃料完全燃烧放热公式的掌握和运用，知识点多、综合性强，关键是公式及其变形的灵活运用，要知道在水平面上物体对地面的压力等于物体自身的重力，解题过程中还要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201209/14/96229f09.png",
+      "local": "images/07/07c2aae4f9f04ee4894338fe6844d20ceae90a4a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 1,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_02c9c51e1277cd1404639a4f25ecc46d",
+  "textHash": "3a03e28274e45bb8bed2",
+  "crawledAt": "2026-12-11T14:08:35.416Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "4677475d5d7cc0eba09314053f90e31c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>一只标有“$3\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的小灯泡，如果接在$6\\,\\mathrm{V}$的电源上，为使其正常发光，则</p></strong><p>（1）可以____（选填“串联”或“并联”）一个________<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_ST/SYS202007150606572699706914_ST.001.png\" width=\"17\" height=\"17\" class=\"math-img\">的定值电阻？（请写出计算过程）；</p><p>（2）该电阻消耗的电功率与小灯泡消耗的电功率之比是_______？</p><p>（3）若将此电阻与小灯泡并联接在电源电压恒为$3\\,\\mathrm{V}$的电路中，两者消耗的电功率之比为__。</p>",
+  "options": [],
+  "answer": "串联 3； 1：1 1：1",
+  "analysis": "【解析】</p><p>(1)[1]因为小灯泡的额定功率为$PL=3\\,\\mathrm{W}$，小灯泡的额定电压为$UL=3\\,\\mathrm{V}$，则灯泡正常发光时，电路中的电流：</p><p>$IL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.001.png\" width=\"27\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.002.png\" width=\"31\" height=\"41\">$=1\\,\\mathrm{A}$；</p><p>因为电源电压大于灯泡的额定电压，所以需要串联一个电阻；</p><p>[2]因为串联电路两端电压等于各部分电压之和，所以串联电阻两端电压：</p><p>$UR=6\\,\\mathrm{V}3\\,\\mathrm{V}=3\\,\\mathrm{V}$；</p><p>由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.003.png\" width=\"20\" height=\"41\">可知，串联电阻的阻值：</p><p>R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.004.png\" width=\"28\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.005.png\" width=\"27\" height=\"41\">$=3\\,\\mathrm{\\Omega }$；</p><p>(2)[3]小灯泡正常发光的电阻：</p><p>R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.004.png\" width=\"28\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.005.png\" width=\"27\" height=\"41\">$=3\\,\\mathrm{\\Omega }$；</p><p>该电阻消耗的电功率与小灯泡消耗的电功率之比：</p><p>PR：$PL=I2R:I2RL=R$: RL $=3\\,\\mathrm{\\Omega }$：$3\\,\\mathrm{\\Omega }=1:1$；</p><p>(3)[4]若将此电阻与小灯泡并联接在电源电压恒为$3\\,\\mathrm{V}$的电路中，该电压下，小灯泡的阻值仍为$3\\,\\mathrm{V}$，由于该电阻与小灯泡的阻值相等，据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.006.png\" width=\"27\" height=\"44\">知，该电阻消耗的电功率与小灯泡消耗的电功率相等，故该电阻消耗的电功率与小灯泡消耗的电功率之比为1:1。</p><p>答：(1)应串联一个$3\\,\\mathrm{\\Omega }$的电阻；</p><p>(2)该电阻消耗的电功率与小灯泡消耗的电功率之比是1:1；</p><p>(3)若将此电阻与小灯泡并联接在电源电压恒为$3\\,\\mathrm{V}$的电路中，两者消耗的电功率之比为1:1。</p>",
+  "answerIsImage": false,
+  "stemText": "一只标有“$3\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的小灯泡，如果接在$6\\,\\mathrm{V}$的电源上，为使其正常发光，则\n（1）可以____（选填“串联”或“并联”）一个________[图]的定值电阻？（请写出计算过程）；\n（2）该电阻消耗的电功率与小灯泡消耗的电功率之比是_______？\n（3）若将此电阻与小灯泡并联接在电源电压恒为$3\\,\\mathrm{V}$的电路中，两者消耗的电功率之比为__。",
+  "answerText": "串联 3； 1：1 1：1 【解析】\n(1)[1]因为小灯泡的额定功率为$PL=3\\,\\mathrm{W}$，小灯泡的额定电压为$UL=3\\,\\mathrm{V}$，则灯泡正常发光时，电路中的电流：\n$IL=$[图]$=$[图]$=1\\,\\mathrm{A}$；\n因为电源电压大于灯泡的额定电压，所以需要串联一个电阻；\n[2]因为串联电路两端电压等于各部分电压之和，所以串联电阻两端电压：\n$UR=6\\,\\mathrm{V}3\\,\\mathrm{V}=3\\,\\mathrm{V}$；\n由I=[图]可知，串联电阻的阻值：\nR=[图]$=$[图]$=3\\,\\mathrm{\\Omega }$；\n(2)[3]小灯泡正常发光的电阻：\nR=[图]$=$[图]$=3\\,\\mathrm{\\Omega }$；\n该电阻消耗的电功率与小灯泡消耗的电功率之比：\nPR：$PL=I2R:I2RL=R$: RL $=3\\,\\mathrm{\\Omega }$：$3\\,\\mathrm{\\Omega }=1:1$；\n(3)[4]若将此电阻与小灯泡并联接在电源电压恒为$3\\,\\mathrm{V}$的电路中，该电压下，小灯泡的阻值仍为$3\\,\\mathrm{V}$，由于该电阻与小灯泡的阻值相等，据P=[图]知，该电阻消耗的电功率与小灯泡消耗的电功率相等，故该电阻消耗的电功率与小灯泡消耗的电功率之比为1:1。\n答：(1)应串联一个$3\\,\\mathrm{\\Omega }$的电阻；\n(2)该电阻消耗的电功率与小灯泡消耗的电功率之比是1:1；\n(3)若将此电阻与小灯泡并联接在电源电压恒为$3\\,\\mathrm{V}$的电路中，两者消耗的电功率之比为1:1。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_ST/SYS202007150606572699706914_ST.001.png",
+      "local": "images/99/99c8f068528e57c3e14643091da846a03251c68e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.001.png",
+      "local": "images/cc/cc148b6dfe3beeca31609ccdeaa9af258fb115c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.002.png",
+      "local": "images/74/74195d10d29a4412ea84106029e81472bd1a35d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.003.png",
+      "local": "images/da/dad8c59a51925ed86d8219e03a12c9e845527230.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.004.png",
+      "local": "images/a2/a2d69417244b3baee10525638ab34e6cfcb2976b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.005.png",
+      "local": "images/36/360daa3e677352ae21efdcb0b65d38ec28396794.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/15/06/dab0742d/SYS202007150606572699706914_DA/SYS202007150606572699706914_DA.006.png",
+      "local": "images/ae/aeef103fdb028bbd5f810498a1a920e4a2d043d7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4677475d5d7cc0eba09314053f90e31c",
+  "textHash": "d90412c37f4f0dae76ae",
+  "crawledAt": "2026-12-11T14:02:06.891Z"
+}

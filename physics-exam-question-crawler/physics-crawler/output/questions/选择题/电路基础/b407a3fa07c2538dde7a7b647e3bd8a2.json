@@ -1,0 +1,33 @@
+{
+  "id": "b407a3fa07c2538dde7a7b647e3bd8a2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路中，电源电压不变，R1为定值电阻，R2为滑动变阻器（a、b为其两端点），闭合开关S，当滑片P在b端时，电流表示数为$0.2\\,\\mathrm{A}$，R2消耗的电功率为$2\\,\\mathrm{W}$，当滑片P移动至某一位置时，电流表示数为$0.5\\,\\mathrm{A}$，R2消耗的电功率为$3.5\\,\\mathrm{W}$，则当滑片P从a移到b的过程中（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/fda7997d/SYS201712301302454156320722_ST/SYS201712301302454156320722_ST.001.jpeg\" width=\"138\" height=\"102\"></p><p>A. 电压表示数变化了$12\\,\\mathrm{V}$</p><p>B. 电流表示数变化了$1.2\\,\\mathrm{A}$</p><p>C. R1消耗的电功率变化了$5\\,\\mathrm{W}$</p><p>D. 电路消耗的总功率变化了$12\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】试题分析：由图示可知，电阻R1和滑动变阻器R2串联，电压表测R1两端的电压，电流表测电路中电流．</p><p>当滑片P在b端时，电路的电流$I1=0.2\\,\\mathrm{A}$，R2消耗的电功率$P2=2\\,\\mathrm{W}$，根据公式$P=UI$可得，R2两端的电压：</p><p>$U2=P2/I1=2\\,\\mathrm{W}/0.2\\,\\mathrm{A}=10\\,\\mathrm{V}$，由于串联电路中总电压等于各分电压之和，根据公式$I=U/R$可得，电源的电压：$U=I1R1+U2=0.2\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}$，当滑片P移动至某一位置时，电路中的电流$I2=0.5\\,\\mathrm{A}$，R2消耗的电功率U2′$=3.5\\,\\mathrm{W}$，</p><p>则R2两端的电压：U2′$=P2$′$/I2=3.5\\,\\mathrm{V}/0.5\\,\\mathrm{A}=7\\,\\mathrm{V}$，电源电压：$U=I2R1+U2$′$=0.5\\,\\mathrm{A}\\times R1+7\\,\\mathrm{V}$，由于电源的电压不变，</p><p>故$0.2\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}=0.5\\,\\mathrm{A}\\times R1+7\\,\\mathrm{V}$，解得：$R1=10\\,\\mathrm{\\Omega }$，电源电压：$U=I1R1+U2=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }+10\\,\\mathrm{V}=12\\,\\mathrm{V}$；当滑片P在b端时，电路为R1的简单电路，电压表测电源的电压，则当滑片P从a移到b的过程中，电压表示数的变化量：$\\Delta U=U$﹣$U1=U$﹣（U﹣U2）$=U2=10\\,\\mathrm{V}$，故A错误；此时电路中的电流：$I=U/R1=12\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=1.2\\,\\mathrm{A}$，</p><p>则当滑片P从a移到b的过程中，电流表示数的变化量：$\\Delta I=I$﹣$I1=1.2\\,\\mathrm{A}$﹣$0.2\\,\\mathrm{A}=1\\,\\mathrm{A}$，故B错误；当滑片P从a移到b的过程中，R1消耗电功率的变化量：$\\Delta P1=I2R1$﹣$I12R1=$（$1.2\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }$﹣（$0.2\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }=14\\,\\mathrm{W}$，故C错误；当滑片P从a移到b的过程中，电路消耗总功率的变化量：$\\Delta P=UI$﹣$UI1=12\\,\\mathrm{V}\\times 1.2\\,\\mathrm{A}$﹣$12\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=12\\,\\mathrm{W}$，故D正确；故应选D。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，电源电压不变，R1为定值电阻，R2为滑动变阻器（a、b为其两端点），闭合开关S，当滑片P在b端时，电流表示数为$0.2\\,\\mathrm{A}$，R2消耗的电功率为$2\\,\\mathrm{W}$，当滑片P移动至某一位置时，电流表示数为$0.5\\,\\mathrm{A}$，R2消耗的电功率为$3.5\\,\\mathrm{W}$，则当滑片P从a移到b的过程中（ ）\n[图]\nA. 电压表示数变化了$12\\,\\mathrm{V}$\nB. 电流表示数变化了$1.2\\,\\mathrm{A}$\nC. R1消耗的电功率变化了$5\\,\\mathrm{W}$\nD. 电路消耗的总功率变化了$12\\,\\mathrm{W}$",
+  "answerText": "D 【解析】试题分析：由图示可知，电阻R1和滑动变阻器R2串联，电压表测R1两端的电压，电流表测电路中电流．\n当滑片P在b端时，电路的电流$I1=0.2\\,\\mathrm{A}$，R2消耗的电功率$P2=2\\,\\mathrm{W}$，根据公式$P=UI$可得，R2两端的电压：\n$U2=P2/I1=2\\,\\mathrm{W}/0.2\\,\\mathrm{A}=10\\,\\mathrm{V}$，由于串联电路中总电压等于各分电压之和，根据公式$I=U/R$可得，电源的电压：$U=I1R1+U2=0.2\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}$，当滑片P移动至某一位置时，电路中的电流$I2=0.5\\,\\mathrm{A}$，R2消耗的电功率U2′$=3.5\\,\\mathrm{W}$，\n则R2两端的电压：U2′$=P2$′$/I2=3.5\\,\\mathrm{V}/0.5\\,\\mathrm{A}=7\\,\\mathrm{V}$，电源电压：$U=I2R1+U2$′$=0.5\\,\\mathrm{A}\\times R1+7\\,\\mathrm{V}$，由于电源的电压不变，\n故$0.2\\,\\mathrm{A}\\times R1+10\\,\\mathrm{V}=0.5\\,\\mathrm{A}\\times R1+7\\,\\mathrm{V}$，解得：$R1=10\\,\\mathrm{\\Omega }$，电源电压：$U=I1R1+U2=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }+10\\,\\mathrm{V}=12\\,\\mathrm{V}$；当滑片P在b端时，电路为R1的简单电路，电压表测电源的电压，则当滑片P从a移到b的过程中，电压表示数的变化量：$\\Delta U=U$﹣$U1=U$﹣（U﹣U2）$=U2=10\\,\\mathrm{V}$，故A错误；此时电路中的电流：$I=U/R1=12\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=1.2\\,\\mathrm{A}$，\n则当滑片P从a移到b的过程中，电流表示数的变化量：$\\Delta I=I$﹣$I1=1.2\\,\\mathrm{A}$﹣$0.2\\,\\mathrm{A}=1\\,\\mathrm{A}$，故B错误；当滑片P从a移到b的过程中，R1消耗电功率的变化量：$\\Delta P1=I2R1$﹣$I12R1=$（$1.2\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }$﹣（$0.2\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }=14\\,\\mathrm{W}$，故C错误；当滑片P从a移到b的过程中，电路消耗总功率的变化量：$\\Delta P=UI$﹣$UI1=12\\,\\mathrm{V}\\times 1.2\\,\\mathrm{A}$﹣$12\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=12\\,\\mathrm{W}$，故D正确；故应选D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/fda7997d/SYS201712301302454156320722_ST/SYS201712301302454156320722_ST.001.jpeg",
+      "local": "images/24/24db24860ad71b54a2e185b3b0e632aa5ba79f0a.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b407a3fa07c2538dde7a7b647e3bd8a2",
+  "textHash": "3976b145bf0019ca6bb5",
+  "crawledAt": "2026-12-12T10:00:12.867Z"
+}

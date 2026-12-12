@@ -1,0 +1,33 @@
+{
+  "id": "0b8534a25e5ba61e1dfc421b4ca50b65",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是建造长江大桥是使用起吊装置（图中未画出）的钢缆绳拉着实心圆柱体A距江面某一高度处沿竖直方向匀速下降，在下降到江底之前，始终保持$0.2\\,\\mathrm{m/s}$的速度不变。图乙是A下降到江底之前钢缆绳对A的拉力F的随时间t变化的图像（取江水的密度为$\\rho$ $=1.0\\times 103\\,\\mathrm{kg/m}3$，g取$10\\,\\mathrm{N/kg}$）。求： </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/29e49484/SYS201712301055398440336451_ST/SYS201712301055398440336451_ST.001.jpeg\" width=\"448\" height=\"211\"></p><p>（1）圆柱体A下降过程中，重力的功率； </p><p>（2）圆柱体A的密度；</p><p>（3）当圆柱体A下降到江（江底视为水平），卸下钢缆绳后，圆柱体A对江底的压力和压强。</p>",
+  "options": [],
+  "answer": "（1）$6\\times 103\\,\\mathrm{W}$；（2）$1.5\\times 103\\,\\mathrm{kg/m}3$；（3）$1\\times 104\\,\\mathrm{N}$，$5\\times 103\\,\\mathrm{Pa}$",
+  "analysis": "【解析】</p><p>试题分析：（1）圆柱体A的江面上匀速下降过程中，拉力$F1=mg=3\\times 104\\,\\mathrm{N}$，重力的功率为$P=mgv=3\\times 104\\,\\mathrm{N}\\times 0.2\\,\\mathrm{m/s}=6\\times 103\\,\\mathrm{W}$；（2）圆柱体浸没在水中后，拉力$F2=1\\times 104\\,\\mathrm{N}$，此时$F2+F_{\\text{浮}}=mg$，$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排$=3\\times 104\\,\\mathrm{N}-1\\times 104\\,\\mathrm{N}=2\\times 104\\,\\mathrm{N}$，因为浸没时：$V_{\\text{排}}=V_{\\text{物}}=F_{\\text{浮}}/\\rho _{\\text{水}}\\,\\mathrm{g}=2\\times 104\\,\\mathrm{N}/$（$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$）$=2\\,\\mathrm{m}3$，所以圆柱体的密度$\\rho _{\\text{物}}=m/V_{\\text{物}}=3\\times 103\\,\\mathrm{kg}/2\\,\\mathrm{m}3=1.5\\times 103\\,\\mathrm{kg/m}3$；（3）圆柱体高为h，由乙可知A的下表面接触江面到刚好浸没的时间$t=5\\,\\mathrm{s}$，所以$h=vt=0.2\\,\\mathrm{m/s}\\times 5\\,\\mathrm{s}=1\\,\\mathrm{m}$；A的底面积为$S=V_{\\text{物}}/h$，A落入江底后压力F压等于支持力F支，对A有：$F_{\\text{压}}+F_{\\text{浮}}=mg$，$F_{\\text{压}}=G-F_{\\text{浮}}=3\\times 104\\,\\mathrm{N}-2\\times 104\\,\\mathrm{N}=1\\times 104\\,\\mathrm{N}$，压强$p=F$支$/S=1\\times 104\\,\\mathrm{N}/2\\,\\mathrm{m}3=5\\times 103\\,\\mathrm{Pa}$。</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是建造长江大桥是使用起吊装置（图中未画出）的钢缆绳拉着实心圆柱体A距江面某一高度处沿竖直方向匀速下降，在下降到江底之前，始终保持$0.2\\,\\mathrm{m/s}$的速度不变。图乙是A下降到江底之前钢缆绳对A的拉力F的随时间t变化的图像（取江水的密度为$\\rho$ $=1.0\\times 103\\,\\mathrm{kg/m}3$，g取$10\\,\\mathrm{N/kg}$）。求： \n[图]\n（1）圆柱体A下降过程中，重力的功率； \n（2）圆柱体A的密度；\n（3）当圆柱体A下降到江（江底视为水平），卸下钢缆绳后，圆柱体A对江底的压力和压强。",
+  "answerText": "（1）$6\\times 103\\,\\mathrm{W}$；（2）$1.5\\times 103\\,\\mathrm{kg/m}3$；（3）$1\\times 104\\,\\mathrm{N}$，$5\\times 103\\,\\mathrm{Pa}$ 【解析】\n试题分析：（1）圆柱体A的江面上匀速下降过程中，拉力$F1=mg=3\\times 104\\,\\mathrm{N}$，重力的功率为$P=mgv=3\\times 104\\,\\mathrm{N}\\times 0.2\\,\\mathrm{m/s}=6\\times 103\\,\\mathrm{W}$；（2）圆柱体浸没在水中后，拉力$F2=1\\times 104\\,\\mathrm{N}$，此时$F2+F_{\\text{浮}}=mg$，$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排$=3\\times 104\\,\\mathrm{N}-1\\times 104\\,\\mathrm{N}=2\\times 104\\,\\mathrm{N}$，因为浸没时：$V_{\\text{排}}=V_{\\text{物}}=F_{\\text{浮}}/\\rho _{\\text{水}}\\,\\mathrm{g}=2\\times 104\\,\\mathrm{N}/$（$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$）$=2\\,\\mathrm{m}3$，所以圆柱体的密度$\\rho _{\\text{物}}=m/V_{\\text{物}}=3\\times 103\\,\\mathrm{kg}/2\\,\\mathrm{m}3=1.5\\times 103\\,\\mathrm{kg/m}3$；（3）圆柱体高为h，由乙可知A的下表面接触江面到刚好浸没的时间$t=5\\,\\mathrm{s}$，所以$h=vt=0.2\\,\\mathrm{m/s}\\times 5\\,\\mathrm{s}=1\\,\\mathrm{m}$；A的底面积为$S=V_{\\text{物}}/h$，A落入江底后压力F压等于支持力F支，对A有：$F_{\\text{压}}+F_{\\text{浮}}=mg$，$F_{\\text{压}}=G-F_{\\text{浮}}=3\\times 104\\,\\mathrm{N}-2\\times 104\\,\\mathrm{N}=1\\times 104\\,\\mathrm{N}$，压强$p=F$支$/S=1\\times 104\\,\\mathrm{N}/2\\,\\mathrm{m}3=5\\times 103\\,\\mathrm{Pa}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/29e49484/SYS201712301055398440336451_ST/SYS201712301055398440336451_ST.001.jpeg",
+      "local": "images/6f/6f300664c132004eb5b760bb76217f0475d2d9e6.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0b8534a25e5ba61e1dfc421b4ca50b65",
+  "textHash": "ff121383e3a8c894761b",
+  "crawledAt": "2026-12-12T09:31:21.315Z"
+}

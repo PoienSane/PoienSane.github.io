@@ -1,0 +1,49 @@
+{
+  "id": "e6db73a2c27a4235895edc27478b738f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压为$6\\,\\mathrm{V}$，电阻$R1=10\\,\\mathrm{\\Omega }$，$R2=5\\,\\mathrm{\\Omega }$，当闭合开关S后，两电表均有示数且保持稳定，则甲电表的示数为_______，乙电表的示数为______，电路的总功率为_______W。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_ST/SYS202011040605075022632577_ST.001.png\" width=\"271\" height=\"188\"></p>",
+  "options": [],
+  "answer": "$1.2\\,\\mathrm{A}$ $6\\,\\mathrm{V}$ 10.8",
+  "analysis": "【解析】</p><p>[1][2][3]由电路图可知，若甲为电压表时，乙电表和R2被短路，乙电表无示数，所以甲为电流表，若乙为电流表时，电流表直接接在电源两端，电源被短路，电流过大，两电表可能被烧坏，所以乙为电压表，则电路为两电阻并联，乙电表测电源两端的电压，甲电表测量R2支路的电流，因并联电路中各支路两端的电压相等，所以乙电表的示数为电源电压，即$6\\,\\mathrm{V}$，则甲电表的示数为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.001.png\" width=\"137\" height=\"45\"></p><p>通过R1的电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.002.png\" width=\"143\" height=\"45\"></p><p>由并联电路中的电流规律可知，电路中总电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.003.png\" width=\"207\" height=\"24\"></p><p>则电路的总功率为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.004.png\" width=\"191\" height=\"19\"></p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$6\\,\\mathrm{V}$，电阻$R1=10\\,\\mathrm{\\Omega }$，$R2=5\\,\\mathrm{\\Omega }$，当闭合开关S后，两电表均有示数且保持稳定，则甲电表的示数为_______，乙电表的示数为______，电路的总功率为_______W。\n[图]",
+  "answerText": "$1.2\\,\\mathrm{A}$ $6\\,\\mathrm{V}$ 10.8 【解析】\n[1][2][3]由电路图可知，若甲为电压表时，乙电表和R2被短路，乙电表无示数，所以甲为电流表，若乙为电流表时，电流表直接接在电源两端，电源被短路，电流过大，两电表可能被烧坏，所以乙为电压表，则电路为两电阻并联，乙电表测电源两端的电压，甲电表测量R2支路的电流，因并联电路中各支路两端的电压相等，所以乙电表的示数为电源电压，即$6\\,\\mathrm{V}$，则甲电表的示数为\n[图]\n通过R1的电流为\n[图]\n由并联电路中的电流规律可知，电路中总电流为\n[图]\n则电路的总功率为\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_ST/SYS202011040605075022632577_ST.001.png",
+      "local": "images/88/8807109d4d28833a2fb90a4d325128b5285aa1b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.001.png",
+      "local": "images/a0/a00366173e62fc0f78d58d3529fc91fd87f4cc66.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.002.png",
+      "local": "images/c7/c7e7809fce6aaf3edfbb247cad69cfc88ad761da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.003.png",
+      "local": "images/5e/5e808569615802f1cb19485f4fb88fc10c2abe3c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/11/04/06/4f5e724a/SYS202011040605075022632577_DA/SYS202011040605075022632577_DA.004.png",
+      "local": "images/b4/b4c4a853efcd8dc9a423fcb05bff03cd7f5a604a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e6db73a2c27a4235895edc27478b738f",
+  "textHash": "75975658df47aea3b6f0",
+  "crawledAt": "2026-12-12T09:03:17.584Z"
+}

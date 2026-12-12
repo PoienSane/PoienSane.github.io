@@ -1,0 +1,41 @@
+{
+  "id": "70b5b032ce5226fa21a87da30ba9f495",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有两个电路元件A和B．流经各元件的电流I与其两端电压U的关系如图所示．把A、B元件并联后接在$1\\,\\mathrm{V}$电源两端，并联电路的总电流为A，此时元件B的电阻是$\\Omega$． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/ca66da9d/SYS201708151310264925233537_ST/SYS201708151310264925233537_ST.001.png\" width=\"150\" height=\"125\"></p>",
+  "options": [],
+  "answer": "0.3；10",
+  "analysis": "【解析】解：当将A和B并联后接在电压为$1\\,\\mathrm{V}$的电源上时，由图可知：A的电流是$0.2\\,\\mathrm{A}$，B的电流是$0.1\\,\\mathrm{A}$，A和B并联在电路中，干路电流等于各支路的电流之和，干路电流是$0.3\\,\\mathrm{A}$． 由欧姆定律得：$RB=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/ca66da9d/SYS201708151310264925233537_DA/SYS201708151310264925233537_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/ca66da9d/SYS201708151310264925233537_DA/SYS201708151310264925233537_DA.002.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=10\\,\\mathrm{\\Omega }$，<br>所以答案是：0.3；10．<br>【考点精析】认真审题，首先需要了解欧姆定律及其应用(欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）)．</p>",
+  "answerIsImage": false,
+  "stemText": "有两个电路元件A和B．流经各元件的电流I与其两端电压U的关系如图所示．把A、B元件并联后接在$1\\,\\mathrm{V}$电源两端，并联电路的总电流为A，此时元件B的电阻是$\\Omega$． [图]",
+  "answerText": "0.3；10 【解析】解：当将A和B并联后接在电压为$1\\,\\mathrm{V}$的电源上时，由图可知：A的电流是$0.2\\,\\mathrm{A}$，B的电流是$0.1\\,\\mathrm{A}$，A和B并联在电路中，干路电流等于各支路的电流之和，干路电流是$0.3\\,\\mathrm{A}$． 由欧姆定律得：$RB=$ [图] $=$ [图] $=10\\,\\mathrm{\\Omega }$，\n所以答案是：0.3；10．\n【考点精析】认真审题，首先需要了解欧姆定律及其应用(欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）)．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/ca66da9d/SYS201708151310264925233537_ST/SYS201708151310264925233537_ST.001.png",
+      "local": "images/66/6663251145d89c32327d95929486c91c11d69dcc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/ca66da9d/SYS201708151310264925233537_DA/SYS201708151310264925233537_DA.001.png",
+      "local": "images/f9/f986ade2a3f6b5ac3abfd87649e00ad8be4962ec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/ca66da9d/SYS201708151310264925233537_DA/SYS201708151310264925233537_DA.002.png",
+      "local": "images/ba/ba1a522eca0666936187ad84d96e9abc3b7bb73f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_70b5b032ce5226fa21a87da30ba9f495",
+  "textHash": "559c8dfc5cf5118f270f",
+  "crawledAt": "2026-12-12T09:20:29.965Z"
+}

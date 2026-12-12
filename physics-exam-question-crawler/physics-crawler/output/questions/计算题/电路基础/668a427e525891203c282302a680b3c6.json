@@ -1,0 +1,77 @@
+{
+  "id": "668a427e525891203c282302a680b3c6",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如题图所示的电路，电源电压为$6\\,\\mathrm{V}$且保持不变，滑动变阻器R 标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$ ”字样。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_ST/SYS201904220916353132597488_ST.001.png\" width=\"157\" height=\"111\"></p><p>（l）将滑片P移到最右端，闭合S1，断开S2，求电流表的示数I1.</p><p>（2）保持滑片P在最右端，闭合S1、S2，电流表示数I=\"5\" I1，求R2的阻值。</p><p>（3）将滑片P移至某一位置，闭合S1、S2，电流表示数为$0.68\\,\\mathrm{A}$，求此时滑动变阻器接入电路的阻值。</p>",
+  "options": [],
+  "answer": "（1）$0.12\\,\\mathrm{A}$ （2）12.5<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.001.png\" width=\"13\" height=\"19\" class=\"math-img\">（3）30<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.001.png\" width=\"13\" height=\"19\" class=\"math-img\">",
+  "analysis": "【解析】</p><p>试题（1）当滑片在最右端，闭合S1，断开S2时，只有滑动变阻器接入电路，并且滑动变阻器接入电路电阻最大．已知电源电压和电路电阻，利用公式I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.002.png\" width=\"10\" height=\"35\" class=\"math-img\">得到通过的电流；</p><p>（2）当滑片P在最右端，闭合S1、S2时，滑动变阻器接入电路电阻最大并且与定值电阻R2并联；已知干路电流与通过滑动变阻器的电流关系，可以得到通过定值电阻R2的电流；已知电压和电流，利用公式R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.003.png\" width=\"10\" height=\"35\" class=\"math-img\">得到定值电阻R2的阻值；</p><p>（3）已知干路电流和通过定值电阻的电流，可以得到通过滑动变阻器的电流；已知电压和电流，利用公式R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.004.png\" width=\"10\" height=\"35\" class=\"math-img\">得到滑动变阻器接入电路的阻值．</p><p>已知：$U=6\\,\\mathrm{V}$ $R1=50\\,\\mathrm{\\Omega }$ $I=5I1I$′$=0.68\\,\\mathrm{A}$</p><p>求：（1）$I1=$？（2）$R2=$？（3）R1′$=$？</p><p>解：</p><p>（1）电流表的示数为$I1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.005.png\" width=\"19\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.006.png\" width=\"34\" height=\"35\" class=\"math-img\">$=0.12\\,\\mathrm{A}$；</p><p>（2）∵$I=I1+I2$</p><p>∴通过定值电阻的电流为$I2=5I1$﹣$I1=4I1=4\\times 0.12\\,\\mathrm{A}=0.48\\,\\mathrm{A}$，</p><p>∵I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.007.png\" width=\"10\" height=\"35\" class=\"math-img\">，</p><p>∴定值电阻R2的阻值为$R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.008.png\" width=\"19\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.009.png\" width=\"42\" height=\"35\" class=\"math-img\">$=12.5\\,\\mathrm{\\Omega }$；</p><p>（3）通过滑动变阻器的电流为I1′$=I$′﹣$I2=0.68\\,\\mathrm{A}$﹣$0.48\\,\\mathrm{A}=0.2\\,\\mathrm{A}$</p><p>∴滑动变阻器接入电路的电阻为R1′$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.010.png\" width=\"34\" height=\"46\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.011.png\" width=\"34\" height=\"35\" class=\"math-img\">$=30\\,\\mathrm{\\Omega }$．</p><p>答：</p><p>（1）电流表的示数为$0.12\\,\\mathrm{A}$；</p><p>（2）定值电阻R2的阻值为$12.5\\,\\mathrm{\\Omega }$；</p><p>（3）滑动变阻器接入电路的电阻为$30\\,\\mathrm{\\Omega }$．</p>",
+  "answerIsImage": false,
+  "stemText": "如题图所示的电路，电源电压为$6\\,\\mathrm{V}$且保持不变，滑动变阻器R 标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$ ”字样。\n[图]\n（l）将滑片P移到最右端，闭合S1，断开S2，求电流表的示数I1.\n（2）保持滑片P在最右端，闭合S1、S2，电流表示数I=\"5\" I1，求R2的阻值。\n（3）将滑片P移至某一位置，闭合S1、S2，电流表示数为$0.68\\,\\mathrm{A}$，求此时滑动变阻器接入电路的阻值。",
+  "answerText": "（1）$0.12\\,\\mathrm{A}$ （2）12.5[图]（3）30[图] 【解析】\n试题（1）当滑片在最右端，闭合S1，断开S2时，只有滑动变阻器接入电路，并且滑动变阻器接入电路电阻最大．已知电源电压和电路电阻，利用公式I=[图]得到通过的电流；\n（2）当滑片P在最右端，闭合S1、S2时，滑动变阻器接入电路电阻最大并且与定值电阻R2并联；已知干路电流与通过滑动变阻器的电流关系，可以得到通过定值电阻R2的电流；已知电压和电流，利用公式R=[图]得到定值电阻R2的阻值；\n（3）已知干路电流和通过定值电阻的电流，可以得到通过滑动变阻器的电流；已知电压和电流，利用公式R=[图]得到滑动变阻器接入电路的阻值．\n已知：$U=6\\,\\mathrm{V}$ $R1=50\\,\\mathrm{\\Omega }$ $I=5I1I$′$=0.68\\,\\mathrm{A}$\n求：（1）$I1=$？（2）$R2=$？（3）R1′$=$？\n解：\n（1）电流表的示数为$I1=$[图]$=$[图]$=0.12\\,\\mathrm{A}$；\n（2）∵$I=I1+I2$\n∴通过定值电阻的电流为$I2=5I1$﹣$I1=4I1=4\\times 0.12\\,\\mathrm{A}=0.48\\,\\mathrm{A}$，\n∵I=[图]，\n∴定值电阻R2的阻值为$R2=$[图]$=$[图]$=12.5\\,\\mathrm{\\Omega }$；\n（3）通过滑动变阻器的电流为I1′$=I$′﹣$I2=0.68\\,\\mathrm{A}$﹣$0.48\\,\\mathrm{A}=0.2\\,\\mathrm{A}$\n∴滑动变阻器接入电路的电阻为R1′$=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$．\n答：\n（1）电流表的示数为$0.12\\,\\mathrm{A}$；\n（2）定值电阻R2的阻值为$12.5\\,\\mathrm{\\Omega }$；\n（3）滑动变阻器接入电路的电阻为$30\\,\\mathrm{\\Omega }$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_ST/SYS201904220916353132597488_ST.001.png",
+      "local": "images/0b/0b1be0539abd0f15d1f66bd5f1528000168d33ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.001.png",
+      "local": "images/fa/fa7a6810b0ca78b19aa8ce20ec864c387e17855a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.002.png",
+      "local": "images/5b/5bad15bf0a7d74de85b192a7c3a61a268cd4bc8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.003.png",
+      "local": "images/d8/d819c94482149948925da8d3e56c9aa0a2b6b32d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.004.png",
+      "local": "images/43/4332defed33ec60e78adef7ce5853e7751275a93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.005.png",
+      "local": "images/81/81c06a3bed13cdf305ccb3481de3d84961c61cb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.006.png",
+      "local": "images/f8/f85bbc425e9a389a69e8cf48ac76b032e1fac1e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.007.png",
+      "local": "images/83/8383d77deca72a3b723c5d4a08c8aa1d2fef409e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.008.png",
+      "local": "images/8a/8abb7fbea17606ea28cb6920d24741f0397406bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.009.png",
+      "local": "images/e9/e98fb02d04c11c1e7681f2232fea68e42db44227.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.010.png",
+      "local": "images/3a/3ae57499c241e8f539bac22d0e1d7cd7821580b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/22/09/0e69af06/SYS201904220916353132597488_DA/SYS201904220916353132597488_DA.011.png",
+      "local": "images/23/23b7afabcc1fb4536b1cc93f3a32262f6bf15566.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_668a427e525891203c282302a680b3c6",
+  "textHash": "ab94eb6a296a9fd5a57f",
+  "crawledAt": "2026-12-12T09:35:05.795Z"
+}

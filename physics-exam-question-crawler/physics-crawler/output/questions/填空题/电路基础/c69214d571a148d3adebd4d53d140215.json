@@ -1,0 +1,33 @@
+{
+  "id": "c69214d571a148d3adebd4d53d140215",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/26/aef44ff1.png\">如图所示，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，则电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$示数之比是（ ）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻串联，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$两端电压，电压表$\\mathrm{V_{2}}$测两电阻的串联总电压，由串联电路特点及欧姆定律可以求出两电压表示数之比．</p><p><em>解答：</em>解：由电路图可知，两电阻串联，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$两端电压，<br>电压表$\\mathrm{V_{2}}$测两电阻的串联总电压；串联电路电流I处处相等，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴<table><tbody><tr><td>UV1</td></tr><tr><td>UV2</td></tr></tbody></table>$=$<table><tbody><tr><td>IR1</td></tr><tr><td>I(R1+R2)</td></tr></tbody></table>$=$<table><tbody><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>；<br>故选C．</p><p><em>点评：</em>本题考查了求电压表的示数之比，分析清楚电路结构、明确各电路元件的连接方式，应用串联电路特点及欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，则电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$示数之比是（ ）",
+  "answerText": "分析：由电路图可知，两电阻串联，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$两端电压，电压表$\\mathrm{V_{2}}$测两电阻的串联总电压，由串联电路特点及欧姆定律可以求出两电压表示数之比．\n解答：解：由电路图可知，两电阻串联，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$两端电压，\n电压表$\\mathrm{V_{2}}$测两电阻的串联总电压；串联电路电流I处处相等，\n∵I=U | \nR | \n，\n∴UV1 | \nUV2 | \n$=$IR1 | \nI(R1+R2) | \n$=$$5\\,\\mathrm{\\Omega }$ | \n$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$ | \n$=$1 | \n3 | \n；\n故选C．\n点评：本题考查了求电压表的示数之比，分析清楚电路结构、明确各电路元件的连接方式，应用串联电路特点及欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/26/aef44ff1.png",
+      "local": "images/eb/ebf22b2dad06c2e79df85112e9f982bebba51dac.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c69214d571a148d3adebd4d53d140215",
+  "textHash": "b8a6234f74687b4cec20",
+  "crawledAt": "2026-12-12T09:56:09.849Z"
+}

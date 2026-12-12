@@ -1,0 +1,41 @@
+{
+  "id": "34801e2e9cea4cd4a5d380aa6eb5137a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年云南省文山州大同中学中考物理三模试卷（解析版）",
+  "year": "2013",
+  "province": "云南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，$R_{1}=15\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，闭合开关后，电流表的示数为$0.4\\,\\mathrm{A}$，则$\\mathrm{R_{1}}$两端的电压为______V，通过$\\mathrm{R_{2}}$的电流为______A．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013178609/SYS201310241528430131786017_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻并联，电流表测$\\mathrm{R_{1}}$支路的电流；根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{1}}$两端的电压即为电源的电压，再根据欧姆定律求出通过$\\mathrm{R_{2}}$的电流．<br><em>解答：</em>解：由电路图可知，两电阻并联，电流表测$\\mathrm{R_{1}}$支路的电流，<br>根据欧姆定律可得，$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=I_{1}R_{1}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，<br>∵并联电路各支路两端的电压相等，<br>∴$\\mathrm{R_{2}}$两端的电压$U_{2}=U_{1}=6\\,\\mathrm{V}$，<br>通过$\\mathrm{R_{2}}$的电流：<br>$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013178609/SYS201310241528430131786017_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013178609/SYS201310241528430131786017_DA/1.png\">$=0.3\\,\\mathrm{A}$．<br>故答案为：6；0.3．<br><em>点评：</em>题考查了并联电路的特点和欧姆定律的应用，是一道较为简单的计算题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，$R_{1}=15\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，闭合开关后，电流表的示数为$0.4\\,\\mathrm{A}$，则$\\mathrm{R_{1}}$两端的电压为______V，通过$\\mathrm{R_{2}}$的电流为______A．\n[图]",
+  "answerText": "分析：由电路图可知，两电阻并联，电流表测$\\mathrm{R_{1}}$支路的电流；根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{1}}$两端的电压即为电源的电压，再根据欧姆定律求出通过$\\mathrm{R_{2}}$的电流．\n解答：解：由电路图可知，两电阻并联，电流表测$\\mathrm{R_{1}}$支路的电流，\n根据欧姆定律可得，$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=I_{1}R_{1}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，\n∵并联电路各支路两端的电压相等，\n∴$\\mathrm{R_{2}}$两端的电压$U_{2}=U_{1}=6\\,\\mathrm{V}$，\n通过$\\mathrm{R_{2}}$的电流：\n$I_{2}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$．\n故答案为：6；0.3．\n点评：题考查了并联电路的特点和欧姆定律的应用，是一道较为简单的计算题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013178609/SYS201310241528430131786017_ST/images0.png",
+      "local": "images/c0/c0c8eb42f28bb58e3cee8b6c59158fb9cb1cd42a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013178609/SYS201310241528430131786017_DA/0.png",
+      "local": "images/ed/ed0bebf3d007e30e998fc91d4f0efce758e7cb0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152843013178609/SYS201310241528430131786017_DA/1.png",
+      "local": "images/42/42774e2b04485008a30e4cf7eb1afb7cb118c475.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_34801e2e9cea4cd4a5d380aa6eb5137a",
+  "textHash": "774a41cd286f04c08df7",
+  "crawledAt": "2026-12-11T13:56:47.277Z"
+}

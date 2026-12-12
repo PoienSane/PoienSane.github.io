@@ -1,0 +1,33 @@
+{
+  "id": "661d65797282d13d870719779b458c54",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，将两只灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$串联在电路中，闭合开关后，发现$\\mathrm{L_{1}}$亮、$\\mathrm{L_{2}}$不亮，对此有下列几种猜想，其中可能的是（ ）<table><tbody><tr><td>A．$\\mathrm{L_{2}}$的灯丝断了</td><td>B．$\\mathrm{L_{2}}$的灯座被短路</td></tr><tr><td>C．$\\mathrm{L_{2}}$的电阻太大</td><td>D．$\\mathrm{L_{2}}$两端的电压太小</td></tr></tbody></table><br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100856388565639.png\"></p>",
+  "options": [],
+  "answer": "①$\\mathrm{L_{1}}$亮，说明电路为通路，故$\\mathrm{L_{2}}$的灯丝不会处于断开状态，故A错误；<br>②若灯泡$\\mathrm{L_{2}}$的灯座短路，为$\\mathrm{L_{1}}$的基本电路，即$\\mathrm{L_{1}}$亮，$\\mathrm{L_{2}}$不亮，故B正确；<br>③由于两灯串联在电路中，所以通过小灯泡的电流相同；由$P=I^{2}R$知，电流相同时，阻值越大，功率越大，因此可能是灯$\\mathrm{L_{2}}$的电阻太小，由$U=IR$可知，$\\mathrm{L_{2}}$两端的实际电压太小，由$P=I^{2}R$知，灯$\\mathrm{L_{1}}$两端的实际功率太小，达不到发光状态，故C错，D正确．<br>故选BD．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，将两只灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$串联在电路中，闭合开关后，发现$\\mathrm{L_{1}}$亮、$\\mathrm{L_{2}}$不亮，对此有下列几种猜想，其中可能的是（ ）A．$\\mathrm{L_{2}}$的灯丝断了 | B．$\\mathrm{L_{2}}$的灯座被短路 | \nC．$\\mathrm{L_{2}}$的电阻太大 | D．$\\mathrm{L_{2}}$两端的电压太小 | \n[图]",
+  "answerText": "①$\\mathrm{L_{1}}$亮，说明电路为通路，故$\\mathrm{L_{2}}$的灯丝不会处于断开状态，故A错误；\n②若灯泡$\\mathrm{L_{2}}$的灯座短路，为$\\mathrm{L_{1}}$的基本电路，即$\\mathrm{L_{1}}$亮，$\\mathrm{L_{2}}$不亮，故B正确；\n③由于两灯串联在电路中，所以通过小灯泡的电流相同；由$P=I^{2}R$知，电流相同时，阻值越大，功率越大，因此可能是灯$\\mathrm{L_{2}}$的电阻太小，由$U=IR$可知，$\\mathrm{L_{2}}$两端的实际电压太小，由$P=I^{2}R$知，灯$\\mathrm{L_{1}}$两端的实际功率太小，达不到发光状态，故C错，D正确．\n故选BD．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100856388565639.png",
+      "local": "images/9c/9c09de88bd452c0b26ba977b6b0ec94cfdd7e089.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_661d65797282d13d870719779b458c54",
+  "textHash": "dbcf36216c33807382cf",
+  "crawledAt": "2026-12-12T09:28:32.682Z"
+}

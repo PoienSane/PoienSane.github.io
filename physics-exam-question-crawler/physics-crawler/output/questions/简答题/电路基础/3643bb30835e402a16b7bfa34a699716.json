@@ -1,0 +1,49 @@
+{
+  "id": "3643bb30835e402a16b7bfa34a699716",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，$R1=20\\,\\mathrm{\\Omega }$，闭合开关，电压表和电流表的示数分别为$6\\,\\mathrm{V}$和$0.5\\,\\mathrm{A}$． 求 <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_ST/SYS201707192058570909555082_ST.001.png\" width=\"112\" height=\"85\"><br>（1）通过电阻R1的电流；<br>（2）电阻R2的阻值．</p>",
+  "options": [],
+  "answer": "<br>（1）解：由电路图可知，R1与R2并联，电压表测电源的电压，电流表测干路电流． </p><p>因并联电路中各支路两端的电压相等，</p><p>所以，通过电阻R1的电流：</p><p>$I1=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.001.png\" width=\"15\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.002.png\" width=\"25\" height=\"32\" class=\"math-img\"> $=0.3\\,\\mathrm{A}$</p><p><br>（2）解：因并联电路中干路电流等于各支路电流之和， </p><p>所以，通过R2的电流：</p><p>$I2=I$﹣$I1=0.5\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，</p><p>电阻R2的阻值：</p><p>$R2=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.003.png\" width=\"12\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.004.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=30\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】由电路图可知，R1与R2并联，电压表测电源的电压，电流表测干路电流．（1）根据并联电路的电压特点和欧姆定律求出通过电阻R1的电流；（2）根据并联电路的电流特点求出通过R2的电流，根据欧姆定律求出电阻R2的阻值．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，$R1=20\\,\\mathrm{\\Omega }$，闭合开关，电压表和电流表的示数分别为$6\\,\\mathrm{V}$和$0.5\\,\\mathrm{A}$． 求 [图]\n（1）通过电阻R1的电流；\n（2）电阻R2的阻值．",
+  "answerText": "（1）解：由电路图可知，R1与R2并联，电压表测电源的电压，电流表测干路电流． \n因并联电路中各支路两端的电压相等，\n所以，通过电阻R1的电流：\n$I1=$ [图] $=$ [图] $=0.3\\,\\mathrm{A}$\n（2）解：因并联电路中干路电流等于各支路电流之和， \n所以，通过R2的电流：\n$I2=I$﹣$I1=0.5\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n电阻R2的阻值：\n$R2=$ [图] $=$ [图] $=30\\,\\mathrm{\\Omega }$ 【解析】由电路图可知，R1与R2并联，电压表测电源的电压，电流表测干路电流．（1）根据并联电路的电压特点和欧姆定律求出通过电阻R1的电流；（2）根据并联电路的电流特点求出通过R2的电流，根据欧姆定律求出电阻R2的阻值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_ST/SYS201707192058570909555082_ST.001.png",
+      "local": "images/07/07939f16ef19663151715029014175cc24a00581.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.001.png",
+      "local": "images/f1/f1670fe0a1c0080212195bb2b402d1d6d330e341.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.002.png",
+      "local": "images/ae/aed2a4a905b325865842f7704a6393f3a7fe1b79.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.003.png",
+      "local": "images/a0/a01248a8758020b7a8b6693475efa10c4df171a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/07/19/20/b43e4cf5/SYS201707192058570909555082_DA/SYS201707192058570909555082_DA.004.png",
+      "local": "images/e0/e0b3caf2808cc0911f2229d838115802e5faf81f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3643bb30835e402a16b7bfa34a699716",
+  "textHash": "902286ded68fa0e6a07f",
+  "crawledAt": "2026-12-12T08:50:42.622Z"
+}

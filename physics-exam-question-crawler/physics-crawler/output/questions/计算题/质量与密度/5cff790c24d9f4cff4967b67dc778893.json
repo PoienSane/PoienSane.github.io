@@ -1,0 +1,37 @@
+{
+  "id": "5cff790c24d9f4cff4967b67dc778893",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>有一质量为5.4千克的铝球，体积是3000厘米3 ， 试求这个铝球是实心还是空心？如果是空心，则空心部分体积多大？如果给空心部分灌满水，则球的总质量是多大？（$\\rho _{\\text{铝}}=2.7\\times 103$千克/米3）</p></strong>",
+  "options": [],
+  "answer": "解：铝球中铝的体积为：<br>$V_{\\text{铝}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/23/374b19e6/SYS201702102349544479365843_DA/SYS201702102349544479365843_DA.001.png\" width=\"107\" height=\"48\">$=2000\\,\\mathrm{cm}3$＜$3000\\,\\mathrm{cm}3$ ， <br>所以这个铝球是空心的；<br>空心部分的体积：<br>$V_{\\text{空}}=V$球﹣$V_{\\text{铝}}=3000\\,\\mathrm{cm}3$﹣$2000\\,\\mathrm{cm}3=1000\\,\\mathrm{cm}3$ ， <br>空心部分灌满水后，水的质量：<br>$m_{\\text{水}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{水}}=1\\,\\mathrm{g/cm}3\\times 1000\\,\\mathrm{cm}3=1000\\,\\mathrm{g}$，<br>此时球的总质量：<br>$m_{\\text{总}}=m_{\\text{水}}+m_{\\text{铝}}=1000\\,\\mathrm{g}+5400\\,\\mathrm{g}=6400\\,\\mathrm{g}$．<br>答：这个铝球是空心的，空心部分的体积为$1000\\,\\mathrm{cm}3$ ， 空心部分灌满水时球的总质量是$6400\\,\\mathrm{g}$．",
+  "analysis": "【解析】根据密度公式变形V=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/23/374b19e6/SYS201702102349544479365843_DA/SYS201702102349544479365843_DA.002.png\" width=\"12\" height=\"32\" class=\"math-img\">求出此时铝球中铝的体积，再与铝球的实际体积相比较，如果相等，则是实心的，如果实心体积小于实际体积，则是空心的；用铝球的实际体积减去铝的体积就是空心部分的体积；求出空心部分水的质量，再加上铁球的质量即为注满水后铝球的总质量．</p>",
+  "answerIsImage": false,
+  "stemText": "有一质量为5.4千克的铝球，体积是3000厘米3 ， 试求这个铝球是实心还是空心？如果是空心，则空心部分体积多大？如果给空心部分灌满水，则球的总质量是多大？（$\\rho _{\\text{铝}}=2.7\\times 103$千克/米3）",
+  "answerText": "解：铝球中铝的体积为：\n$V_{\\text{铝}}=$[图]$=2000\\,\\mathrm{cm}3$＜$3000\\,\\mathrm{cm}3$ ， \n所以这个铝球是空心的；\n空心部分的体积：\n$V_{\\text{空}}=V$球﹣$V_{\\text{铝}}=3000\\,\\mathrm{cm}3$﹣$2000\\,\\mathrm{cm}3=1000\\,\\mathrm{cm}3$ ， \n空心部分灌满水后，水的质量：\n$m_{\\text{水}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{水}}=1\\,\\mathrm{g/cm}3\\times 1000\\,\\mathrm{cm}3=1000\\,\\mathrm{g}$，\n此时球的总质量：\n$m_{\\text{总}}=m_{\\text{水}}+m_{\\text{铝}}=1000\\,\\mathrm{g}+5400\\,\\mathrm{g}=6400\\,\\mathrm{g}$．\n答：这个铝球是空心的，空心部分的体积为$1000\\,\\mathrm{cm}3$ ， 空心部分灌满水时球的总质量是$6400\\,\\mathrm{g}$． 【解析】根据密度公式变形V=[图]求出此时铝球中铝的体积，再与铝球的实际体积相比较，如果相等，则是实心的，如果实心体积小于实际体积，则是空心的；用铝球的实际体积减去铝的体积就是空心部分的体积；求出空心部分水的质量，再加上铁球的质量即为注满水后铝球的总质量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/23/374b19e6/SYS201702102349544479365843_DA/SYS201702102349544479365843_DA.001.png",
+      "local": "images/20/20820a478d6d5526092be7c9cd1baee322aeb85b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/10/23/374b19e6/SYS201702102349544479365843_DA/SYS201702102349544479365843_DA.002.png",
+      "local": "images/b9/b9067ee707ce1966105b16884319d7b30ebd85b3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5cff790c24d9f4cff4967b67dc778893",
+  "textHash": "bb2a318144890a813b32",
+  "crawledAt": "2026-12-12T09:42:37.788Z"
+}

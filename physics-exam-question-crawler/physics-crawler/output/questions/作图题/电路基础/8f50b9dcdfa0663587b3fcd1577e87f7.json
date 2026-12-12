@@ -1,0 +1,37 @@
+{
+  "id": "8f50b9dcdfa0663587b3fcd1577e87f7",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某同学在做“用电流表测电流”的实验中，所用电路如图1甲所示，接通开关S后，电流表$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$的计数如图1乙，则$\\mathrm{A_{1}}$读数是$0.50.5\\,\\mathrm{A}$；$\\mathrm{A_{2}}$的读数是$1.61.6\\,\\mathrm{A}$；通过$\\mathrm{L_{1}}$的电流是$1.11.1\\,\\mathrm{A}$．用笔画线代替导线，在图2中按电路图正确连接电路．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/127/6c5fd52f.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据图甲所示电路图，分析电路结构，明确电流表所测电路电流；由图乙所示电流表确定电流表量程与分度值，读出电流表示数，根据并联电路的电流规律计算出通过$\\mathrm{L_{1}}$的电流．<br>（2）按照电流的路径连接实物电路图．</p><p><em>解答：</em>解：（1）由图甲可知，两电灯并联，电流表$\\mathrm{A_{2}}$测干路电流，电流表$\\mathrm{A_{1}}$测电灯$\\mathrm{L_{2}}$所在支路电流，因此电流表$\\mathrm{A_{2}}$示数大于$\\mathrm{A_{1}}$示数；由图乙所示电流可知，电流表$\\mathrm{A_{1}}$指针偏转角度大，$\\mathrm{A_{2}}$偏转角度小，而电流表$\\mathrm{A_{2}}$示数大于$\\mathrm{A_{1}}$示数，所以电流表$\\mathrm{A_{1}}$的量程是0～$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，电流表读数是$0.5\\,\\mathrm{A}$；电流表$\\mathrm{A_{2}}$量程是0～$3\\,\\mathrm{A}$，分度值是$0.1\\,\\mathrm{A}$，电流表示数是$1.6\\,\\mathrm{A}$．<br>通过$\\mathrm{L_{1}}$的电流：$I_{1}=1.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1.1\\,\\mathrm{A}$；<br>（2）两电灯并联，电流表$\\mathrm{A_{2}}$测干路电流，电流表$\\mathrm{A_{1}}$测电灯$\\mathrm{L_{2}}$测干路电流，电流表$\\mathrm{A_{1}}$的量程是0～$0.6\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$量程是0～$3\\,\\mathrm{A}$，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/151/0e86cb1c.png\"><br>故答案为：0.5；1.6；1.1．</p><p><em>点评：</em>本题考查了电流表读数问题和实物电路的连接问题，对电流表读数时，要先确定电流表的量程与分度值，这是本题的难点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某同学在做“用电流表测电流”的实验中，所用电路如图1甲所示，接通开关S后，电流表$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$的计数如图1乙，则$\\mathrm{A_{1}}$读数是$0.50.5\\,\\mathrm{A}$；$\\mathrm{A_{2}}$的读数是$1.61.6\\,\\mathrm{A}$；通过$\\mathrm{L_{1}}$的电流是$1.11.1\\,\\mathrm{A}$．用笔画线代替导线，在图2中按电路图正确连接电路．\n[图]",
+  "answerText": "分析：（1）根据图甲所示电路图，分析电路结构，明确电流表所测电路电流；由图乙所示电流表确定电流表量程与分度值，读出电流表示数，根据并联电路的电流规律计算出通过$\\mathrm{L_{1}}$的电流．\n（2）按照电流的路径连接实物电路图．\n解答：解：（1）由图甲可知，两电灯并联，电流表$\\mathrm{A_{2}}$测干路电流，电流表$\\mathrm{A_{1}}$测电灯$\\mathrm{L_{2}}$所在支路电流，因此电流表$\\mathrm{A_{2}}$示数大于$\\mathrm{A_{1}}$示数；由图乙所示电流可知，电流表$\\mathrm{A_{1}}$指针偏转角度大，$\\mathrm{A_{2}}$偏转角度小，而电流表$\\mathrm{A_{2}}$示数大于$\\mathrm{A_{1}}$示数，所以电流表$\\mathrm{A_{1}}$的量程是0～$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，电流表读数是$0.5\\,\\mathrm{A}$；电流表$\\mathrm{A_{2}}$量程是0～$3\\,\\mathrm{A}$，分度值是$0.1\\,\\mathrm{A}$，电流表示数是$1.6\\,\\mathrm{A}$．\n通过$\\mathrm{L_{1}}$的电流：$I_{1}=1.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1.1\\,\\mathrm{A}$；\n（2）两电灯并联，电流表$\\mathrm{A_{2}}$测干路电流，电流表$\\mathrm{A_{1}}$测电灯$\\mathrm{L_{2}}$测干路电流，电流表$\\mathrm{A_{1}}$的量程是0～$0.6\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$量程是0～$3\\,\\mathrm{A}$，如下图所示：\n[图]\n故答案为：0.5；1.6；1.1．\n点评：本题考查了电流表读数问题和实物电路的连接问题，对电流表读数时，要先确定电流表的量程与分度值，这是本题的难点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/127/6c5fd52f.png",
+      "local": "images/18/18b102412fe05867bc87428d4d2974f50c93b9d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/151/0e86cb1c.png",
+      "local": "images/2b/2b7e2d27df9792e70fcf7980999e20280e20b198.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8f50b9dcdfa0663587b3fcd1577e87f7",
+  "textHash": "53084f9d1cbe4ede8111",
+  "crawledAt": "2026-12-12T09:54:32.027Z"
+}

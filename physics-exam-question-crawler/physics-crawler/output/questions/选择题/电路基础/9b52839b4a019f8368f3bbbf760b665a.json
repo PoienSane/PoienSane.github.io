@@ -1,0 +1,33 @@
+{
+  "id": "9b52839b4a019f8368f3bbbf760b665a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第13章 电路初探》2008年单元测试卷（解析版）",
+  "year": "2008",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175957027149194/SYS201311041759570271491024_ST/images0.png\">如图是小明同学研究串联电路中电流、电压特点的实物连接图，当开关闭合时，灯$\\mathrm{L_{1}}$不亮，灯$\\mathrm{L_{2}}$亮，电流表的指针明显偏转，电压表示数为电源电压，则故障原因可能是（ ）<br>A．$\\mathrm{L_{1}}$灯丝断了<br>B．$\\mathrm{L_{1}}$灯座两接线柱直接接通了<br>C．$\\mathrm{L_{2}}$灯丝断了<br>D．$\\mathrm{L_{2}}$灯座两接线柱直接接通了",
+  "options": [],
+  "answer": "<em>分析：</em>串联电路中的电流应处处相等，有一灯不亮，说明它短路了．",
+  "analysis": "<em>解答：</em>解：由于两个电灯是串联，在正常时，两个电灯应都亮，且电压表的示数应小于电源电压，灯$\\mathrm{L_{1}}$不亮，灯$\\mathrm{L_{2}}$亮，并联在灯$\\mathrm{L_{2}}$两端的电压表示数为电源电压，说明$\\mathrm{L_{2}}$得到了电源电压，故是$\\mathrm{L_{1}}$短路了．<br>故选B．<br><em>点评：</em>本题利用了串联的电压特点进行电路故障分析．在判断故障时，电压表的示数的变化很关键，若电压表有示数，说明电压表与电源能相通，若无示数，说明电压表与电源不能相通．",
+  "answerIsImage": false,
+  "stemText": "[图]如图是小明同学研究串联电路中电流、电压特点的实物连接图，当开关闭合时，灯$\\mathrm{L_{1}}$不亮，灯$\\mathrm{L_{2}}$亮，电流表的指针明显偏转，电压表示数为电源电压，则故障原因可能是（ ）\nA．$\\mathrm{L_{1}}$灯丝断了\nB．$\\mathrm{L_{1}}$灯座两接线柱直接接通了\nC．$\\mathrm{L_{2}}$灯丝断了\nD．$\\mathrm{L_{2}}$灯座两接线柱直接接通了",
+  "answerText": "分析：串联电路中的电流应处处相等，有一灯不亮，说明它短路了． 解答：解：由于两个电灯是串联，在正常时，两个电灯应都亮，且电压表的示数应小于电源电压，灯$\\mathrm{L_{1}}$不亮，灯$\\mathrm{L_{2}}$亮，并联在灯$\\mathrm{L_{2}}$两端的电压表示数为电源电压，说明$\\mathrm{L_{2}}$得到了电源电压，故是$\\mathrm{L_{1}}$短路了．\n故选B．\n点评：本题利用了串联的电压特点进行电路故障分析．在判断故障时，电压表的示数的变化很关键，若电压表有示数，说明电压表与电源能相通，若无示数，说明电压表与电源不能相通．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175957027149194/SYS201311041759570271491024_ST/images0.png",
+      "local": "images/2a/2a7c1d1b09f3e1e64119109d828ce1ee6e55d4a8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9b52839b4a019f8368f3bbbf760b665a",
+  "textHash": "56ade2e34c643564a394",
+  "crawledAt": "2026-12-12T09:50:42.978Z"
+}

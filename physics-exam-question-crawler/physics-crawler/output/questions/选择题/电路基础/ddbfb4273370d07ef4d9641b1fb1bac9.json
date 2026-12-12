@@ -1,0 +1,33 @@
+{
+  "id": "ddbfb4273370d07ef4d9641b1fb1bac9",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压保持不变，只闭合开关S时，电流表的示数为0．$2\\,\\mathrm{A}$，若再闭合开关S1，发现电流表的示数为0．$5\\,\\mathrm{A}$，此时通过R1的电流为I1，通过R2的电流为I2，则</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/4a27f1ec/SYS201712301235073942891222_ST/SYS201712301235073942891222_ST.001.png\" width=\"169\" height=\"119\"></p><p>A．I1：$I2=2$：5 B．I1：$I2=3$：5</p><p>C．R1：$R2=3$：2 D．R1：$R2=2$：3</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>当只闭合开关S时，只有R2接入电路，此时电流为0．$2\\,\\mathrm{A}$；当再闭合开关S1，两电阻并联，电流表测总电流，故总电流为0．$5\\,\\mathrm{A}$；由于R2两端电压不变，所以通过R2的电流不变，$I2=0$．$2\\,\\mathrm{A}$；根据并联电路电流的特点可知$I1=I-I2=0$．$5\\,\\mathrm{A}-0$．$2\\,\\mathrm{A}=0$．$3\\,\\mathrm{A}$。所以电流之比I1：$I2=0$．$3\\,\\mathrm{A}$：0．$2\\,\\mathrm{A}=3$：2，故AB错；</p><p>并联电路电压相同，电流之比等于电阻的反比，所以R1：$R2=I2$：$I1=2$：3，故C错，D正确。</p><p>故选D．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，只闭合开关S时，电流表的示数为0．$2\\,\\mathrm{A}$，若再闭合开关S1，发现电流表的示数为0．$5\\,\\mathrm{A}$，此时通过R1的电流为I1，通过R2的电流为I2，则\n[图]\nA．I1：$I2=2$：5 B．I1：$I2=3$：5\nC．R1：$R2=3$：2 D．R1：$R2=2$：3",
+  "answerText": "D 【解析】\n当只闭合开关S时，只有R2接入电路，此时电流为0．$2\\,\\mathrm{A}$；当再闭合开关S1，两电阻并联，电流表测总电流，故总电流为0．$5\\,\\mathrm{A}$；由于R2两端电压不变，所以通过R2的电流不变，$I2=0$．$2\\,\\mathrm{A}$；根据并联电路电流的特点可知$I1=I-I2=0$．$5\\,\\mathrm{A}-0$．$2\\,\\mathrm{A}=0$．$3\\,\\mathrm{A}$。所以电流之比I1：$I2=0$．$3\\,\\mathrm{A}$：0．$2\\,\\mathrm{A}=3$：2，故AB错；\n并联电路电压相同，电流之比等于电阻的反比，所以R1：$R2=I2$：$I1=2$：3，故C错，D正确。\n故选D．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/4a27f1ec/SYS201712301235073942891222_ST/SYS201712301235073942891222_ST.001.png",
+      "local": "images/55/5585b597d23d0e06689b11d00b5358dc14e88c7c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ddbfb4273370d07ef4d9641b1fb1bac9",
+  "textHash": "4bce6ec5b5a5d1f07ebd",
+  "crawledAt": "2026-12-12T09:22:25.933Z"
+}

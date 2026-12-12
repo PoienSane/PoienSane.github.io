@@ -1,0 +1,61 @@
+{
+  "id": "61a10410e663f7b22e3cc4a4b521f6d6",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>2014年4月14日，为寻找失联的MH370航班，启用了“蓝鳍金枪鱼”（简称“金枪鱼”）自主水下航行器进行深海搜寻．其外形与潜艇相似（如图甲所示），相关标准参数为：体积$1\\,\\mathrm{m}3$、质量$750\\,\\mathrm{kg}$，最大潜水深度$4500\\,\\mathrm{m}$，最大航速$7.4\\,\\mathrm{km/h}$（不考虑海水密度变化，海水的密度$\\rho$取$1.0\\times 103\\,\\mathrm{kg/m}3$）．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_ST/SYS201712301251170352424708_ST.001.png\" width=\"432\" height=\"143\"></p><p>（1）假设“金枪鱼”上有面积为$20\\,\\mathrm{cm}2$的探测窗口，当它在海水中$3000\\,\\mathrm{m}$深处时该探测窗口承受海水的压力是多少？</p><p>（2）为了完成搜寻任务，求“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力为多大？</p><p>（3）“金枪鱼”搜寻任务完成后，变为自重时恰能静止漂浮在海面上，求此时露出海面体积为多大？</p><p>（4）若上述漂浮在海面的“金枪鱼”，由起重装置将其匀速竖直吊离海面．起重装置拉力的功率随时间变化的图象如图乙所示，图中$P3=3P1$．求t1时刻“金枪鱼”的浮力（不考虑水的阻力）．</p>",
+  "options": [],
+  "answer": "（1）探测窗口承受海水的压力是$6\\times 104\\,\\mathrm{N}$；</p><p>（2）“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力为$7500\\,\\mathrm{N}$；</p><p>（3）“金枪鱼”露出海面的体积为$0.25\\,\\mathrm{m}3$；</p><p>（4）t1时刻起重装置对“金枪鱼”拉力$2500\\,\\mathrm{N}$",
+  "analysis": "【解析】</p><p>试题分析：（1）根据$p=\\rho gh$求出压强，再根据p=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\">求出探测窗口承受海水的压力；</p><p>（2）悬浮时，浮力等于自身的重力；</p><p>（3）漂浮时，浮力等于重力，根据$F_{\\text{浮}}=\\rho gV$排求出排开水的体积，再求出露出海面的体积；</p><p>（4）由图象可知，在t3时刻“金枪鱼”离开水面，此时起重装置对“金枪鱼”的拉力等于“金枪鱼”的重力；</p><p>根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.002.png\" width=\"13\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.003.png\" width=\"21\" height=\"35\" class=\"math-img\">$=Fv$分析出t1时刻起重装置对“金枪鱼”拉力．</p><p>解：（1）当它下潜至$3000\\,\\mathrm{m}$深度处受到海水的压强：</p><p>$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 3000\\,\\mathrm{m}=3\\times 107\\,\\mathrm{Pa}$；</p><p>由p=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.004.png\" width=\"13\" height=\"35\" class=\"math-img\">得探测窗口承受海水的压力：</p><p>$F=pS=3\\times 107\\,\\mathrm{Pa}\\times 2\\times 10$﹣$3\\,\\mathrm{m}2=6\\times 104\\,\\mathrm{N}$；</p><p>（2）为了完成搜寻任务，求“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力等于自身的重力是，即“金枪鱼”搜寻任务完成后，静止漂浮在海面上，所以有$F_{\\text{浮}}=G=mg=750\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7500\\,\\mathrm{N}$；</p><p>（3）由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排得排开水的体积：</p><p>$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.005.png\" width=\"46\" height=\"48\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.006.png\" width=\"146\" height=\"41\">$=0.75\\,\\mathrm{m}3$，</p><p>露出海面体积为：V露$=V$﹣$V_{\\text{排}}=1\\,\\mathrm{m}3$﹣$0.75\\,\\mathrm{m}3=0.25\\,\\mathrm{m}3$；</p><p>（4）由图象分析知，在t3 时刻“金枪鱼”离开水面，此时起重装置对“金枪鱼”的拉力等于“金枪鱼”的重力，即$F3=G=7500\\,\\mathrm{N}$；</p><p>由于起重装置吊起“金枪鱼”是匀速竖直离海面，所以速度保持不变即$v1=v3$，由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.002.png\" width=\"13\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.003.png\" width=\"21\" height=\"35\" class=\"math-img\">$=Fv$得：</p><p>$P1=F1v1$，$P3=F3v3$，又$P3=3P1$，所以有$F3=3\\,\\mathrm{F}1$，</p><p>所以$F1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.007.png\" width=\"13\" height=\"35\" class=\"math-img\">$F3=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.007.png\" width=\"13\" height=\"35\" class=\"math-img\">$\\times 7500\\,\\mathrm{N}=2500\\,\\mathrm{N}$．</p><p>答：（1）探测窗口承受海水的压力是$6\\times 104\\,\\mathrm{N}$；</p><p>（2）“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力为$7500\\,\\mathrm{N}$；</p><p>（3）“金枪鱼”露出海面的体积为$0.25\\,\\mathrm{m}3$；</p><p>（4）t1时刻起重装置对“金枪鱼”拉力$2500\\,\\mathrm{N}$．</p>",
+  "answerIsImage": false,
+  "stemText": "2014年4月14日，为寻找失联的MH370航班，启用了“蓝鳍金枪鱼”（简称“金枪鱼”）自主水下航行器进行深海搜寻．其外形与潜艇相似（如图甲所示），相关标准参数为：体积$1\\,\\mathrm{m}3$、质量$750\\,\\mathrm{kg}$，最大潜水深度$4500\\,\\mathrm{m}$，最大航速$7.4\\,\\mathrm{km/h}$（不考虑海水密度变化，海水的密度$\\rho$取$1.0\\times 103\\,\\mathrm{kg/m}3$）．\n[图]\n（1）假设“金枪鱼”上有面积为$20\\,\\mathrm{cm}2$的探测窗口，当它在海水中$3000\\,\\mathrm{m}$深处时该探测窗口承受海水的压力是多少？\n（2）为了完成搜寻任务，求“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力为多大？\n（3）“金枪鱼”搜寻任务完成后，变为自重时恰能静止漂浮在海面上，求此时露出海面体积为多大？\n（4）若上述漂浮在海面的“金枪鱼”，由起重装置将其匀速竖直吊离海面．起重装置拉力的功率随时间变化的图象如图乙所示，图中$P3=3P1$．求t1时刻“金枪鱼”的浮力（不考虑水的阻力）．",
+  "answerText": "（1）探测窗口承受海水的压力是$6\\times 104\\,\\mathrm{N}$；\n（2）“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力为$7500\\,\\mathrm{N}$；\n（3）“金枪鱼”露出海面的体积为$0.25\\,\\mathrm{m}3$；\n（4）t1时刻起重装置对“金枪鱼”拉力$2500\\,\\mathrm{N}$ 【解析】\n试题分析：（1）根据$p=\\rho gh$求出压强，再根据p=[图]求出探测窗口承受海水的压力；\n（2）悬浮时，浮力等于自身的重力；\n（3）漂浮时，浮力等于重力，根据$F_{\\text{浮}}=\\rho gV$排求出排开水的体积，再求出露出海面的体积；\n（4）由图象可知，在t3时刻“金枪鱼”离开水面，此时起重装置对“金枪鱼”的拉力等于“金枪鱼”的重力；\n根据P=[图]$=$[图]$=Fv$分析出t1时刻起重装置对“金枪鱼”拉力．\n解：（1）当它下潜至$3000\\,\\mathrm{m}$深度处受到海水的压强：\n$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 3000\\,\\mathrm{m}=3\\times 107\\,\\mathrm{Pa}$；\n由p=[图]得探测窗口承受海水的压力：\n$F=pS=3\\times 107\\,\\mathrm{Pa}\\times 2\\times 10$﹣$3\\,\\mathrm{m}2=6\\times 104\\,\\mathrm{N}$；\n（2）为了完成搜寻任务，求“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力等于自身的重力是，即“金枪鱼”搜寻任务完成后，静止漂浮在海面上，所以有$F_{\\text{浮}}=G=mg=750\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7500\\,\\mathrm{N}$；\n（3）由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排得排开水的体积：\n$V_{\\text{排}}=$[图]$=$[图]$=0.75\\,\\mathrm{m}3$，\n露出海面体积为：V露$=V$﹣$V_{\\text{排}}=1\\,\\mathrm{m}3$﹣$0.75\\,\\mathrm{m}3=0.25\\,\\mathrm{m}3$；\n（4）由图象分析知，在t3 时刻“金枪鱼”离开水面，此时起重装置对“金枪鱼”的拉力等于“金枪鱼”的重力，即$F3=G=7500\\,\\mathrm{N}$；\n由于起重装置吊起“金枪鱼”是匀速竖直离海面，所以速度保持不变即$v1=v3$，由P=[图]$=$[图]$=Fv$得：\n$P1=F1v1$，$P3=F3v3$，又$P3=3P1$，所以有$F3=3\\,\\mathrm{F}1$，\n所以$F1=$[图]$F3=$[图]$\\times 7500\\,\\mathrm{N}=2500\\,\\mathrm{N}$．\n答：（1）探测窗口承受海水的压力是$6\\times 104\\,\\mathrm{N}$；\n（2）“金枪鱼”舱内加水后恰能悬浮在海水中时所受的浮力为$7500\\,\\mathrm{N}$；\n（3）“金枪鱼”露出海面的体积为$0.25\\,\\mathrm{m}3$；\n（4）t1时刻起重装置对“金枪鱼”拉力$2500\\,\\mathrm{N}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_ST/SYS201712301251170352424708_ST.001.png",
+      "local": "images/e4/e4ab68b81916b2926da3665d9de05e936f6c02da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.001.png",
+      "local": "images/d5/d55d6e6bb7faf0168a311df032b437058ac9982c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.002.png",
+      "local": "images/f6/f649718073fff5071c1ac9941fb798b7c7e56251.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.003.png",
+      "local": "images/9e/9e173b5be8fbe64f2f563ae19d3784ce36ba0bba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.004.png",
+      "local": "images/54/54181a8d0f88bab917be2c6605a6fffa22b6fecf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.005.png",
+      "local": "images/24/245c047d77ea5336bd4d53b9a0ae7eebde02b5f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.006.png",
+      "local": "images/84/84d254de5db7c02ebf0048c85bdd003be2aa0802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/788cdb7e/SYS201712301251170352424708_DA/SYS201712301251170352424708_DA.007.png",
+      "local": "images/76/7651fbca4d255673368a049d0a32900edcf4cced.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_61a10410e663f7b22e3cc4a4b521f6d6",
+  "textHash": "5f046d4638a7b4b5d280",
+  "crawledAt": "2026-12-12T09:54:25.999Z"
+}

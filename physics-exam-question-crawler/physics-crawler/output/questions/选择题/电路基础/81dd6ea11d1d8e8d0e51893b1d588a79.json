@@ -1,0 +1,41 @@
+{
+  "id": "81dd6ea11d1d8e8d0e51893b1d588a79",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的两个电路中，电源电压恒定且相等，两个灯泡的规格相同．闭合开关S，当滑动变阻器的滑片P都从中点向左滑动的过程中，关于灯泡L1和L2的亮度情况，下列判断正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/7ed8f6c7/SYS201712301338386118676207_ST/SYS201712301338386118676207_ST.001.png\" width=\"269\" height=\"130\"></p><p>A．L1和L2都变亮 B．L1和L2都变暗</p><p>C．L2始终比L1亮 D．L1始终比L2亮</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>试题分析：（1）左图中灯泡L1与滑动变阻器串联，当滑动变阻器的滑片P都从中点向左滑动的过程中，接入电路中的电阻变大，电路中的总电阻变大，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/7ed8f6c7/SYS201712301338386118676207_DA/SYS201712301338386118676207_DA.001.png\" width=\"44\" height=\"41\">可知，电路中的电流变小，因灯泡的亮暗取决于实际功率的大小，所以，由$P=I2R$可知灯泡的实际功率变小，灯泡变暗；（2）右图中灯泡L2与滑动变阻器并联，因并联电路中各支路独立工作、互不影响，所以，滑片移动时，灯泡L2的实际功率不变，亮暗不变；（3）因并联电路中各支路两端的电压相等，串联电路中总电压等于各分电压之和，所以，L1两端的电压始终小于L2两端的电压，因两灯泡的规格相同，即电阻相等，所以，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/7ed8f6c7/SYS201712301338386118676207_DA/SYS201712301338386118676207_DA.002.png\" width=\"53\" height=\"44\">可知，L2的实际功率始终比L1大，则L2始终比L1亮．综上可知，ABD错误、C正确．故选C．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的两个电路中，电源电压恒定且相等，两个灯泡的规格相同．闭合开关S，当滑动变阻器的滑片P都从中点向左滑动的过程中，关于灯泡L1和L2的亮度情况，下列判断正确的是（ ）\n[图]\nA．L1和L2都变亮 B．L1和L2都变暗\nC．L2始终比L1亮 D．L1始终比L2亮",
+  "answerText": "C 【解析】\n试题分析：（1）左图中灯泡L1与滑动变阻器串联，当滑动变阻器的滑片P都从中点向左滑动的过程中，接入电路中的电阻变大，电路中的总电阻变大，由[图]可知，电路中的电流变小，因灯泡的亮暗取决于实际功率的大小，所以，由$P=I2R$可知灯泡的实际功率变小，灯泡变暗；（2）右图中灯泡L2与滑动变阻器并联，因并联电路中各支路独立工作、互不影响，所以，滑片移动时，灯泡L2的实际功率不变，亮暗不变；（3）因并联电路中各支路两端的电压相等，串联电路中总电压等于各分电压之和，所以，L1两端的电压始终小于L2两端的电压，因两灯泡的规格相同，即电阻相等，所以，由[图]可知，L2的实际功率始终比L1大，则L2始终比L1亮．综上可知，ABD错误、C正确．故选C．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/7ed8f6c7/SYS201712301338386118676207_ST/SYS201712301338386118676207_ST.001.png",
+      "local": "images/79/79c98970298f9034f62a2fe437c45b175d0c85c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/7ed8f6c7/SYS201712301338386118676207_DA/SYS201712301338386118676207_DA.001.png",
+      "local": "images/00/001ad6c27e30f9e00f61f6458d360bcca236eeb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/7ed8f6c7/SYS201712301338386118676207_DA/SYS201712301338386118676207_DA.002.png",
+      "local": "images/9b/9b1dc8123ad205c768d589232c700bb83ae727fd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_81dd6ea11d1d8e8d0e51893b1d588a79",
+  "textHash": "0886a6f9524b36852eb2",
+  "crawledAt": "2026-12-12T09:50:12.689Z"
+}

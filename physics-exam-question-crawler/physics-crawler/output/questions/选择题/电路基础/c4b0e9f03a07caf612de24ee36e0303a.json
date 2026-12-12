@@ -1,0 +1,73 @@
+{
+  "id": "c4b0e9f03a07caf612de24ee36e0303a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年山东省威海市荣成32中九年级（上）期末物理试卷（解析版）",
+  "year": "2012",
+  "province": "山东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "把标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡与最大阻值为$100\\,\\mathrm{\\Omega }$的滑动变阻器连接在电源电压恒为$18\\,\\mathrm{V}$的电路中，各电表选择的量程如图所示，要求闭合开关后两电表的示数均不超过所选量程，且灯泡两端电压不允许超过额定值（灯丝电阻不变）．下列说法正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_ST/images0.png\"><br>A．在滑动变阻器滑片向左移动的过程中，电流表示数变大，电压表示数变大<br>B．电路的总功率最大值为$10.8\\,\\mathrm{W}$<br>C．小灯泡的电功率最小值为$0.75\\,\\mathrm{W}$<br>D．滑动变阻器允许调节的范围是$18\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<em>分析：</em>分析实物图可知：灯泡与滑动变阻器是串联关系；电流表测量串联电路的电流（所选量程为0～$0.6\\,\\mathrm{A}$），电压表测量滑动变阻器两端的电压（所选量程为0～$15\\,\\mathrm{V}$）．<br>（1）滑片向左移动时，根据滑动变阻器的变阻原理判定连入电路的电阻的变化；再判定总电阻的变化，根据欧姆定律和串联电路的电压关系判定电流表和电压表示数的变化情况；<br>（2）由灯的铭牌求出灯正常发光时的电流和灯丝电阻，确定电路中的最大电流，根据欧姆定律求出滑动变阻器连入电路的最小电阻，利用$P=UI$求电路的总功率最大值；<br>（3）为保护电压表，滑动变阻器两端的最大电压为$15\\,\\mathrm{V}$，此时滑动变阻器连入的电阻最大，利用串联电路的电压关系求出此时加在灯两端的电压；再利用欧姆定律求出此时电路中的最小电流和滑动变阻器连入的电阻；最后利用$P=UI$求<br>小灯泡的电功率最小值；<br>（4）由（2）（3）得出滑动变阻器允许调节的范围．<br><em>解答：</em>解：（1）如图，滑片向左移动时，根据滑动变阻器连入电路的电阻变小，电路的总电阻变小，根据欧姆定律知道电路中的电流变大（电流表的示数变大）；滑动变阻器连入电路的电阻变小、分压变小（电压表示数的变小），故A错；<br>（2）由“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”可求：<br>灯丝电阻：<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/1.png\">$=12\\,\\mathrm{\\Omega }$，<br>灯正常发光时的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/3.png\">$=0.5\\,\\mathrm{A}$，<br>由题知电路中的最大电流应为$0.5\\,\\mathrm{A}$，<br>即：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/5.png\">$=0.5\\,\\mathrm{A}$，<br>∴滑动变阻器连入电路的最小电阻：<br>$R=24\\,\\mathrm{\\Omega }$，------------------------------------①<br>此时电路中电功率最大：<br>$P_{\\text{大}}=UI=18\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=9\\,\\mathrm{W}$，故B错；<br>（3）为保护电压表，滑动变阻器两端的最大电压为$15\\,\\mathrm{V}$，此时滑动变阻器连入的电阻最大，<br>∵$U=U_{L}$′+$U_{R}$，<br>∴小灯泡两端的最小电压：<br>$U_{L}$′$=U-U_{R}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>此时电路中的电流：<br>I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/7.png\">$=0.25\\,\\mathrm{A}$，<br>∵I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/8.png\">，<br>即：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/9.png\">$=0.25\\,\\mathrm{A}$，<br>∴滑动变阻器连入的最大电阻：<br>R′$=60\\,\\mathrm{\\Omega }$，------------------------------②<br>此时小灯泡的电功率（最小）：<br>$P_{\\text{小}}=U_{L}I$′$=3\\,\\mathrm{V}\\times 0.25\\,\\mathrm{A}=0.75\\,\\mathrm{W}$，故C正确；<br>（4）由①②可知<br>滑动变阻器允许调节的范围为$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$，故D错<br>故选C．<br><em>点评：</em>本题关键：一是根据灯的铭牌求出允许通过的最大电流、确定滑动变阻器连入的最小阻值；二是根据电压表的量程求出滑动变阻器两端的最大电压、确定滑动变阻器连入的最大阻值．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "把标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡与最大阻值为$100\\,\\mathrm{\\Omega }$的滑动变阻器连接在电源电压恒为$18\\,\\mathrm{V}$的电路中，各电表选择的量程如图所示，要求闭合开关后两电表的示数均不超过所选量程，且灯泡两端电压不允许超过额定值（灯丝电阻不变）．下列说法正确的是（ ）\n[图]\nA．在滑动变阻器滑片向左移动的过程中，电流表示数变大，电压表示数变大\nB．电路的总功率最大值为$10.8\\,\\mathrm{W}$\nC．小灯泡的电功率最小值为$0.75\\,\\mathrm{W}$\nD．滑动变阻器允许调节的范围是$18\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：分析实物图可知：灯泡与滑动变阻器是串联关系；电流表测量串联电路的电流（所选量程为0～$0.6\\,\\mathrm{A}$），电压表测量滑动变阻器两端的电压（所选量程为0～$15\\,\\mathrm{V}$）．\n（1）滑片向左移动时，根据滑动变阻器的变阻原理判定连入电路的电阻的变化；再判定总电阻的变化，根据欧姆定律和串联电路的电压关系判定电流表和电压表示数的变化情况；\n（2）由灯的铭牌求出灯正常发光时的电流和灯丝电阻，确定电路中的最大电流，根据欧姆定律求出滑动变阻器连入电路的最小电阻，利用$P=UI$求电路的总功率最大值；\n（3）为保护电压表，滑动变阻器两端的最大电压为$15\\,\\mathrm{V}$，此时滑动变阻器连入的电阻最大，利用串联电路的电压关系求出此时加在灯两端的电压；再利用欧姆定律求出此时电路中的最小电流和滑动变阻器连入的电阻；最后利用$P=UI$求\n小灯泡的电功率最小值；\n（4）由（2）（3）得出滑动变阻器允许调节的范围．\n解答：解：（1）如图，滑片向左移动时，根据滑动变阻器连入电路的电阻变小，电路的总电阻变小，根据欧姆定律知道电路中的电流变大（电流表的示数变大）；滑动变阻器连入电路的电阻变小、分压变小（电压表示数的变小），故A错；\n（2）由“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”可求：\n灯丝电阻：\nR=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，\n灯正常发光时的电流：\nI=[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n由题知电路中的最大电流应为$0.5\\,\\mathrm{A}$，\n即：I=[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n∴滑动变阻器连入电路的最小电阻：\n$R=24\\,\\mathrm{\\Omega }$，------------------------------------①\n此时电路中电功率最大：\n$P_{\\text{大}}=UI=18\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=9\\,\\mathrm{W}$，故B错；\n（3）为保护电压表，滑动变阻器两端的最大电压为$15\\,\\mathrm{V}$，此时滑动变阻器连入的电阻最大，\n∵$U=U_{L}$′+$U_{R}$，\n∴小灯泡两端的最小电压：\n$U_{L}$′$=U-U_{R}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n此时电路中的电流：\nI′$=$[图]$=$[图]$=0.25\\,\\mathrm{A}$，\n∵I′$=$[图]，\n即：[图]$=0.25\\,\\mathrm{A}$，\n∴滑动变阻器连入的最大电阻：\nR′$=60\\,\\mathrm{\\Omega }$，------------------------------②\n此时小灯泡的电功率（最小）：\n$P_{\\text{小}}=U_{L}I$′$=3\\,\\mathrm{V}\\times 0.25\\,\\mathrm{A}=0.75\\,\\mathrm{W}$，故C正确；\n（4）由①②可知\n滑动变阻器允许调节的范围为$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$，故D错\n故选C．\n点评：本题关键：一是根据灯的铭牌求出允许通过的最大电流、确定滑动变阻器连入的最小阻值；二是根据电压表的量程求出滑动变阻器两端的最大电压、确定滑动变阻器连入的最大阻值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_ST/images0.png",
+      "local": "images/a3/a34ebe697d52e9528919ac7cf0989ed93bd41983.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/0.png",
+      "local": "images/64/64bd0753710e5ae8a9b47449462e3f6cda022690.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/1.png",
+      "local": "images/a9/a9afa8afb842d687802364d96a9f7868a7ce62b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/2.png",
+      "local": "images/a7/a73a3a7453ef6ed319978a37bd1cace7290a9676.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/3.png",
+      "local": "images/ee/eeeb8698c08f03544d3c7af140bb368c59a697b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/4.png",
+      "local": "images/ff/fff3589159f579cc6dc23de884c3fe8fc16c4c3a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/5.png",
+      "local": "images/66/66a376d0d790256b1c0d8d40ac26f6f26c2130a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/6.png",
+      "local": "images/b9/b9e458b69bfb9f955d6ebf7ac118e7e528f5f77a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/7.png",
+      "local": "images/e1/e1ba0ce00ee04a5a8296c4f4e7f831a990831ec9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/8.png",
+      "local": "images/11/11f16e237ff14a612c1cc5dfb576cbc3339fe1f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470008_DA/9.png",
+      "local": "images/78/789bb067aac48f80780d49ae4845e905f560ca85.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c4b0e9f03a07caf612de24ee36e0303a",
+  "textHash": "4e8701ba96ff4e4572c8",
+  "crawledAt": "2026-12-12T09:39:09.444Z"
+}

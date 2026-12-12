@@ -1,0 +1,33 @@
+{
+  "id": "6c57f59df4cd5390cd584394f0c2ee6e",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，电源两端电压不变。科技小组的同学把定值电阻R0与滑动变阻器R组成串联电路，开关S闭合后，把滑动变阻器的滑片P从a端移至b端。同学测得通过R0的电流I和其两端电压U的数值，并绘制成如图乙所示的图像。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/8b7c714d/SYS201712301206340627494202_ST/SYS201712301206340627494202_ST.001.png\" width=\"333\" height=\"180\"></p><p>求：（1）定值电阻R0的阻值；（2）滑动变阻器R的最大阻值。</p>",
+  "options": [],
+  "answer": "（1）$5\\,\\mathrm{\\Omega }$ （2）$25\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】</p><p>试题分析：由电路图可知，R0 与R串联，电压表测R0 两端的电压，电流表测电路中的电流．</p><p>（1）当滑片位于b端时，电路为R0 的简单电路，电路中的电流最大，电压表测电源的电压，由图象可知，电源的电压$U=3\\,\\mathrm{V}$，电路中的最大电流$I=0.6\\,\\mathrm{A}$，由$I=U/R$可得，定值电阻R0 的阻值：R0 $=U/I=3\\,\\mathrm{V}/0.6\\,\\mathrm{A}=5\\,\\mathrm{\\Omega }$；</p><p>（2）当滑片位于a端时，变阻器接入电路中的电阻最大，电路中的电流最小，由图象可知，R0 两端的电压U0 $=0.5\\,\\mathrm{V}$，电路中的电流I′$=0.1\\,\\mathrm{A}$，因串联电路中总电压等于各分电压之和，</p><p>所以，R两端的电压：UR $=U-U0$ $=3\\,\\mathrm{V}-0.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$，</p><p>滑动变阻器R的最大阻值：$R=UR/I$′$=2.5\\,\\mathrm{V}0.1\\,\\mathrm{A}/=25\\,\\mathrm{\\Omega }$</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，电源两端电压不变。科技小组的同学把定值电阻R0与滑动变阻器R组成串联电路，开关S闭合后，把滑动变阻器的滑片P从a端移至b端。同学测得通过R0的电流I和其两端电压U的数值，并绘制成如图乙所示的图像。\n[图]\n求：（1）定值电阻R0的阻值；（2）滑动变阻器R的最大阻值。",
+  "answerText": "（1）$5\\,\\mathrm{\\Omega }$ （2）$25\\,\\mathrm{\\Omega }$ 【解析】\n试题分析：由电路图可知，R0 与R串联，电压表测R0 两端的电压，电流表测电路中的电流．\n（1）当滑片位于b端时，电路为R0 的简单电路，电路中的电流最大，电压表测电源的电压，由图象可知，电源的电压$U=3\\,\\mathrm{V}$，电路中的最大电流$I=0.6\\,\\mathrm{A}$，由$I=U/R$可得，定值电阻R0 的阻值：R0 $=U/I=3\\,\\mathrm{V}/0.6\\,\\mathrm{A}=5\\,\\mathrm{\\Omega }$；\n（2）当滑片位于a端时，变阻器接入电路中的电阻最大，电路中的电流最小，由图象可知，R0 两端的电压U0 $=0.5\\,\\mathrm{V}$，电路中的电流I′$=0.1\\,\\mathrm{A}$，因串联电路中总电压等于各分电压之和，\n所以，R两端的电压：UR $=U-U0$ $=3\\,\\mathrm{V}-0.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$，\n滑动变阻器R的最大阻值：$R=UR/I$′$=2.5\\,\\mathrm{V}0.1\\,\\mathrm{A}/=25\\,\\mathrm{\\Omega }$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/8b7c714d/SYS201712301206340627494202_ST/SYS201712301206340627494202_ST.001.png",
+      "local": "images/97/9706cfec55bf91aff45acefbc91ba4658f43aa49.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6c57f59df4cd5390cd584394f0c2ee6e",
+  "textHash": "733ab62dba37df3f96ff",
+  "crawledAt": "2026-12-12T08:49:11.379Z"
+}

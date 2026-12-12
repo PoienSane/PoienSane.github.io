@@ -1,0 +1,33 @@
+{
+  "id": "e307cb6a909f173d17b7374c2996b7f8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201101/8/79d05c7f.png\">如图所示，电源电压恒定，定值电阻的阻值$R=10\\,\\mathrm{\\Omega }$，滑动R′的规格为“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”．闭合开关S，当滑动变阻碍器接入电路的阻值在0～$10\\,\\mathrm{\\Omega }$范围内变化时，电流表的示数在$0.3\\,\\mathrm{A}$～$0.6\\,\\mathrm{A}$的范围内变化，则电源电压为<!--BA--><!--EA-->V．当滑动变阻器接入电路的阻值分别是$10\\,\\mathrm{\\Omega }$和$20\\,\\mathrm{\\Omega }$时，滑动变阻器上所消耗的电功率之比等于<!--BA--><!--EA-->．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）滑动变阻器与定值电阻串联，当滑动变阻器连入电路电阻为0时，只有定值电阻接入电路，总电阻最小，电路电流最大为$0.6\\,\\mathrm{A}$，计算电源电压．<br>（2）当滑动变阻器连入电路的阻值为$10\\,\\mathrm{\\Omega }$时，求电路电流，求滑动变阻器功率$\\mathrm{P_{1}}$．<br>当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，求电路电流，求滑动变阻器功率$\\mathrm{P_{2}}$．<br>求比值．</p><p><em>解答：</em>解：（1）当滑动变阻器接入$0\\,\\mathrm{\\Omega }$时，只有定值电阻接入电路，电路总电阻最小，电源电压不变，电路电流最大为$0.6\\,\\mathrm{A}$，<br>所以电源电压为：$U=IR=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$．<br>（2）当滑动变阻器连入电路的阻值为$10\\,\\mathrm{\\Omega }$时，<br>$R_{\\text{总}}=R+R_{1}=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，<br>所以，$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R总</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=$<table><tbody><tr><td>3</td></tr><tr><td>10</td></tr></tbody></table>A，<br>滑动变阻器功率为：$P_{1}=I_{1}^{2}R_{1}=($<table><tbody><tr><td>3</td></tr><tr><td>10</td></tr></tbody></table>$A)2\\times 10\\,\\mathrm{\\Omega }=0.9\\,\\mathrm{W}$．<br>当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，<br>$R_{\\text{总}}$′$=R+R_{2}=10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，<br>所以，$I_{2}=$<table><tbody><tr><td>U</td></tr><tr><td>R′总</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$30\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>滑动变阻器功率为：$P_{2}=I_{2}^{2}R_{2}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=0.8\\,\\mathrm{W}$．<br>所以$\\mathrm{P_{1}}$：$P_{2}=0.9\\,\\mathrm{W}$：$0.8\\,\\mathrm{W}=9$：8．<br>故答案为：6；9：8．</p><p><em>点评：</em>本题有三个过程：（1）滑动变阻器连入电路阻值为0时，求得电源电压．<br>（2）滑动变阻器电阻为$10\\,\\mathrm{\\Omega }$时，求得电路电流，求得滑动变阻器的功率．<br>（3）滑动变阻器电阻为$20\\,\\mathrm{\\Omega }$时，求得电路电流，求得滑动变阻器的功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压恒定，定值电阻的阻值$R=10\\,\\mathrm{\\Omega }$，滑动R′的规格为“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”．闭合开关S，当滑动变阻碍器接入电路的阻值在0～$10\\,\\mathrm{\\Omega }$范围内变化时，电流表的示数在$0.3\\,\\mathrm{A}$～$0.6\\,\\mathrm{A}$的范围内变化，则电源电压为V．当滑动变阻器接入电路的阻值分别是$10\\,\\mathrm{\\Omega }$和$20\\,\\mathrm{\\Omega }$时，滑动变阻器上所消耗的电功率之比等于．",
+  "answerText": "分析：（1）滑动变阻器与定值电阻串联，当滑动变阻器连入电路电阻为0时，只有定值电阻接入电路，总电阻最小，电路电流最大为$0.6\\,\\mathrm{A}$，计算电源电压．\n（2）当滑动变阻器连入电路的阻值为$10\\,\\mathrm{\\Omega }$时，求电路电流，求滑动变阻器功率$\\mathrm{P_{1}}$．\n当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，求电路电流，求滑动变阻器功率$\\mathrm{P_{2}}$．\n求比值．\n解答：解：（1）当滑动变阻器接入$0\\,\\mathrm{\\Omega }$时，只有定值电阻接入电路，电路总电阻最小，电源电压不变，电路电流最大为$0.6\\,\\mathrm{A}$，\n所以电源电压为：$U=IR=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$．\n（2）当滑动变阻器连入电路的阻值为$10\\,\\mathrm{\\Omega }$时，\n$R_{\\text{总}}=R+R_{1}=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，\n所以，$I_{1}=$U | \nR总 | \n$=$$6\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=$3 | \n10 | \nA，\n滑动变阻器功率为：$P_{1}=I_{1}^{2}R_{1}=($3 | \n10 | \n$A)2\\times 10\\,\\mathrm{\\Omega }=0.9\\,\\mathrm{W}$．\n当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，\n$R_{\\text{总}}$′$=R+R_{2}=10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，\n所以，$I_{2}=$U | \nR′总 | \n$=$$6\\,\\mathrm{V}$ | \n$30\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，\n滑动变阻器功率为：$P_{2}=I_{2}^{2}R_{2}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=0.8\\,\\mathrm{W}$．\n所以$\\mathrm{P_{1}}$：$P_{2}=0.9\\,\\mathrm{W}$：$0.8\\,\\mathrm{W}=9$：8．\n故答案为：6；9：8．\n点评：本题有三个过程：（1）滑动变阻器连入电路阻值为0时，求得电源电压．\n（2）滑动变阻器电阻为$10\\,\\mathrm{\\Omega }$时，求得电路电流，求得滑动变阻器的功率．\n（3）滑动变阻器电阻为$20\\,\\mathrm{\\Omega }$时，求得电路电流，求得滑动变阻器的功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201101/8/79d05c7f.png",
+      "local": "images/a8/a8906bb5fc4b61ddabcfb54508d40594affd7e66.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e307cb6a909f173d17b7374c2996b7f8",
+  "textHash": "b48c87d36ed77270b2a3",
+  "crawledAt": "2026-12-12T09:39:00.132Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "08599c14e7942ee8dbf114d63718d862",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201212/48/9902a2a0.png\">如图所示，电源电压保持$12\\,\\mathrm{V}$不变，小灯泡标有“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”，电流表的量程示0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，当开关S闭合时，为保证电路元件都能安全使用，变阻器接入电路的最小阻值为<!--BA--><!--EA-->$\\Omega$，此时小灯泡的实际功率为<!--BA--><!--EA-->W．",
+  "options": [],
+  "answer": "<em>分析：</em>从图可知，小灯泡和滑动变阻器串联，要想求出变阻器接入电路的最小阻值，首先根据串联电路电流的特点，确定电路中的最大电流，已知总电压和电流，可利用公式R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>计算出总电阻，再利用公式R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>计算出灯泡的电阻，最后根据串联电路中电阻的关系求出变阻器的阻值；已知此时通过小灯泡的电流和电阻，可利用公式$P=I^{2}R$计算电功率．</p><p><em>解答：</em>解：∵电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，并且两元件串联，为保证电路元件都能安全使用，<br>∴电路中的最大电流为$I=0.6\\,\\mathrm{A}$，<br>又∵$U=12\\,\\mathrm{V}$，<br>∴R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$，<br>而$P_{\\text{L额}}=4\\,\\mathrm{W}$，$U_{\\text{L额}}=6\\,\\mathrm{V}$，<br>∴$R_{L}=$<table><tbody><tr><td>UL额2</td></tr><tr><td>PL额</td></tr></tbody></table>$=$<table><tbody><tr><td>($6\\,\\mathrm{V})2$</td></tr><tr><td>$4\\,\\mathrm{W}$</td></tr></tbody></table>$=9\\,\\mathrm{\\Omega }$，<br>$R_{\\text{滑}}=R-R_{L}=20\\,\\mathrm{\\Omega }-9\\,\\mathrm{\\Omega }=11\\,\\mathrm{\\Omega }$；<br>$P_{\\text{L实}}=I^{2}R_{L}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 9\\,\\mathrm{\\Omega }=3.24\\,\\mathrm{W}$．<br>故答案为：11，3.24．</p><p><em>点评：</em>本题考查了利用欧姆定律的变形公式计算电阻，以及串联电路中电流和电阻的特点，利用电功率公式$P=I^{2}R$计算电功率，需要注意的是：$P=I^{2}R$和P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>这两个公式在电功率计算题里要经常用到．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压保持$12\\,\\mathrm{V}$不变，小灯泡标有“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”，电流表的量程示0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，当开关S闭合时，为保证电路元件都能安全使用，变阻器接入电路的最小阻值为$\\Omega$，此时小灯泡的实际功率为W．",
+  "answerText": "分析：从图可知，小灯泡和滑动变阻器串联，要想求出变阻器接入电路的最小阻值，首先根据串联电路电流的特点，确定电路中的最大电流，已知总电压和电流，可利用公式R=U | \nI | \n计算出总电阻，再利用公式R=U2 | \nP | \n计算出灯泡的电阻，最后根据串联电路中电阻的关系求出变阻器的阻值；已知此时通过小灯泡的电流和电阻，可利用公式$P=I^{2}R$计算电功率．\n解答：解：∵电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，并且两元件串联，为保证电路元件都能安全使用，\n∴电路中的最大电流为$I=0.6\\,\\mathrm{A}$，\n又∵$U=12\\,\\mathrm{V}$，\n∴R=U | \nI | \n$=$$12\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$，\n而$P_{\\text{L额}}=4\\,\\mathrm{W}$，$U_{\\text{L额}}=6\\,\\mathrm{V}$，\n∴$R_{L}=$UL额2 | \nPL额 | \n$=$($6\\,\\mathrm{V})2$ | \n$4\\,\\mathrm{W}$ | \n$=9\\,\\mathrm{\\Omega }$，\n$R_{\\text{滑}}=R-R_{L}=20\\,\\mathrm{\\Omega }-9\\,\\mathrm{\\Omega }=11\\,\\mathrm{\\Omega }$；\n$P_{\\text{L实}}=I^{2}R_{L}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 9\\,\\mathrm{\\Omega }=3.24\\,\\mathrm{W}$．\n故答案为：11，3.24．\n点评：本题考查了利用欧姆定律的变形公式计算电阻，以及串联电路中电流和电阻的特点，利用电功率公式$P=I^{2}R$计算电功率，需要注意的是：$P=I^{2}R$和P=U2 | \nR | \n这两个公式在电功率计算题里要经常用到．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201212/48/9902a2a0.png",
+      "local": "images/0b/0bf9cd0b4443beb11f8264db24ef3eb03f026970.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_08599c14e7942ee8dbf114d63718d862",
+  "textHash": "e8f49a308feee091d17a",
+  "crawledAt": "2026-12-12T08:59:19.927Z"
+}

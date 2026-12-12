@@ -1,0 +1,33 @@
+{
+  "id": "1cfbcbb941a447bafda332bde9601607",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/131/a433038f.png\">如图所示电路中，电源电压$6\\,\\mathrm{V}$保持不变．只闭合开关$\\mathrm{S_{1}}$，电流表示数为$0.2\\,\\mathrm{A}$；再闭合开关$\\mathrm{S_{2}}$，电流表示数为$0.6\\,\\mathrm{A}$．则开关$\\mathrm{S_{2}}$闭合前后$\\mathrm{R_{1}}$消耗的电功率相差（ ）</p><p>A．3.2WB．1.0WC．1.2WD．$2.2\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流；再闭合开关$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值；知道开关$\\mathrm{S_{2}}$闭合前后通过$\\mathrm{R_{1}}$的电流，根据$P=I^{2}R$表示出$\\mathrm{R_{1}}$消耗的电功率，进一步求出两者的差值．</p><p><em>解答：</em>解：由电路图可知，只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流；<br>再闭合开关$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，<br>根据欧姆定律可得，$\\mathrm{R_{1}}$的阻值：<br>$R_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$，<br>∵$P=I^{2}R$，<br>∴开关$\\mathrm{S_{2}}$闭合前后$\\mathrm{R_{1}}$消耗的电功率相差：<br>$\\Delta P=P_{2}-P_{1}=I_{2}^{2}R_{1}-I_{1}^{2}R_{1}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }-$（$0.2\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=3.2\\,\\mathrm{W}$．<br>故选A．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的应用，是一道较为简单的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，电源电压$6\\,\\mathrm{V}$保持不变．只闭合开关$\\mathrm{S_{1}}$，电流表示数为$0.2\\,\\mathrm{A}$；再闭合开关$\\mathrm{S_{2}}$，电流表示数为$0.6\\,\\mathrm{A}$．则开关$\\mathrm{S_{2}}$闭合前后$\\mathrm{R_{1}}$消耗的电功率相差（ ）\nA．3.2WB．1.0WC．1.2WD．$2.2\\,\\mathrm{W}$",
+  "answerText": "分析：由电路图可知，只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流；再闭合开关$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值；知道开关$\\mathrm{S_{2}}$闭合前后通过$\\mathrm{R_{1}}$的电流，根据$P=I^{2}R$表示出$\\mathrm{R_{1}}$消耗的电功率，进一步求出两者的差值．\n解答：解：由电路图可知，只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流；\n再闭合开关$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，\n根据欧姆定律可得，$\\mathrm{R_{1}}$的阻值：\n$R_{1}=$U | \nI2 | \n$=$$6\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$，\n∵$P=I^{2}R$，\n∴开关$\\mathrm{S_{2}}$闭合前后$\\mathrm{R_{1}}$消耗的电功率相差：\n$\\Delta P=P_{2}-P_{1}=I_{2}^{2}R_{1}-I_{1}^{2}R_{1}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }-$（$0.2\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=3.2\\,\\mathrm{W}$．\n故选A．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的应用，是一道较为简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/131/a433038f.png",
+      "local": "images/3d/3d6bcf867f4605c149abfa21402a418407a380f2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1cfbcbb941a447bafda332bde9601607",
+  "textHash": "7ac3d2c37b67adedbbef",
+  "crawledAt": "2026-12-12T09:15:37.871Z"
+}

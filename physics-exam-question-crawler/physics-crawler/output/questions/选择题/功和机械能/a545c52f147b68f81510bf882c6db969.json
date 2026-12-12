@@ -1,0 +1,53 @@
+{
+  "id": "a545c52f147b68f81510bf882c6db969",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>把标有“12 V 6 W”的灯泡L1和“6 V 6 W”的灯泡L2并联后接在电源的两端，其中一只灯泡正常发光，另一只灯泡没有达到额定功率，则下列选项不正确的是</p></strong><p>A. 该电源的电压为6 V B. 灯泡L1没有达到额定功率</p><p>C. 两灯泡的总功率为12 W D. 两灯泡的总功率为7.5 W</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>根据铭牌中的信息可知，两灯泡的额定电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.001.png\" width=\"148\" height=\"38\" class=\"math-img\">,<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.002.png\" width=\"131\" height=\"38\" class=\"math-img\">;</p><p>两灯泡的电阻为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.003.png\" width=\"152\" height=\"38\" class=\"math-img\">;<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.004.png\" width=\"133\" height=\"38\" class=\"math-img\">;</p><p>若两灯泡并联后其中一只灯泡正常发光，另一只灯泡没有达到额定功率，则电源电压一定为$6\\,\\mathrm{V}$，此时L1未达到额定功率，L2能正常发光，故AB选项正确</p><p>灯泡L2的功率为额定功率$6\\,\\mathrm{W}$，此时过灯泡L1的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.005.png\" width=\"127\" height=\"33\" class=\"math-img\">，</p><p>则灯泡L2两端的实际电功率为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.006.png\" width=\"211\" height=\"33\"></p><p>所以两灯泡的总功率为：$P_{\\text{总}}=P1+P_{\\text{实}}=6\\,\\mathrm{W}+1.5\\,\\mathrm{W}=7.5\\,\\mathrm{W}$</p><p>故C选项错误符合题意，D选项正确。</p>",
+  "answerIsImage": false,
+  "stemText": "把标有“12 V 6 W”的灯泡L1和“6 V 6 W”的灯泡L2并联后接在电源的两端，其中一只灯泡正常发光，另一只灯泡没有达到额定功率，则下列选项不正确的是\nA. 该电源的电压为6 V B. 灯泡L1没有达到额定功率\nC. 两灯泡的总功率为12 W D. 两灯泡的总功率为7.5 W",
+  "answerText": "C 【解析】\n根据铭牌中的信息可知，两灯泡的额定电流：[图],[图];\n两灯泡的电阻为[图];[图];\n若两灯泡并联后其中一只灯泡正常发光，另一只灯泡没有达到额定功率，则电源电压一定为$6\\,\\mathrm{V}$，此时L1未达到额定功率，L2能正常发光，故AB选项正确\n灯泡L2的功率为额定功率$6\\,\\mathrm{W}$，此时过灯泡L1的电流：[图]，\n则灯泡L2两端的实际电功率为：[图]\n所以两灯泡的总功率为：$P_{\\text{总}}=P1+P_{\\text{实}}=6\\,\\mathrm{W}+1.5\\,\\mathrm{W}=7.5\\,\\mathrm{W}$\n故C选项错误符合题意，D选项正确。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.001.png",
+      "local": "images/1a/1a23783caf37f7f405c64926d57a2732aa6b34b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.002.png",
+      "local": "images/2c/2cb9057bd4f085d0f84277437d9b0608e3f5ce85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.003.png",
+      "local": "images/45/45db66a62a112f17138d3013ab304a72cf67f8dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.004.png",
+      "local": "images/79/798fdbac3299a5744c68064981f863b6f00bf3b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.005.png",
+      "local": "images/36/36e4f750a8d4f7ba9aae6a75698621f6261d3ed0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839082801276144_DA/SYS201905270839082801276144_DA.006.png",
+      "local": "images/7b/7b225c4cd7968972048d9448375d371b07b9721b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a545c52f147b68f81510bf882c6db969",
+  "textHash": "e6d7cb903bfa1369ffa8",
+  "crawledAt": "2026-12-12T09:23:35.578Z"
+}

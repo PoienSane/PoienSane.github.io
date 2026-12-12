@@ -1,0 +1,37 @@
+{
+  "id": "1fbbae91622401a5d8ecd32761905213",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，一轻质杠杆OA可绕O点无摩擦转动，A端用绳子系在竖直墙壁的B点，在杠杆的C点悬挂一质量为$4\\,\\mathrm{kg}$的物体，杠杆处于水平静止状态，已知OA长为$50\\,\\mathrm{cm}$，OC长为$30\\,\\mathrm{cm}$，∠$OAB=30^\\circ$．（g取$10\\,\\mathrm{N/kg}$）<br>（1）拉力F的大小是多少？<br>（2）当物体由C点向O点移动时，动力F的大小怎么变化？<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252034301015633.png\"></p>",
+  "options": [],
+  "answer": "（1）过支点O作垂直绳子对杠杆的拉力F作用线的垂线段（即力臂L）．",
+  "analysis": "如图所示：<br><br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/2013092520343010120620.png\"><br><br>在Rt△OAD中，∠$ODA=90^\\circ$，∠$DAO=30^\\circ$，<br>∴$OD=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$OA=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$\\times 50\\,\\mathrm{cm}=25\\,\\mathrm{cm}$<br>根据杠杆平衡条件得：$F\\times OD=G\\times OC$<br>即$F\\times 25\\,\\mathrm{cm}=20\\,\\mathrm{N}\\times 30\\,\\mathrm{cm}$<br>解得：$F=24\\,\\mathrm{N}$．<br>（2）当物体由C点向O点移动时，OC逐渐减小，G和OD均不变，根据杠杆平衡条件得：$F\\times OD=G\\times OC$可得，F=<table><tbody><tr><td>$G\\times OC$</td></tr><tr><td>OD</td></tr></tbody></table>，因为OC减小，故F随之变小．<br>答：（1）拉力F的大小是$24\\,\\mathrm{N}$；<br>（2）当物体由C点向O点移动时，动力F变小．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，一轻质杠杆OA可绕O点无摩擦转动，A端用绳子系在竖直墙壁的B点，在杠杆的C点悬挂一质量为$4\\,\\mathrm{kg}$的物体，杠杆处于水平静止状态，已知OA长为$50\\,\\mathrm{cm}$，OC长为$30\\,\\mathrm{cm}$，∠$OAB=30^\\circ$．（g取$10\\,\\mathrm{N/kg}$）\n（1）拉力F的大小是多少？\n（2）当物体由C点向O点移动时，动力F的大小怎么变化？[图]",
+  "answerText": "（1）过支点O作垂直绳子对杠杆的拉力F作用线的垂线段（即力臂L）． 如图所示：\n[图]\n在Rt△OAD中，∠$ODA=90^\\circ$，∠$DAO=30^\\circ$，\n∴$OD=$1 | \n2 | \n$OA=$1 | \n2 | \n$\\times 50\\,\\mathrm{cm}=25\\,\\mathrm{cm}$\n根据杠杆平衡条件得：$F\\times OD=G\\times OC$\n即$F\\times 25\\,\\mathrm{cm}=20\\,\\mathrm{N}\\times 30\\,\\mathrm{cm}$\n解得：$F=24\\,\\mathrm{N}$．\n（2）当物体由C点向O点移动时，OC逐渐减小，G和OD均不变，根据杠杆平衡条件得：$F\\times OD=G\\times OC$可得，F=$G\\times OC$ | \nOD | \n，因为OC减小，故F随之变小．\n答：（1）拉力F的大小是$24\\,\\mathrm{N}$；\n（2）当物体由C点向O点移动时，动力F变小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252034301015633.png",
+      "local": "images/68/68f40ab17caed937abfaea3a47af275823aa8715.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/2013092520343010120620.png",
+      "local": "images/cf/cfb61c15f302cfcf491d95055a40e30c4bdbf668.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1fbbae91622401a5d8ecd32761905213",
+  "textHash": "34ee3a75f08dd69baaa7",
+  "crawledAt": "2026-12-12T09:50:22.326Z"
+}

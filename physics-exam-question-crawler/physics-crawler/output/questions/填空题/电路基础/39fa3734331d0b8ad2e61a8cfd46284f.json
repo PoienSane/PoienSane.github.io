@@ -1,0 +1,65 @@
+{
+  "id": "39fa3734331d0b8ad2e61a8cfd46284f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年山西省太原市八年级（下）第四次测评物理试卷（解析版）",
+  "year": "2010",
+  "province": "山西",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图，电源电压保持$12\\,\\mathrm{V}$不变，小灯炮标有“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”，电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，当开关S闭合时，为了保证电路元件都能安全使用，滑动变阻器接入电路的最小阻值是<u> </u>$\\Omega$，此时小灯泡的实际功率是<u> </u>W．（不考虑温度对灯丝电阻的影响）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>从图可知，小灯泡和滑动变阻器串联，要想求出变阻器接入电路的最小阻值，首先根据串联电路电流的特点结合灯泡的额定电流和电流表的量程确定电路中的最大电流；再根据欧姆定律求出电路的总电阻，利用R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/0.png\">求出灯泡的电阻，利用串联电路的电阻特点求出滑动变阻器接入电路的最小阻值；利用公式$P=I^{2}R$求出此时小灯泡的实际功率．<br><em>解答：</em>解：灯泡的额定电流$I_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/3.png\">$A\\approx 0.67\\,\\mathrm{A}$，电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，<br>∵根据串联电路各处的电流相等，且为保证电路元件都能安全使用，<br>∴电路中的最大电流为$I=0.6\\,\\mathrm{A}$，<br>此时电路中的总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/5.png\">$=20\\,\\mathrm{\\Omega }$，<br>灯泡的电阻$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/7.png\">$=9\\,\\mathrm{\\Omega }$，<br>滑动变阻器接入电路的最小阻值$R_{min}=R_{\\text{总}}-R_{L}=20\\,\\mathrm{\\Omega }-9\\,\\mathrm{\\Omega }=11\\,\\mathrm{\\Omega }$；<br>此时小灯泡的实际功率$P_{\\text{L实}}=I^{2}R_{L}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 9\\,\\mathrm{\\Omega }=3.24\\,\\mathrm{W}$．<br>故答案为：11；3.24．<br><em>点评：</em>本题考查电阻、电流和电功率的计算，关键是公式及其变形的灵活运用，难点是判断电路允许通过的最大电流，还要知道串联电路电阻的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，电源电压保持$12\\,\\mathrm{V}$不变，小灯炮标有“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”，电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，当开关S闭合时，为了保证电路元件都能安全使用，滑动变阻器接入电路的最小阻值是 $\\Omega$，此时小灯泡的实际功率是 W．（不考虑温度对灯丝电阻的影响）\n[图]",
+  "answerText": "分析：从图可知，小灯泡和滑动变阻器串联，要想求出变阻器接入电路的最小阻值，首先根据串联电路电流的特点结合灯泡的额定电流和电流表的量程确定电路中的最大电流；再根据欧姆定律求出电路的总电阻，利用R=[图]求出灯泡的电阻，利用串联电路的电阻特点求出滑动变阻器接入电路的最小阻值；利用公式$P=I^{2}R$求出此时小灯泡的实际功率．\n解答：解：灯泡的额定电流$I_{\\text{额}}=$[图]$=$[图]$=$[图]$A\\approx 0.67\\,\\mathrm{A}$，电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，\n∵根据串联电路各处的电流相等，且为保证电路元件都能安全使用，\n∴电路中的最大电流为$I=0.6\\,\\mathrm{A}$，\n此时电路中的总电阻$R_{\\text{总}}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$，\n灯泡的电阻$R_{L}=$[图]$=$[图]$=9\\,\\mathrm{\\Omega }$，\n滑动变阻器接入电路的最小阻值$R_{min}=R_{\\text{总}}-R_{L}=20\\,\\mathrm{\\Omega }-9\\,\\mathrm{\\Omega }=11\\,\\mathrm{\\Omega }$；\n此时小灯泡的实际功率$P_{\\text{L实}}=I^{2}R_{L}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 9\\,\\mathrm{\\Omega }=3.24\\,\\mathrm{W}$．\n故答案为：11；3.24．\n点评：本题考查电阻、电流和电功率的计算，关键是公式及其变形的灵活运用，难点是判断电路允许通过的最大电流，还要知道串联电路电阻的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_ST/images0.png",
+      "local": "images/cf/cf8209471277636b316b3949597518c4ccd4b892.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/0.png",
+      "local": "images/3c/3cb05ef67ec9a22018bb959f55975e51c2036830.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/1.png",
+      "local": "images/59/597054d83a167895b8ff08416f4a906d32e6c236.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/2.png",
+      "local": "images/59/59958ca00f02a75d55be2ec16eb7eec61e37c2b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/3.png",
+      "local": "images/45/456c31a98b98c6a1a1c9ce81d6dc25881583748c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/4.png",
+      "local": "images/e3/e329a6fc38f0e5d81d074f4531a8c8ee2f963cf3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/5.png",
+      "local": "images/f9/f94f5a4de5a098335373de9fbf3b6ce027029f36.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/6.png",
+      "local": "images/da/dadd430a7f44ba7010d1803ee5831f015a953873.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160422717073693/SYS201310281604227170736016_DA/7.png",
+      "local": "images/06/06047ed8f693bac54949ae2df615917b1a957ead.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_39fa3734331d0b8ad2e61a8cfd46284f",
+  "textHash": "4b575cc0c5f92b582187",
+  "crawledAt": "2026-12-12T09:11:25.050Z"
+}

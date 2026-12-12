@@ -1,0 +1,41 @@
+{
+  "id": "d939c76d0ef879ef949060429b9b3321",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年甘肃省平凉市庄浪县阳川中学八年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "甘肃",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "把两个阻值分别为10欧姆和20欧姆的定值电阻串联后接到电压为$60\\,\\mathrm{V}$的电路中，求通过的电流为多少？",
+  "options": [],
+  "answer": "<em>分析：</em>从题可知，两定值电阻串联，知道两定值电阻的阻值，利用串联电路电阻的特点可以计算出此时电路中的总电阻，又知道电源电压，可利用公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416348359160/SYS201310281604163483591024_DA/0.png\">计算出电路中的电流．<br><em>解答：</em>解：<br>∵两定值电阻串联，而$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，<br>∴电路中的总电阻为：$R=R_{1}+R_{2}=10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，<br>又∵$U=60\\,\\mathrm{V}$，<br>∴电路中的电流为：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416348359160/SYS201310281604163483591024_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416348359160/SYS201310281604163483591024_DA/2.png\">$=2\\,\\mathrm{A}$．<br>答：通过的电流为$2\\,\\mathrm{A}$．<br><em>点评：</em>本题主要考查学生对：串联电路中电流的特点，以及欧姆定律的了解和掌握，是一道基础题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "把两个阻值分别为10欧姆和20欧姆的定值电阻串联后接到电压为$60\\,\\mathrm{V}$的电路中，求通过的电流为多少？",
+  "answerText": "分析：从题可知，两定值电阻串联，知道两定值电阻的阻值，利用串联电路电阻的特点可以计算出此时电路中的总电阻，又知道电源电压，可利用公式I=[图]计算出电路中的电流．\n解答：解：\n∵两定值电阻串联，而$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，\n∴电路中的总电阻为：$R=R_{1}+R_{2}=10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，\n又∵$U=60\\,\\mathrm{V}$，\n∴电路中的电流为：I=[图]$=$[图]$=2\\,\\mathrm{A}$．\n答：通过的电流为$2\\,\\mathrm{A}$．\n点评：本题主要考查学生对：串联电路中电流的特点，以及欧姆定律的了解和掌握，是一道基础题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416348359160/SYS201310281604163483591024_DA/0.png",
+      "local": "images/a3/a328f7b001e5efd98199859380ac0293031023e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416348359160/SYS201310281604163483591024_DA/1.png",
+      "local": "images/a1/a145a1bd2d2f46d294d8c7589a2a3c5eac13f358.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416348359160/SYS201310281604163483591024_DA/2.png",
+      "local": "images/92/92a6e643bb08c0222612712d4298063aa36d2334.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d939c76d0ef879ef949060429b9b3321",
+  "textHash": "70b4c4d8113a99c2a51e",
+  "crawledAt": "2026-12-11T13:48:27.433Z"
+}

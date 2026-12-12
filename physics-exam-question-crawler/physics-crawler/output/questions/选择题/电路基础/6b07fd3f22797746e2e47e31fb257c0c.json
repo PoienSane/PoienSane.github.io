@@ -1,0 +1,41 @@
+{
+  "id": "6b07fd3f22797746e2e47e31fb257c0c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/232/ad398479.png\">如图所示电路，电源电压不变，灯泡为“$6\\,\\mathrm{V}$ $9\\,\\mathrm{W}$“，灯丝电阻不随温度变化．滑动变阻器的滑片放在中点．当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都闭合时，灯L正常发光，$\\mathrm{R_{1}}$消耗的功率为$18\\,\\mathrm{W}$，当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，灯L的功率为其额定功率的九分之一，则下列说法正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td>当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都闭合时，三个用电器并联</td></tr><tr><td></td><td>B．</td><td>$\\mathrm{R_{1}}$的阻值为$2\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>C．</td><td>滑动变阻器的最大阻值为$6\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>D．</td><td>当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，若滑片向右移动，电路总功率会变大</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和灯泡并联，灯L正常发光，根据灯泡的额定电压可知电源的电压；根据P=$\\frac{{U}^{2}}{R}$求出$\\mathrm{R_{1}}$和$R_{L}$；<br>当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和灯泡串联，利用此时灯泡功率是额定功率的$\\frac{1}{9}$先求出电路中电流，利用欧姆定律求出总阻值，根据电阻的串联特点即可求出$\\mathrm{R_{2}}$；<br>若滑片向右移动，滑动变阻器连入电路的阻值变大，根据P=$\\frac{{U}^{2}}{R}$可知电路总功率的变化．</p><p><b>解答</b> <img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/243/0a9f43c4.png\">解：当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，等效电路图如图：<br>电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和灯泡L并联，故A正确；<br>由于灯L正常发光，则电源电压为$U=U_{\\text{L额}}=6\\,\\mathrm{V}$；<br>根据P=$\\frac{{U}^{2}}{R}$可知：<br>$R_{1}=\\frac{{U}^{2}}{{P}_{1}}=\\frac{（{6V）}^{2}}{18W}=2\\,\\mathrm{\\Omega }$；故B正确；<br>$R_{L}=\\frac{{U}^{2}}{{P}_{\\text{额}}}=\\frac{（6V）^{2}}{9W}=4\\,\\mathrm{\\Omega }$；<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/243/d01080a5.png\">当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，等效电路图如图：<br>由于此时灯泡的功率$P_{L}=\\frac{1}{9}P_{\\text{额}}=\\frac{1}{9}\\times 9\\,\\mathrm{W}=1\\,\\mathrm{W}$，<br>则由$P=I^{2}R$得：此时电路中的电流为I=$\\sqrt{\\frac{{P}_{L}}{{R}_{L}}}=\\sqrt{\\frac{1W}{4Ω}}=0.5\\,\\mathrm{A}$，<br>由欧姆定律可知：$R_{\\text{总}}=\\frac{U}{I}=\\frac{6V}{0.5A}=12$，<br>根据串联电路的总阻值等于各电阻之和可知：<br>$R_{2}=R_{\\text{总}}-R_{L}-R_{1}=12\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$；<br>滑动变阻器的滑片放在中点．所以滑动变阻器的最大阻值为$R=2R_{2}=2\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，故C错误；<br>若滑片向右移动，滑动变阻器连入电路的阻值变小，串联电路的总阻值变小，根据P=$\\frac{{U}^{2}}{R}$可知电路总功率的变大，故D正确．<br>故选ABD．</p><p><b>点评</b> 本题考查电功率和欧姆定律的应用，关键是认清电路的串并联，利用串并联的特点即可解答．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示电路，电源电压不变，灯泡为“$6\\,\\mathrm{V}$ $9\\,\\mathrm{W}$“，灯丝电阻不随温度变化．滑动变阻器的滑片放在中点．当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都闭合时，灯L正常发光，$\\mathrm{R_{1}}$消耗的功率为$18\\,\\mathrm{W}$，当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，灯L的功率为其额定功率的九分之一，则下列说法正确的是（ ） | A． | 当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都闭合时，三个用电器并联 | \n | B． | $\\mathrm{R_{1}}$的阻值为$2\\,\\mathrm{\\Omega }$ | \n | C． | 滑动变阻器的最大阻值为$6\\,\\mathrm{\\Omega }$ | \n | D． | 当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$都断开时，若滑片向右移动，电路总功率会变大 |",
+  "answerText": "分析 当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和灯泡并联，灯L正常发光，根据灯泡的额定电压可知电源的电压；根据P=$\\frac{{U}^{2}}{R}$求出$\\mathrm{R_{1}}$和$R_{L}$；\n当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和灯泡串联，利用此时灯泡功率是额定功率的$\\frac{1}{9}$先求出电路中电流，利用欧姆定律求出总阻值，根据电阻的串联特点即可求出$\\mathrm{R_{2}}$；\n若滑片向右移动，滑动变阻器连入电路的阻值变大，根据P=$\\frac{{U}^{2}}{R}$可知电路总功率的变化．\n解答 [图]解：当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，等效电路图如图：\n电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和灯泡L并联，故A正确；\n由于灯L正常发光，则电源电压为$U=U_{\\text{L额}}=6\\,\\mathrm{V}$；\n根据P=$\\frac{{U}^{2}}{R}$可知：\n$R_{1}=\\frac{{U}^{2}}{{P}_{1}}=\\frac{（{6V）}^{2}}{18W}=2\\,\\mathrm{\\Omega }$；故B正确；\n$R_{L}=\\frac{{U}^{2}}{{P}_{\\text{额}}}=\\frac{（6V）^{2}}{9W}=4\\,\\mathrm{\\Omega }$；\n[图]当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，等效电路图如图：\n由于此时灯泡的功率$P_{L}=\\frac{1}{9}P_{\\text{额}}=\\frac{1}{9}\\times 9\\,\\mathrm{W}=1\\,\\mathrm{W}$，\n则由$P=I^{2}R$得：此时电路中的电流为I=$\\sqrt{\\frac{{P}_{L}}{{R}_{L}}}=\\sqrt{\\frac{1W}{4Ω}}=0.5\\,\\mathrm{A}$，\n由欧姆定律可知：$R_{\\text{总}}=\\frac{U}{I}=\\frac{6V}{0.5A}=12$，\n根据串联电路的总阻值等于各电阻之和可知：\n$R_{2}=R_{\\text{总}}-R_{L}-R_{1}=12\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$；\n滑动变阻器的滑片放在中点．所以滑动变阻器的最大阻值为$R=2R_{2}=2\\times 6\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，故C错误；\n若滑片向右移动，滑动变阻器连入电路的阻值变小，串联电路的总阻值变小，根据P=$\\frac{{U}^{2}}{R}$可知电路总功率的变大，故D正确．\n故选ABD．\n点评 本题考查电功率和欧姆定律的应用，关键是认清电路的串并联，利用串并联的特点即可解答．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/232/ad398479.png",
+      "local": "images/e1/e181f44b992b17f8cbbaabbd82aa012727036279.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/243/0a9f43c4.png",
+      "local": "images/f7/f73073ffb4bcf7274a7e0372f4c1d7d90d2a5879.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/243/d01080a5.png",
+      "local": "images/08/086762eb11a021b5ba321bbb32bd0385015956fd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 65,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6b07fd3f22797746e2e47e31fb257c0c",
+  "textHash": "0dfb0ebe4dfc420aeba9",
+  "crawledAt": "2026-12-12T09:14:50.190Z"
+}

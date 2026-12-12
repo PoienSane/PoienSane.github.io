@@ -1,0 +1,33 @@
+{
+  "id": "1ab6e45350941c0f8ba02c1aeef57d4d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201511/166/506e16c1.png\">如图所示，电路中电源电压和灯泡L的电阻保持不变，已知定值电阻$R_{1}=18\\,\\mathrm{\\Omega }$．求：<br>（1）若只闭合开关$\\mathrm{S_{2}}$时，电流表的示数为$0.5\\,\\mathrm{A}$，电压表的示数为$3\\,\\mathrm{V}$，则$\\mathrm{R_{1}}$两端的电压是多少？电源电压是多少？<br>（2）若开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，$\\mathrm{S_{3}}$都闭合时，电流表的示数为$3\\,\\mathrm{A}$，此时灯泡L正常发光，则小灯炮的电阻是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，根据串联电路特点和欧姆定律计算$\\mathrm{R_{1}}$两端的电压，进而计算出电源电压；<br>（2）三个开关都闭合时，$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$与灯泡L并联，电流表测干路电流，根据并联电路的特点和欧姆定律计算灯泡电阻．</p><p><b>解答</b> 解：<br>（1）当只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，<br>电流表的示数为$I=0.5\\,\\mathrm{A}$，电压表的示数为$U_{2}=3\\,\\mathrm{V}$，<br>由I=$\\frac{U}{R}$可得$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=IR_{1}=0.5\\,\\mathrm{A}\\times 18\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$，<br>电源的电压：$U=U_{1}+U_{2}=9\\,\\mathrm{V}+3\\,\\mathrm{V}=12\\,\\mathrm{V}$；<br>$\\mathrm{R_{2}}$的阻值：$R_{2}=\\frac{{U}_{2}}{I}=\\frac{3V}{0.5A}=6\\,\\mathrm{\\Omega }$；<br>（2）当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，$\\mathrm{S_{3}}$都闭合时，$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$与灯泡L并联，电流表测干路电流，即干路电流I′$=3\\,\\mathrm{A}$，<br>通过$\\mathrm{R_{2}}$的电流：$I_{2}=\\frac{U}{{R}_{2}}=\\frac{12V}{6Ω}=2\\,\\mathrm{A}$，<br>通过灯泡的电流：$I_{L}=I$′-$I_{2}=3\\,\\mathrm{A}-2\\,\\mathrm{A}=1\\,\\mathrm{A}$，<br>由于灯泡正常发光，那么灯泡的电阻：<br>$R_{L}=\\frac{U}{{I}_{L}}=\\frac{12V}{1A}=12\\,\\mathrm{\\Omega }$．<br>答：（1）只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$两端的电压是$9\\,\\mathrm{V}$，电源电压是$12\\,\\mathrm{V}$；<br>（2）若开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，$\\mathrm{S_{3}}$都闭合时，小灯炮的电阻是$12\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查串联、并联电路的特点和欧姆定律的应用，关键是正确分析开关在不同状态下电路的连接方式和电表所测物理量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．[图]如图所示，电路中电源电压和灯泡L的电阻保持不变，已知定值电阻$R_{1}=18\\,\\mathrm{\\Omega }$．求：\n（1）若只闭合开关$\\mathrm{S_{2}}$时，电流表的示数为$0.5\\,\\mathrm{A}$，电压表的示数为$3\\,\\mathrm{V}$，则$\\mathrm{R_{1}}$两端的电压是多少？电源电压是多少？\n（2）若开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，$\\mathrm{S_{3}}$都闭合时，电流表的示数为$3\\,\\mathrm{A}$，此时灯泡L正常发光，则小灯炮的电阻是多少？",
+  "answerText": "分析 （1）只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，根据串联电路特点和欧姆定律计算$\\mathrm{R_{1}}$两端的电压，进而计算出电源电压；\n（2）三个开关都闭合时，$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$与灯泡L并联，电流表测干路电流，根据并联电路的特点和欧姆定律计算灯泡电阻．\n解答 解：\n（1）当只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流，\n电流表的示数为$I=0.5\\,\\mathrm{A}$，电压表的示数为$U_{2}=3\\,\\mathrm{V}$，\n由I=$\\frac{U}{R}$可得$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=IR_{1}=0.5\\,\\mathrm{A}\\times 18\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$，\n电源的电压：$U=U_{1}+U_{2}=9\\,\\mathrm{V}+3\\,\\mathrm{V}=12\\,\\mathrm{V}$；\n$\\mathrm{R_{2}}$的阻值：$R_{2}=\\frac{{U}_{2}}{I}=\\frac{3V}{0.5A}=6\\,\\mathrm{\\Omega }$；\n（2）当开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，$\\mathrm{S_{3}}$都闭合时，$\\mathrm{R_{1}}$被短路，$\\mathrm{R_{2}}$与灯泡L并联，电流表测干路电流，即干路电流I′$=3\\,\\mathrm{A}$，\n通过$\\mathrm{R_{2}}$的电流：$I_{2}=\\frac{U}{{R}_{2}}=\\frac{12V}{6Ω}=2\\,\\mathrm{A}$，\n通过灯泡的电流：$I_{L}=I$′-$I_{2}=3\\,\\mathrm{A}-2\\,\\mathrm{A}=1\\,\\mathrm{A}$，\n由于灯泡正常发光，那么灯泡的电阻：\n$R_{L}=\\frac{U}{{I}_{L}}=\\frac{12V}{1A}=12\\,\\mathrm{\\Omega }$．\n答：（1）只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$两端的电压是$9\\,\\mathrm{V}$，电源电压是$12\\,\\mathrm{V}$；\n（2）若开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，$\\mathrm{S_{3}}$都闭合时，小灯炮的电阻是$12\\,\\mathrm{\\Omega }$．\n点评 本题考查串联、并联电路的特点和欧姆定律的应用，关键是正确分析开关在不同状态下电路的连接方式和电表所测物理量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201511/166/506e16c1.png",
+      "local": "images/a1/a15f76f9f71b5c4a69371f69eb9b21cc3e715fea.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 59,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1ab6e45350941c0f8ba02c1aeef57d4d",
+  "textHash": "0fd220893f55e74f6fd6",
+  "crawledAt": "2026-12-12T09:00:21.066Z"
+}

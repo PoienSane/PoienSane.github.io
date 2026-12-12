@@ -1,0 +1,53 @@
+{
+  "id": "b2a8b5f8eb01deef388c66399074d70e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年河北省中考物理试卷（课标卷）（解析版）",
+  "year": "2005",
+  "province": "河北",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某电热水器的额定电压为$220\\,\\mathrm{V}$，额定功率为$1000\\,\\mathrm{W}$．其中已装满40 L、温度为$20^\\circ\\mathrm{C}$的水．求：<br>（1）热水器正常工作时的电流和电阻；（计算结果保留一位小数）<br>（2）当热水器中的水加热到$55^\\circ\\mathrm{C}$时，水吸收的热量及热水器正常工作需要的时间．[$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，$lL=1\\,\\mathrm{dm^{3}}$，不计热损失]．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知额定电压和额定功率，根据<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/0.png\">可求电流，根据<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/1.png\">可求电阻．<br>（2）根据$Q_{\\text{吸}}=cm$（$t-t_{}$）可求水吸收的热量，水吸收的热量就等于消耗的电能，根据<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/2.png\">可求通电时间．<br><em>解答：</em>解：（1）因为$P=UI$<br>所以热水器正常工作时的电流<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/3.png\">，<br>电阻<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/4.png\">．<br>答：热水器正常工作时的电流和电阻分别为$4.5\\,\\mathrm{A}$和$48.4\\,\\mathrm{\\Omega }$．<br>（2）水吸收热量$Q_{\\text{吸}}=cm$（$t-t_{}$）$=c\\rho V$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J/kg}\\cdot ^\\circ\\mathrm{C}\\times 1000\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times$（$55^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=5.88\\times 10^{6}\\,\\mathrm{J}$．<br>水吸收的热量就等于消耗的电能．$Q_{\\text{吸}}=W$<br>所以热水器需工作时间<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/5.png\">．<br>答：水吸收的热量$5.88\\times 10^{6}\\,\\mathrm{J}$，热水器正常工作需要$5880\\,\\mathrm{s}$．<br><em>点评：</em>本题考查电流的计算，电阻的计算以及水吸热的计算和通电时间的计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某电热水器的额定电压为$220\\,\\mathrm{V}$，额定功率为$1000\\,\\mathrm{W}$．其中已装满40 L、温度为$20^\\circ\\mathrm{C}$的水．求：\n（1）热水器正常工作时的电流和电阻；（计算结果保留一位小数）\n（2）当热水器中的水加热到$55^\\circ\\mathrm{C}$时，水吸收的热量及热水器正常工作需要的时间．[$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，$lL=1\\,\\mathrm{dm^{3}}$，不计热损失]．",
+  "answerText": "分析：（1）已知额定电压和额定功率，根据[图]可求电流，根据[图]可求电阻．\n（2）根据$Q_{\\text{吸}}=cm$（$t-t_{}$）可求水吸收的热量，水吸收的热量就等于消耗的电能，根据[图]可求通电时间．\n解答：解：（1）因为$P=UI$\n所以热水器正常工作时的电流[图]，\n电阻[图]．\n答：热水器正常工作时的电流和电阻分别为$4.5\\,\\mathrm{A}$和$48.4\\,\\mathrm{\\Omega }$．\n（2）水吸收热量$Q_{\\text{吸}}=cm$（$t-t_{}$）$=c\\rho V$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J/kg}\\cdot ^\\circ\\mathrm{C}\\times 1000\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times$（$55^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=5.88\\times 10^{6}\\,\\mathrm{J}$．\n水吸收的热量就等于消耗的电能．$Q_{\\text{吸}}=W$\n所以热水器需工作时间[图]．\n答：水吸收的热量$5.88\\times 10^{6}\\,\\mathrm{J}$，热水器正常工作需要$5880\\,\\mathrm{s}$．\n点评：本题考查电流的计算，电阻的计算以及水吸热的计算和通电时间的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/0.png",
+      "local": "images/6f/6fb8afd67f6f8da45e91adde2709cf0a253d85c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/1.png",
+      "local": "images/1e/1e169ba45aa4d34ec9b4b53911fc908345412ca4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/2.png",
+      "local": "images/02/02d23bd347d26b6195be598c4024490e037cfec1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/3.png",
+      "local": "images/30/30f1930d1efc16a2368f184f1e662fd254d26496.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/4.png",
+      "local": "images/e7/e7010c1652a0363248ccd585f6810c7ebd56c147.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311025263075206/SYS201310231102526307520022_DA/5.png",
+      "local": "images/15/15a23f9a5921ea4d5eb3e7c96d6c2d94104a5ba2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b2a8b5f8eb01deef388c66399074d70e",
+  "textHash": "b95f8d89302d8f6a79bb",
+  "crawledAt": "2026-12-12T08:50:39.873Z"
+}

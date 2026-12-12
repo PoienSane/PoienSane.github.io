@@ -1,0 +1,53 @@
+{
+  "id": "961a7ceaf75c9c728ecd3a4933d20f0e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "中考真题",
+  "year": "",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>小明同学对一个金属块进行了两次测量：第一次如图（甲）所示，用细线系住金属块挂在弹簧测力计上，弹簧测力计的读数为$2.7\\,\\mathrm{N}$．第二次如图（乙）所示，让金属块浸没在盛水的杯于中，这时弹簧测力计的读数为$1.7\\,\\mathrm{N}$．（g取$10\\,\\mathrm{N/kg}$）<br>（1）求金属块在水中受到的浮力．<br>（2）求金属块的体积；<br>（3）通过进一步计算，结合下表所列的“某些金属的密度”，说明金属块是何种金属．</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357252433114.png\"></p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/2012092013572531410029.png\"></p>",
+  "options": [],
+  "answer": "解：<br>（1）$F_{\\text{浮}}=G$﹣$F_{\\text{示}}=2.7\\,\\mathrm{N}$﹣$1.7\\,\\mathrm{N}=1\\,\\mathrm{N}$，<br>（2）∵金属块浸没水中，$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$，<br>∴$V=V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357253671778.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357254223611.png\">$=1\\times 10^{﹣4}\\,\\mathrm{m^{3}}$，<br>（3）∵$G=mg=\\rho Vg$，<br>∴$\\rho =$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/20120920135725475957.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357255283651.png\">$=2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$。<br>查某些金属的密度表可知：此金属块是铝．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明同学对一个金属块进行了两次测量：第一次如图（甲）所示，用细线系住金属块挂在弹簧测力计上，弹簧测力计的读数为$2.7\\,\\mathrm{N}$．第二次如图（乙）所示，让金属块浸没在盛水的杯于中，这时弹簧测力计的读数为$1.7\\,\\mathrm{N}$．（g取$10\\,\\mathrm{N/kg}$）\n（1）求金属块在水中受到的浮力．\n（2）求金属块的体积；\n（3）通过进一步计算，结合下表所列的“某些金属的密度”，说明金属块是何种金属．\n [图]\n [图]",
+  "answerText": "解：\n（1）$F_{\\text{浮}}=G$﹣$F_{\\text{示}}=2.7\\,\\mathrm{N}$﹣$1.7\\,\\mathrm{N}=1\\,\\mathrm{N}$，\n（2）∵金属块浸没水中，$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$，\n∴$V=V_{\\text{排}}=$[图]$=$[图]$=1\\times 10^{﹣4}\\,\\mathrm{m^{3}}$，\n（3）∵$G=mg=\\rho Vg$，\n∴$\\rho =$[图]$=$[图]$=2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$。\n查某些金属的密度表可知：此金属块是铝．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357252433114.png",
+      "local": "images/60/60d8526da89dbc2708e1e97761bcc4f592475817.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/2012092013572531410029.png",
+      "local": "images/07/073b30f07b4134dd586c6fc08df37f6435b895d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357253671778.png",
+      "local": "images/21/21ba6a58afc2c27367332b9a4894ddb104fdccae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357254223611.png",
+      "local": "images/9f/9fc62eefa8625315bc378c1c24367195348f0a66.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/20120920135725475957.png",
+      "local": "images/9c/9c46c7f3e7e52ced3ee6a981448abeb3782ed1c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120920/201209201357255283651.png",
+      "local": "images/31/311a166c4347a7a77bc831eaceb662bdb9a3a35a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_961a7ceaf75c9c728ecd3a4933d20f0e",
+  "textHash": "96d8db2fa1b3ff225cb6",
+  "crawledAt": "2026-12-11T13:49:24.011Z"
+}

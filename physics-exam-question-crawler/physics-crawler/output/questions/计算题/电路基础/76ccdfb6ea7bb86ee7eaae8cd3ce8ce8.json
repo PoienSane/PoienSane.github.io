@@ -1,0 +1,33 @@
+{
+  "id": "76ccdfb6ea7bb86ee7eaae8cd3ce8ce8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>灯L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，滑动变阻器R2的最大电阻为$12\\,\\mathrm{\\Omega }$，$R1=12\\,\\mathrm{\\Omega }$，当开关S1闭合，S2、S3断开，滑片P滑至滑动变阻器a端时，灯L恰好正常发光．试求：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/14/0c66fe39/SYS201712301422134762727561_ST/SYS201712301422134762727561_ST.001.png\" width=\"188\" height=\"132\"></p><p>（1）电源电压是多少？</p><p>（2）灯L正常发光时的电流和电阻各是多少？</p><p>（3）当S1、S2、S3都闭合且滑动变阻器滑片P滑到R2中点时，电流表的示数和此时电路消耗的总功率各是多少？</p>",
+  "options": [],
+  "answer": "（1）电源电压是$6\\,\\mathrm{V}$；</p><p>（2）灯L正常发光时的电流为$0.5\\,\\mathrm{A}$，电阻为$12\\,\\mathrm{\\Omega }$；</p><p>（3）当S1、S2、S3都闭合且滑动变阻器滑片P滑到R2中点时，电流表的示数俄日$1.5\\,\\mathrm{A}$，此时电路消耗的总功率为$9\\,\\mathrm{W}$．",
+  "analysis": "【解析】试题分析：（1）当开关S1闭合，S2、S3断开，滑片P滑至滑动变阻器a端时，电路为灯泡L的简单电路，因为L正常发光，所以电源的电压：$U=U_{\\text{额}}=6\\,\\mathrm{V}$；</p><p>（2）L正常发光时，两端的电压$UL=6\\,\\mathrm{V}$，功率为$3\\,\\mathrm{W}$，</p><p>因为$P=UI$，所以通过的电流$I_{\\text{实}}=I_{\\text{额}}=P_{\\text{额}}/U_{\\text{额}}=3\\,\\mathrm{W}/6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$，因为$I=U/R$，</p><p>所以灯泡的电阻$RL=U_{\\text{额}}/I_{\\text{额}}=6\\,\\mathrm{V}/0.5\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$；</p><p>（3）当开关S1 、S2 、S3都闭合且滑片滑到中点时，电阻R1、R2并联，</p><p>因为并联电路中各支路两端的电压相等，</p><p>所以两支路的电流分别为：I1 $=U/R1=6\\,\\mathrm{V}/12\\,\\mathrm{\\Omega }=0.5\\,\\mathrm{A}$，$I2=U/$（R2/2）$=6\\,\\mathrm{V}/$（$12\\,\\mathrm{\\Omega }/2$）$=1\\,\\mathrm{A}$，</p><p>因为并联电路中干路电流等于各支路电流之和，</p><p>所以电流表的示数：$I=I1+I2=0.5\\,\\mathrm{A}+1\\,\\mathrm{A}=1.5\\,\\mathrm{A}$，</p><p>此时电路消耗的总功率：$P_{\\text{总}}=UI=6\\,\\mathrm{V}\\times 1.5\\,\\mathrm{A}=9\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "灯L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，滑动变阻器R2的最大电阻为$12\\,\\mathrm{\\Omega }$，$R1=12\\,\\mathrm{\\Omega }$，当开关S1闭合，S2、S3断开，滑片P滑至滑动变阻器a端时，灯L恰好正常发光．试求：\n[图]\n（1）电源电压是多少？\n（2）灯L正常发光时的电流和电阻各是多少？\n（3）当S1、S2、S3都闭合且滑动变阻器滑片P滑到R2中点时，电流表的示数和此时电路消耗的总功率各是多少？",
+  "answerText": "（1）电源电压是$6\\,\\mathrm{V}$；\n（2）灯L正常发光时的电流为$0.5\\,\\mathrm{A}$，电阻为$12\\,\\mathrm{\\Omega }$；\n（3）当S1、S2、S3都闭合且滑动变阻器滑片P滑到R2中点时，电流表的示数俄日$1.5\\,\\mathrm{A}$，此时电路消耗的总功率为$9\\,\\mathrm{W}$． 【解析】试题分析：（1）当开关S1闭合，S2、S3断开，滑片P滑至滑动变阻器a端时，电路为灯泡L的简单电路，因为L正常发光，所以电源的电压：$U=U_{\\text{额}}=6\\,\\mathrm{V}$；\n（2）L正常发光时，两端的电压$UL=6\\,\\mathrm{V}$，功率为$3\\,\\mathrm{W}$，\n因为$P=UI$，所以通过的电流$I_{\\text{实}}=I_{\\text{额}}=P_{\\text{额}}/U_{\\text{额}}=3\\,\\mathrm{W}/6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$，因为$I=U/R$，\n所以灯泡的电阻$RL=U_{\\text{额}}/I_{\\text{额}}=6\\,\\mathrm{V}/0.5\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$；\n（3）当开关S1 、S2 、S3都闭合且滑片滑到中点时，电阻R1、R2并联，\n因为并联电路中各支路两端的电压相等，\n所以两支路的电流分别为：I1 $=U/R1=6\\,\\mathrm{V}/12\\,\\mathrm{\\Omega }=0.5\\,\\mathrm{A}$，$I2=U/$（R2/2）$=6\\,\\mathrm{V}/$（$12\\,\\mathrm{\\Omega }/2$）$=1\\,\\mathrm{A}$，\n因为并联电路中干路电流等于各支路电流之和，\n所以电流表的示数：$I=I1+I2=0.5\\,\\mathrm{A}+1\\,\\mathrm{A}=1.5\\,\\mathrm{A}$，\n此时电路消耗的总功率：$P_{\\text{总}}=UI=6\\,\\mathrm{V}\\times 1.5\\,\\mathrm{A}=9\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/14/0c66fe39/SYS201712301422134762727561_ST/SYS201712301422134762727561_ST.001.png",
+      "local": "images/7a/7a82c4b132def40bfde44e94e4acb7b4cda8cbf6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_76ccdfb6ea7bb86ee7eaae8cd3ce8ce8",
+  "textHash": "4417aced34365d88a443",
+  "crawledAt": "2026-12-12T10:01:38.869Z"
+}

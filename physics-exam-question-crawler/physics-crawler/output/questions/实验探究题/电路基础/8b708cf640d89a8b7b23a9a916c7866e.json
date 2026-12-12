@@ -1,0 +1,33 @@
+{
+  "id": "8b708cf640d89a8b7b23a9a916c7866e",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201209/51/cb7eb975.png\">如图是关于电阻A、B的I-U图象．由图可知，电阻值较小的电阻是AA（选填“A”或“B”）．若将A、B两电阻并联后接在电压为$2\\,\\mathrm{V}$的电源两端，则并联电路干路中的电流是$0.60.6\\,\\mathrm{A}$，若将A、B两电阻串联后接在某电源两端，电路中电流为$0.2\\,\\mathrm{A}$，则电源电压为$33\\,\\mathrm{V}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）在I-U图象中，取某一电压值，比较通过两电阻的电流大小，根据欧姆定律的变形公式R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>得出电阻值较小的是哪一个；<br>（2）将A、B两电阻并联后接在电压为$2\\,\\mathrm{V}$的电源两端，两电阻两端的电压都是$2\\,\\mathrm{V}$，由图象得出通过两电阻的电流，而并联电路干路中的电流等于各支路的电流之和，据此求解；<br>（3）若将A、B两电阻串联后接在某电源两端，知道通过的电流，利用欧姆定律的变形公式$U=IR$求两个电阻两端的电压，而电源电压等于两电阻两端的电压之和，据此求解．</p><p><em>解答：</em>解：<br>（1）由图知，当电压为$2\\,\\mathrm{V}$时，$I_{A}=0.4\\,\\mathrm{A}$，$I_{B}=0.2\\,\\mathrm{A}$，$R_{A}=$<table><tbody><tr><td>U</td></tr><tr><td>IA</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$；$R_{B}=$<table><tbody><tr><td>U</td></tr><tr><td>IB</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$，所以A的电阻值较小；<br>（2）将A、B两电阻并联后接在电压为$2\\,\\mathrm{V}$的电源两端，两电阻两端的电压都是$2\\,\\mathrm{V}$，由图象得出：<br>$I_{A}=0.4\\,\\mathrm{A}$，$I_{B}=0.2\\,\\mathrm{A}$，<br>∵并联电路干路中的电流等于各支路的电流之和，<br>∴$I=I_{A}+I_{B}=0.4\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.6\\,\\mathrm{A}$；<br>（3）将A、B两电阻串联后接在某电源两端，通过的电流$I=0.2\\,\\mathrm{A}$，由图知，加在A两端的电压$U_{A}=1\\,\\mathrm{V}$，加在B两端的电压$U_{B}=2\\,\\mathrm{V}$，<br>∵电源电压等于两电阻两端的电压之和，<br>∴$U=U_{A}+U_{B}=1\\,\\mathrm{V}+2\\,\\mathrm{V}=3\\,\\mathrm{V}$．<br>故答案为：A；0.6；3．</p><p><em>点评：</em>本题考查了学生对欧姆定律、串并联电路的电流电压特点的掌握和运用，能从电阻的I-U图象得出相关信息是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图是关于电阻A、B的I-U图象．由图可知，电阻值较小的电阻是AA（选填“A”或“B”）．若将A、B两电阻并联后接在电压为$2\\,\\mathrm{V}$的电源两端，则并联电路干路中的电流是$0.60.6\\,\\mathrm{A}$，若将A、B两电阻串联后接在某电源两端，电路中电流为$0.2\\,\\mathrm{A}$，则电源电压为$33\\,\\mathrm{V}$．",
+  "answerText": "分析：（1）在I-U图象中，取某一电压值，比较通过两电阻的电流大小，根据欧姆定律的变形公式R=U | \nI | \n得出电阻值较小的是哪一个；\n（2）将A、B两电阻并联后接在电压为$2\\,\\mathrm{V}$的电源两端，两电阻两端的电压都是$2\\,\\mathrm{V}$，由图象得出通过两电阻的电流，而并联电路干路中的电流等于各支路的电流之和，据此求解；\n（3）若将A、B两电阻串联后接在某电源两端，知道通过的电流，利用欧姆定律的变形公式$U=IR$求两个电阻两端的电压，而电源电压等于两电阻两端的电压之和，据此求解．\n解答：解：\n（1）由图知，当电压为$2\\,\\mathrm{V}$时，$I_{A}=0.4\\,\\mathrm{A}$，$I_{B}=0.2\\,\\mathrm{A}$，$R_{A}=$U | \nIA | \n$=$$2\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$；$R_{B}=$U | \nIB | \n$=$$2\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$，所以A的电阻值较小；\n（2）将A、B两电阻并联后接在电压为$2\\,\\mathrm{V}$的电源两端，两电阻两端的电压都是$2\\,\\mathrm{V}$，由图象得出：\n$I_{A}=0.4\\,\\mathrm{A}$，$I_{B}=0.2\\,\\mathrm{A}$，\n∵并联电路干路中的电流等于各支路的电流之和，\n∴$I=I_{A}+I_{B}=0.4\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.6\\,\\mathrm{A}$；\n（3）将A、B两电阻串联后接在某电源两端，通过的电流$I=0.2\\,\\mathrm{A}$，由图知，加在A两端的电压$U_{A}=1\\,\\mathrm{V}$，加在B两端的电压$U_{B}=2\\,\\mathrm{V}$，\n∵电源电压等于两电阻两端的电压之和，\n∴$U=U_{A}+U_{B}=1\\,\\mathrm{V}+2\\,\\mathrm{V}=3\\,\\mathrm{V}$．\n故答案为：A；0.6；3．\n点评：本题考查了学生对欧姆定律、串并联电路的电流电压特点的掌握和运用，能从电阻的I-U图象得出相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201209/51/cb7eb975.png",
+      "local": "images/d8/d8033864bc9e352cb67d56b01fdb81aba75babf0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8b708cf640d89a8b7b23a9a916c7866e",
+  "textHash": "707e380fffea48739908",
+  "crawledAt": "2026-12-12T09:37:28.679Z"
+}

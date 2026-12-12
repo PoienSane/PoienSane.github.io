@@ -1,0 +1,33 @@
+{
+  "id": "27d2926f84b98a9a1d52ab16a07f748d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "声现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一人站在山谷间，大喊一声，经过$1\\,\\mathrm{s}$听到一次回声，又经过$2\\,\\mathrm{s}$，听到第二次回声，求山谷的宽度是多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：<br>声音的传播速度为$v=340\\,\\mathrm{m/s}$；<br>声音到一山的时间：t′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 1\\,\\mathrm{s}=0.5\\,\\mathrm{s}$；<br>声音到一山的距离：S′$=vt$′$=340\\,\\mathrm{m/s}\\times 0.5\\,\\mathrm{s}=170\\,\\mathrm{m}$；<br>声音到另一山的时间：t″$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times$（$1\\,\\mathrm{s}+2\\,\\mathrm{s}$）$=1.5\\,\\mathrm{s}$；<br>声音到另一山的距离：S″$=vt$″$=340\\,\\mathrm{m/s}\\times 1.5\\,\\mathrm{s}=510\\,\\mathrm{m}$；<br>则两山的距离：$S=S$′+S″$=170\\,\\mathrm{m}+510\\,\\mathrm{m}=680\\,\\mathrm{m}$．<br>答：两山之间的距离为$680\\,\\mathrm{m}$．<br>分析：声音的反射产生回声，呼喊后$1\\,\\mathrm{s}$听到一山的回声，说明单程时间是$0.5\\,\\mathrm{s}$，再根据速度公式$S=vt$即可计算出一山到人的距离；同理再经$2\\,\\mathrm{s}$听到另一边山的回声，则声音到另一山的单程所用的时间为$1.5\\,\\mathrm{s}$，根据速度公式$S=vt$即可计算出另一山到人的距离；将两个距离加起来即是两山之间的距离．<br>点评：本题主要考查的是回声测距离在生活中的应用，弄清在声音在两边山之间传播的时间是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一人站在山谷间，大喊一声，经过$1\\,\\mathrm{s}$听到一次回声，又经过$2\\,\\mathrm{s}$，听到第二次回声，求山谷的宽度是多少？",
+  "answerText": "解：\n声音的传播速度为$v=340\\,\\mathrm{m/s}$；\n声音到一山的时间：t′$=$[图]$\\times 1\\,\\mathrm{s}=0.5\\,\\mathrm{s}$；\n声音到一山的距离：S′$=vt$′$=340\\,\\mathrm{m/s}\\times 0.5\\,\\mathrm{s}=170\\,\\mathrm{m}$；\n声音到另一山的时间：t″$=$[图]$\\times$（$1\\,\\mathrm{s}+2\\,\\mathrm{s}$）$=1.5\\,\\mathrm{s}$；\n声音到另一山的距离：S″$=vt$″$=340\\,\\mathrm{m/s}\\times 1.5\\,\\mathrm{s}=510\\,\\mathrm{m}$；\n则两山的距离：$S=S$′+S″$=170\\,\\mathrm{m}+510\\,\\mathrm{m}=680\\,\\mathrm{m}$．\n答：两山之间的距离为$680\\,\\mathrm{m}$．\n分析：声音的反射产生回声，呼喊后$1\\,\\mathrm{s}$听到一山的回声，说明单程时间是$0.5\\,\\mathrm{s}$，再根据速度公式$S=vt$即可计算出一山到人的距离；同理再经$2\\,\\mathrm{s}$听到另一边山的回声，则声音到另一山的单程所用的时间为$1.5\\,\\mathrm{s}$，根据速度公式$S=vt$即可计算出另一山到人的距离；将两个距离加起来即是两山之间的距离．\n点评：本题主要考查的是回声测距离在生活中的应用，弄清在声音在两边山之间传播的时间是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_27d2926f84b98a9a1d52ab16a07f748d",
+  "textHash": "dd9eddaf34b9d2244ece",
+  "crawledAt": "2026-12-12T09:29:58.138Z"
+}

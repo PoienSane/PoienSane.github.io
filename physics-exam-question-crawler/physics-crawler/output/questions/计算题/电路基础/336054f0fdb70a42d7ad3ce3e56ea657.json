@@ -1,0 +1,33 @@
+{
+  "id": "336054f0fdb70a42d7ad3ce3e56ea657",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路中，电源电压恒为6 V，R为定值电阻，小灯泡L上标有“6 V 3.6 W”的字样．闭合开关S后，电流表的示数为0.8 A，设灯泡电阻不受温度影响．求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/23/10/de212cc2/SYS201808231007021555929489_ST/SYS201808231007021555929489_ST.001.png\" width=\"189\" height=\"99\"></p><p>(1)灯泡的额定电流；</p><p>(2)定值电阻R的阻值；</p><p>(3)通电60 s内，电流所做的总功．</p>",
+  "options": [],
+  "answer": "（1）$0.6\\,\\mathrm{A}$；（2） $30\\,\\mathrm{\\Omega }$；（3） $288\\,\\mathrm{J}$",
+  "analysis": "【解析】（1）由铭牌知道灯泡的额定电压和额定功率分别是$6\\,\\mathrm{V}$和$3.6\\,\\mathrm{W}$，根据$P=UI$知道灯泡的额定电流是：$I_{\\text{额}}=P_{\\text{额}}/U_{\\text{额}}=3.6\\,\\mathrm{W}/6\\,\\mathrm{V}=0.6\\,\\mathrm{A}$</p><p>（2）由图知道，灯泡与R并联，电流表A测干路的电流，所以，通过电阻的电流是：IR $=I-IL=0.8\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，</p><p>由$I=U/R$知道，定值电阻的阻值$R=U/IR=6\\,\\mathrm{V}/0.2\\,\\mathrm{A}=30\\,\\mathrm{\\Omega }$；</p><p>（3）若通电$60\\,\\mathrm{s}$内，电流所做的总功是：$W=UIt=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=288\\,\\mathrm{J}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压恒为6 V，R为定值电阻，小灯泡L上标有“6 V 3.6 W”的字样．闭合开关S后，电流表的示数为0.8 A，设灯泡电阻不受温度影响．求：\n[图]\n(1)灯泡的额定电流；\n(2)定值电阻R的阻值；\n(3)通电60 s内，电流所做的总功．",
+  "answerText": "（1）$0.6\\,\\mathrm{A}$；（2） $30\\,\\mathrm{\\Omega }$；（3） $288\\,\\mathrm{J}$ 【解析】（1）由铭牌知道灯泡的额定电压和额定功率分别是$6\\,\\mathrm{V}$和$3.6\\,\\mathrm{W}$，根据$P=UI$知道灯泡的额定电流是：$I_{\\text{额}}=P_{\\text{额}}/U_{\\text{额}}=3.6\\,\\mathrm{W}/6\\,\\mathrm{V}=0.6\\,\\mathrm{A}$\n（2）由图知道，灯泡与R并联，电流表A测干路的电流，所以，通过电阻的电流是：IR $=I-IL=0.8\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n由$I=U/R$知道，定值电阻的阻值$R=U/IR=6\\,\\mathrm{V}/0.2\\,\\mathrm{A}=30\\,\\mathrm{\\Omega }$；\n（3）若通电$60\\,\\mathrm{s}$内，电流所做的总功是：$W=UIt=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=288\\,\\mathrm{J}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/23/10/de212cc2/SYS201808231007021555929489_ST/SYS201808231007021555929489_ST.001.png",
+      "local": "images/94/94762f4e243283e6ed855f379dc7f6f24d30fc3f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_336054f0fdb70a42d7ad3ce3e56ea657",
+  "textHash": "73123b7baeb86c5320ac",
+  "crawledAt": "2026-12-12T09:52:32.880Z"
+}

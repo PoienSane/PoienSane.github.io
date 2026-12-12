@@ -1,0 +1,41 @@
+{
+  "id": "37382a0ea92b2c674dd28371feb72b86",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>测得一个24厘米高压锅的限压阀的质量为0.1千克，排气孔的内径为3毫米．如果用它煮水消毒，根据下面水的沸点与压强关系的表格，这个高压锅内的最高温度大约是多少？<br><table><tbody><tr><td>$T/^\\circ\\mathrm{C}$</td><td>90</td><td>95</td><td>100</td><td>105</td><td>110</td><td>112</td><td>114</td><td>116</td><td>118</td><td>120</td><td>122</td><td>124</td><td>126</td><td>128</td><td>130</td></tr><tr><td>p/Kpa</td><td>70</td><td>84</td><td>101</td><td>121</td><td>143</td><td>154</td><td>163</td><td>175</td><td>187</td><td>199</td><td>211</td><td>226</td><td>239</td><td>258</td><td>270</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "解：限压阀排气孔的作用面积：限压阀内径$L=3\\,\\mathrm{mm}=3\\times 10^{-3}\\,\\mathrm{m}$，$S=\\pi r^{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/504840.png\">．--①<br>限压阀的重力：$G=mg$．--②<br>限压阀内气压$=$大气压+限压阀重力产生的压强，因此得，$p=p_{0}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/168655.png\">．--③<br>将①、②代入③得，$p=p_{0}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/504841.png\">．代入数值计算得，$p=2.4\\times 10^{5}$帕<br>从表中查出，锅内温度约为$126^\\circ\\mathrm{C}$．<br>答：高压锅内的最高温度大约是$126^\\circ\\mathrm{C}$．<br>分析：由题意可知，要想知道高压锅内的最高温度，需要首先计算高压锅内的气压有多大．高压锅内的气压与大气压+限压阀产生的压强之和平衡．根据这一思路，可列式进行计算．<br>点评：解决此题时，搞清锅内气压与外界压强是平衡的非常重要．外界压强又来自大气压和限阀自身的压强，这样才能找到解决的途径．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "测得一个24厘米高压锅的限压阀的质量为0.1千克，排气孔的内径为3毫米．如果用它煮水消毒，根据下面水的沸点与压强关系的表格，这个高压锅内的最高温度大约是多少？\n$T/^\\circ\\mathrm{C}$ | 90 | 95 | 100 | 105 | 110 | 112 | 114 | 116 | 118 | 120 | 122 | 124 | 126 | 128 | 130 | \np/Kpa | 70 | 84 | 101 | 121 | 143 | 154 | 163 | 175 | 187 | 199 | 211 | 226 | 239 | 258 | 270 |",
+  "answerText": "解：限压阀排气孔的作用面积：限压阀内径$L=3\\,\\mathrm{mm}=3\\times 10^{-3}\\,\\mathrm{m}$，$S=\\pi r^{2}=$[图]．--①\n限压阀的重力：$G=mg$．--②\n限压阀内气压$=$大气压+限压阀重力产生的压强，因此得，$p=p_{0}+$[图]．--③\n将①、②代入③得，$p=p_{0}+$[图]．代入数值计算得，$p=2.4\\times 10^{5}$帕\n从表中查出，锅内温度约为$126^\\circ\\mathrm{C}$．\n答：高压锅内的最高温度大约是$126^\\circ\\mathrm{C}$．\n分析：由题意可知，要想知道高压锅内的最高温度，需要首先计算高压锅内的气压有多大．高压锅内的气压与大气压+限压阀产生的压强之和平衡．根据这一思路，可列式进行计算．\n点评：解决此题时，搞清锅内气压与外界压强是平衡的非常重要．外界压强又来自大气压和限阀自身的压强，这样才能找到解决的途径．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/504840.png",
+      "local": "images/e4/e46e1ac32e0f8169de3c36fbb256f68b1d2bf5a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168655.png",
+      "local": "images/54/5414d0c658cdc7e1a981270359dff3f16e80efc4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/504841.png",
+      "local": "images/74/74598d321a9e27c9fb4145df6ca2fb7a90d4790b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_37382a0ea92b2c674dd28371feb72b86",
+  "textHash": "8908e9c2cd094f3e4fbf",
+  "crawledAt": "2026-12-12T10:03:07.333Z"
+}

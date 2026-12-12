@@ -1,0 +1,37 @@
+{
+  "id": "3f099066a1fd51a9303239e484ced4eb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/8/1202442a.png\">（2012?海淀区一模）如图所示，电源两端的电压U保持不变．当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑动变阻器接入电路中的电阻为$R_{A}$时，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电流表示数为$\\mathrm{I_{1}}$，滑动变阻器消耗的电功率为$P_{A}$，电路消耗的总功率为$\\mathrm{P_{1}}$；当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P位于最右端时，电流表的示数为$\\mathrm{I_{2}}$，电路消耗的总功率为$\\mathrm{P_{2}}$．保持开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，当滑动变阻器的滑片P由最右端调至使其接入电路中的电阻为$R_{A}$时，电流表的示数为$\\mathrm{I_{3}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，电路消耗的总功率为$\\mathrm{P_{3}}$．继续改变滑动变阻器接入电路的电阻值，当滑动变阻器接入电路中的电阻为$R_{B}$时，电路消耗的总功率$P_{4}=2.4\\,\\mathrm{W}$．已知$P_{2}-P_{3}=1.2\\,\\mathrm{W}$，$\\mathrm{U_{1}}$：$U_{2}=4$：9，$\\mathrm{I_{2}}$：$I_{3}=4$：3．<br>求：<br>（1）$\\mathrm{P_{2}}$与$\\mathrm{P_{3}}$的比值；<br>（2）$R_{A}$与$R_{B}$的比值；<br>（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，滑动变阻器$R_{A}$消耗的电功率$P_{A}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>先画出四种情况的等效电路图：<br>（1）根据$P=UI$结合图2和图3中电流表的示数求出$\\mathrm{P_{2}}$与$\\mathrm{P_{3}}$的比值；根据电阻的串联特点结合电源的电压不变得出$R_{A}$与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的关系，再根据$\\mathrm{P_{2}}$和$P_{3}=$之间的关系求出$\\mathrm{P_{3}}$的大小．<br>（2）因电源的电压不变，根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>结合由图3和图4电路的总功率求出$R_{A}$与$R_{B}$的比值．<br>（3）根据串联电路电阻的分压特点求出图3中电压表的示数和电源电压之间的关系，并表示出电源的电压；根据电压表的示数得出图1中$\\mathrm{U_{1}}$和电源电压的关系，根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>结和已知量即可求出滑动变阻器$R_{A}$消耗的电功率$P_{A}$．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/36/2383370f.png\"><br>（1）∵$\\mathrm{I_{2}}$：$I_{3}=4$：3，<br>∴由图2和图3可得：<table><tbody><tr><td>P2</td></tr><tr><td>P3</td></tr></tbody></table>$=$<table><tbody><tr><td>UI2</td></tr><tr><td>UI3</td></tr></tbody></table>$=$<table><tbody><tr><td>I2</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td>4</td></tr><tr><td>3</td></tr></tbody></table>；<br>∵电源的电压不变，<br>∴$U=I_{2}$（$R_{1}+R_{2}$）$=I_{3}$（$R_{A}+R_{1}+R_{2}$）<br>∴$3R_{A}=R_{1}+R_{2}$，<br>∵$P_{2}-P_{3}=1.2\\,\\mathrm{W}$，<br>∴$P_{3}=3.6\\,\\mathrm{W}$；<br>（2）∵P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>，且电源的电压不变，<br>∴由图3和图4可得<table><tbody><tr><td>P3</td></tr><tr><td>P4</td></tr></tbody></table>$=$<table><tbody><tr><td> R1+R2+RB</td></tr><tr><td>R1+R2+RA</td></tr></tbody></table>$=$<table><tbody><tr><td>3RA+RB</td></tr><tr><td>3RA+RA</td></tr></tbody></table>$=$<table><tbody><tr><td>$3.6\\,\\mathrm{W}$</td></tr><tr><td>$2.4\\,\\mathrm{W}$</td></tr></tbody></table>，<br>解得：<table><tbody><tr><td>RA</td></tr><tr><td>RB</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>；<br>（3）由图3可得：$U_{2}=$<table><tbody><tr><td>R1+R2</td></tr><tr><td>R1+R2+RA</td></tr></tbody></table>U=<table><tbody><tr><td>3RA</td></tr><tr><td>3RA+RA</td></tr></tbody></table>U=<table><tbody><tr><td>3</td></tr><tr><td>4</td></tr></tbody></table>U，<br>$P_{3}=$<table><tbody><tr><td>U2</td></tr><tr><td>R1+R2+RA</td></tr></tbody></table>$=$<table><tbody><tr><td>U2</td></tr><tr><td>3RA+RA</td></tr></tbody></table>$=3.6\\,\\mathrm{W}$，即$U^{2}=14.4R_{A}$；<br>∵$\\mathrm{U_{1}}$：$U_{2}=4$：9，<br>∴$U_{1}=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>U，<br>由图1可得：$P_{A}=$<table><tbody><tr><td><table><tbody><tr><td>U</td><td>21</td></tr></tbody></table></td></tr><tr><td>RA</td></tr></tbody></table>$=$<table><tbody><tr><td>(<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>U)2</td></tr><tr><td>RA</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>9</td></tr></tbody></table>$\\times$<table><tbody><tr><td>U2</td></tr><tr><td>RA</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>9</td></tr></tbody></table>$\\times$<table><tbody><tr><td>14.4RA</td></tr><tr><td>RA</td></tr></tbody></table>$=1.6\\,\\mathrm{W}$．<br>答：（1）$\\mathrm{P_{2}}$与$\\mathrm{P_{3}}$的比值为4：3；<br>（2）$R_{A}$与$R_{B}$的比值为1：3；<br>（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，滑动变阻器$R_{A}$消耗的电功率$1.6\\,\\mathrm{W}$．</p><p><em>点评：</em>此题是有关欧姆定律、电功率的综合计算题目，难度较大．在解题过程中，注意电路的分析，根据已知条件分析出各种情况下的等效电路图，同时要注意在串联电路中各物理量之间的关系，结合题目中给出的已知条件进行解决．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?海淀区一模）如图所示，电源两端的电压U保持不变．当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑动变阻器接入电路中的电阻为$R_{A}$时，电压表$\\mathrm{V_{1}}$的示数为$\\mathrm{U_{1}}$，电流表示数为$\\mathrm{I_{1}}$，滑动变阻器消耗的电功率为$P_{A}$，电路消耗的总功率为$\\mathrm{P_{1}}$；当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P位于最右端时，电流表的示数为$\\mathrm{I_{2}}$，电路消耗的总功率为$\\mathrm{P_{2}}$．保持开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，当滑动变阻器的滑片P由最右端调至使其接入电路中的电阻为$R_{A}$时，电流表的示数为$\\mathrm{I_{3}}$，电压表$\\mathrm{V_{2}}$的示数为$\\mathrm{U_{2}}$，电路消耗的总功率为$\\mathrm{P_{3}}$．继续改变滑动变阻器接入电路的电阻值，当滑动变阻器接入电路中的电阻为$R_{B}$时，电路消耗的总功率$P_{4}=2.4\\,\\mathrm{W}$．已知$P_{2}-P_{3}=1.2\\,\\mathrm{W}$，$\\mathrm{U_{1}}$：$U_{2}=4$：9，$\\mathrm{I_{2}}$：$I_{3}=4$：3．\n求：\n（1）$\\mathrm{P_{2}}$与$\\mathrm{P_{3}}$的比值；\n（2）$R_{A}$与$R_{B}$的比值；\n（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，滑动变阻器$R_{A}$消耗的电功率$P_{A}$．",
+  "answerText": "分析：先画出四种情况的等效电路图：\n（1）根据$P=UI$结合图2和图3中电流表的示数求出$\\mathrm{P_{2}}$与$\\mathrm{P_{3}}$的比值；根据电阻的串联特点结合电源的电压不变得出$R_{A}$与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的关系，再根据$\\mathrm{P_{2}}$和$P_{3}=$之间的关系求出$\\mathrm{P_{3}}$的大小．\n（2）因电源的电压不变，根据P=U2 | \nR | \n结合由图3和图4电路的总功率求出$R_{A}$与$R_{B}$的比值．\n（3）根据串联电路电阻的分压特点求出图3中电压表的示数和电源电压之间的关系，并表示出电源的电压；根据电压表的示数得出图1中$\\mathrm{U_{1}}$和电源电压的关系，根据P=U2 | \nR | \n结和已知量即可求出滑动变阻器$R_{A}$消耗的电功率$P_{A}$．\n解答：[图]\n（1）∵$\\mathrm{I_{2}}$：$I_{3}=4$：3，\n∴由图2和图3可得：P2 | \nP3 | \n$=$UI2 | \nUI3 | \n$=$I2 | \nI3 | \n$=$4 | \n3 | \n；\n∵电源的电压不变，\n∴$U=I_{2}$（$R_{1}+R_{2}$）$=I_{3}$（$R_{A}+R_{1}+R_{2}$）\n∴$3R_{A}=R_{1}+R_{2}$，\n∵$P_{2}-P_{3}=1.2\\,\\mathrm{W}$，\n∴$P_{3}=3.6\\,\\mathrm{W}$；\n（2）∵P=U2 | \nR | \n，且电源的电压不变，\n∴由图3和图4可得P3 | \nP4 | \n$=$ R1+R2+RB | \nR1+R2+RA | \n$=$3RA+RB | \n3RA+RA | \n$=$$3.6\\,\\mathrm{W}$ | \n$2.4\\,\\mathrm{W}$ | \n，\n解得：RA | \nRB | \n$=$1 | \n3 | \n；\n（3）由图3可得：$U_{2}=$R1+R2 | \nR1+R2+RA | \nU=3RA | \n3RA+RA | \nU=3 | \n4 | \nU，\n$P_{3}=$U2 | \nR1+R2+RA | \n$=$U2 | \n3RA+RA | \n$=3.6\\,\\mathrm{W}$，即$U^{2}=14.4R_{A}$；\n∵$\\mathrm{U_{1}}$：$U_{2}=4$：9，\n∴$U_{1}=$1 | \n3 | \nU，\n由图1可得：$P_{A}=$U | 21 | \n | \nRA | \n$=$(1 | \n3 | \nU)2 | \nRA | \n$=$1 | \n9 | \n$\\times$U2 | \nRA | \n$=$1 | \n9 | \n$\\times$14.4RA | \nRA | \n$=1.6\\,\\mathrm{W}$．\n答：（1）$\\mathrm{P_{2}}$与$\\mathrm{P_{3}}$的比值为4：3；\n（2）$R_{A}$与$R_{B}$的比值为1：3；\n（3）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，滑动变阻器$R_{A}$消耗的电功率$1.6\\,\\mathrm{W}$．\n点评：此题是有关欧姆定律、电功率的综合计算题目，难度较大．在解题过程中，注意电路的分析，根据已知条件分析出各种情况下的等效电路图，同时要注意在串联电路中各物理量之间的关系，结合题目中给出的已知条件进行解决．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/8/1202442a.png",
+      "local": "images/64/647f25344a4baebe520876f0952772651ecb62ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/36/2383370f.png",
+      "local": "images/04/04506fcc7e77cc2196299a80d4c52ed5c10e6c81.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 89,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_3f099066a1fd51a9303239e484ced4eb",
+  "textHash": "e3e4dbbfa1c9730540e7",
+  "crawledAt": "2026-12-12T09:45:51.303Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "176bd1ab639380261bdbba3186815a23",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年山东省潍坊市诸城市繁华中学中考物理模拟试卷（八）（解析版）",
+  "year": "2011",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "有两只灯炮$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别标有“PZ110-40”和“PZ110-60”的字样，若不考虑温度对电阻的影响，下列说法正确的是（ ）<br>A．正常发光时通过的$\\mathrm{L_{1}}$电流大些<br>B．并联后接在$110\\,\\mathrm{V}$的电源上，$\\mathrm{L_{2}}$消耗地功率大些<br>C．串联后接在$220\\,\\mathrm{V}$的电源上，它们都能正常发光<br>D．串联后接在$110\\,\\mathrm{V}$的电源上，$\\mathrm{L_{1}}$消耗地功率大些",
+  "options": [],
+  "answer": "<em>分析：</em>知道白炽灯的额定电压和额定功率（铭牌），可以求两个灯的灯丝电阻、两个灯正常发光时的电流，<br>A、求出两个灯正常发光时的电流进行比较；<br>B、并接在$110\\,\\mathrm{V}$电源上，都正常发光，实际功率都等于其额定功率，据此判断；<br>C、串接在$220\\,\\mathrm{V}$电源上，根据串联电路的分压关系判断分压大小，若等于额定电压则灯正常发光，据此分析；<br>D、串接在$110\\,\\mathrm{V}$电源上，知道通过的电流、电阻关系，利用$P=I^{2}R$分析消耗功率的大小关系．<br><em>解答：</em>解：由灯的铭牌，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/0.png\">求出两灯的电阻：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/1.png\">，$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/2.png\">，<br>可见$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，<br>A、根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/3.png\">，求出灯正常发光时的电流：$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/4.png\">，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/5.png\">，可见$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$，故A错误；<br>B、并接在$110\\,\\mathrm{V}$电源上，因为$P=P_{\\text{额}}$，实际功率：$P_{1}=40\\,\\mathrm{W}$，$P_{2}=60\\,\\mathrm{W}$，$\\mathrm{L_{2}}$的实际功率大，故B正确<br>C、串联接在$220\\,\\mathrm{V}$的电源上，因为$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，所以$\\mathrm{U_{1}}$＞$\\mathrm{U_{2}}$，不能平分$220\\,\\mathrm{V}$的电压，都不能正常发光，故C错误；<br>D、串联接在$110\\,\\mathrm{V}$的电源上，通过的电流I相等，因为$P=I^{2}R$，$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，所以$\\mathrm{P_{1}}$＞$\\mathrm{P_{2}}$，即$\\mathrm{L_{1}}$消耗的功率大，故D正确．<br>故选B、D．<br><em>点评：</em>本题考查灯的铭牌的妙用：可以求灯丝电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/6.png\">、求灯正常发光时的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/7.png\">、求在时间t内正常发光消耗的电能$W=P_{\\text{额}}\\,\\mathrm{t}$、求实际电压下的实际功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有两只灯炮$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别标有“PZ110-40”和“PZ110-60”的字样，若不考虑温度对电阻的影响，下列说法正确的是（ ）\nA．正常发光时通过的$\\mathrm{L_{1}}$电流大些\nB．并联后接在$110\\,\\mathrm{V}$的电源上，$\\mathrm{L_{2}}$消耗地功率大些\nC．串联后接在$220\\,\\mathrm{V}$的电源上，它们都能正常发光\nD．串联后接在$110\\,\\mathrm{V}$的电源上，$\\mathrm{L_{1}}$消耗地功率大些",
+  "answerText": "分析：知道白炽灯的额定电压和额定功率（铭牌），可以求两个灯的灯丝电阻、两个灯正常发光时的电流，\nA、求出两个灯正常发光时的电流进行比较；\nB、并接在$110\\,\\mathrm{V}$电源上，都正常发光，实际功率都等于其额定功率，据此判断；\nC、串接在$220\\,\\mathrm{V}$电源上，根据串联电路的分压关系判断分压大小，若等于额定电压则灯正常发光，据此分析；\nD、串接在$110\\,\\mathrm{V}$电源上，知道通过的电流、电阻关系，利用$P=I^{2}R$分析消耗功率的大小关系．\n解答：解：由灯的铭牌，根据R=[图]求出两灯的电阻：\n$R_{1}=$[图]，$R_{2}=$[图]，\n可见$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，\nA、根据I=[图]，求出灯正常发光时的电流：$I_{1}=$[图]，$I_{2}=$[图]，可见$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$，故A错误；\nB、并接在$110\\,\\mathrm{V}$电源上，因为$P=P_{\\text{额}}$，实际功率：$P_{1}=40\\,\\mathrm{W}$，$P_{2}=60\\,\\mathrm{W}$，$\\mathrm{L_{2}}$的实际功率大，故B正确\nC、串联接在$220\\,\\mathrm{V}$的电源上，因为$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，所以$\\mathrm{U_{1}}$＞$\\mathrm{U_{2}}$，不能平分$220\\,\\mathrm{V}$的电压，都不能正常发光，故C错误；\nD、串联接在$110\\,\\mathrm{V}$的电源上，通过的电流I相等，因为$P=I^{2}R$，$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，所以$\\mathrm{P_{1}}$＞$\\mathrm{P_{2}}$，即$\\mathrm{L_{1}}$消耗的功率大，故D正确．\n故选B、D．\n点评：本题考查灯的铭牌的妙用：可以求灯丝电阻R=[图]、求灯正常发光时的电流I=[图]、求在时间t内正常发光消耗的电能$W=P_{\\text{额}}\\,\\mathrm{t}$、求实际电压下的实际功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/0.png",
+      "local": "images/0a/0aaf48298ee4837490035a593368c71c1a94e626.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/1.png",
+      "local": "images/3a/3a75f1093d62e6885fc4c0529030d374943f9f09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/2.png",
+      "local": "images/e2/e283a126a042bf8c844d1f0d2111021c77da3092.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/3.png",
+      "local": "images/b9/b9c089e13332d968a426bf0ce5dd2f4cc9ea6e1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/4.png",
+      "local": "images/0d/0d2644b9e0a387f078789a24750143e0bea4f561.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/5.png",
+      "local": "images/c8/c8f4d873bc525c92b912d43d22da3b57528cbde5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/6.png",
+      "local": "images/61/6157f49538e97a7a94c7acd3b7dc2e5e1b1a0ade.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494009_DA/7.png",
+      "local": "images/85/85c7d70a69d1587d328d633a63cf44c9f72c90f1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_176bd1ab639380261bdbba3186815a23",
+  "textHash": "11969553892b50e4df47",
+  "crawledAt": "2026-12-12T08:51:17.725Z"
+}

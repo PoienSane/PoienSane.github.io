@@ -1,0 +1,61 @@
+{
+  "id": "1e77416744fe657d0de5ac0e10ca4046",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年广西桂林市灌阳县中考物理一模试卷（解析版）",
+  "year": "2010",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "电吹风是现代家庭的常用电器．如图甲所示是电吹风的电路原理图，R是电热丝，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_ST/images0.png\"> 是带动风扇转动的电动机，某电吹风的主要技术参数如图乙所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_ST/images1.png\"><br>求：<br>（1）当电吹风正常工作且吹热风时，电热丝R的功率？此时通过R的电流多大？<br>（2）电热丝R的电阻值是多大？（电热丝的阻值随温度变化不计）<br>（3）当电吹风正常工作并且吹热风时，$1\\,\\mathrm{min}$内电流通过R产生的热量是多少J？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当只闭合$\\mathrm{S_{1}}$时，电路只有电动机工作时，吹出的是冷风，即$P_{M}=P_{\\text{冷}}=20\\,\\mathrm{W}$，当同时闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，发热的电阻丝和电动机并联，并且同时工作，吹出的是热风，即$P_{\\text{总}}=P_{\\text{热}}=460\\,\\mathrm{W}$，从而可以计算出电热丝R的功率，已知电热丝R两端的电压，可利用公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/0.png\">计算通过R的电流．<br>（2）知道电热丝R两端的电压和通过R的电流，可利用公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/1.png\">计算电热丝R的电阻值．<br>（3）电热丝的阻值不变，知道电吹风正常工作并且吹热风时，通过R的电流和时间，可利用公式$Q=I^{2}Rt$计算R产生的热量．<br><em>解答：</em>解：<br>（1）电吹风正常工作且吹热风时，电动机和电热丝并联且同时工作，<br>∵$P_{M}=P_{\\text{冷}}=20\\,\\mathrm{W}$，$P_{\\text{总}}=P_{\\text{热}}=460\\,\\mathrm{W}$，<br>∴电热丝消耗的电功率$P_{R}=P_{\\text{总}}-P_{M}=460\\,\\mathrm{W}-20\\,\\mathrm{W}=440\\,\\mathrm{W}$，<br>又∵$U_{R}=U_{M}=U=220\\,\\mathrm{V}$，<br>∴由$P=UI$得<br>$I_{R}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/3.png\">$=2\\,\\mathrm{A}$．<br>答：电热丝R的功率为$440\\,\\mathrm{W}$，此时通过R的电流为$2\\,\\mathrm{A}$． <br>（2）∵$U_{R}=220\\,\\mathrm{V}$，$I_{R}=2\\,\\mathrm{A}$，<br>∴电热丝R的电阻值为：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/5.png\">$=110\\,\\mathrm{\\Omega }$．<br>答：电热丝R的电阻值是$110\\,\\mathrm{\\Omega }$．<br>（3）∵当电吹风正常工作并且吹热风时，<br>$I_{R}=2\\,\\mathrm{A}$，$R=110\\,\\mathrm{\\Omega }$，$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}$，<br>∴$1\\,\\mathrm{min}$内电流通过R产生的热量为：$Q_{R}=I_{R}^{2}Rt=$（$2\\,\\mathrm{A}$）$^{2}\\times 110\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=26400\\,\\mathrm{J}$．<br>答：$1\\,\\mathrm{min}$内电流通过R产生的热量是$26400\\,\\mathrm{J}$．<br><em>点评：</em>本题考查了电功率的计算，以及电流、电阻和热量的计算，关键是各种公式及其变形的灵活运用，还要学会从所给信息中找到有用的数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电吹风是现代家庭的常用电器．如图甲所示是电吹风的电路原理图，R是电热丝，[图] 是带动风扇转动的电动机，某电吹风的主要技术参数如图乙所示．\n[图]\n求：\n（1）当电吹风正常工作且吹热风时，电热丝R的功率？此时通过R的电流多大？\n（2）电热丝R的电阻值是多大？（电热丝的阻值随温度变化不计）\n（3）当电吹风正常工作并且吹热风时，$1\\,\\mathrm{min}$内电流通过R产生的热量是多少J？",
+  "answerText": "分析：（1）当只闭合$\\mathrm{S_{1}}$时，电路只有电动机工作时，吹出的是冷风，即$P_{M}=P_{\\text{冷}}=20\\,\\mathrm{W}$，当同时闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，发热的电阻丝和电动机并联，并且同时工作，吹出的是热风，即$P_{\\text{总}}=P_{\\text{热}}=460\\,\\mathrm{W}$，从而可以计算出电热丝R的功率，已知电热丝R两端的电压，可利用公式I=[图]计算通过R的电流．\n（2）知道电热丝R两端的电压和通过R的电流，可利用公式R=[图]计算电热丝R的电阻值．\n（3）电热丝的阻值不变，知道电吹风正常工作并且吹热风时，通过R的电流和时间，可利用公式$Q=I^{2}Rt$计算R产生的热量．\n解答：解：\n（1）电吹风正常工作且吹热风时，电动机和电热丝并联且同时工作，\n∵$P_{M}=P_{\\text{冷}}=20\\,\\mathrm{W}$，$P_{\\text{总}}=P_{\\text{热}}=460\\,\\mathrm{W}$，\n∴电热丝消耗的电功率$P_{R}=P_{\\text{总}}-P_{M}=460\\,\\mathrm{W}-20\\,\\mathrm{W}=440\\,\\mathrm{W}$，\n又∵$U_{R}=U_{M}=U=220\\,\\mathrm{V}$，\n∴由$P=UI$得\n$I_{R}=$[图]$=$[图]$=2\\,\\mathrm{A}$．\n答：电热丝R的功率为$440\\,\\mathrm{W}$，此时通过R的电流为$2\\,\\mathrm{A}$． \n（2）∵$U_{R}=220\\,\\mathrm{V}$，$I_{R}=2\\,\\mathrm{A}$，\n∴电热丝R的电阻值为：R=[图]$=$[图]$=110\\,\\mathrm{\\Omega }$．\n答：电热丝R的电阻值是$110\\,\\mathrm{\\Omega }$．\n（3）∵当电吹风正常工作并且吹热风时，\n$I_{R}=2\\,\\mathrm{A}$，$R=110\\,\\mathrm{\\Omega }$，$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}$，\n∴$1\\,\\mathrm{min}$内电流通过R产生的热量为：$Q_{R}=I_{R}^{2}Rt=$（$2\\,\\mathrm{A}$）$^{2}\\times 110\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=26400\\,\\mathrm{J}$．\n答：$1\\,\\mathrm{min}$内电流通过R产生的热量是$26400\\,\\mathrm{J}$．\n点评：本题考查了电功率的计算，以及电流、电阻和热量的计算，关键是各种公式及其变形的灵活运用，还要学会从所给信息中找到有用的数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_ST/images0.png",
+      "local": "images/6a/6ae94ba8348eaeae42a9d14b103e11f21cf80b42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_ST/images1.png",
+      "local": "images/99/99466945410487f3ffc21d0ed516de3f41533e69.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/0.png",
+      "local": "images/e6/e65c1727f30465effc318c9446286113c7c3f297.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/1.png",
+      "local": "images/52/5213cd9b9bf471499909635b6cc33469188ecdb1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/2.png",
+      "local": "images/b6/b68cfba73530311c4c5a847a2a0fc2b90b5e4067.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/3.png",
+      "local": "images/bc/bcc3fad91a3d376464cc8c842fbeb3f9386e3e0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/4.png",
+      "local": "images/62/6296c53d93d1dc79d634ae336bbdc20a673d26ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796028_DA/5.png",
+      "local": "images/de/de4dc2f1b0e71db1ce8e78c9d30d6ef5f73ef7b2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1e77416744fe657d0de5ac0e10ca4046",
+  "textHash": "f3ebaab2a1052bf3e32c",
+  "crawledAt": "2026-12-12T09:34:37.781Z"
+}

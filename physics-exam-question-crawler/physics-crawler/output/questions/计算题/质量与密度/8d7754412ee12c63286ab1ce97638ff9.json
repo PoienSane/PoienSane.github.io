@@ -1,0 +1,33 @@
+{
+  "id": "8d7754412ee12c63286ab1ce97638ff9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/20/8a052d29.png\">（2011?顺义区二模）如图所示的圆柱形容器里盛有$0.8\\,\\mathrm{kg}$某种液体，容器的底面积为$0.01\\,\\mathrm{m^{2}}$、高为$0.15\\,\\mathrm{m}$；图中A点在B点的正上方，两点间的距离为$O.02\\,\\mathrm{m}$，两点间液体压强的差值为$160\\,\\mathrm{Pa}$．现往容器里放入一物块，结果液面恰好与容器口相平（没有液体溢出），物块漂浮，则下列说法正确的有（ ）（$g=10\\,\\mathrm{N/kg}$）</p><p>A．容器内液体的密度是$0.6\\times 10^{3}\\,\\mathrm{kg/m}^{3}B$．容器内液体的体积是$1\\times 10^{-3}\\,\\mathrm{m}^{3}\\,\\mathrm{C}$．木块的重力为4ND．木块放入容器后所排开液体的体积为$5\\times 10^{-3}\\,\\mathrm{m^{3}}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知A、B两点的距离、压强差，由液体压强公式可求出液体的密度．<br>（2）已知液体质量与密度，由公式V=<table><tbody><tr><td>m</td></tr><tr><td>$\\rho$</td></tr></tbody></table>可求出液体的体积．<br>（3）根据液体体积、容器的底面积可求出液体的高度；放入物块后，根据液面高度变化可求出物块排开液体的体积；对物块受力分析，由平衡条件可求出物块的重力．</p><p><em>解答：</em>解：因为：$\\Delta h_{AB}=O.02\\,\\mathrm{m}$，$\\Delta P_{AB}=160\\,\\mathrm{Pa}$，<br>所以液体密度$\\rho =$<table><tbody><tr><td>△PAB</td></tr><tr><td>g△hAB</td></tr></tbody></table>$=$<table><tbody><tr><td>$160\\,\\mathrm{Pa}$</td></tr><tr><td>$10\\,\\mathrm{N/kg}\\times 0.02\\,\\mathrm{m}$</td></tr></tbody></table>$=800\\,\\mathrm{kg/m^{3}}$，<br>液体体积V=<table><tbody><tr><td>m</td></tr><tr><td>$\\rho$</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.8\\,\\mathrm{kg}$</td></tr><tr><td>$800\\,\\mathrm{kg/m}3$</td></tr></tbody></table>$=1\\times 10^{-3}\\,\\mathrm{m^{3}}$．<br>液体的高度h=<table><tbody><tr><td>V</td></tr><tr><td>S</td></tr></tbody></table>$=$<table><tbody><tr><td>$1\\times 10-3\\,\\mathrm{m}3$</td></tr><tr><td>$0.01\\,\\mathrm{m}2$</td></tr></tbody></table>$=10\\,\\mathrm{cm}=0.10\\,\\mathrm{m}$，<br>物体所排开液体体积$V_{\\text{排}}=S\\Delta h=0.01\\,\\mathrm{m^{2}}\\times$（$0.15\\,\\mathrm{m}-0.10\\,\\mathrm{m}$）$=5\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>物块漂浮处于平衡状态，它的重力等于受到的浮力：<br>$G=F_{\\text{浮}}=\\rho gV_{\\text{排}}=800\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$．<br>故选BC．</p><p><em>点评：</em>本题考查密度、体积、深度、浮力的计算，关键是公式及其变形的灵活运用；难点是求物块排开液体体积的，要知道物块所排开液体的体积等于物块放入液体后，容器的底面积与液面上升的高度差的乘积；解题过程中还要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2011?顺义区二模）如图所示的圆柱形容器里盛有$0.8\\,\\mathrm{kg}$某种液体，容器的底面积为$0.01\\,\\mathrm{m^{2}}$、高为$0.15\\,\\mathrm{m}$；图中A点在B点的正上方，两点间的距离为$O.02\\,\\mathrm{m}$，两点间液体压强的差值为$160\\,\\mathrm{Pa}$．现往容器里放入一物块，结果液面恰好与容器口相平（没有液体溢出），物块漂浮，则下列说法正确的有（ ）（$g=10\\,\\mathrm{N/kg}$）\nA．容器内液体的密度是$0.6\\times 10^{3}\\,\\mathrm{kg/m}^{3}B$．容器内液体的体积是$1\\times 10^{-3}\\,\\mathrm{m}^{3}\\,\\mathrm{C}$．木块的重力为4ND．木块放入容器后所排开液体的体积为$5\\times 10^{-3}\\,\\mathrm{m^{3}}$",
+  "answerText": "分析：（1）已知A、B两点的距离、压强差，由液体压强公式可求出液体的密度．\n（2）已知液体质量与密度，由公式V=m | \n$\\rho$ | \n可求出液体的体积．\n（3）根据液体体积、容器的底面积可求出液体的高度；放入物块后，根据液面高度变化可求出物块排开液体的体积；对物块受力分析，由平衡条件可求出物块的重力．\n解答：解：因为：$\\Delta h_{AB}=O.02\\,\\mathrm{m}$，$\\Delta P_{AB}=160\\,\\mathrm{Pa}$，\n所以液体密度$\\rho =$△PAB | \ng△hAB | \n$=$$160\\,\\mathrm{Pa}$ | \n$10\\,\\mathrm{N/kg}\\times 0.02\\,\\mathrm{m}$ | \n$=800\\,\\mathrm{kg/m^{3}}$，\n液体体积V=m | \n$\\rho$ | \n$=$$0.8\\,\\mathrm{kg}$ | \n$800\\,\\mathrm{kg/m}3$ | \n$=1\\times 10^{-3}\\,\\mathrm{m^{3}}$．\n液体的高度h=V | \nS | \n$=$$1\\times 10-3\\,\\mathrm{m}3$ | \n$0.01\\,\\mathrm{m}2$ | \n$=10\\,\\mathrm{cm}=0.10\\,\\mathrm{m}$，\n物体所排开液体体积$V_{\\text{排}}=S\\Delta h=0.01\\,\\mathrm{m^{2}}\\times$（$0.15\\,\\mathrm{m}-0.10\\,\\mathrm{m}$）$=5\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n物块漂浮处于平衡状态，它的重力等于受到的浮力：\n$G=F_{\\text{浮}}=\\rho gV_{\\text{排}}=800\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$．\n故选BC．\n点评：本题考查密度、体积、深度、浮力的计算，关键是公式及其变形的灵活运用；难点是求物块排开液体体积的，要知道物块所排开液体的体积等于物块放入液体后，容器的底面积与液面上升的高度差的乘积；解题过程中还要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/20/8a052d29.png",
+      "local": "images/15/152b76c57098478264d9b4168ee2933aca4d7bb5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8d7754412ee12c63286ab1ce97638ff9",
+  "textHash": "1bdb7c6ff88d88ab0e92",
+  "crawledAt": "2026-12-12T09:17:29.033Z"
+}

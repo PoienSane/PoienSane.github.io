@@ -1,0 +1,33 @@
+{
+  "id": "6f2e0833a5385f383b92235c84b57a2b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/57/f2d8f354.png\">一平底玻璃杯放在水平桌面上，内装$150\\,\\mathrm{g}$的水，杯子与桌面的接触面积是$10\\,\\mathrm{cm^{2}}$，如图所示．求：<br>（1）水对杯底的压强；<br>（2）若桌面所受玻璃杯的压强是$2.7\\times 10^{3}\\,\\mathrm{Pa}$，求玻璃杯的质量．（取$g=10\\,\\mathrm{N/kg}$）<br>（3）将一木块放杯中水里时有$\\frac{2}{5}$的体积露出水面，放在另一种液体中时有$\\frac{3}{4}$浸在液体中，求木块密度和另一种液体的密度．",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道水深和水的密度，利用液体压强公式求水对杯底的压强；<br>（2）知道桌面受压强和受力面积，可求压力（杯和水总重），再求杯重，然后可知玻璃杯的质量．<br>（3）已知水的密度和木块露出水面体积占总体的比例，根据漂浮时，浮力等于重力求出木块的密度和液体的密度．</p><p><b>解答</b> 解：（1）水对杯底的压强$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1.2\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）$G_{\\text{水}}=m_{\\text{水}}\\,\\mathrm{g}=0.15\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1.5\\,\\mathrm{N}$；<br>由p=$\\frac{F}{S}$可得，$F_{\\text{桌}}=p_{\\text{桌}}S=2.7\\times 10^{3}\\,\\mathrm{Pa}\\times 10\\times 10^{-4}\\,\\mathrm{m^{2}}=2.7\\,\\mathrm{N}$，<br>由于$F=G_{\\text{杯}}+G_{\\text{水}}$，则$G_{\\text{杯}}=F_{\\text{桌}}-G_{\\text{水}}=2.7\\,\\mathrm{N}-1.5\\,\\mathrm{N}=1.2\\,\\mathrm{N}$，<br>则玻璃杯的质量m=$\\frac{{G}_{\\text{杯}}}{g}=\\frac{1.2N}{10N/kg}=0.12\\,\\mathrm{kg}$；<br>（3）已知$V_{\\text{露1}}=\\frac{2}{5}$V，则$V_{\\text{排1}}=V-V_{\\text{露1}}=V-\\frac{2}{5}$V=$\\frac{3}{5}$V，<br>由于物体处于漂浮，所以$F_{\\text{浮}}=G$，<br>即$\\rho _{\\text{水}}gV_{\\text{排1}}=\\rho _{\\text{木}}gV$，<br>所以，$\\rho _{\\text{木}}=\\frac{{V}_{\\text{排1}}}{V}\\rho _{\\text{水}}=\\frac{{\\frac{3}{5}V}_{\\;}}{V}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>当物体漂浮在另一种液体中时，$F_{\\text{浮}}$′$=G$，<br>即$\\rho _{\\text{液}}gV_{\\text{排2}}=\\rho _{\\text{木}}gV$，<br>所以，$\\rho _{\\text{液}}=\\frac{{ρ}_{\\text{木}}V}{{V}_{\\text{排2}}}=\\frac{0.6×{10}^{3}kg/{m}^{3}×V}{\\frac{3}{4}V}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：（1）水对杯底的压强为$1.2\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）玻璃杯的质量为$0.12\\,\\mathrm{kg}$；<br>（3）木块密度和另一种液体的密度分别为$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$、$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．</p><p><b>点评</b> 本题考查了密度公式、液体压强公式、压强定义式、浮力计算公式的灵活应用，知道漂浮时浮力等于重力，会根据漂浮时浮力与重力的关系计算物体的密度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．[图]一平底玻璃杯放在水平桌面上，内装$150\\,\\mathrm{g}$的水，杯子与桌面的接触面积是$10\\,\\mathrm{cm^{2}}$，如图所示．求：\n（1）水对杯底的压强；\n（2）若桌面所受玻璃杯的压强是$2.7\\times 10^{3}\\,\\mathrm{Pa}$，求玻璃杯的质量．（取$g=10\\,\\mathrm{N/kg}$）\n（3）将一木块放杯中水里时有$\\frac{2}{5}$的体积露出水面，放在另一种液体中时有$\\frac{3}{4}$浸在液体中，求木块密度和另一种液体的密度．",
+  "answerText": "分析 （1）知道水深和水的密度，利用液体压强公式求水对杯底的压强；\n（2）知道桌面受压强和受力面积，可求压力（杯和水总重），再求杯重，然后可知玻璃杯的质量．\n（3）已知水的密度和木块露出水面体积占总体的比例，根据漂浮时，浮力等于重力求出木块的密度和液体的密度．\n解答 解：（1）水对杯底的压强$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.12\\,\\mathrm{m}=1.2\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）$G_{\\text{水}}=m_{\\text{水}}\\,\\mathrm{g}=0.15\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1.5\\,\\mathrm{N}$；\n由p=$\\frac{F}{S}$可得，$F_{\\text{桌}}=p_{\\text{桌}}S=2.7\\times 10^{3}\\,\\mathrm{Pa}\\times 10\\times 10^{-4}\\,\\mathrm{m^{2}}=2.7\\,\\mathrm{N}$，\n由于$F=G_{\\text{杯}}+G_{\\text{水}}$，则$G_{\\text{杯}}=F_{\\text{桌}}-G_{\\text{水}}=2.7\\,\\mathrm{N}-1.5\\,\\mathrm{N}=1.2\\,\\mathrm{N}$，\n则玻璃杯的质量m=$\\frac{{G}_{\\text{杯}}}{g}=\\frac{1.2N}{10N/kg}=0.12\\,\\mathrm{kg}$；\n（3）已知$V_{\\text{露1}}=\\frac{2}{5}$V，则$V_{\\text{排1}}=V-V_{\\text{露1}}=V-\\frac{2}{5}$V=$\\frac{3}{5}$V，\n由于物体处于漂浮，所以$F_{\\text{浮}}=G$，\n即$\\rho _{\\text{水}}gV_{\\text{排1}}=\\rho _{\\text{木}}gV$，\n所以，$\\rho _{\\text{木}}=\\frac{{V}_{\\text{排1}}}{V}\\rho _{\\text{水}}=\\frac{{\\frac{3}{5}V}_{\\;}}{V}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n当物体漂浮在另一种液体中时，$F_{\\text{浮}}$′$=G$，\n即$\\rho _{\\text{液}}gV_{\\text{排2}}=\\rho _{\\text{木}}gV$，\n所以，$\\rho _{\\text{液}}=\\frac{{ρ}_{\\text{木}}V}{{V}_{\\text{排2}}}=\\frac{0.6×{10}^{3}kg/{m}^{3}×V}{\\frac{3}{4}V}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：（1）水对杯底的压强为$1.2\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）玻璃杯的质量为$0.12\\,\\mathrm{kg}$；\n（3）木块密度和另一种液体的密度分别为$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$、$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评 本题考查了密度公式、液体压强公式、压强定义式、浮力计算公式的灵活应用，知道漂浮时浮力等于重力，会根据漂浮时浮力与重力的关系计算物体的密度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/57/f2d8f354.png",
+      "local": "images/dc/dc19657f1fd37bfe1587da8963f44bc913976980.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6f2e0833a5385f383b92235c84b57a2b",
+  "textHash": "48bbf361cf0e4e05fb11",
+  "crawledAt": "2026-12-12T09:28:03.203Z"
+}

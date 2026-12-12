@@ -1,0 +1,37 @@
+{
+  "id": "1b1f0393ec25f547b1ff2ac6743ed10f",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明想利用一块电流表和阻值已知的电阻R0测量未知电阻RX的阻值．小明设计了如图所示的实验电路，其中电源两端的电压保持不变．请你帮助小明完成实验步骤并写出计算RX的表达式． </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912428254485326_ST/SYS201905060912428254485326_ST.001.png\" width=\"184\" height=\"151\"></p><p>①只闭合开关S1 ， 记录电流表的示数，用I1表示；</p><p>②________，记录电流表的示数，用I2表示．</p><p>③利用I1、I2和R0表示RX ， 则$RX=$________．</p>",
+  "options": [],
+  "answer": "开关S1和S2均闭合 见解析所示",
+  "analysis": "【解析】</p><p>(1)只闭合开关S1时，电路为Rx的简单电路，电流表的示数为I1；(2)开关S1、S2都闭合时，电路为R0、Rx并联，电流表的示数为I2.(3)因电源的电压不变，所以并联时通过Rx的电流不变，所以通过R0的电流为I0＝I2I1，则电源的电压为U＝I0R0＝(I2I1)R0；由欧姆定律得：Rx的阻值为Rx＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912428254485326_DA/SYS201905060912428254485326_DA.001.png\" width=\"99\" height=\"38\" class=\"math-img\"></p>",
+  "answerIsImage": false,
+  "stemText": "小明想利用一块电流表和阻值已知的电阻R0测量未知电阻RX的阻值．小明设计了如图所示的实验电路，其中电源两端的电压保持不变．请你帮助小明完成实验步骤并写出计算RX的表达式． \n[图]\n①只闭合开关S1 ， 记录电流表的示数，用I1表示；\n②________，记录电流表的示数，用I2表示．\n③利用I1、I2和R0表示RX ， 则$RX=$________．",
+  "answerText": "开关S1和S2均闭合 见解析所示 【解析】\n(1)只闭合开关S1时，电路为Rx的简单电路，电流表的示数为I1；(2)开关S1、S2都闭合时，电路为R0、Rx并联，电流表的示数为I2.(3)因电源的电压不变，所以并联时通过Rx的电流不变，所以通过R0的电流为I0＝I2I1，则电源的电压为U＝I0R0＝(I2I1)R0；由欧姆定律得：Rx的阻值为Rx＝[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912428254485326_ST/SYS201905060912428254485326_ST.001.png",
+      "local": "images/ff/ff9707f013c32130d5b3201ef9e17fb978d59837.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912428254485326_DA/SYS201905060912428254485326_DA.001.png",
+      "local": "images/49/49044795c7dcdc144a724a2d893773df03c7c0c0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1b1f0393ec25f547b1ff2ac6743ed10f",
+  "textHash": "db0bb7411ee5bb4d31f2",
+  "crawledAt": "2026-12-12T09:55:34.753Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "458af5278291930828c7b6adf0e65018",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c68d4efe6.png\">如图甲所示是两电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$各自的U-I图线．则电阻$\\mathrm{R_{1}}$的阻值为________$\\Omega$．如果把$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两个电阻串联接成如上图乙所示的电路时，电流表的示数为$0.1\\,\\mathrm{A}$．则电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$在$1\\,\\mathrm{min}$内消耗的电能之和是________J．</p>",
+  "options": [],
+  "answer": "20 18",
+  "analysis": "分析：分析图可知横坐标表示电流，纵坐标表示电压，选取一组电压值和电流值根据欧姆定律可计算电阻$\\mathrm{R_{1}}$的阻值多大．<br>知道电流表示数，通过坐标图可读出此时加在电阻$\\mathrm{R_{2}}$两端的电压，根据电功率公式，求电阻$\\mathrm{R_{2}}$的电功率；同理求电阻$\\mathrm{R_{1}}$的电功率；求出此时的总功率，再利用$W=Pt$求两个电阻在$1\\,\\mathrm{min}$中内消耗的电能之和．<br>解答：<br>由图知，$U_{1}=4\\,\\mathrm{V}$时，$I_{1}=0.2\\,\\mathrm{A}$<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119182.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58374.png\">$=20\\,\\mathrm{\\Omega }$；<br>由图乙知，两电阻串联在电路中，<br>由图甲可知：<br>当$I_{1}=I_{2}=0.1\\,\\mathrm{A}$时，$U_{1}=2\\,\\mathrm{V}$，$U_{2}=1\\,\\mathrm{V}$；<br>电阻$\\mathrm{R_{2}}$的电功率：$P_{2}=U_{2}I_{2}=1\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.1\\,\\mathrm{W}$；<br>电阻$\\mathrm{R_{1}}$的电功率：$P_{1}=U_{1}I_{1}=2\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.2\\,\\mathrm{W}$；<br>$P_{\\text{总}}=P_{1}+P_{2}=0.1\\,\\mathrm{W}+0.2\\,\\mathrm{W}=0.3\\,\\mathrm{W}$，<br>$W_{\\text{总}}=P_{\\text{总}}\\,\\mathrm{t}=0.3\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=18\\,\\mathrm{J}$．<br>故答案为：20；18．<br>点评：本题考查学生的读图能力、结合电路特点运用欧姆定律和电功率公式的计算能力，能从图象得出相关信息是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示是两电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$各自的U-I图线．则电阻$\\mathrm{R_{1}}$的阻值为________$\\Omega$．如果把$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两个电阻串联接成如上图乙所示的电路时，电流表的示数为$0.1\\,\\mathrm{A}$．则电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$在$1\\,\\mathrm{min}$内消耗的电能之和是________J．",
+  "answerText": "20 18 分析：分析图可知横坐标表示电流，纵坐标表示电压，选取一组电压值和电流值根据欧姆定律可计算电阻$\\mathrm{R_{1}}$的阻值多大．\n知道电流表示数，通过坐标图可读出此时加在电阻$\\mathrm{R_{2}}$两端的电压，根据电功率公式，求电阻$\\mathrm{R_{2}}$的电功率；同理求电阻$\\mathrm{R_{1}}$的电功率；求出此时的总功率，再利用$W=Pt$求两个电阻在$1\\,\\mathrm{min}$中内消耗的电能之和．\n解答：\n由图知，$U_{1}=4\\,\\mathrm{V}$时，$I_{1}=0.2\\,\\mathrm{A}$\n$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n由图乙知，两电阻串联在电路中，\n由图甲可知：\n当$I_{1}=I_{2}=0.1\\,\\mathrm{A}$时，$U_{1}=2\\,\\mathrm{V}$，$U_{2}=1\\,\\mathrm{V}$；\n电阻$\\mathrm{R_{2}}$的电功率：$P_{2}=U_{2}I_{2}=1\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.1\\,\\mathrm{W}$；\n电阻$\\mathrm{R_{1}}$的电功率：$P_{1}=U_{1}I_{1}=2\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.2\\,\\mathrm{W}$；\n$P_{\\text{总}}=P_{1}+P_{2}=0.1\\,\\mathrm{W}+0.2\\,\\mathrm{W}=0.3\\,\\mathrm{W}$，\n$W_{\\text{总}}=P_{\\text{总}}\\,\\mathrm{t}=0.3\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=18\\,\\mathrm{J}$．\n故答案为：20；18．\n点评：本题考查学生的读图能力、结合电路特点运用欧姆定律和电功率公式的计算能力，能从图象得出相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c68d4efe6.png",
+      "local": "images/27/273eda5b1a843c98a2762cff8e0ace8ea9c70c9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119182.png",
+      "local": "images/2a/2a75d219c3503e6a742beac20b22486e1bc8b32a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58374.png",
+      "local": "images/af/af8e6b1eaae4e0ce81bbc67c6810556b64a13d2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_458af5278291930828c7b6adf0e65018",
+  "textHash": "9ed87c1dcd62864b4439",
+  "crawledAt": "2026-12-12T10:03:41.220Z"
+}

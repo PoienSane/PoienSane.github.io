@@ -1,0 +1,45 @@
+{
+  "id": "39defe604aff74238df5004296706530",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>为保证司乘人员的安全，轿车上设有安全带未系提示系统，当乘客坐在座椅上时，座椅F的开关S1闭合，若未系安全带（安全带控制开关S2断开）仪表盘上的指示灯将亮起，当系上安全带时，安全带控制开关S2闭合，指示灯熄灭，下列电路图设计最合理的是（ ）</p></strong><p>A. <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.001.png\" width=\"109\" height=\"99\"> B. <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.002.png\" width=\"109\" height=\"99\"></p><p>C. <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.003.png\" width=\"107\" height=\"98\"> D. <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.004.png\" width=\"116\" height=\"85\"></p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】A．两开关串联，只有乘客坐下，系上安全带时指示灯才会发光，故A不符合题意。</p><p>B．指示灯与S1串联，与S2并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，由于保护电阻R，不会出现电源短路，故B设计合理，符合题意为答案。</p><p>C．指示灯与S1串联，与S2并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，且会出现电源短路，故C错误。</p><p>D．两开关并联，只要是乘客坐下或系上安全带，指示灯都会发光，故D不符合题意。</p>",
+  "answerIsImage": false,
+  "stemText": "为保证司乘人员的安全，轿车上设有安全带未系提示系统，当乘客坐在座椅上时，座椅F的开关S1闭合，若未系安全带（安全带控制开关S2断开）仪表盘上的指示灯将亮起，当系上安全带时，安全带控制开关S2闭合，指示灯熄灭，下列电路图设计最合理的是（ ）\nA. [图] B. [图]\nC. [图] D. [图]",
+  "answerText": "B 【解析】A．两开关串联，只有乘客坐下，系上安全带时指示灯才会发光，故A不符合题意。\nB．指示灯与S1串联，与S2并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，由于保护电阻R，不会出现电源短路，故B设计合理，符合题意为答案。\nC．指示灯与S1串联，与S2并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，且会出现电源短路，故C错误。\nD．两开关并联，只要是乘客坐下或系上安全带，指示灯都会发光，故D不符合题意。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.001.png",
+      "local": "images/96/968c907944b25131fe4cc0e75de47aef1e615b1e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.002.png",
+      "local": "images/e4/e46d77c7027da2d51e81c6e935c1283a77a131bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.003.png",
+      "local": "images/41/41d5d6847f9cbcbf9c7a3508d7ac9ed34bac23e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/842d43df/SYS201712301459200554320398_ST/SYS201712301459200554320398_ST.004.png",
+      "local": "images/7e/7e505b052890afb2f2ce97509435d83db96ae675.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_39defe604aff74238df5004296706530",
+  "textHash": "a33e4cc0e9ca4df780e8",
+  "crawledAt": "2026-12-12T09:49:17.508Z"
+}

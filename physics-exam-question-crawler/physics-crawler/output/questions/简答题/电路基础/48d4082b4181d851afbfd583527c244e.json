@@ -1,0 +1,33 @@
+{
+  "id": "48d4082b4181d851afbfd583527c244e",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路中，电源电压为$3.0\\,\\mathrm{V}$，开关闭合后，电流表和电压表的读数分别是$0.10\\,\\mathrm{A}$和$2.0\\,\\mathrm{V}$，则通过$\\mathrm{R_{2}}$的电流是______A，$\\mathrm{R_{2}}$两端的电压是______V，$R_{l}$的电阻是______$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100857514745144.png\"></p>",
+  "options": [],
+  "answer": "（1）∵两电阻串联，",
+  "analysis": "∴$I=I_{1}=I_{2}$，$U=U_{1}+U_{2}$，<br>∴$I_{2}=I_{1}=I=0.10\\,\\mathrm{A}$；<br>$U_{2}=U-U_{1}=3.0\\,\\mathrm{V}-2.0\\,\\mathrm{V}=1.0\\,\\mathrm{V}$，<br>（2）由I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可得：<br>$R1=$<table><tbody><tr><td>U1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.1\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$；<br>故答案为：0.10；1.0；20．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压为$3.0\\,\\mathrm{V}$，开关闭合后，电流表和电压表的读数分别是$0.10\\,\\mathrm{A}$和$2.0\\,\\mathrm{V}$，则通过$\\mathrm{R_{2}}$的电流是______A，$\\mathrm{R_{2}}$两端的电压是______V，$R_{l}$的电阻是______$\\Omega$．\n[图]",
+  "answerText": "（1）∵两电阻串联， ∴$I=I_{1}=I_{2}$，$U=U_{1}+U_{2}$，\n∴$I_{2}=I_{1}=I=0.10\\,\\mathrm{A}$；\n$U_{2}=U-U_{1}=3.0\\,\\mathrm{V}-2.0\\,\\mathrm{V}=1.0\\,\\mathrm{V}$，\n（2）由I=U | \nR | \n可得：\n$R1=$U1 | \nI | \n$=$$2\\,\\mathrm{V}$ | \n$0.1\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$；\n故答案为：0.10；1.0；20．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100857514745144.png",
+      "local": "images/f6/f6222eb05ffc9a6a3624a84d84bb2dd560d0f872.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_48d4082b4181d851afbfd583527c244e",
+  "textHash": "4580f47ac8f461d727ee",
+  "crawledAt": "2026-12-12T09:28:32.962Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "93b7a3fa9f553e56c02326bce304b2ef",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>在如图所示的电路中，通过灯泡L1的电流为$0.7\\,\\mathrm{A}$，电流表A2的示数为$0.5\\,\\mathrm{A}$．下列判断正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3847b53c/SYS201712301151228698354918_ST/SYS201712301151228698354918_ST.001.png\" width=\"183\" height=\"119\"></p><p>A. 电流表A1的示数为$0.7\\,\\mathrm{A}$</p><p>B. 电流表A1的示数为$1.2\\,\\mathrm{A}$</p><p>C. 通过灯泡L2的电流为$0.5\\,\\mathrm{A}$</p><p>D. 通过灯泡L2的电流为$1.2\\,\\mathrm{A}$</p>",
+  "options": [],
+  "answer": "BC",
+  "analysis": "【解析】试题分析：把电流表看作导线，先分析两灯泡的连接方式，然后再分析电流表所测的是谁的电流，最后用电流规律进行计算．</p><p>解：由图可知，电路中电流发生了分流，L1与L2并联，电流表A1测的是干路电流，A2测的是通过L2的电流．</p><p>题中已知通过L1的电流是$0.7\\,\\mathrm{A}$和A2的示数（即通过L2的电流）是$0.5\\,\\mathrm{A}$，由并联电路电流规律：干路电流等于各支路电流之和，所以A1示数是$1.2\\,\\mathrm{A}$．</p><p>故选 B、C．</p>",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，通过灯泡L1的电流为$0.7\\,\\mathrm{A}$，电流表A2的示数为$0.5\\,\\mathrm{A}$．下列判断正确的是（ ）\n[图]\nA. 电流表A1的示数为$0.7\\,\\mathrm{A}$\nB. 电流表A1的示数为$1.2\\,\\mathrm{A}$\nC. 通过灯泡L2的电流为$0.5\\,\\mathrm{A}$\nD. 通过灯泡L2的电流为$1.2\\,\\mathrm{A}$",
+  "answerText": "BC 【解析】试题分析：把电流表看作导线，先分析两灯泡的连接方式，然后再分析电流表所测的是谁的电流，最后用电流规律进行计算．\n解：由图可知，电路中电流发生了分流，L1与L2并联，电流表A1测的是干路电流，A2测的是通过L2的电流．\n题中已知通过L1的电流是$0.7\\,\\mathrm{A}$和A2的示数（即通过L2的电流）是$0.5\\,\\mathrm{A}$，由并联电路电流规律：干路电流等于各支路电流之和，所以A1示数是$1.2\\,\\mathrm{A}$．\n故选 B、C．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3847b53c/SYS201712301151228698354918_ST/SYS201712301151228698354918_ST.001.png",
+      "local": "images/1c/1c62b93ca13845e82e7f99fa36287be6b0035b99.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_93b7a3fa9f553e56c02326bce304b2ef",
+  "textHash": "95f948e73a5325f846c1",
+  "crawledAt": "2026-12-12T09:44:49.705Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "a40fd8ecf5b5616d30a161a3bfce133f",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路中，电源电压$12\\,\\mathrm{V}$且保持不变，灯丝电阻不随温度变化，灯泡L的额定功率为$7.2\\,\\mathrm{W}$。当开关S1、S2都闭合时，通过灯泡的电流为I1，灯泡正常发光；当开关S1闭合S2断开时，通过灯泡的电流为I2，灯泡的功率是$3.2\\,\\mathrm{W}$，则下列计算结果不正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_ST/SYS202009210605308545378050_ST.001.png\" width=\"209\" height=\"141\"></p><p>A.灯泡电阻是$20\\,\\mathrm{\\Omega }$</p><p>B.电阻R的阻值是$10\\,\\mathrm{\\Omega }$</p><p>C.当开关S1闭合S2断开时，电阻R的的功率是$1.6\\,\\mathrm{W}$</p><p>$D.I1:I2=9:4$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>A．当开关S1、S2都闭合时，电路为灯泡的简单电路，灯泡正常工作，电源的电压$U=12\\,\\mathrm{V}$，电路中的电流</p><p>$I1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.001.png\" width=\"27\" height=\"43\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.002.png\" width=\"44\" height=\"41\">$=0.6\\,\\mathrm{A}$</p><p>灯泡的电阻</p><p>$RL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.003.png\" width=\"20\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.004.png\" width=\"40\" height=\"41\">$=20\\,\\mathrm{\\Omega }$</p><p>故A正确，不符合题意；</p><p>B．当开关S1闭合S2断开时，灯泡和电阻R串联，电路中的电流</p><p>$I2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.005.png\" width=\"39\" height=\"52\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.006.png\" width=\"56\" height=\"47\"> $=0.4\\,\\mathrm{A}$</p><p>电路中的总电阻</p><p>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.007.png\" width=\"21\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.008.png\" width=\"40\" height=\"41\">$=30\\,\\mathrm{\\Omega }$</p><p>R的阻值</p><p>$R=R_{\\text{总}}RL=30\\,\\mathrm{\\Omega }20\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$</p><p>故B正确，不符合题意；</p><p>C．由B知，当开关S1闭合S2断开时，通过电阻R的电流为$0.4\\,\\mathrm{A}$，则电阻R的功率</p><p>$PR=I22R=(0.4\\,\\mathrm{A})2$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.009.png\" width=\"12\" height=\"13\" class=\"math-img\">$10\\,\\mathrm{\\Omega }=1.6\\,\\mathrm{W}$</p><p>故C正确，不符合题意；</p><p>D．由AB知， $I1=0.6\\,\\mathrm{A}$，$I2=0.4\\,\\mathrm{A}$，则</p><p>$I1:I2=0.6\\,\\mathrm{A}:0.4\\,\\mathrm{A}=3:2$</p><p>故D错误，符合题意。</p><p>故选D。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压$12\\,\\mathrm{V}$且保持不变，灯丝电阻不随温度变化，灯泡L的额定功率为$7.2\\,\\mathrm{W}$。当开关S1、S2都闭合时，通过灯泡的电流为I1，灯泡正常发光；当开关S1闭合S2断开时，通过灯泡的电流为I2，灯泡的功率是$3.2\\,\\mathrm{W}$，则下列计算结果不正确的是（ ）\n[图]\nA.灯泡电阻是$20\\,\\mathrm{\\Omega }$\nB.电阻R的阻值是$10\\,\\mathrm{\\Omega }$\nC.当开关S1闭合S2断开时，电阻R的的功率是$1.6\\,\\mathrm{W}$\n$D.I1:I2=9:4$",
+  "answerText": "D 【解析】\nA．当开关S1、S2都闭合时，电路为灯泡的简单电路，灯泡正常工作，电源的电压$U=12\\,\\mathrm{V}$，电路中的电流\n$I1=$[图]$=$[图]$=0.6\\,\\mathrm{A}$\n灯泡的电阻\n$RL=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$\n故A正确，不符合题意；\nB．当开关S1闭合S2断开时，灯泡和电阻R串联，电路中的电流\n$I2=$[图]$=$[图] $=0.4\\,\\mathrm{A}$\n电路中的总电阻\n$R_{\\text{总}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$\nR的阻值\n$R=R_{\\text{总}}RL=30\\,\\mathrm{\\Omega }20\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$\n故B正确，不符合题意；\nC．由B知，当开关S1闭合S2断开时，通过电阻R的电流为$0.4\\,\\mathrm{A}$，则电阻R的功率\n$PR=I22R=(0.4\\,\\mathrm{A})2$[图]$10\\,\\mathrm{\\Omega }=1.6\\,\\mathrm{W}$\n故C正确，不符合题意；\nD．由AB知， $I1=0.6\\,\\mathrm{A}$，$I2=0.4\\,\\mathrm{A}$，则\n$I1:I2=0.6\\,\\mathrm{A}:0.4\\,\\mathrm{A}=3:2$\n故D错误，符合题意。\n故选D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_ST/SYS202009210605308545378050_ST.001.png",
+      "local": "images/f1/f10214f9cddb8a7ca4a83fd37bff51d17b2ade8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.001.png",
+      "local": "images/0c/0c05355648c2c61487503d3f6241d84cde9be8ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.002.png",
+      "local": "images/67/679d96e24943802ba629cd233df2bcda7b13e5fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.003.png",
+      "local": "images/f0/f000c1a5eef339b409aa59a33798d27754dbd5a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.004.png",
+      "local": "images/12/12c8b5bab54ad01d4333d00388ce0c4eefb1b6c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.005.png",
+      "local": "images/5c/5c779617e0ab924565e3b384462e04e837ca56f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.006.png",
+      "local": "images/8c/8c16dfd0a1df5d27426d2d957cb2b4b31d5f11ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.007.png",
+      "local": "images/7f/7f38f813c3121111422a7ffe9c3597d51b69bcc8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.008.png",
+      "local": "images/2f/2fcffc5bad6fe846345af6ce45aa7a8a12755c0c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/09/21/06/6fbf440f/SYS202009210605308545378050_DA/SYS202009210605308545378050_DA.009.png",
+      "local": "images/5d/5dc7a24c9ac191eada794bf66385d180ce4a0eaa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a40fd8ecf5b5616d30a161a3bfce133f",
+  "textHash": "c2645d6509b4bd05338f",
+  "crawledAt": "2026-12-12T09:20:39.960Z"
+}

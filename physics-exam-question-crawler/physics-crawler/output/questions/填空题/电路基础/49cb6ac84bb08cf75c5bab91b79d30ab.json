@@ -1,0 +1,41 @@
+{
+  "id": "49cb6ac84bb08cf75c5bab91b79d30ab",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省盐城市东台市中考物理仿真考试试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图是一个玩具汽车上的控制电路，小明对其进行测量和研究发现：电动机的线圈电阻为$1\\,\\mathrm{\\Omega }$，保护电阻R为$4\\,\\mathrm{\\Omega }$，当闭合开关S后，两电压表的示数分别为$6\\,\\mathrm{V}$和$2\\,\\mathrm{V}$，则电路中的电流为<u> </u>A，电动机的功率为<u> </u>W．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080019_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>分析电路图，电动机和电阻R串联，电压表$\\mathrm{V_{1}}$测量的是电源电压，电压表$\\mathrm{V_{2}}$测量的是电阻R两端的电压，根据欧姆定律求电路中的电流，再根据$P=UI$求电动机的电功率．<br><em>解答：</em>解：如图，电动机和电阻R串联，<br>∵$U_{R}=2\\,\\mathrm{V}$，$U=6\\,\\mathrm{V}$，<br>∴$U_{M}=U-U_{R}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080019_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080019_DA/1.png\">$=0.5\\,\\mathrm{A}$，<br>电动机的功率：<br>$P=U_{M}I=4\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=2\\,\\mathrm{W}$．<br>故答案为：0.5，2．<br><em>点评：</em>本题考查了学生对欧姆定律、电功率公式的掌握和运用，注意电动机不是纯电阻用电器．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图是一个玩具汽车上的控制电路，小明对其进行测量和研究发现：电动机的线圈电阻为$1\\,\\mathrm{\\Omega }$，保护电阻R为$4\\,\\mathrm{\\Omega }$，当闭合开关S后，两电压表的示数分别为$6\\,\\mathrm{V}$和$2\\,\\mathrm{V}$，则电路中的电流为 A，电动机的功率为 W．\n[图]",
+  "answerText": "分析：分析电路图，电动机和电阻R串联，电压表$\\mathrm{V_{1}}$测量的是电源电压，电压表$\\mathrm{V_{2}}$测量的是电阻R两端的电压，根据欧姆定律求电路中的电流，再根据$P=UI$求电动机的电功率．\n解答：解：如图，电动机和电阻R串联，\n∵$U_{R}=2\\,\\mathrm{V}$，$U=6\\,\\mathrm{V}$，\n∴$U_{M}=U-U_{R}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n电路中的电流：\nI=[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n电动机的功率：\n$P=U_{M}I=4\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=2\\,\\mathrm{W}$．\n故答案为：0.5，2．\n点评：本题考查了学生对欧姆定律、电功率公式的掌握和运用，注意电动机不是纯电阻用电器．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080019_ST/images0.png",
+      "local": "images/93/93cbb50ca602ff624b8a6cb6b151748ca6338084.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080019_DA/0.png",
+      "local": "images/9c/9c5175b94729c22010222419c16e674e432e1cda.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143138385408041/SYS201310241431383854080019_DA/1.png",
+      "local": "images/13/1352e7f8897743c580ca4b6e0b649e6c700197fe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_49cb6ac84bb08cf75c5bab91b79d30ab",
+  "textHash": "4e5a8b22f5f30b8dece5",
+  "crawledAt": "2026-12-12T09:47:35.319Z"
+}

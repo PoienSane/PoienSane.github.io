@@ -1,0 +1,49 @@
+{
+  "id": "b7d2e1b1a8c4407c1415858bb6199459",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年福建省福州市中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小波班上有一台饮水机，它的铭牌如右表，工作电路如图所示，$S_{}$是温控开关，可以自动控制饮水机的加热或保温状态．问：<br>（1）将$1.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$90^\\circ\\mathrm{C}$，水吸收的热量是多少？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$]<br>（2）饮水机在加热状态下正常工作$15\\,\\mathrm{min}$，消耗的电能是多少？<br>（3）若在保温状态下，饮水机消耗的功率是$44\\,\\mathrm{W}$，则$\\mathrm{R_{2}}$的阻值是多少？<br><table><tbody><tr><td>热水箱容量</td><td>$1.5\\,\\mathrm{L}$</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>加热功率</td><td>$550\\,\\mathrm{W}$</td></tr></tbody></table><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道水的质量、水的比热容、水的初温和末温，利用吸热公式$Q_{\\text{吸}}=cm\\Delta t$求水吸收的热量；<br>（2）由铭牌知道加热功率，利用$W=Pt$求正常工作$15\\,\\mathrm{min}$消耗的电能；<br>（3）当$S_{}$断开时，电路中只有$\\mathrm{R_{2}}$，电阻较大，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/0.png\">可知，此时电功率较小，处于保温状态，知道保温功率，利用P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/1.png\">求$\\mathrm{R_{2}}$的阻值大小．<br><em>解答：</em>解：（1）水吸收的热量：<br>$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$90^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）<br>$=4.41\\times l0^{5}\\,\\mathrm{J}$；<br>（2）饮水机加热时消耗的电能：<br>$W=Pt=550\\,\\mathrm{W}\\times 15\\times 60\\,\\mathrm{s}=4.95\\times 10^{5}\\,\\mathrm{J}$；<br>（3）当$S_{}$断开时，电路中只有$\\mathrm{R_{2}}$，总功率较小，为保温状态，<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/3.png\">$=1100\\,\\mathrm{\\Omega }$．<br>答：（1）将$1.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$90^\\circ\\mathrm{C}$，水吸收的热量是$4.41\\times l0^{5}\\,\\mathrm{J}$；<br>（2）饮水机在加热状态下正常工作$15\\,\\mathrm{min}$，消耗的电能是$4.95\\times 10^{5}\\,\\mathrm{J}$；<br>（3）$\\mathrm{R_{2}}$的阻值是$1100\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了学生对吸热公式、电功率的公式的掌握和运用，是一道电学与热学的综合应用题，与生活实际相联系，属于中考常见题型．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小波班上有一台饮水机，它的铭牌如右表，工作电路如图所示，$S_{}$是温控开关，可以自动控制饮水机的加热或保温状态．问：\n（1）将$1.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$90^\\circ\\mathrm{C}$，水吸收的热量是多少？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$]\n（2）饮水机在加热状态下正常工作$15\\,\\mathrm{min}$，消耗的电能是多少？\n（3）若在保温状态下，饮水机消耗的功率是$44\\,\\mathrm{W}$，则$\\mathrm{R_{2}}$的阻值是多少？\n热水箱容量 | $1.5\\,\\mathrm{L}$ | \n额定电压 | $220\\,\\mathrm{V}$ | \n加热功率 | $550\\,\\mathrm{W}$ | \n[图]",
+  "answerText": "分析：（1）知道水的质量、水的比热容、水的初温和末温，利用吸热公式$Q_{\\text{吸}}=cm\\Delta t$求水吸收的热量；\n（2）由铭牌知道加热功率，利用$W=Pt$求正常工作$15\\,\\mathrm{min}$消耗的电能；\n（3）当$S_{}$断开时，电路中只有$\\mathrm{R_{2}}$，电阻较大，根据P=[图]可知，此时电功率较小，处于保温状态，知道保温功率，利用P=[图]求$\\mathrm{R_{2}}$的阻值大小．\n解答：解：（1）水吸收的热量：\n$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$90^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）\n$=4.41\\times l0^{5}\\,\\mathrm{J}$；\n（2）饮水机加热时消耗的电能：\n$W=Pt=550\\,\\mathrm{W}\\times 15\\times 60\\,\\mathrm{s}=4.95\\times 10^{5}\\,\\mathrm{J}$；\n（3）当$S_{}$断开时，电路中只有$\\mathrm{R_{2}}$，总功率较小，为保温状态，\n$R_{2}=$[图]$=$[图]$=1100\\,\\mathrm{\\Omega }$．\n答：（1）将$1.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$90^\\circ\\mathrm{C}$，水吸收的热量是$4.41\\times l0^{5}\\,\\mathrm{J}$；\n（2）饮水机在加热状态下正常工作$15\\,\\mathrm{min}$，消耗的电能是$4.95\\times 10^{5}\\,\\mathrm{J}$；\n（3）$\\mathrm{R_{2}}$的阻值是$1100\\,\\mathrm{\\Omega }$．\n点评：本题考查了学生对吸热公式、电功率的公式的掌握和运用，是一道电学与热学的综合应用题，与生活实际相联系，属于中考常见题型．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_ST/images0.png",
+      "local": "images/63/638dd590790ae3eb4cddf5bf6f9d4af8ad7804c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/0.png",
+      "local": "images/7a/7adb67477eb692ef276d77576686f46fcf9f0085.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/1.png",
+      "local": "images/f0/f0ce0d3e6839b39020f777935527e6d9602eb145.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/2.png",
+      "local": "images/99/9960f500688948a8b82677c8d3f4bc395671359d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311024133366366/SYS201310231102413336636024_DA/3.png",
+      "local": "images/37/376a83c39bc68032f5528dc8f89a4522b92f0b4a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b7d2e1b1a8c4407c1415858bb6199459",
+  "textHash": "0313db41f2f980fd4ae9",
+  "crawledAt": "2026-12-12T09:40:05.646Z"
+}

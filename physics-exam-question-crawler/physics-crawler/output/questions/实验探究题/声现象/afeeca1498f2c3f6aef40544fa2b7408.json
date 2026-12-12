@@ -1,0 +1,37 @@
+{
+  "id": "afeeca1498f2c3f6aef40544fa2b7408",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "声现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>船上的声呐发出的超声波以$1500\\,\\mathrm{m/s}$的速度从海面射向海底，海底再将超声波反射回来，经$6\\,\\mathrm{s}$声呐收到反射回来的超声波，则海底的深度为多少？这种方法叫回声测距．利用这种方法能测量月亮到地球的距离吗？为什么？（要写出必要的公式和解题过程）</p></strong>",
+  "options": [],
+  "answer": "解： <br>（I）超声波从海面到海底用的时间：<br>t= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/15647907/SYS201702110530561408701318_DA/SYS201702110530561408701318_DA.001.png\" width=\"16\" height=\"41\"> $\\times 6\\,\\mathrm{s}=3\\,\\mathrm{s}$，<br>由v= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/15647907/SYS201702110530561408701318_DA/SYS201702110530561408701318_DA.002.png\" width=\"15\" height=\"41\"> 得该处海底的深度：<br>$s=vt=1500\\,\\mathrm{m/s}\\times 3\\,\\mathrm{s}=4500\\,\\mathrm{m}$；<br>（II）月球周围没有空气，而声音不能在真空中传播，故超声波不能到达月球，更不能利用声波的反射测出月球到地球的距离．<br>故答案为：4500；不能测量月亮到地球的距离，因为声音不能在真空中传播",
+  "analysis": "【解析】（1）知道超声波从海面到海底再返回海面的时间，可以求出超声波从海面到海底用的时间，又知道声速，利用速度公式求海底的深度．（2）超声波属于声波，声波的传播需要介质，不能在真空中传播，而月球表面是没有空气的．</p>",
+  "answerIsImage": false,
+  "stemText": "船上的声呐发出的超声波以$1500\\,\\mathrm{m/s}$的速度从海面射向海底，海底再将超声波反射回来，经$6\\,\\mathrm{s}$声呐收到反射回来的超声波，则海底的深度为多少？这种方法叫回声测距．利用这种方法能测量月亮到地球的距离吗？为什么？（要写出必要的公式和解题过程）",
+  "answerText": "解： \n（I）超声波从海面到海底用的时间：\nt= [图] $\\times 6\\,\\mathrm{s}=3\\,\\mathrm{s}$，\n由v= [图] 得该处海底的深度：\n$s=vt=1500\\,\\mathrm{m/s}\\times 3\\,\\mathrm{s}=4500\\,\\mathrm{m}$；\n（II）月球周围没有空气，而声音不能在真空中传播，故超声波不能到达月球，更不能利用声波的反射测出月球到地球的距离．\n故答案为：4500；不能测量月亮到地球的距离，因为声音不能在真空中传播 【解析】（1）知道超声波从海面到海底再返回海面的时间，可以求出超声波从海面到海底用的时间，又知道声速，利用速度公式求海底的深度．（2）超声波属于声波，声波的传播需要介质，不能在真空中传播，而月球表面是没有空气的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/15647907/SYS201702110530561408701318_DA/SYS201702110530561408701318_DA.001.png",
+      "local": "images/c3/c339bd02fdcedbff2e03d2af3891c568be449f8a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/15647907/SYS201702110530561408701318_DA/SYS201702110530561408701318_DA.002.png",
+      "local": "images/41/41e97fa1b45414e93b989a4d3857377678bcaa2a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_afeeca1498f2c3f6aef40544fa2b7408",
+  "textHash": "13084739c6da75072fb9",
+  "crawledAt": "2026-12-12T09:50:38.415Z"
+}

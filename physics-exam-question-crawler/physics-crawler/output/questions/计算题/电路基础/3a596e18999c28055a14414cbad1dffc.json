@@ -1,0 +1,69 @@
+{
+  "id": "3a596e18999c28055a14414cbad1dffc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路中，电源电压保持不变，灯L标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”的字样，$R2=12\\,\\mathrm{\\Omega }$，当S1、S2都闭合时．电流表示数为$1.2\\,\\mathrm{A}$．这时灯L正常发光（忽略温度对灯丝电阻的影响），求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_ST/SYS201708151200532413735341_ST.001.png\" width=\"148\" height=\"98\"><br>（1）电源电压；<br>（2）电阻R1的阻值；<br>（3）若将开关S1、S2都断开．此时灯L实际消耗的功率是多少？</p>",
+  "options": [],
+  "answer": "<br>（1）解：当S1、S2都闭合时，L与R1并联，电流表测干路电流， </p><p>因并联电路中各支路两端的电压相等，且灯泡正常发光，</p><p>所以，电源的电压$U=UL=12\\,\\mathrm{V}$</p><p><br>（2）解：当S1、S2都闭合时，由$P=UI$可得，通过灯泡的电流： </p><p>$IL=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.001.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.002.png\" width=\"28\" height=\"32\" class=\"math-img\"> $=1\\,\\mathrm{A}$，</p><p>因并联电路中干路电流等于各支路电流之和，</p><p>所以，通过R1的电流：</p><p>$I1=I$﹣$IL=1.2\\,\\mathrm{A}$﹣$1\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，</p><p>由I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.003.png\" width=\"10\" height=\"32\" class=\"math-img\"> 可得，R1的阻值：</p><p>$R1=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.004.png\" width=\"12\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.005.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=60\\,\\mathrm{\\Omega }$</p><p><br>（3）解：灯泡的电阻： </p><p>$RL=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.006.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.007.png\" width=\"24\" height=\"32\" class=\"math-img\"> $=12\\,\\mathrm{\\Omega }$，</p><p>将开关S1、S2都断开时，L与R2串联，</p><p>因串联电路中总电阻等于各分电阻之和，</p><p>所以，电路中的电流：</p><p>I′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.008.png\" width=\"44\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.009.png\" width=\"63\" height=\"32\" class=\"math-img\"> $=0.5\\,\\mathrm{A}$，</p><p>则灯L实际消耗的功率：</p><p>$PL=$（I'）$2RL=$（$0.5\\,\\mathrm{A}$）$2\\times 12\\,\\mathrm{\\Omega }=3\\,\\mathrm{W}$",
+  "analysis": "【解析】（1）当S1、S2都闭合时，L与R1并联，电流表测干路电流，根据并联电路中各支路两端的电压相等和额定电压下灯泡正常发光可知电源的电压；（2）当S1、S2都闭合时，根据$P=UI$求出通过灯泡的电流，根据并联电路的电流特点求出通过R1的电流，根据欧姆定律求出R1的阻值；（3）根据欧姆定律求出灯泡的电阻，将开关S1、S2都断开时，L与R2串联，根据电阻的串联和欧姆定律求出电路中的电流，根据$P=I2R$求出此时灯L实际消耗的功率．<br>【考点精析】本题主要考查了欧姆定律及其应用和电功率的计算公式的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）；计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R才能正确解答此题．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压保持不变，灯L标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”的字样，$R2=12\\,\\mathrm{\\Omega }$，当S1、S2都闭合时．电流表示数为$1.2\\,\\mathrm{A}$．这时灯L正常发光（忽略温度对灯丝电阻的影响），求： [图]\n（1）电源电压；\n（2）电阻R1的阻值；\n（3）若将开关S1、S2都断开．此时灯L实际消耗的功率是多少？",
+  "answerText": "（1）解：当S1、S2都闭合时，L与R1并联，电流表测干路电流， \n因并联电路中各支路两端的电压相等，且灯泡正常发光，\n所以，电源的电压$U=UL=12\\,\\mathrm{V}$\n（2）解：当S1、S2都闭合时，由$P=UI$可得，通过灯泡的电流： \n$IL=$ [图] $=$ [图] $=1\\,\\mathrm{A}$，\n因并联电路中干路电流等于各支路电流之和，\n所以，通过R1的电流：\n$I1=I$﹣$IL=1.2\\,\\mathrm{A}$﹣$1\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n由I= [图] 可得，R1的阻值：\n$R1=$ [图] $=$ [图] $=60\\,\\mathrm{\\Omega }$\n（3）解：灯泡的电阻： \n$RL=$ [图] $=$ [图] $=12\\,\\mathrm{\\Omega }$，\n将开关S1、S2都断开时，L与R2串联，\n因串联电路中总电阻等于各分电阻之和，\n所以，电路中的电流：\nI′$=$ [图] $=$ [图] $=0.5\\,\\mathrm{A}$，\n则灯L实际消耗的功率：\n$PL=$（I'）$2RL=$（$0.5\\,\\mathrm{A}$）$2\\times 12\\,\\mathrm{\\Omega }=3\\,\\mathrm{W}$ 【解析】（1）当S1、S2都闭合时，L与R1并联，电流表测干路电流，根据并联电路中各支路两端的电压相等和额定电压下灯泡正常发光可知电源的电压；（2）当S1、S2都闭合时，根据$P=UI$求出通过灯泡的电流，根据并联电路的电流特点求出通过R1的电流，根据欧姆定律求出R1的阻值；（3）根据欧姆定律求出灯泡的电阻，将开关S1、S2都断开时，L与R2串联，根据电阻的串联和欧姆定律求出电路中的电流，根据$P=I2R$求出此时灯L实际消耗的功率．\n【考点精析】本题主要考查了欧姆定律及其应用和电功率的计算公式的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）；计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R才能正确解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_ST/SYS201708151200532413735341_ST.001.png",
+      "local": "images/d7/d7cdcbf72022177487206fc1b5c9845f95e475fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.001.png",
+      "local": "images/93/931b8621a5f1feed497fe8523b4e90a4a4c06ecd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.002.png",
+      "local": "images/e8/e8d8206d6047dae6a1c6b95ecd44e5f8e862da0f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.003.png",
+      "local": "images/de/ded86b6253e4975a132edb7c5cc9eb1bca340cb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.004.png",
+      "local": "images/89/890261d79966515d08e75bc2c3e3aefcc41509de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.005.png",
+      "local": "images/c7/c7bd2f2f7c6220f281d21c6b929f9bf85e6ebd3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.006.png",
+      "local": "images/29/29de39862aa8c070b14e45fc00f6d4e230ddb490.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.007.png",
+      "local": "images/e7/e7811176c87de2bfe8f04143f682ede74b24e7af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.008.png",
+      "local": "images/56/56084e0b282161ec7e303f9ee7cca159761770ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200532413735341_DA/SYS201708151200532413735341_DA.009.png",
+      "local": "images/95/95d991546f288dd960fd8534321289f816328908.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3a596e18999c28055a14414cbad1dffc",
+  "textHash": "a30f3e50c1d33a394744",
+  "crawledAt": "2026-12-12T09:03:53.849Z"
+}

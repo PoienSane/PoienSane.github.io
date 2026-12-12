@@ -1,0 +1,65 @@
+{
+  "id": "371012498fc114cc17eec932dfbacdb7",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是小明所设计的电路图，其中标有“$2.7\\,\\mathrm{V}$”字样小灯泡L的电流与电压关系如图乙所示。定值电阻$R1=10\\,\\mathrm{\\Omega }$，R2由三段材料不同、横截面积相同的均匀直导体EF、FG、GH连接而成（总长度为$35\\,\\mathrm{cm}$），其中有一段是铜导体，其电阻可忽略不计，导体GH每$1\\,\\mathrm{cm}$的电阻为$1\\,\\mathrm{\\Omega }$，P是与R2接触良好并能移动的滑动触头。只闭合S、S1时，电流表示数I与滑片P向左移动距离x的关系如图丙所示，求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_ST/SYS201905040921522041381735_ST.001.png\" width=\"451\" height=\"149\"></p><p>（1）小灯泡正常发光时电阻____；</p><p>（2）电源电压____与R2的最大阻值____；</p><p>（3）若只闭合S与S2，为确保灯丝不被烧坏，滑片P向左移动距离x的最大值____。</p>",
+  "options": [],
+  "answer": "$9\\,\\mathrm{\\Omega }6\\,\\mathrm{V}20\\,\\mathrm{\\Omega }9\\,\\mathrm{cm}$",
+  "analysis": "【解析】</p><p>（1）由图乙知当灯泡两端的电压为$2.7\\,\\mathrm{V}$时的电流为$0.3\\,\\mathrm{A}$，</p><p>灯泡的电阻为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.001.png\" width=\"130\" height=\"33\" class=\"math-img\">；</p><p>（2）只闭合S、S1时，R1与R2串联，由图丙可知当滑片在E处时，只有R1接入电路，电流最大为$I=0.6\\,\\mathrm{A}$，所以电源电压为；<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.002.png\" width=\"220\" height=\"22\">；</p><p>只闭合S、S1，电流为I′$=0.2\\,\\mathrm{A}$时，滑片位于H处，滑动变阻器连入的电阻最大，R1与R2串联，根据欧姆定律可得，电路总电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.003.png\" width=\"152\" height=\"33\" class=\"math-img\">，</p><p>R2的最大阻值为；<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.004.png\" width=\"243\" height=\"22\">；</p><p>（3）只闭合S、S1时灯泡与R2串联，灯两端电压为$2.7\\,\\mathrm{V}$时，灯正常发光，所以滑动变阻器两端的电压为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.005.png\" width=\"226\" height=\"22\">，</p><p>滑动变阻器连入电路的最小电阻为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.006.png\" width=\"152\" height=\"38\" class=\"math-img\">，</p><p>滑片P从H端移到E端时出现拐点，由图象丙可知：</p><p>$GH=15\\,\\mathrm{cm}$，$FG=25\\,\\mathrm{cm}-15\\,\\mathrm{cm}=10\\,\\mathrm{cm}$，$EF=35\\,\\mathrm{cm}-25\\,\\mathrm{cm}=10\\,\\mathrm{cm}$</p><p>导体GH每$1\\,\\mathrm{cm}$的电阻为$1\\,\\mathrm{\\Omega }$且位于右端，当R2为$11\\,\\mathrm{\\Omega }$时，未接入电路的电阻为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.007.png\" width=\"118\" height=\"19\" class=\"math-img\">；</p><p>所以为确保灯丝不被烧坏，滑片P向左移动距离x的最大值为；</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.008.png\" width=\"123\" height=\"33\" class=\"math-img\">。</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是小明所设计的电路图，其中标有“$2.7\\,\\mathrm{V}$”字样小灯泡L的电流与电压关系如图乙所示。定值电阻$R1=10\\,\\mathrm{\\Omega }$，R2由三段材料不同、横截面积相同的均匀直导体EF、FG、GH连接而成（总长度为$35\\,\\mathrm{cm}$），其中有一段是铜导体，其电阻可忽略不计，导体GH每$1\\,\\mathrm{cm}$的电阻为$1\\,\\mathrm{\\Omega }$，P是与R2接触良好并能移动的滑动触头。只闭合S、S1时，电流表示数I与滑片P向左移动距离x的关系如图丙所示，求：\n[图]\n（1）小灯泡正常发光时电阻____；\n（2）电源电压____与R2的最大阻值____；\n（3）若只闭合S与S2，为确保灯丝不被烧坏，滑片P向左移动距离x的最大值____。",
+  "answerText": "$9\\,\\mathrm{\\Omega }6\\,\\mathrm{V}20\\,\\mathrm{\\Omega }9\\,\\mathrm{cm}$ 【解析】\n（1）由图乙知当灯泡两端的电压为$2.7\\,\\mathrm{V}$时的电流为$0.3\\,\\mathrm{A}$，\n灯泡的电阻为：[图]；\n（2）只闭合S、S1时，R1与R2串联，由图丙可知当滑片在E处时，只有R1接入电路，电流最大为$I=0.6\\,\\mathrm{A}$，所以电源电压为；[图]；\n只闭合S、S1，电流为I′$=0.2\\,\\mathrm{A}$时，滑片位于H处，滑动变阻器连入的电阻最大，R1与R2串联，根据欧姆定律可得，电路总电阻[图]，\nR2的最大阻值为；[图]；\n（3）只闭合S、S1时灯泡与R2串联，灯两端电压为$2.7\\,\\mathrm{V}$时，灯正常发光，所以滑动变阻器两端的电压为：[图]，\n滑动变阻器连入电路的最小电阻为：[图]，\n滑片P从H端移到E端时出现拐点，由图象丙可知：\n$GH=15\\,\\mathrm{cm}$，$FG=25\\,\\mathrm{cm}-15\\,\\mathrm{cm}=10\\,\\mathrm{cm}$，$EF=35\\,\\mathrm{cm}-25\\,\\mathrm{cm}=10\\,\\mathrm{cm}$\n导体GH每$1\\,\\mathrm{cm}$的电阻为$1\\,\\mathrm{\\Omega }$且位于右端，当R2为$11\\,\\mathrm{\\Omega }$时，未接入电路的电阻为：[图]；\n所以为确保灯丝不被烧坏，滑片P向左移动距离x的最大值为；\n[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_ST/SYS201905040921522041381735_ST.001.png",
+      "local": "images/87/87b2014bf09c56879be2313463d7f687c1bd9f43.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.001.png",
+      "local": "images/96/966cee9265d5638d4e087a73006e4c0fec34354b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.002.png",
+      "local": "images/21/2124e4c56f316458e0733f4f53082ffcc75bdfa9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.003.png",
+      "local": "images/5a/5ad454b52648cf542d3cb9058cad47fb8461c8a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.004.png",
+      "local": "images/03/0321c88d5f4277e4266d75928d4b404f852052d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.005.png",
+      "local": "images/3e/3e2275bc8726418edb04a16a59f5b2af3e7e3acf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.006.png",
+      "local": "images/43/439b619d08602f28d172e04df5d8db449fc9e877.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.007.png",
+      "local": "images/a6/a629c7334daf16f4c7af5949788e2b515ab8a777.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/04/09/0298ab02/SYS201905040921522041381735_DA/SYS201905040921522041381735_DA.008.png",
+      "local": "images/4d/4d9d3f390a057b667b16a01a4c2a9cf36111ad25.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_371012498fc114cc17eec932dfbacdb7",
+  "textHash": "148137663bff0ab301d5",
+  "crawledAt": "2026-12-11T14:05:11.161Z"
+}

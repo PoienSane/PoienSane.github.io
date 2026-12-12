@@ -1,0 +1,37 @@
+{
+  "id": "d0ad6fbba2d212308a09ca02cc366937",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年辽宁省锦州市凌海市石山中学九年级（上）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "辽宁",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在图所示的电路中，电源电压$6\\,\\mathrm{V}$，闭合开关后两灯均不发光，用电压表测量电路中a、b间电压为0，b、c间电压为$6\\,\\mathrm{V}$，则电路中的故障可能是（ ）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182315997637469/SYS201311041823159976374010_ST/images0.png\"><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182315997637469/SYS201311041823159976374010_ST/images1.png\"><br>A．$\\mathrm{L_{1}}$短路且$\\mathrm{L_{2}}$断路<br>B．$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$断路<br>C．$\\mathrm{L_{1}}$短路且$\\mathrm{L_{2}}$短路<br>D．$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$短路",
+  "options": [],
+  "answer": "<em>分析：</em>串联电路中电流只有一条路径，灯不亮，说明电路有断路．串联电路中，断开处的两端有电压，否则正常．<br>用电压表判断电路故障时，可以按照下列规律进行判断：当电压表无读数时，电压表所测范围之内出现短路，或者所测范围之外出现断路；<br>当电压表有读数（一般为电源电压）时，电压表所测范围之外出现短路，或者所测范围之内出现断路．<br><em>解答：</em>解：该电路为串联电路，闭合开关后，两灯泡都不发光，说明电路有断路； <br>用电压表逐段测量，结果是b、c间电压为$6\\,\\mathrm{V}$，且为电源电压，说明从电源的正极到b点和c点到电源的负极之间是连通的，且$\\mathrm{L_{1}}$没有分得电压，即$\\mathrm{L_{1}}$短路、在bc之间的$\\mathrm{L_{2}}$出现断路现象．<br>故选A．<br><em>点评：</em>本题考查了串联电路中断路故障的判断，注意电压表检查电路的方法：用电压表检测时，电压表有示数，说明电压表所测量的两点之间发生断路（电源除外）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图所示的电路中，电源电压$6\\,\\mathrm{V}$，闭合开关后两灯均不发光，用电压表测量电路中a、b间电压为0，b、c间电压为$6\\,\\mathrm{V}$，则电路中的故障可能是（ ）[图]\n[图]\nA．$\\mathrm{L_{1}}$短路且$\\mathrm{L_{2}}$断路\nB．$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$断路\nC．$\\mathrm{L_{1}}$短路且$\\mathrm{L_{2}}$短路\nD．$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$短路",
+  "answerText": "分析：串联电路中电流只有一条路径，灯不亮，说明电路有断路．串联电路中，断开处的两端有电压，否则正常．\n用电压表判断电路故障时，可以按照下列规律进行判断：当电压表无读数时，电压表所测范围之内出现短路，或者所测范围之外出现断路；\n当电压表有读数（一般为电源电压）时，电压表所测范围之外出现短路，或者所测范围之内出现断路．\n解答：解：该电路为串联电路，闭合开关后，两灯泡都不发光，说明电路有断路； \n用电压表逐段测量，结果是b、c间电压为$6\\,\\mathrm{V}$，且为电源电压，说明从电源的正极到b点和c点到电源的负极之间是连通的，且$\\mathrm{L_{1}}$没有分得电压，即$\\mathrm{L_{1}}$短路、在bc之间的$\\mathrm{L_{2}}$出现断路现象．\n故选A．\n点评：本题考查了串联电路中断路故障的判断，注意电压表检查电路的方法：用电压表检测时，电压表有示数，说明电压表所测量的两点之间发生断路（电源除外）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182315997637469/SYS201311041823159976374010_ST/images0.png",
+      "local": "images/01/01d3ab04923936b84a596e6e63bf1686ba449c93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182315997637469/SYS201311041823159976374010_ST/images1.png",
+      "local": "images/74/745ce777e6f193cc4776552bf23aa3a977ab58a6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d0ad6fbba2d212308a09ca02cc366937",
+  "textHash": "d98eab6491b6560fb117",
+  "crawledAt": "2026-12-12T09:17:20.585Z"
+}

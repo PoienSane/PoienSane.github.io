@@ -1,0 +1,73 @@
+{
+  "id": "876da4b07e6d772fe409c44dd35ec2b2",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是办公室和教室常用的立式饮水机，图乙为饮水机的铭牌参数，图丙为饮水机内部简化电路图。S是温控开关，R1是调节电阻，其阻值为$198\\,\\mathrm{\\Omega }$，R2是供热电阻。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_ST/SYS201906060820043827770967_ST.001.png\" width=\"123\" height=\"77\"></p><table><tbody><tr><td><p>型号</p></td><td><p>YSJ﹣66</p></td></tr><tr><td><p>额定电压</p></td><td><p>$220\\,\\mathrm{V}$</p></td></tr><tr><td><p>加热功率</p></td><td><p>$2200\\,\\mathrm{W}$</p></td></tr><tr><td><p>水箱容积</p></td><td><p>$2\\,\\mathrm{L}$</p></td></tr><tr><td><p>频率</p></td><td><p>$50\\,\\mathrm{Hz}$</p></td></tr></tbody></table><p>（1）当开关_____时（选填“断开”或“闭合”），饮水机处于加热状态。</p><p>（2）现将装满水箱的水烧开，水吸收的热量是多少_____？[水的初温为$20^\\circ\\mathrm{C}$，在1标准大气压下，$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$]</p><p>（3）当饮水机处于保温状态时，供热电阻的功率是多少_____？</p>",
+  "options": [],
+  "answer": "闭合 $6.72\\times 105\\,\\mathrm{J}$ $22\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>（1）分析电路中开关S不同状态下电路结构，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">分析饮水机工作状态；</p><p>（2）利用<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.002.png\" width=\"43\" height=\"33\" class=\"math-img\">和<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.003.png\" width=\"96\" height=\"22\" class=\"math-img\"> 计算水吸收的热量；</p><p>（3）根据加热功率求出R2的电阻，求出串联的总电阻，利用欧姆定律求电路中的电流，再利用<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.004.png\" width=\"58\" height=\"23\" class=\"math-img\"> 求供热电阻的功率。</p><p>（1）由图可知，当开关断开时，两电阻串联，电路中电阻较大；当开关闭合时，只有R2接入电路中，电路中电阻较小，</p><p>电源电压不变，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">可知，S闭合时为加热状态，S断开时为保温状态；</p><p>（2）由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.002.png\" width=\"43\" height=\"33\" class=\"math-img\"> 可得水的质量：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.005.png\" width=\"349\" height=\"23\">，</p><p>在1标准大气压下，水的沸点为$100^\\circ\\mathrm{C}$，水吸收的热量：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.006.png\" width=\"573\" height=\"26\">；</p><p>（3）当开关闭合时，R1被短路，只有R2接入电路中，此时处于加热状态，</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">得R2的阻值：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.007.png\" width=\"203\" height=\"40\">；</p><p>当开关S断开时，饮水机处于保温状态，两电阻串联，</p><p>电路的总电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.008.png\" width=\"277\" height=\"22\">，</p><p>此时电路中的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.009.png\" width=\"139\" height=\"35\" class=\"math-img\">，</p><p>则供热电阻R2的功率：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.010.png\" width=\"262\" height=\"26\"> 。</p><p>答案：(1). 闭合 (2). $6.72\\times 105\\,\\mathrm{J}$ (3). $22\\,\\mathrm{W}$</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是办公室和教室常用的立式饮水机，图乙为饮水机的铭牌参数，图丙为饮水机内部简化电路图。S是温控开关，R1是调节电阻，其阻值为$198\\,\\mathrm{\\Omega }$，R2是供热电阻。\n[图]\n型号\n | YSJ﹣66\n | \n额定电压\n | $220\\,\\mathrm{V}$\n | \n加热功率\n | $2200\\,\\mathrm{W}$\n | \n水箱容积\n | $2\\,\\mathrm{L}$\n | \n频率\n | $50\\,\\mathrm{Hz}$\n | \n（1）当开关_____时（选填“断开”或“闭合”），饮水机处于加热状态。\n（2）现将装满水箱的水烧开，水吸收的热量是多少_____？[水的初温为$20^\\circ\\mathrm{C}$，在1标准大气压下，$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$]\n（3）当饮水机处于保温状态时，供热电阻的功率是多少_____？",
+  "answerText": "闭合 $6.72\\times 105\\,\\mathrm{J}$ $22\\,\\mathrm{W}$ 【解析】\n（1）分析电路中开关S不同状态下电路结构，由[图]分析饮水机工作状态；\n（2）利用[图]和[图] 计算水吸收的热量；\n（3）根据加热功率求出R2的电阻，求出串联的总电阻，利用欧姆定律求电路中的电流，再利用[图] 求供热电阻的功率。\n（1）由图可知，当开关断开时，两电阻串联，电路中电阻较大；当开关闭合时，只有R2接入电路中，电路中电阻较小，\n电源电压不变，由[图]可知，S闭合时为加热状态，S断开时为保温状态；\n（2）由[图] 可得水的质量：[图]，\n在1标准大气压下，水的沸点为$100^\\circ\\mathrm{C}$，水吸收的热量：\n[图]；\n（3）当开关闭合时，R1被短路，只有R2接入电路中，此时处于加热状态，\n由[图]得R2的阻值：[图]；\n当开关S断开时，饮水机处于保温状态，两电阻串联，\n电路的总电阻：[图]，\n此时电路中的电流：[图]，\n则供热电阻R2的功率：[图] 。\n答案：(1). 闭合 (2). $6.72\\times 105\\,\\mathrm{J}$ (3). $22\\,\\mathrm{W}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_ST/SYS201906060820043827770967_ST.001.png",
+      "local": "images/4b/4bc99bf78d52c3c378335cf21094b67346d5f847.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.001.png",
+      "local": "images/eb/ebf934070a1b6158244b693865dbbba31a271625.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.002.png",
+      "local": "images/34/3483068bec8d9b239a58ea3044ea93a1c1cfaa26.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.003.png",
+      "local": "images/27/27bb1aaf8ad0385766f31c28af5ad16bf91cf33c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.004.png",
+      "local": "images/3b/3bd0a30462237c4c6ccc3ec221e5ce5849205a8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.005.png",
+      "local": "images/9a/9a9126530509299b5b22cc921ef81e4b224df705.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.006.png",
+      "local": "images/c0/c0334a8c5119a074bf48aa76f9149e454814a1e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.007.png",
+      "local": "images/e6/e6ac210a493e625a643db8723daa7b6eaa2eee6a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.008.png",
+      "local": "images/98/9882c0fd3f2c37769f900df8de66fdff962b555f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.009.png",
+      "local": "images/03/03626179f2a85fb1929ef8a82f471a87bd048382.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/e7116c33/SYS201906060820043827770967_DA/SYS201906060820043827770967_DA.010.png",
+      "local": "images/7a/7a5b7554d9a61f89b47084fd72730d05b58586a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_876da4b07e6d772fe409c44dd35ec2b2",
+  "textHash": "baffa5afbeda0c2ea2c4",
+  "crawledAt": "2026-12-11T14:04:34.042Z"
+}

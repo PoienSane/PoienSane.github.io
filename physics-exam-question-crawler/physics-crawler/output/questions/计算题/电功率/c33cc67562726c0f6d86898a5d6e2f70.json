@@ -1,0 +1,33 @@
+{
+  "id": "c33cc67562726c0f6d86898a5d6e2f70",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201207/34/b334db0a.png\">5月20日是“中国学生营养日”，学生的膳食结构越来越受到学校、家庭和社会的重视．妈妈为了改善小红的早餐营养，买了一台全自动豆浆机，豆浆机的工作原理示意图和铭牌如下：<br> <table> <tbody> <tr> <td colspan=\"4\">XX全自动豆浆机</td></tr> <tr> <td>型号</td> <td>JK-16B</td> <td>加热功率</td> <td>$800\\,\\mathrm{W}$</td></tr> <tr> <td>额定电压</td> <td>$220\\,\\mathrm{V}$</td> <td>电动机功率</td> <td>$150\\,\\mathrm{W}$</td></tr> <tr> <td>额定频率</td> <td>$50\\,\\mathrm{Hz}$</td> <td>额定容量</td> <td>$1.1\\,\\mathrm{L}$</td></tr></tbody></table>（1）计算豆浆机正常工作时的最大电流．<br>（2）豆浆机做一次豆浆，若电动机累计工作3分钟，电阻丝累计加热12分钟，则总共消耗多少电能？<br>（解答要求：写出依据的主要公式或变形公式，有数据代入，答案中必须明确写出数值和单位）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知豆浆机的加热功率和额定电压，根据公式I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>可求豆浆机正常工作时的最大电流．<br>（2）根据公式$W=Pt$，先求加热时消耗的电能，再求电动机工作时消耗的电能，二者之和就等于消耗的总电能．</p><p><em>解答：</em>解：<br>（1）豆浆机正常工作时的最大电流为I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$800\\,\\mathrm{W}$</td></tr><tr><td>$220\\,\\mathrm{V}$</td></tr></tbody></table>$\\approx 3.64\\,\\mathrm{A}$，<br>（2）电动机工作时消耗的电能：$W_{1}=P_{1}\\,\\mathrm{t}_{1}=150\\,\\mathrm{W}\\times 3\\times 60\\,\\mathrm{s}=27000\\,\\mathrm{J}$，<br>加热时消耗的电能：$W_{2}=P_{2}\\,\\mathrm{t}_{2}=800\\,\\mathrm{W}\\times l2\\times 60\\,\\mathrm{s}=576000\\,\\mathrm{J}$，<br>总共消耗的电能：$W_{\\text{总}}=W_{1}+W_{2}=27000\\,\\mathrm{J}+576000\\,\\mathrm{J}=603000\\,\\mathrm{J}$．<br>答：<br>（1）正常工作时，通过豆浆机的最大电流$3.64\\,\\mathrm{A}$；<br>（2）做一次豆浆总共消耗$603000\\,\\mathrm{J}$电能．</p><p><em>点评：</em>本题考查电流和消耗电能的计算，关键是公式及其变形的灵活运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]5月20日是“中国学生营养日”，学生的膳食结构越来越受到学校、家庭和社会的重视．妈妈为了改善小红的早餐营养，买了一台全自动豆浆机，豆浆机的工作原理示意图和铭牌如下：\n XX全自动豆浆机 | \n 型号 | JK-16B | 加热功率 | $800\\,\\mathrm{W}$ | \n 额定电压 | $220\\,\\mathrm{V}$ | 电动机功率 | $150\\,\\mathrm{W}$ | \n 额定频率 | $50\\,\\mathrm{Hz}$ | 额定容量 | $1.1\\,\\mathrm{L}$ | \n（1）计算豆浆机正常工作时的最大电流．\n（2）豆浆机做一次豆浆，若电动机累计工作3分钟，电阻丝累计加热12分钟，则总共消耗多少电能？\n（解答要求：写出依据的主要公式或变形公式，有数据代入，答案中必须明确写出数值和单位）",
+  "answerText": "分析：（1）已知豆浆机的加热功率和额定电压，根据公式I=P | \nU | \n可求豆浆机正常工作时的最大电流．\n（2）根据公式$W=Pt$，先求加热时消耗的电能，再求电动机工作时消耗的电能，二者之和就等于消耗的总电能．\n解答：解：\n（1）豆浆机正常工作时的最大电流为I=P | \nU | \n$=$$800\\,\\mathrm{W}$ | \n$220\\,\\mathrm{V}$ | \n$\\approx 3.64\\,\\mathrm{A}$，\n（2）电动机工作时消耗的电能：$W_{1}=P_{1}\\,\\mathrm{t}_{1}=150\\,\\mathrm{W}\\times 3\\times 60\\,\\mathrm{s}=27000\\,\\mathrm{J}$，\n加热时消耗的电能：$W_{2}=P_{2}\\,\\mathrm{t}_{2}=800\\,\\mathrm{W}\\times l2\\times 60\\,\\mathrm{s}=576000\\,\\mathrm{J}$，\n总共消耗的电能：$W_{\\text{总}}=W_{1}+W_{2}=27000\\,\\mathrm{J}+576000\\,\\mathrm{J}=603000\\,\\mathrm{J}$．\n答：\n（1）正常工作时，通过豆浆机的最大电流$3.64\\,\\mathrm{A}$；\n（2）做一次豆浆总共消耗$603000\\,\\mathrm{J}$电能．\n点评：本题考查电流和消耗电能的计算，关键是公式及其变形的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201207/34/b334db0a.png",
+      "local": "images/df/df55a470f9b0da823ba2aac3f7a00042aec53dd3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c33cc67562726c0f6d86898a5d6e2f70",
+  "textHash": "fb605dae9f6d479f0099",
+  "crawledAt": "2026-12-12T09:16:24.793Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "8f6c2a104f6733d7b51ec186a151d8c9",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6956c51472.png\">如图所示，甲是密闭容器装满水，乙是将容器倒翻，放于水平面上，则容器对支持面的压强将：</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "不变"
+    },
+    {
+      "label": "B",
+      "html": "变小"
+    },
+    {
+      "label": "C",
+      "html": "变大"
+    },
+    {
+      "label": "D",
+      "html": "都有可能"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：水平地面上静止的物体，地面受到的压力等于其重力，比较压力和接触面积的大小，利用p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">即可得出支持面受到压强的大小．<br>解答：根据图示可知，甲乙两种情况对支持面的压力都等于水和容器的重力，故压力相等；并且甲与地面的接触面大于乙与地面的接触面积，由p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">可知，乙对地面的压强大于甲对地面的压强．<br>故选C．<br>点评：本题考查压强公式的应用，属于基础知识的考查，比较简单．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，甲是密闭容器装满水，乙是将容器倒翻，放于水平面上，则容器对支持面的压强将：",
+  "answerText": "C 分析：水平地面上静止的物体，地面受到的压力等于其重力，比较压力和接触面积的大小，利用p=[图]即可得出支持面受到压强的大小．\n解答：根据图示可知，甲乙两种情况对支持面的压力都等于水和容器的重力，故压力相等；并且甲与地面的接触面大于乙与地面的接触面积，由p=[图]可知，乙对地面的压强大于甲对地面的压强．\n故选C．\n点评：本题考查压强公式的应用，属于基础知识的考查，比较简单．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6956c51472.png",
+      "local": "images/2e/2ebfa104622de51c80a147f56f8fefc72512be26.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8f6c2a104f6733d7b51ec186a151d8c9",
+  "textHash": "bd136e839c76a0d6b468",
+  "crawledAt": "2026-12-12T09:44:13.776Z"
+}

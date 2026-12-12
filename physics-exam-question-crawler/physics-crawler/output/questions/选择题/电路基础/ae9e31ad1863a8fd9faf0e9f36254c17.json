@@ -1,0 +1,37 @@
+{
+  "id": "ae9e31ad1863a8fd9faf0e9f36254c17",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第14章 欧姆定律》2010年单元测试卷（1）（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "图所示的电路中，A、B两点间电压U保持不变，当滑动变阻器的滑片P向a端移动时，电流表示数将会（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175613681094867/SYS201311041756136810948005_ST/images0.png\"><br>A．变小<br>B．变大<br>C．不变<br>D．无法判断",
+  "options": [],
+  "answer": "<em>分析：</em>分析电路图，确认电路的连接方式，利用欧姆定律分析电流表的示数变化．",
+  "analysis": "<em>解答：</em>解：如图，定值电阻与aP串联，电阻bP被电流表短路，电流表测量电流中的电流，当滑片向a端移动时，滑动变阻器接入电路中的阻值减小，串联电路中总电阻等于各电阻之和，故电路中的总电阻减小；又因为电源电压不变，由I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175613681094867/SYS201311041756136810948005_DA/0.png\">可得，电路中的电流变大，因此电流表示数变大．<br>故选B．<br><em>点评：</em>本题考查了欧姆定律、串联电路中电阻的关系、滑动变阻器的变阻原理，虽知识点多，但都属于基础知识，难度不大．",
+  "answerIsImage": false,
+  "stemText": "图所示的电路中，A、B两点间电压U保持不变，当滑动变阻器的滑片P向a端移动时，电流表示数将会（ ）\n[图]\nA．变小\nB．变大\nC．不变\nD．无法判断",
+  "answerText": "分析：分析电路图，确认电路的连接方式，利用欧姆定律分析电流表的示数变化． 解答：解：如图，定值电阻与aP串联，电阻bP被电流表短路，电流表测量电流中的电流，当滑片向a端移动时，滑动变阻器接入电路中的阻值减小，串联电路中总电阻等于各电阻之和，故电路中的总电阻减小；又因为电源电压不变，由I=[图]可得，电路中的电流变大，因此电流表示数变大．\n故选B．\n点评：本题考查了欧姆定律、串联电路中电阻的关系、滑动变阻器的变阻原理，虽知识点多，但都属于基础知识，难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175613681094867/SYS201311041756136810948005_ST/images0.png",
+      "local": "images/fe/fe50eca7038caf6c81fb9f9d693e4c3761b776ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175613681094867/SYS201311041756136810948005_DA/0.png",
+      "local": "images/92/920dead0355bc16883371d6cb0f8d0a0b98432b7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ae9e31ad1863a8fd9faf0e9f36254c17",
+  "textHash": "33140774bca85f6d9536",
+  "crawledAt": "2026-12-12T09:57:32.860Z"
+}

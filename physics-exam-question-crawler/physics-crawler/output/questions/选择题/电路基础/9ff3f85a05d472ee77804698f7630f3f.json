@@ -1,0 +1,33 @@
+{
+  "id": "9ff3f85a05d472ee77804698f7630f3f",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/85/15e81770.png\">给出下列实验器材：电流表（0～$0.6\\,\\mathrm{A}$，0～$3\\,\\mathrm{A}$）1只，电压表（0～$3\\,\\mathrm{V}$，0～$15\\,\\mathrm{V}$）1只，滑动变阻器（0～$10\\,\\mathrm{\\Omega }$）1只，电源（$6\\,\\mathrm{V}$）1个，开关1个，导线若干，用上述规格的仪器测量阻值约$8\\,\\mathrm{\\Omega }$的电阻，要求实验时电表不超过其量程，且表的指针能超过表面刻度盘的中线（或靠近中线）．<br>（1）电流表应选用0～$0.6\\,\\mathrm{A}0$～$0.6\\,\\mathrm{A}$量程，电压表选用0～$3\\,\\mathrm{V}0$～$3\\,\\mathrm{V}$量程．<br>（2）实验中滑动变阻器的阻值应不小于$8\\,\\mathrm{\\Omega }8\\,\\mathrm{\\Omega }$．<br>（3）下列必要的实验步骤，合理排列的顺序是EGFAHDBCEGFAHDBC<br>A．闭合开关；<br>B．将测量出的数值填入表格中；<br>C．计算被测电阻的阻值；<br>D．读出电表所示的数；<br>E．断开开关；<br>F．将滑动变阻器的阻值调到最大处；<br>G．按电路图连接电路；<br>H．调节滑动变阻器，使电流表和电压表的指针指示合适的数值．<br>（4）如果测量时，电流表和电压表示数如图所示，被测电阻为$5.2\\,\\mathrm{\\Omega }5.2\\,\\mathrm{\\Omega }$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据要求结合电阻两端的最大电压及电路中的最大电流选择电压表和电流表的量程；<br>（2）根据电流表和电压表的量程，结合串联电路中电流、电压的关系及欧姆定律进行计算；<br>（3）主要步骤是连接电路、实验、记录数据、分析数据，注意连接电路时开关断开，闭合开关前，将滑动变阻器的滑片移至最大阻值处；<br>（4）确定电压表、电流表的量程和分度值，读出电压和电流值，根据R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>计算出其电阻值．</p><p><em>解答：</em>解：（1）电源电压为$6\\,\\mathrm{V}$，未到$15\\,\\mathrm{V}$的一半，所以电压表应选择0～$3\\,\\mathrm{V}$的量程；<br>电阻的阻值约为$8\\,\\mathrm{\\Omega }$，电路中的最大电流约为：<br>I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$8\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.75\\,\\mathrm{A}$，未到$3\\,\\mathrm{A}$的一半，所以电流表应选择0～$0.6\\,\\mathrm{A}$的量程；<br>（2）当电流表的示数为$0.6\\,\\mathrm{A}$时，此时电压表的示数为$U_{R}=IR=0.6\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，已超过了电压表的量程，所以电阻两端的最大电压为$3\\,\\mathrm{V}$；<br>此时电路中的电流I=<table><tbody><tr><td>UR</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$8\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.375\\,\\mathrm{A}$；<br>滑动变阻器与电阻串联，所以滑动变阻器两端的电压$U_{\\text{滑}}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，$I_{\\text{滑}}=I=0.375\\,\\mathrm{A}$；<br>滑动变阻器的阻值为：$R_{\\text{滑}}=$<table><tbody><tr><td>U滑</td></tr><tr><td>I滑</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$0.375\\,\\mathrm{A}$</td></tr></tbody></table>$=8\\,\\mathrm{\\Omega }$；<br>则滑动变阻器的最小电阻为$8\\,\\mathrm{\\Omega }$；<br>（3）在连接电路前，开关应断开，按电路图连接电路，在闭合开关前，将滑动变阻器的滑片移至最大阻值处，然后进行实验，测量数据并记录，最后进行数据分析得出结论，所以顺序应为EGFAHDBC；<br>（4）由图知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，示数为$0.5\\,\\mathrm{A}$；<br>电压表的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{V}$，示数为$2.6\\,\\mathrm{V}$；<br>则R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.6\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=5.2\\,\\mathrm{\\Omega }$．<br>故答案为：（1）0～$0.6\\,\\mathrm{A}$；0～$3\\,\\mathrm{V}$；<br>（2）$8\\,\\mathrm{\\Omega }$；<br>（3）EGFAHDBC；<br>（4）$5.2\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>此题是测量电阻的阻值实验，考查了电压表、电流表量程的选择、读数及电阻的计算，同时考查了实验过程及实验过程中应注意的问题，还涉及到了串联电路中电流、电压的关系及欧姆定律的应用，在电学实验中难度稍大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]给出下列实验器材：电流表（0～$0.6\\,\\mathrm{A}$，0～$3\\,\\mathrm{A}$）1只，电压表（0～$3\\,\\mathrm{V}$，0～$15\\,\\mathrm{V}$）1只，滑动变阻器（0～$10\\,\\mathrm{\\Omega }$）1只，电源（$6\\,\\mathrm{V}$）1个，开关1个，导线若干，用上述规格的仪器测量阻值约$8\\,\\mathrm{\\Omega }$的电阻，要求实验时电表不超过其量程，且表的指针能超过表面刻度盘的中线（或靠近中线）．\n（1）电流表应选用0～$0.6\\,\\mathrm{A}0$～$0.6\\,\\mathrm{A}$量程，电压表选用0～$3\\,\\mathrm{V}0$～$3\\,\\mathrm{V}$量程．\n（2）实验中滑动变阻器的阻值应不小于$8\\,\\mathrm{\\Omega }8\\,\\mathrm{\\Omega }$．\n（3）下列必要的实验步骤，合理排列的顺序是EGFAHDBCEGFAHDBC\nA．闭合开关；\nB．将测量出的数值填入表格中；\nC．计算被测电阻的阻值；\nD．读出电表所示的数；\nE．断开开关；\nF．将滑动变阻器的阻值调到最大处；\nG．按电路图连接电路；\nH．调节滑动变阻器，使电流表和电压表的指针指示合适的数值．\n（4）如果测量时，电流表和电压表示数如图所示，被测电阻为$5.2\\,\\mathrm{\\Omega }5.2\\,\\mathrm{\\Omega }$．",
+  "answerText": "分析：（1）根据要求结合电阻两端的最大电压及电路中的最大电流选择电压表和电流表的量程；\n（2）根据电流表和电压表的量程，结合串联电路中电流、电压的关系及欧姆定律进行计算；\n（3）主要步骤是连接电路、实验、记录数据、分析数据，注意连接电路时开关断开，闭合开关前，将滑动变阻器的滑片移至最大阻值处；\n（4）确定电压表、电流表的量程和分度值，读出电压和电流值，根据R=U | \nI | \n计算出其电阻值．\n解答：解：（1）电源电压为$6\\,\\mathrm{V}$，未到$15\\,\\mathrm{V}$的一半，所以电压表应选择0～$3\\,\\mathrm{V}$的量程；\n电阻的阻值约为$8\\,\\mathrm{\\Omega }$，电路中的最大电流约为：\nI=U | \nR | \n$=$$6\\,\\mathrm{V}$ | \n$8\\,\\mathrm{\\Omega }$ | \n$=0.75\\,\\mathrm{A}$，未到$3\\,\\mathrm{A}$的一半，所以电流表应选择0～$0.6\\,\\mathrm{A}$的量程；\n（2）当电流表的示数为$0.6\\,\\mathrm{A}$时，此时电压表的示数为$U_{R}=IR=0.6\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，已超过了电压表的量程，所以电阻两端的最大电压为$3\\,\\mathrm{V}$；\n此时电路中的电流I=UR | \nR | \n$=$$3\\,\\mathrm{V}$ | \n$8\\,\\mathrm{\\Omega }$ | \n$=0.375\\,\\mathrm{A}$；\n滑动变阻器与电阻串联，所以滑动变阻器两端的电压$U_{\\text{滑}}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，$I_{\\text{滑}}=I=0.375\\,\\mathrm{A}$；\n滑动变阻器的阻值为：$R_{\\text{滑}}=$U滑 | \nI滑 | \n$=$$3\\,\\mathrm{V}$ | \n$0.375\\,\\mathrm{A}$ | \n$=8\\,\\mathrm{\\Omega }$；\n则滑动变阻器的最小电阻为$8\\,\\mathrm{\\Omega }$；\n（3）在连接电路前，开关应断开，按电路图连接电路，在闭合开关前，将滑动变阻器的滑片移至最大阻值处，然后进行实验，测量数据并记录，最后进行数据分析得出结论，所以顺序应为EGFAHDBC；\n（4）由图知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，示数为$0.5\\,\\mathrm{A}$；\n电压表的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{V}$，示数为$2.6\\,\\mathrm{V}$；\n则R=U | \nI | \n$=$$2.6\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=5.2\\,\\mathrm{\\Omega }$．\n故答案为：（1）0～$0.6\\,\\mathrm{A}$；0～$3\\,\\mathrm{V}$；\n（2）$8\\,\\mathrm{\\Omega }$；\n（3）EGFAHDBC；\n（4）$5.2\\,\\mathrm{\\Omega }$．\n点评：此题是测量电阻的阻值实验，考查了电压表、电流表量程的选择、读数及电阻的计算，同时考查了实验过程及实验过程中应注意的问题，还涉及到了串联电路中电流、电压的关系及欧姆定律的应用，在电学实验中难度稍大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/85/15e81770.png",
+      "local": "images/1f/1f939dd79edc1cea5b88d1b57885d4594fe5bd7a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 52,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9ff3f85a05d472ee77804698f7630f3f",
+  "textHash": "5b0c22ba9f65b398ba25",
+  "crawledAt": "2026-12-12T09:15:38.739Z"
+}

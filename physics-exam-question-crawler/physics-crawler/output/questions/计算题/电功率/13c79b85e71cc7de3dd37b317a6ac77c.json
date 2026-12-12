@@ -1,0 +1,41 @@
+{
+  "id": "13c79b85e71cc7de3dd37b317a6ac77c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年天津市河东区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某电炉的额定功率是1.1kw，额定电压是22OV，接入某电路时，测得通过它的电流为$4\\,\\mathrm{A}$．求：<br>（1）电炉的电阻是多少？<br>（2）电炉的实际功率是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由额定功率及额定电压利用功率公式可求得电炉的电阻；",
+  "analysis": "（2）由功率公式$P=I^{2}R$可求得实际功率．<br><em>解答：</em>解：（1）因为$P=UI=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912022_DA/0.png\">；<br>所以电炉的电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912022_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912022_DA/2.png\">$=44\\,\\mathrm{\\Omega }$；<br>（2）电炉的实际功率P′$=I$'$^{2}R=$（$4\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=704\\,\\mathrm{W}$； <br>答：（1）电炉的电阻为$44\\,\\mathrm{\\Omega }$；（2）电炉的实际功率是$704\\,\\mathrm{W}$．<br><em>点评：</em>本题要注意额定功率与实际功率的区别，不能把$4\\,\\mathrm{A}$当成额定电流来求．",
+  "answerIsImage": false,
+  "stemText": "某电炉的额定功率是1.1kw，额定电压是22OV，接入某电路时，测得通过它的电流为$4\\,\\mathrm{A}$．求：\n（1）电炉的电阻是多少？\n（2）电炉的实际功率是多少？",
+  "answerText": "分析：（1）由额定功率及额定电压利用功率公式可求得电炉的电阻； （2）由功率公式$P=I^{2}R$可求得实际功率．\n解答：解：（1）因为$P=UI=$[图]；\n所以电炉的电阻R=[图]$=$[图]$=44\\,\\mathrm{\\Omega }$；\n（2）电炉的实际功率P′$=I$'$^{2}R=$（$4\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=704\\,\\mathrm{W}$； \n答：（1）电炉的电阻为$44\\,\\mathrm{\\Omega }$；（2）电炉的实际功率是$704\\,\\mathrm{W}$．\n点评：本题要注意额定功率与实际功率的区别，不能把$4\\,\\mathrm{A}$当成额定电流来求．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912022_DA/0.png",
+      "local": "images/10/109e3f5cf6ebc9e841c38f76f2b4ed56420e171e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912022_DA/1.png",
+      "local": "images/25/2578b746bbcc66f614c5de3b8fdc01e693ebb415.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912022_DA/2.png",
+      "local": "images/65/658190f8ad29065d51594bf157ca5ee4bf415618.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_13c79b85e71cc7de3dd37b317a6ac77c",
+  "textHash": "9ec9db0508f734a7e7b8",
+  "crawledAt": "2026-12-11T13:49:20.434Z"
+}

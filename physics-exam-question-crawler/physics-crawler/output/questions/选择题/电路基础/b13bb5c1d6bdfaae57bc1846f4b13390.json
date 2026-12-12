@@ -1,0 +1,50 @@
+{
+  "id": "b13bb5c1d6bdfaae57bc1846f4b13390",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路中，a、b、c是用来测量电流和电压的仪表，下列判断正确的是<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a31627b81.png\"></p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "a是电流表，b、c都是电压表"
+    },
+    {
+      "label": "B",
+      "html": "c是电压表，a、b都是电流表"
+    },
+    {
+      "label": "C",
+      "html": "c都是电流表"
+    },
+    {
+      "label": "D",
+      "html": "c都是电压表"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：根据电流表是串联使用，电压表是并联使用分析．<br>解答：a与电源串联，故是电流表，b与$\\mathrm{L_{2}}$串联，故也是电流表，c与$\\mathrm{L_{1}}$并联，故是电压表．<br>故选B．<br>点评：本题考查了电流表和电压表的使用．此类题主要看电表与用电器的连接方式是什么，若与用电器或电源串联则是电流表，若与用电器或电源并联则是电压表．",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，a、b、c是用来测量电流和电压的仪表，下列判断正确的是[图]",
+  "answerText": "B 分析：根据电流表是串联使用，电压表是并联使用分析．\n解答：a与电源串联，故是电流表，b与$\\mathrm{L_{2}}$串联，故也是电流表，c与$\\mathrm{L_{1}}$并联，故是电压表．\n故选B．\n点评：本题考查了电流表和电压表的使用．此类题主要看电表与用电器的连接方式是什么，若与用电器或电源串联则是电流表，若与用电器或电源并联则是电压表．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a31627b81.png",
+      "local": "images/b4/b426a81739497f3c4dca8d15aa85efcb43fd96a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b13bb5c1d6bdfaae57bc1846f4b13390",
+  "textHash": "2f99cbcd3813b21664a6",
+  "crawledAt": "2026-12-12T09:36:32.422Z"
+}

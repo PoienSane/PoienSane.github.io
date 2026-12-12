@@ -1,0 +1,45 @@
+{
+  "id": "f7aca9c6060734c475fd894e6d8d9c0b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，已知重为$10\\,\\mathrm{N}$的长方体木块静止在水面上，浸入在水中的体积占木块总体积的4/5（g取$10\\,\\mathrm{N/kg}$）。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_ST/SYS201712301049036694983035_ST.001.png\" width=\"153\" height=\"183\"></p><p>（1）求木块所受到的浮力大小；</p><p>（2）若木块下表面所处的深度为0.2米，求木块下表面受到水的压强；</p><p>（3）若要将木块全部浸没水中，求至少需要施加多大的压力。</p>",
+  "options": [],
+  "answer": "（1）$10\\,\\mathrm{N}$ （2）$2\\times 103\\,\\mathrm{Pa}$ （3）$2.5\\,\\mathrm{N}$",
+  "analysis": "【解析】</p><p>试题分析：（1）因为木块是漂浮，浮力等于重力。$F_{\\text{浮}}=G_{\\text{木}}=10\\,\\mathrm{N}$。</p><p>（2）根据液体压强公式$P=\\rho _{\\text{水}}gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=2\\times 103\\,\\mathrm{Pa}$；</p><p>（3）根据阿基米德原理求出V排，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_DA/SYS201712301049036694983035_DA.001.png\" width=\"314\" height=\"49\">；</p><p>则木块的总体积<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_DA/SYS201712301049036694983035_DA.002.png\" width=\"176\" height=\"42\">；</p><p>如果木全部浸没，受到的浮力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_DA/SYS201712301049036694983035_DA.003.png\" width=\"415\" height=\"27\"></p><p>全浸没时，受到的竖直向下的重力、竖直向上的浮力、竖直向下的压力，</p><p>因此要施加向下的压力$F=12.5\\,\\mathrm{N}-10\\,\\mathrm{N}=2.5\\,\\mathrm{N}$</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，已知重为$10\\,\\mathrm{N}$的长方体木块静止在水面上，浸入在水中的体积占木块总体积的4/5（g取$10\\,\\mathrm{N/kg}$）。\n[图]\n（1）求木块所受到的浮力大小；\n（2）若木块下表面所处的深度为0.2米，求木块下表面受到水的压强；\n（3）若要将木块全部浸没水中，求至少需要施加多大的压力。",
+  "answerText": "（1）$10\\,\\mathrm{N}$ （2）$2\\times 103\\,\\mathrm{Pa}$ （3）$2.5\\,\\mathrm{N}$ 【解析】\n试题分析：（1）因为木块是漂浮，浮力等于重力。$F_{\\text{浮}}=G_{\\text{木}}=10\\,\\mathrm{N}$。\n（2）根据液体压强公式$P=\\rho _{\\text{水}}gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=2\\times 103\\,\\mathrm{Pa}$；\n（3）根据阿基米德原理求出V排，[图]；\n则木块的总体积[图]；\n如果木全部浸没，受到的浮力[图]\n全浸没时，受到的竖直向下的重力、竖直向上的浮力、竖直向下的压力，\n因此要施加向下的压力$F=12.5\\,\\mathrm{N}-10\\,\\mathrm{N}=2.5\\,\\mathrm{N}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_ST/SYS201712301049036694983035_ST.001.png",
+      "local": "images/b3/b3320ced3149cb5750598f13d41c9be902f09643.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_DA/SYS201712301049036694983035_DA.001.png",
+      "local": "images/78/785a66c0e0b712ece9306dd22276e04418fb9d8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_DA/SYS201712301049036694983035_DA.002.png",
+      "local": "images/aa/aaf40eddf96c0d33de55e8f44475a992197ed8c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/82615379/SYS201712301049036694983035_DA/SYS201712301049036694983035_DA.003.png",
+      "local": "images/63/6352f5048a388582d03e7bf1a9b7b43fbea7513b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f7aca9c6060734c475fd894e6d8d9c0b",
+  "textHash": "3d1ecef48163d5eb840c",
+  "crawledAt": "2026-12-12T09:00:36.392Z"
+}

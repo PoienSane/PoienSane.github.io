@@ -1,0 +1,50 @@
+{
+  "id": "f45184d3c3b4b8452534db471779041f",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，当开关K闭合后，电流表<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201403/5325839d6bd09.png\"></p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$\\mathrm{A_{1}}$表损坏"
+    },
+    {
+      "label": "B",
+      "html": "$\\mathrm{A_{2}}$表损坏"
+    },
+    {
+      "label": "C",
+      "html": "$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$表都损坏"
+    },
+    {
+      "label": "D",
+      "html": "$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$表都不损坏"
+    }
+  ],
+  "answer": "B",
+  "analysis": "由于电流表$\\mathrm{A_{2}}$直接连到了电源两极上，当开关闭合后构成短路，电流表$\\mathrm{A_{2}}$可能会由于电流过大而烧坏。而在灯泡和$\\mathrm{A_{1}}$支路上几乎无电流通过，所以灯泡不亮，$\\mathrm{A_{1}}$无示数更不会损坏。",
+  "answerIsImage": false,
+  "stemText": "如图所示，当开关K闭合后，电流表\n[图]",
+  "answerText": "B 由于电流表$\\mathrm{A_{2}}$直接连到了电源两极上，当开关闭合后构成短路，电流表$\\mathrm{A_{2}}$可能会由于电流过大而烧坏。而在灯泡和$\\mathrm{A_{1}}$支路上几乎无电流通过，所以灯泡不亮，$\\mathrm{A_{1}}$无示数更不会损坏。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201403/5325839d6bd09.png",
+      "local": "images/90/90adb21894bcd3d46b330279cab211f59ef8861b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_f45184d3c3b4b8452534db471779041f",
+  "textHash": "73d7f13e53088e0c9798",
+  "crawledAt": "2026-12-12T10:01:23.056Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "002932f1119bd37869949f407d37f2ec",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>丹东市政府“为民办的15件实事”之一的“双万户”燃气改造工程正迅速推进．<br>（1）已知燃气的热值为$4\\times 10^{7}\\,\\mathrm{J/m^{3}}$，燃气的密度为$1.2\\,\\mathrm{kg/m^{3}}$，求完全燃烧多少千克燃气可放出$8.4\\times 10^{5}\\,\\mathrm{J}$的热量．<br>（2）如果这些热量全部被水吸收，则可以使质量为$2.5\\,\\mathrm{kg}$、初温为$15^\\circ\\mathrm{C}$的水温度升高到多少摄氏度？[水的比热容$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]<br>（3）将加热后的水（假设质量不变）倒入暖水瓶中放在水平桌面上，若暖水瓶与桌面的接触面积为$70\\,\\mathrm{cm^{2}}$，此时暖水瓶对桌面的压强为$5\\times 10^{3}\\,\\mathrm{Pa}$．求暖水瓶的质量（$g=10\\,\\mathrm{N/kg}$）．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）燃气体积：<br>V=<img src=\"https://thumb.zyjl.cn/pic5/latex/177048.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185296.png\">$=0.021\\,\\mathrm{m^{3}}$，<br>燃气质量：<br>$m=\\rho V=1.2\\,\\mathrm{kg/m^{3}}\\times 0.021\\,\\mathrm{m^{3}}=0.0252\\,\\mathrm{kg}$；<br>（2）由$Q_{\\text{吸}}=cm$（$t-t_{0}$）得：<br>水的末温度：<br>$t=t_{0}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/19275.png\">$=15^\\circ\\mathrm{C}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/185297.png\">$=95^\\circ\\mathrm{C}$；<br>（3）暖水瓶对桌面的压力：<br>$F=PS=5\\times 10^{3}\\,\\mathrm{Pa}\\times 70\\times 10^{-4}\\,\\mathrm{m^{3}}=35\\,\\mathrm{N}$，<br>暖水瓶与水的总重力：<br>$G=F=35\\,\\mathrm{N}$，<br>暖水瓶与水的总质量：<br>$m_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168646.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185298.png\">$=3.5\\,\\mathrm{kg}$，<br>暖水瓶的质量：<br>$m_{\\text{瓶}}=m_{\\text{总}}-m=3.5\\,\\mathrm{kg}-2.5\\,\\mathrm{kg}=1\\,\\mathrm{kg}$．<br>答：（1）完全燃烧$0.0252\\,\\mathrm{kg}$燃气可放出$8.4\\times 10^{5}\\,\\mathrm{J}$的热量；<br>（2）可以使质量为$2.5\\,\\mathrm{kg}$、初温为$15^\\circ\\mathrm{C}$的水温度升高到$95^\\circ\\mathrm{C}$；<br>（3）暖水瓶的质量是$1\\,\\mathrm{kg}$．<br>分析：（1）已知燃气的热值为$4\\times 10^{7}\\,\\mathrm{J/m^{3}}$和放出$8.4\\times 10^{5}\\,\\mathrm{J}$的热量，根据V=<img src=\"https://thumb.zyjl.cn/pic5/latex/177048.png\">求出燃气体积，又知燃气的密度为$1.2\\,\\mathrm{kg/m^{3}}$，再根据$m=\\rho V$求出质量；<br>（2）已知水吸收的热量$8.4\\times 10^{5}\\,\\mathrm{J}$和水的质量$2.5\\,\\mathrm{kg}$，水的初温为$15^\\circ\\mathrm{C}$，根据式$Q_{\\text{吸}}=cm$（$t-t_{0}$）变形可求出水的末温度；<br>（3）已知接触面积为$70\\,\\mathrm{cm^{2}}$，和压强$5\\times 10^{3}\\,\\mathrm{Pa}$．根据$F=PS$可求出压力，因为压力与重力大小相等，可求出暖水瓶和水的总重力，根据$G=mg$变形可求出暖水瓶和水的总质量，又知水的质量可求出暖水瓶的质量．<br>点评：本题是一道力学和热学综合题，考查了基本的公式应用，也是热量计算试题中的典型基本题，解题时要注意比较一下$Q_{\\text{放}}=Vq$和$Q_{\\text{放}}=mq$的区别．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "丹东市政府“为民办的15件实事”之一的“双万户”燃气改造工程正迅速推进．\n（1）已知燃气的热值为$4\\times 10^{7}\\,\\mathrm{J/m^{3}}$，燃气的密度为$1.2\\,\\mathrm{kg/m^{3}}$，求完全燃烧多少千克燃气可放出$8.4\\times 10^{5}\\,\\mathrm{J}$的热量．\n（2）如果这些热量全部被水吸收，则可以使质量为$2.5\\,\\mathrm{kg}$、初温为$15^\\circ\\mathrm{C}$的水温度升高到多少摄氏度？[水的比热容$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]\n（3）将加热后的水（假设质量不变）倒入暖水瓶中放在水平桌面上，若暖水瓶与桌面的接触面积为$70\\,\\mathrm{cm^{2}}$，此时暖水瓶对桌面的压强为$5\\times 10^{3}\\,\\mathrm{Pa}$．求暖水瓶的质量（$g=10\\,\\mathrm{N/kg}$）．",
+  "answerText": "解：（1）燃气体积：\nV=[图]$=$[图]$=0.021\\,\\mathrm{m^{3}}$，\n燃气质量：\n$m=\\rho V=1.2\\,\\mathrm{kg/m^{3}}\\times 0.021\\,\\mathrm{m^{3}}=0.0252\\,\\mathrm{kg}$；\n（2）由$Q_{\\text{吸}}=cm$（$t-t_{0}$）得：\n水的末温度：\n$t=t_{0}+$[图]$=15^\\circ\\mathrm{C}+$[图]$=95^\\circ\\mathrm{C}$；\n（3）暖水瓶对桌面的压力：\n$F=PS=5\\times 10^{3}\\,\\mathrm{Pa}\\times 70\\times 10^{-4}\\,\\mathrm{m^{3}}=35\\,\\mathrm{N}$，\n暖水瓶与水的总重力：\n$G=F=35\\,\\mathrm{N}$，\n暖水瓶与水的总质量：\n$m_{\\text{总}}=$[图]$=$[图]$=3.5\\,\\mathrm{kg}$，\n暖水瓶的质量：\n$m_{\\text{瓶}}=m_{\\text{总}}-m=3.5\\,\\mathrm{kg}-2.5\\,\\mathrm{kg}=1\\,\\mathrm{kg}$．\n答：（1）完全燃烧$0.0252\\,\\mathrm{kg}$燃气可放出$8.4\\times 10^{5}\\,\\mathrm{J}$的热量；\n（2）可以使质量为$2.5\\,\\mathrm{kg}$、初温为$15^\\circ\\mathrm{C}$的水温度升高到$95^\\circ\\mathrm{C}$；\n（3）暖水瓶的质量是$1\\,\\mathrm{kg}$．\n分析：（1）已知燃气的热值为$4\\times 10^{7}\\,\\mathrm{J/m^{3}}$和放出$8.4\\times 10^{5}\\,\\mathrm{J}$的热量，根据V=[图]求出燃气体积，又知燃气的密度为$1.2\\,\\mathrm{kg/m^{3}}$，再根据$m=\\rho V$求出质量；\n（2）已知水吸收的热量$8.4\\times 10^{5}\\,\\mathrm{J}$和水的质量$2.5\\,\\mathrm{kg}$，水的初温为$15^\\circ\\mathrm{C}$，根据式$Q_{\\text{吸}}=cm$（$t-t_{0}$）变形可求出水的末温度；\n（3）已知接触面积为$70\\,\\mathrm{cm^{2}}$，和压强$5\\times 10^{3}\\,\\mathrm{Pa}$．根据$F=PS$可求出压力，因为压力与重力大小相等，可求出暖水瓶和水的总重力，根据$G=mg$变形可求出暖水瓶和水的总质量，又知水的质量可求出暖水瓶的质量．\n点评：本题是一道力学和热学综合题，考查了基本的公式应用，也是热量计算试题中的典型基本题，解题时要注意比较一下$Q_{\\text{放}}=Vq$和$Q_{\\text{放}}=mq$的区别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177048.png",
+      "local": "images/ba/ba424e6a4c6c4d756b7619d5a3f96f7ec01426b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185296.png",
+      "local": "images/1d/1dabffb87a6cb81b1233c44e6066e1b6de4f3f41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19275.png",
+      "local": "images/52/52adb2c3842ee688db8df3ca0080110d8aadaf05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185297.png",
+      "local": "images/b0/b0cf913083f5feac72ed90ac7eee3592736fe73b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168646.png",
+      "local": "images/da/dae1acbb8ca9cd0c1886c4829707955fbbea16e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185298.png",
+      "local": "images/69/693104ba02bc8f67630b204c59af12b19a5bd6c1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_002932f1119bd37869949f407d37f2ec",
+  "textHash": "600ae975374bcdff224a",
+  "crawledAt": "2026-12-12T09:06:25.338Z"
+}

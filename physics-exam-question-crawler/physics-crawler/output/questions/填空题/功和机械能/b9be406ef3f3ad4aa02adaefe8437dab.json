@@ -1,0 +1,33 @@
+{
+  "id": "b9be406ef3f3ad4aa02adaefe8437dab",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某幢楼装有“$220\\,\\mathrm{V}$、$10\\,\\mathrm{A}$”的电能表1只，其中装有“$220\\,\\mathrm{V}$、$40\\,\\mathrm{W}$”电灯20盏，“$220\\,\\mathrm{V}$、$25\\,\\mathrm{W}$”电灯泡10盏，那么最多还能装“$220\\,\\mathrm{V}$、$60\\,\\mathrm{W}$”的灯泡________盏．</p>",
+  "options": [],
+  "answer": "19",
+  "analysis": "分析：根据公式$P=UI$先求这幢楼电路的最大功率，再根据已经装的灯泡的功率求出可以再装的灯泡的总功率，进而求出灯的盏数．<br>解答：电路最大功率$P=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$；<br>已经接入的灯泡的功率$P_{1}=40\\,\\mathrm{W}\\times 20+25\\,\\mathrm{W}\\times 10=1050\\,\\mathrm{W}$；<br>可以再装n=<img src=\"https://thumb.zyjl.cn/pic5/latex/575313.png\">$\\approx 19.1$盏；<br>所以最多可以再装19盏．<br>故答案为：19．<br>点评：本题考查功率的计算，关键是公式及其变形的灵活运用，要知道用电器的总功率不能超过电能表的最大功率．",
+  "answerIsImage": false,
+  "stemText": "某幢楼装有“$220\\,\\mathrm{V}$、$10\\,\\mathrm{A}$”的电能表1只，其中装有“$220\\,\\mathrm{V}$、$40\\,\\mathrm{W}$”电灯20盏，“$220\\,\\mathrm{V}$、$25\\,\\mathrm{W}$”电灯泡10盏，那么最多还能装“$220\\,\\mathrm{V}$、$60\\,\\mathrm{W}$”的灯泡________盏．",
+  "answerText": "19 分析：根据公式$P=UI$先求这幢楼电路的最大功率，再根据已经装的灯泡的功率求出可以再装的灯泡的总功率，进而求出灯的盏数．\n解答：电路最大功率$P=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$；\n已经接入的灯泡的功率$P_{1}=40\\,\\mathrm{W}\\times 20+25\\,\\mathrm{W}\\times 10=1050\\,\\mathrm{W}$；\n可以再装n=[图]$\\approx 19.1$盏；\n所以最多可以再装19盏．\n故答案为：19．\n点评：本题考查功率的计算，关键是公式及其变形的灵活运用，要知道用电器的总功率不能超过电能表的最大功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/575313.png",
+      "local": "images/03/0367c4fee4c1c9927c8624475e93d7b2a507d9c6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b9be406ef3f3ad4aa02adaefe8437dab",
+  "textHash": "9bdb96ed7fe3951a509c",
+  "crawledAt": "2026-12-12T10:03:40.443Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "687f9fb01c66f9e2b68ae6b9a0612d27",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "专项题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电阻$R_{2}=5$ $\\Omega$，电源电压保持$4\\,\\mathrm{V}$不变，当开关S闭合时，电压表的示数为$1.5\\,\\mathrm{V}$，求：<br>（1）电阻$\\mathrm{R_{1}}$的阻值；<br>（2）通过$\\mathrm{R_{2}}$的电流．</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602072266480.png\"></p>",
+  "options": [],
+  "answer": "由题知，$U_{2}=1.5\\,\\mathrm{V}$，∵ 两电阻串联，∴$I_{1}=I_{2}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623160207338958.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602074571241.png\">$=0.3\\,\\mathrm{A}$；<br>$U_{1}=U$﹣$U_{2}=4\\,\\mathrm{V}$﹣$1.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$，∴ $R_{1}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602075781254.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602077212137.png\">$\\approx 8.3\\,\\mathrm{\\Omega }$．<br>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电阻$R_{2}=5$ $\\Omega$，电源电压保持$4\\,\\mathrm{V}$不变，当开关S闭合时，电压表的示数为$1.5\\,\\mathrm{V}$，求：\n（1）电阻$\\mathrm{R_{1}}$的阻值；\n（2）通过$\\mathrm{R_{2}}$的电流．\n [图]",
+  "answerText": "由题知，$U_{2}=1.5\\,\\mathrm{V}$，∵ 两电阻串联，∴$I_{1}=I_{2}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$；\n$U_{1}=U$﹣$U_{2}=4\\,\\mathrm{V}$﹣$1.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$，∴ $R_{1}=$[图]$=$[图]$\\approx 8.3\\,\\mathrm{\\Omega }$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602072266480.png",
+      "local": "images/ea/eaa327dc0cf7c9d2461290f41e1070ae758a24ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/20120623160207338958.png",
+      "local": "images/55/551394f0f0643f831dda49a251aaa9b41b7c71ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602074571241.png",
+      "local": "images/c4/c41d7a1e38584ebf73e2739c71944398a0440a8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602075781254.png",
+      "local": "images/37/37d13faa24152d63222deefdb176eda35af4e95b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120623/201206231602077212137.png",
+      "local": "images/fa/fa32a3711792947651cb7539538280e1737b74d0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_687f9fb01c66f9e2b68ae6b9a0612d27",
+  "textHash": "3da9d5cf58003861735e",
+  "crawledAt": "2026-12-12T08:38:45.893Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "a0c22d3e0f2bc5b018170e860c990034",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年江苏省宿迁市中考物理试卷（解析版）",
+  "year": "2005",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_ST/images0.png\">如图是一条电热毯电路的示意图，$R_{}$是发热电阻丝，R是串联在电路中的电阻，S是控温开关．电热毯标牌上标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”字样．问（不考虑温度对电阻值的影响）：<br>（1）要使电热毯处于低温挡时，开关S应处于什么状态？<br>（2）发热电阻丝$R_{}$的阻值是多大？<br>（3）当电热毯处于低温挡时，电路中的电流为$0.1\\,\\mathrm{A}$，则在$10\\,\\mathrm{s}$内电阻丝$R_{}$产生的热量是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据上图S闭合时，电路中只有$R_{}$工作，S断开时，R与$R_{}$串联在电路中，R要分去一部分电压，电热毯处于低温状态；<br>（2）根据电功率$P=UI$公式就会算出电热毯的电阻；<br>（3）根据串联电路电流相等，再由焦耳定律就会算出产生的热量．<br><em>解答：</em>解：（1）根据图示，当S闭合时，只有$R_{}$在电路中，电热毯处于高温档，当S断开时，R与$R_{}$串联在电路中，R分去一部分电压，因此电热毯处于低温状态，<br>答：要使电热毯处于低温档，开关应处于断开状态．<br>（2）根据电功率公式$P=UI=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_DA/0.png\">得$R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_DA/2.png\">$=1210$（$\\Omega$），<br>答：发热电阻丝$R_{}$的阻值是$1210\\,\\mathrm{\\Omega }$．<br>（3）串联电路中的电流相等，电阻丝$10\\,\\mathrm{s}$内产生的热量$Q=I^{2}R_{}\\,\\mathrm{t}=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 1210\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=121\\,\\mathrm{J}$，<br>答：$10\\,\\mathrm{s}$内电阻丝$R_{}$产生的热量是$121\\,\\mathrm{J}$．<br><em>点评：</em>本题考查的知识点较多，有串联电路的相关知识，电功率公式的计算，焦耳定律公式的计算，属于常见的考题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图是一条电热毯电路的示意图，$R_{}$是发热电阻丝，R是串联在电路中的电阻，S是控温开关．电热毯标牌上标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”字样．问（不考虑温度对电阻值的影响）：\n（1）要使电热毯处于低温挡时，开关S应处于什么状态？\n（2）发热电阻丝$R_{}$的阻值是多大？\n（3）当电热毯处于低温挡时，电路中的电流为$0.1\\,\\mathrm{A}$，则在$10\\,\\mathrm{s}$内电阻丝$R_{}$产生的热量是多少？",
+  "answerText": "分析：（1）根据上图S闭合时，电路中只有$R_{}$工作，S断开时，R与$R_{}$串联在电路中，R要分去一部分电压，电热毯处于低温状态；\n（2）根据电功率$P=UI$公式就会算出电热毯的电阻；\n（3）根据串联电路电流相等，再由焦耳定律就会算出产生的热量．\n解答：解：（1）根据图示，当S闭合时，只有$R_{}$在电路中，电热毯处于高温档，当S断开时，R与$R_{}$串联在电路中，R分去一部分电压，因此电热毯处于低温状态，\n答：要使电热毯处于低温档，开关应处于断开状态．\n（2）根据电功率公式$P=UI=$[图]得$R_{}=$[图]$=$[图]$=1210$（$\\Omega$），\n答：发热电阻丝$R_{}$的阻值是$1210\\,\\mathrm{\\Omega }$．\n（3）串联电路中的电流相等，电阻丝$10\\,\\mathrm{s}$内产生的热量$Q=I^{2}R_{}\\,\\mathrm{t}=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 1210\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=121\\,\\mathrm{J}$，\n答：$10\\,\\mathrm{s}$内电阻丝$R_{}$产生的热量是$121\\,\\mathrm{J}$．\n点评：本题考查的知识点较多，有串联电路的相关知识，电功率公式的计算，焦耳定律公式的计算，属于常见的考题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_ST/images0.png",
+      "local": "images/0b/0baccdf2e492d9befc05ec45940866b1856c3af1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_DA/0.png",
+      "local": "images/a0/a0621b724072494632f02d059212d0720b44176f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_DA/1.png",
+      "local": "images/71/7194246763fdc54cf52fcdd926b66d4767be4085.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471025_DA/2.png",
+      "local": "images/61/612ed7d1b696851b6dbf26e5720c4674ffdb3704.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a0c22d3e0f2bc5b018170e860c990034",
+  "textHash": "eace5a57eda98f609c48",
+  "crawledAt": "2026-12-12T08:39:26.925Z"
+}

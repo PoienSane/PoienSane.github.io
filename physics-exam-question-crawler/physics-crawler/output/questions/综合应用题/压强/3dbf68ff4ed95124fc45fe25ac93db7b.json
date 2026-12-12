@@ -1,0 +1,33 @@
+{
+  "id": "3dbf68ff4ed95124fc45fe25ac93db7b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "1．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201506/86/9969ffbc.png\">水平面上放有一柱形容器，底面积为$500\\,\\mathrm{cm^{2}}$，里面装有深度为$25\\,\\mathrm{cm}$的水，现在把一个重力为$2\\,\\mathrm{N}$的开口玻璃杯A的底部与一个体积为$100\\,\\mathrm{cm^{2}}$、重力为$7.8\\,\\mathrm{N}$的实心铁块B用细线相连（细线的质量体积忽略不计），然后放入水中，最后A、B两物体在水中处于静止，如图所示．求：<br>（1）没有放入玻璃杯和铁块时水对容器底部的压强；<br>（2）A、B两物体在水中静止时细线对铁块B的拉力；<br>（3）若细线突然断开，A、B两物体再一次静止后（A的开口始终向上），水对容器底部的压强为多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据$p=\\rho gh$可求得水对容器底部的压强；<br>（2）A、B两物体在水中静止时细线对铁块B的拉力等于其重力减去浮力；<br>（3）根据浮沉条件计算出细线断开后，物体排开水的总体积，求出水面上升的高度，从而可计算出水对容器底的压强．</p><p><b>解答</b> 解：（1）$p_{1}=\\rho gh_{1}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.25\\,\\mathrm{m}=2.5\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）浸没$F_{\\text{浮}}=\\rho gV_{\\text{排1}}=\\rho gV_{B}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 100\\times 10^{-6}\\,\\mathrm{m^{3}}=1\\,\\mathrm{N}$，<br>$F_{\\text{拉}}=G-F_{\\text{浮}}=7.8\\,\\mathrm{N}-1\\,\\mathrm{N}=6.8\\,\\mathrm{N}$，<br>（3）细线断开后，A漂浮，$F_{\\text{浮A}}=GA=2\\,\\mathrm{N}$；<br>由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得，$V_{\\text{排A}}=\\frac{{F}_{\\text{浮A}}}{{ρ}_{\\text{水}}g}=\\frac{2N}{1.0×1{0}^{3}kg/{m}^{3}×10N/kg}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>B排开水的体积$V_{\\text{排B}}=V_{B}=\\frac{{m}_{B}}{{ρ}_{\\text{铁}}}=\\frac{{G}_{B}}{{ρ}_{\\text{铁}}g}=\\frac{7.8N}{7.8×1{0}^{3}kg/{m}^{3}×10N/kg}=1\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>则$V_{\\text{排}}=V_{\\text{排A}}+V_{\\text{排B}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}+1\\times 10-4\\,\\mathrm{m}3=3\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>则水面上升高度$\\Delta h=\\frac{{V}_{\\text{排}}}{S}=\\frac{3×1{0}^{-4}{m}^{3}}{500×1{0}^{-4}{m}^{2}}=0.006\\,\\mathrm{m}$，<br>则$h=0.25\\,\\mathrm{m}+0.006\\,\\mathrm{m}=0.256\\,\\mathrm{m}$，<br>则$p=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.256\\,\\mathrm{m}=2560\\,\\mathrm{Pa}$．<br>答：（1）没有放入玻璃杯和铁块时水对容器底部的压强为$2.5\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）A、B两物体在水中静止时细线对铁块B的拉力为$6.8\\,\\mathrm{N}$；<br>（3）水对容器底部的压强为$2560\\,\\mathrm{Pa}$．</p><p><b>点评</b> 本题考查了液体压强公式、阿基米德原理、压强公式的灵活应用，关键是知道物体浸没时排开液体的体积与自身的体积相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "1．[图]水平面上放有一柱形容器，底面积为$500\\,\\mathrm{cm^{2}}$，里面装有深度为$25\\,\\mathrm{cm}$的水，现在把一个重力为$2\\,\\mathrm{N}$的开口玻璃杯A的底部与一个体积为$100\\,\\mathrm{cm^{2}}$、重力为$7.8\\,\\mathrm{N}$的实心铁块B用细线相连（细线的质量体积忽略不计），然后放入水中，最后A、B两物体在水中处于静止，如图所示．求：\n（1）没有放入玻璃杯和铁块时水对容器底部的压强；\n（2）A、B两物体在水中静止时细线对铁块B的拉力；\n（3）若细线突然断开，A、B两物体再一次静止后（A的开口始终向上），水对容器底部的压强为多少？",
+  "answerText": "分析 （1）根据$p=\\rho gh$可求得水对容器底部的压强；\n（2）A、B两物体在水中静止时细线对铁块B的拉力等于其重力减去浮力；\n（3）根据浮沉条件计算出细线断开后，物体排开水的总体积，求出水面上升的高度，从而可计算出水对容器底的压强．\n解答 解：（1）$p_{1}=\\rho gh_{1}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.25\\,\\mathrm{m}=2.5\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）浸没$F_{\\text{浮}}=\\rho gV_{\\text{排1}}=\\rho gV_{B}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 100\\times 10^{-6}\\,\\mathrm{m^{3}}=1\\,\\mathrm{N}$，\n$F_{\\text{拉}}=G-F_{\\text{浮}}=7.8\\,\\mathrm{N}-1\\,\\mathrm{N}=6.8\\,\\mathrm{N}$，\n（3）细线断开后，A漂浮，$F_{\\text{浮A}}=GA=2\\,\\mathrm{N}$；\n由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得，$V_{\\text{排A}}=\\frac{{F}_{\\text{浮A}}}{{ρ}_{\\text{水}}g}=\\frac{2N}{1.0×1{0}^{3}kg/{m}^{3}×10N/kg}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$；\nB排开水的体积$V_{\\text{排B}}=V_{B}=\\frac{{m}_{B}}{{ρ}_{\\text{铁}}}=\\frac{{G}_{B}}{{ρ}_{\\text{铁}}g}=\\frac{7.8N}{7.8×1{0}^{3}kg/{m}^{3}×10N/kg}=1\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n则$V_{\\text{排}}=V_{\\text{排A}}+V_{\\text{排B}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}+1\\times 10-4\\,\\mathrm{m}3=3\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n则水面上升高度$\\Delta h=\\frac{{V}_{\\text{排}}}{S}=\\frac{3×1{0}^{-4}{m}^{3}}{500×1{0}^{-4}{m}^{2}}=0.006\\,\\mathrm{m}$，\n则$h=0.25\\,\\mathrm{m}+0.006\\,\\mathrm{m}=0.256\\,\\mathrm{m}$，\n则$p=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.256\\,\\mathrm{m}=2560\\,\\mathrm{Pa}$．\n答：（1）没有放入玻璃杯和铁块时水对容器底部的压强为$2.5\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）A、B两物体在水中静止时细线对铁块B的拉力为$6.8\\,\\mathrm{N}$；\n（3）水对容器底部的压强为$2560\\,\\mathrm{Pa}$．\n点评 本题考查了液体压强公式、阿基米德原理、压强公式的灵活应用，关键是知道物体浸没时排开液体的体积与自身的体积相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201506/86/9969ffbc.png",
+      "local": "images/c5/c5343abd5949681ed1895c3031598c1929526c0c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3dbf68ff4ed95124fc45fe25ac93db7b",
+  "textHash": "2524692fd8c2ac3b710a",
+  "crawledAt": "2026-12-12T09:59:11.650Z"
+}

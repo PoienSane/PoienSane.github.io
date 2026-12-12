@@ -1,0 +1,41 @@
+{
+  "id": "001fc842704c9796d58e19cceb72cdda",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第17章 电磁波与现代通信 18章 能源与可持续发展》2009年单元测试卷（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "高效、方便的电热水壶目前已成为家庭常用的用电器之一．下面是一种电热水壶的铭牌．如果用这种电热水壶将$1\\,\\mathrm{L}$水从$15^\\circ\\mathrm{C}$烧开．[$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，气压为标准大气压，$1\\,\\mathrm{L}=1\\,\\mathrm{dm^{3}}$）求：<table><tbody><tr><td>节能式电热水壶<br>型号：SP一502<br>电源$220\\,\\mathrm{V}$ $50\\,\\mathrm{Hz}$<br>额定功率：$l000\\,\\mathrm{W}$<br>容量：$1.2\\,\\mathrm{L}$</td></tr></tbody></table>（1）水吸收的热量是多少？<br>（2）若电热水壶的热效率是85%，则需要加热多长时间？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）先根据水的密度和体积求出质量，再根据公式$Q_{\\text{吸}}=cm$（$t-t_{}$）求出水吸收的热量．<br>（2）效率就等于水吸收的热量与电流做功之比，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084026_DA/0.png\">可算时间．<br><em>解答：</em>解：（1）$m=\\rho V=1000\\,\\mathrm{kg/m^{3}}\\times 0.001\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$．<br>水吸收的热量是$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J/kg}\\cdot ^\\circ\\mathrm{C}\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-15^\\circ\\mathrm{C}$）$=3.57\\times 10^{5}\\,\\mathrm{J}$．<br>答：水吸收的热量是$3.57\\times 10^{5}\\,\\mathrm{J}$．<br>（2）因为$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084026_DA/1.png\"><br>所以t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084026_DA/2.png\">．<br>答：需要加热$420\\,\\mathrm{s}$．<br><em>点评：</em>本题考查质量的计算和水吸热的计算，以及通电时间的计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "高效、方便的电热水壶目前已成为家庭常用的用电器之一．下面是一种电热水壶的铭牌．如果用这种电热水壶将$1\\,\\mathrm{L}$水从$15^\\circ\\mathrm{C}$烧开．[$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，气压为标准大气压，$1\\,\\mathrm{L}=1\\,\\mathrm{dm^{3}}$）求：节能式电热水壶\n型号：SP一502\n电源$220\\,\\mathrm{V}$ $50\\,\\mathrm{Hz}$\n额定功率：$l000\\,\\mathrm{W}$\n容量：$1.2\\,\\mathrm{L}$ | \n（1）水吸收的热量是多少？\n（2）若电热水壶的热效率是85%，则需要加热多长时间？",
+  "answerText": "分析：（1）先根据水的密度和体积求出质量，再根据公式$Q_{\\text{吸}}=cm$（$t-t_{}$）求出水吸收的热量．\n（2）效率就等于水吸收的热量与电流做功之比，根据$\\eta =$[图]可算时间．\n解答：解：（1）$m=\\rho V=1000\\,\\mathrm{kg/m^{3}}\\times 0.001\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$．\n水吸收的热量是$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}\\,\\mathrm{J/kg}\\cdot ^\\circ\\mathrm{C}\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-15^\\circ\\mathrm{C}$）$=3.57\\times 10^{5}\\,\\mathrm{J}$．\n答：水吸收的热量是$3.57\\times 10^{5}\\,\\mathrm{J}$．\n（2）因为$\\eta =$[图]\n所以t=[图]．\n答：需要加热$420\\,\\mathrm{s}$．\n点评：本题考查质量的计算和水吸热的计算，以及通电时间的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084026_DA/0.png",
+      "local": "images/a7/a7a73e6b731720ba45a4bdd3ad70692b617fdf7b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084026_DA/1.png",
+      "local": "images/45/454d3dc9cdee6bfcc1d25974be157cc77277a0bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084026_DA/2.png",
+      "local": "images/62/62002678c54e2f2004d3c81ee556123babc556bd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_001fc842704c9796d58e19cceb72cdda",
+  "textHash": "1cab3c3158db56566a71",
+  "crawledAt": "2026-12-12T09:59:52.706Z"
+}

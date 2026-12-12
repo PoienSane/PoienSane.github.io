@@ -1,0 +1,53 @@
+{
+  "id": "a06e58f55934115184d87fe78fbf3675",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小丽设计了如图所示的简易电子距离测量仪，R是一根粗细均匀的电阻丝，其每厘米长的电阻为0.5 $\\Omega$，电路各部分均接触良好。物体M只能在导轨上做直线运动，并带动与之相连的金属滑片P移动，电压表示数可反映物体M移动的距离。开始测量前，将金属滑片P置于电阻丝中点，此时电压表和电流表示数分别为1.5 V和0.2 A。由此可知 </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_ST/SYS201901041640412971203524_ST.001.png\" width=\"189\" height=\"127\"></p><p>A. 电阻丝的总电阻为7.5 $\\Omega$</p><p>B. 当电压表示数为2 V时，物体M向左移动了5 cm</p><p>C. 当电压表示数为1 V时，物体M向左移动了5 m</p><p>D. 若开始测量前，将金属滑片P置于电阻丝某端点，可测量的最大距离30 cm</p>",
+  "options": [],
+  "answer": "BD",
+  "analysis": "【解析】试题分析：滑片移动时，电阻丝接入电路的电阻不变，一直等于其总电阻，所以电流表示数保持$0.2\\,\\mathrm{A}$不变，但由于与电压表并联的那部分电阻丝的长度变化，所以电压表的示数改变，滑片向左移动时，电压表示数变大，向右移动时，示数变小。</p><p>滑片在中点时，电压表测量的是一半电阻丝分得的电压，其阻值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.001.png\" width=\"148\" height=\"41\">，则电阻丝的总电阻为$15\\,\\mathrm{\\Omega }$，所以A错；</p><p>当电压表示数为2 V时，比滑片在中点时增大了$0.5\\,\\mathrm{V}$，则与电压表并联的电阻增大了</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.002.png\" width=\"152\" height=\"41\">，电阻丝的长度增加了<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.003.png\" width=\"111\" height=\"41\">，所以物体M向左移动了5 cm，B对；</p><p>当电压表示数为1 V时，比滑片在中点时减小了$0.5\\,\\mathrm{V}$，则与电压表并联的电阻减小了<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.004.png\" width=\"37\" height=\"19\" class=\"math-img\">，电阻丝的长度减小了$5\\,\\mathrm{cm}$，所以物体M向右移动了5 cm，C错；</p><p>若开始测量前，如果将金属滑片P置于电阻丝的左端，电压表测的是整根电阻丝的电压，所以可测量的最大距离是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.005.png\" width=\"119\" height=\"41\">，D对。</p>",
+  "answerIsImage": false,
+  "stemText": "小丽设计了如图所示的简易电子距离测量仪，R是一根粗细均匀的电阻丝，其每厘米长的电阻为0.5 $\\Omega$，电路各部分均接触良好。物体M只能在导轨上做直线运动，并带动与之相连的金属滑片P移动，电压表示数可反映物体M移动的距离。开始测量前，将金属滑片P置于电阻丝中点，此时电压表和电流表示数分别为1.5 V和0.2 A。由此可知 \n[图]\nA. 电阻丝的总电阻为7.5 $\\Omega$\nB. 当电压表示数为2 V时，物体M向左移动了5 cm\nC. 当电压表示数为1 V时，物体M向左移动了5 m\nD. 若开始测量前，将金属滑片P置于电阻丝某端点，可测量的最大距离30 cm",
+  "answerText": "BD 【解析】试题分析：滑片移动时，电阻丝接入电路的电阻不变，一直等于其总电阻，所以电流表示数保持$0.2\\,\\mathrm{A}$不变，但由于与电压表并联的那部分电阻丝的长度变化，所以电压表的示数改变，滑片向左移动时，电压表示数变大，向右移动时，示数变小。\n滑片在中点时，电压表测量的是一半电阻丝分得的电压，其阻值为[图]，则电阻丝的总电阻为$15\\,\\mathrm{\\Omega }$，所以A错；\n当电压表示数为2 V时，比滑片在中点时增大了$0.5\\,\\mathrm{V}$，则与电压表并联的电阻增大了\n[图]，电阻丝的长度增加了[图]，所以物体M向左移动了5 cm，B对；\n当电压表示数为1 V时，比滑片在中点时减小了$0.5\\,\\mathrm{V}$，则与电压表并联的电阻减小了[图]，电阻丝的长度减小了$5\\,\\mathrm{cm}$，所以物体M向右移动了5 cm，C错；\n若开始测量前，如果将金属滑片P置于电阻丝的左端，电压表测的是整根电阻丝的电压，所以可测量的最大距离是[图]，D对。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_ST/SYS201901041640412971203524_ST.001.png",
+      "local": "images/0d/0dcfe727a84f2af7a294bbcf280d723b303d760a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.001.png",
+      "local": "images/8f/8f580c935dafd020b80e38813f0cc0b3192906a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.002.png",
+      "local": "images/50/50dd8cc53c9f082b40f48d054ec20566ff61866c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.003.png",
+      "local": "images/c1/c1793cccb1be3d5ec6e09fcb29ff151c9b9572cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.004.png",
+      "local": "images/16/168db18618cd25a85d395c24f4cb30aea281fb80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640412971203524_DA/SYS201901041640412971203524_DA.005.png",
+      "local": "images/5e/5e8b6a76ab7d9b04f6a86ee65d9f776c00fdf13a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a06e58f55934115184d87fe78fbf3675",
+  "textHash": "56de4f8a311ed777292d",
+  "crawledAt": "2026-12-12T09:20:40.654Z"
+}

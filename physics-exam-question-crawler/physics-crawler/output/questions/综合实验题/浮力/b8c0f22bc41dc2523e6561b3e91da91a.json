@@ -1,0 +1,65 @@
+{
+  "id": "b8c0f22bc41dc2523e6561b3e91da91a",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "浮力",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年天津市河东区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "学完“浮力”知识后，小芳同学进行了相关的实践活动．（$p_{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_ST/images0.png\"><br>（1）她选取一质量为$750\\,\\mathrm{g}$、体积为$1250\\,\\mathrm{cm^{3}}$长方体木块，让它漂浮在水面上，如图甲所示，求木块受到的浮力．<br>（2）取来规格相同由合金材料制成的螺母若干，每只螺母质量为$50\\,\\mathrm{g}$，将螺母逐个放置在漂浮的木块上．问：放多少只螺母时，木块刚好浸没在水中？<br>（3）她又用弹簧测力计、一只螺母做了如图乙所示的实验，弹簧测力计静止时的示数为$0.4\\,\\mathrm{N}$，求合金材料的密度．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）木块漂浮，此时木块受到的浮力等于木块本身的重力，已知木块质量，利用$F_{\\text{浮}}=G=mg$计算；<br>（2）已知水的密度和木块的体积，根据阿基米德原理$F_{\\text{浮}}=G_{\\text{排}}$可以计算出木块完全浸没在水中时受到的浮力，再根据平衡条件计算出需要的螺母的重力，最后计算个数；<br>（3）已知螺母质量和弹簧测力计的示数，利用$F_{\\text{浮}}=G-F$′计算出浮力，再根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$计算出体积，最后根据$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/0.png\">计算密度．<br><em>解答：</em>解：（1）∵木块漂浮，由$F_{\\text{浮}}=G$得，<br>木块受到的浮力：$F_{\\text{浮}}=G_{\\text{木}}=m_{\\text{木}}\\,\\mathrm{g}=750\\times 10^{-3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7.5\\,\\mathrm{N}$；<br>（2）木块完全浸没．由阿基米德原理得，<br>此时木块受到的浮力：$F_{\\text{浮}}$′$=G_{\\text{排}}=\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{水}}gV_{\\text{木}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1250\\times 10^{-6}\\,\\mathrm{m^{3}}=12.5\\,\\mathrm{N}$，<br>螺母的重力为：$G_{\\text{螺母总}}=F_{\\text{浮}}$′-$G_{\\text{木}}=12.5\\,\\mathrm{N}-7.5\\,\\mathrm{N}=5\\,\\mathrm{N}$，<br>螺母的个数为：n=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/2.png\">$=10$只；<br>（3）螺母完全浸没在水中，由$F_{\\text{浮}}=G-F$′得，<br>螺母受到的浮力：$F_{\\text{浮螺母}}=G_{\\text{螺母}}-F$′$=0.5\\,\\mathrm{N}-0.4\\,\\mathrm{N}=0.1\\,\\mathrm{N}$，<br>螺母的体积：$V_{\\text{螺母}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/4.png\">$=10^{-5}\\,\\mathrm{m^{3}}$，<br>由$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/5.png\">得，合金材料的密度：$\\rho _{\\text{合金}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/7.png\">$=5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：（1）木块受到的浮力$7.5\\,\\mathrm{N}$；<br>（2）放10只螺母时，木块刚好浸没在水中；<br>（3）合金材料的密度$5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br><em>点评：</em>本题综合考查了重力的计算、浮力的计算（阿基米德原理、漂浮条件）密度的计算，知识点多，尤其是（2）中的判断木块的平衡状态，木块是由于螺母才完全浸没在水中，但木块本身也有一定重力，此时，$F_{\\text{浮}}=G_{\\text{木}}+G_{\\text{螺母}}$，在计算过程中单位要统一．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "学完“浮力”知识后，小芳同学进行了相关的实践活动．（$p_{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）\n[图]\n（1）她选取一质量为$750\\,\\mathrm{g}$、体积为$1250\\,\\mathrm{cm^{3}}$长方体木块，让它漂浮在水面上，如图甲所示，求木块受到的浮力．\n（2）取来规格相同由合金材料制成的螺母若干，每只螺母质量为$50\\,\\mathrm{g}$，将螺母逐个放置在漂浮的木块上．问：放多少只螺母时，木块刚好浸没在水中？\n（3）她又用弹簧测力计、一只螺母做了如图乙所示的实验，弹簧测力计静止时的示数为$0.4\\,\\mathrm{N}$，求合金材料的密度．",
+  "answerText": "分析：（1）木块漂浮，此时木块受到的浮力等于木块本身的重力，已知木块质量，利用$F_{\\text{浮}}=G=mg$计算；\n（2）已知水的密度和木块的体积，根据阿基米德原理$F_{\\text{浮}}=G_{\\text{排}}$可以计算出木块完全浸没在水中时受到的浮力，再根据平衡条件计算出需要的螺母的重力，最后计算个数；\n（3）已知螺母质量和弹簧测力计的示数，利用$F_{\\text{浮}}=G-F$′计算出浮力，再根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$计算出体积，最后根据$\\rho =$[图]计算密度．\n解答：解：（1）∵木块漂浮，由$F_{\\text{浮}}=G$得，\n木块受到的浮力：$F_{\\text{浮}}=G_{\\text{木}}=m_{\\text{木}}\\,\\mathrm{g}=750\\times 10^{-3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=7.5\\,\\mathrm{N}$；\n（2）木块完全浸没．由阿基米德原理得，\n此时木块受到的浮力：$F_{\\text{浮}}$′$=G_{\\text{排}}=\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{水}}gV_{\\text{木}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1250\\times 10^{-6}\\,\\mathrm{m^{3}}=12.5\\,\\mathrm{N}$，\n螺母的重力为：$G_{\\text{螺母总}}=F_{\\text{浮}}$′-$G_{\\text{木}}=12.5\\,\\mathrm{N}-7.5\\,\\mathrm{N}=5\\,\\mathrm{N}$，\n螺母的个数为：n=[图]$=$[图]$=10$只；\n（3）螺母完全浸没在水中，由$F_{\\text{浮}}=G-F$′得，\n螺母受到的浮力：$F_{\\text{浮螺母}}=G_{\\text{螺母}}-F$′$=0.5\\,\\mathrm{N}-0.4\\,\\mathrm{N}=0.1\\,\\mathrm{N}$，\n螺母的体积：$V_{\\text{螺母}}=$[图]$=$[图]$=10^{-5}\\,\\mathrm{m^{3}}$，\n由$\\rho =$[图]得，合金材料的密度：$\\rho _{\\text{合金}}=$[图]$=$[图]$=5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：（1）木块受到的浮力$7.5\\,\\mathrm{N}$；\n（2）放10只螺母时，木块刚好浸没在水中；\n（3）合金材料的密度$5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评：本题综合考查了重力的计算、浮力的计算（阿基米德原理、漂浮条件）密度的计算，知识点多，尤其是（2）中的判断木块的平衡状态，木块是由于螺母才完全浸没在水中，但木块本身也有一定重力，此时，$F_{\\text{浮}}=G_{\\text{木}}+G_{\\text{螺母}}$，在计算过程中单位要统一．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_ST/images0.png",
+      "local": "images/0f/0f47862d0673b1323ff14eeecd4e306eb62c01c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/0.png",
+      "local": "images/51/5153d01649ff0132e66e4c1214a3ef0a28b0805d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/1.png",
+      "local": "images/db/db890e994840782854ab2d8c08b9bb19942fccb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/2.png",
+      "local": "images/e9/e9d2b9e715f96d7eeb67341338de464c5deaf77e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/3.png",
+      "local": "images/8d/8dd851a352c18ebffd74041dfe14ac252ebb249e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/4.png",
+      "local": "images/49/4926773686db296ed5a0b5ca1a02f5034a9535c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/5.png",
+      "local": "images/3a/3adadf7c37f01abf35508d555911f61aab69b8fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/6.png",
+      "local": "images/8c/8cadd01d41bf362a7ec48578d21ab5a512e80bc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912027_DA/7.png",
+      "local": "images/bc/bc4cbd5c1bba184e93de6ab0dd17812cbe0003a4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b8c0f22bc41dc2523e6561b3e91da91a",
+  "textHash": "e3f5ec2209d8fcd84eca",
+  "crawledAt": "2026-12-11T13:49:22.135Z"
+}

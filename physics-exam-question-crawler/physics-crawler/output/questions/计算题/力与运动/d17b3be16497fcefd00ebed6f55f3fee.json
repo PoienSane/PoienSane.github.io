@@ -1,0 +1,33 @@
+{
+  "id": "d17b3be16497fcefd00ebed6f55f3fee",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "力与运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "6．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/153/16046cb6.png\">体重为$500\\,\\mathrm{N}$的工人利用此装置把自己和重为$100\\,\\mathrm{N}$的涂料箱拉到高处，已知动滑轮重力为$50\\,\\mathrm{N}$，筐重力为$130\\,\\mathrm{N}$，不计绳重及轮与轴之间的摩擦，则工人拉着绳子在匀速上升时，求：人的拉力为多少？人此时对筐的压力为多少？",
+  "options": [],
+  "answer": "<b>分析</b> 由图可知绳子的股数，先求出工人、涂料、动滑轮和筐的总重力，然后根据F=$\\frac{1}{n}G_{\\text{总}}$求出人的拉力；<br>以人为研究对象，根据力的平衡条件可求出筐对人的支持力，进而得出人此时对筐的压力．</p><p><b>解答</b> 解：由图可知，绳子的股数$n=3$，<br>工人、涂料、动滑轮和筐的总重力：<br>$G_{\\text{总}}=G_{\\text{人}}+G_{\\text{涂料}}+G_{\\text{轮}}+G_{\\text{筐}}=500\\,\\mathrm{N}+100\\,\\mathrm{N}+50\\,\\mathrm{N}+130\\,\\mathrm{N}=780\\,\\mathrm{N}$，<br>则匀速上升时人的拉力：<br>F=$\\frac{1}{n}G_{\\text{总}}=\\frac{1}{3}\\times 780\\,\\mathrm{N}=260\\,\\mathrm{N}$．<br>以人为研究对象，工人受重力、绳子对人的拉力和筐对人的支持力，<br>根据力的平衡条件可得，$G_{\\text{人}}=F+F_{\\text{支}}$，<br>则筐对人的支持力：<br>$F_{\\text{支}}=G_{\\text{人}}-F=500\\,\\mathrm{N}-260\\,\\mathrm{N}=240\\,\\mathrm{N}$，<br>根据作用力和反作用力大小相等可知，<br>人此时对筐的压力：$F_{\\text{压}}=F_{\\text{支}}=240\\,\\mathrm{N}$．<br>答：人的拉力为$260\\,\\mathrm{N}$；人此时对筐的压力为$240\\,\\mathrm{N}$．</p><p><b>点评</b> 本题考查拉力的计算，关键是承担物重的绳子股数的确定，注意人站在地面上和站在筐内从定滑轮上引出的绳子不同，这是本题的易错点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "6．[图]体重为$500\\,\\mathrm{N}$的工人利用此装置把自己和重为$100\\,\\mathrm{N}$的涂料箱拉到高处，已知动滑轮重力为$50\\,\\mathrm{N}$，筐重力为$130\\,\\mathrm{N}$，不计绳重及轮与轴之间的摩擦，则工人拉着绳子在匀速上升时，求：人的拉力为多少？人此时对筐的压力为多少？",
+  "answerText": "分析 由图可知绳子的股数，先求出工人、涂料、动滑轮和筐的总重力，然后根据F=$\\frac{1}{n}G_{\\text{总}}$求出人的拉力；\n以人为研究对象，根据力的平衡条件可求出筐对人的支持力，进而得出人此时对筐的压力．\n解答 解：由图可知，绳子的股数$n=3$，\n工人、涂料、动滑轮和筐的总重力：\n$G_{\\text{总}}=G_{\\text{人}}+G_{\\text{涂料}}+G_{\\text{轮}}+G_{\\text{筐}}=500\\,\\mathrm{N}+100\\,\\mathrm{N}+50\\,\\mathrm{N}+130\\,\\mathrm{N}=780\\,\\mathrm{N}$，\n则匀速上升时人的拉力：\nF=$\\frac{1}{n}G_{\\text{总}}=\\frac{1}{3}\\times 780\\,\\mathrm{N}=260\\,\\mathrm{N}$．\n以人为研究对象，工人受重力、绳子对人的拉力和筐对人的支持力，\n根据力的平衡条件可得，$G_{\\text{人}}=F+F_{\\text{支}}$，\n则筐对人的支持力：\n$F_{\\text{支}}=G_{\\text{人}}-F=500\\,\\mathrm{N}-260\\,\\mathrm{N}=240\\,\\mathrm{N}$，\n根据作用力和反作用力大小相等可知，\n人此时对筐的压力：$F_{\\text{压}}=F_{\\text{支}}=240\\,\\mathrm{N}$．\n答：人的拉力为$260\\,\\mathrm{N}$；人此时对筐的压力为$240\\,\\mathrm{N}$．\n点评 本题考查拉力的计算，关键是承担物重的绳子股数的确定，注意人站在地面上和站在筐内从定滑轮上引出的绳子不同，这是本题的易错点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/153/16046cb6.png",
+      "local": "images/b9/b93fcc46007c6a33a30c090e9a6eb101b1314793.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d17b3be16497fcefd00ebed6f55f3fee",
+  "textHash": "46fe2c5c517a15a5cb76",
+  "crawledAt": "2026-12-12T09:44:04.779Z"
+}

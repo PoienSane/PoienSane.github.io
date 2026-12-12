@@ -1,0 +1,37 @@
+{
+  "id": "0e80c3e14824792bd2f7617fb4295b15",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>从甲站每隔相等时间发出一辆汽车开往乙站，汽车到达乙站后立即返回．汽车在相隔一定距离的甲、乙两站之间的公路上匀速往返．某人在公路上匀速步行，每隔$9\\,\\mathrm{min}$．遇到一辆迎面开来的车，每隔$18\\,\\mathrm{min}$有一辆车从后面追上他．若此人的步行速度是$100\\,\\mathrm{m/min}$，则车的速度是________$m/min$，车站发车的时间间隔是________ min．</p>",
+  "options": [],
+  "answer": "300 12",
+  "analysis": "分析：设汽车的速度为$v_{2}\\,\\mathrm{m/min}$，相邻两车的距离是S，<br>①根据每隔$9\\,\\mathrm{min}$就遇到迎面开来的一辆汽车，求出汽车相对于人的速度，可得关于S和$v_{2}$的方程；根据每隔$18\\,\\mathrm{min}$就有一辆公共汽车从背后超过他，求出汽车相对于人的速度，可得关于S和$v_{2}$的方程；联立方程组求解；<br>②相邻两车的距离除以汽车的速度得汽车每隔几分钟开出一辆．<br>解答：<br>（1）设汽车的速度为$v_{2}$，相邻两车的距离是S，<br>汽车迎面开来，汽车相对于人的速度：<br>$v=v_{1}+v_{2}=100\\,\\mathrm{m/min}+v_{2}$，<br>则$S=vt=$（$100\\,\\mathrm{m/min}+v_{2}$）$\\times 9\\,\\mathrm{min}$，-----①<br>汽车从背面开来，汽车相对于人的速度：<br>v′$=v_{2}-v_{1}=v_{2}-100\\,\\mathrm{m/min}$<br>则$S=v$′t=（$v_{2}-100\\,\\mathrm{m/min}$）$\\times 18\\,\\mathrm{min}$，-----②<br>由①②得：<br>（$100\\,\\mathrm{m/min}+v_{2}$）$\\times 9\\,\\mathrm{min}=$（$v_{2}-100\\,\\mathrm{m/min}$）$\\times 18\\,\\mathrm{min}$<br>解得：<br>$v_{2}=300\\,\\mathrm{m/min}$，<br>代入①得：<br>$S=3600\\,\\mathrm{m}$；<br>（2）车站发车的时间间隔：<br>t=<img src=\"https://thumb.zyjl.cn/pic5/latex/277965.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/404814.png\">$=12\\,\\mathrm{min}$．<br>故答案为：300；12．<br>点评：本题考查了速度公式的应用，解题关键是要读懂题目的意思，根据题目给出的条件，找出合适的等量关系（相邻两车的距离相等），列出方程组再求解．",
+  "answerIsImage": false,
+  "stemText": "从甲站每隔相等时间发出一辆汽车开往乙站，汽车到达乙站后立即返回．汽车在相隔一定距离的甲、乙两站之间的公路上匀速往返．某人在公路上匀速步行，每隔$9\\,\\mathrm{min}$．遇到一辆迎面开来的车，每隔$18\\,\\mathrm{min}$有一辆车从后面追上他．若此人的步行速度是$100\\,\\mathrm{m/min}$，则车的速度是________$m/min$，车站发车的时间间隔是________ min．",
+  "answerText": "300 12 分析：设汽车的速度为$v_{2}\\,\\mathrm{m/min}$，相邻两车的距离是S，\n①根据每隔$9\\,\\mathrm{min}$就遇到迎面开来的一辆汽车，求出汽车相对于人的速度，可得关于S和$v_{2}$的方程；根据每隔$18\\,\\mathrm{min}$就有一辆公共汽车从背后超过他，求出汽车相对于人的速度，可得关于S和$v_{2}$的方程；联立方程组求解；\n②相邻两车的距离除以汽车的速度得汽车每隔几分钟开出一辆．\n解答：\n（1）设汽车的速度为$v_{2}$，相邻两车的距离是S，\n汽车迎面开来，汽车相对于人的速度：\n$v=v_{1}+v_{2}=100\\,\\mathrm{m/min}+v_{2}$，\n则$S=vt=$（$100\\,\\mathrm{m/min}+v_{2}$）$\\times 9\\,\\mathrm{min}$，-----①\n汽车从背面开来，汽车相对于人的速度：\nv′$=v_{2}-v_{1}=v_{2}-100\\,\\mathrm{m/min}$\n则$S=v$′t=（$v_{2}-100\\,\\mathrm{m/min}$）$\\times 18\\,\\mathrm{min}$，-----②\n由①②得：\n（$100\\,\\mathrm{m/min}+v_{2}$）$\\times 9\\,\\mathrm{min}=$（$v_{2}-100\\,\\mathrm{m/min}$）$\\times 18\\,\\mathrm{min}$\n解得：\n$v_{2}=300\\,\\mathrm{m/min}$，\n代入①得：\n$S=3600\\,\\mathrm{m}$；\n（2）车站发车的时间间隔：\nt=[图]$=$[图]$=12\\,\\mathrm{min}$．\n故答案为：300；12．\n点评：本题考查了速度公式的应用，解题关键是要读懂题目的意思，根据题目给出的条件，找出合适的等量关系（相邻两车的距离相等），列出方程组再求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/277965.png",
+      "local": "images/af/af7027dc89271ca3a6ff07fae60bde6faaaa6234.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/404814.png",
+      "local": "images/ba/ba1e60f0087985c24b1e85dc6f3fabc321b5ee16.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0e80c3e14824792bd2f7617fb4295b15",
+  "textHash": "4335df04220b7bec57c6",
+  "crawledAt": "2026-12-12T09:40:12.181Z"
+}

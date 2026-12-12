@@ -1,0 +1,65 @@
+{
+  "id": "764a326b8dfc09192649ef54b5d1a588",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/52861c4c5cf14.png\">在某一温度下，两个电路元件甲和乙中的电流与其两端电压的关系如图所示．由图可知，元件甲的电阻为________$\\Omega$，元件乙的电阻为________$\\Omega$；若将甲和乙并联后接在电压为$2\\,\\mathrm{V}$的电源两端，则干路中的电流是________A；若将甲和乙串联后接在电压为$3\\,\\mathrm{V}$的电源两端，通过元件乙的电流是________A．</p>",
+  "options": [],
+  "answer": "10 5 0.6 0.2",
+  "analysis": "分析：（1）首先从元件甲和乙中的电流与其两端电压的关系图中任找一点读出对应的电流和电压，再利用公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">计算出元件甲和乙的电阻．<br>（2）元件甲和乙并联，而并联电路中各支路两端电压相等．由图表可知$2\\,\\mathrm{V}$电压下通过两元件的电流，利用并联电路电流的特点$I=I_{\\text{甲}}+I_{\\text{乙}}$计算出电路中的总电流．<br>（3）元件甲和乙串联，根据串联电路电阻的特点可以计算出电路中的总电阻，又知道电源电压，可利用欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">计算出电路中的电流，即通过元件乙的电流．<br>解答：<br>（1）由元件甲和乙中的电流与其两端电压的关系图象可知，当$U_{\\text{甲}}=U_{\\text{乙}}=U=2\\,\\mathrm{V}$时，$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，$I_{\\text{乙}}=0.4\\,\\mathrm{A}$，<br>则元件甲的电阻为：$R_{\\text{甲}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/226277.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119183.png\">$=10\\,\\mathrm{\\Omega }$，<br>元件乙的电阻为：$R_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/226278.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176877.png\">$=5\\,\\mathrm{\\Omega }$．<br>（2）将元件甲和乙并联在$2\\,\\mathrm{V}$的电源两端，则$U_{\\text{甲}}=U_{\\text{乙}}=U=2\\,\\mathrm{V}$，<br>从图可知，此时通过元件甲的电流为$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，此时通过元件乙的电流为$I_{\\text{乙}}=0.4\\,\\mathrm{A}$，<br>所以干路中的总电流为：$I=I_{\\text{甲}}+I_{\\text{乙}}=0.2\\,\\mathrm{A}+0.4\\,\\mathrm{A}=0.6\\,\\mathrm{A}$．<br>（3）∵元件甲和乙串联，<br>∴电路中的总电阻为：$R_{\\text{串}}=R_{\\text{甲}}+R_{\\text{乙}}=10\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$，<br>而电源电压为$3\\,\\mathrm{V}$，<br>∴通过元件乙的电流为：$I_{\\text{乙}}$′$=I_{\\text{串}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208336.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/230999.png\">$=0.2\\,\\mathrm{A}$．<br>故答案为：10；5；0.6；0.2．<br>点评：本题考查了串、并电路中电阻、电流、电压的特点以及欧姆定律的应用，关键是从图象读出有用的信息，并可以根据图象得出两元件的电阻．",
+  "answerIsImage": false,
+  "stemText": "[图]在某一温度下，两个电路元件甲和乙中的电流与其两端电压的关系如图所示．由图可知，元件甲的电阻为________$\\Omega$，元件乙的电阻为________$\\Omega$；若将甲和乙并联后接在电压为$2\\,\\mathrm{V}$的电源两端，则干路中的电流是________A；若将甲和乙串联后接在电压为$3\\,\\mathrm{V}$的电源两端，通过元件乙的电流是________A．",
+  "answerText": "10 5 0.6 0.2 分析：（1）首先从元件甲和乙中的电流与其两端电压的关系图中任找一点读出对应的电流和电压，再利用公式R=[图]计算出元件甲和乙的电阻．\n（2）元件甲和乙并联，而并联电路中各支路两端电压相等．由图表可知$2\\,\\mathrm{V}$电压下通过两元件的电流，利用并联电路电流的特点$I=I_{\\text{甲}}+I_{\\text{乙}}$计算出电路中的总电流．\n（3）元件甲和乙串联，根据串联电路电阻的特点可以计算出电路中的总电阻，又知道电源电压，可利用欧姆定律I=[图]计算出电路中的电流，即通过元件乙的电流．\n解答：\n（1）由元件甲和乙中的电流与其两端电压的关系图象可知，当$U_{\\text{甲}}=U_{\\text{乙}}=U=2\\,\\mathrm{V}$时，$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，$I_{\\text{乙}}=0.4\\,\\mathrm{A}$，\n则元件甲的电阻为：$R_{\\text{甲}}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n元件乙的电阻为：$R_{\\text{乙}}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$．\n（2）将元件甲和乙并联在$2\\,\\mathrm{V}$的电源两端，则$U_{\\text{甲}}=U_{\\text{乙}}=U=2\\,\\mathrm{V}$，\n从图可知，此时通过元件甲的电流为$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，此时通过元件乙的电流为$I_{\\text{乙}}=0.4\\,\\mathrm{A}$，\n所以干路中的总电流为：$I=I_{\\text{甲}}+I_{\\text{乙}}=0.2\\,\\mathrm{A}+0.4\\,\\mathrm{A}=0.6\\,\\mathrm{A}$．\n（3）∵元件甲和乙串联，\n∴电路中的总电阻为：$R_{\\text{串}}=R_{\\text{甲}}+R_{\\text{乙}}=10\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$，\n而电源电压为$3\\,\\mathrm{V}$，\n∴通过元件乙的电流为：$I_{\\text{乙}}$′$=I_{\\text{串}}=$[图]$=$[图]$=0.2\\,\\mathrm{A}$．\n故答案为：10；5；0.6；0.2．\n点评：本题考查了串、并电路中电阻、电流、电压的特点以及欧姆定律的应用，关键是从图象读出有用的信息，并可以根据图象得出两元件的电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/52861c4c5cf14.png",
+      "local": "images/5f/5fc25a7971eda9c4be09b8c2fec18f61b8f190c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/226277.png",
+      "local": "images/5b/5ba4823685acd811589211d984d0913f8b41cb80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119183.png",
+      "local": "images/02/023ebc6da1df03c7484ee280be13b46748900959.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/226278.png",
+      "local": "images/1b/1bcbc3a3653bfbb8f63d3b5477b9eab4a0a49aa4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176877.png",
+      "local": "images/e1/e1ffd8bed321f38438a4d8c34c503c83e3ba66f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208336.png",
+      "local": "images/18/18cc4a89a11dd2ced1ca400bb9f168323403cb94.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/230999.png",
+      "local": "images/b9/b9306fea87e1833184646118bed6351f8d0f2cdb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_764a326b8dfc09192649ef54b5d1a588",
+  "textHash": "20cab76d0e6b3206785d",
+  "crawledAt": "2026-12-12T09:57:27.515Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "6b3720d8866eab519af9712a90e7f8e4",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的U-I图象如图所示，现将这两电阻接入图中所示的电路中，闭合开关，此时电压表的读数为$4\\,\\mathrm{V}$．求：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/179/059d1d7f.png\"><br>（1）$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的阻值；<br>（2）电源的电压；<br>（3）电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压．<br>（1）由图象可知，通过两电阻的电流为$0.2\\,\\mathrm{A}$时它们两端的电压，根据欧姆定律求出两电阻的阻值；<br>（2）两电阻串联时通过它们的电流相等，根据图象读出$\\mathrm{R_{1}}$两端的电压为$4\\,\\mathrm{V}$时电路中的电流和$\\mathrm{R_{2}}$两端的电压，根据串联电路的电压特点求出电源的电压；<br>（3）根据$P=UI$求出电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压．<br>（1）由图象可知，当$I_{1}=I_{2}=I=0.2\\,\\mathrm{A}$时，$U_{1}=4\\,\\mathrm{V}$，$U_{2}=2\\,\\mathrm{V}$，<br>由I=$\\frac{U}{R}$可得，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值分别为：<br>$R_{1}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{4V}{0.2A}=20\\,\\mathrm{\\Omega }$，$R_{2}=\\frac{{U}_{2}}{{I}_{2}}=\\frac{2V}{0.2A}=10\\,\\mathrm{\\Omega }$；<br>（2）因串联电路中各处的电流相等，<br>所以，当电压表的示数$U_{1}=4\\,\\mathrm{V}$时，电路中的电流为$0.2\\,\\mathrm{A}$，$\\mathrm{R_{2}}$两端的电压$U_{2}=2\\,\\mathrm{V}$，<br>因串联电路中总电压等于各分电压之和，<br>所以电源电压：$U=U_{1}+U_{2}=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$；<br>（3）电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率：$P=UI=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．<br>答：（1）电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$，电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$；<br>（2）电源电压为$6\\,\\mathrm{V}$；<br>（3）电路消耗的功率为$1.2\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是根据图象读出电流和电压的对应值．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的U-I图象如图所示，现将这两电阻接入图中所示的电路中，闭合开关，此时电压表的读数为$4\\,\\mathrm{V}$．求：\n[图]\n（1）$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的阻值；\n（2）电源的电压；\n（3）电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率．",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压．\n（1）由图象可知，通过两电阻的电流为$0.2\\,\\mathrm{A}$时它们两端的电压，根据欧姆定律求出两电阻的阻值；\n（2）两电阻串联时通过它们的电流相等，根据图象读出$\\mathrm{R_{1}}$两端的电压为$4\\,\\mathrm{V}$时电路中的电流和$\\mathrm{R_{2}}$两端的电压，根据串联电路的电压特点求出电源的电压；\n（3）根据$P=UI$求出电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率．\n解答 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压．\n（1）由图象可知，当$I_{1}=I_{2}=I=0.2\\,\\mathrm{A}$时，$U_{1}=4\\,\\mathrm{V}$，$U_{2}=2\\,\\mathrm{V}$，\n由I=$\\frac{U}{R}$可得，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值分别为：\n$R_{1}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{4V}{0.2A}=20\\,\\mathrm{\\Omega }$，$R_{2}=\\frac{{U}_{2}}{{I}_{2}}=\\frac{2V}{0.2A}=10\\,\\mathrm{\\Omega }$；\n（2）因串联电路中各处的电流相等，\n所以，当电压表的示数$U_{1}=4\\,\\mathrm{V}$时，电路中的电流为$0.2\\,\\mathrm{A}$，$\\mathrm{R_{2}}$两端的电压$U_{2}=2\\,\\mathrm{V}$，\n因串联电路中总电压等于各分电压之和，\n所以电源电压：$U=U_{1}+U_{2}=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n（3）电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$消耗的总功率：$P=UI=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．\n答：（1）电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$，电阻$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$；\n（2）电源电压为$6\\,\\mathrm{V}$；\n（3）电路消耗的功率为$1.2\\,\\mathrm{W}$．\n点评 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是根据图象读出电流和电压的对应值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/179/059d1d7f.png",
+      "local": "images/eb/eb0136acf24099a9c8aa9103510fa7905d728818.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 50,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6b3720d8866eab519af9712a90e7f8e4",
+  "textHash": "0dd459ca9b8087d4eab1",
+  "crawledAt": "2026-12-12T08:53:01.490Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "99a5af9248843d3ce203103f4fc90e10",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年吉林省中考物理一模试卷（课标卷）（解析版）",
+  "year": "2011",
+  "province": "吉林",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "右图所示的电路中，电阻$R_{2}=5\\,\\mathrm{\\Omega }$，电源电压保持$4\\,\\mathrm{V}$不变．当开关闭合时，电压表示数为$1.5\\,\\mathrm{V}$．<br>求：（1）电阻$\\mathrm{R_{1}}$的阻值．（2）电阻$\\mathrm{R_{2}}$的电功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，电压表测$\\mathrm{R_{1}}$两端的电压，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，根据串联电路电流特点求出$\\mathrm{R_{2}}$两端的电压；根据欧姆定律求出电路中电流，再根据欧姆定律求出电阻$\\mathrm{R_{1}}$的阻值，由$P=UI$求出电阻$\\mathrm{R_{2}}$的电功率．<br><em>解答：</em>解：∵$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联<br>∴$\\mathrm{R_{2}}$两端的电压为：<br>$U_{2}=U-U_{1}=4\\,\\mathrm{V}-1.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$；<br>电路中的电流：<br>$I=I_{1}=I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/1.png\">$=0.5\\,\\mathrm{A}$<br>电阻$\\mathrm{R_{1}}$的阻值：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/3.png\">$=3\\,\\mathrm{\\Omega }$．<br>电阻$\\mathrm{R_{2}}$的电功率$P=U_{2}I_{2}=2.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=1.25\\,\\mathrm{W}$．<br>答：（1）电阻$\\mathrm{R_{1}}$的阻值为$3\\,\\mathrm{\\Omega }$；（2）电阻$\\mathrm{R_{2}}$的电功率为$1.25\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了串联电路电流、电压特点，欧姆定律和电功率的计算；关键是知道电压表测的是$\\mathrm{R_{1}}$两端的电压．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "右图所示的电路中，电阻$R_{2}=5\\,\\mathrm{\\Omega }$，电源电压保持$4\\,\\mathrm{V}$不变．当开关闭合时，电压表示数为$1.5\\,\\mathrm{V}$．\n求：（1）电阻$\\mathrm{R_{1}}$的阻值．（2）电阻$\\mathrm{R_{2}}$的电功率．\n[图]",
+  "answerText": "分析：由电路图可知，电压表测$\\mathrm{R_{1}}$两端的电压，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，根据串联电路电流特点求出$\\mathrm{R_{2}}$两端的电压；根据欧姆定律求出电路中电流，再根据欧姆定律求出电阻$\\mathrm{R_{1}}$的阻值，由$P=UI$求出电阻$\\mathrm{R_{2}}$的电功率．\n解答：解：∵$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联\n∴$\\mathrm{R_{2}}$两端的电压为：\n$U_{2}=U-U_{1}=4\\,\\mathrm{V}-1.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$；\n电路中的电流：\n$I=I_{1}=I_{2}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$\n电阻$\\mathrm{R_{1}}$的阻值：\n$R_{1}=$[图]$=$[图]$=3\\,\\mathrm{\\Omega }$．\n电阻$\\mathrm{R_{2}}$的电功率$P=U_{2}I_{2}=2.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=1.25\\,\\mathrm{W}$．\n答：（1）电阻$\\mathrm{R_{1}}$的阻值为$3\\,\\mathrm{\\Omega }$；（2）电阻$\\mathrm{R_{2}}$的电功率为$1.25\\,\\mathrm{W}$．\n点评：本题考查了串联电路电流、电压特点，欧姆定律和电功率的计算；关键是知道电压表测的是$\\mathrm{R_{1}}$两端的电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_ST/images0.png",
+      "local": "images/24/24c81fe72f0d19a44b866231dd04918a121cf54d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/0.png",
+      "local": "images/3f/3fdaa5841692957c7af842e169b09fd49be72dd5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/1.png",
+      "local": "images/87/87dd6f3195a0755d873ee509c9a8547ff43a1dba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/2.png",
+      "local": "images/f1/f1fe1ed25d9a32b096421bddf1f64ca4d8dc9b6a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409115671988002/SYS201310240911567198800017_DA/3.png",
+      "local": "images/76/76a16167682b3fe3fec9394b1d7448a026757ebc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_99a5af9248843d3ce203103f4fc90e10",
+  "textHash": "a769a55630f84fd35a57",
+  "crawledAt": "2026-12-11T14:05:41.477Z"
+}

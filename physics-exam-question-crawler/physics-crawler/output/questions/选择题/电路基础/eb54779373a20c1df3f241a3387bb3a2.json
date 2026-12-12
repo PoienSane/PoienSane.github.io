@@ -1,0 +1,45 @@
+{
+  "id": "eb54779373a20c1df3f241a3387bb3a2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某导体的电阻是$2\\,\\mathrm{\\Omega }$，通过$2\\,\\mathrm{A}$的电流时，$1\\,\\mathrm{min}$产生的热量为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "480 W"
+    },
+    {
+      "label": "B",
+      "html": "480 J"
+    },
+    {
+      "label": "C",
+      "html": "$8\\,\\mathrm{J}$"
+    },
+    {
+      "label": "D",
+      "html": "$8\\,\\mathrm{W}$"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：知道导体的电阻、通过导体的电流以及通电时间，利用焦耳定律求产生的热量．<br>解答：$R=2\\,\\mathrm{\\Omega }$，$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}$，则<br>$Q=I^{2}Rt$ <br>$=$（$2\\,\\mathrm{A}$）$^{2}\\times 2\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}$<br>$=480\\,\\mathrm{J}$．<br>故选B．<br>点评：本题考查了学生对焦耳定律的掌握和运用，计算时注意单位统一，属于基础题目．",
+  "answerIsImage": false,
+  "stemText": "某导体的电阻是$2\\,\\mathrm{\\Omega }$，通过$2\\,\\mathrm{A}$的电流时，$1\\,\\mathrm{min}$产生的热量为",
+  "answerText": "B 分析：知道导体的电阻、通过导体的电流以及通电时间，利用焦耳定律求产生的热量．\n解答：$R=2\\,\\mathrm{\\Omega }$，$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}$，则\n$Q=I^{2}Rt$ \n$=$（$2\\,\\mathrm{A}$）$^{2}\\times 2\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}$\n$=480\\,\\mathrm{J}$．\n故选B．\n点评：本题考查了学生对焦耳定律的掌握和运用，计算时注意单位统一，属于基础题目．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eb54779373a20c1df3f241a3387bb3a2",
+  "textHash": "e244c390b53a27500a54",
+  "crawledAt": "2026-12-12T09:45:56.394Z"
+}

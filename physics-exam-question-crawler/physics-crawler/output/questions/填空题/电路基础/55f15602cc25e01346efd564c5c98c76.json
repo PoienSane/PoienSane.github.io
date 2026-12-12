@@ -1,0 +1,33 @@
+{
+  "id": "55f15602cc25e01346efd564c5c98c76",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一个阻值为R的电阻与滑动变阻器串联后接在电源上．当滑片移动，使电路总电阻增大5欧时，电流变为原来的五分之四．则原来电路中总电阻为________欧．</p>",
+  "options": [],
+  "answer": "25",
+  "analysis": "分析：电源电压不变，设原来的电阻为R，电流为I，知道电路总电阻增大$5\\,\\mathrm{\\Omega }$后的总电阻为$R+5\\,\\mathrm{\\Omega }$，此时的电流为<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">I，根据欧姆定律可得$U=I_{1}R_{1}=I_{2}R_{2}$求R大小．<br>解答：电源电压不变，由欧姆定律可得：<br>$U=I_{1}R_{1}=I_{2}R_{2}$，<br>即$IR=$<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$I\\times$（$R+5\\,\\mathrm{\\Omega }$）<br>解得：<br>$R=25\\,\\mathrm{\\Omega }$．<br>故答案为：25．<br>点评：本题考查了学生对欧姆定律、串联特点的掌握和运用，利用好电源电压不变，$U=I_{1}R_{1}=I_{2}R_{2}$是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "一个阻值为R的电阻与滑动变阻器串联后接在电源上．当滑片移动，使电路总电阻增大5欧时，电流变为原来的五分之四．则原来电路中总电阻为________欧．",
+  "answerText": "25 分析：电源电压不变，设原来的电阻为R，电流为I，知道电路总电阻增大$5\\,\\mathrm{\\Omega }$后的总电阻为$R+5\\,\\mathrm{\\Omega }$，此时的电流为[图]I，根据欧姆定律可得$U=I_{1}R_{1}=I_{2}R_{2}$求R大小．\n解答：电源电压不变，由欧姆定律可得：\n$U=I_{1}R_{1}=I_{2}R_{2}$，\n即$IR=$[图]$I\\times$（$R+5\\,\\mathrm{\\Omega }$）\n解得：\n$R=25\\,\\mathrm{\\Omega }$．\n故答案为：25．\n点评：本题考查了学生对欧姆定律、串联特点的掌握和运用，利用好电源电压不变，$U=I_{1}R_{1}=I_{2}R_{2}$是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/602.png",
+      "local": "images/a1/a154feb98c4b82db0988dc23fd611db92c1d5f38.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_55f15602cc25e01346efd564c5c98c76",
+  "textHash": "34f7591b9f69eef21188",
+  "crawledAt": "2026-12-12T09:30:45.650Z"
+}

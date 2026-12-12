@@ -1,0 +1,33 @@
+{
+  "id": "e398a353ca2264b975599c65f6d7ee32",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/104/ade478b8.png\">如图所示电路，要使灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$组成并联电路，应该（ ）</p><p>A．只闭合$\\mathrm{S_{3}B}$．只闭合$\\mathrm{S_{2}C}$．同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}D}$．同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>电路元件的连接有串联和并联两种方式：由于串联电路只有一条电流路径，流过一个元件的电流同时流过另一个元件，因此各元件相互影响；而并联电路中有多条支路，所以各元件独立工作、互不影响．在进行电路连接时，还一定要注意不能出现电源短路．</p><p><em>解答：</em>解：A、只闭合$\\mathrm{S_{3}}$时电流只有一条路径，是$\\mathrm{L_{2}}$的简单的电路，不合题意；<br>B、只闭合$\\mathrm{S_{2}}$时电流只有一条路径，电流依次流过$\\mathrm{L_{2}}$、$\\mathrm{L_{1}}$和开关$\\mathrm{S_{2}}$，属串联电路，不合题意；<br>C、同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$时电流会不经用电器直接从电源正极流向负极，属电源短路，是错误的，不合题意；<br>D、同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时电流有两条路径，分别流经灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$，属并联电路，符合题意．<br>故选D．</p><p><em>点评：</em>解决此类问题要结合串联电路和并联电路的特点，结合题意选择合适的开关组成符合题意的电路图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，要使灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$组成并联电路，应该（ ）\nA．只闭合$\\mathrm{S_{3}B}$．只闭合$\\mathrm{S_{2}C}$．同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}D}$．同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$",
+  "answerText": "分析：电路元件的连接有串联和并联两种方式：由于串联电路只有一条电流路径，流过一个元件的电流同时流过另一个元件，因此各元件相互影响；而并联电路中有多条支路，所以各元件独立工作、互不影响．在进行电路连接时，还一定要注意不能出现电源短路．\n解答：解：A、只闭合$\\mathrm{S_{3}}$时电流只有一条路径，是$\\mathrm{L_{2}}$的简单的电路，不合题意；\nB、只闭合$\\mathrm{S_{2}}$时电流只有一条路径，电流依次流过$\\mathrm{L_{2}}$、$\\mathrm{L_{1}}$和开关$\\mathrm{S_{2}}$，属串联电路，不合题意；\nC、同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$时电流会不经用电器直接从电源正极流向负极，属电源短路，是错误的，不合题意；\nD、同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时电流有两条路径，分别流经灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$，属并联电路，符合题意．\n故选D．\n点评：解决此类问题要结合串联电路和并联电路的特点，结合题意选择合适的开关组成符合题意的电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/104/ade478b8.png",
+      "local": "images/b4/b4f278d5cdf0f5c1d5ad4b064c09e04c80a830dc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e398a353ca2264b975599c65f6d7ee32",
+  "textHash": "6687f0d42c402b86ca39",
+  "crawledAt": "2026-12-12T09:50:34.118Z"
+}

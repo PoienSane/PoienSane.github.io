@@ -1,0 +1,37 @@
+{
+  "id": "f1c4c01a1d46d38c5ea254d9cfb69d4a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009-2010学年北师大版八年级（下）期末物理试卷（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示，$R_{1}=3$欧，串联后接入电路中，测得通过的电流为0.4安，伏特表的读数是6伏特，求：（1）$\\mathrm{R_{1}}$两端的电压；（2）$\\mathrm{R_{2}}$的阻值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155619523965307/SYS201310281556195239653021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>先后利用欧姆定律和串联电路的特点求$\\mathrm{R_{2}}$和$\\mathrm{U_{1}}$<br><em>解答：</em>解：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155619523965307/SYS201310281556195239653021_DA/0.png\"><br>∵两个电阻串联<br>∴$R_{2}=R-R_{1}=15\\,\\mathrm{\\Omega }-3\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$<br>$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }=1.2\\,\\mathrm{V}$<br>答：（1）$\\mathrm{R_{1}}$两端的电压为$1.2\\,\\mathrm{V}$；<br>（2）$\\mathrm{R_{2}}$的阻值是$12\\,\\mathrm{\\Omega }$．<br><em>点评：</em>两电阻串联时，知道不重复的三个量可求剩余的六个量．使用欧姆定律注意：三量同体，",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，$R_{1}=3$欧，串联后接入电路中，测得通过的电流为0.4安，伏特表的读数是6伏特，求：（1）$\\mathrm{R_{1}}$两端的电压；（2）$\\mathrm{R_{2}}$的阻值．\n[图]",
+  "answerText": "分析：先后利用欧姆定律和串联电路的特点求$\\mathrm{R_{2}}$和$\\mathrm{U_{1}}$\n解答：解：[图]\n∵两个电阻串联\n∴$R_{2}=R-R_{1}=15\\,\\mathrm{\\Omega }-3\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$\n$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }=1.2\\,\\mathrm{V}$\n答：（1）$\\mathrm{R_{1}}$两端的电压为$1.2\\,\\mathrm{V}$；\n（2）$\\mathrm{R_{2}}$的阻值是$12\\,\\mathrm{\\Omega }$．\n点评：两电阻串联时，知道不重复的三个量可求剩余的六个量．使用欧姆定律注意：三量同体，",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155619523965307/SYS201310281556195239653021_ST/images0.png",
+      "local": "images/7e/7ea0c820a1d035d4047b43b3a9b061ef91f86597.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155619523965307/SYS201310281556195239653021_DA/0.png",
+      "local": "images/e3/e3317472c695a43d8d81ffc91f4e0ff55771e26f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1c4c01a1d46d38c5ea254d9cfb69d4a",
+  "textHash": "1d5b97e26ab441809711",
+  "crawledAt": "2026-12-12T09:00:42.515Z"
+}

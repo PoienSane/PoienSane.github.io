@@ -1,0 +1,57 @@
+{
+  "id": "41217f08cb7845f86b76a09be65ab2a4",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，直径为36 cm的半球形碗固定在水平面上，碗的端口水平一根密度分布均匀、长度为47 cm的光滑杆ABC搁置在半球碗上，碗的厚度不计，杆平衡的碗内部分AB段与碗外部分BC段的长度之比为( ).</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_ST/SYS202001310807236625870931_ST.001.png\" width=\"127\" height=\"85\"></p><p>A. 38:9B. 35:12C. 32:15D. 27:20</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>光滑杆在碗中的受力情况如图所示，设杆的重为G，AB的长为x，碗的半径为R，D为杆的中点，</p><p>$AD=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.001.png\" width=\"43\" height=\"41\">，</p><p>A 端受到的作用力与杆间的夹角为$\\theta$，则</p><p>$cos\\theta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.002.png\" width=\"27\" height=\"41\">，</p><p>又因为杆是平衡的，即以A为支点杆遵循杠杆的平衡，故</p><p>$F1\\times x=G\\times AD\\times cos\\theta$；</p><p>以B为支点杆也遵循杠杆的平衡，故：</p><p>$F2\\times x\\times sin\\theta =G\\times BD\\times cos\\theta$；</p><p>联立以上两式得：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.003.png\" width=\"185\" height=\"47\"></p><p>对杆进行受力分析得，在沿杆的方向是平衡的，则</p><p>$F2cos\\theta =Gsin\\theta$；</p><p>在垂直杆的方向也是平衡的，即</p><p>$F2sin\\theta +F1=Gcos\\theta$；</p><p>再联立 以上式子得：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.004.png\" width=\"137\" height=\"48\"></p><p>所以可得出</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.005.png\" width=\"164\" height=\"44\">，</p><p>将</p><p>$cos\\theta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.002.png\" width=\"27\" height=\"41\"></p><p>代入可整理得：</p><p>4x2－47x－$8R2=0$，</p><p>由于</p><p>$R=18\\,\\mathrm{cm}$，</p><p>故解之得</p><p>$x=35\\,\\mathrm{cm}$，</p><p>则</p><p>$BC=47\\,\\mathrm{cm}$－$35\\,\\mathrm{cm}=12\\,\\mathrm{cm}$，</p><p>所以</p><p>AB：$BC=35$：12，</p><p>B是正确的。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.006.png\" width=\"186\" height=\"134\"></p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，直径为36 cm的半球形碗固定在水平面上，碗的端口水平一根密度分布均匀、长度为47 cm的光滑杆ABC搁置在半球碗上，碗的厚度不计，杆平衡的碗内部分AB段与碗外部分BC段的长度之比为( ).\n[图]\nA. 38:9B. 35:12C. 32:15D. 27:20",
+  "answerText": "B 【解析】\n光滑杆在碗中的受力情况如图所示，设杆的重为G，AB的长为x，碗的半径为R，D为杆的中点，\n$AD=$[图]，\nA 端受到的作用力与杆间的夹角为$\\theta$，则\n$cos\\theta =$[图]，\n又因为杆是平衡的，即以A为支点杆遵循杠杆的平衡，故\n$F1\\times x=G\\times AD\\times cos\\theta$；\n以B为支点杆也遵循杠杆的平衡，故：\n$F2\\times x\\times sin\\theta =G\\times BD\\times cos\\theta$；\n联立以上两式得：\n[图]\n对杆进行受力分析得，在沿杆的方向是平衡的，则\n$F2cos\\theta =Gsin\\theta$；\n在垂直杆的方向也是平衡的，即\n$F2sin\\theta +F1=Gcos\\theta$；\n再联立 以上式子得：\n[图]\n所以可得出\n[图]，\n将\n$cos\\theta =$[图]\n代入可整理得：\n4x2－47x－$8R2=0$，\n由于\n$R=18\\,\\mathrm{cm}$，\n故解之得\n$x=35\\,\\mathrm{cm}$，\n则\n$BC=47\\,\\mathrm{cm}$－$35\\,\\mathrm{cm}=12\\,\\mathrm{cm}$，\n所以\nAB：$BC=35$：12，\nB是正确的。\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_ST/SYS202001310807236625870931_ST.001.png",
+      "local": "images/18/18510e214c27868809bfbf770f10fe90ee643847.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.001.png",
+      "local": "images/30/3081106d5012cd6aa9980cd527d870107be6fca7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.002.png",
+      "local": "images/f6/f6cea08b8eaf0570233b5bcf1c2a11c1a9360441.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.003.png",
+      "local": "images/be/be3b357a99574ffea269c2749d1bc13a97a5a4b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.004.png",
+      "local": "images/ed/edebed4a651d2e1e666440670d6161eb59b06f00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.005.png",
+      "local": "images/61/61065768eb936287609422cdb16c4235483e5d37.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/01/31/08/3ec140b1/SYS202001310807236625870931_DA/SYS202001310807236625870931_DA.006.png",
+      "local": "images/75/7555cfc45edbfa40bbf08ce7f164c06ef35fe2ba.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_41217f08cb7845f86b76a09be65ab2a4",
+  "textHash": "29f23c1a8ca1dc29efb0",
+  "crawledAt": "2026-12-12T09:14:25.577Z"
+}

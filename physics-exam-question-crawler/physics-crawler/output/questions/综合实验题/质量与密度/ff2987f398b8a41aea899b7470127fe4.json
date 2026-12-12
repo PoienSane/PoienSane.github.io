@@ -1,0 +1,69 @@
+{
+  "id": "ff2987f398b8a41aea899b7470127fe4",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012 年广东省广州市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小明选用了如图1中的质量约$600\\,\\mathrm{g}$ 的金属皇冠模型，若能测出模型所受重力$G_{\\text{模型}}$、模型浸没在水中所受的浮力$F_{\\text{浮}}$，且知水的密度$\\rho _{\\text{水}}$，就可以根据 <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/1.png\">，求出模型密度$\\rho _{\\text{模型}}$（1）证明式子<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/3.png\">成立．<br>（2）现有足量的水和图2中的各种可选的器材，要利用<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/5.png\">测出模型的密度，根据实验要求从器材A、B、C、D、E、F 中选择实验所必须的器材，并写出测模型密度的实验步骤及所需记录的数据．<br>a．选择的器材（填代号）：<br>b．实验步骤及需要记录的数据：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/images6.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用$G=mg=\\rho gV$表示出模型的重力，再利用$F=\\rho _{\\text{液}}$ $gV_{\\text{排}}$表示出浮力，最后根据物体的体积与排出液体的体积相等即可证明该式子是否成立；<br>（2）由密度公式可知，需要测出模型的质量和体积，然后根据确定测量质量和体积的器材即可；则测量的大体思路即为：先测量模型的重力，并计算得出质量；再用量筒测量出其体积即可；<br>最后根据密度的计算公式用所测量以及水的密度表示．<br><em>解答：</em>解：（1）证明：对于物体而言，其重力可以表示为 $G_{\\text{模型}}=\\rho _{\\text{模型}}$ $gV_{\\text{模型}}$ ①<br>同时，当模型完全浸没在水里时，其受到的浮力可以表示为：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$ ②<br>又由于完全浸没于水中，所以$V_{\\text{模型}}=V_{\\text{排}}$ ③<br>由①②③式可得（①式除以②式，约掉g和V）：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_DA/1.png\">，故命题成立．<br>（2）a．选用的器材：B、F；<br> b．实验步骤：<br>①先用弹簧测力计测出模型的重力，记为$\\mathrm{F_{1}}$．<br>②将水槽中倒入适量的水，将模型悬挂在弹簧测力计上，再将模型完全浸没在水中，稳定后记录下此时弹簧测力计的读数$\\mathrm{F_{2}}$．<br>③模型的密度可以表示为：$\\rho$模型$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_DA/2.png\">$\\rho _{\\text{水}}$．<br><em>点评：</em>测固体块密度的实验是我们应该掌握的基本实验之一，根据实验原理来设计步骤和记录数据都是我们应该掌握的，实验的关键在于合理安排测质量与体积的实验顺序，值得我们注意．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明选用了如图1中的质量约$600\\,\\mathrm{g}$ 的金属皇冠模型，若能测出模型所受重力$G_{\\text{模型}}$、模型浸没在水中所受的浮力$F_{\\text{浮}}$，且知水的密度$\\rho _{\\text{水}}$，就可以根据 [图]$=$[图]，求出模型密度$\\rho _{\\text{模型}}$（1）证明式子[图]$=$[图]成立．\n（2）现有足量的水和图2中的各种可选的器材，要利用[图]$=$[图]测出模型的密度，根据实验要求从器材A、B、C、D、E、F 中选择实验所必须的器材，并写出测模型密度的实验步骤及所需记录的数据．\na．选择的器材（填代号）：\nb．实验步骤及需要记录的数据：[图]",
+  "answerText": "分析：（1）利用$G=mg=\\rho gV$表示出模型的重力，再利用$F=\\rho _{\\text{液}}$ $gV_{\\text{排}}$表示出浮力，最后根据物体的体积与排出液体的体积相等即可证明该式子是否成立；\n（2）由密度公式可知，需要测出模型的质量和体积，然后根据确定测量质量和体积的器材即可；则测量的大体思路即为：先测量模型的重力，并计算得出质量；再用量筒测量出其体积即可；\n最后根据密度的计算公式用所测量以及水的密度表示．\n解答：解：（1）证明：对于物体而言，其重力可以表示为 $G_{\\text{模型}}=\\rho _{\\text{模型}}$ $gV_{\\text{模型}}$ ①\n同时，当模型完全浸没在水里时，其受到的浮力可以表示为：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$ ②\n又由于完全浸没于水中，所以$V_{\\text{模型}}=V_{\\text{排}}$ ③\n由①②③式可得（①式除以②式，约掉g和V）：[图]$=$[图]，故命题成立．\n（2）a．选用的器材：B、F；\n b．实验步骤：\n①先用弹簧测力计测出模型的重力，记为$\\mathrm{F_{1}}$．\n②将水槽中倒入适量的水，将模型悬挂在弹簧测力计上，再将模型完全浸没在水中，稳定后记录下此时弹簧测力计的读数$\\mathrm{F_{2}}$．\n③模型的密度可以表示为：$\\rho$模型$=$[图]$\\rho _{\\text{水}}$．\n点评：测固体块密度的实验是我们应该掌握的基本实验之一，根据实验原理来设计步骤和记录数据都是我们应该掌握的，实验的关键在于合理安排测质量与体积的实验顺序，值得我们注意．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/0.png",
+      "local": "images/66/666b29c75200e53326189722425303f69084abc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/1.png",
+      "local": "images/f6/f6339a97745588d21f53087c3d956d3fe6a86f70.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/2.png",
+      "local": "images/b1/b1e171d2e038a6ac50f0daf8d6696ec744f0a90b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/3.png",
+      "local": "images/5e/5e886260adc593dacd96392850a59fbe85cd071f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/4.png",
+      "local": "images/a8/a8dafb3c2a034fe7877a91e75ee0efab930ef626.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/5.png",
+      "local": "images/0d/0d6fdfe052a8aa59bd04e8d4cf641becb4b82692.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_ST/images6.png",
+      "local": "images/7c/7cf998d69629d1c814b20e1aaaa65fea281e4f20.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_DA/0.png",
+      "local": "images/6b/6b0fbf27ec6acf95d47c1fec42bc85362b6ec6dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_DA/1.png",
+      "local": "images/97/97b989a31c641e0f14e608ea0bcba4070f6363f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135623833548515/SYS201310241356238335485023_DA/2.png",
+      "local": "images/68/686ccfa48549badfe1ddd43fc935bfb733caa74e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ff2987f398b8a41aea899b7470127fe4",
+  "textHash": "8e1df879e0e691b2e2cd",
+  "crawledAt": "2026-12-12T09:45:59.162Z"
+}

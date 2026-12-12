@@ -1,0 +1,33 @@
+{
+  "id": "6b1f5811e9f47b676346348b16a4b870",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p> 某同学用一个双量程电流表测电流时，实际接入电路的是0～$0.6\\,\\mathrm{A}$量程，而他却按0～$3\\,\\mathrm{A}$的量程读数，结果为$2.5\\,\\mathrm{A}$，则实际电流为<u> </u>A。下表是部分用电器的电流值，电器1、电器2、电器3可能是台灯、计算器或电饭煲.则台灯应该是电器<u> </u>，计算器应该是电器<u> </u>. <br><table><tbody><tr><td>电器1<br></td><td>电器2<br></td><td>电器3<br></td></tr><tr><td>$100\\,\\mathrm{\\mu A}$<br></td><td>$0.2\\,\\mathrm{A}$<br></td><td>$3\\,\\mathrm{A}$<br></td></tr></tbody></table> </p>",
+  "options": [],
+  "answer": "0.5；2；1",
+  "analysis": "<p>电流表有两个量程，两个量程和分度值都是1：5的关系，当使用0～$0.6\\,\\mathrm{A}$量程，读数却按0～$3\\,\\mathrm{A}$的量程读数，则电流表读数变为到原来的<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824195231798308.png\">，所以读数为$2.5\\,\\mathrm{A}$，说明实际电流为$0.5\\,\\mathrm{A}$<br>电饭锅是靠电阻生热工作，所需电流最大；计算机靠干电池供电，所需电流最小；台灯介于两者之间，所以台灯应该是电器2，计算器应该是电,1<br>答案为：0.5；2；1</p>",
+  "answerIsImage": false,
+  "stemText": "某同学用一个双量程电流表测电流时，实际接入电路的是0～$0.6\\,\\mathrm{A}$量程，而他却按0～$3\\,\\mathrm{A}$的量程读数，结果为$2.5\\,\\mathrm{A}$，则实际电流为 A。下表是部分用电器的电流值，电器1、电器2、电器3可能是台灯、计算器或电饭煲.则台灯应该是电器 ，计算器应该是电器 . \n电器1\n | 电器2\n | 电器3\n | \n$100\\,\\mathrm{\\mu A}$\n | $0.2\\,\\mathrm{A}$\n | $3\\,\\mathrm{A}$\n |",
+  "answerText": "0.5；2；1 电流表有两个量程，两个量程和分度值都是1：5的关系，当使用0～$0.6\\,\\mathrm{A}$量程，读数却按0～$3\\,\\mathrm{A}$的量程读数，则电流表读数变为到原来的[图]，所以读数为$2.5\\,\\mathrm{A}$，说明实际电流为$0.5\\,\\mathrm{A}$\n电饭锅是靠电阻生热工作，所需电流最大；计算机靠干电池供电，所需电流最小；台灯介于两者之间，所以台灯应该是电器2，计算器应该是电,1\n答案为：0.5；2；1",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824195231798308.png",
+      "local": "images/36/365a3c73cf40b75b9e9f1635568453adf539c1f5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6b1f5811e9f47b676346348b16a4b870",
+  "textHash": "ece136b283a2ce1ca1dd",
+  "crawledAt": "2026-12-12T09:21:37.388Z"
+}

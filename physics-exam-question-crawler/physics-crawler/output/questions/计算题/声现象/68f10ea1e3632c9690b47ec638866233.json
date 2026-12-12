@@ -1,0 +1,37 @@
+{
+  "id": "68f10ea1e3632c9690b47ec638866233",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "声现象",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年广东省揭阳市普宁建新中学八年级（上）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "用回声可以帮助船只测量水深，因此在海洋和江河的考察船上装有声呐，如果声音在水中的传播速度为$1500\\,\\mathrm{m/s}$，在考察时发出声音$0.8\\,\\mathrm{s}$后接收到了回声，这里的水深为多少？",
+  "options": [],
+  "answer": "<em>分析：</em>先算出声音从水面传到水底的时间，再根据速度公式v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272213136423208810/SYS201310272213136423208021_DA/0.png\">就可求出这里水的深度．<br><em>解答：</em>解：由题可知，$v_{\\text{声}}=1500\\,\\mathrm{m/s}$，声音从水面传到水底的时间为t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272213136423208810/SYS201310272213136423208021_DA/1.png\">$\\times 0.8\\,\\mathrm{s}=0.4\\,\\mathrm{s}$，<br>那么这里的水深为$S=v_{\\text{声}}\\,\\mathrm{t}=1500\\,\\mathrm{m/s}\\times 0.4\\,\\mathrm{s}=600\\,\\mathrm{m}$，<br>答：这里的水深为$600\\,\\mathrm{m}$．<br><em>点评：</em>本题考查了速度公式的计算，弄清声音从水面传到水底的时间是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "用回声可以帮助船只测量水深，因此在海洋和江河的考察船上装有声呐，如果声音在水中的传播速度为$1500\\,\\mathrm{m/s}$，在考察时发出声音$0.8\\,\\mathrm{s}$后接收到了回声，这里的水深为多少？",
+  "answerText": "分析：先算出声音从水面传到水底的时间，再根据速度公式v=[图]就可求出这里水的深度．\n解答：解：由题可知，$v_{\\text{声}}=1500\\,\\mathrm{m/s}$，声音从水面传到水底的时间为t=[图]$\\times 0.8\\,\\mathrm{s}=0.4\\,\\mathrm{s}$，\n那么这里的水深为$S=v_{\\text{声}}\\,\\mathrm{t}=1500\\,\\mathrm{m/s}\\times 0.4\\,\\mathrm{s}=600\\,\\mathrm{m}$，\n答：这里的水深为$600\\,\\mathrm{m}$．\n点评：本题考查了速度公式的计算，弄清声音从水面传到水底的时间是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272213136423208810/SYS201310272213136423208021_DA/0.png",
+      "local": "images/11/111757c7cb76a921b40a1776125561ba7303f13b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272213136423208810/SYS201310272213136423208021_DA/1.png",
+      "local": "images/0f/0f0c6c0d5c5a82f7d42932e5bc4738bcee32cbc5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_68f10ea1e3632c9690b47ec638866233",
+  "textHash": "d8490dcb7851bfb02c7e",
+  "crawledAt": "2026-12-11T13:55:31.402Z"
+}

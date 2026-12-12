@@ -1,0 +1,77 @@
+{
+  "id": "2176cb28a22c7b985a840530c864b3bb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5285ae2e0f939.png\">如图甲所示，是某型号汽车的自动测定油箱内油量的电路原理图．其中，电源的电压为$12\\,\\mathrm{V}$，保护电阻$R_{0}=5\\,\\mathrm{\\Omega }$，A为一个量程为0～$0.6\\,\\mathrm{A}$的电流表（油量表），Rx为压敏电阻（厚度不计），其阻值Rx随油量深度h的变化关系如图乙所示；油箱的上、下两部分均为大小不同的圆柱形容器，上部容器和下部容器的横截面积之比为1：2，且下部容器的高和底面直径均为$2\\,\\mathrm{dm}$．则：<br>（1）当圆柱形容器内盛装一定量的汽油时，上部与下部容器中汽油的深度之比为2：1．那么，此时电路中的电流是多少？<br>（2）若汽油价格是8元/升，当该汽车在高速公路上匀速100Km时，油量表的指针由满刻度指到了<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">刻度，那么，汽车每匀速行驶1Km所消耗的汽油费是多少元？（$\\pi =3$）</p>",
+  "options": [],
+  "answer": "解：（1）∵$h_{1}=2\\,\\mathrm{dm}=0.2\\,\\mathrm{m}$，且上部与下部容器中汽油的深度之比为2：1，<br>∴$h_{2}=2\\,\\mathrm{h}_{1}=2\\times 0.2\\,\\mathrm{m}=0.4\\,\\mathrm{m}$，油量的深度$h=h_{1}+h_{2}=0.2\\,\\mathrm{m}+0.4\\,\\mathrm{m}=0.6\\,\\mathrm{m}$，<br>由图象可知，$R_{x}=45\\,\\mathrm{\\Omega }$，<br>电路中的电流I=<img src=\"https://thumb.zyjl.cn/pic5/latex/241159.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/373268.png\">$=0.24\\,\\mathrm{A}$；<br>（2）当油量表满刻度时，电路中的电流$I_{max}=0.6\\,\\mathrm{A}$，<br>电路中的电阻$R_{min}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/267765.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/248817.png\">$=20\\,\\mathrm{\\Omega }$，<br>压敏电阻的阻值$R_{x}$′$=R_{min}-R_{0}=20\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$，<br>由图象可知，油量的深度为h′$=0.9\\,\\mathrm{m}$，则$h_{1}=0.2\\,\\mathrm{m}$，$h_{2}$′$=0.9\\,\\mathrm{m}-0.2\\,\\mathrm{m}=0.7\\,\\mathrm{m}$，<br>当油量表的指针由满刻度指到了<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">刻度时，电路中的电流I′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">$\\times 0.6\\,\\mathrm{A}=0.15\\,\\mathrm{A}$，<br>电路中的电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/209082.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168718.png\">$=80\\,\\mathrm{\\Omega }$，<br>压敏电阻的阻值$R_{x}$″$=R_{\\text{总}}-R_{0}=80\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=75\\,\\mathrm{\\Omega }$，<br>由图象可知，油量的深度为h″$=0.3\\,\\mathrm{m}$，则$h_{1}=0.2\\,\\mathrm{m}$，$h_{2}$″$=0.3\\,\\mathrm{m}-0.2\\,\\mathrm{m}=0.1\\,\\mathrm{m}$，<br>所以汽车在高速公路上匀速$100\\,\\mathrm{km}$，耗油量深度的变化$\\Delta h=h_{2}$′-$h_{2}$″$=0.7\\,\\mathrm{m}-0.1\\,\\mathrm{m}=0.6\\,\\mathrm{m}$，<br>下部容器的横截面积为$S_{1}=\\pi r^{2}=\\pi$（<img src=\"https://thumb.zyjl.cn/pic5/latex/32428.png\">）$^{2}=3\\times$（<img src=\"https://thumb.zyjl.cn/pic5/latex/373269.png\">m）$^{2}=0.03\\,\\mathrm{m^{2}}$，<br>∵上部容器和下部容器的横截面积之比为1：2，<br>∴$S_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$S_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 0.03\\,\\mathrm{m^{2}}=0.015\\,\\mathrm{m^{2}}$，<br>汽车在高速公路上匀速$100\\,\\mathrm{km}$消耗的油量：<br>$V=\\Delta hS_{2}=0.6\\,\\mathrm{m}\\times 0.015\\,\\mathrm{m^{2}}=0.009\\,\\mathrm{m^{3}}=9\\,\\mathrm{L}$，<br>汽车每匀速行驶$100\\,\\mathrm{km}$所消耗的汽油费：$9\\,\\mathrm{L}\\times 8$元$/L=72$元，<br>汽车每匀速行驶$1\\,\\mathrm{km}$所消耗的汽油费是<img src=\"https://thumb.zyjl.cn/pic5/latex/851.png\">$\\times 72$元$=0.72$元．<br>答：（1）此时电路中的电流是$0.24\\,\\mathrm{A}$；<br>（2）汽车每匀速行驶$1\\,\\mathrm{km}$所消耗的汽油费是0.72元．<br>分析：（1）根据上部与下部容器中汽油的深度之比求出上部液体的深度，进一步求出油量的深度，由乙图读出对应压敏电阻的阻值，根据电阻的串联和欧姆定律求出电流表的示数．<br>（2）油量表满刻度时和<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">刻度时，电路中的电流，根据欧姆定律和电阻的串联求出电路中压敏电阻的阻值，根据图象读出对应油量的深度，根据体积公式求出所耗油量的体积，进一步求出汽车每匀速行驶$1\\,\\mathrm{km}$所消耗的汽油费．<br>点评：本题综合考查了串联电路的特点、欧姆定律的计算，以及学生的读图能力和分析问题的能力；关键是公式及其变形的灵活运用；此类问题经常出现，应注意将题目中的生活场景抽象为我们所熟悉的物理模型再进行处理．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示，是某型号汽车的自动测定油箱内油量的电路原理图．其中，电源的电压为$12\\,\\mathrm{V}$，保护电阻$R_{0}=5\\,\\mathrm{\\Omega }$，A为一个量程为0～$0.6\\,\\mathrm{A}$的电流表（油量表），Rx为压敏电阻（厚度不计），其阻值Rx随油量深度h的变化关系如图乙所示；油箱的上、下两部分均为大小不同的圆柱形容器，上部容器和下部容器的横截面积之比为1：2，且下部容器的高和底面直径均为$2\\,\\mathrm{dm}$．则：\n（1）当圆柱形容器内盛装一定量的汽油时，上部与下部容器中汽油的深度之比为2：1．那么，此时电路中的电流是多少？\n（2）若汽油价格是8元/升，当该汽车在高速公路上匀速100Km时，油量表的指针由满刻度指到了[图]刻度，那么，汽车每匀速行驶1Km所消耗的汽油费是多少元？（$\\pi =3$）",
+  "answerText": "解：（1）∵$h_{1}=2\\,\\mathrm{dm}=0.2\\,\\mathrm{m}$，且上部与下部容器中汽油的深度之比为2：1，\n∴$h_{2}=2\\,\\mathrm{h}_{1}=2\\times 0.2\\,\\mathrm{m}=0.4\\,\\mathrm{m}$，油量的深度$h=h_{1}+h_{2}=0.2\\,\\mathrm{m}+0.4\\,\\mathrm{m}=0.6\\,\\mathrm{m}$，\n由图象可知，$R_{x}=45\\,\\mathrm{\\Omega }$，\n电路中的电流I=[图]$=$[图]$=0.24\\,\\mathrm{A}$；\n（2）当油量表满刻度时，电路中的电流$I_{max}=0.6\\,\\mathrm{A}$，\n电路中的电阻$R_{min}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$，\n压敏电阻的阻值$R_{x}$′$=R_{min}-R_{0}=20\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$，\n由图象可知，油量的深度为h′$=0.9\\,\\mathrm{m}$，则$h_{1}=0.2\\,\\mathrm{m}$，$h_{2}$′$=0.9\\,\\mathrm{m}-0.2\\,\\mathrm{m}=0.7\\,\\mathrm{m}$，\n当油量表的指针由满刻度指到了[图]刻度时，电路中的电流I′$=$[图]$\\times 0.6\\,\\mathrm{A}=0.15\\,\\mathrm{A}$，\n电路中的电阻$R_{\\text{总}}=$[图]$=$[图]$=80\\,\\mathrm{\\Omega }$，\n压敏电阻的阻值$R_{x}$″$=R_{\\text{总}}-R_{0}=80\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=75\\,\\mathrm{\\Omega }$，\n由图象可知，油量的深度为h″$=0.3\\,\\mathrm{m}$，则$h_{1}=0.2\\,\\mathrm{m}$，$h_{2}$″$=0.3\\,\\mathrm{m}-0.2\\,\\mathrm{m}=0.1\\,\\mathrm{m}$，\n所以汽车在高速公路上匀速$100\\,\\mathrm{km}$，耗油量深度的变化$\\Delta h=h_{2}$′-$h_{2}$″$=0.7\\,\\mathrm{m}-0.1\\,\\mathrm{m}=0.6\\,\\mathrm{m}$，\n下部容器的横截面积为$S_{1}=\\pi r^{2}=\\pi$（[图]）$^{2}=3\\times$（[图]m）$^{2}=0.03\\,\\mathrm{m^{2}}$，\n∵上部容器和下部容器的横截面积之比为1：2，\n∴$S_{2}=$[图]$S_{1}=$[图]$\\times 0.03\\,\\mathrm{m^{2}}=0.015\\,\\mathrm{m^{2}}$，\n汽车在高速公路上匀速$100\\,\\mathrm{km}$消耗的油量：\n$V=\\Delta hS_{2}=0.6\\,\\mathrm{m}\\times 0.015\\,\\mathrm{m^{2}}=0.009\\,\\mathrm{m^{3}}=9\\,\\mathrm{L}$，\n汽车每匀速行驶$100\\,\\mathrm{km}$所消耗的汽油费：$9\\,\\mathrm{L}\\times 8$元$/L=72$元，\n汽车每匀速行驶$1\\,\\mathrm{km}$所消耗的汽油费是[图]$\\times 72$元$=0.72$元．\n答：（1）此时电路中的电流是$0.24\\,\\mathrm{A}$；\n（2）汽车每匀速行驶$1\\,\\mathrm{km}$所消耗的汽油费是0.72元．\n分析：（1）根据上部与下部容器中汽油的深度之比求出上部液体的深度，进一步求出油量的深度，由乙图读出对应压敏电阻的阻值，根据电阻的串联和欧姆定律求出电流表的示数．\n（2）油量表满刻度时和[图]刻度时，电路中的电流，根据欧姆定律和电阻的串联求出电路中压敏电阻的阻值，根据图象读出对应油量的深度，根据体积公式求出所耗油量的体积，进一步求出汽车每匀速行驶$1\\,\\mathrm{km}$所消耗的汽油费．\n点评：本题综合考查了串联电路的特点、欧姆定律的计算，以及学生的读图能力和分析问题的能力；关键是公式及其变形的灵活运用；此类问题经常出现，应注意将题目中的生活场景抽象为我们所熟悉的物理模型再进行处理．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5285ae2e0f939.png",
+      "local": "images/79/79a8aa0ffdbb4b76aa8cbddeb8300ce8d2844c51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/96.png",
+      "local": "images/98/98ff7d823fe0681d5419ab76c8c92c36441c8df8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241159.png",
+      "local": "images/c9/c9c4ba0edcc094ec17bfd4c8e63492df0d57792c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/373268.png",
+      "local": "images/ae/aebf28a1690cead265fbd75039135cb5854f862e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/267765.png",
+      "local": "images/f4/f45e8f9dbed5a1c8126faf7c1b99dff112d29484.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/248817.png",
+      "local": "images/55/5577ed763f32cb11079bf3bf38f00aa2a5ca4e60.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/209082.png",
+      "local": "images/f3/f3cf9a513231607f4278f99461155abe0dc7ffed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168718.png",
+      "local": "images/b3/b30fb9916e4dbd1d16f4469459e4c3de7b417774.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32428.png",
+      "local": "images/63/6356ba45d5bc9f50c0a998ce6b2feab05dd85ff8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/373269.png",
+      "local": "images/26/26048d88ee19645c500a7090a4b255dcc0b861e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/851.png",
+      "local": "images/a7/a7f985671124bdc4c558c106a39b4fe7a2c93664.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 53,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2176cb28a22c7b985a840530c864b3bb",
+  "textHash": "283816658a9d1a5f6061",
+  "crawledAt": "2026-12-12T09:41:04.564Z"
+}

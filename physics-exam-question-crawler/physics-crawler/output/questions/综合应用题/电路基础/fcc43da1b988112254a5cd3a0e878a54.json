@@ -1,0 +1,77 @@
+{
+  "id": "fcc43da1b988112254a5cd3a0e878a54",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年四川省南充市中考物理试卷（解析版）",
+  "year": "2013",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压恒定，$R_{1}=10\\,\\mathrm{\\Omega }$，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最下端B点时．电流表的示数为$0.6\\,\\mathrm{A}$，求：<br>（1）电源电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，该电路所消耗的最小功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最下端B点时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，根据欧姆定律求出电源的电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，根据电阻的串联特点和欧姆定律求出电路中的电流，利用$Q=I^{2}Rt$求出在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，滑动变阻器的PA和PB部分电阻并联，根据电阻的并联特点表示出电路中的总电阻，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/0.png\">可知，要使电路中的电功率最小应使电路中的总电阻最大，利用数学知识求出电路中的最大电阻即可得出答案．<br><em>解答：</em>解：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最下端B点时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，<br>根据欧姆定律可得，电源的电压：<br>$U=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴此时电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/2.png\">$=0.2\\,\\mathrm{A}$，<br>在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量：<br>$Q_{2}=I^{2}R_{2}\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }\\times 5\\times 60\\,\\mathrm{s}=240\\,\\mathrm{J}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，滑动变阻器的PA和PB部分电阻并联，<br>设$R_{PA}=R$，则$R_{PB}=20\\,\\mathrm{\\Omega }-R$，<br>∵并联电路中总电阻的倒数等于各分电阻的倒数之和，<br>∴$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/5.png\">（-$R^{2}+20R$），<br>由二次函数的极值可知，<br>当$R=-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/6.png\">，即$R=10\\,\\mathrm{\\Omega }$时，$R_{\\text{并}}$最大，即$R_{\\text{并max}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/8.png\">$=5\\,\\mathrm{\\Omega }$，<br>该电路所消耗的最小功率：<br>$P_{min}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/10.png\">$=7.2\\,\\mathrm{W}$．<br>答：（1）电源电压为$6\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量为$240\\,\\mathrm{J}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，该电路所消耗的最小功率为$7.2\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的应用，关键是开关闭合、断开时电路连接方式的判断和根据二次函数极值的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压恒定，$R_{1}=10\\,\\mathrm{\\Omega }$，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最下端B点时．电流表的示数为$0.6\\,\\mathrm{A}$，求：\n（1）电源电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，该电路所消耗的最小功率．\n[图]",
+  "answerText": "分析：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最下端B点时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，根据欧姆定律求出电源的电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，根据电阻的串联特点和欧姆定律求出电路中的电流，利用$Q=I^{2}Rt$求出在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，滑动变阻器的PA和PB部分电阻并联，根据电阻的并联特点表示出电路中的总电阻，根据P=[图]可知，要使电路中的电功率最小应使电路中的总电阻最大，利用数学知识求出电路中的最大电阻即可得出答案．\n解答：解：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最下端B点时，电路为$\\mathrm{R_{1}}$的简单电路，电流表测电路中的电流，\n根据欧姆定律可得，电源的电压：\n$U=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，\n∵串联电路中总电阻等于各分电阻之和，\n∴此时电路中的电流：\nI=[图]$=$[图]$=0.2\\,\\mathrm{A}$，\n在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量：\n$Q_{2}=I^{2}R_{2}\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }\\times 5\\times 60\\,\\mathrm{s}=240\\,\\mathrm{J}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，滑动变阻器的PA和PB部分电阻并联，\n设$R_{PA}=R$，则$R_{PB}=20\\,\\mathrm{\\Omega }-R$，\n∵并联电路中总电阻的倒数等于各分电阻的倒数之和，\n∴$R_{\\text{并}}=$[图]$=$[图]$=$[图]（-$R^{2}+20R$），\n由二次函数的极值可知，\n当$R=-$[图]，即$R=10\\,\\mathrm{\\Omega }$时，$R_{\\text{并}}$最大，即$R_{\\text{并max}}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$，\n该电路所消耗的最小功率：\n$P_{min}=$[图]$=$[图]$=7.2\\,\\mathrm{W}$．\n答：（1）电源电压为$6\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均断开，滑片P置于最上端A点时，在$5\\,\\mathrm{min}$内通过$\\mathrm{R_{2}}$的电流所产生的热量为$240\\,\\mathrm{J}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，滑片P在A、B两端点间时，该电路所消耗的最小功率为$7.2\\,\\mathrm{W}$．\n点评：本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的应用，关键是开关闭合、断开时电路连接方式的判断和根据二次函数极值的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_ST/images0.png",
+      "local": "images/cf/cf15f90a22161d13b4900b7cf7433b7b2e599b03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/0.png",
+      "local": "images/50/505806a4bc5581d52db9c8dcd9b282c0a9fc4340.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/1.png",
+      "local": "images/8d/8db4a4c0573ce662ff42c6122aa6d605c8d71ebc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/2.png",
+      "local": "images/45/45249c60b8ebf21e27b681d8a72e3bdb22ca869b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/3.png",
+      "local": "images/d3/d3c30df4e076d2931f56cf721a1e2ba9da56e38d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/4.png",
+      "local": "images/5a/5a6f0bd1a9471b23e182f78c20f3b3b38178395b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/5.png",
+      "local": "images/bd/bd3172145aeb4c47cf895f221d843b408c7eed59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/6.png",
+      "local": "images/71/71fb35308f966750c634a86ee0c749fc6598eb6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/7.png",
+      "local": "images/3f/3f624cbb34b5ac25bd04a0efbe6aca59c43e92ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/8.png",
+      "local": "images/72/725bb7d8dcc23f46b6b3d8fbbe6f57d73dd753dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/9.png",
+      "local": "images/af/af356178c058c61b6b7ce95acba339a961c8fa9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151311338106758/SYS201310241513113381067022_DA/10.png",
+      "local": "images/e9/e98de810d88ca22d55144813d9ff69d3873f4cd0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 63,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fcc43da1b988112254a5cd3a0e878a54",
+  "textHash": "a1c7372b959f17fa66ec",
+  "crawledAt": "2026-12-12T09:26:36.493Z"
+}

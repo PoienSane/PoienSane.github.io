@@ -1,0 +1,65 @@
+{
+  "id": "e5641a18213a29134da100e6d1ac917a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "山东省中考真题",
+  "year": "",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>在如图所示的电路中，电源电压保持$6\\,\\mathrm{V}$不变，电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合时，电流表的示数为$0.45\\,\\mathrm{A}$．求：<br>（1）电阻$\\mathrm{R_{2}}$的阻值；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开、$\\mathrm{S_{2}}$闭合时，电路消耗的总电功率是多少？</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045349876000.png\"></p>",
+  "options": [],
+  "answer": "解：（1）$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合时的等效电路图如图甲所示，<br>通过电阻$\\mathrm{R_{1}}$的电流$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/20120824104535059823.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045351451382.png\">$=0.3\\,\\mathrm{A}$，<br>通过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I$﹣$I_{1}=0.45\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.15\\,\\mathrm{A}$，<br>电阻$\\mathrm{R_{2}}$的阻值$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/20120824104535466773.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045355511500.png\">$=40\\,\\mathrm{\\Omega }$<br>（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开、$\\mathrm{S_{2}}$闭合时的等效电路图如图乙所示，<br>电路消耗的总功率P=<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045356321545.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045357232618.png\">$=0.6\\,\\mathrm{W}$<br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045358374349.png\"><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045359474304.png\">",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电源电压保持$6\\,\\mathrm{V}$不变，电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合时，电流表的示数为$0.45\\,\\mathrm{A}$．求：\n（1）电阻$\\mathrm{R_{2}}$的阻值；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开、$\\mathrm{S_{2}}$闭合时，电路消耗的总电功率是多少？\n [图]",
+  "answerText": "解：（1）$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合时的等效电路图如图甲所示，\n通过电阻$\\mathrm{R_{1}}$的电流$I_{1}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$，\n通过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I$﹣$I_{1}=0.45\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.15\\,\\mathrm{A}$，\n电阻$\\mathrm{R_{2}}$的阻值$R_{2}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$\n（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开、$\\mathrm{S_{2}}$闭合时的等效电路图如图乙所示，\n电路消耗的总功率P=[图]$=$[图]$=0.6\\,\\mathrm{W}$\n[图][图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045349876000.png",
+      "local": "images/62/6204065d1f80f6ba9915680b15596c62b3454160.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/20120824104535059823.png",
+      "local": "images/dd/dda44d29f8cfa1da0ce66ca4af30787320b1e8d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045351451382.png",
+      "local": "images/a9/a9e510838dea92e4e24b1de9934fbc26d0f0f5fe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/20120824104535466773.png",
+      "local": "images/bf/bf8add512c54e15f979a1b05663ec47018409b13.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045355511500.png",
+      "local": "images/68/6850454339f5bca440e732be8362a71df81c38b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045356321545.png",
+      "local": "images/02/02ef3bd2d4822c01b78b9d2bbe97ff94699f04ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045357232618.png",
+      "local": "images/95/9534d78e3fcc3b372ca2405d2649a2eec604c9f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045358374349.png",
+      "local": "images/58/58e4a6fe36dd909f6396ef616541a796cef5d747.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120824/201208241045359474304.png",
+      "local": "images/ff/ff36287d2844a9c1f0b26c1239d99331cf546828.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e5641a18213a29134da100e6d1ac917a",
+  "textHash": "9a70a1f5de1ad2d8c50e",
+  "crawledAt": "2026-12-11T14:04:30.091Z"
+}

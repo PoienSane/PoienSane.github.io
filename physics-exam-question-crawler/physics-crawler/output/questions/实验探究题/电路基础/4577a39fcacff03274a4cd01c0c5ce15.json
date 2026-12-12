@@ -1,0 +1,57 @@
+{
+  "id": "4577a39fcacff03274a4cd01c0c5ce15",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52862e15ce84b.png\">如图所示是某研究性学习小组自制的电子秤原理图，它利用电压表的示数来指示物体的质量．托盘、弹簧上端和滑动变阻器滑片固定在一起，托盘和弹簧的质量不计，OA间有可收缩的导线，当盘中没有放物体时，电压表的示数为0．已知电阻$R_{0}=5\\,\\mathrm{\\Omega }$，滑动变阻器最大阻值为$15\\,\\mathrm{\\Omega }$，电源电压$U=3\\,\\mathrm{V}$，电压表的量程为$0-3\\,\\mathrm{V}$．现将$1\\,\\mathrm{kg}$的物体放在托盘中，滑片刚好指在距R上端1/3处（不计摩擦，弹簧始终在弹性限度内），请计算回答：<br>（1）将$1\\,\\mathrm{kg}$的物体放在托盘中时，电压表的示数为多少？<br>（2）该电子秤能测量的最大质量是多少？此质量数应标在电压表多少伏的位置上？</p>",
+  "options": [],
+  "answer": "解：（1）当滑片位于R上端l/3处时，$R_{\\text{总}}=R_{o}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/181264.png\">$=5+$<img src=\"https://thumb.zyjl.cn/pic5/latex/174006.png\">$=10\\,\\mathrm{\\Omega }$<br>此时电路中的电流$I=_{}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/2405.png\">$=0.3\\,\\mathrm{A}$<br>电压表的示数为$U_{R}=IR=0.3\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{V}$；<br>（2）因为弹簧的伸长（或压缩）与弹簧所受拉力（或压力）成正比，又$1\\,\\mathrm{kg}$物体放在托盘中时，滑片指在1/3处，故滑片指到R最下端时，就是该电子秤所能测量的最大质量，应为$3\\,\\mathrm{kg}$<br>此时$R_{\\text{总}}$’$=R_{o}+R=5\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$<br>电路中的电流l’$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/232619.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/3856.png\">$=0.15\\,\\mathrm{A}$<br>电压表的示数为U’$=I$’$R=0.15\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=2.25\\,\\mathrm{V}$<br>故电子秤所能测量的最大质量数$3\\,\\mathrm{kg}$应标在电压表示数的$2.25\\,\\mathrm{V}$处．<br>答：（1）将$1\\,\\mathrm{kg}$的物体放在托盘中时，电压表的示数为$1.5\\,\\mathrm{V}$；（2）该电子秤能测量的最大质量是$3\\,\\mathrm{kg}$，此质量数应标在电压表$2.25\\,\\mathrm{V}$的位置上．<br>分析：（1）要理解题意，计算出变阻器接入电路的电阻值，从而求出电流和电压；<br>（2）依据题意，理清测量物与变阻器的数量关系，即测量物的重量与变阻器接入电路的阻值成正比关系．<br>点评：注意切入点是滑动变阻器与测量物的应用",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示是某研究性学习小组自制的电子秤原理图，它利用电压表的示数来指示物体的质量．托盘、弹簧上端和滑动变阻器滑片固定在一起，托盘和弹簧的质量不计，OA间有可收缩的导线，当盘中没有放物体时，电压表的示数为0．已知电阻$R_{0}=5\\,\\mathrm{\\Omega }$，滑动变阻器最大阻值为$15\\,\\mathrm{\\Omega }$，电源电压$U=3\\,\\mathrm{V}$，电压表的量程为$0-3\\,\\mathrm{V}$．现将$1\\,\\mathrm{kg}$的物体放在托盘中，滑片刚好指在距R上端1/3处（不计摩擦，弹簧始终在弹性限度内），请计算回答：\n（1）将$1\\,\\mathrm{kg}$的物体放在托盘中时，电压表的示数为多少？\n（2）该电子秤能测量的最大质量是多少？此质量数应标在电压表多少伏的位置上？",
+  "answerText": "解：（1）当滑片位于R上端l/3处时，$R_{\\text{总}}=R_{o}+$[图]$=5+$[图]$=10\\,\\mathrm{\\Omega }$\n此时电路中的电流$I=_{}=$[图]$=0.3\\,\\mathrm{A}$\n电压表的示数为$U_{R}=IR=0.3\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{V}$；\n（2）因为弹簧的伸长（或压缩）与弹簧所受拉力（或压力）成正比，又$1\\,\\mathrm{kg}$物体放在托盘中时，滑片指在1/3处，故滑片指到R最下端时，就是该电子秤所能测量的最大质量，应为$3\\,\\mathrm{kg}$\n此时$R_{\\text{总}}$’$=R_{o}+R=5\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$\n电路中的电流l’$=$[图]$=$[图]$=0.15\\,\\mathrm{A}$\n电压表的示数为U’$=I$’$R=0.15\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=2.25\\,\\mathrm{V}$\n故电子秤所能测量的最大质量数$3\\,\\mathrm{kg}$应标在电压表示数的$2.25\\,\\mathrm{V}$处．\n答：（1）将$1\\,\\mathrm{kg}$的物体放在托盘中时，电压表的示数为$1.5\\,\\mathrm{V}$；（2）该电子秤能测量的最大质量是$3\\,\\mathrm{kg}$，此质量数应标在电压表$2.25\\,\\mathrm{V}$的位置上．\n分析：（1）要理解题意，计算出变阻器接入电路的电阻值，从而求出电流和电压；\n（2）依据题意，理清测量物与变阻器的数量关系，即测量物的重量与变阻器接入电路的阻值成正比关系．\n点评：注意切入点是滑动变阻器与测量物的应用",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52862e15ce84b.png",
+      "local": "images/d5/d5ef0b85881ba1c9575b90ae78698183d2fab6d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/181264.png",
+      "local": "images/49/4944971d2fa937b9b51d1192696f9539e1fa9e77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/174006.png",
+      "local": "images/d6/d60d6399af574fade6b72f047f8a5edb9c35d622.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19025.png",
+      "local": "images/82/828b0cd3d5510ca66cd785782aeb373088f58251.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/2405.png",
+      "local": "images/9b/9bb080a5952d6e3a5099711a679a8ff8408e782c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/232619.png",
+      "local": "images/8a/8a8e88063a776171eabe5ee42d1a4399f8118579.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/3856.png",
+      "local": "images/47/47f82dca2fd25e6ed34bdbe41175d46515e2a7c7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4577a39fcacff03274a4cd01c0c5ce15",
+  "textHash": "78827f0f6efa6a494c55",
+  "crawledAt": "2026-12-12T09:01:52.671Z"
+}

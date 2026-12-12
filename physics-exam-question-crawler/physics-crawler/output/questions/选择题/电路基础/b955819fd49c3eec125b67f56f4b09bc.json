@@ -1,0 +1,62 @@
+{
+  "id": "b955819fd49c3eec125b67f56f4b09bc",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>下列作图中有错误的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201310/528658bb8e74d.png\"><br> 异名磁极间的磁感线"
+    },
+    {
+      "label": "B",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528658bb9efed.png\"><br>用电流表测$\\mathrm{L_{1}}$的电流"
+    },
+    {
+      "label": "C",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528658bbaba20.png\"><br>通电螺线管周围对小磁针的作用"
+    },
+    {
+      "label": "D",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528658bbb23c1.png\"><br> 测蓄电池两极间的电压"
+    }
+  ],
+  "answer": "BC",
+  "analysis": "分析：（1）磁体周围的磁感线都是从磁体的N极出来，回到S极；<br>（2）电流表测量电流时，要串联在电路里，并且注意正负接线柱；<br>（3）通电螺线管的磁场应用安培定则来判断，再根据磁极间的相互作用规律判断小磁针的N、S极；<br>（4）电压表测量电源电压时，注意量程和正负接线柱．<br>解答：A、磁感线在磁体周围从N极到S极，该选项画法正确，不符合题意；<br>B、图中电流表与$\\mathrm{L_{2}}$串联，测量的是$\\mathrm{L_{2}}$的电流，不是$\\mathrm{L_{1}}$的电流，该选项画法不正确，符合题意；<br>C、根据安培定则可以判断出通电螺线管的右端是N极，同名磁极相互排斥，因此小磁针的N极应指向右端，该选项画法不正确，符合题意；<br>D、图中蓄电池的电压是$6\\,\\mathrm{V}$，因此电压表选择0～$15\\,\\mathrm{V}$量程，并且正接线柱连接的是电源的正极，该选项画法正确，不符合题意．<br>故选BC．<br>点评：本题具有一定的综合性，考查了磁感线、电流表的使用、通电螺线管的磁场、电压表的使用，有一定的难度．",
+  "answerIsImage": false,
+  "stemText": "下列作图中有错误的是",
+  "answerText": "BC 分析：（1）磁体周围的磁感线都是从磁体的N极出来，回到S极；\n（2）电流表测量电流时，要串联在电路里，并且注意正负接线柱；\n（3）通电螺线管的磁场应用安培定则来判断，再根据磁极间的相互作用规律判断小磁针的N、S极；\n（4）电压表测量电源电压时，注意量程和正负接线柱．\n解答：A、磁感线在磁体周围从N极到S极，该选项画法正确，不符合题意；\nB、图中电流表与$\\mathrm{L_{2}}$串联，测量的是$\\mathrm{L_{2}}$的电流，不是$\\mathrm{L_{1}}$的电流，该选项画法不正确，符合题意；\nC、根据安培定则可以判断出通电螺线管的右端是N极，同名磁极相互排斥，因此小磁针的N极应指向右端，该选项画法不正确，符合题意；\nD、图中蓄电池的电压是$6\\,\\mathrm{V}$，因此电压表选择0～$15\\,\\mathrm{V}$量程，并且正接线柱连接的是电源的正极，该选项画法正确，不符合题意．\n故选BC．\n点评：本题具有一定的综合性，考查了磁感线、电流表的使用、通电螺线管的磁场、电压表的使用，有一定的难度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/528658bb8e74d.png",
+      "local": "images/72/72e3b33cb1d9f2854e88f99ea8c1ad7a3d421846.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528658bb9efed.png",
+      "local": "images/e0/e0bc160771720a494d39f4456a7fc0bb89ce6442.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528658bbaba20.png",
+      "local": "images/4f/4f54f67c0a62549c02d8008f7d5e129952babb8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528658bbb23c1.png",
+      "local": "images/58/5889edf0c0db022cfd0d90e076f27b5908be1f02.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b955819fd49c3eec125b67f56f4b09bc",
+  "textHash": "d7517d34265a351c407e",
+  "crawledAt": "2026-12-12T09:33:39.083Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c89ce3046372e0a37b28bb8c3f9a0a84",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "17．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201708/180/7e264885.png\">如图电路，灯泡标有“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”，滑动变阻器$\\mathrm{R_{1}}$标有“$100\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，电压表量程为0～$15\\,\\mathrm{V}$，电流表量程为0～$0.6\\,\\mathrm{A}$，只闭合开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，滑动变阻器连入电路阻值为$16\\,\\mathrm{\\Omega }$时，灯正常发光；只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{3}}$，A示数为$0.2\\,\\mathrm{A}$，忽略温度对灯丝电阻的影响，下列说法不正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td>电源电压为$20\\,\\mathrm{V}$</td></tr><tr><td></td><td>B．</td><td>只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，为了保护元件的安全，滑动变阻器连入电路的阻值范围是$16\\,\\mathrm{\\Omega }-72\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>C．</td><td>只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡的最小功率为$0.375\\,\\mathrm{W}$</td></tr><tr><td></td><td>D．</td><td>$\\mathrm{R_{2}}$的阻值为$76\\,\\mathrm{\\Omega }$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 1、灯泡在额定电压下正常发光，分析清楚电路结构，根据串联电路特点应用欧姆定律求出电源电压；<br>2、由欧姆定律求出滑动变阻器接入电路的最大阻值与最小阻值，然后确定滑动变阻器接入电路的阻值范围；<br>3、当电路电流最小时，灯泡功率最小，由电功率公式求出灯泡最小功率；<br>4、由串联电路特点与欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．</p><p><b>解答</b> 解：<br>A、由电路图可知，只闭合开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡与滑动变阻器串联接在电源两端，<br>滑动变阻器连入电路阻值为$16\\,\\mathrm{\\Omega }$时，灯正常发光，<br>则电路中的电流等于灯泡额定电流，即$I=I_{\\text{L额}}=\\frac{{P}_{\\text{L额}}}{{U}_{\\text{L额}}}=\\frac{6W}{12V}=0.5\\,\\mathrm{A}$，<br>由串联电路的特点和欧姆定律可得，电源电压：$U=U_{L}+IR_{1}=12\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times 16\\,\\mathrm{\\Omega }=20\\,\\mathrm{V}$，故A正确；<br>B、灯泡的电阻：$R_{L}=\\frac{{U}_{\\text{L额}}}{{I}_{\\text{L额}}}=\\frac{12V}{0.5A}=24\\,\\mathrm{\\Omega }$，<br>由电路图可知，只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡与滑动变阻器串联，电流表测电路电流，电压表测滑动变阻器两端的电压，<br>此时灯泡正常发光，电流最大为$0.5\\,\\mathrm{A}$，滑动变阻器接入电路的阻值最小，为$16\\,\\mathrm{\\Omega }$；<br>当电压表示数最大为$15\\,\\mathrm{V}$时，滑动变阻器接入电路的阻值最大，<br>此时电路电流最小，最小电流：$I_{\\text{最小}}=\\frac{{U}_{L}}{{R}_{L}}=\\frac{U-{U}_{\\text{滑最大}}}{{R}_{L}}=\\frac{20V-15V}{24Ω}=\\frac{5}{24}$A；<br>滑动变阻器接入电路的最大阻值：$R_{\\text{滑最大}}=\\frac{{U}_{\\text{滑最大}}}{{I}_{\\text{最小}}}=\\frac{15V}{\\frac{5}{24}A}=72\\,\\mathrm{\\Omega }$，<br>所以，只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，为了保护元件的安全，滑动变阻器连入电路的阻值范围是$16\\,\\mathrm{\\Omega }$～$72\\,\\mathrm{\\Omega }$，故B正确；<br>C、只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡的最小功率$P_{\\text{L最小}}=I_{\\text{最小}}^{2}R_{L}=$（$\\frac{5}{24}$A）$^{2}\\times 24\\,\\mathrm{\\Omega }\\approx 1.04\\,\\mathrm{W}$，故C不正确；<br>D、由电路图可知，只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{3}}$时，灯泡与电阻$\\mathrm{R_{2}}$串联，此时电流表示数为$0.2\\,\\mathrm{A}$，<br>由欧姆定律可得，电路的总电阻：R=$\\frac{U}{I}=\\frac{20V}{0.2A}=100\\,\\mathrm{\\Omega }$，<br>则电阻$\\mathrm{R_{2}}$的阻值：$R_{2}=R-R_{L}=100\\,\\mathrm{\\Omega }-24\\,\\mathrm{\\Omega }=76\\,\\mathrm{\\Omega }$，故D正确；<br>故选C．</p><p><b>点评</b> 本题考查了串联电路和并联电路的特点，以及欧姆定律的计算与应用；关键是开关闭和断开时电路串并联的辨别；难点是为保证各电路元件安全使用时，滑动变阻器接入电路的电阻大小的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "17．[图]如图电路，灯泡标有“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”，滑动变阻器$\\mathrm{R_{1}}$标有“$100\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，电压表量程为0～$15\\,\\mathrm{V}$，电流表量程为0～$0.6\\,\\mathrm{A}$，只闭合开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$，滑动变阻器连入电路阻值为$16\\,\\mathrm{\\Omega }$时，灯正常发光；只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{3}}$，A示数为$0.2\\,\\mathrm{A}$，忽略温度对灯丝电阻的影响，下列说法不正确的是（ ） | A． | 电源电压为$20\\,\\mathrm{V}$ | \n | B． | 只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，为了保护元件的安全，滑动变阻器连入电路的阻值范围是$16\\,\\mathrm{\\Omega }-72\\,\\mathrm{\\Omega }$ | \n | C． | 只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡的最小功率为$0.375\\,\\mathrm{W}$ | \n | D． | $\\mathrm{R_{2}}$的阻值为$76\\,\\mathrm{\\Omega }$ |",
+  "answerText": "分析 1、灯泡在额定电压下正常发光，分析清楚电路结构，根据串联电路特点应用欧姆定律求出电源电压；\n2、由欧姆定律求出滑动变阻器接入电路的最大阻值与最小阻值，然后确定滑动变阻器接入电路的阻值范围；\n3、当电路电流最小时，灯泡功率最小，由电功率公式求出灯泡最小功率；\n4、由串联电路特点与欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．\n解答 解：\nA、由电路图可知，只闭合开关$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡与滑动变阻器串联接在电源两端，\n滑动变阻器连入电路阻值为$16\\,\\mathrm{\\Omega }$时，灯正常发光，\n则电路中的电流等于灯泡额定电流，即$I=I_{\\text{L额}}=\\frac{{P}_{\\text{L额}}}{{U}_{\\text{L额}}}=\\frac{6W}{12V}=0.5\\,\\mathrm{A}$，\n由串联电路的特点和欧姆定律可得，电源电压：$U=U_{L}+IR_{1}=12\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times 16\\,\\mathrm{\\Omega }=20\\,\\mathrm{V}$，故A正确；\nB、灯泡的电阻：$R_{L}=\\frac{{U}_{\\text{L额}}}{{I}_{\\text{L额}}}=\\frac{12V}{0.5A}=24\\,\\mathrm{\\Omega }$，\n由电路图可知，只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡与滑动变阻器串联，电流表测电路电流，电压表测滑动变阻器两端的电压，\n此时灯泡正常发光，电流最大为$0.5\\,\\mathrm{A}$，滑动变阻器接入电路的阻值最小，为$16\\,\\mathrm{\\Omega }$；\n当电压表示数最大为$15\\,\\mathrm{V}$时，滑动变阻器接入电路的阻值最大，\n此时电路电流最小，最小电流：$I_{\\text{最小}}=\\frac{{U}_{L}}{{R}_{L}}=\\frac{U-{U}_{\\text{滑最大}}}{{R}_{L}}=\\frac{20V-15V}{24Ω}=\\frac{5}{24}$A；\n滑动变阻器接入电路的最大阻值：$R_{\\text{滑最大}}=\\frac{{U}_{\\text{滑最大}}}{{I}_{\\text{最小}}}=\\frac{15V}{\\frac{5}{24}A}=72\\,\\mathrm{\\Omega }$，\n所以，只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，为了保护元件的安全，滑动变阻器连入电路的阻值范围是$16\\,\\mathrm{\\Omega }$～$72\\,\\mathrm{\\Omega }$，故B正确；\nC、只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$时，灯泡的最小功率$P_{\\text{L最小}}=I_{\\text{最小}}^{2}R_{L}=$（$\\frac{5}{24}$A）$^{2}\\times 24\\,\\mathrm{\\Omega }\\approx 1.04\\,\\mathrm{W}$，故C不正确；\nD、由电路图可知，只闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{3}}$时，灯泡与电阻$\\mathrm{R_{2}}$串联，此时电流表示数为$0.2\\,\\mathrm{A}$，\n由欧姆定律可得，电路的总电阻：R=$\\frac{U}{I}=\\frac{20V}{0.2A}=100\\,\\mathrm{\\Omega }$，\n则电阻$\\mathrm{R_{2}}$的阻值：$R_{2}=R-R_{L}=100\\,\\mathrm{\\Omega }-24\\,\\mathrm{\\Omega }=76\\,\\mathrm{\\Omega }$，故D正确；\n故选C．\n点评 本题考查了串联电路和并联电路的特点，以及欧姆定律的计算与应用；关键是开关闭和断开时电路串并联的辨别；难点是为保证各电路元件安全使用时，滑动变阻器接入电路的电阻大小的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201708/180/7e264885.png",
+      "local": "images/72/722811b0d43ed4c20840e559f94aea655e312ae2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 74,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c89ce3046372e0a37b28bb8c3f9a0a84",
+  "textHash": "a7df15739c6d1fe10bb9",
+  "crawledAt": "2026-12-12T10:03:52.620Z"
+}

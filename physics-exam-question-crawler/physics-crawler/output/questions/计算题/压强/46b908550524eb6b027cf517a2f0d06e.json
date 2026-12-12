@@ -1,0 +1,57 @@
+{
+  "id": "46b908550524eb6b027cf517a2f0d06e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69edd7f8ad.png\">如图所示，甲、乙两个实心正方体放置在水平表面上，它们对水平表面的压强相同．已知甲的质量为$4.8\\,\\mathrm{kg}$，边长为$0.2\\,\\mathrm{m}$．（g取$l0\\,\\mathrm{N/kg}$）求：<br>（1）物体甲对水平地面的压强多大；<br>（2）若将物体甲放入足量的水中，甲露出水面的体积有多少；<br>（3）若乙的边长为$0.15\\,\\mathrm{m}$，将乙搬到甲的上方至少要做多少功．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）物体甲对水平地面的压强$P_{\\text{甲}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/256191.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513366.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/503062.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513367.png\">$=1200\\,\\mathrm{Pa}$；<br>（2）甲的体积为V=（$0.2\\,\\mathrm{m}$）$^{3}=8\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>因物体甲漂浮，所以$F_{\\text{浮}}=G$，<br>即$m_{\\text{甲}}\\,\\mathrm{g}=\\rho _{\\text{水}}gV_{\\text{排}}$，<br>$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513368.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513369.png\">$=4.8\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>甲露出水面的体积为$V_{\\text{露}}=V-V_{\\text{排}}=8\\times 10^{-3}\\,\\mathrm{m^{3}}-4.8\\times 10^{-3}\\,\\mathrm{m^{3}}=3.2\\times 10^{-3}\\,\\mathrm{m^{3}}$；<br>（3）乙的表面积为$S_{\\text{乙}}=$（$0.15\\,\\mathrm{m}$）$^{2}=0.0225\\,\\mathrm{m^{2}}$，<br>乙的重力为$G_{\\text{乙}}=F_{\\text{乙}}=P_{\\text{乙}}S_{\\text{乙}}=P_{\\text{甲}}S_{\\text{乙}}=1200\\,\\mathrm{Pa}\\times 0.0225\\,\\mathrm{m^{2}}=27\\,\\mathrm{N}$，<br>将乙搬到甲的上方至少要做的功为$W=G_{\\text{乙}}\\,\\mathrm{h}=27\\,\\mathrm{N}\\times 0.2\\,\\mathrm{m}=5.4\\,\\mathrm{J}$．<br>答：（1）物体甲对水平地面的压强为$1200\\,\\mathrm{Pa}$；<br>（2）若将物体甲放入足量的水中，甲露出水面的体积为$3.2\\times 10^{-3}\\,\\mathrm{m^{3}}$；<br>（3）若乙的边长为$0.15\\,\\mathrm{m}$，将乙搬到甲的上方至少要做功$5.4\\,\\mathrm{J}$．<br>分析：（1）因为甲放置在水平表面上，此时压力即为重力，根据压强公式即可求出甲对地面的压强．<br>（2）由题意可知，甲物体在水中漂浮，根据物体的浮沉条件和阿基米德原理求出排开水的体积，甲的体积减掉排开水的体积即为露出水面的体积；<br>（3）已知甲、乙两个实心正方体对水平表面的压强相同．先根据乙的边长求出乙的表面积，根据$F=Ps$求出乙物体对地面的压力，即为重力，再根据$W=Gh$求出将乙搬到甲的上方至少要做的功．<br>点评：本题考查了压强、压力、功、阿基米德原理的计算和物体浮沉条件的灵活应用；关键是根据甲乙两物体对地面的压强相等求出乙物体的重力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，甲、乙两个实心正方体放置在水平表面上，它们对水平表面的压强相同．已知甲的质量为$4.8\\,\\mathrm{kg}$，边长为$0.2\\,\\mathrm{m}$．（g取$l0\\,\\mathrm{N/kg}$）求：\n（1）物体甲对水平地面的压强多大；\n（2）若将物体甲放入足量的水中，甲露出水面的体积有多少；\n（3）若乙的边长为$0.15\\,\\mathrm{m}$，将乙搬到甲的上方至少要做多少功．",
+  "answerText": "解：（1）物体甲对水平地面的压强$P_{\\text{甲}}=$[图]$=$[图]$=$[图]$=$[图]$=1200\\,\\mathrm{Pa}$；\n（2）甲的体积为V=（$0.2\\,\\mathrm{m}$）$^{3}=8\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n因物体甲漂浮，所以$F_{\\text{浮}}=G$，\n即$m_{\\text{甲}}\\,\\mathrm{g}=\\rho _{\\text{水}}gV_{\\text{排}}$，\n$V_{\\text{排}}=$[图]$=$[图]$=4.8\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n甲露出水面的体积为$V_{\\text{露}}=V-V_{\\text{排}}=8\\times 10^{-3}\\,\\mathrm{m^{3}}-4.8\\times 10^{-3}\\,\\mathrm{m^{3}}=3.2\\times 10^{-3}\\,\\mathrm{m^{3}}$；\n（3）乙的表面积为$S_{\\text{乙}}=$（$0.15\\,\\mathrm{m}$）$^{2}=0.0225\\,\\mathrm{m^{2}}$，\n乙的重力为$G_{\\text{乙}}=F_{\\text{乙}}=P_{\\text{乙}}S_{\\text{乙}}=P_{\\text{甲}}S_{\\text{乙}}=1200\\,\\mathrm{Pa}\\times 0.0225\\,\\mathrm{m^{2}}=27\\,\\mathrm{N}$，\n将乙搬到甲的上方至少要做的功为$W=G_{\\text{乙}}\\,\\mathrm{h}=27\\,\\mathrm{N}\\times 0.2\\,\\mathrm{m}=5.4\\,\\mathrm{J}$．\n答：（1）物体甲对水平地面的压强为$1200\\,\\mathrm{Pa}$；\n（2）若将物体甲放入足量的水中，甲露出水面的体积为$3.2\\times 10^{-3}\\,\\mathrm{m^{3}}$；\n（3）若乙的边长为$0.15\\,\\mathrm{m}$，将乙搬到甲的上方至少要做功$5.4\\,\\mathrm{J}$．\n分析：（1）因为甲放置在水平表面上，此时压力即为重力，根据压强公式即可求出甲对地面的压强．\n（2）由题意可知，甲物体在水中漂浮，根据物体的浮沉条件和阿基米德原理求出排开水的体积，甲的体积减掉排开水的体积即为露出水面的体积；\n（3）已知甲、乙两个实心正方体对水平表面的压强相同．先根据乙的边长求出乙的表面积，根据$F=Ps$求出乙物体对地面的压力，即为重力，再根据$W=Gh$求出将乙搬到甲的上方至少要做的功．\n点评：本题考查了压强、压力、功、阿基米德原理的计算和物体浮沉条件的灵活应用；关键是根据甲乙两物体对地面的压强相等求出乙物体的重力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69edd7f8ad.png",
+      "local": "images/a3/a33dc0a916cec4e8eee16fba95ad581113703339.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/256191.png",
+      "local": "images/f9/f94e9fdc90829d0e754df47cc4003d1daf6c21d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513366.png",
+      "local": "images/4a/4ae5e9b7f5ae7ee0a29e63b2cd976500c358cacb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/503062.png",
+      "local": "images/4b/4be23f265bcf5c43fca5866f5d15201de81a0f4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513367.png",
+      "local": "images/2f/2fc6d9a46cc887ce19c0b7572ddeee1cf9e0da78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513368.png",
+      "local": "images/e4/e4318ef29c83e48eb2f53f6232372b376d2ac653.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513369.png",
+      "local": "images/11/110ea3265bc9280750d30a2ec4c2903d45058892.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_46b908550524eb6b027cf517a2f0d06e",
+  "textHash": "f1b231a2c49e5d6cbf25",
+  "crawledAt": "2026-12-12T10:01:10.169Z"
+}

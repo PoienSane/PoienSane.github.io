@@ -1,0 +1,77 @@
+{
+  "id": "5b54c0ce1c0db8b12c420e7b1d39eff9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "《第17章 电能与电功率》2013年单元测试卷（巢湖市黄麓镇中心学校）（解析版）",
+  "year": "2013",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，电源电压U保持不变，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$50\\,\\mathrm{\\Omega }$．当S闭合、$\\mathrm{S_{1}}$断开，P在b端时，灯泡L的功率为$0.4\\,\\mathrm{W}$，电流表的示数为$0.2\\,\\mathrm{A}$；当S、$\\mathrm{S_{1}}$均闭合，P在a端时，电流表的示数为$1.5\\,\\mathrm{A}$．求：<br>（1）灯L的电阻$R_{L}$和电源电压；<br>（2）电阻$\\mathrm{R_{1}}$的阻值．（不考虑温度对电阻的影响）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当S闭合、$\\mathrm{S_{1}}$断开，P在b端时，滑动变阻器阻值最大，灯泡与滑动变阻器串联，电流表测量总电流，根据公式$P=UI$可求灯泡两端的电压，再利用公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/0.png\">求出灯L的电阻$R_{L}$，根据串联电路电阻的特点求出总电阻，最后利用公式$U=IR$求出电源电压．<br>（2）当当S、$\\mathrm{S_{1}}$均闭合，P在a端时，灯泡与电阻$\\mathrm{R_{1}}$并联，滑动变阻器短路，电流表测量干路电流，已知电源电压和灯L的电阻，根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/1.png\">求出通过灯泡的电流，根据并联电路电流的特点可求通过电阻$\\mathrm{R_{1}}$的电流，最后利用公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/2.png\">求出电阻$\\mathrm{R_{1}}$的阻值．<br><em>解答：</em>解：（1）灯泡与滑动变阻器串联，灯泡两端的电压$U_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/4.png\">$=2\\,\\mathrm{V}$，灯L的电阻$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/6.png\">$=10\\,\\mathrm{\\Omega }$，<br>所以电路总电阻$R=R_{L}+R_{2}=10\\,\\mathrm{\\Omega }+50\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，电源电压$U=I_{L}R=0.2\\,\\mathrm{A}\\times 60\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$．<br>答：灯L的电阻$R_{L}$和电源电压分别为$10\\,\\mathrm{\\Omega }$和$12\\,\\mathrm{V}$．<br>（2）灯泡与电阻$\\mathrm{R_{1}}$并联，通过灯泡的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/8.png\">$=1.2\\,\\mathrm{A}$，通过电阻$\\mathrm{R_{1}}$的电流$I_{1}=I_{\\text{总}}-I=1.5\\,\\mathrm{A}-1.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，<br>所以电阻$\\mathrm{R_{1}}$的阻值$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/10.png\">$=40\\,\\mathrm{\\Omega }$．<br>答：电阻$\\mathrm{R_{1}}$的阻值为$40\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查电压、电阻、电流的计算，关键是欧姆定律及其变形的灵活运用，重点是串联电路电阻的规律和并联电路电流的规律，难点是知道开关断开与变化，以及滑片移动的过程中电路的变化情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压U保持不变，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$50\\,\\mathrm{\\Omega }$．当S闭合、$\\mathrm{S_{1}}$断开，P在b端时，灯泡L的功率为$0.4\\,\\mathrm{W}$，电流表的示数为$0.2\\,\\mathrm{A}$；当S、$\\mathrm{S_{1}}$均闭合，P在a端时，电流表的示数为$1.5\\,\\mathrm{A}$．求：\n（1）灯L的电阻$R_{L}$和电源电压；\n（2）电阻$\\mathrm{R_{1}}$的阻值．（不考虑温度对电阻的影响）\n[图]",
+  "answerText": "分析：（1）当S闭合、$\\mathrm{S_{1}}$断开，P在b端时，滑动变阻器阻值最大，灯泡与滑动变阻器串联，电流表测量总电流，根据公式$P=UI$可求灯泡两端的电压，再利用公式R=[图]求出灯L的电阻$R_{L}$，根据串联电路电阻的特点求出总电阻，最后利用公式$U=IR$求出电源电压．\n（2）当当S、$\\mathrm{S_{1}}$均闭合，P在a端时，灯泡与电阻$\\mathrm{R_{1}}$并联，滑动变阻器短路，电流表测量干路电流，已知电源电压和灯L的电阻，根据公式I=[图]求出通过灯泡的电流，根据并联电路电流的特点可求通过电阻$\\mathrm{R_{1}}$的电流，最后利用公式R=[图]求出电阻$\\mathrm{R_{1}}$的阻值．\n解答：解：（1）灯泡与滑动变阻器串联，灯泡两端的电压$U_{L}=$[图]$=$[图]$=2\\,\\mathrm{V}$，灯L的电阻$R_{L}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n所以电路总电阻$R=R_{L}+R_{2}=10\\,\\mathrm{\\Omega }+50\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，电源电压$U=I_{L}R=0.2\\,\\mathrm{A}\\times 60\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$．\n答：灯L的电阻$R_{L}$和电源电压分别为$10\\,\\mathrm{\\Omega }$和$12\\,\\mathrm{V}$．\n（2）灯泡与电阻$\\mathrm{R_{1}}$并联，通过灯泡的电流I=[图]$=$[图]$=1.2\\,\\mathrm{A}$，通过电阻$\\mathrm{R_{1}}$的电流$I_{1}=I_{\\text{总}}-I=1.5\\,\\mathrm{A}-1.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，\n所以电阻$\\mathrm{R_{1}}$的阻值$R_{1}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$．\n答：电阻$\\mathrm{R_{1}}$的阻值为$40\\,\\mathrm{\\Omega }$．\n点评：本题考查电压、电阻、电流的计算，关键是欧姆定律及其变形的灵活运用，重点是串联电路电阻的规律和并联电路电流的规律，难点是知道开关断开与变化，以及滑片移动的过程中电路的变化情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_ST/images0.png",
+      "local": "images/de/de7d0aaa77283ce34e64db64a06a13c5f6538975.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/0.png",
+      "local": "images/3b/3ba1a98408c02fbd5ef25e8aaf7a6af5c4498216.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/1.png",
+      "local": "images/01/017118e30c1ec5176b274c4bb007a6476a91ea94.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/2.png",
+      "local": "images/68/68b38b630da45db4725a9f800979ac9a6371823d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/3.png",
+      "local": "images/a0/a077e6f4db299ac1d16aad10ad828501cf4d5069.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/4.png",
+      "local": "images/7b/7b099ca1f1db05510fa0036a12eafe8c5ce7cfff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/5.png",
+      "local": "images/2f/2f587624d2f22b945cedbf15f36029703bf3dbca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/6.png",
+      "local": "images/6a/6a400a7a318f8c971957406bf1f4a6fdba545098.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/7.png",
+      "local": "images/4f/4f3d531e6e5488441ee50763edf2ef8c0752a1e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/8.png",
+      "local": "images/22/22faa6226730a2924b3cdbe8f78a13397335fa23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/9.png",
+      "local": "images/cf/cfeba088becc6670ae386846743d8cf32d2ef3b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003018_DA/10.png",
+      "local": "images/fb/fb3329ea7c4f1ced40ae773b05efe331e46acaf5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5b54c0ce1c0db8b12c420e7b1d39eff9",
+  "textHash": "4d8d642b99a3e157dced",
+  "crawledAt": "2026-12-11T13:53:55.837Z"
+}

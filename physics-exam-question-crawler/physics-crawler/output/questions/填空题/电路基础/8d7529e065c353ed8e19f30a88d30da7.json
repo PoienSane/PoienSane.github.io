@@ -1,0 +1,33 @@
+{
+  "id": "8d7529e065c353ed8e19f30a88d30da7",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "14．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201611/42/f189d6f1.png\">如图所示的电路中，电源电压$U=4.8\\,\\mathrm{V}$，且保持不变，电阻$R_{2}=6\\,\\mathrm{\\Omega }$，变阻器$\\mathrm{R_{1}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$．为保护电表，变阻器接入电路的阻值范围是$2\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与电阻$\\mathrm{R_{2}}$串联，电压表测量滑动变阻器两端的电压，电流表测量电路总电流，电流表示数最大为$0.6\\,\\mathrm{A}$，电压表示数最大为$3\\,\\mathrm{V}$，根据欧姆定律和串联电路的特点分别算出对应的滑动变阻器的阻值．</p><p><b>解答</b> 解：<br>由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与电阻$\\mathrm{R_{2}}$串联，电压表测量滑动变阻器两端的电压，电流表测量电路总电流，<br>当电流表示数为$I_{1}=0.6\\,\\mathrm{A}$时，滑动变阻器接入电路的电阻最小，<br>根据欧姆定律可得，电阻$\\mathrm{R_{2}}$两端电压：<br>$U_{2}=I_{1}R_{2}=0.6\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$，<br>串联电路中总电压等于各分电压之和，所以滑动变阻器两端的电压：<br>$U_{1}=U-U_{2}=4.8\\,\\mathrm{V}-3.6\\,\\mathrm{V}=1.2\\,\\mathrm{V}$，<br>串联电路中各处的电流相等，所以滑动变阻器连入电路的电阻最小：<br>$R_{min}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{1.2V}{0.6A}=2\\,\\mathrm{\\Omega }$；<br>当电压表示数最大为$U_{\\text{大}}=3\\,\\mathrm{V}$时，滑动变阻器接入电路的电阻最大，<br>此时$\\mathrm{R_{2}}$两端电压：<br>$\\mathrm{U_{2}}$′$=U-U_{1max}=4.8\\,\\mathrm{V}-3\\,\\mathrm{V}=1.8\\,\\mathrm{V}$，<br>电路电流为：<br>$I_{2}=\\frac{{U}_{2}}{{R}_{2}}=\\frac{1.8V}{6Ω}=0.3\\,\\mathrm{A}$，<br>滑动变阻器接入电路的最大电阻：<br>$R_{max}=\\frac{{U}_{1max}}{{I}_{2}}=\\frac{3V}{0.3A}=10\\,\\mathrm{\\Omega }$，<br>变阻器接入电路的阻值范围为$2\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．<br>故答案为：$2\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查电路的动态分析，注意求阻值范围时，根据电流表和电压表的最大值进行计算，并且会灵活运用欧姆定律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "14．[图]如图所示的电路中，电源电压$U=4.8\\,\\mathrm{V}$，且保持不变，电阻$R_{2}=6\\,\\mathrm{\\Omega }$，变阻器$\\mathrm{R_{1}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$．为保护电表，变阻器接入电路的阻值范围是$2\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．",
+  "answerText": "分析 由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与电阻$\\mathrm{R_{2}}$串联，电压表测量滑动变阻器两端的电压，电流表测量电路总电流，电流表示数最大为$0.6\\,\\mathrm{A}$，电压表示数最大为$3\\,\\mathrm{V}$，根据欧姆定律和串联电路的特点分别算出对应的滑动变阻器的阻值．\n解答 解：\n由电路图可知，滑动变阻器$\\mathrm{R_{1}}$与电阻$\\mathrm{R_{2}}$串联，电压表测量滑动变阻器两端的电压，电流表测量电路总电流，\n当电流表示数为$I_{1}=0.6\\,\\mathrm{A}$时，滑动变阻器接入电路的电阻最小，\n根据欧姆定律可得，电阻$\\mathrm{R_{2}}$两端电压：\n$U_{2}=I_{1}R_{2}=0.6\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$，\n串联电路中总电压等于各分电压之和，所以滑动变阻器两端的电压：\n$U_{1}=U-U_{2}=4.8\\,\\mathrm{V}-3.6\\,\\mathrm{V}=1.2\\,\\mathrm{V}$，\n串联电路中各处的电流相等，所以滑动变阻器连入电路的电阻最小：\n$R_{min}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{1.2V}{0.6A}=2\\,\\mathrm{\\Omega }$；\n当电压表示数最大为$U_{\\text{大}}=3\\,\\mathrm{V}$时，滑动变阻器接入电路的电阻最大，\n此时$\\mathrm{R_{2}}$两端电压：\n$\\mathrm{U_{2}}$′$=U-U_{1max}=4.8\\,\\mathrm{V}-3\\,\\mathrm{V}=1.8\\,\\mathrm{V}$，\n电路电流为：\n$I_{2}=\\frac{{U}_{2}}{{R}_{2}}=\\frac{1.8V}{6Ω}=0.3\\,\\mathrm{A}$，\n滑动变阻器接入电路的最大电阻：\n$R_{max}=\\frac{{U}_{1max}}{{I}_{2}}=\\frac{3V}{0.3A}=10\\,\\mathrm{\\Omega }$，\n变阻器接入电路的阻值范围为$2\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．\n故答案为：$2\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．\n点评 本题考查电路的动态分析，注意求阻值范围时，根据电流表和电压表的最大值进行计算，并且会灵活运用欧姆定律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201611/42/f189d6f1.png",
+      "local": "images/75/75191588bbdcbef2388e46c202879664d391e9a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8d7529e065c353ed8e19f30a88d30da7",
+  "textHash": "dc86f613278ffadb6aa7",
+  "crawledAt": "2026-12-12T09:52:37.160Z"
+}

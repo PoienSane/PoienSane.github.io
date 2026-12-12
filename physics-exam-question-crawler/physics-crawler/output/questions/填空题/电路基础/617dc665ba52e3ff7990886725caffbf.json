@@ -1,0 +1,41 @@
+{
+  "id": "617dc665ba52e3ff7990886725caffbf",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省南京市溧水县中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如下图所示电路，电源电压保持不变，电阻$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=15\\,\\mathrm{\\Omega }$．<br>（1）若开关$S_{l}$、$\\mathrm{S_{2}}$都断开时，电流表示数为$O.2\\,\\mathrm{A}$，则电路中的总电阻为<u> </u>$\\Omega$，电源电压是<u> </u>V；<br>（2）若开关$S_{l}$、$\\mathrm{S_{2}}$都闭合时，电流表示数为$O.9\\,\\mathrm{A}$，则通过电阻$\\mathrm{R_{3}}$的电流是<u> </u>A，$100\\,\\mathrm{s}$，电阻$\\mathrm{R_{3}}$产生的热量为<u> </u>J．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409283248977571/SYS201310240928324897757018_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）开关$S_{l}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在电路中，根据串联电路电阻规律可求得总电阻，则利用欧姆定律可计算电源电压．<br>（2）开关$S_{l}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$并联在电路中，已知电压和电路中的总电流，根据欧姆定律先求支路R1上的电流，然后由并联电路电流规律可计算出电阻$\\mathrm{R_{3}}$的电流，由$Q=W=UIt$求电阻$\\mathrm{R_{3}}$产生的热量．<br><em>解答：</em>解：（1）当开关$S_{l}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，则串联电路电阻规律得：<br>$R_{\\text{总}}=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，<br>则电源电压：<br>$U=IR_{\\text{总}}=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．<br>（2）当开关$S_{l}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$和$\\mathrm{R_{3}}$并联，由欧姆定律可得：<br>通过电阻R1的电流为$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409283248977571/SYS201310240928324897757018_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409283248977571/SYS201310240928324897757018_DA/1.png\">$=0.8\\,\\mathrm{A}$，<br>则通过电阻$\\mathrm{R_{3}}$的电流$I_{3}=I$′-$I_{1}=0.9\\,\\mathrm{A}-0.8\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，<br>时间$100\\,\\mathrm{s}_{\\text{电阻}}R_{3}$产生的热量$Q=W=UI_{3}\\,\\mathrm{t}=4\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}\\times 100\\,\\mathrm{s}=40\\,\\mathrm{J}$．<br>故答案为：（1）20；4；（2）0.1；40．<br><em>点评：</em>本题考查学生对串联电路和并联电路电阻、电流规律的掌握程度和运用欧姆定律计算的能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如下图所示电路，电源电压保持不变，电阻$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=15\\,\\mathrm{\\Omega }$．\n（1）若开关$S_{l}$、$\\mathrm{S_{2}}$都断开时，电流表示数为$O.2\\,\\mathrm{A}$，则电路中的总电阻为 $\\Omega$，电源电压是 V；\n（2）若开关$S_{l}$、$\\mathrm{S_{2}}$都闭合时，电流表示数为$O.9\\,\\mathrm{A}$，则通过电阻$\\mathrm{R_{3}}$的电流是 A，$100\\,\\mathrm{s}$，电阻$\\mathrm{R_{3}}$产生的热量为 J．\n[图]",
+  "answerText": "分析：（1）开关$S_{l}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在电路中，根据串联电路电阻规律可求得总电阻，则利用欧姆定律可计算电源电压．\n（2）开关$S_{l}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$并联在电路中，已知电压和电路中的总电流，根据欧姆定律先求支路R1上的电流，然后由并联电路电流规律可计算出电阻$\\mathrm{R_{3}}$的电流，由$Q=W=UIt$求电阻$\\mathrm{R_{3}}$产生的热量．\n解答：解：（1）当开关$S_{l}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，则串联电路电阻规律得：\n$R_{\\text{总}}=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+15\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，\n则电源电压：\n$U=IR_{\\text{总}}=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．\n（2）当开关$S_{l}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$和$\\mathrm{R_{3}}$并联，由欧姆定律可得：\n通过电阻R1的电流为$I_{1}=$[图]$=$[图]$=0.8\\,\\mathrm{A}$，\n则通过电阻$\\mathrm{R_{3}}$的电流$I_{3}=I$′-$I_{1}=0.9\\,\\mathrm{A}-0.8\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，\n时间$100\\,\\mathrm{s}_{\\text{电阻}}R_{3}$产生的热量$Q=W=UI_{3}\\,\\mathrm{t}=4\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}\\times 100\\,\\mathrm{s}=40\\,\\mathrm{J}$．\n故答案为：（1）20；4；（2）0.1；40．\n点评：本题考查学生对串联电路和并联电路电阻、电流规律的掌握程度和运用欧姆定律计算的能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409283248977571/SYS201310240928324897757018_ST/images0.png",
+      "local": "images/33/331c6dc266294edcca5f050e47b21b0a015b1701.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409283248977571/SYS201310240928324897757018_DA/0.png",
+      "local": "images/a1/a104efbea2385d869a6d888086dbab3cf7f9bc81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409283248977571/SYS201310240928324897757018_DA/1.png",
+      "local": "images/ca/cae9a2e19471e92cbff6974676eae02196c5b835.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_617dc665ba52e3ff7990886725caffbf",
+  "textHash": "6268de1305fc7cb68d16",
+  "crawledAt": "2026-12-12T09:14:47.394Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c980478e2f515c036da23b13061b5c6a",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>站在地面上的人，使用由一个定滑轮和一个动滑轮组成的滑轮组，将放在地面上，重为$1000\\,\\mathrm{N}$的物体匀速地提高$2\\,\\mathrm{m}$（不计摩擦），人所做的功为$2500\\,\\mathrm{J}$，求：<br>（1）人所用的拉力是多少牛？<br>（2）这时滑轮组的机械效率是多大？<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252018351771603.png\"></p>",
+  "options": [],
+  "answer": "（1）由图可知滑轮组的有效股数为2，物上升2 m，绳移动4 m；",
+  "analysis": "拉力的功为总功：由$W_{\\text{总}}=Fs$得，<br>F=<table><tbody><tr><td>W总</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$2500\\,\\mathrm{J}$</td></tr><tr><td>$4\\,\\mathrm{m}$</td></tr></tbody></table>$=625\\,\\mathrm{N}$；<br>（2）物上升的有用功为：$W_{\\text{有用}}=Gh=1000\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=2000\\,\\mathrm{J}$<br>$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$2000\\,\\mathrm{J}$</td></tr><tr><td>$2500\\,\\mathrm{J}$</td></tr></tbody></table>$\\times 100\\%=80\\%$．<br>答：（1）人所用的拉力是$625\\,\\mathrm{N}$；<br>（2）这时滑轮组的机械效率是80%．</p>",
+  "answerIsImage": false,
+  "stemText": "站在地面上的人，使用由一个定滑轮和一个动滑轮组成的滑轮组，将放在地面上，重为$1000\\,\\mathrm{N}$的物体匀速地提高$2\\,\\mathrm{m}$（不计摩擦），人所做的功为$2500\\,\\mathrm{J}$，求：\n（1）人所用的拉力是多少牛？\n（2）这时滑轮组的机械效率是多大？[图]",
+  "answerText": "（1）由图可知滑轮组的有效股数为2，物上升2 m，绳移动4 m； 拉力的功为总功：由$W_{\\text{总}}=Fs$得，\nF=W总 | \ns | \n$=$$2500\\,\\mathrm{J}$ | \n$4\\,\\mathrm{m}$ | \n$=625\\,\\mathrm{N}$；\n（2）物上升的有用功为：$W_{\\text{有用}}=Gh=1000\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=2000\\,\\mathrm{J}$\n$\\eta =$W有用 | \nW总 | \n$\\times 100\\%=$$2000\\,\\mathrm{J}$ | \n$2500\\,\\mathrm{J}$ | \n$\\times 100\\%=80\\%$．\n答：（1）人所用的拉力是$625\\,\\mathrm{N}$；\n（2）这时滑轮组的机械效率是80%．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252018351771603.png",
+      "local": "images/3e/3eadff0ee0f3437cccc99a9ea98c659be100826a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c980478e2f515c036da23b13061b5c6a",
+  "textHash": "db01e39a3bfa9d7a4f56",
+  "crawledAt": "2026-12-12T09:24:49.216Z"
+}

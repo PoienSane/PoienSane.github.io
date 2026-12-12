@@ -1,0 +1,33 @@
+{
+  "id": "0dea2c6aacfa201b2d3c94b2e48aa234",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小灯泡L和电阻R上分别标有“$6\\,\\mathrm{V}$ $4.8\\,\\mathrm{W}$”和“$0.6\\,\\mathrm{A}$”字样，它们的电流随电压变化规律如图所示．现将小灯泡L和电阻R连入电路中，若能确保电路中的元件不烧坏，则下列说法错误的是（ ）<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232500191454894_ST/SYS201802240232500191454894_ST.001.png\" width=\"168\" height=\"122\"><br>A.L和R并联时干路中的电流最大可达到$1.4\\,\\mathrm{A}$<br>B.L和R并联时电路的总功率最大可达到$8.4\\,\\mathrm{W}$<br>C.L和R串联时电源电压不超过$9\\,\\mathrm{V}$<br>D.L和R串联时小灯泡的功率最大可达到$1.2\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】解：（1）灯泡的额定电压$UL=6\\,\\mathrm{V}$，电阻R允许通过的最大电流$IR=0.6\\,\\mathrm{A}$，</p><p>由图象可知，电阻两端允许所加的最大电压$UR=6\\,\\mathrm{V}$，</p><p>因并联电路中各支路两端的电压相等，</p><p>所以，L和R并联时，电路中的最大电压$U=UL=UR=6\\,\\mathrm{V}$，</p><p>由图象可知，通过L的电流$IL=0.8\\,\\mathrm{A}$，</p><p>因并联电路中干路电流等于各支路电流之和，</p><p>所以，干路中的最大电流：</p><p>$I=IL+IR=0.8\\,\\mathrm{A}+0.6\\,\\mathrm{A}=1.4\\,\\mathrm{A}$，A正确，不合题意；</p><p>电路的最大总功率：</p><p>$P=UI=6\\,\\mathrm{V}\\times 1.4\\,\\mathrm{A}=8.4\\,\\mathrm{W}$，B正确，不合题意；<br>（2）因串联电路中各处的电流相等，且$IL=0.8\\,\\mathrm{A}$，$IR=0.6\\,\\mathrm{A}$，</p><p>所以，L和R串联时，电路中的最大电流I′$=IR=0.6\\,\\mathrm{A}$，</p><p>由图象可知，L两端的电压UL′$=3\\,\\mathrm{V}$，</p><p>因串联电路中总电压等于各分电压之和，</p><p>所以，电源的最大电压：</p><p>U′$=UL$′+$UR=3\\,\\mathrm{V}+6\\,\\mathrm{V}=9\\,\\mathrm{V}$，C正确，不合题意；</p><p>小灯泡的最大功率：</p><p>PL′$=UL$′I′$=3\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=1.8\\,\\mathrm{W}$，D错误，符合题意．</p><p>故答案为：D．</p><p>（1）允许通过电阻R的最大电流为$0.6\\,\\mathrm{A}$，由图象可以读出电压为$6\\,\\mathrm{V}$时，通过灯泡的电流和通过电阻R的电流，然后根据并联电路的电流特点求出并联时干路的最大电流，再根据公式$P=UI$求出电路的最大总功率；<br>（2）L和R串联时，电路中允许通过的最大电流为$0.6\\,\\mathrm{A}$，根据图象读出它们两端的电压，根据串联电路的电压特点求出串联时电源的最大电压；根据公式$P=UI$求出此时灯泡的电功率．</p>",
+  "answerIsImage": false,
+  "stemText": "小灯泡L和电阻R上分别标有“$6\\,\\mathrm{V}$ $4.8\\,\\mathrm{W}$”和“$0.6\\,\\mathrm{A}$”字样，它们的电流随电压变化规律如图所示．现将小灯泡L和电阻R连入电路中，若能确保电路中的元件不烧坏，则下列说法错误的是（ ）\n[图]\nA.L和R并联时干路中的电流最大可达到$1.4\\,\\mathrm{A}$\nB.L和R并联时电路的总功率最大可达到$8.4\\,\\mathrm{W}$\nC.L和R串联时电源电压不超过$9\\,\\mathrm{V}$\nD.L和R串联时小灯泡的功率最大可达到$1.2\\,\\mathrm{W}$",
+  "answerText": "D 【解析】解：（1）灯泡的额定电压$UL=6\\,\\mathrm{V}$，电阻R允许通过的最大电流$IR=0.6\\,\\mathrm{A}$，\n由图象可知，电阻两端允许所加的最大电压$UR=6\\,\\mathrm{V}$，\n因并联电路中各支路两端的电压相等，\n所以，L和R并联时，电路中的最大电压$U=UL=UR=6\\,\\mathrm{V}$，\n由图象可知，通过L的电流$IL=0.8\\,\\mathrm{A}$，\n因并联电路中干路电流等于各支路电流之和，\n所以，干路中的最大电流：\n$I=IL+IR=0.8\\,\\mathrm{A}+0.6\\,\\mathrm{A}=1.4\\,\\mathrm{A}$，A正确，不合题意；\n电路的最大总功率：\n$P=UI=6\\,\\mathrm{V}\\times 1.4\\,\\mathrm{A}=8.4\\,\\mathrm{W}$，B正确，不合题意；\n（2）因串联电路中各处的电流相等，且$IL=0.8\\,\\mathrm{A}$，$IR=0.6\\,\\mathrm{A}$，\n所以，L和R串联时，电路中的最大电流I′$=IR=0.6\\,\\mathrm{A}$，\n由图象可知，L两端的电压UL′$=3\\,\\mathrm{V}$，\n因串联电路中总电压等于各分电压之和，\n所以，电源的最大电压：\nU′$=UL$′+$UR=3\\,\\mathrm{V}+6\\,\\mathrm{V}=9\\,\\mathrm{V}$，C正确，不合题意；\n小灯泡的最大功率：\nPL′$=UL$′I′$=3\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=1.8\\,\\mathrm{W}$，D错误，符合题意．\n故答案为：D．\n（1）允许通过电阻R的最大电流为$0.6\\,\\mathrm{A}$，由图象可以读出电压为$6\\,\\mathrm{V}$时，通过灯泡的电流和通过电阻R的电流，然后根据并联电路的电流特点求出并联时干路的最大电流，再根据公式$P=UI$求出电路的最大总功率；\n（2）L和R串联时，电路中允许通过的最大电流为$0.6\\,\\mathrm{A}$，根据图象读出它们两端的电压，根据串联电路的电压特点求出串联时电源的最大电压；根据公式$P=UI$求出此时灯泡的电功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232500191454894_ST/SYS201802240232500191454894_ST.001.png",
+      "local": "images/7c/7c49b9ca3140a28c2abce875fed1263834977071.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0dea2c6aacfa201b2d3c94b2e48aa234",
+  "textHash": "4523c91647a073994431",
+  "crawledAt": "2026-12-12T09:58:37.371Z"
+}

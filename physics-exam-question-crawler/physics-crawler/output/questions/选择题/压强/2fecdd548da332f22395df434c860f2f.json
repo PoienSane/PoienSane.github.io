@@ -1,0 +1,50 @@
+{
+  "id": "2fecdd548da332f22395df434c860f2f",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c6521b54d.png\">在如图所示的装有水的容器中，A、B、C三点所受到水的压强$P_{A}$、$P_{B}$、$P_{C}$之间的关系为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$P_{B}$＞$P_{A}$，$P_{A}=P_{C}$"
+    },
+    {
+      "label": "B",
+      "html": "$P_{B}$＞$P_{A}$，$P_{A}$＞$P_{C}$"
+    },
+    {
+      "label": "C",
+      "html": "$P_{B}=P_{A}$，$P_{A}=P_{C}$"
+    },
+    {
+      "label": "D",
+      "html": "$P_{B}=P_{A}$，$P_{A}$＞$P_{C}$"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：搞清各点的深度h，并运用液体压强公式$P=\\rho gh$，可比较各点压强大小．<br>解答：由图可看出，ABC三点的深度关系为：$h_{A}=h_{B}$＞$h_{C}$；根据液体压强公式$P=\\rho gh$，可得出ABC三点的压强关系为$P_{A}=P_{B}$＞$P_{C}$；<br>故ABC错误，D正确；<br>故选D．<br>点评：在液体压强中，深度是指从最高液面竖直向下的深度，明确h的含义是解答此题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的装有水的容器中，A、B、C三点所受到水的压强$P_{A}$、$P_{B}$、$P_{C}$之间的关系为",
+  "answerText": "D 分析：搞清各点的深度h，并运用液体压强公式$P=\\rho gh$，可比较各点压强大小．\n解答：由图可看出，ABC三点的深度关系为：$h_{A}=h_{B}$＞$h_{C}$；根据液体压强公式$P=\\rho gh$，可得出ABC三点的压强关系为$P_{A}=P_{B}$＞$P_{C}$；\n故ABC错误，D正确；\n故选D．\n点评：在液体压强中，深度是指从最高液面竖直向下的深度，明确h的含义是解答此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c6521b54d.png",
+      "local": "images/a5/a51bdc757449cdfa8c32d74ec139135555b6b693.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2fecdd548da332f22395df434c860f2f",
+  "textHash": "12143ee01dc8305d131a",
+  "crawledAt": "2026-12-12T09:17:14.113Z"
+}

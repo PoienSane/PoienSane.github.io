@@ -1,0 +1,57 @@
+{
+  "id": "3f57c0510b85cdd327aed806d4631e90",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年江苏省南通市启东中学中考适应性考试物理试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压不变，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，电流表的示数是$0.3\\,\\mathrm{A}$，电压表的示数是$6\\,\\mathrm{V}$；若两表互换位置，当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电流表的示数是$0.2\\,\\mathrm{A}$，下列说法错误的是<br>（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_ST/images0.png\"><br>A．电压表示数仍是$6\\,\\mathrm{V}$<br>B．$\\mathrm{R_{2}}$的阻值是$10\\,\\mathrm{\\Omega }$<br>C．$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值之比是2：1<br>D．$\\mathrm{R_{1}}$消耗的电功率变为$0.4\\,\\mathrm{W}$",
+  "options": [],
+  "answer": "<em>分析：</em>先画出等效电路图；",
+  "analysis": "（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，两电阻并联，电压表测量电源两端的电压，电流表测量通过$\\mathrm{R_{1}}$的电流；由欧姆定律可得出$\\mathrm{R_{1}}$的阻值；<br>（2）两表位置互换，当$\\mathrm{S_{2}}$闭合$\\mathrm{S_{1}}$断开时，两表串联，电压表测量的仍为电源电压，电流表测电路中的总电流；则由欧姆定律可得出电路中的总电阻，由串联电路的规律可得出$\\mathrm{R_{2}}$的阻值；由$P=I^{2}R$可求$\\mathrm{R_{1}}$消耗的功率．<br><em>解答：</em>解：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，等效电路图如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/images0.png\"><br>由图可知，电源电压为$6\\,\\mathrm{V}$，即$\\mathrm{R_{1}}$两端的电压为$6\\,\\mathrm{V}$，<br>则$\\mathrm{R_{1}}$的阻值：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/1.png\">$=20\\,\\mathrm{\\Omega }$；<br>（2）两表位置互换，当$\\mathrm{S_{2}}$闭合$\\mathrm{S_{1}}$断开时等效电路如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/images3.png\"><br>由图可知两电阻串联，电压表仍测电源的电压，所以电压表示数为$6\\,\\mathrm{V}$；<br>电路中的总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/3.png\">$=30\\,\\mathrm{\\Omega }$，<br>$\\mathrm{R_{2}}$的阻值$R_{2}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$，<br>所以$\\mathrm{R_{1}}$：$R_{2}=20\\,\\mathrm{\\Omega }$：$10\\,\\mathrm{\\Omega }=2$：1；<br>$\\mathrm{R_{1}}$消耗的电功率$P=I$′$^{2}R_{1}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=0.8\\,\\mathrm{W}$；<br>故选D．<br><em>点评：</em>解决本题的关键是能正确的画出两种情况的等效电路图，可以把电流表看作短路，电压表看作开路，简化完后再将电表接入即可．",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压不变，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，电流表的示数是$0.3\\,\\mathrm{A}$，电压表的示数是$6\\,\\mathrm{V}$；若两表互换位置，当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电流表的示数是$0.2\\,\\mathrm{A}$，下列说法错误的是\n（ ）\n[图]\nA．电压表示数仍是$6\\,\\mathrm{V}$\nB．$\\mathrm{R_{2}}$的阻值是$10\\,\\mathrm{\\Omega }$\nC．$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值之比是2：1\nD．$\\mathrm{R_{1}}$消耗的电功率变为$0.4\\,\\mathrm{W}$",
+  "answerText": "分析：先画出等效电路图； （1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，两电阻并联，电压表测量电源两端的电压，电流表测量通过$\\mathrm{R_{1}}$的电流；由欧姆定律可得出$\\mathrm{R_{1}}$的阻值；\n（2）两表位置互换，当$\\mathrm{S_{2}}$闭合$\\mathrm{S_{1}}$断开时，两表串联，电压表测量的仍为电源电压，电流表测电路中的总电流；则由欧姆定律可得出电路中的总电阻，由串联电路的规律可得出$\\mathrm{R_{2}}$的阻值；由$P=I^{2}R$可求$\\mathrm{R_{1}}$消耗的功率．\n解答：解：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，等效电路图如图所示：\n[图]\n由图可知，电源电压为$6\\,\\mathrm{V}$，即$\\mathrm{R_{1}}$两端的电压为$6\\,\\mathrm{V}$，\n则$\\mathrm{R_{1}}$的阻值：$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n（2）两表位置互换，当$\\mathrm{S_{2}}$闭合$\\mathrm{S_{1}}$断开时等效电路如图所示：\n[图]\n由图可知两电阻串联，电压表仍测电源的电压，所以电压表示数为$6\\,\\mathrm{V}$；\n电路中的总电阻$R_{\\text{总}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$，\n$\\mathrm{R_{2}}$的阻值$R_{2}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$，\n所以$\\mathrm{R_{1}}$：$R_{2}=20\\,\\mathrm{\\Omega }$：$10\\,\\mathrm{\\Omega }=2$：1；\n$\\mathrm{R_{1}}$消耗的电功率$P=I$′$^{2}R_{1}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=0.8\\,\\mathrm{W}$；\n故选D．\n点评：解决本题的关键是能正确的画出两种情况的等效电路图，可以把电流表看作短路，电压表看作开路，简化完后再将电表接入即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_ST/images0.png",
+      "local": "images/84/8442772b85e1a293c510036eb4313e6dad0c1be2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/images0.png",
+      "local": "images/19/19ab4703615eede45ab04194ffd88208905b4ba6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/0.png",
+      "local": "images/36/3606da4a6a147651d7314a08b06e4972b16d0fb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/1.png",
+      "local": "images/70/701472cd6558881102a82585ae0ba92830d8e436.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/images3.png",
+      "local": "images/5b/5bcf93000b05618f62c898b84913e8179730d313.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/2.png",
+      "local": "images/6b/6b17b632cbd9029f825a1b830253659505c314c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290747453710/SYS201310240929074745371009_DA/3.png",
+      "local": "images/f4/f41d68a2de6d03b7b518eb5d42d2987132623b9e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3f57c0510b85cdd327aed806d4631e90",
+  "textHash": "f08d26d99a09864b92f2",
+  "crawledAt": "2026-12-11T13:47:34.279Z"
+}

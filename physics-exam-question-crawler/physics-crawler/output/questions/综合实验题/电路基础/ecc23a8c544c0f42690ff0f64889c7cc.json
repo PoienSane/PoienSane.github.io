@@ -1,0 +1,65 @@
+{
+  "id": "ecc23a8c544c0f42690ff0f64889c7cc",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在做“伏安法测量定值电阻”的实验中，小明同学设计了如图甲所示的电路，请你完成下列问题.<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082420482917335739.png\"><br>（1）该实验的原理是_____________________. <br>（2）连接电路时，应将开关 __________；闭合开关前，滑动变阻器的滑片应滑到最_____ 端（填“左”或“右”）. <br>（3）连接完电路后，闭合开关，无论怎样移动滑片，电流表指针均无偏转，电压表的指针有明显的偏转，这可能是由于_________断路造成的.<br>（4）调节滑动变阻器，把测量的几组数据描成如图乙所示的图象，则该电阻的阻值R=__$\\Omega$.<br>(5)完成上述实验后，小明还想测量一段电炉丝的电阻Rx，可是在连接电路时，发现电流表和滑动变阻器都已损坏. 于是小明就利用刚才已测得的定值电阻R，重新设计并连接了如图所示的电路.电源电压未知且恒定不变. <br>请把下列实验步骤补充完整：<br>只闭合开关S1，_________________________________________________；<br>_____________________________________________________________．<br>电阻表达式：$Rx=$______________．</p>",
+  "options": [],
+  "answer": "（1）<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204830172537.png\">或欧姆定律 （2）断开 右 （3）电阻R （4）3",
+  "analysis": "（5）实验步骤：<br>①读出电压表的示数为U1 （1分）<br>②再闭合开关S2，读出电压表的示数为U2； (分)<br>电阻Rx表达式：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204831186824.png\"> (1分)<br>或<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204831888901.png\"></p><p>（1）实验原理：R=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204832995316.png\">；<br>（2）①连接电路时，开关应处于断开状态，防止连接完最后一根导线，电路接通，损坏元件；<br>②滑动变阻器接左半段，滑片处于右端，滑动变阻器连入电路的电阻最大，电路电流最小，对电路起保护作用；<br>（3）电流表无示数，说明电路断路，电压表有明显偏转，即电压表串联在电路中，故电阻R断路；<br>（4）在图上取一点，$U=1.8\\,\\mathrm{V}$，$I=0.6\\,\\mathrm{A}$，<br>根据$I=U/R$，<br>故该电阻的阻值为：$R=U/I=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204833370690.png\">$=3\\,\\mathrm{\\Omega }$；<br>（5）分析电路图可知：R与$R_{X}$串联，只闭合$\\mathrm{S_{1}}$，测$R_{X}$电压$\\mathrm{U_{1}}$；再闭合开关$\\mathrm{S_{2}}$，读出电压表的示数为$\\mathrm{U_{2}}$，即电源电压．<br>∵$I_{X}=I$，∴<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204833807480.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204834587518.png\">，<br>所以，$R_{X}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204835335551.png\">．<br>故答案为：（1）$R=U/I$；<br>（2）断开；右；<br>（3）电阻R；<br>（4）3；（5）<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204835335551.png\"></p>",
+  "answerIsImage": false,
+  "stemText": "在做“伏安法测量定值电阻”的实验中，小明同学设计了如图甲所示的电路，请你完成下列问题.\n[图]\n（1）该实验的原理是_____________________. \n（2）连接电路时，应将开关 __________；闭合开关前，滑动变阻器的滑片应滑到最_____ 端（填“左”或“右”）. \n（3）连接完电路后，闭合开关，无论怎样移动滑片，电流表指针均无偏转，电压表的指针有明显的偏转，这可能是由于_________断路造成的.\n（4）调节滑动变阻器，把测量的几组数据描成如图乙所示的图象，则该电阻的阻值R=__$\\Omega$.\n(5)完成上述实验后，小明还想测量一段电炉丝的电阻Rx，可是在连接电路时，发现电流表和滑动变阻器都已损坏. 于是小明就利用刚才已测得的定值电阻R，重新设计并连接了如图所示的电路.电源电压未知且恒定不变. \n请把下列实验步骤补充完整：\n只闭合开关S1，_________________________________________________；\n_____________________________________________________________．\n电阻表达式：$Rx=$______________．",
+  "answerText": "（1）[图]或欧姆定律 （2）断开 右 （3）电阻R （4）3 （5）实验步骤：\n①读出电压表的示数为U1 （1分）\n②再闭合开关S2，读出电压表的示数为U2； (分)\n电阻Rx表达式：[图] (1分)\n或[图]\n（1）实验原理：R=[图]；\n（2）①连接电路时，开关应处于断开状态，防止连接完最后一根导线，电路接通，损坏元件；\n②滑动变阻器接左半段，滑片处于右端，滑动变阻器连入电路的电阻最大，电路电流最小，对电路起保护作用；\n（3）电流表无示数，说明电路断路，电压表有明显偏转，即电压表串联在电路中，故电阻R断路；\n（4）在图上取一点，$U=1.8\\,\\mathrm{V}$，$I=0.6\\,\\mathrm{A}$，\n根据$I=U/R$，\n故该电阻的阻值为：$R=U/I=$[图]$=3\\,\\mathrm{\\Omega }$；\n（5）分析电路图可知：R与$R_{X}$串联，只闭合$\\mathrm{S_{1}}$，测$R_{X}$电压$\\mathrm{U_{1}}$；再闭合开关$\\mathrm{S_{2}}$，读出电压表的示数为$\\mathrm{U_{2}}$，即电源电压．\n∵$I_{X}=I$，∴[图]$=$[图]，\n所以，$R_{X}=$[图]．\n故答案为：（1）$R=U/I$；\n（2）断开；右；\n（3）电阻R；\n（4）3；（5）[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082420482917335739.png",
+      "local": "images/b2/b29bd26d48489f94699b99cab3d63258986e5eec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204830172537.png",
+      "local": "images/42/4231d387a0f0e4b0e9bf603596187f6603e79847.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204831186824.png",
+      "local": "images/50/50ff98333e0c502a906266ccb8d61885fdcaa2fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204831888901.png",
+      "local": "images/65/658dcfab871d0a7464130fc3327be3fdcb0f385f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204832995316.png",
+      "local": "images/77/77d743cdf441c521dbd9e929c5dc8e9cbea89926.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204833370690.png",
+      "local": "images/6e/6e0b3e7f2c319c4a74378fff10d6c6cb8078ec3c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204833807480.png",
+      "local": "images/9f/9f76896a97faa231ea512e1007205ab0498f526d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204834587518.png",
+      "local": "images/0f/0f500f00811a6c8ef8bc6e1e9fd62f86be9ce727.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824204835335551.png",
+      "local": "images/73/730c6c2554dd432a60d4f5e7cb8f29956fa97dce.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ecc23a8c544c0f42690ff0f64889c7cc",
+  "textHash": "35bf9fe2e2992fe7d62f",
+  "crawledAt": "2026-12-11T14:08:21.230Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "0985ffd2d4c4384f2a4154383b89cc4e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>“曹冲称象”是家喻户晓的典故。某校兴趣小组模仿这一现象，制作了一把“浮力秤”。将厚底直筒形状的玻璃杯浸入水中，如图14-5所示。已知玻璃杯的质量为20<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202318997169.png\">$0\\,\\mathrm{g}$，底面积为$30\\,\\mathrm{cm^{2}}$，高度为$15\\,\\mathrm{cm}$。（g＝$10\\,\\mathrm{N/kg}$）。求：<br>（1）将杯子开口向上竖直放入水中时（注：水未进入杯内），杯子受到的浮力。<br>（2）此时杯子浸入水中的深度（即为该浮力秤的零刻度位置）。<br>（3）此浮力秤的最大称量（即量程）。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023194503311.png\"></p>",
+  "options": [],
+  "answer": "",
+  "analysis": "（1）杯子的质量：$m=200\\,\\mathrm{g}=0.2\\,\\mathrm{kg}$<br>杯子的重力：$G=mg=0.2$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202320495164.png\">$kg\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$[ <br>杯子漂浮在水面上，有： $F_{\\text{浮}}=G=2\\,\\mathrm{N}$<br>（2）根据阿基米德原理得杯子排开水的体积：<br>$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202321634515.png\"> $=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023229911071.png\"> $=$ $2\\times 10^{-4}\\,\\mathrm{m^{3}}$<br>杯子的底面积：$S=30\\,\\mathrm{cm^{2}}=3\\times 10^{-3}\\,\\mathrm{m^{2}}$<br>杯子浸入水中的深度: <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202324098578.png\"> $=$ <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202325159869.png\"> $=$ <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202326095339.png\">m<br>（3）杯子的高度：h′$=15\\,\\mathrm{cm}=0.15\\,\\mathrm{m}$<br>杯子所排开水的最大体积:$V_{\\text{排}}$′$=Sh$′$=3\\times 10^{-3}\\,\\mathrm{m^{2}}\\times 0.15\\,\\mathrm{m}=4.5\\times 10^{-4}\\,\\mathrm{m^{3}}$<br>杯子所受最大浮力为：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$′$=10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4.5\\times 10^{-4}\\,\\mathrm{m^{3}}=4.5\\,\\mathrm{N}$<br>最大称量为:$4.5\\,\\mathrm{N}-2\\,\\mathrm{N}=2.5\\,\\mathrm{N}$</p><p>本题主要考查浮力的计算。杯子的质量已知，根据重力<br>计算公式就可以求出杯子的重力，根据漂浮条件就可以知道浮力。 <br>再根据阿基米德原理，就可以计算出杯子排开水的体积，杯子的底面积知道，根据数学公式 <br>$V=Sh$，就可以计算出杯子浸入水中的深度。杯子的高度知道，就可以计算出杯子所排开水的最大体积，在由阿基米德原理计算出杯子所受的最大浮力，最大浮力与杯子重力之差就是此浮力秤的最大称量。</p>",
+  "answerIsImage": true,
+  "stemText": "“曹冲称象”是家喻户晓的典故。某校兴趣小组模仿这一现象，制作了一把“浮力秤”。将厚底直筒形状的玻璃杯浸入水中，如图14-5所示。已知玻璃杯的质量为20[图]$0\\,\\mathrm{g}$，底面积为$30\\,\\mathrm{cm^{2}}$，高度为$15\\,\\mathrm{cm}$。（g＝$10\\,\\mathrm{N/kg}$）。求：\n（1）将杯子开口向上竖直放入水中时（注：水未进入杯内），杯子受到的浮力。\n（2）此时杯子浸入水中的深度（即为该浮力秤的零刻度位置）。\n（3）此浮力秤的最大称量（即量程）。\n[图]",
+  "answerText": "（1）杯子的质量：$m=200\\,\\mathrm{g}=0.2\\,\\mathrm{kg}$\n杯子的重力：$G=mg=0.2$[图]$kg\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$[ \n杯子漂浮在水面上，有： $F_{\\text{浮}}=G=2\\,\\mathrm{N}$\n（2）根据阿基米德原理得杯子排开水的体积：\n$V_{\\text{排}}=$[图] $=$[图] $=$ $2\\times 10^{-4}\\,\\mathrm{m^{3}}$\n杯子的底面积：$S=30\\,\\mathrm{cm^{2}}=3\\times 10^{-3}\\,\\mathrm{m^{2}}$\n杯子浸入水中的深度: [图] $=$ [图] $=$ [图]m\n（3）杯子的高度：h′$=15\\,\\mathrm{cm}=0.15\\,\\mathrm{m}$\n杯子所排开水的最大体积:$V_{\\text{排}}$′$=Sh$′$=3\\times 10^{-3}\\,\\mathrm{m^{2}}\\times 0.15\\,\\mathrm{m}=4.5\\times 10^{-4}\\,\\mathrm{m^{3}}$\n杯子所受最大浮力为：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$′$=10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4.5\\times 10^{-4}\\,\\mathrm{m^{3}}=4.5\\,\\mathrm{N}$\n最大称量为:$4.5\\,\\mathrm{N}-2\\,\\mathrm{N}=2.5\\,\\mathrm{N}$\n本题主要考查浮力的计算。杯子的质量已知，根据重力\n计算公式就可以求出杯子的重力，根据漂浮条件就可以知道浮力。 \n再根据阿基米德原理，就可以计算出杯子排开水的体积，杯子的底面积知道，根据数学公式 \n$V=Sh$，就可以计算出杯子浸入水中的深度。杯子的高度知道，就可以计算出杯子所排开水的最大体积，在由阿基米德原理计算出杯子所受的最大浮力，最大浮力与杯子重力之差就是此浮力秤的最大称量。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202318997169.png",
+      "local": "images/34/34b8a8566b01737ea425d0fc1c30a8f310b713a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023194503311.png",
+      "local": "images/0c/0c9bc3b47bcddf63ccf124a0153cd7c2c2d797e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202320495164.png",
+      "local": "images/44/449dffc0c3cbe7577ec3e8e216e7b90d20141799.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202321634515.png",
+      "local": "images/e4/e43c54b947ebb7071746e7ab7c0682f0f3b02096.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023229911071.png",
+      "local": "images/d2/d2e75fd9bd85e35d32f811198d5568a011a16c2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202324098578.png",
+      "local": "images/8c/8c6f25d0b3155c8a89c84e1ea6ae14463e2407a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202325159869.png",
+      "local": "images/a1/a14a7880783768c2ba74630b61da42f5cb37b398.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202326095339.png",
+      "local": "images/45/45340db10f82be24003a1abff5d01e3ff08370d7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0985ffd2d4c4384f2a4154383b89cc4e",
+  "textHash": "abb4f21eb5f86604790b",
+  "crawledAt": "2026-12-12T09:14:40.243Z"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "e7d2d20954f1e2c09ffd0f7df6eb6ff6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6ac14e5abf.png\">有两只定值电阻$R_{A}$和$R_{B}$，各自的电流与电压关系如图象中的A、B．则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "若将它们串连接在电源两端，$R_{A}$的电流是$R_{B}$的2倍"
+    },
+    {
+      "label": "B",
+      "html": "若将它们并连接在电源两端，$R_{A}$的电压是$R_{B}$的2倍"
+    },
+    {
+      "label": "C",
+      "html": "若将它们串连接在电源两端，$R_{A}$的电功率是$R_{B}$的2倍"
+    },
+    {
+      "label": "D",
+      "html": "若将它们并连接在电源两端，$R_{A}$的电功率是$R_{B}$的2倍"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：从图中读出有用的信息，利用公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">来确定电阻的关系．<br>A、利用串联电路电流的规律进行分析．<br>B、利用并联电路电压的规律进行分析．<br>C、电阻$R_{A}$和$R_{B}$是串联，可利用公式$P=I^{2}R$进行分析．<br>D、电阻$R_{A}$和$R_{B}$是并联，可利用公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">进行分析．<br>解答：从图中可知，<br>∵当$I_{A}=I_{0}$时，$U_{A}=2U_{0}$；当$I_{B}=I_{0}$时，$U_{B}=U_{0}$，<br>∴$R_{A}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/202775.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/473897.png\">$=2$?<img src=\"https://thumb.zyjl.cn/pic5/latex/252565.png\">，$R_{B}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/202777.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/252565.png\">，<br>由此可知$R_{A}=2R_{B}$，所以<img src=\"https://thumb.zyjl.cn/pic5/latex/241732.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7082.png\">，<br>A、电阻$R_{A}$和$R_{B}$是串联，在串联电路中电流处处相等，A不符合题意．<br>B、电阻$R_{A}$和$R_{B}$是并联，在并联电路中$U_{A}=U_{B}=U$，B不符合题意．<br>C、∵电阻$R_{A}$和$R_{B}$是串联，电流相等，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/241739.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/330103.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/241732.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7082.png\">，$P_{A}=2P_{B}$，C符合题意．<br>D、∵电阻$R_{A}$和$R_{B}$是并联，电压相等，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/241739.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/241740.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/350245.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/473898.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/241741.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">，$2P_{A}=P_{B}$，D不符合题意．<br>故选C．<br>点评：本题考查了串联和并联电路的特点，并可以从图中读出有用的信息，可以利用公式$P=I^{2}R$和公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">分析电路中的电功率．",
+  "answerIsImage": false,
+  "stemText": "[图]有两只定值电阻$R_{A}$和$R_{B}$，各自的电流与电压关系如图象中的A、B．则",
+  "answerText": "C 分析：从图中读出有用的信息，利用公式R=[图]来确定电阻的关系．\nA、利用串联电路电流的规律进行分析．\nB、利用并联电路电压的规律进行分析．\nC、电阻$R_{A}$和$R_{B}$是串联，可利用公式$P=I^{2}R$进行分析．\nD、电阻$R_{A}$和$R_{B}$是并联，可利用公式P=[图]进行分析．\n解答：从图中可知，\n∵当$I_{A}=I_{0}$时，$U_{A}=2U_{0}$；当$I_{B}=I_{0}$时，$U_{B}=U_{0}$，\n∴$R_{A}=$[图]$=$[图]$=2$?[图]，$R_{B}=$[图]$=$[图]，\n由此可知$R_{A}=2R_{B}$，所以[图]$=$[图]，\nA、电阻$R_{A}$和$R_{B}$是串联，在串联电路中电流处处相等，A不符合题意．\nB、电阻$R_{A}$和$R_{B}$是并联，在并联电路中$U_{A}=U_{B}=U$，B不符合题意．\nC、∵电阻$R_{A}$和$R_{B}$是串联，电流相等，\n∴[图]$=$[图]$=$[图]$=$[图]，$P_{A}=2P_{B}$，C符合题意．\nD、∵电阻$R_{A}$和$R_{B}$是并联，电压相等，\n∴[图]$=$[图]$=$[图]$\\times$[图]$=$[图]$=$[图]，$2P_{A}=P_{B}$，D不符合题意．\n故选C．\n点评：本题考查了串联和并联电路的特点，并可以从图中读出有用的信息，可以利用公式$P=I^{2}R$和公式P=[图]分析电路中的电功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6ac14e5abf.png",
+      "local": "images/97/975358391a11db4fc5a2568b46a16632d4ea11c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/202775.png",
+      "local": "images/32/320bb6f6dc2c940535621670a6500cee9460db6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/473897.png",
+      "local": "images/e9/e9eeaa0d650a095f114c9144dcca159ef8fa0e25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/252565.png",
+      "local": "images/4f/4f7b135b978bd620cbd27fdcee4ecb0c8672e9d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/202777.png",
+      "local": "images/44/445f04db2aa7b8bbdc03ce0e47e42775bbbdc095.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241732.png",
+      "local": "images/20/206831e9aa13b219fac0721c498747da4ca3b6b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/7082.png",
+      "local": "images/07/07eca2a342f0fd1883db38527dfe2145026eb407.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241739.png",
+      "local": "images/a8/a85ea5018c13b96042287f476fc22ef315a162c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/330103.png",
+      "local": "images/1d/1d4b81dc0adc71362f2c227299a63cffd77bc505.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241740.png",
+      "local": "images/b3/b36e66b21478e3a7ffcb7df5cc2846ad701390d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/350245.png",
+      "local": "images/49/497d568bd6201450f58e7e5eedec42eba3f982f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/473898.png",
+      "local": "images/bf/bf540bd6f34451300dc1dfa785e4895216df2429.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241741.png",
+      "local": "images/31/31bce2e94c971b6cd538ddb73e12b1082f335d36.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e7d2d20954f1e2c09ffd0f7df6eb6ff6",
+  "textHash": "66e9935176a04e986ffd",
+  "crawledAt": "2026-12-12T09:47:33.858Z"
+}

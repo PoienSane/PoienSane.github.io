@@ -1,0 +1,81 @@
+{
+  "id": "4b129275431aecf77076bebfc74251e0",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电子由P点从静止开始沿直线PQ做加速直线运动，从Q点射出。若要求电子能击中在与直线PQ成α角方向、与Q点相距d的点M(已知：电子的电荷量为e、质量为m、加速电压为U、不计电子重力)。下列选项正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.001.png\" width=\"210\" height=\"111\"></p><p>A. 电子运动到Q点的速度v=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.002.png\" width=\"48\" height=\"47\"></p><p>B. 若在Q的右侧加一个垂直于纸面向里的匀强磁场B，则其大小为B=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.003.png\" width=\"84\" height=\"47\"></p><p>C. 若在Q的右侧加一个平行于QM的匀强磁场，则电子不可能到达M点</p><p>D. 若在Q的右侧加一个垂直于PQ向上的匀强电场E，则其大小为E=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.004.png\" width=\"56\" height=\"41\"></p>",
+  "options": [],
+  "answer": "A",
+  "analysis": "【解析】由动能定理：$Uq=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.001.png\" width=\"16\" height=\"41\">mv2，解得<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.002.png\" width=\"72\" height=\"47\">，选项A正确；在磁场中偏转：rsinα＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.003.png\" width=\"16\" height=\"41\">d；evB＝m<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.004.png\" width=\"21\" height=\"44\">；联立解得： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.005.png\" width=\"160\" height=\"49\">，选项B错误；若在Q的右侧加一个平行于QM的匀强磁场，则将电子的速度分解为沿磁场方向的速度v1和垂直于磁场方向的速度v2，则电子以方向沿QM方向做匀速运动，另一方向绕QM做匀速圆周运动，即电子沿QM做螺旋运动，若满足$d=v1\\,\\mathrm{t}$， <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.006.png\" width=\"104\" height=\"41\"> （$n=0$、1、2、3….）电子仍能到达M点，选项C错误；若在Q的右侧加一个垂直于PQ向上的匀强电场E，则电子沿PQ方向匀速运动，有：d=vtcosα；垂直于PQ方向匀减速，有： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.007.png\" width=\"72\" height=\"41\"> ；垂直于PQ方向的加速度为： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.008.png\" width=\"48\" height=\"41\"> ；联立解得： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.009.png\" width=\"197\" height=\"41\">，选项D错误；故选A. </p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电子由P点从静止开始沿直线PQ做加速直线运动，从Q点射出。若要求电子能击中在与直线PQ成α角方向、与Q点相距d的点M(已知：电子的电荷量为e、质量为m、加速电压为U、不计电子重力)。下列选项正确的是\n[图]\nA. 电子运动到Q点的速度v=[图]\nB. 若在Q的右侧加一个垂直于纸面向里的匀强磁场B，则其大小为B=[图]\nC. 若在Q的右侧加一个平行于QM的匀强磁场，则电子不可能到达M点\nD. 若在Q的右侧加一个垂直于PQ向上的匀强电场E，则其大小为E=[图]",
+  "answerText": "A 【解析】由动能定理：$Uq=$[图]mv2，解得[图]，选项A正确；在磁场中偏转：rsinα＝[图]d；evB＝m[图]；联立解得： [图]，选项B错误；若在Q的右侧加一个平行于QM的匀强磁场，则将电子的速度分解为沿磁场方向的速度v1和垂直于磁场方向的速度v2，则电子以方向沿QM方向做匀速运动，另一方向绕QM做匀速圆周运动，即电子沿QM做螺旋运动，若满足$d=v1\\,\\mathrm{t}$， [图] （$n=0$、1、2、3….）电子仍能到达M点，选项C错误；若在Q的右侧加一个垂直于PQ向上的匀强电场E，则电子沿PQ方向匀速运动，有：d=vtcosα；垂直于PQ方向匀减速，有： [图] ；垂直于PQ方向的加速度为： [图] ；联立解得： [图]，选项D错误；故选A.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.001.png",
+      "local": "images/73/73a729230bbf3c326ec39e0596b01bc434b6ab66.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.002.png",
+      "local": "images/c4/c494b51a87dd620fe177ccbc0bb0957b054714b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.003.png",
+      "local": "images/7b/7b08ec05c44a9a39cfbc4321baab98364b7191ca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_ST/SYS201901061003333637684515_ST.004.png",
+      "local": "images/b0/b0451032621bc9067b342e04b6e82c8c46f5f927.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.001.png",
+      "local": "images/3c/3ccf6d46f833ab53e367e6629cb7c59f795cb305.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.002.png",
+      "local": "images/8c/8ce0542ee197859f8626a928fc6114bc11459e82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.003.png",
+      "local": "images/e9/e9e825cc5b71bf567a2c14b5f6c56658ca181fc8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.004.png",
+      "local": "images/85/854245cfddfd0eeae98fe011c969da16942561aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.005.png",
+      "local": "images/83/83bf34e91084b5dce76d3519e8fb45275b65ce47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.006.png",
+      "local": "images/cc/cc5445f3d95417eddbecbfaae0945b0dd60f7894.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.007.png",
+      "local": "images/5c/5c68a2605883d2d429ddb1b5dd8c17ad9906a8c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.008.png",
+      "local": "images/fb/fb1e17a4f84d293bd7116e3277775be3d1d23107.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/06/10/fc7d5752/SYS201901061003333637684515_DA/SYS201901061003333637684515_DA.009.png",
+      "local": "images/01/018ef42f55ca739183aff664802f2989ca44026a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4b129275431aecf77076bebfc74251e0",
+  "textHash": "5b55213c0c9e2ba76978",
+  "crawledAt": "2026-12-12T08:41:25.727Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "e67e33222281648d59934b1d23cad8df",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如表为一台电烤箱的铭牌，其内部简化电路如图所示，R1和R2均为电热丝。求：</p></strong><table><tbody><tr><td colspan=\"2\"><p>某牌电烤箱</p></td></tr><tr><td colspan=\"2\"><p>额定电压$220\\,\\mathrm{V}$</p></td></tr><tr><td rowspan=\"2\"><p>额定功率</p></td><td><p>高温档$1100\\,\\mathrm{W}$</p></td></tr><tr><td><p>低温档$440\\,\\mathrm{W}$</p></td></tr><tr><td colspan=\"2\"><p>电源频率50HZ</p></td></tr></tbody></table><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_ST/SYS201908050808414816567469_ST.001.png\" width=\"147\" height=\"113\"></p><p>（1）电烤箱在高温挡正常工作$1\\,\\mathrm{min}$所消耗的电能；</p><p>（2）电路中R1的阻值；</p><p>（3）电烤箱在低温挡正常工作时，电路中R2的功率。</p>",
+  "options": [],
+  "answer": "（1）$6.6\\times 104\\,\\mathrm{J}$；（2）$44\\,\\mathrm{\\Omega }$；（3）$264\\,\\mathrm{W}$。",
+  "analysis": "【解析】</p><p>（1）正常工作时P高温＝$1100\\,\\mathrm{W}$，电烤箱在高温挡正常工作$1\\,\\mathrm{min}$所消耗的电能：</p><p>W＝P高温t＝$1100\\,\\mathrm{W}\\times 1\\times 60\\,\\mathrm{s}$＝$6.6\\times 104\\,\\mathrm{J}$，</p><p>（2）当开关S1、S2闭合时，只有电阻丝R1工作，电阻较小，功率较大，所以处于高温档位， R1的阻值：R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.001.png\" width=\"107\" height=\"42\">＝＝$44\\,\\mathrm{\\Omega }$，</p><p>（3）当开关S1闭合，开关S2断开时，R1和R2串联，电阻较大，功率较小，所以处于低温档位，由P＝UI可得，低温档时电路中的电流：I低＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.002.png\" width=\"18\" height=\"35\" class=\"math-img\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.003.png\" width=\"35\" height=\"33\" class=\"math-img\">＝$2\\,\\mathrm{A}$；由欧姆定律可得：</p><p>I低温＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.004.png\" width=\"44\" height=\"35\" class=\"math-img\">，即：$2\\,\\mathrm{A}$＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.005.png\" width=\"54\" height=\"35\" class=\"math-img\">。解得R2＝$66\\,\\mathrm{\\Omega }$；</p><p>R2的功率：P2＝I低温2R2＝（$2\\,\\mathrm{A}$）$2\\times 66\\,\\mathrm{\\Omega }$＝$264\\,\\mathrm{W}$，</p>",
+  "answerIsImage": false,
+  "stemText": "如表为一台电烤箱的铭牌，其内部简化电路如图所示，R1和R2均为电热丝。求：\n某牌电烤箱\n | \n额定电压$220\\,\\mathrm{V}$\n | \n额定功率\n | 高温档$1100\\,\\mathrm{W}$\n | \n低温档$440\\,\\mathrm{W}$\n | \n电源频率50HZ\n | \n[图]\n（1）电烤箱在高温挡正常工作$1\\,\\mathrm{min}$所消耗的电能；\n（2）电路中R1的阻值；\n（3）电烤箱在低温挡正常工作时，电路中R2的功率。",
+  "answerText": "（1）$6.6\\times 104\\,\\mathrm{J}$；（2）$44\\,\\mathrm{\\Omega }$；（3）$264\\,\\mathrm{W}$。 【解析】\n（1）正常工作时P高温＝$1100\\,\\mathrm{W}$，电烤箱在高温挡正常工作$1\\,\\mathrm{min}$所消耗的电能：\nW＝P高温t＝$1100\\,\\mathrm{W}\\times 1\\times 60\\,\\mathrm{s}$＝$6.6\\times 104\\,\\mathrm{J}$，\n（2）当开关S1、S2闭合时，只有电阻丝R1工作，电阻较小，功率较大，所以处于高温档位， R1的阻值：R1＝[图]＝＝$44\\,\\mathrm{\\Omega }$，\n（3）当开关S1闭合，开关S2断开时，R1和R2串联，电阻较大，功率较小，所以处于低温档位，由P＝UI可得，低温档时电路中的电流：I低＝[图]＝[图]＝$2\\,\\mathrm{A}$；由欧姆定律可得：\nI低温＝[图]，即：$2\\,\\mathrm{A}$＝[图]。解得R2＝$66\\,\\mathrm{\\Omega }$；\nR2的功率：P2＝I低温2R2＝（$2\\,\\mathrm{A}$）$2\\times 66\\,\\mathrm{\\Omega }$＝$264\\,\\mathrm{W}$，",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_ST/SYS201908050808414816567469_ST.001.png",
+      "local": "images/df/df8115effeea1e5936513d1dc55243e388138b74.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.001.png",
+      "local": "images/bb/bbfbfad5e7321450d28cd189e810fd70604b2bc6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.002.png",
+      "local": "images/5d/5d8230142ccad8f98eac54a2029a367a06a0ca42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.003.png",
+      "local": "images/2b/2b871a17c485a7138a9f29834282a12fbf301002.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.004.png",
+      "local": "images/d2/d23f64b53a7131e20b5a1196cc1a4d22ee1175a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/05/08/39989bbc/SYS201908050808414816567469_DA/SYS201908050808414816567469_DA.005.png",
+      "local": "images/4d/4d0f8302ae2c1b7c667f63036659559238474df7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e67e33222281648d59934b1d23cad8df",
+  "textHash": "9d842723294922f25e5a",
+  "crawledAt": "2026-12-12T10:01:40.066Z"
+}

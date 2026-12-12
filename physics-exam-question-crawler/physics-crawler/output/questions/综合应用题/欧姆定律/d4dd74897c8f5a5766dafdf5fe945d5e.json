@@ -1,0 +1,73 @@
+{
+  "id": "d4dd74897c8f5a5766dafdf5fe945d5e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>一只标有“$2.5\\,\\mathrm{V}$ $0.5\\,\\mathrm{A}$”的小灯泡和一只规格为“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”的滑动变阻器串联接在电压为$3\\,\\mathrm{V}$的电源上，如图所示.求</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_ST/SYS201808081056232807502183_ST.001.png\" width=\"146\" height=\"77\"></p><p>(1)正常发光时滑动变阻器接入电路中的阻值.</p><p>(2)滑片滑动时,灯泡功率的变化范围.</p><p>(3)若小灯泡的实际功率为$0.8\\,\\mathrm{W}$,求滑动变阻器接入电路中的电阻.</p>",
+  "options": [],
+  "answer": "（1）$1\\,\\mathrm{\\Omega }$ （2）$0.2\\,\\mathrm{W}$～$1.25\\,\\mathrm{W}$ ($3)2.5\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】 (1)滑动变阻器上的电压为：U1＝UU0＝$3\\,\\mathrm{V}2.5\\,\\mathrm{V}$＝$0.5\\,\\mathrm{V}$；由欧姆定律得：R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.001.png\" width=\"75\" height=\"45\">＝$1\\,\\mathrm{\\Omega }.(2)$由欧姆定律得：R＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.002.png\" width=\"76\" height=\"45\">＝$5\\,\\mathrm{\\Omega }$，当灯泡正常发光时，灯泡的功率最大；故灯泡的最大功率P1＝UI＝$2.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}$＝$1.25\\,\\mathrm{W}$；当滑动变阻器全部接入时,R总＝R<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.003.png\" width=\"15\" height=\"15\" class=\"math-img\">R2＝$5\\,\\mathrm{\\Omega }$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.004.png\" width=\"15\" height=\"15\" class=\"math-img\">$10\\,\\mathrm{\\Omega }$＝$15\\,\\mathrm{\\Omega },.I1$＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.005.png\" width=\"28\" height=\"47\"> ＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.006.png\" width=\"33\" height=\"41\"> ＝$0.2\\,\\mathrm{A}$，则灯消耗的功率P2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.007.png\" width=\"16\" height=\"25\" class=\"math-img\">R＝($0.2\\,\\mathrm{A})2\\times 5\\,\\mathrm{\\Omega }$＝$0.2\\,\\mathrm{W}$.则功率的范围为：$0.2\\,\\mathrm{W}1.25\\,\\mathrm{W}.(3)$由P＝I2R得：I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.008.png\" width=\"100\" height=\"48\">＝$0.4\\,\\mathrm{A}$，则接入电路的电阻为： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.009.png\" width=\"108\" height=\"45\">＝$7.5\\,\\mathrm{\\Omega }$.则滑动变阻器的接入电阻为： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.010.png\" width=\"25\" height=\"25\" class=\"math-img\">R＝$7.5\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$2.5\\,\\mathrm{\\Omega }$.</p>",
+  "answerIsImage": false,
+  "stemText": "一只标有“$2.5\\,\\mathrm{V}$ $0.5\\,\\mathrm{A}$”的小灯泡和一只规格为“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”的滑动变阻器串联接在电压为$3\\,\\mathrm{V}$的电源上，如图所示.求\n[图]\n(1)正常发光时滑动变阻器接入电路中的阻值.\n(2)滑片滑动时,灯泡功率的变化范围.\n(3)若小灯泡的实际功率为$0.8\\,\\mathrm{W}$,求滑动变阻器接入电路中的电阻.",
+  "answerText": "（1）$1\\,\\mathrm{\\Omega }$ （2）$0.2\\,\\mathrm{W}$～$1.25\\,\\mathrm{W}$ ($3)2.5\\,\\mathrm{\\Omega }$ 【解析】 (1)滑动变阻器上的电压为：U1＝UU0＝$3\\,\\mathrm{V}2.5\\,\\mathrm{V}$＝$0.5\\,\\mathrm{V}$；由欧姆定律得：R1＝[图]＝$1\\,\\mathrm{\\Omega }.(2)$由欧姆定律得：R＝[图]＝$5\\,\\mathrm{\\Omega }$，当灯泡正常发光时，灯泡的功率最大；故灯泡的最大功率P1＝UI＝$2.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}$＝$1.25\\,\\mathrm{W}$；当滑动变阻器全部接入时,R总＝R[图]R2＝$5\\,\\mathrm{\\Omega }$[图]$10\\,\\mathrm{\\Omega }$＝$15\\,\\mathrm{\\Omega },.I1$＝[图] ＝[图] ＝$0.2\\,\\mathrm{A}$，则灯消耗的功率P2＝[图]R＝($0.2\\,\\mathrm{A})2\\times 5\\,\\mathrm{\\Omega }$＝$0.2\\,\\mathrm{W}$.则功率的范围为：$0.2\\,\\mathrm{W}1.25\\,\\mathrm{W}.(3)$由P＝I2R得：I＝[图]＝$0.4\\,\\mathrm{A}$，则接入电路的电阻为： [图]＝$7.5\\,\\mathrm{\\Omega }$.则滑动变阻器的接入电阻为： [图]R＝$7.5\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$2.5\\,\\mathrm{\\Omega }$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_ST/SYS201808081056232807502183_ST.001.png",
+      "local": "images/cd/cd572dce92339c718b925ce88f60c2a5600677c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.001.png",
+      "local": "images/5a/5acd97b9d42fae2f1100b7c642b2ee23df3114ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.002.png",
+      "local": "images/28/289f1d2f4250575b3c38b4dfd8819f518db207a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.003.png",
+      "local": "images/ee/ee44354b3d60d51070792ae20dbc86b09eb4b67e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.004.png",
+      "local": "images/47/47bcb915524e2b5accd124e6964cde501c9296bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.005.png",
+      "local": "images/39/394b3ce84634a455c8c764a91d2dffde3fbc3bec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.006.png",
+      "local": "images/1b/1b5b3ce9f0d91cb68ae9f419ac262279ba771862.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.007.png",
+      "local": "images/ae/ae0958d41bd7ffae6aa9b38720ac501685c4020b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.008.png",
+      "local": "images/6d/6ddfa33a8dd8d0e881b763f551a91d9c86ca1e30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.009.png",
+      "local": "images/e4/e47849f12f3028152dcf8f37720cd9d625e8a91c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/08/10/e21f060a/SYS201808081056232807502183_DA/SYS201808081056232807502183_DA.010.png",
+      "local": "images/53/53ca28b0b40cb5a608457579d80286784a5cf0a1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d4dd74897c8f5a5766dafdf5fe945d5e",
+  "textHash": "ec885337b9368f433b91",
+  "crawledAt": "2026-12-12T09:33:59.181Z"
+}

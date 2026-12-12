@@ -1,0 +1,33 @@
+{
+  "id": "b0e7e0d04a956c6ab1d34e839d1da03c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201202/50/89a09a8d.png\">如图所示，电阻$\\mathrm{R_{1}}$为$8\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$为$4\\,\\mathrm{\\Omega }$．问：<br>（1）开关S断开时，电流表的示数为$0.5\\,\\mathrm{A}$，求：电压表的示数和电源电压．<br>（2）开关S闭合时，电流表和电压表的示数各是多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测R1两端的电压，根据欧姆定律和串联电路电阻的特点求出电源的电压和电压表的示数．<br>（2）开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，电压表测电源的电压，电流表测电路中的电流，根据欧姆定律求出电流表的示数．</p><p><em>解答：</em>解：（1）开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，<br>电压表的示数$U_{1}=IR_{1}=0.5\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$；<br>电源的电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$8\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$．<br>（2）开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，<br>电压表测电源的电压，所以电压表的示数为$6\\,\\mathrm{V}$；<br>电流表的示数I′$=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$8\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.75\\,\\mathrm{A}$．<br>答：（1）开关S断开时，电压表的示数为$4\\,\\mathrm{V}$，电源的电压为$6\\,\\mathrm{V}$．<br>（2）开关S闭合时，电流表和电压表的示数各是$0.75\\,\\mathrm{A}$、$6\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律的计算，关键是开关闭合前后电路连接方式的判断和电表所测电路元件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电阻$\\mathrm{R_{1}}$为$8\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$为$4\\,\\mathrm{\\Omega }$．问：\n（1）开关S断开时，电流表的示数为$0.5\\,\\mathrm{A}$，求：电压表的示数和电源电压．\n（2）开关S闭合时，电流表和电压表的示数各是多少？",
+  "answerText": "分析：（1）开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测R1两端的电压，根据欧姆定律和串联电路电阻的特点求出电源的电压和电压表的示数．\n（2）开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，电压表测电源的电压，电流表测电路中的电流，根据欧姆定律求出电流表的示数．\n解答：解：（1）开关S断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，\n电压表的示数$U_{1}=IR_{1}=0.5\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$；\n电源的电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$8\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$．\n（2）开关S闭合时，$\\mathrm{R_{2}}$被短路，电路为$\\mathrm{R_{1}}$的简单电路，\n电压表测电源的电压，所以电压表的示数为$6\\,\\mathrm{V}$；\n电流表的示数I′$=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$8\\,\\mathrm{\\Omega }$ | \n$=0.75\\,\\mathrm{A}$．\n答：（1）开关S断开时，电压表的示数为$4\\,\\mathrm{V}$，电源的电压为$6\\,\\mathrm{V}$．\n（2）开关S闭合时，电流表和电压表的示数各是$0.75\\,\\mathrm{A}$、$6\\,\\mathrm{V}$．\n点评：本题考查了串联电路的特点和欧姆定律的计算，关键是开关闭合前后电路连接方式的判断和电表所测电路元件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201202/50/89a09a8d.png",
+      "local": "images/86/86565fb5defa9aeab9d7d60004e4c8e55f98998b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b0e7e0d04a956c6ab1d34e839d1da03c",
+  "textHash": "ca17039d2995b34ba430",
+  "crawledAt": "2026-12-11T14:02:33.022Z"
+}

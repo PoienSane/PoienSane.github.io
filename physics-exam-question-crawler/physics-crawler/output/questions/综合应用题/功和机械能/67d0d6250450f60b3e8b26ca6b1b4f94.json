@@ -1,0 +1,53 @@
+{
+  "id": "67d0d6250450f60b3e8b26ca6b1b4f94",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年广西河池市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "河池飞机场位于河池市西北方向的见塘山，距离河池市中心37公里．2008年12月开工至今年4月，土石方工程已基本完工．在建设机场的过程中，挖掘机发挥了重要的作用．在工程施工中使用的某型号挖掘机如图甲所示，它的有关数据如表所示．挖掘机在运送砂土过程中，装有$1.8\\times 10^{4}\\,\\mathrm{N}$砂土的铲斗用$4\\,\\mathrm{s}$以$2.4\\,\\mathrm{m/s}$的平均速度从图乙中最低点A移到最高点B，接着再用$2\\,\\mathrm{s}$沿水平方向移动$4\\,\\mathrm{m}$将砂土卸到汽车上．求：（$g=10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>项 目</td><td>数值</td></tr><tr><td>整机质量（kg）</td><td>9000</td></tr><tr><td>发动机最大功率（kW）</td><td>150</td></tr><tr><td>标准斗容（$m^{3}$）</td><td>1.2</td></tr><tr><td>两履带与地面接触的总面积（$m^{2}$）</td><td>4.5</td></tr></tbody></table>（1）铲斗从A点移到B点经过的路程．<br>（2）挖掘机静止且不工作时（如图甲所示）对水平地面的压强．<br>（3）如果挖掘机在上述运送砂土过程中的平均功率为$60\\,\\mathrm{kW}$，此过程挖掘机的机械效率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知速度和时间，根据公式$S=Vt$可求铲斗从A点移到B点经过的路程．<br>（2）在水平面上，压力等于物体自身的重力，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/0.png\">可求对地面的压强．<br>（3）先根据公式$W=Gh$计算有用功，再利用公式$W=Pt$计算总功，机械效率等于有用功与总功的比值．<br><em>解答：</em>解：（1）铲斗从A点移到B点经过的路程$S=Vt=2.4\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=9.6\\,\\mathrm{m}$．<br>答：铲斗从A点移到B点经过的路程为$9.6\\,\\mathrm{m}$．<br>（2）对水平地面的压力$F=G=mg=9000\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=9\\times 10^{4}\\,\\mathrm{N}$，<br>对地面的压强P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/2.png\">$=2\\times 10^{4}\\,\\mathrm{Pa}$．<br>答：对水平地面的压强为$2\\times 10^{4}\\,\\mathrm{Pa}$．<br>（3）送料过程中做的有用功<br>$W_{\\text{有用}}=Gh_{\\text{总}}=1.8\\times 10^{4}\\,\\mathrm{N}\\times 8\\,\\mathrm{m}=1.44\\times 10^{5}\\,\\mathrm{J}$，<br>送料过程中挖掘机做的总功<br>$W_{\\text{总}}=P_{\\text{送}}\\,\\mathrm{t}_{\\text{总}}=6\\times 10^{4}\\,\\mathrm{W}\\times 4\\,\\mathrm{s}=2.4\\times 10^{5}\\,\\mathrm{J}$，<br>送料过程的机械效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/4.png\">$\\times 100\\%=60\\%$．<br>答：此过程挖掘机的机械效率为60%．<br><em>点评：</em>本题考查路程、压强、有用功、总功和机械效率的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，最容易出错的是在水平方向移动距离挖掘机对砂土不做功．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "河池飞机场位于河池市西北方向的见塘山，距离河池市中心37公里．2008年12月开工至今年4月，土石方工程已基本完工．在建设机场的过程中，挖掘机发挥了重要的作用．在工程施工中使用的某型号挖掘机如图甲所示，它的有关数据如表所示．挖掘机在运送砂土过程中，装有$1.8\\times 10^{4}\\,\\mathrm{N}$砂土的铲斗用$4\\,\\mathrm{s}$以$2.4\\,\\mathrm{m/s}$的平均速度从图乙中最低点A移到最高点B，接着再用$2\\,\\mathrm{s}$沿水平方向移动$4\\,\\mathrm{m}$将砂土卸到汽车上．求：（$g=10\\,\\mathrm{N/kg}$）\n项 目 | 数值 | \n整机质量（kg） | 9000 | \n发动机最大功率（kW） | 150 | \n标准斗容（$m^{3}$） | 1.2 | \n两履带与地面接触的总面积（$m^{2}$） | 4.5 | \n（1）铲斗从A点移到B点经过的路程．\n（2）挖掘机静止且不工作时（如图甲所示）对水平地面的压强．\n（3）如果挖掘机在上述运送砂土过程中的平均功率为$60\\,\\mathrm{kW}$，此过程挖掘机的机械效率．\n[图]",
+  "answerText": "分析：（1）已知速度和时间，根据公式$S=Vt$可求铲斗从A点移到B点经过的路程．\n（2）在水平面上，压力等于物体自身的重力，根据公式P=[图]可求对地面的压强．\n（3）先根据公式$W=Gh$计算有用功，再利用公式$W=Pt$计算总功，机械效率等于有用功与总功的比值．\n解答：解：（1）铲斗从A点移到B点经过的路程$S=Vt=2.4\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=9.6\\,\\mathrm{m}$．\n答：铲斗从A点移到B点经过的路程为$9.6\\,\\mathrm{m}$．\n（2）对水平地面的压力$F=G=mg=9000\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=9\\times 10^{4}\\,\\mathrm{N}$，\n对地面的压强P=[图]$=$[图]$=2\\times 10^{4}\\,\\mathrm{Pa}$．\n答：对水平地面的压强为$2\\times 10^{4}\\,\\mathrm{Pa}$．\n（3）送料过程中做的有用功\n$W_{\\text{有用}}=Gh_{\\text{总}}=1.8\\times 10^{4}\\,\\mathrm{N}\\times 8\\,\\mathrm{m}=1.44\\times 10^{5}\\,\\mathrm{J}$，\n送料过程中挖掘机做的总功\n$W_{\\text{总}}=P_{\\text{送}}\\,\\mathrm{t}_{\\text{总}}=6\\times 10^{4}\\,\\mathrm{W}\\times 4\\,\\mathrm{s}=2.4\\times 10^{5}\\,\\mathrm{J}$，\n送料过程的机械效率$\\eta =$[图]$=$[图]$\\times 100\\%=60\\%$．\n答：此过程挖掘机的机械效率为60%．\n点评：本题考查路程、压强、有用功、总功和机械效率的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，最容易出错的是在水平方向移动距离挖掘机对砂土不做功．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_ST/images0.png",
+      "local": "images/59/590396759de4024fac0cfb9766a0d7bcd86e232c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/0.png",
+      "local": "images/37/377ae7b6115b05947838620c04c04886f2ef8802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/1.png",
+      "local": "images/28/28f2b3b713eb5a823a5de50ba72a54cb2f128aef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/2.png",
+      "local": "images/f7/f72ccc3e125507d5aa8775f932bb55f0006a163d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/3.png",
+      "local": "images/a8/a86f28ba98b052bea18977f815b2d427177f3130.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311081632987370/SYS201310231108163298737028_DA/4.png",
+      "local": "images/01/0101a1791cb106e0ceb5b1cb28552a46774b0948.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_67d0d6250450f60b3e8b26ca6b1b4f94",
+  "textHash": "d987f552a4cb2600235a",
+  "crawledAt": "2026-12-11T14:09:38.891Z"
+}

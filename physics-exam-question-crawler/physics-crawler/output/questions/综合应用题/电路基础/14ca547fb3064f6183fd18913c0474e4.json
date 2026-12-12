@@ -1,0 +1,33 @@
+{
+  "id": "14ca547fb3064f6183fd18913c0474e4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201208/52/b4d8360f.png\">如图所示，电源电压为$6\\,\\mathrm{V}$，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值分别为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$．<br>（1）当S断开时，电压表的示数为$66\\,\\mathrm{V}$；<br>（2）当S闭合时，电压表的示数是$22\\,\\mathrm{V}$；$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端电压之比是1：21：2；通过$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电流之比是1：11：1．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，开关S断开时，电路断路，电压表测电源电压；<br>（2）由电路图可知，开关S闭合时，两电阻串联，电压表测电阻$\\mathrm{R_{1}}$的电压，根据串联电路特点及欧姆电路分析解题．</p><p><em>解答：</em>解：（1）开关S断开时，电压表测电源电压，示数是$6\\,\\mathrm{V}$；<br>故答案为：6．<br>（2）开关S闭合时，两电阻串联，电压表测电阻$\\mathrm{R_{1}}$两端电压，<br>电压表示数$U_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1+R2</td></tr></tbody></table>$R1=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，<br>$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端电压之比<table><tbody><tr><td>U1</td></tr><tr><td>U2</td></tr></tbody></table>$=$<table><tbody><tr><td>IR1</td></tr><tr><td>IR2</td></tr></tbody></table>$=$<table><tbody><tr><td>R1</td></tr><tr><td>R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>，<br>通过$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电流相等，之比是1：1；<br>故答案为：2；1：2；1：1．</p><p><em>点评：</em>分析清楚电路结构、熟练应用串联电路特点、欧姆定律是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压为$6\\,\\mathrm{V}$，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值分别为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$．\n（1）当S断开时，电压表的示数为$66\\,\\mathrm{V}$；\n（2）当S闭合时，电压表的示数是$22\\,\\mathrm{V}$；$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端电压之比是1：21：2；通过$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电流之比是1：11：1．",
+  "answerText": "分析：（1）由电路图可知，开关S断开时，电路断路，电压表测电源电压；\n（2）由电路图可知，开关S闭合时，两电阻串联，电压表测电阻$\\mathrm{R_{1}}$的电压，根据串联电路特点及欧姆电路分析解题．\n解答：解：（1）开关S断开时，电压表测电源电压，示数是$6\\,\\mathrm{V}$；\n故答案为：6．\n（2）开关S闭合时，两电阻串联，电压表测电阻$\\mathrm{R_{1}}$两端电压，\n电压表示数$U_{1}=$U | \nR1+R2 | \n$R1=$$6\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$ | \n$\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，\n$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端电压之比U1 | \nU2 | \n$=$IR1 | \nIR2 | \n$=$R1 | \nR2 | \n$=$$5\\,\\mathrm{\\Omega }$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=$1 | \n2 | \n，\n通过$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电流相等，之比是1：1；\n故答案为：2；1：2；1：1．\n点评：分析清楚电路结构、熟练应用串联电路特点、欧姆定律是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201208/52/b4d8360f.png",
+      "local": "images/17/176110909b185b2f97751ab8dc2dec3b5e61b63b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_14ca547fb3064f6183fd18913c0474e4",
+  "textHash": "899c18f8d2ebac56b046",
+  "crawledAt": "2026-12-12T10:05:35.847Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "c3a1d62766b8985b049d4287b02d438f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/45/23abcb03.png\">在如图所示的电路图中，当电键K闭合时（ ）</p><p>A．整个电路发生短路B．电流表示数变小C．电压表示数不变化D．电流表示数变大</p>",
+  "options": [],
+  "answer": "<em>分析：</em>当电键断开时，两电阻串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；<br>当电键闭合时，电路为$\\mathrm{R_{2}}$的简单电路，电压表测电源的电压，电流表测电路中的电流；<br>根据电阻的串联和欧姆定律求出电路中的电流判断电流表示数的变化，再根据欧姆定律判断电压表的示数变大．</p><p><em>解答：</em>解：当电键断开时，等效电路图如图1所示；<br>当电键闭合时，等效电路图如图2所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201207/21/5a4eeed1.png\"><br>由图1和图2可知，电键闭合时，电路中的电阻变小，<br>根据I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可知，电路中的电流变大，即电流表的示数变大；<br>根据$U=IR$可知，$\\mathrm{R_{2}}$阻值不变时，两端的电压变大，即电压表的示数变大．<br>故选D．</p><p><em>点评：</em>本题考查了欧姆定律的简单应用，关键是电键闭合前后电路变化的分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路图中，当电键K闭合时（ ）\nA．整个电路发生短路B．电流表示数变小C．电压表示数不变化D．电流表示数变大",
+  "answerText": "分析：当电键断开时，两电阻串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；\n当电键闭合时，电路为$\\mathrm{R_{2}}$的简单电路，电压表测电源的电压，电流表测电路中的电流；\n根据电阻的串联和欧姆定律求出电路中的电流判断电流表示数的变化，再根据欧姆定律判断电压表的示数变大．\n解答：解：当电键断开时，等效电路图如图1所示；\n当电键闭合时，等效电路图如图2所示．\n[图]\n由图1和图2可知，电键闭合时，电路中的电阻变小，\n根据I=U | \nR | \n可知，电路中的电流变大，即电流表的示数变大；\n根据$U=IR$可知，$\\mathrm{R_{2}}$阻值不变时，两端的电压变大，即电压表的示数变大．\n故选D．\n点评：本题考查了欧姆定律的简单应用，关键是电键闭合前后电路变化的分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/45/23abcb03.png",
+      "local": "images/94/9433e178f3d755e147e53b78b5b7c3c13ca59652.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201207/21/5a4eeed1.png",
+      "local": "images/84/84e330a9fb8d37f7b679af7d924633837e599a2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c3a1d62766b8985b049d4287b02d438f",
+  "textHash": "2b18883710ba17338c93",
+  "crawledAt": "2026-12-12T09:46:42.173Z"
+}

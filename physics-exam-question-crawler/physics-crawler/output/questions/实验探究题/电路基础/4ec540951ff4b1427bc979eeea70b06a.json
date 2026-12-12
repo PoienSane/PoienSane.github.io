@@ -1,0 +1,33 @@
+{
+  "id": "4ec540951ff4b1427bc979eeea70b06a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/202/10180f17.png\">利用如图所示的电路可以测量电阻$R_{x}$和电源电压，R为电阻箱，电源电压保持不变．当R的阻值为$30\\,\\mathrm{\\Omega }$时，电流表的示数为$0.1\\,\\mathrm{A}$；当R的阻值为$10\\,\\mathrm{\\Omega }$时，电流表的示数为$0.2\\,\\mathrm{A}$．<br>（1）电阻$R_{X}$的阻值为多少？电源电压为多少？<br>（2）这个电路的最大电流是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）由图知两电阻串联，由串联电路特点和欧姆定律分析表示出两种情况下的电源电压，从而计算出电阻$R_{X}$的阻值为和电源电压；<br>（2）由欧姆定律可知，当电路中电阻最小时电流最大，由此计算最大电流．</p><p><b>解答</b> 解：<br>（1）由图知$R_{x}$与R串联，设电源电压为U，由串联电路特点和欧姆定律知，<br>当R的阻值为$30\\,\\mathrm{\\Omega }$时：<br>$U=0.1\\,\\mathrm{A}\\times$（$30+R_{x}$），<br>当R的阻值为$10\\,\\mathrm{\\Omega }$时：<br>$U=0.2\\,\\mathrm{A}\\times$（$10+R_{x}$），<br>解得：$R_{x}=10\\,\\mathrm{\\Omega }$，$U=4\\,\\mathrm{V}$；<br>（2）当电阻箱的示数为$0\\,\\mathrm{\\Omega }$时，电路中电阻最小，电路的电流最大，<br>最大电流为：<br>I=$\\frac{U}{{R}_{x}}=\\frac{4V}{10Ω}=0.4\\,\\mathrm{A}$．<br>答：（1）电阻$R_{X}$的阻值为$10\\,\\mathrm{\\Omega }$，电源电压为$4\\,\\mathrm{V}$；（2）这个电路的最大电流是$0.4\\,\\mathrm{A}$．</p><p><b>点评</b> 本题考查串联电路特点和欧姆定律的应用，能根据电源电压不变列式求解是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]利用如图所示的电路可以测量电阻$R_{x}$和电源电压，R为电阻箱，电源电压保持不变．当R的阻值为$30\\,\\mathrm{\\Omega }$时，电流表的示数为$0.1\\,\\mathrm{A}$；当R的阻值为$10\\,\\mathrm{\\Omega }$时，电流表的示数为$0.2\\,\\mathrm{A}$．\n（1）电阻$R_{X}$的阻值为多少？电源电压为多少？\n（2）这个电路的最大电流是多少？",
+  "answerText": "分析 （1）由图知两电阻串联，由串联电路特点和欧姆定律分析表示出两种情况下的电源电压，从而计算出电阻$R_{X}$的阻值为和电源电压；\n（2）由欧姆定律可知，当电路中电阻最小时电流最大，由此计算最大电流．\n解答 解：\n（1）由图知$R_{x}$与R串联，设电源电压为U，由串联电路特点和欧姆定律知，\n当R的阻值为$30\\,\\mathrm{\\Omega }$时：\n$U=0.1\\,\\mathrm{A}\\times$（$30+R_{x}$），\n当R的阻值为$10\\,\\mathrm{\\Omega }$时：\n$U=0.2\\,\\mathrm{A}\\times$（$10+R_{x}$），\n解得：$R_{x}=10\\,\\mathrm{\\Omega }$，$U=4\\,\\mathrm{V}$；\n（2）当电阻箱的示数为$0\\,\\mathrm{\\Omega }$时，电路中电阻最小，电路的电流最大，\n最大电流为：\nI=$\\frac{U}{{R}_{x}}=\\frac{4V}{10Ω}=0.4\\,\\mathrm{A}$．\n答：（1）电阻$R_{X}$的阻值为$10\\,\\mathrm{\\Omega }$，电源电压为$4\\,\\mathrm{V}$；（2）这个电路的最大电流是$0.4\\,\\mathrm{A}$．\n点评 本题考查串联电路特点和欧姆定律的应用，能根据电源电压不变列式求解是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/202/10180f17.png",
+      "local": "images/fb/fbdd19ab62706a86bfdc10749de44898574cb2bb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4ec540951ff4b1427bc979eeea70b06a",
+  "textHash": "cb76cbfa628fcfd3df5a",
+  "crawledAt": "2026-12-12T09:42:12.732Z"
+}

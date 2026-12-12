@@ -1,0 +1,33 @@
+{
+  "id": "43aa26cfaba7e2d1b9549dd96c40fea4",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/199/e1970fab.png\">如图所示为某同学实验时所用电路、电路中电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$50\\,\\mathrm{\\Omega }$，定值电阻$\\mathrm{R_{1}}$为$10\\,\\mathrm{\\Omega }$．电源电压为$6\\,\\mathrm{V}$且保持不变，实验操作正确并保持电路各器材安全，则在闭合开关后移动滑片P的过程中（ ）<table><tbody><tr><td></td><td>A．</td><td>电流表的最小示数是$0.2\\,\\mathrm{A}$</td></tr><tr><td></td><td>B．</td><td>滑动变阻器允许接入的最大阻值是$10\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>C．</td><td>电路消耗的最小功率是$1.5\\,\\mathrm{W}$</td></tr><tr><td></td><td>D．</td><td>电阻$\\mathrm{R_{1}}$消耗的最大功率是$3.8\\,\\mathrm{W}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流．<br>当电流表的示数最大时，滑动变阻器接入电路中的电阻最小，利用$P=I^{2}R$求出电阻$\\mathrm{R_{1}}$消耗的最大功率；<br>当电压表的示数最大时变阻器接入电路中的电阻最大，根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据串联电路的电流特点和欧姆定律得出等式即可求出电流表的最小示数和变阻器接入电路中的最大阻值，利用$P=UI$求出电路消耗的最小功率．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流．<br>由于电流表量程为0～$0.6\\,\\mathrm{A}$，所以电路中的最大电流为$I_{max}=0.6\\,\\mathrm{A}$，<br>则电阻$\\mathrm{R_{1}}$消耗的最大功率$P_{1max}=I_{max}^{2}R_{1}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{W}$，故D错误；<br>当电压表的示数$U_{\\text{2大}}=3\\,\\mathrm{V}$时，滑动变阻器接入电路中的电阻最大，电路中的电流最小，<br>因串联电路中总电压等于各分电压之和，<br>所以，$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=U-U_{2max}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>因串联电路中各处的电流相等，<br>所以，电路中的最小电流：<br>$I_{min}=\\frac{{U}_{1}}{{R}_{1}}=\\frac{3V}{10Ω}=0.3\\,\\mathrm{A}$，故A错误；<br>由I=$\\frac{U}{R}$得：$R_{2max}=\\frac{{U}_{2max}}{{I}_{min}}=\\frac{3V}{0.3A}=10\\,\\mathrm{\\Omega }$，故B正确；<br>电路中的最小功率为$P_{max}=UI_{min}=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$，故C错误．<br>故选B．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律的应用，关键是会根据电流表的最大示数确定变阻器接入电路中的最小阻值、根据电压表的最大示数确定变阻器接入电路中的最大阻值．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．[图]如图所示为某同学实验时所用电路、电路中电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为$50\\,\\mathrm{\\Omega }$，定值电阻$\\mathrm{R_{1}}$为$10\\,\\mathrm{\\Omega }$．电源电压为$6\\,\\mathrm{V}$且保持不变，实验操作正确并保持电路各器材安全，则在闭合开关后移动滑片P的过程中（ ） | A． | 电流表的最小示数是$0.2\\,\\mathrm{A}$ | \n | B． | 滑动变阻器允许接入的最大阻值是$10\\,\\mathrm{\\Omega }$ | \n | C． | 电路消耗的最小功率是$1.5\\,\\mathrm{W}$ | \n | D． | 电阻$\\mathrm{R_{1}}$消耗的最大功率是$3.8\\,\\mathrm{W}$ |",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流．\n当电流表的示数最大时，滑动变阻器接入电路中的电阻最小，利用$P=I^{2}R$求出电阻$\\mathrm{R_{1}}$消耗的最大功率；\n当电压表的示数最大时变阻器接入电路中的电阻最大，根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据串联电路的电流特点和欧姆定律得出等式即可求出电流表的最小示数和变阻器接入电路中的最大阻值，利用$P=UI$求出电路消耗的最小功率．\n解答 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流．\n由于电流表量程为0～$0.6\\,\\mathrm{A}$，所以电路中的最大电流为$I_{max}=0.6\\,\\mathrm{A}$，\n则电阻$\\mathrm{R_{1}}$消耗的最大功率$P_{1max}=I_{max}^{2}R_{1}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{W}$，故D错误；\n当电压表的示数$U_{\\text{2大}}=3\\,\\mathrm{V}$时，滑动变阻器接入电路中的电阻最大，电路中的电流最小，\n因串联电路中总电压等于各分电压之和，\n所以，$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=U-U_{2max}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n因串联电路中各处的电流相等，\n所以，电路中的最小电流：\n$I_{min}=\\frac{{U}_{1}}{{R}_{1}}=\\frac{3V}{10Ω}=0.3\\,\\mathrm{A}$，故A错误；\n由I=$\\frac{U}{R}$得：$R_{2max}=\\frac{{U}_{2max}}{{I}_{min}}=\\frac{3V}{0.3A}=10\\,\\mathrm{\\Omega }$，故B正确；\n电路中的最小功率为$P_{max}=UI_{min}=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$，故C错误．\n故选B．\n点评 本题考查了串联电路的特点和欧姆定律的应用，关键是会根据电流表的最大示数确定变阻器接入电路中的最小阻值、根据电压表的最大示数确定变阻器接入电路中的最大阻值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/199/e1970fab.png",
+      "local": "images/b7/b74d268c9fe398af71a7e0169bec0fee371d4345.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_43aa26cfaba7e2d1b9549dd96c40fea4",
+  "textHash": "cbb34c2fa0f20338edff",
+  "crawledAt": "2026-12-12T10:04:24.579Z"
+}

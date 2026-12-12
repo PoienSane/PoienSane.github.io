@@ -1,0 +1,41 @@
+{
+  "id": "ec40b30035875fa98f4ed1b9cde92f7a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b285b22c2.png\">如图所示电路中，$R_{1}=10\\,\\mathrm{\\Omega }$．当开关S闭合时，电流表示数为$0.2\\,\\mathrm{A}$，电压表为$4\\,\\mathrm{V}$．<br>求：<br>（1）$\\mathrm{R_{2}}$的阻值有多大？<br>（2）$\\mathrm{R_{1}}$两端的电压是多少？<br>（3）电源电压是多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：由电路图可知，两电阻串联，且$U_{2}=4\\,\\mathrm{V}$，$I=0.2\\,\\mathrm{A}$．<br>（1）$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176662.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58374.png\">$=20\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=IR_{1}=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；<br>（3）电源的电压：<br>$U=U_{1}+U_{2}=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$．<br>答：（1）$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{R_{1}}$两端的电压为$2\\,\\mathrm{V}$；<br>（3）电源电压为$6\\,\\mathrm{V}$．<br>分析：由电路图可知，两电阻串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流．<br>（1）根据串联电路各处的电流相等和欧姆定律求出$\\mathrm{R_{2}}$的阻值；<br>（2）根据欧姆定律求出$\\mathrm{R_{1}}$两端的电压；<br>（3）根据串联电路的电压特点求出电源的电压．<br>点评：本题考查了串联电路的特点和欧姆定律的应用，是一道较为简单的计算题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，$R_{1}=10\\,\\mathrm{\\Omega }$．当开关S闭合时，电流表示数为$0.2\\,\\mathrm{A}$，电压表为$4\\,\\mathrm{V}$．\n求：\n（1）$\\mathrm{R_{2}}$的阻值有多大？\n（2）$\\mathrm{R_{1}}$两端的电压是多少？\n（3）电源电压是多少？",
+  "answerText": "解：由电路图可知，两电阻串联，且$U_{2}=4\\,\\mathrm{V}$，$I=0.2\\,\\mathrm{A}$．\n（1）$\\mathrm{R_{2}}$的阻值：\n$R_{2}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=IR_{1}=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；\n（3）电源的电压：\n$U=U_{1}+U_{2}=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$．\n答：（1）$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{R_{1}}$两端的电压为$2\\,\\mathrm{V}$；\n（3）电源电压为$6\\,\\mathrm{V}$．\n分析：由电路图可知，两电阻串联，电压表测$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流．\n（1）根据串联电路各处的电流相等和欧姆定律求出$\\mathrm{R_{2}}$的阻值；\n（2）根据欧姆定律求出$\\mathrm{R_{1}}$两端的电压；\n（3）根据串联电路的电压特点求出电源的电压．\n点评：本题考查了串联电路的特点和欧姆定律的应用，是一道较为简单的计算题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b285b22c2.png",
+      "local": "images/e9/e9fa6f94ada1ad72b470d1fd7f80058351759ef1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176662.png",
+      "local": "images/f7/f7ff65f0da6ce72765c75936538512717644efa8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58374.png",
+      "local": "images/af/af8e6b1eaae4e0ce81bbc67c6810556b64a13d2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ec40b30035875fa98f4ed1b9cde92f7a",
+  "textHash": "0555ee7a1470cc6170b2",
+  "crawledAt": "2026-12-12T09:23:49.126Z"
+}

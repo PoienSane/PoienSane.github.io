@@ -1,0 +1,33 @@
+{
+  "id": "607b33031e285aeb8f3021828cd86432",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/72/d560fe3b.png\">（2008?白下区二模）如图所示的电路，闭合开关S后，将滑动变阻器滑片移到最左端时，电流表的示数为$0.6\\,\\mathrm{A}$，电压表的示数为$6\\,\\mathrm{V}$；当滑动变阻器的滑片移到最右端时，电流表的示数为$0.1\\,\\mathrm{A}$，电压表的示数为$1\\,\\mathrm{V}$．电源电压保持不变，下列分析判断中，错误的是（ ）</p><table><tbody><tr><td>A．R的阻值为$10\\,\\mathrm{\\Omega }$</td></tr><tr><td>B．当电压表示数为$3\\,\\mathrm{V}$时，滑动变阻器消耗的功率为$1\\,\\mathrm{W}$</td></tr><tr><td>C．该电路消耗的最大功率为$3.6\\,\\mathrm{W}$</td></tr><tr><td>D．当滑动变阻器的滑片从最左端向右移动<table><tbody><tr><td>2</td></tr><tr><td>5</td></tr></tbody></table>时，电压表的示数为$2\\,\\mathrm{V}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>当滑片滑到左端时，电路为R的简单电路，此电压表测电源的电压，根据欧姆定律求出电阻R的阻值，根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>可知此时电路的电功率最大，根据$P=UI$求出最大值；<br>当电压表示数为$3\\,\\mathrm{V}$时，根据串联电路的电压特点求出R两端的电压，根据欧姆定律求出串联电路中的电流，再根据$P=UI$求出滑动变阻器消耗的功率；<br>当滑动变阻器的滑片移到最右端时，电阻R和滑动变阻器串联，电流表测串联电路的电流，根据欧姆定律求出电路的总电阻，再根据串联电路的电阻关系求出滑动变阻器的最大阻值，进一步求出当滑动变阻器的滑片从最左端向右移动<table><tbody><tr><td>2</td></tr><tr><td>5</td></tr></tbody></table>时接入电路的阻值，根据串联电路的电阻特点和欧姆定律求出电路中电流以及电压表的示数．</p><p><em>解答：</em>解：当滑片滑到左端时，电路为R的简单电路，<br>所以电源的电压为$U=6\\,\\mathrm{V}$，<br>R的阻值为R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>此时电路消耗的电功率最大为$P_{\\text{最大}}=UI=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=3.6\\,\\mathrm{W}$；<br>当电压表示数为$3\\,\\mathrm{V}$时，电阻R两端的电压为$U_{R}=U-U_{\\text{滑动}}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>此时串联电路的电流为$I_{1}=$<table><tbody><tr><td>UR</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$，<br>滑动变阻器消耗的功率为$P_{\\text{滑动}}=U_{\\text{滑动}}I_{1}=3\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.9\\,\\mathrm{W}$；<br>当滑动变阻器的滑片移到最右端时，$I_{2}=0.1\\,\\mathrm{A}$，<br>电路的总电阻为$R_{\\text{总}}=$<table><tbody><tr><td>U</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.1\\,\\mathrm{A}$</td></tr></tbody></table>$=60\\,\\mathrm{\\Omega }$，<br>滑动变阻器的最大阻值为$R_{\\text{最大}}=60\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=50\\,\\mathrm{\\Omega }$；<br>当滑动变阻器的滑片从最左端向右移动<table><tbody><tr><td>2</td></tr><tr><td>5</td></tr></tbody></table>时，$R_{\\text{滑动}}$′$=$<table><tbody><tr><td>2</td></tr><tr><td>5</td></tr></tbody></table>$\\times 50\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，<br>此时电路中的电流为$I_{3}=$<table><tbody><tr><td>U</td></tr><tr><td>R+R滑动′</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>所以此时电压表的示数为$U_{R}$′$=I_{3}R=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$．<br>故选B．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是滑动变阻器处于不同位置时电路的动态分析和公式、串联电路规律的灵活应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?白下区二模）如图所示的电路，闭合开关S后，将滑动变阻器滑片移到最左端时，电流表的示数为$0.6\\,\\mathrm{A}$，电压表的示数为$6\\,\\mathrm{V}$；当滑动变阻器的滑片移到最右端时，电流表的示数为$0.1\\,\\mathrm{A}$，电压表的示数为$1\\,\\mathrm{V}$．电源电压保持不变，下列分析判断中，错误的是（ ）\nA．R的阻值为$10\\,\\mathrm{\\Omega }$ | \nB．当电压表示数为$3\\,\\mathrm{V}$时，滑动变阻器消耗的功率为$1\\,\\mathrm{W}$ | \nC．该电路消耗的最大功率为$3.6\\,\\mathrm{W}$ | \nD．当滑动变阻器的滑片从最左端向右移动2 | \n5 | \n时，电压表的示数为$2\\,\\mathrm{V}$ |",
+  "answerText": "分析：当滑片滑到左端时，电路为R的简单电路，此电压表测电源的电压，根据欧姆定律求出电阻R的阻值，根据P=U2 | \nR | \n可知此时电路的电功率最大，根据$P=UI$求出最大值；\n当电压表示数为$3\\,\\mathrm{V}$时，根据串联电路的电压特点求出R两端的电压，根据欧姆定律求出串联电路中的电流，再根据$P=UI$求出滑动变阻器消耗的功率；\n当滑动变阻器的滑片移到最右端时，电阻R和滑动变阻器串联，电流表测串联电路的电流，根据欧姆定律求出电路的总电阻，再根据串联电路的电阻关系求出滑动变阻器的最大阻值，进一步求出当滑动变阻器的滑片从最左端向右移动2 | \n5 | \n时接入电路的阻值，根据串联电路的电阻特点和欧姆定律求出电路中电流以及电压表的示数．\n解答：解：当滑片滑到左端时，电路为R的简单电路，\n所以电源的电压为$U=6\\,\\mathrm{V}$，\nR的阻值为R=U | \nI | \n$=$$6\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n此时电路消耗的电功率最大为$P_{\\text{最大}}=UI=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=3.6\\,\\mathrm{W}$；\n当电压表示数为$3\\,\\mathrm{V}$时，电阻R两端的电压为$U_{R}=U-U_{\\text{滑动}}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n此时串联电路的电流为$I_{1}=$UR | \nR | \n$=$$3\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$，\n滑动变阻器消耗的功率为$P_{\\text{滑动}}=U_{\\text{滑动}}I_{1}=3\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.9\\,\\mathrm{W}$；\n当滑动变阻器的滑片移到最右端时，$I_{2}=0.1\\,\\mathrm{A}$，\n电路的总电阻为$R_{\\text{总}}=$U | \nI2 | \n$=$$6\\,\\mathrm{V}$ | \n$0.1\\,\\mathrm{A}$ | \n$=60\\,\\mathrm{\\Omega }$，\n滑动变阻器的最大阻值为$R_{\\text{最大}}=60\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=50\\,\\mathrm{\\Omega }$；\n当滑动变阻器的滑片从最左端向右移动2 | \n5 | \n时，$R_{\\text{滑动}}$′$=$2 | \n5 | \n$\\times 50\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，\n此时电路中的电流为$I_{3}=$U | \nR+R滑动′ | \n$=$$6\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，\n所以此时电压表的示数为$U_{R}$′$=I_{3}R=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$．\n故选B．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是滑动变阻器处于不同位置时电路的动态分析和公式、串联电路规律的灵活应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/72/d560fe3b.png",
+      "local": "images/51/51154e46e573e118332f55a954f4079dae460b07.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_607b33031e285aeb8f3021828cd86432",
+  "textHash": "efce1c04c48431ea96f8",
+  "crawledAt": "2026-12-12T09:16:40.986Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "1a6e9934c3143bfd267b25e99c57e455",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示是车载和家用两种加热模式的电热杯。它可以用车载$12\\,\\mathrm{V}$电源加热，或接在家庭电路进行加热。它的主要参数如下表，在标准大气压下，用车载模式将500ml初温为$20^\\circ\\mathrm{C}$的水烧开需要$35\\,\\mathrm{min}$。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_ST/SYS201909250806481520725250_ST.001.png\" width=\"110\" height=\"142\"></p><table><tbody><tr><td><p>车载额定电压</p></td><td><p>$12\\,\\mathrm{V}$</p></td></tr><tr><td><p> 家用额定电压</p></td><td><p>$220\\,\\mathrm{W}$</p></td></tr><tr><td><p> 车载额定功率</p></td><td><p>$120\\,\\mathrm{W}$</p></td></tr><tr><td><p> 家用额定功率</p></td><td><p>$220\\,\\mathrm{W}$</p></td></tr><tr><td><p> 自身质量</p></td><td><p>$1.6\\,\\mathrm{kg}$</p></td></tr></tbody></table><p>（1）在这个过程中，所吸收的热量是多少？</p><p>（2）在这个过程中，电热杯的加热效率是多少？（结果保留1位小数）</p><p>（3）如果在家庭电路中使用，烧开这些水，需要多长时间？（不计热量损失）</p>",
+  "options": [],
+  "answer": "（1）$1.68\\times 105\\,\\mathrm{J}$；（2）66.7%；（3）$764\\,\\mathrm{s}$。",
+  "analysis": "【解析】</p><p>（1）由$\\rho =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.001.png\" width=\"12\" height=\"33\" class=\"math-img\">可得，电热杯水的质量：</p><p>$m=\\rho V=1\\times 103\\,\\mathrm{kg/m}3\\times 500\\times 10-6\\,\\mathrm{m}3=500\\,\\mathrm{g}=0.5\\,\\mathrm{kg}$；</p><p>水所吸收的热量：</p><p>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=1.68\\times 105\\,\\mathrm{J}$；</p><p>（2）车载模式烧水消耗的电能：</p><p>$W1=P1\\,\\mathrm{t}=120\\,\\mathrm{W}\\times 35\\times 60\\,\\mathrm{s}=2.52\\times 105\\,\\mathrm{J}$；</p><p>在这个过程中，电热杯的加热效率：</p><p>$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.002.png\" width=\"20\" height=\"38\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.003.png\" width=\"66\" height=\"39\" class=\"math-img\">$\\times 100\\%=66.7\\%$；</p><p>（3）在家庭电路中，不计热量损失，$W2=Q$吸，根据$W2=P2\\,\\mathrm{t}$′可得，</p><p>P2t′$=Q$吸，</p><p>在家庭电路中使用，烧开这些水，需要的时间：</p><p>t′$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.004.png\" width=\"20\" height=\"38\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.005.png\" width=\"66\" height=\"36\" class=\"math-img\">$=764\\,\\mathrm{s}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示是车载和家用两种加热模式的电热杯。它可以用车载$12\\,\\mathrm{V}$电源加热，或接在家庭电路进行加热。它的主要参数如下表，在标准大气压下，用车载模式将500ml初温为$20^\\circ\\mathrm{C}$的水烧开需要$35\\,\\mathrm{min}$。求：\n[图]\n车载额定电压\n | $12\\,\\mathrm{V}$\n | \n 家用额定电压\n | $220\\,\\mathrm{W}$\n | \n 车载额定功率\n | $120\\,\\mathrm{W}$\n | \n 家用额定功率\n | $220\\,\\mathrm{W}$\n | \n 自身质量\n | $1.6\\,\\mathrm{kg}$\n | \n（1）在这个过程中，所吸收的热量是多少？\n（2）在这个过程中，电热杯的加热效率是多少？（结果保留1位小数）\n（3）如果在家庭电路中使用，烧开这些水，需要多长时间？（不计热量损失）",
+  "answerText": "（1）$1.68\\times 105\\,\\mathrm{J}$；（2）66.7%；（3）$764\\,\\mathrm{s}$。 【解析】\n（1）由$\\rho =$[图]可得，电热杯水的质量：\n$m=\\rho V=1\\times 103\\,\\mathrm{kg/m}3\\times 500\\times 10-6\\,\\mathrm{m}3=500\\,\\mathrm{g}=0.5\\,\\mathrm{kg}$；\n水所吸收的热量：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=1.68\\times 105\\,\\mathrm{J}$；\n（2）车载模式烧水消耗的电能：\n$W1=P1\\,\\mathrm{t}=120\\,\\mathrm{W}\\times 35\\times 60\\,\\mathrm{s}=2.52\\times 105\\,\\mathrm{J}$；\n在这个过程中，电热杯的加热效率：\n$\\eta =$[图]$=$[图]$\\times 100\\%=66.7\\%$；\n（3）在家庭电路中，不计热量损失，$W2=Q$吸，根据$W2=P2\\,\\mathrm{t}$′可得，\nP2t′$=Q$吸，\n在家庭电路中使用，烧开这些水，需要的时间：\nt′$=$[图]$=$[图]$=764\\,\\mathrm{s}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_ST/SYS201909250806481520725250_ST.001.png",
+      "local": "images/08/08fb591d4cdb53f425102f06acebd7c7c1624782.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.001.png",
+      "local": "images/d3/d32ce34d53cf2e4bb77b35cd8f012479c9ce5bf1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.002.png",
+      "local": "images/5d/5de66c3f8eea8dfbbd0fa33f4fec4ce8f53f9b1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.003.png",
+      "local": "images/32/32f0d3ca471def286ac9ced20ccadbdfb89a7261.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.004.png",
+      "local": "images/3d/3d695f4b0b03a3724ee1fb2b342b2f0dc6c996ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/09/25/08/a83942ba/SYS201909250806481520725250_DA/SYS201909250806481520725250_DA.005.png",
+      "local": "images/69/69b612a8970f04c179e239f1cc8a4db992963d5e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1a6e9934c3143bfd267b25e99c57e455",
+  "textHash": "0966c9d99ccff336186b",
+  "crawledAt": "2026-12-12T09:45:37.351Z"
+}

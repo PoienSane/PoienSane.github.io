@@ -1,0 +1,65 @@
+{
+  "id": "b0a3040006efa3ca28b5db6cb3f292ed",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2006年辽宁省沈阳市中考物理试卷（解析版）",
+  "year": "2006",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小明自制了一个测定水箱水面高度的装置，如图1所示．R是滑当水面在A处时，水面高$60\\,\\mathrm{cm}$，滑动变阻器的滑片P恰好在最下端；当水面在B处时，水面高$10\\,\\mathrm{cm}$，滑片P在最上端，从水位表（由电流表改装而成）指针所指刻度，可知水箱内水面高度．电流I和水面高h关系的图象如图2所，已知浮标体积为$6\\times 10^{\\text{一4}}\\,\\mathrm{m^{3}}$，电源电压$6\\,\\mathrm{V}$不变．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_ST/images0.png\"><br>求：（1）当浮标体积的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_ST/0.png\">浸入水中时，浮标所受的浮力．<br>（2）$\\mathrm{R_{1}}$的阻值．<br>（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时的水面高度．（取$10\\,\\mathrm{N/kg}$）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）求出浮标排开水的体积，利用阿基米德原理求浮标受到的浮力；",
+  "analysis": "（2）由题知，当水面在A处时，水面高$60\\,\\mathrm{cm}$，滑动变阻器的滑片P恰好在最下端，由图2得出电路中的电流，知道电源电压，根据欧姆定律求$\\mathrm{R_{1}}$的阻值；<br>（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，求出总电阻，利用欧姆定律求此时电路中的电流，根据图2得出水面高度．<br><em>解答：</em>解：（1）浮标所受的浮力：<br>$F_{\\text{浮}}=G_{\\text{排}}=\\rho _{\\text{水}}gV_{\\text{排}}$<br>$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 6\\times 10^{-4}\\,\\mathrm{m^{3}}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/0.png\"><br>$=2\\,\\mathrm{N}$；<br>（2）当水面在A处，只有$\\mathrm{R_{1}}$连入电路，$h_{A}=60\\,\\mathrm{cm}$，$I_{A}=0.6\\,\\mathrm{A}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/1.png\">，<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/3.png\">$=10\\,\\mathrm{\\Omega }$；<br>（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，电路中的电流：<br>I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/5.png\">$=0.2\\,\\mathrm{A}$，<br>由图2知，h′$=40\\,\\mathrm{cm}$．<br>答：（1）当浮标体积的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/6.png\">浸入水中时，浮标所受的浮力为$2\\,\\mathrm{N}$；<br>（2）$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$；<br>（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时的水面高度为$40\\,\\mathrm{cm}$．<br><em>点评：</em>本题考查了学生对欧姆定律和阿基米德原理的掌握和运用，本题关键：一是从电流I和水面高h关系的图象得出相关信息，二是欧姆定律的灵活运用（三量同体）．",
+  "answerIsImage": false,
+  "stemText": "小明自制了一个测定水箱水面高度的装置，如图1所示．R是滑当水面在A处时，水面高$60\\,\\mathrm{cm}$，滑动变阻器的滑片P恰好在最下端；当水面在B处时，水面高$10\\,\\mathrm{cm}$，滑片P在最上端，从水位表（由电流表改装而成）指针所指刻度，可知水箱内水面高度．电流I和水面高h关系的图象如图2所，已知浮标体积为$6\\times 10^{\\text{一4}}\\,\\mathrm{m^{3}}$，电源电压$6\\,\\mathrm{V}$不变．\n[图]\n求：（1）当浮标体积的[图]浸入水中时，浮标所受的浮力．\n（2）$\\mathrm{R_{1}}$的阻值．\n（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时的水面高度．（取$10\\,\\mathrm{N/kg}$）",
+  "answerText": "分析：（1）求出浮标排开水的体积，利用阿基米德原理求浮标受到的浮力； （2）由题知，当水面在A处时，水面高$60\\,\\mathrm{cm}$，滑动变阻器的滑片P恰好在最下端，由图2得出电路中的电流，知道电源电压，根据欧姆定律求$\\mathrm{R_{1}}$的阻值；\n（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，求出总电阻，利用欧姆定律求此时电路中的电流，根据图2得出水面高度．\n解答：解：（1）浮标所受的浮力：\n$F_{\\text{浮}}=G_{\\text{排}}=\\rho _{\\text{水}}gV_{\\text{排}}$\n$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 6\\times 10^{-4}\\,\\mathrm{m^{3}}\\times$[图]\n$=2\\,\\mathrm{N}$；\n（2）当水面在A处，只有$\\mathrm{R_{1}}$连入电路，$h_{A}=60\\,\\mathrm{cm}$，$I_{A}=0.6\\,\\mathrm{A}$，\n∵I=[图]，\n∴$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时，电路中的电流：\nI′$=$[图]$=$[图]$=0.2\\,\\mathrm{A}$，\n由图2知，h′$=40\\,\\mathrm{cm}$．\n答：（1）当浮标体积的[图]浸入水中时，浮标所受的浮力为$2\\,\\mathrm{N}$；\n（2）$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$；\n（3）当滑动变阻器连入电路的阻值为$20\\,\\mathrm{\\Omega }$时的水面高度为$40\\,\\mathrm{cm}$．\n点评：本题考查了学生对欧姆定律和阿基米德原理的掌握和运用，本题关键：一是从电流I和水面高h关系的图象得出相关信息，二是欧姆定律的灵活运用（三量同体）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_ST/images0.png",
+      "local": "images/d2/d2991bd7567afd431f3dc98233b6644bc4542803.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_ST/0.png",
+      "local": "images/c2/c22448733411e9997f235fc55554ac9d419976b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/0.png",
+      "local": "images/7f/7f4128b3e3f302cfa6eb241c307da0e524e6bb81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/1.png",
+      "local": "images/fc/fc46924a29335563a6242d88c5e5b5aac0a275c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/2.png",
+      "local": "images/b8/b8e8d8304a7160de7971076e3194995068d176cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/3.png",
+      "local": "images/c7/c76ceb548c5223a5f666c1ac0f222364900f93af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/4.png",
+      "local": "images/4b/4bfd77ce0b8e2166f967d159956061a785ecc724.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/5.png",
+      "local": "images/ad/ad60da521c59606e0e0204ec1416112870e242a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409055375288443/SYS201310240905537528844031_DA/6.png",
+      "local": "images/b2/b2de079fd7e8f394928c12a3583862516165c345.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b0a3040006efa3ca28b5db6cb3f292ed",
+  "textHash": "f571731c8bb655d7c278",
+  "crawledAt": "2026-12-12T09:18:50.332Z"
+}

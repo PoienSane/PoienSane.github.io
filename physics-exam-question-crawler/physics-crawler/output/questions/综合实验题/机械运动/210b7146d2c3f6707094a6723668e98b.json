@@ -1,0 +1,41 @@
+{
+  "id": "210b7146d2c3f6707094a6723668e98b",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>2015年10月5日考古学家在黄海海域发现甲午海战沉船“致远舰”的消息轰动了整个考古界，随着水下考古工作的进行，一些重要文物近日陆续出水重见天日，关于这艘在海水中沉睡了120余年的战舰是如何被打捞起的谜题也逐步解开。现某课外活动小组，照此设计了如图所示的简单机械，模拟打捞沉船，实验中用实心立方体A代替沉船，已知A的体积为$0.1\\,\\mathrm{m}3$，质量为$280\\,\\mathrm{kg}$。（设整个过程A均为匀速直线运动状态，忽略钢缆绳重及滑轮摩擦，不考虑风浪，水流等因素的影响）（g取$10\\,\\mathrm{N/kg}$）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244417292281228_ST/SYS201712301244417292281228_ST.001.png\" width=\"119\" height=\"170\"></p><p>（1）A完全浸没在水中时受到的浮力是多大？（$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$）</p><p>（2）若A完全浸没在水中时，滑轮组的机械效率为60%，那么A完全打捞出水面后，岸上钢绳的拉力F为多大？</p><p>（3）若A完全打捞出水面后，以$0.1\\,\\mathrm{m/s}$的速度被匀速提升，求岸上钢绳拉力F的功率。</p>",
+  "options": [],
+  "answer": "（1）$980\\,\\mathrm{N}$；（2）$784\\,\\mathrm{N}$；（3）$392\\,\\mathrm{W}$",
+  "analysis": "【解析】试题分析：（1）A完全浸没在水中时受到的浮力：$F_{\\text{浮}}=\\rho gV$排$=\\rho gV=1.0\\times 103\\,\\mathrm{kg/m}3\\times 9.8\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}3=980\\,\\mathrm{N}$；</p><p>（2）物体A的重力：$G=mg=280\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=2744\\,\\mathrm{N}$，</p><p>A完全浸没在水中时，总功为$W_{\\text{总}}=$（G+G动﹣F浮）h，有用功为$W_{\\text{有}}=$（G﹣F浮）h，</p><p>所以，滑轮组的机械效率：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244417292281228_DA/SYS201712301244417292281228_DA.001.png\" width=\"576\" height=\"53\">，</p><p>解得：$G_{\\text{动}}=1176\\,\\mathrm{N}$，</p><p>由图可知，$n=5$，A完全打捞出水面后，岸上钢绳的拉力：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244417292281228_DA/SYS201712301244417292281228_DA.002.png\" width=\"153\" height=\"44\">；</p><p>（3）A完全打捞出水面后，以$0.1\\,\\mathrm{m/s}$的速度被匀速提升时，绳端的速度：$v_{\\text{绳}}=nv$物$=5\\times 0.1\\,\\mathrm{m/s}=0.5\\,\\mathrm{m/s}$，</p><p>岸上钢绳拉力F的功率：$P=Fv$绳$=784\\,\\mathrm{N}\\times 0.5\\,\\mathrm{m/s}=392\\,\\mathrm{W}$．</p>",
+  "answerIsImage": false,
+  "stemText": "2015年10月5日考古学家在黄海海域发现甲午海战沉船“致远舰”的消息轰动了整个考古界，随着水下考古工作的进行，一些重要文物近日陆续出水重见天日，关于这艘在海水中沉睡了120余年的战舰是如何被打捞起的谜题也逐步解开。现某课外活动小组，照此设计了如图所示的简单机械，模拟打捞沉船，实验中用实心立方体A代替沉船，已知A的体积为$0.1\\,\\mathrm{m}3$，质量为$280\\,\\mathrm{kg}$。（设整个过程A均为匀速直线运动状态，忽略钢缆绳重及滑轮摩擦，不考虑风浪，水流等因素的影响）（g取$10\\,\\mathrm{N/kg}$）\n[图]\n（1）A完全浸没在水中时受到的浮力是多大？（$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$）\n（2）若A完全浸没在水中时，滑轮组的机械效率为60%，那么A完全打捞出水面后，岸上钢绳的拉力F为多大？\n（3）若A完全打捞出水面后，以$0.1\\,\\mathrm{m/s}$的速度被匀速提升，求岸上钢绳拉力F的功率。",
+  "answerText": "（1）$980\\,\\mathrm{N}$；（2）$784\\,\\mathrm{N}$；（3）$392\\,\\mathrm{W}$ 【解析】试题分析：（1）A完全浸没在水中时受到的浮力：$F_{\\text{浮}}=\\rho gV$排$=\\rho gV=1.0\\times 103\\,\\mathrm{kg/m}3\\times 9.8\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}3=980\\,\\mathrm{N}$；\n（2）物体A的重力：$G=mg=280\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=2744\\,\\mathrm{N}$，\nA完全浸没在水中时，总功为$W_{\\text{总}}=$（G+G动﹣F浮）h，有用功为$W_{\\text{有}}=$（G﹣F浮）h，\n所以，滑轮组的机械效率：\n[图]，\n解得：$G_{\\text{动}}=1176\\,\\mathrm{N}$，\n由图可知，$n=5$，A完全打捞出水面后，岸上钢绳的拉力：[图]；\n（3）A完全打捞出水面后，以$0.1\\,\\mathrm{m/s}$的速度被匀速提升时，绳端的速度：$v_{\\text{绳}}=nv$物$=5\\times 0.1\\,\\mathrm{m/s}=0.5\\,\\mathrm{m/s}$，\n岸上钢绳拉力F的功率：$P=Fv$绳$=784\\,\\mathrm{N}\\times 0.5\\,\\mathrm{m/s}=392\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244417292281228_ST/SYS201712301244417292281228_ST.001.png",
+      "local": "images/ff/ff18127c8424f07b47791b5c1b4c41473a8c9be9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244417292281228_DA/SYS201712301244417292281228_DA.001.png",
+      "local": "images/1f/1faf7b6ea4976579832b268970436a228dde55ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244417292281228_DA/SYS201712301244417292281228_DA.002.png",
+      "local": "images/9c/9c480cdd5da6ae7b361f278bc8f01f435777e39d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_210b7146d2c3f6707094a6723668e98b",
+  "textHash": "7ad5273c2563bbe4e38d",
+  "crawledAt": "2026-12-11T14:10:59.448Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "3a4dd1088f200eeb18742a06a7af79be",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a6c47a52b.png\">如图所示要使杠杆平衡，作用在A点上的力分别为$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$、$\\mathrm{F_{3}}$，其中最小的力是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "沿竖直方向的力$\\mathrm{F_{1}}$最小"
+    },
+    {
+      "label": "B",
+      "html": "沿垂直杠杆方向的力$\\mathrm{F_{2}}$最小"
+    },
+    {
+      "label": "C",
+      "html": "沿水平方向的力$\\mathrm{F_{3}}$最小"
+    },
+    {
+      "label": "D",
+      "html": "无论什么方向用力一样大"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：支点为O，找出阻力和阻力臂，动力$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$、$\\mathrm{F_{3}}$的力臂，根据杠杆的平衡条件分析哪种最省力．<br>解答：<img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a6c4a05c9.png\">解：如图，三个方向施力，阻力和阻力臂相等，<br>∵三个方向施力，$\\mathrm{F_{2}}$的力臂$L_{OA}$最长，<br>∴$\\mathrm{F_{2}}$最小（最省力）<br>故选B．<br>点评：使用杠杆时，如果阻力和阻力臂相等，当动力臂最长（连接支点和动力作用点，并做连线的垂线，沿该方向施力动力臂最长）时，最省力．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示要使杠杆平衡，作用在A点上的力分别为$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$、$\\mathrm{F_{3}}$，其中最小的力是",
+  "answerText": "B 分析：支点为O，找出阻力和阻力臂，动力$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$、$\\mathrm{F_{3}}$的力臂，根据杠杆的平衡条件分析哪种最省力．\n解答：[图]解：如图，三个方向施力，阻力和阻力臂相等，\n∵三个方向施力，$\\mathrm{F_{2}}$的力臂$L_{OA}$最长，\n∴$\\mathrm{F_{2}}$最小（最省力）\n故选B．\n点评：使用杠杆时，如果阻力和阻力臂相等，当动力臂最长（连接支点和动力作用点，并做连线的垂线，沿该方向施力动力臂最长）时，最省力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a6c47a52b.png",
+      "local": "images/af/afebd3a6f2f4c88cede889a584bcc855c6ae66bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a6c4a05c9.png",
+      "local": "images/6b/6bc25ec4900b49637805436d9c56aa530a323108.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3a4dd1088f200eeb18742a06a7af79be",
+  "textHash": "beccfca0d637a56912fd",
+  "crawledAt": "2026-12-12T09:23:10.201Z"
+}

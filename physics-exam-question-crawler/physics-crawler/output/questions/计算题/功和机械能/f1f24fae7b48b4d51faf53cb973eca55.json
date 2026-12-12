@@ -1,0 +1,33 @@
+{
+  "id": "f1f24fae7b48b4d51faf53cb973eca55",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201705/34/1df9fcb6.png\">如图所示，小明用 $40\\,\\mathrm{N}$ 的拉力，使物体以$0.1\\,\\mathrm{m/s}$ 的速度竖直匀速上升$3\\,\\mathrm{s}$，此时滑轮组的机械效率为 75%（不计绳重和摩擦）<br>（1）拉力的功率为多少瓦？<br>（2）小明做的功是多少？<br>（3）若竖直匀速提升$120\\,\\mathrm{N}$ 的物体，则滑轮组的机械效率是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）$n=3$，绳子自由端移动的速度等于物体移动速度的3倍，利用$P=Fv$求拉力的功率；<br>（2）根据$W=Pt$算出功；<br>（3）不计摩擦和绳重，利用F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）求出动滑轮重，再利用F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）求提升$120\\,\\mathrm{N}$物体的拉力．设重物被提升h，则拉力端移动的距离$s=3\\,\\mathrm{h}$，知道物重G和拉力大小，利用$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{F•3h}=\\frac{G}{3F}$求此时滑轮组的机械效率．</p><p><b>解答</b> 解：<br>（1）绳子自由端移动的速度：$v=0.1\\,\\mathrm{m/s}\\times 3=0.3\\,\\mathrm{m/s}$，<br>拉力的功率：P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv=40\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m/s}=12\\,\\mathrm{W}$；<br>（2）根据P=$\\frac{W}{t}$得<br>小明做的功为：$W=Pt=12\\,\\mathrm{W}\\times 3\\,\\mathrm{s}=36\\,\\mathrm{J}$；<br>（3）由图知，使用该滑轮组承担物重的绳子股数$n=3$，<br>因为滑轮组的机械效率$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{F•3h}=\\frac{G}{3F}$，所以提升物体的重力：$G=3\\eta F=3\\times 75\\%\\times 40\\,\\mathrm{N}=90\\,\\mathrm{N}$；<br>不计摩擦和绳重，F=$\\frac{1}{3}$（$G+G_{\\text{动}}$），<br>动滑轮重力：$G_{\\text{动}}=3\\,\\mathrm{F}-G=3\\times 40\\,\\mathrm{N}-90\\,\\mathrm{N}=30\\,\\mathrm{N}$，<br>当提起G′$=120\\,\\mathrm{N}$的物体时拉力：<br>F′$=\\frac{1}{3}$（G′+$G_{\\text{动}}$）$=\\frac{1}{3}$（$120\\,\\mathrm{N}+30\\,\\mathrm{N}$）$=50\\,\\mathrm{N}$，<br>此时滑轮组的机械效率：<br>$\\eta$′$=\\frac{{W}_{\\text{有用}}′}{{W}_{\\text{总}}′}=\\frac{{G}^{′}h}{{F}^{′}s}=\\frac{{G}^{′}h}{{F}^{′}•3h}=\\frac{{G}^{′}}{3{F}^{′}}=\\frac{120N}{50N×3}\\times 100\\%=80\\%$．<br>答：（1）拉力的功率为$12\\,\\mathrm{W}$；<br>（2）小明做的功是$36\\,\\mathrm{J}$<br>（3）若竖直匀速提升$120\\,\\mathrm{N}$ 的物体，则滑轮组的机械效率是80%．</p><p><b>点评</b> 本题考查了使用滑轮组拉力、功、功率、机械效率的计算，利用好几个公式：一是不计绳重和摩擦时拉力和物重的关系[F=$\\frac{1}{n}$（$G_{\\text{轮}}+G_{\\text{物}}$）]，二是滑轮组的机械效率$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{F•3h}=\\frac{G}{3F}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]如图所示，小明用 $40\\,\\mathrm{N}$ 的拉力，使物体以$0.1\\,\\mathrm{m/s}$ 的速度竖直匀速上升$3\\,\\mathrm{s}$，此时滑轮组的机械效率为 75%（不计绳重和摩擦）\n（1）拉力的功率为多少瓦？\n（2）小明做的功是多少？\n（3）若竖直匀速提升$120\\,\\mathrm{N}$ 的物体，则滑轮组的机械效率是多少？",
+  "answerText": "分析 （1）$n=3$，绳子自由端移动的速度等于物体移动速度的3倍，利用$P=Fv$求拉力的功率；\n（2）根据$W=Pt$算出功；\n（3）不计摩擦和绳重，利用F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）求出动滑轮重，再利用F=$\\frac{1}{3}$（$G+G_{\\text{动}}$）求提升$120\\,\\mathrm{N}$物体的拉力．设重物被提升h，则拉力端移动的距离$s=3\\,\\mathrm{h}$，知道物重G和拉力大小，利用$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{F•3h}=\\frac{G}{3F}$求此时滑轮组的机械效率．\n解答 解：\n（1）绳子自由端移动的速度：$v=0.1\\,\\mathrm{m/s}\\times 3=0.3\\,\\mathrm{m/s}$，\n拉力的功率：P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv=40\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m/s}=12\\,\\mathrm{W}$；\n（2）根据P=$\\frac{W}{t}$得\n小明做的功为：$W=Pt=12\\,\\mathrm{W}\\times 3\\,\\mathrm{s}=36\\,\\mathrm{J}$；\n（3）由图知，使用该滑轮组承担物重的绳子股数$n=3$，\n因为滑轮组的机械效率$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{F•3h}=\\frac{G}{3F}$，所以提升物体的重力：$G=3\\eta F=3\\times 75\\%\\times 40\\,\\mathrm{N}=90\\,\\mathrm{N}$；\n不计摩擦和绳重，F=$\\frac{1}{3}$（$G+G_{\\text{动}}$），\n动滑轮重力：$G_{\\text{动}}=3\\,\\mathrm{F}-G=3\\times 40\\,\\mathrm{N}-90\\,\\mathrm{N}=30\\,\\mathrm{N}$，\n当提起G′$=120\\,\\mathrm{N}$的物体时拉力：\nF′$=\\frac{1}{3}$（G′+$G_{\\text{动}}$）$=\\frac{1}{3}$（$120\\,\\mathrm{N}+30\\,\\mathrm{N}$）$=50\\,\\mathrm{N}$，\n此时滑轮组的机械效率：\n$\\eta$′$=\\frac{{W}_{\\text{有用}}′}{{W}_{\\text{总}}′}=\\frac{{G}^{′}h}{{F}^{′}s}=\\frac{{G}^{′}h}{{F}^{′}•3h}=\\frac{{G}^{′}}{3{F}^{′}}=\\frac{120N}{50N×3}\\times 100\\%=80\\%$．\n答：（1）拉力的功率为$12\\,\\mathrm{W}$；\n（2）小明做的功是$36\\,\\mathrm{J}$\n（3）若竖直匀速提升$120\\,\\mathrm{N}$ 的物体，则滑轮组的机械效率是80%．\n点评 本题考查了使用滑轮组拉力、功、功率、机械效率的计算，利用好几个公式：一是不计绳重和摩擦时拉力和物重的关系[F=$\\frac{1}{n}$（$G_{\\text{轮}}+G_{\\text{物}}$）]，二是滑轮组的机械效率$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}=\\frac{Gh}{Fs}=\\frac{Gh}{F•3h}=\\frac{G}{3F}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201705/34/1df9fcb6.png",
+      "local": "images/2f/2f9a8a5c6751edf778353bb3ac96446684138c4e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 74,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1f24fae7b48b4d51faf53cb973eca55",
+  "textHash": "4dc9b451627f09b2e65e",
+  "crawledAt": "2026-12-12T09:41:45.004Z"
+}

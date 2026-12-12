@@ -1,0 +1,33 @@
+{
+  "id": "f3615bb4dc1c447173380246e6685dc9",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电源电压不变，电阻$R1=20\\,\\mathrm{\\Omega }$， R2 $=10\\,\\mathrm{\\Omega }$。当开关S1闭合，S2、S3断开时，R1两端的电压为U１，R2两端的电压为U2，电流表的示数为$0.1\\,\\mathrm{A}$，则电源电压为 V，U１:$U2=$ ；当开关S1、S2、S3都闭合时，电流表的示数为$0.25\\,\\mathrm{A}$， $R3=$ $\\Omega$。</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/0bed7d6e/SYS201712301057124586593780_ST/SYS201712301057124586593780_ST.001.jpeg\" width=\"139\" height=\"89\"></p>",
+  "options": [],
+  "answer": "3 2:1 30",
+  "analysis": "【解析】</p><p>试题分析：由图示可知，当开关S1闭合，S2、S3断开时，电阻R1和R2串联，总电阻为$30\\,\\mathrm{\\Omega }$，所以电源电压为$U=IR$总$=0.1\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，在串联电路中，电流处处相等，电压与电阻成正比，所以电压之比等于电阻之比，所以U１：$U2=2$：1；当开关S1、S2、S3都闭合时，电阻R2被短路，电阻R1和R3并联，通过电阻R1的电流为$I1=U/R1=0.15\\,\\mathrm{A}$，所以通过电阻R3的电流为$I3=0.25\\,\\mathrm{A}-0.15\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，所以电阻$R3=U/I3=30\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电源电压不变，电阻$R1=20\\,\\mathrm{\\Omega }$， R2 $=10\\,\\mathrm{\\Omega }$。当开关S1闭合，S2、S3断开时，R1两端的电压为U１，R2两端的电压为U2，电流表的示数为$0.1\\,\\mathrm{A}$，则电源电压为 V，U１:$U2=$ ；当开关S1、S2、S3都闭合时，电流表的示数为$0.25\\,\\mathrm{A}$， $R3=$ $\\Omega$。\n[图]",
+  "answerText": "3 2:1 30 【解析】\n试题分析：由图示可知，当开关S1闭合，S2、S3断开时，电阻R1和R2串联，总电阻为$30\\,\\mathrm{\\Omega }$，所以电源电压为$U=IR$总$=0.1\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，在串联电路中，电流处处相等，电压与电阻成正比，所以电压之比等于电阻之比，所以U１：$U2=2$：1；当开关S1、S2、S3都闭合时，电阻R2被短路，电阻R1和R3并联，通过电阻R1的电流为$I1=U/R1=0.15\\,\\mathrm{A}$，所以通过电阻R3的电流为$I3=0.25\\,\\mathrm{A}-0.15\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，所以电阻$R3=U/I3=30\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/0bed7d6e/SYS201712301057124586593780_ST/SYS201712301057124586593780_ST.001.jpeg",
+      "local": "images/98/98e783cdac9ee9cc64cc7a676a5f7eb045a4a8ec.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f3615bb4dc1c447173380246e6685dc9",
+  "textHash": "0b932ddf61c06caf0c7f",
+  "crawledAt": "2026-12-12T09:07:03.802Z"
+}

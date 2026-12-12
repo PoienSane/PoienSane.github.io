@@ -1,0 +1,57 @@
+{
+  "id": "883a8d70d15c661fdf55e609dd269112",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，小明同学在“测未知电阻Rx”的实验中．<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_ST/SYS201802240440294560181598_ST.001.png\" width=\"410\" height=\"122\"><br>（1）请用笔画线代替导线，根据图甲将图乙所示的实物电路连接完整．<br>（2）闭合开关前，图乙中滑动变阻器的滑片P应位于（填“A”或“B”）端．<br>（3）闭合开关后，发现电流表指针几乎不动，电压表示数较大，故障的原因可能是 ．<br>（4）排除故障后，小明通过实验得到数据如下表所示，其中第1次实验的电流表示数如图丙所示，该电流值为 A，则所测电阻Rx的值是$\\Omega$．</p><table><tbody><tr><td><p>实验序号</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>电阻Rx/Ω</p></td><td colspan=\"3\"></td></tr><tr><td><p>电压$U/V$</p></td><td><p>1.00</p></td><td><p>1.53</p></td><td><p>2.60</p></td></tr><tr><td><p>电流$I/A$</p></td><td></td><td><p>0.15</p></td><td><p>0.25</p></td></tr></tbody></table><p><br>（5）若在实验中，电压表不能使用，仍利用原有电路进行实验，已知滑动变阻器最大阻值为R0 ， 当滑片置于最左端时，电流表示数为I1 ， 滑片P置于最右端时，电流表示数为I2 ， 则未知电阻的表达式$Rx=$ ．</p>",
+  "options": [],
+  "answer": "<br>（1）解：如图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.001.png\" width=\"179\" height=\"122\"></p><p><br>（2）B<br>（3）Rx断路<br>（4）0.1,10.2<br>（5）<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.002.png\" width=\"61\" height=\"37\" class=\"math-img\">",
+  "analysis": "【解析】（1）滑动变阻器两个接线柱“一上一下”接入电路中：<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.003.png\" width=\"185\" height=\"101\"><br>（2）闭合开关前，滑片应置于阻值最大位置，即B端；<br>（3）闭合开关后，发现电流表指针几乎不动，电压表示数较大，电路故障为断路，故障位置是Rx断路；<br>（4）由图丙可知，电流表示数为$0.1\\,\\mathrm{A}$ . 三次实验中所求电阻分别为$R1=10\\,\\mathrm{\\Omega }$， $R2=$ $10.2\\,\\mathrm{\\Omega }$， $R3=10.4\\,\\mathrm{\\Omega }$，多次测量求平均值，所以$Rx=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.004.png\" width=\"138\" height=\"35\" class=\"math-img\"> ；<br>（5）因为电源电压恒定，所以$RxI1=(Rx+R0)I2$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.005.png\" width=\"99\" height=\"37\" class=\"math-img\"> .<br>所以答案是：（1）见解答；（2）B；（3）Rx断路；（4）0.1；10.2；（5）<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.006.png\" width=\"35\" height=\"37\" class=\"math-img\"> .</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，小明同学在“测未知电阻Rx”的实验中．\n[图]\n（1）请用笔画线代替导线，根据图甲将图乙所示的实物电路连接完整．\n（2）闭合开关前，图乙中滑动变阻器的滑片P应位于（填“A”或“B”）端．\n（3）闭合开关后，发现电流表指针几乎不动，电压表示数较大，故障的原因可能是 ．\n（4）排除故障后，小明通过实验得到数据如下表所示，其中第1次实验的电流表示数如图丙所示，该电流值为 A，则所测电阻Rx的值是$\\Omega$．\n实验序号\n | 1\n | 2\n | 3\n | \n电阻Rx/Ω\n | | \n电压$U/V$\n | 1.00\n | 1.53\n | 2.60\n | \n电流$I/A$\n | | 0.15\n | 0.25\n | \n（5）若在实验中，电压表不能使用，仍利用原有电路进行实验，已知滑动变阻器最大阻值为R0 ， 当滑片置于最左端时，电流表示数为I1 ， 滑片P置于最右端时，电流表示数为I2 ， 则未知电阻的表达式$Rx=$ ．",
+  "answerText": "（1）解：如图所示：\n[图]\n（2）B\n（3）Rx断路\n（4）0.1,10.2\n（5）[图] 【解析】（1）滑动变阻器两个接线柱“一上一下”接入电路中：\n[图]\n（2）闭合开关前，滑片应置于阻值最大位置，即B端；\n（3）闭合开关后，发现电流表指针几乎不动，电压表示数较大，电路故障为断路，故障位置是Rx断路；\n（4）由图丙可知，电流表示数为$0.1\\,\\mathrm{A}$ . 三次实验中所求电阻分别为$R1=10\\,\\mathrm{\\Omega }$， $R2=$ $10.2\\,\\mathrm{\\Omega }$， $R3=10.4\\,\\mathrm{\\Omega }$，多次测量求平均值，所以$Rx=$ [图] ；\n（5）因为电源电压恒定，所以$RxI1=(Rx+R0)I2$ [图] .\n所以答案是：（1）见解答；（2）B；（3）Rx断路；（4）0.1；10.2；（5）[图] .",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_ST/SYS201802240440294560181598_ST.001.png",
+      "local": "images/d2/d2d1bf4d85b5a32a3c753f69af9d9f7d3a8e41c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.001.png",
+      "local": "images/45/4507ebc9b943e11f501b65e956241de8c4a078d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.002.png",
+      "local": "images/07/07be507d1e86f06192f62aab7032450dbf0a53c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.003.png",
+      "local": "images/24/2413c4f071cf7c495644ce6f5a9004af1bc7f8e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.004.png",
+      "local": "images/95/953f32d37f13ec4cb6b3916293da27c79532ae17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.005.png",
+      "local": "images/f0/f04038a65ba16f3b214d426c04b69667d59f59e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/9c1b2f21/SYS201802240440294560181598_DA/SYS201802240440294560181598_DA.006.png",
+      "local": "images/2f/2f7ee1deadd1d84d43e754d9c7277e3ddc35f37c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_883a8d70d15c661fdf55e609dd269112",
+  "textHash": "304a4a398809209cf9cd",
+  "crawledAt": "2026-12-11T14:07:02.404Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "e2ff7a5a16df7882dd24cd678f625d7f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010年湖北省九年级模拟试卷（一）物理卷",
+  "year": "2010",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>(6分)冬天，李霞同学使用电热毯时，发现电热毯有高温档和低温档，她找来说明书，发现电热毯的电路图如下图所示，电热毯工作时电路要么处于A状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$接1；要么处于B状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{3}}$接2。</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_ST.files/image001.jpg\"></p> <p>⑴判断A、B状态分别对应电热毯哪个档，并说明理由；</p> <p>⑵已知电热毯在$220\\,\\mathrm{V}$电压下工作时，低温档工作时消耗的功率是$48.4\\,\\mathrm{W}$，高温档工作时电路的总电阻是$160\\,\\mathrm{\\Omega }$，试求$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$分别为多少？(已知$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$)？</p>",
+  "options": [],
+  "answer": "解：⑴A状态对应低温档，B状态对应高温档（1分）</p> <p>理由：A状态，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电功率<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image001.png\"></p> <p>B状态，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电功率<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image002.png\"></p> <p>$R_{\\text{串}}$＞$R_{\\text{并}}$，所以$P_{A}$＜$P_{B}$（1分）</p> <p>⑵由⑴问分析可知</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image003.png\"> ①</p> <p>又 <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image004.png\"> ②</p> <p>且$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，联立①②解之得</p> <p>$\\mathrm{R_{1}}$＝$800\\,\\mathrm{\\Omega }$ $R_{2}=200\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】略</p>",
+  "answerIsImage": false,
+  "stemText": "(6分)冬天，李霞同学使用电热毯时，发现电热毯有高温档和低温档，她找来说明书，发现电热毯的电路图如下图所示，电热毯工作时电路要么处于A状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$接1；要么处于B状态：$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{3}}$接2。\n [图]\n ⑴判断A、B状态分别对应电热毯哪个档，并说明理由；\n ⑵已知电热毯在$220\\,\\mathrm{V}$电压下工作时，低温档工作时消耗的功率是$48.4\\,\\mathrm{W}$，高温档工作时电路的总电阻是$160\\,\\mathrm{\\Omega }$，试求$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$分别为多少？(已知$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$)？",
+  "answerText": "解：⑴A状态对应低温档，B状态对应高温档（1分）\n 理由：A状态，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电功率[图]\n B状态，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电功率[图]\n $R_{\\text{串}}$＞$R_{\\text{并}}$，所以$P_{A}$＜$P_{B}$（1分）\n ⑵由⑴问分析可知\n [图] ①\n 又 [图] ②\n 且$\\mathrm{R_{1}}$＞$\\mathrm{R_{2}}$，联立①②解之得\n $\\mathrm{R_{1}}$＝$800\\,\\mathrm{\\Omega }$ $R_{2}=200\\,\\mathrm{\\Omega }$ 【解析】略",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_ST.files/image001.jpg",
+      "local": "images/7e/7e31da953e598c77515862c2a7b04776eb68f7a7.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image001.png",
+      "local": "images/4f/4f4d068d2f70198af4a214da18b4199dfdef0b0d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image002.png",
+      "local": "images/99/990127fb0d9cf84d731fe60851d14f0a36695daf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image003.png",
+      "local": "images/81/81b8ba805dce7f5be1866eba41603aef8d20fafd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012062402274476622928/SYS201206240228381725874574_DA.files/image004.png",
+      "local": "images/e5/e5087ee2d68df617e03378cd5e60bc174f591700.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e2ff7a5a16df7882dd24cd678f625d7f",
+  "textHash": "1ecd9b632aa0ef3159fa",
+  "crawledAt": "2026-12-12T09:34:48.045Z"
+}

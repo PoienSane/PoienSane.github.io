@@ -1,0 +1,65 @@
+{
+  "id": "fbc8b2e0d781bd924a716c5f40e380cd",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年湖南省长沙市中考物理模拟试卷（十一）（解析版）",
+  "year": "2011",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$分别标有“$10\\,\\mathrm{V}$，$5\\,\\mathrm{W}$”、“$10\\,\\mathrm{V}$，$10\\,\\mathrm{W}$”，闭合开关S，恰有一只灯泡正常发光，下列说法正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_ST/images0.png\"><br>A．$\\mathrm{L_{2}}$正常发光<br>B．该电路的总功率是$15\\,\\mathrm{W}$<br>C．该电路中的电流是$0.5\\,\\mathrm{A}$<br>D．该电路两端的总电压是$20\\,\\mathrm{V}$",
+  "options": [],
+  "answer": "<em>分析：</em>由灯泡铭牌可知灯泡的额定电压与额定功率，由电功率公式的变形公式求出灯泡正常发光时的电流、灯泡电阻；由电路图可知，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联在电路中，为保护电路，电路电流应等于额定电流较小的电流，额定电流较小的灯泡能正常发光，由串联电路特点及欧姆定律分析答题．<br><em>解答：</em>解：（1）∵$P=UI$，<br>∴灯泡正常发光时的电流：<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/1.png\">$=0.5\\,\\mathrm{A}$，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/3.png\">$=1\\,\\mathrm{A}$；<br>两灯泡串联，通过灯泡的电流相等，一个灯泡正常发光，<br>∵$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$，<br>∴电路电流为$0.5\\,\\mathrm{A}$，灯$\\mathrm{L_{1}}$正常发光，故A错误，C正确；<br>（2）∵P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/4.png\">，<br>∴灯泡电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/6.png\">$=20\\,\\mathrm{\\Omega }$，$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/7.png\">$=10\\,\\mathrm{\\Omega }$，<br>电路两端电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$20\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=15\\,\\mathrm{V}$，故D错误，<br>电路消耗的总功率$P=UI=15\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=7.5\\,\\mathrm{W}$，故B错误；<br>故选C．<br><em>点评：</em>本题考查了学生对欧姆定律、电功率公式的掌握和运用，熟练应用电功率公式及其变形公式、串联电路特点、欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$分别标有“$10\\,\\mathrm{V}$，$5\\,\\mathrm{W}$”、“$10\\,\\mathrm{V}$，$10\\,\\mathrm{W}$”，闭合开关S，恰有一只灯泡正常发光，下列说法正确的是（ ）\n[图]\nA．$\\mathrm{L_{2}}$正常发光\nB．该电路的总功率是$15\\,\\mathrm{W}$\nC．该电路中的电流是$0.5\\,\\mathrm{A}$\nD．该电路两端的总电压是$20\\,\\mathrm{V}$",
+  "answerText": "分析：由灯泡铭牌可知灯泡的额定电压与额定功率，由电功率公式的变形公式求出灯泡正常发光时的电流、灯泡电阻；由电路图可知，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联在电路中，为保护电路，电路电流应等于额定电流较小的电流，额定电流较小的灯泡能正常发光，由串联电路特点及欧姆定律分析答题．\n解答：解：（1）∵$P=UI$，\n∴灯泡正常发光时的电流：\n$I_{1}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，$I_{2}=$[图]$=$[图]$=1\\,\\mathrm{A}$；\n两灯泡串联，通过灯泡的电流相等，一个灯泡正常发光，\n∵$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$，\n∴电路电流为$0.5\\,\\mathrm{A}$，灯$\\mathrm{L_{1}}$正常发光，故A错误，C正确；\n（2）∵P=[图]，\n∴灯泡电阻$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$，$R_{2}=$[图]$=10\\,\\mathrm{\\Omega }$，\n电路两端电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$20\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=15\\,\\mathrm{V}$，故D错误，\n电路消耗的总功率$P=UI=15\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=7.5\\,\\mathrm{W}$，故B错误；\n故选C．\n点评：本题考查了学生对欧姆定律、电功率公式的掌握和运用，熟练应用电功率公式及其变形公式、串联电路特点、欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_ST/images0.png",
+      "local": "images/5d/5d71222bfb512b447e5098d9a32de55d62b2b1fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/0.png",
+      "local": "images/c6/c6328fc25847d9151e52f26c36439595062694e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/1.png",
+      "local": "images/79/7902b51fae7b7e75cdc20fab4cdb25cc2657042d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/2.png",
+      "local": "images/1e/1e8c86c08829d1528b540addb17ae2b21c11cb1c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/3.png",
+      "local": "images/1f/1f0b274d05b2dcec05589bacbd9d4a4b9d915141.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/4.png",
+      "local": "images/b6/b6b4af5ae378d299f67f3e4df371851f63350a03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/5.png",
+      "local": "images/d0/d00546e2a54ff705153e4b7497bcbbb94f984d09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/6.png",
+      "local": "images/06/0694eab695ed12ca3a93e1b791c18b585629736b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144101418940793/SYS201310241441014189407011_DA/7.png",
+      "local": "images/77/773df55e5605f3ed47a660a2805b005b01d34bdc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fbc8b2e0d781bd924a716c5f40e380cd",
+  "textHash": "92f0fd7cd5563249cabe",
+  "crawledAt": "2026-12-12T08:39:59.920Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1e9bec113dd4b6a5aab065fdc9f7786a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>太阳能是人类能源的宝库，太阳能集热器是直接利用太阳能的一种装置，它可以利用太阳能把水加热．下面是某太阳能热水器铭牌上的一组技术参数：<br><table><tbody><tr><td>型 号</td><td>真空管/mm<br>直径$\\times$长度</td><td>容积/L</td><td>集热管采光面积$/m^{2}$</td><td>吸热功率/W</td><td>水温$/^\\circ\\mathrm{C}$</td></tr><tr><td>$A821-1.8\\,\\mathrm{m}$</td><td>Φ$58\\times 1800$</td><td>200</td><td>2.90</td><td>1200～2500</td><td>40～98</td></tr></tbody></table>其中“吸热功率”是指：在阳光照射下，集热管每秒钟吸收太阳辐射的能量（热量）．若此热水器中装满$20^\\circ\\mathrm{C}$的冷水，要使水温升高$30^\\circ\\mathrm{C}$，需吸收的热量是________J；若按最大吸热功率计算，加热这些水需要的时间是________h．[不计热量散失，水的密度为$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]．</p>",
+  "options": [],
+  "answer": "$2.52\\times 10^{7}$ 2.8",
+  "analysis": "分析：根据热量的计算公式为$Q=cm\\Delta t$，从而计算出水温度升高需吸收的热量；<br>而太阳能热水器所释放的热量$=$它的功率$\\times$所需的时间．则需要的时间可以计算出．<br>解答：已知$200\\,\\mathrm{L}=0.2\\,\\mathrm{m^{3}}$，水的质量$m_{\\text{水}}=V_{\\text{水}}\\rho _{\\text{水}}=0.2\\,\\mathrm{m^{3}}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=200\\,\\mathrm{kg}$，<br>$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 200\\,\\mathrm{kg}\\times 30^\\circ\\mathrm{C}=2.52\\times 10^{7}\\,\\mathrm{J}$，<br>故答案为：$2.52\\times 10^{7}$<br>已知太阳的吸热功率最大可到$2500\\,\\mathrm{W}$，则根据$W=Pt$，<br>此时的W即为水吸收的热量，所以$W=2.52\\times 10^{7}\\,\\mathrm{J}$，<br>通电时间t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/409777.png\">$=10080\\,\\mathrm{s}=2.8\\,\\mathrm{h}$，<br>故答案为：$2.8\\,\\mathrm{h}$．<br>点评：本题主要考查的是太阳能热水器中的热量计算及其功率计算．",
+  "answerIsImage": false,
+  "stemText": "太阳能是人类能源的宝库，太阳能集热器是直接利用太阳能的一种装置，它可以利用太阳能把水加热．下面是某太阳能热水器铭牌上的一组技术参数：\n型 号 | 真空管/mm\n直径$\\times$长度 | 容积/L | 集热管采光面积$/m^{2}$ | 吸热功率/W | 水温$/^\\circ\\mathrm{C}$ | \n$A821-1.8\\,\\mathrm{m}$ | Φ$58\\times 1800$ | 200 | 2.90 | 1200～2500 | 40～98 | \n其中“吸热功率”是指：在阳光照射下，集热管每秒钟吸收太阳辐射的能量（热量）．若此热水器中装满$20^\\circ\\mathrm{C}$的冷水，要使水温升高$30^\\circ\\mathrm{C}$，需吸收的热量是________J；若按最大吸热功率计算，加热这些水需要的时间是________h．[不计热量散失，水的密度为$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]．",
+  "answerText": "$2.52\\times 10^{7}$ 2.8 分析：根据热量的计算公式为$Q=cm\\Delta t$，从而计算出水温度升高需吸收的热量；\n而太阳能热水器所释放的热量$=$它的功率$\\times$所需的时间．则需要的时间可以计算出．\n解答：已知$200\\,\\mathrm{L}=0.2\\,\\mathrm{m^{3}}$，水的质量$m_{\\text{水}}=V_{\\text{水}}\\rho _{\\text{水}}=0.2\\,\\mathrm{m^{3}}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}=200\\,\\mathrm{kg}$，\n$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 200\\,\\mathrm{kg}\\times 30^\\circ\\mathrm{C}=2.52\\times 10^{7}\\,\\mathrm{J}$，\n故答案为：$2.52\\times 10^{7}$\n已知太阳的吸热功率最大可到$2500\\,\\mathrm{W}$，则根据$W=Pt$，\n此时的W即为水吸收的热量，所以$W=2.52\\times 10^{7}\\,\\mathrm{J}$，\n通电时间t=[图]$=$[图]$=10080\\,\\mathrm{s}=2.8\\,\\mathrm{h}$，\n故答案为：$2.8\\,\\mathrm{h}$．\n点评：本题主要考查的是太阳能热水器中的热量计算及其功率计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18769.png",
+      "local": "images/37/37f9d5ca4a903846090efe06dbfc3a3da58f8527.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/409777.png",
+      "local": "images/d9/d9af8cbe553eb06f81b488dea3f78a7897a218f8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1e9bec113dd4b6a5aab065fdc9f7786a",
+  "textHash": "010697d34aebd77737ef",
+  "crawledAt": "2026-12-12T09:25:14.541Z"
+}

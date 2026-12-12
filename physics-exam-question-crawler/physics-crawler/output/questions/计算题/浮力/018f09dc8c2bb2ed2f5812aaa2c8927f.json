@@ -1,0 +1,37 @@
+{
+  "id": "018f09dc8c2bb2ed2f5812aaa2c8927f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>质量为890克的实心铜球，分别放入足够多的水和水银中，求铜球静止时受到的浮力各是多少？（铜球的密度为$8.9\\times 10^{3}$千克/米$^{3}$ $g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "解：<br>（1）∵$\\rho _{\\text{铜}}$＞$\\rho _{\\text{水}}$，<br>∴铜球在水中下沉，<br>$V_{\\text{排}}=V=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176939.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/404841.png\">$=100\\,\\mathrm{cm^{3}}=100\\times 10^{-6}\\,\\mathrm{m^{3}}$，<br>铜球静止时受到的浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 100\\times 10^{-6}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=1\\,\\mathrm{N}$；<br>（2）∵$\\rho _{\\text{铜}}$＜$\\rho _{\\text{水银}}$，<br>∴铜球在水银中漂浮，<br>铜球静止时受到的浮力：<br>$F_{\\text{浮}}=G_{\\text{球}}=m_{\\text{球}}\\,\\mathrm{g}=0.89\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=8.9\\,\\mathrm{N}$．<br>答：铜球在水和水银中静止时受到的浮力各是$1\\,\\mathrm{N}$、$8.9\\,\\mathrm{N}$．<br>分析：先根据铜的密度和水、水银的密度关系确定铜球在水中、水银中所处的状态．若沉入液体内部则用阿基米德原理求解；若漂浮或悬浮，利用漂浮、悬浮条件求解．<br>点评：本题查了学生对阿基米德原理、物体的浮沉条件的掌握和运用，根据铜的密度和水、水银的密度关系确定铜球在水中、水银中所处的状态是本题的突破口．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "质量为890克的实心铜球，分别放入足够多的水和水银中，求铜球静止时受到的浮力各是多少？（铜球的密度为$8.9\\times 10^{3}$千克/米$^{3}$ $g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "解：\n（1）∵$\\rho _{\\text{铜}}$＞$\\rho _{\\text{水}}$，\n∴铜球在水中下沉，\n$V_{\\text{排}}=V=$[图]$=$[图]$=100\\,\\mathrm{cm^{3}}=100\\times 10^{-6}\\,\\mathrm{m^{3}}$，\n铜球静止时受到的浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 100\\times 10^{-6}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=1\\,\\mathrm{N}$；\n（2）∵$\\rho _{\\text{铜}}$＜$\\rho _{\\text{水银}}$，\n∴铜球在水银中漂浮，\n铜球静止时受到的浮力：\n$F_{\\text{浮}}=G_{\\text{球}}=m_{\\text{球}}\\,\\mathrm{g}=0.89\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=8.9\\,\\mathrm{N}$．\n答：铜球在水和水银中静止时受到的浮力各是$1\\,\\mathrm{N}$、$8.9\\,\\mathrm{N}$．\n分析：先根据铜的密度和水、水银的密度关系确定铜球在水中、水银中所处的状态．若沉入液体内部则用阿基米德原理求解；若漂浮或悬浮，利用漂浮、悬浮条件求解．\n点评：本题查了学生对阿基米德原理、物体的浮沉条件的掌握和运用，根据铜的密度和水、水银的密度关系确定铜球在水中、水银中所处的状态是本题的突破口．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176939.png",
+      "local": "images/b8/b85d72aa6001b339da0e5842591161648f1012dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/404841.png",
+      "local": "images/25/25c58b554e44107baa61dd0e31061d79ea276f5f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_018f09dc8c2bb2ed2f5812aaa2c8927f",
+  "textHash": "0eadf7a4e0f0f95dc222",
+  "crawledAt": "2026-12-12T09:40:13.052Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "71d1b1e510e616d37df8a2ac5a822c34",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（3分）如图所示电路，电源电压恒定。某同学用该电路验证“在导体两端的电压一定时，通过导体的电流与导体的电阻成反比”。他多次只改变电阻箱$\\mathrm{R_{1}}$的阻值，测得相应的电流值，如下表所示。<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/ad/b/1qtjm2.jpg\"><img src=\"https://thumb.zyjl.cn/pic5/tikupic/b8/5/aifrt3.jpg\"><br>（1）根据表中数据，通过导体的电流与导体的电阻____（选填“成”或“不成”）反比，其原因是____。<br>（2）此实验中，电源电压为_____V。</p>",
+  "options": [],
+  "answer": "<i>(1)不成，没有控制$\\mathrm{R_{1}}$两端电压不变 (2)3</i>",
+  "analysis": "<p>解析<i>试题分析：探究“电流跟电压、电阻的关系”实验重点的是考查控制变量法，研究电流跟电压关系时，控制电阻不变，研究电流跟电阻关系时要保持电压不变．根据表中的数据首先求出$\\mathrm{R_{2}}$的阻值，再根据欧姆定律求出电源电压．<br>（1）本实验应该调节滑动变阻器，保持电压表示数不变，研究电流跟电阻的关系；<br>根据表中数据，通过导体的电流与导体的电阻不成反比．原因是改变电阻箱$\\mathrm{R_{1}}$的阻值时，应该保持电阻箱$\\mathrm{R_{1}}$两端的电压不变．<br>（2）根据表中的测量数据，第一次测量中，电源电压$U=U_{1}+U_{2}=I_{1}R_{1}+I_{1}R_{2}=0.3\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }+0.3\\,\\mathrm{A}\\times R_{2}=1.5\\,\\mathrm{V}+0.3\\,\\mathrm{A}\\times R_{2}$第二次测量中，电源电压$U=U_{1}$′+$\\mathrm{U_{2}}$′$=I_{2}R_{1}+I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }+0.2\\,\\mathrm{A}\\times R_{2}=2\\,\\mathrm{V}+0.2\\,\\mathrm{A}\\times R_{2}$根据以上两个式子解出$R_{2}=5\\,\\mathrm{\\Omega }$，将$R_{2}=5\\,\\mathrm{\\Omega }$带入到上式中得到电源电压$U=U=U_{1}+U_{2}=1.5\\,\\mathrm{V}+0.3\\,\\mathrm{A}\\times R_{2}=1.5\\,\\mathrm{V}+0.3\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$．<br>考点： 探究电流跟电阻的关系</i></p>",
+  "answerIsImage": false,
+  "stemText": "（3分）如图所示电路，电源电压恒定。某同学用该电路验证“在导体两端的电压一定时，通过导体的电流与导体的电阻成反比”。他多次只改变电阻箱$\\mathrm{R_{1}}$的阻值，测得相应的电流值，如下表所示。\n[图][图]\n（1）根据表中数据，通过导体的电流与导体的电阻____（选填“成”或“不成”）反比，其原因是____。\n（2）此实验中，电源电压为_____V。",
+  "answerText": "(1)不成，没有控制$\\mathrm{R_{1}}$两端电压不变 (2)3 解析试题分析：探究“电流跟电压、电阻的关系”实验重点的是考查控制变量法，研究电流跟电压关系时，控制电阻不变，研究电流跟电阻关系时要保持电压不变．根据表中的数据首先求出$\\mathrm{R_{2}}$的阻值，再根据欧姆定律求出电源电压．\n（1）本实验应该调节滑动变阻器，保持电压表示数不变，研究电流跟电阻的关系；\n根据表中数据，通过导体的电流与导体的电阻不成反比．原因是改变电阻箱$\\mathrm{R_{1}}$的阻值时，应该保持电阻箱$\\mathrm{R_{1}}$两端的电压不变．\n（2）根据表中的测量数据，第一次测量中，电源电压$U=U_{1}+U_{2}=I_{1}R_{1}+I_{1}R_{2}=0.3\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }+0.3\\,\\mathrm{A}\\times R_{2}=1.5\\,\\mathrm{V}+0.3\\,\\mathrm{A}\\times R_{2}$第二次测量中，电源电压$U=U_{1}$′+$\\mathrm{U_{2}}$′$=I_{2}R_{1}+I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }+0.2\\,\\mathrm{A}\\times R_{2}=2\\,\\mathrm{V}+0.2\\,\\mathrm{A}\\times R_{2}$根据以上两个式子解出$R_{2}=5\\,\\mathrm{\\Omega }$，将$R_{2}=5\\,\\mathrm{\\Omega }$带入到上式中得到电源电压$U=U=U_{1}+U_{2}=1.5\\,\\mathrm{V}+0.3\\,\\mathrm{A}\\times R_{2}=1.5\\,\\mathrm{V}+0.3\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$．\n考点： 探究电流跟电阻的关系",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ad/b/1qtjm2.jpg",
+      "local": "images/9b/9ba46666438f1393087bff970f12272070437b32.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/b8/5/aifrt3.jpg",
+      "local": "images/ee/eed06830ed20d9f80fd4fd3473f0808ae5eae97a.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_71d1b1e510e616d37df8a2ac5a822c34",
+  "textHash": "7e957ba42ece1771a016",
+  "crawledAt": "2026-12-12T09:30:38.864Z"
+}

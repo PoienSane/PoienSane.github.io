@@ -1,0 +1,129 @@
+{
+  "id": "d5676bd73455fa424beee45da1ec8d3f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小芳的妈妈新买一个养生壶，它有低、中、高三个加热档位，下图是该养生壶内部简化电路图，R1、R2都是加热电阻，且R2＜R1，养生壶的部分参数如下表格所示。[$\\rho$水＝$1.0\\times 103\\,\\mathrm{kg/m}3$；c水＝$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]，求</p></strong><table><tbody><tr><td><p>额定容量</p></td><td><p>$1\\,\\mathrm{L}$</p></td></tr><tr><td><p>额定电压</p></td><td><p>$220\\,\\mathrm{V}$</p></td></tr><tr><td><p>高温档功率</p></td><td><p>$1000\\,\\mathrm{W}$</p></td></tr><tr><td><p>中温档功率</p></td><td></td></tr><tr><td><p>低温档功率</p></td><td><p>$200\\,\\mathrm{W}$</p></td></tr></tbody></table><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_ST/SYS201908150807437519230806_ST.001.png\" width=\"191\" height=\"108\"></p><p>（1）中温档功率是多少？电阻R2的阻值是多少？</p><p>（2）在标准大气压下，将$1\\,\\mathrm{L}$水从$20^\\circ\\mathrm{C}$加热至沸腾，水吸收的热量是多少？</p><p>（3）将$1\\,\\mathrm{L}$水从$20^\\circ\\mathrm{C}$高温加热至沸腾最少的时间是$420\\,\\mathrm{s}$，此过程中养生壶的加热效率是多少？</p>",
+  "options": [],
+  "answer": "（1）$800\\,\\mathrm{W}$， $60.5\\,\\mathrm{\\Omega }$；（2）$3.36\\times 105\\,\\mathrm{J}$；（3） 80%。",
+  "analysis": "【解析】</p><p>（1）由电路图可知：当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.001.png\" width=\"18\" height=\"22\" class=\"math-img\">、<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.002.png\" width=\"18\" height=\"22\" class=\"math-img\">都闭合时，电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.003.png\" width=\"20\" height=\"22\" class=\"math-img\">、<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.004.png\" width=\"20\" height=\"22\" class=\"math-img\">并联在电路中，此时电路处于高温档，功率为$1000\\,\\mathrm{W}$，因为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.005.png\" width=\"59\" height=\"22\" class=\"math-img\">，根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.006.png\" width=\"16\" height=\"36\" class=\"math-img\">可知，当只闭合<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.001.png\" width=\"18\" height=\"22\" class=\"math-img\">时，电路总电阻最大，电路处于低温档，功率为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.007.png\" width=\"91\" height=\"22\" class=\"math-img\">，根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.006.png\" width=\"16\" height=\"36\" class=\"math-img\">可知，当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.001.png\" width=\"18\" height=\"22\" class=\"math-img\">断开，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.002.png\" width=\"18\" height=\"22\" class=\"math-img\">闭合时，电路总电阻居中，电路处于中温档，此时的功率为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.008.png\" width=\"313\" height=\"22\">，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.009.png\" width=\"40\" height=\"22\" class=\"math-img\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.006.png\" width=\"16\" height=\"36\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.010.png\" width=\"47\" height=\"36\" class=\"math-img\">$=60.5$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.011.png\" width=\"13\" height=\"19\" class=\"math-img\">；</p><p>（2）$1\\,\\mathrm{L}$水的质量：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.012.png\" width=\"117\" height=\"22\" class=\"math-img\">1.0<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.013.png\" width=\"48\" height=\"23\" class=\"math-img\">kg/<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.014.png\" width=\"43\" height=\"23\" class=\"math-img\">1<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.015.png\" width=\"82\" height=\"23\" class=\"math-img\">$=1\\,\\mathrm{kg}$，水吸收的热量为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.016.png\" width=\"133\" height=\"22\" class=\"math-img\">4.2<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.017.png\" width=\"118\" height=\"23\" class=\"math-img\">)<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.018.png\" width=\"22\" height=\"19\" class=\"math-img\">$1\\,\\mathrm{kg}$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.018.png\" width=\"22\" height=\"19\" class=\"math-img\">(100<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.019.png\" width=\"76\" height=\"19\" class=\"math-img\">$=3.36$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.020.png\" width=\"55\" height=\"23\" class=\"math-img\">；</p><p>（3）$420\\,\\mathrm{s}$内养生壶消耗的电能：W=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.021.png\" width=\"44\" height=\"22\" class=\"math-img\">$=1000\\,\\mathrm{W}$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.018.png\" width=\"22\" height=\"19\" class=\"math-img\">$420\\,\\mathrm{s}=4.2$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.020.png\" width=\"55\" height=\"23\" class=\"math-img\">，此过程养生壶的加热效率是:<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.022.png\" width=\"50\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.023.png\" width=\"66\" height=\"39\" class=\"math-img\">$=80$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.024.png\" width=\"17\" height=\"19\" class=\"math-img\">.</p>",
+  "answerIsImage": false,
+  "stemText": "小芳的妈妈新买一个养生壶，它有低、中、高三个加热档位，下图是该养生壶内部简化电路图，R1、R2都是加热电阻，且R2＜R1，养生壶的部分参数如下表格所示。[$\\rho$水＝$1.0\\times 103\\,\\mathrm{kg/m}3$；c水＝$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]，求\n额定容量\n | $1\\,\\mathrm{L}$\n | \n额定电压\n | $220\\,\\mathrm{V}$\n | \n高温档功率\n | $1000\\,\\mathrm{W}$\n | \n中温档功率\n | | \n低温档功率\n | $200\\,\\mathrm{W}$\n | \n[图]\n（1）中温档功率是多少？电阻R2的阻值是多少？\n（2）在标准大气压下，将$1\\,\\mathrm{L}$水从$20^\\circ\\mathrm{C}$加热至沸腾，水吸收的热量是多少？\n（3）将$1\\,\\mathrm{L}$水从$20^\\circ\\mathrm{C}$高温加热至沸腾最少的时间是$420\\,\\mathrm{s}$，此过程中养生壶的加热效率是多少？",
+  "answerText": "（1）$800\\,\\mathrm{W}$， $60.5\\,\\mathrm{\\Omega }$；（2）$3.36\\times 105\\,\\mathrm{J}$；（3） 80%。 【解析】\n（1）由电路图可知：当[图]、[图]都闭合时，电阻[图]、[图]并联在电路中，此时电路处于高温档，功率为$1000\\,\\mathrm{W}$，因为[图]，根据P=[图]可知，当只闭合[图]时，电路总电阻最大，电路处于低温档，功率为：[图]，根据P=[图]可知，当[图]断开，[图]闭合时，电路总电阻居中，电路处于中温档，此时的功率为：[图]，[图]\n[图]$=$[图]$=60.5$[图]；\n（2）$1\\,\\mathrm{L}$水的质量：[图]1.0[图]kg/[图]1[图]$=1\\,\\mathrm{kg}$，水吸收的热量为：[图]4.2[图])[图]$1\\,\\mathrm{kg}$[图](100[图]$=3.36$[图]；\n（3）$420\\,\\mathrm{s}$内养生壶消耗的电能：W=[图]$=1000\\,\\mathrm{W}$[图]$420\\,\\mathrm{s}=4.2$[图]，此过程养生壶的加热效率是:[图]$=$[图]$=80$[图].",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_ST/SYS201908150807437519230806_ST.001.png",
+      "local": "images/c2/c2a76e1a693306c1791a325dc5ac595a6e6878e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.001.png",
+      "local": "images/ad/ad8578589d0c07ed8489689d436aba8a1209a004.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.002.png",
+      "local": "images/1e/1e84cd4b2ec60a364f90d4aace93d33256a8138d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.003.png",
+      "local": "images/a3/a3eb93634f88f8b61229972246d456890086706a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.004.png",
+      "local": "images/36/36707d54d01e3f8bb436e1694f15daf9a43e33bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.005.png",
+      "local": "images/52/52ef6c781db13841061106f8f5fd9c48c5a5e222.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.006.png",
+      "local": "images/30/307001561286115526c5e164f459b6355e4bc52f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.007.png",
+      "local": "images/ca/ca7053023d32a430b50767c5e67be6653e1359c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.008.png",
+      "local": "images/64/64b2bd8f855308329888751f3039e97bbbd8e077.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.009.png",
+      "local": "images/27/2767abdccc43646bf5b41cdc56f7d9b31bb04e51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.010.png",
+      "local": "images/dd/dd9325ca867cbe3165e85d652bfbfd21274323d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.011.png",
+      "local": "images/7f/7fdaaa1b3853e942b7dc2fa2b3f3f56c1677a88d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.012.png",
+      "local": "images/c0/c0b3b74d613abf988d1430dc545b65a2d6d7d57f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.013.png",
+      "local": "images/4c/4c87edd490979385d98f19bbf9c1c65b6ff1d838.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.014.png",
+      "local": "images/fd/fdf2e0f091f1792abee2e7b4f3e884577668b3db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.015.png",
+      "local": "images/cb/cb37b76592133d230447f7f544fe1de34107f0ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.016.png",
+      "local": "images/f6/f638fd20e1060699f382b89291860759b328d806.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.017.png",
+      "local": "images/3e/3e6e2edcf3954632ac2092e8e437acb975508ab4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.018.png",
+      "local": "images/95/958dc06442b1687a7e2d421ba368b7c8af719b2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.019.png",
+      "local": "images/b6/b6f0f444ddc2db74967b4d55e535f27ea992daf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.020.png",
+      "local": "images/15/156cc5201e301b0be0d9293a5fdab0f8a4c03a21.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.021.png",
+      "local": "images/5b/5bbdfaa8313b3d1bdf532542a82344aae1db8e0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.022.png",
+      "local": "images/b4/b4f9db9b92fd2ab618499b17d16ddad87a33082b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.023.png",
+      "local": "images/da/da8affcd4222b455952156739e897a2d503dd3ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/15/08/d24af2a1/SYS201908150807437519230806_DA/SYS201908150807437519230806_DA.024.png",
+      "local": "images/7e/7e113f584dcfb1e9858adb6694e24da2a66ff114.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d5676bd73455fa424beee45da1ec8d3f",
+  "textHash": "421b48aa0797257d6b99",
+  "crawledAt": "2026-12-11T14:02:19.966Z"
+}

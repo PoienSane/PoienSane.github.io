@@ -1,0 +1,41 @@
+{
+  "id": "13a83343ea71491e398abc3d93602cf8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5285ace028b55.png\">小李家新安装了一台电热水器，电热水器的铭牌如图甲所示，若自来水的温度是$20^\\circ\\mathrm{C}$，充满水后，小明将温度调到如图乙所示的位置，接通电源，加热指示灯亮；达到设定温度时，加热指示灯熄灭．<br>（1）该热水器正常工作是，通过的电流是多少？<br>（2）热水器正常工作时，若不考虑热量损失，从接通电源到指示灯熄灭需要多少时间？</p>",
+  "options": [],
+  "answer": "解：（1）通过的电流是<img src=\"https://thumb.zyjl.cn/pic5/latex/377512.png\">．<br>答：通过的电流是$9.1\\,\\mathrm{A}$．<br>（2）水吸收的热量$Q=cm$（$t-t_{0}$）$=c\\rho V$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J/kg}\\cdot ^\\circ\\mathrm{C}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 40\\times 10^{-3}\\,\\mathrm{m^{3}}\\times$（$70^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 10^{6}\\,\\mathrm{J}$．<br>所以t=<img src=\"https://thumb.zyjl.cn/pic5/latex/377513.png\">．<br>答：从接通电源到指示灯熄灭需要$4200\\,\\mathrm{s}$．<br>分析：（1）已知电热水器额定电压和额定功率，根据$P=UI$可求电流．<br>（2）先根据吸热公式求出水吸收的热量，就等于消耗的电能，再根据$W=Pt$计算通电时间．<br>点评：本题考查电功率的计算，水吸热的计算，以及电功率公式变形的应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]小李家新安装了一台电热水器，电热水器的铭牌如图甲所示，若自来水的温度是$20^\\circ\\mathrm{C}$，充满水后，小明将温度调到如图乙所示的位置，接通电源，加热指示灯亮；达到设定温度时，加热指示灯熄灭．\n（1）该热水器正常工作是，通过的电流是多少？\n（2）热水器正常工作时，若不考虑热量损失，从接通电源到指示灯熄灭需要多少时间？",
+  "answerText": "解：（1）通过的电流是[图]．\n答：通过的电流是$9.1\\,\\mathrm{A}$．\n（2）水吸收的热量$Q=cm$（$t-t_{0}$）$=c\\rho V$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J/kg}\\cdot ^\\circ\\mathrm{C}\\times 1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 40\\times 10^{-3}\\,\\mathrm{m^{3}}\\times$（$70^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 10^{6}\\,\\mathrm{J}$．\n所以t=[图]．\n答：从接通电源到指示灯熄灭需要$4200\\,\\mathrm{s}$．\n分析：（1）已知电热水器额定电压和额定功率，根据$P=UI$可求电流．\n（2）先根据吸热公式求出水吸收的热量，就等于消耗的电能，再根据$W=Pt$计算通电时间．\n点评：本题考查电功率的计算，水吸热的计算，以及电功率公式变形的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5285ace028b55.png",
+      "local": "images/25/257c19d0b3f85f032b80f1a7ab3361e68194a103.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/377512.png",
+      "local": "images/30/303a495ad74ffa7217af3b2cbad7b2948ca2bea1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/377513.png",
+      "local": "images/66/66ec6e69c83de91f4c5965ea4dafdc4916ca2ece.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_13a83343ea71491e398abc3d93602cf8",
+  "textHash": "d05b4425db72d095e7a0",
+  "crawledAt": "2026-12-11T14:06:24.696Z"
+}

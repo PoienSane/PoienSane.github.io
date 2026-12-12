@@ -1,0 +1,53 @@
+{
+  "id": "65c470c992a69e1efa3941907323eaf1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年江苏省无锡市天一实验学校中考物理一模试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "目前市场上卖的一种电动自动车，是用一个电瓶（即蓄电池）来驱动的，已知一电动自动车的规格如下：<br><table><tbody><tr><td>型号</td><td>额定电压</td><td>额定电流</td><td>最大载重</td><td>最大时速</td><td>自重</td></tr><tr><td>X2004HGx</td><td>$36\\,\\mathrm{V}$</td><td>$5\\,\\mathrm{A}$</td><td>$55\\,\\mathrm{kg}$</td><td>$20\\,\\mathrm{km/h}$</td><td>$20\\,\\mathrm{kg}$</td></tr></tbody></table>（1）请你写出电瓶车在下列使用过程中的能量转化<br>电瓶充电：______；电瓶车行驶过程中：______．<br>（2）当某人满载匀速行驶1小时，克服摩擦做的功是多少？（已知他所受的阻力是总车重的0.04倍） （$g=10\\,\\mathrm{N/kg}$）<br>（3）此电动车的效率是多少？<br>（4）如果用汽油机驱动它，效率为40%，需要多少汽油？（已知汽油的热值是$q=4.6\\times 10^{7}\\,\\mathrm{J/kg}$）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电动自行车的动力是靠电瓶来提供的；电动自行车充电的过程是将电能转化为化学能的过程；电动自行车行驶过程是电瓶放电的过程，将化学能转化为电能，再将电能转化为电动自行车运动时的机械能；<br>（2）根据车的质量和最大载重量求出其总重力，然后可知他所受的阻力，根据$s=vt$可求出克服阻力所走的距离，然后利用$W=fs$即可求出克服摩擦做的功．<br>（3）克服摩擦力做的功与消耗电能的比值就是此电动车的效率．<br>（4）根据公式$Q=qm$可求汽油释放的能量，克服摩擦力做的功与汽油释放的能量的比值就是汽油机的效率，根据此等式求出消耗汽油的质量．<br><em>解答：</em>解：（1）①电动自行车充电的过程：电能转化为化学能；<br>②电动自行车行驶的过程是放电的过程：化学能转化为电能，电能再转化为机械能；<br>故答案为：电能转化为化学能；化学能转化为电能，电能再转化为机械能．<br>（2）车总重$G=mg=$（$55\\,\\mathrm{kg}+20\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=750\\,\\mathrm{N}$，$f=0.04G=0.04\\times 750\\,\\mathrm{N}=30\\,\\mathrm{N}$，$v=20\\,\\mathrm{km/h}$，$t=1\\,\\mathrm{h}$，<br>$s=vt=20\\,\\mathrm{km/h}\\times 1\\,\\mathrm{h}=20\\,\\mathrm{km}=2\\times 10^{4}\\,\\mathrm{m}$，<br>$W=fs=30\\,\\mathrm{N}\\times 2\\times 10^{4}\\,\\mathrm{m}=6\\times 10^{5}\\,\\mathrm{J}$．<br>答：克服摩擦做的功是$6\\times 10^{5}\\,\\mathrm{J}$．<br>（3）车的额定功率$P=UI=36\\,\\mathrm{V}\\times 5\\,\\mathrm{A}=180\\,\\mathrm{W}$；<br>$1\\,\\mathrm{h}$内此车所消耗的电能是$W_{1}=Pt=180\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=6.48\\times 10^{5}\\,\\mathrm{J}$．<br>电动自行车的效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/1.png\">$\\approx 92.6\\%$；<br>答：此电动车的效率是92.6%．<br>（4）燃烧汽油的效率为$\\eta _{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/3.png\">；<br>所以消耗汽油的质量为m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/5.png\">$\\approx 0.033\\,\\mathrm{kg}$．<br>答：消耗汽油$0.033\\,\\mathrm{kg}$．<br><em>点评：</em>电动自行车是我们生活中比较常见的交通工具，电动自行车用到了很多物理知识，也是中考的一个热点，需要引起我们的注意．本题考查重力、摩擦力、路程、做功、额定功率、效率等的计算，关键是公式及其变形的灵活运用，要学会从题目所给信息中找到有用的数据，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "目前市场上卖的一种电动自动车，是用一个电瓶（即蓄电池）来驱动的，已知一电动自动车的规格如下：\n型号 | 额定电压 | 额定电流 | 最大载重 | 最大时速 | 自重 | \nX2004HGx | $36\\,\\mathrm{V}$ | $5\\,\\mathrm{A}$ | $55\\,\\mathrm{kg}$ | $20\\,\\mathrm{km/h}$ | $20\\,\\mathrm{kg}$ | \n（1）请你写出电瓶车在下列使用过程中的能量转化\n电瓶充电：______；电瓶车行驶过程中：______．\n（2）当某人满载匀速行驶1小时，克服摩擦做的功是多少？（已知他所受的阻力是总车重的0.04倍） （$g=10\\,\\mathrm{N/kg}$）\n（3）此电动车的效率是多少？\n（4）如果用汽油机驱动它，效率为40%，需要多少汽油？（已知汽油的热值是$q=4.6\\times 10^{7}\\,\\mathrm{J/kg}$）",
+  "answerText": "分析：（1）电动自行车的动力是靠电瓶来提供的；电动自行车充电的过程是将电能转化为化学能的过程；电动自行车行驶过程是电瓶放电的过程，将化学能转化为电能，再将电能转化为电动自行车运动时的机械能；\n（2）根据车的质量和最大载重量求出其总重力，然后可知他所受的阻力，根据$s=vt$可求出克服阻力所走的距离，然后利用$W=fs$即可求出克服摩擦做的功．\n（3）克服摩擦力做的功与消耗电能的比值就是此电动车的效率．\n（4）根据公式$Q=qm$可求汽油释放的能量，克服摩擦力做的功与汽油释放的能量的比值就是汽油机的效率，根据此等式求出消耗汽油的质量．\n解答：解：（1）①电动自行车充电的过程：电能转化为化学能；\n②电动自行车行驶的过程是放电的过程：化学能转化为电能，电能再转化为机械能；\n故答案为：电能转化为化学能；化学能转化为电能，电能再转化为机械能．\n（2）车总重$G=mg=$（$55\\,\\mathrm{kg}+20\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=750\\,\\mathrm{N}$，$f=0.04G=0.04\\times 750\\,\\mathrm{N}=30\\,\\mathrm{N}$，$v=20\\,\\mathrm{km/h}$，$t=1\\,\\mathrm{h}$，\n$s=vt=20\\,\\mathrm{km/h}\\times 1\\,\\mathrm{h}=20\\,\\mathrm{km}=2\\times 10^{4}\\,\\mathrm{m}$，\n$W=fs=30\\,\\mathrm{N}\\times 2\\times 10^{4}\\,\\mathrm{m}=6\\times 10^{5}\\,\\mathrm{J}$．\n答：克服摩擦做的功是$6\\times 10^{5}\\,\\mathrm{J}$．\n（3）车的额定功率$P=UI=36\\,\\mathrm{V}\\times 5\\,\\mathrm{A}=180\\,\\mathrm{W}$；\n$1\\,\\mathrm{h}$内此车所消耗的电能是$W_{1}=Pt=180\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=6.48\\times 10^{5}\\,\\mathrm{J}$．\n电动自行车的效率$\\eta =$[图]$=$[图]$\\approx 92.6\\%$；\n答：此电动车的效率是92.6%．\n（4）燃烧汽油的效率为$\\eta _{1}=$[图]$=$[图]；\n所以消耗汽油的质量为m=[图]$=$[图]$\\approx 0.033\\,\\mathrm{kg}$．\n答：消耗汽油$0.033\\,\\mathrm{kg}$．\n点评：电动自行车是我们生活中比较常见的交通工具，电动自行车用到了很多物理知识，也是中考的一个热点，需要引起我们的注意．本题考查重力、摩擦力、路程、做功、额定功率、效率等的计算，关键是公式及其变形的灵活运用，要学会从题目所给信息中找到有用的数据，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/0.png",
+      "local": "images/9c/9c417c87fa601ee2e55be069321566504f772cd5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/1.png",
+      "local": "images/8d/8db93dcc7fe9e12f8469139b219dc033ae6d80f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/2.png",
+      "local": "images/93/931363aaea4db32cf61758dcfeba370f7ae3b49d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/3.png",
+      "local": "images/48/48220dc1a2baf7b5341d6f7583aa2405a8378c62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/4.png",
+      "local": "images/0b/0b40d4d1736f80edbf684f18c8fa08a25b7ef619.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409150117000456/SYS201310240915011700045034_DA/5.png",
+      "local": "images/21/216fda9f7e16732b8227c23557cab12051008c38.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_65c470c992a69e1efa3941907323eaf1",
+  "textHash": "89b6f3d4a5d4b1eddae9",
+  "crawledAt": "2026-12-11T13:50:24.975Z"
+}

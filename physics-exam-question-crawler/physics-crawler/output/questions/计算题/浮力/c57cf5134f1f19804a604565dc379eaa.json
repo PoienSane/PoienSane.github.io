@@ -1,0 +1,33 @@
+{
+  "id": "c57cf5134f1f19804a604565dc379eaa",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>“曹冲称象”是家喻户晓的典故，某校科技小组模仿这一现象，制作了一把“浮力秤”。将厚底直筒形状的玻璃杯浸入水中，如图所示，已知玻璃杯的质量为2009,底面积为$30\\,\\mathrm{cm^{2}}$，高度为$15\\,\\mathrm{cm}$。</p> <p>求(1)将杯子开口向上竖直放入水中时(水未进入杯内)，杯子受到的浮力。</p> <p> (2)此时杯子浸入水中的深度(即为该浮力秤的零刻度位置)。</p> <p>(3)此浮力秤的最大称量(即量程)。</p> <p><img src=\"https://thumb.zyjl.cn/pic1/2005/42/14/15/200542141560043172573521.files/image001.jpg\" width=\"139\" height=\"98\"></p>",
+  "options": [],
+  "answer": "（1）杯子受到的浮力 $F_{\\text{浮}}=G=mg=0.2\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=1.96\\,\\mathrm{N}$</p> <p>（2）此时杯子浸入水中的深度为$6.67\\,\\mathrm{cm}$</p> <p>$F_{\\text{浮}}=\\rho ghs$ $h=1.96\\,\\mathrm{N}/1000\\times 9.8\\times 30\\times 10^{-4}=0.067\\,\\mathrm{m}=6.67\\,\\mathrm{cm}$ </p> <p>（3）此浮力秤的最大称量为$2.45\\,\\mathrm{N}$</p> <p>$F_{\\text{浮最大}}=G_{\\text{杯}}+G_{\\text{物}}$ $\\rho _{\\text{水}}gsh=$ $G_{\\text{杯}}+G_{\\text{物}}$</p> <p>$G_{\\text{物}}=1000\\times 9.8\\times 30\\times 10^{-4}\\times 0.15-1.96=2.45\\,\\mathrm{N}$",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "“曹冲称象”是家喻户晓的典故，某校科技小组模仿这一现象，制作了一把“浮力秤”。将厚底直筒形状的玻璃杯浸入水中，如图所示，已知玻璃杯的质量为2009,底面积为$30\\,\\mathrm{cm^{2}}$，高度为$15\\,\\mathrm{cm}$。\n 求(1)将杯子开口向上竖直放入水中时(水未进入杯内)，杯子受到的浮力。\n (2)此时杯子浸入水中的深度(即为该浮力秤的零刻度位置)。\n (3)此浮力秤的最大称量(即量程)。\n [图]",
+  "answerText": "（1）杯子受到的浮力 $F_{\\text{浮}}=G=mg=0.2\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=1.96\\,\\mathrm{N}$\n （2）此时杯子浸入水中的深度为$6.67\\,\\mathrm{cm}$\n $F_{\\text{浮}}=\\rho ghs$ $h=1.96\\,\\mathrm{N}/1000\\times 9.8\\times 30\\times 10^{-4}=0.067\\,\\mathrm{m}=6.67\\,\\mathrm{cm}$ \n （3）此浮力秤的最大称量为$2.45\\,\\mathrm{N}$\n $F_{\\text{浮最大}}=G_{\\text{杯}}+G_{\\text{物}}$ $\\rho _{\\text{水}}gsh=$ $G_{\\text{杯}}+G_{\\text{物}}$\n $G_{\\text{物}}=1000\\times 9.8\\times 30\\times 10^{-4}\\times 0.15-1.96=2.45\\,\\mathrm{N}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2005/42/14/15/200542141560043172573521.files/image001.jpg",
+      "local": "images/2b/2b9648d53ed50023847ecfacdca5de121202a0d1.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c57cf5134f1f19804a604565dc379eaa",
+  "textHash": "4c7456196b369ba42c02",
+  "crawledAt": "2026-12-12T10:01:31.561Z"
+}

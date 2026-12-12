@@ -1,0 +1,73 @@
+{
+  "id": "abd6becbfab92e76d8f631de628727a7",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5285185585513.png\">如图所示电路，电源两端电压$U=8\\,\\mathrm{V}$，且保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为$8\\,\\mathrm{\\Omega }$，L为标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，不考虑灯丝电阻随温度的变化．滑动变阻器$\\mathrm{R_{2}}$的阻值范围是0～$20\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$，闭合开关S后，要求灯L两端的电压不超过额定电压，且两电表的示数均不超过各自的量程，则小灯泡L消耗电功率的变化范围是________W．</p>",
+  "options": [],
+  "answer": "0.75～1.92",
+  "analysis": "分析：（1）根据$P=UI$求出灯泡的额定电流，利用欧姆定律求出灯泡的电阻，根据电阻的串联和欧姆定律求出滑动变阻器接入电路中的电阻为0时电路中的电流，根据串联电路的电流特点和灯泡的额定电流、电流表的量程确定电路中的最大电流，利用$P=I^{2}R$求出灯泡消耗的最大功率；<br>（2）根据电阻的串联和欧姆定律求出滑动变阻器接入电路中的电阻最大时电路中的电流，利用欧姆定律求出滑动变阻器两端的电压结合电压表的量程确定电压表的示数为3时灯泡的实际功率最小，根据串联电路的电压特点求出灯泡和$\\mathrm{R_{1}}$两端的电压，利用电阻的串联和欧姆定律求出电路中的最小电流，利用$P=I^{2}R$求出灯泡消耗的最小功率，进一步得出小灯泡L消耗电功率的变化范围．<br>解答：（1）根据$P=UI$可得，灯泡的额定电流：<br>$I_{\\text{L额}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203248.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119171.png\">$=0.5\\,\\mathrm{A}$，<br>根据欧姆定律可得，灯泡的电阻：<br>$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203249.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19022.png\">$=12\\,\\mathrm{\\Omega }$；<br>当滑动变阻器接入电路中的电阻为0时，<br>∵串联电路中的总电阻等于各分电阻之和，<br>∴此时电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/228960.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425550.png\">$=0.4\\,\\mathrm{A}$，<br>∵串联电路中各处的电流相等，且电压表的量程为0～$0.6\\,\\mathrm{A}$，<br>∴电路中的最大电流$I_{max}=0.4\\,\\mathrm{A}$，<br>小灯泡L消耗的最大电功率：<br>$P_{Lmax}=$（$I_{max}$）$^{2}R_{L}=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=1.92\\,\\mathrm{W}$；<br>（2）当滑动变阻器接入电路中的电阻最大时，电路中的电流：<br>I′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425551.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425552.png\">$=0.2\\,\\mathrm{A}$，<br>滑动变阻器两端的电压：<br>$U_{L}=I$′$R_{2}=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$＞$3\\,\\mathrm{V}$，<br>∴当电压表的示数为$3\\,\\mathrm{V}$时，灯泡消耗的电功率最小，<br>此时灯泡与$\\mathrm{R_{1}}$两端的电压：<br>$U_{L1}=U-U_{2}$′$=8\\,\\mathrm{V}-3\\,\\mathrm{V}=5\\,\\mathrm{V}$，<br>电路中的电流：<br>$I_{min}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425553.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425554.png\">$=0.25\\,\\mathrm{A}$，<br>小灯泡L消耗的最小电功率：<br>$P_{Lmin}=$（$I_{min}$）$^{2}R_{L}=$（$0.25\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$，<br>∴小灯泡L消耗电功率的变化范围是$0.75\\,\\mathrm{W}$～$1.92\\,\\mathrm{W}$．<br>故答案为：0.75～1.92．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额定电流和电流表的量程、滑动变阻器接入电路中的电阻为0时电路中的电流确定灯泡消耗的最大电功率，根据电压表的量程和滑动变阻器接入电路中的电阻最大时滑动变阻器两端的电压确定灯泡的最小电功率．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，电源两端电压$U=8\\,\\mathrm{V}$，且保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为$8\\,\\mathrm{\\Omega }$，L为标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，不考虑灯丝电阻随温度的变化．滑动变阻器$\\mathrm{R_{2}}$的阻值范围是0～$20\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$，闭合开关S后，要求灯L两端的电压不超过额定电压，且两电表的示数均不超过各自的量程，则小灯泡L消耗电功率的变化范围是________W．",
+  "answerText": "0.75～1.92 分析：（1）根据$P=UI$求出灯泡的额定电流，利用欧姆定律求出灯泡的电阻，根据电阻的串联和欧姆定律求出滑动变阻器接入电路中的电阻为0时电路中的电流，根据串联电路的电流特点和灯泡的额定电流、电流表的量程确定电路中的最大电流，利用$P=I^{2}R$求出灯泡消耗的最大功率；\n（2）根据电阻的串联和欧姆定律求出滑动变阻器接入电路中的电阻最大时电路中的电流，利用欧姆定律求出滑动变阻器两端的电压结合电压表的量程确定电压表的示数为3时灯泡的实际功率最小，根据串联电路的电压特点求出灯泡和$\\mathrm{R_{1}}$两端的电压，利用电阻的串联和欧姆定律求出电路中的最小电流，利用$P=I^{2}R$求出灯泡消耗的最小功率，进一步得出小灯泡L消耗电功率的变化范围．\n解答：（1）根据$P=UI$可得，灯泡的额定电流：\n$I_{\\text{L额}}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n根据欧姆定律可得，灯泡的电阻：\n$R_{L}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n当滑动变阻器接入电路中的电阻为0时，\n∵串联电路中的总电阻等于各分电阻之和，\n∴此时电路中的电流：\nI=[图]$=$[图]$=0.4\\,\\mathrm{A}$，\n∵串联电路中各处的电流相等，且电压表的量程为0～$0.6\\,\\mathrm{A}$，\n∴电路中的最大电流$I_{max}=0.4\\,\\mathrm{A}$，\n小灯泡L消耗的最大电功率：\n$P_{Lmax}=$（$I_{max}$）$^{2}R_{L}=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=1.92\\,\\mathrm{W}$；\n（2）当滑动变阻器接入电路中的电阻最大时，电路中的电流：\nI′$=$[图]$=$[图]$=0.2\\,\\mathrm{A}$，\n滑动变阻器两端的电压：\n$U_{L}=I$′$R_{2}=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$＞$3\\,\\mathrm{V}$，\n∴当电压表的示数为$3\\,\\mathrm{V}$时，灯泡消耗的电功率最小，\n此时灯泡与$\\mathrm{R_{1}}$两端的电压：\n$U_{L1}=U-U_{2}$′$=8\\,\\mathrm{V}-3\\,\\mathrm{V}=5\\,\\mathrm{V}$，\n电路中的电流：\n$I_{min}=$[图]$=$[图]$=0.25\\,\\mathrm{A}$，\n小灯泡L消耗的最小电功率：\n$P_{Lmin}=$（$I_{min}$）$^{2}R_{L}=$（$0.25\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$，\n∴小灯泡L消耗电功率的变化范围是$0.75\\,\\mathrm{W}$～$1.92\\,\\mathrm{W}$．\n故答案为：0.75～1.92．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额定电流和电流表的量程、滑动变阻器接入电路中的电阻为0时电路中的电流确定灯泡消耗的最大电功率，根据电压表的量程和滑动变阻器接入电路中的电阻最大时滑动变阻器两端的电压确定灯泡的最小电功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5285185585513.png",
+      "local": "images/30/301e4d9bca762cb4ce4247ab38734df75cecb1c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203248.png",
+      "local": "images/d3/d36778077ed35b44f53e707820b01c4357c6b800.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119171.png",
+      "local": "images/5d/5d7a1d36cde59aa60db2d2ceddb632cc79171ee7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203249.png",
+      "local": "images/40/4055c5c38fa5fb519d33aee601fc8ce73633678a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19022.png",
+      "local": "images/5c/5c94dcec2d441268200979fec07fc697e53b3314.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228960.png",
+      "local": "images/a0/a099f201a75cbfd9a28efa802067e845387b95ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425550.png",
+      "local": "images/15/15c2cb7e7ec86a73e61e700c21fa91a7c01dfbc6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425551.png",
+      "local": "images/31/31c39d068785ea114c15539dfb89d0d318ec418a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425552.png",
+      "local": "images/bd/bd9cc6da754d2097f79bab4f66cfbb35206102b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425553.png",
+      "local": "images/f3/f3dfa18fbd1f17f6b3ca7dd9e8be354265391b82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425554.png",
+      "local": "images/4a/4ad9ffc5dd20bd33f9c614d96378dc965bbea65f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_abd6becbfab92e76d8f631de628727a7",
+  "textHash": "e847af5c1b7dac32e7ec",
+  "crawledAt": "2026-12-12T08:50:37.868Z"
+}

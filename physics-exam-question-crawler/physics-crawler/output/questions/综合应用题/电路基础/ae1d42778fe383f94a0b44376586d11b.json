@@ -1,0 +1,57 @@
+{
+  "id": "ae1d42778fe383f94a0b44376586d11b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528676f1c9160.png\">小明同学的玩具电动车上，有一微型直流电动机，从消耗电能方面看，其内部可等效为如图所示电路．当电动机不转时，相当于开关S置于“1”；当电动机正常工作时，相当于开关S置于“2”．电阻$\\mathrm{R_{1}}$为线圈电阻，它的功率为发热功率；电动机对外做功的功率可用电阻$\\mathrm{R_{2}}$的功率代替．<br>（1）当给它加$O.3\\,\\mathrm{V}$电压时，电动机不转，电路中的电流为$0.3\\,\\mathrm{A}$，求电阻$\\mathrm{R_{1}}$的阻值．<br>（2）当给它加$3\\,\\mathrm{V}$电压时，电动机转动，电路中的电流为$0.4\\,\\mathrm{A}$，求电动机的发热功率及对外做功的功率．<br>（3）当给它加$3\\,\\mathrm{V}$电压而电动机被卡住（电机不转）时，求发热功率．<br>（4）比较（2）、（3）两个发热功率，你认为电动机正常工作时若被卡住，对电动机会产生什么危害？</p>",
+  "options": [],
+  "answer": "解：（1）当给它加$O.3\\,\\mathrm{V}$电压时（$U=0.3\\,\\mathrm{V}$），电动机不转，电路中的电流为$0.3\\,\\mathrm{A}$（$I=0.3\\,\\mathrm{A}$），<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/288405.png\">$=1\\,\\mathrm{\\Omega }$．<br>（2）当给它加$3\\,\\mathrm{V}$电压时，电阻$\\mathrm{R_{1}}$与电阻$\\mathrm{R_{2}}$串联，电路中的电流为$0.4\\,\\mathrm{A}$，<br>电阻$\\mathrm{R_{1}}$的发热功率：$P_{1}=I^{2}R_{1}=$（$O.4\\,\\mathrm{A}$）$^{2}\\times 1\\,\\mathrm{\\Omega }=O.16\\,\\mathrm{W}$，<br>电源输出功率：$P=UI=3\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=1.2\\,\\mathrm{W}$，<br>对外做功的功率：$P_{2}=P-P_{1}=1.2\\,\\mathrm{W}-0.16\\,\\mathrm{W}=1.04\\,\\mathrm{W}$．<br>（3）当给它加$3\\,\\mathrm{V}$电压而电动机被卡住时，相当于开关接1，$R_{1}=1\\,\\mathrm{\\Omega }$此时的发热功率为：<br>$P_{1}^{′}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19014.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/288406.png\">$=9\\,\\mathrm{W}$．<br>（4）因为$9\\,\\mathrm{W}$远远大于$0.16\\,\\mathrm{W}$，所以电动机正常工作时若被卡住，其发热功率将大大提高，若不及时切断电源，会使电动机温度很快升高，极易烧坏电动机．<br>答：（1）当给它加$O.3\\,\\mathrm{V}$电压时，电动机不转，电路中的电流为$0.3\\,\\mathrm{A}$，求电阻$\\mathrm{R_{1}}$的阻值为$1\\,\\mathrm{\\Omega }$．<br>（2）当给它加$3\\,\\mathrm{V}$电压时，电动机转动，电路中的电流为$0.4\\,\\mathrm{A}$，电动机的发热功率为$0.16\\,\\mathrm{W}$，对外做功的功率为$1.04\\,\\mathrm{W}$．<br>（3）当给它加$3\\,\\mathrm{V}$电压而电动机被卡住（电机不转）时，发热功率为$9\\,\\mathrm{W}$．<br>（4）当电动机被卡住其发热功率将大大提高，若不及时切断电源，会使电动机温度很快升高，极易烧坏电动机．<br>分析：本题属于开关控制题型，在解题时可使用讨论法，将一道大题化为几道小题来进行讨论分析．解题过程中可根据<img src=\"https://thumb.zyjl.cn/pic5/latex/133249.png\">求出电阻$\\mathrm{R_{1}}$的阻值，根据公式<img src=\"https://thumb.zyjl.cn/pic5/latex/288407.png\">或$P=UI$计算发热功率的大小．<br>点评：能否根据题意准确判断出开关的状态是本题的解题关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]小明同学的玩具电动车上，有一微型直流电动机，从消耗电能方面看，其内部可等效为如图所示电路．当电动机不转时，相当于开关S置于“1”；当电动机正常工作时，相当于开关S置于“2”．电阻$\\mathrm{R_{1}}$为线圈电阻，它的功率为发热功率；电动机对外做功的功率可用电阻$\\mathrm{R_{2}}$的功率代替．\n（1）当给它加$O.3\\,\\mathrm{V}$电压时，电动机不转，电路中的电流为$0.3\\,\\mathrm{A}$，求电阻$\\mathrm{R_{1}}$的阻值．\n（2）当给它加$3\\,\\mathrm{V}$电压时，电动机转动，电路中的电流为$0.4\\,\\mathrm{A}$，求电动机的发热功率及对外做功的功率．\n（3）当给它加$3\\,\\mathrm{V}$电压而电动机被卡住（电机不转）时，求发热功率．\n（4）比较（2）、（3）两个发热功率，你认为电动机正常工作时若被卡住，对电动机会产生什么危害？",
+  "answerText": "解：（1）当给它加$O.3\\,\\mathrm{V}$电压时（$U=0.3\\,\\mathrm{V}$），电动机不转，电路中的电流为$0.3\\,\\mathrm{A}$（$I=0.3\\,\\mathrm{A}$），\n$R_{1}=$[图]$=$[图]$=1\\,\\mathrm{\\Omega }$．\n（2）当给它加$3\\,\\mathrm{V}$电压时，电阻$\\mathrm{R_{1}}$与电阻$\\mathrm{R_{2}}$串联，电路中的电流为$0.4\\,\\mathrm{A}$，\n电阻$\\mathrm{R_{1}}$的发热功率：$P_{1}=I^{2}R_{1}=$（$O.4\\,\\mathrm{A}$）$^{2}\\times 1\\,\\mathrm{\\Omega }=O.16\\,\\mathrm{W}$，\n电源输出功率：$P=UI=3\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=1.2\\,\\mathrm{W}$，\n对外做功的功率：$P_{2}=P-P_{1}=1.2\\,\\mathrm{W}-0.16\\,\\mathrm{W}=1.04\\,\\mathrm{W}$．\n（3）当给它加$3\\,\\mathrm{V}$电压而电动机被卡住时，相当于开关接1，$R_{1}=1\\,\\mathrm{\\Omega }$此时的发热功率为：\n$P_{1}^{′}=$[图]$=$[图]$=9\\,\\mathrm{W}$．\n（4）因为$9\\,\\mathrm{W}$远远大于$0.16\\,\\mathrm{W}$，所以电动机正常工作时若被卡住，其发热功率将大大提高，若不及时切断电源，会使电动机温度很快升高，极易烧坏电动机．\n答：（1）当给它加$O.3\\,\\mathrm{V}$电压时，电动机不转，电路中的电流为$0.3\\,\\mathrm{A}$，求电阻$\\mathrm{R_{1}}$的阻值为$1\\,\\mathrm{\\Omega }$．\n（2）当给它加$3\\,\\mathrm{V}$电压时，电动机转动，电路中的电流为$0.4\\,\\mathrm{A}$，电动机的发热功率为$0.16\\,\\mathrm{W}$，对外做功的功率为$1.04\\,\\mathrm{W}$．\n（3）当给它加$3\\,\\mathrm{V}$电压而电动机被卡住（电机不转）时，发热功率为$9\\,\\mathrm{W}$．\n（4）当电动机被卡住其发热功率将大大提高，若不及时切断电源，会使电动机温度很快升高，极易烧坏电动机．\n分析：本题属于开关控制题型，在解题时可使用讨论法，将一道大题化为几道小题来进行讨论分析．解题过程中可根据[图]求出电阻$\\mathrm{R_{1}}$的阻值，根据公式[图]或$P=UI$计算发热功率的大小．\n点评：能否根据题意准确判断出开关的状态是本题的解题关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528676f1c9160.png",
+      "local": "images/c3/c3ad18eeb45b79e7375f50f1ddb0c8f5cb850971.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288405.png",
+      "local": "images/bc/bc75310127451ace25fd31f1ac55433027391e17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19014.png",
+      "local": "images/95/95f8eaa3ecada6cad6388730bcf756261132495c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288406.png",
+      "local": "images/07/078f04c755b6a52f424f6a5cd93dd29bbc7f5033.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/133249.png",
+      "local": "images/08/086d0766ba0ae48d703966844e01bb9e6e464c10.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288407.png",
+      "local": "images/31/3145429fdfb600426351d4aa45101f841edee685.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ae1d42778fe383f94a0b44376586d11b",
+  "textHash": "e135fdafb876e239d093",
+  "crawledAt": "2026-12-12T09:50:34.738Z"
+}

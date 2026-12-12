@@ -1,0 +1,45 @@
+{
+  "id": "e31c2fc807c02786588816ae8a444207",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bc2b08838.png\">已知电阻R为20欧．断开电键K时，电流表A的示数为0.2安；闭合电键K时，电流表A的示数为0.6安．<br>求：（1）电源电压U<br>（2）灯L的阻值．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）当断开电键K时，电流经过灯泡L，此时电流表的示数即为通过灯泡的电流，所以$I_{1}=0.2\\,\\mathrm{A}$，<br>当闭合电键K时，R连入电路中，电流表示数变化的$0.4\\,\\mathrm{A}$即为通过R的电流，所以$I_{2}=0.4\\,\\mathrm{A}$，<br>则电源电压：$U=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$；<br>（2）灯泡的阻值为：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19019.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177211.png\">$=40\\,\\mathrm{\\Omega }$．<br>答：（1）电源电压是$8\\,\\mathrm{V}$．<br>（2）灯泡L的阻值是$40\\,\\mathrm{\\Omega }$．<br>分析：（1）当断开电键K时，电流经过灯泡L，电流表示数$0.2\\,\\mathrm{A}$为通过灯泡的电流；<br>（2）闭合电键K时，电阻R和灯泡并联连入电路中，电流表示数变化的$0.4\\,\\mathrm{A}$即为通过R的电流，于是可以根据公式$U=IR$算出R两端的电压，即为电源电压；然后R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">可以算出灯泡L的阻值．<br>点评：本题考查了欧姆定律的应用和电量的计算，属于比较简单的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]已知电阻R为20欧．断开电键K时，电流表A的示数为0.2安；闭合电键K时，电流表A的示数为0.6安．\n求：（1）电源电压U\n（2）灯L的阻值．",
+  "answerText": "解：（1）当断开电键K时，电流经过灯泡L，此时电流表的示数即为通过灯泡的电流，所以$I_{1}=0.2\\,\\mathrm{A}$，\n当闭合电键K时，R连入电路中，电流表示数变化的$0.4\\,\\mathrm{A}$即为通过R的电流，所以$I_{2}=0.4\\,\\mathrm{A}$，\n则电源电压：$U=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$；\n（2）灯泡的阻值为：$R_{1}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$．\n答：（1）电源电压是$8\\,\\mathrm{V}$．\n（2）灯泡L的阻值是$40\\,\\mathrm{\\Omega }$．\n分析：（1）当断开电键K时，电流经过灯泡L，电流表示数$0.2\\,\\mathrm{A}$为通过灯泡的电流；\n（2）闭合电键K时，电阻R和灯泡并联连入电路中，电流表示数变化的$0.4\\,\\mathrm{A}$即为通过R的电流，于是可以根据公式$U=IR$算出R两端的电压，即为电源电压；然后R=[图]可以算出灯泡L的阻值．\n点评：本题考查了欧姆定律的应用和电量的计算，属于比较简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bc2b08838.png",
+      "local": "images/52/525c7a38cd59f6084283b86916d4f3591dcfffe0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19019.png",
+      "local": "images/2e/2e1863fbff64fd6561ec027756f1ea9e4c515574.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177211.png",
+      "local": "images/c7/c7eb28a51e9b3174beeeec290302aa34939c17f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e31c2fc807c02786588816ae8a444207",
+  "textHash": "93aad3fa416b453be6c0",
+  "crawledAt": "2026-12-12T08:58:37.472Z"
+}

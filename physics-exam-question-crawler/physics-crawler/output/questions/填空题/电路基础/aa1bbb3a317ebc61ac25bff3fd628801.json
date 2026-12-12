@@ -1,0 +1,37 @@
+{
+  "id": "aa1bbb3a317ebc61ac25bff3fd628801",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在一个电路中，电阻增加$4\\,\\mathrm{\\Omega }$时电流降为原来的一半，若要使电流变为原来的<img src=\"https://thumb.zyjl.cn/pic5/latex/112.png\">，需再增加________$\\Omega$的电阻．</p>",
+  "options": [],
+  "answer": "24",
+  "analysis": "分析：（1）当电阻增加$4\\,\\mathrm{\\Omega }$时，电流变为原来的一半，根据电源电压保持不变，求出原来的电阻．<br>（2）当电阻增加R'时，电流变为原来的<img src=\"https://thumb.zyjl.cn/pic5/latex/112.png\">，根据电源电压保持不变，求出需要增加的电阻．<br>解答：（1）设原来电路的电阻是R，电流是I，<br>∵$U=IR$，并且整个过程电源电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$I\\times$（$R+4\\,\\mathrm{\\Omega }$）$=IR$，<br>∴$R=4\\,\\mathrm{\\Omega }$．<br>（2）∵$U=IR$，并且整个过程电源电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/112.png\">$I\\times$（R+R'）$=IR$，<br>∴R'$=28\\,\\mathrm{\\Omega }$．<br>所以需要再增加的电阻为：$\\Delta R=28\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$．<br>故答案为：24．<br>点评：（1）根据前后过程电源电压相等计算电学问题，是最常见，最简单的思路，一定要熟练掌握．<br>（2）增加的电阻是在已经增加$4\\,\\mathrm{\\Omega }$的基础上，而不是在原来的基础上，这是最容易出现问题的地方．",
+  "answerIsImage": false,
+  "stemText": "在一个电路中，电阻增加$4\\,\\mathrm{\\Omega }$时电流降为原来的一半，若要使电流变为原来的[图]，需再增加________$\\Omega$的电阻．",
+  "answerText": "24 分析：（1）当电阻增加$4\\,\\mathrm{\\Omega }$时，电流变为原来的一半，根据电源电压保持不变，求出原来的电阻．\n（2）当电阻增加R'时，电流变为原来的[图]，根据电源电压保持不变，求出需要增加的电阻．\n解答：（1）设原来电路的电阻是R，电流是I，\n∵$U=IR$，并且整个过程电源电压不变，\n∴[图]$I\\times$（$R+4\\,\\mathrm{\\Omega }$）$=IR$，\n∴$R=4\\,\\mathrm{\\Omega }$．\n（2）∵$U=IR$，并且整个过程电源电压不变，\n∴[图]$I\\times$（R+R'）$=IR$，\n∴R'$=28\\,\\mathrm{\\Omega }$．\n所以需要再增加的电阻为：$\\Delta R=28\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$．\n故答案为：24．\n点评：（1）根据前后过程电源电压相等计算电学问题，是最常见，最简单的思路，一定要熟练掌握．\n（2）增加的电阻是在已经增加$4\\,\\mathrm{\\Omega }$的基础上，而不是在原来的基础上，这是最容易出现问题的地方．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/112.png",
+      "local": "images/d8/d8f59a041bfeadb0def3700d2c9ab28c790e9150.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_aa1bbb3a317ebc61ac25bff3fd628801",
+  "textHash": "f51edeb41934edd4417c",
+  "crawledAt": "2026-12-12T09:54:19.039Z"
+}

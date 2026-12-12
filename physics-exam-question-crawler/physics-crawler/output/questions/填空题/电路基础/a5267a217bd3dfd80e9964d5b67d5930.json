@@ -1,0 +1,37 @@
+{
+  "id": "a5267a217bd3dfd80e9964d5b67d5930",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年重庆市万盛区中考物理模拟试卷（解析版）",
+  "year": "2007",
+  "province": "重庆",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压恒为$20\\,\\mathrm{V}$，$R_{1}=30\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，滑片P从a滑到b，在这个过程电流表的示数是<u> </u>；电压表的示数<u> </u>．（选填“变大”、“变小”或“不变”）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070014_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知可知，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$右侧电阻和$\\mathrm{R_{2}}$两端的电压之和，电流表测电路中的电路中的电流；滑片的移动不能改变接入电路电阻的变化，根据欧姆定律可知电路中的电流不变，根据$U=IR$可知电压表示数的变化．<br><em>解答：</em>解：由电路图可知可知，滑动变阻器的最大阻值$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{1}}$右侧电阻和$\\mathrm{R_{2}}$两端的电压之和；<br>∵电源的电压和电路中的总电阻不变，<br>∴根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070014_DA/0.png\">可知，电路中的电流不变，即电流表的示数不变；<br>根据$U=IR$可知，滑片P从a滑到b时，电压表并联部分的电阻变小，电压表的示数变小．<br>故答案为：不变；变小．<br><em>点评：</em>本题考查了欧姆定律和滑动变阻器的应用，关键是分析电路图得出滑片的移动不能改变接入电路的电阻以及电压表所测电路元件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压恒为$20\\,\\mathrm{V}$，$R_{1}=30\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，滑片P从a滑到b，在这个过程电流表的示数是 ；电压表的示数 ．（选填“变大”、“变小”或“不变”）\n[图]",
+  "answerText": "分析：由电路图可知可知，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$右侧电阻和$\\mathrm{R_{2}}$两端的电压之和，电流表测电路中的电路中的电流；滑片的移动不能改变接入电路电阻的变化，根据欧姆定律可知电路中的电流不变，根据$U=IR$可知电压表示数的变化．\n解答：解：由电路图可知可知，滑动变阻器的最大阻值$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{1}}$右侧电阻和$\\mathrm{R_{2}}$两端的电压之和；\n∵电源的电压和电路中的总电阻不变，\n∴根据I=[图]可知，电路中的电流不变，即电流表的示数不变；\n根据$U=IR$可知，滑片P从a滑到b时，电压表并联部分的电阻变小，电压表的示数变小．\n故答案为：不变；变小．\n点评：本题考查了欧姆定律和滑动变阻器的应用，关键是分析电路图得出滑片的移动不能改变接入电路的电阻以及电压表所测电路元件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070014_ST/images0.png",
+      "local": "images/e4/e41151a5ec89f63642ad50d3ea67825a147562cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070014_DA/0.png",
+      "local": "images/b6/b6495b76b6b315e38a4d01eb84d80baabb7b10d4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a5267a217bd3dfd80e9964d5b67d5930",
+  "textHash": "86aceb2b4c180d5c1aaf",
+  "crawledAt": "2026-12-12T08:58:39.272Z"
+}

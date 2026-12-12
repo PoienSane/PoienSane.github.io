@@ -1,0 +1,37 @@
+{
+  "id": "71438b3b15933130b27d0d4e490be247",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/34/a29434d5.png\">（2010?吉安模拟）如图所示，电路的右边部分在由虚线框构成的“黑匣子”中，“黑匣子”内有两个阻值分别为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$的电阻，小杰同学想了解其连接方式，于是用$3\\,\\mathrm{V}$的电源、电流表和开关进行了检测，闭合开关后，测得电流表的读数为$0.2\\,\\mathrm{A}$．请你在“黑匣子”内完成电路图．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>根据串并联电路的设计思路进行分析，干路中的电阻应该等于电压除以电流，然后判断干路电阻与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的关系</p><p><em>解答：</em>解：干路中的电阻应该等于电压除以电流，故R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=15\\,\\mathrm{\\Omega }$，所以两电阻串联，即$R=R_{1}+R_{2}$如图<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201201/3/14885a85.png\"></p><p><em>点评：</em>中考物理中，电路考查只考简单的串并联电路，故只需考虑最简单的情况即可．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2010?吉安模拟）如图所示，电路的右边部分在由虚线框构成的“黑匣子”中，“黑匣子”内有两个阻值分别为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$的电阻，小杰同学想了解其连接方式，于是用$3\\,\\mathrm{V}$的电源、电流表和开关进行了检测，闭合开关后，测得电流表的读数为$0.2\\,\\mathrm{A}$．请你在“黑匣子”内完成电路图．",
+  "answerText": "分析：根据串并联电路的设计思路进行分析，干路中的电阻应该等于电压除以电流，然后判断干路电阻与$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的关系\n解答：解：干路中的电阻应该等于电压除以电流，故R=U | \nI | \n$=$$3\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=15\\,\\mathrm{\\Omega }$，所以两电阻串联，即$R=R_{1}+R_{2}$如图\n[图]\n点评：中考物理中，电路考查只考简单的串并联电路，故只需考虑最简单的情况即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/34/a29434d5.png",
+      "local": "images/41/41e03ea35df26279bfc29013cca16d66e9de94c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201201/3/14885a85.png",
+      "local": "images/b3/b3fe9cf37bbe60439b115eb0508c07bdc27189f6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_71438b3b15933130b27d0d4e490be247",
+  "textHash": "a1ede1970fbf3364302b",
+  "crawledAt": "2026-12-11T14:02:43.323Z"
+}

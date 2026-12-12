@@ -1,0 +1,57 @@
+{
+  "id": "bc82225632c27a0f17236a026babd60c",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小洋妈妈在国外旅游时买了一台家用智能电热马桶盖（如图甲），小洋从此立志学好物理，长大后创新设计推进“中国造”。图乙是小洋设计的便座加热电路，R1和R2是两个定值电阻（表示两个电热丝），单刀双掷开关S2可接a或b，该电路通过开关S1和S2的不同接法组合，实现“高温挡、中温挡、低温挡”三种加热功能（见下表）。</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_ST/SYS201906060823103232517230_ST.001.png\" width=\"425\" height=\"128\"></p><table><tbody><tr><td><p>S1</p></td><td><p>断开</p></td><td><p>断开</p></td><td><p>闭合</p></td><td><p>闭合</p></td></tr><tr><td><p>S2</p></td><td><p>接b</p></td><td><p>接a</p></td><td><p>接a</p></td><td><p>接b</p></td></tr><tr><td><p>功率</p></td><td><p>P0＝0</p></td><td><p>P1＝$22\\,\\mathrm{W}$</p></td><td><p>P2＝$44\\,\\mathrm{W}$</p></td><td><p>Px</p></td></tr></tbody></table><p>（1）求R1和R2的阻值；</p><p>（2）求出表中的“Px”；</p><p>（3）老年人在冬天坐上冰冷的马桶是很难受的，假设小洋想让马桶圈的温度升高$4^\\circ\\mathrm{C}$，则用“中温挡”加热的方式需要多长时间。（设电热丝发热全部被马桶圈吸收，马桶圈的质量m＝$500\\,\\mathrm{g}$，马桶圈材料的比热容c＝$0.44\\times l03\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$））</p>",
+  "options": [],
+  "answer": "（1）R1和R2的阻值都为$1100\\,\\mathrm{\\Omega }$；（2）Px＝$88\\,\\mathrm{W}$；（3）$20\\,\\mathrm{s}$",
+  "analysis": "【解析】</p><p>（1）当断开S1，将S2接a点时，定值电阻R1和R2串联；开关S1闭合、S2接a时，电路为R1的简单电路。由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">计算R1和R2的阻值；</p><p>（2）当开关S1闭合、S2接b时，R1与R2并联，由电路特点和<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">计算Px；</p><p>（3）利用吸热公式求马桶圈吸收的热量，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.002.png\" width=\"45\" height=\"33\" class=\"math-img\">计算用“中温挡”加热的方式需要的时间。</p><p>（1）由题中表格和电路图可知，当断开S1，将S2接a点时，定值电阻R1和R2串联，电路功率P1＝$22\\,\\mathrm{W}$，</p><p>由串联电路特点和<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">可得，</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.003.png\" width=\"206\" height=\"38\">，</p><p>所以R1+R2＝$2200\\,\\mathrm{\\Omega }$，</p><p>当开关S1闭合、S2接a时，电路为R1的简单电路，电路功率P2＝$44\\,\\mathrm{W}$，</p><p>由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">可得：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.004.png\" width=\"192\" height=\"38\">，</p><p>所以R2＝$2200\\,\\mathrm{\\Omega }$﹣R1＝$2200\\,\\mathrm{\\Omega }$﹣$1100\\,\\mathrm{\\Omega }$＝$1100\\,\\mathrm{\\Omega }$；</p><p>（2）由题中表格和电路图可知，当开关S1闭合、S2接b时，R1与R2并联，</p><p>由并联电路特点和<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">可得：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.005.png\" width=\"278\" height=\"38\">；</p><p>（3）马桶圈吸收的热量：</p><p>Q＝$cm\\Delta t$＝$0.44\\times l03\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times 4^\\circ\\mathrm{C}$＝$880\\,\\mathrm{J}$，</p><p>中温档加热功率P中温＝P2＝$44\\,\\mathrm{W}$，</p><p>电热丝发热全部被马桶圈吸收，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.002.png\" width=\"45\" height=\"33\" class=\"math-img\">可得用“中温挡”加热的方式需要的时间：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.006.png\" width=\"170\" height=\"35\">。</p><p>答：（1）R1和R2的阻值都为$1100\\,\\mathrm{\\Omega }$；</p><p>（2）表中的Px＝$88\\,\\mathrm{W}$；</p><p>（3）想让马桶圈的温度升高$4^\\circ\\mathrm{C}$，用“中温挡”加热的方式需要$20\\,\\mathrm{s}$。</p>",
+  "answerIsImage": false,
+  "stemText": "小洋妈妈在国外旅游时买了一台家用智能电热马桶盖（如图甲），小洋从此立志学好物理，长大后创新设计推进“中国造”。图乙是小洋设计的便座加热电路，R1和R2是两个定值电阻（表示两个电热丝），单刀双掷开关S2可接a或b，该电路通过开关S1和S2的不同接法组合，实现“高温挡、中温挡、低温挡”三种加热功能（见下表）。\n[图]\nS1\n | 断开\n | 断开\n | 闭合\n | 闭合\n | \nS2\n | 接b\n | 接a\n | 接a\n | 接b\n | \n功率\n | P0＝0\n | P1＝$22\\,\\mathrm{W}$\n | P2＝$44\\,\\mathrm{W}$\n | Px\n | \n（1）求R1和R2的阻值；\n（2）求出表中的“Px”；\n（3）老年人在冬天坐上冰冷的马桶是很难受的，假设小洋想让马桶圈的温度升高$4^\\circ\\mathrm{C}$，则用“中温挡”加热的方式需要多长时间。（设电热丝发热全部被马桶圈吸收，马桶圈的质量m＝$500\\,\\mathrm{g}$，马桶圈材料的比热容c＝$0.44\\times l03\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$））",
+  "answerText": "（1）R1和R2的阻值都为$1100\\,\\mathrm{\\Omega }$；（2）Px＝$88\\,\\mathrm{W}$；（3）$20\\,\\mathrm{s}$ 【解析】\n（1）当断开S1，将S2接a点时，定值电阻R1和R2串联；开关S1闭合、S2接a时，电路为R1的简单电路。由[图]计算R1和R2的阻值；\n（2）当开关S1闭合、S2接b时，R1与R2并联，由电路特点和[图]计算Px；\n（3）利用吸热公式求马桶圈吸收的热量，由[图]计算用“中温挡”加热的方式需要的时间。\n（1）由题中表格和电路图可知，当断开S1，将S2接a点时，定值电阻R1和R2串联，电路功率P1＝$22\\,\\mathrm{W}$，\n由串联电路特点和[图]可得，\n[图]，\n所以R1+R2＝$2200\\,\\mathrm{\\Omega }$，\n当开关S1闭合、S2接a时，电路为R1的简单电路，电路功率P2＝$44\\,\\mathrm{W}$，\n由[图]可得：[图]，\n所以R2＝$2200\\,\\mathrm{\\Omega }$﹣R1＝$2200\\,\\mathrm{\\Omega }$﹣$1100\\,\\mathrm{\\Omega }$＝$1100\\,\\mathrm{\\Omega }$；\n（2）由题中表格和电路图可知，当开关S1闭合、S2接b时，R1与R2并联，\n由并联电路特点和[图]可得：\n[图]；\n（3）马桶圈吸收的热量：\nQ＝$cm\\Delta t$＝$0.44\\times l03\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times 4^\\circ\\mathrm{C}$＝$880\\,\\mathrm{J}$，\n中温档加热功率P中温＝P2＝$44\\,\\mathrm{W}$，\n电热丝发热全部被马桶圈吸收，由[图]可得用“中温挡”加热的方式需要的时间：\n[图]。\n答：（1）R1和R2的阻值都为$1100\\,\\mathrm{\\Omega }$；\n（2）表中的Px＝$88\\,\\mathrm{W}$；\n（3）想让马桶圈的温度升高$4^\\circ\\mathrm{C}$，用“中温挡”加热的方式需要$20\\,\\mathrm{s}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_ST/SYS201906060823103232517230_ST.001.png",
+      "local": "images/97/97a2df1eb805d1082ce9e662fc109a7394ebadd1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.001.png",
+      "local": "images/53/537f53cc01ccddd23d8ae71c2a399f36dd24067d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.002.png",
+      "local": "images/f0/f0859fdce50d2d4200e6bbeb45b5ad52a7849922.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.003.png",
+      "local": "images/a1/a153dce928e2fb3fe81a1284297f8353cf9c0b52.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.004.png",
+      "local": "images/ab/abc9f5e8633dc1928480d0d20f8624538bdc0bc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.005.png",
+      "local": "images/c7/c75c946210b767cad8a0575e38f2b91e62535b40.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/06/08/b1d03449/SYS201906060823103232517230_DA/SYS201906060823103232517230_DA.006.png",
+      "local": "images/46/46db1b19887aeaec84b6dd05c69207a6fa234c31.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bc82225632c27a0f17236a026babd60c",
+  "textHash": "af3b38aa0faa8414c220",
+  "crawledAt": "2026-12-12T09:06:06.742Z"
+}

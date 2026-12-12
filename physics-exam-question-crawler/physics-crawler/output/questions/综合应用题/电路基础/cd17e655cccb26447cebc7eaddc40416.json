@@ -1,0 +1,33 @@
+{
+  "id": "cd17e655cccb26447cebc7eaddc40416",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/156/48b34e0d.png\">如图1所示，电源电压为6伏保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为5欧，滑动变阻器$\\mathrm{R_{2}}$标有“$20\\,\\mathrm{\\Omega }$ 1Α”字样，闭合电键S后，电流表示数为0.4安．求：<br>（1）电阻$\\mathrm{R_{1}}$两端的电压；<br>（2）此时滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值；<br>（3）现将一个表盘如图2所示的电压表接入电路，要求在移动变阻器滑片P的过程中电压表示数的变化量最大，则电压表应接在 两点之间（选填：“ab或ac”、“ab或bc”或“ac或bc”）；<br>（4）电压表示数的最大变化量$\\Delta U_{\\text{最大}}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流．<br>（1）根据欧姆定律求出电阻$\\mathrm{R_{1}}$两端的电压；<br>（2）根据串联电路的电压特点求出滑动变阻器两端的电压，根据欧姆定律求出滑动变阻器接入电路中的电阻；<br>（3）由电路图可知，电压表接到ac两点时始终测电源的电压，示数不变，据此进行解答；<br>（4）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，根据欧姆定律求出定值电阻两端的电压，根据串联电路的电压特点求出滑动变阻器两端的电压；根据滑动变阻器的铭牌可知，电路中的最大电流，根据欧姆定律求出$\\mathrm{R_{1}}$两端的电压，再根据串联电路的电压特点求出变阻器两端的电压，进一步得出电压表示数的最大变化量．</p><p><em>解答：</em>解：（1）电阻$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；<br>（2）∵串联电路中总电压等于各分电压之和，<br>∴$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>则$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>（3）∵电压表接到ac两点时始终测电源的电压，示数不变，<br>∴要求在移动变阻器滑片P的过程中电压表示数的变化量最大，则电压表应接在ab或bc两点之间；<br>（4）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴电路中的电流：<br>$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1+R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.24\\,\\mathrm{A}$，<br>$\\mathrm{R_{1}}$两端的电压：<br>$\\mathrm{U_{1}}$′$=I_{1}R_{1}=0.24\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=1.2\\,\\mathrm{V}$，<br>滑动变阻器两端的电压：<br>$\\mathrm{U_{2}}$′$=U-U_{1}$′$=6\\,\\mathrm{V}-1.2\\,\\mathrm{V}=4.8\\,\\mathrm{V}$，<br>∵滑动变阻器$\\mathrm{R_{2}}$标有“$20\\,\\mathrm{\\Omega }$ 1Α”字样，<br>∴电路中的最大电流$I_{2}=1\\,\\mathrm{A}$，<br>此时$\\mathrm{R_{1}}$两端的电压：<br>$\\mathrm{U_{1}}$″$=I_{2}R_{1}=1\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=5\\,\\mathrm{V}$，<br>电压表的示数：<br>$\\mathrm{U_{2}}$″$=U-U_{1}$′$=6\\,\\mathrm{V}-5\\,\\mathrm{V}=1\\,\\mathrm{V}$，<br>电压表示数的变化：<br>$\\Delta U=U_{1}$″-$\\mathrm{U_{1}}$′$=5\\,\\mathrm{V}-1.2\\,\\mathrm{V}=3.8\\,\\mathrm{V}$，或$\\Delta U=U_{2}$′-$\\mathrm{U_{2}}$″$=4.8\\,\\mathrm{V}-1\\,\\mathrm{V}=3.8\\,\\mathrm{V}$，<br>∴电压表示数的最大变化量$\\Delta U_{\\text{最大}}$为$3.8\\,\\mathrm{V}$．<br>答：（1）电阻$\\mathrm{R_{1}}$两端的电压为$2\\,\\mathrm{V}$；<br>（2）此时滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值为$10\\,\\mathrm{\\Omega }$；<br>（3）ab或bc；<br>（4）电压表示数的最大变化量$\\Delta U_{\\text{最大}}$为$3.8\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是根据电压表接不同位置时所测电路元件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图1所示，电源电压为6伏保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为5欧，滑动变阻器$\\mathrm{R_{2}}$标有“$20\\,\\mathrm{\\Omega }$ 1Α”字样，闭合电键S后，电流表示数为0.4安．求：\n（1）电阻$\\mathrm{R_{1}}$两端的电压；\n（2）此时滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值；\n（3）现将一个表盘如图2所示的电压表接入电路，要求在移动变阻器滑片P的过程中电压表示数的变化量最大，则电压表应接在 两点之间（选填：“ab或ac”、“ab或bc”或“ac或bc”）；\n（4）电压表示数的最大变化量$\\Delta U_{\\text{最大}}$．",
+  "answerText": "分析：由电路图可知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电流表测电路中的电流．\n（1）根据欧姆定律求出电阻$\\mathrm{R_{1}}$两端的电压；\n（2）根据串联电路的电压特点求出滑动变阻器两端的电压，根据欧姆定律求出滑动变阻器接入电路中的电阻；\n（3）由电路图可知，电压表接到ac两点时始终测电源的电压，示数不变，据此进行解答；\n（4）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，根据欧姆定律求出定值电阻两端的电压，根据串联电路的电压特点求出滑动变阻器两端的电压；根据滑动变阻器的铭牌可知，电路中的最大电流，根据欧姆定律求出$\\mathrm{R_{1}}$两端的电压，再根据串联电路的电压特点求出变阻器两端的电压，进一步得出电压表示数的最大变化量．\n解答：解：（1）电阻$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=IR_{1}=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$；\n（2）∵串联电路中总电压等于各分电压之和，\n∴$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n则$R_{2}=$U2 | \nI | \n$=$$4\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n（3）∵电压表接到ac两点时始终测电源的电压，示数不变，\n∴要求在移动变阻器滑片P的过程中电压表示数的变化量最大，则电压表应接在ab或bc两点之间；\n（4）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，\n∵串联电路中总电阻等于各分电阻之和，\n∴电路中的电流：\n$I_{1}=$U | \nR1+R2 | \n$=$$6\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$ | \n$=0.24\\,\\mathrm{A}$，\n$\\mathrm{R_{1}}$两端的电压：\n$\\mathrm{U_{1}}$′$=I_{1}R_{1}=0.24\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=1.2\\,\\mathrm{V}$，\n滑动变阻器两端的电压：\n$\\mathrm{U_{2}}$′$=U-U_{1}$′$=6\\,\\mathrm{V}-1.2\\,\\mathrm{V}=4.8\\,\\mathrm{V}$，\n∵滑动变阻器$\\mathrm{R_{2}}$标有“$20\\,\\mathrm{\\Omega }$ 1Α”字样，\n∴电路中的最大电流$I_{2}=1\\,\\mathrm{A}$，\n此时$\\mathrm{R_{1}}$两端的电压：\n$\\mathrm{U_{1}}$″$=I_{2}R_{1}=1\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=5\\,\\mathrm{V}$，\n电压表的示数：\n$\\mathrm{U_{2}}$″$=U-U_{1}$′$=6\\,\\mathrm{V}-5\\,\\mathrm{V}=1\\,\\mathrm{V}$，\n电压表示数的变化：\n$\\Delta U=U_{1}$″-$\\mathrm{U_{1}}$′$=5\\,\\mathrm{V}-1.2\\,\\mathrm{V}=3.8\\,\\mathrm{V}$，或$\\Delta U=U_{2}$′-$\\mathrm{U_{2}}$″$=4.8\\,\\mathrm{V}-1\\,\\mathrm{V}=3.8\\,\\mathrm{V}$，\n∴电压表示数的最大变化量$\\Delta U_{\\text{最大}}$为$3.8\\,\\mathrm{V}$．\n答：（1）电阻$\\mathrm{R_{1}}$两端的电压为$2\\,\\mathrm{V}$；\n（2）此时滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值为$10\\,\\mathrm{\\Omega }$；\n（3）ab或bc；\n（4）电压表示数的最大变化量$\\Delta U_{\\text{最大}}$为$3.8\\,\\mathrm{V}$．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是根据电压表接不同位置时所测电路元件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/156/48b34e0d.png",
+      "local": "images/32/323c96717aa810a70ad17dbdffc1802fef3ab600.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 52,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cd17e655cccb26447cebc7eaddc40416",
+  "textHash": "5ae3d949598f417cc4f9",
+  "crawledAt": "2026-12-12T09:00:22.741Z"
+}

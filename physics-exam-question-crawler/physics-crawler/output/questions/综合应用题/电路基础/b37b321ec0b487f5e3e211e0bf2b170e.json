@@ -1,0 +1,49 @@
+{
+  "id": "b37b321ec0b487f5e3e211e0bf2b170e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年广西钦州市中考物理模拟试卷（一）（解析版）",
+  "year": "2009",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压$U=6\\,\\mathrm{V}$且保持不变，$R_{1}=10\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$是最大阻值为$60\\,\\mathrm{\\Omega }$的滑动变阻器，L是标有“$6\\,\\mathrm{V}$ $0.72\\,\\mathrm{W}$”字样的灯泡，灯泡灯丝电阻不变．<br>（1）当$\\mathrm{R_{2}}$的滑片P到最左端时，要使灯泡L正常发光，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$各应处于什么状态？<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开，5分钟内灯泡L消耗的电能是多少？<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片滑到最右端时，电流表的示数是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由题知，灯的额定电压等于电源电压，当$\\mathrm{R_{2}}$的滑片滑到最左端时，滑动变阻器连入电阻为0，为使灯正常发光，$\\mathrm{R_{1}}$不连入，R2支路断开，据此分析判断；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$和电灯串联，根据电灯的额定电压和额定功率可求灯丝电阻，已知$\\mathrm{R_{1}}$电阻，可求电路中的电流，又知道通电时间，可求出电灯消耗的电能；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与灯并联，电流表测的是干路电流，当滑动变阻器的电阻全连入时，干路电流最小、电流表的示数最小，先求出通过灯的电流，再求出通过滑动变阻器的电流，进而求出干路电流，再利用$P=UI$求整个电路消耗的电功率．<br><em>解答：</em>解：（1）由题知，当$\\mathrm{R_{2}}$的滑片滑到最左端时，滑动变阻器连入电阻为0，若闭合$\\mathrm{R_{2}}$，电灯将被短路，所以$\\mathrm{S_{2}}$应断开；<br>为使灯正常发光，灯的两端的电压应等于电源电压，应闭合$\\mathrm{S_{1}}$，使$\\mathrm{R_{1}}$不连入；这样，电路中只有电灯接在电源上，能正常发光；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$和电灯串联，<br>$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/1.png\">$=50\\,\\mathrm{\\Omega }$，<br>5分钟内灯泡L消耗的电能：<br>$W_{L}=I^{2}R_{L}\\,\\mathrm{t}=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 50\\,\\mathrm{\\Omega }\\times 5\\times 60\\,\\mathrm{s}=150\\,\\mathrm{J}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与灯并联，当滑动变阻器的电阻全连入时，干路电流最小、电流表的示数最小，<br>$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/3.png\">$=0.12\\,\\mathrm{A}$，<br>干路电流也就是电流表的示数：<br>$I=I_{2}+I_{L}=0.1\\,\\mathrm{A}+0.12\\,\\mathrm{A}=0.22\\,\\mathrm{A}$，<br>答：（1）当$\\mathrm{R_{2}}$的滑片P到最左端时，要使灯泡L正常发光，$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开，5分钟内灯泡L消耗的电能是$150\\,\\mathrm{J}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片滑到最右端时，电流表的示数是$0.22\\,\\mathrm{A}$．<br><em>点评：</em>本题考查了电功、电阻、电流的计算，涉及到电路动态分析，能分析电路图得出当两开关都闭合和都断开时的电路组成是本题的关键（最好画出等效电路图帮助分析）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压$U=6\\,\\mathrm{V}$且保持不变，$R_{1}=10\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$是最大阻值为$60\\,\\mathrm{\\Omega }$的滑动变阻器，L是标有“$6\\,\\mathrm{V}$ $0.72\\,\\mathrm{W}$”字样的灯泡，灯泡灯丝电阻不变．\n（1）当$\\mathrm{R_{2}}$的滑片P到最左端时，要使灯泡L正常发光，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$各应处于什么状态？\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开，5分钟内灯泡L消耗的电能是多少？\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片滑到最右端时，电流表的示数是多少？\n[图]",
+  "answerText": "分析：（1）由题知，灯的额定电压等于电源电压，当$\\mathrm{R_{2}}$的滑片滑到最左端时，滑动变阻器连入电阻为0，为使灯正常发光，$\\mathrm{R_{1}}$不连入，R2支路断开，据此分析判断；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$和电灯串联，根据电灯的额定电压和额定功率可求灯丝电阻，已知$\\mathrm{R_{1}}$电阻，可求电路中的电流，又知道通电时间，可求出电灯消耗的电能；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与灯并联，电流表测的是干路电流，当滑动变阻器的电阻全连入时，干路电流最小、电流表的示数最小，先求出通过灯的电流，再求出通过滑动变阻器的电流，进而求出干路电流，再利用$P=UI$求整个电路消耗的电功率．\n解答：解：（1）由题知，当$\\mathrm{R_{2}}$的滑片滑到最左端时，滑动变阻器连入电阻为0，若闭合$\\mathrm{R_{2}}$，电灯将被短路，所以$\\mathrm{S_{2}}$应断开；\n为使灯正常发光，灯的两端的电压应等于电源电压，应闭合$\\mathrm{S_{1}}$，使$\\mathrm{R_{1}}$不连入；这样，电路中只有电灯接在电源上，能正常发光；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$和电灯串联，\n$R_{L}=$[图]$=$[图]$=50\\,\\mathrm{\\Omega }$，\n5分钟内灯泡L消耗的电能：\n$W_{L}=I^{2}R_{L}\\,\\mathrm{t}=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 50\\,\\mathrm{\\Omega }\\times 5\\times 60\\,\\mathrm{s}=150\\,\\mathrm{J}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与灯并联，当滑动变阻器的电阻全连入时，干路电流最小、电流表的示数最小，\n$I_{2}=$[图]$=$[图]$=0.12\\,\\mathrm{A}$，\n干路电流也就是电流表的示数：\n$I=I_{2}+I_{L}=0.1\\,\\mathrm{A}+0.12\\,\\mathrm{A}=0.22\\,\\mathrm{A}$，\n答：（1）当$\\mathrm{R_{2}}$的滑片P到最左端时，要使灯泡L正常发光，$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开，5分钟内灯泡L消耗的电能是$150\\,\\mathrm{J}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑片滑到最右端时，电流表的示数是$0.22\\,\\mathrm{A}$．\n点评：本题考查了电功、电阻、电流的计算，涉及到电路动态分析，能分析电路图得出当两开关都闭合和都断开时的电路组成是本题的关键（最好画出等效电路图帮助分析）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_ST/images0.png",
+      "local": "images/ae/ae5f4449b3e7b7a423115f2a40ea69814ff23da6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/0.png",
+      "local": "images/eb/eba5f0e403f0759a326615cf96c6bce84a805338.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/1.png",
+      "local": "images/be/be58134bb9e88cad9ab7691b3b82f2544253dad3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/2.png",
+      "local": "images/60/600944d6750c5b115c1e6282b3c68da2390f4949.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409235378994029/SYS201310240923537899402028_DA/3.png",
+      "local": "images/25/25a7e75583f020d5b0ebdc64cfdc5b39ece9805d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 53,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b37b321ec0b487f5e3e211e0bf2b170e",
+  "textHash": "e6ed8b008c1b8392c046",
+  "crawledAt": "2026-12-11T13:54:37.910Z"
+}

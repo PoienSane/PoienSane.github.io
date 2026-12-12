@@ -1,0 +1,33 @@
+{
+  "id": "d032217071be60564255c87ff17f211d",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201305/40/beffd8eb.png\">（2013?福州质检）标有“$6\\,\\mathrm{V}$ $1.5\\,\\mathrm{W}$”的小灯泡，通过它的电流随电压变化的关系图象如图所示，则小灯泡正常发光时，通过的电流为$0.250.25\\,\\mathrm{A}$．若把这样的两只灯泡串联在$8\\,\\mathrm{V}$的电源上，此时每只灯泡的电阻为$2020\\,\\mathrm{\\Omega }$，功率为$0.80.8\\,\\mathrm{W}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>①已知灯泡的额定电压和额定功率，利用公式I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>可以得到正常发光时的电流；<br>②串联电路具有分压作用，已知电源电压和灯泡规格相同，可以得到每个灯泡两端的实际电压，由图象得到对应的电流，利用公式R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>得到电阻，利用$P=UI$得到实际功率．</p><p><em>解答：</em>解：<br>①∵$P=UI$<br>∴灯泡正常发光时的电流为I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.5\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=0.25\\,\\mathrm{A}$；<br>②两只这样的灯泡串联在$U=8\\,\\mathrm{V}$电源上时，<br>$U_{1}=U_{2}=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>U=<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$\\times 8\\,\\mathrm{V}=4\\,\\mathrm{V}$<br>由图象知，通过的电流为$I=0.2\\,\\mathrm{A}$<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table><br>∴灯泡电阻为R=<table><tbody><tr><td>U1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$；<br>灯泡消耗的功率为$P=U_{1}$?$I=4\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.8\\,\\mathrm{W}$．<br>故答案为：0.25；20；0.8．</p><p><em>点评：</em>已知灯泡的额定电压，在图象中也有灯泡的额定电压，所以可以直接从图象中读出灯泡正常发光的电流．特别注意的是，灯泡电阻是变化的，不能用额定电压下的电阻求解非额定电压时的功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?福州质检）标有“$6\\,\\mathrm{V}$ $1.5\\,\\mathrm{W}$”的小灯泡，通过它的电流随电压变化的关系图象如图所示，则小灯泡正常发光时，通过的电流为$0.250.25\\,\\mathrm{A}$．若把这样的两只灯泡串联在$8\\,\\mathrm{V}$的电源上，此时每只灯泡的电阻为$2020\\,\\mathrm{\\Omega }$，功率为$0.80.8\\,\\mathrm{W}$．",
+  "answerText": "分析：①已知灯泡的额定电压和额定功率，利用公式I=P | \nU | \n可以得到正常发光时的电流；\n②串联电路具有分压作用，已知电源电压和灯泡规格相同，可以得到每个灯泡两端的实际电压，由图象得到对应的电流，利用公式R=U | \nI | \n得到电阻，利用$P=UI$得到实际功率．\n解答：解：\n①∵$P=UI$\n∴灯泡正常发光时的电流为I=P | \nU | \n$=$$1.5\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=0.25\\,\\mathrm{A}$；\n②两只这样的灯泡串联在$U=8\\,\\mathrm{V}$电源上时，\n$U_{1}=U_{2}=$1 | \n2 | \nU=1 | \n2 | \n$\\times 8\\,\\mathrm{V}=4\\,\\mathrm{V}$\n由图象知，通过的电流为$I=0.2\\,\\mathrm{A}$\n∵I=U | \nR | \n∴灯泡电阻为R=U1 | \nI | \n$=$$4\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$；\n灯泡消耗的功率为$P=U_{1}$?$I=4\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.8\\,\\mathrm{W}$．\n故答案为：0.25；20；0.8．\n点评：已知灯泡的额定电压，在图象中也有灯泡的额定电压，所以可以直接从图象中读出灯泡正常发光的电流．特别注意的是，灯泡电阻是变化的，不能用额定电压下的电阻求解非额定电压时的功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201305/40/beffd8eb.png",
+      "local": "images/32/32fe710d4c8be4c1828c35a77dc37826a2c15b3f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d032217071be60564255c87ff17f211d",
+  "textHash": "81695d30316dd89754fb",
+  "crawledAt": "2026-12-12T09:22:21.798Z"
+}

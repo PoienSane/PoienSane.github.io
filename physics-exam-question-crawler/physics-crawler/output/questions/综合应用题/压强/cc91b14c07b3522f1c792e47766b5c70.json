@@ -1,0 +1,73 @@
+{
+  "id": "cc91b14c07b3522f1c792e47766b5c70",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明家的小汽车如图甲所示，他查阅了说明书上的有关参数：<br><table><tbody><tr><td>汽车总质量 600 kg<br></td><td>额定功率 $90\\,\\mathrm{kW}$<br></td></tr><tr><td>每个轮胎与地面的接触面积 $50\\,\\mathrm{cm^{2}}$<br></td><td>百公里耗油量 $10\\,\\mathrm{L}$<br></td></tr><tr><td>汽油密度 $O.75\\times 10^{3}\\,\\mathrm{kg}$／$m^{3}$<br></td><td> <br></td></tr></tbody></table>请根据有关参数求解下列问题．（g取10 N／kg）<br>（1）小汽车行驶100 km，它的耗油量为多少千克?<br>（2）小汽车静止在水平路面上时，它对路面的压强多大?<br>（3）若小汽车以恒定的额定功率启动做直线运动，运动过程中受到的阻力不变，运动的速度v与时间t的关系如图乙所示。则在0—$5\\,\\mathrm{s}$时间内，小汽车发动机做了多少功？ 小汽车运动过程中受到的阻力多大？<br>（4）小明观察到汽车尾部安装有丙图所示的装置，爸爸告诉他这叫气流偏导器，当汽车快速行驶时，能提高汽车的抓地性能，保证行车安全。小明听后一头雾水，你能运用物理道理帮他解释清楚吗？ <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500072906019934.png\"></p>",
+  "options": [],
+  "answer": "（1）$7.5\\,\\mathrm{kg}$（2）<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729076575.png\">（3）$3000\\,\\mathrm{N}$（4）由于气流偏导器上表面平直,下表面凸起,所以当汽车高速行驶时,流过气流偏导器上方的空气速度较慢,压强较大;而流过气流偏导器下方的空气速度较快,压强较小，这样偏导器上下方所受的压力差形成了一个向下的力,从而使车对地面的压力增大,摩擦力也随之增大,提高了车轮的抓地性能。</p><p><br>试题分析：（1）消耗汽油体积：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729091768.png\">，<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291071467.png\">；<br>（2）∵小汽车静止在水平路面上，<br>∴<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291071299.png\">，<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291381113.png\">，<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291541411.png\">；<br>（3）<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291691177.png\">，<br>当汽车匀速行驶时，$P=Fv$，根据图得：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729169641.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291851168.png\"><br>汽车匀速行驶，小汽车在行驶过程中受到的阻力<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729200536.png\">．<br>（4）由于气流偏导器上表面平直,下表面凸起,所以当汽车高速行驶时,流过气流偏导器上方的空气速度较慢,压强较大;而流过气流偏导器下方的空气速度较快,压强较小，这样偏导器上下方所受的压力差形成了一个向下的力,从而使车对地面的压力增大,摩擦力也随之增大,提高了车轮的抓地性能。（点到为止）<br>点评：本题考查了学生对压强公式、密度公式、功率公式、二力平衡条件的掌握和运用，计算固体压强时，注意受力面积的计算（四个轮子与地面的接触面积），利用好功率推导公式$P=Fv$计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明家的小汽车如图甲所示，他查阅了说明书上的有关参数：\n汽车总质量 600 kg\n | 额定功率 $90\\,\\mathrm{kW}$\n | \n每个轮胎与地面的接触面积 $50\\,\\mathrm{cm^{2}}$\n | 百公里耗油量 $10\\,\\mathrm{L}$\n | \n汽油密度 $O.75\\times 10^{3}\\,\\mathrm{kg}$／$m^{3}$\n | \n | \n请根据有关参数求解下列问题．（g取10 N／kg）\n（1）小汽车行驶100 km，它的耗油量为多少千克?\n（2）小汽车静止在水平路面上时，它对路面的压强多大?\n（3）若小汽车以恒定的额定功率启动做直线运动，运动过程中受到的阻力不变，运动的速度v与时间t的关系如图乙所示。则在0—$5\\,\\mathrm{s}$时间内，小汽车发动机做了多少功？ 小汽车运动过程中受到的阻力多大？\n（4）小明观察到汽车尾部安装有丙图所示的装置，爸爸告诉他这叫气流偏导器，当汽车快速行驶时，能提高汽车的抓地性能，保证行车安全。小明听后一头雾水，你能运用物理道理帮他解释清楚吗？ [图]",
+  "answerText": "（1）$7.5\\,\\mathrm{kg}$（2）[图]（3）$3000\\,\\mathrm{N}$（4）由于气流偏导器上表面平直,下表面凸起,所以当汽车高速行驶时,流过气流偏导器上方的空气速度较慢,压强较大;而流过气流偏导器下方的空气速度较快,压强较小，这样偏导器上下方所受的压力差形成了一个向下的力,从而使车对地面的压力增大,摩擦力也随之增大,提高了车轮的抓地性能。\n试题分析：（1）消耗汽油体积：\n[图]，\n[图]；\n（2）∵小汽车静止在水平路面上，\n∴[图]，\n[图]，\n[图]；\n（3）[图]，\n当汽车匀速行驶时，$P=Fv$，根据图得：[图]，\n∴[图]\n汽车匀速行驶，小汽车在行驶过程中受到的阻力[图]．\n（4）由于气流偏导器上表面平直,下表面凸起,所以当汽车高速行驶时,流过气流偏导器上方的空气速度较慢,压强较大;而流过气流偏导器下方的空气速度较快,压强较小，这样偏导器上下方所受的压力差形成了一个向下的力,从而使车对地面的压力增大,摩擦力也随之增大,提高了车轮的抓地性能。（点到为止）\n点评：本题考查了学生对压强公式、密度公式、功率公式、二力平衡条件的掌握和运用，计算固体压强时，注意受力面积的计算（四个轮子与地面的接触面积），利用好功率推导公式$P=Fv$计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500072906019934.png",
+      "local": "images/84/84a046f6cc2446d6ce2c69644b86681d6a5a7c8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729076575.png",
+      "local": "images/88/8824d74c93d8feaf159fdf911cd4eb931e5ed57f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729091768.png",
+      "local": "images/09/09fa9c6cbc21e450f91953c5679a51f18f981db9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291071467.png",
+      "local": "images/f6/f661e127c5dfeb75bdd0a9ef39b42ed1662150b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291071299.png",
+      "local": "images/cc/cc02942a44c12538a13e77f8b8ebdba86998461f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291381113.png",
+      "local": "images/a1/a1ac1a54444d01332c91e6f4cdc686766db690f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291541411.png",
+      "local": "images/2f/2f1b54754428b21f9543ac0ee525b63592949edb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291691177.png",
+      "local": "images/50/50eeb060a64b31a03585b131caabcf5918cba6d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729169641.png",
+      "local": "images/49/49d7183d286ccd147a87681ef3979d49568c50b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250007291851168.png",
+      "local": "images/81/81ef5c98249451a4106bf6228c471cf6946083ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000729200536.png",
+      "local": "images/de/de8c09c5afcb3d3182f1357391a9ac3031077cc3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cc91b14c07b3522f1c792e47766b5c70",
+  "textHash": "a6aad0903db98e6a48d4",
+  "crawledAt": "2026-12-11T14:10:24.099Z"
+}

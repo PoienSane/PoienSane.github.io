@@ -1,0 +1,45 @@
+{
+  "id": "f3524bc91a726b754dbe180c9f5fc29a",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，是人们用木棒撬石块的示意图。撬石块有两种方法：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_ST/SYS201903021003204459348335_ST.001.png\" width=\"161\" height=\"96\"></p><p>方法一：以B点为支点，在C点用与棒垂直的力F1向下撬；</p><p>方法二：以A点为支点，在C点用与棒垂直的力F2向上撬.（木棒自重不计）若石块压在棒上的D点正好是AB的中点，方法________更省力一些，理由是：____________________。</p>",
+  "options": [],
+  "answer": "二 方法二与方法一的阻力和阻力臂相等，而方法二的动力臂更长",
+  "analysis": "【解析】解答：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_DA/SYS201903021003204459348335_DA.001.png\" width=\"174\" height=\"250\"></p><p>如图，由题知两种方法对杠杆的作用力F相同，两种方法动力F1和F2都与杠杆垂直。方法一：支点为B,LBD为阻力臂,LBC为动力臂，∵$F1LBC=FLBD$，∴$F1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_DA/SYS201903021003204459348335_DA.002.png\" width=\"30\" height=\"38\" class=\"math-img\">.方法二：支点为A,LAD为阻力臂,LAC为动力臂，∵$F2LAC=FLAD$，∴$F2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_DA/SYS201903021003204459348335_DA.003.png\" width=\"29\" height=\"38\" class=\"math-img\">∵两种方法中,$LBD=LAD(D$是AB的中点)，阻力F相等，LBC&lt;LAC，∴F1&gt;F2，即第二种方法更省力一些。原因是方法二与方法一的阻力和阻力臂相等，而方法二的动力臂更长。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，是人们用木棒撬石块的示意图。撬石块有两种方法：\n[图]\n方法一：以B点为支点，在C点用与棒垂直的力F1向下撬；\n方法二：以A点为支点，在C点用与棒垂直的力F2向上撬.（木棒自重不计）若石块压在棒上的D点正好是AB的中点，方法________更省力一些，理由是：____________________。",
+  "answerText": "二 方法二与方法一的阻力和阻力臂相等，而方法二的动力臂更长 【解析】解答：\n[图]\n如图，由题知两种方法对杠杆的作用力F相同，两种方法动力F1和F2都与杠杆垂直。方法一：支点为B,LBD为阻力臂,LBC为动力臂，∵$F1LBC=FLBD$，∴$F1=$[图].方法二：支点为A,LAD为阻力臂,LAC为动力臂，∵$F2LAC=FLAD$，∴$F2=$[图]∵两种方法中,$LBD=LAD(D$是AB的中点)，阻力F相等，LBC<LAC，∴F1>F2，即第二种方法更省力一些。原因是方法二与方法一的阻力和阻力臂相等，而方法二的动力臂更长。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_ST/SYS201903021003204459348335_ST.001.png",
+      "local": "images/62/62759af6971ec4bab96b1e05f8e00c36f1cc233d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_DA/SYS201903021003204459348335_DA.001.png",
+      "local": "images/cf/cf46b5553fcdb5e28e42ea267a6d08e686ee351e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_DA/SYS201903021003204459348335_DA.002.png",
+      "local": "images/d3/d3cfd9f8435b371e0569af7ec231ecd2f605e528.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/02/10/b2378b4f/SYS201903021003204459348335_DA/SYS201903021003204459348335_DA.003.png",
+      "local": "images/ee/eec4d46820b70c25e2dca379d89e4f2e6987236e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f3524bc91a726b754dbe180c9f5fc29a",
+  "textHash": "4876306a4df91214edd1",
+  "crawledAt": "2026-12-12T09:14:23.863Z"
+}

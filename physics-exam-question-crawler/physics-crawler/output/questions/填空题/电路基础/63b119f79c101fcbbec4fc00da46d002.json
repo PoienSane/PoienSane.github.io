@@ -1,0 +1,33 @@
+{
+  "id": "63b119f79c101fcbbec4fc00da46d002",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/41/5f3719b9.png\">两个电路元件甲和乙中电流与电压的关系如图所示．由图可知，元件甲的电阻是$5\\,\\mathrm{\\Omega }$，将甲、乙并联后接在电压为$2\\,\\mathrm{V}$的电源两端，则电路的总功率是$1.2\\,\\mathrm{W}$．",
+  "options": [],
+  "answer": "<b>分析</b> 元件甲、乙并联后它们两端的电压相等，由图象读出各支路的电流，根据欧姆定律求出元件甲的电阻，利用并联电路的电流特点求出干路电流，利用$P=UI$求出电路的总功率．</p><p><b>解答</b> 解：将甲、乙并联后接在电压为$2\\,\\mathrm{V}$的电源两端，<br>因并联电路中各支路两端的电压相等，<br>所以，元件甲、乙并联后它们两端的电压相等，即$U_{\\text{甲}}=U_{\\text{乙}}=2\\,\\mathrm{V}$，<br>由图象可知，通过两元件的电流分别为$I_{\\text{甲}}=0.4\\,\\mathrm{A}$，$I_{\\text{乙}}=0.2\\,\\mathrm{A}$，<br>由I=$\\frac{U}{R}$可得，元件甲的电阻：<br>$R_{\\text{甲}}=\\frac{{U}_{\\text{甲}}}{{I}_{\\text{甲}}}=\\frac{2V}{0.4A}=5\\,\\mathrm{\\Omega }$，<br>因并联电路中干路电流等于各支路电流之和，<br>所以，$I=I_{\\text{甲}}+I_{\\text{乙}}=0.4\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.6\\,\\mathrm{A}$，<br>则电路的总功率：<br>$P=UI=2\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．<br>故答案为：5；1.2．</p><p><b>点评</b> 本题是一道图象题，认真分析图象，找出图象的特点、由图象找出电压所对应的电流，灵活应用欧姆定律和电功率公式是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．[图]两个电路元件甲和乙中电流与电压的关系如图所示．由图可知，元件甲的电阻是$5\\,\\mathrm{\\Omega }$，将甲、乙并联后接在电压为$2\\,\\mathrm{V}$的电源两端，则电路的总功率是$1.2\\,\\mathrm{W}$．",
+  "answerText": "分析 元件甲、乙并联后它们两端的电压相等，由图象读出各支路的电流，根据欧姆定律求出元件甲的电阻，利用并联电路的电流特点求出干路电流，利用$P=UI$求出电路的总功率．\n解答 解：将甲、乙并联后接在电压为$2\\,\\mathrm{V}$的电源两端，\n因并联电路中各支路两端的电压相等，\n所以，元件甲、乙并联后它们两端的电压相等，即$U_{\\text{甲}}=U_{\\text{乙}}=2\\,\\mathrm{V}$，\n由图象可知，通过两元件的电流分别为$I_{\\text{甲}}=0.4\\,\\mathrm{A}$，$I_{\\text{乙}}=0.2\\,\\mathrm{A}$，\n由I=$\\frac{U}{R}$可得，元件甲的电阻：\n$R_{\\text{甲}}=\\frac{{U}_{\\text{甲}}}{{I}_{\\text{甲}}}=\\frac{2V}{0.4A}=5\\,\\mathrm{\\Omega }$，\n因并联电路中干路电流等于各支路电流之和，\n所以，$I=I_{\\text{甲}}+I_{\\text{乙}}=0.4\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.6\\,\\mathrm{A}$，\n则电路的总功率：\n$P=UI=2\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．\n故答案为：5；1.2．\n点评 本题是一道图象题，认真分析图象，找出图象的特点、由图象找出电压所对应的电流，灵活应用欧姆定律和电功率公式是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/41/5f3719b9.png",
+      "local": "images/9b/9b71b08fd6a3fb8ea5e360c96a213f0c0b8fa970.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_63b119f79c101fcbbec4fc00da46d002",
+  "textHash": "201ca1e4e2403dc6d5da",
+  "crawledAt": "2026-12-12T09:09:37.450Z"
+}
