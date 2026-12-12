@@ -64,7 +64,7 @@ const searchCache = new WeakMap<Q, string>();
 function searchText(q: Q): string {
   let text = searchCache.get(q);
   if (text === undefined) {
-    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.unit_name ?? "", q.grade, q.type, q.source.site, q.source.region ?? "", String(q.source.year ?? ""), q.source.exam_type ?? "", q.tags.topic_tags.join(" "), q.tags.method_tags.join(" "), q.tags.scene_tags.join(" ")].join(" "));
+    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.unit_name ?? "", q.grade, q.type, q.source.site, q.source.exam_name ?? "", q.source.region ?? "", String(q.source.year ?? ""), q.source.exam_type ?? "", q.tags.topic_tags.join(" "), q.tags.method_tags.join(" "), q.tags.scene_tags.join(" ")].join(" "));
     searchCache.set(q, text);
   }
   return text;
@@ -144,7 +144,7 @@ export async function listQuestions(
 }
 
 export function stripAns(q: Q): Q {
-  return { ...q, answer: "", analysis: "", ans_text: "", choice_key: null, blank_answers: [] };
+  return { ...q, answer: "", analysis: "", ans_text: "", choice_key: null, blank_answers: [], crawler_leaked_tail: null };
 }
 
 export interface KV { k: string | number; n: number }

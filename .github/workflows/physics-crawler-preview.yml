@@ -1,0 +1,72 @@
+name: Physics crawler preview artifact
+
+# Review-only: builds the full crawler bank into an artifact, never deploys Pages.
+# The source ref is checked out separately; this workflow never deploys Pages.
+on:
+  workflow_dispatch:
+    inputs:
+      crawler_ref:
+        description: "Ref containing physics-crawler/output (prefer a commit SHA)"
+        required: true
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout crawler source separately
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.crawler_ref }}
+          path: _crawler_source
+      - name: Record crawler source revision
+        run: git -C _crawler_source rev-parse HEAD
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: apps/physic/package-lock.json
+      - name: Install
+        working-directory: apps/physic
+        run: npm ci
+      - name: Stage and validate all crawler images
+        working-directory: apps/physic
+        run: |
+          test -f ../../_crawler_source/physics-crawler/output/all_questions.jsonl
+          node scripts/stage-crawler.mjs ../../_crawler_source/physics-crawler/output "$RUNNER_TEMP/physics-stage"
+          node scripts/validate-crawler-roundtrip.mjs ../../_crawler_source/physics-crawler/output "$RUNNER_TEMP/physics-stage" "$RUNNER_TEMP/physics-roundtrip-report.json"
+          node scripts/validate-staged-images.mjs "$RUNNER_TEMP/physics-stage" "$RUNNER_TEMP/physics-image-report.json"
+          node scripts/create-crawler-review-ledger.mjs "$RUNNER_TEMP/physics-stage" "$RUNNER_TEMP/physics-review-ledger.jsonl"
+          node scripts/prepare-crawler-preview.mjs "$RUNNER_TEMP/physics-stage" "$RUNNER_TEMP/physics-public"
+      - name: Build preview
+        working-directory: apps/physic
+        run: |
+          cp -a "$RUNNER_TEMP/physics-public/." public/
+          npm run typecheck
+          node tests/crawler-import.mjs
+          node tests/crawler-image-validation.mjs
+          node tests/crawler-choice-ocr-review.mjs
+          node tests/crawler-review-ledger.mjs
+          node tests/crawler-preview.mjs
+          node tests/crawler-roundtrip.mjs
+          npx next build --webpack
+          node scripts/package-site-preview.mjs out "$RUNNER_TEMP/physics-site-preview"
+      - name: Upload isolated preview and reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: physics-crawler-preview
+          path: |
+            ${{ runner.temp }}/physics-site-preview/
+            ${{ runner.temp }}/physics-stage/stats.json
+            ${{ runner.temp }}/physics-stage/review.jsonl
+            ${{ runner.temp }}/physics-review-ledger.jsonl
+            ${{ runner.temp }}/physics-image-report.json
+            ${{ runner.temp }}/physics-roundtrip-report.json
+          include-hidden-files: true
+          retention-days: 3
+          if-no-files-found: error

@@ -1,0 +1,52 @@
+// Independent source-to-stage content/image order check. No network or changes to data.
+import fs from 'node:fs';
+import path from 'node:path';
+import readline from 'node:readline';
+import * as cheerio from 'cheerio';
+import { makeImageResolver, separateLeakedTail } from '../pipeline/crawler-import.mjs';
+const [srcArg, stageArg, reportArg] = process.argv.slice(2);
+if (!srcArg || !stageArg) throw Error('用法: node scripts/validate-crawler-roundtrip.mjs <crawler/output> <stage> [report.json]');
+const input = path.resolve(srcArg), stage = path.resolve(stageArg);
+const rows = JSON.parse(fs.readFileSync(path.join(stage,'questions.json'),'utf8'));
+const byId = new Map(rows.map(q=>[q.id,q]));
+const resolve = makeImageResolver(input, null);
+const problems = [];
+function canonical(html, q, source) {
+  const $ = cheerio.load(html || '', null, false);
+  $('script,style,iframe,object,embed,link,meta,form,input,button,svg,math').remove();
+  $('u').each((_,node)=>{if (!$(node).find('img').length && !$(node).text().trim()) $(node).replaceWith('____');});
+  $('img').each((_,node)=>{
+    let src = $(node).attr('src') || '', name;
+    if (source) {
+      const matches=(q.images||[]).filter(x=>x.url===src||x.local===src);
+      const resolved=[...new Set(matches.map(resolve).filter(Boolean))];
+      name=matches.length && matches.every(x=>resolve(x)) && resolved.length===1 ? resolved[0] : 'MISSING';
+    } else name = /^\/api\/img\/([0-9a-f]{64}\.(?:png|jpg|gif|webp|bmp))$/.exec(src)?.[1] || 'INVALID';
+    $(node).replaceWith(`〘图片:${name}〙`);
+  });
+  if (!source) $('span.img-ph').replaceWith('〘图片:MISSING〙');
+  return $.root().text().normalize('NFKC').replace(/([A-D])[.、:]/g, '$1').replace(/\s/g,'');
+}
+let count=0, fields=0;
+const lines=readline.createInterface({input:fs.createReadStream(path.join(input,'all_questions.jsonl')), crlfDelay:Infinity});
+for await (const line of lines) {
+  if (!line.trim()) continue;
+  const original=JSON.parse(line), staged=byId.get(`crawler_${original.id}`); count++;
+  if (!staged) { problems.push({id:original.id,field:'record',reason:'missing'}); continue; }
+  const oldOptions = original.options || [];
+  const split = oldOptions.length < 2 && staged.options.length >= 2;
+  const sourceStem=separateLeakedTail(original.stem).stem;
+  const targetStem=staged.stem + (split ? staged.options.map(o=>`${o.key}．${o.html}`).join('') : '');
+  const pairs=[['stem',sourceStem,targetStem],['answer',original.answer,staged.answer],['analysis',original.analysis,staged.analysis]];
+  if (!split) for (let i=0;i<oldOptions.length;i++) pairs.push([`option${i}`,oldOptions[i].html,staged.options[i]?.html]);
+  for (const [field,before,after] of pairs) {
+    fields++;
+    const a=canonical(before,original,true), b=canonical(after,original,false);
+    if (a!==b) problems.push({id:staged.id,field,reason:'content_or_image_order_mismatch',sourceChars:a.length,stageChars:b.length});
+  }
+}
+if (count!==rows.length) problems.push({field:'bank',reason:'record_count_mismatch',source:count,staged:rows.length});
+const result={questions:count,fieldsChecked:fields,problems:problems.length,examples:problems.slice(0,20),allProblems:problems};
+if (reportArg) fs.writeFileSync(reportArg,JSON.stringify(result,null,2));
+console.log(JSON.stringify({questions:count,fieldsChecked:fields,problems:problems.length,examples:problems.slice(0,8)},null,2));
+if (problems.length) process.exitCode=1;

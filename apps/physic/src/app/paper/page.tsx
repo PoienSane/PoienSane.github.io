@@ -351,7 +351,7 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
                   <div className="min-w-0 flex-1">
                     {g.items.map((it, i) => (
                       <div key={it.q.id} className="mb-2">
-                        <div><b>（{i + 1}）答案：</b><Html html={it.q.choice_key ? it.q.choice_key : it.q.answer} /></div>
+                        <div><b>（{i + 1}）答案：</b>{it.q.choice_key && <span>{it.q.choice_key}</span>}{it.q.answer && <Html html={it.q.answer} />}</div>
                         {it.q.analysis && <div className="text-[9pt]"><b>解析：</b><Html html={it.q.analysis} /></div>}
                       </div>
                     ))}
@@ -362,7 +362,7 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
                 <div key={it.q.id} className="pq long">
                   <span className="no">{it.no}.</span>
                   <div className="min-w-0 flex-1">
-                    <div><b>答案：</b>{it.q.options.length ? it.q.choice_key : <Html html={it.q.answer} />}</div>
+                    <div><b>答案：</b>{it.q.options.length && it.q.choice_key && <span>{it.q.choice_key}</span>}{it.q.answer && <Html html={it.q.answer} />}</div>
                     {it.q.analysis && <div><b>解析：</b><Html html={it.q.analysis} /></div>}
                     <div className="text-[8pt]" style={{ color: "#666" }}>出处：{it.q.source.site} {it.q.source.url}</div>
                   </div>

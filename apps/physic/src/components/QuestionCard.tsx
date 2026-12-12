@@ -43,6 +43,9 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
   const undoRecord = useRef<null | (() => boolean)>(null);
   const isChoice = q.options.length > 0;
   const multi = q.type === "多选";
+  const autoBlankCount = q.blank_answers.length;
+  const manualBlankCount = q.type === "填空" && Number.isInteger(q.blanks_n) && q.blanks_n > 0 && q.blanks_n <= 20 ? q.blanks_n : 0;
+  const blankInputCount = autoBlankCount || manualBlankCount;
   const fav = st.fav.includes(q.id), mastered = st.mastered.includes(q.id);
   const done = (c: boolean) => { setJudged(c); undoRecord.current = record(q, c, Date.now() - t0.current); onDone?.(c); };
 
@@ -61,6 +64,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
     if (judged !== null) return;
     if (multi) { setPicked((p) => (p.includes(k) ? p.filter((x) => x !== k) : [...p, k])); return; }
     setPicked([k]);
+    if (!q.choice_key) return; // 未识别出可靠答案时只记录选择，不自动判错
     done(choiceEqual([k], q.choice_key));
     if (!revealed) onToggle();
   };
@@ -90,7 +94,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
     return cur.includes(k) ? "wrong" : "";
   };
   const s = q.source;
-  const srcBits = [s.year, s.region, s.school, s.exam_type].filter(Boolean).join(" · ");
+  const srcBits = s.exam_name || [s.year, s.region, s.school, s.exam_type].filter(Boolean).join(" · ");
   const needsReview = q.quality_flags.some((f) => f.startsWith("needs_review"));
 
   return (
@@ -101,10 +105,10 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
           <span className="mono" style={{ color: "var(--subtle)" }}>{q.id}</span>
           <button className="chip ac" onClick={() => onTag?.("type", q.type)}>{q.type}</button>
           <button className="chip" onClick={() => onTag?.("grade", q.grade)}>{q.grade}{q.grade_rj && q.grade_rj !== q.grade ? `（人教${q.grade_rj}）` : ""}</button>
-          <span className="chip" title={LV[q.difficulty]}><Dots lv={q.difficulty} />{LV[q.difficulty]}</span>
+          <span className="chip" title={q.difficulty_source === "rule_heuristic" ? `规则估计，非实测：${(q.difficulty_reasons ?? []).join("；")}` : LV[q.difficulty]}><Dots lv={q.difficulty} />{LV[q.difficulty]}{q.difficulty_source === "rule_heuristic" ? " · 估计" : ""}</span>
           {judged !== null && <span className={"chip " + (judged ? "ok" : "bad")}>{judged ? "答对" : "答错"}</span>}
           {st.rec[q.id] && judged === null && <span className={"chip " + (st.rec[q.id].r ? "ok" : "bad")}>上次{st.rec[q.id].r ? "对" : "错"} · {st.rec[q.id].n} 次</span>}
-          {needsReview && <span className="chip warn" title="标签置信度低，待人工复核">待复核</span>}
+          {needsReview && <span className="chip warn" title="题目内容或标签需要人工复核">待复核</span>}
           <span className="ml-auto flex gap-1.5">
             <button className={"btn sm " + (fav ? "on" : "")} onClick={() => toggleFav(q.id)} title="收藏 (F)" aria-pressed={fav}>{fav ? "★ 已收藏" : "☆ 收藏"}</button>
             <button className={"btn sm " + (mastered ? "on" : "")} onClick={() => toggleMastered(q.id)} title="标记已掌握 (M)" aria-pressed={mastered}>{mastered ? "✓ 已掌握" : "掌握"}</button>
@@ -125,7 +129,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
         </div>
       )}
 
-      {!exam && isChoice && multi && judged === null && (
+      {!exam && isChoice && multi && judged === null && q.choice_key && (
         <div className="mt-3">
           <button className="btn sm pri" disabled={!picked.length} onClick={() => { done(choiceEqual(picked, q.choice_key)); if (!revealed) onToggle(); }}>
             提交多选
@@ -133,9 +137,9 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
         </div>
       )}
 
-      {!exam && !isChoice && q.blank_answers.length > 0 && (
+      {!exam && !isChoice && blankInputCount > 0 && (
         <div className="mt-4 flex flex-wrap items-center gap-2.5">
-          {q.blank_answers.map((_, i) => (
+          {Array.from({ length: blankInputCount }, (_, i) => (
             <label key={i} className="flex items-center gap-1.5 text-[0.84rem]" style={{ color: "var(--mut)" }}>
               空{i + 1}
               <input
@@ -144,11 +148,12 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
                 value={blanks[i] ?? ""}
                 disabled={blankRes !== null}
                 onChange={(e) => setBlanks((b) => { const n = [...b]; n[i] = e.target.value; return n; })}
-                onKeyDown={(e) => e.key === "Enter" && blankRes === null && gradeBlanks()}
+                onKeyDown={(e) => e.key === "Enter" && autoBlankCount > 0 && blankRes === null && gradeBlanks()}
               />
             </label>
           ))}
-          {blankRes === null && <button className="btn sm pri" onClick={gradeBlanks}>判分</button>}
+          {autoBlankCount > 0 && blankRes === null && <button className="btn sm pri" onClick={gradeBlanks}>判分</button>}
+          {autoBlankCount === 0 && <span className="text-[0.8rem]" style={{ color: "var(--subtle)" }}>空数为识别结果，请对照题干和参考答案自评</span>}
         </div>
       )}
 
@@ -161,7 +166,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
           <button className="btn sm" onClick={onToggle} aria-expanded={revealed}>
             {revealed ? "收起答案解析" : "答案 / 解析"} <span className="kbd max-sm:hidden">Space</span>
           </button>
-          {!isChoice && q.blank_answers.length === 0 && judged === null && revealed && (
+          {(!isChoice && q.blank_answers.length === 0 || isChoice && !q.choice_key) && judged === null && revealed && (
             <>
               <span className="text-[0.8rem]" style={{ color: "var(--subtle)" }}>对照参考答案自评</span>
               <button className="btn sm" onClick={() => done(true)}>✓ 答对了</button>
@@ -174,7 +179,9 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
       {revealed && !exam && (
         <div className="ans">
           <h4>参考答案{q.quality_flags.includes("answer_from_analysis") ? " · 取自来源解析“故选”" : ""}</h4>
-          {isChoice ? <div className="text-[1.02rem] font-semibold tracking-[0.06em]">{q.choice_key}</div> : <Html html={q.answer} />}
+          {isChoice && q.choice_key && <div className="text-[1.02rem] font-semibold tracking-[0.06em]">{q.choice_key}</div>}
+          {isChoice && !q.choice_key && <p>未能可靠提取选项答案，请对照原始答案自评。</p>}
+          {q.answer && <Html html={q.answer} />}
           {q.analysis && <><h4 className="mt-4">解析</h4><Html html={q.analysis} /></>}
           <textarea
             className="input mt-3 w-full text-[0.85rem]"

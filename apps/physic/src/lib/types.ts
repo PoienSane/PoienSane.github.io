@@ -11,11 +11,13 @@ export interface Q {
   options: { key: string; html: string }[];
   answer: string; ans_text: string; choice_key: string | null; blanks_n: number; blank_answers: string[];
   analysis: string; subs: number;
-  difficulty: number; difficulty_source: string; difficulty_score: number;
+  difficulty: number; difficulty_source: string; difficulty_score: number; difficulty_reasons?: string[];
   tags: { unit_tags: string[]; topic_tags: string[]; method_tags: string[]; scene_tags: string[] };
   tag_confidence: string; answer_status: string; quality_flags: string[];
   has_img: boolean; images: { name: string; w: number; h: number }[];
   simhash: string; source_alt?: string[]; search: string;
+  /** 导入时从题干尾部分离的来源预览，仅用于质量复核，不应出现在考试题干中。 */
+  crawler_leaked_tail?: string | null;
 }
 export interface PaperItem {
   q: Q;
