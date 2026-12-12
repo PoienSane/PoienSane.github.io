@@ -38,7 +38,7 @@ const assert = require('node:assert/strict');
   assert.equal(await page.$eval('.settings-intro-mark',e=>e.textContent.trim()),'');
   const play = await browser.newPage();
   try {
-   await play.evaluateOnNewDocument(() => {localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'b', engineStyle:'exchange',humanLike:false,fixedMs:1000, sound:false})); const Native=window.Worker; window.commands=[]; window.Worker=class extends Native {postMessage(msg,...rest){window.commands.push(msg);return super.postMessage(msg,...rest);}};});
+   await play.evaluateOnNewDocument(() => {localStorage.removeItem('chess-game-v1'); localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'b', engineStyle:'exchange',humanLike:false,fixedMs:1000, sound:false})); const Native=window.Worker; window.commands=[]; window.Worker=class extends Native {postMessage(msg,...rest){window.commands.push(msg);return super.postMessage(msg,...rest);}};});
    await play.goto(process.env.CHESS_URL || 'http://127.0.0.1:4197/chess/',{waitUntil:'networkidle2'});
    await play.waitForFunction(()=>document.body.innerText.includes('轮到你走棋'),{timeout:30000});
    assert(await play.evaluate(()=>window.commands.includes('setoption name MultiPV value 4')));

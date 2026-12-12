@@ -226,3 +226,24 @@ assert.equal(styledMove(START_FEN, 'e2e4', [styleBest,{...line('g1f3',10),multip
 const retreatFen = '4k3/8/8/8/8/2N5/8/4K3 w - - 0 1';
 assert.equal(styledMove(retreatFen, 'e1e2', [kb,{...line('c3b1',10),multipv:2}], 'retreat'), 'c3b1');
 assert.equal(styledMove(retreatFen, 'e1e2', [kb,{...line('c3b1',-60),multipv:2}], 'retreat'), 'e1e2');
+// Castling through check, pinned pieces, en passant lifetime, promotions and draws.
+assert.equal(tryMove('r3k2r/8/8/8/2b5/8/8/R3K2R w KQkq - 0 1','e1','g1'), null);
+assert.equal(tryMove('4r1k1/8/8/8/8/8/4R3/4K3 w - - 0 1','e2','f2'), null);
+const epGame = new Chess(); for (const san of ['e4','a6','e5','d5']) epGame.move(san);
+assert(epGame.moves().includes('exd6')); epGame.move('Nf3'); epGame.move('Nf6'); assert(!epGame.moves().includes('exd6'));
+const promoteFen = '4k3/P7/8/8/8/8/8/4K3 w - - 0 1';
+for (const promotion of ['q','r','b','n']) assert(tryMove(promoteFen,'a7','a8',promotion));
+const repeat = new Chess(); for (let i=0;i<2;i++) for (const san of ['Nf3','Nf6','Ng1','Ng8']) repeat.move(san);
+assert(repeat.isThreefoldRepetition());
+assert(new Chess('7k/5Q2/6K1/8/8/8/8/8 b - - 0 1').isStalemate());
+assert(new Chess('7k/8/6K1/8/8/8/8/8 w - - 0 1').isInsufficientMaterial());
+assert(new Chess('8/8/8/8/8/8/R6k/K7 w - - 100 60').isDrawByFiftyMoves());
+import { parseSavedGame } from '../src/lib/session';
+import { remaining, clockText } from '../src/lib/useChessClock';
+const saved = JSON.stringify({version:1,startFen:START_FEN,plies:[e4],redo:[],humanColor:'w',forced:null});
+assert.equal(parseSavedGame(saved)?.plies[0].fenAfter,e4.fenAfter);
+assert.equal(parseSavedGame(JSON.stringify({version:1,startFen:START_FEN,plies:[{uci:'e2e5'}],redo:[],humanColor:'w'})),null);
+assert.equal(parseSavedGame('{broken'),null);
+const clock = {control:'3+2',w:1000,b:1000,increment:2000,running:'w' as const,since:100,expired:null};
+assert.equal(remaining(clock,500).w,600); assert.equal(remaining(clock,1200).expired,'w');
+assert.equal(clockText(60001),'1:01');

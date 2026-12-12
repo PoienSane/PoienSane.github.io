@@ -533,3 +533,12 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .chess-app[data-theme="light"] .move-grade [class~="text-orange-400"] { color:#a24c18; }
 .chess-app[data-theme="light"] .move-grade [class~="text-red-400"] { color:#a33135; }
 .chess-app[data-theme="light"] .move-grade [class~="text-slate-300"] { color:#445767; }
+.session-actions { display:flex; align-items:center; flex-wrap:wrap; gap:5px 10px; margin:0 0 8px; padding:7px 9px; border:1px solid rgba(139,160,181,.25); border-radius:9px; color:#b5c2cf; font-size:12px; }
+.chess-app[data-theme="light"] .session-actions { color:#42566a; border-color:#c7d4dd; }
+.clock-controls { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin-bottom:7px; font-size:12px; color:#a9b8c6; }
+.clock-controls label { display:flex; align-items:center; gap:6px; }
+.clock-controls .setting-select { width:auto; padding:4px 8px; font-size:12px; }
+.clock-controls small { color:#91a4b5; font-size:10px; }
+.chess-clock-time { font:600 14px/1.2 "Inter Variable", sans-serif; font-variant-numeric:tabular-nums; padding:4px 7px; border-radius:6px; background:#263341; color:#e6edf3; }
+.chess-app[data-theme="light"] .clock-controls, .chess-app[data-theme="light"] .clock-controls small { color:#536a7c; }
+.chess-app[data-theme="light"] .chess-clock-time { background:#dfeaf0; color:#263d4a; }
