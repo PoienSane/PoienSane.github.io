@@ -6,6 +6,18 @@ import { blankEqual, choiceEqual } from "@/lib/grade";
 import { record, setNote, toggleFav, toggleMastered, useStore } from "@/lib/store";
 
 export const LV = ["", "L1", "L2 中档偏基础", "L3 中档", "L4 较难", "L5 规则高档"];
+const REVIEW_LABELS: Record<string, string> = {
+  needs_review_choice_answer: "选择答案待核", needs_review_physics: "题意或来源答案存疑",
+  needs_review_image: "图片缺失或不可用", needs_review_type: "题型待核",
+  needs_review_choice_structure: "选项结构待核", needs_review_blank_count: "空数待核",
+  needs_review_unit: "知识单元待核", needs_review_source: "来源信息不完整",
+  needs_review_power_notation: "幂次格式待核", needs_review_formula_fallback: "公式转换待核",
+  needs_review_formula_unbalanced: "公式定界符待核", needs_review_missing_value: "题目数值可能缺失",
+  needs_review_answer_leak_separated: "已分离疑似答案，待核对",
+};
+function ReviewIcon() {
+  return <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5m0 3v1"/></svg>;
+}
 const strip = (h: string) => h.replace(/<[^>]+>/g, "");
 
 export function Html({ html, className = "" }: { html: string; className?: string }) {
@@ -117,6 +129,12 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
       )}
 
       {hideMeta && no !== undefined && <div className="exam-number">第 {no} 题</div>}
+      {!exam && needsReview && <details className="mb-2 text-[0.8rem]" style={{ color: "var(--mut)" }}>
+        <summary className="inline-flex cursor-pointer items-center gap-1"><ReviewIcon /> 查看待复核事项</summary>
+        <p>{q.quality_flags.filter(f => f.startsWith("needs_review")).map(f => REVIEW_LABELS[f] ?? f).join(" · ")}</p>
+        {q.quality_notes?.map((note, i) => <p key={i}>复核提示：{note}</p>)}
+        <p>标记来自规则检查，未列出的内容也不代表已人工复核。</p>
+      </details>}
       <Html html={q.stem} />
 
       {isChoice && (
@@ -180,7 +198,8 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
         <div className="ans">
           <h4>参考答案{q.quality_flags.includes("answer_from_analysis") ? " · 取自来源解析“故选”" : ""}</h4>
           {isChoice && q.choice_key && <div className="text-[1.02rem] font-semibold tracking-[0.06em]">{q.choice_key}</div>}
-          {isChoice && !q.choice_key && <p>未能可靠提取选项答案，请对照原始答案自评。</p>}
+          {q.quality_flags.includes("needs_review_physics") && <p role="alert">注意：此题题意或来源答案存在疑点，以下原始答案和解析可能有误，请勿直接作为判分依据。</p>}
+          {isChoice && !q.choice_key && <p>暂无可靠的自动判分答案，请结合复核提示谨慎核对。</p>}
           {q.answer && <Html html={q.answer} />}
           {q.analysis && <><h4 className="mt-4">解析</h4><Html html={q.analysis} /></>}
           <textarea

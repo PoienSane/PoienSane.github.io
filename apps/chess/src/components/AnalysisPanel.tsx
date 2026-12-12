@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { positionLesson, moveLesson } from "../lib/coach";
 import { variationSteps } from "../lib/variation";
 import VariationLines from "./VariationLines";
+import Icon from "./Icon";
 import type { Color, EvalRec } from "../lib/types";
 import { CLS_META, evalWords, explainMove, scoreStr, winPct, wdlPercent, type PlyReview } from "../lib/analysis";
 import { materialInfo, sanOf, turnOf, COLOR_ZH } from "../lib/chessutil";
@@ -69,7 +70,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
   const nLines = level <= 2 ? (level === 1 ? 1 : 3) : level === 3 ? 5 : 6;
   const best = l0?.pv[0];
   const wdlW = l0?.wdl;
-  const progress = rec ? Math.min(100, (rec.depth / Math.min(depthCap, 40)) * 100) : 0;
+  const progress = rec && depthCap < 99 ? Math.min(100, (rec.depth / depthCap) * 100) : 0;
   const moveNames = best ? explainMove(fen, best) : [];
   const toneCls = words.tone === "w" ? "text-zinc-100" : words.tone === "b" ? "text-sky-300" : "text-emerald-300";
   const stable = (() => {
@@ -89,14 +90,14 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         <div className="text-right text-xs text-zinc-400">
           <div className="flex items-center justify-end gap-1.5">
             {running && <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-emerald-400" />}
-            {gameOver ? "对局结束" : reviewing ? "全盘复盘中" : running ? "引擎计算中" : "分析完成"}
+            {gameOver ? "对局结束" : reviewing ? "全盘复盘中" : running ? "引擎计算中" : rec ? "分析已暂停" : "等待分析"}
           </div>
           <div className="mt-0.5">
             深度 {rec?.depth ?? 0} / {depthCap >= 99 ? "∞" : depthCap}
           </div>
-          <div className="mt-1 h-1 w-28 overflow-hidden rounded bg-white/10">
+          {depthCap < 99 && <div className="mt-1 h-1 w-28 overflow-hidden rounded bg-white/10" role="progressbar" aria-label="搜索深度" aria-valuemin={0} aria-valuemax={depthCap} aria-valuenow={Math.min(rec?.depth ?? 0, depthCap)}>
             <div className="h-full bg-emerald-400 transition-all" style={{ width: `${progress}%` }} />
-          </div>
+          </div>}
         </div>
       </div>
 
@@ -108,11 +109,12 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
       {/* 最佳着法 */}
       {best && !gameOver && (
         <div className="rounded-xl bg-emerald-500/10 p-3 ring-1 ring-emerald-400/30">
-          <div className="text-xs text-emerald-300/80">{COLOR_ZH[turn]}推荐着法</div>
+          <div className="flex items-center gap-1 text-xs text-emerald-300/80"><Icon name="hint" />{COLOR_ZH[turn]}推荐着法</div>
           <div className="mt-0.5 flex items-baseline gap-2">
             <span className="text-2xl font-bold text-white">{sanOf(fen, best)}</span>
           </div>
           {level >= 3 && moveNames.length > 0 && <div className="mt-1 text-xs text-zinc-400">{moveNames[0]}</div>}
+          {level >= 2 && <div className="mt-2 flex items-start gap-1 text-[11px] text-zinc-400"><Icon name="chart" /><span>{stable === null ? "搜索记录尚少，推荐可能变化。" : stable ? "最近几次搜索首选一致；仍可能随深度变化。" : "最近几次搜索首选有变化，可等待更深搜索再判断。"}</span></div>}
         </div>
       )}
       {rec?.terminal && <div className="rounded-xl bg-white/5 p-3 text-sm text-zinc-200">{rec.terminal}</div>}
