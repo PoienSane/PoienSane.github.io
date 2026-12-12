@@ -48,6 +48,7 @@ jobs:
         run: |
           cp -a "$RUNNER_TEMP/physics-public/." public/
           npm run typecheck
+          node tests/math-normalize.mjs
           node tests/crawler-import.mjs
           node tests/crawler-image-validation.mjs
           node tests/crawler-choice-ocr-review.mjs

@@ -27,6 +27,7 @@ jobs:
         working-directory: apps/physic
         run: |
           npm run typecheck
+          node tests/math-normalize.mjs
           node tests/crawler-import.mjs
           node tests/crawler-manual-review.mjs
           node tests/crawler-enrichment.mjs

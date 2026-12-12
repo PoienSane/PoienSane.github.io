@@ -91,9 +91,15 @@ try {
   const temp = convertQuestion({id:'11',type:'计算题',stem:'用温度计测量液体温度。',answer:'',analysis:'',options:[],images:[]},resolver);
   assert(!temp.tags.topic_tags.includes('密度测量'));
   const damaged = convertQuestion({id:'5', type:'计算题', stem:'功率为，体积为 $5.0\\times 10$﹣$3\\,\\mathrm{m}2$。', answer:'', analysis:'',options:[],images:[]},resolver);
-  assert(damaged.quality_flags.includes('needs_review_missing_value')); assert(damaged.quality_flags.includes('needs_review_power_notation'));
+  assert(damaged.quality_flags.includes('needs_review_missing_value'));
+  // 排版缺陷会被逐条修复：10⁻³ 的指数和 m² 的上标都还原，修复后不再挂复核标记。
+  assert.match(damaged.stem, /\$5\.0\\times 10\^\{-3\}\\,\\mathrm\{m\}\^\{2\}\$/);
+  assert(!damaged.quality_flags.includes('needs_review_power_notation'));
   const flattenedAnswer = convertQuestion({id:'6',type:'填空题',stem:'求密度____',answer:'$1.0\\times 103\\,\\mathrm{kg/m}3$',analysis:'',options:[],images:[]},resolver);
-  assert(flattenedAnswer.quality_flags.includes('needs_review_power_notation'));
+  assert.equal(flattenedAnswer.answer, '$1.0\\times 10^{3}\\,\\mathrm{kg/m}^{3}$');
+  assert(!flattenedAnswer.quality_flags.includes('needs_review_power_notation'));
+  const ambiguousPower = convertQuestion({id:'12',type:'填空题',stem:'质量为$2\\,\\mathrm{kg}2$____',answer:'',analysis:'',options:[],images:[]},resolver);
+  assert(ambiguousPower.quality_flags.includes('needs_review_power_notation'));
   const correctPower = convertQuestion({id:'7',type:'填空题',stem:'$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$____',answer:'',analysis:'',options:[],images:[]},resolver);
   assert(!correctPower.quality_flags.includes('needs_review_power_notation'));
   const fill = convertQuestion({id:'2', type:'填空题', stem:'电流为<u> </u>A',answer:'2', images:[],options:[]},resolver);

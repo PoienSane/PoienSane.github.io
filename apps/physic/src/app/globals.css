@@ -532,6 +532,17 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
   .exam-number { color: var(--ac); font-size: .78rem; font-weight: 700; margin-bottom: 6px; }
   @media (max-width: 760px) { .blueprint-preview { padding: 15px; } .blueprint-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } .blueprint-item { padding: 9px 11px; } .blueprint-number { margin-bottom: 2px; } }
 }
+/* 公式排版：行内公式跟随正文，行间公式独立滚动；打印和试卷里不让公式被拆页。 */
+.qc .katex { color: inherit; }
+.qc .katex-display { margin: .5em 0; }
+.qc .katex-display > .katex { white-space: normal; }
+.qc .katex-error { color: var(--bad, #c0392b); }
+.sheet .qc .katex { color: #111; }
+@media print {
+  .qc .katex, .qc .katex-display, .sheet .qc .katex { break-inside: avoid; }
+  .qc .katex-display { overflow: visible; }
+}
+
 /* 题目正文使用站点自带字体；KaTeX 的数学字形保留其专用字体。 */
 .qc { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; font-weight: 400; letter-spacing: .005em; line-height: 1.62; }
 .sheet .qc { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; font-weight: 400; line-height: 1.58; }
