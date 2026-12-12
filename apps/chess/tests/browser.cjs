@@ -11,6 +11,7 @@ const { Chess } = require('chess.js');
   try {
     // 引擎未响应时，界面和棋盘仍应独立呈现。
     const slow = await browser.newPage();
+    await slow.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await slow.evaluateOnNewDocument(() => { window.Worker = class extends EventTarget { postMessage() {} terminate() {} }; });
       await slow.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', { waitUntil: 'domcontentloaded', timeout: 30000 });
@@ -128,6 +129,7 @@ const { Chess } = require('chess.js');
     await page.keyboard.press('Escape');
     assert.equal(await page.$('[data-variation-preview]'), null);
     const mobile = await browser.newPage();
+    await mobile.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await mobile.setViewport({width: 320, height: 720, isMobile: true, hasTouch: true});
       await mobile.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', { waitUntil: 'networkidle2' });
@@ -157,6 +159,7 @@ const { Chess } = require('chess.js');
     assert(!await page.evaluate(() => document.body.innerText.includes('同深度全盘复盘')));
     await page.reload({ waitUntil: 'networkidle2' });
     await page.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), { timeout: 45000 });
+    if (await page.evaluate(() => document.body.innerText.includes('发现本机保存的对局'))) await click('开始新局');
     await page.focus('[role="application"]');
     await page.keyboard.press('Enter'); await page.keyboard.press('ArrowUp'); await page.keyboard.press('ArrowUp'); await page.keyboard.press('Enter');
     await click('棋谱复盘');
@@ -203,6 +206,7 @@ const { Chess } = require('chess.js');
 
     // 用真实引擎复盘实际将杀案例，教学提示必须能从棋规验证并跳转。
     const lesson = await browser.newPage();
+    await lesson.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await lesson.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil:'networkidle2'});
       await lesson.waitForFunction(() => document.body.innerText.includes('引擎已就绪'), {timeout:45000});
@@ -218,6 +222,7 @@ const { Chess } = require('chess.js');
 
     // 自动评价历史后切换局面不能沿用旧着法的结果。
     const changing = await browser.newPage();
+    await changing.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await changing.setViewport({width:1400, height:1000});
       await changing.evaluateOnNewDocument(() => localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'both',reviewDepth:10,analysisLevel:2,sound:false})));
@@ -234,6 +239,7 @@ const { Chess } = require('chess.js');
 
     // 快速变化的引擎输出应合并为限频显示，结束时刷新最终值，不改变原始搜索。
     const rapid = await browser.newPage();
+    await rapid.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await rapid.evaluateOnNewDocument(() => {
         window.Worker = class extends EventTarget {
@@ -278,6 +284,7 @@ const { Chess } = require('chess.js');
 
     // 拟人模式仍交由所选 UCI 棋力的真实引擎选择着法，不注入替代落子。
     const human = await browser.newPage();
+    await human.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await human.evaluateOnNewDocument(() => {
         localStorage.setItem('chess-sf-settings-v1', JSON.stringify({level:10, humanLike:true, side:'w'}));
@@ -295,6 +302,7 @@ const { Chess } = require('chess.js');
 
     // stop 已发出后迟到的引擎信息不能继续修改本步计时或理由。
     const late = await browser.newPage();
+    await late.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await late.evaluateOnNewDocument(() => {
         localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'b', humanLike:true}));
@@ -328,6 +336,7 @@ const { Chess } = require('chess.js');
 
     // 引擎返回空着法时显示可恢复错误；重试后仍由引擎落子。
     const retry = await browser.newPage();
+    await retry.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await retry.evaluateOnNewDocument(() => {
         localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'b', humanLike:true}));
@@ -355,6 +364,7 @@ const { Chess } = require('chess.js');
 
     // 人为触发 Worker 异常：复盘必须退出并显示错误，不能无限停留在进度界面。
     const fault = await browser.newPage();
+    await fault.evaluateOnNewDocument(() => localStorage.removeItem('chess-game-v1'));
     try {
       await fault.evaluateOnNewDocument(() => { const Original = window.Worker; window.__testWorkers = []; window.Worker = class extends Original { constructor(...args) { super(...args); window.__testWorkers.push(this); } }; });
       await fault.goto(process.env.CHESS_URL || 'http://127.0.0.1:5173/chess/', {waitUntil: 'networkidle2'});

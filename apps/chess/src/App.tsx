@@ -33,6 +33,8 @@ import { useStableEvaluation } from "./lib/useStableEvaluation";
 import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
+import { parseSavedGame, SESSION_KEY } from "./lib/session";
+import { CLOCKS, clockText, useChessClock } from "./lib/useChessClock";
 
 type Human = Color | "both" | "ai";
 const opp = (c: Color): Color => (c === "w" ? "b" : "w");
@@ -83,6 +85,7 @@ function loadTheme(): Theme {
 
 export default function App() {
   const offline = useOffline();
+  const timer = useChessClock();
   const [engineGeneration, setEngineGeneration] = useState(0);
   const [theme, setTheme] = useState<Theme>(loadTheme);
   useEffect(() => { try { localStorage.setItem("chess-theme-v1", theme); } catch { /* 可继续使用 */ } }, [theme]);
@@ -98,6 +101,8 @@ export default function App() {
     }
   }, [settings]);
 
+  const [recoverable, setRecoverable] = useState(() => { try { const raw = localStorage.getItem(SESSION_KEY); return raw ? parseSavedGame(raw) : null; } catch { return null; } });
+  const [resumeRequired, setResumeRequired] = useState(false);
   const [startFen, setStartFen] = useState(START_FEN);
   const [plies, setPlies] = useState<Ply[]>([]);
   const [redo, setRedo] = useState<Ply[]>([]);
@@ -109,6 +114,13 @@ export default function App() {
   const [aiPaused, setAiPaused] = useState(() => loadSettings().side === "ai");
   const aiStep = useRef(false);
   const [forced, setForced] = useState<{ text: string; winner: Color | "draw" } | null>(null);
+  useEffect(() => {
+    if (recoverable) return; // Never overwrite the saved game before a decision.
+    try {
+      if (!plies.length && !redo.length && startFen === START_FEN && !forced) localStorage.removeItem(SESSION_KEY);
+      else localStorage.setItem(SESSION_KEY, JSON.stringify({version:1,startFen,plies,redo,humanColor,forced}));
+    } catch { /* Storage is optional; the current game remains playable. */ }
+  }, [recoverable, startFen, plies, redo, humanColor, forced]);
   const [tab, setTab] = useState<"analysis" | "moves" | "settings">("analysis");
   const [editor, setEditor] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
@@ -176,15 +188,16 @@ export default function App() {
   const chess = useMemo(() => replay(startFen, plies), [startFen, plies]);
   const fens = useMemo(() => [startFen, ...plies.map((p) => p.fenAfter)], [startFen, plies]);
   const status = useMemo(() => gameStatus(chess), [chess]);
-  const over = status.over || !!forced;
+  const over = status.over || !!forced || !!timer.clock.expired;
   const result = forced ?? (status.over ? { text: status.text, winner: status.winner! } : null);
+  useEffect(() => { if ((status.over || forced || (humanColor === "ai" && aiPaused)) && timer.clock.running) timer.pause(); }, [status.over, forced, humanColor, aiPaused, timer.clock.running, timer.pause]);
   const turn = chess.turn();
   const viewIdx = view ?? plies.length;
   const live = view === null;
   const viewFen = fens[Math.min(viewIdx, fens.length - 1)];
   const liveFen = fens[fens.length - 1];
   const humanTurn = humanColor === "both" || turn === humanColor;
-  const canPlay = live && !over && humanTurn && !editor;
+  const canPlay = live && !over && humanTurn && !editor && !resumeRequired && !recoverable && (timer.clock.control === "off" || !!timer.clock.running);
   const bottom: Color = (humanColor === "both" || humanColor === "ai") ? (settings.userOnTop ? "b" : "w") : settings.userOnTop ? opp(humanColor) : humanColor;
   const pieces = useMemo(() => fenToPieces(viewFen), [viewFen]);
   const viewChess = useMemo(() => new Chess(viewFen), [viewFen]);
@@ -215,6 +228,7 @@ export default function App() {
 
   // —— 落子 ——
   const commitPly = useCallback((p: Ply, byHuman: boolean) => {
+    if (!timer.move(p.color)) return;
     if (reviewActive.current) cancelReview();
     setPlies((prev) => [...prev, p]);
     setRedo([]);
@@ -226,7 +240,7 @@ export default function App() {
       const chk = p.san.includes("#") || p.san.includes("+");
       playSound(p.san.includes("#") ? "end" : chk ? "check" : p.captured ? "capture" : "move");
     }
-  }, [cancelReview]);
+  }, [cancelReview, timer.move]);
 
   const doHumanMove = (from: string, to: string, promotion?: string) => {
     const p = tryMove(viewFen, from, to, promotion);
@@ -265,7 +279,7 @@ export default function App() {
 
   // —— 引擎走棋 ——
   useEffect(() => {
-    if (!engineReady || over || editor || humanColor === "both" || turn === humanColor || (humanColor === "ai" && aiPaused)) return;
+    if (!engineReady || over || editor || resumeRequired || recoverable || (timer.clock.control !== "off" && !timer.clock.running) || humanColor === "both" || turn === humanColor || (humanColor === "ai" && aiPaused)) return;
     let cancelled = false;
     let handle: SearchHandle | undefined;
     let searchTimer: number | undefined;
@@ -369,7 +383,7 @@ export default function App() {
       setThinking(null);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb, settings.engineStyle, settings.aiWhiteStyle, settings.aiBlackStyle, settings.aiWhiteHumanLike, settings.aiBlackHumanLike, settings.aiWhitePace, settings.aiBlackPace, settings.aiWhiteFixedMs, settings.aiBlackFixedMs]);
+  }, [engineReady, over, editor, resumeRequired, recoverable, timer.clock.control, timer.clock.running, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb, settings.engineStyle, settings.aiWhiteStyle, settings.aiBlackStyle, settings.aiWhiteHumanLike, settings.aiBlackHumanLike, settings.aiWhitePace, settings.aiBlackPace, settings.aiWhiteFixedMs, settings.aiBlackFixedMs]);
 
   useEffect(() => {
     if (!thinking) return;
@@ -513,17 +527,20 @@ export default function App() {
 
   // —— 操作 ——
   const resetCommon = () => {
+    timer.select("off");
     cancelReview();
     setSelected(null);
     setPromo(null);
     setHint(null);
     setView(null);
+    setResumeRequired(false);
     setForced(null);
     setRedo([]);
     setThinking(null);
   };
 
   const newGame = (fen = START_FEN, side: Settings["side"] = settings.side) => {
+    setRecoverable(null);
     resetCommon();
     setStartFen(fen);
     setPlies([]);
@@ -546,6 +563,7 @@ export default function App() {
 
   const undo = () => {
     if (!undoCount) return;
+    timer.pause();
     if (humanColor === "ai") setAiPaused(true);
     cancelReview();
     const removed = plies.slice(plies.length - undoCount);
@@ -561,6 +579,7 @@ export default function App() {
 
   const redoMove = () => {
     if (!redo.length) return;
+    timer.pause();
     if (humanColor === "ai") setAiPaused(true);
     if (reviewActive.current) cancelReview();
     const take: Ply[] = [];
@@ -582,6 +601,7 @@ export default function App() {
 
   const resign = () => {
     if (over) return;
+    timer.pause();
     const loser: Color = humanColor === "both" || humanColor === "ai" ? turn : humanColor;
     setForced({ text: `${COLOR_ZH[loser]}认输，${COLOR_ZH[opp(loser)]}获胜`, winner: opp(loser) });
     cancelThinkingOnly();
@@ -599,6 +619,7 @@ export default function App() {
     const engCp = (eng === "w" ? 1 : -1) * rec.lines[0].cp;
     const thr = 20 + (1 - levelProfile(LEVELS[settings.level])) * 200;
     if (engCp <= thr && plies.length >= 16) {
+      timer.pause();
       setForced({ text: "引擎接受了和棋提议 — 和棋", winner: "draw" });
       showToast("引擎接受和棋");
     } else if (plies.length < 16) showToast("引擎认为对局才刚开始，拒绝和棋");
@@ -612,6 +633,7 @@ export default function App() {
   };
 
   const goto = (i: number) => {
+    if (i < plies.length) timer.pause();
     if (humanColor === "ai" && i < plies.length) { aiStep.current = false; setAiPaused(true); }
     setView(i >= plies.length ? null : Math.max(0, i));
     setSelected(null);
@@ -740,6 +762,7 @@ export default function App() {
             </div>
           </div>
         </div>
+        {timer.clock.control !== "off" && <span className="chess-clock-time" aria-label={`${COLOR_ZH[color]}剩余时间`}>{clockText(timer.clock[color])}</span>}
         {turn === color && !over && <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-zinc-300">走棋方</span>}
       </div>
     );
@@ -755,8 +778,12 @@ export default function App() {
     );
   } else if (!engineReady) {
     statusNode = <span className="text-amber-300">正在载入 Stockfish 19 Lite 引擎（NNUE，约 2MB）…</span>;
+  } else if (recoverable || resumeRequired) {
+    statusNode = <span className="text-amber-300">{recoverable ? "发现本机保存的对局，请选择恢复或开始新局。" : "对局已恢复并暂停，继续后才会走棋。"}</span>;
   } else if (over) {
-    statusNode = <span className="font-semibold text-amber-300">{result?.text}</span>;
+    statusNode = <span className="font-semibold text-amber-300">{timer.clock.expired ? `${COLOR_ZH[timer.clock.expired]}时间用尽；请按规则确认结果。` : result?.text}</span>;
+  } else if (timer.clock.control !== "off" && !timer.clock.running) {
+    statusNode = <span className="text-amber-300">棋钟已暂停；继续计时后走棋。</span>;
   } else if (!live) {
     statusNode = (
       <span className="text-sky-300">
@@ -850,7 +877,13 @@ export default function App() {
           <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span><Icon name="engine" /> 本地运行</span></div>
           {!live && <div className="history-banner" role="status"><span><strong>历史局面</strong> · {viewIdx === 0 ? "初始局面" : `第 ${viewIdx} 手后 · ${plies[viewIdx - 1]?.san ?? ""}`} · 此时不能走棋</span><button type="button" onClick={() => goto(plies.length)}>返回最新局面</button></div>}
           <div className="game-status mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
+          {recoverable && <div className="session-actions" role="group" aria-label="恢复本机对局"><span>本机保存了 {recoverable.plies.length} 手；恢复前不会自动走棋。</span><button className="file-action" onClick={() => { setStartFen(recoverable.startFen); setPlies(recoverable.plies); setRedo(recoverable.redo); setHumanColor(recoverable.humanColor); setForced(recoverable.forced); setView(null); setAiPaused(true); setResumeRequired(true); setRecoverable(null); }}>恢复对局</button><button className="file-action" onClick={() => { setRecoverable(null); newGame(); }}>开始新局</button></div>}
+          {resumeRequired && !recoverable && <div className="session-actions"><span>对局已暂停；恢复后 AI 对战仍需手动继续。</span><button className="file-action" onClick={() => setResumeRequired(false)}>继续对局</button></div>}
 
+          <div className="clock-controls" aria-label="练习棋钟">
+            <label>棋钟 <select className="setting-select" aria-label="棋钟赛制" value={timer.clock.control} onChange={e => { if (timer.clock.running && !confirm("切换赛制会重置棋钟，确定继续？")) return; timer.select(e.target.value); }}>{CLOCKS.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label>
+            {timer.clock.control !== "off" && <><button type="button" className="file-action" disabled={!!timer.clock.expired || over || !live || !!recoverable || resumeRequired || (humanColor === "ai" && aiPaused)} onClick={() => timer.clock.running ? timer.pause() : timer.start(turn)}>{timer.clock.running ? "暂停计时" : "开始计时"}</button><small>练习计时 · 刷新或新局重置；超时不自动判定胜负</small></>}
+          </div>
           <PlayerBar color={opp(bottom)} />
           <div className="flex items-stretch gap-2">
             {settings.analysisLevel >= 1 && (
