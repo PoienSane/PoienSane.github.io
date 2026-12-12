@@ -18,8 +18,20 @@ const assert = require('node:assert/strict');
   await page.$eval('.moment-controls button:nth-child(2)',e=>e.click()); const actual = await board(); assert.notEqual(initial,actual);
   await page.$eval('.moment-controls button:nth-child(3)',e=>e.click()); const alt = await board(); assert.notEqual(initial,alt); assert.notEqual(actual,alt);
   await page.$eval('.moment-controls button:nth-child(1)',e=>e.click()); assert.equal(await board(),initial);
-  assert(await page.$('.moment-arrow')); await page.$eval('.moment-controls button:nth-child(5)',e=>e.click()); assert.equal(await page.$('.moment-arrow'),null);
-  const oldPos=await page.$eval('.moment-board .mini-piece',e=>e.style.left+e.style.top); await page.$eval('.moment-controls button:nth-child(4)',e=>e.click()); assert.notEqual(await page.$eval('.moment-board .mini-piece',e=>e.style.left+e.style.top),oldPos);
+  await page.focus('.moment-board');
+  const mainView = await page.$eval('.eval-graph', e=>e.getAttribute('aria-valuenow'));
+  await page.keyboard.press('ArrowRight'); assert.equal(await board(), actual);
+  await page.keyboard.press('ArrowRight'); assert.equal(await board(), alt);
+  await page.keyboard.press('ArrowLeft'); assert.equal(await board(), actual);
+  await page.keyboard.press('ArrowLeft'); assert.equal(await board(), initial);
+  assert.equal(await page.$eval('.eval-graph',e=>e.getAttribute('aria-valuenow')),mainView, '小棋盘键盘不可更改主棋盘历史');
+  assert(await page.$('.moment-arrow')); await page.$eval('.moment-more summary',e=>e.click()); await click('候选箭头'); assert.equal(await page.$('.moment-arrow'),null);
+  const oldPos=await page.$eval('.moment-board .mini-piece',e=>e.style.left+e.style.top); await click('翻转棋盘'); assert.notEqual(await page.$eval('.moment-board .mini-piece',e=>e.style.left+e.style.top),oldPos);
+  for (const mode of ['浅色模式','深色模式']) {
+    await page.click(`button[aria-label="${mode}"]`);
+    const ratio=await page.$eval('.moment-filters button[aria-pressed="true"]', e=>{const x=getComputedStyle(e), rgb=s=>s.match(/[\d.]+/g).slice(0,3).map(Number), lum=a=>a.map(v=>v/255).map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);const a=lum(rgb(x.color)),b=lum(rgb(x.backgroundColor));return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)});
+    assert(ratio >= 4.5,`筛选按钮对比度不足 ${ratio}`);
+  }
   for (const width of [320,390,1400]) {await page.setViewport({width,height:900}); assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width);}
   await click('偏好设置');
   await page.select('[aria-label="引擎棋风"]','active');

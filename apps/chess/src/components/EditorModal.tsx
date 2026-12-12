@@ -5,6 +5,7 @@ import { Seg } from "./widgets";
 import { PIECE_ZH, sqToIdx } from "../lib/chessutil";
 import { draftFen, draftFromFen, moveEditorPiece, parseEditorFen, swapEditorColors, validateDraft, type EditorDraft } from "../lib/editor";
 import { EDITOR_PRESETS } from "../lib/editorPresets";
+import AiSideSettings from "./AiSideSettings";
 import StrengthSelect from "./StrengthSelect";
 import { ENGINE_STYLES } from "../lib/engineStyle";
 import { PACES, FIXED_TIMES } from "../lib/config";
@@ -19,9 +20,9 @@ export default function EditorModal({initialFen, settings, onApply, onApplySetti
   const [tool, setTool] = useState<Tool>('move');
   const [selected, setSelected] = useState<string | null>(null);
   const [flip, setFlip] = useState<Color>('w');
-  const [params, setParams] = useState(() => ({side: settings.side, level: settings.level, engineStyle: settings.engineStyle, aiWhiteLevel: settings.aiWhiteLevel, aiBlackLevel: settings.aiBlackLevel, humanLike: settings.humanLike, pace: settings.pace, fixedMs: settings.fixedMs}));
-  const update = (p: Partial<typeof params>) => setParams(old => ({...old, ...p}));
-  const [fontSize, setFontSize] = useState(() => { try { const n = Number(localStorage.getItem('chess-editor-font')); return [12, 14, 16, 18].includes(n) ? n : 14; } catch { return 14; } });
+  const [params, setParams] = useState<Settings>(() => ({...settings}));
+  const update = (p: Partial<Settings>) => setParams(old => ({...old, ...p}));
+  const [fontSize, setFontSize] = useState(() => { try { const n = Number(localStorage.getItem('chess-editor-font')); return [12, 14, 16, 18].includes(n) ? n : 12; } catch { return 12; } });
   const changeFont = (n: number) => { setFontSize(n); try { localStorage.setItem('chess-editor-font', String(n)); } catch { /* optional */ } };
   const [input, setInput] = useState('');
   const [message, setMessage] = useState('');
@@ -41,6 +42,11 @@ export default function EditorModal({initialFen, settings, onApply, onApplySetti
     };
     window.addEventListener('keydown', key); return () => window.removeEventListener('keydown', key);
   });
+  useEffect(() => {
+    const prior = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prior; };
+  }, []);
   const place = (sq: string) => {
     if (tool === 'move') {
       if (selected && selected !== sq) { edit(moveEditorPiece(draft, selected, sq)); setSelected(null); }
@@ -57,7 +63,7 @@ export default function EditorModal({initialFen, settings, onApply, onApplySetti
     if (!parsed) { setMessage('FEN 无效或局面不合法；请检查六个字段、王和易位权。'); return; }
     edit(parsed); setSelected(null); setMessage('已载入完整 FEN');
   };
-  return <div role="dialog" aria-modal="true" aria-label="局面编辑器" className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/70 p-3 backdrop-blur-sm sm:items-center">
+  return <div role="dialog" aria-modal="true" aria-label="局面编辑器" className="editor-overlay fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/70 p-3 backdrop-blur-sm">
     <div style={{ "--editor-font": `${fontSize}px` } as React.CSSProperties} className="editor-card w-full max-w-5xl rounded-2xl bg-zinc-900 p-4 shadow-2xl ring-1 ring-white/10 sm:p-6">
       <header className="editor-title"><div><small>POSITION STUDIO</small><h2 className="text-lg font-bold text-white">自由摆棋 <span>· 局面编辑器</span></h2><p>构造开局、残局或实验局面，保留完整 FEN 信息。</p></div><button onClick={onClose} aria-label="关闭编辑器" className="btn"><Icon name="close" /></button></header>
       <div className="editor-font-control"><label htmlFor="editor-font">编辑器字号</label><select id="editor-font" aria-label="编辑器字号" className="setting-select" value={fontSize} onChange={e => changeFont(Number(e.target.value))}>{[12,14,16,18].map(n => <option key={n} value={n}>{n} px</option>)}</select></div>
@@ -74,9 +80,11 @@ export default function EditorModal({initialFen, settings, onApply, onApplySetti
           <section className="editor-options"><div><h3>轮到谁走</h3><Seg<Color> value={draft.turn} onChange={turn => edit({...draft,turn})} options={[{v:'w',label:'白方'},{v:'b',label:'黑方'}]} small /></div><div><h3>对局方式</h3><Seg<Settings['side']> value={params.side} onChange={side => update({side})} options={[{v:'w',label:'执白'},{v:'b',label:'执黑'},{v:'r',label:'随机'},{v:'both',label:'双人'},{v:'ai',label:'AI 对战'}]} small /></div></section>
           <section className="editor-engine"><h3>引擎与思考方式</h3>
             {params.side === 'ai' ? <div className="ai-strengths">{(['w','b'] as const).map(color => <label key={color}>{color === 'w' ? '白方' : '黑方'}棋力<StrengthSelect label={`编辑器${color === 'w' ? '白方' : '黑方'} AI 棋力`} value={color === 'w' ? params.aiWhiteLevel : params.aiBlackLevel} onChange={n => update(color === 'w' ? {aiWhiteLevel:n} : {aiBlackLevel:n})} /></label>)}</div> : params.side !== 'both' && <label>对手棋力<StrengthSelect label="编辑器对手棋力" value={params.level} onChange={n => update({level:n})} /></label>}
+            {params.side === "ai" ? <AiSideSettings s={params} set={update} editor /> : <>
             <label>棋风<select className="setting-select" aria-label="编辑器引擎棋风" value={params.engineStyle} onChange={e => update({engineStyle:e.target.value as Settings['engineStyle']})}>{ENGINE_STYLES.map(x => <option key={x.value} value={x.value}>{x.label}</option>)}</select></label>
             <label>思考方式<select className="setting-select" aria-label="编辑器思考方式" value={params.humanLike ? 'human' : 'fixed'} onChange={e => update({humanLike:e.target.value === 'human'})}><option value="human">拟人节奏</option><option value="fixed">固定时间</option></select></label>
             {params.humanLike ? <label>棋手节奏<select className="setting-select" aria-label="编辑器棋手节奏" value={params.pace} onChange={e => update({pace:Number(e.target.value)})}>{PACES.map((p,i) => <option value={i} key={i}>{p}</option>)}</select></label> : <label>每步时间<select className="setting-select" aria-label="编辑器每步时间" value={params.fixedMs} onChange={e => update({fixedMs:Number(e.target.value)})}>{FIXED_TIMES.map(t => <option key={t.ms} value={t.ms}>{t.label}</option>)}</select></label>}
+            </>}
             <p className="editor-hint">参数可应用到当前对局，不改变棋盘或棋谱；正在思考时会按新参数重新搜索。棋力仅为引擎参数。</p>
             <button className="btn" onClick={() => onApplySettings(params)}>将参数应用到当前对局</button>
           </section>

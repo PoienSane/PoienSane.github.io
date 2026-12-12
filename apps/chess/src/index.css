@@ -490,3 +490,32 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .moment-controls button:disabled { opacity:.4; cursor:not-allowed; }
 .chess-app[data-theme="light"] .moment-tabs [aria-pressed="true"] { background:#18795e; color:white; }
 .settings-intro-mark .geo-icon { width:26px; height:26px; }
+/* The modal is one scroll surface. Auto margins center short content without clipping tall content. */
+.editor-overlay { overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
+.editor-overlay .editor-card { margin:auto; flex-shrink:0; }
+.ai-side-settings { display:grid; gap:8px; }
+.ai-side-card { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; border:1px solid #8798a333; border-radius:9px; padding:6px 8px 8px; }
+.ai-side-card legend { font-size:11px; padding:0 4px; opacity:.8; }
+.ai-side-card label { display:grid; gap:4px; min-width:0; font-size:11px; }
+.ai-side-card .setting-select { min-width:0; font-size:12px; padding:6px; }
+.ai-side-settings > p { font-size:11px; opacity:.7; line-height:1.45; }
+@media (max-width:380px) { .ai-side-card { grid-template-columns:1fr 1fr; } }
+/* Compact review controls with explicit contrast in both themes. */
+.coach-card { padding:10px; }
+.moment-filters, .moment-controls { gap:4px; margin-top:6px; }
+.chess-app .coach-card .file-action, .moment-navigator button { min-height:27px; padding:4px 8px; font-size:11px; line-height:1.2; border:1px solid #40544e; border-radius:7px; background:#253632; color:#d6e5de; }
+.chess-app .coach-card .file-action[aria-pressed="true"] { background:#286b58; border-color:#70bba1; color:#fff; }
+.chess-app[data-theme="light"] .coach-card .file-action, .chess-app[data-theme="light"] .moment-navigator button { color:#29453b; background:#f7fbf8; border-color:#bdcec5; }
+.chess-app[data-theme="light"] .coach-card .file-action[aria-pressed="true"] { color:#fff; background:#226c53; border-color:#226c53; }
+.moment-navigator { display:flex; align-items:center; gap:6px; margin-top:7px; font-size:12px; color:inherit; }
+.moment-navigator button { display:grid; place-items:center; padding:4px; width:27px; }
+.moment-navigator button:disabled { opacity:.4; }
+.moment-navigator .geo-icon { width:14px; height:14px; }
+.moment-navigator small { opacity:.65; }
+.moment-more { margin-top:5px; font-size:11px; opacity:.9; }
+.moment-more summary { cursor:pointer; }
+.moment-content { gap:8px; margin-top:7px; }
+.moment-info { font-size:11px; gap:2px; }
+.moment-info .file-action { margin-top:2px; }
+.moment-board:focus-visible { outline:2px solid #57aa90; outline-offset:2px; }
+.editor-font-control { font-size:12px; }

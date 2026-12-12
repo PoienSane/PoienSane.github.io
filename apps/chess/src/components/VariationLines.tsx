@@ -69,7 +69,11 @@ export default function VariationLines({ fen, lines, focused, onFocusLine, orien
     }
   };
   const setIndex = useCallback((index: number) => setPreview(p => p ? { ...p, index: Math.max(-1, Math.min(index, p.steps.length - 1)) } : p), []);
-  return <div className="variation-section">
+  return <div className="variation-section" onKeyDown={e => {
+    if (preview && (e.key === 'ArrowLeft' || e.key === 'ArrowRight') && (e.target as HTMLElement).closest('.variation-move')) {
+      e.preventDefault(); e.stopPropagation(); setIndex(preview.index + (e.key === 'ArrowLeft' ? -1 : 1));
+    }
+  }}>
     <div className="variation-title"><span>候选变例 · 停留或点选着法</span><button type="button" onClick={() => setExpanded(!expanded)}>{expanded ? "收起" : "展开"}</button></div>
     <div className="variation-list">{lines.map(ln => <VariationRow key={ln.multipv} fen={fen} line={ln} focused={focused === ln.multipv} expanded={expanded} onFocusLine={onFocusLine} onLeave={leave} cancelHover={cancelHover} show={show} />)}</div>
     {preview && <VariationPreview data={preview} theme={theme} previewMs={previewMs} animate={animate} orientation={orientation} onIndex={setIndex} onClose={close} onEnter={clearTimer} onLeave={leave} />}
