@@ -11,7 +11,7 @@ export interface Q {
   options: { key: string; html: string }[];
   answer: string; ans_text: string; choice_key: string | null; blanks_n: number; blank_answers: string[];
   analysis: string; subs: number;
-  difficulty: number; difficulty_source: string; difficulty_score: number; difficulty_reasons?: string[];
+  difficulty: number; difficulty_source: string; difficulty_score: number | null; difficulty_reasons?: string[];
   tags: { unit_tags: string[]; topic_tags: string[]; method_tags: string[]; scene_tags: string[] };
   tag_confidence: string; answer_status: string; quality_flags: string[]; quality_notes?: string[];
   has_img: boolean; images: { name: string; w: number; h: number }[];

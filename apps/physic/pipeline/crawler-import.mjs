@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import katex from 'katex';
+import { validateBmp24 } from './bmp-validation.mjs';
 import { UNITS, TOPICS, METHODS, SCENES, HARD } from './taxonomy.mjs';
 
 const reviewedChoices = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-reviewed-choices.json', import.meta.url)), 'utf8'));
@@ -51,6 +52,9 @@ export function makeImageResolver(outputDir, imageDest) {
     if (!fs.existsSync(file)) { cache.set(local, null); return null; }
     const bytes = fs.readFileSync(file), ext = imageFormat(bytes);
     if (!ext) { cache.set(local, null); return null; }
+    // BMP may carry a plausible signature but have truncated scanlines.
+    // Preserve valid images; reject anything we cannot fully verify.
+    if (ext === 'bmp') { try { validateBmp24(bytes); } catch { cache.set(local, null); return null; } }
     const target = sha('sha256', bytes) + '.' + ext;
     if (imageDest) { fs.mkdirSync(imageDest, { recursive: true }); const fp = path.join(imageDest,target); if (!fs.existsSync(fp)) fs.writeFileSync(fp,bytes); }
     cache.set(local,target); return target;

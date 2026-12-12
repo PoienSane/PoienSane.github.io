@@ -28,6 +28,8 @@ jobs:
         run: |
           npm run typecheck
           node tests/crawler-import.mjs
+          node tests/crawler-manual-review.mjs
+          node tests/crawler-enrichment.mjs
           node tests/crawler-roundtrip.mjs
           node tests/crawler-preview.mjs
           node tests/crawler-image-validation.mjs

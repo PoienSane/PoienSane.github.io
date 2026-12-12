@@ -1,0 +1,110 @@
+{
+  "revision": "08959afb6cb19f90eb61f1108d0b6c2979f61415",
+  "source": "physics-exam-question-crawler/physics-crawler/output/all_questions.jsonl",
+  "records": 30005,
+  "distinct_ids": 30005,
+  "old_bank_ids": 7282,
+  "old_bank_missing": 0,
+  "counts": {
+    "records": 30005,
+    "old_ids_retained": 7282,
+    "choices_without_separate_options": 8901,
+    "composite_fill_requires_type_review": 1203,
+    "formula_fallback_records": 65,
+    "bad_manifest_entries": 16,
+    "html_image_without_manifest": 20,
+    "missing_source": 14323
+  },
+  "types": {
+    "填空题": 7014,
+    "选择题": 9656,
+    "实验探究题": 3315,
+    "填空大题": 1203,
+    "综合实验题": 869,
+    "计算题": 1708,
+    "综合应用题": 1159,
+    "作图题": 1619,
+    "简答题": 3462
+  },
+  "topics": {
+    "电路基础": 5643,
+    "力与运动": 2296,
+    "内能与热机": 2049,
+    "欧姆定律": 444,
+    "功和机械能": 1312,
+    "电与磁": 620,
+    "综合": 678,
+    "电功率": 1862,
+    "简单机械": 1233,
+    "机械运动": 2091,
+    "光现象": 1884,
+    "声现象": 1520,
+    "浮力": 650,
+    "压强": 1691,
+    "质量与密度": 2158,
+    "物态变化": 1813,
+    "生活用电": 246,
+    "透镜及其应用": 1214,
+    "信息能源与材料": 601
+  },
+  "tracked_image_files": 43423,
+  "html_image_references": 45491,
+  "markdown_files_under_output": [],
+  "examples": {
+    "missing_manifest_files": [],
+    "html_image_without_manifest": [
+      {
+        "id": "89f530c6a98f8dd9b66e514b5b347792",
+        "src": "http://img.manfen5.com/res/czwl/web/STSource/2013102409150117624040/SYS201310240915011762404023_DA/2.png"
+      },
+      {
+        "id": "d23738bc0827a78586d0a851bf33a5ea",
+        "src": "http://gw3.alicdn.com/bao/6006/TB2nui_mpXXXXXuXXXXXXXXXXXX_!!2829219149.jpg_150x150"
+      },
+      {
+        "id": "a961cb0d235ab21836d09e96312d84ae",
+        "src": "http://daan.1010pic.com//pic7/pages/31A2/0688/0027/0a6a234dbe1937f20ff28519cf1857a7/C/Image23.gif"
+      },
+      {
+        "id": "b83c373334605eb5a7762ce31871464b",
+        "src": "https://thumb.zyjl.cn/pic7/pages/31SX/0001/0947/6300965593a6da1abd360ebf7fc89977/A/image568.gif"
+      },
+      {
+        "id": "3d428ee88c0da3103884fb5a64deb8b3",
+        "src": "https://thumb.zyjl.cn/pic7/pages/3131/0080/0031/628567613fbf7d2552169246faf0d7b0/C/image002.gif"
+      }
+    ],
+    "changed_old_records": []
+  },
+  "limitations": "清点仅核对清单、路径和结构；暂存的37349张图通过格式检查和解码，不代表人工确认图文匹配。题目分类、标签与难度均为自动建议，逐题复核台账全部为pending。20个组卷种子通过不代表内容准确。",
+  "staging": {
+    "questions": 30005,
+    "fields_roundtrip_checked": 93034,
+    "roundtrip_problems": 0,
+    "content_addressed_images": 37349,
+    "image_decode_checked": 37349,
+    "image_decode_failures": 0,
+    "flag_counts": {
+      "needs_review_unit": 3908,
+      "needs_review_power_notation": 1484,
+      "needs_review_physics": 223,
+      "needs_review_choice_answer": 3319,
+      "needs_review_type": 1203,
+      "needs_review_choice_structure": 2016,
+      "needs_review_blank_count": 3353,
+      "needs_review_formula_fallback": 65,
+      "needs_review_answer_leak_separated": 471,
+      "needs_review_missing_value": 33,
+      "needs_review_image": 98,
+      "needs_review_source": 14323,
+      "needs_review_formula_unbalanced": 15,
+      "needs_review_answer_leak": 31
+    },
+    "paper_seeds_passed": 20,
+    "pending_review_ledger": 30005,
+    "bmp_evidence": {
+      "valid": "85f66fd6f897b3f2bfeecda7315d3d723e6643eeedf3cc85a006636f0adc05e8.bmp：24位无压缩BMP，像素数据完整；Chromium成功解码。",
+      "truncated": "44d8f89216edb01396e8beeeac6a7f55ba1ef0afecc9de32d487489dfd8c2426.bmp：文件头声明47574字节，实际44640字节；像素截断，未作补造，保留占位并待核。"
+    }
+  }
+}

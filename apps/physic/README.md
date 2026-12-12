@@ -18,7 +18,15 @@ Next.js (App Router) + PostgreSQL (Drizzle) + 本地图片。数据全部来自�
 - **数据后台**：各标签题数（<15 题标 ⚠）、难度/来源/年份分布、流水线漏斗。
 - 主题：浅色/深色/护眼，字号调节。
 
-## 数据流程（一条命令重建）
+## 当前静态题库构建
+
+在仓库根目录包含 `physics-exam-question-crawler/physics-crawler/output` 时，于 `apps/physic` 执行 `npm ci && npm run build:site`。构建固定使用 main 爬虫的 30,005 题快照，按源 URL 摘要、清单和图片内容摘要映射图片；源文件或题目快照缺失、改变时直接报错，不自动退回旧题库。站点使用生成的 `public/data/questions.json`，旧 `data/questions.json` 和旧爬虫素材保留，不是新版站点的来源。
+
+标签、题型、空数和难度多数为规则估计，不代表逐题人工确认；手工审核按完整源记录摘要绑定。涉及缺图、物理疑点等题目保留标记并从自动组卷排除，不能匹配的图片显示占位，不能凭相似度或文件顺序猜配。当前源快照仍有 98 题涉及缺图，详见 `data/reports/exam-main-image-review-2026-12.jsonl`。生成流程会验证源与结果的文字、公式及图片顺序、图像完整性与内容摘要，并测试组卷。
+
+以下为历史服务端/旧源流程，**不是当前静态站点的生产构建**。
+
+## 历史数据流程
 ```bash
 node crawler/crawl.mjs 5500 5      # 抓取：目标页数、每秒请求数；断点续抓，原始 HTML 缓存于 data/cache
 node pipeline/build.mjs            # 解析→规范化→规则打标→难度→图片下载校验→去重→导出 data/questions.json + data/reports/*
@@ -34,8 +42,8 @@ node scripts/report.mjs            # 生成 docs/QA_REPORT.md、docs/BLUEPRINT_R
 
 ## 重要限制（详见 docs）
 - 来源页无试卷名/学校/分值，**不能做名校原卷复刻或按深圳中学/深圳实验学校真实蓝图仿真**；
-- 难度为规则打分分位切档，非来源正确率；
+- 难度主要是基于题型、任务和结构的规则估计，并非逐题核实或来源正确率；
 - 公式是源站图片，保留原图（未 OCR、未转 LaTeX）；
-- 数据文件（data/）体积较大，部署到 GitHub Pages 需拆分/改静态化（本项目当前为 Next + Postgres 服务端形态）。
+- 题库较大，GitHub Pages 构建会生成完整静态数据和图片；旧服务器导入说明仅适用于历史流程。
 
 学习建议只依据本浏览器每题最近一次记录：标记掌握的题不再触发待巩固推荐，但仍保留在历史统计中；专题标签重复不会重复计题。样本少时仅供参考，不代表真实掌握程度。

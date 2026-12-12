@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import { convertQuestion } from '../pipeline/crawler-import.mjs';
+import { enrichQuestion, estimateDifficulty } from '../pipeline/crawler-enrichment.mjs';
+const build = (stem,answer='') => convertQuestion({id:'a',type:'填空题',stem,answer,analysis:'',options:[],images:[]},()=>null);
+const q=enrichQuestion(build('摩擦过的气球吸引小纸片，气球带有____。'));
+assert(q.tags.topic_tags.includes('摩擦起电'));
+const a=enrichQuestion(build('题目____','答案提到杠杆、液体压强计和音调。'));
+assert(!a.tags.topic_tags.includes('杠杆力臂与平衡')); assert(!a.tags.topic_tags.includes('液体压强计')); assert(!a.tags.topic_tags.includes('声音音调与频率'));
+assert(enrichQuestion(build('水蒸气发生折射____')).tags.topic_tags.includes('光的折射与视深'));
+const basic = estimateDifficulty(build('电流是电荷的____形成的。'));
+const longer = estimateDifficulty(build('电流是电荷的____形成的。','解析'.repeat(1000)));
+assert.equal(basic.difficulty,longer.difficulty);
+const complex = estimateDifficulty(build('设计实验，分析表格数据，并求电阻的最大取值范围____。'));
+assert(complex.difficulty > basic.difficulty); assert(complex.difficulty_reasons.includes('实验设计或改进'));
+console.log('crawler enrichment tests passed');
