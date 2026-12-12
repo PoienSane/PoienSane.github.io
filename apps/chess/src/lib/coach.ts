@@ -65,7 +65,7 @@ export function moveLesson(fenBefore: string, uci: string, review: PlyReview | n
     if (review) {
       if (review.bestUci === uci) text += '这步与走前局面的引擎首选一致。';
       else if (review.bestSan) text += `走前引擎首选 ${review.bestSan}；回到走前局面比较双方后续。`;
-    } else text += '棋评深度不足时暂不判断好坏。';
+    } else text += '尚未完成同深度配对复盘，暂不判断好坏。';
     const replies = !c.isGameOver() ? c.moves({ verbose: true }) : [];
     const mate = replies.find(reply => reply.san.endsWith('#'));
     // 合法直接吃子只表明存在应对，不能断言该子无保护或对方能净得子力。

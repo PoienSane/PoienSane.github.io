@@ -27,8 +27,7 @@ import {
   validateFenStrict,
 } from "./lib/chessutil";
 import { ANALYSIS_LEVELS, DEFAULT_SETTINGS, LEVELS, PACE_MUL, levelProfile } from "./lib/config";
-import { hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, type PlyReview } from "./lib/analysis";
-import { PlyReviewCache } from "./lib/reviewTools";
+import { hasSearchDepth, wdlForWhite, evalWords, scoreStr, terminalRec, winPct, CLS_META, classifyRootPair, type PlyReview } from "./lib/analysis";
 import { useStableEvaluation } from "./lib/useStableEvaluation";
 import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget, type ThinkPlan } from "./lib/humanlike";
 import { openingName } from "./lib/openings";
@@ -113,7 +112,6 @@ export default function App() {
   const [engineErr, setEngineErr] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const [running, setRunning] = useState(false);
-  const [quickIncomplete, setQuickIncomplete] = useState<string | null>(null);
   const [reviewing, setReviewing] = useState<null | { done: number; total: number; depth: number; target: number; nps: number }>(null);
   const [tick, setTick] = useState(0);
   const [kick, setKick] = useState(0);
@@ -124,7 +122,7 @@ export default function App() {
   const reviewToken = useRef(0);
   const reviewHandle = useRef<SearchHandle | null>(null);
   const reviewActive = useRef(false);
-  const reviewCache = useRef(new PlyReviewCache());
+  const reviewResults = useRef(new Map<string, PlyReview>());
   const cancelReview = useCallback(() => {
     reviewActive.current = false;
     reviewToken.current++;
@@ -409,18 +407,6 @@ export default function App() {
     let handle: SearchHandle | undefined;
     setRunning(true);
     (async () => {
-      // 引擎落子很快时，前一局面可能还没分析到可点评的深度。
-      // 先给它一个有上限的快速搜索，再立即转回当前局面，不无限等待。
-      const previous = viewIdx > 0 && settings.analysisLevel >= 2 ? fens[viewIdx - 1] : null;
-      if (previous && !terminalRec(previous)) {
-        const prev = evalsRef.current.get(fenKey(previous));
-        if (!prev || prev.depth < 8) {
-          handle = analyzer.search({ fen: previous, multipv: 1, depth: 10, movetime: 1800, options: { Hash: settings.hashMb } }, i => { if (!stale) ingest(previous, i); });
-          await handle.promise;
-          if (!stale && (evalsRef.current.get(fenKey(previous))?.depth ?? 0) < 8) setQuickIncomplete(fen);
-        }
-      }
-      if (stale) return;
       const term = terminalRec(fen);
       if (term) {
         evalsRef.current.set(fenKey(fen), term);
@@ -443,48 +429,47 @@ export default function App() {
 
   }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, settings.hashMb, mpv, !!reviewing, ingest]);
 
-  // —— 全盘复盘 ——
+  // Ratings use two completed searches at the same root, depth, single-PV and history.
+  const reviewKey = (root: string, path: string[], depth: number, hash: number) => JSON.stringify([root, path, depth, hash]);
   const runReview = async () => {
-    if (!engineReady || reviewActive.current) return;
+    if (!engineReady || reviewActive.current || !plies.length) return;
     reviewActive.current = true;
     setEngineErr(null);
     const token = ++reviewToken.current;
-    const fs = [...fens];
-    const depth = sRef.current.reviewDepth;
-    const hashMb = sRef.current.hashMb;
+    const moves = [...plies], fs = [...fens], root = startFen;
+    const depth = sRef.current.reviewDepth, hashMb = sRef.current.hashMb;
     const { analyzer } = getEngines();
-    setReviewing({ done: 0, total: fs.length, depth: 0, target: depth, nps: 0 });
+    setReviewing({ done: 0, total: moves.length, depth: 0, target: depth, nps: 0 });
     try {
-      for (let i = 0; i < fs.length; i++) {
+      for (let i = 0; i < moves.length; i++) {
         if (reviewToken.current !== token) return;
-        const fen = fs[i];
-        const key = fenKey(fen);
-        const term = terminalRec(fen);
-        if (term) evalsRef.current.set(key, term);
-        else {
-          const rec = evalsRef.current.get(key);
-          const legal = new Chess(fen).moves().length;
-          const needed = Math.min(2, legal);
-          if (legal > 0 && !hasSearchDepth(rec, needed, depth)) {
+        const prefix = moves.slice(0, i).map(p => p.uci);
+        const key = reviewKey(root, [...prefix, moves[i].uci], depth, hashMb);
+        if (!reviewResults.current.has(key)) {
+          const search = async (restricted: boolean) => {
             let lastUpdate = 0;
-            const h = analyzer.search({ fen, multipv: 2, depth, options: { Hash: hashMb } }, (inf) => {
+            const h = analyzer.search({ fen: root, moves: prefix, multipv: 1, depth,
+              ...(restricted ? { searchmoves: [moves[i].uci] } : {}),
+              options: { Hash: hashMb, UCI_LimitStrength: false, "Skill Level": 20 } }, inf => {
               if (reviewToken.current !== token) return;
-              ingest(fen, inf);
+              if (!restricted) ingest(fs[i], inf);
               if (inf.multipv === 1 && performance.now() - lastUpdate >= 250) {
                 lastUpdate = performance.now();
                 setReviewing(prev => prev && reviewToken.current === token ? { ...prev, depth: inf.depth, nps: inf.nps } : prev);
               }
             });
             reviewHandle.current = h;
-            const result = await h.promise;
-            if (reviewToken.current !== token) return;
-            if (!result.best) throw new Error(`第 ${i + 1} 个局面未返回着法，复盘已停止`);
-            const complete = evalsRef.current.get(key);
-            if (!hasSearchDepth(complete, needed, depth)) throw new Error(`第 ${i + 1} 个局面未达到 ${depth} 层，结果未计入完成`);
-          }
+            return h.promise;
+          };
+          const best = await search(false);
+          if (reviewToken.current !== token) return;
+          const actual = await search(true);
+          if (reviewToken.current !== token) return;
+          const result = actual.best === moves[i].uci ? classifyRootPair(best.infos.find(x => x.multipv === 1), actual.infos.find(x => x.multipv === 1), best.best, moves[i].uci, fs[i], depth) : null;
+          if (result) reviewResults.current.set(key, result);
+          // Unstable/mate/incomplete searches deliberately stay ungraded.
         }
-        if (reviewToken.current !== token) return;
-        setReviewing({ done: i + 1, total: fs.length, depth: 0, target: depth, nps: 0 });
+        setReviewing({ done: i + 1, total: moves.length, depth: 0, target: depth, nps: 0 });
         scheduleTick();
       }
     } catch (err) {
@@ -494,12 +479,11 @@ export default function App() {
     }
   };
 
-  // —— 点评数据 ——
-  const reviews: (PlyReview | null)[] = useMemo(
-    () => reviewCache.current.compute(plies, fens, recOf),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [plies, fens, tick]
-  );
+  // Repetition history and search settings are part of the cache key, unlike FEN-only display analysis.
+  const reviews: (PlyReview | null)[] = useMemo(() => {
+    const path: string[] = [];
+    return plies.map(p => { path.push(p.uci); return reviewResults.current.get(reviewKey(startFen, path, settings.reviewDepth, settings.hashMb)) ?? null; });
+  }, [startFen, plies, settings.reviewDepth, settings.hashMb, tick]);
   const points = useMemo(
     () =>
       fens.map((f) => {
@@ -925,13 +909,18 @@ export default function App() {
             <button className="btn" onClick={undo} disabled={!undoCount}><Icon name="undo" />悔棋</button>
             <button className="btn" onClick={redoMove} disabled={!redo.length}><Icon name="redo" />重做</button>
             <button className="btn" onClick={flip}><Icon name="flip" />翻转</button>
-            <button className="btn" onClick={showHint} disabled={!canPlay}><Icon name="hint" />提示</button>
-            <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both" || humanColor === "ai"}><Icon name="draw" />求和</button>
-            <button className="btn" onClick={resign} disabled={over || humanColor === "ai"}><Icon name="flag" />认输</button>
+            {humanColor === "ai" ? <>
+              <button className="btn" onClick={() => { aiStep.current = false; setAiPaused(p => !p); }} disabled={over}>{aiPaused ? "继续对战" : "暂停对战"}</button>
+              <button className="btn" disabled={over || !engineReady || !aiPaused} onClick={() => { aiStep.current = true; setAiPaused(false); }}>走一步</button>
+            </> : <>
+              <button className="btn" onClick={showHint} disabled={!canPlay}><Icon name="hint" />提示</button>
+              <button className="btn" onClick={offerDraw} disabled={over || humanColor === "both"}><Icon name="draw" />求和</button>
+              <button className="btn" onClick={resign} disabled={over}><Icon name="flag" />认输</button>
+            </>}
             <button className="btn" onClick={() => setEditor(true)}><Icon name="edit" />编辑</button>
           </div>
 
-          {humanColor === "ai" && <div className="ai-match-controls"><span>AI 对战 · 白 {LEVELS[settings.aiWhiteLevel].elo} / 黑 {LEVELS[settings.aiBlackLevel].elo}</span><button className="btn" onClick={() => { aiStep.current = false; setAiPaused(p => !p); }} disabled={over}>{aiPaused ? "继续对战" : "暂停对战"}</button>{aiPaused && <button className="btn" disabled={over || !engineReady} onClick={() => { aiStep.current = true; setAiPaused(false); }}>走一步</button>}<small>悔棋或重做后自动暂停；棋力调整在下一步生效。</small></div>}
+
 
           <div className="file-actions">
             <button
@@ -1031,7 +1020,7 @@ export default function App() {
               onPrevious={() => goto(viewIdx - 1)}
               onLatest={() => goto(plies.length)}
               isLatest={live}
-              quickIncomplete={quickIncomplete === viewFen}
+              onReview={runReview}
               orientation={bottom}
               theme={theme}
               previewMs={settings.previewMs}

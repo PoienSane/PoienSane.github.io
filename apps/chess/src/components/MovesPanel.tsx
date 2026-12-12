@@ -119,14 +119,14 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
           </button>
         ) : (
           <button onClick={onReview} disabled={plies.length === 0} className="btn flex-1 disabled:opacity-40">
-            <Icon name="review" /> 全盘复盘分析
+            <Icon name="review" /> 同深度全盘复盘
           </button>
         )}
       </div>
       {reviewing && <div className="review-progress" role="status">
-        <div className="review-progress-label"><span>局面 {Math.min(reviewing.done + 1, reviewing.total)} / {reviewing.total}</span><span>深度 {reviewing.depth} / {reviewing.target}{reviewing.nps ? ` · ${(reviewing.nps / 1000).toFixed(0)}k 节点/秒` : ""}</span></div>
+        <div className="review-progress-label"><span>着法 {Math.min(reviewing.done + 1, reviewing.total)} / {reviewing.total}</span><span>深度 {reviewing.depth} / {reviewing.target}{reviewing.nps ? ` · ${(reviewing.nps / 1000).toFixed(0)}k 节点/秒` : ""}</span></div>
         <div className="h-1.5 overflow-hidden rounded bg-white/10"><div className="h-full bg-indigo-400 transition-all" style={{ width: `${((reviewing.done + Math.min(1, reviewing.depth / reviewing.target)) / Math.max(1, reviewing.total)) * 100}%` }} /></div>
-        <div className="review-progress-hint">深层搜索耗时不固定，可以随时停止；已完成的结果会保留。</div>
+        <div className="review-progress-hint">每步比较同一局面同深度的首选与实战着法；可随时停止，已完成的结果会保留。</div>
       </div>}
 
       {covered > 0 && <div className="review-navigation" aria-label="问题着法导航">
@@ -144,7 +144,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
             <span><strong>{m.number} {m.move}</strong><small>{m.side} · 引擎候选 {m.alternative}</small></span><span className="coach-arrow" aria-hidden="true">›</span>
             <span className="coach-cue">{m.warning ? `${m.warning}。` : ""}候选着法：{m.cue}；比较走后对方的应对。</span>
           </button>)}</div>
-          <p>按估计损失排序；点开查看走前局面，原因需结合变例判断。</p>
+          <p>按同深度配对估计损失排序；将杀或搜索不稳定时不评级，原因需结合变例判断。</p>
         </> : <p>已点评着法暂无达到提示门槛的偏差。{covered < plies.length ? "继续复盘可覆盖更多局面。" : "结果仅供参考。"}</p>}
       </section>}
 

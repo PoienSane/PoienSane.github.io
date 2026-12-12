@@ -26,12 +26,12 @@ const pawnFacts = positionInsights('4k3/8/8/3P4/8/8/8/4K3 w - - 0 1');
 assert.equal(pawnFacts.find(x => x.label === '通路兵')!.value, '白 1 · 黑 0');
 assert.equal(pawnFacts.find(x => x.label === '孤兵')!.value, '白 1 · 黑 0');
 import { fenKey, fenToPieces, piecesToFenBoard, replay, START_FEN, tryMove, validateFenStrict } from '../src/lib/chessutil';
-import { classifyPly, comparableSnapshots, hasSearchDepth, wdlForWhite, wdlPercent, scoreStr, terminalRec, winPct } from '../src/lib/analysis';
+import { classifyRootPair, hasSearchDepth, wdlForWhite, wdlPercent, scoreStr, terminalRec, winPct } from '../src/lib/analysis';
 import { parseInfo } from '../src/engine/uci';
 import { variationSteps } from '../src/lib/variation';
 import { reviewMoments, positionLesson, moveLesson } from '../src/lib/coach';
 import { displayAction } from '../src/lib/viewPolicy';
-import { PlyReviewCache, nextIssue } from '../src/lib/reviewTools';
+import { nextIssue } from '../src/lib/reviewTools';
 import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget } from '../src/lib/humanlike';
 import { LEVELS, levelProfile } from '../src/lib/config';
 import type { EvalRec } from '../src/lib/types';
@@ -54,10 +54,6 @@ assert.equal(parseInfo('info depth 12 score cp 3 wdl 1 1 1 pv e2e4')?.wdl, undef
 
 assert.equal(scoreStr({cp: -123}), '-1.23'); assert(winPct(100) > winPct(0));
 const rec = (depth: number, cp: number): EvalRec => ({fen: START_FEN, depth, seldepth: 0,nodes: 0,nps: 0,time: 0,hist: [],lines:[{multipv: 1, cp, pv:['e2e4'], depth}]});
-assert.equal(classifyPly(rec(3, 0), rec(15, 0), 'w', 'e2e4', START_FEN), null);
-assert.equal(classifyPly(rec(22, 0), rec(8, 0), 'w', 'e2e4', START_FEN), null);
-const shallowLine = rec(12, 0); shallowLine.lines[0].depth = 7;
-assert.equal(classifyPly(shallowLine, rec(12, 0), 'w', 'e2e4', START_FEN), null);
 const partial = rec(22, 0); partial.lines.push({multipv: 2, cp: 0, pv:['d2d4'], depth: 8});
 assert(!hasSearchDepth(partial, 2, 16)); partial.lines[1].depth = 16; assert(hasSearchDepth(partial, 2, 16));
 partial.lines[1].multipv = 3; assert(!hasSearchDepth(partial, 2, 16));
@@ -75,51 +71,22 @@ assert.equal(displayAction({fen:'a', rec:snap}, {fen:'a', rec:update}, true), 'l
 assert.equal(displayAction({fen:'a', rec:snap}, {fen:'b', rec:update}, true), 'now');
 assert.equal(displayAction({fen:'a', rec:snap}, {fen:'a', rec:update}, false), 'now');
 assert.equal(displayAction({fen:'a', rec:undefined}, {fen:'a', rec:update}, true), 'now');
-const deep = rec(22, 30); deep.hist.push({ d: 9, cp: 10, best: 'e2e4' });
-const paired = classifyPly(deep, rec(8, 0), 'w', 'e2e4', START_FEN);
-assert.equal(paired?.depthBefore, 9); assert.equal(paired?.depthAfter, 8);
-assert.equal(paired?.cls, 'best');
-const noPair = rec(22, 0); noPair.hist.push({d: 4, cp: 0, best:'e2e4'});
-assert.equal(classifyPly(noPair, rec(8, 0), 'w', 'e2e4', START_FEN), null);
-assert(classifyPly(rec(12, 0), terminalRec('8/8/8/8/8/8/R6k/K7 w - - 100 60')!, 'w', 'e2e4', START_FEN));
-assert.equal(classifyPly(rec(12, 0), rec(12, 0), 'w', 'e2e4', START_FEN)?.cls, 'best');
-const cache = new PlyReviewCache();
-let beforeSnap = rec(12, 20), afterSnap = rec(12, 10);
-const getSnap = (fen: string) => fen === START_FEN ? beforeSnap : afterSnap;
-const cached1 = cache.compute([e4], [START_FEN, e4.fenAfter], getSnap)[0];
-assert(cached1); assert.equal(cache.compute([e4], [START_FEN, e4.fenAfter], getSnap)[0], cached1);
-afterSnap = rec(12, -300);
-const cached2 = cache.compute([e4], [START_FEN, e4.fenAfter], getSnap)[0];
-assert(cached2); assert.notEqual(cached2, cached1); assert.notEqual(cached2.wpAfter, cached1.wpAfter);
-cache.compute([], [START_FEN], getSnap);
-assert.notEqual(cache.compute([e4], [START_FEN, e4.fenAfter], getSnap)[0], cached2);
-const issue = {...cached2, cls:'mistake' as const};
+const line = (move: string, cp: number, depth = 12) => ({depth, seldepth: depth, multipv: 1, cp, nodes: 1, nps: 1, time: 1, pv: [move]});
+const best = line('e2e4', 50), played = line('d2d4', -200);
+assert.equal(classifyRootPair(best, best, 'e2e4', 'e2e4', START_FEN, 12)?.cls, 'best');
+const rated = classifyRootPair(best, played, 'e2e4', 'd2d4', START_FEN, 12);
+assert(rated && rated.loss > 0);
+assert.equal(classifyRootPair(best, {...played, depth: 11}, 'e2e4', 'd2d4', START_FEN, 12), null);
+assert.equal(classifyRootPair(best, {...played, mate: 3}, 'e2e4', 'd2d4', START_FEN, 12), null);
+assert.equal(classifyRootPair(best, {...played, cp: 500}, 'e2e4', 'd2d4', START_FEN, 12), null);
+assert.equal(classifyRootPair(best, played, 'e2e4', 'e7e5', START_FEN, 12), null);
+const issue = {...rated, cls:'mistake' as const};
 const reviewList = [null, issue, {...issue, cls:'good' as const}, {...issue, cls:'blunder' as const}];
 assert.equal(nextIssue(reviewList, 0, 1), 2);
 assert.equal(nextIssue(reviewList, 2, 1), 4);
 assert.equal(nextIssue(reviewList, 4, 1), null);
 assert.equal(nextIssue(reviewList, 4, -1), 2);
 assert.equal(nextIssue(reviewList, 2, -1), null);
-// 对比优化前的穷举目标：优先最高共同深度，再选最接近的层数。
-let seed = 3129;
-const rand = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 2**32;
-for (let n = 0; n < 200; n++) {
-  const x = rec(8 + Math.floor(rand() * 35), 0), y = rec(8 + Math.floor(rand() * 35), 0);
-  for (let i = 0; i < 15; i++) { x.hist.push({d:8+Math.floor(rand()*35),cp:0,best:'e2e4'}); y.hist.push({d:8+Math.floor(rand()*35),cp:0,best:'e2e4'}); }
-  const depths = (r: EvalRec) => [r.lines[0].depth, ...r.hist.map(h => h.d)];
-  const brute = depths(x).flatMap(a => depths(y).filter(b => Math.abs(a-b)<=4).map(b => [a,b] as const)).sort((a,b) => Math.min(...b)-Math.min(...a) || Math.abs(a[0]-a[1])-Math.abs(b[0]-b[1]))[0];
-  const selected = comparableSnapshots(x,y);
-  if (!brute) assert.equal(selected, null);
-  else { assert(selected); assert.equal(Math.min(selected[0].depth,selected[1].depth), Math.min(...brute)); assert.equal(Math.abs(selected[0].depth-selected[1].depth), Math.abs(brute[0]-brute[1])); }
-}
-const greatRec = rec(12, 0); greatRec.lines.push({multipv:2, cp:-1000, pv:['d2d4'], depth:11});
-assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
-greatRec.lines[1].depth = 12;
-assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'great');
-greatRec.lines[1].pv = ['e7e5'];
-assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
-greatRec.lines[1].pv = [];
-assert.equal(classifyPly(greatRec, rec(12,0), 'w', 'e2e4', START_FEN)?.cls, 'best');
 assert.equal(smoothSearchBudget(2000, 800, 1000), 1400);
 assert.equal(smoothSearchBudget(2000, 800, 1800), 2000);
 assert.equal(smoothSearchBudget(2000, 2600, 1800), 2600);
@@ -140,7 +107,7 @@ assert.deepEqual(positionLesson(START_FEN)?.captures, []);
 assert(positionLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1')?.promotions.some(m => m.startsWith('a8=Q')));
 
 assert.match(moveLesson(beforeG4, 'g2g4', null)?.warning ?? '', /Qh4#/);
-assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /深度不足/);
+assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /同深度配对复盘/);
 assert.match(moveLesson(START_FEN, 'e2e4', null)?.tips.join(' ') ?? '', /兵无法后退/);
 assert.match(moveLesson('r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1', 'e1g1', null)?.tips.join(' ') ?? '', /易位/);
 assert.match(moveLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1', 'a7a8q', null)?.tips.join(' ') ?? '', /升变/);

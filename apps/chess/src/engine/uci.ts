@@ -55,6 +55,7 @@ export interface SearchReq {
   fen: string;
   moves?: string[];
   multipv?: number;
+  searchmoves?: string[]; // restrict root moves, used for paired review
   depth?: number;
   movetime?: number;
   infinite?: boolean;
@@ -167,6 +168,10 @@ export class UciEngine {
       if (req.movetime) go += ` movetime ${Math.round(req.movetime)}`;
       if (req.depth) go += ` depth ${req.depth}`;
       if (!req.movetime && !req.depth) go += " infinite";
+      if (req.searchmoves?.length) {
+        if (req.searchmoves.some(move => !/^[a-h][1-8][a-h][1-8][qrbn]?$/.test(move))) throw new Error("无效的搜索着法");
+        go += ` searchmoves ${req.searchmoves.join(" ")}`;
+      }
       return await new Promise<SearchResult>((resolve, reject) => {
         const cleanup = () => { this.listeners.delete(fn); this.failures.delete(fail); if (stopTimer !== undefined) clearTimeout(stopTimer); finished = true; };
         const fail = (err: Error) => { cleanup(); reject(err); };

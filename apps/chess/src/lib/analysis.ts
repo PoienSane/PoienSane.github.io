@@ -88,70 +88,31 @@ export interface PlyReview {
   depthAfter: number;
 }
 
-/** 查找最高的共同可比深度（相差最多四层），避免对全部历史深度做笛卡尔积。 */
-export function comparableSnapshots(before: EvalRec, after: EvalRec): [Line, Line] | null {
-  const snapshots = (rec: EvalRec): Line[] => {
-    const byDepth = new Map<number, Line>();
-    const all = [rec.lines[0], ...rec.hist.map(h => ({ multipv: 1, depth: h.d, cp: h.cp, mate: h.mate, pv: [h.best] }))];
-    for (const l of all) if (l && l.depth >= 8 && Number.isFinite(l.cp) && l.pv[0] && !byDepth.has(l.depth)) byDepth.set(l.depth, l);
-    return [...byDepth.values()].sort((a,b) => a.depth - b.depth);
-  };
-  const a = snapshots(before), b = snapshots(after);
-  let j = 0, best: [Line, Line] | null = null;
-  for (const x of a) {
-    while (j < b.length && b[j].depth < x.depth) j++;
-    for (const y of [b[j - 1], b[j]]) {
-      if (!y || Math.abs(x.depth - y.depth) > 4) continue;
-      if (!best || Math.min(x.depth, y.depth) > Math.min(best[0].depth, best[1].depth) ||
-          (Math.min(x.depth, y.depth) === Math.min(best[0].depth, best[1].depth) && Math.abs(x.depth - y.depth) < Math.abs(best[0].depth - best[1].depth))) best = [x, y];
-    }
-  }
-  return best;
-}
-
-export function classifyPly(
-  before: EvalRec | undefined,
-  after: EvalRec | undefined,
-  mover: Color,
-  uci: string,
-  fenBefore: string
+/** Two completed single-PV searches from the same root, one unrestricted and one restricted to the played move.
+ * Scores are in the root side-to-move perspective. Mate values are deliberately left ungraded. */
+export function classifyRootPair(
+  best: import("../engine/uci").InfoLine | undefined,
+  played: import("../engine/uci").InfoLine | undefined,
+  bestMove: string | null, playedMove: string, fenBefore: string, targetDepth: number,
 ): PlyReview | null {
-  // 搜索过浅时不贴棋评标签。
-  if (!before || !after || !before.lines[0] || !after.lines[0] || before.depth < 8 || after.depth < 8) return null;
-  // 多线搜索持续加深时，回退到两边都曾达到的相近深度快照，避免点评一直消失。
-  let b = before.lines[0];
-  let a = after.lines[0];
-  if (!before.terminal && !after.terminal && Math.abs(b.depth - a.depth) > 4) {
-    const pair = comparableSnapshots(before, after);
-    if (!pair) return null;
-    [b, a] = pair;
-  }
-  if (b.depth < 8 || a.depth < 8 || !b.pv[0] || !Number.isFinite(b.cp) || !Number.isFinite(a.cp)) return null;
-  const sign = mover === "w" ? 1 : -1;
-  const best = b.pv[0];
-  const wpBefore = winPct(sign * b.cp);
-  const wpAfter = winPct(sign * a.cp);
+  if (!best || !played || !bestMove || best.multipv !== 1 || played.multipv !== 1 ||
+      !Number.isInteger(targetDepth) || targetDepth < 10 || best.depth !== targetDepth || played.depth !== targetDepth ||
+      best.mate !== undefined || played.mate !== undefined || best.cp === undefined || played.cp === undefined ||
+      !Number.isFinite(best.cp) || !Number.isFinite(played.cp) || best.pv[0] !== bestMove || played.pv[0] !== playedMove) return null;
+  try {
+    const c = new Chess(fenBefore);
+    const legal = new Set(c.moves({ verbose: true }).map(m => m.from + m.to + (m.promotion ?? "")));
+    if (!legal.has(bestMove) || !legal.has(playedMove)) return null;
+  } catch { return null; }
+  // Large inversions expose search instability; never silently clamp a contradiction to "good".
+  if (played.cp > best.cp + 30) return null;
+  const wpBefore = winPct(best.cp), wpAfter = winPct(played.cp);
   let loss = Math.max(0, wpBefore - wpAfter);
-  if (uci === best) loss = 0;
-  else if (wpBefore >= 92 && wpAfter >= 85) loss *= 0.3; // 已经大优，不苛责
-  else if (wpBefore <= 8 && wpAfter <= 15) loss *= 0.5; // 已经大劣
-  let cls: Cls;
-  if (uci === best) {
-    const second = before.lines.find(line => line.multipv === 2);
-    let legalSecond = false;
-    if (second?.pv[0] && second.pv[0] !== best) {
-      try {
-        const u = second.pv[0];
-        legalSecond = !!new Chess(fenBefore).move({from:u.slice(0,2), to:u.slice(2,4), promotion:u[4]});
-      } catch { /* 不合法的次选不能用于判定强着 */ }
-    }
-    cls = second && legalSecond && b === before.lines[0] && second.depth >= 8 && second.depth === b.depth && Number.isFinite(second.cp) && wpBefore - winPct(sign * second.cp) >= 15 && wpBefore < 96 ? "great" : "best";
-  } else if (loss < 2) cls = "good";
-  else if (loss < 5) cls = "ok";
-  else if (loss < 10) cls = "inacc";
-  else if (loss < 20) cls = "mistake";
-  else cls = "blunder";
-  return { cls, loss, bestUci: best, bestSan: pvToSan(fenBefore, [best], 1).replace(/^\d+[.…]+\s*/, ""), wpBefore, wpAfter, depthBefore: b.depth, depthAfter: a.depth };
+  if (playedMove === bestMove) loss = 0;
+  else if (wpBefore >= 92 && wpAfter >= 85) loss *= 0.3;
+  else if (wpBefore <= 8 && wpAfter <= 15) loss *= 0.5;
+  const cls: Cls = playedMove === bestMove ? "best" : loss < 2 ? "good" : loss < 5 ? "ok" : loss < 10 ? "inacc" : loss < 20 ? "mistake" : "blunder";
+  return { cls, loss, bestUci: bestMove, bestSan: pvToSan(fenBefore, [bestMove], 1).replace(/^\d+[.…]+\s*/, ""), wpBefore, wpAfter, depthBefore: best.depth, depthAfter: played.depth };
 }
 
 export const moveAccuracy = (loss: number) => Math.max(0, Math.min(100, 103.1668 * Math.exp(-0.04354 * loss) - 3.1669));
