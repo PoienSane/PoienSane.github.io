@@ -4,6 +4,7 @@ import path from 'node:path';
 import readline from 'node:readline';
 import * as cheerio from 'cheerio';
 import { makeImageResolver, separateLeakedTail } from '../pipeline/crawler-import.mjs';
+import { reviewedFormula } from '../pipeline/crawler-formula-review.mjs';
 const [srcArg, stageArg, reportArg] = process.argv.slice(2);
 if (!srcArg || !stageArg) throw Error('用法: node scripts/validate-crawler-roundtrip.mjs <crawler/output> <stage> [report.json]');
 const input = path.resolve(srcArg), stage = path.resolve(stageArg);
@@ -54,7 +55,7 @@ let count=0, fields=0;
 const lines=readline.createInterface({input:fs.createReadStream(path.join(input,'all_questions.jsonl')), crlfDelay:Infinity});
 for await (const line of lines) {
   if (!line.trim()) continue;
-  const original=JSON.parse(line), staged=byId.get(`crawler_${original.id}`); count++;
+  const raw=JSON.parse(line), original=reviewedFormula(raw).question, staged=byId.get(`crawler_${raw.id}`); count++;
   if (!staged) { problems.push({id:original.id,field:'record',reason:'missing'}); continue; }
   const oldOptions = original.options || [];
   const split = oldOptions.length < 2 && staged.options.length >= 2;

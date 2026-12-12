@@ -22,6 +22,10 @@ try {
   const changedTypeSource = convertQuestion({ ...correctedRaw, stem: correctedRaw.stem + '内容已变' }, () => null);
   assert.equal(changedTypeSource.type, '单选'); assert(changedTypeSource.quality_flags.includes('needs_review_type'));
   assert(!changedTypeSource.quality_notes.some(note => note.includes('已核对并将来源题型')));
+  const decimal = convertQuestion({id:'decimal-test', type:'填空题', stem:'<p>数值 4<b>.</b>2 和 3<strong>．</strong>1，<b>重点</b>，<strong>10</strong>。</p>', answer:'', analysis:'', options:[], images:[]}, () => null);
+  assert.match(decimal.stem, /4\.2 和 3．1/);
+  assert.match(decimal.stem, /<b>重点<\/b>/);
+  assert.match(decimal.stem, /<strong>10<\/strong>/);
   const mathFlags = new Set(); auditMath('<p>$x$ $$E=mc^2$$ \\(a+b\\) \\[y\\]</p>',mathFlags); assert.equal(mathFlags.size,0);
   auditMath('<p>$\\notACommand$</p>',mathFlags); assert(mathFlags.has('needs_review_formula_invalid'));
   auditMath('<p>$incomplete</p>',mathFlags); assert(mathFlags.has('needs_review_formula_unbalanced'));

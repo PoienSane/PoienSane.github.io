@@ -12,7 +12,7 @@ const REVIEW_LABELS: Record<string, string> = {
   needs_review_choice_structure: "选项结构待核", needs_review_blank_count: "空数待核",
   needs_review_unit: "知识单元待核", needs_review_source: "来源信息不完整",
   needs_review_power_notation: "幂次格式待核", needs_review_formula_fallback: "公式转换待核",
-  needs_review_formula_unbalanced: "公式定界符待核", needs_review_missing_value: "题目数值可能缺失",
+  needs_review_formula_unbalanced: "公式定界符待核", needs_review_formula_review_stale: "公式修订需重新核对", needs_review_missing_value: "题目数值可能缺失",
   needs_review_answer_leak_separated: "已分离疑似答案，待核对",
 };
 function ReviewIcon() {

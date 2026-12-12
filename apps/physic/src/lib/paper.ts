@@ -24,7 +24,7 @@ interface Row {
 }
 
 let pool: Row[] | null = null;
-const contentDefects = new Set(["needs_review_image", "needs_review_physics", "needs_review_choice_structure", "needs_review_choice_answer", "needs_review_choice_transcription_stale", "needs_review_blank_count", "needs_review_missing_value", "needs_review_power_notation", "needs_review_formula_fallback", "needs_review_formula_invalid", "needs_review_formula_unbalanced", "needs_review_unsupported_markup", "needs_review_answer_leak", "needs_review_answer_leak_separated", "needs_review_type"]);
+const contentDefects = new Set(["needs_review_image", "needs_review_physics", "needs_review_choice_structure", "needs_review_choice_answer", "needs_review_choice_transcription_stale", "needs_review_blank_count", "needs_review_missing_value", "needs_review_power_notation", "needs_review_formula_fallback", "needs_review_formula_invalid", "needs_review_formula_review_stale", "needs_review_formula_unbalanced", "needs_review_unsupported_markup", "needs_review_answer_leak", "needs_review_answer_leak_separated", "needs_review_type"]);
 
 async function getPool(): Promise<Row[]> {
   if (!pool) {

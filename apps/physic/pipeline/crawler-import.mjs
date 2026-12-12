@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import katex from 'katex';
 import { validateBmp24 } from './bmp-validation.mjs';
+import { reviewedFormula } from './crawler-formula-review.mjs';
 import { normalizeHtml, recordMathEdits, mathIssues } from './math-normalize.mjs';
 import { UNITS, TOPICS, METHODS, SCENES, HARD } from './taxonomy.mjs';
 
@@ -84,6 +85,10 @@ export function sanitizeHtml(html, manifest, resolve, flags) {
       node.attribs = { src: `/api/img/${name}`, alt: '题图', loading: 'lazy', ...size }; return;
     }
     if (tag === 'u' && !$(node).find('img').length && !$(node).text().trim()) { $(node).replaceWith('____'); return; }
+    // Some source pages wrap a lone decimal point in <b>, producing a visibly
+    // bold dot in thousands of numbers. Preserve the character, not that styling;
+    // do not remove meaningful emphasis around words, numbers or expressions.
+    if ((tag === 'b' || tag === 'strong') && $(node).children().length === 0 && /^[.．]$/.test($(node).text())) { $(node).replaceWith($(node).text()); return; }
     // Preserve table spans only; discard event handlers, styles and remote content.
     const attrs = {};
     if (tag === 'td' || tag === 'th') for (const attr of ['colspan','rowspan']) { const n = Number($(node).attr(attr)); if (Number.isInteger(n) && n > 1 && n <= 30) attrs[attr] = String(n); }
@@ -241,9 +246,12 @@ export function normalizeMathFields({ stem, answer, analysis, options }) {
 export function convertQuestion(q, resolve) {
   const originalType = q.type;
   const review = reviewedQuestionType(q);
+  const formulaReview = reviewedFormula(q);
+  q = formulaReview.question;
   if (review.corrected) q = { ...q, type: review.type };
   const flags = new Set(), manifest = Array.isArray(q.images) ? q.images : [];
   if (review.stale) flags.add('needs_review_type');
+  if (formulaReview.stale) flags.add('needs_review_formula_review_stale');
   const safe = h => sanitizeHtml(h, manifest, resolve, flags);
   const separated = separateLeakedTail(q.stem);
   if (separated.tail !== null) flags.add('needs_review_answer_leak_separated');
@@ -271,6 +279,7 @@ export function convertQuestion(q, resolve) {
     if (reviewed.stale) flags.add('needs_review_choice_transcription_stale');
   }
   if (knownIssues[q.id]) { flags.add('needs_review_physics'); choiceKey = null; }
+  if (formulaReview.stale) choiceKey = null;
   if (q.type === '选择题' && !choiceKey) flags.add('needs_review_choice_answer');
   // 公式排版归一化：只改排版，不改题意；改完的公式再交给 auditMath 校验。
   ({ stem, answer, analysis, options } = normalizeMathFields({ stem, answer, analysis, options }));
@@ -325,5 +334,5 @@ export function convertQuestion(q, resolve) {
   const year = /^\d{4}$/.test(q.year || '') ? +q.year : null;
   const rawSource = q.source || null, examType = rawSource && (/中考|学业水平/.test(rawSource) ? '中考' : /期末/.test(rawSource) ? '期末' : /期中/.test(rawSource) ? '期中' : /模拟/.test(rawSource) ? '模拟' : /月考/.test(rawSource) ? '月考' : null);
   const imageNames = [...new Set([...stem.matchAll(/\/api\/img\/([^"']+)/g), ...options.flatMap(o => [...o.html.matchAll(/\/api\/img\/([^"']+)/g)]), ...answer.matchAll(/\/api\/img\/([^"']+)/g), ...analysis.matchAll(/\/api\/img\/([^"']+)/g)].map(m => m[1]))];
-  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:answerText, choice_key:choiceKey, blanks_n:blanks, blank_answers:[], analysis, subs, difficulty, difficulty_source:'rule_heuristic', difficulty_score:+score.toFixed(2), difficulty_reasons:reason, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
+  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:answerText, choice_key:choiceKey, blanks_n:blanks, blank_answers:[], analysis, subs, difficulty, difficulty_source:'rule_heuristic', difficulty_score:+score.toFixed(2), difficulty_reasons:reason, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
 }
