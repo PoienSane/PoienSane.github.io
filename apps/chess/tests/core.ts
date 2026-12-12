@@ -129,7 +129,7 @@ assert.deepEqual(positionLesson(START_FEN)?.captures, []);
 assert(positionLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1')?.promotions.some(m => m.startsWith('a8=Q')));
 
 assert.match(moveLesson(beforeG4, 'g2g4', null)?.warning ?? '', /Qh4#/);
-assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /同深度配对复盘/);
+assert.match(moveLesson(START_FEN, 'e2e4', null)?.text ?? '', /暂未完成评价/);
 assert.match(moveLesson(START_FEN, 'e2e4', null)?.tips.join(' ') ?? '', /兵无法后退/);
 assert.match(moveLesson('r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1', 'e1g1', null)?.tips.join(' ') ?? '', /易位/);
 assert.match(moveLesson('4k3/P7/8/8/8/8/8/4K3 w - - 0 1', 'a7a8q', null)?.tips.join(' ') ?? '', /升变/);

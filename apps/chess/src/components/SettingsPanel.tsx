@@ -22,7 +22,7 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
 
 export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props) {
   return (
-    <div className="settings-layout space-y-5 p-4">
+    <div className="settings-layout space-y-3 p-3">
       <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true"><Icon name="settings" /></span></div>
       <Section title="对局">
         <div>
@@ -110,8 +110,8 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
           <Seg<number> value={s.depthCap} onChange={(v) => set({ depthCap: v })} options={DEPTH_CAPS.map((d) => ({ v: d, label: d >= 99 ? "∞" : String(d) }))} small />
         </div>
         <div>
-          <div className="mb-1 text-xs text-zinc-400">全盘复盘深度</div>
-          <select className="setting-select" aria-label="全盘复盘深度" value={s.reviewDepth} onChange={e => set({ reviewDepth: Number(e.target.value) })}>{[10, 12, 14, 16, 18, 20, 22, 24, 28, 32].map(d => <option key={d} value={d}>{d} 层</option>)}</select>
+          <div className="mb-1 text-xs text-zinc-400">着法评价深度</div>
+          <select className="setting-select" aria-label="着法评价深度" value={s.reviewDepth} onChange={e => set({ reviewDepth: Number(e.target.value) })}>{[10, 12, 14, 16, 18, 20, 22, 24, 28, 32].map(d => <option key={d} value={d}>{d} 层</option>)}</select>
         </div>
       </Section>
 

@@ -16,14 +16,11 @@ interface Props {
   onSelect: (i: number) => void;
   onInspect: (i: number) => void;
   onAnalyze: () => void;
-  onReview: () => void;
-  onCancelReview: () => void;
-  reviewing: null | { done: number; total: number; depth: number; target: number; nps: number };
   opening?: string | null;
   showMarks: boolean;
 }
 
-export default function MovesPanel({ startFen, plies, view, reviews, points, onSelect, onInspect, onAnalyze, onReview, onCancelReview, reviewing, opening, showMarks }: Props) {
+export default function MovesPanel({ startFen, plies, view, reviews, points, onSelect, onInspect, onAnalyze, opening, showMarks }: Props) {
   const startTurn = startFen.split(" ")[1] === "b" ? "b" : "w";
   const startNum = parseInt(startFen.split(" ")[5] || "1") || 1;
   // 构造行
@@ -68,7 +65,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
     return (
       <button
         onClick={() => onSelect(c.idx + 1)}
-        className={`flex items-center justify-between gap-1 rounded px-2 py-1 text-left font-mono text-sm transition ${
+        className={`flex items-center justify-between gap-1 rounded px-2 py-0.5 text-left font-mono text-sm transition ${
           active ? "bg-emerald-500/30 text-white ring-1 ring-emerald-400/60" : "text-zinc-200 hover:bg-white/10"
         }`}
         title={c.ply.note ? `${c.ply.by === "engine" ? "引擎" : "你"}用时 ${((c.ply.ms ?? 0) / 1000).toFixed(1)}s — ${c.ply.note}` : meta?.zh}
@@ -103,7 +100,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
   );
 
   return (
-    <div className="space-y-3 p-4">
+    <div className="space-y-2.5 p-3">
       {opening && <div className="rounded-lg bg-indigo-500/15 px-3 py-1.5 text-sm text-indigo-200 ring-1 ring-indigo-400/30">{opening}</div>}
       <div>
         <div className="graph-heading mb-1 flex items-center justify-between">
@@ -113,22 +110,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
         <EvalGraph points={points} current={view} onSelect={onSelect} />
       </div>
 
-      <div className="flex gap-2">
-        {reviewing ? (
-          <button onClick={onCancelReview} className="btn flex-1">
-            停止复盘 ({reviewing.done}/{reviewing.total})
-          </button>
-        ) : (
-          <button onClick={onReview} disabled={plies.length === 0} className="btn flex-1 disabled:opacity-40">
-            <Icon name="review" /> 同深度全盘复盘
-          </button>
-        )}
-      </div>
-      {reviewing && <div className="review-progress" role="status">
-        <div className="review-progress-label"><span>着法 {Math.min(reviewing.done + 1, reviewing.total)} / {reviewing.total}</span><span>深度 {reviewing.depth} / {reviewing.target}{reviewing.nps ? ` · ${(reviewing.nps / 1000).toFixed(0)}k 节点/秒` : ""}</span></div>
-        <div className="h-1.5 overflow-hidden rounded bg-white/10"><div className="h-full bg-indigo-400 transition-all" style={{ width: `${((reviewing.done + Math.min(1, reviewing.depth / reviewing.target)) / Math.max(1, reviewing.total)) * 100}%` }} /></div>
-        <div className="review-progress-hint">每步比较同一局面同深度的首选与实战着法；可随时停止，已完成的结果会保留。</div>
-      </div>}
+      <p className="text-[11px] text-zinc-500">选择着法后自动评价；未完成或不稳定的结果不会评级。</p>
 
       {covered > 0 && <div className="review-navigation" aria-label="问题着法导航">
         <button type="button" className="btn" disabled={previousIssue === null} onClick={() => previousIssue !== null && onSelect(previousIssue)}>上一个问题</button>
@@ -150,7 +132,7 @@ export default function MovesPanel({ startFen, plies, view, reviews, points, onS
         {plies.length === 0 ? (
           <div className="p-6 text-center text-sm text-zinc-500">还没有着法</div>
         ) : (
-          <div className="grid grid-cols-[2.2rem_1fr_1fr] items-center gap-y-0.5 text-sm">
+          <div className="grid grid-cols-[2.2rem_1fr_1fr] items-center gap-y-0 text-sm">
             {rows.map((r, i) => (
               <div key={i} className="contents">
                 <div className="px-1 text-right text-xs text-zinc-500">{r.num}.</div>
