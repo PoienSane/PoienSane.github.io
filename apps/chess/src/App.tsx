@@ -353,7 +353,7 @@ export default function App() {
       setThinking(null);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick]);
+  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb]);
 
   useEffect(() => {
     if (!thinking) return;
@@ -608,15 +608,28 @@ export default function App() {
       return;
     }
     setHumanColor(opp(humanColor));
+    set({ side: opp(humanColor) });
     setSelected(null);
     setKick((k) => k + 1);
   };
 
-  const applyEditor = (fen: string, side: Settings["side"]) => {
+  // Changing the controller never replaces the position or move history.
+  const applyCurrentSettings = (patch: Partial<Settings>) => {
+    if (patch.side !== undefined && patch.side !== sRef.current.side) {
+      const next = patch.side === "r" ? (Math.random() < 0.5 ? "w" : "b") : patch.side;
+      setHumanColor(next);
+      aiStep.current = false;
+      setAiPaused(next === "ai");
+      setSelected(null);
+      setPromo(null);
+    }
+    set(patch);
+  };
+  const applyEditor = (fen: string, patch: Partial<Settings>) => {
     if (plies.length && !confirm("应用新局面会清除当前棋谱，确定继续？")) return;
     setEditor(false);
-    set({ side });
-    newGame(fen, side);
+    set(patch);
+    newGame(fen, patch.side ?? settings.side);
   };
 
   // 键盘
@@ -1052,7 +1065,7 @@ export default function App() {
               showMarks={true}
             />
           )}
-          {tab === "settings" && <SettingsPanel s={settings} set={set} onNewGame={() => { if (!plies.length || confirm("开始新局会清除当前棋谱，确定继续？")) newGame(); }} onSwapSides={swapSides} />}
+          {tab === "settings" && <SettingsPanel s={settings} set={applyCurrentSettings} onNewGame={() => { if (!plies.length || confirm("开始新局会清除当前棋谱，确定继续？")) newGame(); }} onSwapSides={swapSides} />}
         </section>
       </main>
 
@@ -1069,8 +1082,9 @@ export default function App() {
       {editor && (
         <EditorModal
           initialFen={viewFen}
-          initialSide={settings.side}
+          settings={settings}
           onApply={applyEditor}
+          onApplySettings={patch => { applyCurrentSettings(patch); showToast("参数已应用到当前对局，棋谱保持不变"); }}
           onClose={() => setEditor(false)}
         />
       )}

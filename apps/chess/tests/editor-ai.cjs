@@ -32,7 +32,37 @@ const url = process.env.CHESS_URL || 'http://127.0.0.1:4190/chess/';
     await click('走一步');
     await page.waitForFunction(n => document.querySelectorAll('.inspector button.font-mono').length === n + 1 && document.body.innerText.includes('AI 对战已暂停'), {timeout:15000}, count);
     await new Promise(r=>setTimeout(r,800)); assert.equal(await page.$$eval('.inspector button.font-mono',a=>a.length),count+1);
-    console.log('pause undo redo passed'); await click('编辑'); await page.waitForSelector('[role=dialog][aria-label=局面编辑器]');
+    // Change parameters during an active engine search; stale results must not be played.
+    await click('偏好设置');
+    await page.select('[aria-label="白方 AI 棋力"]', '0');
+    await page.select('[aria-label="黑方 AI 棋力"]', '0');
+    await click('12 秒');
+    await click('继续对战');
+    await page.waitForFunction(() => window.uciCommands.includes('go movetime 12000'), {timeout:15000});
+    const searchCount = await page.evaluate(() => window.uciCommands.filter(c => c === 'go movetime 12000').length);
+    await page.select('[aria-label="白方 AI 棋力"]', '1');
+    await page.select('[aria-label="黑方 AI 棋力"]', '1');
+    await page.waitForFunction(n => window.uciCommands.filter(c => c === 'go movetime 12000').length > n && window.uciCommands.includes('setoption name Skill Level value 3'), {timeout:15000}, searchCount);
+    await click('暂停对战'); await click('棋谱复盘');
+    assert.equal(await page.$$eval('.inspector button.font-mono', a=>a.length), count+1, '修改时不能提交过期着法');
+    console.log('pause undo redo and live parameters passed'); await click('编辑'); await page.waitForSelector('[role=dialog][aria-label=局面编辑器]');
+    assert((await page.$$eval('[aria-label="预设局面"] option', x => x.length)) >= 21);
+    await page.select('[aria-label="编辑器字号"]', '18');
+    assert.equal(await page.$eval('.editor-card', e => getComputedStyle(e).getPropertyValue('--editor-font').trim()), '18px');
+    for (const width of [320, 390, 1400]) {
+      await page.setViewport({width, height:900});
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width, `编辑器 ${width}px 不应横向溢出`);
+      assert.equal(await page.$eval('[aria-label="局面编辑器"]', e => e.scrollWidth <= e.clientWidth), true, `编辑器 ${width}px 内容不应横向溢出`);
+    }
+    await page.setViewport({width:1400,height:1000});
+    await page.select('[aria-label="编辑器白方 AI 棋力"]', '3');
+    await page.select('[aria-label="编辑器黑方 AI 棋力"]', '7');
+    await page.select('[aria-label="编辑器思考方式"]', 'fixed');
+    await page.select('[aria-label="编辑器每步时间"]', '1000');
+    await click('将参数应用到当前对局');
+    await page.waitForFunction(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')).aiWhiteLevel === 3);
+    assert.equal(await page.$$eval('.inspector button.font-mono', a => a.length),count+1, '应用参数不能清除棋谱');
+    assert.equal(await page.evaluate(() => localStorage.getItem('chess-editor-font')), '18');
     const fen='r3k2r/8/8/3pP3/8/8/8/R3K2R w KQkq d6 17 42';
     await page.type('[aria-label="输入 FEN"]',fen); await click('载入');
     assert.equal(await page.$eval('[aria-label="当前 FEN"]',e=>e.value),fen);

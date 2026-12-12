@@ -9,6 +9,9 @@ assert.match(validateDraft(moveEditorPiece(editorDraft, 'h1', 'h2')) ?? '', /易
 assert.match(validateDraft({ ...editorDraft, ep: 'a6' }) ?? '', /吃过路兵/);
 assert.equal(parseEditorFen('8/8/8/8/8/8/8/8 w - - 0 1'), null);
 assert.equal(parseEditorFen('r3k2r/8/8/3pP3/8/8/8/R3K2R w KQkq d6 17 0'), null);
+import { EDITOR_PRESETS } from '../src/lib/editorPresets';
+assert(EDITOR_PRESETS.length >= 20);
+for (const [name, fen] of EDITOR_PRESETS) assert.equal(validateDraft(draftFromFen(fen)), null, name);
 import { positionInsights } from '../src/lib/positionInsights';
 const facts = positionInsights(new Chess().fen());
 assert.equal(facts.length, 18);

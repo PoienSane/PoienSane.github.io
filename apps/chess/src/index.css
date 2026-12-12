@@ -467,3 +467,14 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .chess-app[data-theme="light"] .editor-title p,.chess-app[data-theme="light"] .editor-hint { color:#5b6d7e; }
 .chess-app[data-theme="light"] .editor-validation.valid { color:#17654f; } .chess-app[data-theme="light"] .editor-validation.invalid { color:#9c372d; }
 @media (max-width: 767px) { .editor-layout { grid-template-columns:1fr; } .editor-board-column { width:100%; max-width:460px; margin:auto; } .editor-piece { width:40px; height:40px; } }
+
+/* Editor typography is independently adjustable, without scaling the board. */
+.editor-font-control { display:flex; align-items:center; gap:10px; margin:0 0 14px; font-size:var(--editor-font); }
+.editor-font-control .setting-select { width:auto; min-width:96px; }
+.editor-card :is(.editor-controls, .editor-board-column, .editor-title p, .editor-font-control) { font-size:var(--editor-font); }
+.editor-card :is(.editor-controls h3, .editor-details summary, .editor-hint, .editor-validation, .editor-actions .btn, .editor-controls .btn, .editor-controls .setting-select, .editor-advanced, .editor-pieces > span) { font-size:var(--editor-font); line-height:1.5; }
+.editor-card .editor-fen-output { font-size:var(--editor-font); }
+.editor-engine { display:grid; gap:10px; }
+.editor-engine label { display:grid; gap:5px; min-width:0; }
+.editor-engine .btn { justify-self:start; }
+.editor-card .ai-strengths { min-width:0; }
