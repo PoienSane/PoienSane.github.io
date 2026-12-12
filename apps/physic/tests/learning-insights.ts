@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {topicInsights} from '../src/lib/learningInsights';
+import type {Rec} from '../src/lib/store';
+const rec = (r:0|1,topics:string[]):Rec => ({r,topics,t:0,unit:null,lv:1,type:'单选',n:1});
+const data = {rec:{a:rec(0,['电','电']),b:rec(1,['电']),c:rec(0,['力']),d:rec(0,['力'])},mastered:['a','d']};
+let result = topicInsights(data);
+assert.equal(result.length, 1);
+assert.deepEqual({topic:result[0].topic,n:result[0].n,wrong:result[0].wrong,actionable:result[0].actionable}, {topic:'力',n:2,wrong:2,actionable:1});
+result = topicInsights({...data,mastered:[]});
+assert.equal(result.find(x=>x.topic==='电')?.n,2);
+assert.equal(result[0].topic,'力');
+assert.deepEqual(topicInsights({rec:{},mastered:[]}),[]);
+console.log('学习建议：按题去重、掌握状态与历史分离、样本统计通过');

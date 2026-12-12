@@ -5,6 +5,7 @@ import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
 import { toggleFav, toggleMastered, useStore } from "@/lib/store";
 import { apiGet } from "@/lib/api";
+import { topicInsights } from "@/lib/learningInsights";
 
 type KV = { k: string | number; n: number };
 interface Meta { total: number; withImg: number; withSourceTag: number; grade: KV[]; type: KV[]; level: KV[]; domain: KV[]; unit: KV[]; year: KV[]; examType: KV[]; topic: KV[]; method: KV[]; scene: KV[] }
@@ -95,6 +96,7 @@ export default function Page() {
   const requestRef = useRef(0);
   const sentinel = useRef<HTMLDivElement>(null);
 
+  const nextTopic = useMemo(() => topicInsights(st)[0], [st.rec, st.mastered]);
   const ids = useMemo(() => {
     if (flag === "fav") return st.fav;
     if (flag === "wrong") return Object.entries(st.rec).filter(([id, r]) => r.r === 0 && !st.mastered.includes(id)).map(([id]) => id);
@@ -191,6 +193,10 @@ export default function Page() {
           <Link href="/wrong" className="overview-link">查看学习报告 <span>↗</span></Link>
         </div>
       </div>
+      {nextTopic && <div className="noprint panel mb-4 flex flex-wrap items-center justify-between gap-2 px-4 py-3" aria-label="练习建议">
+        <span className="text-[0.8rem]" style={{color:"var(--mut)"}}>练习建议 · {nextTopic.topic}：{nextTopic.actionable} 道待巩固，最近记录错 {nextTopic.wrong}/{nextTopic.n}{nextTopic.n < 3 ? "（样本少）" : ""}。仅供参考。</span>
+        <span className="flex gap-2"><button className="btn sm" onClick={() => { setF({...EMPTY, topic:[nextTopic.topic]}); setQtext(""); setFlag(""); setHideDone(false); setMode("practice"); setSeed(String(Math.random()).slice(2,10)); }}>练习此专题</button><Link className="btn sm" href="/wrong">查看依据 ↗</Link></span>
+      </div>}
       <div className="workspace-grid grid items-start gap-4 lg:grid-cols-[274px_minmax(0,1fr)]">
       {/* ---------------- 筛选栏 ---------------- */}
       <aside

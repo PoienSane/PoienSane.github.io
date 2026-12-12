@@ -37,3 +37,5 @@ node scripts/report.mjs            # 生成 docs/QA_REPORT.md、docs/BLUEPRINT_R
 - 难度为规则打分分位切档，非来源正确率；
 - 公式是源站图片，保留原图（未 OCR、未转 LaTeX）；
 - 数据文件（data/）体积较大，部署到 GitHub Pages 需拆分/改静态化（本项目当前为 Next + Postgres 服务端形态）。
+
+学习建议只依据本浏览器每题最近一次记录：标记掌握的题不再触发待巩固推荐，但仍保留在历史统计中；专题标签重复不会重复计题。样本少时仅供参考，不代表真实掌握程度。

@@ -174,20 +174,21 @@ function distribute(total: number, weights: number[]): number[] {
 
 /* ---------------- 组卷 ---------------- */
 
-export async function buildPaper(p: { preset: string; grade: string; unit?: string; seed: number }): Promise<PaperResult> {
-  const bp = PRESETS[p.preset] ?? PRESETS.zhongkao;
+export async function buildPaper(p: { preset: string; grade: string; unit?: string; seed: number; allowExpansion?: boolean }): Promise<PaperResult> {
+  const preset = Object.hasOwn(PRESETS, p.preset) ? p.preset : "zhongkao";
+  const bp = PRESETS[preset];
   const rows = await getPool();
   const rnd = mulberry32(p.seed >>> 0);
 
   // 范围
   let scope: Row[];
   let scopeUnits: string[] = [];
-  if (p.preset === "zhongkao") {
+  if (preset === "zhongkao") {
     scope = rows;
   } else {
     const gu = unitsOfGrade(p.grade).map((u) => u.name);
-    scopeUnits = p.preset === "unit" && p.unit ? [p.unit] : p.preset === "mid" ? gu.slice(0, Math.ceil(gu.length / 2)) : gu;
-    scope = rows.filter((r) => r.unit_name && scopeUnits.includes(r.unit_name));
+    scopeUnits = preset === "unit" && p.unit ? [p.unit] : preset === "mid" ? gu.slice(0, Math.ceil(gu.length / 2)) : gu;
+    scope = rows.filter((r) => r.grade === p.grade && r.unit_name && scopeUnits.includes(r.unit_name));
   }
 
   const scopeSet = new Set(scope);
@@ -206,8 +207,7 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
 
   const blocked = (r: Row) => used.has(r.id) || chosen.some((c) => hamming(c.simhash, r.simhash) <= 3);
 
-  // 候选：优先在范围内取；某题型在范围内没有题时，退到同年级、再退到全库，
-  // 避免「单元卷缺作图题」这类整节缺失（会直接导致总分不足）。
+  // 候选：优先在范围内取；仅经用户允许时才退到同年级、再退到全库；默认保留缺口。
   const SUBJECTIVE = new Set(["实验探究", "计算", "综合分析"]);
   const isObj = (types: string[]) => !types.some((t) => SUBJECTIVE.has(t));
 
@@ -218,6 +218,9 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     // receiving a lower weight; report a shortage instead of leaking or guessing.
     const contentDefects = new Set(["needs_review_image", "needs_review_physics", "needs_review_choice_structure", "needs_review_choice_answer", "needs_review_choice_transcription_stale", "needs_review_blank_count", "needs_review_missing_value", "needs_review_power_notation", "needs_review_formula_fallback", "needs_review_formula_invalid", "needs_review_formula_unbalanced", "needs_review_unsupported_markup", "needs_review_answer_leak", "needs_review_answer_leak_separated", "needs_review_type"]);
     if (r.q.quality_flags.some(f => contentDefects.has(f))) return false;
+    // Legacy banks may contain missing-image placeholders without quality flags.
+    // Exclude them in all printed fields, including answer and analysis.
+    if ([r.q.stem, r.q.answer, r.q.analysis, ...r.q.options.map(o => o.html)].some(h => /class\s*=\s*["'][^"']*\bimg-ph\b/i.test(h) || /题图(?:暂未导入|待核对)/.test(h))) return false;
     const text = r.q.stem.replace(/<[^>]*>/g, "");
     if (r.type === "单选") return r.q.options.length === 4 && /^[A-D]$/.test(r.q.choice_key ?? "") && !r.q.options.some(o => /[（(][2-9][）)]/.test(o.html));
     if (r.type === "作图") return r.q.subs <= 1 && text.length < 300 && /画|作图|连接/.test(text) && !/[①②③④⑤⑴⑵⑶]|[（(][1-9][）)]/.test(text) && !/解释|计算|求出|实验步骤|实验现象|写出|证明/.test(text);
@@ -233,17 +236,18 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     if (!candCache.has(key)) candCache.set(key, rows.filter(r => eligible(r, spec)));
     return candCache.get(key)!;
   }
-  // 优先严格使用指定范围；只有当前范围候选不足时才逐步扩大，并记录每次扩展。
+  // 优先使用指定范围；仅在用户允许时扩大，并逐节报告。
   function candidates(spec: SectionSpec, localGaps: string[], section: string): Row[] {
     const all = candsOf(spec).filter(r => !blocked(r));
     const inScope = all.filter(r => scopeSet.has(r));
     if (inScope.length) return inScope;
+    if (!p.allowExpansion) return [];
     const grade = all.filter(r => r.grade === p.grade);
     if (grade.length) {
       if (!localGaps.includes(`${section}：范围内候选不足，已扩大到同年级`)) localGaps.push(`${section}：范围内候选不足，已扩大到同年级`);
       return grade;
     }
-    if (all.length && p.preset !== "zhongkao") {
+    if (all.length && preset !== "zhongkao") {
       if (!localGaps.includes(`${section}：同年级候选不足，已扩大到全题库`)) localGaps.push(`${section}：同年级候选不足，已扩大到全题库`);
     }
     return all;
@@ -461,12 +465,12 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     .map((s) => (s.groups ? `${s.title.replace(/^[一二三四五六七八九十]、/, "")}${s.groups.length}大题/${s.blanks}空` : `${s.title.replace(/^[一二三四五六七八九十]、/, "")}${s.items.length}题${s.blanks ? `/${s.blanks}空` : ""}`))
     .join(" · ");
 
-  const gradeLabel = p.preset === "zhongkao" ? "九年级" : p.grade;
-  const unitLabel = p.preset === "unit" && p.unit ? ` · ${p.unit}` : "";
+  const gradeLabel = preset === "zhongkao" ? "九年级" : p.grade;
+  const unitLabel = preset === "unit" && p.unit ? ` · ${p.unit}` : "";
 
   return {
     meta: {
-      preset: p.preset,
+      preset,
       seed: p.seed >>> 0,
       title: `${gradeLabel}物理 ${bp.title}${unitLabel}`,
       total,
