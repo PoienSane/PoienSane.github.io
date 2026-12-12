@@ -38,6 +38,7 @@ export const FIXED_TIMES = [
   { ms: 3000, label: "3 秒" },
   { ms: 6000, label: "6 秒" },
   { ms: 12000, label: "12 秒" },
+  { ms: 30000, label: "30 秒" },
 ];
 
 export const PACES = ["快棋手", "正常", "慢棋手"];

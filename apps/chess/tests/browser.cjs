@@ -289,7 +289,7 @@ const { Chess } = require('chess.js');
       await new Promise(resolve => setTimeout(resolve, 1300));
       assert.equal(await rapid.$eval('.analysis-arrow', e => `${e.dataset.from}-${e.dataset.to}`), chosen, '候选排序变化不应改变锁定箭头');
       await rapid.evaluate(() => [...document.querySelectorAll('button')].find(e => e.textContent.includes('解除锁定')).click());
-      await rapid.waitForFunction(() => document.querySelector('.analysis-arrow')?.dataset.from === 'e2' && document.body.innerText.includes('分析完成'), {timeout:10000});
+      await rapid.waitForFunction(() => document.querySelector('.analysis-arrow')?.dataset.from === 'e2' && document.body.innerText.includes('分析已暂停'), {timeout:10000});
       await rapid.emulateMediaFeatures([{name:'prefers-reduced-motion', value:'reduce'}]);
       assert.equal(await rapid.$eval('.analysis-arrow', e => getComputedStyle(e).animationName), 'none');
     } finally { await rapid.close(); }
