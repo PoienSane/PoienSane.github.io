@@ -55,12 +55,12 @@ export function planThink(
   for (let i = 1; i < hist.length; i++) if (hist[i].best !== hist[i - 1].best) switches++;
   const tags: string[] = [];
   const reasons: string[] = [];
-  const phasePace = Math.max(0.1, paceMul) * (0.85 + 0.3 * Math.max(0, Math.min(1, profile)));
+  const phasePace = Math.max(0.1, paceMul) * (0.85 + 0.55 * Math.max(0, Math.min(1, profile)));
   // 同一步使用相同的随机样本；下一步重新取样。
   const variation = Math.exp((random() + random() + random() - 1.5) * 0.48);
   const finish = (base: number, crit: number, reason: string): ThinkPlan => {
     const ms = Math.max(400, Math.min(22000 * phasePace, base * phasePace * variation));
-    return { ms, searchMs: Math.max(350, ms * 0.9), crit, tags, reason };
+    return { ms, searchMs: Math.max(350, ms), crit, tags, reason };
   };
   if (moves.length === 1) {
     tags.push("唯一着法");

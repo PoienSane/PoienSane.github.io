@@ -199,10 +199,22 @@ export class UciEngine {
   stop() {
     this.current?.stop();
   }
+
+  dispose() {
+    this.fail(new Error(`${this.name} 引擎已重启`));
+  }
 }
 
 let engines: { player: UciEngine; analyzer: UciEngine } | null = null;
 export function getEngines() {
   if (!engines) engines = { player: new UciEngine("player"), analyzer: new UciEngine("analyzer") };
   return engines;
+}
+
+export function resetEngines() {
+  if (engines) {
+    engines.player.dispose();
+    engines.analyzer.dispose();
+  }
+  engines = null;
 }

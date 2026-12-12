@@ -1,4 +1,5 @@
 import { useMemo } from "react";
+import { positionInsights } from "../lib/positionInsights";
 import { positionLesson, moveLesson } from "../lib/coach";
 import { variationSteps } from "../lib/variation";
 import VariationLines from "./VariationLines";
@@ -52,6 +53,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
 export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, quickIncomplete, orientation, theme, previewMs, animate }: Props) {
+  const facts = useMemo(() => level >= 2 ? positionInsights(fen) : [], [fen, level]);
   const position = useMemo(() => level >= 2 ? positionLesson(fen) : null, [fen, level]);
   const moveComment = useMemo(() => level >= 2 && last ? moveLesson(last.fenBefore, last.uci, last.rev) : null, [level, last?.fenBefore, last?.uci, last?.rev]);
   const pvKey = rec?.lines[0]?.pv.slice(0, 4).join(" ") ?? "";
@@ -221,6 +223,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
       )}
 
       </details>}
+      {level >= 2 && facts.length > 0 && <details className="position-facts"><summary>局面扫描 <span>{facts.length} 项规则事实</span></summary><p>仅描述当前局面，不代替引擎计算；攻击关系不等同于战术结论。</p><div className="position-facts-grid">{facts.map(f => <div key={f.label} className="position-fact"><div><strong>{f.label}</strong><span>{f.value}</span></div><small>{f.detail}</small></div>)}</div></details>}
       <p className="text-[11px] text-zinc-500">白方视角 · 显示约每秒更新，棋评和胜和负为估计，不含重复局面历史。</p>
     </div>
   );

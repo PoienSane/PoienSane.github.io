@@ -1,3 +1,4 @@
+import { useOffline } from "./lib/useOffline";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Chess } from "chess.js";
 import Board, { PieceImg, type Arrow } from "./components/Board";
@@ -7,7 +8,7 @@ import MovesPanel from "./components/MovesPanel";
 import SettingsPanel from "./components/SettingsPanel";
 import EditorModal from "./components/EditorModal";
 import { EvalBar } from "./components/widgets";
-import { getEngines, type InfoLine, type SearchHandle } from "./engine/uci";
+import { getEngines, resetEngines, type InfoLine, type SearchHandle } from "./engine/uci";
 import type { Color, EvalRec, Line, Ply, Settings } from "./lib/types";
 import {
   START_FEN,
@@ -72,6 +73,8 @@ function loadTheme(): Theme {
 }
 
 export default function App() {
+  const offline = useOffline();
+  const [engineGeneration, setEngineGeneration] = useState(0);
   const [theme, setTheme] = useState<Theme>(loadTheme);
   useEffect(() => { try { localStorage.setItem("chess-theme-v1", theme); } catch { /* 可继续使用 */ } }, [theme]);
   const [settings, setSettings] = useState<Settings>(loadSettings);
@@ -154,7 +157,7 @@ export default function App() {
       dead = true;
       clearTimeout(to);
     };
-  }, []);
+  }, [engineGeneration]);
   useEffect(() => {
     if (engineReady) setEngineErr(null);
   }, [engineReady]);
@@ -296,7 +299,7 @@ export default function App() {
         // 搜索首选反复变化时只追加一次有限预算；不改写 Stockfish 最终着法。
         hesitationExtra = Math.min(1200, budget * 0.25);
         budget += hesitationExtra;
-        plan = { ...plan, searchMs: budget, ms: Math.max(plan.ms, budget / 0.9), reason: `${plan.reason}；搜索首选多次变化`, tags: [...plan.tags, "搜索首选变化"] };
+        plan = { ...plan, searchMs: budget, ms: Math.max(plan.ms, budget), reason: `${plan.reason}；搜索首选多次变化`, tags: [...plan.tags, "搜索首选变化"] };
         setThinking({ start: t0, plan });
         scheduleStop();
       });
@@ -308,7 +311,7 @@ export default function App() {
             if (!cancelled && !searchDone && !stopRequested) {
               const elapsedSearch = startedAt === null ? 0 : Math.max(0, performance.now() - startedAt);
               budget = smoothSearchBudget(budget, refined.searchMs + hesitationExtra, elapsedSearch);
-              plan = { ...refined, searchMs: budget, ms: Math.max(refined.ms, budget / 0.9), ...(hesitationExtra ? { reason: `${refined.reason}；搜索首选多次变化`, tags: [...refined.tags, "搜索首选变化"] } : {}) };
+              plan = { ...refined, searchMs: budget, ms: Math.max(refined.ms, budget), ...(hesitationExtra ? { reason: `${refined.reason}；搜索首选多次变化`, tags: [...refined.tags, "搜索首选变化"] } : {}) };
               setThinking({ start: t0, plan });
               scheduleStop();
             }
@@ -721,7 +724,7 @@ export default function App() {
   if (engineErr) {
     statusNode = (
       <span className="text-red-300">
-        引擎或分析异常（{engineErr === "timeout" ? "超时" : engineErr}）。请刷新重试；已得到的分析结果仍可查看。{!humanTurn && !over && engineReady && (engineErr.startsWith("引擎未返回") || engineErr.startsWith("引擎返回的着法")) && <button className="file-action ml-2" type="button" onClick={() => { setEngineErr(null); setKick(k => k + 1); }}>重试引擎走棋</button>}
+        引擎或分析异常（{engineErr === "timeout" ? "超时" : engineErr}）。已得到的分析结果仍可查看。<button className="file-action ml-2" type="button" onClick={() => { cancelReview(); setEngineReady(false); setEngineErr(null); resetEngines(); setEngineGeneration(n => n + 1); }}>重新加载引擎</button>{!humanTurn && !over && engineReady && (engineErr.startsWith("引擎未返回") || engineErr.startsWith("引擎返回的着法")) && <button className="file-action ml-2" type="button" onClick={() => { setEngineErr(null); setKick(k => k + 1); }}>重试引擎走棋</button>}
       </span>
     );
   } else if (!engineReady) {
@@ -812,6 +815,7 @@ export default function App() {
           </div>
         </div>
       </header>
+      <div className="offline-status" role="status"><span>{!offline.online ? "当前离线 · " : ""}{offline.status === "ready" ? "离线资源已备好" : offline.status === "preparing" ? `正在准备离线资源${offline.total ? ` ${offline.done}/${offline.total}` : ""}` : offline.status === "unsupported" ? "当前环境不支持离线缓存" : `离线资源未完整缓存 ${offline.done}/${offline.total}`}</span>{offline.status === "incomplete" && <button type="button" onClick={offline.prepare}>联网后重试</button>}<small>首次使用需联网完成缓存；清除站点数据后需重新准备。</small></div>
       <main className="chess-layout mx-auto grid max-w-[1280px] gap-5 p-3 sm:p-4 lg:grid-cols-[minmax(0,680px)_minmax(0,1fr)]">
         {/* 左：棋盘 */}
         <section className="board-workspace min-w-0">

@@ -423,3 +423,14 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .inspector .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-block-start:6px; }
 .inspector .leading-relaxed { line-height:1.42; }
 .position-coach p { margin-top:.3rem; }
+
+.position-facts { border: 1px solid var(--border, #71717a55); border-radius: 14px; padding: 12px; }
+.position-facts summary { cursor: pointer; font-size: 13px; font-weight: 650; }
+.position-facts summary span { margin-left: 8px; opacity: .65; font-weight: 400; font-size: 11px; }
+.position-facts > p { font-size: 11px; opacity: .7; margin: 10px 0; }
+.position-facts-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap: 8px; }
+.position-fact { background: #80808012; border-radius: 10px; padding: 9px; min-width: 0; }
+.position-fact > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px; font-size: 12px; }
+.position-fact small { display: block; margin-top: 5px; opacity: .7; font-size: 11px; line-height: 1.5; }
+.offline-status { max-width: 1248px; margin: 8px auto 0; padding: 0 16px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 12px; }
+.offline-status small { opacity: .65; } .offline-status button { text-decoration: underline; cursor: pointer; }
