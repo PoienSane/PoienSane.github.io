@@ -1,0 +1,31 @@
+// Staging only: never replace data/questions.json or published output.
+import fs from 'node:fs';
+import path from 'node:path';
+import readline from 'node:readline';
+import { convertQuestion, makeImageResolver } from '../pipeline/crawler-import.mjs';
+const [inputArg, outputArg] = process.argv.slice(2);
+if (!inputArg || !outputArg) throw Error('用法: node scripts/stage-crawler.mjs <physics-crawler/output> <新的空目录>');
+const input = path.resolve(inputArg), output = path.resolve(outputArg);
+if (output === input || output.startsWith(input + path.sep) || input.startsWith(output + path.sep)) throw Error('暂存目录不得与来源目录重叠');
+if (fs.existsSync(output) && fs.readdirSync(output).length) throw Error('暂存目录必须为空，避免覆盖现有文件');
+fs.mkdirSync(output, { recursive: true });
+const resolve = makeImageResolver(input, path.join(output, 'images'));
+const rows = [], ids = new Set(), stats = { total:0, type:{}, qualityFlags:{}, copiedImages:0 };
+const lines = readline.createInterface({ input: fs.createReadStream(path.join(input,'all_questions.jsonl')), crlfDelay:Infinity });
+for await (const line of lines) {
+  if (!line.trim()) continue;
+  const q = JSON.parse(line);
+  if (!/^[0-9a-f]{32}$/.test(q.id || '') || ids.has(q.id)) throw Error(`题目 ID 无效或重复: ${q.id}`);
+  ids.add(q.id);
+  const row = convertQuestion(q, resolve); rows.push(row); stats.total++;
+  stats.type[row.type] = (stats.type[row.type] || 0) + 1;
+  for (const f of row.quality_flags) stats.qualityFlags[f] = (stats.qualityFlags[f] || 0) + 1;
+}
+stats.copiedImages = fs.existsSync(path.join(output,'images')) ? fs.readdirSync(path.join(output,'images')).length : 0;
+fs.writeFileSync(path.join(output,'questions.json'), JSON.stringify(rows));
+fs.writeFileSync(path.join(output,'stats.json'), JSON.stringify(stats,null,2));
+// Per-question audit list: flags are evidence of review needs, not a claim
+// that unflagged records have been manually checked.
+const review = rows.filter(q => q.quality_flags.length).map(q => JSON.stringify({ id:q.id, url:q.source.url, original_type:q.crawler_original_type, original_topic:q.crawler_original_topic, flags:q.quality_flags }));
+fs.writeFileSync(path.join(output,'review.jsonl'), review.join('\n') + (review.length ? '\n' : ''));
+console.log(JSON.stringify(stats,null,2));

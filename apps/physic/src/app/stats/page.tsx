@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 import { apiGet } from "@/lib/api";
 
 type KV = { k: string | number; n: number };
-interface Pipe { generated_at: string; pages_cached: number; parsed: number; answer_missing_pending: number; dropped: Record<string, number>; duplicates_merged: number; total_in_bank: number; with_source_tag: number; with_images: number; needs_review: number; broken_images: number; topics_under_15: string[] }
-interface Data { facets: { total: number; grade: KV[]; type: KV[]; level: KV[]; domain: KV[]; unit: KV[]; topic: KV[]; method: KV[]; scene: KV[]; year: KV[]; region: KV[]; examType: KV[] }; pipeline: Pipe | null }
+interface Pipe { dataset?: string; generated_at: string; pages_cached: number | null; parsed: number; answer_missing_pending: number; dropped: Record<string, number>; duplicates_merged: number | null; total_in_bank: number; with_source_tag: number; with_images: number; needs_review: number; broken_images: number; topics_under_15: string[] }
+interface Data { facets: { total: number; withImg: number; withSourceTag: number; grade: KV[]; type: KV[]; level: KV[]; domain: KV[]; unit: KV[]; topic: KV[]; method: KV[]; scene: KV[]; year: KV[]; region: KV[]; examType: KV[] }; pipeline: Pipe | null }
 
 function Bars({ title, rows, total, warnBelow, hint }: { title: string; rows: KV[]; total: number; warnBelow?: number; hint?: string }) {
   return (
@@ -53,9 +53,9 @@ export default function Stats() {
   const T = f.total || 1;
   const hero: [string, string | number | undefined][] = [
     ["入库题数", f.total],
-    ["抓取页数", p?.pages_cached],
-    ["含图题", p?.with_images],
-    ["题干带年份/来源", p?.with_source_tag],
+    ["抓取页数", p?.pages_cached ?? undefined],
+    ["含图题", f.withImg],
+    ["带年份来源", f.withSourceTag],
     ["待复核", p?.needs_review],
     ["图片断链", p?.broken_images],
   ];
@@ -85,15 +85,18 @@ export default function Stats() {
       {p && (
         <section className="panel pad">
           <div className="eyebrow mb-2">流水线漏斗</div>
-          <p className="text-[0.88rem] leading-relaxed" style={{ color: "var(--mut)" }}>
-            缓存 {p.pages_cached} 页 → 解析成功 {p.parsed} → 缺答案移入“待补充池” {p.answer_missing_pending}（不参与判分和组卷）→ 剔除：
-            {Object.entries(p.dropped).map(([k, v]) => `${k} ${v}`).join("，") || "无"} → 近似重复合并 {p.duplicates_merged} →{" "}
-            <b style={{ color: "var(--fg)" }}>入库 {p.total_in_bank}</b>。
-          </p>
-          <p className="mt-2 text-[0.82rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
-            难度为规则打分（步骤数 / 小问数 / 图像 / 多状态关键词）后按分位切档，<b style={{ color: "var(--mut)" }}>并非来源正确率</b>，difficulty_source = rule_quantile。
-            来源页不提供试卷名与学校，只能使用题干自带的“（年份·地区）”标注。
-          </p>
+          {p.dataset === "crawler" ? (
+            <p className="text-[0.88rem] leading-relaxed" style={{ color: "var(--mut)" }}>
+              爬虫题库共 {p.total_in_bank} 题；有质量提示 {p.needs_review} 题，图片待核 {p.broken_images} 题。
+              题型、标签和难度为规则估计，未逐题验证；缺少可靠答案时不自动判错。
+            </p>
+          ) : (<>
+            <p className="text-[0.88rem] leading-relaxed" style={{ color: "var(--mut)" }}>
+              缓存 {p.pages_cached} 页 → 解析成功 {p.parsed} → 缺答案待补充 {p.answer_missing_pending} →
+              剔除：{Object.entries(p.dropped).map(([k, v]) => `${k} ${v}`).join("，") || "无"} → 近似重复合并 {p.duplicates_merged} → 入库 {p.total_in_bank}。
+            </p>
+            <p className="mt-2 text-[0.82rem] leading-relaxed" style={{ color: "var(--subtle)" }}>难度为规则估计，并非来源正确率。</p>
+          </>)}
           {p.topics_under_15.length > 0 && (
             <p className="mt-2 text-[0.82rem] leading-relaxed" style={{ color: "var(--warn)" }}>
               样本不足 15 题的专题：{p.topics_under_15.join("、")}
@@ -105,7 +108,7 @@ export default function Stats() {
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         <Bars title="年级 / 册" rows={f.grade} total={T} hint="沪粤版口径" />
         <Bars title="题型" rows={f.type} total={T} />
-        <Bars title="难度（L2~L5）" rows={f.level.map((x) => ({ k: "L" + x.k, n: x.n })).sort((a, b) => String(a.k).localeCompare(String(b.k)))} total={T} />
+        <Bars title="难度（L1~L5）" rows={f.level.map((x) => ({ k: "L" + x.k, n: x.n })).sort((a, b) => String(a.k).localeCompare(String(b.k)))} total={T} />
         <Bars title="板块" rows={f.domain} total={T} />
         <Bars title="单元" rows={f.unit} total={T} warnBelow={15} hint="⚠ 少于 15 题" />
         <Bars title="考试类型" rows={f.examType} total={T} hint="来自题干标注" />

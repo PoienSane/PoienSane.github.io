@@ -1,0 +1,60 @@
+name: Deploy static site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: apps/physic/package-lock.json
+      - name: Install
+        working-directory: apps/physic
+        run: npm ci
+      - name: Test and prepare the complete question bank
+        working-directory: apps/physic
+        run: |
+          npm run typecheck
+          node tests/crawler-import.mjs
+          node tests/crawler-roundtrip.mjs
+          node tests/crawler-preview.mjs
+          node tests/crawler-image-validation.mjs
+          node tests/crawler-choice-ocr-review.mjs
+          node tests/crawler-review-ledger.mjs
+          npm run prepare:crawler
+          STAGED_QUESTIONS=data/questions.json ./node_modules/.bin/tsx tests/crawler-paper.ts
+      - name: Build static site
+        working-directory: apps/physic
+        run: |
+          npx next build --webpack
+          node scripts/package-site-preview.mjs out "$RUNNER_TEMP/site"
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

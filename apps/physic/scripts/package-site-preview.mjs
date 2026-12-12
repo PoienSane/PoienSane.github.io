@@ -1,0 +1,23 @@
+// Assemble the published site shape without copying raw crawler/source files.
+// This script is preview-only; it never touches the repository's published directories.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const app = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const repo = path.resolve(app, '..', '..');
+const [outArg, targetArg] = process.argv.slice(2);
+if (!outArg || !targetArg) throw Error('用法: node scripts/package-site-preview.mjs <Next 静态 out> <仓库外空目录>');
+const out = path.resolve(outArg), target = path.resolve(targetArg);
+if (target === repo || target.startsWith(repo + path.sep)) throw Error('预览目标必须在仓库之外');
+if (target === out || target.startsWith(out + path.sep) || out.startsWith(target + path.sep)) throw Error('构建输出与目标不能重叠');
+if (fs.existsSync(target) && fs.readdirSync(target).length) throw Error('预览目标必须为空');
+for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html')]) {
+  if (!fs.existsSync(required)) throw Error(`缺少必需文件: ${required}`);
+}
+fs.mkdirSync(target, {recursive:true});
+fs.copyFileSync(path.join(repo,'index.html'),path.join(target,'index.html'));
+fs.cpSync(path.join(repo,'chess'),path.join(target,'chess'),{recursive:true});
+fs.cpSync(path.join(repo,'markdown'),path.join(target,'markdown'),{recursive:true});
+fs.cpSync(out,path.join(target,'physic'),{recursive:true});
+fs.writeFileSync(path.join(target,'.nojekyll'),'');
+console.log(`站点预览打包至 ${target}；不含爬虫原始目录，也没有修改正式发布目录。`);

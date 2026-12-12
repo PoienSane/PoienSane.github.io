@@ -214,6 +214,10 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
   const candCache = new Map<string, Row[]>();
   function eligible(r: Row, spec: SectionSpec): boolean {
     if (!spec.types.includes(r.type)) return false;
+    // A known content defect cannot become a usable paper question merely by
+    // receiving a lower weight; report a shortage instead of leaking or guessing.
+    const contentDefects = new Set(["needs_review_image", "needs_review_physics", "needs_review_choice_structure", "needs_review_choice_answer", "needs_review_choice_transcription_stale", "needs_review_blank_count", "needs_review_missing_value", "needs_review_power_notation", "needs_review_formula_fallback", "needs_review_formula_invalid", "needs_review_formula_unbalanced", "needs_review_unsupported_markup", "needs_review_answer_leak", "needs_review_answer_leak_separated", "needs_review_type"]);
+    if (r.q.quality_flags.some(f => contentDefects.has(f))) return false;
     const text = r.q.stem.replace(/<[^>]*>/g, "");
     if (r.type === "单选") return r.q.options.length === 4 && /^[A-D]$/.test(r.q.choice_key ?? "") && !r.q.options.some(o => /[（(][2-9][）)]/.test(o.html));
     if (r.type === "作图") return r.q.subs <= 1 && text.length < 300 && /画|作图|连接/.test(text) && !/[①②③④⑤⑴⑵⑶]|[（(][1-9][）)]/.test(text) && !/解释|计算|求出|实验步骤|实验现象|写出|证明/.test(text);

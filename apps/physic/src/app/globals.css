@@ -233,6 +233,7 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
 .qc { line-height: 1.52; word-break: break-word; font-size: 1rem; }
 .qc p { margin: 0.28em 0; }
 .qc img { max-width: 100%; height: auto; vertical-align: middle; cursor: zoom-in; border-radius: 6px; }
+.qc img.math-img { display: inline-block; max-height: 2.8em; width: auto; vertical-align: middle; border-radius: 0; }
 .qc p.fig { text-align: center; margin: 0.7em 0; break-inside: avoid; }
 .qc p.fig img { display: inline-block; max-width: min(100%, 520px); }
 .qc table { border-collapse: collapse; margin: 0.6em auto; font-size: 0.94em; }
