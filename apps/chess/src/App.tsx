@@ -9,7 +9,7 @@ import MovesPanel from "./components/MovesPanel";
 import SettingsPanel from "./components/SettingsPanel";
 import EditorModal from "./components/EditorModal";
 import { EvalBar } from "./components/widgets";
-import { getEngines, resetEngines, type InfoLine, type SearchHandle } from "./engine/uci";
+import { getEngines, getReviewEngine, resetEngines, type InfoLine, type SearchHandle } from "./engine/uci";
 import type { Color, EvalRec, Line, Ply, Settings } from "./lib/types";
 import {
   START_FEN,
@@ -34,6 +34,7 @@ import { hasPairedDepth, planThink, SearchHesitation, smoothSearchBudget, type T
 import { openingName } from "./lib/openings";
 import { playSound } from "./lib/sound";
 import { parseSavedGame, SESSION_KEY } from "./lib/session";
+import { reviewKey, snapshotAnalysis } from "./lib/sessionAnalysis";
 import { CLOCKS, clockText, useChessClock } from "./lib/useChessClock";
 
 type Human = Color | "both" | "ai";
@@ -114,13 +115,6 @@ export default function App() {
   const [aiPaused, setAiPaused] = useState(() => loadSettings().side === "ai");
   const aiStep = useRef(false);
   const [forced, setForced] = useState<{ text: string; winner: Color | "draw" } | null>(null);
-  useEffect(() => {
-    if (recoverable) return; // Never overwrite the saved game before a decision.
-    try {
-      if (!plies.length && !redo.length && startFen === START_FEN && !forced) localStorage.removeItem(SESSION_KEY);
-      else localStorage.setItem(SESSION_KEY, JSON.stringify({version:1,startFen,plies,redo,humanColor,forced}));
-    } catch { /* Storage is optional; the current game remains playable. */ }
-  }, [recoverable, startFen, plies, redo, humanColor, forced]);
   const [tab, setTab] = useState<"analysis" | "moves" | "settings">("analysis");
   const [editor, setEditor] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
@@ -144,6 +138,39 @@ export default function App() {
   const reviewHandle = useRef<SearchHandle | null>(null);
   const reviewActive = useRef(false);
   const reviewResults = useRef(new Map<string, PlyReview>());
+  // Save the game immediately and coalesce frequent engine updates; flush on pagehide.
+  // Never overwrite a saved session before the user has decided whether to restore it.
+  const persistTimer = useRef<number | null>(null);
+  const persistRef = useRef<() => void>(() => {});
+  persistRef.current = () => {
+    if (recoverable) return;
+    try {
+      if (!plies.length && !redo.length && startFen === START_FEN && !forced) localStorage.removeItem(SESSION_KEY);
+      else {
+        const analysis = snapshotAnalysis(evalsRef.current, reviewResults.current, startFen, plies, redo);
+        const base = {version:1, startFen, plies, redo, humanColor, forced, view};
+        // Prefer recent results; reduce cache gradually instead of dropping all
+        // analysis if a long game or a small browser quota reaches the limit.
+        for (const limit of [200, 100, 50, 20, 0]) {
+          const saved = { evaluations: limit ? analysis.evaluations.slice(-limit) : [], reviews: limit ? analysis.reviews.slice(-limit) : [] };
+          const text = JSON.stringify({...base, analysis:saved});
+          if (text.length > 950_000) continue;
+          try { localStorage.setItem(SESSION_KEY, text); return; } catch { /* retry a smaller cache */ }
+        }
+        localStorage.setItem(SESSION_KEY, JSON.stringify(base));
+      }
+    } catch { /* Storage is optional; the current game remains playable. */ }
+  };
+  useEffect(() => { persistRef.current(); }, [recoverable, startFen, plies, redo, humanColor, forced, view]);
+  useEffect(() => {
+    if (recoverable || persistTimer.current !== null) return;
+    persistTimer.current = window.setTimeout(() => { persistTimer.current = null; persistRef.current(); }, 1000);
+  }, [tick, recoverable]);
+  useEffect(() => {
+    const flush = () => persistRef.current();
+    window.addEventListener("pagehide", flush);
+    return () => { window.removeEventListener("pagehide", flush); if (persistTimer.current !== null) window.clearTimeout(persistTimer.current); persistTimer.current = null; };
+  }, []);
   const cancelReview = useCallback(() => {
     reviewActive.current = false;
     reviewToken.current++;
@@ -430,7 +457,7 @@ export default function App() {
   // —— 实时分析当前查看的局面 ——
   const mpv = ANALYSIS_LEVELS[settings.analysisLevel].multipv;
   useEffect(() => {
-    if (!engineReady || reviewing) { setRunning(false); return; }
+    if (!engineReady) { setRunning(false); return; }
     const fen = viewFen;
     const { analyzer } = getEngines();
     let stale = false;
@@ -452,15 +479,17 @@ export default function App() {
         return;
       }
       handle = analyzer.search({ fen, multipv: mpv, depth: cap >= 99 ? undefined : cap, options: { Hash: settings.hashMb } }, i => { if (!stale) ingest(fen, i); });
-      await handle.promise;
-      if (!stale) setRunning(false);
+      const result = await handle.promise;
+      if (!stale) {
+        setRunning(false);
+        if (!result.best && !result.infos.length) setEngineErr("实时分析未返回结果，请重新加载引擎");
+      }
     })().catch(err => { if (!stale) { setRunning(false); setEngineErr(String(err)); } });
     return () => { stale = true; handle?.stop(); };
 
-  }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, settings.hashMb, mpv, !!reviewing, ingest]);
+  }, [engineReady, viewFen, viewIdx, fens, settings.depthCap, settings.analysisLevel, settings.hashMb, mpv, ingest]);
 
   // Cache is keyed by the full move history and engine settings, never just FEN.
-  const reviewKey = (root: string, path: string[], depth: number, hash: number) => JSON.stringify([root, path, depth, hash]);
   const reviews: (PlyReview | null)[] = useMemo(() => {
     const path: string[] = [];
     return plies.map(p => { path.push(p.uci); return reviewResults.current.get(reviewKey(startFen, path, settings.reviewDepth, settings.hashMb)) ?? null; });
@@ -481,7 +510,7 @@ export default function App() {
       if (disposed) return;
       reviewActive.current = true;
       const token = ++reviewToken.current;
-      const { analyzer } = getEngines();
+      const analyzer = getReviewEngine();
       setReviewing({done: 0, total: 1, depth: 0, target: depth, nps: 0});
       const search = async (restricted: boolean) => {
         let lastUpdate = 0;
@@ -506,7 +535,10 @@ export default function App() {
           const result = actual.best === move.uci ? classifyRootPair(best.infos.find(x => x.multipv === 1), actual.infos.find(x => x.multipv === 1), best.best, move.uci, fens[i], depth) : null;
           if (result) reviewResults.current.set(key, result);
           scheduleTick();
-        } catch { /* Do not assign a grade if the search fails. */ }
+        } catch (err) {
+          // A failed review must not stop the separate live analyzer or invent a grade.
+          if (!disposed && reviewToken.current === token) setEngineErr(`着法评价失败：${String(err)}`);
+        }
         finally {
           if (reviewToken.current === token) { reviewActive.current = false; reviewHandle.current = null; setReviewing(null); }
         }
@@ -542,6 +574,8 @@ export default function App() {
   const newGame = (fen = START_FEN, side: Settings["side"] = settings.side) => {
     setRecoverable(null);
     resetCommon();
+    evalsRef.current.clear();
+    reviewResults.current.clear();
     setStartFen(fen);
     setPlies([]);
     setHumanColor(side === "r" ? (Math.random() < 0.5 ? "w" : "b") : side);
@@ -877,7 +911,7 @@ export default function App() {
           <div className="workspace-heading"><div><small>PLAY &amp; EXPLORE</small><h2>对局工作区</h2></div><span><Icon name="engine" /> 本地运行</span></div>
           {!live && <div className="history-banner" role="status"><span><strong>历史局面</strong> · {viewIdx === 0 ? "初始局面" : `第 ${viewIdx} 手后 · ${plies[viewIdx - 1]?.san ?? ""}`} · 此时不能走棋</span><button type="button" onClick={() => goto(plies.length)}>返回最新局面</button></div>}
           <div className="game-status mb-2 min-h-[2.25rem] rounded-xl bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10">{statusNode}</div>
-          {recoverable && <div className="session-actions" role="group" aria-label="恢复本机对局"><span>本机保存了 {recoverable.plies.length} 手；恢复前不会自动走棋。</span><button className="file-action" onClick={() => { setStartFen(recoverable.startFen); setPlies(recoverable.plies); setRedo(recoverable.redo); setHumanColor(recoverable.humanColor); setForced(recoverable.forced); setView(null); setAiPaused(true); setResumeRequired(true); setRecoverable(null); }}>恢复对局</button><button className="file-action" onClick={() => { setRecoverable(null); newGame(); }}>开始新局</button></div>}
+          {recoverable && <div className="session-actions" role="group" aria-label="恢复本机对局"><span>本机保存了 {recoverable.plies.length} 手；恢复前不会自动走棋。</span><button className="file-action" onClick={() => { cancelReview(); evalsRef.current = new Map(recoverable.analysis.evaluations.map(r => [fenKey(r.fen), r])); reviewResults.current = new Map(recoverable.analysis.reviews); scheduleTick(); setStartFen(recoverable.startFen); setPlies(recoverable.plies); setRedo(recoverable.redo); setHumanColor(recoverable.humanColor); setForced(recoverable.forced); setView(recoverable.view); setAiPaused(true); setResumeRequired(true); setRecoverable(null); }}>恢复对局</button><button className="file-action" onClick={() => { setRecoverable(null); newGame(); }}>开始新局</button></div>}
           {resumeRequired && !recoverable && <div className="session-actions"><span>对局已暂停；恢复后 AI 对战仍需手动继续。</span><button className="file-action" onClick={() => setResumeRequired(false)}>继续对局</button></div>}
 
           <div className="clock-controls" aria-label="练习棋钟">

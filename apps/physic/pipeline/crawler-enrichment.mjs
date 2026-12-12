@@ -16,6 +16,29 @@ const TOPICS = [
   ['能量转化与转移', /能量转化|能量转移|转化为.{0,8}能|(?:动能|势能|内能).{0,8}转化/],
   ['燃料完全燃烧放热', /(?:燃料|木柴|煤油|汽油|酒精).{0,16}(?:热值|完全燃烧)|热值/],
   ['液体压强计', /液体压强计|压强计|U形管.{0,10}(?:液面|高度差)/],
+  ['参照物与运动', /参照物|以.{0,10}为参照|相对于.{0,8}(?:静止|运动)/],
+  ['速度与路程时间', /平均速度|匀速直线运动|速度.{0,10}(?:路程|时间)|路程.{0,10}(?:速度|时间)/],
+  ['惯性现象', /惯性|惯性现象/],
+  ['摩擦力及影响因素', /摩擦力|增大摩擦|减小摩擦/],
+  ['重力及方向', /重力的方向|重力示意图|重力为|受到的重力/],
+  ['液体压强与深度', /液体内部压强|(?:液体|水).{0,12}(?:深度|水深).{0,12}压强|压强.{0,12}(?:水深|深度)/],
+  ['浮沉条件与浮力', /浮力|阿基米德原理|漂浮|悬浮/],
+  ['机械效率', /机械效率|有用功|总功|额外功/],
+  ['重力势能与动能', /动能|重力势能|机械能/],
+  ['密度公式与测量', /密度|测量.{0,8}质量.{0,8}体积/],
+  ['熔化与凝固', /熔化|凝固|熔点|凝固点/],
+  ['汽化与液化', /汽化|液化|蒸发|沸腾/],
+  ['升华与凝华', /升华|凝华/],
+  ['热传递与内能', /热传递|改变.{0,8}内能|内能.{0,8}(?:增大|减小|变化)/],
+  ['比热容与吸放热', /比热容|吸收.{0,8}热量|放出.{0,8}热量/],
+  ['光的反射', /光.{0,5}反射|反射.{0,5}光|反射角|平面镜/],
+  ['透镜成像', /凸透镜|凹透镜|透镜成像|焦距/],
+  ['声音传播', /声音.{0,10}(?:传播|介质)|传播.{0,8}声音|声速/],
+  ['音色与响度', /音色|响度/],
+  ['欧姆定律与电阻', /欧姆定律|电阻.{0,10}(?:电压|电流)|电流.{0,10}(?:电阻|电压)/],
+  ['电功率与电能', /电功率|电能表|额定功率|实际功率/],
+  ['磁场与磁极', /磁场|磁极|磁感线|磁体/],
+  ['电磁感应', /电磁感应|切割磁感线|发电机/],
 ];
 export function enrichQuestion(row) {
   const html = row.stem + ' ' + row.options.map(x => x.html).join(' ');
@@ -24,8 +47,8 @@ export function enrichQuestion(row) {
   return row;
 }
 
-// Transparent estimates use task structure, not solution length, image presence,
-// source category or raw occurrences of words such as “最大”. They remain
+// Transparent estimates use task structure, not solution length, source category
+// or raw occurrences of words such as “最大”. A diagram is only a small signal. They remain
 // suggestions: a diagram may carry information that text alone cannot assess.
 export function estimateDifficulty(row) {
   const text = cheerio.load(row.stem + ' ' + row.options.map(o => o.html).join(' '), null, false).text().replace(/\s+/g, ' ');

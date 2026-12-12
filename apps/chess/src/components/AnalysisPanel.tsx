@@ -91,7 +91,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         <div className="text-right text-xs text-zinc-400">
           <div className="flex items-center justify-end gap-1.5">
             {running && <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-emerald-400" />}
-            {gameOver ? "对局结束" : reviewing ? "当前着法评价中" : running ? "引擎计算中" : rec ? "分析已暂停" : "等待分析"}
+            {gameOver ? "对局结束" : running ? (reviewing ? "实时分析 · 着法评价中" : "引擎计算中") : reviewing ? "当前着法评价中" : rec ? "分析已暂停" : "等待分析"}
           </div>
           <div className="mt-0.5">
             深度 {rec?.depth ?? 0} / {depthCap >= 99 ? "∞" : depthCap}

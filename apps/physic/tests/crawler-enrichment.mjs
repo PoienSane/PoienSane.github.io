@@ -6,7 +6,9 @@ const q=enrichQuestion(build('摩擦过的气球吸引小纸片，气球带有__
 assert(q.tags.topic_tags.includes('摩擦起电'));
 const a=enrichQuestion(build('题目____','答案提到杠杆、液体压强计和音调。'));
 assert(!a.tags.topic_tags.includes('杠杆力臂与平衡')); assert(!a.tags.topic_tags.includes('液体压强计')); assert(!a.tags.topic_tags.includes('声音音调与频率'));
-assert(enrichQuestion(build('水蒸气发生折射____')).tags.topic_tags.includes('光的折射与视深'));
+assert(enrichQuestion(build('池底看起来变浅，是光的折射____')).tags.topic_tags.includes('光的折射与视深'));
+assert(enrichQuestion(build('判断水沸腾时发生汽化还是液化____')).tags.topic_tags.includes('汽化与液化'));
+assert(!enrichQuestion(build('球向前运动____','解答涉及摩擦力和电磁感应')).tags.topic_tags.includes('电磁感应'));
 const basic = estimateDifficulty(build('电流是电荷的____形成的。'));
 const longer = estimateDifficulty(build('电流是电荷的____形成的。','解析'.repeat(1000)));
 assert.equal(basic.difficulty,longer.difficulty);

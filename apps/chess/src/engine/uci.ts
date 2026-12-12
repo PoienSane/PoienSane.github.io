@@ -211,12 +211,17 @@ export class UciEngine {
 }
 
 let engines: { player: UciEngine; analyzer: UciEngine } | null = null;
+let reviewEngine: UciEngine | null = null;
+/** Independent worker: move grading must never interrupt live position analysis. */
+export function getReviewEngine() { return reviewEngine ??= new UciEngine("reviewer"); }
 export function getEngines() {
   if (!engines) engines = { player: new UciEngine("player"), analyzer: new UciEngine("analyzer") };
   return engines;
 }
 
 export function resetEngines() {
+  reviewEngine?.dispose();
+  reviewEngine = null;
   if (engines) {
     engines.player.dispose();
     engines.analyzer.dispose();
