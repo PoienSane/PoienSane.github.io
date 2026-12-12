@@ -35,6 +35,8 @@ jobs:
           node tests/crawler-review-ledger.mjs
           npm run prepare:crawler
           STAGED_QUESTIONS=data/questions.json ./node_modules/.bin/tsx tests/crawler-paper.ts
+          ./node_modules/.bin/tsx tests/paper-image-scope.ts
+          ./node_modules/.bin/tsx tests/learning-insights.ts
       - name: Build static site
         working-directory: apps/physic
         run: |

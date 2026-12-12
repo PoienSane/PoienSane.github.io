@@ -48,19 +48,35 @@ export default function Shell({ children }: { children: ReactNode }) {
     localStorage.setItem("pb.fs", String(fs));
   }, [theme, fs, appearanceReady]);
 
-  // 题图尚未导入：把加载失败的图片就地换成占位，避免整页破图标
+  // A failed request is not proof that the image was never imported. Keep the
+  // original element and address so the exact same image can be retried.
   useEffect(() => {
+    const failures = new WeakMap<HTMLImageElement, HTMLElement>();
     const onErr = (e: Event) => {
       const img = e.target as HTMLImageElement | null;
-      if (!img || img.tagName !== "IMG" || !img.closest(".qc") || img.dataset.missing === "1") return;
-      img.dataset.missing = "1";
+      if (!img || img.tagName !== "IMG" || !img.closest(".qc") || failures.has(img)) return;
       const ph = document.createElement("span");
-      ph.className = "img-ph";
-      ph.textContent = "题图暂未导入";
-      img.replaceWith(ph);
+      ph.className = "img-load-error";
+      ph.setAttribute("role", "status");
+      const text = document.createElement("span"); text.textContent = "题图加载失败";
+      const retry = document.createElement("button"); retry.type = "button"; retry.textContent = "重试";
+      retry.addEventListener("click", () => {
+        const url = new URL(img.currentSrc || img.src, location.href);
+        if (url.origin !== location.origin || !url.pathname.startsWith("/physic/img/")) return;
+        url.searchParams.set("retry", String(Date.now()));
+        failures.delete(img); ph.remove(); img.style.removeProperty("display");
+        img.loading = "eager"; img.src = url.toString();
+      });
+      ph.append(text, retry); img.style.display = "none"; img.after(ph); failures.set(img, ph);
+    };
+    const onLoad = (e: Event) => {
+      const img = e.target as HTMLImageElement | null;
+      if (!img || img.tagName !== "IMG" || !failures.has(img)) return;
+      failures.get(img)?.remove(); failures.delete(img); img.style.removeProperty("display");
     };
     document.addEventListener("error", onErr, true);
-    return () => document.removeEventListener("error", onErr, true);
+    document.addEventListener("load", onLoad, true);
+    return () => { document.removeEventListener("error", onErr, true); document.removeEventListener("load", onLoad, true); };
   }, []);
 
   useEffect(() => {

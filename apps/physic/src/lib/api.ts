@@ -23,7 +23,7 @@ export async function apiGet(url: string): Promise<unknown> {
       const grade = sp.get("grade") ?? "九上";
       const seed = Number(sp.get("seed") ?? Math.floor(Math.random() * 1e9)) >>> 0;
       const unit = sp.get("unit") ?? unitsOfGrade(grade)[0]?.name;
-      return buildPaper({ preset, grade, unit, seed });
+      return buildPaper({ preset, grade, unit, seed, allowExpansion: sp.get("expand") === "1" });
     }
     case "/api/stats":
       return { facets: await facets(), pipeline: await readStats() };

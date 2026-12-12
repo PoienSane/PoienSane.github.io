@@ -594,3 +594,7 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
   .sheet h2 { break-after: avoid; }
   .sheet .score-tbl { break-inside: avoid; }
 }
+/* 网络或资源错误不等于未导入；允许在原位置重试同一图片。 */
+.img-load-error { display:inline-flex; align-items:center; gap:8px; margin:6px 0; padding:6px 9px; border:1px dashed var(--bd); border-radius:var(--r-sm); color:var(--mut); background:var(--bg2); font-size:.76rem; }
+.img-load-error button { color:var(--ac); text-decoration:underline; cursor:pointer; }
+.sheet .img-load-error { color:#333; border-color:#888; background:#fff; }

@@ -5,6 +5,7 @@ import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
 import { clearAll, exportJSON, importJSON, toggleMastered, useStore } from "@/lib/store";
 import { loadBank } from "@/lib/data";
+import { topicInsights } from "@/lib/learningInsights";
 
 export default function WrongPage() {
   const st = useStore();
@@ -35,11 +36,7 @@ export default function WrongPage() {
 
   const recs = Object.values(st.rec);
   const acc = recs.length ? Math.round((recs.filter((r) => r.r).length / recs.length) * 100) : 0;
-  const weak = useMemo(() => {
-    const m: Record<string, { n: number; w: number }> = {};
-    recs.forEach((r) => r.topics.forEach((t) => { (m[t] ||= { n: 0, w: 0 }).n++; if (!r.r) m[t].w++; }));
-    return Object.entries(m).map(([t, v]) => ({ t, ...v, priority: v.w * (v.w + 1) / (v.n + 2) })).filter((x) => x.w > 0).sort((a, b) => b.priority - a.priority || b.w - a.w || a.t.localeCompare(b.t)).slice(0, 10);
-  }, [recs]);
+  const weak = useMemo(() => topicInsights(st).slice(0, 10), [st.rec, st.mastered]);
   const byUnit = useMemo(() => {
     const m: Record<string, { n: number; ok: number }> = {};
     recs.forEach((r) => { const u = r.unit ?? "未分类"; (m[u] ||= { n: 0, ok: 0 }).n++; m[u].ok += r.r; });
@@ -107,19 +104,19 @@ export default function WrongPage() {
         </section>
 
         <section className="panel">
-          <div className="panel-head"><b className="text-[0.95rem]">薄弱点</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>按错题数与样本量排序，点标签练习</span></div>
+          <div className="panel-head"><b className="text-[0.95rem]">薄弱点</b><span className="text-[0.76rem]" style={{ color: "var(--subtle)" }}>按待巩固题数与最近记录排序，点标签练习</span></div>
           <div className="p-4">
             {weak.length === 0
               ? <div className="py-6 text-center text-[0.86rem]" style={{ color: "var(--mut)" }}>暂无错题记录，继续保持。</div>
               : <div className="flex flex-wrap gap-2">
                   {weak.map((w) => (
-                    <Link key={w.t} href={`/?topic=${encodeURIComponent(w.t)}`} className="chip warn" style={{ textDecoration: "none", height: 30 }}>
-                      {w.t}<span className="num">错 {w.w}/{w.n}{w.n < 3 ? " · 样本少" : ""} ↗</span>
+                    <Link key={w.topic} href={`/?topic=${encodeURIComponent(w.topic)}`} className="chip warn" style={{ textDecoration: "none", height: 30 }}>
+                      {w.topic}<span className="num">待巩固 {w.actionable} · 最近错 {w.wrong}/{w.n}{w.n < 3 ? " · 样本少" : ""} ↗</span>
                     </Link>
                   ))}
                 </div>}
             <p className="mt-4 text-[0.76rem] leading-relaxed" style={{ color: "var(--subtle)" }}>
-              基于每题最近一次作答，优先展示错题较多的专题；样本少时仅供参考，不代表真实掌握程度。“掌握”标记不会删除作答记录。
+              基于每题最近一次作答和待巩固数量排序；已标掌握的题保留在历史统计中，但不再触发推荐。样本少时仅供参考，不代表真实掌握程度。
             </p>
           </div>
         </section>

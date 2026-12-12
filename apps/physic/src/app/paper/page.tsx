@@ -25,6 +25,8 @@ export default function PaperPage() {
   const [grade, setGrade] = useState("九上");
   const [unit, setUnit] = useState("");
   const [seed, setSeed] = useState(20250601);
+  const [allowExpansion, setAllowExpansion] = useState(false);
+  const [error, setError] = useState("");
   const [paper, setPaper] = useState<PaperResult | null>(null);
   const [loading, setLoading] = useState(false);
   const [view, setView] = useState<"paper" | "key" | "both">("paper");
@@ -38,22 +40,22 @@ export default function PaperPage() {
   const units = useMemo(() => unitsOfGrade(grade), [grade]);
   useEffect(() => { if (!units.find((u) => u.name === unit)) setUnit(units[0]?.name ?? ""); }, [units, unit]);
 
-  const gen = useCallback(async (o?: { preset: string; grade: string; unit: string; seed: number }) => {
+  const gen = useCallback(async (o?: { preset: string; grade: string; unit: string; seed: number; allowExpansion: boolean }) => {
     if (exam && !exam.submitted && !confirm("重新组卷会丢失当前考试作答，确定继续？")) return;
-    const p = o ?? { preset, grade, unit, seed };
-    setLoading(true); setExam(null);
+    const p = o ?? { preset, grade, unit, seed, allowExpansion };
+    setLoading(true); setError("");
     try {
-      const r = await apiGet(`/api/paper?preset=${p.preset}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}`) as PaperResult;
-      setPaper(r);
-      history.replaceState(null, "", `#preset=${p.preset}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}`);
-    } finally { setLoading(false); }
-  }, [preset, grade, unit, seed, exam]);
+      const r = await apiGet(`/api/paper?preset=${encodeURIComponent(p.preset)}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}&expand=${p.allowExpansion ? "1" : "0"}`) as PaperResult;
+      setPaper(r); setExam(null);
+      history.replaceState(null, "", `#preset=${encodeURIComponent(p.preset)}&grade=${encodeURIComponent(p.grade)}&unit=${encodeURIComponent(p.unit)}&seed=${p.seed}&expand=${p.allowExpansion ? "1" : "0"}`);
+    } catch { setError("组卷失败，请检查网络后重试；当前试卷保持不变。"); } finally { setLoading(false); }
+  }, [preset, grade, unit, seed, allowExpansion, exam]);
 
   useEffect(() => {
     const h = new URLSearchParams(location.hash.slice(1));
     if (h.get("seed")) {
-      const o = { preset: h.get("preset") ?? "zhongkao", grade: h.get("grade") ?? "九上", unit: h.get("unit") ?? "", seed: Number(h.get("seed")) };
-      setPreset(o.preset); setGrade(o.grade); setUnit(o.unit); setSeed(o.seed);
+      const o = { preset: h.get("preset") ?? "zhongkao", grade: h.get("grade") ?? "九上", unit: h.get("unit") ?? "", seed: Number(h.get("seed")), allowExpansion: h.get("expand") === "1" };
+      setPreset(o.preset); setGrade(o.grade); setUnit(o.unit); setSeed(o.seed); setAllowExpansion(o.allowExpansion);
       gen(o);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -91,6 +93,20 @@ export default function PaperPage() {
       } catch {
         if (!confirm("试卷字体加载失败，打印可能使用替代字体。仍要继续打印吗？")) return;
       }
+    }
+    // Load even off-screen lazy figures before printing. A failed request must
+    // not silently become a paper with missing diagrams.
+    const sheet = document.querySelector(".sheet");
+    if (!sheet) return;
+    const images = Array.from(sheet.querySelectorAll("img"));
+    for (const image of images) image.loading = "eager";
+    const loaded = await Promise.all(images.map(image => Promise.race([
+      image.decode().then(() => image.naturalWidth > 0).catch(() => false),
+      new Promise<boolean>(resolve => setTimeout(() => resolve(false), 15000)),
+    ])));
+    if (loaded.some(ok => !ok) || sheet.querySelector(".img-ph, .img-load-error")) {
+      alert("卷面有题图未能加载或待核对，请检查网络并重试图片后再打印。");
+      return;
     }
     window.print();
   };
@@ -140,6 +156,8 @@ export default function PaperPage() {
               </div>
               <span className="text-[0.74rem] leading-relaxed" style={{ color: "var(--subtle)" }}>相同参数 + 相同种子 = 同一份试卷，链接可分享。</span>
             </label>
+            {preset !== "zhongkao" && <label className="flex items-start gap-2 text-[0.78rem]" style={{color:"var(--mut)"}}><input type="checkbox" checked={allowExpansion} onChange={e => setAllowExpansion(e.target.checked)} />范围不足时允许扩展至同年级或全库（将在报告中注明）</label>}
+            {error && <p role="alert" style={{color:"var(--warn)"}}>{error}</p>}
             <div className="flex gap-2">
               <button className="btn pri flex-1" onClick={() => gen()} disabled={loading}>{loading ? "组卷中…" : "生成试卷"}</button>
               <button className="btn" onClick={share} title="复制当前试卷链接">{copied ? "已复制" : "分享"}</button>
@@ -320,14 +338,14 @@ function Sheet({ paper, view, seal, title }: { paper: PaperResult; view: "paper"
                   </div>
                 ))}
                 {!s.groups && s.items.map((it) => (
-                  <div key={it.q.id} className={"pq " + (s.type === "计算" || s.type === "实验探究" || s.type === "综合分析" ? "long" : "")}>
+                  <div key={it.q.id} className={"pq " + (s.type === "计算" || s.type === "实验填空" || s.type === "实验探究" || s.type === "综合分析" ? "long" : "")}>
                     <span className="no">{it.no}.</span>
                     <div className="min-w-0 flex-1">
                       <Html html={it.q.stem} />
                       {it.q.options.length > 0 && (
                         <div className={"opts " + optLayout(it)}>{it.q.options.map((o) => <div key={o.key} className="opt"><span className="k">{o.key}.</span><Html html={o.html} /></div>)}</div>
                       )}
-                      {["计算", "实验探究", "综合分析"].includes(s.type) && <div className={"space " + (s.type === "计算" ? "lg" : "")} />}
+                      {["计算", "实验填空", "实验探究", "综合分析"].includes(s.type) && <div className={"space " + (s.type === "计算" ? "lg" : "")} />}
                       {s.type === "作图" && <div className="space" />}
                     </div>
                     <span className="whitespace-nowrap text-[9pt]">（{it.score}分）</span>
