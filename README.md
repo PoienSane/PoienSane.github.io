@@ -32,7 +32,7 @@ npm run build:site  # 生成 dist 并发布到仓库根 chess/
 
 ### /physic
 
-初中物理真题库，5,239 道题，纯静态托管（原 Next.js + PostgreSQL 服务端形态已改造为构建期 JSON + 浏览器端筛选）。题库、组卷、错题本、数据后台四个页面；A4 试卷可在浏览器「打印 → 另存为 PDF」。
+初中物理真题库，7,282 道题，纯静态托管（原 Next.js + PostgreSQL 服务端形态已改造为构建期 JSON + 浏览器端筛选）。题库、组卷、错题本、数据后台四个页面；A4 试卷可在浏览器「打印 → 另存为 PDF」。
 
 ```bash
 cd apps/physic
