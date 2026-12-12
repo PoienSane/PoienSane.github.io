@@ -1,0 +1,27 @@
+{
+  "6a1e6ac66d405a4758cf91b154ea3825": {
+    "fingerprint": "06f4721be92970d998b080bf4a593a87296bc1dbde17fc995b199073b157e28d",
+    "evidence": "人工核对题图：砝码及游码为174 g，量筒排开20 mL，密度8.7 g/cm³，即8.7×10³ kg/m³；题干单位及答案上标在来源中丢失。空位本身仍需核对。",
+    "edits": [
+      {"field":"stem","before":"$kg/m3$","after":"$\\mathrm{kg/m^{3}}$"},
+      {"field":"answer","before":"$8.7\\times 103$","after":"$8.7\\times 10^{3}$"}
+    ]
+  },
+  "66c232fd98c548bf5a56874b24b14b5b": {
+    "fingerprint": "b4a2543de7aa846cfe66637ebe980d16700677699708dba1d8b29f704c13a120",
+    "evidence": "逐一核对题图和答案图：仅控制灯L1的开关标为S1，题干和解析中的单独S丢失了下标和公式定界符。",
+    "edits": [
+      {"field":"stem","before":"S只控制","after":"$S_{1}$只控制"},
+      {"field":"answer","before":"S只控制","after":"$S_{1}$只控制"}
+    ]
+  },
+  "dd25d6cdbc935163a6d6f5ee4e49e79f": {
+    "fingerprint": "869d9ed9a0d3b6dbe0bde003b0d6a1b96fb33e0fdeca089ecd4f1941d268b588",
+    "evidence": "人工核对题图与数据：球体积为400×1.5=600 cm³，漂浮时排水对应质量400×4.5=1800 g，密度3 g/cm³，即3×10³ kg/m³；题干面积、密度单位及答案上标在来源中丢失。",
+    "edits": [
+      {"field":"stem","before":"$400\\,\\mathrm{cm}2$","after":"$400\\,\\mathrm{cm^{2}}$"},
+      {"field":"stem","before":"$kg/m3$","after":"$\\mathrm{kg/m^{3}}$"},
+      {"field":"answer","before":"$3\\times 103$","after":"$3\\times 10^{3}$"}
+    ]
+  }
+}
