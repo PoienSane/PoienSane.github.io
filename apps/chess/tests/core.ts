@@ -244,6 +244,20 @@ const saved = JSON.stringify({version:1,startFen:START_FEN,plies:[e4],redo:[],hu
 assert.equal(parseSavedGame(saved)?.plies[0].fenAfter,e4.fenAfter);
 assert.equal(parseSavedGame(JSON.stringify({version:1,startFen:START_FEN,plies:[{uci:'e2e5'}],redo:[],humanColor:'w'})),null);
 assert.equal(parseSavedGame('{broken'),null);
+import { reviewKey, snapshotAnalysis } from '../src/lib/sessionAnalysis';
+const reviewCacheKey=reviewKey(START_FEN,['e2e4'],10,32);
+const savedReview={cls:'good' as const,loss:1,wpBefore:52,wpAfter:51,depthBefore:10,depthAfter:10,bestUci:'d2d4',bestSan:'d4'};
+const analysis = snapshotAnalysis(new Map([[fenKey(START_FEN),rec(12,40)]]),new Map([[reviewCacheKey,savedReview]]),START_FEN,[e4],[]);
+const restored=parseSavedGame(JSON.stringify({version:1,startFen:START_FEN,plies:[e4],redo:[],humanColor:'w',analysis}));
+assert.equal(restored?.analysis.evaluations[0].lines[0].pv[0],'e2e4');
+assert.equal(restored?.analysis.reviews[0][1].bestUci,'d2d4');
+const damaged=JSON.parse(JSON.stringify(analysis)); damaged.evaluations[0].lines[0].pv=['e2e5']; damaged.reviews[0][1].loss=-100;
+const safe=parseSavedGame(JSON.stringify({version:1,startFen:START_FEN,plies:[e4],redo:[],humanColor:'w',analysis:damaged}));
+assert.equal(safe?.plies.length,1); assert.equal(safe?.analysis.evaluations.length,0); assert.equal(safe?.analysis.reviews.length,0);
+assert.equal(parseSavedGame(saved)?.analysis.evaluations.length,0);
+assert.equal(parseSavedGame(JSON.stringify({version:1,startFen:START_FEN,plies:[e4],redo:[],humanColor:'w',view:0}))?.view,0);
+assert.equal(parseSavedGame(JSON.stringify({version:1,startFen:START_FEN,plies:[e4],redo:[],humanColor:'w',view:99}))?.view,null);
+
 const clock = {control:'3+2',w:1000,b:1000,increment:2000,running:'w' as const,since:100,expired:null};
 assert.equal(remaining(clock,500).w,600); assert.equal(remaining(clock,1200).expired,'w');
 assert.equal(clockText(60001),'1:01');

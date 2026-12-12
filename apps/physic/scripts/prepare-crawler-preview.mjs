@@ -42,7 +42,24 @@ for (const name of unique) {
 fs.mkdirSync(path.join(target,'data'), { recursive:true });
 fs.mkdirSync(path.join(target,'img'), { recursive:true });
 for (const name of unique) fs.copyFileSync(path.join(stage,'images',name),path.join(target,'img',name));
-fs.writeFileSync(path.join(target,'data','questions.json'), JSON.stringify(rows));
+const fullJson = JSON.stringify(rows);
+fs.writeFileSync(path.join(target,'data','questions.json'), fullJson); // compatibility/export
+// Content-versioned index + detail buckets prevent old clients from mixing releases.
+const version = crypto.createHash('sha256').update(fullJson).digest('hex').slice(0,20);
+const buckets = new Map();
+const compact = rows.map(q => {
+  const bucket = q.id.slice(8,10);
+  if (!buckets.has(bucket)) buckets.set(bucket, []);
+  buckets.get(bucket).push({id:q.id,answer:q.answer,analysis:q.analysis,ans_text:q.ans_text || '',images:q.images || []});
+  // Keep a missing-answer-image sentinel so paper eligibility cannot hide it.
+  const placeholder = /class\s*=\s*["'][^"']*\bimg-ph\b|题图(?:暂未导入|待核对)/i.test((q.answer||'')+' '+(q.analysis||''));
+  return {...q, answer:placeholder ? '<span class="img-ph">题图待核对</span>' : '', analysis:'', ans_text:'', images:[]};
+});
+const detailDir = path.join(target,'data','details',version);
+fs.mkdirSync(detailDir,{recursive:true});
+for (const [bucket, details] of buckets) fs.writeFileSync(path.join(detailDir,`${bucket}.json`),JSON.stringify(details));
+fs.writeFileSync(path.join(target,'data',`questions-index-${version}.json`),JSON.stringify(compact));
+fs.writeFileSync(path.join(target,'data','questions-manifest.json'),JSON.stringify({format:1,version,count:rows.length}));
 // Never reuse legacy-bank statistics when publishing the crawler bank.
 const hasFlag = (q, name) => Array.isArray(q.quality_flags) && q.quality_flags.includes(name);
 const topics = new Map();

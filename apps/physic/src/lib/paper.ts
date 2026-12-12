@@ -3,7 +3,7 @@
  * 每条大题保持完整，不拼接无关材料。选择规则和难度均为启发式，不能替代人工审题。
  * 题型或范围不足时显示缺口；不把缺题分数分摊到其他部分。固定种子可复现。
  */
-import { loadBank } from "./data";
+import { loadBank, hydrateQuestions } from "./data";
 import { experimentSignals, endingBlankSignals } from "./challenge";
 import { GRADES, unitsOfGrade } from "./units";
 import type { Q, PaperResult, PaperSection, PaperGroup, PaperItem } from "./types";
@@ -24,6 +24,7 @@ interface Row {
 }
 
 let pool: Row[] | null = null;
+const contentDefects = new Set(["needs_review_image", "needs_review_physics", "needs_review_choice_structure", "needs_review_choice_answer", "needs_review_choice_transcription_stale", "needs_review_blank_count", "needs_review_missing_value", "needs_review_power_notation", "needs_review_formula_fallback", "needs_review_formula_invalid", "needs_review_formula_unbalanced", "needs_review_unsupported_markup", "needs_review_answer_leak", "needs_review_answer_leak_separated", "needs_review_type"]);
 
 async function getPool(): Promise<Row[]> {
   if (!pool) {
@@ -216,7 +217,6 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     if (!spec.types.includes(r.type)) return false;
     // A known content defect cannot become a usable paper question merely by
     // receiving a lower weight; report a shortage instead of leaking or guessing.
-    const contentDefects = new Set(["needs_review_image", "needs_review_physics", "needs_review_choice_structure", "needs_review_choice_answer", "needs_review_choice_transcription_stale", "needs_review_blank_count", "needs_review_missing_value", "needs_review_power_notation", "needs_review_formula_fallback", "needs_review_formula_invalid", "needs_review_formula_unbalanced", "needs_review_unsupported_markup", "needs_review_answer_leak", "needs_review_answer_leak_separated", "needs_review_type"]);
     if (r.q.quality_flags.some(f => contentDefects.has(f))) return false;
     // Legacy banks may contain missing-image placeholders without quality flags.
     // Exclude them in all printed fields, including answer and analysis.
@@ -425,6 +425,10 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
     sections.push({ title: b.spec.title, type: b.spec.variant === "fillExperiment" ? "实验填空" : b.spec.types[0], each, unit: "item", items,
       ...(b.spec.variant ? { blanks: b.rows.reduce((sum, r) => sum + r.blanks, 0) } : {}) });
   }
+
+  // Only selected questions need the full answer and analysis payload.
+  const hydrated = new Map((await hydrateQuestions(chosen.map(r => r.q))).map(q => [q.id, q]));
+  for (const section of sections) for (const item of section.items) item.q = hydrated.get(item.q.id) ?? item.q;
 
   /* ---------------- 报告 ---------------- */
 

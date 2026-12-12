@@ -1,0 +1,299 @@
+[
+  {
+    "source_order": 31,
+    "id": "crawler_92c8da553e78c4a17d58819bd4b37a43",
+    "source_record_sha256": "8becfc60baccd05369b0d5e5854729ee065e9d8a6469f3ff123246751ef76ecd",
+    "manual_type": "计算",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 3,
+    "manual_tags": [
+      "并联电路",
+      "欧姆定律",
+      "电流表读数",
+      "支路电流"
+    ],
+    "reasoning": "I₂=12/30=0.4 A，已知干路电流大于0.4 A，图示应选3A量程读2A；I₁=1.6A，R₁=7.5Ω。",
+    "issues": [],
+    "source_images_read": 6,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 32,
+    "id": "crawler_eb2b471de1d56b8c1032971dc76c7842",
+    "source_record_sha256": "79dd553524529d7e3c1a88f62fa6701cc0039122048e2b0a87e536806b18342e",
+    "manual_type": "计算",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 4,
+    "manual_tags": [
+      "密度计算",
+      "液体压强",
+      "固体压强",
+      "浸没排水",
+      "压力变化"
+    ],
+    "reasoning": "质量2kg；以g=9.8计水底压强1960Pa；若能完全放入且不溢水，地面最大压强2940Pa。",
+    "issues": [
+      "解析中无端写“质量为0.2千克”，与甲2kg矛盾；题干未给容器高度，能否浸没及不溢水不能确认；g值需注明。"
+    ],
+    "source_images_read": 5,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 33,
+    "id": "crawler_5e34f03c4f2c7ba7ea84c69fd4aebd6d",
+    "source_record_sha256": "7651ae396ca2a9d629ae27c90e4ea99b673d8cbdce5f95272f522f4976402fb0",
+    "manual_type": "实验探究",
+    "manual_visible_blanks": 6,
+    "manual_difficulty": 5,
+    "manual_tags": [
+      "固体压强",
+      "圆柱体压强",
+      "控制变量",
+      "沙面凹陷",
+      "实验数据分析"
+    ],
+    "reasoning": "依序为无关、显著、1和9或4和8、4/5/6或7/8/9、比较两组、不能；观察只能建立凹陷程度的定性联系。",
+    "issues": [
+      "原标签电功率错误；解析将1、7比较称“不是成倍数增大”且混淆压力与作用效果；模型p=ρgh本身可以推导定量正比，需明确实验数据不足以独立证明该定量关系。"
+    ],
+    "source_images_read": 0,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 34,
+    "id": "crawler_4ed4cc5a8013dd802176c1d6c4fcb3cb",
+    "source_record_sha256": "1c281a16041cfd4043d1a2e61e42b28cf9d5b61668aa32189d60839649ff661c",
+    "manual_type": "填空",
+    "manual_visible_blanks": 4,
+    "manual_difficulty": 2,
+    "manual_tags": [
+      "天平调平",
+      "液体压强计",
+      "U形管高度差",
+      "密度计"
+    ],
+    "reasoning": "图中指针向右故螺母向左；压强计看液面高度差；第三图密度计测液体密度。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 35,
+    "id": "crawler_eb7cbd407bc14c2734cb8ea63e9cba57",
+    "source_record_sha256": "c90ac389afa38377715fea378120790abbf3378ba86bf1ae2f86019250b78fc1",
+    "manual_type": "计算",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 5,
+    "manual_tags": [
+      "欧姆定律",
+      "串联电路",
+      "滑动变阻器",
+      "电表量程",
+      "电路安全范围"
+    ],
+    "reasoning": "R₂=25Ω，电源18V；B=10Ω，电流表0–0.6A、电压表0–15V，R₂范围20–50Ω。C虽可达到3A表满刻度，但超变阻器2A额定值。",
+    "issues": [
+      "原解析排除4Ω仅用最大电流4.5A大于3A不充分：可通过调节限流；真正排除依据是电流表3A满刻度超过变阻器2A额定电流。"
+    ],
+    "source_images_read": 19,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 36,
+    "id": "crawler_d93ad02601abaf2d5eeb7dc4a4fd7507",
+    "source_record_sha256": "5f2ba5a521e817bd3195f5cbc1d52e4320b1b9ae65fcbda5fa78a5cb59cbec8a",
+    "manual_type": "实验探究",
+    "manual_visible_blanks": 4,
+    "manual_difficulty": 2,
+    "manual_tags": [
+      "并联电路电压",
+      "电压表使用",
+      "实验安全",
+      "实验数据归纳"
+    ],
+    "reasoning": "连接前断开、表并联、不能超量程；AD、BD、CD均1.5V说明并联支路电压与电源两端电压相等。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 37,
+    "id": "crawler_63e4c53778311a5236eb46a01340f787",
+    "source_record_sha256": "0053c34f9ecb8ece489155f5b004816093eb74eac6e474adf3a7a64520d6b5b9",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 2,
+    "manual_tags": [
+      "液化",
+      "白气",
+      "空气柱振动",
+      "声音音调"
+    ],
+    "reasoning": "白气是水蒸气液化形成的小液滴；水位上升空气柱缩短，音调升高。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 38,
+    "id": "crawler_c296af52465b204999142fa955ce8b2a",
+    "source_record_sha256": "3847f5357940d9f1d685dfd3aaeedd3e4a55d19718190c90b7bfdf59f59bd6b5",
+    "manual_type": "填空",
+    "manual_visible_blanks": 1,
+    "manual_difficulty": 1,
+    "manual_tags": [
+      "摩擦起电",
+      "静电吸引",
+      "电荷"
+    ],
+    "reasoning": "摩擦使气球带电，能够吸引轻小物体，易拉罐发生运动。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 39,
+    "id": "crawler_aaab9d5bcc6857b0f6c767a901023660",
+    "source_record_sha256": "e91ee162290c79eae26df0a16dcb225cc451ff4b328ea2d6b3308a591e01c5af",
+    "manual_type": "实验探究",
+    "manual_visible_blanks": 4,
+    "manual_difficulty": 3,
+    "manual_tags": [
+      "伏安法测电阻",
+      "欧姆定律",
+      "滑动变阻器",
+      "电流表接线",
+      "电压表读数"
+    ],
+    "reasoning": "原理R=U/I；滑片B端接入最大电阻；电流表反偏为正负接线柱接反；15V量程读4.5V，R=15Ω。",
+    "issues": [],
+    "source_images_read": 7,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 40,
+    "id": "crawler_bccea624d0a8b2548ba364475b36bf91",
+    "source_record_sha256": "689874cb54e6f2160d760d1adfe688336c2f4cd1ded7a24f018a2f349b64cf5d",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 1,
+    "manual_tags": [
+      "重力势能",
+      "动能",
+      "机械能转化",
+      "水力发电"
+    ],
+    "reasoning": "提高水位增加重力势能，放水下落时重力势能转化为动能。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 41,
+    "id": "crawler_4009b98ef148a180b38733d1558676b8",
+    "source_record_sha256": "a243e1d874b9f49508f61fa65d1ddd1f43ff2ed797d047164b010ec5649ec67a",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 1,
+    "manual_tags": [
+      "内能利用",
+      "热传递",
+      "内能做功"
+    ],
+    "reasoning": "内能可用于加热物体，也可做功转化成其他形式能量。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 42,
+    "id": "crawler_6beb73bff531dae4ecc2f1b3726ed95b",
+    "source_record_sha256": "fce15aa688e8d7e09b696f8d6464c2fec89f20af8b07f30a5deb1bce762d5a48",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 2,
+    "manual_tags": [
+      "燃料热值",
+      "燃烧放热",
+      "热值性质",
+      "热量计算"
+    ],
+    "reasoning": "热值与质量无关仍为1.2×10⁷ J/kg；5kg完全燃烧放热6×10⁷J。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 43,
+    "id": "crawler_4bb4145bfe0b4464b6b2c1ae28b94188",
+    "source_record_sha256": "0dcf9de4060a54b391c62d7d9e1f932862594d9ed439b5e7257df03601fe1a68",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 2,
+    "manual_tags": [
+      "动能",
+      "重力势能",
+      "弹性势能",
+      "机械能"
+    ],
+    "reasoning": "火车有动能，拉长橡皮筋有弹性势能，下落伞兵有动能和重力势能。",
+    "issues": [
+      "来源断言地面火车“没有重力势能”忽略重力势能零点选取及质心高度，需修正文案。"
+    ],
+    "source_images_read": 0,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 44,
+    "id": "crawler_a8ab72733715aeb53189ee386e8efb91",
+    "source_record_sha256": "a79c5e3ce7942efc01c66bbd89c863e5e8d76ebc49ee36e0b9dba7c058a81533",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 1,
+    "manual_tags": [
+      "电流形成",
+      "电荷定向移动",
+      "电流方向",
+      "电源正负极"
+    ],
+    "reasoning": "电荷定向移动形成电流；外电路常规电流方向由正极到负极。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  },
+  {
+    "source_order": 45,
+    "id": "crawler_40773a03d6c7773a02b1d23faac1dc2a",
+    "source_record_sha256": "6f914681c74aa526d53727c639899cd8868512deba198ac7be29ac894408b7f4",
+    "manual_type": "填空",
+    "manual_visible_blanks": 4,
+    "manual_difficulty": 2,
+    "manual_tags": [
+      "内能改变",
+      "热传递",
+      "做功",
+      "能量转化与转移"
+    ],
+    "reasoning": "热传递是内能从高温处向低温处转移；做功是内能与其他形式能量转化。",
+    "issues": [
+      "来源“从一个物体转移到另一个物体”未限定高温向低温，且未涵盖同一物体不同部分；需完善。"
+    ],
+    "source_images_read": 0,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题检查源题干、答案、解析及来源图片；尚未修改生产题。"
+  }
+]

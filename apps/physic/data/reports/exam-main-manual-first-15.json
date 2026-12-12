@@ -1,0 +1,326 @@
+[
+  {
+    "source_order": 1,
+    "id": "crawler_58d20528a9de9112cccb687fedd3c3cb",
+    "source_record_sha256": "9dac63c3a72aad5296a8c41ab77c265c9771f42710adacdec2fb4b40ce06aa61",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 1,
+    "difficulty_evidence": "两个空依次为正、负；一步判断，L1。",
+    "manual_tags": [
+      "电荷相互作用",
+      "同种电荷相斥",
+      "异种电荷相吸",
+      "带电体判断"
+    ],
+    "reasoning": "B正、C负；题目明确三个小球均带电，排除吸引中性体的歧义。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 2,
+    "id": "crawler_0e61b443543588cf693e216d69a949c3",
+    "source_record_sha256": "2e94422e5a2354de1f4f907d0afd8d1ab7bc85226e9c790a6f30faf5e6acf6bd",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "需先判平衡再计算两种力的功，L2。",
+    "manual_tags": [
+      "二力平衡",
+      "匀速直线运动",
+      "机械功计算",
+      "功的方向",
+      "生活中的机械运动"
+    ],
+    "reasoning": "水平方向平衡，F=5300 N；W=Fs=318000 J；重力与位移垂直，重力做功0。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 3,
+    "id": "crawler_9d24623a0998e00bdec7b6aa5b0c9226",
+    "source_record_sha256": "bfc4bad29a95d6399e5c4ccefdfcd0de828a44e59dddcc6d35e3ff98770d7f25",
+    "manual_type": "填空",
+    "manual_visible_blanks": 1,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "单公式代入，L2。",
+    "manual_tags": [
+      "比热容",
+      "热量计算",
+      "温度变化",
+      "水的加热",
+      "家庭生活情境"
+    ],
+    "reasoning": "采用水的常用比热容4.2×10³ J/(kg·℃)，Q=cmΔt=4.2×10⁶ J。",
+    "issues": [
+      "原题未直接给出水的比热容，依赖常用物理常量；原解析出现 t_{} 空下标，公式需核查，不能静默补造。"
+    ],
+    "source_images_read": 0,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 4,
+    "id": "crawler_0a71644ce0087253ebf8c0719f09c320",
+    "source_record_sha256": "26ef1c06cb6cbc5066302db6163c16ce7b5c15cd0e7c3c68fcb1a5e18e2be81b",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "需要对同一电路的两个开关状态辨认，L3。",
+    "manual_tags": [
+      "串联电路电压规律",
+      "电压表测量对象",
+      "开关切换",
+      "电路识图",
+      "电压计算"
+    ],
+    "reasoning": "查看原电路图：S1闭S2断时表跨L1，示数3 V；S1断S2闭时表跨电源，电压4.5 V；L2两端为1.5 V。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 5,
+    "id": "crawler_733fcac3146111bb12e1e1f5de7cd807",
+    "source_record_sha256": "e852fb23e9f79efc762ea5195d4364eef44f892611cb4da118bac82de035028e",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "两步欧姆定律代入并辨识电阻不随电压电流变化，L2。",
+    "manual_tags": [
+      "欧姆定律",
+      "电阻的性质",
+      "电压与电流",
+      "比例计算"
+    ],
+    "reasoning": "原解析两张公式图分别为U/I和6V/0.3A；R=20 Ω，电流0.1 A时U=2 V。",
+    "issues": [],
+    "source_images_read": 2,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 6,
+    "id": "crawler_4baf672faa38b3e84be9c72cf128174b",
+    "source_record_sha256": "d37e0ec276687b3a40493179c076bc3596b7be0295a1a11aa6e637808efe17c5",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "需联系高度、速度及机械能，L2。",
+    "manual_tags": [
+      "动能影响因素",
+      "重力势能",
+      "机械能转化",
+      "卫星椭圆轨道",
+      "航天情境"
+    ],
+    "reasoning": "理想无动力椭圆轨道从近地点至远地点：速度减小、动能减小、重力势能增大，三个空为减小、增大、减小。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 7,
+    "id": "crawler_8d084b6a997ce59981e0f9b1cc502349",
+    "source_record_sha256": "479ff87a291cce15af172dab7c122ba910de6e5a72890825f36f4db3444750d8",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "需辨识滑变接线并结合磁性与亮度，L3。",
+    "manual_tags": [
+      "电磁铁磁性",
+      "滑动变阻器",
+      "串联电流",
+      "灯泡亮度",
+      "电路识图"
+    ],
+    "reasoning": "原图显示滑片连线及b端接入；向b移动接入电阻变小，电流增大，磁性增强、灯变亮。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 8,
+    "id": "crawler_9b51ae485ea7913af0c5c148353928a7",
+    "source_record_sha256": "60bb15cb4191991df325ae0c2b79f3572585baefe731b920bc58f0f493f5db68",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "涉及绕向与外部磁场，L3。",
+    "manual_tags": [
+      "安培定则",
+      "通电螺线管",
+      "磁场方向",
+      "小磁针指向",
+      "电磁识图"
+    ],
+    "reasoning": "放大原电源与线圈图：正极接左；按照图中绕线，来源给线圈左S、右N。小磁针位于线圈正上方，外部磁场由N指向S，小磁针N极应指向左。",
+    "issues": [
+      "来源答案将小磁针左端判S；按图及外部磁场方向疑应为N，线圈绕向和低分辨率图需再次独立核验；禁止自动判分和组卷。"
+    ],
+    "source_images_read": 1,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 9,
+    "id": "crawler_0177c27ef8b550ae5fabcffc816f0587",
+    "source_record_sha256": "13547795d87eebab3d4d5e35a4e633b8a05873047e1638073afb2518d2f38849",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "概念辨析，L2；不是确认D正确。",
+    "manual_tags": [
+      "磁性材料",
+      "磁体吸引物质",
+      "磁化",
+      "生活材料辨析"
+    ],
+    "reasoning": "原答案为D，但D原文“只含有磁性材料”不能由被吸引推出；硬币也可能含非磁性材料，A/B/C亦不成立。",
+    "issues": [
+      "原题选项不严谨、无可确定正确选项；建议将D“只含有”改为“含有”，但未经确认不更改原文或自动判分。"
+    ],
+    "source_images_read": 0,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 10,
+    "id": "crawler_4ba8b6165c27f085a046501e890a1d3e",
+    "source_record_sha256": "5940c4e0d3f311a2da27375a22c966a62c268287a210acf1c5a909ff720d05d5",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "需识图并结合总功、有用功和功率，L3。",
+    "manual_tags": [
+      "滑轮组",
+      "功率计算",
+      "机械效率",
+      "有用功与总功",
+      "滑轮组识图"
+    ],
+    "reasoning": "核图有三段承重绳，s=3h=3 m，总功600 J，功率120 W，有用功450 J，机械效率75%；解析三张公式图与之相符。",
+    "issues": [],
+    "source_images_read": 4,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 11,
+    "id": "crawler_9f154dedeb408232685318fbdd74f9c9",
+    "source_record_sha256": "28d29924a500451e40545a11701c2aac646e2bbf75c8201354fe39550d4879d5",
+    "manual_type": "实验探究",
+    "manual_visible_blanks": 5,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "变量控制、实验现象与选项判断，L3。",
+    "manual_tags": [
+      "探究动能影响因素",
+      "控制变量法",
+      "转换法",
+      "实验方案比较",
+      "超载超速安全"
+    ],
+    "reasoning": "查看实验图和答案图：比较甲丙研究质量，比较甲乙研究速度；小问（3）选C。共五空，原分类电功率不符题意。",
+    "issues": [],
+    "source_images_read": 2,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 12,
+    "id": "crawler_b7495555977ea6b956f4875460e897af",
+    "source_record_sha256": "15107d98a102b3bdc6f50824eea365ecb9d8cf1ff473d159177847d848652412",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "需区别功与功率并识别条件不足，L3。",
+    "manual_tags": [
+      "机械功计算",
+      "功率与时间",
+      "力与位移",
+      "斜面与水平面",
+      "实验对照"
+    ],
+    "reasoning": "三图拉力沿位移，F和s相同，功均Fs，故C、D不对；A、B比较功率必须知道对应时间。来源以摩擦大小直接断言甲用时最短，但题目未规定初始速度或完整运动条件。",
+    "issues": [
+      "来源给A缺少必要条件；不能仅由题中信息确定功率快慢，不可作为有确定答案的单选题。"
+    ],
+    "source_images_read": 2,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 13,
+    "id": "crawler_cbabcf43ff93997009b08b141c291e04",
+    "source_record_sha256": "35c6bdb10d2489c8cd8b589a4b52d5a08d5702cf5ab3fdf2896e063e7668df5e",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "结合功的原理、效率与受力，L3。",
+    "manual_tags": [
+      "斜面",
+      "机械效率",
+      "功的原理",
+      "摩擦力计算",
+      "匀速运动"
+    ],
+    "reasoning": "依据答案图并独立计算：理想最小推力Gh/s=150 N；实际效率600/(200×4)=75%；沿斜面平衡摩擦力200−150=50 N。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 14,
+    "id": "crawler_388fa5c773ecd1201dd5780c99e0e8fc",
+    "source_record_sha256": "10872ff0a6523fce9e398f4d71e8de5f982e61e1954b150acc5a8ba2656b44e2",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "直接单位辨识，L2。",
+    "manual_tags": [
+      "功率单位",
+      "功和能量单位",
+      "单位换算",
+      "公式量纲",
+      "物理量辨识"
+    ],
+    "reasoning": "答案图显示J/s为功率、W·s为功、N·m/s为功率；W·s也是能量的单位，题目表述可以接受能量。",
+    "issues": [
+      "来源仅写“功”，W·s同为能量单位；判分应接受合理等价表述。"
+    ],
+    "source_images_read": 1,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 15,
+    "id": "crawler_5af60393a53781e0f91b22d30e93465d",
+    "source_record_sha256": "5b0e21078460f2cb24f764222844b2ba018aecfafabd1d0838141ee4ef8b5abf",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "比较摩擦方式及动定滑轮省力效果，L3。",
+    "manual_tags": [
+      "定滑轮与动滑轮",
+      "滚动摩擦",
+      "省力机械",
+      "滑轮受力",
+      "方案比较"
+    ],
+    "reasoning": "逐一查看四张选项图及答案图：A滑动摩擦，B滚动加定滑轮，C滚动加动滑轮，D直接拉滚动；在相同条件和理想滑轮假设下C最省力。",
+    "issues": [
+      "题目未明说滑轮质量及摩擦忽略，按初中理想滑轮约定作答。"
+    ],
+    "source_images_read": 5,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  }
+]

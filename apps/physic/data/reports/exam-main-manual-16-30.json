@@ -1,0 +1,316 @@
+[
+  {
+    "source_order": 16,
+    "id": "crawler_b1c89ea67860c399f031130558a7db99",
+    "source_record_sha256": "6bab2284221447a0168ac5a653caf71e81356feba28471a3c856e184a8784674",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "需区别开路与短路，L2。",
+    "manual_tags": [
+      "家庭电路故障",
+      "开路与短路",
+      "导线绝缘损坏",
+      "安全用电"
+    ],
+    "reasoning": "灯丝或导线断开、接线松动属于开路；图中两根导线裸露接触，火零线短接为短路。",
+    "issues": [],
+    "source_images_read": 2,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 17,
+    "id": "crawler_9d90b77e5bc9c2928fceca4da2b1bc20",
+    "source_record_sha256": "ac34d29b74f971aeb4fe31d0f423c4985e2a30642a451fda831a02c9444cd95a",
+    "manual_type": "实验探究",
+    "manual_visible_blanks": 9,
+    "manual_difficulty": 5,
+    "difficulty_evidence": "五个子任务涉及数据纠错、动态力臂和图像，L5。",
+    "manual_tags": [
+      "杠杆平衡条件",
+      "力臂与力的方向",
+      "实验数据纠错",
+      "图像分析",
+      "多力杠杆",
+      "测量杆的重力"
+    ],
+    "reasoning": "原图及答案图核对：（1）水平、力臂、平衡螺母向左调；（2）第1组有错，实际力臂5 cm小于记录20 cm；（3）力臂变小示数变大；（4）D；（5）x=0.8 m时F=10 N，杆重10 N。",
+    "issues": [
+      "来源解析比较值处写“5cm＜10cm”，实际动力臂记录是20cm；不改来源，需修正文案。"
+    ],
+    "source_images_read": 2,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 18,
+    "id": "crawler_46924719ee47a7c6fa32b049f80091fd",
+    "source_record_sha256": "a883a4e256e38fe6af923f8de7094ec228f34095233abcaf80cce610819b7fd1",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "需判断传播方向及折射规律，L3。",
+    "manual_tags": [
+      "光的折射",
+      "水中物体视深",
+      "折射角与入射角",
+      "光路可逆",
+      "图像辨析"
+    ],
+    "reasoning": "逐幅看示意图及答案图：水中光射向空气，折射角大于入射角；D箭头从水中射向空气且符合偏折。",
+    "issues": [],
+    "source_images_read": 6,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 19,
+    "id": "crawler_494b7e90a8bb2aeda8539e537e5e7fbc",
+    "source_record_sha256": "169f0b4c0c4b280ffd05890a2fbd53792e6c07d429f81f614eca5bb59afbc2fd",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 1,
+    "difficulty_evidence": "直接概念判断，L1。",
+    "manual_tags": [
+      "音调",
+      "频率",
+      "琴弦松紧",
+      "乐器发声",
+      "声音特征"
+    ],
+    "reasoning": "琴弦松紧影响振动频率，改变音调；答案图D。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 20,
+    "id": "crawler_79193a2f3a2ec3729453c2431530516b",
+    "source_record_sha256": "f9b47b5d7b8713d0930ad279f79784bd33db683ca127e2b4ea0943ccbdb8e3e4",
+    "manual_type": "填空",
+    "manual_visible_blanks": 3,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "需要电路及开断状态分析，L3。",
+    "manual_tags": [
+      "串联电路",
+      "电压表测量对象",
+      "串联电流",
+      "断路电压",
+      "开关状态分析"
+    ],
+    "reasoning": "核对图：S闭合时表跨L2，故L2=1V、两灯电流相等；S断开后理想电压表与两灯串接，读数趋于电源电压3V，故变大。",
+    "issues": [
+      "断开后的3V以理想电压表及灯泡有有限电阻为常规近似，需呈现前提。"
+    ],
+    "source_images_read": 1,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 21,
+    "id": "crawler_0fcdf2922a77126a2f6c525682e2548d",
+    "source_record_sha256": "43b643fbebe145b07978d0c3296c83cd4b1d196cfc5c75d643e08ff8922adcc6",
+    "manual_type": "实验探究",
+    "manual_visible_blanks": 10,
+    "manual_difficulty": 4,
+    "difficulty_evidence": "多步骤控制变量、热损失分析，L4。",
+    "manual_tags": [
+      "燃料热值比较",
+      "控制变量法",
+      "转换法",
+      "水温变化",
+      "实验热损失",
+      "装置安装顺序"
+    ],
+    "reasoning": "查看题图和答案图：先固定B；水和燃料质量相等；用水温升反映吸热；控制变量、燃料种类、散热；小明；煤油；热值计算不可靠，存在散热与不完全燃烧。",
+    "issues": [],
+    "source_images_read": 2,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 22,
+    "id": "crawler_f3d0ead40accfc489b74a15d65b2f152",
+    "source_record_sha256": "e8c90a5926ff10f000a25226960889b511f9fe8b3ae662a648a0913820796704",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 1,
+    "difficulty_evidence": "基本仪表操作，L1。",
+    "manual_tags": [
+      "电流表量程",
+      "电压表量程",
+      "试触法",
+      "安全测量"
+    ],
+    "reasoning": "未知量程先选较大量程并试触，再视情况选小量程；答案较大、试触。",
+    "issues": [],
+    "source_images_read": 0,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 23,
+    "id": "crawler_b7a2e37e012acf15b3543a1135fb2011",
+    "source_record_sha256": "39d27123424120d1c7f67bebfec0b850b1894a654ffc05ecd46a8895ba86916a",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "仪表接线与串联比例综合，L3。",
+    "manual_tags": [
+      "串联电流",
+      "电压表量程",
+      "电压与电阻关系",
+      "欧姆定律",
+      "实物电路识图"
+    ],
+    "reasoning": "放大原图：两电压表分别接3V和15V量程且均指中点，电压1.5V和7.5V；同一串联电流下R1<R2，C。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 24,
+    "id": "crawler_2f175737cf3800eb39d1098874ca24c6",
+    "source_record_sha256": "f9d072b850c3ea4619f01e4b51f064457f6c891216031c305602e25142697156",
+    "manual_type": "填空",
+    "manual_visible_blanks": 1,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "选择正确量程并读数，L2。",
+    "manual_tags": [
+      "电压表读数",
+      "量程和分度值",
+      "电学仪器"
+    ],
+    "reasoning": "3V量程看内侧刻度，原图指1.1V；与来源一致。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 25,
+    "id": "crawler_104c1d82e3ace4c28c2b09aea060e8df",
+    "source_record_sha256": "2612c519fdc04b8331edbb6b45dceafa67c624329f10aae0db117cfdf43fccd9",
+    "manual_type": "填空",
+    "manual_visible_blanks": 1,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "仪器读数，L2。",
+    "manual_tags": [
+      "电压表读数",
+      "3V量程",
+      "分度值",
+      "电学仪器"
+    ],
+    "reasoning": "原图接3V量程，内刻度读数2.4V。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 26,
+    "id": "crawler_1f0be2a9d9da473deba0e204d6b12ba0",
+    "source_record_sha256": "878f81c6344c174b28f2f25411b91c238779a7afe564d095a95bac4b2dd6855e",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 3,
+    "difficulty_evidence": "从复杂线路追踪两测量端，L3。",
+    "manual_tags": [
+      "电压表测量对象",
+      "串联电路",
+      "并联电路识别",
+      "电路识图"
+    ],
+    "reasoning": "核对原图：V1跨电源，V2跨L1；依次是电源电压和L1两端电压。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 27,
+    "id": "crawler_b2050d9d885c11400e87b30a64b31170",
+    "source_record_sha256": "937ed9eeb1a8c95deeb8ff7c4b1781eb8c171c4f6a36a315921f514d80a34d54",
+    "manual_type": "计算",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "单公式代入，L2。",
+    "manual_tags": [
+      "阿基米德原理",
+      "浮力计算",
+      "排开液体体积",
+      "密度与重力常数"
+    ],
+    "reasoning": "F浮=ρ水gV排，取ρ水=1000 kg/m³、g=9.8 N/kg得9.8N，与来源一致。",
+    "issues": [
+      "题干未明示g，结果依赖9.8 N/kg常数；若取10 N/kg得10 N，应注明常数约定。"
+    ],
+    "source_images_read": 0,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 28,
+    "id": "crawler_298bf22330290e812fbcf96b92b28a99",
+    "source_record_sha256": "a6514d94aa0d728e81fffb579e7deeac0b62248ea5a43179df18ff6068402f0d",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "识别测量对象，L2。",
+    "manual_tags": [
+      "电压表连接",
+      "并联测电压",
+      "电路识图",
+      "正负接线"
+    ],
+    "reasoning": "逐幅检查4张图：B的电压表两端分别连接L2两端；其他图不是跨L2。",
+    "issues": [],
+    "source_images_read": 4,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 29,
+    "id": "crawler_e4a5c5a4e0a7a4a8470303bb614bcd8a",
+    "source_record_sha256": "fd3ba9d1a38ac381bcd0c7dafec6a89a9c3e50b5af908a251c617f19f011c65f",
+    "manual_type": "单选",
+    "manual_visible_blanks": 0,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "追踪仪表两端，L2。",
+    "manual_tags": [
+      "电压表测量对象",
+      "串联电路",
+      "电路识图"
+    ],
+    "reasoning": "原图中电压表跨左侧L2两端，故B。",
+    "issues": [],
+    "source_images_read": 1,
+    "status": "manually_reviewed",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  },
+  {
+    "source_order": 30,
+    "id": "crawler_1abd9fcd8180c15018689f60351b4688",
+    "source_record_sha256": "5262b8f482645c2b6086389e200c4efa224f726ef70f9bffcfda7e5d3a82b25b",
+    "manual_type": "填空",
+    "manual_visible_blanks": 2,
+    "manual_difficulty": 2,
+    "difficulty_evidence": "识别接线与量程读数，L2。",
+    "manual_tags": [
+      "原电池",
+      "电压表读数",
+      "电池正负极",
+      "金属与盐水"
+    ],
+    "reasoning": "查看连线：铜接电压表3V正接线柱，锌接负接线柱，读数约0.5V；来源为0.5、铜。",
+    "issues": [
+      "第二空前缺少明确谓语，原题仅写“电压是___ V，___”；应核对原始题目是否遗漏“正极是”等文字，禁止按推测补全。"
+    ],
+    "source_images_read": 1,
+    "status": "needs_correction_or_further_review",
+    "scope": "逐题查看源题干、选项、答案与解析；有图片时查看来源清单对应的全部图片；未修改原题或发布。"
+  }
+]

@@ -6,26 +6,71 @@ import type { Q } from "./types";
 import { BASE_PATH } from "./base";
 
 let bank: Q[] | null = null;
+let sortedBank: Q[] | null = null;
 let pending: Promise<Q[]> | null = null;
+let version: string | null = null;
+type Detail = Pick<Q, "id" | "answer" | "analysis" | "ans_text" | "images">;
+const detailCache = new Map<string, Map<string, Detail>>();
+const detailPending = new Map<string, Promise<Map<string, Detail>>>();
 
+async function json(path: string): Promise<unknown> {
+  const response = await fetch(`${BASE_PATH}/data/${path}`);
+  if (!response.ok) throw new Error(`题库加载失败（HTTP ${response.status}）`);
+  return response.json();
+}
 export function loadBank(): Promise<Q[]> {
   if (bank) return Promise.resolve(bank);
   if (!pending) {
-    pending = fetch(`${BASE_PATH}/data/questions.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`题库加载失败（HTTP ${r.status}）`);
-        return r.json() as Promise<Q[]>;
-      })
-      .then((arr) => {
-        bank = arr;
-        return arr;
-      })
-      .catch((e: unknown) => {
-        pending = null;
-        throw e;
-      });
+    pending = (async () => {
+      const res = await fetch(`${BASE_PATH}/data/questions-manifest.json`);
+      // Legacy deployments and tests can still use the original complete file.
+      if (res.status === 404) return await json('questions.json') as Q[];
+      if (!res.ok) throw new Error(`题库清单加载失败（HTTP ${res.status}）`);
+      const manifest = await res.json();
+      if (manifest?.format !== 1 || !/^[0-9a-f]{20}$/.test(manifest.version) || !Number.isInteger(manifest.count) || manifest.count < 1) throw new Error('题库清单无效');
+      const rows = await json(`questions-index-${manifest.version}.json`);
+      if (!Array.isArray(rows) || rows.length !== manifest.count) throw new Error('题库索引不完整');
+      version = manifest.version;
+      return rows as Q[];
+    })().then(arr => { bank = arr; return arr; }).catch((e: unknown) => { pending = null; version = null; throw e; });
   }
   return pending;
+}
+
+async function detailBucket(bucket: string): Promise<Map<string, Detail>> {
+  const cached = detailCache.get(bucket);
+  if (cached) { detailCache.delete(bucket); detailCache.set(bucket,cached); return cached; }
+  let task = detailPending.get(bucket);
+  if (!task) {
+    const expectedVersion = version;
+    task = json(`details/${expectedVersion}/${bucket}.json`).then(raw => {
+      if (!Array.isArray(raw)) throw new Error('题目详情格式无效');
+      const map = new Map<string, Detail>();
+      for (const d of raw) {
+        if (!d || typeof d.id !== 'string' || !new RegExp(`^crawler_${bucket}[0-9a-f]{30}$`).test(d.id) || map.has(d.id) || typeof d.answer !== 'string' || typeof d.analysis !== 'string' || typeof d.ans_text !== 'string' || !Array.isArray(d.images)) throw new Error('题目详情不完整');
+        map.set(d.id,d as Detail);
+      }
+      detailCache.set(bucket,map);
+      if (detailCache.size > 32) detailCache.delete(detailCache.keys().next().value!);
+      return map;
+    }).finally(() => detailPending.delete(bucket));
+    detailPending.set(bucket,task);
+  }
+  return task;
+}
+/** Fetch answer/analysis only for displayed or selected questions. */
+export async function hydrateQuestions(rows: Q[]): Promise<Q[]> {
+  if (!version || !rows.length) return rows;
+  const buckets = [...new Set(rows.map(q => {
+    if (!/^crawler_[0-9a-f]{32}$/.test(q.id)) throw new Error('题目编号无效');
+    return q.id.slice(8,10);
+  }))];
+  const maps = new Map(await Promise.all(buckets.map(async b => [b,await detailBucket(b)] as const)));
+  return rows.map(q => {
+    const detail = maps.get(q.id.slice(8,10))?.get(q.id);
+    if (!detail) throw new Error(`题目详情缺失：${q.id}`);
+    return {...q, ...detail};
+  });
 }
 
 /** 已加载时同步返回题库（供本地筛选），未加载完返回空数组。 */
@@ -64,7 +109,7 @@ const searchCache = new WeakMap<Q, string>();
 function searchText(q: Q): string {
   let text = searchCache.get(q);
   if (text === undefined) {
-    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.unit_name ?? "", q.grade, q.type, q.source.site, q.source.exam_name ?? "", q.source.region ?? "", String(q.source.year ?? ""), q.source.exam_type ?? "", q.tags.topic_tags.join(" "), q.tags.method_tags.join(" "), q.tags.scene_tags.join(" ")].join(" "));
+    text = normalizeSearch([q.id, q.search, q.stem.replace(/<[^>]*>/g, " "), q.options.map(o=>o.html.replace(/<[^>]*>/g, " ")).join(" "), q.unit_name ?? "", q.grade, q.type, q.source.site, q.source.exam_name ?? "", q.source.region ?? "", String(q.source.year ?? ""), q.source.exam_type ?? "", q.tags.topic_tags.join(" "), q.tags.method_tags.join(" "), q.tags.scene_tags.join(" ")].join(" "));
     searchCache.set(q, text);
   }
   return text;
@@ -120,7 +165,8 @@ export async function listQuestions(
   // 把题目 ID 集合预处理，避免大量收藏或错题导致逐题线性查找。
   const included = f.ids && new Set(f.ids), excluded = f.excludeIds && new Set(f.excludeIds);
   const rest = { ...f, ids: undefined, excludeIds: undefined };
-  const filtered = all.filter(q => (!included || included.has(q.id)) && (!excluded || !excluded.has(q.id)) && matches(rest, q));
+  const source = !f.q && !opts.seed ? (sortedBank ??= [...all].sort((a,b) => a.id.localeCompare(b.id))) : all;
+  const filtered = source.filter(q => (!included || included.has(q.id)) && (!excluded || !excluded.has(q.id)) && matches(rest, q));
   let searchMode: "exact" | "approximate" = "exact";
   let scored = filtered.map(q => ({ q, score: f.q ? searchScore(f.q, q) : 1 }));
   if (f.q) {
@@ -138,9 +184,9 @@ export async function listQuestions(
   const ordered = opts.seed
     ? scored.map(x => ({ ...x, h: hash32(opts.seed + x.q.id) }))
         .sort((a, b) => a.h - b.h || a.q.id.localeCompare(b.q.id))
-    : scored.sort((a, b) => b.score - a.score || a.q.id.localeCompare(b.q.id));
+    : f.q ? scored.sort((a, b) => b.score - a.score || a.q.id.localeCompare(b.q.id)) : scored;
   const items = ordered.slice(opts.offset, opts.offset + opts.limit).map(x => x.q);
-  return { total: scored.length, items: opts.stripAnswers ? items.map(stripAns) : items, searchMode };
+  return { total: scored.length, items: opts.stripAnswers ? items.map(stripAns) : await hydrateQuestions(items), searchMode };
 }
 
 export function stripAns(q: Q): Q {

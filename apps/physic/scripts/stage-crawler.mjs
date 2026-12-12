@@ -3,6 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
 import { convertQuestion, makeImageResolver } from '../pipeline/crawler-import.mjs';
+import { loadManualReviews, applyManualReview } from '../pipeline/crawler-manual-review.mjs';
+import { enrichQuestion, estimateDifficulty } from '../pipeline/crawler-enrichment.mjs';
 const [inputArg, outputArg] = process.argv.slice(2);
 if (!inputArg || !outputArg) throw Error('用法: node scripts/stage-crawler.mjs <physics-crawler/output> <新的空目录>');
 const input = path.resolve(inputArg), output = path.resolve(outputArg);
@@ -10,6 +12,9 @@ if (output === input || output.startsWith(input + path.sep) || input.startsWith(
 if (fs.existsSync(output) && fs.readdirSync(output).length) throw Error('暂存目录必须为空，避免覆盖现有文件');
 fs.mkdirSync(output, { recursive: true });
 const resolve = makeImageResolver(input, path.join(output, 'images'));
+// Optional explicit review files; source hashes prevent stale annotations.
+const reviewPaths = process.env.CRAWLER_MANUAL_REVIEWS ? JSON.parse(process.env.CRAWLER_MANUAL_REVIEWS) : [];
+const manualReviews = loadManualReviews(reviewPaths);
 const rows = [], ids = new Set(), stats = { total:0, type:{}, qualityFlags:{}, copiedImages:0 };
 const lines = readline.createInterface({ input: fs.createReadStream(path.join(input,'all_questions.jsonl')), crlfDelay:Infinity });
 for await (const line of lines) {
@@ -17,7 +22,9 @@ for await (const line of lines) {
   const q = JSON.parse(line);
   if (!/^[0-9a-f]{32}$/.test(q.id || '') || ids.has(q.id)) throw Error(`题目 ID 无效或重复: ${q.id}`);
   ids.add(q.id);
-  const row = convertQuestion(q, resolve); rows.push(row); stats.total++;
+  const row = convertQuestion(q, resolve);
+  if (process.env.CRAWLER_ENRICH === '1') { enrichQuestion(row); estimateDifficulty(row); }
+  applyManualReview(q, row, manualReviews); rows.push(row); stats.total++;
   stats.type[row.type] = (stats.type[row.type] || 0) + 1;
   for (const f of row.quality_flags) stats.qualityFlags[f] = (stats.qualityFlags[f] || 0) + 1;
 }

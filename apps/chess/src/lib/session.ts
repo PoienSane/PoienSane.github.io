@@ -1,10 +1,11 @@
 import { Chess } from 'chess.js';
 import { START_FEN, tryUci, validateFenStrict } from './chessutil';
 import type { Color, Ply } from './types';
+import { readAnalysis, type SavedAnalysis } from './sessionAnalysis';
 
 export const SESSION_KEY = 'chess-game-v1';
 export type HumanSide = Color | 'both' | 'ai';
-export type SavedGame = { startFen:string; plies:Ply[]; redo:Ply[]; humanColor:HumanSide; forced:{text:string;winner:Color|'draw'}|null };
+export type SavedGame = { startFen:string; plies:Ply[]; redo:Ply[]; humanColor:HumanSide; forced:{text:string;winner:Color|'draw'}|null; view:number|null; analysis:SavedAnalysis };
 /** Treat local storage as untrusted; reconstruct every board state from legal UCI moves. */
 export function parseSavedGame(raw: string): SavedGame | null {
   try {
@@ -30,6 +31,8 @@ export function parseSavedGame(raw: string): SavedGame | null {
       forced = {text:x.forced.text, winner:x.forced.winner};
     }
     if (!plies.length && !redo.length && x.startFen === START_FEN && !forced) return null;
-    return {startFen:new Chess(x.startFen).fen(), plies, redo, humanColor:x.humanColor, forced};
+    const startFen = new Chess(x.startFen).fen();
+    const view = Number.isInteger(x.view) && x.view >= 0 && x.view < plies.length ? x.view : null;
+    return {startFen, plies, redo, humanColor:x.humanColor, forced, view, analysis:readAnalysis(x.analysis, startFen, plies, redo)};
   } catch { return null; }
 }

@@ -16,6 +16,12 @@ export function useOffline() {
       return () => { window.removeEventListener('online', updateOnline); window.removeEventListener('offline', updateOnline); };
     }
     let disposed = false;
+    let warmTimer: number | null = null;
+    // Do not compete with initial UI and engine loading for bandwidth.
+    const scheduleWarm = () => {
+      if (!navigator.onLine || warmTimer !== null) return;
+      warmTimer = window.setTimeout(() => { warmTimer = null; if (!disposed) void navigator.serviceWorker.ready.then(reg => (navigator.serviceWorker.controller || reg.active)?.postMessage({ type: 'PREPARE_OFFLINE' })); }, 5000);
+    };
     const onMessage = (event: MessageEvent) => {
       const m = event.data;
       if (!m || !['OFFLINE_PROGRESS', 'OFFLINE_READY', 'OFFLINE_ERROR'].includes(m.type)) return;
@@ -23,16 +29,16 @@ export function useOffline() {
     };
     const onControllerChange = () => {
       navigator.serviceWorker.controller?.postMessage({ type: 'CHECK_OFFLINE' });
-      if (navigator.onLine) navigator.serviceWorker.controller?.postMessage({ type: 'PREPARE_OFFLINE' });
+      scheduleWarm();
     };
     navigator.serviceWorker.addEventListener('message', onMessage);
     navigator.serviceWorker.addEventListener('controllerchange', onControllerChange);
     navigator.serviceWorker.register('/chess/sw.js', { scope: '/chess/' }).then(() => navigator.serviceWorker.ready).then(reg => {
       if (disposed) return;
       reg.active?.postMessage({ type: 'CHECK_OFFLINE' });
-      if (navigator.onLine) reg.active?.postMessage({ type: 'PREPARE_OFFLINE' });
+      scheduleWarm();
     }).catch(() => { if (!disposed) setState(s => ({ ...s, status: 'incomplete' })); });
-    return () => { disposed = true; navigator.serviceWorker.removeEventListener('message', onMessage); navigator.serviceWorker.removeEventListener('controllerchange', onControllerChange); window.removeEventListener('online', updateOnline); window.removeEventListener('offline', updateOnline); };
+    return () => { disposed = true; if (warmTimer !== null) window.clearTimeout(warmTimer); navigator.serviceWorker.removeEventListener('message', onMessage); navigator.serviceWorker.removeEventListener('controllerchange', onControllerChange); window.removeEventListener('online', updateOnline); window.removeEventListener('offline', updateOnline); };
   }, []);
   return { ...state, online, prepare };
 }

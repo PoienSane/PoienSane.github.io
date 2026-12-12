@@ -31,6 +31,17 @@ try {
   fs.mkdirSync(path.join(tmp,path.dirname(local)),{recursive:true});
   fs.writeFileSync(path.join(tmp,local),Buffer.concat([Buffer.from('GIF89a'),Buffer.alloc(32)]));
   const resolver = makeImageResolver(tmp, path.join(tmp,'dest'));
+  const bmpUrl='https://example.test/actual.bmp', bmpHash=crypto.createHash('sha1').update(bmpUrl).digest('hex');
+  const bmpLocal=`images/${bmpHash.slice(0,2)}/${bmpHash}.bmp`;
+  fs.mkdirSync(path.join(tmp,path.dirname(bmpLocal)),{recursive:true});
+  const bmp=Buffer.alloc(58); bmp.write('BM'); bmp.writeUInt32LE(58,2); bmp.writeUInt32LE(54,10); bmp.writeUInt32LE(40,14); bmp.writeInt32LE(1,18); bmp.writeInt32LE(1,22); bmp.writeUInt16LE(1,26); bmp.writeUInt16LE(24,28);
+  fs.writeFileSync(path.join(tmp,bmpLocal),bmp);
+  assert.match(resolver({url:bmpUrl,local:bmpLocal}),/\.bmp$/);
+  fs.writeFileSync(path.join(tmp,bmpLocal),bmp.subarray(0,57));
+  const freshResolver=makeImageResolver(tmp,path.join(tmp,'dest'));
+  assert.equal(freshResolver({url:bmpUrl,local:bmpLocal}),null);
+  const incomplete=convertQuestion({id:'bmp', type:'作图题', stem:`画图<img src="${bmpUrl}">`, answer:'', analysis:'', options:[],images:[{url:bmpUrl,local:bmpLocal}]},freshResolver);
+  assert(incomplete.quality_flags.includes('needs_review_image')); assert.match(incomplete.stem,/img-ph/);
   const snapshot = ['题干', [{key:'A', html:'选项'}], '<img>', ''];
   const fingerprint = crypto.createHash('sha256').update(JSON.stringify(snapshot)).digest('hex');
   const reviewed = {sample:{key:'A',fingerprint}};
