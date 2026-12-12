@@ -58,7 +58,7 @@ export default function VariationPreview({ data, orientation, theme, previewMs, 
   return createPortal(
     <section className="variation-popover" data-theme={theme} data-variation-preview aria-label="候选变例预览" style={{ left: x, top: y, width }} onMouseEnter={onEnter} onMouseLeave={onLeave} onKeyDown={e => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); setPlaying(false); onIndex(index + (e.key === "ArrowLeft" ? -1 : 1)); } }}>
       <div className="variation-header"><div><b>变例预览</b><span>{index + 1} / {steps.length} · {step ? `${step.label} ${step.san}` : "起始局面"}</span></div><button className="variation-icon" type="button" aria-label="关闭变例预览" onClick={onClose}><Icon name="close" /></button></div>
-      <div className="mini-board" data-fen={step?.fen ?? data.fen} aria-label={step ? `预览 ${step.label} ${step.san} 后的局面` : "变例起始局面"}>
+      <div className="mini-board" tabIndex={0} data-fen={step?.fen ?? data.fen} aria-label={step ? `预览 ${step.label} ${step.san} 后的局面` : "变例起始局面"}>
         {Array.from({ length: 64 }, (_, i) => {
           const col = i % 8, row = Math.floor(i / 8);
           const file = orientation === "w" ? col : 7 - col, rank = orientation === "w" ? 7 - row : row;

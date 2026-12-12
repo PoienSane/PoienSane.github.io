@@ -8,7 +8,7 @@ const url = process.env.CHESS_URL || 'http://127.0.0.1:4190/chess/';
   try {
     const page = await browser.newPage(); await page.setViewport({width:1400,height:1000}); page.on('pageerror', e => errors.push(e.message)); page.on('dialog', d => d.accept());
     await page.evaluateOnNewDocument(() => {
-      localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'ai',aiWhiteLevel:0,aiBlackLevel:8,humanLike:false,fixedMs:300,analysisLevel:1,sound:false}));
+      localStorage.setItem('chess-sf-settings-v1', JSON.stringify({side:'ai',aiWhiteLevel:0,aiBlackLevel:8,humanLike:false,fixedMs:300,aiWhiteHumanLike:false,aiBlackHumanLike:false,aiWhiteFixedMs:300,aiBlackFixedMs:1000,aiWhiteStyle:'balanced',aiBlackStyle:'active',analysisLevel:1,sound:false}));
       const Native = window.Worker;
       window.uciCommands = [];
       window.Worker = class extends Native { postMessage(message, ...args) { if (typeof message === 'string') window.uciCommands.push(message); return super.postMessage(message,...args); } };
@@ -26,6 +26,8 @@ const url = process.env.CHESS_URL || 'http://127.0.0.1:4190/chess/';
     const commands = await page.evaluate(() => window.uciCommands);
     assert(commands.includes('setoption name Skill Level value 0'));
     assert(commands.includes('setoption name Skill Level value 20'));
+    assert(commands.includes('go movetime 300')); assert(commands.includes('go movetime 1000'));
+    assert(commands.includes('setoption name MultiPV value 4'));
     await click('悔棋'); assert.equal(await page.$$eval('.inspector button.font-mono', a=>a.length),count-1);
     assert.match(await page.$eval('.game-status', e=>e.innerText), /暂停/);
     await click('重做'); assert.equal(await page.$$eval('.inspector button.font-mono', a=>a.length),count);
@@ -34,9 +36,11 @@ const url = process.env.CHESS_URL || 'http://127.0.0.1:4190/chess/';
     await new Promise(r=>setTimeout(r,800)); assert.equal(await page.$$eval('.inspector button.font-mono',a=>a.length),count+1);
     // Change parameters during an active engine search; stale results must not be played.
     await click('偏好设置');
+    assert.equal(await page.$$eval('[aria-label="白方 AI 棋力"] option', a => a.length), 15);
     await page.select('[aria-label="白方 AI 棋力"]', '0');
     await page.select('[aria-label="黑方 AI 棋力"]', '0');
-    await click('12 秒');
+    await page.select('[aria-label="白方 AI 每步时间"]', '12000');
+    await page.select('[aria-label="黑方 AI 每步时间"]', '12000');
     await click('继续对战');
     await page.waitForFunction(() => window.uciCommands.includes('go movetime 12000'), {timeout:15000});
     const searchCount = await page.evaluate(() => window.uciCommands.filter(c => c === 'go movetime 12000').length);
@@ -57,14 +61,31 @@ const url = process.env.CHESS_URL || 'http://127.0.0.1:4190/chess/';
     await page.setViewport({width:1400,height:1000});
     await page.select('[aria-label="编辑器白方 AI 棋力"]', '3');
     await page.select('[aria-label="编辑器黑方 AI 棋力"]', '7');
-    await page.select('[aria-label="编辑器引擎棋风"]', 'active');
-    await page.select('[aria-label="编辑器思考方式"]', 'fixed');
-    await page.select('[aria-label="编辑器每步时间"]', '1000');
+    await page.select('[aria-label="编辑器白方 AI 棋风"]', 'knight');
+    await page.select('[aria-label="编辑器黑方 AI 棋风"]', 'pawn');
+    await page.select('[aria-label="编辑器白方 AI 思考方式"]', 'fixed');
+    await page.select('[aria-label="编辑器白方 AI 每步时间"]', '1000');
     await click('将参数应用到当前对局');
     await page.waitForFunction(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')).aiWhiteLevel === 3);
     assert.equal(await page.$$eval('.inspector button.font-mono', a => a.length),count+1, '应用参数不能清除棋谱');
     assert.equal(await page.evaluate(() => localStorage.getItem('chess-editor-font')), '18');
-    assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')).engineStyle), 'active');
+    assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')).aiWhiteStyle), 'knight');
+    assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')).aiBlackStyle), 'pawn');
+    for (const width of [320, 1400]) {
+      await page.setViewport({width,height:600});
+      const layout = await page.$eval('.editor-overlay', e => {
+        e.scrollTop = e.scrollHeight;
+        const bottom = e.scrollTop, max = e.scrollHeight - e.clientHeight;
+        const finish = e.querySelector('.editor-apply').getBoundingClientRect();
+        e.scrollTop = 0;
+        const top = e.scrollTop, head = e.querySelector('.editor-title').getBoundingClientRect();
+        return {bottom, max, top, headTop:head.top, finishBottom:finish.bottom, height:e.clientHeight, bodyOverflow:getComputedStyle(document.body).overflow};
+      });
+      assert(layout.max > 0 && Math.abs(layout.bottom-layout.max) < 2);
+      assert.equal(layout.top, 0); assert(layout.headTop >= 0); assert(layout.finishBottom <= layout.height + 2);
+      assert.equal(layout.bodyOverflow, 'hidden');
+    }
+    await page.setViewport({width:1400,height:1000});
     const fen='r3k2r/8/8/3pP3/8/8/8/R3K2R w KQkq d6 17 42';
     await page.type('[aria-label="输入 FEN"]',fen); await click('载入');
     assert.equal(await page.$eval('[aria-label="当前 FEN"]',e=>e.value),fen);
@@ -85,6 +106,7 @@ const url = process.env.CHESS_URL || 'http://127.0.0.1:4190/chess/';
     await click('撤销'); assert.equal(await page.$eval('[aria-label="当前 FEN"]',e=>e.value),fen);
     console.log('editor controls passed'); await click('从此局面开始');
     await page.waitForFunction(() => !document.querySelector('[aria-label="局面编辑器"]'));
+    assert.notEqual(await page.evaluate(() => getComputedStyle(document.body).overflow), 'hidden');
     await page.waitForFunction(() => document.body.innerText.includes('暂停对战'), {timeout:15000});
     assert.deepEqual(errors,[]);
     // Compact viewport: controls remain within the modal width.

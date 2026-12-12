@@ -90,6 +90,12 @@ assert.equal(styledMove(captureFen, 'e1e2', [normal,{...capture,depth:11}], 'exc
 assert.equal(styledMove(captureFen, 'e1e2', [normal,{...capture,cp:-100}], 'exchange'), 'e1e2');
 assert.equal(styledMove(captureFen, 'e1e2', [normal,{...capture,mate:2}], 'exchange'), 'e1e2');
 assert.equal(styledMove(captureFen, 'e1e2', [normal,capture], 'balanced'), 'e1e2');
+const knight = {...line('g1f3', 5), multipv:2};
+assert.equal(styledMove(START_FEN, 'e2e4', [styleBest, knight], 'knight'), 'g1f3');
+assert.equal(styledMove(START_FEN, 'e2e4', [styleBest, knight], 'develop'), 'g1f3');
+assert.equal(styledMove(START_FEN, 'g1f3', [styleBest, knight], 'knight'), 'g1f3'); // PV/best mismatch: safe fallback
+assert.equal(styledMove(START_FEN, 'e2e4', [styleBest, {...knight, depth:11}], 'knight'), 'e2e4');
+assert.equal(styledMove(START_FEN, 'e2e4', [styleBest, {...knight, cp:-100}], 'knight'), 'e2e4');
 const rated = classifyRootPair(best, played, 'e2e4', 'd2d4', START_FEN, 12);
 assert(rated && rated.loss > 0);
 assert.equal(classifyRootPair(best, {...played, depth: 11}, 'e2e4', 'd2d4', START_FEN, 12), null);

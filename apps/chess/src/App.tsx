@@ -45,6 +45,7 @@ function loadSettings(): Settings {
       const saved = JSON.parse(raw) as Partial<Settings>;
       const s = { ...DEFAULT_SETTINGS, ...saved };
       if (!ENGINE_STYLES.some(style => style.value === s.engineStyle)) s.engineStyle = DEFAULT_SETTINGS.engineStyle;
+
       if (!Number.isInteger(s.level) || s.level < 0 || s.level >= LEVELS.length) s.level = DEFAULT_SETTINGS.level;
       if (!Number.isInteger(s.analysisLevel) || s.analysisLevel < 0 || s.analysisLevel >= ANALYSIS_LEVELS.length) s.analysisLevel = DEFAULT_SETTINGS.analysisLevel;
       if (![0, 1, 2].includes(s.pace)) s.pace = DEFAULT_SETTINGS.pace;
@@ -56,7 +57,13 @@ function loadSettings(): Settings {
       if (![32, 64, 128].includes(s.hashMb)) s.hashMb = DEFAULT_SETTINGS.hashMb;
       if (![500, 850, 1400].includes(s.previewMs)) s.previewMs = DEFAULT_SETTINGS.previewMs;
       if (typeof s.moveAnimation !== "boolean") s.moveAnimation = DEFAULT_SETTINGS.moveAnimation;
-      if (!Number.isFinite(s.fixedMs) || s.fixedMs < 100 || s.fixedMs > 120000) s.fixedMs = DEFAULT_SETTINGS.fixedMs;
+      if (!Number.isFinite(s.fixedMs) || s.fixedMs < 100 || s.fixedMs > 120000) s.fixedMs = DEFAULT_SETTINGS.fixedMs;      for (const side of ["White", "Black"] as const) {
+        const style = `ai${side}Style` as const, human = `ai${side}HumanLike` as const, pace = `ai${side}Pace` as const, fixed = `ai${side}FixedMs` as const;
+        if (!ENGINE_STYLES.some(x => x.value === saved[style])) s[style] = s.engineStyle;
+        if (typeof saved[human] !== 'boolean') s[human] = s.humanLike;
+        if (![0,1,2].includes(saved[pace] as number)) s[pace] = s.pace;
+        if (!Number.isFinite(saved[fixed]) || saved[fixed]! < 100 || saved[fixed]! > 120000) s[fixed] = s.fixedMs;
+      }
       return s;
     }
   } catch {
@@ -270,14 +277,19 @@ export default function App() {
     (async () => {
       setThinking({ start: t0 });
       const engineLevel = LEVELS[humanColor === "ai" ? (turn === "w" ? s.aiWhiteLevel : s.aiBlackLevel) : s.level];
+      const ai = humanColor === "ai", white = turn === "w";
+      const style = ai ? (white ? s.aiWhiteStyle : s.aiBlackStyle) : s.engineStyle;
+      const humanLike = ai ? (white ? s.aiWhiteHumanLike : s.aiBlackHumanLike) : s.humanLike;
+      const pace = ai ? (white ? s.aiWhitePace : s.aiBlackPace) : s.pace;
+      const fixedMs = ai ? (white ? s.aiWhiteFixedMs : s.aiBlackFixedMs) : s.fixedMs;
       let plan: ThinkPlan | undefined;
       const rec = evalsRef.current.get(fenKey(fen));
       const prevRec = plies.length >= 1 ? evalsRef.current.get(fenKey(fens[plies.length - 1])) : undefined;
       // 一步只采样一次，分析更新不应因重新抽随机数而无故延长或缩短。
       const timingSamples = [Math.random(), Math.random(), Math.random()];
       const timingRandom = () => { let i = 0; return () => timingSamples[i++ % timingSamples.length]; };
-      if (s.humanLike) {
-        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(engineLevel), timingRandom());
+      if (humanLike) {
+        plan = planThink(chess, plies, rec, prevRec, PACE_MUL[pace], startFen === START_FEN, levelProfile(engineLevel), timingRandom());
         setThinking({ start: t0, plan });
       }
       // 引擎立即搜索；分析就绪时用同一随机样本调整预算，不改变实际选招机制。
@@ -295,8 +307,8 @@ export default function App() {
       handle = player.search({
         fen: startFen,
         moves: plies.map((p) => p.uci),
-        multipv: s.engineStyle === "balanced" ? 1 : 4,
-        ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: s.fixedMs }),
+        multipv: style === "balanced" ? 1 : 4,
+        ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: fixedMs }),
         options: { ...engineLevel.opts, Hash: s.hashMb },
       }, info => {
         if (!plan || !tracker || cancelled || searchDone || stopRequested || hesitationExtra ||
@@ -312,7 +324,7 @@ export default function App() {
         for (let i = 0; i < 14 && !cancelled && !searchDone && !stopRequested; i++) {
           const latest = evalsRef.current.get(fenKey(fen));
           if (hasPairedDepth(latest, 12, fen)) {
-            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[s.pace], startFen === START_FEN, levelProfile(engineLevel), timingRandom());
+            const refined = planThink(chess, plies, latest, prevRec, PACE_MUL[pace], startFen === START_FEN, levelProfile(engineLevel), timingRandom());
             if (!cancelled && !searchDone && !stopRequested) {
               const elapsedSearch = startedAt === null ? 0 : Math.max(0, performance.now() - startedAt);
               budget = smoothSearchBudget(budget, refined.searchMs + hesitationExtra, elapsedSearch);
@@ -335,7 +347,7 @@ export default function App() {
         return;
       }
       // 搜索结束立即落子，不再额外等待“表演时间”；搜索预算和所选棋力参数不变。
-      const selectedMove = styledMove(fen, res.best, res.infos, s.engineStyle);
+      const selectedMove = styledMove(fen, res.best, res.infos, style);
       const p = selectedMove ? tryUci(fen, selectedMove) : null;
       if (!p) {
         setThinking(null);
@@ -357,7 +369,7 @@ export default function App() {
       setThinking(null);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb, settings.engineStyle]);
+  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb, settings.engineStyle, settings.aiWhiteStyle, settings.aiBlackStyle, settings.aiWhiteHumanLike, settings.aiBlackHumanLike, settings.aiWhitePace, settings.aiBlackPace, settings.aiWhiteFixedMs, settings.aiBlackFixedMs]);
 
   useEffect(() => {
     if (!thinking) return;
@@ -640,7 +652,7 @@ export default function App() {
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (editor || t.closest("[data-variation-preview], .variation-section") || t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA") return;
+      if (editor || t.closest("[data-variation-preview], .variation-section, .coach-card") || t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA") return;
       if (e.key === "ArrowLeft") goto(Math.max(0, viewIdx - 1));
       else if (e.key === "ArrowRight") goto(Math.min(plies.length, viewIdx + 1));
       else if (e.key === "Home") goto(0);

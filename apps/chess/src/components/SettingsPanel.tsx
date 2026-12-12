@@ -1,4 +1,5 @@
 import Icon from "./Icon";
+import AiSideSettings from "./AiSideSettings";
 import StrengthSelect from "./StrengthSelect";
 import { ENGINE_STYLES } from "../lib/engineStyle";
 import type { Settings } from "../lib/types";
@@ -63,7 +64,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
             {(["w", "b"] as const).map(color => <label key={color}>{color === "w" ? "白方" : "黑方"}棋力
               <StrengthSelect label={`${color === "w" ? "白方" : "黑方"} AI 棋力`} value={color === "w" ? s.aiWhiteLevel : s.aiBlackLevel} onChange={n => set(color === "w" ? { aiWhiteLevel: n } : { aiBlackLevel: n })} />
             </label>)}
-            <p>双方共用下方的思考方式。</p>
+            <p>双方棋风和思考参数可分别设置。</p>
           </div>
         ) : s.side !== "both" ? (
           <label className="strength-select">对手棋力
@@ -74,6 +75,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
       </Section>
 
       <Section title="思考方式">
+        {s.side === "ai" ? <AiSideSettings s={s} set={set} /> : <>
         <label className="strength-select">棋风
           <select className="setting-select" aria-label="引擎棋风" value={s.engineStyle} onChange={e => set({engineStyle: e.target.value as Settings["engineStyle"]})}>
             {ENGINE_STYLES.map(x => <option key={x.value} value={x.value}>{x.label}</option>)}
@@ -97,6 +99,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
             <Seg<number> value={s.fixedMs} onChange={(v) => set({ fixedMs: v })} options={FIXED_TIMES.map((t) => ({ v: t.ms, label: t.label }))} small />
           </div>
         )}
+        </>}
       </Section>
 
       <Section title="分析挡位">
