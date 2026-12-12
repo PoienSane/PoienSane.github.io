@@ -7,7 +7,7 @@ import { apiGet } from '../src/lib/api';
 import type { PaperResult } from '../src/lib/types';
 import type { Q } from '../src/lib/types';
 const bank = JSON.parse(readFileSync('public/data/questions.json', 'utf8')) as Q[];
-globalThis.fetch = (async () => ({ ok: true, json: async () => bank })) as unknown as typeof fetch;
+globalThis.fetch = (async (url: RequestInfo | URL) => String(url).endsWith('questions-manifest.json') ? ({ok:false,status:404}) : ({ ok: true, status:200, json: async () => bank })) as unknown as typeof fetch;
 async function main() {
   const q = bank.find(q => q.id === 'q_626e124735')!;
   assert.equal(q.type, '实验探究'); assert.equal(q.options.length, 0);

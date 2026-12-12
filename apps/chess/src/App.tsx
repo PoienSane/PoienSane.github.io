@@ -9,7 +9,7 @@ import MovesPanel from "./components/MovesPanel";
 import SettingsPanel from "./components/SettingsPanel";
 import EditorModal from "./components/EditorModal";
 import { EvalBar } from "./components/widgets";
-import { getEngines, getReviewEngine, resetEngines, type InfoLine, type SearchHandle } from "./engine/uci";
+import { getPlayerEngine, getAnalyzerEngine, getReviewEngine, resetEngines, type InfoLine, type SearchHandle } from "./engine/uci";
 import type { Color, EvalRec, Line, Ply, Settings } from "./lib/types";
 import {
   START_FEN,
@@ -194,12 +194,12 @@ export default function App() {
 
   // —— 引擎加载 ——
   useEffect(() => {
-    const { player, analyzer } = getEngines();
+    const analyzer = getAnalyzerEngine();
     let dead = false;
     const to = window.setTimeout(() => {
       if (!dead) setEngineErr((cur) => cur ?? "timeout");
     }, 30000);
-    Promise.all([player.ready, analyzer.ready])
+    analyzer.ready
       .then(() => { clearTimeout(to); if (!dead) { setEngineReady(true); setEngineErr(null); } })
       .catch((e) => { clearTimeout(to); if (!dead) setEngineErr(String(e)); });
     return () => {
@@ -311,7 +311,7 @@ export default function App() {
     let handle: SearchHandle | undefined;
     let searchTimer: number | undefined;
     let searchDone = false;
-    const { player } = getEngines();
+    const player = getPlayerEngine();
     const fen = liveFen;
     const t0 = performance.now();
     const s = sRef.current;
@@ -459,7 +459,7 @@ export default function App() {
   useEffect(() => {
     if (!engineReady) { setRunning(false); return; }
     const fen = viewFen;
-    const { analyzer } = getEngines();
+    const analyzer = getAnalyzerEngine();
     let stale = false;
     let handle: SearchHandle | undefined;
     setRunning(true);

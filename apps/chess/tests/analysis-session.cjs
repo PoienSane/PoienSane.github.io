@@ -15,7 +15,7 @@ const puppeteer=require('puppeteer-core'), assert=require('node:assert/strict');
   const click=t=>p.evaluate(t=>{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()===t);if(!b)throw Error('missing '+t);b.click();},t);
   await click('粘贴 PGN');
   try { await p.waitForFunction(()=>{const x=JSON.parse(localStorage.getItem('chess-game-v1')||'{}'); return x.analysis?.evaluations?.length && x.analysis?.reviews?.length;},{timeout:60000}); } catch(e) { console.log('state', await p.evaluate(()=>({body:document.body.innerText.slice(-4500),saved:localStorage.getItem('chess-game-v1')?.slice(0,3000)}))); throw e; }
-  const searches=await p.evaluate(()=>window.__searchWorkers); assert(searches.length>=3,'实时分析和棋评应使用不同的 Worker'); assert(searches.filter(x=>x.length>0).length>=2, '实时分析和棋评均应启动搜索');
+  const searches=await p.evaluate(()=>window.__searchWorkers); assert(searches.length>=2,'实时分析和棋评应使用不同的 Worker'); assert(searches.filter(x=>x.length>0).length>=2, '实时分析和棋评均应启动搜索');
   const before=await p.evaluate(()=>JSON.parse(localStorage.getItem('chess-game-v1')));
   assert.equal(before.plies.length,6); assert(before.analysis.evaluations.some(x=>x.fen===before.plies[5].fenAfter));
   assert(before.analysis.reviews.some(([k])=>JSON.parse(k)[1].length===6));

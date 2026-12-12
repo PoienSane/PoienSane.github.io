@@ -32,6 +32,7 @@ jobs:
           node tests/crawler-enrichment.mjs
           node tests/crawler-roundtrip.mjs
           node tests/crawler-preview.mjs
+          ./node_modules/.bin/tsx tests/lazy-bank.ts
           node tests/crawler-image-validation.mjs
           node tests/crawler-choice-ocr-review.mjs
           node tests/crawler-review-ledger.mjs

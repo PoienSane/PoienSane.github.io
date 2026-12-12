@@ -1,4 +1,5 @@
 import { useMemo } from "react";
+import { Chess } from "chess.js";
 import { positionInsights } from "../lib/positionInsights";
 import { positionLesson, moveLesson } from "../lib/coach";
 import { variationSteps } from "../lib/variation";
@@ -52,6 +53,7 @@ function WdlBar({ wdl }: { wdl: [number, number, number] }) {
 const fmt = (n: number) => (n >= 1e6 ? (n / 1e6).toFixed(2) + "M" : n >= 1e3 ? (n / 1e3).toFixed(0) + "k" : String(n));
 
 export default function AnalysisPanel({ level, rec, fen, depthCap, running, reviewing, last, opening, mat, gameOver, focused, locked, lockedSan, onClearFocus, onFocusLine, onPrevious, onLatest, isLatest, orientation, theme, previewMs, animate }: Props) {
+  const legalMoves = useMemo(() => { try { return new Chess(fen).moves().length; } catch { return 0; } }, [fen]);
   const facts = useMemo(() => level >= 2 ? positionInsights(fen) : [], [fen, level]);
   const position = useMemo(() => level >= 2 ? positionLesson(fen) : null, [fen, level]);
   const moveComment = useMemo(() => level >= 2 && last ? moveLesson(last.fenBefore, last.uci, last.rev) : null, [level, last?.fenBefore, last?.uci, last?.rev]);
@@ -71,7 +73,11 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
   const nLines = level <= 2 ? (level === 1 ? 1 : 3) : level === 3 ? 5 : 6;
   const best = l0?.pv[0];
   const wdlW = l0?.wdl;
-  const progress = rec && depthCap < 99 ? Math.min(100, (rec.depth / depthCap) * 100) : 0;
+  // MultiPV completes a depth only when every available candidate has reached it.
+  const expectedLines = Math.min(nLines, legalMoves);
+  const completedDepth = rec?.terminal ? rec.depth : expectedLines && rec
+    ? Math.min(...Array.from({length:expectedLines},(_,i)=>rec.lines.find(l=>l.multipv===i+1)?.depth ?? 0)) : 0;
+  const progress = rec && depthCap < 99 ? Math.min(100, (completedDepth / depthCap) * 100) : 0;
   const moveNames = best ? explainMove(fen, best) : [];
   const toneCls = words.tone === "w" ? "text-zinc-100" : words.tone === "b" ? "text-sky-300" : "text-emerald-300";
   const stable = (() => {
@@ -94,9 +100,9 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
             {gameOver ? "对局结束" : running ? (reviewing ? "实时分析 · 着法评价中" : "引擎计算中") : reviewing ? "当前着法评价中" : rec ? "分析已暂停" : "等待分析"}
           </div>
           <div className="mt-0.5">
-            深度 {rec?.depth ?? 0} / {depthCap >= 99 ? "∞" : depthCap}
+            完整变例深度 {completedDepth} / {depthCap >= 99 ? "∞" : depthCap}
           </div>
-          {depthCap < 99 && <div className="mt-1 h-1 w-28 overflow-hidden rounded bg-white/10" role="progressbar" aria-label="搜索深度" aria-valuemin={0} aria-valuemax={depthCap} aria-valuenow={Math.min(rec?.depth ?? 0, depthCap)}>
+          {depthCap < 99 && <div className="mt-1 h-1 w-28 overflow-hidden rounded bg-white/10" role="progressbar" aria-label="搜索深度" aria-valuemin={0} aria-valuemax={depthCap} aria-valuenow={Math.min(completedDepth, depthCap)}>
             <div className="h-full bg-emerald-400 transition-all" style={{ width: `${progress}%` }} />
           </div>}
         </div>

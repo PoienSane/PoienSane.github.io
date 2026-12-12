@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import QuestionCard from "@/components/QuestionCard";
 import type { Q } from "@/lib/types";
 import { clearAll, exportJSON, importJSON, toggleMastered, useStore } from "@/lib/store";
-import { loadBank } from "@/lib/data";
+import { loadBank, hydrateQuestions } from "@/lib/data";
 import { topicInsights } from "@/lib/learningInsights";
 
 export default function WrongPage() {
@@ -24,9 +24,10 @@ export default function WrongPage() {
     if (!wrongIds.length) { setItems([]); setLoading(false); setLoadError(false); return; }
     setLoading(true); setLoadError(false);
     loadBank()
-      .then((res) => {
+      .then(async (res) => {
         const m = new Map(res.map((q) => [q.id, q]));
-        if (active) setItems(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
+        const questions = await hydrateQuestions(wrongIds.map((id) => m.get(id)).filter(Boolean) as Q[]);
+        if (active) setItems(questions);
       })
       .catch(() => { if (active) { setItems([]); setLoadError(true); } })
       .finally(() => { if (active) setLoading(false); });

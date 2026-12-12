@@ -19,6 +19,12 @@ try {
   const output = JSON.parse(fs.readFileSync(path.join(dest,'data/questions.json'),'utf8'))[0];
   assert.match(output.stem, new RegExp(`/physic/img/${name}`));
   assert(!('crawler_leaked_tail' in output));
+  const manifest = JSON.parse(fs.readFileSync(path.join(dest,'data/questions-manifest.json'),'utf8'));
+  assert.equal(manifest.count,1); assert.match(manifest.version,/^[a-f0-9]{20}$/);
+  const indexed=JSON.parse(fs.readFileSync(path.join(dest,'data',`questions-index-${manifest.version}.json`),'utf8'))[0];
+  assert.equal(indexed.answer,'');
+  const details=JSON.parse(fs.readFileSync(path.join(dest,'data/details',manifest.version,'aa.json'),'utf8'));
+  assert.equal(details[0].id,row.id); assert.equal(details[0].answer,'答案');
   const stats = JSON.parse(fs.readFileSync(path.join(dest,'data/stats.json'),'utf8')); assert.equal(stats.total_in_bank,1); assert.equal(stats.dataset,'crawler'); assert.equal(stats.pages_cached,null);
   assert.deepEqual(fs.readFileSync(path.join(dest,'img',name)),bytes);
   row.stem='<img src="https://example.test/x.png">';

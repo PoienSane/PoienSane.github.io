@@ -16,7 +16,7 @@ const broken = ['stem','answer','analysis','option'].map(field => {
   return q;
 });
 const bank = [inScope,...other,...broken];
-globalThis.fetch = (async () => ({ok:true,json:async()=>bank})) as unknown as typeof fetch;
+globalThis.fetch = (async (url: RequestInfo | URL) => String(url).endsWith('questions-manifest.json') ? ({ok:false,status:404}) : ({ok:true,status:200,json:async()=>bank})) as unknown as typeof fetch;
 async function main() {
   const params = {preset:'unit',grade:'八上',unit:'声现象',seed:17};
   const strict = await buildPaper(params);
