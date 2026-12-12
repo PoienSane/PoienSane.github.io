@@ -76,6 +76,7 @@ const { Chess } = require('chess.js');
     await page.waitForSelector('button[aria-label="聚焦第 2 条变例"]', { timeout: 30000 });
     assert.equal(await page.$('.candidate-comparison'), null);
     assert(!await page.evaluate(() => document.body.innerText.includes('比较前两条候选')));
+    await page.waitForSelector('svg polygon', {timeout:30000}); // 箭头至少达到八层
     await page.click('button[aria-label="聚焦第 2 条变例"]');
     assert.equal(await page.$eval('button[aria-label="聚焦第 2 条变例"]', e => e.getAttribute('aria-pressed')), 'true');
     assert.equal(await page.$$eval('svg polygon', e => e.length), 1);
@@ -202,12 +203,12 @@ const { Chess } = require('chess.js');
     }
     // 参数可扩展且能持久保存，不改变旧有默认等级索引。
     await click('偏好设置');
-    await page.select('[aria-label="对手棋力"]', '10');
+    await page.select('[aria-label="对手棋力"]', '4');
     await click('最多三条'); await click('64 MB'); await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.trim() === '慢').click());
     await page.select('[aria-label="全盘复盘深度"]', '20');
     await page.reload({waitUntil:'networkidle2'});
     const savedSettings = await page.evaluate(() => JSON.parse(localStorage.getItem('chess-sf-settings-v1')));
-    assert.equal(savedSettings.level, 10); assert.equal(savedSettings.arrowCount, 3); assert.equal(savedSettings.hashMb, 64); assert.equal(savedSettings.previewMs, 1400); assert.equal(savedSettings.reviewDepth, 20);
+    assert.equal(savedSettings.level, 4); assert.equal(savedSettings.arrowCount, 3); assert.equal(savedSettings.hashMb, 64); assert.equal(savedSettings.previewMs, 1400); assert.equal(savedSettings.reviewDepth, 20);
 
     // 用真实引擎复盘实际将杀案例，教学提示必须能从棋规验证并跳转。
     const lesson = await browser.newPage();

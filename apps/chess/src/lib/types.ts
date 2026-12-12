@@ -45,6 +45,7 @@ export interface Ply {
 
 export interface Settings {
   level: number;
+  engineStyle: import("./engineStyle").EngineStyle;
   aiWhiteLevel: number;
   aiBlackLevel: number;
   humanLike: boolean;

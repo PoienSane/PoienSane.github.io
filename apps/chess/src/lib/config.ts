@@ -56,6 +56,7 @@ export const DEPTH_CAPS = [14, 18, 22, 26, 32, 99];
 
 export const DEFAULT_SETTINGS: Settings = {
   level: 8,
+  engineStyle: "balanced",
   aiWhiteLevel: 2,
   aiBlackLevel: 8,
   humanLike: true,

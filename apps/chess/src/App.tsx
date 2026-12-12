@@ -1,3 +1,4 @@
+import { styledMove, ENGINE_STYLES } from "./lib/engineStyle";
 import { useOffline } from "./lib/useOffline";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Chess } from "chess.js";
@@ -43,6 +44,7 @@ function loadSettings(): Settings {
     if (raw) {
       const saved = JSON.parse(raw) as Partial<Settings>;
       const s = { ...DEFAULT_SETTINGS, ...saved };
+      if (!ENGINE_STYLES.some(style => style.value === s.engineStyle)) s.engineStyle = DEFAULT_SETTINGS.engineStyle;
       if (!Number.isInteger(s.level) || s.level < 0 || s.level >= LEVELS.length) s.level = DEFAULT_SETTINGS.level;
       if (!Number.isInteger(s.analysisLevel) || s.analysisLevel < 0 || s.analysisLevel >= ANALYSIS_LEVELS.length) s.analysisLevel = DEFAULT_SETTINGS.analysisLevel;
       if (![0, 1, 2].includes(s.pace)) s.pace = DEFAULT_SETTINGS.pace;
@@ -293,6 +295,7 @@ export default function App() {
       handle = player.search({
         fen: startFen,
         moves: plies.map((p) => p.uci),
+        multipv: s.engineStyle === "balanced" ? 1 : 4,
         ...(plan ? { infinite: true, onStart: () => { startedAt = performance.now(); scheduleStop(); } } : { movetime: s.fixedMs }),
         options: { ...engineLevel.opts, Hash: s.hashMb },
       }, info => {
@@ -332,7 +335,8 @@ export default function App() {
         return;
       }
       // 搜索结束立即落子，不再额外等待“表演时间”；搜索预算和所选棋力参数不变。
-      const p = tryUci(fen, res.best);
+      const selectedMove = styledMove(fen, res.best, res.infos, s.engineStyle);
+      const p = selectedMove ? tryUci(fen, selectedMove) : null;
       if (!p) {
         setThinking(null);
         setEngineErr("引擎返回的着法与当前局面不符，可以重试");
@@ -353,7 +357,7 @@ export default function App() {
       setThinking(null);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb]);
+  }, [engineReady, over, editor, humanColor, aiPaused, chess, kick, settings.level, settings.aiWhiteLevel, settings.aiBlackLevel, settings.humanLike, settings.pace, settings.fixedMs, settings.hashMb, settings.engineStyle]);
 
   useEffect(() => {
     if (!thinking) return;
@@ -649,7 +653,7 @@ export default function App() {
   // —— 箭头 ——
   const arrows: Arrow[] = useMemo(() => {
     const out: Arrow[] = [];
-    if (!viewRec || viewRec.terminal) return out;
+    if (!viewRec || viewRec.terminal || (viewRec.lines[0]?.depth ?? 0) < 8) return out;
     const focusedHere = focusLine?.fen === viewFen;
     const showAnalysis = (settings.arrows || focusedHere) && settings.analysisLevel >= 1 && (!live || humanTurn || over || focusedHere);
     const showHint = hint !== null && hint === fenKey(viewFen) && live;
@@ -660,10 +664,11 @@ export default function App() {
     // 只画同一搜索深度的候选，避免 MultiPV 不同深度交替到达时出现重复和错位。
     const depth = viewRec.lines[0]?.depth;
     const ucis = focusedUci ? [focusedUci] : viewRec.lines.filter((l, i) => i === 0 || l.depth === depth).slice(0, n).map(l => l.pv[0]).filter(Boolean);
+    const legal = new Set(new Chess(viewFen).moves({verbose:true}).map(m => m.from + m.to + (m.promotion ?? "")));
     const seen = new Set<string>();
     ucis.forEach((u, i) => {
       const squares = u.slice(0, 4);
-      if (squares.length !== 4 || seen.has(squares)) return;
+      if (squares.length !== 4 || !legal.has(u) || seen.has(squares)) return;
       seen.add(squares);
       out.push({ from: u.slice(0, 2), to: u.slice(2, 4), color: colors[i], opacity: i === 0 ? 0.48 : 0.3, width: i === 0 ? 0.16 : 0.125 });
     });

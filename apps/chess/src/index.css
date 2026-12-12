@@ -478,3 +478,15 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .editor-engine label { display:grid; gap:5px; min-width:0; }
 .editor-engine .btn { justify-self:start; }
 .editor-card .ai-strengths { min-width:0; }
+.moment-filters, .moment-controls, .moment-tabs { display:flex; gap:5px; flex-wrap:wrap; align-items:center; margin-top:7px; }
+.moment-filters [aria-pressed="true"], .moment-controls [aria-pressed="true"], .moment-tabs [aria-pressed="true"] { color:#fff; background:#23836b; }
+.moment-tabs .coach-moment { width:auto; display:block; padding:5px 8px; font-size:12px; }
+.moment-content { display:grid; grid-template-columns:minmax(100px, 145px) minmax(0,1fr); gap:10px; margin-top:9px; }
+.moment-board { width:100%; position:relative; align-self:start; }
+.moment-arrow { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.moment-info { display:flex; flex-direction:column; align-items:flex-start; gap:3px; font-size:12px; min-width:0; }
+.moment-info small { font-size:11px; opacity:.76; line-height:1.4; }
+.moment-controls > span,.moment-controls > small { font-size:11px; opacity:.7; }
+.moment-controls button:disabled { opacity:.4; cursor:not-allowed; }
+.chess-app[data-theme="light"] .moment-tabs [aria-pressed="true"] { background:#18795e; color:white; }
+.settings-intro-mark .geo-icon { width:26px; height:26px; }
