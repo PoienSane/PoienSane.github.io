@@ -1,0 +1,61 @@
+{
+  "id": "a848dc99238f11910b0b4d96a1692249",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>为了保护环境，治理水土流失，学校的环保小组测定了山洪冲刷地面时洪水中的平均含沙量（即每立方米的洪水中所含泥沙的质量）．治理环境之前，他们共采集了38立方分米的水样，称得其总质量为38.7千克，已知干燥的泥沙的密度$\\rho _{\\text{泥}}=2.4\\times 10^{3}$千克/米$^{3}$，试求洪水中的平均含沙量是多少？（保留一位小数）</p>",
+  "options": [],
+  "answer": "解：因为洪水的含沙量是指单位体积的河水中含有泥沙的质量，所以它的定义式可写作x=<img src=\"https://thumb.zyjl.cn/pic5/latex/15303.png\">．<br>x表示洪水中的含沙量，m表示洪水中含有泥沙的质量，V表示洪水的体积．<br>则：$m_{\\text{沙}}=Vx$，$m_{\\text{水}}=m-m_{\\text{沙}}=m-Vx$，<br>∴$V_{\\text{沙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/285579.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/472460.png\">，<br>$V_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19293.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/472461.png\">，<br>又∵$V_{\\text{沙}}+V_{\\text{水}}=V$，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/472460.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/285578.png\">$=V$，<br>∴代入数据得：<img src=\"https://thumb.zyjl.cn/pic5/latex/472462.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/472463.png\">$=3.8\\times 10^{-2}\\,\\mathrm{m^{3}}$，<br>解得：$x\\approx 31.6\\,\\mathrm{kg/m^{3}}$．<br>答：洪水中的平均含沙量是$31.6\\,\\mathrm{kg/m^{3}}$．<br>分析：根据含沙量的定义我们可以得出它的定义式，抽象出它的计算公式，然后根据已知数据列出关系式即可求解．<br>点评：本题考查了密度的公式的应用，计算过程比较繁琐，容易出错，但注意正确理解含沙量的物理意义．与密度、压强、功率、速度等等，它们定义的方式相同．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为了保护环境，治理水土流失，学校的环保小组测定了山洪冲刷地面时洪水中的平均含沙量（即每立方米的洪水中所含泥沙的质量）．治理环境之前，他们共采集了38立方分米的水样，称得其总质量为38.7千克，已知干燥的泥沙的密度$\\rho _{\\text{泥}}=2.4\\times 10^{3}$千克/米$^{3}$，试求洪水中的平均含沙量是多少？（保留一位小数）",
+  "answerText": "解：因为洪水的含沙量是指单位体积的河水中含有泥沙的质量，所以它的定义式可写作x=[图]．\nx表示洪水中的含沙量，m表示洪水中含有泥沙的质量，V表示洪水的体积．\n则：$m_{\\text{沙}}=Vx$，$m_{\\text{水}}=m-m_{\\text{沙}}=m-Vx$，\n∴$V_{\\text{沙}}=$[图]$=$[图]，\n$V_{\\text{水}}=$[图]$=$[图]，\n又∵$V_{\\text{沙}}+V_{\\text{水}}=V$，\n∴[图]+[图]$=V$，\n∴代入数据得：[图]+[图]$=3.8\\times 10^{-2}\\,\\mathrm{m^{3}}$，\n解得：$x\\approx 31.6\\,\\mathrm{kg/m^{3}}$．\n答：洪水中的平均含沙量是$31.6\\,\\mathrm{kg/m^{3}}$．\n分析：根据含沙量的定义我们可以得出它的定义式，抽象出它的计算公式，然后根据已知数据列出关系式即可求解．\n点评：本题考查了密度的公式的应用，计算过程比较繁琐，容易出错，但注意正确理解含沙量的物理意义．与密度、压强、功率、速度等等，它们定义的方式相同．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/15303.png",
+      "local": "images/92/92e5f6190ed4f8309715ea059b24cde498e63ee1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/285579.png",
+      "local": "images/be/be3dfc8520cdb8a480a749ac420d7bcd4dd24fb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/472460.png",
+      "local": "images/dc/dc74c2b0632a2ff9e0ebe8178977f47b1ddf7554.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19293.png",
+      "local": "images/7a/7a4470761000f1d26eeedaf31ef8321e61705003.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/472461.png",
+      "local": "images/1b/1b98f214fc8e40e95ee0d06af279a87b2e20b650.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/285578.png",
+      "local": "images/55/55d8e5f6addefba4396cebaeeb10b6914de21d87.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/472462.png",
+      "local": "images/53/533f0fe3c9498af8f00d859ecbaf1e0ee27758ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/472463.png",
+      "local": "images/75/75ee444c2feaf4b0046c347657052ce40b68814c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a848dc99238f11910b0b4d96a1692249",
+  "textHash": "ce2f930edd223f7320de",
+  "crawledAt": "2026-12-11T14:05:24.737Z"
+}

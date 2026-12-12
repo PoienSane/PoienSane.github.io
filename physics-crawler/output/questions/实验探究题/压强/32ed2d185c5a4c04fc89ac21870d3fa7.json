@@ -1,0 +1,69 @@
+{
+  "id": "32ed2d185c5a4c04fc89ac21870d3fa7",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年上海市青浦区中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_ST/images0.png\">底面积分别为$4\\times 10^{-2}$米$^{2}$和$1\\times 10^{-2}$米$^{2}$的甲、乙两个容器分别盛有相同深度的酒精和水，如图所示，通过测量得到甲容器内酒精的体积为$2\\times 10^{-2}$米$^{3}$．（酒精的密度为$0.8\\times 10^{3}$千克/米$^{3}$）<br>求：<br>（1）甲容器内酒精的质量m．<br>（2）乙容器底部受到的水的压强p．<br>（3）某同学在两容器中分别抽去相同体积的液体后，剩余部分的液体对甲、乙容器底部的压强分别为$p_{\\text{甲}}$′和$p_{\\text{乙}}$′，请通过计算比较它们的大小关系及其对应的V的取值范围．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知酒精的密度和体积，利用公式$m=\\rho V$可以得到酒精的质量；<br>（2）已知甲容器的底面积和所盛酒精的体积，可以得到酒精的深度，也就得到了乙容器中水的深度；已知水的深度和密度，利用公式$P=\\rho gh$计算乙容器底受到的压强；<br>（3）在两容器中分别抽去相同体积的液体后，受力面积不变，求出剩余部分对容器底的压力、压强；根据剩余部分对容器底的压强相等，列出方程求V的大小；进而得出它们对容器底的压强大小关系及其对应的V的取值范围．<br><em>解答：</em>解：<br>（1）甲容器中酒精的质量为<br>$m_{\\text{酒}}=\\rho _{\\text{酒}}\\,\\mathrm{V}_{\\text{酒}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\times 10^{-2}\\,\\mathrm{m^{3}}=16\\,\\mathrm{kg}$<br>（2）乙容器中水的深度为<br>$h_{\\text{水}}=h_{\\text{酒}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/1.png\">$=0.5\\,\\mathrm{m}$<br>乙容器底受到水的压强为<br>$P_{\\text{水}}=\\rho _{\\text{水}}gh_{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m}=4.9\\times 10^{3}\\,\\mathrm{Pa}$<br>（3）原来乙容器中水的体积为$V_{\\text{水}}=S_{\\text{水}}\\,\\mathrm{h}_{\\text{水}}=1\\times 10^{-2}\\,\\mathrm{m^{2}}\\times 0.5\\,\\mathrm{m}=0.5\\times 10^{-2}\\,\\mathrm{m^{3}}$在两容器中分别抽去相同体积的液体后，受力面积不变，<br>酒精对甲容器底的压力$F_{\\text{甲}}$′$=G_{\\text{酒}}$′$=\\rho _{\\text{酒}}gV_{\\text{酒}}$′$=\\rho _{\\text{酒}}\\,\\mathrm{g}$（$V_{\\text{酒}}-V$）<br>酒精对甲容器底的压强为$P_{\\text{甲}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/3.png\"><br>水对乙容器底的压力$F_{\\text{乙}}$′$=G_{\\text{水}}$′$=\\rho _{\\text{水}}gV_{\\text{水}}$′$=\\rho _{\\text{水}}\\,\\mathrm{g}$（$V_{\\text{水}}-V$）<br>水对乙容器底的压强为$P_{\\text{乙}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/5.png\"><br>∵$P_{\\text{酒}}$′$=P_{\\text{水}}$′，<br>即：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/7.png\"><br>解得：$V=1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>若$P_{\\text{甲}}$′＞$P_{\\text{乙}}$′，V＜$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$；<br>若$P_{\\text{甲}}$′＜$P_{\\text{乙}}$′，V＞$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$．<br>答：<br>（1）甲容器内酒精的质量为$16\\,\\mathrm{kg}$；<br>（2）乙容器内水的压强为$4.9\\times 10^{3}\\,\\mathrm{Pa}$；<br>（3）若$P_{\\text{甲}}$′＞$P_{\\text{乙}}$′，V＜$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$；若$P_{\\text{甲}}$′＜$P_{\\text{乙}}$′，V＞$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$．<br><em>点评：</em>此题考查了学生对密度公式、压强公式、液体压强公式的掌握和运用，对于直壁容器（圆柱形、正方体、长方体）液体对容器底的压力$F=G$、压强p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/8.png\">，用好这个特殊的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]底面积分别为$4\\times 10^{-2}$米$^{2}$和$1\\times 10^{-2}$米$^{2}$的甲、乙两个容器分别盛有相同深度的酒精和水，如图所示，通过测量得到甲容器内酒精的体积为$2\\times 10^{-2}$米$^{3}$．（酒精的密度为$0.8\\times 10^{3}$千克/米$^{3}$）\n求：\n（1）甲容器内酒精的质量m．\n（2）乙容器底部受到的水的压强p．\n（3）某同学在两容器中分别抽去相同体积的液体后，剩余部分的液体对甲、乙容器底部的压强分别为$p_{\\text{甲}}$′和$p_{\\text{乙}}$′，请通过计算比较它们的大小关系及其对应的V的取值范围．",
+  "answerText": "分析：（1）已知酒精的密度和体积，利用公式$m=\\rho V$可以得到酒精的质量；\n（2）已知甲容器的底面积和所盛酒精的体积，可以得到酒精的深度，也就得到了乙容器中水的深度；已知水的深度和密度，利用公式$P=\\rho gh$计算乙容器底受到的压强；\n（3）在两容器中分别抽去相同体积的液体后，受力面积不变，求出剩余部分对容器底的压力、压强；根据剩余部分对容器底的压强相等，列出方程求V的大小；进而得出它们对容器底的压强大小关系及其对应的V的取值范围．\n解答：解：\n（1）甲容器中酒精的质量为\n$m_{\\text{酒}}=\\rho _{\\text{酒}}\\,\\mathrm{V}_{\\text{酒}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\times 10^{-2}\\,\\mathrm{m^{3}}=16\\,\\mathrm{kg}$\n（2）乙容器中水的深度为\n$h_{\\text{水}}=h_{\\text{酒}}=$[图]$=$[图]$=0.5\\,\\mathrm{m}$\n乙容器底受到水的压强为\n$P_{\\text{水}}=\\rho _{\\text{水}}gh_{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m}=4.9\\times 10^{3}\\,\\mathrm{Pa}$\n（3）原来乙容器中水的体积为$V_{\\text{水}}=S_{\\text{水}}\\,\\mathrm{h}_{\\text{水}}=1\\times 10^{-2}\\,\\mathrm{m^{2}}\\times 0.5\\,\\mathrm{m}=0.5\\times 10^{-2}\\,\\mathrm{m^{3}}$在两容器中分别抽去相同体积的液体后，受力面积不变，\n酒精对甲容器底的压力$F_{\\text{甲}}$′$=G_{\\text{酒}}$′$=\\rho _{\\text{酒}}gV_{\\text{酒}}$′$=\\rho _{\\text{酒}}\\,\\mathrm{g}$（$V_{\\text{酒}}-V$）\n酒精对甲容器底的压强为$P_{\\text{甲}}$′$=$[图]$=$[图]\n水对乙容器底的压力$F_{\\text{乙}}$′$=G_{\\text{水}}$′$=\\rho _{\\text{水}}gV_{\\text{水}}$′$=\\rho _{\\text{水}}\\,\\mathrm{g}$（$V_{\\text{水}}-V$）\n水对乙容器底的压强为$P_{\\text{乙}}$′$=$[图]$=$[图]\n∵$P_{\\text{酒}}$′$=P_{\\text{水}}$′，\n即：[图]$=$[图]\n解得：$V=1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n若$P_{\\text{甲}}$′＞$P_{\\text{乙}}$′，V＜$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$；\n若$P_{\\text{甲}}$′＜$P_{\\text{乙}}$′，V＞$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$．\n答：\n（1）甲容器内酒精的质量为$16\\,\\mathrm{kg}$；\n（2）乙容器内水的压强为$4.9\\times 10^{3}\\,\\mathrm{Pa}$；\n（3）若$P_{\\text{甲}}$′＞$P_{\\text{乙}}$′，V＜$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$；若$P_{\\text{甲}}$′＜$P_{\\text{乙}}$′，V＞$1.25\\times 10^{-3}\\,\\mathrm{m^{3}}$．\n点评：此题考查了学生对密度公式、压强公式、液体压强公式的掌握和运用，对于直壁容器（圆柱形、正方体、长方体）液体对容器底的压力$F=G$、压强p=[图]，用好这个特殊的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_ST/images0.png",
+      "local": "images/55/55bf16afd72f0770f2e834ba50697aaba3c37ac6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/0.png",
+      "local": "images/d6/d6df1c9e9b8864d139968e8d9ab581f10ab7a5c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/1.png",
+      "local": "images/f0/f0e2b5ef38a549dba9fda24bcb56ed63326dbb77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/2.png",
+      "local": "images/d0/d0e6ad010e5b396c5928c20d6c9962255cdcb5c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/3.png",
+      "local": "images/a5/a5b909a1b95d3221665908c3c00b3a4c6f564682.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/4.png",
+      "local": "images/52/52e34afb5e5bc07a01084db011d0110709b262bb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/5.png",
+      "local": "images/ad/ad62f5d76ff68980e01d496aa64cc706a31e84dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/6.png",
+      "local": "images/d5/d599f4ff53a587d0ed3b1a93ed74b7d24a036c42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/7.png",
+      "local": "images/83/830a83f58eb93c3343e104ce28584fa78a2425cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229021_DA/8.png",
+      "local": "images/0e/0e6914827f891c7aa7e8e99daf9d07f5763f45bc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 53,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_32ed2d185c5a4c04fc89ac21870d3fa7",
+  "textHash": "7eae9bf8f541ca5ee81b",
+  "crawledAt": "2026-12-11T13:59:08.564Z"
+}

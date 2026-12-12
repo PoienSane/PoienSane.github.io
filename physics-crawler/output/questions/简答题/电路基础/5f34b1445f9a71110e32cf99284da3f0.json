@@ -1,0 +1,81 @@
+{
+  "id": "5f34b1445f9a71110e32cf99284da3f0",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示电路，电源电压不变，R1为定值电阻．闭合开关S，将滑动变阻器R2的滑片P从a向b移动的过程中，电压表和电流表的示数变化情况如乙图所示，则电源电压为V．当滑动变阻器的滑片P在中点时，两电表的示数对应于乙图中的点（选填“A”、“B”、“C”、“D”或“E”）．<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_ST/SYS201804082206402742907966_ST.001.png\" width=\"199\" height=\"96\"></p>",
+  "options": [],
+  "answer": "6；B",
+  "analysis": "【解析】(1)由电路图可知，当滑片P在a端时滑动变阻器全部接入，R1与R2串联，即电路中电流最小时，则由图象可知此时电路中的电流Ia <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $0.2\\,\\mathrm{A}$，R2两端的电压U2 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $4\\,\\mathrm{V}$，由欧姆定律得：R2 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.002.png\" width=\"36\" height=\"37\" class=\"math-img\"> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.003.png\" width=\"68\" height=\"32\" class=\"math-img\"> $20\\,\\mathrm{\\Omega }$；串联电路中总电压等于各分电压之和，根据欧姆定律可得：电源电压U <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> IaR1 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.004.png\" width=\"22\" height=\"19\" class=\"math-img\"> U2 ， 即：U <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $0.2\\,\\mathrm{A}\\times R1$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.004.png\" width=\"22\" height=\"19\" class=\"math-img\"> $4\\,\\mathrm{V}$…①，当滑片P在b端时,滑动变阻器没有连入电路,电压表示数为零,由图象可知这时电路中电流为$Ib=0.6\\,\\mathrm{A}$,电源电压加在R1上，则$U=IbR1$；即：U <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $0.6\\,\\mathrm{A}\\times R1$…②解①②得：R1 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $10\\,\\mathrm{\\Omega }$，U <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $6\\,\\mathrm{V}$；当滑动变阻器的滑片P在中点时,则滑动变阻器连入电路的阻值为 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.005.png\" width=\"48\" height=\"32\" class=\"math-img\"> R2 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.006.png\" width=\"29\" height=\"32\" class=\"math-img\"> $\\times 20\\,\\mathrm{\\Omega }$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $10\\,\\mathrm{\\Omega }$，所以总阻值：R′ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> R1 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.007.png\" width=\"61\" height=\"25\" class=\"math-img\"> $10\\,\\mathrm{\\Omega }$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.004.png\" width=\"22\" height=\"19\" class=\"math-img\"> $10\\,\\mathrm{\\Omega }$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png\" width=\"22\" height=\"19\" class=\"math-img\"> $20\\,\\mathrm{\\Omega }$，则电流表的示数为：I′ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.008.png\" width=\"33\" height=\"35\" class=\"math-img\"> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.009.png\" width=\"66\" height=\"32\" class=\"math-img\"> $0.3\\,\\mathrm{A}$.由图象可知：电流表示数为$0.3\\,\\mathrm{A}$时对应的点是B.根据图像可知电路中的电流与电压的对应关系，求出<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.010.png\" width=\"20\" height=\"22\" class=\"math-img\">的电阻来。在根据串联电路中各处的电流相等和串联电路中的分压关系列出方程粗可求得出电源电压和<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.011.png\" width=\"20\" height=\"22\" class=\"math-img\">的电阻；再根据欧姆定律的公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.012.png\" width=\"38\" height=\"32\" class=\"math-img\">求出对应电阻下的电流，最后根据图像可知电流表对应的的点。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示电路，电源电压不变，R1为定值电阻．闭合开关S，将滑动变阻器R2的滑片P从a向b移动的过程中，电压表和电流表的示数变化情况如乙图所示，则电源电压为V．当滑动变阻器的滑片P在中点时，两电表的示数对应于乙图中的点（选填“A”、“B”、“C”、“D”或“E”）．\n[图]",
+  "answerText": "6；B 【解析】(1)由电路图可知，当滑片P在a端时滑动变阻器全部接入，R1与R2串联，即电路中电流最小时，则由图象可知此时电路中的电流Ia [图] $0.2\\,\\mathrm{A}$，R2两端的电压U2 [图] $4\\,\\mathrm{V}$，由欧姆定律得：R2 [图] [图] $20\\,\\mathrm{\\Omega }$；串联电路中总电压等于各分电压之和，根据欧姆定律可得：电源电压U [图] IaR1 [图] U2 ， 即：U [图] $0.2\\,\\mathrm{A}\\times R1$ [图] $4\\,\\mathrm{V}$…①，当滑片P在b端时,滑动变阻器没有连入电路,电压表示数为零,由图象可知这时电路中电流为$Ib=0.6\\,\\mathrm{A}$,电源电压加在R1上，则$U=IbR1$；即：U [图] $0.6\\,\\mathrm{A}\\times R1$…②解①②得：R1 [图] $10\\,\\mathrm{\\Omega }$，U [图] $6\\,\\mathrm{V}$；当滑动变阻器的滑片P在中点时,则滑动变阻器连入电路的阻值为 [图] R2 [图] $\\times 20\\,\\mathrm{\\Omega }$ [图] $10\\,\\mathrm{\\Omega }$，所以总阻值：R′ [图] R1 [图] $10\\,\\mathrm{\\Omega }$ [图] $10\\,\\mathrm{\\Omega }$ [图] $20\\,\\mathrm{\\Omega }$，则电流表的示数为：I′ [图] [图] $0.3\\,\\mathrm{A}$.由图象可知：电流表示数为$0.3\\,\\mathrm{A}$时对应的点是B.根据图像可知电路中的电流与电压的对应关系，求出[图]的电阻来。在根据串联电路中各处的电流相等和串联电路中的分压关系列出方程粗可求得出电源电压和[图]的电阻；再根据欧姆定律的公式[图]求出对应电阻下的电流，最后根据图像可知电流表对应的的点。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_ST/SYS201804082206402742907966_ST.001.png",
+      "local": "images/14/1477bfddbf3f41ff1c0f35b69900038b027e17f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.001.png",
+      "local": "images/2d/2d7576bd161ce9b2974d6ae541494df1be5918db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.002.png",
+      "local": "images/fb/fb1a468104e0fce668a2fed5bb666d0f0dae60a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.003.png",
+      "local": "images/be/bec2acbebed6df567c089c9a06f80cdaa465efa1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.004.png",
+      "local": "images/60/601dd8798424272ee271e74d13f0d8cb8529b7f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.005.png",
+      "local": "images/1c/1c72e50bf54a35c20ff42325f712a7f7643bfb7d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.006.png",
+      "local": "images/5e/5e4940463557883e8a8d3347e1b6f927c3601d1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.007.png",
+      "local": "images/fe/fe4d175b340f789819a8cb53ce4a1b12d1be79f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.008.png",
+      "local": "images/a0/a00b8ea63659b747aea541b06b6b36219c434f4f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.009.png",
+      "local": "images/35/35bc943e545bebc96d7f79feeffdf617847d3019.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.010.png",
+      "local": "images/43/4316a510f70f61a7122fe94afd4f3394dd5995ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.011.png",
+      "local": "images/f5/f557f1455736e8793f899130eeb9774c0543648c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/04/08/22/1032d299/SYS201804082206402742907966_DA/SYS201804082206402742907966_DA.012.png",
+      "local": "images/8d/8d44402d97f0edba6679e5423e4d569affd5ea2a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5f34b1445f9a71110e32cf99284da3f0",
+  "textHash": "634538aa57a8248b24b0",
+  "crawledAt": "2026-12-11T14:05:26.977Z"
+}

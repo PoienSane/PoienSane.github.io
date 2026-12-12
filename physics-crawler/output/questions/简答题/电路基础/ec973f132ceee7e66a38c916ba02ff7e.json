@@ -1,0 +1,45 @@
+{
+  "id": "ec973f132ceee7e66a38c916ba02ff7e",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年广东省广州市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "要使“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的灯泡接在$8\\,\\mathrm{V}$的电源上能正常发光，应串联一个多大的电阻？",
+  "options": [],
+  "answer": "<em>分析：</em>由灯泡铭牌信息可知灯泡的额定电压为$6\\,\\mathrm{V}$，额定功率为$3\\,\\mathrm{W}$，则可由功率公式求得灯泡的额定电流；而电源电压大于灯泡的额定电压，故应串联一个电阻分得多余的电压；则由串联电路的规律可得分压电阻两端的电压，由欧姆定律可得到串联电阻的阻值．<br><em>解答：</em>解：灯泡的额定电压：$U=6\\,\\mathrm{V}$；额定功率：$P=3\\,\\mathrm{W}$；<br>则由功率公式$P=UI$可得：<br>灯泡的额定电流：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/1.png\">$=0.5\\,\\mathrm{A}$；<br>串联电阻两端的电压：$U_{R}=U-U=8\\,\\mathrm{V}-6\\,\\mathrm{V}=2\\,\\mathrm{V}$；<br>故应串联电阻的阻值：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/3.png\">$=4\\,\\mathrm{\\Omega }$； <br>答：应串联电阻为$4\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题告诉我们一个解决生活中经常遇到的一个问题的方法，即当电源电压大于电器的额定电压时，可以通过串联电阻的方式使电器正常工作．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "要使“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的灯泡接在$8\\,\\mathrm{V}$的电源上能正常发光，应串联一个多大的电阻？",
+  "answerText": "分析：由灯泡铭牌信息可知灯泡的额定电压为$6\\,\\mathrm{V}$，额定功率为$3\\,\\mathrm{W}$，则可由功率公式求得灯泡的额定电流；而电源电压大于灯泡的额定电压，故应串联一个电阻分得多余的电压；则由串联电路的规律可得分压电阻两端的电压，由欧姆定律可得到串联电阻的阻值．\n解答：解：灯泡的额定电压：$U=6\\,\\mathrm{V}$；额定功率：$P=3\\,\\mathrm{W}$；\n则由功率公式$P=UI$可得：\n灯泡的额定电流：I=[图]$=$[图]$=0.5\\,\\mathrm{A}$；\n串联电阻两端的电压：$U_{R}=U-U=8\\,\\mathrm{V}-6\\,\\mathrm{V}=2\\,\\mathrm{V}$；\n故应串联电阻的阻值：R=[图]$=$[图]$=4\\,\\mathrm{\\Omega }$； \n答：应串联电阻为$4\\,\\mathrm{\\Omega }$．\n点评：本题告诉我们一个解决生活中经常遇到的一个问题的方法，即当电源电压大于电器的额定电压时，可以通过串联电阻的方式使电器正常工作．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/0.png",
+      "local": "images/bc/bc6e8b01a73d1e457cba8724dcadc7d835c50c1e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/1.png",
+      "local": "images/66/660d8ff1716414039558055d823df322fd44e24f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/2.png",
+      "local": "images/25/2591de2537cba54a6a1ee4487553dd3923d98463.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580198681148/SYS201310231058019868114019_DA/3.png",
+      "local": "images/f0/f0c7018bf6e8f1c5674f32887a91e931be80de9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ec973f132ceee7e66a38c916ba02ff7e",
+  "textHash": "d9b5bafefaaebbd55d62",
+  "crawledAt": "2026-12-11T13:55:46.716Z"
+}

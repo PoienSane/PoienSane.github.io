@@ -1,0 +1,85 @@
+{
+  "id": "5a54ef744e28c7f4766839a1230228b3",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示某家用电压力锅及其工作原理图，R1、R2分别是主加热器和保压加热器，R1的额定功率为$800\\,\\mathrm{W}$；L是用来指示电压力锅工作状态的变色发光二极管，当通过它的电流小于$40\\,\\mathrm{mA}$时，发红光，达到$40\\,\\mathrm{mA}$时，开始发绿光，只要有电流通过L其两端电压就恒为$2\\,\\mathrm{V}$；R0是特殊电阻，其阻值随锅内温度变化而改变；接通电路，开关S自动与触点a、b闭合，开始加热，当锅内水温达到$105^\\circ\\mathrm{C}$时，S自动与a、b断开，并与触点c接通，开始保压，此时锅内水温不变，且未沸腾． <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_ST/SYS201708151237447005183771_ST.001.png\" width=\"302\" height=\"124\"><br>求：<br>（1）电压力锅正常工作时，若指示灯L发绿光，R0的最大阻值是多少？<br>（2）当锅内气压为$110\\,\\mathrm{kPa}$时，锅内气体对面积为$400\\,\\mathrm{cm}2$的锅盖的压力多大？<br>（3）在保压状态下，加热器正常工作$1\\,\\mathrm{h}$耗电0.2kWh，R2的阻值是多少？<br>（4）用该压力锅对$5\\,\\mathrm{L}$、$20^\\circ\\mathrm{C}$的水加热，正常工作$35\\,\\mathrm{min}$，水温升高到多少$^\\circ\\mathrm{C}$？【已知消耗的电能有90%被有效利用，水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）】</p>",
+  "options": [],
+  "answer": "<br>（1）解：要使指示灯发绿光，电路中的最小电流$I=40\\,\\mathrm{mA}=0.04\\,\\mathrm{A}$，L两端电压恒为$UL=2\\,\\mathrm{V}$， </p><p>根据串联电路电压规律可知，R0两端电压：</p><p>$U0=U$额﹣$UL=220\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=218\\,\\mathrm{V}$；</p><p>由I= <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> 得，R0的最大阻值：</p><p>$R0=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.002.png\" width=\"16\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.003.png\" width=\"34\" height=\"32\" class=\"math-img\"> $=5450\\,\\mathrm{\\Omega }$；</p><p>答：R0的最大阻值为$5450\\,\\mathrm{\\Omega }$；</p><p><br>（2）解：锅内气压为$P=110\\,\\mathrm{kPa}=1.1\\times 105\\,\\mathrm{Pa}$．锅盖面积$S=400\\,\\mathrm{cm}2=0.04\\,\\mathrm{m}2$． </p><p>由P= <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.004.png\" width=\"9\" height=\"32\" class=\"math-img\"> 得，锅内气体对锅盖的压力：</p><p>$F=PS=1.1\\times 105\\,\\mathrm{Pa}\\times 0.04\\,\\mathrm{m}2=4400\\,\\mathrm{N}$．</p><p>答：当锅内气压为110千帕时，锅内气体对锅盖（400厘米2）的压力为$4400\\,\\mathrm{N}$；</p><p><br>（3）解：保压时，加热器R2工作，加热器电功率： </p><p>$P2=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.005.png\" width=\"19\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.006.png\" width=\"55\" height=\"32\" class=\"math-img\"> $=0.2\\,\\mathrm{kW}=200\\,\\mathrm{W}$，</p><p>由P= <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.007.png\" width=\"16\" height=\"35\" class=\"math-img\"> 得，R2的阻值：</p><p>$R2=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.008.png\" width=\"20\" height=\"40\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.009.png\" width=\"47\" height=\"35\" class=\"math-img\"> $=242\\,\\mathrm{\\Omega }$；</p><p>答：R2的阻值为$242\\,\\mathrm{\\Omega }$；</p><p><br>（4）解：假设电压力锅在$35\\,\\mathrm{min}$内一直处于加热状态， </p><p>则水吸收的热量：</p><p>$Q_{\\text{吸}}=\\eta$（P1+P2）t</p><p>$=90\\%\\times$（$800\\,\\mathrm{W}+200\\,\\mathrm{W}$）$\\times 35\\times 60\\,\\mathrm{s}$</p><p>$=1.89\\times 106\\,\\mathrm{J}$，</p><p>水的体积$V_{\\text{水}}=5\\,\\mathrm{L}=5\\,\\mathrm{dm}3=5\\times 10$﹣$3\\,\\mathrm{m}3$，</p><p>水的质量：$m_{\\text{水}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3\\times 5\\times 10$﹣$3\\,\\mathrm{m}3=5\\,\\mathrm{kg}$，</p><p>由$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}$水（t﹣t0）得，水的末温：</p><p>$t=t0+$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.010.png\" width=\"38\" height=\"37\" class=\"math-img\"></p><p>$=20^\\circ\\mathrm{C}+$ <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.011.png\" width=\"143\" height=\"38\" class=\"math-img\"></p><p>$=110^\\circ\\mathrm{C}$，</p><p>由于锅内水温达到$105^\\circ\\mathrm{C}$时，压力锅处于保压状态，温度保持不变，</p><p>所以吸热后水温升高到$105^\\circ\\mathrm{C}$．</p><p>答：用该压力锅对$5\\,\\mathrm{L}$、$20^\\circ\\mathrm{C}$的水加热，正常工作$35\\,\\mathrm{min}$后，水温升高到105摄氏度．",
+  "analysis": "【解析】（1）发光二极管L与电阻R0串联，L两端电压恒为$2\\,\\mathrm{V}$，根据串联电路电压的规律求出R0两端电压，指示灯发绿光，电路中的最小电流I为$40\\,\\mathrm{mA}$，根据欧姆定律求出R0的最大阻值；（2）知道锅内气压和锅盖的面积，根据压强公式的变形公式$F=PS$求出锅内气体对锅盖的压力；（3）已知消耗的电能和时间，先根据P= <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.012.png\" width=\"14\" height=\"32\" class=\"math-img\"> 求出加热器的电功率，再根据R= <img src=\"https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.013.png\" width=\"16\" height=\"35\" class=\"math-img\"> 求出R2的阻值；（4）已知消耗的电能有90%被有效利用，根据公式$Q=\\eta Pt$可求水吸收的热量，再利用公式$Q=cm$（t﹣t0）的变形公式可求水升高的温度．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示某家用电压力锅及其工作原理图，R1、R2分别是主加热器和保压加热器，R1的额定功率为$800\\,\\mathrm{W}$；L是用来指示电压力锅工作状态的变色发光二极管，当通过它的电流小于$40\\,\\mathrm{mA}$时，发红光，达到$40\\,\\mathrm{mA}$时，开始发绿光，只要有电流通过L其两端电压就恒为$2\\,\\mathrm{V}$；R0是特殊电阻，其阻值随锅内温度变化而改变；接通电路，开关S自动与触点a、b闭合，开始加热，当锅内水温达到$105^\\circ\\mathrm{C}$时，S自动与a、b断开，并与触点c接通，开始保压，此时锅内水温不变，且未沸腾． [图]\n求：\n（1）电压力锅正常工作时，若指示灯L发绿光，R0的最大阻值是多少？\n（2）当锅内气压为$110\\,\\mathrm{kPa}$时，锅内气体对面积为$400\\,\\mathrm{cm}2$的锅盖的压力多大？\n（3）在保压状态下，加热器正常工作$1\\,\\mathrm{h}$耗电0.2kWh，R2的阻值是多少？\n（4）用该压力锅对$5\\,\\mathrm{L}$、$20^\\circ\\mathrm{C}$的水加热，正常工作$35\\,\\mathrm{min}$，水温升高到多少$^\\circ\\mathrm{C}$？【已知消耗的电能有90%被有效利用，水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）】",
+  "answerText": "（1）解：要使指示灯发绿光，电路中的最小电流$I=40\\,\\mathrm{mA}=0.04\\,\\mathrm{A}$，L两端电压恒为$UL=2\\,\\mathrm{V}$， \n根据串联电路电压规律可知，R0两端电压：\n$U0=U$额﹣$UL=220\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=218\\,\\mathrm{V}$；\n由I= [图] 得，R0的最大阻值：\n$R0=$ [图] $=$ [图] $=5450\\,\\mathrm{\\Omega }$；\n答：R0的最大阻值为$5450\\,\\mathrm{\\Omega }$；\n（2）解：锅内气压为$P=110\\,\\mathrm{kPa}=1.1\\times 105\\,\\mathrm{Pa}$．锅盖面积$S=400\\,\\mathrm{cm}2=0.04\\,\\mathrm{m}2$． \n由P= [图] 得，锅内气体对锅盖的压力：\n$F=PS=1.1\\times 105\\,\\mathrm{Pa}\\times 0.04\\,\\mathrm{m}2=4400\\,\\mathrm{N}$．\n答：当锅内气压为110千帕时，锅内气体对锅盖（400厘米2）的压力为$4400\\,\\mathrm{N}$；\n（3）解：保压时，加热器R2工作，加热器电功率： \n$P2=$ [图] $=$ [图] $=0.2\\,\\mathrm{kW}=200\\,\\mathrm{W}$，\n由P= [图] 得，R2的阻值：\n$R2=$ [图] $=$ [图] $=242\\,\\mathrm{\\Omega }$；\n答：R2的阻值为$242\\,\\mathrm{\\Omega }$；\n（4）解：假设电压力锅在$35\\,\\mathrm{min}$内一直处于加热状态， \n则水吸收的热量：\n$Q_{\\text{吸}}=\\eta$（P1+P2）t\n$=90\\%\\times$（$800\\,\\mathrm{W}+200\\,\\mathrm{W}$）$\\times 35\\times 60\\,\\mathrm{s}$\n$=1.89\\times 106\\,\\mathrm{J}$，\n水的体积$V_{\\text{水}}=5\\,\\mathrm{L}=5\\,\\mathrm{dm}3=5\\times 10$﹣$3\\,\\mathrm{m}3$，\n水的质量：$m_{\\text{水}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3\\times 5\\times 10$﹣$3\\,\\mathrm{m}3=5\\,\\mathrm{kg}$，\n由$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}$水（t﹣t0）得，水的末温：\n$t=t0+$ [图]\n$=20^\\circ\\mathrm{C}+$ [图]\n$=110^\\circ\\mathrm{C}$，\n由于锅内水温达到$105^\\circ\\mathrm{C}$时，压力锅处于保压状态，温度保持不变，\n所以吸热后水温升高到$105^\\circ\\mathrm{C}$．\n答：用该压力锅对$5\\,\\mathrm{L}$、$20^\\circ\\mathrm{C}$的水加热，正常工作$35\\,\\mathrm{min}$后，水温升高到105摄氏度． 【解析】（1）发光二极管L与电阻R0串联，L两端电压恒为$2\\,\\mathrm{V}$，根据串联电路电压的规律求出R0两端电压，指示灯发绿光，电路中的最小电流I为$40\\,\\mathrm{mA}$，根据欧姆定律求出R0的最大阻值；（2）知道锅内气压和锅盖的面积，根据压强公式的变形公式$F=PS$求出锅内气体对锅盖的压力；（3）已知消耗的电能和时间，先根据P= [图] 求出加热器的电功率，再根据R= [图] 求出R2的阻值；（4）已知消耗的电能有90%被有效利用，根据公式$Q=\\eta Pt$可求水吸收的热量，再利用公式$Q=cm$（t﹣t0）的变形公式可求水升高的温度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_ST/SYS201708151237447005183771_ST.001.png",
+      "local": "images/c7/c758bdcccc4e57183169437d45dfc2e93dcd30bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.001.png",
+      "local": "images/60/60eb441bbff1793027506a1191382140f8c9b187.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.002.png",
+      "local": "images/0e/0ee771109c180b3cbd3321b3e22f756d68cc1ec9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.003.png",
+      "local": "images/5d/5d3caa278194d813370b6df52b425397943b60e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.004.png",
+      "local": "images/36/36a4ac50057f7944f58301065272ab42049b5438.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.005.png",
+      "local": "images/31/31bcb0188a74be597cd2e77c6a2a0191995499e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.006.png",
+      "local": "images/c3/c3ee95ac0bc2e5ef392761196caa16bd6bc4bc87.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.007.png",
+      "local": "images/6c/6ce0413b4f48620bfa2ca0c4b7603e2077f7ae80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.008.png",
+      "local": "images/25/2569ca0bd8b886861820bb83743f642e93eb1489.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.009.png",
+      "local": "images/11/113fe089f9e51a39a8dab2f42e1f1c757ed782b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.010.png",
+      "local": "images/cb/cbaa44bee1265ac96f480ed4e579b1ad5e53f7de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.011.png",
+      "local": "images/cf/cf5723dd71bf68fae7fdde7e23dca21082559223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.012.png",
+      "local": "images/f2/f22d2b988dbca8049aa0c1b7d4ba99119cf5666b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/08/15/12/3d80da45/SYS201708151237447005183771_DA/SYS201708151237447005183771_DA.013.png",
+      "local": "images/68/68c550cc24eb5cdadbb203312c966a1804b898ba.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 58,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5a54ef744e28c7f4766839a1230228b3",
+  "textHash": "0be919e6f46c3035f647",
+  "crawledAt": "2026-12-11T14:09:34.342Z"
+}

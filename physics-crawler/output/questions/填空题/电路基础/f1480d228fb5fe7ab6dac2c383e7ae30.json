@@ -1,0 +1,33 @@
+{
+  "id": "f1480d228fb5fe7ab6dac2c383e7ae30",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年中考物理综合复习精品：连接串联电路和并联电路（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电流表$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$的示数分别为$1.2\\,\\mathrm{A}$，$0.8\\,\\mathrm{A}$和$0.3\\,\\mathrm{A}$；那么通过$\\mathrm{L_{1}}$的电流强度为<u> </u>A，$\\mathrm{L_{2}}$中的电流强度为<u> </u>A，$\\mathrm{L_{3}}$中的电流强度为<u> </u>A．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083963546078/SYS201310231108396354607013_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>根据并联电路中电流规律进行分析，即先判断出各电流表所测的电流，然后根据总电流等于各支路电流之和进行计算即可．<br><em>解答：</em>解：由电路图可知：电流表$\\mathrm{A_{1}}$在干路中，故$\\mathrm{A_{1}}$测量总电流；<br>$\\mathrm{A_{2}}$与$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$串联，故$\\mathrm{A_{2}}$测量$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的总电流；<br>$\\mathrm{A_{3}}$与$\\mathrm{L_{3}}$串联，故$\\mathrm{A_{3}}$串联$\\mathrm{L_{3}}$的电流．<br>又知：$I_{1}=1.2\\,\\mathrm{A}$，$I_{2}=0.8\\,\\mathrm{A}$，$I_{3}=0.3\\,\\mathrm{A}$；<br>则通过$\\mathrm{L_{1}}$的电流为：$I_{L1}=I_{1}-I_{2}=1.2\\,\\mathrm{A}-0.8\\,\\mathrm{A}=0.4\\,\\mathrm{A}$；<br>通过$\\mathrm{L_{2}}$的电流为：$I_{L2}=I_{2}-I_{3}=0.8\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.5\\,\\mathrm{A}$；<br>通过$\\mathrm{L_{3}}$的电流为：$I_{L3}=I_{3}=0.3\\,\\mathrm{A}$．<br>故答案为：0.4；0.5；0.3．<br><em>点评：</em>解答本题的关键是搞清电流表测量哪部分用电器的电流，并且知道并联电路中电流的规律，会根据电流的关系进行计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电流表$\\mathrm{A_{1}}$、$\\mathrm{A_{2}}$和$\\mathrm{A_{3}}$的示数分别为$1.2\\,\\mathrm{A}$，$0.8\\,\\mathrm{A}$和$0.3\\,\\mathrm{A}$；那么通过$\\mathrm{L_{1}}$的电流强度为 A，$\\mathrm{L_{2}}$中的电流强度为 A，$\\mathrm{L_{3}}$中的电流强度为 A．\n[图]",
+  "answerText": "分析：根据并联电路中电流规律进行分析，即先判断出各电流表所测的电流，然后根据总电流等于各支路电流之和进行计算即可．\n解答：解：由电路图可知：电流表$\\mathrm{A_{1}}$在干路中，故$\\mathrm{A_{1}}$测量总电流；\n$\\mathrm{A_{2}}$与$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$串联，故$\\mathrm{A_{2}}$测量$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的总电流；\n$\\mathrm{A_{3}}$与$\\mathrm{L_{3}}$串联，故$\\mathrm{A_{3}}$串联$\\mathrm{L_{3}}$的电流．\n又知：$I_{1}=1.2\\,\\mathrm{A}$，$I_{2}=0.8\\,\\mathrm{A}$，$I_{3}=0.3\\,\\mathrm{A}$；\n则通过$\\mathrm{L_{1}}$的电流为：$I_{L1}=I_{1}-I_{2}=1.2\\,\\mathrm{A}-0.8\\,\\mathrm{A}=0.4\\,\\mathrm{A}$；\n通过$\\mathrm{L_{2}}$的电流为：$I_{L2}=I_{2}-I_{3}=0.8\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.5\\,\\mathrm{A}$；\n通过$\\mathrm{L_{3}}$的电流为：$I_{L3}=I_{3}=0.3\\,\\mathrm{A}$．\n故答案为：0.4；0.5；0.3．\n点评：解答本题的关键是搞清电流表测量哪部分用电器的电流，并且知道并联电路中电流的规律，会根据电流的关系进行计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083963546078/SYS201310231108396354607013_ST/images0.png",
+      "local": "images/39/3969013450910ddefdf05feafe1325ca2a426867.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1480d228fb5fe7ab6dac2c383e7ae30",
+  "textHash": "d53fdb78f0dacba942b9",
+  "crawledAt": "2026-12-11T14:00:07.751Z"
+}

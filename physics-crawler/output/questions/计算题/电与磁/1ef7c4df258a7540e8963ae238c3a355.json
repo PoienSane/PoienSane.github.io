@@ -1,0 +1,45 @@
+{
+  "id": "1ef7c4df258a7540e8963ae238c3a355",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电与磁",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年四川省阿坝州中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_ST/images0.png\">如图所示的电动观光车，有关技术参数如下表． <table><tbody><tr><td>空车质量</td><td>$1180\\,\\mathrm{kg}$</td><td>电动机额定功率</td><td>4kw</td></tr><tr><td> 满载成员</td><td>11人</td><td>电动机额定电压</td><td>$48\\,\\mathrm{V}$</td></tr><tr><td>满载时轮胎与地接触面积</td><td>$4\\times 250\\,\\mathrm{cm^{2}}$</td><td>最大车速</td><td>$45\\,\\mathrm{km/h}$</td></tr><tr><td>电动机效率</td><td>80%</td><td>平路续驶里程</td><td>$80\\,\\mathrm{km}$</td></tr></tbody></table> 根据技术参数，求解下列问题：（g取$10\\,\\mathrm{N/kg}$）<br>（1）设乘员质量均为$60\\,\\mathrm{kg}$，求满载时车对水平路面的压强．<br>（2）电动机以额定功率工作半小时消耗多少电能？电动机对外做了多少功？若这一过程中，观光车以$36\\,\\mathrm{km/h}$的速度沿水平路面匀速行驶，求车在行驶过程中受到的阻力．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）满载时对地面的压力等于乘客与空车的重力，接触面积已知，根据公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_DA/0.png\">可求对水平路面的压强．<br>（2）根据公式$W=Pt$可求消耗的电能，已知电动机的效率可求电动机对外做的功．已求出电动机对外做的功，根据公式$W=FS$可求牵引力，因为车匀速运动，牵引力等于阻力．<br><em>解答：</em>解：（1）$G=m_{\\text{总}}\\,\\mathrm{g}=$（$60\\,\\mathrm{kg}\\times 11+1180\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=18400\\,\\mathrm{N}$，<br>对水平路面的压强<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_DA/1.png\">．<br>答：满载时车对水平路面的压强为$184000\\,\\mathrm{Pa}$．<br>（2）消耗电能$W_{\\text{电}}=Pt=4\\,\\mathrm{kW}\\times 0.5\\,\\mathrm{h}=2\\,\\mathrm{kW}$?$h=7.2\\times 10^{6}\\,\\mathrm{J}$，<br>电动机对外做功$W_{\\text{机}}=\\eta W_{\\text{电}}=80\\%\\times 7.2\\times 10^{6}\\,\\mathrm{J}=5.76\\times 10^{6}\\,\\mathrm{J}$，<br>$W_{\\text{机}}=F_{1}S_{1}=F_{1}Vt$，<br>所以牵引力<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_DA/2.png\">，<br>因为车匀速行驶，$f=F_{1}=320\\,\\mathrm{N}$．<br>答：电动机以额定功率工作半小时消耗电能$7.2\\times 10^{6}\\,\\mathrm{J}$，<br>电动机对外做功$5.76\\times 10^{6}\\,\\mathrm{J}$，车在行驶过程中受到的阻力为$320\\,\\mathrm{N}$．<br><em>点评：</em>本题考查压强和电功的计算，关键是知道在水平路面上压力等于物体重力，汽车匀速行驶阻力等于牵引力，再就是学会从题目所给信息中找到有用的数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示的电动观光车，有关技术参数如下表． 空车质量 | $1180\\,\\mathrm{kg}$ | 电动机额定功率 | 4kw | \n 满载成员 | 11人 | 电动机额定电压 | $48\\,\\mathrm{V}$ | \n满载时轮胎与地接触面积 | $4\\times 250\\,\\mathrm{cm^{2}}$ | 最大车速 | $45\\,\\mathrm{km/h}$ | \n电动机效率 | 80% | 平路续驶里程 | $80\\,\\mathrm{km}$ | \n 根据技术参数，求解下列问题：（g取$10\\,\\mathrm{N/kg}$）\n（1）设乘员质量均为$60\\,\\mathrm{kg}$，求满载时车对水平路面的压强．\n（2）电动机以额定功率工作半小时消耗多少电能？电动机对外做了多少功？若这一过程中，观光车以$36\\,\\mathrm{km/h}$的速度沿水平路面匀速行驶，求车在行驶过程中受到的阻力．",
+  "answerText": "分析：（1）满载时对地面的压力等于乘客与空车的重力，接触面积已知，根据公式[图]可求对水平路面的压强．\n（2）根据公式$W=Pt$可求消耗的电能，已知电动机的效率可求电动机对外做的功．已求出电动机对外做的功，根据公式$W=FS$可求牵引力，因为车匀速运动，牵引力等于阻力．\n解答：解：（1）$G=m_{\\text{总}}\\,\\mathrm{g}=$（$60\\,\\mathrm{kg}\\times 11+1180\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=18400\\,\\mathrm{N}$，\n对水平路面的压强[图]．\n答：满载时车对水平路面的压强为$184000\\,\\mathrm{Pa}$．\n（2）消耗电能$W_{\\text{电}}=Pt=4\\,\\mathrm{kW}\\times 0.5\\,\\mathrm{h}=2\\,\\mathrm{kW}$?$h=7.2\\times 10^{6}\\,\\mathrm{J}$，\n电动机对外做功$W_{\\text{机}}=\\eta W_{\\text{电}}=80\\%\\times 7.2\\times 10^{6}\\,\\mathrm{J}=5.76\\times 10^{6}\\,\\mathrm{J}$，\n$W_{\\text{机}}=F_{1}S_{1}=F_{1}Vt$，\n所以牵引力[图]，\n因为车匀速行驶，$f=F_{1}=320\\,\\mathrm{N}$．\n答：电动机以额定功率工作半小时消耗电能$7.2\\times 10^{6}\\,\\mathrm{J}$，\n电动机对外做功$5.76\\times 10^{6}\\,\\mathrm{J}$，车在行驶过程中受到的阻力为$320\\,\\mathrm{N}$．\n点评：本题考查压强和电功的计算，关键是知道在水平路面上压力等于物体重力，汽车匀速行驶阻力等于牵引力，再就是学会从题目所给信息中找到有用的数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_ST/images0.png",
+      "local": "images/29/29e7d3e499aa3cfc0b17f47f77725a809ade4148.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_DA/0.png",
+      "local": "images/1b/1b732da070a212499754f24f01074f5c29ea0518.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_DA/1.png",
+      "local": "images/1c/1c600063d82cbadeea8d27c14ef18f2122dad210.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026033_DA/2.png",
+      "local": "images/c1/c18b5bdd72681c82d451ce3d8835994b48147352.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1ef7c4df258a7540e8963ae238c3a355",
+  "textHash": "01cdd1206e2cd53f5f30",
+  "crawledAt": "2026-12-11T13:51:02.416Z"
+}

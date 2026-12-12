@@ -1,0 +1,53 @@
+{
+  "id": "92c8da553e78c4a17d58819bd4b37a43",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年上海市松江区中考物理一模试卷（解析版）",
+  "year": "2013",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图1所示的电路中，电源电压为12伏，电阻$\\mathrm{R_{2}}$的阻值为30欧，闭合电键S，电流表A的示数如图2所示．<br>求：（1）通过电阻$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$．<br>（2）电阻$\\mathrm{R_{1}}$的阻值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，闭合电键S时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表测干路电流；根据欧姆定律求出通过电阻$\\mathrm{R_{2}}$的电流，再根据并联电路干路电流等于各支路电流之和可知，此时电流的量程为0～$3\\,\\mathrm{A}$，并读出其大小；根据并联电路的电流特点求出通过$\\mathrm{R_{1}}$的电流．<br>（2）根据欧姆定律求出电阻$\\mathrm{R_{1}}$的阻值．<br><em>解答：</em>解：（1）通过电阻$\\mathrm{R_{2}}$的电流：$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/1.png\">$=0.4\\,\\mathrm{A}$，<br>∵并联电路中干路电流大于各支路电流，且通过电阻$\\mathrm{R_{2}}$的电流为$0.4\\,\\mathrm{A}$，<br>∴电流表的量程为0～$3\\,\\mathrm{A}$，分度值为$0.1\\,\\mathrm{A}$，干路电流$I=2\\,\\mathrm{A}$，则通过$\\mathrm{R_{1}}$的电流：$I_{1}=I-I_{2}=2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=1.6\\,\\mathrm{A}$；<br>（2）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/2.png\">，<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/3.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/4.png\">$=7.5\\,\\mathrm{\\Omega }$．<br>答：（1）通过电阻$\\mathrm{R_{1}}$的电流为$1.6\\,\\mathrm{A}$．<br>（2）电阻$\\mathrm{R_{1}}$的阻值为$7.5\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了并联电路的特点和欧姆定律的应用，关键是根据并联电路干路电流等于各支路电流之和判断电流表的量程．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图1所示的电路中，电源电压为12伏，电阻$\\mathrm{R_{2}}$的阻值为30欧，闭合电键S，电流表A的示数如图2所示．\n求：（1）通过电阻$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$．\n（2）电阻$\\mathrm{R_{1}}$的阻值．\n[图]",
+  "answerText": "分析：（1）由电路图可知，闭合电键S时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表测干路电流；根据欧姆定律求出通过电阻$\\mathrm{R_{2}}$的电流，再根据并联电路干路电流等于各支路电流之和可知，此时电流的量程为0～$3\\,\\mathrm{A}$，并读出其大小；根据并联电路的电流特点求出通过$\\mathrm{R_{1}}$的电流．\n（2）根据欧姆定律求出电阻$\\mathrm{R_{1}}$的阻值．\n解答：解：（1）通过电阻$\\mathrm{R_{2}}$的电流：$I_{2}=$[图]$=$[图]$=0.4\\,\\mathrm{A}$，\n∵并联电路中干路电流大于各支路电流，且通过电阻$\\mathrm{R_{2}}$的电流为$0.4\\,\\mathrm{A}$，\n∴电流表的量程为0～$3\\,\\mathrm{A}$，分度值为$0.1\\,\\mathrm{A}$，干路电流$I=2\\,\\mathrm{A}$，则通过$\\mathrm{R_{1}}$的电流：$I_{1}=I-I_{2}=2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=1.6\\,\\mathrm{A}$；\n（2）∵I=[图]，\n∴$R_{1}=$[图][图]$=7.5\\,\\mathrm{\\Omega }$．\n答：（1）通过电阻$\\mathrm{R_{1}}$的电流为$1.6\\,\\mathrm{A}$．\n（2）电阻$\\mathrm{R_{1}}$的阻值为$7.5\\,\\mathrm{\\Omega }$．\n点评：本题考查了并联电路的特点和欧姆定律的应用，关键是根据并联电路干路电流等于各支路电流之和判断电流表的量程．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_ST/images0.png",
+      "local": "images/c9/c94d65eecf296840aab139764c931113326ee22b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/0.png",
+      "local": "images/a3/a3fa5d60100dcccd9f89f7ea781e9573bfea2683.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/1.png",
+      "local": "images/32/329cd90fb440fff1c38c85a1001c3e1db228dd00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/2.png",
+      "local": "images/59/59ea2db59a1459b577150086ba1807ae76aaf921.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/3.png",
+      "local": "images/bb/bb909eb9a611f3a4f71186f78d7630b638f62126.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150122609645566/SYS201310241501226096455019_DA/4.png",
+      "local": "images/0f/0f3a9a4cdae1bde49b8e9bf6a55416cfd43e355d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_92c8da553e78c4a17d58819bd4b37a43",
+  "textHash": "ccbbc40d9c52baa0382c",
+  "crawledAt": "2026-12-11T13:44:39.139Z"
+}

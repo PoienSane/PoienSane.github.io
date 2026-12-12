@@ -1,0 +1,49 @@
+{
+  "id": "e8a4b07b5aebba9016a0e38c332ae73e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年山东省威海市中考物理试卷（解析版）",
+  "year": "2009",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "两定值电阻甲、乙中的电流与电压关系如图所示．现在将甲和乙串联后接在电压为$3\\,\\mathrm{V}$的电源两端，下列分析正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_ST/images0.png\"><br>A．甲的电阻值大于乙的电阻值<br>B．甲的电压大于乙的电压<br>C．甲消耗的电功率大于乙消耗的电功率<br>D．甲的电流等于乙的电流",
+  "options": [],
+  "answer": "<em>分析：</em>根据U-I图象提供的信息，可求$R_{\\text{甲}}$和$R_{\\text{乙}}$，因为两电阻串联，所以可以得出电压、电流和电功率的关系<br><em>解答：</em>解：方法一：由图知：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/0.png\"><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/1.png\"><br>∵两电阻串联<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/2.png\">，$I_{\\text{甲}}=I_{\\text{乙}}$；<br>方法二：由图知当电压等于$2\\,\\mathrm{V}$时，$I_{\\text{乙}}$＜$I_{\\text{甲}}$，所以，$R_{\\text{乙}}$＞$R_{\\text{甲}}$，<br>当两电阻串联时，$I_{\\text{甲}}=I_{\\text{乙}}$；根据公式$U=IR$和$P=I^{2}R$可知$U_{\\text{甲}}$＜$U_{\\text{乙}}$，$P_{\\text{甲}}$＜$P_{\\text{乙}}$，<br>故选D．<br><em>点评：</em>U-I图象提供的信息：①求电阻；②比较两电阻大小（利用控制变量法，当电压相同时，电流大的电阻小）；③当两电阻串联时，除电流相等外，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/3.png\">",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "两定值电阻甲、乙中的电流与电压关系如图所示．现在将甲和乙串联后接在电压为$3\\,\\mathrm{V}$的电源两端，下列分析正确的是（ ）\n[图]\nA．甲的电阻值大于乙的电阻值\nB．甲的电压大于乙的电压\nC．甲消耗的电功率大于乙消耗的电功率\nD．甲的电流等于乙的电流",
+  "answerText": "分析：根据U-I图象提供的信息，可求$R_{\\text{甲}}$和$R_{\\text{乙}}$，因为两电阻串联，所以可以得出电压、电流和电功率的关系\n解答：解：方法一：由图知：\n[图]\n[图]\n∵两电阻串联\n∴[图]，$I_{\\text{甲}}=I_{\\text{乙}}$；\n方法二：由图知当电压等于$2\\,\\mathrm{V}$时，$I_{\\text{乙}}$＜$I_{\\text{甲}}$，所以，$R_{\\text{乙}}$＞$R_{\\text{甲}}$，\n当两电阻串联时，$I_{\\text{甲}}=I_{\\text{乙}}$；根据公式$U=IR$和$P=I^{2}R$可知$U_{\\text{甲}}$＜$U_{\\text{乙}}$，$P_{\\text{甲}}$＜$P_{\\text{乙}}$，\n故选D．\n点评：U-I图象提供的信息：①求电阻；②比较两电阻大小（利用控制变量法，当电压相同时，电流大的电阻小）；③当两电阻串联时，除电流相等外，[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_ST/images0.png",
+      "local": "images/06/06a2f9bfa380e459f5962a6cf0708ba2e26804eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/0.png",
+      "local": "images/06/06a96f9b504d4b5723990475109626c44a1e6d2a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/1.png",
+      "local": "images/33/33e6622e7e6dafd92922643606dbbce6da8e9f28.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/2.png",
+      "local": "images/33/335cba2684a6309b22430853a2ab2396895189ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311083964009149/SYS201310231108396400914006_DA/3.png",
+      "local": "images/0b/0bc2bad8cacaa1c34de01edd318d2372bf9feee6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e8a4b07b5aebba9016a0e38c332ae73e",
+  "textHash": "2819a2e8874a16511a4b",
+  "crawledAt": "2026-12-11T13:55:52.489Z"
+}

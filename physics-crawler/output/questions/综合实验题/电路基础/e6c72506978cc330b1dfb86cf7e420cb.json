@@ -1,0 +1,93 @@
+{
+  "id": "e6c72506978cc330b1dfb86cf7e420cb",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明利用“伏安法”测量未知电阻Rx的阻值，电源电压约为$3\\,\\mathrm{V}$，Rx的阻值约为$10\\,\\mathrm{\\Omega }$。</p></strong><p>（1）请用笔画线代替导线，完成图甲实物电路的连接。要求：滑动变阻器的滑片P向左滑动时，电流表示数变小。</p><p>（____________）</p><p> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_ST/SYS201912060806193658862931_ST.001.png\" width=\"173\" height=\"135\"> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_ST/SYS201912060806193658862931_ST.002.png\" width=\"160\" height=\"123\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_ST/SYS201912060806193658862931_ST.003.png\" width=\"447\" height=\"168\"></p><p>（2）对照图甲实物电路，请你在虚线框内添上所缺的电学元件和导线，把电路图补画完整。</p><p>（___________）</p><p>（3）闭合开关，两电表均无示数。将电压表接在变阻器两端时也无示数，但接在开关两端时有示数，则电路故障是______。</p><p>（4）排除故障后，闭合开关移动变阻器的滑片P至某一位置，此时电压表示数为$2.7\\,\\mathrm{V}$，电流表示数如图乙，则未知电阻$Rx=$______$\\Omega$。</p><p>（5）小华认为：不用电流表，只用电压表和阻值为$400\\,\\mathrm{\\Omega }$的定值电阻R0，由图丁同样可以测得未知电阻Rx的阻值。小华设计方案如下：</p><p>a．闭合S1、断开S2，读出电压表示数为U1；</p><p>b．闭合S1、S2，读出电压表示数为U2。</p><p>①电阻Rx的表达式为$Rx=$______（用测量值U1、U2及R0来表示）。</p><p>②利用提供的实验器材，小华设计方案______（选填“能”或“不能”）准确测得电阻Rx的阻值，你判断的理由是______。</p><p>（6）若将待测电阻换成额定电压$2.5\\,\\mathrm{V}$小灯泡测额定功率，通过小灯泡的电流随着它两端电压的变化如图戊所示。分析图象可知，当小灯泡两端的电压增大时，灯丝的电阻会______（选填“增大”、“不变”或“减小”），该小灯泡的额定功率为______W。</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.001.png\" width=\"222\" height=\"172\"> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.002.png\" width=\"219\" height=\"183\"> 开关断路 9 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.003.png\" width=\"55\" height=\"45\">R0 不能 R0太大，测得电阻Rx两端的电压值小于电压表的分度值，无法准确读取电压值 增大 0.5",
+  "analysis": "【解析】</p><p>（1）滑动变阻器的滑片P向左滑动时，电流表示数变小，即电阻变大，故滑动变阻器右下接线柱连入电路中，如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.004.png\" width=\"222\" height=\"172\">；</p><p>（2）根据电路图知，变阻器右下接线柱连入电路中与待测电阻串联：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.005.png\" width=\"219\" height=\"183\">；</p><p>（3）闭合开关，两电表均无示数，电路可能断路，将电压表接在变阻器两端时也无示数，说明变阻器之外的电路存在断路，但接在开关两端时有示数，则说明开关的之外的电路有断路，故电路故障是开关断路；</p><p>（4）故电流表的量程为$0-0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，由图乙知：电流表的示数为$0.3\\,\\mathrm{A}$，由欧姆定律，未知电阻：$Rx=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.006.png\" width=\"79\" height=\"41\">$=9\\,\\mathrm{\\Omega }$；</p><p>（5）①a．闭合S1、断开S2，R0与Rx串联，电压表测量Rx的电压，读出电压表示数为U1；</p><p>b．闭合S1、S2，电路为只有Rx的电路，此时电压表测量电源电压，读出电压表示数为U2。</p><p>R0两端的电压为U2-U1，通过R0的电流I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.007.png\" width=\"55\" height=\"45\">；</p><p>因为串联电路电流处处相等$Ix=I=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.007.png\" width=\"55\" height=\"45\">；</p><p>电阻Rx的表达式为：$Rx=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.008.png\" width=\"180\" height=\"65\">；</p><p>②由已知条件可知，定值电阻R0的阻值约为$400\\,\\mathrm{\\Omega }$，因为电源电压为$3\\,\\mathrm{V}$，根据欧姆定律：</p><p>I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.009.png\" width=\"20\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.010.png\" width=\"137\" height=\"41\">；</p><p>Rx分的电压约为：$U=IR=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.011.png\" width=\"32\" height=\"41\">$A\\times 10\\,\\mathrm{\\Omega }=0.073\\,\\mathrm{V}$，测得电阻Rx两端的电压值小于电压表的分度值，不能准确读取电压值；</p><p>（6）若将待测电阻换成额定电压$2.5\\,\\mathrm{V}$小灯泡测额定功率，通过小灯泡的电流随着它两端电压的变化如图戊所示，分析图象可知，电压为$1.5\\,\\mathrm{V}$时，电流为$0.15\\,\\mathrm{A}$，由欧姆定律，此时的电阻为：R′$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.012.png\" width=\"24\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.013.png\" width=\"47\" height=\"41\">$=10\\,\\mathrm{\\Omega }$；</p><p>同理，电压为$2.5\\,\\mathrm{V}$时，电流为$0.2\\,\\mathrm{A}$，由欧姆定律，此时的电阻为$12.5\\,\\mathrm{\\Omega }$；则当小灯泡两端的电压增大时，灯丝的电阻会增大；</p><p>该小灯泡的额定功率为：</p><p>$P=ULIL=2.5\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.5\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "小明利用“伏安法”测量未知电阻Rx的阻值，电源电压约为$3\\,\\mathrm{V}$，Rx的阻值约为$10\\,\\mathrm{\\Omega }$。\n（1）请用笔画线代替导线，完成图甲实物电路的连接。要求：滑动变阻器的滑片P向左滑动时，电流表示数变小。\n（____________）\n [图] [图]\n[图]\n（2）对照图甲实物电路，请你在虚线框内添上所缺的电学元件和导线，把电路图补画完整。\n（___________）\n（3）闭合开关，两电表均无示数。将电压表接在变阻器两端时也无示数，但接在开关两端时有示数，则电路故障是______。\n（4）排除故障后，闭合开关移动变阻器的滑片P至某一位置，此时电压表示数为$2.7\\,\\mathrm{V}$，电流表示数如图乙，则未知电阻$Rx=$______$\\Omega$。\n（5）小华认为：不用电流表，只用电压表和阻值为$400\\,\\mathrm{\\Omega }$的定值电阻R0，由图丁同样可以测得未知电阻Rx的阻值。小华设计方案如下：\na．闭合S1、断开S2，读出电压表示数为U1；\nb．闭合S1、S2，读出电压表示数为U2。\n①电阻Rx的表达式为$Rx=$______（用测量值U1、U2及R0来表示）。\n②利用提供的实验器材，小华设计方案______（选填“能”或“不能”）准确测得电阻Rx的阻值，你判断的理由是______。\n（6）若将待测电阻换成额定电压$2.5\\,\\mathrm{V}$小灯泡测额定功率，通过小灯泡的电流随着它两端电压的变化如图戊所示。分析图象可知，当小灯泡两端的电压增大时，灯丝的电阻会______（选填“增大”、“不变”或“减小”），该小灯泡的额定功率为______W。",
+  "answerText": "[图] [图] 开关断路 9 [图]R0 不能 R0太大，测得电阻Rx两端的电压值小于电压表的分度值，无法准确读取电压值 增大 0.5 【解析】\n（1）滑动变阻器的滑片P向左滑动时，电流表示数变小，即电阻变大，故滑动变阻器右下接线柱连入电路中，如下图所示：\n[图]；\n（2）根据电路图知，变阻器右下接线柱连入电路中与待测电阻串联：\n[图]；\n（3）闭合开关，两电表均无示数，电路可能断路，将电压表接在变阻器两端时也无示数，说明变阻器之外的电路存在断路，但接在开关两端时有示数，则说明开关的之外的电路有断路，故电路故障是开关断路；\n（4）故电流表的量程为$0-0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，由图乙知：电流表的示数为$0.3\\,\\mathrm{A}$，由欧姆定律，未知电阻：$Rx=$[图]$=9\\,\\mathrm{\\Omega }$；\n（5）①a．闭合S1、断开S2，R0与Rx串联，电压表测量Rx的电压，读出电压表示数为U1；\nb．闭合S1、S2，电路为只有Rx的电路，此时电压表测量电源电压，读出电压表示数为U2。\nR0两端的电压为U2-U1，通过R0的电流I=[图]；\n因为串联电路电流处处相等$Ix=I=$[图]；\n电阻Rx的表达式为：$Rx=$[图]；\n②由已知条件可知，定值电阻R0的阻值约为$400\\,\\mathrm{\\Omega }$，因为电源电压为$3\\,\\mathrm{V}$，根据欧姆定律：\nI=[图]$=$[图]；\nRx分的电压约为：$U=IR=$[图]$A\\times 10\\,\\mathrm{\\Omega }=0.073\\,\\mathrm{V}$，测得电阻Rx两端的电压值小于电压表的分度值，不能准确读取电压值；\n（6）若将待测电阻换成额定电压$2.5\\,\\mathrm{V}$小灯泡测额定功率，通过小灯泡的电流随着它两端电压的变化如图戊所示，分析图象可知，电压为$1.5\\,\\mathrm{V}$时，电流为$0.15\\,\\mathrm{A}$，由欧姆定律，此时的电阻为：R′$=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n同理，电压为$2.5\\,\\mathrm{V}$时，电流为$0.2\\,\\mathrm{A}$，由欧姆定律，此时的电阻为$12.5\\,\\mathrm{\\Omega }$；则当小灯泡两端的电压增大时，灯丝的电阻会增大；\n该小灯泡的额定功率为：\n$P=ULIL=2.5\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.5\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_ST/SYS201912060806193658862931_ST.001.png",
+      "local": "images/cf/cf43a1143101a945e50f2332fcec51fb8d6105f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_ST/SYS201912060806193658862931_ST.002.png",
+      "local": "images/bd/bd6c31c94925c34c1e46b39c2776d021c1dde8b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_ST/SYS201912060806193658862931_ST.003.png",
+      "local": "images/c4/c4290bbea859138dd6e67a5b8f1d13cd6f0bc9d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.001.png",
+      "local": "images/be/bee1afe83d072c3ecbbc6183d33e31eb1d0d509a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.002.png",
+      "local": "images/b1/b1d36033230e16d1409f06711c6f9ab9f35b54df.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.003.png",
+      "local": "images/a2/a29f4b8ab0e38571bebb6de62411c5793ea1f3d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.004.png",
+      "local": "images/b6/b63dae265d39ed8b685b9f47c4edff28ce7bac9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.005.png",
+      "local": "images/b2/b29c8d1f6878864b19ad7422e02f543bcbaa6173.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.006.png",
+      "local": "images/c7/c7a3c3b7230eb2a6a8f5a63e825e0e893be17a3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.007.png",
+      "local": "images/50/505bfe124bfbcd6cc66394fe5e62769f55b0f292.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.008.png",
+      "local": "images/28/28dd07b87f7d8d022b8128165d492f616080a78a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.009.png",
+      "local": "images/1d/1d2d1e5012946aa697eadaefa535c9da6378a4ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.010.png",
+      "local": "images/cf/cf397852833f0ac1701aabed4a450c79bb396397.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.011.png",
+      "local": "images/c9/c9bc6994ef2e7df9206c1c9459b91fea1c7f5b3a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.012.png",
+      "local": "images/bb/bb1592e332c40410db149021ebefad9b3d99455a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/06/08/556a0915/SYS201912060806193658862931_DA/SYS201912060806193658862931_DA.013.png",
+      "local": "images/15/15878472f5b0218aac3a748242132617f5a6ea51.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e6c72506978cc330b1dfb86cf7e420cb",
+  "textHash": "30469e13eb16d5489d79",
+  "crawledAt": "2026-12-11T14:08:31.744Z"
+}

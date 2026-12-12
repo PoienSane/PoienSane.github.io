@@ -1,0 +1,61 @@
+{
+  "id": "575c1fcb07a1a29debfe8bdc83af4f96",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d696fb4626f.png\">在金属导体中，自由电子的定向移动形成电流，其大小等于1S内通过导体截面的电荷量，学了这一知识后，某科技小组的同学用粗细均匀横截面积为S的圆环形电阻丝，圆环半径为r，电压为U的电源，组成如图所示电路（已知电阻丝单位长度的电阻为$\\mathrm{R_{0}}$，单位体积的自由电子数为n，每个电子的电荷量为e）则电阻丝中的电流为________，电阻丝中由电子的总电荷量________，自由电子在电阻丝中定向移动的速度为________．</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic5/latex/177303.png\"> 2πrSne <img src=\"https://thumb.zyjl.cn/pic5/latex/177304.png\">",
+  "analysis": "分析：知道圆环的半径，从而可以计算出圆环电阻丝的周长，知道电阻丝单位长度的电阻为$\\mathrm{R_{0}}$，从而可以计算出圆环电阻丝的阻值，知道电源电压，可利用公式I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">计算电阻丝中的电流．<br>知道圆环电阻丝的周长和横截面积，从而可以计算出圆环电阻丝的体积，又知道单位体积的自由电子数和每个电子的电荷量，从而可以计算出电阻丝中由电子的总电荷量．<br>根据电流的微观表达式$I=nqSv$（n是单位体积内的自由电荷数，q是电子的电量，s是导体的横截面积，v是自由电子定向移动的速度）得出电子的速度．<br>解答：<br>∵圆环半径为r，<br>∴圆环电阻丝的周长为$2\\pi r$，<br>而电阻丝单位长度的电阻为$\\mathrm{R_{0}}$，<br>∴圆环电阻丝的阻值为：$R=2\\pi rR_{0}$，<br>又∵电源电压为U，<br>∴电阻丝中的电流为：I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177305.png\">；<br>而圆环电阻丝的横截面积为S，<br>∴圆环电阻丝的体积为$V=2\\pi rS$，<br>又∵单位体积的自由电子数为n，每个电子的电荷量为e，<br>∴电阻丝中由电子的总电荷量为：$Q=Vne=2\\pi rSne$；<br>则自由电子在电阻丝中定向移动的速度为：V=<img src=\"https://thumb.zyjl.cn/pic5/latex/177306.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177307.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177308.png\">．<br>故答案为：<img src=\"https://thumb.zyjl.cn/pic5/latex/177305.png\">，2πrSne，<img src=\"https://thumb.zyjl.cn/pic5/latex/177308.png\">．<br>点评：本题考查了电阻、电流、电荷量、速度的计算，关键是公式和公式变形的理解和应用，同时还考查了利用数学知识计算周长．",
+  "answerIsImage": false,
+  "stemText": "[图]在金属导体中，自由电子的定向移动形成电流，其大小等于1S内通过导体截面的电荷量，学了这一知识后，某科技小组的同学用粗细均匀横截面积为S的圆环形电阻丝，圆环半径为r，电压为U的电源，组成如图所示电路（已知电阻丝单位长度的电阻为$\\mathrm{R_{0}}$，单位体积的自由电子数为n，每个电子的电荷量为e）则电阻丝中的电流为________，电阻丝中由电子的总电荷量________，自由电子在电阻丝中定向移动的速度为________．",
+  "answerText": "[图] 2πrSne [图] 分析：知道圆环的半径，从而可以计算出圆环电阻丝的周长，知道电阻丝单位长度的电阻为$\\mathrm{R_{0}}$，从而可以计算出圆环电阻丝的阻值，知道电源电压，可利用公式I=[图]计算电阻丝中的电流．\n知道圆环电阻丝的周长和横截面积，从而可以计算出圆环电阻丝的体积，又知道单位体积的自由电子数和每个电子的电荷量，从而可以计算出电阻丝中由电子的总电荷量．\n根据电流的微观表达式$I=nqSv$（n是单位体积内的自由电荷数，q是电子的电量，s是导体的横截面积，v是自由电子定向移动的速度）得出电子的速度．\n解答：\n∵圆环半径为r，\n∴圆环电阻丝的周长为$2\\pi r$，\n而电阻丝单位长度的电阻为$\\mathrm{R_{0}}$，\n∴圆环电阻丝的阻值为：$R=2\\pi rR_{0}$，\n又∵电源电压为U，\n∴电阻丝中的电流为：I=[图]$=$[图]；\n而圆环电阻丝的横截面积为S，\n∴圆环电阻丝的体积为$V=2\\pi rS$，\n又∵单位体积的自由电子数为n，每个电子的电荷量为e，\n∴电阻丝中由电子的总电荷量为：$Q=Vne=2\\pi rSne$；\n则自由电子在电阻丝中定向移动的速度为：V=[图]$=$[图]$=$[图]．\n故答案为：[图]，2πrSne，[图]．\n点评：本题考查了电阻、电流、电荷量、速度的计算，关键是公式和公式变形的理解和应用，同时还考查了利用数学知识计算周长．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d696fb4626f.png",
+      "local": "images/4f/4feeb27e7249de811b564b319d57893d751901cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177303.png",
+      "local": "images/18/1890a47f403906b3948fde7006880505f395d395.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177304.png",
+      "local": "images/a3/a38db43aa0e2fa7472bdb222ec94fbafddd6b2d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177305.png",
+      "local": "images/99/99e0c60c3fd86558cb50d346a0b650f48ec00e3a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177306.png",
+      "local": "images/b3/b3e6985f290b04c8897a1e612294ffc8a0584ab1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177307.png",
+      "local": "images/c0/c067efe1ff04e39ef255b6ecec657df1c6b9bdbe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177308.png",
+      "local": "images/69/69b058a6bea4ae44c1c81009898173f6ce0038d5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_575c1fcb07a1a29debfe8bdc83af4f96",
+  "textHash": "d8955f6a22223162ebde",
+  "crawledAt": "2026-12-11T14:08:58.267Z"
+}

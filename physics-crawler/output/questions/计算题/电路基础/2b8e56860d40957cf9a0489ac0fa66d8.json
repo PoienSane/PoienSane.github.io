@@ -1,0 +1,41 @@
+{
+  "id": "2b8e56860d40957cf9a0489ac0fa66d8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年福建省莆田市仙游县郊尾沙溪中学八年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "福建",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示的一段电路中，$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，电压表的示数为$4\\,\\mathrm{V}$．求：<br>（1）通过这段电路的电流．<br>（2）这段电路两端的总电压．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416347689186/SYS201310281604163476891026_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压；根据欧姆定律求出电路中的电流，再根据欧姆定律和电阻的串联求出这段电路两端的电压．<br><em>解答：</em>解：由电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压；<br>（1）电路中的电流：<br>$I=I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416347689186/SYS201310281604163476891026_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416347689186/SYS201310281604163476891026_DA/1.png\">$=0.4\\,\\mathrm{A}$，<br>（2）这段电路两端的总电压：<br>$U=I$（$R_{1}+R_{2}$）$=0.4\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$．<br>答：（1）通过这段电路的电流为$0.4\\,\\mathrm{A}$；<br>（2）这段电路两端的总电压为$12\\,\\mathrm{V}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，是一道计算题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的一段电路中，$R_{1}=10\\,\\mathrm{\\Omega }$，$R_{2}=20\\,\\mathrm{\\Omega }$，电压表的示数为$4\\,\\mathrm{V}$．求：\n（1）通过这段电路的电流．\n（2）这段电路两端的总电压．\n[图]",
+  "answerText": "分析：由电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压；根据欧姆定律求出电路中的电流，再根据欧姆定律和电阻的串联求出这段电路两端的电压．\n解答：解：由电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压；\n（1）电路中的电流：\n$I=I_{1}=$[图]$=$[图]$=0.4\\,\\mathrm{A}$，\n（2）这段电路两端的总电压：\n$U=I$（$R_{1}+R_{2}$）$=0.4\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$．\n答：（1）通过这段电路的电流为$0.4\\,\\mathrm{A}$；\n（2）这段电路两端的总电压为$12\\,\\mathrm{V}$．\n点评：本题考查了串联电路的特点和欧姆定律的应用，是一道计算题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416347689186/SYS201310281604163476891026_ST/images0.png",
+      "local": "images/ca/cad8cf1dd46eca508adf9dcb4da6edf39bc453b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416347689186/SYS201310281604163476891026_DA/0.png",
+      "local": "images/b1/b14347f3050845f3965adbb008d85159fb28d6db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160416347689186/SYS201310281604163476891026_DA/1.png",
+      "local": "images/93/935ebf4b0a991b9c014e953a63f55969e06cd91b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2b8e56860d40957cf9a0489ac0fa66d8",
+  "textHash": "307efc7de1260845c960",
+  "crawledAt": "2026-12-11T13:52:56.116Z"
+}

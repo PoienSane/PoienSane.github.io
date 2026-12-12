@@ -1,0 +1,57 @@
+{
+  "id": "87d45212b887462e19b31b7075e90faa",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是小明家使用的电饭煲，图乙是其电路原理图，R1、R2 为阻值不变的电热丝，S1 为温度自动控制开 关，可实现“加热”和“保温”状态的转换。该电饭煲的最大容量是 4 L，额定加热功率是 800 W，额定保温功率是 100 W。〔$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$，$c_{\\text{水}}=4.2$ $\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）〕求：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_ST/SYS202001050808337132357392_ST.001.png\" width=\"299\" height=\"129\"></p><p>（1）电热丝 R1 的阻值是多少？</p><p>（2）该电饭煲将 2 kg 水从 20 $^\\circ\\mathrm{C}$加热到 100 $^\\circ\\mathrm{C}$时，水吸收的热量是多少？</p><p>（3）关闭家中其他用电器，只让该电饭煲在加热状态下工作 4 min，观察到标有 “1200 r/（kWh）”字样的电能表转盘转了 60 转，则电饭煲的实际功率是多少？</p>",
+  "options": [],
+  "answer": "（1）60.5<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.001.png\" width=\"17\" height=\"17\" class=\"math-img\">（2）$6.72\\times 105\\,\\mathrm{J}$（3）$750\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>（1）．当温控开关S１闭合时，电路处于加热状态；</p><p>所以$R1=$<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.002.png\" width=\"27\" height=\"49\">$=$<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.003.png\" width=\"64\" height=\"44\">$=60.5$<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.001.png\" width=\"17\" height=\"17\" class=\"math-img\">；</p><p>（2）．水吸收的热量是：$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=6.72\\times 105\\,\\mathrm{J}$；</p><p>（3）．转120转消耗的电能W=<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.004.png\" width=\"56\" height=\"41\">$\\times 60r=0.05kWh$，<br>此时消耗的实际功率$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.005.png\" width=\"21\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.006.png\" width=\"77\" height=\"61\">$=0.75kw=750\\,\\mathrm{W}$；</p><p>答：（1）．电热丝 R1 的阻值是60.5<img src=\"https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.001.png\" width=\"17\" height=\"17\" class=\"math-img\">；</p><p>（2）．水吸收的热量是$6.72\\times 105\\,\\mathrm{J}$；</p><p>（3）．电饭煲的实际功率是$750\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是小明家使用的电饭煲，图乙是其电路原理图，R1、R2 为阻值不变的电热丝，S1 为温度自动控制开 关，可实现“加热”和“保温”状态的转换。该电饭煲的最大容量是 4 L，额定加热功率是 800 W，额定保温功率是 100 W。〔$\\rho _{\\text{水}}=1.0\\times 103\\,\\mathrm{kg/m}3$，$c_{\\text{水}}=4.2$ $\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）〕求：\n[图]\n（1）电热丝 R1 的阻值是多少？\n（2）该电饭煲将 2 kg 水从 20 $^\\circ\\mathrm{C}$加热到 100 $^\\circ\\mathrm{C}$时，水吸收的热量是多少？\n（3）关闭家中其他用电器，只让该电饭煲在加热状态下工作 4 min，观察到标有 “1200 r/（kWh）”字样的电能表转盘转了 60 转，则电饭煲的实际功率是多少？",
+  "answerText": "（1）60.5[图]（2）$6.72\\times 105\\,\\mathrm{J}$（3）$750\\,\\mathrm{W}$ 【解析】\n（1）．当温控开关S１闭合时，电路处于加热状态；\n所以$R1=$[图]$=$[图]$=60.5$[图]；\n（2）．水吸收的热量是：$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=6.72\\times 105\\,\\mathrm{J}$；\n（3）．转120转消耗的电能W=[图]$\\times 60r=0.05kWh$，\n此时消耗的实际功率$P_{\\text{实}}=$[图]$=$[图]$=0.75kw=750\\,\\mathrm{W}$；\n答：（1）．电热丝 R1 的阻值是60.5[图]；\n（2）．水吸收的热量是$6.72\\times 105\\,\\mathrm{J}$；\n（3）．电饭煲的实际功率是$750\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_ST/SYS202001050808337132357392_ST.001.png",
+      "local": "images/77/77fd8e36e67421c81fb8883d4a2f73fae95425ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.001.png",
+      "local": "images/2a/2a3512109c2eae7f6bda8cd83d89063713d2be2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.002.png",
+      "local": "images/b4/b46c9ed1e16cc3c7992e216756c4c6bb5533baea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.003.png",
+      "local": "images/45/45b55da3ba353530e3ff33e7706fed9d0844735b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.004.png",
+      "local": "images/a8/a86c1657146284b3943dbab1e9b405aa34b3772b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.005.png",
+      "local": "images/c1/c14528591333e5881553a97e7b940dcfe1d9ab5f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/01/05/08/8de55145/SYS202001050808337132357392_DA/SYS202001050808337132357392_DA.006.png",
+      "local": "images/70/70de280449bb123ea5a302a3aaefb4db5e18189a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_87d45212b887462e19b31b7075e90faa",
+  "textHash": "d8b9c5b5fbcfda4870dd",
+  "crawledAt": "2026-12-11T14:09:42.306Z"
+}

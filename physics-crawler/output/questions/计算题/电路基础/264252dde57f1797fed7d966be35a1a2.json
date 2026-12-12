@@ -1,0 +1,45 @@
+{
+  "id": "264252dde57f1797fed7d966be35a1a2",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（4分）如图所示电路中,电源电压为$12\\,\\mathrm{V}$,<i>R</i>$_{2}=20\\,\\mathrm{\\Omega }$。当<i>S</i>$_{1}$,<i>S</i>$_{2}$合上时,电流表示数为$0.8\\,\\mathrm{A}$,当<i>S</i>$_{1}$,<i>S</i>$_{2}$断开时,电流表示数为$0.2\\,\\mathrm{A}$。求<i>R</i>$_{1}$和<i>R</i>$_{3}$的值。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082421511583120510.png\"></p>",
+  "options": [],
+  "answer": "$R1=60\\,\\mathrm{\\Omega }$，$R3=4\\,\\mathrm{\\Omega }$</p><p>答案为$R_{1}=60\\,\\mathrm{\\Omega }$、$R_{3}=40\\,\\mathrm{\\Omega }$<br>当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$合上时，电路$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，利用欧姆定律计算$\\mathrm{R_{1}}$；<br>当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$断开时，电路$\\mathrm{R_{1}}$和$\\mathrm{R_{3}}$串联，利用欧姆定律计算$\\mathrm{R_{3}}$．<br>解答：解：（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$合上时，$\\mathrm{R_{3}}$被短路，电路$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联；<br>∴$I_{2}=$ <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824215116486829.png\">$=0.6\\,\\mathrm{A}$，<br>∴通过$\\mathrm{R_{1}}$的电流为：$I_{1}=I-I_{2}=0.8\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824215116923815.png\">$=60\\,\\mathrm{\\Omega }$<br>（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$断开时，电路$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$串联，<br>∴$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824215118000715.png\">$=60\\,\\mathrm{\\Omega }$，<br>∴$R_{3}=R_{\\text{总}}-R_{2}=60\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$．<br>答：$R_{1}=60\\,\\mathrm{\\Omega }$、$R_{3}=40\\,\\mathrm{\\Omega }$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（4分）如图所示电路中,电源电压为$12\\,\\mathrm{V}$,R$_{2}=20\\,\\mathrm{\\Omega }$。当S$_{1}$,S$_{2}$合上时,电流表示数为$0.8\\,\\mathrm{A}$,当S$_{1}$,S$_{2}$断开时,电流表示数为$0.2\\,\\mathrm{A}$。求R$_{1}$和R$_{3}$的值。\n[图]",
+  "answerText": "$R1=60\\,\\mathrm{\\Omega }$，$R3=4\\,\\mathrm{\\Omega }$\n答案为$R_{1}=60\\,\\mathrm{\\Omega }$、$R_{3}=40\\,\\mathrm{\\Omega }$\n当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$合上时，电路$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，利用欧姆定律计算$\\mathrm{R_{1}}$；\n当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$断开时，电路$\\mathrm{R_{1}}$和$\\mathrm{R_{3}}$串联，利用欧姆定律计算$\\mathrm{R_{3}}$．\n解答：解：（1）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$合上时，$\\mathrm{R_{3}}$被短路，电路$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联；\n∴$I_{2}=$ [图]$=0.6\\,\\mathrm{A}$，\n∴通过$\\mathrm{R_{1}}$的电流为：$I_{1}=I-I_{2}=0.8\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n∴$R_{1}=$[图]$=60\\,\\mathrm{\\Omega }$\n（2）当$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$断开时，电路$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$串联，\n∴$R_{\\text{总}}=$[图]$=60\\,\\mathrm{\\Omega }$，\n∴$R_{3}=R_{\\text{总}}-R_{2}=60\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$．\n答：$R_{1}=60\\,\\mathrm{\\Omega }$、$R_{3}=40\\,\\mathrm{\\Omega }$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082421511583120510.png",
+      "local": "images/03/03561af4033b3b66b1d5e02d77f5ccd20cc094af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824215116486829.png",
+      "local": "images/5a/5a5f6338caac8f6b2c5c51a02cd8cd895999b60a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824215116923815.png",
+      "local": "images/35/351c7defda003f8f76d4f22745d47570ce205247.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824215118000715.png",
+      "local": "images/5d/5da9a106772c06b9da30c62f6105c1df2369d61d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_264252dde57f1797fed7d966be35a1a2",
+  "textHash": "f449fa3397492e466c35",
+  "crawledAt": "2026-12-11T14:03:33.624Z"
+}

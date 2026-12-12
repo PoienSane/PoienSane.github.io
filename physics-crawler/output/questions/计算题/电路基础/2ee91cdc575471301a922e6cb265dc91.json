@@ -1,0 +1,85 @@
+{
+  "id": "2ee91cdc575471301a922e6cb265dc91",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年广西柳州市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图，电源电压$l8\\,\\mathrm{V}$且保持不变，电流表接“0～$0.6\\,\\mathrm{A}$”量程，电压表接“0～$15\\,\\mathrm{V}$”量程，灯泡上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，灯丝电阻保持恒定不变．求：<br>（1）灯泡正常发光时的电流；<br>（2）当电流表的示数为$0.4\\,\\mathrm{A}$时，电压表的示数；<br>（3）为了保证电路的安全，滑动变阻器的最大阻值和允许接入的最小电阻．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知灯泡的额定电压和额定功率，根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/0.png\">可求灯泡正常发光时的电流．<br>（2）灯泡与滑动变阻器串联，电压表测量滑动变阻器两端的电压，电流表测量总电流，根据公式$U=IR$求出灯泡两端的电压，再根据串联电路电压的规律求出滑动变阻器两端的电压，也就是电压表的示数．<br>（3）滑动变阻器接入电路的阻值最大时，也就是说两端的电压最大时，电压表示数为$15\\,\\mathrm{V}$，求出灯泡两端的电压，进一步求出电路的电流，根据公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/1.png\">求出滑动变阻器接入电路的最大阻值．<br>为了保证电路的安全，电路中最大电流应该是电流表的最大量程和灯泡的额定电流中最小的一个，然后根据公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/2.png\">求出电路总电阻，进一步求出滑动变阻器接入电路的最小阻值．<br><em>解答：</em>解：（1）灯泡正常发光时的电流为：$I_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/4.png\">$=0.5\\,\\mathrm{A}$．<br>答：灯泡正常发光时的电流为$0.5\\,\\mathrm{A}$．<br>（2）灯泡灯丝电阻为$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/6.png\">$=12\\,\\mathrm{\\Omega }$，<br>当电流表的示数为$0.4\\,\\mathrm{A}$时，灯泡两端的电压为：<br>$U_{L1}=I_{1}\\times R_{L}=0.4\\,\\mathrm{A}\\times 12\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，<br>则电压表的示数为：$U_{R0}=U-U_{L1}=18\\,\\mathrm{V}-4.8\\,\\mathrm{V}=13.2\\,\\mathrm{V}$．<br>答：电压表的示数为$13.2\\,\\mathrm{V}$．<br>（3）滑动变阻器接入电路的阻值最大时电压表示数应等于$15\\,\\mathrm{V}$，此时灯泡两端电压为：<br>$U_{L2}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>此时电路中的电流为$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/8.png\">$=0.25\\,\\mathrm{A}$，<br>滑动变阻器接入电路的最大阻值为：<br>$R_{m}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/10.png\">$=60\\,\\mathrm{\\Omega }$，<br>电路中的最大电流为灯泡的额定电流$Im=0.5\\,\\mathrm{A}$，此时电路中的总电阻为：<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/12.png\">$=36\\,\\mathrm{\\Omega }$，<br>则滑动变阻器接入电路的最小阻值为<br>$R_{a}=R_{\\text{总}}-R_{L}=36\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$．<br>答：滑动变阻器的最大阻值和允许接入的最小电阻分别为$60\\,\\mathrm{\\Omega }$和$24\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查电流、电压和电阻的计算，关键是公式及其变形的灵活运用，难点是求滑动变阻器接入电路的最大电阻和最小电阻．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，电源电压$l8\\,\\mathrm{V}$且保持不变，电流表接“0～$0.6\\,\\mathrm{A}$”量程，电压表接“0～$15\\,\\mathrm{V}$”量程，灯泡上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，灯丝电阻保持恒定不变．求：\n（1）灯泡正常发光时的电流；\n（2）当电流表的示数为$0.4\\,\\mathrm{A}$时，电压表的示数；\n（3）为了保证电路的安全，滑动变阻器的最大阻值和允许接入的最小电阻．\n[图]",
+  "answerText": "分析：（1）已知灯泡的额定电压和额定功率，根据公式I=[图]可求灯泡正常发光时的电流．\n（2）灯泡与滑动变阻器串联，电压表测量滑动变阻器两端的电压，电流表测量总电流，根据公式$U=IR$求出灯泡两端的电压，再根据串联电路电压的规律求出滑动变阻器两端的电压，也就是电压表的示数．\n（3）滑动变阻器接入电路的阻值最大时，也就是说两端的电压最大时，电压表示数为$15\\,\\mathrm{V}$，求出灯泡两端的电压，进一步求出电路的电流，根据公式R=[图]求出滑动变阻器接入电路的最大阻值．\n为了保证电路的安全，电路中最大电流应该是电流表的最大量程和灯泡的额定电流中最小的一个，然后根据公式R=[图]求出电路总电阻，进一步求出滑动变阻器接入电路的最小阻值．\n解答：解：（1）灯泡正常发光时的电流为：$I_{\\text{额}}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$．\n答：灯泡正常发光时的电流为$0.5\\,\\mathrm{A}$．\n（2）灯泡灯丝电阻为$R_{L}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，\n当电流表的示数为$0.4\\,\\mathrm{A}$时，灯泡两端的电压为：\n$U_{L1}=I_{1}\\times R_{L}=0.4\\,\\mathrm{A}\\times 12\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，\n则电压表的示数为：$U_{R0}=U-U_{L1}=18\\,\\mathrm{V}-4.8\\,\\mathrm{V}=13.2\\,\\mathrm{V}$．\n答：电压表的示数为$13.2\\,\\mathrm{V}$．\n（3）滑动变阻器接入电路的阻值最大时电压表示数应等于$15\\,\\mathrm{V}$，此时灯泡两端电压为：\n$U_{L2}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n此时电路中的电流为$I_{2}=$[图]$=$[图]$=0.25\\,\\mathrm{A}$，\n滑动变阻器接入电路的最大阻值为：\n$R_{m}=$[图]$=$[图]$=60\\,\\mathrm{\\Omega }$，\n电路中的最大电流为灯泡的额定电流$Im=0.5\\,\\mathrm{A}$，此时电路中的总电阻为：\n$R_{\\text{总}}=$[图]$=$[图]$=36\\,\\mathrm{\\Omega }$，\n则滑动变阻器接入电路的最小阻值为\n$R_{a}=R_{\\text{总}}-R_{L}=36\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$．\n答：滑动变阻器的最大阻值和允许接入的最小电阻分别为$60\\,\\mathrm{\\Omega }$和$24\\,\\mathrm{\\Omega }$．\n点评：本题考查电流、电压和电阻的计算，关键是公式及其变形的灵活运用，难点是求滑动变阻器接入电路的最大电阻和最小电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_ST/images0.png",
+      "local": "images/2d/2d18e96d9a95113b2ed84edf992f6a8c0131b478.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/0.png",
+      "local": "images/35/35eaac2be1e39c0ef3d5b958960c5cfb3858238e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/1.png",
+      "local": "images/0c/0c9128ff86eaa37bf77bd66e4b49604560697f1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/2.png",
+      "local": "images/05/05082705b7c1b587323cdb7c2b1d3e637f5a0c76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/3.png",
+      "local": "images/dc/dceab0b138d61938292c6d6b84dd042bb5ab874f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/4.png",
+      "local": "images/6f/6f7e4c365b7380a72e23e9335b7e624d7882c369.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/5.png",
+      "local": "images/92/92296458afbcd3d1e6291cfd4d030a7ec4c03beb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/6.png",
+      "local": "images/df/df61d5caf205fc441b6de274fe2cd455e57cb5bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/7.png",
+      "local": "images/08/0805e79f1475b5321a728da09efebc67ed9cbe07.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/8.png",
+      "local": "images/8b/8bbf5eb13e5fd166b42ebe5dc4b1de6bd81c9746.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/9.png",
+      "local": "images/f1/f11fcb76380eaaf2b6301f46964a0a84b4419e06.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/10.png",
+      "local": "images/67/67d06487b5f47bc317b6adfb28245106c1c9010a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/11.png",
+      "local": "images/9b/9bc42270c9301f9942f4811b04b08f4ac495d85a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310575575073114/SYS201310231057557507311033_DA/12.png",
+      "local": "images/0b/0bc39ffe18fdd61b482720a40ad823e04dac3946.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2ee91cdc575471301a922e6cb265dc91",
+  "textHash": "03425ef6f9108473dd69",
+  "crawledAt": "2026-12-11T14:00:03.421Z"
+}

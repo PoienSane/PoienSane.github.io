@@ -1,0 +1,33 @@
+{
+  "id": "86d632ce6eb1f44b13c31f4ae273cc40",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/82/951446ed.png\">安全、清洁、方便的太阳能越来越受到人们的重视和广泛利用，如图所示，一太阳能热水器内装有体积为$250\\,\\mathrm{L}$，温度为$20^\\circ\\mathrm{C}$的水，在阳光照射$5\\,\\mathrm{h}$后，水温升高到$80^\\circ\\mathrm{C}$．<br>（1）水吸收的太阳能是多少？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]<br>（2）这些能量相当于完全燃烧多少千克干木柴放出的热量？[$q_{\\text{干木柴}}=1.2\\times 10^{7}\\,\\mathrm{J/kg}$]<br>（3）这台热水器在这段时间接受太阳辐射的功率是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知水的体积和密度，可以得到水的质量；已知水的比热容、质量、初温度和末温度，利用热量计算公式得到水吸收的太阳能；<br>（2）已知水吸收的热量和干木柴的热值，利用公式m=<table><tbody><tr><td>Q</td></tr><tr><td>q</td></tr></tbody></table>得到完全燃烧的干木柴的质量；<br>（3）已知水吸收的太阳能和照射时间，利用公式P=<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>得到热水器在这段时间接受太阳辐射的功率．</p><p><em>解答：</em>已知：$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ $V=250\\,\\mathrm{L}=0.25\\,\\mathrm{m^{3}}$ $c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\Delta t=80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}t_{\\text{时间}}=5\\,\\mathrm{h}=18000\\,\\mathrm{s}$ $q_{\\text{干木柴}}=1.2\\times 10^{7}\\,\\mathrm{J/kg}$<br>求：（1）Q=？（2）$m_{\\text{木}}=$？（3）$P_{\\text{太阳}}=$？<br>解：<br>（1）水的质量：$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.25\\,\\mathrm{m^{3}}=250\\,\\mathrm{kg}$；<br>水吸收太阳能$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 250\\,\\mathrm{kg}\\times 60^\\circ\\mathrm{C}=6.3\\times 10^{7}\\,\\mathrm{J}$；<br>（2）∵$Q_{\\text{吸}}=Q_{\\text{放}}=mq$<br>∴需要干木柴的质量为$m_{\\text{木}}=$<table><tbody><tr><td>Q吸</td></tr><tr><td>q干木柴</td></tr></tbody></table>$=$<table><tbody><tr><td>$6.3\\times 107\\,\\mathrm{J}$</td></tr><tr><td>$1.2\\times 107\\,\\mathrm{J/kg}$</td></tr></tbody></table>$=5.25\\,\\mathrm{kg}$，<br>（3）接受太阳辐射的功率P=<table><tbody><tr><td>Q吸</td></tr><tr><td>t时间</td></tr></tbody></table>$=$<table><tbody><tr><td>$6.3\\times 107\\,\\mathrm{J}$</td></tr><tr><td>$18000\\,\\mathrm{s}$</td></tr></tbody></table>$=3500\\,\\mathrm{W}$．<br>答：<br>（1）水吸收的太阳能是$6.3\\times 10^{7}\\,\\mathrm{J}$；<br>（2）这些能量相当于完全燃烧5.25千克干木柴放出的热量；<br>（3）这台热水器在这段时间接受太阳辐射的功率是$3500\\,\\mathrm{W}$．</p><p><em>点评：</em>此题考查的是质量和热量、功率的计算，需要注意的是水的密度和比热容应该熟记，在解决实际问题时可以按照已知条件使用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]安全、清洁、方便的太阳能越来越受到人们的重视和广泛利用，如图所示，一太阳能热水器内装有体积为$250\\,\\mathrm{L}$，温度为$20^\\circ\\mathrm{C}$的水，在阳光照射$5\\,\\mathrm{h}$后，水温升高到$80^\\circ\\mathrm{C}$．\n（1）水吸收的太阳能是多少？[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]\n（2）这些能量相当于完全燃烧多少千克干木柴放出的热量？[$q_{\\text{干木柴}}=1.2\\times 10^{7}\\,\\mathrm{J/kg}$]\n（3）这台热水器在这段时间接受太阳辐射的功率是多大？",
+  "answerText": "分析：（1）已知水的体积和密度，可以得到水的质量；已知水的比热容、质量、初温度和末温度，利用热量计算公式得到水吸收的太阳能；\n（2）已知水吸收的热量和干木柴的热值，利用公式m=Q | \nq | \n得到完全燃烧的干木柴的质量；\n（3）已知水吸收的太阳能和照射时间，利用公式P=Q | \nt | \n得到热水器在这段时间接受太阳辐射的功率．\n解答：已知：$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ $V=250\\,\\mathrm{L}=0.25\\,\\mathrm{m^{3}}$ $c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\Delta t=80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}t_{\\text{时间}}=5\\,\\mathrm{h}=18000\\,\\mathrm{s}$ $q_{\\text{干木柴}}=1.2\\times 10^{7}\\,\\mathrm{J/kg}$\n求：（1）Q=？（2）$m_{\\text{木}}=$？（3）$P_{\\text{太阳}}=$？\n解：\n（1）水的质量：$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.25\\,\\mathrm{m^{3}}=250\\,\\mathrm{kg}$；\n水吸收太阳能$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 250\\,\\mathrm{kg}\\times 60^\\circ\\mathrm{C}=6.3\\times 10^{7}\\,\\mathrm{J}$；\n（2）∵$Q_{\\text{吸}}=Q_{\\text{放}}=mq$\n∴需要干木柴的质量为$m_{\\text{木}}=$Q吸 | \nq干木柴 | \n$=$$6.3\\times 107\\,\\mathrm{J}$ | \n$1.2\\times 107\\,\\mathrm{J/kg}$ | \n$=5.25\\,\\mathrm{kg}$，\n（3）接受太阳辐射的功率P=Q吸 | \nt时间 | \n$=$$6.3\\times 107\\,\\mathrm{J}$ | \n$18000\\,\\mathrm{s}$ | \n$=3500\\,\\mathrm{W}$．\n答：\n（1）水吸收的太阳能是$6.3\\times 10^{7}\\,\\mathrm{J}$；\n（2）这些能量相当于完全燃烧5.25千克干木柴放出的热量；\n（3）这台热水器在这段时间接受太阳辐射的功率是$3500\\,\\mathrm{W}$．\n点评：此题考查的是质量和热量、功率的计算，需要注意的是水的密度和比热容应该熟记，在解决实际问题时可以按照已知条件使用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/82/951446ed.png",
+      "local": "images/9e/9ecf101106043d6986ac762a07fd5e816acb3b5c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_86d632ce6eb1f44b13c31f4ae273cc40",
+  "textHash": "b4eb56003fbfb002ec22",
+  "crawledAt": "2026-12-11T14:06:41.901Z"
+}

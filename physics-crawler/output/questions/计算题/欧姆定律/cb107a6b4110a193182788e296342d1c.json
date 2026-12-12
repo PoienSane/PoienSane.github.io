@@ -1,0 +1,73 @@
+{
+  "id": "cb107a6b4110a193182788e296342d1c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年山东省聊城市东阿四中中考物理模拟试卷（三）（解析版）",
+  "year": "2012",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "如图甲是某种有保温功能的家用电热水壶及铭牌．内部电路如图乙所示（$\\mathrm{R_{1}}$和 $\\mathrm{R_{2}}$都是发热电阻），当S闭合时，接通电源，电热水壶正常工作．当水烧开时，开关S会自动断开，电热水壶自动进入保温状态．<br>求：（1）加热时电阻丝$\\mathrm{R_{1}}$的阻值．<br>（2）电热水壶保温时，电阻丝$\\mathrm{R_{2}}$阻值和电阻丝$\\mathrm{R_{2}}$两端的电压．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据铭牌可知，额定功率和额定电压，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/0.png\">求出加热电阻丝$\\mathrm{R_{1}}$的阻值．<br>（2）根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/1.png\">先求出保温时电路的电流，根据欧姆定律求出电路的总电阻，再根据串联电路电阻特点求出电阻丝$\\mathrm{R_{2}}$阻值，进一步求出电阻丝$\\mathrm{R_{2}}$两端的电压．<br><em>解答：</em>解：（1）加热时电阻丝$\\mathrm{R_{1}}$的阻值为<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/3.png\">$=44\\,\\mathrm{\\Omega }$．<br>（2）电热水壶保温时，<br>电路中的电流为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/6.png\">A，<br>电路中的总电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/8.png\">$=484\\,\\mathrm{\\Omega }$，<br>电阻丝$\\mathrm{R_{2}}$阻值为$R_{2}=R-R_{1}=484\\,\\mathrm{\\Omega }-44\\,\\mathrm{\\Omega }=440\\,\\mathrm{\\Omega }$，<br>电阻丝$\\mathrm{R_{2}}$两端的电压$U_{2}=IR_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/9.png\">$A\\times 440\\,\\mathrm{\\Omega }=200\\,\\mathrm{V}$．<br>答：（1）加热时电阻丝$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$．<br>（2）电热水壶保温时，电阻丝$\\mathrm{R_{2}}$阻值为$440\\,\\mathrm{\\Omega }$；电阻丝$\\mathrm{R_{2}}$两端的电压为$200\\,\\mathrm{V}$．<br><em>点评：</em>本题考查了串联电路特点和欧姆定律的计算，关键是电功率公式的灵活应用和熟练地掌握，难点是知道开关断开与闭合时电路的连接情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲是某种有保温功能的家用电热水壶及铭牌．内部电路如图乙所示（$\\mathrm{R_{1}}$和 $\\mathrm{R_{2}}$都是发热电阻），当S闭合时，接通电源，电热水壶正常工作．当水烧开时，开关S会自动断开，电热水壶自动进入保温状态．\n求：（1）加热时电阻丝$\\mathrm{R_{1}}$的阻值．\n（2）电热水壶保温时，电阻丝$\\mathrm{R_{2}}$阻值和电阻丝$\\mathrm{R_{2}}$两端的电压．\n[图]",
+  "answerText": "分析：（1）根据铭牌可知，额定功率和额定电压，根据R=[图]求出加热电阻丝$\\mathrm{R_{1}}$的阻值．\n（2）根据I=[图]先求出保温时电路的电流，根据欧姆定律求出电路的总电阻，再根据串联电路电阻特点求出电阻丝$\\mathrm{R_{2}}$阻值，进一步求出电阻丝$\\mathrm{R_{2}}$两端的电压．\n解答：解：（1）加热时电阻丝$\\mathrm{R_{1}}$的阻值为\n$R_{1}=$[图]$=$[图]$=44\\,\\mathrm{\\Omega }$．\n（2）电热水壶保温时，\n电路中的电流为I=[图]$=$[图]$=$[图]A，\n电路中的总电阻R=[图]$=$[图]$=484\\,\\mathrm{\\Omega }$，\n电阻丝$\\mathrm{R_{2}}$阻值为$R_{2}=R-R_{1}=484\\,\\mathrm{\\Omega }-44\\,\\mathrm{\\Omega }=440\\,\\mathrm{\\Omega }$，\n电阻丝$\\mathrm{R_{2}}$两端的电压$U_{2}=IR_{2}=$[图]$A\\times 440\\,\\mathrm{\\Omega }=200\\,\\mathrm{V}$．\n答：（1）加热时电阻丝$\\mathrm{R_{1}}$的阻值为$44\\,\\mathrm{\\Omega }$．\n（2）电热水壶保温时，电阻丝$\\mathrm{R_{2}}$阻值为$440\\,\\mathrm{\\Omega }$；电阻丝$\\mathrm{R_{2}}$两端的电压为$200\\,\\mathrm{V}$．\n点评：本题考查了串联电路特点和欧姆定律的计算，关键是电功率公式的灵活应用和熟练地掌握，难点是知道开关断开与闭合时电路的连接情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_ST/images0.png",
+      "local": "images/5f/5f57d8f96c39fbd0e5a67cbac34c55ab85fb051b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/0.png",
+      "local": "images/ea/ea95c2806dcba2a83985456c59260c2e57501e19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/1.png",
+      "local": "images/7b/7baa309c8914a829aa3883d942c6c534a1c226f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/2.png",
+      "local": "images/8f/8fd41b74b3bd4243a46128a012477d7b056e2f31.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/3.png",
+      "local": "images/d2/d2839b07f3e02d4c8f58a6d416b29ec5d5113ee2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/4.png",
+      "local": "images/f7/f74d732fb312569370cb3b63bf95734d3fd51599.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/5.png",
+      "local": "images/82/82d2e3a733abf6e4e3d80c1d9065cdb2437750c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/6.png",
+      "local": "images/3a/3ab9c4b55501d5e52c48ab5b27522005fc67abe9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/7.png",
+      "local": "images/23/237838dfa146a6ef4531ff7b6ed86def6a7d0873.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/8.png",
+      "local": "images/35/356fb63e7f547b84b32611d444f2cb66537804ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024143810817352151/SYS201310241438108173521026_DA/9.png",
+      "local": "images/28/28128a30166895dfd11f697eff1bbd126c1d65e7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cb107a6b4110a193182788e296342d1c",
+  "textHash": "4dfbad7565b9da727d38",
+  "crawledAt": "2026-12-11T14:01:47.645Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b373ddb25955f2c0d8b37c64d9504bfd",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6ba807b787.png\">一串小彩灯，每个小彩灯的额定电压为$3\\,\\mathrm{V}$，如图所示，在正常情况下，细金属丝由于表面氧化铜而与灯丝支架不导通，若加上$200\\,\\mathrm{V}$以上电压时，氧化铜被击穿，细金属丝与灯丝支架导通．已知灯丝冷时电阻为$2\\,\\mathrm{\\Omega }$，热时电阻为$20\\,\\mathrm{\\Omega }$，将这一串小彩灯串联在$220\\,\\mathrm{V}$电路中，在使彩灯正常发光情况下，应串联________个小彩灯，此时电路总电阻为________$\\Omega$，在$1\\,\\mathrm{min}$内消耗的电能为________J．当其中一只彩灯灯丝烧断瞬间，细金属丝两端电压达到________V，故细金属丝与灯丝支架导通，保证其他灯泡继续发光．</p>",
+  "options": [],
+  "answer": "74 1480 1962 220",
+  "analysis": "分析：知道一个小彩灯正常发光时的电压，串连接在$220\\,\\mathrm{V}$的电源上，可求所接灯的个数；此时的总电阻为nR（热电阻）；根据W=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t求出在$1\\,\\mathrm{min}$内消耗的电能；当灯丝烧断时，烧断灯丝处电压变为$220\\,\\mathrm{V}$氧化铜被击穿，细金属丝与灯丝支架导通．<br>解答：（1）串接的灯数：n=<img src=\"https://thumb.zyjl.cn/pic5/latex/176729.png\">$\\approx 74$；<br>（2）电路总电阻为$R_{\\text{总}}=nR=74\\times 20\\,\\mathrm{\\Omega }=1480\\,\\mathrm{\\Omega }$；<br>（3）在$1\\,\\mathrm{min}$内消耗的电能W=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t=<img src=\"https://thumb.zyjl.cn/pic5/latex/403038.png\">$\\times 60\\,\\mathrm{s}\\approx 1962\\,\\mathrm{J}$；<br>（4）当其中一只彩灯灯丝烧断瞬间，发生断路的地方的电压接近电源电压$220\\,\\mathrm{V}$，氧化铜被击穿，细金属丝与灯丝支架导通，保证其它灯泡继续发光．<br>故答案为：74；1480；1962；220．<br>点评：确定何时用热电阻、何时用冷电阻，知道串联电路中发生断路的地方两端电压为电源电压是本题关键．注意此题中每只灯泡两端的电压都等于灯泡的额定电压，有时并不恰好相等．",
+  "answerIsImage": false,
+  "stemText": "[图]一串小彩灯，每个小彩灯的额定电压为$3\\,\\mathrm{V}$，如图所示，在正常情况下，细金属丝由于表面氧化铜而与灯丝支架不导通，若加上$200\\,\\mathrm{V}$以上电压时，氧化铜被击穿，细金属丝与灯丝支架导通．已知灯丝冷时电阻为$2\\,\\mathrm{\\Omega }$，热时电阻为$20\\,\\mathrm{\\Omega }$，将这一串小彩灯串联在$220\\,\\mathrm{V}$电路中，在使彩灯正常发光情况下，应串联________个小彩灯，此时电路总电阻为________$\\Omega$，在$1\\,\\mathrm{min}$内消耗的电能为________J．当其中一只彩灯灯丝烧断瞬间，细金属丝两端电压达到________V，故细金属丝与灯丝支架导通，保证其他灯泡继续发光．",
+  "answerText": "74 1480 1962 220 分析：知道一个小彩灯正常发光时的电压，串连接在$220\\,\\mathrm{V}$的电源上，可求所接灯的个数；此时的总电阻为nR（热电阻）；根据W=[图]t求出在$1\\,\\mathrm{min}$内消耗的电能；当灯丝烧断时，烧断灯丝处电压变为$220\\,\\mathrm{V}$氧化铜被击穿，细金属丝与灯丝支架导通．\n解答：（1）串接的灯数：n=[图]$\\approx 74$；\n（2）电路总电阻为$R_{\\text{总}}=nR=74\\times 20\\,\\mathrm{\\Omega }=1480\\,\\mathrm{\\Omega }$；\n（3）在$1\\,\\mathrm{min}$内消耗的电能W=[图]t=[图]$\\times 60\\,\\mathrm{s}\\approx 1962\\,\\mathrm{J}$；\n（4）当其中一只彩灯灯丝烧断瞬间，发生断路的地方的电压接近电源电压$220\\,\\mathrm{V}$，氧化铜被击穿，细金属丝与灯丝支架导通，保证其它灯泡继续发光．\n故答案为：74；1480；1962；220．\n点评：确定何时用热电阻、何时用冷电阻，知道串联电路中发生断路的地方两端电压为电源电压是本题关键．注意此题中每只灯泡两端的电压都等于灯泡的额定电压，有时并不恰好相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6ba807b787.png",
+      "local": "images/1a/1ad619a751d0d588e91c830a009efd5a8d051373.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176729.png",
+      "local": "images/35/35bb8b9336d31ba0642a9f37ef0d0be2ad287b03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/403038.png",
+      "local": "images/46/46eabf2b8af51fa91dfe6d094b824afda136ed3c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b373ddb25955f2c0d8b37c64d9504bfd",
+  "textHash": "bf7ab2b1bd1da3f48b6c",
+  "crawledAt": "2026-12-11T14:01:33.081Z"
+}

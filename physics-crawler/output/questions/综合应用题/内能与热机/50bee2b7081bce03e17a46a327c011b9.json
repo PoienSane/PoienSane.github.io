@@ -1,0 +1,33 @@
+{
+  "id": "50bee2b7081bce03e17a46a327c011b9",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "9．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201509/91/56dccfde.png\">一把电热水壶里装有$1\\,\\mathrm{kg}$水，水的初温为$20^\\circ\\mathrm{C}$．如表列出了这只电热水壶部分技术参数 （$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）<br><table><tbody><tr><td>型号</td><td>FY-TS010A</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>频率</td><td>$50\\,\\mathrm{Hz}$</td></tr><tr><td>额定功率</td><td>$1000\\,\\mathrm{W}$</td></tr><tr><td>容量</td><td>$1.0\\,\\mathrm{L}$</td></tr></tbody></table>求：（1）在一个标准大气压下烧开这壶水，水需要吸收多少热量？<br>（2）若电热水壶产生的热量全部被水吸收，则烧开这壶水需要多长时间？<br>（3）若使用天然气烧开这壶水，天然气完全燃烧产生的热量有50%被水吸收，至少需要多少$m^{3}$的天然气（己知天然气热值为$3.36\\times 10^{7}\\,\\mathrm{J/m^{3}}$）",
+  "options": [],
+  "answer": "<b>分析</b> （1）由表格数据可知，装满水时水的质量，又知道水的比热容和初温、末温（1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$），根据$Q_{\\text{吸}}=cm$（t-t0）求出水吸收的热量；<br>（2）利用功率公式求出加热时间；<br>（3）根据$\\eta =\\frac{{Q}_{\\text{吸}}}{{Q}_{\\text{放}}}\\times 100\\%$求出天然气放出的热量，再根据$Q_{\\text{放}}=Vq$求出天然气的体积．</p><p><b>解答</b> 解：（1）1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，则水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）<br>$=3.36\\times 10^{5}\\,\\mathrm{J}$；<br>（2）消耗的电能：<br>$W=Q_{\\text{吸}}=3.36\\times 10^{5}\\,\\mathrm{J}$，<br>由P=$\\frac{W}{t}$可得，加热时间：<br>t=$\\frac{W}{P}=\\frac{3.36×1{0}^{5}J}{1000W}=336\\,\\mathrm{s}$；<br>（3）因为$\\eta =\\frac{{Q}_{\\text{吸}}}{{Q}_{\\text{放}}}$可得：$Q_{\\text{放}}=\\frac{{Q}_{\\text{吸}}}{η}=$\\frac{3.36×1{0}^{5}J}{50%}$=6.72\\times 10^{5}\\,\\mathrm{J}$．<br>则需要天然气的体积为：V=$\\frac{{Q}_{\\text{放}}}{q}=\\frac{6.72×1{0}^{5}J}{3.36×1{0}^{7}J/{m}^{3}}=0.02\\,\\mathrm{m^{3}}$<br>答：（1）1标准大气压下将一壶$20^\\circ\\mathrm{C}$水烧开需吸收$3.36\\times 10^{5}\\,\\mathrm{J}$的热量；<br>（2）若电热水壶产生的热量全部被水吸收，则烧开这壶水需要$336\\,\\mathrm{s}$；<br>（3）至少需要$0.02\\,\\mathrm{m^{3}}$天然气．</p><p><b>点评</b> 本题考查了电功与热量的综合计算，涉及到吸热公式、效率公式和电功公式的灵活应用，关键是知道1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "9．[图]一把电热水壶里装有$1\\,\\mathrm{kg}$水，水的初温为$20^\\circ\\mathrm{C}$．如表列出了这只电热水壶部分技术参数 （$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）\n型号 | FY-TS010A | \n额定电压 | $220\\,\\mathrm{V}$ | \n频率 | $50\\,\\mathrm{Hz}$ | \n额定功率 | $1000\\,\\mathrm{W}$ | \n容量 | $1.0\\,\\mathrm{L}$ | \n求：（1）在一个标准大气压下烧开这壶水，水需要吸收多少热量？\n（2）若电热水壶产生的热量全部被水吸收，则烧开这壶水需要多长时间？\n（3）若使用天然气烧开这壶水，天然气完全燃烧产生的热量有50%被水吸收，至少需要多少$m^{3}$的天然气（己知天然气热值为$3.36\\times 10^{7}\\,\\mathrm{J/m^{3}}$）",
+  "answerText": "分析 （1）由表格数据可知，装满水时水的质量，又知道水的比热容和初温、末温（1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$），根据$Q_{\\text{吸}}=cm$（t-t0）求出水吸收的热量；\n（2）利用功率公式求出加热时间；\n（3）根据$\\eta =\\frac{{Q}_{\\text{吸}}}{{Q}_{\\text{放}}}\\times 100\\%$求出天然气放出的热量，再根据$Q_{\\text{放}}=Vq$求出天然气的体积．\n解答 解：（1）1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，则水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）\n$=3.36\\times 10^{5}\\,\\mathrm{J}$；\n（2）消耗的电能：\n$W=Q_{\\text{吸}}=3.36\\times 10^{5}\\,\\mathrm{J}$，\n由P=$\\frac{W}{t}$可得，加热时间：\nt=$\\frac{W}{P}=\\frac{3.36×1{0}^{5}J}{1000W}=336\\,\\mathrm{s}$；\n（3）因为$\\eta =\\frac{{Q}_{\\text{吸}}}{{Q}_{\\text{放}}}$可得：$Q_{\\text{放}}=\\frac{{Q}_{\\text{吸}}}{η}=$\\frac{3.36×1{0}^{5}J}{50%}$=6.72\\times 10^{5}\\,\\mathrm{J}$．\n则需要天然气的体积为：V=$\\frac{{Q}_{\\text{放}}}{q}=\\frac{6.72×1{0}^{5}J}{3.36×1{0}^{7}J/{m}^{3}}=0.02\\,\\mathrm{m^{3}}$\n答：（1）1标准大气压下将一壶$20^\\circ\\mathrm{C}$水烧开需吸收$3.36\\times 10^{5}\\,\\mathrm{J}$的热量；\n（2）若电热水壶产生的热量全部被水吸收，则烧开这壶水需要$336\\,\\mathrm{s}$；\n（3）至少需要$0.02\\,\\mathrm{m^{3}}$天然气．\n点评 本题考查了电功与热量的综合计算，涉及到吸热公式、效率公式和电功公式的灵活应用，关键是知道1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201509/91/56dccfde.png",
+      "local": "images/8e/8ec26f490640ab077192cc615b329170218a0698.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 1,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_50bee2b7081bce03e17a46a327c011b9",
+  "textHash": "1008ad2458da914310f7",
+  "crawledAt": "2026-12-11T14:05:55.094Z"
+}

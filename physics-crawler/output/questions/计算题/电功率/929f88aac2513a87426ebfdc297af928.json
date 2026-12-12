@@ -1,0 +1,49 @@
+{
+  "id": "929f88aac2513a87426ebfdc297af928",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年湖北省天门实验学校九年级（下）月考物理试卷（5月份）（解析版）",
+  "year": "2011",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示的风力发电是新能源开发中具有良好开发前景的发电方式．但风力发电的特点是随机性强，$5\\,\\mathrm{m/s}$以上的风速才可以发电．泸州市属亚热带季风气候，春秋季风力大，持续时间长，可以考虑在泸州地区开发风力发电．下表是某一台风力发电机在不同风速下的发电功率：<br><table><tbody><tr><td>平均风速$m/s$</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>功率 KW</td><td>9</td><td>22</td><td>34</td><td>44</td><td>53</td><td>60</td></tr></tbody></table>请根据你所学知识完成以下问题：<br>（1）在泸州某主峰平均风速为$8\\,\\mathrm{m/s}$的位置，安装有上述风力发电机一台，该发电机工作$1\\,\\mathrm{h}$获得的电能为多少KW?h？将该电能全部用于带动额定电压为$220\\,\\mathrm{V}$的电热器正常工作可达$40\\,\\mathrm{h}$，则电热器的额定电流为多少？<br>（2）将上述发电机工作$1\\,\\mathrm{h}$获得的电能全部用于带动机械效率为75%的电动抽水机工作，把水抽到$10\\,\\mathrm{m}$高的水池上，请通过计算说明能否把容积为$1000\\,\\mathrm{m^{3}}$的水池盛满？（取$g=10\\,\\mathrm{N}/Kg$，$\\rho _{\\text{水}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据表中数据可知平均风速为$8\\,\\mathrm{m/s}$时的发电功率，根据$W=Pt$求出该发电机工作$1\\,\\mathrm{h}$获得的电能；再根据$W=UIt$求出电热器的额定电流．<br>（2）先根据题意求出电动抽水机做的有用功，再根据$W=Gh=mgh=\\rho Vgh$求出提升水的体积，最后和水池的容积相比较，即可得出答案．<br><em>解答：</em>解：（1）当风速为$8\\,\\mathrm{m/s}$时，由数据表格知，风力发电机组输出的电功率是$44\\,\\mathrm{kW}$，<br>该发电机工作$1\\,\\mathrm{h}$获得的电能为$W=Pt=44\\,\\mathrm{kW}\\times 1\\,\\mathrm{h}=44\\,\\mathrm{kW}$?h；<br>又因电热器的额定电压为$220\\,\\mathrm{V}$，工作时间为$40\\,\\mathrm{h}$，<br>所以电热器的额定电流为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/1.png\">$=5\\,\\mathrm{A}$；<br>（2）电动抽水机做的有用功为$W_{\\text{有}}=W\\eta =44\\times 3.6\\times 10^{6}\\,\\mathrm{J}\\times 75\\%=1.188\\times 10^{8}\\,\\mathrm{J}$，<br>提升水的体积为V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/3.png\">$=1188\\,\\mathrm{m^{3}}$＞$1000\\,\\mathrm{m^{3}}$．<br>答：（1）该发电机工作$1\\,\\mathrm{h}$获得的电能为44KW?h；电热器的额定电流为$5\\,\\mathrm{A}$；<br>（2）上述发电机工作$1\\,\\mathrm{h}$获得的电能全部用于带动效率为75%的电动抽水机工作时可以把容积为$1000\\,\\mathrm{m^{3}}$的水池盛满．<br><em>点评：</em>本题考查了电功、效率、功、重力、质量的计算及数据的分析题，这要求同学们平时注意联系实际，拓宽视野，直面现实生活中的物理问题，学以致用；活化物理基本知识，注重基本素质和能力的培养．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的风力发电是新能源开发中具有良好开发前景的发电方式．但风力发电的特点是随机性强，$5\\,\\mathrm{m/s}$以上的风速才可以发电．泸州市属亚热带季风气候，春秋季风力大，持续时间长，可以考虑在泸州地区开发风力发电．下表是某一台风力发电机在不同风速下的发电功率：\n平均风速$m/s$ | 5 | 6 | 7 | 8 | 9 | 10 | \n功率 KW | 9 | 22 | 34 | 44 | 53 | 60 | \n请根据你所学知识完成以下问题：\n（1）在泸州某主峰平均风速为$8\\,\\mathrm{m/s}$的位置，安装有上述风力发电机一台，该发电机工作$1\\,\\mathrm{h}$获得的电能为多少KW?h？将该电能全部用于带动额定电压为$220\\,\\mathrm{V}$的电热器正常工作可达$40\\,\\mathrm{h}$，则电热器的额定电流为多少？\n（2）将上述发电机工作$1\\,\\mathrm{h}$获得的电能全部用于带动机械效率为75%的电动抽水机工作，把水抽到$10\\,\\mathrm{m}$高的水池上，请通过计算说明能否把容积为$1000\\,\\mathrm{m^{3}}$的水池盛满？（取$g=10\\,\\mathrm{N}/Kg$，$\\rho _{\\text{水}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n[图]",
+  "answerText": "分析：（1）根据表中数据可知平均风速为$8\\,\\mathrm{m/s}$时的发电功率，根据$W=Pt$求出该发电机工作$1\\,\\mathrm{h}$获得的电能；再根据$W=UIt$求出电热器的额定电流．\n（2）先根据题意求出电动抽水机做的有用功，再根据$W=Gh=mgh=\\rho Vgh$求出提升水的体积，最后和水池的容积相比较，即可得出答案．\n解答：解：（1）当风速为$8\\,\\mathrm{m/s}$时，由数据表格知，风力发电机组输出的电功率是$44\\,\\mathrm{kW}$，\n该发电机工作$1\\,\\mathrm{h}$获得的电能为$W=Pt=44\\,\\mathrm{kW}\\times 1\\,\\mathrm{h}=44\\,\\mathrm{kW}$?h；\n又因电热器的额定电压为$220\\,\\mathrm{V}$，工作时间为$40\\,\\mathrm{h}$，\n所以电热器的额定电流为I=[图]$=$[图]$=5\\,\\mathrm{A}$；\n（2）电动抽水机做的有用功为$W_{\\text{有}}=W\\eta =44\\times 3.6\\times 10^{6}\\,\\mathrm{J}\\times 75\\%=1.188\\times 10^{8}\\,\\mathrm{J}$，\n提升水的体积为V=[图]$=$[图]$=1188\\,\\mathrm{m^{3}}$＞$1000\\,\\mathrm{m^{3}}$．\n答：（1）该发电机工作$1\\,\\mathrm{h}$获得的电能为44KW?h；电热器的额定电流为$5\\,\\mathrm{A}$；\n（2）上述发电机工作$1\\,\\mathrm{h}$获得的电能全部用于带动效率为75%的电动抽水机工作时可以把容积为$1000\\,\\mathrm{m^{3}}$的水池盛满．\n点评：本题考查了电功、效率、功、重力、质量的计算及数据的分析题，这要求同学们平时注意联系实际，拓宽视野，直面现实生活中的物理问题，学以致用；活化物理基本知识，注重基本素质和能力的培养．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_ST/images0.png",
+      "local": "images/c7/c78cd66dd5f4e745f08920d9316a3580d314ea5f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/0.png",
+      "local": "images/33/33d0950b75efb0920b28da68ca7f871650e458dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/1.png",
+      "local": "images/d9/d9628364f99f5894aa7a4970db3f376ea9343fcb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/2.png",
+      "local": "images/d4/d44c13ff07bf5d4626dc9e17c0ac55b1dab355f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907023_DA/3.png",
+      "local": "images/d6/d64ac91543b18ae9d6f7494a96e22e6ccec23431.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_929f88aac2513a87426ebfdc297af928",
+  "textHash": "53eeda740c5f7a66ef92",
+  "crawledAt": "2026-12-11T14:06:56.341Z"
+}

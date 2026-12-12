@@ -1,0 +1,37 @@
+{
+  "id": "3a260e6633329b5cecb7e067cb1a8562",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "0128    期中题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某地下油层的压强为$2.10\\times 10^{7}$帕。从地面向此油层钻一口油井，自油层顶部向上计算，原油自喷时可能达到的最大高度为多少？若油层距地面2000米，油井直径为10厘米，要阻止原油喷出地面，至少要向出油口施加多大的压力（原油密度为$0.9\\times 10^{3}$千克／米$^{3}$）？ </p>",
+  "options": [],
+  "answer": "解：<br>由$p=\\rho gh$得 h=<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20110923/20110923151714406914.gif\">，代入数据，得$h=2381$米，油层距地面$h_{1}=2000$米，地面处油压P'$=P-\\rho gh_{1}$，P'$=3.36\\times 10^{6}$帕，$S=\\pi$（<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20110923/20110923151714406884.gif\">）$^{2，}S=7.85\\times 10^{-3}$米$^{2}$，$F=p$'S，$F=2.64\\times 10^{4}$牛。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某地下油层的压强为$2.10\\times 10^{7}$帕。从地面向此油层钻一口油井，自油层顶部向上计算，原油自喷时可能达到的最大高度为多少？若油层距地面2000米，油井直径为10厘米，要阻止原油喷出地面，至少要向出油口施加多大的压力（原油密度为$0.9\\times 10^{3}$千克／米$^{3}$）？",
+  "answerText": "解：\n由$p=\\rho gh$得 h=[图]，代入数据，得$h=2381$米，油层距地面$h_{1}=2000$米，地面处油压P'$=P-\\rho gh_{1}$，P'$=3.36\\times 10^{6}$帕，$S=\\pi$（[图]）$^{2，}S=7.85\\times 10^{-3}$米$^{2}$，$F=p$'S，$F=2.64\\times 10^{4}$牛。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20110923/20110923151714406914.gif",
+      "local": "images/5e/5ed5095061efa416821cab998bf615029200336e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20110923/20110923151714406884.gif",
+      "local": "images/e2/e23be250b7fe93796676ea7a575402d5ef38499c.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3a260e6633329b5cecb7e067cb1a8562",
+  "textHash": "3e5d35e0d3d1ac98df1b",
+  "crawledAt": "2026-12-11T14:00:45.654Z"
+}

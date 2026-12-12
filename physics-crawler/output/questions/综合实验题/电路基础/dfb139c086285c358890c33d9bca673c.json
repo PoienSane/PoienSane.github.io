@@ -1,0 +1,37 @@
+{
+  "id": "dfb139c086285c358890c33d9bca673c",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>实验桌上有满足实验要求的如下实验器材：电源、已调零的电压表、滑动变阻器、已知阻值为R0的定值电阻和额定电压为$6\\,\\mathrm{V}$的小灯泡各一个，开关和导线若干。小明设计了如图所示的实验电路，测量额定电压为$6\\,\\mathrm{V}$的小灯泡额定电功率。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/20/08/58cb0d75/SYS201908200808269183650503_ST/SYS201908200808269183650503_ST.001.png\" width=\"198\" height=\"149\"></p><p>（1）他进行实验的步骤如下：</p><p>①断开开关S2、闭合开关S1、S3，移动滑动变阻器的滑片P，使电压表示数为$U1=6\\,\\mathrm{V}$；</p><p>②保持滑动变阻器滑片P的位置不变，_________，记录电压表的示数为U2；</p><p>③小明根据测得的数据，计算出了小灯泡的额定功率P=________。（用U1、U2和R0表示）</p>",
+  "options": [],
+  "answer": "断开S3，闭合S1、S2 U1（U2-U1）/R0",
+  "analysis": "【解析】</p><p>①断开开关S2、闭合开关S1、S3,移动滑动变阻器的滑片P,使电压表示数为$U1=6\\,\\mathrm{V}$；</p><p>②保持滑动变阻器滑片P的位置不变,断开S3,闭合S1、S2,记录电压表的示数为U2；</p><p>③在①中，灯与定值电阻和变阻器串联，电压表测灯的电压，灯正常发光，</p><p>在②中,电压表测灯与定值电阻的总电压,因此时各电阻的大小和电压不变,灯仍正常工作,根据串联电路电压的规律,R0的电压为：$U0=U2U1$，由欧姆定律，灯的额定电流为：I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/20/08/58cb0d75/SYS201908200808269183650503_DA/SYS201908200808269183650503_DA.001.png\" width=\"43\" height=\"38\" class=\"math-img\">，</p><p>小灯泡的额定功率：$P=U1I=U1\\times$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/08/20/08/58cb0d75/SYS201908200808269183650503_DA/SYS201908200808269183650503_DA.001.png\" width=\"43\" height=\"38\" class=\"math-img\">。</p>",
+  "answerIsImage": false,
+  "stemText": "实验桌上有满足实验要求的如下实验器材：电源、已调零的电压表、滑动变阻器、已知阻值为R0的定值电阻和额定电压为$6\\,\\mathrm{V}$的小灯泡各一个，开关和导线若干。小明设计了如图所示的实验电路，测量额定电压为$6\\,\\mathrm{V}$的小灯泡额定电功率。\n[图]\n（1）他进行实验的步骤如下：\n①断开开关S2、闭合开关S1、S3，移动滑动变阻器的滑片P，使电压表示数为$U1=6\\,\\mathrm{V}$；\n②保持滑动变阻器滑片P的位置不变，_________，记录电压表的示数为U2；\n③小明根据测得的数据，计算出了小灯泡的额定功率P=________。（用U1、U2和R0表示）",
+  "answerText": "断开S3，闭合S1、S2 U1（U2-U1）/R0 【解析】\n①断开开关S2、闭合开关S1、S3,移动滑动变阻器的滑片P,使电压表示数为$U1=6\\,\\mathrm{V}$；\n②保持滑动变阻器滑片P的位置不变,断开S3,闭合S1、S2,记录电压表的示数为U2；\n③在①中，灯与定值电阻和变阻器串联，电压表测灯的电压，灯正常发光，\n在②中,电压表测灯与定值电阻的总电压,因此时各电阻的大小和电压不变,灯仍正常工作,根据串联电路电压的规律,R0的电压为：$U0=U2U1$，由欧姆定律，灯的额定电流为：I=[图]，\n小灯泡的额定功率：$P=U1I=U1\\times$[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/20/08/58cb0d75/SYS201908200808269183650503_ST/SYS201908200808269183650503_ST.001.png",
+      "local": "images/3c/3c2f6c0e37ea106f68b78b02f839f2f8c5c3075d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/08/20/08/58cb0d75/SYS201908200808269183650503_DA/SYS201908200808269183650503_DA.001.png",
+      "local": "images/86/860c18d1ccd5299ba4270178e1b3997439f917fe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dfb139c086285c358890c33d9bca673c",
+  "textHash": "21128e0b2c7fc21c2ccb",
+  "crawledAt": "2026-12-11T14:09:03.899Z"
+}

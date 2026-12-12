@@ -1,0 +1,73 @@
+{
+  "id": "f74d6e14d2bb96c8d73d1858705b1887",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年四川省阿坝州中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，$R_{1}=20\\,\\mathrm{\\Omega }$，$R_{2}=30\\,\\mathrm{\\Omega }$，$R_{3}=40\\,\\mathrm{\\Omega }$，电源电压保持 $12\\,\\mathrm{V}$ 不变．求：<br>（1）开关都断开时，电流表和电压表的示数；<br>（2）开关都闭合时，电流表和电压表的示数；<br>（3）开关都断开时，电阻$\\mathrm{R_{1}}$上消耗的电功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）开关都断开时，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，判断电流表和电压表测量各测量谁的电流和电压．<br>根据串联电路特点求出串联电路的总电阻，根据欧姆定律求出串联电路电流和$\\mathrm{R_{3}}$两端的电压．<br>（2）开关都闭合时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$形成并联电路，$\\mathrm{R_{3}}$被短路，判断电流表和电压表测量各测量谁的电流和电压．<br>根据并联电路特点求出并联电路的总电阻，根据欧姆定律求出并联电路干路电流．<br>（3）开关都断开时，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，上面求出了串联电路的电流，知道$\\mathrm{R_{1}}$的电阻，根据欧姆定律求出$\\mathrm{R_{1}}$的电压，根据$P=UI$求出功率．<br><em>解答：</em>解（1）开关都断开时，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，电流表测量串联电路的电流，电压表测量$\\mathrm{R_{3}}$两端的电压，<br>串联电路总电阻：$R=R_{1}+R_{3}=20\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/1.png\">$=0.2\\,\\mathrm{A}$，故电流表的示数是$0.2\\,\\mathrm{A}$．<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/2.png\">，<br>∴$U_{3}=IR_{3}=0.2\\,\\mathrm{A}\\times 40\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$．<br>（2）∵开关都闭合时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$形成并联电路，$\\mathrm{R_{3}}$被短路，电流表测量干路电流，电压表测量导线电压，所以电压表示数为零，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/4.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/6.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/7.png\">，<br>∴并联电路的总电阻为：R'$=12\\,\\mathrm{\\Omega }$，<br>∴I'$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/9.png\">$=1$ A，故电流表的示数是$1\\,\\mathrm{A}$．<br>（3）开关都断开，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，电路中电流 $I=0.2\\,\\mathrm{A}$，$\\mathrm{R_{1}}$两端的电压为 $U_{1}=IR_{1}$═$0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，<br>所以此时$\\mathrm{R_{1}}$上消耗的电功率为：$P_{1}=U_{1}I$═$4\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.8$ W．<br>答：（1）开关都断开时，电流表的示数是$0.2\\,\\mathrm{A}$，电压表的示数是$8\\,\\mathrm{V}$；<br>（2）开关都闭合时，电流表示数是$1\\,\\mathrm{A}$，电压表的示数是零；<br>（3）开关都断开时，电阻$\\mathrm{R_{1}}$上消耗的电功率是$0.8\\,\\mathrm{W}$．<br><em>点评：</em>针对多个过程的电路，首先分析各电阻的连接方法，然后判断电流表和电压表测量的电流和电压，根据欧姆定律和$P=UI$求出相应的未知量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，$R_{1}=20\\,\\mathrm{\\Omega }$，$R_{2}=30\\,\\mathrm{\\Omega }$，$R_{3}=40\\,\\mathrm{\\Omega }$，电源电压保持 $12\\,\\mathrm{V}$ 不变．求：\n（1）开关都断开时，电流表和电压表的示数；\n（2）开关都闭合时，电流表和电压表的示数；\n（3）开关都断开时，电阻$\\mathrm{R_{1}}$上消耗的电功率．\n[图]",
+  "answerText": "分析：（1）开关都断开时，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，判断电流表和电压表测量各测量谁的电流和电压．\n根据串联电路特点求出串联电路的总电阻，根据欧姆定律求出串联电路电流和$\\mathrm{R_{3}}$两端的电压．\n（2）开关都闭合时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$形成并联电路，$\\mathrm{R_{3}}$被短路，判断电流表和电压表测量各测量谁的电流和电压．\n根据并联电路特点求出并联电路的总电阻，根据欧姆定律求出并联电路干路电流．\n（3）开关都断开时，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，上面求出了串联电路的电流，知道$\\mathrm{R_{1}}$的电阻，根据欧姆定律求出$\\mathrm{R_{1}}$的电压，根据$P=UI$求出功率．\n解答：解（1）开关都断开时，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，电流表测量串联电路的电流，电压表测量$\\mathrm{R_{3}}$两端的电压，\n串联电路总电阻：$R=R_{1}+R_{3}=20\\,\\mathrm{\\Omega }+40\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，\nI=[图]$=$[图]$=0.2\\,\\mathrm{A}$，故电流表的示数是$0.2\\,\\mathrm{A}$．\n∵I=[图]，\n∴$U_{3}=IR_{3}=0.2\\,\\mathrm{A}\\times 40\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$．\n（2）∵开关都闭合时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$形成并联电路，$\\mathrm{R_{3}}$被短路，电流表测量干路电流，电压表测量导线电压，所以电压表示数为零，\n∴[图]$=$[图]+[图]$=$[图]+[图]，\n∴并联电路的总电阻为：R'$=12\\,\\mathrm{\\Omega }$，\n∴I'$=$[图]$=$[图]$=1$ A，故电流表的示数是$1\\,\\mathrm{A}$．\n（3）开关都断开，$\\mathrm{R_{1}}$和 $\\mathrm{R_{3}}$形成串联电路，电路中电流 $I=0.2\\,\\mathrm{A}$，$\\mathrm{R_{1}}$两端的电压为 $U_{1}=IR_{1}$═$0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，\n所以此时$\\mathrm{R_{1}}$上消耗的电功率为：$P_{1}=U_{1}I$═$4\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.8$ W．\n答：（1）开关都断开时，电流表的示数是$0.2\\,\\mathrm{A}$，电压表的示数是$8\\,\\mathrm{V}$；\n（2）开关都闭合时，电流表示数是$1\\,\\mathrm{A}$，电压表的示数是零；\n（3）开关都断开时，电阻$\\mathrm{R_{1}}$上消耗的电功率是$0.8\\,\\mathrm{W}$．\n点评：针对多个过程的电路，首先分析各电阻的连接方法，然后判断电流表和电压表测量的电流和电压，根据欧姆定律和$P=UI$求出相应的未知量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_ST/images0.png",
+      "local": "images/a3/a374793761ce0fa65bf35b32342f69bcb1d97714.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/0.png",
+      "local": "images/77/774a70ed054c67e817ce8cb3729d86cdba07a457.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/1.png",
+      "local": "images/21/212b5bcf534b7170723355b08e7a9ad3d6e22e0e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/2.png",
+      "local": "images/35/355ce65719a87593c7d6ada9f55db0d88ce79387.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/3.png",
+      "local": "images/2f/2f348ec1a803d76fa608241b0f66279df3fba5d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/4.png",
+      "local": "images/26/26fab1c662c03f80af5c38ecbd994b69d7583e8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/5.png",
+      "local": "images/da/dab30dda5cfb82deeba9aff7b63e38521ed67890.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/6.png",
+      "local": "images/b0/b0df78eea48fd000711c5c203fe6a0b82adab96a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/7.png",
+      "local": "images/39/39c0f06c361ac2bf6bcfad78f5a306bbb1ac09ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/8.png",
+      "local": "images/30/3058e721c77fef97cd7798338e5400b5714ba01d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151400580302612/SYS201310241514005803026032_DA/9.png",
+      "local": "images/85/8579426510eb4acb42644d7ef408ac607755f1c2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f74d6e14d2bb96c8d73d1858705b1887",
+  "textHash": "7d2567058714a050b71f",
+  "crawledAt": "2026-12-11T13:51:02.130Z"
+}

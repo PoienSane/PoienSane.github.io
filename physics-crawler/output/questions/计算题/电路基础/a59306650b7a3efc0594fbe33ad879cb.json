@@ -1,0 +1,41 @@
+{
+  "id": "a59306650b7a3efc0594fbe33ad879cb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "安徽省期末题",
+  "year": "",
+  "province": "安徽",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，$R_{1}=10\\,\\mathrm{\\Omega }$，开关S闭合时，电流表示数为$0.3\\,\\mathrm{A}$，电流表示数为$0.5\\,\\mathrm{A}$．求：<br>（1）通过$\\mathrm{R_{2}}$的电流；<br>（2）电源的电压；<br>（3）电阻$\\mathrm{R_{2}}$的阻值．</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120813/201208131645339194117.png\"></p>",
+  "options": [],
+  "answer": "解：<br>（1）∵ $\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，$\\mathrm{A_{1}}$测通过$\\mathrm{R_{1}}$的电流，A测干路电流，<br>∴$I_{2}=I$﹣$I_{1}=0.5\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$；<br>（2）电源的电压：$U=U_{2}=U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；<br>（3）电阻$\\mathrm{R_{2}}$的阻值：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120813/201208131645340491000.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120813/201208131645341871436.png\">$=15\\,\\mathrm{\\Omega }$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，$R_{1}=10\\,\\mathrm{\\Omega }$，开关S闭合时，电流表示数为$0.3\\,\\mathrm{A}$，电流表示数为$0.5\\,\\mathrm{A}$．求：\n（1）通过$\\mathrm{R_{2}}$的电流；\n（2）电源的电压；\n（3）电阻$\\mathrm{R_{2}}$的阻值．\n [图]",
+  "answerText": "解：\n（1）∵ $\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，$\\mathrm{A_{1}}$测通过$\\mathrm{R_{1}}$的电流，A测干路电流，\n∴$I_{2}=I$﹣$I_{1}=0.5\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$；\n（2）电源的电压：$U=U_{2}=U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；\n（3）电阻$\\mathrm{R_{2}}$的阻值：$R_{2}=$[图]$=$[图]$=15\\,\\mathrm{\\Omega }$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120813/201208131645339194117.png",
+      "local": "images/e3/e3289e4cc57377e0245903c4e7f30ccafa86fa9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120813/201208131645340491000.png",
+      "local": "images/1d/1d83646b7441a23e3c57a67ae6897eabd54dbbbc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120813/201208131645341871436.png",
+      "local": "images/7e/7e816e9c0599596fde73c2f6e517cc8779b5c9c7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a59306650b7a3efc0594fbe33ad879cb",
+  "textHash": "3ede5de9f01f61414a2f",
+  "crawledAt": "2026-12-11T13:50:59.767Z"
+}

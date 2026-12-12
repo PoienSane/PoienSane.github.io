@@ -1,0 +1,33 @@
+{
+  "id": "cdfb8511f14a06649d99e8ba7eb7ed51",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年浙江省嘉兴市、舟山市中考物理试卷（解析版）",
+  "year": "2013",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036428170/SYS201310241521460364281009_ST/images0.png\">如图是某同学研究电流与电阻关系的实物图．<br>（1）实验时，将定值电阻R由$2\\,\\mathrm{\\Omega }$换为$4\\,\\mathrm{\\Omega }$，滑动变阻器R′的滑片P应向<u> </u>（选填“左”或“右”）端移动才能达到实验目的．<br>（2）如表是他的实验记录，分析表中数据可知，他在实验时，将电阻R两端的电压控制在<u> </u>伏．<br><table><tbody><tr><td>实验次数</td><td>电阻R/欧</td><td>电流I/安</td></tr><tr><td>1</td><td>2</td><td>1.2</td></tr><tr><td>2</td><td>4</td><td>0.6</td></tr><tr><td>3</td><td>6</td><td>0.4</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用串分压的知识分析，在串联电路中电阻越大，分得的电压越高；",
+  "analysis": "（2）在探究电流与电阻的关系时，应控制电阻两端的电压不变，根据表格中的一组数据代入公式$U=IR$便可求出电压的值．<br><em>解答：</em>解：（1）将定值电阻R由$2\\,\\mathrm{\\Omega }$换为$4\\,\\mathrm{\\Omega }$，电阻两端的电压增大，则应增大滑动变阻器的阻值增大分得的电压，所以滑片应向右移动；<br>（2）由表格中第一组数据知，$U=IR=1.2\\,\\mathrm{A}\\times 2\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$．<br>故答案为：（1）右；（2）2.4．<br><em>点评：</em>此题是研究电流与电阻关系的实验，考查了滑动变阻器的使用及欧姆定律的应用．还涉及到了有关串分压的知识．",
+  "answerIsImage": false,
+  "stemText": "[图]如图是某同学研究电流与电阻关系的实物图．\n（1）实验时，将定值电阻R由$2\\,\\mathrm{\\Omega }$换为$4\\,\\mathrm{\\Omega }$，滑动变阻器R′的滑片P应向 （选填“左”或“右”）端移动才能达到实验目的．\n（2）如表是他的实验记录，分析表中数据可知，他在实验时，将电阻R两端的电压控制在 伏．\n实验次数 | 电阻R/欧 | 电流I/安 | \n1 | 2 | 1.2 | \n2 | 4 | 0.6 | \n3 | 6 | 0.4 |",
+  "answerText": "分析：（1）利用串分压的知识分析，在串联电路中电阻越大，分得的电压越高； （2）在探究电流与电阻的关系时，应控制电阻两端的电压不变，根据表格中的一组数据代入公式$U=IR$便可求出电压的值．\n解答：解：（1）将定值电阻R由$2\\,\\mathrm{\\Omega }$换为$4\\,\\mathrm{\\Omega }$，电阻两端的电压增大，则应增大滑动变阻器的阻值增大分得的电压，所以滑片应向右移动；\n（2）由表格中第一组数据知，$U=IR=1.2\\,\\mathrm{A}\\times 2\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$．\n故答案为：（1）右；（2）2.4．\n点评：此题是研究电流与电阻关系的实验，考查了滑动变阻器的使用及欧姆定律的应用．还涉及到了有关串分压的知识．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036428170/SYS201310241521460364281009_ST/images0.png",
+      "local": "images/33/33dfa53fd15d02d7b709b7c7f7ab37794fd4d782.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cdfb8511f14a06649d99e8ba7eb7ed51",
+  "textHash": "6bc4b9a77c3cdd97ed1a",
+  "crawledAt": "2026-12-11T13:58:09.012Z"
+}

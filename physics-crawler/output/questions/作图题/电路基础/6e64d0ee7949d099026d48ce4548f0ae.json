@@ -1,0 +1,37 @@
+{
+  "id": "6e64d0ee7949d099026d48ce4548f0ae",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "专项题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在一次实验中需要测量小灯泡两端的电压和通过它的电流。聪明而粗心的小刚连接了如图所示的电路。同组的小林发现有错误，主张拆了以后重新连接，可是时间来不及了，小刚眼珠一转，在图示的电路中只增加了一根导线，电路就正常工作了。<br>（1）如果闭合图中所示电路的开关，电压表示数、电流表示数情况如何？小灯泡发光情况怎样？<br>（2）在图中画出小刚连接的那根导线。（用虚线表示）</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120513/2012051311462451740561.png\"></p>",
+  "options": [],
+  "answer": "（1）因为电流表的内电阻很小，所以闭合开关后，电灯泡和定值电阻被电流表短路，只有电压表、电流表和滑动变阻器串连接入电路中，所以小灯泡不发光。又因为电压表的内电阻很大，所以它的示数接近电源电压，而电流表的示数接近于零。<br>（2）<br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120513/2012051311462558236930.png\">",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在一次实验中需要测量小灯泡两端的电压和通过它的电流。聪明而粗心的小刚连接了如图所示的电路。同组的小林发现有错误，主张拆了以后重新连接，可是时间来不及了，小刚眼珠一转，在图示的电路中只增加了一根导线，电路就正常工作了。\n（1）如果闭合图中所示电路的开关，电压表示数、电流表示数情况如何？小灯泡发光情况怎样？\n（2）在图中画出小刚连接的那根导线。（用虚线表示）\n [图]",
+  "answerText": "（1）因为电流表的内电阻很小，所以闭合开关后，电灯泡和定值电阻被电流表短路，只有电压表、电流表和滑动变阻器串连接入电路中，所以小灯泡不发光。又因为电压表的内电阻很大，所以它的示数接近电源电压，而电流表的示数接近于零。\n（2）\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120513/2012051311462451740561.png",
+      "local": "images/fa/fa7e88d99eed49fa67b1176a793b3db681f37190.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120513/2012051311462558236930.png",
+      "local": "images/ca/ca825ef7d5679d7a09cc0a1fb5f6543ff5491bf1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "操作题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6e64d0ee7949d099026d48ce4548f0ae",
+  "textHash": "58574eeae687e4cd3e4f",
+  "crawledAt": "2026-12-11T14:05:59.930Z"
+}

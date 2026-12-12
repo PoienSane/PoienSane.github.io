@@ -1,0 +1,33 @@
+{
+  "id": "4993dd1db75881c7d8a3d5a77a5c527a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201107/7/55ae071a.png\">如图所示，已知$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$两端所加电压为$24\\,\\mathrm{V}$．如果$R_{1}=80\\,\\mathrm{\\Omega }$，开关闭合后，$\\mathrm{R_{2}}$中的电流为$0.2\\,\\mathrm{A}$，则$R_{2}=$<!--BA--><!--EA-->$\\Omega$，干路中电流I=<!--BA--><!--EA-->A．再给$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联一个$200\\,\\mathrm{\\Omega }$的电阻，电路中的总电阻会变<!--BA--><!--EA-->（填“大”或“小”）．",
+  "options": [],
+  "answer": "<em>分析：</em>由欧姆定律的变形式即可求得$\\mathrm{R_{2}}$的阻值；由欧姆定律求得通过$\\mathrm{R_{1}}$的电流，再由并联电路的电流规律可求得总电流；由并联电路的电流规律可求得总电流，则由欧姆定律可得出并联以后的电阻．</p><p><em>解答：</em>解：由欧姆定律I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>得：<br>$\\mathrm{R_{2}}$的阻值 $R_{2}=$<table><tbody><tr><td>U</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$24\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=120\\,\\mathrm{\\Omega }$；<br>通过$\\mathrm{R_{1}}$的电流 $I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$24\\,\\mathrm{V}$</td></tr><tr><td>$80\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$； <br>则干路电流 $I=I_{1}+I_{2}=0.3\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.5\\,\\mathrm{A}$； <br>若并联一个电阻，通过该电阻的电流 $I_{3}=$<table><tbody><tr><td>U</td></tr><tr><td>R3</td></tr></tbody></table>$=$<table><tbody><tr><td>$24\\,\\mathrm{V}$</td></tr><tr><td>$200\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.12\\,\\mathrm{A}$；<br>则总电流 I'$=I+I_{3}=0.5\\,\\mathrm{A}+0.12\\,\\mathrm{A}=0.62\\,\\mathrm{A}$；<br>则总电阻 R'$=$<table><tbody><tr><td>U</td></tr><tr><td>I′</td></tr></tbody></table>$=$<table><tbody><tr><td>$24\\,\\mathrm{V}$</td></tr><tr><td>$0.62\\,\\mathrm{A}$</td></tr></tbody></table>$=38.7\\,\\mathrm{\\Omega }$； <br>故说明总电阻会变小．<br>故答案为：120；0.5；小．</p><p><em>点评：</em>本题考查并联电路的特点及总电阻的求法，也可直接根据并联电路的电阻规律直接求解；并联电路的总电阻少于任一电阻，并且并的电阻越多，总阻值越小．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，已知$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$两端所加电压为$24\\,\\mathrm{V}$．如果$R_{1}=80\\,\\mathrm{\\Omega }$，开关闭合后，$\\mathrm{R_{2}}$中的电流为$0.2\\,\\mathrm{A}$，则$R_{2}=$$\\Omega$，干路中电流I=A．再给$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联一个$200\\,\\mathrm{\\Omega }$的电阻，电路中的总电阻会变（填“大”或“小”）．",
+  "answerText": "分析：由欧姆定律的变形式即可求得$\\mathrm{R_{2}}$的阻值；由欧姆定律求得通过$\\mathrm{R_{1}}$的电流，再由并联电路的电流规律可求得总电流；由并联电路的电流规律可求得总电流，则由欧姆定律可得出并联以后的电阻．\n解答：解：由欧姆定律I=U | \nR | \n得：\n$\\mathrm{R_{2}}$的阻值 $R_{2}=$U | \nI2 | \n$=$$24\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=120\\,\\mathrm{\\Omega }$；\n通过$\\mathrm{R_{1}}$的电流 $I_{1}=$U | \nR1 | \n$=$$24\\,\\mathrm{V}$ | \n$80\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$； \n则干路电流 $I=I_{1}+I_{2}=0.3\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.5\\,\\mathrm{A}$； \n若并联一个电阻，通过该电阻的电流 $I_{3}=$U | \nR3 | \n$=$$24\\,\\mathrm{V}$ | \n$200\\,\\mathrm{\\Omega }$ | \n$=0.12\\,\\mathrm{A}$；\n则总电流 I'$=I+I_{3}=0.5\\,\\mathrm{A}+0.12\\,\\mathrm{A}=0.62\\,\\mathrm{A}$；\n则总电阻 R'$=$U | \nI′ | \n$=$$24\\,\\mathrm{V}$ | \n$0.62\\,\\mathrm{A}$ | \n$=38.7\\,\\mathrm{\\Omega }$； \n故说明总电阻会变小．\n故答案为：120；0.5；小．\n点评：本题考查并联电路的特点及总电阻的求法，也可直接根据并联电路的电阻规律直接求解；并联电路的总电阻少于任一电阻，并且并的电阻越多，总阻值越小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201107/7/55ae071a.png",
+      "local": "images/e1/e1b22b06844b29c688dc71492249b21433926040.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4993dd1db75881c7d8a3d5a77a5c527a",
+  "textHash": "d545814797dcbf32659c",
+  "crawledAt": "2026-12-11T14:05:43.057Z"
+}

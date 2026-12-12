@@ -1,0 +1,49 @@
+{
+  "id": "6acf45a1945bdef7fc61d8b498c5094e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年北京市平谷区八年级（上）期末物理试卷（解析版）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "将体积为$400\\,\\mathrm{cm^{3}}$重$8\\,\\mathrm{N}$的合金球挂在弹簧测力计的挂钩上，手提弹簧测力计使合金球没入柱形玻璃杯的水中，此时水深$20\\,\\mathrm{cm}$如图所示．已知柱形玻璃杯的内底面积为$100\\,\\mathrm{cm^{2}}$，弹簧测力计量程范围$0-5\\,\\mathrm{N}$ （g取$10\\,\\mathrm{N/kg}$）．求：（1）金属球浸没在水中时受到的浮力是多大？<br>（2）竖直向上拉动弹簧测力计时，水对玻璃杯底的最小的压强是多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知合金球浸没在水中，排开水的体积等于其体积；已知合金球排开水的体积和水的密度，利用公式$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得到浮力；<br>（2）竖直向上拉动弹簧测力计过程中，合金球受到三个力的作用：重力、浮力和拉力，由弹簧测力计的最大示数可以得到施加的最大拉力；由重力和最大拉力可以得到此时合金球受到的浮力；已知水的密度和合金球受到的浮力，可以得到合金球排开水的体积；已知合金球的体积和排开水的体积，可以得到合金球露出水面的体积；已知合金球露出水面的体积和容器的底面积，可以得到减小的水的深度；已知原来水的深度和减小的深度，可以得到水的最小深度；已知水的密度和深度，利用公式$p=\\rho gh$得到水对容器底的最小压强．<br><em>解答：</em>已知：$V=400\\,\\mathrm{cm^{3}}=4\\times 10^{-4\\,\\mathrm{m}3}$ $G=8\\,\\mathrm{N}$ $\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ $g=10\\,\\mathrm{N/kg}$ $h=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$ $S=100\\,\\mathrm{cm^{2}}=0.01\\,\\mathrm{m^{2}}$ $F_{\\text{最大}}=5\\,\\mathrm{N}$<br>求：（1）$F_{\\text{浮}}=$？（2）$p_{\\text{最小}}=$？<br>解：<br>（1）金属球浸没在水中时受到的浮力为$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$；<br>（2）当弹簧测力计拉力达到$F_{\\text{最大}}=5\\,\\mathrm{N}$时，合金球受到的浮力为F′$_{\\text{浮}}=G-F_{\\text{最大}}=8\\,\\mathrm{N}-5\\,\\mathrm{N}=3\\,\\mathrm{N}$<br>合金球排开水的体积为$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/1.png\">$=3\\times 10^{-4}\\,\\mathrm{m^{3}}$<br>合金球露出水面的体积为$V_{\\text{露}}=V-V_{\\text{排}}=4\\times 10^{-4\\,\\mathrm{m}3}-3\\times 10^{-4\\,\\mathrm{m}3}=1\\times 10^{-4}\\,\\mathrm{m^{3}}$<br>水面下降的高度为$\\Delta h=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/3.png\">$=0.01\\,\\mathrm{m}$<br>水对玻璃杯底的最小的压强是$p_{\\text{最小}}=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$（$0.2\\,\\mathrm{m}-0.01\\,\\mathrm{m}$）$=1900\\,\\mathrm{Pa}$．<br>答：<br>（1）金属球浸没在水中时受到的浮力为$4\\,\\mathrm{N}$；<br>（2）水对玻璃杯底的最小的压强为$1900\\,\\mathrm{Pa}$．<br><em>点评：</em>此题考查的是阿基米德原理的应用和液体压强的计算，其中第二小题难度较大，涉及到视重法、阿基米德原理、液体压强计算和体积深度的关系，综合性较强，需要熟练掌握基本公式，能够根据需要灵活变形．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将体积为$400\\,\\mathrm{cm^{3}}$重$8\\,\\mathrm{N}$的合金球挂在弹簧测力计的挂钩上，手提弹簧测力计使合金球没入柱形玻璃杯的水中，此时水深$20\\,\\mathrm{cm}$如图所示．已知柱形玻璃杯的内底面积为$100\\,\\mathrm{cm^{2}}$，弹簧测力计量程范围$0-5\\,\\mathrm{N}$ （g取$10\\,\\mathrm{N/kg}$）．求：（1）金属球浸没在水中时受到的浮力是多大？\n（2）竖直向上拉动弹簧测力计时，水对玻璃杯底的最小的压强是多大？\n[图]",
+  "answerText": "分析：（1）已知合金球浸没在水中，排开水的体积等于其体积；已知合金球排开水的体积和水的密度，利用公式$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得到浮力；\n（2）竖直向上拉动弹簧测力计过程中，合金球受到三个力的作用：重力、浮力和拉力，由弹簧测力计的最大示数可以得到施加的最大拉力；由重力和最大拉力可以得到此时合金球受到的浮力；已知水的密度和合金球受到的浮力，可以得到合金球排开水的体积；已知合金球的体积和排开水的体积，可以得到合金球露出水面的体积；已知合金球露出水面的体积和容器的底面积，可以得到减小的水的深度；已知原来水的深度和减小的深度，可以得到水的最小深度；已知水的密度和深度，利用公式$p=\\rho gh$得到水对容器底的最小压强．\n解答：已知：$V=400\\,\\mathrm{cm^{3}}=4\\times 10^{-4\\,\\mathrm{m}3}$ $G=8\\,\\mathrm{N}$ $\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ $g=10\\,\\mathrm{N/kg}$ $h=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$ $S=100\\,\\mathrm{cm^{2}}=0.01\\,\\mathrm{m^{2}}$ $F_{\\text{最大}}=5\\,\\mathrm{N}$\n求：（1）$F_{\\text{浮}}=$？（2）$p_{\\text{最小}}=$？\n解：\n（1）金属球浸没在水中时受到的浮力为$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\,\\mathrm{N}$；\n（2）当弹簧测力计拉力达到$F_{\\text{最大}}=5\\,\\mathrm{N}$时，合金球受到的浮力为F′$_{\\text{浮}}=G-F_{\\text{最大}}=8\\,\\mathrm{N}-5\\,\\mathrm{N}=3\\,\\mathrm{N}$\n合金球排开水的体积为$V_{\\text{排}}=$[图]$=$[图]$=3\\times 10^{-4}\\,\\mathrm{m^{3}}$\n合金球露出水面的体积为$V_{\\text{露}}=V-V_{\\text{排}}=4\\times 10^{-4\\,\\mathrm{m}3}-3\\times 10^{-4\\,\\mathrm{m}3}=1\\times 10^{-4}\\,\\mathrm{m^{3}}$\n水面下降的高度为$\\Delta h=$[图]$=$[图]$=0.01\\,\\mathrm{m}$\n水对玻璃杯底的最小的压强是$p_{\\text{最小}}=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times$（$0.2\\,\\mathrm{m}-0.01\\,\\mathrm{m}$）$=1900\\,\\mathrm{Pa}$．\n答：\n（1）金属球浸没在水中时受到的浮力为$4\\,\\mathrm{N}$；\n（2）水对玻璃杯底的最小的压强为$1900\\,\\mathrm{Pa}$．\n点评：此题考查的是阿基米德原理的应用和液体压强的计算，其中第二小题难度较大，涉及到视重法、阿基米德原理、液体压强计算和体积深度的关系，综合性较强，需要熟练掌握基本公式，能够根据需要灵活变形．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_ST/images0.png",
+      "local": "images/44/444efb5e04dea72adb1c4cc87dac5befde770606.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/0.png",
+      "local": "images/da/daefa487afd0e37d91f30a7c217863d61a2e0e54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/1.png",
+      "local": "images/0b/0b1ab86fc51dab724beba0ccecca79b8ef7e5627.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/2.png",
+      "local": "images/e0/e023fd89f36d5bcff6ed12d2bff7d10bfdfc2208.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431037_DA/3.png",
+      "local": "images/eb/eb1d04786341ad9d3b6d6571c755b92f8f28cc1a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6acf45a1945bdef7fc61d8b498c5094e",
+  "textHash": "19e382171a11306fca75",
+  "crawledAt": "2026-12-11T13:57:38.559Z"
+}

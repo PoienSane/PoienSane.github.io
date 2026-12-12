@@ -1,0 +1,37 @@
+{
+  "id": "7b19410d0c396b97c353832e69e5befb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示是某具有保温功能的电热水壶电路原理图，额定电压为$220\\,\\mathrm{V}$，当S1和S2同时闭合时，电热水壶处于加热状态；当S1闭合，S2断开时，R1，R2 同时工作，电热水壶处于保温状态；电热丝$R1=40\\,\\mathrm{\\Omega }$，$R2=1170\\,\\mathrm{\\Omega }$，工作过程中不计温度对电热丝电阻的影响，电热水壶加热效率为80%．若某次该电热水壶将$0.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热至沸腾所用时间为$210\\,\\mathrm{s}$，求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/3b63aef8/SYS201904171026496916428815_ST/SYS201904171026496916428815_ST.001.png\" width=\"171\" height=\"95\"></p><p>（1）S2断开时，该电热水壶的额定保温功率是多少？ </p><p>（2）若在将$0.5\\,\\mathrm{kg}$的水加热至沸腾过程中，水吸收了多少热量？[水的比热容$c=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]</p><p>（3）这过程中电热水壶消耗的电能是多少？实际工作电压是多少？</p>",
+  "options": [],
+  "answer": "（1）$40\\,\\mathrm{W}$；（2）$1.68\\times 105\\,\\mathrm{J}$；（3）$2.1\\times 105$ J；$200\\,\\mathrm{V}$",
+  "analysis": "【解析】（1）由图电路知道，当S2 断开、S1 闭合时，电阻R1 与R2 串联，电热水壶处于保温状态，此时电路的总电阻是：$R=R1$ +R2 $=40\\,\\mathrm{\\Omega }+1170\\,\\mathrm{\\Omega }=1210\\,\\mathrm{\\Omega }$，</p><p>则电热水壶的额定保温功率：P保 $=U2/R=(220\\,\\mathrm{V})2/1210\\,\\mathrm{\\Omega }=40\\,\\mathrm{W}$；</p><p>（2）在一标准大气压下水沸腾的温度是$100^\\circ\\mathrm{C}$，$0.5\\,\\mathrm{kg}$的水吸收的热量是：</p><p>$Q_{\\text{吸}}=cm$（t-t0）$=4.2\\times 103$ J/（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=1.68\\times 105$ J；</p><p>（3）由$\\eta =Q_{\\text{吸}}/W$知道，电水壶消耗的电能是：$W=Q_{\\text{吸}}/\\eta =1.68\\times 105\\,\\mathrm{J}/80\\%=2.1\\times 105\\,\\mathrm{J}$，</p><p>电热水壶的实际加热功率是：$P_{\\text{实}}=W/t=2.1\\times 105\\,\\mathrm{J}/210\\,\\mathrm{s}=1000\\,\\mathrm{W}$，</p><p>当电热水壶处于加热状态时，只有R1 连入电路中，</p><p>由$P=U2/R$知道，此时的实际电压：$U_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/3b63aef8/SYS201904171026496916428815_DA/SYS201904171026496916428815_DA.001.png\" width=\"245\" height=\"25\">。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示是某具有保温功能的电热水壶电路原理图，额定电压为$220\\,\\mathrm{V}$，当S1和S2同时闭合时，电热水壶处于加热状态；当S1闭合，S2断开时，R1，R2 同时工作，电热水壶处于保温状态；电热丝$R1=40\\,\\mathrm{\\Omega }$，$R2=1170\\,\\mathrm{\\Omega }$，工作过程中不计温度对电热丝电阻的影响，电热水壶加热效率为80%．若某次该电热水壶将$0.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热至沸腾所用时间为$210\\,\\mathrm{s}$，求：\n[图]\n（1）S2断开时，该电热水壶的额定保温功率是多少？ \n（2）若在将$0.5\\,\\mathrm{kg}$的水加热至沸腾过程中，水吸收了多少热量？[水的比热容$c=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）]\n（3）这过程中电热水壶消耗的电能是多少？实际工作电压是多少？",
+  "answerText": "（1）$40\\,\\mathrm{W}$；（2）$1.68\\times 105\\,\\mathrm{J}$；（3）$2.1\\times 105$ J；$200\\,\\mathrm{V}$ 【解析】（1）由图电路知道，当S2 断开、S1 闭合时，电阻R1 与R2 串联，电热水壶处于保温状态，此时电路的总电阻是：$R=R1$ +R2 $=40\\,\\mathrm{\\Omega }+1170\\,\\mathrm{\\Omega }=1210\\,\\mathrm{\\Omega }$，\n则电热水壶的额定保温功率：P保 $=U2/R=(220\\,\\mathrm{V})2/1210\\,\\mathrm{\\Omega }=40\\,\\mathrm{W}$；\n（2）在一标准大气压下水沸腾的温度是$100^\\circ\\mathrm{C}$，$0.5\\,\\mathrm{kg}$的水吸收的热量是：\n$Q_{\\text{吸}}=cm$（t-t0）$=4.2\\times 103$ J/（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=1.68\\times 105$ J；\n（3）由$\\eta =Q_{\\text{吸}}/W$知道，电水壶消耗的电能是：$W=Q_{\\text{吸}}/\\eta =1.68\\times 105\\,\\mathrm{J}/80\\%=2.1\\times 105\\,\\mathrm{J}$，\n电热水壶的实际加热功率是：$P_{\\text{实}}=W/t=2.1\\times 105\\,\\mathrm{J}/210\\,\\mathrm{s}=1000\\,\\mathrm{W}$，\n当电热水壶处于加热状态时，只有R1 连入电路中，\n由$P=U2/R$知道，此时的实际电压：$U_{\\text{实}}=$[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/3b63aef8/SYS201904171026496916428815_ST/SYS201904171026496916428815_ST.001.png",
+      "local": "images/dd/dd399c409b5c54188ab8a16e333922a5635e1a6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/3b63aef8/SYS201904171026496916428815_DA/SYS201904171026496916428815_DA.001.png",
+      "local": "images/43/43b270bb166d2b737656f30232b088cb3b8aebfe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7b19410d0c396b97c353832e69e5befb",
+  "textHash": "6fa8ae88d108dfcbabb1",
+  "crawledAt": "2026-12-11T14:09:49.236Z"
+}

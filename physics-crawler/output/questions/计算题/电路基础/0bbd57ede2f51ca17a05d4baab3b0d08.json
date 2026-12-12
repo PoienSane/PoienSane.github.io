@@ -1,0 +1,41 @@
+{
+  "id": "0bbd57ede2f51ca17a05d4baab3b0d08",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路中，电源电压保持不变，电阻R1的阻值为$20\\,\\mathrm{\\Omega }$．当断开开关S2，闭合开关S1时，电流表的示数为$0.5\\,\\mathrm{A}$；当开关S1、S2都闭合时，电流表的示数为$0.9\\,\\mathrm{A}$．</p></strong><p>请你计算：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256140630886857_ST/SYS201712301256140630886857_ST.001.png\" width=\"121\" height=\"90\"></p><p>（1）电源电压；</p><p>（2）R2的阻值．</p><p>（3）开关S1、S2都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功．</p>",
+  "options": [],
+  "answer": "（1）电源电压为$10\\,\\mathrm{V}$；</p><p>（2）R2的阻值是$25\\,\\mathrm{\\Omega }$；</p><p>（3）开关S1、S2都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功为$1200\\,\\mathrm{J}$",
+  "analysis": "【解析】</p><p>试题分析：（1）当S1闭合、S2断开时，电路中只有R1，利用欧姆定律求电源电压；</p><p>（2）当两开关都闭合时，R1和R2并联，知道干路电流，根据并联电路特点和欧姆定律求R2的大小；</p><p>（3）由$W=UIt$计算$5\\,\\mathrm{min}$内电流通过R2所做的功．</p><p>解：</p><p>（1）当S1闭合、S2断开时，电路中只有R1，电流表示数$I=I1=0.5\\,\\mathrm{A}$，</p><p>由欧姆定律得电源电压：</p><p>$U=I1R1=0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$；</p><p>（2）当两开关都闭合时，R1和R2并联，电流表测干路电流，</p><p>并联电路各支路间互不影响，所以R1电流不变，根据并联电路的电流特点可知：</p><p>$I2=I$′﹣$I1=0.9\\,\\mathrm{A}$﹣$0.5\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，</p><p>由欧姆定律可得R2的阻值：</p><p>$R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256140630886857_DA/SYS201712301256140630886857_DA.001.png\" width=\"22\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256140630886857_DA/SYS201712301256140630886857_DA.002.png\" width=\"37\" height=\"35\" class=\"math-img\">$=25\\,\\mathrm{\\Omega }$；</p><p>（3）两开关都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功：</p><p>$W2=UI2\\,\\mathrm{t}=10\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 300\\,\\mathrm{s}=1200\\,\\mathrm{J}$．</p><p>答：（1）电源电压为$10\\,\\mathrm{V}$；</p><p>（2）R2的阻值是$25\\,\\mathrm{\\Omega }$；</p><p>（3）开关S1、S2都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功为$1200\\,\\mathrm{J}$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压保持不变，电阻R1的阻值为$20\\,\\mathrm{\\Omega }$．当断开开关S2，闭合开关S1时，电流表的示数为$0.5\\,\\mathrm{A}$；当开关S1、S2都闭合时，电流表的示数为$0.9\\,\\mathrm{A}$．\n请你计算：\n[图]\n（1）电源电压；\n（2）R2的阻值．\n（3）开关S1、S2都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功．",
+  "answerText": "（1）电源电压为$10\\,\\mathrm{V}$；\n（2）R2的阻值是$25\\,\\mathrm{\\Omega }$；\n（3）开关S1、S2都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功为$1200\\,\\mathrm{J}$ 【解析】\n试题分析：（1）当S1闭合、S2断开时，电路中只有R1，利用欧姆定律求电源电压；\n（2）当两开关都闭合时，R1和R2并联，知道干路电流，根据并联电路特点和欧姆定律求R2的大小；\n（3）由$W=UIt$计算$5\\,\\mathrm{min}$内电流通过R2所做的功．\n解：\n（1）当S1闭合、S2断开时，电路中只有R1，电流表示数$I=I1=0.5\\,\\mathrm{A}$，\n由欧姆定律得电源电压：\n$U=I1R1=0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$；\n（2）当两开关都闭合时，R1和R2并联，电流表测干路电流，\n并联电路各支路间互不影响，所以R1电流不变，根据并联电路的电流特点可知：\n$I2=I$′﹣$I1=0.9\\,\\mathrm{A}$﹣$0.5\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n由欧姆定律可得R2的阻值：\n$R2=$[图]$=$[图]$=25\\,\\mathrm{\\Omega }$；\n（3）两开关都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功：\n$W2=UI2\\,\\mathrm{t}=10\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 300\\,\\mathrm{s}=1200\\,\\mathrm{J}$．\n答：（1）电源电压为$10\\,\\mathrm{V}$；\n（2）R2的阻值是$25\\,\\mathrm{\\Omega }$；\n（3）开关S1、S2都闭合时，$5\\,\\mathrm{min}$内电流通过R2所做的功为$1200\\,\\mathrm{J}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256140630886857_ST/SYS201712301256140630886857_ST.001.png",
+      "local": "images/11/11813b6650cc170351aa893349f9ce20b2296cda.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256140630886857_DA/SYS201712301256140630886857_DA.001.png",
+      "local": "images/b2/b2371ca8dd1582d4b92c7cee45b5bec0056744e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256140630886857_DA/SYS201712301256140630886857_DA.002.png",
+      "local": "images/e4/e428929aa2088b9a28275979cc9f1037c960041a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0bbd57ede2f51ca17a05d4baab3b0d08",
+  "textHash": "47e376a67892b57e8e16",
+  "crawledAt": "2026-12-11T14:06:40.956Z"
+}

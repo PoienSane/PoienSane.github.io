@@ -1,0 +1,53 @@
+{
+  "id": "2ff5ea50e47b6fdc6e4c4dcd77a60ab5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省南京市白下区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "用如图所示的滑轮组在$20\\,\\mathrm{s}$内将重$600\\,\\mathrm{N}$的物体从地面竖直提高$4\\,\\mathrm{m}$，所用拉力是$250\\,\\mathrm{N}$．在这个过程中，不计绳重和摩擦，求：<br>（1）有用功是多少？<br>（2）拉力的功率是多少？<br>（3）滑轮组机械效率是多少？<br>（4）若提升物重减少$100\\,\\mathrm{N}$，则滑轮组机械效率如何变化？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道物重G和提升的高度，利用$W=Gh$求有用功；",
+  "analysis": "（2）知道拉力大小，由滑轮组结构得出承担物重的绳子股数$n=4$，则$s=4\\,\\mathrm{h}$，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力做功功率；<br>（3）利用效率公式求滑轮组的机械效率；<br>（4）额外功不变，改变的是有用功，利用机械效率公式分析即可知改变了有用功在总功中的比例．<br><em>解答：</em>解：<br>（1）$W_{\\text{有用}}=Gh=600\\,\\mathrm{N}\\times 4\\,\\mathrm{m}=2400\\,\\mathrm{J}$；<br>（2）由图知$n=4$，$s=4\\,\\mathrm{h}=4\\times 4\\,\\mathrm{m}=16\\,\\mathrm{m}$，<br>$W_{\\text{总}}=Fs=250\\,\\mathrm{N}\\times 16\\,\\mathrm{m}=4000\\,\\mathrm{J}$；<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/1.png\">$=200\\,\\mathrm{W}$；<br>（3）$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/3.png\">$=60\\%$；<br>（4）由机械效率公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/4.png\">可知，减少物体重，减少了有用功，而额外功不变，所以机械效率减小．<br>答：（1）有用功是$2400\\,\\mathrm{J}$；<br>（2）拉力的功率是$200\\,\\mathrm{W}$；<br>（3）滑轮组机械效率是60%；<br>（4）若提升物重减少$100\\,\\mathrm{N}$，则滑轮组机械效率将变小．<br><em>点评：</em>本题考查了有用功、总功、功率、机械效率的计算，在初中了解影响滑轮组机械效率因素有提升物体的重和动滑轮的重即可．",
+  "answerIsImage": false,
+  "stemText": "用如图所示的滑轮组在$20\\,\\mathrm{s}$内将重$600\\,\\mathrm{N}$的物体从地面竖直提高$4\\,\\mathrm{m}$，所用拉力是$250\\,\\mathrm{N}$．在这个过程中，不计绳重和摩擦，求：\n（1）有用功是多少？\n（2）拉力的功率是多少？\n（3）滑轮组机械效率是多少？\n（4）若提升物重减少$100\\,\\mathrm{N}$，则滑轮组机械效率如何变化？\n[图]",
+  "answerText": "分析：（1）知道物重G和提升的高度，利用$W=Gh$求有用功； （2）知道拉力大小，由滑轮组结构得出承担物重的绳子股数$n=4$，则$s=4\\,\\mathrm{h}$，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力做功功率；\n（3）利用效率公式求滑轮组的机械效率；\n（4）额外功不变，改变的是有用功，利用机械效率公式分析即可知改变了有用功在总功中的比例．\n解答：解：\n（1）$W_{\\text{有用}}=Gh=600\\,\\mathrm{N}\\times 4\\,\\mathrm{m}=2400\\,\\mathrm{J}$；\n（2）由图知$n=4$，$s=4\\,\\mathrm{h}=4\\times 4\\,\\mathrm{m}=16\\,\\mathrm{m}$，\n$W_{\\text{总}}=Fs=250\\,\\mathrm{N}\\times 16\\,\\mathrm{m}=4000\\,\\mathrm{J}$；\nP=[图]$=$[图]$=200\\,\\mathrm{W}$；\n（3）$\\eta =$[图]$=$[图]$=60\\%$；\n（4）由机械效率公式$\\eta =$[图]可知，减少物体重，减少了有用功，而额外功不变，所以机械效率减小．\n答：（1）有用功是$2400\\,\\mathrm{J}$；\n（2）拉力的功率是$200\\,\\mathrm{W}$；\n（3）滑轮组机械效率是60%；\n（4）若提升物重减少$100\\,\\mathrm{N}$，则滑轮组机械效率将变小．\n点评：本题考查了有用功、总功、功率、机械效率的计算，在初中了解影响滑轮组机械效率因素有提升物体的重和动滑轮的重即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_ST/images0.png",
+      "local": "images/71/71ff39f5ebf6f4673674dfa1bcbdc84bd7830691.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/0.png",
+      "local": "images/65/65d6152e5eb91388e5554f769b34204476c6889c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/1.png",
+      "local": "images/a2/a2f93a3bfb3eb2b4c8d5a2e4dc355bf515571470.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/2.png",
+      "local": "images/51/511249aa252bdd896acc548190fff63c978bb1eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/3.png",
+      "local": "images/5f/5f5e014b87bf9f08169b26cf565770ceee8b2870.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409290164525145/SYS201310240929016452514029_DA/4.png",
+      "local": "images/75/75b3667bc4f06854ff28810b9ee7ee53c7d47195.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2ff5ea50e47b6fdc6e4c4dcd77a60ab5",
+  "textHash": "320eef8ae126fa605be9",
+  "crawledAt": "2026-12-11T13:52:02.281Z"
+}

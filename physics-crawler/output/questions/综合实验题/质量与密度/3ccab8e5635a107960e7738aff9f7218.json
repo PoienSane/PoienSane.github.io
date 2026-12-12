@@ -1,0 +1,49 @@
+{
+  "id": "3ccab8e5635a107960e7738aff9f7218",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "质量与密度",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年江苏省泰州市兴化市板桥中学八年级（下）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "上周学校购买了一批水龙头，据商家说其材料铜质的，实验室的老师组织九年级的一些同学通过实验来验证商家的说法．他们把一个水龙头用轻质细线捆好后挂在弹簧测力计上，在空气中测得它的重力为$1.6\\,\\mathrm{N}$，再把这个水龙头浸没在水中，如图所示，这时弹簧测力计的读数为$1.4\\,\\mathrm{N}$（$\\rho _{\\text{铜}}=8.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$g=10\\,\\mathrm{N/kg}$）．<br>求：（1）每个水龙头的质量是多少？<br>（2）这个水龙头浸没在水中时所受到的浮力有多大？<br>（3）这批水龙头的密度是多少？商家的说法是否正确？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据公式$G=mg$可计算出水龙头的质量；",
+  "analysis": "（2）浮力等于水龙头的重力减去弹簧测力计的示数；<br>（3）先根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$算出水龙头排开水的体积，由于水龙头浸没，所以可知水龙头的体积等于它排开水的体积，然后用密度公式$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/0.png\">计算出水龙头的密度，最后和铜的密度进行比较，即可知道它是不是纯铜的．<br><em>解答：</em>解：（1）水龙头的质量：m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/1.png\">$=0.16\\,\\mathrm{kg}$；<br>（2）$F_{\\text{浮}}=G-F=1.6\\,\\mathrm{N}-1.4\\,\\mathrm{N}=0.2\\,\\mathrm{N}$；<br>（3）根据$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$得：$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/2.png\">$=2\\times 10^{-5}\\,\\mathrm{m^{3}}$；<br>因为浸没，所以$V=V_{\\text{排}}=2\\times 10^{-5}\\,\\mathrm{m^{3}}$；<br>则水龙头的密度：$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/3.png\">$=8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>因为$8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$＜$8.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$<br>所以这批水龙头不是纯铜的．<br>答：（1）每个水龙头的质量是$0.16\\,\\mathrm{kg}$．<br>（2）这个水龙头浸没在水中时所受到的浮力是$0.2\\,\\mathrm{N}$．<br>（3）这批水龙头的密度是$8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．商家的说法是错误的．<br><em>点评：</em>解答本题共用了三个公式：重力计算公式、浮力计算公式和密度计算公式，这三个公式往往会在一道计算题中出现，要掌握这三个公式中各物理量之间的关系，有时我们在计算时还需要将两个公式综合起来进行计算．",
+  "answerIsImage": false,
+  "stemText": "上周学校购买了一批水龙头，据商家说其材料铜质的，实验室的老师组织九年级的一些同学通过实验来验证商家的说法．他们把一个水龙头用轻质细线捆好后挂在弹簧测力计上，在空气中测得它的重力为$1.6\\,\\mathrm{N}$，再把这个水龙头浸没在水中，如图所示，这时弹簧测力计的读数为$1.4\\,\\mathrm{N}$（$\\rho _{\\text{铜}}=8.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$g=10\\,\\mathrm{N/kg}$）．\n求：（1）每个水龙头的质量是多少？\n（2）这个水龙头浸没在水中时所受到的浮力有多大？\n（3）这批水龙头的密度是多少？商家的说法是否正确？\n[图]",
+  "answerText": "分析：（1）根据公式$G=mg$可计算出水龙头的质量； （2）浮力等于水龙头的重力减去弹簧测力计的示数；\n（3）先根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$算出水龙头排开水的体积，由于水龙头浸没，所以可知水龙头的体积等于它排开水的体积，然后用密度公式$\\rho =$[图]计算出水龙头的密度，最后和铜的密度进行比较，即可知道它是不是纯铜的．\n解答：解：（1）水龙头的质量：m=[图]$=0.16\\,\\mathrm{kg}$；\n（2）$F_{\\text{浮}}=G-F=1.6\\,\\mathrm{N}-1.4\\,\\mathrm{N}=0.2\\,\\mathrm{N}$；\n（3）根据$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$得：$V_{\\text{排}}=$[图]$=2\\times 10^{-5}\\,\\mathrm{m^{3}}$；\n因为浸没，所以$V=V_{\\text{排}}=2\\times 10^{-5}\\,\\mathrm{m^{3}}$；\n则水龙头的密度：$\\rho =$[图]$=8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n因为$8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$＜$8.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$\n所以这批水龙头不是纯铜的．\n答：（1）每个水龙头的质量是$0.16\\,\\mathrm{kg}$．\n（2）这个水龙头浸没在水中时所受到的浮力是$0.2\\,\\mathrm{N}$．\n（3）这批水龙头的密度是$8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．商家的说法是错误的．\n点评：解答本题共用了三个公式：重力计算公式、浮力计算公式和密度计算公式，这三个公式往往会在一道计算题中出现，要掌握这三个公式中各物理量之间的关系，有时我们在计算时还需要将两个公式综合起来进行计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_ST/images0.png",
+      "local": "images/0f/0f571121e83a080b7e26f99c1cd44d69a72bde8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/0.png",
+      "local": "images/d8/d87657f337bc906107417ccc8c09ab1c946e0442.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/1.png",
+      "local": "images/b5/b55d88a58c6d1db58052e00adc273af32109c351.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/2.png",
+      "local": "images/6a/6a35cc0929080226b604b6f4941a2cb47e44afd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160604593785830/SYS201310281606045937858022_DA/3.png",
+      "local": "images/69/69c2c28dccdbbe9af78287f344a7cbb957aace83.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ccab8e5635a107960e7738aff9f7218",
+  "textHash": "30baffa2fffe43a52866",
+  "crawledAt": "2026-12-11T14:10:06.287Z"
+}

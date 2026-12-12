@@ -1,0 +1,37 @@
+{
+  "id": "c96eca48da32f82e805f6a8cda69cd8d",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年天津市河东区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "若用额定电压为$220\\,\\mathrm{V}$，额定电功率为$2\\,\\mathrm{kW}$的电热器给质量为$50\\,\\mathrm{kg}$的水加热，使水温从$25^\\circ\\mathrm{C}$升高到$45^\\circ\\mathrm{C}$，需要多长时间？[加热过程中不计热量损失，水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$]．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道水的水的质量和比热容以及温度的变化，根据$Q_{\\text{吸}}=cm$（$t-t_{}$）求出水吸收的热量；<br>（2）加热过程中不计热量损失，则根据$W=Q_{\\text{吸}}=Wt$求出加热时间．<br><em>解答：</em>解：（1）水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times$（$45^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）<br>$=4.2\\times 10^{6}\\,\\mathrm{J}$；<br>（3）∵加热过程中不计热量损失，<br>∴$W=Q_{\\text{吸}}=4.2\\times 10^{6}\\,\\mathrm{J}$，<br>由$W=Pt$可得，加热时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912021_DA/1.png\">$=2100\\,\\mathrm{s}$．<br>答：加热需要$2100\\,\\mathrm{s}$．<br><em>点评：</em>本题考查了电功与热量的综合计算，是一道较为简单的计算题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "若用额定电压为$220\\,\\mathrm{V}$，额定电功率为$2\\,\\mathrm{kW}$的电热器给质量为$50\\,\\mathrm{kg}$的水加热，使水温从$25^\\circ\\mathrm{C}$升高到$45^\\circ\\mathrm{C}$，需要多长时间？[加热过程中不计热量损失，水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$]．",
+  "answerText": "分析：（1）知道水的水的质量和比热容以及温度的变化，根据$Q_{\\text{吸}}=cm$（$t-t_{}$）求出水吸收的热量；\n（2）加热过程中不计热量损失，则根据$W=Q_{\\text{吸}}=Wt$求出加热时间．\n解答：解：（1）水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times$（$45^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）\n$=4.2\\times 10^{6}\\,\\mathrm{J}$；\n（3）∵加热过程中不计热量损失，\n∴$W=Q_{\\text{吸}}=4.2\\times 10^{6}\\,\\mathrm{J}$，\n由$W=Pt$可得，加热时间：\nt=[图]$=$[图]$=2100\\,\\mathrm{s}$．\n答：加热需要$2100\\,\\mathrm{s}$．\n点评：本题考查了电功与热量的综合计算，是一道较为简单的计算题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912021_DA/0.png",
+      "local": "images/8d/8d1a500223bd1bbe8724736c55040b7e891074e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912021_DA/1.png",
+      "local": "images/7e/7e1f6ea70bf55847d85f0eb40818bb7e4e93ca85.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c96eca48da32f82e805f6a8cda69cd8d",
+  "textHash": "54a572e26ae44aef362c",
+  "crawledAt": "2026-12-11T13:49:20.290Z"
+}

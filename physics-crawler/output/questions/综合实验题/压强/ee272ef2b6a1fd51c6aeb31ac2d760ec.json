@@ -1,0 +1,49 @@
+{
+  "id": "ee272ef2b6a1fd51c6aeb31ac2d760ec",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年山东省日照市中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示是某校实验小组设计的电子秤原理图，主要部件有压敏元件R和电流表以及水平放置的托盘．使用的电源电压为$6\\,\\mathrm{V}$，定值电阻$R_{}$的阻值为$10\\,\\mathrm{\\Omega }$．（g取$10\\,\\mathrm{N/kg}$）<br>（1）压敏元件R表面能承受的最大压强为$2\\times 10^{5}$ Pa，若托盘与压敏元件之间的接触面积是$1\\times 10^{-3}$ $m^{2}$，则压敏元件表面能承受的最大压力是多大？，<br>（2）压敏元件R的阻值会随所受压力的大小发生变化，它们的关系如下表所示．已知托盘的质量为$0.5\\,\\mathrm{kg}$，当电流表的示数为$25\\,\\mathrm{mA}$时，被测物体的质量是多少？<br><table><tbody><tr><td>压力$F/N$</td><td>O</td><td>50</td><td>100</td><td>50</td><td>200</td></tr><tr><td>电阻$R/\\Omega$</td><td>290</td><td>260</td><td>230</td><td>200</td><td>170</td></tr></tbody></table><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知压敏元件R表面能承受的最大压强和托盘与压敏元件之间的接触面积，根据公式$F=PS$可求压敏元件表面能承受的最大压力．<br>（2）已知电路电流的大小，根据欧姆定律可求电路电阻的大小，进一步判断出压力的大小，物体对托盘的压力等于物体的重力与托盘的重力之和，从而求出被测物体的质量．<br><em>解答：</em>解：（1）压敏元件能承受的最大压力$F_{\\text{大}}=PS=2\\times 10^{5}\\,\\mathrm{Pa}\\times 1\\times 10^{-3}\\,\\mathrm{m^{2}}=200\\,\\mathrm{N}$；<br>答：压敏元件表面能承受的最大压力是$200\\,\\mathrm{N}$．<br>（2）当$I=25\\,\\mathrm{mA}$时，两电阻串联，电路总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/1.png\">$=240\\,\\mathrm{\\Omega }$；<br>电阻$R=R_{\\text{总}}-R_{}=240\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=230\\,\\mathrm{\\Omega }$；<br>由表知$F=100\\,\\mathrm{N}$；<br>又由$G=F=100\\,\\mathrm{N}$；<br>物体与托盘的质量之和为m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/3.png\">$=10$ kg；<br>被测物体的质量$m_{\\text{物}}=10\\,\\mathrm{kg}-0.5\\,\\mathrm{kg}=9.5\\,\\mathrm{kg}$．<br>答：被测物体的质量是$9.5\\,\\mathrm{kg}$．<br><em>点评：</em>本题考查压力、电阻、重力、质量等的计算，关键是公式及其变形的灵活运用，要知道串联电路电阻的规律，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示是某校实验小组设计的电子秤原理图，主要部件有压敏元件R和电流表以及水平放置的托盘．使用的电源电压为$6\\,\\mathrm{V}$，定值电阻$R_{}$的阻值为$10\\,\\mathrm{\\Omega }$．（g取$10\\,\\mathrm{N/kg}$）\n（1）压敏元件R表面能承受的最大压强为$2\\times 10^{5}$ Pa，若托盘与压敏元件之间的接触面积是$1\\times 10^{-3}$ $m^{2}$，则压敏元件表面能承受的最大压力是多大？，\n（2）压敏元件R的阻值会随所受压力的大小发生变化，它们的关系如下表所示．已知托盘的质量为$0.5\\,\\mathrm{kg}$，当电流表的示数为$25\\,\\mathrm{mA}$时，被测物体的质量是多少？\n压力$F/N$ | O | 50 | 100 | 50 | 200 | \n电阻$R/\\Omega$ | 290 | 260 | 230 | 200 | 170 | \n[图]",
+  "answerText": "分析：（1）已知压敏元件R表面能承受的最大压强和托盘与压敏元件之间的接触面积，根据公式$F=PS$可求压敏元件表面能承受的最大压力．\n（2）已知电路电流的大小，根据欧姆定律可求电路电阻的大小，进一步判断出压力的大小，物体对托盘的压力等于物体的重力与托盘的重力之和，从而求出被测物体的质量．\n解答：解：（1）压敏元件能承受的最大压力$F_{\\text{大}}=PS=2\\times 10^{5}\\,\\mathrm{Pa}\\times 1\\times 10^{-3}\\,\\mathrm{m^{2}}=200\\,\\mathrm{N}$；\n答：压敏元件表面能承受的最大压力是$200\\,\\mathrm{N}$．\n（2）当$I=25\\,\\mathrm{mA}$时，两电阻串联，电路总电阻$R_{\\text{总}}=$[图]$=$[图]$=240\\,\\mathrm{\\Omega }$；\n电阻$R=R_{\\text{总}}-R_{}=240\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=230\\,\\mathrm{\\Omega }$；\n由表知$F=100\\,\\mathrm{N}$；\n又由$G=F=100\\,\\mathrm{N}$；\n物体与托盘的质量之和为m=[图]$=$[图]$=10$ kg；\n被测物体的质量$m_{\\text{物}}=10\\,\\mathrm{kg}-0.5\\,\\mathrm{kg}=9.5\\,\\mathrm{kg}$．\n答：被测物体的质量是$9.5\\,\\mathrm{kg}$．\n点评：本题考查压力、电阻、重力、质量等的计算，关键是公式及其变形的灵活运用，要知道串联电路电阻的规律，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_ST/images0.png",
+      "local": "images/03/03dde62b1df3844a20a42ec40625bca407681b98.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/0.png",
+      "local": "images/1c/1cb947239ab6499e35f7fb4a15dd719515bde10a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/1.png",
+      "local": "images/d8/d8d74b490a6816f6907f35111862e42d08cba933.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/2.png",
+      "local": "images/a8/a86bca6b9eb7671b644c86f2687f721ddd130a30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409091580565101/SYS201310240909158056510033_DA/3.png",
+      "local": "images/b4/b41dc6f3ae5649028b2a37572f2fa0a0d68c183a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ee272ef2b6a1fd51c6aeb31ac2d760ec",
+  "textHash": "3b446646982e2b9929db",
+  "crawledAt": "2026-12-11T14:01:14.721Z"
+}

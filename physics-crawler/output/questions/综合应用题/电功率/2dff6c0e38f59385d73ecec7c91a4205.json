@@ -1,0 +1,61 @@
+{
+  "id": "2dff6c0e38f59385d73ecec7c91a4205",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省泰州市九龙实验学校中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "在一次课外活动中，小明确同学对家里的电磁炉进行了相关的观察和研究，并记录了电磁炉及她家电能表的有关数据，如下表所示：<br><table><tbody><tr><td>观察对象</td><td>有关记录</td><td>研究活动</td></tr><tr><td>电磁炉<br>铭牌</td><td>$U_{\\text{额}}=220\\,\\mathrm{V}$<br>$P_{\\text{额}}=1\\,\\mathrm{kW}$</td><td rowspan=\"2\">①用电磁炉加热一壶水（水的质量$m=2\\,\\mathrm{kg}$，初温$t_{}=30^\\circ\\mathrm{C}$）<br>②关闭家里其它用电器．只将该电磁炉接入电路烧水，观察到电能表表盘在$5\\,\\mathrm{min}$内转了150r，最后测得水的温度 $t=50^\\circ\\mathrm{C}$</td></tr><tr><td>电能表<br>铭牌</td><td> $220\\,\\mathrm{V}$ <br>10（40）A<br>$50\\,\\mathrm{Hz}$ <br>$2000r/kW$?h</td></tr></tbody></table>请你根据小明同学在活动中获得的有关资料，求解在这段时间内：<br>（1）水所吸收的热量；【水的比热容$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$】<br>（2）电磁炉的实际功率；<br>（3）对比电磁炉的铭牌说明与第（2）问的计算结果，你发现什么问题？你认为可能是什么原因（说出一种即可）？<br>（4）电磁炉烧水的效率．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道水壶内水的质量、水的比热容、水的初温和末温，利用吸热公式$Q_{\\text{吸}}=cm$（$t-t_{}$）求水吸收的热量；<br>（2）知道只将电磁炉接入电路烧水观察电能表，表盘在$5\\,\\mathrm{min}$内转了150r，利用电能表的参数“$2000r/kW$?h”求电磁炉工作$5\\,\\mathrm{min}$消耗的电能；利用P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/0.png\">求电磁炉的功率；<br>（3）将电功率的计算结果和表中额定功率比较，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/1.png\">分析判断；<br>（4）电磁炉烧水的效率等于水吸收的热量与电磁炉消耗电能的比值．<br><em>解答：</em>解：<br>（1）水吸收的热量为：<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}-30^\\circ\\mathrm{C}$）$=1.68\\times 10^{5}\\,\\mathrm{J}$；<br>（2）电磁炉工作$5\\,\\mathrm{min}$，电能表转150r，消耗的电能为：<br>W=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/2.png\">$\\times 3.6\\times 10^{6}\\,\\mathrm{J}=2.7\\times 10^{5}\\,\\mathrm{J}$；<br>电磁炉的功率为：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/4.png\">$=900\\,\\mathrm{W}$；<br>（3）对照表中数据，P＜$P_{\\text{额}}$，由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/5.png\">可知，这是因为输电线分压，使得电磁炉两端的实际电压小于额定电压造成的；<br>（4）电磁炉烧水的效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/7.png\">$\\approx 62.2\\%$．<br>答：（1）水所吸收的热量为$1.68\\times 10^{5}\\,\\mathrm{J}$；<br>（2）电磁炉的实际功率为$900\\,\\mathrm{W}$；<br>（3）因电磁炉的实际电压低于额定电压，实际功率小于额定功率．<br>（4）电磁炉的效率为62.2%．<br><em>点评：</em>本题是一道电学与热学的综合应用题，考查了消耗电能的计算、热量的计算、电功率的计算，对电能表参数的理解和运用是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在一次课外活动中，小明确同学对家里的电磁炉进行了相关的观察和研究，并记录了电磁炉及她家电能表的有关数据，如下表所示：\n观察对象 | 有关记录 | 研究活动 | \n电磁炉\n铭牌 | $U_{\\text{额}}=220\\,\\mathrm{V}$\n$P_{\\text{额}}=1\\,\\mathrm{kW}$ | ①用电磁炉加热一壶水（水的质量$m=2\\,\\mathrm{kg}$，初温$t_{}=30^\\circ\\mathrm{C}$）\n②关闭家里其它用电器．只将该电磁炉接入电路烧水，观察到电能表表盘在$5\\,\\mathrm{min}$内转了150r，最后测得水的温度 $t=50^\\circ\\mathrm{C}$ | \n电能表\n铭牌 | $220\\,\\mathrm{V}$ \n10（40）A\n$50\\,\\mathrm{Hz}$ \n$2000r/kW$?h | \n请你根据小明同学在活动中获得的有关资料，求解在这段时间内：\n（1）水所吸收的热量；【水的比热容$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$】\n（2）电磁炉的实际功率；\n（3）对比电磁炉的铭牌说明与第（2）问的计算结果，你发现什么问题？你认为可能是什么原因（说出一种即可）？\n（4）电磁炉烧水的效率．",
+  "answerText": "分析：（1）知道水壶内水的质量、水的比热容、水的初温和末温，利用吸热公式$Q_{\\text{吸}}=cm$（$t-t_{}$）求水吸收的热量；\n（2）知道只将电磁炉接入电路烧水观察电能表，表盘在$5\\,\\mathrm{min}$内转了150r，利用电能表的参数“$2000r/kW$?h”求电磁炉工作$5\\,\\mathrm{min}$消耗的电能；利用P=[图]求电磁炉的功率；\n（3）将电功率的计算结果和表中额定功率比较，根据P=[图]分析判断；\n（4）电磁炉烧水的效率等于水吸收的热量与电磁炉消耗电能的比值．\n解答：解：\n（1）水吸收的热量为：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}-30^\\circ\\mathrm{C}$）$=1.68\\times 10^{5}\\,\\mathrm{J}$；\n（2）电磁炉工作$5\\,\\mathrm{min}$，电能表转150r，消耗的电能为：\nW=[图]$\\times 3.6\\times 10^{6}\\,\\mathrm{J}=2.7\\times 10^{5}\\,\\mathrm{J}$；\n电磁炉的功率为：\nP=[图]$=$[图]$=900\\,\\mathrm{W}$；\n（3）对照表中数据，P＜$P_{\\text{额}}$，由P=[图]可知，这是因为输电线分压，使得电磁炉两端的实际电压小于额定电压造成的；\n（4）电磁炉烧水的效率：\n$\\eta =$[图]$=$[图]$\\approx 62.2\\%$．\n答：（1）水所吸收的热量为$1.68\\times 10^{5}\\,\\mathrm{J}$；\n（2）电磁炉的实际功率为$900\\,\\mathrm{W}$；\n（3）因电磁炉的实际电压低于额定电压，实际功率小于额定功率．\n（4）电磁炉的效率为62.2%．\n点评：本题是一道电学与热学的综合应用题，考查了消耗电能的计算、热量的计算、电功率的计算，对电能表参数的理解和运用是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/0.png",
+      "local": "images/a4/a4d5b967825ca51f9b55551efe532b32ffed2f19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/1.png",
+      "local": "images/95/958481f29993f3814f5cd0516387a0e6e62bb33e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/2.png",
+      "local": "images/54/54ad7a3ae5a6e3ad8e98c3e64a329329a40f84b6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/3.png",
+      "local": "images/76/762aa5f1987ba7ba74efd7edd3c8115ebfbfa0ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/4.png",
+      "local": "images/f7/f773651b2b6e55f8c447f4ecf4cab29bcf08c3df.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/5.png",
+      "local": "images/ca/ca74b707f6e3e8ec67287c865cc5ec63c94c8d2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/6.png",
+      "local": "images/f8/f8211b0a180e2678f2c0b71415a28195e327e6eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142052127009664/SYS201310241420521270096025_DA/7.png",
+      "local": "images/89/89114ecf0949d5b3da27133d4374a9f133ff5183.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2dff6c0e38f59385d73ecec7c91a4205",
+  "textHash": "a9d0843d169269188131",
+  "crawledAt": "2026-12-11T14:00:25.625Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "7bd3135fafcfb068b929e8ece2fa82e5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b26d69396.png\">某电热水壶的铭牌如图所示，小明用这个电热水壶将$1\\,\\mathrm{kg}$、温度为$23^\\circ\\mathrm{C}$的水烧开，所用时间是$7\\,\\mathrm{min}$．已知$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），假设烧水的环境在1标准大气压下，电热水，壶正常工作．求：<br>（1）电热水壶正常工作时的电流；<br>（2）水被烧开所吸收的热量；<br>（3）电热水壶的热效率为多大？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）电热水壶正常工作时的电压为$220\\,\\mathrm{V}$，功率为$1100\\,\\mathrm{W}$，<br>∵$P=UI$，<br>∴正常工作时的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19278.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19297.png\">$=5\\,\\mathrm{A}$；<br>（2）1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，水被烧开所吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-23^\\circ\\mathrm{C}$）<br>$=3.234\\times 10^{5}\\,\\mathrm{J}$；<br>（3）水被烧开时消耗的电能：<br>$W=Pt=1100\\,\\mathrm{W}\\times 7\\times 60\\,\\mathrm{s}=4.62\\times 10^{5}\\,\\mathrm{J}$，<br>电热水壶的热效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/176680.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/355496.png\">$\\times 100\\%=70\\%$．<br>答：（1）电热水壶正常工作时的电流为$5\\,\\mathrm{A}$；<br>（2）水被烧开所吸收的热量为$3.234\\times 10^{5}\\,\\mathrm{J}$；<br>（3）电热水壶的热效率为70%．<br>分析：（1）电热水壶正常工作时的功率和额定功率相等，根据$P=UI$求出正常工作时的电流；<br>（2）1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，根据$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量；<br>（3）根据$W=Pt$求出消耗的电能，利用$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/176680.png\">$\\times 100\\%$求出电热水壶的热效率．<br>点评：本题考查了学生对吸热公式、电功率公式、效率公式的掌握和运用，本题关键：一是从铭牌得出相关信息，二是各公式及其公式变形的灵活运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某电热水壶的铭牌如图所示，小明用这个电热水壶将$1\\,\\mathrm{kg}$、温度为$23^\\circ\\mathrm{C}$的水烧开，所用时间是$7\\,\\mathrm{min}$．已知$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），假设烧水的环境在1标准大气压下，电热水，壶正常工作．求：\n（1）电热水壶正常工作时的电流；\n（2）水被烧开所吸收的热量；\n（3）电热水壶的热效率为多大？",
+  "answerText": "解：（1）电热水壶正常工作时的电压为$220\\,\\mathrm{V}$，功率为$1100\\,\\mathrm{W}$，\n∵$P=UI$，\n∴正常工作时的电流：\nI=[图]$=$[图]$=5\\,\\mathrm{A}$；\n（2）1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，水被烧开所吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-23^\\circ\\mathrm{C}$）\n$=3.234\\times 10^{5}\\,\\mathrm{J}$；\n（3）水被烧开时消耗的电能：\n$W=Pt=1100\\,\\mathrm{W}\\times 7\\times 60\\,\\mathrm{s}=4.62\\times 10^{5}\\,\\mathrm{J}$，\n电热水壶的热效率：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=70\\%$．\n答：（1）电热水壶正常工作时的电流为$5\\,\\mathrm{A}$；\n（2）水被烧开所吸收的热量为$3.234\\times 10^{5}\\,\\mathrm{J}$；\n（3）电热水壶的热效率为70%．\n分析：（1）电热水壶正常工作时的功率和额定功率相等，根据$P=UI$求出正常工作时的电流；\n（2）1标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，根据$Q_{\\text{吸}}=cm\\Delta t$求出水吸收的热量；\n（3）根据$W=Pt$求出消耗的电能，利用$\\eta =$[图]$\\times 100\\%$求出电热水壶的热效率．\n点评：本题考查了学生对吸热公式、电功率公式、效率公式的掌握和运用，本题关键：一是从铭牌得出相关信息，二是各公式及其公式变形的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b26d69396.png",
+      "local": "images/28/286672bae455671696bb32b6738c22696376e396.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19278.png",
+      "local": "images/de/de753561065b1889733a1655317461d9a1a4c1a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19297.png",
+      "local": "images/98/98bd79d3f69e1f643ae31c71c7ae68dbd98a4b9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176680.png",
+      "local": "images/5d/5d16bef871443b2a6401abc6bdd55a817aa5ab07.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/355496.png",
+      "local": "images/16/16b073f24133dab8f474b59c1ccb0d08c74dbe14.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7bd3135fafcfb068b929e8ece2fa82e5",
+  "textHash": "08cb1aa89858e92fa77b",
+  "crawledAt": "2026-12-11T14:05:49.195Z"
+}

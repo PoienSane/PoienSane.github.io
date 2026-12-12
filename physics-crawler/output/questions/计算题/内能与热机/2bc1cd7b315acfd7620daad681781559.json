@@ -1,0 +1,41 @@
+{
+  "id": "2bc1cd7b315acfd7620daad681781559",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年天津市河东区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图是某四冲程汽油机做功冲程的示意图，活塞的横截面积是$35\\,\\mathrm{cm^{2}}$．做功冲程中，燃气对活塞的平均压强是$1.0\\times 10^{6}\\,\\mathrm{Pa}$，活塞移动的距离是$60\\,\\mathrm{mm}$，所用时间是$0.015\\,\\mathrm{s}$．试求：<br>（1）做功冲程中，燃气对活塞的平均压力是多少？<br>（2）做功冲程中，平均压力做功的功率是多少？<br>（3）设做功冲程汽油完全燃烧，放出的热量是$840\\,\\mathrm{J}$，则该汽油机的效率是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知压强和横截面积求压力，利用压强的计算公式计算；",
+  "analysis": "（2）先计算出压力做的功，再利用功率的公式计算；<br>（3）已知原理做功和放出的总热量，求效率，利用效率的公式计算．<br><em>解答：</em>解：（1）$F=ps=1.0\\times 10^{6}\\,\\mathrm{Pa}\\times 35\\times 10^{-4}\\,\\mathrm{m^{2}}=3500\\,\\mathrm{N}$；<br>（2）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912023_DA/0.png\">；<br>（3）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912023_DA/1.png\">．<br>答：（1）做功冲程中，燃气对活塞的平均压力是$3500\\,\\mathrm{N}$；<br>（2）平均压力做功的功率是$14000\\,\\mathrm{W}$；<br>（3）该汽油机的效率是25%．<br><em>点评：</em>本题设计的内容有压力、压强、功、功率、效率等，公式多，要求学生要熟练的运用公式计算；<br>计算过程注意单位换算，$1\\,\\mathrm{cm^{2}}=10^{-4}\\,\\mathrm{m^{2}}$；$1\\,\\mathrm{mm}=0.001\\,\\mathrm{m}$．",
+  "answerIsImage": false,
+  "stemText": "如图是某四冲程汽油机做功冲程的示意图，活塞的横截面积是$35\\,\\mathrm{cm^{2}}$．做功冲程中，燃气对活塞的平均压强是$1.0\\times 10^{6}\\,\\mathrm{Pa}$，活塞移动的距离是$60\\,\\mathrm{mm}$，所用时间是$0.015\\,\\mathrm{s}$．试求：\n（1）做功冲程中，燃气对活塞的平均压力是多少？\n（2）做功冲程中，平均压力做功的功率是多少？\n（3）设做功冲程汽油完全燃烧，放出的热量是$840\\,\\mathrm{J}$，则该汽油机的效率是多少？\n[图]",
+  "answerText": "分析：（1）已知压强和横截面积求压力，利用压强的计算公式计算； （2）先计算出压力做的功，再利用功率的公式计算；\n（3）已知原理做功和放出的总热量，求效率，利用效率的公式计算．\n解答：解：（1）$F=ps=1.0\\times 10^{6}\\,\\mathrm{Pa}\\times 35\\times 10^{-4}\\,\\mathrm{m^{2}}=3500\\,\\mathrm{N}$；\n（2）[图]；\n（3）[图]．\n答：（1）做功冲程中，燃气对活塞的平均压力是$3500\\,\\mathrm{N}$；\n（2）平均压力做功的功率是$14000\\,\\mathrm{W}$；\n（3）该汽油机的效率是25%．\n点评：本题设计的内容有压力、压强、功、功率、效率等，公式多，要求学生要熟练的运用公式计算；\n计算过程注意单位换算，$1\\,\\mathrm{cm^{2}}=10^{-4}\\,\\mathrm{m^{2}}$；$1\\,\\mathrm{mm}=0.001\\,\\mathrm{m}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912023_ST/images0.png",
+      "local": "images/fd/fd3463f9965d17c1d886753aea55161684d9c7b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912023_DA/0.png",
+      "local": "images/46/466e9ff95ef6a1c2997cc14fe435516c7e8f317f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152209007991241/SYS201310241522090079912023_DA/1.png",
+      "local": "images/b0/b095ba4e1c5707510a745078480ebaaca00a04c4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2bc1cd7b315acfd7620daad681781559",
+  "textHash": "e2916acf2d6f408a3e86",
+  "crawledAt": "2026-12-11T13:49:20.840Z"
+}

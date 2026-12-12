@@ -1,0 +1,61 @@
+{
+  "id": "9d708339e20df575fdba6206b77e6159",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年重庆市巴蜀中学中考物理二模试卷（解析版）",
+  "year": "2009",
+  "province": "重庆",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，电源电压保持不变，滑动变阻器$\\mathrm{R_{2}}$上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，移动滑片P到某位置时，电压表$\\mathrm{V_{1}}$的示数为2伏，电压表V的示数为12伏，电流表A的示数为0.2安．<br>求：（1）电阻$\\mathrm{R_{1}}$的阻值．<br>（2）通电10秒，电流通过电阻$\\mathrm{R_{2}}$所做的功．<br>（3）在电表量程可以改变的情况下，是否存在某种可能，改变滑片P的位置，使两电压表指针偏离零刻度的角度恰好相同？如果不可能，请说明理由；如果可能，请计算出滑动变阻器连入电路中的阻值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由图可知两电阻串联，V测量电源两端的电压，$\\mathrm{V_{1}}$测量$\\mathrm{R_{1}}$两端的电压，电流表测量电流值即为电路中的电流；则由欧姆定律可求得电阻$\\mathrm{R_{1}}$的阻值；<br>（2）由串联电路的电压规律可得出$\\mathrm{R_{2}}$两端的电压，则由电功公式$W=UIt$可求得电流通过电阻$\\mathrm{R_{2}}$时所做的功；<br>（3）由题意可知，V的示数为$12\\,\\mathrm{V}$不会改变，则$\\mathrm{V_{1}}$的偏角与V的偏角相同有两种情况，一种是$\\mathrm{V_{1}}$的示数也为$12\\,\\mathrm{V}$，则由串联电路的规律可得出滑动变阻器的接入电阻；第二种情况为$\\mathrm{V_{1}}$选小量程，则根据电表的刻度盘的性质可知$\\mathrm{V_{1}}$的示数；则由串联电路的电压规律可得出滑动变阻器两端的电压，对$\\mathrm{R_{1}}$由欧姆定律可得出电路中的电流；则由欧姆定律可求得滑动变阻器的接入电阻．<br><em>解答：</em>解：（1）由欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/0.png\">可得：<br>$\\mathrm{R_{1}}$的阻值：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/2.png\">$=10\\,\\mathrm{\\Omega }$； <br>（2）滑动变阻器两端的电压：<br>$U_{2}=U-U_{1}=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$； <br>则$\\mathrm{R_{2}}$消耗的电能：<br>$W_{2}=U_{2}I_{2}\\,\\mathrm{t}=10\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=20\\,\\mathrm{J}$； <br>（3）有可能<br>①$\\mathrm{V_{1}}$选用大量程，示数为$12\\,\\mathrm{V}$则$\\mathrm{R_{2}}$等于零<br>②$\\mathrm{V_{1}}$选用小量程，偏角与V相同，则可知示数为$2.4\\,\\mathrm{V}$；则$\\mathrm{R_{2}}$′两端的电压：<br>$\\mathrm{U_{2}}$′$=U-U_{1}$′$=12\\,\\mathrm{V}-2.4\\,\\mathrm{V}=9.6\\,\\mathrm{V}$； <br>$\\mathrm{I_{1}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/4.png\">$=0.24\\,\\mathrm{A}$；<br>故滑动变阻器接入电阻：<br>$\\mathrm{R_{2}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/6.png\">$=40\\,\\mathrm{\\Omega }$；<br>答：（1）$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$；（2）$\\mathrm{R_{2}}$消耗的电能为$20\\,\\mathrm{J}$；（3）有可能，$\\mathrm{R_{2}}$的接入电阻可以为0或$40\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了欧姆定律、滑动变阻器的使用及电压表的结构及使用，对学生要求较高，是道难度较大的综合题．应灵活应用所学电学知识进行分析解答，必要时进行讨论．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电源电压保持不变，滑动变阻器$\\mathrm{R_{2}}$上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，移动滑片P到某位置时，电压表$\\mathrm{V_{1}}$的示数为2伏，电压表V的示数为12伏，电流表A的示数为0.2安．\n求：（1）电阻$\\mathrm{R_{1}}$的阻值．\n（2）通电10秒，电流通过电阻$\\mathrm{R_{2}}$所做的功．\n（3）在电表量程可以改变的情况下，是否存在某种可能，改变滑片P的位置，使两电压表指针偏离零刻度的角度恰好相同？如果不可能，请说明理由；如果可能，请计算出滑动变阻器连入电路中的阻值．\n[图]",
+  "answerText": "分析：（1）由图可知两电阻串联，V测量电源两端的电压，$\\mathrm{V_{1}}$测量$\\mathrm{R_{1}}$两端的电压，电流表测量电流值即为电路中的电流；则由欧姆定律可求得电阻$\\mathrm{R_{1}}$的阻值；\n（2）由串联电路的电压规律可得出$\\mathrm{R_{2}}$两端的电压，则由电功公式$W=UIt$可求得电流通过电阻$\\mathrm{R_{2}}$时所做的功；\n（3）由题意可知，V的示数为$12\\,\\mathrm{V}$不会改变，则$\\mathrm{V_{1}}$的偏角与V的偏角相同有两种情况，一种是$\\mathrm{V_{1}}$的示数也为$12\\,\\mathrm{V}$，则由串联电路的规律可得出滑动变阻器的接入电阻；第二种情况为$\\mathrm{V_{1}}$选小量程，则根据电表的刻度盘的性质可知$\\mathrm{V_{1}}$的示数；则由串联电路的电压规律可得出滑动变阻器两端的电压，对$\\mathrm{R_{1}}$由欧姆定律可得出电路中的电流；则由欧姆定律可求得滑动变阻器的接入电阻．\n解答：解：（1）由欧姆定律I=[图]可得：\n$\\mathrm{R_{1}}$的阻值：$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$； \n（2）滑动变阻器两端的电压：\n$U_{2}=U-U_{1}=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$； \n则$\\mathrm{R_{2}}$消耗的电能：\n$W_{2}=U_{2}I_{2}\\,\\mathrm{t}=10\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=20\\,\\mathrm{J}$； \n（3）有可能\n①$\\mathrm{V_{1}}$选用大量程，示数为$12\\,\\mathrm{V}$则$\\mathrm{R_{2}}$等于零\n②$\\mathrm{V_{1}}$选用小量程，偏角与V相同，则可知示数为$2.4\\,\\mathrm{V}$；则$\\mathrm{R_{2}}$′两端的电压：\n$\\mathrm{U_{2}}$′$=U-U_{1}$′$=12\\,\\mathrm{V}-2.4\\,\\mathrm{V}=9.6\\,\\mathrm{V}$； \n$\\mathrm{I_{1}}$′$=$[图]$=$[图]$=0.24\\,\\mathrm{A}$；\n故滑动变阻器接入电阻：\n$\\mathrm{R_{2}}$′$=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$；\n答：（1）$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$；（2）$\\mathrm{R_{2}}$消耗的电能为$20\\,\\mathrm{J}$；（3）有可能，$\\mathrm{R_{2}}$的接入电阻可以为0或$40\\,\\mathrm{\\Omega }$．\n点评：本题考查了欧姆定律、滑动变阻器的使用及电压表的结构及使用，对学生要求较高，是道难度较大的综合题．应灵活应用所学电学知识进行分析解答，必要时进行讨论．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_ST/images0.png",
+      "local": "images/a0/a03bb3c6ae64eb2e18fcc337527669674b53f3ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/0.png",
+      "local": "images/68/684cd76d274626d16d6b8950e1e9924bc31bd851.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/1.png",
+      "local": "images/79/7980a6c32ef6d541fd37b4de2cfd59dffaa08198.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/2.png",
+      "local": "images/67/67083bef136290e456b9b9796d645ded3803d890.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/3.png",
+      "local": "images/70/705a2cc5565833f6e1888d1f36b21685cc6b1a3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/4.png",
+      "local": "images/6b/6b902ad7b9396498932eeb2e2e6d57209d3245b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/5.png",
+      "local": "images/9b/9bb7a224e4a7b6e4f10a8619a3e2878cd29f4410.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135833214819716/SYS201310241358332148197020_DA/6.png",
+      "local": "images/5d/5de68005a21b4b4f54564f199a48f40a4368d335.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9d708339e20df575fdba6206b77e6159",
+  "textHash": "b8c1fc2c8008bbb600cb",
+  "crawledAt": "2026-12-11T13:46:00.708Z"
+}

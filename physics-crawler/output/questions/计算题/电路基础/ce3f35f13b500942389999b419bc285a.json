@@ -1,0 +1,41 @@
+{
+  "id": "ce3f35f13b500942389999b419bc285a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5286a7032f223.png\">在如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$．闭合开关S，电流表$\\mathrm{A_{1}}$的示数为$0.6\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为$0.4\\,\\mathrm{A}$．求：<br>（1）电源电压；<br>（2）电流表A的示数；<br>（3）电阻$\\mathrm{R_{2}}$的阻值．</p>",
+  "options": [],
+  "answer": "解：由电路图可知，电阻$\\mathrm{R_{1}}$和电阻$\\mathrm{R_{2}}$并联，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流；<br>（1）∵并联电路中各支路两端的电压相等，<br>∴根据欧姆定律可得，电源的电压：<br>$U=U_{1}=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；<br>（2）∵并联电路中干路电流等于各支路电流之和，<br>∴电流表A的示数：<br>$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+0.4\\,\\mathrm{A}=1\\,\\mathrm{A}$；<br>（3）电阻$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19298.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207234.png\">$=30\\,\\mathrm{\\Omega }$．<br>答：（1）电源电压为$12\\,\\mathrm{V}$；<br>（2）电流表A的示数为$1\\,\\mathrm{A}$；<br>（3）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$．<br>分析：由电路图可知，电阻$\\mathrm{R_{1}}$和电阻$\\mathrm{R_{2}}$并联，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流；<br>（1）根据并联电路的电压特点和欧姆定律求出电源的电压；<br>（2）根据并联电路的电流特点求出干路电流；<br>（3）根据欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．<br>点评：本题考查了并联电路的特点和欧姆定律的灵活应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$．闭合开关S，电流表$\\mathrm{A_{1}}$的示数为$0.6\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为$0.4\\,\\mathrm{A}$．求：\n（1）电源电压；\n（2）电流表A的示数；\n（3）电阻$\\mathrm{R_{2}}$的阻值．",
+  "answerText": "解：由电路图可知，电阻$\\mathrm{R_{1}}$和电阻$\\mathrm{R_{2}}$并联，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流；\n（1）∵并联电路中各支路两端的电压相等，\n∴根据欧姆定律可得，电源的电压：\n$U=U_{1}=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；\n（2）∵并联电路中干路电流等于各支路电流之和，\n∴电流表A的示数：\n$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+0.4\\,\\mathrm{A}=1\\,\\mathrm{A}$；\n（3）电阻$\\mathrm{R_{2}}$的阻值：\n$R_{2}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$．\n答：（1）电源电压为$12\\,\\mathrm{V}$；\n（2）电流表A的示数为$1\\,\\mathrm{A}$；\n（3）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$．\n分析：由电路图可知，电阻$\\mathrm{R_{1}}$和电阻$\\mathrm{R_{2}}$并联，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测$\\mathrm{R_{2}}$支路的电流；\n（1）根据并联电路的电压特点和欧姆定律求出电源的电压；\n（2）根据并联电路的电流特点求出干路电流；\n（3）根据欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．\n点评：本题考查了并联电路的特点和欧姆定律的灵活应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5286a7032f223.png",
+      "local": "images/2d/2de3a8f6d45949fa9263d428a75b48d0ca5b4ae4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19298.png",
+      "local": "images/f1/f1da3088ac02ddc3c52d673d361c95b5f62b59ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207234.png",
+      "local": "images/20/2022207ac139138cbad9d892f734f2186392ce4c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ce3f35f13b500942389999b419bc285a",
+  "textHash": "1d1c8f80cf4dfdb1f715",
+  "crawledAt": "2026-12-11T14:03:34.892Z"
+}

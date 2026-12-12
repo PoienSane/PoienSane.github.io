@@ -1,0 +1,97 @@
+{
+  "id": "39a1ec6ce0ae356363798d4ca62bbf50",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2008-2009学年北京市崇文区九年级（上）期末物理试卷（解析版）",
+  "year": "2008",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "用如图所示的滑轮组，使质量为$0.27\\,\\mathrm{kg}$的铝块从空中匀速下落到盛有水的容器中．当铝块接触水面之前，滑轮组的机械效率是54%，（不计绳重和轴处摩擦，g取$10\\,\\mathrm{N/kg}$，$\\rho _{\\text{铝}}=2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）求：<br>（1）当铝块浸没在水中时，滑轮组对铝块的拉力为多少？<br>（2）铝块浸没在水中后匀速下降过程中（不接触容器底），滑轮组的机械效率是多少？<br>（3）当铝块浸没在密度为$\\rho$的某种液体中，以$0.1\\,\\mathrm{m/s}$的速度匀速下降时，滑轮组绳自由端拉力F的功率为$0.42\\,\\mathrm{W}$，液体的密度是多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）滑轮组对铝块的拉力等于铝块的重力减去铝块受到的浮力；",
+  "analysis": "（2）先根据滑轮组在空中的机械效率解出动滑轮的重力，再用公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/1.png\">求出铝块浸没水中匀速下降时滑轮组的机械效率；<br>（3）先根据绳子股数n求出自由端绳子运动的速度$V=nV_{\\text{铝块}}$，由功率公式$P=FV$求出自由端绳子的拉力，根据绳子股数n求出滑轮组对铝块的拉力，进而求出铝块浸没在某液体中时受到的浮力，从而根据阿基米德$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$原理求出待测液体的密度．<br><em>解答：</em>解：（1）铝块的重力$G=mg=0.27\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.7\\,\\mathrm{N}$，<br>铝块的体积$V_{\\text{铝}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/3.png\">$=1.0\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>铝块受到的浮力$F_{\\text{浮}}=\\rho _{\\text{水}}$ $gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1.0\\times 10^{-4}\\,\\mathrm{m^{3}}=1\\,\\mathrm{N}$，<br>滑轮组对铝块的拉力$F_{\\text{拉}}=G-F_{\\text{浮}}=2.7\\,\\mathrm{N}-1\\,\\mathrm{N}=1.7\\,\\mathrm{N}$；<br>答：当铝块浸没在水中时，滑轮组对铝块的拉力为$1.7\\,\\mathrm{N}$．<br>（2）铝块在空中时满足$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/5.png\">$=54\\%$，<br>解得动滑轮重力$G_{\\text{动}}=2.3\\,\\mathrm{N}$，<br>铝块浸没在水中后匀速下降过程中（不接触容器底），滑轮组的机械效率<br>$\\eta$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/8.png\">$=42.5\\%$；<br>答：铝块浸没在水中后匀速下降过程中（不接触容器底），滑轮组的机械效率为42.5%．<br>（3）滑轮组绳子的股数$n=2$，<br>铝块浸没在密度为$\\rho$的某种液体中，以$0.1\\,\\mathrm{m/s}$的速度匀速下降时，绳子自由端运动的速度$v_{F}=0.1\\,\\mathrm{m/s}\\times 2=0.2\\,\\mathrm{m/s}$，<br>绳子自由端的拉力F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/10.png\">$=2.1\\,\\mathrm{N}$，<br>滑轮组对铝块的拉力$F_{\\text{拉}}$′$=2\\,\\mathrm{F}-G_{\\text{动}}=2\\times 2.1\\,\\mathrm{N}-2.3\\,\\mathrm{N}=1.9\\,\\mathrm{N}$，<br>此时铝块受到的浮力$F_{\\text{浮}}$′$=G-F_{\\text{拉}}$′$=2.7\\,\\mathrm{N}-1.9\\,\\mathrm{N}=0.8\\,\\mathrm{N}$，<br>液体的密度$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/12.png\">$=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：液体的密度为$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br><em>点评：</em>称重法测物体受到的浮力$F_{\\text{浮}}=G-F_{\\text{拉}}$；<br>物体浸没液体中时滑轮组的机械效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/14.png\">；<br>已知浮力和$V_{\\text{排}}$，可用阿基米德原理求某液体密度$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/15.png\">．",
+  "answerIsImage": false,
+  "stemText": "用如图所示的滑轮组，使质量为$0.27\\,\\mathrm{kg}$的铝块从空中匀速下落到盛有水的容器中．当铝块接触水面之前，滑轮组的机械效率是54%，（不计绳重和轴处摩擦，g取$10\\,\\mathrm{N/kg}$，$\\rho _{\\text{铝}}=2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）求：\n（1）当铝块浸没在水中时，滑轮组对铝块的拉力为多少？\n（2）铝块浸没在水中后匀速下降过程中（不接触容器底），滑轮组的机械效率是多少？\n（3）当铝块浸没在密度为$\\rho$的某种液体中，以$0.1\\,\\mathrm{m/s}$的速度匀速下降时，滑轮组绳自由端拉力F的功率为$0.42\\,\\mathrm{W}$，液体的密度是多大？\n[图]",
+  "answerText": "分析：（1）滑轮组对铝块的拉力等于铝块的重力减去铝块受到的浮力； （2）先根据滑轮组在空中的机械效率解出动滑轮的重力，再用公式$\\eta =$[图]$=$[图]求出铝块浸没水中匀速下降时滑轮组的机械效率；\n（3）先根据绳子股数n求出自由端绳子运动的速度$V=nV_{\\text{铝块}}$，由功率公式$P=FV$求出自由端绳子的拉力，根据绳子股数n求出滑轮组对铝块的拉力，进而求出铝块浸没在某液体中时受到的浮力，从而根据阿基米德$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$原理求出待测液体的密度．\n解答：解：（1）铝块的重力$G=mg=0.27\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.7\\,\\mathrm{N}$，\n铝块的体积$V_{\\text{铝}}=$[图]$=$[图]$=1.0\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n铝块受到的浮力$F_{\\text{浮}}=\\rho _{\\text{水}}$ $gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1.0\\times 10^{-4}\\,\\mathrm{m^{3}}=1\\,\\mathrm{N}$，\n滑轮组对铝块的拉力$F_{\\text{拉}}=G-F_{\\text{浮}}=2.7\\,\\mathrm{N}-1\\,\\mathrm{N}=1.7\\,\\mathrm{N}$；\n答：当铝块浸没在水中时，滑轮组对铝块的拉力为$1.7\\,\\mathrm{N}$．\n（2）铝块在空中时满足$\\eta =$[图]$=$[图]$=54\\%$，\n解得动滑轮重力$G_{\\text{动}}=2.3\\,\\mathrm{N}$，\n铝块浸没在水中后匀速下降过程中（不接触容器底），滑轮组的机械效率\n$\\eta$′$=$[图]$=$[图]$=$[图]$=42.5\\%$；\n答：铝块浸没在水中后匀速下降过程中（不接触容器底），滑轮组的机械效率为42.5%．\n（3）滑轮组绳子的股数$n=2$，\n铝块浸没在密度为$\\rho$的某种液体中，以$0.1\\,\\mathrm{m/s}$的速度匀速下降时，绳子自由端运动的速度$v_{F}=0.1\\,\\mathrm{m/s}\\times 2=0.2\\,\\mathrm{m/s}$，\n绳子自由端的拉力F=[图]$=$[图]$=2.1\\,\\mathrm{N}$，\n滑轮组对铝块的拉力$F_{\\text{拉}}$′$=2\\,\\mathrm{F}-G_{\\text{动}}=2\\times 2.1\\,\\mathrm{N}-2.3\\,\\mathrm{N}=1.9\\,\\mathrm{N}$，\n此时铝块受到的浮力$F_{\\text{浮}}$′$=G-F_{\\text{拉}}$′$=2.7\\,\\mathrm{N}-1.9\\,\\mathrm{N}=0.8\\,\\mathrm{N}$，\n液体的密度$\\rho =$[图]$=$[图]$=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：液体的密度为$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评：称重法测物体受到的浮力$F_{\\text{浮}}=G-F_{\\text{拉}}$；\n物体浸没液体中时滑轮组的机械效率$\\eta =$[图]$=$[图]；\n已知浮力和$V_{\\text{排}}$，可用阿基米德原理求某液体密度$\\rho _{\\text{液}}=$[图]．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_ST/images0.png",
+      "local": "images/ae/ae84e2c60ae35a0fc62f3c4129489e0d7c7e3d54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/0.png",
+      "local": "images/75/75f692c9893dedee98fd80044895a073eab4aa29.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/1.png",
+      "local": "images/cc/cc18b6da8d10214dc3baaed762121369a7e1d447.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/2.png",
+      "local": "images/61/6128d92b7ffe5553c3890fd04329adc686283dfb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/3.png",
+      "local": "images/3d/3d169e675f14fc77bb83a0d569042f6845f9b2f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/4.png",
+      "local": "images/ea/eaf0b9756c1bedb72adca9913363a3cf69f72aa8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/5.png",
+      "local": "images/bc/bcfcfaf239c98ff572e035afc7af42a14111ed64.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/6.png",
+      "local": "images/f3/f3340dd955e683e7998daf002722d71528e41074.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/7.png",
+      "local": "images/f2/f2acd996d852043b3ba63f7dd9b1a28606c8f0e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/8.png",
+      "local": "images/c9/c9dfca2c24ab2b3db6334528eb962304dd70da52.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/9.png",
+      "local": "images/98/98349974283855a392847cbc3a3b4cb82c8ac855.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/10.png",
+      "local": "images/7f/7f2f4ef80d7d6ce578b47fac042dfef3c18f0ac4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/11.png",
+      "local": "images/f7/f72268f793c0dddaabe9f662a4b40fbe1a51f401.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/12.png",
+      "local": "images/de/dee698fa081996d677c34fe628f1d22283cfaf92.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/13.png",
+      "local": "images/3a/3aa707d30c59031945faf6f3c57c4030d6befcb1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/14.png",
+      "local": "images/b0/b0faeff165a755a4de6cdf9cff09583d6afb8bab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180114374897319/SYS201311041801143748973035_DA/15.png",
+      "local": "images/97/97428e890f39929d08fd86b5c15f34068a587e1e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_39a1ec6ce0ae356363798d4ca62bbf50",
+  "textHash": "914bc73dd8e3b10b888e",
+  "crawledAt": "2026-12-11T13:49:00.263Z"
+}

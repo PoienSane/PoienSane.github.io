@@ -1,0 +1,61 @@
+{
+  "id": "2f60d9445f7a975352d925ceb7286fda",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图1、图2所示是我们常见的可调节亮度的台灯及电路图，变阻器R的最大电阻值为$2200\\,\\mathrm{\\Omega }$，台灯灯泡的铭牌如图3所示． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_ST/SYS201707192058015924199526_ST.001.png\" width=\"362\" height=\"123\"><br>求：<br>（1）台灯灯泡的电阻．<br>（2）灯泡正常发光时的电流．<br>（3）台灯处在最省电时的工作状态时，灯泡的电功率．</p>",
+  "options": [],
+  "answer": "<br>（1）解：由P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.001.png\" width=\"16\" height=\"35\" class=\"math-img\"> 可得，灯泡电阻： </p><p>$RL=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.002.png\" width=\"31\" height=\"39\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.003.png\" width=\"47\" height=\"35\" class=\"math-img\"> $=2200\\,\\mathrm{\\Omega }$</p><p><br>（2）解：灯泡正常发光时两端的电压$UL=220\\,\\mathrm{V}$，功率$PL=22\\,\\mathrm{W}$， </p><p>由$P=UI$可得，通过灯泡的电流：</p><p>IL额$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.004.png\" width=\"25\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.005.png\" width=\"31\" height=\"32\" class=\"math-img\"> $=0.1\\,\\mathrm{A}$</p><p><br>（3）解：因为电路电压一定，总电阻越大功率越小就越省电， </p><p>∵串联电路中总电阻等于各分电阻之和，</p><p>∴此时电路中的电流：</p><p>I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.006.png\" width=\"39\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.007.png\" width=\"92\" height=\"32\" class=\"math-img\"> $=0.05\\,\\mathrm{A}$，</p><p>灯泡的电功率：</p><p>P灯泡$=I2RL=$（$0.05\\,\\mathrm{A}$）$2\\times 2200\\,\\mathrm{\\Omega }=5.5\\,\\mathrm{W}$",
+  "analysis": "【解析】（1）由灯泡的铭牌可知额定电压和额定功率，利用P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.001.png\" width=\"16\" height=\"35\" class=\"math-img\"> 求出电阻；（2）灯泡正常发光时的电压和额定电压相等，根据$P=UI$求出电流；（3）因为电路电压一定，总电阻越大功率越小就越省电，根据电阻的串联和欧姆定律求出电路中的电流，利用$P=I2R$求出灯泡的电功率．</p>",
+  "answerIsImage": false,
+  "stemText": "如图1、图2所示是我们常见的可调节亮度的台灯及电路图，变阻器R的最大电阻值为$2200\\,\\mathrm{\\Omega }$，台灯灯泡的铭牌如图3所示． [图]\n求：\n（1）台灯灯泡的电阻．\n（2）灯泡正常发光时的电流．\n（3）台灯处在最省电时的工作状态时，灯泡的电功率．",
+  "answerText": "（1）解：由P= [图] 可得，灯泡电阻： \n$RL=$ [图] $=$ [图] $=2200\\,\\mathrm{\\Omega }$\n（2）解：灯泡正常发光时两端的电压$UL=220\\,\\mathrm{V}$，功率$PL=22\\,\\mathrm{W}$， \n由$P=UI$可得，通过灯泡的电流：\nIL额$=$ [图] $=$ [图] $=0.1\\,\\mathrm{A}$\n（3）解：因为电路电压一定，总电阻越大功率越小就越省电， \n∵串联电路中总电阻等于各分电阻之和，\n∴此时电路中的电流：\nI= [图] $=$ [图] $=0.05\\,\\mathrm{A}$，\n灯泡的电功率：\nP灯泡$=I2RL=$（$0.05\\,\\mathrm{A}$）$2\\times 2200\\,\\mathrm{\\Omega }=5.5\\,\\mathrm{W}$ 【解析】（1）由灯泡的铭牌可知额定电压和额定功率，利用P= [图] 求出电阻；（2）灯泡正常发光时的电压和额定电压相等，根据$P=UI$求出电流；（3）因为电路电压一定，总电阻越大功率越小就越省电，根据电阻的串联和欧姆定律求出电路中的电流，利用$P=I2R$求出灯泡的电功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_ST/SYS201707192058015924199526_ST.001.png",
+      "local": "images/2a/2a426ae81ca382653f865761fd25cb995de1558f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.001.png",
+      "local": "images/43/43279ffcc945c68685735443559a370217db1c2a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.002.png",
+      "local": "images/76/762e014bd940bfbcb4acc21d0d06f7cefec717cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.003.png",
+      "local": "images/94/9457196e7f442c1c496405ec810bd622e657df65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.004.png",
+      "local": "images/dd/dd2413b4742c91dfba0cf16462096a1bb484053e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.005.png",
+      "local": "images/86/867798f643c38b3dfdac8bbe22cae6e3a2121de3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.006.png",
+      "local": "images/22/220339f03df2e1d7da004a4e9df41581aeb52bf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058015924199526_DA/SYS201707192058015924199526_DA.007.png",
+      "local": "images/6d/6d2544d58d70dab52a9789f5666a0201344562b4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2f60d9445f7a975352d925ceb7286fda",
+  "textHash": "89b4df60b9e30f9a116f",
+  "crawledAt": "2026-12-11T14:06:26.757Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "0ce51b547e2378c2238ebe491dc809ec",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>学习了电学知识之后，小明设计了一个简易“选答器”，如图所示．一个问题有两个可选择的答案（a）和（b），选答器上与它们对应的有红灯、绿灯各一个，分别由两个按钮（开关）控制，选择哪一个答案就按下哪一个按钮，对应的灯就亮．右侧的方框内已画出了“选答器”连接线的插头部分，请你在方框中画出该“选答器”的内部电路图．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284b7bb2f69e.png\"></p>",
+  "options": [],
+  "answer": "解：两只灯泡并联，分别有对应的开关控制，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284b7bb3f2bf.png\"><br>分析：选择哪一个答案就按下哪一个按钮，对应的灯就亮，说明一个开关控制一个灯泡，两只灯泡互不影响，则两灯并联各支路都有对应的开关．<br>点评：本题考查电路图的设计和并联电路的特点，电路图的设计是初中物理的难点也是重点，关键能根据题意设计出电路图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "学习了电学知识之后，小明设计了一个简易“选答器”，如图所示．一个问题有两个可选择的答案（a）和（b），选答器上与它们对应的有红灯、绿灯各一个，分别由两个按钮（开关）控制，选择哪一个答案就按下哪一个按钮，对应的灯就亮．右侧的方框内已画出了“选答器”连接线的插头部分，请你在方框中画出该“选答器”的内部电路图．\n[图]",
+  "answerText": "解：两只灯泡并联，分别有对应的开关控制，如下图所示：\n[图]\n分析：选择哪一个答案就按下哪一个按钮，对应的灯就亮，说明一个开关控制一个灯泡，两只灯泡互不影响，则两灯并联各支路都有对应的开关．\n点评：本题考查电路图的设计和并联电路的特点，电路图的设计是初中物理的难点也是重点，关键能根据题意设计出电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284b7bb2f69e.png",
+      "local": "images/9e/9ebf67bd351ce89eec8f54ce41c020e8ede634b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284b7bb3f2bf.png",
+      "local": "images/d9/d95843b0168aaa8091bacac69bb0e0908bc1cdbf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0ce51b547e2378c2238ebe491dc809ec",
+  "textHash": "4f8a2923f82e913b7665",
+  "crawledAt": "2026-12-11T14:06:16.516Z"
+}

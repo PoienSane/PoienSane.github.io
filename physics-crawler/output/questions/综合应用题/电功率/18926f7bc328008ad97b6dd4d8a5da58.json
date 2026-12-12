@@ -1,0 +1,49 @@
+{
+  "id": "18926f7bc328008ad97b6dd4d8a5da58",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明对家中的一只电热水壶进行了观察和研究，其铭牌如右表：<br> <table> <tbody> <tr> <td>型号</td> <td>DSP-19B</td></tr> <tr> <td>电压</td> <td>$220\\,\\mathrm{V}$</td></tr> <tr> <td>功率</td> <td>加热：$1\\,\\mathrm{kW}$<br>保温：$40\\,\\mathrm{W}$</td></tr> <tr> <td>容量</td> <td>$1.2\\,\\mathrm{L}$</td></tr></tbody></table>（1）在额定电压下，保温时通过电热水壶的电流是多少？<br>（2）小明经过几次使用后发现，晚间用电高峰时烧开一壶水总比早晨烧开一壶水所用的时间长．他开始进一步研究：晚间，他先观察电能表，记录如下：（$220\\,\\mathrm{V}$ 10（40）A $50\\,\\mathrm{Hz}$ $3200r/kWh$，电能表示数<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201304/58/6260b24a.png\">），然后他关闭家中其它用电器，只将电热水壶接入电路中烧开水，发现电能表在$4\\,\\mathrm{min}$内转192转，那么此时电热水壶的实际电压是多少？（<table><tbody><tr><td></td><td>10</td></tr></tbody></table>$=3.162$，保留一位小数）在这种情况下，连续使用该电热水壶$2\\,\\mathrm{h}$后电能表的示数变为 <img src=\"https://thumb.zyjl.cn/pic3/upload/images/201304/58/d7894caf.png\">（不要计算过程，直接填表）．<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201304/58/c1c0bfe6.png\"><br>（3）请你在方框内尝试画出该电热水壶的内部电路图．<br>（4）请你就电热水壶再提出一个问题并回答，不能与前面的相同．<br>问题：烧水时，壶里的水能不能灌得太满烧水时，壶里的水能不能灌得太满？<br>回答：不能，否则水受热膨胀会溢出，可能会引起漏电不能，否则水受热膨胀会溢出，可能会引起漏电．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电热水壶的铭牌可知额定电压和保温时的功率，根据$P=UI$求出通过电热水壶的电流；<br>（2）根据电能表转盘转3200r消耗$1\\,\\mathrm{kW}$?h的电能求出转192r消耗的电能，再根据P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>求出实际功率，利用P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>求出加热电阻，进一步求出电热水壶的实际电压；再根据$W=Pt$求出连续使用该电热水壶$2\\,\\mathrm{h}$后消耗的电能，然后加上原来的示数即为现在的示数；<br>（3）根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>可知，电阻小时功率大，即加热时的电阻小；电阻大时功率小，电阻大．根据这个原理画电路图可以有以下情况：两个电阻串联，一个开关与电阻并联，或者两个电阻并联，一个开关与电阻串联；<br>（4）认真分析电壶的各部分结构，由电壶的结构联系所的物理规律设置问题及答案．</p><p><em>解答：</em>解：（1）∵$P=UI$，<br>∴I=<table><tbody><tr><td>P保温</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$40\\,\\mathrm{W}$</td></tr><tr><td>$220\\,\\mathrm{V}$</td></tr></tbody></table>$\\approx 0.18\\,\\mathrm{A}$；<br>（2）电热水壶$4\\,\\mathrm{min}$内消耗的电能：<br>$W_{\\text{实}}=$<table><tbody><tr><td>192r</td></tr><tr><td>$3200r/k$?Wh</td></tr></tbody></table>$=0.06\\,\\mathrm{kW}$?$h=2.16\\times 10^{5}\\,\\mathrm{J}$，<br>电热水壶的实际加热功率：<br>$P_{\\text{实}}=$<table><tbody><tr><td>W实</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.06\\,\\mathrm{kW}$?h</td></tr><tr><td><table><tbody><tr><td>4</td></tr><tr><td>60</td></tr></tbody></table>h</td></tr></tbody></table>$=0.9\\,\\mathrm{kW}=900\\,\\mathrm{W}$，<br>∵根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>可得，<br>∴加热电阻R=<table><tbody><tr><td><table><tbody><tr><td>U</td><td>2 </td></tr></tbody></table></td></tr><tr><td>P加热</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$1000\\,\\mathrm{W}$</td></tr></tbody></table>$=48.4\\,\\mathrm{\\Omega }$，<br>∴实际电压$U_{\\text{实}}=$<table><tbody><tr><td></td><td>$P_{\\text{实}}R$</td></tr></tbody></table>$=$<table><tbody><tr><td></td><td>$900\\,\\mathrm{W}\\times 48.4\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$\\approx 208.7\\,\\mathrm{V}$；<br>在这种情况下，连续使用该电热水壶$2\\,\\mathrm{h}$消耗的电能：<br>W′$=P_{\\text{实}}\\,\\mathrm{t}$′$=0.9\\,\\mathrm{kW}\\times 2\\,\\mathrm{h}=1.8\\,\\mathrm{kW}$?h，<br>此时电能表的示数：$389.6\\,\\mathrm{kW}$?$h+1.8\\,\\mathrm{kW}$?$h=391.4\\,\\mathrm{kW}$?h，<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201304/58/385ec2e7.png\"><br>（3）两个电阻串联，一个开关与电阻并联，或者两个电阻并联，一个开关与电阻串联，电路图如下图，其它合理亦可：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/3/2354d759.png\"><br>（4）可以从以下角度进行分析：<br>①用电热水壶烧水为什么不能灌的太满？因为水热胀冷缩，水受热膨胀溢出有危险．<br>②电热水壶的提手为什么用胶木的？因为胶木是绝缘体和热的不良导体．<br>③电源插头处为什么用较好的绝缘材料？防止漏电等（合理即可）<br>答：（1）在额定电压下，保温时通过电热水壶的电流约为$0.18\\,\\mathrm{A}$；<br>（2）此时电热水壶的实际电压约为$208.7\\,\\mathrm{V}$；电能表的示数如上图所示；<br>（3）该电热水壶的内部电路图如上图所示；<br>（4）用电热水壶烧水为什么不能灌的太满？因为水热胀冷缩，水受热膨胀溢出有危险等（合理即可）．</p><p><em>点评：</em>本题考查了电流、电阻、实际功率的计算以及电功率公式的灵活应用，关键是理解电能表参数的含义，难点是根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>判断电热丝的连接方式和电路图的设计．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明对家中的一只电热水壶进行了观察和研究，其铭牌如右表：\n 型号 | DSP-19B | \n 电压 | $220\\,\\mathrm{V}$ | \n 功率 | 加热：$1\\,\\mathrm{kW}$\n保温：$40\\,\\mathrm{W}$ | \n 容量 | $1.2\\,\\mathrm{L}$ | \n（1）在额定电压下，保温时通过电热水壶的电流是多少？\n（2）小明经过几次使用后发现，晚间用电高峰时烧开一壶水总比早晨烧开一壶水所用的时间长．他开始进一步研究：晚间，他先观察电能表，记录如下：（$220\\,\\mathrm{V}$ 10（40）A $50\\,\\mathrm{Hz}$ $3200r/kWh$，电能表示数[图]），然后他关闭家中其它用电器，只将电热水壶接入电路中烧开水，发现电能表在$4\\,\\mathrm{min}$内转192转，那么此时电热水壶的实际电压是多少？（ | 10 | \n$=3.162$，保留一位小数）在这种情况下，连续使用该电热水壶$2\\,\\mathrm{h}$后电能表的示数变为 [图]（不要计算过程，直接填表）．[图]\n（3）请你在方框内尝试画出该电热水壶的内部电路图．\n（4）请你就电热水壶再提出一个问题并回答，不能与前面的相同．\n问题：烧水时，壶里的水能不能灌得太满烧水时，壶里的水能不能灌得太满？\n回答：不能，否则水受热膨胀会溢出，可能会引起漏电不能，否则水受热膨胀会溢出，可能会引起漏电．",
+  "answerText": "分析：（1）由电热水壶的铭牌可知额定电压和保温时的功率，根据$P=UI$求出通过电热水壶的电流；\n（2）根据电能表转盘转3200r消耗$1\\,\\mathrm{kW}$?h的电能求出转192r消耗的电能，再根据P=W | \nt | \n求出实际功率，利用P=U2 | \nR | \n求出加热电阻，进一步求出电热水壶的实际电压；再根据$W=Pt$求出连续使用该电热水壶$2\\,\\mathrm{h}$后消耗的电能，然后加上原来的示数即为现在的示数；\n（3）根据P=U2 | \nR | \n可知，电阻小时功率大，即加热时的电阻小；电阻大时功率小，电阻大．根据这个原理画电路图可以有以下情况：两个电阻串联，一个开关与电阻并联，或者两个电阻并联，一个开关与电阻串联；\n（4）认真分析电壶的各部分结构，由电壶的结构联系所的物理规律设置问题及答案．\n解答：解：（1）∵$P=UI$，\n∴I=P保温 | \nU | \n$=$$40\\,\\mathrm{W}$ | \n$220\\,\\mathrm{V}$ | \n$\\approx 0.18\\,\\mathrm{A}$；\n（2）电热水壶$4\\,\\mathrm{min}$内消耗的电能：\n$W_{\\text{实}}=$192r | \n$3200r/k$?Wh | \n$=0.06\\,\\mathrm{kW}$?$h=2.16\\times 10^{5}\\,\\mathrm{J}$，\n电热水壶的实际加热功率：\n$P_{\\text{实}}=$W实 | \nt | \n$=$$0.06\\,\\mathrm{kW}$?h | \n4 | \n60 | \nh | \n$=0.9\\,\\mathrm{kW}=900\\,\\mathrm{W}$，\n∵根据P=U2 | \nR | \n可得，\n∴加热电阻R=U | 2 | \n | \nP加热 | \n$=$($220\\,\\mathrm{V})2$ | \n$1000\\,\\mathrm{W}$ | \n$=48.4\\,\\mathrm{\\Omega }$，\n∴实际电压$U_{\\text{实}}=$ | $P_{\\text{实}}R$ | \n$=$ | $900\\,\\mathrm{W}\\times 48.4\\,\\mathrm{\\Omega }$ | \n$\\approx 208.7\\,\\mathrm{V}$；\n在这种情况下，连续使用该电热水壶$2\\,\\mathrm{h}$消耗的电能：\nW′$=P_{\\text{实}}\\,\\mathrm{t}$′$=0.9\\,\\mathrm{kW}\\times 2\\,\\mathrm{h}=1.8\\,\\mathrm{kW}$?h，\n此时电能表的示数：$389.6\\,\\mathrm{kW}$?$h+1.8\\,\\mathrm{kW}$?$h=391.4\\,\\mathrm{kW}$?h，\n[图]\n（3）两个电阻串联，一个开关与电阻并联，或者两个电阻并联，一个开关与电阻串联，电路图如下图，其它合理亦可：\n[图]\n（4）可以从以下角度进行分析：\n①用电热水壶烧水为什么不能灌的太满？因为水热胀冷缩，水受热膨胀溢出有危险．\n②电热水壶的提手为什么用胶木的？因为胶木是绝缘体和热的不良导体．\n③电源插头处为什么用较好的绝缘材料？防止漏电等（合理即可）\n答：（1）在额定电压下，保温时通过电热水壶的电流约为$0.18\\,\\mathrm{A}$；\n（2）此时电热水壶的实际电压约为$208.7\\,\\mathrm{V}$；电能表的示数如上图所示；\n（3）该电热水壶的内部电路图如上图所示；\n（4）用电热水壶烧水为什么不能灌的太满？因为水热胀冷缩，水受热膨胀溢出有危险等（合理即可）．\n点评：本题考查了电流、电阻、实际功率的计算以及电功率公式的灵活应用，关键是理解电能表参数的含义，难点是根据P=U2 | \nR | \n判断电热丝的连接方式和电路图的设计．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201304/58/6260b24a.png",
+      "local": "images/5c/5cb913ed3c2583f53115e9a87f1f36348802f69e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201304/58/d7894caf.png",
+      "local": "images/f4/f4ec97ae923bf2de08441f1b04fa03af2f637c62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201304/58/c1c0bfe6.png",
+      "local": "images/98/981d8b86a1bb8c05a90d61d3d0083a86c5ee5c48.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201304/58/385ec2e7.png",
+      "local": "images/14/148ae7f95d68f9d401751723ea2b21be8a0a3f80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/3/2354d759.png",
+      "local": "images/09/09bea111b25552d02176a6a3d61720aabb8915f5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_18926f7bc328008ad97b6dd4d8a5da58",
+  "textHash": "f3cc5b3dfb7272c5760c",
+  "crawledAt": "2026-12-11T14:08:04.673Z"
+}

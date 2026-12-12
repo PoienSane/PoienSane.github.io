@@ -1,0 +1,69 @@
+{
+  "id": "fbc5b8364981dd363d7cb66026a8094f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样，电源电压及灯丝电阻保持不变，滑动变阻器最大阻值为$100\\,\\mathrm{\\Omega }$，电流表的量程为0～$0.6\\,\\mathrm{A}$，电压表的量程为0～$15\\,\\mathrm{V}$．只闭合开关S、S2，移动滑片P的过程中，电流表示数与滑动变阻器连入电路的阻值变化关系如图乙所示，当滑片P在某一位置时，电流表的示数为I1，电压表示数为$3\\,\\mathrm{V}$；只闭合开关S、S1，滑片P移动到另一位置时，电流表示数比I1减小了$0.2\\,\\mathrm{A}$，滑动变阻器连入电路的阻值是定值电阻R0阻值的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_ST/SYS201906060821016423958205_ST.001.png\" width=\"13\" height=\"35\" class=\"math-img\">倍，求：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_ST/SYS201906060821016423958205_ST.002.png\" width=\"293\" height=\"127\"></p><p>（1）灯泡正常工作时的电阻；</p><p>（2）电流表示数I1；</p><p>（3）电源电压；</p><p>（4）只闭合开关S、S1，在保证电流表、电压表和灯泡都安全的情况下，求滑动变阻器连入电路中的阻值变化范围。</p>",
+  "options": [],
+  "answer": "（1）$12\\,\\mathrm{\\Omega }$；（2）$0.5\\,\\mathrm{A}$；（3）$18\\,\\mathrm{V}$；（4）$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$。",
+  "analysis": "【解析】</p><p>（1）知道灯泡的额定电压和额定功率，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">求出其电阻值；</p><p>（2）只闭合开关S、S2，变阻器R与R0串联，电压表测量R两端的电压，由图象乙可知，当电流表示数为I1时，滑动变阻器连入电路的阻值为$6\\,\\mathrm{\\Omega }$；根据欧姆定律即可求出电流表示数I1；</p><p>（3）只闭合开关S、S1，变阻器R与L串联，滑片P移动到另一位置时，根据电流表的示数变化求出此时的电流I2，根据串联电路的分压特点和欧姆定律表示出变阻器R与L串联和变阻器R与R0串联的电源电压；联立方程即可求出；</p><p>（4）只闭合开关S、S1，变阻器R与L串联，根据电流表和灯泡的正常工作电流得出电路中的最大电流，然后根据串联电路的分压特点和欧姆定律求出滑动变阻器连入电路中的最小阻值；</p><p>根据电压表的量程和串联电路的分压特点求出此时灯泡两端的最小电压，根据欧姆定律求出最小电流，然后根据欧姆定律求出滑动变阻器连入电路中的最大阻值。</p><p>解：</p><p>（1）由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">得，小灯泡正常工作时的电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.002.png\" width=\"183\" height=\"42\">；</p><p>（2）只闭合开关S、S2，变阻器R与R0串联，电压表测滑动变阻器两端的电压，当滑片P在某一位置时，由图象乙可知，当电流表示数为I1时，滑动变阻器连入电路的阻值为$6\\,\\mathrm{\\Omega }$，</p><p>则此时电流表的示数：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.003.png\" width=\"145\" height=\"38\" class=\"math-img\">；</p><p>（3）只闭合开关S、S1，变阻器R与L串联，滑片P移动到另一位置时，已知电流表示数比I1减小了$0.2\\,\\mathrm{A}$，</p><p>则此时的电流：I2＝I1﹣$0.2\\,\\mathrm{A}$＝$0.5\\,\\mathrm{A}$﹣$0.2\\,\\mathrm{A}$＝$0.3\\,\\mathrm{A}$；</p><p>根据串联电路中总电压等于各分电压之和以及欧姆定律可得电源电压：</p><p>U＝I2（R滑′+RL）＝$0.3\\,\\mathrm{A}\\times$（<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.004.png\" width=\"9\" height=\"33\" class=\"math-img\">$R0+12\\,\\mathrm{\\Omega }$）﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣①</p><p>只闭合开关S、S2，变阻器R与R0串联时，电源电压：</p><p>U＝$U_{\\text{滑}}+I1R0$＝$3\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R0$﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣②</p><p>联立①②解得：R0＝$30\\,\\mathrm{\\Omega }$，</p><p>则电源电压：U＝$3\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R0$＝$3\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }$＝$18\\,\\mathrm{V}$。</p><p>（4）由P＝UI可得，灯泡的额定电流：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.005.png\" width=\"149\" height=\"38\" class=\"math-img\">，</p><p>因串联电路中各处的电流相等，且灯泡的额定电流为$0.5\\,\\mathrm{A}$，电流表的量程为0～$0.6\\,\\mathrm{A}$，</p><p>所以，电路中的最大电流为Imax＝$0.5\\,\\mathrm{A}$，</p><p>此时电路中的总电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.006.png\" width=\"166\" height=\"35\">，</p><p>因串联电路中总电阻等于各分电阻之和，所以，滑动变阻器接入电路中的最小阻值：</p><p>Rmin＝R总﹣RL＝$36\\,\\mathrm{\\Omega }$﹣$12\\,\\mathrm{\\Omega }$＝$24\\,\\mathrm{\\Omega }$；</p><p>由于电压表的量程为0～$15\\,\\mathrm{V}$，则当电压表的示数为$15\\,\\mathrm{V}$时，变阻器接入电路中的电阻最大，</p><p>因串联电路中总电压等于各分电压之和，</p><p>所以，此时灯泡两端的电压：</p><p>ULmin＝U﹣U滑大＝$18\\,\\mathrm{V}$﹣$15\\,\\mathrm{V}$＝$3\\,\\mathrm{V}$，</p><p>电路中的电流：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.007.png\" width=\"188\" height=\"38\">，</p><p>滑动变阻器接入电路中的最大阻值：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.008.png\" width=\"190\" height=\"38\">，</p><p>故滑动变阻器R2接入电路的阻值范围为$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$。</p><p>答：（1）灯泡正常工作时的电阻为$12\\,\\mathrm{\\Omega }$；</p><p>（2）电流表示数I1＝$0.5\\,\\mathrm{A}$；</p><p>（3）电源电压为$18\\,\\mathrm{V}$；</p><p>（4）滑动变阻器连入电路中的阻值变化范围为$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的字样，电源电压及灯丝电阻保持不变，滑动变阻器最大阻值为$100\\,\\mathrm{\\Omega }$，电流表的量程为0～$0.6\\,\\mathrm{A}$，电压表的量程为0～$15\\,\\mathrm{V}$．只闭合开关S、S2，移动滑片P的过程中，电流表示数与滑动变阻器连入电路的阻值变化关系如图乙所示，当滑片P在某一位置时，电流表的示数为I1，电压表示数为$3\\,\\mathrm{V}$；只闭合开关S、S1，滑片P移动到另一位置时，电流表示数比I1减小了$0.2\\,\\mathrm{A}$，滑动变阻器连入电路的阻值是定值电阻R0阻值的[图]倍，求：\n[图]\n（1）灯泡正常工作时的电阻；\n（2）电流表示数I1；\n（3）电源电压；\n（4）只闭合开关S、S1，在保证电流表、电压表和灯泡都安全的情况下，求滑动变阻器连入电路中的阻值变化范围。",
+  "answerText": "（1）$12\\,\\mathrm{\\Omega }$；（2）$0.5\\,\\mathrm{A}$；（3）$18\\,\\mathrm{V}$；（4）$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$。 【解析】\n（1）知道灯泡的额定电压和额定功率，根据[图]求出其电阻值；\n（2）只闭合开关S、S2，变阻器R与R0串联，电压表测量R两端的电压，由图象乙可知，当电流表示数为I1时，滑动变阻器连入电路的阻值为$6\\,\\mathrm{\\Omega }$；根据欧姆定律即可求出电流表示数I1；\n（3）只闭合开关S、S1，变阻器R与L串联，滑片P移动到另一位置时，根据电流表的示数变化求出此时的电流I2，根据串联电路的分压特点和欧姆定律表示出变阻器R与L串联和变阻器R与R0串联的电源电压；联立方程即可求出；\n（4）只闭合开关S、S1，变阻器R与L串联，根据电流表和灯泡的正常工作电流得出电路中的最大电流，然后根据串联电路的分压特点和欧姆定律求出滑动变阻器连入电路中的最小阻值；\n根据电压表的量程和串联电路的分压特点求出此时灯泡两端的最小电压，根据欧姆定律求出最小电流，然后根据欧姆定律求出滑动变阻器连入电路中的最大阻值。\n解：\n（1）由[图]得，小灯泡正常工作时的电阻：[图]；\n（2）只闭合开关S、S2，变阻器R与R0串联，电压表测滑动变阻器两端的电压，当滑片P在某一位置时，由图象乙可知，当电流表示数为I1时，滑动变阻器连入电路的阻值为$6\\,\\mathrm{\\Omega }$，\n则此时电流表的示数：[图]；\n（3）只闭合开关S、S1，变阻器R与L串联，滑片P移动到另一位置时，已知电流表示数比I1减小了$0.2\\,\\mathrm{A}$，\n则此时的电流：I2＝I1﹣$0.2\\,\\mathrm{A}$＝$0.5\\,\\mathrm{A}$﹣$0.2\\,\\mathrm{A}$＝$0.3\\,\\mathrm{A}$；\n根据串联电路中总电压等于各分电压之和以及欧姆定律可得电源电压：\nU＝I2（R滑′+RL）＝$0.3\\,\\mathrm{A}\\times$（[图]$R0+12\\,\\mathrm{\\Omega }$）﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣①\n只闭合开关S、S2，变阻器R与R0串联时，电源电压：\nU＝$U_{\\text{滑}}+I1R0$＝$3\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R0$﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣﹣②\n联立①②解得：R0＝$30\\,\\mathrm{\\Omega }$，\n则电源电压：U＝$3\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R0$＝$3\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }$＝$18\\,\\mathrm{V}$。\n（4）由P＝UI可得，灯泡的额定电流：\n[图]，\n因串联电路中各处的电流相等，且灯泡的额定电流为$0.5\\,\\mathrm{A}$，电流表的量程为0～$0.6\\,\\mathrm{A}$，\n所以，电路中的最大电流为Imax＝$0.5\\,\\mathrm{A}$，\n此时电路中的总电阻：[图]，\n因串联电路中总电阻等于各分电阻之和，所以，滑动变阻器接入电路中的最小阻值：\nRmin＝R总﹣RL＝$36\\,\\mathrm{\\Omega }$﹣$12\\,\\mathrm{\\Omega }$＝$24\\,\\mathrm{\\Omega }$；\n由于电压表的量程为0～$15\\,\\mathrm{V}$，则当电压表的示数为$15\\,\\mathrm{V}$时，变阻器接入电路中的电阻最大，\n因串联电路中总电压等于各分电压之和，\n所以，此时灯泡两端的电压：\nULmin＝U﹣U滑大＝$18\\,\\mathrm{V}$﹣$15\\,\\mathrm{V}$＝$3\\,\\mathrm{V}$，\n电路中的电流：\n[图]，\n滑动变阻器接入电路中的最大阻值：\n[图]，\n故滑动变阻器R2接入电路的阻值范围为$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$。\n答：（1）灯泡正常工作时的电阻为$12\\,\\mathrm{\\Omega }$；\n（2）电流表示数I1＝$0.5\\,\\mathrm{A}$；\n（3）电源电压为$18\\,\\mathrm{V}$；\n（4）滑动变阻器连入电路中的阻值变化范围为$24\\,\\mathrm{\\Omega }$～$60\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_ST/SYS201906060821016423958205_ST.001.png",
+      "local": "images/8e/8ea0b5ea106caf7609429637f18e36af437a37be.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_ST/SYS201906060821016423958205_ST.002.png",
+      "local": "images/b8/b8a12baafda49906a27c7ccc676c1d0f412f79cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.001.png",
+      "local": "images/5b/5bfb8b9095289eaecc2fe0a7737b550af3de27bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.002.png",
+      "local": "images/d4/d4328f959d62bba8a9b143b50e905a843453d453.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.003.png",
+      "local": "images/70/70bc10efff67c5b1f76751d885aa64779564430e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.004.png",
+      "local": "images/29/29b59e3064d3453540dad14e90061be78844011d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.005.png",
+      "local": "images/3f/3f26906f492ce69db23b8245e014ac67c1b3d202.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.006.png",
+      "local": "images/e9/e97438d4e72c00e65094c75dab15b929b1d5f886.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.007.png",
+      "local": "images/b2/b232e6e2cf16e28eb7a10985f748d6267fdc7d29.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/06/08/93011a2c/SYS201906060821016423958205_DA/SYS201906060821016423958205_DA.008.png",
+      "local": "images/51/513e65297a2348797c37a92ccba8088c193f1074.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fbc5b8364981dd363d7cb66026a8094f",
+  "textHash": "ae77387c682435060d2a",
+  "crawledAt": "2026-12-11T14:08:47.569Z"
+}

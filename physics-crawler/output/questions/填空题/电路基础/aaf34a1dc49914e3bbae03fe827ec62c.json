@@ -1,0 +1,33 @@
+{
+  "id": "aaf34a1dc49914e3bbae03fe827ec62c",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年安徽省宿州市萧县中考物理模拟试卷（一）（解析版）",
+  "year": "2010",
+  "province": "安徽",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "定值电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$分别标有“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”和“$20\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”的字样，现将它们串联起来接到某电源两端，为了不损坏电阻，该电源电压不能超过 <u> </u>V；若将它们并联起来，在不损坏电阻的情况下，干路上最大电流是 <u> </u>A．",
+  "options": [],
+  "answer": "<em>分析：</em>串联电路处处电流相等；为了不损坏电阻，比较两电阻允许通过的最大电流，选其中较小的电流；然后根据串联电路电阻的特点求出总电阻，再利用$U=IR$即可求出电源电压的最大值；<br>并联电路两端电压相等；为了不损坏电阻，根据$U=IR$分别求出各电阻两端允许的最大电压，然后比较，选其中较小的电压，再利用I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212880607385/SYS201310240921288060738014_DA/0.png\">分别求出各支路电流，最后利用并联电路电流的特点求出干路上允许的最大电流．<br><em>解答：</em>解：$I_{1}=1\\,\\mathrm{A}$，$I_{2}=0.5\\,\\mathrm{A}$<br>∵$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$<br>∴串联电路中的电流为$0.5\\,\\mathrm{A}$；<br>因此串联电路两端的电压为 $U=I_{2}$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=15\\,\\mathrm{V}$；<br>$U_{1}=I_{1}R_{1}=1\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$，$U_{2}=I_{2}R_{2}=0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$<br>∵$U_{1}=U_{2}$<br>∴并联电路两端的电压为$10\\,\\mathrm{V}$<br>故并联电路中干路上允许的最大电流为 $I=I_{1}+I_{2}=1\\,\\mathrm{A}+0.5\\,\\mathrm{A}=1.5\\,\\mathrm{A}$．<br>故答案为 $15\\,\\mathrm{V}$，$1.5\\,\\mathrm{A}$．<br><em>点评：</em>本题考查串并联电路电压和电流的特点以及欧姆定律计算公式的灵活应用情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "定值电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$分别标有“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”和“$20\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”的字样，现将它们串联起来接到某电源两端，为了不损坏电阻，该电源电压不能超过 V；若将它们并联起来，在不损坏电阻的情况下，干路上最大电流是 A．",
+  "answerText": "分析：串联电路处处电流相等；为了不损坏电阻，比较两电阻允许通过的最大电流，选其中较小的电流；然后根据串联电路电阻的特点求出总电阻，再利用$U=IR$即可求出电源电压的最大值；\n并联电路两端电压相等；为了不损坏电阻，根据$U=IR$分别求出各电阻两端允许的最大电压，然后比较，选其中较小的电压，再利用I=[图]分别求出各支路电流，最后利用并联电路电流的特点求出干路上允许的最大电流．\n解答：解：$I_{1}=1\\,\\mathrm{A}$，$I_{2}=0.5\\,\\mathrm{A}$\n∵$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$\n∴串联电路中的电流为$0.5\\,\\mathrm{A}$；\n因此串联电路两端的电压为 $U=I_{2}$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=15\\,\\mathrm{V}$；\n$U_{1}=I_{1}R_{1}=1\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$，$U_{2}=I_{2}R_{2}=0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$\n∵$U_{1}=U_{2}$\n∴并联电路两端的电压为$10\\,\\mathrm{V}$\n故并联电路中干路上允许的最大电流为 $I=I_{1}+I_{2}=1\\,\\mathrm{A}+0.5\\,\\mathrm{A}=1.5\\,\\mathrm{A}$．\n故答案为 $15\\,\\mathrm{V}$，$1.5\\,\\mathrm{A}$．\n点评：本题考查串并联电路电压和电流的特点以及欧姆定律计算公式的灵活应用情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409212880607385/SYS201310240921288060738014_DA/0.png",
+      "local": "images/e8/e8e6388376d434a0cb923832a69145f25ac29539.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aaf34a1dc49914e3bbae03fe827ec62c",
+  "textHash": "5e0ad3d1029b5370a83a",
+  "crawledAt": "2026-12-11T13:51:57.470Z"
+}

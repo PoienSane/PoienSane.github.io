@@ -1,0 +1,53 @@
+{
+  "id": "b429ca70706f8d6aed7c706e3ba2fbf5",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年湖南省长沙市中考物理模拟试卷（七）（解析版）",
+  "year": "2009",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示为伏安法测小灯泡（额定电压为$2.5\\,\\mathrm{V}$）的电阻实物连接图．<br>（1）在框内画出该实验的电路图<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_ST/images0.png\"><br>（2）在某次实验时，电流表和电压表示数如图所示，其电流表示数为______A，此时小灯泡的电阻为______$\\Omega$．<br>（3）改变滑动变阻器的位置，多测几组数据记录如下，分析表中的数据可知______． <table><tbody><tr><td>实验次数</td><td>$U/V$</td><td>$I/A$</td></tr><tr><td>1</td><td>2.5</td><td>0.5</td></tr><tr><td>2</td><td>2.0</td><td>0.3</td></tr><tr><td>3</td><td>1.2</td><td>0.19</td></tr><tr><td>4</td><td>0.7</td><td>0.15</td></tr><tr><td>5</td><td>0.2</td><td>0.09</td></tr></tbody></table><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从测量小灯泡电阻的实物图中可以看出，灯泡与滑动变阻器、电流表串联，电压表测量灯泡的电压．<br>（2）先根据电流表和电压表的量程、分度值以及指针位置读出电流值和电压值，然后根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/0.png\">求出灯泡的电阻．<br>（3）根据表中电压和电流可以发现，其比值不相等，说明灯丝的电阻在发生改变．<br><em>解答：</em>解：（1）灯泡与滑动变阻器、电流表串联，电压表并联在灯泡两端，开关控制整个电路，电路图如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/images1.png\"><br>（2）电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，电流表示数为$0.5\\,\\mathrm{A}$；<br>电压表的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{A}$，电压表示数为$2.5\\,\\mathrm{V}$；<br>则灯丝的电阻为 R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/2.png\">$=5\\,\\mathrm{\\Omega }$；<br>故答案为：$0.5\\,\\mathrm{A}$；$5\\,\\mathrm{\\Omega }$．<br>（3）从表中数据可以看出，电压值和电流值的比值不是定值，因此灯丝的电阻随温度的改变而改变．<br><em>点评：</em>本题考查根据实物图画电路图、电压表和电流表的读数以及灯丝电阻与温度的关系，难点是根据表中数据分析灯丝电阻与温度有关．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示为伏安法测小灯泡（额定电压为$2.5\\,\\mathrm{V}$）的电阻实物连接图．\n（1）在框内画出该实验的电路图\n[图]\n（2）在某次实验时，电流表和电压表示数如图所示，其电流表示数为______A，此时小灯泡的电阻为______$\\Omega$．\n（3）改变滑动变阻器的位置，多测几组数据记录如下，分析表中的数据可知______． 实验次数 | $U/V$ | $I/A$ | \n1 | 2.5 | 0.5 | \n2 | 2.0 | 0.3 | \n3 | 1.2 | 0.19 | \n4 | 0.7 | 0.15 | \n5 | 0.2 | 0.09 | \n[图]",
+  "answerText": "分析：（1）从测量小灯泡电阻的实物图中可以看出，灯泡与滑动变阻器、电流表串联，电压表测量灯泡的电压．\n（2）先根据电流表和电压表的量程、分度值以及指针位置读出电流值和电压值，然后根据R=[图]求出灯泡的电阻．\n（3）根据表中电压和电流可以发现，其比值不相等，说明灯丝的电阻在发生改变．\n解答：解：（1）灯泡与滑动变阻器、电流表串联，电压表并联在灯泡两端，开关控制整个电路，电路图如图所示：\n[图]\n（2）电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，电流表示数为$0.5\\,\\mathrm{A}$；\n电压表的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{A}$，电压表示数为$2.5\\,\\mathrm{V}$；\n则灯丝的电阻为 R=[图]$=$[图]$=5\\,\\mathrm{\\Omega }$；\n故答案为：$0.5\\,\\mathrm{A}$；$5\\,\\mathrm{\\Omega }$．\n（3）从表中数据可以看出，电压值和电流值的比值不是定值，因此灯丝的电阻随温度的改变而改变．\n点评：本题考查根据实物图画电路图、电压表和电流表的读数以及灯丝电阻与温度的关系，难点是根据表中数据分析灯丝电阻与温度有关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_ST/images0.png",
+      "local": "images/50/508e86df57e22fb8c367ef5f626361f509171832.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_ST/images1.png",
+      "local": "images/15/15c0506fc7c541fcf8e0e9494adcc65509a69e4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/0.png",
+      "local": "images/0b/0ba2f9aae51b65ef4e951f3a571ce95f0d8005d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/images1.png",
+      "local": "images/dd/ddb5a3fb1dca5bae7cfdcfea73334a825422dd90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/1.png",
+      "local": "images/7f/7f1d73f909744fc8633a52b8209ef6ef5084d00b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161021_DA/2.png",
+      "local": "images/4b/4b2c8738a08c37f72e0494700efe1871a9c701f2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b429ca70706f8d6aed7c706e3ba2fbf5",
+  "textHash": "4bc11ee8a8156ffbd881",
+  "crawledAt": "2026-12-11T14:03:56.765Z"
+}

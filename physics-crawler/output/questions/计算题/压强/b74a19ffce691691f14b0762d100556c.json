@@ -1,0 +1,33 @@
+{
+  "id": "b74a19ffce691691f14b0762d100556c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "2．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201510/25/7525cda4.png\">电动自行车以其环保、快捷、轻便的优势成为家庭常用的交通工具．如图所示这辆电动自行车的质量为$60\\,\\mathrm{kg}$，每个车轮与地面的接触面积为$100\\,\\mathrm{cm^{2}}$，车胎能承受的最大压强为$2\\times 10^{5}\\,\\mathrm{Pa}$．<br>（1）该车的重量是多少N？<br>（2）该车的最大载重量是多少N？",
+  "options": [],
+  "answer": "<b>分析</b> （1）物体所受重力与质量成正比；<br>（2）知道车胎能承受的最大压强和两个车轮与地面的总接触面积，可利用公式$F=pS$计算出车胎能承受的最大压力，而物体对水平面的压力等于物体的重力，又知道电动车自身的重量，从而可以计算出该车的最大载重量．</p><p><b>解答</b> 解：<br>（1）由g=$\\frac{G}{m}$得，自行车所受重力：$G=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$；<br>（2）车胎能承受的最大压强为：$p=2\\times 10^{5}\\,\\mathrm{Pa}$，总接触面积为：$S=2\\times 100\\,\\mathrm{cm^{2}}=0.02\\,\\mathrm{m^{2}}$，<br>由p=$\\frac{F}{S}$得该车车胎能承受的最大压力为：<br>$F=pS=2\\times 10^{5}\\,\\mathrm{Pa}\\times 0.02\\,\\mathrm{m^{2}}=4\\times 10^{3}\\,\\mathrm{N}$，<br>而此时该车车胎能承受的最大重力$G_{\\text{大}}$等于该车车胎能承受的最大压力F，<br>而$G_{\\text{车}}=600\\,\\mathrm{N}$，<br>所以该车的量大载重量为：<br>$G=G_{\\text{大}}-G_{\\text{车}}=4\\times 10^{3}\\,\\mathrm{N}-600\\,\\mathrm{N}=3.4\\times 10^{3}\\,\\mathrm{N}$．<br>答：（1）该车的重量是$600\\,\\mathrm{N}$；（2）该车的最大载重量是$3.4\\times 10^{3}\\,\\mathrm{N}$．</p><p><b>点评</b> 本题考查重力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，还要学会从所给信息中找到有用的数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2．[图]电动自行车以其环保、快捷、轻便的优势成为家庭常用的交通工具．如图所示这辆电动自行车的质量为$60\\,\\mathrm{kg}$，每个车轮与地面的接触面积为$100\\,\\mathrm{cm^{2}}$，车胎能承受的最大压强为$2\\times 10^{5}\\,\\mathrm{Pa}$．\n（1）该车的重量是多少N？\n（2）该车的最大载重量是多少N？",
+  "answerText": "分析 （1）物体所受重力与质量成正比；\n（2）知道车胎能承受的最大压强和两个车轮与地面的总接触面积，可利用公式$F=pS$计算出车胎能承受的最大压力，而物体对水平面的压力等于物体的重力，又知道电动车自身的重量，从而可以计算出该车的最大载重量．\n解答 解：\n（1）由g=$\\frac{G}{m}$得，自行车所受重力：$G=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$；\n（2）车胎能承受的最大压强为：$p=2\\times 10^{5}\\,\\mathrm{Pa}$，总接触面积为：$S=2\\times 100\\,\\mathrm{cm^{2}}=0.02\\,\\mathrm{m^{2}}$，\n由p=$\\frac{F}{S}$得该车车胎能承受的最大压力为：\n$F=pS=2\\times 10^{5}\\,\\mathrm{Pa}\\times 0.02\\,\\mathrm{m^{2}}=4\\times 10^{3}\\,\\mathrm{N}$，\n而此时该车车胎能承受的最大重力$G_{\\text{大}}$等于该车车胎能承受的最大压力F，\n而$G_{\\text{车}}=600\\,\\mathrm{N}$，\n所以该车的量大载重量为：\n$G=G_{\\text{大}}-G_{\\text{车}}=4\\times 10^{3}\\,\\mathrm{N}-600\\,\\mathrm{N}=3.4\\times 10^{3}\\,\\mathrm{N}$．\n答：（1）该车的重量是$600\\,\\mathrm{N}$；（2）该车的最大载重量是$3.4\\times 10^{3}\\,\\mathrm{N}$．\n点评 本题考查重力、压强的计算，关键是公式及其变形的灵活运用，要知道在水平面上压力等于物体自身的重力，还要学会从所给信息中找到有用的数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201510/25/7525cda4.png",
+      "local": "images/2f/2f104ddba6ffcb726e7b885a7f40701d77fc4a6c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b74a19ffce691691f14b0762d100556c",
+  "textHash": "842e71fdbc0abd2c6d99",
+  "crawledAt": "2026-12-11T14:01:39.118Z"
+}

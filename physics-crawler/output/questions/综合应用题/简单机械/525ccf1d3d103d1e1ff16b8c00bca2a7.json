@@ -1,0 +1,81 @@
+{
+  "id": "525ccf1d3d103d1e1ff16b8c00bca2a7",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52866eb93908d.png\">工作人员用如图所示装置打捞水中的物体．第一次提体积$V_{A}=6\\times 10^{-3}\\,\\mathrm{m^{3}}$的物体A在水中匀速上升的过程中（A未露出水面），人对绳子竖直向下的拉力为$\\mathrm{F_{1}}$，人拉力的功率为$\\mathrm{P_{1}}$，绳端的速度为$v_{1}$，机械效率为$\\eta _{1}$；第二次提重为$G_{B}=150\\,\\mathrm{N}$的物体B在水中匀速上升的过程中（B未露出水面），人对绳子竖直向下的拉力为$\\mathrm{F_{2}}$，人拉力的功率为$\\mathrm{P_{2}}$，绳端的速度为$v_{2}$，机械效率为$\\eta _{2}$．已知：功率$\\mathrm{P_{1}}$：$P_{2}=2$：1，$\\eta _{1}$：$\\eta _{2}=3$：2，物体A、B的体积$V_{A}$：$V_{B}=1$：2，重力$G_{A}$：$G_{B}=4$：5，四个滑轮质量相等，忽略绳重、绳与滑轮间摩擦及液体对物体的阻力（g取$10\\,\\mathrm{N/kg}$）．求：<br>（1）物体B所受的浮力$F_{\\text{浮}}$；<br>（2）动滑轮的重$G_{\\text{动}}$；<br>（3）速度$v_{1}$、$v_{2}$的比值．</p>",
+  "options": [],
+  "answer": "解：（1）已知：$V_{A}=6\\times 10^{-3}\\,\\mathrm{m^{3}}$，$V_{A}$：$V_{B}=1$：2，<br>则$V_{B}=2\\times 6\\times 10^{-3}\\,\\mathrm{m^{3}}=0.012\\,\\mathrm{m^{3}}$，<br>根据阿基米德原理可知：<br>物体B在水中所受的浮力$F_{\\text{浮B}}=\\rho _{\\text{水}}gV_{B}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.012\\,\\mathrm{m^{3}}=120\\,\\mathrm{N}$；<br>（2）已知：$G_{B}=150\\,\\mathrm{N}$，$G_{A}$：$G_{B}=4$：5，<br>则$G_{A}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$G_{B}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$\\times 150\\,\\mathrm{N}=120\\,\\mathrm{N}$；<br>物体A在水中所受的浮力$F_{\\text{浮A}}=\\rho _{\\text{水}}gV_{A}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 6\\times 10^{-3}\\,\\mathrm{m^{3}}=60\\,\\mathrm{N}$；<br>分析滑轮组的装置可知：因动滑轮M是3股绳子承担，所以动滑轮M和提升物体升高h时，动滑轮E上升的高度为$3\\,\\mathrm{h}$，<br>∵忽略绳重、绳与滑轮间摩擦及液体对物体的阻力时，<br>滑轮组的额外功就是因提升动滑轮M和E而产生的；<br>即$W_{\\text{额}}=G_{\\text{动}}\\,\\mathrm{h}+G_{\\text{动}}3\\,\\mathrm{h}=4G_{\\text{动}}\\,\\mathrm{h}$<br>∴根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/239060.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/293317.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/293318.png\">得：<br>$\\eta _{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/293319.png\">，$\\eta _{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/293320.png\"><br>∵$\\eta _{1}$：$\\eta _{2}=3$：2<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/293319.png\">：<img src=\"https://thumb.zyjl.cn/pic5/latex/293320.png\">$=3$：2，<br>即：<img src=\"https://thumb.zyjl.cn/pic5/latex/293321.png\">：<img src=\"https://thumb.zyjl.cn/pic5/latex/293322.png\">$=3$：2，<br>解得：$G_{\\text{动}}=15\\,\\mathrm{N}$．<br>（3）提升物体时，动滑轮E受力分析：重力、滑轮组CM对动滑轮E的向下拉力F′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">（$G-F_{\\text{浮}}+G_{\\text{动}}$）和向上的两股绳子的拉力F，则根据动滑轮E受力平衡得：<br>$2\\,\\mathrm{F}=G_{\\text{动}}+F$′，<br>所以，F=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（$G_{\\text{动}}+F$′）$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（$G_{\\text{动}}+$<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">（$G-F_{\\text{浮}}+G_{\\text{动}}$））$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7.png\">（$G-F_{\\text{浮}}+5G_{\\text{动}}$）<br>则据此可知：<br>$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7.png\">（$G_{A}-F_{\\text{浮A}}+5G_{\\text{动}}$）$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7.png\">（$120\\,\\mathrm{N}-60\\,\\mathrm{N}+5\\times 15\\,\\mathrm{N}$）$=22.5\\,\\mathrm{N}$<br><br>$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7.png\">（$G_{B}-F_{\\text{浮B}}+5G_{\\text{动}}$）$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7.png\">（$150\\,\\mathrm{N}-120\\,\\mathrm{N}+5\\times 15\\,\\mathrm{N}$）$=17.5\\,\\mathrm{N}$<br>∵$P_{1}=F_{1}v_{1}$，$P_{2}=F_{2}v_{2}$，$\\mathrm{P_{1}}$：$P_{2}=2$：1，<br>∴$F_{1}v_{1}$：$F_{2}v_{2}=2$：1，<br>即：$22.5\\,\\mathrm{N}$?$v_{1}$：$17.5\\,\\mathrm{N}$?$v_{2}=2$：1<br>解得：$v_{1}$：$v_{2}=14$：9．<br>答：（1）物体B所受的浮力$F_{\\text{浮}}$为$120\\,\\mathrm{N}$；<br>（2）动滑轮的重$G_{\\text{动}}$为$15\\,\\mathrm{N}$；<br>（3）速度$v_{1}$、$v_{2}$的比值为14：9．<br>分析：（1）根据物体A、B的体积之比求出$V_{B}$，然后根据阿基米德原理求物体B所受的浮力$F_{\\text{浮}}$；<br>（2）首先根据$G_{A}$：$G_{B}$的比值和$G_{B}$的值求出$G_{A}$，然后根据根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/239060.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/293317.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/293318.png\">列出等式，解之即可；<br>（3）根据物体和动滑轮的重力求出两次提升物体时的人对绳子竖直向下的拉力，最后根据公式$P=Fv$和$\\mathrm{P_{1}}$：$\\mathrm{P_{2}}$的值列出等式，解之即可．<br>点评：本题考查浮力、功率的计算，关键是对滑轮组的分析和公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">变形的灵活运用，难点是提升物体时对动滑轮M和E的受力分析，充分利用已知量列出等式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]工作人员用如图所示装置打捞水中的物体．第一次提体积$V_{A}=6\\times 10^{-3}\\,\\mathrm{m^{3}}$的物体A在水中匀速上升的过程中（A未露出水面），人对绳子竖直向下的拉力为$\\mathrm{F_{1}}$，人拉力的功率为$\\mathrm{P_{1}}$，绳端的速度为$v_{1}$，机械效率为$\\eta _{1}$；第二次提重为$G_{B}=150\\,\\mathrm{N}$的物体B在水中匀速上升的过程中（B未露出水面），人对绳子竖直向下的拉力为$\\mathrm{F_{2}}$，人拉力的功率为$\\mathrm{P_{2}}$，绳端的速度为$v_{2}$，机械效率为$\\eta _{2}$．已知：功率$\\mathrm{P_{1}}$：$P_{2}=2$：1，$\\eta _{1}$：$\\eta _{2}=3$：2，物体A、B的体积$V_{A}$：$V_{B}=1$：2，重力$G_{A}$：$G_{B}=4$：5，四个滑轮质量相等，忽略绳重、绳与滑轮间摩擦及液体对物体的阻力（g取$10\\,\\mathrm{N/kg}$）．求：\n（1）物体B所受的浮力$F_{\\text{浮}}$；\n（2）动滑轮的重$G_{\\text{动}}$；\n（3）速度$v_{1}$、$v_{2}$的比值．",
+  "answerText": "解：（1）已知：$V_{A}=6\\times 10^{-3}\\,\\mathrm{m^{3}}$，$V_{A}$：$V_{B}=1$：2，\n则$V_{B}=2\\times 6\\times 10^{-3}\\,\\mathrm{m^{3}}=0.012\\,\\mathrm{m^{3}}$，\n根据阿基米德原理可知：\n物体B在水中所受的浮力$F_{\\text{浮B}}=\\rho _{\\text{水}}gV_{B}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.012\\,\\mathrm{m^{3}}=120\\,\\mathrm{N}$；\n（2）已知：$G_{B}=150\\,\\mathrm{N}$，$G_{A}$：$G_{B}=4$：5，\n则$G_{A}=$[图]$G_{B}=$[图]$\\times 150\\,\\mathrm{N}=120\\,\\mathrm{N}$；\n物体A在水中所受的浮力$F_{\\text{浮A}}=\\rho _{\\text{水}}gV_{A}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 6\\times 10^{-3}\\,\\mathrm{m^{3}}=60\\,\\mathrm{N}$；\n分析滑轮组的装置可知：因动滑轮M是3股绳子承担，所以动滑轮M和提升物体升高h时，动滑轮E上升的高度为$3\\,\\mathrm{h}$，\n∵忽略绳重、绳与滑轮间摩擦及液体对物体的阻力时，\n滑轮组的额外功就是因提升动滑轮M和E而产生的；\n即$W_{\\text{额}}=G_{\\text{动}}\\,\\mathrm{h}+G_{\\text{动}}3\\,\\mathrm{h}=4G_{\\text{动}}\\,\\mathrm{h}$\n∴根据$\\eta =$[图]$=$[图]$=$[图]$=$[图]得：\n$\\eta _{1}=$[图]，$\\eta _{2}=$[图]\n∵$\\eta _{1}$：$\\eta _{2}=3$：2\n∴[图]：[图]$=3$：2，\n即：[图]：[图]$=3$：2，\n解得：$G_{\\text{动}}=15\\,\\mathrm{N}$．\n（3）提升物体时，动滑轮E受力分析：重力、滑轮组CM对动滑轮E的向下拉力F′$=$[图]（$G-F_{\\text{浮}}+G_{\\text{动}}$）和向上的两股绳子的拉力F，则根据动滑轮E受力平衡得：\n$2\\,\\mathrm{F}=G_{\\text{动}}+F$′，\n所以，F=[图]（$G_{\\text{动}}+F$′）$=$[图]（$G_{\\text{动}}+$[图]（$G-F_{\\text{浮}}+G_{\\text{动}}$））$=$[图]（$G-F_{\\text{浮}}+5G_{\\text{动}}$）\n则据此可知：\n$F_{1}=$[图]（$G_{A}-F_{\\text{浮A}}+5G_{\\text{动}}$）$=$[图]（$120\\,\\mathrm{N}-60\\,\\mathrm{N}+5\\times 15\\,\\mathrm{N}$）$=22.5\\,\\mathrm{N}$\n$F_{2}=$[图]（$G_{B}-F_{\\text{浮B}}+5G_{\\text{动}}$）$=$[图]（$150\\,\\mathrm{N}-120\\,\\mathrm{N}+5\\times 15\\,\\mathrm{N}$）$=17.5\\,\\mathrm{N}$\n∵$P_{1}=F_{1}v_{1}$，$P_{2}=F_{2}v_{2}$，$\\mathrm{P_{1}}$：$P_{2}=2$：1，\n∴$F_{1}v_{1}$：$F_{2}v_{2}=2$：1，\n即：$22.5\\,\\mathrm{N}$?$v_{1}$：$17.5\\,\\mathrm{N}$?$v_{2}=2$：1\n解得：$v_{1}$：$v_{2}=14$：9．\n答：（1）物体B所受的浮力$F_{\\text{浮}}$为$120\\,\\mathrm{N}$；\n（2）动滑轮的重$G_{\\text{动}}$为$15\\,\\mathrm{N}$；\n（3）速度$v_{1}$、$v_{2}$的比值为14：9．\n分析：（1）根据物体A、B的体积之比求出$V_{B}$，然后根据阿基米德原理求物体B所受的浮力$F_{\\text{浮}}$；\n（2）首先根据$G_{A}$：$G_{B}$的比值和$G_{B}$的值求出$G_{A}$，然后根据根据$\\eta =$[图]$=$[图]$=$[图]$=$[图]列出等式，解之即可；\n（3）根据物体和动滑轮的重力求出两次提升物体时的人对绳子竖直向下的拉力，最后根据公式$P=Fv$和$\\mathrm{P_{1}}$：$\\mathrm{P_{2}}$的值列出等式，解之即可．\n点评：本题考查浮力、功率的计算，关键是对滑轮组的分析和公式$\\eta =$[图]变形的灵活运用，难点是提升物体时对动滑轮M和E的受力分析，充分利用已知量列出等式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52866eb93908d.png",
+      "local": "images/0c/0cccb5da811ec9fa10eb984eb1b549561ee47f01.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/602.png",
+      "local": "images/a1/a154feb98c4b82db0988dc23fd611db92c1d5f38.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18755.png",
+      "local": "images/8a/8af67f68daf3310c62ff08da7b5a13543f64b2b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/239060.png",
+      "local": "images/90/90e5cf19a2d0637870f70f87e5a258543764fe26.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/293317.png",
+      "local": "images/92/9246660f9e110d2a537958e90fe3676939044119.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/293318.png",
+      "local": "images/56/56355fbd54c862f15f1a5ade14eb096a72c8ff19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/293319.png",
+      "local": "images/de/de81255fd651c1b7b1e13d3c6861659c14d48b79.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/293320.png",
+      "local": "images/c7/c77de5be079f0ee32355f90c7adb83e10124c22d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/293321.png",
+      "local": "images/ae/ae58ec4e29e542a84bbe9baeee6d006ea6e97c03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/293322.png",
+      "local": "images/f6/f6b39303fba3572f58d13f7e25947beb0507bf3a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/7.png",
+      "local": "images/b2/b222d8445a82eae8ff4a65377418168075050f26.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 99,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_525ccf1d3d103d1e1ff16b8c00bca2a7",
+  "textHash": "19bf64bb89c9272edb27",
+  "crawledAt": "2026-12-11T14:07:47.283Z"
+}

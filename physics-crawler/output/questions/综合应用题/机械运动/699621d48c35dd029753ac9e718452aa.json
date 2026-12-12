@@ -1,0 +1,33 @@
+{
+  "id": "699621d48c35dd029753ac9e718452aa",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201207/28/71e0a4bb.png\">（2013?下关区一模）如图所示是某型号的水陆两用坦克，它的车体比普通坦克要大，呈船形，既能在陆地行驶，也能在水中浮动．该水陆两用坦克的总质量是22t，每条履带的触地面积是$2\\,\\mathrm{m^{2}}$，发动机功率是$420\\,\\mathrm{kW}$，水上最大速度$14\\,\\mathrm{km/h}$，陆地最大速度$54\\,\\mathrm{km/h}$．请根据以上信息解答下列问题：（$g=10\\,\\mathrm{N/kg}$）<br>（1）停在水平地面上时，它对地面的压强多大？<br>（2）在水上航行时，它排开的水的体积是多少$m^{3}$？<br>（3）在陆地上以最大速度匀速行驶时，坦克受到的阻力是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）坦克在水平面上，对地面的压力等于自身的重力，根据公式p=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>可求坦克对地面的压强．<br>（2）坦克在水中漂浮时，受到的浮力和自身的重力相等，然后根据阿基米德原理求出它排开的水的体积；<br>（3）根据$P=Fv$的变形式求出坦克以最大速度匀速行驶时的牵引力，然后根据二力平衡条件求出受到的阻力．</p><p><em>解答：</em>解：（1）停在水平地面上时，坦克对地面的压力：<br>$F=G=mg=22\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.2\\times 10^{5}\\,\\mathrm{N}$，<br>坦克对地面的压强：<br>p=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.2\\times 105\\,\\mathrm{N}$</td></tr><tr><td>$2\\times 2\\,\\mathrm{m}2$</td></tr></tbody></table>$=5.5\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）∵坦克漂浮，<br>∴在水中受到的浮力$F_{\\text{浮}}=G=2.2\\times 10^{5}\\,\\mathrm{N}$，<br>排开水的体积：<br>$V_{\\text{排}}=$<table><tbody><tr><td>F浮</td></tr><tr><td>$\\rho g$</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.2\\times 105\\,\\mathrm{N}$</td></tr><tr><td>$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=22\\,\\mathrm{m^{3}}$；<br>（3）在陆地上以最大速度匀速行驶时，<br>∵牵引力和阻力是一对平衡力，<br>∴坦克受到的阻力：<br>$f=F=$<table><tbody><tr><td>P</td></tr><tr><td>v</td></tr></tbody></table>$=$<table><tbody><tr><td>$420\\times 103\\,\\mathrm{W}$</td></tr><tr><td><table><tbody><tr><td>54</td></tr><tr><td>3.6</td></tr></tbody></table>$m/s$</td></tr></tbody></table>$=2.8\\times 10^{4}\\,\\mathrm{N}$．<br>答：（1）停在水平地面上时，它对地面的压强为$5.5\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）在水上航行时，它排开的水的体积是$22\\,\\mathrm{m^{3}}$；<br>（3）在陆地上以最大速度匀速行驶时，坦克受到的阻力是$2.8\\times 10^{4}\\,\\mathrm{N}$．</p><p><em>点评：</em>本题考查浮力、压强、牵引力等的计算，关键是公式及其变形的灵活运用，要知道在水平面上物体对地面的压力等于物体自身的重力，解题过程中还要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?下关区一模）如图所示是某型号的水陆两用坦克，它的车体比普通坦克要大，呈船形，既能在陆地行驶，也能在水中浮动．该水陆两用坦克的总质量是22t，每条履带的触地面积是$2\\,\\mathrm{m^{2}}$，发动机功率是$420\\,\\mathrm{kW}$，水上最大速度$14\\,\\mathrm{km/h}$，陆地最大速度$54\\,\\mathrm{km/h}$．请根据以上信息解答下列问题：（$g=10\\,\\mathrm{N/kg}$）\n（1）停在水平地面上时，它对地面的压强多大？\n（2）在水上航行时，它排开的水的体积是多少$m^{3}$？\n（3）在陆地上以最大速度匀速行驶时，坦克受到的阻力是多大？",
+  "answerText": "分析：（1）坦克在水平面上，对地面的压力等于自身的重力，根据公式p=F | \ns | \n可求坦克对地面的压强．\n（2）坦克在水中漂浮时，受到的浮力和自身的重力相等，然后根据阿基米德原理求出它排开的水的体积；\n（3）根据$P=Fv$的变形式求出坦克以最大速度匀速行驶时的牵引力，然后根据二力平衡条件求出受到的阻力．\n解答：解：（1）停在水平地面上时，坦克对地面的压力：\n$F=G=mg=22\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.2\\times 10^{5}\\,\\mathrm{N}$，\n坦克对地面的压强：\np=F | \ns | \n$=$$2.2\\times 105\\,\\mathrm{N}$ | \n$2\\times 2\\,\\mathrm{m}2$ | \n$=5.5\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）∵坦克漂浮，\n∴在水中受到的浮力$F_{\\text{浮}}=G=2.2\\times 10^{5}\\,\\mathrm{N}$，\n排开水的体积：\n$V_{\\text{排}}=$F浮 | \n$\\rho g$ | \n$=$$2.2\\times 105\\,\\mathrm{N}$ | \n$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$ | \n$=22\\,\\mathrm{m^{3}}$；\n（3）在陆地上以最大速度匀速行驶时，\n∵牵引力和阻力是一对平衡力，\n∴坦克受到的阻力：\n$f=F=$P | \nv | \n$=$$420\\times 103\\,\\mathrm{W}$ | \n54 | \n3.6 | \n$m/s$ | \n$=2.8\\times 10^{4}\\,\\mathrm{N}$．\n答：（1）停在水平地面上时，它对地面的压强为$5.5\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）在水上航行时，它排开的水的体积是$22\\,\\mathrm{m^{3}}$；\n（3）在陆地上以最大速度匀速行驶时，坦克受到的阻力是$2.8\\times 10^{4}\\,\\mathrm{N}$．\n点评：本题考查浮力、压强、牵引力等的计算，关键是公式及其变形的灵活运用，要知道在水平面上物体对地面的压力等于物体自身的重力，解题过程中还要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201207/28/71e0a4bb.png",
+      "local": "images/b5/b503ccb8604576a1b4a102db24bdbfc91a6aadb6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_699621d48c35dd029753ac9e718452aa",
+  "textHash": "1b955846aa919ca91f6a",
+  "crawledAt": "2026-12-11T14:06:23.537Z"
+}

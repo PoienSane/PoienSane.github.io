@@ -1,0 +1,49 @@
+{
+  "id": "dd8e6337c228350e39d84e9dd40adb9d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年甘肃省兰州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示的电路中，$R_{1}=20\\,\\mathrm{\\Omega }$，电路总电阻为$12\\,\\mathrm{\\Omega }$，电流表示数为$0.3\\,\\mathrm{A}$，请计算：<br>（1）电阻$\\mathrm{R_{2}}$的阻值；<br>（2）电源电压；<br>（3）通过$\\mathrm{R_{2}}$的电流．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>分析电路图，两电阻并联，各支路两端的电压相等；",
+  "analysis": "电流表测量通过$\\mathrm{R_{1}}$的电流，知道$\\mathrm{R_{1}}$的阻值，利用欧姆定律求$\\mathrm{R_{1}}$两端的电压，也就知道$\\mathrm{R_{2}}$两端的电压和电源电压；<br>利用欧姆定律求干路电流，再利用并联电路的电流关系求通过$\\mathrm{R_{2}}$的电流；<br>最后利用欧姆定律求$\\mathrm{R_{2}}$的阻值．<br><em>解答：</em>解：由图知，两电阻并联，电流表测量通过$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$，<br>$U=U_{2}=U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/1.png\">$=0.5\\,\\mathrm{A}$，<br>$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/3.png\">$=30\\,\\mathrm{\\Omega }$．<br>答：（1）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；<br>（2）电源电压为$6\\,\\mathrm{V}$；<br>（3）通过$\\mathrm{R_{2}}$的电流为$0.2\\,\\mathrm{A}$．<br><em>点评：</em>本题考查了学生对欧姆定律、并联特点的掌握和运用，使用欧姆定律时注意三量（I、U、R）同体．",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，$R_{1}=20\\,\\mathrm{\\Omega }$，电路总电阻为$12\\,\\mathrm{\\Omega }$，电流表示数为$0.3\\,\\mathrm{A}$，请计算：\n（1）电阻$\\mathrm{R_{2}}$的阻值；\n（2）电源电压；\n（3）通过$\\mathrm{R_{2}}$的电流．\n[图]",
+  "answerText": "分析：分析电路图，两电阻并联，各支路两端的电压相等； 电流表测量通过$\\mathrm{R_{1}}$的电流，知道$\\mathrm{R_{1}}$的阻值，利用欧姆定律求$\\mathrm{R_{1}}$两端的电压，也就知道$\\mathrm{R_{2}}$两端的电压和电源电压；\n利用欧姆定律求干路电流，再利用并联电路的电流关系求通过$\\mathrm{R_{2}}$的电流；\n最后利用欧姆定律求$\\mathrm{R_{2}}$的阻值．\n解答：解：由图知，两电阻并联，电流表测量通过$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$，\n$U=U_{2}=U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，\nI=[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n$R_{2}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$．\n答：（1）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；\n（2）电源电压为$6\\,\\mathrm{V}$；\n（3）通过$\\mathrm{R_{2}}$的电流为$0.2\\,\\mathrm{A}$．\n点评：本题考查了学生对欧姆定律、并联特点的掌握和运用，使用欧姆定律时注意三量（I、U、R）同体．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_ST/images0.png",
+      "local": "images/00/00e5bfeb79c00118acaa2eb951091df4afa4d22f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/0.png",
+      "local": "images/fe/fe5af9139df525909f0c37042e6e9b6c510d61e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/1.png",
+      "local": "images/91/914336b907118fd62ed55a64638cca9bd7e9041b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/2.png",
+      "local": "images/b4/b4b33b983ca1a97a4e26e6bf7a9827ff455a0246.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586035_DA/3.png",
+      "local": "images/8f/8f685e9e5f8fcb9826e3d14fb4e5a3d67556fa3d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dd8e6337c228350e39d84e9dd40adb9d",
+  "textHash": "eb161be011f11537922c",
+  "crawledAt": "2026-12-11T13:50:08.747Z"
+}

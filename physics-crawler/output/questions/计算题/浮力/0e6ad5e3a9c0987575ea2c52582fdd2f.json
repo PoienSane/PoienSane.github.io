@@ -1,0 +1,33 @@
+{
+  "id": "0e6ad5e3a9c0987575ea2c52582fdd2f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284788dafeff.png\">潜水艇能潜入水下，进行侦察和袭击，是一种重要的军用舰艇．某型号潜水艇体积达$2000\\,\\mathrm{m^{3}}$，可潜入水下300米深，问：<br>（1）在$300\\,\\mathrm{m}$深的水下，潜水艇受到水的压强是多大？所受水的浮力是多少？（$g=10\\,\\mathrm{N/kg}$，<br>$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br>（2）潜水艇在水中上浮过程中（未露出水面），浮力如何变化？为什么？所受压强如何变化？为什么？</p>",
+  "options": [],
+  "answer": "解：（1）压强$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 300\\,\\mathrm{m}=3\\times 10^{6}P_{a}$；<br>浮力$F_{\\text{浮}}=\\rho gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2000\\,\\mathrm{m^{3}}=2\\times 10^{7}\\,\\mathrm{N}$；<br>答：潜水艇受到水的压强是$3\\times 10^{6}P_{a}$；所受水的浮力是$2\\times 10^{7}\\,\\mathrm{N}$；<br>（2）①浮力不变．因为上浮过程，排开水的重力不变，所以浮力不变；②压强减小．因为上浮过程，潜水艇在水中的深度在减小，所以压强减小．<br>分析：（1）已知下潜的深度．根据公式$p=\\rho gh$可求受到的水的压强；已知体积的大小，根据公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$可求受到的浮力大小；<br>（2）上浮过程中，没有露出水面，排开水的体积不变，根据公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$可知受到的浮力的大小变化；上浮过程中，浸入的深度越来越小，根据公式$p=\\rho gh$可知受到的液体压强的变化．<br>点评：本题考查浮力和液体压强的计算，关键是公式及其变形的灵活运用，要知道影响浮力和液体压强大小的因素．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]潜水艇能潜入水下，进行侦察和袭击，是一种重要的军用舰艇．某型号潜水艇体积达$2000\\,\\mathrm{m^{3}}$，可潜入水下300米深，问：\n（1）在$300\\,\\mathrm{m}$深的水下，潜水艇受到水的压强是多大？所受水的浮力是多少？（$g=10\\,\\mathrm{N/kg}$，\n$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n（2）潜水艇在水中上浮过程中（未露出水面），浮力如何变化？为什么？所受压强如何变化？为什么？",
+  "answerText": "解：（1）压强$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 300\\,\\mathrm{m}=3\\times 10^{6}P_{a}$；\n浮力$F_{\\text{浮}}=\\rho gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2000\\,\\mathrm{m^{3}}=2\\times 10^{7}\\,\\mathrm{N}$；\n答：潜水艇受到水的压强是$3\\times 10^{6}P_{a}$；所受水的浮力是$2\\times 10^{7}\\,\\mathrm{N}$；\n（2）①浮力不变．因为上浮过程，排开水的重力不变，所以浮力不变；②压强减小．因为上浮过程，潜水艇在水中的深度在减小，所以压强减小．\n分析：（1）已知下潜的深度．根据公式$p=\\rho gh$可求受到的水的压强；已知体积的大小，根据公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$可求受到的浮力大小；\n（2）上浮过程中，没有露出水面，排开水的体积不变，根据公式$F_{\\text{浮}}=\\rho gV_{\\text{排}}$可知受到的浮力的大小变化；上浮过程中，浸入的深度越来越小，根据公式$p=\\rho gh$可知受到的液体压强的变化．\n点评：本题考查浮力和液体压强的计算，关键是公式及其变形的灵活运用，要知道影响浮力和液体压强大小的因素．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284788dafeff.png",
+      "local": "images/d1/d160e822413b73cf3e2db16df326f20ab6a1006d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0e6ad5e3a9c0987575ea2c52582fdd2f",
+  "textHash": "ea4d98aba23dc4cd000a",
+  "crawledAt": "2026-12-11T14:05:24.601Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "c4cd44c0b3198a697f9f1b2dc92528ea",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年苏科版九年级（上）第三次月考物理试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小明的爸爸从国外带回一只旅行电热壶，表中是其译成中文的说明书．<br><table><tbody><tr><td>额定电压</td><td>$110\\,\\mathrm{V}$</td></tr><tr><td>额定功率</td><td>$550\\,\\mathrm{W}$</td></tr><tr><td>容积</td><td>$1\\,\\mathrm{L}$</td></tr></tbody></table>（1）小明说这个壶在中国家庭电路中不能直接使用，请你解释其原因______．<br>（2）小明说可以将此壶与一只电阻串联后使用，请你帮他计算出该电阻的阻值是多少？<br>（3）此壶正常工作时，在标准大气压下，将一壶$20^\\circ\\mathrm{C}$的水烧开至少需要多长时间？（不计热损失）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）家用电器的额定电压是用电器正常工作时的电压，超过额定电压时，用电器容易损坏，超过的越多，损坏的越快．<br>（2）根据电热水壶的额定电压和额定功率，计算电阻和额定电流，根据总电压和额定电流计算总电阻，总电阻减电热水壶的电阻得到串联的电阻．<br>（3）知道水的体积、密度，求出质量．一个标准大气压下，水的沸点是$100^\\circ\\mathrm{C}$，知道初温、末温、比热、质量，根据$Q=cm\\Delta t$，求出吸收的热量．这些由电热水壶供热，根据$W=Pt$，计算通电时间．<br><em>解答：</em>解：（1）由电热水壶的铭牌知，电热水壶的额定电压是$110\\,\\mathrm{V}$，如果直接接在我国$220\\,\\mathrm{V}$的电路上，远远超过电热水壶的额定电压，会烧坏电热水壶．所以不能直接接在我国家庭电路中．<br>（2）电热水壶的额定电压是$110\\,\\mathrm{V}$，额定功率是$550\\,\\mathrm{W}$，<br>电热水壶的额定电流：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/0.png\">$=5\\,\\mathrm{A}$<br>电阻：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/1.png\">$=22\\,\\mathrm{\\Omega }$<br>要想让电热水壶正常工作，要串联一个电阻来分担电压，<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/2.png\">$=44\\,\\mathrm{\\Omega }$<br>R'$=R_{\\text{总}}-R=44\\,\\mathrm{\\Omega }-22\\,\\mathrm{\\Omega }=22\\,\\mathrm{\\Omega }$<br>答：将此壶与一只$22\\,\\mathrm{\\Omega }$电阻串联后使用．<br>（3）$v=1\\,\\mathrm{L}=10^{-3}\\,\\mathrm{m^{3}}$，<br>电热水壶装满水后的质量：$m=\\rho v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10^{-3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$，<br>$Q=cm\\Delta t=4.2\\times 10^{3}$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$．<br>不计热量损失，$W=Q=3.36\\times 10^{5}\\,\\mathrm{J}$．<br>t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/3.png\">$\\approx 610.9\\,\\mathrm{s}$<br>答：通电时间大约是$610.9\\,\\mathrm{s}$．<br><em>点评：</em>（1）掌握用电器在额定电压下工作．<br>（2）根据用电器的铭牌的额定电压和额定功率，计算额定电流和电阻．<br>（3）掌握欧姆定律的计算．<br>（4）利用$P=UI$、$Q=cm\\Delta t$进行计算．<br>（5）掌握串联电路的电流、电压和电阻的特点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明的爸爸从国外带回一只旅行电热壶，表中是其译成中文的说明书．\n额定电压 | $110\\,\\mathrm{V}$ | \n额定功率 | $550\\,\\mathrm{W}$ | \n容积 | $1\\,\\mathrm{L}$ | \n（1）小明说这个壶在中国家庭电路中不能直接使用，请你解释其原因______．\n（2）小明说可以将此壶与一只电阻串联后使用，请你帮他计算出该电阻的阻值是多少？\n（3）此壶正常工作时，在标准大气压下，将一壶$20^\\circ\\mathrm{C}$的水烧开至少需要多长时间？（不计热损失）",
+  "answerText": "分析：（1）家用电器的额定电压是用电器正常工作时的电压，超过额定电压时，用电器容易损坏，超过的越多，损坏的越快．\n（2）根据电热水壶的额定电压和额定功率，计算电阻和额定电流，根据总电压和额定电流计算总电阻，总电阻减电热水壶的电阻得到串联的电阻．\n（3）知道水的体积、密度，求出质量．一个标准大气压下，水的沸点是$100^\\circ\\mathrm{C}$，知道初温、末温、比热、质量，根据$Q=cm\\Delta t$，求出吸收的热量．这些由电热水壶供热，根据$W=Pt$，计算通电时间．\n解答：解：（1）由电热水壶的铭牌知，电热水壶的额定电压是$110\\,\\mathrm{V}$，如果直接接在我国$220\\,\\mathrm{V}$的电路上，远远超过电热水壶的额定电压，会烧坏电热水壶．所以不能直接接在我国家庭电路中．\n（2）电热水壶的额定电压是$110\\,\\mathrm{V}$，额定功率是$550\\,\\mathrm{W}$，\n电热水壶的额定电流：I=[图]$=5\\,\\mathrm{A}$\n电阻：R=[图]$=22\\,\\mathrm{\\Omega }$\n要想让电热水壶正常工作，要串联一个电阻来分担电压，\n$R_{\\text{总}}=$[图]$=44\\,\\mathrm{\\Omega }$\nR'$=R_{\\text{总}}-R=44\\,\\mathrm{\\Omega }-22\\,\\mathrm{\\Omega }=22\\,\\mathrm{\\Omega }$\n答：将此壶与一只$22\\,\\mathrm{\\Omega }$电阻串联后使用．\n（3）$v=1\\,\\mathrm{L}=10^{-3}\\,\\mathrm{m^{3}}$，\n电热水壶装满水后的质量：$m=\\rho v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10^{-3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$，\n$Q=cm\\Delta t=4.2\\times 10^{3}$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$．\n不计热量损失，$W=Q=3.36\\times 10^{5}\\,\\mathrm{J}$．\nt=[图]$\\approx 610.9\\,\\mathrm{s}$\n答：通电时间大约是$610.9\\,\\mathrm{s}$．\n点评：（1）掌握用电器在额定电压下工作．\n（2）根据用电器的铭牌的额定电压和额定功率，计算额定电流和电阻．\n（3）掌握欧姆定律的计算．\n（4）利用$P=UI$、$Q=cm\\Delta t$进行计算．\n（5）掌握串联电路的电流、电压和电阻的特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/0.png",
+      "local": "images/d7/d74a164eb226ceffca43f4655c1c78b367f6d772.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/1.png",
+      "local": "images/bf/bfed8dafcfad56b888a60104b7e9e7915ea5c2d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/2.png",
+      "local": "images/4a/4aa0bcfd49173954e24137bb28da2213e77d88de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735021_DA/3.png",
+      "local": "images/43/439417eeea477678e4a40b1bcc4d5df798058ec3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c4cd44c0b3198a697f9f1b2dc92528ea",
+  "textHash": "be1236c1a1e7cf240cf6",
+  "crawledAt": "2026-12-11T14:00:18.486Z"
+}

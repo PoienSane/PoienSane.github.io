@@ -1,0 +1,53 @@
+{
+  "id": "78fab634c2c6ce01eccfcaadf7c000f3",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>物理课外兴趣小组利用下图所示的电路图进行一些电学实验，其中电阻R有$20\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$5\\,\\mathrm{\\Omega }$、$1\\,\\mathrm{\\Omega }$五个供选择，滑动变阻器的规格是“$10\\,\\mathrm{\\Omega }/1\\,\\mathrm{A}$”。电源电压$5\\,\\mathrm{V}$保持不变。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_ST/SYS201712301244027172799957_ST.001.png\" width=\"207\" height=\"131\"></p><p>（1）用笔画线代替导线将图中电流表准确接入电路。</p><p>（2）在做“探究导体的电流与电阻的关系”的实验时，</p><p>① 选用哪三个电阻更合适？答： 。</p><p>② 此实验对电阻两端电压的控制有什么要求？答： 。</p><p>③ 按要求接入电阻后闭合开关，发现电流表指针几乎不动，电压表指针向右偏转且超过满刻度，原因可能是 。</p><p>（3）用一根导线代替电流表接入电路进行测量未知电阻Rx的实验。R先选用$5\\,\\mathrm{\\Omega }$电阻接入电路，移动滑动变阻器的滑片使电压表示数为$2\\,\\mathrm{V}$，然后保持滑动变阻器的滑片不动，用Rx代替$5\\,\\mathrm{\\Omega }$电阻接入电路，此时电压表示数为$3\\,\\mathrm{V}$，则的阻值Rx为 $\\Omega$。（保留小数点后两位）</p>",
+  "options": [],
+  "answer": "（1）<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.001.png\" width=\"327\" height=\"178\"></p><p>（2）①$5\\,\\mathrm{\\Omega }$；$10\\,\\mathrm{\\Omega }$；$15\\,\\mathrm{\\Omega }$ ；②保持电压$3\\,\\mathrm{V}$不变； ③电阻断路；（3）$11.25\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】</p><p>试题分析：（1）因为滑动变阻器允许通过的电流最大为$1\\,\\mathrm{A}$，故电流表选择0~$0.6\\,\\mathrm{A}$量程，电流从正接线柱流入，负接线柱流出，故电路图如图：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.001.png\" width=\"327\" height=\"178\"></p><p>（2） 探究导体的电流与电阻的关系的实验时，因滑动变阻器最大阻值为$10\\,\\mathrm{\\Omega }$，故电阻选择$5\\,\\mathrm{\\Omega }$；$10\\,\\mathrm{\\Omega }$；$15\\,\\mathrm{\\Omega }$较合适；在实验中要控制电阻两端电压不变，为了实验误差较小，故控制在$3\\,\\mathrm{V}$不变较合适；按要求接入电阻后闭合开关，发现电流表指针几乎不动，说明电路出现断路，电压表指针向右偏转且超过满刻度，说明除电压表所在的并联电路外其他部分电路没有故障，故故障原因是电阻断路；（3）R为$5\\,\\mathrm{\\Omega }$时，电压表示数为$2\\,\\mathrm{V}$，所以电路中电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.002.png\" width=\"132\" height=\"41\">，此时滑动变阻器的阻值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.003.png\" width=\"172\" height=\"41\">，保持滑动变阻器的滑片不动，Rx接入电路时，电压表示数为$3\\,\\mathrm{V}$，电路中电流为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.004.png\" width=\"185\" height=\"41\">，所以Rx的阻值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.005.png\" width=\"173\" height=\"64\">。</p>",
+  "answerIsImage": false,
+  "stemText": "物理课外兴趣小组利用下图所示的电路图进行一些电学实验，其中电阻R有$20\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$5\\,\\mathrm{\\Omega }$、$1\\,\\mathrm{\\Omega }$五个供选择，滑动变阻器的规格是“$10\\,\\mathrm{\\Omega }/1\\,\\mathrm{A}$”。电源电压$5\\,\\mathrm{V}$保持不变。\n[图]\n（1）用笔画线代替导线将图中电流表准确接入电路。\n（2）在做“探究导体的电流与电阻的关系”的实验时，\n① 选用哪三个电阻更合适？答： 。\n② 此实验对电阻两端电压的控制有什么要求？答： 。\n③ 按要求接入电阻后闭合开关，发现电流表指针几乎不动，电压表指针向右偏转且超过满刻度，原因可能是 。\n（3）用一根导线代替电流表接入电路进行测量未知电阻Rx的实验。R先选用$5\\,\\mathrm{\\Omega }$电阻接入电路，移动滑动变阻器的滑片使电压表示数为$2\\,\\mathrm{V}$，然后保持滑动变阻器的滑片不动，用Rx代替$5\\,\\mathrm{\\Omega }$电阻接入电路，此时电压表示数为$3\\,\\mathrm{V}$，则的阻值Rx为 $\\Omega$。（保留小数点后两位）",
+  "answerText": "（1）[图]\n（2）①$5\\,\\mathrm{\\Omega }$；$10\\,\\mathrm{\\Omega }$；$15\\,\\mathrm{\\Omega }$ ；②保持电压$3\\,\\mathrm{V}$不变； ③电阻断路；（3）$11.25\\,\\mathrm{\\Omega }$ 【解析】\n试题分析：（1）因为滑动变阻器允许通过的电流最大为$1\\,\\mathrm{A}$，故电流表选择0~$0.6\\,\\mathrm{A}$量程，电流从正接线柱流入，负接线柱流出，故电路图如图：\n[图]\n（2） 探究导体的电流与电阻的关系的实验时，因滑动变阻器最大阻值为$10\\,\\mathrm{\\Omega }$，故电阻选择$5\\,\\mathrm{\\Omega }$；$10\\,\\mathrm{\\Omega }$；$15\\,\\mathrm{\\Omega }$较合适；在实验中要控制电阻两端电压不变，为了实验误差较小，故控制在$3\\,\\mathrm{V}$不变较合适；按要求接入电阻后闭合开关，发现电流表指针几乎不动，说明电路出现断路，电压表指针向右偏转且超过满刻度，说明除电压表所在的并联电路外其他部分电路没有故障，故故障原因是电阻断路；（3）R为$5\\,\\mathrm{\\Omega }$时，电压表示数为$2\\,\\mathrm{V}$，所以电路中电流[图]，此时滑动变阻器的阻值为[图]，保持滑动变阻器的滑片不动，Rx接入电路时，电压表示数为$3\\,\\mathrm{V}$，电路中电流为[图]，所以Rx的阻值为[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_ST/SYS201712301244027172799957_ST.001.png",
+      "local": "images/1d/1d229b5996a5179d7996fd9f8340998aea6d24e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.001.png",
+      "local": "images/4c/4cf93456e01988c6b85d45b9342223f01918636f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.002.png",
+      "local": "images/a5/a555ca5cf40510ddebc4439716888230e902f0f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.003.png",
+      "local": "images/d7/d77180a342d50943a79592b6c317f71819f80ec9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.004.png",
+      "local": "images/ab/ab05b42d8ea467e44463617f91eb70770ed6833a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/0cd3a02b/SYS201712301244027172799957_DA/SYS201712301244027172799957_DA.005.png",
+      "local": "images/8a/8a4c9392e5aa872dd2253aaf83229be7eb5a8483.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_78fab634c2c6ce01eccfcaadf7c000f3",
+  "textHash": "015e4e3beee7b7c0435b",
+  "crawledAt": "2026-12-11T14:08:43.909Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "11e63ddc57d4de42bd6a033d0600dd14",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201502/81/32a29b77.png\">如下表及如图所示，是某电热饮水机说明书的一些数据和电路原理图，该饮水机有加热和保温两种工作状态（由机内的温控开关$\\mathrm{S_{0}}$控制）．求：<br><table><tbody><tr><td>热水箱容量</td><td>$1\\,\\mathrm{L}$</td><td>加热时功率</td><td>$500\\,\\mathrm{W}$</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td><td>保温时功率</td><td>$50\\,\\mathrm{W}$</td></tr></tbody></table>（1）$\\mathrm{R_{2}}$的阻值．<br>（2）若正常工作时，该电热器加热的效率为90%，将满热水箱的水从$20^\\circ\\mathrm{C}$烧开需要多长时间？（$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J/kg}$﹒$^\\circ\\mathrm{C}$）",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知保温时的功率，且保温时只有$\\mathrm{R_{2}}$接入，则由功率公式P=$\\frac{{U}^{2}}{P}$可求得$\\mathrm{R_{2}}$的阻值；<br>（2）知道热水箱的容积（装满水水的体积），利用密度公式求水的质量，知道水的初末温，利用吸热公式求加热这些水所需要的热量，由电热器的效率可求得需要消耗的电能，由电功公式可求得加热所需要的时间．</p><p><b>解答</b> 解：（1）当$\\mathrm{S_{0}}$断开时，饮水机处于保温状态，所以$P_{\\text{保温}}=50\\,\\mathrm{W}$，<br>由P=$\\frac{{U}^{2}}{R}$得：<br>$R_{2}=\\frac{{U}^{2}}{{P}_{\\text{保温}}}=\\frac{{（220V）}^{2}}{50W}=968\\,\\mathrm{\\Omega }$；<br>（2）由$\\rho =\\frac{m}{V}$可得，水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$；<br>水升温所吸收的热量：<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J/kg}$•$^\\circ\\mathrm{C}\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$；<br>热水器放出的热量：<br>$Q_{\\text{放}}=\\frac{{Q}_{\\text{吸}}}{η}=$\\frac{3.36×1{0}^{5}J}{90%}$=3.73\\times 10^{5}\\,\\mathrm{J}$，<br>由P=$\\frac{W}{t}$可得，电流所做的功$W=Q_{\\text{放}}=Pt$，<br>加热所用的时间：<br>t=$\\frac{W}{P}=\\frac{3.73×1{0}^{5}J}{500W}=746\\,\\mathrm{s}$．<br>答：（1）$\\mathrm{R_{2}}$的阻值为$968\\,\\mathrm{\\Omega }$；<br>（2）将满热水箱的水从$20^\\circ\\mathrm{C}$烧开需要$746\\,\\mathrm{s}$．</p><p><b>点评</b> 本题为电功与热量的综合计算题，考查了热量的计算、电能的计算、电功率公式的应用，此类问题在近几年考试中出现的次数较多，从铭牌中得出相关信息并利用好是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如下表及如图所示，是某电热饮水机说明书的一些数据和电路原理图，该饮水机有加热和保温两种工作状态（由机内的温控开关$\\mathrm{S_{0}}$控制）．求：\n热水箱容量 | $1\\,\\mathrm{L}$ | 加热时功率 | $500\\,\\mathrm{W}$ | \n额定电压 | $220\\,\\mathrm{V}$ | 保温时功率 | $50\\,\\mathrm{W}$ | \n（1）$\\mathrm{R_{2}}$的阻值．\n（2）若正常工作时，该电热器加热的效率为90%，将满热水箱的水从$20^\\circ\\mathrm{C}$烧开需要多长时间？（$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J/kg}$﹒$^\\circ\\mathrm{C}$）",
+  "answerText": "分析 （1）已知保温时的功率，且保温时只有$\\mathrm{R_{2}}$接入，则由功率公式P=$\\frac{{U}^{2}}{P}$可求得$\\mathrm{R_{2}}$的阻值；\n（2）知道热水箱的容积（装满水水的体积），利用密度公式求水的质量，知道水的初末温，利用吸热公式求加热这些水所需要的热量，由电热器的效率可求得需要消耗的电能，由电功公式可求得加热所需要的时间．\n解答 解：（1）当$\\mathrm{S_{0}}$断开时，饮水机处于保温状态，所以$P_{\\text{保温}}=50\\,\\mathrm{W}$，\n由P=$\\frac{{U}^{2}}{R}$得：\n$R_{2}=\\frac{{U}^{2}}{{P}_{\\text{保温}}}=\\frac{{（220V）}^{2}}{50W}=968\\,\\mathrm{\\Omega }$；\n（2）由$\\rho =\\frac{m}{V}$可得，水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$；\n水升温所吸收的热量：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J/kg}$•$^\\circ\\mathrm{C}\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$；\n热水器放出的热量：\n$Q_{\\text{放}}=\\frac{{Q}_{\\text{吸}}}{η}=$\\frac{3.36×1{0}^{5}J}{90%}$=3.73\\times 10^{5}\\,\\mathrm{J}$，\n由P=$\\frac{W}{t}$可得，电流所做的功$W=Q_{\\text{放}}=Pt$，\n加热所用的时间：\nt=$\\frac{W}{P}=\\frac{3.73×1{0}^{5}J}{500W}=746\\,\\mathrm{s}$．\n答：（1）$\\mathrm{R_{2}}$的阻值为$968\\,\\mathrm{\\Omega }$；\n（2）将满热水箱的水从$20^\\circ\\mathrm{C}$烧开需要$746\\,\\mathrm{s}$．\n点评 本题为电功与热量的综合计算题，考查了热量的计算、电能的计算、电功率公式的应用，此类问题在近几年考试中出现的次数较多，从铭牌中得出相关信息并利用好是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201502/81/32a29b77.png",
+      "local": "images/08/082ee19a42c6d5d025ac996bc4ae18fef8fcb0fc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 1,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_11e63ddc57d4de42bd6a033d0600dd14",
+  "textHash": "3bcdb8045c741821e142",
+  "crawledAt": "2026-12-11T14:06:07.044Z"
+}

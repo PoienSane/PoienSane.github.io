@@ -1,0 +1,41 @@
+{
+  "id": "aef6e4f6af9ad0f2aa91cd42a43271e9",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年河南省许昌市中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "河南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "半导体材料的导电能力介于导体和绝缘体之间，其电阻受温度影响较大．下表是班上探究小组对某种半导体材料的电阻R随温度变化所测量的有关数据．<br><table><tbody><tr><td>环境温度$/^\\circ\\mathrm{C}$</td><td>20</td><td>30</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><td>半导体材料电阻$R/\\Omega$</td><td>50.0</td><td>24.9</td><td>20.0</td><td>13.2</td><td>11.1</td><td>10.0</td></tr></tbody></table>根据这种半导体材料电阻的特性，小明和他的同学设计了一个如图所示的电路，可以测定某一空间的温度．使用的器材如下：半导体电阻R、电源、电流表（0～$0.6\\,\\mathrm{A}$）、开关S、定值电阻$R_{}$（$10\\,\\mathrm{\\Omega }$）、导线若干．<br>（1）当环境温度为$20^\\circ\\mathrm{C}$时，电流表的读数为$0.2\\,\\mathrm{A}$，求电源的电压．<br>（2）当电流表的读数为$0.4\\,\\mathrm{A}$时，求当时环境温度．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409285429141222/SYS201310240928542914122021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由表格可得$20^\\circ\\mathrm{C}$时半导体的电阻值R，然后根据串联电路的特点和欧姆定律求出电源电压．<br>（2）由欧姆定律求出电流为$0.4\\,\\mathrm{A}$是定值电阻电压，根据串联电路的电压特点求出此时半导体电阻两端的电压，再由欧姆定律求出半导体电阻的阻值，最后由表格得出环境温度．<br><em>解答：</em>解：（1）由表中数据知：<br>当$t=20^\\circ\\mathrm{C}$时，半导体材料电阻$R=50.0\\,\\mathrm{\\Omega }$，<br>电源的电压$U=IR+IR_{}=0.2\\,\\mathrm{A}\\times 50.0\\,\\mathrm{\\Omega }+0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；<br>（2）当电流表的读数为$0.4\\,\\mathrm{A}$时：<br>$R_{}$两端的电压$U_{}=IR_{}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，<br>半导体材料电阻两端的电压$U_{R}=U-U_{}=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$，<br>半导体电阻的阻值是R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409285429141222/SYS201310240928542914122021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409285429141222/SYS201310240928542914122021_DA/1.png\">$=20\\,\\mathrm{\\Omega }$，<br>由表中数据知：环境温度是$40^\\circ\\mathrm{C}$．<br>答：（1）电源的电压为$12\\,\\mathrm{V}$；<br>（2）当电流表的读数为$0.4\\,\\mathrm{A}$时，环境温度为$40^\\circ\\mathrm{C}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的计算，能根据表格获取某温度下的电阻值是解题的前提与关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "半导体材料的导电能力介于导体和绝缘体之间，其电阻受温度影响较大．下表是班上探究小组对某种半导体材料的电阻R随温度变化所测量的有关数据．\n环境温度$/^\\circ\\mathrm{C}$ | 20 | 30 | 40 | 60 | 80 | 100 | \n半导体材料电阻$R/\\Omega$ | 50.0 | 24.9 | 20.0 | 13.2 | 11.1 | 10.0 | \n根据这种半导体材料电阻的特性，小明和他的同学设计了一个如图所示的电路，可以测定某一空间的温度．使用的器材如下：半导体电阻R、电源、电流表（0～$0.6\\,\\mathrm{A}$）、开关S、定值电阻$R_{}$（$10\\,\\mathrm{\\Omega }$）、导线若干．\n（1）当环境温度为$20^\\circ\\mathrm{C}$时，电流表的读数为$0.2\\,\\mathrm{A}$，求电源的电压．\n（2）当电流表的读数为$0.4\\,\\mathrm{A}$时，求当时环境温度．\n[图]",
+  "answerText": "分析：（1）由表格可得$20^\\circ\\mathrm{C}$时半导体的电阻值R，然后根据串联电路的特点和欧姆定律求出电源电压．\n（2）由欧姆定律求出电流为$0.4\\,\\mathrm{A}$是定值电阻电压，根据串联电路的电压特点求出此时半导体电阻两端的电压，再由欧姆定律求出半导体电阻的阻值，最后由表格得出环境温度．\n解答：解：（1）由表中数据知：\n当$t=20^\\circ\\mathrm{C}$时，半导体材料电阻$R=50.0\\,\\mathrm{\\Omega }$，\n电源的电压$U=IR+IR_{}=0.2\\,\\mathrm{A}\\times 50.0\\,\\mathrm{\\Omega }+0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；\n（2）当电流表的读数为$0.4\\,\\mathrm{A}$时：\n$R_{}$两端的电压$U_{}=IR_{}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，\n半导体材料电阻两端的电压$U_{R}=U-U_{}=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$，\n半导体电阻的阻值是R=[图]$=$[图]$=20\\,\\mathrm{\\Omega }$，\n由表中数据知：环境温度是$40^\\circ\\mathrm{C}$．\n答：（1）电源的电压为$12\\,\\mathrm{V}$；\n（2）当电流表的读数为$0.4\\,\\mathrm{A}$时，环境温度为$40^\\circ\\mathrm{C}$．\n点评：本题考查了串联电路的特点和欧姆定律的计算，能根据表格获取某温度下的电阻值是解题的前提与关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409285429141222/SYS201310240928542914122021_ST/images0.png",
+      "local": "images/9e/9e88099cf870e32d33fb17a10e0be5b4d16776a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409285429141222/SYS201310240928542914122021_DA/0.png",
+      "local": "images/7d/7d48aacfa1194588a104a8d93015b55d0f447ff9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409285429141222/SYS201310240928542914122021_DA/1.png",
+      "local": "images/f1/f127e13ded0c5002d0ec9be54b024156ebff4651.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aef6e4f6af9ad0f2aa91cd42a43271e9",
+  "textHash": "9b6d74e74a64c3794fdb",
+  "crawledAt": "2026-12-11T14:00:19.029Z"
+}

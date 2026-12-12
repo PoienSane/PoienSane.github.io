@@ -1,0 +1,33 @@
+{
+  "id": "b8f2c19ab975c23892f961eca6b758fd",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小欣同学在做“探究串联电路中电压的规律”实验时，连接了如图所示的电路，闭合开关后，发现两灯均不亮，经检查，电路连接正确。小欣同学用电压表检查该电路的故障，测量结果如表格所示。若电路中仅有一处发生故障，根据表中数据可知，发生故障的电路元件为____（选填“L1”、“L2”或“S”），该故障为____（选填“短路”或“断路”）。粗心的小欣同学忘了记录当电压表接在AC两点时的数据，你认为电压表接AC两点时的测量结果为_____V。</p></strong><p><table><tbody><tr><td>位置</td><td>AB</td><td>BC</td><td>CD</td><td>AC</td><td>AD</td></tr><tr><td>电压$U/V$</td><td>0</td><td>$3\\,\\mathrm{V}$</td><td>0</td><td></td><td>$3\\,\\mathrm{V}$</td></tr></tbody></table></p><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/12/8b7c714d/SYS201712301206567388878252_ST/SYS201712301206567388878252_ST.001.png\" width=\"224\" height=\"114\"></p>",
+  "options": [],
+  "answer": "断路；L2；3",
+  "analysis": "【解析】</p><p>试题分析：开关S闭合后，灯泡不亮，由题意可知，$UAD=3\\,\\mathrm{V}$，说明A与电源的正极之间、D与电源的负极之间是连通的；UCD $=0$，说明开关是完好的；$UAB=0$，说明灯泡L1完好或被短路；UBC $=3\\,\\mathrm{V}$，说明BC两点与电源相同，并且两点间是断开的；综合分析可知，电路故障是元件灯泡L2，BC间出现断路，故AC两点时的测量结果为$3\\,\\mathrm{V}$。</p>",
+  "answerIsImage": false,
+  "stemText": "小欣同学在做“探究串联电路中电压的规律”实验时，连接了如图所示的电路，闭合开关后，发现两灯均不亮，经检查，电路连接正确。小欣同学用电压表检查该电路的故障，测量结果如表格所示。若电路中仅有一处发生故障，根据表中数据可知，发生故障的电路元件为____（选填“L1”、“L2”或“S”），该故障为____（选填“短路”或“断路”）。粗心的小欣同学忘了记录当电压表接在AC两点时的数据，你认为电压表接AC两点时的测量结果为_____V。\n位置 | AB | BC | CD | AC | AD | \n电压$U/V$ | 0 | $3\\,\\mathrm{V}$ | 0 | | $3\\,\\mathrm{V}$ | \n[图]",
+  "answerText": "断路；L2；3 【解析】\n试题分析：开关S闭合后，灯泡不亮，由题意可知，$UAD=3\\,\\mathrm{V}$，说明A与电源的正极之间、D与电源的负极之间是连通的；UCD $=0$，说明开关是完好的；$UAB=0$，说明灯泡L1完好或被短路；UBC $=3\\,\\mathrm{V}$，说明BC两点与电源相同，并且两点间是断开的；综合分析可知，电路故障是元件灯泡L2，BC间出现断路，故AC两点时的测量结果为$3\\,\\mathrm{V}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/12/8b7c714d/SYS201712301206567388878252_ST/SYS201712301206567388878252_ST.001.png",
+      "local": "images/ec/ec395eb7749f3b9ed7a546ed93cfb45f019af846.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b8f2c19ab975c23892f961eca6b758fd",
+  "textHash": "a47b3367e0c1c17a6b18",
+  "crawledAt": "2026-12-11T14:06:54.584Z"
+}

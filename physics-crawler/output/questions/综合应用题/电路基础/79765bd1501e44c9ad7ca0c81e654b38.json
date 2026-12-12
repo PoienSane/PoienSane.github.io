@@ -1,0 +1,121 @@
+{
+  "id": "79765bd1501e44c9ad7ca0c81e654b38",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年北京市东城区中考物理二模试卷（解析版）",
+  "year": "2007",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "如图所示，小灯泡上标有“$4\\,\\mathrm{V}$ $1\\,\\mathrm{W}$”，滑动变阻器的阻值范围是0～$24\\,\\mathrm{\\Omega }$，定值电阻$R_{1}=30\\,\\mathrm{\\Omega }$，电流表的量度范围是0～$0.6\\,\\mathrm{A}$，电源电压不变．求：<br>（1）小灯泡正常发光时，通过灯丝的电流是多少；<br>（2）断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，移动滑动变阻器的滑片P，使它连入电路的电阻为其总电阻的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_ST/0.png\">时，小灯泡实际功率为额定功率的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_ST/1.png\">，电源电压是多少；<br>（3）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，在移动滑动变阻器的滑片P的过程中，滑动变阻器上消耗的最小功率及允许消耗的最大功率分别是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_ST/images2.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）灯泡正常发光时的功率和额定功率相等，根据$P=UI$求出通过灯丝的电流，根据欧姆定律求出灯泡的电阻；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开时，灯泡与滑动变阻器串联，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/0.png\">和灯泡的实际功率求出灯泡两端的实际电压，根据题意得出滑动变阻器接入电路中的电阻，再根据欧姆定律和串联电路各处的电流相等得出等式即可求出滑动变阻器两端的电压，最后根据串联电路的电压特点求出电源的电压；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，电阻R与滑动变阻器并联，当滑动变阻器接入电路的电阻最大时滑动变阻器上消耗的功率最小，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/1.png\">求出其大小，根据并联电路的特点可知通过定值电阻的电路不变、根据欧姆定律求出其大小，根据并联电路的电流特点求出通过滑动变阻器的最大电流，利用$P=UI$求出允许消耗的最大功率．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/images2.png\">解：（1）根据$P=UI$可得：<br>小灯泡正常发光时，通过灯丝的电流$I_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/3.png\">$=0.25\\,\\mathrm{A}$，<br>根据欧姆定律可得：<br>灯泡的电阻$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/5.png\">$=16\\,\\mathrm{\\Omega }$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开时，等效电路如图1所示：<br>灯泡的实际功率$P_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/8.png\">$\\times 1\\,\\mathrm{W}$，<br>解得：$U_{L}=3\\,\\mathrm{V}$，<br>∵R接入电路的阻值为总阻值的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/9.png\">，<br>∴R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/10.png\">$\\times 24\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$，<br>∵串联电路各处的电流相等，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/12.png\">，即<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/14.png\">，<br>解得：$U_{R}=3\\,\\mathrm{V}$，<br>电源的电压$U=U_{L}+U_{R}=3\\,\\mathrm{V}+3\\,\\mathrm{V}=6\\,\\mathrm{V}$；<br>（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，等效电路如图2所示：<br>当滑动变阻器接入电路的电阻为$24\\,\\mathrm{\\Omega }$时，消耗的最小功率：<br>$P_{min}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/15.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/16.png\">$=1.5\\,\\mathrm{W}$，<br>∵并联电路各支路独立工作、互不影响，<br>∴通过定值电阻$\\mathrm{R_{1}}$的电流I′大小不变，即I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/17.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/18.png\">$=0.2\\,\\mathrm{A}$，<br>∵并联电路干路电流等于各支路电流之和，且电流表允许通过的最大电流I为$0.6\\,\\mathrm{A}$，<br>∴通过滑动变阻器的最大电流$I_{2}=I-I$′$=0.6\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>滑动变阻器最大功率$P_{max}=UI_{2}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=2.4\\,\\mathrm{W}$．<br>答：（1）小灯泡正常发光时，通过灯丝的电流是$0.25\\,\\mathrm{A}$；<br>（2）电源电压是$6\\,\\mathrm{V}$；<br>（3）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，在移动滑动变阻器的滑片P的过程中，滑动变阻器上消耗的最小功率为$1.5\\,\\mathrm{W}$，允许消耗的最大功率是$2.4\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了串联电路的特点和并联电路的特点以及欧姆定律、电功率公式的灵活应用，画出两种情况的等效电路图和知道滑动变阻器消耗的最小、最大电功率是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，小灯泡上标有“$4\\,\\mathrm{V}$ $1\\,\\mathrm{W}$”，滑动变阻器的阻值范围是0～$24\\,\\mathrm{\\Omega }$，定值电阻$R_{1}=30\\,\\mathrm{\\Omega }$，电流表的量度范围是0～$0.6\\,\\mathrm{A}$，电源电压不变．求：\n（1）小灯泡正常发光时，通过灯丝的电流是多少；\n（2）断开开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，移动滑动变阻器的滑片P，使它连入电路的电阻为其总电阻的[图]时，小灯泡实际功率为额定功率的[图]，电源电压是多少；\n（3）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，在移动滑动变阻器的滑片P的过程中，滑动变阻器上消耗的最小功率及允许消耗的最大功率分别是多少？\n[图]",
+  "answerText": "分析：（1）灯泡正常发光时的功率和额定功率相等，根据$P=UI$求出通过灯丝的电流，根据欧姆定律求出灯泡的电阻；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开时，灯泡与滑动变阻器串联，根据P=[图]和灯泡的实际功率求出灯泡两端的实际电压，根据题意得出滑动变阻器接入电路中的电阻，再根据欧姆定律和串联电路各处的电流相等得出等式即可求出滑动变阻器两端的电压，最后根据串联电路的电压特点求出电源的电压；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，电阻R与滑动变阻器并联，当滑动变阻器接入电路的电阻最大时滑动变阻器上消耗的功率最小，根据P=[图]求出其大小，根据并联电路的特点可知通过定值电阻的电路不变、根据欧姆定律求出其大小，根据并联电路的电流特点求出通过滑动变阻器的最大电流，利用$P=UI$求出允许消耗的最大功率．\n解答：[图]解：（1）根据$P=UI$可得：\n小灯泡正常发光时，通过灯丝的电流$I_{\\text{额}}=$[图]$=$[图]$=0.25\\,\\mathrm{A}$，\n根据欧姆定律可得：\n灯泡的电阻$R_{L}=$[图]$=$[图]$=16\\,\\mathrm{\\Omega }$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开时，等效电路如图1所示：\n灯泡的实际功率$P_{L}=$[图]$=$[图]$=$[图]$\\times 1\\,\\mathrm{W}$，\n解得：$U_{L}=3\\,\\mathrm{V}$，\n∵R接入电路的阻值为总阻值的[图]，\n∴R=[图]$\\times 24\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$，\n∵串联电路各处的电流相等，\n∴[图]$=$[图]，即[图]$=$[图]，\n解得：$U_{R}=3\\,\\mathrm{V}$，\n电源的电压$U=U_{L}+U_{R}=3\\,\\mathrm{V}+3\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n（3）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，等效电路如图2所示：\n当滑动变阻器接入电路的电阻为$24\\,\\mathrm{\\Omega }$时，消耗的最小功率：\n$P_{min}=$[图]$=$[图]$=1.5\\,\\mathrm{W}$，\n∵并联电路各支路独立工作、互不影响，\n∴通过定值电阻$\\mathrm{R_{1}}$的电流I′大小不变，即I′$=$[图]$=$[图]$=0.2\\,\\mathrm{A}$，\n∵并联电路干路电流等于各支路电流之和，且电流表允许通过的最大电流I为$0.6\\,\\mathrm{A}$，\n∴通过滑动变阻器的最大电流$I_{2}=I-I$′$=0.6\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n滑动变阻器最大功率$P_{max}=UI_{2}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=2.4\\,\\mathrm{W}$．\n答：（1）小灯泡正常发光时，通过灯丝的电流是$0.25\\,\\mathrm{A}$；\n（2）电源电压是$6\\,\\mathrm{V}$；\n（3）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，在移动滑动变阻器的滑片P的过程中，滑动变阻器上消耗的最小功率为$1.5\\,\\mathrm{W}$，允许消耗的最大功率是$2.4\\,\\mathrm{W}$．\n点评：本题考查了串联电路的特点和并联电路的特点以及欧姆定律、电功率公式的灵活应用，画出两种情况的等效电路图和知道滑动变阻器消耗的最小、最大电功率是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_ST/0.png",
+      "local": "images/1c/1c1bf2d649274a225abba0cbcd62d9028f9daeb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_ST/1.png",
+      "local": "images/63/63d8125c94e3177942ff1bcefbf7bd1f085bf519.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_ST/images2.png",
+      "local": "images/56/5606076b352268fd7be34e9d2300c0da5fcc545f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/0.png",
+      "local": "images/bc/bcd8a07eb6541b4bb00ae883189c96c2365adad0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/1.png",
+      "local": "images/c7/c72d6096a6a442eec168f70e123c9ce98abaf702.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/images2.png",
+      "local": "images/57/57801148e63cd6334a7965e40dc89345e0739bb6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/2.png",
+      "local": "images/10/10fd7ecbe57e694d6cbff6810f49225534920ec9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/3.png",
+      "local": "images/69/694541b0d586d2a45c4d4be8b69704f38c58948f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/4.png",
+      "local": "images/40/40a2fd9a3210268ac838c74482f034709388ac96.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/5.png",
+      "local": "images/f3/f39e196617fbfb8227f1262f5939932108f92efb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/6.png",
+      "local": "images/b5/b52c51d37b424934a9007390b78d7c370ef6696f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/7.png",
+      "local": "images/30/306978b26c8b74151a876f25857a7f6bb69cc155.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/8.png",
+      "local": "images/39/3951763db8a52eba59c0ec439915ee1dc25c2772.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/9.png",
+      "local": "images/c0/c05d1e557dea4803fa45241a9cb80b452fd34139.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/10.png",
+      "local": "images/13/1311303babef96ebb68d69a0ca4d593d2ba38a87.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/11.png",
+      "local": "images/8a/8af2585f33b7a84843bdecbd1ba297b47d728b62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/12.png",
+      "local": "images/e5/e51d8068feb68a38ec93d47f2306dbfd7fd29190.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/13.png",
+      "local": "images/b8/b85744c9f751618b9661946b2215b1d2153ccb22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/14.png",
+      "local": "images/5e/5e752b3cecb98775137d65c51c760e4532ff7b63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/15.png",
+      "local": "images/56/56f8dd822ae9fabb53552fb6f4e1aaecdb6da655.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/16.png",
+      "local": "images/e7/e7724544379f9a0e8e724c2a63c53763afd782cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/17.png",
+      "local": "images/6f/6f7c64c7c3f2068cea78a7dd50473a6f3da1adef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144653153745386/SYS201310241446531537453038_DA/18.png",
+      "local": "images/4e/4e2b254bda0f3c51cf469d0642092d7b0ea42380.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 54,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_79765bd1501e44c9ad7ca0c81e654b38",
+  "textHash": "9fcc814c8264d9e012f5",
+  "crawledAt": "2026-12-11T13:47:49.996Z"
+}

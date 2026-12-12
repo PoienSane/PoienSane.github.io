@@ -1,0 +1,33 @@
+{
+  "id": "83a35af2731845fe0239620446ae12ad",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2006?上海）在如图（a）所示的电路中，电源电压为$6\\,\\mathrm{V}$且不变，滑动变阻器上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，移动滑片P到某位置时，电压表、电流表的示数分别为$2\\,\\mathrm{V}$和$0.2\\,\\mathrm{A}$．求：<br>（1）滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值．<br>（2）电阻$\\mathrm{R_{1}}$的阻值．<br>（3）在移动滑片P的过程中，通过电阻$\\mathrm{R_{1}}$的最大电流$I_{\\text{最大}}$．<br>（4）改变滑片P的位置，使电压表、电流表指针偏离零刻度线的角度恰好相同，如图（b）和（c）所示，此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201104/3/45da47c2.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据串联电路电流特点，A的示数就是滑阻的电流，V的示数就是滑阻的电压，利用公式可求滑阻此时阻值；<br>（2）根据串联分压可知$\\mathrm{R_{1}}$的电压为电源电压减去$\\mathrm{R_{2}}$的电压，电流不变为A的示数，利用公式可求$\\mathrm{R_{1}}$阻值；<br>（3）通过电阻$\\mathrm{R_{1}}$的电流最大时，滑阻零阻值接入电路，则电流为电源电压除以$\\mathrm{R_{1}}$的阻值；<br>（4）电压表、电流表指针偏离零刻度线的角度恰好相同，分别对电压表和电流表取不同量程时的情况进行分析，利用公式电压除以电流可求电阻．</p><p><em>解答：</em>解：（1）$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>（2）$R_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>U-U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}-2\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$；<br>（3）$I_{\\text{大}}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$；<br>（4）∵电压表大量程时的分度值为$0.5\\,\\mathrm{V}$，小量程时的分度值为$0.1\\,\\mathrm{V}$，<br>电流表大量程时的分度值为$0.1\\,\\mathrm{A}$，小量程时的分度值为$0.02\\,\\mathrm{A}$，<br>设此时电压上的格数为n，则讨论得：<br>①当电压表、电流表均选大量程时；<br>滑动变阻器的阻值$R_{2}=$<table><tbody><tr><td>$n\\times 0.5\\,\\mathrm{V}$</td></tr><tr><td>$n\\times 0.1\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$．<br>②当电压表、电流表均选小量程时；<br>滑动变阻器的阻值$R_{2}=$<table><tbody><tr><td>$n\\times 0.1\\,\\mathrm{V}$</td></tr><tr><td>$n\\times 0.02\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$．<br>③当电压表选大量程、电流表选小量程时；<br>滑动变阻器的阻值$R_{2}=$<table><tbody><tr><td>$n\\times 0.5\\,\\mathrm{V}$</td></tr><tr><td>$n\\times 0.02\\,\\mathrm{A}$</td></tr></tbody></table>$=25\\,\\mathrm{\\Omega }$．<br>④因最大电流为$0.3\\,\\mathrm{A}$，故电流表不可能选大量程；<br>答：（1）滑动变阻器$\\mathrm{R_{2}}$接人电路的阻值为$10\\,\\mathrm{\\Omega }$．<br>（2）电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$．<br>（3）在移动滑片P的过程中，通过电阻$\\mathrm{R_{1}}$的最大电流$I_{\\text{最大}}$为$0.3\\,\\mathrm{A}$．<br>（4）此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值可能为$5\\,\\mathrm{\\Omega }$、$25\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>滑动变阻器的移动可以改变电路中的物理量的值，当滑阻阻值最大接入时电路的电流最小，与滑阻串联的用电器电压最小，若滑阻阻值最小接入电路就相当于导线，对电路无影响．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2006?上海）在如图（a）所示的电路中，电源电压为$6\\,\\mathrm{V}$且不变，滑动变阻器上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，移动滑片P到某位置时，电压表、电流表的示数分别为$2\\,\\mathrm{V}$和$0.2\\,\\mathrm{A}$．求：\n（1）滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值．\n（2）电阻$\\mathrm{R_{1}}$的阻值．\n（3）在移动滑片P的过程中，通过电阻$\\mathrm{R_{1}}$的最大电流$I_{\\text{最大}}$．\n（4）改变滑片P的位置，使电压表、电流表指针偏离零刻度线的角度恰好相同，如图（b）和（c）所示，此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值．\n[图]",
+  "answerText": "分析：（1）根据串联电路电流特点，A的示数就是滑阻的电流，V的示数就是滑阻的电压，利用公式可求滑阻此时阻值；\n（2）根据串联分压可知$\\mathrm{R_{1}}$的电压为电源电压减去$\\mathrm{R_{2}}$的电压，电流不变为A的示数，利用公式可求$\\mathrm{R_{1}}$阻值；\n（3）通过电阻$\\mathrm{R_{1}}$的电流最大时，滑阻零阻值接入电路，则电流为电源电压除以$\\mathrm{R_{1}}$的阻值；\n（4）电压表、电流表指针偏离零刻度线的角度恰好相同，分别对电压表和电流表取不同量程时的情况进行分析，利用公式电压除以电流可求电阻．\n解答：解：（1）$R_{2}=$U2 | \nI | \n$=$$2\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n（2）$R_{1}=$U1 | \nI | \n$=$U-U2 | \nI | \n$=$$6\\,\\mathrm{V}-2\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$；\n（3）$I_{\\text{大}}=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$；\n（4）∵电压表大量程时的分度值为$0.5\\,\\mathrm{V}$，小量程时的分度值为$0.1\\,\\mathrm{V}$，\n电流表大量程时的分度值为$0.1\\,\\mathrm{A}$，小量程时的分度值为$0.02\\,\\mathrm{A}$，\n设此时电压上的格数为n，则讨论得：\n①当电压表、电流表均选大量程时；\n滑动变阻器的阻值$R_{2}=$$n\\times 0.5\\,\\mathrm{V}$ | \n$n\\times 0.1\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$．\n②当电压表、电流表均选小量程时；\n滑动变阻器的阻值$R_{2}=$$n\\times 0.1\\,\\mathrm{V}$ | \n$n\\times 0.02\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$．\n③当电压表选大量程、电流表选小量程时；\n滑动变阻器的阻值$R_{2}=$$n\\times 0.5\\,\\mathrm{V}$ | \n$n\\times 0.02\\,\\mathrm{A}$ | \n$=25\\,\\mathrm{\\Omega }$．\n④因最大电流为$0.3\\,\\mathrm{A}$，故电流表不可能选大量程；\n答：（1）滑动变阻器$\\mathrm{R_{2}}$接人电路的阻值为$10\\,\\mathrm{\\Omega }$．\n（2）电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$．\n（3）在移动滑片P的过程中，通过电阻$\\mathrm{R_{1}}$的最大电流$I_{\\text{最大}}$为$0.3\\,\\mathrm{A}$．\n（4）此时滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值可能为$5\\,\\mathrm{\\Omega }$、$25\\,\\mathrm{\\Omega }$．\n点评：滑动变阻器的移动可以改变电路中的物理量的值，当滑阻阻值最大接入时电路的电流最小，与滑阻串联的用电器电压最小，若滑阻阻值最小接入电路就相当于导线，对电路无影响．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201104/3/45da47c2.png",
+      "local": "images/08/08104849f45ecf50d8d201dfc71b821b4dc5ba42.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 58,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_83a35af2731845fe0239620446ae12ad",
+  "textHash": "02a22ad2e56b1baa1241",
+  "crawledAt": "2026-12-11T14:05:35.809Z"
+}

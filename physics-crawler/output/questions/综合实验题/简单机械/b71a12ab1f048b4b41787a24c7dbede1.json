@@ -1,0 +1,69 @@
+{
+  "id": "b71a12ab1f048b4b41787a24c7dbede1",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "简单机械",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏省扬州市仪征市大仪中学九年级（上）期末物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小明做“测滑轮组机械效率”实验时，用右图所示中的滑轮，组装成滑轮组，请在图中画出使用该滑轮组时最省力的绕法．用此滑轮组将重为$3.6\\,\\mathrm{N}$的物体匀速提起时，拉力的功率为$0.36\\,\\mathrm{W}$，滑轮组的机械效率为75%．<br>（忽略摩擦及绳重）求：<br>（1）绳子自由端移动的速度和动滑轮的总重．<br>（2）若用此滑轮组提起小于$3.6\\,\\mathrm{N}$的重物时，其机械效率将如何改变？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>滑轮组使用时要最省力绳子股数应最多，本题最多可以绕出4股绳子．",
+  "analysis": "（1）利用公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/0.png\">求出F，再利用公式$P=Fv$求出绳子自由端移动的速度v；<br>$W_{\\text{额外}}=G_{\\text{动}}\\,\\mathrm{h}$，$W_{\\text{有用}}=Gh$，再利用$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/1.png\">求出动滑轮重力$G_{\\text{动}}$．<br>（2）当提升物体的重力减小时，有用功减小，额外功不变，故其机械效率减小，或找到机械效率的表达式，判断出$\\eta$的变化．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/images2.png\">解：最省力时绕4股绳子，根据“奇动偶定”法则，4股应从定滑轮挂钩上开始绕绳子，绕法如图，绳子段数$n=4$．<br>（1）因为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/2.png\">所以拉力为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/3.png\"><br>由于$P=Fv$所以绳子自由端移动速度为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/4.png\"><br>由于忽略摩擦及绳重，则<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/5.png\"><br>所以动滑轮重<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/6.png\"><br>答：绳子自由端移动的速度为$0.3\\,\\mathrm{m/s}$，动滑轮的总重为$1.2\\,\\mathrm{N}$．<br>（2）由于忽略摩擦及绳重<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/7.png\">，<br>所以当提升的物体重力减小时，滑轮组机械效率减小．<br>答：用此滑轮组提起小于$3.6\\,\\mathrm{N}$的重物时，其机械效率将减小．<br><em>点评：</em>用滑轮组提升重物时，记住克服物体重力所做的功为有用功，克服摩擦及滑轮重力所做的功为额外功，有用功加额外功等于总功，有用功比总功等于机械效率．",
+  "answerIsImage": false,
+  "stemText": "小明做“测滑轮组机械效率”实验时，用右图所示中的滑轮，组装成滑轮组，请在图中画出使用该滑轮组时最省力的绕法．用此滑轮组将重为$3.6\\,\\mathrm{N}$的物体匀速提起时，拉力的功率为$0.36\\,\\mathrm{W}$，滑轮组的机械效率为75%．\n（忽略摩擦及绳重）求：\n（1）绳子自由端移动的速度和动滑轮的总重．\n（2）若用此滑轮组提起小于$3.6\\,\\mathrm{N}$的重物时，其机械效率将如何改变？\n[图]",
+  "answerText": "分析：滑轮组使用时要最省力绳子股数应最多，本题最多可以绕出4股绳子． （1）利用公式$\\eta =$[图]求出F，再利用公式$P=Fv$求出绳子自由端移动的速度v；\n$W_{\\text{额外}}=G_{\\text{动}}\\,\\mathrm{h}$，$W_{\\text{有用}}=Gh$，再利用$\\eta =$[图]求出动滑轮重力$G_{\\text{动}}$．\n（2）当提升物体的重力减小时，有用功减小，额外功不变，故其机械效率减小，或找到机械效率的表达式，判断出$\\eta$的变化．\n解答：[图]解：最省力时绕4股绳子，根据“奇动偶定”法则，4股应从定滑轮挂钩上开始绕绳子，绕法如图，绳子段数$n=4$．\n（1）因为[图]所以拉力为[图]\n由于$P=Fv$所以绳子自由端移动速度为[图]\n由于忽略摩擦及绳重，则[图]\n所以动滑轮重[图]\n答：绳子自由端移动的速度为$0.3\\,\\mathrm{m/s}$，动滑轮的总重为$1.2\\,\\mathrm{N}$．\n（2）由于忽略摩擦及绳重[图]，\n所以当提升的物体重力减小时，滑轮组机械效率减小．\n答：用此滑轮组提起小于$3.6\\,\\mathrm{N}$的重物时，其机械效率将减小．\n点评：用滑轮组提升重物时，记住克服物体重力所做的功为有用功，克服摩擦及滑轮重力所做的功为额外功，有用功加额外功等于总功，有用功比总功等于机械效率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_ST/images0.png",
+      "local": "images/2a/2a910bc25523d85c64755877ab79b7571dc4e683.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/0.png",
+      "local": "images/fb/fb925e69288e7c36618f10b0fe5a12a49d6e5398.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/1.png",
+      "local": "images/6d/6dc4d5e9420b96a73491d53a32cdb9a64e78bc90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/images2.png",
+      "local": "images/e8/e8934dae7437872007d15c1376362a2babee4bab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/2.png",
+      "local": "images/bf/bfac48b554a381c28f881478ae59a9926b4c07f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/3.png",
+      "local": "images/6f/6f133688b34116a9b169c9516d1ce4f667eee451.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/4.png",
+      "local": "images/42/4213d83e2e572e5750a344e906f24758cd950a2d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/5.png",
+      "local": "images/5e/5e2d89b8796993157dd931f775cc58cb18bd9993.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/6.png",
+      "local": "images/b3/b337fe88eb6e0e60a3cae1134e65abc42ba21213.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182142883566021/SYS201311041821428835660028_DA/7.png",
+      "local": "images/1e/1e7eb35471f2a169e93a8fc3b6f9d498b0f8b92e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b71a12ab1f048b4b41787a24c7dbede1",
+  "textHash": "b817646b2ab834d26da8",
+  "crawledAt": "2026-12-11T14:11:22.991Z"
+}

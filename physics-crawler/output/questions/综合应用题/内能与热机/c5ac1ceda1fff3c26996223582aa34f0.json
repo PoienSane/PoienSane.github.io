@@ -1,0 +1,101 @@
+{
+  "id": "c5ac1ceda1fff3c26996223582aa34f0",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图为某汽车发动机．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_ST/SYS201902041005279478414434_ST.001.png\" width=\"232\" height=\"163\"></p><p>（1）试推导一次做功冲程中，气体对活塞做的功$W=pV$（P为气缸内气体平均压强，V为活塞移动过的体积，即为排气量）</p><p>（2）发动机的效率是汽车的经济性能指标之一，厂家提供的某汽车出厂的部分参数如下：</p><p>①测试数据，汽车在平直公路上以$90\\,\\mathrm{km/h}$的速度匀速行驶，百公里耗油量为$10\\,\\mathrm{L}$，发动机的输出功率为$20\\,\\mathrm{kW}$；</p><p>②使用燃料，93号汽油（热值为$q=4.6\\times 107\\,\\mathrm{J/kg}$）、密度为$\\rho =0.8\\times 103\\,\\mathrm{kg/m}3$ ． 请用以上参数推算在测试条件下，该汽车发动机的效率．</p>",
+  "options": [],
+  "answer": "（1）推导过程见解析；（2）21.7%．",
+  "analysis": "【解析】分析：（1）在做功冲程里，求出了燃气对活塞的压强，知道活塞的面积，利用<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.001.png\" width=\"40\" height=\"33\" class=\"math-img\"> 求活塞受到的压力；又知道活塞移动的距离（冲程长），利用功的公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.002.png\" width=\"57\" height=\"19\" class=\"math-img\">求每个做功冲程燃气做功；根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.003.png\" width=\"52\" height=\"19\" class=\"math-img\">即可求出发动机的单缸排量。</p><p>（2）要解决此题需要掌握热机效率的概念：热机用来做有用功的能量与燃料完全燃烧放出的热量之比。其中首先根据公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.004.png\" width=\"56\" height=\"19\" class=\"math-img\">计算出发动机做的功，即有用功；根据公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.005.png\" width=\"57\" height=\"19\" class=\"math-img\"> 计算出汽油的质量，然后根据公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.006.png\" width=\"58\" height=\"19\" class=\"math-img\">计算出燃料完全燃烧放出的能量，最后根据公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.007.png\" width=\"44\" height=\"33\" class=\"math-img\">计算热机的效率。</p><p>解答：（1）由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.001.png\" width=\"40\" height=\"33\" class=\"math-img\">可知，活塞受到的压力：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.008.png\" width=\"69\" height=\"19\" class=\"math-img\">因为在做功冲程，活塞移动的距离为L，所以燃气对活塞所做的功：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.009.png\" width=\"107\" height=\"19\" class=\"math-img\">；因为发动机的单缸排量<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.010.png\" width=\"51\" height=\"19\" class=\"math-img\">；故<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.011.png\" width=\"148\" height=\"19\" class=\"math-img\">；</p><p>（2）百公里耗油量为$10\\,\\mathrm{L}$，故油的质量是：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.012.png\" width=\"322\" height=\"23\">；<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.013.png\" width=\"397\" height=\"26\">；汽车运动的时间，据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.014.png\" width=\"38\" height=\"33\" class=\"math-img\">可知：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.015.png\" width=\"178\" height=\"43\">；做的有用功为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.016.png\" width=\"334\" height=\"26\">；</p><p>故效率是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.017.png\" width=\"344\" height=\"39\">；</p><p>答：（1）推导过程见上面的解析；（2）据以上参数推算在测试条件下，该汽车发动机的效率是21.7%。</p>",
+  "answerIsImage": false,
+  "stemText": "如图为某汽车发动机．\n[图]\n（1）试推导一次做功冲程中，气体对活塞做的功$W=pV$（P为气缸内气体平均压强，V为活塞移动过的体积，即为排气量）\n（2）发动机的效率是汽车的经济性能指标之一，厂家提供的某汽车出厂的部分参数如下：\n①测试数据，汽车在平直公路上以$90\\,\\mathrm{km/h}$的速度匀速行驶，百公里耗油量为$10\\,\\mathrm{L}$，发动机的输出功率为$20\\,\\mathrm{kW}$；\n②使用燃料，93号汽油（热值为$q=4.6\\times 107\\,\\mathrm{J/kg}$）、密度为$\\rho =0.8\\times 103\\,\\mathrm{kg/m}3$ ． 请用以上参数推算在测试条件下，该汽车发动机的效率．",
+  "answerText": "（1）推导过程见解析；（2）21.7%． 【解析】分析：（1）在做功冲程里，求出了燃气对活塞的压强，知道活塞的面积，利用[图] 求活塞受到的压力；又知道活塞移动的距离（冲程长），利用功的公式[图]求每个做功冲程燃气做功；根据[图]即可求出发动机的单缸排量。\n（2）要解决此题需要掌握热机效率的概念：热机用来做有用功的能量与燃料完全燃烧放出的热量之比。其中首先根据公式[图]计算出发动机做的功，即有用功；根据公式[图] 计算出汽油的质量，然后根据公式[图]计算出燃料完全燃烧放出的能量，最后根据公式[图]计算热机的效率。\n解答：（1）由[图]可知，活塞受到的压力：[图]因为在做功冲程，活塞移动的距离为L，所以燃气对活塞所做的功：[图]；因为发动机的单缸排量[图]；故[图]；\n（2）百公里耗油量为$10\\,\\mathrm{L}$，故油的质量是：[图]；[图]；汽车运动的时间，据[图]可知：[图]；做的有用功为：[图]；\n故效率是[图]；\n答：（1）推导过程见上面的解析；（2）据以上参数推算在测试条件下，该汽车发动机的效率是21.7%。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_ST/SYS201902041005279478414434_ST.001.png",
+      "local": "images/d4/d4e140f1d0ae42214954e5c3893c74f14defa30b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.001.png",
+      "local": "images/0a/0a713fcaf72322ddf8a2b6bdda56ca9eb2484a54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.002.png",
+      "local": "images/b5/b5509877c0693a78c5c1b445459d2e2c95f3cf5d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.003.png",
+      "local": "images/a7/a7c55e15e75d6f79d426190fd79c0bc317f57026.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.004.png",
+      "local": "images/f3/f3b5e8c8292d15b8bad8577cd27abcaea7546ad4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.005.png",
+      "local": "images/85/8546b98b31c3fe09714aadf775af04c0cd9e9033.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.006.png",
+      "local": "images/cf/cf29755476e7a67c9239e2097007cafe34fe73fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.007.png",
+      "local": "images/e1/e122e8eea8252c4d5f215d9e9ac461e4e4dee3f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.008.png",
+      "local": "images/a9/a939c0d23521b23b45f1db857d6a23dec17f8bdc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.009.png",
+      "local": "images/66/66f71af3251c863c8b90395954309652fffc2be5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.010.png",
+      "local": "images/1b/1ba7654daae93a9fd527f51dacf6a9b7fe417970.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.011.png",
+      "local": "images/8c/8c935c393d624a2c4e2b1eae21230ba1147615b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.012.png",
+      "local": "images/aa/aa409031c65bdd5ad4d7455dce81d5d8305b5bc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.013.png",
+      "local": "images/a9/a994f59e17f6db9b1dd463f94235d4763dad34a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.014.png",
+      "local": "images/10/10ed2b96acff577ecb56037b46fea35665d19436.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.015.png",
+      "local": "images/31/31f64fc4ed5639f23561da038588ad68f4dd5d8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.016.png",
+      "local": "images/87/873f33b9e5c260e9ec39b7fce0c68d5744064e75.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/02/04/10/ac5ee7e5/SYS201902041005279478414434_DA/SYS201902041005279478414434_DA.017.png",
+      "local": "images/5a/5a3d6c5a84ad11d1350cbbd17a297bda63f5547f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c5ac1ceda1fff3c26996223582aa34f0",
+  "textHash": "f7e840f7f8e1955ec16d",
+  "crawledAt": "2026-12-11T14:05:20.359Z"
+}

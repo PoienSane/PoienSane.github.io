@@ -1,0 +1,37 @@
+{
+  "id": "d93280f53faf63fc35b42ae49c51d391",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年安徽省中考物理模拟试卷（解析版）",
+  "year": "2009",
+  "province": "安徽",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "我们坐在教室里随地球自转的速度大约是<u> </u>米/秒（只要求1位有效数字，按地球半径约6400千米，北纬30度位置计算）．",
+  "options": [],
+  "answer": "<em>分析：</em>先根据自转时间计算角速度，再利用公式$v=\\omega r$求出自转速度．<br><em>解答：</em>解：按地球半径约$R=6400$千米，北纬$\\varphi =30^\\circ$位置计算，<br>角速度$\\omega =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409261982720880/SYS201310240926198272088000_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409261982720880/SYS201310240926198272088000_DA/1.png\">$=7.27\\times 10^{-5}\\,\\mathrm{rad/s}$；<br>线速度$v=\\omega r=\\omega Rcos\\varphi =7.27\\times 10^{-5}\\,\\mathrm{rad/s}\\times 6400000\\,\\mathrm{m}\\times cos30^\\circ =400\\,\\mathrm{m/s}$．<br>故答案为：400．<br><em>点评：</em>本题考查速度的计算，关键知知道地球自转的周期和角速度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "我们坐在教室里随地球自转的速度大约是 米/秒（只要求1位有效数字，按地球半径约6400千米，北纬30度位置计算）．",
+  "answerText": "分析：先根据自转时间计算角速度，再利用公式$v=\\omega r$求出自转速度．\n解答：解：按地球半径约$R=6400$千米，北纬$\\varphi =30^\\circ$位置计算，\n角速度$\\omega =$[图]$=$[图]$=7.27\\times 10^{-5}\\,\\mathrm{rad/s}$；\n线速度$v=\\omega r=\\omega Rcos\\varphi =7.27\\times 10^{-5}\\,\\mathrm{rad/s}\\times 6400000\\,\\mathrm{m}\\times cos30^\\circ =400\\,\\mathrm{m/s}$．\n故答案为：400．\n点评：本题考查速度的计算，关键知知道地球自转的周期和角速度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409261982720880/SYS201310240926198272088000_DA/0.png",
+      "local": "images/47/47551f1fd009f16d05f74bd13bda7a579990ab65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409261982720880/SYS201310240926198272088000_DA/1.png",
+      "local": "images/bb/bb848a1b595e8d0dcf5e27109e2eff3c81acd820.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d93280f53faf63fc35b42ae49c51d391",
+  "textHash": "3885e755aa04e6724f84",
+  "crawledAt": "2026-12-11T13:57:41.591Z"
+}

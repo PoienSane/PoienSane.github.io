@@ -1,0 +1,57 @@
+{
+  "id": "d9a69e8cc33d2abb91c50e1a685c8b72",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "专项题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压为$15\\,\\mathrm{V}$，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，求：<br>（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，电流表的读数是多少．<br>（2）当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电压表的读数是多少．</p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/2012071817040080511463.png\"></p>",
+  "options": [],
+  "answer": "（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，等效电路图如图所示：<br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716020227794.png\"><br>$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$电路中的电流：I=<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/20120718171602169896.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716023191366.png\">$=3\\,\\mathrm{A}$；所以电流表的示数为$3\\,\\mathrm{A}$．<br>（2）当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，等效电路图如图所示：<br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716025897147.png\"><br>$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联电路的总电阻：$R=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$；<br>电路中的电流：I′$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/20120718171602727670.png\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716028851554.png\">$=1\\,\\mathrm{A}$；$\\mathrm{R_{1}}$两端的电压：$U_{1}=I_{1}R_{1}=1\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=5\\,\\mathrm{V}$",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$15\\,\\mathrm{V}$，$R_{1}=5\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，求：\n（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，电流表的读数是多少．\n（2）当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电压表的读数是多少．\n [图]",
+  "answerText": "（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，等效电路图如图所示：\n[图]\n$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$电路中的电流：I=[图]$=$[图]$=3\\,\\mathrm{A}$；所以电流表的示数为$3\\,\\mathrm{A}$．\n（2）当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，等效电路图如图所示：\n[图]\n$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联电路的总电阻：$R=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$；\n电路中的电流：I′$=$[图]$=$[图]$=1\\,\\mathrm{A}$；$\\mathrm{R_{1}}$两端的电压：$U_{1}=I_{1}R_{1}=1\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=5\\,\\mathrm{V}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/2012071817040080511463.png",
+      "local": "images/05/054f988202b9ced22866a96c0883964b20049dc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716020227794.png",
+      "local": "images/f1/f159700b858e2da7a9eb1081400f79f6834b4642.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/20120718171602169896.png",
+      "local": "images/96/9636bb9de6fbbe3fbd22b2cf6607d6f700a84144.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716023191366.png",
+      "local": "images/d0/d0627a62a5e9b0b53c0af5aaf7058c298610cd1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716025897147.png",
+      "local": "images/5a/5ab03cc5728d8f27306286c97a1d9af94c8cbb9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/20120718171602727670.png",
+      "local": "images/58/58f4ba5dece767de0e580ccf269271c6110b18ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120718/201207181716028851554.png",
+      "local": "images/ba/ba32787681b20cfd864070d1249ff5cad2fe7c83.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d9a69e8cc33d2abb91c50e1a685c8b72",
+  "textHash": "4e56ea972a7fb209f20f",
+  "crawledAt": "2026-12-11T14:04:30.995Z"
+}

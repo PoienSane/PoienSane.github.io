@@ -1,0 +1,61 @@
+{
+  "id": "ffd3c7ac25cb46bd558d03fc8b3b327c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "北京市怀柔区2011年中考一模物理试题",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p> 如图所示电路中，电源两端的电压和灯丝的电阻均保持不变，定值电阻<i>R</i>$_{1}$＝25 $\\Omega$．只闭合开关$\\mathrm{S_{1}}$时，灯L正常发光；只闭合开关$\\mathrm{S_{3}}$时，灯L的实际功率为其额定功率的<img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/A/Image56.gif\" width=\"21\" height=\"41\">，<i>R</i>$_{2}$消耗的功率为0<b>.</b>5 W；改变三个开关的状态，在保证<i>R</i>$_{1}$工作的条件下，若<i>R</i>$_{1}$消耗的最大功率和最小功率之比为4∶1．求： <img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/A/Image57.gif\" width=\"265\" height=\"196\"> (1)灯丝的电阻<i>R</i>$_{\\text{灯}}$； (2)电源两端的电压<i>U</i>； (请画出相关的等效电路图) </p>",
+  "options": [],
+  "answer": "答案：<br>解析：<table><tbody><tr><td></td><td> <p> 解：(1)只闭合开关$\\mathrm{S_{1}}$时，电路结构如图(1)所示．</p> <p><img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image58.gif\" width=\"80\" height=\"77\"></p> <p> 只闭合开关$\\mathrm{S_{3}}$时，电路结构如图(2)所示． 1分</p> <p><img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image59.gif\" width=\"116\" height=\"78\"></p> <p> 由题意可知 <img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image60.gif\" width=\"92\" height=\"45\">，所以<i>I</i>$_{\\text{额}}$＝4<i>I</i>① 1分</p> <p> 同时对于图1、2所示的两电路状态有</p> <p> <i>I</i>$_{\\text{额}}$<i>R</i>$_{\\text{灯}}$＝<i>I</i>(<i>R</i>$_{1}$＋<i>R</i>$_{2}$＋<i>R</i>$_{\\text{灯}}$)② 1分</p> <p> 保证<i>R</i>$_{1}$处于工作状态，有如下三种电路情况：</p> <p> 第一，开关$\\mathrm{S_{3}}$闭合，如图(2)所示；</p> <p> 第二，开关$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合，如图(3)所示；</p> <p><img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image61.gif\" width=\"67\" height=\"74\"></p> <p> 第三，开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$均闭合，如图(4)所示．</p> <p><img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image62.gif\" width=\"84\" height=\"108\"></p> <p> 对图(2)、图(3)、和图(4)分析可知，处于图(2)所示的状态时<i>R</i>$_{1}$消耗的功率最小，记为<i>P</i>$_{\\text{1小}}$；处于图(3)、图(4)所示的状态时，<i>R</i>$_{1}$消耗的功率等大，均为最大功率，记为<i>P</i>$_{\\text{1大}}$．所以依题意有</p> <p> <img src=\"https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image63.gif\" width=\"192\" height=\"89\">，解得<i>R</i>$_{2}$＋<i>R</i>$_{\\text{灯}}$＝25 $\\Omega$③ 1分</p> <p> 联立上述三式，可解得：<i>R</i>$_{\\text{灯}}$＝12<b>.</b>5 $\\Omega$，<i>R</i>$_{2}$＝12<b>.</b>5 $\\Omega$ 1分</p> <p> (2)对图(2)所示电路状态有</p> <p> <i>P</i>$_{2}$＝<i>I</i>$^{2}$<i>R</i>$_{2}$＝0<b>.</b>5 W，解得<i>I＝</i>0<b>.</b>2 A．</p> <p> 对此电路状态根据欧姆定律有</p> <p> <i>U＝I</i>(<i>R</i>$_{1}$＋<i>R</i>$_{2}$＋<i>R</i>$_{\\text{灯}}$)＝0<b>.</b>2 $A\\times (25$ $\\Omega$＋12<b>.</b>5 $\\Omega$＋12<b>.</b>5 $\\Omega$)＝10 V． 1分</p> </td></tr></tbody></table>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，电源两端的电压和灯丝的电阻均保持不变，定值电阻R$_{1}$＝25 $\\Omega$．只闭合开关$\\mathrm{S_{1}}$时，灯L正常发光；只闭合开关$\\mathrm{S_{3}}$时，灯L的实际功率为其额定功率的[图]，R$_{2}$消耗的功率为0.5 W；改变三个开关的状态，在保证R$_{1}$工作的条件下，若R$_{1}$消耗的最大功率和最小功率之比为4∶1．求： [图] (1)灯丝的电阻R$_{\\text{灯}}$； (2)电源两端的电压U； (请画出相关的等效电路图)",
+  "answerText": "答案：\n解析： | 解：(1)只闭合开关$\\mathrm{S_{1}}$时，电路结构如图(1)所示．\n [图]\n 只闭合开关$\\mathrm{S_{3}}$时，电路结构如图(2)所示． 1分\n [图]\n 由题意可知 [图]，所以I$_{\\text{额}}$＝4I① 1分\n 同时对于图1、2所示的两电路状态有\n I$_{\\text{额}}$R$_{\\text{灯}}$＝I(R$_{1}$＋R$_{2}$＋R$_{\\text{灯}}$)② 1分\n 保证R$_{1}$处于工作状态，有如下三种电路情况：\n 第一，开关$\\mathrm{S_{3}}$闭合，如图(2)所示；\n 第二，开关$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合，如图(3)所示；\n [图]\n 第三，开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$均闭合，如图(4)所示．\n [图]\n 对图(2)、图(3)、和图(4)分析可知，处于图(2)所示的状态时R$_{1}$消耗的功率最小，记为P$_{\\text{1小}}$；处于图(3)、图(4)所示的状态时，R$_{1}$消耗的功率等大，均为最大功率，记为P$_{\\text{1大}}$．所以依题意有\n [图]，解得R$_{2}$＋R$_{\\text{灯}}$＝25 $\\Omega$③ 1分\n 联立上述三式，可解得：R$_{\\text{灯}}$＝12.5 $\\Omega$，R$_{2}$＝12.5 $\\Omega$ 1分\n (2)对图(2)所示电路状态有\n P$_{2}$＝I$^{2}$R$_{2}$＝0.5 W，解得I＝0.2 A．\n 对此电路状态根据欧姆定律有\n U＝I(R$_{1}$＋R$_{2}$＋R$_{\\text{灯}}$)＝0.2 $A\\times (25$ $\\Omega$＋12.5 $\\Omega$＋12.5 $\\Omega$)＝10 V． 1分\n |",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/A/Image56.gif",
+      "local": "images/5f/5fa1e710f4f612cdd05de2e1deb125b2da1143ca.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/A/Image57.gif",
+      "local": "images/23/23776d4e465e1c1832b9c34c277ab9d9c1a66a22.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image58.gif",
+      "local": "images/c4/c4a96cba126ee4642bda0830b2cd154a718cc8fc.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image59.gif",
+      "local": "images/06/069e0d0cee4ff624ab1e153db7a23a5783dde7e8.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image60.gif",
+      "local": "images/1c/1c09b2885771c79c6981ffe6d6b2662ab8077f8e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image61.gif",
+      "local": "images/e4/e42a805c70e41364fed7fbb0d5485fe26a78621c.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image62.gif",
+      "local": "images/14/140f711585d6de661164e1179fa95776055daba2.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic7/pages/31A2/0805/0038/9bb25345709695831eb931628bda460c/C/Image63.gif",
+      "local": "images/97/97fb8b1ed1de3e879b29c60ce6b8f20a547a365a.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "038",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ffd3c7ac25cb46bd558d03fc8b3b327c",
+  "textHash": "6445ef340c4372a54390",
+  "crawledAt": "2026-12-11T13:46:12.046Z"
+}

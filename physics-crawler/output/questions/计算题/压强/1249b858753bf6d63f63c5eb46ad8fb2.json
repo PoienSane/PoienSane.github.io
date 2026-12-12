@@ -1,0 +1,49 @@
+{
+  "id": "1249b858753bf6d63f63c5eb46ad8fb2",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年广西柳州市中考物理试卷（解析版）",
+  "year": "2008",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "2007年12月26日，沉睡海底800多年的“南海一号”古沉船被打捞船用起重机成功吊起．起吊前，先用一个长方体形状的箱子将古船密封在内，称之为沉箱．该沉箱长$36\\,\\mathrm{m}$、宽$15\\,\\mathrm{m}$、高$5\\,\\mathrm{m}$，沉箱被吊离水面后，由水平地面上16个气囊垫着，此时，包裹着古船的沉箱已完全脱离起重机钢绳的作用，它的总质量为3500t（海水取$1.00\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）．<br>求：（1）沉箱浸没在海水中受到的浮力多大？<br>（2）设$20\\,\\mathrm{m}$深的海水产生的压强$p_{1}$与沉箱对气囊的压强$p_{2}$之比为6：7，则16个气囊与沉箱的接触面积为多大？（9分）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用浮力计算公式$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$计算沉箱浸没在海水中时受到的浮力．<br>（2）利用液体压强先求得$20\\,\\mathrm{m}$深的海水产生的压强，再利用两压强之比求得沉箱对气囊的压强，利用固体压强公式求得气囊与沉箱的接触面积．<br><em>解答：</em>解：（1）∵$V_{\\text{排}}=V_{\\text{箱}}=36\\,\\mathrm{m}\\times 15\\,\\mathrm{m}\\times 5\\,\\mathrm{m}=2700\\,\\mathrm{m^{3}}$，<br>∴$F_{\\text{浮}}=\\rho _{\\text{海水}}gV_{\\text{排}}=1.00\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2700\\,\\mathrm{m^{3}}=2.7\\times 10^{7}\\,\\mathrm{N}$，<br>（2）∵$p_{1}=\\rho _{\\text{海水}}gh=1.00\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 20\\,\\mathrm{m}=2\\times 10^{5}\\,\\mathrm{Pa}$，<br>∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/0.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/1.png\">，<br>∵$F=G=mg=3500\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=3.5\\times 10^{7}\\,\\mathrm{N}$，<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/2.png\">，<br>∴S=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/4.png\">$=150\\,\\mathrm{m^{2}}$，<br>答：（1）沉箱浸没在海水中受到的浮力为$2.7\\times 10^{7}\\,\\mathrm{N}$．<br>（2）16个气囊与沉箱的接触面积为$150\\,\\mathrm{m^{2}}$．<br><em>点评：</em>本题考查液体压强的计算以及浮力大小的计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2007年12月26日，沉睡海底800多年的“南海一号”古沉船被打捞船用起重机成功吊起．起吊前，先用一个长方体形状的箱子将古船密封在内，称之为沉箱．该沉箱长$36\\,\\mathrm{m}$、宽$15\\,\\mathrm{m}$、高$5\\,\\mathrm{m}$，沉箱被吊离水面后，由水平地面上16个气囊垫着，此时，包裹着古船的沉箱已完全脱离起重机钢绳的作用，它的总质量为3500t（海水取$1.00\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）．\n求：（1）沉箱浸没在海水中受到的浮力多大？\n（2）设$20\\,\\mathrm{m}$深的海水产生的压强$p_{1}$与沉箱对气囊的压强$p_{2}$之比为6：7，则16个气囊与沉箱的接触面积为多大？（9分）",
+  "answerText": "分析：（1）利用浮力计算公式$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$计算沉箱浸没在海水中时受到的浮力．\n（2）利用液体压强先求得$20\\,\\mathrm{m}$深的海水产生的压强，再利用两压强之比求得沉箱对气囊的压强，利用固体压强公式求得气囊与沉箱的接触面积．\n解答：解：（1）∵$V_{\\text{排}}=V_{\\text{箱}}=36\\,\\mathrm{m}\\times 15\\,\\mathrm{m}\\times 5\\,\\mathrm{m}=2700\\,\\mathrm{m^{3}}$，\n∴$F_{\\text{浮}}=\\rho _{\\text{海水}}gV_{\\text{排}}=1.00\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2700\\,\\mathrm{m^{3}}=2.7\\times 10^{7}\\,\\mathrm{N}$，\n（2）∵$p_{1}=\\rho _{\\text{海水}}gh=1.00\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 20\\,\\mathrm{m}=2\\times 10^{5}\\,\\mathrm{Pa}$，\n∵[图]，\n∴[图]，\n∵$F=G=mg=3500\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=3.5\\times 10^{7}\\,\\mathrm{N}$，\n[图]，\n∴S=[图]$=$[图]$=150\\,\\mathrm{m^{2}}$，\n答：（1）沉箱浸没在海水中受到的浮力为$2.7\\times 10^{7}\\,\\mathrm{N}$．\n（2）16个气囊与沉箱的接触面积为$150\\,\\mathrm{m^{2}}$．\n点评：本题考查液体压强的计算以及浮力大小的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/0.png",
+      "local": "images/f9/f9c8f40c3016638803320c2726809e6885ad011d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/1.png",
+      "local": "images/8f/8f45fa9b5d75bf84205d3d0340eb6dab745f5dc6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/2.png",
+      "local": "images/f8/f889ad02d1a15e9547041808ab49e61ed9561c47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/3.png",
+      "local": "images/69/69e95c4e1c2a60c862abd8636105ae64561ad228.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310580199212778/SYS201310231058019921277034_DA/4.png",
+      "local": "images/b4/b4d4f9709ab8c9e995565eaab959c718206e178e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1249b858753bf6d63f63c5eb46ad8fb2",
+  "textHash": "e50c7e0bde1bfb452b1f",
+  "crawledAt": "2026-12-11T13:51:40.013Z"
+}

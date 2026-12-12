@@ -1,0 +1,73 @@
+{
+  "id": "a4168515d68439d5396c8b5a7e0a9334",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年上海市长宁区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "如图所示，水平地面上有一质量为0.1千克、容积为$2.5\\times 10^{-4}$米$^{3}$的玻璃瓶，它的底面积为$2.0\\times 10^{-3}$米$^{2}$，瓶内盛有0.2千克的水．一只口渴的乌鸦，为了喝到瓶内的水，将每块质量为0.01千克、密度为$2.5\\times 10^{3}$千克/米$^{3}$的相同的小石子投入瓶中．当水面与瓶口相平时，求：<br>①乌鸦投入小石子的最少数量值n．<br>②这时，玻璃瓶对地面的压强p．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据密度公式变形V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/0.png\">可求出水的体积，用瓶子的容积减去水的体积即为小石子的总体积，再根据一块小石子的质量和密度可求出一块小石子的体积，用小石子的总体积除以一块小石子的体积即为乌鸦投入小石子的最少数量值n．<br>（2）利用$G=mg$可求出玻璃瓶的总重力（包括玻璃瓶、水、13块小石子的重力），此时的压力即为重力，再利用P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/1.png\">即可求出玻璃瓶对地面的压强．<br><em>解答：</em>解：①$V_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/3.png\">$=2.0\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>$V_{\\text{石子（总）}}=V_{\\text{瓶}}-V_{\\text{水}}=2.5\\times 10^{-4}\\,\\mathrm{m^{3}}-2.0\\times 10^{-4}\\,\\mathrm{m^{3}}=5.0\\times 10^{-5}\\,\\mathrm{m^{3}}$，<br>$V_{\\text{小石子}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/5.png\">$=4.0\\times 10^{-6}\\,\\mathrm{m^{3}}$，<br>n=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/6.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/7.png\">$=12.5\\approx 13$（块）<br>当乌鸦投入13块小石子后，水面就能与瓶口相平．<br>答：乌鸦投入小石子的最少数量值n为13块．<br>②$F=G=mg=$（$0.1\\,\\mathrm{kg}+0.2\\,\\mathrm{kg}+0.01\\,\\mathrm{kg}\\times 13-0.02\\times 10^{-3}\\,\\mathrm{kg}$）$\\times 9.8\\,\\mathrm{N/kg}=4.1944\\,\\mathrm{N}$<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/9.png\">$=2097.2\\,\\mathrm{Pa}$．<br>答：玻璃瓶对地面的压强为$2097.2\\,\\mathrm{Pa}$．<br><em>点评：</em>本题考查了学生对密度公式、液体压强公式的掌握和运用，关键是求石子的体积，求出乌鸦投入小石子的最少数量值n，不管是否大于5，都要进1；计算玻璃瓶对地面的压强时，要注意静止在水平面上的物体，此时的压力即为重力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，水平地面上有一质量为0.1千克、容积为$2.5\\times 10^{-4}$米$^{3}$的玻璃瓶，它的底面积为$2.0\\times 10^{-3}$米$^{2}$，瓶内盛有0.2千克的水．一只口渴的乌鸦，为了喝到瓶内的水，将每块质量为0.01千克、密度为$2.5\\times 10^{3}$千克/米$^{3}$的相同的小石子投入瓶中．当水面与瓶口相平时，求：\n①乌鸦投入小石子的最少数量值n．\n②这时，玻璃瓶对地面的压强p．\n[图]",
+  "answerText": "分析：（1）根据密度公式变形V=[图]可求出水的体积，用瓶子的容积减去水的体积即为小石子的总体积，再根据一块小石子的质量和密度可求出一块小石子的体积，用小石子的总体积除以一块小石子的体积即为乌鸦投入小石子的最少数量值n．\n（2）利用$G=mg$可求出玻璃瓶的总重力（包括玻璃瓶、水、13块小石子的重力），此时的压力即为重力，再利用P=[图]即可求出玻璃瓶对地面的压强．\n解答：解：①$V_{\\text{水}}=$[图]$=$[图]$=2.0\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n$V_{\\text{石子（总）}}=V_{\\text{瓶}}-V_{\\text{水}}=2.5\\times 10^{-4}\\,\\mathrm{m^{3}}-2.0\\times 10^{-4}\\,\\mathrm{m^{3}}=5.0\\times 10^{-5}\\,\\mathrm{m^{3}}$，\n$V_{\\text{小石子}}=$[图]$=$[图]$=4.0\\times 10^{-6}\\,\\mathrm{m^{3}}$，\nn=[图][图]$=12.5\\approx 13$（块）\n当乌鸦投入13块小石子后，水面就能与瓶口相平．\n答：乌鸦投入小石子的最少数量值n为13块．\n②$F=G=mg=$（$0.1\\,\\mathrm{kg}+0.2\\,\\mathrm{kg}+0.01\\,\\mathrm{kg}\\times 13-0.02\\times 10^{-3}\\,\\mathrm{kg}$）$\\times 9.8\\,\\mathrm{N/kg}=4.1944\\,\\mathrm{N}$\nP=[图]$=$[图]$=2097.2\\,\\mathrm{Pa}$．\n答：玻璃瓶对地面的压强为$2097.2\\,\\mathrm{Pa}$．\n点评：本题考查了学生对密度公式、液体压强公式的掌握和运用，关键是求石子的体积，求出乌鸦投入小石子的最少数量值n，不管是否大于5，都要进1；计算玻璃瓶对地面的压强时，要注意静止在水平面上的物体，此时的压力即为重力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_ST/images0.png",
+      "local": "images/7b/7bbcc5fb05cfdddfe278ce9dd6e5ecad45b0f7c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/0.png",
+      "local": "images/79/79f25d3ef7c41a5ecf6d272c3591e9b9ef34e80e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/1.png",
+      "local": "images/2c/2c24a7bac69d4dfb875f8c68671d8f55536793a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/2.png",
+      "local": "images/a0/a0d523a9072ea6c77f692e213483fe913a4a21ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/3.png",
+      "local": "images/d7/d7fc61d36897e941f24c43e7bdf787a132c5ae32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/4.png",
+      "local": "images/e1/e178e1e353326a14d43c08b0f6899fe1e02dfd86.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/5.png",
+      "local": "images/35/3554d45c484470a422023700c2b19b9ab3a64172.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/6.png",
+      "local": "images/ff/ff10481ad111eb3e09bf2409694a611b60f6a1e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/7.png",
+      "local": "images/18/18b91036d39e303671447e751bf711d92f023907.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/8.png",
+      "local": "images/62/62c0325cedd2d6592c7f97e97bb523e0f98701e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976020_DA/9.png",
+      "local": "images/46/46e8073ffd036ea8ee5581181a9cf4e2d082b2de.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a4168515d68439d5396c8b5a7e0a9334",
+  "textHash": "5952fa991b43de768ffb",
+  "crawledAt": "2026-12-11T14:01:34.803Z"
+}

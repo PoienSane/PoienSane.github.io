@@ -1,0 +1,33 @@
+{
+  "id": "e220745c74ed7ca79f76f6a8fb6dcac3",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>伦敦奥运会期间，一种环保混合动力汽车穿梭于各场馆之间，混合动力汽车启动时，内燃机并不工作，蓄电池通过某种方式向车轮输送能量；当需要高速行驶或蓄电池储存电能过低时，内燃机启动，既可以向车轮输送能量，也可以同时给蓄电池充电；当车辆需要全力加速时，内燃机和蓄电池还可以同时向车轮输送能量．一测试人员驾驶该车在平直公路上匀速行驶$0.5\\,\\mathrm{h}$，观察仪表盘，发现这段时间内汽车内燃机消耗燃油 $4.475\\,\\mathrm{kg}$，车速为$50\\,\\mathrm{km/h}$，蓄电池组储存的能量由最大值的60%增加到80%，蓄电池组储存的能量的最大值为$1.08\\times 108\\,\\mathrm{J}$．从汽车使用技术手册中，测试人员发现该车使用的燃油的热值为$4.0\\times 107\\,\\mathrm{J/kg}$，汽车行驶时所受阻力f和车速v的关系如上左图所示．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/565a81cf/SYS201712301122389497811679_ST/SYS201712301122389497811679_ST.001.jpeg\" width=\"200\" height=\"171\"></p><p>（1）混合动力车启动时，蓄电池 能转化为汽车 能．</p><p>（2）该车在测试过程中内燃机的牵引力所做功是多少？</p><p>（3）该车在测试过程中蓄电池组储存的能量增加了多少？</p><p>（4）试计算该汽车内燃机的效率（不计内燃机机械传动及充电过程中的能量损失）．</p>",
+  "options": [],
+  "answer": "化学能 机械能 $5\\times 1072.16\\times 107$ 40％",
+  "analysis": "【解析】试题分析：（1）混合动力车启动时，蓄电池把储存的化学能转化为汽车机械能；（2）由图象可知，当汽车的速度为$50\\,\\mathrm{km/h}$时，汽车受到的阻力为$2000\\,\\mathrm{N}$；汽车做匀速运动，由平衡条件得：汽车牵引力$F=f=2000\\,\\mathrm{N}$，∵$v=s/t$，∴汽车通过的路程：$s=vt=50\\,\\mathrm{km/h}\\times 0.5\\,\\mathrm{h}=25\\,\\mathrm{km}=25000\\,\\mathrm{m}$，牵引力做的功：$W1=Fs=2000\\,\\mathrm{N}\\times 25000\\,\\mathrm{m}=5\\times 107\\,\\mathrm{J}$；（3）转化成的电能：$W2=1.08\\times 108\\,\\mathrm{J}\\times$（80%-60%）$=2.16\\times 107\\,\\mathrm{J}$；（4）$W_{\\text{有用}}=W1+W2=5\\times 107\\,\\mathrm{J}+2.16\\times 107\\,\\mathrm{J}=7.16\\times 107\\,\\mathrm{J}$，燃油放出的热量：$Q_{\\text{放}}=mq=4.475\\,\\mathrm{kg}\\times 4.0\\times 107\\,\\mathrm{J/kg}=1.79\\times 108\\,\\mathrm{J}$，$W_{\\text{总}}=Q_{\\text{放}}=1.79\\times 108\\,\\mathrm{J}$，内燃机的效率：$\\eta =W_{\\text{有用}}/W_{\\text{总}}\\times 100\\%=7.16\\times 107\\,\\mathrm{J}/1.79\\times 108\\,\\mathrm{J}\\times 100\\%=40\\%$。</p>",
+  "answerIsImage": false,
+  "stemText": "伦敦奥运会期间，一种环保混合动力汽车穿梭于各场馆之间，混合动力汽车启动时，内燃机并不工作，蓄电池通过某种方式向车轮输送能量；当需要高速行驶或蓄电池储存电能过低时，内燃机启动，既可以向车轮输送能量，也可以同时给蓄电池充电；当车辆需要全力加速时，内燃机和蓄电池还可以同时向车轮输送能量．一测试人员驾驶该车在平直公路上匀速行驶$0.5\\,\\mathrm{h}$，观察仪表盘，发现这段时间内汽车内燃机消耗燃油 $4.475\\,\\mathrm{kg}$，车速为$50\\,\\mathrm{km/h}$，蓄电池组储存的能量由最大值的60%增加到80%，蓄电池组储存的能量的最大值为$1.08\\times 108\\,\\mathrm{J}$．从汽车使用技术手册中，测试人员发现该车使用的燃油的热值为$4.0\\times 107\\,\\mathrm{J/kg}$，汽车行驶时所受阻力f和车速v的关系如上左图所示．\n[图]\n（1）混合动力车启动时，蓄电池 能转化为汽车 能．\n（2）该车在测试过程中内燃机的牵引力所做功是多少？\n（3）该车在测试过程中蓄电池组储存的能量增加了多少？\n（4）试计算该汽车内燃机的效率（不计内燃机机械传动及充电过程中的能量损失）．",
+  "answerText": "化学能 机械能 $5\\times 1072.16\\times 107$ 40％ 【解析】试题分析：（1）混合动力车启动时，蓄电池把储存的化学能转化为汽车机械能；（2）由图象可知，当汽车的速度为$50\\,\\mathrm{km/h}$时，汽车受到的阻力为$2000\\,\\mathrm{N}$；汽车做匀速运动，由平衡条件得：汽车牵引力$F=f=2000\\,\\mathrm{N}$，∵$v=s/t$，∴汽车通过的路程：$s=vt=50\\,\\mathrm{km/h}\\times 0.5\\,\\mathrm{h}=25\\,\\mathrm{km}=25000\\,\\mathrm{m}$，牵引力做的功：$W1=Fs=2000\\,\\mathrm{N}\\times 25000\\,\\mathrm{m}=5\\times 107\\,\\mathrm{J}$；（3）转化成的电能：$W2=1.08\\times 108\\,\\mathrm{J}\\times$（80%-60%）$=2.16\\times 107\\,\\mathrm{J}$；（4）$W_{\\text{有用}}=W1+W2=5\\times 107\\,\\mathrm{J}+2.16\\times 107\\,\\mathrm{J}=7.16\\times 107\\,\\mathrm{J}$，燃油放出的热量：$Q_{\\text{放}}=mq=4.475\\,\\mathrm{kg}\\times 4.0\\times 107\\,\\mathrm{J/kg}=1.79\\times 108\\,\\mathrm{J}$，$W_{\\text{总}}=Q_{\\text{放}}=1.79\\times 108\\,\\mathrm{J}$，内燃机的效率：$\\eta =W_{\\text{有用}}/W_{\\text{总}}\\times 100\\%=7.16\\times 107\\,\\mathrm{J}/1.79\\times 108\\,\\mathrm{J}\\times 100\\%=40\\%$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/565a81cf/SYS201712301122389497811679_ST/SYS201712301122389497811679_ST.001.jpeg",
+      "local": "images/69/699705abd2e90119a8190130e87642ed9ce7542f.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e220745c74ed7ca79f76f6a8fb6dcac3",
+  "textHash": "81799ab6ed1aa1e666e6",
+  "crawledAt": "2026-12-11T14:08:48.838Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "8819041a2ada1e784f6d0410fde18f1f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏扬州江都区九年级网上阅卷适应性调研考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>通常情况下，电阻的阻值会随温度的变化而改变，利用电阻的这种特性可以制成电阻温度计，从而用来测量较高的温度。在图所示的电路中，电流表量程为0～$30\\,\\mathrm{mA}$，电源电压恒为$3\\,\\mathrm{V}$，R为滑动变阻器，电阻$R_{t}$作为温度计的测温探头。当$t\\geq 0^\\circ\\mathrm{C}$时，$R_{t}$的阻值随温度t的变化关系为$R_{t}=20+t($单位为欧)．先把$R_{t}$放入$0^\\circ\\mathrm{C}$环境中，闭合开关S，调节滑动变阻器R，使电流表指针恰好满偏（即等于$30\\,\\mathrm{mA}$），然后把测温探头$R_{t}$放到某待测温度环境中，发现电流表的示数为$10\\,\\mathrm{mA}$，该环境的温度为_<u> </u>$^\\circ\\mathrm{C}$；当把测温探头$R_{t}$放到温度为$500^\\circ\\mathrm{C}$环境中，电路消耗的电功率为<u> </u>W．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_ST.files/image001.png\"></p>",
+  "options": [],
+  "answer": "200 0.015",
+  "analysis": "【解析】</p> <p>试题分析：当把$R_{t}$放入$0^\\circ\\mathrm{C}$的环境中，电路总电阻<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image001.png\">，$R_{t}$的阻值为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image002.png\">，</p> <p>滑动变阻器阻值为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image003.png\">．</p> <p>当电流表示数为$10\\,\\mathrm{mA}$时，电路总电阻<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image004.png\">，$R_{t}$的阻值为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image005.png\">，</p> <p>所以<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image006.png\">，</p> <p>所以<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image007.png\">．</p> <p>把测温探头放到$500^\\circ\\mathrm{C}$环境中，测温探头电阻<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image008.png\">，</p> <p>所以电路消耗电功率<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image009.png\">．</p> <p>考点：电功率的计算；欧姆定律的应用．</p> <p>点评：本题考查根据关系式得出数据的问题，这是一种新型的解题方法，关键是考查对题意的理解能力和对电路图的分析能力以及电学公式的应用．</p>",
+  "answerIsImage": false,
+  "stemText": "通常情况下，电阻的阻值会随温度的变化而改变，利用电阻的这种特性可以制成电阻温度计，从而用来测量较高的温度。在图所示的电路中，电流表量程为0～$30\\,\\mathrm{mA}$，电源电压恒为$3\\,\\mathrm{V}$，R为滑动变阻器，电阻$R_{t}$作为温度计的测温探头。当$t\\geq 0^\\circ\\mathrm{C}$时，$R_{t}$的阻值随温度t的变化关系为$R_{t}=20+t($单位为欧)．先把$R_{t}$放入$0^\\circ\\mathrm{C}$环境中，闭合开关S，调节滑动变阻器R，使电流表指针恰好满偏（即等于$30\\,\\mathrm{mA}$），然后把测温探头$R_{t}$放到某待测温度环境中，发现电流表的示数为$10\\,\\mathrm{mA}$，该环境的温度为_ $^\\circ\\mathrm{C}$；当把测温探头$R_{t}$放到温度为$500^\\circ\\mathrm{C}$环境中，电路消耗的电功率为 W．[图]",
+  "answerText": "200 0.015 【解析】\n 试题分析：当把$R_{t}$放入$0^\\circ\\mathrm{C}$的环境中，电路总电阻[图]，$R_{t}$的阻值为[图]，\n 滑动变阻器阻值为[图]．\n 当电流表示数为$10\\,\\mathrm{mA}$时，电路总电阻[图]，$R_{t}$的阻值为[图]，\n 所以[图]，\n 所以[图]．\n 把测温探头放到$500^\\circ\\mathrm{C}$环境中，测温探头电阻[图]，\n 所以电路消耗电功率[图]．\n 考点：电功率的计算；欧姆定律的应用．\n 点评：本题考查根据关系式得出数据的问题，这是一种新型的解题方法，关键是考查对题意的理解能力和对电路图的分析能力以及电学公式的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_ST.files/image001.png",
+      "local": "images/a8/a8a3727bac5ca7e8fbe118b1b32d5a9e33f32601.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image001.png",
+      "local": "images/23/23dc40c985c15ac87af5148e0ebe6c9ce0418482.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image002.png",
+      "local": "images/61/616ea8c371f52c22369c598d2b5d04ee741bbda0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image003.png",
+      "local": "images/cf/cf69b264ba464bfa4596110f671c19cc7b29e342.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image004.png",
+      "local": "images/33/33dbc90c0fed77f47fe1498157e0c5268d5e3b8f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image005.png",
+      "local": "images/3a/3a0872da2682ae0c6ff288068574adfd60771520.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image006.png",
+      "local": "images/ec/ec1b8158fed44f79069509892f576ca2ca7def4b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image007.png",
+      "local": "images/24/24be3c89771e46a7cd53db4db33778572a12c38c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image008.png",
+      "local": "images/b4/b4575682c510fe35bca80e5dd7a3dc655acb034e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013060708445828616361/SYS201306070848205986717069_DA.files/image009.png",
+      "local": "images/3c/3c33881dbfa32916f010220f1f445a00aa23b276.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8819041a2ada1e784f6d0410fde18f1f",
+  "textHash": "fdf2f5246a01dd5ab6a7",
+  "crawledAt": "2026-12-11T14:03:13.944Z"
+}

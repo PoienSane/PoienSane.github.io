@@ -1,0 +1,37 @@
+{
+  "id": "4d8974829307ab80a7dd2f41b2078a54",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/70/1bae992f.png\">已知黑箱中有两个阻值均为R的电阻，$R_{BD}=0$，$R_{CD}=4\\,\\mathrm{\\Omega }$，$R_{AC}=4\\,\\mathrm{\\Omega }$，$R_{AB}=8\\,\\mathrm{\\Omega }$，请画出框内电路，并标出R的值．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>从每一段电路中电阻的阻值的大小可以确定出接入电路中电阻的大小，然后再根据每一段阻值的大小确定出这几个电阻在电路中的连接方式．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201201/76/2491be28.png\">解：从题意中获取信息：$R_{BD}=0$说明此段只有导线；<br>$R_{CD}=4\\,\\mathrm{\\Omega }$说明在电路CD中接入了一个阻值为$4\\,\\mathrm{\\Omega }$的电阻；<br>$R_{AC}=4\\,\\mathrm{\\Omega }$说明在电路中AC接入了一个阻值为$4\\,\\mathrm{\\Omega }$的电阻；<br>$R_{AB}=8\\,\\mathrm{\\Omega }$说明了这两个电阻是串联的，且电路中的总电阻为$8\\,\\mathrm{\\Omega }$．<br>电路图如图所示：</p><p><em>点评：</em>此题是一道电路的设计的中档题，学生解答时关键要理解电路中只有两个阻值，且均为R，正确理解了$R_{CD}=R_{AC}=4\\,\\mathrm{\\Omega }$与$R_{AB}=8\\,\\mathrm{\\Omega }$的阻值关系，电路图也就设计出来了．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]已知黑箱中有两个阻值均为R的电阻，$R_{BD}=0$，$R_{CD}=4\\,\\mathrm{\\Omega }$，$R_{AC}=4\\,\\mathrm{\\Omega }$，$R_{AB}=8\\,\\mathrm{\\Omega }$，请画出框内电路，并标出R的值．",
+  "answerText": "分析：从每一段电路中电阻的阻值的大小可以确定出接入电路中电阻的大小，然后再根据每一段阻值的大小确定出这几个电阻在电路中的连接方式．\n解答：[图]解：从题意中获取信息：$R_{BD}=0$说明此段只有导线；\n$R_{CD}=4\\,\\mathrm{\\Omega }$说明在电路CD中接入了一个阻值为$4\\,\\mathrm{\\Omega }$的电阻；\n$R_{AC}=4\\,\\mathrm{\\Omega }$说明在电路中AC接入了一个阻值为$4\\,\\mathrm{\\Omega }$的电阻；\n$R_{AB}=8\\,\\mathrm{\\Omega }$说明了这两个电阻是串联的，且电路中的总电阻为$8\\,\\mathrm{\\Omega }$．\n电路图如图所示：\n点评：此题是一道电路的设计的中档题，学生解答时关键要理解电路中只有两个阻值，且均为R，正确理解了$R_{CD}=R_{AC}=4\\,\\mathrm{\\Omega }$与$R_{AB}=8\\,\\mathrm{\\Omega }$的阻值关系，电路图也就设计出来了．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/70/1bae992f.png",
+      "local": "images/cb/cba130bc2b244a7e9ac4f6c3a4dccc7284a725dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201201/76/2491be28.png",
+      "local": "images/4f/4fdee0534a9ea176e1dcff0cccdf40d507a7ab9c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_4d8974829307ab80a7dd2f41b2078a54",
+  "textHash": "eb75de93647bda66a0dd",
+  "crawledAt": "2026-12-11T14:06:17.843Z"
+}

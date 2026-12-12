@@ -1,0 +1,37 @@
+{
+  "id": "8eceab7b4b9a3b79ab1ede4bad1b77ea",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "江苏省苏州市2018年中考物理模拟测试卷（四）",
+  "year": "2018",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图，电源电压恒定，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，定值电阻R2的阻值为$10\\,\\mathrm{\\Omega }$，R1为滑动变阻器，开关S1、S2都闭合时，L恰好正常发光，电流表示数为$1.1\\,\\mathrm{A}$．求：</p><p><img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2019100808053117044635/SYS201910080806040637528912_ST/SYS201910080806040637528912_ST.001.png\"></p><p>（1）小灯泡正常发光时的电阻；</p><p>（2）S1、S2都闭合时，R1在$10\\,\\mathrm{min}$内消耗的电能；</p><p>（3）S1、S2都断开，调节滑片使R2的电功率为R1电功率的2倍时，R2的电功率。</p> （1）$12\\,\\mathrm{\\Omega }$；（2）$2160\\,\\mathrm{J}$；（3）$1.6\\,\\mathrm{W}$。 【解析】（1）小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，表示灯的额定电压为$6\\,\\mathrm{V}$，额定功率为$3\\,\\mathrm{W}$，根据，故灯的电阻：；（2））S1、S2都闭合时，R2短路，灯与变阻器并联，电流表测电路的总电流，因L恰好正常发光，故电源电压为$U=6\\,\\mathrm{V}$，灯正常发光时的电流：，电流表示数即为干路的总电流，$I=1.1\\,\\mathrm{A}$，根据并联电路电流的规律，通过变阻器的电流：$I1=I-IL=$...",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic6/api/STDAIMG_CZWL_2019100808053117044635_SYS201910080806040637528912_630.png\">",
+  "analysis": "",
+  "answerIsImage": true,
+  "stemText": "如图，电源电压恒定，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，定值电阻R2的阻值为$10\\,\\mathrm{\\Omega }$，R1为滑动变阻器，开关S1、S2都闭合时，L恰好正常发光，电流表示数为$1.1\\,\\mathrm{A}$．求：\n[图]\n（1）小灯泡正常发光时的电阻；\n（2）S1、S2都闭合时，R1在$10\\,\\mathrm{min}$内消耗的电能；\n（3）S1、S2都断开，调节滑片使R2的电功率为R1电功率的2倍时，R2的电功率。\n （1）$12\\,\\mathrm{\\Omega }$；（2）$2160\\,\\mathrm{J}$；（3）$1.6\\,\\mathrm{W}$。 【解析】（1）小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，表示灯的额定电压为$6\\,\\mathrm{V}$，额定功率为$3\\,\\mathrm{W}$，根据，故灯的电阻：；（2））S1、S2都闭合时，R2短路，灯与变阻器并联，电流表测电路的总电流，因L恰好正常发光，故电源电压为$U=6\\,\\mathrm{V}$，灯正常发光时的电流：，电流表示数即为干路的总电流，$I=1.1\\,\\mathrm{A}$，根据并联电路电流的规律，通过变阻器的电流：$I1=I-IL=$...",
+  "answerText": "[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2019100808053117044635/SYS201910080806040637528912_ST/SYS201910080806040637528912_ST.001.png",
+      "local": "images/97/9796711103de4b7d1c78e950c2e100e9a64f2cb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/api/STDAIMG_CZWL_2019100808053117044635_SYS201910080806040637528912_630.png",
+      "local": "images/7a/7a5efda3de95f8f87468b7a48bbd4a52c6af0538.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8eceab7b4b9a3b79ab1ede4bad1b77ea",
+  "textHash": "5464500a313db6b1d4e1",
+  "crawledAt": "2026-12-11T13:47:25.943Z"
+}

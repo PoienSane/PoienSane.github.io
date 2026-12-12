@@ -1,0 +1,57 @@
+{
+  "id": "d9769669d1f64407b6ebe38478bcd271",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年上海市金山区中考物理二模试卷（解析版）",
+  "year": "2011",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示的电路中，电源电压保持不变，滑动变阻器$\\mathrm{R_{2}}$上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，移动滑片P到某位置时，电压表 $\\mathrm{V_{1}}$ 的示数为2伏，电压表 V 的示数为6伏，电流表 A 的示数为0.2安．求：<br>（1）电阻$\\mathrm{R_{1}}$的阻值．<br>（2）通电10秒，电流通过电阻$\\mathrm{R_{1}}$所做的功$\\mathrm{W_{1}}$．<br>（3）是否存在某种可能，改变滑片P的位置，使两电压表指针偏离零刻度线的角度恰好相同？若有可能，通过计算求出$\\mathrm{R_{2}}$的值；若没有可能，说明理由．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电压和电流可根据欧姆定律算出电阻．",
+  "analysis": "（2）由电压电流和时间可根据$W=UIt$算出电功．<br>（3）由图可知电源电压是$6\\,\\mathrm{V}$．电压表 V 的量程不能是$0--3\\,\\mathrm{V}$．当两个电压表都用$0--15\\,\\mathrm{V}$时，当滑片滑到最左端时，两表示数相同都是$6\\,\\mathrm{V}$，两电压表指针偏离零刻度线的角度恰好相同．<br>当电压表 V 量程是$0--15\\,\\mathrm{V}$，而电压表 $\\mathrm{V_{1}}$ 量程是$0--3\\,\\mathrm{V}$时，电压表 V的示数是电压表 $\\mathrm{V_{1}}$ 示数的5倍时，两电压表指针偏离零刻度线的角度恰好相同．<br>然后分别根据欧姆定律求出$\\mathrm{R_{2}}$的值．<br><em>解答：</em>解：（1）$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/1.png\">$=10\\,\\mathrm{\\Omega }$． <br>（2）$W_{1}=U_{1}I_{1}\\,\\mathrm{t}=2\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}\\times 10S=4\\,\\mathrm{J}$． <br>（3）∵$\\mathrm{U_{1}}$＜U<br>∴$\\mathrm{V_{1}}$量程选择$0-3\\,\\mathrm{V}$，V表量程选择$0-15\\,\\mathrm{V}$<br>又∵$U=6\\,\\mathrm{V}$不变，∴V表偏离零刻度线12格不变<br>由题意知两电压表偏离零刻度线的角度相同<br>∴$\\mathrm{U_{1}}$′$=1.2\\,\\mathrm{V}$ <br>$U_{2}=6\\,\\mathrm{V}-1.2\\,\\mathrm{V}=4.8\\,\\mathrm{V}$<br>$\\mathrm{I_{1}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/3.png\">$=0.12\\,\\mathrm{A}$． <br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/5.png\">$=40\\,\\mathrm{\\Omega }$＜$50\\,\\mathrm{\\Omega }$<br>当两个电压表都用$0--15\\,\\mathrm{V}$时，当滑片滑到最左端时，$R_{2}=0$，两表示数相同都是$6\\,\\mathrm{V}$，$U_{1}=U=6\\,\\mathrm{V}$．<br>所以有这种可能．<br>答：（1）电阻$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$．<br>（2）电流通过电阻$\\mathrm{R_{1}}$所做的功是$4\\,\\mathrm{J}$． <br>（3）两电压表指针偏离零刻度线的角度恰好相同是有可能的．<br>当$\\mathrm{V_{1}}$量程选择$0-3\\,\\mathrm{V}$，V表量程选择$0-15\\,\\mathrm{V}$时，$\\mathrm{R_{2}}$的值是$40\\,\\mathrm{\\Omega }$<br>当两个电压表都用$0--15\\,\\mathrm{V}$时，$\\mathrm{R_{2}}$的值是0．<br><em>点评：</em>本题的前两问，难度不大．只要知道欧姆定律和电功公式即可求解．第三问有一定难度，有几种情况存在，需要分别进行分析讨论．问题的突破口在于若两电压表的量程不同，指针偏离零刻度线的角度恰好相同时，两表示数是5倍关系．",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压保持不变，滑动变阻器$\\mathrm{R_{2}}$上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S，移动滑片P到某位置时，电压表 $\\mathrm{V_{1}}$ 的示数为2伏，电压表 V 的示数为6伏，电流表 A 的示数为0.2安．求：\n（1）电阻$\\mathrm{R_{1}}$的阻值．\n（2）通电10秒，电流通过电阻$\\mathrm{R_{1}}$所做的功$\\mathrm{W_{1}}$．\n（3）是否存在某种可能，改变滑片P的位置，使两电压表指针偏离零刻度线的角度恰好相同？若有可能，通过计算求出$\\mathrm{R_{2}}$的值；若没有可能，说明理由．\n[图]",
+  "answerText": "分析：（1）由电压和电流可根据欧姆定律算出电阻． （2）由电压电流和时间可根据$W=UIt$算出电功．\n（3）由图可知电源电压是$6\\,\\mathrm{V}$．电压表 V 的量程不能是$0--3\\,\\mathrm{V}$．当两个电压表都用$0--15\\,\\mathrm{V}$时，当滑片滑到最左端时，两表示数相同都是$6\\,\\mathrm{V}$，两电压表指针偏离零刻度线的角度恰好相同．\n当电压表 V 量程是$0--15\\,\\mathrm{V}$，而电压表 $\\mathrm{V_{1}}$ 量程是$0--3\\,\\mathrm{V}$时，电压表 V的示数是电压表 $\\mathrm{V_{1}}$ 示数的5倍时，两电压表指针偏离零刻度线的角度恰好相同．\n然后分别根据欧姆定律求出$\\mathrm{R_{2}}$的值．\n解答：解：（1）$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$． \n（2）$W_{1}=U_{1}I_{1}\\,\\mathrm{t}=2\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}\\times 10S=4\\,\\mathrm{J}$． \n（3）∵$\\mathrm{U_{1}}$＜U\n∴$\\mathrm{V_{1}}$量程选择$0-3\\,\\mathrm{V}$，V表量程选择$0-15\\,\\mathrm{V}$\n又∵$U=6\\,\\mathrm{V}$不变，∴V表偏离零刻度线12格不变\n由题意知两电压表偏离零刻度线的角度相同\n∴$\\mathrm{U_{1}}$′$=1.2\\,\\mathrm{V}$ \n$U_{2}=6\\,\\mathrm{V}-1.2\\,\\mathrm{V}=4.8\\,\\mathrm{V}$\n$\\mathrm{I_{1}}$′$=$[图]$=$[图]$=0.12\\,\\mathrm{A}$． \n$R_{2}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$＜$50\\,\\mathrm{\\Omega }$\n当两个电压表都用$0--15\\,\\mathrm{V}$时，当滑片滑到最左端时，$R_{2}=0$，两表示数相同都是$6\\,\\mathrm{V}$，$U_{1}=U=6\\,\\mathrm{V}$．\n所以有这种可能．\n答：（1）电阻$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$．\n（2）电流通过电阻$\\mathrm{R_{1}}$所做的功是$4\\,\\mathrm{J}$． \n（3）两电压表指针偏离零刻度线的角度恰好相同是有可能的．\n当$\\mathrm{V_{1}}$量程选择$0-3\\,\\mathrm{V}$，V表量程选择$0-15\\,\\mathrm{V}$时，$\\mathrm{R_{2}}$的值是$40\\,\\mathrm{\\Omega }$\n当两个电压表都用$0--15\\,\\mathrm{V}$时，$\\mathrm{R_{2}}$的值是0．\n点评：本题的前两问，难度不大．只要知道欧姆定律和电功公式即可求解．第三问有一定难度，有几种情况存在，需要分别进行分析讨论．问题的突破口在于若两电压表的量程不同，指针偏离零刻度线的角度恰好相同时，两表示数是5倍关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_ST/images0.png",
+      "local": "images/e9/e99f99798711c774412ec33c09cd0fb188195312.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/0.png",
+      "local": "images/65/65a026fb3f20d51baf7052d321bf90453c6ec92d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/1.png",
+      "local": "images/08/08f3ff2e7e511f9a62ac83415381a8f265b1c870.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/2.png",
+      "local": "images/79/791198e2849beb264fb2cda58d3533f4929196bb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/3.png",
+      "local": "images/77/77ccf7a6c12b5d866ad7c007b29d7a8e788231ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/4.png",
+      "local": "images/fc/fc06a20d36ccf8f19e4c1a0c57d6b9e078a645a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409175510899386/SYS201310240917551089938021_DA/5.png",
+      "local": "images/db/db572b7ae92533215a31d2551a0c52774ffe719f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 53,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d9769669d1f64407b6ebe38478bcd271",
+  "textHash": "5a6f171c0a904cd76dc1",
+  "crawledAt": "2026-12-11T14:06:35.789Z"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "physics-crawler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "初中物理题库爬虫（实时监视 + KaTeX 渲染）",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "browse": "node src/main.js --browse",
+    "selftest": "node src/selftest.js"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "katex": "0.16.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

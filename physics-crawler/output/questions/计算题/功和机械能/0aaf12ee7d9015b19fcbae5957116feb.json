@@ -1,0 +1,69 @@
+{
+  "id": "0aaf12ee7d9015b19fcbae5957116feb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009-2010学年苏科版九年级（上）第一次月考物理试卷（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，建筑工人用滑轮组提升重为$220\\,\\mathrm{N}$的泥桶，动滑轮重为$20\\,\\mathrm{N}$，不计滑轮与轴之间的摩擦及绳重．若工人在$5\\,\\mathrm{s}$内将绳子匀速向上拉$6\\,\\mathrm{m}$，求：<br>（1）泥桶上升多少？<br>（2）手拉绳子的力为多大？<br>（3）拉力的功率为多大？<br>（4）滑轮组的机械效率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从滑轮组的结构图上得出直接从动滑轮上引出的绳子股数n，$s=nh$，据此求泥桶上升的高度；<br>（2）不计滑轮与轴之间的摩擦及绳重，利用F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/0.png\">（$G_{\\text{轮}}+G_{\\text{物}}$）求拉力大小；<br>（3）求出了拉力大小，知道拉力移动的距离和做功时间，利用功的公式$W=Fs$和功率公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/1.png\">求拉力做功功率；<br>（4）把泥桶提升做的功为有用功，拉力做的功为总功，利用$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/2.png\">求滑轮组的机械效率．<br><em>解答：</em>解：（1）如图，泥桶由3股绳子承担，$n=3$，<br>∵$s=3\\,\\mathrm{h}$，$s=6\\,\\mathrm{m}$，<br>∴泥桶上升的高度：$h=2\\,\\mathrm{m}$；<br>（2）不计滑轮与轴之间的摩擦及绳重，拉力大小：<br>F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/3.png\">（$G_{\\text{轮}}+G_{\\text{物}}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/4.png\">（$20\\,\\mathrm{N}+220\\,\\mathrm{N}$）$=80\\,\\mathrm{N}$；<br>（3）拉力做功：<br>$W_{\\text{总}}=Fs=80\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=480\\,\\mathrm{J}$，<br>拉力做功功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/6.png\">$=96\\,\\mathrm{W}$；<br>（4）提升泥桶做的有用功：<br>$W_{\\text{有}}=Gh=220\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=440\\,\\mathrm{J}$，<br>滑轮组的机械效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/7.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/8.png\">$\\times 100\\%\\approx 91.7\\%$．<br>答：（1）泥桶上升$2\\,\\mathrm{m}$；<br>（2）手拉绳子的力为$80\\,\\mathrm{N}$；<br>（3）拉力的功率为$96\\,\\mathrm{W}$；<br>（4）滑轮组的机械效率为91.7%．<br><em>点评：</em>本题考查了学生对功率的公式、机械效率公式、滑轮组$s=nh$、有用功、总功的理解和运用，因条件已给出，难度不大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，建筑工人用滑轮组提升重为$220\\,\\mathrm{N}$的泥桶，动滑轮重为$20\\,\\mathrm{N}$，不计滑轮与轴之间的摩擦及绳重．若工人在$5\\,\\mathrm{s}$内将绳子匀速向上拉$6\\,\\mathrm{m}$，求：\n（1）泥桶上升多少？\n（2）手拉绳子的力为多大？\n（3）拉力的功率为多大？\n（4）滑轮组的机械效率．\n[图]",
+  "answerText": "分析：（1）从滑轮组的结构图上得出直接从动滑轮上引出的绳子股数n，$s=nh$，据此求泥桶上升的高度；\n（2）不计滑轮与轴之间的摩擦及绳重，利用F=[图]（$G_{\\text{轮}}+G_{\\text{物}}$）求拉力大小；\n（3）求出了拉力大小，知道拉力移动的距离和做功时间，利用功的公式$W=Fs$和功率公式P=[图]求拉力做功功率；\n（4）把泥桶提升做的功为有用功，拉力做的功为总功，利用$\\eta =$[图]求滑轮组的机械效率．\n解答：解：（1）如图，泥桶由3股绳子承担，$n=3$，\n∵$s=3\\,\\mathrm{h}$，$s=6\\,\\mathrm{m}$，\n∴泥桶上升的高度：$h=2\\,\\mathrm{m}$；\n（2）不计滑轮与轴之间的摩擦及绳重，拉力大小：\nF=[图]（$G_{\\text{轮}}+G_{\\text{物}}$）$=$[图]（$20\\,\\mathrm{N}+220\\,\\mathrm{N}$）$=80\\,\\mathrm{N}$；\n（3）拉力做功：\n$W_{\\text{总}}=Fs=80\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=480\\,\\mathrm{J}$，\n拉力做功功率：\nP=[图]$=$[图]$=96\\,\\mathrm{W}$；\n（4）提升泥桶做的有用功：\n$W_{\\text{有}}=Gh=220\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=440\\,\\mathrm{J}$，\n滑轮组的机械效率：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%\\approx 91.7\\%$．\n答：（1）泥桶上升$2\\,\\mathrm{m}$；\n（2）手拉绳子的力为$80\\,\\mathrm{N}$；\n（3）拉力的功率为$96\\,\\mathrm{W}$；\n（4）滑轮组的机械效率为91.7%．\n点评：本题考查了学生对功率的公式、机械效率公式、滑轮组$s=nh$、有用功、总功的理解和运用，因条件已给出，难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_ST/images0.png",
+      "local": "images/46/462d01fdfc0dcd133e529be5e464397ccd3cb2b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/0.png",
+      "local": "images/23/235a1195faa5d6c19548b009cb791f0565a01d65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/1.png",
+      "local": "images/6a/6a0614bed7b23f1f5769b08972868bcf0ccef8a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/2.png",
+      "local": "images/46/4692120b77075b269705ac125ce619c43d02df50.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/3.png",
+      "local": "images/3b/3b7bc47e45214bc37d3a47fdda0a866d4a781abc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/4.png",
+      "local": "images/d7/d7972bafe78e2c78e679a29342803f186e72e943.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/5.png",
+      "local": "images/6c/6c64cc8f24655280bc96cd47f17568578b7dbff8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/6.png",
+      "local": "images/f3/f32321b421f8c2aa360e9f30be837ea0bd62779d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/7.png",
+      "local": "images/76/765322f3ed23f8e1cc1d2e74508c02c3454d8d67.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552522136565/SYS201311041755525221365028_DA/8.png",
+      "local": "images/7f/7f297b9efab8c968b50e64dda5399435bc36c1b7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0aaf12ee7d9015b19fcbae5957116feb",
+  "textHash": "b898afcaccfd5cfc81cd",
+  "crawledAt": "2026-12-11T13:56:09.188Z"
+}

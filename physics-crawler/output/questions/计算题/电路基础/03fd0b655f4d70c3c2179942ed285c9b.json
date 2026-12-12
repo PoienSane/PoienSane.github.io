@@ -1,0 +1,49 @@
+{
+  "id": "03fd0b655f4d70c3c2179942ed285c9b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>市场上有一种暖手鼠标垫，技术参数如图所示，鼠标垫内有两个$10\\,\\mathrm{\\Omega }$的发热电阻，通过控制两个发热电阻的接连方式就能实现多档位的调节功能。请解答下列问题：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_ST/SYS201906050825454563442802_ST.001.png\" width=\"228\" height=\"146\"></p><p>（1）鼠标垫内两个电阻串联时总电阻是多少少？</p><p>（2）在额定电压下，鼠标垫内两个电阻并联时电路中的电流是多少？</p><p>（3）在额定电压下，鼠标垫工作8小时，最多消耗多少电能？</p>",
+  "options": [],
+  "answer": "（1）$20\\,\\mathrm{\\Omega }$（2）$1\\,\\mathrm{A}$（3）$1.44\\times 105\\,\\mathrm{J}$",
+  "analysis": "【解析】</p><p>（1）根据串联电路电阻的特点求出总电阻；</p><p>（2）根据欧姆定律和并联电路电流特点求出电路中的总电流；</p><p>（3）鼠标垫内两个电阻并联时，电路电阻最小，电流最大，功率最大，根据P＝UI求出最大功率，再根据W＝Pt求出鼠标垫最多消耗的电能。</p><p>(1)电阻串联时，等效电阻为各个电阻之和，所以鼠标垫内两个电阻串联时总电阻是：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.001.png\" width=\"258\" height=\"22\">；</p><p>(2)在额定电压下，鼠标垫内两个电阻并联时通过一个电阻的电流为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.002.png\" width=\"147\" height=\"35\" class=\"math-img\">，</p><p>并联时干路电流等于各支路电流之和，两电阻相等，两支路的电流也相等，所以总电流为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.003.png\" width=\"190\" height=\"22\">；</p><p>(3)当两电阻并联时，电流大，相等时间内消耗的电能多，所以在额定电压下、鼠标垫工作8小时，最多消耗的电能为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.004.png\" width=\"358\" height=\"26\">。</p>",
+  "answerIsImage": false,
+  "stemText": "市场上有一种暖手鼠标垫，技术参数如图所示，鼠标垫内有两个$10\\,\\mathrm{\\Omega }$的发热电阻，通过控制两个发热电阻的接连方式就能实现多档位的调节功能。请解答下列问题：\n[图]\n（1）鼠标垫内两个电阻串联时总电阻是多少少？\n（2）在额定电压下，鼠标垫内两个电阻并联时电路中的电流是多少？\n（3）在额定电压下，鼠标垫工作8小时，最多消耗多少电能？",
+  "answerText": "（1）$20\\,\\mathrm{\\Omega }$（2）$1\\,\\mathrm{A}$（3）$1.44\\times 105\\,\\mathrm{J}$ 【解析】\n（1）根据串联电路电阻的特点求出总电阻；\n（2）根据欧姆定律和并联电路电流特点求出电路中的总电流；\n（3）鼠标垫内两个电阻并联时，电路电阻最小，电流最大，功率最大，根据P＝UI求出最大功率，再根据W＝Pt求出鼠标垫最多消耗的电能。\n(1)电阻串联时，等效电阻为各个电阻之和，所以鼠标垫内两个电阻串联时总电阻是：\n[图]；\n(2)在额定电压下，鼠标垫内两个电阻并联时通过一个电阻的电流为：\n[图]，\n并联时干路电流等于各支路电流之和，两电阻相等，两支路的电流也相等，所以总电流为：\n[图]；\n(3)当两电阻并联时，电流大，相等时间内消耗的电能多，所以在额定电压下、鼠标垫工作8小时，最多消耗的电能为：\n[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_ST/SYS201906050825454563442802_ST.001.png",
+      "local": "images/69/6948b24ba77572f9fb25ec2aad58dacaa8e23383.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.001.png",
+      "local": "images/7b/7b2734e8d0f2b23995f32ec41cdee1c2e1d22572.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.002.png",
+      "local": "images/a0/a09a705ebeb0eb9ddf0ddbae701c5b0efd849d09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.003.png",
+      "local": "images/2d/2de939f4559ed592b442f28f6fea657c54360716.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/04255ee6/SYS201906050825454563442802_DA/SYS201906050825454563442802_DA.004.png",
+      "local": "images/bd/bdbb6488fb7a1acd8350bd11261f4672696a72f7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_03fd0b655f4d70c3c2179942ed285c9b",
+  "textHash": "02fa25b80ff7fe4efdaf",
+  "crawledAt": "2026-12-11T14:06:10.199Z"
+}

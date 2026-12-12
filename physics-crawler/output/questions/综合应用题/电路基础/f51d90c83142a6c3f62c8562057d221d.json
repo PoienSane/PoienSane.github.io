@@ -1,0 +1,73 @@
+{
+  "id": "f51d90c83142a6c3f62c8562057d221d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，多功能养生壶是一种用于养生保健的可以烹饮的容器，类似于电水壶，其最大的特点是采用一种新型的电加热材料，通过高温把电热膜电子浆料（金属化合物）喷涂在玻璃表面形成面状电阻，在两端制作银电极，通电后产生热量把壶内的水加热，它具有精细烹饪、营养量化等功能，深受市场的认可和欢迎。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_ST/SYS201912070805302576709859_ST.001.png\" width=\"239\" height=\"155\"></p><p>如图乙所示是某品牌养生壶简化电路图，该养生壶的电路图，该养生壶的部分数据如表。</p><table><tbody><tr><td><p>项 目</p></td><td><p>参 数</p></td></tr><tr><td><p>电源电压/V</p></td><td><p>220</p></td></tr><tr><td><p>低温档功率/W</p></td><td><p>275</p></td></tr><tr><td><p>中温档功率/W</p></td><td><p>550</p></td></tr><tr><td><p>高温档功率/W</p></td><td><p>？</p></td></tr><tr><td><p>容积/L</p></td><td><p>1</p></td></tr></tbody></table><p>求：</p><p>（1）R1的阻值；</p><p>（2）养生壶处于低温挡工作时，电路中的电流大小；</p><p>（3）养生壶处于高温挡工作时的功率。</p>",
+  "options": [],
+  "answer": "（1）$88\\,\\mathrm{\\Omega }$（2）$1.25\\,\\mathrm{A}$（3）1100 W",
+  "analysis": "【解析】</p><p>（1）当S2断开，S1闭合时，只有电阻R1接入电路，养生壶处于中温档，</p><p>由P＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.001.png\" width=\"27\" height=\"48\">得，R1的阻值：R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.002.png\" width=\"27\" height=\"49\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.003.png\" width=\"63\" height=\"48\">＝$88\\,\\mathrm{\\Omega }$；</p><p>（2）由P＝UI得，养生壶在低温档工作时，电路中的电流：I低＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.004.png\" width=\"27\" height=\"43\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.005.png\" width=\"48\" height=\"41\">＝$1.25\\,\\mathrm{A}$；</p><p>（3）当S1断开，S2接A时，R1与R2串联，此时总电阻最大，总功率最小，养生壶在低温档工作，电路中的总电阻：R＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.006.png\" width=\"25\" height=\"47\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.007.png\" width=\"45\" height=\"41\">＝$176\\,\\mathrm{\\Omega }$，</p><p>由电阻的串联可得R2的阻值：R2＝R﹣R1＝$176\\,\\mathrm{\\Omega }$﹣$88\\,\\mathrm{\\Omega }$＝$88\\,\\mathrm{\\Omega }$，</p><p>养生壶处于高温档工作时，R1与R2并联，因为R1＝R2，所以并联总电阻：R并＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.008.png\" width=\"16\" height=\"41\">R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.008.png\" width=\"16\" height=\"41\">$\\times 88\\,\\mathrm{\\Omega }$＝$44\\,\\mathrm{\\Omega }$，养生壶处于高温档工作时的功率：P高＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.009.png\" width=\"28\" height=\"49\">＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.010.png\" width=\"63\" height=\"48\">＝1100 W。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，多功能养生壶是一种用于养生保健的可以烹饮的容器，类似于电水壶，其最大的特点是采用一种新型的电加热材料，通过高温把电热膜电子浆料（金属化合物）喷涂在玻璃表面形成面状电阻，在两端制作银电极，通电后产生热量把壶内的水加热，它具有精细烹饪、营养量化等功能，深受市场的认可和欢迎。\n[图]\n如图乙所示是某品牌养生壶简化电路图，该养生壶的电路图，该养生壶的部分数据如表。\n项 目\n | 参 数\n | \n电源电压/V\n | 220\n | \n低温档功率/W\n | 275\n | \n中温档功率/W\n | 550\n | \n高温档功率/W\n | ？\n | \n容积/L\n | 1\n | \n求：\n（1）R1的阻值；\n（2）养生壶处于低温挡工作时，电路中的电流大小；\n（3）养生壶处于高温挡工作时的功率。",
+  "answerText": "（1）$88\\,\\mathrm{\\Omega }$（2）$1.25\\,\\mathrm{A}$（3）1100 W 【解析】\n（1）当S2断开，S1闭合时，只有电阻R1接入电路，养生壶处于中温档，\n由P＝[图]得，R1的阻值：R1＝[图]＝[图]＝$88\\,\\mathrm{\\Omega }$；\n（2）由P＝UI得，养生壶在低温档工作时，电路中的电流：I低＝[图]＝[图]＝$1.25\\,\\mathrm{A}$；\n（3）当S1断开，S2接A时，R1与R2串联，此时总电阻最大，总功率最小，养生壶在低温档工作，电路中的总电阻：R＝[图]＝[图]＝$176\\,\\mathrm{\\Omega }$，\n由电阻的串联可得R2的阻值：R2＝R﹣R1＝$176\\,\\mathrm{\\Omega }$﹣$88\\,\\mathrm{\\Omega }$＝$88\\,\\mathrm{\\Omega }$，\n养生壶处于高温档工作时，R1与R2并联，因为R1＝R2，所以并联总电阻：R并＝[图]R1＝[图]$\\times 88\\,\\mathrm{\\Omega }$＝$44\\,\\mathrm{\\Omega }$，养生壶处于高温档工作时的功率：P高＝[图]＝[图]＝1100 W。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_ST/SYS201912070805302576709859_ST.001.png",
+      "local": "images/4f/4ff7f9f9ead8ad072d188158f03890517965710f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.001.png",
+      "local": "images/6f/6ff6189b0d4e64513c01d06b282dae35f417b7d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.002.png",
+      "local": "images/47/476b8511d3eec24c5e14ca223c5ec16aeafebbb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.003.png",
+      "local": "images/18/18e91d1e3273c282d011fb3aa68913157cde576d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.004.png",
+      "local": "images/20/20c92e4be2ce7fba7855cd971df669945903f4c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.005.png",
+      "local": "images/94/94fc58847af4186117df365f23cb4cfdee1230ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.006.png",
+      "local": "images/a4/a438ee2bad0e4ac8d31c546893fb28cbd4c66f04.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.007.png",
+      "local": "images/1c/1ced736b9749bd7e9a78b79e186c603fb927ebcd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.008.png",
+      "local": "images/9a/9a99950cf7a72925b599d70cc8415240c91f1ee3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.009.png",
+      "local": "images/26/2685d997f112043b4fa7c0760406a85a630451a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/07/08/803e56f6/SYS201912070805302576709859_DA/SYS201912070805302576709859_DA.010.png",
+      "local": "images/92/92c64a4df0428c8790a44d2d0d6fad573c8ce22e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f51d90c83142a6c3f62c8562057d221d",
+  "textHash": "80cdb3643895505637d0",
+  "crawledAt": "2026-12-11T14:09:25.984Z"
+}

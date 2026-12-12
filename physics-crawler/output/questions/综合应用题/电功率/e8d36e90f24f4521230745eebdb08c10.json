@@ -1,0 +1,45 @@
+{
+  "id": "e8d36e90f24f4521230745eebdb08c10",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图是家庭、宾馆常用的电热水壶，其中列出了其部分技术参数．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500123549123855.png\"><br><table><tbody><tr><td> 型号<br></td><td>FY﹣TSl010A<br></td></tr><tr><td> 额定电压<br></td><td> $220\\,\\mathrm{V}$<br></td></tr><tr><td> 频率<br></td><td> $50\\,\\mathrm{Hz}$<br></td></tr><tr><td> 额定功率<br></td><td> $1000\\,\\mathrm{W}$<br></td></tr><tr><td> 容量<br></td><td> 1．OL<br></td></tr></tbody></table>（1）电热水壶正常工作时的电流是多少？<br>（2）电热水壶正常工作时，用$6\\,\\mathrm{min}$就能将整壶水烧开，如果水吸收的热量是$3.24\\times 10^{5}\\,\\mathrm{J}$，则该电热水壶的效率是多少？<br>（3）有关电热水壶的安全使用，有下列几种说法，其中不正确的是<u> </u><u> </u><u> </u>（填序号）．<br>①电热水壶不用时，应拔下电源插头；<br>②当壶体和基座被弄脏时，放进清水中清洗；<br>③电热水壶工作时，身体不可靠近壶嘴；<br>④注入水时，水位不超过电热水壶的最高水位线．</p>",
+  "options": [],
+  "answer": "（1）$4.5\\,\\mathrm{A}$（2）90%（3）②",
+  "analysis": "<p><br>试题分析：（1）由铭牌的数据可以知道电水壶的额定功率、额定电压，根据电功率的常用计算式$P=UI$，可推导算出I=，算出正常工作时的电流；<br>（2）电功率的定义式P=可以导出$W=Pt$，铭牌上给出了额定功率，题中又给出工作时间，由公式算出消耗的电能W，水吸收的热量Q已知，效率可以由Q除以W算出；<br>（3）根据用电安全常识和生活安全常识来判断．<br>（1）由铭牌数据可知额定功率和额定电压：<br>$P=1000\\,\\mathrm{W}$，$U=220\\,\\mathrm{V}$，<br>根据电功率常用计算式$P=UI$得：<br>$I==$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001235507535.png\">$=4.5\\,\\mathrm{A}$．<br>答：电热水壶正常工作时的电流是$4.5\\,\\mathrm{A}$．<br>（2）$P=1000\\,\\mathrm{W}$，$t=6\\,\\mathrm{min}=6\\times 60\\,\\mathrm{s}=360\\,\\mathrm{s}$，<br>根据电功率的定义式P=得：<br>$W=Pt=1000\\,\\mathrm{W}\\times 360\\,\\mathrm{s}=3.6\\times 10^{5}\\,\\mathrm{J}$，<br>$\\eta =\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001235538839.png\">$\\times 100\\%=90\\%$．<br>答：电热水壶的效率是90%．<br>（3）<br>①拔下插头可以避免水壶带电，发生危险，正确；<br>②清水也是导体，基座放进水中清洗，容易导电发生事故，不正确；<br>③烧水时，壶嘴喷出的高温水蒸气能把人烫伤，正确；<br>④超出最高水位线，沸腾时水容易溢出发生短路或触电事故，正确．<br>故答案为：②．<br>点评：（1）根据用电器的铭牌可以算出电流和电阻，常用导出式为：I=和R=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001235554324.png\">；<br>（2）利用$W=Pt$计算电功时，有两套单位（P﹣kW、W﹣kW?h；t﹣h，P﹣W、W﹣J、t﹣s），灵活选用．</p>",
+  "answerIsImage": false,
+  "stemText": "如图是家庭、宾馆常用的电热水壶，其中列出了其部分技术参数．\n[图]\n 型号\n | FY﹣TSl010A\n | \n 额定电压\n | $220\\,\\mathrm{V}$\n | \n 频率\n | $50\\,\\mathrm{Hz}$\n | \n 额定功率\n | $1000\\,\\mathrm{W}$\n | \n 容量\n | 1．OL\n | \n（1）电热水壶正常工作时的电流是多少？\n（2）电热水壶正常工作时，用$6\\,\\mathrm{min}$就能将整壶水烧开，如果水吸收的热量是$3.24\\times 10^{5}\\,\\mathrm{J}$，则该电热水壶的效率是多少？\n（3）有关电热水壶的安全使用，有下列几种说法，其中不正确的是 （填序号）．\n①电热水壶不用时，应拔下电源插头；\n②当壶体和基座被弄脏时，放进清水中清洗；\n③电热水壶工作时，身体不可靠近壶嘴；\n④注入水时，水位不超过电热水壶的最高水位线．",
+  "answerText": "（1）$4.5\\,\\mathrm{A}$（2）90%（3）② \n试题分析：（1）由铭牌的数据可以知道电水壶的额定功率、额定电压，根据电功率的常用计算式$P=UI$，可推导算出I=，算出正常工作时的电流；\n（2）电功率的定义式P=可以导出$W=Pt$，铭牌上给出了额定功率，题中又给出工作时间，由公式算出消耗的电能W，水吸收的热量Q已知，效率可以由Q除以W算出；\n（3）根据用电安全常识和生活安全常识来判断．\n（1）由铭牌数据可知额定功率和额定电压：\n$P=1000\\,\\mathrm{W}$，$U=220\\,\\mathrm{V}$，\n根据电功率常用计算式$P=UI$得：\n$I==$[图]$=4.5\\,\\mathrm{A}$．\n答：电热水壶正常工作时的电流是$4.5\\,\\mathrm{A}$．\n（2）$P=1000\\,\\mathrm{W}$，$t=6\\,\\mathrm{min}=6\\times 60\\,\\mathrm{s}=360\\,\\mathrm{s}$，\n根据电功率的定义式P=得：\n$W=Pt=1000\\,\\mathrm{W}\\times 360\\,\\mathrm{s}=3.6\\times 10^{5}\\,\\mathrm{J}$，\n$\\eta =\\times 100\\%=$[图]$\\times 100\\%=90\\%$．\n答：电热水壶的效率是90%．\n（3）\n①拔下插头可以避免水壶带电，发生危险，正确；\n②清水也是导体，基座放进水中清洗，容易导电发生事故，不正确；\n③烧水时，壶嘴喷出的高温水蒸气能把人烫伤，正确；\n④超出最高水位线，沸腾时水容易溢出发生短路或触电事故，正确．\n故答案为：②．\n点评：（1）根据用电器的铭牌可以算出电流和电阻，常用导出式为：I=和R=[图]；\n（2）利用$W=Pt$计算电功时，有两套单位（P﹣kW、W﹣kW?h；t﹣h，P﹣W、W﹣J、t﹣s），灵活选用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500123549123855.png",
+      "local": "images/dd/ddf6229a69d623b2dc2c8a335d0f83fd78df48ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001235507535.png",
+      "local": "images/65/65897109b62a14003ae2737ecbc8880da2234ed0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001235538839.png",
+      "local": "images/bf/bf9c601d83771c17271642f40146e4a5fb148421.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825001235554324.png",
+      "local": "images/3c/3caf57553e9e03dc9d3125af617113dc31c8aa2d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_e8d36e90f24f4521230745eebdb08c10",
+  "textHash": "ced0895942ec3e33ca9c",
+  "crawledAt": "2026-12-11T14:09:36.669Z"
+}

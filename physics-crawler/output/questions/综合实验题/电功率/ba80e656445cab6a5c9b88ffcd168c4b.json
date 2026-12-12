@@ -1,0 +1,81 @@
+{
+  "id": "ba80e656445cab6a5c9b88ffcd168c4b",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "《第17章 电能与电功率》2013年单元测试卷（巢湖市黄麓镇中心学校）（解析版）",
+  "year": "2013",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_ST/images0.png\">家用电器工作时往往达不到额定的电压和功率．某同学在家中做了如下实验：他首先查看自己家的电能表，表上标有“$3600R/kW$?h”字样；随后他关闭了家中所有用电器，只让一只标有“$220\\,\\mathrm{V}$、$1210\\,\\mathrm{W}$”的电水壶盛满水持续工作，与此同时，观察到电能表转盘3分钟转过180圈．假设电水壶的电阻保持不变，求：<br>（1）电水壶的电阻；<br>（2）电水壶工作时的实际电功率；<br>（3）该同学家的实际电压．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知额定电压$220\\,\\mathrm{V}$，额定功率是$1210\\,\\mathrm{W}$，由R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/0.png\">就可以求出电水壶的电阻；<br>（2）$3600r/kW$?h所表示的物理意义．$3600r/kW$?h表示的是电路中每消耗$1\\,\\mathrm{kW}$?h的电能，电能表的转盘转3600r，或者表示电能表每转1r，电路中消耗$1/3600\\,\\mathrm{kW}$?h的电能，求出转盘转了180r电路中消耗电能W．然后求出电功率；<br>（3）根据求出的电功率$1000\\,\\mathrm{W}$，电水壶的电阻$40\\,\\mathrm{\\Omega }$，根据公式$U_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/1.png\">求出电压．<br><em>解答：</em>解：（1）由$P_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/2.png\">，得：电水壶的电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/4.png\">$=40\\,\\mathrm{\\Omega }$；<br>（2）$t=3\\,\\mathrm{min}=180\\,\\mathrm{s}$，<br>t时间内电水壶消耗的电能：W=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/5.png\">kW?$h=0.05\\,\\mathrm{kW}$?$h=1.8\\times 10^{5}\\,\\mathrm{J}$，<br>电水壶的实际电功率：$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/7.png\">$=1000\\,\\mathrm{W}$；<br>（3）由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/8.png\">，即 U=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/9.png\">，得：<br>该同学家的实际电压：$U_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/11.png\">$=200\\,\\mathrm{V}$；<br>答：（1）电水壶的电阻是$40\\,\\mathrm{\\Omega }$；（2）电水壶工作时的实际电功率是$1000\\,\\mathrm{W}$；（3）该同学家的实际电压是$200\\,\\mathrm{V}$．<br><em>点评：</em>本题考查了电能表参数理解和电能的求法以及电功率的计算公式应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]家用电器工作时往往达不到额定的电压和功率．某同学在家中做了如下实验：他首先查看自己家的电能表，表上标有“$3600R/kW$?h”字样；随后他关闭了家中所有用电器，只让一只标有“$220\\,\\mathrm{V}$、$1210\\,\\mathrm{W}$”的电水壶盛满水持续工作，与此同时，观察到电能表转盘3分钟转过180圈．假设电水壶的电阻保持不变，求：\n（1）电水壶的电阻；\n（2）电水壶工作时的实际电功率；\n（3）该同学家的实际电压．",
+  "answerText": "分析：（1）已知额定电压$220\\,\\mathrm{V}$，额定功率是$1210\\,\\mathrm{W}$，由R=[图]就可以求出电水壶的电阻；\n（2）$3600r/kW$?h所表示的物理意义．$3600r/kW$?h表示的是电路中每消耗$1\\,\\mathrm{kW}$?h的电能，电能表的转盘转3600r，或者表示电能表每转1r，电路中消耗$1/3600\\,\\mathrm{kW}$?h的电能，求出转盘转了180r电路中消耗电能W．然后求出电功率；\n（3）根据求出的电功率$1000\\,\\mathrm{W}$，电水壶的电阻$40\\,\\mathrm{\\Omega }$，根据公式$U_{\\text{实}}=$[图]求出电压．\n解答：解：（1）由$P_{\\text{额}}=$[图]，得：电水壶的电阻R=[图]$=$[图]$=40\\,\\mathrm{\\Omega }$；\n（2）$t=3\\,\\mathrm{min}=180\\,\\mathrm{s}$，\nt时间内电水壶消耗的电能：W=[图]kW?$h=0.05\\,\\mathrm{kW}$?$h=1.8\\times 10^{5}\\,\\mathrm{J}$，\n电水壶的实际电功率：$P_{\\text{实}}=$[图]$=$[图]$=1000\\,\\mathrm{W}$；\n（3）由P=[图]，即 U=[图]，得：\n该同学家的实际电压：$U_{\\text{实}}=$[图]$=$[图]$=200\\,\\mathrm{V}$；\n答：（1）电水壶的电阻是$40\\,\\mathrm{\\Omega }$；（2）电水壶工作时的实际电功率是$1000\\,\\mathrm{W}$；（3）该同学家的实际电压是$200\\,\\mathrm{V}$．\n点评：本题考查了电能表参数理解和电能的求法以及电功率的计算公式应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_ST/images0.png",
+      "local": "images/b9/b98aae6839281a92612e22cfbdf06b986d743b23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/0.png",
+      "local": "images/2c/2cca584b59d7da39375eb64025ad05cc535c228f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/1.png",
+      "local": "images/cf/cf83a1dff1f384e1d8deb3f1950deeccab4300e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/2.png",
+      "local": "images/27/27aeabd0435c994d86d2377c145fab3f49953939.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/3.png",
+      "local": "images/9d/9ddb041f45c1eae1e7558ce947376271ea28738a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/4.png",
+      "local": "images/09/0990beadd9e52e119ce34436d1fd6c7aa8195dbf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/5.png",
+      "local": "images/f2/f26dcffff4d18ec8ffa14d195bd3b934921a49bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/6.png",
+      "local": "images/5c/5ceeb9798a2947185c0815bd904d72e43adbafa6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/7.png",
+      "local": "images/89/895c420d26a4dc40ca7bba012d08d98450822908.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/8.png",
+      "local": "images/41/41d6ed4e251e32524fef42a4f736624d10857f3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/9.png",
+      "local": "images/2e/2ed2345d6754c06008ab2dc68a9b0a11493e7289.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/10.png",
+      "local": "images/d2/d25679078bf46f3175597889ee5c55fa5a4d083b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014976003073/SYS201310271358014976003019_DA/11.png",
+      "local": "images/68/68ab319a5ae6176a41121db022770f44051847d6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ba80e656445cab6a5c9b88ffcd168c4b",
+  "textHash": "f4afeb3a6897b66ce85b",
+  "crawledAt": "2026-12-11T13:53:57.051Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c301fa2d9c156148c733371859820ab2",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某电热水器的简化电路如图所示，A为自动温控开关，当水的温度达到设定温度时自动断开电路；低于设定温度时，自动接通电路。S是热水器的功率选择开关，可选择高低两种加热功率，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$都是发热电阻器。主要的技术指标如下表．[水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$） ]，求：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250012192522258.png\"><br><table><tbody><tr><td>额定电压（V）<br></td><td>220<br></td><td>发热电阻器类型<br></td><td>电热管<br></td></tr><tr><td>输入功率一档（W）<br></td><td>2200<br></td><td>输入功率二档（W）<br></td><td>1600<br></td></tr><tr><td>温度范围（$^\\circ\\mathrm{C}$）<br></td><td>20—78<br></td><td>容积（L）<br></td><td>20<br></td></tr></tbody></table>（1）该电热器加满一箱水时，水的质量；<br>（2）把一箱水升高$30^\\circ\\mathrm{C}$时，水吸收的热量；<br>（3）当S拨至1时，电路中的电流；<br>（4）$\\mathrm{R_{2}}$的阻值。</p>",
+  "options": [],
+  "answer": "（1）该电热器加满一箱水时，水的质量是$20\\,\\mathrm{kg}$；",
+  "analysis": "（2）把一箱水升高$30^\\circ\\mathrm{C}$时，水吸收的热量是$2.52\\times 10^{6}\\,\\mathrm{J}$；<br>（3）当S拨至1时，电路中的电流是$10\\,\\mathrm{A}$；<br>（4）$\\mathrm{R_{2}}$的阻值是$8.25\\,\\mathrm{\\Omega }$．</p><p><br>试题分析：（1）一箱水的质量：$m=\\rho v$<br>$=1\\times 10^{3}$ kg/ $m^{3}\\times 20\\times 10^{-3}$ $m^{3}=$\"20\" kg 2分<br>（2）水吸收的热量：$Q=cm\\Delta t$<br>$=4.2\\times 10^{3}\\,\\mathrm{J/kg}^\\circ\\mathrm{C}\\times 20$ $kg\\times 30$ $^\\circ\\mathrm{C}$<br>$=$ $2.52\\times 10^{6}\\,\\mathrm{J}$ 2分<br>（3）当S拨至1时，电路中的电流：<br>$I_{1}=$ $\\mathrm{P_{1}}$ / U<br>$=2200\\,\\mathrm{W}/220\\,\\mathrm{V}=10\\,\\mathrm{A}$ 2分<br>$\\mathrm{R_{1}}$的电阻：$R_{1}=U^{2}/P_{1}$<br>$=$（$220\\,\\mathrm{V}$）$^{2}/2200\\,\\mathrm{W}=22\\,\\mathrm{\\Omega }$ 2分<br>（4）当S拨至2时，电路的总电阻：<br>$R=U^{2}/P_{2}$<br>$=$（$220\\,\\mathrm{V}$）$^{2}/1600\\,\\mathrm{W}$<br>$=30.25\\,\\mathrm{\\Omega }$ 1分 <br>$\\mathrm{R_{2}}$的电阻：$R_{2}=$\"R-\" $\\mathrm{R_{1}}$<br>$=30.25\\,\\mathrm{\\Omega }-22\\,\\mathrm{\\Omega }=8.25\\,\\mathrm{\\Omega }$ 1分<br>点评：本题考查了求水的质量、水吸收的热量、电路电流及电阻阻值等问题，应用密度公式的变形公式、热量公式、分析清楚电路结构熟练应用电功率变形公式、欧姆定律、串联电路特点即可正确解题．</p>",
+  "answerIsImage": false,
+  "stemText": "某电热水器的简化电路如图所示，A为自动温控开关，当水的温度达到设定温度时自动断开电路；低于设定温度时，自动接通电路。S是热水器的功率选择开关，可选择高低两种加热功率，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$都是发热电阻器。主要的技术指标如下表．[水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$） ]，求：\n[图]\n额定电压（V）\n | 220\n | 发热电阻器类型\n | 电热管\n | \n输入功率一档（W）\n | 2200\n | 输入功率二档（W）\n | 1600\n | \n温度范围（$^\\circ\\mathrm{C}$）\n | 20—78\n | 容积（L）\n | 20\n | \n（1）该电热器加满一箱水时，水的质量；\n（2）把一箱水升高$30^\\circ\\mathrm{C}$时，水吸收的热量；\n（3）当S拨至1时，电路中的电流；\n（4）$\\mathrm{R_{2}}$的阻值。",
+  "answerText": "（1）该电热器加满一箱水时，水的质量是$20\\,\\mathrm{kg}$； （2）把一箱水升高$30^\\circ\\mathrm{C}$时，水吸收的热量是$2.52\\times 10^{6}\\,\\mathrm{J}$；\n（3）当S拨至1时，电路中的电流是$10\\,\\mathrm{A}$；\n（4）$\\mathrm{R_{2}}$的阻值是$8.25\\,\\mathrm{\\Omega }$．\n试题分析：（1）一箱水的质量：$m=\\rho v$\n$=1\\times 10^{3}$ kg/ $m^{3}\\times 20\\times 10^{-3}$ $m^{3}=$\"20\" kg 2分\n（2）水吸收的热量：$Q=cm\\Delta t$\n$=4.2\\times 10^{3}\\,\\mathrm{J/kg}^\\circ\\mathrm{C}\\times 20$ $kg\\times 30$ $^\\circ\\mathrm{C}$\n$=$ $2.52\\times 10^{6}\\,\\mathrm{J}$ 2分\n（3）当S拨至1时，电路中的电流：\n$I_{1}=$ $\\mathrm{P_{1}}$ / U\n$=2200\\,\\mathrm{W}/220\\,\\mathrm{V}=10\\,\\mathrm{A}$ 2分\n$\\mathrm{R_{1}}$的电阻：$R_{1}=U^{2}/P_{1}$\n$=$（$220\\,\\mathrm{V}$）$^{2}/2200\\,\\mathrm{W}=22\\,\\mathrm{\\Omega }$ 2分\n（4）当S拨至2时，电路的总电阻：\n$R=U^{2}/P_{2}$\n$=$（$220\\,\\mathrm{V}$）$^{2}/1600\\,\\mathrm{W}$\n$=30.25\\,\\mathrm{\\Omega }$ 1分 \n$\\mathrm{R_{2}}$的电阻：$R_{2}=$\"R-\" $\\mathrm{R_{1}}$\n$=30.25\\,\\mathrm{\\Omega }-22\\,\\mathrm{\\Omega }=8.25\\,\\mathrm{\\Omega }$ 1分\n点评：本题考查了求水的质量、水吸收的热量、电路电流及电阻阻值等问题，应用密度公式的变形公式、热量公式、分析清楚电路结构熟练应用电功率变形公式、欧姆定律、串联电路特点即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250012192522258.png",
+      "local": "images/59/596b4f979f7f6583b493e58ac6d6a89d7791697e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c301fa2d9c156148c733371859820ab2",
+  "textHash": "4f28748dbd8a8d51223c",
+  "crawledAt": "2026-12-11T14:09:35.714Z"
+}

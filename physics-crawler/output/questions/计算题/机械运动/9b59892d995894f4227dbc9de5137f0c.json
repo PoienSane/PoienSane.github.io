@@ -1,0 +1,41 @@
+{
+  "id": "9b59892d995894f4227dbc9de5137f0c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>根据右边列车时刻表计算出火车-直达特快Z51从北京到南通所需要的时间，如果从北京到南通火车行驶的距离是$1325\\,\\mathrm{km}$，请计算出这列火车行驶的平均速度是多少$km/h$（结果保留整数）<br><table><tbody><tr><td>北京</td><td>始发站</td><td>南通</td></tr><tr><td>南通</td><td>到达站</td><td>北京</td></tr><tr><td>直达特快Z51</td><td>站名</td><td>直达特快Z52</td></tr><tr><td>19：20</td><td>北京</td><td>--<br>7：36</td></tr><tr><td>4：20<br>22</td><td>淮安</td><td> 28<br>22：26</td></tr><tr><td>5：47<br>49</td><td>盐城</td><td>21：01<br>20：59</td></tr><tr><td>7：00<br>02</td><td>海安县</td><td> 48<br>46</td></tr><tr><td>7：44<br>--</td><td>南通</td><td>19：06</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "<em></em>解：从北京到南通的行驶时间：<br>t=（$24\\,\\mathrm{h}-17\\,\\mathrm{h}20\\,\\mathrm{min}$）+$7\\,\\mathrm{h}40\\,\\mathrm{min}=6\\,\\mathrm{h}40\\,\\mathrm{min}+7\\,\\mathrm{h}40\\,\\mathrm{min}=14\\,\\mathrm{h}20\\,\\mathrm{min}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513563.png\">h，<br>v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513564.png\">$\\approx 92\\,\\mathrm{km/h}$．<br>答：这列火车行驶的平均速度是$92\\,\\mathrm{km/h}$．<br>分析：从列车时刻表找出直达特快Z51从北京的始发时间和到达南通的时间，得出从北京到南通的行驶时间，又知道从北京到南通的路程，利用速度公式求这列火车行驶的平均速度．<br>点评：本题考查了学生对速度公式的掌握和运用，能从列出时刻表上得出列车行驶时间是本题的关键，计算平均速度要用总路程除以总时间．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "根据右边列车时刻表计算出火车-直达特快Z51从北京到南通所需要的时间，如果从北京到南通火车行驶的距离是$1325\\,\\mathrm{km}$，请计算出这列火车行驶的平均速度是多少$km/h$（结果保留整数）\n北京 | 始发站 | 南通 | \n南通 | 到达站 | 北京 | \n直达特快Z51 | 站名 | 直达特快Z52 | \n19：20 | 北京 | --\n7：36 | \n4：20\n22 | 淮安 | 28\n22：26 | \n5：47\n49 | 盐城 | 21：01\n20：59 | \n7：00\n02 | 海安县 | 48\n46 | \n7：44\n-- | 南通 | 19：06 |",
+  "answerText": "解：从北京到南通的行驶时间：\nt=（$24\\,\\mathrm{h}-17\\,\\mathrm{h}20\\,\\mathrm{min}$）+$7\\,\\mathrm{h}40\\,\\mathrm{min}=6\\,\\mathrm{h}40\\,\\mathrm{min}+7\\,\\mathrm{h}40\\,\\mathrm{min}=14\\,\\mathrm{h}20\\,\\mathrm{min}=$[图]h，\nv=[图]$=$[图]$\\approx 92\\,\\mathrm{km/h}$．\n答：这列火车行驶的平均速度是$92\\,\\mathrm{km/h}$．\n分析：从列车时刻表找出直达特快Z51从北京的始发时间和到达南通的时间，得出从北京到南通的行驶时间，又知道从北京到南通的路程，利用速度公式求这列火车行驶的平均速度．\n点评：本题考查了学生对速度公式的掌握和运用，能从列出时刻表上得出列车行驶时间是本题的关键，计算平均速度要用总路程除以总时间．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513563.png",
+      "local": "images/83/8370e0927a584debcd89beee4c97429479626ed7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513564.png",
+      "local": "images/96/960ee86df4434b40289847e6c6ddb67154d8e5ff.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9b59892d995894f4227dbc9de5137f0c",
+  "textHash": "6a97e5171d28f791e9e9",
+  "crawledAt": "2026-12-11T14:06:34.331Z"
+}
