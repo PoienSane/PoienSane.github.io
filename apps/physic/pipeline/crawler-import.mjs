@@ -7,6 +7,7 @@ import * as cheerio from 'cheerio';
 import katex from 'katex';
 import { validateBmp24 } from './bmp-validation.mjs';
 import { reviewedFormula } from './crawler-formula-review.mjs';
+import { normalizeHtml, recordMathEdits, mathIssues } from './math-normalize.mjs';
 import { UNITS, TOPICS, METHODS, SCENES, HARD } from './taxonomy.mjs';
 
 const reviewedChoices = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-reviewed-choices.json', import.meta.url)), 'utf8'));
@@ -229,6 +230,19 @@ export function reviewedChoiceKey(id, stem, options, answer, analysis, reviews =
   return { key:valid ? reviewed.key : null, stale:!valid };
 }
 
+// 题目正文（题干、答案、解析、选项）统一做公式排版修复；只改文本节点。
+export function normalizeMathFields({ stem, answer, analysis, options }) {
+  const fix = (html) => {
+    const r = normalizeHtml(html || '');
+    if (r.edits.length) recordMathEdits(r.edits);
+    return r.html;
+  };
+  return {
+    stem: fix(stem), answer: fix(answer), analysis: fix(analysis),
+    options: (options || []).map(o => ({ ...o, html: fix(o.html) })),
+  };
+}
+
 export function convertQuestion(q, resolve) {
   const originalType = q.type;
   const review = reviewedQuestionType(q);
@@ -242,13 +256,14 @@ export function convertQuestion(q, resolve) {
   const separated = separateLeakedTail(q.stem);
   if (separated.tail !== null) flags.add('needs_review_answer_leak_separated');
   let stem = safe(separated.stem), options = (q.options || []).map(o => ({ key: o.label, html: safe(o.html) }));
-  const answer = safe(q.answer), analysis = safe(q.analysis);
-  for (const part of [stem, answer, analysis, ...options.map(o => o.html)]) auditMath(part, flags);
+  let answer = safe(q.answer), analysis = safe(q.analysis);
   if (q.type === '选择题' && options.length < 2) {
     const split = splitChoice(stem);
     if (split && choiceSplitPreservesContent(stem, split)) ({ stem, options } = split);
     else flags.add('needs_review_choice_structure');
   }
+  // 题型、选项、空数等结构判定都基于原始文本；公式排版修复放到最后，
+  // 这样不会改变人工审核指纹、选项拆分和答案识别。
   const text = clean(stem), answerText = clean(answer + ' ' + analysis);
   if (/【(?:解析|解答|答案|分析)】/.test(text)) flags.add('needs_review_answer_leak');
   const choices = [...answerText.matchAll(/(?:故选|答案为|答案是|正确答案[为是：:]|故答案为)\s*[：:]?\s*([A-D]{1,4})(?![A-Za-z])/g)].map(m => m[1]);
@@ -266,6 +281,9 @@ export function convertQuestion(q, resolve) {
   if (knownIssues[q.id]) { flags.add('needs_review_physics'); choiceKey = null; }
   if (formulaReview.stale) choiceKey = null;
   if (q.type === '选择题' && !choiceKey) flags.add('needs_review_choice_answer');
+  // 公式排版归一化：只改排版，不改题意；改完的公式再交给 auditMath 校验。
+  ({ stem, answer, analysis, options } = normalizeMathFields({ stem, answer, analysis, options }));
+  for (const part of [stem, answer, analysis, ...options.map(o => o.html)]) auditMath(part, flags);
   const blanks = (text.match(/_{2,}|＿{2,}/g) || []).length;
   let subs = 0; for (const m of text.matchAll(/[（(]\s*([1-9])\s*[）)]/g)) if (+m[1] === subs + 1) subs++;
   let type = q.type === '选择题' ? (choiceKey && choiceKey.length > 1 ? '多选' : '单选') : q.type === '作图题' ? '作图' : ['实验探究题','综合实验题','填空大题'].includes(q.type) ? '实验探究' : q.type === '计算题' ? '计算' : q.type === '填空题' ? '填空' : '综合分析';
@@ -280,7 +298,8 @@ export function convertQuestion(q, resolve) {
   // These patterns are ambiguous (103 can be a literal number): never repair
   // them by guessing, and inspect answers/options as well as the question.
   const formulaEvidence = clean([stem, answer, analysis, ...options.map(o => o.html)].join(' '));
-  if (/10\$\s*[﹣−－-]\s*\$\s*\d|\\times\s*10\d+|\\mathrm\{(?:m|cm|kg)(?:\/(?:m|cm))?\}\s*[23]|\\mathrm\{(?:m|cm|kg)[23]\}|(?:kg|g|cm|m)\/(?:m|cm)3/.test(formulaEvidence)) flags.add('needs_review_power_notation');
+  // 归一化后仍然残留的幂次/单位排版缺陷才需要人工复核；规则见 math-normalize.mjs。
+  if (mathIssues(formulaEvidence).length) flags.add('needs_review_power_notation');
   if (q.formulaFailed) flags.add('needs_review_formula_fallback');
   if (!q.source) flags.add('needs_review_source');
   // Tags describe what the question asks, not incidental claims in its solution.

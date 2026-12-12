@@ -18,7 +18,14 @@ const REVIEW_LABELS: Record<string, string> = {
 function ReviewIcon() {
   return <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5m0 3v1"/></svg>;
 }
-const strip = (h: string) => h.replace(/<[^>]+>/g, "");
+// 估算选项的可见长度时，公式按“渲染后的字符”算，而不是把 LaTeX 源码算进去，
+// 否则 $8.7\times 10^{3}\,\mathrm{kg/m^{3}}$ 这种选项会被判成超长而排成单列。
+const strip = (h: string) => h
+  .replace(/<[^>]+>/g, "")
+  .replace(/\$\$?/g, "")
+  .replace(/\\(?:mathrm|text|mathbf|mathit|operatorname)\{([^{}]*)\}/g, "$1")
+  .replace(/\\[,;:!]/g, "").replace(/\\[a-zA-Z]+/g, "")
+  .replace(/[{}^_]/g, "");
 
 export function Html({ html, className = "" }: { html: string; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);

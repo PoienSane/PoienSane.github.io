@@ -22,7 +22,7 @@ Next.js (App Router) + PostgreSQL (Drizzle) + 本地图片。数据全部来自�
 
 在仓库根目录包含 `physics-exam-question-crawler/physics-crawler/output` 时，于 `apps/physic` 执行 `npm ci && npm run build:site`。构建固定使用 main 爬虫的 30,005 题快照，按源 URL 摘要、清单和图片内容摘要映射图片；源文件或题目快照缺失、改变时直接报错，不自动退回旧题库。站点先读取版本绑定的轻量题目索引，答案与解析按所选题目分片加载；`public/data/questions.json` 保留兼容与导出用途。旧 `data/questions.json` 和旧爬虫素材保留，不是新版站点的来源。
 
-标签、题型、空数和难度多数为规则估计，不代表逐题人工确认；手工审核按完整源记录摘要绑定。专题细分覆盖声、光、热、力、电等知识，但仍有 6,291 题少于两个专题标签，不能为凑数添加未经题意支持的标签。涉及缺图、物理疑点等题目保留标记并从自动组卷排除，不能匹配的图片显示占位，不能凭相似度或文件顺序猜配。当前源快照仍有 98 题涉及缺图，详见 `data/reports/exam-main-image-review-2026-12.jsonl`。生成流程会验证源与结果的文字、公式及图片顺序、图像完整性与内容摘要，并测试组卷。
+题目正文里的公式统一按 `$...$` 行内公式输出，幂次、下标、单位和常见 OCR 压平都经规则归一化并逐条校验（见 `docs/FORMULA_PIPELINE.md`）。标签、题型、空数和难度多数为规则估计，不代表逐题人工确认；手工审核按完整源记录摘要绑定。专题细分覆盖声、光、热、力、电等知识，但仍有 6,291 题少于两个专题标签，不能为凑数添加未经题意支持的标签。涉及缺图、物理疑点等题目保留标记并从自动组卷排除，不能匹配的图片显示占位，不能凭相似度或文件顺序猜配。当前源快照仍有 98 题涉及缺图，详见 `data/reports/exam-main-image-review-2026-12.jsonl`。生成流程会验证源与结果的文字、公式及图片顺序、图像完整性与内容摘要，并测试组卷。
 
 以下为历史服务端/旧源流程，**不是当前静态站点的生产构建**。
 
@@ -38,12 +38,23 @@ node scripts/report.mjs            # 生成 docs/QA_REPORT.md、docs/BLUEPRINT_R
 > 注：package.json 由平台管理，未添加 `npm run build:data`，请直接用上面的 node 命令。
 
 ## 目录
-`crawler/` 抓取 adapter　`pipeline/` 清洗+标签体系(taxonomy.mjs)　`data/` 缓存、图片、题库、报告、unit_mapping.json　`scripts/` QA　`src/` 站点　`docs/` SOURCES / TAG_TAXONOMY / BLUEPRINT_REPORT / QA_REPORT
+`crawler/` 抓取 adapter　`pipeline/` 清洗+标签体系(taxonomy.mjs)　`data/` 缓存、图片、题库、报告、unit_mapping.json　`scripts/` QA　`src/` 站点　`docs/` SOURCES / TAG_TAXONOMY / BLUEPRINT_REPORT / QA_REPORT / FORMULA_PIPELINE
+
+## 公式排版
+
+正文、选项、答案和解析里的物理量、公式、幂次与单位统一包成 `$...$`，由 KaTeX 渲染；`pipeline/math-normalize.mjs` 负责归一化，只改排版不改题意：
+
+- 裸变量/符号 → `$A$`、`$S_{1}$`、`$\rho_{\text{水}}$`；数字+单位 → `$60\,\mathrm{m}$`；
+- 被压平的幂次与负指数 → `$10^{3}$`、`$2.5\times 10^{-3}$`、`$\mathrm{kg/m}^{3}$`（含 `103`、`m/s2`、跨段 `$10$﹣$3$` 这类来源缺陷）；
+- 常见 OCR 与大小写 → `l0⁶` → `$10^{6}$`、`5Kg` → `$5\,\mathrm{kg}$`、`℃` → `$^{\circ}\mathrm{C}$`；
+- 空上下标 `_{}`、空公式 `$$` 直接删除，不猜缺失字符。
+
+修复后的整条公式必须能被 KaTeX 解析，否则整条回退原样。仍有歧义的写法（例如 OCR 成 `$6vkg/m3v$` 的分式）不猜，保留并在题目上挂 `needs_review_power_notation` / `needs_review_formula_unbalanced` 等标记，自动组卷会跳过这些题。所有改动数量和残留复核项记录在构建日志的 `stats.mathEdits` 与 `quality_flags` 中。
 
 ## 重要限制（详见 docs）
 - 来源页无试卷名/学校/分值，**不能做名校原卷复刻或按深圳中学/深圳实验学校真实蓝图仿真**；
 - 难度主要是基于题型、任务和结构的规则估计，并非逐题核实或来源正确率；
-- 公式是源站图片，保留原图（未 OCR、未转 LaTeX）；
+- 公式是来源页的文字（源站用图片的题仍保留原图，未 OCR）；能确定含义的排版缺陷按规则修复，含义不明的一律挂 `needs_review_*` 复核标记，不猜内容；
 - 题库较大，GitHub Pages 构建会生成完整静态数据和图片；旧服务器导入说明仅适用于历史流程。
 
 学习建议只依据本浏览器每题最近一次记录：标记掌握的题不再触发待巩固推荐，但仍保留在历史统计中；专题标签重复不会重复计题。样本少时仅供参考，不代表真实掌握程度。

@@ -26,7 +26,30 @@ function canonical(html, q, source) {
     $(node).replaceWith(`〘图片:${name}〙`);
   });
   if (!source) $('span.img-ph').replaceWith('〘图片:MISSING〙');
-  return $.root().text().normalize('NFKC').replace(/([A-D])[.、:]/g, '$1').replace(/\s/g,'');
+  // 只比较“内容与顺序”：数学定界符、\mathrm/\text 包装、上下标写法属于排版，
+  // 归一化会改写它们；数字和单位字符本身仍逐字比较。
+  const text = flattenMath($.root().text()).normalize('NFKC');
+  return text.replace(/([A-D])[.、:]/g, '$1').replace(/\s/g,'');
+}
+
+// 把 LaTeX 排版壳去掉，保留可读内容：\times 10^{3} 与 103 视为同一内容。
+function flattenMath(text) {
+  return text
+    .replace(/\$\$?/g, '')
+    .replace(/\\(?:mathrm|text|mathbf|mathit|operatorname)\{([^{}]*)\}/g, '$1')
+    .replace(/\\[,;:!]/g, '').replace(/\\ /g, '')
+    .replace(/\\times/g, '×').replace(/\\div/g, '÷').replace(/\\cdot/g, '·').replace(/[xX*]/g, '×').replace(/×/g, '×')
+    .replace(/\\Omega/g, 'Ω').replace(/\\rho/g, 'ρ').replace(/\\eta/g, 'η')
+    .replace(/\\Delta/g, 'Δ').replace(/\\circ/g, '°').replace(/\\pm/g, '±')
+    .replace(/\\(?:leq|le)/g, '≤').replace(/\\(?:geq|ge)/g, '≥').replace(/\\approx/g, '≈')
+    .replace(/\\[a-zA-Z]+/g, '')
+    .replace(/[{}^_\\]/g, '')
+    // 归一化会修正 OCR（l0 → 10）和单位大小写（Km → km），比较时同样折叠。
+    .replace(/l0(?=\d)/g, '10')
+    .replace(/(?<![A-Za-z])([Kk][Gg]|[Kk][Mm]|[Kk][Ww]|[Cc][Mm]|[Mm][Mm]|[Mm][Ll])/g, (unit) => {
+      const lower = unit.toLowerCase();
+      return lower === 'kw' ? 'kW' : lower;
+    });
 }
 let count=0, fields=0;
 const lines=readline.createInterface({input:fs.createReadStream(path.join(input,'all_questions.jsonl')), crlfDelay:Infinity});
@@ -43,7 +66,13 @@ for await (const line of lines) {
   for (const [field,before,after] of pairs) {
     fields++;
     const a=canonical(before,original,true), b=canonical(after,original,false);
-    if (a!==b) problems.push({id:staged.id,field,reason:'content_or_image_order_mismatch',sourceChars:a.length,stageChars:b.length});
+    if (a!==b) {
+      problems.push({id:staged.id,field,reason:'content_or_image_order_mismatch',sourceChars:a.length,stageChars:b.length});
+      if (process.env.DEBUG_RT) {
+        let i=0; while (i<a.length && a[i]===b[i]) i++;
+        console.error('DIFF', staged.id, field, JSON.stringify(a.slice(Math.max(0,i-30),i+40)), '->', JSON.stringify(b.slice(Math.max(0,i-30),i+40)));
+      }
+    }
   }
 }
 if (count!==rows.length) problems.push({field:'bank',reason:'record_count_mismatch',source:count,staged:rows.length});

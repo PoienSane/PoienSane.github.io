@@ -5,6 +5,7 @@ import readline from 'node:readline';
 import { convertQuestion, makeImageResolver } from '../pipeline/crawler-import.mjs';
 import { loadManualReviews, applyManualReview } from '../pipeline/crawler-manual-review.mjs';
 import { enrichQuestion, estimateDifficulty } from '../pipeline/crawler-enrichment.mjs';
+import { mathEditStats, resetMathEditStats } from '../pipeline/math-normalize.mjs';
 const [inputArg, outputArg] = process.argv.slice(2);
 if (!inputArg || !outputArg) throw Error('用法: node scripts/stage-crawler.mjs <physics-crawler/output> <新的空目录>');
 const input = path.resolve(inputArg), output = path.resolve(outputArg);
@@ -16,6 +17,7 @@ const resolve = makeImageResolver(input, path.join(output, 'images'));
 const reviewPaths = process.env.CRAWLER_MANUAL_REVIEWS ? JSON.parse(process.env.CRAWLER_MANUAL_REVIEWS) : [];
 const manualReviews = loadManualReviews(reviewPaths);
 const rows = [], ids = new Set(), stats = { total:0, type:{}, qualityFlags:{}, copiedImages:0 };
+resetMathEditStats();
 const lines = readline.createInterface({ input: fs.createReadStream(path.join(input,'all_questions.jsonl')), crlfDelay:Infinity });
 for await (const line of lines) {
   if (!line.trim()) continue;
@@ -29,6 +31,8 @@ for await (const line of lines) {
   for (const f of row.quality_flags) stats.qualityFlags[f] = (stats.qualityFlags[f] || 0) + 1;
 }
 stats.copiedImages = fs.existsSync(path.join(output,'images')) ? fs.readdirSync(path.join(output,'images')).length : 0;
+// 公式排版改写统计：只统计自动修复的处数，不代表全部公式已人工核对。
+stats.mathEdits = mathEditStats();
 fs.writeFileSync(path.join(output,'questions.json'), JSON.stringify(rows));
 fs.writeFileSync(path.join(output,'stats.json'), JSON.stringify(stats,null,2));
 // Per-question audit list: flags are evidence of review needs, not a claim
