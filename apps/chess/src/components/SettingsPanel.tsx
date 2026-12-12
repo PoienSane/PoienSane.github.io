@@ -22,7 +22,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
       <div className="settings-intro"><div><span>PLAY YOUR WAY</span><h2>偏好设置</h2><p>调整对局、引擎与界面，打造适合你的棋桌。</p></div><span className="settings-intro-mark" aria-hidden="true">◇</span></div>
       <Section title="对局">
         <div>
-          <div className="mb-1 text-xs text-zinc-400">我执（新对局时生效）</div>
+          <div className="mb-1 text-xs text-zinc-400">对局方式（立即应用到当前局面）</div>
           <Seg<Settings["side"]>
             value={s.side}
             onChange={(v) => set({ side: v })}
@@ -54,7 +54,7 @@ export default function SettingsPanel({ s, set, onNewGame, onSwapSides }: Props)
       </Section>
 
       <Section title="引擎棋力">
-        <p className="text-xs leading-relaxed text-zinc-400">棋力是引擎参数，并非实测等级分；使用单线程 Lite 引擎，调整在下一步生效。</p>
+        <p className="text-xs leading-relaxed text-zinc-400">棋力是引擎参数，并非实测等级分；调整时会重新计算当前引擎着法，棋谱不变。</p>
         {s.side === "ai" ? (
           <div className="ai-strengths">
             {(["w", "b"] as const).map(color => <label key={color}>{color === "w" ? "白方" : "黑方"}棋力
