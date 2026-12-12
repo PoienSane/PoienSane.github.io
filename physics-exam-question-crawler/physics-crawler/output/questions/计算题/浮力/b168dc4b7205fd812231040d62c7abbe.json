@@ -1,0 +1,49 @@
+{
+  "id": "b168dc4b7205fd812231040d62c7abbe",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示，水平桌面上有一底面积为$5.0\\times 10$﹣$3\\,\\mathrm{m}2$的圆柱形容器，容器中装有一定量的水，现将一个体积为$5.0\\times 10$﹣$5\\,\\mathrm{m}3$的物块（不吸水）放入容器中，物块漂浮在水面上，浸入水中的体积为$4.0\\times 10$﹣$5\\,\\mathrm{m}3$ ． 求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_ST/SYS201708151200533246832522_ST.001.png\" width=\"138\" height=\"78\"><br>（1）物块受到的浮力；<br>（2）物块的质量；<br>（3）如图乙所示，用力F缓慢向下压物块，使其恰好完全浸没在水中（水未溢出）．此时水对容器底的压强比物块被下压前增加了多少？</p>",
+  "options": [],
+  "answer": "<br>（1）解：已知$V_{\\text{排}}=4.0\\times 10$﹣$5\\,\\mathrm{m}3$， </p><p>则$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排$=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10$﹣$5\\,\\mathrm{m}3=0.4\\,\\mathrm{N}$</p><p><br>（2）解：由于物块漂浮在水面上，则物块的重力$G=F_{\\text{浮}}=0.4\\,\\mathrm{N}$， </p><p>则质量m= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.002.png\" width=\"47\" height=\"32\" class=\"math-img\"> $=0.04\\,\\mathrm{kg}$</p><p><br>（3）解：物块使其恰好完全浸没在水中，排开水的体积变化：$\\Delta V=V$物﹣$V_{\\text{排}}=5\\times 10$﹣$5\\,\\mathrm{m}3$﹣$4\\times 10$﹣$5\\,\\mathrm{m}3=1\\times 10$﹣$5\\,\\mathrm{m}3$</p><p>则水的深度变化为：$\\Delta h=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.003.png\" width=\"25\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.004.png\" width=\"77\" height=\"38\" class=\"math-img\"> $=0.002\\,\\mathrm{m}$，</p><p>所以水对容器底的压强：</p><p>$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.002\\,\\mathrm{m}=20\\,\\mathrm{Pa}$",
+  "analysis": "【解析】（1）已知浸入水中的木块体积（排开水的体积），利用阿基米德原理求所受浮力．（2）由于物块漂浮在水面上，根据漂浮条件可知物块的重力，求出质量；（3）求出物块完全浸没在水中和物块的漂浮时的体积差，已知容器底面积求出水的深度h，根据$p=\\rho gh$即可求出水对容器底的压强．<br>【考点精析】利用阿基米德原理和物体的浮沉条件及其应用对题目进行判断即可得到答案，需要熟知阿基米德原理：浸在液体中的物体受到向上的浮力，浮力的大小等于物体排开的液体所受的重力．这个规律叫做阿基米德原理，即 $F_{\\text{浮}}=$ G排 $=\\rho _{\\text{液}}gv$排；物体的浮沉条件：浸没在液体中的物体 F浮＞G 时上浮，F浮 $=$ G 时悬浮，F浮 ＜G 时下沉．物体浮沉条件的应用举例：（1）轮船（2）潜水艇（3）气球（4）飞艇、热气（5）密度计（密度计的刻度是从上到下刻度变大，刻度不均匀，且刻度无单位．）．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，水平桌面上有一底面积为$5.0\\times 10$﹣$3\\,\\mathrm{m}2$的圆柱形容器，容器中装有一定量的水，现将一个体积为$5.0\\times 10$﹣$5\\,\\mathrm{m}3$的物块（不吸水）放入容器中，物块漂浮在水面上，浸入水中的体积为$4.0\\times 10$﹣$5\\,\\mathrm{m}3$ ． 求： [图]\n（1）物块受到的浮力；\n（2）物块的质量；\n（3）如图乙所示，用力F缓慢向下压物块，使其恰好完全浸没在水中（水未溢出）．此时水对容器底的压强比物块被下压前增加了多少？",
+  "answerText": "（1）解：已知$V_{\\text{排}}=4.0\\times 10$﹣$5\\,\\mathrm{m}3$， \n则$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排$=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 4\\times 10$﹣$5\\,\\mathrm{m}3=0.4\\,\\mathrm{N}$\n（2）解：由于物块漂浮在水面上，则物块的重力$G=F_{\\text{浮}}=0.4\\,\\mathrm{N}$， \n则质量m= [图] $=$ [图] $=0.04\\,\\mathrm{kg}$\n（3）解：物块使其恰好完全浸没在水中，排开水的体积变化：$\\Delta V=V$物﹣$V_{\\text{排}}=5\\times 10$﹣$5\\,\\mathrm{m}3$﹣$4\\times 10$﹣$5\\,\\mathrm{m}3=1\\times 10$﹣$5\\,\\mathrm{m}3$\n则水的深度变化为：$\\Delta h=$ [图] $=$ [图] $=0.002\\,\\mathrm{m}$，\n所以水对容器底的压强：\n$p=\\rho gh=1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.002\\,\\mathrm{m}=20\\,\\mathrm{Pa}$ 【解析】（1）已知浸入水中的木块体积（排开水的体积），利用阿基米德原理求所受浮力．（2）由于物块漂浮在水面上，根据漂浮条件可知物块的重力，求出质量；（3）求出物块完全浸没在水中和物块的漂浮时的体积差，已知容器底面积求出水的深度h，根据$p=\\rho gh$即可求出水对容器底的压强．\n【考点精析】利用阿基米德原理和物体的浮沉条件及其应用对题目进行判断即可得到答案，需要熟知阿基米德原理：浸在液体中的物体受到向上的浮力，浮力的大小等于物体排开的液体所受的重力．这个规律叫做阿基米德原理，即 $F_{\\text{浮}}=$ G排 $=\\rho _{\\text{液}}gv$排；物体的浮沉条件：浸没在液体中的物体 F浮＞G 时上浮，F浮 $=$ G 时悬浮，F浮 ＜G 时下沉．物体浮沉条件的应用举例：（1）轮船（2）潜水艇（3）气球（4）飞艇、热气（5）密度计（密度计的刻度是从上到下刻度变大，刻度不均匀，且刻度无单位．）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_ST/SYS201708151200533246832522_ST.001.png",
+      "local": "images/7e/7ee9fa62359c14297968163dfb84b3848c3c35e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.001.png",
+      "local": "images/92/92c2229e41d2be219a7c61673968c5eb8a8df0c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.002.png",
+      "local": "images/6d/6df5b8cf18f322a38d12d9893eb4c1eb13e4c8e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.003.png",
+      "local": "images/fb/fb6a88fb25e64c18238bb89fff53fc9dd04c4cc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/512474da/SYS201708151200533246832522_DA/SYS201708151200533246832522_DA.004.png",
+      "local": "images/45/4568fd4dce7f6c3f697d03f53df436e7c679fcc5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b168dc4b7205fd812231040d62c7abbe",
+  "textHash": "af0704664e25be61e330",
+  "crawledAt": "2026-12-12T09:03:53.055Z"
+}

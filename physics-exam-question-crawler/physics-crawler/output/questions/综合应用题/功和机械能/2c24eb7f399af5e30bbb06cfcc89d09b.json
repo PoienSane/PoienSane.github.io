@@ -1,0 +1,33 @@
+{
+  "id": "2c24eb7f399af5e30bbb06cfcc89d09b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/9/e4efd8ec.png\">（2010?乐山一模）建筑工地用如图所示的简易滑轮组提升砖块，某工人将$1000\\,\\mathrm{N}$重的砖块一次匀速提升到离地面$4\\,\\mathrm{m}$高的砌墙处，所用拉力是$400\\,\\mathrm{N}$，所用的时间是$20\\,\\mathrm{s}$．求这次提升砖块过程中<br>（1）工人所做的有用功；<br>（2）工人做功的功率；<br>（3）滑轮组的机械效率．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$W=Gh$求出有用功；<br>（2）根据$s=3\\,\\mathrm{h}$求出拉力移动距离，根据$W=Fs$求出总功，根据P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>求出拉力做功的功率；<br>（3）根据$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>求出机械效率．</p><p><em>解答：</em>已知：重力$G=1000\\,\\mathrm{N}$，高度$h=4\\,\\mathrm{m}$，拉力$F=400\\,\\mathrm{N}$，时间$t=20\\,\\mathrm{s}$，$n=3$<br>求：（1）工人所做的有用功$W_{\\text{有用}}=$？；（2）拉力的功率P=？；（3）机械效率$\\eta =$？<br>解：（1）有用功$W_{\\text{有用}}=Gh=1000\\,\\mathrm{N}\\times 4\\,\\mathrm{m}=4000\\,\\mathrm{J}$；<br>（2）拉力移动距离$s=3\\,\\mathrm{h}=3\\times 4\\,\\mathrm{m}=12\\,\\mathrm{m}$，<br>拉力做的总功：$W_{\\text{总}}=Fs=400\\,\\mathrm{N}\\times 12\\,\\mathrm{m}=4800\\,\\mathrm{J}$，<br>拉力的功率P=<table><tbody><tr><td>W总</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$4800\\,\\mathrm{J}$</td></tr><tr><td>$20\\,\\mathrm{s}$</td></tr></tbody></table>$=240\\,\\mathrm{W}$；<br>（3）机械效率$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$4000\\,\\mathrm{J}$</td></tr><tr><td>$4800\\,\\mathrm{J}$</td></tr></tbody></table>$\\times 100\\%\\approx 83.3\\%$．<br>答：（1）有用功为$4000\\,\\mathrm{J}$；<br>（2）拉力的功率为$240\\,\\mathrm{W}$；<br>（3）滑轮组的机械效率为83.3%．</p><p><em>点评：</em>此题主要考查的是学生对有用功、总功、功率、机械效率计算公式的理解和掌握，综合性较强，难度不大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2010?乐山一模）建筑工地用如图所示的简易滑轮组提升砖块，某工人将$1000\\,\\mathrm{N}$重的砖块一次匀速提升到离地面$4\\,\\mathrm{m}$高的砌墙处，所用拉力是$400\\,\\mathrm{N}$，所用的时间是$20\\,\\mathrm{s}$．求这次提升砖块过程中\n（1）工人所做的有用功；\n（2）工人做功的功率；\n（3）滑轮组的机械效率．",
+  "answerText": "分析：（1）根据$W=Gh$求出有用功；\n（2）根据$s=3\\,\\mathrm{h}$求出拉力移动距离，根据$W=Fs$求出总功，根据P=W | \nt | \n求出拉力做功的功率；\n（3）根据$\\eta =$W有用 | \nW总 | \n求出机械效率．\n解答：已知：重力$G=1000\\,\\mathrm{N}$，高度$h=4\\,\\mathrm{m}$，拉力$F=400\\,\\mathrm{N}$，时间$t=20\\,\\mathrm{s}$，$n=3$\n求：（1）工人所做的有用功$W_{\\text{有用}}=$？；（2）拉力的功率P=？；（3）机械效率$\\eta =$？\n解：（1）有用功$W_{\\text{有用}}=Gh=1000\\,\\mathrm{N}\\times 4\\,\\mathrm{m}=4000\\,\\mathrm{J}$；\n（2）拉力移动距离$s=3\\,\\mathrm{h}=3\\times 4\\,\\mathrm{m}=12\\,\\mathrm{m}$，\n拉力做的总功：$W_{\\text{总}}=Fs=400\\,\\mathrm{N}\\times 12\\,\\mathrm{m}=4800\\,\\mathrm{J}$，\n拉力的功率P=W总 | \nt | \n$=$$4800\\,\\mathrm{J}$ | \n$20\\,\\mathrm{s}$ | \n$=240\\,\\mathrm{W}$；\n（3）机械效率$\\eta =$W有用 | \nW总 | \n$\\times 100\\%=$$4000\\,\\mathrm{J}$ | \n$4800\\,\\mathrm{J}$ | \n$\\times 100\\%\\approx 83.3\\%$．\n答：（1）有用功为$4000\\,\\mathrm{J}$；\n（2）拉力的功率为$240\\,\\mathrm{W}$；\n（3）滑轮组的机械效率为83.3%．\n点评：此题主要考查的是学生对有用功、总功、功率、机械效率计算公式的理解和掌握，综合性较强，难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/9/e4efd8ec.png",
+      "local": "images/98/9827204da78eed11eb0c2a490fb4ca1dad01c3ce.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2c24eb7f399af5e30bbb06cfcc89d09b",
+  "textHash": "8244873e0a40b67a1e88",
+  "crawledAt": "2026-12-12T09:52:00.554Z"
+}

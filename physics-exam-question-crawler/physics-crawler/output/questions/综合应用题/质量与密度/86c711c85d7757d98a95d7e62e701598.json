@@ -1,0 +1,49 @@
+{
+  "id": "86c711c85d7757d98a95d7e62e701598",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>一个底面积为$10\\,\\mathrm{m}2$的圆柱状水池，装有适量的水，现在将一个体积为$20\\,\\mathrm{m}3$、密度为$0.8\\times 103\\,\\mathrm{kg/m}3$的物体A放入其中，最终物体A漂浮于水面上。（$g=10\\,\\mathrm{N/kg}$），则：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_ST/SYS201903041003355289579769_ST.001.png\" width=\"84\" height=\"99\"></p><p>（1）物体A所受到的浮力是多少？</p><p>（2）如图所示，若将画斜线部分截取下来并取出（其体积为浸入水中体积的一半），则取出的那部分物体的质量是多少？</p><p>（3）待剩余部分再次静止后，容器底部受到的压强减小了多少？（取出那部分物体带走的水忽略不计）</p>",
+  "options": [],
+  "answer": "（1）$1.6\\times 105\\,\\mathrm{N}$。（2）$6.4\\times 103\\,\\mathrm{kg}$。（3）$6400\\,\\mathrm{Pa}$。",
+  "analysis": "【解析】解：（1）由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.001.png\" width=\"42\" height=\"33\" class=\"math-img\">得，物体A的质量：</p><p>$mA=\\rho AVA=0.8\\times 103\\,\\mathrm{kg/m}3\\times 20\\,\\mathrm{m}3=1.6\\times 104\\,\\mathrm{kg}$，</p><p>则$GA=mAg=1.6\\times 104\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1.6\\times 105\\,\\mathrm{N}$。</p><p>因为物体A漂浮于水面上，</p><p>所以，$F_{\\text{浮}}=GA=1.6\\times 105\\,\\mathrm{N}$。</p><p>（2）由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.002.png\" width=\"303\" height=\"39\">，,</p><p>取出的那部分物体的体积<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.003.png\" width=\"208\" height=\"33\">，</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.001.png\" width=\"42\" height=\"33\" class=\"math-img\">得质量：</p><p>m′$=\\rho AV$′$=0.8\\times 103\\,\\mathrm{kg/m}3\\times 8\\,\\mathrm{m}3=6.4\\times 103\\,\\mathrm{kg}$，</p><p>（3）根据取出的那部分物体的重力G′$=m$′$g=6.4\\times 103\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6.4\\times 104\\,\\mathrm{N}$。</p><p>因为$\\Delta F=G$′$=6.4\\times 104\\,\\mathrm{N}$，</p><p>所以</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.004.png\" width=\"219\" height=\"39\">。</p><p>答：（1）物体A所受到的浮力是$1.6\\times 105\\,\\mathrm{N}$。</p><p>（2）取出的那部分物体的质量是$6.4\\times 103\\,\\mathrm{kg}$。</p><p>（3）待剩余部分再次静止后，容器底部受到压强减小了$6400\\,\\mathrm{Pa}$。</p>",
+  "answerIsImage": false,
+  "stemText": "一个底面积为$10\\,\\mathrm{m}2$的圆柱状水池，装有适量的水，现在将一个体积为$20\\,\\mathrm{m}3$、密度为$0.8\\times 103\\,\\mathrm{kg/m}3$的物体A放入其中，最终物体A漂浮于水面上。（$g=10\\,\\mathrm{N/kg}$），则：\n[图]\n（1）物体A所受到的浮力是多少？\n（2）如图所示，若将画斜线部分截取下来并取出（其体积为浸入水中体积的一半），则取出的那部分物体的质量是多少？\n（3）待剩余部分再次静止后，容器底部受到的压强减小了多少？（取出那部分物体带走的水忽略不计）",
+  "answerText": "（1）$1.6\\times 105\\,\\mathrm{N}$。（2）$6.4\\times 103\\,\\mathrm{kg}$。（3）$6400\\,\\mathrm{Pa}$。 【解析】解：（1）由[图]得，物体A的质量：\n$mA=\\rho AVA=0.8\\times 103\\,\\mathrm{kg/m}3\\times 20\\,\\mathrm{m}3=1.6\\times 104\\,\\mathrm{kg}$，\n则$GA=mAg=1.6\\times 104\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1.6\\times 105\\,\\mathrm{N}$。\n因为物体A漂浮于水面上，\n所以，$F_{\\text{浮}}=GA=1.6\\times 105\\,\\mathrm{N}$。\n（2）由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排得：[图]，,\n取出的那部分物体的体积[图]，\n由[图]得质量：\nm′$=\\rho AV$′$=0.8\\times 103\\,\\mathrm{kg/m}3\\times 8\\,\\mathrm{m}3=6.4\\times 103\\,\\mathrm{kg}$，\n（3）根据取出的那部分物体的重力G′$=m$′$g=6.4\\times 103\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6.4\\times 104\\,\\mathrm{N}$。\n因为$\\Delta F=G$′$=6.4\\times 104\\,\\mathrm{N}$，\n所以\n[图]。\n答：（1）物体A所受到的浮力是$1.6\\times 105\\,\\mathrm{N}$。\n（2）取出的那部分物体的质量是$6.4\\times 103\\,\\mathrm{kg}$。\n（3）待剩余部分再次静止后，容器底部受到压强减小了$6400\\,\\mathrm{Pa}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_ST/SYS201903041003355289579769_ST.001.png",
+      "local": "images/d5/d500d444d32f029ea24d9449b0b634e74ecbce43.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.001.png",
+      "local": "images/92/928519c329b47a4bf2764cd17015e2e10928c7b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.002.png",
+      "local": "images/6e/6e1973933b9bde0551bcb74a58aa65513e1b8c6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.003.png",
+      "local": "images/6c/6c09375fb89e48a921d66be31d60bf7a7baa4351.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003355289579769_DA/SYS201903041003355289579769_DA.004.png",
+      "local": "images/50/50ea55862d1a419af6ce510b172d70feb0873a2f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_86c711c85d7757d98a95d7e62e701598",
+  "textHash": "e2bfeb751348c123b20c",
+  "crawledAt": "2026-12-12T09:41:22.913Z"
+}

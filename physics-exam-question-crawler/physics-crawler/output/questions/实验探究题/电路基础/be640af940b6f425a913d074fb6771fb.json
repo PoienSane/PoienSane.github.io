@@ -1,0 +1,57 @@
+{
+  "id": "be640af940b6f425a913d074fb6771fb",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年福建省福州市中考物理试卷（解析版）",
+  "year": "2013",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小莉在实践活动中设计的模拟调光灯电路，如图所示．她选用的电源电压恒为$12\\,\\mathrm{V}$，小灯泡上标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”、滑动变阻器上标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．若不考虑灯泡温度对电阻的影响，闭合开关s后，问：<br>（1）小灯泡正常发光时的电阻是多少？<br>（2）当滑动变阻器的滑片P在中点时，电压表的示数以及电路消耗的总功率是多少？<br>（3）当滑动变阻器的滑片P移到a端时，会出现的情况是什么？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压．",
+  "analysis": "（1）灯泡正常发光时的功率和额定功率相等，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/0.png\">求出灯泡的电阻；<br>（2）当滑动变阻器的滑片P在中点时，根据电阻的串联和欧姆定律求出电路中的电流，再根据欧姆定律求出灯泡两端的电压，利用$P=UI$求出电路消耗的总功率；<br>（3）当滑动变阻器的滑片P移到a端时，灯泡两端的电压和电源的电压相等，然后与灯泡的额定电压相比判断灯泡会出现的情况．<br><em>解答：</em>解：由电路图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压．<br>（1）灯泡正常发光时的电压为$6\\,\\mathrm{V}$，功率为$6\\,\\mathrm{W}$，<br>根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/1.png\">可得，灯泡的电阻：<br>$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/3.png\">$=6\\,\\mathrm{\\Omega }$；<br>（2）当滑动变阻器的滑片P在中点时，接入电路的电阻$R=10\\,\\mathrm{\\Omega }$，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴根据欧姆定律可得，电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/5.png\">$=0.75\\,\\mathrm{A}$，<br>电压表的示数：<br>$U_{L}=IR_{L}=0.75\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{V}$，<br>电路消耗的总功率：<br>$P=UI=12\\,\\mathrm{V}\\times 0.75\\,\\mathrm{W}=9\\,\\mathrm{W}$；<br>（3）当滑动变阻器的滑片P移到a端时，灯泡两端的电压和电源的电压相等，因电源的电压比灯泡两端的电压大得多，故灯泡会被烧坏．<br>答：（1）小灯泡正常发光时的电阻是$6\\,\\mathrm{\\Omega }$；<br>（2）当滑动变阻器的滑片P在中点时，电压表的示数为$4.5\\,\\mathrm{V}$，电路消耗的总功率是$9\\,\\mathrm{W}$；<br>（3）当滑动变阻器的滑片P移到a端时，小灯泡会被烧坏．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是知道灯泡两端的实际电压比额定电压大得多时灯泡会被烧坏，如果实际电压略大于额定电压时灯泡会发出耀眼的光芒．",
+  "answerIsImage": false,
+  "stemText": "小莉在实践活动中设计的模拟调光灯电路，如图所示．她选用的电源电压恒为$12\\,\\mathrm{V}$，小灯泡上标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”、滑动变阻器上标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．若不考虑灯泡温度对电阻的影响，闭合开关s后，问：\n（1）小灯泡正常发光时的电阻是多少？\n（2）当滑动变阻器的滑片P在中点时，电压表的示数以及电路消耗的总功率是多少？\n（3）当滑动变阻器的滑片P移到a端时，会出现的情况是什么？\n[图]",
+  "answerText": "分析：由电路图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压． （1）灯泡正常发光时的功率和额定功率相等，根据P=[图]求出灯泡的电阻；\n（2）当滑动变阻器的滑片P在中点时，根据电阻的串联和欧姆定律求出电路中的电流，再根据欧姆定律求出灯泡两端的电压，利用$P=UI$求出电路消耗的总功率；\n（3）当滑动变阻器的滑片P移到a端时，灯泡两端的电压和电源的电压相等，然后与灯泡的额定电压相比判断灯泡会出现的情况．\n解答：解：由电路图可知，灯泡与滑动变阻器串联，电压表测灯泡两端的电压．\n（1）灯泡正常发光时的电压为$6\\,\\mathrm{V}$，功率为$6\\,\\mathrm{W}$，\n根据P=[图]可得，灯泡的电阻：\n$R_{L}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n（2）当滑动变阻器的滑片P在中点时，接入电路的电阻$R=10\\,\\mathrm{\\Omega }$，\n∵串联电路中总电阻等于各分电阻之和，\n∴根据欧姆定律可得，电路中的电流：\nI=[图]$=$[图]$=0.75\\,\\mathrm{A}$，\n电压表的示数：\n$U_{L}=IR_{L}=0.75\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=4.5\\,\\mathrm{V}$，\n电路消耗的总功率：\n$P=UI=12\\,\\mathrm{V}\\times 0.75\\,\\mathrm{W}=9\\,\\mathrm{W}$；\n（3）当滑动变阻器的滑片P移到a端时，灯泡两端的电压和电源的电压相等，因电源的电压比灯泡两端的电压大得多，故灯泡会被烧坏．\n答：（1）小灯泡正常发光时的电阻是$6\\,\\mathrm{\\Omega }$；\n（2）当滑动变阻器的滑片P在中点时，电压表的示数为$4.5\\,\\mathrm{V}$，电路消耗的总功率是$9\\,\\mathrm{W}$；\n（3）当滑动变阻器的滑片P移到a端时，小灯泡会被烧坏．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是知道灯泡两端的实际电压比额定电压大得多时灯泡会被烧坏，如果实际电压略大于额定电压时灯泡会发出耀眼的光芒．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_ST/images0.png",
+      "local": "images/4e/4e8a989c1bcf82dee6b5d12ab090931987c74ae1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/0.png",
+      "local": "images/ed/edf99feea9ef7f1d8ad09df7cd7bbffbb3f6e2e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/1.png",
+      "local": "images/b9/b9965fce8b90607933540c5bed6a62bb6ad39b58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/2.png",
+      "local": "images/c1/c14a89a062f27cb82f6cc78277442a90a4da9633.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/3.png",
+      "local": "images/d8/d8c34384fea2d9d549b1f23d40b9a6c91bdfe376.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/4.png",
+      "local": "images/6a/6ad417c67d1f95cf009f4fe479c797605c84a223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150756397377250/SYS201310241507563973772023_DA/5.png",
+      "local": "images/f4/f4eed7f194b7de8ae0dcfad7457c632663ed5c9d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_be640af940b6f425a913d074fb6771fb",
+  "textHash": "29ca190859ca0a3a5e16",
+  "crawledAt": "2026-12-12T09:01:46.485Z"
+}

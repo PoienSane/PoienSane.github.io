@@ -1,0 +1,33 @@
+{
+  "id": "6799b78a304f755356bfcde6f2044923",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>在如图所示的电路中，灯泡L上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，当只闭合开关S1时，灯泡L恰能正常发光，电阻R1的功率为P1，当只闭合开关S2时，电流表的示数为$0.3\\,\\mathrm{A}$，电阻R2的功率为P2，已知P1：$P2=20$：9，不考虑温度对灯丝电阻的影响，则电阻R1与R2的比值为 ．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/fda7997d/SYS201712301302465961574943_ST/SYS201712301302465961574943_ST.001.jpeg\" width=\"118\" height=\"89\"></p>",
+  "options": [],
+  "answer": "4：5",
+  "analysis": "【解析】试题分析：由图示可知，当只闭合开关S1时，灯泡L与电阻R1串联，电流表测电路中的电流，由于串联电路中各处的电流相等，且灯泡正常发光，根据$P=UI$可得，电路中的电流：$I1=PL/UL=3\\,\\mathrm{W}/6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$，当只闭合开关S2时，灯泡L与电阻R2串联，电流表测电路中的电流，此时电路中的电流$I2=0.3\\,\\mathrm{A}$，由$P=I2R$可得，R1与R2的功率之比：P1：$P2=I12R1/I22R2=20$：9，解得：R1：$R2=4$：5。</p>",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，灯泡L上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，当只闭合开关S1时，灯泡L恰能正常发光，电阻R1的功率为P1，当只闭合开关S2时，电流表的示数为$0.3\\,\\mathrm{A}$，电阻R2的功率为P2，已知P1：$P2=20$：9，不考虑温度对灯丝电阻的影响，则电阻R1与R2的比值为 ．\n[图]",
+  "answerText": "4：5 【解析】试题分析：由图示可知，当只闭合开关S1时，灯泡L与电阻R1串联，电流表测电路中的电流，由于串联电路中各处的电流相等，且灯泡正常发光，根据$P=UI$可得，电路中的电流：$I1=PL/UL=3\\,\\mathrm{W}/6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$，当只闭合开关S2时，灯泡L与电阻R2串联，电流表测电路中的电流，此时电路中的电流$I2=0.3\\,\\mathrm{A}$，由$P=I2R$可得，R1与R2的功率之比：P1：$P2=I12R1/I22R2=20$：9，解得：R1：$R2=4$：5。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/fda7997d/SYS201712301302465961574943_ST/SYS201712301302465961574943_ST.001.jpeg",
+      "local": "images/16/16969538703cea7d38123e4235527cf14c1f0d97.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6799b78a304f755356bfcde6f2044923",
+  "textHash": "edf27b79f7adbd05bcf4",
+  "crawledAt": "2026-12-12T10:00:11.889Z"
+}

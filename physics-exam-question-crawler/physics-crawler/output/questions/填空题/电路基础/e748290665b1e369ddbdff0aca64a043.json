@@ -1,0 +1,41 @@
+{
+  "id": "e748290665b1e369ddbdff0aca64a043",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "宜城市模拟",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路中，当开关S闭合，甲、乙两表是电压表时，两表示数之比$U_{\\text{甲}}$：$U_{\\text{乙}}=3$：2，当开关S断开，甲、乙两表是电流表时，两表的示数之比$I_{\\text{甲}}$：$I_{\\text{乙}}$为______．<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945014794108.png\"></p>",
+  "options": [],
+  "answer": "（1）若甲、乙均为电压表时，闭合开关S，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，<br><br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945014943736.png\"><br><br>电路中的电流相等，<br>∵$U_{\\text{甲}}$：$U_{\\text{乙}}=3$：2，<br>∴I（$R_{1}+R_{2}$）：$IR_{2}=3$：2，<br>解得$\\mathrm{R_{1}}$：$R_{2}=1$：2；<br>（2）当开关S断开，甲、乙两表是电流表时$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，<br><br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945015103354.png\"><br><br>两支路两端的电压相等，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴<table><tbody><tr><td>I1</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>R2</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>1</td></tr></tbody></table>，<br>∴<table><tbody><tr><td>I1+I2</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>3</td></tr><tr><td>1</td></tr></tbody></table>．即两表的示数之比$I_{\\text{甲}}$：$I_{\\text{乙}}=1$：3．<br>故答案为：1：3．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，当开关S闭合，甲、乙两表是电压表时，两表示数之比$U_{\\text{甲}}$：$U_{\\text{乙}}=3$：2，当开关S断开，甲、乙两表是电流表时，两表的示数之比$I_{\\text{甲}}$：$I_{\\text{乙}}$为______．[图]",
+  "answerText": "（1）若甲、乙均为电压表时，闭合开关S，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联，\n[图]\n电路中的电流相等，\n∵$U_{\\text{甲}}$：$U_{\\text{乙}}=3$：2，\n∴I（$R_{1}+R_{2}$）：$IR_{2}=3$：2，\n解得$\\mathrm{R_{1}}$：$R_{2}=1$：2；\n（2）当开关S断开，甲、乙两表是电流表时$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，\n[图]\n两支路两端的电压相等，\n∵I=U | \nR | \n，\n∴I1 | \nI2 | \n$=$R2 | \nR1 | \n$=$2 | \n1 | \n，\n∴I1+I2 | \nI2 | \n$=$3 | \n1 | \n．即两表的示数之比$I_{\\text{甲}}$：$I_{\\text{乙}}=1$：3．\n故答案为：1：3．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945014794108.png",
+      "local": "images/fb/fb01b07acd54edac706d4250418c30aabcf28a3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945014943736.png",
+      "local": "images/ea/ea7f1140c3dbd9dfc3ece38cd11e6c2f0b13bbac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945015103354.png",
+      "local": "images/13/13e851c20beb9b78f6c793df0396323445b7cc36.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e748290665b1e369ddbdff0aca64a043",
+  "textHash": "84069a1687f0927f80ce",
+  "crawledAt": "2026-12-12T09:38:44.392Z"
+}

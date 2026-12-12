@@ -1,0 +1,45 @@
+{
+  "id": "622a98494aea99ecee3aae8ce8f03d9e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>温度相同的甲、乙铝块和铁块，$m_{\\text{甲}}$＝$m_{\\text{乙}}$，将它们分别加热，使其吸收相同的热量后接触，此时</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "温度从甲传向乙"
+    },
+    {
+      "label": "B",
+      "html": "内能从甲传向乙"
+    },
+    {
+      "label": "C",
+      "html": "内能从乙传向甲"
+    },
+    {
+      "label": "D",
+      "html": "甲、乙间不发生热传递"
+    }
+  ],
+  "answer": "C",
+  "analysis": "在热传递过程中，传递的是能量而不是温度，故A不正确；且能量由高温物体传向低温物体，所以解此题的关键是判断甲、乙两物体吸收热量后温度的高低．<br>由公式$Q_{\\text{甲}}$＝$c_{\\text{甲}}\\,\\mathrm{m}_{\\text{甲}}(t_{\\text{甲}}-t_{0}$甲)和$Q_{\\text{乙}}$＝$c_{\\text{乙}}\\,\\mathrm{m}_{\\text{乙}}(t_{\\text{乙}}-t_{0}$乙)可知，因为它们吸收的热量相等，即$Q_{\\text{甲}}$＝$Q_{\\text{乙}}$，又$m_{\\text{甲}}$＝$m_{\\text{乙}}$，所以$c_{\\text{甲}}(t_{\\text{甲}}-t_{0}$甲)和$c_{\\text{乙}}(t_{\\text{乙}}-t_{0}$乙)又因$c_{\\text{甲}}$＞$c_{\\text{乙}}$，$t_{\\text{甲}}$＝$t_{0}$乙所以$t_{\\text{甲}}$＜$t_{\\text{乙}}$，内能由乙传向甲．",
+  "answerIsImage": false,
+  "stemText": "温度相同的甲、乙铝块和铁块，$m_{\\text{甲}}$＝$m_{\\text{乙}}$，将它们分别加热，使其吸收相同的热量后接触，此时",
+  "answerText": "C 在热传递过程中，传递的是能量而不是温度，故A不正确；且能量由高温物体传向低温物体，所以解此题的关键是判断甲、乙两物体吸收热量后温度的高低．\n由公式$Q_{\\text{甲}}$＝$c_{\\text{甲}}\\,\\mathrm{m}_{\\text{甲}}(t_{\\text{甲}}-t_{0}$甲)和$Q_{\\text{乙}}$＝$c_{\\text{乙}}\\,\\mathrm{m}_{\\text{乙}}(t_{\\text{乙}}-t_{0}$乙)可知，因为它们吸收的热量相等，即$Q_{\\text{甲}}$＝$Q_{\\text{乙}}$，又$m_{\\text{甲}}$＝$m_{\\text{乙}}$，所以$c_{\\text{甲}}(t_{\\text{甲}}-t_{0}$甲)和$c_{\\text{乙}}(t_{\\text{乙}}-t_{0}$乙)又因$c_{\\text{甲}}$＞$c_{\\text{乙}}$，$t_{\\text{甲}}$＝$t_{0}$乙所以$t_{\\text{甲}}$＜$t_{\\text{乙}}$，内能由乙传向甲．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_622a98494aea99ecee3aae8ce8f03d9e",
+  "textHash": "739f636467a93728f5a3",
+  "crawledAt": "2026-12-12T09:19:53.884Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "5d012d68c43e5f79ea07481b99be5706",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201211/52/38a97e2f.png\">（2012?抚顺）将标有“$2.5\\,\\mathrm{V}$ 1.25w”字样的灯泡和标有“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样的滑动变阻器连接在如图所示的电路中，其中电源电压恒为$4.5\\,\\mathrm{V}$，电流表的量程为“0～$0.6\\,\\mathrm{A}$”，电压表的量程为“0～$3\\,\\mathrm{V}$”．闭合开关，为保证两电表的示数均不超过所选量程，灯泡两端电压不超过额定值（不考虑灯丝电阻随温度的变化），则在变阻器滑片移动的过程中下列说法正确的有（ ）</p><p>A．将变阻器的滑片向右移动，灯泡变亮B．该灯泡的电阻是$5\\Omega C$．变阻器接入的最小电阻为$4\\Omega D$．灯泡正常发光时，灯泡和变阻器的功率之比为5：4</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，灯泡与滑动变阻器串联，电流表测电路电流，电压表测灯泡两端电压；<br>根据串联电路特点、欧姆定律电功率公式分析答题．</p><p><em>解答：</em>解：A、由电路图可知，滑片向右移动时，滑动变阻器接入电路的阻值变大，<br>电路电流变小，灯泡实际功率变小，灯泡变暗，故A错误；<br>B、∵P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>，∴灯泡电阻R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>$=$<table><tbody><tr><td>($2.5\\,\\mathrm{V})2$</td></tr><tr><td>$1.25\\,\\mathrm{W}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$，故B正确；<br>C、∵$P=UI$，∴灯泡正常发光时的电流I=<table><tbody><tr><td>PL</td></tr><tr><td>UL</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.25\\,\\mathrm{W}$</td></tr><tr><td>$2.5\\,\\mathrm{V}$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，灯泡正常发光时，<br>滑动变阻器两端电压$U_{\\text{滑}}=U-U_{L}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，此时滑动变阻器接入电路的阻值$R_{\\text{滑}}=$<table><tbody><tr><td>U滑</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=4\\,\\mathrm{\\Omega }$，<br>因此滑动变阻器接入电路的最小阻值是$4\\,\\mathrm{\\Omega }$，故C正确；<br>D、灯泡与滑动变阻器串联，通过它们的电流I相等，由C可知，灯泡正常发光时，$U_{L}=2.5\\,\\mathrm{V}$，$U_{\\text{滑}}=2\\,\\mathrm{V}$，<br>∵$P=UI$，∴灯泡与滑动变阻器功率之比<table><tbody><tr><td>PL</td></tr><tr><td>P滑</td></tr></tbody></table>$=$<table><tbody><tr><td>IUL</td></tr><tr><td>IU滑</td></tr></tbody></table>$=$<table><tbody><tr><td>UL</td></tr><tr><td>U滑</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.5\\,\\mathrm{V}$</td></tr><tr><td>$2\\,\\mathrm{V}$</td></tr></tbody></table>$=$<table><tbody><tr><td>5</td></tr><tr><td>4</td></tr></tbody></table>，故D正确；<br>故选BCD．</p><p><em>点评：</em>本题难度不大，分析清楚电路结构、熟练应用电功率的变形公式、串联电路特点、欧姆定律、电功率公式即可正确解题．本题重点在于把握各电器的额定电压或最大限制电流，不能让每个电器超过其限制值；同时根据滑动变阻器的变化引起的电压或电流的变化进行分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?抚顺）将标有“$2.5\\,\\mathrm{V}$ 1.25w”字样的灯泡和标有“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样的滑动变阻器连接在如图所示的电路中，其中电源电压恒为$4.5\\,\\mathrm{V}$，电流表的量程为“0～$0.6\\,\\mathrm{A}$”，电压表的量程为“0～$3\\,\\mathrm{V}$”．闭合开关，为保证两电表的示数均不超过所选量程，灯泡两端电压不超过额定值（不考虑灯丝电阻随温度的变化），则在变阻器滑片移动的过程中下列说法正确的有（ ）\nA．将变阻器的滑片向右移动，灯泡变亮B．该灯泡的电阻是$5\\Omega C$．变阻器接入的最小电阻为$4\\Omega D$．灯泡正常发光时，灯泡和变阻器的功率之比为5：4",
+  "answerText": "分析：由电路图可知，灯泡与滑动变阻器串联，电流表测电路电流，电压表测灯泡两端电压；\n根据串联电路特点、欧姆定律电功率公式分析答题．\n解答：解：A、由电路图可知，滑片向右移动时，滑动变阻器接入电路的阻值变大，\n电路电流变小，灯泡实际功率变小，灯泡变暗，故A错误；\nB、∵P=U2 | \nR | \n，∴灯泡电阻R=U2 | \nP | \n$=$($2.5\\,\\mathrm{V})2$ | \n$1.25\\,\\mathrm{W}$ | \n$=5\\,\\mathrm{\\Omega }$，故B正确；\nC、∵$P=UI$，∴灯泡正常发光时的电流I=PL | \nUL | \n$=$$1.25\\,\\mathrm{W}$ | \n$2.5\\,\\mathrm{V}$ | \n$=0.5\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，灯泡正常发光时，\n滑动变阻器两端电压$U_{\\text{滑}}=U-U_{L}=4.5\\,\\mathrm{V}-2.5\\,\\mathrm{V}=2\\,\\mathrm{V}$，此时滑动变阻器接入电路的阻值$R_{\\text{滑}}=$U滑 | \nI | \n$=$$2\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=4\\,\\mathrm{\\Omega }$，\n因此滑动变阻器接入电路的最小阻值是$4\\,\\mathrm{\\Omega }$，故C正确；\nD、灯泡与滑动变阻器串联，通过它们的电流I相等，由C可知，灯泡正常发光时，$U_{L}=2.5\\,\\mathrm{V}$，$U_{\\text{滑}}=2\\,\\mathrm{V}$，\n∵$P=UI$，∴灯泡与滑动变阻器功率之比PL | \nP滑 | \n$=$IUL | \nIU滑 | \n$=$UL | \nU滑 | \n$=$$2.5\\,\\mathrm{V}$ | \n$2\\,\\mathrm{V}$ | \n$=$5 | \n4 | \n，故D正确；\n故选BCD．\n点评：本题难度不大，分析清楚电路结构、熟练应用电功率的变形公式、串联电路特点、欧姆定律、电功率公式即可正确解题．本题重点在于把握各电器的额定电压或最大限制电流，不能让每个电器超过其限制值；同时根据滑动变阻器的变化引起的电压或电流的变化进行分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201211/52/38a97e2f.png",
+      "local": "images/f3/f33489a94e05eac7a2ed056fe09ac5d97132e6d9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5d012d68c43e5f79ea07481b99be5706",
+  "textHash": "090af64744b72d1a6ad0",
+  "crawledAt": "2026-12-12T09:04:25.810Z"
+}

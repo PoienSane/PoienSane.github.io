@@ -1,0 +1,33 @@
+{
+  "id": "908b6835e5f197150909447f0d7dc8cc",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201605/131/bc0caee3.png\">今年我国西部地区遭受特大雪灾，大雪造成很多房屋垮塌，小明想知道屋顶的雪到底有多重，他找来器材进行测量：<br>（1）①他用测力计测出空杯子的重力$0.2\\,\\mathrm{N}$；<br>②将杯子装满水，用测力计测出总重，如图所示，为$2.2\\,\\mathrm{N}$，杯子的容积为$200\\,\\mathrm{cm^{3}}$．<br>③将杯子装满雪，用测力计测出总重$1\\,\\mathrm{N}$，雪的密度为$0.4\\times 10^{3}$ $kg/m^{3}$．<br>（2）若屋顶面积$100\\,\\mathrm{m^{2}}$，雪的厚度为$30\\,\\mathrm{cm}$，则屋顶雪的总重力为$1.2\\times 10^{5}\\,\\mathrm{N}$．",
+  "options": [],
+  "answer": "<b>分析</b> （1）②根据测力计的分度值和指针位置读出水和杯子的重力；雪的样品体积等于水的体积．要根据上一问计算出水的重力，然后可求得水的体积，计算出水的体积即为杯子的容积；<br>③根据“将杯子装满雪，用测力计测出总重$1\\,\\mathrm{N}$”可求得雪的重力，然后可知其质量，最后用$\\rho =\\frac{m}{V}$求得雪的密度；<br>（2）首先计算屋顶雪的体积，然后乘以密度再乘以g就可计算出屋顶雪的总重力．</p><p><b>解答</b> 解：（1）②测力计分度值为$0.2\\,\\mathrm{N}$，指针指在$2\\,\\mathrm{N}$的下一个格上，所以$G_{1}=2.2\\,\\mathrm{N}$；<br>水的重力$G_{\\text{水}}=G_{1}-G_{\\text{杯}}=2.2\\,\\mathrm{N}-0.2\\,\\mathrm{N}=2\\,\\mathrm{N}$，<br>水的质量$m_{\\text{水}}=\\frac{{G}_{\\text{水}}}{g}=\\frac{2N}{10N/kg}=0.2\\,\\mathrm{kg}$，<br>由$\\rho =\\frac{m}{V}$可得，水的体积$V_{\\text{水}}=\\frac{{m}_{\\text{水}}}{{ρ}_{\\text{水}}}=\\frac{0.2kg}{1.0×1{0}^{3}kg/{m}^{3}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}=200\\,\\mathrm{cm^{3}}$，<br>$V_{\\text{杯}}=V_{\\text{水}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>③雪的重力$G_{\\text{雪}}=G_{2}-G_{\\text{杯}}=1\\,\\mathrm{N}-0.2\\,\\mathrm{N}=0.8\\,\\mathrm{N}$，<br>雪的质量$m_{\\text{雪}}=\\frac{{G}_{\\text{雪}}}{g}=\\frac{0.8N}{10N/kg}=0.08\\,\\mathrm{kg}$，<br>$V_{\\text{雪}}=V_{\\text{水}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>雪的密度$\\rho _{\\text{雪}}=\\frac{{m}_{\\text{雪}}}{{V}_{\\text{雪}}}=\\frac{0.08kg}{2×1{0}^{-4}{m}^{3}}=0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>（2）$G_{\\text{雪}}=mg=\\rho _{\\text{雪}}Vg=\\rho _{\\text{雪}}Shg=0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 100\\,\\mathrm{m^{2}}\\times 0.3\\,\\mathrm{m}\\times 10\\,\\mathrm{N/kg}=1.2\\times 10^{5}\\,\\mathrm{N}$．<br>故答案为：（1）②2.2；200；③$0.4\\times 10^{3}$；（2）$1.2\\times 10^{5}$．</p><p><b>点评</b> 解答此类题目的关键是要知道水的体积和雪的体积相等，这是隐藏的已知条件．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]今年我国西部地区遭受特大雪灾，大雪造成很多房屋垮塌，小明想知道屋顶的雪到底有多重，他找来器材进行测量：\n（1）①他用测力计测出空杯子的重力$0.2\\,\\mathrm{N}$；\n②将杯子装满水，用测力计测出总重，如图所示，为$2.2\\,\\mathrm{N}$，杯子的容积为$200\\,\\mathrm{cm^{3}}$．\n③将杯子装满雪，用测力计测出总重$1\\,\\mathrm{N}$，雪的密度为$0.4\\times 10^{3}$ $kg/m^{3}$．\n（2）若屋顶面积$100\\,\\mathrm{m^{2}}$，雪的厚度为$30\\,\\mathrm{cm}$，则屋顶雪的总重力为$1.2\\times 10^{5}\\,\\mathrm{N}$．",
+  "answerText": "分析 （1）②根据测力计的分度值和指针位置读出水和杯子的重力；雪的样品体积等于水的体积．要根据上一问计算出水的重力，然后可求得水的体积，计算出水的体积即为杯子的容积；\n③根据“将杯子装满雪，用测力计测出总重$1\\,\\mathrm{N}$”可求得雪的重力，然后可知其质量，最后用$\\rho =\\frac{m}{V}$求得雪的密度；\n（2）首先计算屋顶雪的体积，然后乘以密度再乘以g就可计算出屋顶雪的总重力．\n解答 解：（1）②测力计分度值为$0.2\\,\\mathrm{N}$，指针指在$2\\,\\mathrm{N}$的下一个格上，所以$G_{1}=2.2\\,\\mathrm{N}$；\n水的重力$G_{\\text{水}}=G_{1}-G_{\\text{杯}}=2.2\\,\\mathrm{N}-0.2\\,\\mathrm{N}=2\\,\\mathrm{N}$，\n水的质量$m_{\\text{水}}=\\frac{{G}_{\\text{水}}}{g}=\\frac{2N}{10N/kg}=0.2\\,\\mathrm{kg}$，\n由$\\rho =\\frac{m}{V}$可得，水的体积$V_{\\text{水}}=\\frac{{m}_{\\text{水}}}{{ρ}_{\\text{水}}}=\\frac{0.2kg}{1.0×1{0}^{3}kg/{m}^{3}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}=200\\,\\mathrm{cm^{3}}$，\n$V_{\\text{杯}}=V_{\\text{水}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n③雪的重力$G_{\\text{雪}}=G_{2}-G_{\\text{杯}}=1\\,\\mathrm{N}-0.2\\,\\mathrm{N}=0.8\\,\\mathrm{N}$，\n雪的质量$m_{\\text{雪}}=\\frac{{G}_{\\text{雪}}}{g}=\\frac{0.8N}{10N/kg}=0.08\\,\\mathrm{kg}$，\n$V_{\\text{雪}}=V_{\\text{水}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n雪的密度$\\rho _{\\text{雪}}=\\frac{{m}_{\\text{雪}}}{{V}_{\\text{雪}}}=\\frac{0.08kg}{2×1{0}^{-4}{m}^{3}}=0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n（2）$G_{\\text{雪}}=mg=\\rho _{\\text{雪}}Vg=\\rho _{\\text{雪}}Shg=0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 100\\,\\mathrm{m^{2}}\\times 0.3\\,\\mathrm{m}\\times 10\\,\\mathrm{N/kg}=1.2\\times 10^{5}\\,\\mathrm{N}$．\n故答案为：（1）②2.2；200；③$0.4\\times 10^{3}$；（2）$1.2\\times 10^{5}$．\n点评 解答此类题目的关键是要知道水的体积和雪的体积相等，这是隐藏的已知条件．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201605/131/bc0caee3.png",
+      "local": "images/9d/9d008a3a7f62bf9585d3ad68607788f3413d3109.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_908b6835e5f197150909447f0d7dc8cc",
+  "textHash": "41be86ec38613f20e5fd",
+  "crawledAt": "2026-12-12T09:39:52.947Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c7f3bfb52ac8f4b2eed1f287669a4da9",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示，当开关S接a时，移动滑动变阻器的滑片P，根据测出的电流、电压值，画出了定值电阻$\\mathrm{R_{0}}$的U-I图象；当开关S接b时，同样根据测出的电流、电压值，画出了灯泡L的U-I图象，如图乙所示．<br>（1）求定值电阻$\\mathrm{R_{0}}$的阻值；<br>（2）将$\\mathrm{R_{0}}$与灯L串联接在$6\\,\\mathrm{V}$的电源两端时，求灯丝的实际电阻值；<br>（3）将$\\mathrm{R_{0}}$与灯L并联接入电路并调节电源电压，当$\\mathrm{R_{0}}$消耗的电功率为$4.9\\,\\mathrm{W}$时，灯L恰好正常发光，求灯L的额定电功率．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100901363488951.png\"></p>",
+  "options": [],
+  "answer": "（1）由图象可知：电压和电流成正比，当$U_{0}=2\\,\\mathrm{V}$时，$I_{0}=0.2\\,\\mathrm{A}$，<br>∴$R0=$<table><tbody><tr><td>U0</td></tr><tr><td>I0</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$．<br>答：定值电阻$\\mathrm{R_{0}}$的阻值$10\\,\\mathrm{\\Omega }$．<br>（2）串联时电源电压为$6\\,\\mathrm{V}$，电流相同．观察图可知，当电流为$0.4\\,\\mathrm{A}$时，电阻与灯泡的电压和正好为$6\\,\\mathrm{V}$．<br>分析图象可知：此时灯泡电压为$U_{L}=2\\,\\mathrm{V}$，$I_{L}=0.4\\,\\mathrm{A}$，<br>∴$RL=$<table><tbody><tr><td>UL</td></tr><tr><td>IL</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$．<br>答：灯丝的实际电阻值为$5\\,\\mathrm{\\Omega }$．<br>（3）∵P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴$\\mathrm{U_{0}}$′$=$<table><tbody><tr><td></td><td>PR0</td></tr></tbody></table>$=$<table><tbody><tr><td></td><td>$4.9\\,\\mathrm{W}\\times 10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=7\\,\\mathrm{V}$，<br>∵$\\mathrm{R_{0}}$与$R_{L}$并联且灯正常发光，∴$U_{\\text{L额}}=U_{0}$′$=7\\,\\mathrm{V}$，<br>由图象可知此时：$I_{\\text{L额}}=0.75\\,\\mathrm{A}$，<br>故：$P_{\\text{L额}}=U_{\\text{L额}}I_{\\text{L额}}=7\\,\\mathrm{V}\\times 0.75\\,\\mathrm{A}=5.25\\,\\mathrm{W}$．<br>答：灯L的额定电功率为$5.25\\,\\mathrm{W}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，当开关S接a时，移动滑动变阻器的滑片P，根据测出的电流、电压值，画出了定值电阻$\\mathrm{R_{0}}$的U-I图象；当开关S接b时，同样根据测出的电流、电压值，画出了灯泡L的U-I图象，如图乙所示．\n（1）求定值电阻$\\mathrm{R_{0}}$的阻值；\n（2）将$\\mathrm{R_{0}}$与灯L串联接在$6\\,\\mathrm{V}$的电源两端时，求灯丝的实际电阻值；\n（3）将$\\mathrm{R_{0}}$与灯L并联接入电路并调节电源电压，当$\\mathrm{R_{0}}$消耗的电功率为$4.9\\,\\mathrm{W}$时，灯L恰好正常发光，求灯L的额定电功率．\n[图]",
+  "answerText": "（1）由图象可知：电压和电流成正比，当$U_{0}=2\\,\\mathrm{V}$时，$I_{0}=0.2\\,\\mathrm{A}$，\n∴$R0=$U0 | \nI0 | \n$=$$2\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$．\n答：定值电阻$\\mathrm{R_{0}}$的阻值$10\\,\\mathrm{\\Omega }$．\n（2）串联时电源电压为$6\\,\\mathrm{V}$，电流相同．观察图可知，当电流为$0.4\\,\\mathrm{A}$时，电阻与灯泡的电压和正好为$6\\,\\mathrm{V}$．\n分析图象可知：此时灯泡电压为$U_{L}=2\\,\\mathrm{V}$，$I_{L}=0.4\\,\\mathrm{A}$，\n∴$RL=$UL | \nIL | \n$=$$2\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$．\n答：灯丝的实际电阻值为$5\\,\\mathrm{\\Omega }$．\n（3）∵P=U2 | \nR | \n，\n∴$\\mathrm{U_{0}}$′$=$ | PR0 | \n$=$ | $4.9\\,\\mathrm{W}\\times 10\\,\\mathrm{\\Omega }$ | \n$=7\\,\\mathrm{V}$，\n∵$\\mathrm{R_{0}}$与$R_{L}$并联且灯正常发光，∴$U_{\\text{L额}}=U_{0}$′$=7\\,\\mathrm{V}$，\n由图象可知此时：$I_{\\text{L额}}=0.75\\,\\mathrm{A}$，\n故：$P_{\\text{L额}}=U_{\\text{L额}}I_{\\text{L额}}=7\\,\\mathrm{V}\\times 0.75\\,\\mathrm{A}=5.25\\,\\mathrm{W}$．\n答：灯L的额定电功率为$5.25\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100901363488951.png",
+      "local": "images/1e/1e358986680c4cee4d089dd452b934a0926a5468.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c7f3bfb52ac8f4b2eed1f287669a4da9",
+  "textHash": "f33ccc31c87d04e6253c",
+  "crawledAt": "2026-12-12T09:28:33.866Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "284da32f9bdbc40a4e20c569753a64f8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图16所示，$R1=400\\,\\mathrm{\\Omega }$，R3的变阻范围是0~$20\\,\\mathrm{\\Omega }$，电源电压U保持$12\\,\\mathrm{V}$不变。</p><p><img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/5/14965.png\" width=\"199\" height=\"112\"></p><p>（1）当K断开、滑片P滑到B点时,电路消耗的总功率是$1.2\\,\\mathrm{W}$，求R2的阻值；</p><p>（2）当K闭合、滑片P滑到A点时,求电路中每分钟消耗的电能。</p>",
+  "options": [],
+  "answer": "（1）当K断开、滑片P滑到B点时，R1被断路，R2与R3串联。……………(1分)",
+  "analysis": "<p>电路的总电流为：I=<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/6/14966.png\" width=\"16\" height=\"33\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/7/14967.png\" width=\"33\" height=\"33\" class=\"math-img\">$=0.1\\,\\mathrm{A}$……………………………………………………(1分)</p><p>R3两端的电压为：$U3=IR3=0.1\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }$＝$2\\,\\mathrm{V}$</p><p>R2两端的电压为：$U2=U-U3=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$…………………………………………(1分)</p><p>$R2=$<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/8/14968.png\" width=\"20\" height=\"33\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/9/14969.png\" width=\"31\" height=\"33\" class=\"math-img\">$=100\\,\\mathrm{\\Omega }$………………………………………………………………… (1分)</p><p>（2）当K闭合、滑片P滑到A点时，R1与R2并联………………………………(1分)</p><p>它们的总电阻为：</p><p>R=<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/10/14970.png\" width=\"41\" height=\"36\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/11/14971.png\" width=\"72\" height=\"33\" class=\"math-img\">$=80\\,\\mathrm{\\Omega }$…………………………(1分)</p><p>电路中每分钟消耗的电能为：</p><p>Q=<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/12/14972.png\" width=\"21\" height=\"37\" class=\"math-img\">t=<img src=\"https://thumb.zyjl.cn/pic1/imagenew/czwl/13/14973.png\" width=\"40\" height=\"35\" class=\"math-img\">$\\times 60S=108\\,\\mathrm{J}$………………………………(2分)</p><p>解析:略</p>",
+  "answerIsImage": false,
+  "stemText": "如图16所示，$R1=400\\,\\mathrm{\\Omega }$，R3的变阻范围是0~$20\\,\\mathrm{\\Omega }$，电源电压U保持$12\\,\\mathrm{V}$不变。\n[图]\n（1）当K断开、滑片P滑到B点时,电路消耗的总功率是$1.2\\,\\mathrm{W}$，求R2的阻值；\n（2）当K闭合、滑片P滑到A点时,求电路中每分钟消耗的电能。",
+  "answerText": "（1）当K断开、滑片P滑到B点时，R1被断路，R2与R3串联。……………(1分) 电路的总电流为：I=[图]$=$[图]$=0.1\\,\\mathrm{A}$……………………………………………………(1分)\nR3两端的电压为：$U3=IR3=0.1\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }$＝$2\\,\\mathrm{V}$\nR2两端的电压为：$U2=U-U3=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$…………………………………………(1分)\n$R2=$[图]$=$[图]$=100\\,\\mathrm{\\Omega }$………………………………………………………………… (1分)\n（2）当K闭合、滑片P滑到A点时，R1与R2并联………………………………(1分)\n它们的总电阻为：\nR=[图]$=$[图]$=80\\,\\mathrm{\\Omega }$…………………………(1分)\n电路中每分钟消耗的电能为：\nQ=[图]t=[图]$\\times 60S=108\\,\\mathrm{J}$………………………………(2分)\n解析:略",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/5/14965.png",
+      "local": "images/3d/3d4b0961fee392170ff61f48d65d3e5193b3a2d7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/6/14966.png",
+      "local": "images/af/af962663072069d76a3f0817ddca4c1993353fde.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/7/14967.png",
+      "local": "images/c1/c1186b6358f55e23044032dd141a1219109ef5fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/8/14968.png",
+      "local": "images/c5/c5ea5a8518c7e429efce54252eff53636d724c0f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/9/14969.png",
+      "local": "images/ab/ab5c6284d4cb343d7327ceffc0b0ee7733b9162a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/10/14970.png",
+      "local": "images/f3/f3dc7ea5ae1e7a49fed5cfb37f1ec1519ba68d99.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/11/14971.png",
+      "local": "images/08/083dd19778719691631b4b830e801d3c8c721c73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/12/14972.png",
+      "local": "images/78/7871708093f5907a7e4ae8e68cfa47d621757bab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/imagenew/czwl/13/14973.png",
+      "local": "images/aa/aa98d3d74d7f50c968a03833367ca61ab837c4a1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_284da32f9bdbc40a4e20c569753a64f8",
+  "textHash": "720c0b1cf7eaa6b8b9a6",
+  "crawledAt": "2026-12-12T09:25:40.702Z"
+}

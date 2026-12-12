@@ -1,0 +1,37 @@
+{
+  "id": "f869235ad7af71c219a97cbb6918b239",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年山东省莱芜市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "今年春季我市旱情严重，为了全力抗旱保苗，政府下拨专项资金打井蓄水．某物理兴趣小组对一水井进行了考察．小组的同学用细线拴住一体积为$2\\times 10^{-4}$ $m^{3}$的石块缓慢沉到水底，测出井中水的深度为$3\\,\\mathrm{m}$；并观察到安装在井中抽水机铭牌上的部分参数如下表：（其中流量$300\\,\\mathrm{m^{3}/h}$表示每小时正常抽水$300\\,\\mathrm{m^{3}}$）．求：（g取$10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>型号</td><td>8B12</td></tr><tr><td>流量</td><td>$300\\,\\mathrm{m^{3}/h}$</td></tr><tr><td>功率</td><td>$10\\,\\mathrm{kW}$</td></tr><tr><td>质量</td><td>$111\\,\\mathrm{kg}$</td></tr></tbody></table>（1）井底受到的水的压强是多大？<br>（2）石块浸没到井水中后受得的浮力是多大？<br>（3）若该抽水机连续正常工作$1\\,\\mathrm{h}$，把水抽高$8\\,\\mathrm{m}$，抽水机至少对水做了多少功？<br>（4）此时抽水机的效率是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道井中水深，利用液体压强公式求井底受到的水的压强；",
+  "analysis": "（2）知道石块的体积，即浸没水中排开水的体积，利用阿基米德原理求石块受到水的浮力；<br>（3）知道抽水机每小时正常抽水量，利用$W=Gh=mgh=\\rho _{\\text{水}}Vgh$求对水做的功；<br>（4）从铭牌知道抽水机的功率，可求抽水机抽水消耗的电能（总能量）；再利用效率公式求抽水机的效率．<br><em>解答：</em>解：（1）井底受到的水的压强：<br>$p=\\rho gh=1\\times 10^{3}$ $kg/m^{3}\\times 10$ $N/kg\\times 3\\,\\mathrm{m}=3\\times 10^{4}$ Pa；<br>（2）石块受到浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1\\times 10^{3}$ $kg/m^{3}\\times 10\\,\\mathrm{N/kg}\\times 2\\times 10^{-4}$ $m^{3}=2\\,\\mathrm{N}$；<br>（3）对水做的功<br>$W=Gh=mgh=\\rho _{\\text{水}}Vgh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 300\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 8\\,\\mathrm{m}=2.4\\times 10^{7}\\,\\mathrm{J}$；<br>（4）$W_{\\text{总}}=Pt=10000\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=3.6\\times 10^{7}\\,\\mathrm{J}$，<br>抽水机效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228032_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228032_DA/1.png\">$=66.7\\%$．<br>答：（1）井底受到的水的压强是$3\\times 10^{4}$ Pa；<br>（2）石块浸没到井水中后受得的浮力是$2\\,\\mathrm{N}$；<br>（3）若该抽水机连续正常工作$1\\,\\mathrm{h}$，把水抽高$8\\,\\mathrm{m}$，抽水机至少对水做了$2.4\\times 10^{7}\\,\\mathrm{J}$的功；<br>（4）此时抽水机的效率是66.7%．<br><em>点评：</em>本题考查了学生对密度公式、重力公式、液体压强公式、阿基米德原理、功的公式、电功率的公式、效率公式的掌握和运用，知识点多，要求灵活选用公式．",
+  "answerIsImage": false,
+  "stemText": "今年春季我市旱情严重，为了全力抗旱保苗，政府下拨专项资金打井蓄水．某物理兴趣小组对一水井进行了考察．小组的同学用细线拴住一体积为$2\\times 10^{-4}$ $m^{3}$的石块缓慢沉到水底，测出井中水的深度为$3\\,\\mathrm{m}$；并观察到安装在井中抽水机铭牌上的部分参数如下表：（其中流量$300\\,\\mathrm{m^{3}/h}$表示每小时正常抽水$300\\,\\mathrm{m^{3}}$）．求：（g取$10\\,\\mathrm{N/kg}$）\n型号 | 8B12 | \n流量 | $300\\,\\mathrm{m^{3}/h}$ | \n功率 | $10\\,\\mathrm{kW}$ | \n质量 | $111\\,\\mathrm{kg}$ | \n（1）井底受到的水的压强是多大？\n（2）石块浸没到井水中后受得的浮力是多大？\n（3）若该抽水机连续正常工作$1\\,\\mathrm{h}$，把水抽高$8\\,\\mathrm{m}$，抽水机至少对水做了多少功？\n（4）此时抽水机的效率是多少？",
+  "answerText": "分析：（1）知道井中水深，利用液体压强公式求井底受到的水的压强； （2）知道石块的体积，即浸没水中排开水的体积，利用阿基米德原理求石块受到水的浮力；\n（3）知道抽水机每小时正常抽水量，利用$W=Gh=mgh=\\rho _{\\text{水}}Vgh$求对水做的功；\n（4）从铭牌知道抽水机的功率，可求抽水机抽水消耗的电能（总能量）；再利用效率公式求抽水机的效率．\n解答：解：（1）井底受到的水的压强：\n$p=\\rho gh=1\\times 10^{3}$ $kg/m^{3}\\times 10$ $N/kg\\times 3\\,\\mathrm{m}=3\\times 10^{4}$ Pa；\n（2）石块受到浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1\\times 10^{3}$ $kg/m^{3}\\times 10\\,\\mathrm{N/kg}\\times 2\\times 10^{-4}$ $m^{3}=2\\,\\mathrm{N}$；\n（3）对水做的功\n$W=Gh=mgh=\\rho _{\\text{水}}Vgh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 300\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 8\\,\\mathrm{m}=2.4\\times 10^{7}\\,\\mathrm{J}$；\n（4）$W_{\\text{总}}=Pt=10000\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=3.6\\times 10^{7}\\,\\mathrm{J}$，\n抽水机效率：\n$\\eta =$[图]$=$[图]$=66.7\\%$．\n答：（1）井底受到的水的压强是$3\\times 10^{4}$ Pa；\n（2）石块浸没到井水中后受得的浮力是$2\\,\\mathrm{N}$；\n（3）若该抽水机连续正常工作$1\\,\\mathrm{h}$，把水抽高$8\\,\\mathrm{m}$，抽水机至少对水做了$2.4\\times 10^{7}\\,\\mathrm{J}$的功；\n（4）此时抽水机的效率是66.7%．\n点评：本题考查了学生对密度公式、重力公式、液体压强公式、阿基米德原理、功的公式、电功率的公式、效率公式的掌握和运用，知识点多，要求灵活选用公式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228032_DA/0.png",
+      "local": "images/4e/4e02ec39845acab8114dbbba57a7c4c7f0ef3316.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228032_DA/1.png",
+      "local": "images/40/4056ac651040cd1493eee020142d00544b3f927d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f869235ad7af71c219a97cbb6918b239",
+  "textHash": "c517ce92425344310e2f",
+  "crawledAt": "2026-12-12T09:33:43.675Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "375171253e97a7edfb08982025ca56d5",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>上海到南京的T722次特快列车运行时刻表如下：<br><table><tbody><tr><td></td><td>上海</td><td>苏州</td><td>常州</td><td>南京</td></tr><tr><td>到站时间</td><td></td><td>09：39</td><td>10：29</td><td>11：47</td></tr><tr><td>发车时间</td><td>09：00</td><td>09：43</td><td>10：33</td><td></td></tr><tr><td>里程/km</td><td>0</td><td>84</td><td>165</td><td>303</td></tr></tbody></table>根据表格该特快列车从苏州到南京需要________min，苏州到南京的平均速度为________$m/s$．</p>",
+  "options": [],
+  "answer": "124 29.4",
+  "analysis": "分析：（1）在表格上找到列车在苏州的发车时间和南京的到站时间，求出列车从苏州到南京的时间．<br>（2）在表格上找到苏州和南京的距离，利用速度公式求出平均速度．<br>解答：列车在苏州发车时间是09：43，到南京的时间是11：47，<br>所以列车从苏州到南京的时间：$t=11$：47-09：$43=2\\,\\mathrm{h}4\\,\\mathrm{min}=124\\,\\mathrm{min}=7440\\,\\mathrm{s}$．<br>列车从苏州到南京的距离：$s=303\\,\\mathrm{km}-84\\,\\mathrm{km}=219\\,\\mathrm{km}=219000\\,\\mathrm{m}$，<br>列车从苏州到南京的平均速度是：v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/578393.png\">$\\approx 29.4\\,\\mathrm{m/s}$．<br>故答案为：124；29.4．<br>点评：从列车时刻表上能找到两个车站之间的距离和列车运行的时间，根据速度公式求出平均速度，这是速度计算中常见的类型习题，并且和现实生活联系比较密切，体现了物理和生活的密切关系．",
+  "answerIsImage": false,
+  "stemText": "上海到南京的T722次特快列车运行时刻表如下：\n | 上海 | 苏州 | 常州 | 南京 | \n到站时间 | | 09：39 | 10：29 | 11：47 | \n发车时间 | 09：00 | 09：43 | 10：33 | | \n里程/km | 0 | 84 | 165 | 303 | \n根据表格该特快列车从苏州到南京需要________min，苏州到南京的平均速度为________$m/s$．",
+  "answerText": "124 29.4 分析：（1）在表格上找到列车在苏州的发车时间和南京的到站时间，求出列车从苏州到南京的时间．\n（2）在表格上找到苏州和南京的距离，利用速度公式求出平均速度．\n解答：列车在苏州发车时间是09：43，到南京的时间是11：47，\n所以列车从苏州到南京的时间：$t=11$：47-09：$43=2\\,\\mathrm{h}4\\,\\mathrm{min}=124\\,\\mathrm{min}=7440\\,\\mathrm{s}$．\n列车从苏州到南京的距离：$s=303\\,\\mathrm{km}-84\\,\\mathrm{km}=219\\,\\mathrm{km}=219000\\,\\mathrm{m}$，\n列车从苏州到南京的平均速度是：v=[图]$=$[图]$\\approx 29.4\\,\\mathrm{m/s}$．\n故答案为：124；29.4．\n点评：从列车时刻表上能找到两个车站之间的距离和列车运行的时间，根据速度公式求出平均速度，这是速度计算中常见的类型习题，并且和现实生活联系比较密切，体现了物理和生活的密切关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/578393.png",
+      "local": "images/35/35c515232b054442d7bd6a63ecd224d1a701fbac.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_375171253e97a7edfb08982025ca56d5",
+  "textHash": "0f58129773fb4c3bcc9a",
+  "crawledAt": "2026-12-12T09:14:43.306Z"
+}

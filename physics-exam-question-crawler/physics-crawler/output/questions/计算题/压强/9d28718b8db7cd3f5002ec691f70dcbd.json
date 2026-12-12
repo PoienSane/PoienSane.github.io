@@ -1,0 +1,45 @@
+{
+  "id": "9d28718b8db7cd3f5002ec691f70dcbd",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>水平地面上有一只铁皮平底小水桶，桶受到的重力为$10\\,\\mathrm{N}$，桶的底面积为$3\\,\\mathrm{dm^{2}}$，桶壁厚度不计．现在倒入$80\\,\\mathrm{N}$的水后，水的高度为$20\\,\\mathrm{cm}$．求；<br>（1）水对桶底的压力和压强各是多少？<br>（2）装水的桶对水平地面的压力和压强各是多少？</p>",
+  "options": [],
+  "answer": "解：（1）由题意知：$h=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$，$s=3\\,\\mathrm{dm^{2}}=3\\times 10^{-2}\\,\\mathrm{m^{2}}$，<br>$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times O.2\\,\\mathrm{m}=1.96\\times 10^{3}\\,\\mathrm{Pa}$，<br>∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">，<br>∴$F=Ps=1.96\\times 10^{3}\\,\\mathrm{Pa}\\times 3\\times 10^{-2}\\,\\mathrm{m^{2}}=58.8\\,\\mathrm{N}$． <br>（2）F′$=G_{\\text{水}}+G_{\\text{桶}}=80\\,\\mathrm{N}+10\\,\\mathrm{N}=90\\,\\mathrm{N}$，<br>p=<img src=\"https://thumb.zyjl.cn/pic5/latex/245346.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/404668.png\">$=3\\times 10^{3}\\,\\mathrm{Pa}$．<br>答：（1）水对桶底的压力为$58.8\\,\\mathrm{N}$，压强是$1.96\\times 10^{3}\\,\\mathrm{Pa}$．<br>（2）装水的桶对水平地面的压力为$90\\,\\mathrm{N}$．压强为$3\\times 10^{3}\\,\\mathrm{Pa}$．<br>分析：①知道桶内水深和水的密度，利用液体压强公式求水对桶底的压强；又知道桶的底面积，利用压强定义式水对桶底的压力；<br>②求出水和桶的总重，因在水平地面上，也就得出对地面的压力，又知道桶的底面积，利用压强定义式p=<img src=\"https://thumb.zyjl.cn/pic5/latex/58387.png\">求桶对地面的压强．<br>点评：本题考查了学生对压强定义式和液体压强公式的掌握和运用，对于不规则的容器，要先计算水对容器底的压强$p=\\rho gh$、再计算水对容器底的压力$F=ps$；容器对桌面，先计算容器对地面的压力$F=G$、再计算容器对地面的压强p=<img src=\"https://thumb.zyjl.cn/pic5/latex/58387.png\">．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "水平地面上有一只铁皮平底小水桶，桶受到的重力为$10\\,\\mathrm{N}$，桶的底面积为$3\\,\\mathrm{dm^{2}}$，桶壁厚度不计．现在倒入$80\\,\\mathrm{N}$的水后，水的高度为$20\\,\\mathrm{cm}$．求；\n（1）水对桶底的压力和压强各是多少？\n（2）装水的桶对水平地面的压力和压强各是多少？",
+  "answerText": "解：（1）由题意知：$h=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$，$s=3\\,\\mathrm{dm^{2}}=3\\times 10^{-2}\\,\\mathrm{m^{2}}$，\n$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times O.2\\,\\mathrm{m}=1.96\\times 10^{3}\\,\\mathrm{Pa}$，\n∵P=[图]，\n∴$F=Ps=1.96\\times 10^{3}\\,\\mathrm{Pa}\\times 3\\times 10^{-2}\\,\\mathrm{m^{2}}=58.8\\,\\mathrm{N}$． \n（2）F′$=G_{\\text{水}}+G_{\\text{桶}}=80\\,\\mathrm{N}+10\\,\\mathrm{N}=90\\,\\mathrm{N}$，\np=[图]$=$[图]$=3\\times 10^{3}\\,\\mathrm{Pa}$．\n答：（1）水对桶底的压力为$58.8\\,\\mathrm{N}$，压强是$1.96\\times 10^{3}\\,\\mathrm{Pa}$．\n（2）装水的桶对水平地面的压力为$90\\,\\mathrm{N}$．压强为$3\\times 10^{3}\\,\\mathrm{Pa}$．\n分析：①知道桶内水深和水的密度，利用液体压强公式求水对桶底的压强；又知道桶的底面积，利用压强定义式水对桶底的压力；\n②求出水和桶的总重，因在水平地面上，也就得出对地面的压力，又知道桶的底面积，利用压强定义式p=[图]求桶对地面的压强．\n点评：本题考查了学生对压强定义式和液体压强公式的掌握和运用，对于不规则的容器，要先计算水对容器底的压强$p=\\rho gh$、再计算水对容器底的压力$F=ps$；容器对桌面，先计算容器对地面的压力$F=G$、再计算容器对地面的压强p=[图]．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/245346.png",
+      "local": "images/b7/b79588b3daba0ddfaa623e4b2ef3bff45d403d3d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/404668.png",
+      "local": "images/20/208ad859a7d0f07fbe2451670498d26797399c5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58387.png",
+      "local": "images/7e/7eb352b4b63d8737b89660434484f1b8d73f2fa9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9d28718b8db7cd3f5002ec691f70dcbd",
+  "textHash": "eaac5615e09b75833cb4",
+  "crawledAt": "2026-12-11T14:03:05.617Z"
+}

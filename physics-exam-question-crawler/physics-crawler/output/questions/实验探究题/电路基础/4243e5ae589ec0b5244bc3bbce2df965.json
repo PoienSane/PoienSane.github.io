@@ -1,0 +1,33 @@
+{
+  "id": "4243e5ae589ec0b5244bc3bbce2df965",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>节能是这个时代的主旋律．小明要测量一盏节能灯的额定功率，小明利用如图1所示的照明电路，将标有“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯$\\mathrm{L_{1}}$和标有“$220\\,\\mathrm{V}$ $4\\,\\mathrm{W}$～$40\\,\\mathrm{W}$”的节能灯$\\mathrm{L_{2}}$正确接入电路中，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，两盏灯都正常发光，且在$2000\\,\\mathrm{s}$内，标有1800revs/kW?h电能表转了71转．<br>求：（1）节能灯的额定功率是多少？正常发光时的电阻是多少？<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，小明将如图2所示电路插入照明电路的插座内．超导限流器是一种短路故障电流限制装置，它的电阻R随电流I变化关系如图3所示，L为用电器．为使用电器L短路后电路仍能保持稳定状态，超导电阻R应满足什么条件？<br>（3）在R满足条件时，有人把超导限流器称为“不断电保险丝”，请你说明理由．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/97/aab6e6e2.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电能表求出白炽灯与节能灯所消耗的总电能W，由$W=Pt$求出白炽灯消耗的电能$\\mathrm{W_{1}}$，节能灯消耗的电能$W_{2}=W-W_{1}$，由P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>可求出节能灯的功率．根据R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>求出节能灯的电阻；<br>（2）由图丙知当电路电流小于$20\\,\\mathrm{A}$时，超导限流器的电阻为零，当电路电流大于$20\\,\\mathrm{A}$时，超导限流器电阻为一定值．用电器L短路，电路中只有超导限流器，为能保正电路稳定，电路中应仍有电流，由超导限流器的特性知，电路电流应大于等于$20\\,\\mathrm{A}$，由欧姆定律可求出超导限流器的阻值．<br>（3）因为当电路电流小于某一电流值时，限流器电阻为0，电路正常工作；当电路短路时，限流器电阻为一定值，电路中仍有电流，电路没有被切断．</p><p><em>解答：</em>解：（1）由题意知电能表在时间$t=2000\\,\\mathrm{s}$显示消耗的电能为：<table><tbody><tr><td>$1000\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}$</td></tr><tr><td>1800r</td></tr></tbody></table>$\\times 71$转$=1.42\\times 10^{5}\\,\\mathrm{J}$．<br>由$W=Pt$，求出白炽灯L1消耗的电能$W_{1}=P_{1}\\,\\mathrm{t}=60\\,\\mathrm{W}\\times 2000\\,\\mathrm{s}=1.2\\times 10^{5}\\,\\mathrm{J}$，<br>节能灯消耗的电能$W_{2}=W-W_{1}=142000\\,\\mathrm{J}-120000\\,\\mathrm{J}=2.2\\times 10^{4}\\,\\mathrm{J}$，<br>则节能灯的功率$P_{2}=$<table><tbody><tr><td>W2</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.2\\times 104\\,\\mathrm{J}$</td></tr><tr><td>$2000\\,\\mathrm{s}$</td></tr></tbody></table>$11\\,\\mathrm{W}$，<br>节能灯正常发光的电阻：R=<table><tbody><tr><td>U2</td></tr><tr><td>P2</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$11\\,\\mathrm{W}$</td></tr></tbody></table>$=4400\\,\\mathrm{\\Omega }$；<br>（2）用电器L短路时，超导限流器的电压$U=220\\,\\mathrm{V}$，要想保持电路稳定，由超导限流器的特性知，电路电流$I\\geq 20\\,\\mathrm{A}$，<br>由欧姆定律得：R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$220\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{A}$</td></tr></tbody></table>$=11\\,\\mathrm{\\Omega }$，因为$I\\geq 20\\,\\mathrm{A}$，所以$R\\leq 11\\,\\mathrm{\\Omega }$．<br>（3）因为当电路电流小于某一电流值时，限流器电阻为0，电路正常工作；当电路短路时，限流器电阻为一定值，电路中仍有电流，电路没有被切断．<br>答：（1）节能灯的额定功率是$11\\,\\mathrm{W}$，正常发光时的电阻是$4400\\,\\mathrm{\\Omega }$；<br>（2）超导电阻R应满足$R\\leq 11\\,\\mathrm{\\Omega }$．<br>（3）当电路电流小于某一电流值（$20\\,\\mathrm{A}$）时，限流器电阻为0，电路正常工作；当电路短路时，限流器电阻为一定值，电路电流减小，处于稳定状态，电路中仍有电流，电路没有被切断．</p><p><em>点评：</em>本题考查了新型材料：超导限流器，分析它为什么被称为“不断电保险丝”，难度较大，解答的关键是充分理解丙图所给信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "节能是这个时代的主旋律．小明要测量一盏节能灯的额定功率，小明利用如图1所示的照明电路，将标有“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯$\\mathrm{L_{1}}$和标有“$220\\,\\mathrm{V}$ $4\\,\\mathrm{W}$～$40\\,\\mathrm{W}$”的节能灯$\\mathrm{L_{2}}$正确接入电路中，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，两盏灯都正常发光，且在$2000\\,\\mathrm{s}$内，标有1800revs/kW?h电能表转了71转．\n求：（1）节能灯的额定功率是多少？正常发光时的电阻是多少？\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，小明将如图2所示电路插入照明电路的插座内．超导限流器是一种短路故障电流限制装置，它的电阻R随电流I变化关系如图3所示，L为用电器．为使用电器L短路后电路仍能保持稳定状态，超导电阻R应满足什么条件？\n（3）在R满足条件时，有人把超导限流器称为“不断电保险丝”，请你说明理由．\n[图]",
+  "answerText": "分析：（1）由电能表求出白炽灯与节能灯所消耗的总电能W，由$W=Pt$求出白炽灯消耗的电能$\\mathrm{W_{1}}$，节能灯消耗的电能$W_{2}=W-W_{1}$，由P=W | \nt | \n可求出节能灯的功率．根据R=U2 | \nP | \n求出节能灯的电阻；\n（2）由图丙知当电路电流小于$20\\,\\mathrm{A}$时，超导限流器的电阻为零，当电路电流大于$20\\,\\mathrm{A}$时，超导限流器电阻为一定值．用电器L短路，电路中只有超导限流器，为能保正电路稳定，电路中应仍有电流，由超导限流器的特性知，电路电流应大于等于$20\\,\\mathrm{A}$，由欧姆定律可求出超导限流器的阻值．\n（3）因为当电路电流小于某一电流值时，限流器电阻为0，电路正常工作；当电路短路时，限流器电阻为一定值，电路中仍有电流，电路没有被切断．\n解答：解：（1）由题意知电能表在时间$t=2000\\,\\mathrm{s}$显示消耗的电能为：$1000\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}$ | \n1800r | \n$\\times 71$转$=1.42\\times 10^{5}\\,\\mathrm{J}$．\n由$W=Pt$，求出白炽灯L1消耗的电能$W_{1}=P_{1}\\,\\mathrm{t}=60\\,\\mathrm{W}\\times 2000\\,\\mathrm{s}=1.2\\times 10^{5}\\,\\mathrm{J}$，\n节能灯消耗的电能$W_{2}=W-W_{1}=142000\\,\\mathrm{J}-120000\\,\\mathrm{J}=2.2\\times 10^{4}\\,\\mathrm{J}$，\n则节能灯的功率$P_{2}=$W2 | \nt | \n$=$$2.2\\times 104\\,\\mathrm{J}$ | \n$2000\\,\\mathrm{s}$ | \n$11\\,\\mathrm{W}$，\n节能灯正常发光的电阻：R=U2 | \nP2 | \n$=$($220\\,\\mathrm{V})2$ | \n$11\\,\\mathrm{W}$ | \n$=4400\\,\\mathrm{\\Omega }$；\n（2）用电器L短路时，超导限流器的电压$U=220\\,\\mathrm{V}$，要想保持电路稳定，由超导限流器的特性知，电路电流$I\\geq 20\\,\\mathrm{A}$，\n由欧姆定律得：R=U | \nI | \n$=$$220\\,\\mathrm{V}$ | \n$20\\,\\mathrm{A}$ | \n$=11\\,\\mathrm{\\Omega }$，因为$I\\geq 20\\,\\mathrm{A}$，所以$R\\leq 11\\,\\mathrm{\\Omega }$．\n（3）因为当电路电流小于某一电流值时，限流器电阻为0，电路正常工作；当电路短路时，限流器电阻为一定值，电路中仍有电流，电路没有被切断．\n答：（1）节能灯的额定功率是$11\\,\\mathrm{W}$，正常发光时的电阻是$4400\\,\\mathrm{\\Omega }$；\n（2）超导电阻R应满足$R\\leq 11\\,\\mathrm{\\Omega }$．\n（3）当电路电流小于某一电流值（$20\\,\\mathrm{A}$）时，限流器电阻为0，电路正常工作；当电路短路时，限流器电阻为一定值，电路电流减小，处于稳定状态，电路中仍有电流，电路没有被切断．\n点评：本题考查了新型材料：超导限流器，分析它为什么被称为“不断电保险丝”，难度较大，解答的关键是充分理解丙图所给信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/97/aab6e6e2.png",
+      "local": "images/9c/9c352defc1fe6b0b35dcc381d0d7b83eacd49323.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4243e5ae589ec0b5244bc3bbce2df965",
+  "textHash": "814af5df0132298289c2",
+  "crawledAt": "2026-12-12T09:26:41.617Z"
+}

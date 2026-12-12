@@ -1,0 +1,57 @@
+{
+  "id": "1c448ccd23af71482eb5c838a38d793f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图，质量为$4\\,\\mathrm{kg}$的小车静止在光滑水平面上。小车AB段是半径为$0.45\\,\\mathrm{m}$的四分之一光滑圆弧轨道，BC段是长为$2.0\\,\\mathrm{m}$的水平粗糙轨道，两段轨道相切于B点。一质量为$0.95\\,\\mathrm{kg}$的小物块(可视为质点)静止在小车右端。质量为$0.05\\,\\mathrm{kg}$的子弹、以$100\\,\\mathrm{m/s}$的水平速度从小物块右端射入并留在物块中，已知子弹与小物块的作用时间极短。当小车固定时，小物块恰好运动到A点。不计空气阻力，重力加速度为$10\\,\\mathrm{m/s}2$。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_ST/SYS201903051001316830964749_ST.001.png\" width=\"291\" height=\"159\"></p><p>(1)求BC段的动摩擦因数和小物块刚刚通过B点时对小车的压力；</p><p>(2)若子弹射入前小车不固定，求小物块在AB段上升的最大高度。</p>",
+  "options": [],
+  "answer": "（1）$30\\,\\mathrm{N}$，方向竖直向下($2)0.2\\,\\mathrm{m}$",
+  "analysis": "【解析】(1)已知小车质量$M=4\\,\\mathrm{kg}$,小物块质量$m=0.95\\,\\mathrm{kg}$,子弹质量$m0=0.05\\,\\mathrm{kg}$,子弹初速度$v0=100\\,\\mathrm{m/s}$。</p><p>子弹从小物块右端射入物块的过程动量守恒，设子弹与木块达到共同速度vC,</p><p>据动量守恒定律得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.001.png\" width=\"149\" height=\"22\" class=\"math-img\"> </p><p>代入数据，解得$v=5\\,\\mathrm{m/s}$</p><p>己知图弧光滑轨道半径$R=0.45\\,\\mathrm{m}$,小车固定时，小物块恰好运动到A点，设物块和子弹到达B点时的速度大小vB，由机械能守恒，可得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.002.png\" width=\"211\" height=\"33\"> </p><p>代入数据，解得$vB=3\\,\\mathrm{m/s}$</p><p>已知BC段是长$L=2.0\\,\\mathrm{m}$,若BC段的动摩擦因数为$\\mu$,</p><p>由动能定理<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.003.png\" width=\"341\" height=\"33\"> </p><p>代入数据，解得$\\mu =0.4$ </p><p>设小物块刚通过B点时，受的支持力为FN。由牛顿第二定律<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.004.png\" width=\"204\" height=\"38\"> </p><p>代入数据，解得$FN=30\\,\\mathrm{N}$ </p><p>由牛顿第三定律可得，小物块对小车的压力大小为$30\\,\\mathrm{N}$，方向竖直向下</p><p>(2)若子弹射入前小车不固定，小物块在AB段上升到最大高度时，小物块和小车达到共同速度，设最终的共速度为v,根据动量守恒定律得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.005.png\" width=\"227\" height=\"22\"></p><p>代入数据，解得$v=lm/s$</p><p>从子弹与小物块达到共同速度，到三种达到共同速度的过程中，系统损失的动能，一部分转化为热能，一部分化为小物块的重力势能，设子弹与小物块上升的最大高度为h，</p><p>由能量守恒定律得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.006.png\" width=\"474\" height=\"33\"> </p><p>代入数据，解得$h=0.2\\,\\mathrm{m}$ </p>",
+  "answerIsImage": false,
+  "stemText": "如图，质量为$4\\,\\mathrm{kg}$的小车静止在光滑水平面上。小车AB段是半径为$0.45\\,\\mathrm{m}$的四分之一光滑圆弧轨道，BC段是长为$2.0\\,\\mathrm{m}$的水平粗糙轨道，两段轨道相切于B点。一质量为$0.95\\,\\mathrm{kg}$的小物块(可视为质点)静止在小车右端。质量为$0.05\\,\\mathrm{kg}$的子弹、以$100\\,\\mathrm{m/s}$的水平速度从小物块右端射入并留在物块中，已知子弹与小物块的作用时间极短。当小车固定时，小物块恰好运动到A点。不计空气阻力，重力加速度为$10\\,\\mathrm{m/s}2$。\n[图]\n(1)求BC段的动摩擦因数和小物块刚刚通过B点时对小车的压力；\n(2)若子弹射入前小车不固定，求小物块在AB段上升的最大高度。",
+  "answerText": "（1）$30\\,\\mathrm{N}$，方向竖直向下($2)0.2\\,\\mathrm{m}$ 【解析】(1)已知小车质量$M=4\\,\\mathrm{kg}$,小物块质量$m=0.95\\,\\mathrm{kg}$,子弹质量$m0=0.05\\,\\mathrm{kg}$,子弹初速度$v0=100\\,\\mathrm{m/s}$。\n子弹从小物块右端射入物块的过程动量守恒，设子弹与木块达到共同速度vC,\n据动量守恒定律得：[图] \n代入数据，解得$v=5\\,\\mathrm{m/s}$\n己知图弧光滑轨道半径$R=0.45\\,\\mathrm{m}$,小车固定时，小物块恰好运动到A点，设物块和子弹到达B点时的速度大小vB，由机械能守恒，可得：[图] \n代入数据，解得$vB=3\\,\\mathrm{m/s}$\n已知BC段是长$L=2.0\\,\\mathrm{m}$,若BC段的动摩擦因数为$\\mu$,\n由动能定理[图] \n代入数据，解得$\\mu =0.4$ \n设小物块刚通过B点时，受的支持力为FN。由牛顿第二定律[图] \n代入数据，解得$FN=30\\,\\mathrm{N}$ \n由牛顿第三定律可得，小物块对小车的压力大小为$30\\,\\mathrm{N}$，方向竖直向下\n(2)若子弹射入前小车不固定，小物块在AB段上升到最大高度时，小物块和小车达到共同速度，设最终的共速度为v,根据动量守恒定律得：[图]\n代入数据，解得$v=lm/s$\n从子弹与小物块达到共同速度，到三种达到共同速度的过程中，系统损失的动能，一部分转化为热能，一部分化为小物块的重力势能，设子弹与小物块上升的最大高度为h，\n由能量守恒定律得：[图] \n代入数据，解得$h=0.2\\,\\mathrm{m}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_ST/SYS201903051001316830964749_ST.001.png",
+      "local": "images/8e/8e3c2502da092b17b4aea9ca23744287855fd41a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.001.png",
+      "local": "images/a5/a58587bf964149ef3eef83c22b5f8fb5e93e7b16.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.002.png",
+      "local": "images/b2/b253fc59a7f84fe1cad2254592b674efbc03d400.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.003.png",
+      "local": "images/6c/6c4d02c6ca733fe0d93a42cefaad9f75951ce379.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.004.png",
+      "local": "images/3e/3e0da6c1a4e1674424a45f98b27e48871f87213c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.005.png",
+      "local": "images/98/98f3381700f3957d880918c01e59e5704d65579a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/05/10/fffd57c6/SYS201903051001316830964749_DA/SYS201903051001316830964749_DA.006.png",
+      "local": "images/af/afbfeaa55f219bc8fbc6931c961b3f3786e032c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1c448ccd23af71482eb5c838a38d793f",
+  "textHash": "a070b5add0142964f7bc",
+  "crawledAt": "2026-12-12T08:41:25.098Z"
+}

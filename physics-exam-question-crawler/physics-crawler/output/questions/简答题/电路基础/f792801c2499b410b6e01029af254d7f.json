@@ -1,0 +1,33 @@
+{
+  "id": "f792801c2499b410b6e01029af254d7f",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第5章 电流和电路》2011年单元测试卷（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272205324889474974/SYS201310272205324889474007_ST/images0.png\">如图所示电路中，当<u> </u>闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$并联；当<u> </u>闭合时，电路会发生短路，损坏电源．",
+  "options": [],
+  "answer": "<em>分析：</em>所谓并联，就是各用电器两端分别连在一起，每条支路上都只有一个用电器；<br>所谓电源短路，就是电流不经过用电器，电源两极直接相连．<br><em>解答：</em>解：要让两灯并联，就必须让两灯的两端并列连接在一起，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别在两条支路上．由图可知，当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$都闭合时，电流从正极出发分成了两条路，一条经过$\\mathrm{L_{1}}$和$\\mathrm{S_{1}}$回到负极，一条经过$\\mathrm{S_{3}}$、$\\mathrm{L_{2}}$和$\\mathrm{S_{1}}$回到负极，所以$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别在两条支路上，两灯为并联；<br> 要让电源短路，就必须让电流不经过用电器．由图可知，当开关$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$都闭合时，电流不经过用电器，导线直接把电源两极连在一起，电路发生了短路．<br>故答案为 $\\mathrm{S_{1}S_{3}}$；$\\mathrm{S_{2}S_{3}}$．<br><em>点评：</em>解答此类题时，要根据串联、并联和短路的定义或特征并结合电流法去分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，当 闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$并联；当 闭合时，电路会发生短路，损坏电源．",
+  "answerText": "分析：所谓并联，就是各用电器两端分别连在一起，每条支路上都只有一个用电器；\n所谓电源短路，就是电流不经过用电器，电源两极直接相连．\n解答：解：要让两灯并联，就必须让两灯的两端并列连接在一起，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别在两条支路上．由图可知，当开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$都闭合时，电流从正极出发分成了两条路，一条经过$\\mathrm{L_{1}}$和$\\mathrm{S_{1}}$回到负极，一条经过$\\mathrm{S_{3}}$、$\\mathrm{L_{2}}$和$\\mathrm{S_{1}}$回到负极，所以$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别在两条支路上，两灯为并联；\n 要让电源短路，就必须让电流不经过用电器．由图可知，当开关$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$都闭合时，电流不经过用电器，导线直接把电源两极连在一起，电路发生了短路．\n故答案为 $\\mathrm{S_{1}S_{3}}$；$\\mathrm{S_{2}S_{3}}$．\n点评：解答此类题时，要根据串联、并联和短路的定义或特征并结合电流法去分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272205324889474974/SYS201310272205324889474007_ST/images0.png",
+      "local": "images/82/824bf12356b228acc5babf5f0526942a37ff5518.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f792801c2499b410b6e01029af254d7f",
+  "textHash": "dc4980d61c0f3e64c6aa",
+  "crawledAt": "2026-12-12T09:07:10.974Z"
+}

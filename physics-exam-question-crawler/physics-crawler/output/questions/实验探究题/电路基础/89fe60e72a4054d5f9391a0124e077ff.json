@@ -1,0 +1,69 @@
+{
+  "id": "89fe60e72a4054d5f9391a0124e077ff",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>为了参加全国青少年创新大赛，小强运用所学电学知识，设计了一个电子身高测量仪，如图所示，其中定值电阻$R1=5\\,\\mathrm{\\Omega }$，电源电压恒为$4.5\\,\\mathrm{V}$，R2的规格为“$15\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”，电压表量程为0～$3\\,\\mathrm{V}$，电流表量程为0～$0.6\\,\\mathrm{A}$． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_ST/SYS201708151204248863242411_ST.001.png\" width=\"95\" height=\"101\"><br>（1）R1在电路中的作用是 ．<br>（2）当被测身高增加时，电压表的示数（选填“变大”、“变小”或“不变”）．<br>（3）若变阻器R2接入电路的阻值是$6.25\\,\\mathrm{\\Omega }$时，电压表的示数为多大？<br>（4）为了保证电路中各元件安全工作，变阻器接入电路的阻值范围是多少？</p>",
+  "options": [],
+  "answer": "<br>（1）保护电路，避免R2阻值为零时发生短路<br>（2）变大<br>（3）解：变阻器R2接入电路的阻值是$6.25\\,\\mathrm{\\Omega }$时， </p><p>因串联电路中总电阻等于各分电阻之和，</p><p>所以，此时电路中的电流：I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.001.png\" width=\"44\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.002.png\" width=\"66\" height=\"32\" class=\"math-img\"> $=0.4\\,\\mathrm{A}$，</p><p>电压表的示数：$U2=IR2=0.4\\,\\mathrm{A}\\times 6.25\\,\\mathrm{\\Omega }=2.5\\,\\mathrm{V}$</p><p><br>（4）解：由题意知，电流表量程为0～$0.6\\,\\mathrm{A}$，而R2允许通过的最大电流为$0.5\\,\\mathrm{A}$， </p><p>故电路中电流不得超过$I1=0.5\\,\\mathrm{A}$，则电路的总电阻：</p><p>$R_{\\text{总}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.003.png\" width=\"12\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.004.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=9\\,\\mathrm{\\Omega }$，</p><p>则此时滑动变阻器接入电阻为$R2\\,\\mathrm{min}=R$总﹣$R1=9\\,\\mathrm{\\Omega }$﹣$5\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；</p><p>电压表量程为0～$3\\,\\mathrm{V}$，故滑动变阻器两端的电压不得超过U2′$=3\\,\\mathrm{V}$，</p><p>因串联电路中总电压等于各分电压之和，</p><p>所以，当滑动变阻器两端的电压为$3\\,\\mathrm{V}$时，R1两端的电压为：</p><p>$U1=U$﹣U2′$=4.5\\,\\mathrm{V}$﹣$3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$；</p><p>此时电路中电流为：</p><p>$I2=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.005.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.006.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=0.3\\,\\mathrm{A}$，</p><p>则滑动变阻器的阻值：</p><p>$R2max=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.007.png\" width=\"19\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.008.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=10\\,\\mathrm{\\Omega }$；</p><p>故滑动变阻器的阻值范围为$4\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】解：（1）当滑动变阻器滑片滑到最底端时，滑动变阻器会短路，故R1可以防止整个电路发生短路而烧坏电流表，故R1的作用为保护电路；（2）当被测身高增加时，滑动变阻器接入电阻增大，电路中的总电阻变大， 由I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.009.png\" width=\"10\" height=\"32\" class=\"math-img\"> 可知，电路中电流减小，R1两端的电压减小，由串联电路中总电压等于各分电压之和可知，滑动变阻器两端的电压增大，即电压表的示数变大； <br>【考点精析】本题主要考查了欧姆定律及其应用的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能正确解答此题．</p>",
+  "answerIsImage": false,
+  "stemText": "为了参加全国青少年创新大赛，小强运用所学电学知识，设计了一个电子身高测量仪，如图所示，其中定值电阻$R1=5\\,\\mathrm{\\Omega }$，电源电压恒为$4.5\\,\\mathrm{V}$，R2的规格为“$15\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”，电压表量程为0～$3\\,\\mathrm{V}$，电流表量程为0～$0.6\\,\\mathrm{A}$． [图]\n（1）R1在电路中的作用是 ．\n（2）当被测身高增加时，电压表的示数（选填“变大”、“变小”或“不变”）．\n（3）若变阻器R2接入电路的阻值是$6.25\\,\\mathrm{\\Omega }$时，电压表的示数为多大？\n（4）为了保证电路中各元件安全工作，变阻器接入电路的阻值范围是多少？",
+  "answerText": "（1）保护电路，避免R2阻值为零时发生短路\n（2）变大\n（3）解：变阻器R2接入电路的阻值是$6.25\\,\\mathrm{\\Omega }$时， \n因串联电路中总电阻等于各分电阻之和，\n所以，此时电路中的电流：I= [图] $=$ [图] $=0.4\\,\\mathrm{A}$，\n电压表的示数：$U2=IR2=0.4\\,\\mathrm{A}\\times 6.25\\,\\mathrm{\\Omega }=2.5\\,\\mathrm{V}$\n（4）解：由题意知，电流表量程为0～$0.6\\,\\mathrm{A}$，而R2允许通过的最大电流为$0.5\\,\\mathrm{A}$， \n故电路中电流不得超过$I1=0.5\\,\\mathrm{A}$，则电路的总电阻：\n$R_{\\text{总}}=$ [图] $=$ [图] $=9\\,\\mathrm{\\Omega }$，\n则此时滑动变阻器接入电阻为$R2\\,\\mathrm{min}=R$总﹣$R1=9\\,\\mathrm{\\Omega }$﹣$5\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；\n电压表量程为0～$3\\,\\mathrm{V}$，故滑动变阻器两端的电压不得超过U2′$=3\\,\\mathrm{V}$，\n因串联电路中总电压等于各分电压之和，\n所以，当滑动变阻器两端的电压为$3\\,\\mathrm{V}$时，R1两端的电压为：\n$U1=U$﹣U2′$=4.5\\,\\mathrm{V}$﹣$3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$；\n此时电路中电流为：\n$I2=$ [图] $=$ [图] $=0.3\\,\\mathrm{A}$，\n则滑动变阻器的阻值：\n$R2max=$ [图] $=$ [图] $=10\\,\\mathrm{\\Omega }$；\n故滑动变阻器的阻值范围为$4\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$ 【解析】解：（1）当滑动变阻器滑片滑到最底端时，滑动变阻器会短路，故R1可以防止整个电路发生短路而烧坏电流表，故R1的作用为保护电路；（2）当被测身高增加时，滑动变阻器接入电阻增大，电路中的总电阻变大， 由I= [图] 可知，电路中电流减小，R1两端的电压减小，由串联电路中总电压等于各分电压之和可知，滑动变阻器两端的电压增大，即电压表的示数变大； \n【考点精析】本题主要考查了欧姆定律及其应用的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能正确解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_ST/SYS201708151204248863242411_ST.001.png",
+      "local": "images/9c/9ce41ccca2c0e60b748967d072aa4d4f29f81314.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.001.png",
+      "local": "images/9a/9a42744fc75b45d0e14dcd412fa9bb0d8d569e04.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.002.png",
+      "local": "images/ce/ce37fd3e4ff3d88df594f623a2897337497febab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.003.png",
+      "local": "images/7e/7e060663be806b9ec0ee74e32fd8803c582d53d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.004.png",
+      "local": "images/0d/0dc069f932d8013c72a95b2fd1487a7473a97eb5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.005.png",
+      "local": "images/92/92c6450aca58488859ff15bbb34fa835d92fd056.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.006.png",
+      "local": "images/b4/b4d5ec5af8dda8cdcabda80ec13e95a7c9be4753.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.007.png",
+      "local": "images/2a/2ae13c45be2ee73e86150def8078eb91500e89db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.008.png",
+      "local": "images/6e/6e096186165929b9df86acc2fc9ab5bf65e7b82c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/76f45aee/SYS201708151204248863242411_DA/SYS201708151204248863242411_DA.009.png",
+      "local": "images/76/76cc85a9d7aaa4d3226c7bc305d842c2cde9b6d7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89fe60e72a4054d5f9391a0124e077ff",
+  "textHash": "88d9ddabfe3abc855aea",
+  "crawledAt": "2026-12-12T09:21:11.577Z"
+}

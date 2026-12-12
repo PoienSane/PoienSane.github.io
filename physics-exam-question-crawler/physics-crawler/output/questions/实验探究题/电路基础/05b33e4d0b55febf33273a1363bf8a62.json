@@ -1,0 +1,81 @@
+{
+  "id": "05b33e4d0b55febf33273a1363bf8a62",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>随着人们生活水平的不断提高，各种小汽车已经走进我们的家庭.小汽车的一些设计和使用过程中的许多现象都与物理知识有关，请解答下面的问题.</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_ST/SYS201808071005537790507509_ST.001.png\" width=\"312\" height=\"191\"></p><p>(1)汽车发动机工作时，缸体的温度很高，为确保发动机正常工作，汽车发动机常用水作为冷却剂，若汽车的水箱中装有10 kg水，当水温升高$50^\\circ\\mathrm{C}$时吸收的热量是多少?[$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/(kg\\cdot ^\\circ\\mathrm{C})$]</p><p>(2)图甲为某小汽车测定油箱内油量的电路原理图.其中Rx为压力传感器，它的电阻值随压力变化的关系如图乙所示;表A为油量表，它实质是一只电流表，油箱内油量的变化通过电流表示数的变化显示出来;R0是阻值为$5\\,\\mathrm{\\Omega }$的定值电阻;电源电压恒为15 V;油箱位于压力传感器Rx上，空油箱重50 N.若电流表的量程为0-0. 6 A，该油箱加满油时，指针恰好指示最大刻度，求:</p><p>①此时，R0两端的电压是多少?Rx的阻值是多少?</p><p>②油箱最多能储油多少升?($g=10$ $N/kg$, $\\rho$汽油 $=0.7\\times 103$ $kg/m3$ )</p>",
+  "options": [],
+  "answer": "(1) $2.1\\times 106\\,\\mathrm{J}$ (2)①$3\\,\\mathrm{V}$ $20\\,\\mathrm{\\Omega }$②50 L",
+  "analysis": "【解析】解：</p><p>（1）水吸收的热量：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.001.png\" width=\"480\" height=\"26\"></p><p>（2）①如图甲，R0和Rx串联，油量表实质是一只电流表（量程为0～$0.6\\,\\mathrm{A}$），R0是阻值为$5\\,\\mathrm{\\Omega }$的定值电阻，</p><p>该油箱加满油时，指针恰好指示最大刻度$0.6\\,\\mathrm{A}$；</p><p>所以，此时R0两端的电压：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.002.png\" width=\"202\" height=\"22\">．</p><p>电源电压是$15\\,\\mathrm{V}$，R0两端电压是$3\\,\\mathrm{V}$，所以Rx两端的电压：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.003.png\" width=\"227\" height=\"22\">，</p><p>此时Rx的电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.004.png\" width=\"151\" height=\"35\" class=\"math-img\">．</p><p>②由图象可知，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.005.png\" width=\"71\" height=\"22\" class=\"math-img\">时，压力传感器受到的压力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.006.png\" width=\"73\" height=\"19\" class=\"math-img\">．</p><p>因为压力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.007.png\" width=\"101\" height=\"22\" class=\"math-img\">，</p><p>所以，油箱加满油时，油的重力：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.008.png\" width=\"262\" height=\"22\">．</p><p>根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.009.png\" width=\"58\" height=\"19\" class=\"math-img\">可得，油箱内油的质量：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.010.png\" width=\"188\" height=\"35\">．</p><p>根据密度公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.011.png\" width=\"43\" height=\"33\" class=\"math-img\">可知，油箱内最多储存油的体积：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.012.png\" width=\"327\" height=\"38\"></p><p>答：（1）当水温升高$50^\\circ\\mathrm{C}$时吸收的热量是$2.1\\times 106\\,\\mathrm{J}$；</p><p>（2）①此时，R0两端的电压是$3\\,\\mathrm{V}$，Rx的阻值是$20\\,\\mathrm{\\Omega }$；</p><p>②油箱最多能储油50升．</p>",
+  "answerIsImage": false,
+  "stemText": "随着人们生活水平的不断提高，各种小汽车已经走进我们的家庭.小汽车的一些设计和使用过程中的许多现象都与物理知识有关，请解答下面的问题.\n[图]\n(1)汽车发动机工作时，缸体的温度很高，为确保发动机正常工作，汽车发动机常用水作为冷却剂，若汽车的水箱中装有10 kg水，当水温升高$50^\\circ\\mathrm{C}$时吸收的热量是多少?[$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/(kg\\cdot ^\\circ\\mathrm{C})$]\n(2)图甲为某小汽车测定油箱内油量的电路原理图.其中Rx为压力传感器，它的电阻值随压力变化的关系如图乙所示;表A为油量表，它实质是一只电流表，油箱内油量的变化通过电流表示数的变化显示出来;R0是阻值为$5\\,\\mathrm{\\Omega }$的定值电阻;电源电压恒为15 V;油箱位于压力传感器Rx上，空油箱重50 N.若电流表的量程为0-0. 6 A，该油箱加满油时，指针恰好指示最大刻度，求:\n①此时，R0两端的电压是多少?Rx的阻值是多少?\n②油箱最多能储油多少升?($g=10$ $N/kg$, $\\rho$汽油 $=0.7\\times 103$ $kg/m3$ )",
+  "answerText": "(1) $2.1\\times 106\\,\\mathrm{J}$ (2)①$3\\,\\mathrm{V}$ $20\\,\\mathrm{\\Omega }$②50 L 【解析】解：\n（1）水吸收的热量：\n[图]\n（2）①如图甲，R0和Rx串联，油量表实质是一只电流表（量程为0～$0.6\\,\\mathrm{A}$），R0是阻值为$5\\,\\mathrm{\\Omega }$的定值电阻，\n该油箱加满油时，指针恰好指示最大刻度$0.6\\,\\mathrm{A}$；\n所以，此时R0两端的电压：[图]．\n电源电压是$15\\,\\mathrm{V}$，R0两端电压是$3\\,\\mathrm{V}$，所以Rx两端的电压：[图]，\n此时Rx的电阻：[图]．\n②由图象可知，[图]时，压力传感器受到的压力[图]．\n因为压力[图]，\n所以，油箱加满油时，油的重力：[图]．\n根据[图]可得，油箱内油的质量：[图]．\n根据密度公式[图]可知，油箱内最多储存油的体积：\n[图]\n答：（1）当水温升高$50^\\circ\\mathrm{C}$时吸收的热量是$2.1\\times 106\\,\\mathrm{J}$；\n（2）①此时，R0两端的电压是$3\\,\\mathrm{V}$，Rx的阻值是$20\\,\\mathrm{\\Omega }$；\n②油箱最多能储油50升．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_ST/SYS201808071005537790507509_ST.001.png",
+      "local": "images/34/34da94702c07f6c8c632c47dd59fc0596db9610c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.001.png",
+      "local": "images/f7/f70a9a1d2259d1385d3c08a5ef5a2f6a48095249.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.002.png",
+      "local": "images/60/60a1c1232ab13c76257bfd71915b2484139db898.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.003.png",
+      "local": "images/46/462cc563bc5c732fef3f16fd50c46e3003a0f0a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.004.png",
+      "local": "images/b4/b4536feab1c39bccf9a7c7532c1cb026b3f60ff8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.005.png",
+      "local": "images/a8/a8a626b5f99d777f7844ca2e8279fd0622c38144.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.006.png",
+      "local": "images/56/56ebb65f4c1a3a1db54e7465ce8066885640d28f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.007.png",
+      "local": "images/f0/f06ae4563d5717d6b2042d24cac367cd488a5b0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.008.png",
+      "local": "images/ba/ba2aa94f374d5202a10024ddd41c2d3fe6a7a176.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.009.png",
+      "local": "images/46/46ac74f4b228cef5eac00bcc1c329c35da8487d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.010.png",
+      "local": "images/b2/b220d9ba73ebfa7fc1f1487f3661815a25e6c2f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.011.png",
+      "local": "images/7b/7bc80139d72e33a6edf58e9b547c050086776536.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/08/07/10/ed09b9ff/SYS201808071005537790507509_DA/SYS201808071005537790507509_DA.012.png",
+      "local": "images/37/3730bdeb73d94c79f19403bb722273c858ebc7a2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_05b33e4d0b55febf33273a1363bf8a62",
+  "textHash": "cbcfd51656fc92ec1c48",
+  "crawledAt": "2026-12-12T08:53:56.182Z"
+}

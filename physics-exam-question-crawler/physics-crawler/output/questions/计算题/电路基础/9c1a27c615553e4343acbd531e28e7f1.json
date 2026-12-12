@@ -1,0 +1,33 @@
+{
+  "id": "9c1a27c615553e4343acbd531e28e7f1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/80/25dac50e.png\">如图，电源电压为$6\\,\\mathrm{V}$保持不变．$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$．闭合开关S后通过$\\mathrm{R_{2}}$的电流为$0.2\\,\\mathrm{A}$，求：<br>（1）$\\mathrm{R_{2}}$的阻值是多少？<br>（2）电流表的示数为多少？",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，两电阻并联，电流表测干路电流．<br>（1）根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{2}}$的阻值；<br>（2）根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流，利用并联电路的电流特点求出电流表的示数．</p><p><b>解答</b> 解：由电路图可知，两电阻并联，电流表测干路电流．<br>（1）因并联电路中各支路两端的电压相等，<br>所以，由I=$\\frac{U}{R}$可得，$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$；<br>（2）通过$\\mathrm{R_{1}}$的电流：<br>$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{10Ω}=0.6\\,\\mathrm{A}$，<br>因并联电路中干路电流等于各支路电流之和，<br>所以，电流表的示数：<br>$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.8\\,\\mathrm{A}$．<br>答：（1）$\\mathrm{R_{2}}$的阻值是$30\\,\\mathrm{\\Omega }$；<br>（2）电流表的示数为$0.8\\,\\mathrm{A}$．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律的应用，是一道较为简单的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]如图，电源电压为$6\\,\\mathrm{V}$保持不变．$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$．闭合开关S后通过$\\mathrm{R_{2}}$的电流为$0.2\\,\\mathrm{A}$，求：\n（1）$\\mathrm{R_{2}}$的阻值是多少？\n（2）电流表的示数为多少？",
+  "answerText": "分析 由电路图可知，两电阻并联，电流表测干路电流．\n（1）根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{2}}$的阻值；\n（2）根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流，利用并联电路的电流特点求出电流表的示数．\n解答 解：由电路图可知，两电阻并联，电流表测干路电流．\n（1）因并联电路中各支路两端的电压相等，\n所以，由I=$\\frac{U}{R}$可得，$\\mathrm{R_{2}}$的阻值：\n$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$；\n（2）通过$\\mathrm{R_{1}}$的电流：\n$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{10Ω}=0.6\\,\\mathrm{A}$，\n因并联电路中干路电流等于各支路电流之和，\n所以，电流表的示数：\n$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.8\\,\\mathrm{A}$．\n答：（1）$\\mathrm{R_{2}}$的阻值是$30\\,\\mathrm{\\Omega }$；\n（2）电流表的示数为$0.8\\,\\mathrm{A}$．\n点评 本题考查了并联电路的特点和欧姆定律的应用，是一道较为简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/80/25dac50e.png",
+      "local": "images/e1/e1ba52710d664134e5f7181f04ab6ffffa9177ef.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9c1a27c615553e4343acbd531e28e7f1",
+  "textHash": "696d4575ee73f0a6ae64",
+  "crawledAt": "2026-12-11T14:06:49.564Z"
+}

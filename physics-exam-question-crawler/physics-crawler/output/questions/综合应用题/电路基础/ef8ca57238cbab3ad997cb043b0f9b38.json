@@ -1,0 +1,41 @@
+{
+  "id": "ef8ca57238cbab3ad997cb043b0f9b38",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/76/707802af.png\">在如图所示的电路中，滑动变阻器$\\mathrm{R_{1}}$的最大电阻阻值为$20\\,\\mathrm{\\Omega }$，$R_{2}=5\\,\\mathrm{\\Omega }$，$R_{3}=10\\,\\mathrm{\\Omega }$．<br>（1）当闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片滑到b端时，电压表的示数为$2\\,\\mathrm{V}$，求电源电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，求电路消耗的总功率和通电$10\\,\\mathrm{min}$消耗的电能．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片滑到b端时，电阻$\\mathrm{R_{2}}$与$\\mathrm{R_{1}}$的最大阻值串联，电压表测$\\mathrm{R_{2}}$两端的电压，根据欧姆定律求出电路中的电流，根据电阻的串联和欧姆定律求出电源的电压；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联，根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>分别求出两电阻的电功率，进一步求出电路消耗的总功率，根据$W=Pt$求出通电$10\\,\\mathrm{min}$消耗的电能．</p><p><em>解答：</em>解：（1）当闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片滑到b端时，等效电路图如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201206/41/d2f10737.png\"><br>电路中的电流$I=I_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.4\\,\\mathrm{A}$，<br>电源的电压$U=I$（$R_{1}+R_{2}$）$=0.4\\,\\mathrm{A}\\times$（$20\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }$）$=10\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，等效电路图如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201206/41/3797418f.png\"><br>电路消耗的总功率$P=P_{2}+P_{3}=$<table><tbody><tr><td>U2</td></tr><tr><td>R2</td></tr></tbody></table>+<table><tbody><tr><td>U2</td></tr><tr><td>R3</td></tr></tbody></table>$=$<table><tbody><tr><td>($10\\,\\mathrm{V})2$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr></tbody></table>+<table><tbody><tr><td>($10\\,\\mathrm{V})2$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=30\\,\\mathrm{W}$；<br>通电$10\\,\\mathrm{min}$消耗的电能$W=Pt=30\\,\\mathrm{W}\\times 600\\,\\mathrm{s}=18000\\,\\mathrm{J}$．<br>答：（1）电源电压为$10\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，电路消耗的总功率为$30\\,\\mathrm{W}$，通电$10\\,\\mathrm{min}$消耗的电能为$18000\\,\\mathrm{J}$．</p><p><em>点评：</em>本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式、电功公式的灵活运用，画出两种情况的等效电路图是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，滑动变阻器$\\mathrm{R_{1}}$的最大电阻阻值为$20\\,\\mathrm{\\Omega }$，$R_{2}=5\\,\\mathrm{\\Omega }$，$R_{3}=10\\,\\mathrm{\\Omega }$．\n（1）当闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片滑到b端时，电压表的示数为$2\\,\\mathrm{V}$，求电源电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，求电路消耗的总功率和通电$10\\,\\mathrm{min}$消耗的电能．",
+  "answerText": "分析：（1）当闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片滑到b端时，电阻$\\mathrm{R_{2}}$与$\\mathrm{R_{1}}$的最大阻值串联，电压表测$\\mathrm{R_{2}}$两端的电压，根据欧姆定律求出电路中的电流，根据电阻的串联和欧姆定律求出电源的电压；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联，根据P=U2 | \nR | \n分别求出两电阻的电功率，进一步求出电路消耗的总功率，根据$W=Pt$求出通电$10\\,\\mathrm{min}$消耗的电能．\n解答：解：（1）当闭合$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$，滑动变阻器的滑片滑到b端时，等效电路图如下图所示：\n[图]\n电路中的电流$I=I_{2}=$U2 | \nR2 | \n$=$$2\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }$ | \n$=0.4\\,\\mathrm{A}$，\n电源的电压$U=I$（$R_{1}+R_{2}$）$=0.4\\,\\mathrm{A}\\times$（$20\\,\\mathrm{\\Omega }+5\\,\\mathrm{\\Omega }$）$=10\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，等效电路图如下图所示：\n[图]\n电路消耗的总功率$P=P_{2}+P_{3}=$U2 | \nR2 | \n+U2 | \nR3 | \n$=$($10\\,\\mathrm{V})2$ | \n$5\\,\\mathrm{\\Omega }$ | \n+($10\\,\\mathrm{V})2$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=30\\,\\mathrm{W}$；\n通电$10\\,\\mathrm{min}$消耗的电能$W=Pt=30\\,\\mathrm{W}\\times 600\\,\\mathrm{s}=18000\\,\\mathrm{J}$．\n答：（1）电源电压为$10\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合，滑动变阻器的滑片滑到a端时，电路消耗的总功率为$30\\,\\mathrm{W}$，通电$10\\,\\mathrm{min}$消耗的电能为$18000\\,\\mathrm{J}$．\n点评：本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式、电功公式的灵活运用，画出两种情况的等效电路图是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/76/707802af.png",
+      "local": "images/97/97f542db04408f9aac92ea33627684950f6ea706.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201206/41/d2f10737.png",
+      "local": "images/0c/0cb4b38915d6551fa531aaef1b18188122e000eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201206/41/3797418f.png",
+      "local": "images/21/215f1e3b317f10a0fd4ad3976ebbd67ddc9be754.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 50,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ef8ca57238cbab3ad997cb043b0f9b38",
+  "textHash": "f59d03e56557095d3a3d",
+  "crawledAt": "2026-12-12T09:51:20.201Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "469344c30bdaa5eb053b1221b1c72484",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>灯$\\mathrm{L_{1}}$标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”，灯$\\mathrm{L_{2}}$标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”．把它们串联在电压为$9\\,\\mathrm{V}$的电源上，灯$\\mathrm{L_{1}}$的功率是_______W．</p>",
+  "options": [],
+  "answer": "1.5",
+  "analysis": "<p><br>试题分析：已知额定电压和额定功率可求电阻，根据总电压求出电流，再算各自实际功率．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000332860951.png\">．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003328761046.png\">．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003328911025.png\">，<br>灯$\\mathrm{L_{1}}$的实际功率$P_{\\text{实}}=I^{2}R_{1}=0.5^{2}\\times 6\\,\\mathrm{W}=1.5\\,\\mathrm{W}$．<br>点评：本题考查电功率的计算，以及有关公式的应用．注意灯泡的电阻是不变的.</p>",
+  "answerIsImage": false,
+  "stemText": "灯$\\mathrm{L_{1}}$标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”，灯$\\mathrm{L_{2}}$标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”．把它们串联在电压为$9\\,\\mathrm{V}$的电源上，灯$\\mathrm{L_{1}}$的功率是_______W．",
+  "answerText": "1.5 \n试题分析：已知额定电压和额定功率可求电阻，根据总电压求出电流，再算各自实际功率．\n[图]．\n[图]．\n[图]，\n灯$\\mathrm{L_{1}}$的实际功率$P_{\\text{实}}=I^{2}R_{1}=0.5^{2}\\times 6\\,\\mathrm{W}=1.5\\,\\mathrm{W}$．\n点评：本题考查电功率的计算，以及有关公式的应用．注意灯泡的电阻是不变的.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000332860951.png",
+      "local": "images/37/3759807bf25a68945ca0110bc17fca93171dd5a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003328761046.png",
+      "local": "images/f1/f1b59f619c821a7e1a5cd370af00db3462f28f91.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003328911025.png",
+      "local": "images/5f/5f2cd5ae8ffc715984d47690d0386ba3c32b94fa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_469344c30bdaa5eb053b1221b1c72484",
+  "textHash": "7f40c81063e011f4b5c2",
+  "crawledAt": "2026-12-12T09:52:01.123Z"
+}

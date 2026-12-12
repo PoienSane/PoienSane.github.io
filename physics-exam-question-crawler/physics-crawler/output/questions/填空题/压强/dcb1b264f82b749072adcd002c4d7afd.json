@@ -1,0 +1,33 @@
+{
+  "id": "dcb1b264f82b749072adcd002c4d7afd",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>重为$100\\,\\mathrm{N}$的长方体放在水平地面上，与地面的接触面积为$0.1\\,\\mathrm{m^{2}}$，现用一个大小为$20\\,\\mathrm{N}$的力竖直作用在物体中央，则物体对地面的压强（ ）</p><p>A．一定是1200PaB．可能是1000PaC．可能是800PaD．可能是$200\\,\\mathrm{Pa}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>对正方体施加的力只是说明竖直方向，但没说明向上还是向下，所以存在两种情况，分别求出两种情况下的对桌面的压力，再利用压强公式求出物体对地面的压强判断．</p><p><em>解答：</em>解：（1）如甲图，对地面的压力：<br>$F_{\\text{甲}}=F+G=20\\,\\mathrm{N}+100\\,\\mathrm{N}=120\\,\\mathrm{N}$<br>对地面的压强：<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/85/5da69788.png\"><br>$p_{\\text{甲}}=$<table><tbody><tr><td>F甲</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$120\\,\\mathrm{N}$</td></tr><tr><td>$0.1\\,\\mathrm{m}2$</td></tr></tbody></table>$=1200\\,\\mathrm{Pa}$，<br>（2）如乙图，对地面的压力：<br>$F_{\\text{乙}}=G-F=100\\,\\mathrm{N}-20\\,\\mathrm{N}=80\\,\\mathrm{N}$<br>对地面的压强：<br>$p_{\\text{乙}}=$<table><tbody><tr><td>F乙</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$80\\,\\mathrm{N}$</td></tr><tr><td>$0.1\\,\\mathrm{m}2$</td></tr></tbody></table>$=800\\,\\mathrm{Pa}$．<br>故选C．</p><p><em>点评：</em>本题利用好“知道所加力是竖直方向，但不知是向上还是向下”求地面受压力是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "重为$100\\,\\mathrm{N}$的长方体放在水平地面上，与地面的接触面积为$0.1\\,\\mathrm{m^{2}}$，现用一个大小为$20\\,\\mathrm{N}$的力竖直作用在物体中央，则物体对地面的压强（ ）\nA．一定是1200PaB．可能是1000PaC．可能是800PaD．可能是$200\\,\\mathrm{Pa}$",
+  "answerText": "分析：对正方体施加的力只是说明竖直方向，但没说明向上还是向下，所以存在两种情况，分别求出两种情况下的对桌面的压力，再利用压强公式求出物体对地面的压强判断．\n解答：解：（1）如甲图，对地面的压力：\n$F_{\\text{甲}}=F+G=20\\,\\mathrm{N}+100\\,\\mathrm{N}=120\\,\\mathrm{N}$\n对地面的压强：[图]\n$p_{\\text{甲}}=$F甲 | \ns | \n$=$$120\\,\\mathrm{N}$ | \n$0.1\\,\\mathrm{m}2$ | \n$=1200\\,\\mathrm{Pa}$，\n（2）如乙图，对地面的压力：\n$F_{\\text{乙}}=G-F=100\\,\\mathrm{N}-20\\,\\mathrm{N}=80\\,\\mathrm{N}$\n对地面的压强：\n$p_{\\text{乙}}=$F乙 | \ns | \n$=$$80\\,\\mathrm{N}$ | \n$0.1\\,\\mathrm{m}2$ | \n$=800\\,\\mathrm{Pa}$．\n故选C．\n点评：本题利用好“知道所加力是竖直方向，但不知是向上还是向下”求地面受压力是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/85/5da69788.png",
+      "local": "images/01/01914eac002872bd1364b826d29634381d3a5c8b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dcb1b264f82b749072adcd002c4d7afd",
+  "textHash": "693edab975f055c89d51",
+  "crawledAt": "2026-12-12T09:25:57.580Z"
+}

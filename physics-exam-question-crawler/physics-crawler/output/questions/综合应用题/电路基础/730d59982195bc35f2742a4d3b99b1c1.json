@@ -1,0 +1,65 @@
+{
+  "id": "730d59982195bc35f2742a4d3b99b1c1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年山东省莱芜市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "电压力锅集高压锅和电饭锅的优点于一体，既安全又节能．下图是某型号电压力锅的工作电路图，其额定电压为$220\\,\\mathrm{V}$．<br>（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，电路处于正常加热状态，此时$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的总功率为1 $000\\,\\mathrm{W}$，这时电路中的总电流是多大？<br>（2）当锅内压强达到设定值时，压力开关$\\mathrm{S_{1}}$会自动断开，此时电路处于保温状态．已知$R_{2}=242\\,\\mathrm{\\Omega }$，求这时电路中的电功率是多大？<br>（3）当电压力锅处于正常加热状态时，若不计热损失，要把$5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水加热到$60^\\circ\\mathrm{C}$，需要多长时间？[水的比热容为$4.2\\times 10^{3}$ J/]．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知电压为$220\\,\\mathrm{V}$和电路的总功率，根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/0.png\">求出这时电路中的总电流；<br>（2）电路处于保温状态时，电路为$\\mathrm{R_{2}}$的简单电路，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/1.png\">求出这时电路中的电功率；<br>（3）根据$Q=cm\\Delta t$求出水吸收的热量，根据$W=Q=Pt$求出加热的时间．<br><em>解答：</em>解：（1）电路中的总电流为$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/3.png\">$=4.5$ A；<br>（2）电路中的功率为$P_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/5.png\">$=200\\,\\mathrm{W}$；<br>（3）水吸收的热量为：<br>$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}$ J/（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 5$ $kg\\times$（$60^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 10^{5}\\,\\mathrm{J}$．<br>加热时间为：<br>t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/7.png\">$=840\\,\\mathrm{s}$．<br>答：（1）加热状态时电路中的总电流为$4.5\\,\\mathrm{A}$；<br>（2）保温状态时路中的电功率为$200\\,\\mathrm{W}$；<br>（3）把$5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水加热到$60^\\circ\\mathrm{C}$时需要$840\\,\\mathrm{s}$．<br><em>点评：</em>本题考查电阻、电功率、吸收热量和升高温度的计算，关键是公式及其变形的灵活运用，由于条件已给出，所以难度不大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电压力锅集高压锅和电饭锅的优点于一体，既安全又节能．下图是某型号电压力锅的工作电路图，其额定电压为$220\\,\\mathrm{V}$．\n（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合时，电路处于正常加热状态，此时$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的总功率为1 $000\\,\\mathrm{W}$，这时电路中的总电流是多大？\n（2）当锅内压强达到设定值时，压力开关$\\mathrm{S_{1}}$会自动断开，此时电路处于保温状态．已知$R_{2}=242\\,\\mathrm{\\Omega }$，求这时电路中的电功率是多大？\n（3）当电压力锅处于正常加热状态时，若不计热损失，要把$5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水加热到$60^\\circ\\mathrm{C}$，需要多长时间？[水的比热容为$4.2\\times 10^{3}$ J/]．\n[图]",
+  "answerText": "分析：（1）已知电压为$220\\,\\mathrm{V}$和电路的总功率，根据I=[图]求出这时电路中的总电流；\n（2）电路处于保温状态时，电路为$\\mathrm{R_{2}}$的简单电路，根据P=[图]求出这时电路中的电功率；\n（3）根据$Q=cm\\Delta t$求出水吸收的热量，根据$W=Q=Pt$求出加热的时间．\n解答：解：（1）电路中的总电流为$I_{1}=$[图]$=$[图]$=4.5$ A；\n（2）电路中的功率为$P_{2}=$[图]$=$[图]$=200\\,\\mathrm{W}$；\n（3）水吸收的热量为：\n$Q_{\\text{吸}}=cm$（$t-t_{}$）$=4.2\\times 10^{3}$ J/（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 5$ $kg\\times$（$60^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=8.4\\times 10^{5}\\,\\mathrm{J}$．\n加热时间为：\nt=[图]$=$[图]$=840\\,\\mathrm{s}$．\n答：（1）加热状态时电路中的总电流为$4.5\\,\\mathrm{A}$；\n（2）保温状态时路中的电功率为$200\\,\\mathrm{W}$；\n（3）把$5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水加热到$60^\\circ\\mathrm{C}$时需要$840\\,\\mathrm{s}$．\n点评：本题考查电阻、电功率、吸收热量和升高温度的计算，关键是公式及其变形的灵活运用，由于条件已给出，所以难度不大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_ST/images0.png",
+      "local": "images/0c/0cf0b0145402057cf2548847932bc1c4c2e17cef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/0.png",
+      "local": "images/87/87f7723ebdd684267c173a03fb42b3116ca3d3d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/1.png",
+      "local": "images/ea/ea780592c6a4da219fa9e204ac61057f493a13da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/2.png",
+      "local": "images/1c/1ca4eb38526c7991f7f334004a63efa3f5fa93f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/3.png",
+      "local": "images/fa/fa64508ea5bca98eca737c6dc231218a79b24f5d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/4.png",
+      "local": "images/71/71893dba50497c6d8a3398f4527fbca9fa9e8469.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/5.png",
+      "local": "images/6d/6db0d9521218eabba9614495aa11972cfff5f0ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/6.png",
+      "local": "images/fa/fa3e91753ea028f46b6f3698a2f1ec14bd8d6662.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409122149122281/SYS201310240912214912228031_DA/7.png",
+      "local": "images/dc/dcad36fc8cff346242a9eb78d2ab8fcf402cc7ba.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_730d59982195bc35f2742a4d3b99b1c1",
+  "textHash": "30899a0abc5beda57c3a",
+  "crawledAt": "2026-12-12T09:33:44.155Z"
+}

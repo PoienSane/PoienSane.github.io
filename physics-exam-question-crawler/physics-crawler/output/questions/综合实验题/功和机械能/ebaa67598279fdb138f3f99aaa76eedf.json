@@ -1,0 +1,69 @@
+{
+  "id": "ebaa67598279fdb138f3f99aaa76eedf",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年辽宁省盘锦市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，为“测量滑轮组机械效率”的实验装置，钩码总质量为$0.6\\,\\mathrm{kg}$，小明用$2.4\\,\\mathrm{N}$的拉力竖直向上匀速拉动细绳（绳重和摩擦忽略不计，g取$10\\,\\mathrm{N/kg}$）．<br>（1）若钩码$2\\,\\mathrm{s}$内上升$0.1\\,\\mathrm{m}$，则钩码上升的速度为多少？<br>（2）小明拉力做功的功率的是多少？该滑轮组的机械效率是多少？（结果保留一位小数）<br>（3）当钩码总重力为$12\\,\\mathrm{N}$时，该滑轮组的机械效率为多大？（结果保留一位小数）．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道此时钩码上升的高度和上升的时间，据公式V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/0.png\">可计算出此时钩码上升的速度．<br>（2）由滑轮组结构得出承担物重的绳子股数$n=3$，则$s=3\\,\\mathrm{h}$，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力做功功率；<br>先计算出钩码的重力，而后据$W_{\\text{有用}}=Gh$计算出有用功，再据上面所计算的总功结合机械效率的计算公式即可计算出此时的机械效率．<br>（3）据钩码的重力和绳子自由端的拉力可计算出动滑轮的重力，由于该题中绳重和摩擦忽略不计，所以对动滑轮所做的功是额外功，对钩码做的功是有用功，故据额外功和有用功可计算出总功，进而可计算出此时的机械效率．<br><em>解答：</em>解：（1）钩码在$2\\,\\mathrm{s}$内上升$0.1\\,\\mathrm{m}$，故钩码上升的速度为V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/2.png\">$=0.05\\,\\mathrm{m/s}$；<br>（2）由滑轮组结构得出承担物重的绳子股数$n=3$，则$s=3\\,\\mathrm{h}=3\\times 0.1\\,\\mathrm{m}=0.3\\,\\mathrm{m}$；<br>此时拉力做的功是：$W_{\\text{总}}=FS=2.4\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}=0.72\\,\\mathrm{J}$；<br>故此时的功率是：P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/4.png\">$=0.36\\,\\mathrm{W}$；<br>此时钩码的重力是：$G=mg=0.6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$；<br>故有用功是：$W_{\\text{有}}=FS=Gh=6\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.6\\,\\mathrm{J}$<br>故此时的机械效率是：$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/6.png\">$\\times 100\\%=83.3\\%$．<br>（3）在不计绳重和摩擦的情况下，动滑轮的重力是：<br>$G_{\\text{动}}=nF-G=3\\times 2.4\\,\\mathrm{N}-6\\,\\mathrm{N}=1.2\\,\\mathrm{N}$；<br>假设钩码上升的高度是hm，所以当钩码总重力为$12\\,\\mathrm{N}$时的有用功是：$W_{\\text{有}}=FS=Gh=12\\,\\mathrm{N}\\times hm=12hJ$<br>此时动滑轮上升的高度是hm，故额外功是：$W_{\\text{额}}=FS=G_{\\text{动}}\\,\\mathrm{h}=1.2\\,\\mathrm{N}\\times hm=1.2hJ$<br>所以总功是：$W_{\\text{总}}=W_{\\text{有}}+W_{\\text{额}}=12hJ+1.2hJ=13.2hJ$；<br>故此时的机械效率是：$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/8.png\">$\\times 100\\%=90.9\\%$．<br>答：（1）若钩码$2\\,\\mathrm{s}$内上升$0.1\\,\\mathrm{m}$，则钩码上升的速度为$0.05\\,\\mathrm{m/s}$；（2）小明拉力做功的功率$0.36\\,\\mathrm{W}$；该滑轮组的机械效率是83.3%；（3）当钩码总重力为$12\\,\\mathrm{N}$时，该滑轮组的机械效率90.9%．<br><em>点评：</em>该题考查了速度、功率、机械效率的计算，能理清题意，并能看出该题中的动滑轮的自身重不变是解决该题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，为“测量滑轮组机械效率”的实验装置，钩码总质量为$0.6\\,\\mathrm{kg}$，小明用$2.4\\,\\mathrm{N}$的拉力竖直向上匀速拉动细绳（绳重和摩擦忽略不计，g取$10\\,\\mathrm{N/kg}$）．\n（1）若钩码$2\\,\\mathrm{s}$内上升$0.1\\,\\mathrm{m}$，则钩码上升的速度为多少？\n（2）小明拉力做功的功率的是多少？该滑轮组的机械效率是多少？（结果保留一位小数）\n（3）当钩码总重力为$12\\,\\mathrm{N}$时，该滑轮组的机械效率为多大？（结果保留一位小数）．\n[图]",
+  "answerText": "分析：（1）知道此时钩码上升的高度和上升的时间，据公式V=[图]可计算出此时钩码上升的速度．\n（2）由滑轮组结构得出承担物重的绳子股数$n=3$，则$s=3\\,\\mathrm{h}$，利用$W_{\\text{总}}=Fs$求拉力做功，再利用功率公式求拉力做功功率；\n先计算出钩码的重力，而后据$W_{\\text{有用}}=Gh$计算出有用功，再据上面所计算的总功结合机械效率的计算公式即可计算出此时的机械效率．\n（3）据钩码的重力和绳子自由端的拉力可计算出动滑轮的重力，由于该题中绳重和摩擦忽略不计，所以对动滑轮所做的功是额外功，对钩码做的功是有用功，故据额外功和有用功可计算出总功，进而可计算出此时的机械效率．\n解答：解：（1）钩码在$2\\,\\mathrm{s}$内上升$0.1\\,\\mathrm{m}$，故钩码上升的速度为V=[图]$=$[图]$=0.05\\,\\mathrm{m/s}$；\n（2）由滑轮组结构得出承担物重的绳子股数$n=3$，则$s=3\\,\\mathrm{h}=3\\times 0.1\\,\\mathrm{m}=0.3\\,\\mathrm{m}$；\n此时拉力做的功是：$W_{\\text{总}}=FS=2.4\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}=0.72\\,\\mathrm{J}$；\n故此时的功率是：P=[图]$=$[图]$=0.36\\,\\mathrm{W}$；\n此时钩码的重力是：$G=mg=0.6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$；\n故有用功是：$W_{\\text{有}}=FS=Gh=6\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.6\\,\\mathrm{J}$\n故此时的机械效率是：$\\eta =$[图]$=$[图]$\\times 100\\%=83.3\\%$．\n（3）在不计绳重和摩擦的情况下，动滑轮的重力是：\n$G_{\\text{动}}=nF-G=3\\times 2.4\\,\\mathrm{N}-6\\,\\mathrm{N}=1.2\\,\\mathrm{N}$；\n假设钩码上升的高度是hm，所以当钩码总重力为$12\\,\\mathrm{N}$时的有用功是：$W_{\\text{有}}=FS=Gh=12\\,\\mathrm{N}\\times hm=12hJ$\n此时动滑轮上升的高度是hm，故额外功是：$W_{\\text{额}}=FS=G_{\\text{动}}\\,\\mathrm{h}=1.2\\,\\mathrm{N}\\times hm=1.2hJ$\n所以总功是：$W_{\\text{总}}=W_{\\text{有}}+W_{\\text{额}}=12hJ+1.2hJ=13.2hJ$；\n故此时的机械效率是：$\\eta =$[图]$=$[图]$\\times 100\\%=90.9\\%$．\n答：（1）若钩码$2\\,\\mathrm{s}$内上升$0.1\\,\\mathrm{m}$，则钩码上升的速度为$0.05\\,\\mathrm{m/s}$；（2）小明拉力做功的功率$0.36\\,\\mathrm{W}$；该滑轮组的机械效率是83.3%；（3）当钩码总重力为$12\\,\\mathrm{N}$时，该滑轮组的机械效率90.9%．\n点评：该题考查了速度、功率、机械效率的计算，能理清题意，并能看出该题中的动滑轮的自身重不变是解决该题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_ST/images0.png",
+      "local": "images/a7/a74da899aa96bbaa9eab4044cf766aabc170fc39.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/0.png",
+      "local": "images/64/64d5811952b7cb5c3c43921cf26df22d0511a1aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/1.png",
+      "local": "images/4b/4b5deba739f55226c4fdc4971bb33e176e38d563.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/2.png",
+      "local": "images/e1/e173586082171ad20281cfe4220a40ac6ee2757b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/3.png",
+      "local": "images/4c/4cf9b4e3abefe181b0656dddb43e4b256074ccfd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/4.png",
+      "local": "images/a5/a590c8e71d628b4c1554149bbc372b6c8827dd2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/5.png",
+      "local": "images/eb/eb80ba57f846b0ab55cbab93d474b27ee129330d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/6.png",
+      "local": "images/22/22d09af63827f87aa733743441bced40bd5419f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/7.png",
+      "local": "images/66/66e389ccbfb94ee3b739b8f90c2bd89f93ea4c4d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144037439483775/SYS201310241440374394837023_DA/8.png",
+      "local": "images/28/2865f2d3284de83bda9634d21daff73ddf34dd08.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ebaa67598279fdb138f3f99aaa76eedf",
+  "textHash": "86f66770afb4b9262d52",
+  "crawledAt": "2026-12-12T09:31:16.823Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cfea167b96d4408cb35af3123feffe4f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201509/161/e2d305ce.png\">一带阀门的圆柱形容器，底面积是$200\\,\\mathrm{cm^{2}}$，装有$12\\,\\mathrm{cm}$深的水，正方体M边长为$10\\,\\mathrm{cm}$，重$20\\,\\mathrm{N}$，用细绳悬挂放入水中，有$\\frac{1}{5}$的体积露出水面，如图所示，试求：<br>（1）正方体M的密度；<br>（2）正方体M受到的浮力以及此时水对容器底部的压强；<br>（3）若从图示状态开始，通过阀门K缓慢放水，当容器中水面下降了$2\\,\\mathrm{cm}$时，细绳刚好被拉断，则细绳能承受的最大拉力是多少？（g取10N/Kg，水的密度为$1.0\\times 10^{3}Kg/m^{3}$）．",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据正方体M边长为$10\\,\\mathrm{cm}$，可求其体积大小，利用密度公式$\\rho =\\frac{m}{V}$求密度．<br>（2）由于用细绳悬挂放入水中，有$\\frac{1}{5}$的体积露出水面，求出$V_{\\text{排}}$，利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$即可求出M受到的浮力；<br>（3）根据容器的底面积和水面下降$2\\,\\mathrm{cm}$时正方体M浸入水中的体积，利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$即可求出此时M受到的浮力；由正方体重力和浮力即可求出细绳所能承受的最大拉力．</p><p><b>解答</b> 解：（1）正方体M的质量$m_{M}=\\frac{{G}_{M}}{g}=\\frac{20N}{10N/kg}=2\\,\\mathrm{kg}$，<br>体积为$V_{M}=L^{3}=$（$10\\,\\mathrm{cm}$）$^{3}=1000\\,\\mathrm{cm^{3}}=1\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>所以，密度$\\rho _{M}=\\frac{{m}_{A}}{{V}_{A}}=\\frac{2kg}{1×1{0}^{-3}{m}^{3}}=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（2）由于用细绳悬挂放入水中，有$\\frac{1}{5}$的体积露出水面，则：<br>$V_{\\text{排1}}=$（1-$\\frac{1}{5}$）$V_{A}=\\frac{4}{5}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=8\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>受到的浮力为：<br>$F_{\\text{浮1}}=\\rho _{\\text{水}}gV_{\\text{排1}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 8\\times 10^{-4}\\,\\mathrm{m^{3}}=8\\,\\mathrm{N}$；<br>设M放入水中后水深为h′，则有Sh′$=Sh+V_{\\text{排1}}$，<br>则h′$=h+\\frac{{V}_{\\text{排1}}}{S}=0.12\\,\\mathrm{m}+\\frac{8×1{0}^{-4}{m}^{3}}{200×1{0}^{-4}{m}^{2}}=0.16\\,\\mathrm{m}$．<br>此时水对容器底部的压强：<br>$p=\\rho _{\\text{水}}gH$′$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.16\\,\\mathrm{m}=1.6\\times 10^{3}\\,\\mathrm{Pa}$．<br>（3）原来石块M浸入水中深度为$h_{1}=$（1-$\\frac{1}{5}$）L=$\\frac{4}{5}\\times 10\\,\\mathrm{cm}=8\\,\\mathrm{cm}$，<br>水面下降$2\\,\\mathrm{cm}$时正方体M浸入水中深度为$h_{2}=h_{1}-2\\,\\mathrm{cm}=8\\,\\mathrm{cm}-2\\,\\mathrm{cm}=6\\,\\mathrm{cm}$，<br>则$V_{\\text{排2}}=h_{2}\\,\\mathrm{L^{2}}=6\\,\\mathrm{cm}\\times$（$10\\,\\mathrm{cm}$）$^{2}=600\\,\\mathrm{cm^{3}}=6\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>$F_{\\text{浮2}}=\\rho _{\\text{水}}gV_{\\text{排2}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 6\\times 10^{-4}\\,\\mathrm{m^{3}}=6\\,\\mathrm{N}$；<br>当绳子刚被拉断时有：$F_{m}+F_{\\text{浮2}}=G$，<br>所以细绳能承受的最大拉力$F_{max}=G-F_{\\text{浮}}$′$=20\\,\\mathrm{N}-6\\,\\mathrm{N}=14\\,\\mathrm{N}$．<br>答：（1）正方体M的密度为$2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（2）正方体M受到的浮力为$8\\,\\mathrm{N}$；此时水对容器底部的压强为$1.6\\times 10^{3}\\,\\mathrm{Pa}$；<br>（3）当容器中水面下降了$2\\,\\mathrm{cm}$时，细绳刚好被拉断，细绳能承受的最大拉力是$14\\,\\mathrm{N}$．</p><p><b>点评</b> 此题综合性很强，且难度很大；此题的难点在（3）算出绳子断的临界拉力，增加的拉力就是排出水的重力，根据$F_{\\text{浮}}=\\rho _{\\text{水}}gL^{2}\\,\\mathrm{h}$可求出此时A浸入水中深度，然后问题可解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]一带阀门的圆柱形容器，底面积是$200\\,\\mathrm{cm^{2}}$，装有$12\\,\\mathrm{cm}$深的水，正方体M边长为$10\\,\\mathrm{cm}$，重$20\\,\\mathrm{N}$，用细绳悬挂放入水中，有$\\frac{1}{5}$的体积露出水面，如图所示，试求：\n（1）正方体M的密度；\n（2）正方体M受到的浮力以及此时水对容器底部的压强；\n（3）若从图示状态开始，通过阀门K缓慢放水，当容器中水面下降了$2\\,\\mathrm{cm}$时，细绳刚好被拉断，则细绳能承受的最大拉力是多少？（g取10N/Kg，水的密度为$1.0\\times 10^{3}Kg/m^{3}$）．",
+  "answerText": "分析 （1）根据正方体M边长为$10\\,\\mathrm{cm}$，可求其体积大小，利用密度公式$\\rho =\\frac{m}{V}$求密度．\n（2）由于用细绳悬挂放入水中，有$\\frac{1}{5}$的体积露出水面，求出$V_{\\text{排}}$，利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$即可求出M受到的浮力；\n（3）根据容器的底面积和水面下降$2\\,\\mathrm{cm}$时正方体M浸入水中的体积，利用$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$即可求出此时M受到的浮力；由正方体重力和浮力即可求出细绳所能承受的最大拉力．\n解答 解：（1）正方体M的质量$m_{M}=\\frac{{G}_{M}}{g}=\\frac{20N}{10N/kg}=2\\,\\mathrm{kg}$，\n体积为$V_{M}=L^{3}=$（$10\\,\\mathrm{cm}$）$^{3}=1000\\,\\mathrm{cm^{3}}=1\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n所以，密度$\\rho _{M}=\\frac{{m}_{A}}{{V}_{A}}=\\frac{2kg}{1×1{0}^{-3}{m}^{3}}=2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（2）由于用细绳悬挂放入水中，有$\\frac{1}{5}$的体积露出水面，则：\n$V_{\\text{排1}}=$（1-$\\frac{1}{5}$）$V_{A}=\\frac{4}{5}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=8\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n受到的浮力为：\n$F_{\\text{浮1}}=\\rho _{\\text{水}}gV_{\\text{排1}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 8\\times 10^{-4}\\,\\mathrm{m^{3}}=8\\,\\mathrm{N}$；\n设M放入水中后水深为h′，则有Sh′$=Sh+V_{\\text{排1}}$，\n则h′$=h+\\frac{{V}_{\\text{排1}}}{S}=0.12\\,\\mathrm{m}+\\frac{8×1{0}^{-4}{m}^{3}}{200×1{0}^{-4}{m}^{2}}=0.16\\,\\mathrm{m}$．\n此时水对容器底部的压强：\n$p=\\rho _{\\text{水}}gH$′$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.16\\,\\mathrm{m}=1.6\\times 10^{3}\\,\\mathrm{Pa}$．\n（3）原来石块M浸入水中深度为$h_{1}=$（1-$\\frac{1}{5}$）L=$\\frac{4}{5}\\times 10\\,\\mathrm{cm}=8\\,\\mathrm{cm}$，\n水面下降$2\\,\\mathrm{cm}$时正方体M浸入水中深度为$h_{2}=h_{1}-2\\,\\mathrm{cm}=8\\,\\mathrm{cm}-2\\,\\mathrm{cm}=6\\,\\mathrm{cm}$，\n则$V_{\\text{排2}}=h_{2}\\,\\mathrm{L^{2}}=6\\,\\mathrm{cm}\\times$（$10\\,\\mathrm{cm}$）$^{2}=600\\,\\mathrm{cm^{3}}=6\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n$F_{\\text{浮2}}=\\rho _{\\text{水}}gV_{\\text{排2}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 6\\times 10^{-4}\\,\\mathrm{m^{3}}=6\\,\\mathrm{N}$；\n当绳子刚被拉断时有：$F_{m}+F_{\\text{浮2}}=G$，\n所以细绳能承受的最大拉力$F_{max}=G-F_{\\text{浮}}$′$=20\\,\\mathrm{N}-6\\,\\mathrm{N}=14\\,\\mathrm{N}$．\n答：（1）正方体M的密度为$2\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（2）正方体M受到的浮力为$8\\,\\mathrm{N}$；此时水对容器底部的压强为$1.6\\times 10^{3}\\,\\mathrm{Pa}$；\n（3）当容器中水面下降了$2\\,\\mathrm{cm}$时，细绳刚好被拉断，细绳能承受的最大拉力是$14\\,\\mathrm{N}$．\n点评 此题综合性很强，且难度很大；此题的难点在（3）算出绳子断的临界拉力，增加的拉力就是排出水的重力，根据$F_{\\text{浮}}=\\rho _{\\text{水}}gL^{2}\\,\\mathrm{h}$可求出此时A浸入水中深度，然后问题可解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201509/161/e2d305ce.png",
+      "local": "images/f6/f659f6e14f939d375cd6d3f5a4f3074391faacb9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 62,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cfea167b96d4408cb35af3123feffe4f",
+  "textHash": "290deb6af533cb3ea91a",
+  "crawledAt": "2026-12-12T08:43:50.152Z"
+}

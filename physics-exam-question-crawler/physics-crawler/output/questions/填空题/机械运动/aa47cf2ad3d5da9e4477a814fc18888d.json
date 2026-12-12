@@ -1,0 +1,33 @@
+{
+  "id": "aa47cf2ad3d5da9e4477a814fc18888d",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>正以10米/秒的车速驶离一高山崖壁的汽车，驾驶员鸣笛后4秒钟听到了回声．已知声音在空气中的传播速度为340米/秒，则驾驶员开始鸣笛处到高山崖壁处的距离是________米．</p>",
+  "options": [],
+  "answer": "700",
+  "analysis": "分析：根据题意声音在$4\\,\\mathrm{s}$内传播的路程加上汽车在$4\\,\\mathrm{s}$内传播的路程的和的一半即为鸣笛时到高山的距离．<br>解答：<br>$4\\,\\mathrm{s}$内汽车行驶的路程：<br>$s=vt=10\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=40\\,\\mathrm{m}$，<br>$4\\,\\mathrm{s}$内声音传播的路程：<br>s′$=v$′$t=340\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=1360\\,\\mathrm{m}$，<br>那么鸣笛时到高山的距离：<br>s″$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（s+s′）$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times$（$40\\,\\mathrm{m}+1360\\,\\mathrm{m}$）$=700\\,\\mathrm{m}$．<br>故答案为：700．<br>点评：解题的关键是分析清楚声音和汽车两者行驶的路程之和是司机鸣笛时汽车与高山距离的2倍．",
+  "answerIsImage": false,
+  "stemText": "正以10米/秒的车速驶离一高山崖壁的汽车，驾驶员鸣笛后4秒钟听到了回声．已知声音在空气中的传播速度为340米/秒，则驾驶员开始鸣笛处到高山崖壁处的距离是________米．",
+  "answerText": "700 分析：根据题意声音在$4\\,\\mathrm{s}$内传播的路程加上汽车在$4\\,\\mathrm{s}$内传播的路程的和的一半即为鸣笛时到高山的距离．\n解答：\n$4\\,\\mathrm{s}$内汽车行驶的路程：\n$s=vt=10\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=40\\,\\mathrm{m}$，\n$4\\,\\mathrm{s}$内声音传播的路程：\ns′$=v$′$t=340\\,\\mathrm{m/s}\\times 4\\,\\mathrm{s}=1360\\,\\mathrm{m}$，\n那么鸣笛时到高山的距离：\ns″$=$[图]（s+s′）$=$[图]$\\times$（$40\\,\\mathrm{m}+1360\\,\\mathrm{m}$）$=700\\,\\mathrm{m}$．\n故答案为：700．\n点评：解题的关键是分析清楚声音和汽车两者行驶的路程之和是司机鸣笛时汽车与高山距离的2倍．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aa47cf2ad3d5da9e4477a814fc18888d",
+  "textHash": "6e012893bb176618fe14",
+  "crawledAt": "2026-12-12T09:07:15.728Z"
+}

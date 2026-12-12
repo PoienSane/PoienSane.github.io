@@ -1,0 +1,33 @@
+{
+  "id": "14b688170cab26fa734d1fb59e2f4b0a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "6．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201108/25/7101740a.png\">如图所示是小明家的电热水壶及铭牌，他用该电热水壶将$1.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．试求：<br>（1）整个加热过程中，水吸收的热量是多少？〔$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）〕<br>（2）若电热水壶正常工作，且产生的热量全部被水吸收，则它至少需要加热多长时间？",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道水的质量、水的初温和末温、水的比热容，根据吸热公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量；<br>（2）水吸收的热量和电热水壶正常工作时产生的热量相等，根据$W=Pt$求出需要的加热时间．</p><p><b>解答</b> 解：（1）水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）<br>$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）<br>$=5.04\\times 10^{5}\\,\\mathrm{J}$；<br>（2）水壶正常工作的功率$P=P_{\\text{额}}=1500\\,\\mathrm{W}$，<br>因产生的热量全部被水吸收，<br>所以，由$Q=W=Pt$可得，需要的加热时间：<br>t′$=\\frac{W}{P}=\\frac{{Q}_{\\text{吸}}}{P}=\\frac{5.04×1{0}^{5}J}{1500W}=336\\,\\mathrm{s}$．<br>答：（1）水吸收的热量是$5.04\\times 10^{5}\\,\\mathrm{J}$；<br>（2）若电热水壶正常工作，且产生的热量全部被水吸收，需要加热$336\\,\\mathrm{s}$．</p><p><b>点评</b> 本题考查了热量的计算和电功公式的灵活应用，关键是知道正常工作时用电器的功率和额定功率相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "6．[图]如图所示是小明家的电热水壶及铭牌，他用该电热水壶将$1.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$．试求：\n（1）整个加热过程中，水吸收的热量是多少？〔$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）〕\n（2）若电热水壶正常工作，且产生的热量全部被水吸收，则它至少需要加热多长时间？",
+  "answerText": "分析 （1）知道水的质量、水的初温和末温、水的比热容，根据吸热公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量；\n（2）水吸收的热量和电热水壶正常工作时产生的热量相等，根据$W=Pt$求出需要的加热时间．\n解答 解：（1）水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）\n$=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 1.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）\n$=5.04\\times 10^{5}\\,\\mathrm{J}$；\n（2）水壶正常工作的功率$P=P_{\\text{额}}=1500\\,\\mathrm{W}$，\n因产生的热量全部被水吸收，\n所以，由$Q=W=Pt$可得，需要的加热时间：\nt′$=\\frac{W}{P}=\\frac{{Q}_{\\text{吸}}}{P}=\\frac{5.04×1{0}^{5}J}{1500W}=336\\,\\mathrm{s}$．\n答：（1）水吸收的热量是$5.04\\times 10^{5}\\,\\mathrm{J}$；\n（2）若电热水壶正常工作，且产生的热量全部被水吸收，需要加热$336\\,\\mathrm{s}$．\n点评 本题考查了热量的计算和电功公式的灵活应用，关键是知道正常工作时用电器的功率和额定功率相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201108/25/7101740a.png",
+      "local": "images/cc/cc90f498a2840f62df8f05904fd5ea965a785e3c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_14b688170cab26fa734d1fb59e2f4b0a",
+  "textHash": "be062d63832f68d51de3",
+  "crawledAt": "2026-12-12T09:22:30.845Z"
+}

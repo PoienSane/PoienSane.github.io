@@ -1,0 +1,33 @@
+{
+  "id": "5fb8fd857e6b327ff6b41c608edbe997",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第6章 电压 电阻》2011年单元测试卷（1）（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160126843987705/SYS201310281601268439877011_ST/images0.png\">在如图所示的电路中，电源电压是$6\\,\\mathrm{V}$，当开关闭合后，只有一只灯泡发光，且电压表的示数为$6\\,\\mathrm{V}$，产生这一现象的原因是（ ）<br>A．灯$\\mathrm{L_{1}}$短路<br>B．灯$\\mathrm{L_{2}}$短路<br>C．灯$\\mathrm{L_{1}}$断路<br>D．灯$\\mathrm{L_{2}}$断路",
+  "options": [],
+  "answer": "<em>分析：</em>首先根据电路的连接方式以及灯泡的发光情况大致判断出是短路还是断路，然后根据电压表的示数判断出具体的问题所在．<br><em>解答：</em>解：由图知，两灯串联；有一只灯泡发光说明电路是连通的，即两灯不可能发生断路（排除C、D）；<br>电压表测量的是灯$\\mathrm{L_{1}}$两端的电压，其示数为$6\\,\\mathrm{V}$（即电源电压），说明灯$\\mathrm{L_{1}}$不可能被短路（否则电压表示数为0，排除A）；<br>当灯$\\mathrm{L_{2}}$短路时，此时只有$\\mathrm{L_{1}}$连入电路，加在$\\mathrm{L_{1}}$两端的电压即为电源电压，符合题意；<br>故选B．<br><em>点评：</em>本题考查了用电路故障的判断．若在串联电路中，电压表测其中一个灯的电压时，与电源电压相等了，则是这个灯断路或另一个灯短路了．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，电源电压是$6\\,\\mathrm{V}$，当开关闭合后，只有一只灯泡发光，且电压表的示数为$6\\,\\mathrm{V}$，产生这一现象的原因是（ ）\nA．灯$\\mathrm{L_{1}}$短路\nB．灯$\\mathrm{L_{2}}$短路\nC．灯$\\mathrm{L_{1}}$断路\nD．灯$\\mathrm{L_{2}}$断路",
+  "answerText": "分析：首先根据电路的连接方式以及灯泡的发光情况大致判断出是短路还是断路，然后根据电压表的示数判断出具体的问题所在．\n解答：解：由图知，两灯串联；有一只灯泡发光说明电路是连通的，即两灯不可能发生断路（排除C、D）；\n电压表测量的是灯$\\mathrm{L_{1}}$两端的电压，其示数为$6\\,\\mathrm{V}$（即电源电压），说明灯$\\mathrm{L_{1}}$不可能被短路（否则电压表示数为0，排除A）；\n当灯$\\mathrm{L_{2}}$短路时，此时只有$\\mathrm{L_{1}}$连入电路，加在$\\mathrm{L_{1}}$两端的电压即为电源电压，符合题意；\n故选B．\n点评：本题考查了用电路故障的判断．若在串联电路中，电压表测其中一个灯的电压时，与电源电压相等了，则是这个灯断路或另一个灯短路了．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160126843987705/SYS201310281601268439877011_ST/images0.png",
+      "local": "images/ef/ef7909a39f1726b880bc6d227af8bcc7ff6fed5e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5fb8fd857e6b327ff6b41c608edbe997",
+  "textHash": "49f22c3acdad1fdeac11",
+  "crawledAt": "2026-12-12T10:05:47.662Z"
+}

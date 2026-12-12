@@ -1,0 +1,45 @@
+{
+  "id": "e370deebb75657653dc098a8c432c190",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>现有一边长为$IA=20\\,\\mathrm{cm}$的立方体物块A，放于底面积为$0.2\\,\\mathrm{m}2$的圆柱形盛水容器中，如图甲所示，把一个质量为4kgB轻放于A上，静止后恰好浸没入水中，如图乙所示．（已知A的密度为$\\rho A=0.5\\times 103\\,\\mathrm{kg/m}3$ ， 取$g=10\\,\\mathrm{N/kg}$）求： <br><img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_ST/SYS201702111819069116783427_ST.001.jpeg\" width=\"271\" height=\"89\"><br>（1）甲图中物体A受到的浮力；<br>（2）把B从A上取走稳定后（如图丙所示），A浮出水面的体积；<br>（3）把B从A上取走稳定后，水对容器底部压强改变了多少．</p>",
+  "options": [],
+  "answer": "<br>（1）解：甲图中的A漂浮，故此时浮力等于自身的重力： </p><p>故$F_{\\text{浮}}=G=\\rho AgV$排$=0.5\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}\\times 0.2\\,\\mathrm{m}\\times 0.2\\,\\mathrm{m}=40\\,\\mathrm{N}$</p><p>答：甲图中物体A受到的浮力是$40\\,\\mathrm{N}$；</p><p><br>（2）解：此时物体A漂浮，即$F_{\\text{浮}}=G=\\rho AgV$排</p><p>故$V_{\\text{排}}=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_DA/SYS201702111819069116783427_DA.001.png\" width=\"27\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_DA/SYS201702111819069116783427_DA.002.png\" width=\"129\" height=\"35\" class=\"math-img\"> $=0.004\\,\\mathrm{m}3$</p><p>答：把B从A上取走稳定后（如图丙所示），A浮出水面的体积$0.004\\,\\mathrm{m}3$；</p><p><br>（3）解：假设液面的高度变化为$\\Delta h$，原来水深为h，容器底面积为S，由于水的总量保持不变，故 </p><p>hS﹣$VA=$（h﹣$\\Delta h$）S﹣V排</p><p>化简可得：$\\Delta h=VA$﹣ <img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_DA/SYS201702111819069116783427_DA.003.png\" width=\"19\" height=\"35\" class=\"math-img\"> $=0.02\\,\\mathrm{m}$；</p><p>压强变化量：$\\Delta p=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h=1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.02\\,\\mathrm{m}=200\\,\\mathrm{Pa}$；</p><p>答：把B从A上取走稳定后，水对容器底部压强改变了$200\\,\\mathrm{Pa}$",
+  "analysis": "【解析】（1）漂浮时，浮力等于自身的重力，据此分析即可计算；（2）据（1）知道浮力，而后结合阿基米德原理分析即可得出排开液体的体积；（3）据液面的高度变化，结合液体内部压强的计算公式分析即可计算．<br>【考点精析】认真审题，首先需要了解液体的压强的计算(液体内部压强的公式：$p=\\rho gh$ $\\rho$指密度,单位$kg/m3,g=9.8\\,\\mathrm{N/kg}$, h指深度,单位:m,压强单位(Pa) 注意：h 指液体的深度，即某点到液面的距离)，还要掌握物体的浮沉条件及其应用(物体的浮沉条件：浸没在液体中的物体 F浮＞G 时上浮，F浮 $=$ G 时悬浮，F浮 ＜G 时下沉．物体浮沉条件的应用举例：（1）轮船（2）潜水艇（3）气球（4）飞艇、热气（5）密度计（密度计的刻度是从上到下刻度变大，刻度不均匀，且刻度无单位．）)的相关知识才是答题的关键．</p>",
+  "answerIsImage": false,
+  "stemText": "现有一边长为$IA=20\\,\\mathrm{cm}$的立方体物块A，放于底面积为$0.2\\,\\mathrm{m}2$的圆柱形盛水容器中，如图甲所示，把一个质量为4kgB轻放于A上，静止后恰好浸没入水中，如图乙所示．（已知A的密度为$\\rho A=0.5\\times 103\\,\\mathrm{kg/m}3$ ， 取$g=10\\,\\mathrm{N/kg}$）求： \n[图]\n（1）甲图中物体A受到的浮力；\n（2）把B从A上取走稳定后（如图丙所示），A浮出水面的体积；\n（3）把B从A上取走稳定后，水对容器底部压强改变了多少．",
+  "answerText": "（1）解：甲图中的A漂浮，故此时浮力等于自身的重力： \n故$F_{\\text{浮}}=G=\\rho AgV$排$=0.5\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}\\times 0.2\\,\\mathrm{m}\\times 0.2\\,\\mathrm{m}=40\\,\\mathrm{N}$\n答：甲图中物体A受到的浮力是$40\\,\\mathrm{N}$；\n（2）解：此时物体A漂浮，即$F_{\\text{浮}}=G=\\rho AgV$排\n故$V_{\\text{排}}=$ [图] $=$ [图] $=0.004\\,\\mathrm{m}3$\n答：把B从A上取走稳定后（如图丙所示），A浮出水面的体积$0.004\\,\\mathrm{m}3$；\n（3）解：假设液面的高度变化为$\\Delta h$，原来水深为h，容器底面积为S，由于水的总量保持不变，故 \nhS﹣$VA=$（h﹣$\\Delta h$）S﹣V排\n化简可得：$\\Delta h=VA$﹣ [图] $=0.02\\,\\mathrm{m}$；\n压强变化量：$\\Delta p=\\rho _{\\text{水}}\\,\\mathrm{g}\\Delta h=1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.02\\,\\mathrm{m}=200\\,\\mathrm{Pa}$；\n答：把B从A上取走稳定后，水对容器底部压强改变了$200\\,\\mathrm{Pa}$ 【解析】（1）漂浮时，浮力等于自身的重力，据此分析即可计算；（2）据（1）知道浮力，而后结合阿基米德原理分析即可得出排开液体的体积；（3）据液面的高度变化，结合液体内部压强的计算公式分析即可计算．\n【考点精析】认真审题，首先需要了解液体的压强的计算(液体内部压强的公式：$p=\\rho gh$ $\\rho$指密度,单位$kg/m3,g=9.8\\,\\mathrm{N/kg}$, h指深度,单位:m,压强单位(Pa) 注意：h 指液体的深度，即某点到液面的距离)，还要掌握物体的浮沉条件及其应用(物体的浮沉条件：浸没在液体中的物体 F浮＞G 时上浮，F浮 $=$ G 时悬浮，F浮 ＜G 时下沉．物体浮沉条件的应用举例：（1）轮船（2）潜水艇（3）气球（4）飞艇、热气（5）密度计（密度计的刻度是从上到下刻度变大，刻度不均匀，且刻度无单位．）)的相关知识才是答题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_ST/SYS201702111819069116783427_ST.001.jpeg",
+      "local": "images/d7/d7be3633a719eaa006ae3d5b9111761fd7559e86.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_DA/SYS201702111819069116783427_DA.001.png",
+      "local": "images/62/620be2f2a5f0a2dd0b79a2c2cadaed97ce78da17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_DA/SYS201702111819069116783427_DA.002.png",
+      "local": "images/0f/0f63ea28e8424dffd0e91c3e5624eece4fed7ba3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/18/f88920bd/SYS201702111819069116783427_DA/SYS201702111819069116783427_DA.003.png",
+      "local": "images/82/82b7bf2a557fe2422efb4e002a8f2e254356c2fc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e370deebb75657653dc098a8c432c190",
+  "textHash": "bd134a6276ce0306ca20",
+  "crawledAt": "2026-12-12T08:55:45.774Z"
+}

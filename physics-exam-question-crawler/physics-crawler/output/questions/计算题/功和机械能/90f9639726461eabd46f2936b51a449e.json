@@ -1,0 +1,61 @@
+{
+  "id": "90f9639726461eabd46f2936b51a449e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>装卸工人用如图所示的滑轮组匀速提升质量为100㎏的货物，所用的拉力F为$550\\,\\mathrm{N}$，绳子自由端在$50\\,\\mathrm{s}$内被拉下$2\\,\\mathrm{m}$，在此过程中求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_ST/SYS201708151334473926481982_ST.001.png\" width=\"78\" height=\"123\"><br>（1）拉力F所做的功和功率；<br>（2）滑轮组的机械效率；<br>（3）请简要回答动滑轮重力大小对滑轮组的机械效率有何影响？ （g取$10\\,\\mathrm{N}/$㎏，不计绳重及滑轮摩擦）</p>",
+  "options": [],
+  "answer": "<br>（1）解：拉力做的功$W_{\\text{总}}=FS=550\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=1100\\,\\mathrm{J}$， </p><p>功率P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.001.png\" width=\"14\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.002.png\" width=\"35\" height=\"32\" class=\"math-img\"> $=22\\,\\mathrm{W}$．</p><p>答：拉力F所做的功为$1100\\,\\mathrm{J}$，功率为$22\\,\\mathrm{W}$．</p><p><br>（2）解：克服物体重力所做的有用功$W_{\\text{有用}}=Gh=mgh=100\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.003.png\" width=\"20\" height=\"32\" class=\"math-img\"> $=1000\\,\\mathrm{J}$， </p><p>滑轮组的机械效率$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.004.png\" width=\"33\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.005.png\" width=\"35\" height=\"32\" class=\"math-img\"> $\\times 100\\%\\approx 91\\%$．</p><p>答：滑轮组的机械效率为91%</p><p><br>（3）解：当物体重力一定时，根据公式$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.004.png\" width=\"33\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.006.png\" width=\"61\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.007.png\" width=\"43\" height=\"35\" class=\"math-img\"> 可知动滑轮的重力越小，滑轮组的机械效率就越高",
+  "analysis": "【解析】（1）已知拉力的大小和拉力移动的距离，根据公式$W=FS$可求拉力做的总功，还知道做功的时间，根据公式P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.001.png\" width=\"14\" height=\"32\" class=\"math-img\"> 可求拉力的功率．（2）已知动滑轮上绳子的段数和绳子自由端移动的距离以及物体的质量，根据公式$W=Gh$可求克服物体重力做的有用功，有用功与总功的比值就是滑轮组的机械效率．（3）根据滑轮组机械效率的推导公式$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.004.png\" width=\"33\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.006.png\" width=\"61\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.007.png\" width=\"43\" height=\"35\" class=\"math-img\"> 可知动滑轮重力大小对滑轮组的机械效率影响．<br>【考点精析】利用功的计算和滑轮（组）的机械效率对题目进行判断即可得到答案，需要熟知功的计算公式：W $=$ F S；F 表示力，单位：牛( N ) ． S 表示距离，单位：米（m）W表示功， 功的单位就是牛$\\cdot$ 米 ． 叫作焦耳．即：1 J $=$ $1\\,\\mathrm{N}\\cdot m$；关于滑轮组机械效率的计算：W有用 $=$ $G\\cdot h$；W总 $=$ $F\\cdot s$； s $=$ $n\\cdot h$ （1）$\\eta =W$有用 / W总 （$2)\\eta =$ W有用 / W总 $=$ Gh/Fs $=$ Gh/nFh $=$ G/(nF)．</p>",
+  "answerIsImage": false,
+  "stemText": "装卸工人用如图所示的滑轮组匀速提升质量为100㎏的货物，所用的拉力F为$550\\,\\mathrm{N}$，绳子自由端在$50\\,\\mathrm{s}$内被拉下$2\\,\\mathrm{m}$，在此过程中求： [图]\n（1）拉力F所做的功和功率；\n（2）滑轮组的机械效率；\n（3）请简要回答动滑轮重力大小对滑轮组的机械效率有何影响？ （g取$10\\,\\mathrm{N}/$㎏，不计绳重及滑轮摩擦）",
+  "answerText": "（1）解：拉力做的功$W_{\\text{总}}=FS=550\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=1100\\,\\mathrm{J}$， \n功率P= [图] $=$ [图] $=22\\,\\mathrm{W}$．\n答：拉力F所做的功为$1100\\,\\mathrm{J}$，功率为$22\\,\\mathrm{W}$．\n（2）解：克服物体重力所做的有用功$W_{\\text{有用}}=Gh=mgh=100\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times$ [图] $=1000\\,\\mathrm{J}$， \n滑轮组的机械效率$\\eta =$ [图] $=$ [图] $\\times 100\\%\\approx 91\\%$．\n答：滑轮组的机械效率为91%\n（3）解：当物体重力一定时，根据公式$\\eta =$ [图] $=$ [图] $=$ [图] 可知动滑轮的重力越小，滑轮组的机械效率就越高 【解析】（1）已知拉力的大小和拉力移动的距离，根据公式$W=FS$可求拉力做的总功，还知道做功的时间，根据公式P= [图] 可求拉力的功率．（2）已知动滑轮上绳子的段数和绳子自由端移动的距离以及物体的质量，根据公式$W=Gh$可求克服物体重力做的有用功，有用功与总功的比值就是滑轮组的机械效率．（3）根据滑轮组机械效率的推导公式$\\eta =$ [图] $=$ [图] $=$ [图] 可知动滑轮重力大小对滑轮组的机械效率影响．\n【考点精析】利用功的计算和滑轮（组）的机械效率对题目进行判断即可得到答案，需要熟知功的计算公式：W $=$ F S；F 表示力，单位：牛( N ) ． S 表示距离，单位：米（m）W表示功， 功的单位就是牛$\\cdot$ 米 ． 叫作焦耳．即：1 J $=$ $1\\,\\mathrm{N}\\cdot m$；关于滑轮组机械效率的计算：W有用 $=$ $G\\cdot h$；W总 $=$ $F\\cdot s$； s $=$ $n\\cdot h$ （1）$\\eta =W$有用 / W总 （$2)\\eta =$ W有用 / W总 $=$ Gh/Fs $=$ Gh/nFh $=$ G/(nF)．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_ST/SYS201708151334473926481982_ST.001.png",
+      "local": "images/0d/0d25686903467d6c849b790d00cedde169447071.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.001.png",
+      "local": "images/35/35aebdfa41f5b3e740d8eb24bdc9acbcb8d3ec6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.002.png",
+      "local": "images/33/33ab5bfd74be79911175ee76a45846d3ec9da53a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.003.png",
+      "local": "images/15/153380c2ab34e89bfd2dfeaf48b881a213fe509c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.004.png",
+      "local": "images/28/281060f6a80fb4ebf699dbf235c1b283aa5662f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.005.png",
+      "local": "images/89/892e28edaf2858a853aee58027e458508be6ca0d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.006.png",
+      "local": "images/ce/cec4dd2cdb4e130234a5c8f8332a371558aca5f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/13/63c6916d/SYS201708151334473926481982_DA/SYS201708151334473926481982_DA.007.png",
+      "local": "images/4b/4b74e78b6ab78595f6585e86d3eefd32f7a0a796.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_90f9639726461eabd46f2936b51a449e",
+  "textHash": "c01e9b8db2e8bc4917cf",
+  "crawledAt": "2026-12-12T09:53:01.886Z"
+}

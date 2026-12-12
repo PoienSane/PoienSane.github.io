@@ -1,0 +1,33 @@
+{
+  "id": "bb1d011cf19a79e78975b52919ab765e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "19．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201705/235/563522ec.png\">如图所示，已知$R_{1}=R_{2}$，当开关$\\mathrm{S_{1}}$闭合、开关S掷到2时，电压表与电流表的示数分别为$\\mathrm{U_{1}}$和$\\mathrm{I_{1}}$，当开关$\\mathrm{S_{1}}$断开、开关S由2掷到1的同时，将滑动变阻器的滑片移到最左端，电压表与电流表的示数分别为$\\mathrm{U_{2}}$和$\\mathrm{I_{2}}$，则以下判断正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td>$\\mathrm{U_{1}}$＞$\\mathrm{U_{2}}$，$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$</td><td></td><td>B．</td><td>$\\mathrm{U_{1}}$＜$\\mathrm{U_{2}}$，$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$</td><td></td><td>C．</td><td>$U_{1}=U_{2}$，$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$</td><td></td><td>D．</td><td>$\\mathrm{U_{1}}$＜$\\mathrm{U_{2}}$，$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> （1）分析电路结构，确定各电路元件的连接方式，确定各电表所测量的量；<br>（2）根据各电表所测量的量，根据串并联电路的特点和欧姆定律分析答题．</p><p><b>解答</b> 解：由电路图知当开关$\\mathrm{S_{1}}$闭合、开关S掷到2时，电阻$\\mathrm{R_{0}}$与电阻$\\mathrm{R_{2}}$并联，电压表被短路，示数为$U_{1}=0$，电流表测干路电路电流；示数为$I_{1}=I_{0}+I_{R2}=\\frac{U}{{R}_{0}}$+$\\frac{U}{{R}_{2}}$；<br>当开关$\\mathrm{S_{1}}$断开、开关S由2掷到1的同时，将滑动变阻器的滑片移到最左端时，电路中只有$\\mathrm{R_{1}}$连入，电压表测电阻$\\mathrm{R_{1}}$两端的电压；则示数$U_{2}=U$，所以$\\mathrm{U_{1}}$＜$\\mathrm{U_{2}}$；<br>电流表测$\\mathrm{R_{1}}$的电流；示数$I_{2}=I_{R1}=\\frac{U}{{R}_{1}}$；已知$R_{1}=R_{2}$，则$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$．<br>故选B．</p><p><b>点评</b> 本题考查了串并联电路的特点和欧姆定律的灵活运用，关键是电表所测电路元件的判断和开关闭合、断开时电路连接方式的辨别．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "19．[图]如图所示，已知$R_{1}=R_{2}$，当开关$\\mathrm{S_{1}}$闭合、开关S掷到2时，电压表与电流表的示数分别为$\\mathrm{U_{1}}$和$\\mathrm{I_{1}}$，当开关$\\mathrm{S_{1}}$断开、开关S由2掷到1的同时，将滑动变阻器的滑片移到最左端，电压表与电流表的示数分别为$\\mathrm{U_{2}}$和$\\mathrm{I_{2}}$，则以下判断正确的是（ ） | A． | $\\mathrm{U_{1}}$＞$\\mathrm{U_{2}}$，$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$ | | B． | $\\mathrm{U_{1}}$＜$\\mathrm{U_{2}}$，$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$ | | C． | $U_{1}=U_{2}$，$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$ | | D． | $\\mathrm{U_{1}}$＜$\\mathrm{U_{2}}$，$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$ |",
+  "answerText": "分析 （1）分析电路结构，确定各电路元件的连接方式，确定各电表所测量的量；\n（2）根据各电表所测量的量，根据串并联电路的特点和欧姆定律分析答题．\n解答 解：由电路图知当开关$\\mathrm{S_{1}}$闭合、开关S掷到2时，电阻$\\mathrm{R_{0}}$与电阻$\\mathrm{R_{2}}$并联，电压表被短路，示数为$U_{1}=0$，电流表测干路电路电流；示数为$I_{1}=I_{0}+I_{R2}=\\frac{U}{{R}_{0}}$+$\\frac{U}{{R}_{2}}$；\n当开关$\\mathrm{S_{1}}$断开、开关S由2掷到1的同时，将滑动变阻器的滑片移到最左端时，电路中只有$\\mathrm{R_{1}}$连入，电压表测电阻$\\mathrm{R_{1}}$两端的电压；则示数$U_{2}=U$，所以$\\mathrm{U_{1}}$＜$\\mathrm{U_{2}}$；\n电流表测$\\mathrm{R_{1}}$的电流；示数$I_{2}=I_{R1}=\\frac{U}{{R}_{1}}$；已知$R_{1}=R_{2}$，则$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$．\n故选B．\n点评 本题考查了串并联电路的特点和欧姆定律的灵活运用，关键是电表所测电路元件的判断和开关闭合、断开时电路连接方式的辨别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201705/235/563522ec.png",
+      "local": "images/a1/a1549c2a0f4b993a927978e35f9a3ad79e5f61d6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bb1d011cf19a79e78975b52919ab765e",
+  "textHash": "9944dcdd3184d42a9a95",
+  "crawledAt": "2026-12-12T08:40:38.148Z"
+}

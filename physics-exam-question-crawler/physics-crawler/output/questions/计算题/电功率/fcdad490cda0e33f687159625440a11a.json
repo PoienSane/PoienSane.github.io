@@ -1,0 +1,37 @@
+{
+  "id": "fcdad490cda0e33f687159625440a11a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>上海世博会的石油馆因外形酷似水立方，因此被称为“油立方”．据介绍，“油立方”使用了33万个点光源，一个点光源有6个LED，石油馆灯光工程整体耗电功率380千瓦．<br>（1）在世博会场馆试亮灯时，石油馆被要求推迟半个小时点亮．按此推算可节约多少电能？<br>（2）如果这些电能全部是通过燃烧无烟煤来获得的，则可以节约无烟煤多少kg？（$q_{\\text{无烟煤}}=3.4\\times 10^{7}\\,\\mathrm{J/kg}$，计算结果保留到小数点后一位）</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）节约的电能为：$W=Pt=380\\,\\mathrm{kW}\\times 0.5\\,\\mathrm{h}=190\\,\\mathrm{kW}$?h；<br>（2）节约的能量为：$Q=W=190\\,\\mathrm{kW}$?$h=190\\times 3.6\\times 10^{6}\\,\\mathrm{J}=6.84\\times 10^{8}\\,\\mathrm{J}$，<br>根据$Q=qm$，<br>则节约的无烟煤质量为：m=<img src=\"https://thumb.zyjl.cn/pic5/latex/177048.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/511095.png\">$=20.1\\,\\mathrm{kg}$；<br>答：（1）在世博会场馆试亮灯时，石油馆被要求推迟半个小时点亮．按此推算可节约$6.84\\times 10^{8}\\,\\mathrm{J}$电能；<br>（2）如果这些电能全部是通过燃烧无烟煤来获得的，则可以节约无烟煤$20.1\\,\\mathrm{kg}$．<br>分析：（1）已知石油馆灯光工程整体耗电功率和时间，利用$W=Pt$计算节约的电能；<br>（2）已知无烟煤热值和节约的电能，利用$W=Q=qm$变形计算．<br>点评：本题是一道电学与热学的综合应用题．与生活相连，加强了学生的节能环保意识．注意计算时的单位变换要正确．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "上海世博会的石油馆因外形酷似水立方，因此被称为“油立方”．据介绍，“油立方”使用了33万个点光源，一个点光源有6个LED，石油馆灯光工程整体耗电功率380千瓦．\n（1）在世博会场馆试亮灯时，石油馆被要求推迟半个小时点亮．按此推算可节约多少电能？\n（2）如果这些电能全部是通过燃烧无烟煤来获得的，则可以节约无烟煤多少kg？（$q_{\\text{无烟煤}}=3.4\\times 10^{7}\\,\\mathrm{J/kg}$，计算结果保留到小数点后一位）",
+  "answerText": "解：（1）节约的电能为：$W=Pt=380\\,\\mathrm{kW}\\times 0.5\\,\\mathrm{h}=190\\,\\mathrm{kW}$?h；\n（2）节约的能量为：$Q=W=190\\,\\mathrm{kW}$?$h=190\\times 3.6\\times 10^{6}\\,\\mathrm{J}=6.84\\times 10^{8}\\,\\mathrm{J}$，\n根据$Q=qm$，\n则节约的无烟煤质量为：m=[图]$=$[图]$=20.1\\,\\mathrm{kg}$；\n答：（1）在世博会场馆试亮灯时，石油馆被要求推迟半个小时点亮．按此推算可节约$6.84\\times 10^{8}\\,\\mathrm{J}$电能；\n（2）如果这些电能全部是通过燃烧无烟煤来获得的，则可以节约无烟煤$20.1\\,\\mathrm{kg}$．\n分析：（1）已知石油馆灯光工程整体耗电功率和时间，利用$W=Pt$计算节约的电能；\n（2）已知无烟煤热值和节约的电能，利用$W=Q=qm$变形计算．\n点评：本题是一道电学与热学的综合应用题．与生活相连，加强了学生的节能环保意识．注意计算时的单位变换要正确．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177048.png",
+      "local": "images/ba/ba424e6a4c6c4d756b7619d5a3f96f7ec01426b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511095.png",
+      "local": "images/5f/5fa8ac745a44c87e96edd811e7f2839aa3776aa6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fcdad490cda0e33f687159625440a11a",
+  "textHash": "19b2c4f1ea9cb3974420",
+  "crawledAt": "2026-12-12T09:31:13.045Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "002785d98b95353b32639a4b7132900a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一台抽水机功率是10千瓦，用它来抽水灌田，1分钟能将$7\\times 10^{4}$牛的水提到6米的水渠里，抽水机所做的功为________，它的机械效率为________．</p>",
+  "options": [],
+  "answer": "$4.2\\times 10^{5}\\,\\mathrm{J}$ 70%",
+  "analysis": "分析：（1）已知1分钟所抽水的质量和水被抽的高度，根据$W=Gh$求出抽水机所做的有用功；<br>（2）已知抽水机功率和工作时间，根据$W=Pt$求出抽水机所消耗的电能，即为总功；根据效率公式求出它的机械效率．<br>解答：（1）抽水机所做的功：<br>$W_{\\text{有}}=Gh=7\\times 10^{4}\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=4.2\\times 10^{5}\\,\\mathrm{J}$；<br>（2）抽水机所消耗的电能：<br>$W_{\\text{总}}=Pt=10\\times 1000\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=6\\times 10^{5}\\,\\mathrm{J}$；<br>它的机械效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177209.png\">$\\times 100\\%=70\\%$．<br>故答案为：$4.2\\times 10^{5}\\,\\mathrm{J}$；70%．<br>点评：本题考查功的计算和机械效率的计算，正确理解有用功和总功是解题的关键．",
+  "answerIsImage": false,
+  "stemText": "一台抽水机功率是10千瓦，用它来抽水灌田，1分钟能将$7\\times 10^{4}$牛的水提到6米的水渠里，抽水机所做的功为________，它的机械效率为________．",
+  "answerText": "$4.2\\times 10^{5}\\,\\mathrm{J}$ 70% 分析：（1）已知1分钟所抽水的质量和水被抽的高度，根据$W=Gh$求出抽水机所做的有用功；\n（2）已知抽水机功率和工作时间，根据$W=Pt$求出抽水机所消耗的电能，即为总功；根据效率公式求出它的机械效率．\n解答：（1）抽水机所做的功：\n$W_{\\text{有}}=Gh=7\\times 10^{4}\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=4.2\\times 10^{5}\\,\\mathrm{J}$；\n（2）抽水机所消耗的电能：\n$W_{\\text{总}}=Pt=10\\times 1000\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=6\\times 10^{5}\\,\\mathrm{J}$；\n它的机械效率：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=70\\%$．\n故答案为：$4.2\\times 10^{5}\\,\\mathrm{J}$；70%．\n点评：本题考查功的计算和机械效率的计算，正确理解有用功和总功是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18755.png",
+      "local": "images/8a/8af67f68daf3310c62ff08da7b5a13543f64b2b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177209.png",
+      "local": "images/b8/b85f1f960633577be31a7c28cabfa61c91f8de59.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_002785d98b95353b32639a4b7132900a",
+  "textHash": "ce0443eddb050b2bb836",
+  "crawledAt": "2026-12-12T09:14:43.003Z"
+}

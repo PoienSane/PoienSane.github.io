@@ -1,0 +1,49 @@
+{
+  "id": "ca117519bd6f5058a9455f98cf346d05",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小红设计了如图所示的电路。实验时已知R1为$4\\,\\mathrm{\\Omega }$．在闭合S的情况下，断开S1时电压表的读数是$2.0\\,\\mathrm{V}$，当再闭合S1时电压表的读数是$3\\,\\mathrm{V}$．则被测电阻R2的阻值是_____；此时，$10\\,\\mathrm{s}$内整个电路产生_____J的热量。</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_ST/SYS201901041636093821260868_ST.001.png\" width=\"113\" height=\"83\"></p>",
+  "options": [],
+  "answer": "$2\\,\\mathrm{\\Omega }$ 22.5",
+  "analysis": "【解析】当开关S闭合、S1断开时，两电阻串联，电压表测R1两端的电压，<br>串联电路中各处的电流相等，<br>根据欧姆定律可得，电路中的电流：<br><img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.001.png\" width=\"191\" height=\"45\">.</p><p>当两个开关都闭合时，R2处于短路状态，电路中只有R1，电压表测电源的电压，<br>所以电源的电压：$U=3\\,\\mathrm{V}$，因串联电路中总电压等于各分电压之和，<br>所以，当开关S闭合、S1断开时，R2两端的电压：<br><img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.002.png\" width=\"184\" height=\"24\">，<br>则被测电阻R2的阻值：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.003.png\" width=\"144\" height=\"45\">.</p><p>当两个开关都闭合时，R2处于短路状态，电路中只有R1，<br>则10 s内整个电路产生的热量：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.004.png\" width=\"201\" height=\"48\">.</p>",
+  "answerIsImage": false,
+  "stemText": "小红设计了如图所示的电路。实验时已知R1为$4\\,\\mathrm{\\Omega }$．在闭合S的情况下，断开S1时电压表的读数是$2.0\\,\\mathrm{V}$，当再闭合S1时电压表的读数是$3\\,\\mathrm{V}$．则被测电阻R2的阻值是_____；此时，$10\\,\\mathrm{s}$内整个电路产生_____J的热量。\n[图]",
+  "answerText": "$2\\,\\mathrm{\\Omega }$ 22.5 【解析】当开关S闭合、S1断开时，两电阻串联，电压表测R1两端的电压，\n串联电路中各处的电流相等，\n根据欧姆定律可得，电路中的电流：\n[图].\n当两个开关都闭合时，R2处于短路状态，电路中只有R1，电压表测电源的电压，\n所以电源的电压：$U=3\\,\\mathrm{V}$，因串联电路中总电压等于各分电压之和，\n所以，当开关S闭合、S1断开时，R2两端的电压：\n[图]，\n则被测电阻R2的阻值：\n[图].\n当两个开关都闭合时，R2处于短路状态，电路中只有R1，\n则10 s内整个电路产生的热量：\n[图].",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_ST/SYS201901041636093821260868_ST.001.png",
+      "local": "images/27/2777b87e70d06cc4ed5778da164b719a245b8b63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.001.png",
+      "local": "images/f6/f62ebc6fa0f32de27ec5172fd983d8bcb5d736fe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.002.png",
+      "local": "images/06/061b4236c2b7146a09e5ab08f80cd160bd3083fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.003.png",
+      "local": "images/7e/7e879699bc44e353bfed61a1f8958d7ba2f61624.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/01/04/16/116007d0/SYS201901041636093821260868_DA/SYS201901041636093821260868_DA.004.png",
+      "local": "images/ce/ce2fe8ab4327fcce03ba026e3f5299fa6baf4ff6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ca117519bd6f5058a9455f98cf346d05",
+  "textHash": "ccef4b6f199d90f2b947",
+  "crawledAt": "2026-12-12T09:30:22.968Z"
+}

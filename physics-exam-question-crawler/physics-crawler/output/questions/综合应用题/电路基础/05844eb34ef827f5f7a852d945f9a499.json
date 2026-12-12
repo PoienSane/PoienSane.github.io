@@ -1,0 +1,33 @@
+{
+  "id": "05844eb34ef827f5f7a852d945f9a499",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，电源电压恒为$8\\,\\mathrm{V}$，灯泡L上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，已知滑动变阻器R的最大电阻为$20\\,\\mathrm{\\Omega }$，电压表的量程为$0-15\\,\\mathrm{V}$。若灯泡电阻恒定不变，开关S闭合时：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/0778d3d0/SYS201712301435363243606353_ST/SYS201712301435363243606353_ST.001.png\" width=\"136\" height=\"99\"></p><p>(1)当滑动变阻器接入电路电阻为多大时，灯泡L正常发光?</p><p>(2)当滑动变阻器滑片调到某一位置时，电压表示数为$4\\,\\mathrm{V}$，此时灯泡L的实际电功率多大?(计算结果保留两位小数)</p><p>(3)在不超过灯泡额定功率的情况下，灯泡的实际可调节的功率范围多大?</p>",
+  "options": [],
+  "answer": "($1)4\\,\\mathrm{\\Omega }$ (2) $1.33\\,\\mathrm{W}$ ($3)0.75\\,\\mathrm{W}--3\\,\\mathrm{W}$",
+  "analysis": "【解析】由电路图可知，灯泡L与滑动变阻器串联，电压表测L两端的电压。</p><p>（1）因串联电路中各处的电流相等，且灯泡正常发光，所以，由$P=UI$可得，电路中的电流：$I=PL/UL=3\\,\\mathrm{W}/6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$，因串联电路中总电压等于各分电压之和，所以，滑动变阻器两端的电压：UR $=U_{\\text{总}}-UL=8\\,\\mathrm{V}-6\\,\\mathrm{V}=2\\,\\mathrm{V}$，</p><p>由$I=U/R$可得，滑动变阻器接入电路的电阻：$R=UR/I=2\\,\\mathrm{V}/0.5\\,\\mathrm{A}=4\\,\\mathrm{\\Omega }$；</p><p>（2）灯泡的电阻：RL $=UL/I=6\\,\\mathrm{V}/0.5\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$，当电压表示数为$4\\,\\mathrm{V}$时，灯泡L的实际电功率：P实 $=U$实$2/RL=(4\\,\\mathrm{V})2/12\\,\\mathrm{\\Omega }\\approx 1.33\\,\\mathrm{W}$；</p><p>（3）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，灯泡的实际功</p><p>率最小，因串联电路中总电阻等于各分电阻之和，</p><p>所以，电路中的最小电流：$I_{\\text{小}}=U/RL+R_{\\text{大}}=8\\,\\mathrm{V}/12\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=0.25\\,\\mathrm{A}$，</p><p>灯泡的最小实际功率：PL小 $=I$小 2RL $=$（$0.25\\,\\mathrm{A}$）$2\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$，</p><p>灯泡的最大实际功率和额定功率相等，即为$3\\,\\mathrm{W}$，则灯泡的实际可调节的功率范围为$0.75\\,\\mathrm{W}$～$3\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压恒为$8\\,\\mathrm{V}$，灯泡L上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，已知滑动变阻器R的最大电阻为$20\\,\\mathrm{\\Omega }$，电压表的量程为$0-15\\,\\mathrm{V}$。若灯泡电阻恒定不变，开关S闭合时：\n[图]\n(1)当滑动变阻器接入电路电阻为多大时，灯泡L正常发光?\n(2)当滑动变阻器滑片调到某一位置时，电压表示数为$4\\,\\mathrm{V}$，此时灯泡L的实际电功率多大?(计算结果保留两位小数)\n(3)在不超过灯泡额定功率的情况下，灯泡的实际可调节的功率范围多大?",
+  "answerText": "($1)4\\,\\mathrm{\\Omega }$ (2) $1.33\\,\\mathrm{W}$ ($3)0.75\\,\\mathrm{W}--3\\,\\mathrm{W}$ 【解析】由电路图可知，灯泡L与滑动变阻器串联，电压表测L两端的电压。\n（1）因串联电路中各处的电流相等，且灯泡正常发光，所以，由$P=UI$可得，电路中的电流：$I=PL/UL=3\\,\\mathrm{W}/6\\,\\mathrm{V}=0.5\\,\\mathrm{A}$，因串联电路中总电压等于各分电压之和，所以，滑动变阻器两端的电压：UR $=U_{\\text{总}}-UL=8\\,\\mathrm{V}-6\\,\\mathrm{V}=2\\,\\mathrm{V}$，\n由$I=U/R$可得，滑动变阻器接入电路的电阻：$R=UR/I=2\\,\\mathrm{V}/0.5\\,\\mathrm{A}=4\\,\\mathrm{\\Omega }$；\n（2）灯泡的电阻：RL $=UL/I=6\\,\\mathrm{V}/0.5\\,\\mathrm{A}=12\\,\\mathrm{\\Omega }$，当电压表示数为$4\\,\\mathrm{V}$时，灯泡L的实际电功率：P实 $=U$实$2/RL=(4\\,\\mathrm{V})2/12\\,\\mathrm{\\Omega }\\approx 1.33\\,\\mathrm{W}$；\n（3）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，灯泡的实际功\n率最小，因串联电路中总电阻等于各分电阻之和，\n所以，电路中的最小电流：$I_{\\text{小}}=U/RL+R_{\\text{大}}=8\\,\\mathrm{V}/12\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=0.25\\,\\mathrm{A}$，\n灯泡的最小实际功率：PL小 $=I$小 2RL $=$（$0.25\\,\\mathrm{A}$）$2\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$，\n灯泡的最大实际功率和额定功率相等，即为$3\\,\\mathrm{W}$，则灯泡的实际可调节的功率范围为$0.75\\,\\mathrm{W}$～$3\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/0778d3d0/SYS201712301435363243606353_ST/SYS201712301435363243606353_ST.001.png",
+      "local": "images/ec/ec091a0036adc0ce5cb377ecb080c7250101b8b7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_05844eb34ef827f5f7a852d945f9a499",
+  "textHash": "92d9744c652455f8ffb2",
+  "crawledAt": "2026-12-12T09:03:17.423Z"
+}

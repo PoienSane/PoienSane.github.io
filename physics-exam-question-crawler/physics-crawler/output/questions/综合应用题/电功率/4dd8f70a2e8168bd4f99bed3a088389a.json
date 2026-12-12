@@ -1,0 +1,73 @@
+{
+  "id": "4dd8f70a2e8168bd4f99bed3a088389a",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年北京市西城区中考二模物理试卷（带解析）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "<p>如图所示，是使用汽车打捞水下重物的示意图。汽车通过滑轮组打捞水下一个圆柱形重物，在整个打捞过程中，汽车以$0.3\\,\\mathrm{m/s}$的速度向右水平匀速运动。重物在水面下被提升的过程共用时$50\\,\\mathrm{s}$，汽车拉动绳子的功率<i>P</i>$_{1}$为$480\\,\\mathrm{W}$。重物开始露出水面到完全被打捞出水的过程共用时$10\\,\\mathrm{s}$，此过程中汽车拉动绳子的功率逐渐变大，当重物完全被打捞出水后，汽车的功率<i>P</i>$_{2}$比<i>P</i>$_{1}$增加了$120\\,\\mathrm{W}$，且滑轮组机械效率为80%。忽略水的阻力、绳重和滑轮的摩擦，<i>g</i>取$10\\,\\mathrm{N/kg}$。求：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/a3/4/zsgun1.png\"><br>（1）重物浸没在水中所受浮力； <br>（2）打捞前重物上表面受到水的压力；<br>（3）被打捞重物的密度</p>",
+  "options": [],
+  "answer": "<i>（1）重物浸没在水中所受浮力$1200\\,\\mathrm{N}$；",
+  "analysis": "（2）打捞前重物上表面受到水的压力$6\\times 10^{3}\\,\\mathrm{N}$；<br>（3）被打捞重物的密度$4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．</i></p> <p>解析<i>试题分析：（1）由汽车拉动绳子的功率和速度，根据汽车拉绳子的拉力，根据绳子的段数，分别求出重物浸没在水中和完全露出水面时，滑轮组拉动重物的力．<br>重物浸没在水中和完全露出水面进行受力分析，根据平衡条件列出等式，求出浮力大小．<br>（2）①知道浮力、水的密度、根据阿基米德原理，求出重物排开水的体积，即重物的体积．<br>②重物有三段绳子承担，重物移动的速度是绳子自由端移动速度的三分之一．<br>重物露出水面过程：知道绳子自由端的时间和速度，求出绳子自由端移动的距离，求出重物出水移动的距离，即重物的高度．<br>重物在水中浸没过程：知道绳子自由端的时间和速度，求出绳子自由端移动的距离，求出重物从开始移动，到重物刚出水面的时，重物移动的距离，即重物在水中的深度．<br>③知道重物体积和重物的高度，求出圆柱体重物的横截面积，即受力面积．<br>④知道深度、水的密度，根据压强公式求出水对重物上表面的压强．根据$F=pS$，求出压力．<br>（3）根据$3\\,\\mathrm{F}_{\\text{拉2}}=G_{\\text{物}}+G_{\\text{轮}}$求出重物和动滑轮的总重，知道机械效率，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/0a/6/x1xsa2.png\">，求出重物的重．<br>根据$G=\\rho Vg$求出物体的密度．<br>解：以动滑轮和重物为研究对象，物体出水前后受力情况如图所示<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/1/1ecjx2.png\"><br>（1） 3<i>F</i>$_{\\text{拉1}}+$<i>F</i>$_{\\text{浮}}$＝<i>G</i>$_{\\text{物}}+$<i>G</i>$_{\\text{轮}}$①<br>3<i>F</i>$_{\\text{拉2}}$＝<i>G</i>$_{\\text{物}}+$<i>G</i>$_{\\text{轮}}$ ② <br>（受力分析图和两个力的平衡方程）<br><i>F</i>$_{\\text{拉1}}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/71/a/1llpm3.png\">$1600\\,\\mathrm{N}$ ③<br><i>F</i>$_{\\text{拉2}}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/ef/6/12hqo4.png\">＝$2000\\,\\mathrm{N}$ ④ <br>由①、②、③、④式得<br><i>F</i>$_{\\text{浮}}$＝3(<i>F</i>$_{\\text{拉2}}$－<i>F</i>$_{\\text{拉1}}$) ＝$3\\times (2000\\,\\mathrm{N}$－$1600\\,\\mathrm{N}$) ＝$1200\\,\\mathrm{N}$ <br>（2） <i>V</i>$_{\\text{排}}$＝<i>V</i>$_{\\text{物}}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/a3/5/1zaxk3.png\">＝$0.12\\,\\mathrm{m^{3}}$<br>重物在水中上升高度<i>h</i>$_{1}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png\"><i>s</i>$_{1}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png\"><i>vt</i>$_{1}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png\">$\\times 0.3\\,\\mathrm{m/s}\\times 50\\,\\mathrm{s}$＝$5\\,\\mathrm{m}$<br>重物的高度<i>h</i>$_{2}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png\"><i>s</i>$_{2}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png\"><i>vt</i>$_{2}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png\">$\\times 0.3\\,\\mathrm{m/s}\\times 10\\,\\mathrm{s}$＝$1\\,\\mathrm{m}$ <br>重物的横截面积<i>S</i>＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/72/8/3ccqd1.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d3/f/1xma6.png\">＝$0.12\\,\\mathrm{m^{2}}$<br>打捞前重物上表面受水的压力<br><i>F</i>$_{\\text{压}}$＝<i>p</i>$_{\\text{水}}$<i>S</i>＝<i>r</i>$_{\\text{水}}$<i>gh</i>$_{1}$<i>S</i>＝$1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\,\\mathrm{m}\\times 0.12\\,\\mathrm{m^{2}}$＝$6\\times 10^{3}\\,\\mathrm{N}$ <br>（3） 从②式得：<i>G</i>$_{\\text{物}}+$<i>G</i>$_{\\text{轮}}$＝3<i>F</i>$_{\\text{拉2}}$＝$3\\times 2000\\,\\mathrm{N}$＝6000 N<br><i>h</i><i></i>＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/48/5/j0ll21.png\"><br><i>G</i>$_{\\text{物}}$＝<i>h</i><i></i>(<i>G</i>$_{\\text{物}}+$<i>G</i>$_{\\text{轮}}$) ＝$0.8\\times 6000$ N＝4800 N <br><i>r</i>$_{\\text{物}}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/8c/1/18kjq3.png\">＝$4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ <br>考点：力学知识综合应用<br>点评：本题是力学计算的压轴题，几乎包括了力学的各种计算．本题包括力的分析、平衡力、浮力、绳子的段数、功率、压力、液体压强、体积、速度、密度、重力、机械效率等，综合性很强，难度很大</i></p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，是使用汽车打捞水下重物的示意图。汽车通过滑轮组打捞水下一个圆柱形重物，在整个打捞过程中，汽车以$0.3\\,\\mathrm{m/s}$的速度向右水平匀速运动。重物在水面下被提升的过程共用时$50\\,\\mathrm{s}$，汽车拉动绳子的功率P$_{1}$为$480\\,\\mathrm{W}$。重物开始露出水面到完全被打捞出水的过程共用时$10\\,\\mathrm{s}$，此过程中汽车拉动绳子的功率逐渐变大，当重物完全被打捞出水后，汽车的功率P$_{2}$比P$_{1}$增加了$120\\,\\mathrm{W}$，且滑轮组机械效率为80%。忽略水的阻力、绳重和滑轮的摩擦，g取$10\\,\\mathrm{N/kg}$。求：\n[图]\n（1）重物浸没在水中所受浮力； \n（2）打捞前重物上表面受到水的压力；\n（3）被打捞重物的密度",
+  "answerText": "（1）重物浸没在水中所受浮力$1200\\,\\mathrm{N}$； （2）打捞前重物上表面受到水的压力$6\\times 10^{3}\\,\\mathrm{N}$；\n（3）被打捞重物的密度$4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n 解析试题分析：（1）由汽车拉动绳子的功率和速度，根据汽车拉绳子的拉力，根据绳子的段数，分别求出重物浸没在水中和完全露出水面时，滑轮组拉动重物的力．\n重物浸没在水中和完全露出水面进行受力分析，根据平衡条件列出等式，求出浮力大小．\n（2）①知道浮力、水的密度、根据阿基米德原理，求出重物排开水的体积，即重物的体积．\n②重物有三段绳子承担，重物移动的速度是绳子自由端移动速度的三分之一．\n重物露出水面过程：知道绳子自由端的时间和速度，求出绳子自由端移动的距离，求出重物出水移动的距离，即重物的高度．\n重物在水中浸没过程：知道绳子自由端的时间和速度，求出绳子自由端移动的距离，求出重物从开始移动，到重物刚出水面的时，重物移动的距离，即重物在水中的深度．\n③知道重物体积和重物的高度，求出圆柱体重物的横截面积，即受力面积．\n④知道深度、水的密度，根据压强公式求出水对重物上表面的压强．根据$F=pS$，求出压力．\n（3）根据$3\\,\\mathrm{F}_{\\text{拉2}}=G_{\\text{物}}+G_{\\text{轮}}$求出重物和动滑轮的总重，知道机械效率，根据$\\eta =$[图]，求出重物的重．\n根据$G=\\rho Vg$求出物体的密度．\n解：以动滑轮和重物为研究对象，物体出水前后受力情况如图所示\n[图]\n（1） 3F$_{\\text{拉1}}+$F$_{\\text{浮}}$＝G$_{\\text{物}}+$G$_{\\text{轮}}$①\n3F$_{\\text{拉2}}$＝G$_{\\text{物}}+$G$_{\\text{轮}}$ ② \n（受力分析图和两个力的平衡方程）\nF$_{\\text{拉1}}$＝[图]$1600\\,\\mathrm{N}$ ③\nF$_{\\text{拉2}}$＝[图]＝$2000\\,\\mathrm{N}$ ④ \n由①、②、③、④式得\nF$_{\\text{浮}}$＝3(F$_{\\text{拉2}}$－F$_{\\text{拉1}}$) ＝$3\\times (2000\\,\\mathrm{N}$－$1600\\,\\mathrm{N}$) ＝$1200\\,\\mathrm{N}$ \n（2） V$_{\\text{排}}$＝V$_{\\text{物}}$＝[图]＝$0.12\\,\\mathrm{m^{3}}$\n重物在水中上升高度h$_{1}$＝[图]s$_{1}$＝[图]vt$_{1}$＝[图]$\\times 0.3\\,\\mathrm{m/s}\\times 50\\,\\mathrm{s}$＝$5\\,\\mathrm{m}$\n重物的高度h$_{2}$＝[图]s$_{2}$＝[图]vt$_{2}$＝[图]$\\times 0.3\\,\\mathrm{m/s}\\times 10\\,\\mathrm{s}$＝$1\\,\\mathrm{m}$ \n重物的横截面积S＝[图]＝[图]＝$0.12\\,\\mathrm{m^{2}}$\n打捞前重物上表面受水的压力\nF$_{\\text{压}}$＝p$_{\\text{水}}$S＝r$_{\\text{水}}$gh$_{1}$S＝$1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\,\\mathrm{m}\\times 0.12\\,\\mathrm{m^{2}}$＝$6\\times 10^{3}\\,\\mathrm{N}$ \n（3） 从②式得：G$_{\\text{物}}+$G$_{\\text{轮}}$＝3F$_{\\text{拉2}}$＝$3\\times 2000\\,\\mathrm{N}$＝6000 N\nh＝[图]\nG$_{\\text{物}}$＝h(G$_{\\text{物}}+$G$_{\\text{轮}}$) ＝$0.8\\times 6000$ N＝4800 N \nr$_{\\text{物}}$＝[图]＝$4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ \n考点：力学知识综合应用\n点评：本题是力学计算的压轴题，几乎包括了力学的各种计算．本题包括力的分析、平衡力、浮力、绳子的段数、功率、压力、液体压强、体积、速度、密度、重力、机械效率等，综合性很强，难度很大",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/a3/4/zsgun1.png",
+      "local": "images/c2/c25a1264046c159bddc490c3b4e0a4b8e4b8924f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/0a/6/x1xsa2.png",
+      "local": "images/7b/7bf9c033972fe69beef201bfd9658ee3420737e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/09/1/1ecjx2.png",
+      "local": "images/f0/f0e1044ab9a044e9b3a55f1011c44a194cffa315.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/71/a/1llpm3.png",
+      "local": "images/9b/9b8e301d88f6f9897d6e87e6baa8a45e40286729.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ef/6/12hqo4.png",
+      "local": "images/1f/1f7e58e676602d6ebb889722eda70cb6d921ac59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/a3/5/1zaxk3.png",
+      "local": "images/cb/cbaa422ab00fd9fdb407a96a6164adbf80914f9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/87/b/j2ufk2.png",
+      "local": "images/48/488f6a9bb21f44631d5188a7b8f5e95427fe7e37.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/72/8/3ccqd1.png",
+      "local": "images/0c/0c06b2a1bee48bece7d5774efd9c0ec62dce15e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d3/f/1xma6.png",
+      "local": "images/d4/d48ce1041781825393b90437f39ce83c6c2b5a9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/48/5/j0ll21.png",
+      "local": "images/35/35f2b7e0446775b4b01b27470d1127e8bf7534d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/8c/1/18kjq3.png",
+      "local": "images/b5/b50b7990cb36c592fd35113ce64439dc246b3d7e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 63,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4dd8f70a2e8168bd4f99bed3a088389a",
+  "textHash": "06d1a16f980f0147df75",
+  "crawledAt": "2026-12-12T09:35:26.692Z"
+}

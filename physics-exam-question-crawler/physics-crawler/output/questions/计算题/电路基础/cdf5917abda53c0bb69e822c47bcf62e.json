@@ -1,0 +1,33 @@
+{
+  "id": "cdf5917abda53c0bb69e822c47bcf62e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201304/20/fff3a7f8.png\">如图所示，$R_{2}=60$欧，R是最大阻值为20欧的滑动变阻器，电源电压U恒定不变．<br>（1）当开关S闭合，P置a端时，电流表A的示数为0.5安，$\\mathrm{A_{1}}$的示数为0.3安，求：电源电U的值，$\\mathrm{R_{1}}$的电阻值．<br>（2）当开关S断开，滑动变阻器的滑片从a端移动到b端时，求：电流表A、电压表V的示数变化范围．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，开关S闭合，P置a端时，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联接在电源两端，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路电流，由并联电路特点求出通过电阻$\\mathrm{R_{2}}$的电流，然后由欧姆定律求出电源电压及电阻$\\mathrm{R_{1}}$的阻值．<br>（2）由电路图可知，开关S断开时，电阻$\\mathrm{R_{2}}$与滑动变阻器串联，由串联电路特点及欧姆定律可以求出电流表A与电压表示数变化范围．</p><p><em>解答：</em>解：（1）由电路图可知，S闭合，P置于a端时，<br>电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联接在电源两端，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路电流，<br>通过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I_{A}-I_{A1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>电源电压$U=U_{2}=I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 60\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴电阻$R_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>I1</td></tr></tbody></table>$=$<table><tbody><tr><td>U</td></tr><tr><td>IA1</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$0.3\\,\\mathrm{A}$</td></tr></tbody></table>$=40\\,\\mathrm{\\Omega }$；<br>（2）由电路图可知，开关S断开时，电阻$\\mathrm{R_{2}}$与滑动变阻器串联，<br>当滑片在a端时，电路总电阻最小，电路电流最大，<br>电流表A示数$I_{\\text{最大}}=$<table><tbody><tr><td>U</td></tr><tr><td>R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$60\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>电压表示数$U_{\\text{最大}}=U=12\\,\\mathrm{V}$；<br>当滑片在b端时，电路电阻最大，电路电流最小，<br>$I_{\\text{最小}}=$<table><tbody><tr><td>U</td></tr><tr><td>R2+R滑最大</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$60\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$0.15\\,\\mathrm{A}$，<br>电压表示数$U_{\\text{最小}}=I_{\\text{最小}}R_{2}=0.15\\,\\mathrm{A}\\times 60\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$；<br>则电流表示数变化范围：$0.15\\,\\mathrm{A}$～$0.2\\,\\mathrm{A}$，<br>电压表示数变化范围：$9\\,\\mathrm{V}$～$12\\,\\mathrm{V}$；<br>答：（1）电源电压是$12\\,\\mathrm{V}$，$\\mathrm{R_{1}}$的电阻值是$40\\,\\mathrm{\\Omega }$．<br>（2）电流表示数变化范围：$0.15\\,\\mathrm{A}$～$0.2\\,\\mathrm{A}$，<br>电压表示数变化范围：$9\\,\\mathrm{V}$～$12\\,\\mathrm{V}$．</p><p><em>点评：</em>分析清楚电路结构是正确解题的前提与关键，熟练应用串并联电路特点及欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，$R_{2}=60$欧，R是最大阻值为20欧的滑动变阻器，电源电压U恒定不变．\n（1）当开关S闭合，P置a端时，电流表A的示数为0.5安，$\\mathrm{A_{1}}$的示数为0.3安，求：电源电U的值，$\\mathrm{R_{1}}$的电阻值．\n（2）当开关S断开，滑动变阻器的滑片从a端移动到b端时，求：电流表A、电压表V的示数变化范围．",
+  "answerText": "分析：（1）由电路图可知，开关S闭合，P置a端时，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联接在电源两端，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路电流，由并联电路特点求出通过电阻$\\mathrm{R_{2}}$的电流，然后由欧姆定律求出电源电压及电阻$\\mathrm{R_{1}}$的阻值．\n（2）由电路图可知，开关S断开时，电阻$\\mathrm{R_{2}}$与滑动变阻器串联，由串联电路特点及欧姆定律可以求出电流表A与电压表示数变化范围．\n解答：解：（1）由电路图可知，S闭合，P置于a端时，\n电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联接在电源两端，电流表A测干路电流，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路电流，\n通过电阻$\\mathrm{R_{2}}$的电流$I_{2}=I_{A}-I_{A1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n电源电压$U=U_{2}=I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 60\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；\n∵I=U | \nR | \n，\n∴电阻$R_{1}=$U1 | \nI1 | \n$=$U | \nIA1 | \n$=$$12\\,\\mathrm{V}$ | \n$0.3\\,\\mathrm{A}$ | \n$=40\\,\\mathrm{\\Omega }$；\n（2）由电路图可知，开关S断开时，电阻$\\mathrm{R_{2}}$与滑动变阻器串联，\n当滑片在a端时，电路总电阻最小，电路电流最大，\n电流表A示数$I_{\\text{最大}}=$U | \nR2 | \n$=$$12\\,\\mathrm{V}$ | \n$60\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，\n电压表示数$U_{\\text{最大}}=U=12\\,\\mathrm{V}$；\n当滑片在b端时，电路电阻最大，电路电流最小，\n$I_{\\text{最小}}=$U | \nR2+R滑最大 | \n$=$$12\\,\\mathrm{V}$ | \n$60\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$ | \n$0.15\\,\\mathrm{A}$，\n电压表示数$U_{\\text{最小}}=I_{\\text{最小}}R_{2}=0.15\\,\\mathrm{A}\\times 60\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$；\n则电流表示数变化范围：$0.15\\,\\mathrm{A}$～$0.2\\,\\mathrm{A}$，\n电压表示数变化范围：$9\\,\\mathrm{V}$～$12\\,\\mathrm{V}$；\n答：（1）电源电压是$12\\,\\mathrm{V}$，$\\mathrm{R_{1}}$的电阻值是$40\\,\\mathrm{\\Omega }$．\n（2）电流表示数变化范围：$0.15\\,\\mathrm{A}$～$0.2\\,\\mathrm{A}$，\n电压表示数变化范围：$9\\,\\mathrm{V}$～$12\\,\\mathrm{V}$．\n点评：分析清楚电路结构是正确解题的前提与关键，熟练应用串并联电路特点及欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201304/20/fff3a7f8.png",
+      "local": "images/2a/2af1b5fded7c46e38e70b8907f0da32be472b59b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cdf5917abda53c0bb69e822c47bcf62e",
+  "textHash": "3a257d54e89eccdb069b",
+  "crawledAt": "2026-12-12T09:11:13.916Z"
+}

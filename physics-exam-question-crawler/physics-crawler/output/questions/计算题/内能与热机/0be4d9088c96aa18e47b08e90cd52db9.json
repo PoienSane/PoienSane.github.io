@@ -1,0 +1,33 @@
+{
+  "id": "0be4d9088c96aa18e47b08e90cd52db9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>卖火柴的小女孩在严寒中只能靠点火柴取暖．一根火柴的质量约$0.065\\,\\mathrm{g}$，火柴的热值平均为$1.2\\times 10^{7}\\,\\mathrm{J/kg}$，求一根火柴完全燃烧能使空气温度升高多少摄氏度？[已知空气的密度为$1.3\\,\\mathrm{kg/m^{3}}$，比热容为$1\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]．</p>",
+  "options": [],
+  "answer": "<em></em>解：燃烧释放的热量全部被空气吸收，则：$Q_{\\text{吸}}=Q_{\\text{放}}$即$cm_{1}\\Delta t=qm_{2}$所以，$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic5/latex/230483.png\">$=0.6^\\circ\\mathrm{C}$<br>答：一根火柴完全燃烧能使空气温度升高0.6摄氏度．<br>分析：先求火柴放出的热量，即空气吸收的热量，利用公式列出等式计算．<br>点评：本题数据小，注意单位换算，$0.065\\,\\mathrm{g}=0.065\\times 10^{-3}\\,\\mathrm{kg}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "卖火柴的小女孩在严寒中只能靠点火柴取暖．一根火柴的质量约$0.065\\,\\mathrm{g}$，火柴的热值平均为$1.2\\times 10^{7}\\,\\mathrm{J/kg}$，求一根火柴完全燃烧能使空气温度升高多少摄氏度？[已知空气的密度为$1.3\\,\\mathrm{kg/m^{3}}$，比热容为$1\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）]．",
+  "answerText": "解：燃烧释放的热量全部被空气吸收，则：$Q_{\\text{吸}}=Q_{\\text{放}}$即$cm_{1}\\Delta t=qm_{2}$所以，$\\Delta t=$[图]$=0.6^\\circ\\mathrm{C}$\n答：一根火柴完全燃烧能使空气温度升高0.6摄氏度．\n分析：先求火柴放出的热量，即空气吸收的热量，利用公式列出等式计算．\n点评：本题数据小，注意单位换算，$0.065\\,\\mathrm{g}=0.065\\times 10^{-3}\\,\\mathrm{kg}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/230483.png",
+      "local": "images/c8/c89144eb1bf7aca20fe37f1ec2339f0b88006eb8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0be4d9088c96aa18e47b08e90cd52db9",
+  "textHash": "8ffeb97d0d7002556c99",
+  "crawledAt": "2026-12-12T08:40:50.228Z"
+}

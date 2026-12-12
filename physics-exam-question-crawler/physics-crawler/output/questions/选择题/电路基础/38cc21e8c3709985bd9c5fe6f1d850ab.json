@@ -1,0 +1,33 @@
+{
+  "id": "38cc21e8c3709985bd9c5fe6f1d850ab",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小灯泡L上标有“2.5v”字样，它的电阻随它两端电压变化的图像如图甲所示。将小灯泡L和电阻$\\mathrm{R_{0}}$接入图乙所示的电路中，电源电压为3v，且保持不变。当开关S闭合时，小灯泡L恰好能正常发光。下列说法不正确的是 <br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023548889029.png\"><table><tbody><tr><td>A．开关S闭合前，小灯泡L的电阻为$2\\,\\mathrm{\\Omega }$</td></tr><tr><td>B．小灯泡L正常发光时时，L的电阻为$10\\,\\mathrm{\\Omega }$</td></tr><tr><td>C．小灯泡L的额定功率为$0.6\\,\\mathrm{W}$</td></tr><tr><td>D．电阻$\\mathrm{R_{0}}$的阻值为$2\\,\\mathrm{\\Omega }$</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "<p><br>试题分析：A.开关S闭合前，灯泡两端电压为0v，从图像上可看出，当电压为0v时，灯泡电阻为$2\\,\\mathrm{\\Omega }$，答案A正确，不符合题意；B.由甲图可知灯泡正常发光时，灯泡两端电压为2.5v，此时对应电阻为$10\\,\\mathrm{\\Omega }$，答案B正确，不符合题意；C.根据$P=U^{2}/R=$（2.5v）$^{2}/10\\,\\mathrm{\\Omega }=0.625\\,\\mathrm{W}$,可知小灯泡L的额定功率为$0.625\\,\\mathrm{W}$ ，C不正确，符合题意；D.由灯泡正常发光时的电流$I=U/R=2.5v/10\\,\\mathrm{\\Omega }=0.25\\,\\mathrm{A}$,可得等正常发光时电阻$\\mathrm{R_{0}}$两端电压为0.5v，$R_{0}=0.5v/0.25\\,\\mathrm{A}=2\\,\\mathrm{\\Omega }$，答案D正确，不符合题意；答案选C。</p>",
+  "answerIsImage": false,
+  "stemText": "小灯泡L上标有“2.5v”字样，它的电阻随它两端电压变化的图像如图甲所示。将小灯泡L和电阻$\\mathrm{R_{0}}$接入图乙所示的电路中，电源电压为3v，且保持不变。当开关S闭合时，小灯泡L恰好能正常发光。下列说法不正确的是 \n[图]A．开关S闭合前，小灯泡L的电阻为$2\\,\\mathrm{\\Omega }$ | \nB．小灯泡L正常发光时时，L的电阻为$10\\,\\mathrm{\\Omega }$ | \nC．小灯泡L的额定功率为$0.6\\,\\mathrm{W}$ | \nD．电阻$\\mathrm{R_{0}}$的阻值为$2\\,\\mathrm{\\Omega }$ |",
+  "answerText": "C \n试题分析：A.开关S闭合前，灯泡两端电压为0v，从图像上可看出，当电压为0v时，灯泡电阻为$2\\,\\mathrm{\\Omega }$，答案A正确，不符合题意；B.由甲图可知灯泡正常发光时，灯泡两端电压为2.5v，此时对应电阻为$10\\,\\mathrm{\\Omega }$，答案B正确，不符合题意；C.根据$P=U^{2}/R=$（2.5v）$^{2}/10\\,\\mathrm{\\Omega }=0.625\\,\\mathrm{W}$,可知小灯泡L的额定功率为$0.625\\,\\mathrm{W}$ ，C不正确，符合题意；D.由灯泡正常发光时的电流$I=U/R=2.5v/10\\,\\mathrm{\\Omega }=0.25\\,\\mathrm{A}$,可得等正常发光时电阻$\\mathrm{R_{0}}$两端电压为0.5v，$R_{0}=0.5v/0.25\\,\\mathrm{A}=2\\,\\mathrm{\\Omega }$，答案D正确，不符合题意；答案选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023548889029.png",
+      "local": "images/78/78fd16603564c755f222f32a537b43ef0e09f308.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_38cc21e8c3709985bd9c5fe6f1d850ab",
+  "textHash": "5f7b85e3c448629fa70c",
+  "crawledAt": "2026-12-12T09:36:30.022Z"
+}

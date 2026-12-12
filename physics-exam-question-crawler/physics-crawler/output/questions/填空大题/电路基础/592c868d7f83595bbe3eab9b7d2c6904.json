@@ -1,0 +1,65 @@
+{
+  "id": "592c868d7f83595bbe3eab9b7d2c6904",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c1709eb26.png\">如图所示电路中，灯$\\mathrm{L_{1}}$标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”、灯$\\mathrm{L_{2}}$标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的字样．则灯$\\mathrm{L_{1}}$正常工作时的电流为________A．为了保证两灯都能安全工作，该电路两端的最大电压是________V．此时灯$\\mathrm{L_{2}}$消耗的功率是________W．</p>",
+  "options": [],
+  "answer": "0.5 9 1.5",
+  "analysis": "分析：知道两灯泡的额定电压和额定功率，根据$P=UI$分别求出两灯泡的额定电流，再根据欧姆定律求出两灯泡的电阻；两灯泡串联时，电路中的最大电流为两者额定电流较小的一个，利用电阻的串联和欧姆定律求出电路两端的最大电压，再根据$P=I^{2}R$求出此时灯$\\mathrm{L_{2}}$消耗的功率．<br>解答：根据$P=UI$可得，两灯泡的额定电流分别为：<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58397.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119171.png\">$=0.5\\,\\mathrm{A}$，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58401.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119169.png\">$=1\\,\\mathrm{A}$，<br>∵灯泡正常发光时的电流和额定电流相等，<br>∴灯$\\mathrm{L_{1}}$正常工作时的电流为$0.5\\,\\mathrm{A}$，<br>根据欧姆定律可得，两灯泡的电阻：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119182.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19022.png\">$=12\\,\\mathrm{\\Omega }$，$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19327.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/122868.png\">$=6\\,\\mathrm{\\Omega }$；<br>∵串联电路中各处的电流相等，<br>∴两灯泡串联时，电路中的最大电流$I=I_{1}=0.5\\,\\mathrm{A}$，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴该电路两端的最大电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$，<br>此时灯$\\mathrm{L_{2}}$消耗的功率$\\mathrm{P_{2}}$′$=I^{2}R_{2}=$（$0.5\\,\\mathrm{A}$）$^{2}\\times 6\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{W}$．<br>故答案为：0.5；9；1.5．<br>点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是知道灯泡正常发光时的电流和额定电流相等，两灯泡串联时电路中的最大电流为两者额定电流较小的一个．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，灯$\\mathrm{L_{1}}$标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”、灯$\\mathrm{L_{2}}$标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的字样．则灯$\\mathrm{L_{1}}$正常工作时的电流为________A．为了保证两灯都能安全工作，该电路两端的最大电压是________V．此时灯$\\mathrm{L_{2}}$消耗的功率是________W．",
+  "answerText": "0.5 9 1.5 分析：知道两灯泡的额定电压和额定功率，根据$P=UI$分别求出两灯泡的额定电流，再根据欧姆定律求出两灯泡的电阻；两灯泡串联时，电路中的最大电流为两者额定电流较小的一个，利用电阻的串联和欧姆定律求出电路两端的最大电压，再根据$P=I^{2}R$求出此时灯$\\mathrm{L_{2}}$消耗的功率．\n解答：根据$P=UI$可得，两灯泡的额定电流分别为：\n$I_{1}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，$I_{2}=$[图]$=$[图]$=1\\,\\mathrm{A}$，\n∵灯泡正常发光时的电流和额定电流相等，\n∴灯$\\mathrm{L_{1}}$正常工作时的电流为$0.5\\,\\mathrm{A}$，\n根据欧姆定律可得，两灯泡的电阻：\n$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，$R_{2}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n∵串联电路中各处的电流相等，\n∴两灯泡串联时，电路中的最大电流$I=I_{1}=0.5\\,\\mathrm{A}$，\n∵串联电路中总电阻等于各分电阻之和，\n∴该电路两端的最大电压$U=I$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$，\n此时灯$\\mathrm{L_{2}}$消耗的功率$\\mathrm{P_{2}}$′$=I^{2}R_{2}=$（$0.5\\,\\mathrm{A}$）$^{2}\\times 6\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{W}$．\n故答案为：0.5；9；1.5．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是知道灯泡正常发光时的电流和额定电流相等，两灯泡串联时电路中的最大电流为两者额定电流较小的一个．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c1709eb26.png",
+      "local": "images/56/5630653ab9f0b061928aef479e2e4a6fa39768fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58397.png",
+      "local": "images/61/61d691d579c93f1cb0e9b174bd47e7bdfffd6246.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119171.png",
+      "local": "images/5d/5d7a1d36cde59aa60db2d2ceddb632cc79171ee7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58401.png",
+      "local": "images/c8/c8481155b531e5ad1e0babddfd49ffa279d8e031.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119169.png",
+      "local": "images/9a/9af6909304c77567b6bc2314809816a313db0a56.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119182.png",
+      "local": "images/2a/2a75d219c3503e6a742beac20b22486e1bc8b32a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19022.png",
+      "local": "images/5c/5c94dcec2d441268200979fec07fc697e53b3314.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19327.png",
+      "local": "images/b6/b69dcd5db4587a115c9fb770d0cb45ac75547e41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/122868.png",
+      "local": "images/fe/fe845bd7189e553508e88cf61d798a91c334c6b7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_592c868d7f83595bbe3eab9b7d2c6904",
+  "textHash": "0a2f77e559e8e40bb98c",
+  "crawledAt": "2026-12-12T08:40:51.072Z"
+}

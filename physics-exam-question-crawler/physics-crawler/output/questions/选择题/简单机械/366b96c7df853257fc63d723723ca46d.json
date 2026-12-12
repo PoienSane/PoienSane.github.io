@@ -1,0 +1,58 @@
+{
+  "id": "366b96c7df853257fc63d723723ca46d",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/528585ab1b34d.png\">用如图所示的甲、乙两种方式匀速提升重为$100\\,\\mathrm{N}$的物体，已知滑轮重为$20\\,\\mathrm{N}$，绳重和摩擦力不计，若手的拉力分别为$F_{\\text{甲}}$、$F_{\\text{乙}}$，两装置的机械效率为$\\eta _{\\text{甲}}$、$\\eta _{\\text{乙}}$，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$F_{\\text{甲}}$＞$F_{\\text{乙}}$"
+    },
+    {
+      "label": "B",
+      "html": "$F_{\\text{甲}}$＜$F_{\\text{乙}}$"
+    },
+    {
+      "label": "C",
+      "html": "$\\eta _{\\text{甲}}$＞$\\eta _{\\text{乙}}$"
+    },
+    {
+      "label": "D",
+      "html": "$\\eta _{\\text{甲}}$＜$\\eta _{\\text{乙}}$"
+    }
+  ],
+  "answer": "AC",
+  "analysis": "分析：解决此题要知道定滑轮是轴固定不动的滑轮，动滑轮是轴随被拉物体一起运动的滑轮； 使用定滑轮不省力但能改变力的方向，使用动滑轮能省一半力，但费距离；<br>求解机械效率可以利用公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$\\times 100\\%$，其中$W_{\\text{有}}$是克服物体重力做的功，$W_{\\text{总}}$是拉力做的功．<br>解答：（1）由图可知，甲滑轮是定滑轮，绳重和摩擦不计，使用该滑轮不省力，所以拉力等于物体的重力，$F_{\\text{甲}}=G=100\\,\\mathrm{N}$；<br>乙滑轮是动滑轮，绳重和摩擦不计，使用该滑轮可以省一半的力，即拉力等于物体和滑轮总重力的一半，$F_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（$G+G_{\\text{动}}$）$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times$（$100\\,\\mathrm{N}+20\\,\\mathrm{N}$）$=60\\,\\mathrm{N}$，所以：$F_{\\text{甲}}$＞$F_{\\text{乙}}$；<br>（2）两幅图中的$W_{\\text{有}}$是克服物体重力做的功是相同的，但乙图中拉力做功要克服动滑轮的重力做功，比甲图中做的总功要多，所以结合机械效率公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$\\times 100\\%$可知，有用功相同时，总功越大的，机械效率越小，所以$\\eta _{\\text{甲}}$＞$\\eta _{\\text{乙}}$．<br>故选AC．<br>点评：此题考查了定滑轮和动滑轮的工作特点，并比较了它们之间的机械效率，知道使用定滑轮和动滑轮做的总功的区别是解决此题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]用如图所示的甲、乙两种方式匀速提升重为$100\\,\\mathrm{N}$的物体，已知滑轮重为$20\\,\\mathrm{N}$，绳重和摩擦力不计，若手的拉力分别为$F_{\\text{甲}}$、$F_{\\text{乙}}$，两装置的机械效率为$\\eta _{\\text{甲}}$、$\\eta _{\\text{乙}}$，则",
+  "answerText": "AC 分析：解决此题要知道定滑轮是轴固定不动的滑轮，动滑轮是轴随被拉物体一起运动的滑轮； 使用定滑轮不省力但能改变力的方向，使用动滑轮能省一半力，但费距离；\n求解机械效率可以利用公式$\\eta =$[图]$\\times 100\\%$，其中$W_{\\text{有}}$是克服物体重力做的功，$W_{\\text{总}}$是拉力做的功．\n解答：（1）由图可知，甲滑轮是定滑轮，绳重和摩擦不计，使用该滑轮不省力，所以拉力等于物体的重力，$F_{\\text{甲}}=G=100\\,\\mathrm{N}$；\n乙滑轮是动滑轮，绳重和摩擦不计，使用该滑轮可以省一半的力，即拉力等于物体和滑轮总重力的一半，$F_{\\text{乙}}=$[图]（$G+G_{\\text{动}}$）$=$[图]$\\times$（$100\\,\\mathrm{N}+20\\,\\mathrm{N}$）$=60\\,\\mathrm{N}$，所以：$F_{\\text{甲}}$＞$F_{\\text{乙}}$；\n（2）两幅图中的$W_{\\text{有}}$是克服物体重力做的功是相同的，但乙图中拉力做功要克服动滑轮的重力做功，比甲图中做的总功要多，所以结合机械效率公式$\\eta =$[图]$\\times 100\\%$可知，有用功相同时，总功越大的，机械效率越小，所以$\\eta _{\\text{甲}}$＞$\\eta _{\\text{乙}}$．\n故选AC．\n点评：此题考查了定滑轮和动滑轮的工作特点，并比较了它们之间的机械效率，知道使用定滑轮和动滑轮做的总功的区别是解决此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/528585ab1b34d.png",
+      "local": "images/b4/b415890a0ecfa8b3f3dd18018f7c5bb8c062bf82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/26908.png",
+      "local": "images/fb/fb38618da42704cb0bf60275700df9b615af2a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_366b96c7df853257fc63d723723ca46d",
+  "textHash": "d610850dfc9fb4f814a1",
+  "crawledAt": "2026-12-12T09:18:11.468Z"
+}

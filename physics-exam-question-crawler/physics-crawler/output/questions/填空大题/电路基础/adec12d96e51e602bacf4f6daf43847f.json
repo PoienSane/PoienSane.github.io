@@ -1,0 +1,37 @@
+{
+  "id": "adec12d96e51e602bacf4f6daf43847f",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>当加在某导体两端的电压为$12\\,\\mathrm{V}$时，测得通过它的电流为$1\\,\\mathrm{A}$，则该导体的电阻为________$\\Omega$；若加在该导体两端的电压减为$6\\,\\mathrm{V}$，则该导体的电阻为________$\\Omega$；当电路断开时，导体中的电流为________A，导体的电阻为________$\\Omega$．</p>",
+  "options": [],
+  "answer": "12 12 0 12",
+  "analysis": "分析：（1）知道导体两端的电压和通过的电流，根据欧姆定律求出导体的电阻；<br>（2）电阻是导体本身的一种性质，与两端的电压和通过的电流无关，据此可知导体两端的电压减为$6\\,\\mathrm{V}$时和电路断开时导体的电阻，再根据欧姆定律求出通过的电流．<br>解答：（1）根据欧姆定律可得，导体的电阻：<br>R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/265412.png\">$=12\\,\\mathrm{\\Omega }$；<br>（2）∵导体的电阻与导体两端的电压和通过的电流无关，<br>∴当导体两端的电压减为$6\\,\\mathrm{V}$时和电路断开时，导体的电阻仍为$15\\,\\mathrm{\\Omega }$，<br>若将电路断开，则通过导体的电流为0．<br>故答案为：12；12；0；12．<br>点评：本题考查了电流、电阻的简单计算和欧姆定律的应用，关键是公式的灵活应用和知道导体的电阻与导体两端的电压，通过的电流无关．",
+  "answerIsImage": false,
+  "stemText": "当加在某导体两端的电压为$12\\,\\mathrm{V}$时，测得通过它的电流为$1\\,\\mathrm{A}$，则该导体的电阻为________$\\Omega$；若加在该导体两端的电压减为$6\\,\\mathrm{V}$，则该导体的电阻为________$\\Omega$；当电路断开时，导体中的电流为________A，导体的电阻为________$\\Omega$．",
+  "answerText": "12 12 0 12 分析：（1）知道导体两端的电压和通过的电流，根据欧姆定律求出导体的电阻；\n（2）电阻是导体本身的一种性质，与两端的电压和通过的电流无关，据此可知导体两端的电压减为$6\\,\\mathrm{V}$时和电路断开时导体的电阻，再根据欧姆定律求出通过的电流．\n解答：（1）根据欧姆定律可得，导体的电阻：\nR=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n（2）∵导体的电阻与导体两端的电压和通过的电流无关，\n∴当导体两端的电压减为$6\\,\\mathrm{V}$时和电路断开时，导体的电阻仍为$15\\,\\mathrm{\\Omega }$，\n若将电路断开，则通过导体的电流为0．\n故答案为：12；12；0；12．\n点评：本题考查了电流、电阻的简单计算和欧姆定律的应用，关键是公式的灵活应用和知道导体的电阻与导体两端的电压，通过的电流无关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/265412.png",
+      "local": "images/62/627f7058fffad5a2a194b935772ef9437b247e57.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_adec12d96e51e602bacf4f6daf43847f",
+  "textHash": "c364fdb3d4417b2857b7",
+  "crawledAt": "2026-12-12T08:39:24.112Z"
+}

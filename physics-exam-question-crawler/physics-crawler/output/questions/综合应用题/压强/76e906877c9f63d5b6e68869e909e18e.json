@@ -1,0 +1,45 @@
+{
+  "id": "76e906877c9f63d5b6e68869e909e18e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52862e788109d.png\">如图，小宁坐上叔叔刚买的一台轿车周末到清远玩．好奇的小宁找出了小汽车如下表列出的有关数据：（$g=10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>小汽车的质量$1200\\,\\mathrm{kg}$</td><td>小汽车的额定功率$90\\,\\mathrm{kW}$</td></tr><tr><td>每个轮胎与地面的接触面积$500\\,\\mathrm{cm^{2}}$</td><td>$100\\,\\mathrm{km}$耗油量$10\\,\\mathrm{L}$</td></tr><tr><td>汽油的密度$0.71\\times 10^{3}\\,\\mathrm{kg/m^{3}}$</td><td>汽油热值（$4.6\\times 10^{7}\\,\\mathrm{J/kg}$）</td></tr></tbody></table>求：（1）$30\\,\\mathrm{min}$时间在广清高速公路行驶了$45\\,\\mathrm{km}$，平均速度是多少？<br>（2）若该小汽车行驶$100\\,\\mathrm{km}$，则需耗油多少kg？<br>（3）若完全燃烧$10\\,\\mathrm{L}$汽油，放出多少热量？<br>（4）观察小汽车的外型，判断小汽车分别在水平路面高速行驶和静止，对地面压力哪一个大？为什么？</p>",
+  "options": [],
+  "answer": "解：（1）$t=30\\,\\mathrm{min}=0.5\\,\\mathrm{h}$，$s=45\\,\\mathrm{km}$；汽车平均速度为v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/315663.png\">$=90\\,\\mathrm{km/h}$；<br>（2）$100\\,\\mathrm{km}$耗油量$10\\,\\mathrm{L}$，即$V=10\\,\\mathrm{L}=0.01\\,\\mathrm{m^{3}}$；由$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">，变形后可得耗油质量为：$m=\\rho V=0.71\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.01\\,\\mathrm{m^{3}}=7.1\\,\\mathrm{kg}$；<br>（3）$10\\,\\mathrm{L}$汽油质量为$7.1\\,\\mathrm{kg}$；燃烧放出热量为$Q_{\\text{放}}=mq=7.1\\,\\mathrm{kg}\\times 4.6\\times 10^{7}\\,\\mathrm{J/kg}=3.266\\times 10^{8}\\,\\mathrm{J}$；<br>（4）观察小汽车的外型，可看出，当汽车行驶时，汽车顶部的空气流速快，底部流速慢，根据流速与压强的关系可知，汽车受到的向下大气压强小，向上大气压强大；从而使汽车产生向上的升力；故汽车在静止时对地面的压力大．<br>答：（1）$30\\,\\mathrm{min}$时间在广清高速公路行驶了$45\\,\\mathrm{km}$，平均速度是$90\\,\\mathrm{km/h}$；<br>（2）若该小汽车行驶$100\\,\\mathrm{km}$，则需耗油$7.1\\,\\mathrm{kg}$；<br>（3）若完全燃烧$10\\,\\mathrm{L}$汽油，放出热量为$3.266\\times 10^{8}\\,\\mathrm{J}$；<br>（4）观察小汽车的外型，判断小汽车分别在水平路面高速行驶和静止，静止时对地面压力大；因为汽车行驶时，上方流速快压强小，下方流速慢压强大．<br>分析：（1）运用速度公式v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">可求汽车速度；<br>（2）根据密度公式$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">，变形后可求质量m；<br>（3）运用热值知识和公式$Q_{\\text{放}}=mq$可求热量；<br>（4）流体压强与流速大小有关，流速越快压强越小．<br>点评：熟练运用速度、密度、热值等计算公式；明确流体压强中流速与压强的关系；是解答此题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，小宁坐上叔叔刚买的一台轿车周末到清远玩．好奇的小宁找出了小汽车如下表列出的有关数据：（$g=10\\,\\mathrm{N/kg}$）\n小汽车的质量$1200\\,\\mathrm{kg}$ | 小汽车的额定功率$90\\,\\mathrm{kW}$ | \n每个轮胎与地面的接触面积$500\\,\\mathrm{cm^{2}}$ | $100\\,\\mathrm{km}$耗油量$10\\,\\mathrm{L}$ | \n汽油的密度$0.71\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ | 汽油热值（$4.6\\times 10^{7}\\,\\mathrm{J/kg}$） | \n求：（1）$30\\,\\mathrm{min}$时间在广清高速公路行驶了$45\\,\\mathrm{km}$，平均速度是多少？\n（2）若该小汽车行驶$100\\,\\mathrm{km}$，则需耗油多少kg？\n（3）若完全燃烧$10\\,\\mathrm{L}$汽油，放出多少热量？\n（4）观察小汽车的外型，判断小汽车分别在水平路面高速行驶和静止，对地面压力哪一个大？为什么？",
+  "answerText": "解：（1）$t=30\\,\\mathrm{min}=0.5\\,\\mathrm{h}$，$s=45\\,\\mathrm{km}$；汽车平均速度为v=[图]$=$[图]$=90\\,\\mathrm{km/h}$；\n（2）$100\\,\\mathrm{km}$耗油量$10\\,\\mathrm{L}$，即$V=10\\,\\mathrm{L}=0.01\\,\\mathrm{m^{3}}$；由$\\rho =$[图]，变形后可得耗油质量为：$m=\\rho V=0.71\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.01\\,\\mathrm{m^{3}}=7.1\\,\\mathrm{kg}$；\n（3）$10\\,\\mathrm{L}$汽油质量为$7.1\\,\\mathrm{kg}$；燃烧放出热量为$Q_{\\text{放}}=mq=7.1\\,\\mathrm{kg}\\times 4.6\\times 10^{7}\\,\\mathrm{J/kg}=3.266\\times 10^{8}\\,\\mathrm{J}$；\n（4）观察小汽车的外型，可看出，当汽车行驶时，汽车顶部的空气流速快，底部流速慢，根据流速与压强的关系可知，汽车受到的向下大气压强小，向上大气压强大；从而使汽车产生向上的升力；故汽车在静止时对地面的压力大．\n答：（1）$30\\,\\mathrm{min}$时间在广清高速公路行驶了$45\\,\\mathrm{km}$，平均速度是$90\\,\\mathrm{km/h}$；\n（2）若该小汽车行驶$100\\,\\mathrm{km}$，则需耗油$7.1\\,\\mathrm{kg}$；\n（3）若完全燃烧$10\\,\\mathrm{L}$汽油，放出热量为$3.266\\times 10^{8}\\,\\mathrm{J}$；\n（4）观察小汽车的外型，判断小汽车分别在水平路面高速行驶和静止，静止时对地面压力大；因为汽车行驶时，上方流速快压强小，下方流速慢压强大．\n分析：（1）运用速度公式v=[图]可求汽车速度；\n（2）根据密度公式$\\rho =$[图]，变形后可求质量m；\n（3）运用热值知识和公式$Q_{\\text{放}}=mq$可求热量；\n（4）流体压强与流速大小有关，流速越快压强越小．\n点评：熟练运用速度、密度、热值等计算公式；明确流体压强中流速与压强的关系；是解答此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52862e788109d.png",
+      "local": "images/13/13e8a6fba1929021d1c402bffc5a5e6bfab7bbc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/315663.png",
+      "local": "images/d4/d4457c6b7792dff829d588e74c774490ef52514a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_76e906877c9f63d5b6e68869e909e18e",
+  "textHash": "b53af1de8a356526c48f",
+  "crawledAt": "2026-12-12T09:05:42.426Z"
+}

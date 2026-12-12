@@ -1,0 +1,37 @@
+{
+  "id": "d473034cb2e86232eb2d5f147b80b138",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年湖北省孝感市应城市郑家中学八年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "一个小灯泡正常工作电压是$6\\,\\mathrm{V}$，正常工作电流是$0.25\\,\\mathrm{A}$，若将它接到$9\\,\\mathrm{V}$的电源上，且使它正常工作，应该给它<u> </u>联一个<u> </u>$\\Omega$的电阻．",
+  "options": [],
+  "answer": "<em>分析：</em>串联电路中，电流处处相等；电压规律规律是：$U=U_{1}+U_{2}$；再结合欧姆定律的知识，可解答此题．<br><em>解答：</em>解：根据串联电路分压的原理，要使灯泡正常发光，必须串联一个电阻，用来分担多余的电压；<br>电阻两端的电压为：$U_{\\text{阻}}=U-U_{\\text{灯}}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$；<br>灯与电阻串联，灯正常工作电流是$0.25\\,\\mathrm{A}$，则通过电阻的电流也为$0.25\\,\\mathrm{A}$，即$I=0.25\\,\\mathrm{A}$；<br>根据欧姆定律，所串联的电阻阻值为：$R_{\\text{阻}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614013_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614013_DA/1.png\">$=12\\,\\mathrm{\\Omega }$；<br>故答案为：串；12．<br><em>点评：</em>灵活运用串联电路电流和电压的规律，并将欧姆定律与之有机结合起来，是解答此类电学题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一个小灯泡正常工作电压是$6\\,\\mathrm{V}$，正常工作电流是$0.25\\,\\mathrm{A}$，若将它接到$9\\,\\mathrm{V}$的电源上，且使它正常工作，应该给它 联一个 $\\Omega$的电阻．",
+  "answerText": "分析：串联电路中，电流处处相等；电压规律规律是：$U=U_{1}+U_{2}$；再结合欧姆定律的知识，可解答此题．\n解答：解：根据串联电路分压的原理，要使灯泡正常发光，必须串联一个电阻，用来分担多余的电压；\n电阻两端的电压为：$U_{\\text{阻}}=U-U_{\\text{灯}}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$；\n灯与电阻串联，灯正常工作电流是$0.25\\,\\mathrm{A}$，则通过电阻的电流也为$0.25\\,\\mathrm{A}$，即$I=0.25\\,\\mathrm{A}$；\n根据欧姆定律，所串联的电阻阻值为：$R_{\\text{阻}}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n故答案为：串；12．\n点评：灵活运用串联电路电流和电压的规律，并将欧姆定律与之有机结合起来，是解答此类电学题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614013_DA/0.png",
+      "local": "images/b8/b85497b46aba5fc53fdfbd153258fd4ba99e7cf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160411317861404/SYS201310281604113178614013_DA/1.png",
+      "local": "images/17/176cf27889d50b9892af731d434b6e7685ac74b5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d473034cb2e86232eb2d5f147b80b138",
+  "textHash": "e0ff12bc7828aee8e26d",
+  "crawledAt": "2026-12-11T14:01:01.106Z"
+}

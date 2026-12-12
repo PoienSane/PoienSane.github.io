@@ -1,0 +1,33 @@
+{
+  "id": "fda9e31f0287a565f157e6bfd145ac66",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201302/10/7bd68df6.png\">如图所示电路，电源的电压为$6\\,\\mathrm{V}$，<br>（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，测得流过灯泡$\\mathrm{L_{1}}$的电流为$0.5\\,\\mathrm{A}$，其两端的电压为$2\\,\\mathrm{V}$，求$\\mathrm{L_{2}}$的电流和电压；<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，测得干路的电流为$0.8\\,\\mathrm{A}$，分别求出灯$\\mathrm{L_{2}}$和 $\\mathrm{L_{3}}$的电流和电压．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，根据串联电路的电流特点可知通过$\\mathrm{L_{2}}$的电流，再根据串联电路的电压特点可求$\\mathrm{L_{2}}$两端的电压；<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联后与$\\mathrm{L_{3}}$并联，根据并联电路独立工作、互不影响可知此时通过$\\mathrm{L_{2}}$的电流和两端的电压不变，再利用并联电路的电压特点可知$\\mathrm{L_{3}}$两端的电压，利用并联电路的电流特点可知通过$\\mathrm{L_{3}}$的电流．</p><p><em>解答：</em>解：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，<br>∵串联电路中各处的电流相等，<br>∴通过$\\mathrm{L_{2}}$的电流和通过$\\mathrm{L_{1}}$的电流相等，即为$0.5\\,\\mathrm{A}$，<br>∵串联电路中的总电压等于各分电压之和，<br>∴$\\mathrm{L_{2}}$两端的电压$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$；<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联后与$\\mathrm{L_{3}}$并联，<br>∵并联电路各支路独立工作、互不影响，<br>∴开关$\\mathrm{S_{3}}$闭合前后，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$支路的电流不变，他们分得的电压不变，即此时通过$\\mathrm{L_{2}}$的电流$0.5\\,\\mathrm{A}$、两端的电压$4\\,\\mathrm{V}$不变；<br>∵并联电路中各支路两端的电压相等，<br>∴$\\mathrm{L_{3}}$两端的电压和电源的电压相等，即为$6\\,\\mathrm{V}$，<br>∵并联电路中干路电流等于各支路电流之和，<br>∴通过$\\mathrm{L_{3}}$的电流$I_{3}=I-I_{12}=0.8\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.3\\,\\mathrm{A}$．<br>答：（1）$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$，电压为$4\\,\\mathrm{V}$；<br>（2）灯$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$、电压为$4\\,\\mathrm{V}$，$\\mathrm{L_{3}}$的电流为$0.3\\,\\mathrm{A}$、电压为$6\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了串联电路和并联电路的特点，关键是开关闭合、断开时电路连接方式的辨别．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，电源的电压为$6\\,\\mathrm{V}$，\n（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，测得流过灯泡$\\mathrm{L_{1}}$的电流为$0.5\\,\\mathrm{A}$，其两端的电压为$2\\,\\mathrm{V}$，求$\\mathrm{L_{2}}$的电流和电压；\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，测得干路的电流为$0.8\\,\\mathrm{A}$，分别求出灯$\\mathrm{L_{2}}$和 $\\mathrm{L_{3}}$的电流和电压．",
+  "answerText": "分析：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，根据串联电路的电流特点可知通过$\\mathrm{L_{2}}$的电流，再根据串联电路的电压特点可求$\\mathrm{L_{2}}$两端的电压；\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联后与$\\mathrm{L_{3}}$并联，根据并联电路独立工作、互不影响可知此时通过$\\mathrm{L_{2}}$的电流和两端的电压不变，再利用并联电路的电压特点可知$\\mathrm{L_{3}}$两端的电压，利用并联电路的电流特点可知通过$\\mathrm{L_{3}}$的电流．\n解答：解：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，\n∵串联电路中各处的电流相等，\n∴通过$\\mathrm{L_{2}}$的电流和通过$\\mathrm{L_{1}}$的电流相等，即为$0.5\\,\\mathrm{A}$，\n∵串联电路中的总电压等于各分电压之和，\n∴$\\mathrm{L_{2}}$两端的电压$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$；\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$都闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联后与$\\mathrm{L_{3}}$并联，\n∵并联电路各支路独立工作、互不影响，\n∴开关$\\mathrm{S_{3}}$闭合前后，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$支路的电流不变，他们分得的电压不变，即此时通过$\\mathrm{L_{2}}$的电流$0.5\\,\\mathrm{A}$、两端的电压$4\\,\\mathrm{V}$不变；\n∵并联电路中各支路两端的电压相等，\n∴$\\mathrm{L_{3}}$两端的电压和电源的电压相等，即为$6\\,\\mathrm{V}$，\n∵并联电路中干路电流等于各支路电流之和，\n∴通过$\\mathrm{L_{3}}$的电流$I_{3}=I-I_{12}=0.8\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.3\\,\\mathrm{A}$．\n答：（1）$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$，电压为$4\\,\\mathrm{V}$；\n（2）灯$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$、电压为$4\\,\\mathrm{V}$，$\\mathrm{L_{3}}$的电流为$0.3\\,\\mathrm{A}$、电压为$6\\,\\mathrm{V}$．\n点评：本题考查了串联电路和并联电路的特点，关键是开关闭合、断开时电路连接方式的辨别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201302/10/7bd68df6.png",
+      "local": "images/ed/ed28906bfa083fbce7552017649c660489d435b6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 62,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fda9e31f0287a565f157e6bfd145ac66",
+  "textHash": "d7fa1c28c2c317f58c7c",
+  "crawledAt": "2026-12-12T09:08:26.944Z"
+}

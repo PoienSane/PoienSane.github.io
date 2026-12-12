@@ -1,0 +1,45 @@
+{
+  "id": "8dddf2bbbc060ea5e110349e1c5a8657",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年上海市闸北区中考物理一模试卷（解析版）",
+  "year": "2009",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，电阻$\\mathrm{R_{2}}$的阻值为20欧，闭合电键S，电流表A的示数为0.3安，电流表$\\mathrm{A_{1}}$的示数为0.2安，求：<br>（1）通过电阻$\\mathrm{R_{2}}$的电流．<br>（2）电阻$\\mathrm{R_{1}}$的阻值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知干路电流和通过电阻$\\mathrm{R_{1}}$的电流，直接利用并联电路电流规律即可求出通过电阻$\\mathrm{R_{2}}$的电流．<br>（2）已知通过电阻$\\mathrm{R_{2}}$的电流和阻值，先根据$U=IR$求出电源电压，然后根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_DA/0.png\">即可求出电阻$\\mathrm{R_{1}}$的阻值．<br><em>解答：</em>解：（1）$I_{2}=I-I_{1}=0.3$安-0.2安$=0.1$安；<br>（2）$U=U_{1}=U_{2}=I_{2}R_{2}=0.1$安$\\times 20$欧$=2$伏，<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_DA/2.png\">$=10$欧． <br>答：（1）通过电阻$\\mathrm{R_{2}}$的电流为0.1安．<br>（2）电阻$\\mathrm{R_{1}}$的阻值为10欧．<br><em>点评：</em>本题考查了并联电路的特点和欧姆定律，关键是公式及其变形式的灵活应用，是一道较为简单的计算题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电阻$\\mathrm{R_{2}}$的阻值为20欧，闭合电键S，电流表A的示数为0.3安，电流表$\\mathrm{A_{1}}$的示数为0.2安，求：\n（1）通过电阻$\\mathrm{R_{2}}$的电流．\n（2）电阻$\\mathrm{R_{1}}$的阻值．\n[图]",
+  "answerText": "分析：（1）已知干路电流和通过电阻$\\mathrm{R_{1}}$的电流，直接利用并联电路电流规律即可求出通过电阻$\\mathrm{R_{2}}$的电流．\n（2）已知通过电阻$\\mathrm{R_{2}}$的电流和阻值，先根据$U=IR$求出电源电压，然后根据R=[图]即可求出电阻$\\mathrm{R_{1}}$的阻值．\n解答：解：（1）$I_{2}=I-I_{1}=0.3$安-0.2安$=0.1$安；\n（2）$U=U_{1}=U_{2}=I_{2}R_{2}=0.1$安$\\times 20$欧$=2$伏，\n$R_{1}=$[图]$=$[图]$=10$欧． \n答：（1）通过电阻$\\mathrm{R_{2}}$的电流为0.1安．\n（2）电阻$\\mathrm{R_{1}}$的阻值为10欧．\n点评：本题考查了并联电路的特点和欧姆定律，关键是公式及其变形式的灵活应用，是一道较为简单的计算题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_ST/images0.png",
+      "local": "images/3d/3d3a1e06376f4ecd077a3eb1aad49eac55840814.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_DA/0.png",
+      "local": "images/eb/ebfa94a4b0551b2d33a91119b8d88f0f440ae8a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_DA/1.png",
+      "local": "images/84/84cabb1092bf272ac030d73e84599a2805b1819c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144626796084185/SYS201310241446267960841019_DA/2.png",
+      "local": "images/fa/fa49feba7d86a208d7a890acbc5269353076063c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8dddf2bbbc060ea5e110349e1c5a8657",
+  "textHash": "dc375b519311744f8827",
+  "crawledAt": "2026-12-11T13:56:26.481Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "d8050deaf215f7cce4ef5658aa40d87d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52862e1260730.png\">如图11所示，工人用滑轮组提升重为$400\\,\\mathrm{N}$的物体，此时工人对绳的拉力是$150\\,\\mathrm{N}$．不计绳重和摩擦．<br>求：（1）滑轮组的机械效率．<br>（2）如果该工人的质量是$80\\,\\mathrm{kg}$，那么他用该滑轮组所提升的物重最多是多少牛？</p>",
+  "options": [],
+  "answer": "解：（1）$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/113566.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176652.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/318980.png\">$=88.9\\%$；<br>（2）根据$F_{\\text{拉}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185072.png\">，$150\\,\\mathrm{N}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/318981.png\">，<br>则$G_{\\text{动}}=50\\,\\mathrm{N}$，<br>绳端的最大拉力就等于人的重力：$F_{\\text{拉}}$′$=G_{\\text{人}}=mg=80\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=800\\,\\mathrm{N}$，<br>提升的最大物重：$G_{\\text{物}}=n$?$F_{\\text{拉}}$′-$G_{\\text{动}}=3\\times 800\\,\\mathrm{N}-50\\,\\mathrm{N}=2350\\,\\mathrm{N}$．<br>答：（1）滑轮组的机械效率为88.9%；<br>（2）滑轮组能提升的最大物重是$2350\\,\\mathrm{N}$．<br>分析：（1）从图中读出滑轮组承担物重的绳子段数，再将其他数据一起带入机械效率的公式计算即可；<br>（2）在不计绳重和摩擦的情况下，必须要先求出动滑轮的重，再利用人的体重，求出滑轮组承担重物的总重力，减去动滑轮的重即可．<br>点评：在此题的解决中，有两点必须明确，一是人的体重决定了绳端的最大拉力；二是在不计绳重其摩擦时，动滑轮的重是这里产生额外功的原因，求取它也是本题的关键点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图11所示，工人用滑轮组提升重为$400\\,\\mathrm{N}$的物体，此时工人对绳的拉力是$150\\,\\mathrm{N}$．不计绳重和摩擦．\n求：（1）滑轮组的机械效率．\n（2）如果该工人的质量是$80\\,\\mathrm{kg}$，那么他用该滑轮组所提升的物重最多是多少牛？",
+  "answerText": "解：（1）$\\eta =$[图]$=$[图]$=$[图]$=$[图]$=88.9\\%$；\n（2）根据$F_{\\text{拉}}=$[图]，$150\\,\\mathrm{N}=$[图]，\n则$G_{\\text{动}}=50\\,\\mathrm{N}$，\n绳端的最大拉力就等于人的重力：$F_{\\text{拉}}$′$=G_{\\text{人}}=mg=80\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=800\\,\\mathrm{N}$，\n提升的最大物重：$G_{\\text{物}}=n$?$F_{\\text{拉}}$′-$G_{\\text{动}}=3\\times 800\\,\\mathrm{N}-50\\,\\mathrm{N}=2350\\,\\mathrm{N}$．\n答：（1）滑轮组的机械效率为88.9%；\n（2）滑轮组能提升的最大物重是$2350\\,\\mathrm{N}$．\n分析：（1）从图中读出滑轮组承担物重的绳子段数，再将其他数据一起带入机械效率的公式计算即可；\n（2）在不计绳重和摩擦的情况下，必须要先求出动滑轮的重，再利用人的体重，求出滑轮组承担重物的总重力，减去动滑轮的重即可．\n点评：在此题的解决中，有两点必须明确，一是人的体重决定了绳端的最大拉力；二是在不计绳重其摩擦时，动滑轮的重是这里产生额外功的原因，求取它也是本题的关键点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52862e1260730.png",
+      "local": "images/35/35c2383de5be80737f89d4ddee7bcd3870b548ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18755.png",
+      "local": "images/8a/8af67f68daf3310c62ff08da7b5a13543f64b2b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/113566.png",
+      "local": "images/90/90a4420fd3034f4fa1ca10de46a07e253af64517.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176652.png",
+      "local": "images/49/49f7d27f15aa3bf02b465f7488824d7119da5014.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/318980.png",
+      "local": "images/d0/d0bfe7882636b0b6dbfab9512e73f6ea462d11e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185072.png",
+      "local": "images/f8/f83e1278ff5eae1066bbf29050fb5b73f64867e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/318981.png",
+      "local": "images/a0/a08d8a23c372e47f332a1e74b3797741e191604e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d8050deaf215f7cce4ef5658aa40d87d",
+  "textHash": "fe67c345560239c6bec5",
+  "crawledAt": "2026-12-12T09:01:52.993Z"
+}

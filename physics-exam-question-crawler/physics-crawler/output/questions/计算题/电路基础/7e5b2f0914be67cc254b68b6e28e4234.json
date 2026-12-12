@@ -1,0 +1,41 @@
+{
+  "id": "7e5b2f0914be67cc254b68b6e28e4234",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "四川省中考真题",
+  "year": "",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图a所示的电路中，电源电压保持不变，闭合开关s后，滑动变阻器的滑片P由B端移动到A端时，测得电阻$\\mathrm{R_{1}}$两端的电压与通过电阻$\\mathrm{R_{1}}$的电流的变化关系如图b所示。求： <br>（1）电源的电压。<br>（2）变阻器的最大阻值。<br>（3）电压表$\\mathrm{V_{2}}$示数的变化范围。<br>（4）请用电学公式结合控制变量法推理说明，滑片P向右滑动时，$\\mathrm{R_{1}}$消耗功率会变小的原因。 </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120221/2012022111242962515456.gif\"></p>",
+  "options": [],
+  "answer": "解：<br>（1）由图可知，当P在A端时电源电压加在$\\mathrm{R_{1}}$上，所以：$U_{\\text{电源}}=12\\,\\mathrm{V}$；<br>（2）当P在A端时： <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120221/201202211124296331639.gif\">，$R_{2}=R_{\\text{总}}$一$R_{1}=24\\,\\mathrm{\\Omega }-8\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$；<br>（3）当P在A端时：$\\mathrm{V_{2}}$的示数为$0\\,\\mathrm{V}$，当P在B端时：$U_{2}=U_{\\text{电源}}$一$U_{R1}=12\\,\\mathrm{V}$一$4\\,\\mathrm{V}=8\\,\\mathrm{V}$，所以电压表$\\mathrm{V_{2}}$示数的变化范围为：$0\\,\\mathrm{V}-8\\,\\mathrm{V}$；<br>（4）∵$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联， <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120221/201202211124296382369.gif\"><br>又∵$U_{\\text{电源}}$、$\\mathrm{R_{1}}$保持不变；<br>∴$\\mathrm{P_{1}}$随$\\mathrm{R_{2}}$的增大而减小。 <br>∴当滑片P向右滑动时，$\\mathrm{R_{2}}$的阻值变大 <br>∴$\\mathrm{P_{1}}$变小。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图a所示的电路中，电源电压保持不变，闭合开关s后，滑动变阻器的滑片P由B端移动到A端时，测得电阻$\\mathrm{R_{1}}$两端的电压与通过电阻$\\mathrm{R_{1}}$的电流的变化关系如图b所示。求： \n（1）电源的电压。\n（2）变阻器的最大阻值。\n（3）电压表$\\mathrm{V_{2}}$示数的变化范围。\n（4）请用电学公式结合控制变量法推理说明，滑片P向右滑动时，$\\mathrm{R_{1}}$消耗功率会变小的原因。 \n [图]",
+  "answerText": "解：\n（1）由图可知，当P在A端时电源电压加在$\\mathrm{R_{1}}$上，所以：$U_{\\text{电源}}=12\\,\\mathrm{V}$；\n（2）当P在A端时： [图]，$R_{2}=R_{\\text{总}}$一$R_{1}=24\\,\\mathrm{\\Omega }-8\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$；\n（3）当P在A端时：$\\mathrm{V_{2}}$的示数为$0\\,\\mathrm{V}$，当P在B端时：$U_{2}=U_{\\text{电源}}$一$U_{R1}=12\\,\\mathrm{V}$一$4\\,\\mathrm{V}=8\\,\\mathrm{V}$，所以电压表$\\mathrm{V_{2}}$示数的变化范围为：$0\\,\\mathrm{V}-8\\,\\mathrm{V}$；\n（4）∵$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联， [图]\n又∵$U_{\\text{电源}}$、$\\mathrm{R_{1}}$保持不变；\n∴$\\mathrm{P_{1}}$随$\\mathrm{R_{2}}$的增大而减小。 \n∴当滑片P向右滑动时，$\\mathrm{R_{2}}$的阻值变大 \n∴$\\mathrm{P_{1}}$变小。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120221/2012022111242962515456.gif",
+      "local": "images/0a/0afb1e22710659f3913a8531970ab304eb24f296.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120221/201202211124296331639.gif",
+      "local": "images/55/55ca09ed95590823f811e27c86ef9b3bb2254935.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120221/201202211124296382369.gif",
+      "local": "images/c2/c216dcf38e5c0db941d3db4051bdb4f83a07c125.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7e5b2f0914be67cc254b68b6e28e4234",
+  "textHash": "f61fb7dba06b967e5a14",
+  "crawledAt": "2026-12-12T08:57:16.306Z"
+}

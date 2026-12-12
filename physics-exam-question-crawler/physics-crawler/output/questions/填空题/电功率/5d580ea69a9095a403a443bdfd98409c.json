@@ -1,0 +1,49 @@
+{
+  "id": "5d580ea69a9095a403a443bdfd98409c",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某同学观察到他家里的电能表如图所示。电能表上标识的“$10\\,\\mathrm{A}$”表示该电能表的__________电流为$10\\,\\mathrm{A}$，他家同时工作的用电器的总功率不能超过________W。该同学观察到当他家里只有一台电热水器工作时，这个电能表上的转盘在4 min内转过了300转，则这台热水器的实际功率约为__________kW。</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_ST/SYS201906250809336239189594_ST.001.png\" width=\"113\" height=\"126\"></p>",
+  "options": [],
+  "answer": "标定 8800 1.5",
+  "analysis": "【解析】</p><p>根据电能表的额定电压和最大电流，由$P=UI$计算电路的最大功率；</p><p>根据电能表每消耗1kWh的电能，转盘就转过3000r；计算转动300r时消耗的电能；根据消耗的电能和时间，由公式<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.001.png\" width=\"44\" height=\"33\" class=\"math-img\">计算电功率即可。</p><p>由于电能表上标识的“$10\\,\\mathrm{A}$（$40\\,\\mathrm{A}$）”，所以电表电流上限是$40\\,\\mathrm{A}$，而电能表的标定电流是$10\\,\\mathrm{A}$；由此可知，家中用电器的总功率的最大值是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.002.png\" width=\"248\" height=\"22\">，</p><p>当转过300r消耗的电能是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.003.png\" width=\"195\" height=\"33\">，所以，热水器的实际功率是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.004.png\" width=\"183\" height=\"43\">。</p>",
+  "answerIsImage": false,
+  "stemText": "某同学观察到他家里的电能表如图所示。电能表上标识的“$10\\,\\mathrm{A}$”表示该电能表的__________电流为$10\\,\\mathrm{A}$，他家同时工作的用电器的总功率不能超过________W。该同学观察到当他家里只有一台电热水器工作时，这个电能表上的转盘在4 min内转过了300转，则这台热水器的实际功率约为__________kW。\n[图]",
+  "answerText": "标定 8800 1.5 【解析】\n根据电能表的额定电压和最大电流，由$P=UI$计算电路的最大功率；\n根据电能表每消耗1kWh的电能，转盘就转过3000r；计算转动300r时消耗的电能；根据消耗的电能和时间，由公式[图]计算电功率即可。\n由于电能表上标识的“$10\\,\\mathrm{A}$（$40\\,\\mathrm{A}$）”，所以电表电流上限是$40\\,\\mathrm{A}$，而电能表的标定电流是$10\\,\\mathrm{A}$；由此可知，家中用电器的总功率的最大值是：[图]，\n当转过300r消耗的电能是：[图]，所以，热水器的实际功率是：[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_ST/SYS201906250809336239189594_ST.001.png",
+      "local": "images/71/71313358146cfee55e2326b8f30a3b0aa8d7ece6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.001.png",
+      "local": "images/7b/7b19172c49afd9163aeb6c2d8317e278dede6a71.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.002.png",
+      "local": "images/f0/f0a04de09e063c94ca8892f32f8a05870c5b7b8a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.003.png",
+      "local": "images/63/6328aaaf64f7d31f122c09416d02a71514265de5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809336239189594_DA/SYS201906250809336239189594_DA.004.png",
+      "local": "images/30/30891d38d1ba6262029a098771acf3d152c69e76.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5d580ea69a9095a403a443bdfd98409c",
+  "textHash": "5133a9ab38d7c196e5c1",
+  "crawledAt": "2026-12-12T09:22:56.629Z"
+}

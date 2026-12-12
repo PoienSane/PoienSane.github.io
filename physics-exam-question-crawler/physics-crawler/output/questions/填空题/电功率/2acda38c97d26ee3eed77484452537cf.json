@@ -1,0 +1,33 @@
+{
+  "id": "2acda38c97d26ee3eed77484452537cf",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285eea79791f.png\">如图是电吹风机送热风时的工作电路．对应额定功率为$1100\\,\\mathrm{W}$，正常工作10分钟，消耗电能________焦，则电动机的机械能一定小于________焦．</p>",
+  "options": [],
+  "answer": "$6.6\\times 10^{5}$ $6.6\\times 10^{5}$",
+  "analysis": "分析：已知送热风时的额定功率和工作时间，根据公式$W=Pt$可求消耗的电能，电动机和电热丝并联，整个电路消耗的电能等于电动机的机械能与电热丝的内能之和．<br>解答：消耗的电能$W=Pt=1100\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$，<br>消耗的电能等于等于电动机的机械能与电热丝的内能之和，所以电动机的机械能一定小于$6.6\\times 10^{5}\\,\\mathrm{J}$．<br>故答案为：$6.6\\times 10^{5}$；$6.6\\times 10^{5}$．<br>点评：本题考查消耗电能的计算，关键是公式的应用，难点是知道整个电路消耗的电能等于电动机的机械能与电热丝的内能之和．",
+  "answerIsImage": false,
+  "stemText": "[图]如图是电吹风机送热风时的工作电路．对应额定功率为$1100\\,\\mathrm{W}$，正常工作10分钟，消耗电能________焦，则电动机的机械能一定小于________焦．",
+  "answerText": "$6.6\\times 10^{5}$ $6.6\\times 10^{5}$ 分析：已知送热风时的额定功率和工作时间，根据公式$W=Pt$可求消耗的电能，电动机和电热丝并联，整个电路消耗的电能等于电动机的机械能与电热丝的内能之和．\n解答：消耗的电能$W=Pt=1100\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$，\n消耗的电能等于等于电动机的机械能与电热丝的内能之和，所以电动机的机械能一定小于$6.6\\times 10^{5}\\,\\mathrm{J}$．\n故答案为：$6.6\\times 10^{5}$；$6.6\\times 10^{5}$．\n点评：本题考查消耗电能的计算，关键是公式的应用，难点是知道整个电路消耗的电能等于电动机的机械能与电热丝的内能之和．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285eea79791f.png",
+      "local": "images/d0/d0814999f1037d39541b08ddaf67272401bf2fa5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2acda38c97d26ee3eed77484452537cf",
+  "textHash": "1f181ca8b625d2d82a0a",
+  "crawledAt": "2026-12-12T09:25:59.042Z"
+}

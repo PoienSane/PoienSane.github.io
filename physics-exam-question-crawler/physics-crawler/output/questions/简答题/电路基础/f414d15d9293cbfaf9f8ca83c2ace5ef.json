@@ -1,0 +1,61 @@
+{
+  "id": "f414d15d9293cbfaf9f8ca83c2ace5ef",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年重庆市万盛区中考物理模拟试卷（解析版）",
+  "year": "2007",
+  "province": "重庆",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压为$15\\,\\mathrm{V}$保持不变，灯泡上只标有“$6\\,\\mathrm{V}$”字样，变阻器R的最大阻值为$36\\,\\mathrm{\\Omega }$，闭合开关S后，滑片置于中点时，小灯泡恰好正常发光．<br>（1）根据以上数据，算出与灯泡有关的3个未知电学物理量．<br>（2）请你自己补充一个条件，算出另一个与上不同的物理量．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据串联电路的特点求出灯泡正常发光时，滑动变阻器两端的电压，",
+  "analysis": "然后由欧姆定律求出灯泡正常发光时的电流，然后由欧姆定律求出灯泡的电阻，最后由$P=UI$求出灯泡的额定功率．<br>（2）可以求滑动变阻器阻值全部接入电路时，灯泡的实际功率．<br><em>解答：</em>解：（1）灯泡正常发光时滑动变阻器两端的电压$U_{\\text{滑}}=U-U_{L}=15\\,\\mathrm{V}-6\\,\\mathrm{V}=9\\,\\mathrm{V}$，<br>此时滑动变阻器接入电阻的阻值$R_{\\text{滑}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/0.png\">$=18\\,\\mathrm{\\Omega }$，<br>流过电路的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/2.png\">$=0.5\\,\\mathrm{A}$，灯泡的额定电流是$0.5\\,\\mathrm{A}$，<br>灯泡正常发光时的电阻$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/4.png\">$12\\,\\mathrm{\\Omega }$，<br>灯泡的额定功率$P=UI=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=3\\,\\mathrm{W}$．<br>答：灯泡的额定电流是$0.5\\,\\mathrm{A}$，灯泡电阻是$12\\,\\mathrm{\\Omega }$，灯泡的额定功率是$3\\,\\mathrm{W}$．<br>（2）求滑动变阻器阻值全部接入电路时，灯泡的实际功率．<br>滑动变阻器全部接入电路时，电路电流I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/6.png\">$=0.3125\\,\\mathrm{A}$，<br>灯泡的实际功率$P_{\\text{实}}=I$′$^{2}R_{L}=$（$0.3125\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }\\approx 1.17\\,\\mathrm{W}$，<br>答：滑动变阻器阻值全部接入电路时，灯泡实际功率是$1.17\\,\\mathrm{W}$．<br><em>点评：</em>本题是一道开放题，根据题意应用串联电路特点、欧姆定律、电功率公式进行计算，求出符合题意要求的量即可．",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$15\\,\\mathrm{V}$保持不变，灯泡上只标有“$6\\,\\mathrm{V}$”字样，变阻器R的最大阻值为$36\\,\\mathrm{\\Omega }$，闭合开关S后，滑片置于中点时，小灯泡恰好正常发光．\n（1）根据以上数据，算出与灯泡有关的3个未知电学物理量．\n（2）请你自己补充一个条件，算出另一个与上不同的物理量．\n[图]",
+  "answerText": "分析：（1）根据串联电路的特点求出灯泡正常发光时，滑动变阻器两端的电压， 然后由欧姆定律求出灯泡正常发光时的电流，然后由欧姆定律求出灯泡的电阻，最后由$P=UI$求出灯泡的额定功率．\n（2）可以求滑动变阻器阻值全部接入电路时，灯泡的实际功率．\n解答：解：（1）灯泡正常发光时滑动变阻器两端的电压$U_{\\text{滑}}=U-U_{L}=15\\,\\mathrm{V}-6\\,\\mathrm{V}=9\\,\\mathrm{V}$，\n此时滑动变阻器接入电阻的阻值$R_{\\text{滑}}=$[图]$=18\\,\\mathrm{\\Omega }$，\n流过电路的电流I=[图]$=$[图]$=0.5\\,\\mathrm{A}$，灯泡的额定电流是$0.5\\,\\mathrm{A}$，\n灯泡正常发光时的电阻$R_{L}=$[图]$=$[图]$12\\,\\mathrm{\\Omega }$，\n灯泡的额定功率$P=UI=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=3\\,\\mathrm{W}$．\n答：灯泡的额定电流是$0.5\\,\\mathrm{A}$，灯泡电阻是$12\\,\\mathrm{\\Omega }$，灯泡的额定功率是$3\\,\\mathrm{W}$．\n（2）求滑动变阻器阻值全部接入电路时，灯泡的实际功率．\n滑动变阻器全部接入电路时，电路电流I′$=$[图]$=$[图]$=0.3125\\,\\mathrm{A}$，\n灯泡的实际功率$P_{\\text{实}}=I$′$^{2}R_{L}=$（$0.3125\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }\\approx 1.17\\,\\mathrm{W}$，\n答：滑动变阻器阻值全部接入电路时，灯泡实际功率是$1.17\\,\\mathrm{W}$．\n点评：本题是一道开放题，根据题意应用串联电路特点、欧姆定律、电功率公式进行计算，求出符合题意要求的量即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_ST/images0.png",
+      "local": "images/c6/c6e770dab50f0429d6b44182a8b8402554d67873.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/0.png",
+      "local": "images/ed/ed26bd04bd0213253a5c9fb0b54f9a61b7b3335c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/1.png",
+      "local": "images/6e/6edd2c7f2af02f143fe61b74135debfdabbce0b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/2.png",
+      "local": "images/c4/c4372a1a25dc06e9b3b1590619b9475cf64baf67.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/3.png",
+      "local": "images/4d/4d8fb6b2208d20f3717b2f8af6357e33b11ee659.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/4.png",
+      "local": "images/cc/cc71a914cec3b6c11b821a7ae4eeec082cb2ce97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/5.png",
+      "local": "images/38/3875079f2eb7b2df491877ab40e756540c838a03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141631040207034/SYS201310241416310402070020_DA/6.png",
+      "local": "images/5d/5d52925235a95270c43c616a6c12d9c103fe8d75.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f414d15d9293cbfaf9f8ca83c2ace5ef",
+  "textHash": "ced799b7c68a9e703400",
+  "crawledAt": "2026-12-12T08:58:42.450Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "4ba8f5af4edcd248c3cb02993f21d548",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a83f3ffaa.png\">小梅想利用一块电压表和阻值已知的电阻$\\mathrm{R_{0}}$测量电阻$R_{x}$的阻值．小梅选择了满足实验要求的器材，并连接了部分实验电路，如图所示．小梅设计的实验电路的要求是：闭合开关$\\mathrm{S_{1}}$断开开关$\\mathrm{S_{2}}$，电压表的示数为$\\mathrm{U_{1}}$；闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电压表的示数为为$\\mathrm{U_{2}}$．<br>（1）请你根据要求完成图所示的实验电路的连接；<br>（2）请你用$\\mathrm{U_{1}}$、$\\mathrm{U_{2}}$和$\\mathrm{R_{0}}$表示出$R_{x}$，$R_{x}=$________．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）由题意可知，开关$\\mathrm{S_{2}}$与$R_{x}$并联，电压表与$\\mathrm{R_{0}}$并联，如下图所示；<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a83f6bdc8.png\"><br>（2）当闭合开关$\\mathrm{S_{1}}$断开开关$\\mathrm{S_{2}}$，电路是串联电路，电压表测$\\mathrm{R_{0}}$两端的电压，则电压表的示数为$\\mathrm{U_{1}}$；<br>闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{0}}$的简单电路，电压表测电源的电压，则电压表的示数为$\\mathrm{U_{2}}$；<br>$R_{x}$两端的电压$U_{x}=U_{2}-U_{1}$，<br>∵串联电路各处的电流相等，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/241905.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/318821.png\">，<br>解得：$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/423364.png\"><br>故答案为：<br>（1）如上图所示；<br>（2）<img src=\"https://thumb.zyjl.cn/pic5/latex/423364.png\">．<br>分析：（1）通过题意分析，用一块电压表来测量电阻$R_{x}$是要通过开关的通断来改变电路的性质，从而表示出$R_{x}$两端的电压和它的电流，再利用欧姆定律求出电阻．因此，开关$\\mathrm{S_{2}}$要与$R_{x}$并联，电压表应与$\\mathrm{R_{0}}$并联；<br>（2）当开关$\\mathrm{S_{2}}$断开时，电路为串联电路，电压表测$\\mathrm{R_{0}}$两端的电压；当开关$\\mathrm{S_{2}}$闭合时，电路中只有$\\mathrm{R_{0}}$工作，电压表测电源的电压，根据串联电路的特点结合欧姆定律得出等式，即可得出$R_{x}$的表达式．<br>点评：本题考查学生识别电路和设计电路的能力，会根据要求连接实物电路，并会熟练应用串联电路的特点和欧姆定律是解决本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]小梅想利用一块电压表和阻值已知的电阻$\\mathrm{R_{0}}$测量电阻$R_{x}$的阻值．小梅选择了满足实验要求的器材，并连接了部分实验电路，如图所示．小梅设计的实验电路的要求是：闭合开关$\\mathrm{S_{1}}$断开开关$\\mathrm{S_{2}}$，电压表的示数为$\\mathrm{U_{1}}$；闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电压表的示数为为$\\mathrm{U_{2}}$．\n（1）请你根据要求完成图所示的实验电路的连接；\n（2）请你用$\\mathrm{U_{1}}$、$\\mathrm{U_{2}}$和$\\mathrm{R_{0}}$表示出$R_{x}$，$R_{x}=$________．",
+  "answerText": "解：（1）由题意可知，开关$\\mathrm{S_{2}}$与$R_{x}$并联，电压表与$\\mathrm{R_{0}}$并联，如下图所示；\n[图]\n（2）当闭合开关$\\mathrm{S_{1}}$断开开关$\\mathrm{S_{2}}$，电路是串联电路，电压表测$\\mathrm{R_{0}}$两端的电压，则电压表的示数为$\\mathrm{U_{1}}$；\n闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电路为$\\mathrm{R_{0}}$的简单电路，电压表测电源的电压，则电压表的示数为$\\mathrm{U_{2}}$；\n$R_{x}$两端的电压$U_{x}=U_{2}-U_{1}$，\n∵串联电路各处的电流相等，\n∴[图]$=$[图]，\n解得：$R_{x}=$[图]\n故答案为：\n（1）如上图所示；\n（2）[图]．\n分析：（1）通过题意分析，用一块电压表来测量电阻$R_{x}$是要通过开关的通断来改变电路的性质，从而表示出$R_{x}$两端的电压和它的电流，再利用欧姆定律求出电阻．因此，开关$\\mathrm{S_{2}}$要与$R_{x}$并联，电压表应与$\\mathrm{R_{0}}$并联；\n（2）当开关$\\mathrm{S_{2}}$断开时，电路为串联电路，电压表测$\\mathrm{R_{0}}$两端的电压；当开关$\\mathrm{S_{2}}$闭合时，电路中只有$\\mathrm{R_{0}}$工作，电压表测电源的电压，根据串联电路的特点结合欧姆定律得出等式，即可得出$R_{x}$的表达式．\n点评：本题考查学生识别电路和设计电路的能力，会根据要求连接实物电路，并会熟练应用串联电路的特点和欧姆定律是解决本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a83f3ffaa.png",
+      "local": "images/21/21211984ce5f34a88c9e34639ea33802dd75a74a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a83f6bdc8.png",
+      "local": "images/73/73f4932b2c0128784d715551cc4e853c41eef477.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/241905.png",
+      "local": "images/95/95f3d563b3364ce06f645b04410d5f5a14d99e51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/318821.png",
+      "local": "images/7d/7dfa5b6f681df342a178fdd30d1ac89f47b7893e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/423364.png",
+      "local": "images/67/67bd25cdf8b06f75ddb05817bcb26111edd5a6c1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_4ba8f5af4edcd248c3cb02993f21d548",
+  "textHash": "752d8641e8b894bbd6d1",
+  "crawledAt": "2026-12-12T10:01:56.652Z"
+}

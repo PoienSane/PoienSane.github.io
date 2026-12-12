@@ -1,0 +1,45 @@
+{
+  "id": "9e470a4c6b28191f409405f6cd82e017",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．将规格为“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的A和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的B灯接入电压为$12\\,\\mathrm{V}$的电路中，既要使两灯都能正常发光，又要使整个电路消耗的电功率最小，如图所示的四种接法最合理的是（ ）<table><tbody><tr><td></td><td>A．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/22/c6f0509a.png\"></td><td></td><td>B．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/22/6e83c6a7.png\"></td><td></td><td>C．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/22/4ed17fd3.png\"></td><td></td><td>D．</td><td><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/22/83db4545.png\"></td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 灯泡正常发光时的电压和额定电压相等，根据$P=UI$求出两灯泡正常发光时的电流，根据并联电路中的电流特点结合两灯泡正常发光时的电流可知D电路图两灯泡不可能同时正常发光，其它选项可以，根据并联电路的电流特点比较三者干路电流的大小，然后根据$P=UI$判断电路中电功率最小的电路图．</p><p><b>解答</b> 解：由$P=UI$可得，两灯泡正常发光时的电流分别为：<br>$I_{A}=\\frac{{P}_{A}}{{U}_{A}}=\\frac{4W}{6V}=\\frac{2}{3}$A，$I_{B}=\\frac{{P}_{B}}{{U}_{B}}=\\frac{6W}{6V}=1\\,\\mathrm{A}$，<br>因并联电路中干路电流等于各支路电流之和，且$I_{A}$＜$I_{B}$，<br>所以，D选项两灯泡不可能同时正常发光，故D不符合题意；<br>由并联电路中干路电流等于各支路电流之和可知：<br>A选项中，两灯泡正常发光时，干路电流等于两灯泡额定电流加上通过滑片左侧电阻的电流，<br>B选项中，两灯泡正常发光时，干路电流等于两灯泡额定电流之和，<br>C选项中，两灯泡正常发光时，干路电流等于B灯泡的额定电流，<br>由$P=UI$可知，电源电压相同时，C选项中干路电流最小，整个电路消耗的电功率最小．<br>故选C．</p><p><b>点评</b> 本题考查了并联电路的电流特点和电功率公式的应用，分清选项中各电路图的连接特点是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．将规格为“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的A和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的B灯接入电压为$12\\,\\mathrm{V}$的电路中，既要使两灯都能正常发光，又要使整个电路消耗的电功率最小，如图所示的四种接法最合理的是（ ） | A． | [图] | | B． | [图] | | C． | [图] | | D． | [图] |",
+  "answerText": "分析 灯泡正常发光时的电压和额定电压相等，根据$P=UI$求出两灯泡正常发光时的电流，根据并联电路中的电流特点结合两灯泡正常发光时的电流可知D电路图两灯泡不可能同时正常发光，其它选项可以，根据并联电路的电流特点比较三者干路电流的大小，然后根据$P=UI$判断电路中电功率最小的电路图．\n解答 解：由$P=UI$可得，两灯泡正常发光时的电流分别为：\n$I_{A}=\\frac{{P}_{A}}{{U}_{A}}=\\frac{4W}{6V}=\\frac{2}{3}$A，$I_{B}=\\frac{{P}_{B}}{{U}_{B}}=\\frac{6W}{6V}=1\\,\\mathrm{A}$，\n因并联电路中干路电流等于各支路电流之和，且$I_{A}$＜$I_{B}$，\n所以，D选项两灯泡不可能同时正常发光，故D不符合题意；\n由并联电路中干路电流等于各支路电流之和可知：\nA选项中，两灯泡正常发光时，干路电流等于两灯泡额定电流加上通过滑片左侧电阻的电流，\nB选项中，两灯泡正常发光时，干路电流等于两灯泡额定电流之和，\nC选项中，两灯泡正常发光时，干路电流等于B灯泡的额定电流，\n由$P=UI$可知，电源电压相同时，C选项中干路电流最小，整个电路消耗的电功率最小．\n故选C．\n点评 本题考查了并联电路的电流特点和电功率公式的应用，分清选项中各电路图的连接特点是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/22/c6f0509a.png",
+      "local": "images/3b/3b7a59ac5d16da6e815eac48ae618ce8b73fc130.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/22/6e83c6a7.png",
+      "local": "images/3d/3dc16be6ea14d9e666ae886b90bfe82596b548dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/22/4ed17fd3.png",
+      "local": "images/ed/ed94e3eb7ded48ca1b5825719e96571098084f9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/22/83db4545.png",
+      "local": "images/0d/0dd4183084ffbf9077be48de7b4c2c19dafecde9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9e470a4c6b28191f409405f6cd82e017",
+  "textHash": "bdc58ed4bb4906fd91fd",
+  "crawledAt": "2026-12-12T09:34:57.850Z"
+}

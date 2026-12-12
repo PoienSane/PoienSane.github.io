@@ -1,0 +1,33 @@
+{
+  "id": "be7a32225b1b585e2da0cd6c63786d59",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/79/b2fbad4d.png\">你思考过“人在水平路面上前进时是否要克服重力做功”这一问题吗？如图所示，小文同学对此进行了研究．有关测量数据记录在下表中（表中的步距是指跨出每一步两角之间的距离；重心升降高度是指跨出每一步时，重心下降或升高的变化值）：请你根据上述测量数据进行以下计算分析（g取$10\\,\\mathrm{N/kg}$）：<br>（1）站立时，小文双脚与地面的接触面积为$400\\,\\mathrm{cm^{2}}$，则行走时小文对地面的压强是多少？<br>（2）如图所示时小文的脚跟提起后的姿势图．O点是脚尖与地面的接触点，阻力$\\mathrm{F_{2}}$的大小等于人的体重，其中$AO=16\\,\\mathrm{cm}$，$AB=4\\,\\mathrm{cm}$，则排肠肌提起脚跟的动力$\\mathrm{F_{1}}$为多大？<br>（3）小文行走$100\\,\\mathrm{m}$要克服重力做的功多少？克服重力做功的功率多大 <table> <tbody> <tr> <td>质量$m/kg$</td> <td>步距$l/m$</td> <td>重心升高或降低$h/m$</td> <td>步行距离$s/m$</td> <td>时间$t/s$</td></tr> <tr> <td>50</td> <td>0.50</td> <td>0.05</td> <td>100</td> <td>100</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）人行走时与地面的接触面积为一只脚的面积，此时人对地的压力等于其重力，可由$F=G=mg$得出，再由P=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>即可求出行走时小文对地面的压强．<br>（2）根据如图所示时小文的脚跟提起后的姿势图可知，这是一个杠杆原理，由杠杆平衡公式$F_{1}l_{1}=F_{2}l_{2}$即可求出排肠肌提起脚跟的动力．<br>（3）根据由于小文每走一步的步距为$0.50\\,\\mathrm{m}$，计算出走$100\\,\\mathrm{m}$应走的步数，再计算出小文重心移动的总高度h，利用$W=Gh$即可求出克服重力做的功，根据P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>即可求出克服重力做功的功率．</p><p><em>解答：</em>解：（1）人行走时与地面的接触面积为S=<table><tbody><tr><td>$400\\,\\mathrm{cm}2$</td></tr><tr><td>2</td></tr></tbody></table>$=200\\,\\mathrm{cm^{2}}=0.02\\,\\mathrm{m^{2}}$．<br>人对地的压力等于其重力，即$F=G=mg=50\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=500\\,\\mathrm{N}$．<br>∴对地压强为P=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$500\\,\\mathrm{N}$</td></tr><tr><td>$0.02\\,\\mathrm{m}2$</td></tr></tbody></table>$=2.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>（2）由杠杆平衡公式得，$F_{1}l_{1}=F_{2}l_{2}$<br>其中$AO=16\\,\\mathrm{cm}=0.16\\,\\mathrm{m}=l_{2}$，$l_{1}=AO+AB=16\\,\\mathrm{cm}+4\\,\\mathrm{cm}=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$．<br>$F_{1}=$<table><tbody><tr><td>F2l2</td></tr><tr><td>l1</td></tr></tbody></table>$=$<table><tbody><tr><td>$500\\,\\mathrm{N}\\times 0.16\\,\\mathrm{m}$</td></tr><tr><td>$0.2\\,\\mathrm{m}$</td></tr></tbody></table>$=400\\,\\mathrm{N}$．<br>（3）由于小文每走一步的步距为$0.50\\,\\mathrm{m}$，则走$100\\,\\mathrm{m}$应走<table><tbody><tr><td>$100\\,\\mathrm{m}$</td></tr><tr><td>$0.50\\,\\mathrm{m}$</td></tr></tbody></table>$=200$步．<br>则小文重心移动的总高度为$h=200\\times 0.05\\,\\mathrm{m}=10\\,\\mathrm{m}$<br>∴克服重力做的功为$W=Gh=500\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=5000\\,\\mathrm{J}$．<br>做功的功率为P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$5000\\,\\mathrm{J}$</td></tr><tr><td>$100\\,\\mathrm{s}$</td></tr></tbody></table>$=50\\,\\mathrm{W}$．<br>答：（1）行走时小文对地面的压强是$2.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>（2）排肠肌提起脚跟的动力$\\mathrm{F_{1}}$为$400\\,\\mathrm{N}$．<br>（3）小文行走$100\\,\\mathrm{m}$恤要克服重力做的功是$5000\\,\\mathrm{J}$．克服重力做功的功率是$50\\,\\mathrm{W}$．</p><p><em>点评：</em>此题主要考查压强的多大小及其计算，功的计算，功率的计算，杠杆的平衡条件等知识点，涉及到的知识点较多，综合性较强，计算时还要注意单位的统一，总之此题有一定的拔高难度，属于中档题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]你思考过“人在水平路面上前进时是否要克服重力做功”这一问题吗？如图所示，小文同学对此进行了研究．有关测量数据记录在下表中（表中的步距是指跨出每一步两角之间的距离；重心升降高度是指跨出每一步时，重心下降或升高的变化值）：请你根据上述测量数据进行以下计算分析（g取$10\\,\\mathrm{N/kg}$）：\n（1）站立时，小文双脚与地面的接触面积为$400\\,\\mathrm{cm^{2}}$，则行走时小文对地面的压强是多少？\n（2）如图所示时小文的脚跟提起后的姿势图．O点是脚尖与地面的接触点，阻力$\\mathrm{F_{2}}$的大小等于人的体重，其中$AO=16\\,\\mathrm{cm}$，$AB=4\\,\\mathrm{cm}$，则排肠肌提起脚跟的动力$\\mathrm{F_{1}}$为多大？\n（3）小文行走$100\\,\\mathrm{m}$要克服重力做的功多少？克服重力做功的功率多大 质量$m/kg$ | 步距$l/m$ | 重心升高或降低$h/m$ | 步行距离$s/m$ | 时间$t/s$ | \n 50 | 0.50 | 0.05 | 100 | 100 |",
+  "answerText": "分析：（1）人行走时与地面的接触面积为一只脚的面积，此时人对地的压力等于其重力，可由$F=G=mg$得出，再由P=F | \ns | \n即可求出行走时小文对地面的压强．\n（2）根据如图所示时小文的脚跟提起后的姿势图可知，这是一个杠杆原理，由杠杆平衡公式$F_{1}l_{1}=F_{2}l_{2}$即可求出排肠肌提起脚跟的动力．\n（3）根据由于小文每走一步的步距为$0.50\\,\\mathrm{m}$，计算出走$100\\,\\mathrm{m}$应走的步数，再计算出小文重心移动的总高度h，利用$W=Gh$即可求出克服重力做的功，根据P=W | \nt | \n即可求出克服重力做功的功率．\n解答：解：（1）人行走时与地面的接触面积为S=$400\\,\\mathrm{cm}2$ | \n2 | \n$=200\\,\\mathrm{cm^{2}}=0.02\\,\\mathrm{m^{2}}$．\n人对地的压力等于其重力，即$F=G=mg=50\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=500\\,\\mathrm{N}$．\n∴对地压强为P=F | \ns | \n$=$$500\\,\\mathrm{N}$ | \n$0.02\\,\\mathrm{m}2$ | \n$=2.5\\times 10^{4}\\,\\mathrm{Pa}$．\n（2）由杠杆平衡公式得，$F_{1}l_{1}=F_{2}l_{2}$\n其中$AO=16\\,\\mathrm{cm}=0.16\\,\\mathrm{m}=l_{2}$，$l_{1}=AO+AB=16\\,\\mathrm{cm}+4\\,\\mathrm{cm}=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$．\n$F_{1}=$F2l2 | \nl1 | \n$=$$500\\,\\mathrm{N}\\times 0.16\\,\\mathrm{m}$ | \n$0.2\\,\\mathrm{m}$ | \n$=400\\,\\mathrm{N}$．\n（3）由于小文每走一步的步距为$0.50\\,\\mathrm{m}$，则走$100\\,\\mathrm{m}$应走$100\\,\\mathrm{m}$ | \n$0.50\\,\\mathrm{m}$ | \n$=200$步．\n则小文重心移动的总高度为$h=200\\times 0.05\\,\\mathrm{m}=10\\,\\mathrm{m}$\n∴克服重力做的功为$W=Gh=500\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=5000\\,\\mathrm{J}$．\n做功的功率为P=W | \nt | \n$=$$5000\\,\\mathrm{J}$ | \n$100\\,\\mathrm{s}$ | \n$=50\\,\\mathrm{W}$．\n答：（1）行走时小文对地面的压强是$2.5\\times 10^{4}\\,\\mathrm{Pa}$．\n（2）排肠肌提起脚跟的动力$\\mathrm{F_{1}}$为$400\\,\\mathrm{N}$．\n（3）小文行走$100\\,\\mathrm{m}$恤要克服重力做的功是$5000\\,\\mathrm{J}$．克服重力做功的功率是$50\\,\\mathrm{W}$．\n点评：此题主要考查压强的多大小及其计算，功的计算，功率的计算，杠杆的平衡条件等知识点，涉及到的知识点较多，综合性较强，计算时还要注意单位的统一，总之此题有一定的拔高难度，属于中档题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/79/b2fbad4d.png",
+      "local": "images/9e/9e88e9ae80076221b7d116bb3bb9cbed40e8eddb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_be7a32225b1b585e2da0cd6c63786d59",
+  "textHash": "710f7fbc622c39160257",
+  "crawledAt": "2026-12-12T09:10:42.435Z"
+}

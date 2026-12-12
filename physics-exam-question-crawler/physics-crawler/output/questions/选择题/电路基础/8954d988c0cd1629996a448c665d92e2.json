@@ -1,0 +1,53 @@
+{
+  "id": "8954d988c0cd1629996a448c665d92e2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏省连云港市东海县启东中学九年级（上）物理寒假作业（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "张华同学在“探究通过导体的电流与其两端电压的关系”时，将记录的实验数据通过整理作出了如图所示的图象，根据图象，下列说法正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_ST/images0.png\"><br>A．甲导体的电阻是乙导体电阻的2倍<br>B．将甲、乙两导体并联在$3\\,\\mathrm{V}$的电源上，总电流为$0.6\\,\\mathrm{A}$<br>C．将甲、乙两导体串联在$3\\,\\mathrm{V}$的电源上，总功率为$0.9\\,\\mathrm{W}$<br>D．导体两端的电压与通过它电流的比值是导体的一种特性",
+  "options": [],
+  "answer": "<em>分析：</em>（1）I-U图象是一条倾斜的直线时，电流与电压成正比，根据图象读出电流相等时两电阻两端的电压，利用欧姆定律求出两电阻的阻值关系；<br>（2）两电阻并联时各支路两端的电压相等，根据图象读出对应的电流，利用并联电路的电流特点求出干路电流；<br>（3）两电阻串联时通过他们的电流相等，总电压等于各分电压之和，根据图象得出电路中的电流，利用$P=UI$求出总功率；<br>（4）电阻是导体本身的一种特性．<br><em>解答：</em>解：A、I-U图象是一条倾斜的直线时，电流与电压成正比，即甲、乙为等定值电阻，由图象可知，当通过两电阻的电流$I=0.3\\,\\mathrm{A}$时，$U_{\\text{甲}}=1.5\\,\\mathrm{V}$，$U_{\\text{乙}}=3.0\\,\\mathrm{V}$，根据欧姆定律可得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/4.png\">，故A不正确；<br>B、将甲、乙两导体并联在$3\\,\\mathrm{V}$的电源上时，两电阻两端的电压均为$3\\,\\mathrm{V}$，由图象可知，$I_{\\text{甲}}=0.6\\,\\mathrm{A}$，$I_{\\text{乙}}=0.3\\,\\mathrm{A}$，根据并联电路中干路电流等于各支路电流之和可得，总电流$I=I_{\\text{甲}}+I_{\\text{乙}}=0.6\\,\\mathrm{A}+0.3\\,\\mathrm{A}=0.9\\,\\mathrm{A}$，故B不正确；<br>C、将甲、乙两导体串联在$3\\,\\mathrm{V}$的电源上，通过两电阻的电流相等，且两电阻两端的电压之和等于$3\\,\\mathrm{V}$，由图象可知，当$I=0.2\\,\\mathrm{A}$时符合，总功率$P=UI=3\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.6\\,\\mathrm{W}$，故C不正确；<br>D、导体两端的电压与通过它电流的比值等于导体的电阻，电阻是导体的一种特性，故D正确．<br>故选D．<br><em>点评：</em>图象中反映的是电流与电压的关系，都是正比例函数，通过两段导体的电流与电压成正比；本题还可以从图象中读出电流与对应的电压，利用欧姆定律求出两电阻，再利用串联和并联电路的特点以及欧姆定律、电功率公式进行解答．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "张华同学在“探究通过导体的电流与其两端电压的关系”时，将记录的实验数据通过整理作出了如图所示的图象，根据图象，下列说法正确的是（ ）\n[图]\nA．甲导体的电阻是乙导体电阻的2倍\nB．将甲、乙两导体并联在$3\\,\\mathrm{V}$的电源上，总电流为$0.6\\,\\mathrm{A}$\nC．将甲、乙两导体串联在$3\\,\\mathrm{V}$的电源上，总功率为$0.9\\,\\mathrm{W}$\nD．导体两端的电压与通过它电流的比值是导体的一种特性",
+  "answerText": "分析：（1）I-U图象是一条倾斜的直线时，电流与电压成正比，根据图象读出电流相等时两电阻两端的电压，利用欧姆定律求出两电阻的阻值关系；\n（2）两电阻并联时各支路两端的电压相等，根据图象读出对应的电流，利用并联电路的电流特点求出干路电流；\n（3）两电阻串联时通过他们的电流相等，总电压等于各分电压之和，根据图象得出电路中的电流，利用$P=UI$求出总功率；\n（4）电阻是导体本身的一种特性．\n解答：解：A、I-U图象是一条倾斜的直线时，电流与电压成正比，即甲、乙为等定值电阻，由图象可知，当通过两电阻的电流$I=0.3\\,\\mathrm{A}$时，$U_{\\text{甲}}=1.5\\,\\mathrm{V}$，$U_{\\text{乙}}=3.0\\,\\mathrm{V}$，根据欧姆定律可得：[图]$=$[图]$=$[图]$=$[图]$=$[图]，故A不正确；\nB、将甲、乙两导体并联在$3\\,\\mathrm{V}$的电源上时，两电阻两端的电压均为$3\\,\\mathrm{V}$，由图象可知，$I_{\\text{甲}}=0.6\\,\\mathrm{A}$，$I_{\\text{乙}}=0.3\\,\\mathrm{A}$，根据并联电路中干路电流等于各支路电流之和可得，总电流$I=I_{\\text{甲}}+I_{\\text{乙}}=0.6\\,\\mathrm{A}+0.3\\,\\mathrm{A}=0.9\\,\\mathrm{A}$，故B不正确；\nC、将甲、乙两导体串联在$3\\,\\mathrm{V}$的电源上，通过两电阻的电流相等，且两电阻两端的电压之和等于$3\\,\\mathrm{V}$，由图象可知，当$I=0.2\\,\\mathrm{A}$时符合，总功率$P=UI=3\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=0.6\\,\\mathrm{W}$，故C不正确；\nD、导体两端的电压与通过它电流的比值等于导体的电阻，电阻是导体的一种特性，故D正确．\n故选D．\n点评：图象中反映的是电流与电压的关系，都是正比例函数，通过两段导体的电流与电压成正比；本题还可以从图象中读出电流与对应的电压，利用欧姆定律求出两电阻，再利用串联和并联电路的特点以及欧姆定律、电功率公式进行解答．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_ST/images0.png",
+      "local": "images/22/22f5e45ec7ac025b91b4c6b40b717d94ca4364ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/0.png",
+      "local": "images/4e/4e39e2b46f366f02fb0cd6a061ec85c5f8a05572.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/1.png",
+      "local": "images/3e/3e57a7226b8ee9fd7d8c3f04befeac3f13894c8a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/2.png",
+      "local": "images/04/049c41ae7499c3832acbc4cd19aea1cf43de109e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/3.png",
+      "local": "images/2c/2c4a93f643c442ee677acc1dc09c160ffe55b115.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589005_DA/4.png",
+      "local": "images/bd/bdbc8c8be8bb278216c55e28b3af4642ca78401d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8954d988c0cd1629996a448c665d92e2",
+  "textHash": "460037a1fc1a604f603d",
+  "crawledAt": "2026-12-11T13:44:53.584Z"
+}

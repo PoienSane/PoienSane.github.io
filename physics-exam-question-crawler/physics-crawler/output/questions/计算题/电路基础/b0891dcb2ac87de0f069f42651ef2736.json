@@ -1,0 +1,65 @@
+{
+  "id": "b0891dcb2ac87de0f069f42651ef2736",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图所示的电路中，电源电压为$6\\,\\mathrm{V}$，电阻$R1=10\\,\\mathrm{\\Omega }$，$R2=30\\,\\mathrm{\\Omega }$。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_ST/SYS202007220650022460547524_ST.001.png\" width=\"143\" height=\"86\"></p><p>（1）通过电阻R1的电流；</p><p>（2）电路消耗的总功率；</p><p>（3）现用变阻器R0替换电阻R1、R2中的一个后，闭合开关，在移动变阻器滑片过程中发现电流表示数的最大变化量为$0.4\\,\\mathrm{A}$。求变阻器的最大电阻。</p>",
+  "options": [],
+  "answer": "（1）0.15；（2）0.9；（3）20",
+  "analysis": "【解析】</p><p>(1)由电路图可知，R1与R2串联，电流处处相等，所以通过电阻R1的电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.001.png\" width=\"235\" height=\"46\"> </p><p>(2) 电路消耗的总功率为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.002.png\" width=\"175\" height=\"19\"></p><p>(3)在移动变阻器滑片过程中发现电流表示数的最大变化量为$0.4\\,\\mathrm{A}$，即电路中的最大电流不能小于$0.4\\,\\mathrm{A}$，根据欧姆定律可知，此时电路中的最小电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.003.png\" width=\"164\" height=\"46\"> </p><p>即电路中的最小电阻不超过$15\\,\\mathrm{\\Omega }$，所以替换的是R2。当R1、R0串联接入电路中时，移动滑动变阻器的滑片，当滑动变阻器接入电路电阻为0时，电路中的电流最大，最大电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.004.png\" width=\"154\" height=\"46\"></p><p>则最小电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.005.png\" width=\"234\" height=\"26\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.006.png\" width=\"13\" height=\"19\" class=\"math-img\"></p><p>此时滑动变阻器全部接入电路中，则总电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.007.png\" width=\"158\" height=\"47\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.006.png\" width=\"13\" height=\"19\" class=\"math-img\"></p><p>滑动变阻器的最大阻值为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.008.png\" width=\"190\" height=\"24\"></p><p>答：(1)通过电阻R1的电流为$0.15\\,\\mathrm{A}$；<br>(2) 电路消耗的总功率为$0.9\\,\\mathrm{W}$；<br>(3) 变阻器的最大电阻为$20\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "图所示的电路中，电源电压为$6\\,\\mathrm{V}$，电阻$R1=10\\,\\mathrm{\\Omega }$，$R2=30\\,\\mathrm{\\Omega }$。求：\n[图]\n（1）通过电阻R1的电流；\n（2）电路消耗的总功率；\n（3）现用变阻器R0替换电阻R1、R2中的一个后，闭合开关，在移动变阻器滑片过程中发现电流表示数的最大变化量为$0.4\\,\\mathrm{A}$。求变阻器的最大电阻。",
+  "answerText": "（1）0.15；（2）0.9；（3）20 【解析】\n(1)由电路图可知，R1与R2串联，电流处处相等，所以通过电阻R1的电流为\n[图] \n(2) 电路消耗的总功率为\n[图]\n(3)在移动变阻器滑片过程中发现电流表示数的最大变化量为$0.4\\,\\mathrm{A}$，即电路中的最大电流不能小于$0.4\\,\\mathrm{A}$，根据欧姆定律可知，此时电路中的最小电阻为\n[图] \n即电路中的最小电阻不超过$15\\,\\mathrm{\\Omega }$，所以替换的是R2。当R1、R0串联接入电路中时，移动滑动变阻器的滑片，当滑动变阻器接入电路电阻为0时，电路中的电流最大，最大电流为\n[图]\n则最小电流为\n[图][图]\n此时滑动变阻器全部接入电路中，则总电阻为\n[图][图]\n滑动变阻器的最大阻值为\n[图]\n答：(1)通过电阻R1的电流为$0.15\\,\\mathrm{A}$；\n(2) 电路消耗的总功率为$0.9\\,\\mathrm{W}$；\n(3) 变阻器的最大电阻为$20\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_ST/SYS202007220650022460547524_ST.001.png",
+      "local": "images/88/88a1d7733c644002cb44bbdacc36d84ba00fa96d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.001.png",
+      "local": "images/1e/1e4ccd6d473bdbe730a446271acb68edaa56edbe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.002.png",
+      "local": "images/08/080a9438bfc076c98a34b40e79129dbb66c0ed12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.003.png",
+      "local": "images/62/62498bdc1991033095dc70e4649b617f398f13fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.004.png",
+      "local": "images/d2/d2c66d77bd80bef99b599e008acbae80ac8da27a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.005.png",
+      "local": "images/87/87cef5829ab5cf1ea3983d13110a9c6eff864cc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.006.png",
+      "local": "images/c6/c64a958ebff30176522d54c9ca72544bdb4dedd8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.007.png",
+      "local": "images/5f/5fb62704d7f6963985ffcec283630d80d4ad3958.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650022460547524_DA/SYS202007220650022460547524_DA.008.png",
+      "local": "images/12/1258cf3ce15a635ba6c7171e866344526ef4b4c7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b0891dcb2ac87de0f069f42651ef2736",
+  "textHash": "b32e75461b2f1d463f6c",
+  "crawledAt": "2026-12-12T08:55:12.924Z"
+}

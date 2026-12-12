@@ -1,0 +1,61 @@
+{
+  "id": "ef299aa84a236aef7ace0b275f39b032",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5283bf4d31ee0.png\">电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电流随电压变化的图象如图所示，若把它们串联在$9\\,\\mathrm{V}$的电路中，$1\\,\\mathrm{min}$内电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$共有________J的电能转化为内能．</p>",
+  "options": [],
+  "answer": "162",
+  "analysis": "分析：从图象上找出一组电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电压和电流，根据公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">求出电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值；根据公式W=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t求出消耗的电能．<br>解答：电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119182.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58374.png\">$=20\\,\\mathrm{\\Omega }$；电阻$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19327.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119183.png\">$=10\\,\\mathrm{\\Omega }$；<br>串联时总电阻$R=R_{1}+R_{2}=20\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$；<br>转化的电能W=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t=<img src=\"https://thumb.zyjl.cn/pic5/latex/235327.png\">$\\times 60\\,\\mathrm{s}=162\\,\\mathrm{J}$．<br>故答案为：162．<br>点评：本题考查电阻、消耗电能的计算，要知道串联电路电阻和电流的规律，要学会正确分析图象．",
+  "answerIsImage": false,
+  "stemText": "[图]电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电流随电压变化的图象如图所示，若把它们串联在$9\\,\\mathrm{V}$的电路中，$1\\,\\mathrm{min}$内电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$共有________J的电能转化为内能．",
+  "answerText": "162 分析：从图象上找出一组电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的电压和电流，根据公式R=[图]求出电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值；根据公式W=[图]t求出消耗的电能．\n解答：电阻$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；电阻$R_{2}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n串联时总电阻$R=R_{1}+R_{2}=20\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$；\n转化的电能W=[图]t=[图]$\\times 60\\,\\mathrm{s}=162\\,\\mathrm{J}$．\n故答案为：162．\n点评：本题考查电阻、消耗电能的计算，要知道串联电路电阻和电流的规律，要学会正确分析图象．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5283bf4d31ee0.png",
+      "local": "images/30/30e637b9f4e6cf967d42e715be1f1e11707c803c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119182.png",
+      "local": "images/2a/2a75d219c3503e6a742beac20b22486e1bc8b32a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58374.png",
+      "local": "images/af/af8e6b1eaae4e0ce81bbc67c6810556b64a13d2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19327.png",
+      "local": "images/b6/b69dcd5db4587a115c9fb770d0cb45ac75547e41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119183.png",
+      "local": "images/02/023ebc6da1df03c7484ee280be13b46748900959.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/235327.png",
+      "local": "images/fa/fa0a0b470461bb31fb5bbf4f77d740089681f528.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ef299aa84a236aef7ace0b275f39b032",
+  "textHash": "a50eb69ee68c6a873c5a",
+  "crawledAt": "2026-12-12T09:54:34.251Z"
+}

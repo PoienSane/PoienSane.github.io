@@ -1,0 +1,37 @@
+{
+  "id": "4d636f014d3cd82a0ca8705023dfff0f",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/47/1cf07bb9.png\">如图所示，是某工厂数控机床上关键部件的控制盒，控制盒内有三个接线柱ABC和指示灯和电铃各一只，当连接AC时，灯亮、铃不响；当连接AB时，铃响、灯不亮；当连接BC时，灯不亮、铃不响．根据上述情况，在下面的虚框内画出符合要求的电路．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>根据上述条件可以看出，只有当导线接A时，灯或电铃才有可能工作，因此A接线柱与电源串联；由三个条件容易判断出灯和电铃互不影响，因此两者是并联关系；当连接AC时可知，电路中只有灯连入电路，此时A与电源连接，那么C肯定在电灯所在支路；当连接AB时，此时电路只有电铃连入电路，同理，可以判断出B在电铃所在支路；根据要求画图即可．</p><p><em>解答：</em>解：由分析知：电灯和电铃并联，电灯和接线柱C在同一支路，电铃和接线柱B在同一支路，接线柱A直接与电源相连；故答案如图：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201211/19/a9a3d961.png\"></p><p><em>点评：</em>此题是典型的黑盒问题，要学会利用题目已给条件，逐条分析电路的连接方式，难度较大．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，是某工厂数控机床上关键部件的控制盒，控制盒内有三个接线柱ABC和指示灯和电铃各一只，当连接AC时，灯亮、铃不响；当连接AB时，铃响、灯不亮；当连接BC时，灯不亮、铃不响．根据上述情况，在下面的虚框内画出符合要求的电路．",
+  "answerText": "分析：根据上述条件可以看出，只有当导线接A时，灯或电铃才有可能工作，因此A接线柱与电源串联；由三个条件容易判断出灯和电铃互不影响，因此两者是并联关系；当连接AC时可知，电路中只有灯连入电路，此时A与电源连接，那么C肯定在电灯所在支路；当连接AB时，此时电路只有电铃连入电路，同理，可以判断出B在电铃所在支路；根据要求画图即可．\n解答：解：由分析知：电灯和电铃并联，电灯和接线柱C在同一支路，电铃和接线柱B在同一支路，接线柱A直接与电源相连；故答案如图：\n[图]\n点评：此题是典型的黑盒问题，要学会利用题目已给条件，逐条分析电路的连接方式，难度较大．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/47/1cf07bb9.png",
+      "local": "images/02/02ad355ad04566c4890475a29ca010dfac507444.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201211/19/a9a3d961.png",
+      "local": "images/a4/a4a890bd0cd01a282959c4a06964175c35643155.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4d636f014d3cd82a0ca8705023dfff0f",
+  "textHash": "428e85ab43a2ceb6d235",
+  "crawledAt": "2026-12-12T08:58:46.171Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "24b640df225bfc32bfb5844ff5a06cca",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5286693908951.png\">匀加速直线运动中有这样的二个结论：做匀加速直线运动的物体，在某段时间的中间时刻的速度等于这段时间内的初始时刻的速度和末了时刻的速度的平均值（或等于这段时间内的平均速度）；运动距离s等于这段时间内的平均速度乘以这段时间．现在有一个小物体由静止开始从A点向B点做匀加速直线运动，已知A、B的距离为S，小物体运动到C点时的时间是全部时间的一半，到D点的速度是到B点的速度的一半，如图所示，则C、D间的距离为________．</p>",
+  "options": [],
+  "answer": "0",
+  "analysis": "分析：根据题意求出物体在C点与D点的速度，根据两者速度关系，判断这两点间的距离关系．<br>解答：由题意知，小物体由静止开始从A点向B点做匀加速直线运动，则$V_{A}=0$；<br>小物体运动到C点时的时间是全部时间的一半，由题意知$V_{C}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/290898.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/290899.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/290900.png\">；<br>由题意知：小物体到D点的速度是到B点的速度的一半，即$V_{D}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/290900.png\">，所以$V_{C}=V_{D}$，<br>由于小物体从A到B做初速度为零的匀加速直线运动，在不同时刻，物体的速度不同，<br>如果速度相同，则它们是同一时刻，由于$V_{C}=V_{D}$，则时刻C与时刻D是同一时刻，<br>它们位于同一位置，即C点与D点重合，是同一点，则C、D间的距离为0．<br>故答案为：0．<br>点评：本题是一道信息给予题，认真审题、充分理解题意，根据题意求出C、D两点的速度，从而判断出这两点是同一点是解题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]匀加速直线运动中有这样的二个结论：做匀加速直线运动的物体，在某段时间的中间时刻的速度等于这段时间内的初始时刻的速度和末了时刻的速度的平均值（或等于这段时间内的平均速度）；运动距离s等于这段时间内的平均速度乘以这段时间．现在有一个小物体由静止开始从A点向B点做匀加速直线运动，已知A、B的距离为S，小物体运动到C点时的时间是全部时间的一半，到D点的速度是到B点的速度的一半，如图所示，则C、D间的距离为________．",
+  "answerText": "0 分析：根据题意求出物体在C点与D点的速度，根据两者速度关系，判断这两点间的距离关系．\n解答：由题意知，小物体由静止开始从A点向B点做匀加速直线运动，则$V_{A}=0$；\n小物体运动到C点时的时间是全部时间的一半，由题意知$V_{C}=$[图]$=$[图]$=$[图]；\n由题意知：小物体到D点的速度是到B点的速度的一半，即$V_{D}=$[图]，所以$V_{C}=V_{D}$，\n由于小物体从A到B做初速度为零的匀加速直线运动，在不同时刻，物体的速度不同，\n如果速度相同，则它们是同一时刻，由于$V_{C}=V_{D}$，则时刻C与时刻D是同一时刻，\n它们位于同一位置，即C点与D点重合，是同一点，则C、D间的距离为0．\n故答案为：0．\n点评：本题是一道信息给予题，认真审题、充分理解题意，根据题意求出C、D两点的速度，从而判断出这两点是同一点是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5286693908951.png",
+      "local": "images/06/069fa6e93f42e267ed734451bf5cd71829024919.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/290898.png",
+      "local": "images/87/8714aa7c1c570d219b243ffb46a949abecb76343.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/290899.png",
+      "local": "images/c9/c9eda922d0d11826dce7616a395c667257a98c3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/290900.png",
+      "local": "images/27/271a484b08f0263274eca191c7338d818eccaf7a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_24b640df225bfc32bfb5844ff5a06cca",
+  "textHash": "9a01746f394ea7557c9a",
+  "crawledAt": "2026-12-12T08:53:31.062Z"
+}

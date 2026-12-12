@@ -1,0 +1,33 @@
+{
+  "id": "48c95680685c8a5f54635558e7c5c2b6",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "12．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201611/138/046df8b6.png\">如图所示的电路，电源电压保持不变，$\\mathrm{R_{1}}$阻值为$20\\,\\mathrm{\\Omega }$．闭合开关，电流表$\\mathrm{A_{1}}$示数为$0.3\\,\\mathrm{A}$，$\\mathrm{A_{2}}$示数为$0.5\\,\\mathrm{A}$，求：<br>（1）流过电阻$\\mathrm{R_{1}}$的电流？<br>（2）电源电压？<br>（3）电阻$\\mathrm{R_{2}}$的阻值？",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．<br>（1）电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，可知流过电阻$\\mathrm{R_{1}}$的电流；<br>（2）根据并联电路的电压特点和欧姆定律求出电源的电压；<br>（3）根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，根据欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．<br>（1）电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，则流过电阻$\\mathrm{R_{1}}$的电流为$0.3\\,\\mathrm{A}$；<br>（2）并联电路中各支路两端的电压相等，<br>根据欧姆定律可得，电源的电压：<br>$U=U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（3）∵并联电路中干路电流等于各支路电流之和，<br>通过电阻$\\mathrm{R_{2}}$的电路：<br>$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>根据I=$\\frac{U}{R}$得：<br>$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$；<br>答：（1）流过电阻$\\mathrm{R_{1}}$的电流为$0.3\\,\\mathrm{A}$；<br>（2）电源电压位$6\\,\\mathrm{V}$；<br>（3）电阻$\\mathrm{R_{2}}$的阻值位$30\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律的应用，难易程度适中．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "12．[图]如图所示的电路，电源电压保持不变，$\\mathrm{R_{1}}$阻值为$20\\,\\mathrm{\\Omega }$．闭合开关，电流表$\\mathrm{A_{1}}$示数为$0.3\\,\\mathrm{A}$，$\\mathrm{A_{2}}$示数为$0.5\\,\\mathrm{A}$，求：\n（1）流过电阻$\\mathrm{R_{1}}$的电流？\n（2）电源电压？\n（3）电阻$\\mathrm{R_{2}}$的阻值？",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．\n（1）电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，可知流过电阻$\\mathrm{R_{1}}$的电流；\n（2）根据并联电路的电压特点和欧姆定律求出电源的电压；\n（3）根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，根据欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．\n解答 解：由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．\n（1）电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，则流过电阻$\\mathrm{R_{1}}$的电流为$0.3\\,\\mathrm{A}$；\n（2）并联电路中各支路两端的电压相等，\n根据欧姆定律可得，电源的电压：\n$U=U_{1}=I_{1}R_{1}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（3）∵并联电路中干路电流等于各支路电流之和，\n通过电阻$\\mathrm{R_{2}}$的电路：\n$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n根据I=$\\frac{U}{R}$得：\n$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.2A}=30\\,\\mathrm{\\Omega }$；\n答：（1）流过电阻$\\mathrm{R_{1}}$的电流为$0.3\\,\\mathrm{A}$；\n（2）电源电压位$6\\,\\mathrm{V}$；\n（3）电阻$\\mathrm{R_{2}}$的阻值位$30\\,\\mathrm{\\Omega }$．\n点评 本题考查了并联电路的特点和欧姆定律的应用，难易程度适中．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201611/138/046df8b6.png",
+      "local": "images/d7/d7719feb74ec612d9e0af2eb5d82bcc084871b21.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_48c95680685c8a5f54635558e7c5c2b6",
+  "textHash": "5f3dee0fc76df3c6a02f",
+  "crawledAt": "2026-12-12T09:22:19.379Z"
+}

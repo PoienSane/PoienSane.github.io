@@ -1,0 +1,53 @@
+{
+  "id": "92e1b22d2b5e9f5152e7440f008cf71e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>发动机是汽车的核心部件，发动机的质量决定了整车的性能和品质．若某台以93号汽油为燃料的汽车，其发动机的相关数据如下表所示．表中空燃比指汽缸内空气和燃油的质量比．</p></strong><table><tbody><tr><td><p>$1\\,\\mathrm{min}$内完成的工作循环数</p></td><td><p>2400个</p></td><td><p>汽缸内汽油和空气混合气体的密度</p></td><td><p>$1.3\\,\\mathrm{kg/m}3$</p></td></tr><tr><td><p>汽缸的工作容积</p></td><td><p>$1.8\\,\\mathrm{L}$</p></td><td><p>汽油的热值</p></td><td><p>$4.6\\times 107\\,\\mathrm{J/kg}$</p></td></tr><tr><td><p>发动机最大功率</p></td><td><p>$82.8\\,\\mathrm{kW}$</p></td><td><p>空燃比</p></td><td><p>12：1</p></td></tr></tbody></table><p>（1）汽车内燃机一个工作循环包括四个冲程，一个汽缸正常工作四个冲程的顺序 （对甲、乙、丙、丁重新排序），其中内能转化为机械能的冲程是图 ．</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_ST/SYS201712301132584100747014_ST.001.png\" width=\"486\" height=\"149\"></p><p>（2）汽车以$120\\,\\mathrm{km/h}$的速度匀速运动时发动机的输出功率最大，此时汽车$1\\,\\mathrm{min}$内做的有用功是多少？</p><p>（3）汽车完成一个工作循环时，气缸内汽油和空气混合气体的质量是 kg，气缸内汽油的质量是 kg，燃料完全燃烧放出的热量是多少？</p><p>（4）当汽车以$120\\,\\mathrm{km/h}$的速度匀速行驶时，发动机的效率是多大？</p>",
+  "options": [],
+  "answer": "（1）乙甲丁丙；丁；</p><p>（2）汽车$1\\,\\mathrm{min}$内做的有用功是$4.968\\times 105\\,\\mathrm{J}$；</p><p>（3）$2.34\\times 10$﹣3；$1.8\\times 10$﹣$4\\,\\mathrm{kg}$；燃料完全燃烧放出的热量是$8.28\\times 103\\,\\mathrm{J}$；</p><p>（4）发动机的效率是25%．",
+  "analysis": "【解析】解：（1）甲中的两个气阀都关闭，活塞向上运动，所以为压缩冲程，是第二冲程；</p><p>乙中的一个气阀打开，活塞向下运动，所以为吸气冲程，是第一冲程；</p><p>丙中的一个气阀打开，活塞向上运动，所以为排气冲程，是第四冲程；</p><p>丁中的两个气阀都关闭，活塞下运动，所以为做功冲程，是第三冲程；</p><p>故一个汽缸正常工作四个冲程的顺序是：乙甲丁丙；</p><p>其中做功冲程（即图丁）内燃机给汽车提供动力，此冲程中能量的转化是内能转化为机械能．</p><p>（2）发动机的最大功率$P=82.8\\,\\mathrm{kW}=8.28\\times 104\\,\\mathrm{W}$，时间$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}$，</p><p>由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">得，汽车$1\\,\\mathrm{min}$内做的有用功</p><p>$W_{\\text{有}}=Pt=8.28\\times 104\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=4.968\\times 106\\,\\mathrm{J}$；</p><p>（3）汽缸内汽油和空气混合气体的体积等于汽缸的工作容积，</p><p>即$V=V$容$=1.8\\,\\mathrm{L}=1.8\\times 10$﹣$3\\,\\mathrm{m}$，</p><p>由$\\rho =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.002.png\" width=\"10\" height=\"35\" class=\"math-img\">得，汽油和空气混合气体的质量：</p><p>$m=\\rho V=1.3\\,\\mathrm{kg/m}3\\times 1.8\\times 10$﹣$3\\,\\mathrm{m}3=2.34\\times 10$﹣$3\\,\\mathrm{kg}$，</p><p>因为空燃比是13：1，</p><p>所以汽油的质量：m汽油$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.003.png\" width=\"18\" height=\"35\" class=\"math-img\">m=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.003.png\" width=\"18\" height=\"35\" class=\"math-img\">$\\times 2.34\\times 10$﹣$3\\,\\mathrm{kg}=1.8\\times 10$﹣$4\\,\\mathrm{kg}$，</p><p>完成一个工作循环时，汽油燃烧释放的热量：</p><p>$Q_{\\text{放}}=m$汽油q</p><p>$=1.8\\times 10$﹣$4\\,\\mathrm{kg}\\times 4.6\\times 107\\,\\mathrm{J/kg}$</p><p>$=8.28\\times 103\\,\\mathrm{J}$．</p><p>（4）$1\\,\\mathrm{min}$内完成的工作循环数是2400个，</p><p>则$1\\,\\mathrm{min}$内汽油燃烧释放的热量：</p><p>Q放′$=2400Q_{\\text{放}}=2400\\times 8.28\\times 103\\,\\mathrm{J}=1.9872\\times 107\\,\\mathrm{J}$；</p><p>发动机的效率：</p><p>$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.004.png\" width=\"25\" height=\"52\">$\\times 100\\%$</p><p>$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.005.png\" width=\"103\" height=\"46\">$\\times 100\\%$</p><p>$=25\\%$．</p><p>答：（1）乙甲丁丙；丁；</p><p>（2）汽车$1\\,\\mathrm{min}$内做的有用功是$4.968\\times 105\\,\\mathrm{J}$；</p><p>（3）$2.34\\times 10$﹣3；$1.8\\times 10$﹣$4\\,\\mathrm{kg}$；燃料完全燃烧放出的热量是$8.28\\times 103\\,\\mathrm{J}$；</p><p>（4）发动机的效率是25%．</p>",
+  "answerIsImage": false,
+  "stemText": "发动机是汽车的核心部件，发动机的质量决定了整车的性能和品质．若某台以93号汽油为燃料的汽车，其发动机的相关数据如下表所示．表中空燃比指汽缸内空气和燃油的质量比．\n$1\\,\\mathrm{min}$内完成的工作循环数\n | 2400个\n | 汽缸内汽油和空气混合气体的密度\n | $1.3\\,\\mathrm{kg/m}3$\n | \n汽缸的工作容积\n | $1.8\\,\\mathrm{L}$\n | 汽油的热值\n | $4.6\\times 107\\,\\mathrm{J/kg}$\n | \n发动机最大功率\n | $82.8\\,\\mathrm{kW}$\n | 空燃比\n | 12：1\n | \n（1）汽车内燃机一个工作循环包括四个冲程，一个汽缸正常工作四个冲程的顺序 （对甲、乙、丙、丁重新排序），其中内能转化为机械能的冲程是图 ．\n[图]\n（2）汽车以$120\\,\\mathrm{km/h}$的速度匀速运动时发动机的输出功率最大，此时汽车$1\\,\\mathrm{min}$内做的有用功是多少？\n（3）汽车完成一个工作循环时，气缸内汽油和空气混合气体的质量是 kg，气缸内汽油的质量是 kg，燃料完全燃烧放出的热量是多少？\n（4）当汽车以$120\\,\\mathrm{km/h}$的速度匀速行驶时，发动机的效率是多大？",
+  "answerText": "（1）乙甲丁丙；丁；\n（2）汽车$1\\,\\mathrm{min}$内做的有用功是$4.968\\times 105\\,\\mathrm{J}$；\n（3）$2.34\\times 10$﹣3；$1.8\\times 10$﹣$4\\,\\mathrm{kg}$；燃料完全燃烧放出的热量是$8.28\\times 103\\,\\mathrm{J}$；\n（4）发动机的效率是25%． 【解析】解：（1）甲中的两个气阀都关闭，活塞向上运动，所以为压缩冲程，是第二冲程；\n乙中的一个气阀打开，活塞向下运动，所以为吸气冲程，是第一冲程；\n丙中的一个气阀打开，活塞向上运动，所以为排气冲程，是第四冲程；\n丁中的两个气阀都关闭，活塞下运动，所以为做功冲程，是第三冲程；\n故一个汽缸正常工作四个冲程的顺序是：乙甲丁丙；\n其中做功冲程（即图丁）内燃机给汽车提供动力，此冲程中能量的转化是内能转化为机械能．\n（2）发动机的最大功率$P=82.8\\,\\mathrm{kW}=8.28\\times 104\\,\\mathrm{W}$，时间$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}$，\n由P=[图]得，汽车$1\\,\\mathrm{min}$内做的有用功\n$W_{\\text{有}}=Pt=8.28\\times 104\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=4.968\\times 106\\,\\mathrm{J}$；\n（3）汽缸内汽油和空气混合气体的体积等于汽缸的工作容积，\n即$V=V$容$=1.8\\,\\mathrm{L}=1.8\\times 10$﹣$3\\,\\mathrm{m}$，\n由$\\rho =$[图]得，汽油和空气混合气体的质量：\n$m=\\rho V=1.3\\,\\mathrm{kg/m}3\\times 1.8\\times 10$﹣$3\\,\\mathrm{m}3=2.34\\times 10$﹣$3\\,\\mathrm{kg}$，\n因为空燃比是13：1，\n所以汽油的质量：m汽油$=$[图]m=[图]$\\times 2.34\\times 10$﹣$3\\,\\mathrm{kg}=1.8\\times 10$﹣$4\\,\\mathrm{kg}$，\n完成一个工作循环时，汽油燃烧释放的热量：\n$Q_{\\text{放}}=m$汽油q\n$=1.8\\times 10$﹣$4\\,\\mathrm{kg}\\times 4.6\\times 107\\,\\mathrm{J/kg}$\n$=8.28\\times 103\\,\\mathrm{J}$．\n（4）$1\\,\\mathrm{min}$内完成的工作循环数是2400个，\n则$1\\,\\mathrm{min}$内汽油燃烧释放的热量：\nQ放′$=2400Q_{\\text{放}}=2400\\times 8.28\\times 103\\,\\mathrm{J}=1.9872\\times 107\\,\\mathrm{J}$；\n发动机的效率：\n$\\eta =$[图]$\\times 100\\%$\n$=$[图]$\\times 100\\%$\n$=25\\%$．\n答：（1）乙甲丁丙；丁；\n（2）汽车$1\\,\\mathrm{min}$内做的有用功是$4.968\\times 105\\,\\mathrm{J}$；\n（3）$2.34\\times 10$﹣3；$1.8\\times 10$﹣$4\\,\\mathrm{kg}$；燃料完全燃烧放出的热量是$8.28\\times 103\\,\\mathrm{J}$；\n（4）发动机的效率是25%．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_ST/SYS201712301132584100747014_ST.001.png",
+      "local": "images/82/82a78063a9ab5c92416ed7039a04889ce9fc2bfd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.001.png",
+      "local": "images/86/8698b2f71fc7b769bde33f787f2237b55a331ea3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.002.png",
+      "local": "images/79/79fe1d20a8899c50bc3b417f646c46aa7a3c69eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.003.png",
+      "local": "images/a6/a6928bb87a29990d966850daf0363d3dcf674040.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.004.png",
+      "local": "images/b8/b811381d8c22a5e6d853d08b1d6d2b9d22e670a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132584100747014_DA/SYS201712301132584100747014_DA.005.png",
+      "local": "images/45/452841ca46acce80d73ae4fb90b031bcbfbba57d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_92e1b22d2b5e9f5152e7440f008cf71e",
+  "textHash": "2b7eeb74106e3a189b99",
+  "crawledAt": "2026-12-11T14:09:24.166Z"
+}

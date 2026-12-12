@@ -1,0 +1,54 @@
+{
+  "id": "09f2bbf0dd0091d5206788a66a9e7a25",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bfdbea009.png\">如图所示的电路中，甲、乙是两只电表．当开关S闭合后，要使两灯串联，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "甲是电压表，乙是电流表"
+    },
+    {
+      "label": "B",
+      "html": "甲是电流表，乙是电压表"
+    },
+    {
+      "label": "C",
+      "html": "甲、乙都是电流表"
+    },
+    {
+      "label": "D",
+      "html": "甲、乙都是电压表"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：（1）根据电压表与用电器并联，电流表与用电器串联即可做出判断．<br>（2）要使两灯串联，就必须让两都在干路，电流不能分叉．<br>解答：当开关S闭合后，若甲是电流表，则右边的灯短路，若乙电流表则电源短路，所以，甲、乙都不能是电流表，则甲、乙都是电压表．如图：<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bfdc1c104.png\"><br>故选D．<br>点评：本题考查了电流表和电压表的使用，属于基本内容，比较简单．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示的电路中，甲、乙是两只电表．当开关S闭合后，要使两灯串联，则",
+  "answerText": "D 分析：（1）根据电压表与用电器并联，电流表与用电器串联即可做出判断．\n（2）要使两灯串联，就必须让两都在干路，电流不能分叉．\n解答：当开关S闭合后，若甲是电流表，则右边的灯短路，若乙电流表则电源短路，所以，甲、乙都不能是电流表，则甲、乙都是电压表．如图：\n[图]\n故选D．\n点评：本题考查了电流表和电压表的使用，属于基本内容，比较简单．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bfdbea009.png",
+      "local": "images/6f/6f56612800fdd7eb5f83f3163dbb1a2574ebfc7d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bfdc1c104.png",
+      "local": "images/c5/c5326f1aab453c71f8165c2adbc9fc20b0d9f60d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_09f2bbf0dd0091d5206788a66a9e7a25",
+  "textHash": "f906b9cecfa49283ac26",
+  "crawledAt": "2026-12-12T09:40:50.615Z"
+}

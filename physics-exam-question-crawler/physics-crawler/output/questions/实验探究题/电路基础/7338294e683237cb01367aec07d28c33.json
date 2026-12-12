@@ -1,0 +1,49 @@
+{
+  "id": "7338294e683237cb01367aec07d28c33",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小丽设计了一个防踩踏模拟报警装置，工作原理如图甲所示。ABO为一水平杠杆，O为支点，AB：$OB=4$：1，当水平踏板所受压力增大，电压表示数达到$6\\,\\mathrm{V}$时，报警器R0开始发出报警信号。已知电路中电源电压为$8\\,\\mathrm{V}$，R0的阻值恒为$15\\,\\mathrm{\\Omega }$，压力传感器R固定放置，其阻值随所受压力F变化的关系如图乙所示，踏板、压杆和杠杆的质量均忽略不计。试问：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_ST/SYS201903041003361625144008_ST.001.png\" width=\"326\" height=\"157\"></p><p>（1）当踏板空载时，闭合开关，电压表的示数为多少______？</p><p>（2）当报警器开始报警时，踏板设定的最大压力值为多少 __________？</p><p>（3）若电源电压可调，略有调高，为保证报警器仍在踏板原设定的最大压力值时报警，则踏板触点B应向_____（选填“左”或“右”）移动并简要说明理由________。</p>",
+  "options": [],
+  "answer": "$3\\,\\mathrm{V}$ $40\\,\\mathrm{N}$ 右 见解析所示",
+  "analysis": "【解析】解：</p><p>（1）闭合开关时，压力传感器和报警器串联，由图乙可知当踏板空载时，压力传感器的电阻为$R=25\\,\\mathrm{\\Omega }$，</p><p>此时电路中的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.001.png\" width=\"202\" height=\"35\">，,</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.002.png\" width=\"37\" height=\"33\" class=\"math-img\">可得，报警器两端的电压：</p><p>$U0=IR0=0.2\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，即电压表示数为$3\\,\\mathrm{V}$；</p><p>（2）报警器R0开始发出报警信号时，U0′$=6\\,\\mathrm{V}$，</p><p>此时电路中的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.003.png\" width=\"144\" height=\"41\">，</p><p>传感器两端的电压：U传$=U$﹣U0′$=8\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}=2\\,\\mathrm{V}$，</p><p>传感器的阻值：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.004.png\" width=\"143\" height=\"38\" class=\"math-img\">，</p><p>由图象可知，当传感器的阻值为$5\\,\\mathrm{\\Omega }$时，对应的压力为$8\\,\\mathrm{N}$，</p><p>由题知，ABO为一水平杠杆，O为支点，AB：$OB=4$：1，则OA：$OB=5$：1，</p><p>根据杠杆平衡条件可得：$F_{\\text{压}}\\times OA=F$踏$\\times OB$，即$8\\,\\mathrm{N}\\times 5=F$踏$\\times 1$，</p><p>解得F踏$=40\\,\\mathrm{N}$，即踏板设定的最大压力值为$40\\,\\mathrm{N}$；</p><p>（3）一段时间以后电源电压略有调高，R0两端分得的电压增大，根据串联电路的分压特点可知，应增大压敏电阻分担的电压，保证R0两端分得的电压不变，此时就应该增大压敏电阻的阻值，因电阻值随所受压力的增大而减小，所以应该减小压杆对传感器的压力，由杠杆平衡条件$F_{\\text{压}}\\times OA=F$踏$\\times OB$可知，OA不变，F踏不变，所以F压和OB成正比，要减小压杆对传感器的压力，应减小OB，即把踏板触点B向右移动。</p><p>答：（1）当踏板空载时，闭合开关，电压表的示数为$3\\,\\mathrm{V}$；</p><p>（2）当报警器开始报警时，踏板设定的最大压力值为$40\\,\\mathrm{N}$；</p><p>（3）右；理由见解答。</p>",
+  "answerIsImage": false,
+  "stemText": "小丽设计了一个防踩踏模拟报警装置，工作原理如图甲所示。ABO为一水平杠杆，O为支点，AB：$OB=4$：1，当水平踏板所受压力增大，电压表示数达到$6\\,\\mathrm{V}$时，报警器R0开始发出报警信号。已知电路中电源电压为$8\\,\\mathrm{V}$，R0的阻值恒为$15\\,\\mathrm{\\Omega }$，压力传感器R固定放置，其阻值随所受压力F变化的关系如图乙所示，踏板、压杆和杠杆的质量均忽略不计。试问：\n[图]\n（1）当踏板空载时，闭合开关，电压表的示数为多少______？\n（2）当报警器开始报警时，踏板设定的最大压力值为多少 __________？\n（3）若电源电压可调，略有调高，为保证报警器仍在踏板原设定的最大压力值时报警，则踏板触点B应向_____（选填“左”或“右”）移动并简要说明理由________。",
+  "answerText": "$3\\,\\mathrm{V}$ $40\\,\\mathrm{N}$ 右 见解析所示 【解析】解：\n（1）闭合开关时，压力传感器和报警器串联，由图乙可知当踏板空载时，压力传感器的电阻为$R=25\\,\\mathrm{\\Omega }$，\n此时电路中的电流：[图]，,\n由[图]可得，报警器两端的电压：\n$U0=IR0=0.2\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，即电压表示数为$3\\,\\mathrm{V}$；\n（2）报警器R0开始发出报警信号时，U0′$=6\\,\\mathrm{V}$，\n此时电路中的电流：[图]，\n传感器两端的电压：U传$=U$﹣U0′$=8\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}=2\\,\\mathrm{V}$，\n传感器的阻值：[图]，\n由图象可知，当传感器的阻值为$5\\,\\mathrm{\\Omega }$时，对应的压力为$8\\,\\mathrm{N}$，\n由题知，ABO为一水平杠杆，O为支点，AB：$OB=4$：1，则OA：$OB=5$：1，\n根据杠杆平衡条件可得：$F_{\\text{压}}\\times OA=F$踏$\\times OB$，即$8\\,\\mathrm{N}\\times 5=F$踏$\\times 1$，\n解得F踏$=40\\,\\mathrm{N}$，即踏板设定的最大压力值为$40\\,\\mathrm{N}$；\n（3）一段时间以后电源电压略有调高，R0两端分得的电压增大，根据串联电路的分压特点可知，应增大压敏电阻分担的电压，保证R0两端分得的电压不变，此时就应该增大压敏电阻的阻值，因电阻值随所受压力的增大而减小，所以应该减小压杆对传感器的压力，由杠杆平衡条件$F_{\\text{压}}\\times OA=F$踏$\\times OB$可知，OA不变，F踏不变，所以F压和OB成正比，要减小压杆对传感器的压力，应减小OB，即把踏板触点B向右移动。\n答：（1）当踏板空载时，闭合开关，电压表的示数为$3\\,\\mathrm{V}$；\n（2）当报警器开始报警时，踏板设定的最大压力值为$40\\,\\mathrm{N}$；\n（3）右；理由见解答。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_ST/SYS201903041003361625144008_ST.001.png",
+      "local": "images/3d/3d60e89d83031c518a0fcd952094276824ae782f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.001.png",
+      "local": "images/df/df0c135c8ef9b78e22cbfe9afde56a9c4fd24621.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.002.png",
+      "local": "images/29/2910c24049711b3087d3f21622b6c1159c1b9864.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.003.png",
+      "local": "images/83/83b07b41de6719f2547962836215ef2c5f9b11b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/03/04/10/3acbabaf/SYS201903041003361625144008_DA/SYS201903041003361625144008_DA.004.png",
+      "local": "images/4a/4aeabf72df5f907ab2c8c550159dcc931f04e028.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7338294e683237cb01367aec07d28c33",
+  "textHash": "e14650bfc4fe97a79f69",
+  "crawledAt": "2026-12-12T09:41:22.680Z"
+}

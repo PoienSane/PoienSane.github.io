@@ -1,0 +1,45 @@
+{
+  "id": "82ad66ef1a8cb4a221312f2af21fa383",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年河南省中考物理预测试卷（解析版）",
+  "year": "2011",
+  "province": "河南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "当导体两端电压一定时，通过导体的电流随导体电阻变化规律的图象如图所示．请根据图象判断，当导体电阻为$60\\,\\mathrm{\\Omega }$时，通过该导体的电流为 ______．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>先从图象中读出一组准确数据，然后根据$U=IR$求出导体两端的电压，再利用I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_DA/0.png\">求出此时通过导体的电流．<br><em>解答：</em>解：从图象上可以看出，当导体的电阻为$10\\,\\mathrm{\\Omega }$时，通过导体的电流为$0.6\\,\\mathrm{A}$，因此导体两端电压为 $U=IR=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>当导体电阻为$60\\,\\mathrm{\\Omega }$时，通过导体的电流为 I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_DA/2.png\">．<br>故答案为 $0.1\\,\\mathrm{A}$．<br><em>点评：</em>能找出图象中所提供的信息是本题的关键，也是识图题的共同特点，然后会欧姆定律进行简单计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "当导体两端电压一定时，通过导体的电流随导体电阻变化规律的图象如图所示．请根据图象判断，当导体电阻为$60\\,\\mathrm{\\Omega }$时，通过该导体的电流为 ______．\n[图]",
+  "answerText": "分析：先从图象中读出一组准确数据，然后根据$U=IR$求出导体两端的电压，再利用I=[图]求出此时通过导体的电流．\n解答：解：从图象上可以看出，当导体的电阻为$10\\,\\mathrm{\\Omega }$时，通过导体的电流为$0.6\\,\\mathrm{A}$，因此导体两端电压为 $U=IR=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n当导体电阻为$60\\,\\mathrm{\\Omega }$时，通过导体的电流为 I=[图]$=$[图]．\n故答案为 $0.1\\,\\mathrm{A}$．\n点评：能找出图象中所提供的信息是本题的关键，也是识图题的共同特点，然后会欧姆定律进行简单计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_ST/images0.png",
+      "local": "images/f9/f940d499ecaab2e73bf8a3673591a026f2af96f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_DA/0.png",
+      "local": "images/e9/e935162387a8224ac59d7f42ae5b53779fc365d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_DA/1.png",
+      "local": "images/4b/4be332928923ca638b970b3e1ba7e3bdfc3266e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942948671/SYS201310240914394294867004_DA/2.png",
+      "local": "images/9e/9efc8dd822b6edc82fcf42436339a934d5ad7653.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_82ad66ef1a8cb4a221312f2af21fa383",
+  "textHash": "2b39755476a60ab1aa55",
+  "crawledAt": "2026-12-12T09:58:17.684Z"
+}

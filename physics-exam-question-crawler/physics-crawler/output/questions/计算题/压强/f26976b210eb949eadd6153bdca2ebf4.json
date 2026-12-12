@@ -1,0 +1,33 @@
+{
+  "id": "f26976b210eb949eadd6153bdca2ebf4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201505/176/aca6c566.png\">如图所示，在一个封闭薄容器中装满体积为$1\\,\\mathrm{dm^{2}}$的水后放在水平桌面上，已知容器的质量为$200\\,\\mathrm{g}$，容器的下底面积（与桌面接触的底面面积）为$100\\,\\mathrm{cm^{2}}$，高为$14\\,\\mathrm{cm}$，若忽略容器壁厚度，求：<br>（1）水对容器底部的压力和压强；<br>（2）容器对桌面的压力和压强．",
+  "options": [],
+  "answer": "<b>分析</b> （1）水对容器底的：先计算压强（$p=\\rho gh$），后计算压力（$F=pS$）；<br>（2）容器对桌面的：先计算压力（$F=G$），后计算压强（p=$\\frac{F}{S}$）．</p><p><b>解答</b> 解：<br>（1）水对容器底的压强：<br>$p_{1}=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.14\\,\\mathrm{m}=1.4\\times 10^{3}\\,\\mathrm{Pa}$；<br>水对容器底的压力：<br>$F_{1}=p_{1}S=1.4\\times 10^{3}\\,\\mathrm{Pa}\\times 100\\times 10^{-4}\\,\\mathrm{m^{2}}=14\\,\\mathrm{N}$；<br>（2）容器重：<br>$G_{1}=mg=0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$；<br>水重：<br>$G_{2}=\\rho gV=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=10\\,\\mathrm{N}$；<br>容器对水平桌面的压力：<br>$F_{2}=G_{1}+G_{2}=2\\,\\mathrm{N}+10\\,\\mathrm{N}=12\\,\\mathrm{N}$；<br>容器对水平桌面的压强：<br>$p_{2}=\\frac{{F}_{2}}{S}=\\frac{12N}{100×1{0}^{-4}{m}^{2}}=1.2\\times 10^{3}\\,\\mathrm{Pa}$．<br>答：（1）水对容器底部的压力和压强分别为$14\\,\\mathrm{N}$、$1.4\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）容器对桌面的压力和压强分别为$12\\,\\mathrm{N}$、$1.2\\times 10^{3}\\,\\mathrm{Pa}$．</p><p><b>点评</b> 本题考查的是液体压强和固体压强的计算方法，同时出现固、液体压力压强，要注意先后顺序：液体，先计算压强（$p=\\rho gh$），后计算压力（$F=pS$）；固体：先计算压力（$F=G$），后计算压强（p=$\\frac{F}{S}$）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]如图所示，在一个封闭薄容器中装满体积为$1\\,\\mathrm{dm^{2}}$的水后放在水平桌面上，已知容器的质量为$200\\,\\mathrm{g}$，容器的下底面积（与桌面接触的底面面积）为$100\\,\\mathrm{cm^{2}}$，高为$14\\,\\mathrm{cm}$，若忽略容器壁厚度，求：\n（1）水对容器底部的压力和压强；\n（2）容器对桌面的压力和压强．",
+  "answerText": "分析 （1）水对容器底的：先计算压强（$p=\\rho gh$），后计算压力（$F=pS$）；\n（2）容器对桌面的：先计算压力（$F=G$），后计算压强（p=$\\frac{F}{S}$）．\n解答 解：\n（1）水对容器底的压强：\n$p_{1}=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.14\\,\\mathrm{m}=1.4\\times 10^{3}\\,\\mathrm{Pa}$；\n水对容器底的压力：\n$F_{1}=p_{1}S=1.4\\times 10^{3}\\,\\mathrm{Pa}\\times 100\\times 10^{-4}\\,\\mathrm{m^{2}}=14\\,\\mathrm{N}$；\n（2）容器重：\n$G_{1}=mg=0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$；\n水重：\n$G_{2}=\\rho gV=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=10\\,\\mathrm{N}$；\n容器对水平桌面的压力：\n$F_{2}=G_{1}+G_{2}=2\\,\\mathrm{N}+10\\,\\mathrm{N}=12\\,\\mathrm{N}$；\n容器对水平桌面的压强：\n$p_{2}=\\frac{{F}_{2}}{S}=\\frac{12N}{100×1{0}^{-4}{m}^{2}}=1.2\\times 10^{3}\\,\\mathrm{Pa}$．\n答：（1）水对容器底部的压力和压强分别为$14\\,\\mathrm{N}$、$1.4\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）容器对桌面的压力和压强分别为$12\\,\\mathrm{N}$、$1.2\\times 10^{3}\\,\\mathrm{Pa}$．\n点评 本题考查的是液体压强和固体压强的计算方法，同时出现固、液体压力压强，要注意先后顺序：液体，先计算压强（$p=\\rho gh$），后计算压力（$F=pS$）；固体：先计算压力（$F=G$），后计算压强（p=$\\frac{F}{S}$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201505/176/aca6c566.png",
+      "local": "images/4c/4c4194588c3978fb029a6fafee12ff9d792c41fb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f26976b210eb949eadd6153bdca2ebf4",
+  "textHash": "663acf8543c94d834541",
+  "crawledAt": "2026-12-12T08:41:32.019Z"
+}

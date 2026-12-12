@@ -1,0 +1,37 @@
+{
+  "id": "513cc83b1782627e97070e7ac880c411",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（9分）我国自行制造的履带式旋挖井机，用于建筑工地打井作业，它的结构示意图如图1所示．整机由主机B、动力连杆C和支架E及钢丝绳H组成，附属设备由空心钻杆A和钻头D（大小可根据需要更换）组成．旋挖井机工作时，主机通过C将动力传给A，A带动D竖直往下旋挖，并将挖出的泥沙填充到A内；停止旋挖时，C与A完全分离，H的拉力可把A、D和泥沙提到地面．部分数据见下表：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/fc3ba7ac/SYS201712301053329806448629_ST/SYS201712301053329806448629_ST.001.png\" width=\"162\" height=\"97\"></p><p><table><tbody><tr><td>名称</td><td>旋挖井机</td><td></td></tr><tr><td>整机质量</td><td>$9\\times 104\\,\\mathrm{kg}$</td><td></td></tr><tr><td>钻杆质量</td><td>$5\\times 103\\,\\mathrm{kg}$</td><td></td></tr><tr><td rowspan=\"4\">钻头</td><td>直径</td><td>质量</td></tr><tr><td>$40\\,\\mathrm{cm}$</td><td>$100\\,\\mathrm{kg}$</td></tr><tr><td>$80\\,\\mathrm{cm}$</td><td>$200\\,\\mathrm{kg}$</td></tr><tr><td>$120\\,\\mathrm{cm}$</td><td>$300\\,\\mathrm{kg}$</td></tr><tr><td></td><td></td><td></td></tr></tbody></table></p><p>（1）假设旋挖井机用$20\\,\\mathrm{s}$将0.5t的泥沙从井下先提高$10\\,\\mathrm{m}$，接着又用$5\\,\\mathrm{s}$将泥沙水平移动$3\\,\\mathrm{m}$后卸到地面上，求此过程中，旋挖井机做的有用功和有用功率．</p><p>（2）把已卸掉泥沙的A和D固定好后竖直立放在井中，此时C与A完全分离且H处于松弛状态，固定在A上的D的横截面示意图如图2所示，其中S为D与泥沙的接触面积（即图中的阴影部分），R为D的半径，求D对井底泥沙的压强．</p><p>（3）假设某时旋挖井机靠近A一侧的履带离开地面向上翘起，且只有M点着地，H处于松弛状态，A对C竖直向上的力为F，请你比较此状态下整机重力G（重心在O点）与力F的大小．</p>",
+  "options": [],
+  "answer": "（1）$5\\times 104\\,\\mathrm{J}$，$2.5\\times 103\\,\\mathrm{W}$；（2）$1.02\\times 106\\,\\mathrm{Pa}$；（3）重力G大于力F",
+  "analysis": "【解析】</p><p>试题分析：（1）根据功的定义，旋挖井机提高泥沙时对泥沙做功，水平移动移动时不做功，</p><p>$W_{\\text{有}}=Gh=mgh=0.5\\times 103\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 10\\,\\mathrm{m}=5\\times 104\\,\\mathrm{J}$；有用功率：$P_{\\text{有}}=W_{\\text{有}}/t=2.5\\times 103\\,\\mathrm{W}$；</p><p>（2）卸掉泥沙的A和D固定好后竖直立放在井中，此时C与A完全分离且H处于松弛状态，由图D半径$40\\,\\mathrm{cm}$，由表格此钻头质量$100\\,\\mathrm{kg}$，所以D对井底泥沙压力：$F=G=$（m杆+m钻头）g=（$5\\times 103\\,\\mathrm{kg}+100\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=5.1\\times 104\\,\\mathrm{N}$，由题S为D与泥沙的接触面积，$S=500\\,\\mathrm{cm}2$，D对井底泥沙的压强：</p><p>$p=F/S=G/S=5.1\\times 104\\,\\mathrm{N}/500\\times 10-4\\,\\mathrm{m}2=1.02\\times 106\\,\\mathrm{Pa}$；</p><p>（3）旋挖井机在D对C向上力F的作用下履带离开地面向上翘起，且只有M点着地，相当于一个杠杆，M点为支点，如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/fc3ba7ac/SYS201712301053329806448629_DA/SYS201712301053329806448629_DA.001.png\" width=\"104\" height=\"144\"></p><p>H处于松弛状态，对杠杆没有力的作用，根据杠杆的平衡条件：$FLF=GLG$，由图可知：LF＞LG，所以F＜G。</p>",
+  "answerIsImage": false,
+  "stemText": "（9分）我国自行制造的履带式旋挖井机，用于建筑工地打井作业，它的结构示意图如图1所示．整机由主机B、动力连杆C和支架E及钢丝绳H组成，附属设备由空心钻杆A和钻头D（大小可根据需要更换）组成．旋挖井机工作时，主机通过C将动力传给A，A带动D竖直往下旋挖，并将挖出的泥沙填充到A内；停止旋挖时，C与A完全分离，H的拉力可把A、D和泥沙提到地面．部分数据见下表：\n[图]\n名称 | 旋挖井机 | | \n整机质量 | $9\\times 104\\,\\mathrm{kg}$ | | \n钻杆质量 | $5\\times 103\\,\\mathrm{kg}$ | | \n钻头 | 直径 | 质量 | \n$40\\,\\mathrm{cm}$ | $100\\,\\mathrm{kg}$ | \n$80\\,\\mathrm{cm}$ | $200\\,\\mathrm{kg}$ | \n$120\\,\\mathrm{cm}$ | $300\\,\\mathrm{kg}$ | \n | | | \n（1）假设旋挖井机用$20\\,\\mathrm{s}$将0.5t的泥沙从井下先提高$10\\,\\mathrm{m}$，接着又用$5\\,\\mathrm{s}$将泥沙水平移动$3\\,\\mathrm{m}$后卸到地面上，求此过程中，旋挖井机做的有用功和有用功率．\n（2）把已卸掉泥沙的A和D固定好后竖直立放在井中，此时C与A完全分离且H处于松弛状态，固定在A上的D的横截面示意图如图2所示，其中S为D与泥沙的接触面积（即图中的阴影部分），R为D的半径，求D对井底泥沙的压强．\n（3）假设某时旋挖井机靠近A一侧的履带离开地面向上翘起，且只有M点着地，H处于松弛状态，A对C竖直向上的力为F，请你比较此状态下整机重力G（重心在O点）与力F的大小．",
+  "answerText": "（1）$5\\times 104\\,\\mathrm{J}$，$2.5\\times 103\\,\\mathrm{W}$；（2）$1.02\\times 106\\,\\mathrm{Pa}$；（3）重力G大于力F 【解析】\n试题分析：（1）根据功的定义，旋挖井机提高泥沙时对泥沙做功，水平移动移动时不做功，\n$W_{\\text{有}}=Gh=mgh=0.5\\times 103\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 10\\,\\mathrm{m}=5\\times 104\\,\\mathrm{J}$；有用功率：$P_{\\text{有}}=W_{\\text{有}}/t=2.5\\times 103\\,\\mathrm{W}$；\n（2）卸掉泥沙的A和D固定好后竖直立放在井中，此时C与A完全分离且H处于松弛状态，由图D半径$40\\,\\mathrm{cm}$，由表格此钻头质量$100\\,\\mathrm{kg}$，所以D对井底泥沙压力：$F=G=$（m杆+m钻头）g=（$5\\times 103\\,\\mathrm{kg}+100\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=5.1\\times 104\\,\\mathrm{N}$，由题S为D与泥沙的接触面积，$S=500\\,\\mathrm{cm}2$，D对井底泥沙的压强：\n$p=F/S=G/S=5.1\\times 104\\,\\mathrm{N}/500\\times 10-4\\,\\mathrm{m}2=1.02\\times 106\\,\\mathrm{Pa}$；\n（3）旋挖井机在D对C向上力F的作用下履带离开地面向上翘起，且只有M点着地，相当于一个杠杆，M点为支点，如下图所示：\n[图]\nH处于松弛状态，对杠杆没有力的作用，根据杠杆的平衡条件：$FLF=GLG$，由图可知：LF＞LG，所以F＜G。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/fc3ba7ac/SYS201712301053329806448629_ST/SYS201712301053329806448629_ST.001.png",
+      "local": "images/db/db3911db79143b149382a91552c307ec787d19e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/fc3ba7ac/SYS201712301053329806448629_DA/SYS201712301053329806448629_DA.001.png",
+      "local": "images/fc/fcf883266a4fd5c8fc5cb2776a586cfd2e747f0e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_513cc83b1782627e97070e7ac880c411",
+  "textHash": "6ddbacb20889e5d24a7e",
+  "crawledAt": "2026-12-12T09:39:57.997Z"
+}

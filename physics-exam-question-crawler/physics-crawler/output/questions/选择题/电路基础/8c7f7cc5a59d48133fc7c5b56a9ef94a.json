@@ -1,0 +1,53 @@
+{
+  "id": "8c7f7cc5a59d48133fc7c5b56a9ef94a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某同学在做“调节灯泡亮度”的电学实验时，电路如图所示，电源电压恒为$4.5\\,\\mathrm{V}$，电压表量程“0～$3\\,\\mathrm{V}$”，滑动变阻器规格“$20\\,\\mathrm{\\Omega }$ lA”，灯泡L标有“$2.5\\,\\mathrm{V}$ $1.25\\,\\mathrm{W}$”字样(忽略灯丝电阻变化)，在不损坏电路元件的情况下，下列判断正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_ST/SYS201905080911495437531480_ST.001.png\" width=\"171\" height=\"97\"></p><p>A．电路中电流变化的范围是$0.18\\,\\mathrm{A}$一$0.5\\,\\mathrm{A}$</p><p>B．滑动变阻器阻值变化的范围是$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$</p><p>C．灯泡的最小功率是$0.162\\,\\mathrm{W}$</p><p>D．该电路的最大功率是$2.25\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】由电路图可知，灯泡与滑动变阻器串联，电压表测滑动变阻器两端的电压．</p><p>灯泡正常发光时的电压为$2.5\\,\\mathrm{V}$，功率为$1.25\\,\\mathrm{W}$, $IL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.001.png\" width=\"27\" height=\"45\">$=0.5\\,\\mathrm{A}$，滑动变阻器允许通过的最大电流为$1\\,\\mathrm{A}$，根据串联电路电流的特点，</p><p>所以电路中的最大电流$I_{\\text{大}}=I=IL=0.5\\,\\mathrm{A}$，由于此时电流最大，所以滑动变阻器接入电路中的电阻最小，$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.002.png\" width=\"28\" height=\"43\">$=9\\,\\mathrm{\\Omega }$，$RL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.003.png\" width=\"32\" height=\"48\">$=5\\,\\mathrm{\\Omega }$，$R_{\\text{小}}=R_{\\text{总}}-RL=9\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；</p><p>∵当电压表的示数最大为$U_{\\text{大}}=3\\,\\mathrm{V}$时，滑动变阻器接入电路中的电阻最大，电流最小，∴UL′$=U-U_{\\text{大}}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，</p><p>再利用公式$I_{\\text{小}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.004.png\" width=\"27\" height=\"45\">$=0.3\\,\\mathrm{A}$，最后利用公式$R_{\\text{大}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.005.png\" width=\"29\" height=\"48\">$=10\\,\\mathrm{\\Omega }$；</p><p>所以电路中电流的变化范围是$0.3\\,\\mathrm{A}-0.5\\,\\mathrm{A}$，滑动变阻器阻值的变化范围是$4\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }$；</p><p>灯泡的最小功率为$P_{\\text{小}}\\,\\mathrm{L}=I$小$2RL=$（$0.3\\,\\mathrm{A}$）$2\\times 5\\,\\mathrm{\\Omega }=0.45\\,\\mathrm{W}$；电路中的最大功率为$P_{\\text{总大}}=UI$大$=4.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=2.25\\,\\mathrm{W}$．故选D．</p><p>本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额的电流确定电路中的最大电流和电压表的最大示数确定电路中的最小电流，并且要知道灯泡正常发光时的电压和额定电压相等．</p>",
+  "answerIsImage": false,
+  "stemText": "某同学在做“调节灯泡亮度”的电学实验时，电路如图所示，电源电压恒为$4.5\\,\\mathrm{V}$，电压表量程“0～$3\\,\\mathrm{V}$”，滑动变阻器规格“$20\\,\\mathrm{\\Omega }$ lA”，灯泡L标有“$2.5\\,\\mathrm{V}$ $1.25\\,\\mathrm{W}$”字样(忽略灯丝电阻变化)，在不损坏电路元件的情况下，下列判断正确的是（ ）\n[图]\nA．电路中电流变化的范围是$0.18\\,\\mathrm{A}$一$0.5\\,\\mathrm{A}$\nB．滑动变阻器阻值变化的范围是$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$\nC．灯泡的最小功率是$0.162\\,\\mathrm{W}$\nD．该电路的最大功率是$2.25\\,\\mathrm{W}$",
+  "answerText": "D 【解析】由电路图可知，灯泡与滑动变阻器串联，电压表测滑动变阻器两端的电压．\n灯泡正常发光时的电压为$2.5\\,\\mathrm{V}$，功率为$1.25\\,\\mathrm{W}$, $IL=$[图]$=0.5\\,\\mathrm{A}$，滑动变阻器允许通过的最大电流为$1\\,\\mathrm{A}$，根据串联电路电流的特点，\n所以电路中的最大电流$I_{\\text{大}}=I=IL=0.5\\,\\mathrm{A}$，由于此时电流最大，所以滑动变阻器接入电路中的电阻最小，$R_{\\text{总}}=$[图]$=9\\,\\mathrm{\\Omega }$，$RL=$[图]$=5\\,\\mathrm{\\Omega }$，$R_{\\text{小}}=R_{\\text{总}}-RL=9\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；\n∵当电压表的示数最大为$U_{\\text{大}}=3\\,\\mathrm{V}$时，滑动变阻器接入电路中的电阻最大，电流最小，∴UL′$=U-U_{\\text{大}}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，\n再利用公式$I_{\\text{小}}=$[图]$=0.3\\,\\mathrm{A}$，最后利用公式$R_{\\text{大}}=$[图]$=10\\,\\mathrm{\\Omega }$；\n所以电路中电流的变化范围是$0.3\\,\\mathrm{A}-0.5\\,\\mathrm{A}$，滑动变阻器阻值的变化范围是$4\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }$；\n灯泡的最小功率为$P_{\\text{小}}\\,\\mathrm{L}=I$小$2RL=$（$0.3\\,\\mathrm{A}$）$2\\times 5\\,\\mathrm{\\Omega }=0.45\\,\\mathrm{W}$；电路中的最大功率为$P_{\\text{总大}}=UI$大$=4.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=2.25\\,\\mathrm{W}$．故选D．\n本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额的电流确定电路中的最大电流和电压表的最大示数确定电路中的最小电流，并且要知道灯泡正常发光时的电压和额定电压相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_ST/SYS201905080911495437531480_ST.001.png",
+      "local": "images/01/0150771c8d43c65036d423b5adf96785658f7cfd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.001.png",
+      "local": "images/ba/baeb1b2657bb322a33cef66e21bc065f99c8a1bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.002.png",
+      "local": "images/8b/8b5dd5bb92cff563340481fc77018554a7ad999b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.003.png",
+      "local": "images/ca/cad34e3f0ad60e49e9e968a89b58cfdcde7cd1c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.004.png",
+      "local": "images/81/811ee867074da15c70f5269f55ef464e590e98c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/45453540/SYS201905080911495437531480_DA/SYS201905080911495437531480_DA.005.png",
+      "local": "images/ff/ff261d2129e682b6ec83d4da8fa6b41d864e6e27.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8c7f7cc5a59d48133fc7c5b56a9ef94a",
+  "textHash": "8cfbf93971eaaa6430db",
+  "crawledAt": "2026-12-12T09:46:30.462Z"
+}

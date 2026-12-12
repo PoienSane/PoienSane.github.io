@@ -1,0 +1,45 @@
+{
+  "id": "37d8111d732f18467da81693b1b60526",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>用弹簧秤测得一块矿石所受的重力为22牛，把矿石浸没在水中称量，弹簧秤的示数为18牛；把矿石浸没在另一种液体中称量，弹簧秤的示数为18.8牛，求这种液体的密度．（取$g=10$牛/千克）．</p>",
+  "options": [],
+  "answer": "<em></em>解：①矿石浸没在水中时所受到的浮力：$F_{\\text{浮水}}=G-F_{\\text{拉水}}=22\\,\\mathrm{N}-18\\,\\mathrm{N}=4\\,\\mathrm{N}$；<br>②∵$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，<br>∴$V_{\\text{石}}=V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19364.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/323510.png\">$=4\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>③矿石浸没在另一种液体中所受的浮力：$F_{\\text{浮液}}=G-F_{\\text{拉液}}=22\\,\\mathrm{N}-18.8\\,\\mathrm{N}=3.2\\,\\mathrm{N}$；<br>④∵$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，<br>∴$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/274467.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/513605.png\">$=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：这种液体的密度是$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>分析：首先利用称重法可得出矿石浸没在水中所受到的浮力大小，通过浮力的公式可进一步求出矿石的排水体积，也就是矿石自身的体积；再利用同样的方法可得出矿石浸没在另一种液体中所受浮力的大小，知道浮力和矿石的体积，同样利用浮力的公式变形，可进一步求出这种液体的密度．<br>点评：此题具有一定的新意，主要思路是通过称重法求出浮力的大小，利用浮力的变形公式求出矿石的密度，再进行等效替代，这样就得出了矿石排开液体的体积，最终再次利用浮力公式的变形求出液体的密度．各个公式及其变形的熟练运用是解答的关键，有一定的难度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "用弹簧秤测得一块矿石所受的重力为22牛，把矿石浸没在水中称量，弹簧秤的示数为18牛；把矿石浸没在另一种液体中称量，弹簧秤的示数为18.8牛，求这种液体的密度．（取$g=10$牛/千克）．",
+  "answerText": "解：①矿石浸没在水中时所受到的浮力：$F_{\\text{浮水}}=G-F_{\\text{拉水}}=22\\,\\mathrm{N}-18\\,\\mathrm{N}=4\\,\\mathrm{N}$；\n②∵$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，\n∴$V_{\\text{石}}=V_{\\text{排}}=$[图]$=$[图]$=4\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n③矿石浸没在另一种液体中所受的浮力：$F_{\\text{浮液}}=G-F_{\\text{拉液}}=22\\,\\mathrm{N}-18.8\\,\\mathrm{N}=3.2\\,\\mathrm{N}$；\n④∵$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，\n∴$\\rho _{\\text{液}}=$[图]$=$[图]$=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：这种液体的密度是$0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n分析：首先利用称重法可得出矿石浸没在水中所受到的浮力大小，通过浮力的公式可进一步求出矿石的排水体积，也就是矿石自身的体积；再利用同样的方法可得出矿石浸没在另一种液体中所受浮力的大小，知道浮力和矿石的体积，同样利用浮力的公式变形，可进一步求出这种液体的密度．\n点评：此题具有一定的新意，主要思路是通过称重法求出浮力的大小，利用浮力的变形公式求出矿石的密度，再进行等效替代，这样就得出了矿石排开液体的体积，最终再次利用浮力公式的变形求出液体的密度．各个公式及其变形的熟练运用是解答的关键，有一定的难度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19364.png",
+      "local": "images/28/2897375f1c0cd3badc968237fcc0c0d9770ae5bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/323510.png",
+      "local": "images/52/5220f6728eb2d849b0392466f669e900e360366c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/274467.png",
+      "local": "images/4e/4e29a299771d2355abeaf27666297bf8f3a4e465.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/513605.png",
+      "local": "images/80/8092a71e5b77644eb5c571cb744dc825b3f95a18.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_37d8111d732f18467da81693b1b60526",
+  "textHash": "28bafe407b7299aa07a8",
+  "crawledAt": "2026-12-12T09:45:03.150Z"
+}

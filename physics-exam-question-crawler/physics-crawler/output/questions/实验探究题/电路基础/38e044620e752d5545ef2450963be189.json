@@ -1,0 +1,49 @@
+{
+  "id": "38e044620e752d5545ef2450963be189",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>为培养同学们的探究能力，某校组织科技社团的同学们对小灯泡的亮暗进行研究。现取“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}3\\,\\mathrm{W}$”的小灯泡L1和L2各一个，标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样的滑动变阻器一个，量程为0～$0.6\\,\\mathrm{A}$的电流表和量程为0～$3\\,\\mathrm{V}$的电压表各一个，根据测得的数据绘制出了两灯中电流与其两端电压变化关系的图象，如图甲所示。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_ST/SYS202002020808138061201390_ST.001.png\" width=\"363\" height=\"182\"></p><p>(1)小灯泡L2的额定电流。</p><p>(2)将两灯并联接在电压为$6\\,\\mathrm{V}$的电源两端，$10\\,\\mathrm{min}$内电路消耗的电能。</p><p>(3)将小灯泡L2与滑动变阻器R串联接在电压为$12\\,\\mathrm{V}$的电源两端，如图乙所示。闭合开关S，调节滑动变阻器，为了保证电路元件安全，求滑动变阻器允许接入电路的最小阻值。</p>",
+  "options": [],
+  "answer": "（1）$0.5\\,\\mathrm{A}$（2）$5400\\,\\mathrm{J}$（3）$12\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】</p><p>(1)由P＝UI可得，小灯泡L2的额定电流为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.001.png\" width=\"146\" height=\"45\">；</p><p>(2)将L1和L2并联接在$6\\,\\mathrm{V}$电源两端时，因并联电路中各支路两端的电压相等，且额定电压下灯泡的实际功率和额定功率相等，所以，电路的总功率为：</p><p>P＝P1+P2＝$6\\,\\mathrm{W}+3\\,\\mathrm{W}$＝$9\\,\\mathrm{W}$</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.002.png\" width=\"44\" height=\"41\">可得$10\\,\\mathrm{min}$内电路消耗的电能为：</p><p>W＝Pt＝$9\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}$＝$5400\\,\\mathrm{J}$；</p><p>(3)由图示电路图可知，灯泡与滑动变阻器串联，电压表测灯泡两端电压，为了保证电路元件安全，灯泡正常发光时的电流为电路中电流，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.003.png\" width=\"37\" height=\"37\" class=\"math-img\">可知，滑动变阻器接入电路的最小阻值为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.004.png\" width=\"265\" height=\"43\">。</p><p>答：(1)小灯泡L2的额定电流为$0.5\\,\\mathrm{A}$；</p><p>(2)$10\\,\\mathrm{min}$内电路消耗的电能为$5400\\,\\mathrm{J}$；</p><p>(3)滑动变阻器接入电路的最小阻值为$12\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "为培养同学们的探究能力，某校组织科技社团的同学们对小灯泡的亮暗进行研究。现取“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}3\\,\\mathrm{W}$”的小灯泡L1和L2各一个，标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样的滑动变阻器一个，量程为0～$0.6\\,\\mathrm{A}$的电流表和量程为0～$3\\,\\mathrm{V}$的电压表各一个，根据测得的数据绘制出了两灯中电流与其两端电压变化关系的图象，如图甲所示。求：\n[图]\n(1)小灯泡L2的额定电流。\n(2)将两灯并联接在电压为$6\\,\\mathrm{V}$的电源两端，$10\\,\\mathrm{min}$内电路消耗的电能。\n(3)将小灯泡L2与滑动变阻器R串联接在电压为$12\\,\\mathrm{V}$的电源两端，如图乙所示。闭合开关S，调节滑动变阻器，为了保证电路元件安全，求滑动变阻器允许接入电路的最小阻值。",
+  "answerText": "（1）$0.5\\,\\mathrm{A}$（2）$5400\\,\\mathrm{J}$（3）$12\\,\\mathrm{\\Omega }$ 【解析】\n(1)由P＝UI可得，小灯泡L2的额定电流为：\n[图]；\n(2)将L1和L2并联接在$6\\,\\mathrm{V}$电源两端时，因并联电路中各支路两端的电压相等，且额定电压下灯泡的实际功率和额定功率相等，所以，电路的总功率为：\nP＝P1+P2＝$6\\,\\mathrm{W}+3\\,\\mathrm{W}$＝$9\\,\\mathrm{W}$\n由[图]可得$10\\,\\mathrm{min}$内电路消耗的电能为：\nW＝Pt＝$9\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}$＝$5400\\,\\mathrm{J}$；\n(3)由图示电路图可知，灯泡与滑动变阻器串联，电压表测灯泡两端电压，为了保证电路元件安全，灯泡正常发光时的电流为电路中电流，由[图]可知，滑动变阻器接入电路的最小阻值为：\n[图]。\n答：(1)小灯泡L2的额定电流为$0.5\\,\\mathrm{A}$；\n(2)$10\\,\\mathrm{min}$内电路消耗的电能为$5400\\,\\mathrm{J}$；\n(3)滑动变阻器接入电路的最小阻值为$12\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_ST/SYS202002020808138061201390_ST.001.png",
+      "local": "images/ef/ef027b21a41f6d71a8c231d686a4803cb3229dce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.001.png",
+      "local": "images/93/939358c7123da58114007bded74a21cbedbf97fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.002.png",
+      "local": "images/98/9875b1911c197eb71709f2b331f50e91ce42fc14.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.003.png",
+      "local": "images/3a/3a252d0df4e043c78fe48612e70b0d53bd2efd87.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/02/02/08/0a5a7466/SYS202002020808138061201390_DA/SYS202002020808138061201390_DA.004.png",
+      "local": "images/3a/3a5f81e76a03cfe8d73fd26d06aaf1375fdc7eeb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_38e044620e752d5545ef2450963be189",
+  "textHash": "96658eea1dd6b3c4f4df",
+  "crawledAt": "2026-12-12T09:21:25.638Z"
+}

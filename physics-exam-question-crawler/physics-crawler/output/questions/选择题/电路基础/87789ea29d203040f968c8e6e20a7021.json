@@ -1,0 +1,33 @@
+{
+  "id": "87789ea29d203040f968c8e6e20a7021",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "成都",
+  "year": "",
+  "province": "成都",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路中，电源电压不变，当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电流表的示数为$0.2\\,\\mathrm{A}$，电压表示数为$6\\,\\mathrm{V}$；若将两表互换位置，并同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$时，电流表示数为$0.3\\,\\mathrm{A}$，则下列说法中错误的是（ ）<table><tbody><tr><td>A．电压表的示数仍为$6\\,\\mathrm{V}$</td><td>B．$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$</td></tr><tr><td>C．电路中的总电阻为$7.5\\,\\mathrm{\\Omega }$</td><td>D．$\\mathrm{R_{2}}$消耗的电功率为$3.6\\,\\mathrm{W}$</td></tr></tbody></table><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/2013092519532862011442.png\"></p>",
+  "options": [],
+  "answer": "按题意可知，第一次两个电阻是串联的，电压表测的是两个电阻的总电压即电源电压，电流表测的是两个电阻的电流；<br>第二次两个电阻是并联的，电流表测得是$\\mathrm{R_{1}}$的电流，电压表测得是电源电压；<br>A、第二次两个电阻是并联的，电压表测得是电源电压，所以示数仍为$6\\,\\mathrm{V}$，说法正确，不符合题意；<br>B、第一次两个电阻是串联的，总阻值R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>6</td></tr><tr><td>0.2</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$，第二次可以知道$R_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>6</td></tr><tr><td>0.3</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$，所以$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$，说法正确，不符合题意；<br>C、电路中的总电阻为R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>6</td></tr><tr><td>0.2</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$，说法错误，符合题意；<br>D、$\\mathrm{R_{2}}$消耗的电功率P=<table><tbody><tr><td>U2</td></tr><tr><td>R2</td></tr></tbody></table>$=3.6\\,\\mathrm{W}$，说法正确，不符合题意；<br>故选C．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，电源电压不变，当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电流表的示数为$0.2\\,\\mathrm{A}$，电压表示数为$6\\,\\mathrm{V}$；若将两表互换位置，并同时闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$时，电流表示数为$0.3\\,\\mathrm{A}$，则下列说法中错误的是（ ）A．电压表的示数仍为$6\\,\\mathrm{V}$ | B．$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$ | \nC．电路中的总电阻为$7.5\\,\\mathrm{\\Omega }$ | D．$\\mathrm{R_{2}}$消耗的电功率为$3.6\\,\\mathrm{W}$ | \n[图]",
+  "answerText": "按题意可知，第一次两个电阻是串联的，电压表测的是两个电阻的总电压即电源电压，电流表测的是两个电阻的电流；\n第二次两个电阻是并联的，电流表测得是$\\mathrm{R_{1}}$的电流，电压表测得是电源电压；\nA、第二次两个电阻是并联的，电压表测得是电源电压，所以示数仍为$6\\,\\mathrm{V}$，说法正确，不符合题意；\nB、第一次两个电阻是串联的，总阻值R=U | \nI | \n$=$6 | \n0.2 | \n$=30\\,\\mathrm{\\Omega }$，第二次可以知道$R_{1}=$U | \nI | \n$=$6 | \n0.3 | \n$=20\\,\\mathrm{\\Omega }$，所以$\\mathrm{R_{2}}$的阻值为$10\\,\\mathrm{\\Omega }$，说法正确，不符合题意；\nC、电路中的总电阻为R=U | \nI | \n$=$6 | \n0.2 | \n$=30\\,\\mathrm{\\Omega }$，说法错误，符合题意；\nD、$\\mathrm{R_{2}}$消耗的电功率P=U2 | \nR2 | \n$=3.6\\,\\mathrm{W}$，说法正确，不符合题意；\n故选C．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/2013092519532862011442.png",
+      "local": "images/a1/a1361c61e8f1d987af4d98976be1d6b2859389ca.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_87789ea29d203040f968c8e6e20a7021",
+  "textHash": "cff75a02f1d489a62676",
+  "crawledAt": "2026-12-12T09:07:41.952Z"
+}

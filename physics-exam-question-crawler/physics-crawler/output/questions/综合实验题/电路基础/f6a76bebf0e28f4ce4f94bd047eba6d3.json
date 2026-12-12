@@ -1,0 +1,77 @@
+{
+  "id": "f6a76bebf0e28f4ce4f94bd047eba6d3",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年江苏省南京市玄武区中考物理一模试卷（解析版）",
+  "year": "2010",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "实验室中有一蓄电池，电压标记已模糊不清，电压约为$20\\,\\mathrm{V}$．现在实验室有下列器材：定值电阻$R_{}$（阻值为$10\\,\\mathrm{\\Omega }$）1个、滑动变阻器（阻值变化范围为0～$20\\,\\mathrm{\\Omega }$）1个、标准电阻箱（阻值变化范围为0～$9999\\,\\mathrm{\\Omega }$，电路符号为“<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_ST/images0.png\">”）1个，一只量程为0～$3\\,\\mathrm{V}$、0～$15\\,\\mathrm{V}$的电压表，单刀单掷开关若干，导线若干．请从中选择适当的器材组成实验电路，测出该蓄电池的电压值．<br>（1）在方框中画出你设计的实验电路图．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_ST/images1.png\"><br>（2）简述你连接好电路后的测量步骤（测量的物理量用物理符号表示）：<br>（3）写出该蓄电池电压U大小的表达式（用所测的物理量和已知量表示），U=______．",
+  "options": [],
+  "answer": "<em>分析：</em>蓄电池电压约为$20\\,\\mathrm{V}$，大于了电压表的最大量程故无法直接用电压表测出电源电压；故只能采用串联电路的分压原理，可以将定值电阻与滑动变阻器的全部阻值串联，则读出电压表示数可利用串联电路的电压规律求得电源电压；也可以将定值电阻与标准电阻箱串联，读出电压表示数及标准电阻箱的阻值，也可由串联电路的电压规律求得电源电压．<br><em>解答：</em>解：<br>方案一：<br>（1）将$R_{}$与$R_{x}$串联，电压表并联在$R_{}$两端，滑动变阻器滑片移至最大阻值处，则可知滑动变阻器的接入电阻为$20\\,\\mathrm{\\Omega }$，由串联电路的电压关系可得出电压表示数与总电压关系．<br>则电路图如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/images0.png\"><br>（2）实验步骤：<br>①将滑动变阻器的滑片移至最大阻值处；<br>②闭合开关，读出电压表的示数$\\mathrm{U_{1}}$．<br>（3）对$R_{}$由欧姆定律得：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/0.png\">，<br>则电源电压$U=I$（$R_{}+R_{x}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/1.png\">$\\mathrm{U_{1}}$（若将数代入则结果可为$3U_{1}$）<br>方案二：<br>（1）将电压表并联在Rx两端，原理与方案1相同，也可求得电源电压，电路图如下图所示<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/images3.png\"><br>（2）步骤为：<br>①将滑动变阻器的滑片移至最大阻值处；<br>②闭合开关，读出电压表的示数$\\mathrm{U_{1}}$．<br>（3）对$R_{x}$由欧姆定律得：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/2.png\">，<br>则电源电压$U=I$（$R_{x}+R_{}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/3.png\">$\\mathrm{U_{1}}$（或<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/4.png\">$\\mathrm{U_{1}}$）<br>方案三：<br>（1）将$R_{}$与电阻箱串联，则调节电阻箱可使电压表示数为一合适值，则根据串联电路的电压规律可求得电源电压；<br>电路图如下图所示<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/images7.png\"><br>（2）步骤：①为保护电路首先将电阻箱调至电阻最大阻值处；<br>②闭合开关，将电阻箱调至合理阻值，读出电压表的示数$\\mathrm{U_{1}}$．<br>（3）对$R_{}$由欧姆定律得：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/5.png\">，则$U=I$（$R_{}+R_{x}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/6.png\">$\\mathrm{U_{1}}$<br>故选不同的方案，将对应不同的答案．<br><em>点评：</em>本题还有很多测量办法，只要能知道两电阻的具体数值，将电压表并联在任一电阻上都可通过计算得出电压值来；在实验中要注意实验的注意事项，如电阻箱一开始要调至最大阻值处等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "实验室中有一蓄电池，电压标记已模糊不清，电压约为$20\\,\\mathrm{V}$．现在实验室有下列器材：定值电阻$R_{}$（阻值为$10\\,\\mathrm{\\Omega }$）1个、滑动变阻器（阻值变化范围为0～$20\\,\\mathrm{\\Omega }$）1个、标准电阻箱（阻值变化范围为0～$9999\\,\\mathrm{\\Omega }$，电路符号为“[图]”）1个，一只量程为0～$3\\,\\mathrm{V}$、0～$15\\,\\mathrm{V}$的电压表，单刀单掷开关若干，导线若干．请从中选择适当的器材组成实验电路，测出该蓄电池的电压值．\n（1）在方框中画出你设计的实验电路图．\n[图]\n（2）简述你连接好电路后的测量步骤（测量的物理量用物理符号表示）：\n（3）写出该蓄电池电压U大小的表达式（用所测的物理量和已知量表示），U=______．",
+  "answerText": "分析：蓄电池电压约为$20\\,\\mathrm{V}$，大于了电压表的最大量程故无法直接用电压表测出电源电压；故只能采用串联电路的分压原理，可以将定值电阻与滑动变阻器的全部阻值串联，则读出电压表示数可利用串联电路的电压规律求得电源电压；也可以将定值电阻与标准电阻箱串联，读出电压表示数及标准电阻箱的阻值，也可由串联电路的电压规律求得电源电压．\n解答：解：\n方案一：\n（1）将$R_{}$与$R_{x}$串联，电压表并联在$R_{}$两端，滑动变阻器滑片移至最大阻值处，则可知滑动变阻器的接入电阻为$20\\,\\mathrm{\\Omega }$，由串联电路的电压关系可得出电压表示数与总电压关系．\n则电路图如下图所示：\n[图]\n（2）实验步骤：\n①将滑动变阻器的滑片移至最大阻值处；\n②闭合开关，读出电压表的示数$\\mathrm{U_{1}}$．\n（3）对$R_{}$由欧姆定律得：I=[图]，\n则电源电压$U=I$（$R_{}+R_{x}$）$=$[图]$\\mathrm{U_{1}}$（若将数代入则结果可为$3U_{1}$）\n方案二：\n（1）将电压表并联在Rx两端，原理与方案1相同，也可求得电源电压，电路图如下图所示\n[图]\n（2）步骤为：\n①将滑动变阻器的滑片移至最大阻值处；\n②闭合开关，读出电压表的示数$\\mathrm{U_{1}}$．\n（3）对$R_{x}$由欧姆定律得：\nI=[图]，\n则电源电压$U=I$（$R_{x}+R_{}$）$=$[图]$\\mathrm{U_{1}}$（或[图]$\\mathrm{U_{1}}$）\n方案三：\n（1）将$R_{}$与电阻箱串联，则调节电阻箱可使电压表示数为一合适值，则根据串联电路的电压规律可求得电源电压；\n电路图如下图所示\n[图]\n（2）步骤：①为保护电路首先将电阻箱调至电阻最大阻值处；\n②闭合开关，将电阻箱调至合理阻值，读出电压表的示数$\\mathrm{U_{1}}$．\n（3）对$R_{}$由欧姆定律得：\nI=[图]，则$U=I$（$R_{}+R_{x}$）$=$[图]$\\mathrm{U_{1}}$\n故选不同的方案，将对应不同的答案．\n点评：本题还有很多测量办法，只要能知道两电阻的具体数值，将电压表并联在任一电阻上都可通过计算得出电压值来；在实验中要注意实验的注意事项，如电阻箱一开始要调至最大阻值处等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_ST/images0.png",
+      "local": "images/00/00b463dd828d4d9be6d7f3f8844acda5999ff864.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_ST/images1.png",
+      "local": "images/8a/8aa436ebce896482fe8d47cdb7ce2dae09f17ba9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/images0.png",
+      "local": "images/cd/cd4058bbf6ec706379cde5015617f8c94e6778c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/0.png",
+      "local": "images/18/18f9b77a95278edf030512885bf9861e85ff76c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/1.png",
+      "local": "images/78/782bb9f0deeec57601b91c907aab61b4c3b65028.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/images3.png",
+      "local": "images/2f/2fba99879d8a9332e62db93b02db675dc58c51af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/2.png",
+      "local": "images/be/be1a5d1eacb1d7e54608a1c7b25a982f9680bc54.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/3.png",
+      "local": "images/e8/e8236e7f10757eebf2184eabd574bde68bd8773c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/4.png",
+      "local": "images/c2/c227fca6708082e2e589a5bf73fad98a2e96e00b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/images7.png",
+      "local": "images/a4/a4086d40a815b7d8fff3ad1d50df5ceb3cc6854c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/5.png",
+      "local": "images/ec/ecf3d745e4955ec599ec1e1f75f55ec246236d3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607031_DA/6.png",
+      "local": "images/cb/cbed1e93aafd2e5a426dc67ba97e71db8d9fd5f5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f6a76bebf0e28f4ce4f94bd047eba6d3",
+  "textHash": "cd9ad673118a7937e469",
+  "crawledAt": "2026-12-11T13:57:35.438Z"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "8d83daf8239b0c64590a480c99f80852",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "新人教版九年级上册《第17章 欧姆定律》2013年单元检测训练卷D（1）（解析版）",
+  "year": "2013",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "一位同学在做实验时，需要阻值为5欧的电阻一个，但手边只有4欧和10欧的电阻各两个，则下列办法可行的是（ ）<br>A．将两个4欧的电阻串联起来<br>B．将两个10欧的电阻并联起来<br>C．将两个4欧的电阻并联起来<br>D．将两个10欧的电阻串联起来",
+  "options": [],
+  "answer": "<em>分析：</em>根据“串联电阻的总电阻的阻值比任何一个分电阻的阻值都大，和并联电阻的总电阻的阻值比任何一个分电阻的阻值都小”去解答．也就是利用$R_{\\text{总}}=R_{1}+R_{2}$和 <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/1.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/2.png\">求出等效电阻．<br><em>解答：</em>解：A、由$R_{\\text{总}}=R_{1}+R_{2}=4\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$，不符合题意，故A错误；<br>B、由<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/4.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/6.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/8.png\">，解得$R_{\\text{总}}=5\\,\\mathrm{\\Omega }$，符合题意，故B正确；<br>C、由<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/10.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/12.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/14.png\">，解得$R_{\\text{总}}=2\\,\\mathrm{\\Omega }$，不符合题意，故C错误；<br>D、由$R_{\\text{总}}=R_{1}+R_{2}=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，不符合题意，故D错误；<br>故选B．<br><em>点评：</em>此题主要考查电阻的串联和电阻的并联这一知识点；串联电路相当于增加了电阻的长度，所以阻值增大，并联电路相当于增加了电阻的横截面积，所以阻值减小．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一位同学在做实验时，需要阻值为5欧的电阻一个，但手边只有4欧和10欧的电阻各两个，则下列办法可行的是（ ）\nA．将两个4欧的电阻串联起来\nB．将两个10欧的电阻并联起来\nC．将两个4欧的电阻并联起来\nD．将两个10欧的电阻串联起来",
+  "answerText": "分析：根据“串联电阻的总电阻的阻值比任何一个分电阻的阻值都大，和并联电阻的总电阻的阻值比任何一个分电阻的阻值都小”去解答．也就是利用$R_{\\text{总}}=R_{1}+R_{2}$和 [图]$=$[图]+[图]求出等效电阻．\n解答：解：A、由$R_{\\text{总}}=R_{1}+R_{2}=4\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$，不符合题意，故A错误；\nB、由[图]$=$[图]+[图]$=$[图]+[图]$=$[图]，解得$R_{\\text{总}}=5\\,\\mathrm{\\Omega }$，符合题意，故B正确；\nC、由[图]$=$[图]+[图]$=$[图]+[图]$=$[图]，解得$R_{\\text{总}}=2\\,\\mathrm{\\Omega }$，不符合题意，故C错误；\nD、由$R_{\\text{总}}=R_{1}+R_{2}=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，不符合题意，故D错误；\n故选B．\n点评：此题主要考查电阻的串联和电阻的并联这一知识点；串联电路相当于增加了电阻的长度，所以阻值增大，并联电路相当于增加了电阻的横截面积，所以阻值减小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/0.png",
+      "local": "images/fb/fb5bea6a93946c6467754deff1244f43bd30f79d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/1.png",
+      "local": "images/bf/bfe47b6da38cba2403769d50a241cb7fcd7b9fab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/2.png",
+      "local": "images/64/64bd36d5efc07fd0e91ef889efc859991f614c4e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/3.png",
+      "local": "images/03/030fd1ec8405ff4c2b417b71224e8ec61842f38b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/4.png",
+      "local": "images/b4/b433b698ffdc18fb9dc0e896a7ab1ee3675ac7c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/5.png",
+      "local": "images/3a/3a6b6affaa96bd767d7d525fadca95467da65a81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/6.png",
+      "local": "images/80/80b922c7610f2646097ed5f06b24d73fbdba25d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/7.png",
+      "local": "images/ad/adf69ad919d78c46c50a7e23f8a2efe3d4e3b664.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/8.png",
+      "local": "images/99/999a77fb4c70125b7f65e01a12067d97970f69c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/9.png",
+      "local": "images/1e/1ef53c7d401f7b07ad91ce30d1af042576ea248b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/10.png",
+      "local": "images/0f/0f9e32a7483db5ca30b085e460d81823d10a2c59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/11.png",
+      "local": "images/92/92815f3d5079d63614dc57e9456f34da47b629bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/12.png",
+      "local": "images/11/11fa008eafa752d581fb1bd0a215d10d6ad3e8ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/13.png",
+      "local": "images/01/01518fc755fa2c39e2de0b3db18aff219536ca33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182639463430854/SYS201311041826394634308005_DA/14.png",
+      "local": "images/ba/bade7d7753ab8a5ffea45a7243bca2d2c0b35fe6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8d83daf8239b0c64590a480c99f80852",
+  "textHash": "664ed3c30f83cb27e82a",
+  "crawledAt": "2026-12-11T13:46:43.382Z"
+}

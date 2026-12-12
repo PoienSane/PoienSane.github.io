@@ -1,0 +1,33 @@
+{
+  "id": "0b03456c6bcdf0e9dd9017584b523ecd",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/9/9cb6ca33.png\">在图所示的电路中，电源电压16伏保持不变，定值电阻$R_{1}=5$欧，滑动变阻器$\\mathrm{R_{2}}$上标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，电流表及电压表的两档量程均完好．闭合电键S，电流表A的示数为0.6安，求：<br>（1）电压表$\\mathrm{V_{1}}$的示数；<br>（2）通电10秒钟，$\\mathrm{R_{2}}$消耗的电能；<br>（3）改变滑片的位置，在电路能正常工作的情况下，滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值范围和整个电路中的最大电功率．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$U=IR$计算$\\mathrm{R_{1}}$两端的电压；<br>（2）根据电源电压及$\\mathrm{R_{1}}$两端的电压计算出R2两端的电压，根据$W=UIt$计算出$\\mathrm{R_{2}}$消耗的电能；<br>（3）电流表及电压表的两档量程均完好，为保护电表，电路中的最大电流不能超过$3\\,\\mathrm{A}$，电压表的示数不能超过$15\\,\\mathrm{V}$．</p><p><em>解答：</em>解：（1）由I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>得，$U_{1}=IR_{1}=0.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；<br>（2）$U_{2}=U-U_{1}=16\\,\\mathrm{V}-3\\,\\mathrm{V}=13\\,\\mathrm{V}$<br>$W_{2}=U_{2}It=13\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=78\\,\\mathrm{J}$；<br>（3）滑动变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，所以电路中的最大电流不能超过$2\\,\\mathrm{A}$；<br>当$I_{max}=2\\,\\mathrm{A}$时，<br>R=<table><tbody><tr><td>U</td></tr><tr><td>Imax</td></tr></tbody></table>$=$<table><tbody><tr><td>$16\\,\\mathrm{V}$</td></tr><tr><td>$2\\,\\mathrm{A}$</td></tr></tbody></table>$=8\\,\\mathrm{\\Omega }$<br>$R_{2}=R-R_{1}=8\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$<br>根据串联分压的知识，滑动变阻器的电阻越大，电压表$\\mathrm{U_{2}}$的示数越大，当$U_{2}=15\\,\\mathrm{V}$时，<br>$U_{1}=U-U_{2}=16\\,\\mathrm{V}-15\\,\\mathrm{V}=1\\,\\mathrm{V}$<br>$I_{min}=$<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$1\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$<br>$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>Imin</td></tr></tbody></table>$=$<table><tbody><tr><td>$15\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=75\\,\\mathrm{\\Omega }$<br>$\\mathrm{R_{2}}$连入电路中的阻值范围是：$3\\,\\mathrm{\\Omega }$～$75\\,\\mathrm{\\Omega }$<br>$P_{\\text{最大}}=UI_{max}=16\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=32\\,\\mathrm{W}$<br>答：（1）电压表$\\mathrm{V_{1}}$的示数为$3\\,\\mathrm{V}$；<br>（2）通电10秒钟，$\\mathrm{R_{2}}$消耗的电能为$78\\,\\mathrm{J}$；<br>（3）滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值范围是$3\\,\\mathrm{\\Omega }$～$75\\,\\mathrm{\\Omega }$；<br>整个电路中的最大电功率是$75\\,\\mathrm{W}$．</p><p><em>点评：</em>此题考查了欧姆定律公式的应用，电能的计算及电功率的计算，有关（3）问中求滑动变阻器的阻值范围及电路中的最大功率是此题的难点，关键是确定电压表或电流表的最大值．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在图所示的电路中，电源电压16伏保持不变，定值电阻$R_{1}=5$欧，滑动变阻器$\\mathrm{R_{2}}$上标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，电流表及电压表的两档量程均完好．闭合电键S，电流表A的示数为0.6安，求：\n（1）电压表$\\mathrm{V_{1}}$的示数；\n（2）通电10秒钟，$\\mathrm{R_{2}}$消耗的电能；\n（3）改变滑片的位置，在电路能正常工作的情况下，滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值范围和整个电路中的最大电功率．",
+  "answerText": "分析：（1）根据$U=IR$计算$\\mathrm{R_{1}}$两端的电压；\n（2）根据电源电压及$\\mathrm{R_{1}}$两端的电压计算出R2两端的电压，根据$W=UIt$计算出$\\mathrm{R_{2}}$消耗的电能；\n（3）电流表及电压表的两档量程均完好，为保护电表，电路中的最大电流不能超过$3\\,\\mathrm{A}$，电压表的示数不能超过$15\\,\\mathrm{V}$．\n解答：解：（1）由I=U | \nR | \n得，$U_{1}=IR_{1}=0.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；\n（2）$U_{2}=U-U_{1}=16\\,\\mathrm{V}-3\\,\\mathrm{V}=13\\,\\mathrm{V}$\n$W_{2}=U_{2}It=13\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=78\\,\\mathrm{J}$；\n（3）滑动变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，所以电路中的最大电流不能超过$2\\,\\mathrm{A}$；\n当$I_{max}=2\\,\\mathrm{A}$时，\nR=U | \nImax | \n$=$$16\\,\\mathrm{V}$ | \n$2\\,\\mathrm{A}$ | \n$=8\\,\\mathrm{\\Omega }$\n$R_{2}=R-R_{1}=8\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$\n根据串联分压的知识，滑动变阻器的电阻越大，电压表$\\mathrm{U_{2}}$的示数越大，当$U_{2}=15\\,\\mathrm{V}$时，\n$U_{1}=U-U_{2}=16\\,\\mathrm{V}-15\\,\\mathrm{V}=1\\,\\mathrm{V}$\n$I_{min}=$U1 | \nR1 | \n$=$$1\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$\n$R_{2}=$U2 | \nImin | \n$=$$15\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=75\\,\\mathrm{\\Omega }$\n$\\mathrm{R_{2}}$连入电路中的阻值范围是：$3\\,\\mathrm{\\Omega }$～$75\\,\\mathrm{\\Omega }$\n$P_{\\text{最大}}=UI_{max}=16\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=32\\,\\mathrm{W}$\n答：（1）电压表$\\mathrm{V_{1}}$的示数为$3\\,\\mathrm{V}$；\n（2）通电10秒钟，$\\mathrm{R_{2}}$消耗的电能为$78\\,\\mathrm{J}$；\n（3）滑动变阻器$\\mathrm{R_{2}}$连入电路的阻值范围是$3\\,\\mathrm{\\Omega }$～$75\\,\\mathrm{\\Omega }$；\n整个电路中的最大电功率是$75\\,\\mathrm{W}$．\n点评：此题考查了欧姆定律公式的应用，电能的计算及电功率的计算，有关（3）问中求滑动变阻器的阻值范围及电路中的最大功率是此题的难点，关键是确定电压表或电流表的最大值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/9/9cb6ca33.png",
+      "local": "images/92/923d5fcb1fd0957c9f8a4724f61729dbf326029f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 50,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0b03456c6bcdf0e9dd9017584b523ecd",
+  "textHash": "faa4659cb492fa322996",
+  "crawledAt": "2026-12-12T09:09:08.377Z"
+}

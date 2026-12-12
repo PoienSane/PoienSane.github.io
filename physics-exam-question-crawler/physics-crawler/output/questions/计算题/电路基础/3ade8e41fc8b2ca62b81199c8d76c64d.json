@@ -1,0 +1,33 @@
+{
+  "id": "3ade8e41fc8b2ca62b81199c8d76c64d",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．如图所示电路，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=3\\,\\mathrm{\\Omega }$，$R_{3}=4\\,\\mathrm{\\Omega }$，$U=12\\,\\mathrm{V}$．求这三只电阻的实际功率．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201704/7/79b7ae71.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 此题是混联电路问题，连接方式为$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，然后与$\\mathrm{R_{1}}$串联；已知$R_{1}=6\\,\\mathrm{\\Omega }$，$U=12\\,\\mathrm{V}$，根据P=$\\frac{{U}^{2}}{R}$可求得$\\mathrm{R_{1}}$的实际功率；<br>根据$R_{1}=6\\,\\mathrm{\\Omega }$，$U=12\\,\\mathrm{V}$，可求得流经$\\mathrm{R_{1}}$的电流，根据串联电路的电流特点以及欧姆定律可求得$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$两端电压，再利用$P=UI$可求得电阻$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$的实际功率．</p><p><b>解答</b> 解：由图可知，$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，然后与$\\mathrm{R_{1}}$串联，<br>由$P=UI$、I=$\\frac{U}{R}$可得P=$\\frac{{U}^{2}}{R}$，<br>则$\\mathrm{R_{1}}$的实际功率：$P_{1}=\\frac{{U}^{2}}{{R}_{1}}=\\frac{{（12V）}^{2}}{6Ω}=24\\,\\mathrm{W}$，<br>流经$\\mathrm{R_{1}}$的电流I=$\\frac{U}{{R}_{1}}=\\frac{12V}{6Ω}=2\\,\\mathrm{A}$，<br>$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$并联后的总电阻$\\frac{1}{{R}_{\\text{总}}}=\\frac{1}{{R}_{2}}$+$\\frac{1}{{R}_{3}}$，即$\\frac{1}{{R}_{\\text{总}}}=\\frac{1}{3Ω}$+$\\frac{1}{4Ω}$，<br>解得$R_{\\text{总}}=\\frac{12}{7}\\Omega$，<br>串联电路的电流处处相等，则流经$\\mathrm{R_{1}}$的电流I与$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$干路的电流相等，<br>所以，并联部分的电压U′$=IR_{\\text{总}}=2\\,\\mathrm{A}\\times\\frac{12}{7}\\Omega =\\frac{24}{7}$V，<br>$\\mathrm{R_{2}}$的实际功率：$P_{2}=\\frac{{（U′）}^{2}}{{R}_{2}}=\\frac{{（\\frac{24}{7}V）}^{2}}{3Ω}\\approx 3.92\\,\\mathrm{W}$，<br>$\\mathrm{R_{3}}$的实际功率：$P_{3}=\\frac{{（U′）}^{2}}{{R}_{3}}=\\frac{{（\\frac{24}{7}V）}^{2}}{4Ω}\\approx 2.94\\,\\mathrm{W}$．<br>答：$\\mathrm{R_{1}}$的实际功率为$24\\,\\mathrm{W}$；$\\mathrm{R_{2}}$的实际功率为$3.92\\,\\mathrm{W}$；$\\mathrm{R_{3}}$的实际功率为$2.94\\,\\mathrm{W}$．</p><p><b>点评</b> 分析混联电路问题分两步：$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$按并联电路规律思考；$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联后与$\\mathrm{R_{3}}$串联按串联电路考虑．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．如图所示电路，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=3\\,\\mathrm{\\Omega }$，$R_{3}=4\\,\\mathrm{\\Omega }$，$U=12\\,\\mathrm{V}$．求这三只电阻的实际功率．\n[图]",
+  "answerText": "分析 此题是混联电路问题，连接方式为$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，然后与$\\mathrm{R_{1}}$串联；已知$R_{1}=6\\,\\mathrm{\\Omega }$，$U=12\\,\\mathrm{V}$，根据P=$\\frac{{U}^{2}}{R}$可求得$\\mathrm{R_{1}}$的实际功率；\n根据$R_{1}=6\\,\\mathrm{\\Omega }$，$U=12\\,\\mathrm{V}$，可求得流经$\\mathrm{R_{1}}$的电流，根据串联电路的电流特点以及欧姆定律可求得$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$两端电压，再利用$P=UI$可求得电阻$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$的实际功率．\n解答 解：由图可知，$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，然后与$\\mathrm{R_{1}}$串联，\n由$P=UI$、I=$\\frac{U}{R}$可得P=$\\frac{{U}^{2}}{R}$，\n则$\\mathrm{R_{1}}$的实际功率：$P_{1}=\\frac{{U}^{2}}{{R}_{1}}=\\frac{{（12V）}^{2}}{6Ω}=24\\,\\mathrm{W}$，\n流经$\\mathrm{R_{1}}$的电流I=$\\frac{U}{{R}_{1}}=\\frac{12V}{6Ω}=2\\,\\mathrm{A}$，\n$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$并联后的总电阻$\\frac{1}{{R}_{\\text{总}}}=\\frac{1}{{R}_{2}}$+$\\frac{1}{{R}_{3}}$，即$\\frac{1}{{R}_{\\text{总}}}=\\frac{1}{3Ω}$+$\\frac{1}{4Ω}$，\n解得$R_{\\text{总}}=\\frac{12}{7}\\Omega$，\n串联电路的电流处处相等，则流经$\\mathrm{R_{1}}$的电流I与$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$干路的电流相等，\n所以，并联部分的电压U′$=IR_{\\text{总}}=2\\,\\mathrm{A}\\times\\frac{12}{7}\\Omega =\\frac{24}{7}$V，\n$\\mathrm{R_{2}}$的实际功率：$P_{2}=\\frac{{（U′）}^{2}}{{R}_{2}}=\\frac{{（\\frac{24}{7}V）}^{2}}{3Ω}\\approx 3.92\\,\\mathrm{W}$，\n$\\mathrm{R_{3}}$的实际功率：$P_{3}=\\frac{{（U′）}^{2}}{{R}_{3}}=\\frac{{（\\frac{24}{7}V）}^{2}}{4Ω}\\approx 2.94\\,\\mathrm{W}$．\n答：$\\mathrm{R_{1}}$的实际功率为$24\\,\\mathrm{W}$；$\\mathrm{R_{2}}$的实际功率为$3.92\\,\\mathrm{W}$；$\\mathrm{R_{3}}$的实际功率为$2.94\\,\\mathrm{W}$．\n点评 分析混联电路问题分两步：$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$按并联电路规律思考；$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联后与$\\mathrm{R_{3}}$串联按串联电路考虑．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201704/7/79b7ae71.png",
+      "local": "images/48/483540d63871eab508fb81b473fb0302374c4cc2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 79,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ade8e41fc8b2ca62b81199c8d76c64d",
+  "textHash": "7f744c90bb2eb07af108",
+  "crawledAt": "2026-12-12T08:53:25.253Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "30ea2397b3c082bfa79c06489a51adf3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>加在电阻两端的电压为$3\\,\\mathrm{V}$，通电$2\\,\\mathrm{min}$，电流通过电阻所做的功为$360\\,\\mathrm{J}$，利用这些数据可以求出</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "通过这个电阻的电流"
+    },
+    {
+      "label": "B",
+      "html": "这个电阻的额定电流和额定电功率"
+    },
+    {
+      "label": "C",
+      "html": "这个电阻的额定电功率"
+    },
+    {
+      "label": "D",
+      "html": "这个电阻的电阻值"
+    }
+  ],
+  "answer": "AD",
+  "analysis": "分析：已知电压、通电时间、电流所做的功，由电功公式可以求出通过电阻的电流，由欧姆定律可以求出电阻阻值；额定电压、额定电流、额定功率是用电器正常工作时的电压、电流与功率，实际电压、实际电流、实际功率与额定电压、电流、功率不一定相等．<br>解答：∵$W=UIt$，<br>∴通过电阻的电流I=<img src=\"https://thumb.zyjl.cn/pic5/latex/228835.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/371253.png\">$=1\\,\\mathrm{A}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>∴电阻阻值R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208342.png\">$=3\\,\\mathrm{\\Omega }$，<br>$3\\,\\mathrm{V}$、$1\\,\\mathrm{A}$是电阻的实际电压、实际电流，<br>$P=UI=3\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=3\\,\\mathrm{W}$是电阻的实际功率，<br>实际电压、实际电流、实际功率不一定等于额定电压、额定电流、额定功率；<br>故AD正确，BC错误；<br>故选AD．<br>点评：用电器的实际电压、实际电流、实际功率不一定等于用电器的额定电压、额定电流、额定功率．",
+  "answerIsImage": false,
+  "stemText": "加在电阻两端的电压为$3\\,\\mathrm{V}$，通电$2\\,\\mathrm{min}$，电流通过电阻所做的功为$360\\,\\mathrm{J}$，利用这些数据可以求出",
+  "answerText": "AD 分析：已知电压、通电时间、电流所做的功，由电功公式可以求出通过电阻的电流，由欧姆定律可以求出电阻阻值；额定电压、额定电流、额定功率是用电器正常工作时的电压、电流与功率，实际电压、实际电流、实际功率与额定电压、电流、功率不一定相等．\n解答：∵$W=UIt$，\n∴通过电阻的电流I=[图]$=$[图]$=1\\,\\mathrm{A}$，\n∵I=[图]，\n∴电阻阻值R=[图]$=$[图]$=3\\,\\mathrm{\\Omega }$，\n$3\\,\\mathrm{V}$、$1\\,\\mathrm{A}$是电阻的实际电压、实际电流，\n$P=UI=3\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=3\\,\\mathrm{W}$是电阻的实际功率，\n实际电压、实际电流、实际功率不一定等于额定电压、额定电流、额定功率；\n故AD正确，BC错误；\n故选AD．\n点评：用电器的实际电压、实际电流、实际功率不一定等于用电器的额定电压、额定电流、额定功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228835.png",
+      "local": "images/0b/0b905ee751343406d717ed1b33c66b197042d694.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/371253.png",
+      "local": "images/a5/a5b46ded7f9e63b4c1a39e7b6a9a4af6920bac8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208342.png",
+      "local": "images/1c/1cd36794ee13c761fafd3997e80677bcacb26028.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_30ea2397b3c082bfa79c06489a51adf3",
+  "textHash": "237b68e47781bad34847",
+  "crawledAt": "2026-12-12T08:41:09.000Z"
+}

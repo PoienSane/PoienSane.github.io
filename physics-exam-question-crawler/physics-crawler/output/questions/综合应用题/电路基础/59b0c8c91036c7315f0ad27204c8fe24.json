@@ -1,0 +1,41 @@
+{
+  "id": "59b0c8c91036c7315f0ad27204c8fe24",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年上海市青浦区中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图（a）所示的电路中，$\\mathrm{R_{1}}$的阻值为10欧，滑动变阻器$\\mathrm{R_{2}}$标有<br>“$50\\,\\mathrm{\\Omega }$ $3\\,\\mathrm{A}$”字样．闭合电键S后，电流表$\\mathrm{A_{1}}$的示数为0.6安．<br>求：<br>（1）电源电压U．<br>（2）在保证电路安全的前提下，变阻器$\\mathrm{R_{2}}$接入电路的最小电阻$\\mathrm{R_{2}}$．<br>（3）将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，某电流表的示数如图（b）所示，10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能$\\mathrm{W_{2}}$．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，A测干路电流；<br>（1）根据并联电路的特点和欧姆定律求出电源的电压；<br>（2）根据滑动变阻器允许通过的最大电流和电流表A的最大示数确定干路的最大电流，再根据并联电路的特点确定通过滑动变阻器的最大电流，根据欧姆定律求出滑动变阻器接入电路的最小电阻；<br>（3）根据并联电路的特点可知，通过定值电阻的电流不变，故图b电流表的示数应是干路电流，根据并联电流的电流特点结合指针的位置可知电流表选用的是大量程，根据分度值读出干路电流，根据并联电路的电流特点求出通过滑动变阻器的电流，根据$W=UIt$求出10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能．<br><em>解答：</em>解：（1）电源的电压：<br>$U=U_{2}=U_{1}=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）电流表A的最大量程为$3\\,\\mathrm{A}$，滑动变阻器允许通过的最大电流为$3\\,\\mathrm{A}$，<br>所以在保证电路安全的前提下，干路的最大电流$I=3\\,\\mathrm{A}$，<br>∵并联电路独立工作、互不影响，<br>∴通过$\\mathrm{R_{1}}$的电流$I_{1}=0.6\\,\\mathrm{A}$不变，<br>通过滑动变阻器的最大电流$I_{2max}=3\\,\\mathrm{A}-0.6\\,\\mathrm{A}=2.4\\,\\mathrm{A}$，<br>滑动变阻器接入电路的最小值$R_{2\\,\\mathrm{min}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229020_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229020_DA/1.png\">$=2.5\\,\\mathrm{\\Omega }$；<br>（3）由图b可知，电流表是测干路电流的，且量程为$3\\,\\mathrm{A}$，分度值为$0.1\\,\\mathrm{A}$，<br>所以干路电流$I=1\\,\\mathrm{A}$，<br>通过滑动变阻器的最大电流$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能$W_{2}=UI_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=24\\,\\mathrm{J}$．<br>答：（1）电源电压为$6\\,\\mathrm{V}$；<br>（2）在保证电路安全的前提下，变阻器$\\mathrm{R_{2}}$接入电路的最小电阻为$2.5\\,\\mathrm{\\Omega }$；<br>（3）将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，某电流表的示数如图（b）所示，10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能为$24\\,\\mathrm{J}$．<br><em>点评：</em>本题考查了并联电路的特点和欧姆定律、电功的计算，关键是公式和规律的应用，难点是电路最大电流的确定和电流表示数的确定．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图（a）所示的电路中，$\\mathrm{R_{1}}$的阻值为10欧，滑动变阻器$\\mathrm{R_{2}}$标有\n“$50\\,\\mathrm{\\Omega }$ $3\\,\\mathrm{A}$”字样．闭合电键S后，电流表$\\mathrm{A_{1}}$的示数为0.6安．\n求：\n（1）电源电压U．\n（2）在保证电路安全的前提下，变阻器$\\mathrm{R_{2}}$接入电路的最小电阻$\\mathrm{R_{2}}$．\n（3）将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，某电流表的示数如图（b）所示，10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能$\\mathrm{W_{2}}$．\n[图]",
+  "answerText": "分析：由电路图可知，两电阻并联，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，A测干路电流；\n（1）根据并联电路的特点和欧姆定律求出电源的电压；\n（2）根据滑动变阻器允许通过的最大电流和电流表A的最大示数确定干路的最大电流，再根据并联电路的特点确定通过滑动变阻器的最大电流，根据欧姆定律求出滑动变阻器接入电路的最小电阻；\n（3）根据并联电路的特点可知，通过定值电阻的电流不变，故图b电流表的示数应是干路电流，根据并联电流的电流特点结合指针的位置可知电流表选用的是大量程，根据分度值读出干路电流，根据并联电路的电流特点求出通过滑动变阻器的电流，根据$W=UIt$求出10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能．\n解答：解：（1）电源的电压：\n$U=U_{2}=U_{1}=I_{1}R_{1}=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）电流表A的最大量程为$3\\,\\mathrm{A}$，滑动变阻器允许通过的最大电流为$3\\,\\mathrm{A}$，\n所以在保证电路安全的前提下，干路的最大电流$I=3\\,\\mathrm{A}$，\n∵并联电路独立工作、互不影响，\n∴通过$\\mathrm{R_{1}}$的电流$I_{1}=0.6\\,\\mathrm{A}$不变，\n通过滑动变阻器的最大电流$I_{2max}=3\\,\\mathrm{A}-0.6\\,\\mathrm{A}=2.4\\,\\mathrm{A}$，\n滑动变阻器接入电路的最小值$R_{2\\,\\mathrm{min}}=$[图]$=$[图]$=2.5\\,\\mathrm{\\Omega }$；\n（3）由图b可知，电流表是测干路电流的，且量程为$3\\,\\mathrm{A}$，分度值为$0.1\\,\\mathrm{A}$，\n所以干路电流$I=1\\,\\mathrm{A}$，\n通过滑动变阻器的最大电流$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能$W_{2}=UI_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=24\\,\\mathrm{J}$．\n答：（1）电源电压为$6\\,\\mathrm{V}$；\n（2）在保证电路安全的前提下，变阻器$\\mathrm{R_{2}}$接入电路的最小电阻为$2.5\\,\\mathrm{\\Omega }$；\n（3）将变阻器$\\mathrm{R_{2}}$的滑片P移至某点时，某电流表的示数如图（b）所示，10秒内变阻器$\\mathrm{R_{2}}$所消耗的电能为$24\\,\\mathrm{J}$．\n点评：本题考查了并联电路的特点和欧姆定律、电功的计算，关键是公式和规律的应用，难点是电路最大电流的确定和电流表示数的确定．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229020_ST/images0.png",
+      "local": "images/76/769521710a833f7ace16663b6a7f2de320d8b4c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229020_DA/0.png",
+      "local": "images/65/658391f5f1781bb9a922361c510412a94e26adfb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135746085222936/SYS201310241357460852229020_DA/1.png",
+      "local": "images/24/24e7fecceea60693c4e93662f4639f9cc07fecaf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_59b0c8c91036c7315f0ad27204c8fe24",
+  "textHash": "5e6ecdb799fb1f46c0e9",
+  "crawledAt": "2026-12-11T13:59:07.556Z"
+}

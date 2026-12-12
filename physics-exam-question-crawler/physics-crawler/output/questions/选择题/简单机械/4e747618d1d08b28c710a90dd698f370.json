@@ -1,0 +1,58 @@
+{
+  "id": "4e747618d1d08b28c710a90dd698f370",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d693becfa81.png\">轻质硬杆AB长$25\\,\\mathrm{cm}$．用长短不同的线把边长为$10\\,\\mathrm{cm}$的立方体甲和体积是$1\\,\\mathrm{dm^{3}}$的球乙分别拴在杆的两端．在距A点$10\\,\\mathrm{cm}$处的O点支起AB时，甲静止在桌面上，乙悬空，杆AB处于水平平衡．将乙浸没在水中后，杆AB仍平衡，如图所示．下列说法中正确的是（取$g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "杆A端受力增加了$15\\,\\mathrm{N}$"
+    },
+    {
+      "label": "B",
+      "html": "杆A端受力减小了$10\\,\\mathrm{N}$"
+    },
+    {
+      "label": "C",
+      "html": "甲对水平桌面的压强增加了$1500\\,\\mathrm{Pa}$"
+    },
+    {
+      "label": "D",
+      "html": "甲对水平桌面的压强减小了$1500\\,\\mathrm{Pa}$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：当乙球浸没在水中，乙球对杠杆右端的拉力减小，拉力减小的值等于乙球受到的浮力．<br>当乙球浸没在水中，杠杆还处于水平位置平衡，杠杆左端减小的力乘以力臂等于杠杆右端减小的力乘以力臂．求出甲对杠杆左端减小的力，也就是甲对桌面增大的力，求出桌面受力面积，根据压强公式求出甲对桌面增大的压强．<br>解答：乙球受到的浮力：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 10^{-3}\\,\\mathrm{m^{3}}=10\\,\\mathrm{N}$；<br>杠杆左端减小的力乘以力臂等于杠杆右端减小的力乘以力臂，所以$F_{\\text{浮}}\\times OB=F\\times OA$，<br>所以，$10\\,\\mathrm{N}\\times$（$25\\,\\mathrm{cm}-10\\,\\mathrm{cm}$）$=F\\times 10\\,\\mathrm{cm}$，<br>所以$F=15\\,\\mathrm{N}$．<br>杠杆左端受到甲的拉力减小了$15\\,\\mathrm{N}$，甲对桌面的压力增大$15\\,\\mathrm{N}$，<br>所以甲对水平桌面的压强增大了，增大的值为：p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/539814.png\">$=1500\\,\\mathrm{Pa}$．<br>故选C．<br>点评：杠杆在水平位置平衡，当杠杆的动力和阻力都在减小时，减小的动力乘以动力臂等于减小的阻力乘以阻力臂．",
+  "answerIsImage": false,
+  "stemText": "[图]轻质硬杆AB长$25\\,\\mathrm{cm}$．用长短不同的线把边长为$10\\,\\mathrm{cm}$的立方体甲和体积是$1\\,\\mathrm{dm^{3}}$的球乙分别拴在杆的两端．在距A点$10\\,\\mathrm{cm}$处的O点支起AB时，甲静止在桌面上，乙悬空，杆AB处于水平平衡．将乙浸没在水中后，杆AB仍平衡，如图所示．下列说法中正确的是（取$g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "C 分析：当乙球浸没在水中，乙球对杠杆右端的拉力减小，拉力减小的值等于乙球受到的浮力．\n当乙球浸没在水中，杠杆还处于水平位置平衡，杠杆左端减小的力乘以力臂等于杠杆右端减小的力乘以力臂．求出甲对杠杆左端减小的力，也就是甲对桌面增大的力，求出桌面受力面积，根据压强公式求出甲对桌面增大的压强．\n解答：乙球受到的浮力：$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 10^{-3}\\,\\mathrm{m^{3}}=10\\,\\mathrm{N}$；\n杠杆左端减小的力乘以力臂等于杠杆右端减小的力乘以力臂，所以$F_{\\text{浮}}\\times OB=F\\times OA$，\n所以，$10\\,\\mathrm{N}\\times$（$25\\,\\mathrm{cm}-10\\,\\mathrm{cm}$）$=F\\times 10\\,\\mathrm{cm}$，\n所以$F=15\\,\\mathrm{N}$．\n杠杆左端受到甲的拉力减小了$15\\,\\mathrm{N}$，甲对桌面的压力增大$15\\,\\mathrm{N}$，\n所以甲对水平桌面的压强增大了，增大的值为：p=[图]$=$[图]$=1500\\,\\mathrm{Pa}$．\n故选C．\n点评：杠杆在水平位置平衡，当杠杆的动力和阻力都在减小时，减小的动力乘以动力臂等于减小的阻力乘以阻力臂．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d693becfa81.png",
+      "local": "images/07/072aae104202c367c9d6284f825bf2276fbec1b0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539814.png",
+      "local": "images/7f/7feea840b449d08778c1edb1398e2a219c8c1d53.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_4e747618d1d08b28c710a90dd698f370",
+  "textHash": "36efb45bd29ccfe40f92",
+  "crawledAt": "2026-12-12T09:04:32.123Z"
+}

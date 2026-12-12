@@ -1,0 +1,62 @@
+{
+  "id": "2aa6eda528774d84400b373551bba5ef",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>医院的氧气瓶内装的氧气密度为$10\\,\\mathrm{kg/m^{3}}$，为抢救酒后驾驶撞车的司机，用去了其中的<img src=\"https://thumb.zyjl.cn/pic5/latex/36.png\">，则瓶内剩余氧气的密度为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$10\\,\\mathrm{kg/m^{3}}$"
+    },
+    {
+      "label": "B",
+      "html": "$2\\,\\mathrm{kg/m^{3}}$"
+    },
+    {
+      "label": "C",
+      "html": "$5\\,\\mathrm{kg/m^{3}}$"
+    },
+    {
+      "label": "D",
+      "html": "$8\\,\\mathrm{kg/m^{3}}$"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：利用公式$m=\\rho V$先计算原来氧气瓶里氧气的质量，再求出剩余氧气的质量，而瓶内氧气的体积不变，再利用密度公式$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">求剩余氧气的密度．<br>解答：设氧气瓶的容积为V，<br>原来氧气瓶里氧气的质量：<br>$m_{0}=\\rho _{0}\\,\\mathrm{V}$，<br>用去了其中的<img src=\"https://thumb.zyjl.cn/pic5/latex/36.png\">，剩余氧气的质量：<br>m=<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$m_{0}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$\\rho _{0}\\,\\mathrm{V}$，<br>∵瓶内氧气的体积不变，<br>∴剩余氧气的密度：<br>$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/573527.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$\\rho _{0}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/602.png\">$\\times 10\\,\\mathrm{kg/m^{3}}=8\\,\\mathrm{kg/m^{3}}$．<br>故选D．<br>点评：本题考查了学生对密度公式的掌握和运用，知道使用氧气前后瓶内氧气的体积不变是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "医院的氧气瓶内装的氧气密度为$10\\,\\mathrm{kg/m^{3}}$，为抢救酒后驾驶撞车的司机，用去了其中的[图]，则瓶内剩余氧气的密度为",
+  "answerText": "D 分析：利用公式$m=\\rho V$先计算原来氧气瓶里氧气的质量，再求出剩余氧气的质量，而瓶内氧气的体积不变，再利用密度公式$\\rho =$[图]求剩余氧气的密度．\n解答：设氧气瓶的容积为V，\n原来氧气瓶里氧气的质量：\n$m_{0}=\\rho _{0}\\,\\mathrm{V}$，\n用去了其中的[图]，剩余氧气的质量：\nm=[图]$m_{0}=$[图]$\\rho _{0}\\,\\mathrm{V}$，\n∵瓶内氧气的体积不变，\n∴剩余氧气的密度：\n$\\rho =$[图]$=$[图]$=$[图]$\\rho _{0}=$[图]$\\times 10\\,\\mathrm{kg/m^{3}}=8\\,\\mathrm{kg/m^{3}}$．\n故选D．\n点评：本题考查了学生对密度公式的掌握和运用，知道使用氧气前后瓶内氧气的体积不变是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/36.png",
+      "local": "images/19/19379eb79582ab07fdd82a078fdab0d42db2b2d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/602.png",
+      "local": "images/a1/a154feb98c4b82db0988dc23fd611db92c1d5f38.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/573527.png",
+      "local": "images/24/246fea37bbec63a818284f3ed1783143abc59cdc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2aa6eda528774d84400b373551bba5ef",
+  "textHash": "7f4e86adc3002fbbd461",
+  "crawledAt": "2026-12-12T09:38:11.369Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2603e66c649106148cdc4f46b8c157e2",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年江苏省南京市玄武区中考物理一模试卷（解析版）",
+  "year": "2010",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲所示，当开关S接a时，移动滑动变阻器的滑片P，根据测出的电流、电压值，画出了定值电阻$R_{}$的U-I图象；当开关S接b时，同样根据测出的电流、电压值，画出了灯泡L的U-I图象，如图乙所示．<br>（1）求定值电阻$R_{}$的阻值；<br>（2）将$R_{}$与灯L串联接在$6\\,\\mathrm{V}$的电源两端时，求灯丝的实际电阻值；<br>（3）将$R_{}$与灯L并联接入电路并调节电源电压，当 $R_{}$消耗的电功率为$4.9\\,\\mathrm{W}$时，灯L恰好正常发光，求灯L的额定电功率．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从图象上选取一点，该点对应的电压和电流都是整数，找到对应的电压和电流，根据欧姆定律R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/0.png\">求出定值电阻$R_{}$的阻值．<br>（2）已知电源电压，灯泡和电阻串联，电流相同，根据图象找到电流相同的点，并且灯泡和电阻两端的电压之和为$6\\,\\mathrm{V}$，根据欧姆定律R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/1.png\">求出灯泡的电阻．<br>（3）已知$R_{}$消耗的电功率和电阻值，根据公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/2.png\">求出$R_{}$两端的电压，也就是灯泡的额定电压，根据图象找到对应电流，根据公式$P=UI$计算灯泡的额定功率．<br><em>解答：</em>解：（1）由图象可知：电压和电流成正比，当$U_{}=2\\,\\mathrm{V}$时，$I_{}=0.2\\,\\mathrm{A}$，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/4.png\">$=10\\,\\mathrm{\\Omega }$．<br>答：定值电阻$R_{}$的阻值$10\\,\\mathrm{\\Omega }$．<br>（2）串联时电源电压为$6\\,\\mathrm{V}$，电流相同．观察图可知，当电流为$0.4\\,\\mathrm{A}$时，电阻与灯泡的电压和正好为$6\\,\\mathrm{V}$．<br>分析图象可知：此时灯泡电压为$U_{L}=2\\,\\mathrm{V}$，$I_{L}=0.4\\,\\mathrm{A}$，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/6.png\">$=5\\,\\mathrm{\\Omega }$．<br>答：灯丝的实际电阻值为$5\\,\\mathrm{\\Omega }$．<br>（3）∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/7.png\">，<br>∴$U_{}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/9.png\">$=7\\,\\mathrm{V}$，<br>∵$R_{}$与$R_{L}$并联且灯正常发光，∴$U_{\\text{L额}}=U_{}$′$=7\\,\\mathrm{V}$，<br>由图象可知此时：$I_{\\text{L额}}=0.75\\,\\mathrm{A}$，<br>故：$P_{\\text{L额}}=U_{\\text{L额}}I_{\\text{L额}}=7\\,\\mathrm{V}\\times 0.75\\,\\mathrm{A}=5.25\\,\\mathrm{W}$．<br>答：灯L的额定电功率为$5.25\\,\\mathrm{W}$．<br><em>点评：</em>本题考查电阻、电压和额定功率的计算，关键是欧姆定律的应用和电功率公式变形的应用，还要知道并联电路电压的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，当开关S接a时，移动滑动变阻器的滑片P，根据测出的电流、电压值，画出了定值电阻$R_{}$的U-I图象；当开关S接b时，同样根据测出的电流、电压值，画出了灯泡L的U-I图象，如图乙所示．\n（1）求定值电阻$R_{}$的阻值；\n（2）将$R_{}$与灯L串联接在$6\\,\\mathrm{V}$的电源两端时，求灯丝的实际电阻值；\n（3）将$R_{}$与灯L并联接入电路并调节电源电压，当 $R_{}$消耗的电功率为$4.9\\,\\mathrm{W}$时，灯L恰好正常发光，求灯L的额定电功率．\n[图]",
+  "answerText": "分析：（1）从图象上选取一点，该点对应的电压和电流都是整数，找到对应的电压和电流，根据欧姆定律R=[图]求出定值电阻$R_{}$的阻值．\n（2）已知电源电压，灯泡和电阻串联，电流相同，根据图象找到电流相同的点，并且灯泡和电阻两端的电压之和为$6\\,\\mathrm{V}$，根据欧姆定律R=[图]求出灯泡的电阻．\n（3）已知$R_{}$消耗的电功率和电阻值，根据公式[图]求出$R_{}$两端的电压，也就是灯泡的额定电压，根据图象找到对应电流，根据公式$P=UI$计算灯泡的额定功率．\n解答：解：（1）由图象可知：电压和电流成正比，当$U_{}=2\\,\\mathrm{V}$时，$I_{}=0.2\\,\\mathrm{A}$，\n∴[图]$=$[图]$=10\\,\\mathrm{\\Omega }$．\n答：定值电阻$R_{}$的阻值$10\\,\\mathrm{\\Omega }$．\n（2）串联时电源电压为$6\\,\\mathrm{V}$，电流相同．观察图可知，当电流为$0.4\\,\\mathrm{A}$时，电阻与灯泡的电压和正好为$6\\,\\mathrm{V}$．\n分析图象可知：此时灯泡电压为$U_{L}=2\\,\\mathrm{V}$，$I_{L}=0.4\\,\\mathrm{A}$，\n∴[图]$=$[图]$=5\\,\\mathrm{\\Omega }$．\n答：灯丝的实际电阻值为$5\\,\\mathrm{\\Omega }$．\n（3）∵[图]，\n∴$U_{}$′$=$[图]$=$[图]$=7\\,\\mathrm{V}$，\n∵$R_{}$与$R_{L}$并联且灯正常发光，∴$U_{\\text{L额}}=U_{}$′$=7\\,\\mathrm{V}$，\n由图象可知此时：$I_{\\text{L额}}=0.75\\,\\mathrm{A}$，\n故：$P_{\\text{L额}}=U_{\\text{L额}}I_{\\text{L额}}=7\\,\\mathrm{V}\\times 0.75\\,\\mathrm{A}=5.25\\,\\mathrm{W}$．\n答：灯L的额定电功率为$5.25\\,\\mathrm{W}$．\n点评：本题考查电阻、电压和额定功率的计算，关键是欧姆定律的应用和电功率公式变形的应用，还要知道并联电路电压的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_ST/images0.png",
+      "local": "images/32/327c16fe44c8b76a35c958c77f49b214384c5fb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/0.png",
+      "local": "images/5a/5aaa57de1bd49ee061607418ed998f9b60c869ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/1.png",
+      "local": "images/f0/f0326148a3f48234a96126c9c3b8bcb189748399.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/2.png",
+      "local": "images/65/65d21fa2c08d4d227c63113e28a0a0289893bd3a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/3.png",
+      "local": "images/63/634ac9e1fb5a2edbdce4e5ea8dde38a8b476879c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/4.png",
+      "local": "images/fd/fdec74935a270d00d9937416682cb25610cf5511.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/5.png",
+      "local": "images/67/67f23ff9c15245686fe22e3e87af87435c48437e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/6.png",
+      "local": "images/e3/e3f7b29a93fb235a92afe2d89f8b43d320870d15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/7.png",
+      "local": "images/60/60be9b33177972be95612b65d041d48b7faa7cac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/8.png",
+      "local": "images/3a/3acd514b0d94511e07d039d6bc79ea18d638e21b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409180453596079/SYS201310240918045359607033_DA/9.png",
+      "local": "images/de/deeba1d880b74a9d5fb0aff206306438063f2ee5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2603e66c649106148cdc4f46b8c157e2",
+  "textHash": "5bc29d43ed607c59beb1",
+  "crawledAt": "2026-12-11T13:57:36.221Z"
+}

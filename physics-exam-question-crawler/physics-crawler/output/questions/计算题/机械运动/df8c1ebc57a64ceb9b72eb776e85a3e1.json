@@ -1,0 +1,37 @@
+{
+  "id": "df8c1ebc57a64ceb9b72eb776e85a3e1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（2011?西城区二模）如图1所示，科技馆里甲、乙两位同学利用滑轮组把自己匀速提升至高处．如图2甲所示，甲同学匀速提升自已时的拉力$\\mathrm{F_{1}}$为$120\\,\\mathrm{N}$，滑轮组提升甲同学的机械效率为$\\eta _{1}$；如图2乙所示，乙同学利用另一套滑轮组匀速提升自已时的拉力$\\mathrm{F_{2}}$为$80\\,\\mathrm{N}$，滑轮组提升乙同学的机械效率为$\\eta _{2}$．已知$\\eta _{1}$：$\\eta _{2}=10$：9，甲同学匀速提升自己时对吊板的压力$\\mathrm{N_{1}}$与乙同学匀速提升自己时对吊板的压力$\\mathrm{N_{2}}$之比为19：23，甲、乙两位同学拉力的功率相等．不计绳重和滑轮轴摩擦．求：<br>（1）在匀速提升自己时，甲、乙两同学上升速度之比；<br>（2）甲、乙两位同学各自所受的重力$G_{\\text{甲}}$和$G_{\\text{乙}}$．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/21/a27c9cc0.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>对甲乙两同学进行受力分析，如图所示，<br>（1）由图知承担物重的绳子股数n，知道拉力大小和甲、乙两位同学拉力的功率相等，利用$P=Fv$求拉力端移动速度关系，而拉力移动速度等于人上升速度的5倍、9倍，据此可求甲、乙两同学上升速度之比；<br>（2）利用$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fs</td></tr></tbody></table>$=$<table><tbody><tr><td>Gh</td></tr><tr><td>Fnh</td></tr></tbody></table>$=$<table><tbody><tr><td>G</td></tr><tr><td>Fn</td></tr></tbody></table>求滑轮组的机械效率，知道拉力大小根据效率关系求人重之比，而人受重力等于支持力加上拉力，知道支持力之比（压力之比）可求两位同学的重．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/21/f3525017.png\">解：甲同学受力如图甲所示，$G_{\\text{甲}}=N_{1}+F_{1}$…①<br>乙同学受力如图乙所示，$G_{\\text{乙}}=N_{2}+F_{2}$…②<br>（1）由<table><tbody><tr><td>P1</td></tr><tr><td>P2</td></tr></tbody></table>$=$<table><tbody><tr><td>F1v1</td></tr><tr><td>F2v2</td></tr></tbody></table>$=1$；可得<table><tbody><tr><td>v1</td></tr><tr><td>v2</td></tr></tbody></table>$=$<table><tbody><tr><td>F2</td></tr><tr><td>F1</td></tr></tbody></table>$=$<table><tbody><tr><td>$80\\,\\mathrm{N}$</td></tr><tr><td>$120\\,\\mathrm{N}$</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>3</td></tr></tbody></table>，<br>$v_{\\text{甲}}=$<table><tbody><tr><td>v1</td></tr><tr><td>5</td></tr></tbody></table>；$v_{\\text{乙}}=$<table><tbody><tr><td>v2</td></tr><tr><td>9</td></tr></tbody></table>，<br>可得甲、乙两同学上升速度之比：<br><table><tbody><tr><td>v甲</td></tr><tr><td>v乙</td></tr></tbody></table>$=$<table><tbody><tr><td>9v1</td></tr><tr><td>5v2</td></tr></tbody></table>$=$<table><tbody><tr><td>6</td></tr><tr><td>5</td></tr></tbody></table>；<br>（2）$\\eta _{1}=$<table><tbody><tr><td>W有用1</td></tr><tr><td>W总1</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}\\,\\mathrm{h}$</td></tr><tr><td>$F1\\times 5\\,\\mathrm{h}$</td></tr></tbody></table>$=$<table><tbody><tr><td>G甲</td></tr><tr><td>5F1</td></tr></tbody></table>，<br>$\\eta _{2}=$<table><tbody><tr><td>W有用2</td></tr><tr><td>W总2</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{乙}}\\,\\mathrm{h}$</td></tr><tr><td>F2?$9\\,\\mathrm{h}$</td></tr></tbody></table>$=$<table><tbody><tr><td>G乙</td></tr><tr><td>9F2</td></tr></tbody></table>，<br>则<table><tbody><tr><td>$\\eta 1$</td></tr><tr><td>$\\eta 2$</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}\\times 9\\,\\mathrm{F}2$</td></tr><tr><td>$G_{\\text{乙}}\\times 5\\,\\mathrm{F}1$</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}\\times 9\\times 80\\,\\mathrm{N}$ </td></tr><tr><td>$G_{\\text{乙}}\\times 5\\times 120\\,\\mathrm{N}$</td></tr></tbody></table>$=$<table><tbody><tr><td>10</td></tr><tr><td>9</td></tr></tbody></table>，<br>可得A：<br><table><tbody><tr><td>G甲</td></tr><tr><td>G乙</td></tr></tbody></table>$=$<table><tbody><tr><td>25</td></tr><tr><td>27</td></tr></tbody></table>…③<br>由受力平衡方程①②式可得：<br><table><tbody><tr><td>N1</td></tr><tr><td>N2</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}-F1$</td></tr><tr><td>$G_{\\text{乙}}-F2$</td></tr></tbody></table>；即<table><tbody><tr><td>19</td></tr><tr><td>23</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}-120\\,\\mathrm{N}$</td></tr><tr><td>$G_{\\text{乙}}-80\\,\\mathrm{N}$</td></tr></tbody></table>…④<br>由③④式，解得：<br>$G_{\\text{甲}}=500\\,\\mathrm{N}$，$G_{\\text{乙}}=540\\,\\mathrm{N}$．<br>答：（1）在匀速提升自己时，甲、乙两同学上升速度之比为6：5；<br>（2）甲、乙两位同学各自所受的重力分别为$500\\,\\mathrm{N}$、$540\\,\\mathrm{N}$．</p><p><em>点评：</em>本题考查了学生对速度公式、功率公式、效率公式的掌握和运用，关键：一是分析滑轮组得出两图承担物重的绳子股数（直接从动滑轮上引出的绳子股数），二是利用好功率推导公式$P=Fv$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（2011?西城区二模）如图1所示，科技馆里甲、乙两位同学利用滑轮组把自己匀速提升至高处．如图2甲所示，甲同学匀速提升自已时的拉力$\\mathrm{F_{1}}$为$120\\,\\mathrm{N}$，滑轮组提升甲同学的机械效率为$\\eta _{1}$；如图2乙所示，乙同学利用另一套滑轮组匀速提升自已时的拉力$\\mathrm{F_{2}}$为$80\\,\\mathrm{N}$，滑轮组提升乙同学的机械效率为$\\eta _{2}$．已知$\\eta _{1}$：$\\eta _{2}=10$：9，甲同学匀速提升自己时对吊板的压力$\\mathrm{N_{1}}$与乙同学匀速提升自己时对吊板的压力$\\mathrm{N_{2}}$之比为19：23，甲、乙两位同学拉力的功率相等．不计绳重和滑轮轴摩擦．求：\n（1）在匀速提升自己时，甲、乙两同学上升速度之比；\n（2）甲、乙两位同学各自所受的重力$G_{\\text{甲}}$和$G_{\\text{乙}}$．\n[图]",
+  "answerText": "分析：对甲乙两同学进行受力分析，如图所示，\n（1）由图知承担物重的绳子股数n，知道拉力大小和甲、乙两位同学拉力的功率相等，利用$P=Fv$求拉力端移动速度关系，而拉力移动速度等于人上升速度的5倍、9倍，据此可求甲、乙两同学上升速度之比；\n（2）利用$\\eta =$W有用 | \nW总 | \n$=$Gh | \nFs | \n$=$Gh | \nFnh | \n$=$G | \nFn | \n求滑轮组的机械效率，知道拉力大小根据效率关系求人重之比，而人受重力等于支持力加上拉力，知道支持力之比（压力之比）可求两位同学的重．\n解答：[图]解：甲同学受力如图甲所示，$G_{\\text{甲}}=N_{1}+F_{1}$…①\n乙同学受力如图乙所示，$G_{\\text{乙}}=N_{2}+F_{2}$…②\n（1）由P1 | \nP2 | \n$=$F1v1 | \nF2v2 | \n$=1$；可得v1 | \nv2 | \n$=$F2 | \nF1 | \n$=$$80\\,\\mathrm{N}$ | \n$120\\,\\mathrm{N}$ | \n$=$2 | \n3 | \n，\n$v_{\\text{甲}}=$v1 | \n5 | \n；$v_{\\text{乙}}=$v2 | \n9 | \n，\n可得甲、乙两同学上升速度之比：\nv甲 | \nv乙 | \n$=$9v1 | \n5v2 | \n$=$6 | \n5 | \n；\n（2）$\\eta _{1}=$W有用1 | \nW总1 | \n$=$$G_{\\text{甲}}\\,\\mathrm{h}$ | \n$F1\\times 5\\,\\mathrm{h}$ | \n$=$G甲 | \n5F1 | \n，\n$\\eta _{2}=$W有用2 | \nW总2 | \n$=$$G_{\\text{乙}}\\,\\mathrm{h}$ | \nF2?$9\\,\\mathrm{h}$ | \n$=$G乙 | \n9F2 | \n，\n则$\\eta 1$ | \n$\\eta 2$ | \n$=$$G_{\\text{甲}}\\times 9\\,\\mathrm{F}2$ | \n$G_{\\text{乙}}\\times 5\\,\\mathrm{F}1$ | \n$=$$G_{\\text{甲}}\\times 9\\times 80\\,\\mathrm{N}$ | \n$G_{\\text{乙}}\\times 5\\times 120\\,\\mathrm{N}$ | \n$=$10 | \n9 | \n，\n可得A：\nG甲 | \nG乙 | \n$=$25 | \n27 | \n…③\n由受力平衡方程①②式可得：\nN1 | \nN2 | \n$=$$G_{\\text{甲}}-F1$ | \n$G_{\\text{乙}}-F2$ | \n；即19 | \n23 | \n$=$$G_{\\text{甲}}-120\\,\\mathrm{N}$ | \n$G_{\\text{乙}}-80\\,\\mathrm{N}$ | \n…④\n由③④式，解得：\n$G_{\\text{甲}}=500\\,\\mathrm{N}$，$G_{\\text{乙}}=540\\,\\mathrm{N}$．\n答：（1）在匀速提升自己时，甲、乙两同学上升速度之比为6：5；\n（2）甲、乙两位同学各自所受的重力分别为$500\\,\\mathrm{N}$、$540\\,\\mathrm{N}$．\n点评：本题考查了学生对速度公式、功率公式、效率公式的掌握和运用，关键：一是分析滑轮组得出两图承担物重的绳子股数（直接从动滑轮上引出的绳子股数），二是利用好功率推导公式$P=Fv$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/21/a27c9cc0.png",
+      "local": "images/dc/dc141eb63e9e5a0d2df011c470ce950b9a29f37c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/21/f3525017.png",
+      "local": "images/97/9749af35ddd0c74edcb197049a6ee17196fdfe6a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 61,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_df8c1ebc57a64ceb9b72eb776e85a3e1",
+  "textHash": "b40e2282bcf34a500d04",
+  "crawledAt": "2026-12-12T08:41:02.669Z"
+}

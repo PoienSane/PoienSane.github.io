@@ -1,0 +1,89 @@
+{
+  "id": "76fdacaf1bbe66fbdd4563a8ef041a30",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年上海市嘉定区八年级（上）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "上海",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，实心均匀正方体A、B放置在水平地面上，它们的重均为980牛，A的边长为0.25米，B的边长为0.4米．<br>①求正方体A的密度$\\rho _{A}$．<br>②求正方体B对水平地面的压强$p_{B}$．<br>③若在正方体A、B上沿水平方向分别截去相同的体积$\\Delta V$后，A、B剩余部分对水平地面的压强$p_{A}$′和$p_{B}$′，请通过计算比较它们的大小关系及其对应的$\\Delta V$的取值范围．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道A的重力，可求出其质量，根据边长求出其的体积，利用密度公式求物体A的密度；<br>（2）由于物体是静止在水平面上，此时物体对地面的压力$F=G$，则压强可利用P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/0.png\">求得；<br>（3）在正方体A、B上沿水平方向分别截去相同的体积V后，受力面积不变，求出剩余部分对地面的压力、压强；根据剩余部分对地面的压强相等，列出方程求V的大小；进而得出它们对水平地面的压强大小关系及其对应的V的取值范围<br><em>解答：</em>解：（1）<br>$\\rho _{A}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/3.png\">$=6.4\\times 10^{3}$千克/米$^{3}$<br>（$\\rho _{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/5.png\">$=1.5625\\times 10^{3}$千克/米$^{3}$）<br>答：正方体A的密度为$6.4\\times 10^{3}$千克/米$^{3}$<br>（2）$P_{B}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/7.png\">$=980$牛/（0.4米）$^{2}=6.125\\times 10^{3}$帕．<br>答：正方体B对水平地面的压强为$6.125\\times 10^{3}$帕．<br>（3）在正方体A、B上沿水平方向分别截去相同的体积V后，受力面积不变，<br>∵当$P_{A}$′$=P_{B}$′<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/9.png\"><br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/11.png\">$=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/12.png\">）$^{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/13.png\"><br>∴当$\\Delta V=0.010525$米$^{3}$时，$p_{A}$′$=p_{B}$′<br>当0＜$\\Delta V$＜0.010525米$^{3}$时，$p_{A}$′＞$p_{B}$′<br>当0.015625米$^{3}$＞$\\Delta V$＞0.010525米$^{3}$时，$p_{A}$′＜$p_{B}$′<br><em>点评：</em>本题考查了压强的计算、密度的计算，在解题时要记住相关公式，灵活运用密度公式解决比值问题，最后对压强$P_{A}$′和$P_{B}$′的大小关系展开讨论．确定两种情况下的地面受力大小和受力面积是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，实心均匀正方体A、B放置在水平地面上，它们的重均为980牛，A的边长为0.25米，B的边长为0.4米．\n①求正方体A的密度$\\rho _{A}$．\n②求正方体B对水平地面的压强$p_{B}$．\n③若在正方体A、B上沿水平方向分别截去相同的体积$\\Delta V$后，A、B剩余部分对水平地面的压强$p_{A}$′和$p_{B}$′，请通过计算比较它们的大小关系及其对应的$\\Delta V$的取值范围．\n[图]",
+  "answerText": "分析：（1）知道A的重力，可求出其质量，根据边长求出其的体积，利用密度公式求物体A的密度；\n（2）由于物体是静止在水平面上，此时物体对地面的压力$F=G$，则压强可利用P=[图]求得；\n（3）在正方体A、B上沿水平方向分别截去相同的体积V后，受力面积不变，求出剩余部分对地面的压力、压强；根据剩余部分对地面的压强相等，列出方程求V的大小；进而得出它们对水平地面的压强大小关系及其对应的V的取值范围\n解答：解：（1）\n$\\rho _{A}=$[图]$=$[图]$=$[图]$=6.4\\times 10^{3}$千克/米$^{3}$\n（$\\rho _{B}=$[图]$=$[图]$=1.5625\\times 10^{3}$千克/米$^{3}$）\n答：正方体A的密度为$6.4\\times 10^{3}$千克/米$^{3}$\n（2）$P_{B}=$[图]$=$[图]$=980$牛/（0.4米）$^{2}=6.125\\times 10^{3}$帕．\n答：正方体B对水平地面的压强为$6.125\\times 10^{3}$帕．\n（3）在正方体A、B上沿水平方向分别截去相同的体积V后，受力面积不变，\n∵当$P_{A}$′$=P_{B}$′[图]$=$[图]\n∴[图]$=$[图]$=$（[图]）$^{2}=$[图]\n∴当$\\Delta V=0.010525$米$^{3}$时，$p_{A}$′$=p_{B}$′\n当0＜$\\Delta V$＜0.010525米$^{3}$时，$p_{A}$′＞$p_{B}$′\n当0.015625米$^{3}$＞$\\Delta V$＞0.010525米$^{3}$时，$p_{A}$′＜$p_{B}$′\n点评：本题考查了压强的计算、密度的计算，在解题时要记住相关公式，灵活运用密度公式解决比值问题，最后对压强$P_{A}$′和$P_{B}$′的大小关系展开讨论．确定两种情况下的地面受力大小和受力面积是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_ST/images0.png",
+      "local": "images/60/60e942a078a2089e31687aa4ce5d3d817cc604f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/0.png",
+      "local": "images/84/846637fc9db3a13d164a4a4213765fd8db396703.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/1.png",
+      "local": "images/75/75fb6b563decae4c387f2798d7e653f3cdcdf5cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/2.png",
+      "local": "images/b9/b96de999f31a9a4cf73215f6c110803f20a46e8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/3.png",
+      "local": "images/a5/a59378b97ec8fa39529fe193ec13c8fa917489a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/4.png",
+      "local": "images/a8/a812a6156d85b973f24beaef977e68092af5f2e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/5.png",
+      "local": "images/49/4979567d46929965f27e85857fca47a3507806e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/6.png",
+      "local": "images/24/24d2d8b0e1043b10bf67e7f0a9977d9ce1dab66d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/7.png",
+      "local": "images/87/87d9923caa549ffa59c884cd16f3a03bd96ba92d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/8.png",
+      "local": "images/e4/e4c6c5380bc6309346269e02e30b0dd3abc20619.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/9.png",
+      "local": "images/8e/8ef98bc752e04c832b3dea8d05492b7b32ce9bb8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/10.png",
+      "local": "images/4a/4a22fb61df0065e47f968fab8981e0bbf929fe78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/11.png",
+      "local": "images/60/60bb636d206727619b063bcd1172be029e7d9210.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/12.png",
+      "local": "images/c6/c6c3cfa0e94cff1e28dccfc88b69e96e33b395ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272212503628165670/SYS201310272212503628165021_DA/13.png",
+      "local": "images/5a/5a7f51c09aca5a5f85a05c1cbae84f11de131c5b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_76fdacaf1bbe66fbdd4563a8ef041a30",
+  "textHash": "028167f3151205649646",
+  "crawledAt": "2026-12-12T09:48:02.347Z"
+}

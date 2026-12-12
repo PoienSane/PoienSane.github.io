@@ -1,0 +1,45 @@
+{
+  "id": "0b948ee519ad1091f12e1e2a5ea484cb",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一圆柱形容器，横截面积为100厘米$^{2}$，水下A处的压强为1960帕，若将一木块放入水中，木块浮在水面上，这时A点的压强为2940帕．则木块的质量为________．</p>",
+  "options": [],
+  "answer": "$1\\,\\mathrm{kg}$",
+  "analysis": "分析：根据$P=\\rho gh$和A处压强的变化量可求出木块放入水后液体深度的变化量，根据$V=Sh$求出液体体积的变化量即为木块排开水的变化量，根据物体的浮沉条件和$F_{\\text{浮}}=\\rho gV_{\\text{排}}$即可求出木块的质量．<br>解答：∵$P=\\rho gh$，<br>∴木块放入水后液体深度的变化量：$\\Delta h=$<img src=\"https://thumb.zyjl.cn/pic5/latex/393858.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/576337.png\">$=0.1\\,\\mathrm{m}$，<br>∴$V_{\\text{排}}=\\Delta V=S\\Delta h=100\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.1\\,\\mathrm{m}=1\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>∵木块漂浮，<br>∴$G_{\\text{木}}=F_{\\text{浮}}$，<br>∴根据阿基米德原理可得：<br>$G_{\\text{木}}=F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=9.8\\,\\mathrm{N}$，<br>根据$G=mg$可得：<br>木块的质量$m_{\\text{木}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207581.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/245720.png\">$=1\\,\\mathrm{kg}$．<br>故答案为：$1\\,\\mathrm{kg}$．<br>点评：本题考查了压强公式、体积公式、重力公式、阿基米德原理和物体浮沉条件的应用，关键是根据题意得出木块放入水后液体深度的变化量求出排开液体的体积．",
+  "answerIsImage": false,
+  "stemText": "有一圆柱形容器，横截面积为100厘米$^{2}$，水下A处的压强为1960帕，若将一木块放入水中，木块浮在水面上，这时A点的压强为2940帕．则木块的质量为________．",
+  "answerText": "$1\\,\\mathrm{kg}$ 分析：根据$P=\\rho gh$和A处压强的变化量可求出木块放入水后液体深度的变化量，根据$V=Sh$求出液体体积的变化量即为木块排开水的变化量，根据物体的浮沉条件和$F_{\\text{浮}}=\\rho gV_{\\text{排}}$即可求出木块的质量．\n解答：∵$P=\\rho gh$，\n∴木块放入水后液体深度的变化量：$\\Delta h=$[图]$=$[图]$=0.1\\,\\mathrm{m}$，\n∴$V_{\\text{排}}=\\Delta V=S\\Delta h=100\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.1\\,\\mathrm{m}=1\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n∵木块漂浮，\n∴$G_{\\text{木}}=F_{\\text{浮}}$，\n∴根据阿基米德原理可得：\n$G_{\\text{木}}=F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 1\\times 10^{-3}\\,\\mathrm{m^{3}}=9.8\\,\\mathrm{N}$，\n根据$G=mg$可得：\n木块的质量$m_{\\text{木}}=$[图]$=$[图]$=1\\,\\mathrm{kg}$．\n故答案为：$1\\,\\mathrm{kg}$．\n点评：本题考查了压强公式、体积公式、重力公式、阿基米德原理和物体浮沉条件的应用，关键是根据题意得出木块放入水后液体深度的变化量求出排开液体的体积．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/393858.png",
+      "local": "images/6d/6d760cad353273534ab3dfc21006c0d03c8d241e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/576337.png",
+      "local": "images/72/72bb589a94b138a5a950bb19a8e0105b1c9d10c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207581.png",
+      "local": "images/f8/f8d5b652bd8f163a17947e3ee12ff10f94460001.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/245720.png",
+      "local": "images/0f/0fbcd1ec1843bf72475f27115452f8f53a7b1eeb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_0b948ee519ad1091f12e1e2a5ea484cb",
+  "textHash": "c3ed0ae8954f203d42f8",
+  "crawledAt": "2026-12-12T08:58:39.064Z"
+}

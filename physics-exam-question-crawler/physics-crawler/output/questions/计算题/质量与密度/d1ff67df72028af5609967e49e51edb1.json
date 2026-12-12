@@ -1,0 +1,53 @@
+{
+  "id": "d1ff67df72028af5609967e49e51edb1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>将边长为10 cm的正方体物块A放入盛有适量水的柱形容器中，容器底面积为200 cm2，物块浸入水中的深度为6 cm并保持直立，再将正方体合金块B叠放在物块A上，此时物块A底部受到水的压强增加了300 Pa，如图所示。求：（已知$\\rho$合金＝$3.0\\times 103$ $kg/m3$）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_ST/SYS201912170803519131543379_ST.001.png\" width=\"100\" height=\"111\"></p><p>（1）物块A的质量；</p><p>（2）合金块B的重力；</p><p>（3）若将合金块取下放入水中，容器底部受到水的压强变化量。</p>",
+  "options": [],
+  "answer": "（1）$0.6\\,\\mathrm{kg}$；（2）$3\\,\\mathrm{N}$；（3）$100\\,\\mathrm{Pa}$",
+  "analysis": "【解析】</p><p>（1）物块浸入水中的深度为$6\\,\\mathrm{cm}$并保持直立，排开水的体积为：</p><p>$V_{\\text{排}}=l2\\,\\mathrm{h}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 6\\,\\mathrm{cm}=600\\,\\mathrm{cm}3$，</p><p>排开水的质量：$m=\\rho V=1\\,\\mathrm{g/cm}3\\times 600\\,\\mathrm{cm}3=600\\,\\mathrm{g}=0.6\\,\\mathrm{kg}$；</p><p>排开水的重力为：$G=mg=0.6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$；</p><p>由于A漂浮，A受到的浮力为：$F_{\\text{浮}}=G_{\\text{排}}=6\\,\\mathrm{N}=GA$，</p><p>所以物块A的质量：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.001.png\" width=\"180\" height=\"44\">；</p><p>（2）由此时物块A底部受到水的压强增加了$300\\,\\mathrm{Pa}$，而$p=\\rho gh$，A浸没的深度变化量为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.002.png\" width=\"309\" height=\"44\">，</p><p>排开水的体积变化量为：$V_{\\text{排}}=l2\\,\\mathrm{h}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 3\\,\\mathrm{cm}=300\\,\\mathrm{cm}3$，</p><p>增加排开水的质量：$m=\\rho V_{\\text{排}}=1\\,\\mathrm{g/cm}3\\times 300\\,\\mathrm{cm}3=300\\,\\mathrm{g}=0.3\\,\\mathrm{kg}$，</p><p>排开水的重力变化为：$G=mg=0.3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=3\\,\\mathrm{N}$，</p><p>所以合金块B的重力：$GB=G=3\\,\\mathrm{N}$；</p><p>（3）合金体积为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.003.png\" width=\"352\" height=\"47\">$=100\\,\\mathrm{cm}3$，</p><p>将合金块取下放入水中，A恢复浸入水中的深度为$6\\,\\mathrm{cm}$并保持直立，则排开水的总体积为：$V_{\\text{排}}+VB=600\\,\\mathrm{cm}3+100\\,\\mathrm{cm}3=700\\,\\mathrm{cm}3$，</p><p>在（2）中排开水的总体积：$V_{\\text{排}}+V_{\\text{排}}=600\\,\\mathrm{cm}3+300\\,\\mathrm{cm}3=900\\,\\mathrm{cm}3$，</p><p>则排开水的体积变化量为： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.004.png\" width=\"23\" height=\"27\" class=\"math-img\">$=$ $V_{\\text{排}}+V_{\\text{排}}-(V_{\\text{排}}+VB)=$ $900\\,\\mathrm{cm}3-700\\,\\mathrm{cm}3=200\\,\\mathrm{cm}3$，</p><p>综合起来将合金块取下放入水中水面下降：h’$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.005.png\" width=\"197\" height=\"45\">，</p><p>容器底部受到水的压强变化量：p’$=\\rho gh$’$=1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m}=100\\,\\mathrm{Pa}$。</p><p>答：（1）物块A的质量$0.6\\,\\mathrm{kg}$；</p><p>（2）合金块B的重力$3\\,\\mathrm{N}$；</p><p>（3）若将合金块取下放入水中，容器底部受到水的压强变化量$100\\,\\mathrm{Pa}$。</p>",
+  "answerIsImage": false,
+  "stemText": "将边长为10 cm的正方体物块A放入盛有适量水的柱形容器中，容器底面积为200 cm2，物块浸入水中的深度为6 cm并保持直立，再将正方体合金块B叠放在物块A上，此时物块A底部受到水的压强增加了300 Pa，如图所示。求：（已知$\\rho$合金＝$3.0\\times 103$ $kg/m3$）\n[图]\n（1）物块A的质量；\n（2）合金块B的重力；\n（3）若将合金块取下放入水中，容器底部受到水的压强变化量。",
+  "answerText": "（1）$0.6\\,\\mathrm{kg}$；（2）$3\\,\\mathrm{N}$；（3）$100\\,\\mathrm{Pa}$ 【解析】\n（1）物块浸入水中的深度为$6\\,\\mathrm{cm}$并保持直立，排开水的体积为：\n$V_{\\text{排}}=l2\\,\\mathrm{h}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 6\\,\\mathrm{cm}=600\\,\\mathrm{cm}3$，\n排开水的质量：$m=\\rho V=1\\,\\mathrm{g/cm}3\\times 600\\,\\mathrm{cm}3=600\\,\\mathrm{g}=0.6\\,\\mathrm{kg}$；\n排开水的重力为：$G=mg=0.6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$；\n由于A漂浮，A受到的浮力为：$F_{\\text{浮}}=G_{\\text{排}}=6\\,\\mathrm{N}=GA$，\n所以物块A的质量：[图]；\n（2）由此时物块A底部受到水的压强增加了$300\\,\\mathrm{Pa}$，而$p=\\rho gh$，A浸没的深度变化量为：[图]，\n排开水的体积变化量为：$V_{\\text{排}}=l2\\,\\mathrm{h}=10\\,\\mathrm{cm}\\times 10\\,\\mathrm{cm}\\times 3\\,\\mathrm{cm}=300\\,\\mathrm{cm}3$，\n增加排开水的质量：$m=\\rho V_{\\text{排}}=1\\,\\mathrm{g/cm}3\\times 300\\,\\mathrm{cm}3=300\\,\\mathrm{g}=0.3\\,\\mathrm{kg}$，\n排开水的重力变化为：$G=mg=0.3\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=3\\,\\mathrm{N}$，\n所以合金块B的重力：$GB=G=3\\,\\mathrm{N}$；\n（3）合金体积为：[图]$=100\\,\\mathrm{cm}3$，\n将合金块取下放入水中，A恢复浸入水中的深度为$6\\,\\mathrm{cm}$并保持直立，则排开水的总体积为：$V_{\\text{排}}+VB=600\\,\\mathrm{cm}3+100\\,\\mathrm{cm}3=700\\,\\mathrm{cm}3$，\n在（2）中排开水的总体积：$V_{\\text{排}}+V_{\\text{排}}=600\\,\\mathrm{cm}3+300\\,\\mathrm{cm}3=900\\,\\mathrm{cm}3$，\n则排开水的体积变化量为： [图]$=$ $V_{\\text{排}}+V_{\\text{排}}-(V_{\\text{排}}+VB)=$ $900\\,\\mathrm{cm}3-700\\,\\mathrm{cm}3=200\\,\\mathrm{cm}3$，\n综合起来将合金块取下放入水中水面下降：h’$=$[图]，\n容器底部受到水的压强变化量：p’$=\\rho gh$’$=1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m}=100\\,\\mathrm{Pa}$。\n答：（1）物块A的质量$0.6\\,\\mathrm{kg}$；\n（2）合金块B的重力$3\\,\\mathrm{N}$；\n（3）若将合金块取下放入水中，容器底部受到水的压强变化量$100\\,\\mathrm{Pa}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_ST/SYS201912170803519131543379_ST.001.png",
+      "local": "images/7a/7aeed634b5be27be0f8f9e347343aee951b7e867.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.001.png",
+      "local": "images/35/35afc6342c30a370e2689531a0922bc895290f4e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.002.png",
+      "local": "images/a4/a46bd11831503de6c56e396841a916ff84d50a3c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.003.png",
+      "local": "images/29/29a8f0941a1de9b5dab4056a8fa1d4e433cf0767.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.004.png",
+      "local": "images/6b/6baeb6bdc6a2a9b0e5442ab1a395e76d6cfdfaa5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/17/08/e440c376/SYS201912170803519131543379_DA/SYS201912170803519131543379_DA.005.png",
+      "local": "images/db/dbb6106db4cd1ebde8a5a5f4ecbb1e64fa31591a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d1ff67df72028af5609967e49e51edb1",
+  "textHash": "b635ad701e37caa7f2bf",
+  "crawledAt": "2026-12-12T10:04:11.173Z"
+}

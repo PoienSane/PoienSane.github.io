@@ -1,0 +1,41 @@
+{
+  "id": "b01c76f0d6bbef65a38ef141443b9064",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "浮力",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年四川省泸州市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949022_ST/images0.png\">如图是常见的厕所自动冲水装置原理图，水箱内有质量$m_{1}=0.4\\,\\mathrm{kg}$，体积$V=3\\times 10^{-3}\\,\\mathrm{m^{3}}$的浮筒P，另有一厚度不计，质量$m_{2}=0.2\\,\\mathrm{kg}$，面积$S=8\\times 10^{-3}\\,\\mathrm{m^{2}}$的盖板Q盖在水箱底部的排水管上．用细线将P、Q连接，当供水管流进水箱的水使浮筒刚好完全浸没时，盖板Q恰好被拉开，水通过排水管流出冲洗厕所．当盖板Q恰好被拉开的瞬间，求（$g=10\\,\\mathrm{N/kg}$）<br>（1）浮筒受到的浮力大小；<br>（2）细线对浮筒P的拉力大小；<br>（3）水箱中水的深度．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当供水管流进水箱的水使浮筒刚好完全浸没时，浮筒排开水的体积等于浮筒的体积，利用阿基米德原理求此时浮筒P所受的浮力；<br>（2）浮筒P受到的浮力等于浮筒P的重力加上细线的拉力，据此求细线的拉力．<br>（3）因为盖板Q恰好被拉开，所以水对盖板的压力加上盖板的重力等于细线的拉力，而水对盖板的压力$F_{\\text{压}}=pS=\\rho ghS$，据此求水箱中水的深度h．<br><em>解答：</em>解：<br>（1）浮筒P排开水的体积：<br>$V_{\\text{排}}=V=3\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>浮筒P所受的浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 3\\times 10^{-3}\\,\\mathrm{m^{3}}=30\\,\\mathrm{N}$；<br>（2）∵$F_{\\text{浮}}=G_{P}+F_{\\text{拉}}$<br>∴$F_{\\text{拉}}=F_{\\text{浮}}-G_{P}=30\\,\\mathrm{N}-0.4\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=26\\,\\mathrm{N}$；<br>（3）∵盖板Q恰好被拉开，<br>∴$G_{\\text{盖}}+F_{\\text{压}}=F_{\\text{拉}}=26\\,\\mathrm{N}$，<br>$F_{\\text{压}}=F_{\\text{拉}}-G_{\\text{盖}}=26\\,\\mathrm{N}-0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=24\\,\\mathrm{N}$，<br>∵$F_{\\text{压}}=pS=\\rho ghS$，<br>∴h=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949022_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949022_DA/1.png\">$=0.3\\,\\mathrm{m}$．<br>答：（1）浮筒受到的浮力大小为$30\\,\\mathrm{N}$；<br>（2）细线对浮筒P的拉力大小为$26\\,\\mathrm{N}$；<br>（3）水箱中水的深度为$0.3\\,\\mathrm{m}$．<br><em>点评：</em>本题考查了学生对阿基米德原理、液体压强公式、压强定义式的掌握和运用，能对浮筒和盖板进行受力分析得出相应的关系式是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图是常见的厕所自动冲水装置原理图，水箱内有质量$m_{1}=0.4\\,\\mathrm{kg}$，体积$V=3\\times 10^{-3}\\,\\mathrm{m^{3}}$的浮筒P，另有一厚度不计，质量$m_{2}=0.2\\,\\mathrm{kg}$，面积$S=8\\times 10^{-3}\\,\\mathrm{m^{2}}$的盖板Q盖在水箱底部的排水管上．用细线将P、Q连接，当供水管流进水箱的水使浮筒刚好完全浸没时，盖板Q恰好被拉开，水通过排水管流出冲洗厕所．当盖板Q恰好被拉开的瞬间，求（$g=10\\,\\mathrm{N/kg}$）\n（1）浮筒受到的浮力大小；\n（2）细线对浮筒P的拉力大小；\n（3）水箱中水的深度．",
+  "answerText": "分析：（1）当供水管流进水箱的水使浮筒刚好完全浸没时，浮筒排开水的体积等于浮筒的体积，利用阿基米德原理求此时浮筒P所受的浮力；\n（2）浮筒P受到的浮力等于浮筒P的重力加上细线的拉力，据此求细线的拉力．\n（3）因为盖板Q恰好被拉开，所以水对盖板的压力加上盖板的重力等于细线的拉力，而水对盖板的压力$F_{\\text{压}}=pS=\\rho ghS$，据此求水箱中水的深度h．\n解答：解：\n（1）浮筒P排开水的体积：\n$V_{\\text{排}}=V=3\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n浮筒P所受的浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 3\\times 10^{-3}\\,\\mathrm{m^{3}}=30\\,\\mathrm{N}$；\n（2）∵$F_{\\text{浮}}=G_{P}+F_{\\text{拉}}$\n∴$F_{\\text{拉}}=F_{\\text{浮}}-G_{P}=30\\,\\mathrm{N}-0.4\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=26\\,\\mathrm{N}$；\n（3）∵盖板Q恰好被拉开，\n∴$G_{\\text{盖}}+F_{\\text{压}}=F_{\\text{拉}}=26\\,\\mathrm{N}$，\n$F_{\\text{压}}=F_{\\text{拉}}-G_{\\text{盖}}=26\\,\\mathrm{N}-0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=24\\,\\mathrm{N}$，\n∵$F_{\\text{压}}=pS=\\rho ghS$，\n∴h=[图]$=$[图]$=0.3\\,\\mathrm{m}$．\n答：（1）浮筒受到的浮力大小为$30\\,\\mathrm{N}$；\n（2）细线对浮筒P的拉力大小为$26\\,\\mathrm{N}$；\n（3）水箱中水的深度为$0.3\\,\\mathrm{m}$．\n点评：本题考查了学生对阿基米德原理、液体压强公式、压强定义式的掌握和运用，能对浮筒和盖板进行受力分析得出相应的关系式是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949022_ST/images0.png",
+      "local": "images/00/0060ff8f2d323569679ab5510421ec821b3da60e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949022_DA/0.png",
+      "local": "images/ac/acadd12df1d8e0b31d84795d2b67a90d9fd0c4e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024141340109394942/SYS201310241413401093949022_DA/1.png",
+      "local": "images/52/52fdc13dee7236ed0972e7392fbc788efa240a49.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b01c76f0d6bbef65a38ef141443b9064",
+  "textHash": "a4998ba3db401c42c18b",
+  "crawledAt": "2026-12-12T08:48:39.490Z"
+}

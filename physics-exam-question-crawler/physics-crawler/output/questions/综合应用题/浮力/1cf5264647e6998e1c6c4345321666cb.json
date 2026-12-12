@@ -1,0 +1,37 @@
+{
+  "id": "1cf5264647e6998e1c6c4345321666cb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>珠海圆明新园风景秀丽，水面开阔，乘坐快艇是许多游客积极参与体验的水上娱乐项目．为了保护环境，公园管委会改用乙醇汽油作为快艇的燃料．下表为某种快艇的部分技术参数：<br><table><tbody><tr><td>限载</td><td>6人</td><td>排水量（满载时排开水的质量）</td><td>1.4t</td></tr><tr><td>油箱容积</td><td>$40\\,\\mathrm{L}$</td><td>快艇自身质量</td><td>$1000\\,\\mathrm{kg}$</td></tr></tbody></table>（1）满载时，快艇受到的浮力多大？（g取$10\\,\\mathrm{N/kg}$）<br>（2）在水中匀速航行时所受的阻力$f=1400\\,\\mathrm{N}$，若行驶$20\\,\\mathrm{km}$耗油$2\\,\\mathrm{L}$，求快艇动力所做的功是多少？<br>（3）求发动机的效率是多少？（已知乙醇汽油热值约为$4.0\\times 10^{7}\\,\\mathrm{J/kg}$、密度约为$0.7\\,\\mathrm{kg/L}$）</p>",
+  "options": [],
+  "answer": "解：（1）满载时，快艇受到浮力<br>$F_{\\text{浮}}=G_{\\text{排}}=m_{\\text{排}}\\,\\mathrm{g}=1.4\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1.4\\times 10^{4}\\,\\mathrm{N}$．<br>答：快艇受到的浮力为$1.4\\times 10^{4}\\,\\mathrm{N}$．<br>（2）∵快艇匀速航行，<br>∴$F=f=1400\\,\\mathrm{N}$，<br>动力做功：<br>$W=FS=1400\\,\\mathrm{N}\\times 20\\times 10^{3}\\,\\mathrm{m}=2.8\\times 10^{7}\\,\\mathrm{J}$．<br>答：快艇动力所做的功是$2.8\\times 10^{7}\\,\\mathrm{J}$．<br>（3）耗油量$m=\\rho V=0.7\\,\\mathrm{kg/L}\\times 2\\,\\mathrm{L}=1.4\\,\\mathrm{kg}$，<br>$Q=qm=4.0\\times 10^{7}\\,\\mathrm{J/kg}\\times 1.4\\,\\mathrm{kg}=5.6\\times 10^{7}\\,\\mathrm{J}$，<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/177320.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/288265.png\">$\\times 100\\%=50\\%$．<br>答：发动机的效率是50%．<br>分析：（1）知道满载时的排水量，可利用公式$G=mg$计算出排开水的重力，再根据利用阿基米德原理可直接得出其浮力的大小．<br>（2）根据二力平衡条件可知，动力等于阻力，则动力所做的功为阻力乘以快艇匀速行驶的距离；<br>（3）有用功就是动力所做的功，发动机的效率等于有用功除以燃烧$2\\,\\mathrm{L}$汽油完全释放的热量．<br>点评：本题考查浮力大小的计算和阿基米德原理公式的理解和应用，理解排水量的含义是本题的关键．同时还考查功和功率的计算，以及利用热机效率求燃料质量的计算，属于易错题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "珠海圆明新园风景秀丽，水面开阔，乘坐快艇是许多游客积极参与体验的水上娱乐项目．为了保护环境，公园管委会改用乙醇汽油作为快艇的燃料．下表为某种快艇的部分技术参数：\n限载 | 6人 | 排水量（满载时排开水的质量） | 1.4t | \n油箱容积 | $40\\,\\mathrm{L}$ | 快艇自身质量 | $1000\\,\\mathrm{kg}$ | \n（1）满载时，快艇受到的浮力多大？（g取$10\\,\\mathrm{N/kg}$）\n（2）在水中匀速航行时所受的阻力$f=1400\\,\\mathrm{N}$，若行驶$20\\,\\mathrm{km}$耗油$2\\,\\mathrm{L}$，求快艇动力所做的功是多少？\n（3）求发动机的效率是多少？（已知乙醇汽油热值约为$4.0\\times 10^{7}\\,\\mathrm{J/kg}$、密度约为$0.7\\,\\mathrm{kg/L}$）",
+  "answerText": "解：（1）满载时，快艇受到浮力\n$F_{\\text{浮}}=G_{\\text{排}}=m_{\\text{排}}\\,\\mathrm{g}=1.4\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1.4\\times 10^{4}\\,\\mathrm{N}$．\n答：快艇受到的浮力为$1.4\\times 10^{4}\\,\\mathrm{N}$．\n（2）∵快艇匀速航行，\n∴$F=f=1400\\,\\mathrm{N}$，\n动力做功：\n$W=FS=1400\\,\\mathrm{N}\\times 20\\times 10^{3}\\,\\mathrm{m}=2.8\\times 10^{7}\\,\\mathrm{J}$．\n答：快艇动力所做的功是$2.8\\times 10^{7}\\,\\mathrm{J}$．\n（3）耗油量$m=\\rho V=0.7\\,\\mathrm{kg/L}\\times 2\\,\\mathrm{L}=1.4\\,\\mathrm{kg}$，\n$Q=qm=4.0\\times 10^{7}\\,\\mathrm{J/kg}\\times 1.4\\,\\mathrm{kg}=5.6\\times 10^{7}\\,\\mathrm{J}$，\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=50\\%$．\n答：发动机的效率是50%．\n分析：（1）知道满载时的排水量，可利用公式$G=mg$计算出排开水的重力，再根据利用阿基米德原理可直接得出其浮力的大小．\n（2）根据二力平衡条件可知，动力等于阻力，则动力所做的功为阻力乘以快艇匀速行驶的距离；\n（3）有用功就是动力所做的功，发动机的效率等于有用功除以燃烧$2\\,\\mathrm{L}$汽油完全释放的热量．\n点评：本题考查浮力大小的计算和阿基米德原理公式的理解和应用，理解排水量的含义是本题的关键．同时还考查功和功率的计算，以及利用热机效率求燃料质量的计算，属于易错题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177320.png",
+      "local": "images/72/729ca4bfd64e898eef5750d8b19875eaab991d19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288265.png",
+      "local": "images/79/790d163d69c91074ddf2db346bbd01618d079e18.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_1cf5264647e6998e1c6c4345321666cb",
+  "textHash": "f1fdca1f34c75a3b9251",
+  "crawledAt": "2026-12-12T09:42:32.438Z"
+}

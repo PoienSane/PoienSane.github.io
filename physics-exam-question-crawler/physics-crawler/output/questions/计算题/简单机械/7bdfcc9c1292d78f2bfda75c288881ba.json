@@ -1,0 +1,53 @@
+{
+  "id": "7bdfcc9c1292d78f2bfda75c288881ba",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，用滑轮组提升重物时，用大小为F1的拉力将重$400\\,\\mathrm{N}$的物体在$10\\,\\mathrm{s}$内匀速提升了$2\\,\\mathrm{m}$，已知动滑轮重为$100\\,\\mathrm{N}$（不计绳重和摩擦），则滑轮组的机械效率为%，拉力F1做功的功率为W，如利用该装置使该物体沿竖直方向匀速下降时，绳子自由端的拉力为F2 ， 则F1F2（选填“大于”、“等于”或“小于”）．<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_ST/SYS201702110026492513349112_ST.001.png\" width=\"48\" height=\"93\"></p>",
+  "options": [],
+  "answer": "80%；100；等于",
+  "analysis": "【解析】解：（1）由图示滑轮组可知，滑轮组承重绳子的有效股数$n=2$，不计绳重及摩擦，拉力$F1=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> （G+G轮）$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> （$400\\,\\mathrm{N}+100\\,\\mathrm{N}$）$=250\\,\\mathrm{N}$，<br>拉力端移动的距离：$s=2\\,\\mathrm{h}=2\\times 2\\,\\mathrm{m}=4\\,\\mathrm{m}$，<br>拉力做功：$W_{\\text{总}}=F1\\,\\mathrm{s}=250\\,\\mathrm{N}\\times 4\\,\\mathrm{m}=1000\\,\\mathrm{J}$，<br>有用功：$W_{\\text{有用}}=Gh=400\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=800\\,\\mathrm{J}$，<br>滑轮组的机械效率：<br>$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.002.png\" width=\"38\" height=\"47\"> $\\times 100\\%=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.003.png\" width=\"35\" height=\"32\" class=\"math-img\"> $\\times 100\\%=80\\%$；<br>（2）拉力做功的功率：P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.004.png\" width=\"25\" height=\"41\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.005.png\" width=\"35\" height=\"32\" class=\"math-img\"> $=100\\,\\mathrm{W}$；<br>（3）物体沿竖直方向匀速下降时，物体也处于平衡状态，$F2=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> （G+G轮），所以$F1=F2$ ． 所以答案是：80%；100；等于．本题考查了求动滑轮重力、拉力的功率、滑轮组机械效率，在计算时确定使用滑轮组承担物重的绳子股数（直接从动滑轮上引出的绳子股数）是关键；利用好摩擦及绳重不计时使用滑轮组拉力和物重的关系F= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> （G+G轮）．<br>【考点精析】利用滑轮组绳子拉力的计算和功率的计算与测量对题目进行判断即可得到答案，需要熟知1、根据题意确定重物和动滑轮的重力由几段绳承担，用n 表示．2、确定重物的上升距离，和拉力F 的绳端的移动距离；重物的上升距离为:h则拉力F 的绳端的移动距离就是：nh；3、看是否计动滑轮的重力．（绳重与摩擦一般情况都不计）当不计动滑轮重力时，拉力F $=$ (1/n)G物 ；当计动滑轮重力时，拉力F $=$ (1/n)（G物 + G轮）；功率的计算： P $=$ $W/tW$ 表示功，单位是焦（J）. t表示时间 ，单位是秒（s） P表示功率，单位是瓦特（W）1 W= 1 $J/s$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，用滑轮组提升重物时，用大小为F1的拉力将重$400\\,\\mathrm{N}$的物体在$10\\,\\mathrm{s}$内匀速提升了$2\\,\\mathrm{m}$，已知动滑轮重为$100\\,\\mathrm{N}$（不计绳重和摩擦），则滑轮组的机械效率为%，拉力F1做功的功率为W，如利用该装置使该物体沿竖直方向匀速下降时，绳子自由端的拉力为F2 ， 则F1F2（选填“大于”、“等于”或“小于”）．\n[图]",
+  "answerText": "80%；100；等于 【解析】解：（1）由图示滑轮组可知，滑轮组承重绳子的有效股数$n=2$，不计绳重及摩擦，拉力$F1=$ [图] （G+G轮）$=$ [图] （$400\\,\\mathrm{N}+100\\,\\mathrm{N}$）$=250\\,\\mathrm{N}$，\n拉力端移动的距离：$s=2\\,\\mathrm{h}=2\\times 2\\,\\mathrm{m}=4\\,\\mathrm{m}$，\n拉力做功：$W_{\\text{总}}=F1\\,\\mathrm{s}=250\\,\\mathrm{N}\\times 4\\,\\mathrm{m}=1000\\,\\mathrm{J}$，\n有用功：$W_{\\text{有用}}=Gh=400\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=800\\,\\mathrm{J}$，\n滑轮组的机械效率：\n$\\eta =$ [图] $\\times 100\\%=$ [图] $\\times 100\\%=80\\%$；\n（2）拉力做功的功率：P= [图] $=$ [图] $=100\\,\\mathrm{W}$；\n（3）物体沿竖直方向匀速下降时，物体也处于平衡状态，$F2=$ [图] （G+G轮），所以$F1=F2$ ． 所以答案是：80%；100；等于．本题考查了求动滑轮重力、拉力的功率、滑轮组机械效率，在计算时确定使用滑轮组承担物重的绳子股数（直接从动滑轮上引出的绳子股数）是关键；利用好摩擦及绳重不计时使用滑轮组拉力和物重的关系F= [图] （G+G轮）．\n【考点精析】利用滑轮组绳子拉力的计算和功率的计算与测量对题目进行判断即可得到答案，需要熟知1、根据题意确定重物和动滑轮的重力由几段绳承担，用n 表示．2、确定重物的上升距离，和拉力F 的绳端的移动距离；重物的上升距离为:h则拉力F 的绳端的移动距离就是：nh；3、看是否计动滑轮的重力．（绳重与摩擦一般情况都不计）当不计动滑轮重力时，拉力F $=$ (1/n)G物 ；当计动滑轮重力时，拉力F $=$ (1/n)（G物 + G轮）；功率的计算： P $=$ $W/tW$ 表示功，单位是焦（J）. t表示时间 ，单位是秒（s） P表示功率，单位是瓦特（W）1 W= 1 $J/s$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_ST/SYS201702110026492513349112_ST.001.png",
+      "local": "images/a3/a3f3d8ab577e0f46fb8cc04594cfc0e258d245e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.001.png",
+      "local": "images/2c/2c920520d11c784b51f68fb825508b06b53b5dbd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.002.png",
+      "local": "images/95/9561b7452f6cc01195ff6f0dfd743c29aa090b19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.003.png",
+      "local": "images/6d/6dc409d195f7ba53ed056c773f975425e4ec8e93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.004.png",
+      "local": "images/cc/cc60858d7a8d8cbacd839e72f25f388aa407e6c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/00/7a4f58fb/SYS201702110026492513349112_DA/SYS201702110026492513349112_DA.005.png",
+      "local": "images/d3/d319b8f8fa6da43d264cec39e8122be807cd3f0e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_7bdfcc9c1292d78f2bfda75c288881ba",
+  "textHash": "413a0a2d03021c1a505e",
+  "crawledAt": "2026-12-12T09:35:56.101Z"
+}

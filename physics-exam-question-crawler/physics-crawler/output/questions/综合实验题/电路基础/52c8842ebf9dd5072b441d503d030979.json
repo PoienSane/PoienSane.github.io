@@ -1,0 +1,53 @@
+{
+  "id": "52c8842ebf9dd5072b441d503d030979",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图是晓益同学用伏安法测量某未知电阻实物元件。</p></strong><p>①请设计实验电路图并按照电路 图将实物图连接起来（最左侧接线柱为负接线柱）；</p><p>（__________）</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_ST/SYS201909180807509902786216_ST.001.png\" width=\"281\" height=\"194\"></p><p>②设计记录实验数据的表格，将如下 图所示的实验数据填入表格，并计算出被测电阻本次的阻值。</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_ST/SYS201909180807509902786216_ST.002.png\" width=\"188\" height=\"113\"></p><p>（__________）</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.001.png\" width=\"396\" height=\"173\"> </p><table><tbody><tr><td><p>实验次数</p></td><td><p>电压$U/V$</p></td><td><p>电流$I/A$</p></td><td><p>电阻$R/\\Omega$</p></td><td><p>电阻平均值R′$/\\Omega$</p></td></tr><tr><td><p>1</p></td><td><p>2.4</p></td><td><p>0.4</p></td><td><p>6</p></td><td rowspan=\"3\"></td></tr><tr><td><p>2</p></td><td></td><td></td><td></td></tr><tr><td><p>3</p></td><td></td><td></td><td></td></tr></tbody></table>",
+  "analysis": "【解析】</p><p>①伏安法测电阻时，用电压表测量未知电阻两端的电压，电流表测量未知电阻的电流，用滑动变阻器改变电路中的电流及未知电阻两端的电压，以便多次测量，设计电路如图</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.002.png\" width=\"174\" height=\"128\"></p><p>根据设计电路图连接实物图如图</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.003.png\" width=\"261\" height=\"193\"></p><p>②实验中需要记录电压、电流，根据公式计算出电阻，为了减小误差还要多次测量取平均值，电压表使用的0～$3\\,\\mathrm{V}$量程，每一个大格代表$1\\,\\mathrm{V}$，每一个小格代表$0.1\\,\\mathrm{V}$，电压为$2.4\\,\\mathrm{V}$,<br>电流表使用的0～$0.6\\,\\mathrm{A}$量程，每一个大格代表$0.2\\,\\mathrm{A}$，每一个小格代表$0.02\\,\\mathrm{A}$，电流为$0.4\\,\\mathrm{A}$,电阻为<img src=\"https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.004.png\" width=\"130\" height=\"33\" class=\"math-img\"> 故设计表格及填写一组数据如表</p><table><tbody><tr><td><p>实验次数</p></td><td><p>电压$U/V$</p></td><td><p>电流$I/A$</p></td><td><p>电阻$R/\\Omega$</p></td><td><p>电阻平均值R′$/\\Omega$</p></td></tr><tr><td><p>1</p></td><td><p>2.4</p></td><td><p>0.4</p></td><td><p>6</p></td><td rowspan=\"3\"></td></tr><tr><td><p>2</p></td><td></td><td></td><td></td></tr><tr><td><p>3</p></td><td></td><td></td><td></td></tr></tbody></table>",
+  "answerIsImage": false,
+  "stemText": "如图是晓益同学用伏安法测量某未知电阻实物元件。\n①请设计实验电路图并按照电路 图将实物图连接起来（最左侧接线柱为负接线柱）；\n（__________）\n[图]\n②设计记录实验数据的表格，将如下 图所示的实验数据填入表格，并计算出被测电阻本次的阻值。\n[图]\n（__________）",
+  "answerText": "[图] \n实验次数\n | 电压$U/V$\n | 电流$I/A$\n | 电阻$R/\\Omega$\n | 电阻平均值R′$/\\Omega$\n | \n1\n | 2.4\n | 0.4\n | 6\n | | \n2\n | | | | \n3\n | | | | \n 【解析】\n①伏安法测电阻时，用电压表测量未知电阻两端的电压，电流表测量未知电阻的电流，用滑动变阻器改变电路中的电流及未知电阻两端的电压，以便多次测量，设计电路如图\n[图]\n根据设计电路图连接实物图如图\n[图]\n②实验中需要记录电压、电流，根据公式计算出电阻，为了减小误差还要多次测量取平均值，电压表使用的0～$3\\,\\mathrm{V}$量程，每一个大格代表$1\\,\\mathrm{V}$，每一个小格代表$0.1\\,\\mathrm{V}$，电压为$2.4\\,\\mathrm{V}$,\n电流表使用的0～$0.6\\,\\mathrm{A}$量程，每一个大格代表$0.2\\,\\mathrm{A}$，每一个小格代表$0.02\\,\\mathrm{A}$，电流为$0.4\\,\\mathrm{A}$,电阻为[图] 故设计表格及填写一组数据如表\n实验次数\n | 电压$U/V$\n | 电流$I/A$\n | 电阻$R/\\Omega$\n | 电阻平均值R′$/\\Omega$\n | \n1\n | 2.4\n | 0.4\n | 6\n | | \n2\n | | | | \n3\n | | | |",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_ST/SYS201909180807509902786216_ST.001.png",
+      "local": "images/6f/6f0298e4d59dae421fb0d146cb62ffb1c5b4a8e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_ST/SYS201909180807509902786216_ST.002.png",
+      "local": "images/bf/bff921e550e546995d3675001783bfaa6258a15a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.001.png",
+      "local": "images/aa/aa08e861cd2e793e3e2bdd6ab63a083ab9694e01.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.002.png",
+      "local": "images/5b/5be7a1751212d07b68865cea323a1eb3eaa56b23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.003.png",
+      "local": "images/dd/dd581591c558edabac0b027ee59639c4a7725b8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/09/18/08/d94e46a3/SYS201909180807509902786216_DA/SYS201909180807509902786216_DA.004.png",
+      "local": "images/bb/bbaec509703cdc9262563fca9c66d8a95b8ef82b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_52c8842ebf9dd5072b441d503d030979",
+  "textHash": "d2b4962640356135829d",
+  "crawledAt": "2026-12-12T09:37:03.826Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "fd2b52b038864ff83026e468e20461ea",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在测量某电路中的电流时，电流表的指针偏转了14个小格，此时所选量程是0～$0.6\\,\\mathrm{A}$，则该电路中电流的大小可能是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$1.4\\,\\mathrm{A}$"
+    },
+    {
+      "label": "B",
+      "html": "$2.8\\,\\mathrm{A}$"
+    },
+    {
+      "label": "C",
+      "html": "$0.28\\,\\mathrm{A}$"
+    },
+    {
+      "label": "D",
+      "html": "$0.14\\,\\mathrm{A}$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：据电流表选的是小量程，故据表盘的特点可知，此时电流表的分度值是$0.02\\,\\mathrm{A}$，故据此判断出此时电流的大小即可；<br>解答：由于电流表选的是小量程，故一个大格是$0.2\\,\\mathrm{A}$，一个大格分为10个小格，故分度值是$0.02\\,\\mathrm{A}$，所以此时电流表的指针偏转了14个小格，故此时的示数是$I=0.02\\,\\mathrm{A}\\times 14=0.28\\,\\mathrm{A}$；<br>故选C．<br>点评：知道电流表小量程的分度值是解决该题的关键．",
+  "answerIsImage": false,
+  "stemText": "在测量某电路中的电流时，电流表的指针偏转了14个小格，此时所选量程是0～$0.6\\,\\mathrm{A}$，则该电路中电流的大小可能是",
+  "answerText": "C 分析：据电流表选的是小量程，故据表盘的特点可知，此时电流表的分度值是$0.02\\,\\mathrm{A}$，故据此判断出此时电流的大小即可；\n解答：由于电流表选的是小量程，故一个大格是$0.2\\,\\mathrm{A}$，一个大格分为10个小格，故分度值是$0.02\\,\\mathrm{A}$，所以此时电流表的指针偏转了14个小格，故此时的示数是$I=0.02\\,\\mathrm{A}\\times 14=0.28\\,\\mathrm{A}$；\n故选C．\n点评：知道电流表小量程的分度值是解决该题的关键．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fd2b52b038864ff83026e468e20461ea",
+  "textHash": "2fc3a7bc53bdb14b274a",
+  "crawledAt": "2026-12-12T08:51:13.946Z"
+}

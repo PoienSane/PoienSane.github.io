@@ -1,0 +1,37 @@
+{
+  "id": "1b1386cbbfe9ffe9e8ba882612f2a08f",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小刚利用电能表测某家用电器的电功率．当电路中只有这个用电器工作时，测得在15分钟内，消耗电能0.3千瓦时，这个用电器可能是 （? ）<table><tbody><tr><td>A．空调器</td><td>B．电冰箱</td><td>C．电视机</td><td>D．白炽灯</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "A",
+  "analysis": "<p><br>试题分析：已知用电器正常工作在$15\\,\\mathrm{min}$内消耗电能，根据<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000332938526.png\">求出电功率，由家电的功率知识可判断为哪种用电器．用电器正常工作的电功率为：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003329541312.png\">，<br>以上四种家用电器中功率超$1000\\,\\mathrm{W}$的只有空调机．<br>故选A．<br>点评：本题考查了电功率的计算方法．常见的家用电器应记住其额定功率．</p>",
+  "answerIsImage": false,
+  "stemText": "小刚利用电能表测某家用电器的电功率．当电路中只有这个用电器工作时，测得在15分钟内，消耗电能0.3千瓦时，这个用电器可能是 （? ）A．空调器 | B．电冰箱 | C．电视机 | D．白炽灯 |",
+  "answerText": "A \n试题分析：已知用电器正常工作在$15\\,\\mathrm{min}$内消耗电能，根据[图]求出电功率，由家电的功率知识可判断为哪种用电器．用电器正常工作的电功率为：\n[图]，\n以上四种家用电器中功率超$1000\\,\\mathrm{W}$的只有空调机．\n故选A．\n点评：本题考查了电功率的计算方法．常见的家用电器应记住其额定功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000332938526.png",
+      "local": "images/bf/bf3f6d5bb933b1f25c6553cd8ad8f5373c73aa84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003329541312.png",
+      "local": "images/7e/7ee4a2f3e40d871e56756abf936587489f677748.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1b1386cbbfe9ffe9e8ba882612f2a08f",
+  "textHash": "d61673e94f5d74582e51",
+  "crawledAt": "2026-12-12T09:52:01.150Z"
+}

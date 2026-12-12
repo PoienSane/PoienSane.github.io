@@ -1,0 +1,33 @@
+{
+  "id": "60f5157458c33bd452221cdf27263149",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201211/52/eb640457.png\">（2012?抚顺）如图是家用白炽灯发光时的电流与电压关系图象，根据图象求出白炽灯正常发光时的电阻为$550550\\,\\mathrm{\\Omega }$，正常工作$5\\,\\mathrm{min}$消耗的电能为$2640026400\\,\\mathrm{J}$，在用电高峰时，该白炽灯两端的电压仅为$200\\,\\mathrm{V}$，则此时电功率为7676w．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由题意知，灯泡的额定电压是$220\\,\\mathrm{V}$，灯泡在额定电压下正常发光，由图找出灯泡额定电压对应的电流，然后由欧姆定律求出白炽灯正常发光时灯丝电阻．<br>（2）已知灯泡两端电压、通过电流以及通电时间，利用$W=UIt$即可求出灯泡消耗的电能．<br>（3）由图找出电压$200\\,\\mathrm{V}$对应的电流，由$P=UI$可以求出灯泡的功率．</p><p><em>解答：</em>解：（1）由图可知，当小灯泡正常发光时，通过小灯泡的电流是$0.4\\,\\mathrm{A}$，<br>灯泡正常发光时的电阻R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$220\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=550\\,\\mathrm{\\Omega }$，<br>（2）电路消耗的电能：$W=UIt=220\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 5\\times 60\\,\\mathrm{s}=26400\\,\\mathrm{J}$；<br>（3）由图可知，当小灯泡两端的电压为$200\\,\\mathrm{V}$时，通过小灯泡的电流是$0.38\\,\\mathrm{A}$，<br>则灯泡的实际功率：$P=U$′I′$=200\\,\\mathrm{V}\\times 0.38\\,\\mathrm{A}=76\\,\\mathrm{W}$．<br>故答案为：550；26400；76．</p><p><em>点评：</em>由灯泡的I-U图象找出电压U对应的电流I、熟练应用欧姆定律、电功与电功率公式可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?抚顺）如图是家用白炽灯发光时的电流与电压关系图象，根据图象求出白炽灯正常发光时的电阻为$550550\\,\\mathrm{\\Omega }$，正常工作$5\\,\\mathrm{min}$消耗的电能为$2640026400\\,\\mathrm{J}$，在用电高峰时，该白炽灯两端的电压仅为$200\\,\\mathrm{V}$，则此时电功率为7676w．",
+  "answerText": "分析：（1）由题意知，灯泡的额定电压是$220\\,\\mathrm{V}$，灯泡在额定电压下正常发光，由图找出灯泡额定电压对应的电流，然后由欧姆定律求出白炽灯正常发光时灯丝电阻．\n（2）已知灯泡两端电压、通过电流以及通电时间，利用$W=UIt$即可求出灯泡消耗的电能．\n（3）由图找出电压$200\\,\\mathrm{V}$对应的电流，由$P=UI$可以求出灯泡的功率．\n解答：解：（1）由图可知，当小灯泡正常发光时，通过小灯泡的电流是$0.4\\,\\mathrm{A}$，\n灯泡正常发光时的电阻R=U | \nI | \n$=$$220\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=550\\,\\mathrm{\\Omega }$，\n（2）电路消耗的电能：$W=UIt=220\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}\\times 5\\times 60\\,\\mathrm{s}=26400\\,\\mathrm{J}$；\n（3）由图可知，当小灯泡两端的电压为$200\\,\\mathrm{V}$时，通过小灯泡的电流是$0.38\\,\\mathrm{A}$，\n则灯泡的实际功率：$P=U$′I′$=200\\,\\mathrm{V}\\times 0.38\\,\\mathrm{A}=76\\,\\mathrm{W}$．\n故答案为：550；26400；76．\n点评：由灯泡的I-U图象找出电压U对应的电流I、熟练应用欧姆定律、电功与电功率公式可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201211/52/eb640457.png",
+      "local": "images/ec/ec289680b17dad768136257de90eb5c79e36209f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_60f5157458c33bd452221cdf27263149",
+  "textHash": "ab539a846c84d742c1a8",
+  "crawledAt": "2026-12-12T09:04:23.784Z"
+}

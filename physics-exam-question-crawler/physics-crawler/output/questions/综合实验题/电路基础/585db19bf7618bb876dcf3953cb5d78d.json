@@ -1,0 +1,37 @@
+{
+  "id": "585db19bf7618bb876dcf3953cb5d78d",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小华同学做“用电流表、电压表测电阻”实验，现有电源（电压为2伏的整数倍且保持不变）、待测电阻R、电流表、电压表（只有0-3伏档完好）、滑动变阻器（标有“20 $2\\,\\mathrm{A}$”字样）、电键以及导线若干。实验中，小华正确连接断路，且使变阻器接入电路中的电阻最大，闭合电键时电表示数如图（a）、（b）所示。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/131cf777/SYS201712301252513797149166_ST/SYS201712301252513797149166_ST.001.png\" width=\"569\" height=\"153\"></p><p>（1）通过计算说明实验所用电源的电压。</p><p>（2）小华移动变阻器的滑片，观察到电表示数变化范围较小。然后他调整了电表的接入位置重新实验：</p><p>（a）根据图中电表的示数等信息判断，在闭合电键时能否使变阻器接入电路中的电阻最大，并简述理由。</p><p>（b）根据小华重新实验中所记录的一组数据（见上表），计算待测电阻Rx的阻值（精确到0．1欧）。</p>",
+  "options": [],
+  "answer": "（1）$6\\,\\mathrm{V}$；（2）（a）不能；（b）15．$3\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】</p><p>试题分析：（1）由图12可知电表示数约为2．$5\\,\\mathrm{V}$，电流表示数约为0．$16\\,\\mathrm{A}$，$U=U1+U2=2$．$5\\,\\mathrm{V}+$（0．$16\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }$）$=5$．$7\\,\\mathrm{V}$，由题意知电源电压为$2\\,\\mathrm{V}$的整倍数，所以电源电压为$6\\,\\mathrm{V}$；（2）（a）当变阻器接入电路中的电阻最大时，$U2=0$．$16\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=3$．$2\\,\\mathrm{V}&gt;3\\,\\mathrm{V}$，超出电压表$0-3\\,\\mathrm{V}$的量程，所以不能；（b）待测电阻Rx的阻值为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/131cf777/SYS201712301252513797149166_DA/SYS201712301252513797149166_DA.001.png\" width=\"193\" height=\"45\">。</p>",
+  "answerIsImage": false,
+  "stemText": "小华同学做“用电流表、电压表测电阻”实验，现有电源（电压为2伏的整数倍且保持不变）、待测电阻R、电流表、电压表（只有0-3伏档完好）、滑动变阻器（标有“20 $2\\,\\mathrm{A}$”字样）、电键以及导线若干。实验中，小华正确连接断路，且使变阻器接入电路中的电阻最大，闭合电键时电表示数如图（a）、（b）所示。\n[图]\n（1）通过计算说明实验所用电源的电压。\n（2）小华移动变阻器的滑片，观察到电表示数变化范围较小。然后他调整了电表的接入位置重新实验：\n（a）根据图中电表的示数等信息判断，在闭合电键时能否使变阻器接入电路中的电阻最大，并简述理由。\n（b）根据小华重新实验中所记录的一组数据（见上表），计算待测电阻Rx的阻值（精确到0．1欧）。",
+  "answerText": "（1）$6\\,\\mathrm{V}$；（2）（a）不能；（b）15．$3\\,\\mathrm{\\Omega }$ 【解析】\n试题分析：（1）由图12可知电表示数约为2．$5\\,\\mathrm{V}$，电流表示数约为0．$16\\,\\mathrm{A}$，$U=U1+U2=2$．$5\\,\\mathrm{V}+$（0．$16\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }$）$=5$．$7\\,\\mathrm{V}$，由题意知电源电压为$2\\,\\mathrm{V}$的整倍数，所以电源电压为$6\\,\\mathrm{V}$；（2）（a）当变阻器接入电路中的电阻最大时，$U2=0$．$16\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=3$．$2\\,\\mathrm{V}>3\\,\\mathrm{V}$，超出电压表$0-3\\,\\mathrm{V}$的量程，所以不能；（b）待测电阻Rx的阻值为：[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/131cf777/SYS201712301252513797149166_ST/SYS201712301252513797149166_ST.001.png",
+      "local": "images/17/1705cf398a8997cbb13341869c8c8306e17e9f27.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/131cf777/SYS201712301252513797149166_DA/SYS201712301252513797149166_DA.001.png",
+      "local": "images/38/3846f4a3b35771ef46bbe50adcdebc0446051def.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_585db19bf7618bb876dcf3953cb5d78d",
+  "textHash": "4c9839d9d6f1596954b2",
+  "crawledAt": "2026-12-12T09:28:42.115Z"
+}

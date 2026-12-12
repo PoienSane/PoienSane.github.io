@@ -1,0 +1,41 @@
+{
+  "id": "847e4f9b954963c338eca6071cabe36f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一块巨石的体积是$30\\,\\mathrm{m^{3}}$．为了确定它的质量，取它的一小块样品．用天平测出这块样品的质量是$140\\,\\mathrm{g}$．取一量筒，装100ml的水，将样品投入量筒的水中，水面升高到150ml刻度处．那么这块巨石的质量是多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：由题知，$V_{\\text{样品}}=V_{2}-V_{1}=150ml-100ml=50ml=50\\,\\mathrm{cm^{3}}$，<br>$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/277957.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/337735.png\">$=2.8\\,\\mathrm{g/cm^{3}}=2.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，<br>因密度是物质的一种特性，它不随物体的形状、位置的改变而改变，<br>所以巨石样品的密度就是整块巨石的密度；<br>∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">，<br>∴$m_{\\text{巨石}}=\\rho V_{\\text{巨石}}=2.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 30\\,\\mathrm{m^{3}}=8.4\\times 10^{4}\\,\\mathrm{kg}=84\\,\\mathrm{t}$．<br>答：巨石的质量84t．<br>分析：根据量筒两次液面的高度差求出巨石样品的体积，利用密度公式求出样品的密度，即巨石的密度；知道巨石的体积，再根据密度公式求出巨石的质量．<br>点评：本题主要考查密度的计算、密度公式的应用、对密度特性的理解，虽知识点多，但都属于基础，计算时要注意单位统一．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一块巨石的体积是$30\\,\\mathrm{m^{3}}$．为了确定它的质量，取它的一小块样品．用天平测出这块样品的质量是$140\\,\\mathrm{g}$．取一量筒，装100ml的水，将样品投入量筒的水中，水面升高到150ml刻度处．那么这块巨石的质量是多少？",
+  "answerText": "解：由题知，$V_{\\text{样品}}=V_{2}-V_{1}=150ml-100ml=50ml=50\\,\\mathrm{cm^{3}}$，\n$\\rho =$[图]$=$[图]$=2.8\\,\\mathrm{g/cm^{3}}=2.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，\n因密度是物质的一种特性，它不随物体的形状、位置的改变而改变，\n所以巨石样品的密度就是整块巨石的密度；\n∵$\\rho =$[图]，\n∴$m_{\\text{巨石}}=\\rho V_{\\text{巨石}}=2.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 30\\,\\mathrm{m^{3}}=8.4\\times 10^{4}\\,\\mathrm{kg}=84\\,\\mathrm{t}$．\n答：巨石的质量84t．\n分析：根据量筒两次液面的高度差求出巨石样品的体积，利用密度公式求出样品的密度，即巨石的密度；知道巨石的体积，再根据密度公式求出巨石的质量．\n点评：本题主要考查密度的计算、密度公式的应用、对密度特性的理解，虽知识点多，但都属于基础，计算时要注意单位统一．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/277957.png",
+      "local": "images/6e/6e450956f2e0c63273b0078ecba8b155bf32ea42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/337735.png",
+      "local": "images/41/411f48ef858174b1b5a1ec4a193d779aef5fdfd0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_847e4f9b954963c338eca6071cabe36f",
+  "textHash": "77dbf53cc03d4eeb8882",
+  "crawledAt": "2026-12-12T09:36:32.956Z"
+}

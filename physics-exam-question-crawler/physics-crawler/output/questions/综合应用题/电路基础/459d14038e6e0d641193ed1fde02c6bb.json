@@ -1,0 +1,49 @@
+{
+  "id": "459d14038e6e0d641193ed1fde02c6bb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年上海市杨浦区中考物理一模试卷（解析版）",
+  "year": "2013",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "如图所示的电路中，电源两端电压为6伏保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为10欧，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为50欧．当开关S闭合，滑动变阻器的滑片P由b端移到a端的过程中．<br>①求电压表的示数变化范围；<br>②求电流表的示数变化范围．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由实物电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流．<br>（1）当滑片位于b端时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，此时电路中的电流最小、电压表的示数最小，根据电阻的串联和欧姆定律求出电路中的电流和电压表的示数；<br>（2）当滑片位于a端时，电路为$\\mathrm{R_{1}}$的简单电路，此时电压表的示数最大为电源的电压，此时电流表的示数也最大根据欧姆定律求出其大小进一步得出答案．<br><em>解答：</em>解：由实物电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流．<br>①当滑片位于b端时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，此时电路中的电流最小、电压表的示数最小，<br>∵串联电路中的总电阻等于各分电阻之和，<br>∴电路中的最小电流$I_{min}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/1.png\">$=0.1\\,\\mathrm{A}$，<br>电压表的最小示数$U_{1\\,\\mathrm{min}}=I_{min}R_{1}=0.1\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$；<br>②当滑片位于a端时，电路为$\\mathrm{R_{1}}$的简单电路，此时电压表测电源的电压为$U_{1max}=6\\,\\mathrm{V}$，<br>电流表的最大示数$I_{max}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/3.png\">$=0.6\\,\\mathrm{A}$<br>∴电压表的示数变化范围为$1\\,\\mathrm{V}\\leq U_{1}\\leq 6\\,\\mathrm{V}$；<br>电流表的示数变化范围为$0.1\\,\\mathrm{A}\\leq I\\leq 0.6\\,\\mathrm{A}$．<br>答：①电压表的示数变化范围为$1\\,\\mathrm{V}\\leq U_{1}\\leq 6\\,\\mathrm{V}$；<br>②电流表的示数变化范围为$0.1\\,\\mathrm{A}\\leq I\\leq 0.6\\,\\mathrm{A}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是滑动变阻器处于不同位置时电表最大或最小示数的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源两端电压为6伏保持不变，定值电阻$\\mathrm{R_{1}}$的阻值为10欧，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为50欧．当开关S闭合，滑动变阻器的滑片P由b端移到a端的过程中．\n①求电压表的示数变化范围；\n②求电流表的示数变化范围．\n[图]",
+  "answerText": "分析：由实物电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流．\n（1）当滑片位于b端时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，此时电路中的电流最小、电压表的示数最小，根据电阻的串联和欧姆定律求出电路中的电流和电压表的示数；\n（2）当滑片位于a端时，电路为$\\mathrm{R_{1}}$的简单电路，此时电压表的示数最大为电源的电压，此时电流表的示数也最大根据欧姆定律求出其大小进一步得出答案．\n解答：解：由实物电路图可知，两电阻串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流．\n①当滑片位于b端时，电阻$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，此时电路中的电流最小、电压表的示数最小，\n∵串联电路中的总电阻等于各分电阻之和，\n∴电路中的最小电流$I_{min}=$[图]$=$[图]$=0.1\\,\\mathrm{A}$，\n电压表的最小示数$U_{1\\,\\mathrm{min}}=I_{min}R_{1}=0.1\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=1\\,\\mathrm{V}$；\n②当滑片位于a端时，电路为$\\mathrm{R_{1}}$的简单电路，此时电压表测电源的电压为$U_{1max}=6\\,\\mathrm{V}$，\n电流表的最大示数$I_{max}=$[图]$=$[图]$=0.6\\,\\mathrm{A}$\n∴电压表的示数变化范围为$1\\,\\mathrm{V}\\leq U_{1}\\leq 6\\,\\mathrm{V}$；\n电流表的示数变化范围为$0.1\\,\\mathrm{A}\\leq I\\leq 0.6\\,\\mathrm{A}$．\n答：①电压表的示数变化范围为$1\\,\\mathrm{V}\\leq U_{1}\\leq 6\\,\\mathrm{V}$；\n②电流表的示数变化范围为$0.1\\,\\mathrm{A}\\leq I\\leq 0.6\\,\\mathrm{A}$．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是滑动变阻器处于不同位置时电表最大或最小示数的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_ST/images0.png",
+      "local": "images/2e/2e8cf345958df69f850a1af1846d700a9a0f009a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/0.png",
+      "local": "images/1b/1be6ab4edb0be61b99d2f80577906e9f23873965.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/1.png",
+      "local": "images/4d/4ded4488dcb275e2c3f2217570e739f00c8138fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/2.png",
+      "local": "images/d1/d1ce279e5ffc7ea11d0ffa7004ae755433674c77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150723896316664/SYS201310241507238963166023_DA/3.png",
+      "local": "images/8c/8c5831f9b87e78ffe5ad44746fc911864bc6bb3d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_459d14038e6e0d641193ed1fde02c6bb",
+  "textHash": "58bb0fbd7f36ed95bbe6",
+  "crawledAt": "2026-12-11T13:56:40.515Z"
+}

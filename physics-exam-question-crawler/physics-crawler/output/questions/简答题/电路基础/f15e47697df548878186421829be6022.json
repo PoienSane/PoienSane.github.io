@@ -1,0 +1,33 @@
+{
+  "id": "f15e47697df548878186421829be6022",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/81/d25c8824.png\">在某温度下，两个电路元件A和B中的电流与两端电压的关系如图所示，由图可知，元件B的电阻是 欧姆．当电压为$4\\,\\mathrm{V}$时，元件B通过的电流为 A．元件A随着电压的增大，它的电阻是 （选填增大/减小/不变）的．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由欧姆定律可知，当电阻一定时，通过导体的电流与导体两端的电压成正比，图B是正比例函数图象，电阻的大小不变；在B的U-I图象中任找一点读出对应的电流和电压，根据欧姆定律求出元件A的电阻，再根据欧姆定律求出电压为$4\\,\\mathrm{V}$时元件B通过的电流；<br>（2）图A图象是一条曲线，可以在图象上找几个点，求出在不同电压下元件A的电阻，从而判断出元件A的电阻随电压的变化情况．</p><p><em>解答：</em>解：（1）由B的U-I图象可知，当$U_{B}=1.5\\,\\mathrm{V}$时，$I_{B}=0.3\\,\\mathrm{A}$，<br>根据欧姆定律可得：<br>$R_{B}=$<table><tbody><tr><td>UB</td></tr><tr><td>IB</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.5\\,\\mathrm{V}$</td></tr><tr><td>$0.3\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$，<br>当电压为$4\\,\\mathrm{V}$时，元件B通过的电流：<br>$I_{B}$′$=$<table><tbody><tr><td>UB′</td></tr><tr><td>RB</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.8\\,\\mathrm{A}$；<br>（2）对于元件A来说：<br>当其两端电压为$1\\,\\mathrm{V}$时，对应的电流为$0.1\\,\\mathrm{A}$，此时的电阻$R_{A}=$<table><tbody><tr><td>UA</td></tr><tr><td>IA</td></tr></tbody></table>$=$<table><tbody><tr><td>$1\\,\\mathrm{V}$</td></tr><tr><td>$0.1\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>当电压为$1.5\\,\\mathrm{V}$时，对应的电流为$0.2\\,\\mathrm{A}$，此时的电阻$R_{A}$′$=$<table><tbody><tr><td>UA′</td></tr><tr><td>IA′</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.5\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=7.5\\,\\mathrm{\\Omega }$；<br>当电压为$2.5\\,\\mathrm{V}$时，对应的电流为$0.5\\,\\mathrm{A}$，此时的电阻$R_{A}$″$=$<table><tbody><tr><td>UA″</td></tr><tr><td>IA″</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.5\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$；<br>由此可判断，元件A随着电压的增大，电阻逐渐减小．<br>故答案为：5；0.8；减小．</p><p><em>点评：</em>该题通过图象来考查学生对欧姆定律的应用情况，解答此题最直观的方法就是在图象上找出几个点，根据对应的电压、电流值，求出电阻，进行判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在某温度下，两个电路元件A和B中的电流与两端电压的关系如图所示，由图可知，元件B的电阻是 欧姆．当电压为$4\\,\\mathrm{V}$时，元件B通过的电流为 A．元件A随着电压的增大，它的电阻是 （选填增大/减小/不变）的．",
+  "answerText": "分析：（1）由欧姆定律可知，当电阻一定时，通过导体的电流与导体两端的电压成正比，图B是正比例函数图象，电阻的大小不变；在B的U-I图象中任找一点读出对应的电流和电压，根据欧姆定律求出元件A的电阻，再根据欧姆定律求出电压为$4\\,\\mathrm{V}$时元件B通过的电流；\n（2）图A图象是一条曲线，可以在图象上找几个点，求出在不同电压下元件A的电阻，从而判断出元件A的电阻随电压的变化情况．\n解答：解：（1）由B的U-I图象可知，当$U_{B}=1.5\\,\\mathrm{V}$时，$I_{B}=0.3\\,\\mathrm{A}$，\n根据欧姆定律可得：\n$R_{B}=$UB | \nIB | \n$=$$1.5\\,\\mathrm{V}$ | \n$0.3\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$，\n当电压为$4\\,\\mathrm{V}$时，元件B通过的电流：\n$I_{B}$′$=$UB′ | \nRB | \n$=$$4\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }$ | \n$=0.8\\,\\mathrm{A}$；\n（2）对于元件A来说：\n当其两端电压为$1\\,\\mathrm{V}$时，对应的电流为$0.1\\,\\mathrm{A}$，此时的电阻$R_{A}=$UA | \nIA | \n$=$$1\\,\\mathrm{V}$ | \n$0.1\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n当电压为$1.5\\,\\mathrm{V}$时，对应的电流为$0.2\\,\\mathrm{A}$，此时的电阻$R_{A}$′$=$UA′ | \nIA′ | \n$=$$1.5\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=7.5\\,\\mathrm{\\Omega }$；\n当电压为$2.5\\,\\mathrm{V}$时，对应的电流为$0.5\\,\\mathrm{A}$，此时的电阻$R_{A}$″$=$UA″ | \nIA″ | \n$=$$2.5\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$；\n由此可判断，元件A随着电压的增大，电阻逐渐减小．\n故答案为：5；0.8；减小．\n点评：该题通过图象来考查学生对欧姆定律的应用情况，解答此题最直观的方法就是在图象上找出几个点，根据对应的电压、电流值，求出电阻，进行判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/81/d25c8824.png",
+      "local": "images/d2/d21acc60c0666564f8e4dfc413414f942afa4534.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f15e47697df548878186421829be6022",
+  "textHash": "27dc4af37e7a10e5e257",
+  "crawledAt": "2026-12-12T09:55:25.133Z"
+}

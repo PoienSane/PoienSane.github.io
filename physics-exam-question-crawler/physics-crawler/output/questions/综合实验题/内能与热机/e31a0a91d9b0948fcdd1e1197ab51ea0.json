@@ -1,0 +1,37 @@
+{
+  "id": "e31a0a91d9b0948fcdd1e1197ab51ea0",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年江苏省连云港市中考物理试卷（解析版）",
+  "year": "2005",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "学习热学知识后，两位同学设计了一个测定液化气热值的实验：取$500\\,\\mathrm{g}$水放入锅中，用温度计测得水的初始温度为$20^\\circ\\mathrm{C}$，读出液化气表的示数为$12.563\\,\\mathrm{m^{3}}$．然后用液化气给水加热，当温度计的示数为$80^\\circ\\mathrm{C}$时，液化气表的示数为$12.560\\,\\mathrm{m^{3}}$．[$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，$1\\,\\mathrm{m^{3}}$某种气体燃料完全燃烧时所放出的热量叫该种气体燃料的热值]<br>（1）求实验过程中水吸收的热量Q．<br>（2）他们用水吸收的热量Q和液化气表的示数差V（即所用液化气的体积），根据q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979028_ST/0.png\">计算出了液化气的热值．请回答这个实验方案是否可行？并说明理由．",
+  "options": [],
+  "answer": "<em>分析：</em>要求水吸收的热量Q，需要运用吸收热量的公式 $Q=Cm\\Delta t$，代入已知数据，即可求得．还需要考虑实验的严密性．<br><em>解答：</em>解：（1）已知 $m=0.5\\,\\mathrm{kg}$，$\\Delta t=80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}$<br>$Q=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times 60^\\circ\\mathrm{C}=1.26\\times 10^{5}\\,\\mathrm{J}$<br>答：实验过程中水吸收的热量Q为$1.26\\times 10^{5}\\,\\mathrm{J}$．<br><br>（2）不可行．原因是：液化气在燃烧时所放出的热量，一部分散失到空气中了，根据q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979028_DA/0.png\">计算出了液化气的热值会偏小．<br><em>点评：</em>本题考查了吸收热量的计算，另外对试验，要全面考虑，不然会影响试验的准确性．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "学习热学知识后，两位同学设计了一个测定液化气热值的实验：取$500\\,\\mathrm{g}$水放入锅中，用温度计测得水的初始温度为$20^\\circ\\mathrm{C}$，读出液化气表的示数为$12.563\\,\\mathrm{m^{3}}$．然后用液化气给水加热，当温度计的示数为$80^\\circ\\mathrm{C}$时，液化气表的示数为$12.560\\,\\mathrm{m^{3}}$．[$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，$1\\,\\mathrm{m^{3}}$某种气体燃料完全燃烧时所放出的热量叫该种气体燃料的热值]\n（1）求实验过程中水吸收的热量Q．\n（2）他们用水吸收的热量Q和液化气表的示数差V（即所用液化气的体积），根据q=[图]计算出了液化气的热值．请回答这个实验方案是否可行？并说明理由．",
+  "answerText": "分析：要求水吸收的热量Q，需要运用吸收热量的公式 $Q=Cm\\Delta t$，代入已知数据，即可求得．还需要考虑实验的严密性．\n解答：解：（1）已知 $m=0.5\\,\\mathrm{kg}$，$\\Delta t=80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=60^\\circ\\mathrm{C}$\n$Q=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times 60^\\circ\\mathrm{C}=1.26\\times 10^{5}\\,\\mathrm{J}$\n答：实验过程中水吸收的热量Q为$1.26\\times 10^{5}\\,\\mathrm{J}$．\n（2）不可行．原因是：液化气在燃烧时所放出的热量，一部分散失到空气中了，根据q=[图]计算出了液化气的热值会偏小．\n点评：本题考查了吸收热量的计算，另外对试验，要全面考虑，不然会影响试验的准确性．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979028_ST/0.png",
+      "local": "images/53/531f26dd816f10e5e9ed3bd8b79b136aeb5cd0d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979028_DA/0.png",
+      "local": "images/6e/6ead472b59b54a9f022b560dc67f437a1d1bac24.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e31a0a91d9b0948fcdd1e1197ab51ea0",
+  "textHash": "43a43f8353eb1d312fd1",
+  "crawledAt": "2026-12-12T09:57:29.130Z"
+}

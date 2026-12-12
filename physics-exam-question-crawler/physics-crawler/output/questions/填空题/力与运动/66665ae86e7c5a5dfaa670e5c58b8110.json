@@ -1,0 +1,37 @@
+{
+  "id": "66665ae86e7c5a5dfaa670e5c58b8110",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "力与运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>重为50牛的物体在大小为20牛的水平推力作用下，在10秒内沿水平地面匀速前进5米，该物体所受的摩擦阻力________牛，推力的功率为________瓦，重力对物体所做的功为________焦．</p>",
+  "options": [],
+  "answer": "20 10 0",
+  "analysis": "分析：掌握二力平衡条件，知道一对平衡力的大小相等．根据匀速前进判断物体受平衡力，从而根据推力的大小得知摩擦力的大小．<br>根据公式$W=Fs$计算出推力做的功，然后将功和时间代入P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">计算出功率．<br>当力和距离垂直时，由于未在力的方向上移动距离，所以力不做功．<br>解答：物体在大小为20牛的水平推力作用下沿水平地面匀速前进，所以在水平方向的推力和摩擦力平衡，则$f=F=20\\,\\mathrm{N}$；<br>推力做的功$W=Fs=20\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=100\\,\\mathrm{J}$，<br>所以功率P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/266139.png\">$=10\\,\\mathrm{W}$，<br>重力方向竖直向下，由于没有在重力方向上移动距离，所以重力做功为O．<br>故答案为：20； 10； 0．<br>点评：此题考查了有关二力平衡条件的应用及功和功率的计算，要掌握基本公式，同时考查了做功的必要条件，最后一空很容易出错．",
+  "answerIsImage": false,
+  "stemText": "重为50牛的物体在大小为20牛的水平推力作用下，在10秒内沿水平地面匀速前进5米，该物体所受的摩擦阻力________牛，推力的功率为________瓦，重力对物体所做的功为________焦．",
+  "answerText": "20 10 0 分析：掌握二力平衡条件，知道一对平衡力的大小相等．根据匀速前进判断物体受平衡力，从而根据推力的大小得知摩擦力的大小．\n根据公式$W=Fs$计算出推力做的功，然后将功和时间代入P=[图]计算出功率．\n当力和距离垂直时，由于未在力的方向上移动距离，所以力不做功．\n解答：物体在大小为20牛的水平推力作用下沿水平地面匀速前进，所以在水平方向的推力和摩擦力平衡，则$f=F=20\\,\\mathrm{N}$；\n推力做的功$W=Fs=20\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=100\\,\\mathrm{J}$，\n所以功率P=[图]$=$[图]$=10\\,\\mathrm{W}$，\n重力方向竖直向下，由于没有在重力方向上移动距离，所以重力做功为O．\n故答案为：20； 10； 0．\n点评：此题考查了有关二力平衡条件的应用及功和功率的计算，要掌握基本公式，同时考查了做功的必要条件，最后一空很容易出错．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/266139.png",
+      "local": "images/dd/ddd86cd2474f76c7387c0209ca13dcee03ce2c9d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_66665ae86e7c5a5dfaa670e5c58b8110",
+  "textHash": "5758ca67292833f3bfe6",
+  "crawledAt": "2026-12-12T09:11:41.864Z"
+}

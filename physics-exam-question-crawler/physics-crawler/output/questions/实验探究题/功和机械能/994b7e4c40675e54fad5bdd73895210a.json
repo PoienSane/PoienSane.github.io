@@ -1,0 +1,53 @@
+{
+  "id": "994b7e4c40675e54fad5bdd73895210a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示是电动传送机，传送带斜面长$L=15\\,\\mathrm{m}$，与水平地面成$\\theta =30^\\circ$，每袋货物质量$m=30\\,\\mathrm{kg}$；若货物传送过程中不打滑，传送带上的货物间距离均为$d=1\\,\\mathrm{m}$，货物上行的s﹣t图像如图乙所示，传送一袋货物所做的额外功是W′$=750\\,\\mathrm{J}$，取$g=10\\,\\mathrm{N/kg}$．求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_ST/SYS201707192058376755145090_ST.001.png\" width=\"307\" height=\"158\"><br>（1）传送机运转时货物的运动速度v；<br>（2）传送机匀速传送一袋货物所做的有用功W；<br>（3）传送机工作时的机械效率$\\eta$；<br>（4）从传送机开始运转到第20袋货物刚要放上传送带的时间内传送机所做的总有用功W总 ．</p>",
+  "options": [],
+  "answer": "<br>（1）解：由图乙可知：货物运行的时间$t=15\\,\\mathrm{s}$，货物在这$15\\,\\mathrm{s}$内通过的路程是$s=15\\,\\mathrm{m}$， </p><p>则货物在传送带上运行的速度v= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.001.png\" width=\"8\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.002.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=1\\,\\mathrm{m/s}$</p><p><br>（2）解：$G=mg=30\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=300\\,\\mathrm{N}$， </p><p>由斜面长$L=15\\,\\mathrm{m}$，与水平地面成$\\theta =30^\\circ$可得，</p><p>货物上升的高度h= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.003.png\" width=\"9\" height=\"32\" class=\"math-img\"> L= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.003.png\" width=\"9\" height=\"32\" class=\"math-img\"> $\\times 15\\,\\mathrm{m}=7.5\\,\\mathrm{m}$，</p><p>$W_{\\text{有用}}=Gh=300\\,\\mathrm{N}\\times 7.5\\,\\mathrm{m}=2250\\,\\mathrm{J}$</p><p><br>（3）解：$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}=2250\\,\\mathrm{J}+750\\,\\mathrm{J}=3000\\,\\mathrm{J}$， </p><p>$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.004.png\" width=\"33\" height=\"37\" class=\"math-img\"> $\\times 100\\%=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.005.png\" width=\"35\" height=\"32\" class=\"math-img\"> $\\times 100\\%=75\\%$</p><p><br>（4）解：由于当第20袋刚要放上时，送到最高的只有有5袋，有14袋分布在传送带上，则根据做功多少的互补可知这14袋相当于7袋送到最高，所以共计12袋送到最高． </p><p>$G_{\\text{总}}=12G=12\\times 300\\,\\mathrm{N}=3600\\,\\mathrm{N}$；</p><p>W总有用$=G_{\\text{总}}\\,\\mathrm{h}=3600\\,\\mathrm{N}\\times 7.5\\,\\mathrm{m}=27000\\,\\mathrm{J}$",
+  "analysis": "【解析】（1）从图像中找出货物运行的时间以及在这段时间内通过的路程，然后利用速度公式即可算出速度；（2）由斜面长$L=15\\,\\mathrm{m}$，与水平地面成$\\theta =30^\\circ$可求得货物上升的高度h，使用传送机将货物提升h做的功为有用功，利用$W=Gh$求解；（3）知道额外功，而总功等于有用功加上额外功，再利用效率公式求传送机的机械效率．（4）根据每袋货物质量$m=30\\,\\mathrm{kg}$，可求得20袋的质量，然后可知其重力，再利用$W=Gh$可求得传送机所做的总有用功．<br>【考点精析】解答此题的关键在于理解功的计算的相关知识，掌握功的计算公式：W $=$ F S；F 表示力，单位：牛( N ) ． S 表示距离，单位：米（m）W表示功， 功的单位就是牛$\\cdot$ 米 ． 叫作焦耳．即：1 J $=$ $1\\,\\mathrm{N}\\cdot m$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示是电动传送机，传送带斜面长$L=15\\,\\mathrm{m}$，与水平地面成$\\theta =30^\\circ$，每袋货物质量$m=30\\,\\mathrm{kg}$；若货物传送过程中不打滑，传送带上的货物间距离均为$d=1\\,\\mathrm{m}$，货物上行的s﹣t图像如图乙所示，传送一袋货物所做的额外功是W′$=750\\,\\mathrm{J}$，取$g=10\\,\\mathrm{N/kg}$．求： [图]\n（1）传送机运转时货物的运动速度v；\n（2）传送机匀速传送一袋货物所做的有用功W；\n（3）传送机工作时的机械效率$\\eta$；\n（4）从传送机开始运转到第20袋货物刚要放上传送带的时间内传送机所做的总有用功W总 ．",
+  "answerText": "（1）解：由图乙可知：货物运行的时间$t=15\\,\\mathrm{s}$，货物在这$15\\,\\mathrm{s}$内通过的路程是$s=15\\,\\mathrm{m}$， \n则货物在传送带上运行的速度v= [图] $=$ [图] $=1\\,\\mathrm{m/s}$\n（2）解：$G=mg=30\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=300\\,\\mathrm{N}$， \n由斜面长$L=15\\,\\mathrm{m}$，与水平地面成$\\theta =30^\\circ$可得，\n货物上升的高度h= [图] L= [图] $\\times 15\\,\\mathrm{m}=7.5\\,\\mathrm{m}$，\n$W_{\\text{有用}}=Gh=300\\,\\mathrm{N}\\times 7.5\\,\\mathrm{m}=2250\\,\\mathrm{J}$\n（3）解：$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}=2250\\,\\mathrm{J}+750\\,\\mathrm{J}=3000\\,\\mathrm{J}$， \n$\\eta =$ [图] $\\times 100\\%=$ [图] $\\times 100\\%=75\\%$\n（4）解：由于当第20袋刚要放上时，送到最高的只有有5袋，有14袋分布在传送带上，则根据做功多少的互补可知这14袋相当于7袋送到最高，所以共计12袋送到最高． \n$G_{\\text{总}}=12G=12\\times 300\\,\\mathrm{N}=3600\\,\\mathrm{N}$；\nW总有用$=G_{\\text{总}}\\,\\mathrm{h}=3600\\,\\mathrm{N}\\times 7.5\\,\\mathrm{m}=27000\\,\\mathrm{J}$ 【解析】（1）从图像中找出货物运行的时间以及在这段时间内通过的路程，然后利用速度公式即可算出速度；（2）由斜面长$L=15\\,\\mathrm{m}$，与水平地面成$\\theta =30^\\circ$可求得货物上升的高度h，使用传送机将货物提升h做的功为有用功，利用$W=Gh$求解；（3）知道额外功，而总功等于有用功加上额外功，再利用效率公式求传送机的机械效率．（4）根据每袋货物质量$m=30\\,\\mathrm{kg}$，可求得20袋的质量，然后可知其重力，再利用$W=Gh$可求得传送机所做的总有用功．\n【考点精析】解答此题的关键在于理解功的计算的相关知识，掌握功的计算公式：W $=$ F S；F 表示力，单位：牛( N ) ． S 表示距离，单位：米（m）W表示功， 功的单位就是牛$\\cdot$ 米 ． 叫作焦耳．即：1 J $=$ $1\\,\\mathrm{N}\\cdot m$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_ST/SYS201707192058376755145090_ST.001.png",
+      "local": "images/32/320ddfad865f445bdc7e4dc43b63ce9857c49465.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.001.png",
+      "local": "images/bc/bc1c8c9054c9af173792b272475708816f3c05c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.002.png",
+      "local": "images/f9/f9cd9cbd9da00c4449dab5d4dbe6979b6e3cd288.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.003.png",
+      "local": "images/18/188dd30f82beb6194960540028c5be50f24f45a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.004.png",
+      "local": "images/15/15825f1fa4b6cf01c4d949f905365a6a96e3663d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/20/b43e4cf5/SYS201707192058376755145090_DA/SYS201707192058376755145090_DA.005.png",
+      "local": "images/76/76cf806ec18ca59c0da54c3400201ac3639529c0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_994b7e4c40675e54fad5bdd73895210a",
+  "textHash": "ec0186a705a8ceb6484b",
+  "crawledAt": "2026-12-12T10:04:00.496Z"
+}

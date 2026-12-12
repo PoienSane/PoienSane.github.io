@@ -1,0 +1,41 @@
+{
+  "id": "972669f38331cc43cb9f45bc140f67f7",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年山东省潍坊市诸城市繁华中学中考物理模拟试卷（六）（解析版）",
+  "year": "2011",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "半导体材料的导电能力介于导体和绝缘体之间，其电阻受温度影响较大．如图甲是某种半导体材料的电阻随温度变化的关系图象．根据这种半导体材料电阻的特性，小明和他的同学设计了一个电路（如图乙），可以测定某一空间的温度，使用的器材如下：半导体电阻、电源、电流表（$0-0.6\\,\\mathrm{A}$）、开关、定值电阻$R_{}$（$10\\,\\mathrm{\\Omega }$）、导线若干．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145525796475824/SYS201310241455257964758024_ST/images0.png\"><br>（1）定值电阻$R_{}$的作用是什么？<br>（2）当环境温度为$20^\\circ\\mathrm{C}$时，电流表的读数为$0.2\\,\\mathrm{A}$，求电源的电压．<br>（3）电流表的读数为$0.4\\,\\mathrm{A}$时，求当时环境温度和半导体电阻的电功率分别是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由甲图可得，R的大小和温度成反比，所以在电路中需要添加保护电阻，来确保电流表不会被烧毁．<br>（2）根据环境温度，找出R的大小．依据欧姆定律，计算电路中总电阻的大小，求出电源电压．<br>（3）依据电源电压和电流大小，求出电路中的总电阻，计算出R的大小，然后找出环境温度和求出电阻的功率．<br><em>解答：</em>解：（1）定值电阻$R_{}$的作用是保护电路．<br>（2）由电路图R和$R_{}$串联，当$t=20^\\circ\\mathrm{C}$时，半导体电阻$R=50\\,\\mathrm{\\Omega }$<br>根据欧姆定律和串联电路电压的关系得：$U=IR+IR_{}=0.2\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }+0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$．<br>答：电源电压为$12\\,\\mathrm{V}$．<br>（3）当电流为$0.4\\,\\mathrm{A}$时，定值电阻$R_{}$的电压为：<br>$U_{}=IR_{}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$<br>根据欧姆定律和串联电路电压关系得：<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145525796475824/SYS201310241455257964758024_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145525796475824/SYS201310241455257964758024_DA/1.png\">$=20\\,\\mathrm{\\Omega }$<br>根据甲图象可知，环境温度是$40^\\circ\\mathrm{C}$<br>根据电功率公式得：$P=I^{2}R=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=3.2\\,\\mathrm{W}$<br>答：当时环境温度为$40^\\circ\\mathrm{C}$，电功率为$3.2\\,\\mathrm{W}$．<br><em>点评：</em>本题难度大，考查欧姆定律、电功率公式和分析图象的能力，要看懂图象和电路图后才能准确作答．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "半导体材料的导电能力介于导体和绝缘体之间，其电阻受温度影响较大．如图甲是某种半导体材料的电阻随温度变化的关系图象．根据这种半导体材料电阻的特性，小明和他的同学设计了一个电路（如图乙），可以测定某一空间的温度，使用的器材如下：半导体电阻、电源、电流表（$0-0.6\\,\\mathrm{A}$）、开关、定值电阻$R_{}$（$10\\,\\mathrm{\\Omega }$）、导线若干．[图]\n（1）定值电阻$R_{}$的作用是什么？\n（2）当环境温度为$20^\\circ\\mathrm{C}$时，电流表的读数为$0.2\\,\\mathrm{A}$，求电源的电压．\n（3）电流表的读数为$0.4\\,\\mathrm{A}$时，求当时环境温度和半导体电阻的电功率分别是多少？",
+  "answerText": "分析：（1）由甲图可得，R的大小和温度成反比，所以在电路中需要添加保护电阻，来确保电流表不会被烧毁．\n（2）根据环境温度，找出R的大小．依据欧姆定律，计算电路中总电阻的大小，求出电源电压．\n（3）依据电源电压和电流大小，求出电路中的总电阻，计算出R的大小，然后找出环境温度和求出电阻的功率．\n解答：解：（1）定值电阻$R_{}$的作用是保护电路．\n（2）由电路图R和$R_{}$串联，当$t=20^\\circ\\mathrm{C}$时，半导体电阻$R=50\\,\\mathrm{\\Omega }$\n根据欧姆定律和串联电路电压的关系得：$U=IR+IR_{}=0.2\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }+0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$．\n答：电源电压为$12\\,\\mathrm{V}$．\n（3）当电流为$0.4\\,\\mathrm{A}$时，定值电阻$R_{}$的电压为：\n$U_{}=IR_{}=0.4\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$\n根据欧姆定律和串联电路电压关系得：\nR=[图]$=$[图]$=20\\,\\mathrm{\\Omega }$\n根据甲图象可知，环境温度是$40^\\circ\\mathrm{C}$\n根据电功率公式得：$P=I^{2}R=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=3.2\\,\\mathrm{W}$\n答：当时环境温度为$40^\\circ\\mathrm{C}$，电功率为$3.2\\,\\mathrm{W}$．\n点评：本题难度大，考查欧姆定律、电功率公式和分析图象的能力，要看懂图象和电路图后才能准确作答．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145525796475824/SYS201310241455257964758024_ST/images0.png",
+      "local": "images/8a/8aae6c8b629a14bea37d0d21d6ab411dea785c06.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145525796475824/SYS201310241455257964758024_DA/0.png",
+      "local": "images/f6/f6c551825a10db8bd8b7352256a4ff54243c45ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145525796475824/SYS201310241455257964758024_DA/1.png",
+      "local": "images/ba/ba042e276022225b4cbc642ba647994b056d8152.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_972669f38331cc43cb9f45bc140f67f7",
+  "textHash": "e6ba8e4d4f1bbf6113da",
+  "crawledAt": "2026-12-12T09:40:55.635Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "6a13c7ee57eb371bc589f536dd252b26",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏省连云港市东海县启东中学九年级（上）物理寒假作业（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "小华用如图所示的电路测小灯泡的电功率，电路中电源电压恒为$4.5\\,\\mathrm{V}$，电压表的量程为0～$3\\,\\mathrm{V}$，电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器的规格为“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，灯泡标有“$2.5\\,\\mathrm{V}1.25\\,\\mathrm{W}$”字样．若闭合开关后，要求两电表的示数均不超过所选量程，灯泡两端电压不允许超过额定值，不考虑灯丝电阻的变化，则下列说法中正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_ST/images0.png\"><br>A．灯泡两端的最小电压是0.9 V<br>B．电流表示数的变化范围是0～$0.5\\,\\mathrm{A}$<br>C．该电路的最大功率是$2.7\\,\\mathrm{W}$<br>D．滑动变阻器允许接入电路的最小阻值为$2.5\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从图中可知，灯泡L与滑动变阻器串联，电压表测量灯泡电压，电流表测量灯泡电流；<br>（2）两电表的示数均不超过所选量程，灯泡两端电压不允许超过额定电压，即电压表示数不超$2.5\\,\\mathrm{V}$，电流表示数不超$0.6\\,\\mathrm{A}$；<br>（3）根据各选项的要求，结合欧姆定律和电功率的内容进行相关计算，就可判断各选项正误．<br><em>解答：</em>解：根据灯泡的规格“$2.5\\,\\mathrm{V}$ $1.25\\,\\mathrm{W}$”，求得灯泡的电阻：$R_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/1.png\">$=5\\,\\mathrm{\\Omega }$；<br>A、当滑动变阻器接入电路的电阻最大时，电路中的电流最小，即$I_{\\text{最小}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/3.png\">$=0.18\\,\\mathrm{A}$，此时灯泡两端电压最小，即$U=I_{\\text{最小}}R_{\\text{灯}}=0.18\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=0.9\\,\\mathrm{V}$；故A正确；<br>B、电流表测量灯泡的电流，灯泡两端电压不允许超过额定值，也就是电路中的电流最大为灯泡的额定电流，即电流最大值$I_{\\text{最大}}=I_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/5.png\">$=0.5\\,\\mathrm{A}$；所以电流表示数的变化范围是$0.18\\,\\mathrm{A}$～$0.5\\,\\mathrm{A}$，故B不正确．<br>C、电路中的电流最大时，电路的总功率最大，等于总电压和电流的乘积，即$P_{\\text{最大}}=UI_{\\text{最大}}=4.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=2.25\\,\\mathrm{W}$；故C不正确；<br>D、电路中电流最大时，滑动变阻器接入电路的电阻最小，即电路中电流最大为$0.5\\,\\mathrm{A}$，根据串联电路电阻的特点，滑动变阻器允许接入的最小阻值为：<br>$R_{\\text{最小}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/6.png\">-$R_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/7.png\">-$5\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；故D不正确．<br>故选A．<br><em>点评：</em>本题综合性较强，考查的内容较多，会用欧姆定律计算，会用电功率公式计算，知道串联电路的电压、电流、电阻规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小华用如图所示的电路测小灯泡的电功率，电路中电源电压恒为$4.5\\,\\mathrm{V}$，电压表的量程为0～$3\\,\\mathrm{V}$，电流表的量程为0～$0.6\\,\\mathrm{A}$，滑动变阻器的规格为“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，灯泡标有“$2.5\\,\\mathrm{V}1.25\\,\\mathrm{W}$”字样．若闭合开关后，要求两电表的示数均不超过所选量程，灯泡两端电压不允许超过额定值，不考虑灯丝电阻的变化，则下列说法中正确的是（ ）\n[图]\nA．灯泡两端的最小电压是0.9 V\nB．电流表示数的变化范围是0～$0.5\\,\\mathrm{A}$\nC．该电路的最大功率是$2.7\\,\\mathrm{W}$\nD．滑动变阻器允许接入电路的最小阻值为$2.5\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：（1）从图中可知，灯泡L与滑动变阻器串联，电压表测量灯泡电压，电流表测量灯泡电流；\n（2）两电表的示数均不超过所选量程，灯泡两端电压不允许超过额定电压，即电压表示数不超$2.5\\,\\mathrm{V}$，电流表示数不超$0.6\\,\\mathrm{A}$；\n（3）根据各选项的要求，结合欧姆定律和电功率的内容进行相关计算，就可判断各选项正误．\n解答：解：根据灯泡的规格“$2.5\\,\\mathrm{V}$ $1.25\\,\\mathrm{W}$”，求得灯泡的电阻：$R_{\\text{灯}}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$；\nA、当滑动变阻器接入电路的电阻最大时，电路中的电流最小，即$I_{\\text{最小}}=$[图]$=$[图]$=0.18\\,\\mathrm{A}$，此时灯泡两端电压最小，即$U=I_{\\text{最小}}R_{\\text{灯}}=0.18\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=0.9\\,\\mathrm{V}$；故A正确；\nB、电流表测量灯泡的电流，灯泡两端电压不允许超过额定值，也就是电路中的电流最大为灯泡的额定电流，即电流最大值$I_{\\text{最大}}=I_{\\text{灯}}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$；所以电流表示数的变化范围是$0.18\\,\\mathrm{A}$～$0.5\\,\\mathrm{A}$，故B不正确．\nC、电路中的电流最大时，电路的总功率最大，等于总电压和电流的乘积，即$P_{\\text{最大}}=UI_{\\text{最大}}=4.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=2.25\\,\\mathrm{W}$；故C不正确；\nD、电路中电流最大时，滑动变阻器接入电路的电阻最小，即电路中电流最大为$0.5\\,\\mathrm{A}$，根据串联电路电阻的特点，滑动变阻器允许接入的最小阻值为：\n$R_{\\text{最小}}=$[图]-$R_{\\text{灯}}=$[图]-$5\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$；故D不正确．\n故选A．\n点评：本题综合性较强，考查的内容较多，会用欧姆定律计算，会用电功率公式计算，知道串联电路的电压、电流、电阻规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_ST/images0.png",
+      "local": "images/b6/b69447bab8c138ccf38994de0a8a319def4c44d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/0.png",
+      "local": "images/8c/8c8dbe0879daf1a74033ae3f535df1b3fa29c5e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/1.png",
+      "local": "images/f3/f3f5c10fb646d27b88c14abaca2ac93db392354e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/2.png",
+      "local": "images/e5/e5ceb020ab4d1a09cacf27cd4139a07d08981b71.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/3.png",
+      "local": "images/ed/ed9e5c3519fe9e7deb3611466983e04c322ca5e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/4.png",
+      "local": "images/22/22fc80284d8a747db10e5a404ba3a145a6dcd83f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/5.png",
+      "local": "images/e4/e43db808755c5184523f5ef5f7be407a0ebf970e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/6.png",
+      "local": "images/30/301d15ffdccf2938ededc636ea824c927354a659.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182205812958984/SYS201311041822058129589009_DA/7.png",
+      "local": "images/2a/2a5170c93bd9579d337985bf6e16c1a42f2be9fa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6a13c7ee57eb371bc589f536dd252b26",
+  "textHash": "7cd979fc5a05ed242bb5",
+  "crawledAt": "2026-12-11T13:44:54.786Z"
+}

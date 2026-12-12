@@ -1,0 +1,33 @@
+{
+  "id": "21fedf08a42f01bcd720460f035ef028",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年山东省潍坊市诸城市繁华中学中考物理模拟试卷（八）（解析版）",
+  "year": "2011",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494005_ST/images0.png\">如图所示，当开关S闭合后，发现电灯L不亮，用测电笔测试c、d两点时，氖管都发光，测试a、b两点时，只有a点氖管发光，则故障可能是（ ）<br>A．零线断路<br>B．d之间某处断路<br>C．bc之间某处断路<br>D．电灯的灯丝断了",
+  "options": [],
+  "answer": "<em>分析：</em>电灯L不亮，而点c能使测电笔亮，说明c到零线b之间开路．",
+  "analysis": "<em>解答：</em>解：闭合开关后，c点和d点都能使氖管发光，说明电流可以流经灯泡，即可以到达c点；而测试b点时，氖管不发光，说明电流无法到达b点．因此，电流能到达c，却不能到达b，说明bc之间某处断路．<br>故选C．<br><em>点评：</em>本题考查了用测电笔检测电路的故障．在正常情况下，测电笔测火线应亮，测零线应不亮．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，当开关S闭合后，发现电灯L不亮，用测电笔测试c、d两点时，氖管都发光，测试a、b两点时，只有a点氖管发光，则故障可能是（ ）\nA．零线断路\nB．d之间某处断路\nC．bc之间某处断路\nD．电灯的灯丝断了",
+  "answerText": "分析：电灯L不亮，而点c能使测电笔亮，说明c到零线b之间开路． 解答：解：闭合开关后，c点和d点都能使氖管发光，说明电流可以流经灯泡，即可以到达c点；而测试b点时，氖管不发光，说明电流无法到达b点．因此，电流能到达c，却不能到达b，说明bc之间某处断路．\n故选C．\n点评：本题考查了用测电笔检测电路的故障．在正常情况下，测电笔测火线应亮，测零线应不亮．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024145544070949461/SYS201310241455440709494005_ST/images0.png",
+      "local": "images/75/75d4e183ba27a594c8853762ef17879bff3ce84e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_21fedf08a42f01bcd720460f035ef028",
+  "textHash": "410218f7658c05d7c75f",
+  "crawledAt": "2026-12-12T08:51:15.831Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c40cfa464dc65fffdd213d1c4f807074",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201305/8/fec6985b.png\">图所示的电热水壶深受人们的喜爱．它的壶身和底座的总质量是$l.2\\,\\mathrm{kg}$，底座与水平桌面的接触面积为$250\\,\\mathrm{cm^{2}}$，装满水后水深$16\\,\\mathrm{cm}$．（$g=10\\,\\mathrm{N/kg}$）求：<br>（1）空壶时桌面受到的压强<br>（2）装满水后水对壶底部的压强．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）空壶时对桌面的压力和自身的重力相等，根据$G=mg$求出其大小，再根据压强公式求出桌面受到的压强；<br>（2）知道装满水时水的深度，根据$p=\\rho gh$求出水对壶底部的压强．</p><p><em>解答：</em>解：（1）空壶时桌面受到的压力：<br>$F_{1}=G=mg=1.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=12\\,\\mathrm{N}$，<br>桌面受到的压强：<br>$p_{1}=$<table><tbody><tr><td>F1</td></tr><tr><td>S</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{N}$</td></tr><tr><td>$250\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=480\\,\\mathrm{Pa}$；<br>（2）装满水后水对壶底部的压强：<br>$p_{2}=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 250\\times 10^{-4}\\,\\mathrm{m^{2}}=250\\,\\mathrm{Pa}$．<br>答：（1）空壶时桌面受到的压强为$480\\,\\mathrm{Pa}$；<br>（2）装满水后水对壶底部的压强为$250\\,\\mathrm{Pa}$．</p><p><em>点评：</em>本题考查了固体压强和液体压强的计算，知道水平面上物体的压力和自身的重力相等是关键，计算过程要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]图所示的电热水壶深受人们的喜爱．它的壶身和底座的总质量是$l.2\\,\\mathrm{kg}$，底座与水平桌面的接触面积为$250\\,\\mathrm{cm^{2}}$，装满水后水深$16\\,\\mathrm{cm}$．（$g=10\\,\\mathrm{N/kg}$）求：\n（1）空壶时桌面受到的压强\n（2）装满水后水对壶底部的压强．",
+  "answerText": "分析：（1）空壶时对桌面的压力和自身的重力相等，根据$G=mg$求出其大小，再根据压强公式求出桌面受到的压强；\n（2）知道装满水时水的深度，根据$p=\\rho gh$求出水对壶底部的压强．\n解答：解：（1）空壶时桌面受到的压力：\n$F_{1}=G=mg=1.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=12\\,\\mathrm{N}$，\n桌面受到的压强：\n$p_{1}=$F1 | \nS | \n$=$$12\\,\\mathrm{N}$ | \n$250\\times 10-4\\,\\mathrm{m}2$ | \n$=480\\,\\mathrm{Pa}$；\n（2）装满水后水对壶底部的压强：\n$p_{2}=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 250\\times 10^{-4}\\,\\mathrm{m^{2}}=250\\,\\mathrm{Pa}$．\n答：（1）空壶时桌面受到的压强为$480\\,\\mathrm{Pa}$；\n（2）装满水后水对壶底部的压强为$250\\,\\mathrm{Pa}$．\n点评：本题考查了固体压强和液体压强的计算，知道水平面上物体的压力和自身的重力相等是关键，计算过程要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201305/8/fec6985b.png",
+      "local": "images/d3/d3be8f2cf968fc09813a75c20a14164a90299a74.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c40cfa464dc65fffdd213d1c4f807074",
+  "textHash": "9f016e0261a35be2808f",
+  "crawledAt": "2026-12-12T09:25:28.866Z"
+}

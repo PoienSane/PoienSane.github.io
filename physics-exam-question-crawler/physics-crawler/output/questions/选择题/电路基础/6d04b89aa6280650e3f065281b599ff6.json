@@ -1,0 +1,33 @@
+{
+  "id": "6d04b89aa6280650e3f065281b599ff6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压不变，当滑动变阻器滑片P向右移动时，则</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831246761731794_ST/SYS201905310831246761731794_ST.001.png\" width=\"118\" height=\"87\"></p><p>A. V不变，A1变大，A2变小 B. V不变，A1不变，A2变小</p><p>C. V变大，A1变小，A2变大 D. V变小，A1变小，A2变小</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>电路的动态分析问题，是中考常出的题型，考查的综合性较强。本图R1和R2相并联，A1测R1支路的电流，A2测干路的电流，电压表测电源电压。</p><p>当滑片向右移时，R2电阻变大，电流变小，而R1支路两端的电压和自身电阻不变，所以电流不受影响，即A1示数不变；</p><p>干路电流等于各支路电流之和，R2支路电流变小，R1支路电流不变，故干路电流变小，即A2示数变小；</p><p>电压表示数等于电源电压，所以示数不变。</p><p>所以B正确，ACD错误。</p><p>故选B。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压不变，当滑动变阻器滑片P向右移动时，则\n[图]\nA. V不变，A1变大，A2变小 B. V不变，A1不变，A2变小\nC. V变大，A1变小，A2变大 D. V变小，A1变小，A2变小",
+  "answerText": "B 【解析】\n电路的动态分析问题，是中考常出的题型，考查的综合性较强。本图R1和R2相并联，A1测R1支路的电流，A2测干路的电流，电压表测电源电压。\n当滑片向右移时，R2电阻变大，电流变小，而R1支路两端的电压和自身电阻不变，所以电流不受影响，即A1示数不变；\n干路电流等于各支路电流之和，R2支路电流变小，R1支路电流不变，故干路电流变小，即A2示数变小；\n电压表示数等于电源电压，所以示数不变。\n所以B正确，ACD错误。\n故选B。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831246761731794_ST/SYS201905310831246761731794_ST.001.png",
+      "local": "images/94/944aa095fdc659a5f9614995de38f87b225a13c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d04b89aa6280650e3f065281b599ff6",
+  "textHash": "8b32f52081a975ee3a3d",
+  "crawledAt": "2026-12-12T09:54:05.539Z"
+}

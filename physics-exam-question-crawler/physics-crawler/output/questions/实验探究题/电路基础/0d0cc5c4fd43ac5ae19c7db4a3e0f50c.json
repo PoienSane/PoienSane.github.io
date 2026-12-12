@@ -1,0 +1,49 @@
+{
+  "id": "0d0cc5c4fd43ac5ae19c7db4a3e0f50c",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年江苏省连云港市中考物理试卷（解析版）",
+  "year": "2005",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "为了测定小灯泡的额定功率，提供了下列器材：待测小灯泡（额定电流为$0.5\\,\\mathrm{A}$，额定功率不超过$1.5\\,\\mathrm{W}$），电压表（0～$3\\,\\mathrm{V}$和0～$15\\,\\mathrm{V}$两个量程挡），电流表（0～$0.6\\,\\mathrm{A}$和0～$3\\,\\mathrm{A}$两个量程档），滑动变阻器、电源、开关、导线．<br>（1）正常情况下实验中电流表应选用______A量程挡，电压表应选用______V量程挡；<br>（2）做上述实验时发现应选用的电压表量程档损坏，而另一量程档及其它器材都完好．为了测定小灯泡的额定功率，他们改用另一量程档和阻值为$6\\,\\mathrm{\\Omega }$的定值电阻$R_{}$，按如图（甲）所示的电路进行测量．闭合开关，调节滑动变阻器使小灯泡正常发光，这时，电压表的示数如图（乙）所示，该示数为______V，小灯泡的额定电压为______V，额定功率为______W．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由灯的电流确定电流表的量程，由功率公式的变形计算出灯的电压后确定电压表的量程．<br>（2）由于灯的电压不大于$3\\,\\mathrm{V}$，而$3\\,\\mathrm{V}$的量程损坏后，串联一个定阻电阻后，使用了$0-15\\,\\mathrm{V}$的量程，先由图读出电压表的示数，由串联电路的特点计算此时电路中的电流及灯的电压、功率．<br><em>解答：</em>解：（1）灯的电流为$0.5\\,\\mathrm{A}$，故电流表使用$0-0.6\\,\\mathrm{A}$的量程，由于灯的额定功率不超过$1.5\\,\\mathrm{W}$，<br>故灯的额定电压不大于U=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/1.png\">$=3\\,\\mathrm{V}$，电压表应使用$0-3\\,\\mathrm{V}$的量程．<br>（2）由于$0-3\\,\\mathrm{V}$的量程损坏，故如图电路中电压表使用的是$0-15\\,\\mathrm{V}$的量程，分度值是$0.5\\,\\mathrm{V}$，示数是$5.5\\,\\mathrm{V}$，<br>故定阻与灯串联后的总阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/3.png\">$=11\\,\\mathrm{\\Omega }$，定阻电阻的电阻为$6\\,\\mathrm{\\Omega }$，<br>则灯的电阻$R=R_{\\text{总}}-R_{}=11\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$，灯的额定电压$U_{\\text{灯}}=IR=0.5\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2.5\\,\\mathrm{V}$，额定功率$P=U_{\\text{灯}}I=2.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=1.25\\,\\mathrm{W}$．<br>故本题答案为：0-0.6；0-3；5.5；2.5；1.25．<br><em>点评：</em>本题考查了灯的功率实验中的电表的量程的选择、电压表量程发生故障时的变通方法．计算灯的额定电压及额定功率时利用串联电路的特点：串联电路的两端的电压等于各用电器电压之和，电流是处处相等的．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为了测定小灯泡的额定功率，提供了下列器材：待测小灯泡（额定电流为$0.5\\,\\mathrm{A}$，额定功率不超过$1.5\\,\\mathrm{W}$），电压表（0～$3\\,\\mathrm{V}$和0～$15\\,\\mathrm{V}$两个量程挡），电流表（0～$0.6\\,\\mathrm{A}$和0～$3\\,\\mathrm{A}$两个量程档），滑动变阻器、电源、开关、导线．\n（1）正常情况下实验中电流表应选用______A量程挡，电压表应选用______V量程挡；\n（2）做上述实验时发现应选用的电压表量程档损坏，而另一量程档及其它器材都完好．为了测定小灯泡的额定功率，他们改用另一量程档和阻值为$6\\,\\mathrm{\\Omega }$的定值电阻$R_{}$，按如图（甲）所示的电路进行测量．闭合开关，调节滑动变阻器使小灯泡正常发光，这时，电压表的示数如图（乙）所示，该示数为______V，小灯泡的额定电压为______V，额定功率为______W．\n[图]",
+  "answerText": "分析：（1）由灯的电流确定电流表的量程，由功率公式的变形计算出灯的电压后确定电压表的量程．\n（2）由于灯的电压不大于$3\\,\\mathrm{V}$，而$3\\,\\mathrm{V}$的量程损坏后，串联一个定阻电阻后，使用了$0-15\\,\\mathrm{V}$的量程，先由图读出电压表的示数，由串联电路的特点计算此时电路中的电流及灯的电压、功率．\n解答：解：（1）灯的电流为$0.5\\,\\mathrm{A}$，故电流表使用$0-0.6\\,\\mathrm{A}$的量程，由于灯的额定功率不超过$1.5\\,\\mathrm{W}$，\n故灯的额定电压不大于U=[图]$=$[图]$=3\\,\\mathrm{V}$，电压表应使用$0-3\\,\\mathrm{V}$的量程．\n（2）由于$0-3\\,\\mathrm{V}$的量程损坏，故如图电路中电压表使用的是$0-15\\,\\mathrm{V}$的量程，分度值是$0.5\\,\\mathrm{V}$，示数是$5.5\\,\\mathrm{V}$，\n故定阻与灯串联后的总阻$R_{\\text{总}}=$[图]$=$[图]$=11\\,\\mathrm{\\Omega }$，定阻电阻的电阻为$6\\,\\mathrm{\\Omega }$，\n则灯的电阻$R=R_{\\text{总}}-R_{}=11\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$，灯的额定电压$U_{\\text{灯}}=IR=0.5\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2.5\\,\\mathrm{V}$，额定功率$P=U_{\\text{灯}}I=2.5\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=1.25\\,\\mathrm{W}$．\n故本题答案为：0-0.6；0-3；5.5；2.5；1.25．\n点评：本题考查了灯的功率实验中的电表的量程的选择、电压表量程发生故障时的变通方法．计算灯的额定电压及额定功率时利用串联电路的特点：串联电路的两端的电压等于各用电器电压之和，电流是处处相等的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_ST/images0.png",
+      "local": "images/02/02e533c5f8530755d8ef8713d7b58716dffe76ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/0.png",
+      "local": "images/09/09cfd92518407d9db3d5e6d6514c69105059e84b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/1.png",
+      "local": "images/6c/6cdbcd69d14f79c8b9e0f6b3fa25b72e8e46a9e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/2.png",
+      "local": "images/45/450b49004baaa29afaff573a0790f2e13f9ccb88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979026_DA/3.png",
+      "local": "images/1a/1a04e7c659d2badf7a2bde56c409560701bb6b21.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0d0cc5c4fd43ac5ae19c7db4a3e0f50c",
+  "textHash": "e69fb8abd09fe18a389e",
+  "crawledAt": "2026-12-12T09:57:29.181Z"
+}

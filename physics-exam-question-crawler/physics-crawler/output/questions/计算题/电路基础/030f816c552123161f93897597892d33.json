@@ -1,0 +1,57 @@
+{
+  "id": "030f816c552123161f93897597892d33",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第15章 电功和电热》2010年单元测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "将标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样和标有“$9\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的两盏灯串联在某电源两端，只有一盏灯正常发光，另一盏灯发光较暗，则哪一盏正常，电源的电压是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>两灯串联在电路中则通过两灯的电流相等，则两灯中额定电流小的灯泡应能正常发光，则可判出是哪一盏灯正常发光；<br>由额定电流和欧姆定律可求得电源电压．<br><em>解答：</em>解：由$P=UI$得：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/0.png\">，则：<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/1.png\">$=0.5\\,\\mathrm{A}$，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/3.png\">．<br>故只能是$\\mathrm{L_{1}}$正常发光，$\\mathrm{L_{2}}$发光较暗；此时电路中电流为$0.5\\,\\mathrm{A}$<br>由欧姆定律可得：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/4.png\"><br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/5.png\">$=12\\,\\mathrm{\\Omega }$，$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/6.png\"><br>则由欧姆定律得：$U=I_{1}$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times 25.5\\,\\mathrm{\\Omega }=12.75\\,\\mathrm{V}$；<br>答：$\\mathrm{L_{1}}$正常发光，电源的电压为$12.75\\,\\mathrm{V}$．<br><em>点评：</em>本题考查串联电路的电流规律及欧姆定律，注意根据灯泡的铭牌得出我们所需要的信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样和标有“$9\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的两盏灯串联在某电源两端，只有一盏灯正常发光，另一盏灯发光较暗，则哪一盏正常，电源的电压是多少？",
+  "answerText": "分析：两灯串联在电路中则通过两灯的电流相等，则两灯中额定电流小的灯泡应能正常发光，则可判出是哪一盏灯正常发光；\n由额定电流和欧姆定律可求得电源电压．\n解答：解：由$P=UI$得：I=[图]，则：\n$I_{1}=$[图]$=0.5\\,\\mathrm{A}$，$I_{2}=$[图]$=$[图]．\n故只能是$\\mathrm{L_{1}}$正常发光，$\\mathrm{L_{2}}$发光较暗；此时电路中电流为$0.5\\,\\mathrm{A}$\n由欧姆定律可得：R=[图]\n$R_{1}=$[图]$=12\\,\\mathrm{\\Omega }$，$R_{2}=$[图]\n则由欧姆定律得：$U=I_{1}$（$R_{1}+R_{2}$）$=0.5\\,\\mathrm{A}\\times 25.5\\,\\mathrm{\\Omega }=12.75\\,\\mathrm{V}$；\n答：$\\mathrm{L_{1}}$正常发光，电源的电压为$12.75\\,\\mathrm{V}$．\n点评：本题考查串联电路的电流规律及欧姆定律，注意根据灯泡的铭牌得出我们所需要的信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/0.png",
+      "local": "images/7c/7cd0e30e4c3998918e3c2a4d177a05c45c7586b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/1.png",
+      "local": "images/36/36b57b7e3c2e2324cf3ccf3d107be2a02431572b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/2.png",
+      "local": "images/44/4478644d0147b5a1187d09526ffc63f58e542ad2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/3.png",
+      "local": "images/0b/0b3c3bc1561a405872cd5a8b42cc537128c6f901.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/4.png",
+      "local": "images/5a/5afc6abe559d5649ab023602dbc7398f7795cf83.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/5.png",
+      "local": "images/1c/1c5e259bbe69d2cd53b9aa9fdd69a376e0acc210.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466026_DA/6.png",
+      "local": "images/83/836f992330ddf9191ba70c6a6db9ae8fae18700e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_030f816c552123161f93897597892d33",
+  "textHash": "0bc5f6f70179311d9070",
+  "crawledAt": "2026-12-12T09:36:22.114Z"
+}

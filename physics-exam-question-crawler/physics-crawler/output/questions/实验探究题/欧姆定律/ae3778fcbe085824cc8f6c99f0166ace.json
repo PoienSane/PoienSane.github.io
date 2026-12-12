@@ -1,0 +1,33 @@
+{
+  "id": "ae3778fcbe085824cc8f6c99f0166ace",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/81/0e82d8e9.png\">某科技创新小组制作了一个直接测量电阻阻值的仪器，称之为欧姆表，连接的电路如图，制作步骤如下：<br>（1）在A与B之间连接导线，调节滑动变阻器$\\mathrm{R_{1}}$，使电流表示数为$0.6\\,\\mathrm{A}$（即满量程），把电流表的“$0.6\\,\\mathrm{A}$”刻度线标为“$0\\,\\mathrm{\\Omega }$”；<br>（2）保持滑动变阻器$\\mathrm{R_{1}}$不变，当在AB之间接一阻值为$60\\,\\mathrm{\\Omega }$电阻时，电流表示数为$0.3\\,\\mathrm{A}$．此时滑动变阻器$\\mathrm{R_{1}}$的有效阻值为 $\\Omega$，把“$60\\,\\mathrm{\\Omega }$”数值标在电流表刻“$0.3\\,\\mathrm{A}$”处；<br>（3）据此原理，通过计算可把电流表刻度改为相应的电阻值，则在电流表刻度“$0.2\\,\\mathrm{A}$”处应标的电阻值是 $\\Omega$；<br>（4）用此欧姆表能直接测量接入AB间导体的电阻阻值．请写出按此方法制成的欧姆表刻度与电流表刻度的两处不同点： 、 ．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（2）根据欧姆定律及电流表示数列方程，然后解方程组求出电源电压、滑动变阻器的有效值．<br>（3）根据电流表示数，由欧姆定律可以求出电阻阻值．<br>（4）根据题意及欧姆定律分析电流表刻度特点．</p><p><em>解答：</em>解：（2）设电源电压是U，<br>由欧姆定律得：$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>，即：$0.6\\,\\mathrm{A}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>------①，<br>$I_{2}=$<table><tbody><tr><td>U</td></tr><tr><td>R1+R</td></tr></tbody></table>，即：$0.3\\,\\mathrm{A}=$<table><tbody><tr><td>U</td></tr><tr><td>$R1+60\\,\\mathrm{\\Omega }$</td></tr></tbody></table>----------②，<br>由①②解得：$U=36\\,\\mathrm{V}$，$R_{1}=60\\,\\mathrm{\\Omega }$．<br>（3）当电流$I_{3}=0.2\\,\\mathrm{A}$时，<br>$I_{3}=$<table><tbody><tr><td>U</td></tr><tr><td>R1+R′</td></tr></tbody></table>$=$<table><tbody><tr><td>$36\\,\\mathrm{V}$</td></tr><tr><td>$60\\,\\mathrm{\\Omega }+R$′</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>解得：R′$=120\\,\\mathrm{\\Omega }$；<br>（4）①由题意知，欧姆表的零刻度线在最右端，而电流表零刻度线在最左端；<br>流过欧姆表的电流I=<table><tbody><tr><td>U</td></tr><tr><td>R1+R</td></tr></tbody></table>，则R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>-$\\mathrm{R_{1}}$，<br>②由此可见：R与I不成正比，欧姆表刻度线不均匀．<br>故答案为：<br>（2）60；<br>（3）120；<br>（4）欧姆表零刻度线在右端；欧姆表刻度线不均匀．</p><p><em>点评：</em>本题考查了求电阻、分析欧姆表刻度线的特点等问题，认真审题、熟练应用串联电路的特点和欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某科技创新小组制作了一个直接测量电阻阻值的仪器，称之为欧姆表，连接的电路如图，制作步骤如下：\n（1）在A与B之间连接导线，调节滑动变阻器$\\mathrm{R_{1}}$，使电流表示数为$0.6\\,\\mathrm{A}$（即满量程），把电流表的“$0.6\\,\\mathrm{A}$”刻度线标为“$0\\,\\mathrm{\\Omega }$”；\n（2）保持滑动变阻器$\\mathrm{R_{1}}$不变，当在AB之间接一阻值为$60\\,\\mathrm{\\Omega }$电阻时，电流表示数为$0.3\\,\\mathrm{A}$．此时滑动变阻器$\\mathrm{R_{1}}$的有效阻值为 $\\Omega$，把“$60\\,\\mathrm{\\Omega }$”数值标在电流表刻“$0.3\\,\\mathrm{A}$”处；\n（3）据此原理，通过计算可把电流表刻度改为相应的电阻值，则在电流表刻度“$0.2\\,\\mathrm{A}$”处应标的电阻值是 $\\Omega$；\n（4）用此欧姆表能直接测量接入AB间导体的电阻阻值．请写出按此方法制成的欧姆表刻度与电流表刻度的两处不同点： 、 ．",
+  "answerText": "分析：（2）根据欧姆定律及电流表示数列方程，然后解方程组求出电源电压、滑动变阻器的有效值．\n（3）根据电流表示数，由欧姆定律可以求出电阻阻值．\n（4）根据题意及欧姆定律分析电流表刻度特点．\n解答：解：（2）设电源电压是U，\n由欧姆定律得：$I_{1}=$U | \nR1 | \n，即：$0.6\\,\\mathrm{A}=$U | \nR1 | \n------①，\n$I_{2}=$U | \nR1+R | \n，即：$0.3\\,\\mathrm{A}=$U | \n$R1+60\\,\\mathrm{\\Omega }$ | \n----------②，\n由①②解得：$U=36\\,\\mathrm{V}$，$R_{1}=60\\,\\mathrm{\\Omega }$．\n（3）当电流$I_{3}=0.2\\,\\mathrm{A}$时，\n$I_{3}=$U | \nR1+R′ | \n$=$$36\\,\\mathrm{V}$ | \n$60\\,\\mathrm{\\Omega }+R$′ | \n$=0.2\\,\\mathrm{A}$，\n解得：R′$=120\\,\\mathrm{\\Omega }$；\n（4）①由题意知，欧姆表的零刻度线在最右端，而电流表零刻度线在最左端；\n流过欧姆表的电流I=U | \nR1+R | \n，则R=U | \nI | \n-$\\mathrm{R_{1}}$，\n②由此可见：R与I不成正比，欧姆表刻度线不均匀．\n故答案为：\n（2）60；\n（3）120；\n（4）欧姆表零刻度线在右端；欧姆表刻度线不均匀．\n点评：本题考查了求电阻、分析欧姆表刻度线的特点等问题，认真审题、熟练应用串联电路的特点和欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/81/0e82d8e9.png",
+      "local": "images/68/685b493b5a448d4b047be19190db63a0ae92dcbf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ae3778fcbe085824cc8f6c99f0166ace",
+  "textHash": "ed7fa9a2abae8cd18c0c",
+  "crawledAt": "2026-12-12T09:48:49.360Z"
+}

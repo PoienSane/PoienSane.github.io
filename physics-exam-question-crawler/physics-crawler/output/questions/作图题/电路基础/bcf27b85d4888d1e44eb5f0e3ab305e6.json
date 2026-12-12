@@ -1,0 +1,41 @@
+{
+  "id": "bcf27b85d4888d1e44eb5f0e3ab305e6",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图1所示电路中，<i>R</i>$_{1}$是滑动变阻器，<i>R</i>$_{2}$是定值电阻，电源两端电压为$6\\,\\mathrm{V}$保持不变。</p> <p>⑴请根据实物连接图在虚线框内画出电路图。</p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image014.jpg\"></p> <p>⑵闭合开关S，当滑动变阻器滑片<i>P</i>从最左端滑到最右端时，电压表示数随电流变化的图像如图2所示，则滑动变阻器的最大阻值是<u> </u>$\\Omega$。</p>",
+  "options": [],
+  "answer": "⑴如图所示 ⑵20",
+  "analysis": "<p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image022.jpg\"></p> <p>详解：⑴由实物图可知，电路只有一条路径，<i>R</i>$_{1}$、<i>R</i>$_{2}$串联连接，电流表测电路中的电流，电压表测量电阻<i>R</i>$_{2}$两端的电压，滑动变阻器的滑片向右移动时电阻变小，连接时<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image012.gif\">要注意各元件的顺序与<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image012.gif\">实物图的顺序一致；⑵由图像可以看出，当滑动变阻器的阻值为零时，电压表的示数最大为$6\\,\\mathrm{V}$，即电源电压<i>U</i>$=6\\,\\mathrm{V}$；当滑动变阻器的阻值最大时，电压表的示数最小为$2\\,\\mathrm{V}$，即<i>U</i>$_{2}=2\\,\\mathrm{V}$，此时电路中的电流为$0.2\\,\\mathrm{A}$，由串联电路中的电压特点，滑动变阻器两端的电压<i>U</i>$_{1}=$<i>U</i>-<i>U</i>$_{2}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，滑动变阻器的最大电阻<i>R</i>$_{1}=$ <i>U</i>$_{1}/$<i>I</i>$=4\\,\\mathrm{V}/0.2\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }$。 <br></p>",
+  "answerIsImage": false,
+  "stemText": "如图1所示电路中，R$_{1}$是滑动变阻器，R$_{2}$是定值电阻，电源两端电压为$6\\,\\mathrm{V}$保持不变。\n ⑴请根据实物连接图在虚线框内画出电路图。\n [图]\n ⑵闭合开关S，当滑动变阻器滑片P从最左端滑到最右端时，电压表示数随电流变化的图像如图2所示，则滑动变阻器的最大阻值是 $\\Omega$。",
+  "answerText": "⑴如图所示 ⑵20 [图]\n 详解：⑴由实物图可知，电路只有一条路径，R$_{1}$、R$_{2}$串联连接，电流表测电路中的电流，电压表测量电阻R$_{2}$两端的电压，滑动变阻器的滑片向右移动时电阻变小，连接时[图]要注意各元件的顺序与[图]实物图的顺序一致；⑵由图像可以看出，当滑动变阻器的阻值为零时，电压表的示数最大为$6\\,\\mathrm{V}$，即电源电压U$=6\\,\\mathrm{V}$；当滑动变阻器的阻值最大时，电压表的示数最小为$2\\,\\mathrm{V}$，即U$_{2}=2\\,\\mathrm{V}$，此时电路中的电流为$0.2\\,\\mathrm{A}$，由串联电路中的电压特点，滑动变阻器两端的电压U$_{1}=$U-U$_{2}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，滑动变阻器的最大电阻R$_{1}=$ U$_{1}/$I$=4\\,\\mathrm{V}/0.2\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image014.jpg",
+      "local": "images/95/95c04de0603ab37575a493de7430da1c914cd624.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image022.jpg",
+      "local": "images/07/070c33b1d19ebc9f2efd26b6070668b3a89ddb10.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/01/13/16/2015011316251764180053.files/image012.gif",
+      "local": "images/bb/bbee9e31899d76af8a1e8b66d5acb7a79f57c6a9.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bcf27b85d4888d1e44eb5f0e3ab305e6",
+  "textHash": "b41ccd023f919d8a4a60",
+  "crawledAt": "2026-12-12T09:33:55.759Z"
+}

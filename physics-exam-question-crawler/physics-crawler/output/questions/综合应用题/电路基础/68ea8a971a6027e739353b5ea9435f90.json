@@ -1,0 +1,33 @@
+{
+  "id": "68ea8a971a6027e739353b5ea9435f90",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>发光二极管（LED）具有高亮度、低能耗等优点，将在我市推广使用．如图甲所示是LED的实物图和元件符号．把一个额定电压为$2.5\\,\\mathrm{V}$的LED接入电源电压恒为$4.5\\,\\mathrm{V}$的电路，如图乙所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201310/36/5058d96b.png\"><br>（1）闭合开关S，LED发光；断开S，改变电源的正负极后闭合S，LED却不发光，可见，LED具有单向单向（填“单向”或“双向”）导电性；<br>（2）移动滑片P，测得电流表与电压表的示数变化关系如图丙所示．当该LED正常工作时，消耗的电功率多大？<br>（3）该LED正常工作$100\\,\\mathrm{h}$消耗的多少电能？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由LED是否发光，来判断电路中是否有电流，并由此判定LED是否是导体，以及导电的单向、双向问题．<br>（2）由图3所示I-U图象找出LED额定电压对应的电流，然后由电功率公式$P=UI$求出LED消耗的电功率．<br>（3）已知LED电功率，工作时间，由电功公式可以求出LED正常工作$100\\,\\mathrm{h}$消耗的电能．</p><p><em>解答：</em>解：（1）闭合开关S，LED发光，电路中有电流，LED是导体能导电；改变电源的正负极后闭合S，LED却不发光，电路中无电流，此时LED是绝缘体不导电，由此判定LED具有单向导电性．<br>（2）由图3所示I-U图象可知，LED额定电压$U=2.5\\,\\mathrm{V}$对应的电流$I=5\\,\\mathrm{mA}=0.005\\,\\mathrm{A}$，<br>LED正常工作时消耗的电功率$P=UI=2.5\\,\\mathrm{V}\\times 0.005=0.0125\\,\\mathrm{W}$．<br>（3）∵P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>，<br>∴LED正常工作$100\\,\\mathrm{h}$消耗的电能：<br>$W=Pt=0.0125\\,\\mathrm{W}\\times 100\\,\\mathrm{h}=1.25\\,\\mathrm{J}$．<br>答：（1）LED具有单向导电性．<br>（2）当该LED正常工作时，消耗的电功率是$0.0125\\,\\mathrm{W}$．<br>（3）该LED正常工作$100\\,\\mathrm{h}$消耗的电能是$1.25\\,\\mathrm{J}$．</p><p><em>点评：</em>本题考查了LED具有单向导电性、求LED的电功率、消耗的电能等问题，注重考查了学生的读图能力及相关的计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "发光二极管（LED）具有高亮度、低能耗等优点，将在我市推广使用．如图甲所示是LED的实物图和元件符号．把一个额定电压为$2.5\\,\\mathrm{V}$的LED接入电源电压恒为$4.5\\,\\mathrm{V}$的电路，如图乙所示．\n[图]\n（1）闭合开关S，LED发光；断开S，改变电源的正负极后闭合S，LED却不发光，可见，LED具有单向单向（填“单向”或“双向”）导电性；\n（2）移动滑片P，测得电流表与电压表的示数变化关系如图丙所示．当该LED正常工作时，消耗的电功率多大？\n（3）该LED正常工作$100\\,\\mathrm{h}$消耗的多少电能？",
+  "answerText": "分析：（1）由LED是否发光，来判断电路中是否有电流，并由此判定LED是否是导体，以及导电的单向、双向问题．\n（2）由图3所示I-U图象找出LED额定电压对应的电流，然后由电功率公式$P=UI$求出LED消耗的电功率．\n（3）已知LED电功率，工作时间，由电功公式可以求出LED正常工作$100\\,\\mathrm{h}$消耗的电能．\n解答：解：（1）闭合开关S，LED发光，电路中有电流，LED是导体能导电；改变电源的正负极后闭合S，LED却不发光，电路中无电流，此时LED是绝缘体不导电，由此判定LED具有单向导电性．\n（2）由图3所示I-U图象可知，LED额定电压$U=2.5\\,\\mathrm{V}$对应的电流$I=5\\,\\mathrm{mA}=0.005\\,\\mathrm{A}$，\nLED正常工作时消耗的电功率$P=UI=2.5\\,\\mathrm{V}\\times 0.005=0.0125\\,\\mathrm{W}$．\n（3）∵P=W | \nt | \n，\n∴LED正常工作$100\\,\\mathrm{h}$消耗的电能：\n$W=Pt=0.0125\\,\\mathrm{W}\\times 100\\,\\mathrm{h}=1.25\\,\\mathrm{J}$．\n答：（1）LED具有单向导电性．\n（2）当该LED正常工作时，消耗的电功率是$0.0125\\,\\mathrm{W}$．\n（3）该LED正常工作$100\\,\\mathrm{h}$消耗的电能是$1.25\\,\\mathrm{J}$．\n点评：本题考查了LED具有单向导电性、求LED的电功率、消耗的电能等问题，注重考查了学生的读图能力及相关的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201310/36/5058d96b.png",
+      "local": "images/37/37f308f3c9c938819714e70b37648ab4d92573cb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_68ea8a971a6027e739353b5ea9435f90",
+  "textHash": "035be2ff5f6ae87ff850",
+  "crawledAt": "2026-12-12T09:37:28.311Z"
+}

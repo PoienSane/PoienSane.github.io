@@ -1,0 +1,33 @@
+{
+  "id": "f4418c217eb9abe9f4b0bbcfa7f3e042",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/60/4a4131bb.png\">电子式电能表已开始走进千家万户，图8所示为某电子式电能表的表盘（局部）．表盘上“imp/kW?h”是电子式电能表的一个重要参数“脉冲输出”的单位，其数值表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁的次数．若某用电器单独接在该电能表上，用电器正常工作$5\\,\\mathrm{min}$，指示灯闪烁了160次，则$5\\,\\mathrm{min}$内该用电器消耗的电能为多少？该用电器的额定功率是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）表盘上标有3200imp/kW?h，说明指示灯闪烁3200次，消耗电能1kw?h．所以，每闪烁一次消耗电能是：<table><tbody><tr><td>1</td></tr><tr><td>3200</td></tr></tbody></table>kw?h．可以算出闪烁160消耗的电能；<br>（2）再有时间$5\\,\\mathrm{min}$，根据P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>，求出功率．</p><p><em>解答：</em>解：指示灯闪烁了160次，用电器消的电能：W=<table><tbody><tr><td>1</td></tr><tr><td>3200</td></tr></tbody></table>kw?$h\\times 160=0.05kw$?h．<br>用电器功率：P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>0.05kw?h</td></tr><tr><td><table><tbody><tr><td>1</td></tr><tr><td>12</td></tr></tbody></table>h</td></tr></tbody></table>$=0.6kw=600w$．<br>答：该用电器消耗的电能0.05kw?h．<br>该用电器的额定功率是600w．</p><p><em>点评：</em>（1）本题考查了电功和电功率的计算，需要知道电功和电功率的公式，还要对电能表有一定的了解．<br>（2）理解3200imp/kW?h是解题的关键．<br>（3）此题也给出了一种测电功率的方法．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]电子式电能表已开始走进千家万户，图8所示为某电子式电能表的表盘（局部）．表盘上“imp/kW?h”是电子式电能表的一个重要参数“脉冲输出”的单位，其数值表示用电$1\\,\\mathrm{kW}$?h表盘上耗电指示灯闪烁的次数．若某用电器单独接在该电能表上，用电器正常工作$5\\,\\mathrm{min}$，指示灯闪烁了160次，则$5\\,\\mathrm{min}$内该用电器消耗的电能为多少？该用电器的额定功率是多大？",
+  "answerText": "分析：（1）表盘上标有3200imp/kW?h，说明指示灯闪烁3200次，消耗电能1kw?h．所以，每闪烁一次消耗电能是：1 | \n3200 | \nkw?h．可以算出闪烁160消耗的电能；\n（2）再有时间$5\\,\\mathrm{min}$，根据P=W | \nt | \n，求出功率．\n解答：解：指示灯闪烁了160次，用电器消的电能：W=1 | \n3200 | \nkw?$h\\times 160=0.05kw$?h．\n用电器功率：P=W | \nt | \n$=$0.05kw?h | \n1 | \n12 | \nh | \n$=0.6kw=600w$．\n答：该用电器消耗的电能0.05kw?h．\n该用电器的额定功率是600w．\n点评：（1）本题考查了电功和电功率的计算，需要知道电功和电功率的公式，还要对电能表有一定的了解．\n（2）理解3200imp/kW?h是解题的关键．\n（3）此题也给出了一种测电功率的方法．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/60/4a4131bb.png",
+      "local": "images/e5/e5ef2f269ee38f593df7d2dbce89bdd7b53f81a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f4418c217eb9abe9f4b0bbcfa7f3e042",
+  "textHash": "22de5ca6ccffb649e111",
+  "crawledAt": "2026-12-12T08:40:02.917Z"
+}

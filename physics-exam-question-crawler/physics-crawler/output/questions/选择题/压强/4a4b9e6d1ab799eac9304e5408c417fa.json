@@ -1,0 +1,61 @@
+{
+  "id": "4a4b9e6d1ab799eac9304e5408c417fa",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年历届中考试卷汇编考点：压强、液体压强（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图，两个相同容器都盛满水，甲中有一个体积为50厘米$^{3}$．密度为$0.5\\times 10^{3}$千克/米$^{3}$的木块漂浮在水面．下列有关说法正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_ST/images0.png\"><br>A．木块漂浮时浮力等于自身重力并有1/3体积露出水面<br>B．木块缓慢下压至浸没的过程中受到的浮力不变<br>C．木块全部压入水中两容器底部受水的压力和压强都相等<br>D．取出木块后两容器对水平桌面的压力和压强都相等",
+  "options": [],
+  "answer": "<em>分析：</em>A、木块漂浮时，$F_{\\text{浮}}=G$，则$\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{木}}gV_{\\text{木}}$，然后根据水的密度、木块的密度，就可以得出$V_{\\text{排}}$与$V_{\\text{木}}$的关系，从而得出$V_{\\text{露}}$与$V_{\\text{木}}$的关系；<br>B、由阿基米德原理公式可知，浮力大小与$V_{\\text{排}}$有关；<br>C、先根据液体压强公式分析两容器底部受到水的压强大小关系，再根据公式$F=PS$分析两容器底部受到水的压力大小关系；<br>D、容器对水平桌面的压力等于容器和水的总重，所以要先分析取出木块后两容器和水的总重力关系，然后根据压强公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/0.png\">分析两容器对水平桌面的压强关系．<br><em>解答：</em>解：A、因为木块漂浮，所以$F_{\\text{浮}}=G$，<br>因此$\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{木}}gV_{\\text{木}}$，则$\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}=\\rho _{\\text{木}}\\,\\mathrm{V}_{\\text{木}}$?$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times V_{\\text{排}}=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times V_{\\text{木}}$，<br>得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/2.png\">，所以木块露出水面的体积也是木块体积的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/3.png\">；<br>B、由阿基米德原理公式$F_{\\text{浮}}\\rho _{\\text{水}}gV_{\\text{排}}$可知，当液体密度一定时，$V_{\\text{排}}$越大$F_{\\text{浮}}$越大．由于木块缓慢下压至浸没的过程中，$V_{\\text{排}}$在增大，所以$F_{\\text{浮}}$在增大；<br>C、液体压强公式：$P=\\rho gh$，当木块全部压入水中时，虽然溢出了一些水，但左边容器中的水面高度仍然和右边的水面高度相同，所以两容器底部受到水的压强是相等的；因为压强相等且两容器的底面积相等，根据$F=PS$可知，两容器底部受到水的压力相等；<br>D、因为把木块全部压入水中时，左边容器中有一些水被溢出，所以左边容器中的水比右边容器中的水要少，则左边容器的总重力比右边容器的总重力小，左边容器对水平桌面的压力比右边容器对水平桌面的压力小，由于两容器底面积相同，则根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/4.png\">可知，左边容器对水平桌面的压强也比右边容器对水平桌面的压强小．<br>故选 C．<br><em>点评：</em>物体在液体中漂浮时，由$F_{\\text{浮}}=G$我们可以推出物体密度、液体密度、物体体积、排液体积的关系式：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/6.png\">，该关系式在很多浮力题型中会经常用到，要掌握这个关系式；在分析液体压强、压力时，一般是先分析压强再分析压力；在分析固体压强、压力时，一般是先分析压力再分析压强．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，两个相同容器都盛满水，甲中有一个体积为50厘米$^{3}$．密度为$0.5\\times 10^{3}$千克/米$^{3}$的木块漂浮在水面．下列有关说法正确的是（ ）\n[图]\nA．木块漂浮时浮力等于自身重力并有1/3体积露出水面\nB．木块缓慢下压至浸没的过程中受到的浮力不变\nC．木块全部压入水中两容器底部受水的压力和压强都相等\nD．取出木块后两容器对水平桌面的压力和压强都相等",
+  "answerText": "分析：A、木块漂浮时，$F_{\\text{浮}}=G$，则$\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{木}}gV_{\\text{木}}$，然后根据水的密度、木块的密度，就可以得出$V_{\\text{排}}$与$V_{\\text{木}}$的关系，从而得出$V_{\\text{露}}$与$V_{\\text{木}}$的关系；\nB、由阿基米德原理公式可知，浮力大小与$V_{\\text{排}}$有关；\nC、先根据液体压强公式分析两容器底部受到水的压强大小关系，再根据公式$F=PS$分析两容器底部受到水的压力大小关系；\nD、容器对水平桌面的压力等于容器和水的总重，所以要先分析取出木块后两容器和水的总重力关系，然后根据压强公式P=[图]分析两容器对水平桌面的压强关系．\n解答：解：A、因为木块漂浮，所以$F_{\\text{浮}}=G$，\n因此$\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{木}}gV_{\\text{木}}$，则$\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}=\\rho _{\\text{木}}\\,\\mathrm{V}_{\\text{木}}$?$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times V_{\\text{排}}=0.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times V_{\\text{木}}$，\n得：[图]$=$[图]，所以木块露出水面的体积也是木块体积的[图]；\nB、由阿基米德原理公式$F_{\\text{浮}}\\rho _{\\text{水}}gV_{\\text{排}}$可知，当液体密度一定时，$V_{\\text{排}}$越大$F_{\\text{浮}}$越大．由于木块缓慢下压至浸没的过程中，$V_{\\text{排}}$在增大，所以$F_{\\text{浮}}$在增大；\nC、液体压强公式：$P=\\rho gh$，当木块全部压入水中时，虽然溢出了一些水，但左边容器中的水面高度仍然和右边的水面高度相同，所以两容器底部受到水的压强是相等的；因为压强相等且两容器的底面积相等，根据$F=PS$可知，两容器底部受到水的压力相等；\nD、因为把木块全部压入水中时，左边容器中有一些水被溢出，所以左边容器中的水比右边容器中的水要少，则左边容器的总重力比右边容器的总重力小，左边容器对水平桌面的压力比右边容器对水平桌面的压力小，由于两容器底面积相同，则根据P=[图]可知，左边容器对水平桌面的压强也比右边容器对水平桌面的压强小．\n故选 C．\n点评：物体在液体中漂浮时，由$F_{\\text{浮}}=G$我们可以推出物体密度、液体密度、物体体积、排液体积的关系式：[图]$=$[图]，该关系式在很多浮力题型中会经常用到，要掌握这个关系式；在分析液体压强、压力时，一般是先分析压强再分析压力；在分析固体压强、压力时，一般是先分析压力再分析压强．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_ST/images0.png",
+      "local": "images/d6/d62ef04ef785434bdc257a141c057efc20866363.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/0.png",
+      "local": "images/50/50dda2fa9cbb27d51d9939260e4b9ea931082bb7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/1.png",
+      "local": "images/13/130af432900c00208aba599083b2653e5ba46592.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/2.png",
+      "local": "images/7d/7d02319b4a81c1f2f326fd982eee6dad5397f5d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/3.png",
+      "local": "images/f0/f0d2ee4577dc026a4687d36bb937a03f910e008e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/4.png",
+      "local": "images/7e/7e10055ec507262c4f9b87df9296cc90093b8534.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/5.png",
+      "local": "images/f8/f8da20e3b6f213111e15c1da9da636425b3450de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311010795566252/SYS201310231101079556625000_DA/6.png",
+      "local": "images/4a/4ab04a6c108596610d0c804255d8cb4c580c48ad.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4a4b9e6d1ab799eac9304e5408c417fa",
+  "textHash": "e7b197cdae74f3844ae6",
+  "crawledAt": "2026-12-11T13:50:00.275Z"
+}

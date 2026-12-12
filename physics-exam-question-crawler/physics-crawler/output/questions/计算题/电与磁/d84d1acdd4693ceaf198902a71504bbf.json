@@ -1,0 +1,97 @@
+{
+  "id": "d84d1acdd4693ceaf198902a71504bbf",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电与磁",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年北京市房山区中考一模物理试卷（带解析）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图甲所示，B是一个固定支架，由立柱和两侧装有定滑轮的水平横梁组成，物体M在横梁上可左右移动，M的左端用钢绳跨过定滑轮与电动机相连，右端用钢绳跨过定滑轮与滑轮组相连，滑轮组下挂一实心物体A，其密度$\\rho _{Ａ}=5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，体积$V_{A}=0.024\\,\\mathrm{m^{3}}$。当电动机不工作时（可视电动机对钢绳无拉力作用），将物体A浸没在水中，物体A可以通过滑轮组拉着物体M向右匀速运动；当电动机用一个竖直向下的力$\\mathrm{F_{1}}$拉钢绳时，物体A在水面下以速度υ$_{1}=0.1\\,\\mathrm{m/s}$匀速上升，滑轮组的机械效率为$\\eta _{1}$；当物体A完全露出水面后，电动机用力$\\mathrm{F_{2}}$拉钢绳，物体A匀速上升，滑轮组的机械效率为$\\eta _{2}$。在以上过程中，电动机对钢绳的拉力的大小随物体A上升高度的关系如图乙所示，电动机以$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$拉钢绳时的功率始终为P。（不计钢绳的质量、滑轮与轴的摩擦、水对物体的阻力。取g $=10\\,\\mathrm{N/kg}$）<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/62/6/nj3sw.png\"><br>求： <br>（1）滑轮组的机械效率$\\eta _{1}$：$\\eta _{2}$（7分）<br>（2）电动机的功率P</p>",
+  "options": [],
+  "answer": "<i></i>",
+  "analysis": "<p>解析<i>试题分析：（1）知道物体的体积和密度，利用重力公式和密度公式求物体所受重力；利用阿基米德原理求浸没水中受到的浮力；<br>①当电动机不工作时，将物体A浸没在水中，则摩擦力$f=F_{A}$，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/49/9/1t0af3.png\"><br>②当电动机用一个竖直向下的力$\\mathrm{F_{1}}$拉钢绳时，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/0b/4/1r8iz2.png\"><br>③当物体A完全露出水面后，电动机用力$\\mathrm{F_{2}}$拉钢绳，物体A匀速上升，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/bf/7/ogxd32.png\">，<br>由图乙可知：<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/5/uqyup1.png\">，据此求出动滑轮总重$G_{\\text{动}}$，代入①中求得摩擦力大小，<br>当电动机用一个竖直向下的力$\\mathrm{F_{1}}$拉钢绳时，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/35/6/kckgc.png\">；当物体A完全露出水面后，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/4f/e/82nd11.png\">。据此可求<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d9/6/16ddr2.png\">；<br>（2）求出了动滑轮总重，利用<img src=\"https://thumb.zyjl.cn/pic5/tikupic/0b/4/1r8iz2.png\">求拉力$\\mathrm{F_{1}}$，求出拉力端移动的速度，利用$P=Fv$求电动机的输出功率。<br>三种状态的受力分析如图所示<br>$_{}$<br>（1） 物体所受重力$G_{A}=\\rho _{A}gV_{A}=$……$=1200\\,\\mathrm{N}$<br>物体所受浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{A}=$……$=240\\,\\mathrm{N}$<br>由图①可得，$f=F_{A}$，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/fe/0/1icsf4.png\"><br>由图②可得 <img src=\"https://thumb.zyjl.cn/pic5/tikupic/3b/0/1nfty3.png\"><br>由图③可得 <img src=\"https://thumb.zyjl.cn/pic5/tikupic/cd/a/fnidb1.png\"><br>由图乙可知：<img src=\"https://thumb.zyjl.cn/pic5/tikupic/70/d/9ys3i2.png\"><br>解之：$G_{\\text{动}}=120\\,\\mathrm{N}$ <img src=\"https://thumb.zyjl.cn/pic5/tikupic/46/e/17ngq3.png\">$=216\\,\\mathrm{N}$<br>效率$\\eta _{1}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/cb/b/1cems2.png\">； $\\eta _{2}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/3b/3/1nqmx3.png\">。 解之<img src=\"https://thumb.zyjl.cn/pic5/tikupic/1e/9/1wccd4.png\"><br>（2）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/3b/0/1nfty3.png\">$=$……$=432\\,\\mathrm{N}$<br>所以电动机的输出功率$P=F_{1}\\times 5$υ$_{1}=$……$=216\\,\\mathrm{W}$<br>考点：本题为力学综合题，考查了学生对重力公式、密度公式、阿基米德原理、效率公式、功率公式的掌握和运用。<br>点评：此题为力学综合题，考查了学生对重力公式、密度公式、阿基米德原理、效率公式、功率公式的掌握和运用，做好三种情况下的受力分析得出相关关系式是本题的关键。</i></p>",
+  "answerIsImage": true,
+  "stemText": "如图甲所示，B是一个固定支架，由立柱和两侧装有定滑轮的水平横梁组成，物体M在横梁上可左右移动，M的左端用钢绳跨过定滑轮与电动机相连，右端用钢绳跨过定滑轮与滑轮组相连，滑轮组下挂一实心物体A，其密度$\\rho _{Ａ}=5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，体积$V_{A}=0.024\\,\\mathrm{m^{3}}$。当电动机不工作时（可视电动机对钢绳无拉力作用），将物体A浸没在水中，物体A可以通过滑轮组拉着物体M向右匀速运动；当电动机用一个竖直向下的力$\\mathrm{F_{1}}$拉钢绳时，物体A在水面下以速度υ$_{1}=0.1\\,\\mathrm{m/s}$匀速上升，滑轮组的机械效率为$\\eta _{1}$；当物体A完全露出水面后，电动机用力$\\mathrm{F_{2}}$拉钢绳，物体A匀速上升，滑轮组的机械效率为$\\eta _{2}$。在以上过程中，电动机对钢绳的拉力的大小随物体A上升高度的关系如图乙所示，电动机以$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$拉钢绳时的功率始终为P。（不计钢绳的质量、滑轮与轴的摩擦、水对物体的阻力。取g $=10\\,\\mathrm{N/kg}$）\n[图]\n求： \n（1）滑轮组的机械效率$\\eta _{1}$：$\\eta _{2}$（7分）\n（2）电动机的功率P",
+  "answerText": "解析试题分析：（1）知道物体的体积和密度，利用重力公式和密度公式求物体所受重力；利用阿基米德原理求浸没水中受到的浮力；\n①当电动机不工作时，将物体A浸没在水中，则摩擦力$f=F_{A}$，[图]\n②当电动机用一个竖直向下的力$\\mathrm{F_{1}}$拉钢绳时，[图]\n③当物体A完全露出水面后，电动机用力$\\mathrm{F_{2}}$拉钢绳，物体A匀速上升，[图]，\n由图乙可知：[图]，据此求出动滑轮总重$G_{\\text{动}}$，代入①中求得摩擦力大小，\n当电动机用一个竖直向下的力$\\mathrm{F_{1}}$拉钢绳时，[图]；当物体A完全露出水面后，[图]。据此可求[图]；\n（2）求出了动滑轮总重，利用[图]求拉力$\\mathrm{F_{1}}$，求出拉力端移动的速度，利用$P=Fv$求电动机的输出功率。\n三种状态的受力分析如图所示\n$_{}$\n（1） 物体所受重力$G_{A}=\\rho _{A}gV_{A}=$……$=1200\\,\\mathrm{N}$\n物体所受浮力$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{A}=$……$=240\\,\\mathrm{N}$\n由图①可得，$f=F_{A}$，[图]\n由图②可得 [图]\n由图③可得 [图]\n由图乙可知：[图]\n解之：$G_{\\text{动}}=120\\,\\mathrm{N}$ [图]$=216\\,\\mathrm{N}$\n效率$\\eta _{1}=$[图]； $\\eta _{2}=$[图]。 解之[图]\n（2）[图]$=$……$=432\\,\\mathrm{N}$\n所以电动机的输出功率$P=F_{1}\\times 5$υ$_{1}=$……$=216\\,\\mathrm{W}$\n考点：本题为力学综合题，考查了学生对重力公式、密度公式、阿基米德原理、效率公式、功率公式的掌握和运用。\n点评：此题为力学综合题，考查了学生对重力公式、密度公式、阿基米德原理、效率公式、功率公式的掌握和运用，做好三种情况下的受力分析得出相关关系式是本题的关键。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/62/6/nj3sw.png",
+      "local": "images/d0/d04ba6bfcfc4ef4ee93597338a550508ff9acc50.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/49/9/1t0af3.png",
+      "local": "images/bd/bdafa8bea5df828a792e39d832d4e4c5c541ab3a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/0b/4/1r8iz2.png",
+      "local": "images/ea/ea889988d6387f8e7daf6fbdab7a670f3eaad735.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/bf/7/ogxd32.png",
+      "local": "images/4c/4c9153571d1256dce4209cfaa6727b88638a4dd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/87/5/uqyup1.png",
+      "local": "images/f4/f431ef717662420b9cd3b9457286422dd8e51193.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/35/6/kckgc.png",
+      "local": "images/e8/e8fba9a69f38bd89f0bac98a913d74a9f635844c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/4f/e/82nd11.png",
+      "local": "images/30/30a9f741680131ea0dac7bf848d4dc307d06000c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d9/6/16ddr2.png",
+      "local": "images/f4/f4476f43914c3e4a9497e9e289a83995fb134b60.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ca/e/1payn3.png",
+      "local": "images/ed/edff3a7d708c612bf2bd12ab768c196cc30877c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/fe/0/1icsf4.png",
+      "local": "images/06/068f1422a9875727f4f6387f19ba3561cb67fbfb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/3b/0/1nfty3.png",
+      "local": "images/09/097b22bb386f695ad55c60ef37f1a8572b3cac64.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/cd/a/fnidb1.png",
+      "local": "images/ac/ac81661c52aa84f9e6e799be0e91e9aee12000a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/70/d/9ys3i2.png",
+      "local": "images/3f/3f69a742c8219fa7a84ffdd6748d13ebcade29c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/46/e/17ngq3.png",
+      "local": "images/eb/eb633a0a4b37711c10b4ed042db1e79ab4342235.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/cb/b/1cems2.png",
+      "local": "images/4a/4a9a592a60007d5d4e980b0f845eb11013f2b2dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/3b/3/1nqmx3.png",
+      "local": "images/d8/d8ab013467c94bedb163c47c43663a8835a8554d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/1e/9/1wccd4.png",
+      "local": "images/8a/8a0dd8c73a60edf573f44ea21e19d76dec6e0f48.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d84d1acdd4693ceaf198902a71504bbf",
+  "textHash": "148ae48b5e12a72b5cd8",
+  "crawledAt": "2026-12-12T09:35:20.186Z"
+}

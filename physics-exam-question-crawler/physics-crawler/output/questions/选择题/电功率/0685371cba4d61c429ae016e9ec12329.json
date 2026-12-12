@@ -1,0 +1,45 @@
+{
+  "id": "0685371cba4d61c429ae016e9ec12329",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>普通家用灯泡的电流最接近于 </p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "0．$2\\,\\mathrm{A}$"
+    },
+    {
+      "label": "B",
+      "html": "0．$02\\,\\mathrm{A}$"
+    },
+    {
+      "label": "C",
+      "html": "$2\\,\\mathrm{A}$"
+    },
+    {
+      "label": "D",
+      "html": "$20\\,\\mathrm{A}$"
+    }
+  ],
+  "answer": "A",
+  "analysis": "试题分析：灯泡的电流我们比较陌生，但我们对灯泡的功率大小是比较熟悉的。所以解答此题应该根据$P=UI$分别算出四个选项的电功率，然后看哪个更接近实际情况。<br>家庭电路电压是$220\\,\\mathrm{V}$<br>A、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=44\\,\\mathrm{W}$，比较接近实际情况，故A正确；<br>B、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 0.02\\,\\mathrm{A}=4.4\\,\\mathrm{W}$，此功率太小了，显然不是普通家用灯泡的电功率，故B错；<br>C、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=440\\,\\mathrm{W}$，此功率太大了，显然不是普通家用灯泡的电功率，故C错；<br>D、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 20\\,\\mathrm{A}=4400\\,\\mathrm{W}$，此功率就更大了，显然不是普通家用灯泡的电功率，故D错。<br>故选 A。<br>考点：此题考查的是普通家用灯泡的电流估测。<br>点评：解答此题可根据公式将一个我们不熟悉的物理量单位转化成我们生活中比较熟悉、经常会说到的一些物理量单位。",
+  "answerIsImage": false,
+  "stemText": "普通家用灯泡的电流最接近于",
+  "answerText": "A 试题分析：灯泡的电流我们比较陌生，但我们对灯泡的功率大小是比较熟悉的。所以解答此题应该根据$P=UI$分别算出四个选项的电功率，然后看哪个更接近实际情况。\n家庭电路电压是$220\\,\\mathrm{V}$\nA、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=44\\,\\mathrm{W}$，比较接近实际情况，故A正确；\nB、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 0.02\\,\\mathrm{A}=4.4\\,\\mathrm{W}$，此功率太小了，显然不是普通家用灯泡的电功率，故B错；\nC、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=440\\,\\mathrm{W}$，此功率太大了，显然不是普通家用灯泡的电功率，故C错；\nD、由$P=UI$得：$P=220\\,\\mathrm{V}\\times 20\\,\\mathrm{A}=4400\\,\\mathrm{W}$，此功率就更大了，显然不是普通家用灯泡的电功率，故D错。\n故选 A。\n考点：此题考查的是普通家用灯泡的电流估测。\n点评：解答此题可根据公式将一个我们不熟悉的物理量单位转化成我们生活中比较熟悉、经常会说到的一些物理量单位。",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0685371cba4d61c429ae016e9ec12329",
+  "textHash": "8adab6738a9317dbe177",
+  "crawledAt": "2026-12-12T09:59:04.137Z"
+}

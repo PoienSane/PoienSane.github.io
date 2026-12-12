@@ -1,0 +1,45 @@
+{
+  "id": "96c43e6e4587f241d15ab371842a6a08",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年浙江省杭州市江南实验学校九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "浙江",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "现有两个阻值不等的未知电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$，为了分辨它们的阻值大小，几个同学分别设计了如图所示的四种电路，其中不可行的是（电源电压末知）（ ）<br>A．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images0.png\"><br>B．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images1.png\"><br>C．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images2.png\"><br>D．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images3.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>首先分析各选项电路图的连接方式，然后根据欧姆定律判断图中的电压表和电流表能否反应电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的阻值大小．<br><em>解答：</em>解：A、两电阻并联在电路中，根据欧姆定律和并联电路电压规律可知电阻越大，通过电阻的电流越小．故A可行．<br>B、两电阻串联在电路中，根据欧姆定律和串联电路电压规律可知电阻越大，电阻两端的电压越大．故B可行．<br>C、两电阻并联，当只闭合$\\mathrm{S_{1}}$时，电流表测量$\\mathrm{R_{1}}$中的电流，再闭合开关$\\mathrm{S_{2}}$时，电流表测量$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$中的总电流，根据并联电路干路电流等于各支路电流之和可以确定电阻的大小，故C可行；<br>D、将开关拨到位置1或位置2时，有种情况电压表的接线柱接反了，无法测量电压，故D不行．<br>故选D．<br><em>点评：</em>本题考查学生根据欧姆定律正确设计电路图判断电阻大小的能力，要对串联电路和并联电路的特点牢固掌握．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "现有两个阻值不等的未知电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$，为了分辨它们的阻值大小，几个同学分别设计了如图所示的四种电路，其中不可行的是（电源电压末知）（ ）\nA．[图]\nB．[图]\nC．[图]\nD．[图]",
+  "answerText": "分析：首先分析各选项电路图的连接方式，然后根据欧姆定律判断图中的电压表和电流表能否反应电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的阻值大小．\n解答：解：A、两电阻并联在电路中，根据欧姆定律和并联电路电压规律可知电阻越大，通过电阻的电流越小．故A可行．\nB、两电阻串联在电路中，根据欧姆定律和串联电路电压规律可知电阻越大，电阻两端的电压越大．故B可行．\nC、两电阻并联，当只闭合$\\mathrm{S_{1}}$时，电流表测量$\\mathrm{R_{1}}$中的电流，再闭合开关$\\mathrm{S_{2}}$时，电流表测量$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$中的总电流，根据并联电路干路电流等于各支路电流之和可以确定电阻的大小，故C可行；\nD、将开关拨到位置1或位置2时，有种情况电压表的接线柱接反了，无法测量电压，故D不行．\n故选D．\n点评：本题考查学生根据欧姆定律正确设计电路图判断电阻大小的能力，要对串联电路和并联电路的特点牢固掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images0.png",
+      "local": "images/19/19bb02d6babf7eaff606d199f18e17d26c88887e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images1.png",
+      "local": "images/d2/d2de7c4717ecf7f4a5d142171aa8c53f8eeb6083.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images2.png",
+      "local": "images/f9/f952557800fb2468be7b1ad94f7cb0732220b824.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461796582/SYS201311041808514617965017_ST/images3.png",
+      "local": "images/36/3608c3cec4ccfdf9460927182881110d69cf5f5c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_96c43e6e4587f241d15ab371842a6a08",
+  "textHash": "2b34176e31d2a9fe6897",
+  "crawledAt": "2026-12-11T13:53:34.926Z"
+}

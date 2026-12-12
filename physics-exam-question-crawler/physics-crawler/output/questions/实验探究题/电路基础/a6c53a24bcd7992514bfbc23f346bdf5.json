@@ -1,0 +1,41 @@
+{
+  "id": "a6c53a24bcd7992514bfbc23f346bdf5",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，宇航牌YH-X50-3电饭煲的简化电路图．R是发热盘，L1、、L2中一个是保温指示灯，另一个是煮饭指示灯．R1、R2是指示灯的保护电阻，R3是熔断器．S2由中心磁钢和煮饭按钮组成的磁控开关，开始煮饭时，按下煮饭按钮，中心磁钢使其吸合，温度升高到约$103^\\circ\\mathrm{C}$（饭熟水干）后磁钢失去磁性，在弹簧的作用下，磁控开关自动断开，断开后不能自动闭合．S1是一热敏电阻控制的温控开关，温度高于$80^\\circ\\mathrm{C}$自动断开，低于$80^\\circ\\mathrm{C}$自动闭合．（电饭煲工作时，指示灯、保护电阻消耗的电能相对于发热盘而言很小可以忽略）</p></strong><p>角角牌的铭牌如表所示</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/c2387bdc/SYS201712301452309207236656_ST/SYS201712301452309207236656_ST.001.png\" width=\"294\" height=\"119\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/c2387bdc/SYS201712301452309207236656_ST/SYS201712301452309207236656_ST.002.png\" width=\"109\" height=\"118\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/c2387bdc/SYS201712301452309207236656_ST/SYS201712301452309207236656_ST.003.png\" width=\"212\" height=\"179\"></p><p>请你回答问题：</p><p>（1）如果请你为这种电饭煲配备一个三脚插头，应该将电路图中的A接到插头的________脚，C接到插头的________脚上．</p><p>（2）如果用红色表示正在对水加热，绿色表示保温，指示灯L1应该为_______色．</p><p>（3）为测量电饭煲的电热转换效率，小丽同学在家长的配合下，在电饭煲中盛有$1\\,\\mathrm{L}$的水，用温度计测出水的温度为$12^\\circ\\mathrm{C}$，按下煮饭按钮后$10\\,\\mathrm{min}$水沸腾．它的电热转换效率约是多大_____________？</p><p>（4）假如在第（4）问中，小丽只将电源接通，没有按煮饭按钮，$10\\,\\mathrm{min}$后水的温度是多高？简述其中的奥密_______________。</p>",
+  "options": [],
+  "answer": "丙 甲 绿 70% $80^\\circ\\mathrm{C}$．当水温低于$80^\\circ\\mathrm{C}$时，温控开关自动闭合对水加热，高于$80^\\circ\\mathrm{C}$时，温控开关自动断开，停止对水加热．故水温只能升高到$80^\\circ\\mathrm{C}$．",
+  "analysis": "【解析】（1）A接的是零线，B接的是火线，C是接地线．所以A接丙脚，C接甲脚；（2）煮饭时S2闭合电路中R2、L2工作，L2是煮饭指示灯，故L1应该是保温灯，所以是绿色的；（3）水吸收的热量为：$Q=cm\\Delta t=c\\rho V\\Delta t=4200\\,\\mathrm{J/kg}^\\circ\\mathrm{C}\\times 103\\,\\mathrm{kg/m}3\\times 10-3\\,\\mathrm{m}3\\times$（$100^\\circ\\mathrm{C}-12^\\circ\\mathrm{C}$）$=3.696\\times 105\\,\\mathrm{J}$；消耗的电能为：$W=Pt=880\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=5.28\\times 105\\,\\mathrm{J}$，电热转换效率$\\eta$＝$Q/W$＝$3.696\\times 105\\,\\mathrm{J}/5.28\\times 105\\,\\mathrm{J}$＝70%；（4）当水温低于$80^\\circ\\mathrm{C}$时，温控开关自动闭合对水加热，高于$80^\\circ\\mathrm{C}$时，温控开关自动断开，停止对水加热．故水温只能升高到$80^\\circ\\mathrm{C}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，宇航牌YH-X50-3电饭煲的简化电路图．R是发热盘，L1、、L2中一个是保温指示灯，另一个是煮饭指示灯．R1、R2是指示灯的保护电阻，R3是熔断器．S2由中心磁钢和煮饭按钮组成的磁控开关，开始煮饭时，按下煮饭按钮，中心磁钢使其吸合，温度升高到约$103^\\circ\\mathrm{C}$（饭熟水干）后磁钢失去磁性，在弹簧的作用下，磁控开关自动断开，断开后不能自动闭合．S1是一热敏电阻控制的温控开关，温度高于$80^\\circ\\mathrm{C}$自动断开，低于$80^\\circ\\mathrm{C}$自动闭合．（电饭煲工作时，指示灯、保护电阻消耗的电能相对于发热盘而言很小可以忽略）\n角角牌的铭牌如表所示\n[图][图][图]\n请你回答问题：\n（1）如果请你为这种电饭煲配备一个三脚插头，应该将电路图中的A接到插头的________脚，C接到插头的________脚上．\n（2）如果用红色表示正在对水加热，绿色表示保温，指示灯L1应该为_______色．\n（3）为测量电饭煲的电热转换效率，小丽同学在家长的配合下，在电饭煲中盛有$1\\,\\mathrm{L}$的水，用温度计测出水的温度为$12^\\circ\\mathrm{C}$，按下煮饭按钮后$10\\,\\mathrm{min}$水沸腾．它的电热转换效率约是多大_____________？\n（4）假如在第（4）问中，小丽只将电源接通，没有按煮饭按钮，$10\\,\\mathrm{min}$后水的温度是多高？简述其中的奥密_______________。",
+  "answerText": "丙 甲 绿 70% $80^\\circ\\mathrm{C}$．当水温低于$80^\\circ\\mathrm{C}$时，温控开关自动闭合对水加热，高于$80^\\circ\\mathrm{C}$时，温控开关自动断开，停止对水加热．故水温只能升高到$80^\\circ\\mathrm{C}$． 【解析】（1）A接的是零线，B接的是火线，C是接地线．所以A接丙脚，C接甲脚；（2）煮饭时S2闭合电路中R2、L2工作，L2是煮饭指示灯，故L1应该是保温灯，所以是绿色的；（3）水吸收的热量为：$Q=cm\\Delta t=c\\rho V\\Delta t=4200\\,\\mathrm{J/kg}^\\circ\\mathrm{C}\\times 103\\,\\mathrm{kg/m}3\\times 10-3\\,\\mathrm{m}3\\times$（$100^\\circ\\mathrm{C}-12^\\circ\\mathrm{C}$）$=3.696\\times 105\\,\\mathrm{J}$；消耗的电能为：$W=Pt=880\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=5.28\\times 105\\,\\mathrm{J}$，电热转换效率$\\eta$＝$Q/W$＝$3.696\\times 105\\,\\mathrm{J}/5.28\\times 105\\,\\mathrm{J}$＝70%；（4）当水温低于$80^\\circ\\mathrm{C}$时，温控开关自动闭合对水加热，高于$80^\\circ\\mathrm{C}$时，温控开关自动断开，停止对水加热．故水温只能升高到$80^\\circ\\mathrm{C}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/c2387bdc/SYS201712301452309207236656_ST/SYS201712301452309207236656_ST.001.png",
+      "local": "images/25/25878f43168f9b5dc2d47d6e9ebf418a33194518.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/c2387bdc/SYS201712301452309207236656_ST/SYS201712301452309207236656_ST.002.png",
+      "local": "images/5a/5a926b4252e7aa53172199ea2c06f22a5f6897b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/c2387bdc/SYS201712301452309207236656_ST/SYS201712301452309207236656_ST.003.png",
+      "local": "images/ad/adba12785c158fb1d9df97dad856b910e9e21bfa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a6c53a24bcd7992514bfbc23f346bdf5",
+  "textHash": "614caa0d67dd396a02fa",
+  "crawledAt": "2026-12-11T14:03:43.460Z"
+}

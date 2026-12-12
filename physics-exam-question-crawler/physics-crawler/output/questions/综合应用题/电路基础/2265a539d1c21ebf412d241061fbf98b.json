@@ -1,0 +1,105 @@
+{
+  "id": "2265a539d1c21ebf412d241061fbf98b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年上海市黄浦区中考物理二模试卷（解析版）",
+  "year": "2010",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "在如图所示的电路中，电源电压保持不变，电流表的量程分别为0～0.6安和0～3安，电压表的量程分别为0～3伏和0～15伏，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的阻值分别为24欧和120欧．求：<br>（1）当只闭合电键$\\mathrm{S_{1}}$时，电压表示数为12伏，求电流表的示数．<br>（2）当只闭合电键$\\mathrm{S_{3}}$时，电阻 $\\mathrm{R_{2}}$消耗的电功率$\\mathrm{P_{2}}$．<br>（3）现用阻值不同的电阻$\\mathrm{R_{3}}$替换$\\mathrm{R_{2}}$，替换后要求：通过控制电键的断开或闭合，使电流 表或电压表的示数分别能达到某个量程的最大值，且两个电阻都有电流通过，请通过计算求出符合上述要求的所有可能的定值电阻 $\\mathrm{R_{3}}$的阻值．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）分析电路图，只闭合$\\mathrm{S_{1}}$时，如甲图，电路中只有$\\mathrm{R_{1}}$，知道电压表的示数（$\\mathrm{R_{1}}$两端的电压），利用欧姆定律求通过$\\mathrm{R_{1}}$的电流（电流表的示数）；<br>（2）分析电路图，只闭合$\\mathrm{S_{3}}$时，如乙图，电路中只有$\\mathrm{R_{2}}$，知道电源电压和$\\mathrm{R_{2}}$的阻值，利用欧姆定律和电功率公式求$\\mathrm{R_{2}}$消耗的电功率；<br>（3）电路中电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$同时都有电流通过：①只闭合电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联，如图丙；②只断开电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联，如图丁．根据达到电压表或电流表最大量程、且两个电阻都有电流通过，求出$\\mathrm{R_{3}}$的阻值．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/images0.png\">解：（1）只闭合$\\mathrm{S_{1}}$时，如甲图，电路中只有$\\mathrm{R_{1}}$，$U=U_{1}=12\\,\\mathrm{V}$，<br>$I=I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/1.png\">$=0.5\\,\\mathrm{A}$，<br>（2）只闭合$\\mathrm{S_{3}}$时，如乙图，电路中只有$\\mathrm{R_{2}}$，<br>$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/3.png\">$=0.1\\,\\mathrm{A}$，<br>$P_{2}=UI_{2}=12\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=1.2\\,\\mathrm{W}$；<br>（3）电路中电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$同时都有电流通过：①只闭合电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联；②只断开电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联．<br>①当电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联时，如丙图，<br>因为$I_{max}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/5.png\">$=0.5$安，所以电流达不到电流表两个量程的最大值；<br>因为电源电压$U=12$伏，所以电压$\\mathrm{U_{1}}$达不到电压表0～15伏量程的最大值．<br>当$U_{1}=3$伏时，达到电压表0～3伏量程的最大值．<br>$U_{3}=U-U_{1}=12\\,\\mathrm{V}-3\\,\\mathrm{V}=9\\,\\mathrm{V}$，<br>此时电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/7.png\">$=0.125\\,\\mathrm{A}$，<br>$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/9.png\">$=72\\,\\mathrm{\\Omega }$；<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/images11.png\"><br>②当电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联时，如丁图，<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/11.png\">$=0.5\\,\\mathrm{A}$，<br>当$I=3\\,\\mathrm{A}$时，达到电流表0～3安的量程的最大值，<br>$I_{3}=I-I_{1}=3\\,\\mathrm{A}-0.5\\,\\mathrm{A}=2.5\\,\\mathrm{A}$，<br>$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/13.png\">$=4.8\\,\\mathrm{\\Omega }$；<br>因为电源电压$U=12$伏，所以电压$\\mathrm{U_{1}}$达不到电压表0～15伏量程的最大值．<br>当$I=0.6$安时，达到电流表0～0.6安量程的最大值．<br>$I_{3}=I-I_{1}=0.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，<br>$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/14.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/15.png\">$=120\\,\\mathrm{\\Omega }=R_{2}$（不作为替换电阻）；<br>答：（1）当只闭合电键$\\mathrm{S_{1}}$时，电压表示数为12伏，电流表的示数为$0.5\\,\\mathrm{A}$；<br>（2）当只闭合电键$\\mathrm{S_{3}}$时，电阻 $\\mathrm{R_{2}}$消耗的电功率为$1.2\\,\\mathrm{W}$；<br>（3）符合上述要求可能的定值电阻$\\mathrm{R_{3}}$的阻值为$72\\,\\mathrm{\\Omega }$、$4.8\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题关键：一是根据开关开闭画出等效电路图帮助分析，二是灵活运用欧姆定律和串并联电路的特点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电源电压保持不变，电流表的量程分别为0～0.6安和0～3安，电压表的量程分别为0～3伏和0～15伏，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的阻值分别为24欧和120欧．求：\n（1）当只闭合电键$\\mathrm{S_{1}}$时，电压表示数为12伏，求电流表的示数．\n（2）当只闭合电键$\\mathrm{S_{3}}$时，电阻 $\\mathrm{R_{2}}$消耗的电功率$\\mathrm{P_{2}}$．\n（3）现用阻值不同的电阻$\\mathrm{R_{3}}$替换$\\mathrm{R_{2}}$，替换后要求：通过控制电键的断开或闭合，使电流 表或电压表的示数分别能达到某个量程的最大值，且两个电阻都有电流通过，请通过计算求出符合上述要求的所有可能的定值电阻 $\\mathrm{R_{3}}$的阻值．\n[图]",
+  "answerText": "分析：（1）分析电路图，只闭合$\\mathrm{S_{1}}$时，如甲图，电路中只有$\\mathrm{R_{1}}$，知道电压表的示数（$\\mathrm{R_{1}}$两端的电压），利用欧姆定律求通过$\\mathrm{R_{1}}$的电流（电流表的示数）；\n（2）分析电路图，只闭合$\\mathrm{S_{3}}$时，如乙图，电路中只有$\\mathrm{R_{2}}$，知道电源电压和$\\mathrm{R_{2}}$的阻值，利用欧姆定律和电功率公式求$\\mathrm{R_{2}}$消耗的电功率；\n（3）电路中电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$同时都有电流通过：①只闭合电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联，如图丙；②只断开电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联，如图丁．根据达到电压表或电流表最大量程、且两个电阻都有电流通过，求出$\\mathrm{R_{3}}$的阻值．\n解答：[图]解：（1）只闭合$\\mathrm{S_{1}}$时，如甲图，电路中只有$\\mathrm{R_{1}}$，$U=U_{1}=12\\,\\mathrm{V}$，\n$I=I_{1}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n（2）只闭合$\\mathrm{S_{3}}$时，如乙图，电路中只有$\\mathrm{R_{2}}$，\n$I_{2}=$[图]$=$[图]$=0.1\\,\\mathrm{A}$，\n$P_{2}=UI_{2}=12\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=1.2\\,\\mathrm{W}$；\n（3）电路中电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$同时都有电流通过：①只闭合电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联；②只断开电键$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联．\n①当电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联时，如丙图，\n因为$I_{max}=$[图]$=$[图]$=0.5$安，所以电流达不到电流表两个量程的最大值；\n因为电源电压$U=12$伏，所以电压$\\mathrm{U_{1}}$达不到电压表0～15伏量程的最大值．\n当$U_{1}=3$伏时，达到电压表0～3伏量程的最大值．\n$U_{3}=U-U_{1}=12\\,\\mathrm{V}-3\\,\\mathrm{V}=9\\,\\mathrm{V}$，\n此时电路中的电流：\nI=[图]$=$[图]$=0.125\\,\\mathrm{A}$，\n$R_{3}=$[图]$=$[图]$=72\\,\\mathrm{\\Omega }$；[图]\n②当电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$并联时，如丁图，\n$I_{1}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n当$I=3\\,\\mathrm{A}$时，达到电流表0～3安的量程的最大值，\n$I_{3}=I-I_{1}=3\\,\\mathrm{A}-0.5\\,\\mathrm{A}=2.5\\,\\mathrm{A}$，\n$R_{3}=$[图]$=$[图]$=4.8\\,\\mathrm{\\Omega }$；\n因为电源电压$U=12$伏，所以电压$\\mathrm{U_{1}}$达不到电压表0～15伏量程的最大值．\n当$I=0.6$安时，达到电流表0～0.6安量程的最大值．\n$I_{3}=I-I_{1}=0.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，\n$R_{3}=$[图]$=$[图]$=120\\,\\mathrm{\\Omega }=R_{2}$（不作为替换电阻）；\n答：（1）当只闭合电键$\\mathrm{S_{1}}$时，电压表示数为12伏，电流表的示数为$0.5\\,\\mathrm{A}$；\n（2）当只闭合电键$\\mathrm{S_{3}}$时，电阻 $\\mathrm{R_{2}}$消耗的电功率为$1.2\\,\\mathrm{W}$；\n（3）符合上述要求可能的定值电阻$\\mathrm{R_{3}}$的阻值为$72\\,\\mathrm{\\Omega }$、$4.8\\,\\mathrm{\\Omega }$．\n点评：本题关键：一是根据开关开闭画出等效电路图帮助分析，二是灵活运用欧姆定律和串并联电路的特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_ST/images0.png",
+      "local": "images/c6/c63e6760e3841c8a2042f66e7c999ab9983fca3c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/images0.png",
+      "local": "images/b9/b9054c820f904769d9a0e9dbf5a30d62380e587f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/0.png",
+      "local": "images/4f/4f04980039f5e04292defa66b427c7d220a927bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/1.png",
+      "local": "images/0f/0f15bc181f002ebaecc2eddd6884dc40031a2a31.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/2.png",
+      "local": "images/10/10bc9906338faac93464e61885038103f1e3349d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/3.png",
+      "local": "images/8f/8faa1328f508457e7b49e836dd21491020c50c1f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/4.png",
+      "local": "images/a1/a166735299f397d70599e12b82a3006bd853d604.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/5.png",
+      "local": "images/1d/1d1918e355b4b1b992e5cf6426c70d183c1b5510.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/6.png",
+      "local": "images/bd/bd1b938a6f5503b67d519d1bb692869b306c6b6e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/7.png",
+      "local": "images/12/12a25da46b6d160c3f3808e2a322ce15b3ecaa9f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/8.png",
+      "local": "images/df/df500cf5d3dce003920e96508366e1ef7801bb17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/9.png",
+      "local": "images/03/0363b1ff3376a631e73d69805ef739f74178dddf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/images11.png",
+      "local": "images/a3/a31da2cbd0343c1e960ba5a0642bc54d65c79c2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/10.png",
+      "local": "images/44/446679708d16c5f9ada420a54abe69b0d5c1943d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/11.png",
+      "local": "images/d3/d3b4c7b55e78074b42d2bd1b4d3e100174485353.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/12.png",
+      "local": "images/18/18d2da8721492887bbf8ebb2bdbbd171e61ec6f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/13.png",
+      "local": "images/2c/2c934d51751781226617a9532f2c64761c58145e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/14.png",
+      "local": "images/f2/f2de8a4e6809109ac62b3e0fa0a6dd872d152963.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828618585/SYS201310240906382861858021_DA/15.png",
+      "local": "images/d0/d01b4eaa70d8c9b781122fc90dd781ae422029ef.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 85,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2265a539d1c21ebf412d241061fbf98b",
+  "textHash": "9b4ceb0ed4d1de90950b",
+  "crawledAt": "2026-12-12T09:26:01.034Z"
+}

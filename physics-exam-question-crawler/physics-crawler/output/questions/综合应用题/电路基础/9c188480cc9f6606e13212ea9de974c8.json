@@ -1,0 +1,33 @@
+{
+  "id": "9c188480cc9f6606e13212ea9de974c8",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "12．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201606/175/7c9f29fc.png\">有一种电炖锅，其简化电路如图所示，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$为发热体，$\\mathrm{R_{0}}$为定值电阻，S为选择开关，$\\mathrm{S_{1}}$为温控开关，选择开关档位转换情况如表所示，自动挡通过温控开关$\\mathrm{S_{1}}$来改变$\\mathrm{R_{2}}$的功率，高温加热时功率为$320\\,\\mathrm{W}$，小功率加热时功率为$100\\,\\mathrm{W}$（忽略温度对电阻的影响）<br><table><tbody><tr><td>选择开关的连接情况</td><td>档位</td><td>功率/W</td></tr><tr><td>S与触点1接触</td><td>保温档</td><td>44</td></tr><tr><td>S与触点2接触</td><td>自动挡</td><td>100/320</td></tr><tr><td>S与触点3接触</td><td>高温档</td><td>320</td></tr></tbody></table>（1）S与触点2接触，温控开关$\\mathrm{S_{1}}$闭合时，电炖锅处于高温加热状态．<br>（2）S与触点1接触，通过$\\mathrm{R_{1}}$的电流是多大？<br>（3）定值电阻$\\mathrm{R_{0}}$的阻值是多大？<br>（4）使用高温档加热时，把$3\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$烧开（1标准大气压下），至少需要多长时间？",
+  "options": [],
+  "answer": "<b>分析</b> （1）由P=$\\frac{{U}^{2}}{R}$可知，电阻越大电功率越小，电热水器处于保温状态，电阻越小电功率越大，电热水器处于加热状态．<br>（2）S与触点1接触，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联接入电路，根据$P=UI$可求得通过$\\mathrm{R_{1}}$的电流；<br>（3）已知S与触点3接触，高温档为$320\\,\\mathrm{W}$，根据P=$\\frac{{U}^{2}}{R}$可求得$\\mathrm{R_{2}}$电阻，S与触点2接触，小功率加热时功率为$100\\,\\mathrm{W}$，根据P=$\\frac{{U}^{2}}{R}$求得$\\mathrm{R_{0}}$与$\\mathrm{R_{2}}$总电阻，然后可知定值电阻$\\mathrm{R_{0}}$的阻值；<br>（4）首先求得水的质量，再根据$Q=cm\\Delta t$求得把$3\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$烧开所消耗的电能，再利用P=$\\frac{W}{t}$可求得至少需要多长时间．</p><p><b>解答</b> 解：（1）当S与触点2接触，$\\mathrm{S_{1}}$断开时，$\\mathrm{R_{0}}$和$\\mathrm{R_{2}}$串联接入电路，此时电路中的总电阻最大，功率变小，电炖锅处于保温状态；<br>当$\\mathrm{S_{1}}$闭合时，电路中只有$\\mathrm{R_{2}}$，此时电路中的总电阻最小，功率最大，电炖锅处于加热状态．<br>（2）S与触点1接触，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联接入电路，$P_{\\text{保温}}=44\\,\\mathrm{W}$，<br>由$P=UI$可得，通过$\\mathrm{R_{1}}$的电流I=$\\frac{{P}_{\\text{保温}}}{U}=\\frac{44W}{220V}=0.2\\,\\mathrm{A}$，<br>（3）当$s_{1}$闭合$\\mathrm{R_{2}}$工作，高温$P=320\\,\\mathrm{W}$，由P=$\\frac{{U}^{2}}{R}$可得，$R_{2}=\\frac{{U}^{2}}{{P}_{\\text{高温}}}=\\frac{{（220V）}^{2}}{320W}=151.25\\,\\mathrm{\\Omega }$，<br>当$s_{1}$断开$\\mathrm{R_{0}}$与$\\mathrm{R_{2}}$串联，此时$\\mathrm{R_{2}}$的功率为$100\\,\\mathrm{W}$，<br>由$P=I^{2}R$得，I=$\\sqrt{\\frac{{P}_{\\text{加热1}}}{{R}_{2}}}=\\sqrt{\\frac{100W}{151.25Ω}}=0.8131\\,\\mathrm{A}$，<br>总电阻：<br>R=$\\frac{U}{I}=\\frac{220V}{0.8131A}=245.97\\,\\mathrm{\\Omega }$，<br>则$R_{0}=245.97\\,\\mathrm{\\Omega }-151.25\\,\\mathrm{\\Omega }=94.72\\,\\mathrm{\\Omega }$，<br>（4）由$\\rho =\\frac{m}{V}$可得，水的质量$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 3\\times 10^{-3}\\,\\mathrm{m^{3}}=3\\,\\mathrm{kg}$，<br>烧开水所消耗的电能$W=Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 3\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=9.45\\times 10^{5}\\,\\mathrm{J}$．<br>由P=$\\frac{W}{t}$可得，t=$\\frac{W}{{P}_{\\text{高温}}}=\\frac{9.45×1{0}^{5}J}{320W}\\approx 2.95\\times 10^{3}\\,\\mathrm{s}$．<br>答：（1）闭合；<br>（2）S与触点1接触，通过$\\mathrm{R_{1}}$的电流是$0.2\\,\\mathrm{A}$；<br>（3）定值电阻$\\mathrm{R_{0}}$的阻值是$94.72\\,\\mathrm{\\Omega }$；<br>（4）使用高温档加热时，把$3\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$烧开（1标准大气压下），至少需要$2.95\\times 10^{3}\\,\\mathrm{s}$时间．</p><p><b>点评</b> 本题考查了电功率公式、吸热公式和电功公式的综合应用，关键是从表格中得出相关的信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "12．[图]有一种电炖锅，其简化电路如图所示，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$为发热体，$\\mathrm{R_{0}}$为定值电阻，S为选择开关，$\\mathrm{S_{1}}$为温控开关，选择开关档位转换情况如表所示，自动挡通过温控开关$\\mathrm{S_{1}}$来改变$\\mathrm{R_{2}}$的功率，高温加热时功率为$320\\,\\mathrm{W}$，小功率加热时功率为$100\\,\\mathrm{W}$（忽略温度对电阻的影响）\n选择开关的连接情况 | 档位 | 功率/W | \nS与触点1接触 | 保温档 | 44 | \nS与触点2接触 | 自动挡 | 100/320 | \nS与触点3接触 | 高温档 | 320 | \n（1）S与触点2接触，温控开关$\\mathrm{S_{1}}$闭合时，电炖锅处于高温加热状态．\n（2）S与触点1接触，通过$\\mathrm{R_{1}}$的电流是多大？\n（3）定值电阻$\\mathrm{R_{0}}$的阻值是多大？\n（4）使用高温档加热时，把$3\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$烧开（1标准大气压下），至少需要多长时间？",
+  "answerText": "分析 （1）由P=$\\frac{{U}^{2}}{R}$可知，电阻越大电功率越小，电热水器处于保温状态，电阻越小电功率越大，电热水器处于加热状态．\n（2）S与触点1接触，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联接入电路，根据$P=UI$可求得通过$\\mathrm{R_{1}}$的电流；\n（3）已知S与触点3接触，高温档为$320\\,\\mathrm{W}$，根据P=$\\frac{{U}^{2}}{R}$可求得$\\mathrm{R_{2}}$电阻，S与触点2接触，小功率加热时功率为$100\\,\\mathrm{W}$，根据P=$\\frac{{U}^{2}}{R}$求得$\\mathrm{R_{0}}$与$\\mathrm{R_{2}}$总电阻，然后可知定值电阻$\\mathrm{R_{0}}$的阻值；\n（4）首先求得水的质量，再根据$Q=cm\\Delta t$求得把$3\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$烧开所消耗的电能，再利用P=$\\frac{W}{t}$可求得至少需要多长时间．\n解答 解：（1）当S与触点2接触，$\\mathrm{S_{1}}$断开时，$\\mathrm{R_{0}}$和$\\mathrm{R_{2}}$串联接入电路，此时电路中的总电阻最大，功率变小，电炖锅处于保温状态；\n当$\\mathrm{S_{1}}$闭合时，电路中只有$\\mathrm{R_{2}}$，此时电路中的总电阻最小，功率最大，电炖锅处于加热状态．\n（2）S与触点1接触，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联接入电路，$P_{\\text{保温}}=44\\,\\mathrm{W}$，\n由$P=UI$可得，通过$\\mathrm{R_{1}}$的电流I=$\\frac{{P}_{\\text{保温}}}{U}=\\frac{44W}{220V}=0.2\\,\\mathrm{A}$，\n（3）当$s_{1}$闭合$\\mathrm{R_{2}}$工作，高温$P=320\\,\\mathrm{W}$，由P=$\\frac{{U}^{2}}{R}$可得，$R_{2}=\\frac{{U}^{2}}{{P}_{\\text{高温}}}=\\frac{{（220V）}^{2}}{320W}=151.25\\,\\mathrm{\\Omega }$，\n当$s_{1}$断开$\\mathrm{R_{0}}$与$\\mathrm{R_{2}}$串联，此时$\\mathrm{R_{2}}$的功率为$100\\,\\mathrm{W}$，\n由$P=I^{2}R$得，I=$\\sqrt{\\frac{{P}_{\\text{加热1}}}{{R}_{2}}}=\\sqrt{\\frac{100W}{151.25Ω}}=0.8131\\,\\mathrm{A}$，\n总电阻：\nR=$\\frac{U}{I}=\\frac{220V}{0.8131A}=245.97\\,\\mathrm{\\Omega }$，\n则$R_{0}=245.97\\,\\mathrm{\\Omega }-151.25\\,\\mathrm{\\Omega }=94.72\\,\\mathrm{\\Omega }$，\n（4）由$\\rho =\\frac{m}{V}$可得，水的质量$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 3\\times 10^{-3}\\,\\mathrm{m^{3}}=3\\,\\mathrm{kg}$，\n烧开水所消耗的电能$W=Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 3\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=9.45\\times 10^{5}\\,\\mathrm{J}$．\n由P=$\\frac{W}{t}$可得，t=$\\frac{W}{{P}_{\\text{高温}}}=\\frac{9.45×1{0}^{5}J}{320W}\\approx 2.95\\times 10^{3}\\,\\mathrm{s}$．\n答：（1）闭合；\n（2）S与触点1接触，通过$\\mathrm{R_{1}}$的电流是$0.2\\,\\mathrm{A}$；\n（3）定值电阻$\\mathrm{R_{0}}$的阻值是$94.72\\,\\mathrm{\\Omega }$；\n（4）使用高温档加热时，把$3\\,\\mathrm{L}$的水从$25^\\circ\\mathrm{C}$烧开（1标准大气压下），至少需要$2.95\\times 10^{3}\\,\\mathrm{s}$时间．\n点评 本题考查了电功率公式、吸热公式和电功公式的综合应用，关键是从表格中得出相关的信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201606/175/7c9f29fc.png",
+      "local": "images/93/934e92f0bc169226034d806c938d2870a1ae2656.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 86,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9c188480cc9f6606e13212ea9de974c8",
+  "textHash": "c7ec5fe8ef88408ed3f7",
+  "crawledAt": "2026-12-12T09:07:54.645Z"
+}

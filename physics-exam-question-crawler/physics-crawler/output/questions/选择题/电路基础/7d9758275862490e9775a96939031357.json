@@ -1,0 +1,33 @@
+{
+  "id": "7d9758275862490e9775a96939031357",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009年苏科版九年级（上）月考物理试卷（十二月）（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，滑动变阻器的滑片在某两点间移动时，电流表示数范围为$1\\,\\mathrm{A}$到$2\\,\\mathrm{A}$之间，电压表示数范围为$6\\,\\mathrm{V}$到$9\\,\\mathrm{V}$之间．则定值电阻R的阻值及电源电压分别为（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175421354096374/SYS201311041754213540963012_ST/images0.png\"><br>A．$3\\,\\mathrm{\\Omega }$，$15\\,\\mathrm{V}$<br>B．$6\\,\\mathrm{\\Omega }$，$15\\,\\mathrm{V}$<br>C．$3\\,\\mathrm{\\Omega }$，$12\\,\\mathrm{V}$<br>D．$6\\,\\mathrm{\\Omega }$，$12\\,\\mathrm{V}$",
+  "options": [],
+  "answer": "<em>分析：</em>根据公式$U=IR$及$U_{\\text{总}}=U_{R}+U_{\\text{R变}}$，求出当电流表示数为$1\\,\\mathrm{A}$时，电压表示数为$9\\,\\mathrm{V}$，并以此作为该题切入点．<br><em>解答：</em>解：∵电流表示数由$1\\,\\mathrm{A}$到$2\\,\\mathrm{A}$，表示电路电流增大<br>∴根据公式$U_{R}=IR$，I增大，$U_{R}$也增大<br>∵串联电路中，电源电压恒定不变<br>∴根据公式$U_{\\text{R变}}=U_{\\text{总}}-U_{R}$，一个恒定的数$U_{\\text{总}}$减一个增大的数$U_{R}$，结果$U_{\\text{R变}}$是减小的<br>故电压表示数是由$9\\,\\mathrm{V}$到$6\\,\\mathrm{V}$的过程<br>即当电流表示数为$1\\,\\mathrm{A}$时，电压表示数为$9\\,\\mathrm{V}$；当电流表示数为$2\\,\\mathrm{A}$时，电压表示数为$6\\,\\mathrm{V}$．<br>设定值电阻的阻值为R<br>当电路电流为$1\\,\\mathrm{A}$时，有：$U_{\\text{总}}=1\\,\\mathrm{A}\\times R+9\\,\\mathrm{V}$<br>当电路电流为$2\\,\\mathrm{A}$时，有：$U_{\\text{总}}=2\\,\\mathrm{A}\\times R+6\\,\\mathrm{V}$<br>∵电源电压$U_{\\text{总}}$是恒定不变的<br>∴$1\\,\\mathrm{A}\\times R+9\\,\\mathrm{V}=2\\,\\mathrm{A}\\times R+6\\,\\mathrm{V}$<br>解得：$R=3\\,\\mathrm{\\Omega }$<br>∴$U_{\\text{总}}=1\\,\\mathrm{A}\\times R+9\\,\\mathrm{V}=1\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }+9\\,\\mathrm{V}=12\\,\\mathrm{V}$<br>故选C．<br><em>点评：</em>该题注重公式$U=IR$及$U_{\\text{总}}=U_{R}+U_{\\text{R变}}$的数量关系变化的运用，即其中一个数量恒定不变，第二个量的变化必定引起第三个数量的变化．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，滑动变阻器的滑片在某两点间移动时，电流表示数范围为$1\\,\\mathrm{A}$到$2\\,\\mathrm{A}$之间，电压表示数范围为$6\\,\\mathrm{V}$到$9\\,\\mathrm{V}$之间．则定值电阻R的阻值及电源电压分别为（ ）\n[图]\nA．$3\\,\\mathrm{\\Omega }$，$15\\,\\mathrm{V}$\nB．$6\\,\\mathrm{\\Omega }$，$15\\,\\mathrm{V}$\nC．$3\\,\\mathrm{\\Omega }$，$12\\,\\mathrm{V}$\nD．$6\\,\\mathrm{\\Omega }$，$12\\,\\mathrm{V}$",
+  "answerText": "分析：根据公式$U=IR$及$U_{\\text{总}}=U_{R}+U_{\\text{R变}}$，求出当电流表示数为$1\\,\\mathrm{A}$时，电压表示数为$9\\,\\mathrm{V}$，并以此作为该题切入点．\n解答：解：∵电流表示数由$1\\,\\mathrm{A}$到$2\\,\\mathrm{A}$，表示电路电流增大\n∴根据公式$U_{R}=IR$，I增大，$U_{R}$也增大\n∵串联电路中，电源电压恒定不变\n∴根据公式$U_{\\text{R变}}=U_{\\text{总}}-U_{R}$，一个恒定的数$U_{\\text{总}}$减一个增大的数$U_{R}$，结果$U_{\\text{R变}}$是减小的\n故电压表示数是由$9\\,\\mathrm{V}$到$6\\,\\mathrm{V}$的过程\n即当电流表示数为$1\\,\\mathrm{A}$时，电压表示数为$9\\,\\mathrm{V}$；当电流表示数为$2\\,\\mathrm{A}$时，电压表示数为$6\\,\\mathrm{V}$．\n设定值电阻的阻值为R\n当电路电流为$1\\,\\mathrm{A}$时，有：$U_{\\text{总}}=1\\,\\mathrm{A}\\times R+9\\,\\mathrm{V}$\n当电路电流为$2\\,\\mathrm{A}$时，有：$U_{\\text{总}}=2\\,\\mathrm{A}\\times R+6\\,\\mathrm{V}$\n∵电源电压$U_{\\text{总}}$是恒定不变的\n∴$1\\,\\mathrm{A}\\times R+9\\,\\mathrm{V}=2\\,\\mathrm{A}\\times R+6\\,\\mathrm{V}$\n解得：$R=3\\,\\mathrm{\\Omega }$\n∴$U_{\\text{总}}=1\\,\\mathrm{A}\\times R+9\\,\\mathrm{V}=1\\,\\mathrm{A}\\times 3\\,\\mathrm{\\Omega }+9\\,\\mathrm{V}=12\\,\\mathrm{V}$\n故选C．\n点评：该题注重公式$U=IR$及$U_{\\text{总}}=U_{R}+U_{\\text{R变}}$的数量关系变化的运用，即其中一个数量恒定不变，第二个量的变化必定引起第三个数量的变化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175421354096374/SYS201311041754213540963012_ST/images0.png",
+      "local": "images/c7/c78a026a5c7dcf52cf89aba9a4cc5238802e03e0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7d9758275862490e9775a96939031357",
+  "textHash": "2a61508b9689684b1e61",
+  "crawledAt": "2026-12-12T09:41:52.860Z"
+}

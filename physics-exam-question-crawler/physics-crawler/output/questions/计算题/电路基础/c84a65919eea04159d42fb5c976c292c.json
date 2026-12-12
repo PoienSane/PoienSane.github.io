@@ -1,0 +1,57 @@
+{
+  "id": "c84a65919eea04159d42fb5c976c292c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年江苏省苏州市相城区中考物理一模试卷（解析版）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡L与额定功率为$10\\,\\mathrm{W}$的电阻器R串联，电源电压为$10\\,\\mathrm{V}$，且保持不变，闭合开关S，电流表、电压表示数分别为$0.2\\,\\mathrm{A}$和$2.4\\,\\mathrm{V}$，不考虑电阻器和小灯泡电阻随温度的变化，求：<br>（1）小灯泡L的电阻<br>（2）电阻器R的阻值；<br>（3）整个电路消耗的实际功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，灯泡与电阻R串联，电压表测灯泡两端电压，电流表测电路电流；<br>（1）已知灯泡两端电压与通过灯泡的电流，由欧姆定律可以求出灯泡电阻．<br>（2）由串联电路特点求出电阻R两端电压，然后由欧姆定律求出电阻阻值．<br>（3）由$P=UI$求出电路消耗的实际功率．<br><em>解答：</em>解：（1）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/0.png\">，<br>∴灯泡电阻$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/2.png\">$=12\\,\\mathrm{\\Omega }$；<br>（2）电阻两端电压$U_{R}=U-U_{L}=10\\,\\mathrm{V}-2.4\\,\\mathrm{V}=7.6\\,\\mathrm{V}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/3.png\">，<br>∴电阻器阻值R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/5.png\">$=38\\,\\mathrm{\\Omega }$；<br>（3）整个电路消耗的实际功率：<br>$P=UI=10\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=2\\,\\mathrm{W}$；<br>答：（1）小灯泡L的电阻是$12\\,\\mathrm{\\Omega }$；<br>（2）电阻器R的阻值为$38\\,\\mathrm{\\Omega }$；<br>（3）整个电路消耗的实际功率为$2\\,\\mathrm{W}$．<br><em>点评：</em>分析清楚电路结构、应用电功率公式及其变形公式、串联电路特点、欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡L与额定功率为$10\\,\\mathrm{W}$的电阻器R串联，电源电压为$10\\,\\mathrm{V}$，且保持不变，闭合开关S，电流表、电压表示数分别为$0.2\\,\\mathrm{A}$和$2.4\\,\\mathrm{V}$，不考虑电阻器和小灯泡电阻随温度的变化，求：\n（1）小灯泡L的电阻\n（2）电阻器R的阻值；\n（3）整个电路消耗的实际功率．\n[图]",
+  "answerText": "分析：由电路图可知，灯泡与电阻R串联，电压表测灯泡两端电压，电流表测电路电流；\n（1）已知灯泡两端电压与通过灯泡的电流，由欧姆定律可以求出灯泡电阻．\n（2）由串联电路特点求出电阻R两端电压，然后由欧姆定律求出电阻阻值．\n（3）由$P=UI$求出电路消耗的实际功率．\n解答：解：（1）∵I=[图]，\n∴灯泡电阻$R_{L}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n（2）电阻两端电压$U_{R}=U-U_{L}=10\\,\\mathrm{V}-2.4\\,\\mathrm{V}=7.6\\,\\mathrm{V}$，\n∵I=[图]，\n∴电阻器阻值R=[图]$=$[图]$=38\\,\\mathrm{\\Omega }$；\n（3）整个电路消耗的实际功率：\n$P=UI=10\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=2\\,\\mathrm{W}$；\n答：（1）小灯泡L的电阻是$12\\,\\mathrm{\\Omega }$；\n（2）电阻器R的阻值为$38\\,\\mathrm{\\Omega }$；\n（3）整个电路消耗的实际功率为$2\\,\\mathrm{W}$．\n点评：分析清楚电路结构、应用电功率公式及其变形公式、串联电路特点、欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_ST/images0.png",
+      "local": "images/40/40b102889a5a0b09951c90f8a050bbc25f0be865.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/0.png",
+      "local": "images/ea/eadbd35938402896c4df1af33644083571421b05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/1.png",
+      "local": "images/70/706dbb9eb634f197dc5ff89c307a076e78f007a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/2.png",
+      "local": "images/3f/3fc6341afc93fe03a1329ee083b9f1b19cddc619.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/3.png",
+      "local": "images/34/34f39ae6db2974b7690ba055ed0a5ad2eaac44cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/4.png",
+      "local": "images/1d/1d3d0795d2c95af0ba52f3a10d62705cf6dccfa5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156025_DA/5.png",
+      "local": "images/4e/4ef5ce2354984ebc92c65ddb279a9a84fde4054c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c84a65919eea04159d42fb5c976c292c",
+  "textHash": "ebdd34cfb281eb422546",
+  "crawledAt": "2026-12-12T09:20:46.461Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "788ca7f40a1f60ab65de5994a31099db",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年江苏省常州市西藏民族中学八年级（下）第二次段考物理试卷（一）（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，AB间电压保持不变，当开关S闭合后，电流表的示数为$\\mathrm{I_{1}}$，当S断开后，电流表示数为$\\mathrm{I_{2}}$，则$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$的大小关系为（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350009_ST/images0.png\"><br>A．$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$<br>B．$I_{1}=I_{2}$<br>C．$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$<br>D．无法判断",
+  "options": [],
+  "answer": "<em>分析：</em>当开关S闭合后，两灯泡并联，电流表测干路电流；当S断开后，为$\\mathrm{L_{1}}$的简单电路，电流表测通过的电流；根据并联电路的特点和电流特点得出两种情况电流表示数的关系．<br><em>解答：</em>解：当开关S闭合后，等效电路图如图1所示；<br>当S断开后，等效电路图如图2所示；<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350009_DA/images0.png\"><br>∵并联电路独立工作、互不影响，且AB间的电压不变，<br>∴开关S断开前后，通过$\\mathrm{L_{1}}$的电流不变；<br>∵并联电路干路电流等于各支路电流之和，<br>∴开关S闭合前电流表的示数大于断开后电流表的示数，即$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$．<br>故选C．<br><em>点评：</em>本题考查了并联电路的特点和欧姆定律的应用，关键是画出开关断开前后的等效电路图以及电流表所测电路原件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，AB间电压保持不变，当开关S闭合后，电流表的示数为$\\mathrm{I_{1}}$，当S断开后，电流表示数为$\\mathrm{I_{2}}$，则$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$的大小关系为（ ）\n[图]\nA．$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$\nB．$I_{1}=I_{2}$\nC．$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$\nD．无法判断",
+  "answerText": "分析：当开关S闭合后，两灯泡并联，电流表测干路电流；当S断开后，为$\\mathrm{L_{1}}$的简单电路，电流表测通过的电流；根据并联电路的特点和电流特点得出两种情况电流表示数的关系．\n解答：解：当开关S闭合后，等效电路图如图1所示；\n当S断开后，等效电路图如图2所示；\n[图]\n∵并联电路独立工作、互不影响，且AB间的电压不变，\n∴开关S断开前后，通过$\\mathrm{L_{1}}$的电流不变；\n∵并联电路干路电流等于各支路电流之和，\n∴开关S闭合前电流表的示数大于断开后电流表的示数，即$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$．\n故选C．\n点评：本题考查了并联电路的特点和欧姆定律的应用，关键是画出开关断开前后的等效电路图以及电流表所测电路原件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350009_ST/images0.png",
+      "local": "images/dd/ddd528e420a73d2f8c7408e5987d4f3070c7ea3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310272215346828350651/SYS201310272215346828350009_DA/images0.png",
+      "local": "images/57/57b091cd82bee1c153dc4ff8a8e5ece0a104a7c1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_788ca7f40a1f60ab65de5994a31099db",
+  "textHash": "dc2f38c8b384afa0507e",
+  "crawledAt": "2026-12-11T13:49:44.814Z"
+}

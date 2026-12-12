@@ -1,0 +1,33 @@
+{
+  "id": "06ca2d3b8852844a4796ea23a03c192a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，B端悬挂一重为G的重物，不计杠杆自重，在A点施加动力F使杠杆保持水平平衡．则下列说法正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250021302602062.png\"><table><tbody><tr><td>A．当杠杆平衡时，一定满足$G\\times OB=F\\times OA$</td></tr><tr><td>B．因为OA大于OB，所以F小于G</td></tr><tr><td>C．杠杆可能为等臂杠杆</td></tr><tr><td>D．动力的方向一定竖直向下</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "<p><br>试题分析：杠杆保持平衡，满足杠杆杠杆平衡条件，即动力乘以动力臂等于阻力乘以阻力臂。力臂是指从支点到力的作用线的垂直距离，作用在A点的力的方向没有确定，无法知道动力臂的长度，如果作用在A点的力垂直于杠杆向下，OA就是动力臂，满足$G\\times OB=F\\times OA$，则此杠杆为省力杠杆，当斜向下时，此时的动力臂就不是OA，A选项错误，同样动力臂也不一定大于阻力臂，所以B错误，C正确。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，B端悬挂一重为G的重物，不计杠杆自重，在A点施加动力F使杠杆保持水平平衡．则下列说法正确的是（ ）\n[图]A．当杠杆平衡时，一定满足$G\\times OB=F\\times OA$ | \nB．因为OA大于OB，所以F小于G | \nC．杠杆可能为等臂杠杆 | \nD．动力的方向一定竖直向下 |",
+  "answerText": "C \n试题分析：杠杆保持平衡，满足杠杆杠杆平衡条件，即动力乘以动力臂等于阻力乘以阻力臂。力臂是指从支点到力的作用线的垂直距离，作用在A点的力的方向没有确定，无法知道动力臂的长度，如果作用在A点的力垂直于杠杆向下，OA就是动力臂，满足$G\\times OB=F\\times OA$，则此杠杆为省力杠杆，当斜向下时，此时的动力臂就不是OA，A选项错误，同样动力臂也不一定大于阻力臂，所以B错误，C正确。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250021302602062.png",
+      "local": "images/cd/cdfa382edc29a4348117d042044ca56debd50c6e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_06ca2d3b8852844a4796ea23a03c192a",
+  "textHash": "3b20917edb62c35e84cc",
+  "crawledAt": "2026-12-12T08:54:37.492Z"
+}

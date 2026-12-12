@@ -1,0 +1,57 @@
+{
+  "id": "31ba6cf0aac817bc87ba4867dd101a89",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压为$9\\,\\mathrm{V}$，$R0=60\\,\\mathrm{\\Omega }$，滑动变阻器R的规格为“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，电流表的量程为“0﹣$0.6\\,\\mathrm{A}$”，小灯泡标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样．不考虑灯丝电阻变化，并保证电路安全，则当开关S闭合，S1、S2断开，滑动变阻器连入电路中阻值最小时，灯与滑动变阻器两端的电压之比是；当开关S、S1、S2都闭合且电路消耗的总功率最大时，滑动变阻器连入电路中的阻值是$\\Omega$．<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_ST/SYS201702110306240347803933_ST.001.png\" width=\"149\" height=\"83\"></p>",
+  "options": [],
+  "answer": "2：1；20",
+  "analysis": "【解析】解：（1）当开关S闭合，S1、S2断开时，灯泡L与滑动变阻器串联，<br>由$P=UI$可得，灯泡的额定电流：<br>$IL=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.001.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.002.png\" width=\"21\" height=\"32\" class=\"math-img\"> $=0.5\\,\\mathrm{A}$，<br>因串联电路中各处的电流相等，且电流表的量程为0～$0.6\\,\\mathrm{A}$，变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，<br>所以，电路中的最大电流为$0.5\\,\\mathrm{A}$，此时滑动变阻器连入电路中阻值最小，灯泡两端的电压$UL=6\\,\\mathrm{V}$，<br>因串联电路中总电压等于各分电压之和，<br>所以，滑动变阻器两端的电压：<br>$UR=U$﹣$UL=9\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>则灯与滑动变阻器两端的电压之比：<br>UL：$UR=6\\,\\mathrm{V}$：$3\\,\\mathrm{V}=2$：1；（2）当开关S、S1、S2都闭合时，R0与滑动变阻器R并联，电流表测干路电流，当电流表的示数$I=0.6\\,\\mathrm{A}$时，电路消耗的总功率最大，<br>因并联电路中各支路两端的电压相等，<br>所以，通过R0的电流：<br>$I0=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.003.png\" width=\"15\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.004.png\" width=\"25\" height=\"32\" class=\"math-img\"> $=0.15\\,\\mathrm{A}$，<br>因并联电路中干路电流等于各支路电流之和，<br>所以，通过滑动变阻器的电流：<br>$IR=I$﹣$I0=0.6\\,\\mathrm{A}$﹣$0.15\\,\\mathrm{A}=0.45\\,\\mathrm{A}$，<br>滑动变阻器接入电路中的阻值：<br>R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.005.png\" width=\"13\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.006.png\" width=\"34\" height=\"32\" class=\"math-img\"> $=20\\,\\mathrm{\\Omega }$．<br>所以答案是：2：1； 20．<br>【考点精析】掌握欧姆定律及其应用是解答本题的根本，需要知道欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$9\\,\\mathrm{V}$，$R0=60\\,\\mathrm{\\Omega }$，滑动变阻器R的规格为“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，电流表的量程为“0﹣$0.6\\,\\mathrm{A}$”，小灯泡标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样．不考虑灯丝电阻变化，并保证电路安全，则当开关S闭合，S1、S2断开，滑动变阻器连入电路中阻值最小时，灯与滑动变阻器两端的电压之比是；当开关S、S1、S2都闭合且电路消耗的总功率最大时，滑动变阻器连入电路中的阻值是$\\Omega$．[图]",
+  "answerText": "2：1；20 【解析】解：（1）当开关S闭合，S1、S2断开时，灯泡L与滑动变阻器串联，\n由$P=UI$可得，灯泡的额定电流：\n$IL=$ [图] $=$ [图] $=0.5\\,\\mathrm{A}$，\n因串联电路中各处的电流相等，且电流表的量程为0～$0.6\\,\\mathrm{A}$，变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，\n所以，电路中的最大电流为$0.5\\,\\mathrm{A}$，此时滑动变阻器连入电路中阻值最小，灯泡两端的电压$UL=6\\,\\mathrm{V}$，\n因串联电路中总电压等于各分电压之和，\n所以，滑动变阻器两端的电压：\n$UR=U$﹣$UL=9\\,\\mathrm{V}$﹣$6\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n则灯与滑动变阻器两端的电压之比：\nUL：$UR=6\\,\\mathrm{V}$：$3\\,\\mathrm{V}=2$：1；（2）当开关S、S1、S2都闭合时，R0与滑动变阻器R并联，电流表测干路电流，当电流表的示数$I=0.6\\,\\mathrm{A}$时，电路消耗的总功率最大，\n因并联电路中各支路两端的电压相等，\n所以，通过R0的电流：\n$I0=$ [图] $=$ [图] $=0.15\\,\\mathrm{A}$，\n因并联电路中干路电流等于各支路电流之和，\n所以，通过滑动变阻器的电流：\n$IR=I$﹣$I0=0.6\\,\\mathrm{A}$﹣$0.15\\,\\mathrm{A}=0.45\\,\\mathrm{A}$，\n滑动变阻器接入电路中的阻值：\nR= [图] $=$ [图] $=20\\,\\mathrm{\\Omega }$．\n所以答案是：2：1； 20．\n【考点精析】掌握欧姆定律及其应用是解答本题的根本，需要知道欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_ST/SYS201702110306240347803933_ST.001.png",
+      "local": "images/d7/d7663b5324135f46f06631fef4696b0ded4450ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.001.png",
+      "local": "images/e0/e082e3c5fc523b83f978f75d7af2a6e2f79ee703.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.002.png",
+      "local": "images/f9/f94bc353396055dd256d81dded1fde3aecbf9a89.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.003.png",
+      "local": "images/39/3943da7a7efd6c2c5e8a54f64a0e7807c371c283.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.004.png",
+      "local": "images/0c/0c8b3afe26b1938edc2dbdf8a343dfe7628edc0c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.005.png",
+      "local": "images/99/99a839352c778e5d049b60841b8422662cd43406.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/03/77cfae60/SYS201702110306240347803933_DA/SYS201702110306240347803933_DA.006.png",
+      "local": "images/45/45b0bae4ffe829f884f82a941072a5bd697675ff.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_31ba6cf0aac817bc87ba4867dd101a89",
+  "textHash": "b2f256e9bf52933d2b77",
+  "crawledAt": "2026-12-12T09:06:48.841Z"
+}

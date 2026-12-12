@@ -1,0 +1,33 @@
+{
+  "id": "478a51f03ac7c9e7297dec91addd52f3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "2．如图所示的电路中，R为滑动变阻器，$\\mathrm{R_{0}}$为定值电阻，电源电压为$8\\,\\mathrm{V}$恒定不变．（不计温度对电阻的影响），在滑片P滑动过程中，电压表与电流表的示数变化如图乙所示，则根据图象信息可知，下列错误的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/55/a6b45a17.png\"><table><tbody><tr><td></td><td>A．</td><td>$\\mathrm{R_{0}}$阻值是$5\\,\\mathrm{\\Omega }$</td><td></td><td>B．</td><td>电路的最小总功率是$0.8\\,\\mathrm{W}$</td></tr><tr><td></td><td>C．</td><td>电路的最大总功率是$12.8\\,\\mathrm{W}$</td><td></td><td>D．</td><td>滑动变阻器的最大阻值是$35\\,\\mathrm{\\Omega }$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{0}}$和R串联，电压表测R两端的电压，电流表测电路中的电流．<br>（1）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，电压表的示数最大，根据图象读出电表示数，利用欧姆定律求出滑动变阻器的最大阻值，根据串联电路的电压特点和欧姆定律表示出电源的电压；<br>（2）当滑动变阻器的接入电路中的电阻为0时，电路为$\\mathrm{R_{0}}$的简单电路，电路中的电流最大，根据图象读出电路中的电流，利用欧姆定律表示出电源的电压，根据电源的电压不变得出等式即可求出$\\mathrm{R_{0}}$的阻值，进一步求出电源的电压，利用$P=UI$求出电路的最大、最小功率．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{0}}$和R串联，电压表测R两端的电压，电流表测电路中的电流．<br>（1）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，电压表的示数最大，<br>由乙图可知，电路中的最小电流$I_{\\text{小}}=0.2\\,\\mathrm{A}$，R两端的电压$U_{\\text{R大}}=7\\,\\mathrm{V}$，<br>由I=$\\frac{U}{R}$可得，滑动变阻器的最大阻值：<br>$R_{\\text{大}}=\\frac{{U}_{\\text{R大}}}{{I}_{\\text{小}}}=\\frac{7V}{0.2A}=35\\,\\mathrm{\\Omega }$，故D正确；<br>因串联电路中总电压等于各分电压之和，<br>所以，电源的电压：<br>$U=U_{0}+U_{\\text{R大}}=I_{\\text{小}}R_{0}+U_{\\text{R大}}=0.2\\,\\mathrm{A}\\times R_{0}+7\\,\\mathrm{V}$；<br>（2）当滑动变阻器的接入电路中的电阻为0时，电路为$\\mathrm{R_{0}}$的简单电路，电路中的电流最大，<br>由乙图可知，电路中的最大电流$I_{\\text{大}}=1.6\\,\\mathrm{A}$，<br>则电源的电压：<br>$U=I_{\\text{大}}R_{0}=1.6\\,\\mathrm{A}\\times R_{0}$，<br>因电源的电压不变，<br>所以，$0.2\\,\\mathrm{A}\\times R_{0}+7\\,\\mathrm{V}=1.6\\,\\mathrm{A}\\times R_{0}$，<br>解得：$R_{0}=5\\,\\mathrm{\\Omega }$，故A正确；<br>则电源的电压$U=I_{\\text{大}}R_{0}=1.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$，<br>电路的最大总功率：<br>$P_{\\text{大}}=UI_{\\text{大}}=8\\,\\mathrm{V}\\times 1.6\\,\\mathrm{A}=12.8\\,\\mathrm{W}$，故C正确；<br>电路的最小总功率：<br>$P_{\\text{小}}=UI_{\\text{小}}=8\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.6\\,\\mathrm{W}$，故B错误．<br>故选B．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是根据图象读出有用的信息．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2．如图所示的电路中，R为滑动变阻器，$\\mathrm{R_{0}}$为定值电阻，电源电压为$8\\,\\mathrm{V}$恒定不变．（不计温度对电阻的影响），在滑片P滑动过程中，电压表与电流表的示数变化如图乙所示，则根据图象信息可知，下列错误的是（ ）\n[图] | A． | $\\mathrm{R_{0}}$阻值是$5\\,\\mathrm{\\Omega }$ | | B． | 电路的最小总功率是$0.8\\,\\mathrm{W}$ | \n | C． | 电路的最大总功率是$12.8\\,\\mathrm{W}$ | | D． | 滑动变阻器的最大阻值是$35\\,\\mathrm{\\Omega }$ |",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{0}}$和R串联，电压表测R两端的电压，电流表测电路中的电流．\n（1）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，电压表的示数最大，根据图象读出电表示数，利用欧姆定律求出滑动变阻器的最大阻值，根据串联电路的电压特点和欧姆定律表示出电源的电压；\n（2）当滑动变阻器的接入电路中的电阻为0时，电路为$\\mathrm{R_{0}}$的简单电路，电路中的电流最大，根据图象读出电路中的电流，利用欧姆定律表示出电源的电压，根据电源的电压不变得出等式即可求出$\\mathrm{R_{0}}$的阻值，进一步求出电源的电压，利用$P=UI$求出电路的最大、最小功率．\n解答 解：由电路图可知，$\\mathrm{R_{0}}$和R串联，电压表测R两端的电压，电流表测电路中的电流．\n（1）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，电压表的示数最大，\n由乙图可知，电路中的最小电流$I_{\\text{小}}=0.2\\,\\mathrm{A}$，R两端的电压$U_{\\text{R大}}=7\\,\\mathrm{V}$，\n由I=$\\frac{U}{R}$可得，滑动变阻器的最大阻值：\n$R_{\\text{大}}=\\frac{{U}_{\\text{R大}}}{{I}_{\\text{小}}}=\\frac{7V}{0.2A}=35\\,\\mathrm{\\Omega }$，故D正确；\n因串联电路中总电压等于各分电压之和，\n所以，电源的电压：\n$U=U_{0}+U_{\\text{R大}}=I_{\\text{小}}R_{0}+U_{\\text{R大}}=0.2\\,\\mathrm{A}\\times R_{0}+7\\,\\mathrm{V}$；\n（2）当滑动变阻器的接入电路中的电阻为0时，电路为$\\mathrm{R_{0}}$的简单电路，电路中的电流最大，\n由乙图可知，电路中的最大电流$I_{\\text{大}}=1.6\\,\\mathrm{A}$，\n则电源的电压：\n$U=I_{\\text{大}}R_{0}=1.6\\,\\mathrm{A}\\times R_{0}$，\n因电源的电压不变，\n所以，$0.2\\,\\mathrm{A}\\times R_{0}+7\\,\\mathrm{V}=1.6\\,\\mathrm{A}\\times R_{0}$，\n解得：$R_{0}=5\\,\\mathrm{\\Omega }$，故A正确；\n则电源的电压$U=I_{\\text{大}}R_{0}=1.6\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$，\n电路的最大总功率：\n$P_{\\text{大}}=UI_{\\text{大}}=8\\,\\mathrm{V}\\times 1.6\\,\\mathrm{A}=12.8\\,\\mathrm{W}$，故C正确；\n电路的最小总功率：\n$P_{\\text{小}}=UI_{\\text{小}}=8\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.6\\,\\mathrm{W}$，故B错误．\n故选B．\n点评 本题考查了串联电路的特点和欧姆定律、电功率公式的应用，关键是根据图象读出有用的信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/55/a6b45a17.png",
+      "local": "images/b6/b6489b1e4889d4fd027f9a3088ece4b0f08f6339.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_478a51f03ac7c9e7297dec91addd52f3",
+  "textHash": "44224590712dcd6dbe07",
+  "crawledAt": "2026-12-12T09:59:00.067Z"
+}

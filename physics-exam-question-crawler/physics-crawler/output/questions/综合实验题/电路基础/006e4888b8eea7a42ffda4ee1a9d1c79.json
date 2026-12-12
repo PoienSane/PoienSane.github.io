@@ -1,0 +1,53 @@
+{
+  "id": "006e4888b8eea7a42ffda4ee1a9d1c79",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市西城区中考物理二模试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "实验室中要测量未知电阻的阻值．实验桌上备有的器材：稳压输出电源、电压表、电阻箱、开关$\\mathrm{S_{1}}$和单刀双掷开关$\\mathrm{S_{2}}$、导线若干．现要测量待测电阻Rx的阻值，小华设计了如图1所示的实验电路图．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_ST/images0.png\"><br>（1）根据实验电路图，连接成如图2所示的实物电路，但存在连接错误，只改动一根导线，即可使电路连接正确，请在接错的导线上打“$\\times$“，并用笔画线代替导线画出正确的接法．<br>（2）电路连接正确后，调节电阻箱的阻值调为$R_{}$，闭合开关$\\mathrm{S_{1}}$，将开关$\\mathrm{S_{2}}$拨到触点1时，电压表的示数为$\\mathrm{U_{1}}$，则电源电压为______．<br>（3）将开关$\\mathrm{S_{2}}$拨到触点2，电压表的示数为$\\mathrm{U_{2}}$，则待测电阻的阻值$Rx=$______．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）在实物图中找错误连接，首先要明确电流路径，看电路路径上是否有连接错误，然后再看开关$\\mathrm{S_{2}}$接1时，电压表测$R_{x}$与R的总电压，<br>开关$\\mathrm{S_{2}}$接2时，电压表测$R_{x}$的电压，同时要观察电压表的正负接线柱是否正确．<br>（2）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$接1时，电压表测R电源电压．<br>（3）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$接2时，电压表测$R_{x}$电压，求出R的电压，又能读出R的电阻，根据串联电路电流相等，列出等式，求Rx．<br><em>解答：</em>解：（1）经分析，当闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$接2时，电压表测导线电压，导线电压为0，无意义，电压表应该测$R_{x}$的电压，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/images0.png\"><br>（2）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$拨到1时，电压表电源的电压，即电源电压$\\mathrm{U_{1}}$．<br>（3）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$拨到2时，电阻箱调到$R_{}$时，电压表测$R_{x}$电压，所以$R_{x}$电压为$\\mathrm{U_{2}}$，<br>根据串联电路总电压等于各串联导体的电压之和，<br>所以，$R_{}$的电压为：U′$=U_{1}-U_{2}$，<br>因为串联电路电流处处相等，<br>所以，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/1.png\">，<br>所以，$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/2.png\">．<br>故答案为：（1）如图所示；（2）$\\mathrm{U_{1}}$；（3）$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/3.png\">．<br><em>点评：</em>解决此类问题主要是利用串联电路的电流相等，串联分压的特点进行分析求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "实验室中要测量未知电阻的阻值．实验桌上备有的器材：稳压输出电源、电压表、电阻箱、开关$\\mathrm{S_{1}}$和单刀双掷开关$\\mathrm{S_{2}}$、导线若干．现要测量待测电阻Rx的阻值，小华设计了如图1所示的实验电路图．[图]\n（1）根据实验电路图，连接成如图2所示的实物电路，但存在连接错误，只改动一根导线，即可使电路连接正确，请在接错的导线上打“$\\times$“，并用笔画线代替导线画出正确的接法．\n（2）电路连接正确后，调节电阻箱的阻值调为$R_{}$，闭合开关$\\mathrm{S_{1}}$，将开关$\\mathrm{S_{2}}$拨到触点1时，电压表的示数为$\\mathrm{U_{1}}$，则电源电压为______．\n（3）将开关$\\mathrm{S_{2}}$拨到触点2，电压表的示数为$\\mathrm{U_{2}}$，则待测电阻的阻值$Rx=$______．",
+  "answerText": "分析：（1）在实物图中找错误连接，首先要明确电流路径，看电路路径上是否有连接错误，然后再看开关$\\mathrm{S_{2}}$接1时，电压表测$R_{x}$与R的总电压，\n开关$\\mathrm{S_{2}}$接2时，电压表测$R_{x}$的电压，同时要观察电压表的正负接线柱是否正确．\n（2）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$接1时，电压表测R电源电压．\n（3）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$接2时，电压表测$R_{x}$电压，求出R的电压，又能读出R的电阻，根据串联电路电流相等，列出等式，求Rx．\n解答：解：（1）经分析，当闭合$\\mathrm{S_{1}}$，$\\mathrm{S_{2}}$接2时，电压表测导线电压，导线电压为0，无意义，电压表应该测$R_{x}$的电压，如图所示：\n[图]\n（2）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$拨到1时，电压表电源的电压，即电源电压$\\mathrm{U_{1}}$．\n（3）闭合$\\mathrm{S_{1}}$，将$\\mathrm{S_{2}}$拨到2时，电阻箱调到$R_{}$时，电压表测$R_{x}$电压，所以$R_{x}$电压为$\\mathrm{U_{2}}$，\n根据串联电路总电压等于各串联导体的电压之和，\n所以，$R_{}$的电压为：U′$=U_{1}-U_{2}$，\n因为串联电路电流处处相等，\n所以，[图]$=$[图]，\n所以，$R_{x}=$[图]．\n故答案为：（1）如图所示；（2）$\\mathrm{U_{1}}$；（3）$R_{x}=$[图]．\n点评：解决此类问题主要是利用串联电路的电流相等，串联分压的特点进行分析求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_ST/images0.png",
+      "local": "images/e2/e2f5261526dc08c92f2f47a08e2b64f158eed974.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/images0.png",
+      "local": "images/76/7624ef29d32a9cb3946cad3e2c4268ec09559df9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/0.png",
+      "local": "images/5f/5f79c08cdcd5fcdbfa874eb14336cf52d34d0751.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/1.png",
+      "local": "images/72/729dc3c8c37c3a0a422755a36ab7c8a5c1978841.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/2.png",
+      "local": "images/41/41cb34b53b1e9068bd591fa03a4b7bff16b678a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409190330955241/SYS201310240919033095524033_DA/3.png",
+      "local": "images/53/53f1bf2b2165cfe8160c0c515c51b7bc440cfacc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_006e4888b8eea7a42ffda4ee1a9d1c79",
+  "textHash": "0197519dfe6250f0f255",
+  "crawledAt": "2026-12-12T09:03:30.616Z"
+}

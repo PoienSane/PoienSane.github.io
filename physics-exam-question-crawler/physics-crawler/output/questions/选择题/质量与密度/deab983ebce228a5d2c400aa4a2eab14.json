@@ -1,0 +1,54 @@
+{
+  "id": "deab983ebce228a5d2c400aa4a2eab14",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a05c27529.png\">如图所示，甲、乙、丙三只相同的杯子，分别盛有质量相同的水、酒精和盐水，则甲、乙、丙杯子中所盛的液体分别是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "水、盐水、酒精"
+    },
+    {
+      "label": "B",
+      "html": "盐水、酒精、水"
+    },
+    {
+      "label": "C",
+      "html": "酒精、水、盐水"
+    },
+    {
+      "label": "D",
+      "html": "水、酒精、盐水"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：利用密度公式分析，水、酒精、盐水的质量相同，分别注入完全相同的三个杯子里，因此密度小的液面高．<br>解答：由$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">分析，<br>水、酒精、盐水的质量相同，又分别注入完全相同的三个杯子里，所以密度小的液面高；<br>酒精的密度最小，故酒精的液面最高，即乙杯是酒精；<br>盐水的密度最大，故盐水的液面最低，即甲杯是盐水，则丙杯是水．<br>故选B．<br>点评：分析该问题采用的是控制变量法．即质量相同、三只相同的杯子、比较密度的大小，得出液面的高低．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，甲、乙、丙三只相同的杯子，分别盛有质量相同的水、酒精和盐水，则甲、乙、丙杯子中所盛的液体分别是",
+  "answerText": "B 分析：利用密度公式分析，水、酒精、盐水的质量相同，分别注入完全相同的三个杯子里，因此密度小的液面高．\n解答：由$\\rho =$[图]分析，\n水、酒精、盐水的质量相同，又分别注入完全相同的三个杯子里，所以密度小的液面高；\n酒精的密度最小，故酒精的液面最高，即乙杯是酒精；\n盐水的密度最大，故盐水的液面最低，即甲杯是盐水，则丙杯是水．\n故选B．\n点评：分析该问题采用的是控制变量法．即质量相同、三只相同的杯子、比较密度的大小，得出液面的高低．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a05c27529.png",
+      "local": "images/ed/ed00aac5e49a468e21dbf35abac9db441f84bec4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_deab983ebce228a5d2c400aa4a2eab14",
+  "textHash": "f67e6b44e5a037bb559b",
+  "crawledAt": "2026-12-12T09:52:41.535Z"
+}

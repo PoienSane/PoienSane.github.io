@@ -1,0 +1,37 @@
+{
+  "id": "6a40d4c6fcc8f4e9ff85ba0e311d3698",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201607/66/16c5ebf3.png\">某课外活动小组需要对两个定值电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和一只滑动变阻器$\\mathrm{R_{3}}$的电阻进行测量，将这些元件连成如图所示的电路．闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，将滑动变阻器的阻值调到最大时，电流表的读数为$0.2\\,\\mathrm{A}$，电压表的示数为$2\\,\\mathrm{V}$；若将$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到0时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.9\\,\\mathrm{A}$．求：<br>（1）$\\mathrm{R_{1}}$的阻值是多少？<br>（2）滑动变阻器的最大阻值$\\mathrm{R_{3}}$是多少？<br>（3）$\\mathrm{R_{2}}$的阻值是多少？",
+  "options": [],
+  "answer": "<b>分析</b> 先画出两种情况的等效电路图：<br>（1）当闭合开关$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，根据欧姆定律求出定值电阻$\\mathrm{R_{1}}$的阻值．<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片调到阻值为零处时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电压表测电源的电压，根据电压表的示数可知电源的电压；因电源的电压不变，根据串联电路的电压特点求出当闭合开关$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，滑动变阻器最大阻值两端的电压，根据欧姆定律求出滑动变阻器的最大阻值．<br>（3）根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流，再根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，利用欧姆定律求出定值电阻$\\mathrm{R_{2}}$的电阻．</p><p><b>解答</b> 解：当闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，等效电路图如图1示；当将开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，等效电路图如图2示；<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201607/236/3a536f4b.png\"><br>（1）当闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$时，此时电压表测的是电阻$\\mathrm{R_{1}}$两端的电压，电流表测的是通过电阻$\\mathrm{R_{1}}$的电流，<br>根据I=$\\frac{U}{R}$可知，$R_{1}=\\frac{{U}_{1}}{I}=\\frac{2V}{0.2A}=10\\,\\mathrm{\\Omega }$；<br>（2）由图2可知电源的电压$U=6\\,\\mathrm{V}$，由图1可知滑动变阻器最大阻值两端的电压$U_{3}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>根据I=$\\frac{U}{R}$可知，$R_{3}=\\frac{{U}_{3}}{I}=\\frac{4V}{0.2A}=20\\,\\mathrm{\\Omega }$；<br>（3）由图2可得：通过$\\mathrm{R_{1}}$的电流$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{10Ω}=0.6\\,\\mathrm{A}$；<br>根据并联电路干路电流等于各支路电流之和可知：<br>通过$\\mathrm{R_{2}}$的电流为$I_{2}=I-I_{1}=0.9\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.3\\,\\mathrm{A}$；<br>根据I=$\\frac{U}{R}$可知：$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.3A}=20\\,\\mathrm{\\Omega }$．<br>答：（1）$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$；<br>（2）滑动变阻器的最大阻值$\\mathrm{R_{3}}$是$20\\,\\mathrm{\\Omega }$；<br>（3）$\\mathrm{R_{2}}$的阻值是$20\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 对于此类结合电路图考查欧姆定律的题目，主要是搞清电路图的连接情况，利用欧姆定律进行求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]某课外活动小组需要对两个定值电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和一只滑动变阻器$\\mathrm{R_{3}}$的电阻进行测量，将这些元件连成如图所示的电路．闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，将滑动变阻器的阻值调到最大时，电流表的读数为$0.2\\,\\mathrm{A}$，电压表的示数为$2\\,\\mathrm{V}$；若将$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到0时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.9\\,\\mathrm{A}$．求：\n（1）$\\mathrm{R_{1}}$的阻值是多少？\n（2）滑动变阻器的最大阻值$\\mathrm{R_{3}}$是多少？\n（3）$\\mathrm{R_{2}}$的阻值是多少？",
+  "answerText": "分析 先画出两种情况的等效电路图：\n（1）当闭合开关$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，$\\mathrm{R_{1}}$与滑动变阻器的最大阻值串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，根据欧姆定律求出定值电阻$\\mathrm{R_{1}}$的阻值．\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片调到阻值为零处时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电压表测电源的电压，根据电压表的示数可知电源的电压；因电源的电压不变，根据串联电路的电压特点求出当闭合开关$\\mathrm{S_{1}}$、断开$\\mathrm{S_{2}}$时，滑动变阻器最大阻值两端的电压，根据欧姆定律求出滑动变阻器的最大阻值．\n（3）根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流，再根据并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，利用欧姆定律求出定值电阻$\\mathrm{R_{2}}$的电阻．\n解答 解：当闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，等效电路图如图1示；当将开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，等效电路图如图2示；\n[图]\n（1）当闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$时，此时电压表测的是电阻$\\mathrm{R_{1}}$两端的电压，电流表测的是通过电阻$\\mathrm{R_{1}}$的电流，\n根据I=$\\frac{U}{R}$可知，$R_{1}=\\frac{{U}_{1}}{I}=\\frac{2V}{0.2A}=10\\,\\mathrm{\\Omega }$；\n（2）由图2可知电源的电压$U=6\\,\\mathrm{V}$，由图1可知滑动变阻器最大阻值两端的电压$U_{3}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n根据I=$\\frac{U}{R}$可知，$R_{3}=\\frac{{U}_{3}}{I}=\\frac{4V}{0.2A}=20\\,\\mathrm{\\Omega }$；\n（3）由图2可得：通过$\\mathrm{R_{1}}$的电流$I_{1}=\\frac{U}{{R}_{1}}=\\frac{6V}{10Ω}=0.6\\,\\mathrm{A}$；\n根据并联电路干路电流等于各支路电流之和可知：\n通过$\\mathrm{R_{2}}$的电流为$I_{2}=I-I_{1}=0.9\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.3\\,\\mathrm{A}$；\n根据I=$\\frac{U}{R}$可知：$R_{2}=\\frac{U}{{I}_{2}}=\\frac{6V}{0.3A}=20\\,\\mathrm{\\Omega }$．\n答：（1）$\\mathrm{R_{1}}$的阻值是$10\\,\\mathrm{\\Omega }$；\n（2）滑动变阻器的最大阻值$\\mathrm{R_{3}}$是$20\\,\\mathrm{\\Omega }$；\n（3）$\\mathrm{R_{2}}$的阻值是$20\\,\\mathrm{\\Omega }$．\n点评 对于此类结合电路图考查欧姆定律的题目，主要是搞清电路图的连接情况，利用欧姆定律进行求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201607/66/16c5ebf3.png",
+      "local": "images/34/34f78a13aabd823cdf285b57a237ef565418d457.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201607/236/3a536f4b.png",
+      "local": "images/4b/4bce70ed0e9586239c7c3a3607d2e3d5fe157098.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 70,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6a40d4c6fcc8f4e9ff85ba0e311d3698",
+  "textHash": "59c3b5b82e6e65cbd04c",
+  "crawledAt": "2026-12-12T08:50:16.540Z"
+}

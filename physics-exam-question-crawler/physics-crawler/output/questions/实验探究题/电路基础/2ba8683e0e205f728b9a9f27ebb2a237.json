@@ -1,0 +1,41 @@
+{
+  "id": "2ba8683e0e205f728b9a9f27ebb2a237",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明在家看到爸爸正在拆开坏了的电子秤，其中一个元件让小明很感兴趣，爸爸告诉小明：这是一个压敏电阻。小明想对该压敏电阻一探究竟，于是，便设计了如图甲所示的电路，电源电压为$12\\,\\mathrm{V}$ ，R2是阻值为$20\\,\\mathrm{\\Omega }$的定值电阻，小明查资料得到了压敏电阻R1的阻值随压力的变化情况如图乙所示。当开关S 闭合后(不考虑温度对电阻的影响) ，则当电流表的示数为$0.15\\,\\mathrm{A}$ 时，压敏电阻受到的压力为_________N；当压力为$2\\,\\mathrm{N}$ 时，电路连续工作l0mim ，电阻R2产生的热量为__________ J。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610130948104110_ST/SYS201807171610130948104110_ST.001.png\" width=\"302\" height=\"132\"></p>",
+  "options": [],
+  "answer": "1 480",
+  "analysis": "【解析】电源电压为$12\\,\\mathrm{V}$ ，当电流表的示数为$0.15\\,\\mathrm{A}$ 时，电路的总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610130948104110_DA/SYS201807171610130948104110_DA.001.png\" width=\"121\" height=\"41\">，因R1与R2是串联，故$R1=R_{\\text{总}}-R2=80\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，从图乙可以得出当电阻$R1=60\\,\\mathrm{\\Omega }$时，对应的横坐标$F=1\\,\\mathrm{N}$；当压力为$2\\,\\mathrm{N}$ 时，从乙图可得此时$R1=40\\,\\mathrm{\\Omega }$，电路总电阻为$60\\,\\mathrm{\\Omega }$，此时电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610130948104110_DA/SYS201807171610130948104110_DA.002.png\" width=\"137\" height=\"41\">，电路连续工作l0mim ，电阻R2产生的热量$Q=I2R2\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$2\\times 20\\,\\mathrm{\\Omega }\\times 600\\,\\mathrm{s}=480\\,\\mathrm{J}$。 </p>",
+  "answerIsImage": false,
+  "stemText": "小明在家看到爸爸正在拆开坏了的电子秤，其中一个元件让小明很感兴趣，爸爸告诉小明：这是一个压敏电阻。小明想对该压敏电阻一探究竟，于是，便设计了如图甲所示的电路，电源电压为$12\\,\\mathrm{V}$ ，R2是阻值为$20\\,\\mathrm{\\Omega }$的定值电阻，小明查资料得到了压敏电阻R1的阻值随压力的变化情况如图乙所示。当开关S 闭合后(不考虑温度对电阻的影响) ，则当电流表的示数为$0.15\\,\\mathrm{A}$ 时，压敏电阻受到的压力为_________N；当压力为$2\\,\\mathrm{N}$ 时，电路连续工作l0mim ，电阻R2产生的热量为__________ J。\n[图]",
+  "answerText": "1 480 【解析】电源电压为$12\\,\\mathrm{V}$ ，当电流表的示数为$0.15\\,\\mathrm{A}$ 时，电路的总电阻$R_{\\text{总}}=$[图]，因R1与R2是串联，故$R1=R_{\\text{总}}-R2=80\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=60\\,\\mathrm{\\Omega }$，从图乙可以得出当电阻$R1=60\\,\\mathrm{\\Omega }$时，对应的横坐标$F=1\\,\\mathrm{N}$；当压力为$2\\,\\mathrm{N}$ 时，从乙图可得此时$R1=40\\,\\mathrm{\\Omega }$，电路总电阻为$60\\,\\mathrm{\\Omega }$，此时电流[图]，电路连续工作l0mim ，电阻R2产生的热量$Q=I2R2\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$2\\times 20\\,\\mathrm{\\Omega }\\times 600\\,\\mathrm{s}=480\\,\\mathrm{J}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610130948104110_ST/SYS201807171610130948104110_ST.001.png",
+      "local": "images/62/623f7834c4112872d11f364fd19036b4a72b236d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610130948104110_DA/SYS201807171610130948104110_DA.001.png",
+      "local": "images/de/de7bf1c7bffdee63f0d92ff79b8b6a864abd660b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/17/16/443ff70c/SYS201807171610130948104110_DA/SYS201807171610130948104110_DA.002.png",
+      "local": "images/fc/fc03fafa5dc172c6967abd0e6ab09ba7c8fb2043.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2ba8683e0e205f728b9a9f27ebb2a237",
+  "textHash": "2ba0074f8a66fc9f1f60",
+  "crawledAt": "2026-12-12T09:19:44.307Z"
+}

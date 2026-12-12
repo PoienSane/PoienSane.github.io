@@ -1,0 +1,77 @@
+{
+  "id": "97c3fb192a11d91131ead06a2c9a1211",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>目前，小汽车已进入寻常百姓家．如图1所示为某汽车公司自动测定油箱内油面高度的电路原理图．其中电源电压恒为$12\\,\\mathrm{V}$，R0为定值电阻．A为油量表（实际是一只量程为0﹣$0.6\\,\\mathrm{A}$的电流表），Rx为压敏电阻（其电阻值随电阻表面受到的液体压强增大而减小）．关于压敏电阻Rx的阻值与所受汽油压强的关系如下表所示（汽油的密度为$0.71\\times 103\\,\\mathrm{kg/m}3$ ， g取$10\\,\\mathrm{N/kg}$）： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_ST/SYS201708151032033404753099_ST.001.png\" width=\"553\" height=\"153\"></p><table><tbody><tr><td><p>Rx所受汽油的压强值/Pa</p></td><td><p> 0</p></td><td><p> 426</p></td><td><p> 852</p></td><td><p>1278</p></td></tr><tr><td><p>Rx对应的电阻值$/\\Omega$ </p></td><td><p> 90</p></td><td><p> 50</p></td><td><p> 30</p></td><td><p>10</p></td></tr></tbody></table><p><br>（1）该汽车油箱是长方体形容器，底面积为$0.3\\,\\mathrm{m}2$ ， 油箱内汽油高度达到$18\\,\\mathrm{cm}$时，油箱即装满，则油箱装满时汽油的质量是多少？<br>（2）油箱装满时，油量表的示数如图2所示，求定值电阻R0的值．<br>（3）当油箱内汽油用完时，油量表的指针指向某一位置，求此位置所对应的电流值．<br>（4）为了测试该汽车的油耗，将汽车油箱装满后，沿高速公路行驶$300\\,\\mathrm{km}$的路程，油量表的指针向左逐渐偏转到“E”，如图3所示，问该汽车每行驶$100\\,\\mathrm{km}$消耗汽油多少L（$1\\,\\mathrm{L}=1\\,\\mathrm{dm}3$）？</p>",
+  "options": [],
+  "answer": "<br>（1）已知：$S0=0.3\\,\\mathrm{m}2$ $h=18\\,\\mathrm{cm}=0.18\\,\\mathrm{m}$ $\\rho =0.71\\times 103\\,\\mathrm{kg/m}3$ $g=10\\,\\mathrm{N/kg}$ $U=12\\,\\mathrm{V}$ I最大$=0.6\\,\\mathrm{A}$ $IE=0.3\\,\\mathrm{A}$ $s=300\\,\\mathrm{km}$ </p><p>∵$\\rho =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.001.png\" width=\"12\" height=\"32\" class=\"math-img\"></p><p>∴油箱装满时汽油的质量是$m=\\rho V=\\rho S0\\,\\mathrm{h}=0.71\\times 103\\,\\mathrm{kg/m}3\\times 0.3\\,\\mathrm{m}2\\times 0.18\\,\\mathrm{m}=38.34\\,\\mathrm{kg}$</p><p>答：油箱装满时汽油的质量是$38.34\\,\\mathrm{kg}$</p><p><br>（2）油箱对压敏电阻的压强为$p=\\rho gh=0.71\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.18\\,\\mathrm{m}=1278\\,\\mathrm{Pa}$ </p><p>查表得，压敏电阻的阻值为$Rx=10\\,\\mathrm{\\Omega }$</p><p>∵I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.002.png\" width=\"10\" height=\"32\" class=\"math-img\"></p><p>∴电路电阻为R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.003.png\" width=\"26\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.004.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=20\\,\\mathrm{\\Omega }$</p><p>∴定值电阻的阻值为$R0=R$﹣$Rx=20\\,\\mathrm{\\Omega }$﹣$10\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$</p><p>答：定值电阻R0的值为$10\\,\\mathrm{\\Omega }$</p><p><br>（3）当油箱内汽油用完时，压敏电阻受到的压强为0，查表得，压敏电阻的阻值为$Rx=90\\,\\mathrm{\\Omega }$ </p><p>∴电路总电阻为$R_{\\text{总}}=Rx+R0=90\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=100\\,\\mathrm{\\Omega }$</p><p>∵I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.002.png\" width=\"10\" height=\"32\" class=\"math-img\"></p><p>∴电流表指针的位置为I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.005.png\" width=\"20\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.006.png\" width=\"32\" height=\"32\" class=\"math-img\"> $=0.12\\,\\mathrm{A}$</p><p>答：当油箱内汽油用完时，此位置所对应的电流值为$0.12\\,\\mathrm{A}$．</p><p><br>（4）油量表的指针向左逐渐偏转到“E”，电路电阻为$RE=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.007.png\" width=\"13\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.008.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=40\\,\\mathrm{\\Omega }$ </p><p>∴压敏电阻的阻值为$Rx=RE$﹣$R0=40\\,\\mathrm{\\Omega }$﹣$10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$</p><p>查表得，压敏电阻受到的压强为p′$=852\\,\\mathrm{Pa}$</p><p>∴汽油的深度为h′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.009.png\" width=\"15\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.010.png\" width=\"159\" height=\"35\" class=\"math-img\"> $=0.12\\,\\mathrm{m}$</p><p>汽油减少的体积为$\\Delta V=S$（h﹣h′）$=0.3\\,\\mathrm{m}2\\times$（$0.18\\,\\mathrm{m}$﹣$0.12\\,\\mathrm{m}$）$=0.018\\,\\mathrm{m}3=18\\,\\mathrm{L}$</p><p>∴$100\\,\\mathrm{km}$耗油体积为$V0=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.011.png\" width=\"9\" height=\"32\" class=\"math-img\"> $\\Delta V=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.011.png\" width=\"9\" height=\"32\" class=\"math-img\"> $\\times 18\\,\\mathrm{L}=6\\,\\mathrm{L}$．</p><p>答：该汽车每行驶$100\\,\\mathrm{km}$消耗汽油$6\\,\\mathrm{L}$",
+  "analysis": "【解析】①已知油箱底面积和汽油高度，可以得到汽油的体积；已知汽油密度和体积，利用公式$m=\\rho V$得到汽油的质量；②已知汽油密度和深度，利用公式$p=\\rho gh$得到油箱对Rx的压强；由压敏电阻Rx的阻值与所受汽油压强的关系表可以得到此时Rx的阻值；由指针位置知，此时电路电流最大，已知电源电压和电路电流，可以得到电路电阻；已知电路电阻和Rx的阻值，两者之差就是定值电阻R0的阻值；③当油箱内汽油用完时，压敏电阻受到的压强为0，根据关系表可以得到此时压敏电阻的阻值；已知压敏电阻和定值电阻的阻值，可以得到电路总电阻；已知电源电压和电路总电阻，利用欧姆定律得到电路电流，也就是指针所指位置；④已知电源电压和电路电流，可以得到电路总电阻，已知电路总电阻和定值电阻阻值，可以得到压敏电阻的阻值，根据压敏电阻Rx的阻值与所受汽油压强的关系表可以得到此时的压强；已知汽油产生的压强和汽油的密度，可以得到汽油的深度；已知汽油原来的深度和现在的深度，可以得到减少的深度；已知油箱的底面积和减少的深度，可以得到减少的体积；已知行驶的路程和汽油减少的体积，得到$100\\,\\mathrm{km}$消耗汽油的体积．<br>【考点精析】本题主要考查了欧姆定律及其应用的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能正确解答此题．</p>",
+  "answerIsImage": false,
+  "stemText": "目前，小汽车已进入寻常百姓家．如图1所示为某汽车公司自动测定油箱内油面高度的电路原理图．其中电源电压恒为$12\\,\\mathrm{V}$，R0为定值电阻．A为油量表（实际是一只量程为0﹣$0.6\\,\\mathrm{A}$的电流表），Rx为压敏电阻（其电阻值随电阻表面受到的液体压强增大而减小）．关于压敏电阻Rx的阻值与所受汽油压强的关系如下表所示（汽油的密度为$0.71\\times 103\\,\\mathrm{kg/m}3$ ， g取$10\\,\\mathrm{N/kg}$）： [图]\nRx所受汽油的压强值/Pa\n | 0\n | 426\n | 852\n | 1278\n | \nRx对应的电阻值$/\\Omega$ \n | 90\n | 50\n | 30\n | 10\n | \n（1）该汽车油箱是长方体形容器，底面积为$0.3\\,\\mathrm{m}2$ ， 油箱内汽油高度达到$18\\,\\mathrm{cm}$时，油箱即装满，则油箱装满时汽油的质量是多少？\n（2）油箱装满时，油量表的示数如图2所示，求定值电阻R0的值．\n（3）当油箱内汽油用完时，油量表的指针指向某一位置，求此位置所对应的电流值．\n（4）为了测试该汽车的油耗，将汽车油箱装满后，沿高速公路行驶$300\\,\\mathrm{km}$的路程，油量表的指针向左逐渐偏转到“E”，如图3所示，问该汽车每行驶$100\\,\\mathrm{km}$消耗汽油多少L（$1\\,\\mathrm{L}=1\\,\\mathrm{dm}3$）？",
+  "answerText": "（1）已知：$S0=0.3\\,\\mathrm{m}2$ $h=18\\,\\mathrm{cm}=0.18\\,\\mathrm{m}$ $\\rho =0.71\\times 103\\,\\mathrm{kg/m}3$ $g=10\\,\\mathrm{N/kg}$ $U=12\\,\\mathrm{V}$ I最大$=0.6\\,\\mathrm{A}$ $IE=0.3\\,\\mathrm{A}$ $s=300\\,\\mathrm{km}$ \n∵$\\rho =$ [图]\n∴油箱装满时汽油的质量是$m=\\rho V=\\rho S0\\,\\mathrm{h}=0.71\\times 103\\,\\mathrm{kg/m}3\\times 0.3\\,\\mathrm{m}2\\times 0.18\\,\\mathrm{m}=38.34\\,\\mathrm{kg}$\n答：油箱装满时汽油的质量是$38.34\\,\\mathrm{kg}$\n（2）油箱对压敏电阻的压强为$p=\\rho gh=0.71\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 0.18\\,\\mathrm{m}=1278\\,\\mathrm{Pa}$ \n查表得，压敏电阻的阻值为$Rx=10\\,\\mathrm{\\Omega }$\n∵I= [图]\n∴电路电阻为R= [图] $=$ [图] $=20\\,\\mathrm{\\Omega }$\n∴定值电阻的阻值为$R0=R$﹣$Rx=20\\,\\mathrm{\\Omega }$﹣$10\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$\n答：定值电阻R0的值为$10\\,\\mathrm{\\Omega }$\n（3）当油箱内汽油用完时，压敏电阻受到的压强为0，查表得，压敏电阻的阻值为$Rx=90\\,\\mathrm{\\Omega }$ \n∴电路总电阻为$R_{\\text{总}}=Rx+R0=90\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=100\\,\\mathrm{\\Omega }$\n∵I= [图]\n∴电流表指针的位置为I= [图] $=$ [图] $=0.12\\,\\mathrm{A}$\n答：当油箱内汽油用完时，此位置所对应的电流值为$0.12\\,\\mathrm{A}$．\n（4）油量表的指针向左逐渐偏转到“E”，电路电阻为$RE=$ [图] $=$ [图] $=40\\,\\mathrm{\\Omega }$ \n∴压敏电阻的阻值为$Rx=RE$﹣$R0=40\\,\\mathrm{\\Omega }$﹣$10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$\n查表得，压敏电阻受到的压强为p′$=852\\,\\mathrm{Pa}$\n∴汽油的深度为h′$=$ [图] $=$ [图] $=0.12\\,\\mathrm{m}$\n汽油减少的体积为$\\Delta V=S$（h﹣h′）$=0.3\\,\\mathrm{m}2\\times$（$0.18\\,\\mathrm{m}$﹣$0.12\\,\\mathrm{m}$）$=0.018\\,\\mathrm{m}3=18\\,\\mathrm{L}$\n∴$100\\,\\mathrm{km}$耗油体积为$V0=$ [图] $\\Delta V=$ [图] $\\times 18\\,\\mathrm{L}=6\\,\\mathrm{L}$．\n答：该汽车每行驶$100\\,\\mathrm{km}$消耗汽油$6\\,\\mathrm{L}$ 【解析】①已知油箱底面积和汽油高度，可以得到汽油的体积；已知汽油密度和体积，利用公式$m=\\rho V$得到汽油的质量；②已知汽油密度和深度，利用公式$p=\\rho gh$得到油箱对Rx的压强；由压敏电阻Rx的阻值与所受汽油压强的关系表可以得到此时Rx的阻值；由指针位置知，此时电路电流最大，已知电源电压和电路电流，可以得到电路电阻；已知电路电阻和Rx的阻值，两者之差就是定值电阻R0的阻值；③当油箱内汽油用完时，压敏电阻受到的压强为0，根据关系表可以得到此时压敏电阻的阻值；已知压敏电阻和定值电阻的阻值，可以得到电路总电阻；已知电源电压和电路总电阻，利用欧姆定律得到电路电流，也就是指针所指位置；④已知电源电压和电路电流，可以得到电路总电阻，已知电路总电阻和定值电阻阻值，可以得到压敏电阻的阻值，根据压敏电阻Rx的阻值与所受汽油压强的关系表可以得到此时的压强；已知汽油产生的压强和汽油的密度，可以得到汽油的深度；已知汽油原来的深度和现在的深度，可以得到减少的深度；已知油箱的底面积和减少的深度，可以得到减少的体积；已知行驶的路程和汽油减少的体积，得到$100\\,\\mathrm{km}$消耗汽油的体积．\n【考点精析】本题主要考查了欧姆定律及其应用的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能正确解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_ST/SYS201708151032033404753099_ST.001.png",
+      "local": "images/00/00d35db85807934fe3ec9af48811cc77a3967b8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.001.png",
+      "local": "images/ad/adfc0b6a8b1109ddeee9e8eb33b18f16f7c93fe0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.002.png",
+      "local": "images/cb/cb677eef5e67e33b93bbaf94ff214e8440fb6b9f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.003.png",
+      "local": "images/c7/c736b838c4eee788607897d0fd3702e9550bdae9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.004.png",
+      "local": "images/f6/f68a26508b4aff1d23ab99d63e8d229d8002a07b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.005.png",
+      "local": "images/65/65549e5bd64c78fd4f9145defd6bdc7a0f75a012.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.006.png",
+      "local": "images/b3/b3ae520a07487e6f0f7a21158d7a2036774d33ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.007.png",
+      "local": "images/a7/a734f44ca60c902c788274da1bcb9177a44bda93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.008.png",
+      "local": "images/b9/b90b94a7382077a14c96766b3570219aed2002b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.009.png",
+      "local": "images/5d/5d85adab48e0c0b77ba83d4211c5e8a6109849c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.010.png",
+      "local": "images/6b/6b37a2d839b1ea3b40ccc6f9b6644e32074db55e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032033404753099_DA/SYS201708151032033404753099_DA.011.png",
+      "local": "images/be/be3e3e80c25af879e239200313448ebbd88f66be.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 61,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_97c3fb192a11d91131ead06a2c9a1211",
+  "textHash": "bb6c27cede098d02a5c6",
+  "crawledAt": "2026-12-12T09:51:36.563Z"
+}

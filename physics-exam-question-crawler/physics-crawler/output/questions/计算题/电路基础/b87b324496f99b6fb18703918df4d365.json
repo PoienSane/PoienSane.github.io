@@ -1,0 +1,33 @@
+{
+  "id": "b87b324496f99b6fb18703918df4d365",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在如图所示电路中，电源电压为$3\\,\\mathrm{V}$.当闭合开关后，$\\mathrm{V_{2}}$的示数$1\\,\\mathrm{V}$.求：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408241952403313852.png\">（1）$\\mathrm{V_{1}}$的示数； （2）$\\mathrm{L_{1}}$两端的电压.</p>",
+  "options": [],
+  "answer": "$3\\,\\mathrm{V}$；$2\\,\\mathrm{V}$",
+  "analysis": "<p>分析：两个灯泡为串联，串联电路中各电器两端的电压之和等于总电压．$\\mathrm{V_{1}}$的示数为电源电压，$\\mathrm{V_{2}}$的示数为$\\mathrm{L_{2}}$两端的电压．<br>解答：解：从电路图可以看出$\\mathrm{V_{1}}$测量的是电源两端的电压U，$\\mathrm{V_{2}}$测量的是$\\mathrm{L_{2}}$两端的电压$\\mathrm{U_{2}}$，从题意知道：$U=3\\,\\mathrm{V}$，$U_{2}=1\\,\\mathrm{V}$，所以$\\mathrm{L_{1}}$两端的电压为：$U_{1}=U-U_{2}=3\\,\\mathrm{V}-1\\,\\mathrm{V}=2\\,\\mathrm{V}$；<br>故答案为：$3\\,\\mathrm{V}$，$2\\,\\mathrm{V}$．<br>点评：此题考查了串联电路的电压规律，属于简单题型．</p>",
+  "answerIsImage": false,
+  "stemText": "在如图所示电路中，电源电压为$3\\,\\mathrm{V}$.当闭合开关后，$\\mathrm{V_{2}}$的示数$1\\,\\mathrm{V}$.求：\n[图]（1）$\\mathrm{V_{1}}$的示数； （2）$\\mathrm{L_{1}}$两端的电压.",
+  "answerText": "$3\\,\\mathrm{V}$；$2\\,\\mathrm{V}$ 分析：两个灯泡为串联，串联电路中各电器两端的电压之和等于总电压．$\\mathrm{V_{1}}$的示数为电源电压，$\\mathrm{V_{2}}$的示数为$\\mathrm{L_{2}}$两端的电压．\n解答：解：从电路图可以看出$\\mathrm{V_{1}}$测量的是电源两端的电压U，$\\mathrm{V_{2}}$测量的是$\\mathrm{L_{2}}$两端的电压$\\mathrm{U_{2}}$，从题意知道：$U=3\\,\\mathrm{V}$，$U_{2}=1\\,\\mathrm{V}$，所以$\\mathrm{L_{1}}$两端的电压为：$U_{1}=U-U_{2}=3\\,\\mathrm{V}-1\\,\\mathrm{V}=2\\,\\mathrm{V}$；\n故答案为：$3\\,\\mathrm{V}$，$2\\,\\mathrm{V}$．\n点评：此题考查了串联电路的电压规律，属于简单题型．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408241952403313852.png",
+      "local": "images/b4/b466d8689905e9c33d03784a2a46a28a091b5d68.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b87b324496f99b6fb18703918df4d365",
+  "textHash": "f347f77e2073970ece76",
+  "crawledAt": "2026-12-12T09:21:38.253Z"
+}

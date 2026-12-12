@@ -1,0 +1,41 @@
+{
+  "id": "1d1066ee280b027dc150210d09331ccd",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "将标有“$8\\,\\mathrm{V}$ $16\\,\\mathrm{W}$”的灯泡$\\mathrm{L_{1}}$和标有“$12\\,\\mathrm{V}$ $36\\,\\mathrm{W}$”的灯泡$\\mathrm{L_{2}}$串联后接到电压为$20\\,\\mathrm{V}$的电路中，则（ ）<br>A．两灯都能正常发光<br>B．只有$\\mathrm{L_{1}}$正常发光<br>C．只有$\\mathrm{L_{2}}$正常发光<br>D．两灯都不能正常发光",
+  "options": [],
+  "answer": "<em>分析：</em>先求得两灯的电阻，再由欧姆定律求得电路中的电流，由功率公式求得实际功率即可判定能不能正常发光．<br><em>解答：</em>解：由$P=UI$得：两灯的额定电流分别为：$I_{1}=2\\,\\mathrm{A}$，$I_{2}=3\\,\\mathrm{A}$<br>由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960014_DA/0.png\">得：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960014_DA/1.png\">，则可求得：$R_{1}=2.25\\,\\mathrm{\\Omega }$，$R_{2}=4\\,\\mathrm{\\Omega }$，<br>则串联后，电路的电流为；I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960014_DA/2.png\">$=3.2\\,\\mathrm{A}$；<br>则两灯均未达到额定电流，故都不能正常发光．<br>故选D<br><em>点评：</em>判断两灯能否正常发光，可以根据电流、电压以及功率与额定值进行比较判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将标有“$8\\,\\mathrm{V}$ $16\\,\\mathrm{W}$”的灯泡$\\mathrm{L_{1}}$和标有“$12\\,\\mathrm{V}$ $36\\,\\mathrm{W}$”的灯泡$\\mathrm{L_{2}}$串联后接到电压为$20\\,\\mathrm{V}$的电路中，则（ ）\nA．两灯都能正常发光\nB．只有$\\mathrm{L_{1}}$正常发光\nC．只有$\\mathrm{L_{2}}$正常发光\nD．两灯都不能正常发光",
+  "answerText": "分析：先求得两灯的电阻，再由欧姆定律求得电路中的电流，由功率公式求得实际功率即可判定能不能正常发光．\n解答：解：由$P=UI$得：两灯的额定电流分别为：$I_{1}=2\\,\\mathrm{A}$，$I_{2}=3\\,\\mathrm{A}$\n由P=[图]得：R=[图]，则可求得：$R_{1}=2.25\\,\\mathrm{\\Omega }$，$R_{2}=4\\,\\mathrm{\\Omega }$，\n则串联后，电路的电流为；I=[图]$=3.2\\,\\mathrm{A}$；\n则两灯均未达到额定电流，故都不能正常发光．\n故选D\n点评：判断两灯能否正常发光，可以根据电流、电压以及功率与额定值进行比较判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960014_DA/0.png",
+      "local": "images/92/92cf1f0e708fd2bb8454df343e81b6f368d78387.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960014_DA/1.png",
+      "local": "images/e1/e1c80f396f755a468dff7e901b80494d861eb94b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180851461496083/SYS201311041808514614960014_DA/2.png",
+      "local": "images/70/70339401d22d5cf31ab4c13343682b0b0d302975.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1d1066ee280b027dc150210d09331ccd",
+  "textHash": "bd6c1394d07911004a5f",
+  "crawledAt": "2026-12-12T10:00:15.388Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "9ede2d93cf3704f1633079e1f6e5a0be",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "12．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201502/151/513eb1d5.png\">有种电器是电热饮水机，它有加热和保温两种工作状态（由机内温控开关$\\mathrm{S_{0}}$自动控制），从说明书上收集到如下数据及图所示的电路原理图．<br>（1）请分析说明温控开关$\\mathrm{S_{0}}$断开时，饮水机处于加热还是保温状态；<br>（2）求电阻$\\mathrm{R_{1}}$的阻值；<br>（3）若该电热饮水机正常工作，加热效率为80%，求将满箱的水从$20^\\circ\\mathrm{C}$加热到$80^\\circ\\mathrm{C}$需要多长时间？（$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），保留一位小数）．<br><table><tbody><tr><td>热水箱容量</td><td>$2\\,\\mathrm{L}$</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>加热时的功率</td><td>$400\\,\\mathrm{W}$</td></tr><tr><td>保温时的功率</td><td>$40\\,\\mathrm{W}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> （1）温控开关$\\mathrm{S_{0}}$断开时，只有$\\mathrm{R_{2}}$连入电路，分析电路电阻的大小，根据电功率公式分析电路功率大小可知饮水机处于哪种工作状态．<br>（2）饮水机处于加热与保温时的功率，由功率的变形公式R=$\\frac{{U}^{2}}{P}$求出电阻$\\mathrm{R_{1}}$的阻值；<br>（3）已知热水箱容量可求出水的质量，又知初温和末温，利用$Q=cm\\Delta t$计算出吸收的热量；<br>知道加热效率，求出消耗的电能，又知道加热时的功率，应用功率公式求出加热时间．</p><p><b>解答</b> 解：（1）由电路图可知，当$\\mathrm{S_{0}}$断开时，只有$\\mathrm{R_{2}}$连入电路；当$\\mathrm{S_{0}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$均被连入电路，<br>且为并联．两种情况相比，当$\\mathrm{S_{0}}$断开时电路电阻大，饮水机的工作电流较小，<br>根据$P=UI$可知，此时饮水机消耗的电功率也较小，故当$\\mathrm{S_{0}}$断开时饮水机处于保温状态．<br>（2）只用电阻$\\mathrm{R_{2}}$接入电路时，饮水机处于保温状态，<br>由P=$\\frac{{U}^{2}}{P}$可知，电阻$\\mathrm{R_{2}}$的阻值$R_{2}=\\frac{{U}^{2}}{{P}_{\\text{保温}}}=\\frac{（220V）^{2}}{40W}=1210\\,\\mathrm{\\Omega }$，<br>电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联时，饮水机处于加热状态，<br>由P=$\\frac{{U}^{2}}{R}$可知，电路总电阻$R_{\\text{总}}=\\frac{{U}^{2}}{{P}_{\\text{加热}}}=\\frac{（220V）^{2}}{400W}=121\\,\\mathrm{\\Omega }$，<br>由并联电路特点知：$\\frac{1}{{R}_{\\text{总}}}=\\frac{1}{{R}_{1}}$+$\\frac{1}{{R}_{2}}$，<br>即：$\\frac{1}{121Ω}=\\frac{1}{1210Ω}$+$\\frac{1}{{R}_{1}}$，解得：$R_{1}\\approx 134.4\\,\\mathrm{\\Omega }$；<br>（3）由$\\rho =\\frac{m}{V}$可知，水的质量：<br>$m=\\rho V=10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\times 10^{-3}\\,\\mathrm{m^{3}}=2\\,\\mathrm{kg}$，<br>水吸收的热量：$Q_{\\text{吸}}=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=5.04\\times 10^{5}\\,\\mathrm{J}$；<br>加热效率为$\\eta _{\\text{热}}=80\\%$，<br>根据$\\eta =\\frac{{Q}_{\\text{吸}}}{W}$可知，<br>故消耗的电能为：W=$\\frac{{Q}_{\\text{吸}}}{η}=$\\frac{5.04×1{0}^{5}J}{80%}$=6.3\\times 10^{5}\\,\\mathrm{J}$，<br>由$W=Pt$可知，加热时间为：t=$\\frac{W}{{P}_{\\text{加热}}}=\\frac{6.3×1{0}^{5}J}{400W}=1575\\,\\mathrm{s}$．<br>答：（1）温控开关$\\mathrm{S_{0}}$断开时，饮水机处于保温状态．<br>（2）电阻$\\mathrm{R_{1}}$的阻值是$134.4\\,\\mathrm{\\Omega }$．<br>（3）将满箱的水从$20^\\circ\\mathrm{C}$加热到$80^\\circ\\mathrm{C}$需要的时间是$1575\\,\\mathrm{s}$．</p><p><b>点评</b> 本题考查学生对实际用电器电功率的分析以及运用电功率公式结合欧姆定律计算相关物理量的能力；分析清楚电路结构，知道何时饮水机处于加热状态、何时处于保温状态，是正确解题的关键，灵活应用功率的变形公式、并联电路的特点可以正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "12．[图]有种电器是电热饮水机，它有加热和保温两种工作状态（由机内温控开关$\\mathrm{S_{0}}$自动控制），从说明书上收集到如下数据及图所示的电路原理图．\n（1）请分析说明温控开关$\\mathrm{S_{0}}$断开时，饮水机处于加热还是保温状态；\n（2）求电阻$\\mathrm{R_{1}}$的阻值；\n（3）若该电热饮水机正常工作，加热效率为80%，求将满箱的水从$20^\\circ\\mathrm{C}$加热到$80^\\circ\\mathrm{C}$需要多长时间？（$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$），保留一位小数）．\n热水箱容量 | $2\\,\\mathrm{L}$ | \n额定电压 | $220\\,\\mathrm{V}$ | \n加热时的功率 | $400\\,\\mathrm{W}$ | \n保温时的功率 | $40\\,\\mathrm{W}$ |",
+  "answerText": "分析 （1）温控开关$\\mathrm{S_{0}}$断开时，只有$\\mathrm{R_{2}}$连入电路，分析电路电阻的大小，根据电功率公式分析电路功率大小可知饮水机处于哪种工作状态．\n（2）饮水机处于加热与保温时的功率，由功率的变形公式R=$\\frac{{U}^{2}}{P}$求出电阻$\\mathrm{R_{1}}$的阻值；\n（3）已知热水箱容量可求出水的质量，又知初温和末温，利用$Q=cm\\Delta t$计算出吸收的热量；\n知道加热效率，求出消耗的电能，又知道加热时的功率，应用功率公式求出加热时间．\n解答 解：（1）由电路图可知，当$\\mathrm{S_{0}}$断开时，只有$\\mathrm{R_{2}}$连入电路；当$\\mathrm{S_{0}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$均被连入电路，\n且为并联．两种情况相比，当$\\mathrm{S_{0}}$断开时电路电阻大，饮水机的工作电流较小，\n根据$P=UI$可知，此时饮水机消耗的电功率也较小，故当$\\mathrm{S_{0}}$断开时饮水机处于保温状态．\n（2）只用电阻$\\mathrm{R_{2}}$接入电路时，饮水机处于保温状态，\n由P=$\\frac{{U}^{2}}{P}$可知，电阻$\\mathrm{R_{2}}$的阻值$R_{2}=\\frac{{U}^{2}}{{P}_{\\text{保温}}}=\\frac{（220V）^{2}}{40W}=1210\\,\\mathrm{\\Omega }$，\n电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联时，饮水机处于加热状态，\n由P=$\\frac{{U}^{2}}{R}$可知，电路总电阻$R_{\\text{总}}=\\frac{{U}^{2}}{{P}_{\\text{加热}}}=\\frac{（220V）^{2}}{400W}=121\\,\\mathrm{\\Omega }$，\n由并联电路特点知：$\\frac{1}{{R}_{\\text{总}}}=\\frac{1}{{R}_{1}}$+$\\frac{1}{{R}_{2}}$，\n即：$\\frac{1}{121Ω}=\\frac{1}{1210Ω}$+$\\frac{1}{{R}_{1}}$，解得：$R_{1}\\approx 134.4\\,\\mathrm{\\Omega }$；\n（3）由$\\rho =\\frac{m}{V}$可知，水的质量：\n$m=\\rho V=10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\times 10^{-3}\\,\\mathrm{m^{3}}=2\\,\\mathrm{kg}$，\n水吸收的热量：$Q_{\\text{吸}}=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 2\\,\\mathrm{kg}\\times$（$80^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=5.04\\times 10^{5}\\,\\mathrm{J}$；\n加热效率为$\\eta _{\\text{热}}=80\\%$，\n根据$\\eta =\\frac{{Q}_{\\text{吸}}}{W}$可知，\n故消耗的电能为：W=$\\frac{{Q}_{\\text{吸}}}{η}=$\\frac{5.04×1{0}^{5}J}{80%}$=6.3\\times 10^{5}\\,\\mathrm{J}$，\n由$W=Pt$可知，加热时间为：t=$\\frac{W}{{P}_{\\text{加热}}}=\\frac{6.3×1{0}^{5}J}{400W}=1575\\,\\mathrm{s}$．\n答：（1）温控开关$\\mathrm{S_{0}}$断开时，饮水机处于保温状态．\n（2）电阻$\\mathrm{R_{1}}$的阻值是$134.4\\,\\mathrm{\\Omega }$．\n（3）将满箱的水从$20^\\circ\\mathrm{C}$加热到$80^\\circ\\mathrm{C}$需要的时间是$1575\\,\\mathrm{s}$．\n点评 本题考查学生对实际用电器电功率的分析以及运用电功率公式结合欧姆定律计算相关物理量的能力；分析清楚电路结构，知道何时饮水机处于加热状态、何时处于保温状态，是正确解题的关键，灵活应用功率的变形公式、并联电路的特点可以正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201502/151/513eb1d5.png",
+      "local": "images/6b/6b1a8a01b5085b93ed1afc64162119b02601a317.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 74,
+  "formulaFailed": 1,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9ede2d93cf3704f1633079e1f6e5a0be",
+  "textHash": "6de8f2e9a1bf4a507dc0",
+  "crawledAt": "2026-12-12T09:06:37.843Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "5025173cb62d5faf955bfff76878e33c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年四川省眉山市仁寿县联谊学校八年级（上）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，定值电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，滑动变阻器R的阻值变化范围为0～$20\\,\\mathrm{\\Omega }$，当滑片P移到R的最左端时，电流表的示数为$0.6\\,\\mathrm{A}$，当滑片P移到R的最右端时电流表和电压表的示数各是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123135932575976/SYS201310291231359325759023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>通过分析电路图我们可知：定值电阻$\\mathrm{R_{1}}$与滑动变阻器R是串联的，电压表并联在变阻器R两端，测变阻器R两端的电压．当滑片P移到R的最左端时，此时变阻器R的阻值为零，电路中只有$\\mathrm{R_{1}}$，根据电流表的示数和R1的阻值我们就可以计算出电源电压．当滑片P移到R的最右端时，此时变阻器的阻值为$20\\,\\mathrm{\\Omega }$，然后计算出总电阻，再根据电源电压不变，求出电流，最后就可以计算出R两端的电压．<br><em>解答：</em>解：当滑片P移到R的最左端时，$R=0$； 所以此时$\\mathrm{R_{1}}$两端的电压$\\mathrm{U_{1}}$等于电源电压U，即：$U=U_{1}=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$<br>当滑片P移到R的最右端时，$R=20\\,\\mathrm{\\Omega }$； 此时电路的总电阻：$R_{\\text{总}}=R+R_{1}=20\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$<br>电路中的电流：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123135932575976/SYS201310291231359325759023_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123135932575976/SYS201310291231359325759023_DA/1.png\">$=0.2\\,\\mathrm{A}$<br>变阻器两端的电压：$U_{R}=IR=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$<br>答：当滑片P移到R的最右端时电流表的示数是$0.2\\,\\mathrm{A}$；电压表的示数是$4\\,\\mathrm{V}$．<br><em>点评：</em>解答这类题时，要先分析电路的连接方式和电表的位置，然后用欧姆定律分析、计算即可．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，定值电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，滑动变阻器R的阻值变化范围为0～$20\\,\\mathrm{\\Omega }$，当滑片P移到R的最左端时，电流表的示数为$0.6\\,\\mathrm{A}$，当滑片P移到R的最右端时电流表和电压表的示数各是多少？\n[图]",
+  "answerText": "分析：通过分析电路图我们可知：定值电阻$\\mathrm{R_{1}}$与滑动变阻器R是串联的，电压表并联在变阻器R两端，测变阻器R两端的电压．当滑片P移到R的最左端时，此时变阻器R的阻值为零，电路中只有$\\mathrm{R_{1}}$，根据电流表的示数和R1的阻值我们就可以计算出电源电压．当滑片P移到R的最右端时，此时变阻器的阻值为$20\\,\\mathrm{\\Omega }$，然后计算出总电阻，再根据电源电压不变，求出电流，最后就可以计算出R两端的电压．\n解答：解：当滑片P移到R的最左端时，$R=0$； 所以此时$\\mathrm{R_{1}}$两端的电压$\\mathrm{U_{1}}$等于电源电压U，即：$U=U_{1}=0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$\n当滑片P移到R的最右端时，$R=20\\,\\mathrm{\\Omega }$； 此时电路的总电阻：$R_{\\text{总}}=R+R_{1}=20\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$\n电路中的电流：I=[图]$=$[图]$=0.2\\,\\mathrm{A}$\n变阻器两端的电压：$U_{R}=IR=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$\n答：当滑片P移到R的最右端时电流表的示数是$0.2\\,\\mathrm{A}$；电压表的示数是$4\\,\\mathrm{V}$．\n点评：解答这类题时，要先分析电路的连接方式和电表的位置，然后用欧姆定律分析、计算即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123135932575976/SYS201310291231359325759023_ST/images0.png",
+      "local": "images/42/42c9b52fc1b8665f44fd1455a00c46672135befb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123135932575976/SYS201310291231359325759023_DA/0.png",
+      "local": "images/75/7516dc466ee7b2e82ba8fa1857b62a606b826e94.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123135932575976/SYS201310291231359325759023_DA/1.png",
+      "local": "images/5b/5b6617af7a0a99ab6c12597e866e1661a0d85e37.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5025173cb62d5faf955bfff76878e33c",
+  "textHash": "9a31b66cf95a9e910ba1",
+  "crawledAt": "2026-12-12T09:28:53.456Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "c50b7eca06dac988ce65ef5d7a7e9039",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图中所示的电路中，不计温度对灯丝电阻的影响，电源电压保持不变．当在ab间接入“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯泡时，闭合开关，灯L恰能正常发光；断开开关，在ab间换接入一个“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的灯泡后，再闭合开关，下列说法错误的是（ ）<table><tbody><tr><td>A．灯L将变亮</td><td>B．灯L将变暗</td></tr><tr><td>C．换接的灯可能烧坏</td><td>D．电路总功率要变小</td></tr></tbody></table><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251917515257297.png\"></p>",
+  "options": [],
+  "answer": "由R=<table><tbody><tr><td>U2</td></tr><tr><td>P</td></tr></tbody></table>知：“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯泡电阻为：$6\\,\\mathrm{\\Omega }$，“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的灯泡电阻为：$9\\,\\mathrm{\\Omega }$．<br>当在ab间接入“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯泡时，闭合开关，灯L恰能正常发光；<br>若在ab间换接入一个“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的灯泡后，电路的总电阻变大，电流变小，所以灯L不能正常发光；<br>电流变小时，由$U=IR$知：灯L两端的电压变小，所以接入的灯泡分得的电压变大（电源电压不变），因此换接的灯泡可能被烧毁；<br>由$P=I^{2}R$知，在灯L的电阻不变时，电流变小，则灯L的实际功率变小，即灯L变暗；<br>由P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>知，电源电压不变，总阻值变大，则电路消耗的总功率变小；<br>综上分析可知：选项A肯定有误，故选A．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图中所示的电路中，不计温度对灯丝电阻的影响，电源电压保持不变．当在ab间接入“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯泡时，闭合开关，灯L恰能正常发光；断开开关，在ab间换接入一个“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的灯泡后，再闭合开关，下列说法错误的是（ ）A．灯L将变亮 | B．灯L将变暗 | \nC．换接的灯可能烧坏 | D．电路总功率要变小 | \n[图]",
+  "answerText": "由R=U2 | \nP | \n知：“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯泡电阻为：$6\\,\\mathrm{\\Omega }$，“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的灯泡电阻为：$9\\,\\mathrm{\\Omega }$．\n当在ab间接入“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯泡时，闭合开关，灯L恰能正常发光；\n若在ab间换接入一个“$6\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的灯泡后，电路的总电阻变大，电流变小，所以灯L不能正常发光；\n电流变小时，由$U=IR$知：灯L两端的电压变小，所以接入的灯泡分得的电压变大（电源电压不变），因此换接的灯泡可能被烧毁；\n由$P=I^{2}R$知，在灯L的电阻不变时，电流变小，则灯L的实际功率变小，即灯L变暗；\n由P=U2 | \nR | \n知，电源电压不变，总阻值变大，则电路消耗的总功率变小；\n综上分析可知：选项A肯定有误，故选A．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251917515257297.png",
+      "local": "images/c9/c978da8ac317d6438a0a3187743f9028aa804424.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c50b7eca06dac988ce65ef5d7a7e9039",
+  "textHash": "8044f84a0839dcb9f79d",
+  "crawledAt": "2026-12-12T09:47:10.023Z"
+}

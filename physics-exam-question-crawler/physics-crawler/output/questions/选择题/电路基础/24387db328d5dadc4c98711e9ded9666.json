@@ -1,0 +1,37 @@
+{
+  "id": "24387db328d5dadc4c98711e9ded9666",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，电源电压恒定，R0为定值电阻，R为滑动变阻器。闭合开关S后，在滑动变阻器滑片P向左滑动的过程中（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/290319c7/SYS201712301436571250964652_ST/SYS201712301436571250964652_ST.001.png\" width=\"159\" height=\"124\"></p><p>A. 电流表A1的示数变小 B. 电流表A2的示数变大</p><p>C. 电压表V的示数变大 D. 电灯的亮度变暗</p>",
+  "options": [],
+  "answer": "A",
+  "analysis": "【解析】等效电路如图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/290319c7/SYS201712301436571250964652_DA/SYS201712301436571250964652_DA.001.png\" width=\"151\" height=\"146\"></p><p>三个用电器并联在电源两端，RL与R的电流通过A1，A2测R0中的电流，因电源的电压不变，所以，滑片移动时电压表V的示数不变，故C不正确；因并联电路中各支路独立工作、互不影响，所以，滑片移动时，通过R0的电流不变，即电流表A2的示数不变，故A不正确；同理，通过灯泡L的电流不变，灯泡的亮暗不变，故D不正确；在滑动变阻器滑片P向左滑动的过程中，接入电路中的电阻变大，由$I=U/R$可知，该支路的电流变小，因并联电路中干路电流等于各支路电流之和，所以，电流表A1的示数变小，故A正确，故选A。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压恒定，R0为定值电阻，R为滑动变阻器。闭合开关S后，在滑动变阻器滑片P向左滑动的过程中（ ）\n[图]\nA. 电流表A1的示数变小 B. 电流表A2的示数变大\nC. 电压表V的示数变大 D. 电灯的亮度变暗",
+  "answerText": "A 【解析】等效电路如图所示：\n[图]\n三个用电器并联在电源两端，RL与R的电流通过A1，A2测R0中的电流，因电源的电压不变，所以，滑片移动时电压表V的示数不变，故C不正确；因并联电路中各支路独立工作、互不影响，所以，滑片移动时，通过R0的电流不变，即电流表A2的示数不变，故A不正确；同理，通过灯泡L的电流不变，灯泡的亮暗不变，故D不正确；在滑动变阻器滑片P向左滑动的过程中，接入电路中的电阻变大，由$I=U/R$可知，该支路的电流变小，因并联电路中干路电流等于各支路电流之和，所以，电流表A1的示数变小，故A正确，故选A。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/290319c7/SYS201712301436571250964652_ST/SYS201712301436571250964652_ST.001.png",
+      "local": "images/c2/c2bb6e759163d7a3628f6463ab368fc75382e371.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/290319c7/SYS201712301436571250964652_DA/SYS201712301436571250964652_DA.001.png",
+      "local": "images/7e/7e28383ab10d3bd33a5720fdfa63987099c5b857.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_24387db328d5dadc4c98711e9ded9666",
+  "textHash": "24a7bf1275d281232d75",
+  "crawledAt": "2026-12-12T09:41:52.353Z"
+}

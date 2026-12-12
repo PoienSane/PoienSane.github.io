@@ -1,0 +1,37 @@
+{
+  "id": "10f6c2fefd420ef3cb289a09986b261f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某太阳能热水器内装$0.8\\,\\mathrm{m^{3}}$的水．夏天天晴时，这个热水器接受阳光照射$4\\,\\mathrm{h}$可使水温从$20^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$．在此过程中，水吸收的太阳能有多少J？相当于燃烧多少kg热值为$3.36\\times 10^{7}\\,\\mathrm{J/kg}$的无烟煤？</p>",
+  "options": [],
+  "answer": "解：（1）已知 $m=\\rho \\times V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.8\\,\\mathrm{m^{3=}}800\\,\\mathrm{kg}$，$\\Delta t=65^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=45^\\circ\\mathrm{C}$，<br>$Q=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 800\\,\\mathrm{kg}\\times 45^\\circ\\mathrm{C}=1.512\\times 10^{8}\\,\\mathrm{J}$；<br>（2）由 $Q=qm$得：m=<img src=\"https://thumb.zyjl.cn/pic5/latex/177048.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/327156.png\">$=4.5\\,\\mathrm{kg}$；<br>答：在此过程中，水吸收的太阳能有$1.512\\times 10^{8}\\,\\mathrm{J}$，相当于燃烧$4.5\\,\\mathrm{kg}$ 热值为$3.36\\times 10^{7}\\,\\mathrm{J/kg}$的无烟煤．<br>分析：要求水吸收的太阳能，可以依据 $Q=Cm\\Delta t$算出，利用燃料燃烧公式 $Q=qm$变形，代入数值即可求出．<br>点评：考查了学生对热量计算公式 $Q=Cm\\Delta t$和燃料燃烧公式 $Q=qm$的灵活应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某太阳能热水器内装$0.8\\,\\mathrm{m^{3}}$的水．夏天天晴时，这个热水器接受阳光照射$4\\,\\mathrm{h}$可使水温从$20^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$．在此过程中，水吸收的太阳能有多少J？相当于燃烧多少kg热值为$3.36\\times 10^{7}\\,\\mathrm{J/kg}$的无烟煤？",
+  "answerText": "解：（1）已知 $m=\\rho \\times V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.8\\,\\mathrm{m^{3=}}800\\,\\mathrm{kg}$，$\\Delta t=65^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=45^\\circ\\mathrm{C}$，\n$Q=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 800\\,\\mathrm{kg}\\times 45^\\circ\\mathrm{C}=1.512\\times 10^{8}\\,\\mathrm{J}$；\n（2）由 $Q=qm$得：m=[图]$=$[图]$=4.5\\,\\mathrm{kg}$；\n答：在此过程中，水吸收的太阳能有$1.512\\times 10^{8}\\,\\mathrm{J}$，相当于燃烧$4.5\\,\\mathrm{kg}$ 热值为$3.36\\times 10^{7}\\,\\mathrm{J/kg}$的无烟煤．\n分析：要求水吸收的太阳能，可以依据 $Q=Cm\\Delta t$算出，利用燃料燃烧公式 $Q=qm$变形，代入数值即可求出．\n点评：考查了学生对热量计算公式 $Q=Cm\\Delta t$和燃料燃烧公式 $Q=qm$的灵活应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177048.png",
+      "local": "images/ba/ba424e6a4c6c4d756b7619d5a3f96f7ec01426b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/327156.png",
+      "local": "images/6e/6e1ae44b0e249d0e3a7c8cc6a8421128e390c5f6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_10f6c2fefd420ef3cb289a09986b261f",
+  "textHash": "3889ad8e64e3f954d12a",
+  "crawledAt": "2026-12-12T09:11:01.292Z"
+}

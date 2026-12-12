@@ -1,0 +1,37 @@
+{
+  "id": "cbbb20bf0df3591f83a8c5dea5816f0c",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c81bec053.png\">“独竹漂”是指运动员脚踏漂流在水面上的单棵楠竹（如图），依靠小竹竿划动达到水上漂行的一项民族传统体育项目．选手表演时赤着脚，手执一根细竹竿做“桨”，表演“乘风破浪”、倒退、转身、绕弯、换竿等绝技，颇有“一苇渡江”之妙．若楠竹的质量为$10\\,\\mathrm{kg}$，运动员和细竹竿共重$500\\,\\mathrm{N}$，则此根楠竹所产生的浮力为 ________N（g取$10\\,\\mathrm{N/kg}$），此时排开水的体积为 ________$m^{3}$．</p>",
+  "options": [],
+  "answer": "600 0.06",
+  "analysis": "分析：（1）楠竹和人漂浮在水面，计算浮力可以利用物体的浮沉条件，<br>（2）计算排开液体的体积，利用阿基米德原理计算即可．<br>解答：（1）人和楠竹的总重力为：$G=G_{\\text{人}}+G_{\\text{楠竹}}=500\\,\\mathrm{N}+10\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$；<br>因人和楠竹漂浮在水面，浮力$F=G=600\\,\\mathrm{N}$；<br>（2）由阿基米德原理$F_{\\text{浮力}}=\\rho gv_{\\text{排}}$得<img src=\"https://thumb.zyjl.cn/pic5/latex/539867.png\">．<br>故答案为：600，0.06．<br>点评：本题考查知识点比较多，根据物体的浮沉条件求浮力，阿基米德原理的计算及其公式变形，属于难题．",
+  "answerIsImage": false,
+  "stemText": "[图]“独竹漂”是指运动员脚踏漂流在水面上的单棵楠竹（如图），依靠小竹竿划动达到水上漂行的一项民族传统体育项目．选手表演时赤着脚，手执一根细竹竿做“桨”，表演“乘风破浪”、倒退、转身、绕弯、换竿等绝技，颇有“一苇渡江”之妙．若楠竹的质量为$10\\,\\mathrm{kg}$，运动员和细竹竿共重$500\\,\\mathrm{N}$，则此根楠竹所产生的浮力为 ________N（g取$10\\,\\mathrm{N/kg}$），此时排开水的体积为 ________$m^{3}$．",
+  "answerText": "600 0.06 分析：（1）楠竹和人漂浮在水面，计算浮力可以利用物体的浮沉条件，\n（2）计算排开液体的体积，利用阿基米德原理计算即可．\n解答：（1）人和楠竹的总重力为：$G=G_{\\text{人}}+G_{\\text{楠竹}}=500\\,\\mathrm{N}+10\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$；\n因人和楠竹漂浮在水面，浮力$F=G=600\\,\\mathrm{N}$；\n（2）由阿基米德原理$F_{\\text{浮力}}=\\rho gv_{\\text{排}}$得[图]．\n故答案为：600，0.06．\n点评：本题考查知识点比较多，根据物体的浮沉条件求浮力，阿基米德原理的计算及其公式变形，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c81bec053.png",
+      "local": "images/90/9014a802366eea395713ce6825da0cedee92c386.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/539867.png",
+      "local": "images/ae/ae020f48a518a6583887d8945d01703cfdad154a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cbbb20bf0df3591f83a8c5dea5816f0c",
+  "textHash": "dfec454d98289144039d",
+  "crawledAt": "2026-12-12T09:55:05.160Z"
+}

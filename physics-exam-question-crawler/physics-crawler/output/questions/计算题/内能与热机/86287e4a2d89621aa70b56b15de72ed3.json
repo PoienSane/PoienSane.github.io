@@ -1,0 +1,37 @@
+{
+  "id": "86287e4a2d89621aa70b56b15de72ed3",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年广西崇左市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "为了利用太阳能资源，节约经营成本，崇左市某大型宾馆在楼顶安装了10台相同的太阳能热水器，每台热水器的水箱容积为$200\\,\\mathrm{L}$．在夏季光照条件下，一满箱$15^\\circ\\mathrm{C}$的水经白天太阳能加热，温度可达到$65^\\circ\\mathrm{C}$．已知水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$，天然气的热值为$8.4\\times 10^{7}\\,\\mathrm{J/kg}$．求：<br>（1）10台热水器装满水时，温度从$15^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$吸收了多少热量？<br>（2）若这些热量由完全燃烧的天然气提供，需要多少千克天然气？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用密度公式求出水的质量，知道水的初温和末温，利用吸热公式求水吸收的热量；<br>（2）由题知，$Q_{\\text{吸}}=Q_{\\text{放}}$，再利用燃料完全燃烧放热公式$Q_{\\text{放}}=qm$求需要天然气的质量．<br><em>解答：</em>解：（1）一满箱水的体积：<br>$v=200\\,\\mathrm{L}=200\\times 10^{-3}\\,\\mathrm{m^{3}}$，<br>一满箱水的质量：<br>$m_{\\text{水}}=\\rho _{\\text{水}}v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 200\\times 10^{-3}\\,\\mathrm{m^{3}}=200\\,\\mathrm{kg}$，<br>一满箱水的温度从$15^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$，所吸收的热量为<br>$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 200\\,\\mathrm{kg}\\times$（$65^\\circ\\mathrm{C}-15^\\circ\\mathrm{C}$）$=4.2\\times 10^{7}\\,\\mathrm{J}$，<br>10台热水器装满水时，水吸收的热量：<br>$Q=4.2\\times 10^{7}\\,\\mathrm{J}\\times 10=4.2\\times 10^{8}\\,\\mathrm{J}$；<br>（2）由题知，10台热水器获得的太阳能相当于质量为m的天然气完全燃烧放出的热量，<br>即：$Q_{\\text{放}}=mq=Q=4.2\\times 10^{8}\\,\\mathrm{J}$，<br>m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766025_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766025_DA/1.png\">$=5\\,\\mathrm{kg}$．<br>答：（1）10台热水器装满水时，温度从$15^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$吸收了$4.2\\times 10^{8}\\,\\mathrm{J}$的热量；<br>（2）若这些热量由完全燃烧的天然气提供，需要$5\\,\\mathrm{kg}$天然气．<br><em>点评：</em>本题考查了学生对吸热公式$Q_{\\text{吸}}=cm\\Delta t$、燃料完全燃烧放热公式$Q_{\\text{放}}=mq$的掌握和运用，注意$200\\,\\mathrm{L}\\neq 200\\,\\mathrm{kg}$，必须利用密度公式计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为了利用太阳能资源，节约经营成本，崇左市某大型宾馆在楼顶安装了10台相同的太阳能热水器，每台热水器的水箱容积为$200\\,\\mathrm{L}$．在夏季光照条件下，一满箱$15^\\circ\\mathrm{C}$的水经白天太阳能加热，温度可达到$65^\\circ\\mathrm{C}$．已知水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$，天然气的热值为$8.4\\times 10^{7}\\,\\mathrm{J/kg}$．求：\n（1）10台热水器装满水时，温度从$15^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$吸收了多少热量？\n（2）若这些热量由完全燃烧的天然气提供，需要多少千克天然气？",
+  "answerText": "分析：（1）利用密度公式求出水的质量，知道水的初温和末温，利用吸热公式求水吸收的热量；\n（2）由题知，$Q_{\\text{吸}}=Q_{\\text{放}}$，再利用燃料完全燃烧放热公式$Q_{\\text{放}}=qm$求需要天然气的质量．\n解答：解：（1）一满箱水的体积：\n$v=200\\,\\mathrm{L}=200\\times 10^{-3}\\,\\mathrm{m^{3}}$，\n一满箱水的质量：\n$m_{\\text{水}}=\\rho _{\\text{水}}v=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 200\\times 10^{-3}\\,\\mathrm{m^{3}}=200\\,\\mathrm{kg}$，\n一满箱水的温度从$15^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$，所吸收的热量为\n$Q_{\\text{吸}}=c_{\\text{水}}\\,\\mathrm{m}_{\\text{水}}\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 200\\,\\mathrm{kg}\\times$（$65^\\circ\\mathrm{C}-15^\\circ\\mathrm{C}$）$=4.2\\times 10^{7}\\,\\mathrm{J}$，\n10台热水器装满水时，水吸收的热量：\n$Q=4.2\\times 10^{7}\\,\\mathrm{J}\\times 10=4.2\\times 10^{8}\\,\\mathrm{J}$；\n（2）由题知，10台热水器获得的太阳能相当于质量为m的天然气完全燃烧放出的热量，\n即：$Q_{\\text{放}}=mq=Q=4.2\\times 10^{8}\\,\\mathrm{J}$，\nm=[图]$=$[图]$=5\\,\\mathrm{kg}$．\n答：（1）10台热水器装满水时，温度从$15^\\circ\\mathrm{C}$升高到$65^\\circ\\mathrm{C}$吸收了$4.2\\times 10^{8}\\,\\mathrm{J}$的热量；\n（2）若这些热量由完全燃烧的天然气提供，需要$5\\,\\mathrm{kg}$天然气．\n点评：本题考查了学生对吸热公式$Q_{\\text{吸}}=cm\\Delta t$、燃料完全燃烧放热公式$Q_{\\text{放}}=mq$的掌握和运用，注意$200\\,\\mathrm{L}\\neq 200\\,\\mathrm{kg}$，必须利用密度公式计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766025_DA/0.png",
+      "local": "images/42/42f2884d149b46fd3f75f801d43f57d2d1e406df.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766025_DA/1.png",
+      "local": "images/aa/aa590ebadb238493e3933d98edc23dc9d2107dfe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_86287e4a2d89621aa70b56b15de72ed3",
+  "textHash": "0a6f4b34d767543ea673",
+  "crawledAt": "2026-12-12T08:49:31.918Z"
+}

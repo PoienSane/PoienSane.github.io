@@ -1,0 +1,33 @@
+{
+  "id": "238a92dfe41845e4715c6c583ac4fb5f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "20．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/40/47e4588e.png\">如图所示，体积为750厘米$^{3}$，密度为$0.6\\times 10^{3}$千克/米$^{3}$的木块浮在水面上静止不动（g取10牛/千克、水足够深）求：<br>（1）这时木块受到的浮力是多大？<br>（2）此时木块浸在水中的体积为多少？<br>（3）要使木块刚好浸没在水中．至少需要多大的力向下压木块？",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知木块的体积和密度，根据密度公式可求木块的质量，进一步求出木块的重力；木块漂浮时受到的浮力等于自身的重力；<br>（2）根据阿基米德原理即可求出木块浸在水中的体积；<br>（3）木块全部浸入水中时，受到竖直向上的浮力、自身的重力和压力，三力平衡，从而可求压力．</p><p><b>解答</b> 解：（1）已知$V_{\\text{木}}=750\\,\\mathrm{cm^{3}}=7.5\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>则由$\\rho =\\frac{m}{V}$和$G=mg$可知木块受到的重力：<br>$G_{\\text{木}}=m_{\\text{木}}\\,\\mathrm{g}=\\rho _{\\text{木}}\\,\\mathrm{V}_{\\text{木}}\\,\\mathrm{g}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 7.5\\times 10^{-4}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=4.5\\,\\mathrm{N}$；<br>由于木块浮在水面上静止不动，则受到的浮力等于自身的重力，即$F_{\\text{浮}}=G=6\\,\\mathrm{N}$；<br>（2）由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$可知：<br>$V_{\\text{排}}=\\frac{{F}_{\\text{浮}}}{{ρ}_{\\text{水}}g}=\\frac{4.5N}{1.0×1{0}^{3}kg/{m}^{3}×10N/kg}=4.5\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>（3）当木块完全浸没受到的浮力$F_{\\text{浮大}}=\\rho _{\\text{水}}gV_{\\text{木}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 7.5\\times 10^{-4}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=7.5\\,\\mathrm{N}$；<br>需要在木块上加的力为$F=F_{\\text{浮大}}-G_{\\text{木}}=7.5\\,\\mathrm{N}-4.5\\,\\mathrm{N}=3\\,\\mathrm{N}$．<br>答：（1）木块受到的浮力是$4.5\\,\\mathrm{N}$；<br>（2）此时木块浸在水中的体积为$4.5\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>（3）要使木块刚好浸没在水中，至少需要$3\\,\\mathrm{N}$的力向下压木块．</p><p><b>点评</b> 本题考查重力、体积、浮力的计算，关键是公式及其变形的灵活应用，难点是对木块完全浸没后进行的受力分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "20．[图]如图所示，体积为750厘米$^{3}$，密度为$0.6\\times 10^{3}$千克/米$^{3}$的木块浮在水面上静止不动（g取10牛/千克、水足够深）求：\n（1）这时木块受到的浮力是多大？\n（2）此时木块浸在水中的体积为多少？\n（3）要使木块刚好浸没在水中．至少需要多大的力向下压木块？",
+  "answerText": "分析 （1）已知木块的体积和密度，根据密度公式可求木块的质量，进一步求出木块的重力；木块漂浮时受到的浮力等于自身的重力；\n（2）根据阿基米德原理即可求出木块浸在水中的体积；\n（3）木块全部浸入水中时，受到竖直向上的浮力、自身的重力和压力，三力平衡，从而可求压力．\n解答 解：（1）已知$V_{\\text{木}}=750\\,\\mathrm{cm^{3}}=7.5\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n则由$\\rho =\\frac{m}{V}$和$G=mg$可知木块受到的重力：\n$G_{\\text{木}}=m_{\\text{木}}\\,\\mathrm{g}=\\rho _{\\text{木}}\\,\\mathrm{V}_{\\text{木}}\\,\\mathrm{g}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 7.5\\times 10^{-4}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=4.5\\,\\mathrm{N}$；\n由于木块浮在水面上静止不动，则受到的浮力等于自身的重力，即$F_{\\text{浮}}=G=6\\,\\mathrm{N}$；\n（2）由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$可知：\n$V_{\\text{排}}=\\frac{{F}_{\\text{浮}}}{{ρ}_{\\text{水}}g}=\\frac{4.5N}{1.0×1{0}^{3}kg/{m}^{3}×10N/kg}=4.5\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n（3）当木块完全浸没受到的浮力$F_{\\text{浮大}}=\\rho _{\\text{水}}gV_{\\text{木}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 7.5\\times 10^{-4}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=7.5\\,\\mathrm{N}$；\n需要在木块上加的力为$F=F_{\\text{浮大}}-G_{\\text{木}}=7.5\\,\\mathrm{N}-4.5\\,\\mathrm{N}=3\\,\\mathrm{N}$．\n答：（1）木块受到的浮力是$4.5\\,\\mathrm{N}$；\n（2）此时木块浸在水中的体积为$4.5\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n（3）要使木块刚好浸没在水中，至少需要$3\\,\\mathrm{N}$的力向下压木块．\n点评 本题考查重力、体积、浮力的计算，关键是公式及其变形的灵活应用，难点是对木块完全浸没后进行的受力分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/40/47e4588e.png",
+      "local": "images/61/61df52fd9eff9449a244551a984f94c69a7d69c9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_238a92dfe41845e4715c6c583ac4fb5f",
+  "textHash": "4ff498a2cae1f08e40ff",
+  "crawledAt": "2026-12-12T09:59:58.315Z"
+}

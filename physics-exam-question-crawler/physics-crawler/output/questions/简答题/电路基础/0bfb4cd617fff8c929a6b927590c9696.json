@@ -1,0 +1,33 @@
+{
+  "id": "0bfb4cd617fff8c929a6b927590c9696",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示的电路图，开关闭合后，电压表V1和V2的指针位置完全一样，如图乙所示，求灯L1和L2的电压．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/ecd4ffdd/SYS201712301110501122767209_ST/SYS201712301110501122767209_ST.001.png\" width=\"394\" height=\"135\"></p>",
+  "options": [],
+  "answer": "$8\\,\\mathrm{V}$ $2\\,\\mathrm{V}$",
+  "analysis": "【解析】试题分析：（1）分析电路结构，明确各电路元件的连接方式，根据电压表所测电路确定两电压表的量程；</p><p>（2）确定电压表量程、最小分度值，读出电压表的示数，由串联电路特点求出两电阻两端的电压．</p><p>解：（1）由电路图知，灯L1和L2串联，电压表V1测电源电压，电压表V2测L2两端的电压；</p><p>电压表V1示数大于电压表V2示数，两个电压表指针偏转角度相同，则电压表V1量程是$15\\,\\mathrm{V}$，电压表V2量程是$3\\,\\mathrm{V}$；</p><p>（2）电压表V1量程是$15\\,\\mathrm{V}$，最小分度值是$0.5\\,\\mathrm{V}$，电压表示数$U1=10\\,\\mathrm{V}$；电压表V2量程是$3\\,\\mathrm{V}$，最小分度值是$0.1\\,\\mathrm{V}$，电压表示数是$2\\,\\mathrm{V}$；则L2两端的电压$U2=UV2=2\\,\\mathrm{V}$，由串联电路特点知，L1两端的电压$U1=UV1$﹣$UV2=10\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=8\\,\\mathrm{V}$．</p><p>答：灯L1和L2的电压分别为$8\\,\\mathrm{V}$和$2\\,\\mathrm{V}$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的电路图，开关闭合后，电压表V1和V2的指针位置完全一样，如图乙所示，求灯L1和L2的电压．\n[图]",
+  "answerText": "$8\\,\\mathrm{V}$ $2\\,\\mathrm{V}$ 【解析】试题分析：（1）分析电路结构，明确各电路元件的连接方式，根据电压表所测电路确定两电压表的量程；\n（2）确定电压表量程、最小分度值，读出电压表的示数，由串联电路特点求出两电阻两端的电压．\n解：（1）由电路图知，灯L1和L2串联，电压表V1测电源电压，电压表V2测L2两端的电压；\n电压表V1示数大于电压表V2示数，两个电压表指针偏转角度相同，则电压表V1量程是$15\\,\\mathrm{V}$，电压表V2量程是$3\\,\\mathrm{V}$；\n（2）电压表V1量程是$15\\,\\mathrm{V}$，最小分度值是$0.5\\,\\mathrm{V}$，电压表示数$U1=10\\,\\mathrm{V}$；电压表V2量程是$3\\,\\mathrm{V}$，最小分度值是$0.1\\,\\mathrm{V}$，电压表示数是$2\\,\\mathrm{V}$；则L2两端的电压$U2=UV2=2\\,\\mathrm{V}$，由串联电路特点知，L1两端的电压$U1=UV1$﹣$UV2=10\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=8\\,\\mathrm{V}$．\n答：灯L1和L2的电压分别为$8\\,\\mathrm{V}$和$2\\,\\mathrm{V}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/ecd4ffdd/SYS201712301110501122767209_ST/SYS201712301110501122767209_ST.001.png",
+      "local": "images/04/040845039997cd8bff9b59ebdb2ed74ed8c39ae1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0bfb4cd617fff8c929a6b927590c9696",
+  "textHash": "17d24ca2700ed83d411a",
+  "crawledAt": "2026-12-11T14:01:58.684Z"
+}

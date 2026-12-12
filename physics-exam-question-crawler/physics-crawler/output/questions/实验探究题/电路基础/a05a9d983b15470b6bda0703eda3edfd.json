@@ -1,0 +1,41 @@
+{
+  "id": "a05a9d983b15470b6bda0703eda3edfd",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市房山区中考二模考试物理试卷（带解析）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>现有两个小灯泡，灯泡A标有“$6\\,\\mathrm{V}$、$6\\,\\mathrm{W}$”，灯泡B标有“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”，它们的电流与电压关系的图象如图所示。将它们串联起来接在电路中，其中一个灯恰好正常发光时，电路在$10\\,\\mathrm{min}$内产生的热量是<u> </u>J。<img src=\"https://thumb.zyjl.cn/pic5/tikupic/ba/e/wo38w1.jpg\"></p>",
+  "options": [],
+  "answer": "<i>2400</i>",
+  "analysis": "<p>解析<i>试题分析：灯泡A的额定电流<img src=\"https://thumb.zyjl.cn/pic5/tikupic/8b/d/1tayo3.png\">；灯泡B的额定电流<img src=\"https://thumb.zyjl.cn/pic5/tikupic/fd/a/1pt2m4.png\">；因只有一灯正常发光，故只能为B灯正常发光；由图可知，此时电路中电流为$0.5\\,\\mathrm{A}$；A灯两端的电压为$2\\,\\mathrm{V}$；则电路中的总电压$U=2\\,\\mathrm{V}+6\\,\\mathrm{V}=8\\,\\mathrm{V}$；电路中电流所做的功全部转化为内能；故热量$Q=W=UIt=8\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 10\\times 60\\,\\mathrm{s}=2400\\,\\mathrm{J}$。<br>考点：串联电路的电流规律、串联电路的电压规律、焦耳定律<br>点评：解决本题的关键是熟知串联电路电流的特点：在串联的电路中，各处电流均相等。</i></p>",
+  "answerIsImage": false,
+  "stemText": "现有两个小灯泡，灯泡A标有“$6\\,\\mathrm{V}$、$6\\,\\mathrm{W}$”，灯泡B标有“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”，它们的电流与电压关系的图象如图所示。将它们串联起来接在电路中，其中一个灯恰好正常发光时，电路在$10\\,\\mathrm{min}$内产生的热量是 J。[图]",
+  "answerText": "2400 解析试题分析：灯泡A的额定电流[图]；灯泡B的额定电流[图]；因只有一灯正常发光，故只能为B灯正常发光；由图可知，此时电路中电流为$0.5\\,\\mathrm{A}$；A灯两端的电压为$2\\,\\mathrm{V}$；则电路中的总电压$U=2\\,\\mathrm{V}+6\\,\\mathrm{V}=8\\,\\mathrm{V}$；电路中电流所做的功全部转化为内能；故热量$Q=W=UIt=8\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}\\times 10\\times 60\\,\\mathrm{s}=2400\\,\\mathrm{J}$。\n考点：串联电路的电流规律、串联电路的电压规律、焦耳定律\n点评：解决本题的关键是熟知串联电路电流的特点：在串联的电路中，各处电流均相等。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ba/e/wo38w1.jpg",
+      "local": "images/61/619b3de48b4eaa1a35e2579354808dcadd0d929d.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/8b/d/1tayo3.png",
+      "local": "images/a3/a3189baf70b9542c51104c657ef3c1d69c4ce14c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/fd/a/1pt2m4.png",
+      "local": "images/c1/c1b242b5bc492370b782284997fb5b14e94931f3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a05a9d983b15470b6bda0703eda3edfd",
+  "textHash": "c5ceec21ca2720c67c78",
+  "crawledAt": "2026-12-12T09:33:30.802Z"
+}

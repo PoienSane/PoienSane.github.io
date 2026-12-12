@@ -1,0 +1,33 @@
+{
+  "id": "7fb9555bb2b5bc66bebb0ddbd6d1c500",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路中，电阻$R_{1}=4\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$为滑动变阻器，电源电压为12伏（电源电压保持不变）．所用的电流表量程是0～$0.6\\,\\mathrm{A}$，电压表的量程为0～$3\\,\\mathrm{V}$，在实验过程中，为了使电流表电压表都不会损坏，滑动变阻器接入电路中的电阻范围为多大？<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100900076314231.png\"></p>",
+  "options": [],
+  "answer": "由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流．<br>（1）当滑动变阻器接入电路中的电阻变大时，电路中的总电阻变大，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴电路中电流表的示数变小、并联在$\\mathrm{R_{1}}$两端电压表的示数变小，<br>则滑动变阻器的电阻可以完全接入电路中；<br>（2）当电压表的示数为$3\\,\\mathrm{V}$时，电路中的电流：<br>I=<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$4\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.75\\,\\mathrm{A}$，<br>∵电流表量程是0～$0.6\\,\\mathrm{A}$，<br>∴电路中的电流I′$=0.6\\,\\mathrm{A}$时，滑动变阻器接入电路中的电阻最小，<br>此时电路中的总电阻：<br>R=<table><tbody><tr><td>U</td></tr><tr><td>I′</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴滑动变阻器接入电路中的最小阻值：<br>$R_{2}=R-R_{1}=20\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$；<br>综上所述，滑动变阻器接入电路中的电阻范围为$R_{2}\\geq 16\\,\\mathrm{\\Omega }$．<br>答：滑动变阻器接入电路中的电阻范围为$R_{2}\\geq 16\\,\\mathrm{\\Omega }$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电阻$R_{1}=4\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$为滑动变阻器，电源电压为12伏（电源电压保持不变）．所用的电流表量程是0～$0.6\\,\\mathrm{A}$，电压表的量程为0～$3\\,\\mathrm{V}$，在实验过程中，为了使电流表电压表都不会损坏，滑动变阻器接入电路中的电阻范围为多大？\n[图]",
+  "answerText": "由电路图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流．\n（1）当滑动变阻器接入电路中的电阻变大时，电路中的总电阻变大，\n∵I=U | \nR | \n，\n∴电路中电流表的示数变小、并联在$\\mathrm{R_{1}}$两端电压表的示数变小，\n则滑动变阻器的电阻可以完全接入电路中；\n（2）当电压表的示数为$3\\,\\mathrm{V}$时，电路中的电流：\nI=U1 | \nR1 | \n$=$$3\\,\\mathrm{V}$ | \n$4\\,\\mathrm{\\Omega }$ | \n$=0.75\\,\\mathrm{A}$，\n∵电流表量程是0～$0.6\\,\\mathrm{A}$，\n∴电路中的电流I′$=0.6\\,\\mathrm{A}$时，滑动变阻器接入电路中的电阻最小，\n此时电路中的总电阻：\nR=U | \nI′ | \n$=$$12\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$，\n∵串联电路中总电阻等于各分电阻之和，\n∴滑动变阻器接入电路中的最小阻值：\n$R_{2}=R-R_{1}=20\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }=16\\,\\mathrm{\\Omega }$；\n综上所述，滑动变阻器接入电路中的电阻范围为$R_{2}\\geq 16\\,\\mathrm{\\Omega }$．\n答：滑动变阻器接入电路中的电阻范围为$R_{2}\\geq 16\\,\\mathrm{\\Omega }$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100900076314231.png",
+      "local": "images/e7/e7abb2e84ebf238193f28fa0476e9f0241b5b236.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7fb9555bb2b5bc66bebb0ddbd6d1c500",
+  "textHash": "c46f1c693e18d513d61a",
+  "crawledAt": "2026-12-12T09:28:33.364Z"
+}

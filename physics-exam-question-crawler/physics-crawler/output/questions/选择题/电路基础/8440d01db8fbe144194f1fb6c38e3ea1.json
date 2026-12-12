@@ -1,0 +1,94 @@
+{
+  "id": "8440d01db8fbe144194f1fb6c38e3ea1",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a83ff11f8.png\">如图所示电路，定值电阻R与一个“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡串联后接到$9\\,\\mathrm{V}$的电路中，小灯泡恰能正常发光；如果在此电路中将“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡换成“$6\\,\\mathrm{V}$ $4.5\\,\\mathrm{W}$”的小灯泡，那么该小灯泡的实际功率、电路的总功率</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "等于$4.5\\,\\mathrm{W}$，等于$6.75\\,\\mathrm{W}$"
+    },
+    {
+      "label": "B",
+      "html": "小于$4.5\\,\\mathrm{W}$，小于$6.75\\,\\mathrm{W}$"
+    },
+    {
+      "label": "C",
+      "html": "小于$4.5\\,\\mathrm{W}$，等于$6.75\\,\\mathrm{W}$"
+    },
+    {
+      "label": "D",
+      "html": "等于$4.5\\,\\mathrm{W}$，小于$6.75\\,\\mathrm{W}$"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：（1）根据灯泡的额定电压与额定功率，由电功率的变形公式求出灯泡正常工作时的电流，由串联电路特点及欧姆定律求出定值电阻的阻值．<br>（2）由电功率公式的变形公式求出灯泡的电阻，由欧姆定律及串联电路特点求出电路电流，然后由电功率公式求出灯泡的实际功率及电路总功率；然后分析答题．<br>解答：（1）∵$P=UI$，∴灯泡正常工作时的电流$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208341.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119171.png\">$=0.5\\,\\mathrm{A}$，<br>灯泡正常发光时，电阻两端的电压$U_{R}=U-U_{L1}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，∴定值电阻阻值R=<img src=\"https://thumb.zyjl.cn/pic5/latex/228389.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/209130.png\">$=6\\,\\mathrm{\\Omega }$；<br>（2）∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">，∴灯“$6\\,\\mathrm{V}$ $4.5\\,\\mathrm{W}$”的电阻$R_{L2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/209545.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425306.png\">$=8\\,\\mathrm{\\Omega }$，<br>第二个灯泡串连接入电路时，电路电流$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425307.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/425308.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/27706.png\">A，<br>灯泡的实际功率$P_{\\text{L2实}}=I_{2}^{2}R_{L2}=$（<img src=\"https://thumb.zyjl.cn/pic5/latex/27706.png\">A）$^{2}\\times 8\\,\\mathrm{\\Omega }\\approx 3.3\\,\\mathrm{W}$＜$4.5\\,\\mathrm{W}$，<br>电路总功率$P_{\\text{总}}=UI_{2}=9\\,\\mathrm{V}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/27706.png\">$A\\approx 5.79\\,\\mathrm{W}$＜$6.75\\,\\mathrm{W}$，故B正确．<br>故选B．<br>点评：熟练应用电功率公式及其变形公式、欧姆定律、串联电路特点即可正确解题．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，定值电阻R与一个“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡串联后接到$9\\,\\mathrm{V}$的电路中，小灯泡恰能正常发光；如果在此电路中将“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡换成“$6\\,\\mathrm{V}$ $4.5\\,\\mathrm{W}$”的小灯泡，那么该小灯泡的实际功率、电路的总功率",
+  "answerText": "B 分析：（1）根据灯泡的额定电压与额定功率，由电功率的变形公式求出灯泡正常工作时的电流，由串联电路特点及欧姆定律求出定值电阻的阻值．\n（2）由电功率公式的变形公式求出灯泡的电阻，由欧姆定律及串联电路特点求出电路电流，然后由电功率公式求出灯泡的实际功率及电路总功率；然后分析答题．\n解答：（1）∵$P=UI$，∴灯泡正常工作时的电流$I_{1}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n灯泡正常发光时，电阻两端的电压$U_{R}=U-U_{L1}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n∵I=[图]，∴定值电阻阻值R=[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n（2）∵P=[图]，∴灯“$6\\,\\mathrm{V}$ $4.5\\,\\mathrm{W}$”的电阻$R_{L2}=$[图]$=$[图]$=8\\,\\mathrm{\\Omega }$，\n第二个灯泡串连接入电路时，电路电流$I_{2}=$[图]$=$[图]$=$[图]A，\n灯泡的实际功率$P_{\\text{L2实}}=I_{2}^{2}R_{L2}=$（[图]A）$^{2}\\times 8\\,\\mathrm{\\Omega }\\approx 3.3\\,\\mathrm{W}$＜$4.5\\,\\mathrm{W}$，\n电路总功率$P_{\\text{总}}=UI_{2}=9\\,\\mathrm{V}\\times$[图]$A\\approx 5.79\\,\\mathrm{W}$＜$6.75\\,\\mathrm{W}$，故B正确．\n故选B．\n点评：熟练应用电功率公式及其变形公式、欧姆定律、串联电路特点即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a83ff11f8.png",
+      "local": "images/b3/b390105212e523d21219020a98c3af10dd74c5d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208341.png",
+      "local": "images/20/20c7c8d0e7a1a008aa5d67a61db0048d784e9763.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119171.png",
+      "local": "images/5d/5d7a1d36cde59aa60db2d2ceddb632cc79171ee7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/228389.png",
+      "local": "images/13/13841174c25e2ca549d8e456fdb4f59d774d8f8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/209130.png",
+      "local": "images/3c/3ca1c97cfe58620164216d465be664a5f23ea3bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/209545.png",
+      "local": "images/d6/d695106407ac066c96866d8e8c32dc6a4d642de7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425306.png",
+      "local": "images/50/50a9a8ecc65af497cfcafcb3fd0404d8e03eee57.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425307.png",
+      "local": "images/21/2135a8e7499bd83db397d7d63c199cfdb1e50b1e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/425308.png",
+      "local": "images/60/60165f33b3eb3c229f15bdd67b3e659b623046e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/27706.png",
+      "local": "images/56/567d7dacfbfc3b2debaa5d8abbe358e41e9438a8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_8440d01db8fbe144194f1fb6c38e3ea1",
+  "textHash": "72687532a9d27fa18b66",
+  "crawledAt": "2026-12-12T10:01:53.573Z"
+}

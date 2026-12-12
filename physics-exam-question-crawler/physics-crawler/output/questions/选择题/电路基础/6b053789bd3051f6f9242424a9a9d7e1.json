@@ -1,0 +1,45 @@
+{
+  "id": "6b053789bd3051f6f9242424a9a9d7e1",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年云南省中考物理试卷（样卷二）（解析版）",
+  "year": "2013",
+  "province": "云南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_ST/images0.png\">如图所示电路，电源电压为$12\\,\\mathrm{V}$，闭合开关S后，通过$\\mathrm{R_{2}}$的电流为$0.2\\,\\mathrm{A}$．$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的连接关系和$\\mathrm{R_{2}}$的阻值是（ ）<br>A．串联，$40\\,\\mathrm{\\Omega }$<br>B．串联，$60\\,\\mathrm{\\Omega }$<br>C．并联，$40\\,\\mathrm{\\Omega }$<br>D．并联，$60\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<em>分析：</em>从电路中可以看出，两个电阻并列连接；并联电路两端电压等于电源电压，并且已知电源电压和通过$\\mathrm{R_{2}}$的电流，利用R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_DA/0.png\">即可求出．<br><em>解答：</em>解：由于两个电阻并列连接，所以两个电阻的连接关系是并联；<br>由I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_DA/1.png\">得<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_DA/2.png\">．<br>故选D．<br><em>点评：</em>本题考查学生识别串并联电路的能力，会熟练应用并联电路的特点以及欧姆定律的变形公式计算电阻的大小．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，电源电压为$12\\,\\mathrm{V}$，闭合开关S后，通过$\\mathrm{R_{2}}$的电流为$0.2\\,\\mathrm{A}$．$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的连接关系和$\\mathrm{R_{2}}$的阻值是（ ）\nA．串联，$40\\,\\mathrm{\\Omega }$\nB．串联，$60\\,\\mathrm{\\Omega }$\nC．并联，$40\\,\\mathrm{\\Omega }$\nD．并联，$60\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：从电路中可以看出，两个电阻并列连接；并联电路两端电压等于电源电压，并且已知电源电压和通过$\\mathrm{R_{2}}$的电流，利用R=[图]即可求出．\n解答：解：由于两个电阻并列连接，所以两个电阻的连接关系是并联；\n由I=[图]得\nR=[图]．\n故选D．\n点评：本题考查学生识别串并联电路的能力，会熟练应用并联电路的特点以及欧姆定律的变形公式计算电阻的大小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_ST/images0.png",
+      "local": "images/b1/b13bcf94026bf70a9a8b57aa8e6e89e8470d4624.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_DA/0.png",
+      "local": "images/01/01b0994ab6a362ed994aca962da4a2b5d4cb9e84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_DA/1.png",
+      "local": "images/ad/ad0eec5a858eaf4cc1e31dfabd682535f0f98cc4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150618656722704/SYS201310241506186567227007_DA/2.png",
+      "local": "images/63/63c678f6e010d79e2539066f383d2b6bfc1378f6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6b053789bd3051f6f9242424a9a9d7e1",
+  "textHash": "f84b46443e38a117f7f1",
+  "crawledAt": "2026-12-12T08:52:20.723Z"
+}

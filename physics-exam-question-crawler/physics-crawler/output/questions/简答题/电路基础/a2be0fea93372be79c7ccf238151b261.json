@@ -1,0 +1,57 @@
+{
+  "id": "a2be0fea93372be79c7ccf238151b261",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路，电源电压保持不变，$R1=10\\,\\mathrm{\\Omega }$．当闭合开关S，滑动变阻器的滑片P在中点时，电流表的示数为$0.2\\,\\mathrm{A}$，电压表的示数为$4\\,\\mathrm{V}$．则电源电压为V，该电路通电$1\\,\\mathrm{min}$电阻R1至少能产生J的热量． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_ST/SYS201708151032025203241755_ST.001.png\" width=\"183\" height=\"136\"></p>",
+  "options": [],
+  "answer": "6；8.64",
+  "analysis": "【解析】解：∵I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> ，∴电阻R1两端电压$U1=IR1=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，电源电压$U=UV+U1=4\\,\\mathrm{V}+2\\,\\mathrm{V}=6\\,\\mathrm{V}$，∵I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> ，滑动变阻器的滑片P在中点，∴滑动变阻器接入电路的阻值： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.002.png\" width=\"20\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.003.png\" width=\"17\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.004.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=20\\,\\mathrm{\\Omega }$，$R_{\\text{滑}}=2\\times 20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$，电路中的最小电流：I′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.005.png\" width=\"29\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.006.png\" width=\"63\" height=\"32\" class=\"math-img\"> $=0.12\\,\\mathrm{A}$； 电路通电$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}_{\\text{电阻}}R1$产生的最少热量：$Q=I2Rt=$（$0.12\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=8.64\\,\\mathrm{J}$；<br>故答案为：6；8.64．<br>由电路图可知，滑动变阻器与电阻R1串联，电压表测滑动变阻器两端电压，电流表测电路电流，由串联电路特点及欧姆定律可以求出电源电压；由欧姆定律可以求出滑动变阻器最大阻值；当滑动变阻器阻值全部接入电路时，电路电流最小，由欧姆定律求出此时电路电流，由$Q=I2Rt$求出R1产生的最小热量．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路，电源电压保持不变，$R1=10\\,\\mathrm{\\Omega }$．当闭合开关S，滑动变阻器的滑片P在中点时，电流表的示数为$0.2\\,\\mathrm{A}$，电压表的示数为$4\\,\\mathrm{V}$．则电源电压为V，该电路通电$1\\,\\mathrm{min}$电阻R1至少能产生J的热量． [图]",
+  "answerText": "6；8.64 【解析】解：∵I= [图] ，∴电阻R1两端电压$U1=IR1=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，电源电压$U=UV+U1=4\\,\\mathrm{V}+2\\,\\mathrm{V}=6\\,\\mathrm{V}$，∵I= [图] ，滑动变阻器的滑片P在中点，∴滑动变阻器接入电路的阻值： [图] $=$ [图] $=$ [图] $=20\\,\\mathrm{\\Omega }$，$R_{\\text{滑}}=2\\times 20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$，电路中的最小电流：I′$=$ [图] $=$ [图] $=0.12\\,\\mathrm{A}$； 电路通电$t=1\\,\\mathrm{min}=60\\,\\mathrm{s}_{\\text{电阻}}R1$产生的最少热量：$Q=I2Rt=$（$0.12\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=8.64\\,\\mathrm{J}$；\n故答案为：6；8.64．\n由电路图可知，滑动变阻器与电阻R1串联，电压表测滑动变阻器两端电压，电流表测电路电流，由串联电路特点及欧姆定律可以求出电源电压；由欧姆定律可以求出滑动变阻器最大阻值；当滑动变阻器阻值全部接入电路时，电路电流最小，由欧姆定律求出此时电路电流，由$Q=I2Rt$求出R1产生的最小热量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_ST/SYS201708151032025203241755_ST.001.png",
+      "local": "images/11/11aff7c7065aff4c18f452ed0f299e0a53e11d46.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.001.png",
+      "local": "images/41/4155f8e2a384591c9012221eb92085e1eb2b0a5a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.002.png",
+      "local": "images/9f/9f01fd3cc02145139ab6352f2c863fe9e7748ade.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.003.png",
+      "local": "images/62/62cb21500ba78703624b2540009d61e940a0f767.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.004.png",
+      "local": "images/09/09854e5a3a3b68f1fc842d5c5cab7e10e4856400.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.005.png",
+      "local": "images/d8/d858dbbd2703680012872235dec04e34c71baaf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/84a34b9e/SYS201708151032025203241755_DA/SYS201708151032025203241755_DA.006.png",
+      "local": "images/3b/3b1e011779d8c1e9f128e093f06dd5f1efa9aa28.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a2be0fea93372be79c7ccf238151b261",
+  "textHash": "fc69af7146cfdd729c8c",
+  "crawledAt": "2026-12-12T09:51:38.663Z"
+}

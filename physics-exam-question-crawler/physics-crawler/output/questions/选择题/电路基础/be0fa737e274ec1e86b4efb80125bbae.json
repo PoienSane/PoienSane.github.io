@@ -1,0 +1,33 @@
+{
+  "id": "be0fa737e274ec1e86b4efb80125bbae",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/246/bffe2a37.png\">将灯$\\mathrm{L_{1}}$接在电压为$6\\,\\mathrm{V}$的电路中，功率为$6\\,\\mathrm{W}$．若保持电路电压不变，再将灯$\\mathrm{L_{2}}$接入电路，如图所示．电路工作时，则不正确的是（不考虑温度对电阻的影响）（ ）<table><tbody><tr><td></td><td>A．</td><td>电路的总电阻是$9\\,\\mathrm{\\Omega }$</td><td></td><td>B．</td><td>电路的总功率为$4.5\\,\\mathrm{W}$</td></tr><tr><td></td><td>C．</td><td>灯$\\mathrm{L_{1}}$的实际电流为$0.5\\,\\mathrm{A}$</td><td></td><td>D．</td><td>灯$\\mathrm{L_{2}}$两端的电压是$4\\,\\mathrm{V}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 已知灯泡$\\mathrm{L_{1}}$两端的电压和消耗的功率，可求灯泡$\\mathrm{L_{1}}$的电阻；还知道灯泡$\\mathrm{L_{2}}$的额定电压和额定功率，根据公式R=$\\frac{{U}^{2}}{P}$可求灯泡$\\mathrm{L_{2}}$的电阻，串联后，可求总电阻，根据公式P=$\\frac{{U}^{2}}{R}$求电路消耗的总功率，根据欧姆定律求电流，根据公式$U=IR$求灯泡的电压．</p><p><b>解答</b> 解：<br>A、由P=$\\frac{{U}^{2}}{R}$得灯泡$\\mathrm{L_{1}}$的电阻：$R_{1}=\\frac{{{U}_{1}}^{2}}{{P}_{1}}=\\frac{（6V）^{2}}{6W}=6\\,\\mathrm{\\Omega }$，<br>灯泡$\\mathrm{L_{2}}$的电阻：$R_{2}=\\frac{{{U}_{2}}^{2}}{{P}_{2}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$，<br>由图可知：$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，由于串联后的总阻值等于各电阻之和，所以，总电阻$R=R_{1}+R_{2}=6\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }=18\\,\\mathrm{\\Omega }$，故A错误；<br>B、由P=$\\frac{{U}^{2}}{R}$得：电路消耗的总功率为P=$\\frac{{U}^{2}}{R}=\\frac{（6V）^{2}}{18Ω}=2\\,\\mathrm{W}$，故B错误；<br>C、根据串联电路的电流特点，通过灯$\\mathrm{L_{1}}$的实际电流：$I_{1}=I=\\frac{U}{R}=\\frac{6V}{18Ω}=\\frac{1}{3}$A，故C错误，<br>D、因为$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，所以$I_{2}=I=\\frac{1}{3}$A，<br>根据公式I=$\\frac{U}{R}$得，灯$\\mathrm{L_{2}}$两端的电压：$U_{2}=I_{2}R_{2}=\\frac{1}{3}A\\times 12\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，故D正确．<br>故选ABC．</p><p><b>点评</b> 本题考查电阻、电流、电压、总功率的计算，关键是公式及其变形的灵活运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]将灯$\\mathrm{L_{1}}$接在电压为$6\\,\\mathrm{V}$的电路中，功率为$6\\,\\mathrm{W}$．若保持电路电压不变，再将灯$\\mathrm{L_{2}}$接入电路，如图所示．电路工作时，则不正确的是（不考虑温度对电阻的影响）（ ） | A． | 电路的总电阻是$9\\,\\mathrm{\\Omega }$ | | B． | 电路的总功率为$4.5\\,\\mathrm{W}$ | \n | C． | 灯$\\mathrm{L_{1}}$的实际电流为$0.5\\,\\mathrm{A}$ | | D． | 灯$\\mathrm{L_{2}}$两端的电压是$4\\,\\mathrm{V}$ |",
+  "answerText": "分析 已知灯泡$\\mathrm{L_{1}}$两端的电压和消耗的功率，可求灯泡$\\mathrm{L_{1}}$的电阻；还知道灯泡$\\mathrm{L_{2}}$的额定电压和额定功率，根据公式R=$\\frac{{U}^{2}}{P}$可求灯泡$\\mathrm{L_{2}}$的电阻，串联后，可求总电阻，根据公式P=$\\frac{{U}^{2}}{R}$求电路消耗的总功率，根据欧姆定律求电流，根据公式$U=IR$求灯泡的电压．\n解答 解：\nA、由P=$\\frac{{U}^{2}}{R}$得灯泡$\\mathrm{L_{1}}$的电阻：$R_{1}=\\frac{{{U}_{1}}^{2}}{{P}_{1}}=\\frac{（6V）^{2}}{6W}=6\\,\\mathrm{\\Omega }$，\n灯泡$\\mathrm{L_{2}}$的电阻：$R_{2}=\\frac{{{U}_{2}}^{2}}{{P}_{2}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$，\n由图可知：$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，由于串联后的总阻值等于各电阻之和，所以，总电阻$R=R_{1}+R_{2}=6\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }=18\\,\\mathrm{\\Omega }$，故A错误；\nB、由P=$\\frac{{U}^{2}}{R}$得：电路消耗的总功率为P=$\\frac{{U}^{2}}{R}=\\frac{（6V）^{2}}{18Ω}=2\\,\\mathrm{W}$，故B错误；\nC、根据串联电路的电流特点，通过灯$\\mathrm{L_{1}}$的实际电流：$I_{1}=I=\\frac{U}{R}=\\frac{6V}{18Ω}=\\frac{1}{3}$A，故C错误，\nD、因为$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，所以$I_{2}=I=\\frac{1}{3}$A，\n根据公式I=$\\frac{U}{R}$得，灯$\\mathrm{L_{2}}$两端的电压：$U_{2}=I_{2}R_{2}=\\frac{1}{3}A\\times 12\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，故D正确．\n故选ABC．\n点评 本题考查电阻、电流、电压、总功率的计算，关键是公式及其变形的灵活运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/246/bffe2a37.png",
+      "local": "images/27/27009b9fe96c948531f3a1147e2a2e0e5d262ce9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 54,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_be0fa737e274ec1e86b4efb80125bbae",
+  "textHash": "786ec7bb9fad0feb8891",
+  "crawledAt": "2026-12-12T08:54:20.538Z"
+}

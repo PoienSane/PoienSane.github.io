@@ -1,0 +1,33 @@
+{
+  "id": "d104e66d39745d83aff289ac4cc8dc57",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/145/bc55f849.png\">如图，若想让两个灯为并联则应该闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}S_{1}}$、$\\mathrm{S_{2}}$，当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，会发光的灯是$\\mathrm{L_{2}L_{2}}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>电路元件的连接有串联和并联两种方式：由于串联电路只有一条电流路径，流过一个元件的电流同时流过另一个元件，因此各元件相互影响；而并联电路中有多条支路，所以各元件独立工作、互不影响．</p><p><em>解答：</em>解：由图可知，要使$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$组成并联电路，则需让电流从电源流出分别流入两灯中再汇合共同流入电源负极，则需闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$．<br>若同时闭合开关$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$，灯泡$\\mathrm{L_{1}}$被短路，电路为$\\mathrm{L_{2}}$的基本电路，故会发光的是$\\mathrm{L_{2}}$．<br>故答案为：$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$；$\\mathrm{L_{2}}$．</p><p><em>点评：</em>解决此类问题要结合串联电路、并联电路和短路的特点选择合适的开关组合．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，若想让两个灯为并联则应该闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}S_{1}}$、$\\mathrm{S_{2}}$，当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，会发光的灯是$\\mathrm{L_{2}L_{2}}$．",
+  "answerText": "分析：电路元件的连接有串联和并联两种方式：由于串联电路只有一条电流路径，流过一个元件的电流同时流过另一个元件，因此各元件相互影响；而并联电路中有多条支路，所以各元件独立工作、互不影响．\n解答：解：由图可知，要使$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$组成并联电路，则需让电流从电源流出分别流入两灯中再汇合共同流入电源负极，则需闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$．\n若同时闭合开关$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$，灯泡$\\mathrm{L_{1}}$被短路，电路为$\\mathrm{L_{2}}$的基本电路，故会发光的是$\\mathrm{L_{2}}$．\n故答案为：$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$；$\\mathrm{L_{2}}$．\n点评：解决此类问题要结合串联电路、并联电路和短路的特点选择合适的开关组合．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/145/bc55f849.png",
+      "local": "images/3b/3b0970bb9630c9d2d72e50d50860f379540f08d0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d104e66d39745d83aff289ac4cc8dc57",
+  "textHash": "ede7d888928ab5613358",
+  "crawledAt": "2026-12-12T09:18:19.021Z"
+}

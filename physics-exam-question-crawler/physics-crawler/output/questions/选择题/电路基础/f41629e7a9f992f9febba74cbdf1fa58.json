@@ -1,0 +1,41 @@
+{
+  "id": "f41629e7a9f992f9febba74cbdf1fa58",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年中考物理模拟训练题（3）（解析版）",
+  "year": "2012",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135316251340665/SYS201310241353162513406018_ST/images0.png\">如图所示，当开关闭合时，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$的示数分别为$10\\,\\mathrm{V}$和$4\\,\\mathrm{V}$，已知电动机M的线圈电阻为$1\\,\\mathrm{\\Omega }$，R是阻值为$4\\,\\mathrm{\\Omega }$的定值电阻，下列结论正确的是（ ）<br>A．R两端的电压为$6\\,\\mathrm{V}$<br>B．通过电动机的电流为$6\\,\\mathrm{A}$<br>C．电阻R消耗的电功率为$144\\,\\mathrm{W}$<br>D．电动机消耗的电功率为$6\\,\\mathrm{W}$",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，电阻R和电动机串联，电压表$\\mathrm{V_{1}}$测电源的电压，$\\mathrm{V_{2}}$测电阻R两端的电压；根据串联电路的电压特点求出电动机两端的电压，根据欧姆定律可知电路中的电流，再根据$P=UI$可知电阻R和电动机消耗的电功率．<br><em>解答：</em>解：由电路图可知，电阻R和电动机串联，电压表$\\mathrm{V_{1}}$测电源的电压，$\\mathrm{V_{2}}$测电阻R两端的电压；<br>所以$U_{R}=4\\,\\mathrm{V}$，$U_{M}=U-U_{R}=10\\,\\mathrm{V}-4\\,\\mathrm{V}=6\\,\\mathrm{V}$；<br>电路中的电流为$I=I_{M}=I_{R}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135316251340665/SYS201310241353162513406018_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135316251340665/SYS201310241353162513406018_DA/1.png\">$=1\\,\\mathrm{A}$；<br>电阻R消耗的电功率为$P_{R}=U_{R}I_{R}=4\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=4\\,\\mathrm{W}$；<br>电动机消耗的电功率$P_{M}=U_{M}I_{M}=6\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=6\\,\\mathrm{W}$．<br>故选D．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是电压表的正确使用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，当开关闭合时，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$的示数分别为$10\\,\\mathrm{V}$和$4\\,\\mathrm{V}$，已知电动机M的线圈电阻为$1\\,\\mathrm{\\Omega }$，R是阻值为$4\\,\\mathrm{\\Omega }$的定值电阻，下列结论正确的是（ ）\nA．R两端的电压为$6\\,\\mathrm{V}$\nB．通过电动机的电流为$6\\,\\mathrm{A}$\nC．电阻R消耗的电功率为$144\\,\\mathrm{W}$\nD．电动机消耗的电功率为$6\\,\\mathrm{W}$",
+  "answerText": "分析：由电路图可知，电阻R和电动机串联，电压表$\\mathrm{V_{1}}$测电源的电压，$\\mathrm{V_{2}}$测电阻R两端的电压；根据串联电路的电压特点求出电动机两端的电压，根据欧姆定律可知电路中的电流，再根据$P=UI$可知电阻R和电动机消耗的电功率．\n解答：解：由电路图可知，电阻R和电动机串联，电压表$\\mathrm{V_{1}}$测电源的电压，$\\mathrm{V_{2}}$测电阻R两端的电压；\n所以$U_{R}=4\\,\\mathrm{V}$，$U_{M}=U-U_{R}=10\\,\\mathrm{V}-4\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n电路中的电流为$I=I_{M}=I_{R}=$[图]$=$[图]$=1\\,\\mathrm{A}$；\n电阻R消耗的电功率为$P_{R}=U_{R}I_{R}=4\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=4\\,\\mathrm{W}$；\n电动机消耗的电功率$P_{M}=U_{M}I_{M}=6\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=6\\,\\mathrm{W}$．\n故选D．\n点评：本题考查了串联电路的特点和欧姆定律、电功率的计算，关键是电压表的正确使用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135316251340665/SYS201310241353162513406018_ST/images0.png",
+      "local": "images/08/087ee874ce073129640d9fde0788332d1bbec36b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135316251340665/SYS201310241353162513406018_DA/0.png",
+      "local": "images/0c/0c3634488be37eaa2341a9e74e2fa3609d849a97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135316251340665/SYS201310241353162513406018_DA/1.png",
+      "local": "images/75/75526f041488bbf5c0dbfc74d6afd77cf588fbce.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f41629e7a9f992f9febba74cbdf1fa58",
+  "textHash": "0dc65e4cb719ae035297",
+  "crawledAt": "2026-12-12T08:47:23.571Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "872816c849981163dece415dd11595b0",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>用滑轮组提升物体，所做的总功是$100\\,\\mathrm{J}$，其中额外功是$25\\,\\mathrm{J}$，则机械效率是________．</p>",
+  "options": [],
+  "answer": "75%",
+  "analysis": "分析：知道总功和额外功，两者之差即为有用功，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$\\times 100\\%$求出机械效率．<br>解答：∵总功等于有用功和额外功之和，<br>∴有用功$W_{\\text{有}}=W_{\\text{总}}-W_{\\text{额}}=100\\,\\mathrm{J}-25\\,\\mathrm{J}=75\\,\\mathrm{J}$，<br>机械效率：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/358938.png\">$\\times 100\\%=75\\%$．<br>故答案为：75%．<br>点评：本题考查了机械效率的计算，关键是知道总功等于有用功和额外功之和，是一道基础题目．",
+  "answerIsImage": false,
+  "stemText": "用滑轮组提升物体，所做的总功是$100\\,\\mathrm{J}$，其中额外功是$25\\,\\mathrm{J}$，则机械效率是________．",
+  "answerText": "75% 分析：知道总功和额外功，两者之差即为有用功，根据$\\eta =$[图]$\\times 100\\%$求出机械效率．\n解答：∵总功等于有用功和额外功之和，\n∴有用功$W_{\\text{有}}=W_{\\text{总}}-W_{\\text{额}}=100\\,\\mathrm{J}-25\\,\\mathrm{J}=75\\,\\mathrm{J}$，\n机械效率：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=75\\%$．\n故答案为：75%．\n点评：本题考查了机械效率的计算，关键是知道总功等于有用功和额外功之和，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18755.png",
+      "local": "images/8a/8af67f68daf3310c62ff08da7b5a13543f64b2b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/358938.png",
+      "local": "images/d0/d0f6586f4176bf7bf185e958009ae9c6f6c534b5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_872816c849981163dece415dd11595b0",
+  "textHash": "6ea88af12afae13e18ad",
+  "crawledAt": "2026-12-12T09:01:04.829Z"
+}

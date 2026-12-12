@@ -1,0 +1,33 @@
+{
+  "id": "bf54a281f85019257b932a356627e2c4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201405/199/39842ca6.png\">暑假里、小鑫跟家人一起去大连游玩，如图为他们乘坐的电动游船，这种游船满载时，船和人的总质量为$2800\\,\\mathrm{kg}$．（g取$10\\,\\mathrm{N/kg}$，水的密度为$l.0\\times l0^{3}\\,\\mathrm{kg/m^{3}}$）．求：<br>（1）该游船满载时，外船底最深处距离水而$0.5\\,\\mathrm{m}$，该处所受水的压强；<br>（2）该游船满载时，游船排开水的体枳；<br>（3）该游船满载时以$1.5\\,\\mathrm{m/s}$的速度匀速行驶，此时游船所受水的阻力为$400\\,\\mathrm{N}$，驱动电机的工作电压为$60\\,\\mathrm{V}$，消耗的电能有80%用来克服水的阻力做功，则此时驱动电机的工作电流是多大？",
+  "options": [],
+  "answer": "<b>分析</b> （1）运用液体压强公式$p=\\rho gh$，可求压强大小．<br>（2）结合物体状态漂浮，可求浮力，$F_{\\text{浮}}=G_{\\text{船}}$；利用$F=\\rho gV_{\\text{排}}$求排开水的体积；<br>（3）根据功率公式P=$\\frac{W}{t}=\\frac{Fs}{t}$Fv求出动力功率，根据$\\eta =\\frac{{P}_{\\text{机械}}}{{P}_{\\text{电}}}$求出消耗的电功率，利用$P=UI$即可求出工作电流．</p><p><b>解答</b> 解：<br>（1）满载时船底受到水的压强为：<br>$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m}=5\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）游船处于漂浮状态，则所受浮力等于总重力，即$F_{\\text{浮}}=G_{\\text{总}}=m_{\\text{总}}\\,\\mathrm{g}$；<br>根据阿基米德原理有$F_{\\text{浮}}=G_{\\text{排}}=m_{\\text{排}}\\,\\mathrm{g}$，<br>所以$m_{\\text{排}}=m_{\\text{总}}=2800\\,\\mathrm{kg}$，<br>由$\\rho =\\frac{m}{V}$得游船排开水的体枳：$V_{\\text{排}}=\\frac{{m}_{\\text{排}}}{{ρ}_{\\text{水}}}=\\frac{2800kg}{1.0×1{0}^{3}kg/{m}^{3}}=2.8\\,\\mathrm{m^{3}}$；<br>（3）由于游船匀速行驶，所以游船的牵引力：$F=f=400\\,\\mathrm{N}$；<br>牵引力的功率：$P_{\\text{机械}}=\\frac{W}{t}=\\frac{Fs}{t}=Fv=400\\,\\mathrm{N}\\times 1.5\\,\\mathrm{m/s}=600\\,\\mathrm{W}$；<br>根据$\\eta =\\frac{{P}_{\\text{机械}}}{{P}_{\\text{电}}}$得，消耗的电功率：<br>$P_{\\text{电}}=\\frac{{P}_{\\text{机械}}}{η}=$\\frac{600W}{80%}$=750\\,\\mathrm{W}$，<br>由$P=UI$得驱动电机的工作电流：<br>I=$\\frac{{P}_{\\text{电}}}{U}=\\frac{750W}{60V}=12.5\\,\\mathrm{A}$．<br>答：（1）该处所受水的压强为$5\\times 10^{3}\\,\\mathrm{Pa}$；<br>（2）该游船满载时，游船排开水的体积为$2.8\\,\\mathrm{m^{3}}$；<br>（3）驱动电机的工作电流为$12.5\\,\\mathrm{A}$．</p><p><b>点评</b> 熟练运用液体压强公式、阿基米德原理和功率、效率的计算和应用，注意动力的功率为有用功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]暑假里、小鑫跟家人一起去大连游玩，如图为他们乘坐的电动游船，这种游船满载时，船和人的总质量为$2800\\,\\mathrm{kg}$．（g取$10\\,\\mathrm{N/kg}$，水的密度为$l.0\\times l0^{3}\\,\\mathrm{kg/m^{3}}$）．求：\n（1）该游船满载时，外船底最深处距离水而$0.5\\,\\mathrm{m}$，该处所受水的压强；\n（2）该游船满载时，游船排开水的体枳；\n（3）该游船满载时以$1.5\\,\\mathrm{m/s}$的速度匀速行驶，此时游船所受水的阻力为$400\\,\\mathrm{N}$，驱动电机的工作电压为$60\\,\\mathrm{V}$，消耗的电能有80%用来克服水的阻力做功，则此时驱动电机的工作电流是多大？",
+  "answerText": "分析 （1）运用液体压强公式$p=\\rho gh$，可求压强大小．\n（2）结合物体状态漂浮，可求浮力，$F_{\\text{浮}}=G_{\\text{船}}$；利用$F=\\rho gV_{\\text{排}}$求排开水的体积；\n（3）根据功率公式P=$\\frac{W}{t}=\\frac{Fs}{t}$Fv求出动力功率，根据$\\eta =\\frac{{P}_{\\text{机械}}}{{P}_{\\text{电}}}$求出消耗的电功率，利用$P=UI$即可求出工作电流．\n解答 解：\n（1）满载时船底受到水的压强为：\n$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m}=5\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）游船处于漂浮状态，则所受浮力等于总重力，即$F_{\\text{浮}}=G_{\\text{总}}=m_{\\text{总}}\\,\\mathrm{g}$；\n根据阿基米德原理有$F_{\\text{浮}}=G_{\\text{排}}=m_{\\text{排}}\\,\\mathrm{g}$，\n所以$m_{\\text{排}}=m_{\\text{总}}=2800\\,\\mathrm{kg}$，\n由$\\rho =\\frac{m}{V}$得游船排开水的体枳：$V_{\\text{排}}=\\frac{{m}_{\\text{排}}}{{ρ}_{\\text{水}}}=\\frac{2800kg}{1.0×1{0}^{3}kg/{m}^{3}}=2.8\\,\\mathrm{m^{3}}$；\n（3）由于游船匀速行驶，所以游船的牵引力：$F=f=400\\,\\mathrm{N}$；\n牵引力的功率：$P_{\\text{机械}}=\\frac{W}{t}=\\frac{Fs}{t}=Fv=400\\,\\mathrm{N}\\times 1.5\\,\\mathrm{m/s}=600\\,\\mathrm{W}$；\n根据$\\eta =\\frac{{P}_{\\text{机械}}}{{P}_{\\text{电}}}$得，消耗的电功率：\n$P_{\\text{电}}=\\frac{{P}_{\\text{机械}}}{η}=$\\frac{600W}{80%}$=750\\,\\mathrm{W}$，\n由$P=UI$得驱动电机的工作电流：\nI=$\\frac{{P}_{\\text{电}}}{U}=\\frac{750W}{60V}=12.5\\,\\mathrm{A}$．\n答：（1）该处所受水的压强为$5\\times 10^{3}\\,\\mathrm{Pa}$；\n（2）该游船满载时，游船排开水的体积为$2.8\\,\\mathrm{m^{3}}$；\n（3）驱动电机的工作电流为$12.5\\,\\mathrm{A}$．\n点评 熟练运用液体压强公式、阿基米德原理和功率、效率的计算和应用，注意动力的功率为有用功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201405/199/39842ca6.png",
+      "local": "images/e9/e99b3b5074a0b42ae50ecb7d85929ecad1ba3085.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 1,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bf54a281f85019257b932a356627e2c4",
+  "textHash": "fd29e4cc514c3276c2c6",
+  "crawledAt": "2026-12-12T09:17:55.917Z"
+}

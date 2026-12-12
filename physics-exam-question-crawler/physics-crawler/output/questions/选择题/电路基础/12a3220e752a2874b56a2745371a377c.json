@@ -1,0 +1,33 @@
+{
+  "id": "12a3220e752a2874b56a2745371a377c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201506/42/08868209.png\">在如图所示的电路中，电源电压和小灯泡的阻值均保持不变，电源电压$U=6\\,\\mathrm{V}$，小灯泡$\\mathrm{R_{2}}$标有（$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$）字样，电流表的量程为$0-0.6\\,\\mathrm{A}$，电压表的量程为$0-3\\,\\mathrm{V}$，滑动变阻器$\\mathrm{R_{3}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，只闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，电路消耗的功率为$6\\,\\mathrm{W}$，下列说法正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td>$\\mathrm{R_{1}}$阻值为$8\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>B．</td><td>闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路的总电阻为$6\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>C．</td><td>只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$消耗的最大功率为$2.16\\,\\mathrm{W}$</td></tr><tr><td></td><td>D．</td><td>只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$消耗的最小功率为$0.6\\,\\mathrm{W}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> （1）只闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，电路为$\\mathrm{R_{1}}$的简单电路，根据P=$\\frac{{U}^{2}}{R}$求出$\\mathrm{R_{1}}$的电阻；<br>（2）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电阻根据P=$\\frac{{U}^{2}}{R}$求出灯泡的电阻，根据电阻的并联求出电路中的总电阻；<br>（3）只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，根据串联电路的电压特点和欧姆定律求出电路中的电流为$0.6\\,\\mathrm{A}$时电压表的示数，然后与电压表的量程相比较确定电路中的电流，根据$P=UI$求出$\\mathrm{R_{1}}$的最大功率；<br>（4）只闭合开关$\\mathrm{S_{2}}$时，灯泡与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，当电压表的示数为$3\\,\\mathrm{V}$时，电路中的电流最小，灯泡消耗的电功率最小，根据串联电路的电压特点求出$\\mathrm{R_{2}}$两端的电压，根据P=$\\frac{{U}^{2}}{R}$求出最小功率．</p><p><b>解答</b> 解：<br>A、只闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，$\\mathrm{R_{2}}$断路，$\\mathrm{R_{3}}$短路，电路只有$\\mathrm{R_{1}}$连入电路，<br>由P=$\\frac{{U}^{2}}{R}$，可得，$\\mathrm{R_{1}}$的电阻：$R_{1}=\\frac{{U}^{2}}{{P}_{1}}=\\frac{（6V）^{2}}{6W}=6\\,\\mathrm{\\Omega }$，故A错误；<br>B、闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$\\mathrm{R_{3}}$短路，<br>$R_{L}=\\frac{{{U}_{L}}^{2}}{{P}_{L}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$，<br>所以，电路中的总电阻：R=$\\frac{{R}_{1}{R}_{2}}{{R}_{1}+{R}_{2}}=\\frac{6Ω×12Ω}{6Ω+12Ω}=4\\,\\mathrm{\\Omega }$，故B错误；<br>C、只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，<br>电流表的量程为$0-0.6\\,\\mathrm{A}$，若电路中最大电流$0.6\\,\\mathrm{A}$，电压表的示数：<br>$U_{3}=U-IR_{1}=6\\,\\mathrm{V}-0.6\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$＜$3\\,\\mathrm{V}$，<br>则电路中的电流最大为$0.6\\,\\mathrm{A}$，此时$\\mathrm{R_{1}}$消耗的电功率最大，<br>$P_{1}=I^{2}R_{1}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 6\\,\\mathrm{\\Omega }=2.16\\,\\mathrm{W}$，故C正确；<br>D、只闭合开关$\\mathrm{S_{2}}$时，灯泡与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，<br>当电压表的示数为$3\\,\\mathrm{V}$时，$\\mathrm{R_{3}}$连入阻值最大，电路中的电流最小，灯泡消耗的电功率最小，<br>此时$\\mathrm{R_{2}}$两端的电压：$U_{2}=U-U_{3}$′$=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>$\\mathrm{R_{2}}$消耗的最小功率为：$P_{2}=\\frac{{{U}_{2}}^{2}}{{R}_{2}}=\\frac{（3V）^{2}}{12Ω}=0.75\\,\\mathrm{W}$，故D错误．<br>故选C．</p><p><b>点评</b> 本题考查了电路结构的识别和串并联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是确定出两元件的最大和最小功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]在如图所示的电路中，电源电压和小灯泡的阻值均保持不变，电源电压$U=6\\,\\mathrm{V}$，小灯泡$\\mathrm{R_{2}}$标有（$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$）字样，电流表的量程为$0-0.6\\,\\mathrm{A}$，电压表的量程为$0-3\\,\\mathrm{V}$，滑动变阻器$\\mathrm{R_{3}}$的最大阻值为$20\\,\\mathrm{\\Omega }$，只闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，电路消耗的功率为$6\\,\\mathrm{W}$，下列说法正确的是（ ） | A． | $\\mathrm{R_{1}}$阻值为$8\\,\\mathrm{\\Omega }$ | \n | B． | 闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电路的总电阻为$6\\,\\mathrm{\\Omega }$ | \n | C． | 只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$消耗的最大功率为$2.16\\,\\mathrm{W}$ | \n | D． | 只闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$消耗的最小功率为$0.6\\,\\mathrm{W}$ |",
+  "answerText": "分析 （1）只闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，电路为$\\mathrm{R_{1}}$的简单电路，根据P=$\\frac{{U}^{2}}{R}$求出$\\mathrm{R_{1}}$的电阻；\n（2）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，电阻根据P=$\\frac{{U}^{2}}{R}$求出灯泡的电阻，根据电阻的并联求出电路中的总电阻；\n（3）只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，根据串联电路的电压特点和欧姆定律求出电路中的电流为$0.6\\,\\mathrm{A}$时电压表的示数，然后与电压表的量程相比较确定电路中的电流，根据$P=UI$求出$\\mathrm{R_{1}}$的最大功率；\n（4）只闭合开关$\\mathrm{S_{2}}$时，灯泡与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，当电压表的示数为$3\\,\\mathrm{V}$时，电路中的电流最小，灯泡消耗的电功率最小，根据串联电路的电压特点求出$\\mathrm{R_{2}}$两端的电压，根据P=$\\frac{{U}^{2}}{R}$求出最小功率．\n解答 解：\nA、只闭合开关$\\mathrm{S_{1}}$和$\\mathrm{S_{3}}$时，$\\mathrm{R_{2}}$断路，$\\mathrm{R_{3}}$短路，电路只有$\\mathrm{R_{1}}$连入电路，\n由P=$\\frac{{U}^{2}}{R}$，可得，$\\mathrm{R_{1}}$的电阻：$R_{1}=\\frac{{U}^{2}}{{P}_{1}}=\\frac{（6V）^{2}}{6W}=6\\,\\mathrm{\\Omega }$，故A错误；\nB、闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$和$\\mathrm{S_{3}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$\\mathrm{R_{3}}$短路，\n$R_{L}=\\frac{{{U}_{L}}^{2}}{{P}_{L}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$，\n所以，电路中的总电阻：R=$\\frac{{R}_{1}{R}_{2}}{{R}_{1}+{R}_{2}}=\\frac{6Ω×12Ω}{6Ω+12Ω}=4\\,\\mathrm{\\Omega }$，故B错误；\nC、只闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，\n电流表的量程为$0-0.6\\,\\mathrm{A}$，若电路中最大电流$0.6\\,\\mathrm{A}$，电压表的示数：\n$U_{3}=U-IR_{1}=6\\,\\mathrm{V}-0.6\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$＜$3\\,\\mathrm{V}$，\n则电路中的电流最大为$0.6\\,\\mathrm{A}$，此时$\\mathrm{R_{1}}$消耗的电功率最大，\n$P_{1}=I^{2}R_{1}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 6\\,\\mathrm{\\Omega }=2.16\\,\\mathrm{W}$，故C正确；\nD、只闭合开关$\\mathrm{S_{2}}$时，灯泡与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{3}}$两端的电压，电流表测电路中的电流，\n当电压表的示数为$3\\,\\mathrm{V}$时，$\\mathrm{R_{3}}$连入阻值最大，电路中的电流最小，灯泡消耗的电功率最小，\n此时$\\mathrm{R_{2}}$两端的电压：$U_{2}=U-U_{3}$′$=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n$\\mathrm{R_{2}}$消耗的最小功率为：$P_{2}=\\frac{{{U}_{2}}^{2}}{{R}_{2}}=\\frac{（3V）^{2}}{12Ω}=0.75\\,\\mathrm{W}$，故D错误．\n故选C．\n点评 本题考查了电路结构的识别和串并联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是确定出两元件的最大和最小功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201506/42/08868209.png",
+      "local": "images/66/66cba922be34f9c0c41369171a8aa0f7874e19b0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 99,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_12a3220e752a2874b56a2745371a377c",
+  "textHash": "6e3fcf366c0cf405722f",
+  "crawledAt": "2026-12-12T08:54:49.187Z"
+}

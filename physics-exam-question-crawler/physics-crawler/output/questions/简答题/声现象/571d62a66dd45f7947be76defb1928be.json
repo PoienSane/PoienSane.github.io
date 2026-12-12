@@ -1,0 +1,37 @@
+{
+  "id": "571d62a66dd45f7947be76defb1928be",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "声现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>利用声音进行水下探测的装置叫“声呐”，它能向某一方向发出声波和接收它的返回声波，根据两个声波的时间间隔，算出障碍物的位置，若在寻找鱼群时，声呐发出声波后$1\\,\\mathrm{s}$钟收到回声，鱼群离声呐的距离为多少m?（已知声音在海水中的传播速度为$1450\\,\\mathrm{m/s}$）这种方法能用来测量月亮和地球的距离吗？说明理由。</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242105594613518.png\">",
+  "analysis": "<p>分析：（1）知道声在海水中的传播速度和时间，根据$s=vt$求出路程，这个路程的一半是鱼群到声呐的距离．<br>（2）月球上是真空，所以月球和地球之间是不能利用声呐来测量距离的．<br>解答：解：（1）$s=vt=1450\\,\\mathrm{m/s}\\times 1\\,\\mathrm{s}=1450\\,\\mathrm{m}$．<br>所以月球和地球之间的距离是：s’$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824210600288480.png\">$\\times 1450\\,\\mathrm{m}=725\\,\\mathrm{m}$．<br>（2）声在真空中不能传播，月球上是真空，所以利用声呐不能测量月球和地球之间的距离．<br>答：鱼群到声呐的距离是$725\\,\\mathrm{m}$．不能用声呐测量月球和地球之间的距离，因为真空不能传声．</p>",
+  "answerIsImage": true,
+  "stemText": "利用声音进行水下探测的装置叫“声呐”，它能向某一方向发出声波和接收它的返回声波，根据两个声波的时间间隔，算出障碍物的位置，若在寻找鱼群时，声呐发出声波后$1\\,\\mathrm{s}$钟收到回声，鱼群离声呐的距离为多少m?（已知声音在海水中的传播速度为$1450\\,\\mathrm{m/s}$）这种方法能用来测量月亮和地球的距离吗？说明理由。",
+  "answerText": "[图] 分析：（1）知道声在海水中的传播速度和时间，根据$s=vt$求出路程，这个路程的一半是鱼群到声呐的距离．\n（2）月球上是真空，所以月球和地球之间是不能利用声呐来测量距离的．\n解答：解：（1）$s=vt=1450\\,\\mathrm{m/s}\\times 1\\,\\mathrm{s}=1450\\,\\mathrm{m}$．\n所以月球和地球之间的距离是：s’$=$[图]$\\times 1450\\,\\mathrm{m}=725\\,\\mathrm{m}$．\n（2）声在真空中不能传播，月球上是真空，所以利用声呐不能测量月球和地球之间的距离．\n答：鱼群到声呐的距离是$725\\,\\mathrm{m}$．不能用声呐测量月球和地球之间的距离，因为真空不能传声．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242105594613518.png",
+      "local": "images/da/da81dcc2d49f1281b2e2236e5b1b001bdc7b43bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824210600288480.png",
+      "local": "images/d0/d0c69485dfffbee02cb048a15f4f4e86144c60f1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_571d62a66dd45f7947be76defb1928be",
+  "textHash": "7cc7da926b2fd096097b",
+  "crawledAt": "2026-12-12T08:48:44.298Z"
+}

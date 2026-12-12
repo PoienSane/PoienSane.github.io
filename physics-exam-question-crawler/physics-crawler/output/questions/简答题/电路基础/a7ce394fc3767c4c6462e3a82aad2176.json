@@ -1,0 +1,49 @@
+{
+  "id": "a7ce394fc3767c4c6462e3a82aad2176",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路，电源电压一定，闭合开关s后，当滑片P向右移动时，电压表的示数将 ， 电流表A1的示数与电流表A2的示数的比值将 （均选填“变小”、“不变”或“变大”）.<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_ST/SYS201802240104505565779868_ST.001.png\" width=\"113\" height=\"98\"></p>",
+  "options": [],
+  "answer": "不变；变小",
+  "analysis": "【解析】（1）当电键S由断开到闭合时，电压表测量的对象不会改变，始终是测量电源电压，因此电压表的示数不变；（2）开关闭合后，电灯L和R并联，当滑动变阻器的滑片P向右移动时，根据$I=U/R$可得：U、电灯L的电阻大小不变，R接入电路的电阻变大；所以通过电灯L的电流不变，通过R的电流IR变小；（3）根据并联电路干路电流等于各支路电流之和可知，电流表A1的示数为$I1=IL+IR$，所以电流表A1示数与电流表A2示数的比值，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.001.png\" width=\"38\" height=\"32\" class=\"math-img\">可得：电流表A1的示数：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.002.png\" width=\"80\" height=\"51\"></p><p>电流表A2的示数：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.003.png\" width=\"49\" height=\"35\" class=\"math-img\"></p><p>有：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.004.png\" width=\"150\" height=\"71\"></p><p>可知：电流表A1的示数与电流表A2的示数的比值将变小.<br>所以答案是：不变；变小.<br>【考点精析】解答此题的关键在于理解欧姆定律及其应用的相关知识，掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路，电源电压一定，闭合开关s后，当滑片P向右移动时，电压表的示数将 ， 电流表A1的示数与电流表A2的示数的比值将 （均选填“变小”、“不变”或“变大”）.\n[图]",
+  "answerText": "不变；变小 【解析】（1）当电键S由断开到闭合时，电压表测量的对象不会改变，始终是测量电源电压，因此电压表的示数不变；（2）开关闭合后，电灯L和R并联，当滑动变阻器的滑片P向右移动时，根据$I=U/R$可得：U、电灯L的电阻大小不变，R接入电路的电阻变大；所以通过电灯L的电流不变，通过R的电流IR变小；（3）根据并联电路干路电流等于各支路电流之和可知，电流表A1的示数为$I1=IL+IR$，所以电流表A1示数与电流表A2示数的比值，根据[图]可得：电流表A1的示数：[图]\n电流表A2的示数：[图]\n有：[图]\n可知：电流表A1的示数与电流表A2的示数的比值将变小.\n所以答案是：不变；变小.\n【考点精析】解答此题的关键在于理解欧姆定律及其应用的相关知识，掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_ST/SYS201802240104505565779868_ST.001.png",
+      "local": "images/b2/b2f5bf26ec28aaf79f71516a43d199e3b2ab31d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.001.png",
+      "local": "images/ab/ab6997016f14532367a5c5f181b2818de4870a6d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.002.png",
+      "local": "images/76/76ea66eacc3baa553c80def98e25639b339ae775.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.003.png",
+      "local": "images/ac/ac991bd6bb9c9f647ff9c14448795e878838d971.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/01/657626ce/SYS201802240104505565779868_DA/SYS201802240104505565779868_DA.004.png",
+      "local": "images/9e/9ec34daa1f8c738491c84f118baf3e0ce930814a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a7ce394fc3767c4c6462e3a82aad2176",
+  "textHash": "cef2d7decf1ed90dddbf",
+  "crawledAt": "2026-12-12T09:20:29.359Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "aff8e3e0cab199a3da79c35b084f33f8",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>图是一个环境温度监控电路，<i>R</i>$_{1}$为定值电阻，<i>R</i>$_{2}$为用半导体材料制成的热敏电阻（电阻随温度的升高而变小）。当环境温度升高时，电流表的示数<i>I</i>和<i>R</i>$_{1}$消耗的电功率<i>P</i>$_{1}$的变化情况分别是<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201309/52269a2ceb6b1.png\"></p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "<i>I </i>变小，<i>P</i>$_{1}$变小"
+    },
+    {
+      "label": "B",
+      "html": "<i> I</i>变大，<i>P</i>$_{1}$变大"
+    },
+    {
+      "label": "C",
+      "html": "<i> I </i>变小，<i>P</i>$_{1}$变大"
+    },
+    {
+      "label": "D",
+      "html": "<i> I</i>变大，<i>P</i>$_{1}$变小"
+    }
+  ],
+  "answer": "B",
+  "analysis": "试题分析：由电路图可知，两电阻串联，电流表测电路中的电流，<br>当环境温度升高时，$\\mathrm{R_{2}}$的阻值减小，电路中的总电阻减小；<br>根据<img src=\"https://thumb.zyjl.cn/pic5/upload/201309/52269a2d1ecb3.png\">可知，电路中的电流变大，即电流表的示数变大；<br>根据<img src=\"https://thumb.zyjl.cn/pic5/upload/201309/52269a2d42485.png\">可知，电阻$\\mathrm{R_{1}}$消耗的功率变大．<br>故选B．<br>考点：欧姆定律的应用；电阻的串联；电功率的计算．<br>点评：本题考查了欧姆定律和电功率公式的灵活运用，利用好“$\\mathrm{R_{2}}$为用半导体材料制成的热敏电阻（电阻随温度的升高而变小）”是关键．",
+  "answerIsImage": false,
+  "stemText": "图是一个环境温度监控电路，R$_{1}$为定值电阻，R$_{2}$为用半导体材料制成的热敏电阻（电阻随温度的升高而变小）。当环境温度升高时，电流表的示数I和R$_{1}$消耗的电功率P$_{1}$的变化情况分别是\n[图]",
+  "answerText": "B 试题分析：由电路图可知，两电阻串联，电流表测电路中的电流，\n当环境温度升高时，$\\mathrm{R_{2}}$的阻值减小，电路中的总电阻减小；\n根据[图]可知，电路中的电流变大，即电流表的示数变大；\n根据[图]可知，电阻$\\mathrm{R_{1}}$消耗的功率变大．\n故选B．\n考点：欧姆定律的应用；电阻的串联；电功率的计算．\n点评：本题考查了欧姆定律和电功率公式的灵活运用，利用好“$\\mathrm{R_{2}}$为用半导体材料制成的热敏电阻（电阻随温度的升高而变小）”是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/52269a2ceb6b1.png",
+      "local": "images/e0/e01c7961b359eea5c14736ac72ff4c7eafa6b2d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/52269a2d1ecb3.png",
+      "local": "images/73/73dee6ceb07c99d264c5b00fb36bf130f7fcb402.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/52269a2d42485.png",
+      "local": "images/c7/c727dfaf16c44998dbde8c9cd4ea0b51a5a2e5a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aff8e3e0cab199a3da79c35b084f33f8",
+  "textHash": "b5ca5be5fd2275a665d8",
+  "crawledAt": "2026-12-12T09:59:04.789Z"
+}

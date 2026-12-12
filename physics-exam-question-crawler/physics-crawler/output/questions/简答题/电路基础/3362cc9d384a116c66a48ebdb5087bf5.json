@@ -1,0 +1,33 @@
+{
+  "id": "3362cc9d384a116c66a48ebdb5087bf5",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>把电阻$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=8\\,\\mathrm{\\Omega }$的两个串联后接入电源为U的电路中，如图，闭合开关，测得$\\mathrm{R_{1}}$两端电压$U_{1}=12\\,\\mathrm{V}$，求电源电压是多少V？<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945574985912.png\"></p>",
+  "options": [],
+  "answer": "电路中的电流：I=<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$4\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=3\\,\\mathrm{A}$； <br>$\\mathrm{R_{2}}$两端的电压：$U_{2}=IR_{2}=3\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=24\\,\\mathrm{V}$； <br>电源电压：$U=U_{1}+U_{2}=12\\,\\mathrm{V}+24\\,\\mathrm{V}=36\\,\\mathrm{V}$； <br>答：电源电压为$36\\,\\mathrm{V}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "把电阻$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=8\\,\\mathrm{\\Omega }$的两个串联后接入电源为U的电路中，如图，闭合开关，测得$\\mathrm{R_{1}}$两端电压$U_{1}=12\\,\\mathrm{V}$，求电源电压是多少V？[图]",
+  "answerText": "电路中的电流：I=U1 | \nR1 | \n$=$$12\\,\\mathrm{V}$ | \n$4\\,\\mathrm{\\Omega }$ | \n$=3\\,\\mathrm{A}$； \n$\\mathrm{R_{2}}$两端的电压：$U_{2}=IR_{2}=3\\,\\mathrm{A}\\times 8\\,\\mathrm{\\Omega }=24\\,\\mathrm{V}$； \n电源电压：$U=U_{1}+U_{2}=12\\,\\mathrm{V}+24\\,\\mathrm{V}=36\\,\\mathrm{V}$； \n答：电源电压为$36\\,\\mathrm{V}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251945574985912.png",
+      "local": "images/27/273fc8e87a1f61958d8a293921c7a218548a8312.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3362cc9d384a116c66a48ebdb5087bf5",
+  "textHash": "d555679481e2b6cac388",
+  "crawledAt": "2026-12-12T09:38:45.638Z"
+}

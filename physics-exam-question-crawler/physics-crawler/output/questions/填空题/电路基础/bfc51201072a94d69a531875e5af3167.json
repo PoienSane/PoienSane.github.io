@@ -1,0 +1,33 @@
+{
+  "id": "bfc51201072a94d69a531875e5af3167",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/53/4c53488d.png\">（2011?房山区二模）在如图所示的电路中，闭合电键$\\mathrm{S_{1}}$，同时断开电键$\\mathrm{S_{2}}$，灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$均不亮，电压表有示数，电流表的示数为零．此时，闭合电键$\\mathrm{S_{2}}$，灯泡的亮暗和二个电表的示数没有任何变化．电路故障可能是（ ）</p><p>A．$\\mathrm{L_{1}}$断路B．$\\mathrm{L_{2}}$断路C．$\\mathrm{L_{1}}$短路D．$\\mathrm{L_{2}}$短路</p>",
+  "options": [],
+  "answer": "<em>分析：</em>判断电路故障问题，是中考题中常见的题型，在不能直接确定故障原因时，可以采用数学上的“反证法”，将选项逐一带入题干，检查是否符合题意．</p><p><em>解答：</em>解：闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$串联．同时闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，$\\mathrm{L_{2}}$短路<br>A 如果$\\mathrm{L_{1}}$断路，电压表测量电源电压，所以有示数；电路断路，所以电流表无示数．此选项符合题意；<br>B 如果$\\mathrm{L_{2}}$断路，只闭合$\\mathrm{S_{1}}$时，电流表、电压表都无示数．此选项不符合题意；<br>C 如果$\\mathrm{L_{1}}$短路，同时闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，整个电路短路，会烧坏电源，电流表、电压表都无示数．此选项不符合题意；<br>D 如果$\\mathrm{L_{2}}$短路，电流表、电压表都有示数．此选项不符合题意．<br>故选A</p><p><em>点评：</em>电路故障问题是中考物理考查的热点，也是难点，一般题目设计的都是一处故障，原因只有两个：短路或开路",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2011?房山区二模）在如图所示的电路中，闭合电键$\\mathrm{S_{1}}$，同时断开电键$\\mathrm{S_{2}}$，灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$均不亮，电压表有示数，电流表的示数为零．此时，闭合电键$\\mathrm{S_{2}}$，灯泡的亮暗和二个电表的示数没有任何变化．电路故障可能是（ ）\nA．$\\mathrm{L_{1}}$断路B．$\\mathrm{L_{2}}$断路C．$\\mathrm{L_{1}}$短路D．$\\mathrm{L_{2}}$短路",
+  "answerText": "分析：判断电路故障问题，是中考题中常见的题型，在不能直接确定故障原因时，可以采用数学上的“反证法”，将选项逐一带入题干，检查是否符合题意．\n解答：解：闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$串联．同时闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，$\\mathrm{L_{2}}$短路\nA 如果$\\mathrm{L_{1}}$断路，电压表测量电源电压，所以有示数；电路断路，所以电流表无示数．此选项符合题意；\nB 如果$\\mathrm{L_{2}}$断路，只闭合$\\mathrm{S_{1}}$时，电流表、电压表都无示数．此选项不符合题意；\nC 如果$\\mathrm{L_{1}}$短路，同时闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，整个电路短路，会烧坏电源，电流表、电压表都无示数．此选项不符合题意；\nD 如果$\\mathrm{L_{2}}$短路，电流表、电压表都有示数．此选项不符合题意．\n故选A\n点评：电路故障问题是中考物理考查的热点，也是难点，一般题目设计的都是一处故障，原因只有两个：短路或开路",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/53/4c53488d.png",
+      "local": "images/1e/1ec0c0d83a2e50e915acbc2c14b3970a8325410a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bfc51201072a94d69a531875e5af3167",
+  "textHash": "b9586fcb09cc7cd74520",
+  "crawledAt": "2026-12-12T09:36:31.176Z"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "4ab7f774907582d418f354fb0cf0a6ac",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>甲乙两人同时从同一地点A出发沿直线同向到达地点B，甲在前一半时间和后一半时间内的运动速度分别是$v_{1}$和$v_{2}$（$v_{1}\\neq v_{2}$），乙在前一半路程和后一半路程内的运动速度分别是$v_{1}$和$v_{2}$，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "甲先到达B点"
+    },
+    {
+      "label": "B",
+      "html": "乙先到达B点"
+    },
+    {
+      "label": "C",
+      "html": "两人同时到达B点"
+    },
+    {
+      "label": "D",
+      "html": "不知道$v_{1}$、$v_{2}$哪个大，故无法判断谁先到达B点"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：设A、B两地间的距离为s，甲从A地出发到达B地所用的时间为$t_{\\text{甲}}$，则$v_{1}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$t_{\\text{甲}}+v_{2}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$t_{\\text{甲}}=s$，得出$t_{\\text{甲}}$大小；<br>乙从A地出发到达B地所用的时间为$t_{\\text{乙}}$，则$t_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/387514.png\">，通过比较它们的大小得出谁先到达B点．<br>解答：设A、B两地间的距离为s，甲从A地出发到达B地：<br>$v_{1}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$t_{\\text{甲}}+v_{2}\\times$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$t_{\\text{甲}}=s$，<br>$t_{\\text{甲}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/158009.png\">；<br>乙从A地出发到达B地：<br>$t_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/387514.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/244351.png\">，<br><img src=\"https://thumb.zyjl.cn/pic5/latex/135374.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/387515.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/387516.png\"><br>∵$v_{1}\\neq v_{2}$，<br>∴（$v_{1}-v_{2}$）$^{2}$＞0，<br>∴$v_{1}^{2}+v_{2}^{2}-2v_{1}v_{2}$＞0，<br>$v_{1}^{2}+v_{2}^{2}+2v_{1}v_{2}-4v_{1}v_{2}$＞0，<br>$v_{1}^{2}+v_{2}^{2}+2v_{1}v_{2}$＞$4v_{1}v_{2}$，<br>∴（$v_{1}+v_{2}$）$^{2}$＞$4v_{1}v_{2}$，<br><img src=\"https://thumb.zyjl.cn/pic5/latex/387517.png\">＜1，<br>即：<img src=\"https://thumb.zyjl.cn/pic5/latex/135374.png\">＜1，<br>∴$t_{\\text{甲}}$＜$t_{\\text{乙}}$，甲先到达B地．<br>故选A．<br>点评：本题考查了速度公式的应用，难点是利用数学知识判断$t_{\\text{甲}}$和$t_{\\text{乙}}$的大小关系．",
+  "answerIsImage": false,
+  "stemText": "甲乙两人同时从同一地点A出发沿直线同向到达地点B，甲在前一半时间和后一半时间内的运动速度分别是$v_{1}$和$v_{2}$（$v_{1}\\neq v_{2}$），乙在前一半路程和后一半路程内的运动速度分别是$v_{1}$和$v_{2}$，则",
+  "answerText": "A 分析：设A、B两地间的距离为s，甲从A地出发到达B地所用的时间为$t_{\\text{甲}}$，则$v_{1}\\times$[图]$t_{\\text{甲}}+v_{2}\\times$[图]$t_{\\text{甲}}=s$，得出$t_{\\text{甲}}$大小；\n乙从A地出发到达B地所用的时间为$t_{\\text{乙}}$，则$t_{\\text{乙}}=$[图]，通过比较它们的大小得出谁先到达B点．\n解答：设A、B两地间的距离为s，甲从A地出发到达B地：\n$v_{1}\\times$[图]$t_{\\text{甲}}+v_{2}\\times$[图]$t_{\\text{甲}}=s$，\n$t_{\\text{甲}}=$[图]；\n乙从A地出发到达B地：\n$t_{\\text{乙}}=$[图]$=$[图]，\n[图]$=$[图]$=$[图]\n∵$v_{1}\\neq v_{2}$，\n∴（$v_{1}-v_{2}$）$^{2}$＞0，\n∴$v_{1}^{2}+v_{2}^{2}-2v_{1}v_{2}$＞0，\n$v_{1}^{2}+v_{2}^{2}+2v_{1}v_{2}-4v_{1}v_{2}$＞0，\n$v_{1}^{2}+v_{2}^{2}+2v_{1}v_{2}$＞$4v_{1}v_{2}$，\n∴（$v_{1}+v_{2}$）$^{2}$＞$4v_{1}v_{2}$，\n[图]＜1，\n即：[图]＜1，\n∴$t_{\\text{甲}}$＜$t_{\\text{乙}}$，甲先到达B地．\n故选A．\n点评：本题考查了速度公式的应用，难点是利用数学知识判断$t_{\\text{甲}}$和$t_{\\text{乙}}$的大小关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/387514.png",
+      "local": "images/eb/eb0af60cb24ac32d0d31e7a2992b939868091269.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/158009.png",
+      "local": "images/4b/4b9fac9cd7ab8421cbf0abf1036ea653f99fea6e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/244351.png",
+      "local": "images/0e/0e1ee00d5456253dfed93f24874f6eae0fa16397.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/135374.png",
+      "local": "images/01/01fa1f923664f11da3e3e5d77169378945ff54c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/387515.png",
+      "local": "images/48/486a679d1f0fd867f89576904b626842bcb13923.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/387516.png",
+      "local": "images/b3/b3af38413e51332ac6965c10287d52b0b8683712.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/387517.png",
+      "local": "images/bf/bf019022942224ad94dd842ef8a5396a67fa6c2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_4ab7f774907582d418f354fb0cf0a6ac",
+  "textHash": "dc6c2b98e4cd3b9c0557",
+  "crawledAt": "2026-12-12T10:01:54.701Z"
+}

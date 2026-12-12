@@ -1,0 +1,49 @@
+{
+  "id": "b032f32e70f64e64a5059e95ec2e86d8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年江苏省苏州市相城区中考物理一模试卷（解析版）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，将一个体积为$1.0\\times 10^{-3}\\,\\mathrm{m^{3}}$、重$6\\,\\mathrm{N}$的木块用细线系在底面积为$400\\,\\mathrm{cm^{2}}$的圆柱形容器的底部．当容器中倒入足够的水使木块被浸没时，求：（$g=10\\,\\mathrm{N/kg}$）<br>（1）木块浸没在水中受到的浮力；<br>（2）剪断细线后，木块处于静止时，木块露出水面的体积多大；<br>（3）木块露出水面处于静止后，容器底部所受水的压强减小了多少．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知木块的体积，则就可以知道它浸没时排开水的体积，那么知道了$V_{\\text{排}}$和水的密度，则可以根据阿基米德原理公式就可以算出木块浸没在水中时受到的浮力；<br>（2）由题意可知，剪断细线后，木块时漂浮在水面上的，则$F_{\\text{浮}}=G$，知道了木块受到的浮力大小，就可以根据阿基米德原理公式的变形式算出此时木块在水中的$V_{\\text{排}}$，最后用木块的体积减去$V_{\\text{排}}$就算出了木块露出水面的体积；<br>（3）液体压强公式是$P=\\rho _{\\text{液}}gh$，要算容器底部所受水的压强减小了多少，就需要先算出液面高度下降了多少，而液面下降的高度取决于木块露出水面的体积，所以用木块露出水面的体积除以容器的底面积，就可以算出水面减小的高度，从而就可以算出减小的压强．<br><em>解答：</em>解：（1）木块浸没在水中时受到的浮力：$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1.0\\times 10^{-3}\\,\\mathrm{m^{3}}=10\\,\\mathrm{N}$；<br>（2）因为木块浸没在水中时的浮力大于木块的重力，所以剪断细线后，木块会上浮直至漂浮在水面上，<br>由于漂浮，所以$F_{\\text{浮}}=G=6\\,\\mathrm{N}$，<br>由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得：$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/1.png\">$=6\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>则$V_{\\text{露}}=V-V_{\\text{排}}=1.0\\times 10^{-3}\\,\\mathrm{m^{3}}-6\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>（3）木块露出水面处于静止后，水面下降的高度：$h_{\\text{减}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/3.png\">$=0.01\\,\\mathrm{m}$，<br>则容器底部所受水的压强减小了：$P=\\rho _{\\text{液}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m}=100\\,\\mathrm{Pa}$．<br>答：（1）木块浸没在水中受到的浮力为$10\\,\\mathrm{N}$．<br>（2）剪断细线后，木块处于静止时，木块露出水面的体积为$4\\times 10^{-4}\\,\\mathrm{m^{3}}$．<br>（3）木块露出水面处于静止后，容器底部所受水的压强减小了$100\\,\\mathrm{Pa}$．<br><em>点评：</em>本题考查了阿基米德原理、物体的浮沉条件及其应用、液体压强公式的计算，本题中的第（2）问要把握漂浮时，物体受到的浮力等于重力，本题中的第（3）问要把握$V_{\\text{排}}$的变化会引起h的变化．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，将一个体积为$1.0\\times 10^{-3}\\,\\mathrm{m^{3}}$、重$6\\,\\mathrm{N}$的木块用细线系在底面积为$400\\,\\mathrm{cm^{2}}$的圆柱形容器的底部．当容器中倒入足够的水使木块被浸没时，求：（$g=10\\,\\mathrm{N/kg}$）\n（1）木块浸没在水中受到的浮力；\n（2）剪断细线后，木块处于静止时，木块露出水面的体积多大；\n（3）木块露出水面处于静止后，容器底部所受水的压强减小了多少．\n[图]",
+  "answerText": "分析：（1）已知木块的体积，则就可以知道它浸没时排开水的体积，那么知道了$V_{\\text{排}}$和水的密度，则可以根据阿基米德原理公式就可以算出木块浸没在水中时受到的浮力；\n（2）由题意可知，剪断细线后，木块时漂浮在水面上的，则$F_{\\text{浮}}=G$，知道了木块受到的浮力大小，就可以根据阿基米德原理公式的变形式算出此时木块在水中的$V_{\\text{排}}$，最后用木块的体积减去$V_{\\text{排}}$就算出了木块露出水面的体积；\n（3）液体压强公式是$P=\\rho _{\\text{液}}gh$，要算容器底部所受水的压强减小了多少，就需要先算出液面高度下降了多少，而液面下降的高度取决于木块露出水面的体积，所以用木块露出水面的体积除以容器的底面积，就可以算出水面减小的高度，从而就可以算出减小的压强．\n解答：解：（1）木块浸没在水中时受到的浮力：$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1.0\\times 10^{-3}\\,\\mathrm{m^{3}}=10\\,\\mathrm{N}$；\n（2）因为木块浸没在水中时的浮力大于木块的重力，所以剪断细线后，木块会上浮直至漂浮在水面上，\n由于漂浮，所以$F_{\\text{浮}}=G=6\\,\\mathrm{N}$，\n由$F_{\\text{浮}}=\\rho _{\\text{液}}gV_{\\text{排}}$得：$V_{\\text{排}}=$[图]$=$[图]$=6\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n则$V_{\\text{露}}=V-V_{\\text{排}}=1.0\\times 10^{-3}\\,\\mathrm{m^{3}}-6\\times 10^{-4}\\,\\mathrm{m^{3}}=4\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n（3）木块露出水面处于静止后，水面下降的高度：$h_{\\text{减}}=$[图]$=$[图]$=0.01\\,\\mathrm{m}$，\n则容器底部所受水的压强减小了：$P=\\rho _{\\text{液}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.01\\,\\mathrm{m}=100\\,\\mathrm{Pa}$．\n答：（1）木块浸没在水中受到的浮力为$10\\,\\mathrm{N}$．\n（2）剪断细线后，木块处于静止时，木块露出水面的体积为$4\\times 10^{-4}\\,\\mathrm{m^{3}}$．\n（3）木块露出水面处于静止后，容器底部所受水的压强减小了$100\\,\\mathrm{Pa}$．\n点评：本题考查了阿基米德原理、物体的浮沉条件及其应用、液体压强公式的计算，本题中的第（2）问要把握漂浮时，物体受到的浮力等于重力，本题中的第（3）问要把握$V_{\\text{排}}$的变化会引起h的变化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_ST/images0.png",
+      "local": "images/10/10a2c93508a20cf78a76e814ab6da4af29726118.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/0.png",
+      "local": "images/2d/2d26e0d4807f66bc16a498e4fb587f75fcfd0676.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/1.png",
+      "local": "images/67/67e724837785b5432cfd4fd555aba241e1801300.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/2.png",
+      "local": "images/c8/c8691df6947374716934e95201e5d2f0d62272e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153602724015637/SYS201310241536027240156026_DA/3.png",
+      "local": "images/e2/e2285355fb3202e50bbd1f0b1310756bce358769.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b032f32e70f64e64a5059e95ec2e86d8",
+  "textHash": "7111d7c46c16b8a1edae",
+  "crawledAt": "2026-12-12T09:20:47.108Z"
+}

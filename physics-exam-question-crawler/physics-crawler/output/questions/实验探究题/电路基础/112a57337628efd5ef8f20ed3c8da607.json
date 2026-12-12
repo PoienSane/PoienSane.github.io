@@ -1,0 +1,69 @@
+{
+  "id": "112a57337628efd5ef8f20ed3c8da607",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284e0ee7816a.png\">图甲为小颖同学设计的电热水器原理图（其铭牌如下表），其中低压控制电路中的电磁铁线圈电阻不计，R为热敏电阻，电源电压$\\mathrm{U_{1}}$恒为$6\\,\\mathrm{V}$．热敏电阻R和高压工作电路中的三只电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$均置于储水箱中．已知$R_{1}=33\\,\\mathrm{\\Omega }$、$R_{2}=66\\,\\mathrm{\\Omega }$、$R_{3}=154\\,\\mathrm{\\Omega }$、$U_{2}=220\\,\\mathrm{V}$．当电磁铁线圈中的电流I＜$10\\,\\mathrm{mA}$时，继电器上方触点和触点c接通；当电磁铁线圈中的电流$I\\geq 10\\,\\mathrm{mA}$时，电磁铁的衔铁被吸下，继电器下方触点和触点a、b接通．<br><table><tbody><tr><td>储水箱<br>额定水量</td><td>$50\\,\\mathrm{kg}$</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>加热功率</td><td>$2200\\,\\mathrm{W}$</td></tr></tbody></table>（1）当衔铁位于图甲所示位置时，高压工作电路中的总电阻为______$\\Omega$，此时电路处于______（选填“加热”或“保温”）状态．<br>（2）当电热水器在加热状态下正常工作时，给满水箱中的水加热，使其从$25^\\circ\\mathrm{C}$升高到$45^\\circ\\mathrm{C}$，需用时$40\\,\\mathrm{min}$．求此加热过程中：①水吸收的热量； ②电热水器的加热效率（保留一位小数）． 水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）<br>（3）热敏电阻中允许通过的最大电流$I_{0}=15\\,\\mathrm{mA}$，其电阻R随温度变化的规律如图乙．为使低压控制电路正常工作，保护电阻$\\mathrm{R_{0}}$的阻值至少为多大？</p>",
+  "options": [],
+  "answer": "已知：$R_{1}=33\\,\\mathrm{\\Omega }$ $R_{2}=66\\,\\mathrm{\\Omega }$ $R_{3}=154\\,\\mathrm{\\Omega }$ $U_{2}=220\\,\\mathrm{V}$ $m=50\\,\\mathrm{kg}$ $c=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\Delta t=45^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}=20^\\circ\\mathrm{C}t=40\\,\\mathrm{min}=2400\\,\\mathrm{s}$ $I_{\\text{最大}}=15\\,\\mathrm{mA}=0.015\\,\\mathrm{A}$ $U_{1}=6\\,\\mathrm{V}$<br>求：（1）$R_{\\text{总}}=$？<br>（2）①Q=？②$\\eta =$？<br>（3）$R_{\\text{0最小}}=$？<br>解：<br>（1）由图知：当衔铁位于图甲所示位置时，高压工作电路中$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，所以总电阻为$R_{\\text{总}}=R_{2}+R_{3}=66\\,\\mathrm{\\Omega }+154\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$；<br>此时电路消耗的功率为$P_{\\text{串}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/444195.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/259037.png\">$=220\\,\\mathrm{W}$<br>已知加热功率为$2200\\,\\mathrm{W}$，所以当衔铁位于图甲所示位置时，属于保温状态；<br>（2）①水吸收的热量为$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times 20^\\circ\\mathrm{C}=4.2\\times 10^{6}\\,\\mathrm{J}$．<br>②∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">，<br>∴热水器消耗的电能为$W=Pt=2200\\,\\mathrm{W}\\times 2400\\,\\mathrm{s}=5.28\\times 10^{6}\\,\\mathrm{J}$．<br>电热水器的热效率为$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/19292.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/444196.png\">$\\times 100\\%\\approx 79.5\\%$；<br>（3）为使控制电路正常工作，当R达到最小值$R_{\\text{最小}}=200\\,\\mathrm{\\Omega }$时，控制电路中的电流不超过最大值$I_{0}=15\\,\\mathrm{mA}$，此时$\\mathrm{R_{0}}$取最小值．<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\"><br>∴$R_{\\text{控}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/444197.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/341536.png\">$=400\\,\\mathrm{\\Omega }$<br>所以$\\mathrm{R_{0}}$的最小阻值为$R_{\\text{控}}-R_{\\text{最小}}=400\\,\\mathrm{\\Omega }-200\\,\\mathrm{\\Omega }=200\\,\\mathrm{\\Omega }$．<br>答：（1）220；保温；<br>（2）①水吸收的热量为$4.2\\times 10^{6}\\,\\mathrm{J}$；<br>②电热水器的热效率为79.5%；<br>（3）为使低压控制电路正常工作，保护电阻$\\mathrm{R_{0}}$的阻值至少为$200\\,\\mathrm{\\Omega }$．<br>分析：（1）首先根据电路状态确定哪些电阻接入电路，并且连接关系如何，然后根据电阻特点得到总电阻；已知电源电压不变，电路状态利用公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">确定；<br>（2）①已知水的质量、比热容和初温度、末温度，利用公式$Q=cm\\Delta t$得到水吸收的热量；<br>②已知加热功率和加热时间，可以得到消耗的电能，已知水吸收的热量和消耗的电能，利用$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/19292.png\">得到热效率；<br>（3）已知电源电压和电路最大电流，可以得到电路最小总电阻，由图象可以得到热敏电阻的最小值，根据串联电路的特点得到$\\mathrm{R_{0}}$的最小值．<br>点评：此题考查了串联电路、并联电路的特点、热量的计算、电功率变形公式的应用、热效率的计算和欧姆定律的应用，是电、热综合题，难度较大，判断用电器状态，从图象中提取出有用的信息，熟练掌握基本公式，根据需要灵活变形，是解决此类综合题的基础．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]图甲为小颖同学设计的电热水器原理图（其铭牌如下表），其中低压控制电路中的电磁铁线圈电阻不计，R为热敏电阻，电源电压$\\mathrm{U_{1}}$恒为$6\\,\\mathrm{V}$．热敏电阻R和高压工作电路中的三只电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$均置于储水箱中．已知$R_{1}=33\\,\\mathrm{\\Omega }$、$R_{2}=66\\,\\mathrm{\\Omega }$、$R_{3}=154\\,\\mathrm{\\Omega }$、$U_{2}=220\\,\\mathrm{V}$．当电磁铁线圈中的电流I＜$10\\,\\mathrm{mA}$时，继电器上方触点和触点c接通；当电磁铁线圈中的电流$I\\geq 10\\,\\mathrm{mA}$时，电磁铁的衔铁被吸下，继电器下方触点和触点a、b接通．\n储水箱\n额定水量 | $50\\,\\mathrm{kg}$ | \n额定电压 | $220\\,\\mathrm{V}$ | \n加热功率 | $2200\\,\\mathrm{W}$ | \n（1）当衔铁位于图甲所示位置时，高压工作电路中的总电阻为______$\\Omega$，此时电路处于______（选填“加热”或“保温”）状态．\n（2）当电热水器在加热状态下正常工作时，给满水箱中的水加热，使其从$25^\\circ\\mathrm{C}$升高到$45^\\circ\\mathrm{C}$，需用时$40\\,\\mathrm{min}$．求此加热过程中：①水吸收的热量； ②电热水器的加热效率（保留一位小数）． 水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）\n（3）热敏电阻中允许通过的最大电流$I_{0}=15\\,\\mathrm{mA}$，其电阻R随温度变化的规律如图乙．为使低压控制电路正常工作，保护电阻$\\mathrm{R_{0}}$的阻值至少为多大？",
+  "answerText": "已知：$R_{1}=33\\,\\mathrm{\\Omega }$ $R_{2}=66\\,\\mathrm{\\Omega }$ $R_{3}=154\\,\\mathrm{\\Omega }$ $U_{2}=220\\,\\mathrm{V}$ $m=50\\,\\mathrm{kg}$ $c=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\Delta t=45^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}=20^\\circ\\mathrm{C}t=40\\,\\mathrm{min}=2400\\,\\mathrm{s}$ $I_{\\text{最大}}=15\\,\\mathrm{mA}=0.015\\,\\mathrm{A}$ $U_{1}=6\\,\\mathrm{V}$\n求：（1）$R_{\\text{总}}=$？\n（2）①Q=？②$\\eta =$？\n（3）$R_{\\text{0最小}}=$？\n解：\n（1）由图知：当衔铁位于图甲所示位置时，高压工作电路中$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，所以总电阻为$R_{\\text{总}}=R_{2}+R_{3}=66\\,\\mathrm{\\Omega }+154\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$；\n此时电路消耗的功率为$P_{\\text{串}}=$[图]$=$[图]$=220\\,\\mathrm{W}$\n已知加热功率为$2200\\,\\mathrm{W}$，所以当衔铁位于图甲所示位置时，属于保温状态；\n（2）①水吸收的热量为$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 50\\,\\mathrm{kg}\\times 20^\\circ\\mathrm{C}=4.2\\times 10^{6}\\,\\mathrm{J}$．\n②∵P=[图]，\n∴热水器消耗的电能为$W=Pt=2200\\,\\mathrm{W}\\times 2400\\,\\mathrm{s}=5.28\\times 10^{6}\\,\\mathrm{J}$．\n电热水器的热效率为$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%\\approx 79.5\\%$；\n（3）为使控制电路正常工作，当R达到最小值$R_{\\text{最小}}=200\\,\\mathrm{\\Omega }$时，控制电路中的电流不超过最大值$I_{0}=15\\,\\mathrm{mA}$，此时$\\mathrm{R_{0}}$取最小值．\n∵I=[图]\n∴$R_{\\text{控}}=$[图]$=$[图]$=400\\,\\mathrm{\\Omega }$\n所以$\\mathrm{R_{0}}$的最小阻值为$R_{\\text{控}}-R_{\\text{最小}}=400\\,\\mathrm{\\Omega }-200\\,\\mathrm{\\Omega }=200\\,\\mathrm{\\Omega }$．\n答：（1）220；保温；\n（2）①水吸收的热量为$4.2\\times 10^{6}\\,\\mathrm{J}$；\n②电热水器的热效率为79.5%；\n（3）为使低压控制电路正常工作，保护电阻$\\mathrm{R_{0}}$的阻值至少为$200\\,\\mathrm{\\Omega }$．\n分析：（1）首先根据电路状态确定哪些电阻接入电路，并且连接关系如何，然后根据电阻特点得到总电阻；已知电源电压不变，电路状态利用公式P=[图]确定；\n（2）①已知水的质量、比热容和初温度、末温度，利用公式$Q=cm\\Delta t$得到水吸收的热量；\n②已知加热功率和加热时间，可以得到消耗的电能，已知水吸收的热量和消耗的电能，利用$\\eta =$[图]得到热效率；\n（3）已知电源电压和电路最大电流，可以得到电路最小总电阻，由图象可以得到热敏电阻的最小值，根据串联电路的特点得到$\\mathrm{R_{0}}$的最小值．\n点评：此题考查了串联电路、并联电路的特点、热量的计算、电功率变形公式的应用、热效率的计算和欧姆定律的应用，是电、热综合题，难度较大，判断用电器状态，从图象中提取出有用的信息，熟练掌握基本公式，根据需要灵活变形，是解决此类综合题的基础．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284e0ee7816a.png",
+      "local": "images/9d/9d7cc4a107c1d10b3528e255a1d0053acfa95fd8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/444195.png",
+      "local": "images/eb/eb6fcbe85a8a9d632f71ed87b0c4d28207d65106.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/259037.png",
+      "local": "images/b9/b913babe28fdcc35c73ab3956f92a077354c1963.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19292.png",
+      "local": "images/8c/8cd12720ba3685df2a9d54abdef032c2a8427646.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/444196.png",
+      "local": "images/4e/4ee01103d9013da548aa368e76257636eb339698.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/444197.png",
+      "local": "images/ad/ad1ea2837cfbceefd5813bfbbeb38599e090578f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/341536.png",
+      "local": "images/47/4715148239ae38fd429e4a58266fb4c9d36685b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 63,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_112a57337628efd5ef8f20ed3c8da607",
+  "textHash": "fd39c65ec28b0ab843a7",
+  "crawledAt": "2026-12-12T10:03:57.713Z"
+}

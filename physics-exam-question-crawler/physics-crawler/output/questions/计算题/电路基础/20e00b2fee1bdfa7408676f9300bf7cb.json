@@ -1,0 +1,53 @@
+{
+  "id": "20e00b2fee1bdfa7408676f9300bf7cb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bc2a8ec37.png\">如图所示，电源电压保持$12\\,\\mathrm{V}$不变，电流表$\\mathrm{A_{1}}$和电流表A的量程分别为$0-0.6\\,\\mathrm{A}$和$0-3\\,\\mathrm{A}$．滑动变阻器上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．开关闭合后，将滑动变阻器的滑片移至图中所示位置时，电流表$\\mathrm{A_{1}}$和电流表A的示数分别为$0.5\\,\\mathrm{A}$和$0.8\\,\\mathrm{A}$．则：<br>（1）此时通过滑动变阻器的电流是多少？它连入电路中的电阻是多少？<br>（2）为了确保所有元件都不损坏，滑动变阻器连入电路中的电阻最小为多少？此时电路的总功率为多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）∵$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联<br>∴$I_{2}=I-I_{1}=0.8\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.3\\,\\mathrm{A}$<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19298.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/203247.png\">$=40\\,\\mathrm{\\Omega }$；<br>（2）当$\\mathrm{I_{2}}$'$=2\\,\\mathrm{A}$，$\\mathrm{R_{2}}$的阻值最小，即$\\mathrm{R_{2}}$'$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/512257.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/275382.png\">$=6\\,\\mathrm{\\Omega }$；<br>I'$=I_{1}+I_{2}$'$=2.5\\,\\mathrm{A}$，<br>∴$P=UI$′$=12\\,\\mathrm{V}\\times 2.5\\,\\mathrm{A}=30\\,\\mathrm{W}$．<br>答：（1）此时通过滑动变阻器的电流是$0.3\\,\\mathrm{A}$；它连入电路中的电阻是$40\\,\\mathrm{\\Omega }$．<br>（2）为了确保所有元件都不损坏，滑动变阻器连入电路中的电阻最小为$6\\,\\mathrm{\\Omega }$；此时电路的总功率为$30\\,\\mathrm{W}$．<br>分析：（1）从电路图中可以看出，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电流表A测量干路电流，电流表$\\mathrm{A_{1}}$测量$\\mathrm{R_{1}}$中的电流，根据并联电流干路电流等于支路电流之和即可求出通过滑动变阻器的电流；又因为并联电路两端电压等于电源电压，因此再根据R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">即可求出它连入电路中的电阻．<br>（2）当通过滑动变阻器中的电流最大时，滑动变阻器连入电路的电阻最小，直接利用R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">即可求出；再根据并联电路电流的特点和$P=UI$即可求出此时电路消耗的功率．<br>点评：本题考查了并联电路的特点和欧姆定律、电功率的计算；关键点有二：一是根据并联电路的电流特点和电流表的示数，计算支路电流；二是根据滑动变阻器上参数的含义计算滑动变阻器接入电路的最小值．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压保持$12\\,\\mathrm{V}$不变，电流表$\\mathrm{A_{1}}$和电流表A的量程分别为$0-0.6\\,\\mathrm{A}$和$0-3\\,\\mathrm{A}$．滑动变阻器上标有“$50\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．开关闭合后，将滑动变阻器的滑片移至图中所示位置时，电流表$\\mathrm{A_{1}}$和电流表A的示数分别为$0.5\\,\\mathrm{A}$和$0.8\\,\\mathrm{A}$．则：\n（1）此时通过滑动变阻器的电流是多少？它连入电路中的电阻是多少？\n（2）为了确保所有元件都不损坏，滑动变阻器连入电路中的电阻最小为多少？此时电路的总功率为多少？",
+  "answerText": "解：（1）∵$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联\n∴$I_{2}=I-I_{1}=0.8\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.3\\,\\mathrm{A}$\n$R_{2}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$；\n（2）当$\\mathrm{I_{2}}$'$=2\\,\\mathrm{A}$，$\\mathrm{R_{2}}$的阻值最小，即$\\mathrm{R_{2}}$'$=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\nI'$=I_{1}+I_{2}$'$=2.5\\,\\mathrm{A}$，\n∴$P=UI$′$=12\\,\\mathrm{V}\\times 2.5\\,\\mathrm{A}=30\\,\\mathrm{W}$．\n答：（1）此时通过滑动变阻器的电流是$0.3\\,\\mathrm{A}$；它连入电路中的电阻是$40\\,\\mathrm{\\Omega }$．\n（2）为了确保所有元件都不损坏，滑动变阻器连入电路中的电阻最小为$6\\,\\mathrm{\\Omega }$；此时电路的总功率为$30\\,\\mathrm{W}$．\n分析：（1）从电路图中可以看出，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电流表A测量干路电流，电流表$\\mathrm{A_{1}}$测量$\\mathrm{R_{1}}$中的电流，根据并联电流干路电流等于支路电流之和即可求出通过滑动变阻器的电流；又因为并联电路两端电压等于电源电压，因此再根据R=[图]即可求出它连入电路中的电阻．\n（2）当通过滑动变阻器中的电流最大时，滑动变阻器连入电路的电阻最小，直接利用R=[图]即可求出；再根据并联电路电流的特点和$P=UI$即可求出此时电路消耗的功率．\n点评：本题考查了并联电路的特点和欧姆定律、电功率的计算；关键点有二：一是根据并联电路的电流特点和电流表的示数，计算支路电流；二是根据滑动变阻器上参数的含义计算滑动变阻器接入电路的最小值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bc2a8ec37.png",
+      "local": "images/fc/fc24309551a28a0de58fd80eab245a6a3614c49a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19298.png",
+      "local": "images/f1/f1da3088ac02ddc3c52d673d361c95b5f62b59ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/203247.png",
+      "local": "images/b3/b3a2dbf4c1b470bf7f664cd5f830b0e72036fbf7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/512257.png",
+      "local": "images/cb/cb4c8c7d836c5005c28f5f3dbf9949ccbdd405da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/275382.png",
+      "local": "images/3d/3dd5504cf34d7da041871d71e20735d12ba24c18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_20e00b2fee1bdfa7408676f9300bf7cb",
+  "textHash": "00bb23b06a60c2f5396b",
+  "crawledAt": "2026-12-12T08:58:38.259Z"
+}

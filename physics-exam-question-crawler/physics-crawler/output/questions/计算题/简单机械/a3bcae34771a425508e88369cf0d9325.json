@@ -1,0 +1,45 @@
+{
+  "id": "a3bcae34771a425508e88369cf0d9325",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6ae8543bb1.png\">如图所示，<br>（1）要利用3个滑轮，请画出该滑轮组的绕线；<br>（2）当物重为$500\\,\\mathrm{N}$时，绳端需用$200\\,\\mathrm{N}$的拉力才能使物体匀速上升，此时滑轮组的机械效率为多少？<br>（3）一体重为$500\\,\\mathrm{N}$可举起$600\\,\\mathrm{N}$重的物体的人，站在地面上用此滑轮组来提升重物，能提起的最重物体为多大？（绳重及摩擦不计）</p>",
+  "options": [],
+  "answer": "<em></em><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6ae8567d80.png\">解：（1）绕线时可以从动滑轮开始绕，此时拉力方向向下；",
+  "analysis": "（2）动滑轮有3段绳子承担，拉力移动的距离就是物体移动距离的3倍，因此滑轮组的机械效率<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/514003.png\"><br>（3）此滑轮组有3段绳子承担动滑轮和物体的重，$3\\,\\mathrm{F}=G_{\\text{物}}+G_{\\text{轮}}$，所以滑轮的重为$100\\,\\mathrm{N}$；<br>该滑轮组拉力方向向下，因此重为$500\\,\\mathrm{N}$的人的拉力最大为$500\\,\\mathrm{N}$，<br>因此能提起的最重物体$G_{\\text{物}}=3\\,\\mathrm{F}-G_{\\text{轮}}=3\\times 500\\,\\mathrm{N}-100\\,\\mathrm{N}=1400\\,\\mathrm{N}$<br>故答案：（1）<br>（2）滑轮组的机械效率为83.3%．<br>（3）能提起的最重物体为$1400\\,\\mathrm{N}$．<br>分析：（1）两个定滑轮，一个动滑轮，绕线时可以从动滑轮开始绕；<br>（2）根据公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/395809.png\">可求出机械效率；<br>（3）利用第（2）题条件计算出动滑轮的重，根据有几段绳子承担动滑轮和物体的重，拉力就是重力的几分之一，可求出提起的最重物体．<br>点评：绳子的绕线决定滑轮组的使用效果，有几段绳子承担动滑轮和物体的重，拉力就是重力的几分之一，拉力移动的距离就是物体移动距离的几倍．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，\n（1）要利用3个滑轮，请画出该滑轮组的绕线；\n（2）当物重为$500\\,\\mathrm{N}$时，绳端需用$200\\,\\mathrm{N}$的拉力才能使物体匀速上升，此时滑轮组的机械效率为多少？\n（3）一体重为$500\\,\\mathrm{N}$可举起$600\\,\\mathrm{N}$重的物体的人，站在地面上用此滑轮组来提升重物，能提起的最重物体为多大？（绳重及摩擦不计）",
+  "answerText": "[图]解：（1）绕线时可以从动滑轮开始绕，此时拉力方向向下； （2）动滑轮有3段绳子承担，拉力移动的距离就是物体移动距离的3倍，因此滑轮组的机械效率\n$\\eta =$[图]\n（3）此滑轮组有3段绳子承担动滑轮和物体的重，$3\\,\\mathrm{F}=G_{\\text{物}}+G_{\\text{轮}}$，所以滑轮的重为$100\\,\\mathrm{N}$；\n该滑轮组拉力方向向下，因此重为$500\\,\\mathrm{N}$的人的拉力最大为$500\\,\\mathrm{N}$，\n因此能提起的最重物体$G_{\\text{物}}=3\\,\\mathrm{F}-G_{\\text{轮}}=3\\times 500\\,\\mathrm{N}-100\\,\\mathrm{N}=1400\\,\\mathrm{N}$\n故答案：（1）\n（2）滑轮组的机械效率为83.3%．\n（3）能提起的最重物体为$1400\\,\\mathrm{N}$．\n分析：（1）两个定滑轮，一个动滑轮，绕线时可以从动滑轮开始绕；\n（2）根据公式$\\eta =$[图]可求出机械效率；\n（3）利用第（2）题条件计算出动滑轮的重，根据有几段绳子承担动滑轮和物体的重，拉力就是重力的几分之一，可求出提起的最重物体．\n点评：绳子的绕线决定滑轮组的使用效果，有几段绳子承担动滑轮和物体的重，拉力就是重力的几分之一，拉力移动的距离就是物体移动距离的几倍．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6ae8543bb1.png",
+      "local": "images/48/4882ea548677c1842a0aa80280489ab078803c91.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6ae8567d80.png",
+      "local": "images/84/8484fa3d20b333db2e9388bca0341866e37f72eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/514003.png",
+      "local": "images/19/19bf105bc1d2ea832243ee6c92e1b307867e01f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/395809.png",
+      "local": "images/fb/fb531f9241c53391837df82961d35395b7d1d329.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a3bcae34771a425508e88369cf0d9325",
+  "textHash": "cae10db37a32ecaed178",
+  "crawledAt": "2026-12-11T14:03:42.614Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "9c0ff20b844043eb76b833e607b1c7c0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/55/15f588d1.png\">如图所示，$R_{2}=R_{3}=20\\,\\mathrm{\\Omega }$，当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，电流表的示数为$0.4\\,\\mathrm{A}$，电压变的示数为$4\\,\\mathrm{V}$，求：<br>（1）$\\mathrm{R_{1}}$的阻值和电源电压；<br>（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，通电$5\\,\\mathrm{min}$电路消耗的电能是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值，根据电阻的串联和欧姆定律求出电源的电压；<br>（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，根据电阻的并联求出电路中的总电阻，利用W=$\\frac{{U}^{2}}{R}$t求出通电$5\\,\\mathrm{min}$电路消耗的电能．</p><p><b>解答</b> 解：（1）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，<br>由I=$\\frac{U}{R}$可得，$\\mathrm{R_{1}}$的阻值：<br>$R_{1}=\\frac{{U}_{1}}{I}=\\frac{4V}{0.4A}=10\\,\\mathrm{\\Omega }$，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，电源的电压：<br>$U=I$（$R_{1}+R_{3}$）$=0.4\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$；<br>（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，<br>因并联电路中总电阻的倒数等于各分电阻倒数之和，<br>所以，电路中的总电阻：<br>R=$\\frac{{R}_{2}{R}_{3}}{{R}_{2}+{R}_{3}}=\\frac{20Ω×20Ω}{20Ω+20Ω}=10\\,\\mathrm{\\Omega }$，<br>通电$5\\,\\mathrm{min}$电路消耗的电能：<br>W=$\\frac{{U}^{2}}{R}$t=$\\frac{（12V）^{2}}{10Ω}\\times 5\\times 60\\,\\mathrm{s}=4320\\,\\mathrm{J}$．<br>答：（1）$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，电源的电压为$12\\,\\mathrm{V}$；<br>（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，通电$5\\,\\mathrm{min}$电路消耗的电能是$4320\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了串并联电路的特点和欧姆定律、电功公式的灵活应用，关键是开关闭合、断开时电路连接方式的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．[图]如图所示，$R_{2}=R_{3}=20\\,\\mathrm{\\Omega }$，当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，电流表的示数为$0.4\\,\\mathrm{A}$，电压变的示数为$4\\,\\mathrm{V}$，求：\n（1）$\\mathrm{R_{1}}$的阻值和电源电压；\n（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，通电$5\\,\\mathrm{min}$电路消耗的电能是多少？",
+  "answerText": "分析 （1）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值，根据电阻的串联和欧姆定律求出电源的电压；\n（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，根据电阻的并联求出电路中的总电阻，利用W=$\\frac{{U}^{2}}{R}$t求出通电$5\\,\\mathrm{min}$电路消耗的电能．\n解答 解：（1）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$与$\\mathrm{R_{3}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，电流表测电路中的电流，\n由I=$\\frac{U}{R}$可得，$\\mathrm{R_{1}}$的阻值：\n$R_{1}=\\frac{{U}_{1}}{I}=\\frac{4V}{0.4A}=10\\,\\mathrm{\\Omega }$，\n因串联电路中总电阻等于各分电阻之和，\n所以，电源的电压：\n$U=I$（$R_{1}+R_{3}$）$=0.4\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$；\n（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{2}}$与$\\mathrm{R_{3}}$并联，\n因并联电路中总电阻的倒数等于各分电阻倒数之和，\n所以，电路中的总电阻：\nR=$\\frac{{R}_{2}{R}_{3}}{{R}_{2}+{R}_{3}}=\\frac{20Ω×20Ω}{20Ω+20Ω}=10\\,\\mathrm{\\Omega }$，\n通电$5\\,\\mathrm{min}$电路消耗的电能：\nW=$\\frac{{U}^{2}}{R}$t=$\\frac{（12V）^{2}}{10Ω}\\times 5\\times 60\\,\\mathrm{s}=4320\\,\\mathrm{J}$．\n答：（1）$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，电源的电压为$12\\,\\mathrm{V}$；\n（2）$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，通电$5\\,\\mathrm{min}$电路消耗的电能是$4320\\,\\mathrm{J}$．\n点评 本题考查了串并联电路的特点和欧姆定律、电功公式的灵活应用，关键是开关闭合、断开时电路连接方式的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/55/15f588d1.png",
+      "local": "images/e8/e801718f7ac70409c340fdd9e3968bc142c74ebd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 57,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9c0ff20b844043eb76b833e607b1c7c0",
+  "textHash": "05df80adff9ebaa6fd8c",
+  "crawledAt": "2026-12-12T09:19:51.578Z"
+}

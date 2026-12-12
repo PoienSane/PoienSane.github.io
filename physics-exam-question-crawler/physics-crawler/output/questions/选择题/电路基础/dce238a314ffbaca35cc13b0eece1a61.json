@@ -1,0 +1,41 @@
+{
+  "id": "dce238a314ffbaca35cc13b0eece1a61",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>现有两个额定电压均为$6\\,\\mathrm{V}$的灯泡串联在同一电路中，如图所示，当开关闭合后L1两端的电压是$6\\,\\mathrm{V}$，两灯都正常发光，则下列说法中不正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912441906184000_ST/SYS201905060912441906184000_ST.001.png\" width=\"167\" height=\"111\"></p><p>A. L2两端的电压也一定是$6\\,\\mathrm{V}$</p><p>B. L2与L1的额定电功率也一定相同</p><p>C. L2的电阻比L1的大</p><p>D. L2与L1的实际电功率相同</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>明确电路的连接特点和电压表的测量对象，再根据串联电路的特点、欧姆定律以及电功率与电流、电压和关系等对选项中的描述逐一做出判断。</p><p>A、两个额定电压均为$6\\,\\mathrm{V}$的灯泡串联在同一电路中，两灯都正常发光，说明都是在额定电压下工作，即L2两端的电压也一定是$6\\,\\mathrm{V}$，故A正确；</p><p>B、两灯的额定电压相同，串联时电流也相同，由公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912441906184000_DA/SYS201905060912441906184000_DA.001.png\" width=\"51\" height=\"19\" class=\"math-img\">可知，L2与L1的额定电功率也一定相同，故B正确；</p><p>C、两灯正常工作，两灯的额定电压相同、实际电压相同，串联时电流也相同，由公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912441906184000_DA/SYS201905060912441906184000_DA.002.png\" width=\"42\" height=\"33\" class=\"math-img\"> 得，两灯的电阻相同，故C错误；</p><p>D、两灯的额定功率相同，均正常工作，所以其实际电功率也相同，故D正确。</p><p>故选：C。</p>",
+  "answerIsImage": false,
+  "stemText": "现有两个额定电压均为$6\\,\\mathrm{V}$的灯泡串联在同一电路中，如图所示，当开关闭合后L1两端的电压是$6\\,\\mathrm{V}$，两灯都正常发光，则下列说法中不正确的是\n[图]\nA. L2两端的电压也一定是$6\\,\\mathrm{V}$\nB. L2与L1的额定电功率也一定相同\nC. L2的电阻比L1的大\nD. L2与L1的实际电功率相同",
+  "answerText": "C 【解析】\n明确电路的连接特点和电压表的测量对象，再根据串联电路的特点、欧姆定律以及电功率与电流、电压和关系等对选项中的描述逐一做出判断。\nA、两个额定电压均为$6\\,\\mathrm{V}$的灯泡串联在同一电路中，两灯都正常发光，说明都是在额定电压下工作，即L2两端的电压也一定是$6\\,\\mathrm{V}$，故A正确；\nB、两灯的额定电压相同，串联时电流也相同，由公式[图]可知，L2与L1的额定电功率也一定相同，故B正确；\nC、两灯正常工作，两灯的额定电压相同、实际电压相同，串联时电流也相同，由公式[图] 得，两灯的电阻相同，故C错误；\nD、两灯的额定功率相同，均正常工作，所以其实际电功率也相同，故D正确。\n故选：C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912441906184000_ST/SYS201905060912441906184000_ST.001.png",
+      "local": "images/b5/b5d8363b538bc52a34b10171277881d31df43d85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912441906184000_DA/SYS201905060912441906184000_DA.001.png",
+      "local": "images/90/9073252eb7ec97c0611239d0bcd4622874430de8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/06/09/f1395171/SYS201905060912441906184000_DA/SYS201905060912441906184000_DA.002.png",
+      "local": "images/a7/a7d0fd22f62be2e33d050f499ab7a0c30b3e2706.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dce238a314ffbaca35cc13b0eece1a61",
+  "textHash": "02c4aebadb0e1cb95134",
+  "crawledAt": "2026-12-12T09:55:31.884Z"
+}

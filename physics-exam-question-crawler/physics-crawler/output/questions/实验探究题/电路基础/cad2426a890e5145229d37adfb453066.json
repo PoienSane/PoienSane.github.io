@@ -1,0 +1,33 @@
+{
+  "id": "cad2426a890e5145229d37adfb453066",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/165/7124b12e.png\">六十九中学某物理小组根据学过的知识设计出了如图甲所示的可调亮度的台灯．所用器材：学生电源，开关一个，滑动变阻器一个，规格为”$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”灯泡一个，导线若干，当滑片滑到A端时灯泡正常发光．请你也参加他们的研究．（灯丝电阻不变）<br>（1）该电路的电源电压为多少？<br>（2）若滑片滑到B端时，灯泡的功率为$1.5\\,\\mathrm{W}$．请你帮助计算该电路所需要的滑动变阻器的规格要求．<br>（3）另一个小组用以上器材设计的电路如图乙所示，请通过计算分析，对这两个电路在亮度调节范围和能量利用率方面进行点评．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）灯泡在额定电压下正常发光，分析电路结构，求出电源电压．<br>（2）由电功率公式求出电路电流，然后由串联电路特点与欧姆定律求出滑动变阻器的最大阻值．<br>（3）分析电路结构，根据电路结构分析答题．</p><p><em>解答：</em>解：（1）由图甲所示电路图可知，滑片在A端时，只有灯泡接在电源两端，灯泡两端电压等于电源电压，<br>此时灯泡正常发光，灯泡两端电压等于其额定电压，则电源电压为$6\\,\\mathrm{V}$．<br>（2）∵P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>，∵灯泡电阻$R_{L}=$<table><tbody><tr><td><table><tbody><tr><td>U</td><td>$2\\,\\mathrm{L}2$额</td></tr></tbody></table></td></tr><tr><td>PL额</td></tr></tbody></table>$=$<table><tbody><tr><td>($6\\,\\mathrm{V})2$</td></tr><tr><td>$6\\,\\mathrm{W}$</td></tr></tbody></table>$=6\\,\\mathrm{\\Omega }$；<br>∵$P=I^{2}R$，∴电路电流I=<table><tbody><tr><td></td><td><table><tbody><tr><td>P</td></tr><tr><td>R</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td></td><td><table><tbody><tr><td>$1.5\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{\\Omega }$</td></tr></tbody></table></td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，∴此时灯泡两端电压$U_{L}=IR_{L}=0.5\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，<br>此时滑动变阻器两端电压$U_{\\text{滑}}=U-U_{L}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，∴滑动变阻器的最大阻值：$R_{\\text{滑最大}}=$<table><tbody><tr><td>U滑</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=6\\,\\mathrm{\\Omega }$，<br>∵$P=UI$，∴灯泡正常发光时的电流$I_{L}=$<table><tbody><tr><td>PL额</td></tr><tr><td>UL额</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=1\\,\\mathrm{A}$，<br>滑动变阻器最大阻值为$6\\,\\mathrm{\\Omega }$，允许的最大电流不小于$1\\,\\mathrm{A}$；<br>（3）由图乙所示电路可知，当滑片在A段时，灯泡与滑动变阻器并联，<br>灯泡正常发光，功率等于额定功率，等于$6\\,\\mathrm{W}$，由并联电路特点可知，<br>滑动变阻器消耗的功率也是$6\\,\\mathrm{W}$，电路总功率为$12\\,\\mathrm{W}$；当滑动变阻器滑片在B端时，<br>滑动变阻器阻值全部接入电路，灯泡与滑动变阻器串联，与图甲所示电路滑片在B时相同；<br>由此可见，两电路对灯泡两端的调节范围相同，但图乙所示电路消耗的功率大于图甲电路所消耗的功率．<br>答：（1）该电路的电源电压为$6\\,\\mathrm{V}$；<br>（2）滑动变阻器最大阻值为$6\\,\\mathrm{\\Omega }$，允许的最大电流不小于$1\\,\\mathrm{A}$；<br>（3）两电路对灯泡两端的调节范围相同，但图乙所示电路消耗的功率大于图甲电路所消耗的功率．</p><p><em>点评：</em>本题考查了求电源电压、求滑动变阻器规格、电路功能分析，分析清楚电路结构是正确解题的关键；求解电路习题时，一定要分析清楚电路结构，这是正确解题的前提与关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]六十九中学某物理小组根据学过的知识设计出了如图甲所示的可调亮度的台灯．所用器材：学生电源，开关一个，滑动变阻器一个，规格为”$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”灯泡一个，导线若干，当滑片滑到A端时灯泡正常发光．请你也参加他们的研究．（灯丝电阻不变）\n（1）该电路的电源电压为多少？\n（2）若滑片滑到B端时，灯泡的功率为$1.5\\,\\mathrm{W}$．请你帮助计算该电路所需要的滑动变阻器的规格要求．\n（3）另一个小组用以上器材设计的电路如图乙所示，请通过计算分析，对这两个电路在亮度调节范围和能量利用率方面进行点评．",
+  "answerText": "分析：（1）灯泡在额定电压下正常发光，分析电路结构，求出电源电压．\n（2）由电功率公式求出电路电流，然后由串联电路特点与欧姆定律求出滑动变阻器的最大阻值．\n（3）分析电路结构，根据电路结构分析答题．\n解答：解：（1）由图甲所示电路图可知，滑片在A端时，只有灯泡接在电源两端，灯泡两端电压等于电源电压，\n此时灯泡正常发光，灯泡两端电压等于其额定电压，则电源电压为$6\\,\\mathrm{V}$．\n（2）∵P=U2 | \nR | \n，∵灯泡电阻$R_{L}=$U | $2\\,\\mathrm{L}2$额 | \n | \nPL额 | \n$=$($6\\,\\mathrm{V})2$ | \n$6\\,\\mathrm{W}$ | \n$=6\\,\\mathrm{\\Omega }$；\n∵$P=I^{2}R$，∴电路电流I= | P | \nR | \n | \n$=$ | $1.5\\,\\mathrm{W}$ | \n$6\\,\\mathrm{\\Omega }$ | \n | \n$=0.5\\,\\mathrm{A}$，\n∵I=U | \nR | \n，∴此时灯泡两端电压$U_{L}=IR_{L}=0.5\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，\n此时滑动变阻器两端电压$U_{\\text{滑}}=U-U_{L}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n∵I=U | \nR | \n，∴滑动变阻器的最大阻值：$R_{\\text{滑最大}}=$U滑 | \nI | \n$=$$3\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=6\\,\\mathrm{\\Omega }$，\n∵$P=UI$，∴灯泡正常发光时的电流$I_{L}=$PL额 | \nUL额 | \n$=$$6\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=1\\,\\mathrm{A}$，\n滑动变阻器最大阻值为$6\\,\\mathrm{\\Omega }$，允许的最大电流不小于$1\\,\\mathrm{A}$；\n（3）由图乙所示电路可知，当滑片在A段时，灯泡与滑动变阻器并联，\n灯泡正常发光，功率等于额定功率，等于$6\\,\\mathrm{W}$，由并联电路特点可知，\n滑动变阻器消耗的功率也是$6\\,\\mathrm{W}$，电路总功率为$12\\,\\mathrm{W}$；当滑动变阻器滑片在B端时，\n滑动变阻器阻值全部接入电路，灯泡与滑动变阻器串联，与图甲所示电路滑片在B时相同；\n由此可见，两电路对灯泡两端的调节范围相同，但图乙所示电路消耗的功率大于图甲电路所消耗的功率．\n答：（1）该电路的电源电压为$6\\,\\mathrm{V}$；\n（2）滑动变阻器最大阻值为$6\\,\\mathrm{\\Omega }$，允许的最大电流不小于$1\\,\\mathrm{A}$；\n（3）两电路对灯泡两端的调节范围相同，但图乙所示电路消耗的功率大于图甲电路所消耗的功率．\n点评：本题考查了求电源电压、求滑动变阻器规格、电路功能分析，分析清楚电路结构是正确解题的关键；求解电路习题时，一定要分析清楚电路结构，这是正确解题的前提与关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/165/7124b12e.png",
+      "local": "images/04/041082b0c5b36e4f9be2f54ce022118e672f523f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cad2426a890e5145229d37adfb453066",
+  "textHash": "d1025f954012ef89ad4f",
+  "crawledAt": "2026-12-12T09:48:49.804Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "440e5eb3055d6de11cce602017c7805f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "北师大版九年级全册《第12章 欧姆定律》2013年单元测试卷（湖北省恩施市小渡船中学）（解析版）",
+  "year": "2013",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示的电路，$R=10\\,\\mathrm{\\Omega }$，电源电压不变．当在电路中再串联一个$R_{1}=30\\,\\mathrm{\\Omega }$的电阻时，电流表示数为$I_{1}=0.25\\,\\mathrm{A}$．<br>（1）求电源电压？<br>（2）若要使电流表示数$I_{2}=1.2\\,\\mathrm{A}$，需在图中如何连接电阻？阻值为多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由题意可知，两电阻串联，根据电阻的串联和欧姆定律求出电源的电压；<br>（2）根据欧姆定律求出电流表示数$I_{2}=1.2\\,\\mathrm{A}$时电路中的总电阻，根据电阻的串并联可知总电阻小于R时应并联一个电阻，再根据电阻的并联求出并联电阻的阻值．<br><em>解答：</em>解：（1）两电阻串联，且$I=0.25\\,\\mathrm{A}$，则<br>电源的电压$U=I$（$R_{1}+R_{2}$）$=0.25\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+30\\,\\mathrm{\\Omega }$）$=10\\,\\mathrm{V}$；<br>（2）若要使电流表示数$I_{2}=1.2\\,\\mathrm{A}$，则<br>电路中的总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/2.png\">$\\Omega$＜$10\\,\\mathrm{\\Omega }$，故应并联一个电阻$\\mathrm{R_{2}}$，<br>∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/4.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/5.png\">，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/7.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/8.png\">，<br>解得：$R_{2}=50\\,\\mathrm{\\Omega }$．<br>答：（1）电源电压为$10\\,\\mathrm{V}$；<br>（2）若要使电流表示数$I_{2}=1.2\\,\\mathrm{A}$，需在图中R处并联$50\\,\\mathrm{\\Omega }$的电阻．<br><em>点评：</em>本题考查了电阻的串联和欧姆定律的应用，关键是根据电阻的串并联判断电路中的电流为$1.2\\,\\mathrm{A}$时应并联一个电阻．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路，$R=10\\,\\mathrm{\\Omega }$，电源电压不变．当在电路中再串联一个$R_{1}=30\\,\\mathrm{\\Omega }$的电阻时，电流表示数为$I_{1}=0.25\\,\\mathrm{A}$．\n（1）求电源电压？\n（2）若要使电流表示数$I_{2}=1.2\\,\\mathrm{A}$，需在图中如何连接电阻？阻值为多大？\n[图]",
+  "answerText": "分析：（1）由题意可知，两电阻串联，根据电阻的串联和欧姆定律求出电源的电压；\n（2）根据欧姆定律求出电流表示数$I_{2}=1.2\\,\\mathrm{A}$时电路中的总电阻，根据电阻的串并联可知总电阻小于R时应并联一个电阻，再根据电阻的并联求出并联电阻的阻值．\n解答：解：（1）两电阻串联，且$I=0.25\\,\\mathrm{A}$，则\n电源的电压$U=I$（$R_{1}+R_{2}$）$=0.25\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+30\\,\\mathrm{\\Omega }$）$=10\\,\\mathrm{V}$；\n（2）若要使电流表示数$I_{2}=1.2\\,\\mathrm{A}$，则\n电路中的总电阻$R_{\\text{总}}=$[图]$=$[图]$=$[图]$\\Omega$＜$10\\,\\mathrm{\\Omega }$，故应并联一个电阻$\\mathrm{R_{2}}$，\n∵[图]$=$[图]+[图]，\n∴[图]$=$[图]+[图]，\n解得：$R_{2}=50\\,\\mathrm{\\Omega }$．\n答：（1）电源电压为$10\\,\\mathrm{V}$；\n（2）若要使电流表示数$I_{2}=1.2\\,\\mathrm{A}$，需在图中R处并联$50\\,\\mathrm{\\Omega }$的电阻．\n点评：本题考查了电阻的串联和欧姆定律的应用，关键是根据电阻的串并联判断电路中的电流为$1.2\\,\\mathrm{A}$时应并联一个电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_ST/images0.png",
+      "local": "images/47/47cbed09a3ac187b101ef2b45f6c804258f15644.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/0.png",
+      "local": "images/4c/4c9501a001ec4945b2352220fca75e3dce25f101.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/1.png",
+      "local": "images/ee/ee056abe0aae5b034e0e539faafe57594f890f3d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/2.png",
+      "local": "images/e5/e556b3144202d992230526481684fb5da20adbf4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/3.png",
+      "local": "images/f5/f5f14f226f496745e27de50efbaa8d9c5d8b830e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/4.png",
+      "local": "images/59/59817e71f6934a9165bda99fa803801b96166d5b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/5.png",
+      "local": "images/9e/9e336a123b1e3f726b407e3724e69a609891f0a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/6.png",
+      "local": "images/48/485442266c30fd62d3221b016d92ab70db48eab4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/7.png",
+      "local": "images/29/293a917cc8cbbceb20a2302ba2dcf695b992e4f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182853469135822/SYS201311041828534691358022_DA/8.png",
+      "local": "images/ee/ee2483b6e9a4d0d83d7ae3395145f284273b38a9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_440e5eb3055d6de11cce602017c7805f",
+  "textHash": "0a399ba6e8ae2af76923",
+  "crawledAt": "2026-12-11T14:02:25.680Z"
+}

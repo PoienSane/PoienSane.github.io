@@ -1,0 +1,73 @@
+{
+  "id": "ce7d7e28feed7983c837cd046147a106",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年江苏省连云港市中考物理试卷（解析版）",
+  "year": "2005",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，L是标有“$2\\,\\mathrm{V}$ $1\\,\\mathrm{W}$”字样的灯泡，电流表$\\mathrm{A_{1}}$、电流表A的量程均为0～$0.6\\,\\mathrm{A}$，电源电压保持不变．将滑动变阻器的滑片P滑至b端．<br>（1）断开$\\mathrm{S_{1}}$、闭合$\\mathrm{S_{2}}$，电压表的示数为$6.0\\,\\mathrm{V}$，电流表A的示数为$0.30\\,\\mathrm{A}$．求滑动变阻器的最大阻值以及它在$1\\,\\mathrm{min}$内产生的热量；<br>（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电流表$\\mathrm{A_{1}}$的示数为$0.10\\,\\mathrm{A}$，求$\\mathrm{R_{1}}$的阻值；<br>（3）断开$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，为了保证电路的安全，求滑动变阻器的阻值调节范围．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）断开$\\mathrm{S_{1}}$、闭合$\\mathrm{S_{2}}$，电路中只有滑动变阻器，电压表的读数就是电源电压，由欧姆定律可求得滑动变阻器的最大阻值．<br>（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$并联在电源上，由欧姆定律可求得$\\mathrm{R_{1}}$的阻值．<br>（3）断开$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，滑动变阻器与电灯串联，由电流表和电压表的安全来确定滑动变阻器的变化范围．<br><em>解答：</em>解：（1）断开$\\mathrm{S_{1}}$、闭合$\\mathrm{S_{2}}$，电灯被短路，电阻$\\mathrm{R_{1}}$没有接入电路，只有滑动变阻器接入电路，电压表测量滑动变阻器的电压，也是电源的电压，电源电压$U=6\\,\\mathrm{V}$，滑动变阻器的最大阻值$R_{\\text{滑}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/1.png\">$=20\\,\\mathrm{\\Omega }$，<br>滑动变阻器在$1\\,\\mathrm{min}$内产生的热量$Q=U_{\\text{滑}}It=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=108\\,\\mathrm{J}$．<br>（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$可以接到电源上，电流表$\\mathrm{A_{1}}$的示数为$0.10\\,\\mathrm{A}$，是电阻$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$，故电阻$\\mathrm{R_{1}}$的电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/3.png\">$=60\\,\\mathrm{\\Omega }$．<br>（3）电灯的额定电压为$2\\,\\mathrm{V}$，额定功率为$1\\,\\mathrm{W}$，则电灯的额定电流$I_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/5.png\">$=0.5\\,\\mathrm{A}$，灯的电阻$R_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/7.png\">$=4\\,\\mathrm{\\Omega }$，<br>断开$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，滑动变阻器与电灯串联，电压表测量滑动变阻器的电压，由于在（1）中的电压表的读数为$6\\,\\mathrm{V}$，故电压表用的是$0-15\\,\\mathrm{V}$的量程，最大电压大于电源电压，电压表不会超过量程．故应从电流表与电灯的因素考虑，电灯的额定电流为$0.5\\,\\mathrm{A}$，故电路中的电流不能超过$0.5\\,\\mathrm{A}$，此时电路的总电阻为$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/9.png\">$=12\\,\\mathrm{\\Omega }$，滑动变阻器的最小阻值$R_{\\text{小}}=R_{\\text{总}}-R_{\\text{灯}}=12\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$．<br>答：（1）滑动变阻器的最大阻值为20欧、产生的热量为$108\\,\\mathrm{J}$．<br>（2）电阻$\\mathrm{R_{1}}$的阻值为$60\\,\\mathrm{\\Omega }$．<br>（3）滑动变阻器的变化范围为$8\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了开关的状态对电路的连接方式的影响和利用欧姆定律、电功率公式的综合计算．要仔细判断用电器在开关的不同状态下的连接形式，灵活应用电学中的公式，用不同的上下标表示清楚不同的物理量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，L是标有“$2\\,\\mathrm{V}$ $1\\,\\mathrm{W}$”字样的灯泡，电流表$\\mathrm{A_{1}}$、电流表A的量程均为0～$0.6\\,\\mathrm{A}$，电源电压保持不变．将滑动变阻器的滑片P滑至b端．\n（1）断开$\\mathrm{S_{1}}$、闭合$\\mathrm{S_{2}}$，电压表的示数为$6.0\\,\\mathrm{V}$，电流表A的示数为$0.30\\,\\mathrm{A}$．求滑动变阻器的最大阻值以及它在$1\\,\\mathrm{min}$内产生的热量；\n（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电流表$\\mathrm{A_{1}}$的示数为$0.10\\,\\mathrm{A}$，求$\\mathrm{R_{1}}$的阻值；\n（3）断开$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，为了保证电路的安全，求滑动变阻器的阻值调节范围．\n[图]",
+  "answerText": "分析：（1）断开$\\mathrm{S_{1}}$、闭合$\\mathrm{S_{2}}$，电路中只有滑动变阻器，电压表的读数就是电源电压，由欧姆定律可求得滑动变阻器的最大阻值．\n（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$并联在电源上，由欧姆定律可求得$\\mathrm{R_{1}}$的阻值．\n（3）断开$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，滑动变阻器与电灯串联，由电流表和电压表的安全来确定滑动变阻器的变化范围．\n解答：解：（1）断开$\\mathrm{S_{1}}$、闭合$\\mathrm{S_{2}}$，电灯被短路，电阻$\\mathrm{R_{1}}$没有接入电路，只有滑动变阻器接入电路，电压表测量滑动变阻器的电压，也是电源的电压，电源电压$U=6\\,\\mathrm{V}$，滑动变阻器的最大阻值$R_{\\text{滑}}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$，\n滑动变阻器在$1\\,\\mathrm{min}$内产生的热量$Q=U_{\\text{滑}}It=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=108\\,\\mathrm{J}$．\n（2）闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电阻$\\mathrm{R_{1}}$可以接到电源上，电流表$\\mathrm{A_{1}}$的示数为$0.10\\,\\mathrm{A}$，是电阻$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$，故电阻$\\mathrm{R_{1}}$的电阻$R_{1}=$[图]$=$[图]$=60\\,\\mathrm{\\Omega }$．\n（3）电灯的额定电压为$2\\,\\mathrm{V}$，额定功率为$1\\,\\mathrm{W}$，则电灯的额定电流$I_{\\text{灯}}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，灯的电阻$R_{\\text{灯}}=$[图]$=$[图]$=4\\,\\mathrm{\\Omega }$，\n断开$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，滑动变阻器与电灯串联，电压表测量滑动变阻器的电压，由于在（1）中的电压表的读数为$6\\,\\mathrm{V}$，故电压表用的是$0-15\\,\\mathrm{V}$的量程，最大电压大于电源电压，电压表不会超过量程．故应从电流表与电灯的因素考虑，电灯的额定电流为$0.5\\,\\mathrm{A}$，故电路中的电流不能超过$0.5\\,\\mathrm{A}$，此时电路的总电阻为$R_{\\text{总}}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，滑动变阻器的最小阻值$R_{\\text{小}}=R_{\\text{总}}-R_{\\text{灯}}=12\\,\\mathrm{\\Omega }-4\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$．\n答：（1）滑动变阻器的最大阻值为20欧、产生的热量为$108\\,\\mathrm{J}$．\n（2）电阻$\\mathrm{R_{1}}$的阻值为$60\\,\\mathrm{\\Omega }$．\n（3）滑动变阻器的变化范围为$8\\,\\mathrm{\\Omega }$～$20\\,\\mathrm{\\Omega }$．\n点评：本题考查了开关的状态对电路的连接方式的影响和利用欧姆定律、电功率公式的综合计算．要仔细判断用电器在开关的不同状态下的连接形式，灵活应用电学中的公式，用不同的上下标表示清楚不同的物理量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_ST/images0.png",
+      "local": "images/b7/b7f92063300515b9cc1fb63e25c3ad970540cf8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/0.png",
+      "local": "images/d7/d7d3288de1cae8591275660c1deaf28ca84008cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/1.png",
+      "local": "images/9e/9e1e078dff20e64642c50921f44a13edaf4d1094.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/2.png",
+      "local": "images/0a/0a1efb8bf4fc53a59f576b94a487763aec9d0ec4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/3.png",
+      "local": "images/94/9412b0aa08ad1850feaf6f183d239b9a6116548a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/4.png",
+      "local": "images/9d/9d07fcf00b2252ecbb9fcc9c69b795f9c14db2b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/5.png",
+      "local": "images/0c/0c3569d7ba98bcbc286af54cbf47b7f5a1c07f33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/6.png",
+      "local": "images/1d/1db3680d946816cef8fbddc65a0aae95dccdeb4f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/7.png",
+      "local": "images/1f/1f7d560907a9ea5be46e9830f69f4c76acdadc2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/8.png",
+      "local": "images/e7/e7262914d89ef5922c222034b954f12107bfbb64.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409100009599793/SYS201310240910000959979030_DA/9.png",
+      "local": "images/14/14313d30905bcb68f207fb73e9c2b61db692d88b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 67,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ce7d7e28feed7983c837cd046147a106",
+  "textHash": "c09edaf28298fadface9",
+  "crawledAt": "2026-12-12T09:57:30.939Z"
+}

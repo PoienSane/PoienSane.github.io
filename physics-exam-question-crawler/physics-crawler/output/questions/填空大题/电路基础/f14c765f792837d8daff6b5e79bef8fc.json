@@ -1,0 +1,45 @@
+{
+  "id": "f14c765f792837d8daff6b5e79bef8fc",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一段导体，通过$0.5\\,\\mathrm{A}$的电流时，$10\\,\\mathrm{s}$内电流做功$100\\,\\mathrm{J}$，导体两端的电压是________V，导体的电阻是________$\\Omega$．如果导体两端的电压为$0\\,\\mathrm{V}$，则导体的电阻是________$\\Omega$．</p>",
+  "options": [],
+  "answer": "20 40 40",
+  "analysis": "分析：根据$W=UIt$求出导体两端的电压，根据欧姆定律求出导体的电阻；因导体的电阻与导体两端的电压、通过的电流无关，所以导体的电阻不变．<br>解答：导体两端的电压：U=<img src=\"https://thumb.zyjl.cn/pic5/latex/251156.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/576857.png\">$=20\\,\\mathrm{V}$；<br>导体的电阻：R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/266995.png\">$=40\\,\\mathrm{\\Omega }$；<br>∵导体的电阻与导体两端的电压、通过的电流无关<br>∴导体两端的电压为$0\\,\\mathrm{V}$时，导体的电阻仍为$40\\,\\mathrm{\\Omega }$．<br>故答案为：20；40；40．<br>点评：本题考查了电功公式和欧姆定律的计算，关键是理解电阻是导体对电流阻碍的性质，与导体两端的电压、通过的电流无关．",
+  "answerIsImage": false,
+  "stemText": "一段导体，通过$0.5\\,\\mathrm{A}$的电流时，$10\\,\\mathrm{s}$内电流做功$100\\,\\mathrm{J}$，导体两端的电压是________V，导体的电阻是________$\\Omega$．如果导体两端的电压为$0\\,\\mathrm{V}$，则导体的电阻是________$\\Omega$．",
+  "answerText": "20 40 40 分析：根据$W=UIt$求出导体两端的电压，根据欧姆定律求出导体的电阻；因导体的电阻与导体两端的电压、通过的电流无关，所以导体的电阻不变．\n解答：导体两端的电压：U=[图]$=$[图]$=20\\,\\mathrm{V}$；\n导体的电阻：R=[图]$=$[图]$=40\\,\\mathrm{\\Omega }$；\n∵导体的电阻与导体两端的电压、通过的电流无关\n∴导体两端的电压为$0\\,\\mathrm{V}$时，导体的电阻仍为$40\\,\\mathrm{\\Omega }$．\n故答案为：20；40；40．\n点评：本题考查了电功公式和欧姆定律的计算，关键是理解电阻是导体对电流阻碍的性质，与导体两端的电压、通过的电流无关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/251156.png",
+      "local": "images/14/144cbe8b6a71db3e81cbd568c4156da40299772e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/576857.png",
+      "local": "images/ac/acea1baf166e3eda1c2ccbb41bc7429a41bb5170.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/266995.png",
+      "local": "images/80/8027f1a735210de83c5b82a43db7e8529181e363.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f14c765f792837d8daff6b5e79bef8fc",
+  "textHash": "cc2effcd8dd7f613dc24",
+  "crawledAt": "2026-12-12T08:40:50.187Z"
+}

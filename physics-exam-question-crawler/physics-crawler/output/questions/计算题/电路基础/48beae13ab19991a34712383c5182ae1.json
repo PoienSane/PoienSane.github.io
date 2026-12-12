@@ -1,0 +1,37 @@
+{
+  "id": "48beae13ab19991a34712383c5182ae1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "甘肃省中考真题",
+  "year": "",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图甲所示的电路图，电源电压恒定不变，定值电阻$R_{0}=10\\,\\mathrm{\\Omega }$，电阻$\\mathrm{R_{1}}$与温度t的关系如图乙所示。请据图回答：<br>（1）当电路中电流表的示数为$0.3\\,\\mathrm{A}$时，电压表的示数为$6\\,\\mathrm{V}$，则电源电压为多少？<br>（2）这时电路的总功率是多少? <br>（3）当$\\mathrm{R_{1}}$的温度为$150^\\circ\\mathrm{C}$时，电流表的示数是多少？ </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20111223/2011122309541103119897.gif\"></p>",
+  "options": [],
+  "answer": "解：<br>（1）$U_{0}=IR_{0}=0.3\\,\\mathrm{A}$ $\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，$U=U_{0}+U_{1}=3\\,\\mathrm{V}+6\\,\\mathrm{V}=9\\,\\mathrm{V}$；<br>（2）$P=UI=9\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=2.7\\,\\mathrm{W}$；<br>（3）<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20111223/201112230954110311338.gif\">。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的电路图，电源电压恒定不变，定值电阻$R_{0}=10\\,\\mathrm{\\Omega }$，电阻$\\mathrm{R_{1}}$与温度t的关系如图乙所示。请据图回答：\n（1）当电路中电流表的示数为$0.3\\,\\mathrm{A}$时，电压表的示数为$6\\,\\mathrm{V}$，则电源电压为多少？\n（2）这时电路的总功率是多少? \n（3）当$\\mathrm{R_{1}}$的温度为$150^\\circ\\mathrm{C}$时，电流表的示数是多少？ \n [图]",
+  "answerText": "解：\n（1）$U_{0}=IR_{0}=0.3\\,\\mathrm{A}$ $\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，$U=U_{0}+U_{1}=3\\,\\mathrm{V}+6\\,\\mathrm{V}=9\\,\\mathrm{V}$；\n（2）$P=UI=9\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=2.7\\,\\mathrm{W}$；\n（3）[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20111223/2011122309541103119897.gif",
+      "local": "images/73/736a0e95a0bd67bc5b03aeebea70d47de3f41ecb.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20111223/201112230954110311338.gif",
+      "local": "images/ed/ed4ad2eb8a55c9336faed1fd1604036af34c58c8.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_48beae13ab19991a34712383c5182ae1",
+  "textHash": "ff10e050b80ea099583a",
+  "crawledAt": "2026-12-12T09:30:21.722Z"
+}

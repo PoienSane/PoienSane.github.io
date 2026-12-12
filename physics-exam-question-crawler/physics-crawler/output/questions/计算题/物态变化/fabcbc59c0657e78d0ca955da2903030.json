@@ -1,0 +1,45 @@
+{
+  "id": "fabcbc59c0657e78d0ca955da2903030",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "物态变化",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某段输电线由铝绞线组成，为避免冰雪天时因附着冰块变粗变重，造成断线危险，附着在线上的冰重与铝绞线重之比达到8：3时，就必须进行除冰作业。已知该铝绞线的直径$D0=9\\,\\mathrm{mm}$，$\\rho _{\\text{铝}}=2$．$7\\times 103\\,\\mathrm{kg/m}3$，$\\rho _{\\text{冰}}=0$．$9\\times 103\\,\\mathrm{kg/m}3$，每公里铝绞线的电阻$R=0$．$56\\,\\mathrm{\\Omega }$。铝绞线变粗前后横截面均看做圆，如图所示。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_ST/SYS201712301256563178409429_ST.001.png\" width=\"188\" height=\"140\"></p><p>（1）求需要除冰时冰冻变粗铝绞线的直径D。</p><p>（2）有一种除冰方法叫“短路除冰”，即短时间内输电线不经过用电器直接通电，利用导线本身发热熔水。若短路熔冰时通过铝绞线的电流是$600\\,\\mathrm{A}$，每千克冰熔化需吸热3．$36\\times 105\\,\\mathrm{J}$，熔冰效率为80%，则每公里铝绞线每秒钟可熔冰多少千克？</p>",
+  "options": [],
+  "answer": "（1）$27\\,\\mathrm{mm}$；（2）0．$48\\,\\mathrm{kg}$",
+  "analysis": "【解析】</p><p>试题分析：（1）已知体积$V=SL$，面积$S=1/4\\pi D2$，$G_{\\text{铝}}=m_{\\text{铝}}\\,\\mathrm{g}=\\rho _{\\text{铝}}\\,\\mathrm{V}_{\\text{铝}}\\,\\mathrm{g}=4\\rho$铝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_DA/SYS201712301256563178409429_DA.001.png\" width=\"23\" height=\"25\" class=\"math-img\">Lg，$G_{\\text{冰}}=m_{\\text{冰}}\\,\\mathrm{g}=\\rho _{\\text{冰}}Vg=\\rho$冰4（D2﹣<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_DA/SYS201712301256563178409429_DA.002.png\" width=\"23\" height=\"25\" class=\"math-img\">）Lg，已知附着在线上的冰重与铝绞线重之比达到8：3，即G冰：$G_{\\text{铝}}=8$：3，则</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_DA/SYS201712301256563178409429_DA.003.png\" width=\"372\" height=\"86\">，解得$D=27\\,\\mathrm{mm}$；</p><p>（2）$Q=I2Rt=2\\times 0$．$56\\,\\mathrm{\\Omega }\\times 1\\,\\mathrm{s}=2016\\,\\mathrm{J}$，短路熔冰时每公里铝绞线每秒钟产生的电热</p><p>$Q_{\\text{电}}=80\\%Q=80\\%\\times 2016\\,\\mathrm{J}=1612$．$8\\,\\mathrm{J}$</p><p>已知每千克冰熔化吸热3．$36\\times 105\\,\\mathrm{J}$，则可熔冰的质量$m=1612$．$8\\,\\mathrm{J}/3$．$36\\times 105\\,\\mathrm{J}=0$．$48\\,\\mathrm{kg}$。</p>",
+  "answerIsImage": false,
+  "stemText": "某段输电线由铝绞线组成，为避免冰雪天时因附着冰块变粗变重，造成断线危险，附着在线上的冰重与铝绞线重之比达到8：3时，就必须进行除冰作业。已知该铝绞线的直径$D0=9\\,\\mathrm{mm}$，$\\rho _{\\text{铝}}=2$．$7\\times 103\\,\\mathrm{kg/m}3$，$\\rho _{\\text{冰}}=0$．$9\\times 103\\,\\mathrm{kg/m}3$，每公里铝绞线的电阻$R=0$．$56\\,\\mathrm{\\Omega }$。铝绞线变粗前后横截面均看做圆，如图所示。\n[图]\n（1）求需要除冰时冰冻变粗铝绞线的直径D。\n（2）有一种除冰方法叫“短路除冰”，即短时间内输电线不经过用电器直接通电，利用导线本身发热熔水。若短路熔冰时通过铝绞线的电流是$600\\,\\mathrm{A}$，每千克冰熔化需吸热3．$36\\times 105\\,\\mathrm{J}$，熔冰效率为80%，则每公里铝绞线每秒钟可熔冰多少千克？",
+  "answerText": "（1）$27\\,\\mathrm{mm}$；（2）0．$48\\,\\mathrm{kg}$ 【解析】\n试题分析：（1）已知体积$V=SL$，面积$S=1/4\\pi D2$，$G_{\\text{铝}}=m_{\\text{铝}}\\,\\mathrm{g}=\\rho _{\\text{铝}}\\,\\mathrm{V}_{\\text{铝}}\\,\\mathrm{g}=4\\rho$铝[图]Lg，$G_{\\text{冰}}=m_{\\text{冰}}\\,\\mathrm{g}=\\rho _{\\text{冰}}Vg=\\rho$冰4（D2﹣[图]）Lg，已知附着在线上的冰重与铝绞线重之比达到8：3，即G冰：$G_{\\text{铝}}=8$：3，则\n[图]，解得$D=27\\,\\mathrm{mm}$；\n（2）$Q=I2Rt=2\\times 0$．$56\\,\\mathrm{\\Omega }\\times 1\\,\\mathrm{s}=2016\\,\\mathrm{J}$，短路熔冰时每公里铝绞线每秒钟产生的电热\n$Q_{\\text{电}}=80\\%Q=80\\%\\times 2016\\,\\mathrm{J}=1612$．$8\\,\\mathrm{J}$\n已知每千克冰熔化吸热3．$36\\times 105\\,\\mathrm{J}$，则可熔冰的质量$m=1612$．$8\\,\\mathrm{J}/3$．$36\\times 105\\,\\mathrm{J}=0$．$48\\,\\mathrm{kg}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_ST/SYS201712301256563178409429_ST.001.png",
+      "local": "images/1d/1dbca1f48a1e0d948bdcc167a01e60077cd47346.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_DA/SYS201712301256563178409429_DA.001.png",
+      "local": "images/c4/c47575410b22f51f033787b93ae69aade6dc8967.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_DA/SYS201712301256563178409429_DA.002.png",
+      "local": "images/c7/c7022a7da846d6c7d517aff808b47922e4a78aab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/307ce1cc/SYS201712301256563178409429_DA/SYS201712301256563178409429_DA.003.png",
+      "local": "images/5c/5c089a6c49cbfc75c593c973396e4d27550361a7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fabcbc59c0657e78d0ca955da2903030",
+  "textHash": "a94d8b43492923b68048",
+  "crawledAt": "2026-12-12T09:21:43.041Z"
+}

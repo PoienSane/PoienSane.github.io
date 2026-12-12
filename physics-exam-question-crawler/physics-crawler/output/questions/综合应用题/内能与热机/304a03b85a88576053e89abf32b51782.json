@@ -1,0 +1,33 @@
+{
+  "id": "304a03b85a88576053e89abf32b51782",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "湖南省中考真题",
+  "year": "",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图所示，是用温度传感器测量得到的电开水壶在加热和冷却过程中温度随时间变化的图线，壶内盛有1 kg水。请根据图线回答下列问题。 </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120301/2012030114282240729848.gif\"></p><p>（1）在加热过程中，电开水壶消耗的电功率$P_{\\text{电}}$与水吸收热量的功率$P_{\\text{吸}}$（即每秒吸收的热量）相比较，$P_{\\text{电}}$_________$P_{\\text{吸}}$（填“大于”、“等于”或“小于”），这是因为_____________________________。<br>（2）在从$t_{1}=1000\\,\\mathrm{s}$至$t_{2}$ $=1600\\,\\mathrm{s}$的冷却过程中，求水的散热功率$P_{\\text{散}}$（即每秒散失的热量）。已知水的比热容c $=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）。 <br>（3）如果给电开水壶加装自动加热功率控制器，当电开水壶将水煮沸后自动调整加热功率使水温保持在$80^\\circ\\mathrm{C}$。那么保温时的电加热功率应为______________W。 </p>",
+  "options": [],
+  "answer": "（1）大于；在加热过程中，水在吸收热量的同时不断地向外散失热量；",
+  "analysis": "（2）在所给时间t $=$ $t_{2}$－$t_{1}=$ $600\\,\\mathrm{s}$的冷却过程中，水散失的热量为Q= $cm\\Delta t=$ $4.2\\times 10^{3}\\,\\mathrm{J}/(kg\\cdot ^\\circ\\mathrm{C})\\times 1\\,\\mathrm{kg}\\times (84^\\circ\\mathrm{C}$－$76^\\circ\\mathrm{C}$) $=3.36\\times 10^{4}\\,\\mathrm{J}$，水的散热功率为 $P_{\\text{散}}=$ Q/ t $=$ $3.36\\times 104\\,\\mathrm{J}/600\\,\\mathrm{s}$ $=$ $56\\,\\mathrm{W}$；<br>（3）56</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，是用温度传感器测量得到的电开水壶在加热和冷却过程中温度随时间变化的图线，壶内盛有1 kg水。请根据图线回答下列问题。 \n [图]\n（1）在加热过程中，电开水壶消耗的电功率$P_{\\text{电}}$与水吸收热量的功率$P_{\\text{吸}}$（即每秒吸收的热量）相比较，$P_{\\text{电}}$_________$P_{\\text{吸}}$（填“大于”、“等于”或“小于”），这是因为_____________________________。\n（2）在从$t_{1}=1000\\,\\mathrm{s}$至$t_{2}$ $=1600\\,\\mathrm{s}$的冷却过程中，求水的散热功率$P_{\\text{散}}$（即每秒散失的热量）。已知水的比热容c $=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）。 \n（3）如果给电开水壶加装自动加热功率控制器，当电开水壶将水煮沸后自动调整加热功率使水温保持在$80^\\circ\\mathrm{C}$。那么保温时的电加热功率应为______________W。",
+  "answerText": "（1）大于；在加热过程中，水在吸收热量的同时不断地向外散失热量； （2）在所给时间t $=$ $t_{2}$－$t_{1}=$ $600\\,\\mathrm{s}$的冷却过程中，水散失的热量为Q= $cm\\Delta t=$ $4.2\\times 10^{3}\\,\\mathrm{J}/(kg\\cdot ^\\circ\\mathrm{C})\\times 1\\,\\mathrm{kg}\\times (84^\\circ\\mathrm{C}$－$76^\\circ\\mathrm{C}$) $=3.36\\times 10^{4}\\,\\mathrm{J}$，水的散热功率为 $P_{\\text{散}}=$ Q/ t $=$ $3.36\\times 104\\,\\mathrm{J}/600\\,\\mathrm{s}$ $=$ $56\\,\\mathrm{W}$；\n（3）56",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120301/2012030114282240729848.gif",
+      "local": "images/a5/a50ef80b6d30d196d125b3847c43ec441f5e5de6.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_304a03b85a88576053e89abf32b51782",
+  "textHash": "2a822241ca2b43f0318a",
+  "crawledAt": "2026-12-11T14:07:23.653Z"
+}

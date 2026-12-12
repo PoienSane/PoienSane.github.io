@@ -1,0 +1,33 @@
+{
+  "id": "fb77933898b2dc0c8080029a8b948525",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电流表A1和A2的示数分别为3 A和2 A，若将R2、R3、R4中的某两个电阻互换，其它条件不变，发现两电表的示数不变．则通过R1的电流为</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/05/27/08/aaa8a2f9/SYS201905270840521106614113_ST/SYS201905270840521106614113_ST.001.png\" width=\"160\" height=\"49\"></p><p>A. 3.5 A B. 4.0 A C. 4.5 A D. 5.0 A</p>",
+  "options": [],
+  "answer": "AB",
+  "analysis": "【解析】</p><p>试题该电路可以等效为电阻R2、R3与R4并联，然后再与R1和R5串联，电流表A1测量的是通过R3与R4的电流，电流表A2测量的是电阻R2与R3的电流；根据题意，我们先认为R2与R3互换后示数不变，则$R2=R3$，即通过R3的电流为A2示数的一半，即$1\\,\\mathrm{A}$，则通过R4的电流就是A1的示数减去R3的电流，即$2\\,\\mathrm{A}$，故总电流为$2\\,\\mathrm{A}+2\\,\\mathrm{A}=4\\,\\mathrm{A}$，B是正确的；</p><p>我们也可以认为R4与R3互换后示数不变，则$R4=R3$，即通过R3的电流为A1示数的一半，即$1.5\\,\\mathrm{A}$，则通过R2的电流就是A2的示数减去R3的电流，即$0.5\\,\\mathrm{A}$，故总电流为$0.5\\,\\mathrm{A}+3\\,\\mathrm{A}=3.5\\,\\mathrm{A}$，A是正确的。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电流表A1和A2的示数分别为3 A和2 A，若将R2、R3、R4中的某两个电阻互换，其它条件不变，发现两电表的示数不变．则通过R1的电流为\n[图]\nA. 3.5 A B. 4.0 A C. 4.5 A D. 5.0 A",
+  "answerText": "AB 【解析】\n试题该电路可以等效为电阻R2、R3与R4并联，然后再与R1和R5串联，电流表A1测量的是通过R3与R4的电流，电流表A2测量的是电阻R2与R3的电流；根据题意，我们先认为R2与R3互换后示数不变，则$R2=R3$，即通过R3的电流为A2示数的一半，即$1\\,\\mathrm{A}$，则通过R4的电流就是A1的示数减去R3的电流，即$2\\,\\mathrm{A}$，故总电流为$2\\,\\mathrm{A}+2\\,\\mathrm{A}=4\\,\\mathrm{A}$，B是正确的；\n我们也可以认为R4与R3互换后示数不变，则$R4=R3$，即通过R3的电流为A1示数的一半，即$1.5\\,\\mathrm{A}$，则通过R2的电流就是A2的示数减去R3的电流，即$0.5\\,\\mathrm{A}$，故总电流为$0.5\\,\\mathrm{A}+3\\,\\mathrm{A}=3.5\\,\\mathrm{A}$，A是正确的。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/27/08/aaa8a2f9/SYS201905270840521106614113_ST/SYS201905270840521106614113_ST.001.png",
+      "local": "images/64/64babd727319a21e1faa6c311d832c5a7bd022da.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fb77933898b2dc0c8080029a8b948525",
+  "textHash": "d5c3bc0fd40bd982f3ba",
+  "crawledAt": "2026-12-12T09:54:04.581Z"
+}

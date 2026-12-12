@@ -1,0 +1,33 @@
+{
+  "id": "ee2c5d5fbc604e4c50e7ab88d587da19",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201306/104/5767279c.png\">如图所示的电路，电源电压、灯泡的电阻不变，灯L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$“，闭合开关S、$\\mathrm{S_{1}}$，滑片移至a端时，电流表的示数$1\\,\\mathrm{A}$，灯泡正常发光；断开$S_{l}$，滑片移至b端时，关于电源的电压U和灯泡电功率P为（ ）</p><p>A、$6\\,\\mathrm{V}$ 1.5WB、$6\\,\\mathrm{V}$ O.75WC、$3\\,\\mathrm{V}$ 1.5WD、$3\\,\\mathrm{V}$ $O.75\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当闭合开关S、$\\mathrm{S_{1}}$，滑片移至a端时，灯泡与滑动变阻器的最大阻值并联，电流表测干路电流，根据灯泡正常发光时的电压和额定电压相等可知电源的电压，根据$P=UI$求出灯泡的电阻，根据欧姆定律求出灯泡的电阻，再根据并联电路的电流特点通过滑动变阻器的电流，利用欧姆定律求出滑动变阻器的最大阻值；<br>（2）断开$S_{l}$，滑片移至b端时，灯泡与滑动变阻器的最大阻值串联，根据电阻的串联和欧姆定律求出电路中的电流，利用$P=I^{2}R$求出灯泡的实际功率．</p><p><em>解答：</em>解：（1）当闭合开关S、$\\mathrm{S_{1}}$，滑片移至a端时，灯泡与滑动变阻器的最大阻值并联，电流表测干路电流，<br>∵并联电路中各支路两端的电压相等，且灯泡正常发光，<br>∴电源的电压$U=U_{L}=6\\,\\mathrm{V}$，<br>∵$P=UI$，<br>∴灯泡的电流$I_{L}=$<table><tbody><tr><td>PL</td></tr><tr><td>UL</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴$R_{L}=$<table><tbody><tr><td>UL</td></tr><tr><td>IL</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$，<br>∵并联电路中干路等于各支路电流之和，<br>∴$I_{R}=I-I_{L}=1\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.5\\,\\mathrm{A}$，<br>则R=<table><tbody><tr><td>U</td></tr><tr><td>IR</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$；<br>（2）断开$S_{l}$，滑片移至b端时，灯泡与滑动变阻器的最大阻值串联，<br>∵串联电路中的总电阻等于各分电阻之和，<br>∴电路中的电流：<br>I′$=$<table><tbody><tr><td>U</td></tr><tr><td>RL+R</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.25\\,\\mathrm{A}$，<br>灯泡的实际功率：<br>$P_{L}$′$=$（I′）$^{2}R_{L}=$（$0.25\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$．<br>故选B．</p><p><em>点评：</em>本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是开关闭合、断开时以及滑片位于不同位置时电路连接方式的辨别．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示的电路，电源电压、灯泡的电阻不变，灯L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$“，闭合开关S、$\\mathrm{S_{1}}$，滑片移至a端时，电流表的示数$1\\,\\mathrm{A}$，灯泡正常发光；断开$S_{l}$，滑片移至b端时，关于电源的电压U和灯泡电功率P为（ ）\nA、$6\\,\\mathrm{V}$ 1.5WB、$6\\,\\mathrm{V}$ O.75WC、$3\\,\\mathrm{V}$ 1.5WD、$3\\,\\mathrm{V}$ $O.75\\,\\mathrm{W}$",
+  "answerText": "分析：（1）当闭合开关S、$\\mathrm{S_{1}}$，滑片移至a端时，灯泡与滑动变阻器的最大阻值并联，电流表测干路电流，根据灯泡正常发光时的电压和额定电压相等可知电源的电压，根据$P=UI$求出灯泡的电阻，根据欧姆定律求出灯泡的电阻，再根据并联电路的电流特点通过滑动变阻器的电流，利用欧姆定律求出滑动变阻器的最大阻值；\n（2）断开$S_{l}$，滑片移至b端时，灯泡与滑动变阻器的最大阻值串联，根据电阻的串联和欧姆定律求出电路中的电流，利用$P=I^{2}R$求出灯泡的实际功率．\n解答：解：（1）当闭合开关S、$\\mathrm{S_{1}}$，滑片移至a端时，灯泡与滑动变阻器的最大阻值并联，电流表测干路电流，\n∵并联电路中各支路两端的电压相等，且灯泡正常发光，\n∴电源的电压$U=U_{L}=6\\,\\mathrm{V}$，\n∵$P=UI$，\n∴灯泡的电流$I_{L}=$PL | \nUL | \n$=$$3\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=0.5\\,\\mathrm{A}$，\n∵I=U | \nR | \n，\n∴$R_{L}=$UL | \nIL | \n$=$$6\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=12\\,\\mathrm{\\Omega }$，\n∵并联电路中干路等于各支路电流之和，\n∴$I_{R}=I-I_{L}=1\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.5\\,\\mathrm{A}$，\n则R=U | \nIR | \n$=$$6\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=12\\,\\mathrm{\\Omega }$；\n（2）断开$S_{l}$，滑片移至b端时，灯泡与滑动变阻器的最大阻值串联，\n∵串联电路中的总电阻等于各分电阻之和，\n∴电路中的电流：\nI′$=$U | \nRL+R | \n$=$$6\\,\\mathrm{V}$ | \n$12\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }$ | \n$=0.25\\,\\mathrm{A}$，\n灯泡的实际功率：\n$P_{L}$′$=$（I′）$^{2}R_{L}=$（$0.25\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$．\n故选B．\n点评：本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是开关闭合、断开时以及滑片位于不同位置时电路连接方式的辨别．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201306/104/5767279c.png",
+      "local": "images/77/77c86f202a18fb9525336afb90373ad26ba52706.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_ee2c5d5fbc604e4c50e7ab88d587da19",
+  "textHash": "634ff934faff3dc840ae",
+  "crawledAt": "2026-12-12T09:56:09.890Z"
+}

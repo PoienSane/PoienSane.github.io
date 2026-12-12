@@ -1,0 +1,85 @@
+{
+  "id": "6d993294c39fcd5609343fae6922e241",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，电源电压保持不变．灯泡额定电压为$6\\,\\mathrm{V}$，额定电流为$0.8\\,\\mathrm{A}$，电阻R2阻值为R1的2倍，当开关接a时，R1消耗的功率为$3\\,\\mathrm{W}$；当开关接b时，R1消耗的功率为$0.75\\,\\mathrm{W}$．求：<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_ST/SYS201802240232513302504900_ST.001.png\" width=\"112\" height=\"78\"><br>（1）灯泡的额定功率．<br>（2）当开关接b时，灯泡的实际功率．</p>",
+  "options": [],
+  "answer": "<br>（1）解：灯泡的额定功率：</p><p>$PL=ULIL=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}=4.8\\,\\mathrm{W}$；</p><p>答：灯泡的额定功率为$4.8\\,\\mathrm{W}$；</p><p><br>（2）解：当开关接a时，R1与R2串联，</p><p>因串联电路电流处处相等，且电阻R2阻值为R1的2倍，</p><p>所以，R1与R2的电功率之比：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.001.png\" width=\"15\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.002.png\" width=\"31\" height=\"42\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.003.png\" width=\"15\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.004.png\" width=\"9\" height=\"32\" class=\"math-img\"> ，</p><p>则R2消耗的功率：$P2=2P1=2\\times 3\\,\\mathrm{W}=6\\,\\mathrm{W}$，</p><p>电路的总功率：</p><p>$Pa=P1+P2=3\\,\\mathrm{W}+6\\,\\mathrm{W}=9\\,\\mathrm{W}$；</p><p>当开关接b时，R1与L串联，</p><p>由$P=I2R$可得，前后两种情况下R1的电功率之比：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.005.png\" width=\"17\" height=\"40\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.006.png\" width=\"31\" height=\"42\"> $=$（ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.007.png\" width=\"12\" height=\"37\" class=\"math-img\"> ）$2=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.008.png\" width=\"38\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.009.png\" width=\"9\" height=\"32\" class=\"math-img\"> ，</p><p>解得： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.007.png\" width=\"12\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.010.png\" width=\"9\" height=\"32\" class=\"math-img\"> ，</p><p>前后两种情况下电路的总功率之比：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.011.png\" width=\"15\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.012.png\" width=\"21\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.007.png\" width=\"12\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.010.png\" width=\"9\" height=\"32\" class=\"math-img\"> ，</p><p>则开关接b时电路的总功率：$Pb=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.004.png\" width=\"9\" height=\"32\" class=\"math-img\">$Pa=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.004.png\" width=\"9\" height=\"32\" class=\"math-img\">$\\times 9\\,\\mathrm{W}=4.5\\,\\mathrm{W}$，</p><p>因总功率等于各电阻消耗功率之和，</p><p>所以，开关接b时灯泡的实际功率：</p><p>PL实$=Pb$﹣P1′$=4.5\\,\\mathrm{W}$﹣$0.75\\,\\mathrm{W}=3.75\\,\\mathrm{W}$．</p><p>答：当开关接b时，灯泡的实际功率为$3.75\\,\\mathrm{W}$．",
+  "analysis": "【解析】（1）利用电功率公式P＝UI计算灯泡的额定功率；<br>(2)当开关接a时，电阻R1与R2串联，根据电功率公式的变形公式<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.013.png\" width=\"58\" height=\"22\" class=\"math-img\">求出两电阻的功率之比，再求出电阻R2消耗的电功率，进一步求出电路消耗的总功率；当开关接b时，电阻R1与L串联，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.013.png\" width=\"58\" height=\"22\" class=\"math-img\">求出两种情况下电路中的电流之比，根据电功率公式P＝UI求出电路的总功率之比，进一步求出并联电路的总功率，再计算灯泡此时的实际功率 .<br>【考点精析】解答此题的关键在于理解电功率的计算公式的相关知识，掌握计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压保持不变．灯泡额定电压为$6\\,\\mathrm{V}$，额定电流为$0.8\\,\\mathrm{A}$，电阻R2阻值为R1的2倍，当开关接a时，R1消耗的功率为$3\\,\\mathrm{W}$；当开关接b时，R1消耗的功率为$0.75\\,\\mathrm{W}$．求：\n[图]\n（1）灯泡的额定功率．\n（2）当开关接b时，灯泡的实际功率．",
+  "answerText": "（1）解：灯泡的额定功率：\n$PL=ULIL=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}=4.8\\,\\mathrm{W}$；\n答：灯泡的额定功率为$4.8\\,\\mathrm{W}$；\n（2）解：当开关接a时，R1与R2串联，\n因串联电路电流处处相等，且电阻R2阻值为R1的2倍，\n所以，R1与R2的电功率之比：\n[图] $=$ [图] $=$ [图] $=$ [图] ，\n则R2消耗的功率：$P2=2P1=2\\times 3\\,\\mathrm{W}=6\\,\\mathrm{W}$，\n电路的总功率：\n$Pa=P1+P2=3\\,\\mathrm{W}+6\\,\\mathrm{W}=9\\,\\mathrm{W}$；\n当开关接b时，R1与L串联，\n由$P=I2R$可得，前后两种情况下R1的电功率之比：\n[图] $=$ [图] $=$（ [图] ）$2=$ [图] $=$ [图] ，\n解得： [图] $=$ [图] ，\n前后两种情况下电路的总功率之比：\n[图] $=$ [图] $=$ [图] $=$ [图] ，\n则开关接b时电路的总功率：$Pb=$[图]$Pa=$ [图]$\\times 9\\,\\mathrm{W}=4.5\\,\\mathrm{W}$，\n因总功率等于各电阻消耗功率之和，\n所以，开关接b时灯泡的实际功率：\nPL实$=Pb$﹣P1′$=4.5\\,\\mathrm{W}$﹣$0.75\\,\\mathrm{W}=3.75\\,\\mathrm{W}$．\n答：当开关接b时，灯泡的实际功率为$3.75\\,\\mathrm{W}$． 【解析】（1）利用电功率公式P＝UI计算灯泡的额定功率；\n(2)当开关接a时，电阻R1与R2串联，根据电功率公式的变形公式[图]求出两电阻的功率之比，再求出电阻R2消耗的电功率，进一步求出电路消耗的总功率；当开关接b时，电阻R1与L串联，根据[图]求出两种情况下电路中的电流之比，根据电功率公式P＝UI求出电路的总功率之比，进一步求出并联电路的总功率，再计算灯泡此时的实际功率 .\n【考点精析】解答此题的关键在于理解电功率的计算公式的相关知识，掌握计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_ST/SYS201802240232513302504900_ST.001.png",
+      "local": "images/ed/ed8944facff38acf75d6d6d332777a456d3e8b45.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.001.png",
+      "local": "images/45/4538588364a68a3c059409ff7616ab2c72d992e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.002.png",
+      "local": "images/7e/7e0785920dd82303d3adb58b8dcc18988229456b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.003.png",
+      "local": "images/cb/cb4f68ebe336d93f0f11a0d7179b2e98c65d8289.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.004.png",
+      "local": "images/63/632ac133cec9ee0efe8de4dd314da81a63e20641.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.005.png",
+      "local": "images/69/69d0dd52d306681401eeceabb870981a30290a15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.006.png",
+      "local": "images/ff/ffc1a100e6c8be041f5de6411694fe8c66b56084.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.007.png",
+      "local": "images/77/77edb014a7337a83baedbded5ae9414e9c35254c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.008.png",
+      "local": "images/f9/f95f8e9315e499dfc5dcff5c60b5fc918d69c28d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.009.png",
+      "local": "images/20/2032d1cf8d735aab40bd3ccf7bb5a4c4b6d518d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.010.png",
+      "local": "images/93/93e0cdc30cadc0872804c88733a69b0914e0b6a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.011.png",
+      "local": "images/46/46a5496fe65c0d3205b70e155589cdbd0970fbc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.012.png",
+      "local": "images/51/5106876c3273e58de27db18575503b7dc13a39a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/02/0c0efe51/SYS201802240232513302504900_DA/SYS201802240232513302504900_DA.013.png",
+      "local": "images/af/af50d8b861ace90b829ef941f1503b832beff01f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d993294c39fcd5609343fae6922e241",
+  "textHash": "3521e7cad9853ec83c39",
+  "crawledAt": "2026-12-12T09:58:36.279Z"
+}

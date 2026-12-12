@@ -1,0 +1,45 @@
+{
+  "id": "9aea07c1a84e1c8aa0454d1d82b616e8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "云南省中考真题",
+  "year": "",
+  "province": "云南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>某学校课外科技小组的同学为学校的厕所设计了一个自动冲刷水箱。这种水箱能够把自来水管持续供给的较小流量的水储备到一定量后，自动开启放水阀，将水集中放出，这样就可以以较大的水流冲刷便池。如图所示，A是一面积为$\\mathrm{S_{1}}$的圆形放水阀门，其质量和厚度均忽略不计，且恰好能将排水管口盖严。阀门的左端与排水管口的边缘相连并能绕垂直纸面的轴O向上转动，右端通过一很小的挂钩及连杆与浮子B相连，连杆的长度为$h_{1}$，连杆质量和阀门转动受到的摩擦均不计。若将浮子B设计为一个质量为m、高为$h_{2}$的空心圆柱体，它能将阀门拉起的最小横截面积$\\mathrm{S_{2}}$是多少? </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061563688.gif\"></p>",
+  "options": [],
+  "answer": "解：<br>当浮子B处于静止状态时，有$F_{\\text{浮}}=T+mg$<br>刚好将阀门打开应满足关系：<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061561327.gif\">（d为阀门直径）<br>由上面两式可得 <br>∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$，浮子刚好全部没入水中的面积就是最小面积<br> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061871315.gif\"><br><img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061871286.gif\">。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某学校课外科技小组的同学为学校的厕所设计了一个自动冲刷水箱。这种水箱能够把自来水管持续供给的较小流量的水储备到一定量后，自动开启放水阀，将水集中放出，这样就可以以较大的水流冲刷便池。如图所示，A是一面积为$\\mathrm{S_{1}}$的圆形放水阀门，其质量和厚度均忽略不计，且恰好能将排水管口盖严。阀门的左端与排水管口的边缘相连并能绕垂直纸面的轴O向上转动，右端通过一很小的挂钩及连杆与浮子B相连，连杆的长度为$h_{1}$，连杆质量和阀门转动受到的摩擦均不计。若将浮子B设计为一个质量为m、高为$h_{2}$的空心圆柱体，它能将阀门拉起的最小横截面积$\\mathrm{S_{2}}$是多少? \n [图]",
+  "answerText": "解：\n当浮子B处于静止状态时，有$F_{\\text{浮}}=T+mg$\n刚好将阀门打开应满足关系：[图]（d为阀门直径）\n由上面两式可得 \n∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$，浮子刚好全部没入水中的面积就是最小面积\n [图]\n[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061563688.gif",
+      "local": "images/42/4203dd40a5bb5ac3f2e366065feebdf850c12149.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061561327.gif",
+      "local": "images/07/07d1c24e596403b262edc3636ea8b33d3621d1b8.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061871315.gif",
+      "local": "images/96/961f975bf6358ebb364e7910a73fbb21b3b35cb2.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20111111/201111111436061871286.gif",
+      "local": "images/3a/3a89f7bb596e214044767b7e25837bea6a4906d4.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9aea07c1a84e1c8aa0454d1d82b616e8",
+  "textHash": "716065692ff6cb119b4c",
+  "crawledAt": "2026-12-11T14:06:50.982Z"
+}

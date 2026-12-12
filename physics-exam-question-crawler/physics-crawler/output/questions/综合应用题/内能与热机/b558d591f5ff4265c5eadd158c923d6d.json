@@ -1,0 +1,53 @@
+{
+  "id": "b558d591f5ff4265c5eadd158c923d6d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第17章 电磁波与现代通信 18章 能源与可持续发展》2009年单元测试卷（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "目前处于秋收季节，有部分农户焚烧秸秆，这种行为不仅造成严重的环境污染，还造成大量的能源浪费．研究表明，秸秆的热值为$0.75\\times 10^{7}\\,\\mathrm{J/kg}$，相当于标准煤的四分之一．<br>（1）我国第一家秸秆发电厂已开始正式发电，从此，中国电网里出现了由农民“种”出来的电流．据了解，我国每年仅农作物秸秆产量就有6亿吨（合$6\\times 10^{11}\\,\\mathrm{kg}$）．如果这些秸秆完全燃烧放出的热量全部转化为电能，则每年通过焚烧秸秆可产生多少焦耳的电能？<br>（2）从能量转化的角度来分析，焚烧秸秆的能量是如何转化的？<br>（3）某学校食堂锅炉盛水1.5t，如果通过燃烧秸秆的方式将这些水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$，共需要多少秸秆？（设秸秆完全燃烧，且放出的热量有42%被水吸收）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知秸秆的热值和质量，可利用公式$Q=mq$计算秸秆完全燃烧放出的热量，而且放出的热量全部转化为电能，所以$W=Q$．<br>（2）首先判断秸秆燃烧发生的是什么变化，再判断由这种变化获得了什么形式的能量，从而判断焚烧秸秆的能量是如何转化的．<br>（3）已知水的质量、比热容和温度的变化，首先利用公式$Q_{\\text{吸}}=Cm\\Delta t$计算水吸收的热量，已知秸秆完全燃烧放出的热量有42%被水吸收，再利用公式$Q_{\\text{放}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/0.png\">计算燃料燃烧放出的热量，已知秸秆的热值，最后利用公式m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/1.png\">计算秸秆的质量．<br><em>解答：</em>解：<br>（1）∵$m=6\\times 10^{11}\\,\\mathrm{kg}$，$q=0.75\\times 10^{7}\\,\\mathrm{J/kg}$，<br>∴$Q=mq=6\\times 10^{11}\\,\\mathrm{kg}\\times 0.75\\times 10^{7}\\,\\mathrm{J/kg}=4.5\\times 10^{18}\\,\\mathrm{J}$，<br>又∵放出的热量全部转化为电能，<br>∴$W=Q=4.5\\times 10^{18}\\,\\mathrm{J}$．<br>答：每年通过焚烧秸秆可产生$4.5\\times 10^{18}\\,\\mathrm{J}$的电能．<br>（2）秸秆燃烧发生的是化学变化，具有的是化学能，而同时获得了内能，所以焚烧秸秆的能量是化学能转化为内能．<br>答：焚烧秸秆的能量是化学能转化为内能．<br>（3）∵$C=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$m=1.5\\,\\mathrm{t}=1.5\\times 10^{3}\\,\\mathrm{kg}$，$\\Delta t=t-t_{}=100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=80^\\circ\\mathrm{C}$，<br>∴$Q_{\\text{吸}}=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\times 10^{3}\\,\\mathrm{kg}\\times 80^\\circ\\mathrm{C}=5.04\\times 10^{8}\\,\\mathrm{J}$，<br>又∵$\\eta _{\\text{热}}=42\\%$，<br>∴$Q_{\\text{放}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/3.png\">$=1.2\\times 10^{9}\\,\\mathrm{J}$，<br>所以$m_{\\text{秆}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/5.png\">$=160\\,\\mathrm{kg}$．<br>答：共需要$160\\,\\mathrm{kg}$秸秆．<br><em>点评：</em>本题考查了利用公式$Q=mq$计算热量，以及利用其公式变形计算质量，并利用公式$Q_{\\text{吸}}=Cm\\Delta t$计算热量，同时还考查燃料的利用率的问题，在计算过程中要特别注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "目前处于秋收季节，有部分农户焚烧秸秆，这种行为不仅造成严重的环境污染，还造成大量的能源浪费．研究表明，秸秆的热值为$0.75\\times 10^{7}\\,\\mathrm{J/kg}$，相当于标准煤的四分之一．\n（1）我国第一家秸秆发电厂已开始正式发电，从此，中国电网里出现了由农民“种”出来的电流．据了解，我国每年仅农作物秸秆产量就有6亿吨（合$6\\times 10^{11}\\,\\mathrm{kg}$）．如果这些秸秆完全燃烧放出的热量全部转化为电能，则每年通过焚烧秸秆可产生多少焦耳的电能？\n（2）从能量转化的角度来分析，焚烧秸秆的能量是如何转化的？\n（3）某学校食堂锅炉盛水1.5t，如果通过燃烧秸秆的方式将这些水从$20^\\circ\\mathrm{C}$加热到$100^\\circ\\mathrm{C}$，共需要多少秸秆？（设秸秆完全燃烧，且放出的热量有42%被水吸收）",
+  "answerText": "分析：（1）已知秸秆的热值和质量，可利用公式$Q=mq$计算秸秆完全燃烧放出的热量，而且放出的热量全部转化为电能，所以$W=Q$．\n（2）首先判断秸秆燃烧发生的是什么变化，再判断由这种变化获得了什么形式的能量，从而判断焚烧秸秆的能量是如何转化的．\n（3）已知水的质量、比热容和温度的变化，首先利用公式$Q_{\\text{吸}}=Cm\\Delta t$计算水吸收的热量，已知秸秆完全燃烧放出的热量有42%被水吸收，再利用公式$Q_{\\text{放}}=$[图]计算燃料燃烧放出的热量，已知秸秆的热值，最后利用公式m=[图]计算秸秆的质量．\n解答：解：\n（1）∵$m=6\\times 10^{11}\\,\\mathrm{kg}$，$q=0.75\\times 10^{7}\\,\\mathrm{J/kg}$，\n∴$Q=mq=6\\times 10^{11}\\,\\mathrm{kg}\\times 0.75\\times 10^{7}\\,\\mathrm{J/kg}=4.5\\times 10^{18}\\,\\mathrm{J}$，\n又∵放出的热量全部转化为电能，\n∴$W=Q=4.5\\times 10^{18}\\,\\mathrm{J}$．\n答：每年通过焚烧秸秆可产生$4.5\\times 10^{18}\\,\\mathrm{J}$的电能．\n（2）秸秆燃烧发生的是化学变化，具有的是化学能，而同时获得了内能，所以焚烧秸秆的能量是化学能转化为内能．\n答：焚烧秸秆的能量是化学能转化为内能．\n（3）∵$C=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），$m=1.5\\,\\mathrm{t}=1.5\\times 10^{3}\\,\\mathrm{kg}$，$\\Delta t=t-t_{}=100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}=80^\\circ\\mathrm{C}$，\n∴$Q_{\\text{吸}}=Cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1.5\\times 10^{3}\\,\\mathrm{kg}\\times 80^\\circ\\mathrm{C}=5.04\\times 10^{8}\\,\\mathrm{J}$，\n又∵$\\eta _{\\text{热}}=42\\%$，\n∴$Q_{\\text{放}}=$[图]$=$[图]$=1.2\\times 10^{9}\\,\\mathrm{J}$，\n所以$m_{\\text{秆}}=$[图]$=$[图]$=160\\,\\mathrm{kg}$．\n答：共需要$160\\,\\mathrm{kg}$秸秆．\n点评：本题考查了利用公式$Q=mq$计算热量，以及利用其公式变形计算质量，并利用公式$Q_{\\text{吸}}=Cm\\Delta t$计算热量，同时还考查燃料的利用率的问题，在计算过程中要特别注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/0.png",
+      "local": "images/44/4407620605de37dfcdbaff675f76765149d867fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/1.png",
+      "local": "images/4e/4e4093a8a65e70cb4b89e0935b00c1ba1d1ec849.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/2.png",
+      "local": "images/30/3058a9d51e8a327a57f58b150076914731d3dd7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/3.png",
+      "local": "images/4f/4f284d5790ff404b79776d68a615ced515ab9d69.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/4.png",
+      "local": "images/45/4507c26a470c0a81e6b55a3334c2a415fe43fd14.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084029_DA/5.png",
+      "local": "images/59/59836668cafe300d08a8ae766191fb21a8cb366d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b558d591f5ff4265c5eadd158c923d6d",
+  "textHash": "0e03460538166dcb7a61",
+  "crawledAt": "2026-12-12T09:59:55.014Z"
+}

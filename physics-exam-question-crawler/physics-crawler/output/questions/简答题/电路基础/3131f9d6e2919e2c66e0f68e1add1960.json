@@ -1,0 +1,33 @@
+{
+  "id": "3131f9d6e2919e2c66e0f68e1add1960",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/81/c1a67071.png\">如图甲所示电路，电源电压为$6\\,\\mathrm{V}$，当S闭合时，电压表的读数如图乙所示，则$\\mathrm{L_{1}}$两端的电压为 V，$\\mathrm{L_{2}}$两端的电压为 V．当开关S断开时，电压表的示数接近于 V．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$串联，电压表测$\\mathrm{L_{1}}$两端的电压，即电压表的示数为$\\mathrm{L_{1}}$两端的电压；根据串联电路的电压特点求出$\\mathrm{L_{2}}$两端的电压．</p><p><em>解答：</em>解：由电路图可知，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$是串联，电压表测$\\mathrm{L_{1}}$两端的电压；因为电源电压为$6\\,\\mathrm{V}$，因此电压表的量程为0～$3\\,\\mathrm{V}$，其分度值为0～$0.02\\,\\mathrm{A}$，故电压表示数为$2.5\\,\\mathrm{V}$；<br>即$\\mathrm{L_{1}}$两端的电压：$U_{2}=2.5\\,\\mathrm{V}$；<br>由串联电路电压特点可知，$\\mathrm{L_{1}}$两端的电压：$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$．<br>当开关S断开时，电压表的正负接线柱与电源两极相连，因此电压表的示数接近于电源电压，即$6\\,\\mathrm{V}$．<br>故答案为：3.5；2.5；6．</p><p><em>点评：</em>本题考查了串联电路的电压特点和电压表的读数，关键是电压的正确使用和所测电路元件的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示电路，电源电压为$6\\,\\mathrm{V}$，当S闭合时，电压表的读数如图乙所示，则$\\mathrm{L_{1}}$两端的电压为 V，$\\mathrm{L_{2}}$两端的电压为 V．当开关S断开时，电压表的示数接近于 V．",
+  "answerText": "分析：由电路图可知，灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$串联，电压表测$\\mathrm{L_{1}}$两端的电压，即电压表的示数为$\\mathrm{L_{1}}$两端的电压；根据串联电路的电压特点求出$\\mathrm{L_{2}}$两端的电压．\n解答：解：由电路图可知，$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$是串联，电压表测$\\mathrm{L_{1}}$两端的电压；因为电源电压为$6\\,\\mathrm{V}$，因此电压表的量程为0～$3\\,\\mathrm{V}$，其分度值为0～$0.02\\,\\mathrm{A}$，故电压表示数为$2.5\\,\\mathrm{V}$；\n即$\\mathrm{L_{1}}$两端的电压：$U_{2}=2.5\\,\\mathrm{V}$；\n由串联电路电压特点可知，$\\mathrm{L_{1}}$两端的电压：$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$．\n当开关S断开时，电压表的正负接线柱与电源两极相连，因此电压表的示数接近于电源电压，即$6\\,\\mathrm{V}$．\n故答案为：3.5；2.5；6．\n点评：本题考查了串联电路的电压特点和电压表的读数，关键是电压的正确使用和所测电路元件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/81/c1a67071.png",
+      "local": "images/5f/5f53dbfeb06d99a537e79e7d44dd82119cd5d9d9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3131f9d6e2919e2c66e0f68e1add1960",
+  "textHash": "a790cffdcd6e4bd82772",
+  "crawledAt": "2026-12-12T09:55:25.744Z"
+}

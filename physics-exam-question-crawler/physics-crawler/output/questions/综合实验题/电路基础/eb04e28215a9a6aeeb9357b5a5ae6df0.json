@@ -1,0 +1,37 @@
+{
+  "id": "eb04e28215a9a6aeeb9357b5a5ae6df0",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201605/183/8dd932c2.png\">小东想探究“通过导体的电流与电阻”的关系<br>（1）请你在下面设计的电路图内填上相应的元件符号．<br>（2）已知电源电压恒为4.5伏，滑动变阻器规格为“$20\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$”，选择的定值电阻的阻值为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$和$20\\,\\mathrm{\\Omega }$．<br>他的操作：电路连接正确后，先用$5\\,\\mathrm{\\Omega }$的电阻进行实验，闭合开关后，移动滑动变阻器的滑片，此时电流表的示数为$0.4\\,\\mathrm{A}$；再将$5\\,\\mathrm{\\Omega }$换成$10\\,\\mathrm{\\Omega }$进行实验，移动滑片直至电压表的示数保持不变，并记录电流表的示数．<br>①如表是不完整的实验表格，请按实验要求和和上面的实验数据将表格补充完整．<br><table><tbody><tr><td colspan=\"5\">实验条件：</td></tr><tr><td> 实验次数<br>物理量</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>②小东还想多测几组数据，老师告诉他不能选用$25\\,\\mathrm{\\Omega }$的电阻进行实验，请计算说明不能的理由．",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据电流表是串联使用、电压表是并联使用分析电表的位置；<br>（2）①根据实验原理可知需要改变的物理量是电阻，需要测量的物理量是电流，据此设计表格；②根据串联分压和欧姆定律进行分析解答．</p><p><b>解答</b> 答：（1）要探究“通过导体的电流与电阻”的关系，需要知道电阻两端电压和通过电阻的电流，所以电压表与电阻并联，电流表与电阻串联．电路图如下：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201609/206/550dc8b3.png\"><br>（2）①由题意可知，电阻两端的电压为$U=IR=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，则在实验过程中应保持电阻两端的电压为$2\\,\\mathrm{V}$不变，改变电阻值，测量出对应的电流值，所以实验数据记录表格如下：<br></p><table><tbody><tr><td colspan=\"5\"> 实验条件：保持R两端电压$2\\,\\mathrm{V}$不变</td></tr><tr><td> 实验次数<br>物理量</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>电阻$/\\Omega$</td><td>5</td><td>10</td><td></td><td></td></tr><tr><td>电流/A</td><td>0.4</td><td></td><td></td><td></td></tr></tbody></table>②当选用$25\\,\\mathrm{\\Omega }$的电阻进行实验时，根据串联分压特点可知，$\\frac{{U}_{1}}{{U}_{2}}=\\frac{{R}_{1}}{{R}_{2}}$，则$\\frac{2V}{4.5V-2V}=\\frac{25Ω}{{R}_{\\text{滑}}}$，解得$R_{\\text{滑}}=25\\,\\mathrm{\\Omega }$＞$20\\,\\mathrm{\\Omega }$，由于滑动变阻器的最大阻值偏小，故不能选用$25\\,\\mathrm{\\Omega }$的电阻进行实验．<p><b>点评</b> 本题考查控制变量法的正确使用，知道探究通过导体的电流与电阻关系的实验中，要保持电阻两端的电压不变，改变其阻值，测出电流的数值进行分析．同时考查学生对串联电路分压特点和滑动变阻器的使用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]小东想探究“通过导体的电流与电阻”的关系\n（1）请你在下面设计的电路图内填上相应的元件符号．\n（2）已知电源电压恒为4.5伏，滑动变阻器规格为“$20\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$”，选择的定值电阻的阻值为$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$和$20\\,\\mathrm{\\Omega }$．\n他的操作：电路连接正确后，先用$5\\,\\mathrm{\\Omega }$的电阻进行实验，闭合开关后，移动滑动变阻器的滑片，此时电流表的示数为$0.4\\,\\mathrm{A}$；再将$5\\,\\mathrm{\\Omega }$换成$10\\,\\mathrm{\\Omega }$进行实验，移动滑片直至电压表的示数保持不变，并记录电流表的示数．\n①如表是不完整的实验表格，请按实验要求和和上面的实验数据将表格补充完整．\n实验条件： | \n 实验次数\n物理量 | 1 | 2 | 3 | 4 | \n | | | | | \n | | | | | \n②小东还想多测几组数据，老师告诉他不能选用$25\\,\\mathrm{\\Omega }$的电阻进行实验，请计算说明不能的理由．",
+  "answerText": "分析 （1）根据电流表是串联使用、电压表是并联使用分析电表的位置；\n（2）①根据实验原理可知需要改变的物理量是电阻，需要测量的物理量是电流，据此设计表格；②根据串联分压和欧姆定律进行分析解答．\n解答 答：（1）要探究“通过导体的电流与电阻”的关系，需要知道电阻两端电压和通过电阻的电流，所以电压表与电阻并联，电流表与电阻串联．电路图如下：\n[图]\n（2）①由题意可知，电阻两端的电压为$U=IR=0.4\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，则在实验过程中应保持电阻两端的电压为$2\\,\\mathrm{V}$不变，改变电阻值，测量出对应的电流值，所以实验数据记录表格如下：\n 实验条件：保持R两端电压$2\\,\\mathrm{V}$不变 | \n 实验次数\n物理量 | 1 | 2 | 3 | 4 | \n电阻$/\\Omega$ | 5 | 10 | | | \n电流/A | 0.4 | | | | \n②当选用$25\\,\\mathrm{\\Omega }$的电阻进行实验时，根据串联分压特点可知，$\\frac{{U}_{1}}{{U}_{2}}=\\frac{{R}_{1}}{{R}_{2}}$，则$\\frac{2V}{4.5V-2V}=\\frac{25Ω}{{R}_{\\text{滑}}}$，解得$R_{\\text{滑}}=25\\,\\mathrm{\\Omega }$＞$20\\,\\mathrm{\\Omega }$，由于滑动变阻器的最大阻值偏小，故不能选用$25\\,\\mathrm{\\Omega }$的电阻进行实验．点评 本题考查控制变量法的正确使用，知道探究通过导体的电流与电阻关系的实验中，要保持电阻两端的电压不变，改变其阻值，测出电流的数值进行分析．同时考查学生对串联电路分压特点和滑动变阻器的使用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201605/183/8dd932c2.png",
+      "local": "images/23/23e31f8cce710088bb258a77b95a5521fd0e05cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201609/206/550dc8b3.png",
+      "local": "images/17/17d81334d3ac5d3019883c3e85831916cfc7b7e1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "实验探究题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_eb04e28215a9a6aeeb9357b5a5ae6df0",
+  "textHash": "6f65193a0c5108f94e12",
+  "crawledAt": "2026-12-11T14:03:22.226Z"
+}

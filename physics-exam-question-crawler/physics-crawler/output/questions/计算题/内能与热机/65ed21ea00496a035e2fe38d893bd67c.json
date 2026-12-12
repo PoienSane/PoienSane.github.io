@@ -1,0 +1,33 @@
+{
+  "id": "65ed21ea00496a035e2fe38d893bd67c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "20．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/78/530e72fa.png\">小明家新安装了一台如图所示的太阳能、电能两用热水器，平常使用太阳能，在阳光不足时，用电热丝辅助加热，热水器名牌如表<br><table><tbody><tr><td>型号HM-20</td><td>集热管数28支</td><td>额定频率$50\\,\\mathrm{Hz}$</td></tr><tr><td>水箱容积$200\\,\\mathrm{L}$</td><td>集热管管长$180\\,\\mathrm{cm}$</td><td>额定电压$220\\,\\mathrm{V}$</td></tr><tr><td>防水等级A</td><td>系统承压3.0MPa</td><td>额定功率$4400\\,\\mathrm{W}$</td></tr></tbody></table>（1）太阳能热水器贮满水，水温从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$时吸收了热量若通过完全燃烧天然气来提高，不考虑热量的损失，需要多少$m^{3}$天然气？（天然气的热值为$7.0\\times 10^{7}\\,\\mathrm{J/m^{3}}$）<br>（2）由于寒冷阴雨，现只用电热丝将水温从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$使用，需电加热器正常工作多长时间？（设电能转化为内能的效率为80%）",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知水的体积和密度，根据公式$\\rho =\\frac{m}{V}$变形可求水的质量，再利用公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）可求水吸收的热量，不计热量的损失，$Q_{\\text{吸}}=Q_{\\text{放}}=qV$，据此求需要天然气的体积；<br>（2）电能转化为内能的效率为80%，所以$Q_{\\text{吸}}=80\\%Q_{\\text{放}}$′$=W=Pt$，由此计算电加热器正常工作时间．</p><p><b>解答</b> 解：<br>（1）水箱容积$200\\,\\mathrm{L}$，由$\\rho =\\frac{m}{V}$可得，水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.2\\,\\mathrm{m^{3}}=200\\,\\mathrm{kg}$，<br>水温从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$时吸收的热量：<br>$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 200\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=2.52\\times 10^{7}\\,\\mathrm{J}$，<br>由题知，$Q_{\\text{吸}}=Q_{\\text{放}}=qV$，所以需要天然气的体积：<br>V=$\\frac{{Q}_{\\text{放}}}{q}=\\frac{2.52×1{0}^{7}J}{7.0×1{0}^{7}J/{m}^{3}}=0.36\\,\\mathrm{m^{3}}$；<br>（2）由题知电能转化为内能的效率为80%，即：$Q_{\\text{吸}}=80\\%Q_{\\text{放}}$′<br>所以$Q_{\\text{放}}$′$=$\\frac{{Q}_{吸}}{80%}$=$\\frac{2.52×1{0}^{7}J}{80%}$=3.15\\times 10^{7}\\,\\mathrm{J}$，<br>由表格数据知电加热器功率$4400\\,\\mathrm{W}$，<br>由$Q_{\\text{放}}$′$=W=Pt$可得，电加热器正常工作时间：<br>t=$\\frac{{Q}_{\\text{放}}′}{P}=\\frac{3.15×1{0}^{7}J}{4400W}=7159\\,\\mathrm{s}$．<br>答：（1）需要$0.36\\,\\mathrm{m^{3}}$天然气；<br>（2）需电加热器正常工作$7159\\,\\mathrm{s}$．</p><p><b>点评</b> 从表中获取必要的数据，利用热量公式、热值、功率公式等进行计算是本题考查的主要内容，属于公式的基本应用，只要按清数据间的关系，即可顺利解答．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "20．[图]小明家新安装了一台如图所示的太阳能、电能两用热水器，平常使用太阳能，在阳光不足时，用电热丝辅助加热，热水器名牌如表\n型号HM-20 | 集热管数28支 | 额定频率$50\\,\\mathrm{Hz}$ | \n水箱容积$200\\,\\mathrm{L}$ | 集热管管长$180\\,\\mathrm{cm}$ | 额定电压$220\\,\\mathrm{V}$ | \n防水等级A | 系统承压3.0MPa | 额定功率$4400\\,\\mathrm{W}$ | \n（1）太阳能热水器贮满水，水温从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$时吸收了热量若通过完全燃烧天然气来提高，不考虑热量的损失，需要多少$m^{3}$天然气？（天然气的热值为$7.0\\times 10^{7}\\,\\mathrm{J/m^{3}}$）\n（2）由于寒冷阴雨，现只用电热丝将水温从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$使用，需电加热器正常工作多长时间？（设电能转化为内能的效率为80%）",
+  "answerText": "分析 （1）已知水的体积和密度，根据公式$\\rho =\\frac{m}{V}$变形可求水的质量，再利用公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）可求水吸收的热量，不计热量的损失，$Q_{\\text{吸}}=Q_{\\text{放}}=qV$，据此求需要天然气的体积；\n（2）电能转化为内能的效率为80%，所以$Q_{\\text{吸}}=80\\%Q_{\\text{放}}$′$=W=Pt$，由此计算电加热器正常工作时间．\n解答 解：\n（1）水箱容积$200\\,\\mathrm{L}$，由$\\rho =\\frac{m}{V}$可得，水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.2\\,\\mathrm{m^{3}}=200\\,\\mathrm{kg}$，\n水温从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$时吸收的热量：\n$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 200\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=2.52\\times 10^{7}\\,\\mathrm{J}$，\n由题知，$Q_{\\text{吸}}=Q_{\\text{放}}=qV$，所以需要天然气的体积：\nV=$\\frac{{Q}_{\\text{放}}}{q}=\\frac{2.52×1{0}^{7}J}{7.0×1{0}^{7}J/{m}^{3}}=0.36\\,\\mathrm{m^{3}}$；\n（2）由题知电能转化为内能的效率为80%，即：$Q_{\\text{吸}}=80\\%Q_{\\text{放}}$′\n所以$Q_{\\text{放}}$′$=$\\frac{{Q}_{吸}}{80%}$=$\\frac{2.52×1{0}^{7}J}{80%}$=3.15\\times 10^{7}\\,\\mathrm{J}$，\n由表格数据知电加热器功率$4400\\,\\mathrm{W}$，\n由$Q_{\\text{放}}$′$=W=Pt$可得，电加热器正常工作时间：\nt=$\\frac{{Q}_{\\text{放}}′}{P}=\\frac{3.15×1{0}^{7}J}{4400W}=7159\\,\\mathrm{s}$．\n答：（1）需要$0.36\\,\\mathrm{m^{3}}$天然气；\n（2）需电加热器正常工作$7159\\,\\mathrm{s}$．\n点评 从表中获取必要的数据，利用热量公式、热值、功率公式等进行计算是本题考查的主要内容，属于公式的基本应用，只要按清数据间的关系，即可顺利解答．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/78/530e72fa.png",
+      "local": "images/bb/bbc8d105d720f563255f8b0f16d99d7bb9970311.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 2,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_65ed21ea00496a035e2fe38d893bd67c",
+  "textHash": "22811f38b41478981264",
+  "crawledAt": "2026-12-12T09:57:57.394Z"
+}

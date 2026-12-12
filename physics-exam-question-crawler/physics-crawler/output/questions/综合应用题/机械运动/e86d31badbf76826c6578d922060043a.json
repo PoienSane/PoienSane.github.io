@@ -1,0 +1,49 @@
+{
+  "id": "e86d31badbf76826c6578d922060043a",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年广西桂林市灌阳县中考物理一模试卷（解析版）",
+  "year": "2010",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "刘帆同学的家距学校$8\\,\\mathrm{km}$，并且路平而直，为了节省上学和放学的时间，他买了一辆燃油助力车．燃油助力车的部分技术参数如下表所示：<br><table><tbody><tr><td>发动机排量</td><td>30mL</td></tr><tr><td>额定功率</td><td>$2\\,\\mathrm{kW}$</td></tr><tr><td>最高车速</td><td>$40\\,\\mathrm{km}$</td></tr><tr><td>$20\\,\\mathrm{km/h}$等速耗油</td><td>$1.8\\,\\mathrm{L}/100\\,\\mathrm{km}$</td></tr></tbody></table>（1）如果刘帆同学的助力车只在每天早晨去学校和晚上放学回家时骑用，且骑车时在额定功率下以$20\\,\\mathrm{km/h}$的速度匀速行驶，求：<br>刘帆每天在路上需要多长时间？<br>（2）燃油助力车受到的阻力是多大？<br>（3）每月（按22天计）需支付多少汽油费？（汽油的单价为6元/L，热值为$3.3\\times 10^{7}\\,\\mathrm{J/L}$）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）先求出刘帆每天行驶的路程，再由速度公式求每天所用时间．",
+  "analysis": "（2）燃油助力车匀速行驶，处于平衡状态，车所受阻力等于车的牵引力，先求出车的牵引力再求阻力．<br>（3）先求出每月刘帆的助力车行驶的路程，再根据助力车100Km油耗求每月所用的油，最后求每月燃油的花费．<br><em>解答：</em>解：（1）刘帆每天上学所走的路程为$S=8Km\\times 2=16Km$，刘帆每天上学在路上需要的时间为t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/1.png\">$=0.8\\,\\mathrm{h}$．<br>（2）助力车在平直的路面上沿直线匀速行驶，由功率$P=Fv$得：车的牵引力为F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/4.png\">$=360\\,\\mathrm{N}$．<br>车做匀速直线运动，处于平衡状态，由平衡条件可知，车所受阻力f与车的牵引力F相等，即$f=F=360\\,\\mathrm{N}$．<br>（3）因为一个月助力车运动的路程为：$S_{\\text{总}}=8\\,\\mathrm{km}\\times 2\\times 22=352$ km；<br>助力车一个月的耗油量为 $V=352$ $km\\times 1.8\\,\\mathrm{L}/100\\,\\mathrm{km}=6.336\\,\\mathrm{L}$；<br>所以每月应支付的汽油费为$6.336\\,\\mathrm{L}\\times 6$元$/L\\approx 38.02$元．<br>答：（1）刘帆每天在路上需要的时间是$0.8\\,\\mathrm{h}$．（2）燃油助力车受到的阻力是$360\\,\\mathrm{N}$．（3）每月需支付多少汽油费是38.02元．<br><em>点评：</em>本题考查了：速度公式、功率公式、受力分析，平衡条件等物理知识，用这些知识求解了刘帆上学所需时间、车所受阻力、每月燃油费用等问题，用所学知识解决实际问题，学以致用，是一道好题．",
+  "answerIsImage": false,
+  "stemText": "刘帆同学的家距学校$8\\,\\mathrm{km}$，并且路平而直，为了节省上学和放学的时间，他买了一辆燃油助力车．燃油助力车的部分技术参数如下表所示：\n发动机排量 | 30mL | \n额定功率 | $2\\,\\mathrm{kW}$ | \n最高车速 | $40\\,\\mathrm{km}$ | \n$20\\,\\mathrm{km/h}$等速耗油 | $1.8\\,\\mathrm{L}/100\\,\\mathrm{km}$ | \n（1）如果刘帆同学的助力车只在每天早晨去学校和晚上放学回家时骑用，且骑车时在额定功率下以$20\\,\\mathrm{km/h}$的速度匀速行驶，求：\n刘帆每天在路上需要多长时间？\n（2）燃油助力车受到的阻力是多大？\n（3）每月（按22天计）需支付多少汽油费？（汽油的单价为6元/L，热值为$3.3\\times 10^{7}\\,\\mathrm{J/L}$）",
+  "answerText": "分析：（1）先求出刘帆每天行驶的路程，再由速度公式求每天所用时间． （2）燃油助力车匀速行驶，处于平衡状态，车所受阻力等于车的牵引力，先求出车的牵引力再求阻力．\n（3）先求出每月刘帆的助力车行驶的路程，再根据助力车100Km油耗求每月所用的油，最后求每月燃油的花费．\n解答：解：（1）刘帆每天上学所走的路程为$S=8Km\\times 2=16Km$，刘帆每天上学在路上需要的时间为t=[图]$=$[图]$=0.8\\,\\mathrm{h}$．\n（2）助力车在平直的路面上沿直线匀速行驶，由功率$P=Fv$得：车的牵引力为F=[图]$=$[图]$=$[图]$=360\\,\\mathrm{N}$．\n车做匀速直线运动，处于平衡状态，由平衡条件可知，车所受阻力f与车的牵引力F相等，即$f=F=360\\,\\mathrm{N}$．\n（3）因为一个月助力车运动的路程为：$S_{\\text{总}}=8\\,\\mathrm{km}\\times 2\\times 22=352$ km；\n助力车一个月的耗油量为 $V=352$ $km\\times 1.8\\,\\mathrm{L}/100\\,\\mathrm{km}=6.336\\,\\mathrm{L}$；\n所以每月应支付的汽油费为$6.336\\,\\mathrm{L}\\times 6$元$/L\\approx 38.02$元．\n答：（1）刘帆每天在路上需要的时间是$0.8\\,\\mathrm{h}$．（2）燃油助力车受到的阻力是$360\\,\\mathrm{N}$．（3）每月需支付多少汽油费是38.02元．\n点评：本题考查了：速度公式、功率公式、受力分析，平衡条件等物理知识，用这些知识求解了刘帆上学所需时间、车所受阻力、每月燃油费用等问题，用所学知识解决实际问题，学以致用，是一道好题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/0.png",
+      "local": "images/28/281a3939ab95e2c718edc1ade8ba2cbf7580e393.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/1.png",
+      "local": "images/ea/eaa993afc18895fe3743d5c8223e1991fe94ea12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/2.png",
+      "local": "images/8f/8ff8780c930f546542fceca2d823dde84309fcdf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/3.png",
+      "local": "images/ca/cac7e78567e1c5f4ac31a99c93b8df5128051dd0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409171243357963/SYS201310240917124335796027_DA/4.png",
+      "local": "images/9a/9ab81aa1725c6bc72dc0d6b0804f714511ffba79.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e86d31badbf76826c6578d922060043a",
+  "textHash": "3f7eff2ee30b64b3aae3",
+  "crawledAt": "2026-12-12T09:34:36.960Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cbb2a31eeb4eff48b80b816898d63934",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在测量小灯泡电功率的实验中，电源电压为$4.5\\,\\mathrm{V}$，小灯泡的额定电压为$2.5\\,\\mathrm{V}$，小灯泡正常发光时的电阻约为$8\\,\\mathrm{\\Omega }$． <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_ST/SYS201702110453004635255459_ST.001.png\" width=\"310\" height=\"108\"><br>（1）连接电路的过程中，开关必须是的，闭合开关前，应将滑动变阻器的滑片滑到电阻端（选填“最大”或“最小”）．<br>（2）请用笔画线代替导线将图甲中的电路连接完整．<br>（3）小芳正确连接好电路，闭合开关后，发现灯泡不发光，电流表指针几乎不动，电压表有示数且接近电源电压，产生这一现象的原因可能是灯泡（选填“断路”或“短路”）．<br>（4）实验过程中要测量小灯泡发光时，电流表的示数如图乙所示，则通过小灯泡的电流为A，小灯泡的额定功率为W．</p>",
+  "options": [],
+  "answer": "<br>（1）断开；最大<br>（2）解：使滑动变阻器的D接线柱与开关的左接线柱相连，因为I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.002.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=0.3125\\,\\mathrm{A}$，所以电流表选用0～$0.6\\,\\mathrm{A}$的量程；如下图所示： </p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.003.png\" width=\"215\" height=\"90\"></p><p><br>（3）断路<br>（4）0.28；0.7",
+  "analysis": "【解析】解：（1）连接电路时，开关应处于断开状态，滑动变阻器的滑片应位于阻值最大处；（2）使滑动变阻器的D接线柱与开关的左接线柱相连，因为I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.002.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=0.3125\\,\\mathrm{A}$，所以电流表选用0～$0.6\\,\\mathrm{A}$的量程；如下图所示： <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.003.png\" width=\"215\" height=\"90\"> ；（3）闭合开关后，小灯泡不亮，电压表有示数且接近电源电压，电流表指针几乎不动，说明电压表并联部分断路，即小灯泡断路；（4）根据图乙可知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，示数为$0.28\\,\\mathrm{A}$；<br>则灯泡的额定功率：$P=UI=2.5\\,\\mathrm{V}\\times 0.28\\,\\mathrm{A}=0.7\\,\\mathrm{W}$．所以答案是：（1）断开；最大；（2）电路连接如上图所示：（3）断路；（4）0.28；0.7．</p>",
+  "answerIsImage": false,
+  "stemText": "在测量小灯泡电功率的实验中，电源电压为$4.5\\,\\mathrm{V}$，小灯泡的额定电压为$2.5\\,\\mathrm{V}$，小灯泡正常发光时的电阻约为$8\\,\\mathrm{\\Omega }$． \n[图]\n（1）连接电路的过程中，开关必须是的，闭合开关前，应将滑动变阻器的滑片滑到电阻端（选填“最大”或“最小”）．\n（2）请用笔画线代替导线将图甲中的电路连接完整．\n（3）小芳正确连接好电路，闭合开关后，发现灯泡不发光，电流表指针几乎不动，电压表有示数且接近电源电压，产生这一现象的原因可能是灯泡（选填“断路”或“短路”）．\n（4）实验过程中要测量小灯泡发光时，电流表的示数如图乙所示，则通过小灯泡的电流为A，小灯泡的额定功率为W．",
+  "answerText": "（1）断开；最大\n（2）解：使滑动变阻器的D接线柱与开关的左接线柱相连，因为I= [图] $=$ [图] $=0.3125\\,\\mathrm{A}$，所以电流表选用0～$0.6\\,\\mathrm{A}$的量程；如下图所示： \n[图]\n（3）断路\n（4）0.28；0.7 【解析】解：（1）连接电路时，开关应处于断开状态，滑动变阻器的滑片应位于阻值最大处；（2）使滑动变阻器的D接线柱与开关的左接线柱相连，因为I= [图] $=$ [图] $=0.3125\\,\\mathrm{A}$，所以电流表选用0～$0.6\\,\\mathrm{A}$的量程；如下图所示： \n[图] ；（3）闭合开关后，小灯泡不亮，电压表有示数且接近电源电压，电流表指针几乎不动，说明电压表并联部分断路，即小灯泡断路；（4）根据图乙可知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，示数为$0.28\\,\\mathrm{A}$；\n则灯泡的额定功率：$P=UI=2.5\\,\\mathrm{V}\\times 0.28\\,\\mathrm{A}=0.7\\,\\mathrm{W}$．所以答案是：（1）断开；最大；（2）电路连接如上图所示：（3）断路；（4）0.28；0.7．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_ST/SYS201702110453004635255459_ST.001.png",
+      "local": "images/a9/a9b8c8dc7b30eedcdb8f86a3c2c9678296b00d2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.001.png",
+      "local": "images/46/46e0f9b9cccccbfbfd4c1e4a22596f7f82122d2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.002.png",
+      "local": "images/a2/a2e4c928340ae8bad5661e75e116aa8a34ee7f22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453004635255459_DA/SYS201702110453004635255459_DA.003.png",
+      "local": "images/ac/acdb1232bc7922d719cde6515556ea571fb60a30.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cbb2a31eeb4eff48b80b816898d63934",
+  "textHash": "02a70f7239aa8f7b2c28",
+  "crawledAt": "2026-12-12T10:02:14.075Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "44bde2454a782d166bc65a387a2e270a",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某导体中的电流与它两端电压的关系如图所示，下列分析正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/04/26/09/c7f15ce8/SYS201904260916552930825789_ST/SYS201904260916552930825789_ST.001.png\" width=\"185\" height=\"148\"></p><p>A．当导体两端的电压<img src=\"https://thumb.zyjl.cn/Upload/2019/04/26/09/c7f15ce8/SYS201904260916552930825789_ST/SYS201904260916552930825789_ST.002.png\" width=\"2\" height=\"1\" class=\"math-img\">为0时，电阻为0</p><p>B．该导体的电阻随电压的增大而减小</p><p>C．当导体两端的电压为0时，电流为0</p><p>D．当导体两端的电压为2 V时，电流为$0.6\\,\\mathrm{A}$</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】A、由图象上看出，当导体两端的电压为0时，电流为0，但是电阻不为零，因为电阻是导体本身的一种性质，与材料、长度、横截面积以及温度有关，与电压和电流没有关系，故该选项说法错误；<br>B、由图象可求得导体的电阻为$R=U/I=1/0.2=5\\,\\mathrm{\\Omega }$，并且不随电压的改变而改变，该选项说法错误；<br>C、电压使电路中形成电流，因此电压为零时，电流也为零，该选项说法正确；<br>D、当导体电压为$2\\,\\mathrm{V}$时，由图象可以找到此时对应的电流$0.4\\,\\mathrm{A}$，因此该选项说法错误．<br>故选C．</p>",
+  "answerIsImage": false,
+  "stemText": "某导体中的电流与它两端电压的关系如图所示，下列分析正确的是\n[图]\nA．当导体两端的电压[图]为0时，电阻为0\nB．该导体的电阻随电压的增大而减小\nC．当导体两端的电压为0时，电流为0\nD．当导体两端的电压为2 V时，电流为$0.6\\,\\mathrm{A}$",
+  "answerText": "C 【解析】A、由图象上看出，当导体两端的电压为0时，电流为0，但是电阻不为零，因为电阻是导体本身的一种性质，与材料、长度、横截面积以及温度有关，与电压和电流没有关系，故该选项说法错误；\nB、由图象可求得导体的电阻为$R=U/I=1/0.2=5\\,\\mathrm{\\Omega }$，并且不随电压的改变而改变，该选项说法错误；\nC、电压使电路中形成电流，因此电压为零时，电流也为零，该选项说法正确；\nD、当导体电压为$2\\,\\mathrm{V}$时，由图象可以找到此时对应的电流$0.4\\,\\mathrm{A}$，因此该选项说法错误．\n故选C．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/26/09/c7f15ce8/SYS201904260916552930825789_ST/SYS201904260916552930825789_ST.001.png",
+      "local": "images/b0/b016c272243b527172853bd273d0321be6643025.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/26/09/c7f15ce8/SYS201904260916552930825789_ST/SYS201904260916552930825789_ST.002.png",
+      "local": "images/bc/bc65fb5cf97c5a68bad1f7c1f486d4925df08fd4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_44bde2454a782d166bc65a387a2e270a",
+  "textHash": "579c13143592d93b73c2",
+  "crawledAt": "2026-12-12T09:29:43.146Z"
+}

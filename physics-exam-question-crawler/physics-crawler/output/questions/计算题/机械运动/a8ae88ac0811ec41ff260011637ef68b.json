@@ -1,0 +1,37 @@
+{
+  "id": "a8ae88ac0811ec41ff260011637ef68b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一列火车长$200\\,\\mathrm{m}$，以$20\\,\\mathrm{m/s}$的速度行驶，然后以这个速度经过长一座大桥，火车完全通过大桥用时$2\\,\\mathrm{min}$，求：<br>（1）火车通过的路程？（2）这座桥的长度是多少米？</p>",
+  "options": [],
+  "answer": "解：（1）火车运行的时间$t=2\\,\\mathrm{min}=120\\,\\mathrm{s}$<br>根据公式v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">可得：<br>火车通过的路程<br>$s=vt=20\\,\\mathrm{m/s}\\times 120\\,\\mathrm{s}=2400\\,\\mathrm{m}$<br>（2）桥的长度<br>$s_{\\text{桥}}=s-s_{\\text{车}}=2400\\,\\mathrm{m}-200\\,\\mathrm{m}=2200\\,\\mathrm{m}$<br>答：（1）火车通过的路程为$2400\\,\\mathrm{m}$；<br>（2）这座大桥的长度是$2200\\,\\mathrm{m}$．<br>分析：（1）知道火车行驶的时间t和火车运行的速度v，根据公式$s=vt$求出火车通过的路程．<br>（2）火车完全通过大桥时通过的路程为车长与桥长之和，大桥的长度等于火车运动的总路程减去车长即可．<br>点评：已知路程s、速度v、时间t中的任意两个，灵活运用公式v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">、$s=vt$、t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18761.png\">去解答问题；火车过桥的情景是车头上桥到车尾离开桥．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一列火车长$200\\,\\mathrm{m}$，以$20\\,\\mathrm{m/s}$的速度行驶，然后以这个速度经过长一座大桥，火车完全通过大桥用时$2\\,\\mathrm{min}$，求：\n（1）火车通过的路程？（2）这座桥的长度是多少米？",
+  "answerText": "解：（1）火车运行的时间$t=2\\,\\mathrm{min}=120\\,\\mathrm{s}$\n根据公式v=[图]可得：\n火车通过的路程\n$s=vt=20\\,\\mathrm{m/s}\\times 120\\,\\mathrm{s}=2400\\,\\mathrm{m}$\n（2）桥的长度\n$s_{\\text{桥}}=s-s_{\\text{车}}=2400\\,\\mathrm{m}-200\\,\\mathrm{m}=2200\\,\\mathrm{m}$\n答：（1）火车通过的路程为$2400\\,\\mathrm{m}$；\n（2）这座大桥的长度是$2200\\,\\mathrm{m}$．\n分析：（1）知道火车行驶的时间t和火车运行的速度v，根据公式$s=vt$求出火车通过的路程．\n（2）火车完全通过大桥时通过的路程为车长与桥长之和，大桥的长度等于火车运动的总路程减去车长即可．\n点评：已知路程s、速度v、时间t中的任意两个，灵活运用公式v=[图]、$s=vt$、t=[图]去解答问题；火车过桥的情景是车头上桥到车尾离开桥．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18761.png",
+      "local": "images/e8/e8f500dd275d9431d935638645df348e04d448e3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a8ae88ac0811ec41ff260011637ef68b",
+  "textHash": "e7764fa1bd5b5130abf4",
+  "crawledAt": "2026-12-12T09:05:41.721Z"
+}

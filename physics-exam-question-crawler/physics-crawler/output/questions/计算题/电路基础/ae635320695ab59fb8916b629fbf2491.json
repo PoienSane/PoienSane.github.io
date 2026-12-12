@@ -1,0 +1,49 @@
+{
+  "id": "ae635320695ab59fb8916b629fbf2491",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2004-2005学年北京市昌平区九年级（上）期末物理试卷（解析版）",
+  "year": "2004",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_ST/images0.png\">如图所示电路，电源电压为$6\\,\\mathrm{V}$且保持不变，$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$．开关S闭合时，电压表示数为$2\\,\\mathrm{V}$．求：<br>（1）通过$\\mathrm{R_{1}}$的电流；<br>（2）电阻$\\mathrm{R_{2}}$的阻值；<br>（3）电路消耗的总功率．",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压．<br>（1）根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流；<br>（2）根据串联电路的电流特点和欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值；<br>（3）根据$P=UI$求出电路消耗的总功率．<br><em>解答：</em>解：由电路图可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压．<br>（1）∵串联电路中总电压等于各分电压之和，<br>∴$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=U-U_{2}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>通过$\\mathrm{R_{1}}$的电流：<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/1.png\">$=0.4\\,\\mathrm{A}$；<br>（2）∵串联电路中各处的电流相等，<br>∴$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/3.png\">$=5\\,\\mathrm{\\Omega }$；<br>（3）电路消耗的总功率：<br>$P=UI=UI_{1}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=2.4\\,\\mathrm{W}$．<br>答：（1）通过$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$；<br>（2）电阻$\\mathrm{R_{2}}$的阻值为$5\\,\\mathrm{\\Omega }$；<br>（3）电路消耗的总功率为$2.4\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，电源电压为$6\\,\\mathrm{V}$且保持不变，$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$．开关S闭合时，电压表示数为$2\\,\\mathrm{V}$．求：\n（1）通过$\\mathrm{R_{1}}$的电流；\n（2）电阻$\\mathrm{R_{2}}$的阻值；\n（3）电路消耗的总功率．",
+  "answerText": "分析：由电路图可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压．\n（1）根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流；\n（2）根据串联电路的电流特点和欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值；\n（3）根据$P=UI$求出电路消耗的总功率．\n解答：解：由电路图可知，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{2}}$两端的电压．\n（1）∵串联电路中总电压等于各分电压之和，\n∴$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=U-U_{2}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n通过$\\mathrm{R_{1}}$的电流：\n$I_{1}=$[图]$=$[图]$=0.4\\,\\mathrm{A}$；\n（2）∵串联电路中各处的电流相等，\n∴$R_{2}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$；\n（3）电路消耗的总功率：\n$P=UI=UI_{1}=6\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=2.4\\,\\mathrm{W}$．\n答：（1）通过$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$；\n（2）电阻$\\mathrm{R_{2}}$的阻值为$5\\,\\mathrm{\\Omega }$；\n（3）电路消耗的总功率为$2.4\\,\\mathrm{W}$．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_ST/images0.png",
+      "local": "images/57/57ebd757115b72bfba2dba6d807e7e27d565fb7c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/0.png",
+      "local": "images/2a/2ae43561aba8febf2dfb7fbc351579849700ed36.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/1.png",
+      "local": "images/e7/e76a235621d2471c60ada4f2df27a890ba1cabd6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/2.png",
+      "local": "images/d0/d0f46aadfe140bb92ae1aa678ada88c7540ad313.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676047_DA/3.png",
+      "local": "images/27/27742b79ea8993a18d2261b0a472db813beb4798.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ae635320695ab59fb8916b629fbf2491",
+  "textHash": "6d3ee28b75030fefb9bb",
+  "crawledAt": "2026-12-12T10:03:46.457Z"
+}

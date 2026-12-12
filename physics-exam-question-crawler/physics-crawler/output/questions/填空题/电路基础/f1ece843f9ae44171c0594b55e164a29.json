@@ -1,0 +1,53 @@
+{
+  "id": "f1ece843f9ae44171c0594b55e164a29",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（1）如图所示是伏安法测电阻的电路图，在图中○内填入适当的电表符号，在电表旁标“+”、“-”接线柱．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52866b01ef419.png\"><br>（2）若电压表、电流表的示数分别如图甲、乙所示，则导体两端的电压是______V，通过导体的电流是______A，此被测电阻是______$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52866b020ea71.png\"></p>",
+  "options": [],
+  "answer": "解：<br>（1）要测量待测电阻的阻值，需要电压表与电阻并联，电流表与电阻串联，电路设计如下：<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52866b021fe7f.png\"><br>（2）由图知：<br>电压表选择的是0～$15\\,\\mathrm{V}$量程，对应的分度值为$0.5\\,\\mathrm{V}$，此时的示数为$5.5\\,\\mathrm{V}$；电流表选择的是0～$0.6\\,\\mathrm{A}$量程，对应的分度值为$0.02\\,\\mathrm{A}$，此时的示数为$0.26\\,\\mathrm{A}$；<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\"><br>∴待测电阻的阻值为R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/289831.png\">$\\approx 21.15\\,\\mathrm{\\Omega }$．<br>故答案为：<br>（1）电表连接如图；<br>（2）5.5；0.26；21.15．<br>分析：（1）在伏安法测电阻实验中，电流表要串联在电路中，电压表要与待测电阻并联，注意电流“+”进“-”出；<br>（2）读取电表示数时，首先要明确电表选择的量程和对应的分度值，读数时视线与指针所在刻度线相垂直；已知电压和电流，利用公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">得到待测电阻的阻值．<br>点评：此题考查的是电流表、电压表的连接方法和读数，利用欧姆定律计算电阻，都属于基本技能，伏安法测电阻是电学最重要的实验之一，需要掌握其过程．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（1）如图所示是伏安法测电阻的电路图，在图中○内填入适当的电表符号，在电表旁标“+”、“-”接线柱．\n[图]\n（2）若电压表、电流表的示数分别如图甲、乙所示，则导体两端的电压是______V，通过导体的电流是______A，此被测电阻是______$\\Omega$．\n[图]",
+  "answerText": "解：\n（1）要测量待测电阻的阻值，需要电压表与电阻并联，电流表与电阻串联，电路设计如下：\n[图]\n（2）由图知：\n电压表选择的是0～$15\\,\\mathrm{V}$量程，对应的分度值为$0.5\\,\\mathrm{V}$，此时的示数为$5.5\\,\\mathrm{V}$；电流表选择的是0～$0.6\\,\\mathrm{A}$量程，对应的分度值为$0.02\\,\\mathrm{A}$，此时的示数为$0.26\\,\\mathrm{A}$；\n∵I=[图]\n∴待测电阻的阻值为R=[图]$=$[图]$\\approx 21.15\\,\\mathrm{\\Omega }$．\n故答案为：\n（1）电表连接如图；\n（2）5.5；0.26；21.15．\n分析：（1）在伏安法测电阻实验中，电流表要串联在电路中，电压表要与待测电阻并联，注意电流“+”进“-”出；\n（2）读取电表示数时，首先要明确电表选择的量程和对应的分度值，读数时视线与指针所在刻度线相垂直；已知电压和电流，利用公式R=[图]得到待测电阻的阻值．\n点评：此题考查的是电流表、电压表的连接方法和读数，利用欧姆定律计算电阻，都属于基本技能，伏安法测电阻是电学最重要的实验之一，需要掌握其过程．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52866b01ef419.png",
+      "local": "images/a1/a1d0b433cbf169c5504b8400730391286afc59e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52866b020ea71.png",
+      "local": "images/a0/a0c20931c31f6243c138370f4ed3419daaf5fcf8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52866b021fe7f.png",
+      "local": "images/95/95a155ee5cb316c06a532a35d7049588d79e759b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/289831.png",
+      "local": "images/5f/5f1a94aa293b0d79215dd974e5cb9f2cb98066c4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1ece843f9ae44171c0594b55e164a29",
+  "textHash": "28fe46666bacaf204ea2",
+  "crawledAt": "2026-12-12T09:02:35.177Z"
+}

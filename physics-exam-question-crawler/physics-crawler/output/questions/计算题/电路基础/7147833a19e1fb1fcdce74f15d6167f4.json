@@ -1,0 +1,89 @@
+{
+  "id": "7147833a19e1fb1fcdce74f15d6167f4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第15章 电功和电热》2010年单元测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，电灯$\\mathrm{L_{1}}$标有“$6\\,\\mathrm{V}$ $3.6\\,\\mathrm{W}$”的字样，电源电压$U=18\\,\\mathrm{V}$，滑动变阻器最大阻值为$60\\,\\mathrm{\\Omega }$．<br>（1）当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开，滑动变阻器的滑片P位于中点时，灯$\\mathrm{L_{2}}$恰好正常发光，电流表的示数为$0.3\\,\\mathrm{A}$，求灯$\\mathrm{L_{2}}$的额定功率．<br>（2）当S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，如果电压表的量程为$15\\,\\mathrm{V}$，而电流表的量程满足要求．为了保证电路安全，求滑动变阻器阻值允许变化的范围．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由欧姆定律求得电路的总电阻，减去滑动变阻器连入电路的电阻即为$\\mathrm{L_{2}}$的电阻，由$P=I^{2}R=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/0.png\">可得$\\mathrm{L_{2}}$的额定功率．<br>（2）当S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，$\\mathrm{L_{1}}$与滑动变阻器串联，$\\mathrm{L_{1}}$两端的电压不能超过$6\\,\\mathrm{V}$，电压表的电压不能超过$15\\,\\mathrm{V}$，由灯的铭牌求得灯的电流后，求得对应的滑动变阻器连入电路的最小阻值，由串联电路的电压特点求得电压表最大读数时，灯的电压、电流，再求滑动变阻器连入电路的最大阻值．<br><em>解答：</em>解：（1）当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，$\\mathrm{L_{2}}$与滑动变阻器串联，电路中的电流为$0.3\\,\\mathrm{A}$，电源电压为$18\\,\\mathrm{V}$，电路的总电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/2.png\">$=60\\,\\mathrm{\\Omega }$，<br>灯$\\mathrm{L_{2}}$的$R_{2}=R-$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/3.png\">$R_{}=60\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，则$\\mathrm{L_{2}}$的额定功率$P_{2}=I^{2}R_{2}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 30\\,\\mathrm{\\Omega }=2.7\\,\\mathrm{W}$．<br>答：灯$\\mathrm{L_{2}}$的额定功率是$2.7\\,\\mathrm{W}$．<br>（2）当S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，$\\mathrm{L_{1}}$与滑动变阻器串联，<br>电灯$\\mathrm{L_{1}}$的额定电压为$6\\,\\mathrm{V}$，额定功率为$3.6\\,\\mathrm{W}$，灯$\\mathrm{L_{1}}$工作的额定电流$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/5.png\">$=0.6\\,\\mathrm{A}$，灯$\\mathrm{L_{1}}$的电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/7.png\">$=10\\,\\mathrm{\\Omega }$，<br>由于灯$\\mathrm{L_{1}}$中的电流不能超过它的额定电流，故电路中的电流为灯$\\mathrm{L_{1}}$的额定电流，此时电路的总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/9.png\">$=30\\,\\mathrm{\\Omega }$，<br>则滑动变阻器连入的最小电阻$R_{\\text{0小}}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$；<br>当滑动变阻器两端的电压为$15\\,\\mathrm{V}$时，滑动变阻器连入电路的阻值最大，此时灯$\\mathrm{L_{1}}$的电压$\\mathrm{U_{1}}$′$=U-U_{}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>此时电路中的电流I′$=I_{1}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/11.png\">$=0.3\\,\\mathrm{A}$，则滑动变阻器连入电路的最大阻值$R_{\\text{0大}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/13.png\">$=50\\,\\mathrm{\\Omega }$．<br>答：滑动变阻器连入电路的阻值范围为$20-50\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了串联电路的特点、电功率、欧姆定律的综合应用．第（2）要根据电灯和电压表不被损坏来确定电路中的最大、最小电流，再由串联电路的电压、电流特点求解的．注意本题中的物理量较多，要用不同的上下标把每一个物理量表示清楚．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电灯$\\mathrm{L_{1}}$标有“$6\\,\\mathrm{V}$ $3.6\\,\\mathrm{W}$”的字样，电源电压$U=18\\,\\mathrm{V}$，滑动变阻器最大阻值为$60\\,\\mathrm{\\Omega }$．\n（1）当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开，滑动变阻器的滑片P位于中点时，灯$\\mathrm{L_{2}}$恰好正常发光，电流表的示数为$0.3\\,\\mathrm{A}$，求灯$\\mathrm{L_{2}}$的额定功率．\n（2）当S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，如果电压表的量程为$15\\,\\mathrm{V}$，而电流表的量程满足要求．为了保证电路安全，求滑动变阻器阻值允许变化的范围．\n[图]",
+  "answerText": "分析：（1）由欧姆定律求得电路的总电阻，减去滑动变阻器连入电路的电阻即为$\\mathrm{L_{2}}$的电阻，由$P=I^{2}R=$[图]可得$\\mathrm{L_{2}}$的额定功率．\n（2）当S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，$\\mathrm{L_{1}}$与滑动变阻器串联，$\\mathrm{L_{1}}$两端的电压不能超过$6\\,\\mathrm{V}$，电压表的电压不能超过$15\\,\\mathrm{V}$，由灯的铭牌求得灯的电流后，求得对应的滑动变阻器连入电路的最小阻值，由串联电路的电压特点求得电压表最大读数时，灯的电压、电流，再求滑动变阻器连入电路的最大阻值．\n解答：解：（1）当S、$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，$\\mathrm{L_{2}}$与滑动变阻器串联，电路中的电流为$0.3\\,\\mathrm{A}$，电源电压为$18\\,\\mathrm{V}$，电路的总电阻R=[图]$=$[图]$=60\\,\\mathrm{\\Omega }$，\n灯$\\mathrm{L_{2}}$的$R_{2}=R-$[图]$R_{}=60\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，则$\\mathrm{L_{2}}$的额定功率$P_{2}=I^{2}R_{2}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 30\\,\\mathrm{\\Omega }=2.7\\,\\mathrm{W}$．\n答：灯$\\mathrm{L_{2}}$的额定功率是$2.7\\,\\mathrm{W}$．\n（2）当S、$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，$\\mathrm{L_{1}}$与滑动变阻器串联，\n电灯$\\mathrm{L_{1}}$的额定电压为$6\\,\\mathrm{V}$，额定功率为$3.6\\,\\mathrm{W}$，灯$\\mathrm{L_{1}}$工作的额定电流$I_{1}=$[图]$=$[图]$=0.6\\,\\mathrm{A}$，灯$\\mathrm{L_{1}}$的电阻$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n由于灯$\\mathrm{L_{1}}$中的电流不能超过它的额定电流，故电路中的电流为灯$\\mathrm{L_{1}}$的额定电流，此时电路的总电阻$R_{\\text{总}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$，\n则滑动变阻器连入的最小电阻$R_{\\text{0小}}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$；\n当滑动变阻器两端的电压为$15\\,\\mathrm{V}$时，滑动变阻器连入电路的阻值最大，此时灯$\\mathrm{L_{1}}$的电压$\\mathrm{U_{1}}$′$=U-U_{}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n此时电路中的电流I′$=I_{1}$′$=$[图]$=$[图]$=0.3\\,\\mathrm{A}$，则滑动变阻器连入电路的最大阻值$R_{\\text{0大}}=$[图]$=$[图]$=50\\,\\mathrm{\\Omega }$．\n答：滑动变阻器连入电路的阻值范围为$20-50\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路的特点、电功率、欧姆定律的综合应用．第（2）要根据电灯和电压表不被损坏来确定电路中的最大、最小电流，再由串联电路的电压、电流特点求解的．注意本题中的物理量较多，要用不同的上下标把每一个物理量表示清楚．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_ST/images0.png",
+      "local": "images/b6/b6c939cf15f176002206c3b08b0b6ed5edbbc39a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/0.png",
+      "local": "images/ab/abe3bfabc38adf9d50d9ca93794c73ed1cf03378.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/1.png",
+      "local": "images/01/014332c599535f0402d76ac996318a9bfa08ac59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/2.png",
+      "local": "images/92/9246b1b5610576a803d9d544e9aca9b5ef17c4d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/3.png",
+      "local": "images/20/20e9ce52f36335ab9101f483ec7fe10b7df79542.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/4.png",
+      "local": "images/58/582422ebd4abfe5ce30398b1f5c328632856a337.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/5.png",
+      "local": "images/01/0175a8056c9d5308adb44463363c66d0c7b715e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/6.png",
+      "local": "images/84/8416f4a35679d29dbb8ed08739b0333989bc2c84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/7.png",
+      "local": "images/98/9833a819c5315fd0401384909893d874a71a62c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/8.png",
+      "local": "images/5e/5e3f0bae0c9d35b23c483c760b01cb288868d670.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/9.png",
+      "local": "images/29/2908dd50fab212e9ba41d2147a69b579031207b6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/10.png",
+      "local": "images/ba/bacc92e50c065a3a6f0b6c890f6bc05b65e22be6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/11.png",
+      "local": "images/da/da1e2f310c06430424222a2874f5ae2dcde04750.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/12.png",
+      "local": "images/6d/6d595e8c49cbeea002286ecb6cba4a4cc36c4673.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026021_DA/13.png",
+      "local": "images/36/36f16361b58e7bb6af48a5fdbc81cba1f5f28712.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 70,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7147833a19e1fb1fcdce74f15d6167f4",
+  "textHash": "30b641dcdd8881626451",
+  "crawledAt": "2026-12-12T09:13:35.730Z"
+}

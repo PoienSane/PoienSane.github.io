@@ -1,0 +1,53 @@
+{
+  "id": "9c2ea3f9f21931c72cd02a0d97969ded",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284885306449.png\">电热加湿器工作原理：加湿器水箱中部分水通过进水阀门进入电热槽中受热至沸腾，产生的水蒸气通过蒸汽扩散装置喷入空气中，从而提高空气湿度．下表是某同学设计的电热加 湿器部分参数，其发热电路如图所示，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$为阻值相同的发热电阻，1、2、3、4为触点，S为旋转型开关，实现关、低、高档的转换．<br><table><tbody><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>额定最大发热功率</td><td>$400\\,\\mathrm{W}$</td></tr><tr><td>水箱容积</td><td>$4\\,\\mathrm{L}$</td></tr><tr><td>适用面积</td><td>40～$60\\,\\mathrm{m^{2}}$</td></tr></tbody></table>（1）若加热前水温为$20^\\circ\\mathrm{C}$，电热槽内气压为标准大气压，从加热到沸腾最短时间为3分钟，则电热槽中水的质量是多少千克？（不计热损失，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（ $kg\\cdot ^\\circ\\mathrm{C}$），结果保留两位小数）<br>（2）加湿器在低档时的发热功率；<br>（3）对于需要制冷的室内，电热加湿器会使其气温升高，请提出一条改进的建议．</p>",
+  "options": [],
+  "answer": "解：（1）加热时间最短时，电热槽的发热功率为$400\\,\\mathrm{W}$且不考虑热量的损失，<br>根据$W=Pt$和$Q_{\\text{吸}}=cm$（$t-t_{0}$）可得：<br>$P_{1}\\,\\mathrm{t}=cm$（$t_{2}-t_{1}$），即$400\\,\\mathrm{W}\\times 3\\times 60\\,\\mathrm{s}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times m\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$），<br>解得：$m\\approx 0.21\\,\\mathrm{kg}$；<br>（2）电热加湿器在高档时，$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$，<br>根据P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">可得：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/245356.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177106.png\">$=121\\,\\mathrm{\\Omega }$，<br>当加湿器在低档时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，<br>∵串联电路中总电阻等于各分电阻之和，且$R_{1}=R_{2}$，<br>∴低档时的发热功率：<br>$P_{\\text{低}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19011.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231678.png\">$=200\\,\\mathrm{W}$；<br>（3）电热加湿器会使需要制冷的室内气温升高，可以降低电热槽内气压来降低沸点，达到改进的目的．<br>答：（1）电热槽中水的质量约为$0.21\\,\\mathrm{kg}$；<br>（2）加湿器在低档时的发热功率为$200\\,\\mathrm{W}$；<br>（3）改进的建议：降低电热槽内气压．<br>分析：（1）加热时间最短时，电热槽的发热功率为$400\\,\\mathrm{W}$且不考虑热量的损失，根据$W=Pt$求出消耗的电能，根据$W=Q_{\\text{吸}}=cm$（$t-t_{0}$）求出电热槽中水的质量；<br>（2）由电路图可知，电热加湿器在高档时，$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$，根据P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">求出$\\mathrm{R_{1}}$的阻值，当加湿器在低档时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，根据电阻的串联特点和P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">结合$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值相同求出低档时的发热功率；<br>（3）电热加湿器会使需要制冷的室内气温升高，可以根据液体的沸点随压强的降低而降低进行改进．<br>点评：本题考查了电功和吸热公式、电阻的串联、电功率公式的应用等，关键是知道从加热到沸腾最短时间的条件和看明白加湿器的工作特点，同时要注意压强和沸点的关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]电热加湿器工作原理：加湿器水箱中部分水通过进水阀门进入电热槽中受热至沸腾，产生的水蒸气通过蒸汽扩散装置喷入空气中，从而提高空气湿度．下表是某同学设计的电热加 湿器部分参数，其发热电路如图所示，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$为阻值相同的发热电阻，1、2、3、4为触点，S为旋转型开关，实现关、低、高档的转换．\n额定电压 | $220\\,\\mathrm{V}$ | \n额定最大发热功率 | $400\\,\\mathrm{W}$ | \n水箱容积 | $4\\,\\mathrm{L}$ | \n适用面积 | 40～$60\\,\\mathrm{m^{2}}$ | \n（1）若加热前水温为$20^\\circ\\mathrm{C}$，电热槽内气压为标准大气压，从加热到沸腾最短时间为3分钟，则电热槽中水的质量是多少千克？（不计热损失，$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（ $kg\\cdot ^\\circ\\mathrm{C}$），结果保留两位小数）\n（2）加湿器在低档时的发热功率；\n（3）对于需要制冷的室内，电热加湿器会使其气温升高，请提出一条改进的建议．",
+  "answerText": "解：（1）加热时间最短时，电热槽的发热功率为$400\\,\\mathrm{W}$且不考虑热量的损失，\n根据$W=Pt$和$Q_{\\text{吸}}=cm$（$t-t_{0}$）可得：\n$P_{1}\\,\\mathrm{t}=cm$（$t_{2}-t_{1}$），即$400\\,\\mathrm{W}\\times 3\\times 60\\,\\mathrm{s}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times m\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$），\n解得：$m\\approx 0.21\\,\\mathrm{kg}$；\n（2）电热加湿器在高档时，$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$，\n根据P=[图]可得：\n$R_{1}=$[图]$=$[图]$=121\\,\\mathrm{\\Omega }$，\n当加湿器在低档时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，\n∵串联电路中总电阻等于各分电阻之和，且$R_{1}=R_{2}$，\n∴低档时的发热功率：\n$P_{\\text{低}}=$[图]$=$[图]$=200\\,\\mathrm{W}$；\n（3）电热加湿器会使需要制冷的室内气温升高，可以降低电热槽内气压来降低沸点，达到改进的目的．\n答：（1）电热槽中水的质量约为$0.21\\,\\mathrm{kg}$；\n（2）加湿器在低档时的发热功率为$200\\,\\mathrm{W}$；\n（3）改进的建议：降低电热槽内气压．\n分析：（1）加热时间最短时，电热槽的发热功率为$400\\,\\mathrm{W}$且不考虑热量的损失，根据$W=Pt$求出消耗的电能，根据$W=Q_{\\text{吸}}=cm$（$t-t_{0}$）求出电热槽中水的质量；\n（2）由电路图可知，电热加湿器在高档时，$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$，根据P=[图]求出$\\mathrm{R_{1}}$的阻值，当加湿器在低档时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，根据电阻的串联特点和P=[图]结合$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的阻值相同求出低档时的发热功率；\n（3）电热加湿器会使需要制冷的室内气温升高，可以根据液体的沸点随压强的降低而降低进行改进．\n点评：本题考查了电功和吸热公式、电阻的串联、电功率公式的应用等，关键是知道从加热到沸腾最短时间的条件和看明白加湿器的工作特点，同时要注意压强和沸点的关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284885306449.png",
+      "local": "images/7d/7d86c93e9f34a8c87dc1bed6a48cedcc6792dad6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/245356.png",
+      "local": "images/20/20341b7db38483c9b5e37b6a1cf71200e7e507b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177106.png",
+      "local": "images/de/dec6d1a2c93a3b590367f291f4e1a6adc28eca63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19011.png",
+      "local": "images/ec/ec8a47eb1367841e279a66b01dd49ef7aeaba90d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231678.png",
+      "local": "images/e2/e2695c3faf260a6576403d2c1be7867141d1ce82.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9c2ea3f9f21931c72cd02a0d97969ded",
+  "textHash": "94477261fa305e9c4a59",
+  "crawledAt": "2026-12-12T09:53:47.201Z"
+}

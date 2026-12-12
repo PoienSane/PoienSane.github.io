@@ -1,0 +1,33 @@
+{
+  "id": "1ace605095da61e1451da582ba693b4c",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>14、如图，电源电压恒定，当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电压表的示数为3伏；当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电压表的示数为4.5伏，则灯$\\mathrm{L_{1}}$两端电压为3伏，灯$\\mathrm{L_{2}}$两端电压为1.5伏．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/16/a15bae95.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>判断出开关不同状态时，电压表是并联在了哪个电灯的两端后，由串联电路的电压特点分析计算．</p><p><em>解答：</em>解：当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电压表并联在了$\\mathrm{L_{1}}$的两端，故$\\mathrm{L_{1}}$的电压为$3\\,\\mathrm{V}$，当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电压表并联在了电源的两端，故电源电压为$4.5\\,\\mathrm{V}$，则$\\mathrm{L_{2}}$两端的电压$U_{2}=U-U_{1}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$．<br>故本题答案为：3；$1.5\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了电压表的使用和串联电路的电压的特点：电路两端的总电压等于各用电器两端电压之和．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "14、如图，电源电压恒定，当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电压表的示数为3伏；当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电压表的示数为4.5伏，则灯$\\mathrm{L_{1}}$两端电压为3伏，灯$\\mathrm{L_{2}}$两端电压为1.5伏．\n[图]",
+  "answerText": "分析：判断出开关不同状态时，电压表是并联在了哪个电灯的两端后，由串联电路的电压特点分析计算．\n解答：解：当开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电压表并联在了$\\mathrm{L_{1}}$的两端，故$\\mathrm{L_{1}}$的电压为$3\\,\\mathrm{V}$，当$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电压表并联在了电源的两端，故电源电压为$4.5\\,\\mathrm{V}$，则$\\mathrm{L_{2}}$两端的电压$U_{2}=U-U_{1}=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$．\n故本题答案为：3；$1.5\\,\\mathrm{V}$．\n点评：本题考查了电压表的使用和串联电路的电压的特点：电路两端的总电压等于各用电器两端电压之和．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/16/a15bae95.png",
+      "local": "images/82/8288332e66cc328132ee30ca8c6202bff46356e3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1ace605095da61e1451da582ba693b4c",
+  "textHash": "dc1fce12c98a47731022",
+  "crawledAt": "2026-12-12T09:08:47.118Z"
+}

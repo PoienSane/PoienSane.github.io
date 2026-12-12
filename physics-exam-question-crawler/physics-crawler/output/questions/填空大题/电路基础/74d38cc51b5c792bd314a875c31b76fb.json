@@ -1,0 +1,37 @@
+{
+  "id": "74d38cc51b5c792bd314a875c31b76fb",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5286840645e40.png\">如图，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$、$\\mathrm{V_{3}}$的示数分别为$5\\,\\mathrm{V}$、$2\\,\\mathrm{V}$、$8\\,\\mathrm{V}$，电流表的示数为$0.4\\,\\mathrm{A}$．则$\\mathrm{L_{1}}$两端的电压为________V，$\\mathrm{L_{2}}$两端的电压为________V，$\\mathrm{L_{3}}$两端的电压为________V，电源电压为________V．通过$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流分别是________A、________A、________A．</p>",
+  "options": [],
+  "answer": "3 2 6 11 0.4 0.4 0.4",
+  "analysis": "分析：由电路图可知，三灯泡串联，电流表测电路中的电流，电压表$\\mathrm{V_{1}}$测$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{3}}$测$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$两端的电压；根据串联电路的电压特点求出各灯泡两端的电压和电源的电压，根据串联电路中的电流特点可知通过各灯泡的电流．<br>解答：由电路图可知，三灯泡串联，电流表测电路中的电流，电压表$\\mathrm{V_{1}}$测$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{3}}$测$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$两端的电压，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/528684065b59e.png\"><br>∵串联电路中总电压等于各分电压之和，<br>∴$\\mathrm{L_{2}}$两端的电压$U_{2}=2\\,\\mathrm{V}$，<br>$\\mathrm{L_{1}}$两端的电压$U_{1}=U_{V1}-U_{2}=5\\,\\mathrm{V}-2\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>$\\mathrm{L_{3}}$两端的电压$U_{3}=U_{V2}-U_{2}=8\\,\\mathrm{V}-2\\,\\mathrm{V}=6\\,\\mathrm{V}$，<br>电源的电压$U=U_{1}+U_{2}+U_{3}=3\\,\\mathrm{V}+2\\,\\mathrm{V}+6\\,\\mathrm{V}=11\\,\\mathrm{V}$；<br>∴串联电路中各处的电流相等，<br>∴通过$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流均为$0.4\\,\\mathrm{A}$．<br>故答案为：3；2；6；11；0.4；0.4；0.4．<br>点评：本题考查了串联电路的特点，关键是电路图串并联的辨别和电表所测电路元件的判断．",
+  "answerIsImage": false,
+  "stemText": "[图]如图，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$、$\\mathrm{V_{3}}$的示数分别为$5\\,\\mathrm{V}$、$2\\,\\mathrm{V}$、$8\\,\\mathrm{V}$，电流表的示数为$0.4\\,\\mathrm{A}$．则$\\mathrm{L_{1}}$两端的电压为________V，$\\mathrm{L_{2}}$两端的电压为________V，$\\mathrm{L_{3}}$两端的电压为________V，电源电压为________V．通过$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流分别是________A、________A、________A．",
+  "answerText": "3 2 6 11 0.4 0.4 0.4 分析：由电路图可知，三灯泡串联，电流表测电路中的电流，电压表$\\mathrm{V_{1}}$测$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{3}}$测$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$两端的电压；根据串联电路的电压特点求出各灯泡两端的电压和电源的电压，根据串联电路中的电流特点可知通过各灯泡的电流．\n解答：由电路图可知，三灯泡串联，电流表测电路中的电流，电压表$\\mathrm{V_{1}}$测$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{L_{2}}$两端的电压，电压表$\\mathrm{V_{3}}$测$\\mathrm{L_{2}}$和$\\mathrm{L_{3}}$两端的电压，如下图所示：\n[图]\n∵串联电路中总电压等于各分电压之和，\n∴$\\mathrm{L_{2}}$两端的电压$U_{2}=2\\,\\mathrm{V}$，\n$\\mathrm{L_{1}}$两端的电压$U_{1}=U_{V1}-U_{2}=5\\,\\mathrm{V}-2\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n$\\mathrm{L_{3}}$两端的电压$U_{3}=U_{V2}-U_{2}=8\\,\\mathrm{V}-2\\,\\mathrm{V}=6\\,\\mathrm{V}$，\n电源的电压$U=U_{1}+U_{2}+U_{3}=3\\,\\mathrm{V}+2\\,\\mathrm{V}+6\\,\\mathrm{V}=11\\,\\mathrm{V}$；\n∴串联电路中各处的电流相等，\n∴通过$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$、$\\mathrm{L_{3}}$的电流均为$0.4\\,\\mathrm{A}$．\n故答案为：3；2；6；11；0.4；0.4；0.4．\n点评：本题考查了串联电路的特点，关键是电路图串并联的辨别和电表所测电路元件的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5286840645e40.png",
+      "local": "images/bb/bb5c7125b42a910a90f5c41e0b1df21c1bc7774e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/528684065b59e.png",
+      "local": "images/a7/a77104a6943daeabc3cc1950ad0742d6c9d66764.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_74d38cc51b5c792bd314a875c31b76fb",
+  "textHash": "893d31ad7267fb422161",
+  "crawledAt": "2026-12-12T09:11:41.339Z"
+}

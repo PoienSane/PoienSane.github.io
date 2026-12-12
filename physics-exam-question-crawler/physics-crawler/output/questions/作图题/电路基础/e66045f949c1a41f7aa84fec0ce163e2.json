@@ -1,0 +1,37 @@
+{
+  "id": "e66045f949c1a41f7aa84fec0ce163e2",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在用伏安法测电阻的实验中，电源采用2节干电池串联，电流表接在“-”和“0.6”两接线柱．<br>（1）按照左图的电路图，将右图的元件连成电路（用笔画线代替连接用导线，连接线不要交叉）．<br>（2）闭合开关后，电流表和电压表的示数如图所示，则被测电阻$R_{X}$的阻值是$5\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/52/0beb7db7.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电路图连接实物图，根据电源电压选择电压表量程，作图时注意滑动变阻器的接法，<br>注意电表的正负接线柱不要接反．<br>（2）确定电压表的量程、最小分度值，读出电压表示数；确定电流表量程、最小分度值，读出电流表示数；<br>由欧姆定律求出被测电阻阻值．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201204/42/6b841230.png\">解：（1）电源电压是$1.5\\,\\mathrm{V}\\times 2=3.0\\,\\mathrm{V}$，电压表选0～$3\\,\\mathrm{V}$量程，滑动变阻器接一上一下两个接线柱，连接实物图时注意电表的正负接线柱不要接反；按照实验电路图连接实物图；实物图如图所示．<br>（2）电压表量程是$3\\,\\mathrm{V}$，最小分度值是$0.1\\,\\mathrm{V}$，电压表示数$U=2.4\\,\\mathrm{V}$；<br>电流表的量程是$0.6\\,\\mathrm{A}$，最小分度值是$0.02\\,\\mathrm{A}$，电流表示数$I=0.48\\,\\mathrm{A}$；<br>待测电阻阻值$R_{X}=$<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{V}$</td></tr><tr><td>$0.48\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$．<br>故答案为：（1）电路图如图所示；（2）$5\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>（1）本题考查了连接实物图、电压表与电流表的读数、求电阻，是实验的常考内容；<br>（2）解题时要注意题目的隐含条件：一节干电池电压为$1.5\\,\\mathrm{V}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在用伏安法测电阻的实验中，电源采用2节干电池串联，电流表接在“-”和“0.6”两接线柱．\n（1）按照左图的电路图，将右图的元件连成电路（用笔画线代替连接用导线，连接线不要交叉）．\n（2）闭合开关后，电流表和电压表的示数如图所示，则被测电阻$R_{X}$的阻值是$5\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$．\n[图]",
+  "answerText": "分析：（1）根据电路图连接实物图，根据电源电压选择电压表量程，作图时注意滑动变阻器的接法，\n注意电表的正负接线柱不要接反．\n（2）确定电压表的量程、最小分度值，读出电压表示数；确定电流表量程、最小分度值，读出电流表示数；\n由欧姆定律求出被测电阻阻值．\n解答：[图]解：（1）电源电压是$1.5\\,\\mathrm{V}\\times 2=3.0\\,\\mathrm{V}$，电压表选0～$3\\,\\mathrm{V}$量程，滑动变阻器接一上一下两个接线柱，连接实物图时注意电表的正负接线柱不要接反；按照实验电路图连接实物图；实物图如图所示．\n（2）电压表量程是$3\\,\\mathrm{V}$，最小分度值是$0.1\\,\\mathrm{V}$，电压表示数$U=2.4\\,\\mathrm{V}$；\n电流表的量程是$0.6\\,\\mathrm{A}$，最小分度值是$0.02\\,\\mathrm{A}$，电流表示数$I=0.48\\,\\mathrm{A}$；\n待测电阻阻值$R_{X}=$U | \nI | \n$=$$2.4\\,\\mathrm{V}$ | \n$0.48\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$．\n故答案为：（1）电路图如图所示；（2）$5\\,\\mathrm{\\Omega }$．\n点评：（1）本题考查了连接实物图、电压表与电流表的读数、求电阻，是实验的常考内容；\n（2）解题时要注意题目的隐含条件：一节干电池电压为$1.5\\,\\mathrm{V}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/52/0beb7db7.png",
+      "local": "images/7d/7d2eb0bfa16e6a8828cd12ea6119264a2e833f2c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201204/42/6b841230.png",
+      "local": "images/85/85ba10158d663fc09d54d535341532af148f42b7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e66045f949c1a41f7aa84fec0ce163e2",
+  "textHash": "1fa0eeec5371ae1b501d",
+  "crawledAt": "2026-12-12T09:57:36.847Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "705245bfd8ab56a51729bfffed3e0d8f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年四川省雅安市中考物理试卷（解析版）",
+  "year": "2009",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小刚同学家有一台电热水器，铭牌如下表所示．<br><table><tbody><tr><td colspan=\"4\">小天鹅“蓝金刚”XCD--50B型全自动电热水器 </td></tr><tr><td>额定功率（kW）</td><td>2</td><td>加热方式</td><td>电加热器 </td></tr><tr><td>额定电压（V）</td><td>220</td><td>类别</td><td> 防触电保护--类</td></tr><tr><td>温度设定范围（$^\\circ\\mathrm{C}$）</td><td>20～90</td><td>净重（kg）</td><td>20</td></tr><tr><td>容量（L） </td><td>50</td><td> 整机外形尺寸（mm）</td><td>$530\\times \\varphi 400$</td></tr><tr><td>出厂时间</td><td colspan=\"3\">2005年3月2日</td></tr></tbody></table>根据铭牌所提供的信息，求：<br>（1）该电热水器电热丝正常工作时的电阻是多大？<br>（2）电热水器正常工作持续$45\\,\\mathrm{min}$产生的电热是多少焦？<br>（3）若夏天用电高峰时家庭电路的实际电压只有$198\\,\\mathrm{V}$，不考虑电热丝电阻随温度的变化，则电热水器在用电高峰时的实际功率为多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知热水器的额定电压和额定功率，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/0.png\">即可求出电热丝的电阻；<br>（2）已知热水器的额定功率和工作时间，先根据$W=Pt$求出电热水器消耗的电能，然后根据电热水器将电能全部转化为内能可得，$Q=W$；<br>（3）已知电热丝的电阻和热水器的实际电压，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/1.png\">即可求出电热水器的实际功率．<br><em>解答：</em>已知：$U_{\\text{额}}=220\\,\\mathrm{V}$，$P_{\\text{额}}=2\\,\\mathrm{kW}=2000\\,\\mathrm{W}$，$t=45\\,\\mathrm{min}$，$U=198\\,\\mathrm{V}$<br>求：R，Q，P′<br>解：（1）电热丝正常工作时的电阻：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/3.png\">$=24.2\\,\\mathrm{\\Omega }$；<br>（2）由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/4.png\">得，电热水器$45\\,\\mathrm{min}$消耗的电能：<br>$W=Pt=2\\,\\mathrm{kW}\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/5.png\">$h=1.5\\,\\mathrm{kW}$?h<br>由于电热水器将电能全部转化为内能，所以$45\\,\\mathrm{min}$产生的热量：<br>$Q=W=1.5\\times 3.6\\times 10^{6}\\,\\mathrm{J}=5.4\\times 10^{6}\\,\\mathrm{J}$；<br>（3）当实际电压$U=198\\,\\mathrm{V}$时，不考虑电热丝电阻的变化，实际功率：<br>P′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/7.png\">$=1620\\,\\mathrm{W}$．<br>答：（1）电热丝的电阻为$24.2\\,\\mathrm{\\Omega }$；<br>（2）电热水器正常工作持续$45\\,\\mathrm{min}$产生的电热是$5.4\\times 10^{6}\\,\\mathrm{J}$；<br>（3）电热水器在用电高峰时的实际功率为$1620\\,\\mathrm{W}$．<br><em>点评：</em>本题综合考查欧姆定律的应用、电功率的计算以及电功和热量的计算，本题的关键是知道对于纯电阻电路，电阻消耗的电能全部转化为内能．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小刚同学家有一台电热水器，铭牌如下表所示．\n小天鹅“蓝金刚”XCD--50B型全自动电热水器 | \n额定功率（kW） | 2 | 加热方式 | 电加热器 | \n额定电压（V） | 220 | 类别 | 防触电保护--类 | \n温度设定范围（$^\\circ\\mathrm{C}$） | 20～90 | 净重（kg） | 20 | \n容量（L） | 50 | 整机外形尺寸（mm） | $530\\times \\varphi 400$ | \n出厂时间 | 2005年3月2日 | \n根据铭牌所提供的信息，求：\n（1）该电热水器电热丝正常工作时的电阻是多大？\n（2）电热水器正常工作持续$45\\,\\mathrm{min}$产生的电热是多少焦？\n（3）若夏天用电高峰时家庭电路的实际电压只有$198\\,\\mathrm{V}$，不考虑电热丝电阻随温度的变化，则电热水器在用电高峰时的实际功率为多少？",
+  "answerText": "分析：（1）已知热水器的额定电压和额定功率，根据R=[图]即可求出电热丝的电阻；\n（2）已知热水器的额定功率和工作时间，先根据$W=Pt$求出电热水器消耗的电能，然后根据电热水器将电能全部转化为内能可得，$Q=W$；\n（3）已知电热丝的电阻和热水器的实际电压，根据P=[图]即可求出电热水器的实际功率．\n解答：已知：$U_{\\text{额}}=220\\,\\mathrm{V}$，$P_{\\text{额}}=2\\,\\mathrm{kW}=2000\\,\\mathrm{W}$，$t=45\\,\\mathrm{min}$，$U=198\\,\\mathrm{V}$\n求：R，Q，P′\n解：（1）电热丝正常工作时的电阻：R=[图]$=$[图]$=24.2\\,\\mathrm{\\Omega }$；\n（2）由P=[图]得，电热水器$45\\,\\mathrm{min}$消耗的电能：\n$W=Pt=2\\,\\mathrm{kW}\\times$[图]$h=1.5\\,\\mathrm{kW}$?h\n由于电热水器将电能全部转化为内能，所以$45\\,\\mathrm{min}$产生的热量：\n$Q=W=1.5\\times 3.6\\times 10^{6}\\,\\mathrm{J}=5.4\\times 10^{6}\\,\\mathrm{J}$；\n（3）当实际电压$U=198\\,\\mathrm{V}$时，不考虑电热丝电阻的变化，实际功率：\nP′$=$[图]$=$[图]$=1620\\,\\mathrm{W}$．\n答：（1）电热丝的电阻为$24.2\\,\\mathrm{\\Omega }$；\n（2）电热水器正常工作持续$45\\,\\mathrm{min}$产生的电热是$5.4\\times 10^{6}\\,\\mathrm{J}$；\n（3）电热水器在用电高峰时的实际功率为$1620\\,\\mathrm{W}$．\n点评：本题综合考查欧姆定律的应用、电功率的计算以及电功和热量的计算，本题的关键是知道对于纯电阻电路，电阻消耗的电能全部转化为内能．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/0.png",
+      "local": "images/d9/d9cab6113f3a6d58b3147b8a6ff884fb8c5283aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/1.png",
+      "local": "images/fa/fab937b9e121aac69c846ed3a03f4b2e175bd7d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/2.png",
+      "local": "images/b3/b3a78204fa34099b26f371c473b76e41d94beb09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/3.png",
+      "local": "images/58/58985cf1763e8e1595b8b7f666ffc9384194f465.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/4.png",
+      "local": "images/a1/a177bdceac687c98b4e5cdd5acf3bad82dd72519.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/5.png",
+      "local": "images/81/81be1d6f33e3ae09fb711387973c23035b2a7ebb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/6.png",
+      "local": "images/28/28a0b04741a81436353270641f2b5e35556d4fdb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311045459522691/SYS201310231104545952269030_DA/7.png",
+      "local": "images/8c/8cea17232a78f84f7021f3c537da738e4a9dba30.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_705245bfd8ab56a51729bfffed3e0d8f",
+  "textHash": "7e54e90effd086c5e46e",
+  "crawledAt": "2026-12-11T13:57:24.779Z"
+}

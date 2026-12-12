@@ -1,0 +1,37 @@
+{
+  "id": "c2d4f1d5db5e0dd4260c08e7e3203f7a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>将电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联后接入电路时，电压之比$\\mathrm{U_{1}}$：$U_{2}=3$：5；现将它们并联后接入电路，则电流之比$\\mathrm{I_{1}}$；$I_{2}=$________．</p>",
+  "options": [],
+  "answer": "5：3",
+  "analysis": "分析：利用串联电路的分压关系（$\\mathrm{U_{1}}$：$U_{2}=R_{1}$：$\\mathrm{R_{2}}$）和并联电路的分流关系（$\\mathrm{I_{1}}$：$I_{2}=R_{2}$：$\\mathrm{R_{1}}$）分析求解．<br>解答：（1）当两个电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联时，∵$I_{1}=I_{2}$，∴<img src=\"https://thumb.zyjl.cn/pic5/latex/19295.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/134422.png\">；∴$\\mathrm{R_{1}}$：$R_{2}=U_{1}$：$U_{2}=3$：5<br>（2）当两个电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联时，∵$U_{1}=U_{2}$，∴$I_{1}R_{1}=I_{2}R_{2}$，∴$\\mathrm{I_{1}}$：$I_{2}=R_{2}$：$R_{1}=5$：3；<br>故答案为：5：3．<br>点评：并联电路中的电压和电流特点是解决并联电路的基本方法，应熟练应用",
+  "answerIsImage": false,
+  "stemText": "将电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联后接入电路时，电压之比$\\mathrm{U_{1}}$：$U_{2}=3$：5；现将它们并联后接入电路，则电流之比$\\mathrm{I_{1}}$；$I_{2}=$________．",
+  "answerText": "5：3 分析：利用串联电路的分压关系（$\\mathrm{U_{1}}$：$U_{2}=R_{1}$：$\\mathrm{R_{2}}$）和并联电路的分流关系（$\\mathrm{I_{1}}$：$I_{2}=R_{2}$：$\\mathrm{R_{1}}$）分析求解．\n解答：（1）当两个电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联时，∵$I_{1}=I_{2}$，∴[图]$=$[图]；∴$\\mathrm{R_{1}}$：$R_{2}=U_{1}$：$U_{2}=3$：5\n（2）当两个电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联时，∵$U_{1}=U_{2}$，∴$I_{1}R_{1}=I_{2}R_{2}$，∴$\\mathrm{I_{1}}$：$I_{2}=R_{2}$：$R_{1}=5$：3；\n故答案为：5：3．\n点评：并联电路中的电压和电流特点是解决并联电路的基本方法，应熟练应用",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19295.png",
+      "local": "images/c5/c550b0a96eaa82fa20d3accc56759a88d74718a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134422.png",
+      "local": "images/11/11c73f055b0775936e6edc539d5a090592453941.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c2d4f1d5db5e0dd4260c08e7e3203f7a",
+  "textHash": "edf0394740dcae638e6a",
+  "crawledAt": "2026-12-12T09:15:29.280Z"
+}

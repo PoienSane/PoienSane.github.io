@@ -1,0 +1,73 @@
+{
+  "id": "c8075c7dd3c9278e2ffe9a0a0ee8ac4b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年江苏省南京市鼓楼区中考一模物理试卷（带解析）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>在图1所示的电路中，电源电压保持6伏不变，<i> R</i>$_{1}$的阻值为10欧。闭合电键S，电压表的示数如图2所示。<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/e5/6/1mbi04.png\"><br>⑴ 求通过电阻<i>R</i>$_{1}$的电流。<br>⑵ 求电阻<i>R</i>$_{2}$的阻值。<br>⑶ 现有阻值分别为2欧、10欧、50欧、100欧的四个定值电阻，请选择其中一个定值电阻替换电路中的电阻<i>R</i>$_{2}$，要求：电压表选择合适的量程后，闭合闭合开关S，能使电压表指针偏离到图所示电压的一半。<br>请判断：所提供的四个定值电阻是否符合要求，若有符合，请具体说明是___________电阻，并指出电压表所选用的量程；若不符合，请说明理由。</p>",
+  "options": [],
+  "answer": "<i>（1）$0.2\\,\\mathrm{A}$（2）$20\\,\\mathrm{\\Omega }$（3）$2\\,\\mathrm{\\Omega }$和$50\\,\\mathrm{\\Omega }$符合要求</i></p> <p>解析<i>试题分析：⑴∵电源电压为6伏，<i> R</i>$_{1}$与<i>R</i>$_{2}$串联，且电压表并联在<i>R</i>$_{1}$两端<br>∴电压表示数为2伏，即<i>R</i>$_{1}$两端电压<i>U</i>$_{1}$为2伏 1分<br>∴<i>I</i>$_{1}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/81/a/1w4cf4.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/e0/2/qfcnr1.png\">＝0.2安 2分<br>⑵∴<i>I</i>$_{2}$＝<i>I</i>$_{1}$＝0.2安<br>∴<i>U</i>$_{2}$＝<i>U</i>$_{\\text{总}}-$<i>U</i>$_{1}$＝6伏-2伏＝4伏 1分<br>∴<i>R</i>$_{2}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/7b/0/iku2d1.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/32/2/1ovbu2.png\">＝20欧 2分<br>⑶若电压表量程不换时，电压表指针偏离零刻度线的角度是原来的一半，则<i>U</i>$_{1}$<i>′</i>为1伏 <br>∴<i>I</i>$_{1}$<i>′</i>＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/c1/9/1uj003.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/7f/5/1zxnb4.png\">＝0.1安<br>∴<i>I</i>$_{2}$<i>′</i>＝<i>I</i>$_{1}$<i>′</i>＝0.1安<br>∴<i>U</i>$_{2}$<i>′</i>＝<i>U</i>$_{\\text{总}}-$<i>U</i>$_{1}$′＝6伏-1伏＝5伏<br>∴<i>R</i>$_{2}$<i>′</i>＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d8/d/1cpsy3.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/99/e/83kix1.png\">＝50欧 1分<br>若电压表量程更换时，电压表指针偏离零刻度线的角度是原来的一半，则<i>U</i>$_{1}$<i>′</i>为5伏 <br>∴<i>I</i>$_{1}$<i>′</i>＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/c1/9/1uj003.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d9/b/i0m0a1.png\">＝0.5安<br>∴<i>I</i>$_{2}$<i>′</i>＝<i>I</i>$_{1}$<i>′</i>＝0.5安<br>∴<i>U</i>$_{2}$<i>′</i>＝<i>U</i>$_{\\text{总}}-$<i>U</i>$_{1}$′＝6伏-5伏＝1伏<br>∴<i>R</i>$_{2}$<i>′</i>＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d8/d/1cpsy3.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/71/4/0dtnk.png\">＝2欧 1分<br>因此，在所提供的四个定值电阻中有两个电阻符合要求，<br>它们是2欧和50欧。<br>考点：欧姆定律的应用；串联电路的电压、电流特征．<br>点评：关键是欧姆定律和串联电路特征的灵活运用，第3问中看似较难，实则能分析清楚题意，分解为若干个小题进行解题，其实物理题大多都这样，所以注意练习，注重方法的掌握。</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图1所示的电路中，电源电压保持6伏不变， R$_{1}$的阻值为10欧。闭合电键S，电压表的示数如图2所示。\n[图]\n⑴ 求通过电阻R$_{1}$的电流。\n⑵ 求电阻R$_{2}$的阻值。\n⑶ 现有阻值分别为2欧、10欧、50欧、100欧的四个定值电阻，请选择其中一个定值电阻替换电路中的电阻R$_{2}$，要求：电压表选择合适的量程后，闭合闭合开关S，能使电压表指针偏离到图所示电压的一半。\n请判断：所提供的四个定值电阻是否符合要求，若有符合，请具体说明是___________电阻，并指出电压表所选用的量程；若不符合，请说明理由。",
+  "answerText": "（1）$0.2\\,\\mathrm{A}$（2）$20\\,\\mathrm{\\Omega }$（3）$2\\,\\mathrm{\\Omega }$和$50\\,\\mathrm{\\Omega }$符合要求\n 解析试题分析：⑴∵电源电压为6伏， R$_{1}$与R$_{2}$串联，且电压表并联在R$_{1}$两端\n∴电压表示数为2伏，即R$_{1}$两端电压U$_{1}$为2伏 1分\n∴I$_{1}$＝[图]＝[图]＝0.2安 2分\n⑵∴I$_{2}$＝I$_{1}$＝0.2安\n∴U$_{2}$＝U$_{\\text{总}}-$U$_{1}$＝6伏-2伏＝4伏 1分\n∴R$_{2}$＝[图]＝[图]＝20欧 2分\n⑶若电压表量程不换时，电压表指针偏离零刻度线的角度是原来的一半，则U$_{1}$′为1伏 \n∴I$_{1}$′＝[图]＝[图]＝0.1安\n∴I$_{2}$′＝I$_{1}$′＝0.1安\n∴U$_{2}$′＝U$_{\\text{总}}-$U$_{1}$′＝6伏-1伏＝5伏\n∴R$_{2}$′＝[图]＝[图]＝50欧 1分\n若电压表量程更换时，电压表指针偏离零刻度线的角度是原来的一半，则U$_{1}$′为5伏 \n∴I$_{1}$′＝[图]＝[图]＝0.5安\n∴I$_{2}$′＝I$_{1}$′＝0.5安\n∴U$_{2}$′＝U$_{\\text{总}}-$U$_{1}$′＝6伏-5伏＝1伏\n∴R$_{2}$′＝[图]＝[图]＝2欧 1分\n因此，在所提供的四个定值电阻中有两个电阻符合要求，\n它们是2欧和50欧。\n考点：欧姆定律的应用；串联电路的电压、电流特征．\n点评：关键是欧姆定律和串联电路特征的灵活运用，第3问中看似较难，实则能分析清楚题意，分解为若干个小题进行解题，其实物理题大多都这样，所以注意练习，注重方法的掌握。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/e5/6/1mbi04.png",
+      "local": "images/da/da57fd6da1114eb96b63f8c102b7ecd3e6843411.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/81/a/1w4cf4.png",
+      "local": "images/b2/b2f37fa7405ce65788eefb380a242acbab040117.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/e0/2/qfcnr1.png",
+      "local": "images/01/01b9c536f1bf5766ce9fff0d1c05db173eed410c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/7b/0/iku2d1.png",
+      "local": "images/c1/c12ff7b72833f1f45c980792e31d79345d62b046.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/32/2/1ovbu2.png",
+      "local": "images/17/17ad0090d605a8843b15a9c147bccf09e2e8ce6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/c1/9/1uj003.png",
+      "local": "images/fd/fd0221de7570f1df9d8fbf81150080997fd5a820.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/7f/5/1zxnb4.png",
+      "local": "images/2f/2f3069395de89cc43f1d0232e1bea362b4c4cb5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d8/d/1cpsy3.png",
+      "local": "images/f3/f380551c905bdd39372f58036ff7a1e83e723f46.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/99/e/83kix1.png",
+      "local": "images/83/83ae3c247ee15615389b3b32596b6f91bef95569.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d9/b/i0m0a1.png",
+      "local": "images/60/608aaeffe0e39c02dbf95c6d252659b7d3e48fe1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/71/4/0dtnk.png",
+      "local": "images/95/95c1bc96c3bc68c477cf6d32f6000d2a0f8587b9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c8075c7dd3c9278e2ffe9a0a0ee8ac4b",
+  "textHash": "df139dc21756ecff4e2f",
+  "crawledAt": "2026-12-12T09:58:08.749Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "6d2f6a01d08e69706f61f06c01fc0efb",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>图甲是由PTC新型的半导体陶瓷材料制成的陶瓷电热水壶，它有一个人为设定温度，当它的温度低于设定温度时，其电阻值随温度升高而变小；当温度高于设定温度时，其电阻值随温度升高而变大．工作电路如图乙所示，R0是定值电阻，其阻值不受温度影响．RT是PTC的电阻，RT的电阻值与温度的关系如图丙所示．该电热水壶在RT设定温度状态工作时，电路消耗的总功率为$1100\\,\\mathrm{W}$． <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_ST/SYS201707191813119493455322_ST.001.png\" width=\"507\" height=\"140\"><br>（1）该电热水壶在设定温度状态工作时的电流是多大？R0的阻值为多少？<br>（2）当RT的温度为$130^\\circ\\mathrm{C}$时，电路中RT的实际功率为多少？</p>",
+  "options": [],
+  "answer": "<br>（1）解：当在设定温度状态工作时，连入电路的电阻$RT=34\\,\\mathrm{\\Omega }$，R0、RT串联</p><p>由$P=UI$可得：电流I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.002.png\" width=\"43\" height=\"32\" class=\"math-img\"> $=5\\,\\mathrm{A}$；</p><p>根据欧姆定律得电路总电阻$R_{\\text{总}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.003.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.004.png\" width=\"31\" height=\"32\" class=\"math-img\"> $=44\\,\\mathrm{\\Omega }$，</p><p>由串联电路的总电阻等于各电阻之和可得：</p><p>$R0=R$总﹣$RT=44\\,\\mathrm{\\Omega }$﹣$34\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$</p><p><br>（2）解：当RT的温度为$130^\\circ\\mathrm{C}$时，由图象可知，此时RT的阻值为$100\\,\\mathrm{\\Omega }$，</p><p>电路中的总电阻：R'总$=R0+R$'$T=10\\,\\mathrm{\\Omega }+100\\,\\mathrm{\\Omega }=110\\,\\mathrm{\\Omega }$，</p><p>电路中的电流：I′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.005.png\" width=\"23\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.006.png\" width=\"32\" height=\"32\" class=\"math-img\"> $=2\\,\\mathrm{A}$，</p><p>根据欧姆定律得：</p><p>RT两端的电压：U'$=I$'$\\times R$'$T=2\\,\\mathrm{A}\\times 100\\,\\mathrm{\\Omega }=200\\,\\mathrm{V}$，</p><p>RT的实际功率：P'$=U$'I'$=200\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=400\\,\\mathrm{W}$",
+  "analysis": "【解析】（1）从图象上可以看出，当在设定温度状态工作时，连入电路的电阻$RT=34\\,\\mathrm{\\Omega }$，R0、RT串联，根据$P=UI$求出电路中的电流，根据欧姆定律求出总电阻，根据串联电阻的特点求出R0的阻值．（2）当RT的温度为$130^\\circ\\mathrm{C}$时，由图象可知，此时RT的阻值为$100\\,\\mathrm{\\Omega }$，求出此时电路的总电阻，根据欧姆定律求出电路的电流，根据公式$U=IR$求出RT两端的电压，最后利用公式$P=UI$求出RT的实际功率．<br>【考点精析】利用欧姆定律及其应用和电功率的计算公式对题目进行判断即可得到答案，需要熟知欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）；计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R．</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是由PTC新型的半导体陶瓷材料制成的陶瓷电热水壶，它有一个人为设定温度，当它的温度低于设定温度时，其电阻值随温度升高而变小；当温度高于设定温度时，其电阻值随温度升高而变大．工作电路如图乙所示，R0是定值电阻，其阻值不受温度影响．RT是PTC的电阻，RT的电阻值与温度的关系如图丙所示．该电热水壶在RT设定温度状态工作时，电路消耗的总功率为$1100\\,\\mathrm{W}$． \n[图]\n（1）该电热水壶在设定温度状态工作时的电流是多大？R0的阻值为多少？\n（2）当RT的温度为$130^\\circ\\mathrm{C}$时，电路中RT的实际功率为多少？",
+  "answerText": "（1）解：当在设定温度状态工作时，连入电路的电阻$RT=34\\,\\mathrm{\\Omega }$，R0、RT串联\n由$P=UI$可得：电流I= [图] $=$ [图] $=5\\,\\mathrm{A}$；\n根据欧姆定律得电路总电阻$R_{\\text{总}}=$ [图] $=$ [图] $=44\\,\\mathrm{\\Omega }$，\n由串联电路的总电阻等于各电阻之和可得：\n$R0=R$总﹣$RT=44\\,\\mathrm{\\Omega }$﹣$34\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }$\n（2）解：当RT的温度为$130^\\circ\\mathrm{C}$时，由图象可知，此时RT的阻值为$100\\,\\mathrm{\\Omega }$，\n电路中的总电阻：R'总$=R0+R$'$T=10\\,\\mathrm{\\Omega }+100\\,\\mathrm{\\Omega }=110\\,\\mathrm{\\Omega }$，\n电路中的电流：I′$=$ [图] $=$ [图] $=2\\,\\mathrm{A}$，\n根据欧姆定律得：\nRT两端的电压：U'$=I$'$\\times R$'$T=2\\,\\mathrm{A}\\times 100\\,\\mathrm{\\Omega }=200\\,\\mathrm{V}$，\nRT的实际功率：P'$=U$'I'$=200\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=400\\,\\mathrm{W}$ 【解析】（1）从图象上可以看出，当在设定温度状态工作时，连入电路的电阻$RT=34\\,\\mathrm{\\Omega }$，R0、RT串联，根据$P=UI$求出电路中的电流，根据欧姆定律求出总电阻，根据串联电阻的特点求出R0的阻值．（2）当RT的温度为$130^\\circ\\mathrm{C}$时，由图象可知，此时RT的阻值为$100\\,\\mathrm{\\Omega }$，求出此时电路的总电阻，根据欧姆定律求出电路的电流，根据公式$U=IR$求出RT两端的电压，最后利用公式$P=UI$求出RT的实际功率．\n【考点精析】利用欧姆定律及其应用和电功率的计算公式对题目进行判断即可得到答案，需要熟知欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）；计算电功率公式：P $=W/t$ ；$P=UI$ ; 式中单位P→瓦(w)；W→焦；t→秒；U→伏（V）；I→安（A）计算电功率还可用公式：$P=I2R$和P= U2/R．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_ST/SYS201707191813119493455322_ST.001.png",
+      "local": "images/ca/cac7ea3b7bf600b7cbadd04a043537faafd98ef0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.001.png",
+      "local": "images/8b/8bc5da4b6ffb09ccb686210f5dfdca3a33c9ddde.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.002.png",
+      "local": "images/b1/b1b733cc907a0745bc82b6268d7d4f792023eab6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.003.png",
+      "local": "images/1c/1ca37729963b6ac00e0b125989f2cd25d475daf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.004.png",
+      "local": "images/33/3334c7fa27e61e99b3da749bb0c99a031634d568.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.005.png",
+      "local": "images/80/8089bb6fa36cc999c0b30925a36d851f3e7a225a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/18/9d3af5eb/SYS201707191813119493455322_DA/SYS201707191813119493455322_DA.006.png",
+      "local": "images/d8/d875237c843ef41dc35466589e07a98331eb68f5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6d2f6a01d08e69706f61f06c01fc0efb",
+  "textHash": "36e6ee57b92b30aa2098",
+  "crawledAt": "2026-12-12T09:28:14.160Z"
+}

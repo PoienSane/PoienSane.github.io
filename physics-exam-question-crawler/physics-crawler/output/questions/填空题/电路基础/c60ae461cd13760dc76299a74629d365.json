@@ -1,0 +1,37 @@
+{
+  "id": "c60ae461cd13760dc76299a74629d365",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52868434c8290.png\">如图所示，闭合开关后两电流表的示数$I_{\\text{甲}}=4I_{\\text{乙}}$，则通过$\\mathrm{L_{2}}$的电流$\\mathrm{I_{2}}$与通过$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$的比值为________． 若$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，则$I_{\\text{乙}}=$________ A．</p>",
+  "options": [],
+  "answer": "3：1 0.05",
+  "analysis": "分析：（1）掌握并联电路中的电流规律：干路电流等于各支路电流之和；<br>（2）对电路进行分析，确定电表所测量的电路，根据并联电路的电流规律进行分析．<br>解答：由图知，两灯泡并联，甲在干路上，测干路电流，乙测量通过$\\mathrm{L_{1}}$的电流；<br>∵$I_{\\text{甲}}=4I_{\\text{乙}}$，<br>∴$I2=I_{\\text{甲}}-I_{\\text{乙}}=3I_{\\text{乙}}$<br>则通过$\\mathrm{L_{2}}$的电流$\\mathrm{I_{2}}$与通过$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$的比值为3：1；<br>若$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，则$I_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">$I_{\\text{甲}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">$\\times 0.2\\,\\mathrm{A}=0.05\\,\\mathrm{A}$．<br>故答案为：3：1；0.05．<br>点评：此题考查了有关并联电路电流规律的应用，对电路进行分析，确定电流表所测的电路是解决此题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，闭合开关后两电流表的示数$I_{\\text{甲}}=4I_{\\text{乙}}$，则通过$\\mathrm{L_{2}}$的电流$\\mathrm{I_{2}}$与通过$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$的比值为________． 若$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，则$I_{\\text{乙}}=$________ A．",
+  "answerText": "3：1 0.05 分析：（1）掌握并联电路中的电流规律：干路电流等于各支路电流之和；\n（2）对电路进行分析，确定电表所测量的电路，根据并联电路的电流规律进行分析．\n解答：由图知，两灯泡并联，甲在干路上，测干路电流，乙测量通过$\\mathrm{L_{1}}$的电流；\n∵$I_{\\text{甲}}=4I_{\\text{乙}}$，\n∴$I2=I_{\\text{甲}}-I_{\\text{乙}}=3I_{\\text{乙}}$\n则通过$\\mathrm{L_{2}}$的电流$\\mathrm{I_{2}}$与通过$\\mathrm{L_{1}}$的电流$\\mathrm{I_{1}}$的比值为3：1；\n若$I_{\\text{甲}}=0.2\\,\\mathrm{A}$，则$I_{\\text{乙}}=$[图]$I_{\\text{甲}}=$[图]$\\times 0.2\\,\\mathrm{A}=0.05\\,\\mathrm{A}$．\n故答案为：3：1；0.05．\n点评：此题考查了有关并联电路电流规律的应用，对电路进行分析，确定电流表所测的电路是解决此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52868434c8290.png",
+      "local": "images/ee/ee8af78877c71b71506893edea26d74e5299a513.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/96.png",
+      "local": "images/98/98ff7d823fe0681d5419ab76c8c92c36441c8df8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c60ae461cd13760dc76299a74629d365",
+  "textHash": "4b307d298d2cbd2248ba",
+  "crawledAt": "2026-12-12T09:11:40.816Z"
+}

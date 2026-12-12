@@ -1,0 +1,37 @@
+{
+  "id": "929b6e283f6742c1458589913d528604",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年上海市浦东新区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "某导体两端的电压为3伏，通过的电流为0.3安，则10秒内通过它的电量为<u> </u>库，电流所做的功为<u> </u>焦．若把它接在6伏的电源两端，通过它的电流将<u> </u>（选填“变大”、“不变”或“变小”）．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知电流与通电时间，由$Q=It$可求出电荷量；",
+  "analysis": "（2）由$W=UIt$可求出电流所做的功；<br>（3）电阻不变，由I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181301200705105/SYS201311041813012007051013_DA/0.png\">可判断电流的变化．<br><em>解答：</em>解：（1）通电电荷量$Q=It=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=3\\,\\mathrm{C}$；<br>（2）电流做的功$W=UIt=3\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=9\\,\\mathrm{J}$；<br>（3）电阻R不变，电压U变大，由I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181301200705105/SYS201311041813012007051013_DA/1.png\">可知流过电阻的电流变大．<br>故答案为：3；9；变大．<br><em>点评：</em>本题考查了求电荷量、电功、判断电流的变化，是一道基础题；熟练掌握电流定义式的变形公式、功的公式、欧姆定律是正确解题的关键．",
+  "answerIsImage": false,
+  "stemText": "某导体两端的电压为3伏，通过的电流为0.3安，则10秒内通过它的电量为 库，电流所做的功为 焦．若把它接在6伏的电源两端，通过它的电流将 （选填“变大”、“不变”或“变小”）．",
+  "answerText": "分析：（1）已知电流与通电时间，由$Q=It$可求出电荷量； （2）由$W=UIt$可求出电流所做的功；\n（3）电阻不变，由I=[图]可判断电流的变化．\n解答：解：（1）通电电荷量$Q=It=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=3\\,\\mathrm{C}$；\n（2）电流做的功$W=UIt=3\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=9\\,\\mathrm{J}$；\n（3）电阻R不变，电压U变大，由I=[图]可知流过电阻的电流变大．\n故答案为：3；9；变大．\n点评：本题考查了求电荷量、电功、判断电流的变化，是一道基础题；熟练掌握电流定义式的变形公式、功的公式、欧姆定律是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181301200705105/SYS201311041813012007051013_DA/0.png",
+      "local": "images/b7/b79e015e5b392349a543acff9af0b9f51680b4ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181301200705105/SYS201311041813012007051013_DA/1.png",
+      "local": "images/d6/d6de4c152486b7fccd4980fb25a4a71be8594cdc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_929b6e283f6742c1458589913d528604",
+  "textHash": "3c52ebc9453e189a783e",
+  "crawledAt": "2026-12-12T09:22:33.091Z"
+}

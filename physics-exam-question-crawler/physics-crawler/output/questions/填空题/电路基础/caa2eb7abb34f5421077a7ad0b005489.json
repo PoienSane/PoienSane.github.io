@@ -1,0 +1,33 @@
+{
+  "id": "caa2eb7abb34f5421077a7ad0b005489",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009年苏科版九年级（上）月考物理试卷（十二月）（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "现有一只工作电压是$2.5\\,\\mathrm{V}$，工作电流是$0.5\\,\\mathrm{A}$的小灯泡．要使它能正常工作，应该<u> </u>阻值是<u> </u>$\\Omega$的电阻，才能接在电压为$6\\,\\mathrm{V}$的电池组两端．",
+  "options": [],
+  "answer": "<em>分析：</em>要使灯正常工作，需串联一个电阻分压（$6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$），再利用串联电路的分压关系求待串电阻．<br><em>解答：</em>解：∵灯L和电阻R串联<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175421354096374/SYS201311041754213540963018_DA/0.png\"><br>∴$R=7\\,\\mathrm{\\Omega }$<br>故答案为：串联，7<br><em>点评：</em>掌握方法：当提供电源电压高于用电器的额定电压时，不能直接接入，需要串联一个电阻去分担那部分电压．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "现有一只工作电压是$2.5\\,\\mathrm{V}$，工作电流是$0.5\\,\\mathrm{A}$的小灯泡．要使它能正常工作，应该 阻值是 $\\Omega$的电阻，才能接在电压为$6\\,\\mathrm{V}$的电池组两端．",
+  "answerText": "分析：要使灯正常工作，需串联一个电阻分压（$6\\,\\mathrm{V}-2.5\\,\\mathrm{V}=3.5\\,\\mathrm{V}$），再利用串联电路的分压关系求待串电阻．\n解答：解：∵灯L和电阻R串联\n∴[图]\n∴$R=7\\,\\mathrm{\\Omega }$\n故答案为：串联，7\n点评：掌握方法：当提供电源电压高于用电器的额定电压时，不能直接接入，需要串联一个电阻去分担那部分电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175421354096374/SYS201311041754213540963018_DA/0.png",
+      "local": "images/2d/2d0e4b46e220e15a9b2a0e4f167fc5019bf93a17.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_caa2eb7abb34f5421077a7ad0b005489",
+  "textHash": "ab995984bb03aa2ff955",
+  "crawledAt": "2026-12-12T09:41:54.142Z"
+}

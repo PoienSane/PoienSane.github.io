@@ -1,0 +1,77 @@
+{
+  "id": "024216988b9fc3c37d024966b6cd4181",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小王同学在科技创新活动中设计了一个可以测量金属滑片旋转角度的电路．如图所示，把电阻丝EF弯成半圆形（电阻丝的电阻与其长度成正比），O为圆心，OP为一能够绕圆心O转动的金属滑片，P与EF接触良好．如图所示，A为电流表（可选择A1：量程为$100\\,\\mathrm{mA}$、内阻$r1=4\\,\\mathrm{\\Omega }$或A2：量程为$20\\,\\mathrm{mA}$、内阻$r2=18\\,\\mathrm{\\Omega }$）；R为滑动变阻器，阻值变化范围为0～$100\\,\\mathrm{\\Omega }$，保护电阻$R0=40\\,\\mathrm{\\Omega }$，理想电源电压$U=1.5\\,\\mathrm{V}$不变，电流表可看成一个能显示通过自身电流大小的定值电阻． </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_ST/SYS201905080912070466132782_ST.001.png\" width=\"286\" height=\"137\"></p><p>选择合适的电流表，把E、O两个接线柱分别与M、N相接，为了从电流表上直接读出OP的旋转角度．请完成以下内容： </p><p>（1）连接好电路后，将OP转到E端，闭合开关S，再调节滑动变阻器R使电流表示数为最大刻度值，此时电流表指针所指位置处标注的读数是0度．则电流表应选择________（选填“A1”或“A2”） </p><p>（2）保持滑动变阻器滑片位置不变，把OP转到F端，电流表的示数为$7.5\\,\\mathrm{mA}$，此时电流表指针所指的位置处标注的读数是180度，则电流表最大刻度的一半处应标注的读数是________度；电流表刻度值为________ mA处，应标注的读数是36度． </p><p>（3）在完成其它标注后，小王同学发现表盘新的 刻度值不均匀，为帮她解决这个问题，同学们用理想电压表设计了如下四个改进的电路，其中可行的两个是________． </p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_ST/SYS201905080912070466132782_ST.002.png\" width=\"417\" height=\"118\"></p>",
+  "options": [],
+  "answer": "A210815AB",
+  "analysis": "【解析】</p><p>（1）把E、O两个接线柱分别与M、N相接，将OP转到E端时，电阻丝EF接入电路中的电阻为零，调节滑动变阻器R使电流表示数为最大刻度值，若电流表选择A1，则电路中的最大电流I＝$100\\,\\mathrm{mA}$＝$0.1\\,\\mathrm{A}$，由I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.001.png\" width=\"10\" height=\"33\" class=\"math-img\">可得，电路中的最小总电阻：R最小＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.002.png\" width=\"69\" height=\"35\" class=\"math-img\">＝$15\\,\\mathrm{\\Omega }&lt;40\\,\\mathrm{\\Omega }$，不符合题意，所以，电流表应选择A2；（2）把E、O两个接线柱分别与M、N相接，将OP转到E端时，由电流表A2的量程可知，电路中的最大电流I＝$20\\,\\mathrm{mA}$＝$0.02\\,\\mathrm{A}$，此时电路的最小总电阻即R0、电流表和R的总电阻：R最小＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.003.png\" width=\"76\" height=\"35\" class=\"math-img\">＝$75\\,\\mathrm{\\Omega }$，保持滑动变阻器滑片位置不变，把OP转到F端时，电路中的电流I1＝$7.5\\,\\mathrm{mA}$＝$0.0075\\,\\mathrm{A}$，此时电路中的总电阻：R总1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.004.png\" width=\"76\" height=\"35\" class=\"math-img\">＝$200\\,\\mathrm{\\Omega }$，因串联电路中总电阻等于各分电阻之和，所以，电阻丝EF的阻值：REF＝R总1<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.005.png\" width=\"19\" height=\"19\" class=\"math-img\">R最小＝$200\\,\\mathrm{\\Omega }$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.005.png\" width=\"19\" height=\"19\" class=\"math-img\">$75\\,\\mathrm{\\Omega }$＝$125\\,\\mathrm{\\Omega }$，电流表最大刻度的一半处，电路中的电流I2＝$10\\,\\mathrm{mA}$＝$0.01\\,\\mathrm{A}$，电路中的总电阻：R总2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.006.png\" width=\"62\" height=\"35\" class=\"math-img\">＝$150\\,\\mathrm{\\Omega }$，电阻丝EF接入电路中的电阻：REF′＝R总2<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.005.png\" width=\"19\" height=\"19\" class=\"math-img\">R最小＝$150\\,\\mathrm{\\Omega }-75\\,\\mathrm{\\Omega }$＝$75\\,\\mathrm{\\Omega }$，则电流表最大刻度的一半处应标注的读数是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.007.png\" width=\"32\" height=\"33\" class=\"math-img\">$\\times 180^\\circ$＝$108^\\circ$；标注的读数是36度时，电阻丝EF接入电路中的电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.008.png\" width=\"28\" height=\"33\" class=\"math-img\">$\\times 125\\,\\mathrm{\\Omega }$＝$25\\,\\mathrm{\\Omega }$，电流表刻度值I3＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.009.png\" width=\"144\" height=\"35\" class=\"math-img\">＝$0.015\\,\\mathrm{A}$＝$15\\,\\mathrm{mA}$；（3）A．电阻丝EF全部接入电路中，整个电路的总电阻不变，电路中的电流不变，由UEP＝IREP可知，UEP与REP成正比，REP与EP的长度成正比，长度与角度成正比，所以电压表的示数与角度成正比，故A符合题意；B．电阻丝EF全部接入电路中，整个电路的总电阻不变，电路中的电流不变，由UEP＝U<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.005.png\" width=\"19\" height=\"19\" class=\"math-img\">IREP可知，UEP与REP成正比，REP与EP的长度成正比，长度与角度成正比，所以电压表的示数与角度成正比，故B符合题意；C．由UEP＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.010.png\" width=\"65\" height=\"35\" class=\"math-img\">REP可知，UEP与REP不成正比，则UEP与EP的长度不成正比，故C不符合题意；D．由UEP＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.010.png\" width=\"65\" height=\"35\" class=\"math-img\">R1可知，UEP与REP不成正比，则UEP与EP的长度不成正比，故D不符合题意．故选AB．</p>",
+  "answerIsImage": false,
+  "stemText": "小王同学在科技创新活动中设计了一个可以测量金属滑片旋转角度的电路．如图所示，把电阻丝EF弯成半圆形（电阻丝的电阻与其长度成正比），O为圆心，OP为一能够绕圆心O转动的金属滑片，P与EF接触良好．如图所示，A为电流表（可选择A1：量程为$100\\,\\mathrm{mA}$、内阻$r1=4\\,\\mathrm{\\Omega }$或A2：量程为$20\\,\\mathrm{mA}$、内阻$r2=18\\,\\mathrm{\\Omega }$）；R为滑动变阻器，阻值变化范围为0～$100\\,\\mathrm{\\Omega }$，保护电阻$R0=40\\,\\mathrm{\\Omega }$，理想电源电压$U=1.5\\,\\mathrm{V}$不变，电流表可看成一个能显示通过自身电流大小的定值电阻． \n[图]\n选择合适的电流表，把E、O两个接线柱分别与M、N相接，为了从电流表上直接读出OP的旋转角度．请完成以下内容： \n（1）连接好电路后，将OP转到E端，闭合开关S，再调节滑动变阻器R使电流表示数为最大刻度值，此时电流表指针所指位置处标注的读数是0度．则电流表应选择________（选填“A1”或“A2”） \n（2）保持滑动变阻器滑片位置不变，把OP转到F端，电流表的示数为$7.5\\,\\mathrm{mA}$，此时电流表指针所指的位置处标注的读数是180度，则电流表最大刻度的一半处应标注的读数是________度；电流表刻度值为________ mA处，应标注的读数是36度． \n（3）在完成其它标注后，小王同学发现表盘新的 刻度值不均匀，为帮她解决这个问题，同学们用理想电压表设计了如下四个改进的电路，其中可行的两个是________． \n[图]",
+  "answerText": "A210815AB 【解析】\n（1）把E、O两个接线柱分别与M、N相接，将OP转到E端时，电阻丝EF接入电路中的电阻为零，调节滑动变阻器R使电流表示数为最大刻度值，若电流表选择A1，则电路中的最大电流I＝$100\\,\\mathrm{mA}$＝$0.1\\,\\mathrm{A}$，由I＝[图]可得，电路中的最小总电阻：R最小＝[图]＝$15\\,\\mathrm{\\Omega }<40\\,\\mathrm{\\Omega }$，不符合题意，所以，电流表应选择A2；（2）把E、O两个接线柱分别与M、N相接，将OP转到E端时，由电流表A2的量程可知，电路中的最大电流I＝$20\\,\\mathrm{mA}$＝$0.02\\,\\mathrm{A}$，此时电路的最小总电阻即R0、电流表和R的总电阻：R最小＝[图]＝$75\\,\\mathrm{\\Omega }$，保持滑动变阻器滑片位置不变，把OP转到F端时，电路中的电流I1＝$7.5\\,\\mathrm{mA}$＝$0.0075\\,\\mathrm{A}$，此时电路中的总电阻：R总1＝[图]＝$200\\,\\mathrm{\\Omega }$，因串联电路中总电阻等于各分电阻之和，所以，电阻丝EF的阻值：REF＝R总1[图]R最小＝$200\\,\\mathrm{\\Omega }$[图]$75\\,\\mathrm{\\Omega }$＝$125\\,\\mathrm{\\Omega }$，电流表最大刻度的一半处，电路中的电流I2＝$10\\,\\mathrm{mA}$＝$0.01\\,\\mathrm{A}$，电路中的总电阻：R总2＝[图]＝$150\\,\\mathrm{\\Omega }$，电阻丝EF接入电路中的电阻：REF′＝R总2[图]R最小＝$150\\,\\mathrm{\\Omega }-75\\,\\mathrm{\\Omega }$＝$75\\,\\mathrm{\\Omega }$，则电流表最大刻度的一半处应标注的读数是[图]$\\times 180^\\circ$＝$108^\\circ$；标注的读数是36度时，电阻丝EF接入电路中的电阻[图]$\\times 125\\,\\mathrm{\\Omega }$＝$25\\,\\mathrm{\\Omega }$，电流表刻度值I3＝[图]＝$0.015\\,\\mathrm{A}$＝$15\\,\\mathrm{mA}$；（3）A．电阻丝EF全部接入电路中，整个电路的总电阻不变，电路中的电流不变，由UEP＝IREP可知，UEP与REP成正比，REP与EP的长度成正比，长度与角度成正比，所以电压表的示数与角度成正比，故A符合题意；B．电阻丝EF全部接入电路中，整个电路的总电阻不变，电路中的电流不变，由UEP＝U[图]IREP可知，UEP与REP成正比，REP与EP的长度成正比，长度与角度成正比，所以电压表的示数与角度成正比，故B符合题意；C．由UEP＝[图]REP可知，UEP与REP不成正比，则UEP与EP的长度不成正比，故C不符合题意；D．由UEP＝[图]R1可知，UEP与REP不成正比，则UEP与EP的长度不成正比，故D不符合题意．故选AB．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_ST/SYS201905080912070466132782_ST.001.png",
+      "local": "images/97/97fe2611647c9d62332325b081be1b24a81f967e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_ST/SYS201905080912070466132782_ST.002.png",
+      "local": "images/64/645160ac42eaccf534ad551b942ef6cf0b564d0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.001.png",
+      "local": "images/38/389ccf20c34a0bd04fcf3f2d77df8fad2a44b764.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.002.png",
+      "local": "images/39/393d617b8649a709aede5983008bf598b271f2d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.003.png",
+      "local": "images/9c/9cf5f2e5477c067e5cbee967376af27226748f20.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.004.png",
+      "local": "images/fc/fc0d0716f7b234cf1de9e56fcaf2d8bb02c6f969.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.005.png",
+      "local": "images/af/af78de71352f6ffa7f422f6530ef63b9073575c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.006.png",
+      "local": "images/e7/e72fc27d44eb29391fa48138883568dca2f4527e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.007.png",
+      "local": "images/71/7162af2d13a1db5a8a3352dcbbd68ed3bb30e2a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.008.png",
+      "local": "images/05/05d60e594c298ceb6ea5764690461da9af3560da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.009.png",
+      "local": "images/c7/c72327cf4bc75dd08cc67b368217036f0b3d891a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/08/09/886b4aee/SYS201905080912070466132782_DA/SYS201905080912070466132782_DA.010.png",
+      "local": "images/f3/f3bd7883a9e418ff9eec795b166cc6fcbe7d144e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_024216988b9fc3c37d024966b6cd4181",
+  "textHash": "e2527a2700b15076866c",
+  "crawledAt": "2026-12-12T08:59:51.383Z"
+}

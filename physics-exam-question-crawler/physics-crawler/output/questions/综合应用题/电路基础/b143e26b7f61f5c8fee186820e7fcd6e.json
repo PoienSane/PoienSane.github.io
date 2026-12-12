@@ -1,0 +1,33 @@
+{
+  "id": "b143e26b7f61f5c8fee186820e7fcd6e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．如图甲为新型电饭锅，它采用“聪明火”技术，智能化地控制食物在不同时间段的温度，以得到最佳的营养和口感，其简化电路如图乙所示，其中$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝，S是电源开关，$\\mathrm{S_{1}}$是自动控制开关．煮饭时，把电饭锅接入$220\\,\\mathrm{V}$电路中，在电饭锅工作的$30\\,\\mathrm{min}$内，电路中总电流随时间变化的图象如图丙所示．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201704/178/77c31ea3.png\"><br>求：（1）S和$\\mathrm{S_{1}}$都闭合时，电饭锅的电功率是多少瓦？<br>（2）$\\mathrm{R_{1}}$的电阻值是多少？<br>（3）在电饭锅工作的$30\\,\\mathrm{min}$内，消耗的电能是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）S和$\\mathrm{S_{1}}$都闭合时，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联；电路中电流最大，由乙图可知此时电流值，则利用$P=UI$求出功率；<br>（2）开关$\\mathrm{S_{1}}$断开时，电路中只有$\\mathrm{R_{1}}$工作，由乙图可知通过$\\mathrm{R_{1}}$的电流值，然后根据欧姆定律即可求出$\\mathrm{R_{1}}$的阻值；<br>（3）利用$P=UI$求出只有$\\mathrm{R_{1}}$工作时功率；由乙图可知：$30\\,\\mathrm{min}$内两种情况下各自的工作时间，利用$W=Pt$分别求出两种情况下各自消耗的电能，最后求其和即可．</p><p><b>解答</b> 解：<br>（1）由图示电路图可知，S和$\\mathrm{S_{1}}$都闭合时，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，此时总电流最大，<br>由图丙所示图象可知，两电阻并联时电路电流：$I=3\\,\\mathrm{A}$，<br>则此时电饭锅的电功率：$P=UI=220\\,\\mathrm{V}\\times 3\\,\\mathrm{A}=660\\,\\mathrm{W}$；<br>（2）开关$\\mathrm{S_{1}}$断开时，电路中只有$\\mathrm{R_{1}}$工作，由丙图可知，通过$\\mathrm{R_{1}}$的电流值$I_{1}=2\\,\\mathrm{A}$，<br>由I=$\\frac{U}{R}$可知，电热丝$\\mathrm{R_{1}}$的阻值：<br>$R_{1}=\\frac{U}{{I}_{1}}=\\frac{220V}{2A}=110\\,\\mathrm{\\Omega }$；<br>（3）只有$\\mathrm{R_{1}}$工作时，电饭锅的功率$P_{1}=UI_{1}=220\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=440\\,\\mathrm{W}$；<br>由丙图可知：t′$=10\\,\\mathrm{min}+$（$20\\,\\mathrm{min}-15\\,\\mathrm{min}$）$=15\\,\\mathrm{min}=900\\,\\mathrm{s}$，<br>t″$=$（$15\\,\\mathrm{min}-10\\,\\mathrm{min}$）+（$30\\,\\mathrm{min}-20\\,\\mathrm{min}$）$=15\\,\\mathrm{min}=900\\,\\mathrm{s}$，<br>则W′$=P_{max}\\,\\mathrm{t}$′$=660\\,\\mathrm{W}\\times 900\\,\\mathrm{s}=5.94\\times 10^{5}\\,\\mathrm{J}$，<br>W″$=P_{1}\\,\\mathrm{t}$″$=440\\,\\mathrm{W}\\times 900\\,\\mathrm{s}=3.96\\times 10^{5}\\,\\mathrm{J}$，<br>在电饭锅工作的$30\\,\\mathrm{min}$内，消耗的电能：$W=W$'+W''$=5.94\\times 10^{5}\\,\\mathrm{J}+3.96\\times 10^{5}\\,\\mathrm{J}=9.9\\times 10^{5}\\,\\mathrm{J}$．<br>答：（1）S和$\\mathrm{S_{1}}$都闭合时，电饭锅的电功率是$660\\,\\mathrm{W}$；<br>（2）$\\mathrm{R_{1}}$的电阻值是$110\\,\\mathrm{\\Omega }$'；<br>（3）在电饭锅工作的$30\\,\\mathrm{min}$内，消耗的电能是$9.9\\times 10^{5}\\,\\mathrm{J}$．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律、电功率公式、电热公式的综合应用，分析电路结构得出两种状态下对应的电流值是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．如图甲为新型电饭锅，它采用“聪明火”技术，智能化地控制食物在不同时间段的温度，以得到最佳的营养和口感，其简化电路如图乙所示，其中$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝，S是电源开关，$\\mathrm{S_{1}}$是自动控制开关．煮饭时，把电饭锅接入$220\\,\\mathrm{V}$电路中，在电饭锅工作的$30\\,\\mathrm{min}$内，电路中总电流随时间变化的图象如图丙所示．\n[图]\n求：（1）S和$\\mathrm{S_{1}}$都闭合时，电饭锅的电功率是多少瓦？\n（2）$\\mathrm{R_{1}}$的电阻值是多少？\n（3）在电饭锅工作的$30\\,\\mathrm{min}$内，消耗的电能是多少？",
+  "answerText": "分析 （1）S和$\\mathrm{S_{1}}$都闭合时，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联；电路中电流最大，由乙图可知此时电流值，则利用$P=UI$求出功率；\n（2）开关$\\mathrm{S_{1}}$断开时，电路中只有$\\mathrm{R_{1}}$工作，由乙图可知通过$\\mathrm{R_{1}}$的电流值，然后根据欧姆定律即可求出$\\mathrm{R_{1}}$的阻值；\n（3）利用$P=UI$求出只有$\\mathrm{R_{1}}$工作时功率；由乙图可知：$30\\,\\mathrm{min}$内两种情况下各自的工作时间，利用$W=Pt$分别求出两种情况下各自消耗的电能，最后求其和即可．\n解答 解：\n（1）由图示电路图可知，S和$\\mathrm{S_{1}}$都闭合时，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，此时总电流最大，\n由图丙所示图象可知，两电阻并联时电路电流：$I=3\\,\\mathrm{A}$，\n则此时电饭锅的电功率：$P=UI=220\\,\\mathrm{V}\\times 3\\,\\mathrm{A}=660\\,\\mathrm{W}$；\n（2）开关$\\mathrm{S_{1}}$断开时，电路中只有$\\mathrm{R_{1}}$工作，由丙图可知，通过$\\mathrm{R_{1}}$的电流值$I_{1}=2\\,\\mathrm{A}$，\n由I=$\\frac{U}{R}$可知，电热丝$\\mathrm{R_{1}}$的阻值：\n$R_{1}=\\frac{U}{{I}_{1}}=\\frac{220V}{2A}=110\\,\\mathrm{\\Omega }$；\n（3）只有$\\mathrm{R_{1}}$工作时，电饭锅的功率$P_{1}=UI_{1}=220\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=440\\,\\mathrm{W}$；\n由丙图可知：t′$=10\\,\\mathrm{min}+$（$20\\,\\mathrm{min}-15\\,\\mathrm{min}$）$=15\\,\\mathrm{min}=900\\,\\mathrm{s}$，\nt″$=$（$15\\,\\mathrm{min}-10\\,\\mathrm{min}$）+（$30\\,\\mathrm{min}-20\\,\\mathrm{min}$）$=15\\,\\mathrm{min}=900\\,\\mathrm{s}$，\n则W′$=P_{max}\\,\\mathrm{t}$′$=660\\,\\mathrm{W}\\times 900\\,\\mathrm{s}=5.94\\times 10^{5}\\,\\mathrm{J}$，\nW″$=P_{1}\\,\\mathrm{t}$″$=440\\,\\mathrm{W}\\times 900\\,\\mathrm{s}=3.96\\times 10^{5}\\,\\mathrm{J}$，\n在电饭锅工作的$30\\,\\mathrm{min}$内，消耗的电能：$W=W$'+W''$=5.94\\times 10^{5}\\,\\mathrm{J}+3.96\\times 10^{5}\\,\\mathrm{J}=9.9\\times 10^{5}\\,\\mathrm{J}$．\n答：（1）S和$\\mathrm{S_{1}}$都闭合时，电饭锅的电功率是$660\\,\\mathrm{W}$；\n（2）$\\mathrm{R_{1}}$的电阻值是$110\\,\\mathrm{\\Omega }$'；\n（3）在电饭锅工作的$30\\,\\mathrm{min}$内，消耗的电能是$9.9\\times 10^{5}\\,\\mathrm{J}$．\n点评 本题考查了并联电路的特点和欧姆定律、电功率公式、电热公式的综合应用，分析电路结构得出两种状态下对应的电流值是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201704/178/77c31ea3.png",
+      "local": "images/82/82552a79887e83eb936945d7b571e2e218f04e06.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 58,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b143e26b7f61f5c8fee186820e7fcd6e",
+  "textHash": "a7702c50e9dfe91cd719",
+  "crawledAt": "2026-12-12T09:19:26.101Z"
+}

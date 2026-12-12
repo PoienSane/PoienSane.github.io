@@ -1,0 +1,33 @@
+{
+  "id": "152d6bcbe95034c259d64b6b4532cf96",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/16/41cb702d.png\">（2013?沈阳一模）如图所示电路中，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，滑动变阻器最大阻值$R_{1}=12\\,\\mathrm{\\Omega }$，先闭合$\\mathrm{S_{1}}$，将滑动变阻器滑片P滑至左端，此时灯泡L正常发光．问：<br>（1）电源电压是多大？灯泡L正常发光时的电阻是多大？<br>（2）再闭合$\\mathrm{S_{2}}$，电流表示数为$0.8\\,\\mathrm{A}$，此时$\\mathrm{R_{2}}$的电功率是多大？<br>（3）断开$\\mathrm{S_{2}}$，当滑片P滑至右端时，灯泡L的实际功率是多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）滑动变阻器连入电路的阻值为0，所以只有一个灯泡L连入电路，正常发光，则电源电压为6v，利用灯泡的功率为3w可求灯的电阻．<br>（2）$\\mathrm{R_{2}}$与灯L并联，先求灯泡的电流，利用并联电路的特点求出通过$\\mathrm{R_{2}}$的电流，再利用电功率公式计算；<br>（3）灯泡与滑动变阻器串联，先求出电路电流，再利用功率公式求实际功率</p><p><em>解答：</em>解：（1）由于灯L正常发光，所以$U=U_{\\text{额}}=6\\,\\mathrm{V}$，<br>所以灯泡电阻$RL=$<table><tbody><tr><td>U额2</td></tr><tr><td>p额</td></tr></tbody></table>$=$ <table><tbody><tr><td>(6v)2</td></tr><tr><td>3w</td></tr></tbody></table> $=12\\,\\mathrm{\\Omega }$，<br>（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，$\\mathrm{R_{2}}$与灯L并联，$I=0.8\\,\\mathrm{A}$<br>灯泡中的电流：$IL=$<table><tbody><tr><td>p额</td></tr><tr><td>U额</td></tr></tbody></table>$=$<table><tbody><tr><td>3w</td></tr><tr><td>6v</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>$\\mathrm{R_{2}}$中的电流$I_{2}=I-I_{L}=0.8\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，<br>$\\mathrm{R_{2}}$的电功率$P_{2}=U_{2}I_{2}=UI_{2}=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$，<br>（3）P滑到右端时，$\\mathrm{R_{1}}$与L串联<br>电路总电流：$I3=$<table><tbody><tr><td>U</td></tr><tr><td>R1+RL</td></tr></tbody></table>$=$<table><tbody><tr><td>6v</td></tr><tr><td>$24\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.25\\,\\mathrm{A}$，<br>灯泡实际功率$P_{\\text{实}}=I_{3}^{2}R_{L}=$（$0.25\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$．<br>答：（1）电源电压是6v，灯泡L正常发光时的电阻是$12\\,\\mathrm{\\Omega }$；（2）$\\mathrm{R_{2}}$的电功率是$1.8\\,\\mathrm{W}$；（3）灯泡L的实际功率是$0.75\\,\\mathrm{W}$．</p><p><em>点评：</em>滑动变阻器是初中学习的一个重点和难点，处理有关滑动变阻器问题，一般有三种情况：滑片在左端、中间、右端（或特殊值的点）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2013?沈阳一模）如图所示电路中，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，滑动变阻器最大阻值$R_{1}=12\\,\\mathrm{\\Omega }$，先闭合$\\mathrm{S_{1}}$，将滑动变阻器滑片P滑至左端，此时灯泡L正常发光．问：\n（1）电源电压是多大？灯泡L正常发光时的电阻是多大？\n（2）再闭合$\\mathrm{S_{2}}$，电流表示数为$0.8\\,\\mathrm{A}$，此时$\\mathrm{R_{2}}$的电功率是多大？\n（3）断开$\\mathrm{S_{2}}$，当滑片P滑至右端时，灯泡L的实际功率是多大？",
+  "answerText": "分析：（1）滑动变阻器连入电路的阻值为0，所以只有一个灯泡L连入电路，正常发光，则电源电压为6v，利用灯泡的功率为3w可求灯的电阻．\n（2）$\\mathrm{R_{2}}$与灯L并联，先求灯泡的电流，利用并联电路的特点求出通过$\\mathrm{R_{2}}$的电流，再利用电功率公式计算；\n（3）灯泡与滑动变阻器串联，先求出电路电流，再利用功率公式求实际功率\n解答：解：（1）由于灯L正常发光，所以$U=U_{\\text{额}}=6\\,\\mathrm{V}$，\n所以灯泡电阻$RL=$U额2 | \np额 | \n$=$ (6v)2 | \n3w | \n $=12\\,\\mathrm{\\Omega }$，\n（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，$\\mathrm{R_{2}}$与灯L并联，$I=0.8\\,\\mathrm{A}$\n灯泡中的电流：$IL=$p额 | \nU额 | \n$=$3w | \n6v | \n$=0.5\\,\\mathrm{A}$，\n$\\mathrm{R_{2}}$中的电流$I_{2}=I-I_{L}=0.8\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.3\\,\\mathrm{A}$，\n$\\mathrm{R_{2}}$的电功率$P_{2}=U_{2}I_{2}=UI_{2}=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$，\n（3）P滑到右端时，$\\mathrm{R_{1}}$与L串联\n电路总电流：$I3=$U | \nR1+RL | \n$=$6v | \n$24\\,\\mathrm{\\Omega }$ | \n$=0.25\\,\\mathrm{A}$，\n灯泡实际功率$P_{\\text{实}}=I_{3}^{2}R_{L}=$（$0.25\\,\\mathrm{A}$）$^{2}\\times 12\\,\\mathrm{\\Omega }=0.75\\,\\mathrm{W}$．\n答：（1）电源电压是6v，灯泡L正常发光时的电阻是$12\\,\\mathrm{\\Omega }$；（2）$\\mathrm{R_{2}}$的电功率是$1.8\\,\\mathrm{W}$；（3）灯泡L的实际功率是$0.75\\,\\mathrm{W}$．\n点评：滑动变阻器是初中学习的一个重点和难点，处理有关滑动变阻器问题，一般有三种情况：滑片在左端、中间、右端（或特殊值的点）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/16/41cb702d.png",
+      "local": "images/eb/ebc0a8d91bca7c747ffd9ce8f54fe1196e0fa870.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_152d6bcbe95034c259d64b6b4532cf96",
+  "textHash": "892139e50ba5b26f49a2",
+  "crawledAt": "2026-12-12T09:52:41.349Z"
+}

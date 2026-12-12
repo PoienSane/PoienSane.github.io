@@ -1,0 +1,45 @@
+{
+  "id": "5d3c0f22128d9728ec5197be4b192374",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图，电源电压保持不变，电阻$R1=20\\,\\mathrm{\\Omega }$．当开关S1闭合、S2断开时，电流表的示数为$0.3\\,\\mathrm{A}$；当开关S1、S2都闭合时，电流表的示数变为$0.5\\,\\mathrm{A}$．求： <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_ST/SYS201702110453079176583179_ST.001.png\" width=\"111\" height=\"87\"><br>（1）电源电压．<br>（2）电阻R2的阻值．</p>",
+  "options": [],
+  "answer": "<br>（1）解：当开关S1闭合、S2断开时，电路为R1的简单电路，电流表测电路中的电流， </p><p>由I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> 可得，电源的电压：</p><p>$U=I1R1=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$</p><p><br>（2）解：当开关S1、S2均闭合时，R1与R2并联，电流表测干路电流， </p><p>由于并联电路中各支路独立工作、互不影响，则开关S2闭合前后，通过R1的电流不变，</p><p>根据并联电路中干路电流等于各支路电流之和可知：</p><p>通过R2的电流$I2=I$﹣$I1=0.5\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$；</p><p>由I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"> 可得电阻R2的阻值：</p><p>$R2=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.002.png\" width=\"12\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.003.png\" width=\"27\" height=\"32\" class=\"math-img\"> $=30\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】（1）当开关S1闭合、S2断开时，电路为R1的简单电路，电流表测电路中的电流，根据欧姆定律求出电源的电压；（2）当开关S1、S2均闭合时，R1与R2并联，电流表测干路电流，根据并联电路中各支路独立工作、互不影响可知开关S2闭合前后通过R1的电流不变，根据并联电路的电流特点求出通过R2的电流；根据并联电路的电压特点和欧姆定律求出电阻R2的阻值．<br>【考点精析】本题主要考查了欧姆定律及其应用的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能正确解答此题．</p>",
+  "answerIsImage": false,
+  "stemText": "如图，电源电压保持不变，电阻$R1=20\\,\\mathrm{\\Omega }$．当开关S1闭合、S2断开时，电流表的示数为$0.3\\,\\mathrm{A}$；当开关S1、S2都闭合时，电流表的示数变为$0.5\\,\\mathrm{A}$．求： \n[图]\n（1）电源电压．\n（2）电阻R2的阻值．",
+  "answerText": "（1）解：当开关S1闭合、S2断开时，电路为R1的简单电路，电流表测电路中的电流， \n由I= [图] 可得，电源的电压：\n$U=I1R1=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$\n（2）解：当开关S1、S2均闭合时，R1与R2并联，电流表测干路电流， \n由于并联电路中各支路独立工作、互不影响，则开关S2闭合前后，通过R1的电流不变，\n根据并联电路中干路电流等于各支路电流之和可知：\n通过R2的电流$I2=I$﹣$I1=0.5\\,\\mathrm{A}$﹣$0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$；\n由I= [图] 可得电阻R2的阻值：\n$R2=$ [图] $=$ [图] $=30\\,\\mathrm{\\Omega }$ 【解析】（1）当开关S1闭合、S2断开时，电路为R1的简单电路，电流表测电路中的电流，根据欧姆定律求出电源的电压；（2）当开关S1、S2均闭合时，R1与R2并联，电流表测干路电流，根据并联电路中各支路独立工作、互不影响可知开关S2闭合前后通过R1的电流不变，根据并联电路的电流特点求出通过R2的电流；根据并联电路的电压特点和欧姆定律求出电阻R2的阻值．\n【考点精析】本题主要考查了欧姆定律及其应用的相关知识点，需要掌握欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能正确解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_ST/SYS201702110453079176583179_ST.001.png",
+      "local": "images/23/237a452537b26d7a29ac9e287ac602d2fe27a649.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.001.png",
+      "local": "images/29/29b9285ad9777b27db964028b0542e8065b98c6e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.002.png",
+      "local": "images/1a/1a04b31efcccc67cd02eba31fa24ad4a84bc0278.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453079176583179_DA/SYS201702110453079176583179_DA.003.png",
+      "local": "images/02/026f74f8f5ff268bc4388fdf14ad3bc4fed7a6e7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5d3c0f22128d9728ec5197be4b192374",
+  "textHash": "7a359eb3a3db8cf3c8b8",
+  "crawledAt": "2026-12-12T09:15:47.823Z"
+}

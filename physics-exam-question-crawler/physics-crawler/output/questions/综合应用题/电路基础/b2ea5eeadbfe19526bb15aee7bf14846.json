@@ -1,0 +1,41 @@
+{
+  "id": "b2ea5eeadbfe19526bb15aee7bf14846",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/15/41dccb37.png\">（2012?铜仁市二模）如图示的电路中，电源电压若保持不变，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=4\\,\\mathrm{\\Omega }$．<br>（1）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电流表的示数为$0.6\\,\\mathrm{A}$，那么电压表的示数为$2.42.4\\,\\mathrm{V}$．<br>（2）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数为$1.2\\,\\mathrm{A}$，那么$\\mathrm{R_{3}}$的阻值是$3030\\,\\mathrm{\\Omega }$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{2}}$两端的电压，根据串联电路的电阻特点和欧姆定律求出电压表的示数、电源的电压；<br>（2）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联，电流表测干路电流，根据欧姆定律求出$\\mathrm{R_{1}}$支路的电流，根据并联电路的电流特点求出通过$\\mathrm{R_{3}}$的电流，再根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{3}}$的阻值．</p><p><em>解答：</em>解：（1）开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，等效电路图如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/46/bb05366b.png\"><br>电压表的示数$U_{2}=IR_{2}=0.6\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$；<br>电源的电压$U=I$（$R_{1}+R_{2}$）$=0.6\\,\\mathrm{A}\\times$（$6\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$．<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，等效电路图如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/46/30d4df01.png\"><br>$\\mathrm{R_{1}}$支路的电流$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$6\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=1\\,\\mathrm{A}$，<br>通过$\\mathrm{R_{3}}$的电流$I_{3}=I_{\\text{总}}-I_{1}=1.2\\,\\mathrm{A}-1\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>$R_{3}=$<table><tbody><tr><td>U</td></tr><tr><td>I3</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$．<br>故答案为：（2）2.4；（2）30．</p><p><em>点评：</em>本题考查了串联电路的特点和并联电路的特点以及欧姆定律的计算，关键是开关闭合、断开时画出等效电路图．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?铜仁市二模）如图示的电路中，电源电压若保持不变，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=4\\,\\mathrm{\\Omega }$．\n（1）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电流表的示数为$0.6\\,\\mathrm{A}$，那么电压表的示数为$2.42.4\\,\\mathrm{V}$．\n（2）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数为$1.2\\,\\mathrm{A}$，那么$\\mathrm{R_{3}}$的阻值是$3030\\,\\mathrm{\\Omega }$．",
+  "answerText": "分析：（1）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，电流表测电路中的电流，电压表测$\\mathrm{R_{2}}$两端的电压，根据串联电路的电阻特点和欧姆定律求出电压表的示数、电源的电压；\n（2）如果开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联，电流表测干路电流，根据欧姆定律求出$\\mathrm{R_{1}}$支路的电流，根据并联电路的电流特点求出通过$\\mathrm{R_{3}}$的电流，再根据并联电路的电压特点和欧姆定律求出$\\mathrm{R_{3}}$的阻值．\n解答：解：（1）开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，等效电路图如下图所示：\n[图]\n电压表的示数$U_{2}=IR_{2}=0.6\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$；\n电源的电压$U=I$（$R_{1}+R_{2}$）$=0.6\\,\\mathrm{A}\\times$（$6\\,\\mathrm{\\Omega }+4\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$．\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，等效电路图如下图所示：\n[图]\n$\\mathrm{R_{1}}$支路的电流$I_{1}=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$6\\,\\mathrm{\\Omega }$ | \n$=1\\,\\mathrm{A}$，\n通过$\\mathrm{R_{3}}$的电流$I_{3}=I_{\\text{总}}-I_{1}=1.2\\,\\mathrm{A}-1\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n$R_{3}=$U | \nI3 | \n$=$$6\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=30\\,\\mathrm{\\Omega }$．\n故答案为：（2）2.4；（2）30．\n点评：本题考查了串联电路的特点和并联电路的特点以及欧姆定律的计算，关键是开关闭合、断开时画出等效电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/15/41dccb37.png",
+      "local": "images/7f/7faa8b0a7ffe0307afb9c648c73ec149c05cfe33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/46/bb05366b.png",
+      "local": "images/fa/fa68804f0a15a8f934ab052dff5ccd4a48f8cf11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/46/30d4df01.png",
+      "local": "images/21/2139c4c14ec50e40e7ede79f5950e367d149d037.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 46,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b2ea5eeadbfe19526bb15aee7bf14846",
+  "textHash": "1c665df3e96878a33857",
+  "crawledAt": "2026-12-12T08:57:43.068Z"
+}

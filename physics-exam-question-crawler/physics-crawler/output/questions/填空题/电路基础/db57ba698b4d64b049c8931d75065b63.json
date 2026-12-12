@@ -1,0 +1,33 @@
+{
+  "id": "db57ba698b4d64b049c8931d75065b63",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201202/68/bc0b1c89.png\">（2011?顺义区二模）在图所示的电路中，电源电压不变，闭合电键K，电压表$\\mathrm{V_{1}}$与电压表$\\mathrm{V_{2}}$的示数之比为2：3，电流表A的示数为$1\\,\\mathrm{A}$；若将电压表$\\mathrm{V_{1}}$换成电流表$\\mathrm{A_{1}}$．则电流表$\\mathrm{A_{1}}$的示数为$2\\,\\mathrm{A}$．则电阻$\\mathrm{R_{1}}$和电阻$\\mathrm{R_{3}}$的阻值之比为（ ）</p><p>A．3：2B．2：3C．1：2D．1：3</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电流为$1\\,\\mathrm{A}$，电压表$\\mathrm{V_{1}}$测量$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端电压，电压表$\\mathrm{V_{2}}$测量$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$两端电压；当电压表$\\mathrm{V_{1}}$换成电流表$\\mathrm{A_{1}}$时，电路中$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{3}}$，此时通过$\\mathrm{R_{3}}$的电流为$2\\,\\mathrm{A}$，可利用电源电压不变以及欧姆定律列出方程，然后便可求之．</p><p><em>解答：</em>解：由$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联时，由欧姆定律可得：<br>$U_{1}=I_{1}$（$R_{1}+R_{2}$）-------①<br>$U_{2}=I_{1}$（$R_{2}+R_{3}$）--------②<br>$U=I_{1}$（$R_{1}+R_{2}+R_{3}$）---------③<br>当电压表$\\mathrm{V_{1}}$换成电流表$\\mathrm{A_{1}}$时，电路中$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$被短路，此时通过$\\mathrm{R_{3}}$的电流为$2\\,\\mathrm{A}$，<br>则：$I_{2}R_{3}=U-------------------$④<br>∵$\\mathrm{U_{1}}$：$U_{2}=2$：3<br>所以由①②可得：<table><tbody><tr><td>R1+R2</td></tr><tr><td>R2+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>3</td></tr></tbody></table>------⑤<br>由③④得出$R_{1}+R_{2}=R_{3}-------------------$⑥<br>又由⑤⑥得 $R_{3}=2R_{2}$，<br>将其代入⑤可得<table><tbody><tr><td>R1+<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>R3</td></tr><tr><td><table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>R3+R3</td></tr></tbody></table>$=$<table><tbody><tr><td>2</td></tr><tr><td>3</td></tr></tbody></table>，<br>解得：<table><tbody><tr><td>R1</td></tr><tr><td>R3</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>．<br>故选C．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是电路图连接方式的辨别和灵活的运用欧姆定律列出等式进行求解，难度太大，对学生的要求较高．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2011?顺义区二模）在图所示的电路中，电源电压不变，闭合电键K，电压表$\\mathrm{V_{1}}$与电压表$\\mathrm{V_{2}}$的示数之比为2：3，电流表A的示数为$1\\,\\mathrm{A}$；若将电压表$\\mathrm{V_{1}}$换成电流表$\\mathrm{A_{1}}$．则电流表$\\mathrm{A_{1}}$的示数为$2\\,\\mathrm{A}$．则电阻$\\mathrm{R_{1}}$和电阻$\\mathrm{R_{3}}$的阻值之比为（ ）\nA．3：2B．2：3C．1：2D．1：3",
+  "answerText": "分析：由电路图可知电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电流为$1\\,\\mathrm{A}$，电压表$\\mathrm{V_{1}}$测量$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端电压，电压表$\\mathrm{V_{2}}$测量$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$两端电压；当电压表$\\mathrm{V_{1}}$换成电流表$\\mathrm{A_{1}}$时，电路中$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{3}}$，此时通过$\\mathrm{R_{3}}$的电流为$2\\,\\mathrm{A}$，可利用电源电压不变以及欧姆定律列出方程，然后便可求之．\n解答：解：由$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联时，由欧姆定律可得：\n$U_{1}=I_{1}$（$R_{1}+R_{2}$）-------①\n$U_{2}=I_{1}$（$R_{2}+R_{3}$）--------②\n$U=I_{1}$（$R_{1}+R_{2}+R_{3}$）---------③\n当电压表$\\mathrm{V_{1}}$换成电流表$\\mathrm{A_{1}}$时，电路中$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$被短路，此时通过$\\mathrm{R_{3}}$的电流为$2\\,\\mathrm{A}$，\n则：$I_{2}R_{3}=U-------------------$④\n∵$\\mathrm{U_{1}}$：$U_{2}=2$：3\n所以由①②可得：R1+R2 | \nR2+R3 | \n$=$2 | \n3 | \n------⑤\n由③④得出$R_{1}+R_{2}=R_{3}-------------------$⑥\n又由⑤⑥得 $R_{3}=2R_{2}$，\n将其代入⑤可得R1+1 | \n2 | \nR3 | \n1 | \n2 | \nR3+R3 | \n$=$2 | \n3 | \n，\n解得：R1 | \nR3 | \n$=$1 | \n2 | \n．\n故选C．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是电路图连接方式的辨别和灵活的运用欧姆定律列出等式进行求解，难度太大，对学生的要求较高．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201202/68/bc0b1c89.png",
+      "local": "images/89/891d77a228e34b71c284f1c115b88cf0ac85ba04.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_db57ba698b4d64b049c8931d75065b63",
+  "textHash": "90db6df36b3c539a574a",
+  "crawledAt": "2026-12-12T09:17:29.978Z"
+}

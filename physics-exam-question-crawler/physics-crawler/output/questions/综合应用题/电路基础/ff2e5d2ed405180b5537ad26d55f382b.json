@@ -1,0 +1,93 @@
+{
+  "id": "ff2e5d2ed405180b5537ad26d55f382b",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2002-2003学年浙江省杭州十中八年级（下）期中物理试卷（解析版）",
+  "year": "2002",
+  "province": "浙江",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示的电路中，电源电压保持不变．闭合电键S，滑动变阻器的滑片在某一位置时，电压表示数为12伏，电流表示数为1.2安．求：<br>（1）电阻$\\mathrm{R_{1}}$的阻值；<br>（2）当滑动变阻器的滑片向右移动到另一位置，电压表示数变化2伏时的电流表示数I′；<br>（3）若把电压表改接在滑动变阻器$\\mathrm{R_{2}}$的两端，当滑动变阻器的滑片在中点（即滑动变阻器连入电路中的阻值为滑动变阻器最大阻值的二分之一）和最右端时，电压表的示数分别为12伏和15伏，那么电源电压U和滑动变阻器的最大阻值$R_{2max}$为多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）直接根据欧姆定律的变形公式求解即可；",
+  "analysis": "（2）根据电压表示数的变化量可知电压表的示数，然后根据欧姆定律求出电流表的示数；<br>（3）根据串联电路电流的特点列出等价关系式，联立解之即可．<br><em>解答：</em>已知：$U_{1}=12\\,\\mathrm{V}$，$I=1.2\\,\\mathrm{A}$，$\\Delta U_{1}=2\\,\\mathrm{V}$，$U_{Ⅱ}=15\\,\\mathrm{V}$，$U_{Ⅰ}=12\\,\\mathrm{V}$，<br>求：$\\mathrm{R_{1}}$，$\\mathrm{I_{1}}$′，U，$R_{2max}$<br>解：（1）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/0.png\">；<br>∴$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/2.png\">$=10\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{U_{1}}$′$=U_{1}-\\Delta U_{1}=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$，<br>$\\mathrm{I_{1}}$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/4.png\">$=1\\,\\mathrm{A}$；<br>（3）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/6.png\">，------①；<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/8.png\">，------②<br>整理可得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/10.png\">；<br><br>代入数据：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/12.png\">；<br>解得：$U=20\\,\\mathrm{V}$，<br>$R_{2max}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/14.png\">$=30\\,\\mathrm{\\Omega }$．<br>答：（1）电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$；<br>（2）当滑动变阻器的滑片向右移动到另一位置，电压表示数变化2伏时的电流表示数I′为$1\\,\\mathrm{A}$；<br>（3）电源电压U为$20\\,\\mathrm{V}$；滑动变阻器的最大阻值$R_{2max}$为$30\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查了串联电路的特点以及欧姆定律的计算，关熟练掌握串联电路的特点、欧姆定律是正确解题的关键．",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压保持不变．闭合电键S，滑动变阻器的滑片在某一位置时，电压表示数为12伏，电流表示数为1.2安．求：\n（1）电阻$\\mathrm{R_{1}}$的阻值；\n（2）当滑动变阻器的滑片向右移动到另一位置，电压表示数变化2伏时的电流表示数I′；\n（3）若把电压表改接在滑动变阻器$\\mathrm{R_{2}}$的两端，当滑动变阻器的滑片在中点（即滑动变阻器连入电路中的阻值为滑动变阻器最大阻值的二分之一）和最右端时，电压表的示数分别为12伏和15伏，那么电源电压U和滑动变阻器的最大阻值$R_{2max}$为多大？\n[图]",
+  "answerText": "分析：（1）直接根据欧姆定律的变形公式求解即可； （2）根据电压表示数的变化量可知电压表的示数，然后根据欧姆定律求出电流表的示数；\n（3）根据串联电路电流的特点列出等价关系式，联立解之即可．\n解答：已知：$U_{1}=12\\,\\mathrm{V}$，$I=1.2\\,\\mathrm{A}$，$\\Delta U_{1}=2\\,\\mathrm{V}$，$U_{Ⅱ}=15\\,\\mathrm{V}$，$U_{Ⅰ}=12\\,\\mathrm{V}$，\n求：$\\mathrm{R_{1}}$，$\\mathrm{I_{1}}$′，U，$R_{2max}$\n解：（1）∵I=[图]；\n∴$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{U_{1}}$′$=U_{1}-\\Delta U_{1}=12\\,\\mathrm{V}-2\\,\\mathrm{V}=10\\,\\mathrm{V}$，\n$\\mathrm{I_{1}}$′$=$[图]$=$[图]$=1\\,\\mathrm{A}$；\n（3）[图]$=$[图]，------①；\n[图]$=$[图]，------②\n整理可得：[图]$=$[图]；\n代入数据：[图]$=$[图]；\n解得：$U=20\\,\\mathrm{V}$，\n$R_{2max}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$．\n答：（1）电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$；\n（2）当滑动变阻器的滑片向右移动到另一位置，电压表示数变化2伏时的电流表示数I′为$1\\,\\mathrm{A}$；\n（3）电源电压U为$20\\,\\mathrm{V}$；滑动变阻器的最大阻值$R_{2max}$为$30\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路的特点以及欧姆定律的计算，关熟练掌握串联电路的特点、欧姆定律是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_ST/images0.png",
+      "local": "images/59/59ac10d1e517ee67adb977954c3cdd5ef7db9215.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/0.png",
+      "local": "images/19/199b6d99c597dc7205431340c6596733922baeac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/1.png",
+      "local": "images/e7/e7585ee20e4aa14959b47d9adad84ea751a0643e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/2.png",
+      "local": "images/ee/eef873f096b3f44d6b3497c6df7b8d9c0275f71e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/3.png",
+      "local": "images/79/7998efc37651e2bb6c6209859f0d22dfd5354a36.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/4.png",
+      "local": "images/0e/0e54f26dc294ac96b4f12b223df6702254ab235a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/5.png",
+      "local": "images/5a/5a0bba0748b6662a87dbd2a9fadae878e29e5a4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/6.png",
+      "local": "images/5c/5c96b299d53b77b8448c4f289722a64d33f074be.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/7.png",
+      "local": "images/83/836b99ba4fce6bf0085dba16e6dbc56d286dc1a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/8.png",
+      "local": "images/54/549b4fb3bfcadc666d7072b5b66f63e1517561f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/9.png",
+      "local": "images/bb/bbad1f049baa3d1cf95723ed52f5e834f0c6e742.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/10.png",
+      "local": "images/6b/6ba31b1c89577f05b04168393f5f5e097e175edf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/11.png",
+      "local": "images/76/76c44d91585fdd47cee09bef72f38f1e9a095ccf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/12.png",
+      "local": "images/ec/ec37916232bd2a8c1264b368debd8613a2e27e77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/13.png",
+      "local": "images/80/801c3264ee9d41ad1d4de57b7817e3f128afd0aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161507821902388/SYS201310281615078219023028_DA/14.png",
+      "local": "images/9a/9a3c8e187585128405e596533d1b6fec0c930c2a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ff2e5d2ed405180b5537ad26d55f382b",
+  "textHash": "0c52201d031626530f07",
+  "crawledAt": "2026-12-11T13:50:02.380Z"
+}

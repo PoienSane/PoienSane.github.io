@@ -1,0 +1,121 @@
+{
+  "id": "5cf67cdbb48f01c567d5b22ab2f9fbc3",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路中，电源电压为 $6\\,\\mathrm{V}$且保持不变，滑动变阻器 R 的规格为“$40\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，定值电阻 R1的规格为“$10\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”。只闭合开关 S、S2，当滑动变阻器 R 的滑片 P 分别在 B 端和中点时，R 消耗的功率之比为 8：9。则下列判断正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_ST/SYS202007220650403032291860_ST.001.png\" width=\"283\" height=\"229\"></p><p>① 只闭合开关 S、S1，将 R 的滑片 P 从中点向右移动一段距离，电压表示数的变化量和电流表示数变化量的比值不变</p><p>② 只闭合开关 S、S1，为保证电路安全，滑动变阻器 R 接入电路的阻值范围是 $2\\,\\mathrm{\\Omega }$~$40\\,\\mathrm{\\Omega }$</p><p>③ 只闭合开关 S、S1，为保证电路安全，定值电阻 R1 的功率变化范围是 $0.144\\,\\mathrm{W}$~0.9 W</p><p>④ 定值电阻 R2 的阻值是$10\\,\\mathrm{\\Omega }$</p><p>A.① ②B.① ③C.② ④D.① ④</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>① 从图中可以看到，当只闭合开关 S、S1时，R1与变阻器串联，电流表测电路中的电流，电压表测R1的电压，将R的滑片 P 从中点向右移动一段距离，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.001.png\" width=\"49\" height=\"19\" class=\"math-img\">可知，两次电压表的读数分别是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.002.png\" width=\"60\" height=\"24\" class=\"math-img\">、<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.003.png\" width=\"64\" height=\"24\" class=\"math-img\">，两式相减，可得到</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.004.png\" width=\"124\" height=\"24\" class=\"math-img\"></p><p>即<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.005.png\" width=\"72\" height=\"24\" class=\"math-img\">，可得到<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.006.png\" width=\"62\" height=\"42\">，由于R1是定值电阻，所以电压表示数的变化量和电流表示数变化量的比值不变，① 正确；</p><p>② 滑动变阻器R的规格为“$40\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，表示R的最大电阻是$40\\,\\mathrm{\\Omega }$，允许通过的最大电流是$1\\,\\mathrm{A}$，定值电阻R1的规格是“$10\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”，表示R1的电阻是$10\\,\\mathrm{\\Omega }$，允许通过的最大电流是$0.5\\,\\mathrm{A}$，由串联电路电流的规律可知，电路的最大电流只能是$0.5\\,\\mathrm{A}$，从图中可以看到，电压表选用小量程，最大示数是$3\\,\\mathrm{V}$，由串联电路电压的规律可知，变阻器的最小电压是</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.007.png\" width=\"90\" height=\"19\" class=\"math-img\"></p><p>由分压原理可知，变阻器连入电路的最小电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.008.png\" width=\"62\" height=\"24\" class=\"math-img\">，电路是串联的，根据欧姆定律可知此时电路的电流是</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.009.png\" width=\"198\" height=\"42\"></p><p>变阻器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.010.png\" width=\"16\" height=\"18\" class=\"math-img\">连入电路的电阻越大，电压表的示数越小，电路的电流越小，所以变阻器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.010.png\" width=\"16\" height=\"18\" class=\"math-img\">连入电路的最大电阻是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.011.png\" width=\"34\" height=\"19\" class=\"math-img\">，故只闭合开关S、S1，为保证电路安全，滑动变阻器接入电路的阻值范围是$10\\,\\mathrm{\\Omega }$~$40\\,\\mathrm{\\Omega }$，② 错误；</p><p>③ 只闭合开关 S、S1，为保证电路安全，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.012.png\" width=\"58\" height=\"48\">可知，当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">的电压最小时，其功率也最小，当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">的电压最大时，其功率也最大，即滑动变阻器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.010.png\" width=\"16\" height=\"18\" class=\"math-img\">接入电路的阻值范围是$40\\,\\mathrm{\\Omega }$时，电压表的示数最小，由分压原理可知，此时<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.010.png\" width=\"16\" height=\"18\" class=\"math-img\">的电压为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">电压的4倍，由串联电路电压规律可知，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">的最小电压是</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.014.png\" width=\"142\" height=\"42\"></p><p>这时定值电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">的最小功率是</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.015.png\" width=\"219\" height=\"52\"></p><p>电压表的示数最大为$3\\,\\mathrm{V}$，这时定值电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">的最大功率是</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.016.png\" width=\"182\" height=\"52\"></p><p>所以定值电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png\" width=\"19\" height=\"29\" class=\"math-img\">的功率变化范围是$0.144\\,\\mathrm{W}$~0.9 W，③ 正确；</p><p>④ 只闭合开关 S、S2，则<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.017.png\" width=\"20\" height=\"25\" class=\"math-img\">与变阻器串联，电流表测电路的电流，电压表测<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.017.png\" width=\"20\" height=\"25\" class=\"math-img\">的电压，滑动变阻器的滑片分别在B端和中点时，R消耗的功率之比为8：9，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.018.png\" width=\"56\" height=\"20\" class=\"math-img\">可知</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.019.png\" width=\"131\" height=\"46\"></p><p>解得<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.020.png\" width=\"83\" height=\"24\" class=\"math-img\">；根据电压不变时，电流与电阻成反比，可知</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.021.png\" width=\"83\" height=\"62\"></p><p>解得<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.022.png\" width=\"66\" height=\"24\" class=\"math-img\">，④ 错误。</p><p>故选B。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压为 $6\\,\\mathrm{V}$且保持不变，滑动变阻器 R 的规格为“$40\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，定值电阻 R1的规格为“$10\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”。只闭合开关 S、S2，当滑动变阻器 R 的滑片 P 分别在 B 端和中点时，R 消耗的功率之比为 8：9。则下列判断正确的是（ ）\n[图]\n① 只闭合开关 S、S1，将 R 的滑片 P 从中点向右移动一段距离，电压表示数的变化量和电流表示数变化量的比值不变\n② 只闭合开关 S、S1，为保证电路安全，滑动变阻器 R 接入电路的阻值范围是 $2\\,\\mathrm{\\Omega }$~$40\\,\\mathrm{\\Omega }$\n③ 只闭合开关 S、S1，为保证电路安全，定值电阻 R1 的功率变化范围是 $0.144\\,\\mathrm{W}$~0.9 W\n④ 定值电阻 R2 的阻值是$10\\,\\mathrm{\\Omega }$\nA.① ②B.① ③C.② ④D.① ④",
+  "answerText": "B 【解析】\n① 从图中可以看到，当只闭合开关 S、S1时，R1与变阻器串联，电流表测电路中的电流，电压表测R1的电压，将R的滑片 P 从中点向右移动一段距离，由[图]可知，两次电压表的读数分别是[图]、[图]，两式相减，可得到\n[图]\n即[图]，可得到[图]，由于R1是定值电阻，所以电压表示数的变化量和电流表示数变化量的比值不变，① 正确；\n② 滑动变阻器R的规格为“$40\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，表示R的最大电阻是$40\\,\\mathrm{\\Omega }$，允许通过的最大电流是$1\\,\\mathrm{A}$，定值电阻R1的规格是“$10\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”，表示R1的电阻是$10\\,\\mathrm{\\Omega }$，允许通过的最大电流是$0.5\\,\\mathrm{A}$，由串联电路电流的规律可知，电路的最大电流只能是$0.5\\,\\mathrm{A}$，从图中可以看到，电压表选用小量程，最大示数是$3\\,\\mathrm{V}$，由串联电路电压的规律可知，变阻器的最小电压是\n[图]\n由分压原理可知，变阻器连入电路的最小电阻[图]，电路是串联的，根据欧姆定律可知此时电路的电流是\n[图]\n变阻器[图]连入电路的电阻越大，电压表的示数越小，电路的电流越小，所以变阻器[图]连入电路的最大电阻是[图]，故只闭合开关S、S1，为保证电路安全，滑动变阻器接入电路的阻值范围是$10\\,\\mathrm{\\Omega }$~$40\\,\\mathrm{\\Omega }$，② 错误；\n③ 只闭合开关 S、S1，为保证电路安全，根据[图]可知，当[图]的电压最小时，其功率也最小，当[图]的电压最大时，其功率也最大，即滑动变阻器[图]接入电路的阻值范围是$40\\,\\mathrm{\\Omega }$时，电压表的示数最小，由分压原理可知，此时[图]的电压为[图]电压的4倍，由串联电路电压规律可知，[图]的最小电压是\n[图]\n这时定值电阻[图]的最小功率是\n[图]\n电压表的示数最大为$3\\,\\mathrm{V}$，这时定值电阻[图]的最大功率是\n[图]\n所以定值电阻[图]的功率变化范围是$0.144\\,\\mathrm{W}$~0.9 W，③ 正确；\n④ 只闭合开关 S、S2，则[图]与变阻器串联，电流表测电路的电流，电压表测[图]的电压，滑动变阻器的滑片分别在B端和中点时，R消耗的功率之比为8：9，根据[图]可知\n[图]\n解得[图]；根据电压不变时，电流与电阻成反比，可知\n[图]\n解得[图]，④ 错误。\n故选B。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_ST/SYS202007220650403032291860_ST.001.png",
+      "local": "images/28/28bd70327f0889389258be382ac61e281aba5e0e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.001.png",
+      "local": "images/4e/4e17ffb411a969845c21407b30a459d46db45294.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.002.png",
+      "local": "images/08/081225dff45855b1a0cd6ebd541dfb4c7467a652.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.003.png",
+      "local": "images/13/13716fff4097c966fa0f84ca877fa4091bc9378e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.004.png",
+      "local": "images/55/55e857e8267dcfdda2275a39b35e1c5ee6e82d97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.005.png",
+      "local": "images/4b/4b640fcab2bc684fe0edbb0589d7d12ebaeca924.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.006.png",
+      "local": "images/71/71861fea00add90510d97e535a5c8d0fdfbadd6d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.007.png",
+      "local": "images/88/8862f71edea221f7cad3b6c7bc7ab075d3254cb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.008.png",
+      "local": "images/42/42ce191d9d1ae300d9d8d51a039feb38cc948d6f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.009.png",
+      "local": "images/9a/9a5120b7ab2b3f63d69b867709d1853d82d2487a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.010.png",
+      "local": "images/33/33caccc6537b7ff2e3191dfeda7ee8f798a742dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.011.png",
+      "local": "images/ae/ae9be593f195b151b6f9815d4afc3c4a6ee33dda.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.012.png",
+      "local": "images/df/df448de9a4a15383448cf3535c08b45342f0a910.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.013.png",
+      "local": "images/f4/f48e95242db5dc20516d80afde95ecc20c21557c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.014.png",
+      "local": "images/44/4460137d03c8e7b565cdca8fff8a78768548e7f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.015.png",
+      "local": "images/78/785c8171fad59176a7c207bac3155db3dacc6d23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.016.png",
+      "local": "images/c2/c2f846ccb5aec48e08cb0646c334f03a83f6f5a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.017.png",
+      "local": "images/8d/8d87ee48c6282b71f3af25befac777d4004af9a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.018.png",
+      "local": "images/12/125aa9c0d255c7227390eac0c81bd6733605f8ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.019.png",
+      "local": "images/0c/0c3eac87835a33c4700379d44509fcc0b421d61c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.020.png",
+      "local": "images/d5/d525ea1f4bd2cc91dfdae85e33c0dc1c0a3b26db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.021.png",
+      "local": "images/e5/e5e505a746d4f2cb02d8651c35a01235ab1a4d9d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/262a3ec6/SYS202007220650403032291860_DA/SYS202007220650403032291860_DA.022.png",
+      "local": "images/7a/7a7b9d7a97dba11c2ef028bf09587103b6914679.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5cf67cdbb48f01c567d5b22ab2f9fbc3",
+  "textHash": "403022e43ea89a1679f1",
+  "crawledAt": "2026-12-12T09:44:02.387Z"
+}

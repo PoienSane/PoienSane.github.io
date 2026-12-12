@@ -1,0 +1,37 @@
+{
+  "id": "26d7f5b0eaaf9c1f787ac014351ea8f2",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电与磁",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69b442a8c4.png\">如图当S闭合时通电螺线管A和B两端的相互排斥，请画出螺线管B的线圈的绕法．</p>",
+  "options": [],
+  "answer": "<em></em>解：对于A来说，电流从左端流入，故由安培定则可知，A螺线管右侧为N极，左侧是S极．为使两磁极相互排斥，则B的左侧应为N极，右侧是S极；<br>故电流从B的左端流入，即用右手握住螺线管，大拇指指向左侧，则可得B线圈的绕向如图所示．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69b4455eac.png\"><br>分析：要使两螺线管互相排斥，则应使两磁铁同名磁极相对；由于该题中的电流是从A左端流入的，则由安培定则可得出A的磁极，据磁极间的相互作用可得出B的磁极；再由安培定则可得出螺线管的绕法．<br>点评：本题考查了磁极间的相互作用、安培定则，其中对于安培定则要求我们不但能根据电流方向判断磁场方向还要能根据磁场方向判断出线圈的绕向及电流方向．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图当S闭合时通电螺线管A和B两端的相互排斥，请画出螺线管B的线圈的绕法．",
+  "answerText": "解：对于A来说，电流从左端流入，故由安培定则可知，A螺线管右侧为N极，左侧是S极．为使两磁极相互排斥，则B的左侧应为N极，右侧是S极；\n故电流从B的左端流入，即用右手握住螺线管，大拇指指向左侧，则可得B线圈的绕向如图所示．\n[图]\n分析：要使两螺线管互相排斥，则应使两磁铁同名磁极相对；由于该题中的电流是从A左端流入的，则由安培定则可得出A的磁极，据磁极间的相互作用可得出B的磁极；再由安培定则可得出螺线管的绕法．\n点评：本题考查了磁极间的相互作用、安培定则，其中对于安培定则要求我们不但能根据电流方向判断磁场方向还要能根据磁场方向判断出线圈的绕向及电流方向．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69b442a8c4.png",
+      "local": "images/44/4409acecc28573e00378a15123421721e443bf1c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69b4455eac.png",
+      "local": "images/35/35c5d3de727441559c93924d9830f12872b587aa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_26d7f5b0eaaf9c1f787ac014351ea8f2",
+  "textHash": "fa3768a1ddec0d2858fb",
+  "crawledAt": "2026-12-12T09:27:59.482Z"
+}

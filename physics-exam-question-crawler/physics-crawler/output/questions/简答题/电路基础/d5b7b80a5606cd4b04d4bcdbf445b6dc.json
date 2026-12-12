@@ -1,0 +1,33 @@
+{
+  "id": "d5b7b80a5606cd4b04d4bcdbf445b6dc",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图（甲）所示的电路中，$\\mathrm{A_{1}}$的示数为$1.2\\,\\mathrm{A}$，$\\mathrm{A_{2}}$的示数如图（乙）所示读作$0.50.5\\,\\mathrm{A}$．则通过$\\mathrm{L_{1}}$的电流为$0.70.7\\,\\mathrm{A}$．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201305/21/65fcb450.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>首先确定使用的量程，因为$\\mathrm{A_{2}}$的测量的是支路电流，所以示数一定小于$1.2\\,\\mathrm{A}$，量程只能选择0～$0.6\\,\\mathrm{A}$；然后确定每一个大格和每一个小格代表的示数．正确读出电流表的示数．<br>两个灯泡并联，$\\mathrm{A_{1}}$测量干路电流，$\\mathrm{A_{2}}$测量$\\mathrm{L_{2}}$的电流，根据并联电路中干路电流等于各支路电流之和，求出$\\mathrm{L_{1}}$的电流．</p><p><em>解答：</em>解：$\\mathrm{A_{1}}$的示数为$1.2\\,\\mathrm{A}$，所以由图和示数表可知电流表$\\mathrm{A_{2}}$测量的是支路电流，所以$\\mathrm{A_{2}}$的量程为0～$0.6\\,\\mathrm{A}$；<br>干路的电流$\\mathrm{A_{1}}$的示数$I=1.2\\,\\mathrm{A}$，<br>通过灯$\\mathrm{L_{2}}$的电流$I_{2}=0.5\\,\\mathrm{A}$，<br>根据并联电路的规律$I=I_{1}+I_{2}$，<br>可得$I_{1}=I-I_{2}=1.2\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.7\\,\\mathrm{A}$．<br>故答案为：0.5；0.7．</p><p><em>点评：</em>本题考查了电流表的正确读数，判断灯泡的连接方法，并联电路的电流特点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图（甲）所示的电路中，$\\mathrm{A_{1}}$的示数为$1.2\\,\\mathrm{A}$，$\\mathrm{A_{2}}$的示数如图（乙）所示读作$0.50.5\\,\\mathrm{A}$．则通过$\\mathrm{L_{1}}$的电流为$0.70.7\\,\\mathrm{A}$．\n[图]",
+  "answerText": "分析：首先确定使用的量程，因为$\\mathrm{A_{2}}$的测量的是支路电流，所以示数一定小于$1.2\\,\\mathrm{A}$，量程只能选择0～$0.6\\,\\mathrm{A}$；然后确定每一个大格和每一个小格代表的示数．正确读出电流表的示数．\n两个灯泡并联，$\\mathrm{A_{1}}$测量干路电流，$\\mathrm{A_{2}}$测量$\\mathrm{L_{2}}$的电流，根据并联电路中干路电流等于各支路电流之和，求出$\\mathrm{L_{1}}$的电流．\n解答：解：$\\mathrm{A_{1}}$的示数为$1.2\\,\\mathrm{A}$，所以由图和示数表可知电流表$\\mathrm{A_{2}}$测量的是支路电流，所以$\\mathrm{A_{2}}$的量程为0～$0.6\\,\\mathrm{A}$；\n干路的电流$\\mathrm{A_{1}}$的示数$I=1.2\\,\\mathrm{A}$，\n通过灯$\\mathrm{L_{2}}$的电流$I_{2}=0.5\\,\\mathrm{A}$，\n根据并联电路的规律$I=I_{1}+I_{2}$，\n可得$I_{1}=I-I_{2}=1.2\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.7\\,\\mathrm{A}$．\n故答案为：0.5；0.7．\n点评：本题考查了电流表的正确读数，判断灯泡的连接方法，并联电路的电流特点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201305/21/65fcb450.png",
+      "local": "images/00/003311aff65b6979398b8f29f8d8eff0f92a9f7e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d5b7b80a5606cd4b04d4bcdbf445b6dc",
+  "textHash": "6118618a5883075399e2",
+  "crawledAt": "2026-12-12T09:11:40.568Z"
+}

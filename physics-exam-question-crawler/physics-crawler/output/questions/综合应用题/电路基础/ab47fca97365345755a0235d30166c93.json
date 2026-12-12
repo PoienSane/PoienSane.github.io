@@ -1,0 +1,33 @@
+{
+  "id": "ab47fca97365345755a0235d30166c93",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201706/163/0258b898.png\">如图是某家用电热水器的简化电路图，温控开关S可根据水温自动切换加热和保温两种状态，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是发热电阻，热水器主要参数如下表．[水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）]<br><table><tbody><tr><td> 额定电压</td><td>$220\\,\\mathrm{V}$ </td><td> 容积</td><td>$30\\,\\mathrm{L}$ </td></tr><tr><td> 加热功率</td><td>$2000\\,\\mathrm{W}$ </td><td> 保温功率</td><td> $800\\,\\mathrm{W}$</td></tr></tbody></table>（1）开关S跳至b触点位置时，热水器进入保温状态，水箱内装满水时，水的质量为$30\\,\\mathrm{kg}$．<br>（2）$\\mathrm{R_{2}}$的阻值为多大？<br>（3）水箱中装满初温为$25^\\circ\\mathrm{C}$的水，加热使温度升高到$55^\\circ\\mathrm{C}$，水需要吸收多少热量？<br>（4）在上述加热状态下，热水器正常工作$35\\,\\mathrm{min}$需消耗多少电能？加热效率是多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）分析开关接a和b的电路组成及电阻关系，根据P=$\\frac{{U}^{2}}{R}$分析哪种情况电功率大，电功率大的为加热状态，电功率小的为保温状态；<br>已知电热水器的容积，利用密度公式可求得水的质量；<br>（2）由电功率公式的变形公式R=$\\frac{{U}^{2}}{P}$求出电阻阻值．<br>（3）根据$Q=cm\\Delta t$可求得水需要吸收多少热量．<br>（4）根据$W=Pt$求得需消耗多少电能，利用$\\eta =\\frac{Q}{W}$可求得加热效率．</p><p><b>解答</b> 解：（1）由电路图可知，开关S跳至b触点位置时，两电阻串联，电路电阻较大，开关S跳至a触点位置时，只有电阻$\\mathrm{R_{1}}$接入电路，电阻$\\mathrm{R_{2}}$被短路，此时电路电阻较小，电源电压U一定，由P=$\\frac{{U}^{2}}{R}$可知，电阻越大，电路功率越小，电阻越小，电热水器功率越大，因此当开关S跳至b触点位置时，电路阻值较大，电功率较小，电热水器处于保温状态．<br>已知电热水器的容积$V=30\\,\\mathrm{L}=30\\,\\mathrm{dm^{3}}=0.03\\,\\mathrm{m^{3}}$，<br>由$\\rho =\\frac{m}{V}$可知，水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.03\\,\\mathrm{m^{3}}=30\\,\\mathrm{kg}$，<br>（2）当开关S跳至a触点位置时，只有电阻$\\mathrm{R_{1}}$接入电路，<br>由P=$\\frac{{U}^{2}}{R}$可知，电阻阻值：<br>$R_{1}=\\frac{{U}^{2}}{{P}_{\\text{加热}}}=\\frac{{（220V）}^{2}}{2000W}=24.2\\,\\mathrm{\\Omega }$，<br>开关S跳至b触点位置时，两电阻串联，<br>由P=$\\frac{{U}^{2}}{R}$可知：<br>$P_{\\text{保温}}=\\frac{{U}^{2}}{{R}_{1}+{R}_{2}}$，即$800\\,\\mathrm{W}=\\frac{{（220V）}^{2}}{24.2Ω+{R}_{2}}$，<br>解得$R_{2}=36.3\\,\\mathrm{\\Omega }$；<br>（3）水吸收的热量$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 30\\,\\mathrm{kg}\\times$（$55^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=3.78\\times 10^{6}\\,\\mathrm{J}$．<br>（4）由P=$\\frac{W}{t}$可得，加热状态下，热水器正常工作$35\\,\\mathrm{min}$需消耗电能$W=P_{\\text{加热}}\\,\\mathrm{t}=2000\\,\\mathrm{W}\\times 35\\times 60\\,\\mathrm{s}=4.2\\times 10^{6}\\,\\mathrm{J}$．<br>加热效率$\\eta =\\frac{Q}{W}\\times 100\\%=\\frac{3.78×1{0}^{6}J}{4.2×1{0}^{6}J}\\times 100\\%=90\\%$．<br>答：（1）b；30；<br>（2）$\\mathrm{R_{2}}$的阻值为$36.3\\,\\mathrm{\\Omega }$；<br>（3）水箱中装满初温为$25^\\circ\\mathrm{C}$的水，加热使温度升高到$55^\\circ\\mathrm{C}$，水需要吸$3.78\\times 10^{6}\\,\\mathrm{J}$热量；<br>（4）在上述加热状态下，热水器正常工作$35\\,\\mathrm{min}$需消耗$4.2\\times 10^{6}\\,\\mathrm{J}$电能，加热效率是90%．</p><p><b>点评</b> 本题考查学生对用电器电功率的分析以及运用电功率公式计算相关物理量的能力，对学生来说有一定拔高难度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]如图是某家用电热水器的简化电路图，温控开关S可根据水温自动切换加热和保温两种状态，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是发热电阻，热水器主要参数如下表．[水的比热容为$4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）]\n 额定电压 | $220\\,\\mathrm{V}$ | 容积 | $30\\,\\mathrm{L}$ | \n 加热功率 | $2000\\,\\mathrm{W}$ | 保温功率 | $800\\,\\mathrm{W}$ | \n（1）开关S跳至b触点位置时，热水器进入保温状态，水箱内装满水时，水的质量为$30\\,\\mathrm{kg}$．\n（2）$\\mathrm{R_{2}}$的阻值为多大？\n（3）水箱中装满初温为$25^\\circ\\mathrm{C}$的水，加热使温度升高到$55^\\circ\\mathrm{C}$，水需要吸收多少热量？\n（4）在上述加热状态下，热水器正常工作$35\\,\\mathrm{min}$需消耗多少电能？加热效率是多少？",
+  "answerText": "分析 （1）分析开关接a和b的电路组成及电阻关系，根据P=$\\frac{{U}^{2}}{R}$分析哪种情况电功率大，电功率大的为加热状态，电功率小的为保温状态；\n已知电热水器的容积，利用密度公式可求得水的质量；\n（2）由电功率公式的变形公式R=$\\frac{{U}^{2}}{P}$求出电阻阻值．\n（3）根据$Q=cm\\Delta t$可求得水需要吸收多少热量．\n（4）根据$W=Pt$求得需消耗多少电能，利用$\\eta =\\frac{Q}{W}$可求得加热效率．\n解答 解：（1）由电路图可知，开关S跳至b触点位置时，两电阻串联，电路电阻较大，开关S跳至a触点位置时，只有电阻$\\mathrm{R_{1}}$接入电路，电阻$\\mathrm{R_{2}}$被短路，此时电路电阻较小，电源电压U一定，由P=$\\frac{{U}^{2}}{R}$可知，电阻越大，电路功率越小，电阻越小，电热水器功率越大，因此当开关S跳至b触点位置时，电路阻值较大，电功率较小，电热水器处于保温状态．\n已知电热水器的容积$V=30\\,\\mathrm{L}=30\\,\\mathrm{dm^{3}}=0.03\\,\\mathrm{m^{3}}$，\n由$\\rho =\\frac{m}{V}$可知，水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.03\\,\\mathrm{m^{3}}=30\\,\\mathrm{kg}$，\n（2）当开关S跳至a触点位置时，只有电阻$\\mathrm{R_{1}}$接入电路，\n由P=$\\frac{{U}^{2}}{R}$可知，电阻阻值：\n$R_{1}=\\frac{{U}^{2}}{{P}_{\\text{加热}}}=\\frac{{（220V）}^{2}}{2000W}=24.2\\,\\mathrm{\\Omega }$，\n开关S跳至b触点位置时，两电阻串联，\n由P=$\\frac{{U}^{2}}{R}$可知：\n$P_{\\text{保温}}=\\frac{{U}^{2}}{{R}_{1}+{R}_{2}}$，即$800\\,\\mathrm{W}=\\frac{{（220V）}^{2}}{24.2Ω+{R}_{2}}$，\n解得$R_{2}=36.3\\,\\mathrm{\\Omega }$；\n（3）水吸收的热量$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg•$^\\circ\\mathrm{C}$）$\\times 30\\,\\mathrm{kg}\\times$（$55^\\circ\\mathrm{C}-25^\\circ\\mathrm{C}$）$=3.78\\times 10^{6}\\,\\mathrm{J}$．\n（4）由P=$\\frac{W}{t}$可得，加热状态下，热水器正常工作$35\\,\\mathrm{min}$需消耗电能$W=P_{\\text{加热}}\\,\\mathrm{t}=2000\\,\\mathrm{W}\\times 35\\times 60\\,\\mathrm{s}=4.2\\times 10^{6}\\,\\mathrm{J}$．\n加热效率$\\eta =\\frac{Q}{W}\\times 100\\%=\\frac{3.78×1{0}^{6}J}{4.2×1{0}^{6}J}\\times 100\\%=90\\%$．\n答：（1）b；30；\n（2）$\\mathrm{R_{2}}$的阻值为$36.3\\,\\mathrm{\\Omega }$；\n（3）水箱中装满初温为$25^\\circ\\mathrm{C}$的水，加热使温度升高到$55^\\circ\\mathrm{C}$，水需要吸$3.78\\times 10^{6}\\,\\mathrm{J}$热量；\n（4）在上述加热状态下，热水器正常工作$35\\,\\mathrm{min}$需消耗$4.2\\times 10^{6}\\,\\mathrm{J}$电能，加热效率是90%．\n点评 本题考查学生对用电器电功率的分析以及运用电功率公式计算相关物理量的能力，对学生来说有一定拔高难度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201706/163/0258b898.png",
+      "local": "images/89/89854c41422e1bf8b07dc3c11728b91ab69b5884.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 59,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ab47fca97365345755a0235d30166c93",
+  "textHash": "721734de58a6d5f39269",
+  "crawledAt": "2026-12-12T08:51:25.247Z"
+}

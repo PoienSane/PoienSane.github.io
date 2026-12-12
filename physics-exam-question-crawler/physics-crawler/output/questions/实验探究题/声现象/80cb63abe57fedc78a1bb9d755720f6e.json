@@ -1,0 +1,33 @@
+{
+  "id": "80cb63abe57fedc78a1bb9d755720f6e",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "声现象",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图1是在高速公路上超声测速仪测量车速的示意图，测速仪发出并接收超声波脉冲信号，根据发出和接收到的信号间的时间差，测出被测物体的速度．图2中$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$是测速仪发出的超声波信号，$n_{1}$、$n_{2}$分别是$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$由汽车反射回来的信号．设测速仪匀速扫描，$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$之间的时间间隔$\\Delta t=1.0\\,\\mathrm{s}$，超声波在空气中传播的速度是$V=340\\,\\mathrm{m/s}$，若汽车是匀速行驶的，则根据图2可知，汽车在接受到$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$两个信号之间的时间内前进的距离是$1717\\,\\mathrm{m}$，汽车的速度是$17.917.9\\,\\mathrm{m/s}$．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/97/fb3c83ec.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>由题意可知，$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$的时间间隔为0.8秒，根据图b所示$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$的间隔的刻度值，即可求出图中每小格表示的时间；以及$\\mathrm{P_{1}}$、$n_{1}$和$\\mathrm{P_{2}}$、$n_{2}$之间间隔的刻度值．可以求出$\\mathrm{P_{1}}$、$n_{1}$和$\\mathrm{P_{2}}$、$n_{2}$之间的时间，即超声波由发出到接收所需要的时间．从而可以求出超声波前后两次从测速仪汽车所用的时间，结合声速，进而可以求出前后两次汽车到测速仪之间的距离．</p><p><em>解答：</em>解：本题首先要看懂B图中标尺所记录的时间每一小格相当于多少：<br>由于$\\mathrm{P_{1}}$，$\\mathrm{P_{2}}$ 之间时间间隔为$1.0\\,\\mathrm{s}$，标尺记录有30小格，故每小格为<table><tbody><tr><td>1</td></tr><tr><td>30</td></tr></tbody></table>s，<br>其次应看出汽车两次接收（并反射）超声波的时间间隔：$\\mathrm{P_{1}}$发出后经<table><tbody><tr><td>12</td></tr><tr><td>30</td></tr></tbody></table>s接收到汽车反射的超声波，故在$\\mathrm{P_{1}}$发出后经<table><tbody><tr><td>6</td></tr><tr><td>30</td></tr></tbody></table>s被车接收，<br>发出$\\mathrm{P_{1}}$后，经$1\\,\\mathrm{s}$发射$\\mathrm{P_{2}}$，可知汽车接到$\\mathrm{P_{1}}$后，经$t_{1}=1-$<table><tbody><tr><td>6</td></tr><tr><td>30</td></tr></tbody></table>$=$<table><tbody><tr><td>24</td></tr><tr><td>30</td></tr></tbody></table>s发出$\\mathrm{P_{2}}$，<br>而从发出$\\mathrm{P_{2}}$到汽车接收到$\\mathrm{P_{2}}$并反射所历时间为$t_{2}=$<table><tbody><tr><td>4.5</td></tr><tr><td>30</td></tr></tbody></table>s，故汽车两次接收到超声波的时间间隔为$t=t_{1}+t_{2}=$<table><tbody><tr><td>28.5</td></tr><tr><td>30</td></tr></tbody></table>s，<br>求出汽车两次接收超声波的位置之间间隔：s=（<table><tbody><tr><td>6</td></tr><tr><td>30</td></tr></tbody></table>s-<table><tbody><tr><td>4.5</td></tr><tr><td>30</td></tr></tbody></table>s）$v_{\\text{声}}=$<table><tbody><tr><td>1.5</td></tr><tr><td>30</td></tr></tbody></table>$s\\times 340\\,\\mathrm{m/s}=17\\,\\mathrm{m}$，<br>故可算出$v_{\\text{汽}}=$<table><tbody><tr><td>s</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$17\\,\\mathrm{m}$</td></tr><tr><td><table><tbody><tr><td>28.5</td></tr><tr><td>30</td></tr></tbody></table>s</td></tr></tbody></table>$\\approx 17.9\\,\\mathrm{m/s}$．<br>故答案为：17；17.9．</p><p><em>点评：</em>本题综合考查速度已及声波的计算，确定声音传播的时间是本题的难点，注意紧扣公式然后找出相关物理量才是解答本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图1是在高速公路上超声测速仪测量车速的示意图，测速仪发出并接收超声波脉冲信号，根据发出和接收到的信号间的时间差，测出被测物体的速度．图2中$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$是测速仪发出的超声波信号，$n_{1}$、$n_{2}$分别是$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$由汽车反射回来的信号．设测速仪匀速扫描，$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$之间的时间间隔$\\Delta t=1.0\\,\\mathrm{s}$，超声波在空气中传播的速度是$V=340\\,\\mathrm{m/s}$，若汽车是匀速行驶的，则根据图2可知，汽车在接受到$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$两个信号之间的时间内前进的距离是$1717\\,\\mathrm{m}$，汽车的速度是$17.917.9\\,\\mathrm{m/s}$．\n[图]",
+  "answerText": "分析：由题意可知，$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$的时间间隔为0.8秒，根据图b所示$\\mathrm{P_{1}}$、$\\mathrm{P_{2}}$的间隔的刻度值，即可求出图中每小格表示的时间；以及$\\mathrm{P_{1}}$、$n_{1}$和$\\mathrm{P_{2}}$、$n_{2}$之间间隔的刻度值．可以求出$\\mathrm{P_{1}}$、$n_{1}$和$\\mathrm{P_{2}}$、$n_{2}$之间的时间，即超声波由发出到接收所需要的时间．从而可以求出超声波前后两次从测速仪汽车所用的时间，结合声速，进而可以求出前后两次汽车到测速仪之间的距离．\n解答：解：本题首先要看懂B图中标尺所记录的时间每一小格相当于多少：\n由于$\\mathrm{P_{1}}$，$\\mathrm{P_{2}}$ 之间时间间隔为$1.0\\,\\mathrm{s}$，标尺记录有30小格，故每小格为1 | \n30 | \ns，\n其次应看出汽车两次接收（并反射）超声波的时间间隔：$\\mathrm{P_{1}}$发出后经12 | \n30 | \ns接收到汽车反射的超声波，故在$\\mathrm{P_{1}}$发出后经6 | \n30 | \ns被车接收，\n发出$\\mathrm{P_{1}}$后，经$1\\,\\mathrm{s}$发射$\\mathrm{P_{2}}$，可知汽车接到$\\mathrm{P_{1}}$后，经$t_{1}=1-$6 | \n30 | \n$=$24 | \n30 | \ns发出$\\mathrm{P_{2}}$，\n而从发出$\\mathrm{P_{2}}$到汽车接收到$\\mathrm{P_{2}}$并反射所历时间为$t_{2}=$4.5 | \n30 | \ns，故汽车两次接收到超声波的时间间隔为$t=t_{1}+t_{2}=$28.5 | \n30 | \ns，\n求出汽车两次接收超声波的位置之间间隔：s=（6 | \n30 | \ns-4.5 | \n30 | \ns）$v_{\\text{声}}=$1.5 | \n30 | \n$s\\times 340\\,\\mathrm{m/s}=17\\,\\mathrm{m}$，\n故可算出$v_{\\text{汽}}=$s | \nt | \n$=$$17\\,\\mathrm{m}$ | \n28.5 | \n30 | \ns | \n$\\approx 17.9\\,\\mathrm{m/s}$．\n故答案为：17；17.9．\n点评：本题综合考查速度已及声波的计算，确定声音传播的时间是本题的难点，注意紧扣公式然后找出相关物理量才是解答本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/97/fb3c83ec.png",
+      "local": "images/48/48f417a31628e8b258dcf2f18878f1b2cfb50957.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_80cb63abe57fedc78a1bb9d755720f6e",
+  "textHash": "21872a982a3b5d7e8ecf",
+  "crawledAt": "2026-12-12T09:26:41.655Z"
+}

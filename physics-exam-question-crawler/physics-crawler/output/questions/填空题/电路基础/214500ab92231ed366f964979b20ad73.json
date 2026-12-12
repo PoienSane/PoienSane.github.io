@@ -1,0 +1,37 @@
+{
+  "id": "214500ab92231ed366f964979b20ad73",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年北京101中九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180533843735926/SYS201311041805338437359022_ST/images0.png\">如图所示电路中，电源电压为$U=10\\,\\mathrm{V}$，开关S闭合后，用电压表测得a、c之间的电压为$5\\,\\mathrm{V}$，侧得b、d之间的电压为$7\\,\\mathrm{V}$，若已知电阻$R_{2}=4\\,\\mathrm{\\Omega }$，则三个电阻中阻值最大的那个电阻的阻值为<u> </u>$\\Omega$．",
+  "options": [],
+  "answer": "<em>分析：</em>解决此题要结合串联电路的特点，即串联电路的电流处处相等，所以串联电路中各电阻分担电压与电阻成正比，电阻越大，分担的电压越大．<br><em>解答：</em>解：由电路图可知三个电阻是串联的，已知电源电压为$U=10\\,\\mathrm{V}$，开关S闭合后，<br>用电压表测得a、c之间的电压为$5\\,\\mathrm{V}$，所以$\\mathrm{R_{3}}$分担的电压是5v，<br>测得b、d之间的电压为$7\\,\\mathrm{V}$，所以$\\mathrm{R_{1}}$分担的电压是3v，<br>因此$\\mathrm{R_{2}}$分担的电压是$10v-8v=2v$，<br>因串联电路的电压与电阻成正比，所以$\\mathrm{R_{3}}$的电压最大，阻值也最大，即<br>若已知电阻$R_{2}=4\\,\\mathrm{\\Omega }$，则三个电阻中阻值最大的那个电阻的阻值为R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180533843735926/SYS201311041805338437359022_DA/0.png\">$=10\\,\\mathrm{\\Omega }$；<br>故答案为：10．<br><em>点评：</em>解决此类问题要联系串联电路特点，串联电路的各电阻分担的电压与电阻成正比．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路中，电源电压为$U=10\\,\\mathrm{V}$，开关S闭合后，用电压表测得a、c之间的电压为$5\\,\\mathrm{V}$，侧得b、d之间的电压为$7\\,\\mathrm{V}$，若已知电阻$R_{2}=4\\,\\mathrm{\\Omega }$，则三个电阻中阻值最大的那个电阻的阻值为 $\\Omega$．",
+  "answerText": "分析：解决此题要结合串联电路的特点，即串联电路的电流处处相等，所以串联电路中各电阻分担电压与电阻成正比，电阻越大，分担的电压越大．\n解答：解：由电路图可知三个电阻是串联的，已知电源电压为$U=10\\,\\mathrm{V}$，开关S闭合后，\n用电压表测得a、c之间的电压为$5\\,\\mathrm{V}$，所以$\\mathrm{R_{3}}$分担的电压是5v，\n测得b、d之间的电压为$7\\,\\mathrm{V}$，所以$\\mathrm{R_{1}}$分担的电压是3v，\n因此$\\mathrm{R_{2}}$分担的电压是$10v-8v=2v$，\n因串联电路的电压与电阻成正比，所以$\\mathrm{R_{3}}$的电压最大，阻值也最大，即\n若已知电阻$R_{2}=4\\,\\mathrm{\\Omega }$，则三个电阻中阻值最大的那个电阻的阻值为R=[图]$=10\\,\\mathrm{\\Omega }$；\n故答案为：10．\n点评：解决此类问题要联系串联电路特点，串联电路的各电阻分担的电压与电阻成正比．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180533843735926/SYS201311041805338437359022_ST/images0.png",
+      "local": "images/81/8112be562abf5cc2849a0db6d123cd9aa22a1858.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180533843735926/SYS201311041805338437359022_DA/0.png",
+      "local": "images/35/358ff528a3ca01c1fb96201d202378e6d81ed698.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_214500ab92231ed366f964979b20ad73",
+  "textHash": "d7dd70a104813d4d0809",
+  "crawledAt": "2026-12-12T09:21:02.391Z"
+}

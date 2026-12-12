@@ -1,0 +1,53 @@
+{
+  "id": "5396f0e323796670a6a919e184dc9aaa",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省淮安市中考物理模拟试卷（三）（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$，电源电压不变．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时，电流表的示数为$0.45\\,\\mathrm{A}$；$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，电流表的示数为$0.75\\,\\mathrm{A}$．求：<br>（1）电源电压为多少？<br>（2）$\\mathrm{R_{2}}$的阻值为多少？<br>（3）$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{1}}$闭合时，加在电阻$\\mathrm{R_{1}}$两端的电压为多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{2}}$断路，由欧姆定律可得出电源电压；<br>（2）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，则由并联电路的电流规律可得出流过$\\mathrm{R_{2}}$的电流，则由欧姆定律可得出$\\mathrm{R_{2}}$的阻值；<br>（3）$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{1}}$闭合时，两电阻串联，由欧姆定律可得出电路中电流，则再由欧姆定律可得出$\\mathrm{R_{1}}$两端的电压．<br><em>解答：</em>解：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{2}}$断路．$I_{1}=0.45\\,\\mathrm{A}$，<br>则由欧姆定律可得到电源电压$U=I_{1}R_{1}=0.45\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$；<br>（2）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，<br>$\\mathrm{R_{2}}$的电流：$I_{2}=I-I_{1}=0.75\\,\\mathrm{A}-0.45\\,\\mathrm{A}=0.3\\,\\mathrm{A}$；<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/1.png\">$=30\\,\\mathrm{\\Omega }$；<br>（3）当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{1}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联<br>电路电流：$I=I_{1}=I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/2.png\">；<br>$\\mathrm{R_{1}}$的两端的电压：$U_{1}=I_{1}R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/3.png\">$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/4.png\">$\\times 20\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$；<br>答：（1）电源电压为$9\\,\\mathrm{V}$； （2）$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；（3）$\\mathrm{R_{1}}$两端的电压约为$3.6\\,\\mathrm{V}$．<br><em>点评：</em>本题考查欧姆定律及串并联电路的特点，解答本题的关键明确$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时及$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时两种电路的状态．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$，电源电压不变．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时，电流表的示数为$0.45\\,\\mathrm{A}$；$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，电流表的示数为$0.75\\,\\mathrm{A}$．求：\n（1）电源电压为多少？\n（2）$\\mathrm{R_{2}}$的阻值为多少？\n（3）$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{1}}$闭合时，加在电阻$\\mathrm{R_{1}}$两端的电压为多少？\n[图]",
+  "answerText": "分析：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{2}}$断路，由欧姆定律可得出电源电压；\n（2）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，则由并联电路的电流规律可得出流过$\\mathrm{R_{2}}$的电流，则由欧姆定律可得出$\\mathrm{R_{2}}$的阻值；\n（3）$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{1}}$闭合时，两电阻串联，由欧姆定律可得出电路中电流，则再由欧姆定律可得出$\\mathrm{R_{1}}$两端的电压．\n解答：解：（1）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{2}}$断路．$I_{1}=0.45\\,\\mathrm{A}$，\n则由欧姆定律可得到电源电压$U=I_{1}R_{1}=0.45\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$；\n（2）当$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，\n$\\mathrm{R_{2}}$的电流：$I_{2}=I-I_{1}=0.75\\,\\mathrm{A}-0.45\\,\\mathrm{A}=0.3\\,\\mathrm{A}$；\n$R_{2}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$；\n（3）当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$断开，$\\mathrm{S_{1}}$闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联\n电路电流：$I=I_{1}=I_{2}=$[图]；\n$\\mathrm{R_{1}}$的两端的电压：$U_{1}=I_{1}R_{1}=$[图]$R_{1}=$[图]$\\times 20\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$；\n答：（1）电源电压为$9\\,\\mathrm{V}$； （2）$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$；（3）$\\mathrm{R_{1}}$两端的电压约为$3.6\\,\\mathrm{V}$．\n点评：本题考查欧姆定律及串并联电路的特点，解答本题的关键明确$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，$\\mathrm{S_{3}}$闭合时及$\\mathrm{S_{1}}$断开，$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时两种电路的状态．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_ST/images0.png",
+      "local": "images/ae/aecd1177c9e434d9904ebf7c00096d3004ce7d2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/0.png",
+      "local": "images/dc/dc317cd09a8192af5108ec968e2a84898ed61d58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/1.png",
+      "local": "images/b7/b737123da6a13b54d914ed765beaeda33e159644.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/2.png",
+      "local": "images/83/83777c5ab5affd307fe1dd1957e03f11ad9268c3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/3.png",
+      "local": "images/98/98d615a88218cc4289ebf40a998f6b43a5bece81.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150047062176584/SYS201310241500470621765023_DA/4.png",
+      "local": "images/d9/d9d7f59cbed98b1682f88fe1cdd302543d14cd32.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 67,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5396f0e323796670a6a919e184dc9aaa",
+  "textHash": "22b4d07b22d8768b72d3",
+  "crawledAt": "2026-12-11T14:06:45.234Z"
+}

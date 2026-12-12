@@ -1,0 +1,45 @@
+{
+  "id": "1af67dc27fa1fe47833eaa7cb8a2f659",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "透镜及其应用",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>物体放在凸透镜前某一位置时，在凸透镜另一侧离凸透镜20厘米的光屏上成一个倒立缩小的像，则物体离凸透镜的距离可能为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "5厘米"
+    },
+    {
+      "label": "B",
+      "html": "10厘米"
+    },
+    {
+      "label": "C",
+      "html": "20厘米"
+    },
+    {
+      "label": "D",
+      "html": "30厘米"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：根据凸透镜成像的三种情况进行判断：<br>u＞2f，成倒立、缩小的实像，2f＞v＞f．<br>2f＞u＞f，成倒立、放大的实像，v＞2f．<br>u＜f，成正立、放大的虚像．<br>解答：光屏到凸透镜的距离是$20\\,\\mathrm{cm}$，成倒立、缩小的实像，2f＞$20\\,\\mathrm{cm}$＞f，所以凸透镜的焦距是：$20\\,\\mathrm{cm}$＞f＞$10\\,\\mathrm{cm}$，所以物体到凸透镜的范围：$40\\,\\mathrm{cm}$＞u＞$20\\,\\mathrm{cm}$．<br>故选D．<br>点评：本题根据像距和焦距的关系，求出凸透镜的焦距范围，然后根据物距和焦距的关系进行判断．",
+  "answerIsImage": false,
+  "stemText": "物体放在凸透镜前某一位置时，在凸透镜另一侧离凸透镜20厘米的光屏上成一个倒立缩小的像，则物体离凸透镜的距离可能为",
+  "answerText": "D 分析：根据凸透镜成像的三种情况进行判断：\nu＞2f，成倒立、缩小的实像，2f＞v＞f．\n2f＞u＞f，成倒立、放大的实像，v＞2f．\nu＜f，成正立、放大的虚像．\n解答：光屏到凸透镜的距离是$20\\,\\mathrm{cm}$，成倒立、缩小的实像，2f＞$20\\,\\mathrm{cm}$＞f，所以凸透镜的焦距是：$20\\,\\mathrm{cm}$＞f＞$10\\,\\mathrm{cm}$，所以物体到凸透镜的范围：$40\\,\\mathrm{cm}$＞u＞$20\\,\\mathrm{cm}$．\n故选D．\n点评：本题根据像距和焦距的关系，求出凸透镜的焦距范围，然后根据物距和焦距的关系进行判断．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1af67dc27fa1fe47833eaa7cb8a2f659",
+  "textHash": "dedc010cc53b2ee8c8c4",
+  "crawledAt": "2026-12-12T09:01:02.801Z"
+}

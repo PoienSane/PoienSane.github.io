@@ -1,0 +1,33 @@
+{
+  "id": "683a0e92c1baa83f92368810a86da867",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．如图所示，容器中装有煤油，煤油重$2.8\\,\\mathrm{N}$，液面到容器底部的距离是$15\\,\\mathrm{cm}$，容器重$0.6\\,\\mathrm{N}$，容器底的受力面积是$20\\,\\mathrm{cm^{3}}$（g取$10\\,\\mathrm{N/kg}$，$\\rho _{\\text{油}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．求：<br>（1）容器底受煤油的压力<br>（2）容器对水平桌面的压强．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201503/90/014a8f94.png\">",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道煤油的密度和深度，根据$p=\\rho gh$求出容器底受煤油的压强，根据p=$\\frac{F}{S}$求出容器底受煤油的压力；<br>（2）容器对水平桌面的压力等于煤油和容器的重力之和，根据p=$\\frac{F}{S}$求出容器对水平桌面的压强．</p><p><b>解答</b> 解：（1）容器底受煤油的压强：<br>$p=\\rho gh=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 15\\times 10^{-2}\\,\\mathrm{m}=1200\\,\\mathrm{Pa}$，<br>由p=$\\frac{F}{S}$可得，容器底受煤油的压力：<br>$F=pS=1200\\,\\mathrm{Pa}\\times 20\\times 10^{-4}\\,\\mathrm{m^{3}}=2.4\\,\\mathrm{N}$；<br>（2）容器对水平桌面的压力：<br>F′$=G_{\\text{煤油}}+G_{\\text{容器}}=2.8\\,\\mathrm{N}+0.6\\,\\mathrm{N}=3.4\\,\\mathrm{N}$，<br>容器对水平桌面的压强：<br>p′$=\\frac{F′}{S}=\\frac{3.4N}{20×1{0}^{-4}{m}^{2}}=1700\\,\\mathrm{Pa}$．<br>答：（1）容器底受煤油的压力为$2.4\\,\\mathrm{N}$；<br>（2）容器对水平桌面的压强为$1700\\,\\mathrm{Pa}$．</p><p><b>点评</b> 本题考查的是液体压强和固体压强的计算方法，同时出现固、液体压力压强，要注意先后顺序：液体，先计算压强（$p=\\rho gh$），后计算压力（$F=pS$）；固体，先计算压力（在水平面上$F=G$），后计算压强（p=$\\frac{F}{S}$）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．如图所示，容器中装有煤油，煤油重$2.8\\,\\mathrm{N}$，液面到容器底部的距离是$15\\,\\mathrm{cm}$，容器重$0.6\\,\\mathrm{N}$，容器底的受力面积是$20\\,\\mathrm{cm^{3}}$（g取$10\\,\\mathrm{N/kg}$，$\\rho _{\\text{油}}=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．求：\n（1）容器底受煤油的压力\n（2）容器对水平桌面的压强．[图]",
+  "answerText": "分析 （1）知道煤油的密度和深度，根据$p=\\rho gh$求出容器底受煤油的压强，根据p=$\\frac{F}{S}$求出容器底受煤油的压力；\n（2）容器对水平桌面的压力等于煤油和容器的重力之和，根据p=$\\frac{F}{S}$求出容器对水平桌面的压强．\n解答 解：（1）容器底受煤油的压强：\n$p=\\rho gh=0.8\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 15\\times 10^{-2}\\,\\mathrm{m}=1200\\,\\mathrm{Pa}$，\n由p=$\\frac{F}{S}$可得，容器底受煤油的压力：\n$F=pS=1200\\,\\mathrm{Pa}\\times 20\\times 10^{-4}\\,\\mathrm{m^{3}}=2.4\\,\\mathrm{N}$；\n（2）容器对水平桌面的压力：\nF′$=G_{\\text{煤油}}+G_{\\text{容器}}=2.8\\,\\mathrm{N}+0.6\\,\\mathrm{N}=3.4\\,\\mathrm{N}$，\n容器对水平桌面的压强：\np′$=\\frac{F′}{S}=\\frac{3.4N}{20×1{0}^{-4}{m}^{2}}=1700\\,\\mathrm{Pa}$．\n答：（1）容器底受煤油的压力为$2.4\\,\\mathrm{N}$；\n（2）容器对水平桌面的压强为$1700\\,\\mathrm{Pa}$．\n点评 本题考查的是液体压强和固体压强的计算方法，同时出现固、液体压力压强，要注意先后顺序：液体，先计算压强（$p=\\rho gh$），后计算压力（$F=pS$）；固体，先计算压力（在水平面上$F=G$），后计算压强（p=$\\frac{F}{S}$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201503/90/014a8f94.png",
+      "local": "images/a1/a1fb5e38dfccf299bc15945fd578e7747d9de23e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_683a0e92c1baa83f92368810a86da867",
+  "textHash": "c3ace142f7586a1b4d96",
+  "crawledAt": "2026-12-12T09:37:27.288Z"
+}

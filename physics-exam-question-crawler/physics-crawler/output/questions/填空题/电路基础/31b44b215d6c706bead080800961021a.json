@@ -1,0 +1,37 @@
+{
+  "id": "31b44b215d6c706bead080800961021a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5286b021d919f.png\">小明通过实验得到两个定值电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$对应的U-I关系图象，如图所示．由图象得出，当电阻一定时，通过导体电流与导体两端的电压成________关系；定值电阻$\\mathrm{R_{1}}$________$\\mathrm{R_{2}}$ （填“＜”“＞”或“$=$”）．</p>",
+  "options": [],
+  "answer": "正比 ＜",
+  "analysis": "分析：（1）由图象可知AB是正比例函数图象，据此得出结论；<br>（2）由图象可知，两电阻两端的电压相等时通过他们的电流关系，根据欧姆定律可知：电压一定时，电流与电阻成反比即可判断两电阻的大小关系．<br>解答：（1）分析图象可知AB图象中电流与电压的关系图象是正比例函数，说明当电阻一定时，通过导体电流与导体两端的电压成正比，遵循欧姆定律；<br>（2）由图象可知，两电阻两端的电压相等时，通过$\\mathrm{R_{1}}$的电流大于通过$\\mathrm{R_{2}}$的电流，即$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，即电压一定时，电流与电阻成反比，<br>∴$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$．<br>故答案为：正比；＜．<br>点评：本题考查了学生对欧姆定律内容的理解与掌握，关键是会利用控制变量法分析图象得出相关信息．",
+  "answerIsImage": false,
+  "stemText": "[图]小明通过实验得到两个定值电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$对应的U-I关系图象，如图所示．由图象得出，当电阻一定时，通过导体电流与导体两端的电压成________关系；定值电阻$\\mathrm{R_{1}}$________$\\mathrm{R_{2}}$ （填“＜”“＞”或“$=$”）．",
+  "answerText": "正比 ＜ 分析：（1）由图象可知AB是正比例函数图象，据此得出结论；\n（2）由图象可知，两电阻两端的电压相等时通过他们的电流关系，根据欧姆定律可知：电压一定时，电流与电阻成反比即可判断两电阻的大小关系．\n解答：（1）分析图象可知AB图象中电流与电压的关系图象是正比例函数，说明当电阻一定时，通过导体电流与导体两端的电压成正比，遵循欧姆定律；\n（2）由图象可知，两电阻两端的电压相等时，通过$\\mathrm{R_{1}}$的电流大于通过$\\mathrm{R_{2}}$的电流，即$\\mathrm{I_{1}}$＞$\\mathrm{I_{2}}$，\n∵I=[图]，即电压一定时，电流与电阻成反比，\n∴$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$．\n故答案为：正比；＜．\n点评：本题考查了学生对欧姆定律内容的理解与掌握，关键是会利用控制变量法分析图象得出相关信息．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5286b021d919f.png",
+      "local": "images/2d/2d3e6e1f9755dab6f960833a043921deec4eb75e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_31b44b215d6c706bead080800961021a",
+  "textHash": "89599197ed3541f16a74",
+  "crawledAt": "2026-12-12T09:27:18.595Z"
+}

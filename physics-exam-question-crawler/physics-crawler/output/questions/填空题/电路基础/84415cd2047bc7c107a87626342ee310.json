@@ -1,0 +1,33 @@
+{
+  "id": "84415cd2047bc7c107a87626342ee310",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201703/238/dce9a702.png\">如图所示，一定值电阻$\\mathrm{R_{0}}$与最大阻值为$40\\,\\mathrm{\\Omega }$的滑动变阻器串联在电路中，闭合开关S，当滑动变阻器的滑片P滑到最左端时，电流表的示数为$0.3\\,\\mathrm{A}$；当滑动变阻器的滑片P滑到最右端时，电流表的示数为$0.1\\,\\mathrm{A}$，则此时$\\mathrm{R_{0}}$两端的电压为$2\\,\\mathrm{V}$，定值电阻$R_{0}=20\\,\\mathrm{\\Omega }$，电源电压$U=6\\,\\mathrm{V}$．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，$\\mathrm{R_{0}}$与R串联，电流表测电路中的电流．当滑动变阻器的滑片P滑到最左端时接入电路中的电阻为零，根据欧姆定律表示出电源的电压；当滑动变阻器的滑片P滑到最右端时接入电路中的电阻最大，根据电阻的串联和欧姆定律表示出电源的电压，根据电源的电压不变得出等式即可求出$\\mathrm{R_{0}}$的阻值，进一步求出电源的电压和$\\mathrm{R_{0}}$两端的电压．</p><p><b>解答</b> 解：由电路图可知，$\\mathrm{R_{0}}$与R串联，电流表测电路中的电流．<br>当滑动变阻器的滑片P滑到最左端时，接入电路中的电阻为零，<br>由I=$\\frac{U}{R}$可得，电源的电压：<br>$U=I_{1}R_{0}=0.3\\,\\mathrm{A}\\times R_{0}$，<br>当滑动变阻器的滑片P滑到最右端时，接入电路中的电阻最大，<br>因串联电路中总电阻等于各分电阻之和，<br>所以，电源的电压：<br>$U=I_{2}$（$R_{1}+R_{2}$）$=0.1\\,\\mathrm{A}\\times$（$R_{0}+40\\,\\mathrm{\\Omega }$），<br>因为电源的电压不变，<br>所以：$0.3\\,\\mathrm{A}\\times R_{0}=0.1\\,\\mathrm{A}\\times$（$R_{0}+40\\,\\mathrm{\\Omega }$），<br>解得：$R_{0}=20\\,\\mathrm{\\Omega }$，<br>电源的电压$U=I_{1}R_{0}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$．<br>由I=$\\frac{U}{R}$可得$\\mathrm{R_{0}}$两端的电压$U_{0}=I_{2}R_{0}=0.1\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$．<br>故答案为：2；20；6．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律的应用，利用好电源的电压不变是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示，一定值电阻$\\mathrm{R_{0}}$与最大阻值为$40\\,\\mathrm{\\Omega }$的滑动变阻器串联在电路中，闭合开关S，当滑动变阻器的滑片P滑到最左端时，电流表的示数为$0.3\\,\\mathrm{A}$；当滑动变阻器的滑片P滑到最右端时，电流表的示数为$0.1\\,\\mathrm{A}$，则此时$\\mathrm{R_{0}}$两端的电压为$2\\,\\mathrm{V}$，定值电阻$R_{0}=20\\,\\mathrm{\\Omega }$，电源电压$U=6\\,\\mathrm{V}$．",
+  "answerText": "分析 由电路图可知，$\\mathrm{R_{0}}$与R串联，电流表测电路中的电流．当滑动变阻器的滑片P滑到最左端时接入电路中的电阻为零，根据欧姆定律表示出电源的电压；当滑动变阻器的滑片P滑到最右端时接入电路中的电阻最大，根据电阻的串联和欧姆定律表示出电源的电压，根据电源的电压不变得出等式即可求出$\\mathrm{R_{0}}$的阻值，进一步求出电源的电压和$\\mathrm{R_{0}}$两端的电压．\n解答 解：由电路图可知，$\\mathrm{R_{0}}$与R串联，电流表测电路中的电流．\n当滑动变阻器的滑片P滑到最左端时，接入电路中的电阻为零，\n由I=$\\frac{U}{R}$可得，电源的电压：\n$U=I_{1}R_{0}=0.3\\,\\mathrm{A}\\times R_{0}$，\n当滑动变阻器的滑片P滑到最右端时，接入电路中的电阻最大，\n因串联电路中总电阻等于各分电阻之和，\n所以，电源的电压：\n$U=I_{2}$（$R_{1}+R_{2}$）$=0.1\\,\\mathrm{A}\\times$（$R_{0}+40\\,\\mathrm{\\Omega }$），\n因为电源的电压不变，\n所以：$0.3\\,\\mathrm{A}\\times R_{0}=0.1\\,\\mathrm{A}\\times$（$R_{0}+40\\,\\mathrm{\\Omega }$），\n解得：$R_{0}=20\\,\\mathrm{\\Omega }$，\n电源的电压$U=I_{1}R_{0}=0.3\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$．\n由I=$\\frac{U}{R}$可得$\\mathrm{R_{0}}$两端的电压$U_{0}=I_{2}R_{0}=0.1\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$．\n故答案为：2；20；6．\n点评 本题考查了串联电路的特点和欧姆定律的应用，利用好电源的电压不变是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201703/238/dce9a702.png",
+      "local": "images/8c/8c3b6ca8bbc3ddc3bf57f0e077c10351b8341a58.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_84415cd2047bc7c107a87626342ee310",
+  "textHash": "cb537f93335599940249",
+  "crawledAt": "2026-12-12T09:02:30.200Z"
+}

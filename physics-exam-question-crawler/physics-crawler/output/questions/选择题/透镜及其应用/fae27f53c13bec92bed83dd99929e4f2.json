@@ -1,0 +1,45 @@
+{
+  "id": "fae27f53c13bec92bed83dd99929e4f2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "透镜及其应用",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某同学在探究凸透镜成像的实验中，蜡烛到光屏的距离为$60\\,\\mathrm{cm}$，他想在光屏上成一个与蜡烛等大的像（保持蜡烛到光屏的距离不变），应选择的凸透镜是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "焦距大于$30\\,\\mathrm{cm}$的"
+    },
+    {
+      "label": "B",
+      "html": "焦距小于$30\\,\\mathrm{cm}$的"
+    },
+    {
+      "label": "C",
+      "html": "焦距等于$30\\,\\mathrm{cm}$的"
+    },
+    {
+      "label": "D",
+      "html": "焦距等于$15\\,\\mathrm{cm}$的"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：要解决此题，需要掌握凸透镜成像的规律之一：当物距等于二倍焦距，像距也等于二倍焦距，成倒立、等大实像．<br>解答：蜡烛到光屏的距离为$60\\,\\mathrm{cm}$，在光屏上得到一个清晰等大的像．所以$60\\,\\mathrm{cm}=u+v$，即$u=v=30\\,\\mathrm{cm}$；<br>当$u=v=30\\,\\mathrm{cm}=2f$时，成倒立、等大实像，故$f=15\\,\\mathrm{cm}$．<br>故选D．<br>点评：本题主要考查的是凸透镜成像规律的应用，关键是记熟成像规律，并搞清成像特点与物距之间的关系，注意题目中告诉的是“蜡烛到光屏的距离为$60\\,\\mathrm{cm}$”．既不是像距，也不是物距．",
+  "answerIsImage": false,
+  "stemText": "某同学在探究凸透镜成像的实验中，蜡烛到光屏的距离为$60\\,\\mathrm{cm}$，他想在光屏上成一个与蜡烛等大的像（保持蜡烛到光屏的距离不变），应选择的凸透镜是",
+  "answerText": "D 分析：要解决此题，需要掌握凸透镜成像的规律之一：当物距等于二倍焦距，像距也等于二倍焦距，成倒立、等大实像．\n解答：蜡烛到光屏的距离为$60\\,\\mathrm{cm}$，在光屏上得到一个清晰等大的像．所以$60\\,\\mathrm{cm}=u+v$，即$u=v=30\\,\\mathrm{cm}$；\n当$u=v=30\\,\\mathrm{cm}=2f$时，成倒立、等大实像，故$f=15\\,\\mathrm{cm}$．\n故选D．\n点评：本题主要考查的是凸透镜成像规律的应用，关键是记熟成像规律，并搞清成像特点与物距之间的关系，注意题目中告诉的是“蜡烛到光屏的距离为$60\\,\\mathrm{cm}$”．既不是像距，也不是物距．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fae27f53c13bec92bed83dd99929e4f2",
+  "textHash": "c905af271893964b7c0b",
+  "crawledAt": "2026-12-12T09:31:58.981Z"
+}

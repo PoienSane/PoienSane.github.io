@@ -1,0 +1,41 @@
+{
+  "id": "7fad240917b98a708e8f37cdf5bdc03e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年安徽省蚌埠二中高一自主招生考试物理试卷（解析版）",
+  "year": "2007",
+  "province": "安徽",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示，a、b两盏灯都能发光，且在电路变化时灯不会被烧坏，若滑动变阻器的触头P向左移动时，两盏灯亮暗的变化情况是（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828964246/SYS201310240906382896424004_ST/images0.png\"><br>A．b均变亮<br>B．b均变暗<br>C．a变亮、b变暗<br>D．a变暗、b变亮",
+  "options": [],
+  "answer": "<em>分析：</em>从电路图可知，灯泡a和滑动变阻器并联，再与灯泡b串联，当滑片向左移动时，滑动变阻器接入电路电阻减小，滑动变阻器两端的电压也减小，灯泡a两端的电压也减小（当滑片移到最左端时，灯泡a被短路，灯泡熄灭），灯泡b两端的电压增大，两灯泡的电阻不变，从而可知两灯泡亮度的变化．<br><em>解答：</em>解：滑动变阻器的触头P向左移动时，灯泡a两端的电压变小，电阻不变，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828964246/SYS201310240906382896424004_DA/0.png\">可知灯泡a的实际功率减小，灯泡变暗，<br>灯泡b两端的电压变大，电阻不变，根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828964246/SYS201310240906382896424004_DA/1.png\">可知灯泡b的实际功率变大，灯泡变亮．<br>故选D．<br><em>点评：</em>本题考查滑动变阻器的使用和欧姆定律的应用，关键知道滑片移到过程中电路的连接情况和灯泡两端电压的变化，这是本题的重点也是难点．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，a、b两盏灯都能发光，且在电路变化时灯不会被烧坏，若滑动变阻器的触头P向左移动时，两盏灯亮暗的变化情况是（ ）\n[图]\nA．b均变亮\nB．b均变暗\nC．a变亮、b变暗\nD．a变暗、b变亮",
+  "answerText": "分析：从电路图可知，灯泡a和滑动变阻器并联，再与灯泡b串联，当滑片向左移动时，滑动变阻器接入电路电阻减小，滑动变阻器两端的电压也减小，灯泡a两端的电压也减小（当滑片移到最左端时，灯泡a被短路，灯泡熄灭），灯泡b两端的电压增大，两灯泡的电阻不变，从而可知两灯泡亮度的变化．\n解答：解：滑动变阻器的触头P向左移动时，灯泡a两端的电压变小，电阻不变，根据公式P=[图]可知灯泡a的实际功率减小，灯泡变暗，\n灯泡b两端的电压变大，电阻不变，根据公式P=[图]可知灯泡b的实际功率变大，灯泡变亮．\n故选D．\n点评：本题考查滑动变阻器的使用和欧姆定律的应用，关键知道滑片移到过程中电路的连接情况和灯泡两端电压的变化，这是本题的重点也是难点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828964246/SYS201310240906382896424004_ST/images0.png",
+      "local": "images/df/df09b8e276d056c78992e068c7cdd2135212e80b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828964246/SYS201310240906382896424004_DA/0.png",
+      "local": "images/e6/e63c90523a5d63493caccfbbe864409997ea9498.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409063828964246/SYS201310240906382896424004_DA/1.png",
+      "local": "images/da/da57fb722226a930991cc171dbc50c9b40f9f9c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7fad240917b98a708e8f37cdf5bdc03e",
+  "textHash": "853cd6a1395035d19fb6",
+  "crawledAt": "2026-12-12T09:26:03.813Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "7b8006ad4cb8805972aa302a4da4a2bc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/101/f4c96e3b.png\">先在溢水杯中装满水（水面与溢水口齐平），水深为$10\\,\\mathrm{cm}$，水的质量为$0.8\\,\\mathrm{kg}$，再放入一块重$3\\,\\mathrm{N}$的木块，静止时刚好一半浸入水中；溢出的水全部用空的小烧杯接住（如图所示）．（g取$10\\,\\mathrm{N/kg}$）<br>求：<br>（1）水溢出后溢水杯底受到水的压强是多少？<br>（2）小烧杯中水（溢出的水）的质量等于多少？<br>（3）木块的体积是多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据液体的压强公式$p=\\rho gh$，确定h的大小后；可求压强；<br>（2）根据物体状态求出浮力，$F_{\\text{浮}}=G_{\\text{物}}$，再根据阿基米德原理$F_{\\text{浮}}=G_{\\text{排}}$；可知溢出水的质量等于木块的质量；<br>（3）根据阿基米德原理变形后得出$V_{\\text{排}}=$<table><tbody><tr><td>F浮</td></tr><tr><td>$\\rho _{\\text{水}}\\,\\mathrm{g}$</td></tr></tbody></table>，代入数值后求出$V_{\\text{排}}$；再根据$V_{\\text{排}}$与$V_{\\text{木}}$的关系（一半浸没），可求木块体积．</p><p><em>解答：</em>解：（1）溢出水后，水的高度不变，即$h=10\\,\\mathrm{cm}=0.1\\,\\mathrm{m}$；<br>故水杯底受到水的压强是：<br>$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}=1000\\,\\mathrm{Pa}$；<br>（2）木块漂浮，故所受浮力为：$F_{\\text{浮}}=G_{\\text{木}}=3\\,\\mathrm{N}$；<br>根据阿基米德原理$F_{\\text{浮}}=G_{\\text{排}}$得：<br>$G_{\\text{排}}=F_{\\text{浮}}=3\\,\\mathrm{N}$；<br>故溢出水的质量为：$m_{\\text{溢}}=$<table><tbody><tr><td>G排</td></tr><tr><td>g</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{N}$</td></tr><tr><td>10Nkg</td></tr></tbody></table>$=0.3$ kg；<br>（3）木块漂浮：$F_{\\text{浮}}=G_{\\text{木}}=3\\,\\mathrm{N}$；<br>∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$，<br>∴木块浸入水中的体积为：<br>$V_{\\text{排}}=$<table><tbody><tr><td>F浮</td></tr><tr><td>$\\rho _{\\text{水}}\\,\\mathrm{g}$</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{N}$</td></tr><tr><td>$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=3\\times 10^{-4}$ $m^{3}$；<br>由于木块一半浸没，故木块体积为：<br>$V_{\\text{木}}=2\\,\\mathrm{V}_{\\text{排}}=2\\times 3\\times 10^{-4}$ $m^{3}=6\\times 10^{-4}$ $m^{3}$；<br>答：（1）水杯底受到水的压强是$1000\\,\\mathrm{Pa}$；<br>（2）小烧杯中水的质量为$0.3\\,\\mathrm{kg}$；<br>（3）木块的体积是$6\\times 10^{-4}$ $m^{3}$．</p><p><em>点评：</em>熟练运用液体压强公式和阿基米德原理知识；对公式进行适当的变形，代入题目中的已知条件，充分考虑物体所处的状态；可解答此题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]先在溢水杯中装满水（水面与溢水口齐平），水深为$10\\,\\mathrm{cm}$，水的质量为$0.8\\,\\mathrm{kg}$，再放入一块重$3\\,\\mathrm{N}$的木块，静止时刚好一半浸入水中；溢出的水全部用空的小烧杯接住（如图所示）．（g取$10\\,\\mathrm{N/kg}$）\n求：\n（1）水溢出后溢水杯底受到水的压强是多少？\n（2）小烧杯中水（溢出的水）的质量等于多少？\n（3）木块的体积是多少？",
+  "answerText": "分析：（1）根据液体的压强公式$p=\\rho gh$，确定h的大小后；可求压强；\n（2）根据物体状态求出浮力，$F_{\\text{浮}}=G_{\\text{物}}$，再根据阿基米德原理$F_{\\text{浮}}=G_{\\text{排}}$；可知溢出水的质量等于木块的质量；\n（3）根据阿基米德原理变形后得出$V_{\\text{排}}=$F浮 | \n$\\rho _{\\text{水}}\\,\\mathrm{g}$ | \n，代入数值后求出$V_{\\text{排}}$；再根据$V_{\\text{排}}$与$V_{\\text{木}}$的关系（一半浸没），可求木块体积．\n解答：解：（1）溢出水后，水的高度不变，即$h=10\\,\\mathrm{cm}=0.1\\,\\mathrm{m}$；\n故水杯底受到水的压强是：\n$p=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.1\\,\\mathrm{m}=1000\\,\\mathrm{Pa}$；\n（2）木块漂浮，故所受浮力为：$F_{\\text{浮}}=G_{\\text{木}}=3\\,\\mathrm{N}$；\n根据阿基米德原理$F_{\\text{浮}}=G_{\\text{排}}$得：\n$G_{\\text{排}}=F_{\\text{浮}}=3\\,\\mathrm{N}$；\n故溢出水的质量为：$m_{\\text{溢}}=$G排 | \ng | \n$=$$3\\,\\mathrm{N}$ | \n10Nkg | \n$=0.3$ kg；\n（3）木块漂浮：$F_{\\text{浮}}=G_{\\text{木}}=3\\,\\mathrm{N}$；\n∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$，\n∴木块浸入水中的体积为：\n$V_{\\text{排}}=$F浮 | \n$\\rho _{\\text{水}}\\,\\mathrm{g}$ | \n$=$$3\\,\\mathrm{N}$ | \n$1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$ | \n$=3\\times 10^{-4}$ $m^{3}$；\n由于木块一半浸没，故木块体积为：\n$V_{\\text{木}}=2\\,\\mathrm{V}_{\\text{排}}=2\\times 3\\times 10^{-4}$ $m^{3}=6\\times 10^{-4}$ $m^{3}$；\n答：（1）水杯底受到水的压强是$1000\\,\\mathrm{Pa}$；\n（2）小烧杯中水的质量为$0.3\\,\\mathrm{kg}$；\n（3）木块的体积是$6\\times 10^{-4}$ $m^{3}$．\n点评：熟练运用液体压强公式和阿基米德原理知识；对公式进行适当的变形，代入题目中的已知条件，充分考虑物体所处的状态；可解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/101/f4c96e3b.png",
+      "local": "images/bb/bbd25fa19931d9ca0ba671b8ae00c689371bb671.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_7b8006ad4cb8805972aa302a4da4a2bc",
+  "textHash": "e8be414b6e37c454ddd0",
+  "crawledAt": "2026-12-12T09:46:03.245Z"
+}

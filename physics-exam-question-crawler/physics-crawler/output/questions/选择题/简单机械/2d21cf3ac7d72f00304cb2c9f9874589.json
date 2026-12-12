@@ -1,0 +1,70 @@
+{
+  "id": "2d21cf3ac7d72f00304cb2c9f9874589",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5285976ff2af0.png\">体重为$510\\,\\mathrm{N}$的人，站在水平地面上对地面的压强为$p_{1}$，如图所示，用滑轮组拉物体A沿水平方向做匀速运动，此时人对地面的压强为$p_{2}$，压强变化了2750pa．已知人一只脚的面积是$200\\,\\mathrm{cm^{2}}$，滑轮组的机械效率为80%．（不计绳重和摩擦，地面上的定滑轮与物体A相连的绳子沿水平方向，地面上的定滑轮与动滑轮相连的绳子沿竖直方向，人对绳子的拉力与对地面的压力始终竖直向下且在同一直线上），则下列说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "绳子自由端受到的拉力大小是$110\\,\\mathrm{N}$"
+    },
+    {
+      "label": "B",
+      "html": "人对地面的压力为$300\\,\\mathrm{N}$"
+    },
+    {
+      "label": "C",
+      "html": "物体A与地面的摩擦力$176\\,\\mathrm{N}$"
+    },
+    {
+      "label": "D",
+      "html": "动滑轮重$44\\,\\mathrm{N}$"
+    }
+  ],
+  "answer": "ACD",
+  "analysis": "分析：（1）对人受力分析，人站在水平地面上时受两个力：重力$G_{\\text{人}}$和支持力$\\mathrm{N_{1}}$；对地面的压强$\\mathrm{P_{1}}$，<br>当用滑轮组拉物体A运动时受到三个力：重力$G_{\\text{人}}$、绳子拉力F、地面支持力$\\mathrm{N_{2}}$，对地面的压强$p_{2}$，则可根据人对地面压强的变化值求绳子的拉力大小；<br>（2）根据二力平衡知识可知，用重力减去绳子的拉力即为对地面的压力；<br>（3）因为滑轮组中动滑轮是由两股绳子承担，则$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/382499.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176348.png\">，所以利用$f=2\\eta F$即可求出摩擦力；<br>（4）在不计绳重和摩擦的条件下，则F=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（$G_{\\text{动}}+f$），由此可求动滑轮的重力．<br>解答：（1）对人受力分析，人站在地面上静止时受两个力：重力$G_{\\text{人}}$和支持力$\\mathrm{N_{1}}$；当拉动水面上的物体时，受到三个力：重力$G_{\\text{人}}$、绳子拉力F、地面支持力$\\mathrm{N_{2}}$，所以人站在水平地面上对地面的压力减小了，大小等于F，则$\\Delta P=$<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">，<br>∴$F=\\Delta PS=2750\\,\\mathrm{Pa}\\times 2\\times 200\\times 10^{-4}\\,\\mathrm{m^{2}}=110\\,\\mathrm{N}$．<br>（2）人对地面的压力$F_{\\text{压}}=G-F=510\\,\\mathrm{N}-110\\,\\mathrm{N}=400\\,\\mathrm{N}$；<br>（3）因为滑轮组中动滑轮是由两股绳子承担，$s_{1}=2\\,\\mathrm{s}_{2}$，<br>则由$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/382499.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176348.png\">得：<br>物体A与地面的摩擦力：$f=2\\eta F=2\\times 80\\%\\times 110\\,\\mathrm{N}=176\\,\\mathrm{N}$；<br>（4）在不计绳重和摩擦的条件下，则F=<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（$G_{\\text{动}}+f$），<br>∴动滑轮重：$G_{\\text{动}}=2\\,\\mathrm{F}-f=2\\times 110\\,\\mathrm{N}-176\\,\\mathrm{N}=44\\,\\mathrm{N}$．<br>故选ACD．<br>点评：本题为力学综合题，考查了学生对压强公式、效率公式、力的合成的掌握和运用，综合性强，要求灵活运用所学知识，注意正确分析滑轮组，实质使用时两个定滑轮，一个动滑轮，拉力移动距离为物体A移动的距离的二倍，这是解答本题的关键，属于较难的题．",
+  "answerIsImage": false,
+  "stemText": "[图]体重为$510\\,\\mathrm{N}$的人，站在水平地面上对地面的压强为$p_{1}$，如图所示，用滑轮组拉物体A沿水平方向做匀速运动，此时人对地面的压强为$p_{2}$，压强变化了2750pa．已知人一只脚的面积是$200\\,\\mathrm{cm^{2}}$，滑轮组的机械效率为80%．（不计绳重和摩擦，地面上的定滑轮与物体A相连的绳子沿水平方向，地面上的定滑轮与动滑轮相连的绳子沿竖直方向，人对绳子的拉力与对地面的压力始终竖直向下且在同一直线上），则下列说法正确的是",
+  "answerText": "ACD 分析：（1）对人受力分析，人站在水平地面上时受两个力：重力$G_{\\text{人}}$和支持力$\\mathrm{N_{1}}$；对地面的压强$\\mathrm{P_{1}}$，\n当用滑轮组拉物体A运动时受到三个力：重力$G_{\\text{人}}$、绳子拉力F、地面支持力$\\mathrm{N_{2}}$，对地面的压强$p_{2}$，则可根据人对地面压强的变化值求绳子的拉力大小；\n（2）根据二力平衡知识可知，用重力减去绳子的拉力即为对地面的压力；\n（3）因为滑轮组中动滑轮是由两股绳子承担，则$\\eta =$[图]$=$[图]$=$[图]，所以利用$f=2\\eta F$即可求出摩擦力；\n（4）在不计绳重和摩擦的条件下，则F=[图]（$G_{\\text{动}}+f$），由此可求动滑轮的重力．\n解答：（1）对人受力分析，人站在地面上静止时受两个力：重力$G_{\\text{人}}$和支持力$\\mathrm{N_{1}}$；当拉动水面上的物体时，受到三个力：重力$G_{\\text{人}}$、绳子拉力F、地面支持力$\\mathrm{N_{2}}$，所以人站在水平地面上对地面的压力减小了，大小等于F，则$\\Delta P=$[图]，\n∴$F=\\Delta PS=2750\\,\\mathrm{Pa}\\times 2\\times 200\\times 10^{-4}\\,\\mathrm{m^{2}}=110\\,\\mathrm{N}$．\n（2）人对地面的压力$F_{\\text{压}}=G-F=510\\,\\mathrm{N}-110\\,\\mathrm{N}=400\\,\\mathrm{N}$；\n（3）因为滑轮组中动滑轮是由两股绳子承担，$s_{1}=2\\,\\mathrm{s}_{2}$，\n则由$\\eta =$[图]$=$[图]$=$[图]得：\n物体A与地面的摩擦力：$f=2\\eta F=2\\times 80\\%\\times 110\\,\\mathrm{N}=176\\,\\mathrm{N}$；\n（4）在不计绳重和摩擦的条件下，则F=[图]（$G_{\\text{动}}+f$），\n∴动滑轮重：$G_{\\text{动}}=2\\,\\mathrm{F}-f=2\\times 110\\,\\mathrm{N}-176\\,\\mathrm{N}=44\\,\\mathrm{N}$．\n故选ACD．\n点评：本题为力学综合题，考查了学生对压强公式、效率公式、力的合成的掌握和运用，综合性强，要求灵活运用所学知识，注意正确分析滑轮组，实质使用时两个定滑轮，一个动滑轮，拉力移动距离为物体A移动的距离的二倍，这是解答本题的关键，属于较难的题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5285976ff2af0.png",
+      "local": "images/5d/5de51dd40845a64e946e39567f59b142f3db4616.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/26908.png",
+      "local": "images/fb/fb38618da42704cb0bf60275700df9b615af2a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/382499.png",
+      "local": "images/9a/9abc17c0e33d036208038e3922daaa26b011b863.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176348.png",
+      "local": "images/1d/1d38b1f17478cd9295c7312a6c6cb9867fe20e3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2d21cf3ac7d72f00304cb2c9f9874589",
+  "textHash": "a6321942b29a8a15c91c",
+  "crawledAt": "2026-12-12T09:25:22.164Z"
+}

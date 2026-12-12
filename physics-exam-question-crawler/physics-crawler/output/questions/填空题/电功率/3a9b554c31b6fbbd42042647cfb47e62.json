@@ -1,0 +1,37 @@
+{
+  "id": "3a9b554c31b6fbbd42042647cfb47e62",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小林利用定值电阻R进行实验，记录的实验数据如下表所示．表中I为通过电阻R的电流，P为电阻R的电功率．请根据表中数据归纳电功率P与电流I的关系：在________的条件下，P=________．<br><table><tbody><tr><td>$I/A$</td><td>0.2</td><td>0.3</td><td>0.4</td><td>0.5</td><td>0.6</td><td>0.7</td></tr><tr><td>$P/W$</td><td>1.2</td><td>2.7</td><td>4.8</td><td>7.5</td><td>10.8</td><td>14.7</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "电阻R不变 $30\\,\\mathrm{\\Omega }$?$I^{2}$",
+  "analysis": "分析：本题是探究电功率跟电流的关系，根据电功率公式$P=I^{2}R$可知，要归纳电功率和电流的关系需要保持电阻R不变．取一组数据代入电功率公式，可求出电阻，然后可归纳出电功率与电流的关系．<br>解答：根据电功率公式$P=I^{2}R$可知，要归纳电功率和电流的关系需要保持电阻R不变；<br>根据表中一组电流和电功率的数据，代入电功率公式$P=I^{2}R$可得：R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19357.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/288267.png\">$=30\\,\\mathrm{\\Omega }$；<br>根据电功率公式$P=I^{2}R=30\\,\\mathrm{\\Omega }$?$I^{2}$．<br>故答案为：保持电阻R不变； $30\\,\\mathrm{\\Omega }$?$I^{2}$．<br>点评：本题考查了学生对电功率公式的应用，可以根据题意选择合适的公式，并可以根据$P=UI$，$P=I^{2}R$，来判断当电路中的电流发生变化时电功率的变化情况．注意在计算中，电阻的单位．",
+  "answerIsImage": false,
+  "stemText": "小林利用定值电阻R进行实验，记录的实验数据如下表所示．表中I为通过电阻R的电流，P为电阻R的电功率．请根据表中数据归纳电功率P与电流I的关系：在________的条件下，P=________．\n$I/A$ | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | \n$P/W$ | 1.2 | 2.7 | 4.8 | 7.5 | 10.8 | 14.7 |",
+  "answerText": "电阻R不变 $30\\,\\mathrm{\\Omega }$?$I^{2}$ 分析：本题是探究电功率跟电流的关系，根据电功率公式$P=I^{2}R$可知，要归纳电功率和电流的关系需要保持电阻R不变．取一组数据代入电功率公式，可求出电阻，然后可归纳出电功率与电流的关系．\n解答：根据电功率公式$P=I^{2}R$可知，要归纳电功率和电流的关系需要保持电阻R不变；\n根据表中一组电流和电功率的数据，代入电功率公式$P=I^{2}R$可得：R=[图]$=$[图]$=30\\,\\mathrm{\\Omega }$；\n根据电功率公式$P=I^{2}R=30\\,\\mathrm{\\Omega }$?$I^{2}$．\n故答案为：保持电阻R不变； $30\\,\\mathrm{\\Omega }$?$I^{2}$．\n点评：本题考查了学生对电功率公式的应用，可以根据题意选择合适的公式，并可以根据$P=UI$，$P=I^{2}R$，来判断当电路中的电流发生变化时电功率的变化情况．注意在计算中，电阻的单位．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19357.png",
+      "local": "images/28/28c28e8665b80f3a8125d570a4ec155299492e2c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/288267.png",
+      "local": "images/82/8261d01c91112c2db31fd5c4fb409917a178b36f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_3a9b554c31b6fbbd42042647cfb47e62",
+  "textHash": "84010e52a5895f42e644",
+  "crawledAt": "2026-12-12T09:42:33.453Z"
+}

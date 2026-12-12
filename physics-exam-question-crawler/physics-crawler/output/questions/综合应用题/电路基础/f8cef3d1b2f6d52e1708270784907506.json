@@ -1,0 +1,61 @@
+{
+  "id": "f8cef3d1b2f6d52e1708270784907506",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图，滑动变阻器上标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，电源电压恒定为$6\\,\\mathrm{V}$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$．闭合开关S，移动滑动变阻器滑片开某一位置时，电流表示数为$0.2\\,\\mathrm{A}$，电压表示数为$2\\,\\mathrm{V}$．求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_ST/SYS201712301142428781207878_ST.001.png\" width=\"138\" height=\"147\"></p><p>（1）电阻R1的阻值；</p><p>（2）此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能；</p><p>（3）为保证电路安全，通电10秒内，电阻R1上允许消耗电能的范围．</p>",
+  "options": [],
+  "answer": "（1）电阻R1的阻值为$10\\,\\mathrm{\\Omega }$；</p><p>（2）此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能为$48\\,\\mathrm{J}$；</p><p>（3）为保证电路安全，通电10秒内，电阻R1上允许消耗电能的范围为$1\\,\\mathrm{J}$～$9\\,\\mathrm{J}$．",
+  "analysis": "【解析】</p><p>试题分析：由电路图可知，R1与R2串联，电压表测R1两端的电压，电流表测电路中的电流．</p><p>（1）根据欧姆定律求出电阻R1的阻值；</p><p>（2）根据串联电路的电压特点求出变阻器两端的电压，根据$W=UIt$求出此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能；</p><p>（3）根据欧姆定律求出电压表的示数最大时电路中的电流，然后与电流表的量程确定电路中的最大电流，根据$W=UIt$求出通电10秒内电阻R1上最大消耗电能；当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，根据电阻的串联和欧姆定律求出电路中的最小电流，再根据$W=I2Rt$求出通电10秒内电阻R1上最小消耗电能，然后得出答案．</p><p>解：由电路图可知，R1与R2串联，电压表测R1两端的电压，电流表测电路中的电流．</p><p>（1）由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.001.png\" width=\"10\" height=\"36\" class=\"math-img\">可得，电阻R1的阻值：</p><p>$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.002.png\" width=\"19\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.003.png\" width=\"35\" height=\"36\" class=\"math-img\">$=10\\,\\mathrm{\\Omega }$；</p><p>（2）因串联电路中总电压等于各分电压之和，</p><p>所以，变阻器两端的电压：</p><p>$U2=U$﹣$U1=6\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=4\\,\\mathrm{V}$，</p><p>此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能：</p><p>$W2=U2It=4\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=48\\,\\mathrm{J}$；</p><p>（3）当电压表的示数U1′$=3\\,\\mathrm{V}$时，电路中的电流：</p><p>$I_{\\text{大}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.004.png\" width=\"38\" height=\"47\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.005.png\" width=\"35\" height=\"36\" class=\"math-img\">$=0.3\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，</p><p>所以，电路中的最大电流为$0.3\\,\\mathrm{A}$，</p><p>通电10秒内电阻R1上最大消耗电能：</p><p>W1大$=U1$′$I_{\\text{大}}\\,\\mathrm{t}$′$=3\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=9\\,\\mathrm{J}$，</p><p>当滑动变阻器接入电路中的电阻最大时，</p><p>因串联电路中总电阻等于各分电阻之和，</p><p>所以，电路中的电流：</p><p>$I_{\\text{小}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.006.png\" width=\"48\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.007.png\" width=\"75\" height=\"36\" class=\"math-img\">$=0.1\\,\\mathrm{A}$，</p><p>通电10秒内电阻R1上最小消耗电能：</p><p>W1小$=I$小2R1t′$=$（$0.1\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=1\\,\\mathrm{J}$，</p><p>所以，电阻R1上允许消耗电能的范围为$1\\,\\mathrm{J}$～$9\\,\\mathrm{J}$．</p><p>答：（1）电阻R1的阻值为$10\\,\\mathrm{\\Omega }$；</p><p>（2）此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能为$48\\,\\mathrm{J}$；</p><p>（3）为保证电路安全，通电10秒内，电阻R1上允许消耗电能的范围为$1\\,\\mathrm{J}$～$9\\,\\mathrm{J}$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图，滑动变阻器上标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，电源电压恒定为$6\\,\\mathrm{V}$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$．闭合开关S，移动滑动变阻器滑片开某一位置时，电流表示数为$0.2\\,\\mathrm{A}$，电压表示数为$2\\,\\mathrm{V}$．求：\n[图]\n（1）电阻R1的阻值；\n（2）此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能；\n（3）为保证电路安全，通电10秒内，电阻R1上允许消耗电能的范围．",
+  "answerText": "（1）电阻R1的阻值为$10\\,\\mathrm{\\Omega }$；\n（2）此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能为$48\\,\\mathrm{J}$；\n（3）为保证电路安全，通电10秒内，电阻R1上允许消耗电能的范围为$1\\,\\mathrm{J}$～$9\\,\\mathrm{J}$． 【解析】\n试题分析：由电路图可知，R1与R2串联，电压表测R1两端的电压，电流表测电路中的电流．\n（1）根据欧姆定律求出电阻R1的阻值；\n（2）根据串联电路的电压特点求出变阻器两端的电压，根据$W=UIt$求出此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能；\n（3）根据欧姆定律求出电压表的示数最大时电路中的电流，然后与电流表的量程确定电路中的最大电流，根据$W=UIt$求出通电10秒内电阻R1上最大消耗电能；当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，根据电阻的串联和欧姆定律求出电路中的最小电流，再根据$W=I2Rt$求出通电10秒内电阻R1上最小消耗电能，然后得出答案．\n解：由电路图可知，R1与R2串联，电压表测R1两端的电压，电流表测电路中的电流．\n（1）由I=[图]可得，电阻R1的阻值：\n$R1=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n（2）因串联电路中总电压等于各分电压之和，\n所以，变阻器两端的电压：\n$U2=U$﹣$U1=6\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能：\n$W2=U2It=4\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}\\times 60\\,\\mathrm{s}=48\\,\\mathrm{J}$；\n（3）当电压表的示数U1′$=3\\,\\mathrm{V}$时，电路中的电流：\n$I_{\\text{大}}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，\n所以，电路中的最大电流为$0.3\\,\\mathrm{A}$，\n通电10秒内电阻R1上最大消耗电能：\nW1大$=U1$′$I_{\\text{大}}\\,\\mathrm{t}$′$=3\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=9\\,\\mathrm{J}$，\n当滑动变阻器接入电路中的电阻最大时，\n因串联电路中总电阻等于各分电阻之和，\n所以，电路中的电流：\n$I_{\\text{小}}=$[图]$=$[图]$=0.1\\,\\mathrm{A}$，\n通电10秒内电阻R1上最小消耗电能：\nW1小$=I$小2R1t′$=$（$0.1\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=1\\,\\mathrm{J}$，\n所以，电阻R1上允许消耗电能的范围为$1\\,\\mathrm{J}$～$9\\,\\mathrm{J}$．\n答：（1）电阻R1的阻值为$10\\,\\mathrm{\\Omega }$；\n（2）此时的滑动变阻器通电$1\\,\\mathrm{min}$消耗的电能为$48\\,\\mathrm{J}$；\n（3）为保证电路安全，通电10秒内，电阻R1上允许消耗电能的范围为$1\\,\\mathrm{J}$～$9\\,\\mathrm{J}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_ST/SYS201712301142428781207878_ST.001.png",
+      "local": "images/64/64be986fee9b41e0143b68742aabc3bb21d7f7f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.001.png",
+      "local": "images/30/3045022553a2a4a4d7a3eca70141e31a364795a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.002.png",
+      "local": "images/91/91049043a9cd4ce75bf1189ed3e98b66397d95e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.003.png",
+      "local": "images/bd/bd18eb10dd32db3565411cd3c417fb2c1e7d60b1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.004.png",
+      "local": "images/d7/d70a81502ba22e48d73d3666ee660944a55f43fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.005.png",
+      "local": "images/3f/3f73cfb46c17e14b889660243676891018b4e124.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.006.png",
+      "local": "images/ba/baf53842cb5ca55266951735dc2c6fd86c3c3f35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a4053271/SYS201712301142428781207878_DA/SYS201712301142428781207878_DA.007.png",
+      "local": "images/8b/8bfd09600c975d24c1e310055e7ba3010d83d68e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f8cef3d1b2f6d52e1708270784907506",
+  "textHash": "c1f1be632a3c724b7582",
+  "crawledAt": "2026-12-12T10:02:59.148Z"
+}

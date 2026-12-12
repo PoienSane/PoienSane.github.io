@@ -1,0 +1,33 @@
+{
+  "id": "b548d497157d0b4d6c32ebdd5be792c7",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "2．路灯高为6.8米，人的高度为1.7米，当人行走时，头顶的影子在地面上以1米/秒的速度匀速移动，则（ ）<table><tbody><tr><td></td><td>A．</td><td>人不可能匀速行走</td><td></td><td>B．</td><td>人以0.75米/秒的速度匀速行走</td></tr><tr><td></td><td>C．</td><td>人以4米/秒的速度匀速行走</td><td></td><td>D．</td><td>人以0.25米/秒的速度匀速行走</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 当人在路灯正下方时，人的影子在人的脚下，当人远离路灯时，人头顶的影子也在以同样的方向移动，人移动时，如图，△CA′B′∽△CDB，根据速度公式求出人移动的距离，头顶影子移动的距离，根据相似三角形对应边成比例求出人移动的速度．</p><p><b>解答</b> <img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201204/41/08a70f02.png\">解：如分析中的图，当人在路灯的正下方时，人的影子在B点，当人从B向B'移动时，人头顶的影子从B点向C点移动，<br>人和影子移动的时间是相同的，设人和影子移动的时间是t，人移动的速度为v，<br>根据速度公式得，BB′$=vt$，$BC=1\\,\\mathrm{m/s}$•t，<br>所以 B′$C=BC-BB$′$=1\\,\\mathrm{m/s}$•t-vt，<br>人移动时，△CA′B′∽△CDB，<br>所以，$\\frac{A′B′}{BD}=\\frac{B′C}{BC}$，<br>所以，$\\frac{1.7m}{6.8m}=\\frac{1m/s-vt}{1m/s•t}$，<br>所以，$v=0.75\\,\\mathrm{m/s}$．<br>故选B．</p><p><b>点评</b> 本题注意两个点：（1）人在路灯正下方时，人的影子在人的脚下．<br>（2）当人远离时，人的影子和人以相同的方向远离路灯．当人移动时，构成两个相似三角形，根据相似三角形对应边成比例求出未知量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2．路灯高为6.8米，人的高度为1.7米，当人行走时，头顶的影子在地面上以1米/秒的速度匀速移动，则（ ） | A． | 人不可能匀速行走 | | B． | 人以0.75米/秒的速度匀速行走 | \n | C． | 人以4米/秒的速度匀速行走 | | D． | 人以0.25米/秒的速度匀速行走 |",
+  "answerText": "分析 当人在路灯正下方时，人的影子在人的脚下，当人远离路灯时，人头顶的影子也在以同样的方向移动，人移动时，如图，△CA′B′∽△CDB，根据速度公式求出人移动的距离，头顶影子移动的距离，根据相似三角形对应边成比例求出人移动的速度．\n解答 [图]解：如分析中的图，当人在路灯的正下方时，人的影子在B点，当人从B向B'移动时，人头顶的影子从B点向C点移动，\n人和影子移动的时间是相同的，设人和影子移动的时间是t，人移动的速度为v，\n根据速度公式得，BB′$=vt$，$BC=1\\,\\mathrm{m/s}$•t，\n所以 B′$C=BC-BB$′$=1\\,\\mathrm{m/s}$•t-vt，\n人移动时，△CA′B′∽△CDB，\n所以，$\\frac{A′B′}{BD}=\\frac{B′C}{BC}$，\n所以，$\\frac{1.7m}{6.8m}=\\frac{1m/s-vt}{1m/s•t}$，\n所以，$v=0.75\\,\\mathrm{m/s}$．\n故选B．\n点评 本题注意两个点：（1）人在路灯正下方时，人的影子在人的脚下．\n（2）当人远离时，人的影子和人以相同的方向远离路灯．当人移动时，构成两个相似三角形，根据相似三角形对应边成比例求出未知量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201204/41/08a70f02.png",
+      "local": "images/ea/ea1a6e7a45a7fa46ccdf2dc693332ab922207e3d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b548d497157d0b4d6c32ebdd5be792c7",
+  "textHash": "d2fe021d51b74664b8e1",
+  "crawledAt": "2026-12-12T09:13:54.215Z"
+}

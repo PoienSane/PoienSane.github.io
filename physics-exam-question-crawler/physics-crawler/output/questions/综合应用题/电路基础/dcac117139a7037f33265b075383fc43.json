@@ -1,0 +1,101 @@
+{
+  "id": "dcac117139a7037f33265b075383fc43",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，电源电压$18\\,\\mathrm{V}$不变，灯泡L规格为“$15\\,\\mathrm{V}45\\,\\mathrm{W}$”，且灯丝电阻不随温度变化，电流表量程为“0﹣$0.6\\,\\mathrm{A}$”和“0﹣$3\\,\\mathrm{A}$”，电压表的量程为“0﹣$3\\,\\mathrm{V}$”和“0﹣$15\\,\\mathrm{V}$”，滑动变阻器R的规格为“$10\\,\\mathrm{\\Omega }3\\,\\mathrm{A}$”和“$30\\,\\mathrm{\\Omega }2\\,\\mathrm{A}$”。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_ST/SYS202005251906546306961299_ST.001.png\" width=\"355\" height=\"188\"></p><p>(1)小灯泡正常发光时的电阻。</p><p>(2)只闭合开关S1，电流表选取合适量程，移动滑片P，可使灯泡L正常发光。求流过电流表的最小电流。</p><p>(3) 只闭合开关S2、S4，将滑片P置于中点O处（可能重新选择了电流表量程和变阻器）电流表指计指到满偏刻度的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_ST/SYS202005251906546306961299_ST.002.png\" width=\"16\" height=\"41\">位置，若将滑片P从中点移到最左端A，两表示数的I﹣U关系如图乙所示，求滑片P在最右端B处时，R0消耗的电功率是多少？</p>",
+  "options": [],
+  "answer": "($1)5\\,\\mathrm{\\Omega }$；($2)1.2\\,\\mathrm{A}$；($3)2.7\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>(1)由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.001.png\" width=\"87\" height=\"45\">可得，小灯泡的电阻</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.002.png\" width=\"159\" height=\"48\"></p><p>(2)只闭合开关S1且灯泡L正常发光时，等效电路图如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.003.png\" width=\"156\" height=\"103\"></p><p>灯泡正常发光时，通过的电流</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.004.png\" width=\"137\" height=\"45\"></p><p>则滑动变阻器R的规格为“$10\\,\\mathrm{\\Omega }$ $3\\,\\mathrm{A}$”，当滑动变阻器接入电路中的电阻最大时，流过电流表的示数最小，因串联电路中总电阻等于各分电阻之和，所以，流过电流表的示数最小</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.005.png\" width=\"215\" height=\"45\"></p><p>(3)只闭合开关S2、S4，将滑片P置于中点O处，等效电路图如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.006.png\" width=\"165\" height=\"112\"></p><p>滑片P移到最左端A时，R0两端的电压等于电源的电压UA＝$18\\,\\mathrm{V}$，由图乙可知，横坐标每个小格代表的电压为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.007.png\" width=\"69\" height=\"41\"></p><p>则P在中点O时的电压</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.008.png\" width=\"121\" height=\"24\" class=\"math-img\"></p><p>此时电流表指计指到满偏刻度的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.009.png\" width=\"13\" height=\"35\" class=\"math-img\">位置，其示数为$2\\,\\mathrm{A}$或$0.4\\,\\mathrm{A}$，电流表的示数为I1＝$2\\,\\mathrm{A}$时，变阻器的最大阻值</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.010.png\" width=\"244\" height=\"48\"></p><p>与题意不符；</p><p>当电流表的示数为I2＝$0.4\\,\\mathrm{A}$时，变阻器的最大阻值</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.011.png\" width=\"252\" height=\"48\"></p><p>符合题意，所以，所用变阻器的规格为“$30\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，电流表的量程为“0<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.012.png\" width=\"15\" height=\"11\" class=\"math-img\">$0.6\\,\\mathrm{A}$”此时电路的总电阻</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.013.png\" width=\"155\" height=\"48\"></p><p>因串联电路中总电阻等于各分电阻之和，所以R0的阻值</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.014.png\" width=\"247\" height=\"41\"></p><p>滑片P在最右端B处时，接入电路中的电阻最大，此时电路中的电流</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.015.png\" width=\"208\" height=\"48\"></p><p>此时R0消耗的电功率</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.016.png\" width=\"223\" height=\"25\"></p><p>答：(1)小灯泡的电阻是$5\\,\\mathrm{\\Omega }$；</p><p>(2)只闭合开关S1，移动滑片P，可使灯泡L正常发光，流过电流表的最小电流是$1.2\\,\\mathrm{A}$；</p><p>(3)滑片P在最右端B处时，R0消耗的电功率为$2.7\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，电源电压$18\\,\\mathrm{V}$不变，灯泡L规格为“$15\\,\\mathrm{V}45\\,\\mathrm{W}$”，且灯丝电阻不随温度变化，电流表量程为“0﹣$0.6\\,\\mathrm{A}$”和“0﹣$3\\,\\mathrm{A}$”，电压表的量程为“0﹣$3\\,\\mathrm{V}$”和“0﹣$15\\,\\mathrm{V}$”，滑动变阻器R的规格为“$10\\,\\mathrm{\\Omega }3\\,\\mathrm{A}$”和“$30\\,\\mathrm{\\Omega }2\\,\\mathrm{A}$”。求：\n[图]\n(1)小灯泡正常发光时的电阻。\n(2)只闭合开关S1，电流表选取合适量程，移动滑片P，可使灯泡L正常发光。求流过电流表的最小电流。\n(3) 只闭合开关S2、S4，将滑片P置于中点O处（可能重新选择了电流表量程和变阻器）电流表指计指到满偏刻度的[图]位置，若将滑片P从中点移到最左端A，两表示数的I﹣U关系如图乙所示，求滑片P在最右端B处时，R0消耗的电功率是多少？",
+  "answerText": "($1)5\\,\\mathrm{\\Omega }$；($2)1.2\\,\\mathrm{A}$；($3)2.7\\,\\mathrm{W}$ 【解析】\n(1)由[图]可得，小灯泡的电阻\n[图]\n(2)只闭合开关S1且灯泡L正常发光时，等效电路图如下图所示：\n[图]\n灯泡正常发光时，通过的电流\n[图]\n则滑动变阻器R的规格为“$10\\,\\mathrm{\\Omega }$ $3\\,\\mathrm{A}$”，当滑动变阻器接入电路中的电阻最大时，流过电流表的示数最小，因串联电路中总电阻等于各分电阻之和，所以，流过电流表的示数最小\n[图]\n(3)只闭合开关S2、S4，将滑片P置于中点O处，等效电路图如下图所示：\n[图]\n滑片P移到最左端A时，R0两端的电压等于电源的电压UA＝$18\\,\\mathrm{V}$，由图乙可知，横坐标每个小格代表的电压为\n[图]\n则P在中点O时的电压\n[图]\n此时电流表指计指到满偏刻度的[图]位置，其示数为$2\\,\\mathrm{A}$或$0.4\\,\\mathrm{A}$，电流表的示数为I1＝$2\\,\\mathrm{A}$时，变阻器的最大阻值\n[图]\n与题意不符；\n当电流表的示数为I2＝$0.4\\,\\mathrm{A}$时，变阻器的最大阻值\n[图]\n符合题意，所以，所用变阻器的规格为“$30\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”，电流表的量程为“0[图]$0.6\\,\\mathrm{A}$”此时电路的总电阻\n[图]\n因串联电路中总电阻等于各分电阻之和，所以R0的阻值\n[图]\n滑片P在最右端B处时，接入电路中的电阻最大，此时电路中的电流\n[图]\n此时R0消耗的电功率\n[图]\n答：(1)小灯泡的电阻是$5\\,\\mathrm{\\Omega }$；\n(2)只闭合开关S1，移动滑片P，可使灯泡L正常发光，流过电流表的最小电流是$1.2\\,\\mathrm{A}$；\n(3)滑片P在最右端B处时，R0消耗的电功率为$2.7\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_ST/SYS202005251906546306961299_ST.001.png",
+      "local": "images/9a/9a442043c94213889798aa688d0593ec292b9bf8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_ST/SYS202005251906546306961299_ST.002.png",
+      "local": "images/7f/7fb1be17abb635120cabc2de23984f9ace2a094e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.001.png",
+      "local": "images/7c/7cae79a7d07c1fdecd36c22bf8b8564e38a28d65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.002.png",
+      "local": "images/77/77ba637e897cf51d2975f1915f681697cc76de27.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.003.png",
+      "local": "images/28/284399092166ab7fc0f6f86c46cef08c98d8be10.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.004.png",
+      "local": "images/d4/d4388ea557ad308aa2c9181baeff62120b07251b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.005.png",
+      "local": "images/d0/d0d76a7604c6cd7022deadf82b81cfc3ab404d97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.006.png",
+      "local": "images/e7/e7b7c3bae654d3e75fd675a19b28db3e1270cd9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.007.png",
+      "local": "images/df/dfacec95729afa7eb5336be3b5339046dcf33abe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.008.png",
+      "local": "images/20/201464ce1d7c8ebf79b0cd4b2f661e129739d5bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.009.png",
+      "local": "images/72/72f415ef0d0ea8646ffffef0fe1d4c82cb759a60.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.010.png",
+      "local": "images/cc/cca6d51cebeda60de3c3abb7c1bcea2ba045d679.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.011.png",
+      "local": "images/85/85b02facc233d15b7a2367252a6eff9702b9044c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.012.png",
+      "local": "images/03/03267e41df6541b3fcb95c2120f96d8d16d71961.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.013.png",
+      "local": "images/4a/4ae64000e073954a2ff53acf47aebd2abbcf5b1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.014.png",
+      "local": "images/24/249da8c357ffc40b6635edc7fc6730ec1e4288ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.015.png",
+      "local": "images/69/6971c5706c20824c641e6aa6d7263cad1240fd0e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/05/25/19/59fe2f63/SYS202005251906546306961299_DA/SYS202005251906546306961299_DA.016.png",
+      "local": "images/1a/1a4b1d72b5cba039dd3bda379cccf4b9230c816d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_dcac117139a7037f33265b075383fc43",
+  "textHash": "7709c57c8376988784d3",
+  "crawledAt": "2026-12-12T08:45:43.251Z"
+}

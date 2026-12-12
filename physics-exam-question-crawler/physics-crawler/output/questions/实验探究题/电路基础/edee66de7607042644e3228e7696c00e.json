@@ -1,0 +1,33 @@
+{
+  "id": "edee66de7607042644e3228e7696c00e",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明研究某家用电热器的工作原理时发现，该电热器由阻值可调的加热体和指示灯并联组成。小浩用小灯泡L和滑动变阻器R组成实验电路如图所示。下表是小浩测到的实验数据，分析数据可知电路消耗的总电功率$P_{\\text{总}}$和滑动变阻器R消耗功率$P_{\\text{热}}$的关系式是<u> </u>。<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023576184173.jpg\"><br><table><tbody><tr><td>$U/V$<br></td><td>3<br></td><td>3<br></td><td>3<br></td><td>3<br></td><td>3<br></td><td>3<br></td><td>3<br></td></tr><tr><td>$I_{1}/A$<br></td><td>0.6<br></td><td>0.7<br></td><td>0.9<br></td><td>1<br></td><td>1.1<br></td><td>1.2<br></td><td>1.3<br></td></tr><tr><td>$I_{2}/A$<br></td><td>0.8<br></td><td>0.9<br></td><td>1.1<br></td><td>1.2<br></td><td>1.3<br></td><td>1.4<br></td><td>1.5<br></td></tr><tr><td>$P_{\\text{热}}/W$<br></td><td>1.8<br></td><td>2.1<br></td><td>2.7<br></td><td>3<br></td><td>3.3<br></td><td>3.6<br></td><td>3.9<br></td></tr><tr><td>$P_{\\text{总}}/W$<br></td><td>2.4<br></td><td>2.7<br></td><td>3.3<br></td><td>3.6<br></td><td>3.9<br></td><td>4.2<br></td><td>4.5<br></td></tr></tbody></table> </p>",
+  "options": [],
+  "answer": "$P_{\\text{总}}=P_{\\text{热}}+0.6\\,\\mathrm{W}$</p><p><br>试题分析：实验中滑动变阻器和灯泡L并联，用电器互不影响，干路电流等于各支路电流之和，<br>$I_{L}=I_{2}-I_{1}$，由表中数据可知通过灯泡的电流不变为$0.2\\,\\mathrm{A}$，又因为电源电压不变，所以灯泡的功率为定值；得$P_{\\text{总}}=P_{\\text{热}}+P_{L}$，移项得$P_{L}=P_{\\text{总}}-P_{\\text{热}}=0.6\\,\\mathrm{W}$，所以电路消耗的总电功率$P_{\\text{总}}$和滑动变阻器R消耗功率$P_{\\text{热}}$的关系为$P_{\\text{总}}=P_{\\text{热}}+0.6\\,\\mathrm{W}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明研究某家用电热器的工作原理时发现，该电热器由阻值可调的加热体和指示灯并联组成。小浩用小灯泡L和滑动变阻器R组成实验电路如图所示。下表是小浩测到的实验数据，分析数据可知电路消耗的总电功率$P_{\\text{总}}$和滑动变阻器R消耗功率$P_{\\text{热}}$的关系式是 。\n[图]\n$U/V$\n | 3\n | 3\n | 3\n | 3\n | 3\n | 3\n | 3\n | \n$I_{1}/A$\n | 0.6\n | 0.7\n | 0.9\n | 1\n | 1.1\n | 1.2\n | 1.3\n | \n$I_{2}/A$\n | 0.8\n | 0.9\n | 1.1\n | 1.2\n | 1.3\n | 1.4\n | 1.5\n | \n$P_{\\text{热}}/W$\n | 1.8\n | 2.1\n | 2.7\n | 3\n | 3.3\n | 3.6\n | 3.9\n | \n$P_{\\text{总}}/W$\n | 2.4\n | 2.7\n | 3.3\n | 3.6\n | 3.9\n | 4.2\n | 4.5\n |",
+  "answerText": "$P_{\\text{总}}=P_{\\text{热}}+0.6\\,\\mathrm{W}$\n试题分析：实验中滑动变阻器和灯泡L并联，用电器互不影响，干路电流等于各支路电流之和，\n$I_{L}=I_{2}-I_{1}$，由表中数据可知通过灯泡的电流不变为$0.2\\,\\mathrm{A}$，又因为电源电压不变，所以灯泡的功率为定值；得$P_{\\text{总}}=P_{\\text{热}}+P_{L}$，移项得$P_{L}=P_{\\text{总}}-P_{\\text{热}}=0.6\\,\\mathrm{W}$，所以电路消耗的总电功率$P_{\\text{总}}$和滑动变阻器R消耗功率$P_{\\text{热}}$的关系为$P_{\\text{总}}=P_{\\text{热}}+0.6\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023576184173.jpg",
+      "local": "images/fb/fbe248ba20dd313c67a9f192a18e411be6674125.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_edee66de7607042644e3228e7696c00e",
+  "textHash": "5d938e84a15e2d674ee5",
+  "crawledAt": "2026-12-12T09:04:28.533Z"
+}

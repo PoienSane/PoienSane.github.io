@@ -1,0 +1,77 @@
+{
+  "id": "de981c14af755cf033fbb236630731d2",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小华在探究导体中电流跟电阻的关系时，实验室为其提供的器材有：学生电源(电压$6\\,\\mathrm{V}$)、电流表、电压表、定值电阻($5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、 $20\\,\\mathrm{\\Omega }$、$25\\,\\mathrm{\\Omega }$各一只)、电阻箱、滑动变阻器M ($20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$)、滑动变阻器N ($30\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$)、开关、导线若干。</p></strong><p>(1)如图甲，小华按要求连接好电路。</p><p>(2)在某次实验中，闭合开关，小华发现电流表示数为零，电压表示数约$1\\,\\mathrm{V}$，她移动滑动变阻器滑片时，电流表指针不动，电压表指针的偏转发生改变，则电路中出现的故障可能是_____。</p><p>(3)小华预设定值电阻两端的电压为$2.8\\,\\mathrm{V}$不变，在某次操作中，她断开开关S，用$10\\,\\mathrm{\\Omega }$的电阻替换$5\\,\\mathrm{\\Omega }$的电阻，然后马上闭合开关S，但老师指出此操作不规范，你认为操作不规范的原因是：______，为了保证电路元件安全、电压表的示数不变，应先断开开关S，将滑片P从原位置移到阻值最________(大、小)处，再闭合开关将滑片P从向_________端(A、B)移动。</p><p>(4)排除故障后，更换不同阻值的定值电阻进行了多次实验，记录实验数据如下表：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_ST/SYS202007240606286381158176_ST.001.png\" width=\"582\" height=\"184\"></p><p>请你帮助小华在I-R图像中完成描点并画好图像___________，分析表中数据和图像可得到的结论是：_____。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_ST/SYS202007240606286381158176_ST.002.png\" width=\"185\" height=\"171\"></p><p>(5)实验中选择的滑动变阻器是______。( M、N)</p><p>(6)小华还设计了一个巧测某电阻Rx阻值的实验电路，如图乙，图中R为电阻箱，要求仅利用电阻箱读数来表达Rx的阻值。请在下面方案的空白处填上适当内容。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_ST/SYS202007240606286381158176_ST.003.png\" width=\"177\" height=\"155\"></p><p>①将开关接a，调节电阻箱和滑动变阻器滑片P至适当位置，使电流表示数为I，记下___；</p><p>②将开关接b，保持____位置不变，调节电阻箱，使电流表的示数______，记下___；</p><p>③则$Rx=$______。(用所测物理量符号表示)</p>",
+  "options": [],
+  "answer": "R断路 替换电阻后，没有调节滑动变阻器 大 B <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.001.png\" width=\"245\" height=\"260\"> 电压一定时，电流与电阻成反比 N 电阻箱阻值R1 滑片 为I 电阻箱阻值R2 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.002.png\" width=\"48\" height=\"24\" class=\"math-img\">",
+  "analysis": "【解析】</p><p>(2)[1]电流表指针不动说明串联电路中出现断路，电压表并在R两端且有示数，所以电路中故障可能是R断路；</p><p>(3)[2][3][4]用10替换5的电阻后，为了保护电路，应将滑动变阻器滑到最阻值处（A处）后再闭合开关，然后调节滑片P向B端移动；</p><p>(4)[5]由描点法画出图像，如图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.003.png\" width=\"190\" height=\"202\"></p><p>[6]分析数据和图像可知：电压一定时，电流与电阻成反比；</p><p>(5)[7]实验中保持电压表示数为$2.8\\,\\mathrm{V}$，那么当电阻为25时，滑动变阻器需较大电阻，由串联分压公式可知：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.004.png\" width=\"66\" height=\"47\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.005.png\" width=\"121\" height=\"47\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.006.png\" width=\"82\" height=\"25\" class=\"math-img\">。</p><p>所以变动变阻器选用的是N(30 $1\\,\\mathrm{A}$)；</p><p>(6)[8]将开关接a，调节电阻箱和滑动变阻器，使电流表示数为I，并记下电阻器的阻值R1；</p><p>[9][10][11]将开关接b，保持滑动变阻器滑片P位置不变，调节电阻箱使电流表的示数仍为I，记下电阻箱的阻值R2；</p><p>[12]此题运用等效替代法，即开关接到b时，电阻箱的阻值等效于开关接到a时电阻箱与<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.007.png\" width=\"20\" height=\"24\" class=\"math-img\">的电阻和，即：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.008.png\" width=\"82\" height=\"25\" class=\"math-img\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.009.png\" width=\"82\" height=\"25\" class=\"math-img\">。</p>",
+  "answerIsImage": false,
+  "stemText": "小华在探究导体中电流跟电阻的关系时，实验室为其提供的器材有：学生电源(电压$6\\,\\mathrm{V}$)、电流表、电压表、定值电阻($5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、 $20\\,\\mathrm{\\Omega }$、$25\\,\\mathrm{\\Omega }$各一只)、电阻箱、滑动变阻器M ($20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$)、滑动变阻器N ($30\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$)、开关、导线若干。\n(1)如图甲，小华按要求连接好电路。\n(2)在某次实验中，闭合开关，小华发现电流表示数为零，电压表示数约$1\\,\\mathrm{V}$，她移动滑动变阻器滑片时，电流表指针不动，电压表指针的偏转发生改变，则电路中出现的故障可能是_____。\n(3)小华预设定值电阻两端的电压为$2.8\\,\\mathrm{V}$不变，在某次操作中，她断开开关S，用$10\\,\\mathrm{\\Omega }$的电阻替换$5\\,\\mathrm{\\Omega }$的电阻，然后马上闭合开关S，但老师指出此操作不规范，你认为操作不规范的原因是：______，为了保证电路元件安全、电压表的示数不变，应先断开开关S，将滑片P从原位置移到阻值最________(大、小)处，再闭合开关将滑片P从向_________端(A、B)移动。\n(4)排除故障后，更换不同阻值的定值电阻进行了多次实验，记录实验数据如下表：\n[图]\n请你帮助小华在I-R图像中完成描点并画好图像___________，分析表中数据和图像可得到的结论是：_____。\n[图]\n(5)实验中选择的滑动变阻器是______。( M、N)\n(6)小华还设计了一个巧测某电阻Rx阻值的实验电路，如图乙，图中R为电阻箱，要求仅利用电阻箱读数来表达Rx的阻值。请在下面方案的空白处填上适当内容。\n[图]\n①将开关接a，调节电阻箱和滑动变阻器滑片P至适当位置，使电流表示数为I，记下___；\n②将开关接b，保持____位置不变，调节电阻箱，使电流表的示数______，记下___；\n③则$Rx=$______。(用所测物理量符号表示)",
+  "answerText": "R断路 替换电阻后，没有调节滑动变阻器 大 B [图] 电压一定时，电流与电阻成反比 N 电阻箱阻值R1 滑片 为I 电阻箱阻值R2 [图] 【解析】\n(2)[1]电流表指针不动说明串联电路中出现断路，电压表并在R两端且有示数，所以电路中故障可能是R断路；\n(3)[2][3][4]用10替换5的电阻后，为了保护电路，应将滑动变阻器滑到最阻值处（A处）后再闭合开关，然后调节滑片P向B端移动；\n(4)[5]由描点法画出图像，如图所示：\n[图]\n[6]分析数据和图像可知：电压一定时，电流与电阻成反比；\n(5)[7]实验中保持电压表示数为$2.8\\,\\mathrm{V}$，那么当电阻为25时，滑动变阻器需较大电阻，由串联分压公式可知：\n[图]\n[图]\n[图]。\n所以变动变阻器选用的是N(30 $1\\,\\mathrm{A}$)；\n(6)[8]将开关接a，调节电阻箱和滑动变阻器，使电流表示数为I，并记下电阻器的阻值R1；\n[9][10][11]将开关接b，保持滑动变阻器滑片P位置不变，调节电阻箱使电流表的示数仍为I，记下电阻箱的阻值R2；\n[12]此题运用等效替代法，即开关接到b时，电阻箱的阻值等效于开关接到a时电阻箱与[图]的电阻和，即：\n[图]\n[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_ST/SYS202007240606286381158176_ST.001.png",
+      "local": "images/dd/dd15c1548c4e79d6afbc2c679d6b43461782b626.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_ST/SYS202007240606286381158176_ST.002.png",
+      "local": "images/40/40b64f49c32e5fa3e3e9b5ab9dbce698d3359167.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_ST/SYS202007240606286381158176_ST.003.png",
+      "local": "images/0d/0d70b260ed38948549478687e13abcfa752f3dde.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.001.png",
+      "local": "images/cf/cf11f21d9e2ff64d124842d9c8f69d2826240431.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.002.png",
+      "local": "images/9d/9daee12a127f9e1bd0b0c8848073e83417f2aad8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.003.png",
+      "local": "images/a4/a4c11749f26dfca46bb2b0824f05ba3a760a0836.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.004.png",
+      "local": "images/a4/a433bb6c800019394d079d691e0466686bb581c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.005.png",
+      "local": "images/12/1249a947bbd364edbfb908bb04c63a910ef21f0f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.006.png",
+      "local": "images/8d/8d477a3ea60f7ba3932ea40c14dc77c3b772c24c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.007.png",
+      "local": "images/7b/7b647b11acd7b964cf01c92ce9548e4b2a4dc0b0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.008.png",
+      "local": "images/fe/fe8dc512ebdbd55a57644f7cbe4b164d99b8eaac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/24/06/fd872495/SYS202007240606286381158176_DA/SYS202007240606286381158176_DA.009.png",
+      "local": "images/e4/e4217407112a9340c38b81cb4b5d362a4497798e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_de981c14af755cf033fbb236630731d2",
+  "textHash": "034a4ad47d32b322a3f0",
+  "crawledAt": "2026-12-12T08:44:25.145Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "43afc908d5e1b9c7cec48b9280737a5c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/52843ceb112c1.png\">如图所示：若电源电压为$10\\,\\mathrm{V}$，$\\mathrm{V_{1}}$示数为$7\\,\\mathrm{V}$，$\\mathrm{V_{2}}$为$5\\,\\mathrm{V}$，则$\\mathrm{L_{1}}$ $\\mathrm{L_{2}}$，$\\mathrm{L_{3}}$两端电压为多少？</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201311/52843ceb259f3.png\">解：（1）由电路图知：三个灯泡串联在电路中，",
+  "analysis": "电压表$\\mathrm{V_{1}}$测$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{L_{2}}$和L的$_{3}$电压，等效电路图如图所示；<br>（2）由电路图及串联电路特点及题意可得：<br>$U_{L1}+U_{L2}=7\\,\\mathrm{V}$ ①；<br>$U_{L2}+U_{L3}=5\\,\\mathrm{V}$ ②；<br>$U_{L1}+U_{L2}+U_{L3}=9\\,\\mathrm{V}$ ③；<br>$U_{L1}=4\\,\\mathrm{V}$，$U_{L2}=3\\,\\mathrm{V}$，$U_{L3}=2\\,\\mathrm{V}$．<br>答：$\\mathrm{L_{1}}$ 两端电压$4\\,\\mathrm{V}$，$\\mathrm{L_{2}}$两端电压是$3\\,\\mathrm{V}$，$\\mathrm{L_{3}}$两端电压$2\\,\\mathrm{V}$．<br>分析：（1）分电路结构，画出等效电路图；<br>（2）根据串联电路的特点，结合题意可求出各灯两端的点压．<br>点评：本题考查学生分析电路结构的能力，考查对串联电路特点的掌握情况，是一道基础题．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示：若电源电压为$10\\,\\mathrm{V}$，$\\mathrm{V_{1}}$示数为$7\\,\\mathrm{V}$，$\\mathrm{V_{2}}$为$5\\,\\mathrm{V}$，则$\\mathrm{L_{1}}$ $\\mathrm{L_{2}}$，$\\mathrm{L_{3}}$两端电压为多少？",
+  "answerText": "[图]解：（1）由电路图知：三个灯泡串联在电路中， 电压表$\\mathrm{V_{1}}$测$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的电压，电压表$\\mathrm{V_{2}}$测$\\mathrm{L_{2}}$和L的$_{3}$电压，等效电路图如图所示；\n（2）由电路图及串联电路特点及题意可得：\n$U_{L1}+U_{L2}=7\\,\\mathrm{V}$ ①；\n$U_{L2}+U_{L3}=5\\,\\mathrm{V}$ ②；\n$U_{L1}+U_{L2}+U_{L3}=9\\,\\mathrm{V}$ ③；\n$U_{L1}=4\\,\\mathrm{V}$，$U_{L2}=3\\,\\mathrm{V}$，$U_{L3}=2\\,\\mathrm{V}$．\n答：$\\mathrm{L_{1}}$ 两端电压$4\\,\\mathrm{V}$，$\\mathrm{L_{2}}$两端电压是$3\\,\\mathrm{V}$，$\\mathrm{L_{3}}$两端电压$2\\,\\mathrm{V}$．\n分析：（1）分电路结构，画出等效电路图；\n（2）根据串联电路的特点，结合题意可求出各灯两端的点压．\n点评：本题考查学生分析电路结构的能力，考查对串联电路特点的掌握情况，是一道基础题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/52843ceb112c1.png",
+      "local": "images/41/41a5590d0d56009c75dc06efaeeaa13f68910605.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/52843ceb259f3.png",
+      "local": "images/60/6071369bbe8a824b2089b96a0ca6fc50dd116d1c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_43afc908d5e1b9c7cec48b9280737a5c",
+  "textHash": "b7f7b73ece7a99a7e5de",
+  "crawledAt": "2026-12-12T08:58:51.508Z"
+}

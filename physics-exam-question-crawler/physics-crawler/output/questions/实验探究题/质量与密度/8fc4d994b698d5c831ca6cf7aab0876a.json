@@ -1,0 +1,65 @@
+{
+  "id": "8fc4d994b698d5c831ca6cf7aab0876a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年浙江省杭州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小杰同学发现了一个金属块，他想知道它的重力和密度．他手中只有一只量程较小的弹簧秤，当他用此弹簧秤测量此金属块的重力时．发现已超过弹簧秤的最大量程，于是他设计了如图所示的装置去测量．图中OA：$OB=1$：3，用细绳把金属块悬挂于A点，用弹簧秤在B点施加一个竖直向上的力，当OB杠杆水平静止时，弹簧秤读数为1.8牛．当向容器中加水，金属块浸没于水中后，弹簧秤读数为$1.2\\,\\mathrm{N}$，g取$10\\,\\mathrm{N/kg}$．<br>求（1）金属块的重力为多少？<br>（2）金属块浸没于水中后所受到的浮力为多大？<br>（3）金属块的密度是多少？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）未浸入水时杠杆在拉力和金属块的重力作用下处于转动平衡状态，则由杠杆的平衡条件可求得金属块的重力； <br>（2）当金属块浸入水中时，由杠杆的平衡条件可求得绳对A点的拉力，而绳对重物的拉力与重物对绳子的拉力为作用力与反作用力，故可知金属块所受拉力，则由力的合成可求得浮力；<br>（3）由浮力公式$F=\\rho gV$可求得金属块排开水的体积，即可得金属块的体积，由重力公式可求得金属块的质量，则由密度公式可求得金属块的密度．<br><em>解答：</em>解：（1）杠杆在弹簧秤的拉力及重物对A的拉力作用下而处于平衡状态，则由力矩平衡可得：<br>$\\mathrm{F_{1}}$?$0B=F_{G}$?OA<br>则$F_{G}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/0.png\">$=3\\times 1.8\\,\\mathrm{N}=5.4\\,\\mathrm{N}$；<br>因金属块受重力和拉力而处于平衡状态，故此金属块的重力$G=F_{G}=5.4\\,\\mathrm{N}$；<br>（2）浸没水中后由力矩平衡可知：<br>$\\mathrm{F_{2}}$?$OB=F$′OA<br>F′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/1.png\">$=3\\times 1.2\\,\\mathrm{N}=3.6\\,\\mathrm{N}$；<br>金属块此时受重力G、浮力$F_{\\text{浮}}$及拉力F′而处于平衡状态，故有：<br>$G=F_{\\text{浮}}+F$′<br>则浮力$F_{\\text{浮}}=G-F$′$=5.4\\,\\mathrm{N}-3.6\\,\\mathrm{N}=1.8\\,\\mathrm{N}$；<br>（3）由$F_{\\text{浮}}=\\rho gV$得：<br>V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/3.png\">$=1.8\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>金属块质量m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/5.png\">$=0.54\\,\\mathrm{kg}$；<br>则金属块的密度$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/7.png\">$=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}=3\\,\\mathrm{g/cm^{3}}$；<br>答：（1）金属块的重力为$5.4\\,\\mathrm{N}$；（2）金属块所受浮力为$1.8\\,\\mathrm{N}$；（3）金属块的密度为$3\\,\\mathrm{g/cm^{3}}$．<br><em>点评：</em>本题综合了杠杆的力矩平衡关系、浮力公式、密度公式及受力分析等，对学生要求较高；学生应通过受力分析将以上知识点加以综合利用，才能准确求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小杰同学发现了一个金属块，他想知道它的重力和密度．他手中只有一只量程较小的弹簧秤，当他用此弹簧秤测量此金属块的重力时．发现已超过弹簧秤的最大量程，于是他设计了如图所示的装置去测量．图中OA：$OB=1$：3，用细绳把金属块悬挂于A点，用弹簧秤在B点施加一个竖直向上的力，当OB杠杆水平静止时，弹簧秤读数为1.8牛．当向容器中加水，金属块浸没于水中后，弹簧秤读数为$1.2\\,\\mathrm{N}$，g取$10\\,\\mathrm{N/kg}$．\n求（1）金属块的重力为多少？\n（2）金属块浸没于水中后所受到的浮力为多大？\n（3）金属块的密度是多少？\n[图]",
+  "answerText": "分析：（1）未浸入水时杠杆在拉力和金属块的重力作用下处于转动平衡状态，则由杠杆的平衡条件可求得金属块的重力； \n（2）当金属块浸入水中时，由杠杆的平衡条件可求得绳对A点的拉力，而绳对重物的拉力与重物对绳子的拉力为作用力与反作用力，故可知金属块所受拉力，则由力的合成可求得浮力；\n（3）由浮力公式$F=\\rho gV$可求得金属块排开水的体积，即可得金属块的体积，由重力公式可求得金属块的质量，则由密度公式可求得金属块的密度．\n解答：解：（1）杠杆在弹簧秤的拉力及重物对A的拉力作用下而处于平衡状态，则由力矩平衡可得：\n$\\mathrm{F_{1}}$?$0B=F_{G}$?OA\n则$F_{G}=$[图]$=3\\times 1.8\\,\\mathrm{N}=5.4\\,\\mathrm{N}$；\n因金属块受重力和拉力而处于平衡状态，故此金属块的重力$G=F_{G}=5.4\\,\\mathrm{N}$；\n（2）浸没水中后由力矩平衡可知：\n$\\mathrm{F_{2}}$?$OB=F$′OA\nF′$=$[图]$=3\\times 1.2\\,\\mathrm{N}=3.6\\,\\mathrm{N}$；\n金属块此时受重力G、浮力$F_{\\text{浮}}$及拉力F′而处于平衡状态，故有：\n$G=F_{\\text{浮}}+F$′\n则浮力$F_{\\text{浮}}=G-F$′$=5.4\\,\\mathrm{N}-3.6\\,\\mathrm{N}=1.8\\,\\mathrm{N}$；\n（3）由$F_{\\text{浮}}=\\rho gV$得：\nV=[图]$=$[图]$=1.8\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n金属块质量m=[图]$=$[图]$=0.54\\,\\mathrm{kg}$；\n则金属块的密度$\\rho =$[图]$=$[图]$=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}=3\\,\\mathrm{g/cm^{3}}$；\n答：（1）金属块的重力为$5.4\\,\\mathrm{N}$；（2）金属块所受浮力为$1.8\\,\\mathrm{N}$；（3）金属块的密度为$3\\,\\mathrm{g/cm^{3}}$．\n点评：本题综合了杠杆的力矩平衡关系、浮力公式、密度公式及受力分析等，对学生要求较高；学生应通过受力分析将以上知识点加以综合利用，才能准确求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_ST/images0.png",
+      "local": "images/4e/4eafaeb9c8725c3d2ed96c2945dcde543306e07f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/0.png",
+      "local": "images/bd/bd4419bf629c09a6bd9ca4adf67de9667c429516.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/1.png",
+      "local": "images/09/09973b9e541b719395ebd29894973e36bc756692.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/2.png",
+      "local": "images/45/453880c5f098e3af41013ab79c5d52d54e3d340a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/3.png",
+      "local": "images/80/80f5e444faafe862957addf496c9ad7500f19eaa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/4.png",
+      "local": "images/73/73fb88dba41653a79d0e5821dc5256169c36b289.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/5.png",
+      "local": "images/95/95a43ed46aecc88fc253fbf77f4372645406c4e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/6.png",
+      "local": "images/67/67aaeb72594b0aebc74ba5f770326d291039a02b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951013_DA/7.png",
+      "local": "images/44/441c040338c18f06ae1adf68a9a552c7b5082163.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8fc4d994b698d5c831ca6cf7aab0876a",
+  "textHash": "ca23d58b6676d22e94ef",
+  "crawledAt": "2026-12-12T09:55:19.122Z"
+}

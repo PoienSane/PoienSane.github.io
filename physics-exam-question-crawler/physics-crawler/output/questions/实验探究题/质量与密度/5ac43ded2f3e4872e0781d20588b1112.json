@@ -1,0 +1,33 @@
+{
+  "id": "5ac43ded2f3e4872e0781d20588b1112",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201405/171/9f4dc161.png\">某学校科技小组的同学们设计了一个自动冲刷厕所的水箱模型，这种水箱模型能把自来水管供给的较小流量的水储存到一定量后，自动开启放水阀门，冲刷便池中的污物．如图是这种水箱模型的主要部件的截面示意图．图中水箱A是一个边长为$50\\,\\mathrm{cm}$的正方体；浮筒B是一个质量为$0.2\\,\\mathrm{kg}$的空心圆柱体，其底面积$S_{B}$为$80\\,\\mathrm{cm^{2}}$，高为$35\\,\\mathrm{cm}$；放水阀门C是一个质量可忽略的圆柱体，其底面积$S_{c}$为$55\\,\\mathrm{cm^{2}}$，厚度d为$1.5\\,\\mathrm{cm}$；放水阀门C能将排水管口恰好盖严，阀门上固定一根轻绳与浮筒相连，绳的长度l为$10\\,\\mathrm{cm}$．请你计算出水箱中的水深H至少为多少时，浮筒B刚好能将放水阀门C打开？",
+  "options": [],
+  "answer": "<em>分析：</em>由题中模型可知当C被拉起时水会放出，故将B、C看作一个整体进行分析，由受力分析可知BC整体受到B的重力、C受液体的压力及B受液体的浮力，由平衡条件可知当向上的浮力与向下的重力及水对C的压力相等时C刚好被打开．</p><p><em>解答：</em>解：取B、C整体为研究对象，受力分析由平衡条件得$F_{\\text{浮}}=G_{B}+F_{C}$<br>而水对阀门C的压力$F_{C}=\\rho g$（H-d）$\\times S_{C}$<br>B受到的浮力$F_{\\text{浮}}=\\rho gV=\\rho g$（H-l-d）$S_{B}$<br>$G_{B}=mg$联立以上各式得<br>$\\rho g$（H-l-d）$S_{B}=G_{B}+\\rho g$（H-d）$\\times S_{C}$<br>H=<table><tbody><tr><td>GB+ρg(dSB+lSB-dSC)</td></tr><tr><td>ρg(SB-SC)</td></tr></tbody></table>$=$<table><tbody><tr><td>m</td></tr><tr><td>ρ(SB-SC)</td></tr></tbody></table>+d+<table><tbody><tr><td>SB</td></tr><tr><td>SB-SC</td></tr></tbody></table>l<br>代入数据得：H=<table><tbody><tr><td>$0.2\\,\\mathrm{kg}$</td></tr><tr><td>$1\\times 103$ $kg/m3($ $0.8\\times 10-3\\,\\mathrm{m}2-5.5\\times 10-3\\,\\mathrm{m}2$) </td></tr></tbody></table>+$0.015\\,\\mathrm{m}+$<table><tbody><tr><td>$8.0\\times 10-3\\,\\mathrm{m}2$</td></tr><tr><td>$8\\times 10-3\\,\\mathrm{m}2-5.5\\times 10-3\\,\\mathrm{m}2$ </td></tr></tbody></table>$\\times 0.1\\,\\mathrm{m}=0.415\\,\\mathrm{m}$<br>答：当水箱中的水至少为$0.415\\,\\mathrm{m}$时，C被打开．</p><p><em>点评：</em>整体法为物理学中一常见方法，一定要能灵活的选择研究对象并能对其进行受力分析，从而找到解决问题的方法．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某学校科技小组的同学们设计了一个自动冲刷厕所的水箱模型，这种水箱模型能把自来水管供给的较小流量的水储存到一定量后，自动开启放水阀门，冲刷便池中的污物．如图是这种水箱模型的主要部件的截面示意图．图中水箱A是一个边长为$50\\,\\mathrm{cm}$的正方体；浮筒B是一个质量为$0.2\\,\\mathrm{kg}$的空心圆柱体，其底面积$S_{B}$为$80\\,\\mathrm{cm^{2}}$，高为$35\\,\\mathrm{cm}$；放水阀门C是一个质量可忽略的圆柱体，其底面积$S_{c}$为$55\\,\\mathrm{cm^{2}}$，厚度d为$1.5\\,\\mathrm{cm}$；放水阀门C能将排水管口恰好盖严，阀门上固定一根轻绳与浮筒相连，绳的长度l为$10\\,\\mathrm{cm}$．请你计算出水箱中的水深H至少为多少时，浮筒B刚好能将放水阀门C打开？",
+  "answerText": "分析：由题中模型可知当C被拉起时水会放出，故将B、C看作一个整体进行分析，由受力分析可知BC整体受到B的重力、C受液体的压力及B受液体的浮力，由平衡条件可知当向上的浮力与向下的重力及水对C的压力相等时C刚好被打开．\n解答：解：取B、C整体为研究对象，受力分析由平衡条件得$F_{\\text{浮}}=G_{B}+F_{C}$\n而水对阀门C的压力$F_{C}=\\rho g$（H-d）$\\times S_{C}$\nB受到的浮力$F_{\\text{浮}}=\\rho gV=\\rho g$（H-l-d）$S_{B}$\n$G_{B}=mg$联立以上各式得\n$\\rho g$（H-l-d）$S_{B}=G_{B}+\\rho g$（H-d）$\\times S_{C}$\nH=GB+ρg(dSB+lSB-dSC) | \nρg(SB-SC) | \n$=$m | \nρ(SB-SC) | \n+d+SB | \nSB-SC | \nl\n代入数据得：H=$0.2\\,\\mathrm{kg}$ | \n$1\\times 103$ $kg/m3($ $0.8\\times 10-3\\,\\mathrm{m}2-5.5\\times 10-3\\,\\mathrm{m}2$) | \n+$0.015\\,\\mathrm{m}+$$8.0\\times 10-3\\,\\mathrm{m}2$ | \n$8\\times 10-3\\,\\mathrm{m}2-5.5\\times 10-3\\,\\mathrm{m}2$ | \n$\\times 0.1\\,\\mathrm{m}=0.415\\,\\mathrm{m}$\n答：当水箱中的水至少为$0.415\\,\\mathrm{m}$时，C被打开．\n点评：整体法为物理学中一常见方法，一定要能灵活的选择研究对象并能对其进行受力分析，从而找到解决问题的方法．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201405/171/9f4dc161.png",
+      "local": "images/79/79f5aa8090c50f334ac086a09d8c3d96d208576d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5ac43ded2f3e4872e0781d20588b1112",
+  "textHash": "979c181b04ccd2c0c3a7",
+  "crawledAt": "2026-12-12T08:52:08.183Z"
+}

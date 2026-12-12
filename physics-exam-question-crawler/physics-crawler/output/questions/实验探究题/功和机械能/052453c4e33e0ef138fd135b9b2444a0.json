@@ -1,0 +1,69 @@
+{
+  "id": "052453c4e33e0ef138fd135b9b2444a0",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第17章 电磁波与现代通信 18章 能源与可持续发展》2009年单元测试卷（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "太阳能是21世纪重点发展的能源之一，太阳能汽车是利用太阳能电池将接收到的太阳能转化为电能，再利用电动机来驱动汽车的新型交通工具．某太阳能实验车，车上太阳能电池接受太阳能的有效面积为8 $m^{2}$，太阳光照射到电池板每平方面积上的辐射功率为$P_{}=1$ kW，在晴朗的日子，电池对着太阳时产生的电压$U=120$ V，并对车上的电动机提供$I=10$ A的电流．<br>（1）太阳能电池将太阳能转化为电能的效率是多少？<br>（2）如果这辆车的电动机将电能转化为机械能的效率为75%，则汽车的机械功率为多少？当它在水平路匀速行驶时，受到的牵引力是150 N，则其行驶速度是多少？<br>（3）如果汽车的机械能换用汽油提供，则汽车每小时要消耗多少kg的汽油？设汽油完全燃烧放出热量的50%转化为汽车的机械能，汽油的热值为$q=4.6\\times 10^{7}\\,\\mathrm{J/kg}$．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知每平方米面积上能接收到太阳能的功率，便可以计算出8 $m^{2}$面积上能接收到太阳能的总功率，还知道太阳能电池产生的电压和供电动机正常工作的电流，可利用公式$P=UI$计算电动机工作时的有用功率，最后根据效率公式求太阳能电池将太阳能转化为电能的效率．<br>（2）在（1）中求出了电动机工作时的有用功率，已知电能转化为机械能的效率，可求电动机的输出功率；又知道牵引力的大小，利用$P=Fv$的公式变形计算汽车的行驶速度．<br>（3）已知汽车的机械功率和时间，可利用公式$W=P_{\\text{机}}\\,\\mathrm{t}$计算获得的机械能，汽油完全燃烧放出热量的50%转化为汽车的机械能，再利用公式$Q_{\\text{放}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/0.png\">计算汽油完全燃烧放出的热量，已知汽油的热值，可利用公式m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/1.png\">计算汽油的质量．<br><em>解答：</em>解：<br>（1）∵$P_{}=1$ $kW=1000\\,\\mathrm{W}$，<br>∴太阳能电池的面板接收到的太阳能的总功率为：<br>$P_{\\text{总}}=P_{}\\times 8=1000\\,\\mathrm{W}\\times 8=8000\\,\\mathrm{W}$，<br>∵$U=120\\,\\mathrm{V}$，$I=10\\,\\mathrm{A}$，<br>∴转化为太阳能汽车的电功率为：<br>$P_{\\text{电}}=UI=120\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=1200\\,\\mathrm{W}$，<br>则太阳能电池将太阳能转化为电能的效率为：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/3.png\">$=15\\%$．<br>答：太阳能电池将太阳能转化为电能的效率是15%．<br>（2）∵这辆车的电动机将电能转化为机械能的效率$\\eta _{1}=75\\%$，<br>∴汽车的机械功率为：<br>$P_{\\text{机}}=P_{\\text{电}}\\times \\eta _{1}=1200\\,\\mathrm{W}\\times 75\\%=900\\,\\mathrm{W}$，<br>又∵$F=150\\,\\mathrm{N}$，<br>∴汽车的行驶速度为：<br> v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/5.png\">$=6\\,\\mathrm{m/s}$．<br>答：汽车的机械功率为$900\\,\\mathrm{W}$，汽车的行驶速度为$6\\,\\mathrm{m/s}$．<br>（3）∵$P_{\\text{机}}=900\\,\\mathrm{W}$，$t=1\\,\\mathrm{h}=3600\\,\\mathrm{s}$，<br>∴获得的机械能为：<br>$W=P_{\\text{机}}\\,\\mathrm{t}=900\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=3.24\\times 10^{6}\\,\\mathrm{J}$，<br>又∵汽油完全燃烧放出热量的50%转化为汽车的机械能，<br>∴$Q_{\\text{放}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/7.png\">$=6.48\\times 10^{6}\\,\\mathrm{J}$，<br>而$q=4.6\\times 10^{7}\\,\\mathrm{J/kg}$，<br>∴汽油的质量为：<br>m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/9.png\">$\\approx 0.14\\,\\mathrm{kg}$．<br>答：汽车每小时要消耗$0.14\\,\\mathrm{kg}$的汽油．<br><em>点评：</em>此题主要考查学生对功率的计算、功的计算、太阳能的转化等知识点的理解和掌握，此题涉及到的知识点较多，属于难题，此题体现了物理与高科技相结合的思想．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "太阳能是21世纪重点发展的能源之一，太阳能汽车是利用太阳能电池将接收到的太阳能转化为电能，再利用电动机来驱动汽车的新型交通工具．某太阳能实验车，车上太阳能电池接受太阳能的有效面积为8 $m^{2}$，太阳光照射到电池板每平方面积上的辐射功率为$P_{}=1$ kW，在晴朗的日子，电池对着太阳时产生的电压$U=120$ V，并对车上的电动机提供$I=10$ A的电流．\n（1）太阳能电池将太阳能转化为电能的效率是多少？\n（2）如果这辆车的电动机将电能转化为机械能的效率为75%，则汽车的机械功率为多少？当它在水平路匀速行驶时，受到的牵引力是150 N，则其行驶速度是多少？\n（3）如果汽车的机械能换用汽油提供，则汽车每小时要消耗多少kg的汽油？设汽油完全燃烧放出热量的50%转化为汽车的机械能，汽油的热值为$q=4.6\\times 10^{7}\\,\\mathrm{J/kg}$．",
+  "answerText": "分析：（1）已知每平方米面积上能接收到太阳能的功率，便可以计算出8 $m^{2}$面积上能接收到太阳能的总功率，还知道太阳能电池产生的电压和供电动机正常工作的电流，可利用公式$P=UI$计算电动机工作时的有用功率，最后根据效率公式求太阳能电池将太阳能转化为电能的效率．\n（2）在（1）中求出了电动机工作时的有用功率，已知电能转化为机械能的效率，可求电动机的输出功率；又知道牵引力的大小，利用$P=Fv$的公式变形计算汽车的行驶速度．\n（3）已知汽车的机械功率和时间，可利用公式$W=P_{\\text{机}}\\,\\mathrm{t}$计算获得的机械能，汽油完全燃烧放出热量的50%转化为汽车的机械能，再利用公式$Q_{\\text{放}}=$[图]计算汽油完全燃烧放出的热量，已知汽油的热值，可利用公式m=[图]计算汽油的质量．\n解答：解：\n（1）∵$P_{}=1$ $kW=1000\\,\\mathrm{W}$，\n∴太阳能电池的面板接收到的太阳能的总功率为：\n$P_{\\text{总}}=P_{}\\times 8=1000\\,\\mathrm{W}\\times 8=8000\\,\\mathrm{W}$，\n∵$U=120\\,\\mathrm{V}$，$I=10\\,\\mathrm{A}$，\n∴转化为太阳能汽车的电功率为：\n$P_{\\text{电}}=UI=120\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=1200\\,\\mathrm{W}$，\n则太阳能电池将太阳能转化为电能的效率为：\n$\\eta =$[图]$=$[图]$=15\\%$．\n答：太阳能电池将太阳能转化为电能的效率是15%．\n（2）∵这辆车的电动机将电能转化为机械能的效率$\\eta _{1}=75\\%$，\n∴汽车的机械功率为：\n$P_{\\text{机}}=P_{\\text{电}}\\times \\eta _{1}=1200\\,\\mathrm{W}\\times 75\\%=900\\,\\mathrm{W}$，\n又∵$F=150\\,\\mathrm{N}$，\n∴汽车的行驶速度为：\n v=[图]$=$[图]$=6\\,\\mathrm{m/s}$．\n答：汽车的机械功率为$900\\,\\mathrm{W}$，汽车的行驶速度为$6\\,\\mathrm{m/s}$．\n（3）∵$P_{\\text{机}}=900\\,\\mathrm{W}$，$t=1\\,\\mathrm{h}=3600\\,\\mathrm{s}$，\n∴获得的机械能为：\n$W=P_{\\text{机}}\\,\\mathrm{t}=900\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=3.24\\times 10^{6}\\,\\mathrm{J}$，\n又∵汽油完全燃烧放出热量的50%转化为汽车的机械能，\n∴$Q_{\\text{放}}=$[图]$=$[图]$=6.48\\times 10^{6}\\,\\mathrm{J}$，\n而$q=4.6\\times 10^{7}\\,\\mathrm{J/kg}$，\n∴汽油的质量为：\nm=[图]$=$[图]$\\approx 0.14\\,\\mathrm{kg}$．\n答：汽车每小时要消耗$0.14\\,\\mathrm{kg}$的汽油．\n点评：此题主要考查学生对功率的计算、功的计算、太阳能的转化等知识点的理解和掌握，此题涉及到的知识点较多，属于难题，此题体现了物理与高科技相结合的思想．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/0.png",
+      "local": "images/85/85f34e5fe106a9ca1426b4f35727dd25dc79279b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/1.png",
+      "local": "images/ee/ee04fa79cf1587226fc6d0d22eb67f1a6ec746f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/2.png",
+      "local": "images/cc/cc2b3eec05b36a4596fb5a4872d1f339eeae3652.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/3.png",
+      "local": "images/43/4341b500f0d7518ae2b9a449ffe292340ede017c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/4.png",
+      "local": "images/40/40dab44a6b6286bcb9f5305403475623da079f7b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/5.png",
+      "local": "images/34/346854b6b3e15475f67b55ab2d630e8a8b6d632f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/6.png",
+      "local": "images/72/72beea2f23911f677a2c247d37cc19a676d8bb55.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/7.png",
+      "local": "images/5a/5abc7c5af81187f4dad8ab8ccbe62705a717a63d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/8.png",
+      "local": "images/e5/e5af63ef2e70c863db571a16ce46bb157eacc904.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084027_DA/9.png",
+      "local": "images/7f/7f1c06e11365fffa1db07b447aacc4ffe3f2301f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_052453c4e33e0ef138fd135b9b2444a0",
+  "textHash": "8504f78d36033377a2c4",
+  "crawledAt": "2026-12-12T09:59:53.845Z"
+}

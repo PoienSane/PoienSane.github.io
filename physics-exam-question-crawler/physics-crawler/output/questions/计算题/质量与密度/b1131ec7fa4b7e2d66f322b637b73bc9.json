@@ -1,0 +1,49 @@
+{
+  "id": "b1131ec7fa4b7e2d66f322b637b73bc9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>体积是30厘米$^{3}$的空心铜球质量是178克，将球的中空部分注满某种液体时，球的总质量是314克，求：注入液体的密度（$\\rho _{\\text{铜}}=8.9\\times 10^{3}$千克/米$^{3}$）．</p>",
+  "options": [],
+  "answer": "解：∵$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">，<br>∴$V_{\\text{铜}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177278.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/248185.png\">$=20\\,\\mathrm{cm^{3}}$，<br>∴$m_{\\text{液}}=m_{\\text{总}}-m_{\\text{铜}}=314\\,\\mathrm{g}-178\\,\\mathrm{g}=136\\,\\mathrm{g}$，<br>$V_{\\text{液}}=V_{\\text{总}}-V_{\\text{铜}}=30\\,\\mathrm{cm^{3}}-20\\,\\mathrm{cm^{3}}=10\\,\\mathrm{cm^{3}}$，<br>$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/268664.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/282969.png\">$=13.6\\,\\mathrm{g/cm^{3}}=13.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：注入液体的密度为$13.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>分析：先根据空心铜球质量和铜的密度求出实心铜球所占体积，再用总体积减去此体积即为注入的液体的体积，再用总质量-空心铜球质量即为注入的液体的质量，然后利用密度公式即可求出答案．<br>点评：此题考查学生对空心，混合物质的密度计算，计算时要注意统一使用国际制单位．此题有一定的难度．属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "体积是30厘米$^{3}$的空心铜球质量是178克，将球的中空部分注满某种液体时，球的总质量是314克，求：注入液体的密度（$\\rho _{\\text{铜}}=8.9\\times 10^{3}$千克/米$^{3}$）．",
+  "answerText": "解：∵$\\rho =$[图]，\n∴$V_{\\text{铜}}=$[图]$=$[图]$=20\\,\\mathrm{cm^{3}}$，\n∴$m_{\\text{液}}=m_{\\text{总}}-m_{\\text{铜}}=314\\,\\mathrm{g}-178\\,\\mathrm{g}=136\\,\\mathrm{g}$，\n$V_{\\text{液}}=V_{\\text{总}}-V_{\\text{铜}}=30\\,\\mathrm{cm^{3}}-20\\,\\mathrm{cm^{3}}=10\\,\\mathrm{cm^{3}}$，\n$\\rho _{\\text{液}}=$[图]$=$[图]$=13.6\\,\\mathrm{g/cm^{3}}=13.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：注入液体的密度为$13.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n分析：先根据空心铜球质量和铜的密度求出实心铜球所占体积，再用总体积减去此体积即为注入的液体的体积，再用总质量-空心铜球质量即为注入的液体的质量，然后利用密度公式即可求出答案．\n点评：此题考查学生对空心，混合物质的密度计算，计算时要注意统一使用国际制单位．此题有一定的难度．属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177278.png",
+      "local": "images/eb/eb9bcb031921dee31a8d1ff28b385d1f97f8ac79.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/248185.png",
+      "local": "images/5b/5bad75638927cd39e20439af17b8c428bb42c214.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/268664.png",
+      "local": "images/af/af113677736d6fa4aaab589414d0be1ed68e2d18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/282969.png",
+      "local": "images/21/21231622896f8b5789468603c772768c7159f1d8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b1131ec7fa4b7e2d66f322b637b73bc9",
+  "textHash": "05bda6eeb8d38a595296",
+  "crawledAt": "2026-12-12T09:26:43.898Z"
+}

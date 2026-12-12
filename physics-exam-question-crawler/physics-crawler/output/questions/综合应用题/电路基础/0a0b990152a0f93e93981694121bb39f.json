@@ -1,0 +1,33 @@
+{
+  "id": "0a0b990152a0f93e93981694121bb39f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201204/45/b058cfbf.png\">（2012?金山区一模）在如图所示电路中，电源电压为9伏不变，电压表量程0～3伏、电流表量程0～0.6安，定值电阻$R_{1}=20$欧，滑动变阻器标有“$15\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键．求：<br>①电流表的读数为0.4安时，电阻$\\mathrm{R_{1}}$两端的电压．<br>②滑动变阻器$\\mathrm{R_{2}}$允许接入电路的最大阻值．<br>③为了使移动滑片的过程中各电表能分别达到最大值，现选取合适的定值电阻R替换定值电阻$\\mathrm{R_{1}}$，求出符合要求的R的取值范围．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>①已知流过电阻$\\mathrm{R_{1}}$的电流、电阻$\\mathrm{R_{1}}$的阻值，由$U=IR$可求出电阻两端的电压；<br>②当电压表示数为电压表量程时，滑动变阻器接入电路的阻值最大；根据串联电路的特点求出电阻$\\mathrm{R_{1}}$两端电压，由欧姆定律求出电路电流；然后由欧姆定律求出滑动变阻器接入电路的阻值；<br>③根据电路允许的最大电流及电压表的量程，由欧姆定律求出电阻的范围．</p><p><em>解答：</em>解：①电阻$\\mathrm{R_{1}}$两端的电压$U_{1}=I_{1}R_{1}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$；<br>答：电阻$\\mathrm{R_{1}}$两端的电压是$8\\,\\mathrm{V}$．<br>②电阻$\\mathrm{R_{2}}$接入电路的电阻最大时，电阻$\\mathrm{R_{1}}$两端的电压<br>$U_{1}=U-U_{2}=9\\,\\mathrm{V}-3\\,\\mathrm{V}=6\\,\\mathrm{V}$，此时电路电流$I=I_{2}=I_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$；<br>滑动变阻器接入电路的最大电阻$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$0.3\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>答：滑动变阻器$\\mathrm{R_{2}}$允许接入电路的最大阻值是$10\\,\\mathrm{\\Omega }$．<br>③电流表达到最大量程时，电路电流最大为$0.6\\,\\mathrm{A}$，<br>此时电路总电阻最小，$R_{\\text{总}}=$<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$9\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=15\\,\\mathrm{\\Omega }$，<br>如果此时滑动变阻器接入电路的阻值为零，<br>则电阻R的最大阻值为$R=R_{\\text{总}}=15\\,\\mathrm{\\Omega }$，<br>电压表达到最大量程时，滑动变阻器两端电压是$3\\,\\mathrm{V}$，<br>此时电阻R两端电压$U_{R}=U-U_{\\text{滑}}=9\\,\\mathrm{V}-3\\,\\mathrm{V}=6\\,\\mathrm{V}$，<br>滑动变阻器允许的最大电流是$2\\,\\mathrm{A}$，而电流表允许通过的最大电流是$0.6\\,\\mathrm{A}$，<br>则电流最大电流是$0.6\\,\\mathrm{A}$，电阻R=<table><tbody><tr><td>UR</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>6</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>由此可见，定值电阻的最小阻值$R=10\\,\\mathrm{\\Omega }$，R的取值范围为$10\\,\\mathrm{\\Omega }$～$15\\,\\mathrm{\\Omega }$．<br>答：R的取值范围是$10\\,\\mathrm{\\Omega }\\leq R\\leq 15\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查了串联电路的特点、欧姆定律的应用，最后一问有一定的难度，根据电压表量程与电流表量程，由串联电路特点及欧姆定律求出电阻的R的最大值与最小值是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?金山区一模）在如图所示电路中，电源电压为9伏不变，电压表量程0～3伏、电流表量程0～0.6安，定值电阻$R_{1}=20$欧，滑动变阻器标有“$15\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键．求：\n①电流表的读数为0.4安时，电阻$\\mathrm{R_{1}}$两端的电压．\n②滑动变阻器$\\mathrm{R_{2}}$允许接入电路的最大阻值．\n③为了使移动滑片的过程中各电表能分别达到最大值，现选取合适的定值电阻R替换定值电阻$\\mathrm{R_{1}}$，求出符合要求的R的取值范围．",
+  "answerText": "分析：①已知流过电阻$\\mathrm{R_{1}}$的电流、电阻$\\mathrm{R_{1}}$的阻值，由$U=IR$可求出电阻两端的电压；\n②当电压表示数为电压表量程时，滑动变阻器接入电路的阻值最大；根据串联电路的特点求出电阻$\\mathrm{R_{1}}$两端电压，由欧姆定律求出电路电流；然后由欧姆定律求出滑动变阻器接入电路的阻值；\n③根据电路允许的最大电流及电压表的量程，由欧姆定律求出电阻的范围．\n解答：解：①电阻$\\mathrm{R_{1}}$两端的电压$U_{1}=I_{1}R_{1}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$；\n答：电阻$\\mathrm{R_{1}}$两端的电压是$8\\,\\mathrm{V}$．\n②电阻$\\mathrm{R_{2}}$接入电路的电阻最大时，电阻$\\mathrm{R_{1}}$两端的电压\n$U_{1}=U-U_{2}=9\\,\\mathrm{V}-3\\,\\mathrm{V}=6\\,\\mathrm{V}$，此时电路电流$I=I_{2}=I_{1}=$U1 | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$；\n滑动变阻器接入电路的最大电阻$R_{2}=$U2 | \nI2 | \n$=$$3\\,\\mathrm{V}$ | \n$0.3\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n答：滑动变阻器$\\mathrm{R_{2}}$允许接入电路的最大阻值是$10\\,\\mathrm{\\Omega }$．\n③电流表达到最大量程时，电路电流最大为$0.6\\,\\mathrm{A}$，\n此时电路总电阻最小，$R_{\\text{总}}=$U | \nI | \n$=$$9\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=15\\,\\mathrm{\\Omega }$，\n如果此时滑动变阻器接入电路的阻值为零，\n则电阻R的最大阻值为$R=R_{\\text{总}}=15\\,\\mathrm{\\Omega }$，\n电压表达到最大量程时，滑动变阻器两端电压是$3\\,\\mathrm{V}$，\n此时电阻R两端电压$U_{R}=U-U_{\\text{滑}}=9\\,\\mathrm{V}-3\\,\\mathrm{V}=6\\,\\mathrm{V}$，\n滑动变阻器允许的最大电流是$2\\,\\mathrm{A}$，而电流表允许通过的最大电流是$0.6\\,\\mathrm{A}$，\n则电流最大电流是$0.6\\,\\mathrm{A}$，电阻R=UR | \nI | \n$=$6 | \n$0.6\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n由此可见，定值电阻的最小阻值$R=10\\,\\mathrm{\\Omega }$，R的取值范围为$10\\,\\mathrm{\\Omega }$～$15\\,\\mathrm{\\Omega }$．\n答：R的取值范围是$10\\,\\mathrm{\\Omega }\\leq R\\leq 15\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路的特点、欧姆定律的应用，最后一问有一定的难度，根据电压表量程与电流表量程，由串联电路特点及欧姆定律求出电阻的R的最大值与最小值是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201204/45/b058cfbf.png",
+      "local": "images/90/90d1daa675468297ab5e67224f015d03e2e28b38.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0a0b990152a0f93e93981694121bb39f",
+  "textHash": "241260896f16133f21d3",
+  "crawledAt": "2026-12-12T10:02:46.463Z"
+}

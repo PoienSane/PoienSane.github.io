@@ -1,0 +1,65 @@
+{
+  "id": "1d19af96b063f2591dbdd25b322a74ea",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "力与运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年北京市延庆县中考一模物理试卷（带解析）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>质量为$60\\,\\mathrm{kg}$的小明站在水平地面上，利用如图甲所示装置提升物体<i>A</i>。物体<i>A</i>的质量<i>m</i>$_{A}$为$74\\,\\mathrm{kg}$，底面积<i>S</i>$_{A}$为$2\\times 10^{-2}\\,\\mathrm{m^{2}}$。当小明施加竖直向下的拉力为<i>F</i>$_{1}$时，物体<i>A</i>未被拉动，此时物体<i>A</i>对地面的压强<i>p</i>为$5\\times 10^{3}\\,\\mathrm{Pa}$，小明对地面的压强为<i>p</i>$_{1}$；当小明施加竖直向下的拉力为<i>F</i>$_{2}$时，物体<i>A</i>恰好匀速上升，拉力<i>F</i>$_{2}$做的功随时间变化的图象如图乙所示。小明对地面的压强为<i>p</i>$_{2}$，且<i>p</i>$_{1}$：<i>p</i>$_{2}=$\"16:\" 15。已知<i>B、C、D、E</i>四个滑轮的质量相同，不计绳重和摩擦，<i>g</i>取$10\\,\\mathrm{N/kg}$。求：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/d1/b/el2yc.png\"><br>（1）当小明施加竖直向下的拉力<i>F</i>$_{1}$时，物体<i>A</i>对地面的压力<i>F</i>$_{N}$； <br>（2）每个滑轮所受的重力<i>G</i>$_{0}$； <br>（3）小明施加竖直向下的拉力<i>F</i>$_{2}$时，物体上升的速度。</p>",
+  "options": [],
+  "answer": "<i>(1)$100\\,\\mathrm{N}$;(2)<img src=\"https://thumb.zyjl.cn/pic5/tikupic/06/4/o9pnz.png\">N;($3)0.05\\,\\mathrm{m/s}$</i></p> <p>解析<i>试题分析：（1）知道物体A对地面的压强和受力面积，利用压强公式求物体A对地面的压力；<br>$G_{\\text{人}}=gm=10\\,\\mathrm{N/kg}\\times 60\\,\\mathrm{kg}=600\\,\\mathrm{N}$<br>$G_{A}=$ $gm=10\\,\\mathrm{N/kg}\\times 74\\,\\mathrm{kg}=740\\,\\mathrm{N}$<br><i>（1） </i>$F_{N}=ps=5\\times 10^{3}pa\\times 2\\times 10^{-2}\\,\\mathrm{m^{2}}=100\\,\\mathrm{N}$<br>（2）小明用力$\\mathrm{F_{1}}$时，以物体A和滑轮B为研究对象进行受力分析，如图1设绳对滑轮B的拉力为$F_{B}$;小明用力$\\mathrm{F_{2}}$时，受力分析如图2所示，设绳对滑轮B的拉力为$F_{B}^{‘}$<br>由图1和图2可得：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/c0/3/1lxdq2.png\"><br>$F_{B}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">($G_{A}+G_{0}-F_{N})=$ <img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">($740\\,\\mathrm{N}+$ $G_{0}-100\\,\\mathrm{N})=$ <img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">$G_{0}+320\\,\\mathrm{N}$ ①<br>$F_{B}^{‘}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">($G_{A}+G_{0})=$ <img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">$G_{0}+370\\,\\mathrm{N}$ ②<br>当小明用力分别为F1和F2时，以滑轮C为研究对象，进行受力分析，如图3、4所示，<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/26/2/lezlh2.jpg\"><br>由图3可得：<br>$F_{1}=$ <img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">($G_{0}+F_{B}$) 将①.带入得：<br>$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/90/6/1tr1f4.png\">$G_{0}+160\\,\\mathrm{N}$ ③<br>由图4可得：<br>$F_{2}=$ <img src=\"https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png\">($G_{0}+F_{B}^{’}$) 将.②带入得：<br>$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/90/6/1tr1f4.png\">$G_{0}+185\\,\\mathrm{N}$ ④<br>以人为研究对象分别进行受力分析，如图5、图6所示，<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/c5/b/p8cw6.jpg\"> <br>由图5可得：$N=P_{1}S=G_{\\text{人}}-F_{1}$<br>将③带入得：$P_{1}S=440\\,\\mathrm{N}-$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/90/6/1tr1f4.png\">$\\mathrm{G_{0}}$⑤<br>由图6得：$N^{’}=$ $P_{2}S=G_{\\text{人}}-F_{2}$<br>将④带入得：$P_{2}S=415\\,\\mathrm{N}-$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/90/6/1tr1f4.png\">$\\mathrm{G_{0}}$⑥<br>由<img src=\"https://thumb.zyjl.cn/pic5/tikupic/2a/0/t2odc1.png\"> 以及⑤、⑥可得：$G_{0}=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/06/4/o9pnz.png\">N <br>（3）由图像乙可得：$P=45\\,\\mathrm{W}$ 由④可得$F_{2}=$\"$225\\,\\mathrm{N}$\" 所v=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/7a/b/bbulh2.png\"><br>考点：滑轮组绳子拉力的计算；速度的计算；力的合成与应用<br>点评：本题考查了使用滑轮组拉力的计算、速度的计算，对三种情况进行受力分析，列方程求解是本题的关键．</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "质量为$60\\,\\mathrm{kg}$的小明站在水平地面上，利用如图甲所示装置提升物体A。物体A的质量m$_{A}$为$74\\,\\mathrm{kg}$，底面积S$_{A}$为$2\\times 10^{-2}\\,\\mathrm{m^{2}}$。当小明施加竖直向下的拉力为F$_{1}$时，物体A未被拉动，此时物体A对地面的压强p为$5\\times 10^{3}\\,\\mathrm{Pa}$，小明对地面的压强为p$_{1}$；当小明施加竖直向下的拉力为F$_{2}$时，物体A恰好匀速上升，拉力F$_{2}$做的功随时间变化的图象如图乙所示。小明对地面的压强为p$_{2}$，且p$_{1}$：p$_{2}=$\"16:\" 15。已知B、C、D、E四个滑轮的质量相同，不计绳重和摩擦，g取$10\\,\\mathrm{N/kg}$。求：\n[图]\n（1）当小明施加竖直向下的拉力F$_{1}$时，物体A对地面的压力F$_{N}$； \n（2）每个滑轮所受的重力G$_{0}$； \n（3）小明施加竖直向下的拉力F$_{2}$时，物体上升的速度。",
+  "answerText": "(1)$100\\,\\mathrm{N}$;(2)[图]N;($3)0.05\\,\\mathrm{m/s}$\n 解析试题分析：（1）知道物体A对地面的压强和受力面积，利用压强公式求物体A对地面的压力；\n$G_{\\text{人}}=gm=10\\,\\mathrm{N/kg}\\times 60\\,\\mathrm{kg}=600\\,\\mathrm{N}$\n$G_{A}=$ $gm=10\\,\\mathrm{N/kg}\\times 74\\,\\mathrm{kg}=740\\,\\mathrm{N}$\n（1） $F_{N}=ps=5\\times 10^{3}pa\\times 2\\times 10^{-2}\\,\\mathrm{m^{2}}=100\\,\\mathrm{N}$\n（2）小明用力$\\mathrm{F_{1}}$时，以物体A和滑轮B为研究对象进行受力分析，如图1设绳对滑轮B的拉力为$F_{B}$;小明用力$\\mathrm{F_{2}}$时，受力分析如图2所示，设绳对滑轮B的拉力为$F_{B}^{‘}$\n由图1和图2可得：\n[图]\n$F_{B}=$[图]($G_{A}+G_{0}-F_{N})=$ [图]($740\\,\\mathrm{N}+$ $G_{0}-100\\,\\mathrm{N})=$ [图]$G_{0}+320\\,\\mathrm{N}$ ①\n$F_{B}^{‘}=$[图]($G_{A}+G_{0})=$ [图]$G_{0}+370\\,\\mathrm{N}$ ②\n当小明用力分别为F1和F2时，以滑轮C为研究对象，进行受力分析，如图3、4所示，\n[图]\n由图3可得：\n$F_{1}=$ [图]($G_{0}+F_{B}$) 将①.带入得：\n$F_{1}=$[图]$G_{0}+160\\,\\mathrm{N}$ ③\n由图4可得：\n$F_{2}=$ [图]($G_{0}+F_{B}^{’}$) 将.②带入得：\n$F_{2}=$[图]$G_{0}+185\\,\\mathrm{N}$ ④\n以人为研究对象分别进行受力分析，如图5、图6所示，\n[图] \n由图5可得：$N=P_{1}S=G_{\\text{人}}-F_{1}$\n将③带入得：$P_{1}S=440\\,\\mathrm{N}-$[图]$\\mathrm{G_{0}}$⑤\n由图6得：$N^{’}=$ $P_{2}S=G_{\\text{人}}-F_{2}$\n将④带入得：$P_{2}S=415\\,\\mathrm{N}-$[图]$\\mathrm{G_{0}}$⑥\n由[图] 以及⑤、⑥可得：$G_{0}=$[图]N \n（3）由图像乙可得：$P=45\\,\\mathrm{W}$ 由④可得$F_{2}=$\"$225\\,\\mathrm{N}$\" 所v=[图]\n考点：滑轮组绳子拉力的计算；速度的计算；力的合成与应用\n点评：本题考查了使用滑轮组拉力的计算、速度的计算，对三种情况进行受力分析，列方程求解是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d1/b/el2yc.png",
+      "local": "images/1e/1e1014aa19c1b8b644a185e34853bd1674566c18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/06/4/o9pnz.png",
+      "local": "images/ca/cab650a435bb460dad12e26236b76ee5bbf74763.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/c0/3/1lxdq2.png",
+      "local": "images/37/37f29398ef3352e8a3d652ca3c1c56525703758f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/09/0/jc3hh1.png",
+      "local": "images/32/32c426389e39194788a7342b8e7bfadab9b37f43.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/26/2/lezlh2.jpg",
+      "local": "images/e2/e2401a07d54c8a1c1be8c69ed157c1a08c042cb6.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/90/6/1tr1f4.png",
+      "local": "images/10/10ec9e3797278b25ffa3f9195fe5183ae24468dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/c5/b/p8cw6.jpg",
+      "local": "images/25/2541255ddb8522bf1455bb8874e5e17345bc82ed.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/2a/0/t2odc1.png",
+      "local": "images/e9/e9bdb5e16dbff92ed81a18214bd2a98e5070e829.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/7a/b/bbulh2.png",
+      "local": "images/a4/a46131ad3065f934875412c18aa334af9fd31b75.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 55,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1d19af96b063f2591dbdd25b322a74ea",
+  "textHash": "cacec7f776068fb34da2",
+  "crawledAt": "2026-12-12T09:35:17.775Z"
+}

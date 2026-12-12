@@ -1,0 +1,37 @@
+{
+  "id": "bfc2b09f5a5f3e560a58c0b5209e0723",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "新人教版九年级上册《第18章 电功率》2013年单元检测训练卷D（1）（解析版）",
+  "year": "2013",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "把电阻$R_{1}=3\\,\\mathrm{\\Omega }$、$R_{2}=6\\,\\mathrm{\\Omega }$ 接入同一电路，关于它们的总电阻值，下列四个选项中，不可能的是（ ）<br>A．$9\\,\\mathrm{\\Omega }$<br>B．$2\\,\\mathrm{\\Omega }$<br>C．$9\\,\\mathrm{\\Omega }$或$2\\,\\mathrm{\\Omega }$<br>D．$3\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<em>分析：</em>解决此题要知道两个电阻可以串联，也可以并联，并且电阻越串越大，大于其中的任意一个；电阻越并越小，小于其中的任意一个．<br><em>解答：</em>解：当$3\\,\\mathrm{\\Omega }$和$6\\,\\mathrm{\\Omega }$两个电阻串联时，总电阻$R=R_{1}+R_{2}=3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }=9\\,\\mathrm{\\Omega }$；<br>当它们并联时，总电阻<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182628879970705/SYS201311041826288799707009_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182628879970705/SYS201311041826288799707009_DA/1.png\">$=2\\,\\mathrm{\\Omega }$；<br>故选D．<br><em>点评：</em>解决此类问题要分析电阻的所有连接方式，然后结合串并联电路的特点进行求解计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "把电阻$R_{1}=3\\,\\mathrm{\\Omega }$、$R_{2}=6\\,\\mathrm{\\Omega }$ 接入同一电路，关于它们的总电阻值，下列四个选项中，不可能的是（ ）\nA．$9\\,\\mathrm{\\Omega }$\nB．$2\\,\\mathrm{\\Omega }$\nC．$9\\,\\mathrm{\\Omega }$或$2\\,\\mathrm{\\Omega }$\nD．$3\\,\\mathrm{\\Omega }$",
+  "answerText": "分析：解决此题要知道两个电阻可以串联，也可以并联，并且电阻越串越大，大于其中的任意一个；电阻越并越小，小于其中的任意一个．\n解答：解：当$3\\,\\mathrm{\\Omega }$和$6\\,\\mathrm{\\Omega }$两个电阻串联时，总电阻$R=R_{1}+R_{2}=3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }=9\\,\\mathrm{\\Omega }$；\n当它们并联时，总电阻[图]$=$[图]$=2\\,\\mathrm{\\Omega }$；\n故选D．\n点评：解决此类问题要分析电阻的所有连接方式，然后结合串并联电路的特点进行求解计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182628879970705/SYS201311041826288799707009_DA/0.png",
+      "local": "images/46/469eef8ecf9d535898f4c91daf2d9626ce89a2f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182628879970705/SYS201311041826288799707009_DA/1.png",
+      "local": "images/ea/eaea4ead2096d4d424470835ebc8393d1324baca.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bfc2b09f5a5f3e560a58c0b5209e0723",
+  "textHash": "fe1c4283e1394f468723",
+  "crawledAt": "2026-12-12T09:08:51.486Z"
+}

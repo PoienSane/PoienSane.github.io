@@ -1,0 +1,37 @@
+{
+  "id": "d3b34475d5b5490870e8844d896de853",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年中考物理模拟试卷（2）（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060047926591/SYS201310240906004792659004_ST/images0.png\">图中所示电路中滑动变阻器$\\mathrm{R_{1}}$的阻值为$200\\,\\mathrm{\\Omega }$，电阻$\\mathrm{R_{2}}$阻值为$300\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$，当滑片由a端滑到b端，电压表的示数的变化范围是（ ）<br>A．$6\\,\\mathrm{V}$～$0\\,\\mathrm{V}$<br>B．$3.6\\,\\mathrm{V}$～$6\\,\\mathrm{V}$<br>C．$6\\,\\mathrm{V}$～$3.6\\,\\mathrm{V}$<br>D．$6\\,\\mathrm{V}$～$2.4\\,\\mathrm{V}$",
+  "options": [],
+  "answer": "<em>分析：</em>P在a时测量的是串联电阻两端的总电压，P在b时测量的是电阻$\\mathrm{R_{2}}$两端的总电压，根据欧姆定律求解I和$\\mathrm{U_{2}}$即可<br><em>解答：</em>解：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060047926591/SYS201310240906004792659004_DA/0.png\"><br>$U_{2}=IR_{2}=0.012\\,\\mathrm{A}\\times 300\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$<br>由图可知：P在a电压表测量的是总电压$U=6\\,\\mathrm{V}$，P在b时，$U_{2}=3.6\\,\\mathrm{V}$<br>故选C<br><em>点评：</em>上图中滑动变阻器不能起到变阻作用，滑片移动时电路中的电流不变，只是改变了电压表的测量对象，示数发生变化．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]图中所示电路中滑动变阻器$\\mathrm{R_{1}}$的阻值为$200\\,\\mathrm{\\Omega }$，电阻$\\mathrm{R_{2}}$阻值为$300\\,\\mathrm{\\Omega }$，电源电压为$6\\,\\mathrm{V}$，当滑片由a端滑到b端，电压表的示数的变化范围是（ ）\nA．$6\\,\\mathrm{V}$～$0\\,\\mathrm{V}$\nB．$3.6\\,\\mathrm{V}$～$6\\,\\mathrm{V}$\nC．$6\\,\\mathrm{V}$～$3.6\\,\\mathrm{V}$\nD．$6\\,\\mathrm{V}$～$2.4\\,\\mathrm{V}$",
+  "answerText": "分析：P在a时测量的是串联电阻两端的总电压，P在b时测量的是电阻$\\mathrm{R_{2}}$两端的总电压，根据欧姆定律求解I和$\\mathrm{U_{2}}$即可\n解答：解：[图]\n$U_{2}=IR_{2}=0.012\\,\\mathrm{A}\\times 300\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$\n由图可知：P在a电压表测量的是总电压$U=6\\,\\mathrm{V}$，P在b时，$U_{2}=3.6\\,\\mathrm{V}$\n故选C\n点评：上图中滑动变阻器不能起到变阻作用，滑片移动时电路中的电流不变，只是改变了电压表的测量对象，示数发生变化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060047926591/SYS201310240906004792659004_ST/images0.png",
+      "local": "images/3e/3e9cd6cdfdbb6765474b7c3917412871022b9937.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060047926591/SYS201310240906004792659004_DA/0.png",
+      "local": "images/9b/9b197f555cba61b7997113e1247ede3033179d12.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d3b34475d5b5490870e8844d896de853",
+  "textHash": "aa98d260a1a6c91ba973",
+  "crawledAt": "2026-12-11T13:58:47.661Z"
+}

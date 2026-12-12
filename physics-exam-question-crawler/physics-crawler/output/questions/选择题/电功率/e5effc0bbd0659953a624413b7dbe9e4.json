@@ -1,0 +1,66 @@
+{
+  "id": "e5effc0bbd0659953a624413b7dbe9e4",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>现有一只“PZ220-60”灯泡$\\mathrm{L_{1}}$和一只“PZ220-25”灯泡$\\mathrm{L_{2}}$，下列有关说法中正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "灯泡$\\mathrm{L_{1}}$的电阻小于灯泡$\\mathrm{L_{2}}$的电阻"
+    },
+    {
+      "label": "B",
+      "html": "它们并联在照明电路中时$\\mathrm{L_{2}}$亮"
+    },
+    {
+      "label": "C",
+      "html": "它们串联在照明电路中时$\\mathrm{L_{1}}$亮"
+    },
+    {
+      "label": "D",
+      "html": "它们正常发光时，在相同时间内消耗的电能相同"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：已知灯泡的额定电压和额定功率．根据公式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">可求灯泡的电阻；<br>并联在照明电路中，两灯都在额定电压下工作，比较各自的额定功率就可知道谁亮；<br>串联时电流相等，根据公式$P=I^{2}R$可知，电阻越大，实际功率越大，灯泡越亮；<br>它们正常发光时，在相同时间内消耗的电能根据公式$W=Pt$可求．<br>解答：灯泡$\\mathrm{L_{1}}$的电阻$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/34759.png\">$=605\\,\\mathrm{\\Omega }$，灯泡$\\mathrm{L_{2}}$的电阻$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177103.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231376.png\">$=1936\\,\\mathrm{\\Omega }$，<br>所以灯泡$\\mathrm{L_{1}}$的电阻小于灯泡$\\mathrm{L_{2}}$的电阻，故A正确，<br>它们并联在照明电路中时，$\\mathrm{L_{1}}$的额定功率大，所以$\\mathrm{L_{1}}$比较亮，故B错误，<br>它们串联在照明电路中时，根据公式$P=I^{2}R$可知，电阻越大，实际功率越大，所以灯泡$\\mathrm{L_{2}}$较亮，故C不正确，<br>它们正常发光时，在相同时间内消耗的电能根据公式$W=Pt$可知，额定功率越大，消耗的电能越多，灯泡$\\mathrm{L_{1}}$消耗的电能多，故D错误．<br>故选A．<br>点评：本题考查电阻、实际功率、消耗电能等的计算，关键是公式及其变形的灵活运用，要知道串联电路电流相等，还要知道判断灯泡亮度的依据是灯泡的实际功率．",
+  "answerIsImage": false,
+  "stemText": "现有一只“PZ220-60”灯泡$\\mathrm{L_{1}}$和一只“PZ220-25”灯泡$\\mathrm{L_{2}}$，下列有关说法中正确的是",
+  "answerText": "A 分析：已知灯泡的额定电压和额定功率．根据公式R=[图]可求灯泡的电阻；\n并联在照明电路中，两灯都在额定电压下工作，比较各自的额定功率就可知道谁亮；\n串联时电流相等，根据公式$P=I^{2}R$可知，电阻越大，实际功率越大，灯泡越亮；\n它们正常发光时，在相同时间内消耗的电能根据公式$W=Pt$可求．\n解答：灯泡$\\mathrm{L_{1}}$的电阻$R_{1}=$[图]$=$[图]$=605\\,\\mathrm{\\Omega }$，灯泡$\\mathrm{L_{2}}$的电阻$R_{2}=$[图]$=$[图]$=1936\\,\\mathrm{\\Omega }$，\n所以灯泡$\\mathrm{L_{1}}$的电阻小于灯泡$\\mathrm{L_{2}}$的电阻，故A正确，\n它们并联在照明电路中时，$\\mathrm{L_{1}}$的额定功率大，所以$\\mathrm{L_{1}}$比较亮，故B错误，\n它们串联在照明电路中时，根据公式$P=I^{2}R$可知，电阻越大，实际功率越大，所以灯泡$\\mathrm{L_{2}}$较亮，故C不正确，\n它们正常发光时，在相同时间内消耗的电能根据公式$W=Pt$可知，额定功率越大，消耗的电能越多，灯泡$\\mathrm{L_{1}}$消耗的电能多，故D错误．\n故选A．\n点评：本题考查电阻、实际功率、消耗电能等的计算，关键是公式及其变形的灵活运用，要知道串联电路电流相等，还要知道判断灯泡亮度的依据是灯泡的实际功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19319.png",
+      "local": "images/f3/f331095a704444685d2b124ebfecc19b37e3c316.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176769.png",
+      "local": "images/81/81e089a4cda8e97458fb140b7ecc9114a5881f16.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/34759.png",
+      "local": "images/e2/e26966a74d1b43a9370b20ca2caab41c1fe0ffeb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177103.png",
+      "local": "images/f2/f2019b971b0ecbaef30cd21ab1767f97c0c33682.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231376.png",
+      "local": "images/25/25ebb8c3ab670df94d3fb83018b1a06cf7ce12cd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e5effc0bbd0659953a624413b7dbe9e4",
+  "textHash": "2dffe0da73f268f55a24",
+  "crawledAt": "2026-12-12T10:01:09.088Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "706d14d4a23a95a708011da2fd73411c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201109/24/a6e6d9fa.png\">（2008?宣武区二模）如图所示，正方体合金块C的棱长为l，把它挂在以O为支点的轻质杠杆A点处，一个重为G的人在杠杆的B点通过定滑轮用力$\\mathrm{F_{1}}$使杠杆在水平位置平衡，此时C对水平地面的压强为$p_{1}$，人对水平地面的压强为$p_{2}$；若把C浸没于水中且不与容器底接触，人用力$\\mathrm{F_{2}}$仍使杠杆在水平位置平衡，此时人对地面的压强为$p_{3}$；已知人单独站在水平地面上，对地面的压强为p（忽略悬绳形变），则轻质杠杆OA：$OB=$<table><tbody><tr><td>(P2-P3)G</td></tr><tr><td>$P(P1l2-\\rho l3\\,\\mathrm{g})$</td></tr></tbody></table><table><tbody><tr><td>(P2-P3)G</td></tr><tr><td>$P(P1l2-\\rho l3\\,\\mathrm{g})$</td></tr></tbody></table>．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>本题先由人站在水平地面上时的压强，利用压强公式可求得人与地面的接触面积；然后分别由放在水中上或放在地面上两种情况，通过受力分析得出物体对绳子的拉力，更出杠杆的平衡条件即可得出方程组，联立即可求解．</p><p><em>解答：</em>解：当人单独站在地面上时，人对地面的压强P=<table><tbody><tr><td>G</td></tr><tr><td>S人</td></tr></tbody></table>，则$S_{\\text{人}}=$<table><tbody><tr><td>G</td></tr><tr><td>P</td></tr></tbody></table>------（1）；<br>当将物体放在地面上时，物体受重力、支持力及绳子的拉力而处于平衡；<br>设物体重力为G′，则绳子的拉力$F_{\\text{物}}=G$′-$P_{1}l^{2}$；<br>此时绳子对人的拉力$F_{1}=G-P_{2}S$人；<br>则由杠杆的平衡条件可知，$F_{\\text{物}}OA=F_{1}OB$，即（G′-$P_{1}l^{2}$）$OA=$（$G-P_{2}S_{\\text{人}}$）OB-----（2）；<br>当将物体浸入水中时，物体受向上的浮力$F_{\\text{浮}}=\\rho gV=\\rho gl^{3}---------$（3）；<br>则此时绳子对物体的拉力$F_{\\text{物}}$′$=G$′-$F_{\\text{浮}}$；<br>此时绳子对人的拉力$F_{3}=G-P_{3}S_{\\text{人}}$；<br>则由杠杆的平衡条件可知，（G′-$F_{\\text{浮}}$）$OA=$（$G-P_{3}S_{\\text{人}}$）OB--------（4）；<br>将（1）代入（2），将（1）、（3）代入（4）则可得：<br>（3）、（4）可得：<br>（G′-$P_{1}l^{2}$）$OA=$（$G-P_{2}$<table><tbody><tr><td>G</td></tr><tr><td>P</td></tr></tbody></table>）OB------（5）；<br>（G′-$\\rho gl^{3}$）$OA=$（$G-P_{3}$<table><tbody><tr><td>G</td></tr><tr><td>P</td></tr></tbody></table>）OB---------（6）；<br>用（6）式减去（5）式可得：<br>（$P_{1}l^{2}-\\rho gl^{3}$）$OA=$（$P_{2}-P_{3}$）<table><tbody><tr><td>G</td></tr><tr><td>P</td></tr></tbody></table>OB； <br>故<table><tbody><tr><td>OA</td></tr><tr><td>OB</td></tr></tbody></table>$=$<table><tbody><tr><td>(P2-P3)G</td></tr><tr><td>$P(P1l2-\\rho l3$ g)</td></tr></tbody></table></p><p><em>点评：</em>本题由于中间量较多，无法直接求得结果，故可以采用方程法求解；本题的难点不在于物理规律的应用上，而在于能否灵活应用数学规律上；在学习中应注意培养应用数学知识解决物理问题的能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?宣武区二模）如图所示，正方体合金块C的棱长为l，把它挂在以O为支点的轻质杠杆A点处，一个重为G的人在杠杆的B点通过定滑轮用力$\\mathrm{F_{1}}$使杠杆在水平位置平衡，此时C对水平地面的压强为$p_{1}$，人对水平地面的压强为$p_{2}$；若把C浸没于水中且不与容器底接触，人用力$\\mathrm{F_{2}}$仍使杠杆在水平位置平衡，此时人对地面的压强为$p_{3}$；已知人单独站在水平地面上，对地面的压强为p（忽略悬绳形变），则轻质杠杆OA：$OB=$(P2-P3)G | \n$P(P1l2-\\rho l3\\,\\mathrm{g})$ | \n(P2-P3)G | \n$P(P1l2-\\rho l3\\,\\mathrm{g})$ | \n．",
+  "answerText": "分析：本题先由人站在水平地面上时的压强，利用压强公式可求得人与地面的接触面积；然后分别由放在水中上或放在地面上两种情况，通过受力分析得出物体对绳子的拉力，更出杠杆的平衡条件即可得出方程组，联立即可求解．\n解答：解：当人单独站在地面上时，人对地面的压强P=G | \nS人 | \n，则$S_{\\text{人}}=$G | \nP | \n------（1）；\n当将物体放在地面上时，物体受重力、支持力及绳子的拉力而处于平衡；\n设物体重力为G′，则绳子的拉力$F_{\\text{物}}=G$′-$P_{1}l^{2}$；\n此时绳子对人的拉力$F_{1}=G-P_{2}S$人；\n则由杠杆的平衡条件可知，$F_{\\text{物}}OA=F_{1}OB$，即（G′-$P_{1}l^{2}$）$OA=$（$G-P_{2}S_{\\text{人}}$）OB-----（2）；\n当将物体浸入水中时，物体受向上的浮力$F_{\\text{浮}}=\\rho gV=\\rho gl^{3}---------$（3）；\n则此时绳子对物体的拉力$F_{\\text{物}}$′$=G$′-$F_{\\text{浮}}$；\n此时绳子对人的拉力$F_{3}=G-P_{3}S_{\\text{人}}$；\n则由杠杆的平衡条件可知，（G′-$F_{\\text{浮}}$）$OA=$（$G-P_{3}S_{\\text{人}}$）OB--------（4）；\n将（1）代入（2），将（1）、（3）代入（4）则可得：\n（3）、（4）可得：\n（G′-$P_{1}l^{2}$）$OA=$（$G-P_{2}$G | \nP | \n）OB------（5）；\n（G′-$\\rho gl^{3}$）$OA=$（$G-P_{3}$G | \nP | \n）OB---------（6）；\n用（6）式减去（5）式可得：\n（$P_{1}l^{2}-\\rho gl^{3}$）$OA=$（$P_{2}-P_{3}$）G | \nP | \nOB； \n故OA | \nOB | \n$=$(P2-P3)G | \n$P(P1l2-\\rho l3$ g) | \n点评：本题由于中间量较多，无法直接求得结果，故可以采用方程法求解；本题的难点不在于物理规律的应用上，而在于能否灵活应用数学规律上；在学习中应注意培养应用数学知识解决物理问题的能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201109/24/a6e6d9fa.png",
+      "local": "images/27/272256af89fe0c1a5cd5e244394839b538261815.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_706d14d4a23a95a708011da2fd73411c",
+  "textHash": "58e45c83eb13c6396be4",
+  "crawledAt": "2026-12-12T09:56:42.592Z"
+}

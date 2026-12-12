@@ -1,0 +1,53 @@
+{
+  "id": "c1e9ee5471e7d2a6b537234062309a97",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在图中所示的电路中，电源电压保持不变，其中定值电阻$\\mathrm{R_{1}}$的阻值为R，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为2R，闭合电键S，当滑动变阻器的滑片P从中点向右移动时：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020097953036.png\"><br>① 电表示数不发生变化的是<u> </u>。<br>② 电路中总电阻的最大变化量为<u> </u>（写出表达式）。</p>",
+  "options": [],
+  "answer": "①V表和$\\mathrm{A_{1}}$表 ② <img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009811436.png\">",
+  "analysis": "<p><br>试题分析：观察电路图可知，闭合开关S时，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电压表V测量的是电源电压，电流表A测量的是干路电流，电流表$\\mathrm{A_{1}}$测量的是支路上通过电阻$\\mathrm{R_{1}}$的电流，当滑动变阻器的滑片P从中点向右移动时，$\\mathrm{R_{2}}$接入电路的电阻变大，因为电源电压保持不变，所以通过$\\mathrm{R_{2}}$的电流变小，干路上的电流表A的示数变小，支路上的电流表$\\mathrm{A_{1}}$的示数不变,电压表V的示数不变。当滑片移至中点时，$\\mathrm{R_{2}}$接入电路的电阻值为R，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联的总电阻为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020098261093.png\">，当滑片移至最右端时，$\\mathrm{R_{2}}$接入电路的电阻值为2R，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联的总电阻为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020098581183.png\">，电路中总电阻的最大变化量为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009873494.png\">-<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009889451.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009811436.png\"></p>",
+  "answerIsImage": false,
+  "stemText": "在图中所示的电路中，电源电压保持不变，其中定值电阻$\\mathrm{R_{1}}$的阻值为R，滑动变阻器$\\mathrm{R_{2}}$的最大阻值为2R，闭合电键S，当滑动变阻器的滑片P从中点向右移动时：\n[图]\n① 电表示数不发生变化的是 。\n② 电路中总电阻的最大变化量为 （写出表达式）。",
+  "answerText": "①V表和$\\mathrm{A_{1}}$表 ② [图] \n试题分析：观察电路图可知，闭合开关S时，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，电压表V测量的是电源电压，电流表A测量的是干路电流，电流表$\\mathrm{A_{1}}$测量的是支路上通过电阻$\\mathrm{R_{1}}$的电流，当滑动变阻器的滑片P从中点向右移动时，$\\mathrm{R_{2}}$接入电路的电阻变大，因为电源电压保持不变，所以通过$\\mathrm{R_{2}}$的电流变小，干路上的电流表A的示数变小，支路上的电流表$\\mathrm{A_{1}}$的示数不变,电压表V的示数不变。当滑片移至中点时，$\\mathrm{R_{2}}$接入电路的电阻值为R，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联的总电阻为[图]，当滑片移至最右端时，$\\mathrm{R_{2}}$接入电路的电阻值为2R，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联的总电阻为[图]，电路中总电阻的最大变化量为[图]-[图]$=$[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020097953036.png",
+      "local": "images/a0/a0adc92433a4f6ae3ecc9f3467630635303536f1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009811436.png",
+      "local": "images/55/55a047039145f810ead066c97ace7cc531e48c6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020098261093.png",
+      "local": "images/ab/ab08acadc8e71914d61066c6fac27459a2ec92ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020098581183.png",
+      "local": "images/7e/7ee74fb4083fccf5dcd455f489b78e51aaf964f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009873494.png",
+      "local": "images/d0/d07b00e3bf40fde7f8ea18109396112990934d2d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002009889451.png",
+      "local": "images/b6/b64d2ce3c8c95dff239d507254ebd1cce45bf02c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c1e9ee5471e7d2a6b537234062309a97",
+  "textHash": "5939a6d1083773db4d97",
+  "crawledAt": "2026-12-12T10:00:05.256Z"
+}

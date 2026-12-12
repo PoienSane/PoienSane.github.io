@@ -1,0 +1,61 @@
+{
+  "id": "fc2578af7da3a6f229a86e8519228852",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>两栖突击车是登陆作战的重要装备．如图甲是我国某型号的两栖突击车，它的总质量22吨，发动机的功率$420\\,\\mathrm{kW}$．水上最大速度$14.4\\,\\mathrm{km/h}$，陆地最大速度$54\\,\\mathrm{km/h}$． 请你解答下列问题：（$g=10\\,\\mathrm{N/kg}$）<br>（1）两栖突击车静止浮在水面时，排开水的体积是多少？（$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br>（2）该车停在水平地面上时，履带着地总面积为$4\\,\\mathrm{m^{2}}$，它对地面的压强是多少？<br>（3）该车在水中以最大速度匀速前进时（发动机正常工作），受到的阻力是多大？<br>（4）该车的尾部有一个类似于机翼的装置，如图乙所示，请你说明这个装置的作用．<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bae6d3123.png\"></p>",
+  "options": [],
+  "answer": "<em></em>解：（1）突击车受到的重力：$G=mg$，<br>突击车浮在水面上，受到的浮力为：$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{g}$ $V_{\\text{排}}$，<br>∵突击车漂浮在水面上，根据$F_{\\text{浮}}=G$，<br>∴$\\rho _{\\text{水}}\\,\\mathrm{g}$ $V_{\\text{排}}=G$，<br>∴$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/236400.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/178975.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/511064.png\">$=22\\,\\mathrm{m^{3}}$．<br>（2）突击车受到的重力：$G=mg=22\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.2\\times 10^{5}\\,\\mathrm{N}$，<br>突击车在水平地面上，突击车对地面的压力为：$F=G=2.2\\times 10^{5}\\,\\mathrm{N}$，<br>突击车对地面的压强为：p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/284453.png\">$=5.5\\times 10^{4}\\,\\mathrm{Pa}$．<br>（3）突击车在水上的速度：$v=18\\,\\mathrm{km/h}=4\\,\\mathrm{m/s}$，<br>突击车的功率：$P=420\\,\\mathrm{kW}=4.2\\times 10^{5}\\,\\mathrm{W}$，<br>∵$P=Fv$，<br>∴F=<img src=\"https://thumb.zyjl.cn/pic5/latex/34738.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/511065.png\">$=1.05\\times 10^{5}\\,\\mathrm{N}$，<br>由于两栖突击车匀速行驶，故突击车受到的阻力：$f=F=1.05\\times 10^{5}\\,\\mathrm{N}$．<br>（4）类似机翼的装置，水通过装置上方的速度大于下方的速度，装置受到向上的压强大于向下的压强，装置受到向上的压力大于向下的压力，产生向上的升力作用，可减小航行时受到的阻力，同时也防止下沉．<br>答：（1）两栖突击车静止浮在水面时，排开水的体积是$22\\,\\mathrm{m^{3}}$．<br>（2）该车停在水平地面上时，它对地面的压强是$5.5\\times 10^{4}\\,\\mathrm{Pa}$ <br>（3）该车在水中以最大速度匀速前进时（发动机正常工作），受到的阻力是$1.05\\times 10^{5}\\,\\mathrm{N}$．<br>（4）类似于机翼的装置，可减小航行时受到的阻力，同时也防止下沉．<br>分析：（1）知道两栖突击车的质量，求出重力，突击车漂浮在水面上，根据漂浮条件判断突击车受到的浮力，求出突击车排开水的体积．<br>（2）知道突击车的重力，求出突击车都地面的压力，又知道受力面积，根据压强公式求出突击车对地面的压强．<br>（3）知道突击车的速度和功率，根据F=<img src=\"https://thumb.zyjl.cn/pic5/latex/34738.png\">求出突击车受到的拉力，根据二力平衡条件再求出突击车受到的阻力．<br>（4）根据流体压强和流速的关系，判断类似机翼的装置产生向上的升力作用．<br>点评：本题通过两栖突击车在水中和在陆上时，考查了漂浮条件、阿基米德原理、压强、功率和牵引力的公式、二力平衡条件、流体压强和流速的关系等等，考查的知识面很广，综合性很强，有一定的难度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "两栖突击车是登陆作战的重要装备．如图甲是我国某型号的两栖突击车，它的总质量22吨，发动机的功率$420\\,\\mathrm{kW}$．水上最大速度$14.4\\,\\mathrm{km/h}$，陆地最大速度$54\\,\\mathrm{km/h}$． 请你解答下列问题：（$g=10\\,\\mathrm{N/kg}$）\n（1）两栖突击车静止浮在水面时，排开水的体积是多少？（$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n（2）该车停在水平地面上时，履带着地总面积为$4\\,\\mathrm{m^{2}}$，它对地面的压强是多少？\n（3）该车在水中以最大速度匀速前进时（发动机正常工作），受到的阻力是多大？\n（4）该车的尾部有一个类似于机翼的装置，如图乙所示，请你说明这个装置的作用．\n[图]",
+  "answerText": "解：（1）突击车受到的重力：$G=mg$，\n突击车浮在水面上，受到的浮力为：$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{g}$ $V_{\\text{排}}$，\n∵突击车漂浮在水面上，根据$F_{\\text{浮}}=G$，\n∴$\\rho _{\\text{水}}\\,\\mathrm{g}$ $V_{\\text{排}}=G$，\n∴$V_{\\text{排}}=$[图]$=$[图]$=$[图]$=22\\,\\mathrm{m^{3}}$．\n（2）突击车受到的重力：$G=mg=22\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2.2\\times 10^{5}\\,\\mathrm{N}$，\n突击车在水平地面上，突击车对地面的压力为：$F=G=2.2\\times 10^{5}\\,\\mathrm{N}$，\n突击车对地面的压强为：p=[图]$=$[图]$=5.5\\times 10^{4}\\,\\mathrm{Pa}$．\n（3）突击车在水上的速度：$v=18\\,\\mathrm{km/h}=4\\,\\mathrm{m/s}$，\n突击车的功率：$P=420\\,\\mathrm{kW}=4.2\\times 10^{5}\\,\\mathrm{W}$，\n∵$P=Fv$，\n∴F=[图]$=$[图]$=1.05\\times 10^{5}\\,\\mathrm{N}$，\n由于两栖突击车匀速行驶，故突击车受到的阻力：$f=F=1.05\\times 10^{5}\\,\\mathrm{N}$．\n（4）类似机翼的装置，水通过装置上方的速度大于下方的速度，装置受到向上的压强大于向下的压强，装置受到向上的压力大于向下的压力，产生向上的升力作用，可减小航行时受到的阻力，同时也防止下沉．\n答：（1）两栖突击车静止浮在水面时，排开水的体积是$22\\,\\mathrm{m^{3}}$．\n（2）该车停在水平地面上时，它对地面的压强是$5.5\\times 10^{4}\\,\\mathrm{Pa}$ \n（3）该车在水中以最大速度匀速前进时（发动机正常工作），受到的阻力是$1.05\\times 10^{5}\\,\\mathrm{N}$．\n（4）类似于机翼的装置，可减小航行时受到的阻力，同时也防止下沉．\n分析：（1）知道两栖突击车的质量，求出重力，突击车漂浮在水面上，根据漂浮条件判断突击车受到的浮力，求出突击车排开水的体积．\n（2）知道突击车的重力，求出突击车都地面的压力，又知道受力面积，根据压强公式求出突击车对地面的压强．\n（3）知道突击车的速度和功率，根据F=[图]求出突击车受到的拉力，根据二力平衡条件再求出突击车受到的阻力．\n（4）根据流体压强和流速的关系，判断类似机翼的装置产生向上的升力作用．\n点评：本题通过两栖突击车在水中和在陆上时，考查了漂浮条件、阿基米德原理、压强、功率和牵引力的公式、二力平衡条件、流体压强和流速的关系等等，考查的知识面很广，综合性很强，有一定的难度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bae6d3123.png",
+      "local": "images/05/05d3199023a2163d2da68ead816faabb2ce513e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/236400.png",
+      "local": "images/b3/b34d09e0883791b8ce3e201d0199183e0d0e9119.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/178975.png",
+      "local": "images/b3/b3ac5b53bb89c9a2a282be5e65855feed5bd62b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511064.png",
+      "local": "images/a9/a99e0810f10eff91fbf6c88bebc95dd505612e33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/284453.png",
+      "local": "images/b2/b2a248084f3952031742e54fe453e8deadf12dd3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/34738.png",
+      "local": "images/25/259446ee44e378960a8df487f69cbf9db725dc5a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/511065.png",
+      "local": "images/10/1011fda01734ce6e5d1ce18340b417029134f268.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fc2578af7da3a6f229a86e8519228852",
+  "textHash": "86dc862e8d7adba91780",
+  "crawledAt": "2026-12-12T08:39:56.841Z"
+}

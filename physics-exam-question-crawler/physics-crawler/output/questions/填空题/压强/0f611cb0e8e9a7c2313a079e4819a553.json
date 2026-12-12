@@ -1,0 +1,33 @@
+{
+  "id": "0f611cb0e8e9a7c2313a079e4819a553",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5284e10368e0d.png\">如图所示，容器中装满水，则水中A点深度为________米，A点受到水的压强是________帕．</p>",
+  "options": [],
+  "answer": "0.6 5880",
+  "analysis": "分析：（1）水中A点深度是指水面到A点的距离；<br>（2）根据（1）求出的A点的深度，利用液体压强公式$P=\\rho gh$可求得A点受到水的压强．<br>解答：由图可知，容器中装满水，水深共$1\\,\\mathrm{m}$，则水面到A点的距离$h=1\\,\\mathrm{m}-$（$0.7\\,\\mathrm{m}-0.3\\,\\mathrm{m}$）$=1\\,\\mathrm{m}-0.4\\,\\mathrm{m}=0.6\\,\\mathrm{m}$；<br>A点受到水的压强$P=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.6\\,\\mathrm{m}=5880\\,\\mathrm{Pa}$．<br>故答案为：0.6；5880．<br>点评：本题考查容器底部所受液体压强的计算，最关键的是知道液体中某一点的深度指的是这一点离液面的垂直距离，而不是距离容器底的距离，这是最容易出错的．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，容器中装满水，则水中A点深度为________米，A点受到水的压强是________帕．",
+  "answerText": "0.6 5880 分析：（1）水中A点深度是指水面到A点的距离；\n（2）根据（1）求出的A点的深度，利用液体压强公式$P=\\rho gh$可求得A点受到水的压强．\n解答：由图可知，容器中装满水，水深共$1\\,\\mathrm{m}$，则水面到A点的距离$h=1\\,\\mathrm{m}-$（$0.7\\,\\mathrm{m}-0.3\\,\\mathrm{m}$）$=1\\,\\mathrm{m}-0.4\\,\\mathrm{m}=0.6\\,\\mathrm{m}$；\nA点受到水的压强$P=\\rho gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 9.8\\,\\mathrm{N/kg}\\times 0.6\\,\\mathrm{m}=5880\\,\\mathrm{Pa}$．\n故答案为：0.6；5880．\n点评：本题考查容器底部所受液体压强的计算，最关键的是知道液体中某一点的深度指的是这一点离液面的垂直距离，而不是距离容器底的距离，这是最容易出错的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5284e10368e0d.png",
+      "local": "images/2e/2e5e76b207bf017f46a7b0a0e47ada5a8362f05b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0f611cb0e8e9a7c2313a079e4819a553",
+  "textHash": "8f21c2cbcb2a21d90ae0",
+  "crawledAt": "2026-12-12T10:03:55.824Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "a39f8de4035936d5eb20f0e999e0d1ec",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/45/b97f187f.png\">如图所示是$\\times \\times$型小汽车，下表列出有关数据：<br> <table> <tbody> <tr> <td>小汽车的质量$700\\,\\mathrm{kg}$</td> <td>小汽车的额定功率$60\\,\\mathrm{kW}$</td></tr> <tr> <td>每个轮胎与地面的接触面积$500\\,\\mathrm{cm^{2}}$</td> <td>$100\\,\\mathrm{km}$耗油量$10\\,\\mathrm{L}$</td></tr> <tr> <td>汽油的密度$0.71\\times 10^{3}Kg/m^{3}$</td> <td>汽油的价格5.0元/L</td></tr></tbody></table>求：（1）该小汽车静止在水平地面上时，对地面的压强是多大？<br>（2）若该小汽车行驶$50\\,\\mathrm{km}$．则需耗油多少kg？<br>（3）假若该小汽车在水平路面上以额定功率匀速直线行驶．速度为$20\\,\\mathrm{m/s}$．请计算该车$10\\,\\mathrm{min}$内牵引力所做的功和小汽车受到的阻力．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）静止时，汽车对地面的压力等于汽车的重力，然后求出受力面积，再根据公式p=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>可求压强．<br>（2）根据汽车行驶$100\\,\\mathrm{km}$耗油的体积可求行驶$50\\,\\mathrm{km}$耗油的体积，再根据公式$m=\\rho V$可求耗油的质量．<br>（3）已知汽车的额定功率和行驶时间，根据公式$W=Pt$可求汽车做的功，汽车匀速行驶，牵引力等于阻力，根据公式$P=Fv$可求牵引力．</p><p><em>解答：</em>解：（1）小汽车对地面的压力：<br>$F=G=mg=700\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=6860\\,\\mathrm{N}$，<br>受力面积：<br>$s=4\\times 500\\,\\mathrm{cm^{2}}=2000\\,\\mathrm{cm^{2}}=0.2\\,\\mathrm{m^{2}}$，<br>小汽车对地面的压强：<br>p=<table><tbody><tr><td>F</td></tr><tr><td>s</td></tr></tbody></table>$=$<table><tbody><tr><td>$6860\\,\\mathrm{N}$</td></tr><tr><td>$0.2\\,\\mathrm{m}2$</td></tr></tbody></table>$=3.43\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）汽车行驶$50\\,\\mathrm{km}$耗油：<br>$m=\\rho \\times$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$V=0.71\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>$\\times 10\\times 10^{-3}\\,\\mathrm{m^{3}}=3.55\\,\\mathrm{kg}$．<br>（3）牵引力所做的功：<br>$W=Pt=60\\times 10^{3}\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=3.6\\times 10^{7}\\,\\mathrm{J}$，<br>∵小汽车匀速行驶，<br>∴小汽车受到的阻力：<br>$f=F=$<table><tbody><tr><td>P</td></tr><tr><td>v</td></tr></tbody></table>$=$<table><tbody><tr><td>$60\\times 103\\,\\mathrm{W}$</td></tr><tr><td>$20\\,\\mathrm{m/s}$</td></tr></tbody></table>$=3\\times 10^{3}\\,\\mathrm{N}$．<br>答：（1）小汽车静止时对水平地面上的压强是$3.43\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）若该小汽车行驶$50\\,\\mathrm{km}$．则需耗油$3.55\\,\\mathrm{kg}$；<br>（3）该车$10\\,\\mathrm{min}$内牵引力所做的功为$3.6\\times 10^{7}\\,\\mathrm{J}$，小汽车受到的阻力为$3\\times 10^{3}\\,\\mathrm{N}$．</p><p><em>点评：</em>本题考查压强、质量、做功、阻力等的计算以及二力平衡条件的应用，考查面比较广，关键是公式及其变形的灵活运用，还要知道在水平面上压力等于物体自身的重力，物体做匀速运动时牵引力等于阻力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示是$\\times \\times$型小汽车，下表列出有关数据：\n 小汽车的质量$700\\,\\mathrm{kg}$ | 小汽车的额定功率$60\\,\\mathrm{kW}$ | \n 每个轮胎与地面的接触面积$500\\,\\mathrm{cm^{2}}$ | $100\\,\\mathrm{km}$耗油量$10\\,\\mathrm{L}$ | \n 汽油的密度$0.71\\times 10^{3}Kg/m^{3}$ | 汽油的价格5.0元/L | \n求：（1）该小汽车静止在水平地面上时，对地面的压强是多大？\n（2）若该小汽车行驶$50\\,\\mathrm{km}$．则需耗油多少kg？\n（3）假若该小汽车在水平路面上以额定功率匀速直线行驶．速度为$20\\,\\mathrm{m/s}$．请计算该车$10\\,\\mathrm{min}$内牵引力所做的功和小汽车受到的阻力．",
+  "answerText": "分析：（1）静止时，汽车对地面的压力等于汽车的重力，然后求出受力面积，再根据公式p=F | \ns | \n可求压强．\n（2）根据汽车行驶$100\\,\\mathrm{km}$耗油的体积可求行驶$50\\,\\mathrm{km}$耗油的体积，再根据公式$m=\\rho V$可求耗油的质量．\n（3）已知汽车的额定功率和行驶时间，根据公式$W=Pt$可求汽车做的功，汽车匀速行驶，牵引力等于阻力，根据公式$P=Fv$可求牵引力．\n解答：解：（1）小汽车对地面的压力：\n$F=G=mg=700\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=6860\\,\\mathrm{N}$，\n受力面积：\n$s=4\\times 500\\,\\mathrm{cm^{2}}=2000\\,\\mathrm{cm^{2}}=0.2\\,\\mathrm{m^{2}}$，\n小汽车对地面的压强：\np=F | \ns | \n$=$$6860\\,\\mathrm{N}$ | \n$0.2\\,\\mathrm{m}2$ | \n$=3.43\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）汽车行驶$50\\,\\mathrm{km}$耗油：\n$m=\\rho \\times$1 | \n2 | \n$V=0.71\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times$1 | \n2 | \n$\\times 10\\times 10^{-3}\\,\\mathrm{m^{3}}=3.55\\,\\mathrm{kg}$．\n（3）牵引力所做的功：\n$W=Pt=60\\times 10^{3}\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=3.6\\times 10^{7}\\,\\mathrm{J}$，\n∵小汽车匀速行驶，\n∴小汽车受到的阻力：\n$f=F=$P | \nv | \n$=$$60\\times 103\\,\\mathrm{W}$ | \n$20\\,\\mathrm{m/s}$ | \n$=3\\times 10^{3}\\,\\mathrm{N}$．\n答：（1）小汽车静止时对水平地面上的压强是$3.43\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）若该小汽车行驶$50\\,\\mathrm{km}$．则需耗油$3.55\\,\\mathrm{kg}$；\n（3）该车$10\\,\\mathrm{min}$内牵引力所做的功为$3.6\\times 10^{7}\\,\\mathrm{J}$，小汽车受到的阻力为$3\\times 10^{3}\\,\\mathrm{N}$．\n点评：本题考查压强、质量、做功、阻力等的计算以及二力平衡条件的应用，考查面比较广，关键是公式及其变形的灵活运用，还要知道在水平面上压力等于物体自身的重力，物体做匀速运动时牵引力等于阻力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/45/b97f187f.png",
+      "local": "images/53/53ac6a5c2da41e99f7cc647180c6d7d09e28f8e1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a39f8de4035936d5eb20f0e999e0d1ec",
+  "textHash": "5e769e198f3c197499d5",
+  "crawledAt": "2026-12-12T09:46:40.839Z"
+}

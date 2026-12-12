@@ -1,0 +1,49 @@
+{
+  "id": "c63f574f01f0f60b22cf925c7d73254e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，电源电压不变．开关S闭合前，电压表示数为$6\\,\\mathrm{V}$；开关S闭合后，电流表A1的示数为$0.6\\,\\mathrm{A}$，A2的示数为$0.5\\,\\mathrm{A}$，A3的示数为$0.9\\,\\mathrm{A}$．下列判断正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_ST/SYS201809121007088983544175_ST.001.png\" width=\"119\" height=\"128\"></p><p>A. 干路电流为$1.1\\,\\mathrm{A}$</p><p>B. 通过R1的电流为$0.1\\,\\mathrm{A}$</p><p>C. 电阻R2的电阻值为$12\\,\\mathrm{\\Omega }$</p><p>D. R2和R3交换位置后，电流表A1和A3的示数不变</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】由电路图可知，三电阻并联，电流表A1测R2和R3支路的电流之和，电流表A2测R1和R2支路的电流之和，电流表A3测干路电流，电压表测电源的电压．由电流表A3的示数为$0.9\\,\\mathrm{A}$可知，干路电流$I=IA3=0.9\\,\\mathrm{A}$，故A错误；因并联电路中干路电流等于各支路电流之和，所以，通过R1和R2、R3电流分别为： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.001.png\" width=\"223\" height=\"24\">，故B错误； <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.002.png\" width=\"217\" height=\"24\">，因并联电路中各支路两端的电压相等，所以，由</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.003.png\" width=\"44\" height=\"41\">可得，电阻R2的电阻值： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.004.png\" width=\"147\" height=\"45\">，故C错误；R2和R3交换位置后，三电阻仍并联，电流表A1仍侧R2和R3支路的电流之和，电流表A3仍侧干路电流，</p><p>则电流表A1和A3的示数不变，故D正确．</p><p>故选D．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压不变．开关S闭合前，电压表示数为$6\\,\\mathrm{V}$；开关S闭合后，电流表A1的示数为$0.6\\,\\mathrm{A}$，A2的示数为$0.5\\,\\mathrm{A}$，A3的示数为$0.9\\,\\mathrm{A}$．下列判断正确的是（ ）\n[图]\nA. 干路电流为$1.1\\,\\mathrm{A}$\nB. 通过R1的电流为$0.1\\,\\mathrm{A}$\nC. 电阻R2的电阻值为$12\\,\\mathrm{\\Omega }$\nD. R2和R3交换位置后，电流表A1和A3的示数不变",
+  "answerText": "D 【解析】由电路图可知，三电阻并联，电流表A1测R2和R3支路的电流之和，电流表A2测R1和R2支路的电流之和，电流表A3测干路电流，电压表测电源的电压．由电流表A3的示数为$0.9\\,\\mathrm{A}$可知，干路电流$I=IA3=0.9\\,\\mathrm{A}$，故A错误；因并联电路中干路电流等于各支路电流之和，所以，通过R1和R2、R3电流分别为： [图]，故B错误； [图]，因并联电路中各支路两端的电压相等，所以，由\n[图]可得，电阻R2的电阻值： [图]，故C错误；R2和R3交换位置后，三电阻仍并联，电流表A1仍侧R2和R3支路的电流之和，电流表A3仍侧干路电流，\n则电流表A1和A3的示数不变，故D正确．\n故选D．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_ST/SYS201809121007088983544175_ST.001.png",
+      "local": "images/0f/0f041e9c3e866c57ae00a9a30edc9a7328314943.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.001.png",
+      "local": "images/91/91825d790b1dd5742a9ca4c83f249434d932fb9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.002.png",
+      "local": "images/7b/7b14fa872d50bb2c57307fd6bcd9a32640ca9a6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.003.png",
+      "local": "images/42/422b96db41369f425b38de8dd77bd755352c91c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/09/12/10/5bb8338d/SYS201809121007088983544175_DA/SYS201809121007088983544175_DA.004.png",
+      "local": "images/d0/d0bb3706d42f7f102eed9890a44d300b57e80b9a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c63f574f01f0f60b22cf925c7d73254e",
+  "textHash": "2d347fb13b6d40a98131",
+  "crawledAt": "2026-12-12T08:50:54.884Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "058557dddc019e6d599d2cc9a1219028",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201311/13/fe91f40b.png\">太阳能电动车，它由太阳能电池提供动力，右图是它的电路简化图，光能转化为电能储存在太阳能电池中，提供电动机转动需要的动力，可通过改变调速电阻来调节电动机转速．已知太阳能电池电压为$600\\,\\mathrm{V}$．请回答以下问题：<br>（1）当调速电阻的滑片P在最右端时，调速电阻接入电路的阻值为$10\\,\\mathrm{\\Omega }$，闭合开关S，电压表示数为$500\\,\\mathrm{V}$，此时电动机的电功率是多少？<br>（2）当调速电阻的滑片P滑到最左端时，电动机电功率达到18KW，此时电流表示数多大？",
+  "options": [],
+  "answer": "<em>分析：</em>本题目将滑片P移至最右端时，已知电压表示数为$500\\,\\mathrm{V}$，则调速电阻两端电压为$100\\,\\mathrm{V}$，利用欧姆定律求出干路电流，然后根据电功率公式求出电功率．当滑片P移至最左端时，调速电阻此时阻值为$0\\,\\mathrm{\\Omega }$，其两端电压为$0\\,\\mathrm{V}$，则电动机的电压为$600\\,\\mathrm{V}$，最后利用电功率公式求出电流．</p><p><em>解答：</em>解：（1）干路电流：I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$600\\,\\mathrm{V}-500\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=10\\,\\mathrm{A}$，<br>由$P=UI$得，$P=500\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=5000\\,\\mathrm{W}$；<br>（2）两端电压为600v，$P=18KW=18000\\,\\mathrm{W}$，<br>I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$18000\\,\\mathrm{W}$</td></tr><tr><td>$600\\,\\mathrm{V}$</td></tr></tbody></table>$=30\\,\\mathrm{A}$<br>答：（1）当调速电阻的滑片P在最右端时，调速电阻接入电路的阻值为$10\\,\\mathrm{\\Omega }$，闭合开关S，电压表示数为$500\\,\\mathrm{V}$，此时电动机的电功率是$5000\\,\\mathrm{W}$<br>（2）当调速电阻的滑片P滑到最左端时，电动机电功率达到18KW，此时电流表示数$30\\,\\mathrm{A}$．</p><p><em>点评：</em>本题基础简单，只是将生活中的实际问题搬到物理学中，看学生能否利用所学知识解决实际问题．将物理运用于生活．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]太阳能电动车，它由太阳能电池提供动力，右图是它的电路简化图，光能转化为电能储存在太阳能电池中，提供电动机转动需要的动力，可通过改变调速电阻来调节电动机转速．已知太阳能电池电压为$600\\,\\mathrm{V}$．请回答以下问题：\n（1）当调速电阻的滑片P在最右端时，调速电阻接入电路的阻值为$10\\,\\mathrm{\\Omega }$，闭合开关S，电压表示数为$500\\,\\mathrm{V}$，此时电动机的电功率是多少？\n（2）当调速电阻的滑片P滑到最左端时，电动机电功率达到18KW，此时电流表示数多大？",
+  "answerText": "分析：本题目将滑片P移至最右端时，已知电压表示数为$500\\,\\mathrm{V}$，则调速电阻两端电压为$100\\,\\mathrm{V}$，利用欧姆定律求出干路电流，然后根据电功率公式求出电功率．当滑片P移至最左端时，调速电阻此时阻值为$0\\,\\mathrm{\\Omega }$，其两端电压为$0\\,\\mathrm{V}$，则电动机的电压为$600\\,\\mathrm{V}$，最后利用电功率公式求出电流．\n解答：解：（1）干路电流：I=U | \nR | \n$=$$600\\,\\mathrm{V}-500\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=10\\,\\mathrm{A}$，\n由$P=UI$得，$P=500\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=5000\\,\\mathrm{W}$；\n（2）两端电压为600v，$P=18KW=18000\\,\\mathrm{W}$，\nI=P | \nU | \n$=$$18000\\,\\mathrm{W}$ | \n$600\\,\\mathrm{V}$ | \n$=30\\,\\mathrm{A}$\n答：（1）当调速电阻的滑片P在最右端时，调速电阻接入电路的阻值为$10\\,\\mathrm{\\Omega }$，闭合开关S，电压表示数为$500\\,\\mathrm{V}$，此时电动机的电功率是$5000\\,\\mathrm{W}$\n（2）当调速电阻的滑片P滑到最左端时，电动机电功率达到18KW，此时电流表示数$30\\,\\mathrm{A}$．\n点评：本题基础简单，只是将生活中的实际问题搬到物理学中，看学生能否利用所学知识解决实际问题．将物理运用于生活．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201311/13/fe91f40b.png",
+      "local": "images/1c/1cb35d5d5804afd64b9fb060c698a607c4c5a45b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_058557dddc019e6d599d2cc9a1219028",
+  "textHash": "5b6c64c5f918e2d94540",
+  "crawledAt": "2026-12-12T09:24:24.859Z"
+}

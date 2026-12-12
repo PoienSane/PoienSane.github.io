@@ -1,0 +1,73 @@
+{
+  "id": "82bd6bca1a29cf5382dd611a060ff41c",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年江苏省无锡市新区中考物理二模试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "近年来，我市的轿车市场十分火爆，各种新型轿车驶进千家万户．如图为某新型轿车测定油箱内油面高度的电路原理图．其中电源电压恒为$6\\,\\mathrm{V}$，$R_{}$是阻值为$5\\,\\mathrm{\\Omega }$的定值电阻，A是油量指示表（实质是一只电流表，油量的变化通过电流的变化同步显示出来）．$R_{x}$为压敏电阻，它的电阻随受到的压力变化关系如下表．（g取$10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>压力/N</td><td></td><td>50</td><td>100</td><td>150</td><td>200</td><td>250</td><td>300</td><td>350</td><td>400</td></tr><tr><td>电阻$/\\Omega$</td><td>550</td><td>395</td><td>275</td><td>170</td><td>90</td><td>60</td><td>40</td><td>25</td><td>5</td></tr></tbody></table>（1）通过查看说明书得知该轿车车身质量为$1725\\,\\mathrm{kg}$．当车上载有$195\\,\\mathrm{kg}$的人和物品时，每只车轮与地面的接触面积为$1.0\\times 10^{-2}\\,\\mathrm{m^{2}}$，试求轿车对地面的压强．<br>（2）如果空油箱的质量为$5\\,\\mathrm{kg}$，油量表的零刻度线对应于电流表上的示数是多少？<br>（3）若电流表的量程为0～$0.6\\,\\mathrm{A}$，该油箱加满油时，指针恰好指示最大刻度，求油箱的容积？（$\\rho _{\\text{汽油}}=0.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由载重及车重可求出汽车的轮胎对地面的压力，由压强公式可求得压强．<br>（2）由表中数据可求得空油箱时压敏电阻的阻值，由欧姆定律可求得电路中的电流，及电流表的示数．<br>（3）已知最大电流为$0.6\\,\\mathrm{A}$，则由欧姆定律可求得电路中的总电阻，由串联电路的电阻规律可求得压敏电阻的阻值，由表格数据可知油箱对压敏电阻的压力，总压力减去空油箱的重力即为油重力，由密度公式可求得容积．<br><em>解答：</em>解：（1）$F=G=mg=$（$1725\\,\\mathrm{kg}+195\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1.92\\times 10^{4}\\,\\mathrm{N}$，<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/1.png\">$=4.8\\times 10^{5}\\,\\mathrm{Pa}$；<br>（2）$F_{1}=G_{1}=m_{1}\\,\\mathrm{g}=5\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=50\\,\\mathrm{N}$，<br>查表得Rx为$395\\,\\mathrm{\\Omega }$，<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/3.png\">$=0.015\\,\\mathrm{A}$；<br>（3）$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/5.png\">$=10\\,\\mathrm{\\Omega }$；<br>$Rx=R_{\\text{总}}-R_{}=10\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$，<br>查表知$F=400\\,\\mathrm{N}$，<br>$G_{\\text{油}}=400\\,\\mathrm{N}-50\\,\\mathrm{N}=350\\,\\mathrm{N}$，<br>$m_{\\text{油}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/7.png\">$=35\\,\\mathrm{kg}$；<br>容积V=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/9.png\">$=5\\times 10^{-2}\\,\\mathrm{m^{3}}$；<br>答：（1）轿车对地面的压强为$4.8\\times 10^{5}\\,\\mathrm{Pa}$；（2）电流表上的示数为$0.015\\,\\mathrm{A}$；（3）油箱的容积为$5\\times 10^{-2}\\,\\mathrm{m^{3}}$．<br><em>点评：</em>本题考查物理知识在生活中的应用，此类问题经常出现，应注意将题目中的生活场景抽象为我们所熟悉的物理模型，然后选择合适的物理规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "近年来，我市的轿车市场十分火爆，各种新型轿车驶进千家万户．如图为某新型轿车测定油箱内油面高度的电路原理图．其中电源电压恒为$6\\,\\mathrm{V}$，$R_{}$是阻值为$5\\,\\mathrm{\\Omega }$的定值电阻，A是油量指示表（实质是一只电流表，油量的变化通过电流的变化同步显示出来）．$R_{x}$为压敏电阻，它的电阻随受到的压力变化关系如下表．（g取$10\\,\\mathrm{N/kg}$）\n压力/N | | 50 | 100 | 150 | 200 | 250 | 300 | 350 | 400 | \n电阻$/\\Omega$ | 550 | 395 | 275 | 170 | 90 | 60 | 40 | 25 | 5 | \n（1）通过查看说明书得知该轿车车身质量为$1725\\,\\mathrm{kg}$．当车上载有$195\\,\\mathrm{kg}$的人和物品时，每只车轮与地面的接触面积为$1.0\\times 10^{-2}\\,\\mathrm{m^{2}}$，试求轿车对地面的压强．\n（2）如果空油箱的质量为$5\\,\\mathrm{kg}$，油量表的零刻度线对应于电流表上的示数是多少？\n（3）若电流表的量程为0～$0.6\\,\\mathrm{A}$，该油箱加满油时，指针恰好指示最大刻度，求油箱的容积？（$\\rho _{\\text{汽油}}=0.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）\n[图]",
+  "answerText": "分析：（1）由载重及车重可求出汽车的轮胎对地面的压力，由压强公式可求得压强．\n（2）由表中数据可求得空油箱时压敏电阻的阻值，由欧姆定律可求得电路中的电流，及电流表的示数．\n（3）已知最大电流为$0.6\\,\\mathrm{A}$，则由欧姆定律可求得电路中的总电阻，由串联电路的电阻规律可求得压敏电阻的阻值，由表格数据可知油箱对压敏电阻的压力，总压力减去空油箱的重力即为油重力，由密度公式可求得容积．\n解答：解：（1）$F=G=mg=$（$1725\\,\\mathrm{kg}+195\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=1.92\\times 10^{4}\\,\\mathrm{N}$，\nP=[图]$=$[图]$=4.8\\times 10^{5}\\,\\mathrm{Pa}$；\n（2）$F_{1}=G_{1}=m_{1}\\,\\mathrm{g}=5\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=50\\,\\mathrm{N}$，\n查表得Rx为$395\\,\\mathrm{\\Omega }$，\nI=[图]$=$[图]$=0.015\\,\\mathrm{A}$；\n（3）$R_{\\text{总}}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n$Rx=R_{\\text{总}}-R_{}=10\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$，\n查表知$F=400\\,\\mathrm{N}$，\n$G_{\\text{油}}=400\\,\\mathrm{N}-50\\,\\mathrm{N}=350\\,\\mathrm{N}$，\n$m_{\\text{油}}=$[图]$=$[图]$=35\\,\\mathrm{kg}$；\n容积V=[图]$=$[图]$=5\\times 10^{-2}\\,\\mathrm{m^{3}}$；\n答：（1）轿车对地面的压强为$4.8\\times 10^{5}\\,\\mathrm{Pa}$；（2）电流表上的示数为$0.015\\,\\mathrm{A}$；（3）油箱的容积为$5\\times 10^{-2}\\,\\mathrm{m^{3}}$．\n点评：本题考查物理知识在生活中的应用，此类问题经常出现，应注意将题目中的生活场景抽象为我们所熟悉的物理模型，然后选择合适的物理规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_ST/images0.png",
+      "local": "images/d1/d1627ece8f9cd53ccb4862d14428e7a5b0d33d2c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/0.png",
+      "local": "images/93/93baaf0ba15a9882c9097dfc3d35c87710c54906.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/1.png",
+      "local": "images/dd/ddf9566586d8f71f0a8594be2bc7904f8537de90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/2.png",
+      "local": "images/4e/4efbb0a5d7f01dd33dc4550f9caf52b11961159a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/3.png",
+      "local": "images/21/21a3873e174c4c0fc1533d6eef1e723bc5ba0db9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/4.png",
+      "local": "images/3e/3e822d42908c57c99fed3204bce6454772ce219f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/5.png",
+      "local": "images/71/71badeb7b84afd39498be23e68b37229b701ae76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/6.png",
+      "local": "images/ae/aea99157aa77f697a7a0b621e241bd0b28d39f88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/7.png",
+      "local": "images/e4/e48bca46396865c32c9a3f163a97b006df820e15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/8.png",
+      "local": "images/79/7960300655aa196950e0ab867fa4f93f959435d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409143942823462/SYS201310240914394282346034_DA/9.png",
+      "local": "images/55/551b87d0869b963602610883c0ea9fa913564d7b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_82bd6bca1a29cf5382dd611a060ff41c",
+  "textHash": "b30fc2abb92de16745d3",
+  "crawledAt": "2026-12-12T09:58:16.848Z"
+}

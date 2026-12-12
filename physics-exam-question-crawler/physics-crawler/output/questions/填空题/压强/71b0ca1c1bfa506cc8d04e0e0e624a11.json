@@ -1,0 +1,33 @@
+{
+  "id": "71b0ca1c1bfa506cc8d04e0e0e624a11",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201211/49/3019095e.png\">已知甲、乙、丙的质量分别为$1\\,\\mathrm{kg}$、$2\\,\\mathrm{kg}$、$3\\,\\mathrm{kg}$，三个正方体的一个面的面积分别是$10\\,\\mathrm{cm^{2}}$、$20\\,\\mathrm{cm^{2}}$和$30\\,\\mathrm{cm^{2}}$，如图所示放在水平地面上，设甲对乙的压强为$p_{1}$，乙対丙的压强为$p_{2}$，丙对地面的压强为$p_{3}$，则（ ）</p><p>A．$p_{1}$：$p_{2}=2$：3B．$p_{2}$：$p_{3}=1$：2C．$p_{1}$：$p_{2}$：$p_{3}=3$：2：1D．$p_{1}$：$p_{2}$：$p_{3}=2$：3：4</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）甲对乙的压力等于甲物体的重力，根据$G=mg$求出其大小，然后除以甲物体的底面积即可求出甲对乙的压强；<br>（2）乙対丙的压力等于甲和乙两者的重力之和，根据$G=mg$求出其大小，然后除以乙物体的底面积即可求出乙对丙的压强；<br>（3）丙対地面的压力等于甲、乙、丙三者的重力之和，根据$G=mg$求出其大小，然后除以丙物体的底面积即可求出丙对地面的压强；根据以上计算得出答案．</p><p><em>解答：</em>解：甲对乙的压强：<br>$p_{1}=$<table><tbody><tr><td>F1</td></tr><tr><td>S甲</td></tr></tbody></table>$=$<table><tbody><tr><td>G甲</td></tr><tr><td>S甲</td></tr></tbody></table>$=$<table><tbody><tr><td>$m_{\\text{甲}}\\,\\mathrm{g}$</td></tr><tr><td>S甲</td></tr></tbody></table>$=$<table><tbody><tr><td>$1\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>，<br>乙対丙的压强：<br>$p_{2}=$<table><tbody><tr><td>F2</td></tr><tr><td>S乙</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}+G$乙</td></tr><tr><td>S乙</td></tr></tbody></table>$=$<table><tbody><tr><td>$m_{\\text{甲}}\\,\\mathrm{g}+m_{\\text{乙}}\\,\\mathrm{g}$</td></tr><tr><td>S乙</td></tr></tbody></table>$=$<table><tbody><tr><td>$1\\,\\mathrm{kg}\\times g+2\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$20\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$20\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.5\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>，<br>丙対地面的压强：<br>$p_{3}=$<table><tbody><tr><td>F3</td></tr><tr><td>S丙</td></tr></tbody></table>$=$<table><tbody><tr><td>$G_{\\text{甲}}+G_{\\text{乙}}+G$丙</td></tr><tr><td>S丙</td></tr></tbody></table>$=$<table><tbody><tr><td>$m_{\\text{甲}}\\,\\mathrm{g}+m_{\\text{乙}}\\,\\mathrm{g}+m_{\\text{丙}}\\,\\mathrm{g}$</td></tr><tr><td>S丙</td></tr></tbody></table>$=$<table><tbody><tr><td>$1\\,\\mathrm{kg}\\times g+2\\,\\mathrm{kg}\\times g+3\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$30\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$30\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>，<br>所以：<br>$p_{1}$：$p_{2}=$<table><tbody><tr><td>$1\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>：<table><tbody><tr><td>$1.5\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=1$：$1.5=2$：3，故A正确；<br>$p_{2}$：$p_{3}=$<table><tbody><tr><td>$1.5\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>：<table><tbody><tr><td>$2\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=1.5$：$2=3$：4，故B不正确；<br>$p_{1}$：$p_{2}$：$p_{3}=$<table><tbody><tr><td>$1\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>：<table><tbody><tr><td>$1.5\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>：<table><tbody><tr><td>$2\\,\\mathrm{kg}\\times g$</td></tr><tr><td>$10\\times 10-4\\,\\mathrm{m}2$</td></tr></tbody></table>$=1$：1.5：$2=2$：3：4，故C不正确、D正确．<br>故选AD．</p><p><em>点评：</em>本题考查了压强公式和重力公式的灵活应用，关键是分清三种情况下的压力和受力面积．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]已知甲、乙、丙的质量分别为$1\\,\\mathrm{kg}$、$2\\,\\mathrm{kg}$、$3\\,\\mathrm{kg}$，三个正方体的一个面的面积分别是$10\\,\\mathrm{cm^{2}}$、$20\\,\\mathrm{cm^{2}}$和$30\\,\\mathrm{cm^{2}}$，如图所示放在水平地面上，设甲对乙的压强为$p_{1}$，乙対丙的压强为$p_{2}$，丙对地面的压强为$p_{3}$，则（ ）\nA．$p_{1}$：$p_{2}=2$：3B．$p_{2}$：$p_{3}=1$：2C．$p_{1}$：$p_{2}$：$p_{3}=3$：2：1D．$p_{1}$：$p_{2}$：$p_{3}=2$：3：4",
+  "answerText": "分析：（1）甲对乙的压力等于甲物体的重力，根据$G=mg$求出其大小，然后除以甲物体的底面积即可求出甲对乙的压强；\n（2）乙対丙的压力等于甲和乙两者的重力之和，根据$G=mg$求出其大小，然后除以乙物体的底面积即可求出乙对丙的压强；\n（3）丙対地面的压力等于甲、乙、丙三者的重力之和，根据$G=mg$求出其大小，然后除以丙物体的底面积即可求出丙对地面的压强；根据以上计算得出答案．\n解答：解：甲对乙的压强：\n$p_{1}=$F1 | \nS甲 | \n$=$G甲 | \nS甲 | \n$=$$m_{\\text{甲}}\\,\\mathrm{g}$ | \nS甲 | \n$=$$1\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n，\n乙対丙的压强：\n$p_{2}=$F2 | \nS乙 | \n$=$$G_{\\text{甲}}+G$乙 | \nS乙 | \n$=$$m_{\\text{甲}}\\,\\mathrm{g}+m_{\\text{乙}}\\,\\mathrm{g}$ | \nS乙 | \n$=$$1\\,\\mathrm{kg}\\times g+2\\,\\mathrm{kg}\\times g$ | \n$20\\times 10-4\\,\\mathrm{m}2$ | \n$=$$3\\,\\mathrm{kg}\\times g$ | \n$20\\times 10-4\\,\\mathrm{m}2$ | \n$=$$1.5\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n，\n丙対地面的压强：\n$p_{3}=$F3 | \nS丙 | \n$=$$G_{\\text{甲}}+G_{\\text{乙}}+G$丙 | \nS丙 | \n$=$$m_{\\text{甲}}\\,\\mathrm{g}+m_{\\text{乙}}\\,\\mathrm{g}+m_{\\text{丙}}\\,\\mathrm{g}$ | \nS丙 | \n$=$$1\\,\\mathrm{kg}\\times g+2\\,\\mathrm{kg}\\times g+3\\,\\mathrm{kg}\\times g$ | \n$30\\times 10-4\\,\\mathrm{m}2$ | \n$=$$6\\,\\mathrm{kg}\\times g$ | \n$30\\times 10-4\\,\\mathrm{m}2$ | \n$=$$2\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n，\n所以：\n$p_{1}$：$p_{2}=$$1\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n：$1.5\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n$=1$：$1.5=2$：3，故A正确；\n$p_{2}$：$p_{3}=$$1.5\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n：$2\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n$=1.5$：$2=3$：4，故B不正确；\n$p_{1}$：$p_{2}$：$p_{3}=$$1\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n：$1.5\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n：$2\\,\\mathrm{kg}\\times g$ | \n$10\\times 10-4\\,\\mathrm{m}2$ | \n$=1$：1.5：$2=2$：3：4，故C不正确、D正确．\n故选AD．\n点评：本题考查了压强公式和重力公式的灵活应用，关键是分清三种情况下的压力和受力面积．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201211/49/3019095e.png",
+      "local": "images/c1/c11e04a5ea2d62f83873caddcb5918db65a5bcc6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 84,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_71b0ca1c1bfa506cc8d04e0e0e624a11",
+  "textHash": "d22edbb1662bcf65c5aa",
+  "crawledAt": "2026-12-12T09:15:25.336Z"
+}

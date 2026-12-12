@@ -1,0 +1,53 @@
+{
+  "id": "de2776cc26faac771e23f4281de1269b",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5285e03819f0d.png\">如图所示，R为定值电阻，电源电压U恒定不变，在a、b两点间接一个“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”的小灯泡时，恰能正常发光，若换接一个“$6\\,\\mathrm{V}$，$2\\,\\mathrm{W}$”的小灯泡时，它实际消耗的电功率将________$2\\,\\mathrm{W}$．（填“大于”、“小于”或“等于”）</p>",
+  "options": [],
+  "answer": "大于",
+  "analysis": "分析：已知两只灯泡的额定电压和额定功率，可以得到两只灯泡的电阻；在串联电路中，用电器两端电压与其阻值成正比，根据第二只灯泡的电阻大小确定两端电压大小，最后利用公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">得到第二只灯泡的实际功率．<br>解答：<br>∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">，<br>∴两只灯泡的电阻分别为$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119170.png\">$=12\\,\\mathrm{\\Omega }$，$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177103.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168732.png\">$=18\\,\\mathrm{\\Omega }$；<br>在a、b两点间接一个“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”的小灯泡时，恰能正常发光，说明此灯泡两端电压为$6\\,\\mathrm{V}$，等于额定电压；<br>由于$\\mathrm{R_{2}}$＞$\\mathrm{R_{1}}$，所以换接“$6\\,\\mathrm{V}$，$2\\,\\mathrm{W}$”的小灯泡时，此灯泡两端电压将大于$6\\,\\mathrm{V}$，<br>由公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">知，此灯泡的实际功率大于额定功率，即大于$2\\,\\mathrm{W}$．<br>故答案为：大于．<br>点评：此题考查的是灯泡功率与实际电压的关系，需要清楚的是：在电阻一定时，灯泡的实际功率决定于两端电压的大小．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，R为定值电阻，电源电压U恒定不变，在a、b两点间接一个“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”的小灯泡时，恰能正常发光，若换接一个“$6\\,\\mathrm{V}$，$2\\,\\mathrm{W}$”的小灯泡时，它实际消耗的电功率将________$2\\,\\mathrm{W}$．（填“大于”、“小于”或“等于”）",
+  "answerText": "大于 分析：已知两只灯泡的额定电压和额定功率，可以得到两只灯泡的电阻；在串联电路中，用电器两端电压与其阻值成正比，根据第二只灯泡的电阻大小确定两端电压大小，最后利用公式P=[图]得到第二只灯泡的实际功率．\n解答：\n∵P=[图]，\n∴两只灯泡的电阻分别为$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，$R_{2}=$[图]$=$[图]$=18\\,\\mathrm{\\Omega }$；\n在a、b两点间接一个“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”的小灯泡时，恰能正常发光，说明此灯泡两端电压为$6\\,\\mathrm{V}$，等于额定电压；\n由于$\\mathrm{R_{2}}$＞$\\mathrm{R_{1}}$，所以换接“$6\\,\\mathrm{V}$，$2\\,\\mathrm{W}$”的小灯泡时，此灯泡两端电压将大于$6\\,\\mathrm{V}$，\n由公式P=[图]知，此灯泡的实际功率大于额定功率，即大于$2\\,\\mathrm{W}$．\n故答案为：大于．\n点评：此题考查的是灯泡功率与实际电压的关系，需要清楚的是：在电阻一定时，灯泡的实际功率决定于两端电压的大小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5285e03819f0d.png",
+      "local": "images/6c/6c25f836485ea62ab8ed814f3c04e6644e3bb518.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176769.png",
+      "local": "images/81/81e089a4cda8e97458fb140b7ecc9114a5881f16.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119170.png",
+      "local": "images/e0/e068f71f3c85ac870be647ef1dfe97eb5fd9345f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177103.png",
+      "local": "images/f2/f2019b971b0ecbaef30cd21ab1767f97c0c33682.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168732.png",
+      "local": "images/fa/fa4977a89156c654aa71e844e4747abb9c66127b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_de2776cc26faac771e23f4281de1269b",
+  "textHash": "f468313012ad5c724d7e",
+  "crawledAt": "2026-12-12T09:18:48.951Z"
+}

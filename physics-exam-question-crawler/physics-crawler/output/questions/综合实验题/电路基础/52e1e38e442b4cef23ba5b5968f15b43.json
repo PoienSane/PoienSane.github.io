@@ -1,0 +1,37 @@
+{
+  "id": "52e1e38e442b4cef23ba5b5968f15b43",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/34/0ba72c6c.png\">某同学要测量电阻$R_{x}$的阻值，实验室提供的器材有：电源、已知电阻$\\mathrm{R_{0}}$，电压表、未知电阻$R_{x}$、单刀双掷开关各一个，导线若干．<br>（1）在方框内画出实验电路图（要求：不拆开电路）<br>（2）写出简单的实验步骤；<br>（3）写出$R_{x}$的表达式，$R_{x}=$<!--BA--><!--EA-->．",
+  "options": [],
+  "answer": "<em>分析：</em>根据题目中所给的实验器材，只有电压表没有电流表，但有定值电阻，这样就可以让待测电阻与定值电阻串联，根据串联电路的电流相等，就可以知道通过待测电阻的电流，让电压表先后测出总电压和待测电阻的电压，结合欧姆定律进行求解．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201101/8/039de804.png\">解：（1）电路图如图所示：<br>（2）步骤：①闭合开关，让单刀双掷开关打到1位置，记下此时的电压值$\\mathrm{U_{1}}$；<br>②再让单刀双掷开关打到2位置，记下此时的电压值$\\mathrm{U_{2}}$；<br>③因两个电阻是串联的，串联分压，所以电阻$\\mathrm{R_{0}}$两端的电压等于$U=U_{1}-U_{2}$；<br>串联电路电流相等，即I=<table><tbody><tr><td>U</td></tr><tr><td>R0</td></tr></tbody></table>$=$<table><tbody><tr><td>U1-U2</td></tr><tr><td>R0</td></tr></tbody></table>；<br>所以根据欧姆定律可知：$R_{x}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>U2</td></tr><tr><td>U1-U2</td></tr></tbody></table>R0；<br>（3）$Rx=$<table><tbody><tr><td>U2</td></tr><tr><td>U1-U2</td></tr></tbody></table>R0．</p><p><em>点评：</em>解决此类问题主要是利用串联电路的电流相等，串联分压的特点进行分析求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某同学要测量电阻$R_{x}$的阻值，实验室提供的器材有：电源、已知电阻$\\mathrm{R_{0}}$，电压表、未知电阻$R_{x}$、单刀双掷开关各一个，导线若干．\n（1）在方框内画出实验电路图（要求：不拆开电路）\n（2）写出简单的实验步骤；\n（3）写出$R_{x}$的表达式，$R_{x}=$．",
+  "answerText": "分析：根据题目中所给的实验器材，只有电压表没有电流表，但有定值电阻，这样就可以让待测电阻与定值电阻串联，根据串联电路的电流相等，就可以知道通过待测电阻的电流，让电压表先后测出总电压和待测电阻的电压，结合欧姆定律进行求解．\n解答：[图]解：（1）电路图如图所示：\n（2）步骤：①闭合开关，让单刀双掷开关打到1位置，记下此时的电压值$\\mathrm{U_{1}}$；\n②再让单刀双掷开关打到2位置，记下此时的电压值$\\mathrm{U_{2}}$；\n③因两个电阻是串联的，串联分压，所以电阻$\\mathrm{R_{0}}$两端的电压等于$U=U_{1}-U_{2}$；\n串联电路电流相等，即I=U | \nR0 | \n$=$U1-U2 | \nR0 | \n；\n所以根据欧姆定律可知：$R_{x}=$U2 | \nI | \n$=$U2 | \nU1-U2 | \nR0；\n（3）$Rx=$U2 | \nU1-U2 | \nR0．\n点评：解决此类问题主要是利用串联电路的电流相等，串联分压的特点进行分析求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/34/0ba72c6c.png",
+      "local": "images/38/3801d2a33e111e1126ec3057dab8ad682356fcaa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201101/8/039de804.png",
+      "local": "images/aa/aaa404b98a544ee94311292a0ca9bb9a4060d1a5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_52e1e38e442b4cef23ba5b5968f15b43",
+  "textHash": "fcfa2942f16170bcffaa",
+  "crawledAt": "2026-12-11T14:11:28.580Z"
+}

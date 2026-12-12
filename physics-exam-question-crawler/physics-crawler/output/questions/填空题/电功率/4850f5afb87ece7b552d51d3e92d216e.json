@@ -1,0 +1,33 @@
+{
+  "id": "4850f5afb87ece7b552d51d3e92d216e",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示为某电热水器的原理示意图，发热体分别由$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成，通过通、断开关可以使热水器处于“加热”或“保温”状态．断开$\\mathrm{S_{1}}$、闭合S时，电热水器处于 ____<u></u>_____状态． 如$\\mathrm{S_{1}}$、S均闭合时，电热水器处于 ____<u></u>_____状态． <br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250022464988128.png\"></p>",
+  "options": [],
+  "answer": "保温 加热",
+  "analysis": "<p><br>试题分析：由图可知：断开$\\mathrm{S_{1}}$、闭合S时，仅$\\mathrm{R_{2}}$接入电路，电路消耗的电功率为$P_{1}=U^{2}/R_{1}$，如$\\mathrm{S_{1}}$、S均闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联接入电路，电路消耗的总电功率为$P_{\\text{总}}=U^{2}/R_{\\text{总}}$，而$\\mathrm{R_{1}}$＞$R_{\\text{总}}$，故$\\mathrm{P_{1}}$＜$P_{\\text{总}}$，所以当断开$\\mathrm{S_{1}}$、闭合S时电热水器处于保温状态；$\\mathrm{S_{1}}$、S均闭合时电热水器处于加热状态。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示为某电热水器的原理示意图，发热体分别由$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成，通过通、断开关可以使热水器处于“加热”或“保温”状态．断开$\\mathrm{S_{1}}$、闭合S时，电热水器处于 _________状态． 如$\\mathrm{S_{1}}$、S均闭合时，电热水器处于 _________状态． \n[图]",
+  "answerText": "保温 加热 \n试题分析：由图可知：断开$\\mathrm{S_{1}}$、闭合S时，仅$\\mathrm{R_{2}}$接入电路，电路消耗的电功率为$P_{1}=U^{2}/R_{1}$，如$\\mathrm{S_{1}}$、S均闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联接入电路，电路消耗的总电功率为$P_{\\text{总}}=U^{2}/R_{\\text{总}}$，而$\\mathrm{R_{1}}$＞$R_{\\text{总}}$，故$\\mathrm{P_{1}}$＜$P_{\\text{总}}$，所以当断开$\\mathrm{S_{1}}$、闭合S时电热水器处于保温状态；$\\mathrm{S_{1}}$、S均闭合时电热水器处于加热状态。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250022464988128.png",
+      "local": "images/b7/b70d3d3516cd279586a4a64c693b434ac54e655b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4850f5afb87ece7b552d51d3e92d216e",
+  "textHash": "2ea6ca68b50befcf2f2f",
+  "crawledAt": "2026-12-12T09:04:26.041Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "4d282ca40a2bff83a7d726dcec35084f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201101/8/3aa3860e.png\">（2005?海淀区）电热炉内有两个阻值分别为$R_{1}=60\\,\\mathrm{\\Omega }$和$R_{2}=120\\,\\mathrm{\\Omega }$的发热电阻，用一个旋转开关可以实现电热炉多档位工作的要求．将电热炉接入家庭电路中．<br>（1）当电热炉只有发热电阻$\\mathrm{R_{1}}$工作时，通过它的电流是多大？<br>（2）若要求电热炉发热功率最大，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$应怎样连接？求出这个最大功率值．<br>（3）如图是这个电热炉的工作原理图，其中的旋转开关内有一块绝缘圆盘，在圆盘的边缘依次有0，1，2，…9共10个金属触点；可以绕中心轴转动的开关旋钮两端各有一个金属滑片，转动开关旋钮可以将相邻的触点连接．如旋钮上的箭头指向图中位置C时，金属滑片将3、4触点接通，同时也将8、9触点接通．试分析旋转开关的箭头指向何位置时，电热炉的功率最大？指向何位置时，电热炉的功率最小？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由欧姆定律可求出电流；<br>（2）因电压一定，则要使功率最大，电阻应最小，故两电阻应并联；<br>（3）要使功率最大，应两电阻并联，要使功率最小应使两电阻串联，分析开关的接法可得．</p><p><em>解答：</em>解：（1）当只有$\\mathrm{R_{1}}$工作时，由欧姆定律知：I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$220\\,\\mathrm{V}$</td></tr><tr><td>$60\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=3.67\\,\\mathrm{A}$<br>（2）两电阻并联时等效电阻最小，电热炉发热功率值是最大．R并$=$<table><tbody><tr><td>R1?R2</td></tr><tr><td>R1+R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$60\\,\\mathrm{\\Omega }\\times 120\\,\\mathrm{\\Omega }$</td></tr><tr><td>$60\\,\\mathrm{\\Omega }+120\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=40\\,\\mathrm{\\Omega }$<br>最大功率值为$P_{max}=$<table><tbody><tr><td>U2</td></tr><tr><td>R并</td></tr></tbody></table>$=$<table><tbody><tr><td>($220\\,\\mathrm{V})2$</td></tr><tr><td>$40\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=1210\\,\\mathrm{W}$<br>（3）箭头指向A（或F）时，两电阻并联，总电阻最小，电压不变，故此时电热炉的功率最大；<br>箭头指向C（或H）时，两电阻串联，电阻最大，电压不变，故电热炉的功率最小．</p><p><em>点评：</em>本题考查串并联电路中的电阻、功率关系，同时应记住电压一定时，电阻越大，功率越小，电阻越小，功率越大；而并联电路总电阻是减小的．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2005?海淀区）电热炉内有两个阻值分别为$R_{1}=60\\,\\mathrm{\\Omega }$和$R_{2}=120\\,\\mathrm{\\Omega }$的发热电阻，用一个旋转开关可以实现电热炉多档位工作的要求．将电热炉接入家庭电路中．\n（1）当电热炉只有发热电阻$\\mathrm{R_{1}}$工作时，通过它的电流是多大？\n（2）若要求电热炉发热功率最大，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$应怎样连接？求出这个最大功率值．\n（3）如图是这个电热炉的工作原理图，其中的旋转开关内有一块绝缘圆盘，在圆盘的边缘依次有0，1，2，…9共10个金属触点；可以绕中心轴转动的开关旋钮两端各有一个金属滑片，转动开关旋钮可以将相邻的触点连接．如旋钮上的箭头指向图中位置C时，金属滑片将3、4触点接通，同时也将8、9触点接通．试分析旋转开关的箭头指向何位置时，电热炉的功率最大？指向何位置时，电热炉的功率最小？",
+  "answerText": "分析：（1）由欧姆定律可求出电流；\n（2）因电压一定，则要使功率最大，电阻应最小，故两电阻应并联；\n（3）要使功率最大，应两电阻并联，要使功率最小应使两电阻串联，分析开关的接法可得．\n解答：解：（1）当只有$\\mathrm{R_{1}}$工作时，由欧姆定律知：I=U | \nR | \n$=$$220\\,\\mathrm{V}$ | \n$60\\,\\mathrm{\\Omega }$ | \n$=3.67\\,\\mathrm{A}$\n（2）两电阻并联时等效电阻最小，电热炉发热功率值是最大．R并$=$R1?R2 | \nR1+R2 | \n$=$$60\\,\\mathrm{\\Omega }\\times 120\\,\\mathrm{\\Omega }$ | \n$60\\,\\mathrm{\\Omega }+120\\,\\mathrm{\\Omega }$ | \n$=40\\,\\mathrm{\\Omega }$\n最大功率值为$P_{max}=$U2 | \nR并 | \n$=$($220\\,\\mathrm{V})2$ | \n$40\\,\\mathrm{\\Omega }$ | \n$=1210\\,\\mathrm{W}$\n（3）箭头指向A（或F）时，两电阻并联，总电阻最小，电压不变，故此时电热炉的功率最大；\n箭头指向C（或H）时，两电阻串联，电阻最大，电压不变，故电热炉的功率最小．\n点评：本题考查串并联电路中的电阻、功率关系，同时应记住电压一定时，电阻越大，功率越小，电阻越小，功率越大；而并联电路总电阻是减小的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201101/8/3aa3860e.png",
+      "local": "images/30/30a7983dbcf476a1afe03484b0d3f07b1e738942.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4d282ca40a2bff83a7d726dcec35084f",
+  "textHash": "614d74b92d939d861cff",
+  "crawledAt": "2026-12-12T08:52:14.073Z"
+}

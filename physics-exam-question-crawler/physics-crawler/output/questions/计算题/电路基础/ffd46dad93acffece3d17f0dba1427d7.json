@@ -1,0 +1,33 @@
+{
+  "id": "ffd46dad93acffece3d17f0dba1427d7",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201610/25/a1d630e5.png\">如图所示，电源电压为$12\\,\\mathrm{V}$，电阻$R_{2}=20\\,\\mathrm{\\Omega }$，开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表示数为$0.8\\,\\mathrm{A}$；当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电流表的示数为$0.2\\,\\mathrm{A}$．求：$\\mathrm{R_{1}}$和$\\mathrm{R_{3}}$的阻值．",
+  "options": [],
+  "answer": "<b>分析</b> （1）开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表测干路电流，由并联电路特点和欧姆定律计算$\\mathrm{R_{1}}$的阻值；<br>（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电流表测电路中电流；由串联电路特点和欧姆定律计算$\\mathrm{R_{3}}$的阻值．</p><p><b>解答</b> 解：<br>（1）由图知，开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表测干路电流，<br>并联电路中各支路两端电压与电源电压都相等，即：$U=U_{1}=U_{2}=12\\,\\mathrm{V}$，<br>由I=$\\frac{U}{R}$可得，$I_{2}=\\frac{U}{{R}_{2}}=\\frac{12V}{20Ω}=0.6\\,\\mathrm{A}$，<br>并联电路中干路电流等于各支路电流之和，所以通过$\\mathrm{R_{1}}$的电流：<br>$I_{1}=I-I_{2}=0.8\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，<br>所以$\\mathrm{R_{1}}$的阻值：<br>$R_{1}=\\frac{U}{{I}_{1}}=\\frac{12V}{0.2A}=60\\,\\mathrm{\\Omega }$；<br>（2）由图知，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电流表测电路中电流，<br>由I=$\\frac{U}{R}$可得，电路的总电阻：<br>R=$\\frac{U}{I′}=\\frac{12V}{0.2A}=60\\,\\mathrm{\\Omega }$，<br>由串联电路的电阻特点可得，$\\mathrm{R_{3}}$的阻值：<br>$R_{3}=R-R_{2}=60\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$．<br>答：$\\mathrm{R_{1}}$的阻值为$60\\,\\mathrm{\\Omega }$，$\\mathrm{R_{3}}$的阻值为$40\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查了串联和并联电路特点、欧姆定律的应用，解题的关键是由实物图正确分析开关在不同状态下电路的连接方式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．[图]如图所示，电源电压为$12\\,\\mathrm{V}$，电阻$R_{2}=20\\,\\mathrm{\\Omega }$，开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表示数为$0.8\\,\\mathrm{A}$；当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电流表的示数为$0.2\\,\\mathrm{A}$．求：$\\mathrm{R_{1}}$和$\\mathrm{R_{3}}$的阻值．",
+  "answerText": "分析 （1）开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表测干路电流，由并联电路特点和欧姆定律计算$\\mathrm{R_{1}}$的阻值；\n（2）当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电流表测电路中电流；由串联电路特点和欧姆定律计算$\\mathrm{R_{3}}$的阻值．\n解答 解：\n（1）由图知，开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，电流表测干路电流，\n并联电路中各支路两端电压与电源电压都相等，即：$U=U_{1}=U_{2}=12\\,\\mathrm{V}$，\n由I=$\\frac{U}{R}$可得，$I_{2}=\\frac{U}{{R}_{2}}=\\frac{12V}{20Ω}=0.6\\,\\mathrm{A}$，\n并联电路中干路电流等于各支路电流之和，所以通过$\\mathrm{R_{1}}$的电流：\n$I_{1}=I-I_{2}=0.8\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.2\\,\\mathrm{A}$，\n所以$\\mathrm{R_{1}}$的阻值：\n$R_{1}=\\frac{U}{{I}_{1}}=\\frac{12V}{0.2A}=60\\,\\mathrm{\\Omega }$；\n（2）由图知，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$串联，电流表测电路中电流，\n由I=$\\frac{U}{R}$可得，电路的总电阻：\nR=$\\frac{U}{I′}=\\frac{12V}{0.2A}=60\\,\\mathrm{\\Omega }$，\n由串联电路的电阻特点可得，$\\mathrm{R_{3}}$的阻值：\n$R_{3}=R-R_{2}=60\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$．\n答：$\\mathrm{R_{1}}$的阻值为$60\\,\\mathrm{\\Omega }$，$\\mathrm{R_{3}}$的阻值为$40\\,\\mathrm{\\Omega }$．\n点评 本题考查了串联和并联电路特点、欧姆定律的应用，解题的关键是由实物图正确分析开关在不同状态下电路的连接方式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201610/25/a1d630e5.png",
+      "local": "images/c7/c774be3217caa95124a488ae204771c83540ae99.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 54,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ffd46dad93acffece3d17f0dba1427d7",
+  "textHash": "44806d0b4e6f6fc339f3",
+  "crawledAt": "2026-12-12T09:37:58.878Z"
+}

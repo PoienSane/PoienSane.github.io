@@ -1,0 +1,77 @@
+{
+  "id": "8b073ac1c1ed6484198cd4b4c24e53d2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年四川省遂宁中学九年级（下）段考试物理试卷（解析版）",
+  "year": "2012",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，是用电流表A、单刀双掷开关S、电阻箱R'和已知电阻$R_{}$来测量未知电阻Rx阻值的电路图现将开关S拨到a，此时电流表的示数为I；再将开关S拨到b，调节电阻箱R'的阻值．当电流表的示数为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/0.png\">I时，电阻箱的阻值为R，则被测电阻$R_{x}$的阻值为（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/images1.png\"><br>A．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/1.png\"><br>B．R<br>C．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/2.png\"><br>D．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/3.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>当S接a时，电路为Rx与$R_{}$串联，则总电阻为$R_{x}+R_{}$，电源电压为I（$R_{x}+R_{}$）；<br>当S接b时，电路为R′与$R_{}$串联，则总电阻为$R+R_{}$，电源电压为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/0.png\">I（$R+R_{}$）；<br>因为电源电压不变，所以I（$R_{x}+R_{}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/1.png\">I（$R+R_{}$），通过变形整理就可以得出Rx的表达式．<br><em>解答：</em>解：当S接a时，电阻Rx与电阻$R_{}$串联，电流为I，总电阻为$R_{x}+R_{}$，则电源电压$U=I$（$R_{x}+R_{}$）；<br>当S接b时，电阻箱R′与电阻$R_{}$串联，电流为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/2.png\">I，总电阻为$R+R_{}$，则电源电压U=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/3.png\">I（$R+R_{}$）；<br>所以I（$R_{x}+R_{}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/4.png\">I（$R+R_{}$）?$R_{x}+R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/5.png\">（$R+R_{}$）?$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/6.png\"><br>故选 C．<br><em>点评：</em>解答本题时要根据电源电压不变这个条件去建立一个方程，从而求出未知电阻的阻值．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，是用电流表A、单刀双掷开关S、电阻箱R'和已知电阻$R_{}$来测量未知电阻Rx阻值的电路图现将开关S拨到a，此时电流表的示数为I；再将开关S拨到b，调节电阻箱R'的阻值．当电流表的示数为[图]I时，电阻箱的阻值为R，则被测电阻$R_{x}$的阻值为（ ）\n[图]\nA．[图]\nB．R\nC．[图]\nD．[图]",
+  "answerText": "分析：当S接a时，电路为Rx与$R_{}$串联，则总电阻为$R_{x}+R_{}$，电源电压为I（$R_{x}+R_{}$）；\n当S接b时，电路为R′与$R_{}$串联，则总电阻为$R+R_{}$，电源电压为[图]I（$R+R_{}$）；\n因为电源电压不变，所以I（$R_{x}+R_{}$）$=$[图]I（$R+R_{}$），通过变形整理就可以得出Rx的表达式．\n解答：解：当S接a时，电阻Rx与电阻$R_{}$串联，电流为I，总电阻为$R_{x}+R_{}$，则电源电压$U=I$（$R_{x}+R_{}$）；\n当S接b时，电阻箱R′与电阻$R_{}$串联，电流为[图]I，总电阻为$R+R_{}$，则电源电压U=[图]I（$R+R_{}$）；\n所以I（$R_{x}+R_{}$）$=$[图]I（$R+R_{}$）?$R_{x}+R_{}=$[图]（$R+R_{}$）?$R_{x}=$[图]\n故选 C．\n点评：解答本题时要根据电源电压不变这个条件去建立一个方程，从而求出未知电阻的阻值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/0.png",
+      "local": "images/3d/3d2148fd8201d066dda870d93b30acd1cce417c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/images1.png",
+      "local": "images/7c/7c69c50821d61bea190e0caf45fe5165ae9f3f9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/1.png",
+      "local": "images/35/35aaa0511211384ba9b5fcab4ff2dc89af2321d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/2.png",
+      "local": "images/de/de2b45886bb30e72c9762f4be3c8bb70e26e394c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_ST/3.png",
+      "local": "images/7f/7f2c48493de6afce14f0d1c4312dccc373fdd755.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/0.png",
+      "local": "images/f4/f4da6743ae160e91f826b0080ea984cccfbeff48.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/1.png",
+      "local": "images/75/752d137e94d44536943b45cdb7229d3cc3e1c1cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/2.png",
+      "local": "images/59/596b179f7f15c763b6a7ab0fd66fa0b0552bdcdb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/3.png",
+      "local": "images/26/26c4a2dc01f0c30f6eca1a742895446528a8e7a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/4.png",
+      "local": "images/c7/c783fc076c928db17d4d27448d9c6a3df7b110eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/5.png",
+      "local": "images/f6/f668fa2b4886ace00f6f23cecd7dea224cb41b33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271358014974987448/SYS201310271358014974987018_DA/6.png",
+      "local": "images/5c/5c9b6d3cba1664c88919e02a45e3ba1c6f1b570e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8b073ac1c1ed6484198cd4b4c24e53d2",
+  "textHash": "f7fba4d04cb1ce18727a",
+  "crawledAt": "2026-12-12T09:45:47.576Z"
+}

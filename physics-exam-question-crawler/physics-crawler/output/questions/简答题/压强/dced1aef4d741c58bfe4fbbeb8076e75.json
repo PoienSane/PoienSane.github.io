@@ -1,0 +1,33 @@
+{
+  "id": "dced1aef4d741c58bfe4fbbeb8076e75",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201312/97/973ce82c.png\">如图某同学用一只球胆和一根长玻璃管制成一台压强秤，一个质量为$60\\,\\mathrm{kg}$的人站在平板上，玻璃管中水柱的上表面与平板的下底面的高度差为$h_{1}=20\\,\\mathrm{dm}$．若换上一个质量为$30\\,\\mathrm{kg}$的小孩站到平板上．则玻璃管中水柱的上表面与平板下底面的高度差$h_{2}$的取值范围是$10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由于平板压在了球胆上，可以想象，平板与球胆的接触面是个圆形的，设这个面积为S，如果压力越大，则木板与球胆的接触面积也就越大；水平面上物体的压力和自身的重力相等，根据压强公式表示出此时球胆受到的压强，此时球胆受到的压强和左侧高出来水柱产生的压强相等；当质量为$30\\,\\mathrm{kg}$的小孩站到平板上时，压力减半，设此时受力面积不变，则此时球胆受到的压强变为原来的一半，根据液体压强公式可知左侧高出来的水柱减半，但此时的受力面积应变小了，所以压强应大于原来压强的一半，左侧水柱的高度应大于原来高度的一半，当然不会大于$20\\,\\mathrm{dm}$的高度，然后确定$h_{2}$的取值范围．</p><p><em>解答：</em>解：设$60\\,\\mathrm{kg}$的人站在上面时的面积为$\\mathrm{S_{1}}$，重力为$\\mathrm{G_{1}}$，则木板对水的压强：<br>$p_{1}=$<table><tbody><tr><td>F1</td></tr><tr><td>S1</td></tr></tbody></table>$=$<table><tbody><tr><td>G1</td></tr><tr><td>S1</td></tr></tbody></table>，<br>这个压强就等于左侧高出的$h_{1}$水柱的压强，$p_{1}=\\rho gh_{1}$，<br>当$30\\,\\mathrm{kg}$的小孩放上去时，假设这个接触面积仍然是$\\mathrm{S_{1}}$，则其压强：<br>$p_{2}=$<table><tbody><tr><td>F2</td></tr><tr><td>S1</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>G1</td></tr><tr><td>2</td></tr></tbody></table></td></tr><tr><td>S1</td></tr></tbody></table>$=$<table><tbody><tr><td>p1</td></tr><tr><td>2</td></tr></tbody></table>，<br>∵$p=\\rho gh$，<br>∴此时对应的水柱高度应该为$h_{2}=10\\,\\mathrm{dm}$，<br>但是，由于此时的压力较小，所以接触面$\\mathrm{S_{2}}$＜$\\mathrm{S_{1}}$，<br>∴$\\mathrm{P_{2}}$＞<table><tbody><tr><td>p1</td></tr><tr><td>2</td></tr></tbody></table>，对应的水柱高度就应该大于$10\\,\\mathrm{dm}$，<br>当然不会大于$20\\,\\mathrm{dm}$的高度，所以取值范围是<br>$10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}$．<br>故答案为：$10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}$．</p><p><em>点评：</em>本题考查了固体压强公式和液体压强公式的应用，关键是知道木板受到的压力越大、受力面积越大，反之越小．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图某同学用一只球胆和一根长玻璃管制成一台压强秤，一个质量为$60\\,\\mathrm{kg}$的人站在平板上，玻璃管中水柱的上表面与平板的下底面的高度差为$h_{1}=20\\,\\mathrm{dm}$．若换上一个质量为$30\\,\\mathrm{kg}$的小孩站到平板上．则玻璃管中水柱的上表面与平板下底面的高度差$h_{2}$的取值范围是$10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}$．",
+  "answerText": "分析：由于平板压在了球胆上，可以想象，平板与球胆的接触面是个圆形的，设这个面积为S，如果压力越大，则木板与球胆的接触面积也就越大；水平面上物体的压力和自身的重力相等，根据压强公式表示出此时球胆受到的压强，此时球胆受到的压强和左侧高出来水柱产生的压强相等；当质量为$30\\,\\mathrm{kg}$的小孩站到平板上时，压力减半，设此时受力面积不变，则此时球胆受到的压强变为原来的一半，根据液体压强公式可知左侧高出来的水柱减半，但此时的受力面积应变小了，所以压强应大于原来压强的一半，左侧水柱的高度应大于原来高度的一半，当然不会大于$20\\,\\mathrm{dm}$的高度，然后确定$h_{2}$的取值范围．\n解答：解：设$60\\,\\mathrm{kg}$的人站在上面时的面积为$\\mathrm{S_{1}}$，重力为$\\mathrm{G_{1}}$，则木板对水的压强：\n$p_{1}=$F1 | \nS1 | \n$=$G1 | \nS1 | \n，\n这个压强就等于左侧高出的$h_{1}$水柱的压强，$p_{1}=\\rho gh_{1}$，\n当$30\\,\\mathrm{kg}$的小孩放上去时，假设这个接触面积仍然是$\\mathrm{S_{1}}$，则其压强：\n$p_{2}=$F2 | \nS1 | \n$=$G1 | \n2 | \n | \nS1 | \n$=$p1 | \n2 | \n，\n∵$p=\\rho gh$，\n∴此时对应的水柱高度应该为$h_{2}=10\\,\\mathrm{dm}$，\n但是，由于此时的压力较小，所以接触面$\\mathrm{S_{2}}$＜$\\mathrm{S_{1}}$，\n∴$\\mathrm{P_{2}}$＞p1 | \n2 | \n，对应的水柱高度就应该大于$10\\,\\mathrm{dm}$，\n当然不会大于$20\\,\\mathrm{dm}$的高度，所以取值范围是\n$10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}$．\n故答案为：$10\\,\\mathrm{dm}$＜$h_{2}$＜$20\\,\\mathrm{dm}$．\n点评：本题考查了固体压强公式和液体压强公式的应用，关键是知道木板受到的压力越大、受力面积越大，反之越小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201312/97/973ce82c.png",
+      "local": "images/f6/f662f7c9aa76f9636fdcb22ef48e1accafe7257d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_dced1aef4d741c58bfe4fbbeb8076e75",
+  "textHash": "077d4a5ba9c43379556c",
+  "crawledAt": "2026-12-12T09:26:42.053Z"
+}

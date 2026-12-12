@@ -1,0 +1,33 @@
+{
+  "id": "58aa4c7b86ed92d5e9867a12e7436239",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有两个电路元件A和B，A的电阻是$5\\,\\mathrm{\\Omega }$，B的电阻是$10\\,\\mathrm{\\Omega }$，把它们串联在电路中，如下图所示．闭合开关S，此时电流表的示数为$0.4\\,\\mathrm{A}$，求：<br>（1）电源电压<br>（2）此时元件B的电功率．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100856202761529.png\"></p>",
+  "options": [],
+  "answer": "（1）两电路元件A和B串联，电流表测电路电流；",
+  "analysis": "∵串联电路的总电阻等于各分电阻之和，<br>∴电路的总电阻为$R_{\\text{总}}=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$．<br>根据欧姆定律得：<br>电源电压$U=IR_{\\text{总}}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）∵$P=UI=I^{2}R$，<br>∴元件B的功率$P_{B}=I^{2}R_{B}=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=1.6\\,\\mathrm{W}$．<br>答：（1）电源电压为$6\\,\\mathrm{V}$；<br>（2）此时元件B的电功率是$1.6\\,\\mathrm{W}$．</p>",
+  "answerIsImage": false,
+  "stemText": "有两个电路元件A和B，A的电阻是$5\\,\\mathrm{\\Omega }$，B的电阻是$10\\,\\mathrm{\\Omega }$，把它们串联在电路中，如下图所示．闭合开关S，此时电流表的示数为$0.4\\,\\mathrm{A}$，求：\n（1）电源电压\n（2）此时元件B的电功率．\n[图]",
+  "answerText": "（1）两电路元件A和B串联，电流表测电路电流； ∵串联电路的总电阻等于各分电阻之和，\n∴电路的总电阻为$R_{\\text{总}}=R_{1}+R_{2}=5\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=15\\,\\mathrm{\\Omega }$．\n根据欧姆定律得：\n电源电压$U=IR_{\\text{总}}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）∵$P=UI=I^{2}R$，\n∴元件B的功率$P_{B}=I^{2}R_{B}=$（$0.4\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=1.6\\,\\mathrm{W}$．\n答：（1）电源电压为$6\\,\\mathrm{V}$；\n（2）此时元件B的电功率是$1.6\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140610/201406100856202761529.png",
+      "local": "images/55/5527da641ad91597c4ed212706d69a92b4ba9e50.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_58aa4c7b86ed92d5e9867a12e7436239",
+  "textHash": "21c11c1cd1e9e36b9a83",
+  "crawledAt": "2026-12-12T09:28:32.466Z"
+}

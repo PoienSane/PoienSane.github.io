@@ -1,0 +1,65 @@
+{
+  "id": "99e3878a92ef215b7cac63f04bcc1c00",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>有一些材料，导电能力介于导体和绝缘体之间，这种材料称做半导体.有一种半导体其电阻的大小随温度的变化而明显改变，利用这种半导体材料制成的电阻叫热敏电阻。热敏电阻可以用来测量温度的变化，且反应快，精度高.</p></strong><p>李明同学为了检测他家蔬菜大棚内的温度变化，他用热敏电阻设计了一个如图所示的电路，其中电源电压是$3\\,\\mathrm{V}$,热敏电阻的阻值随温度变化的图像如图所示，电流表的量程是0－$100\\,\\mathrm{mA}$。为了能从电流表直接读出大棚内的气温，他将电流表的刻度盘改画成温度的刻度，这样改造后的电流表就成了气温表。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_ST/SYS201901041640326353678432_ST.001.png\" width=\"421\" height=\"205\"></p><p>（1）请你帮他计算,改造成的气温表能测量的最高温度是多少？写出计算过程。</p><p>（2）结合图像分析，你认为李明设计的电路有什么不妥之处?</p><p>（3）对电路进行改进：在保持现有元件不变的条件下，再增添一个$20\\,\\mathrm{\\Omega }$的电阻，串联在原电路中，在方框中画出改进后的电路图。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_ST/SYS201901041640326353678432_ST.002.png\" width=\"170\" height=\"147\"></p><p>（4）通过计算说明，改进后的气温表的$0^\\circ\\mathrm{C}$应与电流表刻度盘的什么刻度对应?</p><p>（5）通过计算求出改进后的气温表能测出的最高温度？</p>",
+  "options": [],
+  "answer": "（1）$25^\\circ\\mathrm{C}$；（2）损坏电流表；（3）<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.001.png\" width=\"154\" height=\"107\">（4）$24\\,\\mathrm{mA}$；（5）$60^\\circ\\mathrm{C}$",
+  "analysis": "【解析】(1)因电流表的使用时不能超过它的量程，所以当电流表达到满刻度时，电路中的电流为$100\\,\\mathrm{mA}$＝$0.1\\,\\mathrm{A}$；此时,电路中的电阻为：R＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.002.png\" width=\"68\" height=\"41\">＝$30\\,\\mathrm{\\Omega }$；由图象可知，热敏电阻的阻值为$30\\,\\mathrm{\\Omega }$时温度为$25^\\circ\\mathrm{C}$。 (2)经上面分析可知：当温度达到$25^\\circ\\mathrm{C}$后，若温度继续升高，热敏电阻的阻值减小，因电路中只有热敏电阻接入，会使电路中的电流增大，从而超过电流表的量程，损坏电流表，所以李明设计的电路不妥。(3)由图象可知，气温是$80^\\circ\\mathrm{C}$时，热敏电阻的阻值为$5\\,\\mathrm{\\Omega }$时，为使气温表的量程扩大到$80^\\circ\\mathrm{C}$，即气温达到$80^\\circ\\mathrm{C}$时，电路中的电流不能超过$0.1\\,\\mathrm{A}$，又因此时热敏电阻的阻值为$5\\,\\mathrm{\\Omega }$，所以在电路中串联一个电阻，如图：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.003.png\" width=\"162\" height=\"96\"></p><p>当电流表达到满刻度时,电路中的电阻为$30\\,\\mathrm{\\Omega }$,即R总＝$30\\,\\mathrm{\\Omega }$.所以串联的电阻为R2＝$R_{\\text{总}}R1$＝$30\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$25\\,\\mathrm{\\Omega }$. (4)由图象可知：$0^\\circ\\mathrm{C}$时,热敏电阻的阻值为$100\\,\\mathrm{\\Omega }$,此时,电路总的电流是：I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.004.png\" width=\"124\" height=\"47\"> ＝＝$0.024\\,\\mathrm{A}$＝$24\\,\\mathrm{mA}$；(5)由题意可知电路中的电流最大是$100\\,\\mathrm{mA}$即$0.1\\,\\mathrm{A}$,则电路中的电阻R最小＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.005.png\" width=\"79\" height=\"47\">＝30 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.006.png\" width=\"17\" height=\"17\" class=\"math-img\">,热敏电阻的值R热＝30 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.007.png\" width=\"100\" height=\"19\" class=\"math-img\">由图可以看出能测出的最高温度是$60^\\circ C$.</p>",
+  "answerIsImage": false,
+  "stemText": "有一些材料，导电能力介于导体和绝缘体之间，这种材料称做半导体.有一种半导体其电阻的大小随温度的变化而明显改变，利用这种半导体材料制成的电阻叫热敏电阻。热敏电阻可以用来测量温度的变化，且反应快，精度高.\n李明同学为了检测他家蔬菜大棚内的温度变化，他用热敏电阻设计了一个如图所示的电路，其中电源电压是$3\\,\\mathrm{V}$,热敏电阻的阻值随温度变化的图像如图所示，电流表的量程是0－$100\\,\\mathrm{mA}$。为了能从电流表直接读出大棚内的气温，他将电流表的刻度盘改画成温度的刻度，这样改造后的电流表就成了气温表。\n[图]\n（1）请你帮他计算,改造成的气温表能测量的最高温度是多少？写出计算过程。\n（2）结合图像分析，你认为李明设计的电路有什么不妥之处?\n（3）对电路进行改进：在保持现有元件不变的条件下，再增添一个$20\\,\\mathrm{\\Omega }$的电阻，串联在原电路中，在方框中画出改进后的电路图。\n[图]\n（4）通过计算说明，改进后的气温表的$0^\\circ\\mathrm{C}$应与电流表刻度盘的什么刻度对应?\n（5）通过计算求出改进后的气温表能测出的最高温度？",
+  "answerText": "（1）$25^\\circ\\mathrm{C}$；（2）损坏电流表；（3）[图]（4）$24\\,\\mathrm{mA}$；（5）$60^\\circ\\mathrm{C}$ 【解析】(1)因电流表的使用时不能超过它的量程，所以当电流表达到满刻度时，电路中的电流为$100\\,\\mathrm{mA}$＝$0.1\\,\\mathrm{A}$；此时,电路中的电阻为：R＝[图]＝$30\\,\\mathrm{\\Omega }$；由图象可知，热敏电阻的阻值为$30\\,\\mathrm{\\Omega }$时温度为$25^\\circ\\mathrm{C}$。 (2)经上面分析可知：当温度达到$25^\\circ\\mathrm{C}$后，若温度继续升高，热敏电阻的阻值减小，因电路中只有热敏电阻接入，会使电路中的电流增大，从而超过电流表的量程，损坏电流表，所以李明设计的电路不妥。(3)由图象可知，气温是$80^\\circ\\mathrm{C}$时，热敏电阻的阻值为$5\\,\\mathrm{\\Omega }$时，为使气温表的量程扩大到$80^\\circ\\mathrm{C}$，即气温达到$80^\\circ\\mathrm{C}$时，电路中的电流不能超过$0.1\\,\\mathrm{A}$，又因此时热敏电阻的阻值为$5\\,\\mathrm{\\Omega }$，所以在电路中串联一个电阻，如图：\n[图]\n当电流表达到满刻度时,电路中的电阻为$30\\,\\mathrm{\\Omega }$,即R总＝$30\\,\\mathrm{\\Omega }$.所以串联的电阻为R2＝$R_{\\text{总}}R1$＝$30\\,\\mathrm{\\Omega }5\\,\\mathrm{\\Omega }$＝$25\\,\\mathrm{\\Omega }$. (4)由图象可知：$0^\\circ\\mathrm{C}$时,热敏电阻的阻值为$100\\,\\mathrm{\\Omega }$,此时,电路总的电流是：I＝[图] ＝＝$0.024\\,\\mathrm{A}$＝$24\\,\\mathrm{mA}$；(5)由题意可知电路中的电流最大是$100\\,\\mathrm{mA}$即$0.1\\,\\mathrm{A}$,则电路中的电阻R最小＝[图]＝30 [图],热敏电阻的值R热＝30 [图]由图可以看出能测出的最高温度是$60^\\circ C$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_ST/SYS201901041640326353678432_ST.001.png",
+      "local": "images/36/36654dc15f96cf8a75d5321c76be150ccea429f0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_ST/SYS201901041640326353678432_ST.002.png",
+      "local": "images/7f/7f60a947f1030fde974bba1436d13c421dab95c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.001.png",
+      "local": "images/7b/7bcfadb33c4680447ecc80204c0b09c264756c1e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.002.png",
+      "local": "images/ca/ca08556da9f1cccda0fe2b144ae2fab8f86e1a33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.003.png",
+      "local": "images/5c/5c5eeb9d6cdda55baa4d77b9813c60f048639d89.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.004.png",
+      "local": "images/72/7294edf226d08722840b59fe5fede40fb7f143f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.005.png",
+      "local": "images/1c/1ca18cec13aab56f0512e1f01a8cd5f41f4ea578.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.006.png",
+      "local": "images/a0/a0ea6be451ec2ad6d9098f8f1b68fc3cb9959e8c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/01/04/16/c96350eb/SYS201901041640326353678432_DA/SYS201901041640326353678432_DA.007.png",
+      "local": "images/b8/b87209dcd73cabda2051fd6a5b527ebf095a516b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_99e3878a92ef215b7cac63f04bcc1c00",
+  "textHash": "0aa463d1399e638efba1",
+  "crawledAt": "2026-12-12T08:42:08.323Z"
+}

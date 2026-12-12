@@ -1,0 +1,33 @@
+{
+  "id": "0817d7b9da2e88ea01f242a729c01339",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "4．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201501/239/b8f747fc.png\">如图所示电路，电阻$R_{2}=20\\,\\mathrm{\\Omega }$，闭合开关S，电流表$\\mathrm{A_{1}}$的示数为$0.2\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为$0.6\\,\\mathrm{A}$，下列说法正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td>电阻$\\mathrm{R_{1}}$的阻值为$40\\,\\mathrm{\\Omega }$</td><td></td><td>B．</td><td>电源电压为$4\\,\\mathrm{V}$</td></tr><tr><td></td><td>C．</td><td>通过电阻$\\mathrm{R_{2}}$的电流为$0.6\\,\\mathrm{A}$</td><td></td><td>D．</td><td>电路的总电流为$0.8\\,\\mathrm{A}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由图可知，两电阻并联，$\\mathrm{A_{1}}$测通过$\\mathrm{R_{1}}$中的电流，$\\mathrm{A_{2}}$测干路电流，并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，根据并联电路的电压特点和欧姆定律求出电源的电压，再根据欧姆定律求出$\\mathrm{R_{1}}$的阻值．</p><p><b>解答</b> 解：由图可知，两电阻并联，$\\mathrm{A_{1}}$测通过$\\mathrm{R_{1}}$中的电流，$\\mathrm{A_{2}}$测干路电流，<br>则通过$\\mathrm{R_{1}}$的电流$I_{1}=0.2\\,\\mathrm{A}$，干路电流$I=0.6\\,\\mathrm{A}$，故D错误；<br>因并联电路中干路电流等于各支路电流之和，<br>所以，通过$\\mathrm{R_{2}}$的电流：<br>$I_{2}=I-I_{1}=0.6\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，故C错误；<br>因并联电路中各支路两端的电压相等，<br>所以，由I=$\\frac{U}{R}$可得，电源的电压：<br>$U=U_{1}=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$，故B错误；<br>电阻$\\mathrm{R_{1}}$阻值：<br>$R_{1}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{8V}{0.2A}=40\\,\\mathrm{\\Omega }$，故A正确．<br>故选A．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律的应用，是一道基础题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "4．[图]如图所示电路，电阻$R_{2}=20\\,\\mathrm{\\Omega }$，闭合开关S，电流表$\\mathrm{A_{1}}$的示数为$0.2\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为$0.6\\,\\mathrm{A}$，下列说法正确的是（ ） | A． | 电阻$\\mathrm{R_{1}}$的阻值为$40\\,\\mathrm{\\Omega }$ | | B． | 电源电压为$4\\,\\mathrm{V}$ | \n | C． | 通过电阻$\\mathrm{R_{2}}$的电流为$0.6\\,\\mathrm{A}$ | | D． | 电路的总电流为$0.8\\,\\mathrm{A}$ |",
+  "answerText": "分析 由图可知，两电阻并联，$\\mathrm{A_{1}}$测通过$\\mathrm{R_{1}}$中的电流，$\\mathrm{A_{2}}$测干路电流，并联电路的电流特点求出通过$\\mathrm{R_{2}}$的电流，根据并联电路的电压特点和欧姆定律求出电源的电压，再根据欧姆定律求出$\\mathrm{R_{1}}$的阻值．\n解答 解：由图可知，两电阻并联，$\\mathrm{A_{1}}$测通过$\\mathrm{R_{1}}$中的电流，$\\mathrm{A_{2}}$测干路电流，\n则通过$\\mathrm{R_{1}}$的电流$I_{1}=0.2\\,\\mathrm{A}$，干路电流$I=0.6\\,\\mathrm{A}$，故D错误；\n因并联电路中干路电流等于各支路电流之和，\n所以，通过$\\mathrm{R_{2}}$的电流：\n$I_{2}=I-I_{1}=0.6\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，故C错误；\n因并联电路中各支路两端的电压相等，\n所以，由I=$\\frac{U}{R}$可得，电源的电压：\n$U=U_{1}=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=8\\,\\mathrm{V}$，故B错误；\n电阻$\\mathrm{R_{1}}$阻值：\n$R_{1}=\\frac{{U}_{1}}{{I}_{1}}=\\frac{8V}{0.2A}=40\\,\\mathrm{\\Omega }$，故A正确．\n故选A．\n点评 本题考查了并联电路的特点和欧姆定律的应用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201501/239/b8f747fc.png",
+      "local": "images/f8/f8b723877e49c0f1fbc713e61f0c0b3d1db7e91f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0817d7b9da2e88ea01f242a729c01339",
+  "textHash": "431aa02464237cdfe743",
+  "crawledAt": "2026-12-12T08:44:59.706Z"
+}

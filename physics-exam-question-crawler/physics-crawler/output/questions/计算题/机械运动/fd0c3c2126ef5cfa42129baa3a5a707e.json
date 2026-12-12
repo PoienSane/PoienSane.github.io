@@ -1,0 +1,37 @@
+{
+  "id": "fd0c3c2126ef5cfa42129baa3a5a707e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某司机驾车前行，突然发现前方$80\\,\\mathrm{m}$处有障碍物．司机从发现险情到踩刹车制动需要的反应时间为$0.75\\,\\mathrm{s}$，这段时间内汽车保持原速前行了$15\\,\\mathrm{m}$．汽车制动后还要继续向前滑行$30\\,\\mathrm{m}$才能停下．</p></strong><p>（1）汽车制动前的速度是多少？</p><p>（2）若司机酒后驾车，反应时间是平时的4倍．请通过计算判断汽车是否撞上障碍物．</p>",
+  "options": [],
+  "answer": "（1）$20\\,\\mathrm{m/s}$ (2)会撞上障碍物",
+  "analysis": "【解析】试题分析：（1）已知反应的时间和在这段时间内行驶的距离，根据公式v=<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/11/aa81c4c4/SYS201712301113385419114774_DA/SYS201712301113385419114774_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">可求汽车制动前的速度；</p><p>（2）已知酒后驾车的反应时间，根据公式$S=Vt$可求反应距离，加上滑行的距离再与距离障碍物的距离相比较，即可得出结论．</p><p>解：（1）汽车制动前的速度<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/11/aa81c4c4/SYS201712301113385419114774_DA/SYS201712301113385419114774_DA.002.png\" width=\"118\" height=\"38\" class=\"math-img\">；</p><p>（2）由于反应时间t'$=4\\,\\mathrm{t}$，所以匀速运动阶段有：</p><p>s′$=vt$′$=4vt=4\\,\\mathrm{s}=4\\times 15\\,\\mathrm{m}=60\\,\\mathrm{m}$；</p><p>$s_{\\text{总}}=s$′+s减$=60\\,\\mathrm{m}+30\\,\\mathrm{m}=90\\,\\mathrm{m}$；</p><p>所以s总＞$80\\,\\mathrm{m}$，汽车将撞上障碍物．</p>",
+  "answerIsImage": false,
+  "stemText": "某司机驾车前行，突然发现前方$80\\,\\mathrm{m}$处有障碍物．司机从发现险情到踩刹车制动需要的反应时间为$0.75\\,\\mathrm{s}$，这段时间内汽车保持原速前行了$15\\,\\mathrm{m}$．汽车制动后还要继续向前滑行$30\\,\\mathrm{m}$才能停下．\n（1）汽车制动前的速度是多少？\n（2）若司机酒后驾车，反应时间是平时的4倍．请通过计算判断汽车是否撞上障碍物．",
+  "answerText": "（1）$20\\,\\mathrm{m/s}$ (2)会撞上障碍物 【解析】试题分析：（1）已知反应的时间和在这段时间内行驶的距离，根据公式v=[图]可求汽车制动前的速度；\n（2）已知酒后驾车的反应时间，根据公式$S=Vt$可求反应距离，加上滑行的距离再与距离障碍物的距离相比较，即可得出结论．\n解：（1）汽车制动前的速度[图]；\n（2）由于反应时间t'$=4\\,\\mathrm{t}$，所以匀速运动阶段有：\ns′$=vt$′$=4vt=4\\,\\mathrm{s}=4\\times 15\\,\\mathrm{m}=60\\,\\mathrm{m}$；\n$s_{\\text{总}}=s$′+s减$=60\\,\\mathrm{m}+30\\,\\mathrm{m}=90\\,\\mathrm{m}$；\n所以s总＞$80\\,\\mathrm{m}$，汽车将撞上障碍物．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/11/aa81c4c4/SYS201712301113385419114774_DA/SYS201712301113385419114774_DA.001.png",
+      "local": "images/96/96eed79bfd07406e96d126d1972a45844bb31703.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/11/aa81c4c4/SYS201712301113385419114774_DA/SYS201712301113385419114774_DA.002.png",
+      "local": "images/21/21c30bcd2814c9e67db9861ce1fee8a892b28385.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_fd0c3c2126ef5cfa42129baa3a5a707e",
+  "textHash": "e813f36814311ebd5c08",
+  "crawledAt": "2026-12-12T09:44:35.041Z"
+}

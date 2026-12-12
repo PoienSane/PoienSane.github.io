@@ -1,0 +1,50 @@
+{
+  "id": "795b4ed68d83ffeaca2156d647136ef5",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528469d0de791.png\">一试管盛适量的水，竖直放置，如图a：设此时水对试管底的压强为$p_{1}$；当试管倾斜一角度后，如图b：此时设水对试管底的压强为$p_{2}$，则</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$p_{1}=p_{2}$"
+    },
+    {
+      "label": "B",
+      "html": "$p_{1}$＞$p_{2}$"
+    },
+    {
+      "label": "C",
+      "html": "$p_{1}$＜$p_{2}$"
+    },
+    {
+      "label": "D",
+      "html": "无法判断"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：液体压强公式$p=\\rho gh$．判断水对试管底部的压强变不变，就看h变不变．要清楚h是指液面到试管底部的垂直距离．<br>解答：试管中有一定质量的水，从竖直放置到倾斜放置过程中，液体的长度不变，但高度变小，即$h_{2}$＜$h_{1}$，如图所示：<br>根据$p=\\rho gh$即可得出水对试管底部的压强在变小，所以$p_{1}$＞$p_{2}$．<br>故选B．<br>点评：液体压强与液体的密度和深度有关．解题的关键是要清楚深度是指液面到底部的垂直距离．",
+  "answerIsImage": false,
+  "stemText": "[图]一试管盛适量的水，竖直放置，如图a：设此时水对试管底的压强为$p_{1}$；当试管倾斜一角度后，如图b：此时设水对试管底的压强为$p_{2}$，则",
+  "answerText": "B 分析：液体压强公式$p=\\rho gh$．判断水对试管底部的压强变不变，就看h变不变．要清楚h是指液面到试管底部的垂直距离．\n解答：试管中有一定质量的水，从竖直放置到倾斜放置过程中，液体的长度不变，但高度变小，即$h_{2}$＜$h_{1}$，如图所示：\n根据$p=\\rho gh$即可得出水对试管底部的压强在变小，所以$p_{1}$＞$p_{2}$．\n故选B．\n点评：液体压强与液体的密度和深度有关．解题的关键是要清楚深度是指液面到底部的垂直距离．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528469d0de791.png",
+      "local": "images/14/1455a56ac057b912af5e4dcaaf20be15ade14ac2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_795b4ed68d83ffeaca2156d647136ef5",
+  "textHash": "72defe4ea2d1b29d0c59",
+  "crawledAt": "2026-12-12T09:23:19.203Z"
+}

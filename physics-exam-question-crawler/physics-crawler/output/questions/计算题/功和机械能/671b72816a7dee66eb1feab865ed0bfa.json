@@ -1,0 +1,33 @@
+{
+  "id": "671b72816a7dee66eb1feab865ed0bfa",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201210/22/56614e6b.png\">（1）小强利用如图所示的滑轮组去拉物体，使重为$2000\\,\\mathrm{N}$的物体A沿水平方向$3\\,\\mathrm{s}$内匀速移动了$6\\,\\mathrm{m}$，若物体A所受地面的摩擦力$F_{f}=600\\,\\mathrm{N}$，小强所用拉力$F=250\\,\\mathrm{N}$，拉力F的功率为$15001500\\,\\mathrm{W}$，该装置的机械效率是80%80%．<br>（2）2011年入春以来，我省大部分地区出现了特大旱灾，为抗旱救灾朝阳村新安装了一台质量为$300\\,\\mathrm{kg}$、功率为8KW的抽水机．已知该抽水机出水流量是$90\\,\\mathrm{m^{3}/h}$，正常工作$30\\,\\mathrm{min}$，抽水高度为$20\\,\\mathrm{m}$，则抽水机的工作效率是61.25%61.25%．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）机械效率等于有用功和总功的比值$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>，用百分数来表示；在本题中克服摩擦做的功为有用功$W_{\\text{有}}=F_{f}\\,\\mathrm{s}$，拉力所做的功为总功$W_{\\text{总}}=Fns$；<br>（2）抽水机抽水时，克服水的重力做的功为有用功，根据抽水机的流量和抽水时间计算出水的体积，再根据公式$m=\\rho V$求出水的质量，根据公式$G=mg$求出水的重力，根据公式$W_{\\text{有}}=Gh$计算出克服水的重力做的有用功；然后根据公式$W_{\\text{总}}=Pt$求出抽水机做的总功；再利用公式$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>求出机械效率．</p><p><em>解答：</em>解：（1）因为此滑轮组绳子的股数为$n=3$，所以，拉力移动的距离为s′$=ns=3\\,\\mathrm{s}=3\\times 6\\,\\mathrm{m}=18\\,\\mathrm{m}$<br>拉力所做的功为总功<br>$W_{\\text{总}}=Fs$′$=250\\,\\mathrm{N}\\times 18\\,\\mathrm{m}=4500\\,\\mathrm{J}$<br>拉力F的功率<br>P=<table><tbody><tr><td>W总</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$4500\\,\\mathrm{J}$</td></tr><tr><td>$3\\,\\mathrm{s}$</td></tr></tbody></table>$=1500\\,\\mathrm{W}$<br>克服摩擦做的功为有用功<br>$W_{\\text{有}}=F_{f}\\,\\mathrm{s}=600\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=3600\\,\\mathrm{J}$<br>该装置的机械效率<br>$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>$3600\\,\\mathrm{J}$</td></tr><tr><td>$4500\\,\\mathrm{J}$</td></tr></tbody></table>$=80\\%$<br>（2）该抽水机在$30\\,\\mathrm{min}$内抽出的水的体积<br>$V=90\\,\\mathrm{m^{3}/h}\\times 0.5\\,\\mathrm{h}=45\\,\\mathrm{m^{3}}$<br>水的质量<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 45\\,\\mathrm{m^{3}}=4.5\\times 10^{4}\\,\\mathrm{kg}$<br>水的重力<br>$G=mg=4.5\\times 10^{4}\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=4.41\\times 10^{5}\\,\\mathrm{N}$<br>克服水的重力做的有用功<br>$W_{\\text{有}}=Gh=4.41\\times 10^{5}\\,\\mathrm{N}\\times 20\\,\\mathrm{m}=8.82\\times 10^{6}\\,\\mathrm{J}$<br>抽水机做的总功<br>$W_{\\text{总}}=Pt=8000\\,\\mathrm{W}\\times 1800\\,\\mathrm{s}=1.44\\times 10^{7}\\,\\mathrm{J}$<br>抽水机的工作效率<br>$\\eta =$<table><tbody><tr><td>W有</td></tr><tr><td>W总</td></tr></tbody></table>$=$<table><tbody><tr><td>$8.82\\times 106\\,\\mathrm{J}$</td></tr><tr><td>$1.44\\times 107\\,\\mathrm{J}$</td></tr></tbody></table>$=61.25\\%$<br>故答案为：（1）1500；80%；（2）61.25%</p><p><em>点评：</em>此题主要考查的是学生对有用功、总功和机械效率概念和公式的正确应用和理解，注意第一问中克服摩擦做的功是有用功，很多同学错误的认为克服重力做的功是有用功（$W_{\\text{有}}=Gh$）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（1）小强利用如图所示的滑轮组去拉物体，使重为$2000\\,\\mathrm{N}$的物体A沿水平方向$3\\,\\mathrm{s}$内匀速移动了$6\\,\\mathrm{m}$，若物体A所受地面的摩擦力$F_{f}=600\\,\\mathrm{N}$，小强所用拉力$F=250\\,\\mathrm{N}$，拉力F的功率为$15001500\\,\\mathrm{W}$，该装置的机械效率是80%80%．\n（2）2011年入春以来，我省大部分地区出现了特大旱灾，为抗旱救灾朝阳村新安装了一台质量为$300\\,\\mathrm{kg}$、功率为8KW的抽水机．已知该抽水机出水流量是$90\\,\\mathrm{m^{3}/h}$，正常工作$30\\,\\mathrm{min}$，抽水高度为$20\\,\\mathrm{m}$，则抽水机的工作效率是61.25%61.25%．",
+  "answerText": "分析：（1）机械效率等于有用功和总功的比值$\\eta =$W有 | \nW总 | \n，用百分数来表示；在本题中克服摩擦做的功为有用功$W_{\\text{有}}=F_{f}\\,\\mathrm{s}$，拉力所做的功为总功$W_{\\text{总}}=Fns$；\n（2）抽水机抽水时，克服水的重力做的功为有用功，根据抽水机的流量和抽水时间计算出水的体积，再根据公式$m=\\rho V$求出水的质量，根据公式$G=mg$求出水的重力，根据公式$W_{\\text{有}}=Gh$计算出克服水的重力做的有用功；然后根据公式$W_{\\text{总}}=Pt$求出抽水机做的总功；再利用公式$\\eta =$W有 | \nW总 | \n求出机械效率．\n解答：解：（1）因为此滑轮组绳子的股数为$n=3$，所以，拉力移动的距离为s′$=ns=3\\,\\mathrm{s}=3\\times 6\\,\\mathrm{m}=18\\,\\mathrm{m}$\n拉力所做的功为总功\n$W_{\\text{总}}=Fs$′$=250\\,\\mathrm{N}\\times 18\\,\\mathrm{m}=4500\\,\\mathrm{J}$\n拉力F的功率\nP=W总 | \nt | \n$=$$4500\\,\\mathrm{J}$ | \n$3\\,\\mathrm{s}$ | \n$=1500\\,\\mathrm{W}$\n克服摩擦做的功为有用功\n$W_{\\text{有}}=F_{f}\\,\\mathrm{s}=600\\,\\mathrm{N}\\times 6\\,\\mathrm{m}=3600\\,\\mathrm{J}$\n该装置的机械效率\n$\\eta =$W有 | \nW总 | \n$=$$3600\\,\\mathrm{J}$ | \n$4500\\,\\mathrm{J}$ | \n$=80\\%$\n（2）该抽水机在$30\\,\\mathrm{min}$内抽出的水的体积\n$V=90\\,\\mathrm{m^{3}/h}\\times 0.5\\,\\mathrm{h}=45\\,\\mathrm{m^{3}}$\n水的质量\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 45\\,\\mathrm{m^{3}}=4.5\\times 10^{4}\\,\\mathrm{kg}$\n水的重力\n$G=mg=4.5\\times 10^{4}\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=4.41\\times 10^{5}\\,\\mathrm{N}$\n克服水的重力做的有用功\n$W_{\\text{有}}=Gh=4.41\\times 10^{5}\\,\\mathrm{N}\\times 20\\,\\mathrm{m}=8.82\\times 10^{6}\\,\\mathrm{J}$\n抽水机做的总功\n$W_{\\text{总}}=Pt=8000\\,\\mathrm{W}\\times 1800\\,\\mathrm{s}=1.44\\times 10^{7}\\,\\mathrm{J}$\n抽水机的工作效率\n$\\eta =$W有 | \nW总 | \n$=$$8.82\\times 106\\,\\mathrm{J}$ | \n$1.44\\times 107\\,\\mathrm{J}$ | \n$=61.25\\%$\n故答案为：（1）1500；80%；（2）61.25%\n点评：此题主要考查的是学生对有用功、总功和机械效率概念和公式的正确应用和理解，注意第一问中克服摩擦做的功是有用功，很多同学错误的认为克服重力做的功是有用功（$W_{\\text{有}}=Gh$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201210/22/56614e6b.png",
+      "local": "images/2b/2be1ceb3f50d16c42c330234871277321a438816.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_671b72816a7dee66eb1feab865ed0bfa",
+  "textHash": "8c4be796e51a64e8becf",
+  "crawledAt": "2026-12-12T09:26:09.974Z"
+}

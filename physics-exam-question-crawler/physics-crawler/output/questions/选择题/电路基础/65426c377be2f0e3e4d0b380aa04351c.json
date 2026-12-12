@@ -1,0 +1,45 @@
+{
+  "id": "65426c377be2f0e3e4d0b380aa04351c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>教室里装有多个电灯，每多开一盏电灯，教室内电路的</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "总电阻增大"
+    },
+    {
+      "label": "B",
+      "html": "总电压增大"
+    },
+    {
+      "label": "C",
+      "html": "总电流增大"
+    },
+    {
+      "label": "D",
+      "html": "总电压总电流都不变"
+    }
+  ],
+  "answer": "C",
+  "analysis": "教室里装有多个电灯，但都是并联，联电路各支路两端的电压相等。<br>公式：U＝$U_{1}=U_{2}=U_{3}=$……，所以B错。每多开一盏电灯，并联电路电流特点：并联电路中干路电流等于各支路电流之和。公式：I＝$I_{1}+I_{2}+I_{3}+$……，所以C对，D错。并联电路，每增加一个电阻，电阻就会变小，A错。",
+  "answerIsImage": false,
+  "stemText": "教室里装有多个电灯，每多开一盏电灯，教室内电路的",
+  "answerText": "C 教室里装有多个电灯，但都是并联，联电路各支路两端的电压相等。\n公式：U＝$U_{1}=U_{2}=U_{3}=$……，所以B错。每多开一盏电灯，并联电路电流特点：并联电路中干路电流等于各支路电流之和。公式：I＝$I_{1}+I_{2}+I_{3}+$……，所以C对，D错。并联电路，每增加一个电阻，电阻就会变小，A错。",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_65426c377be2f0e3e4d0b380aa04351c",
+  "textHash": "4dda6ec176c5ffc063cb",
+  "crawledAt": "2026-12-12T09:58:03.207Z"
+}

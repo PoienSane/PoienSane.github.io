@@ -1,0 +1,33 @@
+{
+  "id": "60f2dec01237534c372396a68d149699",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压为$6\\,\\mathrm{V}$不变，L1、L2是额定电压为$6\\,\\mathrm{V}$，电阻为$10\\,\\mathrm{\\Omega }$的灯泡（忽略温度对灯泡电阻的影响），下列说法中正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819197486790428_ST/SYS201906090819197486790428_ST.001.png\" width=\"132\" height=\"82\"></p><p>A. 当仅闭合S1、S2时，L1、L2都不能正常发光</p><p>B. 当仅闭合S2、S3时，L1亮、L2不亮</p><p>C. 当仅闭合S3时，电路总电阻为$20\\,\\mathrm{\\Omega }$</p><p>D. 当仅闭合S1、S3时，电流表的示数为$0.3\\,\\mathrm{A}$，电路消耗的总功率为$1.8\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>A、当仅闭合S1、S2时，L1、L2并联，此时灯泡两端的电压等于额定电压，两灯泡都能正常发光，所以选项A不正确．B、当仅闭合S2、S3时，灯泡L1被短路，所以只有灯泡L2亮，所以选项B不正确．C、当仅闭合S3时，L1、L2串联，电路总电阻$R=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，所以选项C正确．D、当仅闭合S1、S3时，灯泡L2被短路，所以只有灯泡L1亮，电流表的示数为$I=6\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }$ $=0.6\\,\\mathrm{A}$，所以选项D不正确．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$6\\,\\mathrm{V}$不变，L1、L2是额定电压为$6\\,\\mathrm{V}$，电阻为$10\\,\\mathrm{\\Omega }$的灯泡（忽略温度对灯泡电阻的影响），下列说法中正确的是\n[图]\nA. 当仅闭合S1、S2时，L1、L2都不能正常发光\nB. 当仅闭合S2、S3时，L1亮、L2不亮\nC. 当仅闭合S3时，电路总电阻为$20\\,\\mathrm{\\Omega }$\nD. 当仅闭合S1、S3时，电流表的示数为$0.3\\,\\mathrm{A}$，电路消耗的总功率为$1.8\\,\\mathrm{W}$",
+  "answerText": "C 【解析】\nA、当仅闭合S1、S2时，L1、L2并联，此时灯泡两端的电压等于额定电压，两灯泡都能正常发光，所以选项A不正确．B、当仅闭合S2、S3时，灯泡L1被短路，所以只有灯泡L2亮，所以选项B不正确．C、当仅闭合S3时，L1、L2串联，电路总电阻$R=10\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，所以选项C正确．D、当仅闭合S1、S3时，灯泡L2被短路，所以只有灯泡L1亮，电流表的示数为$I=6\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }$ $=0.6\\,\\mathrm{A}$，所以选项D不正确．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819197486790428_ST/SYS201906090819197486790428_ST.001.png",
+      "local": "images/d3/d3d1a4bf68feee80e722f82e35e5d32251380fae.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_60f2dec01237534c372396a68d149699",
+  "textHash": "e66efe3bf5edfbb51b90",
+  "crawledAt": "2026-12-12T09:29:43.694Z"
+}

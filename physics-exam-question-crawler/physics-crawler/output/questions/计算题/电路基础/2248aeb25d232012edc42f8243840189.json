@@ -1,0 +1,105 @@
+{
+  "id": "2248aeb25d232012edc42f8243840189",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某体育运动中心为了研究蹦床运动员的训练情况，在蹦床上接入压力传感器，压力传感器所在电路如图甲。已知某运动员质量为$60\\,\\mathrm{kg}$，某次从距离蹦床一定高度处跳下的过程中，研究得到电路中两个电压表读数与电路中电流之间的关系如图乙所示，压力传感器的电阻与所受压力之间关系如图丙。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_ST/SYS202007220640009284575126_ST.001.png\" width=\"534\" height=\"258\"></p><p>试计算</p><p>(1)定值电阻R2的阻值；</p><p>(2)压力传感器的最大电功率；</p><p>(3)当电路中电流达到最大时，运动员受到的合力为多少N?</p>",
+  "options": [],
+  "answer": "(1)<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.001.png\" width=\"26\" height=\"18\" class=\"math-img\">；($2)12\\,\\mathrm{W}$；($3)200\\,\\mathrm{N}$",
+  "analysis": "【解析】</p><p>(1)由图甲知，压力传感器与<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.002.png\" width=\"19\" height=\"29\" class=\"math-img\">、<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.003.png\" width=\"20\" height=\"25\" class=\"math-img\">串联，电压表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.004.png\" width=\"19\" height=\"24\" class=\"math-img\">测的是<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.002.png\" width=\"19\" height=\"29\" class=\"math-img\">两端的电压，电压表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.005.png\" width=\"20\" height=\"24\" class=\"math-img\">测的是压力传感器、<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.002.png\" width=\"19\" height=\"29\" class=\"math-img\">两端的电压，电流表测的是整个电路的电流，由丙图知，压力传感器的电阻随压力的增大而减小，当运动员从某一高度跳下时，对传感器的压力增大，其阻值减小，电压<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.004.png\" width=\"19\" height=\"24\" class=\"math-img\">的示数逐渐增大，而电压表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.005.png\" width=\"20\" height=\"24\" class=\"math-img\">示数逐渐减小，故由乙图知，a代表的是电压表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.004.png\" width=\"19\" height=\"24\" class=\"math-img\">的示数的变化，b代表的是电压表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.005.png\" width=\"20\" height=\"24\" class=\"math-img\">的示数的变化。由乙图知，当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.006.png\" width=\"49\" height=\"24\" class=\"math-img\">时，即有</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.007.png\" width=\"100\" height=\"24\" class=\"math-img\"> ①</p><p>当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.008.png\" width=\"59\" height=\"24\" class=\"math-img\">时，即有</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.009.png\" width=\"96\" height=\"24\" class=\"math-img\"> ②</p><p>联立①②解得</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.010.png\" width=\"57\" height=\"24\" class=\"math-img\"></p><p>(2)将</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.010.png\" width=\"57\" height=\"24\" class=\"math-img\"></p><p>代入①可得电源电压</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.011.png\" width=\"249\" height=\"24\"></p><p>当<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.012.png\" width=\"53\" height=\"24\" class=\"math-img\">时，根据欧姆定律可得</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.013.png\" width=\"125\" height=\"45\"></p><p>当传感器的电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.014.png\" width=\"180\" height=\"24\"></p><p>压力传感器的功率最大</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.015.png\" width=\"399\" height=\"53\"></p><p>(3)当电路中电流达到最大时，传感器最到的压力最大，由丙图知</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.016.png\" width=\"84\" height=\"24\" class=\"math-img\">，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.017.png\" width=\"49\" height=\"25\" class=\"math-img\"></p><p>此时电路中电流最大，则有</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.018.png\" width=\"407\" height=\"24\"></p><p>答：(1)定值电阻R2的阻值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.001.png\" width=\"26\" height=\"18\" class=\"math-img\">；</p><p>(2)压力传感器的最大电功率$12\\,\\mathrm{W}$；</p><p>(3)运动员受到的合力为$200\\,\\mathrm{N}$。</p>",
+  "answerIsImage": false,
+  "stemText": "某体育运动中心为了研究蹦床运动员的训练情况，在蹦床上接入压力传感器，压力传感器所在电路如图甲。已知某运动员质量为$60\\,\\mathrm{kg}$，某次从距离蹦床一定高度处跳下的过程中，研究得到电路中两个电压表读数与电路中电流之间的关系如图乙所示，压力传感器的电阻与所受压力之间关系如图丙。\n[图]\n试计算\n(1)定值电阻R2的阻值；\n(2)压力传感器的最大电功率；\n(3)当电路中电流达到最大时，运动员受到的合力为多少N?",
+  "answerText": "(1)[图]；($2)12\\,\\mathrm{W}$；($3)200\\,\\mathrm{N}$ 【解析】\n(1)由图甲知，压力传感器与[图]、[图]串联，电压表[图]测的是[图]两端的电压，电压表[图]测的是压力传感器、[图]两端的电压，电流表测的是整个电路的电流，由丙图知，压力传感器的电阻随压力的增大而减小，当运动员从某一高度跳下时，对传感器的压力增大，其阻值减小，电压[图]的示数逐渐增大，而电压表[图]示数逐渐减小，故由乙图知，a代表的是电压表[图]的示数的变化，b代表的是电压表[图]的示数的变化。由乙图知，当[图]时，即有\n[图] ①\n当[图]时，即有\n[图] ②\n联立①②解得\n[图]\n(2)将\n[图]\n代入①可得电源电压\n[图]\n当[图]时，根据欧姆定律可得\n[图]\n当传感器的电阻为\n[图]\n压力传感器的功率最大\n[图]\n(3)当电路中电流达到最大时，传感器最到的压力最大，由丙图知\n[图]，[图]\n此时电路中电流最大，则有\n[图]\n答：(1)定值电阻R2的阻值为[图]；\n(2)压力传感器的最大电功率$12\\,\\mathrm{W}$；\n(3)运动员受到的合力为$200\\,\\mathrm{N}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_ST/SYS202007220640009284575126_ST.001.png",
+      "local": "images/3d/3db98a8ac1ee9d4de2fdad9876102585d956a6bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.001.png",
+      "local": "images/99/9925a2ed543612cf0f433073fd5c3764cbe041e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.002.png",
+      "local": "images/77/77787839e6d8d86db572c77d5e4638ec54154167.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.003.png",
+      "local": "images/20/20aaf1a589a623f72bc3229d6283ed2130d6590d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.004.png",
+      "local": "images/20/20e6157b8c915c775f35c144e3b4d189160a3421.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.005.png",
+      "local": "images/df/dfc3b79e75c61a107f02d252b73ec30cbe45479f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.006.png",
+      "local": "images/a3/a371449acf45f8856b9219253b5e09b3038e110d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.007.png",
+      "local": "images/32/32dcc123d0da0e84059dbc6489d9e4a78afbb5ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.008.png",
+      "local": "images/ab/ab2058eb85083c2418f46e822b6a94079ee20223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.009.png",
+      "local": "images/17/1729be6067e2b61a0a81fc9bca4ce71a19f2db80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.010.png",
+      "local": "images/64/64d12147485396e3487bad830d67df819b10ae59.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.011.png",
+      "local": "images/93/9319b959e4853b02009120f4ba117423bb9368bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.012.png",
+      "local": "images/11/1169651c671656e0b6bb845577359d55d900a456.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.013.png",
+      "local": "images/01/0104f4af98ba012a145f2fac9af81ee56efce7d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.014.png",
+      "local": "images/48/485d688dada9817b6d09a937c1362d8dc41c540e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.015.png",
+      "local": "images/b4/b412592cace8848c4475c40c52981dfc821b5f93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.016.png",
+      "local": "images/e0/e096717c15610164dabfdd61f07a7ad01ac8d77d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.017.png",
+      "local": "images/15/15d323c3c60e7b5c4d17bb8df1fb39b0f9397af3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/6092a36b/SYS202007220640009284575126_DA/SYS202007220640009284575126_DA.018.png",
+      "local": "images/d6/d62d22b7d51848e749ed0ca2d527b22e235f8370.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2248aeb25d232012edc42f8243840189",
+  "textHash": "db7b5d86403b1041f849",
+  "crawledAt": "2026-12-12T09:59:40.864Z"
+}

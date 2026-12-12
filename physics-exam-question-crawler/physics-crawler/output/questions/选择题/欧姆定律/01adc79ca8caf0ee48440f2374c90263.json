@@ -1,0 +1,66 @@
+{
+  "id": "01adc79ca8caf0ee48440f2374c90263",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一电炉标有”$220\\,\\mathrm{V}$，$1000\\,\\mathrm{W}$”的字样，现有电源电压$110\\,\\mathrm{V}$，准备将电炉改装后接在电源上，要求P仍为$1000\\,\\mathrm{W}$，则下面说法正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "将电阻对折后并连接入"
+    },
+    {
+      "label": "B",
+      "html": "将电阻四等分后并连接入"
+    },
+    {
+      "label": "C",
+      "html": "将电阻丝取一半接入"
+    },
+    {
+      "label": "D",
+      "html": "取电阻丝的<img src=\"https://thumb.zyjl.cn/pic5/latex/112.png\">接入"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：由公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">可知：当实际电压变为额定电压的一半时，实际电压的平方就变为额定电压平方的<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">，要想电功率不变化，电阻阻值就要减小为原来阻值的<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">．<br>解答：根据P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">可知，当额定电压为$220\\,\\mathrm{V}$的电炉接到$110\\,\\mathrm{V}$的实际电压上时，要使其功率不变，则：<br>A、将电阻对折后并连接入电路后，电阻阻值变为原来的<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">，能保持电功率不变，故A正确；<br>B、将电阻四等分后并连接入电路后，电阻阻值变为原来的<img src=\"https://thumb.zyjl.cn/pic5/latex/69.png\">，不能保持电功率不变，故B错误；<br>C、将电阻丝取一半接入电路后，电阻阻值变为原来的<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">，不能保持电功率不变，故C错误；<br>D、取电阻丝的<img src=\"https://thumb.zyjl.cn/pic5/latex/112.png\">接入电路后，电阻阻值变为原来的<img src=\"https://thumb.zyjl.cn/pic5/latex/112.png\">，不能保持电功率不变，故D错误．<br>故选A．<br>点评：本题考查电功率的计算以及影响电阻大小的因素，选用公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">分析是关键．",
+  "answerIsImage": false,
+  "stemText": "一电炉标有”$220\\,\\mathrm{V}$，$1000\\,\\mathrm{W}$”的字样，现有电源电压$110\\,\\mathrm{V}$，准备将电炉改装后接在电源上，要求P仍为$1000\\,\\mathrm{W}$，则下面说法正确的是",
+  "answerText": "A 分析：由公式P=[图]可知：当实际电压变为额定电压的一半时，实际电压的平方就变为额定电压平方的[图]，要想电功率不变化，电阻阻值就要减小为原来阻值的[图]．\n解答：根据P=[图]可知，当额定电压为$220\\,\\mathrm{V}$的电炉接到$110\\,\\mathrm{V}$的实际电压上时，要使其功率不变，则：\nA、将电阻对折后并连接入电路后，电阻阻值变为原来的[图]，能保持电功率不变，故A正确；\nB、将电阻四等分后并连接入电路后，电阻阻值变为原来的[图]，不能保持电功率不变，故B错误；\nC、将电阻丝取一半接入电路后，电阻阻值变为原来的[图]，不能保持电功率不变，故C错误；\nD、取电阻丝的[图]接入电路后，电阻阻值变为原来的[图]，不能保持电功率不变，故D错误．\n故选A．\n点评：本题考查电功率的计算以及影响电阻大小的因素，选用公式P=[图]分析是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/112.png",
+      "local": "images/d8/d8f59a041bfeadb0def3700d2c9ab28c790e9150.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/96.png",
+      "local": "images/98/98ff7d823fe0681d5419ab76c8c92c36441c8df8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/69.png",
+      "local": "images/fd/fdf33834b8b2393d0514007d4847fb0ff804ebbd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_01adc79ca8caf0ee48440f2374c90263",
+  "textHash": "c316eeb5063c023a7a1d",
+  "crawledAt": "2026-12-12T08:39:57.064Z"
+}

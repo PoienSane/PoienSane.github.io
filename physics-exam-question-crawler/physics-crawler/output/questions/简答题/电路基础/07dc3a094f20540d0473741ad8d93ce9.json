@@ -1,0 +1,33 @@
+{
+  "id": "07dc3a094f20540d0473741ad8d93ce9",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/31/579613dc.png\">如图，电源电压为$12\\,\\mathrm{V}$，当闭合开关S时电流表的示数为$0.4\\,\\mathrm{A}$，电压表的示数为$8\\,\\mathrm{V}$，请求电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由电路图可知，两电阻串联，电压表测量电阻$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．</p><p><em>解答：</em>解：由电路图可知，两电阻串联，电压表测量电阻$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；<br>∵串联电路中总电压等于各分电压之和，<br>∴$\\mathrm{R_{1}}$两端的电压：<br>$U_{1}=U-U_{2}=12\\,\\mathrm{V}-8\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为：<br>$R_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$，$R_{1}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$8\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=20\\,\\mathrm{\\Omega }$．<br>答：电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为$10\\,\\mathrm{\\Omega }$、$20\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，是一道较为简单的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，电源电压为$12\\,\\mathrm{V}$，当闭合开关S时电流表的示数为$0.4\\,\\mathrm{A}$，电压表的示数为$8\\,\\mathrm{V}$，请求电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．",
+  "answerText": "分析：由电路图可知，两电阻串联，电压表测量电阻$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．\n解答：解：由电路图可知，两电阻串联，电压表测量电阻$\\mathrm{R_{2}}$两端的电压，电流表测电路中的电流；\n∵串联电路中总电压等于各分电压之和，\n∴$\\mathrm{R_{1}}$两端的电压：\n$U_{1}=U-U_{2}=12\\,\\mathrm{V}-8\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n∵I=U | \nR | \n，\n∴电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为：\n$R_{1}=$U1 | \nI | \n$=$$4\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$，$R_{1}=$U2 | \nI | \n$=$$8\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=20\\,\\mathrm{\\Omega }$．\n答：电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为$10\\,\\mathrm{\\Omega }$、$20\\,\\mathrm{\\Omega }$．\n点评：本题考查了串联电路的特点和欧姆定律的应用，是一道较为简单的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/31/579613dc.png",
+      "local": "images/7a/7a4aecf90eb2d21046fd74097c6a0c46d2abd29c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_07dc3a094f20540d0473741ad8d93ce9",
+  "textHash": "4614fa485a320d40a4fe",
+  "crawledAt": "2026-12-12T09:08:27.128Z"
+}

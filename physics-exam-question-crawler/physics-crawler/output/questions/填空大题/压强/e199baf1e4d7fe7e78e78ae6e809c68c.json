@@ -1,0 +1,41 @@
+{
+  "id": "e199baf1e4d7fe7e78e78ae6e809c68c",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>清洗机是利用高压水清洗车辆表面污垢的机器，有一种CC5020型清洗机的铭牌如表所示．请回答：<table><tbody><tr><td>型号</td><td>CC5020</td><td>额定压力</td><td>5MPa</td></tr><tr><td>电源</td><td>$220\\,\\mathrm{V}/50\\,\\mathrm{Hz}$</td><td>额定流量</td><td>$20\\,\\mathrm{L/min}$</td></tr><tr><td>额定功率</td><td>$2.2\\,\\mathrm{kW}$</td><td>防护等级</td><td>IP25</td></tr></tbody></table>（1）从物理学的角度看，铭牌中的有个物理量名称与单位不一致，是________；<br>（2）清洗机正常工作时电阻为________$\\Omega$；<br>（3）某洗车处用该清洗机一天平均正常工作4小时，则一天需要用的水是________$m^{3}$．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）$1MPa=1\\times 10^{6}\\,\\mathrm{Pa}$，是压强单位，所以铭牌中名称与单位不一致的是额定压力；<br>（2）∵$P=UI=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">，<br>∴R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19320.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/267055.png\">$=22\\,\\mathrm{\\Omega }$；<br>（3）$4\\,\\mathrm{h}$需要水的体积：<br>$V=20\\,\\mathrm{L/min}\\times 4\\times 60\\,\\mathrm{min}=4800\\,\\mathrm{L}=4.8\\,\\mathrm{m^{3}}$．<br>故答案为：（1）额定压力；（2）22；（3）4.8．<br>分析：（1）MPa是压强的单位，据此判断哪个物理量名称与单位不一致；<br>（2）由铭牌知道清洗机的额定电压和额定功率，利用$P=UI=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">求清洗机正常工作时电阻；<br>（3）知道清洗机的额定流量，可求$4\\,\\mathrm{h}$需要水的体积．<br>点评：本题考查了学生对欧姆定律、电功率公式、压强单位的了解与掌握，能从铭牌中得出相关信息是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "清洗机是利用高压水清洗车辆表面污垢的机器，有一种CC5020型清洗机的铭牌如表所示．请回答：型号 | CC5020 | 额定压力 | 5MPa | \n电源 | $220\\,\\mathrm{V}/50\\,\\mathrm{Hz}$ | 额定流量 | $20\\,\\mathrm{L/min}$ | \n额定功率 | $2.2\\,\\mathrm{kW}$ | 防护等级 | IP25 | \n（1）从物理学的角度看，铭牌中的有个物理量名称与单位不一致，是________；\n（2）清洗机正常工作时电阻为________$\\Omega$；\n（3）某洗车处用该清洗机一天平均正常工作4小时，则一天需要用的水是________$m^{3}$．",
+  "answerText": "解：（1）$1MPa=1\\times 10^{6}\\,\\mathrm{Pa}$，是压强单位，所以铭牌中名称与单位不一致的是额定压力；\n（2）∵$P=UI=$[图]，\n∴R=[图]$=$[图]$=22\\,\\mathrm{\\Omega }$；\n（3）$4\\,\\mathrm{h}$需要水的体积：\n$V=20\\,\\mathrm{L/min}\\times 4\\times 60\\,\\mathrm{min}=4800\\,\\mathrm{L}=4.8\\,\\mathrm{m^{3}}$．\n故答案为：（1）额定压力；（2）22；（3）4.8．\n分析：（1）MPa是压强的单位，据此判断哪个物理量名称与单位不一致；\n（2）由铭牌知道清洗机的额定电压和额定功率，利用$P=UI=$[图]求清洗机正常工作时电阻；\n（3）知道清洗机的额定流量，可求$4\\,\\mathrm{h}$需要水的体积．\n点评：本题考查了学生对欧姆定律、电功率公式、压强单位的了解与掌握，能从铭牌中得出相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19320.png",
+      "local": "images/37/377b7c7ea03108591294fde9b6ea04266a23be51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/267055.png",
+      "local": "images/2f/2fa9b560159173d478d8672bb1ddd512c2ef9711.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e199baf1e4d7fe7e78e78ae6e809c68c",
+  "textHash": "4f671c327ed278340f0d",
+  "crawledAt": "2026-12-12T09:29:58.366Z"
+}

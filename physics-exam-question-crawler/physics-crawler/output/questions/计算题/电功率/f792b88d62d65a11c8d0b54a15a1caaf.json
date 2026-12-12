@@ -1,0 +1,45 @@
+{
+  "id": "f792b88d62d65a11c8d0b54a15a1caaf",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2009-2010学年苏科版九年级（下）期末物理试卷2（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图是某家庭用的电能表及某月月初、月末的两次读数，求：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_ST/images0.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_ST/images1.png\"><br>（1）该用户在该月用电多少kW?h？<br>（2）该用户接有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”电视机一台，“$220\\,\\mathrm{V}$ $400\\,\\mathrm{W}$”电热水器一个，还最多能接“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的电灯多少盏？<br>（3）该用户其它用电器都关闭，只有热水器正常工作$15\\,\\mathrm{min}$时，该仪表的转盘应转多少周？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）本题首先要清楚电能表参数的意义．电能表的读数方法：月末的减去月初的示数，最后一位是小数，单位kW?h．<br>（2）由电能表的额定电压和额定电流，求出额定总功率．额定总功率等于电视机、电热水器、N盏灯的功率之和，求出最多能接入的灯泡的个数．<br>（3）知道电热水器的额定功率和通电时间，求出只有热水器正常工作$15\\,\\mathrm{min}$时消耗的电能W，根据<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_DA/0.png\">求出电能表转的圈数．<br><em>解答：</em>解：（1）该用户本月内用电：$W_{\\text{本月}}=W_{1}-W_{2}=1469.5\\,\\mathrm{kW}$?$h-1387.5\\,\\mathrm{kW}$?$h=82\\,\\mathrm{kW}$?h<br>（2）电能表的额定电压是$220\\,\\mathrm{V}$，额定电流是$3\\,\\mathrm{A}$，此电能表允许电路消耗的最大功率$P_{\\text{总}}=UI=660\\,\\mathrm{W}$<br>假设还能接$40\\,\\mathrm{W}$灯泡N盏<br>则$660\\,\\mathrm{W}=40\\,\\mathrm{W}+400\\,\\mathrm{W}+N40\\,\\mathrm{W}$<br>$N=5.5$盏<br>∵接入6盏灯，电路中的总电流大于电能表的额定电功率，会烧坏电能表<br>∴最多还能接$40\\,\\mathrm{W}$的电灯5盏．<br>（3）热水器的额定功率是$P=4000\\,\\mathrm{W}=0.4\\,\\mathrm{kW}$<br>热水器正常工作$t=15\\,\\mathrm{min}=0.25\\,\\mathrm{h}$时，消耗电能 $W=Pt=0.4\\,\\mathrm{kW}\\times 0.25\\,\\mathrm{h}=0.1\\,\\mathrm{kW}$?h<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_DA/1.png\"><br>电能表盘转过的周数为：$n=250$周．<br>答：（1）该用户在该月用电$82\\,\\mathrm{kW}$?h．<br>（2）该用户接有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”电视机一台，“$220\\,\\mathrm{V}$ $400\\,\\mathrm{W}$”电热水器一个，还最多能接“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的电灯5盏．<br>（3）该用户其它用电器都关闭，只有热水器正常工作$15\\,\\mathrm{min}$时，该仪表的转盘应转250周．<br><em>点评：</em>（1）各家各户利用电能表测量消耗的电能，明确电能表的各个参数的含义．掌握根据家庭电路的总电流选择电能表，或根据电能表计算家庭中最多能接入用电器的功率．<br>（2）用电器单独接入电路，根据一定时间内电能表转动的圈数，计算用电器的功率是常见的计算题或实验题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图是某家庭用的电能表及某月月初、月末的两次读数，求：\n[图][图]\n（1）该用户在该月用电多少kW?h？\n（2）该用户接有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”电视机一台，“$220\\,\\mathrm{V}$ $400\\,\\mathrm{W}$”电热水器一个，还最多能接“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的电灯多少盏？\n（3）该用户其它用电器都关闭，只有热水器正常工作$15\\,\\mathrm{min}$时，该仪表的转盘应转多少周？",
+  "answerText": "分析：（1）本题首先要清楚电能表参数的意义．电能表的读数方法：月末的减去月初的示数，最后一位是小数，单位kW?h．\n（2）由电能表的额定电压和额定电流，求出额定总功率．额定总功率等于电视机、电热水器、N盏灯的功率之和，求出最多能接入的灯泡的个数．\n（3）知道电热水器的额定功率和通电时间，求出只有热水器正常工作$15\\,\\mathrm{min}$时消耗的电能W，根据[图]求出电能表转的圈数．\n解答：解：（1）该用户本月内用电：$W_{\\text{本月}}=W_{1}-W_{2}=1469.5\\,\\mathrm{kW}$?$h-1387.5\\,\\mathrm{kW}$?$h=82\\,\\mathrm{kW}$?h\n（2）电能表的额定电压是$220\\,\\mathrm{V}$，额定电流是$3\\,\\mathrm{A}$，此电能表允许电路消耗的最大功率$P_{\\text{总}}=UI=660\\,\\mathrm{W}$\n假设还能接$40\\,\\mathrm{W}$灯泡N盏\n则$660\\,\\mathrm{W}=40\\,\\mathrm{W}+400\\,\\mathrm{W}+N40\\,\\mathrm{W}$\n$N=5.5$盏\n∵接入6盏灯，电路中的总电流大于电能表的额定电功率，会烧坏电能表\n∴最多还能接$40\\,\\mathrm{W}$的电灯5盏．\n（3）热水器的额定功率是$P=4000\\,\\mathrm{W}=0.4\\,\\mathrm{kW}$\n热水器正常工作$t=15\\,\\mathrm{min}=0.25\\,\\mathrm{h}$时，消耗电能 $W=Pt=0.4\\,\\mathrm{kW}\\times 0.25\\,\\mathrm{h}=0.1\\,\\mathrm{kW}$?h\n[图]\n电能表盘转过的周数为：$n=250$周．\n答：（1）该用户在该月用电$82\\,\\mathrm{kW}$?h．\n（2）该用户接有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”电视机一台，“$220\\,\\mathrm{V}$ $400\\,\\mathrm{W}$”电热水器一个，还最多能接“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的电灯5盏．\n（3）该用户其它用电器都关闭，只有热水器正常工作$15\\,\\mathrm{min}$时，该仪表的转盘应转250周．\n点评：（1）各家各户利用电能表测量消耗的电能，明确电能表的各个参数的含义．掌握根据家庭电路的总电流选择电能表，或根据电能表计算家庭中最多能接入用电器的功率．\n（2）用电器单独接入电路，根据一定时间内电能表转动的圈数，计算用电器的功率是常见的计算题或实验题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_ST/images0.png",
+      "local": "images/a4/a4d5ef56c4e2e4c72735996c0e8eb26aec12d7c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_ST/images1.png",
+      "local": "images/45/45dd55791fb984cfddd1361a93c1802de5677b85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_DA/0.png",
+      "local": "images/22/2215bf0cf249ed442f0fbe586f9221f3a7fcd4fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271349459251195741/SYS201310271349459251195012_DA/1.png",
+      "local": "images/69/69da2610586524d1fb619c0cd11ed92303bc08ed.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f792b88d62d65a11c8d0b54a15a1caaf",
+  "textHash": "19d77b2bd6a0dd63dee6",
+  "crawledAt": "2026-12-12T09:51:55.873Z"
+}

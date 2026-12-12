@@ -1,0 +1,33 @@
+{
+  "id": "082cbfd5b901211535e1e990dd938611",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201508/5/231172e2.png\">如图，在水平放置的书架上，并列放10本完全相同的书（每本书与书架的接触面积相同），书架受到书的压力为$20\\,\\mathrm{N}$，压强为$1000\\,\\mathrm{Pa}$．当取走右边的4本书后，其余6本书不动，书架受到书的压力和压强又为（ ）<table><tbody><tr><td></td><td>A．</td><td>压力为$20\\,\\mathrm{N}$，压强为$1000\\,\\mathrm{Pa}$</td><td></td><td>B．</td><td>压力为$12\\,\\mathrm{N}$，压强为$1000\\,\\mathrm{Pa}$</td></tr><tr><td></td><td>C．</td><td>压力为$20\\,\\mathrm{N}$，压强为$600\\,\\mathrm{Pa}$</td><td></td><td>D．</td><td>压力为$12\\,\\mathrm{N}$，压强为$600\\,\\mathrm{Pa}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知10本完全相同的书对书架的压力，可求一本书对书架的压力，从而求出剩余书对书架的压力；<br>（2）当取走右边的4本书后，书对书架的压力减小，与书架的接触面积也减小，根据公式p=$\\frac{F}{S}$可求书架受到的压强．</p><p><b>解答</b> 解：（1）一本书对书架的压力为F′$=\\frac{F}{10}$，<br>剩余6本对书架的压力为$F_{1}=6\\,\\mathrm{F}$′$=6\\times\\frac{F}{10}=\\frac{3F}{5}=\\frac{3×20N}{5}=12\\,\\mathrm{N}$，<br>（2）假设10本书与书架的接触面积为S，剩余6本书与书架的接触面积为$\\frac{3}{5}$S，<br>所以此时书架受到的压强为：<br>$p_{1}=\\frac{{F}_{1}}{{S}_{1}}=\\frac{\\frac{3}{5}F}{\\frac{3}{5}S}=\\frac{F}{S}=p=1000\\,\\mathrm{Pa}$．<br>故选B．</p><p><b>点评</b> 本题考查压力和压强的计算，关键是公式及其变形的灵活运用，重点知道每本书对书架的压力和与书架的接触面积都是相同的．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．[图]如图，在水平放置的书架上，并列放10本完全相同的书（每本书与书架的接触面积相同），书架受到书的压力为$20\\,\\mathrm{N}$，压强为$1000\\,\\mathrm{Pa}$．当取走右边的4本书后，其余6本书不动，书架受到书的压力和压强又为（ ） | A． | 压力为$20\\,\\mathrm{N}$，压强为$1000\\,\\mathrm{Pa}$ | | B． | 压力为$12\\,\\mathrm{N}$，压强为$1000\\,\\mathrm{Pa}$ | \n | C． | 压力为$20\\,\\mathrm{N}$，压强为$600\\,\\mathrm{Pa}$ | | D． | 压力为$12\\,\\mathrm{N}$，压强为$600\\,\\mathrm{Pa}$ |",
+  "answerText": "分析 （1）已知10本完全相同的书对书架的压力，可求一本书对书架的压力，从而求出剩余书对书架的压力；\n（2）当取走右边的4本书后，书对书架的压力减小，与书架的接触面积也减小，根据公式p=$\\frac{F}{S}$可求书架受到的压强．\n解答 解：（1）一本书对书架的压力为F′$=\\frac{F}{10}$，\n剩余6本对书架的压力为$F_{1}=6\\,\\mathrm{F}$′$=6\\times\\frac{F}{10}=\\frac{3F}{5}=\\frac{3×20N}{5}=12\\,\\mathrm{N}$，\n（2）假设10本书与书架的接触面积为S，剩余6本书与书架的接触面积为$\\frac{3}{5}$S，\n所以此时书架受到的压强为：\n$p_{1}=\\frac{{F}_{1}}{{S}_{1}}=\\frac{\\frac{3}{5}F}{\\frac{3}{5}S}=\\frac{F}{S}=p=1000\\,\\mathrm{Pa}$．\n故选B．\n点评 本题考查压力和压强的计算，关键是公式及其变形的灵活运用，重点知道每本书对书架的压力和与书架的接触面积都是相同的．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201508/5/231172e2.png",
+      "local": "images/4c/4cc60dbb5af24b6f849cd4b7a023ca23e3abda7d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_082cbfd5b901211535e1e990dd938611",
+  "textHash": "67ea7affa3683dc300bb",
+  "crawledAt": "2026-12-12T09:50:06.088Z"
+}

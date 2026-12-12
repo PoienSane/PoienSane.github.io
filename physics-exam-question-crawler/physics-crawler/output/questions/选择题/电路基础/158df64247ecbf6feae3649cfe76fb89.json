@@ -1,0 +1,33 @@
+{
+  "id": "158df64247ecbf6feae3649cfe76fb89",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "营口",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图，只闭合开关$\\mathrm{S_{1}}$，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$都发光；再闭合开关$\\mathrm{S_{2}}$，下列说法正确的是（ ）<table><tbody><tr><td>A．灯$\\mathrm{L_{1}}$变暗</td><td>B．灯$\\mathrm{L_{2}}$变暗</td></tr><tr><td>C．电流表示数变大</td><td>D．电路的总功率变小</td></tr></tbody></table><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252022323133785.png\"></p>",
+  "options": [],
+  "answer": "当开关闭合后，根据并联电路电阻越并越小，小于任何一个分电阻可知，并联部分电阻变小，整个电路的电阻变小；<br>根据欧姆定律可知，电路中的电流变大，即电流表的示数变大；<br>根据串联电路电阻的分压特点可知，灯泡$\\mathrm{L_{2}}$两端的电压变大，灯泡的实际功率变大，灯泡变亮；<br>并联部分的电压减小，即灯泡$\\mathrm{L_{1}}$两端的电压减小，实际功率变小，灯泡变暗；<br>根据$P=UI$可知，电源电压不变时，整个电路总功率变大．<br>故选AC．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，只闭合开关$\\mathrm{S_{1}}$，灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$都发光；再闭合开关$\\mathrm{S_{2}}$，下列说法正确的是（ ）A．灯$\\mathrm{L_{1}}$变暗 | B．灯$\\mathrm{L_{2}}$变暗 | \nC．电流表示数变大 | D．电路的总功率变小 | \n[图]",
+  "answerText": "当开关闭合后，根据并联电路电阻越并越小，小于任何一个分电阻可知，并联部分电阻变小，整个电路的电阻变小；\n根据欧姆定律可知，电路中的电流变大，即电流表的示数变大；\n根据串联电路电阻的分压特点可知，灯泡$\\mathrm{L_{2}}$两端的电压变大，灯泡的实际功率变大，灯泡变亮；\n并联部分的电压减小，即灯泡$\\mathrm{L_{1}}$两端的电压减小，实际功率变小，灯泡变暗；\n根据$P=UI$可知，电源电压不变时，整个电路总功率变大．\n故选AC．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252022323133785.png",
+      "local": "images/1c/1cba67e4f64f12267d33218078d216cdd62f591d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "多选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_158df64247ecbf6feae3649cfe76fb89",
+  "textHash": "49c1b934fc27c8bd08a2",
+  "crawledAt": "2026-12-12T08:49:06.578Z"
+}

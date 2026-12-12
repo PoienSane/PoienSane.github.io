@@ -1,0 +1,73 @@
+{
+  "id": "16334ec4ee662d32540b3276ed807b18",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压保持不变，闭合开关S，当滑动变阻器的滑片P在某一端点时，电压表的示数为U1，电流表的示数为I1；当滑动变阻器的滑片P在另一端点时，电流表示数变化了I0，此时电压表的示数为U2。则下列判断正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.001.png\" width=\"203\" height=\"120\"></p><p>A.电阻R1的阻值可能为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.002.png\" width=\"47\" height=\"45\"></p><p>B.滑动变阻器的最大阻值可能为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.003.png\" width=\"55\" height=\"46\"></p><p>C.电阻R1的阻值可能为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.004.png\" width=\"47\" height=\"45\"></p><p>D.滑动变阻器的最大阻值可能为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.005.png\" width=\"55\" height=\"45\"></p>",
+  "options": [],
+  "answer": "BCD",
+  "analysis": "【解析】</p><p>由题意可知，此题应该分两种情况讨论：</p><p>第一种情况，由图可知，闭合开关S，当滑动变阻器的滑片P在某一端点（左端）时，电路中只有一个电阻R1，电压表的示数为U1，即为电源电压，电流表的示数为I1；则电阻R1的阻值</p><p>$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.001.png\" width=\"24\" height=\"45\">，</p><p>闭合开关S，当滑动变阻器的滑片P在另一端点（右端）时，两电阻串联，电压表测量R1两端电压，此时电压表的示数为U2，与原来相比电路总电阻变大，则电流表示数减小了I0，此时的电流为</p><p>$I=I1-I0$，</p><p>则电阻</p><p>$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.002.png\" width=\"47\" height=\"45\">，</p><p>此时滑动变阻器的阻值最大，其两端的电压</p><p>$U_{\\text{滑}}=U1-U2$，</p><p>则滑动变阻器的最大阻值为</p><p>$R2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.003.png\" width=\"96\" height=\"47\">，</p><p>第二种情况，闭合开关S，当滑动变阻器的滑片P在某一端点（右端）时，两电阻串联，电压表测量R1两端电压，电压表的示数为U1，电流表的示数为I1；则电阻R1的阻值</p><p>$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.001.png\" width=\"24\" height=\"45\">，</p><p>闭合开关S，当滑动变阻器的滑片P在另一端点（左端）时，电路中只有一个电阻R1，此时电压表的示数为U2，即为电源电压（也是R1两端电压）；与原来相比电路总电阻变小，则电流表示数增大了I0，此时的电流为</p><p>I′$=I1+I0$，</p><p>则电阻R1的阻值</p><p>$R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.004.png\" width=\"47\" height=\"45\">，</p><p>滑动变阻器的滑片P在某一端点（右端）时，电路的总电阻</p><p>R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.005.png\" width=\"25\" height=\"45\">，</p><p>则由电阻的串联可得，滑动变阻器的最大阻值为</p><p>$R2=R-R1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.005.png\" width=\"25\" height=\"45\">-<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.001.png\" width=\"24\" height=\"45\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.006.png\" width=\"55\" height=\"45\">，</p><p>故选BCD。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，闭合开关S，当滑动变阻器的滑片P在某一端点时，电压表的示数为U1，电流表的示数为I1；当滑动变阻器的滑片P在另一端点时，电流表示数变化了I0，此时电压表的示数为U2。则下列判断正确的是\n[图]\nA.电阻R1的阻值可能为[图]\nB.滑动变阻器的最大阻值可能为[图]\nC.电阻R1的阻值可能为[图]\nD.滑动变阻器的最大阻值可能为[图]",
+  "answerText": "BCD 【解析】\n由题意可知，此题应该分两种情况讨论：\n第一种情况，由图可知，闭合开关S，当滑动变阻器的滑片P在某一端点（左端）时，电路中只有一个电阻R1，电压表的示数为U1，即为电源电压，电流表的示数为I1；则电阻R1的阻值\n$R1=$[图]，\n闭合开关S，当滑动变阻器的滑片P在另一端点（右端）时，两电阻串联，电压表测量R1两端电压，此时电压表的示数为U2，与原来相比电路总电阻变大，则电流表示数减小了I0，此时的电流为\n$I=I1-I0$，\n则电阻\n$R1=$[图]，\n此时滑动变阻器的阻值最大，其两端的电压\n$U_{\\text{滑}}=U1-U2$，\n则滑动变阻器的最大阻值为\n$R2=$[图]，\n第二种情况，闭合开关S，当滑动变阻器的滑片P在某一端点（右端）时，两电阻串联，电压表测量R1两端电压，电压表的示数为U1，电流表的示数为I1；则电阻R1的阻值\n$R1=$[图]，\n闭合开关S，当滑动变阻器的滑片P在另一端点（左端）时，电路中只有一个电阻R1，此时电压表的示数为U2，即为电源电压（也是R1两端电压）；与原来相比电路总电阻变小，则电流表示数增大了I0，此时的电流为\nI′$=I1+I0$，\n则电阻R1的阻值\n$R1=$[图]，\n滑动变阻器的滑片P在某一端点（右端）时，电路的总电阻\nR=[图]，\n则由电阻的串联可得，滑动变阻器的最大阻值为\n$R2=R-R1=$[图]-[图]$=$[图]，\n故选BCD。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.001.png",
+      "local": "images/dc/dc1cd80043daac464806ce21b229e725778a9edb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.002.png",
+      "local": "images/06/066e126d498edf0a97ef823341360e9bae399b47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.003.png",
+      "local": "images/6d/6d5a9321d59200b8379ad3777f90b56c60a7b682.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.004.png",
+      "local": "images/63/63a80bc7519614352c73809d6f26e070f3d818fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_ST/SYS202006060606021806303221_ST.005.png",
+      "local": "images/f2/f2b67f8dafeac92d1e5658f7a9f60fb32329631a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.001.png",
+      "local": "images/d6/d6b0bd28f1a902b344011b52f2e80ebcbd48a2dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.002.png",
+      "local": "images/5f/5f96cd4c3a3ac6db2181f1008d9fc87ca4f7d64f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.003.png",
+      "local": "images/c5/c54c1058ee3e1687f6a3f1492c45b8aedfc78198.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.004.png",
+      "local": "images/a1/a1e938c5e7ded5753fdbc239a6f1bcfd4bb5f298.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.005.png",
+      "local": "images/7f/7fb3cdaeb3a5c9baaca678a52640b019edb37a15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/06/06/06/7f08eb35/SYS202006060606021806303221_DA/SYS202006060606021806303221_DA.006.png",
+      "local": "images/f3/f337d1efa8f46fb370255373559fdea9236b2de1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_16334ec4ee662d32540b3276ed807b18",
+  "textHash": "2dcca871a24b915e6e72",
+  "crawledAt": "2026-12-12T09:12:23.783Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "6452ad96f7b05207998dafb5aba76ea0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2004-2005学年北京市昌平区九年级（上）期末物理试卷（解析版）",
+  "year": "2004",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "现有两个电热水壶，甲壶的规格为“$110\\,\\mathrm{V}$，$500\\,\\mathrm{W}$”，乙壶的规格为“$110\\,\\mathrm{V}$，$100\\,\\mathrm{W}$”，都不能单独接在我国的家庭电路中使用，某同学想，既然两个用电器的额定电压均为$110\\,\\mathrm{V}$，那么把它们串联起来再接到家庭电路中就可以使用了．<br>（1）这个办法是否可行？通过计算说明为什么？<br>（2）如果在家庭电路中要单独正常使用“$110\\,\\mathrm{V}$，$500\\,\\mathrm{W}$”的甲电热水壶，应该怎么办？<br>（计算过程中的结果保留小数点后一位）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）先分别计算出两个电热水壶的电阻，串联起来后求出此时电路电流，再分别计算两电热水壶的电压，进行比较．<br>（2）电热水壶的额定电压低于家庭电路的电压，因此要做降压处理，可通过串联定值电阻来分担多余的电压或用变压器降压．<br><em>解答：</em>解：（1）∵P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/0.png\"><br>∴两只电热壶的电阻分别为$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/2.png\">$=24.2\\,\\mathrm{\\Omega }$，<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/4.png\">$=121\\,\\mathrm{\\Omega }$．<br>两只电壶串联在$220\\,\\mathrm{V}$电路中，通过的电流为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/6.png\">$\\approx 1.5\\,\\mathrm{A}$，<br>甲壶两端实际电压为$U_{1}=IR_{1}=1.5\\,\\mathrm{A}\\times 24.2\\,\\mathrm{\\Omega }=36.3\\,\\mathrm{V}$，<br>乙壶两端实际电压为$U_{2}=IR_{2}=1.5\\,\\mathrm{A}\\times 121\\,\\mathrm{\\Omega }=181.5\\,\\mathrm{V}$<br>两只电热壶两端电压都不等于额定电压，<br>∴办法不可行．<br>（2）可采取串联分压或降压的方式来达到目的；<br>利用串联电阻分压时，串联电阻应分得的电压为：$U_{\\text{串}}=U_{\\text{总}}-U=220\\,\\mathrm{V}-110\\,\\mathrm{V}=110\\,\\mathrm{V}$，与提供的电热水壶的额定电压相同；<br>根据串联分压原理知：此时应串联一个和该电热水壶阻值相同的电阻，即$R=24.2\\,\\mathrm{\\Omega }$．<br>答：（1）方法不可行；<br>（2）串联一只电阻为$24.2\\,\\mathrm{\\Omega }$的电阻或用变压器降压到$110\\,\\mathrm{V}$．<br><em>点评：</em>本题考查已知额定电压和额定功率求电阻的问题，还考查知道电源电压和总电阻求电流的问题，关键是考查串联分压．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "现有两个电热水壶，甲壶的规格为“$110\\,\\mathrm{V}$，$500\\,\\mathrm{W}$”，乙壶的规格为“$110\\,\\mathrm{V}$，$100\\,\\mathrm{W}$”，都不能单独接在我国的家庭电路中使用，某同学想，既然两个用电器的额定电压均为$110\\,\\mathrm{V}$，那么把它们串联起来再接到家庭电路中就可以使用了．\n（1）这个办法是否可行？通过计算说明为什么？\n（2）如果在家庭电路中要单独正常使用“$110\\,\\mathrm{V}$，$500\\,\\mathrm{W}$”的甲电热水壶，应该怎么办？\n（计算过程中的结果保留小数点后一位）",
+  "answerText": "分析：（1）先分别计算出两个电热水壶的电阻，串联起来后求出此时电路电流，再分别计算两电热水壶的电压，进行比较．\n（2）电热水壶的额定电压低于家庭电路的电压，因此要做降压处理，可通过串联定值电阻来分担多余的电压或用变压器降压．\n解答：解：（1）∵P=[图]\n∴两只电热壶的电阻分别为$R_{1}=$[图]$=$[图]$=24.2\\,\\mathrm{\\Omega }$，\n$R_{2}=$[图]$=$[图]$=121\\,\\mathrm{\\Omega }$．\n两只电壶串联在$220\\,\\mathrm{V}$电路中，通过的电流为I=[图]$=$[图]$\\approx 1.5\\,\\mathrm{A}$，\n甲壶两端实际电压为$U_{1}=IR_{1}=1.5\\,\\mathrm{A}\\times 24.2\\,\\mathrm{\\Omega }=36.3\\,\\mathrm{V}$，\n乙壶两端实际电压为$U_{2}=IR_{2}=1.5\\,\\mathrm{A}\\times 121\\,\\mathrm{\\Omega }=181.5\\,\\mathrm{V}$\n两只电热壶两端电压都不等于额定电压，\n∴办法不可行．\n（2）可采取串联分压或降压的方式来达到目的；\n利用串联电阻分压时，串联电阻应分得的电压为：$U_{\\text{串}}=U_{\\text{总}}-U=220\\,\\mathrm{V}-110\\,\\mathrm{V}=110\\,\\mathrm{V}$，与提供的电热水壶的额定电压相同；\n根据串联分压原理知：此时应串联一个和该电热水壶阻值相同的电阻，即$R=24.2\\,\\mathrm{\\Omega }$．\n答：（1）方法不可行；\n（2）串联一只电阻为$24.2\\,\\mathrm{\\Omega }$的电阻或用变压器降压到$110\\,\\mathrm{V}$．\n点评：本题考查已知额定电压和额定功率求电阻的问题，还考查知道电源电压和总电阻求电流的问题，关键是考查串联分压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/0.png",
+      "local": "images/62/621a759eb5af25598419a621a71238aed0621ac3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/1.png",
+      "local": "images/1e/1ec5e929243d34036b8befaf955f2009bd595177.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/2.png",
+      "local": "images/da/da967813c6484091dd7492ddc3c08ea793af50d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/3.png",
+      "local": "images/75/759beb19fd9801ff9a02b762679847a1bd77c9c7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/4.png",
+      "local": "images/d3/d3586ab4c07eeb17310e8cbb90b1b7bdeac37bd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/5.png",
+      "local": "images/5b/5bfb308b501b4b30ba471b98954b43ae49d493c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676048_DA/6.png",
+      "local": "images/01/0181c23d6d0a6bb8bc11c189f713ef8d64bc7002.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6452ad96f7b05207998dafb5aba76ea0",
+  "textHash": "121ed4c7d6a47c3d27ec",
+  "crawledAt": "2026-12-12T10:03:47.168Z"
+}

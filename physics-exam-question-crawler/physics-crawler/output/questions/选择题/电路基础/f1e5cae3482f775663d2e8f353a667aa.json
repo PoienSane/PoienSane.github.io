@@ -1,0 +1,33 @@
+{
+  "id": "f1e5cae3482f775663d2e8f353a667aa",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201101/8/16a893d5.png\">如图所示电路，电源电压保持不变，当闭合开关S、断开$\\mathrm{S_{1}}$时，电流表的示数为$0.2\\,\\mathrm{A}$，电阻$\\mathrm{R_{2}}$消耗的电功率为$1.2\\,\\mathrm{W}$；当闭合S、$\\mathrm{S_{1}}$时，电压表的示数为$10\\,\\mathrm{V}$，则以下说法不正确的是（ ）</p> <table><tbody><tr><td>A、闭合开关$\\mathrm{S_{1}}$后，电流表示数将变小</td><td>B、电源电压为$10\\,\\mathrm{V}$</td><td>C、电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$</td><td>D、电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>首先根据两个开关都闭合时，由于$\\mathrm{R_{2}}$被短路，可得出电源电压的值；再根据$\\mathrm{S_{1}}$断开时，两个电阻串联，由电流中的电流和$\\mathrm{R_{2}}$的电功率可求出$\\mathrm{R_{2}}$值；最后由总电压和电流求出两个电阻串联的总电阻，就可得出$\\mathrm{R_{1}}$的阻值．<br>而对于电流表示数的变化，根据$\\mathrm{S_{1}}$闭合前后电路中总电阻的变化，由欧姆定律可以判断．</p><p><em>解答：</em>解：当闭合开关S、$\\mathrm{S_{1}}$时，$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$，此时电压表测的是电源电压，所以电源电压$U=10\\,\\mathrm{V}$．<br>当闭合开关S、断开$\\mathrm{S_{1}}$时，电路由$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联而成，<br>因为$\\mathrm{R_{2}}$消耗的电功率$P_{2}=I^{2}R_{2}=1.2\\,\\mathrm{W}$，所以$R_{2}=$<table><tbody><tr><td>P2</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.2\\,\\mathrm{W}$</td></tr><tr><td>($0.2\\,\\mathrm{A})2$</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$，<br>又因为电路总电阻$R_{\\text{总}}=$<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$10\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=50\\,\\mathrm{\\Omega }$，所以$R_{1}=R_{\\text{总}}-R_{2}=50\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，<br>因为开关$\\mathrm{S_{1}}$闭合后，电路由$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联变成了只有$\\mathrm{R_{1}}$，电路中的总电阻减小，由I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可知电流变大，即电流表示数变大．<br>故选A．</p><p><em>点评：</em>该题考查了由形状控制电路的变化和欧姆定律、电功率的有关计算，解答该题的关键是先找出电源电压，然后由电功率求出$\\mathrm{R_{2}}$，既而就可以得出所有的量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，电源电压保持不变，当闭合开关S、断开$\\mathrm{S_{1}}$时，电流表的示数为$0.2\\,\\mathrm{A}$，电阻$\\mathrm{R_{2}}$消耗的电功率为$1.2\\,\\mathrm{W}$；当闭合S、$\\mathrm{S_{1}}$时，电压表的示数为$10\\,\\mathrm{V}$，则以下说法不正确的是（ ）\n A、闭合开关$\\mathrm{S_{1}}$后，电流表示数将变小 | B、电源电压为$10\\,\\mathrm{V}$ | C、电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$ | D、电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$ |",
+  "answerText": "分析：首先根据两个开关都闭合时，由于$\\mathrm{R_{2}}$被短路，可得出电源电压的值；再根据$\\mathrm{S_{1}}$断开时，两个电阻串联，由电流中的电流和$\\mathrm{R_{2}}$的电功率可求出$\\mathrm{R_{2}}$值；最后由总电压和电流求出两个电阻串联的总电阻，就可得出$\\mathrm{R_{1}}$的阻值．\n而对于电流表示数的变化，根据$\\mathrm{S_{1}}$闭合前后电路中总电阻的变化，由欧姆定律可以判断．\n解答：解：当闭合开关S、$\\mathrm{S_{1}}$时，$\\mathrm{R_{2}}$被短路，电路中只有$\\mathrm{R_{1}}$，此时电压表测的是电源电压，所以电源电压$U=10\\,\\mathrm{V}$．\n当闭合开关S、断开$\\mathrm{S_{1}}$时，电路由$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联而成，\n因为$\\mathrm{R_{2}}$消耗的电功率$P_{2}=I^{2}R_{2}=1.2\\,\\mathrm{W}$，所以$R_{2}=$P2 | \nI2 | \n$=$$1.2\\,\\mathrm{W}$ | \n($0.2\\,\\mathrm{A})2$ | \n$=30\\,\\mathrm{\\Omega }$，\n又因为电路总电阻$R_{\\text{总}}=$U | \nI | \n$=$$10\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=50\\,\\mathrm{\\Omega }$，所以$R_{1}=R_{\\text{总}}-R_{2}=50\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$，\n因为开关$\\mathrm{S_{1}}$闭合后，电路由$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$串联变成了只有$\\mathrm{R_{1}}$，电路中的总电阻减小，由I=U | \nR | \n可知电流变大，即电流表示数变大．\n故选A．\n点评：该题考查了由形状控制电路的变化和欧姆定律、电功率的有关计算，解答该题的关键是先找出电源电压，然后由电功率求出$\\mathrm{R_{2}}$，既而就可以得出所有的量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201101/8/16a893d5.png",
+      "local": "images/6b/6bf8c7849c7b4b35a498a85ff74a8de9ddb22e8a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1e5cae3482f775663d2e8f353a667aa",
+  "textHash": "283d2d5834f86bad6efc",
+  "crawledAt": "2026-12-12T09:38:58.972Z"
+}

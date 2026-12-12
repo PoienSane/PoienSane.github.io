@@ -1,0 +1,33 @@
+{
+  "id": "572d108405cf537b9fecc768c8cae2ac",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "力与运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/56/9500e90c.png\">如图所示，动滑轮的重力为50牛顿，绳重和摩擦不计，人对绳子的拉力是260牛顿，则物重是多少？若绳子自由端向下移动3米，则物体被提高多少米？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>分析滑轮组的结构，看出承担物重的绳子股数$n=3$．<br>知道动滑轮重和拉力大小，绳重和摩擦不计，利用F=<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>（$G_{\\text{物}}+G_{\\text{轮}}$）求物体重；<br>知道绳子自由端向下移动的距离s，利用$s=3\\,\\mathrm{h}$求物体被提升的高度．</p><p><em>解答：</em>解：由图知，$n=3$，<br>∵绳重和摩擦不计，<br>∴F=<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>（$G_{\\text{物}}+G_{\\text{轮}}$），即：$260\\,\\mathrm{N}=$<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>（$G_{\\text{物}}+50\\,\\mathrm{N}$），<br>∴$G_{\\text{物}}=730\\,\\mathrm{N}$；<br>∵$s=3\\,\\mathrm{h}$，<br>∴h=<table><tbody><tr><td>s</td></tr><tr><td>3</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{m}$</td></tr><tr><td>3</td></tr></tbody></table>$=1\\,\\mathrm{m}$．<br>答：人对绳子的拉力是260牛顿，则物重是$730\\,\\mathrm{N}$；若绳子自由端向下移动3米，则物体被提高$1\\,\\mathrm{m}$．</p><p><em>点评：</em>本题考查了使用滑轮组拉力的计算，本题关键：一是确定承担物重的绳子股数（直接从动滑轮上引出的绳子股数），二是利用好绳重和摩擦不计时，拉力F=<table><tbody><tr><td>1</td></tr><tr><td>3</td></tr></tbody></table>（$G_{\\text{物}}+G_{\\text{轮}}$）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，动滑轮的重力为50牛顿，绳重和摩擦不计，人对绳子的拉力是260牛顿，则物重是多少？若绳子自由端向下移动3米，则物体被提高多少米？",
+  "answerText": "分析：分析滑轮组的结构，看出承担物重的绳子股数$n=3$．\n知道动滑轮重和拉力大小，绳重和摩擦不计，利用F=1 | \n3 | \n（$G_{\\text{物}}+G_{\\text{轮}}$）求物体重；\n知道绳子自由端向下移动的距离s，利用$s=3\\,\\mathrm{h}$求物体被提升的高度．\n解答：解：由图知，$n=3$，\n∵绳重和摩擦不计，\n∴F=1 | \n3 | \n（$G_{\\text{物}}+G_{\\text{轮}}$），即：$260\\,\\mathrm{N}=$1 | \n3 | \n（$G_{\\text{物}}+50\\,\\mathrm{N}$），\n∴$G_{\\text{物}}=730\\,\\mathrm{N}$；\n∵$s=3\\,\\mathrm{h}$，\n∴h=s | \n3 | \n$=$$3\\,\\mathrm{m}$ | \n3 | \n$=1\\,\\mathrm{m}$．\n答：人对绳子的拉力是260牛顿，则物重是$730\\,\\mathrm{N}$；若绳子自由端向下移动3米，则物体被提高$1\\,\\mathrm{m}$．\n点评：本题考查了使用滑轮组拉力的计算，本题关键：一是确定承担物重的绳子股数（直接从动滑轮上引出的绳子股数），二是利用好绳重和摩擦不计时，拉力F=1 | \n3 | \n（$G_{\\text{物}}+G_{\\text{轮}}$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/56/9500e90c.png",
+      "local": "images/76/763f4ca41f79e8c3aa132a6c1108248080d36092.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_572d108405cf537b9fecc768c8cae2ac",
+  "textHash": "1af3c15a8519eaa306af",
+  "crawledAt": "2026-12-12T10:04:50.924Z"
+}

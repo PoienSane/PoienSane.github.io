@@ -1,0 +1,77 @@
+{
+  "id": "47a234ed989b772b18d953fa33362324",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b85f1fbfb.png\">一场大雪造成一些民房垮塌，小明想知道屋顶的雪到底有多重，他找来器材进行了测量：<br>（1）用弹簧测力计测出空杯重力为$0.2\\,\\mathrm{N}$，将杯子里装满水，用弹簧测力计测出总重如图所示，杯子的容积多大？<br>（2）将杯子里装满雪的样品，用弹簧测力计测出总重为$1\\,\\mathrm{N}$，雪的样品密度多大？<br>（3）屋顶面积为$100\\,\\mathrm{m^{2}}$，雪的厚度为$30\\,\\mathrm{cm}$，则屋顶雪的重力多大？雪对屋顶的压强多大？（g取$10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "<em></em>解：<br>（1）弹簧测力计的分度值为$0.2\\,\\mathrm{N}$，示数为$2.2\\,\\mathrm{N}$，<br>杯子里装满水时水的质量$m_{\\text{水}}=2.2\\,\\mathrm{N}-0.2\\,\\mathrm{N}=2\\,\\mathrm{N}$，<br>根据$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">和$G=mg$可得：<br>$V_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19293.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/287885.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207341.png\">$=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>所以杯子的容积为$V=V_{\\text{水}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>（2）杯子里装满雪时，雪的重力：<br>$G_{\\text{雪}}=1\\,\\mathrm{N}-0.2\\,\\mathrm{N}=0.8\\,\\mathrm{N}$，<br>雪的体积：<br>$V_{\\text{雪}}=V=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，<br>雪的密度：<br>$\\rho _{\\text{雪}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/234817.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510867.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510868.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510869.png\">$=0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）屋顶雪的体积为：<br>$V_{\\text{雪}}$′$=100\\,\\mathrm{m^{2}}\\times 0.3\\,\\mathrm{m}=30\\,\\mathrm{m^{3}}$，<br>屋顶雪的重力：<br>$G_{\\text{雪}}$′$=m_{\\text{雪}}$′$g=V_{\\text{雪}}\\times \\rho _{\\text{雪}}\\,\\mathrm{g}=30\\,\\mathrm{m^{3}}\\times 0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}=1.2\\times 10^{5}\\,\\mathrm{N}$，<br>雪对屋顶的压强：<br>p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510870.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510871.png\">$=1200\\,\\mathrm{Pa}$．<br>答：（1）杯子的容积为$2\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>（2）雪的样品密度为$0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）屋顶雪的重力为$1.2\\times 10^{5}\\,\\mathrm{N}$，雪对屋顶的压强为$1200\\,\\mathrm{Pa}$．<br>分析：（1）根据弹簧测力计的分度值读出示数，然后减掉空杯重力即为杯子里装满水时水的质量，根据密度公式和重力公式即可求出的体积也就是杯子的容积；<br>（2）弹簧测力计测出总重减掉空杯重力即为雪的重力，雪的体积和杯子的容积相等，然后利用密度公式求出雪的密度；<br>（3）先求出屋顶雪的体积，再根据密度公式求出雪的质量，利用重力公式求出屋顶雪的重力即为对屋顶的压力，然后利用压强公式求出雪对屋顶的压强．<br>点评：本题主要考查密度公式的应用和压强的计算、弹簧测力计的读数与使用、重力的计算等知识点，难度不大，但是步骤较多，比较繁琐，在计算时还要注意同一单位．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]一场大雪造成一些民房垮塌，小明想知道屋顶的雪到底有多重，他找来器材进行了测量：\n（1）用弹簧测力计测出空杯重力为$0.2\\,\\mathrm{N}$，将杯子里装满水，用弹簧测力计测出总重如图所示，杯子的容积多大？\n（2）将杯子里装满雪的样品，用弹簧测力计测出总重为$1\\,\\mathrm{N}$，雪的样品密度多大？\n（3）屋顶面积为$100\\,\\mathrm{m^{2}}$，雪的厚度为$30\\,\\mathrm{cm}$，则屋顶雪的重力多大？雪对屋顶的压强多大？（g取$10\\,\\mathrm{N/kg}$）",
+  "answerText": "解：\n（1）弹簧测力计的分度值为$0.2\\,\\mathrm{N}$，示数为$2.2\\,\\mathrm{N}$，\n杯子里装满水时水的质量$m_{\\text{水}}=2.2\\,\\mathrm{N}-0.2\\,\\mathrm{N}=2\\,\\mathrm{N}$，\n根据$\\rho =$[图]和$G=mg$可得：\n$V_{\\text{水}}=$[图]$=$[图]$=$[图]$=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n所以杯子的容积为$V=V_{\\text{水}}=2\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n（2）杯子里装满雪时，雪的重力：\n$G_{\\text{雪}}=1\\,\\mathrm{N}-0.2\\,\\mathrm{N}=0.8\\,\\mathrm{N}$，\n雪的体积：\n$V_{\\text{雪}}=V=2\\times 10^{-4}\\,\\mathrm{m^{3}}$，\n雪的密度：\n$\\rho _{\\text{雪}}=$[图]$=$[图]$=$[图]$=$[图]$=0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）屋顶雪的体积为：\n$V_{\\text{雪}}$′$=100\\,\\mathrm{m^{2}}\\times 0.3\\,\\mathrm{m}=30\\,\\mathrm{m^{3}}$，\n屋顶雪的重力：\n$G_{\\text{雪}}$′$=m_{\\text{雪}}$′$g=V_{\\text{雪}}\\times \\rho _{\\text{雪}}\\,\\mathrm{g}=30\\,\\mathrm{m^{3}}\\times 0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}=1.2\\times 10^{5}\\,\\mathrm{N}$，\n雪对屋顶的压强：\np=[图]$=$[图]$=$[图]$=1200\\,\\mathrm{Pa}$．\n答：（1）杯子的容积为$2\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n（2）雪的样品密度为$0.4\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）屋顶雪的重力为$1.2\\times 10^{5}\\,\\mathrm{N}$，雪对屋顶的压强为$1200\\,\\mathrm{Pa}$．\n分析：（1）根据弹簧测力计的分度值读出示数，然后减掉空杯重力即为杯子里装满水时水的质量，根据密度公式和重力公式即可求出的体积也就是杯子的容积；\n（2）弹簧测力计测出总重减掉空杯重力即为雪的重力，雪的体积和杯子的容积相等，然后利用密度公式求出雪的密度；\n（3）先求出屋顶雪的体积，再根据密度公式求出雪的质量，利用重力公式求出屋顶雪的重力即为对屋顶的压力，然后利用压强公式求出雪对屋顶的压强．\n点评：本题主要考查密度公式的应用和压强的计算、弹簧测力计的读数与使用、重力的计算等知识点，难度不大，但是步骤较多，比较繁琐，在计算时还要注意同一单位．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b85f1fbfb.png",
+      "local": "images/93/933f7f4fee63c6df8bf8adea83e8d337e3a2f23a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19293.png",
+      "local": "images/7a/7a4470761000f1d26eeedaf31ef8321e61705003.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/287885.png",
+      "local": "images/d6/d6dac071aedda22ed9193135a2c575f0b7cba104.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207341.png",
+      "local": "images/7c/7ce15b0174dbbac927603560c5b46e183aa8d2d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/234817.png",
+      "local": "images/88/88534ea3c7017cedc77329f23c3be850cfc11c5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510867.png",
+      "local": "images/17/17f97a45c972ad9d1a3443990ac7f37da5fa29b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510868.png",
+      "local": "images/7a/7a09b57ab8a6f03205b11d9eb282a7b98802e990.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510869.png",
+      "local": "images/39/39a0f29ff4a2b9f8f8640bbf345c7c1641d6bd46.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510870.png",
+      "local": "images/48/482b88e6287e168254a19a0a5e674ea612f3c194.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510871.png",
+      "local": "images/e5/e532a550c6bb7210016d4f974321be64d0adb7d8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_47a234ed989b772b18d953fa33362324",
+  "textHash": "e72f788365c626b62931",
+  "crawledAt": "2026-12-12T09:48:20.550Z"
+}

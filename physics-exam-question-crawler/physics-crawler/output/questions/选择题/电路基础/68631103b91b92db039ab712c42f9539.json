@@ -1,0 +1,33 @@
+{
+  "id": "68631103b91b92db039ab712c42f9539",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>根据所学知识完成题目： </p></strong><p>（1）如图所示电路中，电流表A1、A2、A3的示数分别为I1、I2、I3 ， 它们的大小关系是_______.</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/15/09/536c7ba0/SYS201905150904460930121964_ST/SYS201905150904460930121964_ST.001.png\" width=\"141\" height=\"139\"></p><p>A. I1 $=I2$ $=I3$ B. I1 &gt;I2 $=I3$ C. I1 &gt;I2 &gt;I3 D. I1 &gt;I3 &gt;I2</p><p>（2）闭合开关S，三盏灯都能发光，若L2发生断路，则L1和L3 ________（选填“能”或“不能”）继续发光.</p>",
+  "options": [],
+  "answer": "D 能",
+  "analysis": "【解析】</p><p>(1)由电路图看出,三个灯泡为并联关系,L1与A2串联,表A2测的是L1的电流;而L1与L2并联后电流流经A3,表A3测得是灯L1、L2的电流之和;A1测量的是三个灯泡的总电流,故可判：I1&gt;I3&gt;I2.故选D.(2)三个电灯是并联;一盏灯灯丝烧断后,其它两盏灯仍然发光,因此若L2发生断路,则L1和L3能继续发光。</p>",
+  "answerIsImage": false,
+  "stemText": "根据所学知识完成题目： \n（1）如图所示电路中，电流表A1、A2、A3的示数分别为I1、I2、I3 ， 它们的大小关系是_______.\n[图]\nA. I1 $=I2$ $=I3$ B. I1 >I2 $=I3$ C. I1 >I2 >I3 D. I1 >I3 >I2\n（2）闭合开关S，三盏灯都能发光，若L2发生断路，则L1和L3 ________（选填“能”或“不能”）继续发光.",
+  "answerText": "D 能 【解析】\n(1)由电路图看出,三个灯泡为并联关系,L1与A2串联,表A2测的是L1的电流;而L1与L2并联后电流流经A3,表A3测得是灯L1、L2的电流之和;A1测量的是三个灯泡的总电流,故可判：I1>I3>I2.故选D.(2)三个电灯是并联;一盏灯灯丝烧断后,其它两盏灯仍然发光,因此若L2发生断路,则L1和L3能继续发光。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/15/09/536c7ba0/SYS201905150904460930121964_ST/SYS201905150904460930121964_ST.001.png",
+      "local": "images/84/847d0c2d7ac926667b79d966c94602d729c0b148.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_68631103b91b92db039ab712c42f9539",
+  "textHash": "1cdcab9f24de04e66746",
+  "crawledAt": "2026-12-12T09:24:15.640Z"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "03b30314fa414dbc814f8dcb0e97737c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>水平地面上有底面积为300 cm2、不计质量的薄壁盛水柱形容器A内有质量为400 g、边长为10 cm、质量分布均匀的正方体物块B，通过一根长10 cm的细线与容器底部相连，此时水面距容器底30 cm(如图)，计算可得出</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_ST/SYS201906250809282120397717_ST.001.png\" width=\"132\" height=\"102\"></p><p>A. 绳子受到的拉力为$10\\,\\mathrm{N}$</p><p>B. 容器对水平地面的压力是$94\\,\\mathrm{N}$</p><p>C. 剪断绳子，待物块静止后水平地面受到的压力变化了$6\\,\\mathrm{N}$</p><p>D. 剪断绳子，待物块静止后水对容器底的压强变化了200 Pa</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>物体在水中受到三个力的作用，即重力、浮力和绳子的拉力，由平衡条件计算绳子受到的拉力；</p><p>容器对水平地面的压力等于容器、水、木块的重力之和；</p><p>根据漂浮时浮力与重力的关系计算木块受到的浮力，然后根据<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.001.png\" width=\"103\" height=\"22\" class=\"math-img\">计算木块排开水的体积，最后根据V排 的变化得出水深度的变化，从而可得压强的变化即可。</p><p>根据题意知道，木块浸没在水中，受到重力、浮力和绳子的拉力，木块B的重力是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.002.png\" width=\"255\" height=\"22\">，物体浸没时受到的浮力是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.003.png\" width=\"557\" height=\"26\">，所以，绳子的拉力是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.004.png\" width=\"223\" height=\"22\">，故A错误；</p><p>容器内水的体积是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.005.png\" width=\"476\" height=\"23\">，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.006.png\" width=\"43\" height=\"33\" class=\"math-img\">知道，水的质量是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.007.png\" width=\"365\" height=\"26\">，由于不计质量的薄壁盛水柱形容器，所以，容器对水平地面的压力是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.008.png\" width=\"420\" height=\"24\">，故B错误；绳子断和断之前，容器对桌面的压力不变，故C错误；</p><p>剪断绳子，待物块B静止后会漂浮，又因为物块B的重力是GB $=4\\,\\mathrm{N}$，所以，物块B受到的浮力是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.009.png\" width=\"98\" height=\"26\" class=\"math-img\">，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.001.png\" width=\"103\" height=\"22\" class=\"math-img\">知道，木块漂浮时排开水的体积是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.010.png\" width=\"348\" height=\"41\">，所以，液面下降的深度是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.011.png\" width=\"304\" height=\"39\">，故水对容器底的压强变化量是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.012.png\" width=\"436\" height=\"26\">a，故D正确，故选D。</p>",
+  "answerIsImage": false,
+  "stemText": "水平地面上有底面积为300 cm2、不计质量的薄壁盛水柱形容器A内有质量为400 g、边长为10 cm、质量分布均匀的正方体物块B，通过一根长10 cm的细线与容器底部相连，此时水面距容器底30 cm(如图)，计算可得出\n[图]\nA. 绳子受到的拉力为$10\\,\\mathrm{N}$\nB. 容器对水平地面的压力是$94\\,\\mathrm{N}$\nC. 剪断绳子，待物块静止后水平地面受到的压力变化了$6\\,\\mathrm{N}$\nD. 剪断绳子，待物块静止后水对容器底的压强变化了200 Pa",
+  "answerText": "D 【解析】\n物体在水中受到三个力的作用，即重力、浮力和绳子的拉力，由平衡条件计算绳子受到的拉力；\n容器对水平地面的压力等于容器、水、木块的重力之和；\n根据漂浮时浮力与重力的关系计算木块受到的浮力，然后根据[图]计算木块排开水的体积，最后根据V排 的变化得出水深度的变化，从而可得压强的变化即可。\n根据题意知道，木块浸没在水中，受到重力、浮力和绳子的拉力，木块B的重力是：[图]，物体浸没时受到的浮力是：[图]，所以，绳子的拉力是：[图]，故A错误；\n容器内水的体积是：[图]，由[图]知道，水的质量是：[图]，由于不计质量的薄壁盛水柱形容器，所以，容器对水平地面的压力是：[图]，故B错误；绳子断和断之前，容器对桌面的压力不变，故C错误；\n剪断绳子，待物块B静止后会漂浮，又因为物块B的重力是GB $=4\\,\\mathrm{N}$，所以，物块B受到的浮力是：[图]，由[图]知道，木块漂浮时排开水的体积是：[图]，所以，液面下降的深度是：[图]，故水对容器底的压强变化量是：[图]a，故D正确，故选D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_ST/SYS201906250809282120397717_ST.001.png",
+      "local": "images/0f/0fb3f505e0eb0d19933aa79ada0d3aa507cfca70.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.001.png",
+      "local": "images/e2/e2b268fb81d4e9a33981e2f9a09fa8f731a6740c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.002.png",
+      "local": "images/0d/0da240edd16f761c64926a95430cb0bfa47be82e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.003.png",
+      "local": "images/e6/e6c963dc7f6c848a4809669808452a773cbe8cc5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.004.png",
+      "local": "images/38/381df876c436b73bd35f7e3dfe9f27ba688619c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.005.png",
+      "local": "images/e9/e99dcb4b76b2d3c7aa79151d58b2346d22078d76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.006.png",
+      "local": "images/82/8210a9c0c7fc4a5f9ab52158c67ba8fe0b1bce53.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.007.png",
+      "local": "images/b7/b7702540ae6c91ee794788938e603bd0bb50cd6a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.008.png",
+      "local": "images/a4/a4e65c33dd5b38ac5a63a5102c50fa01679fe255.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.009.png",
+      "local": "images/66/6617a707e7904b14e80311af9d4ce38b01ccb742.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.010.png",
+      "local": "images/f7/f75c3870ebcb727b7d715fe4a401d38e374b7e49.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.011.png",
+      "local": "images/c8/c802508af705bfea291fd11d779a8a6edccf754a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809282120397717_DA/SYS201906250809282120397717_DA.012.png",
+      "local": "images/ad/adfecbd8f3aa90092144cef2401c81e9e9b69d96.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_03b30314fa414dbc814f8dcb0e97737c",
+  "textHash": "aee17376a6c2672d0cd0",
+  "crawledAt": "2026-12-12T09:23:00.976Z"
+}

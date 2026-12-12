@@ -1,0 +1,33 @@
+{
+  "id": "2a445b929b248951af03e34694d86d1e",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "为防止湿手板开关造成触电事故，小宇同学为家中的灯暖型浴霸（冬季家庭洗浴时取暖时用的电器）设计了一个温度自动控制装置，如图甲所示．其中半导体材料制成的热敏电阻阻值$\\mathrm{R_{1}}$随温度变化的曲线如图乙所示．已知继电器线圈电阻$\\mathrm{R_{2}}$为$20\\,\\mathrm{\\Omega }$，电源的电压$\\mathrm{U_{0}}$恒为$12\\,\\mathrm{V}$．浴霸共安装有4只“$220\\,\\mathrm{V}$ $250\\,\\mathrm{W}$”的灯泡，当继电器线圈中的电流大于或等于$50\\,\\mathrm{mA}$时，继电器的衔铁被吸合，浴霸电路断开；当线圈中的电流小于或等于$40\\,\\mathrm{mA}$时，继电器的衔铁被释放，浴霸电路闭合．求：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/93/e3df6713.png\"><br>（1）浴霸电路闭合时，通过浴霸的总电流．<br>（2）若将此装置放在浴室内，浴室内的温度可控制在什么范围？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当浴霸电路闭合时，电路中四只电灯并联，知道每只灯的电功率，求出总电功率，再利用$P=UI$求通过浴霸的总电流；<br>（2）取临界情况，当电流为$50\\,\\mathrm{mA}$时和当电流等于$40\\,\\mathrm{mA}$时，知道电源电压$\\mathrm{U_{0}}$，分别求出总电阻，利用串联电阻的特点求热敏电阻$\\mathrm{R_{1}}$的大小，对应图象找出温度值，从而得到浴室内温度的变化范围．</p><p><em>解答：</em>解：（1）当浴霸电路闭合时：<br>$P_{\\text{总}}=nP_{L}=250\\,\\mathrm{W}\\times 4=1000\\,\\mathrm{W}$，<br>通过浴霸的总电流：<br>I=<table><tbody><tr><td>P总</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$1000\\,\\mathrm{W}$</td></tr><tr><td>$220\\,\\mathrm{V}$</td></tr></tbody></table>$\\approx 4.5\\,\\mathrm{A}$；<br>（2）取临界情况，当电流为$I=50\\,\\mathrm{mA}=0.05\\,\\mathrm{A}$时：<br>∵$R_{1}+R_{2}=$<table><tbody><tr><td>U0</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$0.05\\,\\mathrm{A}$</td></tr></tbody></table>$=240\\,\\mathrm{\\Omega }$，<br>∴$R_{1}=240\\,\\mathrm{\\Omega }-R_{2}=240\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$，由图可得对应的温度为$30^\\circ\\mathrm{C}$；-----①<br>当电流为I′$=40\\,\\mathrm{mA}=0.04\\,\\mathrm{A}$时：<br>∵$\\mathrm{R_{1}}$′+$R_{2}=$<table><tbody><tr><td>U0</td></tr><tr><td>I′</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$0.04\\,\\mathrm{A}$</td></tr></tbody></table>$=300\\,\\mathrm{\\Omega }$，<br>∴$\\mathrm{R_{1}}$′$=300\\,\\mathrm{\\Omega }-R_{2}=300\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=280\\,\\mathrm{\\Omega }$，由图可得对应的温度为$22^\\circ\\mathrm{C}$；------②<br>由①②可知室内温度可控制在$22^\\circ\\mathrm{C}$～$30^\\circ\\mathrm{C}$范围内．<br>答：（1）浴霸电路闭合时，通过浴霸的总电流约为$4.5\\,\\mathrm{A}$．<br>（2）若将此装置放在浴室内，浴室内的温度可控制在$22^\\circ\\mathrm{C}$～$30^\\circ\\mathrm{C}$范围内．</p><p><em>点评：</em>本题考查了电功率计算公式的应用、串联电路中欧姆定律的应用、电磁铁的应用，能从热敏电阻阻值$\\mathrm{R_{1}}$随温度变化图象上搜集到相关信息是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为防止湿手板开关造成触电事故，小宇同学为家中的灯暖型浴霸（冬季家庭洗浴时取暖时用的电器）设计了一个温度自动控制装置，如图甲所示．其中半导体材料制成的热敏电阻阻值$\\mathrm{R_{1}}$随温度变化的曲线如图乙所示．已知继电器线圈电阻$\\mathrm{R_{2}}$为$20\\,\\mathrm{\\Omega }$，电源的电压$\\mathrm{U_{0}}$恒为$12\\,\\mathrm{V}$．浴霸共安装有4只“$220\\,\\mathrm{V}$ $250\\,\\mathrm{W}$”的灯泡，当继电器线圈中的电流大于或等于$50\\,\\mathrm{mA}$时，继电器的衔铁被吸合，浴霸电路断开；当线圈中的电流小于或等于$40\\,\\mathrm{mA}$时，继电器的衔铁被释放，浴霸电路闭合．求：\n[图]\n（1）浴霸电路闭合时，通过浴霸的总电流．\n（2）若将此装置放在浴室内，浴室内的温度可控制在什么范围？",
+  "answerText": "分析：（1）当浴霸电路闭合时，电路中四只电灯并联，知道每只灯的电功率，求出总电功率，再利用$P=UI$求通过浴霸的总电流；\n（2）取临界情况，当电流为$50\\,\\mathrm{mA}$时和当电流等于$40\\,\\mathrm{mA}$时，知道电源电压$\\mathrm{U_{0}}$，分别求出总电阻，利用串联电阻的特点求热敏电阻$\\mathrm{R_{1}}$的大小，对应图象找出温度值，从而得到浴室内温度的变化范围．\n解答：解：（1）当浴霸电路闭合时：\n$P_{\\text{总}}=nP_{L}=250\\,\\mathrm{W}\\times 4=1000\\,\\mathrm{W}$，\n通过浴霸的总电流：\nI=P总 | \nU | \n$=$$1000\\,\\mathrm{W}$ | \n$220\\,\\mathrm{V}$ | \n$\\approx 4.5\\,\\mathrm{A}$；\n（2）取临界情况，当电流为$I=50\\,\\mathrm{mA}=0.05\\,\\mathrm{A}$时：\n∵$R_{1}+R_{2}=$U0 | \nI | \n$=$$12\\,\\mathrm{V}$ | \n$0.05\\,\\mathrm{A}$ | \n$=240\\,\\mathrm{\\Omega }$，\n∴$R_{1}=240\\,\\mathrm{\\Omega }-R_{2}=240\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=220\\,\\mathrm{\\Omega }$，由图可得对应的温度为$30^\\circ\\mathrm{C}$；-----①\n当电流为I′$=40\\,\\mathrm{mA}=0.04\\,\\mathrm{A}$时：\n∵$\\mathrm{R_{1}}$′+$R_{2}=$U0 | \nI′ | \n$=$$12\\,\\mathrm{V}$ | \n$0.04\\,\\mathrm{A}$ | \n$=300\\,\\mathrm{\\Omega }$，\n∴$\\mathrm{R_{1}}$′$=300\\,\\mathrm{\\Omega }-R_{2}=300\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=280\\,\\mathrm{\\Omega }$，由图可得对应的温度为$22^\\circ\\mathrm{C}$；------②\n由①②可知室内温度可控制在$22^\\circ\\mathrm{C}$～$30^\\circ\\mathrm{C}$范围内．\n答：（1）浴霸电路闭合时，通过浴霸的总电流约为$4.5\\,\\mathrm{A}$．\n（2）若将此装置放在浴室内，浴室内的温度可控制在$22^\\circ\\mathrm{C}$～$30^\\circ\\mathrm{C}$范围内．\n点评：本题考查了电功率计算公式的应用、串联电路中欧姆定律的应用、电磁铁的应用，能从热敏电阻阻值$\\mathrm{R_{1}}$随温度变化图象上搜集到相关信息是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/93/e3df6713.png",
+      "local": "images/2f/2f016a0269316e7d12ed30266f7c17507b66972a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2a445b929b248951af03e34694d86d1e",
+  "textHash": "e19de98bbeb6e676bf2f",
+  "crawledAt": "2026-12-12T08:52:08.788Z"
+}

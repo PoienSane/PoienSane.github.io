@@ -1,0 +1,33 @@
+{
+  "id": "083470d569c692b4a24779c66c7ec3ef",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201508/100/f1823352.png\">如图所示是一艘海事打捞船正在打捞一沉入海底的物体，乙图是钢绳将物体竖直向上匀速提起的简化示意图，物体从海底被提升到离开海面一定距离的整个过程中速度均保持$1\\,\\mathrm{m/s}$不变，从提升物体开始经过时间$120\\,\\mathrm{s}$后物体刚好全部出水，已知物体的体积$V=2\\,\\mathrm{m^{3}}$，密度$\\rho =3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，已知物体浸没在水中的上升过程中，钢绳提升物体的功率$P=40KW$，（忽略水的阻力和钢绳重量，海水的密度取$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）求：<br>（1）物体受到的重力；<br>（2）物体浸没时受到的浮力大小；<br>（3）物体浸没在水中的上升过程中，钢绳提升物体的拉力；<br>（4）物体全部离开水面后的上升过程中，钢绳提升物体的功率；<br>（5）打捞处海水对海底的压强．",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知物体的体积$V=2\\,\\mathrm{m^{3}}$，密度$\\rho =3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，可求得其质量，然后可知其重力；<br>（2）利用$F_{\\text{浮}}=\\rho gV_{\\text{排}}$求得其所受浮力；<br>（3）物体浸没在水中的上升过程中，钢绳提升物体的拉力$F=G-F_{\\text{浮}}$．<br>（4）根据物体浸没在水中的上升过程中，钢绳提升物体的功率$P=40KW$，和物体开始经过时间$120\\,\\mathrm{s}$后物体刚好全部出水，可求出整个过程中速度，当物体全部离开水面后的上升过程中，钢绳提升物体的拉力等于其重力，再利用$W=Fv$可求得物体全部离开水面后的上升过程中，钢绳提升物体的功率；<br>（5）已知物体开始经过时间$120\\,\\mathrm{s}$后物体刚好全部出水，根据求出的钢绳提升物体的速度，利用$s=vt$可求得打捞处距海底的距离，再利用$p=\\rho gh$可求得打捞处海水对海底的压强．</p><p><b>解答</b> 解：<br>（1）由$\\rho =\\frac{m}{V}$得物体的质量：<br>$m=\\rho V=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\,\\mathrm{m^{3}}=6\\times 10^{3}\\,\\mathrm{kg}$，<br>其重力$G=mg=6\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\times 10^{4}\\,\\mathrm{N}$；<br>（2）物体浸没在水中所受浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2\\,\\mathrm{m^{3}}=2\\times 10^{4}\\,\\mathrm{N}$，<br>（3）物体浸没在水中，钢绳提升物体的拉力：<br>$F=G-F_{\\text{浮}}=6\\times 10^{4}\\,\\mathrm{N}-2\\times 10^{4}\\,\\mathrm{N}=4\\times 10^{4}\\,\\mathrm{N}$，<br>（4）因为P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$，<br>即$4\\times 10^{4}\\,\\mathrm{W}=Fv$，<br>$4\\times 10^{4}\\,\\mathrm{W}=4\\times 10^{4}\\,\\mathrm{N}\\times v$，<br>解得：$v=1\\,\\mathrm{m/s}$，<br>因为物体从海底被提升到离开海面一定距离的整个过程中速度均保持不变，<br>所以物体全部离开水面后的上升过程中，钢绳提升物体的速度$v=1\\,\\mathrm{m/s}$．<br>因为当物体全部离开水面后的上升过程中，钢绳提升物体的拉力等于其重力，<br>所以钢绳提升物体的功率：$P=Gv=6\\times 10^{4}\\,\\mathrm{N}\\times 1\\,\\mathrm{m/s}=6\\times 10^{4}\\,\\mathrm{W}=60\\,\\mathrm{kW}$，<br>（5）由v=$\\frac{s}{t}$得打捞处距海底的距离：<br>$h=s=vt=1\\,\\mathrm{m/s}\\times 120\\,\\mathrm{s}=120\\,\\mathrm{m}$，<br>则打捞处海水对海底的压强：<br>$p=\\rho gh=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 120\\,\\mathrm{m}=1.2\\times 10^{6}\\,\\mathrm{Pa}$．<br>答：<br>（1）物体受到的重力为$6\\times 10^{4}\\,\\mathrm{N}$；<br>（2）物体浸没时受到的浮力大小为$2\\times 10^{4}\\,\\mathrm{N}$；<br>（3）物体浸没在水中的上升过程中，钢绳提升物体的拉力为$4\\times 10^{4}\\,\\mathrm{N}$；<br>（4）钢绳提升物体的功率为$60\\,\\mathrm{kW}$；<br>（5）打捞处海水对海底的压强为$1.2\\times 10^{6}\\,\\mathrm{Pa}$．</p><p><b>点评</b> 此题主要考查的是学生对速度、功、功率计算公式的理解和掌握，掌握功率变形公式P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$是解决此题的关键，属于难度较大的题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]如图所示是一艘海事打捞船正在打捞一沉入海底的物体，乙图是钢绳将物体竖直向上匀速提起的简化示意图，物体从海底被提升到离开海面一定距离的整个过程中速度均保持$1\\,\\mathrm{m/s}$不变，从提升物体开始经过时间$120\\,\\mathrm{s}$后物体刚好全部出水，已知物体的体积$V=2\\,\\mathrm{m^{3}}$，密度$\\rho =3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，已知物体浸没在水中的上升过程中，钢绳提升物体的功率$P=40KW$，（忽略水的阻力和钢绳重量，海水的密度取$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，g取$10\\,\\mathrm{N/kg}$）求：\n（1）物体受到的重力；\n（2）物体浸没时受到的浮力大小；\n（3）物体浸没在水中的上升过程中，钢绳提升物体的拉力；\n（4）物体全部离开水面后的上升过程中，钢绳提升物体的功率；\n（5）打捞处海水对海底的压强．",
+  "answerText": "分析 （1）已知物体的体积$V=2\\,\\mathrm{m^{3}}$，密度$\\rho =3\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，可求得其质量，然后可知其重力；\n（2）利用$F_{\\text{浮}}=\\rho gV_{\\text{排}}$求得其所受浮力；\n（3）物体浸没在水中的上升过程中，钢绳提升物体的拉力$F=G-F_{\\text{浮}}$．\n（4）根据物体浸没在水中的上升过程中，钢绳提升物体的功率$P=40KW$，和物体开始经过时间$120\\,\\mathrm{s}$后物体刚好全部出水，可求出整个过程中速度，当物体全部离开水面后的上升过程中，钢绳提升物体的拉力等于其重力，再利用$W=Fv$可求得物体全部离开水面后的上升过程中，钢绳提升物体的功率；\n（5）已知物体开始经过时间$120\\,\\mathrm{s}$后物体刚好全部出水，根据求出的钢绳提升物体的速度，利用$s=vt$可求得打捞处距海底的距离，再利用$p=\\rho gh$可求得打捞处海水对海底的压强．\n解答 解：\n（1）由$\\rho =\\frac{m}{V}$得物体的质量：\n$m=\\rho V=3\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 2\\,\\mathrm{m^{3}}=6\\times 10^{3}\\,\\mathrm{kg}$，\n其重力$G=mg=6\\times 10^{3}\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=6\\times 10^{4}\\,\\mathrm{N}$；\n（2）物体浸没在水中所受浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 2\\,\\mathrm{m^{3}}=2\\times 10^{4}\\,\\mathrm{N}$，\n（3）物体浸没在水中，钢绳提升物体的拉力：\n$F=G-F_{\\text{浮}}=6\\times 10^{4}\\,\\mathrm{N}-2\\times 10^{4}\\,\\mathrm{N}=4\\times 10^{4}\\,\\mathrm{N}$，\n（4）因为P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$，\n即$4\\times 10^{4}\\,\\mathrm{W}=Fv$，\n$4\\times 10^{4}\\,\\mathrm{W}=4\\times 10^{4}\\,\\mathrm{N}\\times v$，\n解得：$v=1\\,\\mathrm{m/s}$，\n因为物体从海底被提升到离开海面一定距离的整个过程中速度均保持不变，\n所以物体全部离开水面后的上升过程中，钢绳提升物体的速度$v=1\\,\\mathrm{m/s}$．\n因为当物体全部离开水面后的上升过程中，钢绳提升物体的拉力等于其重力，\n所以钢绳提升物体的功率：$P=Gv=6\\times 10^{4}\\,\\mathrm{N}\\times 1\\,\\mathrm{m/s}=6\\times 10^{4}\\,\\mathrm{W}=60\\,\\mathrm{kW}$，\n（5）由v=$\\frac{s}{t}$得打捞处距海底的距离：\n$h=s=vt=1\\,\\mathrm{m/s}\\times 120\\,\\mathrm{s}=120\\,\\mathrm{m}$，\n则打捞处海水对海底的压强：\n$p=\\rho gh=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 120\\,\\mathrm{m}=1.2\\times 10^{6}\\,\\mathrm{Pa}$．\n答：\n（1）物体受到的重力为$6\\times 10^{4}\\,\\mathrm{N}$；\n（2）物体浸没时受到的浮力大小为$2\\times 10^{4}\\,\\mathrm{N}$；\n（3）物体浸没在水中的上升过程中，钢绳提升物体的拉力为$4\\times 10^{4}\\,\\mathrm{N}$；\n（4）钢绳提升物体的功率为$60\\,\\mathrm{kW}$；\n（5）打捞处海水对海底的压强为$1.2\\times 10^{6}\\,\\mathrm{Pa}$．\n点评 此题主要考查的是学生对速度、功、功率计算公式的理解和掌握，掌握功率变形公式P=$\\frac{W}{t}=\\frac{Fs}{t}=Fv$是解决此题的关键，属于难度较大的题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201508/100/f1823352.png",
+      "local": "images/82/82677f221e3f323d5b8d26ad17213cf24646b861.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_083470d569c692b4a24779c66c7ec3ef",
+  "textHash": "1c2de8ccbef452aed8c8",
+  "crawledAt": "2026-12-11T14:07:55.199Z"
+}

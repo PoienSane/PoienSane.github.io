@@ -1,0 +1,41 @@
+{
+  "id": "bdb1a25e406e20b18e0d0ee3076a10be",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c2f702ceb.png\">通过灯泡$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$的电流随其电压变化的关系曲线如图所示．求：<br>（1）当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时，$\\mathrm{L_{2}}$消耗的电功率是多少？<br>（2）若$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联接在电源上，通过$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$，此时$\\mathrm{L_{1}}$的电阻为多大？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时，从图象可知：$U_{2}=1\\,\\mathrm{V}$，<br>$\\mathrm{L_{2}}$消耗的电功率：$P_{2}=U_{2}I_{2}=1\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.3\\,\\mathrm{W}$；<br>（2）因为$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$串联，<br>所以$I_{1}=I_{2}$′$=0.5\\,\\mathrm{A}$，<br>从图象中可知：$U_{1}=6\\,\\mathrm{V}$，<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/119182.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19022.png\">$=12\\,\\mathrm{\\Omega }$．<br>答：（1）当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时，$\\mathrm{L_{2}}$消耗的电功率为$0.3\\,\\mathrm{W}$；<br>（2）若$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联接在电源上，通过$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$，此时$\\mathrm{L_{1}}$的电阻为$12\\,\\mathrm{\\Omega }$．<br>分析：（1）先根据图象得出当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时通过的电流，再根据$P=UI$求出消耗的电功率；<br>（2）当$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联接在电源上时，根据串联电路的电路特点可知通过$\\mathrm{L_{1}}$的电流，根据图象得出对应的电压，根据欧姆定律求出$\\mathrm{L_{1}}$的电阻．<br>点评：本题考查了串联电路的电流特点和欧姆定律、电功率的计算，关键根据图象得出相对应的电流和电压．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]通过灯泡$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$的电流随其电压变化的关系曲线如图所示．求：\n（1）当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时，$\\mathrm{L_{2}}$消耗的电功率是多少？\n（2）若$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联接在电源上，通过$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$，此时$\\mathrm{L_{1}}$的电阻为多大？",
+  "answerText": "解：（1）当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时，从图象可知：$U_{2}=1\\,\\mathrm{V}$，\n$\\mathrm{L_{2}}$消耗的电功率：$P_{2}=U_{2}I_{2}=1\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=0.3\\,\\mathrm{W}$；\n（2）因为$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$串联，\n所以$I_{1}=I_{2}$′$=0.5\\,\\mathrm{A}$，\n从图象中可知：$U_{1}=6\\,\\mathrm{V}$，\n$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$．\n答：（1）当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时，$\\mathrm{L_{2}}$消耗的电功率为$0.3\\,\\mathrm{W}$；\n（2）若$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联接在电源上，通过$\\mathrm{L_{2}}$的电流为$0.5\\,\\mathrm{A}$，此时$\\mathrm{L_{1}}$的电阻为$12\\,\\mathrm{\\Omega }$．\n分析：（1）先根据图象得出当$\\mathrm{L_{2}}$中通过的电流为$0.3\\,\\mathrm{A}$时通过的电流，再根据$P=UI$求出消耗的电功率；\n（2）当$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联接在电源上时，根据串联电路的电路特点可知通过$\\mathrm{L_{1}}$的电流，根据图象得出对应的电压，根据欧姆定律求出$\\mathrm{L_{1}}$的电阻．\n点评：本题考查了串联电路的电流特点和欧姆定律、电功率的计算，关键根据图象得出相对应的电流和电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c2f702ceb.png",
+      "local": "images/87/872cbdbb09977855e2c1605a0b343e6b8cfdadee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/119182.png",
+      "local": "images/2a/2a75d219c3503e6a742beac20b22486e1bc8b32a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19022.png",
+      "local": "images/5c/5c94dcec2d441268200979fec07fc697e53b3314.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 40,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bdb1a25e406e20b18e0d0ee3076a10be",
+  "textHash": "0fd9e0a0f01367ba712c",
+  "crawledAt": "2026-12-12T09:25:15.468Z"
+}

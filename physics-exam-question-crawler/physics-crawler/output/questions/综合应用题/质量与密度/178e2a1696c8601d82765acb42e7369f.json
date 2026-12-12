@@ -1,0 +1,33 @@
+{
+  "id": "178e2a1696c8601d82765acb42e7369f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>空气流动形成风，风能够发电．风力发电机是将风能（气流的动能）转化为电能的装置，其主要部件包括风轮机、齿轮箱、发电机等（如图所示）．风力发电时，风轮机叶片受到风力的推动后转动，从而带动发电机发电．某地的一台风力发电机，其风轮正面迎风，当风速为$8\\,\\mathrm{m/s}$时，每秒钟流向叶片旋转面积的空气质量是$7200\\,\\mathrm{kg}$，该地的空气密度是$1.2\\,\\mathrm{kg/m^{3}}$．已知空气动能与空气质量成正比，且$1\\,\\mathrm{kg}$空气在不同的速度（V）时的动能（E）如下表所示．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082423022902223120.png\"><br><table><tbody><tr><td>E（J）<br></td><td>2<br></td><td>8<br></td><td>18<br></td><td>32<br></td><td>50<br></td></tr><tr><td>V（$m/s$）<br></td><td>2<br></td><td>4<br></td><td>6<br></td><td>8<br></td><td>10<br></td></tr></tbody></table> <br>（1）当风速为$8\\,\\mathrm{m/s}$时,每秒钟通过叶片旋转面积的空气体积是多少立方米？若煤的热值$3.2\\times 10^{7}\\,\\mathrm{J/kg}$，那么这样的一台风力发电机在$1\\,\\mathrm{h}$内获得的风能与完全燃烧多少千克的煤所产生的内能相当？<br>（2）当风速为$10\\,\\mathrm{m/s}$时，$1\\,\\mathrm{s}$钟流向叶片旋转面积的空气质量是多少千克？若在这种情况下，风力发电机能对外提供$5.4\\times 10^{4}$ J的电能，那么这台风力发电机的风能转化为电能的效率是多少？<br>（3）科学家认为，理想空气发电厂应建立在海拔$4600\\,\\mathrm{m}$到$10000\\,\\mathrm{m}$的空中，其原因是什么？</p>",
+  "options": [],
+  "answer": "(1)$6\\times 10^{3}$ m^{3}^{，}25.92kg ($2)9000\\,\\mathrm{kg}$ ，12% (3)在海拔$4600-10000\\,\\mathrm{m}$的空中，风力大而稳定</p><p>（1）$t=1\\,\\mathrm{s}$内吹到风车叶轮上空气的体积$V=m/\\rho =7200\\,\\mathrm{kg}/1.2\\,\\mathrm{kg/m^{3}}=6\\times 10^{3}\\,\\mathrm{m^{3}}$，<br>风速为$8\\,\\mathrm{m/s}$时，1台这样的风车一年获得的能量<br>$W=32\\,\\mathrm{J/kg}\\cdot S\\times 7200\\,\\mathrm{kg}\\times 1\\times 60\\times 60\\,\\mathrm{s}=2.592\\times 10^{8}\\,\\mathrm{J}$，<br>需要燃烧煤的质量m=\"W/\" Q $=2.592\\times 10^{8}\\,\\mathrm{J}$ / $3.2\\times 10^{7}\\,\\mathrm{J/kg}$ $=25.92\\,\\mathrm{kg}$，<br>（2）$t=1\\,\\mathrm{s}$内吹到风车叶轮上空气的体积$V=Svt=6\\times 10^{3}\\,\\mathrm{m^{3}}/8\\,\\mathrm{m/s}\\times 10\\,\\mathrm{m/s}\\times 1\\,\\mathrm{s}=7500\\,\\mathrm{m^{3}}$，<br>空气的质量$m=\\rho V=1.2\\,\\mathrm{kg/m^{3}}\\times 7500\\,\\mathrm{m^{3}}=9000\\,\\mathrm{kg}$，<br>风速为$10\\,\\mathrm{m/s}$，一台风车工作1小时获得的风能<br>$W_{\\text{风}}=$\"$50\\,\\mathrm{J}/$\" $kg\\cdot S\\times 9000\\,\\mathrm{kg}\\times 1\\,\\mathrm{s}=450000\\,\\mathrm{J}$，<br>蓄电池获得的电能$W_{\\text{蓄电池}}=5.4\\times 10^{4}$ J，<br>风车发电的效率$\\eta =W_{\\text{蓄电池}}/$ $W_{\\text{风}}\\times 100\\%=5.4\\times 10^{4}$ J $/450000\\,\\mathrm{J}\\times 100\\%=12\\%$，、",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "空气流动形成风，风能够发电．风力发电机是将风能（气流的动能）转化为电能的装置，其主要部件包括风轮机、齿轮箱、发电机等（如图所示）．风力发电时，风轮机叶片受到风力的推动后转动，从而带动发电机发电．某地的一台风力发电机，其风轮正面迎风，当风速为$8\\,\\mathrm{m/s}$时，每秒钟流向叶片旋转面积的空气质量是$7200\\,\\mathrm{kg}$，该地的空气密度是$1.2\\,\\mathrm{kg/m^{3}}$．已知空气动能与空气质量成正比，且$1\\,\\mathrm{kg}$空气在不同的速度（V）时的动能（E）如下表所示．\n[图]\nE（J）\n | 2\n | 8\n | 18\n | 32\n | 50\n | \nV（$m/s$）\n | 2\n | 4\n | 6\n | 8\n | 10\n | \n（1）当风速为$8\\,\\mathrm{m/s}$时,每秒钟通过叶片旋转面积的空气体积是多少立方米？若煤的热值$3.2\\times 10^{7}\\,\\mathrm{J/kg}$，那么这样的一台风力发电机在$1\\,\\mathrm{h}$内获得的风能与完全燃烧多少千克的煤所产生的内能相当？\n（2）当风速为$10\\,\\mathrm{m/s}$时，$1\\,\\mathrm{s}$钟流向叶片旋转面积的空气质量是多少千克？若在这种情况下，风力发电机能对外提供$5.4\\times 10^{4}$ J的电能，那么这台风力发电机的风能转化为电能的效率是多少？\n（3）科学家认为，理想空气发电厂应建立在海拔$4600\\,\\mathrm{m}$到$10000\\,\\mathrm{m}$的空中，其原因是什么？",
+  "answerText": "(1)$6\\times 10^{3}$ m^{3}^{，}25.92kg ($2)9000\\,\\mathrm{kg}$ ，12% (3)在海拔$4600-10000\\,\\mathrm{m}$的空中，风力大而稳定\n（1）$t=1\\,\\mathrm{s}$内吹到风车叶轮上空气的体积$V=m/\\rho =7200\\,\\mathrm{kg}/1.2\\,\\mathrm{kg/m^{3}}=6\\times 10^{3}\\,\\mathrm{m^{3}}$，\n风速为$8\\,\\mathrm{m/s}$时，1台这样的风车一年获得的能量\n$W=32\\,\\mathrm{J/kg}\\cdot S\\times 7200\\,\\mathrm{kg}\\times 1\\times 60\\times 60\\,\\mathrm{s}=2.592\\times 10^{8}\\,\\mathrm{J}$，\n需要燃烧煤的质量m=\"W/\" Q $=2.592\\times 10^{8}\\,\\mathrm{J}$ / $3.2\\times 10^{7}\\,\\mathrm{J/kg}$ $=25.92\\,\\mathrm{kg}$，\n（2）$t=1\\,\\mathrm{s}$内吹到风车叶轮上空气的体积$V=Svt=6\\times 10^{3}\\,\\mathrm{m^{3}}/8\\,\\mathrm{m/s}\\times 10\\,\\mathrm{m/s}\\times 1\\,\\mathrm{s}=7500\\,\\mathrm{m^{3}}$，\n空气的质量$m=\\rho V=1.2\\,\\mathrm{kg/m^{3}}\\times 7500\\,\\mathrm{m^{3}}=9000\\,\\mathrm{kg}$，\n风速为$10\\,\\mathrm{m/s}$，一台风车工作1小时获得的风能\n$W_{\\text{风}}=$\"$50\\,\\mathrm{J}/$\" $kg\\cdot S\\times 9000\\,\\mathrm{kg}\\times 1\\,\\mathrm{s}=450000\\,\\mathrm{J}$，\n蓄电池获得的电能$W_{\\text{蓄电池}}=5.4\\times 10^{4}$ J，\n风车发电的效率$\\eta =W_{\\text{蓄电池}}/$ $W_{\\text{风}}\\times 100\\%=5.4\\times 10^{4}$ J $/450000\\,\\mathrm{J}\\times 100\\%=12\\%$，、",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082423022902223120.png",
+      "local": "images/0e/0e67c69e6f077f0d1f25ff9f6a4babcc364dd9c1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 1,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_178e2a1696c8601d82765acb42e7369f",
+  "textHash": "c09b273e70b8313c55ef",
+  "crawledAt": "2026-12-12T08:56:50.072Z"
+}

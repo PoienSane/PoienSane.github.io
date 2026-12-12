@@ -1,0 +1,97 @@
+{
+  "id": "7052b63cda1c837afd1517035776c90c",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年北京五中分校八年级（下）月考物理试卷（解析版）",
+  "year": "2010",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示的电路图中，把端点A、B接在电压U不变的电源两端，当闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$时，电压表的示数为U，电流表$\\mathrm{A_{1}}$的示数为$\\mathrm{I_{1}}$．<br>把端点C、D接在电压U不变的电源两端，当断开开关$\\mathrm{S_{1}}$，闭合开关$\\mathrm{S_{2}}$时，电压表的示数为$\\mathrm{U_{2}}$，电流表$\\mathrm{A_{2}}$的示数为$\\mathrm{I_{2}}$．<br>把端点C、B接在电压U不变的电源两端，当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电流表$\\mathrm{A_{1}}$的示数为$\\mathrm{I_{3}}$电流表$\\mathrm{A_{2}}$的示数为$\\mathrm{I_{4}}$．<br>把端点A、D接在电压U不变的电源两端，当断开开关$\\mathrm{S_{1}}$、闭合开关$\\mathrm{S_{2}}$时，电流表$\\mathrm{A_{2}}$的示数为$\\mathrm{I_{5}}$．<br>已知：$\\mathrm{U_{1}}$：$U_{2}=3$：4，$\\mathrm{I_{3}}$：$I_{4}=5$：3，$R_{1}=R_{2}$，$U_{2}=10\\,\\mathrm{V}$<br>求：<br>（1）电流$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值；<br>（2）电流$\\mathrm{I_{2}}$与$\\mathrm{I_{5}}$的比值；<br>（3）电源两端电压U．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>根据题意先画出四种情况下的等效电路图；由图丙可知$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$并联，根据并联电路两端的电压相等求出两电阻的阻值之比，根据甲、乙两图中电压表的示数和欧姆定律及$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$两电阻的之间关系求出$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的电流之比；根据甲、乙两图中电源的电压不变和电流关系、和$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的关系求出这三电阻之间的关系，再根据乙、丁两图中电源两端电压不变求出求出电流$\\mathrm{I_{2}}$与$\\mathrm{I_{5}}$的比值；根据乙图中串联电路电阻的分压特点求出电源的电压．<br><em>解答：</em>解：电压U接在A、B两端，当闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$时，电路连接如图甲；<br>电压U接在C、D两端，当断开开关$\\mathrm{S_{1}}$，闭合开关$\\mathrm{S_{2}}$时，电路连接如图乙；<br>电压U接在B、C两端，当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电路连接如图丙：<br>电压U接在A、D两端，当断开开关$\\mathrm{S_{1}}$、闭合开关$\\mathrm{S_{2}}$时，电路连接如图丁．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/images0.png\"><br>丙图中：∵$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$并联<br>∴两端的电压相等，即<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/2.png\">----------①<br>甲、乙两图中：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/5.png\">，<br>把①式代入得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/7.png\"><br>∵电源两端电压U不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/10.png\">---------------------②<br>由$R_{1}=R_{2}$，及①式②式可得：$R_{1}=R_{2}=R_{4}$，<br>∵乙、丁两图中电源两端电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/13.png\"><br>乙图中：串联电路电阻的分压特点可知，<br>电源的电压为U=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/14.png\">$U_{2}=2\\times 10\\,\\mathrm{V}=20\\,\\mathrm{V}$．<br>答：（1）电流$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值为5：4；<br>（2）电流$\\mathrm{I_{2}}$与$\\mathrm{I_{5}}$的比值为3：2；<br>（3）电源两端电压为$20\\,\\mathrm{V}$．<br><em>点评：</em>本题考查了学生对串、并联电路的判断，串联电路的特点以及欧姆定律的应用．本题难点在于很多同学无法将四种状态下的电流关系及电压关系联系在一起，故无法找到突破口．解答此类问题时，可将每一种情况中的已知量和未知量都找出来，仔细分析找出各情况中的关联，即可列出等式求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路图中，把端点A、B接在电压U不变的电源两端，当闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$时，电压表的示数为U，电流表$\\mathrm{A_{1}}$的示数为$\\mathrm{I_{1}}$．\n把端点C、D接在电压U不变的电源两端，当断开开关$\\mathrm{S_{1}}$，闭合开关$\\mathrm{S_{2}}$时，电压表的示数为$\\mathrm{U_{2}}$，电流表$\\mathrm{A_{2}}$的示数为$\\mathrm{I_{2}}$．\n把端点C、B接在电压U不变的电源两端，当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电流表$\\mathrm{A_{1}}$的示数为$\\mathrm{I_{3}}$电流表$\\mathrm{A_{2}}$的示数为$\\mathrm{I_{4}}$．\n把端点A、D接在电压U不变的电源两端，当断开开关$\\mathrm{S_{1}}$、闭合开关$\\mathrm{S_{2}}$时，电流表$\\mathrm{A_{2}}$的示数为$\\mathrm{I_{5}}$．\n已知：$\\mathrm{U_{1}}$：$U_{2}=3$：4，$\\mathrm{I_{3}}$：$I_{4}=5$：3，$R_{1}=R_{2}$，$U_{2}=10\\,\\mathrm{V}$\n求：\n（1）电流$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值；\n（2）电流$\\mathrm{I_{2}}$与$\\mathrm{I_{5}}$的比值；\n（3）电源两端电压U．\n[图]",
+  "answerText": "分析：根据题意先画出四种情况下的等效电路图；由图丙可知$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$并联，根据并联电路两端的电压相等求出两电阻的阻值之比，根据甲、乙两图中电压表的示数和欧姆定律及$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$两电阻的之间关系求出$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的电流之比；根据甲、乙两图中电源的电压不变和电流关系、和$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之间的关系求出这三电阻之间的关系，再根据乙、丁两图中电源两端电压不变求出求出电流$\\mathrm{I_{2}}$与$\\mathrm{I_{5}}$的比值；根据乙图中串联电路电阻的分压特点求出电源的电压．\n解答：解：电压U接在A、B两端，当闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$时，电路连接如图甲；\n电压U接在C、D两端，当断开开关$\\mathrm{S_{1}}$，闭合开关$\\mathrm{S_{2}}$时，电路连接如图乙；\n电压U接在B、C两端，当闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$时，电路连接如图丙：\n电压U接在A、D两端，当断开开关$\\mathrm{S_{1}}$、闭合开关$\\mathrm{S_{2}}$时，电路连接如图丁．\n[图]\n丙图中：∵$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$并联\n∴两端的电压相等，即[图]$=$[图]$=$[图]----------①\n甲、乙两图中：[图]$=$[图]$=$[图]，\n把①式代入得：[图]$=$[图]\n∵电源两端电压U不变，\n∴[图]$=$[图]$=$[图]---------------------②\n由$R_{1}=R_{2}$，及①式②式可得：$R_{1}=R_{2}=R_{4}$，\n∵乙、丁两图中电源两端电压不变，\n∴[图]$=$[图]$=$[图]\n乙图中：串联电路电阻的分压特点可知，\n电源的电压为U=[图]$U_{2}=2\\times 10\\,\\mathrm{V}=20\\,\\mathrm{V}$．\n答：（1）电流$\\mathrm{I_{1}}$与$\\mathrm{I_{2}}$的比值为5：4；\n（2）电流$\\mathrm{I_{2}}$与$\\mathrm{I_{5}}$的比值为3：2；\n（3）电源两端电压为$20\\,\\mathrm{V}$．\n点评：本题考查了学生对串、并联电路的判断，串联电路的特点以及欧姆定律的应用．本题难点在于很多同学无法将四种状态下的电流关系及电压关系联系在一起，故无法找到突破口．解答此类问题时，可将每一种情况中的已知量和未知量都找出来，仔细分析找出各情况中的关联，即可列出等式求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_ST/images0.png",
+      "local": "images/f8/f842b241fec6102fd309c0f44f71cd8ca32d47a4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/images0.png",
+      "local": "images/4f/4f3821086c106d6aca1b9c81cbe1e17815107c9a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/0.png",
+      "local": "images/4f/4fdfe333e08d6e9b2ef0588b2cfe4260d6621533.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/1.png",
+      "local": "images/8f/8f8a44d49c7d9000b734d8ed7a6c9bf9ede06f89.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/2.png",
+      "local": "images/9e/9ec2bd358227348bd6cd0cc1f8bd2c393145bf9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/3.png",
+      "local": "images/b6/b64d39c6e84a113fab34da9de04aaa295580b35f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/4.png",
+      "local": "images/a8/a85a1f159979c6c7e5751fd84dd2c95861740cba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/5.png",
+      "local": "images/32/32f299cf8b4a74e7eafa617510550b6065f8eefa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/6.png",
+      "local": "images/3b/3b5300ec367f807533c9828f11994762e3d0a6fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/7.png",
+      "local": "images/2f/2ffa9abae82518f6218020a2ceece785ef465501.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/8.png",
+      "local": "images/11/11bca15bdadb629667a9fd1f6d7b5c7879e9c21b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/9.png",
+      "local": "images/be/be74ea525a8ba6f94a64ca570b21540ffe7d46eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/10.png",
+      "local": "images/ca/cab4363c96babecf138eddcc53b2f5dff6c056e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/11.png",
+      "local": "images/4d/4dfbef5d008cabeb01b5b9697cad5ebae09dc3c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/12.png",
+      "local": "images/92/926b983dfcfac75453020653acbf59eea60fea90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/13.png",
+      "local": "images/29/292dc0403453fba9fed6883bf218e25a666e3193.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160204648712168/SYS201310281602046487121034_DA/14.png",
+      "local": "images/c5/c51d82e1e7dcb28a5e7407ad6aac8af8fabc8247.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 66,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7052b63cda1c837afd1517035776c90c",
+  "textHash": "da71620b883383582c6e",
+  "crawledAt": "2026-12-12T09:26:19.897Z"
+}

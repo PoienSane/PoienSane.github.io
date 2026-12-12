@@ -1,0 +1,45 @@
+{
+  "id": "9a964e8614933a88be94273d1bd5e10b",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年内蒙古赤峰市中考物理试卷 （解析版）",
+  "year": "2007",
+  "province": "内蒙古",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "现有一标有“$3.6\\,\\mathrm{V}$ $0.6\\,\\mathrm{A}$”字样的小灯泡，要使它在接在$6\\,\\mathrm{V}$的电源上后能正常发光，应跟它<u> </u>联一个电阻，阻值为<u> </u>$\\Omega$．",
+  "options": [],
+  "answer": "<em>分析：</em>①串联电路具有分压作用，要使灯泡正常发光，需要电阻与灯泡串联；",
+  "analysis": "②已知电源电压和灯泡额定电压，可以得到串联电阻的两端电压；已知灯泡正常发光和额定电流，可以得到灯泡正常发光时串联电路的电流；已知电阻两端电压和通过的电流，利用公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/0.png\">得到电阻阻值．<br><em>解答：</em>解：<br>①已知电源电压大于灯泡额定电压，要使灯泡正常发光，需要串联一个电阻进行分压；<br>②灯泡正常发光时，电阻两端电压为$U_{R}=U-U_{L}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/1.png\"><br>∴电阻的阻值为R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/3.png\">$=4\\,\\mathrm{\\Omega }$．<br>故答案为：串；4．<br><em>点评：</em>此题考查的是串联电路的作用和电阻的计算，熟悉串联电路的特点、知道灯泡正常发光的隐含条件，是解决此题的关键．",
+  "answerIsImage": false,
+  "stemText": "现有一标有“$3.6\\,\\mathrm{V}$ $0.6\\,\\mathrm{A}$”字样的小灯泡，要使它在接在$6\\,\\mathrm{V}$的电源上后能正常发光，应跟它 联一个电阻，阻值为 $\\Omega$．",
+  "answerText": "分析：①串联电路具有分压作用，要使灯泡正常发光，需要电阻与灯泡串联； ②已知电源电压和灯泡额定电压，可以得到串联电阻的两端电压；已知灯泡正常发光和额定电流，可以得到灯泡正常发光时串联电路的电流；已知电阻两端电压和通过的电流，利用公式R=[图]得到电阻阻值．\n解答：解：\n①已知电源电压大于灯泡额定电压，要使灯泡正常发光，需要串联一个电阻进行分压；\n②灯泡正常发光时，电阻两端电压为$U_{R}=U-U_{L}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$\n∵I=[图]\n∴电阻的阻值为R=[图]$=$[图]$=4\\,\\mathrm{\\Omega }$．\n故答案为：串；4．\n点评：此题考查的是串联电路的作用和电阻的计算，熟悉串联电路的特点、知道灯泡正常发光的隐含条件，是解决此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/0.png",
+      "local": "images/0e/0e94d2fbdeeded9e05bfff123546d342c23119ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/1.png",
+      "local": "images/d4/d493e709ff2c31891e36488f9d0d690adcf51f84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/2.png",
+      "local": "images/6a/6abef375253dd40fc06918cb066ae89274046aa4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152530679688183/SYS201310241525306796881014_DA/3.png",
+      "local": "images/57/5778646c9b80f36494438db9128d4daf1ce6d3d5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9a964e8614933a88be94273d1bd5e10b",
+  "textHash": "f1f4ec9df83107894648",
+  "crawledAt": "2026-12-12T09:27:11.517Z"
+}

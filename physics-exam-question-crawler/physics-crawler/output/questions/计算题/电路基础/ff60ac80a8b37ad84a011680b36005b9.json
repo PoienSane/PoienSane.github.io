@@ -1,0 +1,41 @@
+{
+  "id": "ff60ac80a8b37ad84a011680b36005b9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>(4分)如图所示，$R_{1}=30\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，闭合开关后，电流表的示数为$0.2\\,\\mathrm{A}$。求：<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242149183794480.png\"><br>（1）电源电压；<br>（2）电路总电流。</p>",
+  "options": [],
+  "answer": "(1)$6\\,\\mathrm{V}$ ($2)0.8\\,\\mathrm{A}$",
+  "analysis": "<p>分析：（1）由电路分析可知两电阻并联在电源两端，A与$\\mathrm{R_{1}}$串联，故A中示数为通过$\\mathrm{R_{1}}$的电流，由欧姆定律可求得$\\mathrm{R_{1}}$两端的电压，即电源电压；<br>（2）由并联电路的特点可得$\\mathrm{R_{2}}$两端电压，由欧姆定律可求得通过$\\mathrm{R_{2}}$的电流，由并联电路的特点可知干路电流．<br>解：（1）电源电压$U=I_{1}R_{1}=0.2\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）通过$\\mathrm{R_{2}}$的电流$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824214919502428.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824214920797619.png\">$=0.6\\,\\mathrm{A}$；<br>则总电流为$I_{\\text{总}}=I_{1}+I_{2}=0.2\\,\\mathrm{A}+0.6\\,\\mathrm{A}=0.8\\,\\mathrm{A}$．</p>",
+  "answerIsImage": false,
+  "stemText": "(4分)如图所示，$R_{1}=30\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$，闭合开关后，电流表的示数为$0.2\\,\\mathrm{A}$。求：\n[图]\n（1）电源电压；\n（2）电路总电流。",
+  "answerText": "(1)$6\\,\\mathrm{V}$ ($2)0.8\\,\\mathrm{A}$ 分析：（1）由电路分析可知两电阻并联在电源两端，A与$\\mathrm{R_{1}}$串联，故A中示数为通过$\\mathrm{R_{1}}$的电流，由欧姆定律可求得$\\mathrm{R_{1}}$两端的电压，即电源电压；\n（2）由并联电路的特点可得$\\mathrm{R_{2}}$两端电压，由欧姆定律可求得通过$\\mathrm{R_{2}}$的电流，由并联电路的特点可知干路电流．\n解：（1）电源电压$U=I_{1}R_{1}=0.2\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）通过$\\mathrm{R_{2}}$的电流$I_{2}=$[图]$=$[图]$=0.6\\,\\mathrm{A}$；\n则总电流为$I_{\\text{总}}=I_{1}+I_{2}=0.2\\,\\mathrm{A}+0.6\\,\\mathrm{A}=0.8\\,\\mathrm{A}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242149183794480.png",
+      "local": "images/27/27d9b509008105e88f47a67c7ec67d19c9354c32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824214919502428.png",
+      "local": "images/b3/b30abd96f0dca269c8fd8494ff6e7bb613667348.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824214920797619.png",
+      "local": "images/d8/d86a0f0d842a61acccf47d9a8a1d3a26b36797cf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ff60ac80a8b37ad84a011680b36005b9",
+  "textHash": "1d047101e21ff15c0064",
+  "crawledAt": "2026-12-11T14:03:32.988Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "0c32250c8c8db5724a5e6df70dbb7799",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，体积为$1000\\,\\mathrm{cm}3$的长方体木块浸没在底面积为200 cm2装有水的柱形容器中，此时水的深度为$20\\,\\mathrm{cm}$．剪断细线后木块露出水面2/5（取$g=10\\,\\mathrm{N/kg}$）求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/b60e80d0/SYS201712301428354621250580_ST/SYS201712301428354621250580_ST.001.png\" width=\"86\" height=\"113\"></p><p>（1）细线末断时水对容器底的压强．</p><p>（2）木块的密度</p><p>（3）细线末断时细线的拉力 </p><p>（4）剪断细线前后水对容器底压强的变化量。</p>",
+  "options": [],
+  "answer": "2000 Pa $0.6\\times 103\\,\\mathrm{kg/m}3$ 4 N 200 Pa",
+  "analysis": "【解析】（1）由题知，容器中的水深度为$20\\,\\mathrm{cm}$，此时容器底部所受水的压强：</p><p>$p=\\rho$水 $gh=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=2000\\,\\mathrm{Pa}$；</p><p>（2）剪断细线后木块漂浮，且有2/5露出水面，此时F浮 $=G$木 ，</p><p>由阿基米德原理和密度公式有：$\\rho$水 V排 $g=\\rho$木 V木 g，</p><p>木块密度；$\\rho$木 $=V_{\\text{排}}\\rho _{\\text{水}}/V$木 $=$（V木$2\\,\\mathrm{V}_{\\text{木}}/5$ ）$\\rho _{\\text{水}}/V_{\\text{木}}=0.6\\times 103$ $kg/m3$ ；</p><p>（3）木块重力：G木 $=\\rho$木 V木 $g=0.6\\times 103$ $kg/m3$ $\\times 1000\\times 10-6$ $m3\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$，木块浸没时的浮力：F浮 $=\\rho$水 gV排 $=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 1000\\times 10-6\\,\\mathrm{m}3$ $=10\\,\\mathrm{N}$，木块处于静止状态，受到的浮力、重力和绳子拉力平衡，所以：F浮 $=G$木 +F，所以细线的拉力：$F=F$浮 -G木 $=10\\,\\mathrm{N}-6\\,\\mathrm{N}=4\\,\\mathrm{N}$；</p><p>（4）剪断细线后木块漂浮，排开水的体积减小，水面下降，$\\Delta V=V$露 $=S\\Delta h$，即：2 V木 $/5=S\\Delta h$，所以：$\\Delta h=2$ $V_{\\text{木}}/5$ $S=2/5\\times 10003/200\\,\\mathrm{cm}2=2\\,\\mathrm{cm}$，</p><p>所以剪断细线前后水对容器底压强的变化量：</p><p>$\\Delta p=\\rho$水 $g\\Delta h=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 0.02\\,\\mathrm{m}=200\\,\\mathrm{Pa}$</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，体积为$1000\\,\\mathrm{cm}3$的长方体木块浸没在底面积为200 cm2装有水的柱形容器中，此时水的深度为$20\\,\\mathrm{cm}$．剪断细线后木块露出水面2/5（取$g=10\\,\\mathrm{N/kg}$）求：\n[图]\n（1）细线末断时水对容器底的压强．\n（2）木块的密度\n（3）细线末断时细线的拉力 \n（4）剪断细线前后水对容器底压强的变化量。",
+  "answerText": "2000 Pa $0.6\\times 103\\,\\mathrm{kg/m}3$ 4 N 200 Pa 【解析】（1）由题知，容器中的水深度为$20\\,\\mathrm{cm}$，此时容器底部所受水的压强：\n$p=\\rho$水 $gh=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 0.2\\,\\mathrm{m}=2000\\,\\mathrm{Pa}$；\n（2）剪断细线后木块漂浮，且有2/5露出水面，此时F浮 $=G$木 ，\n由阿基米德原理和密度公式有：$\\rho$水 V排 $g=\\rho$木 V木 g，\n木块密度；$\\rho$木 $=V_{\\text{排}}\\rho _{\\text{水}}/V$木 $=$（V木$2\\,\\mathrm{V}_{\\text{木}}/5$ ）$\\rho _{\\text{水}}/V_{\\text{木}}=0.6\\times 103$ $kg/m3$ ；\n（3）木块重力：G木 $=\\rho$木 V木 $g=0.6\\times 103$ $kg/m3$ $\\times 1000\\times 10-6$ $m3\\times 10\\,\\mathrm{N/kg}=6\\,\\mathrm{N}$，木块浸没时的浮力：F浮 $=\\rho$水 gV排 $=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 1000\\times 10-6\\,\\mathrm{m}3$ $=10\\,\\mathrm{N}$，木块处于静止状态，受到的浮力、重力和绳子拉力平衡，所以：F浮 $=G$木 +F，所以细线的拉力：$F=F$浮 -G木 $=10\\,\\mathrm{N}-6\\,\\mathrm{N}=4\\,\\mathrm{N}$；\n（4）剪断细线后木块漂浮，排开水的体积减小，水面下降，$\\Delta V=V$露 $=S\\Delta h$，即：2 V木 $/5=S\\Delta h$，所以：$\\Delta h=2$ $V_{\\text{木}}/5$ $S=2/5\\times 10003/200\\,\\mathrm{cm}2=2\\,\\mathrm{cm}$，\n所以剪断细线前后水对容器底压强的变化量：\n$\\Delta p=\\rho$水 $g\\Delta h=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 0.02\\,\\mathrm{m}=200\\,\\mathrm{Pa}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/b60e80d0/SYS201712301428354621250580_ST/SYS201712301428354621250580_ST.001.png",
+      "local": "images/e2/e23da1b70c137601103a4d60d10a297b2930bcd1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0c32250c8c8db5724a5e6df70dbb7799",
+  "textHash": "7d3ec4b40140da981b2c",
+  "crawledAt": "2026-12-12T09:22:24.593Z"
+}

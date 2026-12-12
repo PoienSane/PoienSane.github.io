@@ -1,0 +1,73 @@
+{
+  "id": "d90a8a9890997697fdd8f67df89f1e42",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "信息能源与材料",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年黑龙江省龙东地区中考物理试卷（解析版）",
+  "year": "2013",
+  "province": "黑龙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "近几年来我市冬季蔬菜价格逐年攀升，但种植蔬菜的大棚数量却逐年减少，小刚调查发现，煤炭价格上涨是导致蔬菜成本上升的重要原因．为此小刚想，能否利用所学的知识对大棚进行节能改造，评估利用太阳能和电能为大棚提供能源的可行性．查询资料可知，本地区冬季太阳能集热管每平方米面积上每天可接收的太阳能是$1.68\\times 10^{7}\\,\\mathrm{J}$，煤的热值为$3\\times 10^{7}\\,\\mathrm{J/kg}$．请你帮助他完成下列计算，为小刚的评估提供依据．<br>（1）如果这些能量的90%被水吸收，可使多少千克的水从$20^\\circ\\mathrm{C}$升高到$70^\\circ\\mathrm{C}$？<br>（2）用集热管每平方米接收的太阳能替代煤，可节约煤多少千克？（煤完全燃烧）<br>（3）如果用$3\\,\\mathrm{kW}$的电热器加热这些水，需要多长时间？（不计热散失）<br>（4）请写出一条太阳能的优点或缺点．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/0.png\">，根据吸热公式$Q_{\\text{吸}}=cm\\Delta t$就可求出可以使多少千克水的温度从$20^\\circ\\mathrm{C}$升高到$70^\\circ\\mathrm{C}$．<br>（2）因为煤完全燃烧，利用$Q=mq$即可求得．<br>（3）不计热损失，$W=Q_{\\text{吸}}$，知道加热功率，利用t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/1.png\">求加热时间．<br>（4）太阳能无污染属清洁能源，但受太阳光的限制．<br><em>解答：</em>解：（1）∵$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/2.png\">，<br>∴$Q_{\\text{吸}}=90\\%\\times 1.68\\times 10^{7}\\,\\mathrm{J}=1.512\\times 10^{7}\\,\\mathrm{J}$，<br>∵$Q_{\\text{吸}}=cm\\Delta t$，<br>∴m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/4.png\">$=72\\,\\mathrm{kg}$．<br>（2）$Q_{\\text{吸}}=W=1.68\\times 10^{7}\\,\\mathrm{J}$，<br>∵$Q=mq$，<br>∴m=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/6.png\">$=0.56\\,\\mathrm{kg}$．<br>（3）由题知，$P=3\\,\\mathrm{kW}=3000\\,\\mathrm{W}$；<br>∵P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/7.png\">，<br>电热器要工作时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/10.png\">$=5040\\,\\mathrm{s}=84\\,\\mathrm{min}$<br>（4）太阳能其优点是：清洁、无污染、取之不尽等．<br>缺点：受天气影响，不稳定等．<br>答：（1）如果这些能量的90%被水吸收，可使72千克的水从$20^\\circ\\mathrm{C}$升高到$70^\\circ\\mathrm{C}$；<br>（2）用集热管每平方米接收的太阳能替代煤，可节约煤0.56千克；<br>（3）如果用$3\\,\\mathrm{kW}$的电热器加热这些水，需要$84\\,\\mathrm{min}$时间．<br>（4）优点：来源广；无污染；可再生；<br>缺点：受天气影响，不稳定等．<br><em>点评：</em>本题是一道电学与热学的综合应用题，与实际生活相联系，使学生觉得学了物理有用，熟练应用吸热公式、电功率公式的变形公式即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "近几年来我市冬季蔬菜价格逐年攀升，但种植蔬菜的大棚数量却逐年减少，小刚调查发现，煤炭价格上涨是导致蔬菜成本上升的重要原因．为此小刚想，能否利用所学的知识对大棚进行节能改造，评估利用太阳能和电能为大棚提供能源的可行性．查询资料可知，本地区冬季太阳能集热管每平方米面积上每天可接收的太阳能是$1.68\\times 10^{7}\\,\\mathrm{J}$，煤的热值为$3\\times 10^{7}\\,\\mathrm{J/kg}$．请你帮助他完成下列计算，为小刚的评估提供依据．\n（1）如果这些能量的90%被水吸收，可使多少千克的水从$20^\\circ\\mathrm{C}$升高到$70^\\circ\\mathrm{C}$？\n（2）用集热管每平方米接收的太阳能替代煤，可节约煤多少千克？（煤完全燃烧）\n（3）如果用$3\\,\\mathrm{kW}$的电热器加热这些水，需要多长时间？（不计热散失）\n（4）请写出一条太阳能的优点或缺点．",
+  "answerText": "分析：（1）已知$\\eta =$[图]，根据吸热公式$Q_{\\text{吸}}=cm\\Delta t$就可求出可以使多少千克水的温度从$20^\\circ\\mathrm{C}$升高到$70^\\circ\\mathrm{C}$．\n（2）因为煤完全燃烧，利用$Q=mq$即可求得．\n（3）不计热损失，$W=Q_{\\text{吸}}$，知道加热功率，利用t=[图]求加热时间．\n（4）太阳能无污染属清洁能源，但受太阳光的限制．\n解答：解：（1）∵$\\eta =$[图]，\n∴$Q_{\\text{吸}}=90\\%\\times 1.68\\times 10^{7}\\,\\mathrm{J}=1.512\\times 10^{7}\\,\\mathrm{J}$，\n∵$Q_{\\text{吸}}=cm\\Delta t$，\n∴m=[图]$=$[图]$=72\\,\\mathrm{kg}$．\n（2）$Q_{\\text{吸}}=W=1.68\\times 10^{7}\\,\\mathrm{J}$，\n∵$Q=mq$，\n∴m=[图]$=$[图]$=0.56\\,\\mathrm{kg}$．\n（3）由题知，$P=3\\,\\mathrm{kW}=3000\\,\\mathrm{W}$；\n∵P=[图]，\n电热器要工作时间：\nt=[图]$=$[图]$=$[图]$=5040\\,\\mathrm{s}=84\\,\\mathrm{min}$\n（4）太阳能其优点是：清洁、无污染、取之不尽等．\n缺点：受天气影响，不稳定等．\n答：（1）如果这些能量的90%被水吸收，可使72千克的水从$20^\\circ\\mathrm{C}$升高到$70^\\circ\\mathrm{C}$；\n（2）用集热管每平方米接收的太阳能替代煤，可节约煤0.56千克；\n（3）如果用$3\\,\\mathrm{kW}$的电热器加热这些水，需要$84\\,\\mathrm{min}$时间．\n（4）优点：来源广；无污染；可再生；\n缺点：受天气影响，不稳定等．\n点评：本题是一道电学与热学的综合应用题，与实际生活相联系，使学生觉得学了物理有用，熟练应用吸热公式、电功率公式的变形公式即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/0.png",
+      "local": "images/b2/b2a7f73a867aafc07147af55e21cda3e26907222.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/1.png",
+      "local": "images/9e/9efe5b7c9e39c9e69e2be2d9a5b2162521a44acc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/2.png",
+      "local": "images/9b/9b34fa926873568df6a054255404f32956da38a0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/3.png",
+      "local": "images/a9/a91d0e166078dbe10298e0ff439ff07821374884.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/4.png",
+      "local": "images/8c/8c69fbc1475a193994120430aa67972c7bbdd881.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/5.png",
+      "local": "images/20/20608b0dcc4e464e21da5a90e43b77183e70b3f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/6.png",
+      "local": "images/4a/4a5e44c76ae494105c3b646f83c99f5750fed4d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/7.png",
+      "local": "images/b8/b8513f15142832bb4eab1b2478cc6a84a1118e65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/8.png",
+      "local": "images/fe/fe2576d1336b4ae0977cc26c36e0350f307b138e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/9.png",
+      "local": "images/63/632f31b14babab732e5c7b4877a6c0e9c4aaee0c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151659123076853/SYS201310241516591230768033_DA/10.png",
+      "local": "images/85/85157189e8df422aa1927da07a4b59c5b7fd2d1e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d90a8a9890997697fdd8f67df89f1e42",
+  "textHash": "c9c0ef5d200a646f4f6d",
+  "crawledAt": "2026-12-12T09:42:22.618Z"
+}

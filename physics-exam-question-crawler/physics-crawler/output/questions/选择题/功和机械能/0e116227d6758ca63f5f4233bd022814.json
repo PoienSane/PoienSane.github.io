@@ -1,0 +1,50 @@
+{
+  "id": "0e116227d6758ca63f5f4233bd022814",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>由电压为$220\\,\\mathrm{V}$的电源向远处某工地的一盏标着“PZ 220-60”的电灯供电，由于导线有电阻，灯泡消耗的实际功率为$55\\,\\mathrm{W}$．则导线消耗的功率</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "小于$5\\,\\mathrm{W}$"
+    },
+    {
+      "label": "B",
+      "html": "等于$5\\,\\mathrm{W}$"
+    },
+    {
+      "label": "C",
+      "html": "大于$5\\,\\mathrm{W}$"
+    },
+    {
+      "label": "D",
+      "html": "不能确定"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：利用P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">，结合电路电阻的变化分析导线上电功率的大小．<br>解答：如果导线电阻忽略时，即$220\\,\\mathrm{V}$的电压全部接在“PZ 220-60”的灯泡上，灯泡正常发光，功率是额定功率$60\\,\\mathrm{W}$；<br>当导线上电阻不忽略时，即电路中的电阻变大，由P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">可知电路消耗的总功率变小，即小于$60\\,\\mathrm{W}$，而灯泡实际功率为$55\\,\\mathrm{W}$，所以导线上的功率只能小于$5\\,\\mathrm{W}$；<br>故选A．<br>点评：注意实际功率与额定功率的区别，此题较难分析，属于难题．",
+  "answerIsImage": false,
+  "stemText": "由电压为$220\\,\\mathrm{V}$的电源向远处某工地的一盏标着“PZ 220-60”的电灯供电，由于导线有电阻，灯泡消耗的实际功率为$55\\,\\mathrm{W}$．则导线消耗的功率",
+  "answerText": "A 分析：利用P=[图]，结合电路电阻的变化分析导线上电功率的大小．\n解答：如果导线电阻忽略时，即$220\\,\\mathrm{V}$的电压全部接在“PZ 220-60”的灯泡上，灯泡正常发光，功率是额定功率$60\\,\\mathrm{W}$；\n当导线上电阻不忽略时，即电路中的电阻变大，由P=[图]可知电路消耗的总功率变小，即小于$60\\,\\mathrm{W}$，而灯泡实际功率为$55\\,\\mathrm{W}$，所以导线上的功率只能小于$5\\,\\mathrm{W}$；\n故选A．\n点评：注意实际功率与额定功率的区别，此题较难分析，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0e116227d6758ca63f5f4233bd022814",
+  "textHash": "c5aa5da0f4322ed01ea0",
+  "crawledAt": "2026-12-12T09:26:31.120Z"
+}

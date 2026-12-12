@@ -1,0 +1,33 @@
+{
+  "id": "0e15b0285387c54f905abc0ff3b0691e",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2013-2014学年安徽省九年级12月月考物理试卷（解析版）",
+  "year": "2013",
+  "province": "安徽",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，开关S闭合后，电路正常工作，电压表有一定的示数．一段时间后，电压表的示数突然变为零，则故障可能是$\\mathrm{R_{1}}$<u> </u>或$\\mathrm{R_{2}}$<u> </u>。（“短路”或“断路”）</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014030404334652158060/SYS201403040434040840226380_ST.files/image001.png\"></p>",
+  "options": [],
+  "answer": "短路； 断路",
+  "analysis": "【解析】</p> <p>试题分析：观察电路图可知：电压表测量的是电阻$\\mathrm{R_{1}}$两端电压$\\mathrm{U_{1}}$，$U_{1}=R_{1}I$,电压表的示数突然变为零，说明$\\mathrm{U_{1}}$等于0，因故障出在$\\mathrm{R_{1}}$或$\\mathrm{R_{2}}$上，由$U_{1}=R_{1}I$可知使$U_{1}=0$的条件是$R_{1}=0$或$I=0$，当$\\mathrm{R_{1}}$被短路时，$R_{1}=0$，当$\\mathrm{R_{2}}$断路时，$I=0$，答案为：短路 断路</p> <p>考点：电路故障分析</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，开关S闭合后，电路正常工作，电压表有一定的示数．一段时间后，电压表的示数突然变为零，则故障可能是$\\mathrm{R_{1}}$ 或$\\mathrm{R_{2}}$ 。（“短路”或“断路”）\n [图]",
+  "answerText": "短路； 断路 【解析】\n 试题分析：观察电路图可知：电压表测量的是电阻$\\mathrm{R_{1}}$两端电压$\\mathrm{U_{1}}$，$U_{1}=R_{1}I$,电压表的示数突然变为零，说明$\\mathrm{U_{1}}$等于0，因故障出在$\\mathrm{R_{1}}$或$\\mathrm{R_{2}}$上，由$U_{1}=R_{1}I$可知使$U_{1}=0$的条件是$R_{1}=0$或$I=0$，当$\\mathrm{R_{1}}$被短路时，$R_{1}=0$，当$\\mathrm{R_{2}}$断路时，$I=0$，答案为：短路 断路\n 考点：电路故障分析",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014030404334652158060/SYS201403040434040840226380_ST.files/image001.png",
+      "local": "images/a5/a5fbc4c7c6e4d7a068b31ec3474ee0a017116aea.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0e15b0285387c54f905abc0ff3b0691e",
+  "textHash": "2acbacb6a6f7d2325f3b",
+  "crawledAt": "2026-12-11T13:52:42.761Z"
+}

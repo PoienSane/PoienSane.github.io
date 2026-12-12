@@ -1,0 +1,53 @@
+{
+  "id": "afb8d2720b537d6078c6bbbb3342eed4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2014-2015学年四川雅安中学初三12月月考物理试卷（解析版）",
+  "year": "2014",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小刚同学家有一台电热水器，铭牌如下表所示。</p><table><tbody><tr><td><p>小天鹅“蓝金刚”XCD－50B型全自动电热水器</p></td></tr><tr><td><p>额定功率（kW）</p></td><td><p>2</p></td><td><p>加热方式</p></td><td><p>电加热器</p></td></tr><tr><td><p>额定电压（V）</p></td><td><p>220</p></td><td><p>类别</p></td><td><p>防触电保护一类</p></td></tr><tr><td><p>温度设定范围（$^\\circ\\mathrm{C}$）</p></td><td><p>20～90</p></td><td><p>净重（kg）</p></td><td><p>20</p></td></tr><tr><td><p>容量（L）</p></td><td><p>50</p></td><td><p>整机外形尺寸（mm）</p></td><td><p>$530\\times 400$</p></td></tr><tr><td><p>出厂时间</p></td><td><p>2013年10月1日</p></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p>根据铭牌所提供的信息，求：</p><p>（1）该电热水器电热丝正常工作时的电阻是多大？（2分）</p><p>（2）电热水器正常工作持续$45\\,\\mathrm{min}$产生的热量是多少焦？（3分）</p><p>（3）若夏天用电高峰时家庭电路的实际电压只有$198\\,\\mathrm{V}$，不考虑电热丝电阻随温度的变化，则电热水器在用电高峰时的实际功率为多少？（3分）</p>",
+  "options": [],
+  "answer": "⑴$24.2\\,\\mathrm{\\Omega }$；⑵$5.4\\times 106\\,\\mathrm{J}$；（3）$1620\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>试题分析：⑴ 因为 $P_{\\text{额}}=2\\,\\mathrm{kW}=2000\\,\\mathrm{W}$[</p><p>由<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.001.png\">得：<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.002.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.003.png\">$=24.2\\,\\mathrm{\\Omega }$</p><p>（2）因为$t=45\\,\\mathrm{min}=2700\\,\\mathrm{s}$，且电热水器将电能全部转化为热量</p><p>所以，$Q=W=Pt$ $=P_{\\text{额}}\\,\\mathrm{t}=2000\\,\\mathrm{W}\\times 2700\\,\\mathrm{s}=5.4\\times 106\\,\\mathrm{J}$</p><p>（3）不考虑电热丝电阻随温度的变化，由<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.001.png\">可知，电阻不变的情况下，电功率与电压的平方成正比，所以，<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.004.png\">$\\cdot$<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.005.png\">$=$（<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.006.png\">$\\times 2000\\,\\mathrm{W}=1620\\,\\mathrm{W}$</p><p>考点：电功率的有关计算</p>",
+  "answerIsImage": false,
+  "stemText": "小刚同学家有一台电热水器，铭牌如下表所示。\n小天鹅“蓝金刚”XCD－50B型全自动电热水器\n | \n额定功率（kW）\n | 2\n | 加热方式\n | 电加热器\n | \n额定电压（V）\n | 220\n | 类别\n | 防触电保护一类\n | \n温度设定范围（$^\\circ\\mathrm{C}$）\n | 20～90\n | 净重（kg）\n | 20\n | \n容量（L）\n | 50\n | 整机外形尺寸（mm）\n | $530\\times 400$\n | \n出厂时间\n | 2013年10月1日\n | \n | | | | \n根据铭牌所提供的信息，求：\n（1）该电热水器电热丝正常工作时的电阻是多大？（2分）\n（2）电热水器正常工作持续$45\\,\\mathrm{min}$产生的热量是多少焦？（3分）\n（3）若夏天用电高峰时家庭电路的实际电压只有$198\\,\\mathrm{V}$，不考虑电热丝电阻随温度的变化，则电热水器在用电高峰时的实际功率为多少？（3分）",
+  "answerText": "⑴$24.2\\,\\mathrm{\\Omega }$；⑵$5.4\\times 106\\,\\mathrm{J}$；（3）$1620\\,\\mathrm{W}$ 【解析】\n试题分析：⑴ 因为 $P_{\\text{额}}=2\\,\\mathrm{kW}=2000\\,\\mathrm{W}$[\n由[图]得：[图]$=$[图]$=24.2\\,\\mathrm{\\Omega }$\n（2）因为$t=45\\,\\mathrm{min}=2700\\,\\mathrm{s}$，且电热水器将电能全部转化为热量\n所以，$Q=W=Pt$ $=P_{\\text{额}}\\,\\mathrm{t}=2000\\,\\mathrm{W}\\times 2700\\,\\mathrm{s}=5.4\\times 106\\,\\mathrm{J}$\n（3）不考虑电热丝电阻随温度的变化，由[图]可知，电阻不变的情况下，电功率与电压的平方成正比，所以，[图]$\\cdot$[图]$=$（[图]$\\times 2000\\,\\mathrm{W}=1620\\,\\mathrm{W}$\n考点：电功率的有关计算",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.001.png",
+      "local": "images/d4/d42448eec12f447f5df692e6b565985d48be76e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.002.png",
+      "local": "images/47/4777d9a2a139918c92d57d5968192e02645dc140.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.003.png",
+      "local": "images/74/746a6aaa3927a97400dcc5162ac58a1d34ad715a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.004.png",
+      "local": "images/d4/d4f2cdd73f8d49d4f119467d11f9b1afee54bae4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.005.png",
+      "local": "images/58/58a4eaf48fa57c8b5be66b90ce0fea17e3758709.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2015031106041489103771/SYS201503110604166411597046_DA/SYS201503110604166411597046_DA.006.png",
+      "local": "images/8c/8c7e8b3176bfb24ec5bab412f7f8857f27d8cb83.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_afb8d2720b537d6078c6bbbb3342eed4",
+  "textHash": "e3b334383bb5283977af",
+  "crawledAt": "2026-12-11T13:59:46.206Z"
+}

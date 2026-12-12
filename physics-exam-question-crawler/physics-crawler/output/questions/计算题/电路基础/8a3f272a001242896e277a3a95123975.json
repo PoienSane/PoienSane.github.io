@@ -1,0 +1,37 @@
+{
+  "id": "8a3f272a001242896e277a3a95123975",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/78/7ad1245b.png\">如图所示电路，$\\mathrm{R_{1}}$＞$\\mathrm{R_{3}}$且$R_{1}=6\\,\\mathrm{\\Omega }$，当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$、$\\mathrm{S_{4}}$闭合时，通过$\\mathrm{R_{2}}$的电流为0.5安；当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{3}}$的功率是0.18瓦，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{4}}$闭合时与$S_{l}$、$\\mathrm{S_{3}}$、$\\mathrm{S_{4}}$闭合时相比，干路电流改变了$2\\,\\mathrm{A}$，且$\\mathrm{R_{3}}$的功率变为$18\\,\\mathrm{W}$，<br>求：<br>（1）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电阻之比．<br>（2）电源电压．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>画出三种情况的等效电路图：<br>（1）根据并联电路中各支路两端的电压相等和欧姆定律表示出图1中电源的电压，根据$P=I^{2}R$分别表示出图2和图3中$\\mathrm{R_{3}}$的功率，根据$\\mathrm{R_{1}}$＞$\\mathrm{R_{3}}$可知图3中干路电流大于图1中干路电流，利用并联电路的特点和欧姆定律表示出干路电流的变化，利用$P=I^{2}R$结合$\\mathrm{R_{3}}$的功率关系求出两图图2和图3中通过$\\mathrm{R_{3}}$的电流，利用电源的电压不变得出电阻之间的关系，联立等式即可求出$\\mathrm{R_{2}}$的阻值，进一步求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电阻之比；<br>（2）根据$P=UI$结合图3中$\\mathrm{R_{3}}$的功率求出电源的电压．</p><p><em>解答：</em>解：当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$、$\\mathrm{S_{4}}$闭合时，等效电路图如图1所示；<br>当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，等效电路图如图2所示；<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{4}}$闭合时，等效电路图如图3所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/77/aa9bb4d7.png\"><br>由图1得：<br>$U=I_{2}R_{2}=0.5\\times R_{2}--$①<br>由图2得：<br>$P_{3}=I_{\\text{串}}^{2}R^{3}=0.18\\,\\mathrm{W}--$②<br>由图3得：<br>$\\mathrm{P_{3}}$′$=I_{3}$′$R_{3}=18\\,\\mathrm{W}--$③<br>∵$\\mathrm{R_{1}}$＞$\\mathrm{R_{3}}$，<br>∴I′＞I，<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{4}}$闭和时，<br>$\\Delta I=I$′-I=<table><tbody><tr><td>U</td></tr><tr><td>I3′</td></tr></tbody></table>-<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>2U</td></tr><tr><td>3R3</td></tr></tbody></table>$=2\\,\\mathrm{A}-----$④<br>由①④两式得：$6R_{2}-R_{2}R_{3}-24R_{3}=0----$⑤<br>∵<table><tbody><tr><td>P3</td></tr><tr><td>P′3</td></tr></tbody></table>$=$<table><tbody><tr><td>I2串R3</td></tr><tr><td>(I′3)2R3</td></tr></tbody></table>$=$（<table><tbody><tr><td>I串</td></tr><tr><td>I′3</td></tr></tbody></table>）$^{2}=$<table><tbody><tr><td>$1.8\\,\\mathrm{W}$</td></tr><tr><td>$18\\,\\mathrm{W}$</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>10</td></tr></tbody></table>，<br>∴根据电源的电压不变可得：<br><table><tbody><tr><td>I串</td></tr><tr><td>I′3</td></tr></tbody></table>$=$<table><tbody><tr><td><table><tbody><tr><td>U</td></tr><tr><td>R1+R2+R3</td></tr></tbody></table></td></tr><tr><td><table><tbody><tr><td>U</td></tr><tr><td>R3</td></tr></tbody></table></td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>10</td></tr></tbody></table>，<br>∴$9R_{3}=R_{1}+R_{2}=6+R_{2}---------$⑥<br>由⑤⑥两式得：$R_{2}=12\\,\\mathrm{\\Omega }$，<br>所以<table><tbody><tr><td>R1</td></tr><tr><td>R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{\\Omega }$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>；<br>（2）由图3得，I'$_{3}=6I_{2}=6\\times 0.5\\,\\mathrm{A}=3\\,\\mathrm{A}$<br>U=<table><tbody><tr><td>P′3</td></tr><tr><td>I′3</td></tr></tbody></table>$=$<table><tbody><tr><td>$18\\,\\mathrm{W}$</td></tr><tr><td>$3\\,\\mathrm{A}$</td></tr></tbody></table>$=6\\,\\mathrm{V}$．<br>答：（1）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电阻之比为1：2；<br>（2）电源电压为$6\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了开关断开和闭合对电路和用电器的影响，以及对电功率和欧姆定律的应用，能分析电路图画出三种情况下的等效电路图是本题的关键",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，$\\mathrm{R_{1}}$＞$\\mathrm{R_{3}}$且$R_{1}=6\\,\\mathrm{\\Omega }$，当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$、$\\mathrm{S_{4}}$闭合时，通过$\\mathrm{R_{2}}$的电流为0.5安；当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，$\\mathrm{R_{3}}$的功率是0.18瓦，当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{4}}$闭合时与$S_{l}$、$\\mathrm{S_{3}}$、$\\mathrm{S_{4}}$闭合时相比，干路电流改变了$2\\,\\mathrm{A}$，且$\\mathrm{R_{3}}$的功率变为$18\\,\\mathrm{W}$，\n求：\n（1）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电阻之比．\n（2）电源电压．",
+  "answerText": "分析：画出三种情况的等效电路图：\n（1）根据并联电路中各支路两端的电压相等和欧姆定律表示出图1中电源的电压，根据$P=I^{2}R$分别表示出图2和图3中$\\mathrm{R_{3}}$的功率，根据$\\mathrm{R_{1}}$＞$\\mathrm{R_{3}}$可知图3中干路电流大于图1中干路电流，利用并联电路的特点和欧姆定律表示出干路电流的变化，利用$P=I^{2}R$结合$\\mathrm{R_{3}}$的功率关系求出两图图2和图3中通过$\\mathrm{R_{3}}$的电流，利用电源的电压不变得出电阻之间的关系，联立等式即可求出$\\mathrm{R_{2}}$的阻值，进一步求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电阻之比；\n（2）根据$P=UI$结合图3中$\\mathrm{R_{3}}$的功率求出电源的电压．\n解答：解：当$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$、$\\mathrm{S_{4}}$闭合时，等效电路图如图1所示；\n当$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$闭合时，等效电路图如图2所示；\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{4}}$闭合时，等效电路图如图3所示．\n[图]\n由图1得：\n$U=I_{2}R_{2}=0.5\\times R_{2}--$①\n由图2得：\n$P_{3}=I_{\\text{串}}^{2}R^{3}=0.18\\,\\mathrm{W}--$②\n由图3得：\n$\\mathrm{P_{3}}$′$=I_{3}$′$R_{3}=18\\,\\mathrm{W}--$③\n∵$\\mathrm{R_{1}}$＞$\\mathrm{R_{3}}$，\n∴I′＞I，\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{4}}$闭和时，\n$\\Delta I=I$′-I=U | \nI3′ | \n-U | \nR1 | \n$=$2U | \n3R3 | \n$=2\\,\\mathrm{A}-----$④\n由①④两式得：$6R_{2}-R_{2}R_{3}-24R_{3}=0----$⑤\n∵P3 | \nP′3 | \n$=$I2串R3 | \n(I′3)2R3 | \n$=$（I串 | \nI′3 | \n）$^{2}=$$1.8\\,\\mathrm{W}$ | \n$18\\,\\mathrm{W}$ | \n$=$1 | \n10 | \n，\n∴根据电源的电压不变可得：\nI串 | \nI′3 | \n$=$U | \nR1+R2+R3 | \n | \nU | \nR3 | \n | \n$=$1 | \n10 | \n，\n∴$9R_{3}=R_{1}+R_{2}=6+R_{2}---------$⑥\n由⑤⑥两式得：$R_{2}=12\\,\\mathrm{\\Omega }$，\n所以R1 | \nR2 | \n$=$$6\\,\\mathrm{\\Omega }$ | \n$12\\,\\mathrm{\\Omega }$ | \n$=$1 | \n2 | \n；\n（2）由图3得，I'$_{3}=6I_{2}=6\\times 0.5\\,\\mathrm{A}=3\\,\\mathrm{A}$\nU=P′3 | \nI′3 | \n$=$$18\\,\\mathrm{W}$ | \n$3\\,\\mathrm{A}$ | \n$=6\\,\\mathrm{V}$．\n答：（1）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的电阻之比为1：2；\n（2）电源电压为$6\\,\\mathrm{V}$．\n点评：本题考查了开关断开和闭合对电路和用电器的影响，以及对电功率和欧姆定律的应用，能分析电路图画出三种情况下的等效电路图是本题的关键",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/78/7ad1245b.png",
+      "local": "images/16/160f1f9a0b1437086b3164f7669e1b4dcc43fc9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/77/aa9bb4d7.png",
+      "local": "images/18/188f6245f8a08bcbc09a55745373f711b72b0d0e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 77,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_8a3f272a001242896e277a3a95123975",
+  "textHash": "ccb617a3e33a47a53aa8",
+  "crawledAt": "2026-12-12T09:48:48.465Z"
+}

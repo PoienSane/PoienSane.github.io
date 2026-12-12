@@ -1,0 +1,50 @@
+{
+  "id": "fbea1afa0cecbd987159497fcaccd47c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>家庭电路中的保险丝烧断了，原因可能是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电路短路"
+    },
+    {
+      "label": "B",
+      "html": "有人触电"
+    },
+    {
+      "label": "C",
+      "html": "灯泡的灯丝断了"
+    },
+    {
+      "label": "D",
+      "html": "零线出现断路"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：家庭电路中的保险丝熔断，是由于电路中的电流过大引起的，而产生电流过大的原因有两个：一是发生了短路，另一个是用电器总功率过大．<br>解答：A、根据I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">得，电路短路时电阻很小，电压不变，电流很大，会熔断保险丝，符合题意；<br>B、有人触电，是有电流通过人体，不会使电路中的电流过大，不会使保险丝熔断；<br>C、灯泡的灯丝断，通过灯丝的电流为0，不会使电路中的电流过大，不会使保险丝熔断；<br>D、零线出现断路，使电路中的电流为0，不会使保险丝熔断．<br>故选A．<br>点评：本题考查了保险丝熔断的原因和电流过大的原因，属于基础题目．",
+  "answerIsImage": false,
+  "stemText": "家庭电路中的保险丝烧断了，原因可能是",
+  "answerText": "A 分析：家庭电路中的保险丝熔断，是由于电路中的电流过大引起的，而产生电流过大的原因有两个：一是发生了短路，另一个是用电器总功率过大．\n解答：A、根据I=[图]得，电路短路时电阻很小，电压不变，电流很大，会熔断保险丝，符合题意；\nB、有人触电，是有电流通过人体，不会使电路中的电流过大，不会使保险丝熔断；\nC、灯泡的灯丝断，通过灯丝的电流为0，不会使电路中的电流过大，不会使保险丝熔断；\nD、零线出现断路，使电路中的电流为0，不会使保险丝熔断．\n故选A．\n点评：本题考查了保险丝熔断的原因和电流过大的原因，属于基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fbea1afa0cecbd987159497fcaccd47c",
+  "textHash": "bf43e92224ee15c8e871",
+  "crawledAt": "2026-12-12T09:25:14.705Z"
+}

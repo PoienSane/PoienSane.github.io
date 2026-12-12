@@ -1,0 +1,93 @@
+{
+  "id": "50931efa62d5867b4eb82797e9ba0be1",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>图甲是芳芳家某型号电热加湿器的原理图,下表丙为其部分技术参数。R1、R2为发热电阻,不考虑温度对电阻的影响,且$R2=3R1,S$为旋转型开关,1、2、3,4为触点,，通过旋转开关S可实现“关”“低档”高档”之间的切换（低档为小功率加热，高档为大功率加热）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_ST/SYS201906050826117361316516_ST.001.png\" width=\"554\" height=\"127\"></p><p>（1）求加湿器处于低档位置时的发热功率;</p><p>（2）某次使用加温器工作时,加湿器注水仓中加注冷水已达到最大注水量。如图乙所示是该次使用加湿器工作$30\\,\\mathrm{min}$的图象,请计算加湿器在高档正常工作时消耗的电能。如果电阻R1在此次高档加热时产生的热量全部被水吸收,可以使注水仓中冷水的温度升高多少$^\\circ\\mathrm{C}$?[计算结果保留整数,水的比热容为$4.2\\times 10$３J/（$kg\\cdot ^\\circ\\mathrm{C}$]</p><p> （3）一天,芳芳断开家中其他所有用电器,只接通加湿器在低加热,发现家中如图丁所的电能表的转盘在$5\\,\\mathrm{min}$内转了27圈,求此时电阻R１的实际加热功率是多少?</p>",
+  "options": [],
+  "answer": "（1）$100\\,\\mathrm{W}$ （2）14<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.001.png\" width=\"17\" height=\"19\" class=\"math-img\"> （3）$120\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>（1）由电路图可知，开关接2、3时电路为两电阻串联电路，开关置于3、4时只有R1连入电路，比较两种情况下电路中的总电阻，根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.002.png\" width=\"16\" height=\"36\" class=\"math-img\">可知其功率关系，功率大的加热状态，否则为保温状态；</p><p>（2）水箱装满水时水的体积和水箱的容积相等，根据$m=\\rho V$求出水的质量，根据$W=Pt$求出加热$30\\,\\mathrm{min}$水吸收的热量，不考虑热损失$W=Q$吸，根据$Q_{\\text{吸}}=cm\\Delta t$求出水升高的温度．</p><p>（3）根据题意求出转27圈消耗的电能，根据P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.003.png\" width=\"14\" height=\"33\" class=\"math-img\">求出点加热器实际加热功率。</p><p>（1）由图甲知，开关S接“1、2”时电路断路为关；“2、3”时两电阻串联，接“3、4”时只有R1接入电路，电源电压一定，由P＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.002.png\" width=\"16\" height=\"36\" class=\"math-img\">可知，接“2、3”时电阻最大，为低档，接“3、4”时电阻最小，为高档；由图乙知，高档功率<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.004.png\" width=\"163\" height=\"36\">可得R1的阻值：R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.005.png\" width=\"82\" height=\"38\" class=\"math-img\">＝$121\\,\\mathrm{\\Omega }$；由题知，R2＝3R1，低档发热功率：P低＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.006.png\" width=\"200\" height=\"38\">＝$100\\,\\mathrm{W}$；（2）由图乙知，工作$30\\,\\mathrm{min}$时，其中高档$10\\,\\mathrm{min}$，低档$20\\,\\mathrm{min}$，所以加湿器在高档正常工作时消耗的电能：W＝W高＝P高t高＝$400\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}$＝$2.4\\times 105\\,\\mathrm{J}$。高档加热时产生的热量全部被水吸收即W高耗＝Q水＝2.4<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.007.png\" width=\"48\" height=\"23\" class=\"math-img\">J<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.008.png\" width=\"86\" height=\"22\" class=\"math-img\">,解得<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.009.png\" width=\"247\" height=\"39\">14<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.001.png\" width=\"17\" height=\"19\" class=\"math-img\">.（3）电能表表盘上的参数2700r/kw<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.010.png\" width=\"23\" height=\"19\" class=\"math-img\">.由题意得电能表的转盘在$5\\,\\mathrm{min}$内转了27圈消耗的电能W<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.011.png\" width=\"77\" height=\"33\" class=\"math-img\">kw<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.012.png\" width=\"13\" height=\"19\" class=\"math-img\">h<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.013.png\" width=\"44\" height=\"33\" class=\"math-img\"> kwh, 此时电阻R１的实际加热功率P<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.014.png\" width=\"125\" height=\"54\">0.12kw<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.015.png\" width=\"22\" height=\"19\" class=\"math-img\">$120\\,\\mathrm{W}$.</p>",
+  "answerIsImage": false,
+  "stemText": "图甲是芳芳家某型号电热加湿器的原理图,下表丙为其部分技术参数。R1、R2为发热电阻,不考虑温度对电阻的影响,且$R2=3R1,S$为旋转型开关,1、2、3,4为触点,，通过旋转开关S可实现“关”“低档”高档”之间的切换（低档为小功率加热，高档为大功率加热）\n[图]\n（1）求加湿器处于低档位置时的发热功率;\n（2）某次使用加温器工作时,加湿器注水仓中加注冷水已达到最大注水量。如图乙所示是该次使用加湿器工作$30\\,\\mathrm{min}$的图象,请计算加湿器在高档正常工作时消耗的电能。如果电阻R1在此次高档加热时产生的热量全部被水吸收,可以使注水仓中冷水的温度升高多少$^\\circ\\mathrm{C}$?[计算结果保留整数,水的比热容为$4.2\\times 10$３J/（$kg\\cdot ^\\circ\\mathrm{C}$]\n （3）一天,芳芳断开家中其他所有用电器,只接通加湿器在低加热,发现家中如图丁所的电能表的转盘在$5\\,\\mathrm{min}$内转了27圈,求此时电阻R１的实际加热功率是多少?",
+  "answerText": "（1）$100\\,\\mathrm{W}$ （2）14[图] （3）$120\\,\\mathrm{W}$ 【解析】\n（1）由电路图可知，开关接2、3时电路为两电阻串联电路，开关置于3、4时只有R1连入电路，比较两种情况下电路中的总电阻，根据P=[图]可知其功率关系，功率大的加热状态，否则为保温状态；\n（2）水箱装满水时水的体积和水箱的容积相等，根据$m=\\rho V$求出水的质量，根据$W=Pt$求出加热$30\\,\\mathrm{min}$水吸收的热量，不考虑热损失$W=Q$吸，根据$Q_{\\text{吸}}=cm\\Delta t$求出水升高的温度．\n（3）根据题意求出转27圈消耗的电能，根据P=[图]求出点加热器实际加热功率。\n（1）由图甲知，开关S接“1、2”时电路断路为关；“2、3”时两电阻串联，接“3、4”时只有R1接入电路，电源电压一定，由P＝[图]可知，接“2、3”时电阻最大，为低档，接“3、4”时电阻最小，为高档；由图乙知，高档功率[图]可得R1的阻值：R1＝[图]＝$121\\,\\mathrm{\\Omega }$；由题知，R2＝3R1，低档发热功率：P低＝[图]＝$100\\,\\mathrm{W}$；（2）由图乙知，工作$30\\,\\mathrm{min}$时，其中高档$10\\,\\mathrm{min}$，低档$20\\,\\mathrm{min}$，所以加湿器在高档正常工作时消耗的电能：W＝W高＝P高t高＝$400\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}$＝$2.4\\times 105\\,\\mathrm{J}$。高档加热时产生的热量全部被水吸收即W高耗＝Q水＝2.4[图]J[图],解得[图]14[图].（3）电能表表盘上的参数2700r/kw[图].由题意得电能表的转盘在$5\\,\\mathrm{min}$内转了27圈消耗的电能W[图]kw[图]h[图] kwh, 此时电阻R１的实际加热功率P[图]0.12kw[图]$120\\,\\mathrm{W}$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_ST/SYS201906050826117361316516_ST.001.png",
+      "local": "images/a4/a4000d6ec6894c13167d9ce0b139c67bcd3f4ecb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.001.png",
+      "local": "images/6d/6d06a2b7646f75a6f9c940224b1c7562ee22083f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.002.png",
+      "local": "images/26/264f774550e6f3a1c956df783d156e115dd5a546.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.003.png",
+      "local": "images/b6/b62e96a9af26d3a12335c2024821319102ae643c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.004.png",
+      "local": "images/7c/7c731d26d8a38bd1246d78a139e7e9c05a51d621.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.005.png",
+      "local": "images/ec/ec5bd83dbc0c09daab53e625dcab390145fb2265.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.006.png",
+      "local": "images/80/80982974a5e93f00c03ac2478331caaa72dd1940.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.007.png",
+      "local": "images/02/025f644852be027f5db47491f8e32367fe2abf6a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.008.png",
+      "local": "images/92/92938199d18cb02a5ded285436551a86302b325e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.009.png",
+      "local": "images/b4/b47ed33fec535162b661e8617c74c7b5dcd991b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.010.png",
+      "local": "images/9f/9f0e284cb99f2e9d095440459cc2b8d2ec9b0fc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.011.png",
+      "local": "images/46/46ab1d80edee549ddb710348b967c9df7c148e70.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.012.png",
+      "local": "images/ff/ff986e2358727351b84ad125fff472a2e9c1d147.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.013.png",
+      "local": "images/0e/0e2549108abf2e7d7835a81fa2e1acf200d028e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.014.png",
+      "local": "images/19/19287dece3e37bb574f265cee969a8e63f342c80.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/05/08/c14d0e0c/SYS201906050826117361316516_DA/SYS201906050826117361316516_DA.015.png",
+      "local": "images/07/079c3dc96b73e3e280adae694a5b55426f83ed48.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_50931efa62d5867b4eb82797e9ba0be1",
+  "textHash": "5076c73b535fe3cd3f7a",
+  "crawledAt": "2026-12-12T08:48:27.155Z"
+}

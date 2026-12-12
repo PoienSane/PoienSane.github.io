@@ -1,0 +1,33 @@
+{
+  "id": "8466885d3b289fb089aabe8e45e722dc",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在探究电路的电压规律实验时用了下图中的某个电路，已知$R_{1}=R_{2}&lt;R_{3}$，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$和$\\mathrm{V_{3}}$的读数分别为1．$0\\,\\mathrm{V}$、1．$5\\,\\mathrm{V}$和2．$5\\,\\mathrm{V}$．实验时的电路图应是（ ）<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500202088715449.jpg\"></p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "<p><br>试题分析：解此类题时，按以下思路：（1）根据串、并联电路电压特点判断电路是串联，还是并联；（2）根据题干提供的数据进行判断判断电压表测量哪个用电器两端的电压。因为串联电路中，总电压等于用电器两端的电压的和，并联电路中，各支路两端电压相等．由题中“电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$和$\\mathrm{V_{3}}$的读数分别为1．$0\\,\\mathrm{V}$、1．$5\\,\\mathrm{V}$和2．$5\\,\\mathrm{V}$”可知电压表示数不同，即两个电阻是串联的，且电压表$\\mathrm{V_{3}}$测的是总电压；又因为“串联电路中，电流处处相等，根据$U=IR$，阻值大的电阻两端的电压大”， 已知$R_{1}=R_{2}&lt;R_{3}$可知：$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$或$\\mathrm{R_{2}}$两端电压，$\\mathrm{V_{2}}$测$\\mathrm{R_{3}}$两端电压。分析电路图可知选B．</p>",
+  "answerIsImage": false,
+  "stemText": "在探究电路的电压规律实验时用了下图中的某个电路，已知$R_{1}=R_{2}<R_{3}$，电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$和$\\mathrm{V_{3}}$的读数分别为1．$0\\,\\mathrm{V}$、1．$5\\,\\mathrm{V}$和2．$5\\,\\mathrm{V}$．实验时的电路图应是（ ）\n[图]",
+  "answerText": "B \n试题分析：解此类题时，按以下思路：（1）根据串、并联电路电压特点判断电路是串联，还是并联；（2）根据题干提供的数据进行判断判断电压表测量哪个用电器两端的电压。因为串联电路中，总电压等于用电器两端的电压的和，并联电路中，各支路两端电压相等．由题中“电压表$\\mathrm{V_{1}}$、$\\mathrm{V_{2}}$和$\\mathrm{V_{3}}$的读数分别为1．$0\\,\\mathrm{V}$、1．$5\\,\\mathrm{V}$和2．$5\\,\\mathrm{V}$”可知电压表示数不同，即两个电阻是串联的，且电压表$\\mathrm{V_{3}}$测的是总电压；又因为“串联电路中，电流处处相等，根据$U=IR$，阻值大的电阻两端的电压大”， 已知$R_{1}=R_{2}<R_{3}$可知：$\\mathrm{V_{1}}$测$\\mathrm{R_{1}}$或$\\mathrm{R_{2}}$两端电压，$\\mathrm{V_{2}}$测$\\mathrm{R_{3}}$两端电压。分析电路图可知选B．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500202088715449.jpg",
+      "local": "images/94/941cd6815ee7a7894fb8dffd7eb4b2dda3c88f3e.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8466885d3b289fb089aabe8e45e722dc",
+  "textHash": "5c103ddf77c59edcf921",
+  "crawledAt": "2026-12-12T10:00:04.592Z"
+}

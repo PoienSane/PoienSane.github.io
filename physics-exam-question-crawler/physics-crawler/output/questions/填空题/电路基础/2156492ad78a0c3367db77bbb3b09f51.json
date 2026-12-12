@@ -1,0 +1,41 @@
+{
+  "id": "2156492ad78a0c3367db77bbb3b09f51",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某灯泡甲上标有“PZ220-40”的字样，“PZ”表示普通白炽灯，正常发光时工作电流是________A．若将它与“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的灯泡乙串联接入照明电路，两灯工作时，较亮的是________灯 （填“甲”或“乙”）．</p>",
+  "options": [],
+  "answer": "0.18 甲",
+  "analysis": "分析：根据灯泡的铭牌可知额定电压和额定电流，根据I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19278.png\">求出正常发光时工作电流；根据R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">可比较两灯泡电阻的大小，串联时通过两灯泡的电流相等，再根据$P=I^{2}R$比较两灯泡的实际功率，而灯泡的亮暗取决于实际功率的大小．<br>解答：灯泡甲正常发光时工作电流为I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19278.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208846.png\">$\\approx 0.18\\,\\mathrm{A}$；<br>根据R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19319.png\">可知，额定电压相同时，甲灯泡的额定功率小，电阻大；<br>当两灯泡串联时，通过的电流相等，<br>由$P=I^{2}R$可知，甲灯泡电阻大，实际功率就大，故灯泡较亮．<br>故答案为：0.18；甲．<br>点评：本题考查了串联电路的电流特点和并联电路的电压特点，关键是电功率公式的灵活运用，以及对灯泡铭牌含义的理解和掌握．",
+  "answerIsImage": false,
+  "stemText": "某灯泡甲上标有“PZ220-40”的字样，“PZ”表示普通白炽灯，正常发光时工作电流是________A．若将它与“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的灯泡乙串联接入照明电路，两灯工作时，较亮的是________灯 （填“甲”或“乙”）．",
+  "answerText": "0.18 甲 分析：根据灯泡的铭牌可知额定电压和额定电流，根据I=[图]求出正常发光时工作电流；根据R=[图]可比较两灯泡电阻的大小，串联时通过两灯泡的电流相等，再根据$P=I^{2}R$比较两灯泡的实际功率，而灯泡的亮暗取决于实际功率的大小．\n解答：灯泡甲正常发光时工作电流为I=[图]$=$[图]$\\approx 0.18\\,\\mathrm{A}$；\n根据R=[图]可知，额定电压相同时，甲灯泡的额定功率小，电阻大；\n当两灯泡串联时，通过的电流相等，\n由$P=I^{2}R$可知，甲灯泡电阻大，实际功率就大，故灯泡较亮．\n故答案为：0.18；甲．\n点评：本题考查了串联电路的电流特点和并联电路的电压特点，关键是电功率公式的灵活运用，以及对灯泡铭牌含义的理解和掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19278.png",
+      "local": "images/de/de753561065b1889733a1655317461d9a1a4c1a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19319.png",
+      "local": "images/f3/f331095a704444685d2b124ebfecc19b37e3c316.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208846.png",
+      "local": "images/17/17a7883beff71d8b6f153fb3653877906b459fda.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2156492ad78a0c3367db77bbb3b09f51",
+  "textHash": "fece972246e32ec8062c",
+  "crawledAt": "2026-12-12T09:23:08.498Z"
+}

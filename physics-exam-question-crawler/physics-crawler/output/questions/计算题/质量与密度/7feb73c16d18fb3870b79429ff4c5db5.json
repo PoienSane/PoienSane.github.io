@@ -1,0 +1,49 @@
+{
+  "id": "7feb73c16d18fb3870b79429ff4c5db5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年辽宁省鞍山市中考物理一模试卷（解析版）",
+  "year": "2009",
+  "province": "辽宁",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，容器中装有水，水中有一个木块被细线系着，已知水重$200\\,\\mathrm{N}$，水深为$0.5\\,\\mathrm{m}$，木块的体积为$4\\,\\mathrm{dm^{3}}$，g取$10\\,\\mathrm{N/kg}$．求：<br>（1）水对容器底面的压强是多少？木块受到的浮力是多大？<br>（2）若绳子断了，最终木块漂浮在水面上时，有2/5的体积露出水面，木块的密度是多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知水深和密度，根据$p=\\rho gh$求出水对容器底面的压强，此时木块完全浸没，排开水的体积和本身的体积相等，根据阿基米德原理求出木块受到的浮力；<br>（2）木块漂浮时受到的浮力和自身的重力相等，根据阿基米德原理求出木块受到的浮力，根据密度公式和重力公式求出木块的重力，联立等式即可求出木块的密度．<br><em>解答：</em>已知：$h=0.5\\,\\mathrm{m}$，$V=4\\,\\mathrm{dm^{3}}=0.004\\,\\mathrm{m^{3}}$，$g=10\\,\\mathrm{N/kg}$，$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$<br>求：（1）水对容器底面的压强p，木块受到的浮力是$F_{\\text{浮}}$；<br>（2）木块的密度$\\rho _{\\text{木}}$．<br>解：（1）水对容器底面的压强：<br>$p=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m}=5000\\,\\mathrm{Pa}$，<br>∵此时木块完全浸没，<br>∴$V_{\\text{排}}=V=0.004\\,\\mathrm{m^{3}}$，<br>木块受到的浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.004\\,\\mathrm{m^{3}}=40\\,\\mathrm{N}$；<br>（2）若绳子断了，最终木块漂浮在水面上时，<br>∵木块漂浮在水面上，<br>∴$F_{\\text{浮}}$′$=G_{\\text{木}}$，<br>∵$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，且$\\rho =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/0.png\">，$G=mg$，<br>$\\rho _{\\text{水}}gV_{\\text{排}}$′$=\\rho _{\\text{木}}Vg$，即$\\rho _{\\text{水}}\\,\\mathrm{g}$（V-<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/1.png\">V）$=\\rho _{\\text{木}}Vg$，<br>解得：$\\rho _{\\text{木}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/2.png\">$\\rho _{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/3.png\">$\\times 1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br>答：（1）水对容器底面的压强是$5000\\,\\mathrm{Pa}$，木块受到的浮力是$40\\,\\mathrm{N}$；<br>（2）木块的密度是$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．<br><em>点评：</em>本题考查了液体压强公式、阿基米德原理、密度公式、重力公式和物体浮沉条件的应用，关键是知道物体排开液体的体积等于物体浸入液体部分的体积．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，容器中装有水，水中有一个木块被细线系着，已知水重$200\\,\\mathrm{N}$，水深为$0.5\\,\\mathrm{m}$，木块的体积为$4\\,\\mathrm{dm^{3}}$，g取$10\\,\\mathrm{N/kg}$．求：\n（1）水对容器底面的压强是多少？木块受到的浮力是多大？\n（2）若绳子断了，最终木块漂浮在水面上时，有2/5的体积露出水面，木块的密度是多大？\n[图]",
+  "answerText": "分析：（1）已知水深和密度，根据$p=\\rho gh$求出水对容器底面的压强，此时木块完全浸没，排开水的体积和本身的体积相等，根据阿基米德原理求出木块受到的浮力；\n（2）木块漂浮时受到的浮力和自身的重力相等，根据阿基米德原理求出木块受到的浮力，根据密度公式和重力公式求出木块的重力，联立等式即可求出木块的密度．\n解答：已知：$h=0.5\\,\\mathrm{m}$，$V=4\\,\\mathrm{dm^{3}}=0.004\\,\\mathrm{m^{3}}$，$g=10\\,\\mathrm{N/kg}$，$\\rho _{\\text{水}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$\n求：（1）水对容器底面的压强p，木块受到的浮力是$F_{\\text{浮}}$；\n（2）木块的密度$\\rho _{\\text{木}}$．\n解：（1）水对容器底面的压强：\n$p=\\rho _{\\text{水}}gh=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.5\\,\\mathrm{m}=5000\\,\\mathrm{Pa}$，\n∵此时木块完全浸没，\n∴$V_{\\text{排}}=V=0.004\\,\\mathrm{m^{3}}$，\n木块受到的浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 0.004\\,\\mathrm{m^{3}}=40\\,\\mathrm{N}$；\n（2）若绳子断了，最终木块漂浮在水面上时，\n∵木块漂浮在水面上，\n∴$F_{\\text{浮}}$′$=G_{\\text{木}}$，\n∵$F_{\\text{浮}}=\\rho gV_{\\text{排}}$，且$\\rho =$[图]，$G=mg$，\n$\\rho _{\\text{水}}gV_{\\text{排}}$′$=\\rho _{\\text{木}}Vg$，即$\\rho _{\\text{水}}\\,\\mathrm{g}$（V-[图]V）$=\\rho _{\\text{木}}Vg$，\n解得：$\\rho _{\\text{木}}=$[图]$\\rho _{\\text{水}}=$[图]$\\times 1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}=0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n答：（1）水对容器底面的压强是$5000\\,\\mathrm{Pa}$，木块受到的浮力是$40\\,\\mathrm{N}$；\n（2）木块的密度是$0.6\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．\n点评：本题考查了液体压强公式、阿基米德原理、密度公式、重力公式和物体浮沉条件的应用，关键是知道物体排开液体的体积等于物体浸入液体部分的体积．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_ST/images0.png",
+      "local": "images/73/73a4eae32d033f27f6f5df22bed24c9e354d39e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/0.png",
+      "local": "images/38/38707a246938f6bd8fb3321afc71d1143cd9fa02.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/1.png",
+      "local": "images/2f/2f8ef959f781e979ade14a0bda1c1533aecb0fdc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/2.png",
+      "local": "images/d2/d21b8e05dc20201652cbb151dba2f52bf4976125.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024151519816695724/SYS201310241515198166957022_DA/3.png",
+      "local": "images/23/23710572476be0b15d048976dea9ba2763fd918f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7feb73c16d18fb3870b79429ff4c5db5",
+  "textHash": "1701cd9880033ddac18e",
+  "crawledAt": "2026-12-12T08:42:31.928Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ef96ea9dc24f3690447a8f252239463c",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "7．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/246/193b1ad7.png\">小明用如图所示的电路进行实验，$\\mathrm{R_{0}}$为定值电阻，闭合开关S后，当滑片P在某两点之间滑动时，电流表的示数变化范围是0.5～$2\\,\\mathrm{A}$，电压表的示数变化范围是2～$8\\,\\mathrm{V}$，小明通过推算，得出以下四个结论，其中正确的是（ ）<table><tbody><tr><td></td><td>A．</td><td>定值电阻$\\mathrm{R_{0}}$的阻值为$5\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>B．</td><td>电源电压为$12\\,\\mathrm{V}$</td></tr><tr><td></td><td>C．</td><td>变阻器连人电路的电阻变化范围为0～$16\\,\\mathrm{\\Omega }$</td></tr><tr><td></td><td>D．</td><td>电路消耗的总电功率变化范围为5～$20\\,\\mathrm{W}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，定值电阻与滑动变阻器串联，电压表测滑动变阻器两端电压，电流表测电路电流；<br>根据串联电路特点及欧姆定律可以求出电源电压与定值电阻阻值；已知电压表示数和电流表示数，由欧姆定律可求出变阻器接入电路电阻的范围；由电功率公式可以求出电路消耗总功率变化范围．</p><p><b>解答</b> 解：<br>由图知，$\\mathrm{R_{0}}$与滑动变阻器串联，电压表测滑动变阻器两端电压，电流表测电路中电流．<br>AB、滑动变阻器接入电路阻值越大，总电阻越大，由I=$\\frac{U}{R}$知电路电流越小，电压表示数越大，<br>所以电流表示数为$0.5\\,\\mathrm{A}$时，电压表示数为$8\\,\\mathrm{V}$，电流表示数为$2\\,\\mathrm{A}$时，电压表示数为$2\\,\\mathrm{V}$，<br>由串联电路的电压特点和欧姆定律可得：<br>电源电压：$U=U_{V}+IR$，即$U=8\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R$，<br>同理：$U=2\\,\\mathrm{V}+2\\,\\mathrm{A}\\times R$，<br>解之：$R=4\\,\\mathrm{\\Omega }$，$U=10\\,\\mathrm{V}$，故A、B错误；<br>C、滑动变阻器接入电路的阻值为：<br>$R_{\\text{滑}}=\\frac{{U}_{\\text{滑}}}{I}=\\frac{2V}{2A}=1\\,\\mathrm{\\Omega }$，$R_{\\text{滑}}$′$=\\frac{{U}_{\\text{滑}}′}{I′}=\\frac{8V}{0.5A}=16\\,\\mathrm{\\Omega }$，<br>则变阻器连入电路的阻值变化范围为$1\\,\\mathrm{\\Omega }$～$16\\,\\mathrm{\\Omega }$，故C错误；<br>D、电路消耗的功率分别为：<br>$P=UI=10\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=20\\,\\mathrm{W}$，P′$=UI$′$=10\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=5\\,\\mathrm{W}$，<br>所以电路消耗的总电功率变化范围为5～$20\\,\\mathrm{W}$．故D正确．<br>故选D．</p><p><b>点评</b> 本题考查了串联电路特点、欧姆定律及电功率公式的应用，解题的关键是正确找到电流表不同示数时对应的电压表示数．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "7．[图]小明用如图所示的电路进行实验，$\\mathrm{R_{0}}$为定值电阻，闭合开关S后，当滑片P在某两点之间滑动时，电流表的示数变化范围是0.5～$2\\,\\mathrm{A}$，电压表的示数变化范围是2～$8\\,\\mathrm{V}$，小明通过推算，得出以下四个结论，其中正确的是（ ） | A． | 定值电阻$\\mathrm{R_{0}}$的阻值为$5\\,\\mathrm{\\Omega }$ | \n | B． | 电源电压为$12\\,\\mathrm{V}$ | \n | C． | 变阻器连人电路的电阻变化范围为0～$16\\,\\mathrm{\\Omega }$ | \n | D． | 电路消耗的总电功率变化范围为5～$20\\,\\mathrm{W}$ |",
+  "answerText": "分析 由电路图可知，定值电阻与滑动变阻器串联，电压表测滑动变阻器两端电压，电流表测电路电流；\n根据串联电路特点及欧姆定律可以求出电源电压与定值电阻阻值；已知电压表示数和电流表示数，由欧姆定律可求出变阻器接入电路电阻的范围；由电功率公式可以求出电路消耗总功率变化范围．\n解答 解：\n由图知，$\\mathrm{R_{0}}$与滑动变阻器串联，电压表测滑动变阻器两端电压，电流表测电路中电流．\nAB、滑动变阻器接入电路阻值越大，总电阻越大，由I=$\\frac{U}{R}$知电路电流越小，电压表示数越大，\n所以电流表示数为$0.5\\,\\mathrm{A}$时，电压表示数为$8\\,\\mathrm{V}$，电流表示数为$2\\,\\mathrm{A}$时，电压表示数为$2\\,\\mathrm{V}$，\n由串联电路的电压特点和欧姆定律可得：\n电源电压：$U=U_{V}+IR$，即$U=8\\,\\mathrm{V}+0.5\\,\\mathrm{A}\\times R$，\n同理：$U=2\\,\\mathrm{V}+2\\,\\mathrm{A}\\times R$，\n解之：$R=4\\,\\mathrm{\\Omega }$，$U=10\\,\\mathrm{V}$，故A、B错误；\nC、滑动变阻器接入电路的阻值为：\n$R_{\\text{滑}}=\\frac{{U}_{\\text{滑}}}{I}=\\frac{2V}{2A}=1\\,\\mathrm{\\Omega }$，$R_{\\text{滑}}$′$=\\frac{{U}_{\\text{滑}}′}{I′}=\\frac{8V}{0.5A}=16\\,\\mathrm{\\Omega }$，\n则变阻器连入电路的阻值变化范围为$1\\,\\mathrm{\\Omega }$～$16\\,\\mathrm{\\Omega }$，故C错误；\nD、电路消耗的功率分别为：\n$P=UI=10\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=20\\,\\mathrm{W}$，P′$=UI$′$=10\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=5\\,\\mathrm{W}$，\n所以电路消耗的总电功率变化范围为5～$20\\,\\mathrm{W}$．故D正确．\n故选D．\n点评 本题考查了串联电路特点、欧姆定律及电功率公式的应用，解题的关键是正确找到电流表不同示数时对应的电压表示数．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/246/193b1ad7.png",
+      "local": "images/d9/d913dcc72a08f9a7da8aaef97f48bd6f01d1fec0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ef96ea9dc24f3690447a8f252239463c",
+  "textHash": "59f94c53b0d6c30ddefe",
+  "crawledAt": "2026-12-12T09:03:10.047Z"
+}

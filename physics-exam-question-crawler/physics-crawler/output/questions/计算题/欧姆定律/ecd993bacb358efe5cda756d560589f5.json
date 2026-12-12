@@ -1,0 +1,37 @@
+{
+  "id": "ecd993bacb358efe5cda756d560589f5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．如图所示，一个无穷电阻网络，每个电阻均为R，试求两点间的等效电阻<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/132/704a6577.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 把网络自CD截成两部分，等效电路图如图所示，$R_{n-1}$为无限部分的总电阻；CD之间向右的部分（不包括标R的一个电阻），所有电阻的等效电阻组成的电路的电阻值也是相等的，然后由串并联电路的电阻值的特点即可求出．</p><p><b>解答</b> 解：把网络自CD截成两部分，等效电路图如图所示，$R_{n-1}$为无限部分的总电阻．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201511/166/d0df514c.png\"><br>可知：$R_{AB}=2R+R_{CD}$，其中$R_{CD}=\\frac{R•{R}_{n-1}}{R+{R}_{n-1}}$，故$R_{AB}=2R+\\frac{R•{R}_{n-1}}{R+{R}_{n-1}}$，<br>分析网络结构特点，由极限概念可知，当n→∞时，$R_{AB}=R_{n}=R_{n-1}=R_{\\infty }$，<br>因此有 $R_{\\infty }=2R+\\frac{R•{R}_{n-1}}{R+{R}_{n-1}}$，即：$R^{2}-2R$•$R_{\\infty }-2R^{2}=0$，<br>解得：$R_{\\infty }=$（$1\\pm\\sqrt{3}$）R<br>因R必为正，舍去负根，<br>所以，A、B间的等效电阻为：<br>$R_{AB}=R_{\\infty }=$（1+$\\sqrt{3}$）R<br>答：A、B间的等效电阻$R_{AB}$是（1+$\\sqrt{3}$）R．</p><p><b>点评</b> 本题考查了串并联电路的特点和计算，关键是搞清楚电路的结构，难度适中．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．如图所示，一个无穷电阻网络，每个电阻均为R，试求两点间的等效电阻\n[图]",
+  "answerText": "分析 把网络自CD截成两部分，等效电路图如图所示，$R_{n-1}$为无限部分的总电阻；CD之间向右的部分（不包括标R的一个电阻），所有电阻的等效电阻组成的电路的电阻值也是相等的，然后由串并联电路的电阻值的特点即可求出．\n解答 解：把网络自CD截成两部分，等效电路图如图所示，$R_{n-1}$为无限部分的总电阻．\n[图]\n可知：$R_{AB}=2R+R_{CD}$，其中$R_{CD}=\\frac{R•{R}_{n-1}}{R+{R}_{n-1}}$，故$R_{AB}=2R+\\frac{R•{R}_{n-1}}{R+{R}_{n-1}}$，\n分析网络结构特点，由极限概念可知，当n→∞时，$R_{AB}=R_{n}=R_{n-1}=R_{\\infty }$，\n因此有 $R_{\\infty }=2R+\\frac{R•{R}_{n-1}}{R+{R}_{n-1}}$，即：$R^{2}-2R$•$R_{\\infty }-2R^{2}=0$，\n解得：$R_{\\infty }=$（$1\\pm\\sqrt{3}$）R\n因R必为正，舍去负根，\n所以，A、B间的等效电阻为：\n$R_{AB}=R_{\\infty }=$（1+$\\sqrt{3}$）R\n答：A、B间的等效电阻$R_{AB}$是（1+$\\sqrt{3}$）R．\n点评 本题考查了串并联电路的特点和计算，关键是搞清楚电路的结构，难度适中．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/132/704a6577.png",
+      "local": "images/5b/5b641938f1a984e1e31eb3ccc49fffaacb497b4e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201511/166/d0df514c.png",
+      "local": "images/51/51c4236c62288552ef0fc91c3f0d3700354bfcd0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ecd993bacb358efe5cda756d560589f5",
+  "textHash": "1941bad9114c30e7c402",
+  "crawledAt": "2026-12-12T09:03:23.192Z"
+}

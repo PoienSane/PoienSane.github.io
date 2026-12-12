@@ -1,0 +1,57 @@
+{
+  "id": "b5e8faf3e70e27402ca43631a0be67f6",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年陕西省西安市庆安中学九年级（上）月考物理试卷（12月份）（解析版）",
+  "year": "2012",
+  "province": "陕西",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "图1的电路中，电源电压恒为$12\\,\\mathrm{V}$，滑动变阻器铭牌上标有“$100\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”字样，图2为$\\mathrm{R_{1}}$的I-U图象，$\\mathrm{R_{1}}$的阻值为______$\\Omega$，当电路中的电流为$0.2\\,\\mathrm{A}$时，滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值为______$\\Omega$，为了不损坏滑动变阻器$\\mathrm{R_{2}}$，接入电路的阻值应不小于______$\\Omega$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$\\mathrm{R_{1}}$的I-U图象读出任意一点电流和对应的电压，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值；<br>（2）由图象读出当电路中的电流为$0.2\\,\\mathrm{A}$时对应的电压，根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值；<br>（3）根据滑动变阻器的铭牌可知电路中的最大电流，根据欧姆定律求出电路中的最小电阻，再根据电阻的串联求出接入电路的最小值．<br><em>解答：</em>解：（1）由图象可知，当$U_{1}=6\\,\\mathrm{V}$时，$I_{1}=0.3\\,\\mathrm{A}$，则<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/1.png\">$=20\\,\\mathrm{\\Omega }$；<br>（2）由电路图可知，两电阻串联，由图象可知当电路中的电流$I=0.2\\,\\mathrm{A}$时，$\\mathrm{U_{1}}$′$=4\\,\\mathrm{V}$，则<br>$U_{2}=U-U_{1}$′$=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$，<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/3.png\">$=40\\,\\mathrm{\\Omega }$；<br>（3）由滑动变阻器的铭牌可知，电路中的最大电流$I_{max}=0.5\\,\\mathrm{A}$，则<br>电路中的最小总电阻$R_{\\text{总min}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/5.png\">$=24\\,\\mathrm{\\Omega }$，<br>滑动变阻器接入电路的最小值$R_{2\\,\\mathrm{min}}=R_{\\text{总min}}-R_{1}=24\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$．<br>故答案为：20；40；4．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律的应用，关键是根据图象得出相关的信息和根据滑动变阻器允许通过的最大电流确定电路中的最小电阻．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图1的电路中，电源电压恒为$12\\,\\mathrm{V}$，滑动变阻器铭牌上标有“$100\\,\\mathrm{\\Omega }$ $0.5\\,\\mathrm{A}$”字样，图2为$\\mathrm{R_{1}}$的I-U图象，$\\mathrm{R_{1}}$的阻值为______$\\Omega$，当电路中的电流为$0.2\\,\\mathrm{A}$时，滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值为______$\\Omega$，为了不损坏滑动变阻器$\\mathrm{R_{2}}$，接入电路的阻值应不小于______$\\Omega$．\n[图]",
+  "answerText": "分析：（1）根据$\\mathrm{R_{1}}$的I-U图象读出任意一点电流和对应的电压，根据欧姆定律求出$\\mathrm{R_{1}}$的阻值；\n（2）由图象读出当电路中的电流为$0.2\\,\\mathrm{A}$时对应的电压，根据串联电路的电压特点求出$\\mathrm{R_{1}}$两端的电压，根据欧姆定律求出滑动变阻器$\\mathrm{R_{2}}$接入电路的阻值；\n（3）根据滑动变阻器的铭牌可知电路中的最大电流，根据欧姆定律求出电路中的最小电阻，再根据电阻的串联求出接入电路的最小值．\n解答：解：（1）由图象可知，当$U_{1}=6\\,\\mathrm{V}$时，$I_{1}=0.3\\,\\mathrm{A}$，则\n$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n（2）由电路图可知，两电阻串联，由图象可知当电路中的电流$I=0.2\\,\\mathrm{A}$时，$\\mathrm{U_{1}}$′$=4\\,\\mathrm{V}$，则\n$U_{2}=U-U_{1}$′$=12\\,\\mathrm{V}-4\\,\\mathrm{V}=8\\,\\mathrm{V}$，\n$R_{2}=$[图]$=$[图]$=40\\,\\mathrm{\\Omega }$；\n（3）由滑动变阻器的铭牌可知，电路中的最大电流$I_{max}=0.5\\,\\mathrm{A}$，则\n电路中的最小总电阻$R_{\\text{总min}}=$[图]$=$[图]$=24\\,\\mathrm{\\Omega }$，\n滑动变阻器接入电路的最小值$R_{2\\,\\mathrm{min}}=R_{\\text{总min}}-R_{1}=24\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=4\\,\\mathrm{\\Omega }$．\n故答案为：20；40；4．\n点评：本题考查了串联电路的特点和欧姆定律的应用，关键是根据图象得出相关的信息和根据滑动变阻器允许通过的最大电流确定电路中的最小电阻．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_ST/images0.png",
+      "local": "images/45/45f2da9def1cf47fe68085332ab29f0bde8b70ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/0.png",
+      "local": "images/7f/7fcb3b1c5f8628bba05f1619281bf5f1d3ca0cff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/1.png",
+      "local": "images/ec/ec1b477103d4356b6716dbd0769b67a902b5eb3c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/2.png",
+      "local": "images/f8/f8bed6ab6e7b9ea609a61405f767e25f765276cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/3.png",
+      "local": "images/4d/4d7d61d71b9fa7a6b8b3948cac8d4f93e72a7d09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/4.png",
+      "local": "images/19/19f0d8330c4d6938449f5c0367d51fde0d88a414.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182058998367780/SYS201311041820589983677016_DA/5.png",
+      "local": "images/c2/c20880aa3d81340de0271e54c976b294466c738d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 34,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b5e8faf3e70e27402ca43631a0be67f6",
+  "textHash": "ce6aa75fa3ad2079f1a1",
+  "crawledAt": "2026-12-12T08:39:16.540Z"
+}

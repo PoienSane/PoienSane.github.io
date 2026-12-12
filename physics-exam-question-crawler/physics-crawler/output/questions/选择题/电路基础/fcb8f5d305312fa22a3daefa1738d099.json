@@ -1,0 +1,69 @@
+{
+  "id": "fcb8f5d305312fa22a3daefa1738d099",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示电路，电源电压为$12\\,\\mathrm{V}$且保持不变。闭合开关S，当滑片P置于变阻器的中点时，电压表的示数为$4\\,\\mathrm{V}$；当滑片P置于变阻器的b端时，电压表的示数变化了$2\\,\\mathrm{V}$，在$10\\,\\mathrm{s}$内定值电阻<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.001.png\" width=\"20\" height=\"22\" class=\"math-img\">产生的热量为<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.002.png\" width=\"31\" height=\"19\" class=\"math-img\">则下列结果正确的是<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.003.png\" width=\"9\" height=\"19\" class=\"math-img\"> <img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.004.png\" width=\"9\" height=\"19\" class=\"math-img\"></p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.005.png\" width=\"93\" height=\"74\"></p><p>A. 电路中的最小电流为<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.006.png\" width=\"35\" height=\"19\" class=\"math-img\"></p><p>B. 滑片P在中点时，$9\\,\\mathrm{s}$内滑动变阻器R消耗的电能为$60\\,\\mathrm{J}$</p><p>C. R先后两次消耗的电功率之比为<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.007.png\" width=\"32\" height=\"19\" class=\"math-img\"></p><p>D. <img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.001.png\" width=\"20\" height=\"22\" class=\"math-img\">先后两次消耗的电功率之比为<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.008.png\" width=\"32\" height=\"19\" class=\"math-img\"></p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】由电路图知道，定值电阻与滑动变阻器串联电压表测量滑动变阻器的电压；由串联电路起分压作用知道，滑片从中点到b端时，电压表示数增大了$2\\,\\mathrm{V}$，即滑片P置于变阻器的b端时，电压表示数是$4\\,\\mathrm{V}+2\\,\\mathrm{V}=6\\,\\mathrm{V}$；由$Q=U2/Rt$知道，定值电阻的阻值是：R1 $=U12/Q1\\,\\mathrm{t}=(12\\,\\mathrm{V}6\\,\\mathrm{V})2/60\\,\\mathrm{J}\\times 10\\,\\mathrm{s}=6\\,\\mathrm{\\Omega }$；当滑片在b点时，滑动变阻器接入电路的阻值最大，则电路中的电流最小，此时I最小$=U1/R1=12\\,\\mathrm{V}6\\,\\mathrm{V}/6\\,\\mathrm{\\Omega }=1\\,\\mathrm{A}$，故A错误；当滑片在中点时，电路中的电流是：$I=U$′$1/R1=12\\,\\mathrm{V}4\\,\\mathrm{V}/6\\,\\mathrm{\\Omega }=4/3\\,\\mathrm{A}$，所以，$9\\,\\mathrm{s}$内滑动变阻器R消耗的电能是：$W=UIt=4\\,\\mathrm{V}\\times 4/3\\,\\mathrm{A}\\times 9\\,\\mathrm{s}=48\\,\\mathrm{J}$，故B错误；由以上分析结合$P=UI$知道，R先后两次消耗的电功率之比是：<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_DA/SYS201904161026108909393120_DA.001.png\" width=\"110\" height=\"46\">，故C正确；同理知道，R1 先后两次消耗的电功率之比是：<img src=\"https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_DA/SYS201904161026108909393120_DA.002.png\" width=\"162\" height=\"49\">，故D错误，故选C。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压为$12\\,\\mathrm{V}$且保持不变。闭合开关S，当滑片P置于变阻器的中点时，电压表的示数为$4\\,\\mathrm{V}$；当滑片P置于变阻器的b端时，电压表的示数变化了$2\\,\\mathrm{V}$，在$10\\,\\mathrm{s}$内定值电阻[图]产生的热量为[图]则下列结果正确的是[图] [图]\n[图]\nA. 电路中的最小电流为[图]\nB. 滑片P在中点时，$9\\,\\mathrm{s}$内滑动变阻器R消耗的电能为$60\\,\\mathrm{J}$\nC. R先后两次消耗的电功率之比为[图]\nD. [图]先后两次消耗的电功率之比为[图]",
+  "answerText": "C 【解析】由电路图知道，定值电阻与滑动变阻器串联电压表测量滑动变阻器的电压；由串联电路起分压作用知道，滑片从中点到b端时，电压表示数增大了$2\\,\\mathrm{V}$，即滑片P置于变阻器的b端时，电压表示数是$4\\,\\mathrm{V}+2\\,\\mathrm{V}=6\\,\\mathrm{V}$；由$Q=U2/Rt$知道，定值电阻的阻值是：R1 $=U12/Q1\\,\\mathrm{t}=(12\\,\\mathrm{V}6\\,\\mathrm{V})2/60\\,\\mathrm{J}\\times 10\\,\\mathrm{s}=6\\,\\mathrm{\\Omega }$；当滑片在b点时，滑动变阻器接入电路的阻值最大，则电路中的电流最小，此时I最小$=U1/R1=12\\,\\mathrm{V}6\\,\\mathrm{V}/6\\,\\mathrm{\\Omega }=1\\,\\mathrm{A}$，故A错误；当滑片在中点时，电路中的电流是：$I=U$′$1/R1=12\\,\\mathrm{V}4\\,\\mathrm{V}/6\\,\\mathrm{\\Omega }=4/3\\,\\mathrm{A}$，所以，$9\\,\\mathrm{s}$内滑动变阻器R消耗的电能是：$W=UIt=4\\,\\mathrm{V}\\times 4/3\\,\\mathrm{A}\\times 9\\,\\mathrm{s}=48\\,\\mathrm{J}$，故B错误；由以上分析结合$P=UI$知道，R先后两次消耗的电功率之比是：[图]，故C正确；同理知道，R1 先后两次消耗的电功率之比是：[图]，故D错误，故选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.001.png",
+      "local": "images/a5/a5da631b0424bc91f79af5aaca9167a34d2a9336.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.002.png",
+      "local": "images/ce/cec55c6af581965b0f3f89223de3236e322b7ffe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.003.png",
+      "local": "images/dd/dda45ce73418030d233d26c55151ac0d3eb156b4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.004.png",
+      "local": "images/0c/0cf769cb0769967ba4274b4017cc8c1e95bbca3d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.005.png",
+      "local": "images/1a/1a4189e32232502e9a675bfe3e16d06844807d73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.006.png",
+      "local": "images/a1/a1f1ce8686d0e0b0274f4b522b1e6a8040f41b38.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.007.png",
+      "local": "images/c7/c70c9366c54a3b78a2767af4a996abe9aa05656f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_ST/SYS201904161026108909393120_ST.008.png",
+      "local": "images/96/96fcd2db1b47e707f4d870016fbdaf4dfac53dc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_DA/SYS201904161026108909393120_DA.001.png",
+      "local": "images/56/5641083e7b5c03bcac9cbf6c436a607bcc506d47.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/16/10/4ecdc6e2/SYS201904161026108909393120_DA/SYS201904161026108909393120_DA.002.png",
+      "local": "images/a9/a9cb0da99592ee8add0b0114e3914c76014ff9c2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fcb8f5d305312fa22a3daefa1738d099",
+  "textHash": "a4977095bf38b74caefe",
+  "crawledAt": "2026-12-12T09:15:12.157Z"
+}

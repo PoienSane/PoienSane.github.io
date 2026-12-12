@@ -1,0 +1,37 @@
+{
+  "id": "fdf70f73591dbacc00b03909389c219e",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/131/3fbe4dcc.png\">如图所示，电源电压不变，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”（不考虑温度对灯泡电阻的影响），当开关S闭合．$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，滑片P从b端滑到某一位置时，变阻器的电阻减小$6\\,\\mathrm{\\Omega }$，电流表的示数变化$0.1\\,\\mathrm{A}$，灯泡恰好正常发光；保持滑片P位置不变，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电流表的示数又变化了$1.5\\,\\mathrm{A}$．则当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，调节滑片P，电路消耗的最小功率为（ ）</p><p>A．2WB．10WC．15WD．$20\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>先画出出三种情况的等效电路图：<br>（1）灯泡正常发光时的功率和额定功率相等，根据串联电路的电流特点和$P=UI$求出电路中的电流；<br>（2）根据欧姆定律可知图1电阻大于图2中的电阻时图1的电流为图2电流减去$0.1\\,\\mathrm{A}$，根据电阻越并越小可知图3中的电阻最小，电流表的示数为图2电流加$1.5\\,\\mathrm{A}$，利用欧姆定律求出灯泡的电阻，根据串联电路的特点和欧姆定律表示出图1、图2的电源，利用电源的电压不变建立等式求出滑动变阻器的最大阻值，进一步求出电源的电压；根据并联电路的电压特点和欧姆定律求出图3中通过滑动变阻器的电流，利用并联电路的电流特点求出通过$\\mathrm{R_{0}}$的电流，利用欧姆定律求出$\\mathrm{R_{0}}$的阻值；当三个开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合且滑动变阻器接入电路中的电阻最大时，电路消耗的电功率最小，利用并联电路的电压特点和P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>求出R与$\\mathrm{R_{0}}$消耗的电功率，两者之和即为电路消耗总功率的最小值．</p><p><em>解答：</em>解：开关S闭合：<br>当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，滑片P在b端时，等效电路图如图1所示；<br>滑片滑到某一位置时，等效电路图如图2所示；<br>保持滑片P位置不变，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，等效电路图如图3所示．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201307/6/e93d88c0.png\"><br>（1）图2中：<br>∵串联电路中各处的电流相等，且灯泡正常发光，<br>∴根据$P=UI$可得，电路中的电流：<br>$I_{2}=I_{L}=$<table><tbody><tr><td>PL</td></tr><tr><td>UL</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>（2）∴图1中的电流$I_{1}=I_{2}-0.1\\,\\mathrm{A}=0.5\\,\\mathrm{A}-0.1\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>图3中电流表的示数$I_{3}=I_{2}+1.5\\,\\mathrm{A}=0.5\\,\\mathrm{A}+1.5\\,\\mathrm{A}=2\\,\\mathrm{A}$，<br>根据欧姆定律可得，灯泡的电阻：<br>$R_{L}=$<table><tbody><tr><td>UL</td></tr><tr><td>IL</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$，<br>∵电源的电压不变，<br>∴$U=I_{1}$（$R_{L}+R_{ab}$）$=I$（$R_{L}+R_{ab}-6\\,\\mathrm{\\Omega }$），即$0.4\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+R_{ab}$）$=0.5\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+R_{ab}-6\\,\\mathrm{\\Omega }$）<br>解得：$R_{ab}=18\\,\\mathrm{\\Omega }$，<br>电源的电压$U=0.4\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+R_{ab}$）$=0.4\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+18\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$；<br>图3中：<br>∵并联电路中各支路两端的电压相等，<br>∴通过滑动变阻器的电流：<br>$I_{\\text{滑}}=$<table><tbody><tr><td>U</td></tr><tr><td>Rab-6Ω</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$18\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=1\\,\\mathrm{A}$，<br>∵并联电路中干路电流等于各支路电流之和，<br>∴通过$\\mathrm{R_{0}}$的电流：<br>$I_{0}=I_{3}-I_{\\text{滑}}=2\\,\\mathrm{A}-1\\,\\mathrm{A}=1\\,\\mathrm{A}$，<br>$R_{0}=$<table><tbody><tr><td>U</td></tr><tr><td>I0</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$1\\,\\mathrm{A}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$，<br>当三个开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合且滑动变阻器接入电路中的电阻最大时，电路消耗的电功率最小，<br>电路消耗总功率的最小值：<br>$P_{min}=$<table><tbody><tr><td>U2</td></tr><tr><td>Rab</td></tr></tbody></table>+<table><tbody><tr><td>U2</td></tr><tr><td>R0</td></tr></tbody></table>$=$<table><tbody><tr><td>($12\\,\\mathrm{V})2$</td></tr><tr><td>$18\\,\\mathrm{\\Omega }$</td></tr></tbody></table>+<table><tbody><tr><td>($12\\,\\mathrm{V})2$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=20\\,\\mathrm{W}$．<br>故选D．</p><p><em>点评：</em>本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是画出等效电路图和弄清各量之间的关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压不变，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”（不考虑温度对灯泡电阻的影响），当开关S闭合．$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，滑片P从b端滑到某一位置时，变阻器的电阻减小$6\\,\\mathrm{\\Omega }$，电流表的示数变化$0.1\\,\\mathrm{A}$，灯泡恰好正常发光；保持滑片P位置不变，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电流表的示数又变化了$1.5\\,\\mathrm{A}$．则当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，调节滑片P，电路消耗的最小功率为（ ）\nA．2WB．10WC．15WD．$20\\,\\mathrm{W}$",
+  "answerText": "分析：先画出出三种情况的等效电路图：\n（1）灯泡正常发光时的功率和额定功率相等，根据串联电路的电流特点和$P=UI$求出电路中的电流；\n（2）根据欧姆定律可知图1电阻大于图2中的电阻时图1的电流为图2电流减去$0.1\\,\\mathrm{A}$，根据电阻越并越小可知图3中的电阻最小，电流表的示数为图2电流加$1.5\\,\\mathrm{A}$，利用欧姆定律求出灯泡的电阻，根据串联电路的特点和欧姆定律表示出图1、图2的电源，利用电源的电压不变建立等式求出滑动变阻器的最大阻值，进一步求出电源的电压；根据并联电路的电压特点和欧姆定律求出图3中通过滑动变阻器的电流，利用并联电路的电流特点求出通过$\\mathrm{R_{0}}$的电流，利用欧姆定律求出$\\mathrm{R_{0}}$的阻值；当三个开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合且滑动变阻器接入电路中的电阻最大时，电路消耗的电功率最小，利用并联电路的电压特点和P=U2 | \nR | \n求出R与$\\mathrm{R_{0}}$消耗的电功率，两者之和即为电路消耗总功率的最小值．\n解答：解：开关S闭合：\n当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$断开，滑片P在b端时，等效电路图如图1所示；\n滑片滑到某一位置时，等效电路图如图2所示；\n保持滑片P位置不变，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，等效电路图如图3所示．\n[图]\n（1）图2中：\n∵串联电路中各处的电流相等，且灯泡正常发光，\n∴根据$P=UI$可得，电路中的电流：\n$I_{2}=I_{L}=$PL | \nUL | \n$=$$3\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=0.5\\,\\mathrm{A}$，\n（2）∴图1中的电流$I_{1}=I_{2}-0.1\\,\\mathrm{A}=0.5\\,\\mathrm{A}-0.1\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n图3中电流表的示数$I_{3}=I_{2}+1.5\\,\\mathrm{A}=0.5\\,\\mathrm{A}+1.5\\,\\mathrm{A}=2\\,\\mathrm{A}$，\n根据欧姆定律可得，灯泡的电阻：\n$R_{L}=$UL | \nIL | \n$=$$6\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=12\\,\\mathrm{\\Omega }$，\n∵电源的电压不变，\n∴$U=I_{1}$（$R_{L}+R_{ab}$）$=I$（$R_{L}+R_{ab}-6\\,\\mathrm{\\Omega }$），即$0.4\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+R_{ab}$）$=0.5\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+R_{ab}-6\\,\\mathrm{\\Omega }$）\n解得：$R_{ab}=18\\,\\mathrm{\\Omega }$，\n电源的电压$U=0.4\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+R_{ab}$）$=0.4\\,\\mathrm{A}\\times$（$12\\,\\mathrm{\\Omega }+18\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$；\n图3中：\n∵并联电路中各支路两端的电压相等，\n∴通过滑动变阻器的电流：\n$I_{\\text{滑}}=$U | \nRab-6Ω | \n$=$$12\\,\\mathrm{V}$ | \n$18\\,\\mathrm{\\Omega }-6\\,\\mathrm{\\Omega }$ | \n$=1\\,\\mathrm{A}$，\n∵并联电路中干路电流等于各支路电流之和，\n∴通过$\\mathrm{R_{0}}$的电流：\n$I_{0}=I_{3}-I_{\\text{滑}}=2\\,\\mathrm{A}-1\\,\\mathrm{A}=1\\,\\mathrm{A}$，\n$R_{0}=$U | \nI0 | \n$=$$12\\,\\mathrm{V}$ | \n$1\\,\\mathrm{A}$ | \n$=12\\,\\mathrm{\\Omega }$，\n当三个开关S、$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合且滑动变阻器接入电路中的电阻最大时，电路消耗的电功率最小，\n电路消耗总功率的最小值：\n$P_{min}=$U2 | \nRab | \n+U2 | \nR0 | \n$=$($12\\,\\mathrm{V})2$ | \n$18\\,\\mathrm{\\Omega }$ | \n+($12\\,\\mathrm{V})2$ | \n$12\\,\\mathrm{\\Omega }$ | \n$=20\\,\\mathrm{W}$．\n故选D．\n点评：本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的灵活应用，关键是画出等效电路图和弄清各量之间的关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/131/3fbe4dcc.png",
+      "local": "images/e3/e34f7031dfec35a66963e3d17f4a68cb4e1b6086.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201307/6/e93d88c0.png",
+      "local": "images/e1/e137ccc233dec077208a73f988dd82494d7e776f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 72,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fdf70f73591dbacc00b03909389c219e",
+  "textHash": "8e5e22ea6272e3dbcc92",
+  "crawledAt": "2026-12-12T09:15:37.787Z"
+}

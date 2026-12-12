@@ -1,0 +1,45 @@
+{
+  "id": "a2b60ee60c2e81e802d89875c767d7bd",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年中考聚焦物理模拟试卷（7）（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_ST/images0.png\">如图所示，是同学们常见的家用饮水机电路图．在其铭牌上有：额定电压$220\\,\\mathrm{V}$，频率$50\\,\\mathrm{Hz}$，加热功率$350\\,\\mathrm{W}$．将它接在$220\\,\\mathrm{V}$的电压下工作．<br>（1）当它处于保温状态时，饮水机中的电流为$0.1\\,\\mathrm{A}$，这时饮水机消耗的电功率是多大？<br>（2）当它处于加热状态时，如果消耗的电能全部用于加热水，它能使热水罐中的$0.5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水的温度升高到$90^\\circ\\mathrm{C}$要多少时间？<br>（3）它的工作原理比较简单：整个电路由一个电热元件$\\mathrm{R_{1}}$、一个限流电阻$\\mathrm{R_{2}}$和一个温控开关S组成（如图）所示．当S接a时，电热元件$\\mathrm{R_{1}}$被接入电路中，饮水机开始将水加热；当水温达到一定温度时，温控开关自动切换到b处，饮水机处于保温状态．请你按上述原理完成图中的电路图．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由功率公式可求得消耗的电功率",
+  "analysis": "（2）由水的比热可求得加热水所需要的时间；<br>（3）接在a处时为加热状态，故应只接入$\\mathrm{R_{1}}$，而保温时因减小热量，可以让$\\mathrm{R_{2}}$分压而减少$\\mathrm{R_{1}}$的热量，则可以得出电路．<br><em>解答：</em>解：①加热时消耗的功率为：$P=UI=220\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=22\\,\\mathrm{W}$<br>②$Q=cm$（$t-t_{o}$），而$Q=W=Pt$得：t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_DA/0.png\">$=420\\,\\mathrm{s}$<br>③由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_DA/1.png\">得：电阻越小时，发热越多，故发热时应只让$\\mathrm{R_{1}}$接入电路；保温时应让电阻变大，即可以把$\\mathrm{R_{2}}$串入，故答案如图：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_DA/images2.png\"><br>答：①饮水机消耗的功率为$22\\,\\mathrm{W}$；②加热这些水所用的时间为$420\\,\\mathrm{s}$；③答案如上图．<br><em>点评：</em>本题考查生活中常用的饮水机，但从做题过程可看出，其所用知识点比较简单．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，是同学们常见的家用饮水机电路图．在其铭牌上有：额定电压$220\\,\\mathrm{V}$，频率$50\\,\\mathrm{Hz}$，加热功率$350\\,\\mathrm{W}$．将它接在$220\\,\\mathrm{V}$的电压下工作．\n（1）当它处于保温状态时，饮水机中的电流为$0.1\\,\\mathrm{A}$，这时饮水机消耗的电功率是多大？\n（2）当它处于加热状态时，如果消耗的电能全部用于加热水，它能使热水罐中的$0.5\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水的温度升高到$90^\\circ\\mathrm{C}$要多少时间？\n（3）它的工作原理比较简单：整个电路由一个电热元件$\\mathrm{R_{1}}$、一个限流电阻$\\mathrm{R_{2}}$和一个温控开关S组成（如图）所示．当S接a时，电热元件$\\mathrm{R_{1}}$被接入电路中，饮水机开始将水加热；当水温达到一定温度时，温控开关自动切换到b处，饮水机处于保温状态．请你按上述原理完成图中的电路图．",
+  "answerText": "分析：（1）由功率公式可求得消耗的电功率 （2）由水的比热可求得加热水所需要的时间；\n（3）接在a处时为加热状态，故应只接入$\\mathrm{R_{1}}$，而保温时因减小热量，可以让$\\mathrm{R_{2}}$分压而减少$\\mathrm{R_{1}}$的热量，则可以得出电路．\n解答：解：①加热时消耗的功率为：$P=UI=220\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=22\\,\\mathrm{W}$\n②$Q=cm$（$t-t_{o}$），而$Q=W=Pt$得：t=[图]$=420\\,\\mathrm{s}$\n③由P=[图]得：电阻越小时，发热越多，故发热时应只让$\\mathrm{R_{1}}$接入电路；保温时应让电阻变大，即可以把$\\mathrm{R_{2}}$串入，故答案如图：\n[图]\n答：①饮水机消耗的功率为$22\\,\\mathrm{W}$；②加热这些水所用的时间为$420\\,\\mathrm{s}$；③答案如上图．\n点评：本题考查生活中常用的饮水机，但从做题过程可看出，其所用知识点比较简单．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_ST/images0.png",
+      "local": "images/ed/edd28ca00054d7ae75f7325a7c33253c455a22de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_DA/0.png",
+      "local": "images/36/366815fbefc4c64af94783cce5660ffb286c27ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_DA/1.png",
+      "local": "images/0a/0a6af2d71aac6e97dc5c7b375448d076da3f118e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048472998/SYS201310240906004847299023_DA/images2.png",
+      "local": "images/47/47751ca937b2a286b966791dfc2ae526f892a707.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_a2b60ee60c2e81e802d89875c767d7bd",
+  "textHash": "a37a2e9df3d66480ccf7",
+  "crawledAt": "2026-12-11T13:54:29.266Z"
+}

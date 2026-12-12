@@ -1,0 +1,45 @@
+{
+  "id": "d8fe85ae458c74b95e1afdde22e9aacd",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年湖北省黄冈市黄梅县实验中学八年级（下）期中物理试卷（解析版）",
+  "year": "2010",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "将光敏电阻R 和定值电阻$R_{}$、电流表、电压表连成电路，接在$9\\,\\mathrm{V}$ 的电源上，光敏电阻阻值随光强变化关系如下表：（“光强”表示光强弱程度的物理量，符号为E，单位坎德拉（ cd ） ） <table><tbody><tr><td>光强$E/cd$</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><td>光敏电阻$R/\\Omega$</td><td>18</td><td>9</td><td>6</td><td>4.5</td><td>3.6</td><td>3</td></tr></tbody></table>若电流表的示数增大，表明光强在<u> </u>，电压表的示数将<u> </u>．（“增大”、“减小”或“不变”）．分析表中数据可知光强$E=1.5\\,\\mathrm{cd}$ 时，光敏电阻的阻值R=<u> </u>欧，此时电流表的示数为$0.5\\,\\mathrm{A}$，则通电1 分钟$R_{}$上产生的热量为<u> </u>J．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>如图光敏电阻R和定值电阻$R_{}$串联，电流表测量总电流，电压表测量光敏电阻R两端的电压，根据欧姆定律可知，电流变大，说明光敏电阻在变小，可知光强的变化，根据公式$U=IR$可知电压表示数的变化．<br>根据数据可知，光强与电阻的乘积大小不变，已知光强的大小，可求光敏电阻的阻值，<br>根据公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_DA/0.png\">定值电阻$R_{}$的大小，再根据公式$Q=I^{2}Rt$可求产生的热量．<br><em>解答：</em>解：电流变大，说明光敏电阻在变小，可知光强在增大，定值电阻$R_{}$两端的电压变大，根据串联电路电压的规律可知光敏电阻R两端的电压在减小，电压表示数减小，<br>由数据可知$1\\,\\mathrm{cd}\\times 18\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{cd}\\times R$，所以$R=12\\,\\mathrm{\\Omega }$，<br>电路总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_DA/2.png\">$=18\\,\\mathrm{\\Omega }$，定值电阻$R_{}=R_{\\text{总}}-R=18\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$，<br>通电1分钟$R_{}$上产生的热量为$Q=I^{2}R_{}\\,\\mathrm{t}=$（$0.5\\,\\mathrm{A}$）$^{2}\\times 6\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=90\\,\\mathrm{J}$．<br>故答案为：增大；减小；12；90．<br><em>点评：</em>本题考查电阻、产生热量等的计算，关键是公式及其变形的灵活运用，难点是通过分析数据得出光强与电阻关系，要知道串联电路电压的关系，还要学会分析题目所给数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将光敏电阻R 和定值电阻$R_{}$、电流表、电压表连成电路，接在$9\\,\\mathrm{V}$ 的电源上，光敏电阻阻值随光强变化关系如下表：（“光强”表示光强弱程度的物理量，符号为E，单位坎德拉（ cd ） ） 光强$E/cd$ | 1 | 2 | 3 | 4 | 5 | 6 | \n光敏电阻$R/\\Omega$ | 18 | 9 | 6 | 4.5 | 3.6 | 3 | \n若电流表的示数增大，表明光强在 ，电压表的示数将 ．（“增大”、“减小”或“不变”）．分析表中数据可知光强$E=1.5\\,\\mathrm{cd}$ 时，光敏电阻的阻值R= 欧，此时电流表的示数为$0.5\\,\\mathrm{A}$，则通电1 分钟$R_{}$上产生的热量为 J．\n[图]",
+  "answerText": "分析：如图光敏电阻R和定值电阻$R_{}$串联，电流表测量总电流，电压表测量光敏电阻R两端的电压，根据欧姆定律可知，电流变大，说明光敏电阻在变小，可知光强的变化，根据公式$U=IR$可知电压表示数的变化．\n根据数据可知，光强与电阻的乘积大小不变，已知光强的大小，可求光敏电阻的阻值，\n根据公式R=[图]定值电阻$R_{}$的大小，再根据公式$Q=I^{2}Rt$可求产生的热量．\n解答：解：电流变大，说明光敏电阻在变小，可知光强在增大，定值电阻$R_{}$两端的电压变大，根据串联电路电压的规律可知光敏电阻R两端的电压在减小，电压表示数减小，\n由数据可知$1\\,\\mathrm{cd}\\times 18\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{cd}\\times R$，所以$R=12\\,\\mathrm{\\Omega }$，\n电路总电阻$R_{\\text{总}}=$[图]$=$[图]$=18\\,\\mathrm{\\Omega }$，定值电阻$R_{}=R_{\\text{总}}-R=18\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$，\n通电1分钟$R_{}$上产生的热量为$Q=I^{2}R_{}\\,\\mathrm{t}=$（$0.5\\,\\mathrm{A}$）$^{2}\\times 6\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=90\\,\\mathrm{J}$．\n故答案为：增大；减小；12；90．\n点评：本题考查电阻、产生热量等的计算，关键是公式及其变形的灵活运用，难点是通过分析数据得出光强与电阻关系，要知道串联电路电压的关系，还要学会分析题目所给数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_ST/images0.png",
+      "local": "images/20/20595ebe6b27b6170fb28e1aee7c23052cf239e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_DA/0.png",
+      "local": "images/e9/e9c9df4f97cfc8513c21831c736fe52b3c9c0cab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_DA/1.png",
+      "local": "images/c0/c0aa407c5dc359f95eb4e1da0c0cb8aac66e900f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028155644349967178/SYS201310281556443499671011_DA/2.png",
+      "local": "images/a8/a86f5bcd3fc8440241f379c396264d7fad1e0409.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d8fe85ae458c74b95e1afdde22e9aacd",
+  "textHash": "c2daa6a53b15b8231003",
+  "crawledAt": "2026-12-12T09:56:21.827Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "5f310af071fe040270d78923db2bc508",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压保持不变，电阻$\\mathrm{R_{2}}$的阻值为15欧。闭合电键S后，电流表的示数为1安，通过电阻$\\mathrm{R_{2}}$的电流为0.4安。求：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/3c/e/1b21c4.jpg\"><br>(1)电源电压U；<br>(2)电阻$\\mathrm{R_{1}}$的阻值；<br>(3)通电10秒，电流通过电阻$\\mathrm{R_{1}}$所做的功$\\mathrm{W_{1}}$。</p>",
+  "options": [],
+  "answer": "<i>（1）$6\\,\\mathrm{V}$；（2）$10\\,\\mathrm{\\Omega }$；（3）$36\\,\\mathrm{J}$．</i></p> <p>解析<i>试题分析：（1）∵并联电路中各支路两端的电压相等，<br>∴根据欧姆定律可得，电源的电压：<br>$U=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>（2）∵并联电路中干路电流等于各支路电流之和，<br>∴通过$\\mathrm{R_{1}}$的电流：<br>$I_{1}=I-I_{2}=1.0\\,\\mathrm{A}-0.4\\,\\mathrm{A}=0.6\\,\\mathrm{A}$，<br>则$R_{1}=U/I_{1}=6\\,\\mathrm{V}/0.6\\,\\mathrm{A}=10\\,\\mathrm{\\Omega }$；<br>（3）通电10秒，电流通过电阻$\\mathrm{R_{1}}$所做的功：<br>$W_{1}=U_{1}I_{1}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=36\\,\\mathrm{J}$．<br>考点：欧姆定律的应用；并联电路的电流规律；并联电路的电压规律；电功的计算</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，电阻$\\mathrm{R_{2}}$的阻值为15欧。闭合电键S后，电流表的示数为1安，通过电阻$\\mathrm{R_{2}}$的电流为0.4安。求：\n[图]\n(1)电源电压U；\n(2)电阻$\\mathrm{R_{1}}$的阻值；\n(3)通电10秒，电流通过电阻$\\mathrm{R_{1}}$所做的功$\\mathrm{W_{1}}$。",
+  "answerText": "（1）$6\\,\\mathrm{V}$；（2）$10\\,\\mathrm{\\Omega }$；（3）$36\\,\\mathrm{J}$．\n 解析试题分析：（1）∵并联电路中各支路两端的电压相等，\n∴根据欧姆定律可得，电源的电压：\n$U=U_{2}=I_{2}R_{2}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n（2）∵并联电路中干路电流等于各支路电流之和，\n∴通过$\\mathrm{R_{1}}$的电流：\n$I_{1}=I-I_{2}=1.0\\,\\mathrm{A}-0.4\\,\\mathrm{A}=0.6\\,\\mathrm{A}$，\n则$R_{1}=U/I_{1}=6\\,\\mathrm{V}/0.6\\,\\mathrm{A}=10\\,\\mathrm{\\Omega }$；\n（3）通电10秒，电流通过电阻$\\mathrm{R_{1}}$所做的功：\n$W_{1}=U_{1}I_{1}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.6\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=36\\,\\mathrm{J}$．\n考点：欧姆定律的应用；并联电路的电流规律；并联电路的电压规律；电功的计算",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/3c/e/1b21c4.jpg",
+      "local": "images/48/486420df3908b1050c58c79f22c4ff10f1143226.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5f310af071fe040270d78923db2bc508",
+  "textHash": "a0c1532cb746f34ba806",
+  "crawledAt": "2026-12-12T08:39:07.708Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "9233ee35b755a0e907034d209e3f78a2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>弹簧测力计下挂一个重为$5\\,\\mathrm{N}$的物体，把它浸没在水中时，测力计示数为$2\\,\\mathrm{N}$，物体受到的浮力是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$3\\,\\mathrm{N}$"
+    },
+    {
+      "label": "B",
+      "html": "$2\\,\\mathrm{N}$"
+    },
+    {
+      "label": "C",
+      "html": "$5\\,\\mathrm{N}$"
+    },
+    {
+      "label": "D",
+      "html": "$7\\,\\mathrm{N}$"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：首先对物体所受到的力进行分析，搞清各个力之间的大小关系，在水中的物体受到竖直向下的重力和竖直向上的拉力及浮力作用，所以这几个力满足$F_{\\text{浮}}=G-F_{\\text{拉}}$．据此求物体受到的浮力，求浮力利用称重法．<br>解答：<br>弹簧测力计的示数为$F_{\\text{拉}}=2\\,\\mathrm{N}$，$G=5\\,\\mathrm{N}$，<br>∵物体浸没在水中，<br>∴$F_{\\text{浮}}=G-F_{\\text{拉}}=5\\,\\mathrm{N}-2\\,\\mathrm{N}=3\\,\\mathrm{N}$．<br>故选A．<br>点评：此题考查学生对浮力大小的计算这一知识点的理解和掌握，计算浮力的方法很多，这是最简单的一种．",
+  "answerIsImage": false,
+  "stemText": "弹簧测力计下挂一个重为$5\\,\\mathrm{N}$的物体，把它浸没在水中时，测力计示数为$2\\,\\mathrm{N}$，物体受到的浮力是",
+  "answerText": "A 分析：首先对物体所受到的力进行分析，搞清各个力之间的大小关系，在水中的物体受到竖直向下的重力和竖直向上的拉力及浮力作用，所以这几个力满足$F_{\\text{浮}}=G-F_{\\text{拉}}$．据此求物体受到的浮力，求浮力利用称重法．\n解答：\n弹簧测力计的示数为$F_{\\text{拉}}=2\\,\\mathrm{N}$，$G=5\\,\\mathrm{N}$，\n∵物体浸没在水中，\n∴$F_{\\text{浮}}=G-F_{\\text{拉}}=5\\,\\mathrm{N}-2\\,\\mathrm{N}=3\\,\\mathrm{N}$．\n故选A．\n点评：此题考查学生对浮力大小的计算这一知识点的理解和掌握，计算浮力的方法很多，这是最简单的一种．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9233ee35b755a0e907034d209e3f78a2",
+  "textHash": "9e0d3cdb2d345986f4bb",
+  "crawledAt": "2026-12-12T09:53:37.417Z"
+}

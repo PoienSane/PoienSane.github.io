@@ -1,0 +1,57 @@
+{
+  "id": "4e3277a211c932979029351ac9bb9cbe",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省淮安市涟水县徐集中学中考物理模拟试卷（三）（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "家用电热水壶中装有lkg的水，在加热和冷却过程中，用温度传感器测得水温随时问变化如图所示，请根据图线并通过计算回答下列问题：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_ST/images0.png\"><br>（1）在实际加热过程中，电热水壶消耗的电功率$\\mathrm{P_{1}}$与水每秒净吸收的热量$\\mathrm{P_{2}}$（即水的实际吸热功率）相比较，$\\mathrm{P_{1}}$______$\\mathrm{P_{2}}$（填“大于”、“等于”或“小于”），主要是因为______．<br>（2）在从$t_{1}=1000\\,\\mathrm{s}$至$t_{2}=1300\\,\\mathrm{s}$的冷却过程中，求水散失的热量Q和平均散热功率$\\mathrm{P_{3}}$（即每秒散失的热量）． 已知水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$保温加热器，以补偿从$84^\\circ\\mathrm{C}$到$80^\\circ\\mathrm{C}$的过程中的热量散失，则保温加热器的功率$\\mathrm{P_{4}}$和电阻R分别应为多少？（家庭电路电压为$220\\,\\mathrm{V}$不变）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电开水壶工作的同时，有一部分热量向外散失，消耗的电能并不是全部转化为热能．<br>（2）由图象求出在所给时间内，水温度的变化量，利用热量公式$Q=mc\\Delta t$求出水散失的热量，再利用公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/0.png\">求出水的散热功率；加装自动加热控制器就是为了防止水的热量散失，保温时的电加热功率应等于水的散热功率；已知电源电压U，自动保温器的功率P，由R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/1.png\">可求出自动加热器的电阻．<br><em>解答：</em>解：（1）消耗的电能并不是全部转化为热能，所以$P_{\\text{电}}$大于$P_{\\text{吸}}$．<br>故答案为：大于；在加热过程中，水在吸收热量的同时不断地向外散失热量．<br>（2）在时间$t=t_{2}-t_{1}=300\\,\\mathrm{s}$内，水散热冷却，水散失的热量：<br>$Q=mc\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$84^\\circ\\mathrm{C}-80^\\circ\\mathrm{C}$）$=1.68\\times 10^{4}\\,\\mathrm{J}$；<br>水的散热功率：<br>$P_{\\text{散}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/3.png\">$=56\\,\\mathrm{W}$．<br>要保持水温度不变，自动保温器的功率P与水的散热功率应相等$P_{\\text{散}}$，所以$P=P_{\\text{散}}=56\\,\\mathrm{W}$．<br>自动保温器的电阻：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/5.png\">$\\approx 864.3\\,\\mathrm{\\Omega }$．<br>答：从$t_{l}=1000\\,\\mathrm{s}$至$t_{2}=1300\\,\\mathrm{s}$的冷却过程中，水散失的热量为$1.68\\times 10^{4}\\,\\mathrm{J}$，平均散热功率为$56\\,\\mathrm{W}$，保温加热器的功率为$56\\,\\mathrm{W}$，电阻约为$864.3\\,\\mathrm{\\Omega }$．<br><em>点评：</em>本题考查能量转化和水吸收热量以及散热的问题，关键是要灵活运用各个公式，还要学会分析图象，这是本题的重点，也是以后学习过程中需要注意的问题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "家用电热水壶中装有lkg的水，在加热和冷却过程中，用温度传感器测得水温随时问变化如图所示，请根据图线并通过计算回答下列问题：\n[图]\n（1）在实际加热过程中，电热水壶消耗的电功率$\\mathrm{P_{1}}$与水每秒净吸收的热量$\\mathrm{P_{2}}$（即水的实际吸热功率）相比较，$\\mathrm{P_{1}}$______$\\mathrm{P_{2}}$（填“大于”、“等于”或“小于”），主要是因为______．\n（2）在从$t_{1}=1000\\,\\mathrm{s}$至$t_{2}=1300\\,\\mathrm{s}$的冷却过程中，求水散失的热量Q和平均散热功率$\\mathrm{P_{3}}$（即每秒散失的热量）． 已知水的比热容$c=4.2\\times 10^{3}\\,\\mathrm{J}/$保温加热器，以补偿从$84^\\circ\\mathrm{C}$到$80^\\circ\\mathrm{C}$的过程中的热量散失，则保温加热器的功率$\\mathrm{P_{4}}$和电阻R分别应为多少？（家庭电路电压为$220\\,\\mathrm{V}$不变）",
+  "answerText": "分析：（1）电开水壶工作的同时，有一部分热量向外散失，消耗的电能并不是全部转化为热能．\n（2）由图象求出在所给时间内，水温度的变化量，利用热量公式$Q=mc\\Delta t$求出水散失的热量，再利用公式P=[图]求出水的散热功率；加装自动加热控制器就是为了防止水的热量散失，保温时的电加热功率应等于水的散热功率；已知电源电压U，自动保温器的功率P，由R=[图]可求出自动加热器的电阻．\n解答：解：（1）消耗的电能并不是全部转化为热能，所以$P_{\\text{电}}$大于$P_{\\text{吸}}$．\n故答案为：大于；在加热过程中，水在吸收热量的同时不断地向外散失热量．\n（2）在时间$t=t_{2}-t_{1}=300\\,\\mathrm{s}$内，水散热冷却，水散失的热量：\n$Q=mc\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$84^\\circ\\mathrm{C}-80^\\circ\\mathrm{C}$）$=1.68\\times 10^{4}\\,\\mathrm{J}$；\n水的散热功率：\n$P_{\\text{散}}=$[图]$=$[图]$=56\\,\\mathrm{W}$．\n要保持水温度不变，自动保温器的功率P与水的散热功率应相等$P_{\\text{散}}$，所以$P=P_{\\text{散}}=56\\,\\mathrm{W}$．\n自动保温器的电阻：\n$R_{1}=$[图]$=$[图]$\\approx 864.3\\,\\mathrm{\\Omega }$．\n答：从$t_{l}=1000\\,\\mathrm{s}$至$t_{2}=1300\\,\\mathrm{s}$的冷却过程中，水散失的热量为$1.68\\times 10^{4}\\,\\mathrm{J}$，平均散热功率为$56\\,\\mathrm{W}$，保温加热器的功率为$56\\,\\mathrm{W}$，电阻约为$864.3\\,\\mathrm{\\Omega }$．\n点评：本题考查能量转化和水吸收热量以及散热的问题，关键是要灵活运用各个公式，还要学会分析图象，这是本题的重点，也是以后学习过程中需要注意的问题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_ST/images0.png",
+      "local": "images/ce/cecc03621bef8cebcc27ae531cc92c6e57964538.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/0.png",
+      "local": "images/f8/f892160e4b9e7371e6d4ffc3f6c5bb91da7629cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/1.png",
+      "local": "images/f8/f8dbeb81ea0417212a30a99d54d286eb9f7ebcaa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/2.png",
+      "local": "images/14/145d3564e3584ebc0959fc2e9061a0b24fd6397c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/3.png",
+      "local": "images/38/382dec08b699857d419c10ad01f8e80bedc26983.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/4.png",
+      "local": "images/32/3254bdb052559a5d78a7f05b308896de9100124a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142928616925781/SYS201310241429286169257031_DA/5.png",
+      "local": "images/ed/ed8b8ad8745c0277ceb639f22498a586bd961e0e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4e3277a211c932979029351ac9bb9cbe",
+  "textHash": "76656b645ec502f3ff94",
+  "crawledAt": "2026-12-12T09:39:06.711Z"
+}

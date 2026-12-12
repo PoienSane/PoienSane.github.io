@@ -1,0 +1,113 @@
+{
+  "id": "e8a43bfaff30df6c9ee1350f8535f382",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>智能化在生活中应用越来越广泛，某海尔智能滚筒洗衣机简化等效电路如图所示，此时处于空档位置。闭合开关 S，旋钮绕 P 转动，实现档位转换，旋至 1 档时 R1、R2 同时工作，洗衣机处于加热状态；旋至 2 档时 R2 和电动机同时工作，洗衣机处于保温洗涤状态。R1和 R2 均为电热丝，其阻值不受温度影响，$R1=22\\,\\mathrm{\\Omega }$。。某次，小华把开关拨到1位置，关闭其他用电器，观察发现家中电能表﹝1500imp/(kw.h）﹞在2.5分钟内闪烁了150次。电压保持$220\\,\\mathrm{V}$不变，其他参数如下表。。﹝$g=10\\,\\mathrm{N/kg}$, $C_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}$／($kg^\\circ\\mathrm{C}$)﹞</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_ST/SYS201905270839060180441958_ST.001.png\" width=\"221\" height=\"185\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_ST/SYS201905270839060180441958_ST.002.png\" width=\"192\" height=\"181\"></p><p>（1）洗衣机加热功率是多少W？ R2 阻值是多少$\\Omega$？</p><p>（2）某次洗衣机内注入 $10\\,\\mathrm{L}$的水，水温由 $20^\\circ\\mathrm{C}$上升到 $50^\\circ\\mathrm{C}$，如洗衣机的加热效率是60％, 求在额定电压下需连续加热多长时间?</p><p>（3）安全用电，以人为本，本款洗衣机内部设计永久性电阻保证人的安全。异常漏电情况下，电流依次经防电墙和人体流入大地，若人体的最大电 阻为 $1.5\\times 105\\,\\mathrm{\\Omega }$，人体的安全电压不高于 $36\\,\\mathrm{V}$，通过计算判断防电墙电阻能否保证人的安全。</p>",
+  "options": [],
+  "answer": "$242\\,\\mathrm{\\Omega }$ $875\\,\\mathrm{s}$ 安全",
+  "analysis": "【解析】</p><p>（1）根据电能表指示灯闪烁的次数和时间求出两电阻并联时的总功率，再求出R1的电功率，利用功率差得到R2的功率，再根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">求阻值；</p><p>（2）先要将$10\\,\\mathrm{L}$的水换算为质量，利用水吸收的热量等于电流产生热量的60%列出等式，可求加热时间；</p><p>（1）开关拨到1位置，关闭其他用电器，观察发现家中电能表﹝1500imp/(kw.h）﹞在2.5分钟内闪烁了150次，消耗的电能为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.002.png\" width=\"190\" height=\"33\">，</p><p>洗衣机的加热功率为：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.003.png\" width=\"256\" height=\"43\">；</p><p>R1的电阻为$22\\,\\mathrm{\\Omega }$，根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.001.png\" width=\"47\" height=\"36\" class=\"math-img\">得，R1消耗的功率为；</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.004.png\" width=\"193\" height=\"38\">，</p><p>则R2的电功率为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.005.png\" width=\"289\" height=\"22\">，</p><p>R2的阻值为： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.006.png\" width=\"180\" height=\"38\">。</p><p>（2）水的体积：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.007.png\" width=\"207\" height=\"23\"></p><p>根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.008.png\" width=\"43\" height=\"33\" class=\"math-img\">得，水的质量：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.009.png\" width=\"312\" height=\"23\">，</p><p>根据题意知，洗衣机的加热效率是60％，即<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.010.png\" width=\"105\" height=\"19\" class=\"math-img\"> ，结合<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.011.png\" width=\"87\" height=\"22\" class=\"math-img\">可得：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.012.png\" width=\"133\" height=\"19\" class=\"math-img\"></p><p>即：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.013.png\" width=\"571\" height=\"23\"></p><p>解得：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.014.png\" width=\"65\" height=\"19\" class=\"math-img\">。</p><p>（3）漏电时，防电墙与人的电阻串联，串联总电阻：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.015.png\" width=\"397\" height=\"26\">，</p><p>根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.016.png\" width=\"38\" height=\"33\" class=\"math-img\">得，串联电路的电流：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.017.png\" width=\"243\" height=\"36\">，</p><p>再根据<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.018.png\" width=\"52\" height=\"19\" class=\"math-img\">得，人体两端的电压：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.019.png\" width=\"393\" height=\"26\">，</p><p>可见是安全的，防电墙电阻能保证人的安全。</p>",
+  "answerIsImage": false,
+  "stemText": "智能化在生活中应用越来越广泛，某海尔智能滚筒洗衣机简化等效电路如图所示，此时处于空档位置。闭合开关 S，旋钮绕 P 转动，实现档位转换，旋至 1 档时 R1、R2 同时工作，洗衣机处于加热状态；旋至 2 档时 R2 和电动机同时工作，洗衣机处于保温洗涤状态。R1和 R2 均为电热丝，其阻值不受温度影响，$R1=22\\,\\mathrm{\\Omega }$。。某次，小华把开关拨到1位置，关闭其他用电器，观察发现家中电能表﹝1500imp/(kw.h）﹞在2.5分钟内闪烁了150次。电压保持$220\\,\\mathrm{V}$不变，其他参数如下表。。﹝$g=10\\,\\mathrm{N/kg}$, $C_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}$／($kg^\\circ\\mathrm{C}$)﹞\n[图][图]\n（1）洗衣机加热功率是多少W？ R2 阻值是多少$\\Omega$？\n（2）某次洗衣机内注入 $10\\,\\mathrm{L}$的水，水温由 $20^\\circ\\mathrm{C}$上升到 $50^\\circ\\mathrm{C}$，如洗衣机的加热效率是60％, 求在额定电压下需连续加热多长时间?\n（3）安全用电，以人为本，本款洗衣机内部设计永久性电阻保证人的安全。异常漏电情况下，电流依次经防电墙和人体流入大地，若人体的最大电 阻为 $1.5\\times 105\\,\\mathrm{\\Omega }$，人体的安全电压不高于 $36\\,\\mathrm{V}$，通过计算判断防电墙电阻能否保证人的安全。",
+  "answerText": "$242\\,\\mathrm{\\Omega }$ $875\\,\\mathrm{s}$ 安全 【解析】\n（1）根据电能表指示灯闪烁的次数和时间求出两电阻并联时的总功率，再求出R1的电功率，利用功率差得到R2的功率，再根据[图]求阻值；\n（2）先要将$10\\,\\mathrm{L}$的水换算为质量，利用水吸收的热量等于电流产生热量的60%列出等式，可求加热时间；\n（1）开关拨到1位置，关闭其他用电器，观察发现家中电能表﹝1500imp/(kw.h）﹞在2.5分钟内闪烁了150次，消耗的电能为：[图]，\n洗衣机的加热功率为：\n[图]；\nR1的电阻为$22\\,\\mathrm{\\Omega }$，根据[图]得，R1消耗的功率为；\n[图]，\n则R2的电功率为：[图]，\nR2的阻值为： [图]。\n（2）水的体积：[图]\n根据[图]得，水的质量：\n[图]，\n根据题意知，洗衣机的加热效率是60％，即[图] ，结合[图]可得：\n[图]\n即：[图]\n解得：[图]。\n（3）漏电时，防电墙与人的电阻串联，串联总电阻：\n[图]，\n根据[图]得，串联电路的电流：\n[图]，\n再根据[图]得，人体两端的电压：\n[图]，\n可见是安全的，防电墙电阻能保证人的安全。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_ST/SYS201905270839060180441958_ST.001.png",
+      "local": "images/81/81e20cc4ce3d63d008e8cff5f13601dfdb7913fe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_ST/SYS201905270839060180441958_ST.002.png",
+      "local": "images/fb/fbfa7d66d8f567b04bdafcd597efbff52b514881.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.001.png",
+      "local": "images/8c/8c5eb402cd2ca5cc22ee0336a5e2f664c7862353.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.002.png",
+      "local": "images/dc/dc9f1de1e99050a6640f80378daa116ed0415500.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.003.png",
+      "local": "images/1d/1d65045ab42482a1d1d9b1ae84ddc66e7f4d9306.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.004.png",
+      "local": "images/12/1229429ae4ad2d172d78a880ad7f3f47a31bc1e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.005.png",
+      "local": "images/89/890bd9926e4d2212bc21fbbd5086387cfeef80fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.006.png",
+      "local": "images/3f/3f0d1203587fcdfd8d93590705382b3a0f810d85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.007.png",
+      "local": "images/da/da8c3a417a8b48f4689aa13272ea77c8318fb7e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.008.png",
+      "local": "images/43/4346e9ddec6718a1e0f3a1e5f36f1b542750ed6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.009.png",
+      "local": "images/e2/e20322887c0c936170c5dad31fb46e9ae9759277.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.010.png",
+      "local": "images/fa/fa88a28c608607e05d3f12373b886f311681c7db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.011.png",
+      "local": "images/5c/5c63fe4822c80425aa8bccf0bd23bbdbcae0f9b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.012.png",
+      "local": "images/bc/bc0f905f0d672f74f54477ca74871d3e9d9cd6cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.013.png",
+      "local": "images/d2/d27fd4ab28dcabc6bcb352813716482e97a6124d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.014.png",
+      "local": "images/e4/e462e141687846245e2bb4d9c8769fdfdaefdd8f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.015.png",
+      "local": "images/3e/3e69eae20ded17cd4c453dee6292301729e07dde.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.016.png",
+      "local": "images/bc/bc93475556df6c5e1b1c09eac74ded27e69e15e1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.017.png",
+      "local": "images/63/6381951c7dfee23ad9de09ca0b3f0c4fe5a2bdbc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.018.png",
+      "local": "images/3d/3d119183fbb8047133e57f9b97d2b5798746ff39.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/27/08/73f70b47/SYS201905270839060180441958_DA/SYS201905270839060180441958_DA.019.png",
+      "local": "images/e3/e391c33961be952de02b98eac8a2e1ad4bd4e8f9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e8a43bfaff30df6c9ee1350f8535f382",
+  "textHash": "57357d92572f15ce4db9",
+  "crawledAt": "2026-12-12T09:23:37.881Z"
+}

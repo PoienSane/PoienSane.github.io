@@ -1,0 +1,33 @@
+{
+  "id": "7e5ffe0b4fdefd327f60ae466e847e0e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201508/78/023c6e16.png\">如图所示，$R=10\\,\\mathrm{\\Omega }$，电源电压不变，S接通后，S′从接通变为断开时，电压表示数从$9\\,\\mathrm{V}$降为$1.5\\,\\mathrm{V}$，求R′．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，S接通后，当S′也接通时，电路为R的简单电路，电压表测电源的电压；当S′断开时，R与R′串联，电压表测R两端的电压，根据串联电路的电压特点求出R′两端的电压，利用串联电路的电流特点和欧姆定律得出等式即可求出R′的阻值．</p><p><b>解答</b> 解：由电路图可知，S接通后，当S′也接通时，电路为R的简单电路，电压表测电源的电压，<br>则电源的电压$U=9\\,\\mathrm{V}$；<br>当S′断开时，R与R′串联，电压表测R两端的电压，<br>因串联电路中总电压等于各分电压之和，<br>所以，R′两端的电压：<br>$U_{R}$′$=U-U_{R}=9\\,\\mathrm{V}-1.5\\,\\mathrm{V}=7.5\\,\\mathrm{V}$，<br>因串联电路中各处的电流相等，<br>所以，由I=$\\frac{U}{R}$可得：<br>I=$\\frac{{U}_{R}}{R}=\\frac{{U}_{R}′}{R′}$，即$\\frac{1.5V}{10Ω}=\\frac{7.5V}{R′}$，<br>解得：R′$=50\\,\\mathrm{\\Omega }$．<br>答：R′的阻值为$50\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查了串联电路的电流特点和欧姆定律的应用，分清开关闭合、断开时电路的连接方式是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．[图]如图所示，$R=10\\,\\mathrm{\\Omega }$，电源电压不变，S接通后，S′从接通变为断开时，电压表示数从$9\\,\\mathrm{V}$降为$1.5\\,\\mathrm{V}$，求R′．",
+  "answerText": "分析 由电路图可知，S接通后，当S′也接通时，电路为R的简单电路，电压表测电源的电压；当S′断开时，R与R′串联，电压表测R两端的电压，根据串联电路的电压特点求出R′两端的电压，利用串联电路的电流特点和欧姆定律得出等式即可求出R′的阻值．\n解答 解：由电路图可知，S接通后，当S′也接通时，电路为R的简单电路，电压表测电源的电压，\n则电源的电压$U=9\\,\\mathrm{V}$；\n当S′断开时，R与R′串联，电压表测R两端的电压，\n因串联电路中总电压等于各分电压之和，\n所以，R′两端的电压：\n$U_{R}$′$=U-U_{R}=9\\,\\mathrm{V}-1.5\\,\\mathrm{V}=7.5\\,\\mathrm{V}$，\n因串联电路中各处的电流相等，\n所以，由I=$\\frac{U}{R}$可得：\nI=$\\frac{{U}_{R}}{R}=\\frac{{U}_{R}′}{R′}$，即$\\frac{1.5V}{10Ω}=\\frac{7.5V}{R′}$，\n解得：R′$=50\\,\\mathrm{\\Omega }$．\n答：R′的阻值为$50\\,\\mathrm{\\Omega }$．\n点评 本题考查了串联电路的电流特点和欧姆定律的应用，分清开关闭合、断开时电路的连接方式是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201508/78/023c6e16.png",
+      "local": "images/97/97bd9d5976c8f4bc18fc42d7e87b772dffa6ddd5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7e5ffe0b4fdefd327f60ae466e847e0e",
+  "textHash": "b15960ed061662a17da8",
+  "crawledAt": "2026-12-12T09:33:46.711Z"
+}

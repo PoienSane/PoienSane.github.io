@@ -1,0 +1,45 @@
+{
+  "id": "d0c113d7c139b6f07e56d07282a33c99",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2003-2004学年天津市南开区九年级（上）期末物理试卷（解析版）",
+  "year": "2003",
+  "province": "天津",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "一同学连接电路如图所示，并且三次改变滑片P的位置，得到了如表的一些数据，请根据电路图和表格回答下列问题：<br><table><tbody><tr><td>实验</td><td>$\\mathrm{A_{1}}$</td><td>$\\mathrm{A_{2}}$</td><td>$\\mathrm{V_{1}}$</td><td>$\\mathrm{V_{2}}$</td><td>V</td></tr><tr><td>1</td><td>$0.4\\,\\mathrm{A}$</td><td>$0.4\\,\\mathrm{A}$</td><td>$4\\,\\mathrm{V}$</td><td>$8\\,\\mathrm{V}$</td><td>$12\\,\\mathrm{V}$</td></tr><tr><td>2</td><td>$0.6\\,\\mathrm{A}$</td><td>$0.6\\,\\mathrm{A}$</td><td>$6\\,\\mathrm{V}$</td><td>$6\\,\\mathrm{V}$</td><td>$12\\,\\mathrm{V}$</td></tr><tr><td>3</td><td>$0.8\\,\\mathrm{A}$</td><td>$0.8\\,\\mathrm{A}$</td><td>$8\\,\\mathrm{V}$</td><td>$4\\,\\mathrm{V}$</td><td>$12\\,\\mathrm{V}$</td></tr></tbody></table>（1）该电路为______联电路．<br>（2）可知$\\mathrm{R_{1}}$的阻值为______．<br>（3）分析上述数据可得出哪些结论：______．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）各电路元件首尾顺次连接的连接方式是串联，",
+  "analysis": "各电路元件首首相连、尾尾相连的连接方式是并联，据此分析答题．<br>（2）由表中实验数据找出电阻$\\mathrm{R_{1}}$两端的电压与电流，由欧姆定律可以求出电阻阻值．<br>（3）分析表中实验数据，然后得出结论．<br><em>解答：</em>解：（1）由电路图可知，两电阻首尾顺次连接，是串联电路．<br>（2）由电路图可知，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$两端电压，电流表测电路电流，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_DA/0.png\">，<br>∴电阻$\\mathrm{R_{1}}$阻值：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_DA/2.png\">$=10\\,\\mathrm{\\Omega }$．<br>（3）电路是串联电路，两电流表测电路电流，<br>由表中实验数据可知，每次实验，两电流表示数相等，<br>由此可知：串联电路中，电流处处相等；<br>由电路图可知，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$电压，电压表$\\mathrm{V_{2}}$测滑动变阻器$\\mathrm{R_{2}}$电压，<br>电压表V测串联电路总电压，由表中实验数据可知：<br>串联电路各用电器两端电压之和等于串联总电压．<br>故答案为：（1）串；（2）$10\\,\\mathrm{\\Omega }$；（3）串联电路电流处处相等；串联电路各用电器两端电压之和等于串联总电压．<br><em>点评：</em>本题考查了电路连接方式的判断、求电阻、实验数据分析，分析清楚电路结构、熟练应用欧姆定律、认真分析实验数据即可正确解题．",
+  "answerIsImage": false,
+  "stemText": "一同学连接电路如图所示，并且三次改变滑片P的位置，得到了如表的一些数据，请根据电路图和表格回答下列问题：\n实验 | $\\mathrm{A_{1}}$ | $\\mathrm{A_{2}}$ | $\\mathrm{V_{1}}$ | $\\mathrm{V_{2}}$ | V | \n1 | $0.4\\,\\mathrm{A}$ | $0.4\\,\\mathrm{A}$ | $4\\,\\mathrm{V}$ | $8\\,\\mathrm{V}$ | $12\\,\\mathrm{V}$ | \n2 | $0.6\\,\\mathrm{A}$ | $0.6\\,\\mathrm{A}$ | $6\\,\\mathrm{V}$ | $6\\,\\mathrm{V}$ | $12\\,\\mathrm{V}$ | \n3 | $0.8\\,\\mathrm{A}$ | $0.8\\,\\mathrm{A}$ | $8\\,\\mathrm{V}$ | $4\\,\\mathrm{V}$ | $12\\,\\mathrm{V}$ | \n（1）该电路为______联电路．\n（2）可知$\\mathrm{R_{1}}$的阻值为______．\n（3）分析上述数据可得出哪些结论：______．\n[图]",
+  "answerText": "分析：（1）各电路元件首尾顺次连接的连接方式是串联， 各电路元件首首相连、尾尾相连的连接方式是并联，据此分析答题．\n（2）由表中实验数据找出电阻$\\mathrm{R_{1}}$两端的电压与电流，由欧姆定律可以求出电阻阻值．\n（3）分析表中实验数据，然后得出结论．\n解答：解：（1）由电路图可知，两电阻首尾顺次连接，是串联电路．\n（2）由电路图可知，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$两端电压，电流表测电路电流，\n∵I=[图]，\n∴电阻$\\mathrm{R_{1}}$阻值：\n$R_{1}=$[图]$=$[图]$=10\\,\\mathrm{\\Omega }$．\n（3）电路是串联电路，两电流表测电路电流，\n由表中实验数据可知，每次实验，两电流表示数相等，\n由此可知：串联电路中，电流处处相等；\n由电路图可知，电压表$\\mathrm{V_{1}}$测电阻$\\mathrm{R_{1}}$电压，电压表$\\mathrm{V_{2}}$测滑动变阻器$\\mathrm{R_{2}}$电压，\n电压表V测串联电路总电压，由表中实验数据可知：\n串联电路各用电器两端电压之和等于串联总电压．\n故答案为：（1）串；（2）$10\\,\\mathrm{\\Omega }$；（3）串联电路电流处处相等；串联电路各用电器两端电压之和等于串联总电压．\n点评：本题考查了电路连接方式的判断、求电阻、实验数据分析，分析清楚电路结构、熟练应用欧姆定律、认真分析实验数据即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_ST/images0.png",
+      "local": "images/26/268ee4f69e16f5c7fa11ce8f417e16e449462054.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_DA/0.png",
+      "local": "images/b4/b4d21075f0e277372e267191cb9584322ef2284c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_DA/1.png",
+      "local": "images/43/43258156c61a5e2f6ebe9dd1cfa2bdfb759e904e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181146217611466/SYS201311041811462176114028_DA/2.png",
+      "local": "images/cf/cf76339e54ea7b333aa06af079f01b19d6fe60f1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d0c113d7c139b6f07e56d07282a33c99",
+  "textHash": "0b8e7f412d8b8db63e2c",
+  "crawledAt": "2026-12-12T09:52:51.550Z"
+}

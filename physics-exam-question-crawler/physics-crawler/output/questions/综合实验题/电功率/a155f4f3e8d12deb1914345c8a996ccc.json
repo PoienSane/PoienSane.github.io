@@ -1,0 +1,57 @@
+{
+  "id": "a155f4f3e8d12deb1914345c8a996ccc",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电功率",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2013届江苏省高邮市九年级下学期适应训练（二模）物理试卷（带解析）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>为粗略测算电热器的功率，甲乙两小组的同学提出了一个实验的原理设想：利用如图所示的电热器对水进行加热，测量相关的数据，计算出水吸收的热量，如果忽略掉热损失，就可以粗略地认为电热器消耗的电能等于水吸收的热量，然后再计算电功率。根据这个思路，他们将电热器放入一塑料杯里（杯外还包装有泡沫塑料），杯内装有水。甲、乙两组同学分别使用两个不同的电热器，以及质量不同的水进行实验。表1、表2分别是甲、乙两个小组的实验数据。（已知水的比热容C）<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/07/9/1ufiw3.png\"><br></p><table><tbody><tr><td colspan=\"10\">表1 水的质量$m=400\\,\\mathrm{g}$ （甲组数据）<br></td></tr><tr><td>时间( t )/min<br></td><td>0<br></td><td>1<br></td><td>2<br></td><td>3<br></td><td>4<br></td><td>5<br></td><td>6<br></td><td>7<br></td><td>8<br></td></tr><tr><td>温度( T $)/^\\circ\\mathrm{C}$<br></td><td>70<br></td><td>76<br></td><td>82<br></td><td>89<br></td><td>94<br></td><td>100<br></td><td>100<br></td><td>100<br></td><td>100<br></td></tr><tr><td colspan=\"10\">表2 水的质量$m=350\\,\\mathrm{g}$ （乙组数据）<br></td></tr><tr><td>时间( t )/s<br></td><td>0<br></td><td>30<br></td><td>60<br></td><td>90<br></td><td>120<br></td><td>150<br></td><td>180<br></td><td>210<br></td><td>240<br></td></tr><tr><td>温度( T $)/^\\circ\\mathrm{C}$<br></td><td>22<br></td><td>26<br></td><td>30<br></td><td>33<br></td><td>37<br></td><td>40<br></td><td>43<br></td><td>46<br></td><td>48<br></td></tr></tbody></table>（1）实验前，同学们对两加热器的发热丝进行了观察比较，发现它们的材料和长度相同，<br>于是他们马上判断出两电热丝的阻值不相同，其判断的依据应该是<u> </u>。<br>（2）这个实验方案的计算原理是P=<u> </u>（物理量符号参照数据表所示）<br>（3）要计算电功率，甲小组处理数据时，只选择了前六个数据，其原因是若计算加热时间取“$8\\,\\mathrm{min}$”，则其测量值比真实值偏<u> </u>（选填“大”或“小”），而造成这个偏差的原因是<u> </u>（选填“实验误差”或“数据处理错误”）。<br>（4）合理处理数据后，他们对比了老师给的电热器铭牌数据，发现误差比较小的是<u> </u>组，原因是<u> </u>。",
+  "options": [],
+  "answer": "<i>发热丝粗细不同 <img src=\"https://thumb.zyjl.cn/pic5/tikupic/20/1/1jmhu2.png\"> 小 数据处理错误 乙 乙组中水的温度与周围环境温差小，热量散失少</i></p> <p>解析<i>试题分析：（1）导体的电阻与导体的材料、长度、横截面积有关。两加热器的材料和长度相同。则判断依据就是发热丝的横截面积。<br>（2）因为<img src=\"https://thumb.zyjl.cn/pic5/tikupic/08/0/1vwlp3.png\">，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/80/1/htjn9.png\"> 且<img src=\"https://thumb.zyjl.cn/pic5/tikupic/fe/5/p9n2z.png\">，所以<img src=\"https://thumb.zyjl.cn/pic5/tikupic/93/e/ds6s52.png\"> <img src=\"https://thumb.zyjl.cn/pic5/tikupic/5c/c/hwuhr1.png\"><br>（3）测量值比真实值偏小，因为$5\\,\\mathrm{min}$后水吸收热量，温度保持不变。造成这个偏差的原因是数据处理错误。<br>（4）合理处理数据后，他们对比了老师给的电热器铭牌数据，发现误差比较小的是乙组，原因是乙组中水的温度与周围环境温差小，热量散失少。<br>考点：测算电热器的功率<br>点评：本体通过测算电热器的功率的实验，重点考察了学生对实验数据的处理能力和设计实验减小误差的基本能力。</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为粗略测算电热器的功率，甲乙两小组的同学提出了一个实验的原理设想：利用如图所示的电热器对水进行加热，测量相关的数据，计算出水吸收的热量，如果忽略掉热损失，就可以粗略地认为电热器消耗的电能等于水吸收的热量，然后再计算电功率。根据这个思路，他们将电热器放入一塑料杯里（杯外还包装有泡沫塑料），杯内装有水。甲、乙两组同学分别使用两个不同的电热器，以及质量不同的水进行实验。表1、表2分别是甲、乙两个小组的实验数据。（已知水的比热容C）\n[图]\n表1 水的质量$m=400\\,\\mathrm{g}$ （甲组数据）\n | \n时间( t )/min\n | 0\n | 1\n | 2\n | 3\n | 4\n | 5\n | 6\n | 7\n | 8\n | \n温度( T $)/^\\circ\\mathrm{C}$\n | 70\n | 76\n | 82\n | 89\n | 94\n | 100\n | 100\n | 100\n | 100\n | \n表2 水的质量$m=350\\,\\mathrm{g}$ （乙组数据）\n | \n时间( t )/s\n | 0\n | 30\n | 60\n | 90\n | 120\n | 150\n | 180\n | 210\n | 240\n | \n温度( T $)/^\\circ\\mathrm{C}$\n | 22\n | 26\n | 30\n | 33\n | 37\n | 40\n | 43\n | 46\n | 48\n | \n（1）实验前，同学们对两加热器的发热丝进行了观察比较，发现它们的材料和长度相同，\n于是他们马上判断出两电热丝的阻值不相同，其判断的依据应该是 。\n（2）这个实验方案的计算原理是P= （物理量符号参照数据表所示）\n（3）要计算电功率，甲小组处理数据时，只选择了前六个数据，其原因是若计算加热时间取“$8\\,\\mathrm{min}$”，则其测量值比真实值偏 （选填“大”或“小”），而造成这个偏差的原因是 （选填“实验误差”或“数据处理错误”）。\n（4）合理处理数据后，他们对比了老师给的电热器铭牌数据，发现误差比较小的是 组，原因是 。",
+  "answerText": "发热丝粗细不同 [图] 小 数据处理错误 乙 乙组中水的温度与周围环境温差小，热量散失少\n 解析试题分析：（1）导体的电阻与导体的材料、长度、横截面积有关。两加热器的材料和长度相同。则判断依据就是发热丝的横截面积。\n（2）因为[图]，[图] 且[图]，所以[图] [图]\n（3）测量值比真实值偏小，因为$5\\,\\mathrm{min}$后水吸收热量，温度保持不变。造成这个偏差的原因是数据处理错误。\n（4）合理处理数据后，他们对比了老师给的电热器铭牌数据，发现误差比较小的是乙组，原因是乙组中水的温度与周围环境温差小，热量散失少。\n考点：测算电热器的功率\n点评：本体通过测算电热器的功率的实验，重点考察了学生对实验数据的处理能力和设计实验减小误差的基本能力。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/07/9/1ufiw3.png",
+      "local": "images/84/8401e1555dbf1cbb9b0166283e5c53e34f41f64d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/20/1/1jmhu2.png",
+      "local": "images/23/23ae056895e83be1ac3ce5eb1487e5043e5058cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/08/0/1vwlp3.png",
+      "local": "images/ca/cac5b14cc3fa2632b2233125b10fe8b783c222db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/80/1/htjn9.png",
+      "local": "images/cb/cbe57740b89e7f6b9c524b741402f4f370800bef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/fe/5/p9n2z.png",
+      "local": "images/e1/e13a2707669f27941239a52bdbf1a3e3237999b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/93/e/ds6s52.png",
+      "local": "images/ba/bab5184a707f0421ae2e30026cae95bbeb99ea0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/5c/c/hwuhr1.png",
+      "local": "images/01/018568152c82aff994888082c6a956aed32ca2c7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a155f4f3e8d12deb1914345c8a996ccc",
+  "textHash": "b75e7e43635dd33cb05c",
+  "crawledAt": "2026-12-11T13:58:23.655Z"
+}

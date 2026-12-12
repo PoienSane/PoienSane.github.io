@@ -1,0 +1,33 @@
+{
+  "id": "e733c663242ed79c314858fb538834b9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2013-2014学年江苏省苏州高新区九年级上学期期末考试物理试卷（解析版）",
+  "year": "2013",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>下表为一台电烤箱的铭牌，其内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．</p> <p>求：(1)电烤箱在高温挡正常工作$10\\,\\mathrm{min}$所消耗的电能；</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014042804024118527056/SYS201404280403189821607095_ST.files/image001.png\"></p> <p>(2)电路中$\\mathrm{R_{1}}$的阻值；</p> <p>(3)电烤箱在低温挡正常工作时，电路中的电流和$\\mathrm{R_{1}}$的功率．</p>",
+  "options": [],
+  "answer": "(1) $6.6\\times 10^{5}\\,\\mathrm{J}$ (2) $44\\,\\mathrm{\\Omega }(3)$ $176\\,\\mathrm{W}$",
+  "analysis": "【解析】</p> <p>试题分析：（1）高温档时，电路为只有$\\mathrm{R_{1}}$的简单电路，有表格可知：$P_{\\text{高}}=1100\\,\\mathrm{W}$，</p> <p>则消耗电能$W=P_{\\text{高}}\\,\\mathrm{t}=1100\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$；</p> <p>（2）∵$P=UI=U^{2}/$ R ，</p> <p>∴$\\mathrm{R_{1}}$的阻值$R_{1}=U^{2}/$ $P_{\\text{高}}$ $=(220\\,\\mathrm{V})^{2}$ $/1100\\,\\mathrm{W}$ $=44\\,\\mathrm{\\Omega }$；</p> <p>（3）当开关断开时，两电阻串联，由表格知$P_{\\text{低}}=440\\,\\mathrm{W}$，</p> <p>电烤箱在低温档正常工作时的电流：$I_{\\text{低}}=P_{\\text{低}}/$ U $=440\\,\\mathrm{W}$ $/220\\,\\mathrm{V}$ $=2\\,\\mathrm{A}$；</p> <p>这时$\\mathrm{R_{1}}$的电功率：$P_{1}=I^{2}R_{1}=$（$2\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=176\\,\\mathrm{W}$，</p> <p>考点：电功的计算；欧姆定律的变形公式；电功率的计算</p>",
+  "answerIsImage": false,
+  "stemText": "下表为一台电烤箱的铭牌，其内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．\n 求：(1)电烤箱在高温挡正常工作$10\\,\\mathrm{min}$所消耗的电能；\n [图]\n (2)电路中$\\mathrm{R_{1}}$的阻值；\n (3)电烤箱在低温挡正常工作时，电路中的电流和$\\mathrm{R_{1}}$的功率．",
+  "answerText": "(1) $6.6\\times 10^{5}\\,\\mathrm{J}$ (2) $44\\,\\mathrm{\\Omega }(3)$ $176\\,\\mathrm{W}$ 【解析】\n 试题分析：（1）高温档时，电路为只有$\\mathrm{R_{1}}$的简单电路，有表格可知：$P_{\\text{高}}=1100\\,\\mathrm{W}$，\n 则消耗电能$W=P_{\\text{高}}\\,\\mathrm{t}=1100\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$；\n （2）∵$P=UI=U^{2}/$ R ，\n ∴$\\mathrm{R_{1}}$的阻值$R_{1}=U^{2}/$ $P_{\\text{高}}$ $=(220\\,\\mathrm{V})^{2}$ $/1100\\,\\mathrm{W}$ $=44\\,\\mathrm{\\Omega }$；\n （3）当开关断开时，两电阻串联，由表格知$P_{\\text{低}}=440\\,\\mathrm{W}$，\n 电烤箱在低温档正常工作时的电流：$I_{\\text{低}}=P_{\\text{低}}/$ U $=440\\,\\mathrm{W}$ $/220\\,\\mathrm{V}$ $=2\\,\\mathrm{A}$；\n 这时$\\mathrm{R_{1}}$的电功率：$P_{1}=I^{2}R_{1}=$（$2\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=176\\,\\mathrm{W}$，\n 考点：电功的计算；欧姆定律的变形公式；电功率的计算",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2014042804024118527056/SYS201404280403189821607095_ST.files/image001.png",
+      "local": "images/92/923ac81e3fbce57e9b9cafbe2c8ccbc7b374d9d3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e733c663242ed79c314858fb538834b9",
+  "textHash": "a418733e387ae787ad18",
+  "crawledAt": "2026-12-11T13:51:15.045Z"
+}

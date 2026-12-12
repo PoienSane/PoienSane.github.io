@@ -1,0 +1,37 @@
+{
+  "id": "4f613180caa803f08249cc83a79a81c8",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>“阳光动力2号”飞机上装有平衡警示电路，其中S为正对驾驶员的重力开关，金属片M可绕O点自由转动．当机翼水平时，M在a、b中间．当飞机严重左倾时，绿灯亮、电铃响；当飞机严重右倾时，红灯亮、电铃响．请完成电路连接． <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/9790971c/SYS201702110537106193624837_ST/SYS201702110537106193624837_ST.001.png\" width=\"211\" height=\"112\"></p>",
+  "options": [],
+  "answer": "解：当飞机严重左倾时，绿灯亮、电铃响，开关接a，绿灯与电铃接入电路； <br>当飞机严重右倾时，红灯亮、电铃响，开关接b，红灯与电铃接入电路；<br>由题意可知，红灯与绿灯互不影响，能独立工作，它们是并联的，<br>不论开关接a还是接b，电铃都接入电路，电铃串联在干路中，电路图如图所示：<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/9790971c/SYS201702110537106193624837_DA/SYS201702110537106193624837_DA.001.png\" width=\"224\" height=\"116\">",
+  "analysis": "【解析】串联的各电路元件相互影响，不能独立工作，并联的各电路元件互不影响，能独立工作；根据题意判断各电路元件的连接方式，然后连接电路图．</p>",
+  "answerIsImage": false,
+  "stemText": "“阳光动力2号”飞机上装有平衡警示电路，其中S为正对驾驶员的重力开关，金属片M可绕O点自由转动．当机翼水平时，M在a、b中间．当飞机严重左倾时，绿灯亮、电铃响；当飞机严重右倾时，红灯亮、电铃响．请完成电路连接． \n[图]",
+  "answerText": "解：当飞机严重左倾时，绿灯亮、电铃响，开关接a，绿灯与电铃接入电路； \n当飞机严重右倾时，红灯亮、电铃响，开关接b，红灯与电铃接入电路；\n由题意可知，红灯与绿灯互不影响，能独立工作，它们是并联的，\n不论开关接a还是接b，电铃都接入电路，电铃串联在干路中，电路图如图所示：\n[图] 【解析】串联的各电路元件相互影响，不能独立工作，并联的各电路元件互不影响，能独立工作；根据题意判断各电路元件的连接方式，然后连接电路图．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/9790971c/SYS201702110537106193624837_ST/SYS201702110537106193624837_ST.001.png",
+      "local": "images/ba/ba1d4cad3b432120da32d32b958bb01fdec74c74.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/9790971c/SYS201702110537106193624837_DA/SYS201702110537106193624837_DA.001.png",
+      "local": "images/78/787b496f70c69a115e8a0fa0fc5b3dc8cddd1279.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4f613180caa803f08249cc83a79a81c8",
+  "textHash": "6b58d955eff0695be52f",
+  "crawledAt": "2026-12-12T09:58:37.604Z"
+}

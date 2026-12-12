@@ -1,0 +1,49 @@
+{
+  "id": "3fb23753feae728033602cbcbe724eb8",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在如图所示的电路中，电源电压保持不变，灯泡$\\mathrm{L_{2}}$标有“$24\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”。开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电流表的示数为$1\\,\\mathrm{A}$，电压表的示数为$12\\,\\mathrm{V}$，灯泡$\\mathrm{L_{1}}$正常发光，不考虑温度对灯泡灯丝电阻的影响。求：</p> <p>（1）灯泡L1的额定功率。</p> <p>（2）在$10\\,\\mathrm{s}$内，灯泡L1正常发光时消耗的电能。</p> <p>（3）灯泡$\\mathrm{L_{2}}$的电阻。</p> <p>（4）当开关$\\mathrm{S_{1}S_{2}}$都闭合时，求<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image002.gif\">电流表的示数和灯泡$\\mathrm{L_{2}}$的实际功率。</p> <p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image033.jpg\"></p>",
+  "options": [],
+  "answer": "解：（1）开关<i>S</i>$_{1}$闭合、<i>S</i>$_{2}$断开时，电路中只有$\\mathrm{L_{1}}$，因为$\\mathrm{L_{1}}$正常发光，所以<i>U</i>$_{\\text{L1额}}=$<i>U</i>$=12\\,\\mathrm{V}$，<i>I</i>$_{\\text{L1额}}=1\\,\\mathrm{A}$，</p> <p>所以$\\mathrm{L_{1}}$的额定功率为：<i>P</i>$_{\\text{L1额}}=$ <i>U</i>_{L1}_{额}· <i>I</i>$_{\\text{L1额}}=12\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=12\\,\\mathrm{W}$；…………..2分</p> <p>（2）$t=10\\,\\mathrm{s}$时，灯泡$\\mathrm{L_{1}}$正常发光消耗的电能为：</p> <p>W_{1}=P_{L1}_{额}t=12W×10s=120J; …………………..2分</p> <p>(<img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image039.gif\">3)因为<i>U</i>$_{\\text{L2额}}=$ $24\\,\\mathrm{V}$，<i>P</i>$_{\\text{L2额}}=12\\,\\mathrm{W}$，</p> <p>$_{}$…………………..2分</p> <p>（4）当开关<i>S</i>$_{1}$</p> <p><i>S</i>$_{2}$都闭合时，灯泡$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$并联，两端电压为电源电压<i>U</i>$=12\\,\\mathrm{V}$，$\\mathrm{L_{1}}$的电流为<i>I</i>$_{1}=1\\,\\mathrm{A}$，$\\mathrm{L_{2}}$的电流为：$_{}$</p> <p>所以电流表的示数为：<i>I</i>$=$<i>I</i>$_{1}+$<i>I</i>$_{2}=1\\,\\mathrm{A}+0.25\\,\\mathrm{A}=1.25\\,\\mathrm{A}$；…………………..2分</p> <p>灯泡$\\mathrm{L_{2}}$的实际功率为：<i>P</i>$_{\\text{2实}}=$<i>UI</i>$_{2}=12\\,\\mathrm{V}\\times 0.25\\,\\mathrm{A}=3\\,\\mathrm{W}$。…………………..2分</p> <p> <br>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电源电压保持不变，灯泡$\\mathrm{L_{2}}$标有“$24\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”。开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电流表的示数为$1\\,\\mathrm{A}$，电压表的示数为$12\\,\\mathrm{V}$，灯泡$\\mathrm{L_{1}}$正常发光，不考虑温度对灯泡灯丝电阻的影响。求：\n （1）灯泡L1的额定功率。\n （2）在$10\\,\\mathrm{s}$内，灯泡L1正常发光时消耗的电能。\n （3）灯泡$\\mathrm{L_{2}}$的电阻。\n （4）当开关$\\mathrm{S_{1}S_{2}}$都闭合时，求[图]电流表的示数和灯泡$\\mathrm{L_{2}}$的实际功率。\n [图]",
+  "answerText": "解：（1）开关S$_{1}$闭合、S$_{2}$断开时，电路中只有$\\mathrm{L_{1}}$，因为$\\mathrm{L_{1}}$正常发光，所以U$_{\\text{L1额}}=$U$=12\\,\\mathrm{V}$，I$_{\\text{L1额}}=1\\,\\mathrm{A}$，\n 所以$\\mathrm{L_{1}}$的额定功率为：P$_{\\text{L1额}}=$ U_{L1}_{额}· I$_{\\text{L1额}}=12\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=12\\,\\mathrm{W}$；…………..2分\n （2）$t=10\\,\\mathrm{s}$时，灯泡$\\mathrm{L_{1}}$正常发光消耗的电能为：\n W_{1}=P_{L1}_{额}t=12W×10s=120J; …………………..2分\n ([图]3)因为U$_{\\text{L2额}}=$ $24\\,\\mathrm{V}$，P$_{\\text{L2额}}=12\\,\\mathrm{W}$，\n $_{}$…………………..2分\n （4）当开关S$_{1}$\n S$_{2}$都闭合时，灯泡$\\mathrm{L_{1}}$与$\\mathrm{L_{2}}$并联，两端电压为电源电压U$=12\\,\\mathrm{V}$，$\\mathrm{L_{1}}$的电流为I$_{1}=1\\,\\mathrm{A}$，$\\mathrm{L_{2}}$的电流为：$_{}$\n 所以电流表的示数为：I$=$I$_{1}+$I$_{2}=1\\,\\mathrm{A}+0.25\\,\\mathrm{A}=1.25\\,\\mathrm{A}$；…………………..2分\n 灯泡$\\mathrm{L_{2}}$的实际功率为：P$_{\\text{2实}}=$UI$_{2}=12\\,\\mathrm{V}\\times 0.25\\,\\mathrm{A}=3\\,\\mathrm{W}$。…………………..2分",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image002.gif",
+      "local": "images/16/16b29a91edc17c469b339c041fca8bcb6c48a614.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image033.jpg",
+      "local": "images/06/060f9e948fe5eb83d54696eef4b6a62aec16b29d.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image039.gif",
+      "local": "images/2c/2c2f52a960227430ce2ae1603e453b9538c0a48a.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image040.gif",
+      "local": "images/50/50b6b5a5d500547fd87f060910a98db79076db44.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/06/20/05/2015062005363935529413.files/image041.gif",
+      "local": "images/d2/d2d123c08ee4e572fc750b601c62dd737a14ef8d.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 43,
+  "formulaFailed": 2,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3fb23753feae728033602cbcbe724eb8",
+  "textHash": "8125d07862676c056311",
+  "crawledAt": "2026-12-12T08:52:52.052Z"
+}

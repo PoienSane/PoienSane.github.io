@@ -1,0 +1,37 @@
+{
+  "id": "4d98598b33ec973b0de08e14e3b077f4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "内能与热机",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市东城区中考二模物理试卷（带解析）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "<p>热水器内盛有$25^\\circ\\mathrm{C}$的水$20\\,\\mathrm{kg}$，吸收了$2.52\\times 10^{6}\\,\\mathrm{J}$的热量后，这些水的温度能升高到多少摄氏度？ [$c_{\\text{水}}$＝$4.2\\times 10^{3}\\,\\mathrm{J}/(kg\\times ^\\circ\\mathrm{C})$ ]</p>",
+  "options": [],
+  "answer": "<i>$55^\\circ\\mathrm{C}$ </i>",
+  "analysis": "<p>解析<i>试题分析：知道水的质量、水吸收的热量、水的比热容，利用吸热公式求水温度的升高值，又知道水的末温，再求水的初温。<br>∵$Q_{\\text{吸}}=cm\\Delta t$，<br>∴$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/58/6/dafyn1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/bc/9/fydje.png\">$=30^\\circ\\mathrm{C}$，<br>即：t﹣$t_{0}=30^\\circ\\mathrm{C}$，<br>∵$t_{0}=25^\\circ\\mathrm{C}$，<br>∴$t=55^\\circ\\mathrm{C}$．<br>考点：此题考查的是热量的计算。<br>点评：本题要求学生对吸热公式的掌握和运用，注意温度升高了（$\\Delta t$）与升高到（末温）的区别。</i></p>",
+  "answerIsImage": false,
+  "stemText": "热水器内盛有$25^\\circ\\mathrm{C}$的水$20\\,\\mathrm{kg}$，吸收了$2.52\\times 10^{6}\\,\\mathrm{J}$的热量后，这些水的温度能升高到多少摄氏度？ [$c_{\\text{水}}$＝$4.2\\times 10^{3}\\,\\mathrm{J}/(kg\\times ^\\circ\\mathrm{C})$ ]",
+  "answerText": "$55^\\circ\\mathrm{C}$ 解析试题分析：知道水的质量、水吸收的热量、水的比热容，利用吸热公式求水温度的升高值，又知道水的末温，再求水的初温。\n∵$Q_{\\text{吸}}=cm\\Delta t$，\n∴$\\Delta t=$[图]$=$[图]$=30^\\circ\\mathrm{C}$，\n即：t﹣$t_{0}=30^\\circ\\mathrm{C}$，\n∵$t_{0}=25^\\circ\\mathrm{C}$，\n∴$t=55^\\circ\\mathrm{C}$．\n考点：此题考查的是热量的计算。\n点评：本题要求学生对吸热公式的掌握和运用，注意温度升高了（$\\Delta t$）与升高到（末温）的区别。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/58/6/dafyn1.png",
+      "local": "images/39/393324cc5f5d29d0a51a78f233cffa778cf10a55.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/bc/9/fydje.png",
+      "local": "images/98/98c2c20e1538e0fdef0f828d4a39167b3858b90a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_4d98598b33ec973b0de08e14e3b077f4",
+  "textHash": "eb15e44f60a7b4e7e854",
+  "crawledAt": "2026-12-12T09:12:44.570Z"
+}

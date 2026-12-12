@@ -1,0 +1,50 @@
+{
+  "id": "006e58a8bd691177b539d0e4cd46dcc6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c81ba3e16.png\">如图所示，电源两极电压为$6\\,\\mathrm{V}$，开关闭合后，三只灯都不亮，用电压表逐段测量，结果是$U_{ad}=6\\,\\mathrm{V}$，$U_{ab}=0$，$U_{bc}=0$，$U_{cd}=6\\,\\mathrm{V}$，由此可判断发生断路部分可能是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "电路的$aL_{1}b$部分"
+    },
+    {
+      "label": "B",
+      "html": "电路的$bL_{2}c$部分"
+    },
+    {
+      "label": "C",
+      "html": "电路的$dL_{3}c$部分"
+    },
+    {
+      "label": "D",
+      "html": "电源部分"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：由图可知，三个灯泡串联，又根据题意可得，电路故障为断路，因此如果电压表示数为零，那么被测部分外部断路；如果电压表示数为电源电压，那么被测部分断路．<br>解答：闭合开关后，由题意可知，$U_{ad}=6\\,\\mathrm{V}$，$U_{ab}=0$，$U_{bc}=0$，$U_{cd}=6\\,\\mathrm{V}$，因为ad为电源两端，因此cd之间有断路，即电路的$dL_{3}c$部分处有断路．<br>故选 C．<br>点评：该题考查电流表、电压表检测电路故障的问题，如果是确定电路为断路问题，则用电压表测量时（不包括电源两端），电压表有示数，说明与电压表并联的电路出现断路．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源两极电压为$6\\,\\mathrm{V}$，开关闭合后，三只灯都不亮，用电压表逐段测量，结果是$U_{ad}=6\\,\\mathrm{V}$，$U_{ab}=0$，$U_{bc}=0$，$U_{cd}=6\\,\\mathrm{V}$，由此可判断发生断路部分可能是",
+  "answerText": "C 分析：由图可知，三个灯泡串联，又根据题意可得，电路故障为断路，因此如果电压表示数为零，那么被测部分外部断路；如果电压表示数为电源电压，那么被测部分断路．\n解答：闭合开关后，由题意可知，$U_{ad}=6\\,\\mathrm{V}$，$U_{ab}=0$，$U_{bc}=0$，$U_{cd}=6\\,\\mathrm{V}$，因为ad为电源两端，因此cd之间有断路，即电路的$dL_{3}c$部分处有断路．\n故选 C．\n点评：该题考查电流表、电压表检测电路故障的问题，如果是确定电路为断路问题，则用电压表测量时（不包括电源两端），电压表有示数，说明与电压表并联的电路出现断路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c81ba3e16.png",
+      "local": "images/0b/0b1d85d6f1b3ce9e238380d1fd2bcb7422190838.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_006e58a8bd691177b539d0e4cd46dcc6",
+  "textHash": "d64c296786944da040e3",
+  "crawledAt": "2026-12-12T09:55:06.634Z"
+}

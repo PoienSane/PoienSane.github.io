@@ -1,0 +1,78 @@
+{
+  "id": "bf867999a86c960fe34b26e7da2705fd",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b85eb1216.png\">在如图所示的电路中，甲、乙两电表可能同是电流表，也可能同是电压表．已知当开关S断开时，两灯均发光，此时甲、乙两电表的示数之比为2：3．若将甲、乙两电表同时换成另一种电表，开关S闭合后两灯仍均发光，则此时甲、乙两电表的示数之比及灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$消耗的功率之比分别为（不计温度对灯丝电阻的影响）</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "3：1，2：1"
+    },
+    {
+      "label": "B",
+      "html": "3：1，3：1"
+    },
+    {
+      "label": "C",
+      "html": "1：3，1：3"
+    },
+    {
+      "label": "D",
+      "html": "1：3，3：2"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：当S断开时，两表全是电流表两灯泡才能发光，并且两电灯并联，甲表测流过$\\mathrm{L_{2}}$的电流，乙表测总电流，则由欧姆定律可求得两电阻之比；当S闭合，两表全是电压表时，两电阻串联，甲测总电压，乙测$\\mathrm{R_{2}}$两端的电压，则由串联电路的电流特点可知电流相等，则由欧姆定律可先求得两电阻两端的电压之比，再由串联电路的电压特点可知两电表的示数之比；根据公式$P=UI$和串联电路电流相等可知：串联电路各用电器电功率的比等于电压的比．<br>解答：当S断开两表全为电流表时两电阻并联，则甲表测量流过$\\mathrm{R_{2}}$的电流，乙表测量总电流；<br>设甲表中电流为$I_{\\text{甲}}=2I$，则由题意可知乙表中电流为$I_{\\text{乙}}=3I$，<br>则由并联电路的电流特点可知，流过$\\mathrm{R_{1}}$中的电流$I_{1}=I_{\\text{乙}}-I_{\\text{甲}}=I$；<br>则可得：<img src=\"https://thumb.zyjl.cn/pic5/latex/242071.png\">；<br>由欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可得：<img src=\"https://thumb.zyjl.cn/pic5/latex/242072.png\">；<br>当S闭合两电表全是电压表时，两电阻串联，则流过两电阻的电流相等；<br>则由欧姆定律可得，两电阻两端的电压之比：<img src=\"https://thumb.zyjl.cn/pic5/latex/238923.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/7082.png\">；<br>由图可知电压表甲测量总电压，电压表乙测量$\\mathrm{R_{2}}$两端的电压，故$U_{\\text{甲}}=U_{1}+U_{2}$，$U_{\\text{乙}}=U_{2}$；<br>故两电表示数之比 <img src=\"https://thumb.zyjl.cn/pic5/latex/242073.png\">，<br>在串联电路中电功率之比等于两灯泡电压之比：<img src=\"https://thumb.zyjl.cn/pic5/latex/364876.png\"><br>故选A．<br>点评：在电路中电流表可看成是导线没有电阻，而电压表则看作是断路，则可以明确电路的结构；初中阶段只要求简单的串并联电路，极少出现复杂的混合电路．",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，甲、乙两电表可能同是电流表，也可能同是电压表．已知当开关S断开时，两灯均发光，此时甲、乙两电表的示数之比为2：3．若将甲、乙两电表同时换成另一种电表，开关S闭合后两灯仍均发光，则此时甲、乙两电表的示数之比及灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$消耗的功率之比分别为（不计温度对灯丝电阻的影响）",
+  "answerText": "A 分析：当S断开时，两表全是电流表两灯泡才能发光，并且两电灯并联，甲表测流过$\\mathrm{L_{2}}$的电流，乙表测总电流，则由欧姆定律可求得两电阻之比；当S闭合，两表全是电压表时，两电阻串联，甲测总电压，乙测$\\mathrm{R_{2}}$两端的电压，则由串联电路的电流特点可知电流相等，则由欧姆定律可先求得两电阻两端的电压之比，再由串联电路的电压特点可知两电表的示数之比；根据公式$P=UI$和串联电路电流相等可知：串联电路各用电器电功率的比等于电压的比．\n解答：当S断开两表全为电流表时两电阻并联，则甲表测量流过$\\mathrm{R_{2}}$的电流，乙表测量总电流；\n设甲表中电流为$I_{\\text{甲}}=2I$，则由题意可知乙表中电流为$I_{\\text{乙}}=3I$，\n则由并联电路的电流特点可知，流过$\\mathrm{R_{1}}$中的电流$I_{1}=I_{\\text{乙}}-I_{\\text{甲}}=I$；\n则可得：[图]；\n由欧姆定律I=[图]可得：[图]；\n当S闭合两电表全是电压表时，两电阻串联，则流过两电阻的电流相等；\n则由欧姆定律可得，两电阻两端的电压之比：[图]$=$[图]；\n由图可知电压表甲测量总电压，电压表乙测量$\\mathrm{R_{2}}$两端的电压，故$U_{\\text{甲}}=U_{1}+U_{2}$，$U_{\\text{乙}}=U_{2}$；\n故两电表示数之比 [图]，\n在串联电路中电功率之比等于两灯泡电压之比：[图]\n故选A．\n点评：在电路中电流表可看成是导线没有电阻，而电压表则看作是断路，则可以明确电路的结构；初中阶段只要求简单的串并联电路，极少出现复杂的混合电路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b85eb1216.png",
+      "local": "images/34/3436a22b50f08dbd8de941c5a4881f1b57b6b656.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/242071.png",
+      "local": "images/ef/ef3b0d5daf63be7ff5dc6bfb4570cac5023b94c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/242072.png",
+      "local": "images/d1/d1484124bfc271325dedc9f0f9a88abc7366e698.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/238923.png",
+      "local": "images/32/32df0a3b60c3d894e033363c15fa5fbeae169e7f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/7082.png",
+      "local": "images/07/07eca2a342f0fd1883db38527dfe2145026eb407.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/242073.png",
+      "local": "images/b7/b7a543e1feca451d441a93f9c4897aae461b78b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/364876.png",
+      "local": "images/7b/7b49c80bc9b6a58f5c853a8c1da22d814215e790.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bf867999a86c960fe34b26e7da2705fd",
+  "textHash": "6d0c2b0a1a3191c48e9c",
+  "crawledAt": "2026-12-12T09:48:21.105Z"
+}

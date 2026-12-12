@@ -1,0 +1,45 @@
+{
+  "id": "720a78128617e5ade3012fc9541dc2db",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图1所示，电源电压保持不变．当闭合开关S，将滑动变阻器的滑片从b端移到a端，两个电阻的“U﹣I”关系图线如图2所示，当两条线相交时，电路的总电阻为 $\\Omega$，图线乙如果经过点（0，6），若故障发生在电阻R1或R2上，则故障是 ．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_ST/SYS201712301105464509244125_ST.001.png\" width=\"368\" height=\"137\"></p>",
+  "options": [],
+  "answer": "20；R2断路",
+  "analysis": "【解析】解：（1）根据图象可知，当两条线相交时，电路中的电流为$0.3\\,\\mathrm{A}$；V1的示数等于V2的示数，都为$3\\,\\mathrm{V}$；</p><p>因为串联电路两端电压等于各部分电压之和，所以电源电压：$U=3\\,\\mathrm{V}+3\\,\\mathrm{V}=6\\,\\mathrm{V}$；</p><p>由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_DA/SYS201712301105464509244125_DA.001.png\" width=\"10\" height=\"36\" class=\"math-img\">可知，电路中的总电阻：R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_DA/SYS201712301105464509244125_DA.002.png\" width=\"10\" height=\"36\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_DA/SYS201712301105464509244125_DA.003.png\" width=\"34\" height=\"36\" class=\"math-img\">$=20\\,\\mathrm{\\Omega }$；</p><p>（2）从图象上可知看出，乙为滑动变阻器的关系图象，因为最后电压变为0，此时滑动变阻器的电阻为0；甲为电阻R1的图象；</p><p>图线乙如果经过点（0，6），说明电路中的电流为零，因此电路故障为断路；</p><p>电压表V2的示数为$6\\,\\mathrm{V}$，说明电压表V2的正负接线柱与电源两极相连，因此电路故障为R2断路．</p><p>故答案为：20；R2断路．</p>",
+  "answerIsImage": false,
+  "stemText": "如图1所示，电源电压保持不变．当闭合开关S，将滑动变阻器的滑片从b端移到a端，两个电阻的“U﹣I”关系图线如图2所示，当两条线相交时，电路的总电阻为 $\\Omega$，图线乙如果经过点（0，6），若故障发生在电阻R1或R2上，则故障是 ．\n[图]",
+  "answerText": "20；R2断路 【解析】解：（1）根据图象可知，当两条线相交时，电路中的电流为$0.3\\,\\mathrm{A}$；V1的示数等于V2的示数，都为$3\\,\\mathrm{V}$；\n因为串联电路两端电压等于各部分电压之和，所以电源电压：$U=3\\,\\mathrm{V}+3\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n由I=[图]可知，电路中的总电阻：R=[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；\n（2）从图象上可知看出，乙为滑动变阻器的关系图象，因为最后电压变为0，此时滑动变阻器的电阻为0；甲为电阻R1的图象；\n图线乙如果经过点（0，6），说明电路中的电流为零，因此电路故障为断路；\n电压表V2的示数为$6\\,\\mathrm{V}$，说明电压表V2的正负接线柱与电源两极相连，因此电路故障为R2断路．\n故答案为：20；R2断路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_ST/SYS201712301105464509244125_ST.001.png",
+      "local": "images/d5/d5f2049c897c78af95a4b35dc77ce9ba331b68be.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_DA/SYS201712301105464509244125_DA.001.png",
+      "local": "images/48/4811339b458a1f00af3a3b201bec7a8310c76fe4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_DA/SYS201712301105464509244125_DA.002.png",
+      "local": "images/a5/a5013fb94ba071bd860a852e0fbbfce3dc7c88a8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/a86f5c36/SYS201712301105464509244125_DA/SYS201712301105464509244125_DA.003.png",
+      "local": "images/d3/d3950ee8335b02565da16c2adc3123b2455e5972.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_720a78128617e5ade3012fc9541dc2db",
+  "textHash": "878c62cb83ad7b161dcf",
+  "crawledAt": "2026-12-12T10:03:50.436Z"
+}

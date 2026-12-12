@@ -1,0 +1,41 @@
+{
+  "id": "762e133f9232fb1096dd09ad899d84a0",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5285c769e3548.png\">滑轮组：按图1装配滑轮组<br>（1）若不计摩擦和绳重，$G=100\\,\\mathrm{N}$，$F=60\\,\\mathrm{N}$，则$G_{\\text{轮}}=$______<br>（2）要想更省力，请你重新组装滑轮组．在图2上画出连线．<br>（3）下表是小红测滑轮组效率的记录<br><table><tbody><tr><td></td><td>钩码重<br>$G/N$</td><td>钩码升高<br>高度$h/cm$</td><td>拉力<br>$F/N$</td><td>自由端距离<br>$s/cm$</td><td>效率<br>$\\eta /\\%$</td></tr><tr><td>1</td><td>2</td><td>1</td><td>0.9</td><td>3</td><td>74</td></tr><tr><td>2</td><td>2</td><td>0.2</td><td>0.9</td><td>0.4</td><td>74</td></tr><tr><td>3</td><td>4</td><td>2</td><td>1.7</td><td>6</td><td>78</td></tr></tbody></table>请你找出上述表中的错误，并改正．</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285c76a00284.png\">解：（1）若不计摩擦和绳重，$G=100\\,\\mathrm{N}$，$F=60\\,\\mathrm{N}$，根据省力公式F=<img src=\"https://thumb.zyjl.cn/pic5/latex/273793.png\">，<br>则动滑轮重力：$G_{\\text{动}}=nF-G_{\\text{物}}=2\\times 60\\,\\mathrm{N}-100\\,\\mathrm{N}=20\\,\\mathrm{N}$．<br>故答案为：$20\\,\\mathrm{N}$．<br>（2）1个定滑轮和1个动滑轮组成的滑轮组，绳子段数最多为3段，如图所示：<br>（3）绳子自由端移动的距离与物体升高的高度h，以及与动滑轮相连的绳子段数之间的关系是$S=nh$．<br>∴第2次实验中：$S=3\\,\\mathrm{h}=0.2\\,\\mathrm{cm}\\times 3=0.6\\,\\mathrm{cm}$，而不是$0.4\\,\\mathrm{cm}$．<br>故答案为：第2次实验中自由端距离0.4错了，应为0.6．<br>分析：（1）滑轮组绳子自由端的拉力与提升的物体重力、动滑轮重力以及与动滑轮相连的绳子段数之间的关系式是F=<img src=\"https://thumb.zyjl.cn/pic5/latex/273793.png\">，据此计算出动滑轮的重力．<br>（2）对于滑轮组来说，与动滑轮相连的绳子段数越多越省力，1个定滑轮和1个动滑轮组成的滑轮组，绳子段数最多为3段．<br>（3）绳子自由端移动的距离S与物体升高的高度h，以及与动滑轮相连的绳子段数之间的关系是$S=nh$．<br>点评：解答本题，需注意以下两点：<br>（1）掌握滑轮组的省力公式F=<img src=\"https://thumb.zyjl.cn/pic5/latex/273793.png\">，能够对其进行变形应用；<br>（2）滑轮组绳子自由端移动的距离S与物体升高的高度h，以及与动滑轮相连的绳子段数之间的关系是$S=nh$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]滑轮组：按图1装配滑轮组\n（1）若不计摩擦和绳重，$G=100\\,\\mathrm{N}$，$F=60\\,\\mathrm{N}$，则$G_{\\text{轮}}=$______\n（2）要想更省力，请你重新组装滑轮组．在图2上画出连线．\n（3）下表是小红测滑轮组效率的记录\n | 钩码重\n$G/N$ | 钩码升高\n高度$h/cm$ | 拉力\n$F/N$ | 自由端距离\n$s/cm$ | 效率\n$\\eta /\\%$ | \n1 | 2 | 1 | 0.9 | 3 | 74 | \n2 | 2 | 0.2 | 0.9 | 0.4 | 74 | \n3 | 4 | 2 | 1.7 | 6 | 78 | \n请你找出上述表中的错误，并改正．",
+  "answerText": "[图]解：（1）若不计摩擦和绳重，$G=100\\,\\mathrm{N}$，$F=60\\,\\mathrm{N}$，根据省力公式F=[图]，\n则动滑轮重力：$G_{\\text{动}}=nF-G_{\\text{物}}=2\\times 60\\,\\mathrm{N}-100\\,\\mathrm{N}=20\\,\\mathrm{N}$．\n故答案为：$20\\,\\mathrm{N}$．\n（2）1个定滑轮和1个动滑轮组成的滑轮组，绳子段数最多为3段，如图所示：\n（3）绳子自由端移动的距离与物体升高的高度h，以及与动滑轮相连的绳子段数之间的关系是$S=nh$．\n∴第2次实验中：$S=3\\,\\mathrm{h}=0.2\\,\\mathrm{cm}\\times 3=0.6\\,\\mathrm{cm}$，而不是$0.4\\,\\mathrm{cm}$．\n故答案为：第2次实验中自由端距离0.4错了，应为0.6．\n分析：（1）滑轮组绳子自由端的拉力与提升的物体重力、动滑轮重力以及与动滑轮相连的绳子段数之间的关系式是F=[图]，据此计算出动滑轮的重力．\n（2）对于滑轮组来说，与动滑轮相连的绳子段数越多越省力，1个定滑轮和1个动滑轮组成的滑轮组，绳子段数最多为3段．\n（3）绳子自由端移动的距离S与物体升高的高度h，以及与动滑轮相连的绳子段数之间的关系是$S=nh$．\n点评：解答本题，需注意以下两点：\n（1）掌握滑轮组的省力公式F=[图]，能够对其进行变形应用；\n（2）滑轮组绳子自由端移动的距离S与物体升高的高度h，以及与动滑轮相连的绳子段数之间的关系是$S=nh$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5285c769e3548.png",
+      "local": "images/e8/e8220bb6684a93a435e110432754b5dc79b3bf34.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285c76a00284.png",
+      "local": "images/5f/5fac563d83b80fb4b8debd87b7d6921ad0d6212e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/273793.png",
+      "local": "images/c2/c27dbf59164f3b8e82f7b8dafee774dfe5bf6adf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_762e133f9232fb1096dd09ad899d84a0",
+  "textHash": "9bf7a16de34203ac1172",
+  "crawledAt": "2026-12-12T09:56:46.732Z"
+}

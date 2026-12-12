@@ -1,0 +1,65 @@
+{
+  "id": "3251423ea03d278364c24f45ecab20c1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年湖北省仙桃市中考物理试卷（解析版）",
+  "year": "2010",
+  "province": "湖北",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_ST/images0.png\">如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，电源电压不变．当开关S接1时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$1\\,\\mathrm{A}$．求：<br>（1）$\\mathrm{R_{2}}$的阻值是多少？<br>（2）当开关S接2时，电压表的示数为多大？若通电$1\\,\\mathrm{min}$，电阻$\\mathrm{R_{2}}$产生的热量是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当开关S接1时，为并联电路；先根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流，然后根据并联电路的特点求出通过$\\mathrm{R_{2}}$的电流，最后根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/0.png\">求出$\\mathrm{R_{2}}$的阻值．<br>（2）当开关S接2时，电阻$\\mathrm{R_{1}}$被短路，电压表也被短路，根据电压表被短路分析其示数；已知电源电压、电阻$\\mathrm{R_{2}}$的阻值以及工作时间，根据Q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/1.png\">即可求出电阻$\\mathrm{R_{2}}$产生的热量．<br><em>解答：</em>已知：$U=6\\,\\mathrm{V}$，$R_{1}=10\\,\\mathrm{\\Omega }$，$I=1\\,\\mathrm{A}$，$t=60\\,\\mathrm{s}$<br>求：$\\mathrm{R_{2}}$，Q<br>解：（1）$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/3.png\">$=0.6\\,\\mathrm{A}$，<br>$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/5.png\">$=15\\,\\mathrm{\\Omega }$；<br>（2）当开关S接2时，电阻$\\mathrm{R_{1}}$被短路，电压表的示数为零；<br>Q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/6.png\">t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/7.png\">$\\times 60\\,\\mathrm{s}=144\\,\\mathrm{J}$．<br>答：（1）$\\mathrm{R_{2}}$的阻值是$15\\,\\mathrm{\\Omega }$；<br>（2）当开关S接2时，电压表的示数为零；若通电$1\\,\\mathrm{min}$，电阻$\\mathrm{R_{2}}$产生的热量是$144\\,\\mathrm{J}$．<br><em>点评：</em>本题考查并联电路的特点、电路的状态、欧姆定律的应用以及热量计算的掌握情况，电学题的关键是能够正确识别电路．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为$10\\,\\mathrm{\\Omega }$，电源电压不变．当开关S接1时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$1\\,\\mathrm{A}$．求：\n（1）$\\mathrm{R_{2}}$的阻值是多少？\n（2）当开关S接2时，电压表的示数为多大？若通电$1\\,\\mathrm{min}$，电阻$\\mathrm{R_{2}}$产生的热量是多少？",
+  "answerText": "分析：（1）当开关S接1时，为并联电路；先根据欧姆定律求出通过$\\mathrm{R_{1}}$的电流，然后根据并联电路的特点求出通过$\\mathrm{R_{2}}$的电流，最后根据R=[图]求出$\\mathrm{R_{2}}$的阻值．\n（2）当开关S接2时，电阻$\\mathrm{R_{1}}$被短路，电压表也被短路，根据电压表被短路分析其示数；已知电源电压、电阻$\\mathrm{R_{2}}$的阻值以及工作时间，根据Q=[图]即可求出电阻$\\mathrm{R_{2}}$产生的热量．\n解答：已知：$U=6\\,\\mathrm{V}$，$R_{1}=10\\,\\mathrm{\\Omega }$，$I=1\\,\\mathrm{A}$，$t=60\\,\\mathrm{s}$\n求：$\\mathrm{R_{2}}$，Q\n解：（1）$I_{1}=$[图]$=$[图]$=0.6\\,\\mathrm{A}$，\n$I_{2}=I-I_{1}=1\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，\n$R_{2}=$[图]$=$[图]$=15\\,\\mathrm{\\Omega }$；\n（2）当开关S接2时，电阻$\\mathrm{R_{1}}$被短路，电压表的示数为零；\nQ=[图]t=[图]$\\times 60\\,\\mathrm{s}=144\\,\\mathrm{J}$．\n答：（1）$\\mathrm{R_{2}}$的阻值是$15\\,\\mathrm{\\Omega }$；\n（2）当开关S接2时，电压表的示数为零；若通电$1\\,\\mathrm{min}$，电阻$\\mathrm{R_{2}}$产生的热量是$144\\,\\mathrm{J}$．\n点评：本题考查并联电路的特点、电路的状态、欧姆定律的应用以及热量计算的掌握情况，电学题的关键是能够正确识别电路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_ST/images0.png",
+      "local": "images/12/12b1b8cd8ec8e2a2dc18ba94fd34223149ee5cdd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/0.png",
+      "local": "images/52/527ff3a539d30be84a1e906b8f18b54976b10821.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/1.png",
+      "local": "images/00/0013c04af9b751fcfa45b30c6f080923391dcc30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/2.png",
+      "local": "images/72/72f60d933f1d1691c1b2bad1d274a8583f9f8760.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/3.png",
+      "local": "images/b5/b54f9e81692973fd335eef5136d5c49c32aa95dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/4.png",
+      "local": "images/f8/f8122e00c481eed2b5e9b9a0545388dd72bfc2e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/5.png",
+      "local": "images/7e/7e64dbab0f451836375fb014090f1f7a6fec38d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/6.png",
+      "local": "images/b3/b385edbd8a25a19b74757bb402790517f7ed2b2f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409185553815790/SYS201310240918555381579021_DA/7.png",
+      "local": "images/84/8447baa7713d5b1a5bff1e8aaf16640d37d3b9ef.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3251423ea03d278364c24f45ecab20c1",
+  "textHash": "007925f40fc2bd24f10b",
+  "crawledAt": "2026-12-12T09:51:25.677Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "275b832c3742e16a71013808af72694d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年苏科版九年级（上）第三次月考物理试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示的电路中，电源电压恒定不变，灯泡L上标有“$8\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的字样，$R_{1}=4\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P滑至b端时，灯泡L恰能正常发光；当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P滑至a端时，电流表的示数为$0.2\\,\\mathrm{A}$．<br>求：（1）灯泡L的电阻$R_{L}$；<br>（2）电源电压U；<br>（3）滑动变阻器的最大电阻$\\mathrm{R_{2}}$；<br>（4）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片P滑至b端时，$\\mathrm{R_{1}}$实际电功率$\\mathrm{P_{1}}$、$R_{L}$的实际电功率$P_{L}$和电路消耗的总电功率P．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/0.png\">即可求出灯泡的电阻；",
+  "analysis": "（2）当滑片滑至b端时，灯泡正常发光，所以电源电压等于灯泡的额定电压；<br>（3）已知开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，滑片在a端时，滑动变阻器与灯泡串联，先根据电源电压和电流计算出总电阻，再利用串联电路中电阻的特点，即可求出滑动变阻器的阻值；<br>（4）当开关都闭合，滑片滑到b端时，为并联电路，利用公式<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/1.png\">即可求出它们的实际功率，两功率之和则为总功率．<br><em>解答：</em>已知：$U=8\\,\\mathrm{V}$，$P_{\\text{额}}=4\\,\\mathrm{W}$，$R_{1}=4$欧，$I=0.2\\,\\mathrm{A}$<br>求：$R_{L}$，U，$\\mathrm{R_{2}}$，$\\mathrm{P_{1}}$、$P_{L}$、P<br>解：（1）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/2.png\">$\\Omega$；<br>（2）当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑片滑至b端时，为基本电路，且灯泡正常发光，所以电源电压等于灯泡的额定电压，即$U=8\\,\\mathrm{V}$；<br>（3）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/3.png\">$\\Omega$，$R_{2}=R-R_{L}=40\\,\\mathrm{\\Omega }-16\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$；<br>（4）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/4.png\">，<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/5.png\">，<br>$P=P_{1}+P_{L}=16\\,\\mathrm{W}+4\\,\\mathrm{W}=20\\,\\mathrm{W}$；<br>答：灯泡的电阻为16欧，电源电压为$8\\,\\mathrm{V}$，活动变阻器的最大阻值为24欧，$\\mathrm{R_{1}}$和L的实际功率分别为$16\\,\\mathrm{W}$和$4\\,\\mathrm{W}$，总功率为$20\\,\\mathrm{W}$．<br><em>点评：</em>会准确识别电路，会灵活运用欧姆定律和电功率的计算公式进行计算．",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压恒定不变，灯泡L上标有“$8\\,\\mathrm{V}$ $4\\,\\mathrm{W}$”的字样，$R_{1}=4\\,\\mathrm{\\Omega }$．当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P滑至b端时，灯泡L恰能正常发光；当$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑动变阻器的滑片P滑至a端时，电流表的示数为$0.2\\,\\mathrm{A}$．\n求：（1）灯泡L的电阻$R_{L}$；\n（2）电源电压U；\n（3）滑动变阻器的最大电阻$\\mathrm{R_{2}}$；\n（4）当$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合，滑动变阻器的滑片P滑至b端时，$\\mathrm{R_{1}}$实际电功率$\\mathrm{P_{1}}$、$R_{L}$的实际电功率$P_{L}$和电路消耗的总电功率P．\n[图]",
+  "answerText": "分析：（1）根据[图]即可求出灯泡的电阻； （2）当滑片滑至b端时，灯泡正常发光，所以电源电压等于灯泡的额定电压；\n（3）已知开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，滑片在a端时，滑动变阻器与灯泡串联，先根据电源电压和电流计算出总电阻，再利用串联电路中电阻的特点，即可求出滑动变阻器的阻值；\n（4）当开关都闭合，滑片滑到b端时，为并联电路，利用公式[图]即可求出它们的实际功率，两功率之和则为总功率．\n解答：已知：$U=8\\,\\mathrm{V}$，$P_{\\text{额}}=4\\,\\mathrm{W}$，$R_{1}=4$欧，$I=0.2\\,\\mathrm{A}$\n求：$R_{L}$，U，$\\mathrm{R_{2}}$，$\\mathrm{P_{1}}$、$P_{L}$、P\n解：（1）[图]$\\Omega$；\n（2）当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开，滑片滑至b端时，为基本电路，且灯泡正常发光，所以电源电压等于灯泡的额定电压，即$U=8\\,\\mathrm{V}$；\n（3）[图]$\\Omega$，$R_{2}=R-R_{L}=40\\,\\mathrm{\\Omega }-16\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$；\n（4）[图]，\n[图]，\n$P=P_{1}+P_{L}=16\\,\\mathrm{W}+4\\,\\mathrm{W}=20\\,\\mathrm{W}$；\n答：灯泡的电阻为16欧，电源电压为$8\\,\\mathrm{V}$，活动变阻器的最大阻值为24欧，$\\mathrm{R_{1}}$和L的实际功率分别为$16\\,\\mathrm{W}$和$4\\,\\mathrm{W}$，总功率为$20\\,\\mathrm{W}$．\n点评：会准确识别电路，会灵活运用欧姆定律和电功率的计算公式进行计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_ST/images0.png",
+      "local": "images/2e/2e0c777a0f9fe87a84f96ac9513460284048b388.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/0.png",
+      "local": "images/44/443eb3162c9da632284794d4c8c5fb533b58a966.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/1.png",
+      "local": "images/ca/ca315458cae7efcade27501b95dad32bd23717ee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/2.png",
+      "local": "images/3e/3e5b232bad1502b2c204aea969920b26ab3750ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/3.png",
+      "local": "images/24/24213a5e2a625a60fab9c0d6e1cb3fccbcac0bbd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/4.png",
+      "local": "images/fe/fe810aacc9eec41fad4d0c64fd74fa8775310d76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175552521673501/SYS201311041755525216735022_DA/5.png",
+      "local": "images/31/3168d8ba1fc48ccb6199bff6aed70303ede5d01c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_275b832c3742e16a71013808af72694d",
+  "textHash": "b160742d7af03f6fde6a",
+  "crawledAt": "2026-12-11T14:00:19.631Z"
+}

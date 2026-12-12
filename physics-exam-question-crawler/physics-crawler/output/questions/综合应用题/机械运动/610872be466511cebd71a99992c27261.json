@@ -1,0 +1,73 @@
+{
+  "id": "610872be466511cebd71a99992c27261",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年江苏省泰州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在兵器工业中，子弹射出的速度是衡量枪械性能的指标之一．有一种运用“旋转法”测子弹速度的方法，如图所示．在电动机转轴上固定两个间距为$20\\,\\mathrm{cm}$的薄塑片，电动机以300转/秒匀速转动，枪械正对塑片水平射击，子弹穿越时的阻力不计．对一般步枪测试，子弹在两塑片之间飞行的这段时间内，塑片旋转不超过两圈．现对子弹速度在$200\\,\\mathrm{m/s}$以上的某型号步枪进行测试，子弹先后射穿两塑片的弹孔位置如图中A、B．求：<br>（1）子弹在两塑片之间飞行的这段时间内，塑片可能转过的角度．<br>（2）子弹在两塑片之间飞行的可能时间．<br>（3）该型号步枪子弹飞行的速度．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据公示t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/0.png\">算出子弹在两塑料片间飞行的时间，再根据时间和电动机的转速分析出电动机转过的圈数，从而确定塑片转过$60^\\circ$还是$420^\\circ$；<br>（2）子弹在两塑片间飞行的时间与塑片转过$60^\\circ$的时间相等；<br>（3）该型号步枪子弹飞行的路程$s=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$，时间为t，用公式v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/1.png\">算出子弹飞行的速度．<br><em>解答：</em>解：（1）设子弹的速度取最小为$200\\,\\mathrm{m/s}$<br>子弹穿过两个塑片的时间t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/3.png\">$=0.001\\,\\mathrm{s}$<br>电动机转过的圈数$n=300r/s\\times 0.001\\,\\mathrm{s}=0.3r$<br>所以子弹穿过两塑片的时间内电动机转动的圈数小于1圈，塑片转过的角度为$60^\\circ$<br>答：子弹在两塑片之间飞行的这段时间内，塑片转过的角度$60^\\circ$．<br>（2）电动机转过$60^\\circ$的时间为t′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/4.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/6.png\">s<br>子弹在两塑片之间飞行的时间$t=t$′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/7.png\">$s=5.56\\times 10^{-4}\\,\\mathrm{s}$<br>答：子弹在两塑片之间飞行的时间为$5.56\\times 10^{-4}\\,\\mathrm{s}$．<br>（3）由公式v=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/9.png\">$=360\\,\\mathrm{m/s}$<br>答：该型号步枪子弹飞行的速度为$360\\,\\mathrm{m/s}$．<br><em>点评：</em>这种运用“旋转法”测子弹速度的方法，联系点是塑片转过$60^\\circ$的时间与子弹在两塑片间飞行的时间相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在兵器工业中，子弹射出的速度是衡量枪械性能的指标之一．有一种运用“旋转法”测子弹速度的方法，如图所示．在电动机转轴上固定两个间距为$20\\,\\mathrm{cm}$的薄塑片，电动机以300转/秒匀速转动，枪械正对塑片水平射击，子弹穿越时的阻力不计．对一般步枪测试，子弹在两塑片之间飞行的这段时间内，塑片旋转不超过两圈．现对子弹速度在$200\\,\\mathrm{m/s}$以上的某型号步枪进行测试，子弹先后射穿两塑片的弹孔位置如图中A、B．求：\n（1）子弹在两塑片之间飞行的这段时间内，塑片可能转过的角度．\n（2）子弹在两塑片之间飞行的可能时间．\n（3）该型号步枪子弹飞行的速度．\n[图]",
+  "answerText": "分析：（1）根据公示t=[图]算出子弹在两塑料片间飞行的时间，再根据时间和电动机的转速分析出电动机转过的圈数，从而确定塑片转过$60^\\circ$还是$420^\\circ$；\n（2）子弹在两塑片间飞行的时间与塑片转过$60^\\circ$的时间相等；\n（3）该型号步枪子弹飞行的路程$s=20\\,\\mathrm{cm}=0.2\\,\\mathrm{m}$，时间为t，用公式v=[图]算出子弹飞行的速度．\n解答：解：（1）设子弹的速度取最小为$200\\,\\mathrm{m/s}$\n子弹穿过两个塑片的时间t=[图]$=$[图]$=0.001\\,\\mathrm{s}$\n电动机转过的圈数$n=300r/s\\times 0.001\\,\\mathrm{s}=0.3r$\n所以子弹穿过两塑片的时间内电动机转动的圈数小于1圈，塑片转过的角度为$60^\\circ$\n答：子弹在两塑片之间飞行的这段时间内，塑片转过的角度$60^\\circ$．\n（2）电动机转过$60^\\circ$的时间为t′$=$[图]$\\times$[图]$=$[图]s\n子弹在两塑片之间飞行的时间$t=t$′$=$[图]$s=5.56\\times 10^{-4}\\,\\mathrm{s}$\n答：子弹在两塑片之间飞行的时间为$5.56\\times 10^{-4}\\,\\mathrm{s}$．\n（3）由公式v=[图]$=$[图]$=360\\,\\mathrm{m/s}$\n答：该型号步枪子弹飞行的速度为$360\\,\\mathrm{m/s}$．\n点评：这种运用“旋转法”测子弹速度的方法，联系点是塑片转过$60^\\circ$的时间与子弹在两塑片间飞行的时间相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_ST/images0.png",
+      "local": "images/81/81dc39a0cb8eef64b9f67116a806b141e90011a4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/0.png",
+      "local": "images/16/162dfd13bb6debf6662a865ea47a1d08945cbe90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/1.png",
+      "local": "images/4d/4d813163709b115218fec4441f6d810ecb45ebdf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/2.png",
+      "local": "images/5d/5d97c11aeb48a88804b2879c566f5527918dbcf5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/3.png",
+      "local": "images/76/76c5e47e9424034f8fa89e7c5982c9e21a4edd5d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/4.png",
+      "local": "images/2a/2aee348c8642669aa141a8e6f5629c8273a06c44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/5.png",
+      "local": "images/aa/aa96f7537e152d781a1e4820ef50553134714e77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/6.png",
+      "local": "images/3c/3c9d7917c2df1189994c00140ca5672ecc7129d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/7.png",
+      "local": "images/4e/4eb938fead45a071c28f243f1fc48513dacaded0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/8.png",
+      "local": "images/76/76b7c084b93377c8a06b2b49f51cfc56ccaa5842.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102311065673718219/SYS201310231106567371821030_DA/9.png",
+      "local": "images/91/9128bceee8962ad9eff7d6692580d79c3787131a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_610872be466511cebd71a99992c27261",
+  "textHash": "a2f77a0d295129e13791",
+  "crawledAt": "2026-12-12T09:25:26.582Z"
+}

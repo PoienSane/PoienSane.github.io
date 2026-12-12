@@ -1,0 +1,49 @@
+{
+  "id": "1ac0f92e56697b6e9d7a42b50c26ea60",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005-2006学年浙江省宁波十五中八年级（下）段考物理试卷（解析版）",
+  "year": "2005",
+  "province": "浙江",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "司机王师傅发现他的汽车油量表坏了，打开一看如图a，发现R′坏了，不知其电阻值，再看变阻器R的铭牌，上面标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”的字样．为了确定坏了的电阻R′的阻值，他拆下车上的油量表另外找来电源、滑动变阻器$\\mathrm{R_{1}}$，定值电阻$R_{2}=5$和电压表、开关等器材，用导线连接了如图b所示的电路图进行实验．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_ST/images0.png\"><br>调节$\\mathrm{R_{1}}$的阻值，得到如图表格所记录的数据．油箱无油时，P在b端；油箱满时，P在a端．（该油箱容量为60升）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_ST/images1.png\"><br>（a）由题意可以知道，油箱满时，P在a端，即电阻$\\mathrm{R_{1}}$的______（选填：“最左”或“最右”）．<br>（b）司机王师傅不知道R′的电阻值，因此无法进行更换修理．你认为，为了确定其阻值，还应该知道什么参数？______．由表格中的数据可以分析计算出该参数数值是______，并且计算R’的阻值．（请写出简单的计算过程）",
+  "options": [],
+  "answer": "<em>分析：</em>油量表为电流表，当油箱满时电流最大，由此判断a是哪端；当滑片左右移动时，表格中有电压表的变化范围，求出对应的电流表的变化范围，$\\mathrm{R_{1}}$（即R′）的值就可以求出．<br><em>解答：</em>解：（1）油箱满时，P在a端，因为油量表为电流表，所以此时电路中电流最大，滑动变阻器连入的电阻最小即滑片在最左端；<br>（2）还要知道电流表的示数范围：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_DA/0.png\">；<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_DA/1.png\">．所以电流表的示数范围：$0.1\\,\\mathrm{A}-0.6\\,\\mathrm{A}$，<br>（3）∵<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_DA/2.png\"><br>∴R′$=R_{1}=25\\,\\mathrm{\\Omega }$<br>故答案为：最左，电流表的示数范围，$0.1\\,\\mathrm{A}-0.6\\,\\mathrm{A}$，R’的阻值是$25\\,\\mathrm{\\Omega }$．<br><em>点评：</em>b图中由于滑动变阻器滑片的移动，引起电路中电压的重新分配，也就得出电压表和电流表的示数变化范围：当连入电阻最小时，电流表的示数最大，电压表的示数最大；当连入电阻最大时，电流表的示数最小，电压表的示数最小；",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "司机王师傅发现他的汽车油量表坏了，打开一看如图a，发现R′坏了，不知其电阻值，再看变阻器R的铭牌，上面标有“$50\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”的字样．为了确定坏了的电阻R′的阻值，他拆下车上的油量表另外找来电源、滑动变阻器$\\mathrm{R_{1}}$，定值电阻$R_{2}=5$和电压表、开关等器材，用导线连接了如图b所示的电路图进行实验．[图]\n调节$\\mathrm{R_{1}}$的阻值，得到如图表格所记录的数据．油箱无油时，P在b端；油箱满时，P在a端．（该油箱容量为60升）\n[图]\n（a）由题意可以知道，油箱满时，P在a端，即电阻$\\mathrm{R_{1}}$的______（选填：“最左”或“最右”）．\n（b）司机王师傅不知道R′的电阻值，因此无法进行更换修理．你认为，为了确定其阻值，还应该知道什么参数？______．由表格中的数据可以分析计算出该参数数值是______，并且计算R’的阻值．（请写出简单的计算过程）",
+  "answerText": "分析：油量表为电流表，当油箱满时电流最大，由此判断a是哪端；当滑片左右移动时，表格中有电压表的变化范围，求出对应的电流表的变化范围，$\\mathrm{R_{1}}$（即R′）的值就可以求出．\n解答：解：（1）油箱满时，P在a端，因为油量表为电流表，所以此时电路中电流最大，滑动变阻器连入的电阻最小即滑片在最左端；\n（2）还要知道电流表的示数范围：[图]；[图]．所以电流表的示数范围：$0.1\\,\\mathrm{A}-0.6\\,\\mathrm{A}$，\n（3）∵[图]\n∴R′$=R_{1}=25\\,\\mathrm{\\Omega }$\n故答案为：最左，电流表的示数范围，$0.1\\,\\mathrm{A}-0.6\\,\\mathrm{A}$，R’的阻值是$25\\,\\mathrm{\\Omega }$．\n点评：b图中由于滑动变阻器滑片的移动，引起电路中电压的重新分配，也就得出电压表和电流表的示数变化范围：当连入电阻最小时，电流表的示数最大，电压表的示数最大；当连入电阻最大时，电流表的示数最小，电压表的示数最小；",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_ST/images0.png",
+      "local": "images/01/01868ad7f2e1b75e08a8e4139a04f4f5bf910b97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_ST/images1.png",
+      "local": "images/e4/e4c5ed6ba665470a0b9df3b8d5c888f0bd9895ec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_DA/0.png",
+      "local": "images/fd/fda3966cbe2ab9b441ef3cd21bd856269ec5acc3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_DA/1.png",
+      "local": "images/d1/d1ab930b74bb2d811f5b1fd29c4e7d8767605ee0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029123235206174487/SYS201310291232352061744036_DA/2.png",
+      "local": "images/f1/f148b0c412bb27eaa9a970376a4ce758db6629cc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1ac0f92e56697b6e9d7a42b50c26ea60",
+  "textHash": "74494b2b192428438635",
+  "crawledAt": "2026-12-11T14:08:56.705Z"
+}

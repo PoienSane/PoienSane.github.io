@@ -1,0 +1,41 @@
+{
+  "id": "e4d2004e23059263874196a15788f2d9",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/528651aaae4ff.png\">沪蓉西高速恩施段建成通车后，小强一家驾车外出旅游．汽车即将进入某隧道时，小强从隧道入口上方的标示牌得知隧道全长$12\\,\\mathrm{km}$，兴奋的小强特意观察了汽车速度计，如图所示，此时汽车的速度是 ________$m/s$．如果保持这个车速通过此隧道，则需时间为 ________min．</p>",
+  "options": [],
+  "answer": "25 8",
+  "analysis": "分析：汽车速度计的单位是$km/h$，需要换算单位，已经知道隧道全长和速度，根据<img src=\"https://thumb.zyjl.cn/pic5/latex/208368.png\">可求通过时间．<br>解答：观察速度计可知$V=90\\,\\mathrm{km/h}=25\\,\\mathrm{m/s}$．<br>所以需要时间<img src=\"https://thumb.zyjl.cn/pic5/latex/208368.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/301788.png\">．<br>故答案为：25；8．<br>点评：本题考查的是汽车速度计的读数、单位的换算、以及速度公式的应用．",
+  "answerIsImage": false,
+  "stemText": "[图]沪蓉西高速恩施段建成通车后，小强一家驾车外出旅游．汽车即将进入某隧道时，小强从隧道入口上方的标示牌得知隧道全长$12\\,\\mathrm{km}$，兴奋的小强特意观察了汽车速度计，如图所示，此时汽车的速度是 ________$m/s$．如果保持这个车速通过此隧道，则需时间为 ________min．",
+  "answerText": "25 8 分析：汽车速度计的单位是$km/h$，需要换算单位，已经知道隧道全长和速度，根据[图]可求通过时间．\n解答：观察速度计可知$V=90\\,\\mathrm{km/h}=25\\,\\mathrm{m/s}$．\n所以需要时间[图]$=$[图]．\n故答案为：25；8．\n点评：本题考查的是汽车速度计的读数、单位的换算、以及速度公式的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/528651aaae4ff.png",
+      "local": "images/33/332811c1a66802816af7c6ee0f7ce38fb82a791e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208368.png",
+      "local": "images/e0/e06a8dc3cd03a63543a81deb5bd617d320bb32d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/301788.png",
+      "local": "images/fe/fee0087349bb3c9670d5fde4081ea63dc8e3d27f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e4d2004e23059263874196a15788f2d9",
+  "textHash": "1fc074e808b7cedaa3a8",
+  "crawledAt": "2026-12-12T08:42:42.656Z"
+}

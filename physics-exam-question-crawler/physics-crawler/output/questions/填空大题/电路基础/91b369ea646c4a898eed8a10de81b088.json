@@ -1,0 +1,33 @@
+{
+  "id": "91b369ea646c4a898eed8a10de81b088",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有两个电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$ 串联在电路中，它们的阻值之比为5：3；则通过$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$电流之比为________，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压之比是________，功率之比是________．</p>",
+  "options": [],
+  "answer": "1：1 5：3 5：3",
+  "analysis": "分析：在串联电路中各处的电流都相等，根据欧姆定律求出两电阻两端的电压之比，再根据$P=I^{2}R$求出两电阻的功率之比．<br>解答：两电阻串联时，<br>∵串联电路各处的电流相等，<br>∴通过$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$电流之比为1：1；<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>∴$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压之比$\\mathrm{U_{1}}$：$U_{2}=IR_{1}$：$IR_{2}=R_{1}$：$R_{2}=5$：3；<br>∵$P=I^{2}R$，<br>∴$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的电功率之比$\\mathrm{P_{1}}$：$P_{2}=I^{2}R_{1}$：$I^{2}R_{2}=R_{1}$：$R_{2}=5$：3．<br>故答案为：1：1；5：3；5：3．<br>点评：本题考查了串联电路的电流特点和欧姆定律、电功率公式的灵活运用，是一道基础题目．",
+  "answerIsImage": false,
+  "stemText": "有两个电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$ 串联在电路中，它们的阻值之比为5：3；则通过$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$电流之比为________，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压之比是________，功率之比是________．",
+  "answerText": "1：1 5：3 5：3 分析：在串联电路中各处的电流都相等，根据欧姆定律求出两电阻两端的电压之比，再根据$P=I^{2}R$求出两电阻的功率之比．\n解答：两电阻串联时，\n∵串联电路各处的电流相等，\n∴通过$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$电流之比为1：1；\n∵I=[图]，\n∴$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压之比$\\mathrm{U_{1}}$：$U_{2}=IR_{1}$：$IR_{2}=R_{1}$：$R_{2}=5$：3；\n∵$P=I^{2}R$，\n∴$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$的电功率之比$\\mathrm{P_{1}}$：$P_{2}=I^{2}R_{1}$：$I^{2}R_{2}=R_{1}$：$R_{2}=5$：3．\n故答案为：1：1；5：3；5：3．\n点评：本题考查了串联电路的电流特点和欧姆定律、电功率公式的灵活运用，是一道基础题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_91b369ea646c4a898eed8a10de81b088",
+  "textHash": "c2afc9c60d2c01778776",
+  "crawledAt": "2026-12-12T09:58:15.082Z"
+}

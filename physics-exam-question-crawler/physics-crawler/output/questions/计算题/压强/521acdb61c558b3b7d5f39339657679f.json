@@ -1,0 +1,33 @@
+{
+  "id": "521acdb61c558b3b7d5f39339657679f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年北京市平谷区八年级（上）期末物理试卷（解析版）",
+  "year": "2012",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "一小船在水深15米河里航行，已知船底距河底10米深，船底出现一个面积为25厘米$^{2}$的小洞，要想用塞子堵住小洞，至少用多少牛的力才能堵住小洞？．（$g=10\\,\\mathrm{N/kg}$）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知河水的深度和船底距河底的距离，可求船底离水面的距离，根据液体压强公式可求水对小洞的压强；<br>（2）已知小洞的面积和水产生的压强，根据公式$F=pS$可求水对塞子的压力．<br><em>解答：</em>解：船底离水面的距离：<br>$h=15\\,\\mathrm{m}-10\\,\\mathrm{m}=5\\,\\mathrm{m}$，<br>水对小洞的压强：<br>$p=\\rho gh=1.0\\times 10^{3}$ $kg/m^{3}\\times 10\\,\\mathrm{N/kg}\\times 5\\,\\mathrm{m}=5\\times 10^{4}\\,\\mathrm{Pa}$；<br>∵p=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431036_DA/0.png\">，<br>∴$F=pS=5\\times 10^{4}$ $Pa\\times 25\\times 10^{-4}\\,\\mathrm{m^{2}}=125\\,\\mathrm{N}$．<br>答：至少用125牛的力才能堵住小洞．<br><em>点评：</em>本题考查液体压强和压力的计算，关键是公式及其变形的灵活运用，最容易出错的地方是求液体的深度，这个深度指的是离液面的距离，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一小船在水深15米河里航行，已知船底距河底10米深，船底出现一个面积为25厘米$^{2}$的小洞，要想用塞子堵住小洞，至少用多少牛的力才能堵住小洞？．（$g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "分析：（1）已知河水的深度和船底距河底的距离，可求船底离水面的距离，根据液体压强公式可求水对小洞的压强；\n（2）已知小洞的面积和水产生的压强，根据公式$F=pS$可求水对塞子的压力．\n解答：解：船底离水面的距离：\n$h=15\\,\\mathrm{m}-10\\,\\mathrm{m}=5\\,\\mathrm{m}$，\n水对小洞的压强：\n$p=\\rho gh=1.0\\times 10^{3}$ $kg/m^{3}\\times 10\\,\\mathrm{N/kg}\\times 5\\,\\mathrm{m}=5\\times 10^{4}\\,\\mathrm{Pa}$；\n∵p=[图]，\n∴$F=pS=5\\times 10^{4}$ $Pa\\times 25\\times 10^{-4}\\,\\mathrm{m^{2}}=125\\,\\mathrm{N}$．\n答：至少用125牛的力才能堵住小洞．\n点评：本题考查液体压强和压力的计算，关键是公式及其变形的灵活运用，最容易出错的地方是求液体的深度，这个深度指的是离液面的距离，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131029124729761443179/SYS201310291247297614431036_DA/0.png",
+      "local": "images/30/307ec627450c5c6385b0127d679cf85c3f2073c4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_521acdb61c558b3b7d5f39339657679f",
+  "textHash": "18d36ef77b50eeac7fdc",
+  "crawledAt": "2026-12-11T13:57:38.275Z"
+}

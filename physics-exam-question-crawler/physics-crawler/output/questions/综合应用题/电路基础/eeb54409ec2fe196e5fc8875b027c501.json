@@ -1,0 +1,85 @@
+{
+  "id": "eeb54409ec2fe196e5fc8875b027c501",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在如图所示的电路中，电源电压为20伏，电阻$\\mathrm{R_{1}}$的阻值为15欧，滑动变阻器标有“$50\\,\\mathrm{\\Omega }$，$1\\,\\mathrm{A}$”的字样，电压表的量程为“0～$3\\,\\mathrm{V}$”或“0～$15\\,\\mathrm{V}$”。闭合电键后，电路正常工作。求：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/86/c/66p7n.png\"><br>（1）当电压表V的示数为14伏时，电路中的电流。<br>（2）在滑片移动的过程中，求电路中电流的变化范围。 <br>（3）若在电路中再串联一个电流表（电流表选用0～0.6安的量程），要使电路中的电流变化量最大，求滑动变阻器连入电路中的阻值范围。 </p>",
+  "options": [],
+  "answer": "<i>（1）$0.4\\,\\mathrm{A}$；（2）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/dd/a/gnqdz1.png\"> ； （3）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/ca/0/wcoyu1.png\"></i>",
+  "analysis": "<p>解析<i>试题分析：（1）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/06/4/1avvs3.png\"> <img src=\"https://thumb.zyjl.cn/pic5/tikupic/a6/5/1il1n4.png\"><br>（2）滑片向左移动时，$\\mathrm{R_{2}}$阻值减小，电路中电流增大，所以当$R_{2}=0$时，电路中电流最大，但是由于滑动变阻器允许通过的最大电流为$1\\,\\mathrm{A}$，当电路中电流$I=1\\,\\mathrm{A}$时，总电阻<img src=\"https://thumb.zyjl.cn/pic5/tikupic/71/2/bo4wk.png\">，滑动变阻器接入电路的阻值为：<img src=\"https://thumb.zyjl.cn/pic5/tikupic/11/9/f78wo.png\">，所以为了保护滑动变阻器不被烧坏，它接入电路的阻值不能小于<img src=\"https://thumb.zyjl.cn/pic5/tikupic/19/4/7qvlv1.png\">，因此电路中最大电流为$1\\,\\mathrm{A}$；当滑片向右移动时，$\\mathrm{R_{2}}$阻值增大，电压表示数增大，电路中电流减小，所以当电压表示数达到最大时，电路中电流最小，但是电压表的量程为$0-15\\,\\mathrm{V}$，当其示数为$15\\,\\mathrm{V}$时，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/74/e/lvaq22.png\">，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/a4/c/1mys34.png\"><br>此时滑动变阻器接入电路的阻值<img src=\"https://thumb.zyjl.cn/pic5/tikupic/39/6/1hor64.png\">，由此可知，滑动变阻器不能全部接入电路，所以电路中的最小电流为$0.33\\,\\mathrm{A}$。<br>由以上分析可知，电路中电流的变化范围是<img src=\"https://thumb.zyjl.cn/pic5/tikupic/dd/a/gnqdz1.png\">。<br>（3）由（2）可知：为保护电压表，滑动变阻器接入电路的最大阻值为<img src=\"https://thumb.zyjl.cn/pic5/tikupic/b4/1/16rq43.png\">；为保护电流表，电路中的最大电流为$0.6\\,\\mathrm{A}$，此时总电阻<img src=\"https://thumb.zyjl.cn/pic5/tikupic/b0/5/1fyop2.png\"> <br>滑动变阻器接入电路的最小阻值为：<img src=\"https://thumb.zyjl.cn/pic5/tikupic/58/d/e81rr.png\"><br>所以滑动变阻器接入电路的阻值范围是：<img src=\"https://thumb.zyjl.cn/pic5/tikupic/ca/0/wcoyu1.png\"><br>考点：欧姆定律</i></p>",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，电源电压为20伏，电阻$\\mathrm{R_{1}}$的阻值为15欧，滑动变阻器标有“$50\\,\\mathrm{\\Omega }$，$1\\,\\mathrm{A}$”的字样，电压表的量程为“0～$3\\,\\mathrm{V}$”或“0～$15\\,\\mathrm{V}$”。闭合电键后，电路正常工作。求：\n[图]\n（1）当电压表V的示数为14伏时，电路中的电流。\n（2）在滑片移动的过程中，求电路中电流的变化范围。 \n（3）若在电路中再串联一个电流表（电流表选用0～0.6安的量程），要使电路中的电流变化量最大，求滑动变阻器连入电路中的阻值范围。",
+  "answerText": "（1）$0.4\\,\\mathrm{A}$；（2）[图] ； （3）[图] 解析试题分析：（1）[图] [图]\n（2）滑片向左移动时，$\\mathrm{R_{2}}$阻值减小，电路中电流增大，所以当$R_{2}=0$时，电路中电流最大，但是由于滑动变阻器允许通过的最大电流为$1\\,\\mathrm{A}$，当电路中电流$I=1\\,\\mathrm{A}$时，总电阻[图]，滑动变阻器接入电路的阻值为：[图]，所以为了保护滑动变阻器不被烧坏，它接入电路的阻值不能小于[图]，因此电路中最大电流为$1\\,\\mathrm{A}$；当滑片向右移动时，$\\mathrm{R_{2}}$阻值增大，电压表示数增大，电路中电流减小，所以当电压表示数达到最大时，电路中电流最小，但是电压表的量程为$0-15\\,\\mathrm{V}$，当其示数为$15\\,\\mathrm{V}$时，[图]，[图]\n此时滑动变阻器接入电路的阻值[图]，由此可知，滑动变阻器不能全部接入电路，所以电路中的最小电流为$0.33\\,\\mathrm{A}$。\n由以上分析可知，电路中电流的变化范围是[图]。\n（3）由（2）可知：为保护电压表，滑动变阻器接入电路的最大阻值为[图]；为保护电流表，电路中的最大电流为$0.6\\,\\mathrm{A}$，此时总电阻[图] \n滑动变阻器接入电路的最小阻值为：[图]\n所以滑动变阻器接入电路的阻值范围是：[图]\n考点：欧姆定律",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/86/c/66p7n.png",
+      "local": "images/6d/6d7e98f1ce40fdcb64f4f8936632aa2a30b5f81d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/dd/a/gnqdz1.png",
+      "local": "images/f9/f9d4982a12f2b24f9b8ca734142a47a65506a0e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ca/0/wcoyu1.png",
+      "local": "images/d5/d57f7f71a1ac8656f60b34a8f98d287eb0eacdd5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/06/4/1avvs3.png",
+      "local": "images/c9/c91663b9b2d8924ce90e1ced661800a600db05d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/a6/5/1il1n4.png",
+      "local": "images/54/546ffeeb537517fb441785417d63b8d32ea2820c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/71/2/bo4wk.png",
+      "local": "images/ea/ea45ce66b5c1e6da93d1eb6586b26c74e8b68640.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/11/9/f78wo.png",
+      "local": "images/58/58f2e1b26bcacdccbb52ae3bd00787257f6919e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/19/4/7qvlv1.png",
+      "local": "images/30/30b8edb3dd7c3e33cc21ca3c574d0daa375b9eb9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/74/e/lvaq22.png",
+      "local": "images/66/667fe4db5e21f1abb435f3f1e4cd167bd55af4dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/a4/c/1mys34.png",
+      "local": "images/f8/f81d16b90c3097fa89fc6082261ca083c96ec877.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/39/6/1hor64.png",
+      "local": "images/a9/a93c1eb90987d6a5ff4b4788caf408b075230e35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/b4/1/16rq43.png",
+      "local": "images/79/79d897b73c08833ee76bf843fd12ba371a860c63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/b0/5/1fyop2.png",
+      "local": "images/09/09dda4399cff56778b1ca324e7cefc8364c8d345.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/58/d/e81rr.png",
+      "local": "images/2b/2b73f6d6ac65cbdf4ea136a4c9dfc20f4fefe7ae.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eeb54409ec2fe196e5fc8875b027c501",
+  "textHash": "2f332d83f3442337d75f",
+  "crawledAt": "2026-12-12T08:39:07.609Z"
+}

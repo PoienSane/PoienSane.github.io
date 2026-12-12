@@ -1,0 +1,57 @@
+{
+  "id": "b282847a3085930053fb360d1d50dbaf",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某品牌电饭煲部分参数如下表， 根据表中信息求解下面问题：</p></strong><table><tbody><tr><td><p>额定电压</p></td><td><p>$220\\,\\mathrm{V}$</p></td></tr><tr><td><p>额定加热功率</p></td><td><p>$900\\,\\mathrm{W}$</p></td></tr><tr><td><p>额定保温功率</p></td><td><p>$80\\,\\mathrm{W}$</p></td></tr><tr><td><p>频率</p></td><td><p>$50\\,\\mathrm{Hz}$</p></td></tr><tr><td><p>容积</p></td><td><p>$4\\,\\mathrm{L}$</p></td></tr></tbody></table><p>(1)电饭煲在加热状态正常工作时的电流；（精确到0. 1）</p><p>(2)电饭煲在保温状态时电路中的总电阻；</p><p>(3)当煲内加入温度为$20^\\circ\\mathrm{C}$质量2. 5 kg水米混合物，通电加热$13\\,\\mathrm{min}$水米混合物温度达$100^\\circ\\mathrm{C}$，求：</p><p>①水米混合物吸收的热量；</p><p>②通电加热总时间$20\\,\\mathrm{min}$后电饭煲跳闸进入保温状态，保温持续$15\\,\\mathrm{min}$。 则这次煲饭电流做功多少$kW\\cdot h$？［水米混合物比热容取$3\\times 103\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）］</p>",
+  "options": [],
+  "answer": "(1) 4. $1\\,\\mathrm{A}$；(2) 605<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.001.png\" width=\"17\" height=\"17\" class=\"math-img\">；(3) $0.32\\,\\mathrm{kW}\\cdot h$。",
+  "analysis": "【解析】</p><p>(1)由$P=UI$知道，加热状态的工作电流是：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.002.png\" width=\"173\" height=\"42\">；</p><p>(2)由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.003.png\" width=\"58\" height=\"48\">知道，保温状态的总电阻是：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.004.png\" width=\"186\" height=\"53\">；</p><p> (3)由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.005.png\" width=\"67\" height=\"19\" class=\"math-img\">知道，水米混合物吸收的热量是：</p><p>$Q_{\\text{吸}}=cm\\Delta t=3\\times 103$ kg/（$kg^\\circ\\mathrm{C}$）$\\times 2.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=6\\times 105$ J；</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.006.png\" width=\"58\" height=\"38\" class=\"math-img\"> 知道，这次煲饭电流做功是：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.007.png\" width=\"513\" height=\"41\">。</p><p>答：(1)电饭煲在加热状态正常工作时的电流是$4.1\\,\\mathrm{A}$</p><p>(2)电饭煲在保温状态时电路中的总电阻是$605\\,\\mathrm{\\Omega }$；</p><p>(3)当煲内加入温度为$20^\\circ\\mathrm{C}$质量2. 5 kg水米混合物，通电加热$13\\,\\mathrm{min}$水米混合物温度达$100^\\circ\\mathrm{C}$，①水米混合物吸收的热量是$6\\times 105$ J；</p><p>②通电加热总时间$20\\,\\mathrm{min}$后电饭煲跳闸进入保温状态，保温持续$15\\,\\mathrm{min}$。 则这次煲饭电流做功$0.32\\,\\mathrm{kW}\\cdot h$。</p>",
+  "answerIsImage": false,
+  "stemText": "某品牌电饭煲部分参数如下表， 根据表中信息求解下面问题：\n额定电压\n | $220\\,\\mathrm{V}$\n | \n额定加热功率\n | $900\\,\\mathrm{W}$\n | \n额定保温功率\n | $80\\,\\mathrm{W}$\n | \n频率\n | $50\\,\\mathrm{Hz}$\n | \n容积\n | $4\\,\\mathrm{L}$\n | \n(1)电饭煲在加热状态正常工作时的电流；（精确到0. 1）\n(2)电饭煲在保温状态时电路中的总电阻；\n(3)当煲内加入温度为$20^\\circ\\mathrm{C}$质量2. 5 kg水米混合物，通电加热$13\\,\\mathrm{min}$水米混合物温度达$100^\\circ\\mathrm{C}$，求：\n①水米混合物吸收的热量；\n②通电加热总时间$20\\,\\mathrm{min}$后电饭煲跳闸进入保温状态，保温持续$15\\,\\mathrm{min}$。 则这次煲饭电流做功多少$kW\\cdot h$？［水米混合物比热容取$3\\times 103\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）］",
+  "answerText": "(1) 4. $1\\,\\mathrm{A}$；(2) 605[图]；(3) $0.32\\,\\mathrm{kW}\\cdot h$。 【解析】\n(1)由$P=UI$知道，加热状态的工作电流是：\n[图]；\n(2)由[图]知道，保温状态的总电阻是：\n[图]；\n (3)由[图]知道，水米混合物吸收的热量是：\n$Q_{\\text{吸}}=cm\\Delta t=3\\times 103$ kg/（$kg^\\circ\\mathrm{C}$）$\\times 2.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=6\\times 105$ J；\n由[图] 知道，这次煲饭电流做功是：\n[图]。\n答：(1)电饭煲在加热状态正常工作时的电流是$4.1\\,\\mathrm{A}$\n(2)电饭煲在保温状态时电路中的总电阻是$605\\,\\mathrm{\\Omega }$；\n(3)当煲内加入温度为$20^\\circ\\mathrm{C}$质量2. 5 kg水米混合物，通电加热$13\\,\\mathrm{min}$水米混合物温度达$100^\\circ\\mathrm{C}$，①水米混合物吸收的热量是$6\\times 105$ J；\n②通电加热总时间$20\\,\\mathrm{min}$后电饭煲跳闸进入保温状态，保温持续$15\\,\\mathrm{min}$。 则这次煲饭电流做功$0.32\\,\\mathrm{kW}\\cdot h$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.001.png",
+      "local": "images/df/dfda7e3776ec30bd950eec4df196e7523c51fe2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.002.png",
+      "local": "images/d0/d038087e8dd43f513b7e1e81d72998f886229c1a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.003.png",
+      "local": "images/40/407f865359211e547a881f90cd58017b02fa63db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.004.png",
+      "local": "images/24/249c0aef575c7a5f58baeafd0ba5b2a5fc5abe32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.005.png",
+      "local": "images/c1/c1ea0157dde79e24131d63b90a7abd9a3b2d9fb3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.006.png",
+      "local": "images/61/6111ef794fdc5747c512774dbb3f2365fe6e58a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/08/29/06/b744988a/SYS202008290605456201425949_DA/SYS202008290605456201425949_DA.007.png",
+      "local": "images/56/568b662add1a411c8301daca4f42558f254fb2ee.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b282847a3085930053fb360d1d50dbaf",
+  "textHash": "727b363ee65b0dfef529",
+  "crawledAt": "2026-12-12T09:27:47.083Z"
+}

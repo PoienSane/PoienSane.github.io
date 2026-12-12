@@ -1,0 +1,33 @@
+{
+  "id": "df114bad7dc246f28f2d25aba8b481e4",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/31/aa29d3dc.png\">如图所示，用滑轮组匀速提起一个重为$400\\,\\mathrm{N}$的物体，物体在$5\\,\\mathrm{s}$内竖直上升了$2\\,\\mathrm{m}$，人拉绳的力为$250\\,\\mathrm{N}$（不汁绳重及摩擦）．<br>求：（l）对重物做的有用功是多少？<br>（2）人拉绳子做功的功率是多少？<br>（3）如果用此滑轮组匀速提升一个重为$300\\,\\mathrm{N}$的物体，则拉力是多少？滑轮组的机械效率是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）利用功的计算公式$W=FS$即可求出有用功；<br>（2）先求出总功，再利用P=<table><tbody><tr><td>W总</td></tr><tr><td>t</td></tr></tbody></table>即可求出功率；<br>（3）先求出动滑轮重，再利用二力平衡知识求出拉力大小，用$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%$求出滑轮组的机械效率．</p><p><em>解答：</em>已知：$G=400\\,\\mathrm{N}$，$h=2\\,\\mathrm{m}$，$F=250\\,\\mathrm{N}$，$n=2$，$t=5\\,\\mathrm{s}$<br>求：$W_{\\text{有用}}$，P，F，$\\eta$<br>解：（1）$W_{\\text{有用}}=Gh=400\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=800\\,\\mathrm{J}$；<br>（2）P=<table><tbody><tr><td>W总</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$F\\times nh$</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>$250\\,\\mathrm{N}\\times 2\\times 2\\,\\mathrm{m}$</td></tr><tr><td>$5\\,\\mathrm{s}$</td></tr></tbody></table>$=200\\,\\mathrm{W}$；<br>（3）F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>($G_{\\text{物}}+G$动)<br>∵$250\\,\\mathrm{N}=$<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>($400\\,\\mathrm{N}+G$动)<br>∴$G_{\\text{动}}=100\\,\\mathrm{N}$<br>即：F=<table><tbody><tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>($300\\,\\mathrm{N}+100\\,\\mathrm{N})=200\\,\\mathrm{N}$<br>$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%=$<table><tbody><tr><td>$300\\,\\mathrm{N}\\times h$</td></tr><tr><td>$200\\,\\mathrm{N}\\times 2\\,\\mathrm{h}$</td></tr></tbody></table>$\\times 100\\%=75\\%$．<br>答：对重物做的有用功是$800\\,\\mathrm{J}$，人拉绳子做功的功率是$200\\,\\mathrm{W}$，当提升重为$300\\,\\mathrm{N}$的物体时，拉力是$200\\,\\mathrm{N}$，机械效率是75%．</p><p><em>点评：</em>本题的难度较大，要求对功、功率以及机械效率的计算熟练掌握，并能灵活应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，用滑轮组匀速提起一个重为$400\\,\\mathrm{N}$的物体，物体在$5\\,\\mathrm{s}$内竖直上升了$2\\,\\mathrm{m}$，人拉绳的力为$250\\,\\mathrm{N}$（不汁绳重及摩擦）．\n求：（l）对重物做的有用功是多少？\n（2）人拉绳子做功的功率是多少？\n（3）如果用此滑轮组匀速提升一个重为$300\\,\\mathrm{N}$的物体，则拉力是多少？滑轮组的机械效率是多少？",
+  "answerText": "分析：（1）利用功的计算公式$W=FS$即可求出有用功；\n（2）先求出总功，再利用P=W总 | \nt | \n即可求出功率；\n（3）先求出动滑轮重，再利用二力平衡知识求出拉力大小，用$\\eta =$W有用 | \nW总 | \n$\\times 100\\%$求出滑轮组的机械效率．\n解答：已知：$G=400\\,\\mathrm{N}$，$h=2\\,\\mathrm{m}$，$F=250\\,\\mathrm{N}$，$n=2$，$t=5\\,\\mathrm{s}$\n求：$W_{\\text{有用}}$，P，F，$\\eta$\n解：（1）$W_{\\text{有用}}=Gh=400\\,\\mathrm{N}\\times 2\\,\\mathrm{m}=800\\,\\mathrm{J}$；\n（2）P=W总 | \nt | \n$=$$F\\times nh$ | \nt | \n$=$$250\\,\\mathrm{N}\\times 2\\times 2\\,\\mathrm{m}$ | \n$5\\,\\mathrm{s}$ | \n$=200\\,\\mathrm{W}$；\n（3）F=1 | \nn | \n($G_{\\text{物}}+G$动)\n∵$250\\,\\mathrm{N}=$1 | \n2 | \n($400\\,\\mathrm{N}+G$动)\n∴$G_{\\text{动}}=100\\,\\mathrm{N}$\n即：F=1 | \n2 | \n($300\\,\\mathrm{N}+100\\,\\mathrm{N})=200\\,\\mathrm{N}$\n$\\eta =$W有用 | \nW总 | \n$\\times 100\\%=$$300\\,\\mathrm{N}\\times h$ | \n$200\\,\\mathrm{N}\\times 2\\,\\mathrm{h}$ | \n$\\times 100\\%=75\\%$．\n答：对重物做的有用功是$800\\,\\mathrm{J}$，人拉绳子做功的功率是$200\\,\\mathrm{W}$，当提升重为$300\\,\\mathrm{N}$的物体时，拉力是$200\\,\\mathrm{N}$，机械效率是75%．\n点评：本题的难度较大，要求对功、功率以及机械效率的计算熟练掌握，并能灵活应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/31/aa29d3dc.png",
+      "local": "images/ad/ad113c12dc5acba7e6b632bc14b9d00ab6dc9fd4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_df114bad7dc246f28f2d25aba8b481e4",
+  "textHash": "de508342ab4b0fd66076",
+  "crawledAt": "2026-12-12T09:25:46.677Z"
+}

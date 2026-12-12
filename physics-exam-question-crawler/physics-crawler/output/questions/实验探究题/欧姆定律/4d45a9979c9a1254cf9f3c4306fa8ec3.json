@@ -1,0 +1,89 @@
+{
+  "id": "4d45a9979c9a1254cf9f3c4306fa8ec3",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某学习小组设计了一种预防校园踩踏事故的压力传感报警装置，当停留在楼梯弯道处的人流对地面的压力达到一定值时，电阻式报警器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.001.png\" width=\"20\" height=\"22\" class=\"math-img\">即发出报警信号，提醒学生要注意安全，其工作电路如图（甲）所示．在实验室进行模拟实验获得的相关信息如下：电源电压保持<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.002.png\" width=\"35\" height=\"19\" class=\"math-img\">不变，报警器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.001.png\" width=\"20\" height=\"22\" class=\"math-img\">的阻值恒为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.003.png\" width=\"32\" height=\"19\" class=\"math-img\">，压敏电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.004.png\" width=\"19\" height=\"22\" class=\"math-img\">随所受压力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.005.png\" width=\"12\" height=\"19\" class=\"math-img\">的变化图象如图（乙）所示，当电流表示数为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.006.png\" width=\"35\" height=\"19\" class=\"math-img\">时，报警器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.001.png\" width=\"20\" height=\"22\" class=\"math-img\">开始发出报警信号，求此时：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.007.png\" width=\"316\" height=\"178\"></p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.008.png\" width=\"25\" height=\"19\" class=\"math-img\">报警器<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.001.png\" width=\"20\" height=\"22\" class=\"math-img\">的实际功率；</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.009.png\" width=\"25\" height=\"19\" class=\"math-img\">压敏电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.004.png\" width=\"19\" height=\"22\" class=\"math-img\">的阻值；</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.010.png\" width=\"25\" height=\"19\" class=\"math-img\">压敏电阻受到的压力<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.005.png\" width=\"12\" height=\"19\" class=\"math-img\">．</p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.001.png\" width=\"69\" height=\"19\" class=\"math-img\">．<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.002.png\" width=\"25\" height=\"19\" class=\"math-img\"> <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.003.png\" width=\"23\" height=\"19\" class=\"math-img\">．<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.004.png\" width=\"61\" height=\"19\" class=\"math-img\">．",
+  "analysis": "【解析】</p><p>（1）分析电路图，报警器R0与压敏电阻Rx串联，电路电流相等，根据公式$P=I2R$可求报警器R0的实际功率；<br>（2）根据公式$U=IR$可求报警器R0两端的电压，根据串联电路电压的规律得到压敏电阻Rx两端的电压，根据欧姆定律得到压敏电阻Rx的阻值；<br>（3）由压敏电阻Rx的阻值，对应图象找到相应的压力。</p><p>（1）报警器R0的实际功率$P=I2R0=$（$0.3\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }=0.9\\,\\mathrm{W}$；</p><p>（2）报警器R0两端的电压$U0=IR0=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，</p><p>压敏电阻Rx两端的电压$Ux=U-U0=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，</p><p>压敏电阻Rx的阻值<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.005.png\" width=\"142\" height=\"35\" class=\"math-img\">；</p><p>（3）当压敏电阻Rx的阻值为$5\\,\\mathrm{\\Omega }$时，压敏电阻受到的压力为$10\\,\\mathrm{N}$。</p><p>答：（1）报警器R0的实际功率为$0.9\\,\\mathrm{W}$；</p><p>（2）压敏电阻Rx的阻值为$5\\,\\mathrm{\\Omega }$；</p><p>（3）压敏电阻受到的压力是$10\\,\\mathrm{N}$。</p>",
+  "answerIsImage": false,
+  "stemText": "某学习小组设计了一种预防校园踩踏事故的压力传感报警装置，当停留在楼梯弯道处的人流对地面的压力达到一定值时，电阻式报警器[图]即发出报警信号，提醒学生要注意安全，其工作电路如图（甲）所示．在实验室进行模拟实验获得的相关信息如下：电源电压保持[图]不变，报警器[图]的阻值恒为[图]，压敏电阻[图]随所受压力[图]的变化图象如图（乙）所示，当电流表示数为[图]时，报警器[图]开始发出报警信号，求此时：\n[图]\n[图]报警器[图]的实际功率；\n[图]压敏电阻[图]的阻值；\n[图]压敏电阻受到的压力[图]．",
+  "answerText": "[图]．[图] [图]．[图]． 【解析】\n（1）分析电路图，报警器R0与压敏电阻Rx串联，电路电流相等，根据公式$P=I2R$可求报警器R0的实际功率；\n（2）根据公式$U=IR$可求报警器R0两端的电压，根据串联电路电压的规律得到压敏电阻Rx两端的电压，根据欧姆定律得到压敏电阻Rx的阻值；\n（3）由压敏电阻Rx的阻值，对应图象找到相应的压力。\n（1）报警器R0的实际功率$P=I2R0=$（$0.3\\,\\mathrm{A}$）$2\\times 10\\,\\mathrm{\\Omega }=0.9\\,\\mathrm{W}$；\n（2）报警器R0两端的电压$U0=IR0=0.3\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，\n压敏电阻Rx两端的电压$Ux=U-U0=4.5\\,\\mathrm{V}-3\\,\\mathrm{V}=1.5\\,\\mathrm{V}$，\n压敏电阻Rx的阻值[图]；\n（3）当压敏电阻Rx的阻值为$5\\,\\mathrm{\\Omega }$时，压敏电阻受到的压力为$10\\,\\mathrm{N}$。\n答：（1）报警器R0的实际功率为$0.9\\,\\mathrm{W}$；\n（2）压敏电阻Rx的阻值为$5\\,\\mathrm{\\Omega }$；\n（3）压敏电阻受到的压力是$10\\,\\mathrm{N}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.001.png",
+      "local": "images/a4/a47f0b8ed3bb3f2aea83feabe0913ef6edf7eaca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.002.png",
+      "local": "images/1d/1ddda82ef87ff3bb7843d2322517a359d37c2412.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.003.png",
+      "local": "images/7d/7d3205a71f3b2f664fd1acabf380f196f896e139.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.004.png",
+      "local": "images/4a/4a8b6949ac1defb277303cb20134de05e9707cef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.005.png",
+      "local": "images/e0/e08f5bf5eefabf523576556f2c7b48ef5c7ab267.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.006.png",
+      "local": "images/73/734264b01313f1a42d1f76ed02085aa0cbd36bc8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.007.png",
+      "local": "images/6f/6fa5206ee51df49587de833b1f4662b9b665b742.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.008.png",
+      "local": "images/63/635db43c13788e42bb397a29c0ad165105a5e4ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.009.png",
+      "local": "images/2a/2a3a10bb06049ee2493c5e20570b50e2ebe0ac78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_ST/SYS201905130901186367583675_ST.010.png",
+      "local": "images/90/905c7410888d98b95de2d0894c9430e58182df97.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.001.png",
+      "local": "images/ee/ee6c81715d88070f114f972e9ffdac52a8085e02.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.002.png",
+      "local": "images/b5/b5cb040d924edcb8e8791d8393fa11b6170793d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.003.png",
+      "local": "images/a5/a5d88c99723c191cfc6b59459aca0f183da05bda.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.004.png",
+      "local": "images/7c/7c26fef907bbc89757f6dad413495b2e246b422f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/13/09/a276c104/SYS201905130901186367583675_DA/SYS201905130901186367583675_DA.005.png",
+      "local": "images/db/db29ab184b5e93b4466310d3f069ce2863fe96dd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4d45a9979c9a1254cf9f3c4306fa8ec3",
+  "textHash": "7a7b7cbb337ae211b6da",
+  "crawledAt": "2026-12-12T09:31:00.552Z"
+}

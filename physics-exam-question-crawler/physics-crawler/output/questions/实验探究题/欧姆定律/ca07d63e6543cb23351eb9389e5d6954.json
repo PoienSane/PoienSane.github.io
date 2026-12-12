@@ -1,0 +1,85 @@
+{
+  "id": "ca07d63e6543cb23351eb9389e5d6954",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年湖南省衡阳市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "某同学设计了一个利用如图甲所示的电路测量海水的深度，其中$R_{1}=2\\,\\mathrm{\\Omega }$是一个定值电阻，$\\mathrm{R_{2}}$是一个压敏电阻，它的阻值随所受压力F的变化关系如图乙所示，电源电压保持$6\\,\\mathrm{V}$不变，将此压敏电阻用绝缘薄膜包好后放在一个硬质<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_ST/images0.png\">形绝缘盒中，放入海水中保持受力面水平，且只有一个面积为$0.02\\,\\mathrm{m^{2}}$的面承受海水压力．（设海水密度$\\rho$海水$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．求：<br>（1）当A示数为$0.2\\,\\mathrm{A}$时，压敏电阻$\\mathrm{R_{2}}$的阻值是多少？<br>（2）如图乙所示，当压敏电阻$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$时，求此时压敏电阻$\\mathrm{R_{2}}$所处的海水深度是多少？<br>（3）若A的最大测量值为$0.6\\,\\mathrm{A}$，则使用此方法能测量出海水的最大深度是多少？<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据欧姆定律公式及串联电路的特点可求题目中的某些电学物理量；",
+  "analysis": "（2）认真分析图象的含义，再结合电路图可求海水深度；<br>（3）将电学中的欧姆定律与力学中的液体压强有机结合起来，以压敏电阻做为媒介；可求最大深度<br><em>解答：</em>解：（1）当电流表示数为$0.2\\,\\mathrm{A}$时，总电阻为：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/1.png\">$=30\\,\\mathrm{\\Omega }$；<br>压敏电阻$\\mathrm{R_{2}}$的阻值为：$R_{2}=R-R_{1}=30\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=28\\,\\mathrm{\\Omega }$；<br>（2）根据图象可知：当压敏电阻$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$时，压敏电阻受到海水的压力为$4\\times 10^{4}\\,\\mathrm{N}$；<br>则压敏电阻受到的压强为：P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/3.png\">$=2\\times 10^{6}\\,\\mathrm{Pa}$；<br>则压敏电阻$\\mathrm{R_{2}}$所处的海水深度是：h=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/5.png\">$=200\\,\\mathrm{m}$；<br>（3）当电流表示数达到最大$0.6\\,\\mathrm{A}$时，总电阻为：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/7.png\">$=10\\,\\mathrm{\\Omega }$；<br>此时压敏电阻$\\mathrm{R_{2}}$的阻值为：$R_{2}=R-R_{1}=10\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$；<br>根据图象可知：当压敏电阻$\\mathrm{R_{2}}$的阻值为$8\\,\\mathrm{\\Omega }$时，压敏电阻受到海水的压力为$10\\times 10^{4}\\,\\mathrm{N}$；<br>则压敏电阻受到的压强为：$P_{\\text{大}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/9.png\">$=5\\times 10^{6}\\,\\mathrm{Pa}$；<br>则使用此方法能测量出海水的最大深度是：$h_{\\text{大}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/11.png\">$=500\\,\\mathrm{m}$；<br>答：（1）当A示数为$0.2\\,\\mathrm{A}$时，压敏电阻$\\mathrm{R_{2}}$的阻值是$28\\,\\mathrm{\\Omega }$；<br>（2）当压敏电阻$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$时，求此时压敏电阻$\\mathrm{R_{2}}$所处的海水深度是$200\\,\\mathrm{m}$；<br>（3）若A的最大测量值为$0.6\\,\\mathrm{A}$，则使用此方法能测量出海水的最大深度是$500\\,\\mathrm{m}$．<br><em>点评：</em>此题是一道力学与电学的综合题；明确图象的含义，以压敏电阻做中介，将压强知识与欧姆定律结合起来进行计算即可．",
+  "answerIsImage": false,
+  "stemText": "某同学设计了一个利用如图甲所示的电路测量海水的深度，其中$R_{1}=2\\,\\mathrm{\\Omega }$是一个定值电阻，$\\mathrm{R_{2}}$是一个压敏电阻，它的阻值随所受压力F的变化关系如图乙所示，电源电压保持$6\\,\\mathrm{V}$不变，将此压敏电阻用绝缘薄膜包好后放在一个硬质[图]形绝缘盒中，放入海水中保持受力面水平，且只有一个面积为$0.02\\,\\mathrm{m^{2}}$的面承受海水压力．（设海水密度$\\rho$海水$=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）．求：\n（1）当A示数为$0.2\\,\\mathrm{A}$时，压敏电阻$\\mathrm{R_{2}}$的阻值是多少？\n（2）如图乙所示，当压敏电阻$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$时，求此时压敏电阻$\\mathrm{R_{2}}$所处的海水深度是多少？\n（3）若A的最大测量值为$0.6\\,\\mathrm{A}$，则使用此方法能测量出海水的最大深度是多少？\n[图]",
+  "answerText": "分析：（1）根据欧姆定律公式及串联电路的特点可求题目中的某些电学物理量； （2）认真分析图象的含义，再结合电路图可求海水深度；\n（3）将电学中的欧姆定律与力学中的液体压强有机结合起来，以压敏电阻做为媒介；可求最大深度\n解答：解：（1）当电流表示数为$0.2\\,\\mathrm{A}$时，总电阻为：R=[图]$=$[图]$=30\\,\\mathrm{\\Omega }$；\n压敏电阻$\\mathrm{R_{2}}$的阻值为：$R_{2}=R-R_{1}=30\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=28\\,\\mathrm{\\Omega }$；\n（2）根据图象可知：当压敏电阻$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$时，压敏电阻受到海水的压力为$4\\times 10^{4}\\,\\mathrm{N}$；\n则压敏电阻受到的压强为：P=[图]$=$[图]$=2\\times 10^{6}\\,\\mathrm{Pa}$；\n则压敏电阻$\\mathrm{R_{2}}$所处的海水深度是：h=[图]$=$[图]$=200\\,\\mathrm{m}$；\n（3）当电流表示数达到最大$0.6\\,\\mathrm{A}$时，总电阻为：R=[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n此时压敏电阻$\\mathrm{R_{2}}$的阻值为：$R_{2}=R-R_{1}=10\\,\\mathrm{\\Omega }-2\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$；\n根据图象可知：当压敏电阻$\\mathrm{R_{2}}$的阻值为$8\\,\\mathrm{\\Omega }$时，压敏电阻受到海水的压力为$10\\times 10^{4}\\,\\mathrm{N}$；\n则压敏电阻受到的压强为：$P_{\\text{大}}=$[图]$=$[图]$=5\\times 10^{6}\\,\\mathrm{Pa}$；\n则使用此方法能测量出海水的最大深度是：$h_{\\text{大}}=$[图]$=$[图]$=500\\,\\mathrm{m}$；\n答：（1）当A示数为$0.2\\,\\mathrm{A}$时，压敏电阻$\\mathrm{R_{2}}$的阻值是$28\\,\\mathrm{\\Omega }$；\n（2）当压敏电阻$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$时，求此时压敏电阻$\\mathrm{R_{2}}$所处的海水深度是$200\\,\\mathrm{m}$；\n（3）若A的最大测量值为$0.6\\,\\mathrm{A}$，则使用此方法能测量出海水的最大深度是$500\\,\\mathrm{m}$．\n点评：此题是一道力学与电学的综合题；明确图象的含义，以压敏电阻做中介，将压强知识与欧姆定律结合起来进行计算即可．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_ST/images0.png",
+      "local": "images/f9/f9f5cac0fce8a02291db13c32e016caa97a74a2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_ST/images1.png",
+      "local": "images/45/457fdc0bffa62feeb85cc6a379b799c919d7194a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/0.png",
+      "local": "images/86/864dd38ec5c393f04925f3074451377a2ae30024.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/1.png",
+      "local": "images/ea/ea290d50dc01e155b7456c7d83bb3d4d196cfef7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/2.png",
+      "local": "images/1d/1db577f72788aaef415b5770e0d1490827ffbeb0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/3.png",
+      "local": "images/20/20d3b953af349c7c60725edb7bab4ddd396754cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/4.png",
+      "local": "images/fc/fc3d1d41ae267311ccbdd7d4168aa70702408823.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/5.png",
+      "local": "images/38/389a6a344e073893fd85d707efc22db391f95601.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/6.png",
+      "local": "images/ed/ed9b3ef02dfddfd01a034b8faf590da9277f7a05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/7.png",
+      "local": "images/e7/e7ca423f5e1289d4a13011ab498aaff3faf48496.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/8.png",
+      "local": "images/b3/b373bc6cd2a0b8210ab526d905f2bdd5b2d759e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/9.png",
+      "local": "images/a3/a3e7a88e3bb74264cb8e897562cdd6ae788452ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/10.png",
+      "local": "images/ab/ab8b4a6383d8390ef0d0a6789e195c83dd4e4ac3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140059406086085/SYS201310241400594060860031_DA/11.png",
+      "local": "images/0c/0c155bc69f9b083b7946d30fbe484a2f4f736977.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ca07d63e6543cb23351eb9389e5d6954",
+  "textHash": "30465d341d2fc4cf823a",
+  "crawledAt": "2026-12-12T09:06:28.671Z"
+}

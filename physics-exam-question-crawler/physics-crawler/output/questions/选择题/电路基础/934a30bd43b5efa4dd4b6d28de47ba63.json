@@ -1,0 +1,33 @@
+{
+  "id": "934a30bd43b5efa4dd4b6d28de47ba63",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．在“探究电流与电阻的关系”实验中，利用如图甲所示电路，得到如图乙所示的电流随电阻变化的图象．电源电压为$9\\,\\mathrm{V}$．若某次实验时滑动变阻器连入的阻值为$2\\,\\mathrm{\\Omega }$，则该次实验所接入的定值电阻$\\mathrm{R_{0}}$阻值为（ ）<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201505/93/e316d023.png\"><table><tbody><tr><td></td><td>A．</td><td>$1\\,\\mathrm{\\Omega }$</td><td></td><td>B．</td><td>$4\\,\\mathrm{\\Omega }$</td><td></td><td>C．</td><td>$6\\,\\mathrm{\\Omega }$</td><td></td><td>D．</td><td>$8\\,\\mathrm{\\Omega }$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，滑动变阻器与定值电阻串联，电流表测电路电流，电压表测定值电阻两端电压；由图乙可知，定值电阻两端的电压$U=IR$是定值（$U=6\\,\\mathrm{V}$），再根据串联电路的特点和欧姆定律计算出滑动变阻器两端电压和电路中电流，最后求出定值电阻的阻值．</p><p><b>解答</b> 解：由电路图可知，滑动变阻器与定值电阻串联，电流表测电路电流；<br>根据图象可知，IR的乘积是一定的，即定值电阻两端电压一定（为$6\\,\\mathrm{V}$），则变阻器两端分得电压为$3\\,\\mathrm{V}$，<br>则电路中的电流为：I=$\\frac{U}{R}=\\frac{3V}{2Ω}=1.5\\,\\mathrm{A}$，<br>定值电阻的阻值为：$R_{0}=\\frac{{U}_{0}}{I}=\\frac{6V}{1.5A}=4\\,\\mathrm{\\Omega }$．<br>故选：B．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律的应用，能够正确判断电流随电阻变化的图象是哪一段电路是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．在“探究电流与电阻的关系”实验中，利用如图甲所示电路，得到如图乙所示的电流随电阻变化的图象．电源电压为$9\\,\\mathrm{V}$．若某次实验时滑动变阻器连入的阻值为$2\\,\\mathrm{\\Omega }$，则该次实验所接入的定值电阻$\\mathrm{R_{0}}$阻值为（ ）\n[图] | A． | $1\\,\\mathrm{\\Omega }$ | | B． | $4\\,\\mathrm{\\Omega }$ | | C． | $6\\,\\mathrm{\\Omega }$ | | D． | $8\\,\\mathrm{\\Omega }$ |",
+  "answerText": "分析 由电路图可知，滑动变阻器与定值电阻串联，电流表测电路电流，电压表测定值电阻两端电压；由图乙可知，定值电阻两端的电压$U=IR$是定值（$U=6\\,\\mathrm{V}$），再根据串联电路的特点和欧姆定律计算出滑动变阻器两端电压和电路中电流，最后求出定值电阻的阻值．\n解答 解：由电路图可知，滑动变阻器与定值电阻串联，电流表测电路电流；\n根据图象可知，IR的乘积是一定的，即定值电阻两端电压一定（为$6\\,\\mathrm{V}$），则变阻器两端分得电压为$3\\,\\mathrm{V}$，\n则电路中的电流为：I=$\\frac{U}{R}=\\frac{3V}{2Ω}=1.5\\,\\mathrm{A}$，\n定值电阻的阻值为：$R_{0}=\\frac{{U}_{0}}{I}=\\frac{6V}{1.5A}=4\\,\\mathrm{\\Omega }$．\n故选：B．\n点评 本题考查了串联电路的特点和欧姆定律的应用，能够正确判断电流随电阻变化的图象是哪一段电路是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201505/93/e316d023.png",
+      "local": "images/85/85c3fc542ac01c94e948167ce2fd93de38b00ac1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_934a30bd43b5efa4dd4b6d28de47ba63",
+  "textHash": "34505d79f35994d17558",
+  "crawledAt": "2026-12-12T09:52:08.564Z"
+}

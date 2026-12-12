@@ -1,0 +1,33 @@
+{
+  "id": "11b43116b6984743730bbd1b1d570915",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284aadd46d90.png\">如图所示，是小明家电能表4月1日的示数，电能表的示数为________．表格中列出的是他家现有的用电器，若这些用电器平均每天都工作$30\\,\\mathrm{min}$，30天他家用了________电．</p>",
+  "options": [],
+  "answer": "$896.2\\,\\mathrm{kW}$?h $24.3\\,\\mathrm{kW}$?h<br>分析：本题是一道图表情景型计算题，在解题时需要注意以下的问题：<br>（1）电能表的读数方法：①月末的减去月初的示数．②最后一位是小数．③单位kW?h．<br>（2）首先应从图表中找出各个家用电器的额定功率和数量，从而可以计算出电路中的总功率，又知道工作时间，可利用公式$W=Pt$计算出电路中消耗的总电能．<br>解答：（1）电能表的示数为$896.2\\,\\mathrm{kW}$?h．<br>（2）由图表可知，电路中的总功率为：$P=200\\,\\mathrm{W}+100\\,\\mathrm{W}+8\\times 40\\,\\mathrm{W}+200\\,\\mathrm{W}+800\\,\\mathrm{W}=1620\\,\\mathrm{W}=1.62\\,\\mathrm{kW}$，<br>各用电器一个月总工作时间为：$t=30\\times 30\\,\\mathrm{min}=900\\,\\mathrm{min}=15\\,\\mathrm{h}$，<br>一个月消耗总电能为：$W=Pt=1.62\\,\\mathrm{kW}\\times 15\\,\\mathrm{h}=24.3\\,\\mathrm{kW}$?h．<br>故答案为：$896.2\\,\\mathrm{kW}$?h；$24.3\\,\\mathrm{kW}$?h．<br>点评：本题考查了电能表的读数方法和电功的计算，能否通过图表情景准确计算电路中消耗的总功率是本题的解题关键．在计算过程中要注意物理量的单位．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，是小明家电能表4月1日的示数，电能表的示数为________．表格中列出的是他家现有的用电器，若这些用电器平均每天都工作$30\\,\\mathrm{min}$，30天他家用了________电．",
+  "answerText": "$896.2\\,\\mathrm{kW}$?h $24.3\\,\\mathrm{kW}$?h\n分析：本题是一道图表情景型计算题，在解题时需要注意以下的问题：\n（1）电能表的读数方法：①月末的减去月初的示数．②最后一位是小数．③单位kW?h．\n（2）首先应从图表中找出各个家用电器的额定功率和数量，从而可以计算出电路中的总功率，又知道工作时间，可利用公式$W=Pt$计算出电路中消耗的总电能．\n解答：（1）电能表的示数为$896.2\\,\\mathrm{kW}$?h．\n（2）由图表可知，电路中的总功率为：$P=200\\,\\mathrm{W}+100\\,\\mathrm{W}+8\\times 40\\,\\mathrm{W}+200\\,\\mathrm{W}+800\\,\\mathrm{W}=1620\\,\\mathrm{W}=1.62\\,\\mathrm{kW}$，\n各用电器一个月总工作时间为：$t=30\\times 30\\,\\mathrm{min}=900\\,\\mathrm{min}=15\\,\\mathrm{h}$，\n一个月消耗总电能为：$W=Pt=1.62\\,\\mathrm{kW}\\times 15\\,\\mathrm{h}=24.3\\,\\mathrm{kW}$?h．\n故答案为：$896.2\\,\\mathrm{kW}$?h；$24.3\\,\\mathrm{kW}$?h．\n点评：本题考查了电能表的读数方法和电功的计算，能否通过图表情景准确计算电路中消耗的总功率是本题的解题关键．在计算过程中要注意物理量的单位．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284aadd46d90.png",
+      "local": "images/b4/b4a8dfbb7012560829486997c3e8921c5b09a343.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_11b43116b6984743730bbd1b1d570915",
+  "textHash": "a4142197555a907225cd",
+  "crawledAt": "2026-12-12T09:37:31.896Z"
+}

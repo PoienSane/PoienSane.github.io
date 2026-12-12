@@ -1,0 +1,49 @@
+{
+  "id": "35e5c847dd612c17b0d24e9be7d837cc",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>无内胆饮水机的电路原理如图所示，电热丝R1、R2都绕在出水管上，水经过出水管时被加热，通过改变开关S的通、断状态，可以选择出温水或开水．该饮水机的铭牌如表．忽略电热丝R1、R2的阻值随温度的变化，不计各种热损失，水的比热容$c=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）．</p></strong><table><tbody><tr><td><p>额定电压</p></td><td><p>$220\\,\\mathrm{V}$</p></td></tr><tr><td><p>开水加热功率</p></td><td><p>$2200\\,\\mathrm{W}$</p></td></tr><tr><td><p>温水加热功率</p></td><td><p>$1100\\,\\mathrm{W}$</p></td></tr></tbody></table><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_ST/SYS201712301130339656256420_ST.001.png\" width=\"158\" height=\"110\"></p><p>（1）现在需要$100^\\circ\\mathrm{C}$的开水$200\\,\\mathrm{g}$，已知水的初温是$20^\\circ\\mathrm{C}$，水需要吸收多少热量？</p><p>（2）当饮水机处于开水加热状态时，加热上述水需要多少时间？（保留一位小数）</p><p>（3）S处于什么状态时饮水机是温水加热状态？为什么？</p>",
+  "options": [],
+  "answer": "（1）水需要吸收$6.72\\times 104\\,\\mathrm{J}$的热量；</p><p>（2）加热上述水需要$30.5\\,\\mathrm{s}$；</p><p>（3）当开关S断开时，饮水机处于温水加热状态；因为电阻R1和R2串联接入电路，此时电路中的电阻最大，根据公式P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.001.png\" width=\"20\" height=\"41\">可知电压不变，电阻越大，产生的热量越少，处于温水加热状态．",
+  "analysis": "【解析】</p><p>试题分析：（1）水吸收的热量：</p><p>$Q=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.72\\times 104\\,\\mathrm{J}$；</p><p>（2）饮水机消耗的电能：</p><p>$W=Q=6.72\\times 104\\,\\mathrm{J}$，</p><p>由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.002.png\" width=\"11\" height=\"36\" class=\"math-img\">得加热时间：</p><p>t=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.003.png\" width=\"11\" height=\"36\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.004.png\" width=\"86\" height=\"41\">$\\approx 30.5\\,\\mathrm{s}$；</p><p>（3）当开关S闭合时，只有电阻R2接入电路，由电功率的公式P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.001.png\" width=\"20\" height=\"41\">可知此时饮水机处于开水加热状态；</p><p>当开关S断开时，电阻R1和R2串联接入电路，此时饮水机处于温水加热状态．</p><p>答：（1）水需要吸收$6.72\\times 104\\,\\mathrm{J}$的热量；</p><p>（2）加热上述水需要$30.5\\,\\mathrm{s}$；</p><p>（3）当开关S断开时，饮水机处于温水加热状态；因为电阻R1和R2串联接入电路，此时电路中的电阻最大，根据公式P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.001.png\" width=\"20\" height=\"41\">可知电压不变，电阻越大，产生的热量越少，处于温水加热状态．</p>",
+  "answerIsImage": false,
+  "stemText": "无内胆饮水机的电路原理如图所示，电热丝R1、R2都绕在出水管上，水经过出水管时被加热，通过改变开关S的通、断状态，可以选择出温水或开水．该饮水机的铭牌如表．忽略电热丝R1、R2的阻值随温度的变化，不计各种热损失，水的比热容$c=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）．\n额定电压\n | $220\\,\\mathrm{V}$\n | \n开水加热功率\n | $2200\\,\\mathrm{W}$\n | \n温水加热功率\n | $1100\\,\\mathrm{W}$\n | \n[图]\n（1）现在需要$100^\\circ\\mathrm{C}$的开水$200\\,\\mathrm{g}$，已知水的初温是$20^\\circ\\mathrm{C}$，水需要吸收多少热量？\n（2）当饮水机处于开水加热状态时，加热上述水需要多少时间？（保留一位小数）\n（3）S处于什么状态时饮水机是温水加热状态？为什么？",
+  "answerText": "（1）水需要吸收$6.72\\times 104\\,\\mathrm{J}$的热量；\n（2）加热上述水需要$30.5\\,\\mathrm{s}$；\n（3）当开关S断开时，饮水机处于温水加热状态；因为电阻R1和R2串联接入电路，此时电路中的电阻最大，根据公式P=[图]可知电压不变，电阻越大，产生的热量越少，处于温水加热状态． 【解析】\n试题分析：（1）水吸收的热量：\n$Q=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.72\\times 104\\,\\mathrm{J}$；\n（2）饮水机消耗的电能：\n$W=Q=6.72\\times 104\\,\\mathrm{J}$，\n由P=[图]得加热时间：\nt=[图]$=$[图]$\\approx 30.5\\,\\mathrm{s}$；\n（3）当开关S闭合时，只有电阻R2接入电路，由电功率的公式P=[图]可知此时饮水机处于开水加热状态；\n当开关S断开时，电阻R1和R2串联接入电路，此时饮水机处于温水加热状态．\n答：（1）水需要吸收$6.72\\times 104\\,\\mathrm{J}$的热量；\n（2）加热上述水需要$30.5\\,\\mathrm{s}$；\n（3）当开关S断开时，饮水机处于温水加热状态；因为电阻R1和R2串联接入电路，此时电路中的电阻最大，根据公式P=[图]可知电压不变，电阻越大，产生的热量越少，处于温水加热状态．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_ST/SYS201712301130339656256420_ST.001.png",
+      "local": "images/3d/3d2210a48137fbdada1c2f5b0d5ab2a83207f0ea.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.001.png",
+      "local": "images/7d/7daf73ffb547517aebec65dcd4991bdbd5ce6d15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.002.png",
+      "local": "images/f1/f1a0c016e4212f28d4f416edb8b729ea80a45676.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.003.png",
+      "local": "images/49/49288afc6ecd2939009ca1319ce9abc9e267c7a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/2cd76981/SYS201712301130339656256420_DA/SYS201712301130339656256420_DA.004.png",
+      "local": "images/50/50d00cd7f75eced67a8374359ead2dd0b571f611.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_35e5c847dd612c17b0d24e9be7d837cc",
+  "textHash": "62d06aab6256718dd800",
+  "crawledAt": "2026-12-11T14:04:26.444Z"
+}

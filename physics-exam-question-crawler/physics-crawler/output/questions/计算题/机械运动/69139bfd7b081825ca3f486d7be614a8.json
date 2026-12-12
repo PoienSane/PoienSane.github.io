@@ -1,0 +1,37 @@
+{
+  "id": "69139bfd7b081825ca3f486d7be614a8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>耕地的拖拉机在$1\\,\\mathrm{min}$ $40\\,\\mathrm{s}$内匀速前进了$300\\,\\mathrm{m}$的路程，已知它的功率是$24\\,\\mathrm{kW}$，问拖拉机受到的平均阻力是多大？</p>",
+  "options": [],
+  "answer": "<em></em>解：$P=24\\,\\mathrm{kW}=2.4\\times 10^{4}\\,\\mathrm{W}$，$t=1\\,\\mathrm{min}40\\,\\mathrm{s}=100\\,\\mathrm{s}$<br>拖拉机做的功：$W=Pt=2.4\\times 10^{4}\\,\\mathrm{W}\\times 100\\,\\mathrm{s}=2.4\\times 10^{6}\\,\\mathrm{J}$，<br>拖拉机的牵引力：F=<img src=\"https://thumb.zyjl.cn/pic5/latex/19290.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/510626.png\">$=8\\times 10^{3}\\,\\mathrm{N}$，<br>由于拖拉机做的是匀速运动，所以拖拉机受到的阻力与牵引力是一对平衡力，<br>则拖拉机受到的阻力$f=F=8\\times 10^{3}\\,\\mathrm{N}$．<br>答：拖拉机受到的平均阻力是$8\\times 10^{3}\\,\\mathrm{N}$．<br>分析：拖拉机匀速前进，则拖拉机受到的阻力与牵引力是一对平衡力，那么要求阻力可以通过求牵引力得出．<br>而要求拖拉机的牵引力，我们需要先求出拖拉机牵引力做的功，拖拉机所做的功可以通过功的计算公式$W=Pt$算出．<br>已知功和距离，我们就可以根据F=<img src=\"https://thumb.zyjl.cn/pic5/latex/19290.png\">算出牵引力，这样也就知道了拖拉机所受的阻力．<br>点评：本题考查了学生对二力平衡条件的应用以及功的两个计算公式的应用，是一道比较好的计算题，解答时要注意单位的统一．解答本题也可以先求出拖拉机的速度，然后根据功率公式$P=Fv$算出拖拉机的牵引力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "耕地的拖拉机在$1\\,\\mathrm{min}$ $40\\,\\mathrm{s}$内匀速前进了$300\\,\\mathrm{m}$的路程，已知它的功率是$24\\,\\mathrm{kW}$，问拖拉机受到的平均阻力是多大？",
+  "answerText": "解：$P=24\\,\\mathrm{kW}=2.4\\times 10^{4}\\,\\mathrm{W}$，$t=1\\,\\mathrm{min}40\\,\\mathrm{s}=100\\,\\mathrm{s}$\n拖拉机做的功：$W=Pt=2.4\\times 10^{4}\\,\\mathrm{W}\\times 100\\,\\mathrm{s}=2.4\\times 10^{6}\\,\\mathrm{J}$，\n拖拉机的牵引力：F=[图]$=$[图]$=8\\times 10^{3}\\,\\mathrm{N}$，\n由于拖拉机做的是匀速运动，所以拖拉机受到的阻力与牵引力是一对平衡力，\n则拖拉机受到的阻力$f=F=8\\times 10^{3}\\,\\mathrm{N}$．\n答：拖拉机受到的平均阻力是$8\\times 10^{3}\\,\\mathrm{N}$．\n分析：拖拉机匀速前进，则拖拉机受到的阻力与牵引力是一对平衡力，那么要求阻力可以通过求牵引力得出．\n而要求拖拉机的牵引力，我们需要先求出拖拉机牵引力做的功，拖拉机所做的功可以通过功的计算公式$W=Pt$算出．\n已知功和距离，我们就可以根据F=[图]算出牵引力，这样也就知道了拖拉机所受的阻力．\n点评：本题考查了学生对二力平衡条件的应用以及功的两个计算公式的应用，是一道比较好的计算题，解答时要注意单位的统一．解答本题也可以先求出拖拉机的速度，然后根据功率公式$P=Fv$算出拖拉机的牵引力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19290.png",
+      "local": "images/85/8580fc6ed1def3bc63a0c59a8c606dd8e616ded1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/510626.png",
+      "local": "images/8d/8db12ee6870148a3fc345d0b884e3fad9c06f532.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_69139bfd7b081825ca3f486d7be614a8",
+  "textHash": "6e49bfced0aef2166160",
+  "crawledAt": "2026-12-11T14:05:54.531Z"
+}

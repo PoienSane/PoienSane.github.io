@@ -1,0 +1,33 @@
+{
+  "id": "a6b0f0d8bd7ca7428bdfec4a0ca7ee4c",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/42/15a348be.png\">（2011?梧州）如图所示电路，电源电压为$8\\,\\mathrm{V}$，电阻为$10\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样．闭合开关S后，当变阻器滑片从右向左移动时，电流表的示数增大增大（填“增大”、“不变”或“减小”），电压表的示数减小减小（填“增大”、“不变”或“减小”），若要求两电表的示数均不超过各自的量程，则滑动变阻器消耗的功率变化范围是1.2～1.51.2～$1.5\\,\\mathrm{W}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知，电阻R与滑动变阻器串联，电压表测滑动变阻器两端的电压，电流表测电路中的电流；根据滑片的移动可知接入电路电阻的变化，根据欧姆定律可知电流表示数的变化和电阻R两端的电压变化，根据串联电路的电压特点可知电压表示数的变化．<br>（2）根据电流表量程可知电路中的最大电流，由欧姆定律可知，此时电路中电阻最小，可求出滑动变阻器的最小阻值；根据电压表量程可知道滑动变阻器两端的最大电压，由串联分压原理可知，滑动变阻器阻值越大，其两端的电压越高，所以可求出滑动变阻器的最大阻值；根据电阻的串联和欧姆定律表示出电路中的电流，根据$P=I^{2}R$表示出滑动变阻器消耗的电功率，利用数学知识得出滑动变阻器的最大电功率，进一步得出滑动变阻器此时消耗电功率的变化范围．</p><p><em>解答：</em>解：（1）由电路图可知，电阻R与滑动变阻器串联，电压表测滑动变阻器两端的电压，电流表测电路中的电流；<br>当变阻器滑片从右向左移动时，接入电路的电阻变小，电路的总电阻变小；<br>根据I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可知，电路中的电流变大，即电流表的示数增大；<br>根据$U=IR$可知，电阻R两端的电压变大，<br>根据串联电路总电压等于各分电压之和可知，滑动变阻器两端的电压变小，即电压表的示数减小．<br>（2）因为当滑动变阻器能够接入电路的有效电阻减小时，电流表示数在增大，电压表示数减小；<br>所以这时由电流表量程为0～$0.6\\,\\mathrm{A}$可知，电路中的最大电流为$0.6\\,\\mathrm{A}$，<br>此时，电路中的总电阻为：<br>$R_{\\text{总}}=$<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$8\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=$<table><tbody><tr><td>40</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega$，<br>所以滑动变阻器的最小阻值为：<br>$R_{\\text{小}}=R_{\\text{总}}-R=$<table><tbody><tr><td>40</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega -10\\,\\mathrm{\\Omega }=$<table><tbody><tr><td>10</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega$．<br>当滑动变阻器能够接入电路的有效电阻增大时，电流表示数在减小，电压表示数增大．<br>由电压表量程为0～$3\\,\\mathrm{V}$可知，当电压表示数为$3\\,\\mathrm{V}$时，滑动变阻器阻值最大，<br>因为R与滑动变阻器串联，则<br><table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>R大</td></tr></tbody></table>$=$<table><tbody><tr><td>$8\\,\\mathrm{V}-3\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>，解得：$R_{\\text{大}}=6\\,\\mathrm{\\Omega }$．<br>所以R的阻值变化范围是<table><tbody><tr><td>10</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega$～$6\\,\\mathrm{\\Omega }$．<br>当滑动变阻器接入电路的电阻为$\\mathrm{R_{1}}$时，<br>电路中的电流：<br>I′$=$<table><tbody><tr><td>U</td></tr><tr><td>R+R1</td></tr></tbody></table>$=$<table><tbody><tr><td>8</td></tr><tr><td>10+R1</td></tr></tbody></table>，<br>滑动变阻器消耗的电功率：<br>$P_{\\text{滑}}=$（I′）$^{2}R_{1}=$（<table><tbody><tr><td>8</td></tr><tr><td>10+R1</td></tr></tbody></table>）$^{2}\\times R_{1}=$<table><tbody><tr><td>64</td></tr><tr><td>R1+<table><tbody><tr><td>100</td></tr><tr><td>R1</td></tr></tbody></table>+20</td></tr></tbody></table>，<br>当$R_{1}=$<table><tbody><tr><td>100</td></tr><tr><td>R1</td></tr></tbody></table>，即$R_{1}=10\\,\\mathrm{\\Omega }$时，滑动变阻器消耗的电功率最大，<br>故滑动变阻器接入电路的电阻为<table><tbody><tr><td>10</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega$最小，$6\\,\\mathrm{\\Omega }$时最大，<br>$P_{\\text{滑min}}=$<table><tbody><tr><td>64</td></tr><tr><td><table><tbody><tr><td>10</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega +$<table><tbody><tr><td>100</td></tr><tr><td><table><tbody><tr><td>10</td></tr><tr><td>3</td></tr></tbody></table>$\\Omega$</td></tr></tbody></table>+20</td></tr></tbody></table>$W=1.2\\,\\mathrm{W}$，<br>$P_{\\text{滑max}}=$<table><tbody><tr><td>64</td></tr><tr><td>6+<table><tbody><tr><td>100</td></tr><tr><td>6</td></tr></tbody></table>+20</td></tr></tbody></table>$W=1.5\\,\\mathrm{W}$．<br>滑动变阻器消耗的功率变化范围 1.2～1.5．<br>故答案为：增大；减小；1.2～1.5．</p><p><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的灵活运用，关键是滑动变阻器接入电路最大和最小电阻的变化，难点是滑动变阻器最大和最小电功率的判断，",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2011?梧州）如图所示电路，电源电压为$8\\,\\mathrm{V}$，电阻为$10\\,\\mathrm{\\Omega }$，电流表量程为0～$0.6\\,\\mathrm{A}$，电压表量程为0～$3\\,\\mathrm{V}$，滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”字样．闭合开关S后，当变阻器滑片从右向左移动时，电流表的示数增大增大（填“增大”、“不变”或“减小”），电压表的示数减小减小（填“增大”、“不变”或“减小”），若要求两电表的示数均不超过各自的量程，则滑动变阻器消耗的功率变化范围是1.2～1.51.2～$1.5\\,\\mathrm{W}$．",
+  "answerText": "分析：（1）由电路图可知，电阻R与滑动变阻器串联，电压表测滑动变阻器两端的电压，电流表测电路中的电流；根据滑片的移动可知接入电路电阻的变化，根据欧姆定律可知电流表示数的变化和电阻R两端的电压变化，根据串联电路的电压特点可知电压表示数的变化．\n（2）根据电流表量程可知电路中的最大电流，由欧姆定律可知，此时电路中电阻最小，可求出滑动变阻器的最小阻值；根据电压表量程可知道滑动变阻器两端的最大电压，由串联分压原理可知，滑动变阻器阻值越大，其两端的电压越高，所以可求出滑动变阻器的最大阻值；根据电阻的串联和欧姆定律表示出电路中的电流，根据$P=I^{2}R$表示出滑动变阻器消耗的电功率，利用数学知识得出滑动变阻器的最大电功率，进一步得出滑动变阻器此时消耗电功率的变化范围．\n解答：解：（1）由电路图可知，电阻R与滑动变阻器串联，电压表测滑动变阻器两端的电压，电流表测电路中的电流；\n当变阻器滑片从右向左移动时，接入电路的电阻变小，电路的总电阻变小；\n根据I=U | \nR | \n可知，电路中的电流变大，即电流表的示数增大；\n根据$U=IR$可知，电阻R两端的电压变大，\n根据串联电路总电压等于各分电压之和可知，滑动变阻器两端的电压变小，即电压表的示数减小．\n（2）因为当滑动变阻器能够接入电路的有效电阻减小时，电流表示数在增大，电压表示数减小；\n所以这时由电流表量程为0～$0.6\\,\\mathrm{A}$可知，电路中的最大电流为$0.6\\,\\mathrm{A}$，\n此时，电路中的总电阻为：\n$R_{\\text{总}}=$U | \nI | \n$=$$8\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=$40 | \n3 | \n$\\Omega$，\n所以滑动变阻器的最小阻值为：\n$R_{\\text{小}}=R_{\\text{总}}-R=$40 | \n3 | \n$\\Omega -10\\,\\mathrm{\\Omega }=$10 | \n3 | \n$\\Omega$．\n当滑动变阻器能够接入电路的有效电阻增大时，电流表示数在减小，电压表示数增大．\n由电压表量程为0～$3\\,\\mathrm{V}$可知，当电压表示数为$3\\,\\mathrm{V}$时，滑动变阻器阻值最大，\n因为R与滑动变阻器串联，则\n$3\\,\\mathrm{V}$ | \nR大 | \n$=$$8\\,\\mathrm{V}-3\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n，解得：$R_{\\text{大}}=6\\,\\mathrm{\\Omega }$．\n所以R的阻值变化范围是10 | \n3 | \n$\\Omega$～$6\\,\\mathrm{\\Omega }$．\n当滑动变阻器接入电路的电阻为$\\mathrm{R_{1}}$时，\n电路中的电流：\nI′$=$U | \nR+R1 | \n$=$8 | \n10+R1 | \n，\n滑动变阻器消耗的电功率：\n$P_{\\text{滑}}=$（I′）$^{2}R_{1}=$（8 | \n10+R1 | \n）$^{2}\\times R_{1}=$64 | \nR1+100 | \nR1 | \n+20 | \n，\n当$R_{1}=$100 | \nR1 | \n，即$R_{1}=10\\,\\mathrm{\\Omega }$时，滑动变阻器消耗的电功率最大，\n故滑动变阻器接入电路的电阻为10 | \n3 | \n$\\Omega$最小，$6\\,\\mathrm{\\Omega }$时最大，\n$P_{\\text{滑min}}=$64 | \n10 | \n3 | \n$\\Omega +$100 | \n10 | \n3 | \n$\\Omega$ | \n+20 | \n$W=1.2\\,\\mathrm{W}$，\n$P_{\\text{滑max}}=$64 | \n6+100 | \n6 | \n+20 | \n$W=1.5\\,\\mathrm{W}$．\n滑动变阻器消耗的功率变化范围 1.2～1.5．\n故答案为：增大；减小；1.2～1.5．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活运用，关键是滑动变阻器接入电路最大和最小电阻的变化，难点是滑动变阻器最大和最小电功率的判断，",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/42/15a348be.png",
+      "local": "images/7e/7e2627984bb21e90744e16cf165d75f1be6b5da0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a6b0f0d8bd7ca7428bdfec4a0ca7ee4c",
+  "textHash": "aae88c88cdf415ee8001",
+  "crawledAt": "2026-12-12T08:48:28.801Z"
+}

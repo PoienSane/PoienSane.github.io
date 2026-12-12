@@ -1,0 +1,61 @@
+{
+  "id": "4484e1f30b3dced8f36979b46f1d625f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>电饭锅是家中常用的用电器，下表是小字家中一台电饭锅的铭牌，其内部结构简化如图所示，其中R1和R2都是电热丝（不考虑温度对电阻的影响）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_ST/SYS201904171023402579242813_ST.001.png\" width=\"111\" height=\"88\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_ST/SYS201904171023402579242813_ST.002.png\" width=\"173\" height=\"108\"></p><p>（1）电饭锅正常工作时，在加热状态下的总电流是多少？</p><p>（2）电阻R2的阻值是多少？</p><p>（3）一天，小宇断开家中其它用电器，只接通电饭锅且处于加热状态，发现家中标有“$220\\,\\mathrm{V}$ 10（$20\\,\\mathrm{A}$）；$3000r/kWh$”的电能表$5\\,\\mathrm{min}$内转了200圈，求电饭锅此时的实际加热功率是多少？</p>",
+  "options": [],
+  "answer": "（1）$4\\,\\mathrm{A}$；（2）$1100\\,\\mathrm{\\Omega }$；（3）$800\\,\\mathrm{W}$。",
+  "analysis": "【解析】（1）由题知，电饭锅正常工作时，在加热状态下功率P＝$880\\,\\mathrm{W}$，由P＝UI可得总电流：I＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.001.png\" width=\"80\" height=\"35\" class=\"math-img\">＝$4\\,\\mathrm{A}$；（2）当S、S0闭合时，R1和R2并联，当S闭合、S0断开时，电路中只有R2，因并联电路总电阻小于支路电阻，因此当S闭合、S0断开时，电路总电阻较大；由P＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.002.png\" width=\"16\" height=\"36\" class=\"math-img\">可知，此时电功率较小，为保温档；P保温＝$44\\,\\mathrm{W}$，由P＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.002.png\" width=\"16\" height=\"36\" class=\"math-img\">可得：R2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.003.png\" width=\"92\" height=\"38\" class=\"math-img\">＝$1100\\,\\mathrm{\\Omega }$；（3）$3000r/kWh$表示电饭锅每消耗1kWh的电能，电能表的转盘转3000r，则电能表转盘转200r消耗的电能：W＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.004.png\" width=\"30\" height=\"33\" class=\"math-img\">kWh＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.005.png\" width=\"16\" height=\"33\" class=\"math-img\">kWh，电饭锅此时的实际加热功率：P实＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.006.png\" width=\"74\" height=\"54\">＝$0.8\\,\\mathrm{kW}$＝$800\\,\\mathrm{W}$。</p>",
+  "answerIsImage": false,
+  "stemText": "电饭锅是家中常用的用电器，下表是小字家中一台电饭锅的铭牌，其内部结构简化如图所示，其中R1和R2都是电热丝（不考虑温度对电阻的影响）\n[图][图]\n（1）电饭锅正常工作时，在加热状态下的总电流是多少？\n（2）电阻R2的阻值是多少？\n（3）一天，小宇断开家中其它用电器，只接通电饭锅且处于加热状态，发现家中标有“$220\\,\\mathrm{V}$ 10（$20\\,\\mathrm{A}$）；$3000r/kWh$”的电能表$5\\,\\mathrm{min}$内转了200圈，求电饭锅此时的实际加热功率是多少？",
+  "answerText": "（1）$4\\,\\mathrm{A}$；（2）$1100\\,\\mathrm{\\Omega }$；（3）$800\\,\\mathrm{W}$。 【解析】（1）由题知，电饭锅正常工作时，在加热状态下功率P＝$880\\,\\mathrm{W}$，由P＝UI可得总电流：I＝[图]＝$4\\,\\mathrm{A}$；（2）当S、S0闭合时，R1和R2并联，当S闭合、S0断开时，电路中只有R2，因并联电路总电阻小于支路电阻，因此当S闭合、S0断开时，电路总电阻较大；由P＝[图]可知，此时电功率较小，为保温档；P保温＝$44\\,\\mathrm{W}$，由P＝[图]可得：R2＝[图]＝$1100\\,\\mathrm{\\Omega }$；（3）$3000r/kWh$表示电饭锅每消耗1kWh的电能，电能表的转盘转3000r，则电能表转盘转200r消耗的电能：W＝[图]kWh＝[图]kWh，电饭锅此时的实际加热功率：P实＝[图]＝$0.8\\,\\mathrm{kW}$＝$800\\,\\mathrm{W}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_ST/SYS201904171023402579242813_ST.001.png",
+      "local": "images/91/9192a6bce9736c781145e309fb2740428b2632c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_ST/SYS201904171023402579242813_ST.002.png",
+      "local": "images/eb/eb3c1e0107a68477a81fd96cdfbf3f7f56473f00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.001.png",
+      "local": "images/20/20d780d2c6611415e0b318ee9e3f36251d9dc744.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.002.png",
+      "local": "images/75/759267a912b156ad305c52e75aab23fa4cf60084.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.003.png",
+      "local": "images/b9/b98912e732924aa2920b527bf7fd87300dbd1b74.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.004.png",
+      "local": "images/7d/7d7a7549aa06d8a5adacb9595e4e9f433eb9b6d0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.005.png",
+      "local": "images/07/07913bbb8763e4bbf50e78a174b6132aac90c751.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/17/10/7892bc9c/SYS201904171023402579242813_DA/SYS201904171023402579242813_DA.006.png",
+      "local": "images/db/db7426b4c4efa15ba994eb27c07fa132c94a07f3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4484e1f30b3dced8f36979b46f1d625f",
+  "textHash": "674c5a5e6eddbb6f7edc",
+  "crawledAt": "2026-12-11T14:02:38.993Z"
+}

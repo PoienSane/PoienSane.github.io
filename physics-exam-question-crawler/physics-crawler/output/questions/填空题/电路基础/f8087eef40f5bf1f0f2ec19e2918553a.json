@@ -1,0 +1,33 @@
+{
+  "id": "f8087eef40f5bf1f0f2ec19e2918553a",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，A、B两端间电压$U=6\\,\\mathrm{V}$，且保持不变，$R1=10\\,\\mathrm{\\Omega }$，$R2=20\\,\\mathrm{\\Omega }$。a、b两端接不同的电阻R f时，R1的电功率不同，其最小值为______W；a、b两端不接电阻时， c、d两端的电压称为空载电压，若要求c、d两端的电压不得低于空载电压的60%，R f的阻值范围应为_________。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/60ad7d24/SYS201712301447496120207486_ST/SYS201712301447496120207486_ST.001.png\" width=\"94\" height=\"74\"></p>",
+  "options": [],
+  "answer": "0.4，Rf $\\geq$ $10\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】</p><p>试题分析： 如图可得，a、b两端接不通的电阻R f时，R1的电功率不同，因接电阻Rf与R2并联，故当总电流最小时，R1的功率最小，而总电流最小时为电路电阻最大，即a、b空载时R1功率最小，空载时总电阻$R=R1+R2=30\\,\\mathrm{\\Omega }$，总电流$I=U/R=6\\,\\mathrm{V}/30\\,\\mathrm{\\Omega }=0.2$ A；$P1=I2R=(0.2$ $A)2\\times 10\\,\\mathrm{\\Omega }=0.4\\,\\mathrm{W}$；此时c、d间电压为$Ucd=IR2=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，若Ucd’$=4\\,\\mathrm{V}\\times 60$％$=2.4\\,\\mathrm{V}$；则R1电压$U1=6\\,\\mathrm{V}-2.4\\,\\mathrm{V}=3.6\\,\\mathrm{V}$；干路电流I’$=3.6\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=0.36\\,\\mathrm{A}$；则此时$Rcd=2.4\\,\\mathrm{V}/0.36\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }/3$；而$1/Rcd=1/Rf+1/R2$；解得$Rf=10\\,\\mathrm{\\Omega }$；故Rf $\\geq$ $10\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，A、B两端间电压$U=6\\,\\mathrm{V}$，且保持不变，$R1=10\\,\\mathrm{\\Omega }$，$R2=20\\,\\mathrm{\\Omega }$。a、b两端接不同的电阻R f时，R1的电功率不同，其最小值为______W；a、b两端不接电阻时， c、d两端的电压称为空载电压，若要求c、d两端的电压不得低于空载电压的60%，R f的阻值范围应为_________。\n[图]",
+  "answerText": "0.4，Rf $\\geq$ $10\\,\\mathrm{\\Omega }$ 【解析】\n试题分析： 如图可得，a、b两端接不通的电阻R f时，R1的电功率不同，因接电阻Rf与R2并联，故当总电流最小时，R1的功率最小，而总电流最小时为电路电阻最大，即a、b空载时R1功率最小，空载时总电阻$R=R1+R2=30\\,\\mathrm{\\Omega }$，总电流$I=U/R=6\\,\\mathrm{V}/30\\,\\mathrm{\\Omega }=0.2$ A；$P1=I2R=(0.2$ $A)2\\times 10\\,\\mathrm{\\Omega }=0.4\\,\\mathrm{W}$；此时c、d间电压为$Ucd=IR2=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$，若Ucd’$=4\\,\\mathrm{V}\\times 60$％$=2.4\\,\\mathrm{V}$；则R1电压$U1=6\\,\\mathrm{V}-2.4\\,\\mathrm{V}=3.6\\,\\mathrm{V}$；干路电流I’$=3.6\\,\\mathrm{V}/10\\,\\mathrm{\\Omega }=0.36\\,\\mathrm{A}$；则此时$Rcd=2.4\\,\\mathrm{V}/0.36\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }/3$；而$1/Rcd=1/Rf+1/R2$；解得$Rf=10\\,\\mathrm{\\Omega }$；故Rf $\\geq$ $10\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/60ad7d24/SYS201712301447496120207486_ST/SYS201712301447496120207486_ST.001.png",
+      "local": "images/42/427c67c583245a9ff4281488d3152fec16ad1baa.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f8087eef40f5bf1f0f2ec19e2918553a",
+  "textHash": "b077970e2e88e28ff50f",
+  "crawledAt": "2026-12-12T09:25:34.827Z"
+}

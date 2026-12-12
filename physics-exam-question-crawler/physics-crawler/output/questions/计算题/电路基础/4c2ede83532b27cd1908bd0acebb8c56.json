@@ -1,0 +1,53 @@
+{
+  "id": "4c2ede83532b27cd1908bd0acebb8c56",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第15章 电功和电热》2010年单元测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "CFXB型“$220\\,\\mathrm{V}$ $1100\\,\\mathrm{W}$”电饭堡有两档开关，如图示，挡2是高温烧煮；档1是焖饭、保温．当接档“2”时，电路的功率为1100瓦；当接档“l”时．电路的总功率为22瓦．（虚线框内为电饭堡的简易原理示意图）求：串联电阻R的阻值和它在档“1”时的功率．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由电路可知，接档1时，两电阻串联，接档2时，电路中只有$R_{}$，根据接档2时的电功率可求出$R_{}$阻值，根据接档1时的功率可求出总电阻$R_{\\text{总}}$，即可得出R，由总电压和总电阻求出串联电路的电流，即可求出R的功率．<br><em>解答：</em>解：接档2时，由$R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/1.png\">$=44\\,\\mathrm{\\Omega }$；<br>接档1时，$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/3.png\">$=2200\\,\\mathrm{\\Omega }$，$R=R_{\\text{总}}-R_{}=2156\\,\\mathrm{\\Omega }$；<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/4.png\">$=0.1\\,\\mathrm{A}$，$P=I^{2}R=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 2156\\,\\mathrm{\\Omega }=21.56\\,\\mathrm{W}$．<br>答：串联电路的阻值为$2156\\,\\mathrm{\\Omega }$，它在档“1”时的功率为$21.56\\,\\mathrm{W}$；<br><em>点评：</em>本题综合考查电功率的计算和欧姆定律在实际电路中的灵活应用，此类问题注意分步求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "CFXB型“$220\\,\\mathrm{V}$ $1100\\,\\mathrm{W}$”电饭堡有两档开关，如图示，挡2是高温烧煮；档1是焖饭、保温．当接档“2”时，电路的功率为1100瓦；当接档“l”时．电路的总功率为22瓦．（虚线框内为电饭堡的简易原理示意图）求：串联电阻R的阻值和它在档“1”时的功率．\n[图]",
+  "answerText": "分析：由电路可知，接档1时，两电阻串联，接档2时，电路中只有$R_{}$，根据接档2时的电功率可求出$R_{}$阻值，根据接档1时的功率可求出总电阻$R_{\\text{总}}$，即可得出R，由总电压和总电阻求出串联电路的电流，即可求出R的功率．\n解答：解：接档2时，由$R_{}=$[图]$=$[图]$=44\\,\\mathrm{\\Omega }$；\n接档1时，$R_{\\text{总}}=$[图]$=$[图]$=2200\\,\\mathrm{\\Omega }$，$R=R_{\\text{总}}-R_{}=2156\\,\\mathrm{\\Omega }$；\nI=[图]$=0.1\\,\\mathrm{A}$，$P=I^{2}R=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 2156\\,\\mathrm{\\Omega }=21.56\\,\\mathrm{W}$．\n答：串联电路的阻值为$2156\\,\\mathrm{\\Omega }$，它在档“1”时的功率为$21.56\\,\\mathrm{W}$；\n点评：本题综合考查电功率的计算和欧姆定律在实际电路中的灵活应用，此类问题注意分步求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_ST/images0.png",
+      "local": "images/d9/d9e0814183a9ac98c55698c11ad4fb984da31ca9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/0.png",
+      "local": "images/53/53d09b7a974a294d0b0576e1a354a648b7909e17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/1.png",
+      "local": "images/84/84701525efbf253a951a6fd46231882c7ac3512c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/2.png",
+      "local": "images/89/89049f8be8241d1467b17696cd8829e6e765c99e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/3.png",
+      "local": "images/8d/8de2ff80e08bbfbf36d6d594c4c3dd74fc24d82a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466027_DA/4.png",
+      "local": "images/11/11a0a6eefcffd2da57ceac6851414d2e2b4ce7e5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4c2ede83532b27cd1908bd0acebb8c56",
+  "textHash": "779fac454e6cd7f18379",
+  "crawledAt": "2026-12-12T09:36:23.221Z"
+}

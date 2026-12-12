@@ -1,0 +1,33 @@
+{
+  "id": "89ba67fba9af26068bf2cbca63dddde8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/1/2ba0c632.png\">如图所示电路，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=12\\,\\mathrm{\\Omega }$，电源电压为$2.4\\,\\mathrm{V}$．求：<br>（1）电流表的示数是多少？<br>（2）尝试运用欧姆定律计算出$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联后的总电阻是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>根据并联电阻的特点求总电阻，再利用欧姆定律求电流；用欧姆定律分别求各支路的电流，求出总电流后，再利用欧姆定律求总电阻．</p><p><em>解答：</em>解：（l）∵<table><tbody><tr><td>1</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>R1</td></tr></tbody></table>+<table><tbody><tr><td>1</td></tr><tr><td>R2</td></tr></tbody></table><br>∴R=<table><tbody><tr><td>R1R2</td></tr><tr><td>R1+R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{\\Omega }\\times 12\\,\\mathrm{\\Omega }$</td></tr><tr><td>$6\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=4\\,\\mathrm{\\Omega }$<br>I $=$<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{V}$</td></tr><tr><td>$4\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.6\\,\\mathrm{A}$<br><br>（2）∵$I1=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{V}$</td></tr><tr><td>$6\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.4\\,\\mathrm{A}$，$I2=$<table><tbody><tr><td>U</td></tr><tr><td>R2</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{V}$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>∴$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}$<br>R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=4\\,\\mathrm{\\Omega }$<br>答：（1）电流表的示数是$0.6\\,\\mathrm{A}$；（2）并联后的总电阻是$4\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>计算并联电阻的方法：一、根据公式<table><tbody><tr><td>1</td></tr><tr><td>R</td></tr></tbody></table>$=$<table><tbody><tr><td>1</td></tr><tr><td>R1</td></tr></tbody></table>+<table><tbody><tr><td>1</td></tr><tr><td>R2</td></tr></tbody></table>求解（易出错）；二、分别求支路电流得总电流，利用欧姆定律求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示电路，$R_{1}=6\\,\\mathrm{\\Omega }$，$R_{2}=12\\,\\mathrm{\\Omega }$，电源电压为$2.4\\,\\mathrm{V}$．求：\n（1）电流表的示数是多少？\n（2）尝试运用欧姆定律计算出$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联后的总电阻是多少？",
+  "answerText": "分析：根据并联电阻的特点求总电阻，再利用欧姆定律求电流；用欧姆定律分别求各支路的电流，求出总电流后，再利用欧姆定律求总电阻．\n解答：解：（l）∵1 | \nR | \n$=$1 | \nR1 | \n+1 | \nR2 | \n∴R=R1R2 | \nR1+R2 | \n$=$$6\\,\\mathrm{\\Omega }\\times 12\\,\\mathrm{\\Omega }$ | \n$6\\,\\mathrm{\\Omega }+12\\,\\mathrm{\\Omega }$ | \n$=4\\,\\mathrm{\\Omega }$\nI $=$U | \nR | \n$=$$2.4\\,\\mathrm{V}$ | \n$4\\,\\mathrm{\\Omega }$ | \n$=0.6\\,\\mathrm{A}$\n（2）∵$I1=$U | \nR1 | \n$=$$2.4\\,\\mathrm{V}$ | \n$6\\,\\mathrm{\\Omega }$ | \n$=0.4\\,\\mathrm{A}$，$I2=$U | \nR2 | \n$=$$2.4\\,\\mathrm{V}$ | \n$12\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，\n∴$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}$\nR=U | \nI | \n$=$$2.4\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=4\\,\\mathrm{\\Omega }$\n答：（1）电流表的示数是$0.6\\,\\mathrm{A}$；（2）并联后的总电阻是$4\\,\\mathrm{\\Omega }$．\n点评：计算并联电阻的方法：一、根据公式1 | \nR | \n$=$1 | \nR1 | \n+1 | \nR2 | \n求解（易出错）；二、分别求支路电流得总电流，利用欧姆定律求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/1/2ba0c632.png",
+      "local": "images/6f/6f21a328f9101cf7fbf00514aaf974672ef331d0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89ba67fba9af26068bf2cbca63dddde8",
+  "textHash": "ff0ce6fabd5abed4cc84",
+  "crawledAt": "2026-12-12T08:40:44.203Z"
+}

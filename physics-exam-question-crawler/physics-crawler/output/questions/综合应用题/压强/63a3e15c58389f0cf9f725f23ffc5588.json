@@ -1,0 +1,49 @@
+{
+  "id": "63a3e15c58389f0cf9f725f23ffc5588",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年江苏省无锡市中考物理试卷（解析版）",
+  "year": "2005",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "电动自行车可以电动骑行，也可以脚踏骑行．使用前，应先对车上的蓄电池充电；电动骑行时，蓄电池对车上的电动机供电，电动机为车提供动力．现有一辆电动自行车，沿着水平的道路匀速行驶，在$0.5\\,\\mathrm{h}$内，电动骑行了$9\\,\\mathrm{km}$，此时车上电动机的工作电压为$32\\,\\mathrm{V}$，工作电流为$4\\,\\mathrm{A}$．<br>（1）电动自行车在电动骑行时，能量是如何转化的？<br>（2）若该车和人共重$1000\\,\\mathrm{N}$，行驶时轮胎与地面的接触面积共为$80\\,\\mathrm{cm^{2}}$，那么车对地面的压强多大？<br>（3）若车和人在行驶过程中所受阻力为$20\\,\\mathrm{N}$，则这段路程内该车克服阻力所做的功为多少？<br>（4）该车电能转化为机械能的效率是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电动自行车是一种新的交通工具，它是利用蓄电池来供电，通过电动机将电能转化成机械能的装置；<br>（2）根据压强公式可直接求出车对地面的压强；<br>（3）根据功的计算公式$W=Fs$，可直接求出这段路程内该车克服阻力所做的功；<br>（4）先求出$W_{\\text{总}}$，然后根据机械效率公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/0.png\">，可直接得出答案．<br><em>解答：</em>解：（1）电动自行车在电动骑行时，用蓄电池来供电，将蓄电池的化学能转化成电能，再通过电动机将电能转化成机械能的；所以能量的来源是化学能转化成电能的．<br>（2）由题意可知：地面的压力$F=1000\\,\\mathrm{N}$，受力面积是$s=80\\,\\mathrm{cm^{2}}=8\\times 10^{-3}\\,\\mathrm{m^{2}}$；则：<br> 车对地面压强：P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/2.png\">$=1.25\\times 10^{5}\\,\\mathrm{Pa}$；<br>（3）$W_{\\text{有}}=fs=20\\,\\mathrm{N}\\times 9000\\,\\mathrm{m}=1.8\\times 10^{5}\\,\\mathrm{J}$；<br>（4）$W_{\\text{总}}=UIt=32\\,\\mathrm{V}\\times 4\\,\\mathrm{A}\\times 30\\times 60\\,\\mathrm{s}=2.3\\times 10^{5}\\,\\mathrm{J}$，<br>效率：$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/3.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/4.png\">$\\times 100\\%=78.1\\%$．<br>答：（1）化学能转化为电能；<br>（2）车对地面的压强为$1.25\\times 10^{5}\\,\\mathrm{Pa}$；<br>（3）这段路程内该车克服阻力所做的功为$1.8\\times 10^{5}\\,\\mathrm{J}$；<br>（4）该电动车的效率是78.1%．<br><em>点评：</em>此题综合性很强，既考查了对压强大小及其计算，也考查了能量转化和利用率，还考查了功的计算．计算过程中要注意使用国际单位．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电动自行车可以电动骑行，也可以脚踏骑行．使用前，应先对车上的蓄电池充电；电动骑行时，蓄电池对车上的电动机供电，电动机为车提供动力．现有一辆电动自行车，沿着水平的道路匀速行驶，在$0.5\\,\\mathrm{h}$内，电动骑行了$9\\,\\mathrm{km}$，此时车上电动机的工作电压为$32\\,\\mathrm{V}$，工作电流为$4\\,\\mathrm{A}$．\n（1）电动自行车在电动骑行时，能量是如何转化的？\n（2）若该车和人共重$1000\\,\\mathrm{N}$，行驶时轮胎与地面的接触面积共为$80\\,\\mathrm{cm^{2}}$，那么车对地面的压强多大？\n（3）若车和人在行驶过程中所受阻力为$20\\,\\mathrm{N}$，则这段路程内该车克服阻力所做的功为多少？\n（4）该车电能转化为机械能的效率是多少？",
+  "answerText": "分析：（1）电动自行车是一种新的交通工具，它是利用蓄电池来供电，通过电动机将电能转化成机械能的装置；\n（2）根据压强公式可直接求出车对地面的压强；\n（3）根据功的计算公式$W=Fs$，可直接求出这段路程内该车克服阻力所做的功；\n（4）先求出$W_{\\text{总}}$，然后根据机械效率公式$\\eta =$[图]，可直接得出答案．\n解答：解：（1）电动自行车在电动骑行时，用蓄电池来供电，将蓄电池的化学能转化成电能，再通过电动机将电能转化成机械能的；所以能量的来源是化学能转化成电能的．\n（2）由题意可知：地面的压力$F=1000\\,\\mathrm{N}$，受力面积是$s=80\\,\\mathrm{cm^{2}}=8\\times 10^{-3}\\,\\mathrm{m^{2}}$；则：\n 车对地面压强：P=[图]$=$[图]$=1.25\\times 10^{5}\\,\\mathrm{Pa}$；\n（3）$W_{\\text{有}}=fs=20\\,\\mathrm{N}\\times 9000\\,\\mathrm{m}=1.8\\times 10^{5}\\,\\mathrm{J}$；\n（4）$W_{\\text{总}}=UIt=32\\,\\mathrm{V}\\times 4\\,\\mathrm{A}\\times 30\\times 60\\,\\mathrm{s}=2.3\\times 10^{5}\\,\\mathrm{J}$，\n效率：$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=78.1\\%$．\n答：（1）化学能转化为电能；\n（2）车对地面的压强为$1.25\\times 10^{5}\\,\\mathrm{Pa}$；\n（3）这段路程内该车克服阻力所做的功为$1.8\\times 10^{5}\\,\\mathrm{J}$；\n（4）该电动车的效率是78.1%．\n点评：此题综合性很强，既考查了对压强大小及其计算，也考查了能量转化和利用率，还考查了功的计算．计算过程中要注意使用国际单位．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/0.png",
+      "local": "images/0c/0c8924746d2c96dcb26302525d489ebafe562685.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/1.png",
+      "local": "images/4e/4e9236a64f3c16449e0b7a7a8d41f6616be03237.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/2.png",
+      "local": "images/c7/c77f26cdd04238f29e52140df0a90168da260365.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/3.png",
+      "local": "images/9d/9d64cb1ada43f3ff8fced965d462c6bd3916a452.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310574834797948/SYS201310231057483479794035_DA/4.png",
+      "local": "images/c1/c1f360a1371bd77408815c0f1e2bd2f5971f32d8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_63a3e15c58389f0cf9f725f23ffc5588",
+  "textHash": "54602fed7da1a7ca65b5",
+  "crawledAt": "2026-12-11T14:09:35.448Z"
+}

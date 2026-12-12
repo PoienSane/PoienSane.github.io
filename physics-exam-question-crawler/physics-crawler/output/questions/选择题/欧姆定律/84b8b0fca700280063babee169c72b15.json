@@ -1,0 +1,45 @@
+{
+  "id": "84b8b0fca700280063babee169c72b15",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>已知$R_{1}=15\\,\\mathrm{\\Omega }$、$R_{2}=1.5\\,\\mathrm{\\Omega }$，将这二个电阻并联，并联后的等效电阻</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "一定大于$15\\,\\mathrm{\\Omega }$"
+    },
+    {
+      "label": "B",
+      "html": "一定等于$15\\,\\mathrm{\\Omega }$"
+    },
+    {
+      "label": "C",
+      "html": "一定小于$1.5\\,\\mathrm{\\Omega }$"
+    },
+    {
+      "label": "D",
+      "html": "一定等于$1.5\\,\\mathrm{\\Omega }$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：并联电路等效电阻的倒数等于各支路电阻倒数之和，电阻越并越小，小于其中任一个电阻，据此分析答题．<br>解答：电阻并联，相当于增大了电阻的横截面积，电阻越并越小，小于任一个电阻，故并联电阻既小于$\\mathrm{R_{1}}$又小于$\\mathrm{R_{2}}$．<br>故选C．<br>点评：本题考查了并联电阻的特点：电阻越并越小，小于其中任一个电阻，要学会灵活运用该知识．",
+  "answerIsImage": false,
+  "stemText": "已知$R_{1}=15\\,\\mathrm{\\Omega }$、$R_{2}=1.5\\,\\mathrm{\\Omega }$，将这二个电阻并联，并联后的等效电阻",
+  "answerText": "C 分析：并联电路等效电阻的倒数等于各支路电阻倒数之和，电阻越并越小，小于其中任一个电阻，据此分析答题．\n解答：电阻并联，相当于增大了电阻的横截面积，电阻越并越小，小于任一个电阻，故并联电阻既小于$\\mathrm{R_{1}}$又小于$\\mathrm{R_{2}}$．\n故选C．\n点评：本题考查了并联电阻的特点：电阻越并越小，小于其中任一个电阻，要学会灵活运用该知识．",
+  "images": [],
+  "hasImage": false,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_84b8b0fca700280063babee169c72b15",
+  "textHash": "0b3a821eb14c9702eb95",
+  "crawledAt": "2026-12-12T09:34:32.199Z"
+}

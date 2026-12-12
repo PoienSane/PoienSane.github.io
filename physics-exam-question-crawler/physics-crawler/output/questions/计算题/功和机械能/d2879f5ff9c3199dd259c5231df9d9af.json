@@ -1,0 +1,69 @@
+{
+  "id": "d2879f5ff9c3199dd259c5231df9d9af",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年四川省遂宁市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_ST/images0.png\">如图甲所示，是建筑工地上工人利用滑轮组将底面积$0.05\\,\\mathrm{m^{2}}$、质量$100\\,\\mathrm{kg}$的方形重物A在$1\\,\\mathrm{min}$匀速提高$5\\,\\mathrm{m}$．如果工人实际拉力是$625\\,\\mathrm{N}$．（$g=10\\,\\mathrm{N/kg}$）求：<br>①物体A受到的重力是多少？按图乙将A放在水平地面时，对地面压强多大？<br>②用滑轮组提起物体A，工人所做功的功率是多少？<br>③该滑轮组的机械效率是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知物体的质量，根据$G=mg$求出物体A受到的重力，水平面上物体的压力和重力相等，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/0.png\">求出对地面压强；<br>（2）根据滑轮组的连接可知绳子的有效股数$n=2$，根据$W=Fs$求出工人所做的功，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/1.png\">求出其功率；<br>（3）根据$W=Gh$求出有用功，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/2.png\">$\\times 100\\%$求出该滑轮组的机械效率．<br><em>解答：</em>解：（1）物体的重力为$G=mg=100\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=10^{3}\\,\\mathrm{N}$，<br>∵物体A放在水平面上，<br>∴$F=G=10^{3}\\,\\mathrm{N}$<br>∴P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/4.png\">$=2\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）绳子自由端移动的距离为$S=2\\,\\mathrm{h}=2\\times 5\\,\\mathrm{m}=10\\,\\mathrm{m}$，<br>工人所做的功为$W_{\\text{总}}=FS=625\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=6250\\,\\mathrm{J}$，<br>功率为P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/6.png\">$\\approx 104.2\\,\\mathrm{W}$；<br>（3）有用功$W_{\\text{有}}=Gh=10^{3}\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=5\\times 10^{3}\\,\\mathrm{J}$，<br>滑轮组的机械效率为$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/7.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/8.png\">$\\times 100\\%=80\\%$．<br>答：（1）物体A受到的重力为$10^{3}\\,\\mathrm{N}$，对地面压强为$2\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）用滑轮组提起物体A时工人所做功的功率约为$104.2\\,\\mathrm{W}$；<br>（3）该滑轮组的机械效率为80%．<br><em>点评：</em>本题考查了压强、有用功、总功、功率、机械效率的计算，从滑轮组的结构图找出s与h的关系是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图甲所示，是建筑工地上工人利用滑轮组将底面积$0.05\\,\\mathrm{m^{2}}$、质量$100\\,\\mathrm{kg}$的方形重物A在$1\\,\\mathrm{min}$匀速提高$5\\,\\mathrm{m}$．如果工人实际拉力是$625\\,\\mathrm{N}$．（$g=10\\,\\mathrm{N/kg}$）求：\n①物体A受到的重力是多少？按图乙将A放在水平地面时，对地面压强多大？\n②用滑轮组提起物体A，工人所做功的功率是多少？\n③该滑轮组的机械效率是多少？",
+  "answerText": "分析：（1）已知物体的质量，根据$G=mg$求出物体A受到的重力，水平面上物体的压力和重力相等，根据P=[图]求出对地面压强；\n（2）根据滑轮组的连接可知绳子的有效股数$n=2$，根据$W=Fs$求出工人所做的功，根据P=[图]求出其功率；\n（3）根据$W=Gh$求出有用功，根据$\\eta =$[图]$\\times 100\\%$求出该滑轮组的机械效率．\n解答：解：（1）物体的重力为$G=mg=100\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=10^{3}\\,\\mathrm{N}$，\n∵物体A放在水平面上，\n∴$F=G=10^{3}\\,\\mathrm{N}$\n∴P=[图]$=$[图]$=2\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）绳子自由端移动的距离为$S=2\\,\\mathrm{h}=2\\times 5\\,\\mathrm{m}=10\\,\\mathrm{m}$，\n工人所做的功为$W_{\\text{总}}=FS=625\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=6250\\,\\mathrm{J}$，\n功率为P=[图]$=$[图]$\\approx 104.2\\,\\mathrm{W}$；\n（3）有用功$W_{\\text{有}}=Gh=10^{3}\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=5\\times 10^{3}\\,\\mathrm{J}$，\n滑轮组的机械效率为$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=80\\%$．\n答：（1）物体A受到的重力为$10^{3}\\,\\mathrm{N}$，对地面压强为$2\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）用滑轮组提起物体A时工人所做功的功率约为$104.2\\,\\mathrm{W}$；\n（3）该滑轮组的机械效率为80%．\n点评：本题考查了压强、有用功、总功、功率、机械效率的计算，从滑轮组的结构图找出s与h的关系是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_ST/images0.png",
+      "local": "images/77/77a7fe2bf30849b8bbc6498b9a26b8465377d366.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/0.png",
+      "local": "images/60/60163fa186bcf70860d5a078764e79c1baa5bc0f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/1.png",
+      "local": "images/a4/a4963bce326310a8050e1034e8e634afa1157ac2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/2.png",
+      "local": "images/18/187be1d1bac5f8a192fc619a40149b4de4ae85c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/3.png",
+      "local": "images/30/30aa7bb06463e328cfe1b5926e965a234c722687.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/4.png",
+      "local": "images/69/69aa2bb187134d4c3016f05b773266d33a11613a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/5.png",
+      "local": "images/db/dbdb9b62b8f27012875fa8d817f9632c8c88befe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/6.png",
+      "local": "images/19/19a2982cd1978839effc5b9dff22ffbdf9735e03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/7.png",
+      "local": "images/2f/2f834d43e0cd2cd31e1a1ecb0c6b03c53038d8f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409120318619189/SYS201310240912031861918022_DA/8.png",
+      "local": "images/b8/b80ad932ad24d1283ec5cc5eaa9045020192dde4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d2879f5ff9c3199dd259c5231df9d9af",
+  "textHash": "8feb938e48525abbb170",
+  "crawledAt": "2026-12-11T13:51:53.357Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "81914b0b06639cd421b26b21f28a5fc6",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528618071efc8.png\">某中学课外活动小组的同学在一次实验中，按照电路图连接成实物电路，做“测定小灯泡电阻”的实验（小灯泡标有“$2.5\\,\\mathrm{V}$”字样），在实验过程中得到如下表所示的一组数据．<br><table><tbody><tr><td> 实验次序</td><td>1</td><td>2 </td><td> 3</td><td>4 </td><td> 5</td></tr><tr><td> 灯泡两端的电压$U/V$</td><td> 0.5</td><td> 1.5</td><td> 2.0</td><td>2.5</td><td>3</td></tr><tr><td>通过灯泡的电流 $I/A$</td><td> 0.18</td><td> 0.26</td><td> 0.3</td><td> </td><td>0.34</td></tr><tr><td> 灯泡的电阻$R/\\Omega$</td><td> 2.78</td><td>5.77</td><td> 6.67</td><td> </td><td>8.82</td></tr><tr><td> 灯泡发光情况</td><td colspan=\"5\"> 微亮，逐渐变亮</td></tr></tbody></table>（1）灯泡正常发光时，电流表的示数如图所示，请将示数填入表格中的空格处，并计算出此时小灯泡的电阻．<br>（2）分析比较表格中的数据可以看出，在灯丝中电流增大的过程中，灯丝的电阻______（填“变大”、“变小”或“不变”）．进一步分析表明______．</p>",
+  "options": [],
+  "answer": "解：（1）由图知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，所以电流表的示数为$0.3\\,\\mathrm{A}$；<br>则R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177114.png\">$\\approx 8.33\\,\\mathrm{\\Omega }$<br>（2）由表格中数据知，电流增大的过程中，灯丝的电阻也在增大，此时灯泡变亮，灯丝的温度升高，可得灯丝的温度随温度的升高而增大．<br>故答案为：（1）$I=0.3\\,\\mathrm{A}$；$R=8.33\\,\\mathrm{\\Omega }$；（2）变大；灯丝的电阻随温度的升高而增大．<br>分析：（1）首先确定电流表的量程和分度值，然后读出电流表的示数；<br>根据R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">计算出灯泡的电阻；<br>（2）根据数据分析电流和电阻的变化情况，得出灯丝的电阻随温度的升高而增大的结论．<br>点评：此题考查了有关电流表的读数及电阻的计算，同时考查了灯丝电阻与温度的关系，是一道基础性题目．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]某中学课外活动小组的同学在一次实验中，按照电路图连接成实物电路，做“测定小灯泡电阻”的实验（小灯泡标有“$2.5\\,\\mathrm{V}$”字样），在实验过程中得到如下表所示的一组数据．\n 实验次序 | 1 | 2 | 3 | 4 | 5 | \n 灯泡两端的电压$U/V$ | 0.5 | 1.5 | 2.0 | 2.5 | 3 | \n通过灯泡的电流 $I/A$ | 0.18 | 0.26 | 0.3 | | 0.34 | \n 灯泡的电阻$R/\\Omega$ | 2.78 | 5.77 | 6.67 | | 8.82 | \n 灯泡发光情况 | 微亮，逐渐变亮 | \n（1）灯泡正常发光时，电流表的示数如图所示，请将示数填入表格中的空格处，并计算出此时小灯泡的电阻．\n（2）分析比较表格中的数据可以看出，在灯丝中电流增大的过程中，灯丝的电阻______（填“变大”、“变小”或“不变”）．进一步分析表明______．",
+  "answerText": "解：（1）由图知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，所以电流表的示数为$0.3\\,\\mathrm{A}$；\n则R=[图]$=$[图]$\\approx 8.33\\,\\mathrm{\\Omega }$\n（2）由表格中数据知，电流增大的过程中，灯丝的电阻也在增大，此时灯泡变亮，灯丝的温度升高，可得灯丝的温度随温度的升高而增大．\n故答案为：（1）$I=0.3\\,\\mathrm{A}$；$R=8.33\\,\\mathrm{\\Omega }$；（2）变大；灯丝的电阻随温度的升高而增大．\n分析：（1）首先确定电流表的量程和分度值，然后读出电流表的示数；\n根据R=[图]计算出灯泡的电阻；\n（2）根据数据分析电流和电阻的变化情况，得出灯丝的电阻随温度的升高而增大的结论．\n点评：此题考查了有关电流表的读数及电阻的计算，同时考查了灯丝电阻与温度的关系，是一道基础性题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528618071efc8.png",
+      "local": "images/54/54e1c7be62e7fcbea29e6b26836dbc186eb1bf23.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177114.png",
+      "local": "images/d3/d3199ea11aef0f69ac152593162e0d08d14a2d9d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_81914b0b06639cd421b26b21f28a5fc6",
+  "textHash": "2ad4d554d030e9436d01",
+  "crawledAt": "2026-12-12T09:11:04.018Z"
+}

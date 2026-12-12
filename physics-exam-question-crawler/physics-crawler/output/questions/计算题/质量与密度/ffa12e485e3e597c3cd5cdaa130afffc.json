@@ -1,0 +1,65 @@
+{
+  "id": "ffa12e485e3e597c3cd5cdaa130afffc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一个金属球，在空气中称时，弹簧测力计的读数为$15\\,\\mathrm{N}$；浸没在水中称时，弹簧测力计的读数为$5\\,\\mathrm{N}$。已知金属的密度为$2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，问这球是实心的还是空心的？</p>",
+  "options": [],
+  "answer": "",
+  "analysis": "解法一：金属球浸没在水中$F_{\\text{浮}}$＝G－F＝$15\\,\\mathrm{N}$－$5\\,\\mathrm{N}$＝$10\\,\\mathrm{N}$。<br>根据阿基米德原理$F_{\\text{浮}}$＝$\\rho _{\\text{水}}$ɡ$V_{\\text{排}}$，得<br>$V_{\\text{排}}$＝<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202312320515.png\">＝<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023128981035.png\">＝$10^{-3}\\,\\mathrm{m^{3}}$<br>由于小球浸没在水中，所以金属球的体积$V_{\\text{球}}$＝$10^{-3}\\,\\mathrm{m^{3}}$，假设小球是实心的，它的密度应为: $\\rho _{\\text{球}}=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202313600582.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202314302644.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202315004988.png\">＝$1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$。<br>∵$\\rho _{\\text{球}}$＜$\\rho$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202316002172.png\">$_{\\text{金属}}$ ∴金属球<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202316938172.png\">是空心的。<br>解法二：求金属球的体积同解法一。<br>假定小球是实心的，球受到的重力应为<br>G′＝$\\rho _{\\text{金属}}gV_{\\text{球}}$＝$2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 10^{-3}\\,\\mathrm{m^{3}}$＝$27\\,\\mathrm{N}$。<br>∵G′＞G, ∴金属球是空心的。<br>解法三：求金属球的体积如解法一，金属球的体积$V_{\\text{球}}$＝$10^{-3}\\,\\mathrm{m^{3}}$。<br>假定小球是实心的，球内金属的体积应为<br>$V_{\\text{金属}}$＝<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202317546707.png\">$=$<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023181701187.png\">＝$0.6\\times 10^{-3}\\,\\mathrm{m^{3}}$。<br>∵$V_{\\text{球}}$＞$V_{\\text{金属}}$，∴金属球是空心的。</p><p> 本题主要考查综合运用称量法和阿基米德原理求解。解题关键是要明确：<br>(1)通过假定小球是实心的，计算它的密度与题目所给金属密度比较判定其是空心还是实心；<br>(2)通过假定球是实心的，其密度为已知的，计算出它应受到重力的大小，与题目所给重力比较，判定其是空心还是实心；<br>(3)通过假定球是实心的，计算出它在应有体积的大小，与它实际体积相比，判定其是空心还是实心。</p>",
+  "answerIsImage": true,
+  "stemText": "一个金属球，在空气中称时，弹簧测力计的读数为$15\\,\\mathrm{N}$；浸没在水中称时，弹簧测力计的读数为$5\\,\\mathrm{N}$。已知金属的密度为$2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，问这球是实心的还是空心的？",
+  "answerText": "解法一：金属球浸没在水中$F_{\\text{浮}}$＝G－F＝$15\\,\\mathrm{N}$－$5\\,\\mathrm{N}$＝$10\\,\\mathrm{N}$。\n根据阿基米德原理$F_{\\text{浮}}$＝$\\rho _{\\text{水}}$ɡ$V_{\\text{排}}$，得\n$V_{\\text{排}}$＝[图]＝[图]＝$10^{-3}\\,\\mathrm{m^{3}}$\n由于小球浸没在水中，所以金属球的体积$V_{\\text{球}}$＝$10^{-3}\\,\\mathrm{m^{3}}$，假设小球是实心的，它的密度应为: $\\rho _{\\text{球}}=$[图]$=$[图]$=$[图]＝$1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$。\n∵$\\rho _{\\text{球}}$＜$\\rho$[图]$_{\\text{金属}}$ ∴金属球[图]是空心的。\n解法二：求金属球的体积同解法一。\n假定小球是实心的，球受到的重力应为\nG′＝$\\rho _{\\text{金属}}gV_{\\text{球}}$＝$2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 10^{-3}\\,\\mathrm{m^{3}}$＝$27\\,\\mathrm{N}$。\n∵G′＞G, ∴金属球是空心的。\n解法三：求金属球的体积如解法一，金属球的体积$V_{\\text{球}}$＝$10^{-3}\\,\\mathrm{m^{3}}$。\n假定小球是实心的，球内金属的体积应为\n$V_{\\text{金属}}$＝[图]$=$[图]＝$0.6\\times 10^{-3}\\,\\mathrm{m^{3}}$。\n∵$V_{\\text{球}}$＞$V_{\\text{金属}}$，∴金属球是空心的。\n 本题主要考查综合运用称量法和阿基米德原理求解。解题关键是要明确：\n(1)通过假定小球是实心的，计算它的密度与题目所给金属密度比较判定其是空心还是实心；\n(2)通过假定球是实心的，其密度为已知的，计算出它应受到重力的大小，与题目所给重力比较，判定其是空心还是实心；\n(3)通过假定球是实心的，计算出它在应有体积的大小，与它实际体积相比，判定其是空心还是实心。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202312320515.png",
+      "local": "images/59/597eae1b4070b55089d152ffb265054ee69df581.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023128981035.png",
+      "local": "images/60/609599e85d05ab85003677b93eb1038e131eb097.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202313600582.png",
+      "local": "images/5e/5e1817c0b27b0517cef9c2a342034dd89039132e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202314302644.png",
+      "local": "images/67/67b251ccb694ec7cdf33af0b5c9840fb91694156.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202315004988.png",
+      "local": "images/f2/f26ddbe3b8eaddd317244c2dbf016f62a6e13d10.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202316002172.png",
+      "local": "images/62/62e39fa52d08e6ab82edf1301953f02bdced2dd8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202316938172.png",
+      "local": "images/7c/7cd8ca2576b4ca6893b9fb84468683c13bee4bbd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/20140824202317546707.png",
+      "local": "images/3c/3c2a6ab493cb6c096cb21ff0d7d577f5d8f7ce44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/201408242023181701187.png",
+      "local": "images/80/8070ff1cbd088a23126ae4365ddb0f22ad2b3f39.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ffa12e485e3e597c3cd5cdaa130afffc",
+  "textHash": "0eebca6bbb098d420f8c",
+  "crawledAt": "2026-12-12T09:14:40.056Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "5a7261c2f2929edfdafaac1ee57aac64",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>“曹冲称象”是家喻户晓的典故.某校兴趣小组模仿这一现象，制作了一把“浮力秤”.将厚底直筒形状的玻璃杯浸入水中，如下图所示.已知玻璃杯的质量为$200\\,\\mathrm{g}$，底面积为$30\\,\\mathrm{cm}2$ ， 高度为$15\\,\\mathrm{cm}$。（$\\rho _{\\text{水}}=1\\times 103\\,\\mathrm{kg/m}3$ ， g取$10\\,\\mathrm{N/kg}$）求：<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/19/65901a43/SYS201802231903283518522997_ST/SYS201802231903283518522997_ST.001.png\" width=\"97\" height=\"80\"><br>（1）将杯子开口向上竖直放入水中时（注：水未进入杯内），杯子受到的浮力.<br>（2）此时杯子浸入水中的深度（即为该浮力秤的零刻度位置）<br>（3）此浮力秤的最大称量（即量程）.</p>",
+  "options": [],
+  "answer": "<br>（1）解：杯子的重力：$G=mg=0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$，</p><p>因为杯子漂浮在水面上，所以F浮 $=G=2\\,\\mathrm{N}$</p><p><br>（2）解：由F浮 $=\\rho$液 gV排 得：V排 $=F_{\\text{浮}}/\\rho _{\\text{液}}\\,\\mathrm{g}$，</p><p>则此时杯子排开水的体积：V排 $=F_{\\text{浮}}/\\rho _{\\text{水}}\\,\\mathrm{g}=2\\,\\mathrm{N}/1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}=2\\times 10-4$ m3 ，</p><p>此时杯子浸入水中的深度：$h=V_{\\text{排}}/S=2\\times 104\\,\\mathrm{m}3/30\\times 104\\,\\mathrm{m}2\\approx 0.067\\,\\mathrm{m}$.</p><p><br>（3）解：当杯子下沉的深度为0.15米时，此时杯子受到的浮力最大，</p><p>F浮 ′$=\\rho$水 gV排 ′$=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 30\\times 10-4$ m2 $\\times 0.15\\,\\mathrm{m}=4.5\\,\\mathrm{N}$，</p><p>即：$F=F$浮 ′-F浮 $=4.5\\,\\mathrm{N}-2\\,\\mathrm{N}=2.5\\,\\mathrm{N}$，</p><p>则此浮力秤的最大称量为：mmax $=F/g=2.5\\,\\mathrm{N}/10\\,\\mathrm{N/kg}=0.25\\,\\mathrm{kg}$.",
+  "analysis": "【解析】（1）解：杯子的重力：$G=mg=0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$，</p><p>因为杯子漂浮在水面上，所以F浮 $=G=2\\,\\mathrm{N}$.</p><p>（2）解：由F浮 $=\\rho$液 gV排 得：V排 $=F_{\\text{浮}}/\\rho _{\\text{液}}\\,\\mathrm{g}$，</p><p>则此时杯子排开水的体积：V排 $=F_{\\text{浮}}/\\rho _{\\text{水}}\\,\\mathrm{g}=2\\,\\mathrm{N}/1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}=2\\times 10-4$ m3 ，</p><p>此时杯子浸入水中的深度：$h=V_{\\text{排}}/S=2\\times 104\\,\\mathrm{m}3/30\\times 104\\,\\mathrm{m}2\\approx 0.067\\,\\mathrm{m}$.</p><p>（3）解：当杯子下沉的深度为0.15米时，此时杯子受到的浮力最大，</p><p>F浮 ′$=\\rho$水 gV排 ′$=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 30\\times 10-4$ m2 $\\times 0.15\\,\\mathrm{m}=4.5\\,\\mathrm{N}$，</p><p>即：$F=F$浮 ′-F浮 $=4.5\\,\\mathrm{N}-2\\,\\mathrm{N}=2.5\\,\\mathrm{N}$，</p><p>则此浮力秤的最大称量为：mmax $=F/g=2.5\\,\\mathrm{N}/10\\,\\mathrm{N/kg}=0.25\\,\\mathrm{kg}$.</p><p>故答案为（1）$2\\,\\mathrm{N}$（2）$0.067\\,\\mathrm{m}$（3）$0.25\\,\\mathrm{kg}$</p><p>本题考查了浮力的相关计算，要理解阿基米德原理的应用，注意理解物体漂浮时所受浮力等于自身的重力.</p>",
+  "answerIsImage": false,
+  "stemText": "“曹冲称象”是家喻户晓的典故.某校兴趣小组模仿这一现象，制作了一把“浮力秤”.将厚底直筒形状的玻璃杯浸入水中，如下图所示.已知玻璃杯的质量为$200\\,\\mathrm{g}$，底面积为$30\\,\\mathrm{cm}2$ ， 高度为$15\\,\\mathrm{cm}$。（$\\rho _{\\text{水}}=1\\times 103\\,\\mathrm{kg/m}3$ ， g取$10\\,\\mathrm{N/kg}$）求：\n[图]\n（1）将杯子开口向上竖直放入水中时（注：水未进入杯内），杯子受到的浮力.\n（2）此时杯子浸入水中的深度（即为该浮力秤的零刻度位置）\n（3）此浮力秤的最大称量（即量程）.",
+  "answerText": "（1）解：杯子的重力：$G=mg=0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$，\n因为杯子漂浮在水面上，所以F浮 $=G=2\\,\\mathrm{N}$\n（2）解：由F浮 $=\\rho$液 gV排 得：V排 $=F_{\\text{浮}}/\\rho _{\\text{液}}\\,\\mathrm{g}$，\n则此时杯子排开水的体积：V排 $=F_{\\text{浮}}/\\rho _{\\text{水}}\\,\\mathrm{g}=2\\,\\mathrm{N}/1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}=2\\times 10-4$ m3 ，\n此时杯子浸入水中的深度：$h=V_{\\text{排}}/S=2\\times 104\\,\\mathrm{m}3/30\\times 104\\,\\mathrm{m}2\\approx 0.067\\,\\mathrm{m}$.\n（3）解：当杯子下沉的深度为0.15米时，此时杯子受到的浮力最大，\nF浮 ′$=\\rho$水 gV排 ′$=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 30\\times 10-4$ m2 $\\times 0.15\\,\\mathrm{m}=4.5\\,\\mathrm{N}$，\n即：$F=F$浮 ′-F浮 $=4.5\\,\\mathrm{N}-2\\,\\mathrm{N}=2.5\\,\\mathrm{N}$，\n则此浮力秤的最大称量为：mmax $=F/g=2.5\\,\\mathrm{N}/10\\,\\mathrm{N/kg}=0.25\\,\\mathrm{kg}$. 【解析】（1）解：杯子的重力：$G=mg=0.2\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=2\\,\\mathrm{N}$，\n因为杯子漂浮在水面上，所以F浮 $=G=2\\,\\mathrm{N}$.\n（2）解：由F浮 $=\\rho$液 gV排 得：V排 $=F_{\\text{浮}}/\\rho _{\\text{液}}\\,\\mathrm{g}$，\n则此时杯子排开水的体积：V排 $=F_{\\text{浮}}/\\rho _{\\text{水}}\\,\\mathrm{g}=2\\,\\mathrm{N}/1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}=2\\times 10-4$ m3 ，\n此时杯子浸入水中的深度：$h=V_{\\text{排}}/S=2\\times 104\\,\\mathrm{m}3/30\\times 104\\,\\mathrm{m}2\\approx 0.067\\,\\mathrm{m}$.\n（3）解：当杯子下沉的深度为0.15米时，此时杯子受到的浮力最大，\nF浮 ′$=\\rho$水 gV排 ′$=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 30\\times 10-4$ m2 $\\times 0.15\\,\\mathrm{m}=4.5\\,\\mathrm{N}$，\n即：$F=F$浮 ′-F浮 $=4.5\\,\\mathrm{N}-2\\,\\mathrm{N}=2.5\\,\\mathrm{N}$，\n则此浮力秤的最大称量为：mmax $=F/g=2.5\\,\\mathrm{N}/10\\,\\mathrm{N/kg}=0.25\\,\\mathrm{kg}$.\n故答案为（1）$2\\,\\mathrm{N}$（2）$0.067\\,\\mathrm{m}$（3）$0.25\\,\\mathrm{kg}$\n本题考查了浮力的相关计算，要理解阿基米德原理的应用，注意理解物体漂浮时所受浮力等于自身的重力.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/23/19/65901a43/SYS201802231903283518522997_ST/SYS201802231903283518522997_ST.001.png",
+      "local": "images/36/361c7b1afdb68c540f2c2ad61482521d939fb579.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5a7261c2f2929edfdafaac1ee57aac64",
+  "textHash": "b9d4f146c7d00e96e100",
+  "crawledAt": "2026-12-12T09:41:09.877Z"
+}

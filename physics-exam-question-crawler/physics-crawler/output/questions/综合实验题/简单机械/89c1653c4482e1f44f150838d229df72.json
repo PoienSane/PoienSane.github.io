@@ -1,0 +1,73 @@
+{
+  "id": "89c1653c4482e1f44f150838d229df72",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/5286d24050605.png\">如图所示 支撑杠杆水平平衡的支架AOB随物体M在液体中能上下运动自动升降，物体M的密度为$2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，轻质杠杆$L_{OA}$：$L_{OB}=2$：5．某同学质量为$60\\,\\mathrm{kg}$，利用这个装置进行多次实验操作，并将实验数据记录于表格中（表格中$F_{\\text{浮}}$为物体所受的浮力、h为物块浸入液体的深度，P为液体对容器底部的压强），在各次操作过程中可认为杠杆始终保持水平．其中一次实验用力$\\mathrm{F_{1}}$拉动绳自由端匀速竖直向下运动，该同学对地面的压强为独立站在地面时对地压强的一半，滑轮组的机械效率$\\eta =90\\%$．已知，物体M浸没在液体中时，液体深度$1.8\\,\\mathrm{m}$（绳的重力、滑轮与轴的摩擦及液体对物体的阻力不计．$g=10\\,\\mathrm{N/kg}$）．<br><table><tbody><tr><td>$F_{\\text{浮}}/N$</td><td>100</td><td>200</td><td>300</td><td>400</td><td>500</td><td>600</td><td>600</td><td>600</td></tr><tr><td>$h/m$</td><td>0.1</td><td>0.2</td><td>0.3</td><td>0.4</td><td>0.5</td><td>0.6</td><td>0.7</td><td>0.8</td></tr><tr><td>$P/p_{a}$</td><td>16725</td><td>16975</td><td>17225</td><td>17425</td><td>17725</td><td>18000</td><td>18000</td><td>18000</td></tr></tbody></table>求：（1）拉力$\\mathrm{F_{1}}$的大小；<br>（2）液体的密度；<br>（3）物体M完全露出液体表面时，滑轮组的机械效率（百分号前面保留整数）．</p>",
+  "options": [],
+  "answer": "解：（1）人的重力$G_{\\text{人}}=m_{\\text{人}}\\,\\mathrm{g}=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，<br>拉力是人的重力的一半，$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$G_{\\text{人}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">$\\times 600\\,\\mathrm{N}=300\\,\\mathrm{N}$；<br>（2）由表中最后三列数据可知，物体完全浸没时，液体对容器底面的压强为$P=18000\\,\\mathrm{Pa}$，<br>由$p=\\rho _{\\text{液}}gh$得，$\\rho _{\\text{液}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249433.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249434.png\">$=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）分析滑轮组可知，这是一个由2段绳子承担物重的滑轮组，设作用在C端的拉力为$F_{C}$，<br>∵$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/249435.png\"><br>∴作用在C点的拉力$F_{C}=\\eta \\times nF_{1}=90\\%\\times 2\\times 300\\,\\mathrm{N}=540\\,\\mathrm{N}$；<br>又∵$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">（$F_{C}+G_{\\text{动}}$）<br>∴动滑轮的重力$G_{\\text{动}}=2\\,\\mathrm{F}_{1}-F_{C}=2\\times 300\\,\\mathrm{N}-540\\,\\mathrm{N}=60\\,\\mathrm{N}$；<br>根据浮力的公式，当物体完全浸没时，<br>物体的体积$V_{M}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177119.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249436.png\">$=0.06\\,\\mathrm{m^{3}}$，<br>物体的重力$G_{M}=\\rho _{M}gV_{M}=2.7\\times 10_{3}\\,\\mathrm{kg/m}_{3}\\times 10\\,\\mathrm{N/kg}\\times 0.06\\,\\mathrm{m^{3}}=1620\\,\\mathrm{N}$；<br>根据杠杆的平衡条件，$F_{A}\\times L_{OA}=F_{B}\\times L_{OB}$，<br>∵$F_{A}=G_{M}$，$L_{OA}$：$L_{OB}=2$：5，<br>∴$F_{B}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249437.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249438.png\">$=648\\,\\mathrm{N}$，<br>$\\eta$′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249439.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249440.png\">$=92\\%$．<br>答：（1）拉力$\\mathrm{F_{1}}$的大小为$300\\,\\mathrm{N}$；<br>（2）液体的密度为$1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>（3）物体M完全露出液体表面时，滑轮组的机械效率为92%．<br>分析：（1）用力$\\mathrm{F_{1}}$拉动绳自由端匀速竖直向下运动，该同学对地面的压强为独立站在地面时对地压强的一半，受力面积没变，那么压力当然就是人的重力的一半；<br>（2）从表格中可以读出物体完全浸没时，液体对容器底面的压强，再根据压强的公式可求出液体的密度；<br>（3）先根据拉力为$\\mathrm{F_{1}}$时滑轮组的机械效率，求出动滑轮的重力．再根据浮力的知识求出物体M的体积，进而求出其重力．再根据杠杆的平衡条件求出当物体完全露出液面时，作用在B点的拉力．最后根据机械效率的公式进行计算，可求出第二次机械效率的大小．<br>点评：此题的综合性较强，有滑轮组、有杠杆的平衡条件、有浮力公式的应用、有机械效率的计算、有液体内部压强的计算．能否将所学的原理与公式在题目中加以应用，关键还取决于能否对题意有一个正确的分析，因此，分析题意，明确这一装置的工作原理与过程，搞清各力之间的关系，才是真正的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示 支撑杠杆水平平衡的支架AOB随物体M在液体中能上下运动自动升降，物体M的密度为$2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，轻质杠杆$L_{OA}$：$L_{OB}=2$：5．某同学质量为$60\\,\\mathrm{kg}$，利用这个装置进行多次实验操作，并将实验数据记录于表格中（表格中$F_{\\text{浮}}$为物体所受的浮力、h为物块浸入液体的深度，P为液体对容器底部的压强），在各次操作过程中可认为杠杆始终保持水平．其中一次实验用力$\\mathrm{F_{1}}$拉动绳自由端匀速竖直向下运动，该同学对地面的压强为独立站在地面时对地压强的一半，滑轮组的机械效率$\\eta =90\\%$．已知，物体M浸没在液体中时，液体深度$1.8\\,\\mathrm{m}$（绳的重力、滑轮与轴的摩擦及液体对物体的阻力不计．$g=10\\,\\mathrm{N/kg}$）．\n$F_{\\text{浮}}/N$ | 100 | 200 | 300 | 400 | 500 | 600 | 600 | 600 | \n$h/m$ | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | \n$P/p_{a}$ | 16725 | 16975 | 17225 | 17425 | 17725 | 18000 | 18000 | 18000 | \n求：（1）拉力$\\mathrm{F_{1}}$的大小；\n（2）液体的密度；\n（3）物体M完全露出液体表面时，滑轮组的机械效率（百分号前面保留整数）．",
+  "answerText": "解：（1）人的重力$G_{\\text{人}}=m_{\\text{人}}\\,\\mathrm{g}=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，\n拉力是人的重力的一半，$F_{1}=$[图]$G_{\\text{人}}=$[图]$\\times 600\\,\\mathrm{N}=300\\,\\mathrm{N}$；\n（2）由表中最后三列数据可知，物体完全浸没时，液体对容器底面的压强为$P=18000\\,\\mathrm{Pa}$，\n由$p=\\rho _{\\text{液}}gh$得，$\\rho _{\\text{液}}=$[图]$=$[图]$=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）分析滑轮组可知，这是一个由2段绳子承担物重的滑轮组，设作用在C端的拉力为$F_{C}$，\n∵$\\eta =$[图]\n∴作用在C点的拉力$F_{C}=\\eta \\times nF_{1}=90\\%\\times 2\\times 300\\,\\mathrm{N}=540\\,\\mathrm{N}$；\n又∵$F_{1}=$[图]（$F_{C}+G_{\\text{动}}$）\n∴动滑轮的重力$G_{\\text{动}}=2\\,\\mathrm{F}_{1}-F_{C}=2\\times 300\\,\\mathrm{N}-540\\,\\mathrm{N}=60\\,\\mathrm{N}$；\n根据浮力的公式，当物体完全浸没时，\n物体的体积$V_{M}=$[图]$=$[图]$=0.06\\,\\mathrm{m^{3}}$，\n物体的重力$G_{M}=\\rho _{M}gV_{M}=2.7\\times 10_{3}\\,\\mathrm{kg/m}_{3}\\times 10\\,\\mathrm{N/kg}\\times 0.06\\,\\mathrm{m^{3}}=1620\\,\\mathrm{N}$；\n根据杠杆的平衡条件，$F_{A}\\times L_{OA}=F_{B}\\times L_{OB}$，\n∵$F_{A}=G_{M}$，$L_{OA}$：$L_{OB}=2$：5，\n∴$F_{B}=$[图]$=$[图]$=648\\,\\mathrm{N}$，\n$\\eta$′$=$[图]$=$[图]$=92\\%$．\n答：（1）拉力$\\mathrm{F_{1}}$的大小为$300\\,\\mathrm{N}$；\n（2）液体的密度为$1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n（3）物体M完全露出液体表面时，滑轮组的机械效率为92%．\n分析：（1）用力$\\mathrm{F_{1}}$拉动绳自由端匀速竖直向下运动，该同学对地面的压强为独立站在地面时对地压强的一半，受力面积没变，那么压力当然就是人的重力的一半；\n（2）从表格中可以读出物体完全浸没时，液体对容器底面的压强，再根据压强的公式可求出液体的密度；\n（3）先根据拉力为$\\mathrm{F_{1}}$时滑轮组的机械效率，求出动滑轮的重力．再根据浮力的知识求出物体M的体积，进而求出其重力．再根据杠杆的平衡条件求出当物体完全露出液面时，作用在B点的拉力．最后根据机械效率的公式进行计算，可求出第二次机械效率的大小．\n点评：此题的综合性较强，有滑轮组、有杠杆的平衡条件、有浮力公式的应用、有机械效率的计算、有液体内部压强的计算．能否将所学的原理与公式在题目中加以应用，关键还取决于能否对题意有一个正确的分析，因此，分析题意，明确这一装置的工作原理与过程，搞清各力之间的关系，才是真正的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/5286d24050605.png",
+      "local": "images/be/be0b6aa4c7c5bab494b972fcfe1a5a5f716496db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249433.png",
+      "local": "images/ec/ec126b86db79db048934f999194a4081e3597ec7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249434.png",
+      "local": "images/45/45b4b22a54a55630b57343f3fddadddb73d258c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249435.png",
+      "local": "images/94/9447fc791fec617fb288b88254733a9a3f89a365.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177119.png",
+      "local": "images/32/32b913dcd0e725215d5ad7a8c5e69776d95f2914.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249436.png",
+      "local": "images/49/497b46b7b57f97c2d13d95a4f2c446ab1d348f8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249437.png",
+      "local": "images/f4/f458205ade7d716484b4d5145e0b743aabce3d87.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249438.png",
+      "local": "images/d9/d923c7fd36916819ed50286b38f1cba5ebb4004c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249439.png",
+      "local": "images/e0/e0ed253aead8749ca8d4bc2af7c5436391b0f434.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249440.png",
+      "local": "images/b3/b326f9ac04bbbedbd9f5ec583d280b36b779ec32.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89c1653c4482e1f44f150838d229df72",
+  "textHash": "d0e27fa6d03144ee0ee8",
+  "crawledAt": "2026-12-12T08:54:41.799Z"
+}

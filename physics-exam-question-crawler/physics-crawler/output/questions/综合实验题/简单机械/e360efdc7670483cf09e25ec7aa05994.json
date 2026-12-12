@@ -1,0 +1,45 @@
+{
+  "id": "e360efdc7670483cf09e25ec7aa05994",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "简单机械",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008-2009学年吉林省长春市东北师大附中九年级（上）第四次月考物理试卷（解析版）",
+  "year": "2008",
+  "province": "吉林",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "小强在测滑轮组的机械效率时，记录了如下的实验数据：（不计绳重和摩擦）<br><table><tbody><tr><td>滑轮组组成</td><td>钩码重$G/N$</td><td>钩码升高的高度$h/m$</td><td>动滑轮重$G/N$</td><td>绳子自由端移动距离$s/m$</td></tr><tr><td>一个定滑轮<br>一个动滑轮</td><td>2</td><td>0.1</td><td>0.5</td><td>0.2</td></tr></tbody></table>（1）根据上表的数据可以计算出滑轮组的机械效率为______．<br>（2）请帮助小强在如图中画出该滑轮组的绕线方式．<br>（3）当动滑轮重为______N时，使用该滑轮组提起$2\\,\\mathrm{N}$重的钩码刚好不省力．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>滑轮组的机械效率是有用功与总功之比．在此题中有用功是克服物体的重力做的功，总功是拉力做的功，即有用功与总功之和．<br><em>解答：</em>解：（1）$W_{\\text{有用}}=Gh=2\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.2\\,\\mathrm{J}$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_DA/images0.png\"><br>额外功为：$W_{\\text{额}}=G_{\\text{动}}\\,\\mathrm{h}=0.5\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.05\\,\\mathrm{J}$<br>则$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}=0.2\\,\\mathrm{J}+0.05\\,\\mathrm{J}=0.25\\,\\mathrm{J}$<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_DA/0.png\"><br>故答案为：80%．<br>（2）由绳端移动距离与物体上升高度的关系，可知此滑轮组由2段绳子承担物重，所以要从定滑轮绕起．<br>（3）因为此滑轮组由两端绳子承担物重，F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_DA/1.png\">（$G_{\\text{物}}+G_{\\text{动}}$），所以当动滑轮重力与物体重力相等时，刚好不省力．<br>故答案为：$2\\,\\mathrm{N}$．<br><em>点评：</em>此题主要考查了滑轮组机械效率的求法，以及滑轮组的组装．同时也考查了滑轮组的省力情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小强在测滑轮组的机械效率时，记录了如下的实验数据：（不计绳重和摩擦）\n滑轮组组成 | 钩码重$G/N$ | 钩码升高的高度$h/m$ | 动滑轮重$G/N$ | 绳子自由端移动距离$s/m$ | \n一个定滑轮\n一个动滑轮 | 2 | 0.1 | 0.5 | 0.2 | \n（1）根据上表的数据可以计算出滑轮组的机械效率为______．\n（2）请帮助小强在如图中画出该滑轮组的绕线方式．\n（3）当动滑轮重为______N时，使用该滑轮组提起$2\\,\\mathrm{N}$重的钩码刚好不省力．\n[图]",
+  "answerText": "分析：滑轮组的机械效率是有用功与总功之比．在此题中有用功是克服物体的重力做的功，总功是拉力做的功，即有用功与总功之和．\n解答：解：（1）$W_{\\text{有用}}=Gh=2\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.2\\,\\mathrm{J}$[图]\n额外功为：$W_{\\text{额}}=G_{\\text{动}}\\,\\mathrm{h}=0.5\\,\\mathrm{N}\\times 0.1\\,\\mathrm{m}=0.05\\,\\mathrm{J}$\n则$W_{\\text{总}}=W_{\\text{有用}}+W_{\\text{额}}=0.2\\,\\mathrm{J}+0.05\\,\\mathrm{J}=0.25\\,\\mathrm{J}$\n$\\eta =$[图]\n故答案为：80%．\n（2）由绳端移动距离与物体上升高度的关系，可知此滑轮组由2段绳子承担物重，所以要从定滑轮绕起．\n（3）因为此滑轮组由两端绳子承担物重，F=[图]（$G_{\\text{物}}+G_{\\text{动}}$），所以当动滑轮重力与物体重力相等时，刚好不省力．\n故答案为：$2\\,\\mathrm{N}$．\n点评：此题主要考查了滑轮组机械效率的求法，以及滑轮组的组装．同时也考查了滑轮组的省力情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_ST/images0.png",
+      "local": "images/72/72a38db01db00979ad8469dc9158eed267a00b17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_DA/images0.png",
+      "local": "images/46/468b1670d3d7a57a8f165598aa9ceda3fc4c6966.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_DA/0.png",
+      "local": "images/e2/e2e225b8d33d5ec806edb8fc01b6af5e673b9bda.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104175431127350471/SYS201311041754311273504015_DA/1.png",
+      "local": "images/2a/2a00e43b5d41afdcd95ba7d11d3f8e19ac1d8417.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e360efdc7670483cf09e25ec7aa05994",
+  "textHash": "8581950d8d15a2a269b5",
+  "crawledAt": "2026-12-12T08:52:46.277Z"
+}

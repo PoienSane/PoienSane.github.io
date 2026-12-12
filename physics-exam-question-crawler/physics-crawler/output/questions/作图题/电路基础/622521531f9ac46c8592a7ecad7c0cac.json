@@ -1,0 +1,37 @@
+{
+  "id": "622521531f9ac46c8592a7ecad7c0cac",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "18．请你根据图甲电路图，在图乙中连接好实物电路．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201612/141/856ffbc3.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 根据电路图连接实物图时，可以根据电流流向法进行连接，先从电源的正极出发依次串联电路元件最多的支路，再把并联的部分并联到相应的位置即可．</p><p><b>解答</b> 解：<br>根据电流流向法，先从正极出发依次串联开关$\\mathrm{S_{1}}$、开关$\\mathrm{S_{2}}$、灯泡$\\mathrm{L_{2}}$回到电源负极，然后将灯泡$\\mathrm{L_{1}}$并联在开关$\\mathrm{S_{2}}$和灯泡$\\mathrm{L_{2}}$的两端，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201612/167/e4b0dabd.png\">．</p><p><b>点评</b> 本题考查了根据电路图连接实物图以及根据要求连接实物图，实物连接图的关键在于看懂电路图，在连接过程中，注意各元件的次序，导线不能交叉．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "18．请你根据图甲电路图，在图乙中连接好实物电路．\n[图]",
+  "answerText": "分析 根据电路图连接实物图时，可以根据电流流向法进行连接，先从电源的正极出发依次串联电路元件最多的支路，再把并联的部分并联到相应的位置即可．\n解答 解：\n根据电流流向法，先从正极出发依次串联开关$\\mathrm{S_{1}}$、开关$\\mathrm{S_{2}}$、灯泡$\\mathrm{L_{2}}$回到电源负极，然后将灯泡$\\mathrm{L_{1}}$并联在开关$\\mathrm{S_{2}}$和灯泡$\\mathrm{L_{2}}$的两端，如下图所示：\n[图]．\n点评 本题考查了根据电路图连接实物图以及根据要求连接实物图，实物连接图的关键在于看懂电路图，在连接过程中，注意各元件的次序，导线不能交叉．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201612/141/856ffbc3.png",
+      "local": "images/3e/3e6aeb41d549155bdd086f4381be027b0a0625c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201612/167/e4b0dabd.png",
+      "local": "images/34/34e09a81cc7fcd3166ada44795d67ecf60890706.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "作图题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_622521531f9ac46c8592a7ecad7c0cac",
+  "textHash": "3eea9425a692f302b14a",
+  "crawledAt": "2026-12-12T09:28:31.019Z"
+}

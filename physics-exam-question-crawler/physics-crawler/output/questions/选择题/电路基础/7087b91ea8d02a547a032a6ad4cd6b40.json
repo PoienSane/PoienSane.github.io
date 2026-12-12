@@ -1,0 +1,41 @@
+{
+  "id": "7087b91ea8d02a547a032a6ad4cd6b40",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示电路，电源电压保持不变，闭合开关S，当滑动变阻器的滑片P从右端滑到左端的过程中，R1、R2的I﹣U关系图象如图乙所示．则下列判断正确的是 </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819203842354668_ST/SYS201906090819203842354668_ST.001.png\" width=\"352\" height=\"170\"></p><p>A. 图线A是电阻R1的I﹣U关系图象</p><p>B. 电源电压为$18\\,\\mathrm{V}$</p><p>C. R1的阻值是$15\\,\\mathrm{\\Omega }$</p><p>D. 滑动变阻器R2的最大阻值为$30\\,\\mathrm{\\Omega }$</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>由电路图可知，R1与R2串联，电压表V1测R1两端的电压，V2测R2两端的电压，电流表测电路中的电流．</p><p>（1）根据电压变化的范围进行判断，定值电阻两端电压不会等于零；<br>（2）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，电阻R1的功率最小，根据图象读出电路中的最小电流和两电阻两端的电压，根据串联电路的电压特点求出电源的电压，根据欧姆定律求出R1的阻值和滑动变阻器的最大阻值．</p><p>A. 当滑动变阻器接入电路中的电阻为0时,电路中的电流最大,R1两端的电压最大,R2两端的电压为0,由图象可知,A为滑动变阻器R2的UI关系图象,B为电阻R1的UI图象，故A错误；</p><p>B. 当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，由UI图象可知,电路中的最小电流I＝$0.2\\,\\mathrm{A},R1$两端的电压U1＝$4\\,\\mathrm{V},R2$两端的电压U2＝$14\\,\\mathrm{V}$，因串联电路中总电压等于各分电压之和,所以,电源电压：U＝U1+U2＝$14\\,\\mathrm{V}+4\\,\\mathrm{V}$＝$18\\,\\mathrm{V}$，故B正确；</p><p>C. 由图乙中的B线(R1的IU)可知,当R1两端电压为$4\\,\\mathrm{V}$时,通过的电流为$0.2\\,\\mathrm{A}$,则R1的电阻：R1＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819203842354668_DA/SYS201906090819203842354668_DA.001.png\" width=\"58\" height=\"38\" class=\"math-img\">＝$20\\,\\mathrm{\\Omega }$，故C错误；</p><p>D. 由图甲可知,当R2接入电路中的电阻最大时,电路中的电流最小,由图乙中的A线(R2的IU)可知,通过R2的最小电流为$0.2\\,\\mathrm{A}$,此时R2两端电压为$14\\,\\mathrm{V}$时,则R2的电阻：R2＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819203842354668_DA/SYS201906090819203842354668_DA.002.png\" width=\"58\" height=\"38\" class=\"math-img\">＝$70\\,\\mathrm{\\Omega }$；故D错误。</p><p>故选B.</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示电路，电源电压保持不变，闭合开关S，当滑动变阻器的滑片P从右端滑到左端的过程中，R1、R2的I﹣U关系图象如图乙所示．则下列判断正确的是 \n[图]\nA. 图线A是电阻R1的I﹣U关系图象\nB. 电源电压为$18\\,\\mathrm{V}$\nC. R1的阻值是$15\\,\\mathrm{\\Omega }$\nD. 滑动变阻器R2的最大阻值为$30\\,\\mathrm{\\Omega }$",
+  "answerText": "B 【解析】\n由电路图可知，R1与R2串联，电压表V1测R1两端的电压，V2测R2两端的电压，电流表测电路中的电流．\n（1）根据电压变化的范围进行判断，定值电阻两端电压不会等于零；\n（2）当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，电阻R1的功率最小，根据图象读出电路中的最小电流和两电阻两端的电压，根据串联电路的电压特点求出电源的电压，根据欧姆定律求出R1的阻值和滑动变阻器的最大阻值．\nA. 当滑动变阻器接入电路中的电阻为0时,电路中的电流最大,R1两端的电压最大,R2两端的电压为0,由图象可知,A为滑动变阻器R2的UI关系图象,B为电阻R1的UI图象，故A错误；\nB. 当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，由UI图象可知,电路中的最小电流I＝$0.2\\,\\mathrm{A},R1$两端的电压U1＝$4\\,\\mathrm{V},R2$两端的电压U2＝$14\\,\\mathrm{V}$，因串联电路中总电压等于各分电压之和,所以,电源电压：U＝U1+U2＝$14\\,\\mathrm{V}+4\\,\\mathrm{V}$＝$18\\,\\mathrm{V}$，故B正确；\nC. 由图乙中的B线(R1的IU)可知,当R1两端电压为$4\\,\\mathrm{V}$时,通过的电流为$0.2\\,\\mathrm{A}$,则R1的电阻：R1＝[图]＝$20\\,\\mathrm{\\Omega }$，故C错误；\nD. 由图甲可知,当R2接入电路中的电阻最大时,电路中的电流最小,由图乙中的A线(R2的IU)可知,通过R2的最小电流为$0.2\\,\\mathrm{A}$,此时R2两端电压为$14\\,\\mathrm{V}$时,则R2的电阻：R2＝[图]＝$70\\,\\mathrm{\\Omega }$；故D错误。\n故选B.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819203842354668_ST/SYS201906090819203842354668_ST.001.png",
+      "local": "images/74/74cd252823661a291e4e67a092b0d498bbbc8164.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819203842354668_DA/SYS201906090819203842354668_DA.001.png",
+      "local": "images/9a/9adb2cfb6a5e2e7e4b31a15bc5bf87a77db47a75.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/06/09/08/5d44545e/SYS201906090819203842354668_DA/SYS201906090819203842354668_DA.002.png",
+      "local": "images/4a/4ae9c24681bd1ba28471c007b42fb7b22c5e8a51.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7087b91ea8d02a547a032a6ad4cd6b40",
+  "textHash": "c556e169a23d3728a4fc",
+  "crawledAt": "2026-12-12T09:29:42.835Z"
+}

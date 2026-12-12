@@ -1,0 +1,57 @@
+{
+  "id": "4f14b6a91662ee5beb0817e14e4d3731",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>运用知识解决问题：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_ST/SYS201906020826521374498178_ST.001.png\" width=\"521\" height=\"133\"></p><p>（1）小明家正在吃火锅，用电功率很大，突然断电了，这是为什么？</p><p>答：根据公式________，当用电器的________过大时，电路中的电流过大．保险丝发热，温度过高，保险丝就熔化断掉，断开电路，起到保护电路的作用． </p><p>（2）小雨连接了如图1电路，请在如图2方框内画出它的电路图．</p><p>（______） </p><p>（3）将两个电阻$R1=4\\,\\mathrm{\\Omega }$、$R2=8\\,\\mathrm{\\Omega }$，将它们串联接入电路中，接到$6\\,\\mathrm{V}$电源上，则R2消耗的电功率是多大_____？</p>",
+  "options": [],
+  "answer": "I=<img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.001.png\" width=\"10\" height=\"33\" class=\"math-img\"> 总功率 <img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.002.png\" width=\"144\" height=\"133\"> $2\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>（1）家庭电路电流过大的原因：电路短路或用电器总功率过大；</p><p>（2）分析实物图可知：两灯泡并联，开关S1控制整个电路，开关S2控制灯泡L2；</p><p>（3）利用欧姆定律求出串联电路的电流，再利用公式P＝I2R求出R2消耗的电功率．</p><p>(1)根据公式I＝<img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.003.png\" width=\"10\" height=\"33\" class=\"math-img\">，当用电器的总功率过大时，电路中的电流过大。保险丝发热，温度过高，保险丝就熔化断掉，断开电路，起到保护电路的作用；</p><p>(2)从正极开始依次连接开关S1、S2、灯泡L2，回到负极，再把灯泡L1并联在L2两端，开关S1控制干路，如图： <img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.004.png\" width=\"144\" height=\"133\"></p><p>(3)电路电流I＝<img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.005.png\" width=\"109\" height=\"35\" class=\"math-img\">＝$0.5\\,\\mathrm{A}$，</p><p>R2消耗的电功率P＝<img src=\"https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.006.png\" width=\"32\" height=\"26\" class=\"math-img\">＝($0.5\\,\\mathrm{A})2\\times 8\\,\\mathrm{\\Omega }$＝$2\\,\\mathrm{W}$.</p>",
+  "answerIsImage": false,
+  "stemText": "运用知识解决问题：\n[图]\n（1）小明家正在吃火锅，用电功率很大，突然断电了，这是为什么？\n答：根据公式________，当用电器的________过大时，电路中的电流过大．保险丝发热，温度过高，保险丝就熔化断掉，断开电路，起到保护电路的作用． \n（2）小雨连接了如图1电路，请在如图2方框内画出它的电路图．\n（______） \n（3）将两个电阻$R1=4\\,\\mathrm{\\Omega }$、$R2=8\\,\\mathrm{\\Omega }$，将它们串联接入电路中，接到$6\\,\\mathrm{V}$电源上，则R2消耗的电功率是多大_____？",
+  "answerText": "I=[图] 总功率 [图] $2\\,\\mathrm{W}$ 【解析】\n（1）家庭电路电流过大的原因：电路短路或用电器总功率过大；\n（2）分析实物图可知：两灯泡并联，开关S1控制整个电路，开关S2控制灯泡L2；\n（3）利用欧姆定律求出串联电路的电流，再利用公式P＝I2R求出R2消耗的电功率．\n(1)根据公式I＝[图]，当用电器的总功率过大时，电路中的电流过大。保险丝发热，温度过高，保险丝就熔化断掉，断开电路，起到保护电路的作用；\n(2)从正极开始依次连接开关S1、S2、灯泡L2，回到负极，再把灯泡L1并联在L2两端，开关S1控制干路，如图： [图]\n(3)电路电流I＝[图]＝$0.5\\,\\mathrm{A}$，\nR2消耗的电功率P＝[图]＝($0.5\\,\\mathrm{A})2\\times 8\\,\\mathrm{\\Omega }$＝$2\\,\\mathrm{W}$.",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_ST/SYS201906020826521374498178_ST.001.png",
+      "local": "images/52/529db47c63aa10d4d8fe6cf515f62fd45d7f8532.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.001.png",
+      "local": "images/ee/eea93426b417f2314a4c7edb1413dfa147a51596.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.002.png",
+      "local": "images/3b/3b19410adb6273587755406b52a18544127574ae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.003.png",
+      "local": "images/7b/7be778cef3f2d30207b2776c2571306cc6dbbaf8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.004.png",
+      "local": "images/e2/e265771d08abb2ca2f78f75c1b02009d760eb717.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.005.png",
+      "local": "images/49/49d3830504dac630d9d6a7500734042c5691d0bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/02/08/ddc81276/SYS201906020826521374498178_DA/SYS201906020826521374498178_DA.006.png",
+      "local": "images/04/04871a1cb4dd85dfeb2bd594fd2ba2a1e847b353.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4f14b6a91662ee5beb0817e14e4d3731",
+  "textHash": "dee0a5868d477f529918",
+  "crawledAt": "2026-12-12T08:58:28.884Z"
+}

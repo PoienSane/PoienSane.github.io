@@ -1,0 +1,61 @@
+{
+  "id": "8306a9f05e32739cc8c84f360d0b8d01",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一电阻的两端加上$6\\,\\mathrm{V}$的电压时，测得通过它的电流是$0.5\\,\\mathrm{A}$，则它的电阻是________$\\Omega$，若再将它与另一阻值是$8\\,\\mathrm{\\Omega }$的电阻并联，则并联后的总电阻为________$\\Omega$．</p>",
+  "options": [],
+  "answer": "12 4.8",
+  "analysis": "分析：知道电阻两端的电压和通过的电流，利用欧姆定律求电阻阻值；再利用并联电阻的关系求并联后总电阻．<br>解答：∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>∴R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19022.png\">$=12\\,\\mathrm{\\Omega }$；<br>由题知，R与R′$=8\\,\\mathrm{\\Omega }$的电阻并联，<br>∵<img src=\"https://thumb.zyjl.cn/pic5/latex/179110.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58382.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/208348.png\">，<br>∴$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/354351.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/354352.png\">$=4.8\\,\\mathrm{\\Omega }$．<br>故答案为：12，4.8．<br>点评：本题考查了学生对欧姆定律、并联电阻关系的掌握和运用，能从<img src=\"https://thumb.zyjl.cn/pic5/latex/179110.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58382.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/208348.png\">得出$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/354351.png\">是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "一电阻的两端加上$6\\,\\mathrm{V}$的电压时，测得通过它的电流是$0.5\\,\\mathrm{A}$，则它的电阻是________$\\Omega$，若再将它与另一阻值是$8\\,\\mathrm{\\Omega }$的电阻并联，则并联后的总电阻为________$\\Omega$．",
+  "answerText": "12 4.8 分析：知道电阻两端的电压和通过的电流，利用欧姆定律求电阻阻值；再利用并联电阻的关系求并联后总电阻．\n解答：∵I=[图]，\n∴R=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n由题知，R与R′$=8\\,\\mathrm{\\Omega }$的电阻并联，\n∵[图]$=$[图]+[图]，\n∴$R_{\\text{并}}=$[图]$=$[图]$=4.8\\,\\mathrm{\\Omega }$．\n故答案为：12，4.8．\n点评：本题考查了学生对欧姆定律、并联电阻关系的掌握和运用，能从[图]$=$[图]+[图]得出$R_{\\text{并}}=$[图]是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19022.png",
+      "local": "images/5c/5c94dcec2d441268200979fec07fc697e53b3314.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/179110.png",
+      "local": "images/ff/ffb0b5ad62ace4823460344087fba261765045bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58382.png",
+      "local": "images/fb/fb5f2543c01c2efb17c7ae3b85adaff451f321e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208348.png",
+      "local": "images/dc/dc475a2e057a78651a786f0bd312278119011775.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/354351.png",
+      "local": "images/49/499c34985a326f78dcf490b061bd79415bea98d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/354352.png",
+      "local": "images/8d/8d67ad0847ddecef21682710e4fed2fda9c16b22.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8306a9f05e32739cc8c84f360d0b8d01",
+  "textHash": "8f5d8c10c88befde5917",
+  "crawledAt": "2026-12-12T09:49:16.245Z"
+}

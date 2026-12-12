@@ -1,0 +1,49 @@
+{
+  "id": "78dadb7ef5225f1bacafc19a4fffcbfa",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012-2013学年福建省南平市建瓯二中九年级（上）期中物理试卷（解析版）",
+  "year": "2012",
+  "province": "福建",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如表是小强家里的中华牌电热水器的技术参数表，根据表中的参数完成下列计算．<br>（1）该热水器正常工作时的电流是多大？<br>（2）该热水器的电阻是多大？<br>（3）该热水器正常工作$1\\,\\mathrm{h}$消耗的电能是多少？<br>（4）某天测得该热水器工作时的实际电流是$8\\,\\mathrm{A}$，试求此时热水器的实际电功率是多大？<br><table><tbody><tr><td>型号</td><td>XCD50A</td></tr><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>额定功率</td><td>$2.2\\,\\mathrm{kW}$</td></tr><tr><td>温度设定范围</td><td>35-85摄氏度</td></tr><tr><td>内胆压力</td><td>0.6Mpa</td></tr><tr><td>容量</td><td>$50\\,\\mathrm{L}$</td></tr><tr><td>加热方式</td><td>电加热管</td></tr><tr><td>整机外形尺寸</td><td>$930*480\\,\\mathrm{mm}$</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>由热水器铭牌可知，热水器的额定电压是$220\\,\\mathrm{V}$，额定功率是$2.2\\,\\mathrm{kW}$，<br>（1）由$P=UI$的变形公式可以求出热水器正常工作时的电流；<br>（2）由欧姆定律可以求出热水器的电阻；<br>（3）由$W=Pt$可以求出热水器消耗的电能；<br>（4）由$P=I^{2}R$可以求出热水器的实际功率．<br><em>解答：</em>解：（1）∵$P=UI$，<br>∴正常工作时的电流I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/1.png\">$=10\\,\\mathrm{A}$；<br>（2）∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/2.png\">，<br>∴热水器电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/4.png\">$=22\\,\\mathrm{\\Omega }$；<br>（3）正常工作$t=1\\,\\mathrm{h}$消耗的电能：<br>$W=Pt=2.2\\,\\mathrm{kW}\\times 1\\,\\mathrm{h}=2.2\\,\\mathrm{kW}$?h；<br>（4）热水器的实际功率：<br>$P_{\\text{实}}=I^{2}R=$（$8\\,\\mathrm{A}$）$^{2}\\times 22\\,\\mathrm{\\Omega }=1408\\,\\mathrm{W}$；<br>答：（1）该热水器正常工作时的电流是$10\\,\\mathrm{A}$．<br>（2）该热水器的电阻是$22\\,\\mathrm{\\Omega }$．<br>（3）该热水器正常工作$1\\,\\mathrm{h}$消耗的电能是$2.2\\,\\mathrm{kW}$?h．<br>（4）热水器的实际电功率$1408\\,\\mathrm{W}$．<br><em>点评：</em>本题涉及的问题虽然较多，但难度不大，熟练掌握并灵活应用电功率公式及其变形公式、欧姆定律即可正确解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如表是小强家里的中华牌电热水器的技术参数表，根据表中的参数完成下列计算．\n（1）该热水器正常工作时的电流是多大？\n（2）该热水器的电阻是多大？\n（3）该热水器正常工作$1\\,\\mathrm{h}$消耗的电能是多少？\n（4）某天测得该热水器工作时的实际电流是$8\\,\\mathrm{A}$，试求此时热水器的实际电功率是多大？\n型号 | XCD50A | \n额定电压 | $220\\,\\mathrm{V}$ | \n额定功率 | $2.2\\,\\mathrm{kW}$ | \n温度设定范围 | 35-85摄氏度 | \n内胆压力 | 0.6Mpa | \n容量 | $50\\,\\mathrm{L}$ | \n加热方式 | 电加热管 | \n整机外形尺寸 | $930*480\\,\\mathrm{mm}$ |",
+  "answerText": "分析：由热水器铭牌可知，热水器的额定电压是$220\\,\\mathrm{V}$，额定功率是$2.2\\,\\mathrm{kW}$，\n（1）由$P=UI$的变形公式可以求出热水器正常工作时的电流；\n（2）由欧姆定律可以求出热水器的电阻；\n（3）由$W=Pt$可以求出热水器消耗的电能；\n（4）由$P=I^{2}R$可以求出热水器的实际功率．\n解答：解：（1）∵$P=UI$，\n∴正常工作时的电流I=[图]$=$[图]$=10\\,\\mathrm{A}$；\n（2）∵I=[图]，\n∴热水器电阻R=[图]$=$[图]$=22\\,\\mathrm{\\Omega }$；\n（3）正常工作$t=1\\,\\mathrm{h}$消耗的电能：\n$W=Pt=2.2\\,\\mathrm{kW}\\times 1\\,\\mathrm{h}=2.2\\,\\mathrm{kW}$?h；\n（4）热水器的实际功率：\n$P_{\\text{实}}=I^{2}R=$（$8\\,\\mathrm{A}$）$^{2}\\times 22\\,\\mathrm{\\Omega }=1408\\,\\mathrm{W}$；\n答：（1）该热水器正常工作时的电流是$10\\,\\mathrm{A}$．\n（2）该热水器的电阻是$22\\,\\mathrm{\\Omega }$．\n（3）该热水器正常工作$1\\,\\mathrm{h}$消耗的电能是$2.2\\,\\mathrm{kW}$?h．\n（4）热水器的实际电功率$1408\\,\\mathrm{W}$．\n点评：本题涉及的问题虽然较多，但难度不大，熟练掌握并灵活应用电功率公式及其变形公式、欧姆定律即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/0.png",
+      "local": "images/1b/1b42f25b6b0a3c223d22f9f47e3b2d74172adadb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/1.png",
+      "local": "images/e3/e33ceb93c2fddfa9a2aa06b2fd124e1ee62afbdc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/2.png",
+      "local": "images/b4/b4cc54c5f60087ad81455af93cd222061401203d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/3.png",
+      "local": "images/23/2380a28f19ab3d6b942e8e795560146a990222f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181950502946492/SYS201311041819505029464036_DA/4.png",
+      "local": "images/6e/6e4cea39621f809e6daf618e810e9e620c83b154.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_78dadb7ef5225f1bacafc19a4fffcbfa",
+  "textHash": "44588d2c2e314660171b",
+  "crawledAt": "2026-12-12T09:16:40.200Z"
+}

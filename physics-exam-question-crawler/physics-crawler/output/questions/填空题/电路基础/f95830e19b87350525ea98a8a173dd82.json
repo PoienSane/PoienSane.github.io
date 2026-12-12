@@ -1,0 +1,53 @@
+{
+  "id": "f95830e19b87350525ea98a8a173dd82",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年广东省东莞市中考物理模拟试卷（一）（解析版）",
+  "year": "2012",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压为$6\\,\\mathrm{V}$，$\\mathrm{R_{1}}$阻值为$10\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$阻值为$20\\,\\mathrm{\\Omega }$．闭合开关，$\\mathrm{R_{1}}$两端的电压为<u> </u>V，电流表的示数为<u> </u>A．通电$30\\,\\mathrm{s}_{\\text{电阻}}R_{1}$产生的热量为<u> </u>J．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$是并联的．电流表测的是干路中的电流．已知电源电压，根据并联电路电压相等即可求出$\\mathrm{R_{1}}$两端的电压；由欧姆定律可求出两个电阻的电流，然后根据并联电流干路电流等于各支路电流之和，求出干路中的电流．根据焦耳定律可求出电流通过电阻$\\mathrm{R_{1}}$产生的热量．<br><em>解答：</em>解：因为$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$，电源电压为$6\\,\\mathrm{V}$，所以$\\mathrm{R_{1}}$两端的电压等于电源电压，即$6\\,\\mathrm{V}$；<br>由欧姆定律可得：$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/1.png\">$=0.6\\,\\mathrm{A}$，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/3.png\">$=0.3\\,\\mathrm{A}$，$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+0.3\\,\\mathrm{A}=0.9\\,\\mathrm{A}$．<br>通电$30\\,\\mathrm{s}_{\\text{电阻}}R_{1}$产生的热量：Q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/4.png\">$R_{1}\\,\\mathrm{t}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }\\times 30\\,\\mathrm{s}=108\\,\\mathrm{J}$．<br>故答案为：6；0.9；108．<br><em>点评：</em>本题考查了串并联电路的识别、欧姆定律和焦耳定律的相关知识，解此类题的关键是搞清电路的连接情况以及电流表的测量对象．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压为$6\\,\\mathrm{V}$，$\\mathrm{R_{1}}$阻值为$10\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$阻值为$20\\,\\mathrm{\\Omega }$．闭合开关，$\\mathrm{R_{1}}$两端的电压为 V，电流表的示数为 A．通电$30\\,\\mathrm{s}_{\\text{电阻}}R_{1}$产生的热量为 J．\n[图]",
+  "answerText": "分析：由图可知，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$是并联的．电流表测的是干路中的电流．已知电源电压，根据并联电路电压相等即可求出$\\mathrm{R_{1}}$两端的电压；由欧姆定律可求出两个电阻的电流，然后根据并联电流干路电流等于各支路电流之和，求出干路中的电流．根据焦耳定律可求出电流通过电阻$\\mathrm{R_{1}}$产生的热量．\n解答：解：因为$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$，电源电压为$6\\,\\mathrm{V}$，所以$\\mathrm{R_{1}}$两端的电压等于电源电压，即$6\\,\\mathrm{V}$；\n由欧姆定律可得：$I_{1}=$[图]$=$[图]$=0.6\\,\\mathrm{A}$，$I_{2}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$，$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+0.3\\,\\mathrm{A}=0.9\\,\\mathrm{A}$．\n通电$30\\,\\mathrm{s}_{\\text{电阻}}R_{1}$产生的热量：Q=[图]$R_{1}\\,\\mathrm{t}=$（$0.6\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }\\times 30\\,\\mathrm{s}=108\\,\\mathrm{J}$．\n故答案为：6；0.9；108．\n点评：本题考查了串并联电路的识别、欧姆定律和焦耳定律的相关知识，解此类题的关键是搞清电路的连接情况以及电流表的测量对象．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_ST/images0.png",
+      "local": "images/b4/b43bedd9c271b0070557498d19864492011a36f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/0.png",
+      "local": "images/f2/f2b37ce343503b060f1e9637eb17b5400d8d063b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/1.png",
+      "local": "images/28/288335ba8514c3fb7c0329d96f3e56eb0333a439.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/2.png",
+      "local": "images/88/888b70005756c1d6cc50004bcceb9a6aa78bd1e9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/3.png",
+      "local": "images/3a/3ad4859c3128546602186a5651417af2885781cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409282749987499/SYS201310240928274998749013_DA/4.png",
+      "local": "images/42/421099ae2259aeae1bac650978a22b0e8e9a2f1a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f95830e19b87350525ea98a8a173dd82",
+  "textHash": "e3aa78016a40803c4bae",
+  "crawledAt": "2026-12-12T10:01:12.055Z"
+}

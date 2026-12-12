@@ -1,0 +1,69 @@
+{
+  "id": "389367f90a2cb8910ea6dcd345dbcc58",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某课外活动小组需要对两只定值电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和一个滑动变阻器$\\mathrm{R_{3}}$的电阻进行测量，将这些元件连成如下图所示的电路。闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，将滑动变阻器的阻值调到最大时，电流表的读数为$0.2\\,\\mathrm{A}$，电压表的示数为$2\\,\\mathrm{V}$；若将$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到0时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.9\\,\\mathrm{A}$。（6分）<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/17/6/fw0i21.png\"><br>求：（1）$\\mathrm{R_{1}}$的阻值是多少？ （2）滑动变阻器的最大阻值$\\mathrm{R_{3}}$是多少？ （3）$\\mathrm{R_{2}}$的阻值是多少？</p>",
+  "options": [],
+  "answer": "<i>（1）$10\\,\\mathrm{\\Omega }$ （2）$20\\,\\mathrm{\\Omega }$ （3）$20\\,\\mathrm{\\Omega }$</i></p> <p>解析<i>试题分析：（1）当闭合<img src=\"https://thumb.zyjl.cn/pic5/tikupic/6c/2/l2ptk2.png\">，断开<img src=\"https://thumb.zyjl.cn/pic5/tikupic/ee/1/d9smd1.png\">时，电压表测的是电阻$\\mathrm{R_{1}}$两端的电压，电流表测的是通过电阻$\\mathrm{R_{1}}$的电流，根据欧姆定律的变形公式可知，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/fb/b/1fq3p4.png\">（2）若将$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到零时，电压表的示数是$6\\,\\mathrm{V}$，此时电压表示数等于电源电压，由电路图可见闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$时，滑动变阻器与定值电阻$\\mathrm{R_{1}}$是串联的，所以滑动变阻器两端的电压为<img src=\"https://thumb.zyjl.cn/pic5/tikupic/b4/d/1odtk3.png\">，根据欧姆定律的变形公式可知滑动变阻器的最大阻值为<img src=\"https://thumb.zyjl.cn/pic5/tikupic/b1/2/1fcxx2.png\">（3）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到零时，电压表示数是$6\\,\\mathrm{V}$，电流表示数是$0.9\\,\\mathrm{A}$；此时通过$\\mathrm{R_{1}}$的电流<img src=\"https://thumb.zyjl.cn/pic5/tikupic/19/6/1iolm3.png\">所以通过<img src=\"https://thumb.zyjl.cn/pic5/tikupic/f1/e5/f12e5debd820ba5d253ac8579b39eeea.png\">的电流为<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d9/8/gswoy.png\">由欧姆定律得<img src=\"https://thumb.zyjl.cn/pic5/tikupic/a5/e/is69a.png\"><br>考点：题文信息获取，动态（开关）电路分析，欧姆定律应用，滑动变阻器使用，并联电路电流规律。</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某课外活动小组需要对两只定值电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和一个滑动变阻器$\\mathrm{R_{3}}$的电阻进行测量，将这些元件连成如下图所示的电路。闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，将滑动变阻器的阻值调到最大时，电流表的读数为$0.2\\,\\mathrm{A}$，电压表的示数为$2\\,\\mathrm{V}$；若将$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到0时，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.9\\,\\mathrm{A}$。（6分）\n[图]\n求：（1）$\\mathrm{R_{1}}$的阻值是多少？ （2）滑动变阻器的最大阻值$\\mathrm{R_{3}}$是多少？ （3）$\\mathrm{R_{2}}$的阻值是多少？",
+  "answerText": "（1）$10\\,\\mathrm{\\Omega }$ （2）$20\\,\\mathrm{\\Omega }$ （3）$20\\,\\mathrm{\\Omega }$\n 解析试题分析：（1）当闭合[图]，断开[图]时，电压表测的是电阻$\\mathrm{R_{1}}$两端的电压，电流表测的是通过电阻$\\mathrm{R_{1}}$的电流，根据欧姆定律的变形公式可知，[图]（2）若将$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到零时，电压表的示数是$6\\,\\mathrm{V}$，此时电压表示数等于电源电压，由电路图可见闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$时，滑动变阻器与定值电阻$\\mathrm{R_{1}}$是串联的，所以滑动变阻器两端的电压为[图]，根据欧姆定律的变形公式可知滑动变阻器的最大阻值为[图]（3）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合，将滑动变阻器的阻值调到零时，电压表示数是$6\\,\\mathrm{V}$，电流表示数是$0.9\\,\\mathrm{A}$；此时通过$\\mathrm{R_{1}}$的电流[图]所以通过[图]的电流为[图]由欧姆定律得[图]\n考点：题文信息获取，动态（开关）电路分析，欧姆定律应用，滑动变阻器使用，并联电路电流规律。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/17/6/fw0i21.png",
+      "local": "images/1b/1bb5778967c26bb466d4f6a26527caa6d61a2ce4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/6c/2/l2ptk2.png",
+      "local": "images/45/45bf0355588d524a30c96aca8bb649c193672763.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ee/1/d9smd1.png",
+      "local": "images/19/19ab8b9ba454571fbaa7ef4220be154bb12c7346.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/fb/b/1fq3p4.png",
+      "local": "images/40/40600cbf3fdf2e72cafcf40a06d8ff002864cab8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/b4/d/1odtk3.png",
+      "local": "images/b4/b4a8800d80a5c9e1aa4180d34aec22be68d0b54f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/b1/2/1fcxx2.png",
+      "local": "images/f8/f82916fd6802ce7625288f379c4597ea2c3db5bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/19/6/1iolm3.png",
+      "local": "images/3b/3b80b8e8909615c5c0087f75e5d0c4004c853553.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/f1/e5/f12e5debd820ba5d253ac8579b39eeea.png",
+      "local": "images/fd/fd67c18ecf026e6b5861f929d74f6f8a8db3bff0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d9/8/gswoy.png",
+      "local": "images/35/356dac5311116adf98171f161d2999ba7f747289.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/a5/e/is69a.png",
+      "local": "images/fb/fb95936376ac673a8b807f2696942253fa84b1dd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_389367f90a2cb8910ea6dcd345dbcc58",
+  "textHash": "54536b8f5fbafa34682b",
+  "crawledAt": "2026-12-12T08:39:09.382Z"
+}

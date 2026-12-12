@@ -1,0 +1,33 @@
+{
+  "id": "8a9cb1bb60ed5f84b7e0d5e11fdc7fa7",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201402/22/3aa20043.png\">如图所示，装有少量细纱的长直平底玻璃管漂浮于水面，玻璃管的底面积为$5\\times 10^{-4}\\,\\mathrm{m^{2}}$，浸入水中的深度为$0.1\\,\\mathrm{m}$．求：<br>（1）玻璃管和细纱总重为多少？<br>（2）当向水中撒一些盐，并搅拌均匀后，玻璃管向上浮起$0.01\\,\\mathrm{m}$，玻璃管和细纱受到浮力多大？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道玻璃管的底面积、浸入的深度，可求排开水的体积，利用阿基米德原理求玻璃管（含沙子）受到水的浮力，再利用漂浮条件求玻璃管和细沙总重；<br>（2）根据条件求排开水的体积，由于玻璃管还是漂浮，据漂浮条件求此时玻璃管（含沙子）受到的浮力．</p><p><em>解答：</em>解：（1）排开水的体积：<br>$V_{\\text{排}}=sh_{\\text{浸}}=5\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.1\\,\\mathrm{m}=5\\times 10^{-5}\\,\\mathrm{m^{3}}$，<br>玻璃管和细沙受到的浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=0.5\\,\\mathrm{N}$，<br>∵玻璃管漂浮，<br>∴玻璃管和细沙总重：$G=F_{\\text{浮}}=0.5\\,\\mathrm{N}$，<br>（2）∵撒入食盐后玻璃管漂浮，<br>∴玻璃管和细沙总重：$F_{\\text{浮}}=G=0.5\\,\\mathrm{N}$．<br>答：（1）玻璃管和细沙总重是$0.5\\,\\mathrm{N}$；<br>（2）玻璃管和细纱受到浮力是$0.5\\,\\mathrm{N}$．</p><p><em>点评：</em>本题考查了学生对阿基米德原理、物体的漂浮条件的掌握和运用，利用好漂浮条件是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，装有少量细纱的长直平底玻璃管漂浮于水面，玻璃管的底面积为$5\\times 10^{-4}\\,\\mathrm{m^{2}}$，浸入水中的深度为$0.1\\,\\mathrm{m}$．求：\n（1）玻璃管和细纱总重为多少？\n（2）当向水中撒一些盐，并搅拌均匀后，玻璃管向上浮起$0.01\\,\\mathrm{m}$，玻璃管和细纱受到浮力多大？",
+  "answerText": "分析：（1）知道玻璃管的底面积、浸入的深度，可求排开水的体积，利用阿基米德原理求玻璃管（含沙子）受到水的浮力，再利用漂浮条件求玻璃管和细沙总重；\n（2）根据条件求排开水的体积，由于玻璃管还是漂浮，据漂浮条件求此时玻璃管（含沙子）受到的浮力．\n解答：解：（1）排开水的体积：\n$V_{\\text{排}}=sh_{\\text{浸}}=5\\times 10^{-4}\\,\\mathrm{m^{2}}\\times 0.1\\,\\mathrm{m}=5\\times 10^{-5}\\,\\mathrm{m^{3}}$，\n玻璃管和细沙受到的浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 5\\times 10^{-5}\\,\\mathrm{m^{3}}=0.5\\,\\mathrm{N}$，\n∵玻璃管漂浮，\n∴玻璃管和细沙总重：$G=F_{\\text{浮}}=0.5\\,\\mathrm{N}$，\n（2）∵撒入食盐后玻璃管漂浮，\n∴玻璃管和细沙总重：$F_{\\text{浮}}=G=0.5\\,\\mathrm{N}$．\n答：（1）玻璃管和细沙总重是$0.5\\,\\mathrm{N}$；\n（2）玻璃管和细纱受到浮力是$0.5\\,\\mathrm{N}$．\n点评：本题考查了学生对阿基米德原理、物体的漂浮条件的掌握和运用，利用好漂浮条件是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201402/22/3aa20043.png",
+      "local": "images/bc/bc060cf2e2ab77398d52d6cb59de4da63776c3b0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_8a9cb1bb60ed5f84b7e0d5e11fdc7fa7",
+  "textHash": "c3dbfd24289613e0e757",
+  "crawledAt": "2026-12-12T08:40:18.539Z"
+}

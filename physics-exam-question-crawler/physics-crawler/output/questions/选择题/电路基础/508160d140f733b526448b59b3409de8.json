@@ -1,0 +1,41 @@
+{
+  "id": "508160d140f733b526448b59b3409de8",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年山东省威海市荣成32中九年级（上）期末物理试卷（解析版）",
+  "year": "2012",
+  "province": "山东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示是某种光电计数器的原理示意图，其中$\\mathrm{R_{1}}$的电阻值随着光照亮度的增大而减小，$\\mathrm{R_{2}}$为定值电阻，工件随传送带运动，使光源的光线间歇地照射$\\mathrm{R_{1}}$，A、B两点间的信号处理系统每获得高电压时计数一次．下列说法正确的是．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470009_ST/images0.png\"><br>A．光线照射$\\mathrm{R_{1}}$时，信号处理系统计数<br>B．光线照射$\\mathrm{R_{1}}$时，信号处理系统不计数<br>C．工件挡住光线，使$\\mathrm{R_{1}}$两端电压变小<br>D．工件挡住光线，使$\\mathrm{R_{2}}$两端电压变大",
+  "options": [],
+  "answer": "<em>分析：</em>由图可知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，当$\\mathrm{R_{1}}$的电阻值受光照亮度的增大而减小时，根据欧姆定律可知，电路中的电流增大，由于$\\mathrm{R_{2}}$阻值一定，根据$U_{2}=IR_{2}$可知，AB间电压增大；反之减小．据此分析判断．<br><em>解答：</em>解：由题知，当光线照射$\\mathrm{R_{1}}$时，$\\mathrm{R_{1}}$阻值减小、$R_{\\text{总}}$减小，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470009_DA/0.png\">，电源电压不变，<br>∴电路中的电流增大，<br>∵$\\mathrm{R_{2}}$是定值电阻，$U_{2}=IR_{2}$，<br>∴$\\mathrm{R_{2}}$两端电压增大，信号处理系统获得高压而计数，故A正确、B错；<br>当工件挡住光线照射时，$\\mathrm{R_{1}}$阻值增大、$R_{\\text{总}}$增大，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470009_DA/1.png\">，电源电压不变，<br>∴电路中的电流减小，<br>∵$\\mathrm{R_{2}}$是定值电阻，$U_{2}=IR_{2}$，<br>∴$\\mathrm{R_{2}}$两端电压减小，故D错；<br>∵$U=U_{1}+U_{2}$，U不变，<br>∴$\\mathrm{R_{1}}$两端的电压增大，故C错．<br>故选A．<br><em>点评：</em>本题关键：一是欧姆定律理解与掌握，二是利用好串联电路的电压关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示是某种光电计数器的原理示意图，其中$\\mathrm{R_{1}}$的电阻值随着光照亮度的增大而减小，$\\mathrm{R_{2}}$为定值电阻，工件随传送带运动，使光源的光线间歇地照射$\\mathrm{R_{1}}$，A、B两点间的信号处理系统每获得高电压时计数一次．下列说法正确的是．\n[图]\nA．光线照射$\\mathrm{R_{1}}$时，信号处理系统计数\nB．光线照射$\\mathrm{R_{1}}$时，信号处理系统不计数\nC．工件挡住光线，使$\\mathrm{R_{1}}$两端电压变小\nD．工件挡住光线，使$\\mathrm{R_{2}}$两端电压变大",
+  "answerText": "分析：由图可知，电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，当$\\mathrm{R_{1}}$的电阻值受光照亮度的增大而减小时，根据欧姆定律可知，电路中的电流增大，由于$\\mathrm{R_{2}}$阻值一定，根据$U_{2}=IR_{2}$可知，AB间电压增大；反之减小．据此分析判断．\n解答：解：由题知，当光线照射$\\mathrm{R_{1}}$时，$\\mathrm{R_{1}}$阻值减小、$R_{\\text{总}}$减小，\n∵I=[图]，电源电压不变，\n∴电路中的电流增大，\n∵$\\mathrm{R_{2}}$是定值电阻，$U_{2}=IR_{2}$，\n∴$\\mathrm{R_{2}}$两端电压增大，信号处理系统获得高压而计数，故A正确、B错；\n当工件挡住光线照射时，$\\mathrm{R_{1}}$阻值增大、$R_{\\text{总}}$增大，\n∵I=[图]，电源电压不变，\n∴电路中的电流减小，\n∵$\\mathrm{R_{2}}$是定值电阻，$U_{2}=IR_{2}$，\n∴$\\mathrm{R_{2}}$两端电压减小，故D错；\n∵$U=U_{1}+U_{2}$，U不变，\n∴$\\mathrm{R_{1}}$两端的电压增大，故C错．\n故选A．\n点评：本题关键：一是欧姆定律理解与掌握，二是利用好串联电路的电压关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470009_ST/images0.png",
+      "local": "images/ac/ac1bc80542c28f3f73817b90dde6a086d2ecf8b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470009_DA/0.png",
+      "local": "images/42/42c87333ab98e085b427a5dba549c758c4931f37.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182123212647073/SYS201311041821232126470009_DA/1.png",
+      "local": "images/8a/8a24f78f9a1205ffeafa75298111dfbe967f6ed6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_508160d140f733b526448b59b3409de8",
+  "textHash": "4b510a8550b986137853",
+  "crawledAt": "2026-12-12T09:39:09.588Z"
+}

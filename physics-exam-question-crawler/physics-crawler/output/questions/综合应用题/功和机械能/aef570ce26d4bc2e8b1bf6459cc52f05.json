@@ -1,0 +1,57 @@
+{
+  "id": "aef570ce26d4bc2e8b1bf6459cc52f05",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示为小型建筑工地上使用的罐笼式提升机，提升机由两个定滑轮、一个动滑轮和罐笼几个部件构成，用它能把建筑材料从低处匀速提升到高处．如果罐笼和动滑轮的总质量为$200\\,\\mathrm{kg}$，某次提升建筑材料的质量为$300\\,\\mathrm{kg}$，建筑材料在$50\\,\\mathrm{s}$时间内匀速竖直上升了$10\\,\\mathrm{m}$，不计滑轮的轮与轴之间的摩擦和钢丝绳所受的重力，取$g=10\\,\\mathrm{N/kg}$，求： <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_ST/SYS201708151215414967844878_ST.001.png\" width=\"139\" height=\"204\"><br>（1）钢丝绳上的拉力大小；<br>（2）钢丝绳上拉力的功率；<br>（3）该提升机此次提升建筑材料的机械效率．</p>",
+  "options": [],
+  "answer": "<br>（1）解：G罐笼$=m$罐笼$g=200\\,\\mathrm{kg}\\times 10\\,\\mathrm{N}/Kg=2000\\,\\mathrm{N}$ </p><p>$G_{\\text{物}}=m_{\\text{物}}\\,\\mathrm{g}=300\\,\\mathrm{kg}\\times 10\\,\\mathrm{N}/Kg=3000\\,\\mathrm{N}$ </p><p>F= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> （$G_{\\text{物}}+G$罐笼）$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.002.png\" width=\"9\" height=\"32\" class=\"math-img\"> $\\times$（3000 $N+2000\\,\\mathrm{N}$）$=2500\\,\\mathrm{N}$</p><p><br>（2）解：由图知，有2段绳子吊着物体，$s=2\\,\\mathrm{h}=2\\times 10\\,\\mathrm{m}=20\\,\\mathrm{m}$ </p><p>钢丝绳上拉力做的功：$W_{\\text{总}}=Fs=2500\\,\\mathrm{N}\\times 20\\,\\mathrm{m}=50000\\,\\mathrm{J}$</p><p>钢丝绳上拉力的功率：P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.003.png\" width=\"14\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.004.png\" width=\"42\" height=\"32\" class=\"math-img\"> $=1000\\,\\mathrm{W}$</p><p><br>（3）解：此次提升建筑材料做的有用功：$W_{\\text{有用}}=G_{\\text{物}}\\,\\mathrm{h}=3000\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=30000\\,\\mathrm{J}$ </p><p>此次提升建筑材料的机械效率：$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.005.png\" width=\"33\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.006.png\" width=\"42\" height=\"32\" class=\"math-img\"> $\\times 100\\%=60\\%$",
+  "analysis": "【解析】（1）先根据$G=mg$求出罐笼和动滑轮的总重力，然后根据F= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.001.png\" width=\"9\" height=\"32\" class=\"math-img\"> （G材料+G罐笼）求出钢丝绳的拉力；（2）根据$W=Gh$算出功，根据P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.003.png\" width=\"14\" height=\"32\" class=\"math-img\"> 算出钢丝绳上拉力的功率；（3）根据$W=Fs$，根据$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.005.png\" width=\"33\" height=\"37\" class=\"math-img\"> 求出提升机此次提升建筑材料的机械效率．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示为小型建筑工地上使用的罐笼式提升机，提升机由两个定滑轮、一个动滑轮和罐笼几个部件构成，用它能把建筑材料从低处匀速提升到高处．如果罐笼和动滑轮的总质量为$200\\,\\mathrm{kg}$，某次提升建筑材料的质量为$300\\,\\mathrm{kg}$，建筑材料在$50\\,\\mathrm{s}$时间内匀速竖直上升了$10\\,\\mathrm{m}$，不计滑轮的轮与轴之间的摩擦和钢丝绳所受的重力，取$g=10\\,\\mathrm{N/kg}$，求： [图]\n（1）钢丝绳上的拉力大小；\n（2）钢丝绳上拉力的功率；\n（3）该提升机此次提升建筑材料的机械效率．",
+  "answerText": "（1）解：G罐笼$=m$罐笼$g=200\\,\\mathrm{kg}\\times 10\\,\\mathrm{N}/Kg=2000\\,\\mathrm{N}$ \n$G_{\\text{物}}=m_{\\text{物}}\\,\\mathrm{g}=300\\,\\mathrm{kg}\\times 10\\,\\mathrm{N}/Kg=3000\\,\\mathrm{N}$ \nF= [图] （$G_{\\text{物}}+G$罐笼）$=$ [图] $\\times$（3000 $N+2000\\,\\mathrm{N}$）$=2500\\,\\mathrm{N}$\n（2）解：由图知，有2段绳子吊着物体，$s=2\\,\\mathrm{h}=2\\times 10\\,\\mathrm{m}=20\\,\\mathrm{m}$ \n钢丝绳上拉力做的功：$W_{\\text{总}}=Fs=2500\\,\\mathrm{N}\\times 20\\,\\mathrm{m}=50000\\,\\mathrm{J}$\n钢丝绳上拉力的功率：P= [图] $=$ [图] $=1000\\,\\mathrm{W}$\n（3）解：此次提升建筑材料做的有用功：$W_{\\text{有用}}=G_{\\text{物}}\\,\\mathrm{h}=3000\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=30000\\,\\mathrm{J}$ \n此次提升建筑材料的机械效率：$\\eta =$ [图] $=$ [图] $\\times 100\\%=60\\%$ 【解析】（1）先根据$G=mg$求出罐笼和动滑轮的总重力，然后根据F= [图] （G材料+G罐笼）求出钢丝绳的拉力；（2）根据$W=Gh$算出功，根据P= [图] 算出钢丝绳上拉力的功率；（3）根据$W=Fs$，根据$\\eta =$ [图] 求出提升机此次提升建筑材料的机械效率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_ST/SYS201708151215414967844878_ST.001.png",
+      "local": "images/c7/c7afa3a8be7c82991976624b52ddd3fa17132ca7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.001.png",
+      "local": "images/6e/6e0e7579ee905300c77a75454f3ce8c77cbe599b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.002.png",
+      "local": "images/5a/5a2b23e385afd2dd7ab8e82138dacad965ebb0b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.003.png",
+      "local": "images/73/738c93726823ed2d280f5a40d5f8551473589ba7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.004.png",
+      "local": "images/6d/6d66ea60b0d2964d3da8afbdf096a81187cfc088.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.005.png",
+      "local": "images/f6/f6d890c86201f82e9198bc0b71261cd179f8ff53.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/49adcf0a/SYS201708151215414967844878_DA/SYS201708151215414967844878_DA.006.png",
+      "local": "images/74/747e8125f1a032f483fdc4e5cfbf20762aeb99c4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_aef570ce26d4bc2e8b1bf6459cc52f05",
+  "textHash": "5c9d9d47d2d3f629489d",
+  "crawledAt": "2026-12-12T09:45:19.407Z"
+}

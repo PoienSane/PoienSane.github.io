@@ -1,0 +1,33 @@
+{
+  "id": "e1f9e34696feb1ffe95dc0a0b53ab1ab",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示，S闭合后，A1、A2、V三只电表的指针均如图乙所示，已知V表接入的是“—”、“15”，请回答：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/146fd279/SYS201712301330348502602300_ST/SYS201712301330348502602300_ST.001.png\" width=\"250\" height=\"138\"></p><p>（1）电源电压、L1、L2两端的电压各是多少?</p><p>（2）通过L1、L2的电流为多大?</p>",
+  "options": [],
+  "answer": "（1）$U=U1$ $=U2$ $=6\\,\\mathrm{V}$；（2）I1 $=0$．$24\\,\\mathrm{A}$；I2 $=0$．$96\\,\\mathrm{A}$",
+  "analysis": "【解析】</p><p>试题分析：（1）L1 与L2 并联，0～$15\\,\\mathrm{V}$的量程分度值为0．$5\\,\\mathrm{V}$，根据指针位置，电压表读数为$6\\,\\mathrm{V}$，根据并联电路的电压关系：$U=U1$ $=U2$ $=6\\,\\mathrm{V}$；</p><p>（2）电流表A1 测量的是干路电流，电流表A2 测量的L1 是电流，干路电流大于支路电流，所以电流表A1 选的是0～$3\\,\\mathrm{A}$的量程，分度值是0．$1\\,\\mathrm{A}$，读数是1．$2\\,\\mathrm{A}$；电流表A2 选的是0～0．$6\\,\\mathrm{A}$的量程，分度值是0．$02\\,\\mathrm{A}$，读数是0．$24\\,\\mathrm{A}$，I1 $=0$．$24\\,\\mathrm{A}$，I2 $=I-I1$ $=1$．$2\\,\\mathrm{A}-0$．$24\\,\\mathrm{A}=0$．$96\\,\\mathrm{A}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示，S闭合后，A1、A2、V三只电表的指针均如图乙所示，已知V表接入的是“—”、“15”，请回答：\n[图]\n（1）电源电压、L1、L2两端的电压各是多少?\n（2）通过L1、L2的电流为多大?",
+  "answerText": "（1）$U=U1$ $=U2$ $=6\\,\\mathrm{V}$；（2）I1 $=0$．$24\\,\\mathrm{A}$；I2 $=0$．$96\\,\\mathrm{A}$ 【解析】\n试题分析：（1）L1 与L2 并联，0～$15\\,\\mathrm{V}$的量程分度值为0．$5\\,\\mathrm{V}$，根据指针位置，电压表读数为$6\\,\\mathrm{V}$，根据并联电路的电压关系：$U=U1$ $=U2$ $=6\\,\\mathrm{V}$；\n（2）电流表A1 测量的是干路电流，电流表A2 测量的L1 是电流，干路电流大于支路电流，所以电流表A1 选的是0～$3\\,\\mathrm{A}$的量程，分度值是0．$1\\,\\mathrm{A}$，读数是1．$2\\,\\mathrm{A}$；电流表A2 选的是0～0．$6\\,\\mathrm{A}$的量程，分度值是0．$02\\,\\mathrm{A}$，读数是0．$24\\,\\mathrm{A}$，I1 $=0$．$24\\,\\mathrm{A}$，I2 $=I-I1$ $=1$．$2\\,\\mathrm{A}-0$．$24\\,\\mathrm{A}=0$．$96\\,\\mathrm{A}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/146fd279/SYS201712301330348502602300_ST/SYS201712301330348502602300_ST.001.png",
+      "local": "images/03/03a5a0b34ab41ae58e3dd984a2dc45cb0d4398d3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e1f9e34696feb1ffe95dc0a0b53ab1ab",
+  "textHash": "69d97d15ad686784498a",
+  "crawledAt": "2026-12-12T09:40:33.447Z"
+}

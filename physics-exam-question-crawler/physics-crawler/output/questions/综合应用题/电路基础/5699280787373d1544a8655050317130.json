@@ -1,0 +1,85 @@
+{
+  "id": "5699280787373d1544a8655050317130",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年山东省烟台市中考物理试卷（解析版）",
+  "year": "2013",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "图甲为某型号电子秤，其原理结构如图乙所示，$R_{}$为定值电阻；R是压敏电阻，其阻值随所受压力F变化的关系如图丙所示．改写电压表（量程为$3\\,\\mathrm{V}$）的表盘数值后可直接读出所称量物体的质量，设踏板的质量为$5\\,\\mathrm{kg}$，电源电压保持$9\\,\\mathrm{V}$不变，g取10N/Kg．<br>（1）空载时，电压表的示数为$1\\,\\mathrm{V}$，求$R_{}$的阻值．<br>（2）该电子秤的量程是多大？<br>（3）如果保持电子秤结构和电压表量程不变，只在电路中增加一个电阻，使电子秤的量程变为$110\\,\\mathrm{kg}$，计算说明应使用多大的电阻？如何连接？<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据$G=mg$求出空载时踏板的重力，由图乙得出对应压敏电阻的阻值，根据串联电路的电压特点求出压敏电阻两端的电流，利用欧姆定律和串联电路的电流特点求出电路中的电流，再根据欧姆定律求出$R_{}$的阻值；<br>（2）电子称的质量最大时对应的电压表量程最大值，此时定值电阻两端的电压为$3\\,\\mathrm{V}$，根据欧姆定律求出电路中的电流，利用串联电路的电压特点和欧姆定律求出压敏电阻的阻值，由图乙读出压敏电阻受到的压力即为踏板和最大称量的重力之和，再根据$G=mg$求出该电子秤的量程；<br>（3）先求出最大称量为$110\\,\\mathrm{kg}$时压敏电阻受到的压力，再由图乙读出压敏电阻的阻值，利用欧姆定律求出电路中的总电阻，最后根据串联电路的电阻特点求出所需串联电阻的阻值．<br><em>解答：</em>解：（1）空载时，踏板的重力为：<br>$G=mg=5\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=50\\,\\mathrm{N}$，<br>由丙图可知，此时压敏电阻的阻值$R=240\\,\\mathrm{\\Omega }$，<br>∵串联电路中总电压等于各分电压之和，<br>∴压敏电阻两端的电压：<br>$U_{R}=U-U_{}=9\\,\\mathrm{V}-1\\,\\mathrm{V}=8\\,\\mathrm{V}$，<br>∵串联电路中各处的电流相等，<br>∴根据欧姆定律可得，电路中的电流：<br>$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/2.png\">A，<br>$R_{}$的阻值：<br>$R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/4.png\">$=30\\,\\mathrm{\\Omega }$；<br>（2）电子称的质量最大时对应的电压表量程最大值，此时定值电阻两端的电压为$3\\,\\mathrm{V}$，<br>此时电路中的电流：<br>$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/6.png\">$=0.1\\,\\mathrm{A}$，<br>压敏电阻两端分得的电压：<br>$U_{R}$′$=U-U_{}$′$=9\\,\\mathrm{V}-3\\,\\mathrm{V}=6\\,\\mathrm{V}$，<br>压敏电阻的阻值：<br>R′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/8.png\">$=60\\,\\mathrm{\\Omega }$，<br>由丙图可知，此时压敏电阻受到的压力为$950\\,\\mathrm{N}$，<br>该电子秤的量程：<br>$m_{max}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/10.png\">$=90\\,\\mathrm{kg}$；<br>（3）当电子称的量程变为$110\\,\\mathrm{kg}$时，<br>G′$=m$'$g=110\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1100\\,\\mathrm{N}$，<br>压敏电阻受到的压力为$1100\\,\\mathrm{N}+50\\,\\mathrm{N}=1150\\,\\mathrm{N}$，由图乙可知压敏电阻R″$=20\\,\\mathrm{\\Omega }$，<br>此时电路中的总电阻：<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/12.png\">$=90\\,\\mathrm{\\Omega }$，<br>∵串联电路中的总电阻等于各分电阻之和，<br>∴$R_{\\text{加}}=R_{\\text{总}}-R_{}-R$″$=90\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$，<br>要使电子称的量程变为$110\\,\\mathrm{kg}$，应串联一个$40\\,\\mathrm{\\Omega }$的电阻．<br>答：（1）$R_{}$的阻值阻值为$30\\,\\mathrm{\\Omega }$；<br>（2）该电子秤的量程是$90\\,\\mathrm{kg}$；<br>（3）要使电子称的量程变为$110\\,\\mathrm{kg}$，应串联一个$40\\,\\mathrm{\\Omega }$的电阻．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律及其变形公式的灵活运用，关键是正确分析电路图和从图象中得出相关的信息，要注意计算时要考虑踏板的压力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图甲为某型号电子秤，其原理结构如图乙所示，$R_{}$为定值电阻；R是压敏电阻，其阻值随所受压力F变化的关系如图丙所示．改写电压表（量程为$3\\,\\mathrm{V}$）的表盘数值后可直接读出所称量物体的质量，设踏板的质量为$5\\,\\mathrm{kg}$，电源电压保持$9\\,\\mathrm{V}$不变，g取10N/Kg．\n（1）空载时，电压表的示数为$1\\,\\mathrm{V}$，求$R_{}$的阻值．\n（2）该电子秤的量程是多大？\n（3）如果保持电子秤结构和电压表量程不变，只在电路中增加一个电阻，使电子秤的量程变为$110\\,\\mathrm{kg}$，计算说明应使用多大的电阻？如何连接？\n[图]",
+  "answerText": "分析：（1）根据$G=mg$求出空载时踏板的重力，由图乙得出对应压敏电阻的阻值，根据串联电路的电压特点求出压敏电阻两端的电流，利用欧姆定律和串联电路的电流特点求出电路中的电流，再根据欧姆定律求出$R_{}$的阻值；\n（2）电子称的质量最大时对应的电压表量程最大值，此时定值电阻两端的电压为$3\\,\\mathrm{V}$，根据欧姆定律求出电路中的电流，利用串联电路的电压特点和欧姆定律求出压敏电阻的阻值，由图乙读出压敏电阻受到的压力即为踏板和最大称量的重力之和，再根据$G=mg$求出该电子秤的量程；\n（3）先求出最大称量为$110\\,\\mathrm{kg}$时压敏电阻受到的压力，再由图乙读出压敏电阻的阻值，利用欧姆定律求出电路中的总电阻，最后根据串联电路的电阻特点求出所需串联电阻的阻值．\n解答：解：（1）空载时，踏板的重力为：\n$G=mg=5\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=50\\,\\mathrm{N}$，\n由丙图可知，此时压敏电阻的阻值$R=240\\,\\mathrm{\\Omega }$，\n∵串联电路中总电压等于各分电压之和，\n∴压敏电阻两端的电压：\n$U_{R}=U-U_{}=9\\,\\mathrm{V}-1\\,\\mathrm{V}=8\\,\\mathrm{V}$，\n∵串联电路中各处的电流相等，\n∴根据欧姆定律可得，电路中的电流：\n$I_{1}=$[图]$=$[图]$=$[图]A，\n$R_{}$的阻值：\n$R_{}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$；\n（2）电子称的质量最大时对应的电压表量程最大值，此时定值电阻两端的电压为$3\\,\\mathrm{V}$，\n此时电路中的电流：\n$I_{2}=$[图]$=$[图]$=0.1\\,\\mathrm{A}$，\n压敏电阻两端分得的电压：\n$U_{R}$′$=U-U_{}$′$=9\\,\\mathrm{V}-3\\,\\mathrm{V}=6\\,\\mathrm{V}$，\n压敏电阻的阻值：\nR′$=$[图]$=$[图]$=60\\,\\mathrm{\\Omega }$，\n由丙图可知，此时压敏电阻受到的压力为$950\\,\\mathrm{N}$，\n该电子秤的量程：\n$m_{max}=$[图]$=$[图]$=90\\,\\mathrm{kg}$；\n（3）当电子称的量程变为$110\\,\\mathrm{kg}$时，\nG′$=m$'$g=110\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=1100\\,\\mathrm{N}$，\n压敏电阻受到的压力为$1100\\,\\mathrm{N}+50\\,\\mathrm{N}=1150\\,\\mathrm{N}$，由图乙可知压敏电阻R″$=20\\,\\mathrm{\\Omega }$，\n此时电路中的总电阻：\n$R_{\\text{总}}=$[图]$=$[图]$=90\\,\\mathrm{\\Omega }$，\n∵串联电路中的总电阻等于各分电阻之和，\n∴$R_{\\text{加}}=R_{\\text{总}}-R_{}-R$″$=90\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }-20\\,\\mathrm{\\Omega }=40\\,\\mathrm{\\Omega }$，\n要使电子称的量程变为$110\\,\\mathrm{kg}$，应串联一个$40\\,\\mathrm{\\Omega }$的电阻．\n答：（1）$R_{}$的阻值阻值为$30\\,\\mathrm{\\Omega }$；\n（2）该电子秤的量程是$90\\,\\mathrm{kg}$；\n（3）要使电子称的量程变为$110\\,\\mathrm{kg}$，应串联一个$40\\,\\mathrm{\\Omega }$的电阻．\n点评：本题考查了串联电路的特点和欧姆定律及其变形公式的灵活运用，关键是正确分析电路图和从图象中得出相关的信息，要注意计算时要考虑踏板的压力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_ST/images0.png",
+      "local": "images/fb/fb0de248ba50cc0592af75329426be669b2f5f17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/0.png",
+      "local": "images/6c/6c271fd28611663ddc918d85428e4c219b75044b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/1.png",
+      "local": "images/0f/0f69382b2d88ab2318db25bbc1d239c43b67e635.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/2.png",
+      "local": "images/f0/f0d08aa1f4d50f41e77e11c731cefde9aedaf980.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/3.png",
+      "local": "images/59/5943268340441d9679edb7b83a89ccdaf9af2ce5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/4.png",
+      "local": "images/eb/eb2ed41ec163d803c7601bd8c15a4c1a195649d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/5.png",
+      "local": "images/f7/f704a1e7cf780a136e632f0468eba5d35b407baf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/6.png",
+      "local": "images/56/560b9c853187e7e5a2cd7a4cec5af07b2976ce4a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/7.png",
+      "local": "images/cd/cdb81e1a8d86b7e7571fce2b9852d2ef122aabc9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/8.png",
+      "local": "images/96/9600766389e6ed874fca7bf009dcf1830945e29b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/9.png",
+      "local": "images/43/43934b43d6a2fbab270368b58db60bf3c2f2c973.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/10.png",
+      "local": "images/76/7671419f1d48ff68d9d692b0a82b17747904a098.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/11.png",
+      "local": "images/89/8978357d6490a56430f4e8f815a716ea9b598e12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024150922542815703/SYS201310241509225428157029_DA/12.png",
+      "local": "images/77/77ea06bbbaab3b661997eb6d5c3d7a4bc55b7f9e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 53,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5699280787373d1544a8655050317130",
+  "textHash": "4c2b8f0aebd581a9dfe1",
+  "crawledAt": "2026-12-12T09:57:19.442Z"
+}

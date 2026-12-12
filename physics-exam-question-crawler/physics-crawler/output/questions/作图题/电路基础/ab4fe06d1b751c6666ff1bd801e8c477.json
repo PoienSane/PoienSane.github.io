@@ -1,0 +1,37 @@
+{
+  "id": "ab4fe06d1b751c6666ff1bd801e8c477",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．某品牌手持式电动螺丝刀如图甲所示，它有两个开关，其中开关S控制照明灯L和电动机，开关$\\mathrm{S_{1}}$只控制照明灯，请在图乙虚线框内将电路图补充完整．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201703/263/3fecba4d.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 开关S控制照明灯和电动机，开关$\\mathrm{S_{1}}$只控制照明灯，说明照明灯和电动机并联，开关S位于干路，开关$\\mathrm{S_{1}}$位于照明灯的支路，据此进行解答．</p><p><b>解答</b> 解：S控制照明灯L和电动机M，故开关S为总开关，控制小灯泡和电动机；由于开关$\\mathrm{S_{1}}$只控制照明灯，说明照明灯L和电动机M工作时互不影响即为并联，如图：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201703/262/04a0cdb3.png\">．</p><p><b>点评</b> （1）根据二者是否相互影响，判断出它们的连接方式，相互影响为串联，互不影响为并联；<br>（2）根据开关的控制作用，确定开关的位置，控制整个电路，开关要在干路上；单独控制某个用电器，开关应与用电器串联连接在支路上．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．某品牌手持式电动螺丝刀如图甲所示，它有两个开关，其中开关S控制照明灯L和电动机，开关$\\mathrm{S_{1}}$只控制照明灯，请在图乙虚线框内将电路图补充完整．\n[图]",
+  "answerText": "分析 开关S控制照明灯和电动机，开关$\\mathrm{S_{1}}$只控制照明灯，说明照明灯和电动机并联，开关S位于干路，开关$\\mathrm{S_{1}}$位于照明灯的支路，据此进行解答．\n解答 解：S控制照明灯L和电动机M，故开关S为总开关，控制小灯泡和电动机；由于开关$\\mathrm{S_{1}}$只控制照明灯，说明照明灯L和电动机M工作时互不影响即为并联，如图：\n[图]．\n点评 （1）根据二者是否相互影响，判断出它们的连接方式，相互影响为串联，互不影响为并联；\n（2）根据开关的控制作用，确定开关的位置，控制整个电路，开关要在干路上；单独控制某个用电器，开关应与用电器串联连接在支路上．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201703/263/3fecba4d.png",
+      "local": "images/af/af1b4702ba44ec4996ea5632afe2071c52e8b9c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201703/262/04a0cdb3.png",
+      "local": "images/a3/a32ef09c237e37b7e31f969ac2370303dceff1c0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "作图题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ab4fe06d1b751c6666ff1bd801e8c477",
+  "textHash": "742d413d2a10cb1f9825",
+  "crawledAt": "2026-12-12T09:02:30.716Z"
+}

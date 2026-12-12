@@ -1,0 +1,33 @@
+{
+  "id": "1a6f8b827e9e679dd2a6853f9de7522f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．如图甲、乙、丙分别是江涛网购的速热式电热水器实物图、说明书部分参数及等效工作电路图（图中R是给水加热的电阻．电热水器的电阻恒定，结果保留一位小数）则：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201603/244/dbfa91a5.png\"><br>（1）该电热水器正常工作$10\\,\\mathrm{min}$消耗的电能是多少？<br>（2）以上消耗的电能转化的内能90%被水吸收，能使$16.2\\,\\mathrm{kg}$的水温度升高多少度？<br>[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg．$^\\circ\\mathrm{C}$）]<br>（3）用电高峰时，若此电热水器两端的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率为多少瓦？",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据P=$\\frac{W}{t}$求出电热器正常工作$10\\,\\mathrm{min}$消耗的电能；<br>（2）已知$Q_{\\text{吸}}=90\\%W$，由$Q_{\\text{吸}}=cm\\Delta t$，得到$\\Delta t=\\frac{{Q}_{\\text{吸}}}{cm}$后计算水升高的温度．<br>（3）根据P=$\\frac{{U}^{2}}{R}$求出电热器的电阻，再根据P=$\\frac{{U}^{2}}{R}$求出两端的实际电压仅为$200\\,\\mathrm{V}$时的实际功率．</p><p><b>解答</b> 解：（1）由P=$\\frac{W}{t}$可得，该电热水器正常工作$10\\,\\mathrm{min}$消耗的电能：<br>$W=Pt=6.6\\times 10^{3}\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=3.96\\times 10^{6}\\,\\mathrm{J}$；<br>（2）$Q_{\\text{吸}}=90\\%W=90\\%\\times 3.96\\times 10^{6}\\,\\mathrm{J}=3.564\\times 10^{6}\\,\\mathrm{J}$，<br>由$Q_{\\text{吸}}=cm\\Delta t$得：<br>$\\Delta t=\\frac{{Q}_{\\text{吸}}}{cm}=\\frac{3.564×1{0}^{6}J}{4.2×1{0}^{3}J/（kg•℃）×16.2kg}\\approx 52.4^\\circ\\mathrm{C}$．<br>（3）由P=$\\frac{{U}^{2}}{R}$可得，电热器的电阻：<br>R=$\\frac{{U}_{\\text{额}}^{2}}{{P}_{\\text{额}}}=\\frac{{（220V）}^{2}}{6.6×1{0}^{3}W}=\\frac{242}{33}\\Omega$，<br>实际电压为$200\\,\\mathrm{V}$时，热水器实际功率：<br>$P_{\\text{实}}=\\frac{{U}_{\\text{实}}^{2}}{R}=\\frac{{（200V）}^{2}}{\\frac{242}{33}Ω}\\approx 5454.5\\,\\mathrm{W}$．<br>答：（1）该电热水器正常工作$10\\,\\mathrm{min}$消耗的电能是$3.96\\times 10^{6}\\,\\mathrm{J}$；<br>（2）以上消耗的电能转化的内能90%被水吸收，能使$16.2\\,\\mathrm{kg}$的水温度升高52.4度；<br>（3）用电高峰时，若此电热水器两端的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率为$5454.5\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查了电功率公式的灵活应用，要注意用电器正常工作时的功率和额定功率相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．如图甲、乙、丙分别是江涛网购的速热式电热水器实物图、说明书部分参数及等效工作电路图（图中R是给水加热的电阻．电热水器的电阻恒定，结果保留一位小数）则：\n[图]\n（1）该电热水器正常工作$10\\,\\mathrm{min}$消耗的电能是多少？\n（2）以上消耗的电能转化的内能90%被水吸收，能使$16.2\\,\\mathrm{kg}$的水温度升高多少度？\n[$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（kg．$^\\circ\\mathrm{C}$）]\n（3）用电高峰时，若此电热水器两端的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率为多少瓦？",
+  "answerText": "分析 （1）根据P=$\\frac{W}{t}$求出电热器正常工作$10\\,\\mathrm{min}$消耗的电能；\n（2）已知$Q_{\\text{吸}}=90\\%W$，由$Q_{\\text{吸}}=cm\\Delta t$，得到$\\Delta t=\\frac{{Q}_{\\text{吸}}}{cm}$后计算水升高的温度．\n（3）根据P=$\\frac{{U}^{2}}{R}$求出电热器的电阻，再根据P=$\\frac{{U}^{2}}{R}$求出两端的实际电压仅为$200\\,\\mathrm{V}$时的实际功率．\n解答 解：（1）由P=$\\frac{W}{t}$可得，该电热水器正常工作$10\\,\\mathrm{min}$消耗的电能：\n$W=Pt=6.6\\times 10^{3}\\,\\mathrm{W}\\times 10\\times 60\\,\\mathrm{s}=3.96\\times 10^{6}\\,\\mathrm{J}$；\n（2）$Q_{\\text{吸}}=90\\%W=90\\%\\times 3.96\\times 10^{6}\\,\\mathrm{J}=3.564\\times 10^{6}\\,\\mathrm{J}$，\n由$Q_{\\text{吸}}=cm\\Delta t$得：\n$\\Delta t=\\frac{{Q}_{\\text{吸}}}{cm}=\\frac{3.564×1{0}^{6}J}{4.2×1{0}^{3}J/（kg•℃）×16.2kg}\\approx 52.4^\\circ\\mathrm{C}$．\n（3）由P=$\\frac{{U}^{2}}{R}$可得，电热器的电阻：\nR=$\\frac{{U}_{\\text{额}}^{2}}{{P}_{\\text{额}}}=\\frac{{（220V）}^{2}}{6.6×1{0}^{3}W}=\\frac{242}{33}\\Omega$，\n实际电压为$200\\,\\mathrm{V}$时，热水器实际功率：\n$P_{\\text{实}}=\\frac{{U}_{\\text{实}}^{2}}{R}=\\frac{{（200V）}^{2}}{\\frac{242}{33}Ω}\\approx 5454.5\\,\\mathrm{W}$．\n答：（1）该电热水器正常工作$10\\,\\mathrm{min}$消耗的电能是$3.96\\times 10^{6}\\,\\mathrm{J}$；\n（2）以上消耗的电能转化的内能90%被水吸收，能使$16.2\\,\\mathrm{kg}$的水温度升高52.4度；\n（3）用电高峰时，若此电热水器两端的实际电压仅为$200\\,\\mathrm{V}$，它的实际功率为$5454.5\\,\\mathrm{W}$．\n点评 本题考查了电功率公式的灵活应用，要注意用电器正常工作时的功率和额定功率相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201603/244/dbfa91a5.png",
+      "local": "images/e4/e4abe58c1a11c6fa4592d908a5c145b731589bd8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 42,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1a6f8b827e9e679dd2a6853f9de7522f",
+  "textHash": "ebed9ae850a254e1f242",
+  "crawledAt": "2026-12-12T08:42:24.826Z"
+}

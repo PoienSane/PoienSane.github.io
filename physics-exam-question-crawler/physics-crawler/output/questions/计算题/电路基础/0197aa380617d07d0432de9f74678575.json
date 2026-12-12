@@ -1,0 +1,33 @@
+{
+  "id": "0197aa380617d07d0432de9f74678575",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "14．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201701/158/f72a99fa.png\">在相距$20\\,\\mathrm{km}$的甲、乙两地之间沿直线架设了两条输电线，已知输电线每$1\\,\\mathrm{m}$的电阻为$0.01\\,\\mathrm{\\Omega }$．现输电线在某处发生了短路，为确定其短路位置，检修员在甲地利用电压表、电流表和干电池接成了如图所示的电路进行检修．当电压表的示数为$1.5\\,\\mathrm{V}$时，电流表的示数为$30\\,\\mathrm{mA}$．则：<br>（1）短路位置MN离乙地的距离为多少km？<br>（2）排除短路故障后，若在乙地两条输电线间再接入一个$50\\,\\mathrm{\\Omega }$的用电器，为保持电路中的电流不变，那么，电源的电压为多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）知道电压表和电流表的示数，利用欧姆定律求出连接短路位置到甲地的两段输电线的电阻值；<br>已知$1\\,\\mathrm{m}$导线的电阻值，然后让总电阻除以一米导线的电阻即可求出导线的长度，由此确定出短路的地点离甲地的距离，从而得到短路处离乙地的距离．<br>（2）导线与用电器串联，先计算两地间导线总电阻，电路的总电阻，由$U=IR$计算电源电压．</p><p><b>解答</b> 解：<br>（1）由I=$\\frac{U}{R}$可知，连接短路处MN到甲地的两段输电线的电阻值：<br>R=$\\frac{U}{I}=\\frac{1.5V}{0.03A}=50\\,\\mathrm{\\Omega }$；<br>短路处距甲地一条输电线的电阻：R′$=\\frac{1}{2}$R=$\\frac{1}{2}\\times 50\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$；<br>导线总长度：<br>L=$\\frac{50Ω}{0.01Ω/m}=5000\\,\\mathrm{m}=5\\,\\mathrm{km}$，<br>短路处MN离甲地的距离：<br>s=$\\frac{1}{2}\\times L=\\frac{1}{2}\\times 5\\,\\mathrm{km}=2.5\\,\\mathrm{km}$．<br>短路MN处与乙地的距离：$s=20\\,\\mathrm{km}-2.5\\,\\mathrm{km}=17.5\\,\\mathrm{km}$；<br>（2）甲乙两地间输电线的总电阻：<br>$R_{2}=0.01\\,\\mathrm{\\Omega /m}\\times 20000\\,\\mathrm{m}\\times 2=400\\,\\mathrm{\\Omega }$，<br>电路的总电阻：<br>$R=R_{1}+R_{2}=50\\,\\mathrm{\\Omega }+400\\,\\mathrm{\\Omega }=450\\,\\mathrm{\\Omega }$，<br>由I=$\\frac{U}{R}$可得电源的电压：<br>$U=I_{1}R=0.03\\,\\mathrm{A}\\times 450\\,\\mathrm{\\Omega }=13.5\\,\\mathrm{V}$．<br>答：（1）短路位置MN离乙地的距离为$17.5\\,\\mathrm{km}$；<br>（2）电源的电压为$13.5\\,\\mathrm{V}$．</p><p><b>点评</b> 本题考查了串联电路特点和欧姆定律的掌握和运用，知道短路的地点离甲地的距离为导线总长度的一半是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "14．[图]在相距$20\\,\\mathrm{km}$的甲、乙两地之间沿直线架设了两条输电线，已知输电线每$1\\,\\mathrm{m}$的电阻为$0.01\\,\\mathrm{\\Omega }$．现输电线在某处发生了短路，为确定其短路位置，检修员在甲地利用电压表、电流表和干电池接成了如图所示的电路进行检修．当电压表的示数为$1.5\\,\\mathrm{V}$时，电流表的示数为$30\\,\\mathrm{mA}$．则：\n（1）短路位置MN离乙地的距离为多少km？\n（2）排除短路故障后，若在乙地两条输电线间再接入一个$50\\,\\mathrm{\\Omega }$的用电器，为保持电路中的电流不变，那么，电源的电压为多少？",
+  "answerText": "分析 （1）知道电压表和电流表的示数，利用欧姆定律求出连接短路位置到甲地的两段输电线的电阻值；\n已知$1\\,\\mathrm{m}$导线的电阻值，然后让总电阻除以一米导线的电阻即可求出导线的长度，由此确定出短路的地点离甲地的距离，从而得到短路处离乙地的距离．\n（2）导线与用电器串联，先计算两地间导线总电阻，电路的总电阻，由$U=IR$计算电源电压．\n解答 解：\n（1）由I=$\\frac{U}{R}$可知，连接短路处MN到甲地的两段输电线的电阻值：\nR=$\\frac{U}{I}=\\frac{1.5V}{0.03A}=50\\,\\mathrm{\\Omega }$；\n短路处距甲地一条输电线的电阻：R′$=\\frac{1}{2}$R=$\\frac{1}{2}\\times 50\\,\\mathrm{\\Omega }=25\\,\\mathrm{\\Omega }$；\n导线总长度：\nL=$\\frac{50Ω}{0.01Ω/m}=5000\\,\\mathrm{m}=5\\,\\mathrm{km}$，\n短路处MN离甲地的距离：\ns=$\\frac{1}{2}\\times L=\\frac{1}{2}\\times 5\\,\\mathrm{km}=2.5\\,\\mathrm{km}$．\n短路MN处与乙地的距离：$s=20\\,\\mathrm{km}-2.5\\,\\mathrm{km}=17.5\\,\\mathrm{km}$；\n（2）甲乙两地间输电线的总电阻：\n$R_{2}=0.01\\,\\mathrm{\\Omega /m}\\times 20000\\,\\mathrm{m}\\times 2=400\\,\\mathrm{\\Omega }$，\n电路的总电阻：\n$R=R_{1}+R_{2}=50\\,\\mathrm{\\Omega }+400\\,\\mathrm{\\Omega }=450\\,\\mathrm{\\Omega }$，\n由I=$\\frac{U}{R}$可得电源的电压：\n$U=I_{1}R=0.03\\,\\mathrm{A}\\times 450\\,\\mathrm{\\Omega }=13.5\\,\\mathrm{V}$．\n答：（1）短路位置MN离乙地的距离为$17.5\\,\\mathrm{km}$；\n（2）电源的电压为$13.5\\,\\mathrm{V}$．\n点评 本题考查了串联电路特点和欧姆定律的掌握和运用，知道短路的地点离甲地的距离为导线总长度的一半是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201701/158/f72a99fa.png",
+      "local": "images/c7/c7957da590160c2868f6c58d48b5c25ee85b030c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0197aa380617d07d0432de9f74678575",
+  "textHash": "8fe6f90481af73ae01e1",
+  "crawledAt": "2026-12-12T08:44:31.782Z"
+}

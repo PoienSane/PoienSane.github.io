@@ -1,0 +1,74 @@
+{
+  "id": "6a5ac96cee1f5afff9edf57ecdc624a8",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一辆汽车在平直的公路上行驶，从甲地经乙地到达丙地，若汽车在甲、乙两地间行驶所用时间为t，平均速度$v_{1}$；汽车在乙、丙两地间行驶的平均速度为$v_{2}$，行驶路程为s，则汽车在全程中的平均速度为</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152117.png\">"
+    },
+    {
+      "label": "B",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/19373.png\">"
+    },
+    {
+      "label": "C",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152119.png\">"
+    },
+    {
+      "label": "D",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/latex/152120.png\">"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：知道汽车在甲、乙两地间行驶所用时间和平均速度，利用速度公式可求甲乙两地的距离；<br>知道汽车在乙、丙两地间行驶的平均速度和行驶路程，利用速度公式可求在乙、丙两地间行驶所用时间；<br>最后利用总路程除以总时间求汽车在全程中的平均速度．<br>解答：甲乙两地的距离：<br>$s_{\\text{甲乙}}=v_{1}\\,\\mathrm{t}$；<br>甲丙之间的总路程：<br>$s_{\\text{总}}=s_{\\text{甲乙}}+s=v_{1}\\,\\mathrm{t}+s$；<br>在乙、丙两地间行驶所用时间：<br>$t_{\\text{乙丙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58377.png\">，<br>汽车行驶在甲丙之间用的总时间：<br>$t_{\\text{总}}=t+t_{\\text{乙丙}}=t+$<img src=\"https://thumb.zyjl.cn/pic5/latex/58377.png\">，<br>汽车在全程中的平均速度：<br>$v_{\\text{全程}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/205958.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231344.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/152119.png\">．<br>故选C．<br>点评：本题考查了学生对速度公式的掌握和运用，计算平均速度时要用总路程除以总时间，绝不是速度的平均（加起来被2除）．",
+  "answerIsImage": false,
+  "stemText": "一辆汽车在平直的公路上行驶，从甲地经乙地到达丙地，若汽车在甲、乙两地间行驶所用时间为t，平均速度$v_{1}$；汽车在乙、丙两地间行驶的平均速度为$v_{2}$，行驶路程为s，则汽车在全程中的平均速度为",
+  "answerText": "C 分析：知道汽车在甲、乙两地间行驶所用时间和平均速度，利用速度公式可求甲乙两地的距离；\n知道汽车在乙、丙两地间行驶的平均速度和行驶路程，利用速度公式可求在乙、丙两地间行驶所用时间；\n最后利用总路程除以总时间求汽车在全程中的平均速度．\n解答：甲乙两地的距离：\n$s_{\\text{甲乙}}=v_{1}\\,\\mathrm{t}$；\n甲丙之间的总路程：\n$s_{\\text{总}}=s_{\\text{甲乙}}+s=v_{1}\\,\\mathrm{t}+s$；\n在乙、丙两地间行驶所用时间：\n$t_{\\text{乙丙}}=$[图]，\n汽车行驶在甲丙之间用的总时间：\n$t_{\\text{总}}=t+t_{\\text{乙丙}}=t+$[图]，\n汽车在全程中的平均速度：\n$v_{\\text{全程}}=$[图]$=$[图]$=$[图]．\n故选C．\n点评：本题考查了学生对速度公式的掌握和运用，计算平均速度时要用总路程除以总时间，绝不是速度的平均（加起来被2除）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152117.png",
+      "local": "images/af/afa99a077ba3ae96985322a5a4e54ba1e6f95715.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19373.png",
+      "local": "images/bf/bf6d98cfe4d157f8c3a4d52243660d051d9cbdd4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152119.png",
+      "local": "images/42/4219ba4e24412098ecba1f1b97ef2ba98036310a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152120.png",
+      "local": "images/46/460eb3888781331235ffd9383dfccf8a75138baa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58377.png",
+      "local": "images/69/6988b5c76a8bd2a6efec0725a182878d4a12a811.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/205958.png",
+      "local": "images/76/7691029cee4e42eedadbcb445bd034e3f688879e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231344.png",
+      "local": "images/1e/1e26fbbee71fa4560dff48a4492ab9e39a90c026.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6a5ac96cee1f5afff9edf57ecdc624a8",
+  "textHash": "6c5de1001a6c6c472a93",
+  "crawledAt": "2026-12-12T10:01:10.705Z"
+}

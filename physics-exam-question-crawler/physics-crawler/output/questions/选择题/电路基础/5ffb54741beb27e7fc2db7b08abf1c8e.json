@@ -1,0 +1,54 @@
+{
+  "id": "5ffb54741beb27e7fc2db7b08abf1c8e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284a7c874b52.png\">如图所示为小刚同学探究导体的电流与电阻的关系的实验电路．实验过程中，他将$10\\,\\mathrm{\\Omega }$的定值 电阻更换为$15\\,\\mathrm{\\Omega }$的定值电阻后，闭合开关，接下来要进行的操作是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "减少电池的节数"
+    },
+    {
+      "label": "B",
+      "html": "将滑动变阻器滑片P向左移动"
+    },
+    {
+      "label": "C",
+      "html": "将滑动变阻器滑片P向右移动"
+    },
+    {
+      "label": "D",
+      "html": "记录电流表和电压表的示数"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：研究导体中的电流与电阻的关系，由控制变量法的思路可知，需要保证导体两端的电压不变，当电路中的电阻由$10\\,\\mathrm{\\Omega }$换成$15\\,\\mathrm{\\Omega }$时，分析定值电阻两点之间的电压怎样变化是此题的解题思路．<br>解答：在滑动变阻器的电阻值Rp不变的情况下，电路中由于将$10\\,\\mathrm{\\Omega }$的定值电阻换成$15\\,\\mathrm{\\Omega }$的定值电阻，使整个电路的电阻值$R_{\\text{总}}$增大．利用公式I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可知，电路中的总电流I减小．此时滑动变阻器两端的电压$U_{p}=IR_{p}$，由于$R_{p}$不变，I减小，导致了$U_{p}$的减小，而定值电阻两点之间的电压等于总电压减去滑动变阻器两端的电压，由于滑动变阻器两端的电压减小导致了定值电阻两点之间的电压增大，所以要减小定值电阻两点之间的电压$\\mathrm{U_{2}}$．根据公式$U_{2}=IR_{2}$可知，$\\mathrm{R_{2}}$为$15\\,\\mathrm{\\Omega }$不变，只能减小电路中的电流，所以要使电路中的电阻增大，即滑片P向右端移动增大电阻．<br>故选C．<br>点评：研究导体中的电流与电阻的关系，需要保证导体两端的电压不变是此题的突破点．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示为小刚同学探究导体的电流与电阻的关系的实验电路．实验过程中，他将$10\\,\\mathrm{\\Omega }$的定值 电阻更换为$15\\,\\mathrm{\\Omega }$的定值电阻后，闭合开关，接下来要进行的操作是",
+  "answerText": "C 分析：研究导体中的电流与电阻的关系，由控制变量法的思路可知，需要保证导体两端的电压不变，当电路中的电阻由$10\\,\\mathrm{\\Omega }$换成$15\\,\\mathrm{\\Omega }$时，分析定值电阻两点之间的电压怎样变化是此题的解题思路．\n解答：在滑动变阻器的电阻值Rp不变的情况下，电路中由于将$10\\,\\mathrm{\\Omega }$的定值电阻换成$15\\,\\mathrm{\\Omega }$的定值电阻，使整个电路的电阻值$R_{\\text{总}}$增大．利用公式I=[图]可知，电路中的总电流I减小．此时滑动变阻器两端的电压$U_{p}=IR_{p}$，由于$R_{p}$不变，I减小，导致了$U_{p}$的减小，而定值电阻两点之间的电压等于总电压减去滑动变阻器两端的电压，由于滑动变阻器两端的电压减小导致了定值电阻两点之间的电压增大，所以要减小定值电阻两点之间的电压$\\mathrm{U_{2}}$．根据公式$U_{2}=IR_{2}$可知，$\\mathrm{R_{2}}$为$15\\,\\mathrm{\\Omega }$不变，只能减小电路中的电流，所以要使电路中的电阻增大，即滑片P向右端移动增大电阻．\n故选C．\n点评：研究导体中的电流与电阻的关系，需要保证导体两端的电压不变是此题的突破点．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284a7c874b52.png",
+      "local": "images/94/943d79b0ee3efffc243d8d78c7532d0ce21ae5c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5ffb54741beb27e7fc2db7b08abf1c8e",
+  "textHash": "97179903dc924e810856",
+  "crawledAt": "2026-12-12T08:47:37.062Z"
+}

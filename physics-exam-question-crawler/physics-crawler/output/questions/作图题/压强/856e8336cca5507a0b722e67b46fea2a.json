@@ -1,0 +1,53 @@
+{
+  "id": "856e8336cca5507a0b722e67b46fea2a",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69b45b2a2f.png\">俯卧撑是一项常见的健身项目．如图是小明同学做俯卧撑时的示意图，他的身体可视为杠杆，O点为支点．A点为重心，重力为$500\\,\\mathrm{N}$．<br>（1）他将身体撑起时，地面对双手的支持力至少为多大？．<br>（2）若每个手掌的面积约为$150\\,\\mathrm{cm^{2}}$，双手对地面的压强为多大？<br>（3）若他在$1\\,\\mathrm{min}$内做了30个俯卧撑，每次肩部上升的距离均为$0.4\\,\\mathrm{m}$，则他的功率至少为多大？</p>",
+  "options": [],
+  "answer": "<em></em><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69b45dd509.png\">解：（1）人的身体相当于杠杆，脚是支点，人的重力是阻力，地面对双手的支持力是动力，根据杠杆平衡条件得：<br>$G\\times L_{2}=F\\times L_{1}$，<br>$500\\,\\mathrm{N}\\times 0.9\\,\\mathrm{m}=F\\times$（$0.9\\,\\mathrm{m}+0.6\\,\\mathrm{m}$），<br>∴$F=300\\,\\mathrm{N}$．<br>（2）每个手掌的面积约为$150\\,\\mathrm{cm^{2}}$，所以受力面积是$S=2\\times 150\\,\\mathrm{cm^{2}}=300\\,\\mathrm{cm^{2}}=3\\times 10^{-2}\\,\\mathrm{m^{2}}$，<br>物体间力的作用是相互的，地面对双手的支持力是$300\\,\\mathrm{N}$，所以双手对地面的压力是$300\\,\\mathrm{N}$，<br>所以双手对地面的压强：p=<img src=\"https://thumb.zyjl.cn/pic5/latex/234064.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/515020.png\">$=10^{4}\\,\\mathrm{Pa}$．<br>（3）做一个俯卧撑时，支持力对人做功：$W=Fh=300\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m}=120\\,\\mathrm{J}$，<br>所以做30个俯卧撑做功W'$=30\\times 120\\,\\mathrm{J}=3600\\,\\mathrm{J}$．<br>做俯卧撑的功率：P=<img src=\"https://thumb.zyjl.cn/pic5/latex/176736.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/282642.png\">$=60\\,\\mathrm{W}$．<br>答：（1）地面对双手的支持力至少为$300\\,\\mathrm{N}$．<br>（2）双手对地面的压强为$10^{4}\\,\\mathrm{Pa}$．<br>（3）他的功率至少为$60\\,\\mathrm{W}$．<br>分析：（1）找到动力臂、动力、阻力臂、阻力，根据杠杆平衡条件求出地面对双手的支持力．<br>（2）知道双手对地面压力和受力面积，根据压强公式求出双手对地面的压强．<br>（3）知道地面对双手的支持力和肩移动的距离，求出做功多少，求出功率大小．<br>点评：本题通过学生的体育活动考查了杠杆平衡条件、压强、相互作用力、做功、功率等重要的知识点，综合性很强，给解题带来一定的难度，同时也体现了生活和物理的密切关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]俯卧撑是一项常见的健身项目．如图是小明同学做俯卧撑时的示意图，他的身体可视为杠杆，O点为支点．A点为重心，重力为$500\\,\\mathrm{N}$．\n（1）他将身体撑起时，地面对双手的支持力至少为多大？．\n（2）若每个手掌的面积约为$150\\,\\mathrm{cm^{2}}$，双手对地面的压强为多大？\n（3）若他在$1\\,\\mathrm{min}$内做了30个俯卧撑，每次肩部上升的距离均为$0.4\\,\\mathrm{m}$，则他的功率至少为多大？",
+  "answerText": "[图]解：（1）人的身体相当于杠杆，脚是支点，人的重力是阻力，地面对双手的支持力是动力，根据杠杆平衡条件得：\n$G\\times L_{2}=F\\times L_{1}$，\n$500\\,\\mathrm{N}\\times 0.9\\,\\mathrm{m}=F\\times$（$0.9\\,\\mathrm{m}+0.6\\,\\mathrm{m}$），\n∴$F=300\\,\\mathrm{N}$．\n（2）每个手掌的面积约为$150\\,\\mathrm{cm^{2}}$，所以受力面积是$S=2\\times 150\\,\\mathrm{cm^{2}}=300\\,\\mathrm{cm^{2}}=3\\times 10^{-2}\\,\\mathrm{m^{2}}$，\n物体间力的作用是相互的，地面对双手的支持力是$300\\,\\mathrm{N}$，所以双手对地面的压力是$300\\,\\mathrm{N}$，\n所以双手对地面的压强：p=[图]$=$[图]$=10^{4}\\,\\mathrm{Pa}$．\n（3）做一个俯卧撑时，支持力对人做功：$W=Fh=300\\,\\mathrm{N}\\times 0.4\\,\\mathrm{m}=120\\,\\mathrm{J}$，\n所以做30个俯卧撑做功W'$=30\\times 120\\,\\mathrm{J}=3600\\,\\mathrm{J}$．\n做俯卧撑的功率：P=[图]$=$[图]$=60\\,\\mathrm{W}$．\n答：（1）地面对双手的支持力至少为$300\\,\\mathrm{N}$．\n（2）双手对地面的压强为$10^{4}\\,\\mathrm{Pa}$．\n（3）他的功率至少为$60\\,\\mathrm{W}$．\n分析：（1）找到动力臂、动力、阻力臂、阻力，根据杠杆平衡条件求出地面对双手的支持力．\n（2）知道双手对地面压力和受力面积，根据压强公式求出双手对地面的压强．\n（3）知道地面对双手的支持力和肩移动的距离，求出做功多少，求出功率大小．\n点评：本题通过学生的体育活动考查了杠杆平衡条件、压强、相互作用力、做功、功率等重要的知识点，综合性很强，给解题带来一定的难度，同时也体现了生活和物理的密切关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69b45b2a2f.png",
+      "local": "images/73/730efb58e7d151ef3ca669dd44ce6071bcd7a654.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69b45dd509.png",
+      "local": "images/f5/f5dce654001136a10dda0586c3a105d3acf2c8dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/234064.png",
+      "local": "images/98/98bf97f3f7f56f944e7f158a90779e1bcb3f533a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/515020.png",
+      "local": "images/e6/e60ff41e85b56e41c31c34868d8d2cc553995f79.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176736.png",
+      "local": "images/39/397a53fe7c6df2d116143846287c30b6347768dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/282642.png",
+      "local": "images/13/131ba2ade1bf904753ba8b4d899aa733271c6e2d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_856e8336cca5507a0b722e67b46fea2a",
+  "textHash": "9065d33677ea49de9af0",
+  "crawledAt": "2026-12-12T09:27:57.700Z"
+}

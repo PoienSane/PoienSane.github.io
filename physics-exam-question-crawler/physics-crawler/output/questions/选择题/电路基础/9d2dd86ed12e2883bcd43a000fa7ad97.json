@@ -1,0 +1,54 @@
+{
+  "id": "9d2dd86ed12e2883bcd43a000fa7ad97",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69cf151583.png\">如图所示，先闭合开关$\\mathrm{S_{1}}$，再闭合开关$\\mathrm{S_{2}}$，电路中消耗的电能将</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "减小"
+    },
+    {
+      "label": "B",
+      "html": "增大"
+    },
+    {
+      "label": "C",
+      "html": "不变"
+    },
+    {
+      "label": "D",
+      "html": "无法判断"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：根据题意先闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在电路中，再闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$不工作，$\\mathrm{R_{1}}$工作，根据电功的公式就可求出电能的变化．<br>解答：先闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在电路中，再闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$不工作，$\\mathrm{R_{1}}$工作，<br>根据串联电路规律$R_{\\text{总}}=R_{1}+R_{2}$，所以$R_{\\text{总}}$＞$\\mathrm{R_{1}}$，<br>根据电功公式$W=UIt=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t，电路闭合前后，电压和通电时间相等，闭合前电阻大于闭合后，<br>所以电能增大，故选择B．<br>点评：本题考查了串联电阻的规律和电功的计算，属于中档题．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，先闭合开关$\\mathrm{S_{1}}$，再闭合开关$\\mathrm{S_{2}}$，电路中消耗的电能将",
+  "answerText": "B 分析：根据题意先闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在电路中，再闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$不工作，$\\mathrm{R_{1}}$工作，根据电功的公式就可求出电能的变化．\n解答：先闭合开关$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联在电路中，再闭合开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$不工作，$\\mathrm{R_{1}}$工作，\n根据串联电路规律$R_{\\text{总}}=R_{1}+R_{2}$，所以$R_{\\text{总}}$＞$\\mathrm{R_{1}}$，\n根据电功公式$W=UIt=$[图]t，电路闭合前后，电压和通电时间相等，闭合前电阻大于闭合后，\n所以电能增大，故选择B．\n点评：本题考查了串联电阻的规律和电功的计算，属于中档题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69cf151583.png",
+      "local": "images/d4/d41260872377378e53f2c24e47f3a9400c5e52d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9d2dd86ed12e2883bcd43a000fa7ad97",
+  "textHash": "87b6a3ce612e6ca4de34",
+  "crawledAt": "2026-12-12T09:22:28.436Z"
+}

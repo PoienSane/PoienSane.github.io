@@ -1,0 +1,41 @@
+{
+  "id": "c935422aa78522a1acdc8e878eb207bd",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明想测某未知电阻Rx的阻值，设计了如图所示电路图（R0为已知阻值的定值电阻），并设计了如下实验步骤，请帮他把缺少的步骤补全，并用已知物理量的符号和测量物理量的符号写出未知电阻Rx的表达式。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/07/09/4056cdb8/SYS201905070910095479241105_ST/SYS201905070910095479241105_ST.001.png\" width=\"153\" height=\"119\"></p><p>实验步骤： </p><p>（1）按照设计的电路图连接电路</p><p>（2）断开S2、闭合S1记录电流表示数为I1</p><p>（3）________ </p><p>（4）表达式：Rx $=$________ 。</p>",
+  "options": [],
+  "answer": "断开S1、闭合S2记录电流表示数为I2I1 R0/ I2（或I1 R0/ I2- I1）",
+  "analysis": "【解析】</p><p>实验步骤：(1)按电路图连接电路。(2)断开S2、闭合S1记录电流表示数为I1；(3)断开S1、闭合S2记录电流表示数为I2(或S1和S2都闭合记录电流表示数为I2)；(4)表达式：Rx＝<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/07/09/4056cdb8/SYS201905070910095479241105_DA/SYS201905070910095479241105_DA.001.png\" width=\"11\" height=\"38\" class=\"math-img\">R0(或<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/07/09/4056cdb8/SYS201905070910095479241105_DA/SYS201905070910095479241105_DA.002.png\" width=\"34\" height=\"38\" class=\"math-img\">R0).</p>",
+  "answerIsImage": false,
+  "stemText": "小明想测某未知电阻Rx的阻值，设计了如图所示电路图（R0为已知阻值的定值电阻），并设计了如下实验步骤，请帮他把缺少的步骤补全，并用已知物理量的符号和测量物理量的符号写出未知电阻Rx的表达式。\n[图]\n实验步骤： \n（1）按照设计的电路图连接电路\n（2）断开S2、闭合S1记录电流表示数为I1\n（3）________ \n（4）表达式：Rx $=$________ 。",
+  "answerText": "断开S1、闭合S2记录电流表示数为I2I1 R0/ I2（或I1 R0/ I2- I1） 【解析】\n实验步骤：(1)按电路图连接电路。(2)断开S2、闭合S1记录电流表示数为I1；(3)断开S1、闭合S2记录电流表示数为I2(或S1和S2都闭合记录电流表示数为I2)；(4)表达式：Rx＝[图]R0(或[图]R0).",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/07/09/4056cdb8/SYS201905070910095479241105_ST/SYS201905070910095479241105_ST.001.png",
+      "local": "images/46/461e8bbee365a51f9af95139410881a86c0226b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/07/09/4056cdb8/SYS201905070910095479241105_DA/SYS201905070910095479241105_DA.001.png",
+      "local": "images/0d/0d70911cae3e5b2cdfc1d04c2f9e25de7a204d1c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/07/09/4056cdb8/SYS201905070910095479241105_DA/SYS201905070910095479241105_DA.002.png",
+      "local": "images/1f/1f298f525ea5799b3e5e9cf67ad2a86534b9ac49.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c935422aa78522a1acdc8e878eb207bd",
+  "textHash": "e8b856a91203d1ddc007",
+  "crawledAt": "2026-12-12T09:29:41.122Z"
+}

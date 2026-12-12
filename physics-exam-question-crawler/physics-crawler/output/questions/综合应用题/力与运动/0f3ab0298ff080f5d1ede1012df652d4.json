@@ -1,0 +1,101 @@
+{
+  "id": "0f3ab0298ff080f5d1ede1012df652d4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "力与运动",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年北京市西城区中考一模物理试卷（带解析）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "<p>建筑工人使用如图所示装置，将质量分布均匀的长方体水泥板M吊起后放入水中。工人通过控制电动机A、电动机B，始终保持水泥板M所受拉力竖直向上。当电动机A对绳的拉力为零时，电动机A对地面的压强为$p_{0}$；当水泥板M一端被竖直滑轮组拉起，另一端仍停在地面上，且水泥板M与水平地面成某角度时，电动机A对地面的压强为$p_{1}$；当水泥板M被竖直滑轮组拉离地面时，电动机A对地面的压强为$p_{2}$；当将水泥板M被悬挂着浸没在水中时，电动机A对地面的压强为$p_{3}$。已知：水泥板M的体积$V_{M}$为$0.1\\,\\mathrm{m^{3}}$，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/cc/d/1fasv3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/8c/5/jnvsp1.png\">$=5250\\,\\mathrm{Pa}$，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d1/6/bxkfd1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/26/7/vetgy.png\">$=10250\\,\\mathrm{Pa}$，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/82/c/lpome.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/87/3/1zbdx2.png\">$=5250\\,\\mathrm{Pa}$，不计绳重和轴摩擦。（g取$10\\,\\mathrm{N/kg}$）求：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/94/0/t7yfd1.jpg\"><br>（1）竖直滑轮组中动滑轮的总重力G_{动}_{}；$_{}$ <br>（2）水泥板M所受重力$G_{M}$； <br>（3）竖直滑轮组提拉水泥板M将其立起的过程中机械效率$\\eta$。（结果保留两位有效数字）</p>",
+  "options": [],
+  "answer": "<i>（1）$50\\,\\mathrm{N}$（2）$2000\\,\\mathrm{N}$（3）95%</i></p> <p>解析<i>试题分析：（1）设电动机A的底面积为S，当水泥板M未拉离地面时，水泥板M可看做以未离地端为支点的杠杆，其所受重力和悬挂端拉力如图1甲所示，动滑轮受力分析如图1乙所示，电动机A受力分析如图1丙所示．可得：<img src=\"https://thumb.zyjl.cn/pic5/tikupic/c7/f/za2yi.png\">、$4\\,\\mathrm{F}_{1}=G_{\\text{动}}+T_{1}$、$F_{1}=G_{A}-N_{1}=N_{0}-N_{1}=S$?$\\Delta p_{1}$；当水泥板M拉离地面尚未入水时，水泥板M受力分析如图2甲所示，动滑轮受力分析如图2乙所示，电动机A受力分析如图2丙所示，可得$T_{2}=G_{M}$、$4\\,\\mathrm{F}_{2}=G_{\\text{动}}+T_{2}$、$F_{2}=G_{A}-N_{2}=N_{0}-N_{2}=S$?$\\Delta p_{2}$；当水泥板M完全浸没在水中时，水泥板M受力分析如图3甲所示，动滑轮受力分析如图3乙所示，电动机A受力分析如图3丙所示，可得：$T_{3}=G_{M}-F_{\\text{浮}}$、$4\\,\\mathrm{F}_{3}=G_{\\text{动}}+T_{3}$、$F_{3}=G_{A}-N_{3}=N_{0}-N_{3}=S$?$\\Delta p_{3}$，知道水泥板的体积，利用阿基米德原理求水泥板浸没在水中时受浮力，以上联立求得电动机A的底面积、$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$、$\\mathrm{F_{3}}$，进而求出动滑轮重；（2）根据$T_{2}=G_{M}$、$4\\,\\mathrm{F}_{2}=G_{\\text{动}}+T_{2}$求水泥板M所受重力；（3）求出$\\mathrm{T_{1}}$，利用效率公式求竖直滑轮组提拉水泥板M将其立起的过程中机械效率．<br>解：（1）设电动机A的底面积为S ： $G_{A}$＝$S\\cdot p_{0}$＝$\\mathrm{N_{0}}$ <br>当水泥板M未拉离地面时，水泥板M可看做以未离地端为支点的杠杆，其所受重力和悬挂端拉力如图甲所示，动滑轮受力分析如图乙所示，电动机A受力分析如图丙所示。<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/bd/8/1wk2q.png\"><br>$\\mathrm{T_{1}}$＝$G_{M}/2_{}$ ①<br>$4\\,\\mathrm{F}_{1}$＝$G_{\\text{动}}+T_{1}$ ②<br>$\\mathrm{F_{1}}$＝$G_{A}$—$\\mathrm{N_{1}}$＝$\\mathrm{N_{0}}$—$\\mathrm{N_{1}}$＝$S\\cdot$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/cc/d/1fasv3.png\"> ③<br>当水泥板M拉离地面尚未入水时，水泥板M受力分析如图甲所示，动滑轮受力分析如图乙所示，电动机A受力分析如图丙所示；<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/9e/5/l2zrw1.png\"><br>$\\mathrm{T_{2}}$＝$G_{M}$ ④<br>$4\\,\\mathrm{F}_{2}$＝$G_{\\text{动}}+T_{2}$ ⑤<br>$\\mathrm{F_{2}}$＝$G_{A}$—$\\mathrm{N_{2}}$＝$\\mathrm{N_{0}}$—$\\mathrm{N_{2}}$＝$S\\cdot$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d1/6/bxkfd1.png\"> ⑥<br>当水泥板M完全浸没在水中时，水泥板M受力分析如图甲所示，动滑轮受力分析如图乙所示，电动机A受力分析如图丙所示；<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/13/1/d16sa1.png\"><br>$\\mathrm{T_{3}}$＝$G_{M}$—F_{浮}_{}⑦<br>$4\\,\\mathrm{F}_{3}$＝$G_{\\text{动}}+T_{3}$⑧<br>$\\mathrm{F_{3}}$＝$G_{A}$—$\\mathrm{N_{3}}$＝$\\mathrm{N_{0}}$—$\\mathrm{N_{3}}$＝$S\\cdot$<img src=\"https://thumb.zyjl.cn/pic5/tikupic/e0/e/1wyec4.png\"> ⑨ <br>力的平衡方程<br>受力分析图 <br>水泥板M浸没在水中时所受浮力<br>$F_{\\text{浮}}=r_{\\text{水}}gV_{M}=10^{3}\\,\\mathrm{N}$ <br>由⑥式—⑨式，⑤式—⑧式，④式—⑦式，<br>解得：4 S（<img src=\"https://thumb.zyjl.cn/pic5/tikupic/d1/6/bxkfd1.png\">—<img src=\"https://thumb.zyjl.cn/pic5/tikupic/e0/e/1wyec4.png\">）$=F_{\\text{浮}}$，则$S=0.05\\,\\mathrm{m^{2}}$，$\\mathrm{F_{1}}$＝$\\mathrm{F_{3}}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/f3/f/16bcx3.png\">N，$\\mathrm{F_{2}}$＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/ef/9/1t2cv2.png\">N <br>由①②④⑤式，解得：$G_{\\text{动}}$＝$50\\,\\mathrm{N}$ <br>（2）$G_{M}$＝$2000\\,\\mathrm{N}$ <br>$\\mathrm{T_{1}}$＝$1000\\,\\mathrm{N}$<br>（3）h＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/7a/0/10nay2.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/35/5/itgcb.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/fd/3/gjkex.png\">＝<img src=\"https://thumb.zyjl.cn/pic5/tikupic/e4/4/1zqg14.png\">$\\approx 95\\%$ <br>考点：此题考查的是力学的综合知识。<br>点评：本题为力学综合题，考查了重力公式、压强公式、阿基米德原理、使用滑轮组拉力的计算，知识点多、综合性强，能画出受力示意图帮助分析是解题的关键．</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "建筑工人使用如图所示装置，将质量分布均匀的长方体水泥板M吊起后放入水中。工人通过控制电动机A、电动机B，始终保持水泥板M所受拉力竖直向上。当电动机A对绳的拉力为零时，电动机A对地面的压强为$p_{0}$；当水泥板M一端被竖直滑轮组拉起，另一端仍停在地面上，且水泥板M与水平地面成某角度时，电动机A对地面的压强为$p_{1}$；当水泥板M被竖直滑轮组拉离地面时，电动机A对地面的压强为$p_{2}$；当将水泥板M被悬挂着浸没在水中时，电动机A对地面的压强为$p_{3}$。已知：水泥板M的体积$V_{M}$为$0.1\\,\\mathrm{m^{3}}$，[图]$=$[图]$=5250\\,\\mathrm{Pa}$，[图]$=$[图]$=10250\\,\\mathrm{Pa}$，[图]$=$[图]$=5250\\,\\mathrm{Pa}$，不计绳重和轴摩擦。（g取$10\\,\\mathrm{N/kg}$）求：\n[图]\n（1）竖直滑轮组中动滑轮的总重力G_{动}_{}；$_{}$ \n（2）水泥板M所受重力$G_{M}$； \n（3）竖直滑轮组提拉水泥板M将其立起的过程中机械效率$\\eta$。（结果保留两位有效数字）",
+  "answerText": "（1）$50\\,\\mathrm{N}$（2）$2000\\,\\mathrm{N}$（3）95%\n 解析试题分析：（1）设电动机A的底面积为S，当水泥板M未拉离地面时，水泥板M可看做以未离地端为支点的杠杆，其所受重力和悬挂端拉力如图1甲所示，动滑轮受力分析如图1乙所示，电动机A受力分析如图1丙所示．可得：[图]、$4\\,\\mathrm{F}_{1}=G_{\\text{动}}+T_{1}$、$F_{1}=G_{A}-N_{1}=N_{0}-N_{1}=S$?$\\Delta p_{1}$；当水泥板M拉离地面尚未入水时，水泥板M受力分析如图2甲所示，动滑轮受力分析如图2乙所示，电动机A受力分析如图2丙所示，可得$T_{2}=G_{M}$、$4\\,\\mathrm{F}_{2}=G_{\\text{动}}+T_{2}$、$F_{2}=G_{A}-N_{2}=N_{0}-N_{2}=S$?$\\Delta p_{2}$；当水泥板M完全浸没在水中时，水泥板M受力分析如图3甲所示，动滑轮受力分析如图3乙所示，电动机A受力分析如图3丙所示，可得：$T_{3}=G_{M}-F_{\\text{浮}}$、$4\\,\\mathrm{F}_{3}=G_{\\text{动}}+T_{3}$、$F_{3}=G_{A}-N_{3}=N_{0}-N_{3}=S$?$\\Delta p_{3}$，知道水泥板的体积，利用阿基米德原理求水泥板浸没在水中时受浮力，以上联立求得电动机A的底面积、$\\mathrm{F_{1}}$、$\\mathrm{F_{2}}$、$\\mathrm{F_{3}}$，进而求出动滑轮重；（2）根据$T_{2}=G_{M}$、$4\\,\\mathrm{F}_{2}=G_{\\text{动}}+T_{2}$求水泥板M所受重力；（3）求出$\\mathrm{T_{1}}$，利用效率公式求竖直滑轮组提拉水泥板M将其立起的过程中机械效率．\n解：（1）设电动机A的底面积为S ： $G_{A}$＝$S\\cdot p_{0}$＝$\\mathrm{N_{0}}$ \n当水泥板M未拉离地面时，水泥板M可看做以未离地端为支点的杠杆，其所受重力和悬挂端拉力如图甲所示，动滑轮受力分析如图乙所示，电动机A受力分析如图丙所示。\n[图]\n$\\mathrm{T_{1}}$＝$G_{M}/2_{}$ ①\n$4\\,\\mathrm{F}_{1}$＝$G_{\\text{动}}+T_{1}$ ②\n$\\mathrm{F_{1}}$＝$G_{A}$—$\\mathrm{N_{1}}$＝$\\mathrm{N_{0}}$—$\\mathrm{N_{1}}$＝$S\\cdot$[图] ③\n当水泥板M拉离地面尚未入水时，水泥板M受力分析如图甲所示，动滑轮受力分析如图乙所示，电动机A受力分析如图丙所示；\n[图]\n$\\mathrm{T_{2}}$＝$G_{M}$ ④\n$4\\,\\mathrm{F}_{2}$＝$G_{\\text{动}}+T_{2}$ ⑤\n$\\mathrm{F_{2}}$＝$G_{A}$—$\\mathrm{N_{2}}$＝$\\mathrm{N_{0}}$—$\\mathrm{N_{2}}$＝$S\\cdot$[图] ⑥\n当水泥板M完全浸没在水中时，水泥板M受力分析如图甲所示，动滑轮受力分析如图乙所示，电动机A受力分析如图丙所示；\n[图]\n$\\mathrm{T_{3}}$＝$G_{M}$—F_{浮}_{}⑦\n$4\\,\\mathrm{F}_{3}$＝$G_{\\text{动}}+T_{3}$⑧\n$\\mathrm{F_{3}}$＝$G_{A}$—$\\mathrm{N_{3}}$＝$\\mathrm{N_{0}}$—$\\mathrm{N_{3}}$＝$S\\cdot$[图] ⑨ \n力的平衡方程\n受力分析图 \n水泥板M浸没在水中时所受浮力\n$F_{\\text{浮}}=r_{\\text{水}}gV_{M}=10^{3}\\,\\mathrm{N}$ \n由⑥式—⑨式，⑤式—⑧式，④式—⑦式，\n解得：4 S（[图]—[图]）$=F_{\\text{浮}}$，则$S=0.05\\,\\mathrm{m^{2}}$，$\\mathrm{F_{1}}$＝$\\mathrm{F_{3}}$＝[图]N，$\\mathrm{F_{2}}$＝[图]N \n由①②④⑤式，解得：$G_{\\text{动}}$＝$50\\,\\mathrm{N}$ \n（2）$G_{M}$＝$2000\\,\\mathrm{N}$ \n$\\mathrm{T_{1}}$＝$1000\\,\\mathrm{N}$\n（3）h＝[图]＝[图]＝[图]＝[图]$\\approx 95\\%$ \n考点：此题考查的是力学的综合知识。\n点评：本题为力学综合题，考查了重力公式、压强公式、阿基米德原理、使用滑轮组拉力的计算，知识点多、综合性强，能画出受力示意图帮助分析是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/cc/d/1fasv3.png",
+      "local": "images/aa/aaa497b7d0efb643f74d0a4fc46663e95d80e187.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/8c/5/jnvsp1.png",
+      "local": "images/bd/bdc8401fa7889538abd8888b6e92e1e8d7403853.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/d1/6/bxkfd1.png",
+      "local": "images/b3/b3cb43ab72b61b5610befd60193a2c42921d05fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/26/7/vetgy.png",
+      "local": "images/d3/d3c4e9d17b79af81a61190631c889509c2f7a3d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/82/c/lpome.png",
+      "local": "images/43/431bb8b990b0f4b6a76ced06d29c46a5482e8efd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/87/3/1zbdx2.png",
+      "local": "images/10/1001deb74a4e2f4ed1addd82bf7bad9372b1592a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/94/0/t7yfd1.jpg",
+      "local": "images/c9/c9132474cf1ab9aeb1a8396f08e3fac3e3b4ab79.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/c7/f/za2yi.png",
+      "local": "images/44/44348fe9b1d2a8f771b56c4d2175a7f48a8642f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/bd/8/1wk2q.png",
+      "local": "images/e3/e32442634f4e8cc4e4516ed4085ba50f45a86b84.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/9e/5/l2zrw1.png",
+      "local": "images/9a/9acc6274adb3dfa68457cf6464cdf13d2b45d6dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/13/1/d16sa1.png",
+      "local": "images/15/15d3d6d12f2b2653b57a34b93fe779d7b0909298.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/e0/e/1wyec4.png",
+      "local": "images/69/694ff3cbd5186fb723253dfa819d775316b69f8b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/f3/f/16bcx3.png",
+      "local": "images/cd/cde3e701e50f97ececdf9439ffae2ecf664879ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/ef/9/1t2cv2.png",
+      "local": "images/74/744c11333f8a185be9084f5cb6eee38adcaa2092.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/7a/0/10nay2.png",
+      "local": "images/d6/d65963d1fe381c56487e3a3977d1265a10fd19c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/35/5/itgcb.png",
+      "local": "images/dd/dd29ddab1e63d632e53ba6b1c7a1833184aad6f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/fd/3/gjkex.png",
+      "local": "images/f5/f598c21b31d9c1b0d1be10839cba4f16b5c71dc0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/e4/4/1zqg14.png",
+      "local": "images/e5/e5a50604640050dd9476aa070d8021bfbfa7ebe8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 81,
+  "formulaFailed": 2,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0f3ab0298ff080f5d1ede1012df652d4",
+  "textHash": "9a121bbd71a142f65aea",
+  "crawledAt": "2026-12-12T09:35:25.481Z"
+}

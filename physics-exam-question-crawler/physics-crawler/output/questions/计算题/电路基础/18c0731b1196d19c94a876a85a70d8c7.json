@@ -1,0 +1,33 @@
+{
+  "id": "18c0731b1196d19c94a876a85a70d8c7",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201012/16/9a66550a.png\">如图所示，电源电压为$6\\,\\mathrm{V}$且保持不变，小灯泡L的规格为”$3\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”，滑动变阻器的最大阻值为$12\\,\\mathrm{\\Omega }$，电流表的量程为0～$3\\,\\mathrm{A}$．<br>（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，小灯泡L恰能正常发光，$\\mathrm{R_{1}}$的阻值为多大？在$10\\,\\mathrm{s}$内电流通过$\\mathrm{R_{1}}$所产生的热量是多少？<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，要使电流表安全使用，变阻器接入电路的阻值不得小于多少？$\\mathrm{R_{2}}$的电功率的变化范围是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）$S_{l}$、$\\mathrm{S_{2}}$断开时，L与$\\mathrm{R_{1}}$串联，且L正常发光，可求出灯泡L的电阻和正常工作的电流，再根据欧姆定律，求得串联电路的总电阻．<br>（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，L被短路，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$U=U_{1}=U_{2}=6\\,\\mathrm{V}$，电流表测干路的电流，$I_{\\text{总}}\\leq 3\\,\\mathrm{A}$，求出通过滑动变阻器的最小电流，根据R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>，得出最小电阻．<br>由变阻器$\\mathrm{R_{2}}$的阻值范围，再根据P=<table><tbody><tr><td>U2</td></tr><tr><td>R</td></tr></tbody></table>求得P的变化范围．</p><p><em>解答：</em>解：（1）$R_{L}=$<table><tbody><tr><td><table><tbody><tr><td>U</td><td>2额</td></tr></tbody></table></td></tr><tr><td>P额</td></tr></tbody></table>$=$<table><tbody><tr><td>($3\\,\\mathrm{V})2$</td></tr><tr><td>$3\\,\\mathrm{W}$</td></tr></tbody></table>$=3\\,\\mathrm{\\Omega }$<br>$S_{l}$、$\\mathrm{S_{2}}$断开时，L与$\\mathrm{R_{1}}$串联，且正常发光<br>∴I=<table><tbody><tr><td>P额</td></tr><tr><td>U额</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{W}$</td></tr><tr><td>$3\\,\\mathrm{V}$</td></tr></tbody></table>$=1\\,\\mathrm{A}$<br>∴$R_{\\text{总}}=$<table><tbody><tr><td>U总</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$1\\,\\mathrm{A}$</td></tr></tbody></table>$=6\\,\\mathrm{\\Omega }$<br>∴$R_{1}=6\\,\\mathrm{\\Omega }-3\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$．<br>$Q=I^{2}R_{1}\\,\\mathrm{t}=$（$1\\,\\mathrm{A}$）$^{2}\\times 3\\,\\mathrm{\\Omega }\\times 10S=30\\,\\mathrm{J}$．<br>（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，L被短路，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$U_{1}=U_{2}=6\\,\\mathrm{V}$<br>为使电流表安全使用，必须有$I_{\\text{总}}\\leq 3\\,\\mathrm{A}$，<br>又$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$3\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=2\\,\\mathrm{A}$<br>∴$I_{2}\\leq 1\\,\\mathrm{A}$，即<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>R2</td></tr></tbody></table>$\\leq 1\\,\\mathrm{A}$<br>∴$R_{2}\\geq 6\\,\\mathrm{\\Omega }$<br>即变阻器$\\mathrm{R_{2}}$的阻值范围为$6\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．<br>∴由p=<table><tbody><tr><td>U2</td></tr><tr><td>R2</td></tr></tbody></table>可知：$\\mathrm{R_{2}}$功率范围是：$3\\,\\mathrm{W}$～$6\\,\\mathrm{W}$．<br>答：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，小灯泡L恰能正常发光，$\\mathrm{R_{1}}$的阻值为$3\\,\\mathrm{\\Omega }$．在$10\\,\\mathrm{s}$内电流通过$\\mathrm{R_{1}}$所产生的热量是$30\\,\\mathrm{J}$．<br>（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，要使电流表安全使用，变阻器接入电路的阻值不得小于$6\\,\\mathrm{\\Omega }$．$\\mathrm{R_{2}}$的电功率的变化范围是$3\\,\\mathrm{W}-6\\,\\mathrm{W}$．</p><p><em>点评：</em>该题考查了欧姆定律及动态电路分析，根据开关断开和闭合情况判断电路连接方式，具有一定的难度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电源电压为$6\\,\\mathrm{V}$且保持不变，小灯泡L的规格为”$3\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”，滑动变阻器的最大阻值为$12\\,\\mathrm{\\Omega }$，电流表的量程为0～$3\\,\\mathrm{A}$．\n（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，小灯泡L恰能正常发光，$\\mathrm{R_{1}}$的阻值为多大？在$10\\,\\mathrm{s}$内电流通过$\\mathrm{R_{1}}$所产生的热量是多少？\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，要使电流表安全使用，变阻器接入电路的阻值不得小于多少？$\\mathrm{R_{2}}$的电功率的变化范围是多少？",
+  "answerText": "分析：（1）$S_{l}$、$\\mathrm{S_{2}}$断开时，L与$\\mathrm{R_{1}}$串联，且L正常发光，可求出灯泡L的电阻和正常工作的电流，再根据欧姆定律，求得串联电路的总电阻．\n（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，L被短路，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$U=U_{1}=U_{2}=6\\,\\mathrm{V}$，电流表测干路的电流，$I_{\\text{总}}\\leq 3\\,\\mathrm{A}$，求出通过滑动变阻器的最小电流，根据R=U | \nI | \n，得出最小电阻．\n由变阻器$\\mathrm{R_{2}}$的阻值范围，再根据P=U2 | \nR | \n求得P的变化范围．\n解答：解：（1）$R_{L}=$U | 2额 | \n | \nP额 | \n$=$($3\\,\\mathrm{V})2$ | \n$3\\,\\mathrm{W}$ | \n$=3\\,\\mathrm{\\Omega }$\n$S_{l}$、$\\mathrm{S_{2}}$断开时，L与$\\mathrm{R_{1}}$串联，且正常发光\n∴I=P额 | \nU额 | \n$=$$3\\,\\mathrm{W}$ | \n$3\\,\\mathrm{V}$ | \n$=1\\,\\mathrm{A}$\n∴$R_{\\text{总}}=$U总 | \nI | \n$=$$6\\,\\mathrm{V}$ | \n$1\\,\\mathrm{A}$ | \n$=6\\,\\mathrm{\\Omega }$\n∴$R_{1}=6\\,\\mathrm{\\Omega }-3\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$．\n$Q=I^{2}R_{1}\\,\\mathrm{t}=$（$1\\,\\mathrm{A}$）$^{2}\\times 3\\,\\mathrm{\\Omega }\\times 10S=30\\,\\mathrm{J}$．\n（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，L被短路，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联，$U_{1}=U_{2}=6\\,\\mathrm{V}$\n为使电流表安全使用，必须有$I_{\\text{总}}\\leq 3\\,\\mathrm{A}$，\n又$I_{1}=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$3\\,\\mathrm{\\Omega }$ | \n$=2\\,\\mathrm{A}$\n∴$I_{2}\\leq 1\\,\\mathrm{A}$，即$6\\,\\mathrm{V}$ | \nR2 | \n$\\leq 1\\,\\mathrm{A}$\n∴$R_{2}\\geq 6\\,\\mathrm{\\Omega }$\n即变阻器$\\mathrm{R_{2}}$的阻值范围为$6\\,\\mathrm{\\Omega }$～$12\\,\\mathrm{\\Omega }$．\n∴由p=U2 | \nR2 | \n可知：$\\mathrm{R_{2}}$功率范围是：$3\\,\\mathrm{W}$～$6\\,\\mathrm{W}$．\n答：（1）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，小灯泡L恰能正常发光，$\\mathrm{R_{1}}$的阻值为$3\\,\\mathrm{\\Omega }$．在$10\\,\\mathrm{s}$内电流通过$\\mathrm{R_{1}}$所产生的热量是$30\\,\\mathrm{J}$．\n（2）当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合时，要使电流表安全使用，变阻器接入电路的阻值不得小于$6\\,\\mathrm{\\Omega }$．$\\mathrm{R_{2}}$的电功率的变化范围是$3\\,\\mathrm{W}-6\\,\\mathrm{W}$．\n点评：该题考查了欧姆定律及动态电路分析，根据开关断开和闭合情况判断电路连接方式，具有一定的难度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201012/16/9a66550a.png",
+      "local": "images/08/0805382b0be480533e86466e6f534239b7ab0a6b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 77,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_18c0731b1196d19c94a876a85a70d8c7",
+  "textHash": "ad82e0862d822842496f",
+  "crawledAt": "2026-12-12T08:40:44.237Z"
+}

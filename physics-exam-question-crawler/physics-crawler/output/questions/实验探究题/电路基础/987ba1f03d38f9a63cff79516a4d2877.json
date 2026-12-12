@@ -1,0 +1,81 @@
+{
+  "id": "987ba1f03d38f9a63cff79516a4d2877",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "2008年安徽省合肥168中自主招生物理试卷（解析版）",
+  "year": "2008",
+  "province": "安徽",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "科技小组的同学们设计了一个多档位的电热器模型，电路实物连接示意图如图所示，电路中电源两端电压保持不变，滑动变阻器的最大阻值为$\\mathrm{R_{3}}$．将滑动变阻器的滑片P置于中点M，且只闭合开关$\\mathrm{S_{1}}$时，电压表$\\mathrm{V_{1}}$的示数为U，电流表的示数$\\mathrm{I_{1}}$为$0.8\\,\\mathrm{A}$；将滑动变阻器的滑片P置于B端，断开开关$\\mathrm{S_{1}}$，闭合开关$\\mathrm{S_{2}}$时，电压表$\\mathrm{V_{1}}$的示数为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_ST/0.png\">U，电流表的示数为$\\mathrm{I_{2}}$，$\\mathrm{R_{2}}$消耗的电功率$\\mathrm{P_{2}}$为$2.7\\,\\mathrm{W}$．<br>（1）求电流表的示数$\\mathrm{I_{2}}$；<br>（2）将滑动变阻器的滑片P置于A端，闭合开关$\\mathrm{S_{1}}$和开关$\\mathrm{S_{2}}$时，电压表$\\mathrm{V_{2}}$的示数为3U，求此时$\\mathrm{R_{1}}$消耗的电功率$\\mathrm{P_{1}}$．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由题意中的两种情景画出等效电路图，则由欧姆定律可得出两种情况下电流的比例关系，则可由$\\mathrm{I_{1}}$求得$\\mathrm{I_{2}}$； <br>（2）由$\\mathrm{R_{2}}$消耗的功率，利用功率公式可求得$\\mathrm{R_{2}}$的阻值；而开关$\\mathrm{S_{1}}$和开关$\\mathrm{S_{2}}$闭合时，由等效电路图可知，两电阻并联，则电压表示数即为电源电压；则根据乙图中电压之比可求得电阻之比，进而求得$\\mathrm{R_{3}}$；则由欧姆定律可求得电源电压的数值；由甲图利用欧姆定律可得出$\\mathrm{R_{1}}$的阻值；则由功率公式可求得$\\mathrm{R_{1}}$消耗的功率．<br><em>解答：</em>解：滑片P置于变阻器的中点M，且只闭合开关$\\mathrm{S_{1}}$时，等效电路如图（甲）所示；<br>将滑片P置于变阻器的B端，且只闭合开关$\\mathrm{S_{2}}$时，等效电路如图（乙）所示；<br>将滑片P置于变阻器的A端，且开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，等效电路如图（丙）所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/images0.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/images1.png\"><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/images2.png\"><br>（1）由图（甲）、图（乙）得：$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/0.png\">，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/1.png\">；<br>则：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/2.png\"><br>由$I_{1}=0.8\\,\\mathrm{A}$得：$I_{2}=0.3\\,\\mathrm{A}$；<br>（2）由图（乙）得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/3.png\">，<br>由图（乙）、图（丙）得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/4.png\">；<br>由<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/5.png\">；<br>$U_{\\text{总}}=I_{2}$（$R_{2}+R_{3}$）$=0.3\\,\\mathrm{A}\\times$（$30\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$；<br>由$U_{\\text{总}}=3U=12\\,\\mathrm{V}$得：$U=4\\,\\mathrm{V}$；<br>由图（甲）得：$U_{1}=U_{\\text{总}}-U=3U-U=2U=8\\,\\mathrm{V}$；<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/6.png\">；<br>则$\\mathrm{R_{1}}$在两开关全闭合时，消耗的功率：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/7.png\">；<br>答：（1）电流表示数为$0.3\\,\\mathrm{A}$； （2）$\\mathrm{R_{1}}$消耗的功率为$14.4\\,\\mathrm{W}$．<br><em>点评：</em>本题过程较为复杂，故应先画出相应的等效电路图，分析题意中的已知量和未知量，并能抓住前后三种状态下的联系，再利用欧姆定律求解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "科技小组的同学们设计了一个多档位的电热器模型，电路实物连接示意图如图所示，电路中电源两端电压保持不变，滑动变阻器的最大阻值为$\\mathrm{R_{3}}$．将滑动变阻器的滑片P置于中点M，且只闭合开关$\\mathrm{S_{1}}$时，电压表$\\mathrm{V_{1}}$的示数为U，电流表的示数$\\mathrm{I_{1}}$为$0.8\\,\\mathrm{A}$；将滑动变阻器的滑片P置于B端，断开开关$\\mathrm{S_{1}}$，闭合开关$\\mathrm{S_{2}}$时，电压表$\\mathrm{V_{1}}$的示数为[图]U，电流表的示数为$\\mathrm{I_{2}}$，$\\mathrm{R_{2}}$消耗的电功率$\\mathrm{P_{2}}$为$2.7\\,\\mathrm{W}$．\n（1）求电流表的示数$\\mathrm{I_{2}}$；\n（2）将滑动变阻器的滑片P置于A端，闭合开关$\\mathrm{S_{1}}$和开关$\\mathrm{S_{2}}$时，电压表$\\mathrm{V_{2}}$的示数为3U，求此时$\\mathrm{R_{1}}$消耗的电功率$\\mathrm{P_{1}}$．\n[图]",
+  "answerText": "分析：（1）由题意中的两种情景画出等效电路图，则由欧姆定律可得出两种情况下电流的比例关系，则可由$\\mathrm{I_{1}}$求得$\\mathrm{I_{2}}$； \n（2）由$\\mathrm{R_{2}}$消耗的功率，利用功率公式可求得$\\mathrm{R_{2}}$的阻值；而开关$\\mathrm{S_{1}}$和开关$\\mathrm{S_{2}}$闭合时，由等效电路图可知，两电阻并联，则电压表示数即为电源电压；则根据乙图中电压之比可求得电阻之比，进而求得$\\mathrm{R_{3}}$；则由欧姆定律可求得电源电压的数值；由甲图利用欧姆定律可得出$\\mathrm{R_{1}}$的阻值；则由功率公式可求得$\\mathrm{R_{1}}$消耗的功率．\n解答：解：滑片P置于变阻器的中点M，且只闭合开关$\\mathrm{S_{1}}$时，等效电路如图（甲）所示；\n将滑片P置于变阻器的B端，且只闭合开关$\\mathrm{S_{2}}$时，等效电路如图（乙）所示；\n将滑片P置于变阻器的A端，且开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，等效电路如图（丙）所示．\n[图][图][图]\n（1）由图（甲）、图（乙）得：$I_{1}=$[图]，$I_{2}=$[图]；\n则：[图]\n由$I_{1}=0.8\\,\\mathrm{A}$得：$I_{2}=0.3\\,\\mathrm{A}$；\n（2）由图（乙）得：[图]，\n由图（乙）、图（丙）得：[图]；\n由[图]；\n$U_{\\text{总}}=I_{2}$（$R_{2}+R_{3}$）$=0.3\\,\\mathrm{A}\\times$（$30\\,\\mathrm{\\Omega }+10\\,\\mathrm{\\Omega }$）$=12\\,\\mathrm{V}$；\n由$U_{\\text{总}}=3U=12\\,\\mathrm{V}$得：$U=4\\,\\mathrm{V}$；\n由图（甲）得：$U_{1}=U_{\\text{总}}-U=3U-U=2U=8\\,\\mathrm{V}$；\n[图]；\n则$\\mathrm{R_{1}}$在两开关全闭合时，消耗的功率：\n[图]；\n答：（1）电流表示数为$0.3\\,\\mathrm{A}$； （2）$\\mathrm{R_{1}}$消耗的功率为$14.4\\,\\mathrm{W}$．\n点评：本题过程较为复杂，故应先画出相应的等效电路图，分析题意中的已知量和未知量，并能抓住前后三种状态下的联系，再利用欧姆定律求解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_ST/0.png",
+      "local": "images/8e/8ea653e90400649d5bff00ae779e8a512711c4c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_ST/images1.png",
+      "local": "images/6f/6ff287bce860ecdf849c98ee18d116145fb44e6d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/images0.png",
+      "local": "images/db/db3b33d2c95d34fdf53ce519860fb7b7c7f4cc6f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/images1.png",
+      "local": "images/4b/4b109bd44a3c93cb21e662eb59852725b7b71c1a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/images2.png",
+      "local": "images/d8/d87ba2ca53ad57cf1f9c5991cbc37531495032bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/0.png",
+      "local": "images/db/dbb8a0a41e48dac7ea4486af8064509c5838993d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/1.png",
+      "local": "images/fb/fb22aeb0cc6da5e002fb11f049d47f3af4b32733.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/2.png",
+      "local": "images/cb/cbae82f415c29836ef5bfd3a01310b79c1d1986d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/3.png",
+      "local": "images/22/223d4ad47dae4a77a2c49f624b9063c319ab7a61.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/4.png",
+      "local": "images/97/97732a96fc0aba7167d8d11a6f3af457572bb204.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/5.png",
+      "local": "images/e8/e80b1b1aae03e8789dd8e1aeb9e469e0dde9c916.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/6.png",
+      "local": "images/4a/4ac3f46c07b83061cba38287e4942ae38c6a3f4f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153140863790925/SYS201310241531408637909011_DA/7.png",
+      "local": "images/d9/d915ddac6d158e220d17d4ebcff938a05f62166c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_987ba1f03d38f9a63cff79516a4d2877",
+  "textHash": "352d263b75924e95ff83",
+  "crawledAt": "2026-12-12T09:51:12.234Z"
+}

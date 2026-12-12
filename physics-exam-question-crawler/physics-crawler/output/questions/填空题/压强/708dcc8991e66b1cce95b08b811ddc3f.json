@@ -1,0 +1,37 @@
+{
+  "id": "708dcc8991e66b1cce95b08b811ddc3f",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在某液面下深度为$4\\,\\mathrm{m}$的地方液体压强为$4000\\,\\mathrm{Pa}$，则在液面下$7\\,\\mathrm{m}$深处液体压强为________Pa．</p>",
+  "options": [],
+  "answer": "7000",
+  "analysis": "分析：根据$p=\\rho gh$求出液体的密度，再根据$p=\\rho gh$求出液体压强．<br>解答：∵$p=\\rho gh$<br>∴液体密度$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/265958.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/265959.png\">；<br>在液面下$7\\,\\mathrm{m}$深处液体压强：<br>$p_{2}=\\rho gh_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/265959.png\">$\\times 9.8\\,\\mathrm{N/kg}\\times 7\\,\\mathrm{m}=7000\\,\\mathrm{Pa}$．<br>故答案为：7000．<br>点评：此题主要考查的是学生对液体压强计算公式的理解和掌握，基础性题目．",
+  "answerIsImage": false,
+  "stemText": "在某液面下深度为$4\\,\\mathrm{m}$的地方液体压强为$4000\\,\\mathrm{Pa}$，则在液面下$7\\,\\mathrm{m}$深处液体压强为________Pa．",
+  "answerText": "7000 分析：根据$p=\\rho gh$求出液体的密度，再根据$p=\\rho gh$求出液体压强．\n解答：∵$p=\\rho gh$\n∴液体密度$\\rho =$[图]$=$[图]；\n在液面下$7\\,\\mathrm{m}$深处液体压强：\n$p_{2}=\\rho gh_{2}=$[图]$\\times 9.8\\,\\mathrm{N/kg}\\times 7\\,\\mathrm{m}=7000\\,\\mathrm{Pa}$．\n故答案为：7000．\n点评：此题主要考查的是学生对液体压强计算公式的理解和掌握，基础性题目．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/265958.png",
+      "local": "images/06/06621d04a0cd39a1ab268ca25a2e190c5e391f1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/265959.png",
+      "local": "images/55/558b7c6a2c5072171fc1adb5d5831d3dca1a3ff8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_708dcc8991e66b1cce95b08b811ddc3f",
+  "textHash": "29d968d8ae37a380c83b",
+  "crawledAt": "2026-12-11T14:03:35.927Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "fab03dafbe090429c5e712a33c5448fb",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "3．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201601/5/3fb3e32f.png\">如图所示的电路中，有三个开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$，如果仅将开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，则灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，如将开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，S2断开，则灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$并联，如果此时再闭合$\\mathrm{S_{2}}$，则会出现短路现象．",
+  "options": [],
+  "answer": "<b>分析</b> （1）串联电路电流只有一条路径，电流依次经过各用电器从正极回到电源负极；并联电路电流有多条路径，分别经过各用电器从电源正极回到负极；<br>（2）短路分为电源短路和用电器短路，电源短路是指用导线直接将电源两端相连；而用电电器短路是指用一根导线将某个用电器的两端连接起来，使电器两端的电压为零．</p><p><b>解答</b> 解：将开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，则电流只有一条路径：正极→$\\mathrm{L_{1}}$→$\\mathrm{L_{2}}$→$\\mathrm{S_{2}}$→负极，灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联；<br>如将开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，则电流只有两条路径：正极→$\\mathrm{S_{1}}$→$\\mathrm{S_{1}}$→负极，正极→$\\mathrm{S_{2}}$→$\\mathrm{L_{2}}$→负极，即两灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$并联；<br>当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$全部闭合时，则电流的路径是：正极$\\mathrm{S_{3}}$→→$\\mathrm{S_{1}}$→负极，造成电源短路，损坏电源．<br>故答案为：串；并；短路．</p><p><b>点评</b> 本题考查了学生识别串、并联电路的能力，电路的识别一般就从电流路径上分析，只有一条路径的是串联，有多条路径的是并联．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "3．[图]如图所示的电路中，有三个开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$，如果仅将开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，则灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联，如将开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，S2断开，则灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$并联，如果此时再闭合$\\mathrm{S_{2}}$，则会出现短路现象．",
+  "answerText": "分析 （1）串联电路电流只有一条路径，电流依次经过各用电器从正极回到电源负极；并联电路电流有多条路径，分别经过各用电器从电源正极回到负极；\n（2）短路分为电源短路和用电器短路，电源短路是指用导线直接将电源两端相连；而用电电器短路是指用一根导线将某个用电器的两端连接起来，使电器两端的电压为零．\n解答 解：将开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$断开，则电流只有一条路径：正极→$\\mathrm{L_{1}}$→$\\mathrm{L_{2}}$→$\\mathrm{S_{2}}$→负极，灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$串联；\n如将开关$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$闭合，$\\mathrm{S_{2}}$断开时，则电流只有两条路径：正极→$\\mathrm{S_{1}}$→$\\mathrm{S_{1}}$→负极，正极→$\\mathrm{S_{2}}$→$\\mathrm{L_{2}}$→负极，即两灯$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$并联；\n当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$全部闭合时，则电流的路径是：正极$\\mathrm{S_{3}}$→→$\\mathrm{S_{1}}$→负极，造成电源短路，损坏电源．\n故答案为：串；并；短路．\n点评 本题考查了学生识别串、并联电路的能力，电路的识别一般就从电流路径上分析，只有一条路径的是串联，有多条路径的是并联．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201601/5/3fb3e32f.png",
+      "local": "images/59/593135200af90fb8f4a676f6cc6eece5a4850d4b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 35,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fab03dafbe090429c5e712a33c5448fb",
+  "textHash": "181405278f98426e3108",
+  "crawledAt": "2026-12-12T08:44:12.280Z"
+}

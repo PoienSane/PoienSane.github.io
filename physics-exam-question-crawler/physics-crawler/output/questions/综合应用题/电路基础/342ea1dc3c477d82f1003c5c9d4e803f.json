@@ -1,0 +1,69 @@
+{
+  "id": "342ea1dc3c477d82f1003c5c9d4e803f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（9分）如图所示，电源电压保持不变，电流表使用0～$0.6\\,\\mathrm{A}$的量程，电压表使用0～$3\\,\\mathrm{V}$的量程，定值电阻$R1=5\\,\\mathrm{\\Omega }$，灯泡电阻$R2=8\\,\\mathrm{\\Omega }$，滑动变阻器的最大阻值$R3=20\\,\\mathrm{\\Omega }$．</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_ST/SYS201905190909164844873942_ST.001.png\" width=\"220\" height=\"142\"></p><p>（1）开关S1断开，S2闭合，电流表示数为$0.25\\,\\mathrm{A}$，电压表示数为$2.5\\,\\mathrm{V}$，求电源的电压和滑动变阻器接入电路的电阻值；</p><p>（2）将开关S1闭合，S2断开，移动滑动变阻器的滑片，为了保证电流表和电压表不超过其量程，滑动变阻器接入电路的电阻值只能在什么范围内变化？</p>",
+  "options": [],
+  "answer": "（1）电源电压是$4.5\\,\\mathrm{V}$，滑动变阻器接入电路中的电阻值是$10\\,\\mathrm{\\Omega }$．</p><p>（2）滑动变阻器接入电路中的阻值变化范围是$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$．",
+  "analysis": "【解析】</p><p>试题（1）开关S1断开，S2闭合，滑动变阻器与灯泡串联，电压表测滑动变阻器两端的电压，电流表测串联电路中的电流。滑动变阻器接入电路的阻值<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.001.png\" width=\"165\" height=\"43\">，</p><p>灯泡两端的电压<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.002.png\" width=\"188\" height=\"23\">，电源电压<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.003.png\" width=\"219\" height=\"23\">。</p><p>（2）将开关S1闭合，S2断开，滑动变阻器与定值电阻串联，电压表测滑动变阻器两端的电压，电流表测串联电路中的电流。当电路中的电流为$0.6\\,\\mathrm{A}$时，定值电阻两端的电压<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.004.png\" width=\"192\" height=\"23\">，</p><p>滑动变阻器两端的电压<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.005.png\" width=\"213\" height=\"23\">，它接入电路的阻值<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.006.png\" width=\"164\" height=\"43\">。</p><p>当电压表的示数为$3\\,\\mathrm{V}$时，定值电阻两端的电压<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.007.png\" width=\"221\" height=\"29\">，</p><p>电路中的电流<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.008.png\" width=\"153\" height=\"53\">，滑动变阻器接入电路的阻值<img src=\"https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.009.png\" width=\"164\" height=\"49\">。</p><p>滑动变阻器接入电路中的阻值变化范围是$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "（9分）如图所示，电源电压保持不变，电流表使用0～$0.6\\,\\mathrm{A}$的量程，电压表使用0～$3\\,\\mathrm{V}$的量程，定值电阻$R1=5\\,\\mathrm{\\Omega }$，灯泡电阻$R2=8\\,\\mathrm{\\Omega }$，滑动变阻器的最大阻值$R3=20\\,\\mathrm{\\Omega }$．\n[图]\n（1）开关S1断开，S2闭合，电流表示数为$0.25\\,\\mathrm{A}$，电压表示数为$2.5\\,\\mathrm{V}$，求电源的电压和滑动变阻器接入电路的电阻值；\n（2）将开关S1闭合，S2断开，移动滑动变阻器的滑片，为了保证电流表和电压表不超过其量程，滑动变阻器接入电路的电阻值只能在什么范围内变化？",
+  "answerText": "（1）电源电压是$4.5\\,\\mathrm{V}$，滑动变阻器接入电路中的电阻值是$10\\,\\mathrm{\\Omega }$．\n（2）滑动变阻器接入电路中的阻值变化范围是$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$． 【解析】\n试题（1）开关S1断开，S2闭合，滑动变阻器与灯泡串联，电压表测滑动变阻器两端的电压，电流表测串联电路中的电流。滑动变阻器接入电路的阻值[图]，\n灯泡两端的电压[图]，电源电压[图]。\n（2）将开关S1闭合，S2断开，滑动变阻器与定值电阻串联，电压表测滑动变阻器两端的电压，电流表测串联电路中的电流。当电路中的电流为$0.6\\,\\mathrm{A}$时，定值电阻两端的电压[图]，\n滑动变阻器两端的电压[图]，它接入电路的阻值[图]。\n当电压表的示数为$3\\,\\mathrm{V}$时，定值电阻两端的电压[图]，\n电路中的电流[图]，滑动变阻器接入电路的阻值[图]。\n滑动变阻器接入电路中的阻值变化范围是$2.5\\,\\mathrm{\\Omega }$～$10\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_ST/SYS201905190909164844873942_ST.001.png",
+      "local": "images/f3/f3be37f11da8f9fea653e3124a17665cfca9598d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.001.png",
+      "local": "images/3c/3cbb5f35be2782d8b53680521f144c5526778f8d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.002.png",
+      "local": "images/76/76965f5f0944911030d607be19d5fcf1a1c55af3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.003.png",
+      "local": "images/ec/ec9976a2aabb54d61b48a6feca824cdb71299453.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.004.png",
+      "local": "images/3b/3b57942ba3c9da7eba02fa56b8df34645bb9aaff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.005.png",
+      "local": "images/4e/4ecd85ae3568257b5c7a75d181a400bc50ea4e2e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.006.png",
+      "local": "images/b1/b11f4d6bb92a803d8573a3029614d0bca98dd921.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.007.png",
+      "local": "images/20/20f6693fe8232353da5498dd300144f64278e276.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.008.png",
+      "local": "images/cb/cb724094de27a5cf7f7a1aff027b08283928f115.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/05/19/09/06f9563b/SYS201905190909164844873942_DA/SYS201905190909164844873942_DA.009.png",
+      "local": "images/54/5495f0d5807472af6b71ca7cb2ccf4df40e2b447.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_342ea1dc3c477d82f1003c5c9d4e803f",
+  "textHash": "030c7c4e5b2c8ecce9eb",
+  "crawledAt": "2026-12-12T09:54:52.275Z"
+}

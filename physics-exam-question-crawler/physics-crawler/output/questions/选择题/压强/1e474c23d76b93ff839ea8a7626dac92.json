@@ -1,0 +1,50 @@
+{
+  "id": "1e474c23d76b93ff839ea8a7626dac92",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>同种材料制成的三个实心圆柱体，都竖直放在水平桌面上，若它们对桌面的压强相等，则它们一定具有相同的</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "体积"
+    },
+    {
+      "label": "B",
+      "html": "质量"
+    },
+    {
+      "label": "C",
+      "html": "横截面积"
+    },
+    {
+      "label": "D",
+      "html": "高度"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：压强是描述压力作用效果的物理量，压强的大小既与压力大小有关，又与受力面积的大小有关，在分析压强的大小时应同时考虑压力和受力面积大小的影响．<br>解答：水平放置在桌面上的物体，对桌面的压力大小等于其自身受到的重力，设圆柱体的底面积为S，高为h，则圆柱体的体积$V=Sh$，圆柱体的质量为$m=\\rho V=\\rho Sh$，圆柱体的重力$G=mg=\\rho Shg$，圆柱体对桌面的压力$F=G=\\rho Shg$，根据压强公式p=<img src=\"https://thumb.zyjl.cn/pic5/latex/32168.png\">可的$p=\\rho hg$，因为实心圆柱体对桌面的压强相等，所以实心圆柱体的高度相等．<br>故选D．<br>点评：能否知道压强产生的原因是本题推到的关键．",
+  "answerIsImage": false,
+  "stemText": "同种材料制成的三个实心圆柱体，都竖直放在水平桌面上，若它们对桌面的压强相等，则它们一定具有相同的",
+  "answerText": "D 分析：压强是描述压力作用效果的物理量，压强的大小既与压力大小有关，又与受力面积的大小有关，在分析压强的大小时应同时考虑压力和受力面积大小的影响．\n解答：水平放置在桌面上的物体，对桌面的压力大小等于其自身受到的重力，设圆柱体的底面积为S，高为h，则圆柱体的体积$V=Sh$，圆柱体的质量为$m=\\rho V=\\rho Sh$，圆柱体的重力$G=mg=\\rho Shg$，圆柱体对桌面的压力$F=G=\\rho Shg$，根据压强公式p=[图]可的$p=\\rho hg$，因为实心圆柱体对桌面的压强相等，所以实心圆柱体的高度相等．\n故选D．\n点评：能否知道压强产生的原因是本题推到的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/32168.png",
+      "local": "images/0c/0c0f539281a477c368c243f921ffaa6efad47f0b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1e474c23d76b93ff839ea8a7626dac92",
+  "textHash": "7da0d0447c7fcbff3758",
+  "crawledAt": "2026-12-12T08:40:49.239Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "02ba1405d9e9a762f3667396f1fd2506",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "北师大版九年级全一册《18.2 电功率》2013年同步练习（一）（解析版）",
+  "year": "2013",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "一只标有“$12\\,\\mathrm{V}-8\\,\\mathrm{W}$”字样的小灯泡，接在某电路中，通过它的电流是$0.6\\,\\mathrm{A}$，则（ ）<br>A．灯两端的电压为12 V<br>B．灯的实际功率为8 W<br>C．灯两端的电压大于12 V<br>D．灯的实际功率小于8 W",
+  "options": [],
+  "answer": "<em>分析：</em>根据灯泡的铭牌可知，灯泡的额定电压和额定功率，利用$P=UI$可求灯正常工作时的电流，结合$U=IR$和$P=UI$可知灯泡两端电压与额定电压的关系以及实际功率与额定功率的关系．<br><em>解答：</em>解：∵$P=UI$，<br>∴灯正常工作时的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182241283981548/SYS201311041822412839815025_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182241283981548/SYS201311041822412839815025_DA/1.png\">$\\approx 0.67\\,\\mathrm{A}$，<br>又∵I′$=0.6\\,\\mathrm{A}$＜$0.67\\,\\mathrm{A}$，R不变，<br>∴由$U=IR$可知，灯两端的电压小于$12\\,\\mathrm{V}$；<br>∵通过小灯泡的电流变小，灯泡两端电压也减小，<br>∴由$P=UI$可知，灯的实际功率小于$8\\,\\mathrm{W}$．<br>故选D．<br><em>点评：</em>本题考查了学生对欧姆定律和功率公式$P=UI$的掌握和应用，注意隐含条件灯丝电阻不变．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一只标有“$12\\,\\mathrm{V}-8\\,\\mathrm{W}$”字样的小灯泡，接在某电路中，通过它的电流是$0.6\\,\\mathrm{A}$，则（ ）\nA．灯两端的电压为12 V\nB．灯的实际功率为8 W\nC．灯两端的电压大于12 V\nD．灯的实际功率小于8 W",
+  "answerText": "分析：根据灯泡的铭牌可知，灯泡的额定电压和额定功率，利用$P=UI$可求灯正常工作时的电流，结合$U=IR$和$P=UI$可知灯泡两端电压与额定电压的关系以及实际功率与额定功率的关系．\n解答：解：∵$P=UI$，\n∴灯正常工作时的电流：\nI=[图]$=$[图]$\\approx 0.67\\,\\mathrm{A}$，\n又∵I′$=0.6\\,\\mathrm{A}$＜$0.67\\,\\mathrm{A}$，R不变，\n∴由$U=IR$可知，灯两端的电压小于$12\\,\\mathrm{V}$；\n∵通过小灯泡的电流变小，灯泡两端电压也减小，\n∴由$P=UI$可知，灯的实际功率小于$8\\,\\mathrm{W}$．\n故选D．\n点评：本题考查了学生对欧姆定律和功率公式$P=UI$的掌握和应用，注意隐含条件灯丝电阻不变．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182241283981548/SYS201311041822412839815025_DA/0.png",
+      "local": "images/2b/2be07773859586f24566c37a03462f55ed10fb93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182241283981548/SYS201311041822412839815025_DA/1.png",
+      "local": "images/95/9554b69b7e5060459feca316eb62e17852e00367.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_02ba1405d9e9a762f3667396f1fd2506",
+  "textHash": "5b262d7e8e56c6151db6",
+  "crawledAt": "2026-12-12T09:08:10.716Z"
+}

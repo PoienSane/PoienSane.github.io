@@ -1,0 +1,45 @@
+{
+  "id": "32d3732849721423b50881a09f9d2593",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某同学连接的电路如图所示，已知他所用的电源电压U＝$20\\,\\mathrm{V}$，电阻R＝$2\\,\\mathrm{k\\Omega }$，滑动变阻器的最大电阻是$3\\,\\mathrm{k\\Omega }$，当他将滑片P从b滑向a的过程中，关于电压表示数变化的范围，下面说法中正确的是（ ）<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023508942389.jpg\"><table><tbody><tr><td>A．8~20 V</td><td>B．0~20 V</td><td>C．12~20 V </td><td>D．8~12 V</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "A",
+  "analysis": "<p><br>试题分析：滑片在b端时，电压表测量定值电阻两端电压，根据分压公式：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002350910641.png\">得：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023509261042.png\">，则<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002350988794.png\">；滑片在a端时，电压表测电源电压，示数为$20\\,\\mathrm{V}$。所以电压表示数的变化范围是：8~20 V。</p>",
+  "answerIsImage": false,
+  "stemText": "某同学连接的电路如图所示，已知他所用的电源电压U＝$20\\,\\mathrm{V}$，电阻R＝$2\\,\\mathrm{k\\Omega }$，滑动变阻器的最大电阻是$3\\,\\mathrm{k\\Omega }$，当他将滑片P从b滑向a的过程中，关于电压表示数变化的范围，下面说法中正确的是（ ）\n[图]A．8~20 V | B．0~20 V | C．12~20 V | D．8~12 V |",
+  "answerText": "A \n试题分析：滑片在b端时，电压表测量定值电阻两端电压，根据分压公式：[图]得：[图]，则[图]；滑片在a端时，电压表测电源电压，示数为$20\\,\\mathrm{V}$。所以电压表示数的变化范围是：8~20 V。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023508942389.jpg",
+      "local": "images/3c/3c99150d98051fda682a88bd364f79de6ffbe1f6.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002350910641.png",
+      "local": "images/8a/8aa89b10e10f74d24993bcd4940b6ac1e1fba4f2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023509261042.png",
+      "local": "images/98/981e2cfd6367a2570110c36d7a545082af815070.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002350988794.png",
+      "local": "images/b7/b76539cb635e1c5cdbe4d483878ad81a026b6f82.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_32d3732849721423b50881a09f9d2593",
+  "textHash": "57bff417d69b4f84e0de",
+  "crawledAt": "2026-12-12T09:36:29.096Z"
+}

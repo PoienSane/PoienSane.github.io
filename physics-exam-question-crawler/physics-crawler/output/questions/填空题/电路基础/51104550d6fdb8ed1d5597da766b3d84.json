@@ -1,0 +1,33 @@
+{
+  "id": "51104550d6fdb8ed1d5597da766b3d84",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/72/a05c751f.png\">（2008?白下区二模）如图所示，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$接到电压为$12\\,\\mathrm{V}$的电路中，电压表$\\mathrm{V_{1}}$的示数是$6\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数是$8\\,\\mathrm{V}$，电路消耗的总功率是$2.4\\,\\mathrm{W}$．则下列正确的是（ ）</p><p>A．$\\mathrm{R_{1}}$：$R_{2}=2$：3B．$10\\,\\mathrm{s}$内$\\mathrm{R_{3}}$消耗的电能是12JC．$\\mathrm{R_{2}}$消耗的功率是20WD．电路中的电流是$2\\,\\mathrm{A}$</p>",
+  "options": [],
+  "answer": "<em>分析：</em>从电路图可知，三只电阻串联，电压表$\\mathrm{V_{1}}$测量电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电阻；电压表$\\mathrm{V_{2}}$测量电阻$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$两端的电压；已知电路消耗的总功率，根据公式I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>可求此时电路电流；再利用公式R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>求出电路总电阻和电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之和、电阻$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$之和；从而求出三只电阻的大小；最后利用公式$W=I^{2}Rt$求出电阻$\\mathrm{R_{3}}$消耗的电能，利用$P=I^{2}R$求出$\\mathrm{R_{2}}$消耗的功率．</p><p><em>解答：</em>解：此时电路电流I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{W}$</td></tr><tr><td>$12\\,\\mathrm{V}$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$；<br>电路总电阻$R=R_{1}+R_{2}+R_{3}=$<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$12\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=60\\,\\mathrm{\\Omega }$；<br>$R_{1}+R_{2}=$<table><tbody><tr><td>U1</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$；<br>$R_{3}+R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$8\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=40\\,\\mathrm{\\Omega }$；<br>解以上方程可得：$R_{1}=20\\,\\mathrm{\\Omega }$；$R_{2}=10\\,\\mathrm{\\Omega }$；$R_{3}=30\\,\\mathrm{\\Omega }$；<br>所以$\\mathrm{R_{1}}$：$R_{2}=20\\,\\mathrm{\\Omega }$：$10\\,\\mathrm{\\Omega }=2$：1，<br>经过$10\\,\\mathrm{s}$，电阻$\\mathrm{R_{3}}$消耗的电功是$W=I^{2}R_{3}\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 30\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=12\\,\\mathrm{J}$；<br>$\\mathrm{R_{2}}$消耗的功率为$P_{2}=I^{2}R_{2}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=0.4\\,\\mathrm{W}$．<br>故选B．</p><p><em>点评：</em>本题考查电流、电阻、电功的计算，关键是公式及其变形的灵活运用，难点是明白电路中各个用电器的连接情况．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?白下区二模）如图所示，电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$和$\\mathrm{R_{3}}$接到电压为$12\\,\\mathrm{V}$的电路中，电压表$\\mathrm{V_{1}}$的示数是$6\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数是$8\\,\\mathrm{V}$，电路消耗的总功率是$2.4\\,\\mathrm{W}$．则下列正确的是（ ）\nA．$\\mathrm{R_{1}}$：$R_{2}=2$：3B．$10\\,\\mathrm{s}$内$\\mathrm{R_{3}}$消耗的电能是12JC．$\\mathrm{R_{2}}$消耗的功率是20WD．电路中的电流是$2\\,\\mathrm{A}$",
+  "answerText": "分析：从电路图可知，三只电阻串联，电压表$\\mathrm{V_{1}}$测量电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$两端的电阻；电压表$\\mathrm{V_{2}}$测量电阻$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$两端的电压；已知电路消耗的总功率，根据公式I=P | \nU | \n可求此时电路电流；再利用公式R=U | \nI | \n求出电路总电阻和电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$之和、电阻$\\mathrm{R_{2}}$、$\\mathrm{R_{3}}$之和；从而求出三只电阻的大小；最后利用公式$W=I^{2}Rt$求出电阻$\\mathrm{R_{3}}$消耗的电能，利用$P=I^{2}R$求出$\\mathrm{R_{2}}$消耗的功率．\n解答：解：此时电路电流I=P | \nU | \n$=$$2.4\\,\\mathrm{W}$ | \n$12\\,\\mathrm{V}$ | \n$=0.2\\,\\mathrm{A}$；\n电路总电阻$R=R_{1}+R_{2}+R_{3}=$U | \nI | \n$=$$12\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=60\\,\\mathrm{\\Omega }$；\n$R_{1}+R_{2}=$U1 | \nI | \n$=$$6\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=30\\,\\mathrm{\\Omega }$；\n$R_{3}+R_{2}=$U2 | \nI | \n$=$$8\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=40\\,\\mathrm{\\Omega }$；\n解以上方程可得：$R_{1}=20\\,\\mathrm{\\Omega }$；$R_{2}=10\\,\\mathrm{\\Omega }$；$R_{3}=30\\,\\mathrm{\\Omega }$；\n所以$\\mathrm{R_{1}}$：$R_{2}=20\\,\\mathrm{\\Omega }$：$10\\,\\mathrm{\\Omega }=2$：1，\n经过$10\\,\\mathrm{s}$，电阻$\\mathrm{R_{3}}$消耗的电功是$W=I^{2}R_{3}\\,\\mathrm{t}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 30\\,\\mathrm{\\Omega }\\times 10\\,\\mathrm{s}=12\\,\\mathrm{J}$；\n$\\mathrm{R_{2}}$消耗的功率为$P_{2}=I^{2}R_{2}=$（$0.2\\,\\mathrm{A}$）$^{2}\\times 10\\,\\mathrm{\\Omega }=0.4\\,\\mathrm{W}$．\n故选B．\n点评：本题考查电流、电阻、电功的计算，关键是公式及其变形的灵活运用，难点是明白电路中各个用电器的连接情况．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/72/a05c751f.png",
+      "local": "images/47/47b5675126451caf5947beca0d5b5063b265da98.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 63,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_51104550d6fdb8ed1d5597da766b3d84",
+  "textHash": "6603a10a2de69bac55b3",
+  "crawledAt": "2026-12-12T09:16:40.239Z"
+}

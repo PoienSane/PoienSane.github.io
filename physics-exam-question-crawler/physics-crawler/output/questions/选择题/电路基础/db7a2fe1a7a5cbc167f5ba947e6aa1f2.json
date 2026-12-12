@@ -1,0 +1,73 @@
+{
+  "id": "db7a2fe1a7a5cbc167f5ba947e6aa1f2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>【$2016\\cdot$无锡卷】将标有“$3\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的甲灯和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”字样的乙灯接入电路．若不专虑温度对电阻的影响，则对两灯接入电路后的结果有如下判断：①两灯串联，当其中一灯消耗的功率是$3\\,\\mathrm{W}$时，两灯消耗的总功率是$9\\,\\mathrm{W}$；②两灯串联后接到电压为$9\\,\\mathrm{V}$的电源两端，两灯均能正常发光；③两灯并联，当其中一灯消耗的功率是$1.5\\,\\mathrm{W}$时，另一灯两端的电压为$3\\,\\mathrm{V}$；④两灯并联后接到电压为$1.5\\,\\mathrm{V}$的电源两端，甲、乙两灯消耗的功率之比为2：1，其中判断正确是（ ）</p></strong><p>A．①③ B．②③ C．②④ D．①④</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>由$P=UI$可得，两灯泡的定电流分别为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.001.png\" width=\"136\" height=\"48\">，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.002.png\" width=\"137\" height=\"45\">；</p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.003.png\" width=\"44\" height=\"41\">可得，两灯泡的电阻分别为：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.004.png\" width=\"137\" height=\"48\">，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.005.png\" width=\"139\" height=\"45\">。</p><p>①两灯串联，当甲灯泡消耗的功率为$3\\,\\mathrm{W}$时，电路中的电流为$I=1\\,\\mathrm{A}$，</p><p>两灯消耗的总功率：$P=I2$（$R_{\\text{甲}}+R$乙）$=$（$1\\,\\mathrm{A}$）$2\\times$（$3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{W}$，</p><p>当乙灯泡消耗的功率为$3\\,\\mathrm{W}$时，由$P=I2R$可得，电路中的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.006.png\" width=\"175\" height=\"53\">，</p><p>两灯消耗的总功率：$P=I2$（$R_{\\text{甲}}+R$乙）$=$（<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.007.png\" width=\"40\" height=\"45\">）$2\\times$（$3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=4.5\\,\\mathrm{W}$，综上可知，①不正确；</p><p>②两灯串联后，正常发光时的电流均为$1\\,\\mathrm{A}$，则电源的电压：$U=I$（$R_{\\text{甲}}+R$乙）$=1\\,\\mathrm{A}\\times$（$3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$，故②正确；</p><p>③两灯并联，当甲消耗的功率是$1.5\\,\\mathrm{W}$时，因并联电路中各支路两端的电压相等，所以，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.008.png\" width=\"56\" height=\"44\">可得，乙灯泡两端的电压：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.009.png\" width=\"287\" height=\"45\">，同理，当乙消耗的功率是$1.5\\,\\mathrm{W}$时，甲灯泡两端的电压：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.010.png\" width=\"263\" height=\"28\">综上可知，③不正确；</p><p>④两灯并联后接到电压为$1.5\\,\\mathrm{V}$的电源两端时，因并联电路中各支路两端的电压相等，所以，甲、乙两灯消耗的功率之比：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.011.png\" width=\"177\" height=\"95\">，故④正确；由以上可知，选项ABD错误，C正确．故选C．</p>",
+  "answerIsImage": false,
+  "stemText": "【$2016\\cdot$无锡卷】将标有“$3\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的甲灯和“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”字样的乙灯接入电路．若不专虑温度对电阻的影响，则对两灯接入电路后的结果有如下判断：①两灯串联，当其中一灯消耗的功率是$3\\,\\mathrm{W}$时，两灯消耗的总功率是$9\\,\\mathrm{W}$；②两灯串联后接到电压为$9\\,\\mathrm{V}$的电源两端，两灯均能正常发光；③两灯并联，当其中一灯消耗的功率是$1.5\\,\\mathrm{W}$时，另一灯两端的电压为$3\\,\\mathrm{V}$；④两灯并联后接到电压为$1.5\\,\\mathrm{V}$的电源两端，甲、乙两灯消耗的功率之比为2：1，其中判断正确是（ ）\nA．①③ B．②③ C．②④ D．①④",
+  "answerText": "C 【解析】\n由$P=UI$可得，两灯泡的定电流分别为：[图]，[图]；\n由[图]可得，两灯泡的电阻分别为：[图]，[图]。\n①两灯串联，当甲灯泡消耗的功率为$3\\,\\mathrm{W}$时，电路中的电流为$I=1\\,\\mathrm{A}$，\n两灯消耗的总功率：$P=I2$（$R_{\\text{甲}}+R$乙）$=$（$1\\,\\mathrm{A}$）$2\\times$（$3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{W}$，\n当乙灯泡消耗的功率为$3\\,\\mathrm{W}$时，由$P=I2R$可得，电路中的电流：[图]，\n两灯消耗的总功率：$P=I2$（$R_{\\text{甲}}+R$乙）$=$（[图]）$2\\times$（$3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=4.5\\,\\mathrm{W}$，综上可知，①不正确；\n②两灯串联后，正常发光时的电流均为$1\\,\\mathrm{A}$，则电源的电压：$U=I$（$R_{\\text{甲}}+R$乙）$=1\\,\\mathrm{A}\\times$（$3\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=9\\,\\mathrm{V}$，故②正确；\n③两灯并联，当甲消耗的功率是$1.5\\,\\mathrm{W}$时，因并联电路中各支路两端的电压相等，所以，由[图]可得，乙灯泡两端的电压：[图]，同理，当乙消耗的功率是$1.5\\,\\mathrm{W}$时，甲灯泡两端的电压：[图]综上可知，③不正确；\n④两灯并联后接到电压为$1.5\\,\\mathrm{V}$的电源两端时，因并联电路中各支路两端的电压相等，所以，甲、乙两灯消耗的功率之比：[图]，故④正确；由以上可知，选项ABD错误，C正确．故选C．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.001.png",
+      "local": "images/12/1227b0432e7ff60ef8d53d31fb4148b81bc8fdf3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.002.png",
+      "local": "images/48/480fbf5f31cee0295c53f3f5db93005b45098774.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.003.png",
+      "local": "images/c6/c643ab9ab97f2b90d91016620bc1d25fc9fcde73.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.004.png",
+      "local": "images/19/19b560dfee0eff0020f36407b906325377795575.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.005.png",
+      "local": "images/95/9537c5799571a59bffb6068c11ed002d2022bdaf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.006.png",
+      "local": "images/52/528570d568a02f52449cad063124e37c859545f5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.007.png",
+      "local": "images/ca/cac9f60956a858ed1f86b7ecf1399db03b26a9dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.008.png",
+      "local": "images/80/8078617d1e20eb5d4a030ce4c3ac510208dd7a00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.009.png",
+      "local": "images/5f/5f16a57e56bab687bf26690cedb398dc8cb26b41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.010.png",
+      "local": "images/97/9727be57d8f86041dbd9933fb7b732a9efbc3d27.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/85da4a61/SYS201712301402527527738127_DA/SYS201712301402527527738127_DA.011.png",
+      "local": "images/db/db9884bf7e5851c6d4502551212e64b47b6e8e36.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_db7a2fe1a7a5cbc167f5ba947e6aa1f2",
+  "textHash": "c5bb742b6eb17ea484fe",
+  "crawledAt": "2026-12-12T08:53:40.925Z"
+}

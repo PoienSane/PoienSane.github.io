@@ -1,0 +1,89 @@
+{
+  "id": "5b1a76a7ba014d1ccbb754b4abda9860",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年山东省青岛市中考物理模拟试卷（二）（解析版）",
+  "year": "2009",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "运用知识解决问题：<br>（1）电炉子工作时，电炉丝断了，将断的电炉丝接好后重新接入电路，工作不长时间又会烧断，为什么？<br>答：根据公式Q=______可知，在相同时间内，______一定时，电流产生的热量跟______成反比．断的电炉丝重新接好后，电炉丝的长度变______，其电阻变______，相同条件下，电流产生的热量多，因此将断的电炉丝接好后重新接入电路，工作不长时间又会烧断．<br>（2）如图的电路盒面板上有：红、绿灯各一只，两个开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电流表二只，电源．在不打开盒子的情况下，为探究盒内电路结构，进行了如下实验：<br><table><tbody><tr><td colspan=\"2\">只闭合开关</td><td>$\\mathrm{S_{1}}$</td><td>$\\mathrm{S_{2}}$</td><td>$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$</td></tr><tr><td rowspan=\"2\">灯的发光情况</td><td>红灯</td><td>不亮</td><td>不亮</td><td>亮</td></tr><tr><td>绿灯</td><td>不亮</td><td>亮</td><td>亮</td></tr><tr><td colspan=\"2\">电流表$\\mathrm{A_{1}}$示数</td><td>没有示数</td><td>没有示数</td><td>有一定示数$\\mathrm{I_{1}}$（$\\mathrm{I_{1}}$＜$\\mathrm{I_{3}}$）</td></tr><tr><td colspan=\"2\">电流表$\\mathrm{A_{2}}$示数</td><td>没有示数</td><td>有一定示数$\\mathrm{I_{2}}$</td><td> 有一定示数$\\mathrm{I_{3}}$（$\\mathrm{I_{3}}$＞$\\mathrm{I_{2}}$）</td></tr></tbody></table>请根据实验情况在方框内画出盒内电路的电路图，并将面板上的实物元件连接起来．<br>（3）如图电路中，已知电源电压$6\\,\\mathrm{V}$恒定，电流表的量程为0～$0.6\\,\\mathrm{A}$，电压表的量程为0～$3\\,\\mathrm{V}$，灯$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的规格分别为“$6\\,\\mathrm{V}$ $1.8\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$ $1.2\\,\\mathrm{W}$”，滑动变阻器R的规格为“$50\\,\\mathrm{\\Omega }$ $1.5\\,\\mathrm{A}$”，不计温度对灯丝电阻的影响，求：<br>①变阻器的滑片p放在最左端时，闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$，电压表和电流表的读数是多少？<br>②若两灯中只允许一盏灯工作，且要求电路元件安全使用，在滑片移动过程中，整个电路至少消耗多少电功率？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_ST/images0.png\"> <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由焦耳定律的变形公式判断，即Q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/0.png\">t；但导体两端电压一定时，电流通过导体产生的热量跟电阻大小和通电时间成反比比．当断的电炉丝重新搭接后，导线的长度变短，因此电炉丝的电阻小，相同条件下，电流产生的热量多，更容易烧断． <br>（2）利用串、并联电路的特点，结合表格中的开关断开或闭合时，红绿灯的亮灭情况，以及电流示数的大小，判断出开关的作用和位置、电灯的连接方式以及电流表的位置．<br>（3）①滑片P放在最左端时，闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$后，电路为两灯泡并联，电流表测干路电流，根据欧姆定律和并联电路电流特点求出电流表的示数；<br>②根据$P=UI$可知，在电源电压不变时，电路的最小功率取决于电流的大小，当滑动变阻器接入电路的阻值最大时，电阻较大的灯泡工作时，电路消耗的功率最小；根据电路元件安全使用的要求，进一步求出整个电路消耗的最小功率．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/images1.png\">解：（1）根据公式Q=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/1.png\">t可知，在相同时间内，电压一定时，电流产生的热量跟电阻成反比．断的电炉丝重新接好后，电炉丝的长度变 短，其电阻变小，相同条件下，电流产生的热量多，因此将断的电炉丝接好后重新接入电路，工作不长时间又会烧断． <br>故答案为：（1）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/2.png\">t 电压 电阻 短 小．<br>（2）①$\\mathrm{S_{1}}$闭合时，两灯都不亮，整个电路都不工作，说明$\\mathrm{S_{1}}$在干路中；<br>②闭合$\\mathrm{S_{2}}$时，红灯都亮，绿灯$\\mathrm{L_{2}}$不亮，电流表$\\mathrm{A_{2}}$有示数，说明$\\mathrm{S_{2}}$控制绿灯的工作，电流表可能在干路中，也可能与红灯串联；<br>③闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$时，红、绿灯都亮，电流表都有示数，并且$\\mathrm{I_{1}}$＜$\\mathrm{I_{3}}$，$\\mathrm{I_{3}}$＞$\\mathrm{I_{2}}$，结合①②可得，红绿灯并联，开关$\\mathrm{S_{2}}$控制整个电路，$\\mathrm{S_{1}}$控制红灯所在的支路；电流表$\\mathrm{A_{2}}$测量干路电流，电流表$\\mathrm{A_{1}}$与红灯串联．<br>（3）①$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/4.png\">$=20\\,\\mathrm{\\Omega }$；$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/6.png\">$=30\\,\\mathrm{\\Omega }$．<br>滑片P放在最左端时，闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$后，电路为两灯泡并联，电压表被短路，故示数为0；<br>电流表测量干路电流$I=I_{1}+I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/7.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/8.png\">$=0.5\\,\\mathrm{A}$；<br>②因为$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，所以当$\\mathrm{L_{2}}$与滑动变阻器串联时，电路中消耗的功率的最小；<br>当滑动变阻器的阻值全部接入时，<br>电路的电流为$I_{\\text{最小}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/10.png\">$=0.075\\,\\mathrm{A}$，<br>滑动变阻器分得的电压为$U_{\\text{R最大}}=I_{\\text{最小}}R=0.075\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=3.75\\,\\mathrm{V}$＞$3\\,\\mathrm{V}$，<br>所以滑动变阻器不能全部接入电路，即滑动变阻器分得的电压为$U_{R}=3\\,\\mathrm{V}$时，电路中的电流最小；<br>此时灯泡分得的电压为$\\mathrm{U_{2}}$′$=U-U_{R}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，电路中的电流为I″$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/11.png\">$=0.1\\,\\mathrm{A}$，<br>因此整个电路消耗的最小功率$P=UI$″$=6\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.6\\,\\mathrm{W}$．<br>答：①电压表的读数为0，电流表的读数为$0.5\\,\\mathrm{A}$；<br>②电路的功率至少为$0.6\\,\\mathrm{W}$．<br><em>点评：</em>（1）本题考查焦耳定律公式的灵活应用．<br>（2）本题考查电路图的设计，关键是分析出电路中各用电器的连接情况，这是难点也是重点．<br>（3）本题考查电阻的计算与电流的计算，还有电功率的计算，关键是对电路的分析，难点是判断电路中最小电流的确定．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "运用知识解决问题：\n（1）电炉子工作时，电炉丝断了，将断的电炉丝接好后重新接入电路，工作不长时间又会烧断，为什么？\n答：根据公式Q=______可知，在相同时间内，______一定时，电流产生的热量跟______成反比．断的电炉丝重新接好后，电炉丝的长度变______，其电阻变______，相同条件下，电流产生的热量多，因此将断的电炉丝接好后重新接入电路，工作不长时间又会烧断．\n（2）如图的电路盒面板上有：红、绿灯各一只，两个开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，电流表二只，电源．在不打开盒子的情况下，为探究盒内电路结构，进行了如下实验：\n只闭合开关 | $\\mathrm{S_{1}}$ | $\\mathrm{S_{2}}$ | $\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$ | \n灯的发光情况 | 红灯 | 不亮 | 不亮 | 亮 | \n绿灯 | 不亮 | 亮 | 亮 | \n电流表$\\mathrm{A_{1}}$示数 | 没有示数 | 没有示数 | 有一定示数$\\mathrm{I_{1}}$（$\\mathrm{I_{1}}$＜$\\mathrm{I_{3}}$） | \n电流表$\\mathrm{A_{2}}$示数 | 没有示数 | 有一定示数$\\mathrm{I_{2}}$ | 有一定示数$\\mathrm{I_{3}}$（$\\mathrm{I_{3}}$＞$\\mathrm{I_{2}}$） | \n请根据实验情况在方框内画出盒内电路的电路图，并将面板上的实物元件连接起来．\n（3）如图电路中，已知电源电压$6\\,\\mathrm{V}$恒定，电流表的量程为0～$0.6\\,\\mathrm{A}$，电压表的量程为0～$3\\,\\mathrm{V}$，灯$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$的规格分别为“$6\\,\\mathrm{V}$ $1.8\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$ $1.2\\,\\mathrm{W}$”，滑动变阻器R的规格为“$50\\,\\mathrm{\\Omega }$ $1.5\\,\\mathrm{A}$”，不计温度对灯丝电阻的影响，求：\n①变阻器的滑片p放在最左端时，闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$，电压表和电流表的读数是多少？\n②若两灯中只允许一盏灯工作，且要求电路元件安全使用，在滑片移动过程中，整个电路至少消耗多少电功率？\n[图] [图]",
+  "answerText": "分析：（1）由焦耳定律的变形公式判断，即Q=[图]t；但导体两端电压一定时，电流通过导体产生的热量跟电阻大小和通电时间成反比比．当断的电炉丝重新搭接后，导线的长度变短，因此电炉丝的电阻小，相同条件下，电流产生的热量多，更容易烧断． \n（2）利用串、并联电路的特点，结合表格中的开关断开或闭合时，红绿灯的亮灭情况，以及电流示数的大小，判断出开关的作用和位置、电灯的连接方式以及电流表的位置．\n（3）①滑片P放在最左端时，闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$后，电路为两灯泡并联，电流表测干路电流，根据欧姆定律和并联电路电流特点求出电流表的示数；\n②根据$P=UI$可知，在电源电压不变时，电路的最小功率取决于电流的大小，当滑动变阻器接入电路的阻值最大时，电阻较大的灯泡工作时，电路消耗的功率最小；根据电路元件安全使用的要求，进一步求出整个电路消耗的最小功率．\n解答：[图]解：（1）根据公式Q=[图]t可知，在相同时间内，电压一定时，电流产生的热量跟电阻成反比．断的电炉丝重新接好后，电炉丝的长度变 短，其电阻变小，相同条件下，电流产生的热量多，因此将断的电炉丝接好后重新接入电路，工作不长时间又会烧断． \n故答案为：（1）[图]t 电压 电阻 短 小．\n（2）①$\\mathrm{S_{1}}$闭合时，两灯都不亮，整个电路都不工作，说明$\\mathrm{S_{1}}$在干路中；\n②闭合$\\mathrm{S_{2}}$时，红灯都亮，绿灯$\\mathrm{L_{2}}$不亮，电流表$\\mathrm{A_{2}}$有示数，说明$\\mathrm{S_{2}}$控制绿灯的工作，电流表可能在干路中，也可能与红灯串联；\n③闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$时，红、绿灯都亮，电流表都有示数，并且$\\mathrm{I_{1}}$＜$\\mathrm{I_{3}}$，$\\mathrm{I_{3}}$＞$\\mathrm{I_{2}}$，结合①②可得，红绿灯并联，开关$\\mathrm{S_{2}}$控制整个电路，$\\mathrm{S_{1}}$控制红灯所在的支路；电流表$\\mathrm{A_{2}}$测量干路电流，电流表$\\mathrm{A_{1}}$与红灯串联．\n（3）①$R_{1}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$；$R_{2}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$．\n滑片P放在最左端时，闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$、$\\mathrm{S_{3}}$后，电路为两灯泡并联，电压表被短路，故示数为0；\n电流表测量干路电流$I=I_{1}+I_{2}=$[图]+[图]$=0.5\\,\\mathrm{A}$；\n②因为$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，所以当$\\mathrm{L_{2}}$与滑动变阻器串联时，电路中消耗的功率的最小；\n当滑动变阻器的阻值全部接入时，\n电路的电流为$I_{\\text{最小}}=$[图]$=$[图]$=0.075\\,\\mathrm{A}$，\n滑动变阻器分得的电压为$U_{\\text{R最大}}=I_{\\text{最小}}R=0.075\\,\\mathrm{A}\\times 50\\,\\mathrm{\\Omega }=3.75\\,\\mathrm{V}$＞$3\\,\\mathrm{V}$，\n所以滑动变阻器不能全部接入电路，即滑动变阻器分得的电压为$U_{R}=3\\,\\mathrm{V}$时，电路中的电流最小；\n此时灯泡分得的电压为$\\mathrm{U_{2}}$′$=U-U_{R}=6\\,\\mathrm{V}-3\\,\\mathrm{V}=3\\,\\mathrm{V}$，电路中的电流为I″$=$[图]$=0.1\\,\\mathrm{A}$，\n因此整个电路消耗的最小功率$P=UI$″$=6\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.6\\,\\mathrm{W}$．\n答：①电压表的读数为0，电流表的读数为$0.5\\,\\mathrm{A}$；\n②电路的功率至少为$0.6\\,\\mathrm{W}$．\n点评：（1）本题考查焦耳定律公式的灵活应用．\n（2）本题考查电路图的设计，关键是分析出电路中各用电器的连接情况，这是难点也是重点．\n（3）本题考查电阻的计算与电流的计算，还有电功率的计算，关键是对电路的分析，难点是判断电路中最小电流的确定．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_ST/images0.png",
+      "local": "images/6b/6b2900ff3927874fe1501c365a6f8dfaea6328dc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_ST/images1.png",
+      "local": "images/37/371cc8dff87eb44347ab93d61433347cc9b1dd90.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/0.png",
+      "local": "images/58/589a566db1e230ab9bdfc7a103a457921aa28e51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/images1.png",
+      "local": "images/4f/4f0373dd16b7aabf0878d4d95115e815aa2f148b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/1.png",
+      "local": "images/a8/a813b1c902a5916efaaa79c76943470853faae7d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/2.png",
+      "local": "images/36/3692d2ea7d400040ce47c01c662ef35a39fd8d35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/3.png",
+      "local": "images/cb/cbd975a5ded6b3927498a0f9f0edd4cdd72c136b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/4.png",
+      "local": "images/23/2319da5c23e4e6fd8c704cd658f3d39935fb4730.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/5.png",
+      "local": "images/b6/b662697355a3135614bb8dd33275dc8a7d2cc860.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/6.png",
+      "local": "images/9a/9a93e57f18c7be287f1de3418f8e5dc062d880a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/7.png",
+      "local": "images/fa/fa74452a55abd4b49e79d80669bae635a71cae09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/8.png",
+      "local": "images/48/4854a9cb2ac1bd2ae683a9854e23553ca4b37055.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/9.png",
+      "local": "images/1a/1ab4fd56544063e5c8ebbbe74afdfad4a18b6732.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/10.png",
+      "local": "images/34/34373421c9096668022acfaba62c80ad81660503.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409254277534743/SYS201310240925427753474022_DA/11.png",
+      "local": "images/f6/f675a9efc718c6c6dbdd7f60d2b1ff67261eda6e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 77,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5b1a76a7ba014d1ccbb754b4abda9860",
+  "textHash": "9c1c500a1d4e85afe221",
+  "crawledAt": "2026-12-12T09:28:36.446Z"
+}

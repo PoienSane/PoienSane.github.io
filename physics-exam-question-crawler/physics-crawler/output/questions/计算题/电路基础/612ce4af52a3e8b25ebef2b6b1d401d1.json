@@ -1,0 +1,45 @@
+{
+  "id": "612ce4af52a3e8b25ebef2b6b1d401d1",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压保持不变，滑动变阻器的最大阻值$R0=20\\,\\mathrm{\\Omega }$，当只闭合开关S1 ， 滑片P置于最左端a时，电流表示数为$0.2\\,\\mathrm{A}$；当开关S1、S2均闭合，滑片P置于最右端b时，电流表示数为$0.6\\,\\mathrm{A}$，则定值电阻$R1=\\Omega$，电源电压$U=V$． <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_ST/SYS201702110450101313271408_ST.001.png\" width=\"148\" height=\"95\"></p>",
+  "options": [],
+  "answer": "10；6",
+  "analysis": "【解析】解：当只开关S1闭合时，滑片置于最左端，故滑动变阻器全部接入，接入阻值为$20\\,\\mathrm{\\Omega }$，R0与R1串联，则由欧姆定律可得： <br>I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.001.png\" width=\"44\" height=\"35\" class=\"math-img\"> ，代入数据得：$0.2\\,\\mathrm{A}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.002.png\" width=\"54\" height=\"35\" class=\"math-img\"> ﹣﹣﹣﹣﹣﹣（1）<br>当两开关全闭合，滑片置于最右端时，滑动变阻器接入电阻为0，R1与R2并联，R1两端电压为U，故由欧姆定律得：<br>I′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.003.png\" width=\"15\" height=\"35\" class=\"math-img\"> ，代入数据得：$0.6\\,\\mathrm{A}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.003.png\" width=\"15\" height=\"35\" class=\"math-img\"> ﹣﹣﹣﹣﹣﹣﹣﹣﹣（2）<br>联立（1）（2）得：<br>$R1=10\\,\\mathrm{\\Omega }$，$U=6\\,\\mathrm{V}$．<br>所以答案是：10，6．<br>【考点精析】解答此题的关键在于理解滑动变阻器的使用的相关知识，掌握滑动变阻器的正确使用：A、应串联在电路中使用；B、接线要“一上一下”；C、通电前应把阻值调至最大的地方，以及对欧姆定律及其应用的理解，了解欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持不变，滑动变阻器的最大阻值$R0=20\\,\\mathrm{\\Omega }$，当只闭合开关S1 ， 滑片P置于最左端a时，电流表示数为$0.2\\,\\mathrm{A}$；当开关S1、S2均闭合，滑片P置于最右端b时，电流表示数为$0.6\\,\\mathrm{A}$，则定值电阻$R1=\\Omega$，电源电压$U=V$． \n[图]",
+  "answerText": "10；6 【解析】解：当只开关S1闭合时，滑片置于最左端，故滑动变阻器全部接入，接入阻值为$20\\,\\mathrm{\\Omega }$，R0与R1串联，则由欧姆定律可得： \nI= [图] ，代入数据得：$0.2\\,\\mathrm{A}=$ [图] ﹣﹣﹣﹣﹣﹣（1）\n当两开关全闭合，滑片置于最右端时，滑动变阻器接入电阻为0，R1与R2并联，R1两端电压为U，故由欧姆定律得：\nI′$=$ [图] ，代入数据得：$0.6\\,\\mathrm{A}=$ [图] ﹣﹣﹣﹣﹣﹣﹣﹣﹣（2）\n联立（1）（2）得：\n$R1=10\\,\\mathrm{\\Omega }$，$U=6\\,\\mathrm{V}$．\n所以答案是：10，6．\n【考点精析】解答此题的关键在于理解滑动变阻器的使用的相关知识，掌握滑动变阻器的正确使用：A、应串联在电路中使用；B、接线要“一上一下”；C、通电前应把阻值调至最大的地方，以及对欧姆定律及其应用的理解，了解欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_ST/SYS201702110450101313271408_ST.001.png",
+      "local": "images/f0/f0eec4a2c8e3f20eaa45f0dc00f760163d39e211.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.001.png",
+      "local": "images/19/19c33f689818521dfd1786124ba557d99cbf3bd8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.002.png",
+      "local": "images/23/23ffbe7c52c0619553007f6210a69796f0ad1583.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/5465d199/SYS201702110450101313271408_DA/SYS201702110450101313271408_DA.003.png",
+      "local": "images/da/da40bacd05ab67d42d9fe5a5616ab06b00ce2a19.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_612ce4af52a3e8b25ebef2b6b1d401d1",
+  "textHash": "5cf0d1d4f890e74806b4",
+  "crawledAt": "2026-12-12T09:28:49.682Z"
+}

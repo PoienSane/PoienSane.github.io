@@ -1,0 +1,33 @@
+{
+  "id": "e9fc77edb439eec1e4061dfbb4ad5bb9",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201611/39/27da2e54.png\">如图所示电路中，电流表示数为$0.3\\,\\mathrm{A}$，已经知道干路上的电流强度是$0.5\\,\\mathrm{A}$，请计算：通过电阻$\\mathrm{R_{2}}$的电流是多少？",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表A测$\\mathrm{R_{1}}$支路的电流；<br>已知干路电流和电流表的示数（即$\\mathrm{R_{1}}$支路的电流），由并联电路电流的特点求出通过电阻$\\mathrm{R_{2}}$的电流．</p><p><b>解答</b> 解：由电路图可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表A测$\\mathrm{R_{1}}$支路的电流；<br>由题可知，干路电流$I=0.5\\,\\mathrm{A}$，电流表示数为$0.3\\,\\mathrm{A}$，即$I_{1}=0.3\\,\\mathrm{A}$；<br>因为并联电路中干路电流等于各支路电流之和，<br>所以，通过电阻$\\mathrm{R_{2}}$的电流：$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$．<br>答：通过电阻$\\mathrm{R_{2}}$的电流是$0.2\\,\\mathrm{A}$．</p><p><b>点评</b> 本题考查了并联电路电流的特点，关键是根据电路图确定两电阻的连接方式和电流表的测量对象，比较简单．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]如图所示电路中，电流表示数为$0.3\\,\\mathrm{A}$，已经知道干路上的电流强度是$0.5\\,\\mathrm{A}$，请计算：通过电阻$\\mathrm{R_{2}}$的电流是多少？",
+  "answerText": "分析 由电路图可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表A测$\\mathrm{R_{1}}$支路的电流；\n已知干路电流和电流表的示数（即$\\mathrm{R_{1}}$支路的电流），由并联电路电流的特点求出通过电阻$\\mathrm{R_{2}}$的电流．\n解答 解：由电路图可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表A测$\\mathrm{R_{1}}$支路的电流；\n由题可知，干路电流$I=0.5\\,\\mathrm{A}$，电流表示数为$0.3\\,\\mathrm{A}$，即$I_{1}=0.3\\,\\mathrm{A}$；\n因为并联电路中干路电流等于各支路电流之和，\n所以，通过电阻$\\mathrm{R_{2}}$的电流：$I_{2}=I-I_{1}=0.5\\,\\mathrm{A}-0.3\\,\\mathrm{A}=0.2\\,\\mathrm{A}$．\n答：通过电阻$\\mathrm{R_{2}}$的电流是$0.2\\,\\mathrm{A}$．\n点评 本题考查了并联电路电流的特点，关键是根据电路图确定两电阻的连接方式和电流表的测量对象，比较简单．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201611/39/27da2e54.png",
+      "local": "images/b9/b93cef1b387f43d8d95751d8b59a1207afc27278.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e9fc77edb439eec1e4061dfbb4ad5bb9",
+  "textHash": "6172c372d6600b0d5224",
+  "crawledAt": "2026-12-11T14:06:23.303Z"
+}

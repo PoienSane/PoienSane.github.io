@@ -1,0 +1,33 @@
+{
+  "id": "46de8d6a88d26e7477e4dfa6ec84b6f6",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "16．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201702/52/38f3c4f6.png\">如图所示，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样．闭合开关，小灯泡正常发光，电流表的示数为$2\\,\\mathrm{A}$．求：<br>（1）小灯泡L正常发光时的电阻；<br>（2）通过$\\mathrm{R_{0}}$的电流．",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，灯泡与$\\mathrm{R_{0}}$并联，电流表测干路电流．<br>（1）灯泡正常发光时的电压和额定电压相等，根据$P=UI=\\frac{{U}^{2}}{R}$求出小灯泡L正常发光时的电阻；<br>（2）根据欧姆定律求出灯泡正常发光时的电流，根据并联电路的电流特点求出通过$\\mathrm{R_{0}}$的电流．</p><p><b>解答</b> 解：由电路图可知，灯泡与$\\mathrm{R_{0}}$并联，电流表测干路电流．<br>（1）由$P=UI=\\frac{{U}^{2}}{R}$可得，小灯泡L正常发光时的电阻：<br>$R_{L}=\\frac{{{U}_{L}}^{2}}{{P}_{L}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$；<br>（2）通过L的电流：<br>$I_{L}=\\frac{{U}_{L}}{{R}_{L}}=\\frac{6V}{12Ω}=0.5\\,\\mathrm{A}$，<br>因并联电路中干路电流等于各支路电流之和，<br>所以，通过$\\mathrm{R_{0}}$的电流：<br>$I_{0}=I-I_{L}=2\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1.5\\,\\mathrm{A}$．<br>答：（1）小灯泡L正常发光时的电阻为$12\\,\\mathrm{\\Omega }$；<br>（2）通过$\\mathrm{R_{0}}$的电流为$1.5\\,\\mathrm{A}$．</p><p><b>点评</b> 本题考查了并联电路的特点和欧姆定律、电功率公式的应用，要注意灯泡正常发光时的电压和额定电压相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "16．[图]如图所示，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样．闭合开关，小灯泡正常发光，电流表的示数为$2\\,\\mathrm{A}$．求：\n（1）小灯泡L正常发光时的电阻；\n（2）通过$\\mathrm{R_{0}}$的电流．",
+  "answerText": "分析 由电路图可知，灯泡与$\\mathrm{R_{0}}$并联，电流表测干路电流．\n（1）灯泡正常发光时的电压和额定电压相等，根据$P=UI=\\frac{{U}^{2}}{R}$求出小灯泡L正常发光时的电阻；\n（2）根据欧姆定律求出灯泡正常发光时的电流，根据并联电路的电流特点求出通过$\\mathrm{R_{0}}$的电流．\n解答 解：由电路图可知，灯泡与$\\mathrm{R_{0}}$并联，电流表测干路电流．\n（1）由$P=UI=\\frac{{U}^{2}}{R}$可得，小灯泡L正常发光时的电阻：\n$R_{L}=\\frac{{{U}_{L}}^{2}}{{P}_{L}}=\\frac{（6V）^{2}}{3W}=12\\,\\mathrm{\\Omega }$；\n（2）通过L的电流：\n$I_{L}=\\frac{{U}_{L}}{{R}_{L}}=\\frac{6V}{12Ω}=0.5\\,\\mathrm{A}$，\n因并联电路中干路电流等于各支路电流之和，\n所以，通过$\\mathrm{R_{0}}$的电流：\n$I_{0}=I-I_{L}=2\\,\\mathrm{A}-0.5\\,\\mathrm{A}=1.5\\,\\mathrm{A}$．\n答：（1）小灯泡L正常发光时的电阻为$12\\,\\mathrm{\\Omega }$；\n（2）通过$\\mathrm{R_{0}}$的电流为$1.5\\,\\mathrm{A}$．\n点评 本题考查了并联电路的特点和欧姆定律、电功率公式的应用，要注意灯泡正常发光时的电压和额定电压相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201702/52/38f3c4f6.png",
+      "local": "images/10/10cc1e7f57aff9cb8980cceaae945de63f45e620.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_46de8d6a88d26e7477e4dfa6ec84b6f6",
+  "textHash": "f7c11152463ac4b8880b",
+  "crawledAt": "2026-12-12T09:59:00.793Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "9a2072a24f65b127c6803c2f994c027b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某同学家的电能表表盘如图所示．已知家庭电路电压为$220\\,\\mathrm{V}$．问： </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/6cc21419/SYS201712301425100414562977_ST/SYS201712301425100414562977_ST.001.png\" width=\"136\" height=\"95\"></p><p>（1）他家允许接入电路的用电器的总功率最大为多少W？ </p><p>（2）若只将一台功率为$200\\,\\mathrm{W}$的电视机接入电路，电路中的电流多大？电视机连续工作$2\\,\\mathrm{h}$，他家电能表上的示数应变为多少？</p>",
+  "options": [],
+  "answer": "$2200\\,\\mathrm{W}$ ；1020.4KWh",
+  "analysis": "【解析】（1）根据$P=UI$可得：总功率最大为P1 $=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2.2\\times 103$ W；</p><p>（2）由$P=UI$可得：电路中的电流I2＝P2/U＝$200\\,\\mathrm{W}/220\\,\\mathrm{V}\\approx 0.91\\,\\mathrm{A}$；</p><p>再由$W=Pt$可得：电视机工作$2\\,\\mathrm{h}$消耗的电能W2 $=P2$ t2 $=0.2\\,\\mathrm{kW}\\times 2\\,\\mathrm{h}=0.4kWh$；</p><p>∴电能表上的示数应变为$1020.0kWh+0.4kWh=1020.4kWh$</p>",
+  "answerIsImage": false,
+  "stemText": "某同学家的电能表表盘如图所示．已知家庭电路电压为$220\\,\\mathrm{V}$．问： \n[图]\n（1）他家允许接入电路的用电器的总功率最大为多少W？ \n（2）若只将一台功率为$200\\,\\mathrm{W}$的电视机接入电路，电路中的电流多大？电视机连续工作$2\\,\\mathrm{h}$，他家电能表上的示数应变为多少？",
+  "answerText": "$2200\\,\\mathrm{W}$ ；1020.4KWh 【解析】（1）根据$P=UI$可得：总功率最大为P1 $=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2.2\\times 103$ W；\n（2）由$P=UI$可得：电路中的电流I2＝P2/U＝$200\\,\\mathrm{W}/220\\,\\mathrm{V}\\approx 0.91\\,\\mathrm{A}$；\n再由$W=Pt$可得：电视机工作$2\\,\\mathrm{h}$消耗的电能W2 $=P2$ t2 $=0.2\\,\\mathrm{kW}\\times 2\\,\\mathrm{h}=0.4kWh$；\n∴电能表上的示数应变为$1020.0kWh+0.4kWh=1020.4kWh$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/6cc21419/SYS201712301425100414562977_ST/SYS201712301425100414562977_ST.001.png",
+      "local": "images/46/4642d87870e1c980f00167d1ecf48bedbc361513.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9a2072a24f65b127c6803c2f994c027b",
+  "textHash": "43635cd73c68111e3529",
+  "crawledAt": "2026-12-12T09:11:03.404Z"
+}

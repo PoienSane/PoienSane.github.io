@@ -1,0 +1,33 @@
+{
+  "id": "3e6525a90f62ddc1f21f515bda0397ce",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（6分）如图甲所示是一种电热水龙头，图乙是它的电路简图．旋转手柄可使扇形开关S同时接触两个相邻触点，从而控制流出的水为冷水、温水或热水，已知$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是电热丝，$\\mathrm{R_{2}}$＝$55\\,\\mathrm{\\Omega }$，温水档的电功率是$2.2\\,\\mathrm{kW}$．试回答或求解下列问题：<br>（1）S旋到<u> （</u>1/2/3）位置时，水龙头流出温水；S旋到<u> （</u>1/2/3）位置时，水龙头流出热水．<br>（2）电热丝$\\mathrm{R_{1}}$的阻值是多大？<br>（3）S旋到热水档时，电路中的总电流是多大？<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/93/1/3psmp2.jpg\"></p>",
+  "options": [],
+  "answer": "<i>（1）2；3；（2）$22\\,\\mathrm{\\Omega }$；（3）$14\\,\\mathrm{A}$．</i></p> <p>解析<i>试题分析：（1）当开关处于位置2时，只有电阻$\\mathrm{R_{1}}$接入电路，电路电阻最大，根据$P=U^{2}/R$可知：此时功率最小，可见此时放出的是温水；当开关处于位置3时，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联接入电路，电路电阻最变小，根据$P=U^{2}/R$可知：此时功率最大，所以此时放出的是热水；<br>（2）∵$P=UI=U^{2}/R$可知，温水功率$P_{\\text{温水}}=2.2\\,\\mathrm{kW}=2200\\,\\mathrm{W}$，<br>∴$R_{1}=U^{2}/P_{\\text{温水}}=$（$220\\,\\mathrm{V}$）$^{2}/2200\\,\\mathrm{W}=22\\,\\mathrm{\\Omega }$；<br>（3）S旋到热水档时，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联接入电路，<br>∵并联电路中各支路两端的电压相等，∴由$I=U/R$可得，通过两电阻的电流分别为：<br>$I_{1}=U/R_{1}=220\\,\\mathrm{V}/22\\,\\mathrm{\\Omega }=10\\,\\mathrm{A}$，$I_{2}=U/R_{2}=220\\,\\mathrm{V}/55\\,\\mathrm{\\Omega }=4\\,\\mathrm{A}$，<br>∵并联电路中干路电流等于各支路电流之和，<br>∴电路中的总电流：$I=I_{1}+I_{2}=10\\,\\mathrm{A}+4\\,\\mathrm{A}=14\\,\\mathrm{A}$．<br>考点：电功率的计算；并联电路的电流规律；并联电路的电压规律；欧姆定律的应用</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（6分）如图甲所示是一种电热水龙头，图乙是它的电路简图．旋转手柄可使扇形开关S同时接触两个相邻触点，从而控制流出的水为冷水、温水或热水，已知$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$是电热丝，$\\mathrm{R_{2}}$＝$55\\,\\mathrm{\\Omega }$，温水档的电功率是$2.2\\,\\mathrm{kW}$．试回答或求解下列问题：\n（1）S旋到 （1/2/3）位置时，水龙头流出温水；S旋到 （1/2/3）位置时，水龙头流出热水．\n（2）电热丝$\\mathrm{R_{1}}$的阻值是多大？\n（3）S旋到热水档时，电路中的总电流是多大？\n[图]",
+  "answerText": "（1）2；3；（2）$22\\,\\mathrm{\\Omega }$；（3）$14\\,\\mathrm{A}$．\n 解析试题分析：（1）当开关处于位置2时，只有电阻$\\mathrm{R_{1}}$接入电路，电路电阻最大，根据$P=U^{2}/R$可知：此时功率最小，可见此时放出的是温水；当开关处于位置3时，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联接入电路，电路电阻最变小，根据$P=U^{2}/R$可知：此时功率最大，所以此时放出的是热水；\n（2）∵$P=UI=U^{2}/R$可知，温水功率$P_{\\text{温水}}=2.2\\,\\mathrm{kW}=2200\\,\\mathrm{W}$，\n∴$R_{1}=U^{2}/P_{\\text{温水}}=$（$220\\,\\mathrm{V}$）$^{2}/2200\\,\\mathrm{W}=22\\,\\mathrm{\\Omega }$；\n（3）S旋到热水档时，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联接入电路，\n∵并联电路中各支路两端的电压相等，∴由$I=U/R$可得，通过两电阻的电流分别为：\n$I_{1}=U/R_{1}=220\\,\\mathrm{V}/22\\,\\mathrm{\\Omega }=10\\,\\mathrm{A}$，$I_{2}=U/R_{2}=220\\,\\mathrm{V}/55\\,\\mathrm{\\Omega }=4\\,\\mathrm{A}$，\n∵并联电路中干路电流等于各支路电流之和，\n∴电路中的总电流：$I=I_{1}+I_{2}=10\\,\\mathrm{A}+4\\,\\mathrm{A}=14\\,\\mathrm{A}$．\n考点：电功率的计算；并联电路的电流规律；并联电路的电压规律；欧姆定律的应用",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/93/1/3psmp2.jpg",
+      "local": "images/ed/edac31156f3389b8947d54671fda90ff765cb26e.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3e6525a90f62ddc1f21f515bda0397ce",
+  "textHash": "80ca3d30e66b3f06e105",
+  "crawledAt": "2026-12-12T08:39:08.302Z"
+}

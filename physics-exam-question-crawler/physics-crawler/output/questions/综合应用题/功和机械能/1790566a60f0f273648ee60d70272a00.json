@@ -1,0 +1,89 @@
+{
+  "id": "1790566a60f0f273648ee60d70272a00",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年湖北省天门实验学校九年级（下）月考物理试卷（5月份）（解析版）",
+  "year": "2011",
+  "province": "湖北",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_ST/images0.png\">我国是世界上第一个成功完成海底沉船整体打捞工作的国家，图甲是起重工程船将“南海1号”沉船打捞出水的情况．为分析打捞工作，我们可以将实际打捞过程简化为如图乙所示的滑轮组竖直向上提升水中的金属物．已知正方体实心金属物的体积$V=1\\times 10^{-2}\\,\\mathrm{m^{3}}$，密度$\\rho _{\\text{金}}=7.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$\\rho _{\\text{水}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$g=10\\,\\mathrm{N/kg}$，绳子重力不计．请问：<br>（1）若不计摩擦和滑轮重，当金属物始终浸没在水中时，需要多大的竖直向上拉力作用于绳子自由端才能将金属物匀速提升？<br>（2）若仍不计摩擦，但动滑轮重$G_{}=60\\,\\mathrm{N}$，要求在$1\\,\\mathrm{min}$内将始终浸没在水中的金属物匀速提升$6\\,\\mathrm{m}$，求绳子自由端竖直向上拉力的功率；<br>（3）若将金属物完全提出水面后继续向上匀速提升的过程中，该滑轮组的机械效率为94%，问作用于绳子自由端竖直向上的拉力是多大？（计算结果保留整数）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）知道重物的体积和密度，利用密度公式和重力公式求金属块受到的重力；知道重物的体积（排开水的体积）和水的密度，利用阿基米德原理求金属块受到的浮力；再利用动滑轮的特点求出拉力大小．<br>（2）求出了拉力大小，知道拉力移动的距离和做功时间，利用功的公式$W=Fs$和功率公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/0.png\">求拉力做功功率．<br>（3）把金属物提升做的功为有用功，拉力做的功为总功，利用$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/1.png\">求出自由端竖直向上的拉力．<br><em>解答：</em>解：（1）金属物受到的重力：<br>$G=mg=\\rho vg=7.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-2}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=790\\,\\mathrm{N}$，<br>金属物受到的浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{水}}gV=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-2}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=100\\,\\mathrm{N}$；<br>∵不计摩擦和动滑轮重，<br>∴金属物受到的拉力：<br> F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/2.png\">（$G-F_{\\text{浮}}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/3.png\">$\\times$（$790\\,\\mathrm{N}-100\\,\\mathrm{N}$）$=230\\,\\mathrm{N}$．<br>（2）此时金属物受到的拉力：<br>$F_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/4.png\">（$G-F_{\\text{浮}}+G_{\\text{动}}$）$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/5.png\">$\\times$（$790\\,\\mathrm{N}-100\\,\\mathrm{N}+60\\,\\mathrm{N}$）$=250\\,\\mathrm{N}$．<br>拉力做功：<br>$W_{\\text{总}}=F_{1}\\,\\mathrm{s}=F_{1}nh=250\\,\\mathrm{N}\\times 3\\times 6\\,\\mathrm{m}=4500\\,\\mathrm{J}$，<br>拉力做功功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/7.png\">$=75\\,\\mathrm{W}$；<br>（3）由题意可知：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/11.png\">，<br>所以$F_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/13.png\">$\\approx 280\\,\\mathrm{N}$．<br>答：（1）若不计摩擦和滑轮重时金属物匀速提升时的拉力为$230\\,\\mathrm{N}$；<br>（2）若仍不计摩擦，但动滑轮重$G_{}=60\\,\\mathrm{N}$时，绳子自由端竖直向上拉力的功率为$75\\,\\mathrm{W}$；<br>（3）金属物完全提出水面后继续向上匀速提升的过程中，绳子自由端竖直向上的拉力为$280\\,\\mathrm{N}$．<br><em>点评：</em>本题涉及到的知识点较多，如功率、机械效率的计算，有用功、总功的理解和运用等，综合性较强，有一定的难度；要特别注同意第一问中物体不仅受重力和拉力，还要受水给它的浮力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]我国是世界上第一个成功完成海底沉船整体打捞工作的国家，图甲是起重工程船将“南海1号”沉船打捞出水的情况．为分析打捞工作，我们可以将实际打捞过程简化为如图乙所示的滑轮组竖直向上提升水中的金属物．已知正方体实心金属物的体积$V=1\\times 10^{-2}\\,\\mathrm{m^{3}}$，密度$\\rho _{\\text{金}}=7.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$\\rho _{\\text{水}}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，$g=10\\,\\mathrm{N/kg}$，绳子重力不计．请问：\n（1）若不计摩擦和滑轮重，当金属物始终浸没在水中时，需要多大的竖直向上拉力作用于绳子自由端才能将金属物匀速提升？\n（2）若仍不计摩擦，但动滑轮重$G_{}=60\\,\\mathrm{N}$，要求在$1\\,\\mathrm{min}$内将始终浸没在水中的金属物匀速提升$6\\,\\mathrm{m}$，求绳子自由端竖直向上拉力的功率；\n（3）若将金属物完全提出水面后继续向上匀速提升的过程中，该滑轮组的机械效率为94%，问作用于绳子自由端竖直向上的拉力是多大？（计算结果保留整数）",
+  "answerText": "分析：（1）知道重物的体积和密度，利用密度公式和重力公式求金属块受到的重力；知道重物的体积（排开水的体积）和水的密度，利用阿基米德原理求金属块受到的浮力；再利用动滑轮的特点求出拉力大小．\n（2）求出了拉力大小，知道拉力移动的距离和做功时间，利用功的公式$W=Fs$和功率公式P=[图]求拉力做功功率．\n（3）把金属物提升做的功为有用功，拉力做的功为总功，利用$\\eta =$[图]求出自由端竖直向上的拉力．\n解答：解：（1）金属物受到的重力：\n$G=mg=\\rho vg=7.9\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-2}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=790\\,\\mathrm{N}$，\n金属物受到的浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}=\\rho _{\\text{水}}gV=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{-2}\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=100\\,\\mathrm{N}$；\n∵不计摩擦和动滑轮重，\n∴金属物受到的拉力：\n F=[图]（$G-F_{\\text{浮}}$）$=$[图]$\\times$（$790\\,\\mathrm{N}-100\\,\\mathrm{N}$）$=230\\,\\mathrm{N}$．\n（2）此时金属物受到的拉力：\n$F_{1}=$[图]（$G-F_{\\text{浮}}+G_{\\text{动}}$）$=$[图]$\\times$（$790\\,\\mathrm{N}-100\\,\\mathrm{N}+60\\,\\mathrm{N}$）$=250\\,\\mathrm{N}$．\n拉力做功：\n$W_{\\text{总}}=F_{1}\\,\\mathrm{s}=F_{1}nh=250\\,\\mathrm{N}\\times 3\\times 6\\,\\mathrm{m}=4500\\,\\mathrm{J}$，\n拉力做功功率：\nP=[图]$=$[图]$=75\\,\\mathrm{W}$；\n（3）由题意可知：\n$\\eta =$[图]$=$[图]$=$[图]$=$[图]，\n所以$F_{2}=$[图]$=$[图]$\\approx 280\\,\\mathrm{N}$．\n答：（1）若不计摩擦和滑轮重时金属物匀速提升时的拉力为$230\\,\\mathrm{N}$；\n（2）若仍不计摩擦，但动滑轮重$G_{}=60\\,\\mathrm{N}$时，绳子自由端竖直向上拉力的功率为$75\\,\\mathrm{W}$；\n（3）金属物完全提出水面后继续向上匀速提升的过程中，绳子自由端竖直向上的拉力为$280\\,\\mathrm{N}$．\n点评：本题涉及到的知识点较多，如功率、机械效率的计算，有用功、总功的理解和运用等，综合性较强，有一定的难度；要特别注同意第一问中物体不仅受重力和拉力，还要受水给它的浮力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_ST/images0.png",
+      "local": "images/b9/b99e220ab03fcb0464b51ead1e4b6dfb587ec234.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/0.png",
+      "local": "images/d6/d6b3f12b044996c9971b1d40dd530e186b38a943.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/1.png",
+      "local": "images/65/65a36e030364b7b39dc6e11aeb1cfcf9f6ff6830.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/2.png",
+      "local": "images/25/25e58cbca1280703c307fb0442178030e7699697.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/3.png",
+      "local": "images/47/47e645a1fb6d1881cab9358015463f620cf0f3e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/4.png",
+      "local": "images/66/669aeefc1d6584031390fcdf77d2361d31360a7c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/5.png",
+      "local": "images/b2/b2823aa951e922d8953cfa1fb0aacb88d41f30c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/6.png",
+      "local": "images/01/01e567c58376ac97d345c1500e76f9ce50086cd4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/7.png",
+      "local": "images/d4/d422effc1d2aa815e013ce7e19e8197e95c37d29.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/8.png",
+      "local": "images/32/32e0e15e65d85f02acf57c75b500fa6fe2376413.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/9.png",
+      "local": "images/b1/b163f228ecc0174af4650338ae538fe1fd4506e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/10.png",
+      "local": "images/ac/ac60af3aaba33752be76afbd5efc02564567f109.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/11.png",
+      "local": "images/a8/a8ad42f1472e11068c1cb6002fcd9b05126f588c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/12.png",
+      "local": "images/a9/a90d363cbc24719a5554fde9b63bbae9c8453630.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357537070907827/SYS201310271357537070907022_DA/13.png",
+      "local": "images/4c/4cc3ac859860753ea726b0d7fa5ee56ccf2aec01.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1790566a60f0f273648ee60d70272a00",
+  "textHash": "040f52fe51a1a72b6028",
+  "crawledAt": "2026-12-11T14:06:55.689Z"
+}

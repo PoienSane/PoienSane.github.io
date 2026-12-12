@@ -1,0 +1,33 @@
+{
+  "id": "2387100672dd1fbc3236f9045cee60fb",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201307/73/25094be8.png\">（2009?营口）如图是小林家所用电能表的表盘．下表是他家主要用电器的额定功率<br> <table> <tbody> <tr> <td>用电器</td> <td>日光灯5盏</td> <td>电视机</td> <td>冰箱</td> <td>电饭锅</td></tr> <tr> <td>额定功率</td> <td>每盏$40\\,\\mathrm{W}$</td> <td>$120\\,\\mathrm{W}$</td> <td>$130\\,\\mathrm{W}$</td> <td>$850\\,\\mathrm{W}$</td></tr></tbody></table>（1）他家新买了一台电热水器，额定功率为$1500\\,\\mathrm{W}$，为保证电能表稳定安全地工作，通过计算说明这些用电器是否可以同时使用？<br>（2）他家的电热水器平均每天正常工作$1\\,\\mathrm{h}$，若消耗的电能全部转化为水的内能，则水一天吸收多少热量？<br>（3）如果这些热量由燃烧天然气获取，天然气燃烧放出的热量只有50%被水吸收，则需要燃烧多少$m^{3}$的天然气？（天然气的热值$q=8.0\\times 10^{7}\\,\\mathrm{J/m^{3}}$）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知电能表的额定电压和标定电流，根据公式$P=UI$可求电路最大功率，再与新旧用电器总功率比较，即可得出结论；<br>（2）电热水器正常工作时的功率和额定功率相等，消耗的电能全部转化为水的内能，根据$W=Pt=Q_{\\text{吸}}$求出水一天吸收的热量；<br>（3）根据效率公式求出天然气完全燃烧释放的热量，再根据$Q=Vq$求出需要天然气的体积．</p><p><em>解答：</em>解：（1）电能表长时间稳定工作的最大功率：<br>$P_{m}=IU=10\\,\\mathrm{A}\\times 220\\,\\mathrm{V}=2200\\,\\mathrm{W}$，<br>所有的用电器同时工作时的总功率：<br>$P_{\\text{总}}=5\\times 40\\,\\mathrm{W}+120\\,\\mathrm{W}+130\\,\\mathrm{W}+850\\,\\mathrm{W}+1500\\,\\mathrm{W}=2800\\,\\mathrm{W}$＞$P_{m}$，<br>∴这些用电器不能同时使用；<br>（2）电热水器正常工作时的功率$P=1500\\,\\mathrm{W}$，<br>∴消耗的电能全部转化为水的内能，<br>∴水一天吸收的热量：<br>$Q_{\\text{吸}}=W=Pt=1500\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=1.8\\times 10^{6}\\,\\mathrm{J}$；<br>（3）∵天然气燃烧放出的热量只有50%被水吸收，<br>∴天然气完全燃烧释放的热量：<br>$Q_{\\text{放}}=$<table><tbody><tr><td>Q吸</td></tr><tr><td>$\\eta$</td></tr></tbody></table>$=$<table><tbody><tr><td>$1.8\\times 106\\,\\mathrm{J}$</td></tr><tr><td>50%</td></tr></tbody></table>$=3.6\\times 10^{6}\\,\\mathrm{J}$，<br>∵$Q=Vq$，<br>∴需要天然气的体积：<br>V=<table><tbody><tr><td>Q放</td></tr><tr><td>q</td></tr></tbody></table>$=$<table><tbody><tr><td>$3.6\\times 106\\,\\mathrm{J}$</td></tr><tr><td>$8.0\\times 107\\,\\mathrm{J/m}3$</td></tr></tbody></table>$=0.45\\,\\mathrm{m^{3}}$．<br>答：（1）这些用电器不能同时使用；<br>（2）水一天吸收$1.8\\times 10^{6}\\,\\mathrm{J}$的热量；<br>（3）需要燃烧$0.45\\,\\mathrm{m^{3}}$的天然气．</p><p><em>点评：</em>本题考查了电功率公式、电功公式、效率公式、燃料热值的理解与掌握，明确电能表参数的含义是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2009?营口）如图是小林家所用电能表的表盘．下表是他家主要用电器的额定功率\n 用电器 | 日光灯5盏 | 电视机 | 冰箱 | 电饭锅 | \n 额定功率 | 每盏$40\\,\\mathrm{W}$ | $120\\,\\mathrm{W}$ | $130\\,\\mathrm{W}$ | $850\\,\\mathrm{W}$ | \n（1）他家新买了一台电热水器，额定功率为$1500\\,\\mathrm{W}$，为保证电能表稳定安全地工作，通过计算说明这些用电器是否可以同时使用？\n（2）他家的电热水器平均每天正常工作$1\\,\\mathrm{h}$，若消耗的电能全部转化为水的内能，则水一天吸收多少热量？\n（3）如果这些热量由燃烧天然气获取，天然气燃烧放出的热量只有50%被水吸收，则需要燃烧多少$m^{3}$的天然气？（天然气的热值$q=8.0\\times 10^{7}\\,\\mathrm{J/m^{3}}$）",
+  "answerText": "分析：（1）已知电能表的额定电压和标定电流，根据公式$P=UI$可求电路最大功率，再与新旧用电器总功率比较，即可得出结论；\n（2）电热水器正常工作时的功率和额定功率相等，消耗的电能全部转化为水的内能，根据$W=Pt=Q_{\\text{吸}}$求出水一天吸收的热量；\n（3）根据效率公式求出天然气完全燃烧释放的热量，再根据$Q=Vq$求出需要天然气的体积．\n解答：解：（1）电能表长时间稳定工作的最大功率：\n$P_{m}=IU=10\\,\\mathrm{A}\\times 220\\,\\mathrm{V}=2200\\,\\mathrm{W}$，\n所有的用电器同时工作时的总功率：\n$P_{\\text{总}}=5\\times 40\\,\\mathrm{W}+120\\,\\mathrm{W}+130\\,\\mathrm{W}+850\\,\\mathrm{W}+1500\\,\\mathrm{W}=2800\\,\\mathrm{W}$＞$P_{m}$，\n∴这些用电器不能同时使用；\n（2）电热水器正常工作时的功率$P=1500\\,\\mathrm{W}$，\n∴消耗的电能全部转化为水的内能，\n∴水一天吸收的热量：\n$Q_{\\text{吸}}=W=Pt=1500\\,\\mathrm{W}\\times 3600\\,\\mathrm{s}=1.8\\times 10^{6}\\,\\mathrm{J}$；\n（3）∵天然气燃烧放出的热量只有50%被水吸收，\n∴天然气完全燃烧释放的热量：\n$Q_{\\text{放}}=$Q吸 | \n$\\eta$ | \n$=$$1.8\\times 106\\,\\mathrm{J}$ | \n50% | \n$=3.6\\times 10^{6}\\,\\mathrm{J}$，\n∵$Q=Vq$，\n∴需要天然气的体积：\nV=Q放 | \nq | \n$=$$3.6\\times 106\\,\\mathrm{J}$ | \n$8.0\\times 107\\,\\mathrm{J/m}3$ | \n$=0.45\\,\\mathrm{m^{3}}$．\n答：（1）这些用电器不能同时使用；\n（2）水一天吸收$1.8\\times 10^{6}\\,\\mathrm{J}$的热量；\n（3）需要燃烧$0.45\\,\\mathrm{m^{3}}$的天然气．\n点评：本题考查了电功率公式、电功公式、效率公式、燃料热值的理解与掌握，明确电能表参数的含义是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201307/73/25094be8.png",
+      "local": "images/89/89118c25b4c37ac0a7a8b1e545ba0a1c92a31e33.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_2387100672dd1fbc3236f9045cee60fb",
+  "textHash": "6db3c6a1dbe831d65c19",
+  "crawledAt": "2026-12-12T09:20:06.941Z"
+}

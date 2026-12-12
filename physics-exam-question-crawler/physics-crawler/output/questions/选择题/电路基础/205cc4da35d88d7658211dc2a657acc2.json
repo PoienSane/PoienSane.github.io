@@ -1,0 +1,37 @@
+{
+  "id": "205cc4da35d88d7658211dc2a657acc2",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（2分）（2015秋海淀区月考）将标有“PZ $220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯L1和标有“PZ $220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”的白炽灯L2串联后接在$220\\,\\mathrm{V}$的照明电路上，消耗的电功率分别为P1和P2，若将L1和L2并联后接到同一照明电路上，消耗的电功率分别为P3和P4，则以下关系正确的是（ ）</p></strong><p>A．P4＞P3＞P2＞P1 B．P4＞P3＞P1＞P2</p><p>C．P2＞P1＞P4＞P3 D．P1＞P2＞P4＞P3</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>试题分析：由铭牌根据公式R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3f0d3e03/SYS201712301059008004277197_DA/SYS201712301059008004277197_DA.001.png\" width=\"20\" height=\"41\">可知两个电灯灯丝电阻的大小关系；当两灯串联时，由公式$P=I2R$可以比较实际功率P1、P2的大小关系；当两灯并联时，都在额定电压下工作，其功率等于额定功率，可以知道P3和P4的大小关系，结合起来可以得出答案．</p><p>解：由R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3f0d3e03/SYS201712301059008004277197_DA/SYS201712301059008004277197_DA.002.png\" width=\"26\" height=\"53\">可知，R1＞R2，</p><p>（1）当两灯串联接在$220\\,\\mathrm{V}$的照明电路上时，U1＜$220\\,\\mathrm{V}$，由公式$P=I2R$可知，P2＜P1＜$60\\,\\mathrm{W}$；</p><p>（2）当两灯并联接在$220\\,\\mathrm{V}$的照明电路上时，实际电压都等于额定电压，此时的实际功率都等于额定功率，$P3=60\\,\\mathrm{W}$，$P4=100\\,\\mathrm{W}$．</p><p>所以：P4＞P3＞P1＞P2</p><p>故选B．</p>",
+  "answerIsImage": false,
+  "stemText": "（2分）（2015秋海淀区月考）将标有“PZ $220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯L1和标有“PZ $220\\,\\mathrm{V}$ $100\\,\\mathrm{W}$”的白炽灯L2串联后接在$220\\,\\mathrm{V}$的照明电路上，消耗的电功率分别为P1和P2，若将L1和L2并联后接到同一照明电路上，消耗的电功率分别为P3和P4，则以下关系正确的是（ ）\nA．P4＞P3＞P2＞P1 B．P4＞P3＞P1＞P2\nC．P2＞P1＞P4＞P3 D．P1＞P2＞P4＞P3",
+  "answerText": "B 【解析】\n试题分析：由铭牌根据公式R=[图]可知两个电灯灯丝电阻的大小关系；当两灯串联时，由公式$P=I2R$可以比较实际功率P1、P2的大小关系；当两灯并联时，都在额定电压下工作，其功率等于额定功率，可以知道P3和P4的大小关系，结合起来可以得出答案．\n解：由R=[图]可知，R1＞R2，\n（1）当两灯串联接在$220\\,\\mathrm{V}$的照明电路上时，U1＜$220\\,\\mathrm{V}$，由公式$P=I2R$可知，P2＜P1＜$60\\,\\mathrm{W}$；\n（2）当两灯并联接在$220\\,\\mathrm{V}$的照明电路上时，实际电压都等于额定电压，此时的实际功率都等于额定功率，$P3=60\\,\\mathrm{W}$，$P4=100\\,\\mathrm{W}$．\n所以：P4＞P3＞P1＞P2\n故选B．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3f0d3e03/SYS201712301059008004277197_DA/SYS201712301059008004277197_DA.001.png",
+      "local": "images/82/82b35934b9c405ce20c40d7cd2d317c9da93a337.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3f0d3e03/SYS201712301059008004277197_DA/SYS201712301059008004277197_DA.002.png",
+      "local": "images/2a/2a149e7c99abbfef0bc1f59a91a194011c40f076.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_205cc4da35d88d7658211dc2a657acc2",
+  "textHash": "b9a97ba2e2dc383b52db",
+  "crawledAt": "2026-12-12T09:24:28.346Z"
+}

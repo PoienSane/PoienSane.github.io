@@ -1,0 +1,49 @@
+{
+  "id": "0b8aa976e529475b50745b727325f20f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>液化石油气的热值高达$4.6\\times 107\\,\\mathrm{J/kg}$，一些不法商贩为谋取暴利，常将液化石油气与价格低廉、热值仅为$2.9\\times 107\\,\\mathrm{J/kg}$的二甲醚混合装入钢瓶内销售给客户．我市质监局对某液化石油气站销售的瓶装燃气进行检测：将质量为$100\\,\\mathrm{kg}$、初始温度为$31^\\circ C$的水装入容器内，用高效炉灶燃烧瓶内燃气加热容器中的水直至$100^\\circ C$恰好沸腾，瓶内燃气消耗了$0.84\\,\\mathrm{kg}$．通过高效炉灶，水能吸收燃气完全燃烧释放热量的75%．（已知水的比热容为$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$））<br>（1）水吸收的热量是多少？<br>（2）瓶内燃气的热值是多少？<br>（3）该液化石油气站销售的瓶装液化石油气有无掺混二甲醚？</p>",
+  "options": [],
+  "answer": "<br>（1）解：水吸收的热量为： </p><p>$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 100\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$31^\\circ\\mathrm{C}$）$=2.898\\times 107\\,\\mathrm{J}$；</p><p><br>（2）解：由$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.001.png\" width=\"20\" height=\"37\" class=\"math-img\"> 可得，燃气燃烧放出的热量为： </p><p>$Q_{\\text{放}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.002.png\" width=\"20\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.003.png\" width=\"73\" height=\"35\" class=\"math-img\"> $=3.864\\times 107\\,\\mathrm{J}$；</p><p>瓶内燃气的热值为：</p><p>q= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.004.png\" width=\"22\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.005.png\" width=\"73\" height=\"35\" class=\"math-img\"> $=4.6\\times 107\\,\\mathrm{J/kg}$；</p><p><br>（3）解：通过计算得出的瓶内燃气的热值正好等于液化石油气的热值，即$q=q$石油气$=4.6\\times 107\\,\\mathrm{J/kg}$，故该液化石油气站销售的瓶装液化石油气没有掺混二甲醚．",
+  "analysis": "【解析】（1）根据水的质量、比热容、温度变化量，计算出水吸收的热量；（2）根据炉灶的热效率，可求出燃气燃烧放出的热量，最后根据热值的概念，求出燃气的热值；（3）对照所求热值与石油气热值的关系，判断是否掺假．</p>",
+  "answerIsImage": false,
+  "stemText": "液化石油气的热值高达$4.6\\times 107\\,\\mathrm{J/kg}$，一些不法商贩为谋取暴利，常将液化石油气与价格低廉、热值仅为$2.9\\times 107\\,\\mathrm{J/kg}$的二甲醚混合装入钢瓶内销售给客户．我市质监局对某液化石油气站销售的瓶装燃气进行检测：将质量为$100\\,\\mathrm{kg}$、初始温度为$31^\\circ C$的水装入容器内，用高效炉灶燃烧瓶内燃气加热容器中的水直至$100^\\circ C$恰好沸腾，瓶内燃气消耗了$0.84\\,\\mathrm{kg}$．通过高效炉灶，水能吸收燃气完全燃烧释放热量的75%．（已知水的比热容为$c_{\\text{水}}=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$））\n（1）水吸收的热量是多少？\n（2）瓶内燃气的热值是多少？\n（3）该液化石油气站销售的瓶装液化石油气有无掺混二甲醚？",
+  "answerText": "（1）解：水吸收的热量为： \n$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 100\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$31^\\circ\\mathrm{C}$）$=2.898\\times 107\\,\\mathrm{J}$；\n（2）解：由$\\eta =$ [图] 可得，燃气燃烧放出的热量为： \n$Q_{\\text{放}}=$ [图] $=$ [图] $=3.864\\times 107\\,\\mathrm{J}$；\n瓶内燃气的热值为：\nq= [图] $=$ [图] $=4.6\\times 107\\,\\mathrm{J/kg}$；\n（3）解：通过计算得出的瓶内燃气的热值正好等于液化石油气的热值，即$q=q$石油气$=4.6\\times 107\\,\\mathrm{J/kg}$，故该液化石油气站销售的瓶装液化石油气没有掺混二甲醚． 【解析】（1）根据水的质量、比热容、温度变化量，计算出水吸收的热量；（2）根据炉灶的热效率，可求出燃气燃烧放出的热量，最后根据热值的概念，求出燃气的热值；（3）对照所求热值与石油气热值的关系，判断是否掺假．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.001.png",
+      "local": "images/4f/4f95160e9b64de762f7d8bb3e4d1f1eb0c55daa9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.002.png",
+      "local": "images/38/387e6eb18a1182c021f9ecf98723c487cf0c8078.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.003.png",
+      "local": "images/53/531f787d8f833bbae7d7a2474e2d7ffbd4843339.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.004.png",
+      "local": "images/f4/f4c687440ea8d432a242d6b1adc567ac110dab67.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/05/0eae9f8a/SYS201702110526205070983560_DA/SYS201702110526205070983560_DA.005.png",
+      "local": "images/33/332c34be2a50cd5b741fe55e2500d1dcd389a3d4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0b8aa976e529475b50745b727325f20f",
+  "textHash": "70a70b17b077796da814",
+  "crawledAt": "2026-12-12T08:45:11.471Z"
+}

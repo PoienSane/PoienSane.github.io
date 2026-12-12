@@ -1,0 +1,33 @@
+{
+  "id": "fb646ff2b8968e6512f17253af3aab63",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/121/c543353c.png\">如图所示，电阻$\\mathrm{R_{1}}$为15欧，电键S闭合时，电流表示数为0.6安；电键S断开时，电流表示数为0.2安．求：<br>（1）通过电阻$\\mathrm{R_{1}}$的电流；<br>（2）电源电压；<br>（3）电阻$\\mathrm{R_{2}}$的阻值．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由电路图可知：当电键$\\mathrm{S_{1}}$断开时，电路为$\\mathrm{R_{2}}$的简单电路，电流表测电路中的电流；当电键$\\mathrm{S_{1}}$闭合时，电路为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的并联电路，电流表测干路电流；根据并联电路的电压特点和欧姆定律可知两次此电流表的示数之差即为通过电阻$\\mathrm{R_{1}}$的电流．<br>（2）根据欧姆定律求出电源的电压；<br>（3）根据欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．</p><p><em>解答：</em>解：（1）$I_{1}=I-I_{2}=0.6\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.4\\,\\mathrm{A}$；<br>（2）$U_{1}=I_{1}R_{1}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，<br>$U=U_{1}=6\\,\\mathrm{V}$；<br>（3）$U_{2}=U_{1}=6\\,\\mathrm{V}$<br>$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.2\\,\\mathrm{A}$</td></tr></tbody></table>$=30\\,\\mathrm{\\Omega }$．<br>答：（1）通过电阻$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$；<br>（2）电源电压为$6\\,\\mathrm{V}$；<br>（3）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查了并联电路的特点和欧姆定律的计算，关键是会分析电键闭合前后电路的变化．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，电阻$\\mathrm{R_{1}}$为15欧，电键S闭合时，电流表示数为0.6安；电键S断开时，电流表示数为0.2安．求：\n（1）通过电阻$\\mathrm{R_{1}}$的电流；\n（2）电源电压；\n（3）电阻$\\mathrm{R_{2}}$的阻值．",
+  "answerText": "分析：（1）由电路图可知：当电键$\\mathrm{S_{1}}$断开时，电路为$\\mathrm{R_{2}}$的简单电路，电流表测电路中的电流；当电键$\\mathrm{S_{1}}$闭合时，电路为$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$的并联电路，电流表测干路电流；根据并联电路的电压特点和欧姆定律可知两次此电流表的示数之差即为通过电阻$\\mathrm{R_{1}}$的电流．\n（2）根据欧姆定律求出电源的电压；\n（3）根据欧姆定律求出电阻$\\mathrm{R_{2}}$的阻值．\n解答：解：（1）$I_{1}=I-I_{2}=0.6\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.4\\,\\mathrm{A}$；\n（2）$U_{1}=I_{1}R_{1}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$，\n$U=U_{1}=6\\,\\mathrm{V}$；\n（3）$U_{2}=U_{1}=6\\,\\mathrm{V}$\n$R_{2}=$U2 | \nI2 | \n$=$$6\\,\\mathrm{V}$ | \n$0.2\\,\\mathrm{A}$ | \n$=30\\,\\mathrm{\\Omega }$．\n答：（1）通过电阻$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$；\n（2）电源电压为$6\\,\\mathrm{V}$；\n（3）电阻$\\mathrm{R_{2}}$的阻值为$30\\,\\mathrm{\\Omega }$．\n点评：本题考查了并联电路的特点和欧姆定律的计算，关键是会分析电键闭合前后电路的变化．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/121/c543353c.png",
+      "local": "images/87/87b8258e16015dd4e1165d375bfa310c26c05a6a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fb646ff2b8968e6512f17253af3aab63",
+  "textHash": "1582b7f6ace9ffc253b8",
+  "crawledAt": "2026-12-11T14:06:15.551Z"
+}

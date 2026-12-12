@@ -1,0 +1,41 @@
+{
+  "id": "f3eb8eb0cc84bf6a056ec2dc97f19c6d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/18/ea9c5677.png\">（2012?西城区）在图所示电路中，电源两端电压不变，标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的小灯泡灯丝电阻不变．当开关S闭合、滑动变阻器$\\mathrm{R_{2}}$的滑片P滑到A端时，电流表的示数为$0.6\\,\\mathrm{A}$，小灯泡正常发光．求：<br>（1）定值电阻$\\mathrm{R_{1}}$．<br>（2）当开关S断开，电压表的示数为$1.2\\,\\mathrm{V}$时，滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻值．<br>（3）当开关S断开，电压表的示数为$3.6\\,\\mathrm{V}$时，电路消耗的总电功率$P_{\\text{总}}$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）分析电路图，画出开关S闭合时的等效电路图，由并联电路的特点求出电阻$\\mathrm{R_{1}}$两端的电压与流过电阻$\\mathrm{R_{1}}$的电流，然后由欧姆定律求出电阻$\\mathrm{R_{1}}$的阻值，求出电源电压；<br>（2）分析电路图，画出开关S断开时的等效电路图，根据串联电路的特点及欧姆定律，求出电路电流，然后由欧姆定律求出滑动变阻器接入电路的电阻值；<br>（3）分析电路图，画出开关S断开时的等效电路图，根据串联电路的特点及欧姆定律求出电路电流，然后由功率公式求出电路消耗的总功率．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/45/6dab6a92.png\">解：（1）关S闭合时的等效电路图如图一所示；灯泡正常发光，<br>则灯泡两端的电压为额定电压$U=U_{L}=6\\,\\mathrm{V}$，<br>流过灯泡的电流$I_{L}=$<table><tbody><tr><td>PL</td></tr><tr><td>UL</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>灯泡电阻$R_{L}=$<table><tbody><tr><td>UL</td></tr><tr><td>IL</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$，<br>流过电阻$\\mathrm{R_{1}}$的电流$I_{1}=I-I_{L}=0.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201205/45/d52421a8.png\"><br>电阻$\\mathrm{R_{1}}$的阻值$R_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>I1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$0.1\\,\\mathrm{A}$</td></tr></tbody></table>$=60\\,\\mathrm{\\Omega }$；<br>答：定值电阻$\\mathrm{R_{1}}$的阻值是$60\\,\\mathrm{\\Omega }$．<br>（2）开关S断开时，等效电路图如图二所示，<br>由串联特点可知，灯泡两端的电压$U_{L}$′$=U-U_{2}=6\\,\\mathrm{V}-1.2\\,\\mathrm{V}=4.8\\,\\mathrm{V}$，<br>流过电路电流I′$=I_{L}$′$=$<table><tbody><tr><td>UL′</td></tr><tr><td>RL</td></tr></tbody></table>$=$<table><tbody><tr><td>$4.8\\,\\mathrm{V}$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.4\\,\\mathrm{A}$，<br>滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻值$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I′ </td></tr></tbody></table>$=$<table><tbody><tr><td>$1.2\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=3\\,\\mathrm{\\Omega }$，<br>答：滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻值$3\\,\\mathrm{\\Omega }$．<br>（3）开关S断开时，等效电路图如图二所示，<br>由串联特点可知，灯泡两端的电压$U_{L}$′′$=U-U_{2}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$，<br>流过电路电流I′′$=I_{L}$′′$=$<table><tbody><tr><td>UL′′</td></tr><tr><td>RL</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\,\\mathrm{V}$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.2\\,\\mathrm{A}$，<br>电路消耗的总电功率$P_{\\text{总}}=UI$′′$=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$，<br>答：电路消耗的总电功率$1.2\\,\\mathrm{W}$．</p><p><em>点评：</em>本题考查了电阻与功率的计算，分析电路结构，画出等效电路图是正确解题的前提以基础，灵活应用串并联电路的特点、欧姆定律、功率公式及其变形公式，是正确解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2012?西城区）在图所示电路中，电源两端电压不变，标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的小灯泡灯丝电阻不变．当开关S闭合、滑动变阻器$\\mathrm{R_{2}}$的滑片P滑到A端时，电流表的示数为$0.6\\,\\mathrm{A}$，小灯泡正常发光．求：\n（1）定值电阻$\\mathrm{R_{1}}$．\n（2）当开关S断开，电压表的示数为$1.2\\,\\mathrm{V}$时，滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻值．\n（3）当开关S断开，电压表的示数为$3.6\\,\\mathrm{V}$时，电路消耗的总电功率$P_{\\text{总}}$．",
+  "answerText": "分析：（1）分析电路图，画出开关S闭合时的等效电路图，由并联电路的特点求出电阻$\\mathrm{R_{1}}$两端的电压与流过电阻$\\mathrm{R_{1}}$的电流，然后由欧姆定律求出电阻$\\mathrm{R_{1}}$的阻值，求出电源电压；\n（2）分析电路图，画出开关S断开时的等效电路图，根据串联电路的特点及欧姆定律，求出电路电流，然后由欧姆定律求出滑动变阻器接入电路的电阻值；\n（3）分析电路图，画出开关S断开时的等效电路图，根据串联电路的特点及欧姆定律求出电路电流，然后由功率公式求出电路消耗的总功率．\n解答：[图]解：（1）关S闭合时的等效电路图如图一所示；灯泡正常发光，\n则灯泡两端的电压为额定电压$U=U_{L}=6\\,\\mathrm{V}$，\n流过灯泡的电流$I_{L}=$PL | \nUL | \n$=$$3\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=0.5\\,\\mathrm{A}$，\n灯泡电阻$R_{L}=$UL | \nIL | \n$=$$6\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=12\\,\\mathrm{\\Omega }$，\n流过电阻$\\mathrm{R_{1}}$的电流$I_{1}=I-I_{L}=0.6\\,\\mathrm{A}-0.5\\,\\mathrm{A}=0.1\\,\\mathrm{A}$，[图]\n电阻$\\mathrm{R_{1}}$的阻值$R_{1}=$U | \nI1 | \n$=$$6\\,\\mathrm{V}$ | \n$0.1\\,\\mathrm{A}$ | \n$=60\\,\\mathrm{\\Omega }$；\n答：定值电阻$\\mathrm{R_{1}}$的阻值是$60\\,\\mathrm{\\Omega }$．\n（2）开关S断开时，等效电路图如图二所示，\n由串联特点可知，灯泡两端的电压$U_{L}$′$=U-U_{2}=6\\,\\mathrm{V}-1.2\\,\\mathrm{V}=4.8\\,\\mathrm{V}$，\n流过电路电流I′$=I_{L}$′$=$UL′ | \nRL | \n$=$$4.8\\,\\mathrm{V}$ | \n$12\\,\\mathrm{\\Omega }$ | \n$=0.4\\,\\mathrm{A}$，\n滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻值$R_{2}=$U2 | \nI′ | \n$=$$1.2\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=3\\,\\mathrm{\\Omega }$，\n答：滑动变阻器$\\mathrm{R_{2}}$接入电路的电阻值$3\\,\\mathrm{\\Omega }$．\n（3）开关S断开时，等效电路图如图二所示，\n由串联特点可知，灯泡两端的电压$U_{L}$′′$=U-U_{2}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$，\n流过电路电流I′′$=I_{L}$′′$=$UL′′ | \nRL | \n$=$$2.4\\,\\mathrm{V}$ | \n$12\\,\\mathrm{\\Omega }$ | \n$=0.2\\,\\mathrm{A}$，\n电路消耗的总电功率$P_{\\text{总}}=UI$′′$=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$，\n答：电路消耗的总电功率$1.2\\,\\mathrm{W}$．\n点评：本题考查了电阻与功率的计算，分析电路结构，画出等效电路图是正确解题的前提以基础，灵活应用串并联电路的特点、欧姆定律、功率公式及其变形公式，是正确解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/18/ea9c5677.png",
+      "local": "images/0a/0ab6de9a61a345b010145866be3f8390398221c9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/45/6dab6a92.png",
+      "local": "images/19/195920ad6605638edaba649b7f348aedb12486e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201205/45/d52421a8.png",
+      "local": "images/32/3289235618ac58930b846273ed11904c5a8fd7ef.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 60,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_f3eb8eb0cc84bf6a056ec2dc97f19c6d",
+  "textHash": "f9ec3139d603c11693a2",
+  "crawledAt": "2026-12-12T09:45:52.268Z"
+}

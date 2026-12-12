@@ -1,0 +1,33 @@
+{
+  "id": "f6c5e1e094aff41e9ce95a4c24556e29",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201202/2/8ca4c746.png\">通过A、B两个电路元件的电流与其两端电压的关系如图所示，其中BB（选填“A”或“B”）的电阻较大，它的阻值是$1010\\,\\mathrm{\\Omega }$．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>由I-U图象找出各电阻电压与电流的对应值，然后由欧姆定律求出电阻的阻值，然后比较它们的大小得出结论．</p><p><em>解答：</em>解：由I-U图象知，电阻A的阻值$R_{A}=$<table><tbody><tr><td>UA</td></tr><tr><td>IA</td></tr></tbody></table>$=$<table><tbody><tr><td>$3.0\\,\\mathrm{V}$</td></tr><tr><td>$0.6\\,\\mathrm{A}$</td></tr></tbody></table>$=5\\,\\mathrm{\\Omega }$，电阻B的阻值$R_{B}=$<table><tbody><tr><td>UB</td></tr><tr><td>IB</td></tr></tbody></table>$=$<table><tbody><tr><td>$3.0\\,\\mathrm{V}$</td></tr><tr><td>$0.3\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>所以$R_{B}$＞$R_{A}$．<br>故答案为：B；10．</p><p><em>点评：</em>本题考查了根据I-U图象求导体的电阻，由图象找出电压值U对应的电流值I、灵活应用欧姆定律是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]通过A、B两个电路元件的电流与其两端电压的关系如图所示，其中BB（选填“A”或“B”）的电阻较大，它的阻值是$1010\\,\\mathrm{\\Omega }$．",
+  "answerText": "分析：由I-U图象找出各电阻电压与电流的对应值，然后由欧姆定律求出电阻的阻值，然后比较它们的大小得出结论．\n解答：解：由I-U图象知，电阻A的阻值$R_{A}=$UA | \nIA | \n$=$$3.0\\,\\mathrm{V}$ | \n$0.6\\,\\mathrm{A}$ | \n$=5\\,\\mathrm{\\Omega }$，电阻B的阻值$R_{B}=$UB | \nIB | \n$=$$3.0\\,\\mathrm{V}$ | \n$0.3\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n所以$R_{B}$＞$R_{A}$．\n故答案为：B；10．\n点评：本题考查了根据I-U图象求导体的电阻，由图象找出电压值U对应的电流值I、灵活应用欧姆定律是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201202/2/8ca4c746.png",
+      "local": "images/83/83f800ebe38a1acf68a26a62b33cc916f8ae4088.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f6c5e1e094aff41e9ce95a4c24556e29",
+  "textHash": "ed86cc284a1da78b2419",
+  "crawledAt": "2026-12-12T09:47:43.833Z"
+}

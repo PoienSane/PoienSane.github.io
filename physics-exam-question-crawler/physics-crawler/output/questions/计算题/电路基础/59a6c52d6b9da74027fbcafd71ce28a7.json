@@ -1,0 +1,33 @@
+{
+  "id": "59a6c52d6b9da74027fbcafd71ce28a7",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（8分）图是某“汽车超载记录器”原理图．控制电路中，电源电压<i>U</i>$=6\\,\\mathrm{V}$，压敏电阻的阻值随压力变化关系如图所示，继电器线圈电阻<i>R</i>$_{0}=10\\,\\mathrm{\\Omega }$．当通过线圈的电流达到$0.2\\,\\mathrm{A}$以上时，继电器的衔铁被吸下，工作电路中的电控照相机工作，拍摄超载车辆．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082421485802113559.png\"><br>（1）质量超过多少吨的车辆经过压敏电阻时才会被拍照?<br>（2）闭合开关<i>S</i>，控制电路每分钟至少消耗电能多少焦?<br>（3）请指出汽车超载的危害（一种即可）．</p>",
+  "options": [],
+  "answer": "(1)对临界条件电流$\\mathrm{I_{0}}$＝$0.2\\,\\mathrm{A}$有：<br>R＝＝＝$30\\,\\mathrm{\\Omega }$ 1分<br>$R_{\\text{敏}}$＝R－$\\mathrm{R_{0}}$＝$30\\,\\mathrm{\\Omega }$－$10\\,\\mathrm{\\Omega }$＝$20\\,\\mathrm{\\Omega }$. 1分<br>由图可查得此时$\\mathrm{F_{0}}$＝$2\\times 10^{5}\\,\\mathrm{N}$，<br>得：$m_{0}$＝＝＝$2\\times 10^{4}\\,\\mathrm{kg}$＝20t 1分<br>(2)要控制电路电功率小，则需电路电阻大，由图可得压敏电阻最大阻值为$80\\,\\mathrm{\\Omega }$，有：<br>R′$_{max}$＝$\\mathrm{R_{0}}$＋$R_{max}$＝$10\\,\\mathrm{\\Omega }$＋$80\\,\\mathrm{\\Omega }$＝$90\\,\\mathrm{\\Omega }$. 1分<br>$P_{min}$＝＝＝$0.4\\,\\mathrm{W}$ 1分<br>$W_{min}$＝$P_{min}\\times 60\\,\\mathrm{s}$＝$0.4\\,\\mathrm{W}\\times 60\\,\\mathrm{s}$＝$24\\,\\mathrm{J}$ 1分<br>(3)不容易刹车，易造成交通事故．</p><p>略",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（8分）图是某“汽车超载记录器”原理图．控制电路中，电源电压U$=6\\,\\mathrm{V}$，压敏电阻的阻值随压力变化关系如图所示，继电器线圈电阻R$_{0}=10\\,\\mathrm{\\Omega }$．当通过线圈的电流达到$0.2\\,\\mathrm{A}$以上时，继电器的衔铁被吸下，工作电路中的电控照相机工作，拍摄超载车辆．\n[图]\n（1）质量超过多少吨的车辆经过压敏电阻时才会被拍照?\n（2）闭合开关S，控制电路每分钟至少消耗电能多少焦?\n（3）请指出汽车超载的危害（一种即可）．",
+  "answerText": "(1)对临界条件电流$\\mathrm{I_{0}}$＝$0.2\\,\\mathrm{A}$有：\nR＝＝＝$30\\,\\mathrm{\\Omega }$ 1分\n$R_{\\text{敏}}$＝R－$\\mathrm{R_{0}}$＝$30\\,\\mathrm{\\Omega }$－$10\\,\\mathrm{\\Omega }$＝$20\\,\\mathrm{\\Omega }$. 1分\n由图可查得此时$\\mathrm{F_{0}}$＝$2\\times 10^{5}\\,\\mathrm{N}$，\n得：$m_{0}$＝＝＝$2\\times 10^{4}\\,\\mathrm{kg}$＝20t 1分\n(2)要控制电路电功率小，则需电路电阻大，由图可得压敏电阻最大阻值为$80\\,\\mathrm{\\Omega }$，有：\nR′$_{max}$＝$\\mathrm{R_{0}}$＋$R_{max}$＝$10\\,\\mathrm{\\Omega }$＋$80\\,\\mathrm{\\Omega }$＝$90\\,\\mathrm{\\Omega }$. 1分\n$P_{min}$＝＝＝$0.4\\,\\mathrm{W}$ 1分\n$W_{min}$＝$P_{min}\\times 60\\,\\mathrm{s}$＝$0.4\\,\\mathrm{W}\\times 60\\,\\mathrm{s}$＝$24\\,\\mathrm{J}$ 1分\n(3)不容易刹车，易造成交通事故．\n略",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140824/2014082421485802113559.png",
+      "local": "images/45/45150e12b64e87354812990e1e953d6e463806bc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_59a6c52d6b9da74027fbcafd71ce28a7",
+  "textHash": "0b2395348319772def9b",
+  "crawledAt": "2026-12-11T14:03:32.549Z"
+}

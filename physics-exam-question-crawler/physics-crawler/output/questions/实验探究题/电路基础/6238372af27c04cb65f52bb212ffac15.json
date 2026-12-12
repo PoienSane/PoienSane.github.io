@@ -1,0 +1,49 @@
+{
+  "id": "6238372af27c04cb65f52bb212ffac15",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201311/5285db0bd2fbf.png\">科学探究活动小组的同学们制作了一台家庭调光灯模型．如图所示是他们设计的电路图．其中小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样．当开关S扳到触点a时，小灯泡正常发光；当开关S扳到触点b时，通过小灯泡的电流减少了$0.2\\,\\mathrm{A}$．假定灯丝电阻及电源电压不变，求：<br>（1）小灯泡L的电阻值；<br>（2）R的电阻值；<br>（3）开关S扳到触点b时，电阻R消耗的功率．</p>",
+  "options": [],
+  "answer": "解：（1）由P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">得：小灯泡L的电阻值$R_{L}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/354083.png\">$=12\\,\\mathrm{\\Omega }$<br>（2）电源电压$U=U_{\\text{额}}=6\\,\\mathrm{V}$<br>小灯泡正常发光时的电流$I_{L}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/354084.png\">$=0.5\\,\\mathrm{A}$<br>当开关S扳向触点b时，通过小灯泡的电流：<br>$I=I_{L}-\\Delta I=0.5\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/354085.png\">$=20\\,\\mathrm{\\Omega }$<br>$R=R_{\\text{总}}-R_{L}=20\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$<br>③开关S扳向触点b时，电阻R消耗的功率：<br>$P_{R}=I^{2}R=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 8\\,\\mathrm{\\Omega }=0.72\\,\\mathrm{W}$<br>答：（1）小灯泡L的电阻值为$12\\,\\mathrm{\\Omega }$；<br>（2）R的电阻值为$8\\,\\mathrm{\\Omega }$；<br>（3）开关S扳到触点b时，电阻R消耗的功率为$0.72\\,\\mathrm{W}$．<br>分析：当开关S扳到触点a时，知道额定电压和额定功率可以求灯丝电阻，和正常发光时的电流，也就可以求出当开关S扳到触点b时的电流，再利用$P=I^{2}R$求解．<br>点评：一、知道灯的名牌“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”可以求灯丝电阻，和正常发光时的电流、电功率、在一定时间内消耗的电能；<br>二、两个电阻串联，计算其中一个电阻的功率时要选择公式$P_{R}=I^{2}R$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]科学探究活动小组的同学们制作了一台家庭调光灯模型．如图所示是他们设计的电路图．其中小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样．当开关S扳到触点a时，小灯泡正常发光；当开关S扳到触点b时，通过小灯泡的电流减少了$0.2\\,\\mathrm{A}$．假定灯丝电阻及电源电压不变，求：\n（1）小灯泡L的电阻值；\n（2）R的电阻值；\n（3）开关S扳到触点b时，电阻R消耗的功率．",
+  "answerText": "解：（1）由P=[图]得：小灯泡L的电阻值$R_{L}=$[图]$=12\\,\\mathrm{\\Omega }$\n（2）电源电压$U=U_{\\text{额}}=6\\,\\mathrm{V}$\n小灯泡正常发光时的电流$I_{L}=$[图]$=0.5\\,\\mathrm{A}$\n当开关S扳向触点b时，通过小灯泡的电流：\n$I=I_{L}-\\Delta I=0.5\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$\n$R_{\\text{总}}=$[图]$=20\\,\\mathrm{\\Omega }$\n$R=R_{\\text{总}}-R_{L}=20\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=8\\,\\mathrm{\\Omega }$\n③开关S扳向触点b时，电阻R消耗的功率：\n$P_{R}=I^{2}R=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 8\\,\\mathrm{\\Omega }=0.72\\,\\mathrm{W}$\n答：（1）小灯泡L的电阻值为$12\\,\\mathrm{\\Omega }$；\n（2）R的电阻值为$8\\,\\mathrm{\\Omega }$；\n（3）开关S扳到触点b时，电阻R消耗的功率为$0.72\\,\\mathrm{W}$．\n分析：当开关S扳到触点a时，知道额定电压和额定功率可以求灯丝电阻，和正常发光时的电流，也就可以求出当开关S扳到触点b时的电流，再利用$P=I^{2}R$求解．\n点评：一、知道灯的名牌“$6\\,\\mathrm{V}$、$3\\,\\mathrm{W}$”可以求灯丝电阻，和正常发光时的电流、电功率、在一定时间内消耗的电能；\n二、两个电阻串联，计算其中一个电阻的功率时要选择公式$P_{R}=I^{2}R$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201311/5285db0bd2fbf.png",
+      "local": "images/19/19368e57f844f60b5437ac9972295e980ebd1eaa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/354083.png",
+      "local": "images/32/3217b909179cd77c27ec6a9683a8b75d935fec39.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/354084.png",
+      "local": "images/a3/a39307359c89bf291c774a6b0b56a4c6ccd5a05f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/354085.png",
+      "local": "images/f8/f846879b29241efbb198e8492d4615fbcf06689c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6238372af27c04cb65f52bb212ffac15",
+  "textHash": "d7636a65bcc2c0010b8b",
+  "crawledAt": "2026-12-12T09:56:45.360Z"
+}

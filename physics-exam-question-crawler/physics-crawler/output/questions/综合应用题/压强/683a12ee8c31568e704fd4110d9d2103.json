@@ -1,0 +1,41 @@
+{
+  "id": "683a12ee8c31568e704fd4110d9d2103",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>阅读下列短文． 深海潜水器<br>人类通向深海的道路十分崎岖和艰难，其原因之一，是深海的海水压力大得令人难以置信，人要潜入深海，是一个高科技难题．2012年，我国自主研究的蛟龙号载人潜水器潜入了$7\\,\\mathrm{km}$的深海中，敲开了这一神秘的“龙宫”的大门．近日，我国自主研发的“海翼”号水下滑翔机在马里亚纳海沟下潜6329米，成为继“蛟龙”号作业类潜水器下潜7062米、“海斗”号无人潜水器下潜10767米之后的又一项新纪录．各类深海潜水器一次次突破自我，创造着“中国深度”．目前，我国已形成从1000米、4500米、7000米到万米级全深海潜水器能力．深海设备不断提升，有效助推着我国的深海探测与科研．<br>有人说，“设想你在$10\\,\\mathrm{km}$深的‘海斗’号潜水器中把一只脚伸到外面的水中，海水对你脚背压力的大小相当于两千多人所受的重力！”海水压力真这么大吗？请通过估算加以说明．（$\\rho _{\\text{水}}=1\\times 103\\,\\mathrm{kg/m}3$ ， $g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "解：$h=10\\,\\mathrm{km}=1\\times 104\\,\\mathrm{m}$海水的压强为 $p=\\rho _{\\text{水}}gh$<br>$=1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 10\\times 103\\,\\mathrm{m}$<br>$=1\\times 108\\,\\mathrm{Pa}$；<br>假设脚背面积约为S面积$=1.3\\times 10$﹣$2\\,\\mathrm{m}2$ ， <br>故由p= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254335721615813_DA/SYS201708151254335721615813_DA.001.png\" width=\"20\" height=\"41\"> 可得脚背受到的压力：<br>$F=pS=1\\times 108\\,\\mathrm{Pa}\\times 1.3\\times 10$﹣$2\\,\\mathrm{m}2=1.3\\times 106\\,\\mathrm{N}$；<br>一个成年人的重力$G=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，<br>假设脚背所受到的压力相当于n个成年人的重力，则：<br>n= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254335721615813_DA/SYS201708151254335721615813_DA.002.png\" width=\"20\" height=\"41\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254335721615813_DA/SYS201708151254335721615813_DA.003.png\" width=\"72\" height=\"44\"> $\\approx 2167$，<br>所以说，海水对你脚背压力的大小相当于两千多人所受的重力",
+  "analysis": "【解析】<br>【考点精析】掌握液体的压强的计算是解答本题的根本，需要知道液体内部压强的公式：$p=\\rho gh$ $\\rho$指密度,单位$kg/m3,g=9.8\\,\\mathrm{N/kg}$, h指深度,单位:m,压强单位(Pa) 注意：h 指液体的深度，即某点到液面的距离．</p>",
+  "answerIsImage": false,
+  "stemText": "阅读下列短文． 深海潜水器\n人类通向深海的道路十分崎岖和艰难，其原因之一，是深海的海水压力大得令人难以置信，人要潜入深海，是一个高科技难题．2012年，我国自主研究的蛟龙号载人潜水器潜入了$7\\,\\mathrm{km}$的深海中，敲开了这一神秘的“龙宫”的大门．近日，我国自主研发的“海翼”号水下滑翔机在马里亚纳海沟下潜6329米，成为继“蛟龙”号作业类潜水器下潜7062米、“海斗”号无人潜水器下潜10767米之后的又一项新纪录．各类深海潜水器一次次突破自我，创造着“中国深度”．目前，我国已形成从1000米、4500米、7000米到万米级全深海潜水器能力．深海设备不断提升，有效助推着我国的深海探测与科研．\n有人说，“设想你在$10\\,\\mathrm{km}$深的‘海斗’号潜水器中把一只脚伸到外面的水中，海水对你脚背压力的大小相当于两千多人所受的重力！”海水压力真这么大吗？请通过估算加以说明．（$\\rho _{\\text{水}}=1\\times 103\\,\\mathrm{kg/m}3$ ， $g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "解：$h=10\\,\\mathrm{km}=1\\times 104\\,\\mathrm{m}$海水的压强为 $p=\\rho _{\\text{水}}gh$\n$=1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}\\times 10\\times 103\\,\\mathrm{m}$\n$=1\\times 108\\,\\mathrm{Pa}$；\n假设脚背面积约为S面积$=1.3\\times 10$﹣$2\\,\\mathrm{m}2$ ， \n故由p= [图] 可得脚背受到的压力：\n$F=pS=1\\times 108\\,\\mathrm{Pa}\\times 1.3\\times 10$﹣$2\\,\\mathrm{m}2=1.3\\times 106\\,\\mathrm{N}$；\n一个成年人的重力$G=mg=60\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，\n假设脚背所受到的压力相当于n个成年人的重力，则：\nn= [图] $=$ [图] $\\approx 2167$，\n所以说，海水对你脚背压力的大小相当于两千多人所受的重力 【解析】\n【考点精析】掌握液体的压强的计算是解答本题的根本，需要知道液体内部压强的公式：$p=\\rho gh$ $\\rho$指密度,单位$kg/m3,g=9.8\\,\\mathrm{N/kg}$, h指深度,单位:m,压强单位(Pa) 注意：h 指液体的深度，即某点到液面的距离．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254335721615813_DA/SYS201708151254335721615813_DA.001.png",
+      "local": "images/96/966ca9c3c15c37506b1b5b17b473fb7d8bb1ff1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254335721615813_DA/SYS201708151254335721615813_DA.002.png",
+      "local": "images/10/10c18768dd0a13ede875f05565dd02a55f64696e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/12/aa57893a/SYS201708151254335721615813_DA/SYS201708151254335721615813_DA.003.png",
+      "local": "images/10/10d7efe4079b6b5e8d7f791bfdc11c4c0901ee02.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_683a12ee8c31568e704fd4110d9d2103",
+  "textHash": "2244b59f806d4af7e936",
+  "crawledAt": "2026-12-12T09:37:38.165Z"
+}

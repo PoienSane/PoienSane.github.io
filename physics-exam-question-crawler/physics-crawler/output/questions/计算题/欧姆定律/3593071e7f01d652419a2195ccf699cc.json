@@ -1,0 +1,61 @@
+{
+  "id": "3593071e7f01d652419a2195ccf699cc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年江苏省苏州市张家港市九年级（上）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_ST/images0.png\">在图中，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.2\\,\\mathrm{A}$，若图中虚框内只有两个电阻，其中的一个电阻$R_{1}=10\\,\\mathrm{\\Omega }$，求：<br>（1）通过计算说明电$\\mathrm{R_{1}R_{2}}$是怎样连接的？并在虚框内完成电路图．<br>（2）虚框内另一个电$\\mathrm{R_{2}}$的阻值是多少？<br>（3）电$\\mathrm{R_{2}}$两端的电压是多少伏？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）串联电路中总电阻等于各电阻阻值的和，并联电路总电阻的倒数等于各电阻阻值倒数的和；<br>（2）由图可见电压表测量的是总电压，电流表测量的是总电流，根据欧姆定律的变形公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/0.png\">求出总电阻，根据（1）就可以判断出电阻的连接方式，画出电路图；<br>（3）根据电路的连接方式，结合欧姆定律就可以求出电阻和电压的值．<br><em>解答：</em>解：（1）由电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.2\\,\\mathrm{A}$，则电路中的总电阻为$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/2.png\">$=30\\,\\mathrm{\\Omega }$<br>∵$30\\,\\mathrm{\\Omega }$＞$10\\,\\mathrm{\\Omega }$，即$R_{\\text{总}}$＞$\\mathrm{R_{1}}$，<br>∴电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$一定是串联的，故电路图为：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/images3.png\"><br>（2）因为串联电路中，总电阻等于各电阻阻值之和，即$R_{\\text{总}}=R_{1}+R_{2}$，<br>所以电阻$\\mathrm{R_{2}}$的阻值为：$R_{2}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$<br>答：虚框内另一个电$\\mathrm{R_{2}}$的阻值是$20\\,\\mathrm{\\Omega }$．<br>（3）串联电路中，电流处处相等，即$I=I_{1}=I_{2}=0.2\\,\\mathrm{A}$，<br>∴电阻R2两端的电压为：$U_{2}=I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．<br>答：电阻$\\mathrm{R_{2}}$两端的电压是$4\\,\\mathrm{V}$．<br><em>点评：</em>（1）串联电路中，总电阻等于电路中各电阻阻值之和，即$R_{\\text{总}}=R_{1}+R_{2}$，总电阻大于其中任何一个电阻，简称“越串越大”；<br>（2）并联电路中，总电阻的倒数等于电路中各电阻阻值的倒数之和，即<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/4.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/5.png\">，总电阻小于其中任何一个电阻，简称“越并越小”．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在图中，电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.2\\,\\mathrm{A}$，若图中虚框内只有两个电阻，其中的一个电阻$R_{1}=10\\,\\mathrm{\\Omega }$，求：\n（1）通过计算说明电$\\mathrm{R_{1}R_{2}}$是怎样连接的？并在虚框内完成电路图．\n（2）虚框内另一个电$\\mathrm{R_{2}}$的阻值是多少？\n（3）电$\\mathrm{R_{2}}$两端的电压是多少伏？",
+  "answerText": "分析：（1）串联电路中总电阻等于各电阻阻值的和，并联电路总电阻的倒数等于各电阻阻值倒数的和；\n（2）由图可见电压表测量的是总电压，电流表测量的是总电流，根据欧姆定律的变形公式R=[图]求出总电阻，根据（1）就可以判断出电阻的连接方式，画出电路图；\n（3）根据电路的连接方式，结合欧姆定律就可以求出电阻和电压的值．\n解答：解：（1）由电压表的示数为$6\\,\\mathrm{V}$，电流表的示数为$0.2\\,\\mathrm{A}$，则电路中的总电阻为$R_{\\text{总}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$\n∵$30\\,\\mathrm{\\Omega }$＞$10\\,\\mathrm{\\Omega }$，即$R_{\\text{总}}$＞$\\mathrm{R_{1}}$，\n∴电阻$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$一定是串联的，故电路图为：\n[图]\n（2）因为串联电路中，总电阻等于各电阻阻值之和，即$R_{\\text{总}}=R_{1}+R_{2}$，\n所以电阻$\\mathrm{R_{2}}$的阻值为：$R_{2}=R_{\\text{总}}-R_{1}=30\\,\\mathrm{\\Omega }-10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$\n答：虚框内另一个电$\\mathrm{R_{2}}$的阻值是$20\\,\\mathrm{\\Omega }$．\n（3）串联电路中，电流处处相等，即$I=I_{1}=I_{2}=0.2\\,\\mathrm{A}$，\n∴电阻R2两端的电压为：$U_{2}=I_{2}R_{2}=0.2\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=4\\,\\mathrm{V}$．\n答：电阻$\\mathrm{R_{2}}$两端的电压是$4\\,\\mathrm{V}$．\n点评：（1）串联电路中，总电阻等于电路中各电阻阻值之和，即$R_{\\text{总}}=R_{1}+R_{2}$，总电阻大于其中任何一个电阻，简称“越串越大”；\n（2）并联电路中，总电阻的倒数等于电路中各电阻阻值的倒数之和，即[图]$=$[图]+[图]，总电阻小于其中任何一个电阻，简称“越并越小”．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_ST/images0.png",
+      "local": "images/bb/bbfc323ceb8648e88a39f6bfa8c7e0031f34291e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/0.png",
+      "local": "images/59/590bbc7554555d0b74f4fb640b9e27e4dfbc2c36.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/1.png",
+      "local": "images/b2/b2ee49bf68e7cf0c198a1d9ff52d37002b1067fc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/2.png",
+      "local": "images/85/85deb61301291178ff9dbdcf42a58ea6d161c8d1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/images3.png",
+      "local": "images/df/df0d0ea3532b5cb3b9b6d2c695b459cf23fd50ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/3.png",
+      "local": "images/43/43adb43cd167777141ede23335c5b0ea085a2e7e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/4.png",
+      "local": "images/5b/5bef98568ef7e76466a7cb5b5a86eeee74057811.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104180338395427733/SYS201311041803383954277028_DA/5.png",
+      "local": "images/07/07ccc6c82ce9f1024e4108c34562bc34912dcb74.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3593071e7f01d652419a2195ccf699cc",
+  "textHash": "7294003e3aaefaa65e03",
+  "crawledAt": "2026-12-11T14:00:27.716Z"
+}

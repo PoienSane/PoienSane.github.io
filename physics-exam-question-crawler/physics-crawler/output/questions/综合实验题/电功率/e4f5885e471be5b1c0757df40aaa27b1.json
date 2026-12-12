@@ -1,0 +1,57 @@
+{
+  "id": "e4f5885e471be5b1c0757df40aaa27b1",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小灯泡（点光源）发出的光沿半径向外传播，在单位时间内通过与传播方向垂直的单位面积的光能叫做光强。有同学设计并进行了如图 所示的实验：将一个“6伏，8.0瓦”的小灯泡接入电路，使之正常发光，在灯泡灯丝的同一水平面、正对光线方向放一个光强传感器，以测定与光源间距为d时相应的光强值I，测得多组数据；将数据标在$I-1/d^{2}$坐标图上，得到一根过原点的直线。根据图线，求出该小灯泡将电能转化为光能的效率。（已知球表面积计算公式为$S=4\\pi R^{2}$，R为球半径）</p><p> (2)（6分）$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$为两盏额定电功率为200瓦照明用的路灯，其发光效率与光能的传播规律同上述实验。$\\mathrm{L_{1}}$, $\\mathrm{L_{2}}$安装在离地面高5米处，P为路灯连线中点的正下方路面上的一点，为使照射到P点的光强不小于0.013瓦$\\cdot$米$^{-2}$，则相邻两盏路灯之间的最远距离为多少？</p><p><img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image003.jpg\"></p>",
+  "options": [],
+  "answer": "<table> <tbody><tr><td> </td> <td> </td></tr> </tbody></table>",
+  "analysis": "<p>解析：(1)距离光源为d的球面上光强为$I=_{}$<i>$\\eta$</i>，</p> <p>$I-1/d^{2}$图线斜率为3.33，</p> <p>由P<i>$\\eta /4$</i>$\\pi =3.33$，求得该小灯泡将电能转化为光能的效率<i>$\\eta =$</i>52.3%。</p> <p> <img src=\"https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image005.jpg\"></p> <p>(2)设一盏路灯的电功率为$\\mathrm{P_{0}}$，地面P点跟路灯的连线与地面的夹角为$\\theta$，则地面P点处垂直光的传播方向上的光强为：</p> <p>$I=k\\cdot _{}=_{}$<i>$\\eta$</i><i>$\\cdot$</i><i>$_{}$</i></p> <p>考虑到相邻两盏灯同时照亮，地面不垂直光的传播方向，地面实际的光强为：$_{}$<i>$\\eta$</i><i>$\\cdot$</i><i>$_{}$</i><i>$\\cdot$</i>$2\\cdot sin$<i>$\\theta =$</i>$_{}$<i>$\\eta$</i>$sin^{3}$<i>$\\theta$</i><i>。</i></p> <p> 由题意知，这一光强应等于0.013瓦$\\cdot$米$^{-2}$。</p> <p>即：$_{}$<i>$\\eta$</i>$sin^{3}$<i>$\\theta =$</i>$0.013\\,\\mathrm{W/m^{2}}$，</p> <p>代入$P_{0}=200\\,\\mathrm{W}$，$h=5\\,\\mathrm{m}$，解得sin<i>$\\theta$</i>$=0.581$，即<i>$\\theta$</i>$=35.52^\\circ$。</p> <p>两灯之间的最大距离为$L=2\\times hcot$<i>$\\theta$</i>$==2\\times 5\\times cot35.52^\\circ m=14.0\\,\\mathrm{m}$。</p> <p> <br> </p>",
+  "answerIsImage": true,
+  "stemText": "小灯泡（点光源）发出的光沿半径向外传播，在单位时间内通过与传播方向垂直的单位面积的光能叫做光强。有同学设计并进行了如图 所示的实验：将一个“6伏，8.0瓦”的小灯泡接入电路，使之正常发光，在灯泡灯丝的同一水平面、正对光线方向放一个光强传感器，以测定与光源间距为d时相应的光强值I，测得多组数据；将数据标在$I-1/d^{2}$坐标图上，得到一根过原点的直线。根据图线，求出该小灯泡将电能转化为光能的效率。（已知球表面积计算公式为$S=4\\pi R^{2}$，R为球半径）\n (2)（6分）$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$为两盏额定电功率为200瓦照明用的路灯，其发光效率与光能的传播规律同上述实验。$\\mathrm{L_{1}}$, $\\mathrm{L_{2}}$安装在离地面高5米处，P为路灯连线中点的正下方路面上的一点，为使照射到P点的光强不小于0.013瓦$\\cdot$米$^{-2}$，则相邻两盏路灯之间的最远距离为多少？\n[图]",
+  "answerText": "| | \n 解析：(1)距离光源为d的球面上光强为$I=_{}$$\\eta$，\n $I-1/d^{2}$图线斜率为3.33，\n 由P$\\eta /4$$\\pi =3.33$，求得该小灯泡将电能转化为光能的效率$\\eta =$52.3%。\n [图]\n (2)设一盏路灯的电功率为$\\mathrm{P_{0}}$，地面P点跟路灯的连线与地面的夹角为$\\theta$，则地面P点处垂直光的传播方向上的光强为：\n $I=k\\cdot _{}=_{}$$\\eta$$\\cdot$$_{}$\n 考虑到相邻两盏灯同时照亮，地面不垂直光的传播方向，地面实际的光强为：$_{}$$\\eta$$\\cdot$$_{}$$\\cdot$$2\\cdot sin$$\\theta =$$_{}$$\\eta$$sin^{3}$$\\theta$。\n 由题意知，这一光强应等于0.013瓦$\\cdot$米$^{-2}$。\n 即：$_{}$$\\eta$$sin^{3}$$\\theta =$$0.013\\,\\mathrm{W/m^{2}}$，\n 代入$P_{0}=200\\,\\mathrm{W}$，$h=5\\,\\mathrm{m}$，解得sin$\\theta$$=0.581$，即$\\theta$$=35.52^\\circ$。\n 两灯之间的最大距离为$L=2\\times hcot$$\\theta$$==2\\times 5\\times cot35.52^\\circ m=14.0\\,\\mathrm{m}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image003.jpg",
+      "local": "images/b0/b0f8c180d1727e92d24bcfc3139dd88b198a4141.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image004.gif",
+      "local": "images/1f/1f54cbaabaf70ff096c1493fb42a811844fe8c4e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image005.jpg",
+      "local": "images/df/df00a8ce7648fee4aa1f2a0b00c435aa7c2f5cfd.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image006.gif",
+      "local": "images/0b/0b0750a5383a12311888de7f9e1a7c709fe82cdc.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image007.gif",
+      "local": "images/7d/7d8ed13b704c9937bc33a7c12f925e2e5b854b21.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image008.gif",
+      "local": "images/18/18099171297f96288cbce8fefd958cfcf858196a.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/files/down/test/2015/09/17/23/2015091723275112995942.files/image009.gif",
+      "local": "images/f2/f219fc7c81014ec99732a9dfa2c599033fe1c4aa.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e4f5885e471be5b1c0757df40aaa27b1",
+  "textHash": "5b6201e54323d47bc13c",
+  "crawledAt": "2026-12-12T09:10:22.647Z"
+}

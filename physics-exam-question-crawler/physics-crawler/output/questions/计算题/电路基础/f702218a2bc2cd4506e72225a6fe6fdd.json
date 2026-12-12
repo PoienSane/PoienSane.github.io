@@ -1,0 +1,33 @@
+{
+  "id": "f702218a2bc2cd4506e72225a6fe6fdd",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "7．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201501/239/532009a2.png\">有一种新型节能灯-LED使用这种灯比旧灯泡节能90%，且发出光的颜色会随电压的变化而变化（见表）．把一个LED灯接入如图所示的电路中，已知电源电压为$5\\,\\mathrm{V}$且保持不变，电阻R为$90\\,\\mathrm{\\Omega }$．闭合开关，毫安表（量程更小的电流表）的读数为$20\\,\\mathrm{mA}$，请你通过计算说明此时LED灯发出什么颜色的光？<br><table><tbody><tr><td>LED灯两端<br>电压（V）</td><td>通过LED灯<br>电流（mA）</td><td>LED灯发<br>出光的颜色</td></tr><tr><td>1.8</td><td>20</td><td>红</td></tr><tr><td>2.4</td><td>20</td><td>黄</td></tr><tr><td>3.2</td><td>20</td><td>蓝</td></tr></tbody></table>",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，灯泡与R串联，毫安表测电路中的电流，根据欧姆定律求出电阻R两端的电压，根据串联电路的电压特点求出灯泡两端的电压，再结合表格即可判断此时LED灯发出什么颜色的光．</p><p><b>解答</b> 解：由电路图可知，灯泡与R串联，毫安表测电路中的电流，<br>由I=$\\frac{U}{R}$可得，电阻R两端的电压：<br>$U_{R}=IR=20\\times 10^{-3}\\,\\mathrm{A}\\times 90\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{V}$，<br>因串联电路中总电压等于各分电压之和，<br>所以，LED灯两端的电压：<br>$U_{LED}=U-U_{R}=5\\,\\mathrm{V}-1.8\\,\\mathrm{V}=3.2\\,\\mathrm{V}$，<br>有表格可知，此时LED灯发出蓝颜色的光．<br>答：此时LED灯发出蓝颜色的光．</p><p><b>点评</b> 本题考查了串联电路的特点和欧姆定律的应用，关键是根据表格得出相关的信息，是一道较为简单的信息给予题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "7．[图]有一种新型节能灯-LED使用这种灯比旧灯泡节能90%，且发出光的颜色会随电压的变化而变化（见表）．把一个LED灯接入如图所示的电路中，已知电源电压为$5\\,\\mathrm{V}$且保持不变，电阻R为$90\\,\\mathrm{\\Omega }$．闭合开关，毫安表（量程更小的电流表）的读数为$20\\,\\mathrm{mA}$，请你通过计算说明此时LED灯发出什么颜色的光？\nLED灯两端\n电压（V） | 通过LED灯\n电流（mA） | LED灯发\n出光的颜色 | \n1.8 | 20 | 红 | \n2.4 | 20 | 黄 | \n3.2 | 20 | 蓝 |",
+  "answerText": "分析 由电路图可知，灯泡与R串联，毫安表测电路中的电流，根据欧姆定律求出电阻R两端的电压，根据串联电路的电压特点求出灯泡两端的电压，再结合表格即可判断此时LED灯发出什么颜色的光．\n解答 解：由电路图可知，灯泡与R串联，毫安表测电路中的电流，\n由I=$\\frac{U}{R}$可得，电阻R两端的电压：\n$U_{R}=IR=20\\times 10^{-3}\\,\\mathrm{A}\\times 90\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{V}$，\n因串联电路中总电压等于各分电压之和，\n所以，LED灯两端的电压：\n$U_{LED}=U-U_{R}=5\\,\\mathrm{V}-1.8\\,\\mathrm{V}=3.2\\,\\mathrm{V}$，\n有表格可知，此时LED灯发出蓝颜色的光．\n答：此时LED灯发出蓝颜色的光．\n点评 本题考查了串联电路的特点和欧姆定律的应用，关键是根据表格得出相关的信息，是一道较为简单的信息给予题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201501/239/532009a2.png",
+      "local": "images/81/81debe8d22aa8ef3b71f728681fc2dea7130e98d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f702218a2bc2cd4506e72225a6fe6fdd",
+  "textHash": "532639bd54142e7e9d53",
+  "crawledAt": "2026-12-12T08:44:59.426Z"
+}

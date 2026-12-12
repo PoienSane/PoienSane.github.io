@@ -1,0 +1,45 @@
+{
+  "id": "6f561eb7bd011d106b47ce3a0f23efe3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省无锡市北塘区中考物理二模试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "为保证司乘人员的安全，轿车上设有安全带未系提示系统．当乘客坐在座椅上时，座椅下的开关$\\mathrm{S_{1}}$闭合，若未系安全带，则开关$\\mathrm{S_{2}}$断开，仪表盘上的指示灯亮起；若系上安全带，则开关$\\mathrm{S_{2}}$闭合，指示灯熄灭．下列设计最合理的电路图是（ ）<br>A．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images0.png\"><br>B．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images1.png\"><br>C．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images2.png\"><br>D．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images3.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>由题意知，只有坐在座位上时，指示灯才亮，故$\\mathrm{S_{1}}$可控制灯，当开关$\\mathrm{S_{2}}$闭合时，灯又不亮了，说明指示灯被$\\mathrm{S_{2}}$短路了．<br><em>解答：</em>解：A、两开关串联，只有乘客坐下，系上安全带时指示灯才会发光，不符合题意；<br>B、指示灯与$\\mathrm{S_{1}}$串联，与$\\mathrm{S_{2}}$并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，并且不会出现电源短路，符合题意；<br>C、指示灯与$\\mathrm{S_{1}}$串联，与$\\mathrm{S_{2}}$并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，但出现电源短路，不符合题意；<br>D、两开关并联，无论乘客坐下，还是系上安全带，指示灯都会发光，不符合题意．<br>故选B．<br><em>点评：</em>本题利用了对用电器短路时，用电器将不工作设计电路，注意不能出现对电源短路的情况，电阻是保护电阻，可使电路对电源不被短路．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "为保证司乘人员的安全，轿车上设有安全带未系提示系统．当乘客坐在座椅上时，座椅下的开关$\\mathrm{S_{1}}$闭合，若未系安全带，则开关$\\mathrm{S_{2}}$断开，仪表盘上的指示灯亮起；若系上安全带，则开关$\\mathrm{S_{2}}$闭合，指示灯熄灭．下列设计最合理的电路图是（ ）\nA．[图]\nB．[图]\nC．[图]\nD．[图]",
+  "answerText": "分析：由题意知，只有坐在座位上时，指示灯才亮，故$\\mathrm{S_{1}}$可控制灯，当开关$\\mathrm{S_{2}}$闭合时，灯又不亮了，说明指示灯被$\\mathrm{S_{2}}$短路了．\n解答：解：A、两开关串联，只有乘客坐下，系上安全带时指示灯才会发光，不符合题意；\nB、指示灯与$\\mathrm{S_{1}}$串联，与$\\mathrm{S_{2}}$并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，并且不会出现电源短路，符合题意；\nC、指示灯与$\\mathrm{S_{1}}$串联，与$\\mathrm{S_{2}}$并联，乘客坐下时指示灯亮，系上安全带时，指示灯被短路熄灭，但出现电源短路，不符合题意；\nD、两开关并联，无论乘客坐下，还是系上安全带，指示灯都会发光，不符合题意．\n故选B．\n点评：本题利用了对用电器短路时，用电器将不工作设计电路，注意不能出现对电源短路的情况，电阻是保护电阻，可使电路对电源不被短路．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images0.png",
+      "local": "images/99/99228b8f37e9bf83fb0220baab1211d6e32db81e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images1.png",
+      "local": "images/2e/2e8905e1da19e8d76e4847826dd66875ba4a33fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images2.png",
+      "local": "images/21/21d408feceeb0aff74a84eabec53c8a84b5f6094.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142109142142774/SYS201310241421091421427008_ST/images3.png",
+      "local": "images/09/098221a4af084f2ff78287243967008fb974c7b6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6f561eb7bd011d106b47ce3a0f23efe3",
+  "textHash": "bfe23db066f85b7bcaf7",
+  "crawledAt": "2026-12-11T13:47:41.829Z"
+}

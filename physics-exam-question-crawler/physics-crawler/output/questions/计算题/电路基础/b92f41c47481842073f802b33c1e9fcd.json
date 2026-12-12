@@ -1,0 +1,37 @@
+{
+  "id": "b92f41c47481842073f802b33c1e9fcd",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/64/4c6e9521.png\">有一个电铃、一个小电动机、两个开关、两节干电池、几根导线，按下列要求在虚线框内画出电路图．要求：开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合，电铃响，小电动机工作；开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电铃响，小电动机不工作；开关$\\mathrm{S_{1}}$断开时，$\\mathrm{S_{2}}$无论是闭合还是断开，电铃都不响，小电动机也不工作．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>结合题目给出的三个条件，可以初步判断出开关$\\mathrm{S_{1}}$的通断影响着整个电路，即开关$\\mathrm{S_{1}}$位于干路中，控制整个电路；而$\\mathrm{S_{2}}$的通断，只影响电动机的工作状态，说明了电动机与电铃是并联关系，且电动机和开关$\\mathrm{S_{2}}$串联在同一支路中；可据此画出对应的电路图．</p><p><em>解答：</em>解：由分析知，电铃与电动机是并联，开关$\\mathrm{S_{1}}$在干路上，$\\mathrm{S_{2}}$在电动机的支路上．如图：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/64/a4747ee3.png\"></p><p><em>点评：</em>本题考查了并联电路的特点：干路上的开关控制所有用电器，对路上的开关只控制该支路上的开关．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]有一个电铃、一个小电动机、两个开关、两节干电池、几根导线，按下列要求在虚线框内画出电路图．要求：开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$同时闭合，电铃响，小电动机工作；开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，电铃响，小电动机不工作；开关$\\mathrm{S_{1}}$断开时，$\\mathrm{S_{2}}$无论是闭合还是断开，电铃都不响，小电动机也不工作．",
+  "answerText": "分析：结合题目给出的三个条件，可以初步判断出开关$\\mathrm{S_{1}}$的通断影响着整个电路，即开关$\\mathrm{S_{1}}$位于干路中，控制整个电路；而$\\mathrm{S_{2}}$的通断，只影响电动机的工作状态，说明了电动机与电铃是并联关系，且电动机和开关$\\mathrm{S_{2}}$串联在同一支路中；可据此画出对应的电路图．\n解答：解：由分析知，电铃与电动机是并联，开关$\\mathrm{S_{1}}$在干路上，$\\mathrm{S_{2}}$在电动机的支路上．如图：\n[图]\n点评：本题考查了并联电路的特点：干路上的开关控制所有用电器，对路上的开关只控制该支路上的开关．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/64/4c6e9521.png",
+      "local": "images/8d/8dabe8c1c99fefa87494af6b29b559fab531bc42.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/64/a4747ee3.png",
+      "local": "images/e7/e70ccd27edc9fbaff88f49a985cfedec8c897a85.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b92f41c47481842073f802b33c1e9fcd",
+  "textHash": "7f55a71cd7284f687263",
+  "crawledAt": "2026-12-12T10:04:38.602Z"
+}

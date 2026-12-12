@@ -1,0 +1,33 @@
+{
+  "id": "78f62e5fe69a50d03483cb384a2689cc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "2012年苏教版初中物理八年级上2.1物质的三态 温度的测量练习卷（解析版）",
+  "year": "2012",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小东做实验时发现一支温度计不准确，把它和标准温度计一同插入水中，发现当实际温度为$2^\\circ\\mathrm{C}$时它的示数是$2^\\circ\\mathrm{C}$，$82^\\circ\\mathrm{C}$时的示数是$102^\\circ\\mathrm{C}$．仔细观察，它的刻度是均匀的，</p> <p> (1)请以t表任意温度时的示数，以T表示这时的实际温度，导出用t表示T的公式．</p> <p> (2)这支温度计在示数为$26^\\circ\\mathrm{C}$时，实际的温度是多少? </p> <p>(3)在什么温度时这支温度计的示数等于实际温度?</p>",
+  "options": [],
+  "answer": "(1)$T=0.8\\,\\mathrm{t}+0.4$ (2)21.20C (3)20C",
+  "analysis": "【解析】（1）温度计上一个小格表示的实际温度 <img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012111922220951956050/SYS201211192222272538883680_DA.files/image001.png\">；</p> <p>温度计测量某种液体的温度为ｔ时，这种液体的实际温度为Ｔ＝<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012111922220951956050/SYS201211192222272538883680_DA.files/image001.png\">$\\times$（ｔ-２）+$2^\\circ\\mathrm{C}=0.8\\,\\mathrm{t}+0.4$．</p> <p>（2）当$t=26^\\circ\\mathrm{C}$时，代入关系式可以解得，$T=21.20^\\circ\\mathrm{C}$</p> <p>（3）根据实际温度和显示温度相等，$t=T$，则有Ｔ$=0.8\\,\\mathrm{t}+0.4=0.8\\,\\mathrm{T}+0.4$，解得$T=20^\\circ\\mathrm{C}$</p> <p>思路分析：实际温度范围2-82摄氏度时，分布在2-102之间的上，所以可以求得这只表的实际的分度值，所以实际温度就等于基础温度加上温度差。实际应用时，代数即可。</p> <p>试题点评：考查了温度计的设计原理</p>",
+  "answerIsImage": false,
+  "stemText": "小东做实验时发现一支温度计不准确，把它和标准温度计一同插入水中，发现当实际温度为$2^\\circ\\mathrm{C}$时它的示数是$2^\\circ\\mathrm{C}$，$82^\\circ\\mathrm{C}$时的示数是$102^\\circ\\mathrm{C}$．仔细观察，它的刻度是均匀的，\n (1)请以t表任意温度时的示数，以T表示这时的实际温度，导出用t表示T的公式．\n (2)这支温度计在示数为$26^\\circ\\mathrm{C}$时，实际的温度是多少? \n (3)在什么温度时这支温度计的示数等于实际温度?",
+  "answerText": "(1)$T=0.8\\,\\mathrm{t}+0.4$ (2)21.20C (3)20C 【解析】（1）温度计上一个小格表示的实际温度 [图]；\n 温度计测量某种液体的温度为ｔ时，这种液体的实际温度为Ｔ＝[图]$\\times$（ｔ-２）+$2^\\circ\\mathrm{C}=0.8\\,\\mathrm{t}+0.4$．\n （2）当$t=26^\\circ\\mathrm{C}$时，代入关系式可以解得，$T=21.20^\\circ\\mathrm{C}$\n （3）根据实际温度和显示温度相等，$t=T$，则有Ｔ$=0.8\\,\\mathrm{t}+0.4=0.8\\,\\mathrm{T}+0.4$，解得$T=20^\\circ\\mathrm{C}$\n 思路分析：实际温度范围2-82摄氏度时，分布在2-102之间的上，所以可以求得这只表的实际的分度值，所以实际温度就等于基础温度加上温度差。实际应用时，代数即可。\n 试题点评：考查了温度计的设计原理",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012111922220951956050/SYS201211192222272538883680_DA.files/image001.png",
+      "local": "images/52/522f90827786b9ccd4398f59ecdec4f44bc7b402.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_78f62e5fe69a50d03483cb384a2689cc",
+  "textHash": "e465f62da5c0c4c3915f",
+  "crawledAt": "2026-12-12T09:29:29.408Z"
+}

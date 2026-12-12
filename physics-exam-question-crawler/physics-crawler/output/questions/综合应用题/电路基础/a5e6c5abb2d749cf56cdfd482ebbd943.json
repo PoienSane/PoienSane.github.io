@@ -1,0 +1,37 @@
+{
+  "id": "a5e6c5abb2d749cf56cdfd482ebbd943",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "北京崇文区九十六中学2017-2018九年级物理期末测试卷",
+  "year": "2017",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲所示的电路中，电源两端的电压恒为$6\\,\\mathrm{V}$。闭合开关后，电流表A1的示数如图乙所示，电流表A2的示数为$0.3\\,\\mathrm{A}$。</p><p><img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2019080907235885696423/SYS201908090724132569589205_ST/SYS201908090724132569589205_ST.001.png\"></p><p>求:</p><p>（1）灯泡L2消耗的功率</p><p>（2）灯泡L1的电阻</p> $1.8\\,\\mathrm{W}$ $30\\,\\mathrm{\\Omega }$ 【解析】试题分析：（1）已知电流与电压，应用$P=UI$可以求出灯泡消耗的功率． （2）由图示电流表确定其量程与分度值，读出其示数，应用并联电路特点求出通过灯泡的电流，然后应用欧姆定律求出灯泡电阻． 【解析】 由图示电路图可知，两灯泡并联，电流表A1测干路电流，电流表A2测L2支路电流； （1）灯泡L2消耗的功率：$P2=UI2=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$； ...",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/pic6/api/STDAIMG_CZWL_2019080907235885696423_SYS201908090724132569589205_630.png\">",
+  "analysis": "",
+  "answerIsImage": true,
+  "stemText": "如图甲所示的电路中，电源两端的电压恒为$6\\,\\mathrm{V}$。闭合开关后，电流表A1的示数如图乙所示，电流表A2的示数为$0.3\\,\\mathrm{A}$。\n[图]\n求:\n（1）灯泡L2消耗的功率\n（2）灯泡L1的电阻\n $1.8\\,\\mathrm{W}$ $30\\,\\mathrm{\\Omega }$ 【解析】试题分析：（1）已知电流与电压，应用$P=UI$可以求出灯泡消耗的功率． （2）由图示电流表确定其量程与分度值，读出其示数，应用并联电路特点求出通过灯泡的电流，然后应用欧姆定律求出灯泡电阻． 【解析】 由图示电路图可知，两灯泡并联，电流表A1测干路电流，电流表A2测L2支路电流； （1）灯泡L2消耗的功率：$P2=UI2=6\\,\\mathrm{V}\\times 0.3\\,\\mathrm{A}=1.8\\,\\mathrm{W}$； ...",
+  "answerText": "[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2019080907235885696423/SYS201908090724132569589205_ST/SYS201908090724132569589205_ST.001.png",
+      "local": "images/3f/3fa76e4ec69726fe349e846e981e711b870d5bec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/api/STDAIMG_CZWL_2019080907235885696423_SYS201908090724132569589205_630.png",
+      "local": "images/36/360b58607097b57ca8f31f61dbb1d48794d03944.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a5e6c5abb2d749cf56cdfd482ebbd943",
+  "textHash": "8a4ee7d4a6064a2f60fd",
+  "crawledAt": "2026-12-12T09:43:40.732Z"
+}

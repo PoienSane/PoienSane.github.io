@@ -1,0 +1,65 @@
+{
+  "id": "5f9e08d633b80b37ddc9404cb3d8c814",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a02518136.png\">（1）如图所示，当$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两个电阻并联时，请推导电路消耗的总电功率为：$P=U^{2}$（<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">）<br>（2）当电压$U=6\\,\\mathrm{V}$，$R_{1}=2\\,\\mathrm{\\Omega }$，$R_{2}=3\\,\\mathrm{\\Omega }$时，则电路消耗的总电功率是多少？</p>",
+  "options": [],
+  "answer": "<em></em>证明：根据欧姆定律可知：$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208828.png\">，$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/134422.png\">，I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>根据并联电路电流、电压特点可知；$I=I_{1}+I_{2}$，$U=U_{1}=U_{2}$，<br>可得：I=（<img src=\"https://thumb.zyjl.cn/pic5/latex/19295.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134422.png\">）$=U$（<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">）<br>所以电路中总电功率：<br>$P=UI=U\\times U$（<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">）$=U^{2}$（<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">）<br>（2）电路消耗的总电功率为：<br>$P=U^{2}$（<img src=\"https://thumb.zyjl.cn/pic5/latex/134423.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/134424.png\">）$=$（$6\\,\\mathrm{V}$）$^{2}$（<img src=\"https://thumb.zyjl.cn/pic5/latex/176952.png\">+<img src=\"https://thumb.zyjl.cn/pic5/latex/229048.png\">）$=30\\,\\mathrm{W}$．<br>答：电路消耗的总电功率是为$30\\,\\mathrm{W}$．<br>分析：（1）由并联电路干路电流等于各支路电流之和，根据欧姆定律用电压和电阻之间的关系把电流代下，再根据并联电路电压特点以及$P=UI$得出电路消耗的总电功率和各分用电器功率之间的关系．<br>（2）根据（1）中的关系时，代入数据即可得出电路消耗的总电功率．<br>点评：本题考查了并联电路的特点和欧姆定律、电功率的计算，关键是公式的灵活应用，是一道较难的习题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（1）如图所示，当$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两个电阻并联时，请推导电路消耗的总电功率为：$P=U^{2}$（[图]+[图]）\n（2）当电压$U=6\\,\\mathrm{V}$，$R_{1}=2\\,\\mathrm{\\Omega }$，$R_{2}=3\\,\\mathrm{\\Omega }$时，则电路消耗的总电功率是多少？",
+  "answerText": "证明：根据欧姆定律可知：$I_{1}=$[图]，$I_{2}=$[图]，I=[图]，\n根据并联电路电流、电压特点可知；$I=I_{1}+I_{2}$，$U=U_{1}=U_{2}$，\n可得：I=（[图]+[图]）$=U$（[图]+[图]）\n所以电路中总电功率：\n$P=UI=U\\times U$（[图]+[图]）$=U^{2}$（[图]+[图]）\n（2）电路消耗的总电功率为：\n$P=U^{2}$（[图]+[图]）$=$（$6\\,\\mathrm{V}$）$^{2}$（[图]+[图]）$=30\\,\\mathrm{W}$．\n答：电路消耗的总电功率是为$30\\,\\mathrm{W}$．\n分析：（1）由并联电路干路电流等于各支路电流之和，根据欧姆定律用电压和电阻之间的关系把电流代下，再根据并联电路电压特点以及$P=UI$得出电路消耗的总电功率和各分用电器功率之间的关系．\n（2）根据（1）中的关系时，代入数据即可得出电路消耗的总电功率．\n点评：本题考查了并联电路的特点和欧姆定律、电功率的计算，关键是公式的灵活应用，是一道较难的习题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a02518136.png",
+      "local": "images/93/938209017d7a41a53befcdef3fb9893635ec20fb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134423.png",
+      "local": "images/d1/d155a47ca297439a4559df8c70ee3d10b0986bd1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134424.png",
+      "local": "images/85/85bafee1e5631a5d412ec130f638f05292b192f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208828.png",
+      "local": "images/63/631e6776b7d2eb3f71f7e145d6fb194354d1a5a4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/134422.png",
+      "local": "images/11/11c73f055b0775936e6edc539d5a090592453941.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19295.png",
+      "local": "images/c5/c550b0a96eaa82fa20d3accc56759a88d74718a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176952.png",
+      "local": "images/0d/0db174aa3b33725aa57bdabb388c386b456d4b32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/229048.png",
+      "local": "images/c0/c0fcc7619397f570c3fc1aa3425460d011b1a6bd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5f9e08d633b80b37ddc9404cb3d8c814",
+  "textHash": "526ac3610ef352a3d2bb",
+  "crawledAt": "2026-12-12T09:05:25.461Z"
+}

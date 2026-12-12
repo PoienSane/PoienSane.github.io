@@ -1,0 +1,53 @@
+{
+  "id": "c14f0255ca399f4fe55cc452936e2372",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别标有“$220\\,\\mathrm{V}$ $25\\,\\mathrm{W}$”和“$220\\,\\mathrm{V}$ $15\\,\\mathrm{W}$”的字样，若两灯泡串联起来，接在家庭电路中，则两灯的电压之比是________，通过的电流之比是________，消耗的实际功率之比是________，较亮的灯是________．</p>",
+  "options": [],
+  "answer": "3：5 1：1 3：5 $\\mathrm{L_{2}}$",
+  "analysis": "分析：本题涉及的知识点为：<br>根据灯泡铭牌信息可以知道它们各自的电阻<img src=\"https://thumb.zyjl.cn/pic5/latex/233027.png\">；<br>串联电路，电流处处相等；<br>根据串联电路的比例式<img src=\"https://thumb.zyjl.cn/pic5/latex/229045.png\">可知电压之比等于电阻之比；<br>根据$P=UI$，电流一定时，电功率之比等于电压之比；<br>实际功率较大者更亮．<br>解答：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168729.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231376.png\">；$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168731.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/291183.png\">．<br>①$\\mathrm{U_{1}}$：$U_{2}=R_{1}$：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231376.png\">：<img src=\"https://thumb.zyjl.cn/pic5/latex/291183.png\">$=3$：5<br>②$\\mathrm{I_{1}}$：$I_{2}=1$：1<br>③P1：$P2=U_{1}I_{1}$：$U_{2}I_{2}=U_{1}$：$U_{2}=3$：5<br>④实际功率大者较亮，故$\\mathrm{L_{2}}$亮<br>故答案为：3：5；1：1；3：5；$\\mathrm{L_{2}}$．<br>点评：本题是一道电学的基本计算，要求对串联电路的电流规律、电压规律、比例规律、电功率的常用导出式掌握清楚．",
+  "answerIsImage": false,
+  "stemText": "灯泡$\\mathrm{L_{1}}$和$\\mathrm{L_{2}}$分别标有“$220\\,\\mathrm{V}$ $25\\,\\mathrm{W}$”和“$220\\,\\mathrm{V}$ $15\\,\\mathrm{W}$”的字样，若两灯泡串联起来，接在家庭电路中，则两灯的电压之比是________，通过的电流之比是________，消耗的实际功率之比是________，较亮的灯是________．",
+  "answerText": "3：5 1：1 3：5 $\\mathrm{L_{2}}$ 分析：本题涉及的知识点为：\n根据灯泡铭牌信息可以知道它们各自的电阻[图]；\n串联电路，电流处处相等；\n根据串联电路的比例式[图]可知电压之比等于电阻之比；\n根据$P=UI$，电流一定时，电功率之比等于电压之比；\n实际功率较大者更亮．\n解答：$R_{1}=$[图]$=$[图]；$R_{2}=$[图]$=$[图]．\n①$\\mathrm{U_{1}}$：$U_{2}=R_{1}$：$R_{2}=$[图]：[图]$=3$：5\n②$\\mathrm{I_{1}}$：$I_{2}=1$：1\n③P1：$P2=U_{1}I_{1}$：$U_{2}I_{2}=U_{1}$：$U_{2}=3$：5\n④实际功率大者较亮，故$\\mathrm{L_{2}}$亮\n故答案为：3：5；1：1；3：5；$\\mathrm{L_{2}}$．\n点评：本题是一道电学的基本计算，要求对串联电路的电流规律、电压规律、比例规律、电功率的常用导出式掌握清楚．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/233027.png",
+      "local": "images/60/60d864c8ec3fb7cd4d8503627e2c7d6841fe92ad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/229045.png",
+      "local": "images/02/0235d646d6af8e3e93dc6fe15731f53e02b59e38.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168729.png",
+      "local": "images/2c/2c3b818e5432d7e35dcb988e16d6ba96ba42029e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231376.png",
+      "local": "images/25/25ebb8c3ab670df94d3fb83018b1a06cf7ce12cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168731.png",
+      "local": "images/bb/bb6da71f0456a44290a28e13b9c151be3cb39fee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/291183.png",
+      "local": "images/5a/5a163e8cf778d0c127cb32dd7ca9690ea76b1003.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c14f0255ca399f4fe55cc452936e2372",
+  "textHash": "868198ff25b2e6339ce2",
+  "crawledAt": "2026-12-12T09:06:45.180Z"
+}

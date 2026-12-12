@@ -1,0 +1,61 @@
+{
+  "id": "19de5467c4f3dec6f3f8bb029d36e595",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一混合动力汽车，由汽车发动机（汽油机）和电动机为驱动系统提供动力，汽油发动机每一个工作循环活塞经历四个冲程，带动曲轴转动两圈，该汽油发动机的最大功率是$69\\,\\mathrm{kW}$，以最大功率工作时曲轴转速为$5000r/min$．活塞从气缸一端运动到另一端所扫过的容积为气缸排气量，气缸容积与燃烧室容积之比为压缩比，如图为气缸容积和燃烧室容积的示意图，该车排气量是$1.8\\,\\mathrm{L}$，压缩比为10：1，动力蓄电池额定电压为$200\\,\\mathrm{V}$，容量（蓄电池放电电流和放电时间乘积）为150Ah，已知该车的动能E与其速度v的关系如下表所示． <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_ST/SYS201708151022161494112508_ST.001.png\" width=\"244\" height=\"120\"></p><table><tbody><tr><td><p>$v/ms$﹣1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>4</p></td><td><p>10</p></td><td><p>20</p></td></tr><tr><td><p>$E/J$</p></td><td><p>$6.0\\times 102$</p></td><td><p>$2.4\\times 103$</p></td><td><p>$9.6\\times 103$</p></td><td><p>$6\\times 104$</p></td><td><p>$2.4\\times 105$</p></td></tr></tbody></table><p><br>（1）该汽车的动力蓄电池最多可储存多少焦的电能？<br>（2）a．当这辆汽车在平直公路上以$108\\,\\mathrm{km/h}$的速度匀速行驶时，动力完全由汽油发动机提供，若汽车汽油发动机的输出功率为$54\\,\\mathrm{kW}$，则此时汽车所受的阻力是多大？ b．当驾驶员看到前方限速标志时，立即减速并启动充电装置给动力蓄电池充电，汽车速度由$108\\,\\mathrm{km/h}$减小到$72\\,\\mathrm{km/h}$，若在此过程中动力蓄电池获得的电能为汽车所减少动能的50%，则动力蓄电池获得的电能为多少焦？<br>（3）若该汽车汽油发动机以最大功率工作时，吸气冲程末气缸内每升混合气体中汽油质量是$7.2\\times 10$﹣$5\\,\\mathrm{kg}$，此时这台汽油发动机的效率是多少？（q汽油$=4.6\\times 107\\,\\mathrm{J/kg}$）</p>",
+  "options": [],
+  "answer": "<br>（1）解：蓄电池储存的电能： </p><p>$W=UIt=200\\,\\mathrm{V}\\times 150\\,\\mathrm{A}\\times 3600\\,\\mathrm{s}=1.08\\times 108\\,\\mathrm{J}$</p><p><br>（2）解：a：汽车以ν$1=108\\,\\mathrm{km/h}=30\\,\\mathrm{m/s}$匀速行驶时，汽车受到的阻力等于牵引力，有 </p><p>P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.001.png\" width=\"14\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.002.png\" width=\"15\" height=\"32\" class=\"math-img\"> $=Fv=Ffv$</p><p>$Ff=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.003.png\" width=\"10\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.004.png\" width=\"63\" height=\"35\" class=\"math-img\"> $=1.8\\times 103\\,\\mathrm{N}$；</p><p>b：根据表中数据，当速度为$1\\,\\mathrm{m/s}$时，$E=6.0\\times 102\\,\\mathrm{J}$，</p><p>由此可得$E=v2\\times 6.0\\times 102\\,\\mathrm{J}$，</p><p>$v0=108\\,\\mathrm{km/h}=30\\,\\mathrm{m/s}$，$v_{\\text{末}}=72\\,\\mathrm{km/h}=20\\,\\mathrm{m/s}$，</p><p>由$20\\,\\mathrm{m/s}$时的能量确定从$30\\,\\mathrm{m/s}$降到$20\\,\\mathrm{m/s}$时减小的能量</p><p>$\\Delta E=$（$30\\,\\mathrm{m/s}$）$2\\times 6.0\\times 102\\,\\mathrm{J}$﹣（$20\\,\\mathrm{m/s}$）$2\\times 6.0\\times 102\\,\\mathrm{J}=3\\times 105\\,\\mathrm{J}$，</p><p>蓄电池获得的电能 $E_{\\text{电}}=W\\times 50\\%=1.5\\times 105\\,\\mathrm{J}$</p><p><br>（3）解：这台发动机在最大功率时$1\\,\\mathrm{min}$内发动机做的有用功：$W_{\\text{有}}=69\\times 103\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=4.14\\times 106\\,\\mathrm{J}$， </p><p>排气量为$1.8\\,\\mathrm{L}$的汽车，汽缸容积为$V=1.8\\,\\mathrm{L}\\times$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.005.png\" width=\"16\" height=\"32\" class=\"math-img\"> $=2\\,\\mathrm{L}$，</p><p>发动机消耗汽油的质量：$m=7.2\\times 10$﹣$5\\,\\mathrm{kg}\\times 2=1.44\\times 10$﹣$4\\,\\mathrm{kg}$，</p><p>$1\\,\\mathrm{min}$内汽油完全燃烧放出的热量：$Q=2500\\times 1.44\\times 10$﹣$4\\,\\mathrm{kg}\\times 4.6\\times 107\\,\\mathrm{J/kg}=1.656\\times 107\\,\\mathrm{J}$，</p><p>这台发动机在最大功率时的热机效率</p><p>$\\eta =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.006.png\" width=\"33\" height=\"35\" class=\"math-img\"> $\\times 100\\%=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.007.png\" width=\"73\" height=\"38\" class=\"math-img\"> $\\times 100\\%=25\\%$",
+  "analysis": "【解析】（1）已知电压$200\\,\\mathrm{V}$，容量150Ah，根据$W=UIt$可求出蓄电池储存的电能；（2）a，当汽车匀速行驶时，有$P=Fv=F_{\\text{阻}}v$，根据输出功率求出阻力的大小．b，通过表格确定E与v的平方成正比，然后由$20\\,\\mathrm{m/s}$时的能量确定从$30\\,\\mathrm{m/s}$降到$20\\,\\mathrm{m/s}$时减小的能量，根据发电机获得能量的50%转化为蓄电池的电能．根据该关系求出蓄电池获得的电能．（3）已知功率和时间的大小，根据公式$W=Pt$可求这台发动机在最大功率时$1\\,\\mathrm{min}$内做的有用功；在$1\\,\\mathrm{min}$内转动5000r，吸入汽油和空气的混合气2500次； 排气量是发动机消耗汽油的体积，气缸容积与燃烧室容积之比为压缩比，<br>知道吸入混合气的质量；知道汽油的热值，$1\\,\\mathrm{min}$内汽油完全燃烧放出的热量；再利用效率公式求这台发动机在最大功率时的热机效率；<br>【考点精析】解答此题的关键在于理解功率的计算与测量的相关知识，掌握功率的计算： P $=$ $W/tW$ 表示功，单位是焦（J）. t表示时间 ，单位是秒（s） P表示功率，单位是瓦特（W）1 W= 1 $J/s$，以及对热机的概念和效率的理解，了解热机：将内能转化成机械能的机器，统称为热机．热机的效率：用来做有用功的那部分能量和燃料完全燃烧放出的能量之比，叫热机的效率．热机的效率是热机性能的一个重要指标．</p>",
+  "answerIsImage": false,
+  "stemText": "有一混合动力汽车，由汽车发动机（汽油机）和电动机为驱动系统提供动力，汽油发动机每一个工作循环活塞经历四个冲程，带动曲轴转动两圈，该汽油发动机的最大功率是$69\\,\\mathrm{kW}$，以最大功率工作时曲轴转速为$5000r/min$．活塞从气缸一端运动到另一端所扫过的容积为气缸排气量，气缸容积与燃烧室容积之比为压缩比，如图为气缸容积和燃烧室容积的示意图，该车排气量是$1.8\\,\\mathrm{L}$，压缩比为10：1，动力蓄电池额定电压为$200\\,\\mathrm{V}$，容量（蓄电池放电电流和放电时间乘积）为150Ah，已知该车的动能E与其速度v的关系如下表所示． [图]\n$v/ms$﹣1\n | 1\n | 2\n | 4\n | 10\n | 20\n | \n$E/J$\n | $6.0\\times 102$\n | $2.4\\times 103$\n | $9.6\\times 103$\n | $6\\times 104$\n | $2.4\\times 105$\n | \n（1）该汽车的动力蓄电池最多可储存多少焦的电能？\n（2）a．当这辆汽车在平直公路上以$108\\,\\mathrm{km/h}$的速度匀速行驶时，动力完全由汽油发动机提供，若汽车汽油发动机的输出功率为$54\\,\\mathrm{kW}$，则此时汽车所受的阻力是多大？ b．当驾驶员看到前方限速标志时，立即减速并启动充电装置给动力蓄电池充电，汽车速度由$108\\,\\mathrm{km/h}$减小到$72\\,\\mathrm{km/h}$，若在此过程中动力蓄电池获得的电能为汽车所减少动能的50%，则动力蓄电池获得的电能为多少焦？\n（3）若该汽车汽油发动机以最大功率工作时，吸气冲程末气缸内每升混合气体中汽油质量是$7.2\\times 10$﹣$5\\,\\mathrm{kg}$，此时这台汽油发动机的效率是多少？（q汽油$=4.6\\times 107\\,\\mathrm{J/kg}$）",
+  "answerText": "（1）解：蓄电池储存的电能： \n$W=UIt=200\\,\\mathrm{V}\\times 150\\,\\mathrm{A}\\times 3600\\,\\mathrm{s}=1.08\\times 108\\,\\mathrm{J}$\n（2）解：a：汽车以ν$1=108\\,\\mathrm{km/h}=30\\,\\mathrm{m/s}$匀速行驶时，汽车受到的阻力等于牵引力，有 \nP= [图] $=$ [图] $=Fv=Ffv$\n$Ff=$ [图] $=$ [图] $=1.8\\times 103\\,\\mathrm{N}$；\nb：根据表中数据，当速度为$1\\,\\mathrm{m/s}$时，$E=6.0\\times 102\\,\\mathrm{J}$，\n由此可得$E=v2\\times 6.0\\times 102\\,\\mathrm{J}$，\n$v0=108\\,\\mathrm{km/h}=30\\,\\mathrm{m/s}$，$v_{\\text{末}}=72\\,\\mathrm{km/h}=20\\,\\mathrm{m/s}$，\n由$20\\,\\mathrm{m/s}$时的能量确定从$30\\,\\mathrm{m/s}$降到$20\\,\\mathrm{m/s}$时减小的能量\n$\\Delta E=$（$30\\,\\mathrm{m/s}$）$2\\times 6.0\\times 102\\,\\mathrm{J}$﹣（$20\\,\\mathrm{m/s}$）$2\\times 6.0\\times 102\\,\\mathrm{J}=3\\times 105\\,\\mathrm{J}$，\n蓄电池获得的电能 $E_{\\text{电}}=W\\times 50\\%=1.5\\times 105\\,\\mathrm{J}$\n（3）解：这台发动机在最大功率时$1\\,\\mathrm{min}$内发动机做的有用功：$W_{\\text{有}}=69\\times 103\\,\\mathrm{W}\\times 60\\,\\mathrm{s}=4.14\\times 106\\,\\mathrm{J}$， \n排气量为$1.8\\,\\mathrm{L}$的汽车，汽缸容积为$V=1.8\\,\\mathrm{L}\\times$ [图] $=2\\,\\mathrm{L}$，\n发动机消耗汽油的质量：$m=7.2\\times 10$﹣$5\\,\\mathrm{kg}\\times 2=1.44\\times 10$﹣$4\\,\\mathrm{kg}$，\n$1\\,\\mathrm{min}$内汽油完全燃烧放出的热量：$Q=2500\\times 1.44\\times 10$﹣$4\\,\\mathrm{kg}\\times 4.6\\times 107\\,\\mathrm{J/kg}=1.656\\times 107\\,\\mathrm{J}$，\n这台发动机在最大功率时的热机效率\n$\\eta =$ [图] $\\times 100\\%=$ [图] $\\times 100\\%=25\\%$ 【解析】（1）已知电压$200\\,\\mathrm{V}$，容量150Ah，根据$W=UIt$可求出蓄电池储存的电能；（2）a，当汽车匀速行驶时，有$P=Fv=F_{\\text{阻}}v$，根据输出功率求出阻力的大小．b，通过表格确定E与v的平方成正比，然后由$20\\,\\mathrm{m/s}$时的能量确定从$30\\,\\mathrm{m/s}$降到$20\\,\\mathrm{m/s}$时减小的能量，根据发电机获得能量的50%转化为蓄电池的电能．根据该关系求出蓄电池获得的电能．（3）已知功率和时间的大小，根据公式$W=Pt$可求这台发动机在最大功率时$1\\,\\mathrm{min}$内做的有用功；在$1\\,\\mathrm{min}$内转动5000r，吸入汽油和空气的混合气2500次； 排气量是发动机消耗汽油的体积，气缸容积与燃烧室容积之比为压缩比，\n知道吸入混合气的质量；知道汽油的热值，$1\\,\\mathrm{min}$内汽油完全燃烧放出的热量；再利用效率公式求这台发动机在最大功率时的热机效率；\n【考点精析】解答此题的关键在于理解功率的计算与测量的相关知识，掌握功率的计算： P $=$ $W/tW$ 表示功，单位是焦（J）. t表示时间 ，单位是秒（s） P表示功率，单位是瓦特（W）1 W= 1 $J/s$，以及对热机的概念和效率的理解，了解热机：将内能转化成机械能的机器，统称为热机．热机的效率：用来做有用功的那部分能量和燃料完全燃烧放出的能量之比，叫热机的效率．热机的效率是热机性能的一个重要指标．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_ST/SYS201708151022161494112508_ST.001.png",
+      "local": "images/68/6844eb4f5782aa9fdb6126420936e743e8ec6fc1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.001.png",
+      "local": "images/fd/fd6364431f2d1566431f2b60a1f2a530c6a5371b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.002.png",
+      "local": "images/62/62b71406e62a301044d6cfd1cb08b6f220d3e338.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.003.png",
+      "local": "images/6a/6af06590367401396d6656f1f8ea9bfff1e97467.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.004.png",
+      "local": "images/47/4782daac5245cf368cb05d9fe7c3ea83be09a2aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.005.png",
+      "local": "images/76/76a91ff85bc1318d9192f422fbd281f1eb0baaae.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.006.png",
+      "local": "images/09/09753afd961eb5889821653adbc31beff86b11bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/10/a0f2c386/SYS201708151022161494112508_DA/SYS201708151022161494112508_DA.007.png",
+      "local": "images/f4/f4cdcc3d610641a74ca4a95b8eb945a3577c4dd9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 66,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_19de5467c4f3dec6f3f8bb029d36e595",
+  "textHash": "62d1a8ede66b63849389",
+  "crawledAt": "2026-12-12T09:34:44.880Z"
+}

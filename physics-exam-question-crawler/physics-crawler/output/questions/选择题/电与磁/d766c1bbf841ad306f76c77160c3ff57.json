@@ -1,0 +1,50 @@
+{
+  "id": "d766c1bbf841ad306f76c77160c3ff57",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电与磁",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d69cf18b2fa.png\">如图所示，甲为弹簧秤，乙为磁铁（上端是N极，下端是S极），当开关S闭合后，将弹簧秤自A向B水平移动时，弹簧秤的示数是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "逐渐增大"
+    },
+    {
+      "label": "B",
+      "html": "逐渐减小"
+    },
+    {
+      "label": "C",
+      "html": "先减少后增大"
+    },
+    {
+      "label": "D",
+      "html": "先增大后减小"
+    }
+  ],
+  "answer": "B",
+  "analysis": "分析：本题由安培定则判定电磁铁的极性，由磁极间的相互作用可知结果．<br>解答：由安培定则可知，电磁铁左侧为N极，右侧为S极；并且电磁铁与条形磁铁类似，两端极性最强，中间最弱，则磁铁在移动过先受引力，则弹簧秤的示数为磁铁的重力加引力，在向右移动的过程中，引力减小，即示数减小，过了中点之后，磁极间力变为斥力，示数变为磁铁的重力减去斥力，故示数进一步减小．<br>故选B．<br>点评：本题考查动态的变化，在移动中要清楚弹簧秤的示数是由重力与磁力的合力．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，甲为弹簧秤，乙为磁铁（上端是N极，下端是S极），当开关S闭合后，将弹簧秤自A向B水平移动时，弹簧秤的示数是",
+  "answerText": "B 分析：本题由安培定则判定电磁铁的极性，由磁极间的相互作用可知结果．\n解答：由安培定则可知，电磁铁左侧为N极，右侧为S极；并且电磁铁与条形磁铁类似，两端极性最强，中间最弱，则磁铁在移动过先受引力，则弹簧秤的示数为磁铁的重力加引力，在向右移动的过程中，引力减小，即示数减小，过了中点之后，磁极间力变为斥力，示数变为磁铁的重力减去斥力，故示数进一步减小．\n故选B．\n点评：本题考查动态的变化，在移动中要清楚弹簧秤的示数是由重力与磁力的合力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d69cf18b2fa.png",
+      "local": "images/da/da1934ef41edcf32e863b3547b5f2b75d6b91a2e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d766c1bbf841ad306f76c77160c3ff57",
+  "textHash": "169ca692e32b9bd1630d",
+  "crawledAt": "2026-12-12T09:22:28.143Z"
+}

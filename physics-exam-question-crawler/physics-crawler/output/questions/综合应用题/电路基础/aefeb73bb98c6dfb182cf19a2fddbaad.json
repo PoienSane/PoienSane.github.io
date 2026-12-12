@@ -1,0 +1,57 @@
+{
+  "id": "aefeb73bb98c6dfb182cf19a2fddbaad",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示电路，电源电压恒定，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，滑动变阻器R1的最大阻值为$30\\,\\mathrm{\\Omega }$，定值电阻R2的阻值为$20\\,\\mathrm{\\Omega }$，开关S1，S2， S3都闭合时，小灯泡恰好正常发光。</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_ST/SYS202007170605548466870586_ST.001.png\" width=\"180\" height=\"193\"></p><p>（1）试求小灯泡正常发光时的电流和电阻；</p><p>（2）将S1，S2断开，闭合S3，调节滑片使R1的电压为R2电压的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_ST/SYS202007170605548466870586_ST.002.png\" width=\"16\" height=\"41\">，试求此时电流表的示数；</p><p>（3）试通过必要的论证过程分析如何设置三个开关的状态，使电路的总功率最小。</p>",
+  "options": [],
+  "answer": "(1) $0.5\\,\\mathrm{A}$，$12\\,\\mathrm{\\Omega }$；(2) $0.2\\,\\mathrm{A}$；(3)详见解析。",
+  "analysis": "【解析】</p><p>(1)小灯泡正常发光时的电流</p><p>$IL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.001.png\" width=\"66\" height=\"46\">$=0.5\\,\\mathrm{A}$，</p><p>小灯泡正常发光时的电阻</p><p>$RL=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.002.png\" width=\"75\" height=\"46\">$=12\\,\\mathrm{\\Omega }$；</p><p>(2)当三个开关都闭合时，R1被短路，灯与变阻器并联，电流表测电路的总电流，此时L恰好正常发光，由并联电路电压特点可知，电源电压为</p><p>U= $UL=6\\,\\mathrm{V}$，</p><p>将S1，S2断开，闭合S3，R2和R1串联，电流表测量串联电路的电流，串联电路中各处的电流相等，调节滑片使R1的电压为R2电压的<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.003.png\" width=\"16\" height=\"41\">，</p><p>$U1=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.003.png\" width=\"16\" height=\"41\">U2，</p><p>由串联电路电压的规律可知</p><p>$U1+U2=U=6\\,\\mathrm{V}$，</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.003.png\" width=\"16\" height=\"41\">U2+ $U2=6\\,\\mathrm{V}$，</p><p>$U2=4\\,\\mathrm{V}$，</p><p>通过R2的电流</p><p>$I2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.004.png\" width=\"73\" height=\"46\">$=0.2\\,\\mathrm{A}$，</p><p>电流表的示数为$0.2\\,\\mathrm{A}$；</p><p>(3)由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.005.png\" width=\"27\" height=\"44\">可知，电压不变，使电路的总功率最小，总电阻最大，灯泡的电阻小于R2的阻值，将S1，S2断开，闭合S3，滑片位于最右端时电路中的总电阻最大，电路消耗的功率最小。</p><p>答：(1)试求小灯泡正常发光时的电流是$0.5\\,\\mathrm{A}$，电阻是$12\\,\\mathrm{\\Omega }$；</p><p>(2)此时电流表的示数是$0.2\\,\\mathrm{A}$；</p><p>(3)详见解析。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示电路，电源电压恒定，小灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，滑动变阻器R1的最大阻值为$30\\,\\mathrm{\\Omega }$，定值电阻R2的阻值为$20\\,\\mathrm{\\Omega }$，开关S1，S2， S3都闭合时，小灯泡恰好正常发光。\n[图]\n（1）试求小灯泡正常发光时的电流和电阻；\n（2）将S1，S2断开，闭合S3，调节滑片使R1的电压为R2电压的[图]，试求此时电流表的示数；\n（3）试通过必要的论证过程分析如何设置三个开关的状态，使电路的总功率最小。",
+  "answerText": "(1) $0.5\\,\\mathrm{A}$，$12\\,\\mathrm{\\Omega }$；(2) $0.2\\,\\mathrm{A}$；(3)详见解析。 【解析】\n(1)小灯泡正常发光时的电流\n$IL=$[图]$=0.5\\,\\mathrm{A}$，\n小灯泡正常发光时的电阻\n$RL=$[图]$=12\\,\\mathrm{\\Omega }$；\n(2)当三个开关都闭合时，R1被短路，灯与变阻器并联，电流表测电路的总电流，此时L恰好正常发光，由并联电路电压特点可知，电源电压为\nU= $UL=6\\,\\mathrm{V}$，\n将S1，S2断开，闭合S3，R2和R1串联，电流表测量串联电路的电流，串联电路中各处的电流相等，调节滑片使R1的电压为R2电压的[图]，\n$U1=$[图]U2，\n由串联电路电压的规律可知\n$U1+U2=U=6\\,\\mathrm{V}$，\n[图]U2+ $U2=6\\,\\mathrm{V}$，\n$U2=4\\,\\mathrm{V}$，\n通过R2的电流\n$I2=$[图]$=0.2\\,\\mathrm{A}$，\n电流表的示数为$0.2\\,\\mathrm{A}$；\n(3)由P=[图]可知，电压不变，使电路的总功率最小，总电阻最大，灯泡的电阻小于R2的阻值，将S1，S2断开，闭合S3，滑片位于最右端时电路中的总电阻最大，电路消耗的功率最小。\n答：(1)试求小灯泡正常发光时的电流是$0.5\\,\\mathrm{A}$，电阻是$12\\,\\mathrm{\\Omega }$；\n(2)此时电流表的示数是$0.2\\,\\mathrm{A}$；\n(3)详见解析。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_ST/SYS202007170605548466870586_ST.001.png",
+      "local": "images/7d/7d846af3bc5e95c015f52d5fca77ba9db9f6afc2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_ST/SYS202007170605548466870586_ST.002.png",
+      "local": "images/40/4079d59b4e9c757f20e185c10bf848866186e998.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.001.png",
+      "local": "images/7d/7d06af3faad1d47add3373ba92de3c9f84151bec.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.002.png",
+      "local": "images/ca/ca1bc7c800526c2239659e0ddba55a79cc7b82d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.003.png",
+      "local": "images/90/904513d366b4be5a2c3d2d763f6fc42e5f95a18f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.004.png",
+      "local": "images/ef/efb82231ae7b5fa9cfa946e1eb9746687dfcc679.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/17/06/6e51e779/SYS202007170605548466870586_DA/SYS202007170605548466870586_DA.005.png",
+      "local": "images/48/489fc7c0c91bda9d3b018e8ed5c36f27d791b0bb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_aefeb73bb98c6dfb182cf19a2fddbaad",
+  "textHash": "2a90b4b12d59319f7586",
+  "crawledAt": "2026-12-11T14:06:47.571Z"
+}

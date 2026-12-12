@@ -1,0 +1,49 @@
+{
+  "id": "86bf2370a76e24bfe9dc2b505cf2af36",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年黑龙江省绥化市兰西县北安中学八年级（下）第一次月考物理试卷（解析版）",
+  "year": "2011",
+  "province": "黑龙江",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "有一个灯泡$\\mathrm{L_{1}}$，上面标着“$4\\,\\mathrm{V}$ $2\\,\\mathrm{W}$”字样，求：<br>（1）灯泡$\\mathrm{L_{1}}$正常发光时通过的电流是多少？灯丝的电阻是多少？<br>（2）如果将灯泡$\\mathrm{L_{1}}$和另一个灯泡$\\mathrm{L_{2}}$串联在$10\\,\\mathrm{V}$的电源两端，要使两灯泡都正常发光，灯泡$\\mathrm{L_{2}}$的额定电压和额定功率分别是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知额定电压和额定功率根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/0.png\">可求电流，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/1.png\">可求电阻；<br>（2）两灯都正常发光，$\\mathrm{L_{2}}$的额定电压就是电源电压减去$\\mathrm{L_{1}}$额定电压，根据电流和$\\mathrm{L_{2}}$的额定电压求额定功率．<br><em>解答：</em>解：（1）根据$P=UI$，<br>故灯泡$\\mathrm{L_{1}}$正常发光时通过的电流：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/2.png\">；<br>根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/3.png\">，<br>故灯丝的电阻：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/4.png\">；<br>（2）因为串联，所以：<br>灯泡$\\mathrm{L_{2}}$的额定电压：$U_{2}=U-U_{1}=10\\,\\mathrm{V}-4\\,\\mathrm{V}=6\\,\\mathrm{V}$；<br>通过$\\mathrm{L_{2}}$的电流：$I_{1}=I_{2}=0.5\\,\\mathrm{A}$；<br>灯泡$\\mathrm{L_{2}}$的额定功率：$P_{2}=I_{2}U_{2}=0.5\\times 6\\,\\mathrm{V}=3\\,\\mathrm{W}$．<br>答：（1）灯泡$\\mathrm{L_{1}}$正常发光时通过的电流是$0.5\\,\\mathrm{A}$；灯丝的电阻是$8\\,\\mathrm{\\Omega }$；<br>（2）灯泡$\\mathrm{L_{2}}$的额定电压是$4\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$．<br><em>点评：</em>本题考查电功率和额定功率的计算，还有欧姆定律的应用以及有关公式的应用，是一道基本的应用题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一个灯泡$\\mathrm{L_{1}}$，上面标着“$4\\,\\mathrm{V}$ $2\\,\\mathrm{W}$”字样，求：\n（1）灯泡$\\mathrm{L_{1}}$正常发光时通过的电流是多少？灯丝的电阻是多少？\n（2）如果将灯泡$\\mathrm{L_{1}}$和另一个灯泡$\\mathrm{L_{2}}$串联在$10\\,\\mathrm{V}$的电源两端，要使两灯泡都正常发光，灯泡$\\mathrm{L_{2}}$的额定电压和额定功率分别是多少？",
+  "answerText": "分析：（1）已知额定电压和额定功率根据公式I=[图]可求电流，根据R=[图]可求电阻；\n（2）两灯都正常发光，$\\mathrm{L_{2}}$的额定电压就是电源电压减去$\\mathrm{L_{1}}$额定电压，根据电流和$\\mathrm{L_{2}}$的额定电压求额定功率．\n解答：解：（1）根据$P=UI$，\n故灯泡$\\mathrm{L_{1}}$正常发光时通过的电流：[图]；\n根据I=[图]，\n故灯丝的电阻：[图]；\n（2）因为串联，所以：\n灯泡$\\mathrm{L_{2}}$的额定电压：$U_{2}=U-U_{1}=10\\,\\mathrm{V}-4\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n通过$\\mathrm{L_{2}}$的电流：$I_{1}=I_{2}=0.5\\,\\mathrm{A}$；\n灯泡$\\mathrm{L_{2}}$的额定功率：$P_{2}=I_{2}U_{2}=0.5\\times 6\\,\\mathrm{V}=3\\,\\mathrm{W}$．\n答：（1）灯泡$\\mathrm{L_{1}}$正常发光时通过的电流是$0.5\\,\\mathrm{A}$；灯丝的电阻是$8\\,\\mathrm{\\Omega }$；\n（2）灯泡$\\mathrm{L_{2}}$的额定电压是$4\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$．\n点评：本题考查电功率和额定功率的计算，还有欧姆定律的应用以及有关公式的应用，是一道基本的应用题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/0.png",
+      "local": "images/17/17a888de718005e96e3e4e485832a5d207fec2e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/1.png",
+      "local": "images/3b/3b0779e606939df26a675372bf2ce36a05505e33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/2.png",
+      "local": "images/f0/f0ee96e54e8fdbaf2da49b136db56f934f05072d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/3.png",
+      "local": "images/15/1540edc6bbc9cf827933bc52839f3e4ee8730513.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161034535902495/SYS201310281610345359024025_DA/4.png",
+      "local": "images/97/9742d72384ff8e8e4dc377396d352f8728966c92.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_86bf2370a76e24bfe9dc2b505cf2af36",
+  "textHash": "b81789b65746afe8121b",
+  "crawledAt": "2026-12-12T09:51:39.008Z"
+}

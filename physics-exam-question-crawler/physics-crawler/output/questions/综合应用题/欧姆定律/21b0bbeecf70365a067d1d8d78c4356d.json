@@ -1,0 +1,33 @@
+{
+  "id": "21b0bbeecf70365a067d1d8d78c4356d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>医院、宾馆等公共场所普遍使用高温高压蒸气消毒锅对物品消毒．图甲为自动测定锅内温度的电路原理图，其中R0为定值电阻，A为温度指示表(实质是一只电流表)，Rx为热敏电阻(其电阻值随锅内温度的变化而变化)．热敏电阻的阻值与温度的对应关系如下表所示，电源两端的电压保持$6\\,\\mathrm{V}$不变．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/eb48dd56/SYS201712301046018938986600_ST/SYS201712301046018938986600_ST.001.png\" width=\"352\" height=\"92\"></p><table><tbody><tr><td><p>锅内温度值／$^\\circ\\mathrm{C}$<br></p></td><td><p>25<br></p></td><td><p>37<br></p></td><td><p>50<br></p></td><td><p>62<br></p></td><td><p>75<br></p></td><td><p>87<br></p></td><td><p>100<br></p></td><td><p>112<br></p></td><td><p>125<br></p></td></tr><tr><td><p>Rx对应的电阻值$/\\Omega$<br></p></td><td><p>150<br></p></td><td><p>80<br></p></td><td><p>50<br></p></td><td><p>30<br></p></td><td><p>20<br></p></td><td><p>15<br></p></td><td><p>10<br></p></td><td><p>7<br></p></td><td><p><br></p></td></tr></tbody></table><p>（1）若锅内温度为$112^\\circ\\mathrm{C}$时电流表指针指向$0.50\\,\\mathrm{A}$；求R0的阻值</p><p>（2）若锅内温度为$125^\\circ\\mathrm{C}$时电流表指针指向$0.6\\,\\mathrm{A}$；求锅内温度为$125^\\circ\\mathrm{C}$时热敏电阻Rx的阻值和Rx发热功率．</p><p>（3）高温高压蒸气消毒锅内温度与锅内气压的关系如下表所示：</p><table><tbody><tr><td><p>锅内温度t／$^\\circ\\mathrm{C}$<br></p></td><td><p>87<br></p></td><td><p>100<br></p></td><td><p>112<br></p></td><td><p>125<br></p></td></tr><tr><td><p>锅内气压值p／Pa<br></p></td><td><p>$1.8\\times 105$<br></p></td><td><p>$2.0\\times 105$<br></p></td><td><p>$2.5\\times 105$<br></p></td><td><p>$3.3\\times 105$<br></p></td></tr></tbody></table><p>为了使高温高压蒸气消毒锅内温度不超过$112^\\circ\\mathrm{C}$，高压锅盖上有一限压阀，图乙为限压阀的原理图，限压阀由一直立圆柱形金属体和滤网型外套组成．当锅内温度达到$112^\\circ\\mathrm{C}$时，锅内高压气体将圆柱形金属体顶起，并对外排气减压，从而起到限压的作用．已知圆柱形金属体的底面积为$0.2\\,\\mathrm{cm}2$，求该金属体的质量m ．</p><p>(外界气压p外$=1.0\\times 105\\,\\mathrm{Pa}$，g取$10\\,\\mathrm{N/kg}$)</p>",
+  "options": [],
+  "answer": "（1）$5\\,\\mathrm{\\Omega }$ （2）$5\\,\\mathrm{\\Omega }$ $1.8\\,\\mathrm{W}$ （3）$0.3\\,\\mathrm{kg}$",
+  "analysis": "【解析】试题分析：（1）因为$U=6\\,\\mathrm{V}$，当电流为$I1=0.50\\,\\mathrm{A}$时，电源电压$U=I1R2+I1R=0.50\\,\\mathrm{A}\\times 7\\,\\mathrm{\\Omega }+0.50\\,\\mathrm{A}\\times R$，</p><p>解得$R=5\\,\\mathrm{\\Omega }$，</p><p>（2）锅内温度为$125^\\circ\\mathrm{C}$时，电流为$I2=0.6\\,\\mathrm{A}$，热敏电阻的阻值$RX=U/I2-R=6\\,\\mathrm{V}/0.6\\,\\mathrm{A}-5\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$，</p><p>它此时消耗的功率$PX=I22RX=$（$0.6\\,\\mathrm{A}$）$2\\times 5\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{W}$．</p><p>（3）有表格可知，当锅内温度达到$112^\\circ\\mathrm{C}$时，气体的压强为$P1=2.5\\times 105\\,\\mathrm{Pa}$；由二力平衡的条件可知：$P1\\,\\mathrm{s}=Ps+mg$，即$2.5\\times 105\\,\\mathrm{Pa}\\times 2\\times 10-5\\,\\mathrm{m}2=1.0\\times 105\\,\\mathrm{Pa}\\times 2\\times 10-5\\,\\mathrm{m}2+m\\times 10\\,\\mathrm{N/kg}$，所以，$m=0.3\\,\\mathrm{kg}$．</p>",
+  "answerIsImage": false,
+  "stemText": "医院、宾馆等公共场所普遍使用高温高压蒸气消毒锅对物品消毒．图甲为自动测定锅内温度的电路原理图，其中R0为定值电阻，A为温度指示表(实质是一只电流表)，Rx为热敏电阻(其电阻值随锅内温度的变化而变化)．热敏电阻的阻值与温度的对应关系如下表所示，电源两端的电压保持$6\\,\\mathrm{V}$不变．\n[图]\n锅内温度值／$^\\circ\\mathrm{C}$\n | 25\n | 37\n | 50\n | 62\n | 75\n | 87\n | 100\n | 112\n | 125\n | \nRx对应的电阻值$/\\Omega$\n | 150\n | 80\n | 50\n | 30\n | 20\n | 15\n | 10\n | 7\n | \n | \n（1）若锅内温度为$112^\\circ\\mathrm{C}$时电流表指针指向$0.50\\,\\mathrm{A}$；求R0的阻值\n（2）若锅内温度为$125^\\circ\\mathrm{C}$时电流表指针指向$0.6\\,\\mathrm{A}$；求锅内温度为$125^\\circ\\mathrm{C}$时热敏电阻Rx的阻值和Rx发热功率．\n（3）高温高压蒸气消毒锅内温度与锅内气压的关系如下表所示：\n锅内温度t／$^\\circ\\mathrm{C}$\n | 87\n | 100\n | 112\n | 125\n | \n锅内气压值p／Pa\n | $1.8\\times 105$\n | $2.0\\times 105$\n | $2.5\\times 105$\n | $3.3\\times 105$\n | \n为了使高温高压蒸气消毒锅内温度不超过$112^\\circ\\mathrm{C}$，高压锅盖上有一限压阀，图乙为限压阀的原理图，限压阀由一直立圆柱形金属体和滤网型外套组成．当锅内温度达到$112^\\circ\\mathrm{C}$时，锅内高压气体将圆柱形金属体顶起，并对外排气减压，从而起到限压的作用．已知圆柱形金属体的底面积为$0.2\\,\\mathrm{cm}2$，求该金属体的质量m ．\n(外界气压p外$=1.0\\times 105\\,\\mathrm{Pa}$，g取$10\\,\\mathrm{N/kg}$)",
+  "answerText": "（1）$5\\,\\mathrm{\\Omega }$ （2）$5\\,\\mathrm{\\Omega }$ $1.8\\,\\mathrm{W}$ （3）$0.3\\,\\mathrm{kg}$ 【解析】试题分析：（1）因为$U=6\\,\\mathrm{V}$，当电流为$I1=0.50\\,\\mathrm{A}$时，电源电压$U=I1R2+I1R=0.50\\,\\mathrm{A}\\times 7\\,\\mathrm{\\Omega }+0.50\\,\\mathrm{A}\\times R$，\n解得$R=5\\,\\mathrm{\\Omega }$，\n（2）锅内温度为$125^\\circ\\mathrm{C}$时，电流为$I2=0.6\\,\\mathrm{A}$，热敏电阻的阻值$RX=U/I2-R=6\\,\\mathrm{V}/0.6\\,\\mathrm{A}-5\\,\\mathrm{\\Omega }=10\\,\\mathrm{\\Omega }-5\\,\\mathrm{\\Omega }=5\\,\\mathrm{\\Omega }$，\n它此时消耗的功率$PX=I22RX=$（$0.6\\,\\mathrm{A}$）$2\\times 5\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{W}$．\n（3）有表格可知，当锅内温度达到$112^\\circ\\mathrm{C}$时，气体的压强为$P1=2.5\\times 105\\,\\mathrm{Pa}$；由二力平衡的条件可知：$P1\\,\\mathrm{s}=Ps+mg$，即$2.5\\times 105\\,\\mathrm{Pa}\\times 2\\times 10-5\\,\\mathrm{m}2=1.0\\times 105\\,\\mathrm{Pa}\\times 2\\times 10-5\\,\\mathrm{m}2+m\\times 10\\,\\mathrm{N/kg}$，所以，$m=0.3\\,\\mathrm{kg}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/eb48dd56/SYS201712301046018938986600_ST/SYS201712301046018938986600_ST.001.png",
+      "local": "images/d6/d604cfeb49f965d1cfe37d094916275a970b207e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_21b0bbeecf70365a067d1d8d78c4356d",
+  "textHash": "258f09796f801578e2ba",
+  "crawledAt": "2026-12-12T09:08:48.356Z"
+}

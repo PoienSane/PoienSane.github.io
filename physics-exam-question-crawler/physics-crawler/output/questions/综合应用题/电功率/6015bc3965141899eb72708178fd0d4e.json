@@ -1,0 +1,65 @@
+{
+  "id": "6015bc3965141899eb72708178fd0d4e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲所示的某品牌豆浆机，由打浆和电热两部分装置构成。中间部位的打浆装置是电动机工作带动打浆刀头，将原料进行粉碎打浆；外部是一个金属圆环形状的电热装置，电热装置的简化电路图如图乙所示，开关S可切换加热和保温两种状态，R1、R2是发热电阻，豆浆机的主要参数如下表。请解答下列问题：</p></strong><table><tbody><tr><td><p>型号</p></td><td><p>额定电压</p></td><td><p>打浆装置</p></td><td colspan=\"2\"><p>电热装置</p></td></tr><tr><td rowspan=\"2\"><p>JYP-p115</p></td><td rowspan=\"2\"><p>$220\\,\\mathrm{V}$</p></td><td><p>电机功率</p></td><td><p>加热功率</p></td><td><p>保温功率</p></td></tr><tr><td><p>$180\\,\\mathrm{W}$</p></td><td><p>$1000\\,\\mathrm{W}$</p></td><td><p>$242\\,\\mathrm{W}$</p></td></tr></tbody></table><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_ST/SYS202007220645327432887567_ST.001.png\" width=\"338\" height=\"155\"></p><p>(1)某次向豆浆机中加入黄豆和清水共$1\\,\\mathrm{kg}$，打浆完成后浆的初温为 $40^\\circ\\mathrm{C}$，加热该浆使其温度升高到$100^\\circ\\mathrm{C}$，需要吸收多少热量？[设该浆的比热容为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_ST/SYS202007220645327432887567_ST.002.png\" width=\"124\" height=\"24\" class=\"math-img\">]</p><p>(2)电阻R1和R2的阻值分别为多大？</p><p>(3)该豆浆机同时处于打浆和加热时，正常工作 $1\\,\\mathrm{min}$ 所消耗电能为多大？</p>",
+  "options": [],
+  "answer": "($1)2.4\\times 105\\,\\mathrm{J}$；($2)48.4\\,\\mathrm{\\Omega }$，$151.6\\,\\mathrm{\\Omega }$；($3)7.08\\times 104\\,\\mathrm{J}$",
+  "analysis": "【解析】</p><p>(1)加热该浆需要吸收的热量</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.001.png\" width=\"459\" height=\"27\"></p><p>(2)由图知，当S接a时，电路中只有R1，电阻较小，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.002.png\" width=\"58\" height=\"48\">可知，此时电功率较大，为加热档；当S接b时，电路中R1、R2串联，电阻较大，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.002.png\" width=\"58\" height=\"48\">可知，此时电功率较小，为保温档；由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.002.png\" width=\"58\" height=\"48\">可得R1的阻值 </p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.003.png\" width=\"195\" height=\"50\"></p><p>由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.002.png\" width=\"58\" height=\"48\">可得串联时的总电阻</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.004.png\" width=\"195\" height=\"50\"></p><p>则R2的阻值</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.005.png\" width=\"255\" height=\"26\"></p><p>(3)该九阳豆浆机同时处于打浆和加热时，总功率</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.006.png\" width=\"202\" height=\"24\"></p><p>正常工作$1\\,\\mathrm{min}$所消耗电能</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.007.png\" width=\"232\" height=\"22\"></p><p>答：(1)加热该浆使其温度升高到$100^\\circ\\mathrm{C}$，需要吸收$2.4\\times 105\\,\\mathrm{J}$的热量；</p><p>(2)电阻R1和R2的阻值分别为$48.4\\,\\mathrm{\\Omega }$、$151.6\\,\\mathrm{\\Omega }$； </p><p>(3)该九阳豆浆机同时处于打浆和加热时，正常工作lmin所消耗电能为$7.08\\times 104\\,\\mathrm{J}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的某品牌豆浆机，由打浆和电热两部分装置构成。中间部位的打浆装置是电动机工作带动打浆刀头，将原料进行粉碎打浆；外部是一个金属圆环形状的电热装置，电热装置的简化电路图如图乙所示，开关S可切换加热和保温两种状态，R1、R2是发热电阻，豆浆机的主要参数如下表。请解答下列问题：\n型号\n | 额定电压\n | 打浆装置\n | 电热装置\n | \nJYP-p115\n | $220\\,\\mathrm{V}$\n | 电机功率\n | 加热功率\n | 保温功率\n | \n$180\\,\\mathrm{W}$\n | $1000\\,\\mathrm{W}$\n | $242\\,\\mathrm{W}$\n | \n[图]\n(1)某次向豆浆机中加入黄豆和清水共$1\\,\\mathrm{kg}$，打浆完成后浆的初温为 $40^\\circ\\mathrm{C}$，加热该浆使其温度升高到$100^\\circ\\mathrm{C}$，需要吸收多少热量？[设该浆的比热容为[图]]\n(2)电阻R1和R2的阻值分别为多大？\n(3)该豆浆机同时处于打浆和加热时，正常工作 $1\\,\\mathrm{min}$ 所消耗电能为多大？",
+  "answerText": "($1)2.4\\times 105\\,\\mathrm{J}$；($2)48.4\\,\\mathrm{\\Omega }$，$151.6\\,\\mathrm{\\Omega }$；($3)7.08\\times 104\\,\\mathrm{J}$ 【解析】\n(1)加热该浆需要吸收的热量\n[图]\n(2)由图知，当S接a时，电路中只有R1，电阻较小，由[图]可知，此时电功率较大，为加热档；当S接b时，电路中R1、R2串联，电阻较大，由[图]可知，此时电功率较小，为保温档；由[图]可得R1的阻值 \n[图]\n由[图]可得串联时的总电阻\n[图]\n则R2的阻值\n[图]\n(3)该九阳豆浆机同时处于打浆和加热时，总功率\n[图]\n正常工作$1\\,\\mathrm{min}$所消耗电能\n[图]\n答：(1)加热该浆使其温度升高到$100^\\circ\\mathrm{C}$，需要吸收$2.4\\times 105\\,\\mathrm{J}$的热量；\n(2)电阻R1和R2的阻值分别为$48.4\\,\\mathrm{\\Omega }$、$151.6\\,\\mathrm{\\Omega }$； \n(3)该九阳豆浆机同时处于打浆和加热时，正常工作lmin所消耗电能为$7.08\\times 104\\,\\mathrm{J}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_ST/SYS202007220645327432887567_ST.001.png",
+      "local": "images/6a/6ad0f786d80073ac3bd65b73ccd90a06ed29e687.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_ST/SYS202007220645327432887567_ST.002.png",
+      "local": "images/f6/f64fd79f6c22f3605660d7191f67a60644e3e3c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.001.png",
+      "local": "images/9a/9a2a325eade25f9dc51eade984067467d7769f57.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.002.png",
+      "local": "images/33/33ece1805d5f28577f3e249848e31b8385e46324.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.003.png",
+      "local": "images/09/09eb55d4141df25b494f321348f3d3bc8448e826.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.004.png",
+      "local": "images/2a/2a8b9596fd7765d2e94b90fbd40c1bbacd96692b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.005.png",
+      "local": "images/75/7545e3d0f625a87103298761ad49e1d9f3696637.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.006.png",
+      "local": "images/ab/abcd37051732acee786c664fb1599bf203ccb174.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/07/22/06/d68511d6/SYS202007220645327432887567_DA/SYS202007220645327432887567_DA.007.png",
+      "local": "images/99/99516ca40f6d27f2bba7801e348890ce493801e5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6015bc3965141899eb72708178fd0d4e",
+  "textHash": "61d96961924cef8ebbfc",
+  "crawledAt": "2026-12-12T09:51:49.714Z"
+}

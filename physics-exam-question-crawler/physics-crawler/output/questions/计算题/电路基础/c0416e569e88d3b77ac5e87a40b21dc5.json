@@ -1,0 +1,33 @@
+{
+  "id": "c0416e569e88d3b77ac5e87a40b21dc5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201212/36/f63524dd.png\">如图，电源电压$18\\,\\mathrm{V}$且保持不变，电流表接“0～$0.6\\,\\mathrm{A}$”量程，电压表接“0～$15\\,\\mathrm{V}$”量程，灯泡上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，灯丝电阻保持恒定不变．求：<br>（1）灯泡正常发光时的电流； <br>（2）当电流表的示数为$0.4\\,\\mathrm{A}$时，电压表的示数；<br>（3）为了保证电路的安全，滑动变阻器的最大阻值和允许接入的最小电阻．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据灯泡铭牌找出灯泡的额定电压与额定功率，由I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>求出灯泡正常发光时的电流；<br>（2）由功率公式的变形公式求出灯泡的电阻；由欧姆定律求出灯泡两端的电压；由串联电路求出电压表示数；<br>（3）根据串联电路特点、欧姆定律求出滑动变阻器接入电路的最大阻值与最小阻值，然后确定其范围．</p><p><em>解答：</em>解：（1）由“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”知，灯泡额定电压是$6\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$；<br>灯泡正常发光时的电流为：$I_{\\text{额}}=$<table><tbody><tr><td>P额</td></tr><tr><td>U额</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{W}$</td></tr><tr><td>$6\\,\\mathrm{V}$</td></tr></tbody></table>$=0.5\\,\\mathrm{A}$，<br>答：灯泡正常发光时的电流是$0.5\\,\\mathrm{A}$．<br>（2）灯泡灯丝电阻为$R_{L}=$<table><tbody><tr><td><table><tbody><tr><td>U</td><td>2额</td></tr></tbody></table></td></tr><tr><td>P额</td></tr></tbody></table>$=$<table><tbody><tr><td>($6\\,\\mathrm{V})2$</td></tr><tr><td>$3\\,\\mathrm{W}$</td></tr></tbody></table>$=12\\,\\mathrm{\\Omega }$，<br>当电流表的示数为$0.4\\,\\mathrm{A}$时，灯泡两端的电压为：<br>$U_{L1}=I_{1}\\times R_{L}=0.4\\,\\mathrm{A}\\times 12\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，<br>电压表的示数为：$U_{R0}=U-U_{L1}=18\\,\\mathrm{V}-4.8\\,\\mathrm{V}=13.2\\,\\mathrm{V}$，<br>答：当电流表的示数为$0.4\\,\\mathrm{A}$时，电压表的示数是$13.2\\,\\mathrm{V}$．<br>（3）滑动变阻器接入电路的阻值最大时，电压表示数应等于$15\\,\\mathrm{V}$，<br>此时灯泡两端电压为：$U_{L2}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>此时电路中的电流为$I_{2}=$<table><tbody><tr><td>UL2</td></tr><tr><td>RL</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$12\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.25\\,\\mathrm{A}$，<br>滑动变阻器接入电路的最大阻值为：<br>$Rm=$<table><tbody><tr><td>Um</td></tr><tr><td>I2</td></tr></tbody></table>$=$<table><tbody><tr><td>$15\\,\\mathrm{V}$</td></tr><tr><td>$0.25\\,\\mathrm{A}$</td></tr></tbody></table>$=60\\,\\mathrm{\\Omega }$，<br>由（1）知灯泡正常发光时的电流$I_{\\text{额}}=0.5\\,\\mathrm{A}$，<br>电流表量程是$I_{A}=0.6\\,\\mathrm{A}$，<br>流过电路的最大电流$Im=0.5\\,\\mathrm{A}$，此时电路中的总电阻为：<br>$R_{\\text{总}}=$<table><tbody><tr><td>U</td></tr><tr><td>Im</td></tr></tbody></table>$=$<table><tbody><tr><td>$18\\,\\mathrm{V}$</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=36\\,\\mathrm{\\Omega }$，<br>则滑动变阻器接入电路的最小阻值为<br>$Ra=R_{\\text{总}}-R_{L}=36\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$，<br>答：滑动变阻器的最大阻值是$60\\,\\mathrm{\\Omega }$，允许接入的最小电阻是$24\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>本题考查欧姆定律的应用、串联电路的特点，解答此类题目首先要明确电路的结构类型，再根据不同电路的不同规律利用欧姆定律求解即可；最后一问求滑动变阻器接入电路的阻值范围有一定的难度，解题时要注意保证各电路元件的安全，求出滑动变阻器的最大值与最小值，然后确定变阻器的范围．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，电源电压$18\\,\\mathrm{V}$且保持不变，电流表接“0～$0.6\\,\\mathrm{A}$”量程，电压表接“0～$15\\,\\mathrm{V}$”量程，灯泡上标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样，灯丝电阻保持恒定不变．求：\n（1）灯泡正常发光时的电流； \n（2）当电流表的示数为$0.4\\,\\mathrm{A}$时，电压表的示数；\n（3）为了保证电路的安全，滑动变阻器的最大阻值和允许接入的最小电阻．",
+  "answerText": "分析：（1）根据灯泡铭牌找出灯泡的额定电压与额定功率，由I=P | \nU | \n求出灯泡正常发光时的电流；\n（2）由功率公式的变形公式求出灯泡的电阻；由欧姆定律求出灯泡两端的电压；由串联电路求出电压表示数；\n（3）根据串联电路特点、欧姆定律求出滑动变阻器接入电路的最大阻值与最小阻值，然后确定其范围．\n解答：解：（1）由“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”知，灯泡额定电压是$6\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$；\n灯泡正常发光时的电流为：$I_{\\text{额}}=$P额 | \nU额 | \n$=$$3\\,\\mathrm{W}$ | \n$6\\,\\mathrm{V}$ | \n$=0.5\\,\\mathrm{A}$，\n答：灯泡正常发光时的电流是$0.5\\,\\mathrm{A}$．\n（2）灯泡灯丝电阻为$R_{L}=$U | 2额 | \n | \nP额 | \n$=$($6\\,\\mathrm{V})2$ | \n$3\\,\\mathrm{W}$ | \n$=12\\,\\mathrm{\\Omega }$，\n当电流表的示数为$0.4\\,\\mathrm{A}$时，灯泡两端的电压为：\n$U_{L1}=I_{1}\\times R_{L}=0.4\\,\\mathrm{A}\\times 12\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，\n电压表的示数为：$U_{R0}=U-U_{L1}=18\\,\\mathrm{V}-4.8\\,\\mathrm{V}=13.2\\,\\mathrm{V}$，\n答：当电流表的示数为$0.4\\,\\mathrm{A}$时，电压表的示数是$13.2\\,\\mathrm{V}$．\n（3）滑动变阻器接入电路的阻值最大时，电压表示数应等于$15\\,\\mathrm{V}$，\n此时灯泡两端电压为：$U_{L2}=18\\,\\mathrm{V}-15\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n此时电路中的电流为$I_{2}=$UL2 | \nRL | \n$=$$3\\,\\mathrm{V}$ | \n$12\\,\\mathrm{\\Omega }$ | \n$=0.25\\,\\mathrm{A}$，\n滑动变阻器接入电路的最大阻值为：\n$Rm=$Um | \nI2 | \n$=$$15\\,\\mathrm{V}$ | \n$0.25\\,\\mathrm{A}$ | \n$=60\\,\\mathrm{\\Omega }$，\n由（1）知灯泡正常发光时的电流$I_{\\text{额}}=0.5\\,\\mathrm{A}$，\n电流表量程是$I_{A}=0.6\\,\\mathrm{A}$，\n流过电路的最大电流$Im=0.5\\,\\mathrm{A}$，此时电路中的总电阻为：\n$R_{\\text{总}}=$U | \nIm | \n$=$$18\\,\\mathrm{V}$ | \n$0.5\\,\\mathrm{A}$ | \n$=36\\,\\mathrm{\\Omega }$，\n则滑动变阻器接入电路的最小阻值为\n$Ra=R_{\\text{总}}-R_{L}=36\\,\\mathrm{\\Omega }-12\\,\\mathrm{\\Omega }=24\\,\\mathrm{\\Omega }$，\n答：滑动变阻器的最大阻值是$60\\,\\mathrm{\\Omega }$，允许接入的最小电阻是$24\\,\\mathrm{\\Omega }$．\n点评：本题考查欧姆定律的应用、串联电路的特点，解答此类题目首先要明确电路的结构类型，再根据不同电路的不同规律利用欧姆定律求解即可；最后一问求滑动变阻器接入电路的阻值范围有一定的难度，解题时要注意保证各电路元件的安全，求出滑动变阻器的最大值与最小值，然后确定变阻器的范围．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201212/36/f63524dd.png",
+      "local": "images/9a/9ae85b4379a99645554654c6ef3c4fe32832cfa1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 49,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c0416e569e88d3b77ac5e87a40b21dc5",
+  "textHash": "447d220d1b7db3d33d64",
+  "crawledAt": "2026-12-12T09:01:51.526Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "d02cde50974c38c7cb2872a71c3b1476",
+  "subject": "初中物理",
+  "type": "填空大题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52844ddd3452a.png\">在如图所示的电路中，电源是由三节干电池串联组成的．S闭合后，电压表V的示数为________V，电压表$\\mathrm{V_{1}}$的示数为________V，电压表$\\mathrm{V_{2}}$的示数为________V．用电流表测得A处电流为$0.5\\,\\mathrm{A}$，B处电流为$0.2\\,\\mathrm{A}$时，则通过灯$\\mathrm{L_{1}}$，$\\mathrm{L_{2}}$的电流分别是________A，________A．</p>",
+  "options": [],
+  "answer": "4.5 4.5 4.5 0.3 0.2",
+  "analysis": "分析：（1）一节干电池电压为$1.5\\,\\mathrm{V}$；<br>（2）并联电路中，并联电路两端电压等于各支路两端电压；干路电流等于各支路电流之和．<br>解答：根据电路图可知，电压表测量电源电压，电压表$\\mathrm{V_{1}}$测量$\\mathrm{L_{1}}$两端电压，电压表$\\mathrm{V_{2}}$测量$\\mathrm{L_{2}}$两端电压；A点在干路上，B点在$\\mathrm{L_{2}}$所在的支路上；<br>因为电源是由三节干电池串联组成的，所以电源电压等于$3\\times 1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$，又因为并联电路两端电压等于各支路两端电压，故电压表V的示数、电压表$\\mathrm{V_{1}}$的示数、电压表$\\mathrm{V_{2}}$的示数都为$4.5\\,\\mathrm{V}$；<br>因为B点在$\\mathrm{L_{2}}$所在的支路上，所以通过$\\mathrm{L_{2}}$的电流为$0.2\\,\\mathrm{A}$；又因为并联电路中，干路电流等于各支路电流之和，故通过灯$\\mathrm{L_{1}}$的电流为$0.5\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$．<br>故答案为：$4.5\\,\\mathrm{V}$；$4.5\\,\\mathrm{V}$；$4.5\\,\\mathrm{V}$；$0.3\\,\\mathrm{A}$；$0.2\\,\\mathrm{A}$．<br>点评：本题考查并联电路电压和电流的规律，属于基础题．",
+  "answerIsImage": false,
+  "stemText": "[图]在如图所示的电路中，电源是由三节干电池串联组成的．S闭合后，电压表V的示数为________V，电压表$\\mathrm{V_{1}}$的示数为________V，电压表$\\mathrm{V_{2}}$的示数为________V．用电流表测得A处电流为$0.5\\,\\mathrm{A}$，B处电流为$0.2\\,\\mathrm{A}$时，则通过灯$\\mathrm{L_{1}}$，$\\mathrm{L_{2}}$的电流分别是________A，________A．",
+  "answerText": "4.5 4.5 4.5 0.3 0.2 分析：（1）一节干电池电压为$1.5\\,\\mathrm{V}$；\n（2）并联电路中，并联电路两端电压等于各支路两端电压；干路电流等于各支路电流之和．\n解答：根据电路图可知，电压表测量电源电压，电压表$\\mathrm{V_{1}}$测量$\\mathrm{L_{1}}$两端电压，电压表$\\mathrm{V_{2}}$测量$\\mathrm{L_{2}}$两端电压；A点在干路上，B点在$\\mathrm{L_{2}}$所在的支路上；\n因为电源是由三节干电池串联组成的，所以电源电压等于$3\\times 1.5\\,\\mathrm{V}=4.5\\,\\mathrm{V}$，又因为并联电路两端电压等于各支路两端电压，故电压表V的示数、电压表$\\mathrm{V_{1}}$的示数、电压表$\\mathrm{V_{2}}$的示数都为$4.5\\,\\mathrm{V}$；\n因为B点在$\\mathrm{L_{2}}$所在的支路上，所以通过$\\mathrm{L_{2}}$的电流为$0.2\\,\\mathrm{A}$；又因为并联电路中，干路电流等于各支路电流之和，故通过灯$\\mathrm{L_{1}}$的电流为$0.5\\,\\mathrm{A}-0.2\\,\\mathrm{A}=0.3\\,\\mathrm{A}$．\n故答案为：$4.5\\,\\mathrm{V}$；$4.5\\,\\mathrm{V}$；$4.5\\,\\mathrm{V}$；$0.3\\,\\mathrm{A}$；$0.2\\,\\mathrm{A}$．\n点评：本题考查并联电路电压和电流的规律，属于基础题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52844ddd3452a.png",
+      "local": "images/3e/3ed8d32726d16e29d0794a120b372faa0e8857c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d02cde50974c38c7cb2872a71c3b1476",
+  "textHash": "ff6b55da19e2750a33e4",
+  "crawledAt": "2026-12-12T09:38:25.247Z"
+}

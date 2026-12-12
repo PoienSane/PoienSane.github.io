@@ -1,0 +1,62 @@
+{
+  "id": "eac164a9e4e297813fec159a971744af",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>下面是某同学进行实验时对有关物理量的测量结果，其中有明显错误的是 </p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528563efb9391.png\"><br>被测物体长度为$2.76\\,\\mathrm{cm}$"
+    },
+    {
+      "label": "B",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528563efcad32.png\"><br>被测物体质量为$27.2\\,\\mathrm{g}$"
+    },
+    {
+      "label": "C",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528563efd6526.png\"><br>被测电路电流为$1.5\\,\\mathrm{A}$"
+    },
+    {
+      "label": "D",
+      "html": "<img src=\"https://thumb.zyjl.cn/pic5/upload/201310/528563efe0be1.png\"><br>被测温度为$52^\\circ\\mathrm{C}$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：①使用刻度尺时要明确其分度值，起始端从0开始，读出末端刻度值，就是物体的长度；起始端没有从0刻度线开始的，要以某一刻度线为起点，读出末端刻度值，减去起始端所对刻度即为物体长度，注意刻度尺要估读到分度值的下一位．<br> ②使用天平测量物体质量时，首先要明确标尺的分度值，被测物体的质量等于砝码的总质量与游码所对刻度之和．<br>③读取电流表示数时，首先要明确电流表选择的量程和对应的分度值，读数时视线与指针所在刻度线相垂直．<br>④使用温度计测量液体温度时，先要弄清楚温度计的量程和分度值，读数时视线与液柱最高处所对刻度相垂直，并注意区分温度是零上还是零下．<br>解答：<br>A、刻度尺上$1\\,\\mathrm{cm}$之间有10个小格，所以一个小格代表的长度是$0.1\\,\\mathrm{cm}=1\\,\\mathrm{mm}$，即此刻度尺的分度值为$1\\,\\mathrm{mm}$；物体左侧与$2.00\\,\\mathrm{cm}$对齐，右侧与$4.76\\,\\mathrm{cm}$对齐，所以物体的长度为$L=4.76\\,\\mathrm{cm}-2.00\\,\\mathrm{cm}=2.76\\,\\mathrm{cm}$．测量结果正确；<br>B、在天平的标尺上，$1\\,\\mathrm{g}$之间有5个小格，一个小格代表的质量是$0.2\\,\\mathrm{g}$，即天平的分度值为$0.2\\,\\mathrm{g}$；被测物体的质量为$20\\,\\mathrm{g}+5\\,\\mathrm{g}+2.2\\,\\mathrm{g}=27.2\\,\\mathrm{g}$．测量结果正确；<br>C、电流表选择的是0～$0.6\\,\\mathrm{A}$量程，对应的分度值为$0.02\\,\\mathrm{A}$，此时的读数为$0.3\\,\\mathrm{A}$．测量结果错误；<br>D、温度计上$10^\\circ\\mathrm{C}$之间有10个小格，所以一个小格代表的温度是$2^\\circ\\mathrm{C}$，即此温度计的分度值为$2^\\circ\\mathrm{C}$；此时的温度为$52^\\circ\\mathrm{C}$．测量结果正确．<br>故选C．<br>点评：物理测量中有很多的测量工具，刻度尺、秒表、电流表、电压表、天平、量筒、弹簧测力计、温度计等，任何一种工具，一定要注意每一个大格和每一个小格各代表多少．刻度尺需要估读，其他的测量工具不需要估读，读出最接近的数值．",
+  "answerIsImage": false,
+  "stemText": "下面是某同学进行实验时对有关物理量的测量结果，其中有明显错误的是",
+  "answerText": "C 分析：①使用刻度尺时要明确其分度值，起始端从0开始，读出末端刻度值，就是物体的长度；起始端没有从0刻度线开始的，要以某一刻度线为起点，读出末端刻度值，减去起始端所对刻度即为物体长度，注意刻度尺要估读到分度值的下一位．\n ②使用天平测量物体质量时，首先要明确标尺的分度值，被测物体的质量等于砝码的总质量与游码所对刻度之和．\n③读取电流表示数时，首先要明确电流表选择的量程和对应的分度值，读数时视线与指针所在刻度线相垂直．\n④使用温度计测量液体温度时，先要弄清楚温度计的量程和分度值，读数时视线与液柱最高处所对刻度相垂直，并注意区分温度是零上还是零下．\n解答：\nA、刻度尺上$1\\,\\mathrm{cm}$之间有10个小格，所以一个小格代表的长度是$0.1\\,\\mathrm{cm}=1\\,\\mathrm{mm}$，即此刻度尺的分度值为$1\\,\\mathrm{mm}$；物体左侧与$2.00\\,\\mathrm{cm}$对齐，右侧与$4.76\\,\\mathrm{cm}$对齐，所以物体的长度为$L=4.76\\,\\mathrm{cm}-2.00\\,\\mathrm{cm}=2.76\\,\\mathrm{cm}$．测量结果正确；\nB、在天平的标尺上，$1\\,\\mathrm{g}$之间有5个小格，一个小格代表的质量是$0.2\\,\\mathrm{g}$，即天平的分度值为$0.2\\,\\mathrm{g}$；被测物体的质量为$20\\,\\mathrm{g}+5\\,\\mathrm{g}+2.2\\,\\mathrm{g}=27.2\\,\\mathrm{g}$．测量结果正确；\nC、电流表选择的是0～$0.6\\,\\mathrm{A}$量程，对应的分度值为$0.02\\,\\mathrm{A}$，此时的读数为$0.3\\,\\mathrm{A}$．测量结果错误；\nD、温度计上$10^\\circ\\mathrm{C}$之间有10个小格，所以一个小格代表的温度是$2^\\circ\\mathrm{C}$，即此温度计的分度值为$2^\\circ\\mathrm{C}$；此时的温度为$52^\\circ\\mathrm{C}$．测量结果正确．\n故选C．\n点评：物理测量中有很多的测量工具，刻度尺、秒表、电流表、电压表、天平、量筒、弹簧测力计、温度计等，任何一种工具，一定要注意每一个大格和每一个小格各代表多少．刻度尺需要估读，其他的测量工具不需要估读，读出最接近的数值．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528563efb9391.png",
+      "local": "images/d6/d692a5cb8d5f5b6963b4e108386cc51bb6b5f71d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528563efcad32.png",
+      "local": "images/b8/b82bbd0ab26959e829bc238f61ad9029ed3e39e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528563efd6526.png",
+      "local": "images/fc/fc801d65a81d7f757f21a880948eda7ce998bb15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/528563efe0be1.png",
+      "local": "images/1a/1a16b8e626bbf75ed5021357fb5f148f468cbe51.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_eac164a9e4e297813fec159a971744af",
+  "textHash": "1d4277289dc63272376e",
+  "crawledAt": "2026-12-12T10:04:39.876Z"
+}

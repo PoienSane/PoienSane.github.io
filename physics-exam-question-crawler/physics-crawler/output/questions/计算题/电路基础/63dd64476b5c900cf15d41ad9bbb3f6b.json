@@ -1,0 +1,33 @@
+{
+  "id": "63dd64476b5c900cf15d41ad9bbb3f6b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "10．有一只标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”灯泡，现手上只有一个电压为$40\\,\\mathrm{V}$的电源．<br>求：（1）灯泡正常工作的电流；<br>（2）灯泡正常工作的电阻；<br>（3）若要将灯泡连入这个$40\\,\\mathrm{V}$电源的电路，切使灯泡能正常工作应给它串还是并联一个电阻，画出电路图并计算出这个电阻值的大小？",
+  "options": [],
+  "answer": "<b>分析</b> （1）已知灯泡标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”，根据$P=UI$可求得灯泡正常工作的电流；<br>（2）根据I=$\\frac{U}{R}$变形可求得灯泡正常工作的电阻；<br>（3）要使小灯泡正常发光，小灯泡两端电压应该是$12\\,\\mathrm{V}$，而电源电压为$40\\,\\mathrm{V}$，需要串联一个电阻分压．根据I=$\\frac{P}{U}$求出串联电路的电流，再根据串联电路的电压特点和欧姆定律求出串联电阻的阻值．</p><p><b>解答</b> 解：（1）由$P=UI$可得，灯泡正常工作的电流；I=$\\frac{P}{U}=\\frac{12W}{12V}=1\\,\\mathrm{A}$，<br>（2）由I=$\\frac{U}{R}$可得，灯泡正常工作的电阻R=$\\frac{U}{I}=\\frac{12V}{1A}=12\\,\\mathrm{\\Omega }$<br>（3）灯泡正常工作时的电流$I=1\\,\\mathrm{A}$，<br>如果把它接在$40\\,\\mathrm{V}$的电源，要使小灯泡正常发光，小灯泡两端电压应该是$12\\,\\mathrm{V}$，则电路中需串联的一个电阻分压，<br>电阻两端电压为：$U_{R}=U-U_{L}=40\\,\\mathrm{V}-12\\,\\mathrm{V}=28\\,\\mathrm{V}$，<br>串联的电阻阻值为：R=$\\frac{{U}_{R}}{I}=\\frac{28V}{1A}=28\\,\\mathrm{\\Omega }$．如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201604/4/ce6975b3.png\"><br>答：（1）灯泡正常工作的电流为$1\\,\\mathrm{A}$；<br>（2）灯泡正常工作的电阻其$12\\,\\mathrm{\\Omega }$；<br>（3）若要将灯泡连入这个$40\\,\\mathrm{V}$电源的电路，切使灯泡能正常工作应给它串联一个$28\\,\\mathrm{\\Omega }$的电阻，电路图见上图所示．</p><p><b>点评</b> 本题考查了电功率的计算和欧姆定律的应用，是一道比较典型的基础题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "10．有一只标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”灯泡，现手上只有一个电压为$40\\,\\mathrm{V}$的电源．\n求：（1）灯泡正常工作的电流；\n（2）灯泡正常工作的电阻；\n（3）若要将灯泡连入这个$40\\,\\mathrm{V}$电源的电路，切使灯泡能正常工作应给它串还是并联一个电阻，画出电路图并计算出这个电阻值的大小？",
+  "answerText": "分析 （1）已知灯泡标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”，根据$P=UI$可求得灯泡正常工作的电流；\n（2）根据I=$\\frac{U}{R}$变形可求得灯泡正常工作的电阻；\n（3）要使小灯泡正常发光，小灯泡两端电压应该是$12\\,\\mathrm{V}$，而电源电压为$40\\,\\mathrm{V}$，需要串联一个电阻分压．根据I=$\\frac{P}{U}$求出串联电路的电流，再根据串联电路的电压特点和欧姆定律求出串联电阻的阻值．\n解答 解：（1）由$P=UI$可得，灯泡正常工作的电流；I=$\\frac{P}{U}=\\frac{12W}{12V}=1\\,\\mathrm{A}$，\n（2）由I=$\\frac{U}{R}$可得，灯泡正常工作的电阻R=$\\frac{U}{I}=\\frac{12V}{1A}=12\\,\\mathrm{\\Omega }$\n（3）灯泡正常工作时的电流$I=1\\,\\mathrm{A}$，\n如果把它接在$40\\,\\mathrm{V}$的电源，要使小灯泡正常发光，小灯泡两端电压应该是$12\\,\\mathrm{V}$，则电路中需串联的一个电阻分压，\n电阻两端电压为：$U_{R}=U-U_{L}=40\\,\\mathrm{V}-12\\,\\mathrm{V}=28\\,\\mathrm{V}$，\n串联的电阻阻值为：R=$\\frac{{U}_{R}}{I}=\\frac{28V}{1A}=28\\,\\mathrm{\\Omega }$．如图所示：\n[图]\n答：（1）灯泡正常工作的电流为$1\\,\\mathrm{A}$；\n（2）灯泡正常工作的电阻其$12\\,\\mathrm{\\Omega }$；\n（3）若要将灯泡连入这个$40\\,\\mathrm{V}$电源的电路，切使灯泡能正常工作应给它串联一个$28\\,\\mathrm{\\Omega }$的电阻，电路图见上图所示．\n点评 本题考查了电功率的计算和欧姆定律的应用，是一道比较典型的基础题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201604/4/ce6975b3.png",
+      "local": "images/55/55409fb766c6d5366a24d7bb9c1437e2eb25f181.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_63dd64476b5c900cf15d41ad9bbb3f6b",
+  "textHash": "10c532932e6b00de719e",
+  "crawledAt": "2026-12-12T08:42:24.758Z"
+}

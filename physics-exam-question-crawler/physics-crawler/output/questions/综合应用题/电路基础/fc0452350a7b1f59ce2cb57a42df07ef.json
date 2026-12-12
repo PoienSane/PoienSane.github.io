@@ -1,0 +1,97 @@
+{
+  "id": "fc0452350a7b1f59ce2cb57a42df07ef",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年湖南省长沙市中考物理模拟试卷（七）（解析版）",
+  "year": "2009",
+  "province": "湖南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "在如图所示的电路中，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$分别标有“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$，$6\\,\\mathrm{W}$”的字样，$\\mathrm{L_{3}}$额定电压的字样看不清，而额定功率为$4\\,\\mathrm{W}$清晰可见．<br>（1）求$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$．<br>（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，恰有一只灯泡正常发光，此时，电流表和电压表的示数分别为多大？<br>（3）当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，若发光灯泡的实际功率为$1\\,\\mathrm{W}$，则此时电流表的示数是多大？灯$\\mathrm{L_{3}}$的额定电压是多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据两灯的额定电压、额定功率，利用R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/0.png\">可求$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的电阻．<br>（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯串联时，比较两灯正常发光的电流，可知正常发光的是$\\mathrm{L_{1}}$，则根据$\\mathrm{L_{1}}$正常工作的电压和电流，结合串联电路的特点即可求出电流表和电压表的示数；<br>（3）当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$被短路，只有$\\mathrm{L_{3}}$连入电路，则可根据电源电压和灯泡的实际功率求出$\\mathrm{L_{3}}$的电阻，然后根据$\\mathrm{L_{3}}$额定功率，利用U=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/1.png\">即可求出灯$\\mathrm{L_{3}}$的额定电压．<br><em>解答：</em>解：（1）根据$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$标有“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$，$6\\,\\mathrm{W}$”的字样得，<br>$\\mathrm{L_{1}}$的阻值是：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/3.png\">$=12\\,\\mathrm{\\Omega }$；<br>$\\mathrm{L_{2}}$的阻值是：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/5.png\">$=6\\,\\mathrm{\\Omega }$；<br>（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{3}}$被短路，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯串联，<br>$\\mathrm{L_{1}}$正常发光时的电流为$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/7.png\">$=0.5\\,\\mathrm{A}$，$\\mathrm{L_{2}}$正常发光时的电流为$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/9.png\">$=1\\,\\mathrm{A}$，<br>由$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$可知，恰有一只正常发光的灯泡是$\\mathrm{L_{1}}$，否则$\\mathrm{L_{1}}$会烧坏．<br>所以这时，电路中的电流为$I_{1}=0.5\\,\\mathrm{A}$，即电流表的示数为$0.5\\,\\mathrm{A}$；<br>又$U_{2}=I_{1}R_{2}=0.5\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，则电压表测量的是$\\mathrm{L_{2}}$两端的电压，所以示数为$3\\,\\mathrm{V}$．<br>（3）由上分析可知：电源电压为$U=U_{1}+U_{2}=6\\,\\mathrm{V}+3\\,\\mathrm{V}=9\\,\\mathrm{V}$，<br>当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$被短路，只有$\\mathrm{L_{3}}$连入电路，<br>$I_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/10.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/11.png\">$\\approx 0.11\\,\\mathrm{A}$，即此时电流表的示数为$0.11\\,\\mathrm{A}$，<br>∴$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/13.png\">$=81\\,\\mathrm{\\Omega }$，<br>∴$U_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/14.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/15.png\">$=18\\,\\mathrm{V}$．<br>答：（1）$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$．分别为$12\\,\\mathrm{\\Omega }$、$6\\,\\mathrm{\\Omega }$．<br>（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电流表和电压表的示数分别为$0.5\\,\\mathrm{A}$、$6\\,\\mathrm{V}$．<br>（3）当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，若发光灯泡的实际功率为$1\\,\\mathrm{W}$，此时电流表的示数是$0.11\\,\\mathrm{A}$，灯$\\mathrm{L_{3}}$的额定电压是$18\\,\\mathrm{V}$．<br><em>点评：</em>该题考查了根据串联电路的特点，利用欧姆定律及电功率有关公式进行的计算，有一定的难度，关键是搞清楚电路中灯泡的连接关系，并会选用合适的公式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在如图所示的电路中，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$分别标有“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$，$6\\,\\mathrm{W}$”的字样，$\\mathrm{L_{3}}$额定电压的字样看不清，而额定功率为$4\\,\\mathrm{W}$清晰可见．\n（1）求$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$．\n（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，恰有一只灯泡正常发光，此时，电流表和电压表的示数分别为多大？\n（3）当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，若发光灯泡的实际功率为$1\\,\\mathrm{W}$，则此时电流表的示数是多大？灯$\\mathrm{L_{3}}$的额定电压是多大？\n[图]",
+  "answerText": "分析：（1）根据两灯的额定电压、额定功率，利用R=[图]可求$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的电阻．\n（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯串联时，比较两灯正常发光的电流，可知正常发光的是$\\mathrm{L_{1}}$，则根据$\\mathrm{L_{1}}$正常工作的电压和电流，结合串联电路的特点即可求出电流表和电压表的示数；\n（3）当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$被短路，只有$\\mathrm{L_{3}}$连入电路，则可根据电源电压和灯泡的实际功率求出$\\mathrm{L_{3}}$的电阻，然后根据$\\mathrm{L_{3}}$额定功率，利用U=[图]即可求出灯$\\mathrm{L_{3}}$的额定电压．\n解答：解：（1）根据$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$标有“$6\\,\\mathrm{V}$，$3\\,\\mathrm{W}$”和“$6\\,\\mathrm{V}$，$6\\,\\mathrm{W}$”的字样得，\n$\\mathrm{L_{1}}$的阻值是：$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n$\\mathrm{L_{2}}$的阻值是：$R_{2}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，$\\mathrm{L_{3}}$被短路，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯串联，\n$\\mathrm{L_{1}}$正常发光时的电流为$I_{1}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，$\\mathrm{L_{2}}$正常发光时的电流为$I_{2}=$[图]$=$[图]$=1\\,\\mathrm{A}$，\n由$\\mathrm{I_{1}}$＜$\\mathrm{I_{2}}$可知，恰有一只正常发光的灯泡是$\\mathrm{L_{1}}$，否则$\\mathrm{L_{1}}$会烧坏．\n所以这时，电路中的电流为$I_{1}=0.5\\,\\mathrm{A}$，即电流表的示数为$0.5\\,\\mathrm{A}$；\n又$U_{2}=I_{1}R_{2}=0.5\\,\\mathrm{A}\\times 6\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$，则电压表测量的是$\\mathrm{L_{2}}$两端的电压，所以示数为$3\\,\\mathrm{V}$．\n（3）由上分析可知：电源电压为$U=U_{1}+U_{2}=6\\,\\mathrm{V}+3\\,\\mathrm{V}=9\\,\\mathrm{V}$，\n当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$被短路，只有$\\mathrm{L_{3}}$连入电路，\n$I_{3}=$[图]$=$[图]$\\approx 0.11\\,\\mathrm{A}$，即此时电流表的示数为$0.11\\,\\mathrm{A}$，\n∴$R_{3}=$[图]$=$[图]$=81\\,\\mathrm{\\Omega }$，\n∴$U_{\\text{额}}=$[图]$=$[图]$=18\\,\\mathrm{V}$．\n答：（1）$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$正常发光时的电阻$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$．分别为$12\\,\\mathrm{\\Omega }$、$6\\,\\mathrm{\\Omega }$．\n（2）当开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$闭合时，电流表和电压表的示数分别为$0.5\\,\\mathrm{A}$、$6\\,\\mathrm{V}$．\n（3）当开关$\\mathrm{S_{2}}$断开，$\\mathrm{S_{1}}$闭合时，若发光灯泡的实际功率为$1\\,\\mathrm{W}$，此时电流表的示数是$0.11\\,\\mathrm{A}$，灯$\\mathrm{L_{3}}$的额定电压是$18\\,\\mathrm{V}$．\n点评：该题考查了根据串联电路的特点，利用欧姆定律及电功率有关公式进行的计算，有一定的难度，关键是搞清楚电路中灯泡的连接关系，并会选用合适的公式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_ST/images0.png",
+      "local": "images/56/5604bcd6274d3a27fc9031e271abd1298f0f182b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/0.png",
+      "local": "images/76/76a699c4761864ea1d87235df89f7628f23fc6dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/1.png",
+      "local": "images/30/3069ebb395cfd55d2fb4b52be01c8c5f4861b17d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/2.png",
+      "local": "images/dd/dd6cce7d8c46226d870b9b533fdc58f3a438f0b7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/3.png",
+      "local": "images/eb/eb4a5e7d1fef062390081bf4609bc4f5e10c97d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/4.png",
+      "local": "images/1c/1c330a81bc61fa8e45c025f43b7b7e20a365273d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/5.png",
+      "local": "images/cb/cba3f76a871bdd30896d8330dc72f9106344eadd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/6.png",
+      "local": "images/18/1848ca8b55465bc51b6bb2bbae7f5c9677f9d343.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/7.png",
+      "local": "images/4d/4df4409ab6c115a7bce2b34a64d11e01bf2277b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/8.png",
+      "local": "images/fa/fa5801ce1f0fd73478306e0a5239f8feecc7dfc6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/9.png",
+      "local": "images/35/35d7f9ef8d002c3c2756589631473f30f3f93e92.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/10.png",
+      "local": "images/6e/6ed08dd3ac5c46ed205cf59efdafea2866532c03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/11.png",
+      "local": "images/5f/5fa66401dd62ea63e7b5d6ab43f8b6dd92c057d2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/12.png",
+      "local": "images/ff/fff91e1397ee8308073b29d66d1414d4754cabc1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/13.png",
+      "local": "images/d8/d8199c87a2e049021c509dd6692f9acbfbac5382.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/14.png",
+      "local": "images/a4/a4fcd9abc0a06e970191842d9a262b80740c07fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409234725581618/SYS201310240923472558161024_DA/15.png",
+      "local": "images/43/439134a308b6c59b53c46150ebc4a2bf0c9f785b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 102,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fc0452350a7b1f59ce2cb57a42df07ef",
+  "textHash": "2bf4a3047d411035cb51",
+  "crawledAt": "2026-12-11T14:03:58.945Z"
+}

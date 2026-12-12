@@ -1,0 +1,37 @@
+{
+  "id": "db2c47e1d6702390ae9ebf3a9c033bb5",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201208/42/577a5f9d.png\">周逸凡同学用伏安法测量电阻，设计的电路图如图甲所示，若待测电阻的阻值在$10\\,\\mathrm{\\Omega }$左右，电源由4节干电池串联组成．<br>（1）请在图甲中的圆圈内填上相应的电流表、电压表的符号；<br>（2）这位同学实验时，能正确测量和读数，但由于时间不够，忙乱中在稿纸上记录的数据如图乙所示，请你帮她把数据整理好，并按实验要求将数据记录表格填写完整； （电阻R计算结果保留一位小数）；<br>（3）算得未知电阻R的阻值是$9.29.2\\,\\mathrm{\\Omega }$．<br> <table> <tbody> <tr> <td>实验次数</td> <td>$U/V$</td> <td>$I/A$</td> <td>$R/\\Omega$</td></tr> <tr> <td>1</td> <td>4.0</td> <td></td> <td></td></tr> <tr> <td>2</td> <td></td> <td>0.48</td> <td></td></tr> <tr> <td>3</td> <td>5.5</td> <td></td> <td></td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电流表是串联使用、电压表是并联使用分析电表的位置；<br>（2）用伏安法测量电阻时，应控制电阻的阻值不变，根据表格信息结合欧姆定律选择对应的值并填入表格；<br>（3）为减小测量误差应多次测量求平均值．</p><p><em>解答：</em>解：<br>（1）与电阻并联的应该是电压表，如果是电流表，则两电阻被短路；串联在电路中的电表应该为电流表，如果是电压表，则电路断路，电路图如下图所示；<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201208/53/777dd03d.png\"><br>（2）测电阻的阻值在$10\\,\\mathrm{\\Omega }$左右，则<br>实验次数1：I=<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.4\\,\\mathrm{A}$，由图可知约为$0.48\\,\\mathrm{A}$，实际对应电阻约为R=<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.48\\,\\mathrm{A}$</td></tr></tbody></table>$\\approx 8.3\\,\\mathrm{\\Omega }$；<br>实验次数2：$U=IR=0.48\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，由图可知约为$4.5\\,\\mathrm{V}$，实际对应的电阻约为R=<table><tbody><tr><td>$4.5\\,\\mathrm{V}$</td></tr><tr><td>$0.48\\,\\mathrm{A}$</td></tr></tbody></table>$\\approx 9.4\\,\\mathrm{\\Omega }$；<br>实验次数3：I=<table><tbody><tr><td>$5.5\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.55\\,\\mathrm{A}$，由图可知约为$0.56\\,\\mathrm{A}$，实际对应的电阻约为R=<table><tbody><tr><td>$5.5\\,\\mathrm{V}$</td></tr><tr><td>0.56</td></tr></tbody></table>$\\approx 9.8\\,\\mathrm{\\Omega }$；对应表格如下：<br> <table> <tbody> <tr> <td>实验次数</td> <td>$U/V$</td> <td>$I/A$</td> <td>$R/\\Omega$</td></tr> <tr> <td>1</td> <td>4.0</td> <td>0.48 </td> <td>8.3 </td></tr> <tr> <td>2</td> <td>4.5 </td> <td>0.48</td> <td>9.4 </td></tr> <tr> <td>3</td> <td>5.5</td> <td>0.56 </td> <td> 9.8</td></tr></tbody></table>（3）未知电阻R的阻值：<br>R=<table><tbody><tr><td>$8.3\\,\\mathrm{\\Omega }+9.4\\,\\mathrm{\\Omega }+9.8\\,\\mathrm{\\Omega }$</td></tr><tr><td>3</td></tr></tbody></table>$\\approx 9.2\\,\\mathrm{\\Omega }$．<br>故答案为：<br>（1）如上图所示；<br>（2）如上表所示； <br>（3）9.2．</p><p><em>点评：</em>本题考查了电压表和电流表的正确使用以及欧姆定律的应用，关键是控制变量法在实验中的灵活运用以及知道本实验中多次测量的目的是求平均值减小误差．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]周逸凡同学用伏安法测量电阻，设计的电路图如图甲所示，若待测电阻的阻值在$10\\,\\mathrm{\\Omega }$左右，电源由4节干电池串联组成．\n（1）请在图甲中的圆圈内填上相应的电流表、电压表的符号；\n（2）这位同学实验时，能正确测量和读数，但由于时间不够，忙乱中在稿纸上记录的数据如图乙所示，请你帮她把数据整理好，并按实验要求将数据记录表格填写完整； （电阻R计算结果保留一位小数）；\n（3）算得未知电阻R的阻值是$9.29.2\\,\\mathrm{\\Omega }$．\n 实验次数 | $U/V$ | $I/A$ | $R/\\Omega$ | \n 1 | 4.0 | | | \n 2 | | 0.48 | | \n 3 | 5.5 | | |",
+  "answerText": "分析：（1）根据电流表是串联使用、电压表是并联使用分析电表的位置；\n（2）用伏安法测量电阻时，应控制电阻的阻值不变，根据表格信息结合欧姆定律选择对应的值并填入表格；\n（3）为减小测量误差应多次测量求平均值．\n解答：解：\n（1）与电阻并联的应该是电压表，如果是电流表，则两电阻被短路；串联在电路中的电表应该为电流表，如果是电压表，则电路断路，电路图如下图所示；\n[图]\n（2）测电阻的阻值在$10\\,\\mathrm{\\Omega }$左右，则\n实验次数1：I=$4\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=0.4\\,\\mathrm{A}$，由图可知约为$0.48\\,\\mathrm{A}$，实际对应电阻约为R=$4\\,\\mathrm{V}$ | \n$0.48\\,\\mathrm{A}$ | \n$\\approx 8.3\\,\\mathrm{\\Omega }$；\n实验次数2：$U=IR=0.48\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=4.8\\,\\mathrm{V}$，由图可知约为$4.5\\,\\mathrm{V}$，实际对应的电阻约为R=$4.5\\,\\mathrm{V}$ | \n$0.48\\,\\mathrm{A}$ | \n$\\approx 9.4\\,\\mathrm{\\Omega }$；\n实验次数3：I=$5.5\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=0.55\\,\\mathrm{A}$，由图可知约为$0.56\\,\\mathrm{A}$，实际对应的电阻约为R=$5.5\\,\\mathrm{V}$ | \n0.56 | \n$\\approx 9.8\\,\\mathrm{\\Omega }$；对应表格如下：\n 实验次数 | $U/V$ | $I/A$ | $R/\\Omega$ | \n 1 | 4.0 | 0.48 | 8.3 | \n 2 | 4.5 | 0.48 | 9.4 | \n 3 | 5.5 | 0.56 | 9.8 | \n（3）未知电阻R的阻值：\nR=$8.3\\,\\mathrm{\\Omega }+9.4\\,\\mathrm{\\Omega }+9.8\\,\\mathrm{\\Omega }$ | \n3 | \n$\\approx 9.2\\,\\mathrm{\\Omega }$．\n故答案为：\n（1）如上图所示；\n（2）如上表所示； \n（3）9.2．\n点评：本题考查了电压表和电流表的正确使用以及欧姆定律的应用，关键是控制变量法在实验中的灵活运用以及知道本实验中多次测量的目的是求平均值减小误差．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201208/42/577a5f9d.png",
+      "local": "images/f7/f72ac3d8b51f6bf657c6414795b62dcec10bb016.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201208/53/777dd03d.png",
+      "local": "images/30/308935dcb158eee1149aa3bab37a714ce58f443c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_db2c47e1d6702390ae9ebf3a9c033bb5",
+  "textHash": "91e9eb87f5dda50d0ae5",
+  "crawledAt": "2026-12-11T14:09:30.052Z"
+}

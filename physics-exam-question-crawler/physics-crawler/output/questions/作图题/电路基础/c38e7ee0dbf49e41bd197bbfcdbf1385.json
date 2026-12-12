@@ -1,0 +1,33 @@
+{
+  "id": "c38e7ee0dbf49e41bd197bbfcdbf1385",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>某同学连接的电路如图所示，他所用的电源是四节新干电池串联组成的电池组，当他将开关闭合后，电压表的示数为$2\\,\\mathrm{V}$，则L1两端的电压为 ， L2两端的电压为 ． <br><img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/05/98ca99c6/SYS201702110536594893608295_ST/SYS201702110536594893608295_ST.001.png\" width=\"128\" height=\"94\"></p>",
+  "options": [],
+  "answer": "$4\\,\\mathrm{V}$；$2\\,\\mathrm{V}$",
+  "analysis": "【解析】解：根据串联电路中总电压等于各分电压之和，且一节干电池的电压为$1.5\\,\\mathrm{V}$， <br>可知四节新干电池组成电源的电压$U=4\\times 1.5\\,\\mathrm{V}=6\\,\\mathrm{V}$；<br>由电路图可知，两灯泡串联，电压表测L2两端的电压，即$U2=2\\,\\mathrm{V}$；<br>则根据串联电路的总电压等于各电阻两端的电压之和可知：<br>L1两端的电压$U1=U$﹣$U2=6\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=4\\,\\mathrm{V}$．<br>故答案为：$4\\,\\mathrm{V}$；$2\\,\\mathrm{V}$．<br>一节干电池的电压为$1.5\\,\\mathrm{V}$，根据串联电路的电压特点可知电源的电压；<br>由电路图可知，两灯泡串联，电压表测L2两端的电压；根据串联电路的电压特点求出L1两端的电压．</p>",
+  "answerIsImage": false,
+  "stemText": "某同学连接的电路如图所示，他所用的电源是四节新干电池串联组成的电池组，当他将开关闭合后，电压表的示数为$2\\,\\mathrm{V}$，则L1两端的电压为 ， L2两端的电压为 ． \n[图]",
+  "answerText": "$4\\,\\mathrm{V}$；$2\\,\\mathrm{V}$ 【解析】解：根据串联电路中总电压等于各分电压之和，且一节干电池的电压为$1.5\\,\\mathrm{V}$， \n可知四节新干电池组成电源的电压$U=4\\times 1.5\\,\\mathrm{V}=6\\,\\mathrm{V}$；\n由电路图可知，两灯泡串联，电压表测L2两端的电压，即$U2=2\\,\\mathrm{V}$；\n则根据串联电路的总电压等于各电阻两端的电压之和可知：\nL1两端的电压$U1=U$﹣$U2=6\\,\\mathrm{V}$﹣$2\\,\\mathrm{V}=4\\,\\mathrm{V}$．\n故答案为：$4\\,\\mathrm{V}$；$2\\,\\mathrm{V}$．\n一节干电池的电压为$1.5\\,\\mathrm{V}$，根据串联电路的电压特点可知电源的电压；\n由电路图可知，两灯泡串联，电压表测L2两端的电压；根据串联电路的电压特点求出L1两端的电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/05/98ca99c6/SYS201702110536594893608295_ST/SYS201702110536594893608295_ST.001.png",
+      "local": "images/3a/3a07ce8d3b89cba4c542824f18740557827b2729.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c38e7ee0dbf49e41bd197bbfcdbf1385",
+  "textHash": "0890ff52913e448e2551",
+  "crawledAt": "2026-12-12T09:13:11.623Z"
+}

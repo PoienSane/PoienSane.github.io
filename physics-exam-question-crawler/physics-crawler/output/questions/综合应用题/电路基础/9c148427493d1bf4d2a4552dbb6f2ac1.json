@@ -1,0 +1,65 @@
+{
+  "id": "9c148427493d1bf4d2a4552dbb6f2ac1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路图中，电源电压为$6\\,\\mathrm{V}$且保持不变，电流表量程是0~$3\\,\\mathrm{A}$，电压表量程是0~$15\\,\\mathrm{V}$，滑动变阻器R2的规格为$30\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$，小灯泡标有$6\\,\\mathrm{V}3\\,\\mathrm{W}$字样，不考虑温度对灯丝电阻的影响。求：</p></strong><p>(1)小灯泡的电阻；</p><p>(2)S1、S2都闭合，滑片P在R2最左端时，电流表示数为$1.1\\,\\mathrm{A}$，通电10分钟R1产生的热量；</p><p>(3)S1闭合、S2断开，在电路安全的情况下，电路的最大总功率；</p><p>(4)S1闭合、S2断开，且小灯泡的实际功率为$0.75\\,\\mathrm{W}$时，滑动变阻器R2连入电路的阻值。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_ST/SYS202012030606048981637068_ST.001.png\" width=\"191\" height=\"144\"></p>",
+  "options": [],
+  "answer": "(1) $12\\,\\mathrm{\\Omega }$；(2) $2160\\,\\mathrm{J}$；(3) $3\\,\\mathrm{W}$；($4)12\\,\\mathrm{\\Omega }$；",
+  "analysis": "【解析】</p><p>(1)小灯泡标有$6\\,\\mathrm{V}3\\,\\mathrm{W}$即小灯泡的额定电压为$6\\,\\mathrm{V}$额定功率为$3\\,\\mathrm{W}$，所以小灯泡的额定电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.001.png\" width=\"146\" height=\"48\"></p><p>小灯泡的电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.002.png\" width=\"147\" height=\"42\"></p><p>(2)S1、S2都闭合，滑片P在R2最左端时，滑动变阻器被短路，R1和灯泡L并联接入电路，电流表测量电路总电流。此时小灯泡的额定电压等于电源电压，小灯泡正常发光，通过小灯泡的电流为$0.5\\,\\mathrm{A}$，则并联电路电流规律可知，通过R1的电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.003.png\" width=\"200\" height=\"24\"></p><p>通电10分钟R1产生的热量为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.004.png\" width=\"288\" height=\"24\"></p><p>(3)S1闭合、S2断开时，R1和灯泡L串联接入电路，电压表测量灯泡L两端电压，当电路中电阻越小，电路的总功率越大，所以滑动变阻器在最左端时，即滑动变阻器被短路时，灯泡两端电压为$6\\,\\mathrm{V}$，电压表和灯泡L安全，灯泡正常发光，通过小灯泡的电流为$0.5\\,\\mathrm{A}$，电流表安全，所以在电路安全的情况下，电路的最大总功率为$3\\,\\mathrm{W}$；</p><p>(4)S1闭合、S2断开，且小灯泡的实际功率为$0.75\\,\\mathrm{W}$时，小灯泡的电阻不变，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.005.png\" width=\"56\" height=\"20\" class=\"math-img\">可知，通过小灯泡的电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.006.png\" width=\"198\" height=\"51\"></p><p>则电路中总电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.007.png\" width=\"143\" height=\"42\"></p><p>滑动变阻器R2连入电路的阻值为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.008.png\" width=\"212\" height=\"24\"></p><p>答：(1)小灯泡的电阻为$12\\,\\mathrm{\\Omega }$；</p><p>(2) S1、S2都闭合，滑片P在R2最左端时，通电10分钟R1产生的热量为$2160\\,\\mathrm{J}$；</p><p>(3)S1闭合、S2断开，在电路安全的情况下，电路的最大总功率为$3\\,\\mathrm{W}$；</p><p>(4)S1闭合、S2断开，且小灯泡的实际功率为$0.75\\,\\mathrm{W}$时，滑动变阻器R2连入电路的阻值为$12\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路图中，电源电压为$6\\,\\mathrm{V}$且保持不变，电流表量程是0~$3\\,\\mathrm{A}$，电压表量程是0~$15\\,\\mathrm{V}$，滑动变阻器R2的规格为$30\\,\\mathrm{\\Omega }1\\,\\mathrm{A}$，小灯泡标有$6\\,\\mathrm{V}3\\,\\mathrm{W}$字样，不考虑温度对灯丝电阻的影响。求：\n(1)小灯泡的电阻；\n(2)S1、S2都闭合，滑片P在R2最左端时，电流表示数为$1.1\\,\\mathrm{A}$，通电10分钟R1产生的热量；\n(3)S1闭合、S2断开，在电路安全的情况下，电路的最大总功率；\n(4)S1闭合、S2断开，且小灯泡的实际功率为$0.75\\,\\mathrm{W}$时，滑动变阻器R2连入电路的阻值。\n[图]",
+  "answerText": "(1) $12\\,\\mathrm{\\Omega }$；(2) $2160\\,\\mathrm{J}$；(3) $3\\,\\mathrm{W}$；($4)12\\,\\mathrm{\\Omega }$； 【解析】\n(1)小灯泡标有$6\\,\\mathrm{V}3\\,\\mathrm{W}$即小灯泡的额定电压为$6\\,\\mathrm{V}$额定功率为$3\\,\\mathrm{W}$，所以小灯泡的额定电流为\n[图]\n小灯泡的电阻为\n[图]\n(2)S1、S2都闭合，滑片P在R2最左端时，滑动变阻器被短路，R1和灯泡L并联接入电路，电流表测量电路总电流。此时小灯泡的额定电压等于电源电压，小灯泡正常发光，通过小灯泡的电流为$0.5\\,\\mathrm{A}$，则并联电路电流规律可知，通过R1的电流为\n[图]\n通电10分钟R1产生的热量为\n[图]\n(3)S1闭合、S2断开时，R1和灯泡L串联接入电路，电压表测量灯泡L两端电压，当电路中电阻越小，电路的总功率越大，所以滑动变阻器在最左端时，即滑动变阻器被短路时，灯泡两端电压为$6\\,\\mathrm{V}$，电压表和灯泡L安全，灯泡正常发光，通过小灯泡的电流为$0.5\\,\\mathrm{A}$，电流表安全，所以在电路安全的情况下，电路的最大总功率为$3\\,\\mathrm{W}$；\n(4)S1闭合、S2断开，且小灯泡的实际功率为$0.75\\,\\mathrm{W}$时，小灯泡的电阻不变，由[图]可知，通过小灯泡的电流为\n[图]\n则电路中总电阻为\n[图]\n滑动变阻器R2连入电路的阻值为\n[图]\n答：(1)小灯泡的电阻为$12\\,\\mathrm{\\Omega }$；\n(2) S1、S2都闭合，滑片P在R2最左端时，通电10分钟R1产生的热量为$2160\\,\\mathrm{J}$；\n(3)S1闭合、S2断开，在电路安全的情况下，电路的最大总功率为$3\\,\\mathrm{W}$；\n(4)S1闭合、S2断开，且小灯泡的实际功率为$0.75\\,\\mathrm{W}$时，滑动变阻器R2连入电路的阻值为$12\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_ST/SYS202012030606048981637068_ST.001.png",
+      "local": "images/ec/ecbdef72a1c48df1cb9444d4293afb3aed0f7535.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.001.png",
+      "local": "images/8f/8f20f304c6ea540fb1432837c68c367e47559852.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.002.png",
+      "local": "images/bb/bb2c9b3241507b757cdb6d85a42a60dc92c35f40.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.003.png",
+      "local": "images/d3/d35ef91c33aba2737d4e4627b0273c21597f9006.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.004.png",
+      "local": "images/c4/c45dfb64420fc77d2073da4228b4e5d0b52a25cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.005.png",
+      "local": "images/df/df5beb5c6a321d3889d07f72255eb77f6c99e6a2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.006.png",
+      "local": "images/66/6679285e5d4db6bdf101da31e2bd7b280e1ebbf9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.007.png",
+      "local": "images/1a/1a84998833159d7a185150244a5f3b1d2a108cc2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606048981637068_DA/SYS202012030606048981637068_DA.008.png",
+      "local": "images/06/064c160c29a4ec7bd5523882665fb6b86631e3db.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9c148427493d1bf4d2a4552dbb6f2ac1",
+  "textHash": "5db93df17e4e9504441e",
+  "crawledAt": "2026-12-12T08:54:24.744Z"
+}

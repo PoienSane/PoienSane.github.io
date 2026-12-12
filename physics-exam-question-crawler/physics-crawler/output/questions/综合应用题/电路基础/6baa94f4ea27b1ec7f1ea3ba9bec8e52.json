@@ -1,0 +1,37 @@
+{
+  "id": "6baa94f4ea27b1ec7f1ea3ba9bec8e52",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>下面的图表是从某台电热饮水机说明书是收集到的信息．某次加热时，测得水箱中有水从$12^\\circ\\mathrm{C}$到$100^\\circ\\mathrm{C}$所用时间为$8\\,\\mathrm{min}$．（水的比热容为$4.2\\times 103\\,\\mathrm{J/kg}^\\circ\\mathrm{C}$）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/14/10/be578812/SYS201807141006458251163383_ST/SYS201807141006458251163383_ST.001.png\" width=\"199\" height=\"108\"><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/07/14/10/be578812/SYS201807141006458251163383_ST/SYS201807141006458251163383_ST.002.png\" width=\"127\" height=\"111\"></p><p>（1）若让饮水机处于加热状态，开关S应接在a处还是b处？</p><p>（2）电阻R1的阻值（不考虑温度对阻值的影响）．</p><p>（3）饮水机加热过程中的热效率．</p>",
+  "options": [],
+  "answer": "（1）a处；（2）$55\\,\\mathrm{\\Omega }$．（3）87.5%．",
+  "analysis": "【解析】（1）由电路图知道，当开关S应接在a处时，电路中只有电阻R1；开关S应接在b处时，电路为R1和R2 的串联电路，总阻值等于各电阻之和，所以当开关S应接在a处时，电路中的电阻值小，由$P=U2/R$ 知道，此时电路中功率大，所以饮水机处于加热状态；</p><p>（2）由$P=U2/R$ 知道，电阻R1的阻值：R1 $=U2/P$加热$=(220\\,\\mathrm{V})2/880\\,\\mathrm{W}=55\\,\\mathrm{\\Omega }$；</p><p>（3）$1\\,\\mathrm{L}=1\\times 10-3$ m3，由$\\rho =m/V$知道，水的质量为：$m=\\rho V=1.0\\times 103$ $kg/m3$ $\\times 1\\times 10-3$ m3 $=1\\,\\mathrm{kg}$，</p><p>水吸收热量：$Q_{\\text{吸}}=cm$（t-t0）$=4.2\\times 103$ J/（$kg^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-12^\\circ\\mathrm{C}$）$=3.696\\times 105$ J，</p><p>消耗的电能：$W=Pt=880\\,\\mathrm{W}\\times 8\\times 60\\,\\mathrm{s}=4.224\\times 105$ J，</p><p>则加热过程中的热效率：$\\eta =Q_{\\text{吸}}/W\\times 100\\%=3.696\\times 105\\,\\mathrm{J}/4.224\\times 105\\,\\mathrm{J}\\times 100\\%\\approx 87.5\\%$</p>",
+  "answerIsImage": false,
+  "stemText": "下面的图表是从某台电热饮水机说明书是收集到的信息．某次加热时，测得水箱中有水从$12^\\circ\\mathrm{C}$到$100^\\circ\\mathrm{C}$所用时间为$8\\,\\mathrm{min}$．（水的比热容为$4.2\\times 103\\,\\mathrm{J/kg}^\\circ\\mathrm{C}$）\n[图][图]\n（1）若让饮水机处于加热状态，开关S应接在a处还是b处？\n（2）电阻R1的阻值（不考虑温度对阻值的影响）．\n（3）饮水机加热过程中的热效率．",
+  "answerText": "（1）a处；（2）$55\\,\\mathrm{\\Omega }$．（3）87.5%． 【解析】（1）由电路图知道，当开关S应接在a处时，电路中只有电阻R1；开关S应接在b处时，电路为R1和R2 的串联电路，总阻值等于各电阻之和，所以当开关S应接在a处时，电路中的电阻值小，由$P=U2/R$ 知道，此时电路中功率大，所以饮水机处于加热状态；\n（2）由$P=U2/R$ 知道，电阻R1的阻值：R1 $=U2/P$加热$=(220\\,\\mathrm{V})2/880\\,\\mathrm{W}=55\\,\\mathrm{\\Omega }$；\n（3）$1\\,\\mathrm{L}=1\\times 10-3$ m3，由$\\rho =m/V$知道，水的质量为：$m=\\rho V=1.0\\times 103$ $kg/m3$ $\\times 1\\times 10-3$ m3 $=1\\,\\mathrm{kg}$，\n水吸收热量：$Q_{\\text{吸}}=cm$（t-t0）$=4.2\\times 103$ J/（$kg^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-12^\\circ\\mathrm{C}$）$=3.696\\times 105$ J，\n消耗的电能：$W=Pt=880\\,\\mathrm{W}\\times 8\\times 60\\,\\mathrm{s}=4.224\\times 105$ J，\n则加热过程中的热效率：$\\eta =Q_{\\text{吸}}/W\\times 100\\%=3.696\\times 105\\,\\mathrm{J}/4.224\\times 105\\,\\mathrm{J}\\times 100\\%\\approx 87.5\\%$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/14/10/be578812/SYS201807141006458251163383_ST/SYS201807141006458251163383_ST.001.png",
+      "local": "images/18/18df8edfbc1eafb8698e59973225d9606c718277.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/07/14/10/be578812/SYS201807141006458251163383_ST/SYS201807141006458251163383_ST.002.png",
+      "local": "images/11/11e0690b5e68680ea9065e33f58bd1eca0438ce2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_6baa94f4ea27b1ec7f1ea3ba9bec8e52",
+  "textHash": "286280b6d090021427c3",
+  "crawledAt": "2026-12-11T14:08:01.273Z"
+}

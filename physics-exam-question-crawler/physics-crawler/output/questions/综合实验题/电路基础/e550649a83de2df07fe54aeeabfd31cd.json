@@ -1,0 +1,73 @@
+{
+  "id": "e550649a83de2df07fe54aeeabfd31cd",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2008-2009学年北京市宣武区九年级（下）第一次质量检测物理试卷（解析版）",
+  "year": "2008",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "某课外实验小组在实验时需要用一个纯电阻元件，其上标有“？V，P额”字样，其额定电压值模糊不清，额定电功率值<br>清晰．若要正确使用这个元件，需知道它的额定电压值．实验室中有以下实验器材：符合要求的电源一个，电流表一只，电键两<br>个，定值电阻$R_{}$，导线若干．请你利用上述器材，通过实验测量，得出此元件的额定电压值． <br>（1）根据所学电学知识，只要测量出此元件的______，即可计算出它的额定电压值．<br>（2）请你帮助他们设计实验电路图，并画在右边的方框内．<br>（3）实验步骤：a．按照设计电路连接电路元件．<br>b．______．<br>c．______．<br>d．断开电路，整理器材．<br>e．用已知量和测得量表示出此元件额定电压的计算公式：$U_{\\text{额}}=$______<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）确定测量的物理量，应该根据已知的物理量和允许使用的实验器材分析；<br>（2）设计电路图，应该根据实验目的和题目给出的实验器材去分析；<br>（3）实验步骤和待测物理量的表达式，由选择的实验方法和实验过程已测量出的物理量确定．<br><em>解答：</em>解：<br>（1）由电功率的计算公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/0.png\">、$P=UI$、$P=I^{2}R$、P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/1.png\">知，与电压有关的功率公式有$P=UI$和P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/2.png\">．对于$P=UI$，要知道额定电压，必须测量额定电流，而额定电流未知；对于P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/3.png\">，要知道额定电压，必须测量导体电阻，电阻值是不变的，所以测量出电阻阻值，就能得出额定电压．<br>（2）实验器材有符合要求的电源、电流表、定值电阻$R_{}$，定值电阻和待测电阻串联在电源上，用电流表测量电路电流；待测电阻接在电源两端，用电流表测量通过的电流．据此设计电路．<br>（3）<br>a．按照设计电路连接电路元件；<br>b．闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{1}}$，此时电源电压为$U=I_{1}$（$R_{}+R_{x}$） ①；<br>c．闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{1}}$，记下电流表示数$\\mathrm{I_{2}}$．此时电源电压为$U=I_{2}R_{x}$②．<br>由①②解得$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/4.png\">③<br>e．因为$P_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/5.png\">，所以$U_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/6.png\">，<br>将③代入得<br>$U_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/7.png\"><br>故答案为：<br>（1）电阻．<br>（2）电路设计如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/images8.png\"><br>其它答案合理即可．<br>（3）闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{1}}$．闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{1}}$，记下电流表示数$\\mathrm{I_{2}}$．<br>$U_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/8.png\"><br><em>点评：</em>此题是一道电学实验设计的难题，设计电路图和实验步骤的关键是找准突破口--有电流表，电源电压不变，定值电阻阻值已知．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某课外实验小组在实验时需要用一个纯电阻元件，其上标有“？V，P额”字样，其额定电压值模糊不清，额定电功率值\n清晰．若要正确使用这个元件，需知道它的额定电压值．实验室中有以下实验器材：符合要求的电源一个，电流表一只，电键两\n个，定值电阻$R_{}$，导线若干．请你利用上述器材，通过实验测量，得出此元件的额定电压值． \n（1）根据所学电学知识，只要测量出此元件的______，即可计算出它的额定电压值．\n（2）请你帮助他们设计实验电路图，并画在右边的方框内．\n（3）实验步骤：a．按照设计电路连接电路元件．\nb．______．\nc．______．\nd．断开电路，整理器材．\ne．用已知量和测得量表示出此元件额定电压的计算公式：$U_{\\text{额}}=$______\n[图]",
+  "answerText": "分析：（1）确定测量的物理量，应该根据已知的物理量和允许使用的实验器材分析；\n（2）设计电路图，应该根据实验目的和题目给出的实验器材去分析；\n（3）实验步骤和待测物理量的表达式，由选择的实验方法和实验过程已测量出的物理量确定．\n解答：解：\n（1）由电功率的计算公式P=[图]、$P=UI$、$P=I^{2}R$、P=[图]知，与电压有关的功率公式有$P=UI$和P=[图]．对于$P=UI$，要知道额定电压，必须测量额定电流，而额定电流未知；对于P=[图]，要知道额定电压，必须测量导体电阻，电阻值是不变的，所以测量出电阻阻值，就能得出额定电压．\n（2）实验器材有符合要求的电源、电流表、定值电阻$R_{}$，定值电阻和待测电阻串联在电源上，用电流表测量电路电流；待测电阻接在电源两端，用电流表测量通过的电流．据此设计电路．\n（3）\na．按照设计电路连接电路元件；\nb．闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{1}}$，此时电源电压为$U=I_{1}$（$R_{}+R_{x}$） ①；\nc．闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{1}}$，记下电流表示数$\\mathrm{I_{2}}$．此时电源电压为$U=I_{2}R_{x}$②．\n由①②解得$R_{x}=$[图]③\ne．因为$P_{\\text{额}}=$[图]，所以$U_{\\text{额}}=$[图]，\n将③代入得\n$U_{\\text{额}}=$[图]\n故答案为：\n（1）电阻．\n（2）电路设计如图所示：\n[图]\n其它答案合理即可．\n（3）闭合$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{1}}$．闭合$\\mathrm{S_{2}}$、$\\mathrm{S_{1}}$，记下电流表示数$\\mathrm{I_{2}}$．\n$U_{\\text{额}}=$[图]\n点评：此题是一道电学实验设计的难题，设计电路图和实验步骤的关键是找准突破口--有电流表，电源电压不变，定值电阻阻值已知．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_ST/images0.png",
+      "local": "images/1f/1fd8ab9340faf171a3f06a530e1a56a29f4f711d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/0.png",
+      "local": "images/2a/2af3512ed4c66c2acc5c5b76fd7e4ac0857cee33.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/1.png",
+      "local": "images/c6/c6fcd68aff867181e7b61f6f79c10287cad347c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/2.png",
+      "local": "images/60/60dce1ec6807bda12d0006c976a8e69ed57c4349.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/3.png",
+      "local": "images/f3/f3ee975ddb8d681bfcfd5d1aff5f47545d86f43d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/4.png",
+      "local": "images/c8/c891c60d2fcdbe3933a2c58d1e78bd9b063b6afc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/5.png",
+      "local": "images/4d/4d2c0cbe10de955645f6d20427cdb818424b44ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/6.png",
+      "local": "images/38/38094095864d843ba14f022d28b5e5e861ac4ea8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/7.png",
+      "local": "images/20/208b2433d4d31c2cb75affdd4a4809d1cfc5280c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/images8.png",
+      "local": "images/25/25b14aecb20eebf30f97476e8cbeddc0cfd5f8e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409271098151209/SYS201310240927109815120033_DA/8.png",
+      "local": "images/f1/f1bd6575861da9316035979eef92780c11ead248.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e550649a83de2df07fe54aeeabfd31cd",
+  "textHash": "abb2db25bfaf3369fdbb",
+  "crawledAt": "2026-12-12T08:56:58.540Z"
+}

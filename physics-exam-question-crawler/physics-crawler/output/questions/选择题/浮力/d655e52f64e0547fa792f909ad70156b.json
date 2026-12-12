@@ -1,0 +1,77 @@
+{
+  "id": "d655e52f64e0547fa792f909ad70156b",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，水平地面上放有上下两部分均为柱形的薄壁容器，两部分的横截面积分别为S1、S2．质量为m的木球通过细线与容器底部相连，细线受到的拉力为T，此时容器中水深为h（水的密度为$\\rho 0$）。下列说法正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.001.png\" width=\"112\" height=\"78\"></p><p>A. 木球的密度为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.002.png\" width=\"37\" height=\"37\" class=\"math-img\">$\\rho 0$</p><p>B. 木球的密度为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.003.png\" width=\"37\" height=\"37\" class=\"math-img\">$\\rho 0$</p><p>C. 剪断细线，待木球静止后水对容器底的压力变化量为T</p><p>D. 剪断细线，待木球静止后水对容器底的压力变化量为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.004.png\" width=\"22\" height=\"46\">T</p>",
+  "options": [],
+  "answer": "AD",
+  "analysis": "【解析】解：</p><p>（1）木球浸没时，其受到竖直向上的浮力、竖直向下的重力和绳子的拉力，</p><p>由于木球处于静止状态，受力平衡，根据力的平衡条件可得：</p><p>$F_{\\text{浮}}=G+T=mg+T$，</p><p>木球浸没时，$V_{\\text{排}}=V$木，则根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得：</p><p>$\\rho 0gV$排$=mg+T$，</p><p>由$\\rho =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\">可得木球的体积：$V_{\\text{木}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.002.png\" width=\"36\" height=\"41\">，</p><p>所以，$\\rho 0\\,\\mathrm{g}\\times$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.002.png\" width=\"36\" height=\"41\">$=mg+T$，</p><p>解得$\\rho _{\\text{木}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.003.png\" width=\"37\" height=\"37\" class=\"math-img\">$\\rho 0$；故A正确，B错误；</p><p>（2）剪断细线，木块漂浮，F浮′$=G=mg$，</p><p>则待木球静止后浮力变化量为：$\\Delta F_{\\text{浮}}=F$浮﹣F浮′$=mg+T$﹣$mg=T$，</p><p>根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得水面下降的高度（容器上部的水面下降）：</p><p>$\\Delta h=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.004.png\" width=\"46\" height=\"46\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.005.png\" width=\"49\" height=\"71\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.006.png\" width=\"58\" height=\"41\">，</p><p>则由$\\Delta p=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.007.png\" width=\"29\" height=\"35\" class=\"math-img\">可得，水对容器底的压力变化量：</p><p>$\\Delta F=\\Delta pS2=\\rho 0\\,\\mathrm{g}\\Delta hS2=\\rho 0\\,\\mathrm{g}\\times$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.006.png\" width=\"58\" height=\"41\">$S2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.008.png\" width=\"22\" height=\"46\">T，故C错误，D正确。</p><p>故选：AD。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，水平地面上放有上下两部分均为柱形的薄壁容器，两部分的横截面积分别为S1、S2．质量为m的木球通过细线与容器底部相连，细线受到的拉力为T，此时容器中水深为h（水的密度为$\\rho 0$）。下列说法正确的是（ ）\n[图]\nA. 木球的密度为[图]$\\rho 0$\nB. 木球的密度为[图]$\\rho 0$\nC. 剪断细线，待木球静止后水对容器底的压力变化量为T\nD. 剪断细线，待木球静止后水对容器底的压力变化量为[图]T",
+  "answerText": "AD 【解析】解：\n（1）木球浸没时，其受到竖直向上的浮力、竖直向下的重力和绳子的拉力，\n由于木球处于静止状态，受力平衡，根据力的平衡条件可得：\n$F_{\\text{浮}}=G+T=mg+T$，\n木球浸没时，$V_{\\text{排}}=V$木，则根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得：\n$\\rho 0gV$排$=mg+T$，\n由$\\rho =$[图]可得木球的体积：$V_{\\text{木}}=$[图]，\n所以，$\\rho 0\\,\\mathrm{g}\\times$[图]$=mg+T$，\n解得$\\rho _{\\text{木}}=$[图]$\\rho 0$；故A正确，B错误；\n（2）剪断细线，木块漂浮，F浮′$=G=mg$，\n则待木球静止后浮力变化量为：$\\Delta F_{\\text{浮}}=F$浮﹣F浮′$=mg+T$﹣$mg=T$，\n根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{液}}gV$排可得水面下降的高度（容器上部的水面下降）：\n$\\Delta h=$[图]$=$[图]$=$[图]，\n则由$\\Delta p=$[图]可得，水对容器底的压力变化量：\n$\\Delta F=\\Delta pS2=\\rho 0\\,\\mathrm{g}\\Delta hS2=\\rho 0\\,\\mathrm{g}\\times$[图]$S2=$[图]T，故C错误，D正确。\n故选：AD。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.001.png",
+      "local": "images/bd/bd5b1e057bd10e3821ce17d496df10b1114a3547.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.002.png",
+      "local": "images/cb/cb8becf1b67fbff9486af8a8e6bb4ca77b2fa9d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.003.png",
+      "local": "images/dd/ddfebd2d1e877e825614975bf81182ae06183ec8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_ST/SYS201904161024451807918088_ST.004.png",
+      "local": "images/5d/5d34261099e312f388a572dd6cb325567b533a3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.001.png",
+      "local": "images/8f/8fb8d7c59627ff5f6905cb25e9e7a87479b3ded2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.002.png",
+      "local": "images/6f/6f82e5e321a72bd614050c3a962022558e2f3b08.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.003.png",
+      "local": "images/50/50505654ec52e6557584da2d8104228a6b80da32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.004.png",
+      "local": "images/ef/efa8fde09c7a77cd68c0a0cbc500257f9aaf89eb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.005.png",
+      "local": "images/5e/5eb853a2c747e531438c610b5d7980b3c96ff904.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.006.png",
+      "local": "images/b8/b83fdabba937b2823e2f209cd080a6d4e684599a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.007.png",
+      "local": "images/6a/6a22c393d1836ea5d31fb310ed76e918af53b2c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/8289182f/SYS201904161024451807918088_DA/SYS201904161024451807918088_DA.008.png",
+      "local": "images/f4/f4f5a2a48149ae6bba8ebd403bfcee1839568c43.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d655e52f64e0547fa792f909ad70156b",
+  "textHash": "28ce31f19318c3e4217b",
+  "crawledAt": "2026-12-12T09:12:31.554Z"
+}

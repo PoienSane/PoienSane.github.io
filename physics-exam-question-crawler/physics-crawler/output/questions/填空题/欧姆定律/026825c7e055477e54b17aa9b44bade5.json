@@ -1,0 +1,33 @@
+{
+  "id": "026825c7e055477e54b17aa9b44bade5",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201511/166/7263aad5.png\">如图所示是一电阻定律演示器，EF为铁丝，AD为一根镍铬合金丝，其中$AB=BC=CD$，将A、D两点接入电路中的M、N两点时，$R_{MN}$电阻为$9\\,\\mathrm{\\Omega }$，则将A接M，C接N时，接入电阻$R_{MN}$为$6\\,\\mathrm{\\Omega }$，将AC接M，BD接N时，接入电阻$R_{MN}$为$1\\,\\mathrm{\\Omega }$",
+  "options": [],
+  "answer": "<b>分析</b> 已知AB、BC、CD三段的总电阻，求出AB、BC、CD三段的电阻，将A接M，C接N时，接入电路的电阻是AB和BC串联的总电阻；将AC接M，BD接N时，接入电路的电阻是AB、BC、CD并联的总电阻，根据n个阻值相同的电阻R串联后的总电阻$R_{\\text{串}}=nR$，n个阻值相同的电阻R并联后的总电阻$R_{\\text{并}}=\\frac{1}{n}$R求解．</p><p><b>解答</b> 解：<br>由图可知AD的总电阻为$R=9\\,\\mathrm{\\Omega }$，<br>因为电阻丝$AB=BC=CD$，且串联和横截面积相同，<br>所以$R_{AB}=R_{BC}=R_{CD}=\\frac{1}{3}$R=$\\frac{1}{3}\\times 9\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$，<br>若将A接M，C接N时，接入电路的电阻是AB和BC串联的总电阻，此时接入电阻$R_{1}=R_{AB}+R_{BC}=3\\,\\mathrm{\\Omega }+3\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$；<br>若将AC接M，BD接N时，接入电路的电阻是AB、BC、CD并联的总电阻，此时接入电阻$R_{2}=\\frac{1}{3}\\times 3\\,\\mathrm{\\Omega }=1\\,\\mathrm{\\Omega }$．<br>故答案为：6；1．</p><p><b>点评</b> 本题考查了电阻的串并联，串联电阻相当于增加了电阻的长度，所以电阻越串越大，并联电阻相等于横截面积增大，所以电阻越并越小．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．[图]如图所示是一电阻定律演示器，EF为铁丝，AD为一根镍铬合金丝，其中$AB=BC=CD$，将A、D两点接入电路中的M、N两点时，$R_{MN}$电阻为$9\\,\\mathrm{\\Omega }$，则将A接M，C接N时，接入电阻$R_{MN}$为$6\\,\\mathrm{\\Omega }$，将AC接M，BD接N时，接入电阻$R_{MN}$为$1\\,\\mathrm{\\Omega }$",
+  "answerText": "分析 已知AB、BC、CD三段的总电阻，求出AB、BC、CD三段的电阻，将A接M，C接N时，接入电路的电阻是AB和BC串联的总电阻；将AC接M，BD接N时，接入电路的电阻是AB、BC、CD并联的总电阻，根据n个阻值相同的电阻R串联后的总电阻$R_{\\text{串}}=nR$，n个阻值相同的电阻R并联后的总电阻$R_{\\text{并}}=\\frac{1}{n}$R求解．\n解答 解：\n由图可知AD的总电阻为$R=9\\,\\mathrm{\\Omega }$，\n因为电阻丝$AB=BC=CD$，且串联和横截面积相同，\n所以$R_{AB}=R_{BC}=R_{CD}=\\frac{1}{3}$R=$\\frac{1}{3}\\times 9\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$，\n若将A接M，C接N时，接入电路的电阻是AB和BC串联的总电阻，此时接入电阻$R_{1}=R_{AB}+R_{BC}=3\\,\\mathrm{\\Omega }+3\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$；\n若将AC接M，BD接N时，接入电路的电阻是AB、BC、CD并联的总电阻，此时接入电阻$R_{2}=\\frac{1}{3}\\times 3\\,\\mathrm{\\Omega }=1\\,\\mathrm{\\Omega }$．\n故答案为：6；1．\n点评 本题考查了电阻的串并联，串联电阻相当于增加了电阻的长度，所以电阻越串越大，并联电阻相等于横截面积增大，所以电阻越并越小．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201511/166/7263aad5.png",
+      "local": "images/5c/5c8938364f680a9148fb235c27d6bc85919cfd67.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_026825c7e055477e54b17aa9b44bade5",
+  "textHash": "b5895dc98aef2e2941ca",
+  "crawledAt": "2026-12-12T09:48:45.314Z"
+}

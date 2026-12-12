@@ -1,0 +1,49 @@
+{
+  "id": "0d69fe5739f6efaec66483972fc5c3a1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010年中考物理模拟试卷（11）（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "以“低碳世博”为理念的上海世博园区，有很多新能源汽车在示范运行，其中包括120辆纯电动客车，实现了公共交通的零排放．下表是某纯电动汽车与燃油汽车进行测试时的部分数据：请根据上表提供的有关数据计算：<table><tbody><tr><td> </td><td>纯电动汽车</td><td>燃油汽车</td></tr><tr><td>能源种类</td><td>电能</td><td>汽油<br>（$q_{\\text{汽油}}=4.5\\times 10^{7}\\,\\mathrm{J/kg}$，<br>$\\rho _{\\text{汽油}}=0.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$）</td></tr><tr><td>牵引力</td><td>$600\\,\\mathrm{N}$</td><td>$600\\,\\mathrm{N}$ </td></tr><tr><td>每百公里能耗</td><td>$20\\,\\mathrm{kW}$?h</td><td>$8\\,\\mathrm{L}$ </td></tr><tr><td>单位能耗价格</td><td>1.0元/kW?h</td><td> 6.5元/L</td></tr><tr><td>二氧化碳排放量</td><td></td><td>每消耗$1\\,\\mathrm{kg}$汽油排放$2.2\\,\\mathrm{kg}$二氧化碳</td></tr></tbody></table>（1）电动汽车行驶$100\\,\\mathrm{km}$比燃油汽车节约多少费用？<br>（2）燃油汽车每行驶$100\\,\\mathrm{km}$向空气排放多少千克的二氧化碳？<br>（3）电动汽车和燃油汽车的能量转换效率分别是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据表格所给信息分别求出电动车耗能费用和燃油汽车耗能费用，差值则为节能费用；<br>（2）根据表格所给信息求出燃油汽车100公里耗油的质量，再根据排放二氧化碳的质量与耗油质量的关系即可求出；<br>（3）根据表格所给信息分别读出汽车的牵引力和每百公里的能耗，根据$W=Fs$即可求出有用功，再利用$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/0.png\">即可求出汽车的能力转化效率．<br><em>解答：</em>解：（1）电动汽车耗能费用为1.0元/kW?$h\\times 20\\,\\mathrm{kW}$?$h=20$元，<br>燃油汽车耗能费用为6.5元$/L\\times 8\\,\\mathrm{L}=52$元，<br>电动车节省52元-20元$=32$元；<br>（2）燃油汽车100公里耗油质量$m=\\rho V=0.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 8\\times 10^{-3}\\,\\mathrm{m^{3}}=5.6\\,\\mathrm{kg}$，<br>排放二氧化碳的质量为$2.2\\,\\mathrm{kg}\\times 5.6=12.32\\,\\mathrm{kg}$；<br>（3）两种汽车分别行驶100公里做的有用功<br>$W_{\\text{有}}=Fs=600\\,\\mathrm{N}\\times 10^{5}\\,\\mathrm{m}=6\\times 10^{7}\\,\\mathrm{J}$，<br>电动汽车的能量转换效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/2.png\"><br>燃油汽车的能量转换效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/4.png\"><br>答：（1）电动汽车行驶$100\\,\\mathrm{km}$比燃油汽车节约32元；<br>（2）燃油汽车每行驶$100\\,\\mathrm{km}$向空气排放12.32千克；<br>（3）电动汽车和燃油汽车的能量转换效率分别是83.3%，23.8%．<br><em>点评：</em>本题综合考查密度公式的应用、功的计算公式的应用以及能量利用效率的计算，并且会根据题中所给信息进行相关计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "以“低碳世博”为理念的上海世博园区，有很多新能源汽车在示范运行，其中包括120辆纯电动客车，实现了公共交通的零排放．下表是某纯电动汽车与燃油汽车进行测试时的部分数据：请根据上表提供的有关数据计算： | 纯电动汽车 | 燃油汽车 | \n能源种类 | 电能 | 汽油\n（$q_{\\text{汽油}}=4.5\\times 10^{7}\\,\\mathrm{J/kg}$，\n$\\rho _{\\text{汽油}}=0.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$） | \n牵引力 | $600\\,\\mathrm{N}$ | $600\\,\\mathrm{N}$ | \n每百公里能耗 | $20\\,\\mathrm{kW}$?h | $8\\,\\mathrm{L}$ | \n单位能耗价格 | 1.0元/kW?h | 6.5元/L | \n二氧化碳排放量 | | 每消耗$1\\,\\mathrm{kg}$汽油排放$2.2\\,\\mathrm{kg}$二氧化碳 | \n（1）电动汽车行驶$100\\,\\mathrm{km}$比燃油汽车节约多少费用？\n（2）燃油汽车每行驶$100\\,\\mathrm{km}$向空气排放多少千克的二氧化碳？\n（3）电动汽车和燃油汽车的能量转换效率分别是多少？",
+  "answerText": "分析：（1）根据表格所给信息分别求出电动车耗能费用和燃油汽车耗能费用，差值则为节能费用；\n（2）根据表格所给信息求出燃油汽车100公里耗油的质量，再根据排放二氧化碳的质量与耗油质量的关系即可求出；\n（3）根据表格所给信息分别读出汽车的牵引力和每百公里的能耗，根据$W=Fs$即可求出有用功，再利用$\\eta =$[图]即可求出汽车的能力转化效率．\n解答：解：（1）电动汽车耗能费用为1.0元/kW?$h\\times 20\\,\\mathrm{kW}$?$h=20$元，\n燃油汽车耗能费用为6.5元$/L\\times 8\\,\\mathrm{L}=52$元，\n电动车节省52元-20元$=32$元；\n（2）燃油汽车100公里耗油质量$m=\\rho V=0.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 8\\times 10^{-3}\\,\\mathrm{m^{3}}=5.6\\,\\mathrm{kg}$，\n排放二氧化碳的质量为$2.2\\,\\mathrm{kg}\\times 5.6=12.32\\,\\mathrm{kg}$；\n（3）两种汽车分别行驶100公里做的有用功\n$W_{\\text{有}}=Fs=600\\,\\mathrm{N}\\times 10^{5}\\,\\mathrm{m}=6\\times 10^{7}\\,\\mathrm{J}$，\n电动汽车的能量转换效率$\\eta =$[图]$=$[图]\n燃油汽车的能量转换效率$\\eta =$[图]$=$[图]\n答：（1）电动汽车行驶$100\\,\\mathrm{km}$比燃油汽车节约32元；\n（2）燃油汽车每行驶$100\\,\\mathrm{km}$向空气排放12.32千克；\n（3）电动汽车和燃油汽车的能量转换效率分别是83.3%，23.8%．\n点评：本题综合考查密度公式的应用、功的计算公式的应用以及能量利用效率的计算，并且会根据题中所给信息进行相关计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/0.png",
+      "local": "images/04/044b8dd5a9417bf435826b6f5f361e91eb6d9bc6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/1.png",
+      "local": "images/de/de6e7c46de4714d038aedab542c7a45c9b53ad21.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/2.png",
+      "local": "images/4a/4a2b95037d4e72eed83abc5714097149098c5935.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/3.png",
+      "local": "images/95/9537679758d7d05bca03303777842f71e09bf04c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409071917159369/SYS201310240907191715936028_DA/4.png",
+      "local": "images/c6/c6bc2e1064840283d0cd409178174bde9504bee4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0d69fe5739f6efaec66483972fc5c3a1",
+  "textHash": "242bf1506b690310f733",
+  "crawledAt": "2026-12-12T09:32:49.598Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cfa38e117ad4b41fb95544c0280a4af7",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在图1所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为5欧，滑动变阻器上标有“$20\\,\\mathrm{\\Omega }$ 2Α”字样．现有电压为6伏的电源一个，表盘如图2（a）、（b）所示的电流表、电压表各一个．<br>①若在AB间接入电源，CD间接入电压表，闭合电键后，电压表示数为2伏，求通过电阻$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$和此时变阻器$\\mathrm{R_{2}}$连入电路的阻值．<br>②请选择一个电表，将电源和选择的电表接入AB、CD间，要求移动变阻器的滑片P时通过变阻器的电流变化量$\\Delta I$最大．<br>（a）写出选择的电表及电表接入的位置．<br>（b）求出通过变阻器的电流变化量的最大值$\\Delta I_{\\text{最大}}$．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201401/156/5a38637c.png\"></p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）若在AB间接入电源，CD间接入电压表时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，根据串联电路的电流特点和欧姆定律求出电路中的电流，再根据串联电路的电压特点求出滑动变阻器两端的电压，利用欧姆定律求出滑动变阻器接入电路中的电阻；<br>（2）（a）由滑动变阻器的铭牌可知，允许通过的最大电路为$2\\,\\mathrm{A}$，而$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联时的最大电流达不到$2\\,\\mathrm{A}$；故只能是滑动变阻器直接接入电路中时通过变阻器的电流变化量最大，据此判断电表的类型和位置；<br>（b）知道通过滑动变阻器的最大电流，然后根据欧姆定律求出滑动变阻器接入电路中最大阻值时的电流，即可得出答案．</p><p><em>解答：</em>解：①若在AB间接入电源，CD间接入电压表时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，<br>∵串联电路中各处的电流相等，<br>∴根据欧姆定律可得，电路中的电流：<br>$I_{1}=$<table><tbody><tr><td>U1</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.4\\,\\mathrm{A}$，<br>∵串联电路中总电压等于各分电压之和，<br>∴滑动变阻器两端的电压：<br>$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，<br>则滑动变阻器接入电路中的电阻：<br>$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I1</td></tr></tbody></table>$=$<table><tbody><tr><td>$4\\,\\mathrm{V}$</td></tr><tr><td>$0.4\\,\\mathrm{A}$</td></tr></tbody></table>$=10\\,\\mathrm{\\Omega }$；<br>②（a）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联时，当滑动变阻器接入电路中的电阻为0时，电路中的电流最大，<br>∵$I_{max}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$5\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=1.2\\,\\mathrm{A}$，<br>∵滑动变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，<br>∴要使滑动变阻器通过的电流变化最大，则滑动变阻器应直接接入电路中，<br>∵并联电路中各支路独立工作、互不影响，<br>∴AB间接电流表、CD间接电源或CD接电流表、AB接电源，<br>滑动变阻器接入电路中的电阻最大时通过滑动变阻器的电流最小，<br>则$I_{min}=$<table><tbody><tr><td>U</td></tr><tr><td>R2max</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$20\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.3\\,\\mathrm{A}$，<br>∴通过变阻器的电流变化量的最大值：<br>$\\Delta I_{\\text{最大}}=2\\,\\mathrm{A}-0.3\\,\\mathrm{A}=1.7\\,\\mathrm{A}$．<br>答：①通过电阻$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$，此时变阻器$\\mathrm{R_{2}}$连入电路的阻值为$10\\,\\mathrm{\\Omega }$；<br>②（a）AB间接电流表、CD间接电源或CD接电流表、AB接电源；<br>（b）通过变阻器的电流变化量的最大值$\\Delta I_{\\text{最大}}$为$1.7\\,\\mathrm{A}$．</p><p><em>点评：</em>本题考查了串并联电路的特点和欧姆定律的应用，判断出通过滑动变阻器通过电流变化最大时电表的类型和位置是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在图1所示的电路中，电阻$\\mathrm{R_{1}}$的阻值为5欧，滑动变阻器上标有“$20\\,\\mathrm{\\Omega }$ 2Α”字样．现有电压为6伏的电源一个，表盘如图2（a）、（b）所示的电流表、电压表各一个．\n①若在AB间接入电源，CD间接入电压表，闭合电键后，电压表示数为2伏，求通过电阻$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$和此时变阻器$\\mathrm{R_{2}}$连入电路的阻值．\n②请选择一个电表，将电源和选择的电表接入AB、CD间，要求移动变阻器的滑片P时通过变阻器的电流变化量$\\Delta I$最大．\n（a）写出选择的电表及电表接入的位置．\n（b）求出通过变阻器的电流变化量的最大值$\\Delta I_{\\text{最大}}$．\n[图]",
+  "answerText": "分析：（1）若在AB间接入电源，CD间接入电压表时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，根据串联电路的电流特点和欧姆定律求出电路中的电流，再根据串联电路的电压特点求出滑动变阻器两端的电压，利用欧姆定律求出滑动变阻器接入电路中的电阻；\n（2）（a）由滑动变阻器的铭牌可知，允许通过的最大电路为$2\\,\\mathrm{A}$，而$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联时的最大电流达不到$2\\,\\mathrm{A}$；故只能是滑动变阻器直接接入电路中时通过变阻器的电流变化量最大，据此判断电表的类型和位置；\n（b）知道通过滑动变阻器的最大电流，然后根据欧姆定律求出滑动变阻器接入电路中最大阻值时的电流，即可得出答案．\n解答：解：①若在AB间接入电源，CD间接入电压表时，$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联，电压表测$\\mathrm{R_{1}}$两端的电压，\n∵串联电路中各处的电流相等，\n∴根据欧姆定律可得，电路中的电流：\n$I_{1}=$U1 | \nR1 | \n$=$$2\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }$ | \n$=0.4\\,\\mathrm{A}$，\n∵串联电路中总电压等于各分电压之和，\n∴滑动变阻器两端的电压：\n$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$，\n则滑动变阻器接入电路中的电阻：\n$R_{2}=$U2 | \nI1 | \n$=$$4\\,\\mathrm{V}$ | \n$0.4\\,\\mathrm{A}$ | \n$=10\\,\\mathrm{\\Omega }$；\n②（a）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$串联时，当滑动变阻器接入电路中的电阻为0时，电路中的电流最大，\n∵$I_{max}=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$5\\,\\mathrm{\\Omega }$ | \n$=1.2\\,\\mathrm{A}$，\n∵滑动变阻器允许通过的最大电流为$2\\,\\mathrm{A}$，\n∴要使滑动变阻器通过的电流变化最大，则滑动变阻器应直接接入电路中，\n∵并联电路中各支路独立工作、互不影响，\n∴AB间接电流表、CD间接电源或CD接电流表、AB接电源，\n滑动变阻器接入电路中的电阻最大时通过滑动变阻器的电流最小，\n则$I_{min}=$U | \nR2max | \n$=$$6\\,\\mathrm{V}$ | \n$20\\,\\mathrm{\\Omega }$ | \n$=0.3\\,\\mathrm{A}$，\n∴通过变阻器的电流变化量的最大值：\n$\\Delta I_{\\text{最大}}=2\\,\\mathrm{A}-0.3\\,\\mathrm{A}=1.7\\,\\mathrm{A}$．\n答：①通过电阻$\\mathrm{R_{1}}$的电流为$0.4\\,\\mathrm{A}$，此时变阻器$\\mathrm{R_{2}}$连入电路的阻值为$10\\,\\mathrm{\\Omega }$；\n②（a）AB间接电流表、CD间接电源或CD接电流表、AB接电源；\n（b）通过变阻器的电流变化量的最大值$\\Delta I_{\\text{最大}}$为$1.7\\,\\mathrm{A}$．\n点评：本题考查了串并联电路的特点和欧姆定律的应用，判断出通过滑动变阻器通过电流变化最大时电表的类型和位置是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201401/156/5a38637c.png",
+      "local": "images/41/41add3951e903f3daa6e1be0e7516b1ab2c158fe.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 48,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cfa38e117ad4b41fb95544c0280a4af7",
+  "textHash": "4f32804ecee882fb04d8",
+  "crawledAt": "2026-12-12T09:00:23.098Z"
+}

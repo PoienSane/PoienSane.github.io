@@ -1,0 +1,45 @@
+{
+  "id": "b5df3417f26a58b0db50707830a9ad59",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图11是一圆柱形容器放在水平地面上，其底面积为$200\\,\\mathrm{cm^{2}}$（容器的厚度忽略不计），内有$25\\,\\mathrm{cm}$高的水。求：（$g=10\\,\\mathrm{N/kg}$）</p><p>（1）水对容器底的压强是多大？</p><p>（2）若在水中放入一边长为$0.1\\,\\mathrm{m}$的正方形物块，使得容器对水平桌面的压强增加了$300\\,\\mathrm{Pa}$，则该物块的质量为多大？</p><p>（3）该物块的密度是多少？</p><table><tbody><tr><td></td></tr><tr><td><img src=\"https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image020.jpg\" width=\"266\" height=\"78\"></td><td><table><tbody><tr><td><p>图11</p></td></tr></tbody></table> </td></tr></tbody></table>",
+  "options": [],
+  "answer": "（1）<img src=\"https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image003.gif\" width=\"2\" height=\"2\" class=\"math-img\">对容器底的压强是$_{}$",
+  "analysis": "<p>（2）由$P=F$<img src=\"https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image003.gif\" width=\"2\" height=\"2\" class=\"math-img\">/S可知，增加的压强是由物块重力产生的，即$\\Delta p=mg/s$ </p> <p>则有$m=\\Delta ps/g=300\\times 200\\times 10^{-4}/10$ kg $=0.6\\,\\mathrm{kg}$ </p> <p>（3）该物块的密度$_{}$ </p> <p>（其他方法正确也可得分）</p>",
+  "answerIsImage": false,
+  "stemText": "如图11是一圆柱形容器放在水平地面上，其底面积为$200\\,\\mathrm{cm^{2}}$（容器的厚度忽略不计），内有$25\\,\\mathrm{cm}$高的水。求：（$g=10\\,\\mathrm{N/kg}$）\n（1）水对容器底的压强是多大？\n（2）若在水中放入一边长为$0.1\\,\\mathrm{m}$的正方形物块，使得容器对水平桌面的压强增加了$300\\,\\mathrm{Pa}$，则该物块的质量为多大？\n（3）该物块的密度是多少？\n | \n[图] | 图11\n | \n |",
+  "answerText": "（1）[图]对容器底的压强是$_{}$ （2）由$P=F$[图]/S可知，增加的压强是由物块重力产生的，即$\\Delta p=mg/s$ \n 则有$m=\\Delta ps/g=300\\times 200\\times 10^{-4}/10$ kg $=0.6\\,\\mathrm{kg}$ \n （3）该物块的密度$_{}$ \n （其他方法正确也可得分）",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image020.jpg",
+      "local": "images/4d/4d25fa6c9c90aa2f1c3f50cf102f70e883eb371b.jpg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image003.gif",
+      "local": "images/de/decac6750a5ae7abfbe32aa332b0b3eb0b1b3085.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image023.gif",
+      "local": "images/a0/a0de85fe3183a62491d14ec33823e67005d5e09f.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2013/04/17/19/2013041719144881902228.files/image024.gif",
+      "local": "images/33/33ed9e483fc68beb438020e6e9e6f87511379e1d.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b5df3417f26a58b0db50707830a9ad59",
+  "textHash": "7ce1eaa64727f353e72c",
+  "crawledAt": "2026-12-12T09:46:33.667Z"
+}

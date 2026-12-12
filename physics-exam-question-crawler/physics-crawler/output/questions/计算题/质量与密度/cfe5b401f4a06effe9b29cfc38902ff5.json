@@ -1,0 +1,33 @@
+{
+  "id": "cfe5b401f4a06effe9b29cfc38902ff5",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/46/b24fb860.png\">如图，一个石块重$5\\,\\mathrm{N}$，把石块挂在弹簧测力计下端，将其浸没在水中，此时弹簧测力计的示数为$2\\,\\mathrm{N}$，则该石块受到液体的浮力为$33\\,\\mathrm{N}$．由此可知，此石块密度为$1.7\\times 10^{3}1.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．（$g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）物体所受浮力等于石块的重力减去石块在液体中测力计的示数；<br>（2）知道石块重，利用重力公式求石块的质量；利用称重法求石块受到的浮力，从而求排开水的体积（石块的体积），再利用密度公式求石块的密度；</p><p><em>解答：</em>解：∵$G=mg$，<br>∴石块的质量m=<table><tbody><tr><td>G</td></tr><tr><td>g</td></tr></tbody></table>$=$<table><tbody><tr><td>$5\\,\\mathrm{N}$</td></tr><tr><td>$10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=0.5\\,\\mathrm{kg}$；<br>所受浮力$F_{\\text{浮}}=G-F$′$=5\\,\\mathrm{N}-2\\,\\mathrm{N}=3\\,\\mathrm{N}$；<br>∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$；<br>∴石块的体积：$V=V_{\\text{排}}=$<table><tbody><tr><td>F浮</td></tr><tr><td>$\\rho _{\\text{水}}\\,\\mathrm{g}$</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{N}$</td></tr><tr><td>$1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$</td></tr></tbody></table>$=3\\times 10^{-4}\\,\\mathrm{m^{3}}$；<br>石块的密度：$\\rho _{\\text{石}}=$<table><tbody><tr><td>m</td></tr><tr><td>V</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.5\\,\\mathrm{kg}$</td></tr><tr><td>$3\\times 10-4\\,\\mathrm{m}3$</td></tr></tbody></table>$\\approx 1.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；<br>故答案为：3；$1.7\\times 10^{3}$．</p><p><em>点评：</em>本题考查了学生对密度公式、重力公式、称重法测浮力的了解与掌握，物体所受浮力等于它排开液体所受的重力，等于物体在空气中的重力减去在液体中测力计所测的示数，知识点多、综合性强，属于难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，一个石块重$5\\,\\mathrm{N}$，把石块挂在弹簧测力计下端，将其浸没在水中，此时弹簧测力计的示数为$2\\,\\mathrm{N}$，则该石块受到液体的浮力为$33\\,\\mathrm{N}$．由此可知，此石块密度为$1.7\\times 10^{3}1.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$．（$g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "分析：（1）物体所受浮力等于石块的重力减去石块在液体中测力计的示数；\n（2）知道石块重，利用重力公式求石块的质量；利用称重法求石块受到的浮力，从而求排开水的体积（石块的体积），再利用密度公式求石块的密度；\n解答：解：∵$G=mg$，\n∴石块的质量m=G | \ng | \n$=$$5\\,\\mathrm{N}$ | \n$10\\,\\mathrm{N/kg}$ | \n$=0.5\\,\\mathrm{kg}$；\n所受浮力$F_{\\text{浮}}=G-F$′$=5\\,\\mathrm{N}-2\\,\\mathrm{N}=3\\,\\mathrm{N}$；\n∵$F_{\\text{浮}}=\\rho _{\\text{水}}gV_{\\text{排}}$；\n∴石块的体积：$V=V_{\\text{排}}=$F浮 | \n$\\rho _{\\text{水}}\\,\\mathrm{g}$ | \n$=$$3\\,\\mathrm{N}$ | \n$1\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}$ | \n$=3\\times 10^{-4}\\,\\mathrm{m^{3}}$；\n石块的密度：$\\rho _{\\text{石}}=$m | \nV | \n$=$$0.5\\,\\mathrm{kg}$ | \n$3\\times 10-4\\,\\mathrm{m}3$ | \n$\\approx 1.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$；\n故答案为：3；$1.7\\times 10^{3}$．\n点评：本题考查了学生对密度公式、重力公式、称重法测浮力的了解与掌握，物体所受浮力等于它排开液体所受的重力，等于物体在空气中的重力减去在液体中测力计所测的示数，知识点多、综合性强，属于难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/46/b24fb860.png",
+      "local": "images/60/604869523fb69433022031573907af0548e22a40.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_cfe5b401f4a06effe9b29cfc38902ff5",
+  "textHash": "93b8f6c98e5cccc91395",
+  "crawledAt": "2026-12-12T08:43:53.371Z"
+}

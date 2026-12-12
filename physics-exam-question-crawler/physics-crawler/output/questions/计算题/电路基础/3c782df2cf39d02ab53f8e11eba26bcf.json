@@ -1,0 +1,33 @@
+{
+  "id": "3c782df2cf39d02ab53f8e11eba26bcf",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "20．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201706/130/1df7b38c.png\">如图所示，定值电阻$R_{0}=10\\,\\mathrm{\\Omega }$，滑动变阻器R的最大阻值为$20\\,\\mathrm{\\Omega }$，灯泡L上标有“$3\\,\\mathrm{V}$ $0.6\\,\\mathrm{W}$”的字样．只闭合开关S、$\\mathrm{S_{1}}$，并把R的滑片移到最右端，电流表的示数为$0.1\\,\\mathrm{A}$．<br>（1）电源电压为多少？<br>（2）若三个开关都闭合，R的滑片移到最左端，此时电路的总功率为多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）闭合S和$\\mathrm{S_{1}}$，定值电阻$\\mathrm{R_{0}}$与滑动变阻器串联，根据电阻的串联和欧姆定律求出电源的电压；<br>（2）若三个开关都闭合，R的滑片移到最左端，灯泡与$\\mathrm{R_{0}}$并联，根据P=$\\frac{{U}^{2}}{R}$求出的功率，由于灯泡正常工作实际功率与额定功率相等，最后即可求出总功率．</p><p><b>解答</b> 解：（1）只闭合开关S、$\\mathrm{S_{1}}$，$\\mathrm{R_{0}}$与滑动变阻器串联，R的滑片移到最右端连入电路的电阻为$20\\,\\mathrm{\\Omega }$，则总电阻：<br>$R=R_{0}+R_{\\text{滑}}=10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，<br>由I=$\\frac{U}{R}$可得，电源的电压：<br>$U=IR=0.1\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；<br>（2）若三个开关都闭合，R的滑片移到最左端连入电路的电阻为$0\\,\\mathrm{\\Omega }$，所以灯泡与$\\mathrm{R_{0}}$并联；<br>则：$P_{0}=\\frac{{U}^{2}}{{R}_{0}}=\\frac{（3V）^{2}}{10Ω}=0.9\\,\\mathrm{W}$，<br>灯泡两端的电压$U_{L}=U=3\\,\\mathrm{V}$，与额定电压$3\\,\\mathrm{V}$相等，则灯泡正常发光；<br>$P_{L}=P_{\\text{额}}=0.6\\,\\mathrm{W}$，<br>所以总功率$P=P_{0}+P_{L}=0.9\\,\\mathrm{W}+0.6\\,\\mathrm{W}=1.5\\,\\mathrm{W}$．<br>答：（1）电源电压为$3\\,\\mathrm{V}$；<br>（2）若三个开关都闭合，R的滑片移到最左端，此时电路的总功率为$1.5\\,\\mathrm{W}$．</p><p><b>点评</b> 本题考查了串并联电路的特点和欧姆定律、电功率公式的灵活运用，要注意灯泡正常发光时的电压和额定电压相等．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "20．[图]如图所示，定值电阻$R_{0}=10\\,\\mathrm{\\Omega }$，滑动变阻器R的最大阻值为$20\\,\\mathrm{\\Omega }$，灯泡L上标有“$3\\,\\mathrm{V}$ $0.6\\,\\mathrm{W}$”的字样．只闭合开关S、$\\mathrm{S_{1}}$，并把R的滑片移到最右端，电流表的示数为$0.1\\,\\mathrm{A}$．\n（1）电源电压为多少？\n（2）若三个开关都闭合，R的滑片移到最左端，此时电路的总功率为多少？",
+  "answerText": "分析 （1）闭合S和$\\mathrm{S_{1}}$，定值电阻$\\mathrm{R_{0}}$与滑动变阻器串联，根据电阻的串联和欧姆定律求出电源的电压；\n（2）若三个开关都闭合，R的滑片移到最左端，灯泡与$\\mathrm{R_{0}}$并联，根据P=$\\frac{{U}^{2}}{R}$求出的功率，由于灯泡正常工作实际功率与额定功率相等，最后即可求出总功率．\n解答 解：（1）只闭合开关S、$\\mathrm{S_{1}}$，$\\mathrm{R_{0}}$与滑动变阻器串联，R的滑片移到最右端连入电路的电阻为$20\\,\\mathrm{\\Omega }$，则总电阻：\n$R=R_{0}+R_{\\text{滑}}=10\\,\\mathrm{\\Omega }+20\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$，\n由I=$\\frac{U}{R}$可得，电源的电压：\n$U=IR=0.1\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$；\n（2）若三个开关都闭合，R的滑片移到最左端连入电路的电阻为$0\\,\\mathrm{\\Omega }$，所以灯泡与$\\mathrm{R_{0}}$并联；\n则：$P_{0}=\\frac{{U}^{2}}{{R}_{0}}=\\frac{（3V）^{2}}{10Ω}=0.9\\,\\mathrm{W}$，\n灯泡两端的电压$U_{L}=U=3\\,\\mathrm{V}$，与额定电压$3\\,\\mathrm{V}$相等，则灯泡正常发光；\n$P_{L}=P_{\\text{额}}=0.6\\,\\mathrm{W}$，\n所以总功率$P=P_{0}+P_{L}=0.9\\,\\mathrm{W}+0.6\\,\\mathrm{W}=1.5\\,\\mathrm{W}$．\n答：（1）电源电压为$3\\,\\mathrm{V}$；\n（2）若三个开关都闭合，R的滑片移到最左端，此时电路的总功率为$1.5\\,\\mathrm{W}$．\n点评 本题考查了串并联电路的特点和欧姆定律、电功率公式的灵活运用，要注意灯泡正常发光时的电压和额定电压相等．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201706/130/1df7b38c.png",
+      "local": "images/74/742f705ee9a46aaa3c43cf0cb630ccd617480da2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3c782df2cf39d02ab53f8e11eba26bcf",
+  "textHash": "9f673215d588bb57789f",
+  "crawledAt": "2026-12-12T09:01:01.475Z"
+}

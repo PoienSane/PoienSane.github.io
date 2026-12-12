@@ -1,0 +1,54 @@
+{
+  "id": "7ccf712b9d41430ae83c50f3aeb0b4ff",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bff41cb47.png\">如图所示，滑轮组的下面挂一重$1200\\,\\mathrm{N}$的木箱A，当拉力F增大到$300\\,\\mathrm{N}$时，木箱仍静止在水平地面上，不计滑轮重，此时地面对木箱的支持力是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$1500\\,\\mathrm{N}$"
+    },
+    {
+      "label": "B",
+      "html": "$900\\,\\mathrm{N}$"
+    },
+    {
+      "label": "C",
+      "html": "$600\\,\\mathrm{N}$"
+    },
+    {
+      "label": "D",
+      "html": "$300\\,\\mathrm{N}$"
+    }
+  ],
+  "answer": "D",
+  "analysis": "分析：由图知，使用滑轮组承担物重的绳子股数$n=3$，不计动滑轮重、绳重和摩擦，则F=<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">$F_{\\text{拉}}$，据此求出滑轮组对A的拉力$F_{\\text{拉}}$，而物体A静止，受到的重力等于支持力加上拉力，据此求出地面对木箱的支持力．<br>解答：由图知，$n=3$，则F=<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">$F_{\\text{拉}}$，<br>∴木箱受到的拉力：<br>$F_{\\text{拉}}=3\\,\\mathrm{F}=3\\times 300\\,\\mathrm{N}=900\\,\\mathrm{N}$，<br>∵木箱静止，<br>∴$G=F_{\\text{支}}+F_{\\text{拉}}$，<br>∴地面对木箱的支持力：<br>$F_{\\text{支}}=G-F_{\\text{拉}}=1200\\,\\mathrm{N}-900\\,\\mathrm{N}=300\\,\\mathrm{N}$．<br>故选D．<br>点评：本题考查了使用滑轮组拉力的计算、同一直线上力的合成，属于基础题目，利用好不计动滑轮重、绳重和摩擦F=<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">$F_{\\text{拉}}$是关键．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，滑轮组的下面挂一重$1200\\,\\mathrm{N}$的木箱A，当拉力F增大到$300\\,\\mathrm{N}$时，木箱仍静止在水平地面上，不计滑轮重，此时地面对木箱的支持力是",
+  "answerText": "D 分析：由图知，使用滑轮组承担物重的绳子股数$n=3$，不计动滑轮重、绳重和摩擦，则F=[图]$F_{\\text{拉}}$，据此求出滑轮组对A的拉力$F_{\\text{拉}}$，而物体A静止，受到的重力等于支持力加上拉力，据此求出地面对木箱的支持力．\n解答：由图知，$n=3$，则F=[图]$F_{\\text{拉}}$，\n∴木箱受到的拉力：\n$F_{\\text{拉}}=3\\,\\mathrm{F}=3\\times 300\\,\\mathrm{N}=900\\,\\mathrm{N}$，\n∵木箱静止，\n∴$G=F_{\\text{支}}+F_{\\text{拉}}$，\n∴地面对木箱的支持力：\n$F_{\\text{支}}=G-F_{\\text{拉}}=1200\\,\\mathrm{N}-900\\,\\mathrm{N}=300\\,\\mathrm{N}$．\n故选D．\n点评：本题考查了使用滑轮组拉力的计算、同一直线上力的合成，属于基础题目，利用好不计动滑轮重、绳重和摩擦F=[图]$F_{\\text{拉}}$是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bff41cb47.png",
+      "local": "images/04/045c334d369574cc703572ce397f285e5f8f2063.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7ccf712b9d41430ae83c50f3aeb0b4ff",
+  "textHash": "769b0c7685a0e01a6e85",
+  "crawledAt": "2026-12-12T09:38:11.414Z"
+}

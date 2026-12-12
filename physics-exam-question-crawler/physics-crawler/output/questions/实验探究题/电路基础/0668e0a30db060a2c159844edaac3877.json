@@ -1,0 +1,69 @@
+{
+  "id": "0668e0a30db060a2c159844edaac3877",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年山东省威海市荣成市中考物理模拟试卷（一）（解析版）",
+  "year": "2013",
+  "province": "山东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲所示的是养鸡场的一种电热孵卵器，杨洁同学为该场设计安装了调节温度的旋钮式多档开关，其内部电路简图如图甲所示，两电阻丝阻值$R_{l}=R_{2}=242\\,\\mathrm{\\Omega }$，旋转多档开关的旋钮可以改变a、b、c、d 四个接线之间的连接情况，从而使家用电器达到所需温度．图乙给出了其中的五种连接方式．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_ST/images0.png\"><br>则：（1）图乙中电路连接不正确的是哪一个？（用英文字母表示）并请你说明原因．<br>（2）按图乙电路中那种连接连接方式电热孵卵器的功率最小？试计算该电器正常使用时的最小功率．<br>（3）由于实际情况，需要开启电热孵卵器的高温档，让其工作$1\\,\\mathrm{min}$；若电热孵卵器孵化室内空气质量为$1.3\\,\\mathrm{kg}$，空气的比热容为$1.0\\times 10^{3}\\,\\mathrm{J}/$，电热孵卵器的效率为65%，那么孵化室内空气的温度上升了多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）结合选项的连接方式分析电路图，即可得出电路的连接方式，从而判断电路连接是否正确；<br>（2）根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/0.png\">可知，电压一定时，电路中的电阻最大时电热孵卵器的功率最小，根据电阻的串联和电功率公式求出其大小；<br>（3）当电路中总电阻最小时，电路的电功率最大，根据电阻的并联特点求出总电阻，根据$Q=W=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/1.png\">t求出消耗的电能产生的热量，利用效率公式求出空气吸收的热量，再根据$Q_{\\text{吸}}=cm\\Delta t$求出孵化室内空气的温度上升值．<br><em>解答：</em>解：（1）分析电路可知，A图仅有$\\mathrm{R_{1}}$接入电路，B图两电阻串联，C图两电阻并联，D图为电源短路，E图仅有$\\mathrm{R_{2}}$接入电路，所以电路连接不正确的是D图；<br>（2）由乙图可知，B图中两电阻串联，电路中的总电阻最大，功率最小，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴$P_{min}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/3.png\">$=100\\,\\mathrm{W}$；<br>（3）由乙图可知，C图中两电阻并联，电路中的总电阻最小，功率最大，<br>∵并联电路中总电阻的倒数等于各分电阻倒数之和，<br>∴$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/5.png\">$=121\\,\\mathrm{\\Omega }$，<br>工作$1\\,\\mathrm{min}$消耗的电能产生的热量：<br>$Q=W=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/6.png\">t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/7.png\">$\\times 60\\,\\mathrm{s}=24000\\,\\mathrm{J}$，<br>空气吸收的热量：<br>$Q_{\\text{吸}}=Q\\eta =24000\\,\\mathrm{J}\\times 65\\%=15600\\,\\mathrm{J}$，<br>∵$Q_{\\text{吸}}=cm\\Delta t$，<br>∴孵化室内空气的温度上升值：<br>$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/8.png\">$=12^\\circ\\mathrm{C}$．<br>答：（1）（1）不正确的是D；短路；<br>（2）按图乙电路中B图连接连接方式电热孵卵器的功率最小，该电器正常使用时的最小功率为$100\\,\\mathrm{W}$；<br>（3）开启电热孵卵器的高温档，让其工作$1\\,\\mathrm{min}$，孵化室内空气的温度上升了$12^\\circ\\mathrm{C}$．<br><em>点评：</em>本题考查了电功与热量的综合计算以及电功率公式的应用，关键是公式及其变形的灵活运用，难点是对电路的连接方式的分析，还考查串联电路、并联电路在实际生活中的应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图甲所示的是养鸡场的一种电热孵卵器，杨洁同学为该场设计安装了调节温度的旋钮式多档开关，其内部电路简图如图甲所示，两电阻丝阻值$R_{l}=R_{2}=242\\,\\mathrm{\\Omega }$，旋转多档开关的旋钮可以改变a、b、c、d 四个接线之间的连接情况，从而使家用电器达到所需温度．图乙给出了其中的五种连接方式．\n[图]\n则：（1）图乙中电路连接不正确的是哪一个？（用英文字母表示）并请你说明原因．\n（2）按图乙电路中那种连接连接方式电热孵卵器的功率最小？试计算该电器正常使用时的最小功率．\n（3）由于实际情况，需要开启电热孵卵器的高温档，让其工作$1\\,\\mathrm{min}$；若电热孵卵器孵化室内空气质量为$1.3\\,\\mathrm{kg}$，空气的比热容为$1.0\\times 10^{3}\\,\\mathrm{J}/$，电热孵卵器的效率为65%，那么孵化室内空气的温度上升了多少？",
+  "answerText": "分析：（1）结合选项的连接方式分析电路图，即可得出电路的连接方式，从而判断电路连接是否正确；\n（2）根据P=[图]可知，电压一定时，电路中的电阻最大时电热孵卵器的功率最小，根据电阻的串联和电功率公式求出其大小；\n（3）当电路中总电阻最小时，电路的电功率最大，根据电阻的并联特点求出总电阻，根据$Q=W=$[图]t求出消耗的电能产生的热量，利用效率公式求出空气吸收的热量，再根据$Q_{\\text{吸}}=cm\\Delta t$求出孵化室内空气的温度上升值．\n解答：解：（1）分析电路可知，A图仅有$\\mathrm{R_{1}}$接入电路，B图两电阻串联，C图两电阻并联，D图为电源短路，E图仅有$\\mathrm{R_{2}}$接入电路，所以电路连接不正确的是D图；\n（2）由乙图可知，B图中两电阻串联，电路中的总电阻最大，功率最小，\n∵串联电路中总电阻等于各分电阻之和，\n∴$P_{min}=$[图]$=$[图]$=100\\,\\mathrm{W}$；\n（3）由乙图可知，C图中两电阻并联，电路中的总电阻最小，功率最大，\n∵并联电路中总电阻的倒数等于各分电阻倒数之和，\n∴$R_{\\text{并}}=$[图]$=$[图]$=121\\,\\mathrm{\\Omega }$，\n工作$1\\,\\mathrm{min}$消耗的电能产生的热量：\n$Q=W=$[图]t=[图]$\\times 60\\,\\mathrm{s}=24000\\,\\mathrm{J}$，\n空气吸收的热量：\n$Q_{\\text{吸}}=Q\\eta =24000\\,\\mathrm{J}\\times 65\\%=15600\\,\\mathrm{J}$，\n∵$Q_{\\text{吸}}=cm\\Delta t$，\n∴孵化室内空气的温度上升值：\n$\\Delta t=$[图]$=12^\\circ\\mathrm{C}$．\n答：（1）（1）不正确的是D；短路；\n（2）按图乙电路中B图连接连接方式电热孵卵器的功率最小，该电器正常使用时的最小功率为$100\\,\\mathrm{W}$；\n（3）开启电热孵卵器的高温档，让其工作$1\\,\\mathrm{min}$，孵化室内空气的温度上升了$12^\\circ\\mathrm{C}$．\n点评：本题考查了电功与热量的综合计算以及电功率公式的应用，关键是公式及其变形的灵活运用，难点是对电路的连接方式的分析，还考查串联电路、并联电路在实际生活中的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_ST/images0.png",
+      "local": "images/29/2952dfcbf90a202d281c828e6889f48e67af0ef6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/0.png",
+      "local": "images/0c/0c431a1e4c919c20a80999a51619078c661b2cdf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/1.png",
+      "local": "images/89/89beda44293cbff42ceaae42259b46d944dc8ec7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/2.png",
+      "local": "images/7e/7efbc4be35a70a31e52dae6e9c6ef6c4a2e3329c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/3.png",
+      "local": "images/ac/ac2bde46a84a59d25d9e24821162dee2860ca712.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/4.png",
+      "local": "images/0e/0e1346164424854150453c8ee38703ca66d48a88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/5.png",
+      "local": "images/4c/4c92375ed77678493eb91d44d4beb6b5ee8f6b15.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/6.png",
+      "local": "images/bf/bfe0908494984db56bcee47f3211891885cf219a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/7.png",
+      "local": "images/17/17197c64915c2d1075517d8fd809839f643a7eb4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153358376930330/SYS201310241533583769303024_DA/8.png",
+      "local": "images/36/36e043a8cb931cbbaa29320d2c2435fe3e46780c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0668e0a30db060a2c159844edaac3877",
+  "textHash": "613bf9cf8430131048f9",
+  "crawledAt": "2026-12-12T09:58:55.567Z"
+}

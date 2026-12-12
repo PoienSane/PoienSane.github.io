@@ -1,0 +1,33 @@
+{
+  "id": "9a4e6b4f19df05745230045077abb190",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "19．当开关都闭合时判定下列电路中哪些灯亮，哪些灯不亮．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201602/37/65eca996.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 处处连通的电路为通路；某处断开的电路为断路；电源短路是指电源两极不经过用电器直接连通的电路，据此分析．</p><p><b>解答</b> 解：图1，当开关S闭合后，电流从正极出发经开关、导线回负极，造成电源短路，三灯都不亮；<br>图2当开关S闭合后，电流从正极出发经灯泡$\\mathrm{L_{2}}$、开关S回负极，灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{3}}$被短路，不亮；故只有$\\mathrm{L_{2}}$亮；<br>图3当两个开关都闭合后，电流从正极出发经灯泡$\\mathrm{L_{1}}$、两个开关回负极，$\\mathrm{L_{2}}$被短路，不亮；故只有$\\mathrm{L_{1}}$亮；</p><p><b>点评</b> 分析好开关闭合后电路的连接方式和利用好电路的三种状态是解决本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "19．当开关都闭合时判定下列电路中哪些灯亮，哪些灯不亮．\n[图]",
+  "answerText": "分析 处处连通的电路为通路；某处断开的电路为断路；电源短路是指电源两极不经过用电器直接连通的电路，据此分析．\n解答 解：图1，当开关S闭合后，电流从正极出发经开关、导线回负极，造成电源短路，三灯都不亮；\n图2当开关S闭合后，电流从正极出发经灯泡$\\mathrm{L_{2}}$、开关S回负极，灯泡$\\mathrm{L_{1}}$、$\\mathrm{L_{3}}$被短路，不亮；故只有$\\mathrm{L_{2}}$亮；\n图3当两个开关都闭合后，电流从正极出发经灯泡$\\mathrm{L_{1}}$、两个开关回负极，$\\mathrm{L_{2}}$被短路，不亮；故只有$\\mathrm{L_{1}}$亮；\n点评 分析好开关闭合后电路的连接方式和利用好电路的三种状态是解决本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201602/37/65eca996.png",
+      "local": "images/e4/e479f182c433b74bfd61398aa9d1acfbf5cd32bd.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9a4e6b4f19df05745230045077abb190",
+  "textHash": "2a0ad803dc54056da7fe",
+  "crawledAt": "2026-12-12T09:27:03.983Z"
+}

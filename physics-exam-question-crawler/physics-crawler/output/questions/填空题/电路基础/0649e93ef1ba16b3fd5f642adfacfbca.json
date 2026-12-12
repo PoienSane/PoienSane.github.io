@@ -1,0 +1,53 @@
+{
+  "id": "0649e93ef1ba16b3fd5f642adfacfbca",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>铭牌为“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的某用电器接在$12\\,\\mathrm{V}$的电源上，为了使该用电器正常工作，需<u> </u>联一个<u> </u>$\\Omega$的电阻，该电阻在电路中消耗的电功率为<u> </u>W。</p>",
+  "options": [],
+  "answer": "串 12 3",
+  "analysis": "<p><br>试题分析：要想让小灯泡正常发光，小灯泡两端电压必须为额定电压，因此可利用串联分压来使小灯泡达到额定电压；小灯泡与电阻串联，所以电路中的电流是<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003405661086.png\">,需要串联的电阻阻值为： R=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003405981087.png\"> ,电阻消耗的功率<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340613936.png\"><br>点评：要想让小灯泡正常发光，小灯泡两端电压必须为额定电压，因此可利用串联分压来分析；小灯泡与电阻串联，可利用公式<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340629506.png\">,计算出电路中的电流，再利用公式R=<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340691404.png\">求出电阻的大小，由公式<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340722426.png\">可求出电阻消耗的功率。</p>",
+  "answerIsImage": false,
+  "stemText": "铭牌为“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的某用电器接在$12\\,\\mathrm{V}$的电源上，为了使该用电器正常工作，需 联一个 $\\Omega$的电阻，该电阻在电路中消耗的电功率为 W。",
+  "answerText": "串 12 3 \n试题分析：要想让小灯泡正常发光，小灯泡两端电压必须为额定电压，因此可利用串联分压来使小灯泡达到额定电压；小灯泡与电阻串联，所以电路中的电流是[图],需要串联的电阻阻值为： R=[图] ,电阻消耗的功率[图]\n点评：要想让小灯泡正常发光，小灯泡两端电压必须为额定电压，因此可利用串联分压来分析；小灯泡与电阻串联，可利用公式[图],计算出电路中的电流，再利用公式R=[图]求出电阻的大小，由公式[图]可求出电阻消耗的功率。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003405661086.png",
+      "local": "images/4e/4e9943939ac636f88c7e361f99ce1b83c7d78319.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250003405981087.png",
+      "local": "images/71/7106487b844db2ebe35ac99939714d289d9cabc0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340613936.png",
+      "local": "images/bd/bde1485a0a2dc7b8204a5a3aaa210dc9c5fa42b6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340629506.png",
+      "local": "images/8b/8be1314aa7e105a08badcec8a105702a35523b6d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340691404.png",
+      "local": "images/0e/0efce23d649f2ee1d9ff528c530efd2be66861e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000340722426.png",
+      "local": "images/fd/fdf435876a9ce5b76a9262d5e94f28d4fee0eca1.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0649e93ef1ba16b3fd5f642adfacfbca",
+  "textHash": "c6d5ab9b408cc708abd0",
+  "crawledAt": "2026-12-12T09:52:02.684Z"
+}

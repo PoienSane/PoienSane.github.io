@@ -1,0 +1,89 @@
+{
+  "id": "9fd931dfb153edc45178da994422866f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>科技小组的同学用底面积为$100\\,\\mathrm{cm}2$的长方体泡沫塑料A、三脚架和灯泡等制作了一个航标灯模型，总质量为$450\\,\\mathrm{g}$，如图所示。A底部与重为$1\\,\\mathrm{N}$的浮子B用细绳相连。水位上升时，浮子B下降；水位下降时，浮子B上升。现使航标灯静止时A排开水的质量为$600\\,\\mathrm{g}$。求：（不计绳重和绳与滑轮间的摩擦，g取$10\\,\\mathrm{N/kg}$）</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_ST/SYS201902251003269864193283_ST.001.png\" width=\"143\" height=\"136\"></p><p>（1）泡沫塑料A静止时浸入水中的深度。</p><p>（2）绳子对泡沫塑料A的拉力。</p><p>（3）浮子B的密度。</p>",
+  "options": [],
+  "answer": "（1）$6\\,\\mathrm{cm}$；（2）$1.5\\,\\mathrm{N}$；（3）$0.4\\times 103\\,\\mathrm{kg/m}3$。",
+  "analysis": "【解析】分析：（1）根据<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.001.png\" width=\"43\" height=\"33\" class=\"math-img\">求出泡沫塑料A静止时排开水的体积，进而求出泡沫塑料A静止时浸入水中的深度；</p><p>（2）根据<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.002.png\" width=\"78\" height=\"22\" class=\"math-img\">求出泡沫塑料A受到的浮力，再根据<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.003.png\" width=\"58\" height=\"19\" class=\"math-img\">求出航标灯模型总重力，泡沫塑料A的拉力等于泡沫塑料A受到的浮力减去航标灯模型的总重；</p><p>（3）已知浮子的重，根据<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.003.png\" width=\"58\" height=\"19\" class=\"math-img\">求出其质量，航标灯静止时，浮子B受的浮力（竖直向上）等于竖直向下的重力加上拉力；利用阿基米德原理求浮子B的体积，再根据密度公式求出浮子B的平均密度。</p><p>解答：（1）由<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.001.png\" width=\"43\" height=\"33\" class=\"math-img\">可得，泡沫塑料A静止时排开水的体积：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.004.png\" width=\"210\" height=\"38\">，泡沫塑料A静止时浸入水中的深度：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.005.png\" width=\"167\" height=\"39\">；</p><p>（2）此时泡沫塑料A受到的浮力：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.006.png\" width=\"323\" height=\"22\">；航标灯模型的总重力：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.007.png\" width=\"276\" height=\"22\">，则绳子对泡沫塑料A的拉力：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.008.png\" width=\"252\" height=\"22\">；</p><p>（3）由<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.003.png\" width=\"58\" height=\"19\" class=\"math-img\">得，浮子B的质量：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.009.png\" width=\"183\" height=\"33\">，绳子对B向下的拉力为：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.010.png\" width=\"116\" height=\"22\" class=\"math-img\">，浮子B受到的浮力为：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.011.png\" width=\"268\" height=\"22\">，由<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.012.png\" width=\"103\" height=\"22\" class=\"math-img\">得浮子B的体积为：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.013.png\" width=\"389\" height=\"38\">。浮子B的密度：<img src=\"https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.014.png\" width=\"294\" height=\"38\"> 。</p><p>答：（1）泡沫塑料A静止时浸入水中的深度为$6\\,\\mathrm{cm}$；</p><p>（2）绳子对泡沫塑料A的拉力为$1.5\\,\\mathrm{N}$；</p><p>（3）浮子B的密度为$0.4\\times 103\\,\\mathrm{kg/m}3$。</p>",
+  "answerIsImage": false,
+  "stemText": "科技小组的同学用底面积为$100\\,\\mathrm{cm}2$的长方体泡沫塑料A、三脚架和灯泡等制作了一个航标灯模型，总质量为$450\\,\\mathrm{g}$，如图所示。A底部与重为$1\\,\\mathrm{N}$的浮子B用细绳相连。水位上升时，浮子B下降；水位下降时，浮子B上升。现使航标灯静止时A排开水的质量为$600\\,\\mathrm{g}$。求：（不计绳重和绳与滑轮间的摩擦，g取$10\\,\\mathrm{N/kg}$）\n[图]\n（1）泡沫塑料A静止时浸入水中的深度。\n（2）绳子对泡沫塑料A的拉力。\n（3）浮子B的密度。",
+  "answerText": "（1）$6\\,\\mathrm{cm}$；（2）$1.5\\,\\mathrm{N}$；（3）$0.4\\times 103\\,\\mathrm{kg/m}3$。 【解析】分析：（1）根据[图]求出泡沫塑料A静止时排开水的体积，进而求出泡沫塑料A静止时浸入水中的深度；\n（2）根据[图]求出泡沫塑料A受到的浮力，再根据[图]求出航标灯模型总重力，泡沫塑料A的拉力等于泡沫塑料A受到的浮力减去航标灯模型的总重；\n（3）已知浮子的重，根据[图]求出其质量，航标灯静止时，浮子B受的浮力（竖直向上）等于竖直向下的重力加上拉力；利用阿基米德原理求浮子B的体积，再根据密度公式求出浮子B的平均密度。\n解答：（1）由[图]可得，泡沫塑料A静止时排开水的体积：[图]，泡沫塑料A静止时浸入水中的深度：[图]；\n（2）此时泡沫塑料A受到的浮力：[图]；航标灯模型的总重力：[图]，则绳子对泡沫塑料A的拉力：[图]；\n（3）由[图]得，浮子B的质量：[图]，绳子对B向下的拉力为：[图]，浮子B受到的浮力为：[图]，由[图]得浮子B的体积为：[图]。浮子B的密度：[图] 。\n答：（1）泡沫塑料A静止时浸入水中的深度为$6\\,\\mathrm{cm}$；\n（2）绳子对泡沫塑料A的拉力为$1.5\\,\\mathrm{N}$；\n（3）浮子B的密度为$0.4\\times 103\\,\\mathrm{kg/m}3$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_ST/SYS201902251003269864193283_ST.001.png",
+      "local": "images/8f/8f0074c4cdfa6b7f41f432f5113fdbdfcf09540b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.001.png",
+      "local": "images/6e/6ec27e4ff79eb82ddfc3f71a3336c96e3766645b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.002.png",
+      "local": "images/88/881fc4cdaf7b9696526490f6136863c9d38d1309.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.003.png",
+      "local": "images/69/69bbb2d3f51bef7b3baf9355155127e7e398f20d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.004.png",
+      "local": "images/b4/b481fad4b3f3f4da90041d2057005f42037bfcd9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.005.png",
+      "local": "images/20/2072114f48cadd48a482bfc89bd79efbf456d029.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.006.png",
+      "local": "images/de/de84ff0ec54a5aa2ddb48d2343187d4f2d6b67aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.007.png",
+      "local": "images/1f/1fbb040a5c861a4ab08ace1f308ddeb6b09ef7ce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.008.png",
+      "local": "images/61/61927369637f520c9ca51cd992b862bf9d5a314c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.009.png",
+      "local": "images/8a/8aa1f7eebbf6f60d3970fb0eab07b7578cdfc6c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.010.png",
+      "local": "images/ca/ca65e6b3cb28e71b72f5914c6cf4b0bd95e21322.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.011.png",
+      "local": "images/41/412df705e9ae87d6256a3549de2569a54e313d3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.012.png",
+      "local": "images/cb/cb2a690ebc0165c3497e61a6ae6ab7e77b3ac0dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.013.png",
+      "local": "images/9a/9a035cdc7d3718c16da85c181012248c27acc0c8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/02/25/10/07a70a22/SYS201902251003269864193283_DA/SYS201902251003269864193283_DA.014.png",
+      "local": "images/86/8690f7658cd6704b7bb34ea082176d9362c6cc5e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9fd931dfb153edc45178da994422866f",
+  "textHash": "a8580d5093121309dcbd",
+  "crawledAt": "2026-12-12T09:56:16.572Z"
+}

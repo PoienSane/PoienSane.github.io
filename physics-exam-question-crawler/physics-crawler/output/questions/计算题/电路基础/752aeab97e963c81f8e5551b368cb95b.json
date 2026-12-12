@@ -1,0 +1,41 @@
+{
+  "id": "752aeab97e963c81f8e5551b368cb95b",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "0117    期中题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路中，电源电压若保持不变。$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{3}=6\\,\\mathrm{\\Omega }$。 <br>（1）如果开关$\\mathrm{K_{1}}$、$\\mathrm{K_{2}}$都断开时，电流表示数为$0.6\\,\\mathrm{A}$，那么电源电压多大？ <br>（2）如果开关$\\mathrm{K_{1}}$、$\\mathrm{K_{2}}$都闭合时，电流表示数为$2\\,\\mathrm{A}$，那么$\\mathrm{R_{2}}$的电功率是多大？通电5分钟$\\mathrm{R_{2}}$ 产生的热量为多少？ </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20100920/201009201623378803488.gif\"></p>",
+  "options": [],
+  "answer": "解：<br>（1）$k_{1}$、$k_{2}$断开，$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联， $U=IR=0.6\\,\\mathrm{A}\\times$（$4\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$ 电源电压为$6\\,\\mathrm{V}$。 <br>（2）$k_{1}$、$k_{2}$闭合，$\\mathrm{R_{3}}$被短路，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，$I_{R1}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20100920/20100920162923396991.gif\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20100920/201009201629550991062.gif\">$=1.5\\,\\mathrm{A}$，$I_{R2}=2\\,\\mathrm{A}$－$1.5\\,\\mathrm{A}=0.5\\,\\mathrm{A}$，$P_{R2}=UI_{R2}=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=3\\,\\mathrm{W}$<br>$Q=W=Pt=3\\,\\mathrm{W}\\times 300\\,\\mathrm{s}=900\\,\\mathrm{J}$ <br>答：电源电压为$6\\,\\mathrm{V}$，$k_{1}k_{2}$闭合，$\\mathrm{P_{2}}$电功率为$3\\,\\mathrm{W}$，通电5分钟$\\mathrm{P_{2}}$产生热量为$900\\,\\mathrm{J}$。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，电源电压若保持不变。$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{3}=6\\,\\mathrm{\\Omega }$。 \n（1）如果开关$\\mathrm{K_{1}}$、$\\mathrm{K_{2}}$都断开时，电流表示数为$0.6\\,\\mathrm{A}$，那么电源电压多大？ \n（2）如果开关$\\mathrm{K_{1}}$、$\\mathrm{K_{2}}$都闭合时，电流表示数为$2\\,\\mathrm{A}$，那么$\\mathrm{R_{2}}$的电功率是多大？通电5分钟$\\mathrm{R_{2}}$ 产生的热量为多少？ \n [图]",
+  "answerText": "解：\n（1）$k_{1}$、$k_{2}$断开，$\\mathrm{R_{1}}$、$\\mathrm{R_{3}}$串联， $U=IR=0.6\\,\\mathrm{A}\\times$（$4\\,\\mathrm{\\Omega }+6\\,\\mathrm{\\Omega }$）$=6\\,\\mathrm{V}$ 电源电压为$6\\,\\mathrm{V}$。 \n（2）$k_{1}$、$k_{2}$闭合，$\\mathrm{R_{3}}$被短路，$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$并联，$I_{R1}=$[图]$=$[图]$=1.5\\,\\mathrm{A}$，$I_{R2}=2\\,\\mathrm{A}$－$1.5\\,\\mathrm{A}=0.5\\,\\mathrm{A}$，$P_{R2}=UI_{R2}=6\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=3\\,\\mathrm{W}$\n$Q=W=Pt=3\\,\\mathrm{W}\\times 300\\,\\mathrm{s}=900\\,\\mathrm{J}$ \n答：电源电压为$6\\,\\mathrm{V}$，$k_{1}k_{2}$闭合，$\\mathrm{P_{2}}$电功率为$3\\,\\mathrm{W}$，通电5分钟$\\mathrm{P_{2}}$产生热量为$900\\,\\mathrm{J}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20100920/201009201623378803488.gif",
+      "local": "images/8a/8ad5e2697391eaa609549fab423beb02888315d1.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20100920/20100920162923396991.gif",
+      "local": "images/2d/2d541028f1819cb616aa052e92a53c6cc31cd809.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20100920/201009201629550991062.gif",
+      "local": "images/e6/e607a90b8a1476ecfda880e848815e64fd53ee62.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_752aeab97e963c81f8e5551b368cb95b",
+  "textHash": "544513f2ff31f2667b9f",
+  "crawledAt": "2026-12-12T09:37:00.318Z"
+}

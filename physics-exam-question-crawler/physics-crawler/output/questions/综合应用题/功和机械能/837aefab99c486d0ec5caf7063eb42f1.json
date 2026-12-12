@@ -1,0 +1,69 @@
+{
+  "id": "837aefab99c486d0ec5caf7063eb42f1",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图甲是顺顺家的电饼铛，它的上、下盘可以分别加热，图乙为其内部电路图，R上、R下分别为上盘和下盘的加热电阻．当上、下同时加热时电饼铛正常工作的总功率为$2200\\,\\mathrm{W}$，且上、下盘的加热功率相等． <br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_ST/SYS201702110453080353163073_ST.001.png\" width=\"260\" height=\"105\"><br>（1）当上、下盘同时加热时，电饼铛的工作总电流是多少？<br>（2）下盘加热电阻是多少欧？<br>（3）用这个电饼铛上、下盘同时加热牛肉．若将$0.5\\,\\mathrm{kg}$，$20^\\circ\\mathrm{C}$的牛肉加热至$100^\\circ\\mathrm{C}$，需要多长时间？[不计热损失，c牛肉$=3.3\\times 103\\,\\mathrm{J}$（$kg^\\circ\\mathrm{C}$）]．</p>",
+  "options": [],
+  "answer": "<br>（1）解：根由图可知：电阻R1和R2是并联连接 </p><p>已知当上、下盘同时加热时总功率为$2200\\,\\mathrm{W}$，则根据$P=UI$可知：</p><p>总电流为I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.001.png\" width=\"19\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.002.png\" width=\"43\" height=\"32\" class=\"math-img\"> $=10\\,\\mathrm{A}$</p><p><br>（2）解：已知上、下盘的加热功率相等，则下盘正常工作时的功率P下$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.003.png\" width=\"9\" height=\"32\" class=\"math-img\"> $P_{\\text{总}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.003.png\" width=\"9\" height=\"32\" class=\"math-img\"> $\\times 2200\\,\\mathrm{W}=1100\\,\\mathrm{W}$； </p><p>由P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.004.png\" width=\"16\" height=\"35\" class=\"math-img\"> 得：加热电阻R下$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.005.png\" width=\"19\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.006.png\" width=\"47\" height=\"35\" class=\"math-img\"> $=44\\,\\mathrm{\\Omega }$</p><p><br>（3）解：牛肉吸收的热量$Q_{\\text{吸}}=cm$（t﹣t0）$=3.3\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=1.32\\times 105\\,\\mathrm{J}$， </p><p>若不计热损耗，则$W=Q$吸，</p><p>由P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.007.png\" width=\"14\" height=\"32\" class=\"math-img\"> 得，需要加热的时间：</p><p>t= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.008.png\" width=\"14\" height=\"32\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.009.png\" width=\"66\" height=\"35\" class=\"math-img\"> $=60\\,\\mathrm{s}$",
+  "analysis": "【解析】（1）根据$P=UI$求出底座电阻丝R2正常工作时的电流；（2）当上、下盘同时加热时总功率为$2200\\,\\mathrm{W}$，且上、下盘的加热功率相等，据此求出下盘电阻的功率，利用P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.004.png\" width=\"16\" height=\"35\" class=\"math-img\"> 求出加热电阻． <br>底座和上盖同时正常工作时则它们的功率之和即为总功率；（3）先根据吸热公式求出牛肉吸收的热量，不计热损失，则$W=Q$，根据公式P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.007.png\" width=\"14\" height=\"32\" class=\"math-img\"> 的变形可计算需要的时间．</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲是顺顺家的电饼铛，它的上、下盘可以分别加热，图乙为其内部电路图，R上、R下分别为上盘和下盘的加热电阻．当上、下同时加热时电饼铛正常工作的总功率为$2200\\,\\mathrm{W}$，且上、下盘的加热功率相等． \n[图]\n（1）当上、下盘同时加热时，电饼铛的工作总电流是多少？\n（2）下盘加热电阻是多少欧？\n（3）用这个电饼铛上、下盘同时加热牛肉．若将$0.5\\,\\mathrm{kg}$，$20^\\circ\\mathrm{C}$的牛肉加热至$100^\\circ\\mathrm{C}$，需要多长时间？[不计热损失，c牛肉$=3.3\\times 103\\,\\mathrm{J}$（$kg^\\circ\\mathrm{C}$）]．",
+  "answerText": "（1）解：根由图可知：电阻R1和R2是并联连接 \n已知当上、下盘同时加热时总功率为$2200\\,\\mathrm{W}$，则根据$P=UI$可知：\n总电流为I= [图] $=$ [图] $=10\\,\\mathrm{A}$\n（2）解：已知上、下盘的加热功率相等，则下盘正常工作时的功率P下$=$ [图] $P_{\\text{总}}=$ [图] $\\times 2200\\,\\mathrm{W}=1100\\,\\mathrm{W}$； \n由P= [图] 得：加热电阻R下$=$ [图] $=$ [图] $=44\\,\\mathrm{\\Omega }$\n（3）解：牛肉吸收的热量$Q_{\\text{吸}}=cm$（t﹣t0）$=3.3\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=1.32\\times 105\\,\\mathrm{J}$， \n若不计热损耗，则$W=Q$吸，\n由P= [图] 得，需要加热的时间：\nt= [图] $=$ [图] $=60\\,\\mathrm{s}$ 【解析】（1）根据$P=UI$求出底座电阻丝R2正常工作时的电流；（2）当上、下盘同时加热时总功率为$2200\\,\\mathrm{W}$，且上、下盘的加热功率相等，据此求出下盘电阻的功率，利用P= [图] 求出加热电阻． \n底座和上盖同时正常工作时则它们的功率之和即为总功率；（3）先根据吸热公式求出牛肉吸收的热量，不计热损失，则$W=Q$，根据公式P= [图] 的变形可计算需要的时间．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_ST/SYS201702110453080353163073_ST.001.png",
+      "local": "images/46/46d1c0f0e2e274b70f606efd5e286bd21606ace6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.001.png",
+      "local": "images/87/87ccae53feccbf43f1e8c69aa009123c647fcb72.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.002.png",
+      "local": "images/6e/6eac5e12c15054c218e5570563b6042b2b3a60b0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.003.png",
+      "local": "images/a5/a5f9226bc483028bcd9ebb055f87b0d496736349.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.004.png",
+      "local": "images/bc/bc5e3241ec1d02f46f8c80071dda948bd2f1dff1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.005.png",
+      "local": "images/1a/1a18bc9f8b4663c4ff47789e80b39dcfea590aee.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.006.png",
+      "local": "images/58/58b1a39438de807795725b5ef420bae8344ca1a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.007.png",
+      "local": "images/e2/e2987684405065618e31691497027909fd5160cd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.008.png",
+      "local": "images/93/934c51d91e315c933d087ee4058603bb6a8b9a0f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/04/0d3bd10e/SYS201702110453080353163073_DA/SYS201702110453080353163073_DA.009.png",
+      "local": "images/c8/c82a4715e5c5f7c7b7adbd5b4c01b0694118cdda.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_837aefab99c486d0ec5caf7063eb42f1",
+  "textHash": "ba528e1b8caf9777cba0",
+  "crawledAt": "2026-12-12T09:15:46.644Z"
+}

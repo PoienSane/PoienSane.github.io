@@ -1,0 +1,49 @@
+{
+  "id": "4ff2c907d3eeb3ee7b289c754252378a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图甲是小明探究“电流一定时，电压与电阻关系”的实验电路图．已知电源电压$U=15\\,\\mathrm{V}$，滑动变阻器上标有“$20\\,\\mathrm{\\Omega }3\\,\\mathrm{A}$”（实际最大阻值略小于$20\\,\\mathrm{\\Omega }$），实验中所用的四个定值电阻分别为$5\\,\\mathrm{\\Omega }$，$10\\,\\mathrm{\\Omega }$，$15\\,\\mathrm{\\Omega }$，$20\\,\\mathrm{\\Omega }$． </p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_ST/SYS201712301714579902732325_ST.001.png\" width=\"324\" height=\"107\"></p><p>（1）电流表的量程应选 ______ A． </p><p>（2）小明实验时尝试在ab间接入$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$或$20\\,\\mathrm{\\Omega }$电阻，并调节滑动变阻器，使电路中的电流控制在图乙所示的数值不变．但他发现当ab间接 ______ $\\Omega$电阻时，无论怎样移动滑动变阻器的滑片，都不能得到实验所要求的数据． </p><p>（3）为了使这四个电阻都能为实验所用，电路中电流应改成控制在 ______ A最合理．</p>",
+  "options": [],
+  "answer": "0～3 20 0.70",
+  "analysis": "【解析】（1）当定值电阻$R=5\\,\\mathrm{\\Omega }$，滑动变阻器阻值为0时，电路中电流最大，根据欧姆定律可得，电路中最大电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.001.png\" width=\"119\" height=\"41\">，所以电流表量程为0~$3\\,\\mathrm{A}$。</p><p>（2）已知电流表的量程为0~$3\\,\\mathrm{A}$，由图乙可知，电流表的分度值为$0.1\\,\\mathrm{A}$，示数为$0.8\\,\\mathrm{A}$。</p><p>当电流表的示数为$0.8\\,\\mathrm{A}$时，电路中的总电阻<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.002.png\" width=\"204\" height=\"41\">，</p><p>所以当ab间接$20\\,\\mathrm{\\Omega }$电阻时，无论怎样移动滑动变阻器的滑片，都不能得到实验所要求的数据。</p><p>（3）当定值电阻为$20\\,\\mathrm{\\Omega }$时，电路中的最大电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.003.png\" width=\"167\" height=\"41\">，</p><p>当定值电阻为$5\\,\\mathrm{\\Omega }$时，电路中的最小电流<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.004.png\" width=\"229\" height=\"47\">，</p><p>因为滑动变阻器最大电阻略小于$20\\,\\mathrm{\\Omega }$，且电流表分度值为$0.1\\,\\mathrm{A}$，所以为了使这四个电阻都能为实验所用，电路中电流应改成控制在$0.70\\,\\mathrm{A}$最合理。</p>",
+  "answerIsImage": false,
+  "stemText": "如图甲是小明探究“电流一定时，电压与电阻关系”的实验电路图．已知电源电压$U=15\\,\\mathrm{V}$，滑动变阻器上标有“$20\\,\\mathrm{\\Omega }3\\,\\mathrm{A}$”（实际最大阻值略小于$20\\,\\mathrm{\\Omega }$），实验中所用的四个定值电阻分别为$5\\,\\mathrm{\\Omega }$，$10\\,\\mathrm{\\Omega }$，$15\\,\\mathrm{\\Omega }$，$20\\,\\mathrm{\\Omega }$． \n[图]\n（1）电流表的量程应选 ______ A． \n（2）小明实验时尝试在ab间接入$5\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$、$15\\,\\mathrm{\\Omega }$或$20\\,\\mathrm{\\Omega }$电阻，并调节滑动变阻器，使电路中的电流控制在图乙所示的数值不变．但他发现当ab间接 ______ $\\Omega$电阻时，无论怎样移动滑动变阻器的滑片，都不能得到实验所要求的数据． \n（3）为了使这四个电阻都能为实验所用，电路中电流应改成控制在 ______ A最合理．",
+  "answerText": "0～3 20 0.70 【解析】（1）当定值电阻$R=5\\,\\mathrm{\\Omega }$，滑动变阻器阻值为0时，电路中电流最大，根据欧姆定律可得，电路中最大电流[图]，所以电流表量程为0~$3\\,\\mathrm{A}$。\n（2）已知电流表的量程为0~$3\\,\\mathrm{A}$，由图乙可知，电流表的分度值为$0.1\\,\\mathrm{A}$，示数为$0.8\\,\\mathrm{A}$。\n当电流表的示数为$0.8\\,\\mathrm{A}$时，电路中的总电阻[图]，\n所以当ab间接$20\\,\\mathrm{\\Omega }$电阻时，无论怎样移动滑动变阻器的滑片，都不能得到实验所要求的数据。\n（3）当定值电阻为$20\\,\\mathrm{\\Omega }$时，电路中的最大电流[图]，\n当定值电阻为$5\\,\\mathrm{\\Omega }$时，电路中的最小电流[图]，\n因为滑动变阻器最大电阻略小于$20\\,\\mathrm{\\Omega }$，且电流表分度值为$0.1\\,\\mathrm{A}$，所以为了使这四个电阻都能为实验所用，电路中电流应改成控制在$0.70\\,\\mathrm{A}$最合理。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_ST/SYS201712301714579902732325_ST.001.png",
+      "local": "images/b6/b604043f570befc66e82efbd5e92c5368b777d6f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.001.png",
+      "local": "images/e0/e04ea77787dc0ad28e55692b780ccf32608aca0b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.002.png",
+      "local": "images/87/8773cceeca550969b44c423211ccfc77bbda6f30.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.003.png",
+      "local": "images/7b/7bc055bdf684a9c31ad868934392fe407f647841.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/17/7bc9c0a1/SYS201712301714579902732325_DA/SYS201712301714579902732325_DA.004.png",
+      "local": "images/85/852ca3c56ac8dc76fc7e8cb3ba25ce62dd27a1a3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_4ff2c907d3eeb3ee7b289c754252378a",
+  "textHash": "039c19b2898bedd61dfd",
+  "crawledAt": "2026-12-12T09:25:28.358Z"
+}

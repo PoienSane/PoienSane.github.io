@@ -1,0 +1,41 @@
+{
+  "id": "51200d3b085c263b2f5c1d30914f6117",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a115551ab.png\">在如图（a）所示的电路中，电源电压为6伏且保持不变，滑动变阻器$\\mathrm{R_{1}}$标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S后，电流表$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$的示数分别如图（b）所示．求：<br>（1）电阻$\\mathrm{R_{2}}$的阻值．<br>（2）通电10秒钟，电流通过电阻$\\mathrm{R_{2}}$所做的功$\\mathrm{W_{2}}$．<br>（3）在移动变阻器$\\mathrm{R_{1}}$的滑片P时，是否存在使两个电流表指针偏离零刻度的角度恰好相同的情况？如果存在，请求出此时变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$；如果不存在，请说明理由．</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）所示的电路中，闭合电键S后，滑动变阻器$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联；电流表$\\mathrm{A_{1}}$测量$\\mathrm{R_{1}}$这条支路的电流为$0.4\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$是测量干路的电流为$1.2\\,\\mathrm{A}$；<br>∴$I_{2}=I-I_{1}=1.2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=0.8\\,\\mathrm{A}$，<br>∴$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/408574.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/408575.png\">$=7.5\\,\\mathrm{\\Omega }$．<br>答：电阻$\\mathrm{R_{2}}$的阻值为$7.5\\,\\mathrm{\\Omega }$．<br>（2）$W_{2}=UI_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=48\\,\\mathrm{J}$．<br>答：通电10秒钟，电流通过电阻$\\mathrm{R_{2}}$所做的功为$48\\,\\mathrm{J}$．<br>（3）因电流表$\\mathrm{A_{1}}$是测量$\\mathrm{R_{1}}$这条支路的电流，量程应为0～0.6安，电流表$\\mathrm{A_{2}}$是测量干路的电流，量程应选为0～3安，则当两个电流表指针偏离零刻度的角度恰好相同时有：<br>I′$=5I_{1}$′，<br>$\\mathrm{I_{1}}$′+$I_{2}=5I_{1}$′，<br>$\\mathrm{I_{1}}$′+$0.8\\,\\mathrm{A}=5I_{1}$′，<br>$\\mathrm{I_{1}}$′$=0.2\\,\\mathrm{A}$；<br>∴存在两个电流表指针偏离零刻度的角度恰好相同的情况；<br>∴$P_{1}=UI_{1}$′$=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．<br>答：在移动变阻器$\\mathrm{R_{1}}$的滑片P时，存在使两个电流表指针偏离零刻度的角度恰好相同的情况，此时变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$为$1.2\\,\\mathrm{W}$．<br>分析：（1）先读出电流表$\\mathrm{A_{1}}$和电流表$\\mathrm{A_{2}}$的示数，再根据并联电路的电流特点以及欧姆定律的求出电阻$\\mathrm{R_{2}}$的阻值．<br>（2）已知电源电压、通电10秒钟，通过电阻$\\mathrm{R_{2}}$的电流，利用功率的计算公式求出$\\mathrm{W_{2}}$．<br>（3）因电流表$\\mathrm{A_{1}}$是测量$\\mathrm{R_{1}}$这条支路的电流，量程应为0～0.6安，电流表$\\mathrm{A_{2}}$是测量干路的电流，量程应选为0～3安，<br>若使两个电流表指针偏离零刻度的角度恰好相同的情况，则指针的偏离零刻度线的角度可判断出干路的电流I′与支路电流$\\mathrm{I_{1}}$′的关系，然后再根据并联电路的电流特点判断是否有存在的可能，如果存在，则变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$；可利用功率的计算公式求出．<br>点评：本题的综合性较强，不仅考查电流表的读数方法，欧姆定律的应用，主要考查并联电路的电流规律和功率的计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在如图（a）所示的电路中，电源电压为6伏且保持不变，滑动变阻器$\\mathrm{R_{1}}$标有“$100\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样．闭合电键S后，电流表$\\mathrm{A_{1}}$和$\\mathrm{A_{2}}$的示数分别如图（b）所示．求：\n（1）电阻$\\mathrm{R_{2}}$的阻值．\n（2）通电10秒钟，电流通过电阻$\\mathrm{R_{2}}$所做的功$\\mathrm{W_{2}}$．\n（3）在移动变阻器$\\mathrm{R_{1}}$的滑片P时，是否存在使两个电流表指针偏离零刻度的角度恰好相同的情况？如果存在，请求出此时变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$；如果不存在，请说明理由．",
+  "answerText": "解：（1）所示的电路中，闭合电键S后，滑动变阻器$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$并联；电流表$\\mathrm{A_{1}}$测量$\\mathrm{R_{1}}$这条支路的电流为$0.4\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$是测量干路的电流为$1.2\\,\\mathrm{A}$；\n∴$I_{2}=I-I_{1}=1.2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=0.8\\,\\mathrm{A}$，\n∴$R_{2}=$[图]$=$[图]$=7.5\\,\\mathrm{\\Omega }$．\n答：电阻$\\mathrm{R_{2}}$的阻值为$7.5\\,\\mathrm{\\Omega }$．\n（2）$W_{2}=UI_{2}\\,\\mathrm{t}=6\\,\\mathrm{V}\\times 0.8\\,\\mathrm{A}\\times 10\\,\\mathrm{s}=48\\,\\mathrm{J}$．\n答：通电10秒钟，电流通过电阻$\\mathrm{R_{2}}$所做的功为$48\\,\\mathrm{J}$．\n（3）因电流表$\\mathrm{A_{1}}$是测量$\\mathrm{R_{1}}$这条支路的电流，量程应为0～0.6安，电流表$\\mathrm{A_{2}}$是测量干路的电流，量程应选为0～3安，则当两个电流表指针偏离零刻度的角度恰好相同时有：\nI′$=5I_{1}$′，\n$\\mathrm{I_{1}}$′+$I_{2}=5I_{1}$′，\n$\\mathrm{I_{1}}$′+$0.8\\,\\mathrm{A}=5I_{1}$′，\n$\\mathrm{I_{1}}$′$=0.2\\,\\mathrm{A}$；\n∴存在两个电流表指针偏离零刻度的角度恰好相同的情况；\n∴$P_{1}=UI_{1}$′$=6\\,\\mathrm{V}\\times 0.2\\,\\mathrm{A}=1.2\\,\\mathrm{W}$．\n答：在移动变阻器$\\mathrm{R_{1}}$的滑片P时，存在使两个电流表指针偏离零刻度的角度恰好相同的情况，此时变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$为$1.2\\,\\mathrm{W}$．\n分析：（1）先读出电流表$\\mathrm{A_{1}}$和电流表$\\mathrm{A_{2}}$的示数，再根据并联电路的电流特点以及欧姆定律的求出电阻$\\mathrm{R_{2}}$的阻值．\n（2）已知电源电压、通电10秒钟，通过电阻$\\mathrm{R_{2}}$的电流，利用功率的计算公式求出$\\mathrm{W_{2}}$．\n（3）因电流表$\\mathrm{A_{1}}$是测量$\\mathrm{R_{1}}$这条支路的电流，量程应为0～0.6安，电流表$\\mathrm{A_{2}}$是测量干路的电流，量程应选为0～3安，\n若使两个电流表指针偏离零刻度的角度恰好相同的情况，则指针的偏离零刻度线的角度可判断出干路的电流I′与支路电流$\\mathrm{I_{1}}$′的关系，然后再根据并联电路的电流特点判断是否有存在的可能，如果存在，则变阻器$\\mathrm{R_{1}}$消耗的功率$\\mathrm{P_{1}}$；可利用功率的计算公式求出．\n点评：本题的综合性较强，不仅考查电流表的读数方法，欧姆定律的应用，主要考查并联电路的电流规律和功率的计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a115551ab.png",
+      "local": "images/8d/8d86c178d43f296a542de9c20258ddd74a207e9d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/408574.png",
+      "local": "images/fe/fede19bfc0a93e3aedd438140af221e13ccc37e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/408575.png",
+      "local": "images/7b/7b9dcf98b0922f540629abb776e7250dc6f1beb3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 54,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_51200d3b085c263b2f5c1d30914f6117",
+  "textHash": "aad853608bfed7b2e7ff",
+  "crawledAt": "2026-12-11T14:06:34.272Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "89270d52200d950da146bf2054ff3c6d",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6b9a85ab70.png\">如图所示，“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡L与额定功率为$10\\,\\mathrm{W}$的电阻器R串联，电源电压为$10\\,\\mathrm{V}$保持不变．闭合开关S，电流表的示数为$0.2\\,\\mathrm{A}$，电压表的示数为$2.4\\,\\mathrm{V}$，不考虑温度对电阻的影响，求：<br>（1）电阻器R的阻值；<br>（2）整个电路消耗的功率．张明同学的解答过程如下：<br>（1）根据欧姆定律：电阻器的电阻：R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/187835.png\">$=12\\,\\mathrm{\\Omega }$；<br>（2）因为整个电路只有小灯泡L和电阻器R两个用电器，所以整个电路消耗的电功率$P=P_{L}+P_{R}=3\\,\\mathrm{W}+10\\,\\mathrm{W}=13\\,\\mathrm{W}$，你认为上述解答有无错误，若有，请指出错误之处，并给出正确解答．<br>（1）错误之处：________．<br>（2）错误之处：________．<br>正确解答：<br>（1）<br>（2）</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）错误之处：错把灯泡两端的电压当成电阻器两端的电压，求出的是小灯泡的阻值，而非电阻器阻值；<br>（2）错误之处：错把额定功率当成实际功率；<br>正确<br>（1）电阻器两端电压$U_{R}=U-U_{L}=10\\,\\mathrm{V}-2.4\\,\\mathrm{V}=7.6\\,\\mathrm{V}$；<br>电阻：R=<img src=\"https://thumb.zyjl.cn/pic5/latex/177210.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/208316.png\">$=38\\,\\mathrm{\\Omega }$；<br>（2）当整个电路两端的电压为10v时，整个电路消耗的功率：$P=UI=10\\,\\mathrm{V}\\times 0.20\\,\\mathrm{A}=2\\,\\mathrm{W}$．<br>分析：本题目考查了学生对欧姆定律的掌握，关键看学生要理解欧姆定律，要懂得在求电阻时，一定用这个电阻两端的电压除以通过电阻的电流，而在求实际功率时，更要把握住用实际电压与实际电流．<br>点评：本题就是考查了学生对欧姆定律的应用以及计算实际电功率的能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡L与额定功率为$10\\,\\mathrm{W}$的电阻器R串联，电源电压为$10\\,\\mathrm{V}$保持不变．闭合开关S，电流表的示数为$0.2\\,\\mathrm{A}$，电压表的示数为$2.4\\,\\mathrm{V}$，不考虑温度对电阻的影响，求：\n（1）电阻器R的阻值；\n（2）整个电路消耗的功率．张明同学的解答过程如下：\n（1）根据欧姆定律：电阻器的电阻：R=[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n（2）因为整个电路只有小灯泡L和电阻器R两个用电器，所以整个电路消耗的电功率$P=P_{L}+P_{R}=3\\,\\mathrm{W}+10\\,\\mathrm{W}=13\\,\\mathrm{W}$，你认为上述解答有无错误，若有，请指出错误之处，并给出正确解答．\n（1）错误之处：________．\n（2）错误之处：________．\n正确解答：\n（1）\n（2）",
+  "answerText": "解：（1）错误之处：错把灯泡两端的电压当成电阻器两端的电压，求出的是小灯泡的阻值，而非电阻器阻值；\n（2）错误之处：错把额定功率当成实际功率；\n正确\n（1）电阻器两端电压$U_{R}=U-U_{L}=10\\,\\mathrm{V}-2.4\\,\\mathrm{V}=7.6\\,\\mathrm{V}$；\n电阻：R=[图]$=$[图]$=38\\,\\mathrm{\\Omega }$；\n（2）当整个电路两端的电压为10v时，整个电路消耗的功率：$P=UI=10\\,\\mathrm{V}\\times 0.20\\,\\mathrm{A}=2\\,\\mathrm{W}$．\n分析：本题目考查了学生对欧姆定律的掌握，关键看学生要理解欧姆定律，要懂得在求电阻时，一定用这个电阻两端的电压除以通过电阻的电流，而在求实际功率时，更要把握住用实际电压与实际电流．\n点评：本题就是考查了学生对欧姆定律的应用以及计算实际电功率的能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6b9a85ab70.png",
+      "local": "images/62/623a9d0e50e76a335dc0b2a9ca81bbfa1f4c45d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/187835.png",
+      "local": "images/1d/1d3a2703e816921a0b6ac964cb9559a294758996.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177210.png",
+      "local": "images/42/42c03725fec0d8bbfcd2ac9e9b6d67afc9480bcf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208316.png",
+      "local": "images/4e/4ecafd7ae9a0b5565c15f9f69114fecc8ad99654.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_89270d52200d950da146bf2054ff3c6d",
+  "textHash": "c95407b988fe9cb1118f",
+  "crawledAt": "2026-12-12T08:50:23.660Z"
+}

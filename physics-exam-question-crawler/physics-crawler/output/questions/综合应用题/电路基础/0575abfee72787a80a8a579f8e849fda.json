@@ -1,0 +1,33 @@
+{
+  "id": "0575abfee72787a80a8a579f8e849fda",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>教室的温热饮水机，其铭牌如下表所示。右图是饮水机简化电路的示意图，S是用感温材料制造的温控开关，R1是定值电阻，R2是供加热的电阻丝。 [水的比热容$c_{\\text{水}}=4$．$2\\times 103\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），水的密度$\\rho _{\\text{水}}=1\\times 103\\,\\mathrm{kg/m}3$，取$g=10\\,\\mathrm{N/kg}$]</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/15/10/ce4eae25/SYS201904151023011663724591_ST/SYS201904151023011663724591_ST.001.png\" width=\"542\" height=\"136\"></p><p>（1）电热丝是利用电流的 效应工作的。分析电路图可知，当温控开关S （选填“闭合”或“断开”）时，饮水机处于加热状态。</p><p>（2）在加热状态下，饮水机正常工作时电路中的电流有多大？电阻丝R2的阻值有多大？</p><p>（3）正常工作时，该饮水机将热水罐中0．$6\\,\\mathrm{kg}$、$18^\\circ\\mathrm{C}$的水加热至$93^\\circ\\mathrm{C}$，用时$6\\,\\mathrm{min}$。请用这些数据及题目中的信息，计算该饮水机加热状态时的效率。</p><p>（4）如果要使电阻丝R2在保温状态时的功率是加热状态时的四分之一，定值电阻R1的阻值应是多大？</p>",
+  "options": [],
+  "answer": "（1）热；闭合；（2）2．$5\\,\\mathrm{A}$；（3）95．5%；（4）$88\\,\\mathrm{\\Omega }$",
+  "analysis": "【解析】试题（1）电热丝是利用电流的热效应工作的。分析电路图可知，当温控开关S 闭合时，饮水机处于加热状态；</p><p>（2）由$P=UI$得，在加热状态下，饮水机正常工作时电路中的电流是：$I=P/U=550\\,\\mathrm{W}/220\\,\\mathrm{V}=2$．$5\\,\\mathrm{A}$；</p><p>（3）水吸收的热量：$Q_{\\text{水}}=cm\\Delta t=4$．$2\\times 103\\,\\mathrm{kg/m}3\\times 0$．$6\\,\\mathrm{kg}\\times$（$93^\\circ\\mathrm{C}-18^\\circ\\mathrm{C}$）$=189000\\,\\mathrm{J}$，</p><p>加热过程消耗的电能：$W=Pt=550\\,\\mathrm{W}\\times 6\\times 60\\,\\mathrm{s}=198000\\,\\mathrm{J}$，则$\\eta =Q_{\\text{水}}/W\\times 100\\%=189000\\,\\mathrm{J}/198000\\,\\mathrm{J}\\times 100\\%=95$．5%</p><p>（4）因为电阻丝R2在保温状态时的功率是加热状态时的四分之一，</p><p>所以P'$=P/4=550\\,\\mathrm{W}\\div 4=137$．$5\\,\\mathrm{W}$ U'$=$ P'$R2=137$．$5\\,\\mathrm{W}\\times 88\\,\\mathrm{\\Omega }=110\\,\\mathrm{V}$，</p><p>因为加热状态时R1、R2串联，所以$U1=$\"U-\" U'$=220\\,\\mathrm{V}-110\\,\\mathrm{V}=110\\,\\mathrm{V}$</p><p>定值电阻R1的阻值应是 $R1=$ R2 $=88\\,\\mathrm{\\Omega }$</p>",
+  "answerIsImage": false,
+  "stemText": "教室的温热饮水机，其铭牌如下表所示。右图是饮水机简化电路的示意图，S是用感温材料制造的温控开关，R1是定值电阻，R2是供加热的电阻丝。 [水的比热容$c_{\\text{水}}=4$．$2\\times 103\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$），水的密度$\\rho _{\\text{水}}=1\\times 103\\,\\mathrm{kg/m}3$，取$g=10\\,\\mathrm{N/kg}$]\n[图]\n（1）电热丝是利用电流的 效应工作的。分析电路图可知，当温控开关S （选填“闭合”或“断开”）时，饮水机处于加热状态。\n（2）在加热状态下，饮水机正常工作时电路中的电流有多大？电阻丝R2的阻值有多大？\n（3）正常工作时，该饮水机将热水罐中0．$6\\,\\mathrm{kg}$、$18^\\circ\\mathrm{C}$的水加热至$93^\\circ\\mathrm{C}$，用时$6\\,\\mathrm{min}$。请用这些数据及题目中的信息，计算该饮水机加热状态时的效率。\n（4）如果要使电阻丝R2在保温状态时的功率是加热状态时的四分之一，定值电阻R1的阻值应是多大？",
+  "answerText": "（1）热；闭合；（2）2．$5\\,\\mathrm{A}$；（3）95．5%；（4）$88\\,\\mathrm{\\Omega }$ 【解析】试题（1）电热丝是利用电流的热效应工作的。分析电路图可知，当温控开关S 闭合时，饮水机处于加热状态；\n（2）由$P=UI$得，在加热状态下，饮水机正常工作时电路中的电流是：$I=P/U=550\\,\\mathrm{W}/220\\,\\mathrm{V}=2$．$5\\,\\mathrm{A}$；\n（3）水吸收的热量：$Q_{\\text{水}}=cm\\Delta t=4$．$2\\times 103\\,\\mathrm{kg/m}3\\times 0$．$6\\,\\mathrm{kg}\\times$（$93^\\circ\\mathrm{C}-18^\\circ\\mathrm{C}$）$=189000\\,\\mathrm{J}$，\n加热过程消耗的电能：$W=Pt=550\\,\\mathrm{W}\\times 6\\times 60\\,\\mathrm{s}=198000\\,\\mathrm{J}$，则$\\eta =Q_{\\text{水}}/W\\times 100\\%=189000\\,\\mathrm{J}/198000\\,\\mathrm{J}\\times 100\\%=95$．5%\n（4）因为电阻丝R2在保温状态时的功率是加热状态时的四分之一，\n所以P'$=P/4=550\\,\\mathrm{W}\\div 4=137$．$5\\,\\mathrm{W}$ U'$=$ P'$R2=137$．$5\\,\\mathrm{W}\\times 88\\,\\mathrm{\\Omega }=110\\,\\mathrm{V}$，\n因为加热状态时R1、R2串联，所以$U1=$\"U-\" U'$=220\\,\\mathrm{V}-110\\,\\mathrm{V}=110\\,\\mathrm{V}$\n定值电阻R1的阻值应是 $R1=$ R2 $=88\\,\\mathrm{\\Omega }$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/15/10/ce4eae25/SYS201904151023011663724591_ST/SYS201904151023011663724591_ST.001.png",
+      "local": "images/7a/7a1a6633ffeee7d76d8259dd6adbb44c863175e2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0575abfee72787a80a8a579f8e849fda",
+  "textHash": "71d835f0fa86c69b458b",
+  "crawledAt": "2026-12-12T10:05:02.231Z"
+}

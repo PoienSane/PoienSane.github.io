@@ -1,0 +1,37 @@
+{
+  "id": "41adaed7b039ade2fdb11f4dcee83661",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在“测小灯泡的额定功率”的实验中，小明选用电源电压$6\\,\\mathrm{V}$，额定电压为$3.8\\,\\mathrm{V}$的小灯泡和一个标有“$20\\,\\mathrm{\\Omega }$ $1.5\\,\\mathrm{A}$”的滑动变阻器，电压表，电流表，开关各一个，导线若干．<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201211/6/d3e3f257.png\"><br>（1）如果小灯泡的额定功率为$2\\,\\mathrm{W}$，电流表的量程应选0～$0.6\\,\\mathrm{A}0$～$0.6\\,\\mathrm{A}$ 量程．<br>（2）请用笔画线代替导线，按图甲所示的电路图，将图乙的实物图连接完整．<br>（3）移动滑片，当电压表的示数为$3.83.8\\,\\mathrm{V}$时，小灯泡正常发光，此时电流表的示数为$0.4\\,\\mathrm{A}$，则小灯泡的额定功率为1.521.52 W．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电功率的变形公式求出灯泡正常发光时的电流，然后确定电流表量程．<br>（2）根据灯泡额定电压确定电压表量程，开关、滑动变阻器、灯泡、电流表串联接入电路，电压表与灯泡并联．<br>（3）当电压表示数等于灯泡额定电压时，灯泡正常发光，由电功率公式可以求出灯泡额定功率．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201212/1/2665d404.png\">解：（1）∵$P=UI$，<br>∴灯泡正常发光时的电流I=<table><tbody><tr><td>P</td></tr><tr><td>U</td></tr></tbody></table>$=$<table><tbody><tr><td>$2\\,\\mathrm{W}$</td></tr><tr><td>$3.8\\,\\mathrm{V}$</td></tr></tbody></table>$\\approx 0.53\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，<br>则电流表选0～$0.6\\,\\mathrm{A}$量程；<br>（2）灯泡额定电压是$3.8\\,\\mathrm{V}$，电压表选0～$15\\,\\mathrm{V}$量程，<br>开关、滑动变阻器、灯泡、电流表串联接入电路，<br>电压表与灯泡并联，电路图如图所示．<br>（3）当电压表示数等于灯泡额定电压$3.8\\,\\mathrm{V}$时，灯泡正常发光，<br>灯泡额定功率$P=UI=3.8\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=1.52\\,\\mathrm{W}$；<br>故答案为：（1）0～$0.6\\,\\mathrm{A}$；（2）电路图如图所示；（3）3.8；1.52．</p><p><em>点评：</em>本题考查了电表量程的选择、连接实物电路图、求灯泡额定功率等问题，要根据灯泡正常发光时的电流及灯泡额定电压确定电流表与电压表量程．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在“测小灯泡的额定功率”的实验中，小明选用电源电压$6\\,\\mathrm{V}$，额定电压为$3.8\\,\\mathrm{V}$的小灯泡和一个标有“$20\\,\\mathrm{\\Omega }$ $1.5\\,\\mathrm{A}$”的滑动变阻器，电压表，电流表，开关各一个，导线若干．[图]\n（1）如果小灯泡的额定功率为$2\\,\\mathrm{W}$，电流表的量程应选0～$0.6\\,\\mathrm{A}0$～$0.6\\,\\mathrm{A}$ 量程．\n（2）请用笔画线代替导线，按图甲所示的电路图，将图乙的实物图连接完整．\n（3）移动滑片，当电压表的示数为$3.83.8\\,\\mathrm{V}$时，小灯泡正常发光，此时电流表的示数为$0.4\\,\\mathrm{A}$，则小灯泡的额定功率为1.521.52 W．",
+  "answerText": "分析：（1）根据电功率的变形公式求出灯泡正常发光时的电流，然后确定电流表量程．\n（2）根据灯泡额定电压确定电压表量程，开关、滑动变阻器、灯泡、电流表串联接入电路，电压表与灯泡并联．\n（3）当电压表示数等于灯泡额定电压时，灯泡正常发光，由电功率公式可以求出灯泡额定功率．\n解答：[图]解：（1）∵$P=UI$，\n∴灯泡正常发光时的电流I=P | \nU | \n$=$$2\\,\\mathrm{W}$ | \n$3.8\\,\\mathrm{V}$ | \n$\\approx 0.53\\,\\mathrm{A}$＜$0.6\\,\\mathrm{A}$，\n则电流表选0～$0.6\\,\\mathrm{A}$量程；\n（2）灯泡额定电压是$3.8\\,\\mathrm{V}$，电压表选0～$15\\,\\mathrm{V}$量程，\n开关、滑动变阻器、灯泡、电流表串联接入电路，\n电压表与灯泡并联，电路图如图所示．\n（3）当电压表示数等于灯泡额定电压$3.8\\,\\mathrm{V}$时，灯泡正常发光，\n灯泡额定功率$P=UI=3.8\\,\\mathrm{V}\\times 0.4\\,\\mathrm{A}=1.52\\,\\mathrm{W}$；\n故答案为：（1）0～$0.6\\,\\mathrm{A}$；（2）电路图如图所示；（3）3.8；1.52．\n点评：本题考查了电表量程的选择、连接实物电路图、求灯泡额定功率等问题，要根据灯泡正常发光时的电流及灯泡额定电压确定电流表与电压表量程．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201211/6/d3e3f257.png",
+      "local": "images/54/5458f3e8c5b1f82d4b5d95196d649c471e3ad4ef.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201212/1/2665d404.png",
+      "local": "images/c9/c9a0572e8bc9756c5d78a26594c0b6c949f2bba4.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_41adaed7b039ade2fdb11f4dcee83661",
+  "textHash": "affc33c747d56d3b4bec",
+  "crawledAt": "2026-12-12T09:50:03.023Z"
+}

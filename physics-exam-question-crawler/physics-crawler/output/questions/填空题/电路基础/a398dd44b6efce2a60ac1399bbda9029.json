@@ -1,0 +1,85 @@
+{
+  "id": "a398dd44b6efce2a60ac1399bbda9029",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年福建省泉州市中考物理试卷（解析版）",
+  "year": "2009",
+  "province": "福建",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电源电压$6\\,\\mathrm{V}$保持不变，$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，电流表的示数为$0.3\\,\\mathrm{A}$．断开电路后，将电压表、电流表的位置互换，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，电流表的示数为$0.5\\,\\mathrm{A}$； 则$\\mathrm{R_{1}}$的电阻是 <u> </u>$\\Omega$，$\\mathrm{R_{2}}$前后两次消耗的功率之比是 <u> </u>．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>从图可知，$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是串联电路，电流表测量的是整个电路中的电流，电压表测量的是电源电压，将电压表、电流表的位置互换，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是并联电路，电流表测量的是通过$\\mathrm{R_{1}}$的电流，已知电压和电流，可利用公式$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/0.png\">计算电阻；在串联电路中，已知电流和$\\mathrm{R_{1}}$的电阻，可利用公式$U_{1}=IR_{1}$计算电压，再利用公式$U_{2}=U-U_{1}$计算$\\mathrm{R_{2}}$两端的电压，最后利用公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/1.png\">进行分析．<br><em>解答：</em>解：<br>∵将电压表、电流表的位置互换，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是并联电路，<br>∴$U=6\\,\\mathrm{V}$，$I_{1}=0.5\\,\\mathrm{A}$，<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/3.png\">$=12\\,\\mathrm{\\Omega }$，<br>此时$\\mathrm{R_{2}}$消耗的电功率为：$P_{\\text{2并}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/5.png\">，<br>$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是串联电路，<br>∵$I_{\\text{串}}=0.3\\,\\mathrm{A}$，$R_{1}=12\\,\\mathrm{\\Omega }$，<br>∴$U_{1}=I_{\\text{串}}R_{1}=0.3\\,\\mathrm{A}\\times 12\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$，<br>$U_{2}=U-U_{1}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$，<br>$P_{\\text{2串}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/7.png\">，<br>因此<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/8.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/10.png\">$\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/12.png\">，<br>故答案为：12，4：25．<br><em>点评：</em>本题考查了开关断开和闭合，以及电压表和电流表位置互换对电路的影响，会辨别串、并联，会用欧姆定律计算电阻和电压，会用电功率公式计算，知道串、并联电路的电压规律，电流规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压$6\\,\\mathrm{V}$保持不变，$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，电流表的示数为$0.3\\,\\mathrm{A}$．断开电路后，将电压表、电流表的位置互换，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，电流表的示数为$0.5\\,\\mathrm{A}$； 则$\\mathrm{R_{1}}$的电阻是 $\\Omega$，$\\mathrm{R_{2}}$前后两次消耗的功率之比是 ．\n[图]",
+  "answerText": "分析：从图可知，$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是串联电路，电流表测量的是整个电路中的电流，电压表测量的是电源电压，将电压表、电流表的位置互换，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是并联电路，电流表测量的是通过$\\mathrm{R_{1}}$的电流，已知电压和电流，可利用公式$R_{1}=$[图]计算电阻；在串联电路中，已知电流和$\\mathrm{R_{1}}$的电阻，可利用公式$U_{1}=IR_{1}$计算电压，再利用公式$U_{2}=U-U_{1}$计算$\\mathrm{R_{2}}$两端的电压，最后利用公式P=[图]进行分析．\n解答：解：\n∵将电压表、电流表的位置互换，当开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$均闭合，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是并联电路，\n∴$U=6\\,\\mathrm{V}$，$I_{1}=0.5\\,\\mathrm{A}$，\n$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$，\n此时$\\mathrm{R_{2}}$消耗的电功率为：$P_{\\text{2并}}=$[图]$=$[图]，\n$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$组成的是串联电路，\n∵$I_{\\text{串}}=0.3\\,\\mathrm{A}$，$R_{1}=12\\,\\mathrm{\\Omega }$，\n∴$U_{1}=I_{\\text{串}}R_{1}=0.3\\,\\mathrm{A}\\times 12\\,\\mathrm{\\Omega }=3.6\\,\\mathrm{V}$，\n$U_{2}=U-U_{1}=6\\,\\mathrm{V}-3.6\\,\\mathrm{V}=2.4\\,\\mathrm{V}$，\n$P_{\\text{2串}}=$[图]$=$[图]，\n因此[图]$=$[图]$=$[图]$\\times$[图]$=$[图]，\n故答案为：12，4：25．\n点评：本题考查了开关断开和闭合，以及电压表和电流表位置互换对电路的影响，会辨别串、并联，会用欧姆定律计算电阻和电压，会用电功率公式计算，知道串、并联电路的电压规律，电流规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_ST/images0.png",
+      "local": "images/73/730426179be7173191532b0e8c0d622a13fbaf07.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/0.png",
+      "local": "images/2c/2cd7857a49700787fcdba810e2a7ed30cccfd980.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/1.png",
+      "local": "images/6b/6b2d4dd17a7eec225e40e1c17f9ef67dabe32f65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/2.png",
+      "local": "images/26/26bd37363b24873cd03946f692581eb729e3cf3e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/3.png",
+      "local": "images/09/09cd86b6a6de58d7cffa82a621f63187003ac1e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/4.png",
+      "local": "images/b3/b3b973a9cf1e5bb46707a052e703de21ee583c05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/5.png",
+      "local": "images/fa/fa45f2d59fbe1db67529c58d6712b2c73f52c53a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/6.png",
+      "local": "images/f7/f7fafd677af1505fcfef7c7ba88529e9cb503f34.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/7.png",
+      "local": "images/19/197d5d9a04fcdfe10a6b3b06d52a82d4e1f4a254.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/8.png",
+      "local": "images/9c/9cbf8017c8e82ee7f2e5bbd8be7f6dac17d3dfcc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/9.png",
+      "local": "images/1e/1eb57180c2587e4462c168fe6245210463c3b27e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/10.png",
+      "local": "images/3c/3cd6540f0e06fe6e3970216081da386742634d9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/11.png",
+      "local": "images/bd/bd145065a9926173d9ba8bc5b5b9dc037933cd3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310560984292674/SYS201310231056098429267023_DA/12.png",
+      "local": "images/6b/6bfa7a5b2484899355ab8d8c626b072cf1b9c798.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 50,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a398dd44b6efce2a60ac1399bbda9029",
+  "textHash": "ec1a31bcc5909aed282c",
+  "crawledAt": "2026-12-12T09:24:00.216Z"
+}

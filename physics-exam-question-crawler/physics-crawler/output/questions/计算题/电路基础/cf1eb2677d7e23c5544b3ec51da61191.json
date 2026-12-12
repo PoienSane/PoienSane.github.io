@@ -1,0 +1,45 @@
+{
+  "id": "cf1eb2677d7e23c5544b3ec51da61191",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示的电路，$R1=30\\,\\mathrm{\\Omega }$，$R2=10\\,\\mathrm{\\Omega }$，开关S闭合后，电流表A的示数为$0.4\\,\\mathrm{A}$，求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_ST/SYS201712301209474329489820_ST.001.png\" width=\"140\" height=\"112\"></p><p>（1）电源电压．</p><p>（2）通过R2的电流．</p><p>（3）干路中的电流．</p>",
+  "options": [],
+  "answer": "（1）电源电压为$12\\,\\mathrm{V}$；</p><p>（2）通过R2的电流为$1.2\\,\\mathrm{A}$；</p><p>（3）干路中的电流为$1.6\\,\\mathrm{A}$．",
+  "analysis": "【解析】</p><p>试题分析：由电路图可知R1与R2并联，电流表测R1支路的电流．</p><p>（1）根据并联电路的电压特点和欧姆定律求出电源的电压；</p><p>（2）知道电源的电压和R2的阻值，根据欧姆定律求出通过R2的电流．</p><p>（3）根据并联电路的电流特点求出干路中的电流．</p><p>解：由电路图可知R1与R2并联，电流表测R1支路的电流．</p><p>（1）因并联电路中各支路两端的电压相等，</p><p>所以，由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_DA/SYS201712301209474329489820_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">可得，电源的电压：</p><p>$U=I1R1=0.4\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；</p><p>（2）通过R2的电流：</p><p>$I2=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_DA/SYS201712301209474329489820_DA.002.png\" width=\"19\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_DA/SYS201712301209474329489820_DA.003.png\" width=\"34\" height=\"35\" class=\"math-img\">$=1.2\\,\\mathrm{A}$；</p><p>（3）因并联电路中干路电流等于各支路电流之和，</p><p>所以，干路中的电流：</p><p>$I=I1+I2=0.4\\,\\mathrm{A}+1.2\\,\\mathrm{A}=1.6\\,\\mathrm{A}$．</p><p>答：（1）电源电压为$12\\,\\mathrm{V}$；</p><p>（2）通过R2的电流为$1.2\\,\\mathrm{A}$；</p><p>（3）干路中的电流为$1.6\\,\\mathrm{A}$．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路，$R1=30\\,\\mathrm{\\Omega }$，$R2=10\\,\\mathrm{\\Omega }$，开关S闭合后，电流表A的示数为$0.4\\,\\mathrm{A}$，求：\n[图]\n（1）电源电压．\n（2）通过R2的电流．\n（3）干路中的电流．",
+  "answerText": "（1）电源电压为$12\\,\\mathrm{V}$；\n（2）通过R2的电流为$1.2\\,\\mathrm{A}$；\n（3）干路中的电流为$1.6\\,\\mathrm{A}$． 【解析】\n试题分析：由电路图可知R1与R2并联，电流表测R1支路的电流．\n（1）根据并联电路的电压特点和欧姆定律求出电源的电压；\n（2）知道电源的电压和R2的阻值，根据欧姆定律求出通过R2的电流．\n（3）根据并联电路的电流特点求出干路中的电流．\n解：由电路图可知R1与R2并联，电流表测R1支路的电流．\n（1）因并联电路中各支路两端的电压相等，\n所以，由I=[图]可得，电源的电压：\n$U=I1R1=0.4\\,\\mathrm{A}\\times 30\\,\\mathrm{\\Omega }=12\\,\\mathrm{V}$；\n（2）通过R2的电流：\n$I2=$[图]$=$[图]$=1.2\\,\\mathrm{A}$；\n（3）因并联电路中干路电流等于各支路电流之和，\n所以，干路中的电流：\n$I=I1+I2=0.4\\,\\mathrm{A}+1.2\\,\\mathrm{A}=1.6\\,\\mathrm{A}$．\n答：（1）电源电压为$12\\,\\mathrm{V}$；\n（2）通过R2的电流为$1.2\\,\\mathrm{A}$；\n（3）干路中的电流为$1.6\\,\\mathrm{A}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_ST/SYS201712301209474329489820_ST.001.png",
+      "local": "images/70/700d381d5a4b12a1b3c80497df6ac7f85287cf1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_DA/SYS201712301209474329489820_DA.001.png",
+      "local": "images/d8/d838316672bcb3fd6cded73ae4d875cbea985fd5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_DA/SYS201712301209474329489820_DA.002.png",
+      "local": "images/0f/0f90a66244a9a2fdb995eadeb96318f19bbb4bbb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/7a0a4efe/SYS201712301209474329489820_DA/SYS201712301209474329489820_DA.003.png",
+      "local": "images/9d/9d27b335b55830c72ccbdee3fbc26aec617fb9de.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cf1eb2677d7e23c5544b3ec51da61191",
+  "textHash": "86da7475f3a65ee77b08",
+  "crawledAt": "2026-12-12T09:46:32.652Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "d20f0df019b790902ba0bb7b15264aca",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c1a2b96d0.png\">如图所示是测量小灯泡电阻和电功率的实验电路图，当滑动变阻器的滑片向左移动时，电流表、电压表的示数变化情况是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "增大、增大"
+    },
+    {
+      "label": "B",
+      "html": "增大、减小"
+    },
+    {
+      "label": "C",
+      "html": "减小、增大"
+    },
+    {
+      "label": "D",
+      "html": "减小、减小"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：由图可知滑动变阻器与小灯泡串联，电压表并联在小灯泡的两端；由滑片的移动可知滑动变阻器接入电阻的变化；由欧姆定律可知电路中电流的变化及电压表示数的变化．<br>解答：当滑片左移时，滑动变阻器接入电阻减小，<br>则由I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可得，电路中电流变大，电流表的示数变大；<br>由$U=IR$可知，小灯泡两端的电压增大，即电压表示数变大；<br>故选A．<br>点评：本题考查了滑动变阻器的使用和欧姆定律的应用，以及电压表、电流表的正确使用，是一道较简单的习题．",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示是测量小灯泡电阻和电功率的实验电路图，当滑动变阻器的滑片向左移动时，电流表、电压表的示数变化情况是",
+  "answerText": "A 分析：由图可知滑动变阻器与小灯泡串联，电压表并联在小灯泡的两端；由滑片的移动可知滑动变阻器接入电阻的变化；由欧姆定律可知电路中电流的变化及电压表示数的变化．\n解答：当滑片左移时，滑动变阻器接入电阻减小，\n则由I=[图]可得，电路中电流变大，电流表的示数变大；\n由$U=IR$可知，小灯泡两端的电压增大，即电压表示数变大；\n故选A．\n点评：本题考查了滑动变阻器的使用和欧姆定律的应用，以及电压表、电流表的正确使用，是一道较简单的习题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c1a2b96d0.png",
+      "local": "images/06/06001870bdc330ae1ccb50f71f5ec7ce98ab210f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 1,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d20f0df019b790902ba0bb7b15264aca",
+  "textHash": "975c7e9ff3c9afdf722c",
+  "crawledAt": "2026-12-12T09:31:49.207Z"
+}

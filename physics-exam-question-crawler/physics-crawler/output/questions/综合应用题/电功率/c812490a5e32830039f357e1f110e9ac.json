@@ -1,0 +1,69 @@
+{
+  "id": "c812490a5e32830039f357e1f110e9ac",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明和妈妈一起去商场选购了“亚米牌”全自动豆浆机，回到家，他马上阅读了使用说明书，了解了豆浆机的主要结构（如图甲）、使用方法及注意事项，并观察了豆浆机铭牌（如图丙），电路原理图可等效成图乙．下表是豆浆机正常工作做一次豆浆的过程中电热管和电动机工作时间与对应的工作状态．请你帮小明解决下列问题：</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_ST/SYS201712301045233819326539_ST.001.png\" width=\"539\" height=\"177\"><img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_ST/SYS201712301045233819326539_ST.002.png\" width=\"548\" height=\"70\"></p><p>（1）豆浆机正常工作电热丝电阻是多少？</p><p>（2）豆浆机正常工作做一次豆浆，电流做功多少焦？</p><p>（3）小明想了解家里电路的实际电压，于是将家里的其它用电器都关闭，他观察到豆浆机的电热丝工作时，家里标有“$2000r/kWh$”字样的电能表转盘在$3\\,\\mathrm{min}$内转了50转，则他家电路的实际电压是多少？（不考虑温度对电阻的影响）</p>",
+  "options": [],
+  "answer": "（1）$80\\,\\mathrm{\\Omega }$ （2）$3.024\\times 105\\,\\mathrm{J}$ （3）$200\\,\\mathrm{V}$",
+  "analysis": "【解析】由P=<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.001.png\" width=\"22\" height=\"41\">可得，电热丝的电阻：R=<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.002.png\" width=\"22\" height=\"46\">$=$<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.003.png\" width=\"62\" height=\"41\">$=80\\,\\mathrm{\\Omega }$；</p><p>由表格数据可知，豆浆机正常工作一次，电热管工作时间$tR=8\\,\\mathrm{min}=480\\,\\mathrm{s}$，电动机工作时间$tM=2\\,\\mathrm{min}=120\\,\\mathrm{s}$，由P=<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.004.png\" width=\"13\" height=\"35\" class=\"math-img\">可得，豆浆机正常工作做一次豆浆，电流做功：</p><p>$W=PRtR+PMtM=605\\,\\mathrm{W}\\times 480\\,\\mathrm{s}+100\\,\\mathrm{W}\\times 120\\,\\mathrm{s}=3.024\\times 105\\,\\mathrm{J}$；</p><p>豆浆机$3\\,\\mathrm{min}$内消耗的电能$W_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.005.png\" width=\"37\" height=\"35\" class=\"math-img\">$kWh\\times 50=$<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.006.png\" width=\"21\" height=\"35\" class=\"math-img\">$kWh=9\\times 104\\,\\mathrm{J}$，</p><p>豆浆机实际功率：$P_{\\text{实}}=$<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.007.png\" width=\"28\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.008.png\" width=\"66\" height=\"41\">$=500\\,\\mathrm{W}$．</p>",
+  "answerIsImage": false,
+  "stemText": "小明和妈妈一起去商场选购了“亚米牌”全自动豆浆机，回到家，他马上阅读了使用说明书，了解了豆浆机的主要结构（如图甲）、使用方法及注意事项，并观察了豆浆机铭牌（如图丙），电路原理图可等效成图乙．下表是豆浆机正常工作做一次豆浆的过程中电热管和电动机工作时间与对应的工作状态．请你帮小明解决下列问题：\n[图][图]\n（1）豆浆机正常工作电热丝电阻是多少？\n（2）豆浆机正常工作做一次豆浆，电流做功多少焦？\n（3）小明想了解家里电路的实际电压，于是将家里的其它用电器都关闭，他观察到豆浆机的电热丝工作时，家里标有“$2000r/kWh$”字样的电能表转盘在$3\\,\\mathrm{min}$内转了50转，则他家电路的实际电压是多少？（不考虑温度对电阻的影响）",
+  "answerText": "（1）$80\\,\\mathrm{\\Omega }$ （2）$3.024\\times 105\\,\\mathrm{J}$ （3）$200\\,\\mathrm{V}$ 【解析】由P=[图]可得，电热丝的电阻：R=[图]$=$[图]$=80\\,\\mathrm{\\Omega }$；\n由表格数据可知，豆浆机正常工作一次，电热管工作时间$tR=8\\,\\mathrm{min}=480\\,\\mathrm{s}$，电动机工作时间$tM=2\\,\\mathrm{min}=120\\,\\mathrm{s}$，由P=[图]可得，豆浆机正常工作做一次豆浆，电流做功：\n$W=PRtR+PMtM=605\\,\\mathrm{W}\\times 480\\,\\mathrm{s}+100\\,\\mathrm{W}\\times 120\\,\\mathrm{s}=3.024\\times 105\\,\\mathrm{J}$；\n豆浆机$3\\,\\mathrm{min}$内消耗的电能$W_{\\text{实}}=$[图]$kWh\\times 50=$[图]$kWh=9\\times 104\\,\\mathrm{J}$，\n豆浆机实际功率：$P_{\\text{实}}=$[图]$=$[图]$=500\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_ST/SYS201712301045233819326539_ST.001.png",
+      "local": "images/f8/f8b739392495b0f029976e7a16df34c6020db1bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_ST/SYS201712301045233819326539_ST.002.png",
+      "local": "images/f4/f490361c965ebdc03176d55ede8f12dfbb6afe58.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.001.png",
+      "local": "images/4f/4fd43c92939e2c3e58b766f22d47509c873c8827.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.002.png",
+      "local": "images/fe/fef4a0dbfeda52e25d8c595aa8f346befdcbf97c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.003.png",
+      "local": "images/34/34f324b33105526b558f787c4e2a56fc717d3b5e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.004.png",
+      "local": "images/0c/0ccacb322f23c37771e6a15a6f7427172f8f7df3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.005.png",
+      "local": "images/f2/f2564264938f238c2f2d2060b895bb683d264e7b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.006.png",
+      "local": "images/86/8612751ed8ffcc67c985d329603a40fc053f10c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.007.png",
+      "local": "images/3b/3b2420e8771ae23481901f23821281f112770646.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/12/30/10/e6880c9c/SYS201712301045233819326539_DA/SYS201712301045233819326539_DA.008.png",
+      "local": "images/ef/ef393e7ee0733d37b19888a117479eaf7f70b999.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c812490a5e32830039f357e1f110e9ac",
+  "textHash": "6128c428da6417ea991f",
+  "crawledAt": "2026-12-12T09:11:42.695Z"
+}

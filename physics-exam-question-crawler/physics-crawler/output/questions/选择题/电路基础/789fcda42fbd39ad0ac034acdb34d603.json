@@ -1,0 +1,33 @@
+{
+  "id": "789fcda42fbd39ad0ac034acdb34d603",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>把标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”的灯$\\mathrm{L_{1}}$和“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯$\\mathrm{L_{2}}$串联起来接在电源电压为$12\\,\\mathrm{V}$的电路中，正确的说法是 （? ）<table><tbody><tr><td>A．$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯均能正常发光???</td><td>B．$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯均不能正常发光，但$\\mathrm{L_{2}}$为较亮</td></tr><tr><td>C．$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两端均不能正常发光，但$\\mathrm{L_{1}}$灯较亮</td><td>D．把电源电压提高到24伏，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯都能正常发光</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "<p><br>试题分析：串联电路起分压作用，用电器只有在额定电压下才能正常工作；两灯串联在电路中时，电流一定相等，先根据<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000333047510.png\">求出两灯泡的电阻，然后根据$P=I^{2}R$判断灯泡的亮度．因为两个灯泡的额定电压都是$12\\,\\mathrm{V}$，因此将两个灯泡串连接在电源电压为$12\\,\\mathrm{V}$的电路中，则两个灯泡分得的电压都小于$12\\,\\mathrm{V}$，故两灯泡都不能正常发光；<br>灯$\\mathrm{L_{1}}$的电阻：$R_{1}=12\\,\\mathrm{\\Omega }$；<br>灯$\\mathrm{L_{2}}$的电阻：$R_{2}=24\\,\\mathrm{\\Omega }$；<br>∵$I_{1}=I_{2}$，$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，<br>由$P=I^{2}R$可得，$\\mathrm{P_{1}}$＜$\\mathrm{P_{2}}$，<br>∴灯$\\mathrm{L_{2}}$较亮．<br>故选B．<br>点评：本题考查了串联电路电流、电压特点，关键是电功率公式的灵活变形，即<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000333047510.png\">、$P=I^{2}R$．</p>",
+  "answerIsImage": false,
+  "stemText": "把标有“$12\\,\\mathrm{V}$ $12\\,\\mathrm{W}$”的灯$\\mathrm{L_{1}}$和“$12\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”的灯$\\mathrm{L_{2}}$串联起来接在电源电压为$12\\,\\mathrm{V}$的电路中，正确的说法是 （? ）A．$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯均能正常发光??? | B．$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯均不能正常发光，但$\\mathrm{L_{2}}$为较亮 | \nC．$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两端均不能正常发光，但$\\mathrm{L_{1}}$灯较亮 | D．把电源电压提高到24伏，$\\mathrm{L_{1}}$、$\\mathrm{L_{2}}$两灯都能正常发光 |",
+  "answerText": "B \n试题分析：串联电路起分压作用，用电器只有在额定电压下才能正常工作；两灯串联在电路中时，电流一定相等，先根据[图]求出两灯泡的电阻，然后根据$P=I^{2}R$判断灯泡的亮度．因为两个灯泡的额定电压都是$12\\,\\mathrm{V}$，因此将两个灯泡串连接在电源电压为$12\\,\\mathrm{V}$的电路中，则两个灯泡分得的电压都小于$12\\,\\mathrm{V}$，故两灯泡都不能正常发光；\n灯$\\mathrm{L_{1}}$的电阻：$R_{1}=12\\,\\mathrm{\\Omega }$；\n灯$\\mathrm{L_{2}}$的电阻：$R_{2}=24\\,\\mathrm{\\Omega }$；\n∵$I_{1}=I_{2}$，$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，\n由$P=I^{2}R$可得，$\\mathrm{P_{1}}$＜$\\mathrm{P_{2}}$，\n∴灯$\\mathrm{L_{2}}$较亮．\n故选B．\n点评：本题考查了串联电路电流、电压特点，关键是电功率公式的灵活变形，即[图]、$P=I^{2}R$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825000333047510.png",
+      "local": "images/61/610d508f8bf3aa11b5167bc97c808c8ecb23c060.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_789fcda42fbd39ad0ac034acdb34d603",
+  "textHash": "f68719f16a92543e448b",
+  "crawledAt": "2026-12-12T09:52:01.763Z"
+}

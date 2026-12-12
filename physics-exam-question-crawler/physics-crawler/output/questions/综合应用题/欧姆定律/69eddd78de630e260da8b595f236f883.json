@@ -1,0 +1,53 @@
+{
+  "id": "69eddd78de630e260da8b595f236f883",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>将光敏电阻R和定值电阻R0、电流表、电压表连接成电路，接在$9\\,\\mathrm{V}$的电源上，如图．光敏电阻阻值随光强变化关系如下表：（“光强”是表示光强弱程度的物理量，符号为E，单位坎德拉，即cd）</p></strong><table><tbody><tr><td><p>光强（cd）</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td></tr><tr><td><p>光敏电阻R（$\\Omega$）</p></td><td><p>36</p></td><td><p>18</p></td><td><p>12</p></td><td><p>9</p></td><td><p>7.2</p></td><td><p>6</p></td></tr></tbody></table><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_ST/SYS201712301133045562792225_ST.001.png\" width=\"138\" height=\"109\"></p><p>（1）若电流表的示数增大，表示光强在 （填“增大”、“减小”或“不变”）．电压表示数将 （填“增大”、“减小”或“不变”）．</p><p>（2）由表中数据可知当光强$E=2\\,\\mathrm{cd}$时，电流表的示数为$0.3\\,\\mathrm{A}$，则定值电阻R0为多少$\\Omega$？通电$1\\,\\mathrm{min}$，R0上产生的热量为多少？</p><p>（3）结合表中数据分析，当光强$E=1.5\\,\\mathrm{cd}$时，电流表示数是多少？</p>",
+  "options": [],
+  "answer": "（1）增大；减小．</p><p>（2）定值电阻R0为$12\\,\\mathrm{\\Omega }$；通电$1\\,\\mathrm{min}$，R0上产生的热量$64.8\\,\\mathrm{J}$．</p><p>（3）当光强$E=1.5\\,\\mathrm{cd}$时，电流表示数是$0.25\\,\\mathrm{A}$．",
+  "analysis": "【解析】解：（1）若电流表的示数增大，根据公式I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.001.png\" width=\"10\" height=\"35\" class=\"math-img\">可知电路电阻变小，光敏电阻的阻值变小，电压表示数变小；由表中数据可知光强增大；</p><p>（2）由表中数据可知当光强$E=2\\,\\mathrm{cd}$时，光敏电阻阻值$R=18\\,\\mathrm{\\Omega }$，此时电路总电阻$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.002.png\" width=\"10\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.003.png\" width=\"34\" height=\"35\" class=\"math-img\">$=30\\,\\mathrm{\\Omega }$，</p><p>定值电阻阻值$R0=R$总﹣$R=30\\,\\mathrm{\\Omega }$﹣$18\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，</p><p>通电$1\\,\\mathrm{min}$，R0上产生的热量：</p><p>$Q=I2R0\\,\\mathrm{t}=$（$0.3\\,\\mathrm{A}$）$2\\times 12\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=64.8\\,\\mathrm{J}$，</p><p>（3）由表中数据可知：光强与光敏电阻的乘积保持不变，</p><p>光敏电阻阻值与光强成反比，由表中数据知：$1\\,\\mathrm{cd}\\times 36\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{cd}\\times R$，则$R=24\\,\\mathrm{\\Omega }$，</p><p>此时电流表示数I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.004.png\" width=\"37\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.005.png\" width=\"74\" height=\"35\" class=\"math-img\">$=0.25\\,\\mathrm{A}$，</p><p>故答案为：（1）增大；减小．</p><p>（2）定值电阻R0为$12\\,\\mathrm{\\Omega }$；通电$1\\,\\mathrm{min}$，R0上产生的热量$64.8\\,\\mathrm{J}$．</p><p>（3）当光强$E=1.5\\,\\mathrm{cd}$时，电流表示数是$0.25\\,\\mathrm{A}$．</p>",
+  "answerIsImage": false,
+  "stemText": "将光敏电阻R和定值电阻R0、电流表、电压表连接成电路，接在$9\\,\\mathrm{V}$的电源上，如图．光敏电阻阻值随光强变化关系如下表：（“光强”是表示光强弱程度的物理量，符号为E，单位坎德拉，即cd）\n光强（cd）\n | 1\n | 2\n | 3\n | 4\n | 5\n | 6\n | \n光敏电阻R（$\\Omega$）\n | 36\n | 18\n | 12\n | 9\n | 7.2\n | 6\n | \n[图]\n（1）若电流表的示数增大，表示光强在 （填“增大”、“减小”或“不变”）．电压表示数将 （填“增大”、“减小”或“不变”）．\n（2）由表中数据可知当光强$E=2\\,\\mathrm{cd}$时，电流表的示数为$0.3\\,\\mathrm{A}$，则定值电阻R0为多少$\\Omega$？通电$1\\,\\mathrm{min}$，R0上产生的热量为多少？\n（3）结合表中数据分析，当光强$E=1.5\\,\\mathrm{cd}$时，电流表示数是多少？",
+  "answerText": "（1）增大；减小．\n（2）定值电阻R0为$12\\,\\mathrm{\\Omega }$；通电$1\\,\\mathrm{min}$，R0上产生的热量$64.8\\,\\mathrm{J}$．\n（3）当光强$E=1.5\\,\\mathrm{cd}$时，电流表示数是$0.25\\,\\mathrm{A}$． 【解析】解：（1）若电流表的示数增大，根据公式I=[图]可知电路电阻变小，光敏电阻的阻值变小，电压表示数变小；由表中数据可知光强增大；\n（2）由表中数据可知当光强$E=2\\,\\mathrm{cd}$时，光敏电阻阻值$R=18\\,\\mathrm{\\Omega }$，此时电路总电阻$R_{\\text{总}}=$[图]$=$[图]$=30\\,\\mathrm{\\Omega }$，\n定值电阻阻值$R0=R$总﹣$R=30\\,\\mathrm{\\Omega }$﹣$18\\,\\mathrm{\\Omega }=12\\,\\mathrm{\\Omega }$，\n通电$1\\,\\mathrm{min}$，R0上产生的热量：\n$Q=I2R0\\,\\mathrm{t}=$（$0.3\\,\\mathrm{A}$）$2\\times 12\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=64.8\\,\\mathrm{J}$，\n（3）由表中数据可知：光强与光敏电阻的乘积保持不变，\n光敏电阻阻值与光强成反比，由表中数据知：$1\\,\\mathrm{cd}\\times 36\\,\\mathrm{\\Omega }=1.5\\,\\mathrm{cd}\\times R$，则$R=24\\,\\mathrm{\\Omega }$，\n此时电流表示数I=[图]$=$[图]$=0.25\\,\\mathrm{A}$，\n故答案为：（1）增大；减小．\n（2）定值电阻R0为$12\\,\\mathrm{\\Omega }$；通电$1\\,\\mathrm{min}$，R0上产生的热量$64.8\\,\\mathrm{J}$．\n（3）当光强$E=1.5\\,\\mathrm{cd}$时，电流表示数是$0.25\\,\\mathrm{A}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_ST/SYS201712301133045562792225_ST.001.png",
+      "local": "images/d9/d9120a0c9229384c3591723b8931ff8fdd1b5850.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.001.png",
+      "local": "images/c2/c2356e70bf36cb389a4135a181d914bf7f9301b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.002.png",
+      "local": "images/80/80d0c6525894bfb3d560b590e26d92c941fbf07d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.003.png",
+      "local": "images/4e/4e80705a9d9ef435f9b9b2c6c086d6a4ab3aec25.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.004.png",
+      "local": "images/cd/cdb0eac1f1e7d6080095c909ac1e49bd54768b18.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/b0efefd7/SYS201712301133045562792225_DA/SYS201712301133045562792225_DA.005.png",
+      "local": "images/37/37d77d4327567da6ed2bd985c9ac4f3ca518e95d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_69eddd78de630e260da8b595f236f883",
+  "textHash": "945fc7d5ef6e67e0a19a",
+  "crawledAt": "2026-12-11T14:09:58.650Z"
+}

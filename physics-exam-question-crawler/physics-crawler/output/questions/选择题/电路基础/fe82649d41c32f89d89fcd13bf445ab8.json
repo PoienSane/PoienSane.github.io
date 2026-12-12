@@ -1,0 +1,61 @@
+{
+  "id": "fe82649d41c32f89d89fcd13bf445ab8",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年云南省丽江市永胜县永北镇中学九年级物理竞赛试卷（解析版）",
+  "year": "2011",
+  "province": "云南",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "将一只“$2.5\\,\\mathrm{V}$ $0.2\\,\\mathrm{A}$”的小灯泡和一只家用“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的白炽大灯泡串联后接在$220\\,\\mathrm{V}$的电源上，将发生的情况是（ ）<br>A．小灯泡和大灯泡都能发光<br>B．小灯泡和大灯泡都烧坏了<br>C．小灯泡烧坏、大灯泡完好<br>D．大灯泡烧坏，小灯泡完好",
+  "options": [],
+  "answer": "<em>分析：</em>根据小灯泡（$2.5\\,\\mathrm{V}$、$O.2\\,\\mathrm{A}$）和白炽灯（22OV、$40\\,\\mathrm{W}$）的字样，求出每个灯正常工作电流和电阻，然后算出总电阻，又已知电源电压$220\\,\\mathrm{V}$，根据欧姆定律求出电路中的实际电流，与两灯的正常工作电流相比较；<br>①若电路的实际电流等于灯泡的正常工作电流，则灯泡正常发光；<br>②若电路的实际电流大于灯泡的正常工作电流，则灯泡被烧坏；<br>③若电路的实际电流小于灯泡的正常工作电流，则灯泡不会被烧坏，发光不正常工作．<br><em>解答：</em>（1）①“$2.5\\,\\mathrm{V}$ $0.2\\,\\mathrm{A}$”的小灯泡：<br>额定电流：$I_{1}=0.2\\,\\mathrm{A}$，电阻值：$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/1.png\">$=12.5\\,\\mathrm{\\Omega }$；<br>②“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的白炽大灯泡：<br>额定电流：$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/3.png\">$=0.18\\,\\mathrm{A}$，电阻值：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/5.png\">$=1210\\,\\mathrm{\\Omega }$；<br>（2）两灯串联时，电路中的实际电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/7.png\">$=0.18\\,\\mathrm{A}$<br>可见，两的灯的正常工作电流都大于电路的实际电流，<br>所以，两灯都不会被烧坏，都能发光，但都不能正常工作．<br>故选A．<br><em>点评：</em>本题考查了欧姆定律的应用、电功率计算公式的应用、串联电路电流的特点等内容，计算不是很大，但需要仔细，判断灯泡能否正常发光，除了比较电流之外也可以从比较电压入手．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "将一只“$2.5\\,\\mathrm{V}$ $0.2\\,\\mathrm{A}$”的小灯泡和一只家用“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的白炽大灯泡串联后接在$220\\,\\mathrm{V}$的电源上，将发生的情况是（ ）\nA．小灯泡和大灯泡都能发光\nB．小灯泡和大灯泡都烧坏了\nC．小灯泡烧坏、大灯泡完好\nD．大灯泡烧坏，小灯泡完好",
+  "answerText": "分析：根据小灯泡（$2.5\\,\\mathrm{V}$、$O.2\\,\\mathrm{A}$）和白炽灯（22OV、$40\\,\\mathrm{W}$）的字样，求出每个灯正常工作电流和电阻，然后算出总电阻，又已知电源电压$220\\,\\mathrm{V}$，根据欧姆定律求出电路中的实际电流，与两灯的正常工作电流相比较；\n①若电路的实际电流等于灯泡的正常工作电流，则灯泡正常发光；\n②若电路的实际电流大于灯泡的正常工作电流，则灯泡被烧坏；\n③若电路的实际电流小于灯泡的正常工作电流，则灯泡不会被烧坏，发光不正常工作．\n解答：（1）①“$2.5\\,\\mathrm{V}$ $0.2\\,\\mathrm{A}$”的小灯泡：\n额定电流：$I_{1}=0.2\\,\\mathrm{A}$，电阻值：$R_{1}=$[图]$=$[图]$=12.5\\,\\mathrm{\\Omega }$；\n②“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”的白炽大灯泡：\n额定电流：$I_{2}=$[图]$=$[图]$=0.18\\,\\mathrm{A}$，电阻值：$R_{2}=$[图]$=$[图]$=1210\\,\\mathrm{\\Omega }$；\n（2）两灯串联时，电路中的实际电流：\nI=[图]$=$[图]$=0.18\\,\\mathrm{A}$\n可见，两的灯的正常工作电流都大于电路的实际电流，\n所以，两灯都不会被烧坏，都能发光，但都不能正常工作．\n故选A．\n点评：本题考查了欧姆定律的应用、电功率计算公式的应用、串联电路电流的特点等内容，计算不是很大，但需要仔细，判断灯泡能否正常发光，除了比较电流之外也可以从比较电压入手．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/0.png",
+      "local": "images/e4/e4e6b1c6f2a22fe334c80b6c36bf8b74f3570720.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/1.png",
+      "local": "images/5a/5a82e8853344af008879986116d3d16c3ec955d8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/2.png",
+      "local": "images/47/47c73fbb21f190a4352806467809f67072768771.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/3.png",
+      "local": "images/c2/c2a962f6c57211a5283c1ccbebe74fbbd540047c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/4.png",
+      "local": "images/a3/a3ad58fe798ccd58e82459b30fbd72dd477a7af4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/5.png",
+      "local": "images/69/69969caa061bb856d9a90a5ce1a49f08db5fe9e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/6.png",
+      "local": "images/27/27743dcdfa21c900176efdadcf888944fac9e744.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181004474635942/SYS201311041810044746359012_DA/7.png",
+      "local": "images/1f/1f942fe52cf9bfb603bb2ac240b458986648ea7a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fe82649d41c32f89d89fcd13bf445ab8",
+  "textHash": "ea104db5b73011e0f527",
+  "crawledAt": "2026-12-12T09:28:43.096Z"
+}

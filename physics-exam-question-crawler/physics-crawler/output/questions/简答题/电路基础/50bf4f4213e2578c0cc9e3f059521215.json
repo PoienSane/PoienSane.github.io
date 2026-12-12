@@ -1,0 +1,33 @@
+{
+  "id": "50bf4f4213e2578c0cc9e3f059521215",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明按图甲所示的电路进行实验，当闭合开关用电器正常工作时，电压表V1和V2的指针位置完全一样，如图乙所示，则L2两端的电压为 V，L1两端的电压为 V．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132254181138108_ST/SYS201712301132254181138108_ST.001.png\" width=\"358\" height=\"144\"></p>",
+  "options": [],
+  "answer": "2；8",
+  "analysis": "【解析】试题分析：由图可知，电路是由两个电灯串联而成，两个电压表分别测的是总电压和L2两端的电压，这两个电压值是不会相等的，指针一样，说明选择的量程不同，然后根据串联电路电压的特点读出电压表的示数，然后计算出L1和L2两端的电压．从图中可以看出V1测电源电压，V2测L2两端电压，而两表指针一样，说明V1选的是大量程，V2的是小量程，则V1的示数为$10\\,\\mathrm{V}$；V2示数为$2\\,\\mathrm{V}$；又因为串联电路两端电压等于各部分电压之和，则灯L2两端电压为$2\\,\\mathrm{V}$；灯L1两端电压为$10\\,\\mathrm{V}-2\\,\\mathrm{V}=8\\,\\mathrm{V}$．故答案为：2；8．</p>",
+  "answerIsImage": false,
+  "stemText": "小明按图甲所示的电路进行实验，当闭合开关用电器正常工作时，电压表V1和V2的指针位置完全一样，如图乙所示，则L2两端的电压为 V，L1两端的电压为 V．\n[图]",
+  "answerText": "2；8 【解析】试题分析：由图可知，电路是由两个电灯串联而成，两个电压表分别测的是总电压和L2两端的电压，这两个电压值是不会相等的，指针一样，说明选择的量程不同，然后根据串联电路电压的特点读出电压表的示数，然后计算出L1和L2两端的电压．从图中可以看出V1测电源电压，V2测L2两端电压，而两表指针一样，说明V1选的是大量程，V2的是小量程，则V1的示数为$10\\,\\mathrm{V}$；V2示数为$2\\,\\mathrm{V}$；又因为串联电路两端电压等于各部分电压之和，则灯L2两端电压为$2\\,\\mathrm{V}$；灯L1两端电压为$10\\,\\mathrm{V}-2\\,\\mathrm{V}=8\\,\\mathrm{V}$．故答案为：2；8．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/939f149b/SYS201712301132254181138108_ST/SYS201712301132254181138108_ST.001.png",
+      "local": "images/53/53ba0f7aecff5d38e2e93af0a8deb0a06894fbf7.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 4,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_50bf4f4213e2578c0cc9e3f059521215",
+  "textHash": "e9a6b175997011af4be7",
+  "crawledAt": "2026-12-11T14:02:47.410Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "a425fcbd6c269317324e1122bf711d1b",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（3分）小亮为测量电阻$R_{x}$的阻值，选择了以下器材：待测电阻$R_{x}$、阻值已知的定值电阻$\\mathrm{R_{0}}$、电压不变（电压值未知）的电源一个、电流表一只、开关两个、导线若干。如图所示，小亮连接了实验电路，但实验步骤没有写完整，请你帮助完成实验步骤，并写出电阻$R_{x}$的表达式。<br>（1）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，读出此时电流表的示数$\\mathrm{I_{1}}$。<br>（2）<u> </u>，读出此时电流表的示数$\\mathrm{I_{2}}$。<br>（3）根据所测数据计算得出$R_{x}=$<u> </u>。<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/db/1/1jvk84.png\"></p>",
+  "options": [],
+  "answer": "<i>（2）闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$； （3）<img src=\"https://thumb.zyjl.cn/pic5/tikupic/cf/9/1rhv24.png\"></i></p> <p>解析<i>试题分析：开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，$\\mathrm{R_{0}}$被短路，电路中只有$R_{x}$，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/00/5/1270q2.png\">；闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{0}}$和$R_{x}$串联，<img src=\"https://thumb.zyjl.cn/pic5/tikupic/21/0/1tpu23.png\">，因为电源电压U一定，所以<img src=\"https://thumb.zyjl.cn/pic5/tikupic/39/6/wa46f.png\">，解得<img src=\"https://thumb.zyjl.cn/pic5/tikupic/65/3/6dxks.png\"><br>考点：测电阻的特殊方法</i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（3分）小亮为测量电阻$R_{x}$的阻值，选择了以下器材：待测电阻$R_{x}$、阻值已知的定值电阻$\\mathrm{R_{0}}$、电压不变（电压值未知）的电源一个、电流表一只、开关两个、导线若干。如图所示，小亮连接了实验电路，但实验步骤没有写完整，请你帮助完成实验步骤，并写出电阻$R_{x}$的表达式。\n（1）闭合开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$，读出此时电流表的示数$\\mathrm{I_{1}}$。\n（2） ，读出此时电流表的示数$\\mathrm{I_{2}}$。\n（3）根据所测数据计算得出$R_{x}=$ 。\n[图]",
+  "answerText": "（2）闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$； （3）[图]\n 解析试题分析：开关$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$闭合时，$\\mathrm{R_{0}}$被短路，电路中只有$R_{x}$，[图]；闭合开关$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$时，$\\mathrm{R_{0}}$和$R_{x}$串联，[图]，因为电源电压U一定，所以[图]，解得[图]\n考点：测电阻的特殊方法",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/db/1/1jvk84.png",
+      "local": "images/80/803281e4bf900b5d32013b6996bcd3b48a045093.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/cf/9/1rhv24.png",
+      "local": "images/e0/e0f9536f2d1e908ed293eff173ead3b53c7dd4e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/00/5/1270q2.png",
+      "local": "images/d6/d60e6bc14a2bbb46cca944c431312ce95f897468.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/21/0/1tpu23.png",
+      "local": "images/8c/8c54c93b5c9b773beb52679ac27baf86b4c3637c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/39/6/wa46f.png",
+      "local": "images/64/64d354387ab7b68b9f41a597684716282a5fe55b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/65/3/6dxks.png",
+      "local": "images/54/542aff207ac7b727efdc3bc236f80ce7161849be.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "实验题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a425fcbd6c269317324e1122bf711d1b",
+  "textHash": "85fe8038557569041eb4",
+  "crawledAt": "2026-12-12T09:30:38.318Z"
+}

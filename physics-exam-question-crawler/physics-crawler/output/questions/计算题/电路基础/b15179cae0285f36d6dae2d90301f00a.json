@@ -1,0 +1,37 @@
+{
+  "id": "b15179cae0285f36d6dae2d90301f00a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013-2014学年广东省汕头市澄海区中考模拟物理试卷（解析版）",
+  "year": "2013",
+  "province": "广东",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>（7分）如图所示的电路图中，$R1=20\\,\\mathrm{\\Omega }$，$R2=30\\,\\mathrm{\\Omega }$，电源电压不变。（设灯泡电阻不变）</p><p><img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102004002342949896/SYS201410200400286171827873_ST/SYS201410200400286171827873_ST.001.png\"></p><p>（1）当S1、S2都闭合时，电流表A1的示数为$0.5\\,\\mathrm{A}$，小灯泡恰好正常发光，求电源电压。</p><p>（2）当S1、S2都断开时，电流表A2的示数为$0.2\\,\\mathrm{A}$，求小灯泡的电阻。</p><p>（3） 当S1、S2都断开时，小灯泡的实际功率是多少?</p>",
+  "options": [],
+  "answer": "（1）$10\\,\\mathrm{V}$ （2）$20\\,\\mathrm{\\Omega }$ （3）$0.8\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>试题分析：（1）当S1、S2都闭合时，R2被短路，L与R1并联。 </p><p>电源电压：$U=U1=I1R1=0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$ </p><p>（2）当S1、S2都断开时， L与R2串联。</p><p><img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102004002342949896/SYS201410200400286171827873_DA/SYS201410200400286171827873_DA.001.png\"></p><p>灯泡电阻为：$RL=R_{\\text{总}}-R1=50\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$ </p><p>（3）灯泡实际功率：$P_{\\text{实}}=I12RL=$（$0.2\\,\\mathrm{A}$）$2\\times 20\\,\\mathrm{\\Omega }=0.8\\,\\mathrm{W}$ </p><p>考点：电路的串并联，欧姆定律应用，电功率的计算</p>",
+  "answerIsImage": false,
+  "stemText": "（7分）如图所示的电路图中，$R1=20\\,\\mathrm{\\Omega }$，$R2=30\\,\\mathrm{\\Omega }$，电源电压不变。（设灯泡电阻不变）\n[图]\n（1）当S1、S2都闭合时，电流表A1的示数为$0.5\\,\\mathrm{A}$，小灯泡恰好正常发光，求电源电压。\n（2）当S1、S2都断开时，电流表A2的示数为$0.2\\,\\mathrm{A}$，求小灯泡的电阻。\n（3） 当S1、S2都断开时，小灯泡的实际功率是多少?",
+  "answerText": "（1）$10\\,\\mathrm{V}$ （2）$20\\,\\mathrm{\\Omega }$ （3）$0.8\\,\\mathrm{W}$ 【解析】\n试题分析：（1）当S1、S2都闭合时，R2被短路，L与R1并联。 \n电源电压：$U=U1=I1R1=0.5\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$ \n（2）当S1、S2都断开时， L与R2串联。\n[图]\n灯泡电阻为：$RL=R_{\\text{总}}-R1=50\\,\\mathrm{\\Omega }-30\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$ \n（3）灯泡实际功率：$P_{\\text{实}}=I12RL=$（$0.2\\,\\mathrm{A}$）$2\\times 20\\,\\mathrm{\\Omega }=0.8\\,\\mathrm{W}$ \n考点：电路的串并联，欧姆定律应用，电功率的计算",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102004002342949896/SYS201410200400286171827873_ST/SYS201410200400286171827873_ST.001.png",
+      "local": "images/70/70b3a2a1dd209592c0e4b3d1058441e95f242099.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102004002342949896/SYS201410200400286171827873_DA/SYS201410200400286171827873_DA.001.png",
+      "local": "images/64/641e7aeac67a88d588e354e9487c7ba014fd74eb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b15179cae0285f36d6dae2d90301f00a",
+  "textHash": "90805e88d2f38396cf44",
+  "crawledAt": "2026-12-12T09:34:29.146Z"
+}

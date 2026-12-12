@@ -1,0 +1,53 @@
+{
+  "id": "c62044dc471433be9198437cee7d7aad",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201310/52868a82d5ed2.png\">在2008年北京残奥会的开幕式上，盲人火炬手平亚丽在导盲犬的带领下将圣火传给主火炬手侯斌．为隆重体现奥运点火仪式，候斌带着圣火（自己拉着绳子）缓缓上升．<br>（1）侯斌借助一个滑轮组（如图只一个动滑轮），从图中清晰可见绳子的一端被侯斌拉住，另一端是系在动滑轮上的，要构成滑轮组，上端至少需要______个定滑轮．<br>（2）为减轻重量卸掉假肢，侯斌体重有$70\\,\\mathrm{kg}$，再加上$9\\,\\mathrm{kg}$重的轮椅和火炬，动滑轮和挂架重$3\\,\\mathrm{kg}$．火炬塔的点火口在距离地面$39\\,\\mathrm{m}$高的地方，若不计摩擦和绳子的重量，侯斌从拉起离开地面到点燃火炬塔需要做多少功？装置的机械效率为多大？（g取$10\\,\\mathrm{N/kg}$）<br>（3）组委会要求侯斌从拉动绳子离开地面到点燃火炬塔只有短短$4\\,\\mathrm{min}$，他拉绳子的速度至少需要多大？</p>",
+  "options": [],
+  "answer": "解：（1）读图可知，滑轮组的绕绳从动滑轮开始，在上端共改变了两次方向，故至少需要两个定滑轮；<br>（2）读图可知，滑轮组用4段绳子吊着物体，需要承担的总重力G═（$70\\,\\mathrm{kg}+9\\,\\mathrm{kg}+3\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=820\\,\\mathrm{N}$，绳端移动的距离$s=4\\,\\mathrm{h}=4\\times 39\\,\\mathrm{m}=156\\,\\mathrm{m}$．<br>人做的总功$W_{\\text{总}}=Fs=$<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">$G\\times s=205\\,\\mathrm{N}\\times 156\\,\\mathrm{m}=31980\\,\\mathrm{J}$．有用功$W_{\\text{有}}=G_{\\text{人}}\\,\\mathrm{h}=mgh=70\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 39\\,\\mathrm{m}=27300\\,\\mathrm{J}$．<br>装置的机械效率$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/279947.png\">$=85.4\\%$．<br>（3）拉绳子的速度v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/279948.png\">$=0.65\\,\\mathrm{m/s}$．<br>答：（1）2．（2）人做的功为$31980\\,\\mathrm{J}$；装置的机械效率为85.4%．（3）拉绳子的速度至少需要$0.65\\,\\mathrm{m/s}$．<br>分析：（1）定滑轮的作用主要是改变用力的方向，看力的方向在上端被改变了几次，便可判断需要几个定滑轮；<br>（2）利用公式$W_{\\text{总}}=Fs$可求出所做的总功，再分析数据求出有用功，便可利用公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/18755.png\">求出机械效率的大小；<br>（3）根据滑轮组的结构，拉绳的距离必须是升高距离的4倍，再根据相关数据计算速度即可．<br>点评：对滑轮组特点的把握是本题的重要突破口，尤其要注意的是，人是坐在挂架上面的，即人手中的绳子也直接承担了物重．定滑轮个数的确定要根据其作用是改变用力的方向来分析．明确了滑轮组的特点，再将力与距离进行对应，可求出有用功、总功以及机械效率，同时，求速度也应该建立在对距离分析的基础上．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在2008年北京残奥会的开幕式上，盲人火炬手平亚丽在导盲犬的带领下将圣火传给主火炬手侯斌．为隆重体现奥运点火仪式，候斌带着圣火（自己拉着绳子）缓缓上升．\n（1）侯斌借助一个滑轮组（如图只一个动滑轮），从图中清晰可见绳子的一端被侯斌拉住，另一端是系在动滑轮上的，要构成滑轮组，上端至少需要______个定滑轮．\n（2）为减轻重量卸掉假肢，侯斌体重有$70\\,\\mathrm{kg}$，再加上$9\\,\\mathrm{kg}$重的轮椅和火炬，动滑轮和挂架重$3\\,\\mathrm{kg}$．火炬塔的点火口在距离地面$39\\,\\mathrm{m}$高的地方，若不计摩擦和绳子的重量，侯斌从拉起离开地面到点燃火炬塔需要做多少功？装置的机械效率为多大？（g取$10\\,\\mathrm{N/kg}$）\n（3）组委会要求侯斌从拉动绳子离开地面到点燃火炬塔只有短短$4\\,\\mathrm{min}$，他拉绳子的速度至少需要多大？",
+  "answerText": "解：（1）读图可知，滑轮组的绕绳从动滑轮开始，在上端共改变了两次方向，故至少需要两个定滑轮；\n（2）读图可知，滑轮组用4段绳子吊着物体，需要承担的总重力G═（$70\\,\\mathrm{kg}+9\\,\\mathrm{kg}+3\\,\\mathrm{kg}$）$\\times 10\\,\\mathrm{N/kg}=820\\,\\mathrm{N}$，绳端移动的距离$s=4\\,\\mathrm{h}=4\\times 39\\,\\mathrm{m}=156\\,\\mathrm{m}$．\n人做的总功$W_{\\text{总}}=Fs=$[图]$G\\times s=205\\,\\mathrm{N}\\times 156\\,\\mathrm{m}=31980\\,\\mathrm{J}$．有用功$W_{\\text{有}}=G_{\\text{人}}\\,\\mathrm{h}=mgh=70\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}\\times 39\\,\\mathrm{m}=27300\\,\\mathrm{J}$．\n装置的机械效率$\\eta =$[图]$=$[图]$=85.4\\%$．\n（3）拉绳子的速度v=[图]$=$[图]$=0.65\\,\\mathrm{m/s}$．\n答：（1）2．（2）人做的功为$31980\\,\\mathrm{J}$；装置的机械效率为85.4%．（3）拉绳子的速度至少需要$0.65\\,\\mathrm{m/s}$．\n分析：（1）定滑轮的作用主要是改变用力的方向，看力的方向在上端被改变了几次，便可判断需要几个定滑轮；\n（2）利用公式$W_{\\text{总}}=Fs$可求出所做的总功，再分析数据求出有用功，便可利用公式$\\eta =$[图]求出机械效率的大小；\n（3）根据滑轮组的结构，拉绳的距离必须是升高距离的4倍，再根据相关数据计算速度即可．\n点评：对滑轮组特点的把握是本题的重要突破口，尤其要注意的是，人是坐在挂架上面的，即人手中的绳子也直接承担了物重．定滑轮个数的确定要根据其作用是改变用力的方向来分析．明确了滑轮组的特点，再将力与距离进行对应，可求出有用功、总功以及机械效率，同时，求速度也应该建立在对距离分析的基础上．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201310/52868a82d5ed2.png",
+      "local": "images/67/6760ae902e2ce869af8d73a6f290c6be72a60dcb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/96.png",
+      "local": "images/98/98ff7d823fe0681d5419ab76c8c92c36441c8df8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18755.png",
+      "local": "images/8a/8af67f68daf3310c62ff08da7b5a13543f64b2b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/279947.png",
+      "local": "images/71/71e81626d8e62362060f37f236f6f27999751763.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/279948.png",
+      "local": "images/c1/c14b755d2d5023746ff4e43a95c56712c655083d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c62044dc471433be9198437cee7d7aad",
+  "textHash": "34640a3088b1dfee5027",
+  "crawledAt": "2026-12-12T09:58:15.362Z"
+}

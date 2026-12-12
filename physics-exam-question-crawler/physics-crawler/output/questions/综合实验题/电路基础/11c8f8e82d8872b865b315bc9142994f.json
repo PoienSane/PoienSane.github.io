@@ -1,0 +1,61 @@
+{
+  "id": "11c8f8e82d8872b865b315bc9142994f",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小艳同学在测量定值电阻Rx（大约几十$\\Omega$）实验中，实验室只有如下器材:电源、开关、导线若干、定值电阻$R=15\\,\\mathrm{\\Omega }$、两个电压表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.001.png\" width=\"17\" height=\"20\" class=\"math-img\">和<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.002.png\" width=\"15\" height=\"19\" class=\"math-img\">、滑动变阻器。她设计的电路图如下图所示，物理孙老师检查后，认为不完整。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.003.png\" width=\"160\" height=\"100\"></p><p>（1）请你将正确完整的电路图画出来</p><p>（_______）</p><p>（2）闭合开关之前，滑动变阻器的滑动端应滑至___________（选填“最左端”或“最右端”或“任意位置”）；</p><p>（3）她经过这次实验后，自己进一步设计出没有电压表，只有两个电流表的实验电路图三个，若已知电流表<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.004.png\" width=\"17\" height=\"22\" class=\"math-img\">的电阻，你认为_______种设计测量更精确（选填“A”或“B”或“C”）。</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.005.png\" width=\"335\" height=\"103\"></p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.001.png\" width=\"421\" height=\"157\"> 最右端 C",
+  "analysis": "【解析】</p><p>（1）用电压表V2测量出待测电阻的电压，根据分压原理可求出待测电阻的大小；故应将电压表V2与待测电阻并联，或者用电压表V2测量出两个电阻两端的总电压，再根据分压原理可求出待测电阻的大小；答案如下所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.002.png\" width=\"421\" height=\"157\"></p><p>（2）闭合开关之前，滑动变阻器的滑片应滑至阻值最大处最右端；</p><p>（3）A、因A2电流表也有内阻，故根据A1的示数求出的支路电压<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.003.png\" width=\"92\" height=\"24\" class=\"math-img\">不等于待测电阻的电压，由欧姆定律求出的待测电阻误差较大；</p><p>B、根据并联电路电流的规律可得出定值电阻的电流，由欧姆定律支路电压，因A2电流表也有内阻，故得出的支路电压不等于待测电阻的电压，由欧姆定律求出的待测电阻误差较大；</p><p>C、根据并联电路电流的规律可得出待测电阻的电流，根据A1的示数可求出支路电压<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.003.png\" width=\"92\" height=\"24\" class=\"math-img\">等于待测电阻的电压，由欧姆定律求出的待测电阻较准确；选C。</p>",
+  "answerIsImage": false,
+  "stemText": "小艳同学在测量定值电阻Rx（大约几十$\\Omega$）实验中，实验室只有如下器材:电源、开关、导线若干、定值电阻$R=15\\,\\mathrm{\\Omega }$、两个电压表[图]和[图]、滑动变阻器。她设计的电路图如下图所示，物理孙老师检查后，认为不完整。\n[图]\n（1）请你将正确完整的电路图画出来\n（_______）\n（2）闭合开关之前，滑动变阻器的滑动端应滑至___________（选填“最左端”或“最右端”或“任意位置”）；\n（3）她经过这次实验后，自己进一步设计出没有电压表，只有两个电流表的实验电路图三个，若已知电流表[图]的电阻，你认为_______种设计测量更精确（选填“A”或“B”或“C”）。\n[图]",
+  "answerText": "[图] 最右端 C 【解析】\n（1）用电压表V2测量出待测电阻的电压，根据分压原理可求出待测电阻的大小；故应将电压表V2与待测电阻并联，或者用电压表V2测量出两个电阻两端的总电压，再根据分压原理可求出待测电阻的大小；答案如下所示：\n[图]\n（2）闭合开关之前，滑动变阻器的滑片应滑至阻值最大处最右端；\n（3）A、因A2电流表也有内阻，故根据A1的示数求出的支路电压[图]不等于待测电阻的电压，由欧姆定律求出的待测电阻误差较大；\nB、根据并联电路电流的规律可得出定值电阻的电流，由欧姆定律支路电压，因A2电流表也有内阻，故得出的支路电压不等于待测电阻的电压，由欧姆定律求出的待测电阻误差较大；\nC、根据并联电路电流的规律可得出待测电阻的电流，根据A1的示数可求出支路电压[图]等于待测电阻的电压，由欧姆定律求出的待测电阻较准确；选C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.001.png",
+      "local": "images/e4/e48e196fcdb946f0307282daeb6545804e46f655.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.002.png",
+      "local": "images/b0/b03d18305c0401a3236081eb8c2a204c39346607.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.003.png",
+      "local": "images/d0/d040c68135e64bb955bf44747a78276193f1c3cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.004.png",
+      "local": "images/e7/e7a5af5103739417a89af39923a56603d8912755.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_ST/SYS201912180803576339783956_ST.005.png",
+      "local": "images/eb/eb09f4316bab6190b671831c8143a35ebe2a9eca.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.001.png",
+      "local": "images/a3/a3a4894a56288be9da051098c7a882672c2d9662.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.002.png",
+      "local": "images/8f/8fa60dba630b1586abd2ee4f4925930f57e40415.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803576339783956_DA/SYS201912180803576339783956_DA.003.png",
+      "local": "images/90/905794f3d39042481e591a3d11796a1b5472238c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 2,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_11c8f8e82d8872b865b315bc9142994f",
+  "textHash": "135997508489edbacff5",
+  "crawledAt": "2026-12-12T09:22:12.467Z"
+}

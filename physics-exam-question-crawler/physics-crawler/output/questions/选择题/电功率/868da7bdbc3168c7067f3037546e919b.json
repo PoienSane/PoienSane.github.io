@@ -1,0 +1,62 @@
+{
+  "id": "868da7bdbc3168c7067f3037546e919b",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5284a7c7055db.png\">一只普通照明灯泡的铭牌如图所示，下列说法中正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "灯泡的实际功率一定是$25\\,\\mathrm{W}$"
+    },
+    {
+      "label": "B",
+      "html": "将灯泡接入$110\\,\\mathrm{V}$电路中，它的实际功率为$12.5\\,\\mathrm{W}$"
+    },
+    {
+      "label": "C",
+      "html": "灯泡的额定电压是$220\\,\\mathrm{V}$"
+    },
+    {
+      "label": "D",
+      "html": "只要灯泡两端的电压小于$220\\,\\mathrm{V}$，灯泡就不发光"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：由灯泡铭牌可知，灯泡额定电压是$220\\,\\mathrm{V}$，额定功率是$25\\,\\mathrm{W}$；<br>灯泡在额定电压下的实际功率等于额定功率；<br>由电功率公式可以求出灯泡实际功率．<br>解答：A、灯泡在额定电压下的实际功率等于其额定功率$25\\,\\mathrm{W}$，在其它电压下的实际功率不等于额定功率$25\\,\\mathrm{W}$，故A错误；<br>B、灯泡实际电压$110\\,\\mathrm{V}$为额定电压$220\\,\\mathrm{V}$的<img src=\"https://thumb.zyjl.cn/pic5/latex/13.png\">，由P=<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">可知，灯泡实际功率等于其额定功率的<img src=\"https://thumb.zyjl.cn/pic5/latex/96.png\">，为$6.25\\,\\mathrm{W}$，故B错误；<br>C、由灯泡铭牌可知，灯泡额定电压是$220\\,\\mathrm{V}$，故C正确；<br>D、灯泡实际电压小于$220\\,\\mathrm{V}$时灯泡实际功率小于额定功率，但灯泡可以发光，只是灯泡发光较暗，故D错误；<br>故选C．<br>点评：本题考查了灯泡额定电压、实际功率与额定功率的关系等问题，由灯泡铭牌求出灯泡额定电压与额定功率，应用电功率公式即可正确解题．",
+  "answerIsImage": false,
+  "stemText": "[图]一只普通照明灯泡的铭牌如图所示，下列说法中正确的是",
+  "answerText": "C 分析：由灯泡铭牌可知，灯泡额定电压是$220\\,\\mathrm{V}$，额定功率是$25\\,\\mathrm{W}$；\n灯泡在额定电压下的实际功率等于额定功率；\n由电功率公式可以求出灯泡实际功率．\n解答：A、灯泡在额定电压下的实际功率等于其额定功率$25\\,\\mathrm{W}$，在其它电压下的实际功率不等于额定功率$25\\,\\mathrm{W}$，故A错误；\nB、灯泡实际电压$110\\,\\mathrm{V}$为额定电压$220\\,\\mathrm{V}$的[图]，由P=[图]可知，灯泡实际功率等于其额定功率的[图]，为$6.25\\,\\mathrm{W}$，故B错误；\nC、由灯泡铭牌可知，灯泡额定电压是$220\\,\\mathrm{V}$，故C正确；\nD、灯泡实际电压小于$220\\,\\mathrm{V}$时灯泡实际功率小于额定功率，但灯泡可以发光，只是灯泡发光较暗，故D错误；\n故选C．\n点评：本题考查了灯泡额定电压、实际功率与额定功率的关系等问题，由灯泡铭牌求出灯泡额定电压与额定功率，应用电功率公式即可正确解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5284a7c7055db.png",
+      "local": "images/b5/b5c7dccaff8520d07d31d7ce73858dbec8f90920.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/13.png",
+      "local": "images/03/03b0be235bce78c47de831da95c7fac976fbc9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/96.png",
+      "local": "images/98/98ff7d823fe0681d5419ab76c8c92c36441c8df8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_868da7bdbc3168c7067f3037546e919b",
+  "textHash": "30263257bc53a487d7f9",
+  "crawledAt": "2026-12-12T08:47:37.023Z"
+}

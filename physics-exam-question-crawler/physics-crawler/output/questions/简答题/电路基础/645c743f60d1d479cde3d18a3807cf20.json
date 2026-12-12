@@ -1,0 +1,33 @@
+{
+  "id": "645c743f60d1d479cde3d18a3807cf20",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，当闭合开关S后，当滑动变阻器的滑片在中点时，电流表的示数为0．$45\\,\\mathrm{A}$，电压表的示数为4．$5\\,\\mathrm{V}$；当滑片在最右端时，电流表的示数为0．$3\\,\\mathrm{A}$；则滑动变阻器的最大阻值是 $\\Omega$，电源电压是 V．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/e71840d3/SYS201712301310196261451205_ST/SYS201712301310196261451205_ST.001.jpeg\" width=\"143\" height=\"104\"></p>",
+  "options": [],
+  "answer": "20；9",
+  "analysis": "【解析】</p><p>试题分析：由图示可知，R1和滑动变阻器串联，电压表测R1两端的电压，电流表测电路中的电流；当滑片在中点时，由题意可得：$R1=U1/I1=4$．$5\\,\\mathrm{V}/0$．$45\\,\\mathrm{A}=10\\,\\mathrm{\\Omega }$，根据欧姆定律和串联电路的总电压等于各分电压之和可得：电源的电压$U=U1+I1\\times 1/2R2=4$．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2R2$；当滑片在最右端时，滑动变阻器的最大阻值R2与电阻R1串联，根据欧姆定律和串联电路的总电压等于各分电压之和可得：电源的电压$U=I2$（R1+R2）$=0$．$3\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+R2$），由于电源的电压不变，则：4．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2R2=0$．$3\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+R2$），解得：$R2=20\\,\\mathrm{\\Omega }$，电源的电压$U=4$．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2R2=4$．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2\\times 20\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，当闭合开关S后，当滑动变阻器的滑片在中点时，电流表的示数为0．$45\\,\\mathrm{A}$，电压表的示数为4．$5\\,\\mathrm{V}$；当滑片在最右端时，电流表的示数为0．$3\\,\\mathrm{A}$；则滑动变阻器的最大阻值是 $\\Omega$，电源电压是 V．\n[图]",
+  "answerText": "20；9 【解析】\n试题分析：由图示可知，R1和滑动变阻器串联，电压表测R1两端的电压，电流表测电路中的电流；当滑片在中点时，由题意可得：$R1=U1/I1=4$．$5\\,\\mathrm{V}/0$．$45\\,\\mathrm{A}=10\\,\\mathrm{\\Omega }$，根据欧姆定律和串联电路的总电压等于各分电压之和可得：电源的电压$U=U1+I1\\times 1/2R2=4$．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2R2$；当滑片在最右端时，滑动变阻器的最大阻值R2与电阻R1串联，根据欧姆定律和串联电路的总电压等于各分电压之和可得：电源的电压$U=I2$（R1+R2）$=0$．$3\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+R2$），由于电源的电压不变，则：4．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2R2=0$．$3\\,\\mathrm{A}\\times$（$10\\,\\mathrm{\\Omega }+R2$），解得：$R2=20\\,\\mathrm{\\Omega }$，电源的电压$U=4$．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2R2=4$．$5\\,\\mathrm{V}+0$．$45\\,\\mathrm{A}\\times 1/2\\times 20\\,\\mathrm{\\Omega }=9\\,\\mathrm{V}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/e71840d3/SYS201712301310196261451205_ST/SYS201712301310196261451205_ST.001.jpeg",
+      "local": "images/9b/9be1b8fa50279f2b006db47437af67f132103cde.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_645c743f60d1d479cde3d18a3807cf20",
+  "textHash": "43e767b5e45da57d6200",
+  "crawledAt": "2026-12-12T09:53:23.720Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "b10e9d9b100ca82ddf9e55dde017acb3",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2011-2012学年四川省宜宾市翠屏区李端中学八年级（下）期中物理试卷（解析版）",
+  "year": "2011",
+  "province": "四川",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "有一只标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的灯泡，接在9伏的电路中，<u> </u>（选填“能”或“不能”）正常工作．为使其正常工作，应在电路中<u> </u>（选填“串”或“并”）联一个阻值<u> </u>$\\Omega$的电阻，电阻此时的电功率是<u> </u>W．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）灯泡只有在额定电压下才能正常工作，根据铭牌上的额定电压和实际电压进行比较，从而判断灯泡能否正常工作；<br>（2）要想让小灯泡正常发光，小灯泡两端电压必须为额定电压，因此可利用串联分压来分析；<br>（3）小灯泡与电阻串联，可利用公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/0.png\">计算出电路中的电流，再利用公式R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/1.png\">计算出电阻；<br>（4）已知电阻分担的电压和电流，可利用公式$P_{\\text{阻}}=U_{\\text{阻}}I_{\\text{阻}}$计算电功率．<br><em>解答：</em>解：（1）“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”表示灯泡的额定电压是$6\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$，故接在$9\\,\\mathrm{V}$的电路中，灯泡不能正常工作；<br>（2）∵实际电压为$9\\,\\mathrm{V}$，而小灯泡的额定电压为$6\\,\\mathrm{V}$，<br>∴因此需要串联一个电阻分担一部分电压；<br>（3）串联电阻两端电压：$U_{\\text{阻}}=U-U_{\\text{灯}}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>通过串联电阻的电流：$I=I_{\\text{阻}}=I_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/3.png\">$=0.5\\,\\mathrm{A}$，<br>串联电阻的阻值：$R_{\\text{阻}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/5.png\">$=6\\,\\mathrm{\\Omega }$；<br>（4）电阻此时的电功率为：$P_{\\text{阻}}=U_{\\text{阻}}I_{\\text{阻}}=3\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=1.5\\,\\mathrm{W}$．<br>故答案为：不能；串； 6；$1.5\\,\\mathrm{W}$．<br><em>点评：</em>本题考查了串联分压的特点，利用串联电路的特点和欧姆定律计算出串联电阻的大小，以及利用公式$P=UI$计算实际功率．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "有一只标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”字样的灯泡，接在9伏的电路中， （选填“能”或“不能”）正常工作．为使其正常工作，应在电路中 （选填“串”或“并”）联一个阻值 $\\Omega$的电阻，电阻此时的电功率是 W．",
+  "answerText": "分析：（1）灯泡只有在额定电压下才能正常工作，根据铭牌上的额定电压和实际电压进行比较，从而判断灯泡能否正常工作；\n（2）要想让小灯泡正常发光，小灯泡两端电压必须为额定电压，因此可利用串联分压来分析；\n（3）小灯泡与电阻串联，可利用公式I=[图]计算出电路中的电流，再利用公式R=[图]计算出电阻；\n（4）已知电阻分担的电压和电流，可利用公式$P_{\\text{阻}}=U_{\\text{阻}}I_{\\text{阻}}$计算电功率．\n解答：解：（1）“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”表示灯泡的额定电压是$6\\,\\mathrm{V}$，额定功率是$3\\,\\mathrm{W}$，故接在$9\\,\\mathrm{V}$的电路中，灯泡不能正常工作；\n（2）∵实际电压为$9\\,\\mathrm{V}$，而小灯泡的额定电压为$6\\,\\mathrm{V}$，\n∴因此需要串联一个电阻分担一部分电压；\n（3）串联电阻两端电压：$U_{\\text{阻}}=U-U_{\\text{灯}}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n通过串联电阻的电流：$I=I_{\\text{阻}}=I_{\\text{灯}}=$[图]$=$[图]$=0.5\\,\\mathrm{A}$，\n串联电阻的阻值：$R_{\\text{阻}}=$[图]$=$[图]$=6\\,\\mathrm{\\Omega }$；\n（4）电阻此时的电功率为：$P_{\\text{阻}}=U_{\\text{阻}}I_{\\text{阻}}=3\\,\\mathrm{V}\\times 0.5\\,\\mathrm{A}=1.5\\,\\mathrm{W}$．\n故答案为：不能；串； 6；$1.5\\,\\mathrm{W}$．\n点评：本题考查了串联分压的特点，利用串联电路的特点和欧姆定律计算出串联电阻的大小，以及利用公式$P=UI$计算实际功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/0.png",
+      "local": "images/fe/fee3ecfa9c331d7b98f08ead8bc38fbaa94dcbf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/1.png",
+      "local": "images/16/16f41076ef61164df3d6dd9e866962d0d979b436.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/2.png",
+      "local": "images/5e/5e769fbf378e2e0b9237de6e55e5d12e9c289633.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/3.png",
+      "local": "images/1d/1d2704ea33079e589286e918754674cf28ef2000.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/4.png",
+      "local": "images/f6/f698d1acf1fb1fb3d2758ae0c46e2a1ab81dbbf2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160751194367870/SYS201310281607511943678022_DA/5.png",
+      "local": "images/39/390ac99f12aa67956a16697d7a15cb662c2be83c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 21,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_b10e9d9b100ca82ddf9e55dde017acb3",
+  "textHash": "736db91714e431623d09",
+  "crawledAt": "2026-12-12T09:12:10.773Z"
+}

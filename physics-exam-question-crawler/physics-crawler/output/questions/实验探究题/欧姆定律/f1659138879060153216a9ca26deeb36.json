@@ -1,0 +1,49 @@
+{
+  "id": "f1659138879060153216a9ca26deeb36",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "欧姆定律",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年实验中学八年级（下）期中物理质量检测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "小王同学在实践活动中自制了一个可调节亮度的台灯，他设计的电路如图所示．灯泡上标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”，滑动变阻器R上标有“$990\\,\\mathrm{\\Omega }$ $5\\,\\mathrm{A}$”设灯泡的电阻不随温度改变，电源电压保持$220\\,\\mathrm{V}$不变，求：<br>（1）灯泡的电阻；<br>（2）灯泡最亮时和最暗时，灯泡实际消耗的电功率；<br>（3）灯泡最暗时，滑动变阻器每分钟产生的热量．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由台灯的铭牌信息可知灯泡的额定电压及额定功率，则由功率公式可求得灯泡的电阻；<br>（2）当滑动变阻器接入电阻最小时，由欧姆定律可得，电路中电流最大，则灯泡消耗的功率最大，灯泡最亮；当滑动变阻器全部接入时，由欧姆定律可得电路中电流最小，则灯泡的功率最小；<br>（3）由焦耳定律可求得变阻器每分钟产生的热量．<br><em>解答：</em>解：（1）由功率公式得：<br>电灯电阻$R_{\\text{灯}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/1.png\">$=1210\\,\\mathrm{\\Omega }$．<br>（2）当$R_{\\text{小}}=0$时，灯最亮，$U_{\\text{灯}}=220\\,\\mathrm{V}$，故$P_{\\text{亮}}=40\\,\\mathrm{W}$；<br>灯最暗时，灯与R串联，$R=990\\,\\mathrm{\\Omega }$；<br>则由欧姆定律可得：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/3.png\">$=0.1\\,\\mathrm{A}$； <br>$P_{\\text{暗}}=I^{2}R_{\\text{灯}}=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 1210\\,\\mathrm{\\Omega }=12.1\\,\\mathrm{W}$． <br>（3）灯最暗时，变阻器每分钟产生的热量：<br>$Q=I^{2}Rt=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 990\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=594\\,\\mathrm{J}$． <br>答：（1）电灯的电阻为$1210\\,\\mathrm{\\Omega }$；<br>（2）灯泡最亮时消耗的功率$40\\,\\mathrm{W}$，灯泡最暗时灯泡消耗的功率为$12.1\\,\\mathrm{W}$；<br>（3）灯最暗时，变阻器每分钟产生的热量为$594\\,\\mathrm{J}$．<br><em>点评：</em>本题考查欧姆定律的使用、功率公式及焦耳定律，要求学生对以上内容及能做到熟练应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小王同学在实践活动中自制了一个可调节亮度的台灯，他设计的电路如图所示．灯泡上标有“$220\\,\\mathrm{V}$ $40\\,\\mathrm{W}$”，滑动变阻器R上标有“$990\\,\\mathrm{\\Omega }$ $5\\,\\mathrm{A}$”设灯泡的电阻不随温度改变，电源电压保持$220\\,\\mathrm{V}$不变，求：\n（1）灯泡的电阻；\n（2）灯泡最亮时和最暗时，灯泡实际消耗的电功率；\n（3）灯泡最暗时，滑动变阻器每分钟产生的热量．\n[图]",
+  "answerText": "分析：（1）由台灯的铭牌信息可知灯泡的额定电压及额定功率，则由功率公式可求得灯泡的电阻；\n（2）当滑动变阻器接入电阻最小时，由欧姆定律可得，电路中电流最大，则灯泡消耗的功率最大，灯泡最亮；当滑动变阻器全部接入时，由欧姆定律可得电路中电流最小，则灯泡的功率最小；\n（3）由焦耳定律可求得变阻器每分钟产生的热量．\n解答：解：（1）由功率公式得：\n电灯电阻$R_{\\text{灯}}=$[图]$=$[图]$=1210\\,\\mathrm{\\Omega }$．\n（2）当$R_{\\text{小}}=0$时，灯最亮，$U_{\\text{灯}}=220\\,\\mathrm{V}$，故$P_{\\text{亮}}=40\\,\\mathrm{W}$；\n灯最暗时，灯与R串联，$R=990\\,\\mathrm{\\Omega }$；\n则由欧姆定律可得：\nI=[图]$=$[图]$=0.1\\,\\mathrm{A}$； \n$P_{\\text{暗}}=I^{2}R_{\\text{灯}}=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 1210\\,\\mathrm{\\Omega }=12.1\\,\\mathrm{W}$． \n（3）灯最暗时，变阻器每分钟产生的热量：\n$Q=I^{2}Rt=$（$0.1\\,\\mathrm{A}$）$^{2}\\times 990\\,\\mathrm{\\Omega }\\times 60\\,\\mathrm{s}=594\\,\\mathrm{J}$． \n答：（1）电灯的电阻为$1210\\,\\mathrm{\\Omega }$；\n（2）灯泡最亮时消耗的功率$40\\,\\mathrm{W}$，灯泡最暗时灯泡消耗的功率为$12.1\\,\\mathrm{W}$；\n（3）灯最暗时，变阻器每分钟产生的热量为$594\\,\\mathrm{J}$．\n点评：本题考查欧姆定律的使用、功率公式及焦耳定律，要求学生对以上内容及能做到熟练应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_ST/images0.png",
+      "local": "images/7d/7de260caf4a481de3e91f3f15d4b7f3d12c690bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/0.png",
+      "local": "images/63/635be41697f1fe2ddb5209f47dd6f84efd0ef4b5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/1.png",
+      "local": "images/e9/e9dc854c381d768f24d07544502b8d0cccc2fed6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/2.png",
+      "local": "images/65/65e5d995d57de9b6b99fb38968df92e1851543e8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788024_DA/3.png",
+      "local": "images/29/29f369069460a152d2091bb49cccc30e7f8b8d1f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 24,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f1659138879060153216a9ca26deeb36",
+  "textHash": "a0fdf4fffe9e712241f5",
+  "crawledAt": "2026-12-12T09:01:32.988Z"
+}

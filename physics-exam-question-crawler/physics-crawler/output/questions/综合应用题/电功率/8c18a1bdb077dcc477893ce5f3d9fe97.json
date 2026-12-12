@@ -1,0 +1,69 @@
+{
+  "id": "8c18a1bdb077dcc477893ce5f3d9fe97",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小明家有一个容量为$1.2\\,\\mathrm{L}$的自动电热水壶，铭牌上标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”字样，将其装满初温为$20^\\circ\\mathrm{C}$的水后接入家庭电路中．小明家的电子式电能表的表盘上标有“3000imp/kWh”（imp指的是电能表上指示灯闪烁的次数）．求：[水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），外界大气压为一个标准大气压]<br>（1）电热水壶正常工作时的电阻；<br>（2）如果不计能量损失，电水壶正常工作烧开一满壶水需要的时间．<br>（3）如果此时其他用电器全部关闭，电能表表盘指示灯闪烁次数．</p>",
+  "options": [],
+  "answer": "<br>（1）解：由P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.001.png\" width=\"16\" height=\"35\" class=\"math-img\"> 可得，电热水壶正常工作时的电阻： </p><p>R= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.002.png\" width=\"20\" height=\"40\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.003.png\" width=\"47\" height=\"35\" class=\"math-img\"> $=48.4\\,\\mathrm{\\Omega }$</p><p><br>（2）解：由$\\rho =$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.004.png\" width=\"12\" height=\"32\" class=\"math-img\"> 可得，电热水壶中水的质量： </p><p>$m=\\rho V=1.0\\times 103\\,\\mathrm{kg/m}3\\times 1.2\\times 10$﹣$3\\,\\mathrm{m}3=1.2\\,\\mathrm{kg}$，</p><p>电热水壶烧开水吸收的热量：</p><p>$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 1.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=4.032\\times 105\\,\\mathrm{J}$，</p><p>不计能量损失，则电热水壶消耗的电能：</p><p>$W=Q_{\\text{吸}}=4.032\\times 105\\,\\mathrm{J}$，</p><p>由P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.005.png\" width=\"14\" height=\"32\" class=\"math-img\"> 可得，电水壶正常工作时烧开一满壶水需要的时间：</p><p>t′$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.006.png\" width=\"19\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.007.png\" width=\"73\" height=\"35\" class=\"math-img\"> $=403.2\\,\\mathrm{s}$</p><p><br>（3）解：电热水壶消耗的电能： </p><p>$W=4.032\\times 105\\,\\mathrm{J}=4.032\\times 105\\times$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.008.png\" width=\"53\" height=\"35\" class=\"math-img\"> $kWh=0.112kWh$；</p><p>根据电能表参数“3000imp/kWh”可知，指示灯闪烁一次消耗的电能为 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.009.png\" width=\"30\" height=\"32\" class=\"math-img\"> kWh，</p><p>则这段时间内电能表表盘指示灯闪烁次数：</p><p>n= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.010.png\" width=\"69\" height=\"43\"> $=336$次",
+  "analysis": "【解析】（1）已知电热水壶的额定电压和额定功率，根据$P=UI=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.001.png\" width=\"16\" height=\"35\" class=\"math-img\"> 求出电热水壶正常工作时的电阻；（2）已知水壶的容积和水的密度，利用密度公式计算壶内水的质量，再利用公式$Q=cm\\Delta t$可求水烧开时吸收的热量；在不计能量损失的情况下，水吸收的热量等于消耗的电能，$Q=W$，水壶的额定功率已知，根据公式P= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.005.png\" width=\"14\" height=\"32\" class=\"math-img\"> 求电水壶正常工作时烧开一满壶水需要的时间；（3）已知脉冲式电能表表盘上有“3000imp/kWh”的信息，指示灯闪烁一次消耗的电能为 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.009.png\" width=\"30\" height=\"32\" class=\"math-img\"> kWh，消耗的电能已经求出，可求指示灯闪烁的次数．</p>",
+  "answerIsImage": false,
+  "stemText": "小明家有一个容量为$1.2\\,\\mathrm{L}$的自动电热水壶，铭牌上标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”字样，将其装满初温为$20^\\circ\\mathrm{C}$的水后接入家庭电路中．小明家的电子式电能表的表盘上标有“3000imp/kWh”（imp指的是电能表上指示灯闪烁的次数）．求：[水的比热容为$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$），外界大气压为一个标准大气压]\n（1）电热水壶正常工作时的电阻；\n（2）如果不计能量损失，电水壶正常工作烧开一满壶水需要的时间．\n（3）如果此时其他用电器全部关闭，电能表表盘指示灯闪烁次数．",
+  "answerText": "（1）解：由P= [图] 可得，电热水壶正常工作时的电阻： \nR= [图] $=$ [图] $=48.4\\,\\mathrm{\\Omega }$\n（2）解：由$\\rho =$ [图] 可得，电热水壶中水的质量： \n$m=\\rho V=1.0\\times 103\\,\\mathrm{kg/m}3\\times 1.2\\times 10$﹣$3\\,\\mathrm{m}3=1.2\\,\\mathrm{kg}$，\n电热水壶烧开水吸收的热量：\n$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 1.2\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=4.032\\times 105\\,\\mathrm{J}$，\n不计能量损失，则电热水壶消耗的电能：\n$W=Q_{\\text{吸}}=4.032\\times 105\\,\\mathrm{J}$，\n由P= [图] 可得，电水壶正常工作时烧开一满壶水需要的时间：\nt′$=$ [图] $=$ [图] $=403.2\\,\\mathrm{s}$\n（3）解：电热水壶消耗的电能： \n$W=4.032\\times 105\\,\\mathrm{J}=4.032\\times 105\\times$ [图] $kWh=0.112kWh$；\n根据电能表参数“3000imp/kWh”可知，指示灯闪烁一次消耗的电能为 [图] kWh，\n则这段时间内电能表表盘指示灯闪烁次数：\nn= [图] $=336$次 【解析】（1）已知电热水壶的额定电压和额定功率，根据$P=UI=$ [图] 求出电热水壶正常工作时的电阻；（2）已知水壶的容积和水的密度，利用密度公式计算壶内水的质量，再利用公式$Q=cm\\Delta t$可求水烧开时吸收的热量；在不计能量损失的情况下，水吸收的热量等于消耗的电能，$Q=W$，水壶的额定功率已知，根据公式P= [图] 求电水壶正常工作时烧开一满壶水需要的时间；（3）已知脉冲式电能表表盘上有“3000imp/kWh”的信息，指示灯闪烁一次消耗的电能为 [图] kWh，消耗的电能已经求出，可求指示灯闪烁的次数．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.001.png",
+      "local": "images/e1/e17f77813bc3bf126aba17f4284297e2f1303e88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.002.png",
+      "local": "images/9f/9f3e7ecc0f9498ae25c211e5edd659d05fb16a28.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.003.png",
+      "local": "images/65/6516511090516fd1228a355a7a403831453e6a6e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.004.png",
+      "local": "images/ae/ae7d3a29768b04224eae73b66744fe99355d2348.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.005.png",
+      "local": "images/f4/f49d58670a238a41b46a087dc7bf6daccf0a9487.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.006.png",
+      "local": "images/10/1005546d87151be71b5d71100dcf63e381bee28d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.007.png",
+      "local": "images/6c/6c4b259bb93e1e0e548d715b30121a58c98e558b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.008.png",
+      "local": "images/90/90d8e915878025866db4406ecd93d558c0859727.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.009.png",
+      "local": "images/3b/3b6a243db1eec6f4faa530452c7faaefe1a55caf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/07/19/19/5307e89f/SYS201707191951540008687348_DA/SYS201707191951540008687348_DA.010.png",
+      "local": "images/b2/b200683d24500fdc4336b0ba7c8928e63f110b64.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 28,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8c18a1bdb077dcc477893ce5f3d9fe97",
+  "textHash": "052337145f6466ab332a",
+  "crawledAt": "2026-12-12T09:46:53.648Z"
+}

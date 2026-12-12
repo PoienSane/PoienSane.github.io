@@ -1,0 +1,41 @@
+{
+  "id": "9394e74ad15378e41e2b64a9c19ce244",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>甲、乙两名同学在相距$1000\\,\\mathrm{m}$的跑道两端同时相向起跑，甲的平均速度是$6\\,\\mathrm{m/s}$，经过$100\\,\\mathrm{s}$后与乙相遇，那么乙的平均速度是________$m/s$，相遇时乙跑过的路程是________m．</p>",
+  "options": [],
+  "answer": "4 400",
+  "analysis": "分析：由速度公式的变形公式可以求出甲的路程，甲乙相遇时，甲乙路程之和等于两者最初间的距离，据此分析答题．<br>解答：∵v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">，<br>∴甲的路程$s_{\\text{甲}}=v_{\\text{甲}}\\,\\mathrm{t}=6\\,\\mathrm{m/s}\\times 100\\,\\mathrm{s}=600\\,\\mathrm{m}$；<br>相遇时，乙的路程$s_{\\text{乙}}=s-s_{\\text{甲}}=1000\\,\\mathrm{m}-600\\,\\mathrm{m}=400\\,\\mathrm{m}$，<br>乙的平均速度$v_{\\text{乙}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/185888.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/339268.png\">$4\\,\\mathrm{m/s}$；<br>故答案为：4；400．<br>点评：本题考查了求乙的速度、乙的路程问题，熟练应用速度公式及其变形公式、知道相遇时甲乙的路程之和等于甲乙两者间最初的距离．",
+  "answerIsImage": false,
+  "stemText": "甲、乙两名同学在相距$1000\\,\\mathrm{m}$的跑道两端同时相向起跑，甲的平均速度是$6\\,\\mathrm{m/s}$，经过$100\\,\\mathrm{s}$后与乙相遇，那么乙的平均速度是________$m/s$，相遇时乙跑过的路程是________m．",
+  "answerText": "4 400 分析：由速度公式的变形公式可以求出甲的路程，甲乙相遇时，甲乙路程之和等于两者最初间的距离，据此分析答题．\n解答：∵v=[图]，\n∴甲的路程$s_{\\text{甲}}=v_{\\text{甲}}\\,\\mathrm{t}=6\\,\\mathrm{m/s}\\times 100\\,\\mathrm{s}=600\\,\\mathrm{m}$；\n相遇时，乙的路程$s_{\\text{乙}}=s-s_{\\text{甲}}=1000\\,\\mathrm{m}-600\\,\\mathrm{m}=400\\,\\mathrm{m}$，\n乙的平均速度$v_{\\text{乙}}=$[图]$=$[图]$4\\,\\mathrm{m/s}$；\n故答案为：4；400．\n点评：本题考查了求乙的速度、乙的路程问题，熟练应用速度公式及其变形公式、知道相遇时甲乙的路程之和等于甲乙两者间最初的距离．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/185888.png",
+      "local": "images/1a/1ae7c28cb0e7ac863282dbd9b3f494357b2ffbc1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/339268.png",
+      "local": "images/2c/2c4aa9de99e351d4c86f56dda5d44de7ebc6ac82.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9394e74ad15378e41e2b64a9c19ce244",
+  "textHash": "4fb9700cdb0729eb1d37",
+  "crawledAt": "2026-12-12T09:41:47.797Z"
+}

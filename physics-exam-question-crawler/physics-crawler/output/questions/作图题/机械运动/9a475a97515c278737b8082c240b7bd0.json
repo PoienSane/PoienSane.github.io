@@ -1,0 +1,37 @@
+{
+  "id": "9a475a97515c278737b8082c240b7bd0",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "机械运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>汽车在公路上做匀速直线运动，某时刻后驾驶员踩下油门，汽车速度均匀变化，车速随时间：变化的数据如下表。</p></strong><p>（1）根据表格数据，在图中描点画出汽车的v﹣t图象。</p><p>（_______）</p><p>（2）汽车做匀速直线运动时，速度大小为_____。</p><p>（3）车速v与时间t的关系式为＝_____（不必写单位）。</p><table><tbody><tr><td><p>时间$t/s$</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td></tr><tr><td><p>速度（$m/s$）</p></td><td><p>8</p></td><td><p>10</p></td><td><p>12</p></td><td><p>14</p></td><td><p>16</p></td><td><p>18</p></td></tr></tbody></table><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/07/05/08/7e0af726/SYS201907050808458955446157_ST/SYS201907050808458955446157_ST.001.png\" width=\"190\" height=\"187\"></p>",
+  "options": [],
+  "answer": "<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/07/05/08/7e0af726/SYS201907050808458955446157_DA/SYS201907050808458955446157_DA.001.png\" width=\"194\" height=\"187\"> $8\\,\\mathrm{m/s}$ v＝2t+6",
+  "analysis": "【解析】</p><p>结合v-t图像进行分析；</p><p>（1）在v﹣t图象中，找到（1，8）等六组对应的v-t 值，描点连线得到v﹣t图象如下：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/07/05/08/7e0af726/SYS201907050808458955446157_DA/SYS201907050808458955446157_DA.001.png\" width=\"194\" height=\"187\"></p><p>（2）由数据知，第1秒时速度是$8\\,\\mathrm{m/s}$，之前汽车一直做匀速直线运动，所以之前的速度也是$8\\,\\mathrm{m/s}$；</p><p>（3）由图象知，v﹣t图象是一条不经原点的直线，所以是一次函数。设其表达式为v＝kt+b，当t1＝$1\\,\\mathrm{s}$，v1＝$8\\,\\mathrm{m/s}$，即8＝$k\\times 1+b$﹣﹣①；当t2＝$2\\,\\mathrm{s}$，v2＝$10\\,\\mathrm{m/s}$，即10＝$k\\times 2+b$﹣﹣②；解由①②组成的方程组得k＝2，b＝6，所以车速v与时间t的关系式为v＝2t+6。</p>",
+  "answerIsImage": false,
+  "stemText": "汽车在公路上做匀速直线运动，某时刻后驾驶员踩下油门，汽车速度均匀变化，车速随时间：变化的数据如下表。\n（1）根据表格数据，在图中描点画出汽车的v﹣t图象。\n（_______）\n（2）汽车做匀速直线运动时，速度大小为_____。\n（3）车速v与时间t的关系式为＝_____（不必写单位）。\n时间$t/s$\n | 1\n | 2\n | 3\n | 4\n | 5\n | 6\n | \n速度（$m/s$）\n | 8\n | 10\n | 12\n | 14\n | 16\n | 18\n | \n[图]",
+  "answerText": "[图] $8\\,\\mathrm{m/s}$ v＝2t+6 【解析】\n结合v-t图像进行分析；\n（1）在v﹣t图象中，找到（1，8）等六组对应的v-t 值，描点连线得到v﹣t图象如下：\n[图]\n（2）由数据知，第1秒时速度是$8\\,\\mathrm{m/s}$，之前汽车一直做匀速直线运动，所以之前的速度也是$8\\,\\mathrm{m/s}$；\n（3）由图象知，v﹣t图象是一条不经原点的直线，所以是一次函数。设其表达式为v＝kt+b，当t1＝$1\\,\\mathrm{s}$，v1＝$8\\,\\mathrm{m/s}$，即8＝$k\\times 1+b$﹣﹣①；当t2＝$2\\,\\mathrm{s}$，v2＝$10\\,\\mathrm{m/s}$，即10＝$k\\times 2+b$﹣﹣②；解由①②组成的方程组得k＝2，b＝6，所以车速v与时间t的关系式为v＝2t+6。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/07/05/08/7e0af726/SYS201907050808458955446157_ST/SYS201907050808458955446157_ST.001.png",
+      "local": "images/4c/4c41a68280d1196c430eae06d97277619dad75d5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/07/05/08/7e0af726/SYS201907050808458955446157_DA/SYS201907050808458955446157_DA.001.png",
+      "local": "images/fe/fee6ef7a959c60d9cb22e9c911b5b75f4d819049.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9a475a97515c278737b8082c240b7bd0",
+  "textHash": "9eae4aa7160a94831191",
+  "crawledAt": "2026-12-12T09:09:22.181Z"
+}

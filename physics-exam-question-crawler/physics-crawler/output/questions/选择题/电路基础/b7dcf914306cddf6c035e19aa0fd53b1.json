@@ -1,0 +1,41 @@
+{
+  "id": "b7dcf914306cddf6c035e19aa0fd53b1",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小明按如图所示电路图做实验，R1、R2均为定值电阻。闭合开关S断开开关S1时，电流表示数为$0.5\\,\\mathrm{A}$，电压表示数为$6\\,\\mathrm{V}$；同时闭合开关S和S1，电流表示数为$0.8\\,\\mathrm{A}$，电压表示数为$2.4\\,\\mathrm{V}$。比较上述两种情况，以下说法正确的是（ ）</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606105077381840_ST/SYS202012030606105077381840_ST.001.png\" width=\"128\" height=\"88\"></p><p>A.闭合开关S1后，电源电压不变</p><p>B.闭合开关S1后，R1两端电压变大</p><p>C.闭合开关S1后，流过R1的电流变大</p><p>D.闭合开关S1后，流过R1的电流变小</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>由电路图可知，闭合开关S断开开关S1时，只有R1定值电阻一个电阻接入电路，电压表测量电源电压；同时闭合开关S和S1，两个电阻并联，电流表测量干路电流，电压表仍然测量电源电源：</p><p>A．闭合开关S1前后，电压表都是测量的电源电压，而两次测量结果不同，故电源电压有变化，故A错误；</p><p>B．闭合开关S1前后，R1两端电压为电源电压，R1两端电压变小，故B错误；</p><p>CD．闭合开关S1前，流过R1的电流为$0.5\\,\\mathrm{A}$，其电阻为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606105077381840_DA/SYS202012030606105077381840_DA.001.png\" width=\"147\" height=\"45\"></p><p>闭合开关S1后，流过R1的电流为</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606105077381840_DA/SYS202012030606105077381840_DA.002.png\" width=\"157\" height=\"52\"></p><p>故流过R1的电流变小，故C错误、D正确。</p><p>故选D。</p>",
+  "answerIsImage": false,
+  "stemText": "小明按如图所示电路图做实验，R1、R2均为定值电阻。闭合开关S断开开关S1时，电流表示数为$0.5\\,\\mathrm{A}$，电压表示数为$6\\,\\mathrm{V}$；同时闭合开关S和S1，电流表示数为$0.8\\,\\mathrm{A}$，电压表示数为$2.4\\,\\mathrm{V}$。比较上述两种情况，以下说法正确的是（ ）\n[图]\nA.闭合开关S1后，电源电压不变\nB.闭合开关S1后，R1两端电压变大\nC.闭合开关S1后，流过R1的电流变大\nD.闭合开关S1后，流过R1的电流变小",
+  "answerText": "D 【解析】\n由电路图可知，闭合开关S断开开关S1时，只有R1定值电阻一个电阻接入电路，电压表测量电源电压；同时闭合开关S和S1，两个电阻并联，电流表测量干路电流，电压表仍然测量电源电源：\nA．闭合开关S1前后，电压表都是测量的电源电压，而两次测量结果不同，故电源电压有变化，故A错误；\nB．闭合开关S1前后，R1两端电压为电源电压，R1两端电压变小，故B错误；\nCD．闭合开关S1前，流过R1的电流为$0.5\\,\\mathrm{A}$，其电阻为\n[图]\n闭合开关S1后，流过R1的电流为\n[图]\n故流过R1的电流变小，故C错误、D正确。\n故选D。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606105077381840_ST/SYS202012030606105077381840_ST.001.png",
+      "local": "images/35/3576004f8fde97ff4c43a04ee2408b7c4536a2cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606105077381840_DA/SYS202012030606105077381840_DA.001.png",
+      "local": "images/3d/3d71c0a40c4cdb660893db7e3aea8c76cf3f4103.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2020/12/03/06/e591d02b/SYS202012030606105077381840_DA/SYS202012030606105077381840_DA.002.png",
+      "local": "images/ea/ea56a040147bbfe5e72e43eb9f243be991117b88.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b7dcf914306cddf6c035e19aa0fd53b1",
+  "textHash": "3cb4ad67613423a0fc82",
+  "crawledAt": "2026-12-12T08:54:22.076Z"
+}

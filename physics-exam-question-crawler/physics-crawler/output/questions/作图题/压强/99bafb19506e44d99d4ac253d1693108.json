@@ -1,0 +1,81 @@
+{
+  "id": "99bafb19506e44d99d4ac253d1693108",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "压强",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>一名体重为$500\\,\\mathrm{N}$、双脚与地面接触面积为$0.04\\,\\mathrm{m}2$的学生站在水平地面上，要用滑轮组在$20\\,\\mathrm{s}$内将$600\\,\\mathrm{N}$的重物匀速提升$1\\,\\mathrm{m}$．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_ST/SYS201712301248382276809352_ST.001.png\" width=\"116\" height=\"169\"></p><p>（1）他站在地面上时对地面的压强多大？</p><p>（2）画出滑轮组的绕线方式；</p><p>（3）若匀速提升过程中滑轮组的机械效率是75%，拉力F多大？拉力的功率多大？</p>",
+  "options": [],
+  "answer": "（1）他站在地面上时对地面的压强为$1.25\\times 104\\,\\mathrm{Pa}$；</p><p>（2）滑轮组的绕线方式如上图所示；</p><p>（3）拉力F为$400\\,\\mathrm{N}$，拉力的功率为$40\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>试题分析：（1）他站在地面上时对地面的压力和自己的体重相等，又知道双脚与地面接触面积，根据p=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\">求出对地面的压强；</p><p>（2）在使用滑轮组提升重物时，既要考虑到它的省力情况，还应注意动力的施力方向；</p><p>（3）由图可知滑轮组绳子的有效股数，根据$s=nh$求出绳端移动的距离，根据$W=Gh$求出有用功，利用$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.002.png\" width=\"28\" height=\"47\">$\\times 100\\%$求出总功，利用$W=Fs$求出拉力的大小，利用P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.003.png\" width=\"13\" height=\"35\" class=\"math-img\">求出拉力的功率．</p><p>解：（1）他站在地面上时对地面的压力：</p><p>$F=G=500\\,\\mathrm{N}$，</p><p>对地面的压强：</p><p>p=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.001.png\" width=\"13\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.004.png\" width=\"56\" height=\"41\">$=1.25\\times 104\\,\\mathrm{Pa}$；</p><p>（2）因为滑轮组要求站在地面上提升重物，</p><p>所以，最终的绳子自由端方向向下，则绳子的起始端应在动滑轮上，如图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.005.png\" width=\"118\" height=\"169\"></p><p>（3）由图可知，$n=2$，则绳端移动的距离：</p><p>$s=nh=2\\times 1\\,\\mathrm{m}=2\\,\\mathrm{m}$，</p><p>拉力做的有用功：</p><p>$W_{\\text{有}}=Gh=600\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=600\\,\\mathrm{J}$，</p><p>由$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.006.png\" width=\"28\" height=\"47\">$\\times 100\\%$可得，拉力做的总功：</p><p>$W_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.007.png\" width=\"28\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.008.png\" width=\"37\" height=\"35\" class=\"math-img\">$=800\\,\\mathrm{J}$，</p><p>由$W=Fs$可得，拉力的大小：</p><p>F=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.009.png\" width=\"28\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.010.png\" width=\"37\" height=\"35\" class=\"math-img\">$=400\\,\\mathrm{N}$，</p><p>拉力的功率：</p><p>P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.011.png\" width=\"28\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.012.png\" width=\"37\" height=\"35\" class=\"math-img\">$=40\\,\\mathrm{W}$．</p><p>答：（1）他站在地面上时对地面的压强为$1.25\\times 104\\,\\mathrm{Pa}$；</p><p>（2）滑轮组的绕线方式如上图所示；</p><p>（3）拉力F为$400\\,\\mathrm{N}$，拉力的功率为$40\\,\\mathrm{W}$．</p>",
+  "answerIsImage": false,
+  "stemText": "一名体重为$500\\,\\mathrm{N}$、双脚与地面接触面积为$0.04\\,\\mathrm{m}2$的学生站在水平地面上，要用滑轮组在$20\\,\\mathrm{s}$内将$600\\,\\mathrm{N}$的重物匀速提升$1\\,\\mathrm{m}$．\n[图]\n（1）他站在地面上时对地面的压强多大？\n（2）画出滑轮组的绕线方式；\n（3）若匀速提升过程中滑轮组的机械效率是75%，拉力F多大？拉力的功率多大？",
+  "answerText": "（1）他站在地面上时对地面的压强为$1.25\\times 104\\,\\mathrm{Pa}$；\n（2）滑轮组的绕线方式如上图所示；\n（3）拉力F为$400\\,\\mathrm{N}$，拉力的功率为$40\\,\\mathrm{W}$ 【解析】\n试题分析：（1）他站在地面上时对地面的压力和自己的体重相等，又知道双脚与地面接触面积，根据p=[图]求出对地面的压强；\n（2）在使用滑轮组提升重物时，既要考虑到它的省力情况，还应注意动力的施力方向；\n（3）由图可知滑轮组绳子的有效股数，根据$s=nh$求出绳端移动的距离，根据$W=Gh$求出有用功，利用$\\eta =$[图]$\\times 100\\%$求出总功，利用$W=Fs$求出拉力的大小，利用P=[图]求出拉力的功率．\n解：（1）他站在地面上时对地面的压力：\n$F=G=500\\,\\mathrm{N}$，\n对地面的压强：\np=[图]$=$[图]$=1.25\\times 104\\,\\mathrm{Pa}$；\n（2）因为滑轮组要求站在地面上提升重物，\n所以，最终的绳子自由端方向向下，则绳子的起始端应在动滑轮上，如图所示：\n[图]\n（3）由图可知，$n=2$，则绳端移动的距离：\n$s=nh=2\\times 1\\,\\mathrm{m}=2\\,\\mathrm{m}$，\n拉力做的有用功：\n$W_{\\text{有}}=Gh=600\\,\\mathrm{N}\\times 1\\,\\mathrm{m}=600\\,\\mathrm{J}$，\n由$\\eta =$[图]$\\times 100\\%$可得，拉力做的总功：\n$W_{\\text{总}}=$[图]$=$[图]$=800\\,\\mathrm{J}$，\n由$W=Fs$可得，拉力的大小：\nF=[图]$=$[图]$=400\\,\\mathrm{N}$，\n拉力的功率：\nP=[图]$=$[图]$=40\\,\\mathrm{W}$．\n答：（1）他站在地面上时对地面的压强为$1.25\\times 104\\,\\mathrm{Pa}$；\n（2）滑轮组的绕线方式如上图所示；\n（3）拉力F为$400\\,\\mathrm{N}$，拉力的功率为$40\\,\\mathrm{W}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_ST/SYS201712301248382276809352_ST.001.png",
+      "local": "images/5e/5eba799a608c4c3f3696425db5b3b937a9e8aa9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.001.png",
+      "local": "images/93/933ef8aa515d00c8e77b3e28fbf917b69b34ec00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.002.png",
+      "local": "images/a5/a53245176ffaf00931458db8aec51eeb9172fcb8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.003.png",
+      "local": "images/e0/e06c61b4b5e684045e341160121307775a1b2a9c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.004.png",
+      "local": "images/1a/1ae54d99e5109fe6a87f7da2a8b5303096a582ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.005.png",
+      "local": "images/80/80d0cc039f8145d09f111420f923d3896e452b53.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.006.png",
+      "local": "images/c2/c2a08b42a0064db0639bd941424e378af264fa92.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.007.png",
+      "local": "images/59/592fc0cb225b0a3e91a164c83a2f3a5eed8c0e44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.008.png",
+      "local": "images/1f/1f31b1bd3c4ea616658f773d38d8bf85b3c0969e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.009.png",
+      "local": "images/02/02ab0453cd4fbb29d4e9203fde86907a4a3fa4bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.010.png",
+      "local": "images/af/afe71eb754421aca8370305059df08b28fc14e75.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.011.png",
+      "local": "images/55/5510350a55c714cde2ee7c9634c6dbd563dcc10a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/12/32922d14/SYS201712301248382276809352_DA/SYS201712301248382276809352_DA.012.png",
+      "local": "images/66/662628d7df9d59cc457ae0b246e27a6cfec44ec2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_99bafb19506e44d99d4ac253d1693108",
+  "textHash": "519f2b0633cdfc22819f",
+  "crawledAt": "2026-12-12T09:36:36.646Z"
+}

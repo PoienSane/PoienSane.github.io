@@ -1,0 +1,37 @@
+{
+  "id": "72aa0c07c2748c35f047eed795dd8806",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>在探究电流与电压关系的实验中，根据图（甲）所示电表的示数，填入实验表格．据此，可知实验中所使用电阻的阻值为 $\\Omega$，并在图（乙）画出电流随电压变化的图象．<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201402/2/11744dbb.png\"><br> <table> <tbody> <tr> <td>实验次数</td> <td>1</td> <td>2</td> <td>3</td> <td>4</td> <td>5</td></tr> <tr> <td>电压$U/V$</td> <td>0.6</td> <td>1.2</td> <td>1.8</td> <td></td> <td>3</td></tr> <tr> <td>电流$I/A$</td> <td>0.1</td> <td>0.2</td> <td>0.3</td> <td></td> <td>0.5</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "<em>分析：</em>由图示电表确定电表量程与分度值，然后读出电表示数；<br>根据表中实验数据，由欧姆定律可以求出电阻阻值；<br>根据表中数据进行描点，然后用直线连接起来．</p><p><em>解答：</em>解：由图示电流表可知，电流表量程是0～$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，电流表示数是$0.4\\,\\mathrm{A}$；由图示电压表可知，电压表量程是0～$3\\,\\mathrm{V}$，分度值是$0.1\\,\\mathrm{V}$，电压表示数为$2.4\\,\\mathrm{V}$；如下表所示：<br> <table> <tbody> <tr> <td>实验次数</td> <td>1</td> <td>2</td> <td>3</td> <td>4</td> <td>5</td></tr> <tr> <td>电压$U/V$</td> <td>0.6</td> <td>1.2</td> <td>1.8</td> <td>2.4</td> <td>3</td></tr> <tr> <td>电流$I/A$</td> <td>0.1</td> <td>0.2</td> <td>0.3</td> <td>0.4</td> <td>0.5</td></tr></tbody></table>∵I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴电阻阻值R=<table><tbody><tr><td>U</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$0.6\\,\\mathrm{V}$</td></tr><tr><td>$0.1\\,\\mathrm{A}$</td></tr></tbody></table>$=6\\,\\mathrm{\\Omega }$；<br>先根据表中数据进行描点，然后用直线连接起来，如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201402/2/ade17f58.png\"><br>故答案为：$6\\,\\mathrm{\\Omega }$．</p><p><em>点评：</em>解决本题的关键：一是掌握实验原理，二是利用表格的数据得出电阻一定时，电流与电压成正比的关系．同时作图象时，注意对于坐标点的标注以及横纵坐标的含义．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "在探究电流与电压关系的实验中，根据图（甲）所示电表的示数，填入实验表格．据此，可知实验中所使用电阻的阻值为 $\\Omega$，并在图（乙）画出电流随电压变化的图象．\n[图]\n 实验次数 | 1 | 2 | 3 | 4 | 5 | \n 电压$U/V$ | 0.6 | 1.2 | 1.8 | | 3 | \n 电流$I/A$ | 0.1 | 0.2 | 0.3 | | 0.5 |",
+  "answerText": "分析：由图示电表确定电表量程与分度值，然后读出电表示数；\n根据表中实验数据，由欧姆定律可以求出电阻阻值；\n根据表中数据进行描点，然后用直线连接起来．\n解答：解：由图示电流表可知，电流表量程是0～$0.6\\,\\mathrm{A}$，分度值是$0.02\\,\\mathrm{A}$，电流表示数是$0.4\\,\\mathrm{A}$；由图示电压表可知，电压表量程是0～$3\\,\\mathrm{V}$，分度值是$0.1\\,\\mathrm{V}$，电压表示数为$2.4\\,\\mathrm{V}$；如下表所示：\n 实验次数 | 1 | 2 | 3 | 4 | 5 | \n 电压$U/V$ | 0.6 | 1.2 | 1.8 | 2.4 | 3 | \n 电流$I/A$ | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | \n∵I=U | \nR | \n，\n∴电阻阻值R=U | \nI | \n$=$$0.6\\,\\mathrm{V}$ | \n$0.1\\,\\mathrm{A}$ | \n$=6\\,\\mathrm{\\Omega }$；\n先根据表中数据进行描点，然后用直线连接起来，如下图所示：\n[图]\n故答案为：$6\\,\\mathrm{\\Omega }$．\n点评：解决本题的关键：一是掌握实验原理，二是利用表格的数据得出电阻一定时，电流与电压成正比的关系．同时作图象时，注意对于坐标点的标注以及横纵坐标的含义．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201402/2/11744dbb.png",
+      "local": "images/fb/fb3ca646f85d876220f3f2384566bbed77c5d877.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201402/2/ade17f58.png",
+      "local": "images/0d/0dd64a365ed88ac43c91c5a9e58169d108062702.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_72aa0c07c2748c35f047eed795dd8806",
+  "textHash": "28f9ee8dff109b6010c1",
+  "crawledAt": "2026-12-12T09:08:26.806Z"
+}

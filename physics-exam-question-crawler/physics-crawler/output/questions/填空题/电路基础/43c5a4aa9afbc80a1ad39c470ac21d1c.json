@@ -1,0 +1,41 @@
+{
+  "id": "43c5a4aa9afbc80a1ad39c470ac21d1c",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年天津市和平区中考物理二模试卷（解析版）",
+  "year": "2009",
+  "province": "天津",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "图是某同学探究电流与电压关系的电路图．开关S闭合后，将滑动变阻器的滑片P从a端移至b端，电流表和电压表的示数变化关系如图所示．由图象可得：通过$R_{}$的电流与$R_{}$两端的电压成<u> </u>．定值电阻$R_{}$的阻值是<u> </u>$\\Omega$．实验时，电源电压$3\\,\\mathrm{V}$保持不变，当滑片P位于a端时，滑动变阻器消耗的电功率是<u> </u>W．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144458609721924/SYS201310241444586097219020_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>根据正比例函数图象可以判断出电压与电流的关系；从图中读取一组电压值和电流值根据欧姆定律可计算定值电阻$R_{}$的阻值．当滑片P位于a端时，滑动变阻器接入电路的是最大电阻，根据欧姆定律可知通过电路的电流最小，读图可知为$0.1\\,\\mathrm{A}$，根据电功率公式可计算滑动变阻器消耗的电功率．<br><em>解答：</em>解：从图象中可以看出该图象是正比例函数，所以通过$R_{}$的电流与$R_{}$两端的电压成正比；从图象中可以看出，当电压为$3\\,\\mathrm{V}$时，电路中的电流为$0.6\\,\\mathrm{A}$，则 $R_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144458609721924/SYS201310241444586097219020_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144458609721924/SYS201310241444586097219020_DA/1.png\">$=5\\,\\mathrm{\\Omega }$；<br>当滑片在a端时，通过的电流是$0.1\\,\\mathrm{A}$，$R_{}$两端的电压是$0.5\\,\\mathrm{V}$，滑动变阻器和电阻在串联电路中，通过滑动变阻器的电流也是$0.1\\,\\mathrm{A}$，滑动变阻器两端的电压为$3\\,\\mathrm{V}-0.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$，所以其消耗的功率$P=U_{a}I_{a}=2.5\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.25\\,\\mathrm{W}$．<br>故答案为：正比，5，0.25．<br><em>点评：</em>能够正确读取图中的信息并能结合欧姆定律和电功率公式正确计算有关物理量．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图是某同学探究电流与电压关系的电路图．开关S闭合后，将滑动变阻器的滑片P从a端移至b端，电流表和电压表的示数变化关系如图所示．由图象可得：通过$R_{}$的电流与$R_{}$两端的电压成 ．定值电阻$R_{}$的阻值是 $\\Omega$．实验时，电源电压$3\\,\\mathrm{V}$保持不变，当滑片P位于a端时，滑动变阻器消耗的电功率是 W．\n[图]",
+  "answerText": "分析：根据正比例函数图象可以判断出电压与电流的关系；从图中读取一组电压值和电流值根据欧姆定律可计算定值电阻$R_{}$的阻值．当滑片P位于a端时，滑动变阻器接入电路的是最大电阻，根据欧姆定律可知通过电路的电流最小，读图可知为$0.1\\,\\mathrm{A}$，根据电功率公式可计算滑动变阻器消耗的电功率．\n解答：解：从图象中可以看出该图象是正比例函数，所以通过$R_{}$的电流与$R_{}$两端的电压成正比；从图象中可以看出，当电压为$3\\,\\mathrm{V}$时，电路中的电流为$0.6\\,\\mathrm{A}$，则 $R_{}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$；\n当滑片在a端时，通过的电流是$0.1\\,\\mathrm{A}$，$R_{}$两端的电压是$0.5\\,\\mathrm{V}$，滑动变阻器和电阻在串联电路中，通过滑动变阻器的电流也是$0.1\\,\\mathrm{A}$，滑动变阻器两端的电压为$3\\,\\mathrm{V}-0.5\\,\\mathrm{V}=2.5\\,\\mathrm{V}$，所以其消耗的功率$P=U_{a}I_{a}=2.5\\,\\mathrm{V}\\times 0.1\\,\\mathrm{A}=0.25\\,\\mathrm{W}$．\n故答案为：正比，5，0.25．\n点评：能够正确读取图中的信息并能结合欧姆定律和电功率公式正确计算有关物理量．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144458609721924/SYS201310241444586097219020_ST/images0.png",
+      "local": "images/1d/1d6339d46b5bde187980ac5a6c092dc59766ec9e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144458609721924/SYS201310241444586097219020_DA/0.png",
+      "local": "images/b8/b8b49271ada9dee1eeb58347e0241aab97de62c6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024144458609721924/SYS201310241444586097219020_DA/1.png",
+      "local": "images/8b/8bbda16414dd679d470a9d6f3a7753ce9fc04242.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_43c5a4aa9afbc80a1ad39c470ac21d1c",
+  "textHash": "5bf9971ee017b7516bbb",
+  "crawledAt": "2026-12-12T09:48:23.203Z"
+}

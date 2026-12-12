@@ -1,0 +1,33 @@
+{
+  "id": "42892d1be6917e3986390237485ac524",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "期末题",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>图所示的电路中，电源电压恒定，$R_{1}=10\\,\\mathrm{\\Omega }$。当开关S闭合时，电流表示数为$0.2\\,\\mathrm{A}$，电压表示数为$4\\,\\mathrm{V}$。求：<br>（1）电源电压；<br>（2）$\\mathrm{R_{2}}$的阻值。<br>（3）求$\\mathrm{R_{1}}$上电流在$1\\,\\mathrm{min}$内产生的热量是多少？ </p><p> <img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20100917/201009171359110932314.gif\"></p>",
+  "options": [],
+  "answer": "解：（1）由电路图可知：$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，所以$I_{1}=I_{2}=I=0.2\\,\\mathrm{A}$ ，$U_{1}=I_{1}R_{1}=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，电源电压 $U=U_{1}+U_{2}=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$ 。<br> （2）$R_{2}=U_{2}/I_{2}=4\\,\\mathrm{V}/0.2\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }$。<br> （3）Q= $I^{2}R_{1}\\,\\mathrm{t}=24\\,\\mathrm{J}$。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图所示的电路中，电源电压恒定，$R_{1}=10\\,\\mathrm{\\Omega }$。当开关S闭合时，电流表示数为$0.2\\,\\mathrm{A}$，电压表示数为$4\\,\\mathrm{V}$。求：\n（1）电源电压；\n（2）$\\mathrm{R_{2}}$的阻值。\n（3）求$\\mathrm{R_{1}}$上电流在$1\\,\\mathrm{min}$内产生的热量是多少？ \n [图]",
+  "answerText": "解：（1）由电路图可知：$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$串联，所以$I_{1}=I_{2}=I=0.2\\,\\mathrm{A}$ ，$U_{1}=I_{1}R_{1}=0.2\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=2\\,\\mathrm{V}$，电源电压 $U=U_{1}+U_{2}=2\\,\\mathrm{V}+4\\,\\mathrm{V}=6\\,\\mathrm{V}$ 。\n （2）$R_{2}=U_{2}/I_{2}=4\\,\\mathrm{V}/0.2\\,\\mathrm{A}=20\\,\\mathrm{\\Omega }$。\n （3）Q= $I^{2}R_{1}\\,\\mathrm{t}=24\\,\\mathrm{J}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20100917/201009171359110932314.gif",
+      "local": "images/a2/a2563260c9869fb219c33c5555de45cf94d39b7e.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_42892d1be6917e3986390237485ac524",
+  "textHash": "752e895f5092ee9cd462",
+  "crawledAt": "2026-12-12T09:37:00.021Z"
+}

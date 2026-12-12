@@ -1,0 +1,57 @@
+{
+  "id": "351aea6e3872274cc4ef1e4f100b2d11",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>利用如图所示的电路可测量未知电阻Rx的阻值，其中R为已知电阻，</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_ST/SYS201712301112132112235361_ST.001.png\" width=\"155\" height=\"120\"></p><p>（1）请将电压表连入电路，使电路完整；</p><p>（2）当开关S1，S2闭合后，电压表示数$U1=6\\,\\mathrm{V}$，当开关S1闭合，S2断开时，电压表示数$U2=4\\,\\mathrm{V}$，已知$R=10\\,\\mathrm{\\Omega }$，求Rx．</p>",
+  "options": [],
+  "answer": "（1）电压表的位置如图所示；</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.001.png\" width=\"169\" height=\"120\"></p><p>（2）Rx的阻值为$20\\,\\mathrm{\\Omega }$．",
+  "analysis": "【解析】解：（1）依据题意可知，R与Rx串联，电压表与Rx并联，如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.002.png\" width=\"169\" height=\"120\"></p><p>（2）当开关S1，S2闭合后，电路为Rx的简单电路，电压表测电源的电压，即$U=U1=6\\,\\mathrm{V}$，</p><p>当开关S1闭合，S2断开时，R与Rx串联，电压表测Rx两端的电压，即$Ux=U2=4\\,\\mathrm{V}$，</p><p>因串联电路中总电压等于各分电压之和，</p><p>所以，R两端的电压：</p><p>$UR=U$﹣$Ux=6\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=2\\,\\mathrm{V}$，</p><p>因串联电路中各处的电流相等，</p><p>所以，电路中的电流：</p><p>I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.003.png\" width=\"19\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.004.png\" width=\"19\" height=\"46\">，即<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.005.png\" width=\"34\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.006.png\" width=\"19\" height=\"41\">，</p><p>解得：$Rx=20\\,\\mathrm{\\Omega }$．</p><p>答：（1）电压表的位置如上图所示；</p><p>（2）Rx的阻值为$20\\,\\mathrm{\\Omega }$．</p>",
+  "answerIsImage": false,
+  "stemText": "利用如图所示的电路可测量未知电阻Rx的阻值，其中R为已知电阻，\n[图]\n（1）请将电压表连入电路，使电路完整；\n（2）当开关S1，S2闭合后，电压表示数$U1=6\\,\\mathrm{V}$，当开关S1闭合，S2断开时，电压表示数$U2=4\\,\\mathrm{V}$，已知$R=10\\,\\mathrm{\\Omega }$，求Rx．",
+  "answerText": "（1）电压表的位置如图所示；\n[图]\n（2）Rx的阻值为$20\\,\\mathrm{\\Omega }$． 【解析】解：（1）依据题意可知，R与Rx串联，电压表与Rx并联，如下图所示：\n[图]\n（2）当开关S1，S2闭合后，电路为Rx的简单电路，电压表测电源的电压，即$U=U1=6\\,\\mathrm{V}$，\n当开关S1闭合，S2断开时，R与Rx串联，电压表测Rx两端的电压，即$Ux=U2=4\\,\\mathrm{V}$，\n因串联电路中总电压等于各分电压之和，\n所以，R两端的电压：\n$UR=U$﹣$Ux=6\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=2\\,\\mathrm{V}$，\n因串联电路中各处的电流相等，\n所以，电路中的电流：\nI=[图]$=$[图]，即[图]$=$[图]，\n解得：$Rx=20\\,\\mathrm{\\Omega }$．\n答：（1）电压表的位置如上图所示；\n（2）Rx的阻值为$20\\,\\mathrm{\\Omega }$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_ST/SYS201712301112132112235361_ST.001.png",
+      "local": "images/54/54056e98e71a551fb64806c3624db907b6b1eb39.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.001.png",
+      "local": "images/0d/0d7b7b94970727aba13b2b642918db72cd9b8ab8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.002.png",
+      "local": "images/51/5169177bbb320c10701971663a0432ae83549046.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.003.png",
+      "local": "images/e4/e44f24dc17881a460322c6f08485de5b38d405b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.004.png",
+      "local": "images/34/340cd344a8ad82f1f5d0cc70aec7960b3e45709b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.005.png",
+      "local": "images/fd/fdafc97e59077e8000cf9b64b9295f5eb5f76a4e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/11/3e5e00a1/SYS201712301112132112235361_DA/SYS201712301112132112235361_DA.006.png",
+      "local": "images/2d/2dea820a89e181d90d7a706fa74a180a0a54b734.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_351aea6e3872274cc4ef1e4f100b2d11",
+  "textHash": "c2250a82d1bfe7cedb2e",
+  "crawledAt": "2026-12-12T09:08:03.384Z"
+}

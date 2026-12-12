@@ -1,0 +1,49 @@
+{
+  "id": "bfa312f576d9d151ba40cfac13886845",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第17章 电磁波与现代通信 18章 能源与可持续发展》2009年单元测试卷（解析版）",
+  "year": "2009",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "2007年3月欧盟峰会通过了一项协议：在2009年之前，欧洲各国将彻底终结“白炽灯时代”，推广使用节能灯．如图所示，一只“$220\\,\\mathrm{V}$ $11\\,\\mathrm{W}$”的节能灯与一只“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯发光效果相当．<br>（1）兰兰的台灯用的是“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯，它正常发光时的电流是多少？<br>（2）兰兰用一只$11\\,\\mathrm{W}$的节能灯取代了台灯上的白炽灯，一年中台灯工作的时间$2000\\,\\mathrm{h}$算，可节约多少度电？<br>（3）兰兰了解到白炽灯的发光效率大约只有8%，图表示了它工作时的能量转化情况，请计算这只$60\\,\\mathrm{W}$的白炽灯一年工作$2000\\,\\mathrm{h}$，会白白浪费掉多少电能？<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_ST/images0.png\"><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_ST/images1.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知白炽灯的额定电压和额定功率，根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_DA/0.png\">可求它正常发光时的电流．<br>（2）已知白炽灯和节能灯各自的额定功率和工作时间，根据公式$W=Pt$可求节约的电能．<br>（3）已知白炽灯一年消耗的电能和发光效率，可求白炽灯一年中浪费的电能．<br><em>解答：</em>解：（1）由$P=UI$，得到通过白炽灯的电流，I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_DA/2.png\">$\\approx 0.27\\,\\mathrm{A}$．<br>答：它正常发光时的电流为$0.27\\,\\mathrm{A}$．<br>（2）白炽灯一年消耗的电能为：$W_{1}=P_{l}\\,\\mathrm{t}=0.06kw\\times 2000\\,\\mathrm{h}=120kw$?h，<br>节能灯一年消耗的电能为：$W_{2}=P_{2}\\,\\mathrm{t}=0.011kw\\times 2000\\,\\mathrm{h}=22kw$?h，<br>则节约的电能为：$W=W_{1}-W_{2}=120kw$?h-22kw?$h=98\\,\\mathrm{kW}$?h，合98度．<br>答：可节约98度电．<br>（3）设白炽灯的发光效率为$\\eta$<br>由（2）中可知白炽灯一年消耗的电能为$W_{1}=120kw$?h，<br>则白炽灯一年中浪费的电能为：<br>W′$=W_{1}$（$1-\\eta$）$=120kw$?$h\\times$（1-8%）$=110.4kw$?h．<br>答：会白白浪费掉110.4kw?h的电能．<br><em>点评：</em>本题考查电流、电能的计算，关键是公式及其变形的灵活运用，重点是告诉我们要养成节约用电的好习惯，解题过程中还要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "2007年3月欧盟峰会通过了一项协议：在2009年之前，欧洲各国将彻底终结“白炽灯时代”，推广使用节能灯．如图所示，一只“$220\\,\\mathrm{V}$ $11\\,\\mathrm{W}$”的节能灯与一只“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯发光效果相当．\n（1）兰兰的台灯用的是“$220\\,\\mathrm{V}$ $60\\,\\mathrm{W}$”的白炽灯，它正常发光时的电流是多少？\n（2）兰兰用一只$11\\,\\mathrm{W}$的节能灯取代了台灯上的白炽灯，一年中台灯工作的时间$2000\\,\\mathrm{h}$算，可节约多少度电？\n（3）兰兰了解到白炽灯的发光效率大约只有8%，图表示了它工作时的能量转化情况，请计算这只$60\\,\\mathrm{W}$的白炽灯一年工作$2000\\,\\mathrm{h}$，会白白浪费掉多少电能？\n[图]\n[图]",
+  "answerText": "分析：（1）已知白炽灯的额定电压和额定功率，根据公式I=[图]可求它正常发光时的电流．\n（2）已知白炽灯和节能灯各自的额定功率和工作时间，根据公式$W=Pt$可求节约的电能．\n（3）已知白炽灯一年消耗的电能和发光效率，可求白炽灯一年中浪费的电能．\n解答：解：（1）由$P=UI$，得到通过白炽灯的电流，I=[图]$=$[图]$\\approx 0.27\\,\\mathrm{A}$．\n答：它正常发光时的电流为$0.27\\,\\mathrm{A}$．\n（2）白炽灯一年消耗的电能为：$W_{1}=P_{l}\\,\\mathrm{t}=0.06kw\\times 2000\\,\\mathrm{h}=120kw$?h，\n节能灯一年消耗的电能为：$W_{2}=P_{2}\\,\\mathrm{t}=0.011kw\\times 2000\\,\\mathrm{h}=22kw$?h，\n则节约的电能为：$W=W_{1}-W_{2}=120kw$?h-22kw?$h=98\\,\\mathrm{kW}$?h，合98度．\n答：可节约98度电．\n（3）设白炽灯的发光效率为$\\eta$\n由（2）中可知白炽灯一年消耗的电能为$W_{1}=120kw$?h，\n则白炽灯一年中浪费的电能为：\nW′$=W_{1}$（$1-\\eta$）$=120kw$?$h\\times$（1-8%）$=110.4kw$?h．\n答：会白白浪费掉110.4kw?h的电能．\n点评：本题考查电流、电能的计算，关键是公式及其变形的灵活运用，重点是告诉我们要养成节约用电的好习惯，解题过程中还要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_ST/images0.png",
+      "local": "images/c9/c96760d933f13066e6629f0ec448e20bcdd835bc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_ST/images1.png",
+      "local": "images/aa/aa556ac8a2e009ef6682f1b6c902c3b9a40a44a7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_DA/0.png",
+      "local": "images/79/79c301463c56e3822c6f5ff28f0c0918689e1d09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_DA/1.png",
+      "local": "images/56/56aa1a651b21946f112c50db009eb43bee18007e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350369973084279/SYS201310271350369973084028_DA/2.png",
+      "local": "images/92/9225c2e9c0ae1c935bfb43b047eb4d8bb4a630c5.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 26,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bfa312f576d9d151ba40cfac13886845",
+  "textHash": "acec7906da6942e13dfe",
+  "crawledAt": "2026-12-12T09:59:54.608Z"
+}

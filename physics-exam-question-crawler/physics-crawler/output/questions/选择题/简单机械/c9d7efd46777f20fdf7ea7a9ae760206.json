@@ -1,0 +1,62 @@
+{
+  "id": "c9d7efd46777f20fdf7ea7a9ae760206",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，在杠杆AOB的A端挂一个重为$G_{A}$的物体，B端挂—个重为$G_{B}$的物体时，杠杆处于平衡状态，若$AO=BO$，杠杆自身重力不计，则<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201309/5226fb41a7748.png\"></p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$G_{A}=G_{B}$"
+    },
+    {
+      "label": "B",
+      "html": "$G_{A}&lt;G_{B}$"
+    },
+    {
+      "label": "C",
+      "html": "$G_{A}&gt;G_{B}$"
+    },
+    {
+      "label": "D",
+      "html": "无法判断"
+    }
+  ],
+  "answer": "B",
+  "analysis": "试题分析：如图所示，杠杆的动力臂是OA的长度，阻力臂L小于动力臂，根据杠杆的平衡条件：<img src=\"https://thumb.zyjl.cn/pic5/upload/201309/5226fb41cb7ad.png\">，得$G_{A}&lt;G_{B}$，选B。<br><img src=\"https://thumb.zyjl.cn/pic5/upload/201309/5226fb41eef56.png\"><br>考点：杠杆的平衡条件<br>点评：解决本题的关键是熟知杠杆的平衡条件：<img src=\"https://thumb.zyjl.cn/pic5/upload/201309/5226fb421e462.png\">。",
+  "answerIsImage": false,
+  "stemText": "如图所示，在杠杆AOB的A端挂一个重为$G_{A}$的物体，B端挂—个重为$G_{B}$的物体时，杠杆处于平衡状态，若$AO=BO$，杠杆自身重力不计，则\n[图]",
+  "answerText": "B 试题分析：如图所示，杠杆的动力臂是OA的长度，阻力臂L小于动力臂，根据杠杆的平衡条件：[图]，得$G_{A}<G_{B}$，选B。\n[图]\n考点：杠杆的平衡条件\n点评：解决本题的关键是熟知杠杆的平衡条件：[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/5226fb41a7748.png",
+      "local": "images/02/0268d3c7f5972495367a1d2b13e779d75e05c52e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/5226fb41cb7ad.png",
+      "local": "images/1e/1e6eb34a28393a88e9de6a7edeb85f4a9cb7630a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/5226fb41eef56.png",
+      "local": "images/ae/ae077db077c43819fd5a2339395a42a27f737812.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201309/5226fb421e462.png",
+      "local": "images/97/97fdd97f5d7e5f8cb7fc04d421afd408cf5d9528.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_c9d7efd46777f20fdf7ea7a9ae760206",
+  "textHash": "91ac515c6762eea7efc6",
+  "crawledAt": "2026-12-12T09:12:51.380Z"
+}

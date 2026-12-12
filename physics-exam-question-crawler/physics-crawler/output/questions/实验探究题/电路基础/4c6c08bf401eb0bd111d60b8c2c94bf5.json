@@ -1,0 +1,41 @@
+{
+  "id": "4c6c08bf401eb0bd111d60b8c2c94bf5",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2009年江苏省南通市海门市东洲中学中考物理模拟试卷（四）（解析版）",
+  "year": "2009",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783021_ST/images0.png\">干电池是我们实验时经常使用的电源，它除了有稳定的电压外，本身也具有一定的电阻．可以把一个实际的电源看成一个理想的电源（即电阻为零）和一个电阻串联组成，如图a所示．用图b所示的电路可以测量出一个实际电源的电阻值．图中$R=14\\,\\mathrm{\\Omega }$，开关K闭合时，电流表的读数$I=0.2\\,\\mathrm{A}$，已知电源电压$U=3.0\\,\\mathrm{V}$，求电源的电阻r．",
+  "options": [],
+  "answer": "<em>分析：</em>根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783021_DA/0.png\">求出电路中的总电阻，根据串联电路总电阻与分电阻的关系即可求出r．<br><em>解答：</em>已知：$R=14\\,\\mathrm{\\Omega }$，$I=0.2\\,\\mathrm{A}$，$U=3\\,\\mathrm{V}$<br>求：r<br>解：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783021_DA/1.png\">$\\Omega$，<br>$r=15\\,\\mathrm{\\Omega }-14\\,\\mathrm{\\Omega }=1\\,\\mathrm{\\Omega }$；<br>答：电源电阻为$1\\,\\mathrm{\\Omega }$．<br><em>点评：</em>知道串联电路的总电阻等于各部分电阻之和，会灵活应用欧姆定律进行计算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]干电池是我们实验时经常使用的电源，它除了有稳定的电压外，本身也具有一定的电阻．可以把一个实际的电源看成一个理想的电源（即电阻为零）和一个电阻串联组成，如图a所示．用图b所示的电路可以测量出一个实际电源的电阻值．图中$R=14\\,\\mathrm{\\Omega }$，开关K闭合时，电流表的读数$I=0.2\\,\\mathrm{A}$，已知电源电压$U=3.0\\,\\mathrm{V}$，求电源的电阻r．",
+  "answerText": "分析：根据R=[图]求出电路中的总电阻，根据串联电路总电阻与分电阻的关系即可求出r．\n解答：已知：$R=14\\,\\mathrm{\\Omega }$，$I=0.2\\,\\mathrm{A}$，$U=3\\,\\mathrm{V}$\n求：r\n解：[图]$\\Omega$，\n$r=15\\,\\mathrm{\\Omega }-14\\,\\mathrm{\\Omega }=1\\,\\mathrm{\\Omega }$；\n答：电源电阻为$1\\,\\mathrm{\\Omega }$．\n点评：知道串联电路的总电阻等于各部分电阻之和，会灵活应用欧姆定律进行计算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783021_ST/images0.png",
+      "local": "images/11/11f658dda241bcdcc8911a4c8d9946693d04120f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783021_DA/0.png",
+      "local": "images/16/169e4370c509b05c2363d5c600e2492d17eb0037.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409181074167839/SYS201310240918107416783021_DA/1.png",
+      "local": "images/d3/d36aabe311daa1e2c8270c8dbf81c4c44eb7f9f0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4c6c08bf401eb0bd111d60b8c2c94bf5",
+  "textHash": "faae67c6273cb3fa6ae7",
+  "crawledAt": "2026-12-12T08:54:44.914Z"
+}

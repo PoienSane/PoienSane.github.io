@@ -1,0 +1,33 @@
+{
+  "id": "941d796b8c8c14f9ff66bf1230350bd0",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某电熨斗内有、两段电热丝，其简化电路如图，它在220 V或110 V电压下都能正常工作：110 V时将S打至1挡，220 V时将S打至2挡，这两种情况下电熨斗的电功率均为1100 W。求：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/6cc21419/SYS201712301425090284757270_ST/SYS201712301425090284757270_ST.001.png\" width=\"136\" height=\"110\"></p><p>（1）电熨斗正常工作5分钟消耗多少电能；</p><p>（2）电熨斗在220 V电压下正常工作时的电流是多大；</p><p>（3）两电热丝的电阻之比多大？</p>",
+  "options": [],
+  "answer": "（1）$3.3\\times 105\\,\\mathrm{J}$；（2）$5\\,\\mathrm{A}$；（3）1/4",
+  "analysis": "【解析】（1）因正常工作时功率均为$P=1100$ W，所以电熨斗正常工作5分钟消耗的电能为：$W=Pt=1100\\,\\mathrm{W}\\times 5\\times 60\\,\\mathrm{s}=3.3\\times 105$ J；</p><p>（2）根据$P=UI$可得，电熨斗在$220\\,\\mathrm{V}$电压下正常工作时的电流：$I=P/U=1100\\,\\mathrm{W}/220\\,\\mathrm{V}=5\\,\\mathrm{A}$；</p><p>（3）根据$P=UI=U2/R$可得$R=U2/P$，两个电压下P1 $=P2$ $=1100\\,\\mathrm{W}$，</p><p>故在电功率不变时，电阻与电压的平方成正比，所以R1/R2＝$U12/U22=(110\\,\\mathrm{V}/220\\,\\mathrm{V})2=1$：4。</p>",
+  "answerIsImage": false,
+  "stemText": "某电熨斗内有、两段电热丝，其简化电路如图，它在220 V或110 V电压下都能正常工作：110 V时将S打至1挡，220 V时将S打至2挡，这两种情况下电熨斗的电功率均为1100 W。求：\n[图]\n（1）电熨斗正常工作5分钟消耗多少电能；\n（2）电熨斗在220 V电压下正常工作时的电流是多大；\n（3）两电热丝的电阻之比多大？",
+  "answerText": "（1）$3.3\\times 105\\,\\mathrm{J}$；（2）$5\\,\\mathrm{A}$；（3）1/4 【解析】（1）因正常工作时功率均为$P=1100$ W，所以电熨斗正常工作5分钟消耗的电能为：$W=Pt=1100\\,\\mathrm{W}\\times 5\\times 60\\,\\mathrm{s}=3.3\\times 105$ J；\n（2）根据$P=UI$可得，电熨斗在$220\\,\\mathrm{V}$电压下正常工作时的电流：$I=P/U=1100\\,\\mathrm{W}/220\\,\\mathrm{V}=5\\,\\mathrm{A}$；\n（3）根据$P=UI=U2/R$可得$R=U2/P$，两个电压下P1 $=P2$ $=1100\\,\\mathrm{W}$，\n故在电功率不变时，电阻与电压的平方成正比，所以R1/R2＝$U12/U22=(110\\,\\mathrm{V}/220\\,\\mathrm{V})2=1$：4。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/6cc21419/SYS201712301425090284757270_ST/SYS201712301425090284757270_ST.001.png",
+      "local": "images/dc/dc5465128fb616577175eb22338b4727af3d7855.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_941d796b8c8c14f9ff66bf1230350bd0",
+  "textHash": "1a5d966af5b13b1a9391",
+  "crawledAt": "2026-12-12T09:11:05.024Z"
+}

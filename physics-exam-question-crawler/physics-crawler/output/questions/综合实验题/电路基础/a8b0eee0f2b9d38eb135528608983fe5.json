@@ -1,0 +1,61 @@
+{
+  "id": "a8b0eee0f2b9d38eb135528608983fe5",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>小金在实验室做测量电阻实验时，设计了如图所示的电路，用来测量接入1、2两点间导体的电阻，已知电源电压为$6\\,\\mathrm{V}$.</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_ST/SYS201904151026384721985480_ST.001.png\" width=\"270\" height=\"102\"></p><p>(1) 用导线直接连接1、2两点，电流表示数刚好达到最大测量值，则电阻R为________ $\\Omega$.</p><p>(2)把待测电阻Rx接入1、2两点之间，此时电流表读数为$0.2\\,\\mathrm{A}$，则Rx的阻值是________$\\Omega$.</p><p>(3)小金实验时，发现电流表损坏，于是找来另外一块表盘模糊不清但其他均完好的电流表做实验. 在实验过程中，先将电阻R1接在1、2两点之间，再将$R2=30\\,\\mathrm{\\Omega }$并联在R1两端，前后两次电流表指针偏转角度之比为20:21，则$R1=$_________$\\Omega$.</p>",
+  "options": [],
+  "answer": "10205",
+  "analysis": "【解析】</p><p>（1）用导线直接连接1、2两点，则电路中只接有R一个电阻，其两端电压为电源电压，电流为$0.6\\,\\mathrm{A}$，所以R＝<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.001.png\" width=\"53\" height=\"33\" class=\"math-img\">＝$10\\,\\mathrm{\\Omega }$；（2）把Rx接入电路，则电路中的总电阻R总＝<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.002.png\" width=\"54\" height=\"35\" class=\"math-img\">＝$30\\,\\mathrm{\\Omega }$＝R<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.003.png\" width=\"22\" height=\"19\" class=\"math-img\">Rx，所以Rx＝$20\\,\\mathrm{\\Omega }$；（3）把R2并联在R1两端，假设其等效电阻为R0,则<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.004.png\" width=\"98\" height=\"35\" class=\"math-img\">，解得R0＝<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.005.png\" width=\"44\" height=\"43\">根据欧姆定律及题意可知，<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.006.png\" width=\"39\" height=\"35\" class=\"math-img\">:<img src=\"https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.007.png\" width=\"39\" height=\"35\" class=\"math-img\">＝20:21，联立以上两个方程可以解得，R1＝$5\\,\\mathrm{\\Omega }$。</p>",
+  "answerIsImage": false,
+  "stemText": "小金在实验室做测量电阻实验时，设计了如图所示的电路，用来测量接入1、2两点间导体的电阻，已知电源电压为$6\\,\\mathrm{V}$.\n[图]\n(1) 用导线直接连接1、2两点，电流表示数刚好达到最大测量值，则电阻R为________ $\\Omega$.\n(2)把待测电阻Rx接入1、2两点之间，此时电流表读数为$0.2\\,\\mathrm{A}$，则Rx的阻值是________$\\Omega$.\n(3)小金实验时，发现电流表损坏，于是找来另外一块表盘模糊不清但其他均完好的电流表做实验. 在实验过程中，先将电阻R1接在1、2两点之间，再将$R2=30\\,\\mathrm{\\Omega }$并联在R1两端，前后两次电流表指针偏转角度之比为20:21，则$R1=$_________$\\Omega$.",
+  "answerText": "10205 【解析】\n（1）用导线直接连接1、2两点，则电路中只接有R一个电阻，其两端电压为电源电压，电流为$0.6\\,\\mathrm{A}$，所以R＝[图]＝$10\\,\\mathrm{\\Omega }$；（2）把Rx接入电路，则电路中的总电阻R总＝[图]＝$30\\,\\mathrm{\\Omega }$＝R[图]Rx，所以Rx＝$20\\,\\mathrm{\\Omega }$；（3）把R2并联在R1两端，假设其等效电阻为R0,则[图]，解得R0＝[图]根据欧姆定律及题意可知，[图]:[图]＝20:21，联立以上两个方程可以解得，R1＝$5\\,\\mathrm{\\Omega }$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_ST/SYS201904151026384721985480_ST.001.png",
+      "local": "images/04/04d1ee9c27361da9150c5c2368d35420ee9aa0c0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.001.png",
+      "local": "images/11/1198d7d1119d419ee9c03701e5ae6ea722892207.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.002.png",
+      "local": "images/7f/7fb498aee1ef0d7e8ac800da582a522db9114df9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.003.png",
+      "local": "images/b2/b2468399ae42926f6bcadd2302cba6b2fc9984ab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.004.png",
+      "local": "images/a7/a7e9409aee806d99e159067202ee2277f7fb32c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.005.png",
+      "local": "images/73/73d2340457888d57ca22983cd52d8ebad5c08cd2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.006.png",
+      "local": "images/e5/e5bacc9793920f135d59a393207f40a4fca3dd32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/15/10/1e779842/SYS201904151026384721985480_DA/SYS201904151026384721985480_DA.007.png",
+      "local": "images/bb/bb62aa051afebc672a8dadbb1e64a489cdda794b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 12,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a8b0eee0f2b9d38eb135528608983fe5",
+  "textHash": "f38b233e4cd03de9150e",
+  "crawledAt": "2026-12-12T09:31:39.534Z"
+}

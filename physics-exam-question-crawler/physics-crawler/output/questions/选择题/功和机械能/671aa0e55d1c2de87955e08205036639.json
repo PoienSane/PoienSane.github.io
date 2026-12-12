@@ -1,0 +1,54 @@
+{
+  "id": "671aa0e55d1c2de87955e08205036639",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bc70c0a27.png\">小球由静止开始从光滑斜面上AB的顶端开始滚下斜面，C为斜面AB的中点，如图所示，小球在AC段运动时重力做功$\\mathrm{W_{1}}$、功率$\\mathrm{P_{1}}$，小球在CB段运动时重力做功$\\mathrm{W_{2}}$、功率$\\mathrm{P_{2}}$，则下列关系中正确的是</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "$\\mathrm{W_{1}}$＞$\\mathrm{W_{2}}$，$\\mathrm{P_{1}}$＞$\\mathrm{P_{2}}$"
+    },
+    {
+      "label": "B",
+      "html": "$W_{1}=W_{2}$，$P_{1}=P_{2}$"
+    },
+    {
+      "label": "C",
+      "html": "$W_{1}=W_{2}$，$\\mathrm{P_{1}}$＜$\\mathrm{P_{2}}$"
+    },
+    {
+      "label": "D",
+      "html": "$\\mathrm{W_{1}}$＜$\\mathrm{W_{2}}$，$P_{1}=P_{2}$"
+    }
+  ],
+  "answer": "C",
+  "analysis": "分析：小球由A点沿光滑的斜面下滑时，都是重力做功，所用G相同，由$AC=CB$，可得h都相同，根据功的计算公式$W=Gh$，可判断$\\mathrm{W_{1}}$和$\\mathrm{W_{2}}$的大小关系，因为在两段路程内下滑的速度不同、所用时间不同，由P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">可判断$\\mathrm{P_{1}}$和$\\mathrm{P_{2}}$的大小关系．<br>解答：∵$AC=CB$，<br>∴下滑的高度h相同，<br>∵$W=Gh$，同一个小球G不变，<br>$W_{1}=W_{2}$，<br>∵斜面光滑，<br>∴物体在AC段下滑的速度小于在CB段下滑的速度，<br>又∵$AC=CB$，<br>∴物体在AB段所用时间大于在BC段下滑的时间，即$t_{1}$＞$t_{2}$，<br>∵P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">，<br>∴$\\mathrm{P_{1}}$＜$\\mathrm{P_{2}}$．<br>故选C．<br>点评：本题考查了学生对功的公式、功率公式的掌握和运用，利用好斜面光滑、物体在AC段下滑的速度小于在CB段下滑的速度是本题的关键．",
+  "answerIsImage": false,
+  "stemText": "[图]小球由静止开始从光滑斜面上AB的顶端开始滚下斜面，C为斜面AB的中点，如图所示，小球在AC段运动时重力做功$\\mathrm{W_{1}}$、功率$\\mathrm{P_{1}}$，小球在CB段运动时重力做功$\\mathrm{W_{2}}$、功率$\\mathrm{P_{2}}$，则下列关系中正确的是",
+  "answerText": "C 分析：小球由A点沿光滑的斜面下滑时，都是重力做功，所用G相同，由$AC=CB$，可得h都相同，根据功的计算公式$W=Gh$，可判断$\\mathrm{W_{1}}$和$\\mathrm{W_{2}}$的大小关系，因为在两段路程内下滑的速度不同、所用时间不同，由P=[图]可判断$\\mathrm{P_{1}}$和$\\mathrm{P_{2}}$的大小关系．\n解答：∵$AC=CB$，\n∴下滑的高度h相同，\n∵$W=Gh$，同一个小球G不变，\n$W_{1}=W_{2}$，\n∵斜面光滑，\n∴物体在AC段下滑的速度小于在CB段下滑的速度，\n又∵$AC=CB$，\n∴物体在AB段所用时间大于在BC段下滑的时间，即$t_{1}$＞$t_{2}$，\n∵P=[图]，\n∴$\\mathrm{P_{1}}$＜$\\mathrm{P_{2}}$．\n故选C．\n点评：本题考查了学生对功的公式、功率公式的掌握和运用，利用好斜面光滑、物体在AC段下滑的速度小于在CB段下滑的速度是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bc70c0a27.png",
+      "local": "images/b1/b18985e7c1102d69e67fc47d292417df624be2bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_671aa0e55d1c2de87955e08205036639",
+  "textHash": "c1b0c11e4eb56c2c71c4",
+  "crawledAt": "2026-12-12T09:46:39.801Z"
+}

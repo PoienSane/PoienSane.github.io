@@ -1,0 +1,57 @@
+{
+  "id": "80c7a53d95abfa2be4c4ae02b21bbe2c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6a2df12135.png\">如图，已知电源电压$U=6\\,\\mathrm{V}$，$R_{1}=10\\,\\mathrm{\\Omega }$，$\\mathrm{R_{1}}$两端的电压为$U_{1}=2\\,\\mathrm{V}$．<br>求：（1）通过$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$为多少？<br>（2）$\\mathrm{R_{2}}$的阻值为多少？</p>",
+  "options": [],
+  "answer": "<em></em>解：（1）根据欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可知<br>通过$\\mathrm{R_{1}}$的电流为：$I_{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19295.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/210485.png\">$=0.2\\,\\mathrm{A}$．<br>（2）串联电路电流处处相等，所以流过R2的电流是$I_{2}=I_{1}=0.2\\,\\mathrm{A}$<br>根据串联电路电压规律可知：$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$<br>根据欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可得：$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/19327.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/58374.png\">$=20\\,\\mathrm{\\Omega }$．<br>答：（1）通过$\\mathrm{R_{1}}$的电流I为$0.2\\,\\mathrm{A}$；（2）$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$．<br>分析：（1）已知电阻$\\mathrm{R_{1}}$的电压和电流，根据欧姆定律公式I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">计算通过$\\mathrm{R_{1}}$的电流；<br>（2）已知第（1）问求出的$\\mathrm{R_{1}}$的电流，根据串联电路电流处处相等，得出$\\mathrm{R_{2}}$的电流，再根据串联电路电压规律，用总电压减去$\\mathrm{R_{1}}$的电压得到$\\mathrm{R_{2}}$的电压，最后根据欧姆定律导出式R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">计算$\\mathrm{R_{2}}$的电阻值．<br>点评：（1）通过训练要熟练运用欧姆定律来进行计算，特别要注意公式I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">及其导出式中的各物是量是针对同一段导体而言的．<br>（2）串联电路的电压规律、电流规律，并联电路的电压规律、电流规律，这两个知识点与欧姆定律结合，在计算题中常会出现，是中考出题热点．<br>（3）解题过程中注意适当的文字说明和必要的符号脚标．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图，已知电源电压$U=6\\,\\mathrm{V}$，$R_{1}=10\\,\\mathrm{\\Omega }$，$\\mathrm{R_{1}}$两端的电压为$U_{1}=2\\,\\mathrm{V}$．\n求：（1）通过$\\mathrm{R_{1}}$的电流$\\mathrm{I_{1}}$为多少？\n（2）$\\mathrm{R_{2}}$的阻值为多少？",
+  "answerText": "解：（1）根据欧姆定律I=[图]可知\n通过$\\mathrm{R_{1}}$的电流为：$I_{1}=$[图]$=$[图]$=0.2\\,\\mathrm{A}$．\n（2）串联电路电流处处相等，所以流过R2的电流是$I_{2}=I_{1}=0.2\\,\\mathrm{A}$\n根据串联电路电压规律可知：$U_{2}=U-U_{1}=6\\,\\mathrm{V}-2\\,\\mathrm{V}=4\\,\\mathrm{V}$\n根据欧姆定律I=[图]可得：$R_{2}=$[图]$=$[图]$=20\\,\\mathrm{\\Omega }$．\n答：（1）通过$\\mathrm{R_{1}}$的电流I为$0.2\\,\\mathrm{A}$；（2）$\\mathrm{R_{2}}$的阻值为$20\\,\\mathrm{\\Omega }$．\n分析：（1）已知电阻$\\mathrm{R_{1}}$的电压和电流，根据欧姆定律公式I=[图]计算通过$\\mathrm{R_{1}}$的电流；\n（2）已知第（1）问求出的$\\mathrm{R_{1}}$的电流，根据串联电路电流处处相等，得出$\\mathrm{R_{2}}$的电流，再根据串联电路电压规律，用总电压减去$\\mathrm{R_{1}}$的电压得到$\\mathrm{R_{2}}$的电压，最后根据欧姆定律导出式R=[图]计算$\\mathrm{R_{2}}$的电阻值．\n点评：（1）通过训练要熟练运用欧姆定律来进行计算，特别要注意公式I=[图]及其导出式中的各物是量是针对同一段导体而言的．\n（2）串联电路的电压规律、电流规律，并联电路的电压规律、电流规律，这两个知识点与欧姆定律结合，在计算题中常会出现，是中考出题热点．\n（3）解题过程中注意适当的文字说明和必要的符号脚标．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6a2df12135.png",
+      "local": "images/a4/a46d8e35380df2ac174a739d9fc923197c747974.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19295.png",
+      "local": "images/c5/c550b0a96eaa82fa20d3accc56759a88d74718a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/210485.png",
+      "local": "images/b9/b955b5366dec6ae329168753e4350f002ce7cf82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19327.png",
+      "local": "images/b6/b69dcd5db4587a115c9fb770d0cb45ac75547e41.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/58374.png",
+      "local": "images/af/af8e6b1eaae4e0ce81bbc67c6810556b64a13d2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_80c7a53d95abfa2be4c4ae02b21bbe2c",
+  "textHash": "de108ac1eb86d24fa6ec",
+  "crawledAt": "2026-12-12T08:46:30.433Z"
+}

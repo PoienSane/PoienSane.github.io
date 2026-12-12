@@ -1,0 +1,61 @@
+{
+  "id": "47a3b37e2e073c46270d0c05706fddc8",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "内能与热机",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>某汽车在平直路面上以$75\\,\\mathrm{km/h}$的速度匀速行驶$1\\,\\mathrm{h}$的过程中，消耗了$5\\,\\mathrm{kg}$汽油，汽油燃烧释放能量的40%随废气通过热电转换装置，如图所示，汽油热值近似取$q=5\\times 107\\,\\mathrm{J/kg}$，设汽油在气缸内完全燃烧．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_ST/SYS201712301446564867347151_ST.001.jpeg\" width=\"201\" height=\"198\"></p><p>（1）图示时刻，四冲程汽油机处于 冲程；若该汽油机每分钟完成7200个冲程，则它每秒钟完成 个工作循环</p><p>（2）若上述过程中汽油燃烧释放能量的30%用来驱动汽车行驶，求汽车所受的阻力f；</p><p>（3）研究表明新材料的出现可将热电转换装置的效率大幅提高到15%，据此计算，上述过程中随废气排放的能量通过转换装置后可获得多少电能？这些电能可供车内总功率为$1000\\,\\mathrm{W}$的用电器持续工作多长时间？</p>",
+  "options": [],
+  "answer": "（1）压缩；30；（2）汽车所受的阻力f是$103\\,\\mathrm{N}$；（3）随废气排放的能量通过转换装置后可获得$1.5\\times 107\\,\\mathrm{J}$的电能；这些电能可供车内总功率为$1000\\,\\mathrm{W}$的用电器持续工作$1.5\\times 104\\,\\mathrm{s}$",
+  "analysis": "【解析】</p><p>试题分析：（1）由图可知，进气门和排气门都是关闭的，活塞上行，可以判断是压缩冲程；该汽油机每分钟完成7200个冲程，故每秒完成120个冲程，热机完成一个工作循环，要经过4个冲程，燃气对外做功1次，活塞往返2次，飞轮转动2周，若该汽油机每秒完成120个冲程，则每秒它对外做功30次，完成30个工作循环，飞轮转动20周；（2）汽油完全燃烧释放的热量：$Q_{\\text{放}}=mq$汽油$=5\\,\\mathrm{kg}\\times 5\\times 107\\,\\mathrm{J/kg}=2.5\\times 108\\,\\mathrm{J}$；根据$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.001.jpeg\" width=\"41\" height=\"47\">可得有用功：$W_{\\text{有}}=\\eta W_{\\text{总}}=30\\%\\times 2.5\\times 108\\,\\mathrm{J}=7.5\\times 107\\,\\mathrm{J}$；由v=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.002.jpeg\" width=\"13\" height=\"35\" class=\"math-img\">可得，汽车在平直路面上以$75\\,\\mathrm{km/h}$的速度匀速行驶$1\\,\\mathrm{h}$的过程中，通过的路程：$s=vt=75\\,\\mathrm{km/h}\\times 1\\,\\mathrm{h}=75\\,\\mathrm{km}=75000\\,\\mathrm{m}$，由$W=Fs$可得，汽车匀速直线行驶，$F=f$，$f=F=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.003.jpeg\" width=\"28\" height=\"41\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.004.jpeg\" width=\"82\" height=\"41\">$=103\\,\\mathrm{N}$；（3）汽油燃烧释放能量的40%，由公式Q′$=Q\\eta 1=2.5\\times 108\\,\\mathrm{J}\\times 40\\%=1\\times 108\\,\\mathrm{J}$，转换的电能：W′$=Q$′$\\eta 2=1\\times 108\\,\\mathrm{J}\\times 15\\%=1.5\\times 107\\,\\mathrm{J}$；由P=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.005.jpeg\" width=\"13\" height=\"35\" class=\"math-img\">可得，这些电能可供车内总功率为$1000\\,\\mathrm{W}$的用电器持续工作的时间：t=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.006.jpeg\" width=\"29\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.007.jpeg\" width=\"82\" height=\"41\">$=1.5\\times 104\\,\\mathrm{s}$。</p>",
+  "answerIsImage": false,
+  "stemText": "某汽车在平直路面上以$75\\,\\mathrm{km/h}$的速度匀速行驶$1\\,\\mathrm{h}$的过程中，消耗了$5\\,\\mathrm{kg}$汽油，汽油燃烧释放能量的40%随废气通过热电转换装置，如图所示，汽油热值近似取$q=5\\times 107\\,\\mathrm{J/kg}$，设汽油在气缸内完全燃烧．\n[图]\n（1）图示时刻，四冲程汽油机处于 冲程；若该汽油机每分钟完成7200个冲程，则它每秒钟完成 个工作循环\n（2）若上述过程中汽油燃烧释放能量的30%用来驱动汽车行驶，求汽车所受的阻力f；\n（3）研究表明新材料的出现可将热电转换装置的效率大幅提高到15%，据此计算，上述过程中随废气排放的能量通过转换装置后可获得多少电能？这些电能可供车内总功率为$1000\\,\\mathrm{W}$的用电器持续工作多长时间？",
+  "answerText": "（1）压缩；30；（2）汽车所受的阻力f是$103\\,\\mathrm{N}$；（3）随废气排放的能量通过转换装置后可获得$1.5\\times 107\\,\\mathrm{J}$的电能；这些电能可供车内总功率为$1000\\,\\mathrm{W}$的用电器持续工作$1.5\\times 104\\,\\mathrm{s}$ 【解析】\n试题分析：（1）由图可知，进气门和排气门都是关闭的，活塞上行，可以判断是压缩冲程；该汽油机每分钟完成7200个冲程，故每秒完成120个冲程，热机完成一个工作循环，要经过4个冲程，燃气对外做功1次，活塞往返2次，飞轮转动2周，若该汽油机每秒完成120个冲程，则每秒它对外做功30次，完成30个工作循环，飞轮转动20周；（2）汽油完全燃烧释放的热量：$Q_{\\text{放}}=mq$汽油$=5\\,\\mathrm{kg}\\times 5\\times 107\\,\\mathrm{J/kg}=2.5\\times 108\\,\\mathrm{J}$；根据$\\eta =$[图]可得有用功：$W_{\\text{有}}=\\eta W_{\\text{总}}=30\\%\\times 2.5\\times 108\\,\\mathrm{J}=7.5\\times 107\\,\\mathrm{J}$；由v=[图]可得，汽车在平直路面上以$75\\,\\mathrm{km/h}$的速度匀速行驶$1\\,\\mathrm{h}$的过程中，通过的路程：$s=vt=75\\,\\mathrm{km/h}\\times 1\\,\\mathrm{h}=75\\,\\mathrm{km}=75000\\,\\mathrm{m}$，由$W=Fs$可得，汽车匀速直线行驶，$F=f$，$f=F=$[图]$=$[图]$=103\\,\\mathrm{N}$；（3）汽油燃烧释放能量的40%，由公式Q′$=Q\\eta 1=2.5\\times 108\\,\\mathrm{J}\\times 40\\%=1\\times 108\\,\\mathrm{J}$，转换的电能：W′$=Q$′$\\eta 2=1\\times 108\\,\\mathrm{J}\\times 15\\%=1.5\\times 107\\,\\mathrm{J}$；由P=[图]可得，这些电能可供车内总功率为$1000\\,\\mathrm{W}$的用电器持续工作的时间：t=[图]$=$[图]$=1.5\\times 104\\,\\mathrm{s}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_ST/SYS201712301446564867347151_ST.001.jpeg",
+      "local": "images/49/497ba7fb4cbf4fb2cddb23f9a3988f52cec57309.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.001.jpeg",
+      "local": "images/be/be431f5b5dcb32935d1ba126fca59dff37faf59f.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.002.jpeg",
+      "local": "images/26/2692ab947eb7bb143a138749d4dbaa60907a2ad2.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.003.jpeg",
+      "local": "images/5e/5e2dfac983cde921b7ebc550caeb6e6a1ba34294.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.004.jpeg",
+      "local": "images/d4/d40644c9d74fca52ea976d367d2512b4ed77212c.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.005.jpeg",
+      "local": "images/6a/6afa555e8c6377b1833c7e7ce4155300842ada6c.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.006.jpeg",
+      "local": "images/3c/3c9aeec01a342b84592fa11203e14d8a56d2cc52.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/14/cfb6ef8d/SYS201712301446564867347151_DA/SYS201712301446564867347151_DA.007.jpeg",
+      "local": "images/13/138f583aac49db7ce0bdf946ade5b1d9307bc795.jpeg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_47a3b37e2e073c46270d0c05706fddc8",
+  "textHash": "5b1e9b77dee8f5b57c71",
+  "crawledAt": "2026-12-12T10:05:32.132Z"
+}

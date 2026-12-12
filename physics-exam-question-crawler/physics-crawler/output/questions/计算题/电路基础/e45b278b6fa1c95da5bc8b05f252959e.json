@@ -1,0 +1,45 @@
+{
+  "id": "e45b278b6fa1c95da5bc8b05f252959e",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2010-2011学年实验中学八年级（下）期中物理质量检测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "如图所示电路中，$\\mathrm{R_{1}}$电阻为$20\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$电阻为$30\\,\\mathrm{\\Omega }$，电流表示数为$0.3\\,\\mathrm{A}$，请计算：<br>（1）电源电压；<br>（2）电路中的总电流．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）两电阻并联，电流表测量通过$\\mathrm{R_{1}}$电流，根据公式$U=IR$可求$\\mathrm{R_{1}}$两端的电压，也就是电源电压．<br>（2）已知电源电压和$\\mathrm{R_{2}}$电阻值，根据公式I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_DA/0.png\">可求通过$\\mathrm{R_{2}}$电流，两个电流之和就是电路总电流．<br><em>解答：</em>解：（1）电源电压$U_{}=U_{1}=R_{1}I_{1}=20\\,\\mathrm{\\Omega }\\times 0.3\\,\\mathrm{A}=6\\,\\mathrm{V}$．<br>答：电源电压为$6\\,\\mathrm{V}$．<br>（2）通过$\\mathrm{R_{2}}$电流$I_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_DA/2.png\">$=0.2\\,\\mathrm{A}$，<br>所以电路中的总电流$I_{}=I_{1}+I_{2}=0.3\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.5\\,\\mathrm{A}$．<br>答：电路中的总电流为$0.5\\,\\mathrm{A}$．<br><em>点评：</em>本题考查电压和电流的计算，关键是欧姆定律及其公式变形的灵活运用，重点是并联电路电流的规律．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示电路中，$\\mathrm{R_{1}}$电阻为$20\\,\\mathrm{\\Omega }$，$\\mathrm{R_{2}}$电阻为$30\\,\\mathrm{\\Omega }$，电流表示数为$0.3\\,\\mathrm{A}$，请计算：\n（1）电源电压；\n（2）电路中的总电流．\n[图]",
+  "answerText": "分析：（1）两电阻并联，电流表测量通过$\\mathrm{R_{1}}$电流，根据公式$U=IR$可求$\\mathrm{R_{1}}$两端的电压，也就是电源电压．\n（2）已知电源电压和$\\mathrm{R_{2}}$电阻值，根据公式I=[图]可求通过$\\mathrm{R_{2}}$电流，两个电流之和就是电路总电流．\n解答：解：（1）电源电压$U_{}=U_{1}=R_{1}I_{1}=20\\,\\mathrm{\\Omega }\\times 0.3\\,\\mathrm{A}=6\\,\\mathrm{V}$．\n答：电源电压为$6\\,\\mathrm{V}$．\n（2）通过$\\mathrm{R_{2}}$电流$I_{2}=$[图]$=$[图]$=0.2\\,\\mathrm{A}$，\n所以电路中的总电流$I_{}=I_{1}+I_{2}=0.3\\,\\mathrm{A}+0.2\\,\\mathrm{A}=0.5\\,\\mathrm{A}$．\n答：电路中的总电流为$0.5\\,\\mathrm{A}$．\n点评：本题考查电压和电流的计算，关键是欧姆定律及其公式变形的灵活运用，重点是并联电路电流的规律．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_ST/images0.png",
+      "local": "images/ee/ee410d2863c9385f4c69c584c16ac2efb43f5ac4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_DA/0.png",
+      "local": "images/85/855895b485a1781a0ef2697c2154e24b992d75c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_DA/1.png",
+      "local": "images/8e/8e54d959ad99d3c63694dbaad6e6ce76d47eec12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028160003259478873/SYS201310281600032594788023_DA/2.png",
+      "local": "images/d5/d5fae942587b4c723452487d5104d2edee78b716.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_e45b278b6fa1c95da5bc8b05f252959e",
+  "textHash": "d3777a02aa0c6a70bbfc",
+  "crawledAt": "2026-12-12T09:01:32.606Z"
+}

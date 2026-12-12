@@ -1,0 +1,65 @@
+{
+  "id": "f9df58be06e4c560d21ba577f9ea8ed6",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省第十六届初中物理竞赛模拟试卷（二）（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "图为某均匀金属薄板，现测得接线柱A、B之间的电阻为R．如果将该电阻板均匀分成9块，并挖去其中一小块，则此时A、B之间的电阻变为（ ）<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_ST/images0.png\"><br>A．8R/9<br>B．7R/6<br>C．9R/8<br>D．6R/7",
+  "options": [],
+  "answer": "<em>分析：</em>如图，将电阻板均匀分为9块：竖着3块为并联、共3排串联，设每块电阻为r，按先并联、后串联的顺序计算R的大小，得出R与r的大小关系； <br>当挖去其中一小块，分析剩余8块电阻关系：其中竖着两排是三块并联，另一排为2块并联，再串联一起，再按先并联、后串联的顺序计算R′的大小．<br><em>解答：</em>解：将电阻板均匀分为9块：竖着3块为并联，共3排串联，总电阻为R．<br>设每块电阻为r，竖着3块并联：$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/0.png\">，<br>3排串联，$R_{\\text{串}}=3\\times$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/1.png\">$=r$ <br>$R=R_{\\text{串}}=r$；<br>由于挖去其中一小块，剩余8块电阻关系：<br>其中竖着两排是三块并联，另一排为2块并联，再串联一起，<br>设每块电阻为r，挖去其中一小块后AB间的电阻R'，<br>则R′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/2.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/3.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/6.png\">．<br>故选B．<br><em>点评：</em>本题考查了电阻的串并联特点，关键有二：一是知道n个R并联，$R_{\\text{并}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/7.png\">，二是将9块电阻先按竖着3块并联、后3排串联的排列．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "图为某均匀金属薄板，现测得接线柱A、B之间的电阻为R．如果将该电阻板均匀分成9块，并挖去其中一小块，则此时A、B之间的电阻变为（ ）\n[图]\nA．8R/9\nB．7R/6\nC．9R/8\nD．6R/7",
+  "answerText": "分析：如图，将电阻板均匀分为9块：竖着3块为并联、共3排串联，设每块电阻为r，按先并联、后串联的顺序计算R的大小，得出R与r的大小关系； \n当挖去其中一小块，分析剩余8块电阻关系：其中竖着两排是三块并联，另一排为2块并联，再串联一起，再按先并联、后串联的顺序计算R′的大小．\n解答：解：将电阻板均匀分为9块：竖着3块为并联，共3排串联，总电阻为R．\n设每块电阻为r，竖着3块并联：$R_{\\text{并}}=$[图]，\n3排串联，$R_{\\text{串}}=3\\times$[图]$=r$ \n$R=R_{\\text{串}}=r$；\n由于挖去其中一小块，剩余8块电阻关系：\n其中竖着两排是三块并联，另一排为2块并联，再串联一起，\n设每块电阻为r，挖去其中一小块后AB间的电阻R'，\n则R′$=$[图]+[图]+[图]$=$[图]$=$[图]．\n故选B．\n点评：本题考查了电阻的串并联特点，关键有二：一是知道n个R并联，$R_{\\text{并}}=$[图]，二是将9块电阻先按竖着3块并联、后3排串联的排列．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_ST/images0.png",
+      "local": "images/26/2657c3148894454f07e891289ce3e29309d6bb76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/0.png",
+      "local": "images/ef/efc4615bf03d294f8685d7e0fa0acd7cabe01605.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/1.png",
+      "local": "images/9f/9fad8b87de3e983dfbaae3c59e06387ea3601265.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/2.png",
+      "local": "images/e4/e4224e62209f5834a8a32257365947386492434a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/3.png",
+      "local": "images/f2/f2b8f765d11bd770e94ad3466c73975d53c500f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/4.png",
+      "local": "images/62/62dfb4d836e40ecfebcff7f6ddfc9da53ddbe9f6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/5.png",
+      "local": "images/2d/2d1c2a7a6b08998a48e69914980d6252fa96461a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/6.png",
+      "local": "images/37/37e335111046facc4de286e7fe5a3fb47d2ff066.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271354193273035796/SYS201310271354193273035043_DA/7.png",
+      "local": "images/58/584542cba3eba20d13b19d4c78805076c0feb109.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f9df58be06e4c560d21ba577f9ea8ed6",
+  "textHash": "72c89a600c19f6d04869",
+  "crawledAt": "2026-12-12T09:52:31.552Z"
+}

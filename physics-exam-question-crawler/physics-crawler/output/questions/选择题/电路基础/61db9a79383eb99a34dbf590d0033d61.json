@@ -1,0 +1,69 @@
+{
+  "id": "61db9a79383eb99a34dbf590d0033d61",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小阳利用一块电压表和阻值已知的电阻R0测量电阻Rx的阻值．他选择了满足实验要求的器材，连接了如图所示的实验电路后进行了如下操作：闭合开关S1和S2 ， 读出电压表的示数为U1；闭合开关S1 ， 断开开关S2 ， 读出电压表的示数为U2 ． 则用U1、U2和R0表示出待测电阻Rx的表达式为（ ） <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.001.png\" width=\"190\" height=\"138\"><br>A.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.002.png\" width=\"73\" height=\"37\" class=\"math-img\"><br>B.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.003.png\" width=\"97\" height=\"37\" class=\"math-img\"><br>C.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.004.png\" width=\"97\" height=\"37\" class=\"math-img\"><br>D.<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.005.png\" width=\"97\" height=\"37\" class=\"math-img\"></p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】解：由电路图可知，闭合开关S1和S2时，电路为R0的简单电路，电压表测电源的电压，则$U=U1$；闭合开关S1 ， 断开开关S2时，R0与Rx串联，电压表测R0两端的电压，即$U0=U2$ ， <br>因串联电路中总电压等于各分电压之和，<br>所以，Rx两端的电压：<br>$Ux=U$﹣$U0=U1$﹣U2 ， <br>因串联电路中各处的电流相等，<br>所以，电路中的电流：<br>I= <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.001.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.002.png\" width=\"16\" height=\"37\" class=\"math-img\"> ，即 <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.003.png\" width=\"16\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.004.png\" width=\"40\" height=\"37\" class=\"math-img\"> ，<br>解答：$Rx=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.005.png\" width=\"40\" height=\"37\" class=\"math-img\"> R0 ． <br>故选C．<br>【考点精析】关于本题考查的欧姆定律及其应用，需要了解欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能得出正确答案．</p>",
+  "answerIsImage": false,
+  "stemText": "小阳利用一块电压表和阻值已知的电阻R0测量电阻Rx的阻值．他选择了满足实验要求的器材，连接了如图所示的实验电路后进行了如下操作：闭合开关S1和S2 ， 读出电压表的示数为U1；闭合开关S1 ， 断开开关S2 ， 读出电压表的示数为U2 ． 则用U1、U2和R0表示出待测电阻Rx的表达式为（ ） [图]\nA.[图]\nB.[图]\nC.[图]\nD.[图]",
+  "answerText": "C 【解析】解：由电路图可知，闭合开关S1和S2时，电路为R0的简单电路，电压表测电源的电压，则$U=U1$；闭合开关S1 ， 断开开关S2时，R0与Rx串联，电压表测R0两端的电压，即$U0=U2$ ， \n因串联电路中总电压等于各分电压之和，\n所以，Rx两端的电压：\n$Ux=U$﹣$U0=U1$﹣U2 ， \n因串联电路中各处的电流相等，\n所以，电路中的电流：\nI= [图] $=$ [图] ，即 [图] $=$ [图] ，\n解答：$Rx=$ [图] R0 ． \n故选C．\n【考点精析】关于本题考查的欧姆定律及其应用，需要了解欧姆定律的应用： ① 同一个电阻，阻值不变，与电流和电压无关 但加在这个电阻两端的电压增大时，通过的电流也增大．（$R=U/I$） ② 当电压不变时，电阻越大，则通过的电流就越小．（$I=U/R$） ③ 当电流一定时，电阻越大，则电阻两端的电压就越大．（$U=IR$）才能得出正确答案．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.001.png",
+      "local": "images/82/82957e8561235eddef09a3d83075ab984c248872.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.002.png",
+      "local": "images/38/3807acf8c2c15d1e9fd8226d9243d520662cce48.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.003.png",
+      "local": "images/61/61036fd29f9b9cb3aca1bdd7c5b5ca36801ba451.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.004.png",
+      "local": "images/7f/7f445555d3dd346036e9ccddf42d20299212ebb6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_ST/SYS201708151153390014414665_ST.005.png",
+      "local": "images/85/85d764cdfc38e7c1dd06b2f54a203d367afac659.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.001.png",
+      "local": "images/6b/6b87d2017027aea4ff6d10de4d9f27c06b89ce69.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.002.png",
+      "local": "images/09/099c713eed431417e0878779b71599271c29e9a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.003.png",
+      "local": "images/a5/a5aca3eeff0517bb2cad43db40d48dc8d60bee06.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.004.png",
+      "local": "images/4d/4d80e1e1ca9711db80143c84cb253464966e40f7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/08/15/11/9faa0a40/SYS201708151153390014414665_DA/SYS201708151153390014414665_DA.005.png",
+      "local": "images/ed/edc5e68059fb956ba9a9a254f971bc0396d9fef0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_61db9a79383eb99a34dbf590d0033d61",
+  "textHash": "774b39899ab70b2ab90b",
+  "crawledAt": "2026-12-12T09:43:38.659Z"
+}

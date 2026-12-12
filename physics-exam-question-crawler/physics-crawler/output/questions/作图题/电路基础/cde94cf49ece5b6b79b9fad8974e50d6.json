@@ -1,0 +1,89 @@
+{
+  "id": "cde94cf49ece5b6b79b9fad8974e50d6",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2004-2005学年北京市昌平区九年级（上）期末物理试卷（解析版）",
+  "year": "2004",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "在测定未知电阻$R_{X}$的实验中，实验室为同学们提供了一个电压表、一个电流表、一个阻值为$R_{}$的定值电阻、三个开关（电源和开关S已给出），一个电压未知的电源，待测电阻$R_{X}$和若干导线．请画出三种不同类型的实验电路图，并写出数学表达式．（电流表、电压表在使用过程中不超过量程）<br><table><tbody><tr><td>电路图</td><td><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_ST/images0.png\"></td><td><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_ST/images1.png\"></td><td><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_ST/images2.png\"></td></tr><tr><td>表达式</td><td></td><td></td><td></td></tr></tbody></table>",
+  "options": [],
+  "answer": "<em>分析：</em>掌握伏安法测电阻的实验原理：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/0.png\">；",
+  "analysis": "（1）要测量电阻的阻值，可分别用电压表、电流表测出导体两端的电压及通过导体的电流，根据公式计算出电阻值；<br>（2）掌握等效替代法：<br>若没有电流表，则可用电压表和定值电阻代替电流表，与被测电阻串联，可根据I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/1.png\">计算出电路中的电流，等于通过待测电阻的电流；<br>若没有电压表，则可用电流表和定值电阻代替电压表，与被测电阻并联，可根据$U=IR$计算出定值电阻两端的电压，等于待测电阻两端的电压．<br><em>解答：</em>解：方法一：用电流表和电压表测量电阻，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/images2.png\">；<br>闭合开关，读出电流表的示数I，电压表的示数U，则R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/2.png\">；<br>方法二：没有电流表，只有电压表和定值电阻，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/images4.png\">；<br>闭合开关S、$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$，读出电压表的读数$U_{}$，则$I_{x}=I_{}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/3.png\">；<br>闭合开关S、$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$，读出电压表的读数U，则$U_{x}=U-U_{}$；<br>则$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/6.png\">；<br>方法三：没有电压表，只有电流表和定值电阻，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/images9.png\">；<br>闭合开关S、$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，读出电流表的示数$I_{}$，则$U_{x}=U_{}=I_{}R_{}$；<br>闭合开关S、$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$，读出电流表的示数I，则$I_{x}=I-I_{}$；<br>所以$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/8.png\">．<br><em>点评：</em>此题考查了学生对伏安法测电阻的掌握，关键是想办法测出电阻的电压和电流，若没有电压表，则用电流表和定值电阻代替电压表与待测电阻并联；若没有电流表，则用电压表和待测电阻串联代替电流表与待测电阻并联．",
+  "answerIsImage": false,
+  "stemText": "在测定未知电阻$R_{X}$的实验中，实验室为同学们提供了一个电压表、一个电流表、一个阻值为$R_{}$的定值电阻、三个开关（电源和开关S已给出），一个电压未知的电源，待测电阻$R_{X}$和若干导线．请画出三种不同类型的实验电路图，并写出数学表达式．（电流表、电压表在使用过程中不超过量程）\n电路图 | \n[图] | \n[图] | [图] | \n表达式 | | | |",
+  "answerText": "分析：掌握伏安法测电阻的实验原理：R=[图]； （1）要测量电阻的阻值，可分别用电压表、电流表测出导体两端的电压及通过导体的电流，根据公式计算出电阻值；\n（2）掌握等效替代法：\n若没有电流表，则可用电压表和定值电阻代替电流表，与被测电阻串联，可根据I=[图]计算出电路中的电流，等于通过待测电阻的电流；\n若没有电压表，则可用电流表和定值电阻代替电压表，与被测电阻并联，可根据$U=IR$计算出定值电阻两端的电压，等于待测电阻两端的电压．\n解答：解：方法一：用电流表和电压表测量电阻，如图所示：\n[图]；\n闭合开关，读出电流表的示数I，电压表的示数U，则R=[图]；\n方法二：没有电流表，只有电压表和定值电阻，如图所示：\n[图]；\n闭合开关S、$\\mathrm{S_{1}}$，断开开关$\\mathrm{S_{2}}$，读出电压表的读数$U_{}$，则$I_{x}=I_{}=$[图]；\n闭合开关S、$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$，读出电压表的读数U，则$U_{x}=U-U_{}$；\n则$R_{x}=$[图]$=$[图]$=$[图]；\n方法三：没有电压表，只有电流表和定值电阻，如图所示：\n[图]；\n闭合开关S、$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，读出电流表的示数$I_{}$，则$U_{x}=U_{}=I_{}R_{}$；\n闭合开关S、$\\mathrm{S_{2}}$，断开开关$\\mathrm{S_{1}}$，读出电流表的示数I，则$I_{x}=I-I_{}$；\n所以$R_{x}=$[图]$=$[图]．\n点评：此题考查了学生对伏安法测电阻的掌握，关键是想办法测出电阻的电压和电流，若没有电压表，则用电流表和定值电阻代替电压表与待测电阻并联；若没有电流表，则用电压表和待测电阻串联代替电流表与待测电阻并联．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_ST/images0.png",
+      "local": "images/35/358bcafad0e7c7b0255f77521df7448bc5bd7db5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_ST/images1.png",
+      "local": "images/9a/9a934a5fccaa0f93172069857f6d20311d8e2dc7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_ST/images2.png",
+      "local": "images/d3/d3e47e367831492b327f01922794647e70d8e817.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/0.png",
+      "local": "images/12/12ee8ce681dfe1eeb4dd80692d902c97584b2e85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/1.png",
+      "local": "images/52/5277cd9a9aaaaa01e8f76aac20da9ee065f26ef8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/images2.png",
+      "local": "images/33/3315753d6aeb3352e663fa1eee71dabee7709022.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/2.png",
+      "local": "images/d2/d2646e39c0261bb461e5a8f1e8e802d0b3d4c3d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/images4.png",
+      "local": "images/dd/dd1e53e764a216bd5eb7642811c6eb3eac88e0e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/3.png",
+      "local": "images/30/30aaf19f38969b9e4177e3a286ee609ee4dd8094.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/4.png",
+      "local": "images/14/14ab7fd769208616734002d1a2f833dfc0a1dd3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/5.png",
+      "local": "images/79/79e5ec2dd54b79b3d1038534fc9b8dbd1ec17da0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/6.png",
+      "local": "images/52/5237e665c0f278f5b84bf420d6b89bfdeede86da.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/images9.png",
+      "local": "images/1e/1e5e59dc104d5efbd46c977d947329ebc1d1a7d4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/7.png",
+      "local": "images/43/43239526a8607c474f0cabf667cc0d84e7e7a11e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104182309534667626/SYS201311041823095346676045_DA/8.png",
+      "local": "images/f2/f2c67a59b87655579e8c5745cbf76f542785aa17.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cde94cf49ece5b6b79b9fad8974e50d6",
+  "textHash": "d63f825d191374fe945f",
+  "crawledAt": "2026-12-12T10:03:45.883Z"
+}

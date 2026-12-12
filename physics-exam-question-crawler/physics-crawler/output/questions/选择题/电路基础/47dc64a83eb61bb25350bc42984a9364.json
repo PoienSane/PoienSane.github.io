@@ -1,0 +1,49 @@
+{
+  "id": "47dc64a83eb61bb25350bc42984a9364",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，通过它的电流与电压的关系如图所示．若把它与一只阻值为$8\\,\\mathrm{\\Omega }$的电阻并联接在电压为$4\\,\\mathrm{V}$的电路中，则整个电路消耗的功率为（ ）<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500203839010343.png\"><table><tbody><tr><td>A．$3\\,\\mathrm{W}$</td><td>B．$3.3\\,\\mathrm{W}$</td><td>C．$3.6\\,\\mathrm{W}$</td><td>D．$5\\,\\mathrm{W}$</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "<p><br>试题分析：观察图像可见：当小灯泡两端电压为$4\\,\\mathrm{V}$时，通过小灯泡的电流为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002038406554.png\">由欧姆定律得：通过电阻的电流为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020384211167.png\">整个电路消耗功率为$P=UI=4\\,\\mathrm{V}\\times ($<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002038437344.png\">+<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002038453244.png\">$)=4\\,\\mathrm{V}\\times (0.4\\,\\mathrm{A}+0.5\\,\\mathrm{A})=3.6\\,\\mathrm{W}$,对照各选项，选填C。</p>",
+  "answerIsImage": false,
+  "stemText": "标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”的小灯泡，通过它的电流与电压的关系如图所示．若把它与一只阻值为$8\\,\\mathrm{\\Omega }$的电阻并联接在电压为$4\\,\\mathrm{V}$的电路中，则整个电路消耗的功率为（ ）\n[图]A．$3\\,\\mathrm{W}$ | B．$3.3\\,\\mathrm{W}$ | C．$3.6\\,\\mathrm{W}$ | D．$5\\,\\mathrm{W}$ |",
+  "answerText": "C \n试题分析：观察图像可见：当小灯泡两端电压为$4\\,\\mathrm{V}$时，通过小灯泡的电流为[图]由欧姆定律得：通过电阻的电流为[图]整个电路消耗功率为$P=UI=4\\,\\mathrm{V}\\times ($[图]+[图]$)=4\\,\\mathrm{V}\\times (0.4\\,\\mathrm{A}+0.5\\,\\mathrm{A})=3.6\\,\\mathrm{W}$,对照各选项，选填C。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500203839010343.png",
+      "local": "images/1b/1b59d3cab5a8786df63f7450599434c5d297584e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002038406554.png",
+      "local": "images/05/056d9dd7b9e5b61e7e8a064aa4945bf2338ab55b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250020384211167.png",
+      "local": "images/da/dae50d51616ce4126fc16a47c54802855a05b30a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002038437344.png",
+      "local": "images/ea/ea530ec0218ab8d5ccbf10bce62345e789b36488.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002038453244.png",
+      "local": "images/c7/c773453ec5273a2cd83f38ec73156b24940c7f46.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_47dc64a83eb61bb25350bc42984a9364",
+  "textHash": "f743885a5d9e21042200",
+  "crawledAt": "2026-12-12T10:00:06.911Z"
+}

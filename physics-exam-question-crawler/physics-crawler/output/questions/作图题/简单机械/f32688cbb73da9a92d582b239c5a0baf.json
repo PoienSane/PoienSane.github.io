@@ -1,0 +1,37 @@
+{
+  "id": "f32688cbb73da9a92d582b239c5a0baf",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "13．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201609/186/38af4200.png\">如图a所示是置于水平地面上的一匀质木棒OAB，小明用力F缓缓地抬起木棒的B端至如图b所示的位置，此过程中力F的方向始终竖直向上．<br>（1）请在图b中画出力F的力臂$l_{1}$以及重力G的力臂$l_{2}$．（A点为木棒的重心）<br>（2）试证明：在缓缓抬起木棒的过程中，力F的大小不变．",
+  "options": [],
+  "answer": "<b>分析</b> （1）根据力臂的正确画法作图，即过支点作力的作用线的垂线段．<br>（2）根据杠杆的平衡条件，由力F的力臂与木棒重力的力臂的关系可以得出用力的大小变化．</p><p><b>解答</b> 解：<br>（1）先由A点画出木棒的重力，从支点O作动力作用线和阻力作用线的垂线段，即动力臂$\\mathrm{L_{1}}$和阻力臂$\\mathrm{L_{2}}$．如图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201610/1/c8534042.png\"><br>（2）由题知，F的方向始终竖直向上，G保持不变，均匀木棒重心在其中点，<br>根据杠杆的平衡条件有：$FL_{1}=GL_{2}$，即：$\\frac{F}{G}=\\frac{{L}_{2}}{{L}_{1}}$，<br>由上图知，△OAC∽△OBD，<br>所以：$\\frac{OA}{OB}=\\frac{OC}{OD}=\\frac{{L}_{2}}{{L}_{1}}=\\frac{1}{2}$为定值，所以：$\\frac{F}{G}=\\frac{1}{2}$，<br>抬起木棒的过程中，F=$\\frac{1}{2}$G保持不变．<br>答：（1）见上图；（2）证明过程同上．</p><p><b>点评</b> 本题考查了力臂的画法和杠杆平衡条件的应用，由两个三角形相似得出两力臂的比值不变是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "13．[图]如图a所示是置于水平地面上的一匀质木棒OAB，小明用力F缓缓地抬起木棒的B端至如图b所示的位置，此过程中力F的方向始终竖直向上．\n（1）请在图b中画出力F的力臂$l_{1}$以及重力G的力臂$l_{2}$．（A点为木棒的重心）\n（2）试证明：在缓缓抬起木棒的过程中，力F的大小不变．",
+  "answerText": "分析 （1）根据力臂的正确画法作图，即过支点作力的作用线的垂线段．\n（2）根据杠杆的平衡条件，由力F的力臂与木棒重力的力臂的关系可以得出用力的大小变化．\n解答 解：\n（1）先由A点画出木棒的重力，从支点O作动力作用线和阻力作用线的垂线段，即动力臂$\\mathrm{L_{1}}$和阻力臂$\\mathrm{L_{2}}$．如图所示：\n[图]\n（2）由题知，F的方向始终竖直向上，G保持不变，均匀木棒重心在其中点，\n根据杠杆的平衡条件有：$FL_{1}=GL_{2}$，即：$\\frac{F}{G}=\\frac{{L}_{2}}{{L}_{1}}$，\n由上图知，△OAC∽△OBD，\n所以：$\\frac{OA}{OB}=\\frac{OC}{OD}=\\frac{{L}_{2}}{{L}_{1}}=\\frac{1}{2}$为定值，所以：$\\frac{F}{G}=\\frac{1}{2}$，\n抬起木棒的过程中，F=$\\frac{1}{2}$G保持不变．\n答：（1）见上图；（2）证明过程同上．\n点评 本题考查了力臂的画法和杠杆平衡条件的应用，由两个三角形相似得出两力臂的比值不变是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201609/186/38af4200.png",
+      "local": "images/24/24af67b792c9876890c82bf14a653d7be8d81a53.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201610/1/c8534042.png",
+      "local": "images/2c/2cc8b947534d08b0bb20c5d5a61fc2815d9c2548.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 19,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f32688cbb73da9a92d582b239c5a0baf",
+  "textHash": "583bee57824145ad4b30",
+  "crawledAt": "2026-12-11T14:07:04.682Z"
+}

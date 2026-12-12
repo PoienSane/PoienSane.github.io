@@ -1,0 +1,53 @@
+{
+  "id": "7b1838d9d28fa01ac10c716c3946be18",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>（8分）在综合实践活动中，小明设计的模拟调光灯电路如图所示。已知小灯泡上标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”、滑动变阻器上标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，选用的电源电压恒为$10\\,\\mathrm{V}$。不考虑温度对灯丝电阻的影响。问：<br><img src=\"https://thumb.zyjl.cn/pic5/tikupic/0b/d/h8ff42.png\"><br>（1）小灯泡的电阻是多大? <br>（2）闭合开关s后，当移动滑动变阻器的滑片P，使灯泡正常工作时，电路消耗的总功率是多少?此时滑动变阻器连入电路的电阻多大？<br>（3）当滑动变阻器的滑片P移到a端时，会出现的情况是什么? 针对这种情况，你对小明的设计提出一个合理的建议。</p>",
+  "options": [],
+  "answer": "<i>（1）小灯泡的电阻是$6\\,\\mathrm{\\Omega }$；（2）电路消耗的总功率是$10\\,\\mathrm{W}$；此时滑动变阻器连入电路的电阻$4\\,\\mathrm{\\Omega }$；（3）当滑动变阻器的滑片P移到a端时，小灯泡会被烧坏；为了防止灯泡被烧坏，可以在电路中串联一只$4\\,\\mathrm{\\Omega }$的保护电阻．</i></p> <p>解析<i>试题分析：由电路图可知，灯泡与滑动变阻器串联．根据灯泡的铭牌和R=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/34/e/1rztc2.png\">求出小灯泡的电阻；先根据$P=UI$求出灯泡正常发光时电路中的电流，然后根据$P=UI$求出电路消耗的总功率；再根据串联电路电压的特点和欧姆定律求出此时滑动变阻器连入电路的电阻；当滑动变阻器的滑片P移到a端时，电路为灯泡的基本电路，根据灯泡的额定电压和电源电压相比判断灯泡会出现的情况．<br>（1）∵$P=UI$，I=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/25/b/xxy4q1.png\">∴小灯泡的电阻：R=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/56/4/x81ab.png\">$=6\\,\\mathrm{\\Omega }$；<br>（2）灯泡正常发光时，电路中的电流：I=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/47/0/nxao01.png\">$=1\\,\\mathrm{A}$，<br>则电路此时消耗的总功率：$P_{\\text{总}}=U_{\\text{总}}I=10\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=10\\,\\mathrm{W}$；<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/25/b/xxy4q1.png\">，并且串联电路两端电压等于各部分电压之和<br>∴此时滑动变阻器连入电路的电阻：R=<img src=\"https://thumb.zyjl.cn/pic5/tikupic/66/4/1krwr2.png\">$=4\\,\\mathrm{\\Omega }$；<br>（3）当滑动变阻器的滑片P移到a端时，小灯泡会被烧坏；为了防止灯泡被烧坏，可以在电路中串联一只$4\\,\\mathrm{\\Omega }$的保护电阻．<br>考点：动态电路 </i>",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "（8分）在综合实践活动中，小明设计的模拟调光灯电路如图所示。已知小灯泡上标有“$6\\,\\mathrm{V}$ $6\\,\\mathrm{W}$”、滑动变阻器上标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，选用的电源电压恒为$10\\,\\mathrm{V}$。不考虑温度对灯丝电阻的影响。问：\n[图]\n（1）小灯泡的电阻是多大? \n（2）闭合开关s后，当移动滑动变阻器的滑片P，使灯泡正常工作时，电路消耗的总功率是多少?此时滑动变阻器连入电路的电阻多大？\n（3）当滑动变阻器的滑片P移到a端时，会出现的情况是什么? 针对这种情况，你对小明的设计提出一个合理的建议。",
+  "answerText": "（1）小灯泡的电阻是$6\\,\\mathrm{\\Omega }$；（2）电路消耗的总功率是$10\\,\\mathrm{W}$；此时滑动变阻器连入电路的电阻$4\\,\\mathrm{\\Omega }$；（3）当滑动变阻器的滑片P移到a端时，小灯泡会被烧坏；为了防止灯泡被烧坏，可以在电路中串联一只$4\\,\\mathrm{\\Omega }$的保护电阻．\n 解析试题分析：由电路图可知，灯泡与滑动变阻器串联．根据灯泡的铭牌和R=[图]求出小灯泡的电阻；先根据$P=UI$求出灯泡正常发光时电路中的电流，然后根据$P=UI$求出电路消耗的总功率；再根据串联电路电压的特点和欧姆定律求出此时滑动变阻器连入电路的电阻；当滑动变阻器的滑片P移到a端时，电路为灯泡的基本电路，根据灯泡的额定电压和电源电压相比判断灯泡会出现的情况．\n（1）∵$P=UI$，I=[图]∴小灯泡的电阻：R=[图]$=6\\,\\mathrm{\\Omega }$；\n（2）灯泡正常发光时，电路中的电流：I=[图]$=1\\,\\mathrm{A}$，\n则电路此时消耗的总功率：$P_{\\text{总}}=U_{\\text{总}}I=10\\,\\mathrm{V}\\times 1\\,\\mathrm{A}=10\\,\\mathrm{W}$；\n∵I=[图]，并且串联电路两端电压等于各部分电压之和\n∴此时滑动变阻器连入电路的电阻：R=[图]$=4\\,\\mathrm{\\Omega }$；\n（3）当滑动变阻器的滑片P移到a端时，小灯泡会被烧坏；为了防止灯泡被烧坏，可以在电路中串联一只$4\\,\\mathrm{\\Omega }$的保护电阻．\n考点：动态电路",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/0b/d/h8ff42.png",
+      "local": "images/1e/1ed9adea549dad9c01e2859d285a609e6ea36f35.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/34/e/1rztc2.png",
+      "local": "images/ec/ec380ad1cff4ebaea0455f7afb2cd0b56699ddb9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/25/b/xxy4q1.png",
+      "local": "images/0a/0a15ed75cb2c76ed1f27d08282c1c3601cf4d9d6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/56/4/x81ab.png",
+      "local": "images/a7/a7ceae05edb7c47f4a277eefbd36f425bf05b03d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/47/0/nxao01.png",
+      "local": "images/19/195134e897c2055e5da781a8f535d2155665fb00.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/tikupic/66/4/1krwr2.png",
+      "local": "images/12/127130fc6bd18d5ebd374c9dff5c7c9882f3d551.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7b1838d9d28fa01ac10c716c3946be18",
+  "textHash": "4f28a3565a6fd9e7ed11",
+  "crawledAt": "2026-12-12T08:39:05.116Z"
+}

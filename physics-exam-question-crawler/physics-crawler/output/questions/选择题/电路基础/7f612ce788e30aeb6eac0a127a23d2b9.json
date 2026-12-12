@@ -1,0 +1,41 @@
+{
+  "id": "7f612ce788e30aeb6eac0a127a23d2b9",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，<img src=\"https://thumb.zyjl.cn/Upload/2020/03/16/08/9caaf282/SYS202003160809170023882600_ST/SYS202003160809170023882600_ST.001.png\" width=\"19\" height=\"25\" class=\"math-img\">和<img src=\"https://thumb.zyjl.cn/Upload/2020/03/16/08/9caaf282/SYS202003160809170023882600_ST/SYS202003160809170023882600_ST.002.png\" width=\"20\" height=\"25\" class=\"math-img\">是两只相同的小灯泡，a、b是电流表或电压表，闭合开关S后，若两灯都能发光，则</p><p><img src=\"https://thumb.zyjl.cn/Upload/2020/03/16/08/9caaf282/SYS202003160809170023882600_ST/SYS202003160809170023882600_ST.003.png\" width=\"175\" height=\"111\"></p><p>A. a、b均为电流表</p><p>B. a、b均为电压表</p><p>C. a为电流表，b为电压表</p><p>D. a为电压表，b为电流表</p>",
+  "options": [],
+  "answer": "C",
+  "analysis": "【解析】</p><p>如果两个灯泡串联，则a应是电压表，而b无论是什么仪表，L2都会被短路，故电路不可能为串联，那么两个灯泡的连接方式一定为并联，所以为了使灯L1、L2正确发光，a处相当于导线，即电流表；b处不能形成通路，否则会形成电源短路，故b处为电压表</p><p>A. a、b均为电流表与分析不相符，故A项与题意不相符；</p><p>B. a、b均为电压表与分析不相符，故B项与题意不相符；</p><p>C. a为电流表，b为电压表与分析相符，故C项与题意相符；</p><p>D. a为电压表，b为电流表与分析不相符，故D项与题意不相符。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，[图]和[图]是两只相同的小灯泡，a、b是电流表或电压表，闭合开关S后，若两灯都能发光，则\n[图]\nA. a、b均为电流表\nB. a、b均为电压表\nC. a为电流表，b为电压表\nD. a为电压表，b为电流表",
+  "answerText": "C 【解析】\n如果两个灯泡串联，则a应是电压表，而b无论是什么仪表，L2都会被短路，故电路不可能为串联，那么两个灯泡的连接方式一定为并联，所以为了使灯L1、L2正确发光，a处相当于导线，即电流表；b处不能形成通路，否则会形成电源短路，故b处为电压表\nA. a、b均为电流表与分析不相符，故A项与题意不相符；\nB. a、b均为电压表与分析不相符，故B项与题意不相符；\nC. a为电流表，b为电压表与分析相符，故C项与题意相符；\nD. a为电压表，b为电流表与分析不相符，故D项与题意不相符。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/03/16/08/9caaf282/SYS202003160809170023882600_ST/SYS202003160809170023882600_ST.001.png",
+      "local": "images/b8/b8811ae69bc27636d4a59a02c771b0884bed9aad.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/03/16/08/9caaf282/SYS202003160809170023882600_ST/SYS202003160809170023882600_ST.002.png",
+      "local": "images/58/588b4b275b00b7ed2a5f7702bbe9e69fc5402fce.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2020/03/16/08/9caaf282/SYS202003160809170023882600_ST/SYS202003160809170023882600_ST.003.png",
+      "local": "images/7c/7cf5d980b9ef0755e404ba691e9f90190da60bbf.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_7f612ce788e30aeb6eac0a127a23d2b9",
+  "textHash": "515f25e2ed104a363a91",
+  "crawledAt": "2026-12-12T08:56:32.041Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ae2320bcaf36fdbe630fa92042c8adc8",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "综合",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一块如图所示的均匀薄板abcd，用作图法标出薄板的重心位置．<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252214012465939.png\"></p>",
+  "options": [],
+  "answer": "作图步骤：",
+  "analysis": "（1）取ab、ad、cd、bc边的中点为A、B、C、D，连接aD，aC，bB，bC，cA，cB，dD，dA；<br>（2）则在△abd中bB与dA的交点E为△abd的重心；在△acd中aC与cB的交点F为△acd的重心；<br> 在△bcd中bC与dD的交点G为△bcd的重心；在△abc中aD与cA的交点H为△abd的重心；<br>（3）连接EG，FH，它们的交点即为薄板的重心位置．<br><br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/2013092522140126215081.png\"><br></p>",
+  "answerIsImage": false,
+  "stemText": "有一块如图所示的均匀薄板abcd，用作图法标出薄板的重心位置．[图]",
+  "answerText": "作图步骤： （1）取ab、ad、cd、bc边的中点为A、B、C、D，连接aD，aC，bB，bC，cA，cB，dD，dA；\n（2）则在△abd中bB与dA的交点E为△abd的重心；在△acd中aC与cB的交点F为△acd的重心；\n 在△bcd中bC与dD的交点G为△bcd的重心；在△abc中aD与cA的交点H为△abd的重心；\n（3）连接EG，FH，它们的交点即为薄板的重心位置．\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309252214012465939.png",
+      "local": "images/4d/4d37c95a2da3009674ec22698cba91b2047f1450.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/2013092522140126215081.png",
+      "local": "images/a9/a92cce497c24f2f6793a779a309437a487411726.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 0,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ae2320bcaf36fdbe630fa92042c8adc8",
+  "textHash": "36c33b9a5abd12f82449",
+  "crawledAt": "2026-12-11T14:04:01.779Z"
+}

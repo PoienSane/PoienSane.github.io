@@ -1,0 +1,85 @@
+{
+  "id": "be013b80895291d6a4e7c9d0bb57d175",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2010-2011学年天津市河西区九年级（下）结果质量调查物理试卷（解析版）",
+  "year": "2010",
+  "province": "天津",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "某装配车间有一个纯电阻元件R，其上标有“$\\times \\times V$ $6\\,\\mathrm{W}$“字样，其中额定电压值不清，估计在$10\\,\\mathrm{V}--19\\,\\mathrm{V}$之间，若要正确使用这个元件，需知道它的额定电压值．<br>实验室中有以下实验器材：一只电流表（量程：0～$0.6\\,\\mathrm{A}$，0～$3\\,\\mathrm{A}$）、一个蓄电池（电压约为$6\\,\\mathrm{V}$）、两个开关、可供选择的定值电阻$R_{}$（阻值为$l\\Omega$、$30\\,\\mathrm{\\Omega }$、$500\\,\\mathrm{\\Omega }$、$1000\\,\\mathrm{\\Omega }$）、导线若干．<br>请你利用上述器材，测出此元件的额定电阻值．（不计温度对电阻元件R的影响）<br>要求：<br>（1）在虚线框内画出你所设计的实验电路图；<br>（2）为较准确地测量，电流表的量程应选______，选用的定阻电阻$R_{}$为______（要求从四个电阻中只选一个）；<br>（3）按照你设计的电路图，写出实验步骤及需测量的物理量（用字母表示）；<br>（4）写出纯电阻元件R额定电压的数学表达式（用已知量和测量量表示）．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）要测电阻阻值，需要测出电阻两端的电压与通过电阻电阻的电流，现在只有电流表，没有电压表，可让定值电阻与电流、电源组成串联电路，测出电路电流，由欧姆定律求出电源电压；然后让定值电阻与待测电阻元件并联，测出电路电流，由并联电路特点求出通过定值电阻的电流，最后由欧姆定律求出电阻阻值；据此设计实验电路．<br>（2）①由题知，估计额定电压在$10\\,\\mathrm{V}$～$19\\,\\mathrm{V}$之间，额定功率为$6\\,\\mathrm{W}$，由电功率的变形公式求出电阻元件的额定电流，根据该电流选择电流表量程；②已知电源电压，根据所选电流表量程，应用欧姆定律求出定值电阻单独接入电路时的阻值，根据该阻值选择定值电阻．<br>（3）根据实验电路图及实验原理，设计实验步骤．<br>（4）根据实验测量的量，应用并联电路特点、欧姆定律求出电阻元件阻值，<br>最后由电功率的变形公式求出额定电压表达式．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/images0.png\">解：（1）实验电路图如图所示．<br>（2）①∵$P=UI$，$P=6\\,\\mathrm{W}$，额定电压最小值$U=10\\,\\mathrm{V}$，<br>∴额定电流最大为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/1.png\">$=0.6\\,\\mathrm{A}$，所以电流表的量程选0～$0.6\\,\\mathrm{A}$；<br>②定值电阻单独接入电路时，通过定值电阻的电流最大，<br>为保证电路安全，此时的定值电阻阻值最小；<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/2.png\">，电流表量程是0～$0.6\\,\\mathrm{A}$，电源电压约为$U=6\\,\\mathrm{V}$，<br>∴定值电阻单独接入电路时，<br>定值电阻阻值是R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/4.png\">$=10\\,\\mathrm{\\Omega }$，<br>则定值电阻最小阻值应该是$10\\,\\mathrm{\\Omega }$＞$11\\,\\mathrm{\\Omega }$，<br>因此可以选$30\\,\\mathrm{\\Omega }$的定值电阻$R_{}$．<br>（3）实验步骤：<br>a、根据电路图连接电路；<br>b、闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{1}}$；<br>c、闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{2}}$；<br>（4）只闭合$\\mathrm{S_{1}}$，通过$R_{}$的电流为$\\mathrm{I_{1}}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/5.png\">，∴电源电压$U=I_{1}R_{}$；<br>开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，两电阻并联接在电源两端，<br>通过$R_{}$的电流不变为$\\mathrm{I_{1}}$，通过R的电流$I_{R}=I_{2}-I_{1}$；<br>电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/7.png\">；<br>∵$P_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/8.png\">，<br>∴额定电压$U_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/10.png\">．<br>故答案为：（1）电路图如图所示；（2）0～$0.6\\,\\mathrm{A}$；$30\\,\\mathrm{\\Omega }$；<br>（3）实验步骤如上所述；（4）$U_{\\text{额}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/11.png\">．<br><em>点评：</em>本题是一道实验设计题，难度较大；本题设计思路中的关键：给一个电阻并联上另一个电阻，因为接在同一电源上，对原来电阻无影响（通过的电流不变）．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "某装配车间有一个纯电阻元件R，其上标有“$\\times \\times V$ $6\\,\\mathrm{W}$“字样，其中额定电压值不清，估计在$10\\,\\mathrm{V}--19\\,\\mathrm{V}$之间，若要正确使用这个元件，需知道它的额定电压值．\n实验室中有以下实验器材：一只电流表（量程：0～$0.6\\,\\mathrm{A}$，0～$3\\,\\mathrm{A}$）、一个蓄电池（电压约为$6\\,\\mathrm{V}$）、两个开关、可供选择的定值电阻$R_{}$（阻值为$l\\Omega$、$30\\,\\mathrm{\\Omega }$、$500\\,\\mathrm{\\Omega }$、$1000\\,\\mathrm{\\Omega }$）、导线若干．\n请你利用上述器材，测出此元件的额定电阻值．（不计温度对电阻元件R的影响）\n要求：\n（1）在虚线框内画出你所设计的实验电路图；\n（2）为较准确地测量，电流表的量程应选______，选用的定阻电阻$R_{}$为______（要求从四个电阻中只选一个）；\n（3）按照你设计的电路图，写出实验步骤及需测量的物理量（用字母表示）；\n（4）写出纯电阻元件R额定电压的数学表达式（用已知量和测量量表示）．\n[图]",
+  "answerText": "分析：（1）要测电阻阻值，需要测出电阻两端的电压与通过电阻电阻的电流，现在只有电流表，没有电压表，可让定值电阻与电流、电源组成串联电路，测出电路电流，由欧姆定律求出电源电压；然后让定值电阻与待测电阻元件并联，测出电路电流，由并联电路特点求出通过定值电阻的电流，最后由欧姆定律求出电阻阻值；据此设计实验电路．\n（2）①由题知，估计额定电压在$10\\,\\mathrm{V}$～$19\\,\\mathrm{V}$之间，额定功率为$6\\,\\mathrm{W}$，由电功率的变形公式求出电阻元件的额定电流，根据该电流选择电流表量程；②已知电源电压，根据所选电流表量程，应用欧姆定律求出定值电阻单独接入电路时的阻值，根据该阻值选择定值电阻．\n（3）根据实验电路图及实验原理，设计实验步骤．\n（4）根据实验测量的量，应用并联电路特点、欧姆定律求出电阻元件阻值，\n最后由电功率的变形公式求出额定电压表达式．\n解答：[图]解：（1）实验电路图如图所示．\n（2）①∵$P=UI$，$P=6\\,\\mathrm{W}$，额定电压最小值$U=10\\,\\mathrm{V}$，\n∴额定电流最大为I=[图]$=$[图]$=0.6\\,\\mathrm{A}$，所以电流表的量程选0～$0.6\\,\\mathrm{A}$；\n②定值电阻单独接入电路时，通过定值电阻的电流最大，\n为保证电路安全，此时的定值电阻阻值最小；\n∵I=[图]，电流表量程是0～$0.6\\,\\mathrm{A}$，电源电压约为$U=6\\,\\mathrm{V}$，\n∴定值电阻单独接入电路时，\n定值电阻阻值是R=[图]$=$[图]$=10\\,\\mathrm{\\Omega }$，\n则定值电阻最小阻值应该是$10\\,\\mathrm{\\Omega }$＞$11\\,\\mathrm{\\Omega }$，\n因此可以选$30\\,\\mathrm{\\Omega }$的定值电阻$R_{}$．\n（3）实验步骤：\na、根据电路图连接电路；\nb、闭合开关$\\mathrm{S_{1}}$，断开$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{1}}$；\nc、闭合$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$，记下电流表示数$\\mathrm{I_{2}}$；\n（4）只闭合$\\mathrm{S_{1}}$，通过$R_{}$的电流为$\\mathrm{I_{1}}$，\n∵I=[图]，∴电源电压$U=I_{1}R_{}$；\n开关$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，两电阻并联接在电源两端，\n通过$R_{}$的电流不变为$\\mathrm{I_{1}}$，通过R的电流$I_{R}=I_{2}-I_{1}$；\n电阻R=[图]$=$[图]；\n∵$P_{\\text{额}}=$[图]，\n∴额定电压$U_{\\text{额}}=$[图]$=$[图]．\n故答案为：（1）电路图如图所示；（2）0～$0.6\\,\\mathrm{A}$；$30\\,\\mathrm{\\Omega }$；\n（3）实验步骤如上所述；（4）$U_{\\text{额}}=$[图]．\n点评：本题是一道实验设计题，难度较大；本题设计思路中的关键：给一个电阻并联上另一个电阻，因为接在同一电源上，对原来电阻无影响（通过的电流不变）．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_ST/images0.png",
+      "local": "images/83/832ead776182f5a554ab665077eaaa974290419f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/images0.png",
+      "local": "images/b2/b2df8dea2d999df80ee8020e0a0a19133d7779aa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/0.png",
+      "local": "images/5a/5acca658cf1f80ccba9470aecb894fd7a872a775.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/1.png",
+      "local": "images/53/535a8a4f600e143d90463a31ff010af6960ec81b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/2.png",
+      "local": "images/d5/d51c5c2387e17833aef38532d45ef5bd67513832.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/3.png",
+      "local": "images/c5/c5851ddcb230aa3e5205a7f96f7db58f01a6e1af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/4.png",
+      "local": "images/ec/ec1905f3f43be32fe5f17861c79c902ba7188dba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/5.png",
+      "local": "images/62/62825b9afd7b76855a59177a7205349f61ff9e22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/6.png",
+      "local": "images/d3/d3ddccc8de038549bebde672997f358040269f99.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/7.png",
+      "local": "images/7e/7ebd392c4e8f929ca66476aaf0f5e5b8c610cfc5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/8.png",
+      "local": "images/6b/6b8945ad925450b4fde621ddec32de507bc4328f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/9.png",
+      "local": "images/51/51d09e55c08176da0fd7d556ef09140c76bfe076.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/10.png",
+      "local": "images/f6/f62daddf0cd72cdde447472568035b6abe499d78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271357458832881556/SYS201310271357458832881013_DA/11.png",
+      "local": "images/75/75cfaaed8850fe47821fc6dc4c5e30a004a03ba0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 51,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_be013b80895291d6a4e7c9d0bb57d175",
+  "textHash": "3049eeb35e6af62a5724",
+  "crawledAt": "2026-12-11T14:10:34.651Z"
+}

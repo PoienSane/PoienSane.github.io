@@ -1,0 +1,41 @@
+{
+  "id": "05fead83b114312f30c6636bc856ce36",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一个电阻器，在它两端加$6\\,\\mathrm{V}$的电压时，通过它的电流是$0.3\\,\\mathrm{A}$，那么它的电阻是________$\\Omega$．</p>",
+  "options": [],
+  "answer": "20",
+  "analysis": "分析：要求电阻的大小，首先需根据欧姆定律来计算．<br>解答：已知：$U=6\\,\\mathrm{V}$，$I=0.3\\,\\mathrm{A}$，由欧姆定律I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">可得R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/177123.png\">$=20\\,\\mathrm{\\Omega }$．<br>故答案为：20<br>点评：考查了欧姆定律的应用，此题属于基础题，一定要熟练掌握．",
+  "answerIsImage": false,
+  "stemText": "一个电阻器，在它两端加$6\\,\\mathrm{V}$的电压时，通过它的电流是$0.3\\,\\mathrm{A}$，那么它的电阻是________$\\Omega$．",
+  "answerText": "20 分析：要求电阻的大小，首先需根据欧姆定律来计算．\n解答：已知：$U=6\\,\\mathrm{V}$，$I=0.3\\,\\mathrm{A}$，由欧姆定律I=[图]可得R=[图]$=$[图]$=20\\,\\mathrm{\\Omega }$．\n故答案为：20\n点评：考查了欧姆定律的应用，此题属于基础题，一定要熟练掌握．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/177123.png",
+      "local": "images/21/212a29099e1f01254846bbd855d8ebd4b20b8c5f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 7,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_05fead83b114312f30c6636bc856ce36",
+  "textHash": "5245233ea55856d26e06",
+  "crawledAt": "2026-12-12T09:16:27.710Z"
+}

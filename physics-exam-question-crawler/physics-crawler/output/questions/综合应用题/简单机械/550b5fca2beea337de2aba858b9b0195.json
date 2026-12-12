@@ -1,0 +1,33 @@
+{
+  "id": "550b5fca2beea337de2aba858b9b0195",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示是打捞沉船中一封闭货箱的模拟装置。己知货箱重$6500\\,\\mathrm{N}$，动滑轮总重$500\\,\\mathrm{N}$，声音在海水中的传播速度是$1500\\,\\mathrm{m/s}$。在海面上用超声测位仪向海底垂直发射声波，经过$0.04\\,\\mathrm{s}$后收到回波(不计绳重和摩擦，g取$10\\,\\mathrm{N/kg}$，$\\rho$海水$=1.0\\times 103\\,\\mathrm{kg/m}3$)，求：</p></strong><p>(1)沉船在水下的深度是多少?</p><p>(2)海水对沉船产生的压强是多少?(不计沉船的高度)</p><p>(3)货箱离开水面匀速上升过程中，该滑轮组的机械效率是多少?(保留一位小数)</p><p>(4)当货箱在水面下匀速上升时，如果绳子自由端的拉力为$1000\\,\\mathrm{N}$，那么货箱的体积是多少?(不计动滑轮体积)</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/6f2034a3/SYS201904161027300332628731_ST/SYS201904161027300332628731_ST.001.png\" width=\"269\" height=\"222\"></p>",
+  "options": [],
+  "answer": "$30\\,\\mathrm{m}$ $3\\times 105\\,\\mathrm{Pa}$ 92.9％ $0.2\\,\\mathrm{m}3$",
+  "analysis": "【解析】（1）根据题意知道，超声测位仪向海底垂直发射声波的时间是：$t=0.04\\,\\mathrm{s}/2=0.02\\,\\mathrm{s}$，所以，沉船所在的深度是：$S=vt=1500\\,\\mathrm{m/s}\\times 0.02\\,\\mathrm{s}=30\\,\\mathrm{m}$；</p><p>（2）由$P=\\rho gh$知道，海水对沉船产生的压强是：$P=\\rho gh=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 30\\,\\mathrm{m}=3\\times 105$ Pa；</p><p>（3）货箱出水后滑轮组做的总功是：$W_{\\text{总}}=$（G货+G滑轮）h，有用功是：$W_{\\text{有}}=G$货h</p><p>所以滑轮组的机械效率是：$\\eta =$ $W_{\\text{总}}/$ $W_{\\text{有}}=G$货/G货+G滑轮$\\times 100\\%=6500\\,\\mathrm{N}/6500\\,\\mathrm{N}+500\\,\\mathrm{N}\\times 100\\%\\approx 92.9\\%$；</p><p>（4）由图知道滑轮组绳子的有效段数是：$n=5$，</p><p>所以对水下货箱的拉力是：$F_{\\text{拉}}=5\\,\\mathrm{F}-G$滑轮 $=5000\\,\\mathrm{N}-500\\,\\mathrm{N}=4500\\,\\mathrm{N}$，</p><p>货箱在水下受到的浮力是：$F_{\\text{浮}}=G-F_{\\text{拉}}=6500\\,\\mathrm{N}-4500\\,\\mathrm{N}=2000\\,\\mathrm{N}$，</p><p>所以货箱的体积是：$V=V$排 $=F_{\\text{浮}}/\\rho _{\\text{液}}\\,\\mathrm{g}=2000\\,\\mathrm{N}/1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}=0.2\\,\\mathrm{m}3$ 。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示是打捞沉船中一封闭货箱的模拟装置。己知货箱重$6500\\,\\mathrm{N}$，动滑轮总重$500\\,\\mathrm{N}$，声音在海水中的传播速度是$1500\\,\\mathrm{m/s}$。在海面上用超声测位仪向海底垂直发射声波，经过$0.04\\,\\mathrm{s}$后收到回波(不计绳重和摩擦，g取$10\\,\\mathrm{N/kg}$，$\\rho$海水$=1.0\\times 103\\,\\mathrm{kg/m}3$)，求：\n(1)沉船在水下的深度是多少?\n(2)海水对沉船产生的压强是多少?(不计沉船的高度)\n(3)货箱离开水面匀速上升过程中，该滑轮组的机械效率是多少?(保留一位小数)\n(4)当货箱在水面下匀速上升时，如果绳子自由端的拉力为$1000\\,\\mathrm{N}$，那么货箱的体积是多少?(不计动滑轮体积)\n[图]",
+  "answerText": "$30\\,\\mathrm{m}$ $3\\times 105\\,\\mathrm{Pa}$ 92.9％ $0.2\\,\\mathrm{m}3$ 【解析】（1）根据题意知道，超声测位仪向海底垂直发射声波的时间是：$t=0.04\\,\\mathrm{s}/2=0.02\\,\\mathrm{s}$，所以，沉船所在的深度是：$S=vt=1500\\,\\mathrm{m/s}\\times 0.02\\,\\mathrm{s}=30\\,\\mathrm{m}$；\n（2）由$P=\\rho gh$知道，海水对沉船产生的压强是：$P=\\rho gh=1.0\\times 103$ $kg/m3$ $\\times 10\\,\\mathrm{N/kg}\\times 30\\,\\mathrm{m}=3\\times 105$ Pa；\n（3）货箱出水后滑轮组做的总功是：$W_{\\text{总}}=$（G货+G滑轮）h，有用功是：$W_{\\text{有}}=G$货h\n所以滑轮组的机械效率是：$\\eta =$ $W_{\\text{总}}/$ $W_{\\text{有}}=G$货/G货+G滑轮$\\times 100\\%=6500\\,\\mathrm{N}/6500\\,\\mathrm{N}+500\\,\\mathrm{N}\\times 100\\%\\approx 92.9\\%$；\n（4）由图知道滑轮组绳子的有效段数是：$n=5$，\n所以对水下货箱的拉力是：$F_{\\text{拉}}=5\\,\\mathrm{F}-G$滑轮 $=5000\\,\\mathrm{N}-500\\,\\mathrm{N}=4500\\,\\mathrm{N}$，\n货箱在水下受到的浮力是：$F_{\\text{浮}}=G-F_{\\text{拉}}=6500\\,\\mathrm{N}-4500\\,\\mathrm{N}=2000\\,\\mathrm{N}$，\n所以货箱的体积是：$V=V$排 $=F_{\\text{浮}}/\\rho _{\\text{液}}\\,\\mathrm{g}=2000\\,\\mathrm{N}/1.0\\times 103\\,\\mathrm{kg/m}3\\times 10\\,\\mathrm{N/kg}=0.2\\,\\mathrm{m}3$ 。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/04/16/10/6f2034a3/SYS201904161027300332628731_ST/SYS201904161027300332628731_ST.001.png",
+      "local": "images/5a/5a001993a3941bcc960b19a56b915acb78bae0e6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 29,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_550b5fca2beea337de2aba858b9b0195",
+  "textHash": "f5caf6b743783a2510db",
+  "crawledAt": "2026-12-12T09:48:52.123Z"
+}

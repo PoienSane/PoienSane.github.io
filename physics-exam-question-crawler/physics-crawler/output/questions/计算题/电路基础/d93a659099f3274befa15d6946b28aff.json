@@ -1,0 +1,45 @@
+{
+  "id": "d93a659099f3274befa15d6946b28aff",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年浙江省杭州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "熔丝在电路中起保护作用，电流过大时，能自动切断电路．下表是一段熔丝的数据<br><table><tbody><tr><td>长度L</td><td>横截面积S</td><td>电阻R</td><td>密度$\\rho$</td><td>比热容C</td><td>熔点t</td></tr><tr><td>$5\\,\\mathrm{cm}$</td><td>$2\\,\\mathrm{mm^{2}}$</td><td>$0.2\\,\\mathrm{\\Omega }$</td><td>$11\\times 10^{3}\\,\\mathrm{kg/m^{3}}$</td><td>$1.3\\times 10^{3}\\,\\mathrm{J}/$</td><td>$327^\\circ\\mathrm{C}$</td></tr></tbody></table>（1）请计算当电路中电流达$20\\,\\mathrm{A}$时，在$0.5\\,\\mathrm{s}$内该熔丝温度将升高多少度？（设电阻的变化和散热不计）<br>（2）铜的熔点为$1083^\\circ\\mathrm{C}$，试说明为什么不能用铜丝代替熔丝．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）电流通过导体时，由于电流的热效应，导体要发热；根据焦耳定律，产生的热量可以用$Q=I^{2}Rt$来计算；再根据热量计算公式$Q=cm\\Delta t$的变形公式$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/0.png\">，计算熔丝升高的温度．<br>（2）保险丝是由电阻大、熔点低的材料制作的，当电路中电流过大时，保险丝由于温度过高熔断，从而起到保护电路的作用．<br><em>解答：</em>解：（1）①根据焦耳定律，熔丝产生的热量是：<br>$Q=I^{2}Rt=$（$20\\,\\mathrm{A}$）$^{2}\\times 0.2\\,\\mathrm{\\Omega }\\times 0.5\\,\\mathrm{s}=40\\,\\mathrm{J}$<br>②根据热量公式$Q=cm\\Delta t$变形得<br>$\\Delta t=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/3.png\">$=28^\\circ\\mathrm{C}$<br>答：当电路中电流达$20\\,\\mathrm{A}$时，在$0.5\\,\\mathrm{s}$内该熔丝温度将升高$28^\\circ\\mathrm{C}$．<br>（2）保险丝的作用是当电路中的电流过大时，能自动切断电路，它是利用了电流的热效应来工作的，故要用电阻率大、熔点低的合金制成．保险丝千万不能用铜丝代替，因为电流过大时，铜丝的熔点高，不易熔断，起不到保护电路的作用．<br>答：因为电流过大时，铜丝的熔点高，不易熔断，起不到保护电路的作用，所以不能用铜丝代替熔丝．<br><em>点评：</em>（1）熔丝的质量的计算是容易出错的地方，要把它看成圆柱体，用$m=\\rho V=\\rho SL$计算，注意长度L和面积S的单位；<br>（2）考查了熔丝的作用和制作材料的特点，现在的家庭使用空气开关来代替熔丝，使用更方便．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "熔丝在电路中起保护作用，电流过大时，能自动切断电路．下表是一段熔丝的数据\n长度L | 横截面积S | 电阻R | 密度$\\rho$ | 比热容C | 熔点t | \n$5\\,\\mathrm{cm}$ | $2\\,\\mathrm{mm^{2}}$ | $0.2\\,\\mathrm{\\Omega }$ | $11\\times 10^{3}\\,\\mathrm{kg/m^{3}}$ | $1.3\\times 10^{3}\\,\\mathrm{J}/$ | $327^\\circ\\mathrm{C}$ | \n（1）请计算当电路中电流达$20\\,\\mathrm{A}$时，在$0.5\\,\\mathrm{s}$内该熔丝温度将升高多少度？（设电阻的变化和散热不计）\n（2）铜的熔点为$1083^\\circ\\mathrm{C}$，试说明为什么不能用铜丝代替熔丝．",
+  "answerText": "分析：（1）电流通过导体时，由于电流的热效应，导体要发热；根据焦耳定律，产生的热量可以用$Q=I^{2}Rt$来计算；再根据热量计算公式$Q=cm\\Delta t$的变形公式$\\Delta t=$[图]，计算熔丝升高的温度．\n（2）保险丝是由电阻大、熔点低的材料制作的，当电路中电流过大时，保险丝由于温度过高熔断，从而起到保护电路的作用．\n解答：解：（1）①根据焦耳定律，熔丝产生的热量是：\n$Q=I^{2}Rt=$（$20\\,\\mathrm{A}$）$^{2}\\times 0.2\\,\\mathrm{\\Omega }\\times 0.5\\,\\mathrm{s}=40\\,\\mathrm{J}$\n②根据热量公式$Q=cm\\Delta t$变形得\n$\\Delta t=$[图]$=$[图]$=$[图]$=28^\\circ\\mathrm{C}$\n答：当电路中电流达$20\\,\\mathrm{A}$时，在$0.5\\,\\mathrm{s}$内该熔丝温度将升高$28^\\circ\\mathrm{C}$．\n（2）保险丝的作用是当电路中的电流过大时，能自动切断电路，它是利用了电流的热效应来工作的，故要用电阻率大、熔点低的合金制成．保险丝千万不能用铜丝代替，因为电流过大时，铜丝的熔点高，不易熔断，起不到保护电路的作用．\n答：因为电流过大时，铜丝的熔点高，不易熔断，起不到保护电路的作用，所以不能用铜丝代替熔丝．\n点评：（1）熔丝的质量的计算是容易出错的地方，要把它看成圆柱体，用$m=\\rho V=\\rho SL$计算，注意长度L和面积S的单位；\n（2）考查了熔丝的作用和制作材料的特点，现在的家庭使用空气开关来代替熔丝，使用更方便．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/0.png",
+      "local": "images/b7/b7ac0cfedce1697234733762ca6b8da995293acf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/1.png",
+      "local": "images/7b/7bd7e9f3930a1d55cb0d4fa6b4bc4a1a6a47c73c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/2.png",
+      "local": "images/68/68e01569819fea6b3136cf6b7d6fb8ac5fd3b146.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310590061879512/SYS201310231059006187951012_DA/3.png",
+      "local": "images/f1/f1b7f18452d585892566cc0fdd0ab0b62803c018.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d93a659099f3274befa15d6946b28aff",
+  "textHash": "3fb86905dfcfe43b5c36",
+  "crawledAt": "2026-12-12T09:55:18.194Z"
+}

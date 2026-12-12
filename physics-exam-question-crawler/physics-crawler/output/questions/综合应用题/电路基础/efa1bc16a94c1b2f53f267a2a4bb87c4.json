@@ -1,0 +1,73 @@
+{
+  "id": "efa1bc16a94c1b2f53f267a2a4bb87c4",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年江苏省苏州市中考物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "下表为一台电热水器的铭牌（有一项内容模糊不清），电热水器内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．<br><table><tbody><tr><td colspan=\"3\">$\\times \\times \\times$牌电热水器</td></tr><tr><td colspan=\"2\">额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td rowspan=\"3\">额定<br>电流</td><td>高温档</td><td> </td></tr><tr><td>中温档</td><td>$5\\,\\mathrm{A}$</td></tr><tr><td>低温档</td><td>$2\\,\\mathrm{A}$</td></tr><tr><td colspan=\"2\">电源频率</td><td>$50\\,\\mathrm{Hz}$</td></tr></tbody></table>求：<br>（1）低温挡正常工作时的额定功率；<br>（2）中温挡正常工作10分钟产生的热量；<br>（3）高温挡正常工作时的额定电流．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）已知低温档的电流及额定电压，由$P=UI$可以求出低温档的额定功率；<br>（2）已知中温档的电压、电流及通电时间，由$W=UIt$可求出热水器产生的热量；<br>（3）根据公式P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/0.png\">判断热水器处于各挡时，开关的闭合与断开情况，<br>然后由欧姆定律及串联电路特点求出热水器处于高温挡时的额定电流．<br><em>解答：</em>解：（1）由热水器的铭牌知，热水器处于低温挡正常工作时的额定功率：<br>$P_{\\text{低额}}=U_{\\text{额}}I_{\\text{低}}=220\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=440\\,\\mathrm{W}$，<br>答：低温挡正常工作时的额定功率是$440\\,\\mathrm{W}$．<br>（2）由热水器的铭牌知，中温挡正常工作10分钟产生的热量<br>$Q=U_{\\text{额}}I_{\\text{中}}\\,\\mathrm{t}=220\\,\\mathrm{V}\\times 5\\,\\mathrm{A}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$，<br>答：中温挡正常工作10分钟产生的热童是$6.6\\times 10^{5}\\,\\mathrm{J}$．<br>（3）①由电路图知：开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接b时，两电阻串联．热水器电阻最大，<br>由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/1.png\">知，热水器处于低温档，此时$I_{\\text{低}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/2.png\">，即：$2\\,\\mathrm{A}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/3.png\"> ①，<br>②由电路图知：开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，只有电阻$\\mathrm{R_{1}}$接入电路，热水器处于中温挡，<br>此时$I_{\\text{中}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/4.png\">，即$5\\,\\mathrm{A}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/5.png\"> ②；由①②解得：$R_{1}=44\\,\\mathrm{\\Omega }$，$R_{2}=66\\,\\mathrm{\\Omega }$；<br>③由电路图知：开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接a时，两电阻并联，此时热水器电阻最小，功率最大，<br>热水器处于高温挡，此时$I_{\\text{高}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/6.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/8.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/9.png\">$\\approx 8.3\\,\\mathrm{A}$，<br>答：高温挡正常工作时的额定电流是$8.3\\,\\mathrm{A}$．<br><em>点评：</em>本题考查电流、电阻、电功及电功率的计算以及欧姆定律的应用，关键是公式及其变形的应用，还要学会从所给信息中找到有用的数据，难点是结合电路图判断高温档位、中温挡位和低温档位．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "下表为一台电热水器的铭牌（有一项内容模糊不清），电热水器内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．\n$\\times \\times \\times$牌电热水器 | \n额定电压 | $220\\,\\mathrm{V}$ | \n额定\n电流 | 高温档 | | \n中温档 | $5\\,\\mathrm{A}$ | \n低温档 | $2\\,\\mathrm{A}$ | \n电源频率 | $50\\,\\mathrm{Hz}$ | \n求：\n（1）低温挡正常工作时的额定功率；\n（2）中温挡正常工作10分钟产生的热量；\n（3）高温挡正常工作时的额定电流．\n[图]",
+  "answerText": "分析：（1）已知低温档的电流及额定电压，由$P=UI$可以求出低温档的额定功率；\n（2）已知中温档的电压、电流及通电时间，由$W=UIt$可求出热水器产生的热量；\n（3）根据公式P=[图]判断热水器处于各挡时，开关的闭合与断开情况，\n然后由欧姆定律及串联电路特点求出热水器处于高温挡时的额定电流．\n解答：解：（1）由热水器的铭牌知，热水器处于低温挡正常工作时的额定功率：\n$P_{\\text{低额}}=U_{\\text{额}}I_{\\text{低}}=220\\,\\mathrm{V}\\times 2\\,\\mathrm{A}=440\\,\\mathrm{W}$，\n答：低温挡正常工作时的额定功率是$440\\,\\mathrm{W}$．\n（2）由热水器的铭牌知，中温挡正常工作10分钟产生的热量\n$Q=U_{\\text{额}}I_{\\text{中}}\\,\\mathrm{t}=220\\,\\mathrm{V}\\times 5\\,\\mathrm{A}\\times 10\\times 60\\,\\mathrm{s}=6.6\\times 10^{5}\\,\\mathrm{J}$，\n答：中温挡正常工作10分钟产生的热童是$6.6\\times 10^{5}\\,\\mathrm{J}$．\n（3）①由电路图知：开关$\\mathrm{S_{1}}$断开、$\\mathrm{S_{2}}$接b时，两电阻串联．热水器电阻最大，\n由P=[图]知，热水器处于低温档，此时$I_{\\text{低}}=$[图]，即：$2\\,\\mathrm{A}=$[图] ①，\n②由电路图知：开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，只有电阻$\\mathrm{R_{1}}$接入电路，热水器处于中温挡，\n此时$I_{\\text{中}}=$[图]，即$5\\,\\mathrm{A}=$[图] ②；由①②解得：$R_{1}=44\\,\\mathrm{\\Omega }$，$R_{2}=66\\,\\mathrm{\\Omega }$；\n③由电路图知：开关$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$接a时，两电阻并联，此时热水器电阻最小，功率最大，\n热水器处于高温挡，此时$I_{\\text{高}}=$[图]+[图]$=$[图]+[图]$\\approx 8.3\\,\\mathrm{A}$，\n答：高温挡正常工作时的额定电流是$8.3\\,\\mathrm{A}$．\n点评：本题考查电流、电阻、电功及电功率的计算以及欧姆定律的应用，关键是公式及其变形的应用，还要学会从所给信息中找到有用的数据，难点是结合电路图判断高温档位、中温挡位和低温档位．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_ST/images0.png",
+      "local": "images/13/13a74068b54cceb427be16e0b72eb6b5cc3fbcd5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/0.png",
+      "local": "images/c0/c0bacb7d8d84ccc0ef890187a07dfae98663f655.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/1.png",
+      "local": "images/af/afd52ce5b905eeb44525e41c42311c78e927c83e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/2.png",
+      "local": "images/70/70be16ea9f955af4fe0560d2860798f2a6f8cbc9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/3.png",
+      "local": "images/8a/8a9d427588fa75e95e4f8cfba62bf878e25a8429.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/4.png",
+      "local": "images/47/4767729fba345bd13157b598025689cebec130ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/5.png",
+      "local": "images/44/44548a64170d94198b2f5f3b377ced261f02f793.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/6.png",
+      "local": "images/d9/d9715090baa8b3f85ef1c732f536ce9a48209f7e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/7.png",
+      "local": "images/6d/6d2468002cdfae08fcd5a490423defa044f66eb5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/8.png",
+      "local": "images/c2/c22dd0282f6bcc84ac4df9bfbe53cd39540d33cc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024135713972299138/SYS201310241357139722991026_DA/9.png",
+      "local": "images/4e/4eb77038cc420e3078c6295fa30586838aff08a2.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_efa1bc16a94c1b2f53f267a2a4bb87c4",
+  "textHash": "6d259f57072f3a44f6eb",
+  "crawledAt": "2026-12-12T08:57:51.635Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "f3eaa17f733e5cc2d1076a949267d37e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>（9分）一种电热水龙头俗称“小厨宝”，通常安装在厨房里以便提供热水，如图是它的实物图和内部电路图．旋转手柄可使扇形开关S同时接触两个相邻触点，从而控制水龙头流出的水为冷水、温水或热水．已知R1、R2是电阻丝，其中$R2=44\\,\\mathrm{\\Omega }$，温水档的电功率是$880\\,\\mathrm{W}$[水的比热容是$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）回答或求解下列问题：</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/fc3ba7ac/SYS201712301053332153241583_ST/SYS201712301053332153241583_ST.001.png\" width=\"176\" height=\"99\"></p><p>（1）当S旋到位置1时，水龙头流出 水；当S旋到位置3时，水龙头流出 水．（选填“冷”、“温”或“热”）</p><p>（2）当S旋到位置2时，小厨宝正常工作$30\\,\\mathrm{s}$将$0.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$，水吸收了多少热量？</p><p>（3）电热丝R1的阻值是多少？</p><p>（4）当S旋到热水档时，小厨宝正常工作$60\\,\\mathrm{s}$消耗的电能是多少？</p>",
+  "options": [],
+  "answer": "（1）冷；热；（2）$6.3\\times 104\\,\\mathrm{J}$的热量；（3）$55\\,\\mathrm{\\Omega }$；（4）$118800\\,\\mathrm{J}$",
+  "analysis": "【解析】试题分析：（1）当开关处于位置1时，处于开路，放出的是冷水；当开关处于位置2时，只有电阻R1接入电路，电路电阻最大，由$P=U2/R$可知，此时功率最小，可见此时放出的是温水；当开关处于位置3时，电阻R1和R2并联接入电路，电路电阻最变小，由$P=U2/R$可知，此时功率最大，所以此时放出的是热水；</p><p>（2）水吸收的热量：$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.3\\times 104\\,\\mathrm{J}$；</p><p>（3）已知温水功率P温水$=2.2\\,\\mathrm{kW}=2200\\,\\mathrm{W}$，由$P=U2/R$可得，$R1=U2/P$温水$=$（$220\\,\\mathrm{V}$）$2/880\\,\\mathrm{W}=55\\,\\mathrm{\\Omega }$；</p><p>（4）当开关处于位置3时，电阻R1和R2并联接入电路，R并$=R1R2/$（R1+R2）$=55\\,\\mathrm{\\Omega }\\times 44\\,\\mathrm{\\Omega }/$（$55\\,\\mathrm{\\Omega }+44\\,\\mathrm{\\Omega }$）$=220\\,\\mathrm{\\Omega }/9$，</p><p>$W=U2\\,\\mathrm{t}/R=U2\\,\\mathrm{t}/R$并$==118800\\,\\mathrm{J}$。</p>",
+  "answerIsImage": false,
+  "stemText": "（9分）一种电热水龙头俗称“小厨宝”，通常安装在厨房里以便提供热水，如图是它的实物图和内部电路图．旋转手柄可使扇形开关S同时接触两个相邻触点，从而控制水龙头流出的水为冷水、温水或热水．已知R1、R2是电阻丝，其中$R2=44\\,\\mathrm{\\Omega }$，温水档的电功率是$880\\,\\mathrm{W}$[水的比热容是$4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）回答或求解下列问题：\n[图]\n（1）当S旋到位置1时，水龙头流出 水；当S旋到位置3时，水龙头流出 水．（选填“冷”、“温”或“热”）\n（2）当S旋到位置2时，小厨宝正常工作$30\\,\\mathrm{s}$将$0.5\\,\\mathrm{kg}$的水从$20^\\circ\\mathrm{C}$加热到$50^\\circ\\mathrm{C}$，水吸收了多少热量？\n（3）电热丝R1的阻值是多少？\n（4）当S旋到热水档时，小厨宝正常工作$60\\,\\mathrm{s}$消耗的电能是多少？",
+  "answerText": "（1）冷；热；（2）$6.3\\times 104\\,\\mathrm{J}$的热量；（3）$55\\,\\mathrm{\\Omega }$；（4）$118800\\,\\mathrm{J}$ 【解析】试题分析：（1）当开关处于位置1时，处于开路，放出的是冷水；当开关处于位置2时，只有电阻R1接入电路，电路电阻最大，由$P=U2/R$可知，此时功率最小，可见此时放出的是温水；当开关处于位置3时，电阻R1和R2并联接入电路，电路电阻最变小，由$P=U2/R$可知，此时功率最大，所以此时放出的是热水；\n（2）水吸收的热量：$Q_{\\text{吸}}=cm$（t﹣t0）$=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 0.5\\,\\mathrm{kg}\\times$（$50^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=6.3\\times 104\\,\\mathrm{J}$；\n（3）已知温水功率P温水$=2.2\\,\\mathrm{kW}=2200\\,\\mathrm{W}$，由$P=U2/R$可得，$R1=U2/P$温水$=$（$220\\,\\mathrm{V}$）$2/880\\,\\mathrm{W}=55\\,\\mathrm{\\Omega }$；\n（4）当开关处于位置3时，电阻R1和R2并联接入电路，R并$=R1R2/$（R1+R2）$=55\\,\\mathrm{\\Omega }\\times 44\\,\\mathrm{\\Omega }/$（$55\\,\\mathrm{\\Omega }+44\\,\\mathrm{\\Omega }$）$=220\\,\\mathrm{\\Omega }/9$，\n$W=U2\\,\\mathrm{t}/R=U2\\,\\mathrm{t}/R$并$==118800\\,\\mathrm{J}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/fc3ba7ac/SYS201712301053332153241583_ST/SYS201712301053332153241583_ST.001.png",
+      "local": "images/aa/aa01b29be0ba05a5faf0468ccb06d9b1ea83b8e0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f3eaa17f733e5cc2d1076a949267d37e",
+  "textHash": "7b0f2f2833db1edafea2",
+  "crawledAt": "2026-12-12T09:39:58.114Z"
+}

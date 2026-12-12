@@ -1,0 +1,33 @@
+{
+  "id": "a858e1e648558aa01ac25c9d3d371da0",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201308/122/637a27f4.png\">4月20日，雅安发生了7.0级大地震，震后各方立即开展了紧急救援．在救援过程中，常看到救援工作者使用起重机械m起坍塌的混凝土结构的吊板．如图所示是这种起重机吊臂上的滑轮组，一次救援中，它将重为$2.4\\times 10^{4}\\,\\mathrm{N}$的吊板匀速提高$10\\,\\mathrm{m}$．已知拉力F为$1\\times 10^{4}\\,\\mathrm{N}$．不计绳重和摩擦，则该过程中：<br>（1）拉力F做的功为多少？<br>（2）滑轮组的机械效率为多少？<br>（3）另一次救援过程中，因时间紧急，需要用该机械将重为$3\\times 10^{4}\\,\\mathrm{N}$的吊板以$0.5\\,\\mathrm{m/s}$的速度匀速提起，则拉力的功率为多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）由图可知绳子的有效股数为3，根据$s=nh$求出绳端移动的距离，根据$W=Fs$求出拉力F做的功（总功）；<br>（2）根据F=<table><tbody><tr><td>G+G动</td></tr><tr><td>n</td></tr></tbody></table>求出动滑轮的重力，再根据$W=Gh$求出有用功，利用$\\eta =$<table><tbody><tr><td>W有用</td></tr><tr><td>W总</td></tr></tbody></table>$\\times 100\\%$求出滑轮组的机械效率．<br>（3）可根据F=<table><tbody><tr><td>1</td></tr><tr><td>n</td></tr></tbody></table>（$G_{\\text{物}}+G_{\\text{动}}$）计算出拉力F；再根据公式P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>Fs</td></tr><tr><td>t</td></tr></tbody></table>$=Fv$计算F的功率．</p><p><em>解答：</em>解：（1）因为滑轮组由3段绳子承担重物<br>所以：$s=3\\,\\mathrm{h}=3\\times 10\\,\\mathrm{m}=30\\,\\mathrm{m}$<br>$W_{\\text{总}}=Fs=1\\times 10^{4}\\,\\mathrm{N}\\times 30\\,\\mathrm{m}=3\\times 10^{5}\\,\\mathrm{J}$；<br>（2）∵F=<table><tbody><tr><td>G+G动</td></tr><tr><td>n</td></tr></tbody></table><br>∴$G_{\\text{动}}=nF-G=3\\times 10^{4}\\,\\mathrm{N}-2.4\\times 10^{4}\\,\\mathrm{N}=0.6\\times 10^{4}\\,\\mathrm{N}$<br>∴$\\eta =$<table><tbody><tr><td>G</td></tr><tr><td>nF</td></tr></tbody></table>$=$<table><tbody><tr><td>$2.4\\times 104\\,\\mathrm{N}$</td></tr><tr><td>$3\\times 104\\,\\mathrm{N}$</td></tr></tbody></table>$=80\\%$，<br>（3）F′$=$<table><tbody><tr><td>G′+G动</td></tr><tr><td>n</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\times 104\\,\\mathrm{N}+0.6\\times 104\\,\\mathrm{N}$</td></tr><tr><td>3</td></tr></tbody></table>$=1.2\\times 10^{4}\\,\\mathrm{N}$，<br>$V_{F}=3v=3\\times 0.5\\,\\mathrm{m/s}=1.5\\,\\mathrm{m/s}$<br>∵P=<table><tbody><tr><td>W</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>Fs</td></tr><tr><td>t</td></tr></tbody></table>$=Fv$，<br>∴$P=F$′$v_{F}=1.2\\times 10^{4}\\,\\mathrm{N}\\times 1.5\\,\\mathrm{m/s}=1.8\\times 10^{4}\\,\\mathrm{W}$．<br>答：（1）拉力F做的功为$3\\times 10^{5}\\,\\mathrm{J}$；<br>（2）滑轮组的机械效率为80%；<br>（3）则拉力的功率为$1.8\\times 10^{4}\\,\\mathrm{W}$．</p><p><em>点评：</em>本题考查了功、功率、机械效率的计算，关键是公式及其变形式的灵活运用以及滑轮组绳子有效股数的判断．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]4月20日，雅安发生了7.0级大地震，震后各方立即开展了紧急救援．在救援过程中，常看到救援工作者使用起重机械m起坍塌的混凝土结构的吊板．如图所示是这种起重机吊臂上的滑轮组，一次救援中，它将重为$2.4\\times 10^{4}\\,\\mathrm{N}$的吊板匀速提高$10\\,\\mathrm{m}$．已知拉力F为$1\\times 10^{4}\\,\\mathrm{N}$．不计绳重和摩擦，则该过程中：\n（1）拉力F做的功为多少？\n（2）滑轮组的机械效率为多少？\n（3）另一次救援过程中，因时间紧急，需要用该机械将重为$3\\times 10^{4}\\,\\mathrm{N}$的吊板以$0.5\\,\\mathrm{m/s}$的速度匀速提起，则拉力的功率为多少？",
+  "answerText": "分析：（1）由图可知绳子的有效股数为3，根据$s=nh$求出绳端移动的距离，根据$W=Fs$求出拉力F做的功（总功）；\n（2）根据F=G+G动 | \nn | \n求出动滑轮的重力，再根据$W=Gh$求出有用功，利用$\\eta =$W有用 | \nW总 | \n$\\times 100\\%$求出滑轮组的机械效率．\n（3）可根据F=1 | \nn | \n（$G_{\\text{物}}+G_{\\text{动}}$）计算出拉力F；再根据公式P=W | \nt | \n$=$Fs | \nt | \n$=Fv$计算F的功率．\n解答：解：（1）因为滑轮组由3段绳子承担重物\n所以：$s=3\\,\\mathrm{h}=3\\times 10\\,\\mathrm{m}=30\\,\\mathrm{m}$\n$W_{\\text{总}}=Fs=1\\times 10^{4}\\,\\mathrm{N}\\times 30\\,\\mathrm{m}=3\\times 10^{5}\\,\\mathrm{J}$；\n（2）∵F=G+G动 | \nn | \n∴$G_{\\text{动}}=nF-G=3\\times 10^{4}\\,\\mathrm{N}-2.4\\times 10^{4}\\,\\mathrm{N}=0.6\\times 10^{4}\\,\\mathrm{N}$\n∴$\\eta =$G | \nnF | \n$=$$2.4\\times 104\\,\\mathrm{N}$ | \n$3\\times 104\\,\\mathrm{N}$ | \n$=80\\%$，\n（3）F′$=$G′+G动 | \nn | \n$=$$3\\times 104\\,\\mathrm{N}+0.6\\times 104\\,\\mathrm{N}$ | \n3 | \n$=1.2\\times 10^{4}\\,\\mathrm{N}$，\n$V_{F}=3v=3\\times 0.5\\,\\mathrm{m/s}=1.5\\,\\mathrm{m/s}$\n∵P=W | \nt | \n$=$Fs | \nt | \n$=Fv$，\n∴$P=F$′$v_{F}=1.2\\times 10^{4}\\,\\mathrm{N}\\times 1.5\\,\\mathrm{m/s}=1.8\\times 10^{4}\\,\\mathrm{W}$．\n答：（1）拉力F做的功为$3\\times 10^{5}\\,\\mathrm{J}$；\n（2）滑轮组的机械效率为80%；\n（3）则拉力的功率为$1.8\\times 10^{4}\\,\\mathrm{W}$．\n点评：本题考查了功、功率、机械效率的计算，关键是公式及其变形式的灵活运用以及滑轮组绳子有效股数的判断．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201308/122/637a27f4.png",
+      "local": "images/48/48ff18bd2ab67457c5a24688eeb55c48768ec36c.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 32,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_a858e1e648558aa01ac25c9d3d371da0",
+  "textHash": "540b9030f83435798bcb",
+  "crawledAt": "2026-12-12T10:03:52.145Z"
+}

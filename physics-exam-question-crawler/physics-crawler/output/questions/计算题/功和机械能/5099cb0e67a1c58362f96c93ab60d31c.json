@@ -1,0 +1,33 @@
+{
+  "id": "5099cb0e67a1c58362f96c93ab60d31c",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年江苏省九年级9月月测物理试卷（解析版）",
+  "year": "2012",
+  "province": "江苏",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>用如图所示的滑轮组提升重为$9\\times 10^{4}\\,\\mathrm{N}$的物体，已知滑轮组的机械效率是75％，拉力F做功的功率是2．5 kW．要把物体速提升2 m，求：</p> <p><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012111810381928511017/SYS201211181040074101315151_ST.files/image001.jpg\"></p> <p>(1)拉力F的大小；</p> <p>(2)需要多长时间．</p>",
+  "options": [],
+  "answer": "$4\\times 10^{4}\\,\\mathrm{N}$； $96\\,\\mathrm{s}$",
+  "analysis": "【解析】分析：$n=3$，$h=2\\,\\mathrm{m}$，$S=nh=6\\,\\mathrm{m}$；</p> <p> 有用功$W_{\\text{有}}=Gh$，总功$W_{\\text{总}}=FS=Fnh$，</p> <p> 机械效率$=W_{\\text{有}}/W_{\\text{总}}=G/$（nF）$=75\\%$，可求，$F=4\\times 10^{4}\\,\\mathrm{N}$；</p> <p> 功率$P=FV$，自由端移动速度$V=P/F=2.5kw/4\\times 10^{4}\\,\\mathrm{N}=0.0625\\,\\mathrm{m/s}$，</p> <p>移动$S=6\\,\\mathrm{m}$，需要时间$t=S/V=6\\,\\mathrm{m}/0.0625\\,\\mathrm{m/s}=96\\,\\mathrm{s}$</p>",
+  "answerIsImage": false,
+  "stemText": "用如图所示的滑轮组提升重为$9\\times 10^{4}\\,\\mathrm{N}$的物体，已知滑轮组的机械效率是75％，拉力F做功的功率是2．5 kW．要把物体速提升2 m，求：\n [图]\n (1)拉力F的大小；\n (2)需要多长时间．",
+  "answerText": "$4\\times 10^{4}\\,\\mathrm{N}$； $96\\,\\mathrm{s}$ 【解析】分析：$n=3$，$h=2\\,\\mathrm{m}$，$S=nh=6\\,\\mathrm{m}$；\n 有用功$W_{\\text{有}}=Gh$，总功$W_{\\text{总}}=FS=Fnh$，\n 机械效率$=W_{\\text{有}}/W_{\\text{总}}=G/$（nF）$=75\\%$，可求，$F=4\\times 10^{4}\\,\\mathrm{N}$；\n 功率$P=FV$，自由端移动速度$V=P/F=2.5kw/4\\times 10^{4}\\,\\mathrm{N}=0.0625\\,\\mathrm{m/s}$，\n 移动$S=6\\,\\mathrm{m}$，需要时间$t=S/V=6\\,\\mathrm{m}/0.0625\\,\\mathrm{m/s}=96\\,\\mathrm{s}$",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2012111810381928511017/SYS201211181040074101315151_ST.files/image001.jpg",
+      "local": "images/c6/c64f91c7bd987abf8974615355ddf01290c7973a.jpg"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5099cb0e67a1c58362f96c93ab60d31c",
+  "textHash": "122bca72c271ad037098",
+  "crawledAt": "2026-12-12T10:01:21.615Z"
+}

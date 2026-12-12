@@ -1,0 +1,33 @@
+{
+  "id": "0d74a7dbd59f4892804e04619af61870",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201108/91/15be3283.png\">在图所示的电路中，$R_{1}=6$欧，电源电压为9伏，电压表的示数为6伏，电流表的示数为1安．如果再取一个定值电阻R接入电路，要使电流表的示数变为1.5安，试问：<br>（1）$\\mathrm{R_{2}}$的阻值为多大？<br>（2）R的阻值应为多大，以什么方式接入电路？<br>（3）R接入电路后，电压表的读数为多少？</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据串联电路电压特点求出$\\mathrm{R_{2}}$的两端的电压，根据欧姆定律求出$\\mathrm{R_{2}}$的阻值；<br>（2）先根据欧姆定律求出电路中的总电阻，根据并联电路电阻的并联特点可知电阻R需要与$\\mathrm{R_{1}}$并联；再根据电阻的串联和并联特点求出R的阻值；<br>（3）根据串联电路电阻的分压特点求出电压表的示数．</p><p><em>解答：</em>解：（1）$\\mathrm{R_{2}}$的两端的电压为：<br>$U_{2}=U-U_{1}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$，<br>$\\mathrm{R_{2}}$的阻值为：$R_{2}=$<table><tbody><tr><td>U2</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>$3\\,\\mathrm{V}$</td></tr><tr><td>$1\\,\\mathrm{A}$</td></tr></tbody></table>$=3\\,\\mathrm{\\Omega }$．<br>（2）电流表的示数为$1.5\\,\\mathrm{A}$时，电路中的总电阻为：<br>$R_{\\text{总}}=$<table><tbody><tr><td>U</td></tr><tr><td>I′</td></tr></tbody></table>$=$<table><tbody><tr><td>$9\\,\\mathrm{V}$</td></tr><tr><td>$1.5\\,\\mathrm{A}$</td></tr></tbody></table>$=6\\,\\mathrm{\\Omega }$；<br>由并联电路的电阻特点可知，电阻R应与$\\mathrm{R_{1}}$并联；<br>并联后的总电阻为$R_{\\text{并}}=R_{\\text{总}}-R_{2}=6\\,\\mathrm{\\Omega }-3\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$，<br>所以$R=2R_{\\text{并}}=2\\times 3\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$．<br>（3）∵$R_{\\text{并}}=R_{2}$∴R与$\\mathrm{R_{1}}$的并联电路分得的电压为<table><tbody><tr><td>U</td></tr><tr><td>2</td></tr></tbody></table>$=4.5\\,\\mathrm{V}$，<br>即电压表的示数为$4.5\\,\\mathrm{V}$．<br>答：（1）$\\mathrm{R_{2}}$的阻值为$3\\,\\mathrm{\\Omega }$；（2）R的阻值为$6\\,\\mathrm{\\Omega }$，且与$\\mathrm{R_{1}}$并联；（3）R接入电路后，电压表的读数为$4.5\\,\\mathrm{V}$．</p><p><em>点评：</em>本题考查了电阻的串联特点和并联特点，以及欧姆定律的计算，关键是根据要求出判读出电阻R的连接方式．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]在图所示的电路中，$R_{1}=6$欧，电源电压为9伏，电压表的示数为6伏，电流表的示数为1安．如果再取一个定值电阻R接入电路，要使电流表的示数变为1.5安，试问：\n（1）$\\mathrm{R_{2}}$的阻值为多大？\n（2）R的阻值应为多大，以什么方式接入电路？\n（3）R接入电路后，电压表的读数为多少？",
+  "answerText": "分析：（1）根据串联电路电压特点求出$\\mathrm{R_{2}}$的两端的电压，根据欧姆定律求出$\\mathrm{R_{2}}$的阻值；\n（2）先根据欧姆定律求出电路中的总电阻，根据并联电路电阻的并联特点可知电阻R需要与$\\mathrm{R_{1}}$并联；再根据电阻的串联和并联特点求出R的阻值；\n（3）根据串联电路电阻的分压特点求出电压表的示数．\n解答：解：（1）$\\mathrm{R_{2}}$的两端的电压为：\n$U_{2}=U-U_{1}=9\\,\\mathrm{V}-6\\,\\mathrm{V}=3\\,\\mathrm{V}$，\n$\\mathrm{R_{2}}$的阻值为：$R_{2}=$U2 | \nI | \n$=$$3\\,\\mathrm{V}$ | \n$1\\,\\mathrm{A}$ | \n$=3\\,\\mathrm{\\Omega }$．\n（2）电流表的示数为$1.5\\,\\mathrm{A}$时，电路中的总电阻为：\n$R_{\\text{总}}=$U | \nI′ | \n$=$$9\\,\\mathrm{V}$ | \n$1.5\\,\\mathrm{A}$ | \n$=6\\,\\mathrm{\\Omega }$；\n由并联电路的电阻特点可知，电阻R应与$\\mathrm{R_{1}}$并联；\n并联后的总电阻为$R_{\\text{并}}=R_{\\text{总}}-R_{2}=6\\,\\mathrm{\\Omega }-3\\,\\mathrm{\\Omega }=3\\,\\mathrm{\\Omega }$，\n所以$R=2R_{\\text{并}}=2\\times 3\\,\\mathrm{\\Omega }=6\\,\\mathrm{\\Omega }$．\n（3）∵$R_{\\text{并}}=R_{2}$∴R与$\\mathrm{R_{1}}$的并联电路分得的电压为U | \n2 | \n$=4.5\\,\\mathrm{V}$，\n即电压表的示数为$4.5\\,\\mathrm{V}$．\n答：（1）$\\mathrm{R_{2}}$的阻值为$3\\,\\mathrm{\\Omega }$；（2）R的阻值为$6\\,\\mathrm{\\Omega }$，且与$\\mathrm{R_{1}}$并联；（3）R接入电路后，电压表的读数为$4.5\\,\\mathrm{V}$．\n点评：本题考查了电阻的串联特点和并联特点，以及欧姆定律的计算，关键是根据要求出判读出电阻R的连接方式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201108/91/15be3283.png",
+      "local": "images/dd/dda71b43e9903bc067c986f6d65a6de644b27d08.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 31,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_0d74a7dbd59f4892804e04619af61870",
+  "textHash": "1aa5c4968a95eaa19bdc",
+  "crawledAt": "2026-12-12T09:16:41.135Z"
+}

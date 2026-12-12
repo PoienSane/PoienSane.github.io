@@ -1,0 +1,81 @@
+{
+  "id": "eb5ef6a2a1d559bae7ea45e125083703",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如表是某品牌电热水壶铭牌上的参数．（设电阻不随温度而变化）<br><table><tbody><tr><td>额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td>额定功率</td><td>$1000\\,\\mathrm{W}$</td></tr><tr><td>容 积</td><td>$1\\,\\mathrm{L}$</td></tr></tbody></table>（1）将满满一壶$20^\\circ\\mathrm{C}$的凉水烧开需要多少热量？（此时大气压为一个标准大气压，$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$））<br>（2）用这个热水壶烧开这些水至少需要多少时间？（不计热量损失）<br>（3）如果实际电压只有$198\\,\\mathrm{V}$时，烧开这壶水所需时间变为正常时间的几分之几？<br>（4）小明拆开热水壶，发现里面主要元件是一根电热丝，电热丝上标注“$220\\,\\mathrm{V}$，最大电流$6\\,\\mathrm{A}$”，小明想改造一下这个电热壶，使它的加热时间减半，他设计出两种方案．<br>（a）将这根电热丝从中间截去一半长度，然后接入原水壶中．<br>（b）到市场上买一根相同的电热丝，与原来那根电热丝并联后接入原水壶．你觉得这两个方案是否可行，请你通过计算来说明理由．</p>",
+  "options": [],
+  "answer": "解：（1）一个标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，<br>根据$\\rho =$<img src=\"https://thumb.zyjl.cn/pic5/latex/1222.png\">可得，壶内水的质量：<br>$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$，<br>水吸收的热量：<br>$Q_{\\text{吸}}=cm$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$；<br>（2）不计热量损失时，消耗的电能：<br>$W=Q_{\\text{吸}}=3.36\\times 10^{5}\\,\\mathrm{J}$，<br>根据$W=Pt$可得，加热时间：<br>t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18769.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/316165.png\">$=336\\,\\mathrm{s}$；<br>（3）烧开同一壶水时消耗的电能相等，根据$W=UIt=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t可得：<br><img src=\"https://thumb.zyjl.cn/pic5/latex/176848.png\">t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18771.png\">t′，<br>即<img src=\"https://thumb.zyjl.cn/pic5/latex/208382.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/506519.png\">$=$（<img src=\"https://thumb.zyjl.cn/pic5/latex/506520.png\">）$^{2}=$（<img src=\"https://thumb.zyjl.cn/pic5/latex/506521.png\">）$^{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/186309.png\">；<br>（4）∵$W=Pt$，<br>∴要使加热时间减半，电功率应变为原来的2倍，<br>∵$W=UIt=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t，<br>∴电压不变时，电路中的电阻应变为原来的一半，<br>（a）将这根电热丝从中间截去一半长度时，电热丝的电阻变为原来的一半，<br>根据$P=UI$可知，接入原水壶中时通过电热丝的电流变为I=<img src=\"https://thumb.zyjl.cn/pic5/latex/506522.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/506523.png\">$\\approx 9\\,\\mathrm{A}$＞$6\\,\\mathrm{A}$，<br>所以此方案不可行；<br>（b）买一根相同的电热丝，与原来那根电热丝并联后接入原水壶时，<br>根据并联电路中总电阻的倒数等于各分电阻的倒数之和可知，<br>电路中的总电阻变为原来的一半，且电流不会超过$6\\,\\mathrm{A}$，<br>所以此方案可行．<br>答：（1）将满满一壶$20^\\circ\\mathrm{C}$的凉水烧开需要$3.36\\times 10^{5}\\,\\mathrm{J}$的热量；<br>（2）用这个热水壶烧开这些水至少需要$336\\,\\mathrm{s}$；<br>（3）如果实际电压只有$198\\,\\mathrm{V}$时，烧开这壶水所需时间变为正常时间的81分之100；<br>（4）方案（b）可行，方案（a）不可行，因（a）中电阻变小后通过电热丝的电流约为$9\\,\\mathrm{A}$，超过了最大电流．<br>分析：（1）先根据水的密度和体积求出质量，再根据公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量；<br>（2）不计热量损失时，消耗的电能和水吸收的热量相等，根据$W=Pt$求出加热的时间；<br>（3）烧开同一壶水时消耗的电能相等，根据$W=UIt=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t得出等式，然后求出两种情况下加热时间之间的关系；<br>（4）根据$W=Pt$可知，要使加热时间减半，电功率应变为原来的2倍，根据$W=UIt=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18766.png\">t可知电压不变时，电路中的电阻应变为原来的一半，同时要注意电热丝允许通过的最大电流，然后判断两种方案是否可行．<br>点评：本题考查了电功与热量的综合计算，涉及到密度公式、吸热公式、电功公式、电功率公式的应用，关键是隐含条件的应用“一个标准大气压下水的沸点是$100^\\circ\\mathrm{C}$”，“同一壶水烧开时吸收的热量相等”，同时要注意电热丝最大电流的应用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如表是某品牌电热水壶铭牌上的参数．（设电阻不随温度而变化）\n额定电压 | $220\\,\\mathrm{V}$ | \n额定功率 | $1000\\,\\mathrm{W}$ | \n容 积 | $1\\,\\mathrm{L}$ | \n（1）将满满一壶$20^\\circ\\mathrm{C}$的凉水烧开需要多少热量？（此时大气压为一个标准大气压，$C_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$））\n（2）用这个热水壶烧开这些水至少需要多少时间？（不计热量损失）\n（3）如果实际电压只有$198\\,\\mathrm{V}$时，烧开这壶水所需时间变为正常时间的几分之几？\n（4）小明拆开热水壶，发现里面主要元件是一根电热丝，电热丝上标注“$220\\,\\mathrm{V}$，最大电流$6\\,\\mathrm{A}$”，小明想改造一下这个电热壶，使它的加热时间减半，他设计出两种方案．\n（a）将这根电热丝从中间截去一半长度，然后接入原水壶中．\n（b）到市场上买一根相同的电热丝，与原来那根电热丝并联后接入原水壶．你觉得这两个方案是否可行，请你通过计算来说明理由．",
+  "answerText": "解：（1）一个标准大气压下水的沸点是$100^\\circ\\mathrm{C}$，\n根据$\\rho =$[图]可得，壶内水的质量：\n$m=\\rho V=1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 1\\times 10^{3}\\,\\mathrm{m^{3}}=1\\,\\mathrm{kg}$，\n水吸收的热量：\n$Q_{\\text{吸}}=cm$（$t-t_{0}$）$=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$；\n（2）不计热量损失时，消耗的电能：\n$W=Q_{\\text{吸}}=3.36\\times 10^{5}\\,\\mathrm{J}$，\n根据$W=Pt$可得，加热时间：\nt=[图]$=$[图]$=336\\,\\mathrm{s}$；\n（3）烧开同一壶水时消耗的电能相等，根据$W=UIt=$[图]t可得：\n[图]t=[图]t′，\n即[图]$=$[图]$=$（[图]）$^{2}=$（[图]）$^{2}=$[图]；\n（4）∵$W=Pt$，\n∴要使加热时间减半，电功率应变为原来的2倍，\n∵$W=UIt=$[图]t，\n∴电压不变时，电路中的电阻应变为原来的一半，\n（a）将这根电热丝从中间截去一半长度时，电热丝的电阻变为原来的一半，\n根据$P=UI$可知，接入原水壶中时通过电热丝的电流变为I=[图]$=$[图]$\\approx 9\\,\\mathrm{A}$＞$6\\,\\mathrm{A}$，\n所以此方案不可行；\n（b）买一根相同的电热丝，与原来那根电热丝并联后接入原水壶时，\n根据并联电路中总电阻的倒数等于各分电阻的倒数之和可知，\n电路中的总电阻变为原来的一半，且电流不会超过$6\\,\\mathrm{A}$，\n所以此方案可行．\n答：（1）将满满一壶$20^\\circ\\mathrm{C}$的凉水烧开需要$3.36\\times 10^{5}\\,\\mathrm{J}$的热量；\n（2）用这个热水壶烧开这些水至少需要$336\\,\\mathrm{s}$；\n（3）如果实际电压只有$198\\,\\mathrm{V}$时，烧开这壶水所需时间变为正常时间的81分之100；\n（4）方案（b）可行，方案（a）不可行，因（a）中电阻变小后通过电热丝的电流约为$9\\,\\mathrm{A}$，超过了最大电流．\n分析：（1）先根据水的密度和体积求出质量，再根据公式$Q_{\\text{吸}}=cm$（$t-t_{0}$）求出水吸收的热量；\n（2）不计热量损失时，消耗的电能和水吸收的热量相等，根据$W=Pt$求出加热的时间；\n（3）烧开同一壶水时消耗的电能相等，根据$W=UIt=$[图]t得出等式，然后求出两种情况下加热时间之间的关系；\n（4）根据$W=Pt$可知，要使加热时间减半，电功率应变为原来的2倍，根据$W=UIt=$[图]t可知电压不变时，电路中的电阻应变为原来的一半，同时要注意电热丝允许通过的最大电流，然后判断两种方案是否可行．\n点评：本题考查了电功与热量的综合计算，涉及到密度公式、吸热公式、电功公式、电功率公式的应用，关键是隐含条件的应用“一个标准大气压下水的沸点是$100^\\circ\\mathrm{C}$”，“同一壶水烧开时吸收的热量相等”，同时要注意电热丝最大电流的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/1222.png",
+      "local": "images/85/85e4ca2de82051f900b4d9076992342f9c7438a6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18769.png",
+      "local": "images/37/37f9d5ca4a903846090efe06dbfc3a3da58f8527.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/316165.png",
+      "local": "images/e5/e5e536347b532ad47375e1cc980d6ae039b3f650.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18766.png",
+      "local": "images/bd/bd8153086f26c6cc42668c879ce46d15a6aae856.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176848.png",
+      "local": "images/95/95a7ff5eaf9b2ba7a93e0d1aea11a3b2d409870d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18771.png",
+      "local": "images/97/97fad63bd491cd69f062daa13b367bba0950dad1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/208382.png",
+      "local": "images/fb/fb725bb0c32659de7e0a9f4b49d8184340c5be72.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/506519.png",
+      "local": "images/63/63fea00914188bab52a5cc1773aa22fa1c05c28c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/506520.png",
+      "local": "images/d8/d83ff2604d061f905c2ac1c596b17e0331af6689.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/506521.png",
+      "local": "images/c2/c24815c8f7205319b8fa3f0790d53f9dd3dbc859.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/186309.png",
+      "local": "images/5f/5fe08119f00d00dcbcd94b785fb4cbaf7f12c7de.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/506522.png",
+      "local": "images/77/770c74c8a441e6cf9ed6c3cccbdd60f3117f97f8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/506523.png",
+      "local": "images/0d/0dd56339534b1aad97581f16ff8eb1fbd643285f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_eb5ef6a2a1d559bae7ea45e125083703",
+  "textHash": "6f81d3b94f692edeeb14",
+  "crawledAt": "2026-12-12T09:16:48.257Z"
+}

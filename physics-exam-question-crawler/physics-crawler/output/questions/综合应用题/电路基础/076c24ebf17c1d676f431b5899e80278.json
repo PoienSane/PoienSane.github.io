@@ -1,0 +1,61 @@
+{
+  "id": "076c24ebf17c1d676f431b5899e80278",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年甘肃省兰州市中考物理试卷（解析版）",
+  "year": "2007",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小源的爸爸从国外带回来了一个小巧的电热水器，回来后才发现它上面标着“$110\\,\\mathrm{V}$ $500\\,\\mathrm{W}$”字样，为了能让其在家庭电路中正常工作，小源给它串联了一个电阻，问：<br>（1）这个串联电阻的阻值该多大？<br>（2）若在电热水器中盛入$1\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水，问要多长时间能将水烧开？（大气压为1标准大气压，不计一切热损失）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电热水器的额定电压和额定功率，计算电阻和额定电流，根据总电压和额定电流计算总电阻，总电阻减电热水器的电阻得到串联的电阻．<br>（2）知道初温、末温、比热、质量，根据$Q=cm\\Delta t$，求出吸收的热量．这些由电热水壶供热，根据$W=Pt$，计算通电时间．<br><em>解答：</em>解：（1）电热水器的额定电压是$110\\,\\mathrm{V}$，额定功率是$500\\,\\mathrm{W}$；<br>电热水器的额定电流：I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/2.png\">A；<br>电阻R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/4.png\">$=24.2\\,\\mathrm{\\Omega }$；<br>要想让电热水器正常工作，要串联一个电阻来分担电压，<br>$R_{\\text{总}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/6.png\">$=48.4\\,\\mathrm{\\Omega }$；<br>串联的电阻为$R_{\\text{串}}=R_{\\text{总}}-R=48.4\\,\\mathrm{\\Omega }-24.2\\,\\mathrm{\\Omega }=24.2\\,\\mathrm{\\Omega }$；<br>答：这个串联电阻的阻值为$24.2\\,\\mathrm{\\Omega }$．<br>（2）水吸收的热量$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$；<br>不计热量损失，$W=Q=3.36\\times 10^{5}\\,\\mathrm{J}$．<br>所需时间t=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/7.png\">$=672\\,\\mathrm{s}$<br>答：通电时间大约是$672\\,\\mathrm{s}$．<br><em>点评：</em>本题考查电流、电阻、吸收热量、时间的计算，关键是公式及其变形的灵活运用，解题过程中要注意单位的换算．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小源的爸爸从国外带回来了一个小巧的电热水器，回来后才发现它上面标着“$110\\,\\mathrm{V}$ $500\\,\\mathrm{W}$”字样，为了能让其在家庭电路中正常工作，小源给它串联了一个电阻，问：\n（1）这个串联电阻的阻值该多大？\n（2）若在电热水器中盛入$1\\,\\mathrm{kg}$、$20^\\circ\\mathrm{C}$的水，问要多长时间能将水烧开？（大气压为1标准大气压，不计一切热损失）",
+  "answerText": "分析：（1）根据电热水器的额定电压和额定功率，计算电阻和额定电流，根据总电压和额定电流计算总电阻，总电阻减电热水器的电阻得到串联的电阻．\n（2）知道初温、末温、比热、质量，根据$Q=cm\\Delta t$，求出吸收的热量．这些由电热水壶供热，根据$W=Pt$，计算通电时间．\n解答：解：（1）电热水器的额定电压是$110\\,\\mathrm{V}$，额定功率是$500\\,\\mathrm{W}$；\n电热水器的额定电流：I=[图]$=$[图]$=$[图]A；\n电阻R=[图]$=$[图]$=24.2\\,\\mathrm{\\Omega }$；\n要想让电热水器正常工作，要串联一个电阻来分担电压，\n$R_{\\text{总}}=$[图]$=$[图]$=48.4\\,\\mathrm{\\Omega }$；\n串联的电阻为$R_{\\text{串}}=R_{\\text{总}}-R=48.4\\,\\mathrm{\\Omega }-24.2\\,\\mathrm{\\Omega }=24.2\\,\\mathrm{\\Omega }$；\n答：这个串联电阻的阻值为$24.2\\,\\mathrm{\\Omega }$．\n（2）水吸收的热量$Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 1\\,\\mathrm{kg}\\times$（$100^\\circ\\mathrm{C}-20^\\circ\\mathrm{C}$）$=3.36\\times 10^{5}\\,\\mathrm{J}$；\n不计热量损失，$W=Q=3.36\\times 10^{5}\\,\\mathrm{J}$．\n所需时间t=[图]$=672\\,\\mathrm{s}$\n答：通电时间大约是$672\\,\\mathrm{s}$．\n点评：本题考查电流、电阻、吸收热量、时间的计算，关键是公式及其变形的灵活运用，解题过程中要注意单位的换算．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/0.png",
+      "local": "images/6c/6c32b3d2defd54093c66a589e0f09209ca9d5160.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/1.png",
+      "local": "images/fa/fa6704e927dd42bf017b1e39e8944b6cda722abc.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/2.png",
+      "local": "images/18/18fcbca0d23ba55b6da3c83a192cd7164770e22d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/3.png",
+      "local": "images/55/55d4aeebf643a3fb1009a60e90f81bdadb666a46.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/4.png",
+      "local": "images/a4/a45375efb2e029b1975e44d1d32938ffeed60504.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/5.png",
+      "local": "images/86/863c504e56b1afb05cbeeec410227b7bb0d3f0db.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/6.png",
+      "local": "images/aa/aa991987012986c94c283fa289e3bb5f76be1543.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409060048865868/SYS201310240906004886586037_DA/7.png",
+      "local": "images/70/708f527921da37390c8eaca2b90af32f925a1262.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_076c24ebf17c1d676f431b5899e80278",
+  "textHash": "fd384c5d1c53a0a78cda",
+  "crawledAt": "2026-12-11T13:50:09.920Z"
+}

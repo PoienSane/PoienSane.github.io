@@ -1,0 +1,93 @@
+{
+  "id": "6db31cf145e1395a6bf9e93ed0d4fa98",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2007年北京市丰台区中考物理二模试卷（解析版）",
+  "year": "2007",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "电热毯是农村普遍采用的取暖工具，小明使用的是一个两档（一档是$100\\,\\mathrm{W}$，另一档是$25\\,\\mathrm{W}$）的电热毯．电热毯电路如图所示，闭合开关S时，电热丝发热功率为$100\\,\\mathrm{W}$，断开开关S时，电热丝发热功率为$25\\,\\mathrm{W}$．<br>（1）求：串联电阻$R_{}$的阻值应为多大？（电源电压为$220\\,\\mathrm{V}$，不计温度对电热丝阻值的影响）<br>（2）请你从能源有效利用的角度，通过计算分析说明该电热毯的电路不是十分合理的．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）闭合开关S时，电路为R的简单电路，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/0.png\">求出R的阻值；断开开关S时，R与$R_{}$串联，根据$P=I^{2}R$分别表示出两种情况下R的电功率即可求出两电流关系，利用电阻的串联和欧姆定律表示出电源的电压，利用电源的电压不变即可求出R与$R_{}$的阻值关系，进一步求出$R_{}$的阻值；<br>（2）从能源有效利用的角度，分析说明该电热毯的电路不是十分合理的原因．<br><em>解答：</em>解：（1）开关S闭合，等效电路如图甲，通过R的电流为$\\mathrm{I_{1}}$；开关S断开，等效电路如图乙，通过R的电流为$\\mathrm{I_{2}}$．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/images1.png\"><br>图甲中，由P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/1.png\">可得：<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/3.png\">$=484\\,\\mathrm{\\Omega }$，<br>∵$P=I^{2}R$，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/5.png\">$=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/6.png\">）$^{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/8.png\">，<br>解得：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/10.png\">，<br>∵电源的电压不变，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/11.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/12.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/13.png\">，<br>解得：$R_{}=R=484\\,\\mathrm{\\Omega }$；<br>（2）当开关S闭合时，只有电热毯R接入电路，电路的总功率等于发热功率$100\\,\\mathrm{W}$，利用率100%；<br>当开关S断开时，电热毯R和电阻$R_{}$串联接入电路，它们的电阻相同，$R_{}$消耗的电功率和电热毯消耗的电功率一样大，$R_{}$消耗的电功率即发热功率为$25\\,\\mathrm{W}$，电路总功率为$50\\,\\mathrm{W}$，有效使用率为50%，故此电路设计不合理．<br>答：（1）串联电阻$R_{}$的阻值应为$484\\,\\mathrm{\\Omega }$；<br>（2）当开关S闭合时，只有电热毯R接入电路，电路的总功率等于发热功率$100\\,\\mathrm{W}$，利用率100%；<br>当开关S断开时，电热毯R和电阻$R_{}$串联接入电路，它们的电阻相同，$R_{}$消耗的电功率和电热毯消耗的电功率一样大，$R_{}$消耗的电功率即发热功率为$25\\,\\mathrm{W}$，电路总功率为$50\\,\\mathrm{W}$，有效使用率为50%，故此电路设计不合理．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用以及电路图的评估，巧妙的利用功率关系求出电流关系、进一步求出两电阻的阻值关系是关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "电热毯是农村普遍采用的取暖工具，小明使用的是一个两档（一档是$100\\,\\mathrm{W}$，另一档是$25\\,\\mathrm{W}$）的电热毯．电热毯电路如图所示，闭合开关S时，电热丝发热功率为$100\\,\\mathrm{W}$，断开开关S时，电热丝发热功率为$25\\,\\mathrm{W}$．\n（1）求：串联电阻$R_{}$的阻值应为多大？（电源电压为$220\\,\\mathrm{V}$，不计温度对电热丝阻值的影响）\n（2）请你从能源有效利用的角度，通过计算分析说明该电热毯的电路不是十分合理的．\n[图]",
+  "answerText": "分析：（1）闭合开关S时，电路为R的简单电路，根据P=[图]求出R的阻值；断开开关S时，R与$R_{}$串联，根据$P=I^{2}R$分别表示出两种情况下R的电功率即可求出两电流关系，利用电阻的串联和欧姆定律表示出电源的电压，利用电源的电压不变即可求出R与$R_{}$的阻值关系，进一步求出$R_{}$的阻值；\n（2）从能源有效利用的角度，分析说明该电热毯的电路不是十分合理的原因．\n解答：解：（1）开关S闭合，等效电路如图甲，通过R的电流为$\\mathrm{I_{1}}$；开关S断开，等效电路如图乙，通过R的电流为$\\mathrm{I_{2}}$．\n[图]\n图甲中，由P=[图]可得：\nR=[图]$=$[图]$=484\\,\\mathrm{\\Omega }$，\n∵$P=I^{2}R$，\n∴[图]$=$[图]$=$（[图]）$^{2}=$[图]$=$[图]，\n解得：[图]$=$[图]，\n∵电源的电压不变，\n∴[图]$=$[图]$=$[图]，\n解得：$R_{}=R=484\\,\\mathrm{\\Omega }$；\n（2）当开关S闭合时，只有电热毯R接入电路，电路的总功率等于发热功率$100\\,\\mathrm{W}$，利用率100%；\n当开关S断开时，电热毯R和电阻$R_{}$串联接入电路，它们的电阻相同，$R_{}$消耗的电功率和电热毯消耗的电功率一样大，$R_{}$消耗的电功率即发热功率为$25\\,\\mathrm{W}$，电路总功率为$50\\,\\mathrm{W}$，有效使用率为50%，故此电路设计不合理．\n答：（1）串联电阻$R_{}$的阻值应为$484\\,\\mathrm{\\Omega }$；\n（2）当开关S闭合时，只有电热毯R接入电路，电路的总功率等于发热功率$100\\,\\mathrm{W}$，利用率100%；\n当开关S断开时，电热毯R和电阻$R_{}$串联接入电路，它们的电阻相同，$R_{}$消耗的电功率和电热毯消耗的电功率一样大，$R_{}$消耗的电功率即发热功率为$25\\,\\mathrm{W}$，电路总功率为$50\\,\\mathrm{W}$，有效使用率为50%，故此电路设计不合理．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用以及电路图的评估，巧妙的利用功率关系求出电流关系、进一步求出两电阻的阻值关系是关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_ST/images0.png",
+      "local": "images/6f/6f57083331144a5ae538840a0faf724a35044041.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/0.png",
+      "local": "images/33/33d99192f5cfd3a46b18858ccb4aaf8a44c6b847.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/images1.png",
+      "local": "images/9e/9eeebce70a30b2e4d77e4ce5d732d347d5478951.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/1.png",
+      "local": "images/f7/f7adf3c3280d183776b9a1996f111f9be663fbe0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/2.png",
+      "local": "images/f2/f2a2cf010377a7dbe08d550ffa041ec7ccc9d38b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/3.png",
+      "local": "images/47/47eec8cac7b798edafad906dc9adc312cd7e809f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/4.png",
+      "local": "images/92/9287af1357143dc88d75c02e7cde32f963bbac1d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/5.png",
+      "local": "images/2f/2f0a44d11247dc3cdff288c9b61d1c6def980d85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/6.png",
+      "local": "images/3f/3ffc9a52f0cd93d0c36fd69fb625f51d7f3600cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/7.png",
+      "local": "images/3c/3c844e429356b3a772fac5531ce5f5468c2de9e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/8.png",
+      "local": "images/4e/4e1bc1f3cbb53f70d9860fe7d857020931c5edb9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/9.png",
+      "local": "images/a5/a5e50c20768c3a97f54c76237b8b129720f69335.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/10.png",
+      "local": "images/68/688f85f4d73a3a3daf977d72c170b83d8072acd2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/11.png",
+      "local": "images/3f/3f82bceb384404146b473c13be03ad5948a82a51.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/12.png",
+      "local": "images/cc/cc9afd96b6f33980d5aceaa10d7857c32c7ee616.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024152146036623579/SYS201310241521460366235041_DA/13.png",
+      "local": "images/19/195c2a1c95b2977194749f0d813f3eda22197f7e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 37,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_6db31cf145e1395a6bf9e93ed0d4fa98",
+  "textHash": "d3240719cea9d155270a",
+  "crawledAt": "2026-12-12T09:11:33.638Z"
+}

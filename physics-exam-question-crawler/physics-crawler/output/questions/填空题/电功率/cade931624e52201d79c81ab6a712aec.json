@@ -1,0 +1,33 @@
+{
+  "id": "cade931624e52201d79c81ab6a712aec",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201605/236/ea58843a.png\">如图所示为英子家电能表的参数，她家最多能接入总功率为$4400\\,\\mathrm{W}$的用电器．当她只接入家中台式电脑时，发现电能表的转盘转过25圈用时$3\\,\\mathrm{min}$，电脑的电功率为$200\\,\\mathrm{W}$．",
+  "options": [],
+  "answer": "<b>分析</b> $220\\,\\mathrm{V}$说明电能表要在$220\\,\\mathrm{V}$的电路中使用；电能表允许通过的额定最大电流是$20\\,\\mathrm{A}$；2500revs/kW•h表示每消耗$1\\,\\mathrm{kW}$•h的电，电能表的转盘转2500转．<br>知道根据电能表上的参数可以根据公式$P=UI$计算出电能表允许接的最大电功率．<br>根据转数可以求出所消耗的电能，然后根据公式P=$\\frac{W}{t}$计算出用电器的电功率．</p><p><b>解答</b> 解：电能表允许接的最大电功率为：$P_{\\text{最大}}=UI_{\\text{最大}}=220\\,\\mathrm{V}\\times 20\\,\\mathrm{A}=4400\\,\\mathrm{W}$；<br>电能表的转盘转25转消耗的电能为：W=$\\frac{25}{2500}$kW•$h=0.01\\,\\mathrm{kW}$•h；<br>电脑的电功率为P=$\\frac{W}{t}=\\frac{0.01kW•h}{\\frac{3}{60}h}=0.2\\,\\mathrm{kW}=200\\,\\mathrm{W}$．<br>故答案为：4400；200．</p><p><b>点评</b> 本题主要考查了有关电能表参数的意义及有关的计算，同时考查了对电功及电功率的计算；关键是对电能表各个参数的物理意义的正确理解．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]如图所示为英子家电能表的参数，她家最多能接入总功率为$4400\\,\\mathrm{W}$的用电器．当她只接入家中台式电脑时，发现电能表的转盘转过25圈用时$3\\,\\mathrm{min}$，电脑的电功率为$200\\,\\mathrm{W}$．",
+  "answerText": "分析 $220\\,\\mathrm{V}$说明电能表要在$220\\,\\mathrm{V}$的电路中使用；电能表允许通过的额定最大电流是$20\\,\\mathrm{A}$；2500revs/kW•h表示每消耗$1\\,\\mathrm{kW}$•h的电，电能表的转盘转2500转．\n知道根据电能表上的参数可以根据公式$P=UI$计算出电能表允许接的最大电功率．\n根据转数可以求出所消耗的电能，然后根据公式P=$\\frac{W}{t}$计算出用电器的电功率．\n解答 解：电能表允许接的最大电功率为：$P_{\\text{最大}}=UI_{\\text{最大}}=220\\,\\mathrm{V}\\times 20\\,\\mathrm{A}=4400\\,\\mathrm{W}$；\n电能表的转盘转25转消耗的电能为：W=$\\frac{25}{2500}$kW•$h=0.01\\,\\mathrm{kW}$•h；\n电脑的电功率为P=$\\frac{W}{t}=\\frac{0.01kW•h}{\\frac{3}{60}h}=0.2\\,\\mathrm{kW}=200\\,\\mathrm{W}$．\n故答案为：4400；200．\n点评 本题主要考查了有关电能表参数的意义及有关的计算，同时考查了对电功及电功率的计算；关键是对电能表各个参数的物理意义的正确理解．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201605/236/ea58843a.png",
+      "local": "images/be/bee919e52563b2affc7ca97f0737d47aa10eba72.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cade931624e52201d79c81ab6a712aec",
+  "textHash": "0a60b2cdc5051db190cf",
+  "crawledAt": "2026-12-12T10:05:12.209Z"
+}

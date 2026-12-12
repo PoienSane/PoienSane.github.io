@@ -1,0 +1,33 @@
+{
+  "id": "627e8fe188d4d8828a807c269d1f457f",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "简单机械",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "15．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201108/57/9446c8f8.png\">如图所示，工人师傅用一个定滑轮和动滑轮组成的滑轮组，把重为$600\\,\\mathrm{N}$的箱子匀速提升$5\\,\\mathrm{m}$，动滑轮的质量为$6\\,\\mathrm{kg}$，若不计绳重和摩擦，取$g=10\\,\\mathrm{N/kg}$．求：<br>（1）若该箱子底面积为$1.5\\,\\mathrm{m^{2}}$，则它对水平地面的压强多大？<br>（2）在向上提升箱子的过程中，工人对绳子的拉力多大？<br>（3）在向上提升箱子的过程中，滑轮组的机械效率为多少？",
+  "options": [],
+  "answer": "<b>分析</b> （1）因为箱子静止放于水平地面时，压力$F=G$，根据p=$\\frac{F}{S}$求压强；<br>（2）不计绳重和摩擦时，拉力F等于物体和动滑轮总重的二分之一；<br>（3）利用$s=nh$求出自由端绳子移动的距离，然后再利用$W=Fs$求出人对滑轮组做的总功；利用$W=Gh$求出有用功，利用效率公式$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}\\times 100\\%$即可求滑轮组的机械效率．</p><p><b>解答</b> 解：（1）因为箱子静止在水平地面，则压力$F=G=600\\,\\mathrm{N}$；受力面积$S=1.5\\,\\mathrm{m^{2}}$，<br>它对水平地面的压强p=$\\frac{F}{S}=\\frac{600N}{1.5{m}^{2}}=400\\,\\mathrm{Pa}$．<br>（2）不计绳重和摩擦时，<br>人对绳子的拉力F=$\\frac{1}{2}$（$G_{\\text{箱}}+G_{\\text{动}}$）$=\\frac{1}{2}$（$600\\,\\mathrm{N}+6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}$）$=330\\,\\mathrm{N}$；<br>（3）$s=2\\,\\mathrm{h}=2\\times 5\\,\\mathrm{m}=10\\,\\mathrm{m}$，<br>$W_{\\text{总}}=Fs=330\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=3300\\,\\mathrm{J}$，<br>$W_{\\text{有用}}=Gh=600\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=3000\\,\\mathrm{J}$，<br>则机械效率$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{3000J}{3300J}\\times 100\\%\\approx 91\\%$；<br>答：（1）若该箱子底面积为$1.5\\,\\mathrm{m^{2}}$，则它对水平地面的压强为$400\\,\\mathrm{Pa}$；<br>（2）在向上提升箱子的过程中，人对绳子的拉力为$330\\,\\mathrm{N}$；<br>（3）在向上提升箱子的过程中，滑轮组的机械效率为91%．</p><p><b>点评</b> 本题考查了关于滑轮组中的有用功、总功、机械效率的计算．确定滑轮组的结构、弄清物重由几根绳子承担是本题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "15．[图]如图所示，工人师傅用一个定滑轮和动滑轮组成的滑轮组，把重为$600\\,\\mathrm{N}$的箱子匀速提升$5\\,\\mathrm{m}$，动滑轮的质量为$6\\,\\mathrm{kg}$，若不计绳重和摩擦，取$g=10\\,\\mathrm{N/kg}$．求：\n（1）若该箱子底面积为$1.5\\,\\mathrm{m^{2}}$，则它对水平地面的压强多大？\n（2）在向上提升箱子的过程中，工人对绳子的拉力多大？\n（3）在向上提升箱子的过程中，滑轮组的机械效率为多少？",
+  "answerText": "分析 （1）因为箱子静止放于水平地面时，压力$F=G$，根据p=$\\frac{F}{S}$求压强；\n（2）不计绳重和摩擦时，拉力F等于物体和动滑轮总重的二分之一；\n（3）利用$s=nh$求出自由端绳子移动的距离，然后再利用$W=Fs$求出人对滑轮组做的总功；利用$W=Gh$求出有用功，利用效率公式$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}\\times 100\\%$即可求滑轮组的机械效率．\n解答 解：（1）因为箱子静止在水平地面，则压力$F=G=600\\,\\mathrm{N}$；受力面积$S=1.5\\,\\mathrm{m^{2}}$，\n它对水平地面的压强p=$\\frac{F}{S}=\\frac{600N}{1.5{m}^{2}}=400\\,\\mathrm{Pa}$．\n（2）不计绳重和摩擦时，\n人对绳子的拉力F=$\\frac{1}{2}$（$G_{\\text{箱}}+G_{\\text{动}}$）$=\\frac{1}{2}$（$600\\,\\mathrm{N}+6\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}$）$=330\\,\\mathrm{N}$；\n（3）$s=2\\,\\mathrm{h}=2\\times 5\\,\\mathrm{m}=10\\,\\mathrm{m}$，\n$W_{\\text{总}}=Fs=330\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=3300\\,\\mathrm{J}$，\n$W_{\\text{有用}}=Gh=600\\,\\mathrm{N}\\times 5\\,\\mathrm{m}=3000\\,\\mathrm{J}$，\n则机械效率$\\eta =\\frac{{W}_{\\text{有用}}}{{W}_{\\text{总}}}\\times 100\\%=\\frac{3000J}{3300J}\\times 100\\%\\approx 91\\%$；\n答：（1）若该箱子底面积为$1.5\\,\\mathrm{m^{2}}$，则它对水平地面的压强为$400\\,\\mathrm{Pa}$；\n（2）在向上提升箱子的过程中，人对绳子的拉力为$330\\,\\mathrm{N}$；\n（3）在向上提升箱子的过程中，滑轮组的机械效率为91%．\n点评 本题考查了关于滑轮组中的有用功、总功、机械效率的计算．确定滑轮组的结构、弄清物重由几根绳子承担是本题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201108/57/9446c8f8.png",
+      "local": "images/b8/b8c92b104966bf9f42b9f3dc34db97457e65536d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 36,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_627e8fe188d4d8828a807c269d1f457f",
+  "textHash": "975d753ef4e1374b8648",
+  "crawledAt": "2026-12-12T09:26:51.275Z"
+}

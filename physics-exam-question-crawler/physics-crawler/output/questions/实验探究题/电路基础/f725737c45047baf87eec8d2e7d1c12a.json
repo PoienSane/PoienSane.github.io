@@ -1,0 +1,61 @@
+{
+  "id": "f725737c45047baf87eec8d2e7d1c12a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年浙江省杭州市下城区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "小明同学利用电压表和电流表测量电阻$\\mathrm{R_{1}}$的阻值，实验电路如图甲所示．<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_ST/images0.png\"><br>（1）按照图甲所示的电路图，用笔画线表示导线将图乙中的电路连接完成．<br>（2）实验中，当滑动变阻器的滑片P移到某一位置时，电流表和电压表$\\mathrm{V_{2}}$的示数如图丙所示，由此可知，电阻$R_{1}=$______$\\Omega$．<br>（3）将电阻$\\mathrm{R_{1}}$两端的电压表拆下，并联在滑动变阻器两端，滑动变阻器滑片由左端向右端移动过程中，示数变大的电表是______（选填“电压表$\\mathrm{V_{1}}$”、“电压表$\\mathrm{V_{2}}$”或“电流表”），滑动变阻器的实际功率如何变化？______（已知$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，且滑片移动过程中电路中各元件均未损坏）．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）在按电路图连接实物电路时，注意连接的顺序和方式，特别注意电流表、电压表量程和正负接线柱的接法；<br>（2）确定电流表和电压表的量程和分度值，读出电流和电压值，根据R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/0.png\">计算出电阻值；<br>（3）根据串分压的知识判断各电压表示数的变化情况；<br>根据电功率的公式$P=UI=I^{2}R$进行判断．<br><em>解答：</em>解：（1）按电路图将电流表与电阻串联，可选择0～$0.6\\,\\mathrm{A}$的量程，注意电流从其正接线柱流入，负接线柱流出；<br>电压表与电阻并联，电源电压为$3\\,\\mathrm{V}$，所以电压表选择0～$3\\,\\mathrm{V}$的量程，如图所示：<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/images1.png\">；<br>（2）由图知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，示数为$0.2\\,\\mathrm{A}$；<br>电压表的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{V}$，示数为$2\\,\\mathrm{V}$；<br>R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/2.png\">$=10\\,\\mathrm{\\Omega }$；<br>（3）滑动变阻器滑片由左端向右端移动过程中，滑动变阻器的阻值变大，所以它两端的电压变大，$\\mathrm{V_{1}}$的示数变大，电路中的电流变小，电源电压不变；<br>设滑动变阻器的电阻为$\\mathrm{R_{2}}$，则电路中电流为I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/3.png\">，滑动变阻器两端的电压为$U_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/4.png\">，则$P_{2}=U^{2}I=$（$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/5.png\">，）$^{2}R_{2}$，$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，若$\\mathrm{R_{2}}$变大，则$\\mathrm{P_{2}}$变小，所以滑动变阻器的实际功率变小．<br>故答案为：（1）见上图；（2）10；（3）电压表$\\mathrm{V_{2}}$；变小．<br><em>点评：</em>此题是用电压表和电流表测量电阻$\\mathrm{R_{1}}$的阻值，考查了实物电路的连接，电流表、电压表的读数及电阻的计算，同时还考查了电功率的大小变化分析，需掌握电功率的公式及推导公式，根据电压和电流的变化进行分析．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小明同学利用电压表和电流表测量电阻$\\mathrm{R_{1}}$的阻值，实验电路如图甲所示．[图]\n（1）按照图甲所示的电路图，用笔画线表示导线将图乙中的电路连接完成．\n（2）实验中，当滑动变阻器的滑片P移到某一位置时，电流表和电压表$\\mathrm{V_{2}}$的示数如图丙所示，由此可知，电阻$R_{1}=$______$\\Omega$．\n（3）将电阻$\\mathrm{R_{1}}$两端的电压表拆下，并联在滑动变阻器两端，滑动变阻器滑片由左端向右端移动过程中，示数变大的电表是______（选填“电压表$\\mathrm{V_{1}}$”、“电压表$\\mathrm{V_{2}}$”或“电流表”），滑动变阻器的实际功率如何变化？______（已知$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，且滑片移动过程中电路中各元件均未损坏）．",
+  "answerText": "分析：（1）在按电路图连接实物电路时，注意连接的顺序和方式，特别注意电流表、电压表量程和正负接线柱的接法；\n（2）确定电流表和电压表的量程和分度值，读出电流和电压值，根据R=[图]计算出电阻值；\n（3）根据串分压的知识判断各电压表示数的变化情况；\n根据电功率的公式$P=UI=I^{2}R$进行判断．\n解答：解：（1）按电路图将电流表与电阻串联，可选择0～$0.6\\,\\mathrm{A}$的量程，注意电流从其正接线柱流入，负接线柱流出；\n电压表与电阻并联，电源电压为$3\\,\\mathrm{V}$，所以电压表选择0～$3\\,\\mathrm{V}$的量程，如图所示：\n[图]；\n（2）由图知，电流表的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，示数为$0.2\\,\\mathrm{A}$；\n电压表的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{V}$，示数为$2\\,\\mathrm{V}$；\nR=[图]$=$[图]$=10\\,\\mathrm{\\Omega }$；\n（3）滑动变阻器滑片由左端向右端移动过程中，滑动变阻器的阻值变大，所以它两端的电压变大，$\\mathrm{V_{1}}$的示数变大，电路中的电流变小，电源电压不变；\n设滑动变阻器的电阻为$\\mathrm{R_{2}}$，则电路中电流为I=[图]，滑动变阻器两端的电压为$U_{2}=$[图]，则$P_{2}=U^{2}I=$（$=$[图]，）$^{2}R_{2}$，$\\mathrm{R_{1}}$＜$\\mathrm{R_{2}}$，若$\\mathrm{R_{2}}$变大，则$\\mathrm{P_{2}}$变小，所以滑动变阻器的实际功率变小．\n故答案为：（1）见上图；（2）10；（3）电压表$\\mathrm{V_{2}}$；变小．\n点评：此题是用电压表和电流表测量电阻$\\mathrm{R_{1}}$的阻值，考查了实物电路的连接，电流表、电压表的读数及电阻的计算，同时还考查了电功率的大小变化分析，需掌握电功率的公式及推导公式，根据电压和电流的变化进行分析．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_ST/images0.png",
+      "local": "images/4a/4a0f8a359673fed2919ac2fc8f8b6e64c0913dd9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/0.png",
+      "local": "images/f3/f3a85cbffea4c31f97e2862fdebe9c1406e3d973.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/images1.png",
+      "local": "images/9b/9bbe8936299c96bf675370ad4e81e03908c19aa5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/1.png",
+      "local": "images/13/1349f575906bdf1084d16df515c12d7c9facb602.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/2.png",
+      "local": "images/a2/a2e272077fc2545b4c3273db20703c0781716c09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/3.png",
+      "local": "images/8f/8fd9f8f39b3ff483e8f8d9a366d7a6422d75d02b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/4.png",
+      "local": "images/25/25719cdc4cda8c5176b925745b0e8976cda8b47c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911010_DA/5.png",
+      "local": "images/43/43cef840fbc54f620361739a25375860bec3ef0f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 33,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f725737c45047baf87eec8d2e7d1c12a",
+  "textHash": "4c75a3e92d453d941f6c",
+  "crawledAt": "2026-12-12T09:12:19.066Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "51477e4219faf323588b0a2098f75d76",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "功和机械能",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011-2012学年北京市海淀区八年级（下）期末物理试卷（解析版）",
+  "year": "2011",
+  "province": "北京",
+  "isZhongkao": false,
+  "isFamous": true,
+  "stem": "小明用如图方法测量滑轮组的机械效率，下表中记录了他测量的部分实验数据和前两次测量的结果．<br>（1）图中的弹簧测力计是小明第三次测量时的示数，请你读出此时弹簧测力计的示数值并计算出该次测得的滑轮组机械效率，分别填入下表的空格中．（g取$10\\,\\mathrm{N/kg}$）<br><table><tbody><tr><td>实验<br>次数</td><td>重物质量$m/kg$</td><td>重物上升<br>距离$h/cm$</td><td>弹簧测力计示数$F/N$</td><td>拉力作用点移动距离$H/cm$</td><td>滑轮组<br>机械效率$\\eta$</td></tr><tr><td>1</td><td>0.1</td><td>7.0</td><td>0.6</td><td>21.0</td><td>55.6%</td></tr><tr><td>2</td><td>0.2</td><td>10.0</td><td>0.9</td><td>30.0</td><td>74.1%</td></tr><tr><td>3</td><td>0.3</td><td>8.0</td><td></td><td>24.0</td><td></td></tr></tbody></table>（2）根据表格中的数据分析可以得出滑轮组的机械效率与提升重物质量的关系是______．<br>（3）从以上各次所测的数据中，能否计算出动滑轮所受的重力？为什么？答：______．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）在进行测力计的读数时，注意其分度值；",
+  "analysis": "根据公式$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/0.png\">$\\times 100\\%$计算出3的机械效率；<br>（2）分析表格中物重的变化及机械效率的变化得出结论：使用同一滑轮组，被提升的物重越大，机械效率越高；<br>（3）判断出承担物重的绳子段数，根据F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/1.png\">（$G_{\\text{物}}+G_{\\text{动}}$）的特点进行分析．<br><em>解答：</em>解：（1）由图知，测力计的分度值为$0.2\\,\\mathrm{N}$，所以其示数为$1.2\\,\\mathrm{N}$；<br>第三次的机械效率为：<br>$\\eta =$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/2.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/3.png\">$\\times 100\\%=83.3\\%$<br>（2）由数据知，同一滑轮组，被提升的物体质量越大，滑轮组的机械效率越高；<br>（3）根据F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/4.png\">（$G_{\\text{物}}+G_{\\text{动}}$）得，$G_{\\text{动}}=nF-G_{\\text{物}}$，$n=3$，所以：<br>$G_{\\text{动}}=3\\,\\mathrm{F}-G_{\\text{物}}$，代入数据便可求出G动．<br>故答案为：（1）1.2；83.3%；（2）同一滑轮组，被提升的物体质量越大，滑轮组的机械效率越高；（3）能；根据F=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/5.png\">（$G_{\\text{物}}+G_{\\text{动}}$）得，$G_{\\text{动}}=nF-G_{\\text{物}}=3\\,\\mathrm{F}-G_{\\text{物}}$．<br><em>点评：</em>此题是测量滑轮组机械效率的实验，考查了测力计的读数及机械效率的计算，同时涉及到了有关重力的计算及影响滑轮组机械效率的因素．在总结机械效率与物重之间的关系时，注意控制同一滑轮组．",
+  "answerIsImage": false,
+  "stemText": "小明用如图方法测量滑轮组的机械效率，下表中记录了他测量的部分实验数据和前两次测量的结果．\n（1）图中的弹簧测力计是小明第三次测量时的示数，请你读出此时弹簧测力计的示数值并计算出该次测得的滑轮组机械效率，分别填入下表的空格中．（g取$10\\,\\mathrm{N/kg}$）\n实验\n次数 | 重物质量$m/kg$ | 重物上升\n距离$h/cm$ | 弹簧测力计示数$F/N$ | 拉力作用点移动距离$H/cm$ | 滑轮组\n机械效率$\\eta$ | \n1 | 0.1 | 7.0 | 0.6 | 21.0 | 55.6% | \n2 | 0.2 | 10.0 | 0.9 | 30.0 | 74.1% | \n3 | 0.3 | 8.0 | | 24.0 | | \n（2）根据表格中的数据分析可以得出滑轮组的机械效率与提升重物质量的关系是______．\n（3）从以上各次所测的数据中，能否计算出动滑轮所受的重力？为什么？答：______．\n[图]",
+  "answerText": "分析：（1）在进行测力计的读数时，注意其分度值； 根据公式$\\eta =$[图]$\\times 100\\%$计算出3的机械效率；\n（2）分析表格中物重的变化及机械效率的变化得出结论：使用同一滑轮组，被提升的物重越大，机械效率越高；\n（3）判断出承担物重的绳子段数，根据F=[图]（$G_{\\text{物}}+G_{\\text{动}}$）的特点进行分析．\n解答：解：（1）由图知，测力计的分度值为$0.2\\,\\mathrm{N}$，所以其示数为$1.2\\,\\mathrm{N}$；\n第三次的机械效率为：\n$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=83.3\\%$\n（2）由数据知，同一滑轮组，被提升的物体质量越大，滑轮组的机械效率越高；\n（3）根据F=[图]（$G_{\\text{物}}+G_{\\text{动}}$）得，$G_{\\text{动}}=nF-G_{\\text{物}}$，$n=3$，所以：\n$G_{\\text{动}}=3\\,\\mathrm{F}-G_{\\text{物}}$，代入数据便可求出G动．\n故答案为：（1）1.2；83.3%；（2）同一滑轮组，被提升的物体质量越大，滑轮组的机械效率越高；（3）能；根据F=[图]（$G_{\\text{物}}+G_{\\text{动}}$）得，$G_{\\text{动}}=nF-G_{\\text{物}}=3\\,\\mathrm{F}-G_{\\text{物}}$．\n点评：此题是测量滑轮组机械效率的实验，考查了测力计的读数及机械效率的计算，同时涉及到了有关重力的计算及影响滑轮组机械效率的因素．在总结机械效率与物重之间的关系时，注意控制同一滑轮组．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_ST/images0.png",
+      "local": "images/fa/fa36bfee619e3d489c6c12494bd97c5ae6da99ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/0.png",
+      "local": "images/5e/5ef1a19590996d85eb2f47e1cf56e2f72f28b898.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/1.png",
+      "local": "images/0e/0ec9d5849403675f36941cd903de263ac06a8706.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/2.png",
+      "local": "images/32/32d6d784be4aed9f558ab7f21541d298cc96a665.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/3.png",
+      "local": "images/be/bee8689f270afe979184508958763114207858e7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/4.png",
+      "local": "images/b8/b82783d83897c28bed1aabc4a4e4369f2582346e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131028161340680150842/SYS201310281613406801508032_DA/5.png",
+      "local": "images/c2/c21db812d8a02f983229fca9a7e12ad95d6ccc6b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 20,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_51477e4219faf323588b0a2098f75d76",
+  "textHash": "32eb1c4a278a684c9275",
+  "crawledAt": "2026-12-12T09:44:37.745Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "82cb5cc9b1bd8100bd8928ba7ef34eab",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528589d2f280c.png\">当闭合开关后，两个电压表指针偏转均为图所示，则电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压分别为________V和________V．</p>",
+  "options": [],
+  "answer": "7.2 1.8",
+  "analysis": "分析：本题抓住电压表读数方法：首先确定量程，然后分清分度值，根据指针位置读数．串联电路的电压关系，可得到电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压．<br>解答：电压表$\\mathrm{V_{1}}$测量的是电源电压，电压表$\\mathrm{V_{2}}$测量的是$\\mathrm{R_{2}}$的电压，电源电压大于$\\mathrm{R_{2}}$的电压<br>所以电压表$\\mathrm{V_{1}}$选的是$0-15\\,\\mathrm{V}$的量程，分度值是$0.5\\,\\mathrm{V}$，读数是$9\\,\\mathrm{V}$；电压表$\\mathrm{V_{2}}$选的是$0-3\\,\\mathrm{V}$的量程，分度值是$0.1\\,\\mathrm{V}$，读数是$1.8\\,\\mathrm{V}$，根据串联电路的电压关系：$U_{1}=U-U_{2}=9\\,\\mathrm{V}-1.8\\,\\mathrm{V}=7.2\\,\\mathrm{V}$．<br>故答案为：7.2；1.8．<br>点评：本题考查了电压表的读数方法，串联电路的电压关系．",
+  "answerIsImage": false,
+  "stemText": "[图]当闭合开关后，两个电压表指针偏转均为图所示，则电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压分别为________V和________V．",
+  "answerText": "7.2 1.8 分析：本题抓住电压表读数方法：首先确定量程，然后分清分度值，根据指针位置读数．串联电路的电压关系，可得到电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$两端的电压．\n解答：电压表$\\mathrm{V_{1}}$测量的是电源电压，电压表$\\mathrm{V_{2}}$测量的是$\\mathrm{R_{2}}$的电压，电源电压大于$\\mathrm{R_{2}}$的电压\n所以电压表$\\mathrm{V_{1}}$选的是$0-15\\,\\mathrm{V}$的量程，分度值是$0.5\\,\\mathrm{V}$，读数是$9\\,\\mathrm{V}$；电压表$\\mathrm{V_{2}}$选的是$0-3\\,\\mathrm{V}$的量程，分度值是$0.1\\,\\mathrm{V}$，读数是$1.8\\,\\mathrm{V}$，根据串联电路的电压关系：$U_{1}=U-U_{2}=9\\,\\mathrm{V}-1.8\\,\\mathrm{V}=7.2\\,\\mathrm{V}$．\n故答案为：7.2；1.8．\n点评：本题考查了电压表的读数方法，串联电路的电压关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528589d2f280c.png",
+      "local": "images/9b/9b60d86ab4a6a94ada6e1b2f304dcf5158859454.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_82cb5cc9b1bd8100bd8928ba7ef34eab",
+  "textHash": "4dddd6a843113f165728",
+  "crawledAt": "2026-12-12T09:48:34.611Z"
+}

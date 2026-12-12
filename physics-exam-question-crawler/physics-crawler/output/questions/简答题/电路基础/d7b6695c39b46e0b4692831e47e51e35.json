@@ -1,0 +1,33 @@
+{
+  "id": "d7b6695c39b46e0b4692831e47e51e35",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图，$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=6\\,\\mathrm{\\Omega }$，电源电压$6\\,\\mathrm{V}$恒定，当S合上后，求：<br>1．电流表的示数；<br>2．电压表的示数．<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251943429484213.png\"></p>",
+  "options": [],
+  "answer": "根据电路图分析可知，两电阻是串联的，电压表测的是$\\mathrm{R_{2}}$的电压，电流表测的是通过两个电阻的电流；<br>（1）根据欧姆定律公式I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>可知，I=<table><tbody><tr><td>6</td></tr><tr><td>10</td></tr></tbody></table>$=0.6\\,\\mathrm{A}$；<br>答：电流表的示数是$0.6\\,\\mathrm{A}$；<br>（2）因电压表测的是$\\mathrm{R_{2}}$的电压，$U=IR_{2}=0.6\\times 6=3.6v$；<br>答：电压表的示数$3.6\\,\\mathrm{V}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图，$R_{1}=4\\,\\mathrm{\\Omega }$，$R_{2}=6\\,\\mathrm{\\Omega }$，电源电压$6\\,\\mathrm{V}$恒定，当S合上后，求：\n1．电流表的示数；\n2．电压表的示数．[图]",
+  "answerText": "根据电路图分析可知，两电阻是串联的，电压表测的是$\\mathrm{R_{2}}$的电压，电流表测的是通过两个电阻的电流；\n（1）根据欧姆定律公式I=U | \nR | \n可知，I=6 | \n10 | \n$=0.6\\,\\mathrm{A}$；\n答：电流表的示数是$0.6\\,\\mathrm{A}$；\n（2）因电压表测的是$\\mathrm{R_{2}}$的电压，$U=IR_{2}=0.6\\times 6=3.6v$；\n答：电压表的示数$3.6\\,\\mathrm{V}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20130925/201309251943429484213.png",
+      "local": "images/bc/bcdd8b87da44c1a0d7a097ba856804a74a97b31f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 9,
+  "formulaFailed": 0,
+  "listType": "问答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d7b6695c39b46e0b4692831e47e51e35",
+  "textHash": "ec84a746271479be5be2",
+  "crawledAt": "2026-12-12T09:07:42.341Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "5e853c93eec2e1c145411301cc96fab7",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2012年上海市长宁区中考物理一模试卷（解析版）",
+  "year": "2012",
+  "province": "上海",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "小王同学用电源、电压表、电流表、滑动变阻器、电键和若干导线，测定电阻$R_{X}$的值．所有元件均完好，电源电压为1.5伏的整数倍（即电源由几节干电池串联组成），滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，电路连接正确．闭合电键，当移动滑动变阻器的滑片时，观察到电流表示数的范围为0.12～0.58安；当滑片移动到某个位置时，两个电表的示数分别如图（a）、（b）所示．根据该同学的实验器材及观察到的现象将有关的数据填入表格内，并求出$R_{X}$的阻值．（计算电阻时，精确到0.1欧）<br><table><tbody><tr><td>物理量<br>实验序号</td><td>电压<br>（伏）</td><td>电流<br>（安）</td><td>电阻<br>（欧）</td><td>电阻平均值<br>（欧）</td></tr><tr><td>1</td><td></td><td>0.12</td><td></td><td rowspan=\"3\"></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td>0.58</td><td></td></tr></tbody></table><br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据两个电表的示数，可求出测定电阻$R_{X}$的此时电阻值．<br>（2）根据电流表示数的范围为0.12～$0.58\\,\\mathrm{A}$，当滑动变阻器接入电路的电阻为零时，电流为$0.58\\,\\mathrm{A}$，电阻$R_{X}$的两端电压为电源电压，结合电阻$R_{X}$的近似阻值和电源电压为$1.5\\,\\mathrm{V}$的整数倍可确定此时电阻$R_{X}$的两端电压．<br>（3）根据电流表示数的范围为0.12～$0.58\\,\\mathrm{A}$，可见当滑动变阻器滑片滑到电阻最大位置时，电阻$R_{X}$与滑动变阻器串联，滑动变阻器接入电路的电阻为$20\\,\\mathrm{\\Omega }$，电流为$0.12\\,\\mathrm{A}$；求出滑动变阻器两端电压，电源电压为$1.5\\,\\mathrm{V}$的整数倍，就可知电阻$R_{X}$两端电压．然后求出电阻．<br><em>解答：</em>解：（1）由两表示数可知，此时电流为$0.5\\,\\mathrm{A}$，电压为$2.4\\,\\mathrm{V}$，电阻为；$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/1.png\">$=4.8\\,\\mathrm{\\Omega }$．<br>（2）当滑动变阻器接入电路的电阻为零时，电流为$0.58\\,\\mathrm{A}$，电阻$R_{X}$的阻值在$5\\,\\mathrm{\\Omega }$左右，电源电压为：<br>$U=I_{1}R_{X}=0.58\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2.9\\,\\mathrm{V}$，电源电压为$1.5\\,\\mathrm{V}$的整数倍，可见电源电压为$3\\,\\mathrm{V}$．此时电压表为：$3\\,\\mathrm{V}$．<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/3.png\">$=5.2\\,\\mathrm{\\Omega }$．<br>（3）当滑动变阻器滑片滑到电阻最大位置时，电阻$R_{X}$与滑动变阻器串联，滑动变阻器接入电路的电阻为$20\\,\\mathrm{\\Omega }$，电流为$0.12\\,\\mathrm{A}$，滑动变阻器两端电压为：U′$=0.12\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$，电阻$R_{X}$两端电压为：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/4.png\">$=U-U$′$=3\\,\\mathrm{V}-2.6\\,\\mathrm{V}=0.4\\,\\mathrm{V}$．<br>$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/6.png\">$=5\\,\\mathrm{\\Omega }$．<br>所以，电阻$R_{X}$的阻值：$R_{X}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/7.png\">$=5\\,\\mathrm{\\Omega }$．<br>故答案为：<br><table><tbody><tr><td>物理量<br>实验序号</td><td>电压<br>（伏）</td><td>电流<br>（安）</td><td>电阻<br>（欧）</td><td>电阻平均值<br>（欧）</td></tr><tr><td>1</td><td>0.6</td><td></td><td>5.0</td><td rowspan=\"3\">5.0</td></tr><tr><td>2</td><td>2.4</td><td>0.5</td><td>4.8</td></tr><tr><td>3</td><td>3.0</td><td></td><td>5.2</td></tr></tbody></table><br><em>点评：</em>本题先根据电流的变化范围判断电路的连接情况，然后根据串联电路电压和电流规律求出电压和电阻．本题根据电流的变化范围判断电路的连接，了解电源电压为1.5伏的整数倍是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "小王同学用电源、电压表、电流表、滑动变阻器、电键和若干导线，测定电阻$R_{X}$的值．所有元件均完好，电源电压为1.5伏的整数倍（即电源由几节干电池串联组成），滑动变阻器标有“$20\\,\\mathrm{\\Omega }$ $2\\,\\mathrm{A}$”字样，电路连接正确．闭合电键，当移动滑动变阻器的滑片时，观察到电流表示数的范围为0.12～0.58安；当滑片移动到某个位置时，两个电表的示数分别如图（a）、（b）所示．根据该同学的实验器材及观察到的现象将有关的数据填入表格内，并求出$R_{X}$的阻值．（计算电阻时，精确到0.1欧）\n物理量\n实验序号 | 电压\n（伏） | 电流\n（安） | 电阻\n（欧） | 电阻平均值\n（欧） | \n1 | | 0.12 | | | \n2 | | | | \n3 | | 0.58 | | \n[图]",
+  "answerText": "分析：（1）根据两个电表的示数，可求出测定电阻$R_{X}$的此时电阻值．\n（2）根据电流表示数的范围为0.12～$0.58\\,\\mathrm{A}$，当滑动变阻器接入电路的电阻为零时，电流为$0.58\\,\\mathrm{A}$，电阻$R_{X}$的两端电压为电源电压，结合电阻$R_{X}$的近似阻值和电源电压为$1.5\\,\\mathrm{V}$的整数倍可确定此时电阻$R_{X}$的两端电压．\n（3）根据电流表示数的范围为0.12～$0.58\\,\\mathrm{A}$，可见当滑动变阻器滑片滑到电阻最大位置时，电阻$R_{X}$与滑动变阻器串联，滑动变阻器接入电路的电阻为$20\\,\\mathrm{\\Omega }$，电流为$0.12\\,\\mathrm{A}$；求出滑动变阻器两端电压，电源电压为$1.5\\,\\mathrm{V}$的整数倍，就可知电阻$R_{X}$两端电压．然后求出电阻．\n解答：解：（1）由两表示数可知，此时电流为$0.5\\,\\mathrm{A}$，电压为$2.4\\,\\mathrm{V}$，电阻为；$R_{2}=$[图]$=$[图]$=4.8\\,\\mathrm{\\Omega }$．\n（2）当滑动变阻器接入电路的电阻为零时，电流为$0.58\\,\\mathrm{A}$，电阻$R_{X}$的阻值在$5\\,\\mathrm{\\Omega }$左右，电源电压为：\n$U=I_{1}R_{X}=0.58\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=2.9\\,\\mathrm{V}$，电源电压为$1.5\\,\\mathrm{V}$的整数倍，可见电源电压为$3\\,\\mathrm{V}$．此时电压表为：$3\\,\\mathrm{V}$．\n$R_{1}=$[图]$=$[图]$=5.2\\,\\mathrm{\\Omega }$．\n（3）当滑动变阻器滑片滑到电阻最大位置时，电阻$R_{X}$与滑动变阻器串联，滑动变阻器接入电路的电阻为$20\\,\\mathrm{\\Omega }$，电流为$0.12\\,\\mathrm{A}$，滑动变阻器两端电压为：U′$=0.12\\,\\mathrm{A}\\times 20\\,\\mathrm{\\Omega }=2.4\\,\\mathrm{V}$，电阻$R_{X}$两端电压为：[图]$=U-U$′$=3\\,\\mathrm{V}-2.6\\,\\mathrm{V}=0.4\\,\\mathrm{V}$．\n$R_{3}=$[图]$=$[图]$=5\\,\\mathrm{\\Omega }$．\n所以，电阻$R_{X}$的阻值：$R_{X}=$[图]$=5\\,\\mathrm{\\Omega }$．\n故答案为：\n物理量\n实验序号 | 电压\n（伏） | 电流\n（安） | 电阻\n（欧） | 电阻平均值\n（欧） | \n1 | 0.6 | | 5.0 | 5.0 | \n2 | 2.4 | 0.5 | 4.8 | \n3 | 3.0 | | 5.2 | \n点评：本题先根据电流的变化范围判断电路的连接情况，然后根据串联电路电压和电流规律求出电压和电阻．本题根据电流的变化范围判断电路的连接，了解电源电压为1.5伏的整数倍是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_ST/images0.png",
+      "local": "images/03/03c0a2b4b661f377a216ad116c4e905d63f50344.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/0.png",
+      "local": "images/34/34047ac82fc689d08dc17a9b26d37db145282d22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/1.png",
+      "local": "images/a3/a33cc1b1ceac285302ea92be238b96e987bc6a1b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/2.png",
+      "local": "images/09/091c74ab35fe0bd4e1bec7eea58d12fa4dfe3486.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/3.png",
+      "local": "images/af/affad6a4fa70d790ccd395f15974d8c773fd621c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/4.png",
+      "local": "images/d0/d08a2d818d31fbe8c94ea2d8e726cd600e1bfb3b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/5.png",
+      "local": "images/24/240434c833f41915817ec7d02214c8d4fdf7da63.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/6.png",
+      "local": "images/23/23d72cccc45cef41b3bf516a4d242f9d810c4b6e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024140949341997695/SYS201310241409493419976024_DA/7.png",
+      "local": "images/0d/0de5cd340517e325243ee1ab9dd20e0debd8de27.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 45,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_5e853c93eec2e1c145411301cc96fab7",
+  "textHash": "5c6cfea8fa0bb39be6fa",
+  "crawledAt": "2026-12-11T14:01:36.188Z"
+}

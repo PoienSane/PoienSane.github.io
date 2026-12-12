@@ -1,0 +1,69 @@
+{
+  "id": "b23e47ce57c6e38f2f5185f0f64a2963",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6bae0d7cf1.png\">请你任选图中的器材，设计一个实验方案测出小石块或盐水（自配）的密度．要求写出简要的实验过程和密度的计算式．<br>（1）实验过程（也可画图辅助说明）；<br>（2）根据$\\rho =m/V$，所测密度的计算式$\\rho =$________（用测量的物理量符号表示）．</p>",
+  "options": [],
+  "answer": "<em></em>答：（任选其中的一种方法）<br>A．测定小石块的密度：<br>方法1：<br>（1）a．用弹簧测力计测出系细线小石块的重G，算出小石块的质量$m_{\\text{石}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168646.png\">，<br>b．用弹簧测力计测出小石块浸没于水中时受到的拉力F，算出小石块受到的浮力<br>$F_{\\text{浮}}=G-F$，<br>c．根据阿基米德原理，算出小石块的体积 <img src=\"https://thumb.zyjl.cn/pic5/latex/454104.png\">．<br>（2）石块的密度：<img src=\"https://thumb.zyjl.cn/pic5/latex/454105.png\">．<br>方法2：<br>（1）a．用弹簧测力计测出系细线小石块的重G，算出小石块的质量$m_{\\text{石}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/168646.png\">，<br>b．用弹簧测力计测出空小桶的重$\\mathrm{G_{0}}$，把小石块缓慢浸没在装满水的溢水杯中，用小桶收集溢出的水，测出小桶和溢出的水的总重$\\mathrm{G_{1}}$，算出小石块受到的浮力$F_{\\text{浮}}=G_{1}-G_{0}$，<br>c．算出小石块的体积<img src=\"https://thumb.zyjl.cn/pic5/latex/454104.png\">．<br>（2）石块的密度：<img src=\"https://thumb.zyjl.cn/pic5/latex/454106.png\">．<br>B．测定盐水的密度：<br>方法1：<br>（1）a．用弹簧测力计测出小桶的重$\\mathrm{G_{0}}$，在小桶中装满水，测出桶和水的总重$\\mathrm{G_{1}}$，算出水的质量$m_{\\text{水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/454107.png\">，<br>b．将小桶中的水倒出后再装满盐水，测出桶和盐水的总重$\\mathrm{G_{2}}$，算出盐水的质量$m_{\\text{盐水}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/454108.png\">，<br>∵$V_{\\text{水}}=V_{\\text{盐水}}$，<br>∴<img src=\"https://thumb.zyjl.cn/pic5/latex/454109.png\">．<br>（2）盐水的密度：<img src=\"https://thumb.zyjl.cn/pic5/latex/454110.png\">．<br>方法2：<br>（1）a．用弹簧测力计测出系细线小石块的重G，<br>b．在小桶中倒入适量的水，用弹簧测力计测出小石块浸没在水中受到的拉力$\\mathrm{F_{1}}$，<br>则$F_{\\text{浮1}}=G-F_{1}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，<br>c．倒掉小桶中的水，装入适量的盐水，用弹簧测力计测出小石块浸没在盐水中受到的拉力$\\mathrm{F_{2}}$，<br>则$F_{\\text{浮2}}=G-F_{2}=\\rho _{\\text{盐水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，<br>（2）盐水的密度：<img src=\"https://thumb.zyjl.cn/pic5/latex/454111.png\">．<br>分析：（1）测定小石块的密度：<br>用弹簧测力计测量小石块的重力求质量．<br>小石块浸没在水中测量弹簧测力计的拉力，重力$=$浮力+拉力，求浮力，根据阿基米德原理求小石块排开水的体积，即小石块的体积．根据密度公式求密度．<br>称量空小桶的重力，小石块浸没在溢水杯中，溢出的水流入小桶，称量流入的水和小桶的重力，求出排开水的重力，根据浮力$=$排出水的重力，求出浮力，根据阿基米德原理求小石块排开水的体积，即小石块的体积．根据密度公式求密度．<br>（2）测定盐水的密度：<br>采用等体积的方法测量盐水的密度，首先称量空小桶的重力，空小桶中分别装满水和盐水，分别称量重力，根据<img src=\"https://thumb.zyjl.cn/pic5/latex/454109.png\">求盐水的密度．<br>首先测量小石块的重力，分别浸没在水和盐水中，测量拉力，重力$=$浮力+拉力，求浮力，$F_{\\text{浮1}}=G-F_{1}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，$F_{\\text{浮2}}=G-F_{2}=\\rho _{\\text{盐水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，$F_{\\text{浮1}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，$F_{\\text{浮2}}=\\rho _{\\text{盐水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，根据小石块的体积相等，求出盐水的密度．<br>点评：测量固体的密度时，<br>实验中有天平和量筒，分别测量固体的质量和体积．<br>实验中没有天平时，采用弹簧测力计测量重力求质量，或利用漂浮的物体浮力等于重力，再求质量．<br>实验中没有量筒或固体太大时，采用固体浸没在水中，利用阿基米德原理求体积，或利用溢水杯法，溢出水的体积等于固体体积．<br>总之，测量固体的密度时，要直接或间接测量固体的质量和体积，根据密度公式求密度．<br>测量液体的密度时，<br>实验中有天平和量筒，分别测量液体的质量和体积．<br>采用同一容器都装满水和该液体，采用等体积的方法，求液体的密度．<br>采用同一金属块分别浸没在水和该液体中，求浮力，根据排开液体的体积相等，求该液体的密度．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]请你任选图中的器材，设计一个实验方案测出小石块或盐水（自配）的密度．要求写出简要的实验过程和密度的计算式．\n（1）实验过程（也可画图辅助说明）；\n（2）根据$\\rho =m/V$，所测密度的计算式$\\rho =$________（用测量的物理量符号表示）．",
+  "answerText": "答：（任选其中的一种方法）\nA．测定小石块的密度：\n方法1：\n（1）a．用弹簧测力计测出系细线小石块的重G，算出小石块的质量$m_{\\text{石}}=$[图]，\nb．用弹簧测力计测出小石块浸没于水中时受到的拉力F，算出小石块受到的浮力\n$F_{\\text{浮}}=G-F$，\nc．根据阿基米德原理，算出小石块的体积 [图]．\n（2）石块的密度：[图]．\n方法2：\n（1）a．用弹簧测力计测出系细线小石块的重G，算出小石块的质量$m_{\\text{石}}=$[图]，\nb．用弹簧测力计测出空小桶的重$\\mathrm{G_{0}}$，把小石块缓慢浸没在装满水的溢水杯中，用小桶收集溢出的水，测出小桶和溢出的水的总重$\\mathrm{G_{1}}$，算出小石块受到的浮力$F_{\\text{浮}}=G_{1}-G_{0}$，\nc．算出小石块的体积[图]．\n（2）石块的密度：[图]．\nB．测定盐水的密度：\n方法1：\n（1）a．用弹簧测力计测出小桶的重$\\mathrm{G_{0}}$，在小桶中装满水，测出桶和水的总重$\\mathrm{G_{1}}$，算出水的质量$m_{\\text{水}}=$[图]，\nb．将小桶中的水倒出后再装满盐水，测出桶和盐水的总重$\\mathrm{G_{2}}$，算出盐水的质量$m_{\\text{盐水}}=$[图]，\n∵$V_{\\text{水}}=V_{\\text{盐水}}$，\n∴[图]．\n（2）盐水的密度：[图]．\n方法2：\n（1）a．用弹簧测力计测出系细线小石块的重G，\nb．在小桶中倒入适量的水，用弹簧测力计测出小石块浸没在水中受到的拉力$\\mathrm{F_{1}}$，\n则$F_{\\text{浮1}}=G-F_{1}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，\nc．倒掉小桶中的水，装入适量的盐水，用弹簧测力计测出小石块浸没在盐水中受到的拉力$\\mathrm{F_{2}}$，\n则$F_{\\text{浮2}}=G-F_{2}=\\rho _{\\text{盐水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，\n（2）盐水的密度：[图]．\n分析：（1）测定小石块的密度：\n用弹簧测力计测量小石块的重力求质量．\n小石块浸没在水中测量弹簧测力计的拉力，重力$=$浮力+拉力，求浮力，根据阿基米德原理求小石块排开水的体积，即小石块的体积．根据密度公式求密度．\n称量空小桶的重力，小石块浸没在溢水杯中，溢出的水流入小桶，称量流入的水和小桶的重力，求出排开水的重力，根据浮力$=$排出水的重力，求出浮力，根据阿基米德原理求小石块排开水的体积，即小石块的体积．根据密度公式求密度．\n（2）测定盐水的密度：\n采用等体积的方法测量盐水的密度，首先称量空小桶的重力，空小桶中分别装满水和盐水，分别称量重力，根据[图]求盐水的密度．\n首先测量小石块的重力，分别浸没在水和盐水中，测量拉力，重力$=$浮力+拉力，求浮力，$F_{\\text{浮1}}=G-F_{1}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，$F_{\\text{浮2}}=G-F_{2}=\\rho _{\\text{盐水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，$F_{\\text{浮1}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，$F_{\\text{浮2}}=\\rho _{\\text{盐水}}\\,\\mathrm{V}_{\\text{石}}\\,\\mathrm{g}$，根据小石块的体积相等，求出盐水的密度．\n点评：测量固体的密度时，\n实验中有天平和量筒，分别测量固体的质量和体积．\n实验中没有天平时，采用弹簧测力计测量重力求质量，或利用漂浮的物体浮力等于重力，再求质量．\n实验中没有量筒或固体太大时，采用固体浸没在水中，利用阿基米德原理求体积，或利用溢水杯法，溢出水的体积等于固体体积．\n总之，测量固体的密度时，要直接或间接测量固体的质量和体积，根据密度公式求密度．\n测量液体的密度时，\n实验中有天平和量筒，分别测量液体的质量和体积．\n采用同一容器都装满水和该液体，采用等体积的方法，求液体的密度．\n采用同一金属块分别浸没在水和该液体中，求浮力，根据排开液体的体积相等，求该液体的密度．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6bae0d7cf1.png",
+      "local": "images/b5/b5188f5cba3cd82685055d952e03807df068ad70.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/168646.png",
+      "local": "images/da/dae1acbb8ca9cd0c1886c4829707955fbbea16e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454104.png",
+      "local": "images/d7/d75ba9b7acc5cc5adb285b7e5ed55ba76c3c4a03.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454105.png",
+      "local": "images/3c/3cfcaf460d4c886e0a91d1332b9121c7562ac33f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454106.png",
+      "local": "images/08/0883642cc511207c03eb17a720b3c940f5afe56d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454107.png",
+      "local": "images/e6/e67c0d2123b80b39b323f5c631aba6d744fc5057.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454108.png",
+      "local": "images/0d/0df8777bd27ac5d2eadf9f3968070a95599ddbdf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454109.png",
+      "local": "images/e2/e2b178a94e74b4d83dfd01d4aae144aa2d471f5a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454110.png",
+      "local": "images/39/395514e6c7ca5409e4fdfc84caa617d9d16be9af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/454111.png",
+      "local": "images/cd/cd6a7c176245e2bdf1373ae3b55a9f59db96c612.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b23e47ce57c6e38f2f5185f0f64a2963",
+  "textHash": "03da1c16499a86524fc6",
+  "crawledAt": "2026-12-11T14:10:28.127Z"
+}

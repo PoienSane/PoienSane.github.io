@@ -1,0 +1,45 @@
+{
+  "id": "fa13f3e39a6eb0d13026dd60706bdee4",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>亮亮设计了一个用电压表的示数变化反映环境温度变化的电路．其电路原理图如图（a）所示．其中，电源两端电压 $U=4\\,\\mathrm{V}$（恒定不变）．<img src=\"https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_ST/SYS201904141935112949559270_ST.001.png\" width=\"19\" height=\"19\" class=\"math-img\">是电压表．量程为 0～$3\\,\\mathrm{V}$，R0是定值电阻，$R0=300\\,\\mathrm{\\Omega }$，R1是热敏电阻，其电阻随环境温度变化的关系如图（b）所示．闭合开关S后．求：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_ST/SYS201904141935112949559270_ST.002.png\" width=\"383\" height=\"144\"></p><p>①当环境温度为$40^\\circ\\mathrm{C}$时，热敏电阻R1的阻值是多少？</p><p>②当环境温度为$40^\\circ\\mathrm{C}$时，电压表的示数是多少？</p><p>③电压表两端电压不能超过其最大测量值，则此电路所允许的最高环境温度是多少？</p>",
+  "options": [],
+  "answer": "①当环境温度为$40^\\circ\\mathrm{C}$时，热敏电阻R1的阻值是$200\\,\\mathrm{\\Omega }$；②当环境温度为$40^\\circ\\mathrm{C}$时，电压表的示数是$2.4\\,\\mathrm{V}$；③电压表两端电压不能超过其最大测量值，则此电路所允许的最高环境温度是$80^\\circ\\mathrm{C}$．",
+  "analysis": "【解析】</p><p>试题（1）根据图b可读出环境温度为$40^\\circ\\mathrm{C}$时对应的R1的阻值为$200\\,\\mathrm{\\Omega }$；（2）环境温度为$40^\\circ\\mathrm{C}$时，根据电阻的串联特点可知：$R_{\\text{总}}=R0+R1=300\\,\\mathrm{\\Omega }+200\\,\\mathrm{\\Omega }=500\\,\\mathrm{\\Omega }$，则, $I=U/R_{\\text{总}}=4\\,\\mathrm{V}/500\\,\\mathrm{\\Omega }=0$．$008\\,\\mathrm{A}$，由欧姆定律得：R0两端的电压$U0=IR0=0$．$008\\,\\mathrm{A}\\times 300\\,\\mathrm{\\Omega }=2$．$4\\,\\mathrm{V}$；（3）由题意可知电压表示数允许最大值为$3\\,\\mathrm{V}$，且此时电路能够测量的温度最高；故此时电路中的电流为：<img src=\"https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_DA/SYS201904141935112949559270_DA.001.png\" width=\"148\" height=\"39\" class=\"math-img\">，串联电路两端的电压等于各部分电路两端的电压之和，故U1′$=U-U0$′$=4\\,\\mathrm{V}-3\\,\\mathrm{V}=1\\,\\mathrm{V}$，由欧姆定律得：此时热敏电阻的阻值<img src=\"https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_DA/SYS201904141935112949559270_DA.002.png\" width=\"153\" height=\"38\" class=\"math-img\">，根据图b可查得热敏电阻的阻值为$100\\,\\mathrm{\\Omega }$时对应温度为$80^\\circ\\mathrm{C}$，即最高温度为$80^\\circ\\mathrm{C}$。</p>",
+  "answerIsImage": false,
+  "stemText": "亮亮设计了一个用电压表的示数变化反映环境温度变化的电路．其电路原理图如图（a）所示．其中，电源两端电压 $U=4\\,\\mathrm{V}$（恒定不变）．[图]是电压表．量程为 0～$3\\,\\mathrm{V}$，R0是定值电阻，$R0=300\\,\\mathrm{\\Omega }$，R1是热敏电阻，其电阻随环境温度变化的关系如图（b）所示．闭合开关S后．求：\n[图]\n①当环境温度为$40^\\circ\\mathrm{C}$时，热敏电阻R1的阻值是多少？\n②当环境温度为$40^\\circ\\mathrm{C}$时，电压表的示数是多少？\n③电压表两端电压不能超过其最大测量值，则此电路所允许的最高环境温度是多少？",
+  "answerText": "①当环境温度为$40^\\circ\\mathrm{C}$时，热敏电阻R1的阻值是$200\\,\\mathrm{\\Omega }$；②当环境温度为$40^\\circ\\mathrm{C}$时，电压表的示数是$2.4\\,\\mathrm{V}$；③电压表两端电压不能超过其最大测量值，则此电路所允许的最高环境温度是$80^\\circ\\mathrm{C}$． 【解析】\n试题（1）根据图b可读出环境温度为$40^\\circ\\mathrm{C}$时对应的R1的阻值为$200\\,\\mathrm{\\Omega }$；（2）环境温度为$40^\\circ\\mathrm{C}$时，根据电阻的串联特点可知：$R_{\\text{总}}=R0+R1=300\\,\\mathrm{\\Omega }+200\\,\\mathrm{\\Omega }=500\\,\\mathrm{\\Omega }$，则, $I=U/R_{\\text{总}}=4\\,\\mathrm{V}/500\\,\\mathrm{\\Omega }=0$．$008\\,\\mathrm{A}$，由欧姆定律得：R0两端的电压$U0=IR0=0$．$008\\,\\mathrm{A}\\times 300\\,\\mathrm{\\Omega }=2$．$4\\,\\mathrm{V}$；（3）由题意可知电压表示数允许最大值为$3\\,\\mathrm{V}$，且此时电路能够测量的温度最高；故此时电路中的电流为：[图]，串联电路两端的电压等于各部分电路两端的电压之和，故U1′$=U-U0$′$=4\\,\\mathrm{V}-3\\,\\mathrm{V}=1\\,\\mathrm{V}$，由欧姆定律得：此时热敏电阻的阻值[图]，根据图b可查得热敏电阻的阻值为$100\\,\\mathrm{\\Omega }$时对应温度为$80^\\circ\\mathrm{C}$，即最高温度为$80^\\circ\\mathrm{C}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_ST/SYS201904141935112949559270_ST.001.png",
+      "local": "images/5e/5e8af4f812845c1b286981a368549f43960bac6f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_ST/SYS201904141935112949559270_ST.002.png",
+      "local": "images/a0/a04cc0d9bb4c973b20d319463aa7cd7038025039.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_DA/SYS201904141935112949559270_DA.001.png",
+      "local": "images/77/7776ccc6002bb2dbd5a2155f6697d8aebcc023b6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/04/14/19/3dd9541e/SYS201904141935112949559270_DA/SYS201904141935112949559270_DA.002.png",
+      "local": "images/4e/4e66b802f5a0ee6c4d8b94a27ca238f76e21e9e6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 25,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_fa13f3e39a6eb0d13026dd60706bdee4",
+  "textHash": "6616a99291018718f1a1",
+  "crawledAt": "2026-12-12T08:59:54.828Z"
+}

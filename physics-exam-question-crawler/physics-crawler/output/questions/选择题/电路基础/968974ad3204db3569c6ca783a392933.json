@@ -1,0 +1,33 @@
+{
+  "id": "968974ad3204db3569c6ca783a392933",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，A、B间为一串联电路的一部分，R2＝R4,V1、 V2示数分别为90 V、50 V，则A、B间电压为</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831244519361765_ST/SYS201905310831244519361765_ST.001.png\" width=\"154\" height=\"65\"></p><p>A. 110 V B. 140 V C. 130 V D. 无法确定</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>由图知，四个电阻串联，则电路中的电流处处相等，根据欧姆定律表示出电压表V1、V2的示数，即$UV1=U1+U2=IR1+IR2$，$UV2=U2+U3=IR2+IR3$，再根据$R2=R4$得出$IR2=IR4$，进一步求出AB间的电压。</p><p>由图知，四个电阻串联，设电路中的电流为I，则由欧姆定律可得：</p><p>电压表V1示数：</p><p>$UV1=U1+U2=IR1+IR2=90\\,\\mathrm{V}$，----①</p><p>电压表V2示数：</p><p>$UV2=U2+U3=IR2+IR3=50\\,\\mathrm{V}$，-----②</p><p>①+②得：$IR1+IR2+IR2+IR3=90\\,\\mathrm{V}+50\\,\\mathrm{V}=140\\,\\mathrm{V}$，</p><p>由题知，$R2=R4$，则$IR2=IR4$，</p><p>$IR1+IR2+IR2+IR3=IR1+IR2+IR4+IR3=140\\,\\mathrm{V}$，</p><p>即AB间的电压为$140\\,\\mathrm{V}$。</p><p>故选：B。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，A、B间为一串联电路的一部分，R2＝R4,V1、 V2示数分别为90 V、50 V，则A、B间电压为\n[图]\nA. 110 V B. 140 V C. 130 V D. 无法确定",
+  "answerText": "B 【解析】\n由图知，四个电阻串联，则电路中的电流处处相等，根据欧姆定律表示出电压表V1、V2的示数，即$UV1=U1+U2=IR1+IR2$，$UV2=U2+U3=IR2+IR3$，再根据$R2=R4$得出$IR2=IR4$，进一步求出AB间的电压。\n由图知，四个电阻串联，设电路中的电流为I，则由欧姆定律可得：\n电压表V1示数：\n$UV1=U1+U2=IR1+IR2=90\\,\\mathrm{V}$，----①\n电压表V2示数：\n$UV2=U2+U3=IR2+IR3=50\\,\\mathrm{V}$，-----②\n①+②得：$IR1+IR2+IR2+IR3=90\\,\\mathrm{V}+50\\,\\mathrm{V}=140\\,\\mathrm{V}$，\n由题知，$R2=R4$，则$IR2=IR4$，\n$IR1+IR2+IR2+IR3=IR1+IR2+IR4+IR3=140\\,\\mathrm{V}$，\n即AB间的电压为$140\\,\\mathrm{V}$。\n故选：B。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/05/31/08/de2f72c2/SYS201905310831244519361765_ST/SYS201905310831244519361765_ST.001.png",
+      "local": "images/5c/5c44cfca73ab40566f68aeb1662e2a51be2f970d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_968974ad3204db3569c6ca783a392933",
+  "textHash": "178cc1dc4a9f429b4b54",
+  "crawledAt": "2026-12-12T09:54:06.027Z"
+}

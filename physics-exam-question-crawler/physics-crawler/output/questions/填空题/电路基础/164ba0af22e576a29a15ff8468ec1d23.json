@@ -1,0 +1,45 @@
+{
+  "id": "164ba0af22e576a29a15ff8468ec1d23",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一只灯泡额定功率为$10\\,\\mathrm{W}$，电阻为$10\\,\\mathrm{\\Omega }$，则该灯泡的额定电压是<u> </u>，要把该灯接在电压为$12\\,\\mathrm{V}$的电源上使灯能正常发光，需要串联一个<u> </u>欧电阻。</p>",
+  "options": [],
+  "answer": "$10\\,\\mathrm{V}$；2",
+  "analysis": "<p><br>试题分析：根据<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002352158606.png\">得：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023522051093.png\">；<br>把灯接在$12\\,\\mathrm{V}$的电源上时，应串联一个电阻，分去$2\\,\\mathrm{V}$的电压，根据分压公式得：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002352205837.png\">，所以<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002352220550.png\">。</p>",
+  "answerIsImage": false,
+  "stemText": "一只灯泡额定功率为$10\\,\\mathrm{W}$，电阻为$10\\,\\mathrm{\\Omega }$，则该灯泡的额定电压是 ，要把该灯接在电压为$12\\,\\mathrm{V}$的电源上使灯能正常发光，需要串联一个 欧电阻。",
+  "answerText": "$10\\,\\mathrm{V}$；2 \n试题分析：根据[图]得：[图]；\n把灯接在$12\\,\\mathrm{V}$的电源上时，应串联一个电阻，分去$2\\,\\mathrm{V}$的电压，根据分压公式得：[图]，所以[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002352158606.png",
+      "local": "images/a6/a619f81d8e0264899169a8b5ed7f8275cb8bb72a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250023522051093.png",
+      "local": "images/a9/a9f44434d8ad8bd0b35ae2049246bd3c3344ff6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002352205837.png",
+      "local": "images/4b/4b7285ed9bd6f812823e3572c52169865fddfd82.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002352220550.png",
+      "local": "images/49/49678c3669f10c65b5f819e82a2ef201353da018.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_164ba0af22e576a29a15ff8468ec1d23",
+  "textHash": "87f6e67c8e89f081f190",
+  "crawledAt": "2026-12-12T09:36:30.056Z"
+}

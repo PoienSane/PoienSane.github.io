@@ -1,0 +1,33 @@
+{
+  "id": "8d3be3229bbc9dc0addc207cf977fc28",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201210/18/428765c9.png\">（2008?青岛模拟）演绎式探究：<br>（1）自由电子在导体中定向移动形成电流．物理学上把单位时间通过导体横截面积的电荷叫电流．若用字母Q表示电荷，用字母t表示通电时间，则电流的定义式为：I=<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table><table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>．<br>（2）若流过导体的电流为$0.5\\,\\mathrm{A}$，导体中要流过20C的电荷（C为电荷的国际单位库仑），则通电时间为$4040\\,\\mathrm{s}$．<br>（3）若流过导体单位体积的电子个数为n，每个电子所带电荷为e，电子在导体中流动速度为v，导体直径为d，则导体中电流的数学表达式为：I=<table><tbody><tr><td>nπevd2</td></tr><tr><td>4</td></tr></tbody></table><table><tbody><tr><td>nπevd2</td></tr><tr><td>4</td></tr></tbody></table>．</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电流的定义分析答题；<br>（2）由电流定义式的变形公式分析答题；<br>（3）已知电子移动的速度，可以求出电子在时间t内移动的距离；已知导体的直径，可以求出导体的横截面积；已知导体中单位体积内电子个数，可以求出时间t内，通过导体横截面的电荷数；已知通过横截面的电荷数和每个电子的电荷量，可以得到一定时间t通过导体横截面的电荷量；已知电荷量和通电时间，根据电流的定义式可以求出电流的数学表达式．</p><p><em>解答：</em>解：（1）时间t内通过导体横截面的电荷量是Q，<br>根据电流的定义可知，电流I=<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>．<br>（2）∵I=<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>，∴通电时间t=<table><tbody><tr><td>Q</td></tr><tr><td>I</td></tr></tbody></table>$=$<table><tbody><tr><td>20C</td></tr><tr><td>$0.5\\,\\mathrm{A}$</td></tr></tbody></table>$=40\\,\\mathrm{s}$．<br>（3）t时间内电子移动的距离$L=vt$，<br>导体的横截面积$S=\\pi ($<table><tbody><tr><td>d</td></tr><tr><td>2</td></tr></tbody></table>$)2=$<table><tbody><tr><td>$\\pi d2$</td></tr><tr><td>4</td></tr></tbody></table>，<br>t时间内通过导体某一横截面的电子数$N=nSL=$<table><tbody><tr><td>nπvtd2</td></tr><tr><td>4</td></tr></tbody></table>，<br>t时间内通过导体某一横截面的电荷量$Q=Ne=$<table><tbody><tr><td>nπevtd2</td></tr><tr><td>4</td></tr></tbody></table>，<br>通过导体的电流I=<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>$=$<table><tbody><tr><td>nπevd2</td></tr><tr><td>4</td></tr></tbody></table>；<br>故答案为：（1）<table><tbody><tr><td>Q</td></tr><tr><td>t</td></tr></tbody></table>；（2）40；（3）$=$<table><tbody><tr><td>nπevd2</td></tr><tr><td>4</td></tr></tbody></table>．</p><p><em>点评：</em>本题考查了电流的定义式、求通过一定电量所需要的时间、推导导体中电流的微观表达式，最后一问难度较大，解题时，要认真审题，获取必要的信息，然后解题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]（2008?青岛模拟）演绎式探究：\n（1）自由电子在导体中定向移动形成电流．物理学上把单位时间通过导体横截面积的电荷叫电流．若用字母Q表示电荷，用字母t表示通电时间，则电流的定义式为：I=Q | \nt | \nQ | \nt | \n．\n（2）若流过导体的电流为$0.5\\,\\mathrm{A}$，导体中要流过20C的电荷（C为电荷的国际单位库仑），则通电时间为$4040\\,\\mathrm{s}$．\n（3）若流过导体单位体积的电子个数为n，每个电子所带电荷为e，电子在导体中流动速度为v，导体直径为d，则导体中电流的数学表达式为：I=nπevd2 | \n4 | \nnπevd2 | \n4 | \n．",
+  "answerText": "分析：（1）根据电流的定义分析答题；\n（2）由电流定义式的变形公式分析答题；\n（3）已知电子移动的速度，可以求出电子在时间t内移动的距离；已知导体的直径，可以求出导体的横截面积；已知导体中单位体积内电子个数，可以求出时间t内，通过导体横截面的电荷数；已知通过横截面的电荷数和每个电子的电荷量，可以得到一定时间t通过导体横截面的电荷量；已知电荷量和通电时间，根据电流的定义式可以求出电流的数学表达式．\n解答：解：（1）时间t内通过导体横截面的电荷量是Q，\n根据电流的定义可知，电流I=Q | \nt | \n．\n（2）∵I=Q | \nt | \n，∴通电时间t=Q | \nI | \n$=$20C | \n$0.5\\,\\mathrm{A}$ | \n$=40\\,\\mathrm{s}$．\n（3）t时间内电子移动的距离$L=vt$，\n导体的横截面积$S=\\pi ($d | \n2 | \n$)2=$$\\pi d2$ | \n4 | \n，\nt时间内通过导体某一横截面的电子数$N=nSL=$nπvtd2 | \n4 | \n，\nt时间内通过导体某一横截面的电荷量$Q=Ne=$nπevtd2 | \n4 | \n，\n通过导体的电流I=Q | \nt | \n$=$nπevd2 | \n4 | \n；\n故答案为：（1）Q | \nt | \n；（2）40；（3）$=$nπevd2 | \n4 | \n．\n点评：本题考查了电流的定义式、求通过一定电量所需要的时间、推导导体中电流的微观表达式，最后一问难度较大，解题时，要认真审题，获取必要的信息，然后解题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201210/18/428765c9.png",
+      "local": "images/d6/d633293fafa663f21411a5566ca3c4c1e54a73e9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_8d3be3229bbc9dc0addc207cf977fc28",
+  "textHash": "753abface42dd02b26f3",
+  "crawledAt": "2026-12-12T09:15:23.766Z"
+}

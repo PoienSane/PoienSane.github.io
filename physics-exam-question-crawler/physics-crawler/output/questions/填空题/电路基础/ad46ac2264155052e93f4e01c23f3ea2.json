@@ -1,0 +1,73 @@
+{
+  "id": "ad46ac2264155052e93f4e01c23f3ea2",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2008年北京市东城区中考物理二模试卷（解析版）",
+  "year": "2008",
+  "province": "北京",
+  "isZhongkao": true,
+  "isFamous": true,
+  "stem": "如图所示的电路中，已知灯$\\mathrm{L_{1}}$的电阻$\\mathrm{R_{1}}$是电阻$\\mathrm{R_{2}}$的<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_ST/0.png\">（不考虑灯丝电阻随温度的变化）．电源电压保持不变，当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，灯$\\mathrm{L_{1}}$正常发光，电阻$\\mathrm{R_{4}}$消耗的电功率为P；当开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，电阻$\\mathrm{R_{3}}$消耗的电功率为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_ST/1.png\">P，此时电压表的示数变为原来的一半．则灯$\\mathrm{L_{1}}$的额定功率为<u> </u>．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_ST/images2.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>先画出两种情况的等效电路图，根据电压表的示数和欧姆定律得出两电路图中的电流之比，再根据$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$消耗的电功率的关系得出$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$的阻值关系，根据电源的电压不变和欧姆定律求出$\\mathrm{R_{1}}$、$\\mathrm{R_{4}}$之间的关系，最后利用串联电路的电流特点和$\\mathrm{R_{4}}$消耗的电功率求出灯$\\mathrm{L_{1}}$正常发光时的功率即为额定功率．<br><em>解答：</em>解：当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，等效电路图如图甲所示；<br>当开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，等效电路图如图甲所示；<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/images0.png\"><br>∵U：U′$=2$：1，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/1.png\">，<br>∵电阻$\\mathrm{R_{4}}$消耗的电功率为P，电阻$\\mathrm{R_{3}}$消耗的电功率为<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/2.png\">P，<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/4.png\">，即$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/5.png\">$\\mathrm{R_{4}}$，<br>∵电源的电压不变，$2R_{1}=R_{2}$，<br>∴$U=I$（$R_{1}+R_{4}$）$=I$′（$R_{1}+R_{2}+R_{3}$），<br>解得：$R_{1}=1.5R_{4}$，<br>图甲中灯泡正常发光，<br>∴$P_{L}=I^{2}R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/6.png\">$\\times 1.5R_{4}=1.5P$．<br>故答案为：1.5P．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是画出两种情况的等效电路图和利用电压表的示数以及电源电压不变求出电阻之间的关系．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路中，已知灯$\\mathrm{L_{1}}$的电阻$\\mathrm{R_{1}}$是电阻$\\mathrm{R_{2}}$的[图]（不考虑灯丝电阻随温度的变化）．电源电压保持不变，当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，灯$\\mathrm{L_{1}}$正常发光，电阻$\\mathrm{R_{4}}$消耗的电功率为P；当开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，电阻$\\mathrm{R_{3}}$消耗的电功率为[图]P，此时电压表的示数变为原来的一半．则灯$\\mathrm{L_{1}}$的额定功率为 ．\n[图]",
+  "answerText": "分析：先画出两种情况的等效电路图，根据电压表的示数和欧姆定律得出两电路图中的电流之比，再根据$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$消耗的电功率的关系得出$\\mathrm{R_{3}}$、$\\mathrm{R_{4}}$的阻值关系，根据电源的电压不变和欧姆定律求出$\\mathrm{R_{1}}$、$\\mathrm{R_{4}}$之间的关系，最后利用串联电路的电流特点和$\\mathrm{R_{4}}$消耗的电功率求出灯$\\mathrm{L_{1}}$正常发光时的功率即为额定功率．\n解答：解：当开关$\\mathrm{S_{1}}$闭合，$\\mathrm{S_{2}}$断开时，等效电路图如图甲所示；\n当开关$\\mathrm{S_{2}}$闭合，$\\mathrm{S_{1}}$断开时，等效电路图如图甲所示；\n[图]\n∵U：U′$=2$：1，\n∴[图]$=$[图]，\n∵电阻$\\mathrm{R_{4}}$消耗的电功率为P，电阻$\\mathrm{R_{3}}$消耗的电功率为[图]P，\n∴[图]$=$[图]，即$R_{3}=$[图]$\\mathrm{R_{4}}$，\n∵电源的电压不变，$2R_{1}=R_{2}$，\n∴$U=I$（$R_{1}+R_{4}$）$=I$′（$R_{1}+R_{2}+R_{3}$），\n解得：$R_{1}=1.5R_{4}$，\n图甲中灯泡正常发光，\n∴$P_{L}=I^{2}R_{1}=$[图]$\\times 1.5R_{4}=1.5P$．\n故答案为：1.5P．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是画出两种情况的等效电路图和利用电压表的示数以及电源电压不变求出电阻之间的关系．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_ST/0.png",
+      "local": "images/b8/b8f8b31429f510c4be3e31b231f93c17453247bf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_ST/1.png",
+      "local": "images/49/49193fedd320e309fadb8ddf7410460942908216.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_ST/images2.png",
+      "local": "images/5b/5b42663200e626c1ba49b59593cd3f862ee0be78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/images0.png",
+      "local": "images/4d/4d8d74ef0cb83078b2be90cbd32685e1f694c3c4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/0.png",
+      "local": "images/d0/d09b6c4b2f13e9ef3267515313d8ceb39b292f22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/1.png",
+      "local": "images/51/51eeeaa63641ae5f907e11ad36d8ca6ff2c8e3c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/2.png",
+      "local": "images/3e/3e4d46c6820138b943087ee4d285dbb3a3b28589.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/3.png",
+      "local": "images/b2/b2ecbe86c3bce34b23f7a317e57cd09dfb57d8f3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/4.png",
+      "local": "images/4a/4a56b98567ef76d6607a772fa373f10e8daa1ee6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/5.png",
+      "local": "images/84/843cec17f7051d6a0333ea29c00d05736397f5ac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409262889334940/SYS201310240926288933494021_DA/6.png",
+      "local": "images/96/96fb684ba65ac3e61c317bad6f5679d1c157fc1d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 38,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_ad46ac2264155052e93f4e01c23f3ea2",
+  "textHash": "50b86a17c0b0620f10fd",
+  "crawledAt": "2026-12-12T08:46:24.123Z"
+}

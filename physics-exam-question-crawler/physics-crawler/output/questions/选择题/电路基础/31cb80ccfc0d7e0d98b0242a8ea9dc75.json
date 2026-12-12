@@ -1,0 +1,105 @@
+{
+  "id": "31cb80ccfc0d7e0d98b0242a8ea9dc75",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，电源电压不变，电流表的最大量程0－$3\\,\\mathrm{A}$，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”（不考虑温度对灯丝电阻的影响），当开关S闭合．S1、S2断开，滑片P从b端滑到某一位置时，变阻器的电阻减小$6\\,\\mathrm{\\Omega }$，电流表的示数变化$0.1\\,\\mathrm{A}$，灯泡恰好正常发光；保持滑片P位置不变，闭合S1、S2，电流表的示数又变化了$1.5\\,\\mathrm{A}$．在开关S闭合时，下列说法中不正确的是</p></strong><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_ST/SYS201906250809307404165094_ST.001.png\" width=\"234\" height=\"171\"></p><p>A. 当 S1、S2都断开，调节滑片P，电路消耗的总功率最小为$4.8\\,\\mathrm{W}$</p><p>B. 当 S1、S2都断开，调节滑片P，电路消耗的总功率最大为$12\\,\\mathrm{W}$</p><p>C. 当S1、S2都闭合时，调节滑片P，电路消耗的总功率最小为$20\\,\\mathrm{W}$</p><p>D. 当S1、S2都闭合时，调节滑片P，电路消耗的总功率最大为$36\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】</p><p>当开关S闭合，S1、S2 断开，滑片P在b端时，灯泡与滑动变阻器（最大值）串联，电流表测量电路的电流，滑片滑到某一位置时，接入电路的电阻减小，电路如下：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.001.png\" width=\"207\" height=\"180\"></p><p>保持滑片P位置不变，闭合S1、S2，灯泡短路，滑动变阻器与R0并联，电流表测量干路电流，等效电路图如下：</p><p><img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.002.png\" width=\"189\" height=\"168\"></p><p>（1）根据题意知道，在图1中，串联电路中各处的电流相等，且灯泡正常发光，所以，由$P=UI$知道，电路中的电流是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.003.png\" width=\"178\" height=\"38\">，</p><p>由此可知，滑动变阻器接入最大值时，电路的电流是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.004.png\" width=\"259\" height=\"22\"></p><p>故图3中电流表的示数是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.005.png\" width=\"253\" height=\"22\"></p><p>由于灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”，所以，由<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.006.png\" width=\"46\" height=\"36\" class=\"math-img\">知道，灯泡的电阻是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.007.png\" width=\"149\" height=\"36\" class=\"math-img\">，</p><p>由欧姆定律和电阻的串联特点知道：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.008.png\" width=\"271\" height=\"24\">，即滑动变阻器的总电阻是：Rab $=18\\,\\mathrm{\\Omega }$，</p><p>电源的电压是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.009.png\" width=\"385\" height=\"24\"></p><p>由欧姆定律知道，图2中通过滑动变阻器的电流是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.010.png\" width=\"196\" height=\"35\"></p><p>由于并联电路中干路电流等于各支路电流之和，所以，通过R0 的电流是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.011.png\" width=\"206\" height=\"22\">，故R0 的阻值是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.012.png\" width=\"145\" height=\"35\" class=\"math-img\">。</p><p>（2）当开关S闭合，S1、S2 断开时，L与Rab 串联，电路中的电阻最大时，电路消耗的电功率最小，且电路消耗的最小总功率是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.013.png\" width=\"229\" height=\"38\">，故A正确；</p><p>当S1、S2都断开，调节滑片P，灯泡和变阻器串联时，灯泡灯泡正常发光，电路中的最大电流为$0.5\\,\\mathrm{A}$，此时电路的总功率最大，且电路消耗的最大总功率是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.014.png\" width=\"240\" height=\"22\">，故B不正确；</p><p>当三个开关S、S1、S2都闭合时，R0 与变阻器并联，此时电路的总功率是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.015.png\" width=\"95\" height=\"22\" class=\"math-img\">，</p><p>所以，当滑动变阻器接入电路中的电阻最大时，变阻器消耗的功率最小，电路消耗的总功率最小，且电路消耗总功率的最小值是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.016.png\" width=\"268\" height=\"38\">，故C正确；</p><p>根据题意知道，当滑片向左滑动时，电流表示数逐渐变大，由于电流表的量程$0-3\\,\\mathrm{A}$，所以，电路中最大电流是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.017.png\" width=\"62\" height=\"26\" class=\"math-img\">，此时电路的最大功率是：<img src=\"https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.018.png\" width=\"224\" height=\"26\">，故D正确，综上所述，只有B符合题意，故选B。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压不变，电流表的最大量程0－$3\\,\\mathrm{A}$，灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”（不考虑温度对灯丝电阻的影响），当开关S闭合．S1、S2断开，滑片P从b端滑到某一位置时，变阻器的电阻减小$6\\,\\mathrm{\\Omega }$，电流表的示数变化$0.1\\,\\mathrm{A}$，灯泡恰好正常发光；保持滑片P位置不变，闭合S1、S2，电流表的示数又变化了$1.5\\,\\mathrm{A}$．在开关S闭合时，下列说法中不正确的是\n[图]\nA. 当 S1、S2都断开，调节滑片P，电路消耗的总功率最小为$4.8\\,\\mathrm{W}$\nB. 当 S1、S2都断开，调节滑片P，电路消耗的总功率最大为$12\\,\\mathrm{W}$\nC. 当S1、S2都闭合时，调节滑片P，电路消耗的总功率最小为$20\\,\\mathrm{W}$\nD. 当S1、S2都闭合时，调节滑片P，电路消耗的总功率最大为$36\\,\\mathrm{W}$",
+  "answerText": "B 【解析】\n当开关S闭合，S1、S2 断开，滑片P在b端时，灯泡与滑动变阻器（最大值）串联，电流表测量电路的电流，滑片滑到某一位置时，接入电路的电阻减小，电路如下：\n[图]\n保持滑片P位置不变，闭合S1、S2，灯泡短路，滑动变阻器与R0并联，电流表测量干路电流，等效电路图如下：\n[图]\n（1）根据题意知道，在图1中，串联电路中各处的电流相等，且灯泡正常发光，所以，由$P=UI$知道，电路中的电流是：[图]，\n由此可知，滑动变阻器接入最大值时，电路的电流是：[图]\n故图3中电流表的示数是：[图]\n由于灯泡L标有“$6\\,\\mathrm{V}$ $3\\,\\mathrm{W}$”，所以，由[图]知道，灯泡的电阻是：[图]，\n由欧姆定律和电阻的串联特点知道：[图]，即滑动变阻器的总电阻是：Rab $=18\\,\\mathrm{\\Omega }$，\n电源的电压是：[图]\n由欧姆定律知道，图2中通过滑动变阻器的电流是：[图]\n由于并联电路中干路电流等于各支路电流之和，所以，通过R0 的电流是：[图]，故R0 的阻值是：[图]。\n（2）当开关S闭合，S1、S2 断开时，L与Rab 串联，电路中的电阻最大时，电路消耗的电功率最小，且电路消耗的最小总功率是：[图]，故A正确；\n当S1、S2都断开，调节滑片P，灯泡和变阻器串联时，灯泡灯泡正常发光，电路中的最大电流为$0.5\\,\\mathrm{A}$，此时电路的总功率最大，且电路消耗的最大总功率是：[图]，故B不正确；\n当三个开关S、S1、S2都闭合时，R0 与变阻器并联，此时电路的总功率是：[图]，\n所以，当滑动变阻器接入电路中的电阻最大时，变阻器消耗的功率最小，电路消耗的总功率最小，且电路消耗总功率的最小值是：[图]，故C正确；\n根据题意知道，当滑片向左滑动时，电流表示数逐渐变大，由于电流表的量程$0-3\\,\\mathrm{A}$，所以，电路中最大电流是：[图]，此时电路的最大功率是：[图]，故D正确，综上所述，只有B符合题意，故选B。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_ST/SYS201906250809307404165094_ST.001.png",
+      "local": "images/b3/b39286587e7b9906b00d09641e79940c3d49e7d3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.001.png",
+      "local": "images/19/19bdb8326423e35ae89c2942c5f06a78a03abb04.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.002.png",
+      "local": "images/00/00bc535137076be0e636f23ae6b6686ef33989bb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.003.png",
+      "local": "images/2e/2e0675a9f136760cf60bedbf536a000e0f6464ff.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.004.png",
+      "local": "images/ae/ae9555e110d8265a10a99921ab2ba1f2e2c8b576.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.005.png",
+      "local": "images/49/49e67a997ecfd3103c84ab414045be56e116bef0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.006.png",
+      "local": "images/13/13da98c570dceebfdb5ab999861f9756c0cb2dc5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.007.png",
+      "local": "images/c1/c118cb944dcfefd3ed052800bc04b9833e8534d9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.008.png",
+      "local": "images/38/38a1a8d7f3f4feab0270c1acf98f0d0843ffc7e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.009.png",
+      "local": "images/d3/d3bdd83b0833562abab0f3e258caae83a178bbac.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.010.png",
+      "local": "images/e7/e7944ee82c67879c148b24866d890f7a32b60813.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.011.png",
+      "local": "images/fa/fa85992430c3f537442819d74b249c289f135a88.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.012.png",
+      "local": "images/01/01dc174a7a5410bb20151d680bc5d634d547415e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.013.png",
+      "local": "images/24/24dd5ae2cd1a12407c0c2ffe7f6cace0a19d3c2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.014.png",
+      "local": "images/05/05eb692a32386dfe94bcde8f59b526e885969bf6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.015.png",
+      "local": "images/87/87b70bd7f17d1ecf5bc47d3462f779d26555570c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.016.png",
+      "local": "images/e1/e18a91c1fbea3920cd1906150f96ea173c5c8b77.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.017.png",
+      "local": "images/9d/9de80bdc15a98a7f5369749418b2102c04d6ed93.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2019/06/25/08/c2a1ffb1/SYS201906250809307404165094_DA/SYS201906250809307404165094_DA.018.png",
+      "local": "images/2f/2f577d986e060d5a87a0f12b581837b43a94b526.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 16,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_31cb80ccfc0d7e0d98b0242a8ea9dc75",
+  "textHash": "fee7e9d86a865f61d563",
+  "crawledAt": "2026-12-12T09:22:58.413Z"
+}

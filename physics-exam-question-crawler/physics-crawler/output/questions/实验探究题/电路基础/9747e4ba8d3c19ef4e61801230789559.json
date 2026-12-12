@@ -1,0 +1,37 @@
+{
+  "id": "9747e4ba8d3c19ef4e61801230789559",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2006年甘肃省兰州市中考物理试卷（解析版）",
+  "year": "2006",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "根据以下要求，设计电路，用笔代线在图中画出相应的实物连接图．（导线不能交叉）要求：<br>（1）只闭合$\\mathrm{S_{1}}$时，红灯发光，绿灯不发光<br>（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，两灯都发光<br>（3）只闭合$\\mathrm{S_{2}}$时，两灯均不发光．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369024_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>只闭合$\\mathrm{S_{1}}$时，红灯发光，绿灯不发光，说明$\\mathrm{S_{1}}$控制红灯，两灯并联；$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，两灯都发光说明$\\mathrm{S_{2}}$控制绿灯；只闭合$\\mathrm{S_{2}}$时，两灯均不发光，说明$\\mathrm{S_{2}}$在支路控制绿灯，$\\mathrm{S_{1}}$在干路控制整个电路．<br><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369024_DA/images0.png\">解：设计电路如图所示：从正极开始连接，经$\\mathrm{S_{1}}$后分支，一支经红灯回到负极，另一支经$\\mathrm{S_{2}}$、绿灯回到负极．<br><em>点评：</em>本题考查了根据条件设计电路，设计电路时一般可以从以下几个方面考虑：首先判断用电器的连接方式，根据用电器是否同时工作基本上可以确定连接方式，其次根据开关在电路中的作用确定开关的位置，最后补全电源和导线完成一个完整的电路．用电器如果可以不同时工作，电路大多数为并联．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "根据以下要求，设计电路，用笔代线在图中画出相应的实物连接图．（导线不能交叉）要求：\n（1）只闭合$\\mathrm{S_{1}}$时，红灯发光，绿灯不发光\n（2）$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，两灯都发光\n（3）只闭合$\\mathrm{S_{2}}$时，两灯均不发光．\n[图]",
+  "answerText": "分析：只闭合$\\mathrm{S_{1}}$时，红灯发光，绿灯不发光，说明$\\mathrm{S_{1}}$控制红灯，两灯并联；$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，两灯都发光说明$\\mathrm{S_{2}}$控制绿灯；只闭合$\\mathrm{S_{2}}$时，两灯均不发光，说明$\\mathrm{S_{2}}$在支路控制绿灯，$\\mathrm{S_{1}}$在干路控制整个电路．\n解答：[图]解：设计电路如图所示：从正极开始连接，经$\\mathrm{S_{1}}$后分支，一支经红灯回到负极，另一支经$\\mathrm{S_{2}}$、绿灯回到负极．\n点评：本题考查了根据条件设计电路，设计电路时一般可以从以下几个方面考虑：首先判断用电器的连接方式，根据用电器是否同时工作基本上可以确定连接方式，其次根据开关在电路中的作用确定开关的位置，最后补全电源和导线完成一个完整的电路．用电器如果可以不同时工作，电路大多数为并联．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369024_ST/images0.png",
+      "local": "images/6d/6da97f00c6057e1f97dfa1d78aa27a65f11112e0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369024_DA/images0.png",
+      "local": "images/bf/bf181e4788c836d6021df30186d236681640b63d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 14,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_9747e4ba8d3c19ef4e61801230789559",
+  "textHash": "9c3af8bf9a862e011154",
+  "crawledAt": "2026-12-12T09:01:11.008Z"
+}

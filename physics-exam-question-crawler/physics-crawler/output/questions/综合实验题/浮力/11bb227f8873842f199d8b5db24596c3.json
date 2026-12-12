@@ -1,0 +1,65 @@
+{
+  "id": "11bb227f8873842f199d8b5db24596c3",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "浮力",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>测量液体密度的仪器叫做密度计．图（a）和图（b）是自制的简易密度计，它是在木棒的一端缠绕一些铜丝做成的，将其放入盛有不同液体的两个烧杯中．<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_ST/SYS201702110116051876494576_ST.001.png\" width=\"122\" height=\"117\"><br>（1）请判断哪杯液体密度大，并说明理由．<br>（2）实验室的密度计的上部是一个用来标刻度的空心圆柱形玻璃管，管下部为一玻璃泡，内装有铅粒．某密度计圆柱形玻璃管长$L=10\\,\\mathrm{cm}$，横截面积$S=2.5\\,\\mathrm{cm}2$ ， 该密度计总质量$m=20\\,\\mathrm{g}$，将它放入水中静止时，水面距玻璃管上端为$4\\,\\mathrm{cm}$；将此密度计放入未知液体中静止时，发现液面距玻璃管上端为$2\\,\\mathrm{cm}$．求这种液体的密度以及密度计玻璃管上能标出的最大刻度值和最小刻度值．（已知水的密度为$1.0\\times 103\\,\\mathrm{kg/m}3$ ， $g=10\\,\\mathrm{N/kg}$）</p>",
+  "options": [],
+  "answer": "<br>（1）</p><p>同一个密度计放在不同液体中都漂浮，则$F_{\\text{浮}}a=F_{\\text{浮}}b=G$，</p><p>由图知密度计排开液体的体积$V_{\\text{排}}a$＞$V_{\\text{排}}b$，根据$F_{\\text{浮}}=\\rho _{\\text{液}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$可知：$\\rho a$＜$\\rho b$．</p><p><br>（2）</p><p>解：密度计的质量$m=20\\,\\mathrm{g}=0.02\\,\\mathrm{kg}$，则$G=mg=0.02\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=0.2\\,\\mathrm{N}$；</p><p>当置于水中时，F浮$1=G=0.2\\,\\mathrm{N}$；，</p><p>由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排可得：</p><p>$V_{\\text{排水}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.001.png\" width=\"27\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.002.png\" width=\"152\" height=\"35\" class=\"math-img\"> $=2\\times 10$﹣$5\\,\\mathrm{m}2$，</p><p>圆柱形玻璃管进入水的体积$V1=S$（h﹣h1）$=2.5\\,\\mathrm{cm}2\\times$（$10\\,\\mathrm{cm}$﹣$4\\,\\mathrm{cm}$）$=15\\,\\mathrm{cm}3=1.5\\times 10$﹣$5\\,\\mathrm{m}3$；</p><p>所以管下部玻璃泡的体积$V0=V$排水﹣$V1=2\\times 10$﹣$5\\,\\mathrm{m}2$﹣$1.5\\times 10$﹣$5\\,\\mathrm{m}2=5\\times 10$﹣$6\\,\\mathrm{m}2$，</p><p>放入未知液体中静止时，圆柱形玻璃管进入液体的体积$V2=S$（h﹣h2）$=2.5\\,\\mathrm{cm}2\\times$（$10\\,\\mathrm{cm}$﹣$2\\,\\mathrm{cm}$）$=20\\,\\mathrm{cm}3=2\\times 10$﹣$5\\,\\mathrm{m}3$；</p><p>则$V_{\\text{排液}}=V0+V2=5\\times 10$﹣$6\\,\\mathrm{m}2+2\\times 10$﹣$5\\,\\mathrm{m}3=2.5\\times 10$﹣$5\\,\\mathrm{m}3$；</p><p>由于密度计都是处于漂浮状态，则F浮$2=G=0.2\\,\\mathrm{N}$；，</p><p>由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排可得：</p><p>$\\rho _{\\text{液}}=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.003.png\" width=\"37\" height=\"37\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.004.png\" width=\"137\" height=\"35\" class=\"math-img\"> $=0.8\\times 103\\,\\mathrm{kg/m}3$．</p><p>当密度计上部的圆柱形玻璃管全部露出液面时，所测液体密度值为最大，</p><p>因为$F_{\\text{浮}}=G$，所以，$\\rho$最大$gV0=G$，</p><p>则$\\rho$最大$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.005.png\" width=\"23\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.006.png\" width=\"128\" height=\"35\" class=\"math-img\"> $=4\\times 103\\,\\mathrm{kg/m}3$．</p><p>当密度计上部的圆柱形玻璃管全部浸没液面时，所测液体密度值为最小，</p><p>圆柱形玻璃管的体积$V=Sh=2.5\\,\\mathrm{cm}2\\times 10\\,\\mathrm{cm}=25\\,\\mathrm{cm}3=2.5\\times 10$﹣$5\\,\\mathrm{m}3$；</p><p>V排最大$=V0+V=5\\times 10$﹣$6\\,\\mathrm{m}2+2.5\\times 10$﹣$5\\,\\mathrm{m}3=3\\times 10$﹣$5\\,\\mathrm{m}3$；</p><p>因为$F_{\\text{浮}}=G$，所以，$\\rho$最小g（V0+Sh）$=G$，</p><p>则$\\rho$最小$=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.007.png\" width=\"47\" height=\"35\" class=\"math-img\"> $=$ <img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.008.png\" width=\"128\" height=\"35\" class=\"math-img\"> $\\approx 0.67\\times 103\\,\\mathrm{kg/m}3$．</p><p>答：这种液体的密度为$0.8\\times 103\\,\\mathrm{kg/m}3$；密度计玻璃管上能标出的最大刻度值和最小刻度值分别为$4\\times 103\\,\\mathrm{kg/m}3$、$0.67\\times 103\\,\\mathrm{kg/m}3$．",
+  "analysis": "【解析】①从图可知，密度计放在甲、乙液体中都漂浮，受到的浮力都等于密度计受到的重力，从图可以得出密度计排开液体体积的大小关系，再根据阿基米德原理分析液体的密度大小关系．②求出密度计受到的重力，把密度计放在水里漂浮，利用物体的漂浮条件求受到水的浮力；再利用阿基米德原理求排开水的体积，根据玻璃管上端漏出的长度求出玻璃管浸入水的体积，继而可求出管下部玻璃泡的体积．<br>将此密度计放入未知液体中静止时，根据玻璃管上端漏出的长度和管下部玻璃泡的体积求出排开液体的体积，利用物体的漂浮条件和阿基米德原理即可求出液体密度；<br>当密度计上部的圆柱形玻璃管全部露出液面时，所测液体密度值为最大，再利用物体的漂浮条件和阿基米德原理求解．<br>当密度计上部的圆柱形玻璃管全部浸没液面时，所测液体密度值为最小，再利用物体的漂浮条件和阿基米德原理求解．<br>本题考查了学生对阿基米德原理和物体的漂浮条件的掌握和运用，利用好密度计测液体密度时漂浮（$F_{\\text{浮}}=G$）是本题的关键．<br>【考点精析】通过灵活运用物体的浮沉条件及其应用，掌握物体的浮沉条件：浸没在液体中的物体 F浮＞G 时上浮，F浮 $=$ G 时悬浮，F浮 ＜G 时下沉．物体浮沉条件的应用举例：（1）轮船（2）潜水艇（3）气球（4）飞艇、热气（5）密度计（密度计的刻度是从上到下刻度变大，刻度不均匀，且刻度无单位．）即可以解答此题．</p>",
+  "answerIsImage": false,
+  "stemText": "测量液体密度的仪器叫做密度计．图（a）和图（b）是自制的简易密度计，它是在木棒的一端缠绕一些铜丝做成的，将其放入盛有不同液体的两个烧杯中．\n[图]\n（1）请判断哪杯液体密度大，并说明理由．\n（2）实验室的密度计的上部是一个用来标刻度的空心圆柱形玻璃管，管下部为一玻璃泡，内装有铅粒．某密度计圆柱形玻璃管长$L=10\\,\\mathrm{cm}$，横截面积$S=2.5\\,\\mathrm{cm}2$ ， 该密度计总质量$m=20\\,\\mathrm{g}$，将它放入水中静止时，水面距玻璃管上端为$4\\,\\mathrm{cm}$；将此密度计放入未知液体中静止时，发现液面距玻璃管上端为$2\\,\\mathrm{cm}$．求这种液体的密度以及密度计玻璃管上能标出的最大刻度值和最小刻度值．（已知水的密度为$1.0\\times 103\\,\\mathrm{kg/m}3$ ， $g=10\\,\\mathrm{N/kg}$）",
+  "answerText": "（1）\n同一个密度计放在不同液体中都漂浮，则$F_{\\text{浮}}a=F_{\\text{浮}}b=G$，\n由图知密度计排开液体的体积$V_{\\text{排}}a$＞$V_{\\text{排}}b$，根据$F_{\\text{浮}}=\\rho _{\\text{液}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$可知：$\\rho a$＜$\\rho b$．\n（2）\n解：密度计的质量$m=20\\,\\mathrm{g}=0.02\\,\\mathrm{kg}$，则$G=mg=0.02\\,\\mathrm{kg}\\times 10\\,\\mathrm{N/kg}=0.2\\,\\mathrm{N}$；\n当置于水中时，F浮$1=G=0.2\\,\\mathrm{N}$；，\n由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排可得：\n$V_{\\text{排水}}=$ [图] $=$ [图] $=2\\times 10$﹣$5\\,\\mathrm{m}2$，\n圆柱形玻璃管进入水的体积$V1=S$（h﹣h1）$=2.5\\,\\mathrm{cm}2\\times$（$10\\,\\mathrm{cm}$﹣$4\\,\\mathrm{cm}$）$=15\\,\\mathrm{cm}3=1.5\\times 10$﹣$5\\,\\mathrm{m}3$；\n所以管下部玻璃泡的体积$V0=V$排水﹣$V1=2\\times 10$﹣$5\\,\\mathrm{m}2$﹣$1.5\\times 10$﹣$5\\,\\mathrm{m}2=5\\times 10$﹣$6\\,\\mathrm{m}2$，\n放入未知液体中静止时，圆柱形玻璃管进入液体的体积$V2=S$（h﹣h2）$=2.5\\,\\mathrm{cm}2\\times$（$10\\,\\mathrm{cm}$﹣$2\\,\\mathrm{cm}$）$=20\\,\\mathrm{cm}3=2\\times 10$﹣$5\\,\\mathrm{m}3$；\n则$V_{\\text{排液}}=V0+V2=5\\times 10$﹣$6\\,\\mathrm{m}2+2\\times 10$﹣$5\\,\\mathrm{m}3=2.5\\times 10$﹣$5\\,\\mathrm{m}3$；\n由于密度计都是处于漂浮状态，则F浮$2=G=0.2\\,\\mathrm{N}$；，\n由$F_{\\text{浮}}=\\rho _{\\text{水}}gV$排可得：\n$\\rho _{\\text{液}}=$ [图] $=$ [图] $=0.8\\times 103\\,\\mathrm{kg/m}3$．\n当密度计上部的圆柱形玻璃管全部露出液面时，所测液体密度值为最大，\n因为$F_{\\text{浮}}=G$，所以，$\\rho$最大$gV0=G$，\n则$\\rho$最大$=$ [图] $=$ [图] $=4\\times 103\\,\\mathrm{kg/m}3$．\n当密度计上部的圆柱形玻璃管全部浸没液面时，所测液体密度值为最小，\n圆柱形玻璃管的体积$V=Sh=2.5\\,\\mathrm{cm}2\\times 10\\,\\mathrm{cm}=25\\,\\mathrm{cm}3=2.5\\times 10$﹣$5\\,\\mathrm{m}3$；\nV排最大$=V0+V=5\\times 10$﹣$6\\,\\mathrm{m}2+2.5\\times 10$﹣$5\\,\\mathrm{m}3=3\\times 10$﹣$5\\,\\mathrm{m}3$；\n因为$F_{\\text{浮}}=G$，所以，$\\rho$最小g（V0+Sh）$=G$，\n则$\\rho$最小$=$ [图] $=$ [图] $\\approx 0.67\\times 103\\,\\mathrm{kg/m}3$．\n答：这种液体的密度为$0.8\\times 103\\,\\mathrm{kg/m}3$；密度计玻璃管上能标出的最大刻度值和最小刻度值分别为$4\\times 103\\,\\mathrm{kg/m}3$、$0.67\\times 103\\,\\mathrm{kg/m}3$． 【解析】①从图可知，密度计放在甲、乙液体中都漂浮，受到的浮力都等于密度计受到的重力，从图可以得出密度计排开液体体积的大小关系，再根据阿基米德原理分析液体的密度大小关系．②求出密度计受到的重力，把密度计放在水里漂浮，利用物体的漂浮条件求受到水的浮力；再利用阿基米德原理求排开水的体积，根据玻璃管上端漏出的长度求出玻璃管浸入水的体积，继而可求出管下部玻璃泡的体积．\n将此密度计放入未知液体中静止时，根据玻璃管上端漏出的长度和管下部玻璃泡的体积求出排开液体的体积，利用物体的漂浮条件和阿基米德原理即可求出液体密度；\n当密度计上部的圆柱形玻璃管全部露出液面时，所测液体密度值为最大，再利用物体的漂浮条件和阿基米德原理求解．\n当密度计上部的圆柱形玻璃管全部浸没液面时，所测液体密度值为最小，再利用物体的漂浮条件和阿基米德原理求解．\n本题考查了学生对阿基米德原理和物体的漂浮条件的掌握和运用，利用好密度计测液体密度时漂浮（$F_{\\text{浮}}=G$）是本题的关键．\n【考点精析】通过灵活运用物体的浮沉条件及其应用，掌握物体的浮沉条件：浸没在液体中的物体 F浮＞G 时上浮，F浮 $=$ G 时悬浮，F浮 ＜G 时下沉．物体浮沉条件的应用举例：（1）轮船（2）潜水艇（3）气球（4）飞艇、热气（5）密度计（密度计的刻度是从上到下刻度变大，刻度不均匀，且刻度无单位．）即可以解答此题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_ST/SYS201702110116051876494576_ST.001.png",
+      "local": "images/9a/9a007cb76b8d26fa62780c863f9d4e1818951703.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.001.png",
+      "local": "images/5c/5cd84160e0eb015d8909f26b4c5668a911596e6b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.002.png",
+      "local": "images/09/0977d8e63deeb5da4be5fa7cc7e2ffa278660981.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.003.png",
+      "local": "images/5d/5dae975276c077147ba114d47718d1e832b0e90e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.004.png",
+      "local": "images/9d/9d70e9fbe34147284a02f8886aa30b12204326b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.005.png",
+      "local": "images/bc/bc8cf192e08713ef037b77220102bd39f0e2bbd9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.006.png",
+      "local": "images/ff/ff121dfe69882ced759d008c83afa57b31f252af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.007.png",
+      "local": "images/86/860825fdee5370b49c39ac1c084b1d4afcf8095c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/02/11/01/e143239a/SYS201702110116051876494576_DA/SYS201702110116051876494576_DA.008.png",
+      "local": "images/36/365f043ee22a504a11b5e2ad76d3ac153e12f24e.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 73,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_11bb227f8873842f199d8b5db24596c3",
+  "textHash": "55710b925343e750ede7",
+  "crawledAt": "2026-12-12T09:52:16.680Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "3ceb23fc23dcae68d9aaeb2a5128f7a9",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "质量与密度",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一个质量是540 g、体积为360 $cm^{3}$的空心铝球，其空心部分的体积是________$cm^{3}$．如在空心部分注满水后，总质量为________g．（$\\rho _{\\text{铝}}=2.7\\,\\mathrm{g/cm^{3}}$）</p>",
+  "options": [],
+  "answer": "160 700",
+  "analysis": "分析：我们可以求出质量为$540\\,\\mathrm{g}$的铝的体积，和铝球的体积进行比较，若小于铝球的体积，这个铝球就是空心的，空心部分的体积等于铝球的体积减去质量为$540\\,\\mathrm{g}$铝的体积；<br>用空心部分的体积乘以水的密度就是水的质量，加上铝球的质量就是球的总质量．<br>解答：质量为$540\\,\\mathrm{g}$铝的体积 $V_{\\text{铝}}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/207179.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/182273.png\">$=200\\,\\mathrm{cm^{3}}$＜$360\\,\\mathrm{cm^{3}}$，所以铝球是空心的；<br>空心部分的体积$V_{\\text{空}}=V_{\\text{球}}-V_{\\text{铝}}=360\\,\\mathrm{cm^{3}}-200\\,\\mathrm{cm^{3}}=160\\,\\mathrm{cm^{3}}$；<br>空心部分装满水，水的质量$m_{\\text{水}}=\\rho _{\\text{水}}v_{\\text{空}}=1\\,\\mathrm{g/cm^{3}}\\times 160\\,\\mathrm{cm^{3}}=160\\,\\mathrm{g}$；<br>则球的总质量$m_{\\text{总}}=m_{\\text{水}}+m_{\\text{球}}=160\\,\\mathrm{g}+540\\,\\mathrm{g}=700\\,\\mathrm{g}$．<br>故答案为：160；700．<br>点评：本题考查的是小球实心和空心的判断，以及空心部分体积的计算，需要我们能够灵活掌握密度的计算公式．",
+  "answerIsImage": false,
+  "stemText": "有一个质量是540 g、体积为360 $cm^{3}$的空心铝球，其空心部分的体积是________$cm^{3}$．如在空心部分注满水后，总质量为________g．（$\\rho _{\\text{铝}}=2.7\\,\\mathrm{g/cm^{3}}$）",
+  "answerText": "160 700 分析：我们可以求出质量为$540\\,\\mathrm{g}$的铝的体积，和铝球的体积进行比较，若小于铝球的体积，这个铝球就是空心的，空心部分的体积等于铝球的体积减去质量为$540\\,\\mathrm{g}$铝的体积；\n用空心部分的体积乘以水的密度就是水的质量，加上铝球的质量就是球的总质量．\n解答：质量为$540\\,\\mathrm{g}$铝的体积 $V_{\\text{铝}}=$[图]$=$[图]$=200\\,\\mathrm{cm^{3}}$＜$360\\,\\mathrm{cm^{3}}$，所以铝球是空心的；\n空心部分的体积$V_{\\text{空}}=V_{\\text{球}}-V_{\\text{铝}}=360\\,\\mathrm{cm^{3}}-200\\,\\mathrm{cm^{3}}=160\\,\\mathrm{cm^{3}}$；\n空心部分装满水，水的质量$m_{\\text{水}}=\\rho _{\\text{水}}v_{\\text{空}}=1\\,\\mathrm{g/cm^{3}}\\times 160\\,\\mathrm{cm^{3}}=160\\,\\mathrm{g}$；\n则球的总质量$m_{\\text{总}}=m_{\\text{水}}+m_{\\text{球}}=160\\,\\mathrm{g}+540\\,\\mathrm{g}=700\\,\\mathrm{g}$．\n故答案为：160；700．\n点评：本题考查的是小球实心和空心的判断，以及空心部分体积的计算，需要我们能够灵活掌握密度的计算公式．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/207179.png",
+      "local": "images/11/112fd8b5e42f35d63fd73868c80789bdedcc2584.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/182273.png",
+      "local": "images/bc/bc0f5e9160fb3b83b10a503c3f1ffabdb407609f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_3ceb23fc23dcae68d9aaeb2a5128f7a9",
+  "textHash": "8dcb8155e7d7d7a89156",
+  "crawledAt": "2026-12-12T09:38:24.156Z"
+}

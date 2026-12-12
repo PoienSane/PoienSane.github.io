@@ -1,0 +1,33 @@
+{
+  "id": "49834ac83ccab7e7257c1b3b5092bcf3",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示的电路图，开关S接到a时，电压表示数为$9\\,\\mathrm{V}$，开关S接到b时，电压表示数为$4\\,\\mathrm{V}$，下列说法不正确的是（ ） <br><img src=\"https://thumb.zyjl.cn/Upload/2017/02/11/05/a5604aaf/SYS201702110525153376535879_ST/SYS201702110525153376535879_ST.001.png\" width=\"118\" height=\"84\"><br>A.电源电压为$9\\,\\mathrm{V}$<br>B.灯L1两端的电压为$4\\,\\mathrm{V}$<br>C.灯L2两端的电压为$4\\,\\mathrm{V}$<br>D.灯L1和灯L2的总电压为$9\\,\\mathrm{V}$</p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "【解析】解：当开关S接到a时，两灯泡串联，电压表测电源的电压，即电源的电压$U=9\\,\\mathrm{V}$，故AD正确； <br>当开关接到b时，两电阻仍然串联，电压表测L2两端的电压，即灯L2两端的电压$U2=4\\,\\mathrm{V}$，故C正确；<br>∵串联电路的总电压等于各分电阻两端的电压之和，<br>∴灯L1两端的电压$U1=U$﹣$U2=9\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=5\\,\\mathrm{V}$，故B错误．<br>故选B．<br>当开关S接到a时，两灯泡串联，电压表测电源的电压；当开关接到b时，两灯泡仍然串联，电压表测L2两端的电压，根据串联电路的电压特点求出灯L1两端的电压．</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示的电路图，开关S接到a时，电压表示数为$9\\,\\mathrm{V}$，开关S接到b时，电压表示数为$4\\,\\mathrm{V}$，下列说法不正确的是（ ） \n[图]\nA.电源电压为$9\\,\\mathrm{V}$\nB.灯L1两端的电压为$4\\,\\mathrm{V}$\nC.灯L2两端的电压为$4\\,\\mathrm{V}$\nD.灯L1和灯L2的总电压为$9\\,\\mathrm{V}$",
+  "answerText": "B 【解析】解：当开关S接到a时，两灯泡串联，电压表测电源的电压，即电源的电压$U=9\\,\\mathrm{V}$，故AD正确； \n当开关接到b时，两电阻仍然串联，电压表测L2两端的电压，即灯L2两端的电压$U2=4\\,\\mathrm{V}$，故C正确；\n∵串联电路的总电压等于各分电阻两端的电压之和，\n∴灯L1两端的电压$U1=U$﹣$U2=9\\,\\mathrm{V}$﹣$4\\,\\mathrm{V}=5\\,\\mathrm{V}$，故B错误．\n故选B．\n当开关S接到a时，两灯泡串联，电压表测电源的电压；当开关接到b时，两灯泡仍然串联，电压表测L2两端的电压，根据串联电路的电压特点求出灯L1两端的电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/Upload/2017/02/11/05/a5604aaf/SYS201702110525153376535879_ST/SYS201702110525153376535879_ST.001.png",
+      "local": "images/73/73b42cb04f3ea6d935d0abfb1c6f80972cba3726.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_49834ac83ccab7e7257c1b3b5092bcf3",
+  "textHash": "d960ac44743cf3a5225b",
+  "crawledAt": "2026-12-12T09:13:12.266Z"
+}

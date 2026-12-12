@@ -1,0 +1,61 @@
+{
+  "id": "4d0c08384582b21fb26e3addc1b6b614",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图1为一恒温水箱电路结构示意图，包括控制电路和工作电路两部分，控制电路：电源电压恒为$12\\,\\mathrm{V}$，R1为热敏电阻（置于水箱中），阻值随温度变化的关系如图2所示，R0为滑动变阻器，线圈电阻不计，线圈中电流大于$0.2\\,\\mathrm{A}$时衔铁被吸下；工作电路：R2为电热器，上面标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”的字样，L1、L2为红绿指示灯，其额定电压均为$220\\,\\mathrm{V}$，加热时红灯正常发光，绿灯不亮，停止加热时绿灯正常发光，红灯不亮．</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_ST/SYS201712301300001691515869_ST.001.png\" width=\"546\" height=\"267\"></p><p>（1）按要求连接好工作电路；</p><p>（2）为了使水箱内温度保持在$60^\\circ\\mathrm{C}$（水温低于$60^\\circ\\mathrm{C}$时电热器工作，高于$60^\\circ\\mathrm{C}$时停止加热），滑动变阻器接入电路阻值应为多少？</p><p>（3）水箱内装有质量为$6\\,\\mathrm{kg}20^\\circ\\mathrm{C}$的冷水，电热器正常工作$20\\,\\mathrm{min}$后自动停止加热，求电热器的加热效率；</p><p>（4）为了使恒温水箱内设定的温度降低一些，请你想出两种办法？</p>",
+  "options": [],
+  "answer": "（1）如图</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.001.png\" width=\"295\" height=\"253\"></p><p>（2）滑动变阻器接入电路阻值应为$28\\,\\mathrm{\\Omega }$；</p><p>（3）电热器的加热效率为84%；</p><p>（4）方案一：将滑动变阻器R0接入电路的阻值调大一些；</p><p>方案二：换电源，降低电源电压",
+  "analysis": "【解析】</p><p>试题分析：（1）当动触点与上方静触点接触时，电路为绿灯的基本电路；当动触点与下方静触点接触时，电路为R2与红灯的并联电路；如下图所示：</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.001.png\" width=\"295\" height=\"253\"></p><p>（2）根据图2示可知，当温度为$60^\\circ\\mathrm{C}$时，热敏电阻R1的阻值为$32\\,\\mathrm{\\Omega }$；</p><p>由I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.002.png\" width=\"13\" height=\"35\" class=\"math-img\">可知，当电路电流为$0.2\\,\\mathrm{A}$时，控制电路的总电阻：R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.003.png\" width=\"13\" height=\"35\" class=\"math-img\">$=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.004.png\" width=\"37\" height=\"35\" class=\"math-img\">$=60\\,\\mathrm{\\Omega }$；</p><p>因为R1与R0串联，所以R0接入电路的阻值：$R0=R$﹣$R1=60\\,\\mathrm{\\Omega }$﹣$32\\,\\mathrm{\\Omega }=28\\,\\mathrm{\\Omega }$；</p><p>（3）水吸收的热量：$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 6\\,\\mathrm{kg}\\times$（$60^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=1.008\\times 106\\,\\mathrm{J}$；</p><p>电流做的功：$W=Pt=1000\\,\\mathrm{W}\\times 20\\times 60\\,\\mathrm{s}=1.2\\times 106\\,\\mathrm{J}$；</p><p>电热器的加热效率：$\\eta =$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.005.png\" width=\"28\" height=\"41\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.006.png\" width=\"98\" height=\"46\">$\\times 100\\%=84\\%$；</p><p>（4）从图乙可知，要降低恒温箱的设定温度，就要减小热敏电阻R1的阻值；但为了使衔铁吸合工作电流即线圈中的电流仍为$0.2\\,\\mathrm{A}$，根据欧姆定律I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.007.png\" width=\"50\" height=\"41\">可知，应增大滑动变阻器R0接入电路的阻值或减小电源电压．</p><p>故方案一：将滑动变阻器R0接入电路的阻值调大一些；</p><p>方案二：换电源，降低电源电压．</p>",
+  "answerIsImage": false,
+  "stemText": "如图1为一恒温水箱电路结构示意图，包括控制电路和工作电路两部分，控制电路：电源电压恒为$12\\,\\mathrm{V}$，R1为热敏电阻（置于水箱中），阻值随温度变化的关系如图2所示，R0为滑动变阻器，线圈电阻不计，线圈中电流大于$0.2\\,\\mathrm{A}$时衔铁被吸下；工作电路：R2为电热器，上面标有“$220\\,\\mathrm{V}$ $1000\\,\\mathrm{W}$”的字样，L1、L2为红绿指示灯，其额定电压均为$220\\,\\mathrm{V}$，加热时红灯正常发光，绿灯不亮，停止加热时绿灯正常发光，红灯不亮．\n[图]\n（1）按要求连接好工作电路；\n（2）为了使水箱内温度保持在$60^\\circ\\mathrm{C}$（水温低于$60^\\circ\\mathrm{C}$时电热器工作，高于$60^\\circ\\mathrm{C}$时停止加热），滑动变阻器接入电路阻值应为多少？\n（3）水箱内装有质量为$6\\,\\mathrm{kg}20^\\circ\\mathrm{C}$的冷水，电热器正常工作$20\\,\\mathrm{min}$后自动停止加热，求电热器的加热效率；\n（4）为了使恒温水箱内设定的温度降低一些，请你想出两种办法？",
+  "answerText": "（1）如图\n[图]\n（2）滑动变阻器接入电路阻值应为$28\\,\\mathrm{\\Omega }$；\n（3）电热器的加热效率为84%；\n（4）方案一：将滑动变阻器R0接入电路的阻值调大一些；\n方案二：换电源，降低电源电压 【解析】\n试题分析：（1）当动触点与上方静触点接触时，电路为绿灯的基本电路；当动触点与下方静触点接触时，电路为R2与红灯的并联电路；如下图所示：\n[图]\n（2）根据图2示可知，当温度为$60^\\circ\\mathrm{C}$时，热敏电阻R1的阻值为$32\\,\\mathrm{\\Omega }$；\n由I=[图]可知，当电路电流为$0.2\\,\\mathrm{A}$时，控制电路的总电阻：R=[图]$=$[图]$=60\\,\\mathrm{\\Omega }$；\n因为R1与R0串联，所以R0接入电路的阻值：$R0=R$﹣$R1=60\\,\\mathrm{\\Omega }$﹣$32\\,\\mathrm{\\Omega }=28\\,\\mathrm{\\Omega }$；\n（3）水吸收的热量：$Q_{\\text{吸}}=cm\\Delta t=4.2\\times 103\\,\\mathrm{J}/$（$kg^\\circ\\mathrm{C}$）$\\times 6\\,\\mathrm{kg}\\times$（$60^\\circ\\mathrm{C}$﹣$20^\\circ\\mathrm{C}$）$=1.008\\times 106\\,\\mathrm{J}$；\n电流做的功：$W=Pt=1000\\,\\mathrm{W}\\times 20\\times 60\\,\\mathrm{s}=1.2\\times 106\\,\\mathrm{J}$；\n电热器的加热效率：$\\eta =$[图]$\\times 100\\%=$[图]$\\times 100\\%=84\\%$；\n（4）从图乙可知，要降低恒温箱的设定温度，就要减小热敏电阻R1的阻值；但为了使衔铁吸合工作电流即线圈中的电流仍为$0.2\\,\\mathrm{A}$，根据欧姆定律I=[图]可知，应增大滑动变阻器R0接入电路的阻值或减小电源电压．\n故方案一：将滑动变阻器R0接入电路的阻值调大一些；\n方案二：换电源，降低电源电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_ST/SYS201712301300001691515869_ST.001.png",
+      "local": "images/fb/fbc4980a2bda05c9d17209c7ead0d95d5d0112e2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.001.png",
+      "local": "images/8a/8aedd0ff7b762b68830bfffee939f64491958c8d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.002.png",
+      "local": "images/2a/2a5dbd7aa52d2ab747b760e315c3c687fbb0eb26.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.003.png",
+      "local": "images/9c/9c2e78d493f384ff59370d1224b0d73e13f33bbd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.004.png",
+      "local": "images/cc/cc339427147d3b1d441d6db718631edf206e69fd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.005.png",
+      "local": "images/d4/d4490fef85e118cc850c3693afe0746a93afe75a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.006.png",
+      "local": "images/c6/c6b762ba4d1f661a85b0348b1a27aa6e8f02a930.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/13/046ce432/SYS201712301300001691515869_DA/SYS201712301300001691515869_DA.007.png",
+      "local": "images/a2/a2b9f5f1c4af065ed52d9d8fabe9c7f5b1a967cc.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 30,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_4d0c08384582b21fb26e3addc1b6b614",
+  "textHash": "c05046844bfc5fe06c27",
+  "crawledAt": "2026-12-11T14:09:47.885Z"
+}

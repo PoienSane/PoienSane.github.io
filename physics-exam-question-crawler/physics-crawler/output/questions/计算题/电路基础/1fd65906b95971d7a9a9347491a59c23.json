@@ -1,0 +1,41 @@
+{
+  "id": "1fd65906b95971d7a9a9347491a59c23",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>把一个电热器把它接在家庭电路上，通过它的电流是$5\\,\\mathrm{A}$，该电热器的电阻是多少？</p>",
+  "options": [],
+  "answer": "解：<br>电热器两端电压为$U=220\\,\\mathrm{V}$，<br>∵I=<img src=\"https://thumb.zyjl.cn/pic5/latex/19029.png\">，<br>∴电热器的电阻为R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/261625.png\">$=44\\,\\mathrm{\\Omega }$．<br>答：电热器的电阻为$44\\,\\mathrm{\\Omega }$．<br>分析：家庭电路两端电压为$220\\,\\mathrm{V}$，已知电热器两端电压和通过的电流，利用R=<img src=\"https://thumb.zyjl.cn/pic5/latex/19283.png\">计算电阻．<br>点评：知道家庭电路电压是解决此题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "把一个电热器把它接在家庭电路上，通过它的电流是$5\\,\\mathrm{A}$，该电热器的电阻是多少？",
+  "answerText": "解：\n电热器两端电压为$U=220\\,\\mathrm{V}$，\n∵I=[图]，\n∴电热器的电阻为R=[图]$=$[图]$=44\\,\\mathrm{\\Omega }$．\n答：电热器的电阻为$44\\,\\mathrm{\\Omega }$．\n分析：家庭电路两端电压为$220\\,\\mathrm{V}$，已知电热器两端电压和通过的电流，利用R=[图]计算电阻．\n点评：知道家庭电路电压是解决此题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19029.png",
+      "local": "images/43/43283bd937cde44b0c86abd9afbb11cec55ac223.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19283.png",
+      "local": "images/05/054995c340b4e0d2aa525dab8e31377c5e469f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/261625.png",
+      "local": "images/41/418dd72cff591dff35a9b2e916af139a9381e792.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 6,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_1fd65906b95971d7a9a9347491a59c23",
+  "textHash": "bad5ada4ce09d3035938",
+  "crawledAt": "2026-12-12T08:51:31.899Z"
+}

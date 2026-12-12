@@ -1,0 +1,77 @@
+{
+  "id": "7058604c991ef3c4491236d014bf3762",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<strong><p>如图所示，灯泡上标有“$9\\,\\mathrm{V}$ $5.4\\,\\mathrm{W}$”的字样（假设灯丝电阻不变），只闭合S1，当滑动变阻器滑动到某处时，电流表A2读数为$0.2\\,\\mathrm{A}$.电压表V读数为$9\\,\\mathrm{V}$；两个开关全部闭合，滑动变阻器滑动到最左端时，灯泡恰好正常发光，电流表A2读数为1.0.A，则</p></strong><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_ST/SYS201912180803585401498355_ST.001.png\" width=\"158\" height=\"108\"></p><p>（1）只闭合S1，电流表A2读数为$0.2\\,\\mathrm{A}$时，滑动变阻器接人电路的电阻值；</p><p>（2）电阻R1的电阻值；</p><p>（3）滑动变阻器从左向右滑动过程中，滑动变阻器的最大功率。</p>",
+  "options": [],
+  "answer": "（1）$30\\,\\mathrm{\\Omega }$（2）$22.5\\,\\mathrm{\\Omega }$（3）$1.35\\,\\mathrm{W}$",
+  "analysis": "【解析】</p><p>（1）由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.001.png\" width=\"87\" height=\"44\">可得，灯泡的电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.002.png\" width=\"160\" height=\"48\">；只闭合S1时，滑动变阻器R与灯泡串联，电流表A2测电路中的电流，电压表测电源两端的电压，由题知，此时电压表V读数为$9\\,\\mathrm{V}$，则电源电压$U=9\\,\\mathrm{V}$；由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.003.png\" width=\"44\" height=\"42\">可得，电流表A2读数为$0.2\\,\\mathrm{A}$时，电路的总电阻：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.004.png\" width=\"151\" height=\"41\">，因串联电路中总电阻等于各分电阻之和，所以，滑动变阻器接入电路的电阻值：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.005.png\" width=\"81\" height=\"24\" class=\"math-img\">$=45\\,\\mathrm{\\Omega }-15\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$；</p><p>（2）两个开关全部闭合，滑动变阻器滑动到最左端时，电阻R1与灯泡并联，电流表A2测干路电流，此时灯泡恰好正常发光，由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.006.png\" width=\"49\" height=\"19\" class=\"math-img\">可得，通过灯泡的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.007.png\" width=\"159\" height=\"45\">，因并联电路中干路电流等于各支路电流之和，所以，通过R1的电流：$I1=I$′-$IL=1.0\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，因并联电路中各支路两端的电压相等，所以，电阻R1的电阻值：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.008.png\" width=\"157\" height=\"45\">；</p><p>（3）滑动变阻器从左向右滑动过程中，电路中的电流：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.009.png\" width=\"83\" height=\"45\">，变阻器的电功率：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.010.png\" width=\"552\" height=\"73\">，当R′$=RL=15\\,\\mathrm{\\Omega }$时，滑动变阻器的电功率最大，则<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.011.png\" width=\"197\" height=\"52\">。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，灯泡上标有“$9\\,\\mathrm{V}$ $5.4\\,\\mathrm{W}$”的字样（假设灯丝电阻不变），只闭合S1，当滑动变阻器滑动到某处时，电流表A2读数为$0.2\\,\\mathrm{A}$.电压表V读数为$9\\,\\mathrm{V}$；两个开关全部闭合，滑动变阻器滑动到最左端时，灯泡恰好正常发光，电流表A2读数为1.0.A，则\n[图]\n（1）只闭合S1，电流表A2读数为$0.2\\,\\mathrm{A}$时，滑动变阻器接人电路的电阻值；\n（2）电阻R1的电阻值；\n（3）滑动变阻器从左向右滑动过程中，滑动变阻器的最大功率。",
+  "answerText": "（1）$30\\,\\mathrm{\\Omega }$（2）$22.5\\,\\mathrm{\\Omega }$（3）$1.35\\,\\mathrm{W}$ 【解析】\n（1）由[图]可得，灯泡的电阻：[图]；只闭合S1时，滑动变阻器R与灯泡串联，电流表A2测电路中的电流，电压表测电源两端的电压，由题知，此时电压表V读数为$9\\,\\mathrm{V}$，则电源电压$U=9\\,\\mathrm{V}$；由[图]可得，电流表A2读数为$0.2\\,\\mathrm{A}$时，电路的总电阻：[图]，因串联电路中总电阻等于各分电阻之和，所以，滑动变阻器接入电路的电阻值：[图]$=45\\,\\mathrm{\\Omega }-15\\,\\mathrm{\\Omega }=30\\,\\mathrm{\\Omega }$；\n（2）两个开关全部闭合，滑动变阻器滑动到最左端时，电阻R1与灯泡并联，电流表A2测干路电流，此时灯泡恰好正常发光，由[图]可得，通过灯泡的电流：[图]，因并联电路中干路电流等于各支路电流之和，所以，通过R1的电流：$I1=I$′-$IL=1.0\\,\\mathrm{A}-0.6\\,\\mathrm{A}=0.4\\,\\mathrm{A}$，因并联电路中各支路两端的电压相等，所以，电阻R1的电阻值：[图]；\n（3）滑动变阻器从左向右滑动过程中，电路中的电流：[图]，变阻器的电功率：[图]，当R′$=RL=15\\,\\mathrm{\\Omega }$时，滑动变阻器的电功率最大，则[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_ST/SYS201912180803585401498355_ST.001.png",
+      "local": "images/00/00e6224289892b243960731c94e6ac21ad64ef96.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.001.png",
+      "local": "images/55/551a4a289117ccb3b720d259b6d941c360ab5401.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.002.png",
+      "local": "images/22/224b9810949f7466e1cabd4102041b48ead64d78.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.003.png",
+      "local": "images/42/42e17c4384e84692aa360ba9fed08a4c557261e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.004.png",
+      "local": "images/6f/6f5dc8fada85ad50551dece3454514c91c8177a5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.005.png",
+      "local": "images/c5/c5f8170f4deacb64b8a0a5c0a467e73861ee14a3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.006.png",
+      "local": "images/9d/9d5ff40984f9f0c1e4debe4fdf580198ac6d10cf.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.007.png",
+      "local": "images/8f/8fe7d8d57783c640981f0e4671c11df6cfe40077.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.008.png",
+      "local": "images/45/45025d19fef1a222131c71a1ec1feb534d5b9e7e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.009.png",
+      "local": "images/bd/bdbb8acb1b3d897d67b686a2f09a459a06604f9b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.010.png",
+      "local": "images/cb/cb2504ab49ccc41dda67643a04771bfa8cb0ea22.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2019/12/18/08/a5539ddd/SYS201912180803585401498355_DA/SYS201912180803585401498355_DA.011.png",
+      "local": "images/f7/f7b21d5e7dfa8c25c9d1a7887b2aeaa12db899b0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 15,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7058604c991ef3c4491236d014bf3762",
+  "textHash": "4c485e5edd6f6ddbf3d6",
+  "crawledAt": "2026-12-12T09:22:11.546Z"
+}

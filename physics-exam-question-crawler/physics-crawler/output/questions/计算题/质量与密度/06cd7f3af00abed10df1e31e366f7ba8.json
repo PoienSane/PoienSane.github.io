@@ -1,0 +1,53 @@
+{
+  "id": "06cd7f3af00abed10df1e31e366f7ba8",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "质量与密度",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "山东省期中题",
+  "year": "",
+  "province": "山东",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>一金属块在空气中受到的重力为$27\\,\\mathrm{N}$，把它全部浸没在水中秤时（金属块未接触底面），弹簧测力计读数为$17\\,\\mathrm{N}$。求（$g=10\\,\\mathrm{N/kg}$）<br>（1）该金属块受到水对它的浮力是多大？<br>（2）该金属块的体积是多大？<br>（3）该金属块的密度是多少？ </p>",
+  "options": [],
+  "answer": "解：<br>（1）金属块所受的浮力：$F_{\\text{浮}}=G$－$F_{\\text{拉}}=27\\,\\mathrm{N}$－$17\\,\\mathrm{N}=10\\,\\mathrm{N}$；<br>（2）根据$F_{\\text{浮}}=\\rho gV_{\\text{排}}$ 得：$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/20120229114802415941.gif\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/201202291148024211273.gif\">$=1\\times 10^{-3}\\,\\mathrm{m^{3}}$ ，金属块的体积为：$V=V_{\\text{排}}=1\\times 10^{-3}\\,\\mathrm{m^{3}}$ <br>（3）根据$G=mg$，得金属块的质量为：m=<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/20120229114802426901.gif\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/201202291148024361049.gif\">$=2.7\\,\\mathrm{kg}$<br>根据$m=\\rho V$，得金属块的密度$\\rho _{\\text{物}}=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/20120229114802441893.gif\">$=$<img src=\"https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/201202291148024461087.gif\">$=2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$。",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "一金属块在空气中受到的重力为$27\\,\\mathrm{N}$，把它全部浸没在水中秤时（金属块未接触底面），弹簧测力计读数为$17\\,\\mathrm{N}$。求（$g=10\\,\\mathrm{N/kg}$）\n（1）该金属块受到水对它的浮力是多大？\n（2）该金属块的体积是多大？\n（3）该金属块的密度是多少？",
+  "answerText": "解：\n（1）金属块所受的浮力：$F_{\\text{浮}}=G$－$F_{\\text{拉}}=27\\,\\mathrm{N}$－$17\\,\\mathrm{N}=10\\,\\mathrm{N}$；\n（2）根据$F_{\\text{浮}}=\\rho gV_{\\text{排}}$ 得：$V_{\\text{排}}=$[图]$=$[图]$=1\\times 10^{-3}\\,\\mathrm{m^{3}}$ ，金属块的体积为：$V=V_{\\text{排}}=1\\times 10^{-3}\\,\\mathrm{m^{3}}$ \n（3）根据$G=mg$，得金属块的质量为：m=[图]$=$[图]$=2.7\\,\\mathrm{kg}$\n根据$m=\\rho V$，得金属块的密度$\\rho _{\\text{物}}=$[图]$=$[图]$=2.7\\times 10^{3}\\,\\mathrm{kg/m^{3}}$。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/20120229114802415941.gif",
+      "local": "images/8c/8cf22aebb4825fd5f90e9e4b6ed26659268585f7.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/201202291148024211273.gif",
+      "local": "images/95/95b4efd91043e42a5bf9936d49cdc035c55786a6.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/20120229114802426901.gif",
+      "local": "images/c8/c8f11b79b300292af87c5e9a78208034c69f7022.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/201202291148024361049.gif",
+      "local": "images/d6/d685e9750f788fdc7179115f5083caf5e1401da5.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/20120229114802441893.gif",
+      "local": "images/c1/c10910cd6c196ab7ac8980fc55eeeb226595b26e.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/upload/papers/c04/20120229/201202291148024461087.gif",
+      "local": "images/06/0607c067b8786e3b92538de49bf16cdd1235d3aa.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 18,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_06cd7f3af00abed10df1e31e366f7ba8",
+  "textHash": "a3b5eefaaaa8a630b7fe",
+  "crawledAt": "2026-12-11T14:02:15.053Z"
+}

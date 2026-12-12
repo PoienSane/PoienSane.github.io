@@ -1,0 +1,57 @@
+{
+  "id": "2b09612b8534ed6dd5ccd328d7fca9fb",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>小聪同学用伏安法测电阻，实验电路图如图甲所示。<br><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_ST/SYS201802240453294287156887_ST.001.jpeg\" width=\"559\" height=\"136\"></p><table><tbody><tr><td><table><tbody><tr><td></td></tr></tbody></table></td></tr></tbody></table><p><br>（1）该实验的原理是。<br>（2）闭合开关S前，滑动变阻器滑片P应置于端（选填“a”或“b”）。<br>（3）假如小聪同学用完好的器材按如图甲所示实验电路图正确连接电路，实验时正确操作，刚一“试触”，就发现电流表的指针迅速摆动到最大刻度，其原因可能是：<br>①；②。<br>（4）小聪同学重新按图甲所示的实验电路图正确连接电路，进行实验，某次实验中电压表示数如图乙所示，电流表示数如图丙所示，被测电阻Rx＝$\\Omega$。<br>（5）若滑动变阻器的最大阻值为R ， 被测电阻的阻值为Rx ， 实验过程中电流表突然烧坏，不能正常使用了，他想出一个方法，应用现有的器材，也能测出电阻Rx的阻值。<br>实验步骤如下：<br>①将滑动变阻器滑到a端，闭合开关S，读出电压表的读数，记为U1<br>② <br>③读出滑动变阻器的最大值R<br>④则被测电阻Rx的阻值为: $Rx=$ （写出表达式）</p>",
+  "options": [],
+  "answer": "<br>（1）R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\"><br>（2）b<br>（3）电源电压过大,选用电流表的量程太小<br>（4）8<br>（5）将滑动变阻器滑到b端,闭合开关S,读出电压表的读数,记为U2,<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.002.png\" width=\"43\" height=\"37\" class=\"math-img\">",
+  "analysis": "【解析】解：（1）根据I=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.003.png\" width=\"10\" height=\"32\" class=\"math-img\">得R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\">，用电压表测灯泡两端的电压，用电流表测出电路中的电流，代入R=<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.001.png\" width=\"10\" height=\"32\" class=\"math-img\">即可；<br>（2）闭合开关S前，滑动变阻器的阻值要移到最大值；<br>（3）“电流表的指针迅速摆动到最大刻度”说明电路中的电流较大，此时电流表的量程太小了；或者电源电压太大造成电路中的电流太大；<br>（4）$Rx=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.004.png\" width=\"62\" height=\"37\" class=\"math-img\">$=8\\,\\mathrm{\\Omega }$;<br>（5）当滑动变阻器的阻值最小时电路中只有未知电阻，电压表测的是电源电压；滑动变阻器的阻值最大时其阻值已知，此时滑动变阻器当作定值电阻使用，当滑动变阻器的阻值最大时，未知电阻和滑动变阻器串联，根据串联分压的规律：<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.005.png\" width=\"50\" height=\"37\" class=\"math-img\">得，<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.006.png\" width=\"77\" height=\"37\" class=\"math-img\">,$Rx=$<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.002.png\" width=\"43\" height=\"37\" class=\"math-img\">。</p>",
+  "answerIsImage": false,
+  "stemText": "小聪同学用伏安法测电阻，实验电路图如图甲所示。\n[图]\n | \n | \n（1）该实验的原理是。\n（2）闭合开关S前，滑动变阻器滑片P应置于端（选填“a”或“b”）。\n（3）假如小聪同学用完好的器材按如图甲所示实验电路图正确连接电路，实验时正确操作，刚一“试触”，就发现电流表的指针迅速摆动到最大刻度，其原因可能是：\n①；②。\n（4）小聪同学重新按图甲所示的实验电路图正确连接电路，进行实验，某次实验中电压表示数如图乙所示，电流表示数如图丙所示，被测电阻Rx＝$\\Omega$。\n（5）若滑动变阻器的最大阻值为R ， 被测电阻的阻值为Rx ， 实验过程中电流表突然烧坏，不能正常使用了，他想出一个方法，应用现有的器材，也能测出电阻Rx的阻值。\n实验步骤如下：\n①将滑动变阻器滑到a端，闭合开关S，读出电压表的读数，记为U1\n② \n③读出滑动变阻器的最大值R\n④则被测电阻Rx的阻值为: $Rx=$ （写出表达式）",
+  "answerText": "（1）R=[图]\n（2）b\n（3）电源电压过大,选用电流表的量程太小\n（4）8\n（5）将滑动变阻器滑到b端,闭合开关S,读出电压表的读数,记为U2,[图] 【解析】解：（1）根据I=[图]得R=[图]，用电压表测灯泡两端的电压，用电流表测出电路中的电流，代入R=[图]即可；\n（2）闭合开关S前，滑动变阻器的阻值要移到最大值；\n（3）“电流表的指针迅速摆动到最大刻度”说明电路中的电流较大，此时电流表的量程太小了；或者电源电压太大造成电路中的电流太大；\n（4）$Rx=$[图]$=8\\,\\mathrm{\\Omega }$;\n（5）当滑动变阻器的阻值最小时电路中只有未知电阻，电压表测的是电源电压；滑动变阻器的阻值最大时其阻值已知，此时滑动变阻器当作定值电阻使用，当滑动变阻器的阻值最大时，未知电阻和滑动变阻器串联，根据串联分压的规律：[图]得，[图],$Rx=$[图]。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_ST/SYS201802240453294287156887_ST.001.jpeg",
+      "local": "images/5c/5c725fdc038596a52592e0c437ef33bcdf75e645.jpeg"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.001.png",
+      "local": "images/fa/fa531a8068be8f4f02cf6d19ea5fa0e239020e85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.002.png",
+      "local": "images/bf/bfc6e14c605f9b606759d0377493234df9744944.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.003.png",
+      "local": "images/69/6946c763a08536121e8e5358e37c4d62823e4be9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.004.png",
+      "local": "images/d3/d366619dd2e30ab75c65d3f3787aeb90bc63abb0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.005.png",
+      "local": "images/7b/7ba456f06332ccd340d702cc4fb814f31ccf793b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2018/02/24/04/86801c41/SYS201802240453294287156887_DA/SYS201802240453294287156887_DA.006.png",
+      "local": "images/24/242021a917f3678b566c52c7e83ca4d823ee9630.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2b09612b8534ed6dd5ccd328d7fca9fb",
+  "textHash": "c27b1deb54f1ec19d503",
+  "crawledAt": "2026-12-11T14:09:09.689Z"
+}

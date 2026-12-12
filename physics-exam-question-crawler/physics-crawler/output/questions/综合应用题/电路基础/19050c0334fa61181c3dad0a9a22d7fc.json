@@ -1,0 +1,33 @@
+{
+  "id": "19050c0334fa61181c3dad0a9a22d7fc",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "8．<img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201506/198/e064282e.png\">如图所示，电源电压为$6\\,\\mathrm{V}$，只闭合S时，R消耗的功率为$3.6\\,\\mathrm{W}$；只闭合$\\mathrm{S_{1}}$时电流表的示数为$\\mathrm{I_{1}}$，$\\mathrm{R_{1}}$消耗的功率为$\\mathrm{P_{1}}$；只闭合$\\mathrm{S_{2}}$时电流表的示数为$\\mathrm{I_{2}}$，$\\mathrm{R_{2}}$消耗的功率为$\\mathrm{P_{2}}$，若$\\mathrm{I_{1}}$：$I_{2}=2$：3、$\\mathrm{P_{1}}$：$P_{2}=8$：9，求：<br>（1）R的阻值；<br>（2）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的比值；<br>（3）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．",
+  "options": [],
+  "answer": "<b>分析</b> （1）只闭合S时，只有R连入电路，则根据P=$\\frac{{U}^{2}}{R}$求出R的阻值；<br>（2）只闭合$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与R串联，只闭合$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$与R串联，根据$P=I^{2}R$表示出出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$消耗的电功率结合$\\mathrm{I_{1}}$：$I_{2}=2$：3、$\\mathrm{P_{1}}$：$P_{2}=8$：9，求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的比值；<br>（3）根据电阻的串联和欧姆定律表示出两种情况下电源的电压，根据电源的电压不变得出等式即可求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．</p><p><b>解答</b> 解：（1）只闭合S时，只有R连入电路，根据P=$\\frac{{U}^{2}}{R}$得：R=$\\frac{{U}^{2}}{P}=\\frac{{（6V）}^{2}}{3.6W}=10\\,\\mathrm{\\Omega }$；<br>（2）只闭合$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$消耗的功率为$P_{1}=I_{1}^{2}R_{1}$，只闭合$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$消耗的功率为$P_{2}=I_{2}^{2}R_{2}$，<br>则$\\frac{{P}_{1}}{{P}_{2}}=\\frac{{I}_{1}^{2}{R}_{1}}{{I}_{2}^{2}{R}_{2}}=$（$\\frac{{I}_{1}}{{I}_{2}}$）$^{2}\\times\\frac{{R}_{1}}{{R}_{2}}$，<br>所以，$\\frac{{R}_{1}}{{R}_{2}}=\\frac{\\frac{{P}_{1}}{{P}_{2}}}{（\\frac{{I}_{1}}{{I}_{2}}）^{2}}=\\frac{\\frac{8}{9}}{{（\\frac{2}{3}）}^{2}}=\\frac{2}{1}$------①；<br>（3）电源的电压不变，则根据欧姆定律得：$R+R_{1}=\\frac{U}{{I}_{1}}$，$R+R_{2}=\\frac{U}{{I}_{2}}$，<br>所以，$\\frac{R+{R}_{1}}{R+{R}_{2}}=\\frac{\\frac{U}{{I}_{1}}}{\\frac{U}{{I}_{2}}}=\\frac{{I}_{2}}{{I}_{1}}=\\frac{3}{2}$，即：$\\frac{{10Ω+R}_{1}}{{10Ω+R}_{2}}=\\frac{3}{2}$-----②<br>由①②解得：$R_{1}=20\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$；<br>答：（1）R的阻值为$10\\,\\mathrm{\\Omega }$；<br>（2）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的比值为2：1；<br>（3）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为$20\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$．</p><p><b>点评</b> 本题考查电流、电压、电阻和电功率的计算，关键是公式及其变形的灵活运用，难点是分析开关断开与闭合时电路的连接情况，本题考查内容较多，且相对较难，是一道难题．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "8．[图]如图所示，电源电压为$6\\,\\mathrm{V}$，只闭合S时，R消耗的功率为$3.6\\,\\mathrm{W}$；只闭合$\\mathrm{S_{1}}$时电流表的示数为$\\mathrm{I_{1}}$，$\\mathrm{R_{1}}$消耗的功率为$\\mathrm{P_{1}}$；只闭合$\\mathrm{S_{2}}$时电流表的示数为$\\mathrm{I_{2}}$，$\\mathrm{R_{2}}$消耗的功率为$\\mathrm{P_{2}}$，若$\\mathrm{I_{1}}$：$I_{2}=2$：3、$\\mathrm{P_{1}}$：$P_{2}=8$：9，求：\n（1）R的阻值；\n（2）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的比值；\n（3）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．",
+  "answerText": "分析 （1）只闭合S时，只有R连入电路，则根据P=$\\frac{{U}^{2}}{R}$求出R的阻值；\n（2）只闭合$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$与R串联，只闭合$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$与R串联，根据$P=I^{2}R$表示出出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$消耗的电功率结合$\\mathrm{I_{1}}$：$I_{2}=2$：3、$\\mathrm{P_{1}}$：$P_{2}=8$：9，求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的比值；\n（3）根据电阻的串联和欧姆定律表示出两种情况下电源的电压，根据电源的电压不变得出等式即可求出$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值．\n解答 解：（1）只闭合S时，只有R连入电路，根据P=$\\frac{{U}^{2}}{R}$得：R=$\\frac{{U}^{2}}{P}=\\frac{{（6V）}^{2}}{3.6W}=10\\,\\mathrm{\\Omega }$；\n（2）只闭合$\\mathrm{S_{1}}$时，$\\mathrm{R_{1}}$消耗的功率为$P_{1}=I_{1}^{2}R_{1}$，只闭合$\\mathrm{S_{2}}$时，$\\mathrm{R_{2}}$消耗的功率为$P_{2}=I_{2}^{2}R_{2}$，\n则$\\frac{{P}_{1}}{{P}_{2}}=\\frac{{I}_{1}^{2}{R}_{1}}{{I}_{2}^{2}{R}_{2}}=$（$\\frac{{I}_{1}}{{I}_{2}}$）$^{2}\\times\\frac{{R}_{1}}{{R}_{2}}$，\n所以，$\\frac{{R}_{1}}{{R}_{2}}=\\frac{\\frac{{P}_{1}}{{P}_{2}}}{（\\frac{{I}_{1}}{{I}_{2}}）^{2}}=\\frac{\\frac{8}{9}}{{（\\frac{2}{3}）}^{2}}=\\frac{2}{1}$------①；\n（3）电源的电压不变，则根据欧姆定律得：$R+R_{1}=\\frac{U}{{I}_{1}}$，$R+R_{2}=\\frac{U}{{I}_{2}}$，\n所以，$\\frac{R+{R}_{1}}{R+{R}_{2}}=\\frac{\\frac{U}{{I}_{1}}}{\\frac{U}{{I}_{2}}}=\\frac{{I}_{2}}{{I}_{1}}=\\frac{3}{2}$，即：$\\frac{{10Ω+R}_{1}}{{10Ω+R}_{2}}=\\frac{3}{2}$-----②\n由①②解得：$R_{1}=20\\,\\mathrm{\\Omega }$，$R_{2}=10\\,\\mathrm{\\Omega }$；\n答：（1）R的阻值为$10\\,\\mathrm{\\Omega }$；\n（2）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的比值为2：1；\n（3）$\\mathrm{R_{1}}$与$\\mathrm{R_{2}}$的阻值分别为$20\\,\\mathrm{\\Omega }$、$10\\,\\mathrm{\\Omega }$．\n点评 本题考查电流、电压、电阻和电功率的计算，关键是公式及其变形的灵活运用，难点是分析开关断开与闭合时电路的连接情况，本题考查内容较多，且相对较难，是一道难题．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201506/198/e064282e.png",
+      "local": "images/87/879e8f991be9c301390423307757c228af212a3d.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 82,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_19050c0334fa61181c3dad0a9a22d7fc",
+  "textHash": "c802536fcdae71d5021c",
+  "crawledAt": "2026-12-11T14:05:57.443Z"
+}

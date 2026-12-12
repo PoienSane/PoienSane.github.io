@@ -1,0 +1,49 @@
+{
+  "id": "7db27511c7b4912ebe965ae278a66e60",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/98/0e7bda09.png\">图所示，电阻$\\mathrm{R_{1}}$标着“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，$\\mathrm{R_{2}}$标着“$5\\,\\mathrm{\\Omega }$ $1.2\\,\\mathrm{A}$”，电流表<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/98/2c2b0dfe.png\">、<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/98/2073b74c.png\">量程均为0～$3\\,\\mathrm{A}$，电压表量程为0～$15\\,\\mathrm{V}$，在a、b之间接入电压可调的电源．闭合开关S后，为保证$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$均不损坏，则允许加的电源电压和通过电流表<img src=\"https://thumb.zyjl.cn/pic3/upload/images/201309/98/20cb6a39.png\">的电流不得超过（ ）</p><p>A．16 V，1 AB．10 V，2.2 AC．6 V，2.2 AD．6 V，1.8 A</p>",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据电流路径分析电路的连接情况，以及电压表和电流表测量的对象，画出等效电路图；<br>（2）保证两个电阻均不损坏，就要求通过它们的电流不能超过各自允许的最大电流；<br>（3）结合欧姆定律和串并联电路电压电流特点进行相关计算，解决问题．</p><p><em>解答：</em><img src=\"https://thumb.zyjl.cn/pic3/upload/images/201107/51/9aca99d0.png\">解：（1）分析电流路径可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测量干路总电流，电流表$\\mathrm{A_{2}}$测量通过$\\mathrm{R_{2}}$的电流，电压表V测量电源电压，等效电路图如图所示；<br>（2）①∵电阻$\\mathrm{R_{1}}$标有“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，$\\mathrm{R_{2}}$标有“$5\\,\\mathrm{\\Omega }$ $1.2\\,\\mathrm{A}$”，I=<table><tbody><tr><td>U</td></tr><tr><td>R</td></tr></tbody></table>，<br>∴电阻$\\mathrm{R_{1}}$两端允许的最大电压为$U_{1}=I_{1}R_{1}=1\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$；<br>电阻$\\mathrm{R_{2}}$两端允许的最大电压为$U_{2}=I_{2}R_{2}=1.2\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；<br>因为并联电路，各支路电压相等，因为$10\\,\\mathrm{V}$＞$6\\,\\mathrm{V}$，<br>因此为了保护电阻$\\mathrm{R_{2}}$，电源电压U不能超过$6\\,\\mathrm{V}$．<br>②此时通过电阻$\\mathrm{R_{1}}$的电流为$I_{1}=$<table><tbody><tr><td>U</td></tr><tr><td>R1</td></tr></tbody></table>$=$<table><tbody><tr><td>$6\\,\\mathrm{V}$</td></tr><tr><td>$10\\,\\mathrm{\\Omega }$</td></tr></tbody></table>$=0.6\\,\\mathrm{A}$，<br>此时通过电阻$\\mathrm{R_{2}}$的电流为$I_{2}=1.2\\,\\mathrm{A}$，<br>电流表$\\mathrm{A_{1}}$测量干路总电流，它的示数为$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+1.2\\,\\mathrm{A}=1.8\\,\\mathrm{A}$．<br>故选D．</p><p><em>点评：</em>关于两电阻串、并联的问题：<br>（1）当串联时，电路中电流不能超过其中任何一个电阻允许通过的最大电流；<br>（2）当并联时，电路两端电压不能超过其中任何一个电阻允许的最大电压．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]图所示，电阻$\\mathrm{R_{1}}$标着“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，$\\mathrm{R_{2}}$标着“$5\\,\\mathrm{\\Omega }$ $1.2\\,\\mathrm{A}$”，电流表[图]、[图]量程均为0～$3\\,\\mathrm{A}$，电压表量程为0～$15\\,\\mathrm{V}$，在a、b之间接入电压可调的电源．闭合开关S后，为保证$\\mathrm{R_{1}}$、$\\mathrm{R_{2}}$均不损坏，则允许加的电源电压和通过电流表[图]的电流不得超过（ ）\nA．16 V，1 AB．10 V，2.2 AC．6 V，2.2 AD．6 V，1.8 A",
+  "answerText": "分析：（1）根据电流路径分析电路的连接情况，以及电压表和电流表测量的对象，画出等效电路图；\n（2）保证两个电阻均不损坏，就要求通过它们的电流不能超过各自允许的最大电流；\n（3）结合欧姆定律和串并联电路电压电流特点进行相关计算，解决问题．\n解答：[图]解：（1）分析电流路径可知，电阻$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$并联，电流表$\\mathrm{A_{1}}$测量干路总电流，电流表$\\mathrm{A_{2}}$测量通过$\\mathrm{R_{2}}$的电流，电压表V测量电源电压，等效电路图如图所示；\n（2）①∵电阻$\\mathrm{R_{1}}$标有“$10\\,\\mathrm{\\Omega }$ $1\\,\\mathrm{A}$”，$\\mathrm{R_{2}}$标有“$5\\,\\mathrm{\\Omega }$ $1.2\\,\\mathrm{A}$”，I=U | \nR | \n，\n∴电阻$\\mathrm{R_{1}}$两端允许的最大电压为$U_{1}=I_{1}R_{1}=1\\,\\mathrm{A}\\times 10\\,\\mathrm{\\Omega }=10\\,\\mathrm{V}$；\n电阻$\\mathrm{R_{2}}$两端允许的最大电压为$U_{2}=I_{2}R_{2}=1.2\\,\\mathrm{A}\\times 5\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$；\n因为并联电路，各支路电压相等，因为$10\\,\\mathrm{V}$＞$6\\,\\mathrm{V}$，\n因此为了保护电阻$\\mathrm{R_{2}}$，电源电压U不能超过$6\\,\\mathrm{V}$．\n②此时通过电阻$\\mathrm{R_{1}}$的电流为$I_{1}=$U | \nR1 | \n$=$$6\\,\\mathrm{V}$ | \n$10\\,\\mathrm{\\Omega }$ | \n$=0.6\\,\\mathrm{A}$，\n此时通过电阻$\\mathrm{R_{2}}$的电流为$I_{2}=1.2\\,\\mathrm{A}$，\n电流表$\\mathrm{A_{1}}$测量干路总电流，它的示数为$I=I_{1}+I_{2}=0.6\\,\\mathrm{A}+1.2\\,\\mathrm{A}=1.8\\,\\mathrm{A}$．\n故选D．\n点评：关于两电阻串、并联的问题：\n（1）当串联时，电路中电流不能超过其中任何一个电阻允许通过的最大电流；\n（2）当并联时，电路两端电压不能超过其中任何一个电阻允许的最大电压．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/98/0e7bda09.png",
+      "local": "images/a8/a82db56964acfb040720ee7bd4f36761d20b22dd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/98/2c2b0dfe.png",
+      "local": "images/73/739fee6236817cc8ff6aff3849e6bdf24fcdf7b3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/98/2073b74c.png",
+      "local": "images/49/49fc279ad2ae414e52865d4d785eac4f2c03ed09.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201309/98/20cb6a39.png",
+      "local": "images/01/01830136dba65a2f0a4961be886f2d6d69c8b667.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/upload/images/201107/51/9aca99d0.png",
+      "local": "images/87/875889adbc053fc0e477f5071901c0b0b6e15919.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_7db27511c7b4912ebe965ae278a66e60",
+  "textHash": "9dfdd8bf3ef0027ced25",
+  "crawledAt": "2026-12-12T09:23:56.368Z"
+}

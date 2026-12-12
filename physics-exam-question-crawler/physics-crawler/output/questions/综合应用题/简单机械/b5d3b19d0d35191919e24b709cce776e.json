@@ -1,0 +1,49 @@
+{
+  "id": "b5d3b19d0d35191919e24b709cce776e",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "简单机械",
+  "tier": "B",
+  "tierDesc": "学校试卷",
+  "source": "2012-2013学年贵州省铜仁地区中坝中学九年级（上）第二次月考物理试卷（解析版）",
+  "year": "2012",
+  "province": "贵州",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图是利用电子秤显示水库水位装置的示意图．该装置主要由不计重力的滑轮C、D，长方体物块A、B以及轻质杠杆MN组成．物块A通过细绳与滑轮C相连，物块B通过细绳与滑轮杠杆相连．杠杆可以绕支点O在竖直平面内转动，杠杆始终在水平位置平衡，且MO：$ON=1$：2．已知物块A的密度为$1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，底面积为$0.04\\,\\mathrm{m^{2}}$，高$1\\,\\mathrm{m}$，物块B的重力为$100\\,\\mathrm{N}$．滑轮与转轴的摩擦、杠杆与轴的摩擦均忽略不计，g取$10\\,\\mathrm{N/kg}$．求：<br>（1）当物块A的顶部刚没入水面时，底部受到水的压强大小；<br>（2）当物块A的顶部刚没入水面时，物块A所受的拉力大小；<br>（3）若水位发生变化，当电子秤的示数为$55\\,\\mathrm{N}$时，求物块A浸入水中的深度．<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>（1）当物块A的顶部刚没入水面时，求出底部所处的深度，利用液体压强公式$p=\\rho gh$求底部受到水的压强；<br>（2）求出物块A的体积（物块A的顶部刚没入水面时排开水的体积），利用阿基米德原理求物块A所受的拉力；<br>（3）①当电子秤的示数为$55\\,\\mathrm{N}$时，求出杠杆N端受到的拉力，知道力臂关系，可求杠杆M端受到的拉力；<br>②由于滑轮组不是由一股绳子缠绕而成，对每一个动滑轮受力分析，利用力的平衡求滑轮组对A的拉力；<br>③A受到的拉力加上浮力等于物体A的重力，据此求A受到的浮力，再根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$求排开水的体积，利用$V_{\\text{排}}=Sh_{\\text{浸}}$求物块A浸入水中的深度．<br><em>解答：</em>解：<br>（1）当物块A的顶部刚没入水面时，底部所处的深度：<br>$h=1\\,\\mathrm{m}$，<br>底部受到水的压强：<br>$p=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1\\,\\mathrm{m}=1\\times 10^{4}\\,\\mathrm{Pa}$．<br>（2）物块A的体积：<br>$V_{A}=0.04\\,\\mathrm{m^{2}}\\times 1\\,\\mathrm{m}=0.04\\,\\mathrm{m^{3}}$，<br>物体A重：<br>$G_{A}=\\rho _{A}\\,\\mathrm{V}_{A}\\,\\mathrm{g}=1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，<br>∵物块A没入水中，<br>∴排开水的体积：<br>$V_{\\text{排}}=V_{A}=0.04\\,\\mathrm{m^{3}}$，<br>物块A所受的浮力：<br>$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=400\\,\\mathrm{N}$；<br>物块A所受的拉力：<br>$F_{\\text{拉}}=G_{A}-F_{\\text{浮}}=600\\,\\mathrm{N}-400\\,\\mathrm{N}=200\\,\\mathrm{N}$；<br>（3）①电子秤的示数$F_{\\text{示}}=G_{B}-F_{N}$，则杠杆N端受到的拉力：<br>$F_{N}=G_{B}-F_{\\text{示}}=100\\,\\mathrm{N}-55\\,\\mathrm{N}=45\\,\\mathrm{N}$，<br>∵杠杆平衡，MO：$ON=1$：2<br>∴$F_{M}\\,\\mathrm{L}_{OM}=F_{N}\\,\\mathrm{L}_{ON}$，<br>∴杠杆M端受到的拉力：<br>$F_{M}=90\\,\\mathrm{N}$；<br>②滑轮与转轴的摩擦、杠杆与轴的摩擦均忽略不计，<br>滑轮D受到向下的拉力：<br>$F_{D}=2\\,\\mathrm{F}_{M}=2\\times 90\\,\\mathrm{N}=180\\,\\mathrm{N}$，<br>滑轮C受到向下的拉力：<br>$F_{C}=2\\,\\mathrm{F}_{D}=2\\times 180\\,\\mathrm{N}=360\\,\\mathrm{N}$，<br>∴滑轮组对A的拉力：<br>$F_{\\text{拉A}}=F_{C}=360\\,\\mathrm{N}$；<br>③∵$F_{\\text{拉A}}+F_{\\text{浮}}=G_{A}$，<br>∴$F_{\\text{浮}}=G_{A}-F_{\\text{拉A}}=\\rho _{A}\\,\\mathrm{V}_{A}\\,\\mathrm{g}-F_{\\text{拉A}}=1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}-360\\,\\mathrm{N}=600\\,\\mathrm{N}-360\\,\\mathrm{N}=240\\,\\mathrm{N}$，<br>∵$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$，<br>∴$V_{\\text{排}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/1.png\">$=0.024\\,\\mathrm{m^{3}}$，<br>∵$V_{\\text{排}}=Sh_{\\text{浸}}$，<br>∴物块A浸入水中的深度：<br>$h_{\\text{浸}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/3.png\">$=0.6\\,\\mathrm{m}$．<br>答：（1）当物块A的顶部刚没入水面时，底部受到水的压强为$1\\times 10^{4}\\,\\mathrm{Pa}$；<br>（2）当物块A的顶部刚没入水面时，物块A所受的拉力为$200\\,\\mathrm{N}$；<br>（3）物块A浸入水中的深度为$0.6\\,\\mathrm{m}$．<br><em>点评：</em>本题为力学综合题，考查了浮力的计算、液体压强的计算、杠杆平衡条件的应用，难点在第三问，注意滑轮组不是由一股绳子缠绕而成，要对每一个动滑轮受力分析，进行计算，易错点！",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图是利用电子秤显示水库水位装置的示意图．该装置主要由不计重力的滑轮C、D，长方体物块A、B以及轻质杠杆MN组成．物块A通过细绳与滑轮C相连，物块B通过细绳与滑轮杠杆相连．杠杆可以绕支点O在竖直平面内转动，杠杆始终在水平位置平衡，且MO：$ON=1$：2．已知物块A的密度为$1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}$，底面积为$0.04\\,\\mathrm{m^{2}}$，高$1\\,\\mathrm{m}$，物块B的重力为$100\\,\\mathrm{N}$．滑轮与转轴的摩擦、杠杆与轴的摩擦均忽略不计，g取$10\\,\\mathrm{N/kg}$．求：\n（1）当物块A的顶部刚没入水面时，底部受到水的压强大小；\n（2）当物块A的顶部刚没入水面时，物块A所受的拉力大小；\n（3）若水位发生变化，当电子秤的示数为$55\\,\\mathrm{N}$时，求物块A浸入水中的深度．\n[图]",
+  "answerText": "分析：（1）当物块A的顶部刚没入水面时，求出底部所处的深度，利用液体压强公式$p=\\rho gh$求底部受到水的压强；\n（2）求出物块A的体积（物块A的顶部刚没入水面时排开水的体积），利用阿基米德原理求物块A所受的拉力；\n（3）①当电子秤的示数为$55\\,\\mathrm{N}$时，求出杠杆N端受到的拉力，知道力臂关系，可求杠杆M端受到的拉力；\n②由于滑轮组不是由一股绳子缠绕而成，对每一个动滑轮受力分析，利用力的平衡求滑轮组对A的拉力；\n③A受到的拉力加上浮力等于物体A的重力，据此求A受到的浮力，再根据阿基米德原理$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$求排开水的体积，利用$V_{\\text{排}}=Sh_{\\text{浸}}$求物块A浸入水中的深度．\n解答：解：\n（1）当物块A的顶部刚没入水面时，底部所处的深度：\n$h=1\\,\\mathrm{m}$，\n底部受到水的压强：\n$p=\\rho gh=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 10\\,\\mathrm{N/kg}\\times 1\\,\\mathrm{m}=1\\times 10^{4}\\,\\mathrm{Pa}$．\n（2）物块A的体积：\n$V_{A}=0.04\\,\\mathrm{m^{2}}\\times 1\\,\\mathrm{m}=0.04\\,\\mathrm{m^{3}}$，\n物体A重：\n$G_{A}=\\rho _{A}\\,\\mathrm{V}_{A}\\,\\mathrm{g}=1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=600\\,\\mathrm{N}$，\n∵物块A没入水中，\n∴排开水的体积：\n$V_{\\text{排}}=V_{A}=0.04\\,\\mathrm{m^{3}}$，\n物块A所受的浮力：\n$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}=1\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}=400\\,\\mathrm{N}$；\n物块A所受的拉力：\n$F_{\\text{拉}}=G_{A}-F_{\\text{浮}}=600\\,\\mathrm{N}-400\\,\\mathrm{N}=200\\,\\mathrm{N}$；\n（3）①电子秤的示数$F_{\\text{示}}=G_{B}-F_{N}$，则杠杆N端受到的拉力：\n$F_{N}=G_{B}-F_{\\text{示}}=100\\,\\mathrm{N}-55\\,\\mathrm{N}=45\\,\\mathrm{N}$，\n∵杠杆平衡，MO：$ON=1$：2\n∴$F_{M}\\,\\mathrm{L}_{OM}=F_{N}\\,\\mathrm{L}_{ON}$，\n∴杠杆M端受到的拉力：\n$F_{M}=90\\,\\mathrm{N}$；\n②滑轮与转轴的摩擦、杠杆与轴的摩擦均忽略不计，\n滑轮D受到向下的拉力：\n$F_{D}=2\\,\\mathrm{F}_{M}=2\\times 90\\,\\mathrm{N}=180\\,\\mathrm{N}$，\n滑轮C受到向下的拉力：\n$F_{C}=2\\,\\mathrm{F}_{D}=2\\times 180\\,\\mathrm{N}=360\\,\\mathrm{N}$，\n∴滑轮组对A的拉力：\n$F_{\\text{拉A}}=F_{C}=360\\,\\mathrm{N}$；\n③∵$F_{\\text{拉A}}+F_{\\text{浮}}=G_{A}$，\n∴$F_{\\text{浮}}=G_{A}-F_{\\text{拉A}}=\\rho _{A}\\,\\mathrm{V}_{A}\\,\\mathrm{g}-F_{\\text{拉A}}=1.5\\times 10^{3}\\,\\mathrm{kg/m^{3}}\\times 0.04\\,\\mathrm{m^{3}}\\times 10\\,\\mathrm{N/kg}-360\\,\\mathrm{N}=600\\,\\mathrm{N}-360\\,\\mathrm{N}=240\\,\\mathrm{N}$，\n∵$F_{\\text{浮}}=\\rho _{\\text{水}}\\,\\mathrm{V}_{\\text{排}}\\,\\mathrm{g}$，\n∴$V_{\\text{排}}=$[图]$=$[图]$=0.024\\,\\mathrm{m^{3}}$，\n∵$V_{\\text{排}}=Sh_{\\text{浸}}$，\n∴物块A浸入水中的深度：\n$h_{\\text{浸}}=$[图]$=$[图]$=0.6\\,\\mathrm{m}$．\n答：（1）当物块A的顶部刚没入水面时，底部受到水的压强为$1\\times 10^{4}\\,\\mathrm{Pa}$；\n（2）当物块A的顶部刚没入水面时，物块A所受的拉力为$200\\,\\mathrm{N}$；\n（3）物块A浸入水中的深度为$0.6\\,\\mathrm{m}$．\n点评：本题为力学综合题，考查了浮力的计算、液体压强的计算、杠杆平衡条件的应用，难点在第三问，注意滑轮组不是由一股绳子缠绕而成，要对每一个动滑轮受力分析，进行计算，易错点！",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_ST/images0.png",
+      "local": "images/f1/f1e206d3edabd12774e15f281fa1f88cd638491b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/0.png",
+      "local": "images/4a/4a308bb9b086651f523ed5f0c7bb2d7ef3747b17.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/1.png",
+      "local": "images/9c/9c915d1facf0fe7bea691931fbd7b985ddd84ac6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/2.png",
+      "local": "images/5d/5d348a1c50df9341868cc5ea4336f0a9c7bbf29e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131104181335276866861/SYS201311041813352768668026_DA/3.png",
+      "local": "images/24/24f2b4555a49f855265ff7250978560384f2d9e8.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 39,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_b5d3b19d0d35191919e24b709cce776e",
+  "textHash": "22e10a9e5fc8c96cfdcf",
+  "crawledAt": "2026-12-12T09:29:21.911Z"
+}

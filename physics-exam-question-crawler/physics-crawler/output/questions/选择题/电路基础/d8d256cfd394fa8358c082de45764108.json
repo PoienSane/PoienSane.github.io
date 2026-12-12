@@ -1,0 +1,37 @@
+{
+  "id": "d8d256cfd394fa8358c082de45764108",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，闭合开关S后，电压表$\\mathrm{V_{1}}$的示数为$6\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数为$2\\,\\mathrm{V}$，则灯$\\mathrm{L_{2}}$两端的电压为（ ）<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500164357910281.png\"><table><tbody><tr><td>A．$6\\,\\mathrm{V}$</td><td>B．$2\\,\\mathrm{V}$</td><td>C．$4\\,\\mathrm{V}$ </td><td>D．无法判断</td></tr></tbody></table></p>",
+  "options": [],
+  "answer": "B",
+  "analysis": "<p><br>试题分析：分析电路时，电流表相当于导线，电压表相当于开路，根据电流的方向分析电路的连接，再判断电流表或电压表测量的物理量，在分析电压表时，先找到电压表的两个节点，然后看电压表在这两个节点之间流过哪些用电器，就是测哪些用电器两端的电压。也可以画出等效电路再分析。如图所示的等效电路图，则可知两电灯串联，$\\mathrm{V_{1}}$测量两灯上的总电压，而$\\mathrm{V_{2}}$测量的为$\\mathrm{L_{2}}$两端的电压，故$\\mathrm{L_{2}}$两端的电压为$2\\,\\mathrm{V}$．故选B．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250016435949171.png\"></p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，闭合开关S后，电压表$\\mathrm{V_{1}}$的示数为$6\\,\\mathrm{V}$，电压表$\\mathrm{V_{2}}$的示数为$2\\,\\mathrm{V}$，则灯$\\mathrm{L_{2}}$两端的电压为（ ）\n[图]A．$6\\,\\mathrm{V}$ | B．$2\\,\\mathrm{V}$ | C．$4\\,\\mathrm{V}$ | D．无法判断 |",
+  "answerText": "B \n试题分析：分析电路时，电流表相当于导线，电压表相当于开路，根据电流的方向分析电路的连接，再判断电流表或电压表测量的物理量，在分析电压表时，先找到电压表的两个节点，然后看电压表在这两个节点之间流过哪些用电器，就是测哪些用电器两端的电压。也可以画出等效电路再分析。如图所示的等效电路图，则可知两电灯串联，$\\mathrm{V_{1}}$测量两灯上的总电压，而$\\mathrm{V_{2}}$测量的为$\\mathrm{L_{2}}$两端的电压，故$\\mathrm{L_{2}}$两端的电压为$2\\,\\mathrm{V}$．故选B．\n[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500164357910281.png",
+      "local": "images/11/11e34107c8becd10f2c90b594252522b1e60c8c2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250016435949171.png",
+      "local": "images/d9/d990f5935bc2d94859a05ed2283298064d4ba122.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 13,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_d8d256cfd394fa8358c082de45764108",
+  "textHash": "bbd359da0ab3433450f4",
+  "crawledAt": "2026-12-12T09:13:45.460Z"
+}

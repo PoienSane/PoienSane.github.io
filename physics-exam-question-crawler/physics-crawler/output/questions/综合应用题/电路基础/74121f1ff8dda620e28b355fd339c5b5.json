@@ -1,0 +1,101 @@
+{
+  "id": "74121f1ff8dda620e28b355fd339c5b5",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2013年浙江省杭州市下城区中考物理二模试卷（解析版）",
+  "year": "2013",
+  "province": "浙江",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图甲所示电路中，电源电压保持不变，初始时滑动变阻器$\\mathrm{R_{1}}$的滑片P在最右端，合上开关后滑片P向左滑动，电压表读数U与x、电流表读数I与x的关系如图乙、丙所示．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_ST/images0.png\"><br>请回答：<br>（1）仔细观察图乙、丙中电压表和电流表的读数，可以判断出当x＜$5\\,\\mathrm{cm}$时，电路中出现了______（选填“短路”或“断路”），电源电压是______V．<br><br>（2）定值电阻$\\mathrm{R_{2}}$的阻值多大？<br>（3）闭合开关，滑动变阻器的滑片P在最左端时，电路消耗的总功率多大？<br>（4）请比较：闭合开关，在滑片P从$x=5\\,\\mathrm{cm}$处向左滑动到$x=10\\,\\mathrm{cm}$处的过程中，滑动变阻器$\\mathrm{R_{1}}$与定值电阻$\\mathrm{R_{2}}$产生的热量哪个多？（请通过计算说明）",
+  "options": [],
+  "answer": "<em>分析：</em>（1）从图象上可以看出断点的位置和电源电压的大小；",
+  "analysis": "（2）从图象上可看出，当电流表读数为$I_{1}=0.15\\,\\mathrm{A}$时，电压表读数为$U_{1}=1.35\\,\\mathrm{V}$，电压表测量滑动变阻器两端的电压，根据串联电路电压特点求出$\\mathrm{R_{2}}$两端的电压，根据欧姆定律求出$\\mathrm{R_{2}}$的阻值；<br>（3）闭合开关，滑动变阻器的滑片P在最左端时，电路为$\\mathrm{R_{2}}$的简单电路，根据P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/0.png\">求出电路消耗的总功率；<br>（4）先计算$x=5\\,\\mathrm{cm}$时和$x=10\\,\\mathrm{cm}$时滑动变阻器接入电路的电阻，根据电阻的串联和欧姆定律表示出电路的电流，利用$P=I^{2}R$表示出滑动变阻器$\\mathrm{R_{1}}$的电功率，利用数学知识判断出最小功率并计算大小；当滑动变阻器接入电路中的电阻最小时电路中的电流最大，根据电阻的串联和欧姆定律求出电流，利用$P=I^{2}R$求出最大功率，然后两者的功率相比较，利用$Q=W=Pt$判断两者产生热量的关系．<br><em>解答：</em>解：（1）根据图象可知：断点位置在x等于$5\\,\\mathrm{cm}$处，电源电压$U_{}$等于$1.50\\,\\mathrm{V}$；<br>（2）当电流表读数为$I_{1}=0.15\\,\\mathrm{A}$时，电压表读数为$U_{1}=1.35\\,\\mathrm{V}$，<br>∵串联电路中总电阻等于各分电阻之和，<br>∴定值电阻$\\mathrm{R_{2}}$两端的电压：<br>$U_{2}=U-U_{1}=1.50\\,\\mathrm{V}-1.35\\,\\mathrm{V}=0.15\\,\\mathrm{V}$，<br>由欧姆定律可得：<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/2.png\">$=1\\,\\mathrm{\\Omega }$；<br>（3）闭合开关，滑动变阻器的滑片P在最左端时，电路为$\\mathrm{R_{2}}$的简单电路，<br>电路的总功率：<br>P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/4.png\">$=2.25\\,\\mathrm{W}$；<br>（4）当$x=5\\,\\mathrm{cm}$时，设滑动变阻器接入电路中的电阻为$\\mathrm{R_{1}}$，则<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/6.png\">$=9\\,\\mathrm{\\Omega }$；<br>当$x=10\\,\\mathrm{cm}$时，设滑动变阻器接入电路中的电阻为$\\mathrm{R_{2}}$，则<br>$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/8.png\">$=4\\,\\mathrm{\\Omega }$；<br>当滑动变阻器接入电路中的电阻为R1时，电路中的电流：<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/9.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/10.png\">，<br>滑动变阻器的电功率：<br>$P_{1}=I^{2}R_{1}=$（<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/11.png\">）$^{2}R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/12.png\">，<br>由数学知识可知，当$R_{1}=1\\,\\mathrm{\\Omega }$，其消耗的电功率最大，且$9\\,\\mathrm{\\Omega }$时消耗的电功率最小，<br>∴$P_{1\\,\\mathrm{min}}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/13.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/14.png\">$=0.2025\\,\\mathrm{W}$，<br>当滑动变阻器接入电路中的电阻为$4\\,\\mathrm{\\Omega }$，电路中的电流最大，定值电阻$\\mathrm{R_{2}}$消耗的电功率最大，<br>此时电路中的电流：<br>$I_{max}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/15.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/16.png\">$=0.3\\,\\mathrm{A}$，<br>∴$P_{2max}=$（$I_{max}$）$^{2}R_{2}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 1\\,\\mathrm{\\Omega }=0.09\\,\\mathrm{W}$，<br>∵$P_{1\\,\\mathrm{min}}$＞$P_{2max}$，<br>∴由$Q=W=Pt$可知，滑动变阻器$\\mathrm{R_{1}}$产生的热量大于定值电阻$\\mathrm{R_{2}}$产生的热量．<br>答：（1）断路；1.50；<br>（2）定值电阻$\\mathrm{R_{2}}$的阻值为$1\\,\\mathrm{\\Omega }$；<br>（3）闭合开关，滑动变阻器的滑片P在最左端时，电路消耗的总功率为$2.25\\,\\mathrm{W}$；<br>（4）闭合开关，在滑片P从$x=5\\,\\mathrm{cm}$处向左滑动到$x=10\\,\\mathrm{cm}$处的过程中，滑动变阻器$\\mathrm{R_{1}}$产生的热量大于定值电阻$\\mathrm{R_{2}}$产生的热量．<br><em>点评：</em>本题考查了串联电路的特点和欧姆定律、电功率公式的灵活运用，关键是会分析图象得出$x=5\\,\\mathrm{cm}$和$x=10\\,\\mathrm{cm}$时滑动变阻器两端的电压和电流，难点是利用数学知识判断在滑片P从$x=5\\,\\mathrm{cm}$处向左滑动到$x=10\\,\\mathrm{cm}$处的过程中滑动变阻器$\\mathrm{R_{1}}$的最小功率以及定值电阻$\\mathrm{R_{2}}$的最大功率．",
+  "answerIsImage": false,
+  "stemText": "如图甲所示电路中，电源电压保持不变，初始时滑动变阻器$\\mathrm{R_{1}}$的滑片P在最右端，合上开关后滑片P向左滑动，电压表读数U与x、电流表读数I与x的关系如图乙、丙所示．\n[图]\n请回答：\n（1）仔细观察图乙、丙中电压表和电流表的读数，可以判断出当x＜$5\\,\\mathrm{cm}$时，电路中出现了______（选填“短路”或“断路”），电源电压是______V．\n（2）定值电阻$\\mathrm{R_{2}}$的阻值多大？\n（3）闭合开关，滑动变阻器的滑片P在最左端时，电路消耗的总功率多大？\n（4）请比较：闭合开关，在滑片P从$x=5\\,\\mathrm{cm}$处向左滑动到$x=10\\,\\mathrm{cm}$处的过程中，滑动变阻器$\\mathrm{R_{1}}$与定值电阻$\\mathrm{R_{2}}$产生的热量哪个多？（请通过计算说明）",
+  "answerText": "分析：（1）从图象上可以看出断点的位置和电源电压的大小； （2）从图象上可看出，当电流表读数为$I_{1}=0.15\\,\\mathrm{A}$时，电压表读数为$U_{1}=1.35\\,\\mathrm{V}$，电压表测量滑动变阻器两端的电压，根据串联电路电压特点求出$\\mathrm{R_{2}}$两端的电压，根据欧姆定律求出$\\mathrm{R_{2}}$的阻值；\n（3）闭合开关，滑动变阻器的滑片P在最左端时，电路为$\\mathrm{R_{2}}$的简单电路，根据P=[图]求出电路消耗的总功率；\n（4）先计算$x=5\\,\\mathrm{cm}$时和$x=10\\,\\mathrm{cm}$时滑动变阻器接入电路的电阻，根据电阻的串联和欧姆定律表示出电路的电流，利用$P=I^{2}R$表示出滑动变阻器$\\mathrm{R_{1}}$的电功率，利用数学知识判断出最小功率并计算大小；当滑动变阻器接入电路中的电阻最小时电路中的电流最大，根据电阻的串联和欧姆定律求出电流，利用$P=I^{2}R$求出最大功率，然后两者的功率相比较，利用$Q=W=Pt$判断两者产生热量的关系．\n解答：解：（1）根据图象可知：断点位置在x等于$5\\,\\mathrm{cm}$处，电源电压$U_{}$等于$1.50\\,\\mathrm{V}$；\n（2）当电流表读数为$I_{1}=0.15\\,\\mathrm{A}$时，电压表读数为$U_{1}=1.35\\,\\mathrm{V}$，\n∵串联电路中总电阻等于各分电阻之和，\n∴定值电阻$\\mathrm{R_{2}}$两端的电压：\n$U_{2}=U-U_{1}=1.50\\,\\mathrm{V}-1.35\\,\\mathrm{V}=0.15\\,\\mathrm{V}$，\n由欧姆定律可得：\n$R_{2}=$[图]$=$[图]$=1\\,\\mathrm{\\Omega }$；\n（3）闭合开关，滑动变阻器的滑片P在最左端时，电路为$\\mathrm{R_{2}}$的简单电路，\n电路的总功率：\nP=[图]$=$[图]$=2.25\\,\\mathrm{W}$；\n（4）当$x=5\\,\\mathrm{cm}$时，设滑动变阻器接入电路中的电阻为$\\mathrm{R_{1}}$，则\n$R_{1}=$[图]$=$[图]$=9\\,\\mathrm{\\Omega }$；\n当$x=10\\,\\mathrm{cm}$时，设滑动变阻器接入电路中的电阻为$\\mathrm{R_{2}}$，则\n$R_{2}=$[图]$=$[图]$=4\\,\\mathrm{\\Omega }$；\n当滑动变阻器接入电路中的电阻为R1时，电路中的电流：\nI=[图]$=$[图]，\n滑动变阻器的电功率：\n$P_{1}=I^{2}R_{1}=$（[图]）$^{2}R_{1}=$[图]，\n由数学知识可知，当$R_{1}=1\\,\\mathrm{\\Omega }$，其消耗的电功率最大，且$9\\,\\mathrm{\\Omega }$时消耗的电功率最小，\n∴$P_{1\\,\\mathrm{min}}=$[图]$=$[图]$=0.2025\\,\\mathrm{W}$，\n当滑动变阻器接入电路中的电阻为$4\\,\\mathrm{\\Omega }$，电路中的电流最大，定值电阻$\\mathrm{R_{2}}$消耗的电功率最大，\n此时电路中的电流：\n$I_{max}=$[图]$=$[图]$=0.3\\,\\mathrm{A}$，\n∴$P_{2max}=$（$I_{max}$）$^{2}R_{2}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 1\\,\\mathrm{\\Omega }=0.09\\,\\mathrm{W}$，\n∵$P_{1\\,\\mathrm{min}}$＞$P_{2max}$，\n∴由$Q=W=Pt$可知，滑动变阻器$\\mathrm{R_{1}}$产生的热量大于定值电阻$\\mathrm{R_{2}}$产生的热量．\n答：（1）断路；1.50；\n（2）定值电阻$\\mathrm{R_{2}}$的阻值为$1\\,\\mathrm{\\Omega }$；\n（3）闭合开关，滑动变阻器的滑片P在最左端时，电路消耗的总功率为$2.25\\,\\mathrm{W}$；\n（4）闭合开关，在滑片P从$x=5\\,\\mathrm{cm}$处向左滑动到$x=10\\,\\mathrm{cm}$处的过程中，滑动变阻器$\\mathrm{R_{1}}$产生的热量大于定值电阻$\\mathrm{R_{2}}$产生的热量．\n点评：本题考查了串联电路的特点和欧姆定律、电功率公式的灵活运用，关键是会分析图象得出$x=5\\,\\mathrm{cm}$和$x=10\\,\\mathrm{cm}$时滑动变阻器两端的电压和电流，难点是利用数学知识判断在滑片P从$x=5\\,\\mathrm{cm}$处向左滑动到$x=10\\,\\mathrm{cm}$处的过程中滑动变阻器$\\mathrm{R_{1}}$的最小功率以及定值电阻$\\mathrm{R_{2}}$的最大功率．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_ST/images0.png",
+      "local": "images/a2/a20f06ec65515b0744c9946d73b176473badfdcb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/0.png",
+      "local": "images/cb/cbde50dec98f57a198d46381c224eb33c8552542.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/1.png",
+      "local": "images/1a/1ad2060f7049d510fe1a9c15f899664112bef56a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/2.png",
+      "local": "images/b0/b0855070ed5bec80f9b2cd76e9737067415418f9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/3.png",
+      "local": "images/02/0286fd53c8e3dd39669f6ac49d3dc4f33ba242b2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/4.png",
+      "local": "images/46/4640a570b9d90b4b83fd95564298a5d11e50b5e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/5.png",
+      "local": "images/d0/d0a5ed32d0dc7d2ffbe0d3f2d984ee10cf54f516.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/6.png",
+      "local": "images/6b/6b23479770d3b0cf6848854e33aae1c3f75b9542.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/7.png",
+      "local": "images/7d/7d76f9ee7f65718269c3b0b6688680b6d474a3fe.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/8.png",
+      "local": "images/76/760ebb338af717cab2684886cdae5ea41825c25c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/9.png",
+      "local": "images/79/796465bec7911447718a2a7259602abc3082c854.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/10.png",
+      "local": "images/4d/4d5ef771c84eb64a0236f98c1266ad3e49782c8e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/11.png",
+      "local": "images/f8/f866faa365b3c1860a261cbf0e292bd1b4d181c5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/12.png",
+      "local": "images/67/67b2e16c478de8a0ed9b7d0d16ba79e3c752faab.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/13.png",
+      "local": "images/de/de57bcefa5c69555fb92115f8abdc0ab821fbcd2.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/14.png",
+      "local": "images/c0/c0078d4b23c686bc531f3fa74001d9afec20f287.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/15.png",
+      "local": "images/b5/b52894032c8ccbc2f6133bff0cde67350799dd32.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024153417285691179/SYS201310241534172856911013_DA/16.png",
+      "local": "images/25/25629c2b0e1192635aa3797f9d97a897b63cb44a.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 77,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_74121f1ff8dda620e28b355fd339c5b5",
+  "textHash": "6bb2dffe58d32cceb68f",
+  "crawledAt": "2026-12-12T09:12:22.361Z"
+}

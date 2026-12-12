@@ -1,0 +1,57 @@
+{
+  "id": "bc619b8b49c8e58fa622323a36732c7f",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2011年广西崇左市中考物理试卷（解析版）",
+  "year": "2011",
+  "province": "广西",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_ST/images0.png\">崇左市努力调整农业产业结构，增加农民收入，农村家庭电气化普及程度越来越高．小芳家里的某品牌电烤箱铭牌及其内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．求：<br><table><tbody><tr><td colspan=\"3\">$\\times \\times$牌电烤箱</td></tr><tr><td colspan=\"2\">额定电压</td><td>$220\\,\\mathrm{V}$</td></tr><tr><td rowspan=\"2\">额定功率</td><td>高温档</td><td>$1100\\,\\mathrm{W}$</td></tr><tr><td>低温档</td><td>$440\\,\\mathrm{W}$</td></tr><tr><td colspan=\"2\">电源频率</td><td>$50\\,\\mathrm{Hz}$</td></tr></tbody></table>（1）若某种食物需要用该电烤箱高温档烘烤$1000\\,\\mathrm{s}$，则该电烤箱消耗的电能是多少？<br>（2）电路中$\\mathrm{R_{1}}$的阻值是多少？<br>（3）该电烤箱在低温档正常工作时，电路中的电流和$\\mathrm{R_{1}}$的功率分别是多少？",
+  "options": [],
+  "answer": "<em>分析：</em>（1）开关$\\mathrm{S_{1}S_{2}}$都闭合时，电路中只有电阻$\\mathrm{R_{1}}$，电烤箱在高温挡正常工作，根据公式$W=Pt$可求消耗的电能．<br>（2）根据公式$P=UI$先求出电烤箱在高温挡正常工作时电路的电流，再根据欧姆定律计算出电路中$\\mathrm{R_{1}}$的阻值．<br>（3）开关$\\mathrm{S_{1}}$闭合$\\mathrm{S_{2}}$断开时，两电阻串联，电烤箱在低温挡正常工作，根据公式$P=UI$可求电路电流，根据公式$P=I^{2}R_{1}$可求$\\mathrm{R_{1}}$的功率．<br><em>解答：</em>解：（1）电烤箱在高温挡正常工作$1000\\,\\mathrm{s}$所消耗的电能<br>$W=P_{\\text{高}}\\,\\mathrm{t}=1100\\,\\mathrm{W}\\times 1000\\,\\mathrm{s}=1.1\\times 10^{6}\\,\\mathrm{J}$．<br>答：该电烤箱消耗的电能是$1.1\\times 10^{6}\\,\\mathrm{J}$．<br>（2）由$P_{\\text{高}}=UI$，得<br>I=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/1.png\">$=5\\,\\mathrm{A}$，<br>由欧姆定律知，$\\mathrm{R_{1}}$的阻值为<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/2.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/3.png\">$=44\\,\\mathrm{\\Omega }$．<br>答：电路中$\\mathrm{R_{1}}$的阻值是$44\\,\\mathrm{\\Omega }$．<br>（3）设电烤箱在低温档正常工作时，电路中的电流为I′，则<br>由$P_{\\text{低}}=UI$′，得I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/4.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/5.png\">$=2\\,\\mathrm{A}$，<br>所以，电烤箱在低温档正常工作时，$\\mathrm{R_{1}}$的功率为<br>$P_{1}=$（I′）$^{2}R_{1}=$（$2\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=176\\,\\mathrm{W}$．<br>答：该电烤箱在低温档正常工作时，电路中的电流为$2\\,\\mathrm{A}$，$\\mathrm{R_{1}}$的功率为$176\\,\\mathrm{W}$．<br><em>点评：</em>本题考查消耗电能、电阻和功率的计算以及欧姆定律的应用，关键是公式及其变形的应用，难点是会分析开关断开与闭合时电路的连接情况，还要学会从所给信息中找到有用的数据．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]崇左市努力调整农业产业结构，增加农民收入，农村家庭电气化普及程度越来越高．小芳家里的某品牌电烤箱铭牌及其内部简化电路如图所示，$\\mathrm{R_{1}}$和$\\mathrm{R_{2}}$均为电热丝．求：\n$\\times \\times$牌电烤箱 | \n额定电压 | $220\\,\\mathrm{V}$ | \n额定功率 | 高温档 | $1100\\,\\mathrm{W}$ | \n低温档 | $440\\,\\mathrm{W}$ | \n电源频率 | $50\\,\\mathrm{Hz}$ | \n（1）若某种食物需要用该电烤箱高温档烘烤$1000\\,\\mathrm{s}$，则该电烤箱消耗的电能是多少？\n（2）电路中$\\mathrm{R_{1}}$的阻值是多少？\n（3）该电烤箱在低温档正常工作时，电路中的电流和$\\mathrm{R_{1}}$的功率分别是多少？",
+  "answerText": "分析：（1）开关$\\mathrm{S_{1}S_{2}}$都闭合时，电路中只有电阻$\\mathrm{R_{1}}$，电烤箱在高温挡正常工作，根据公式$W=Pt$可求消耗的电能．\n（2）根据公式$P=UI$先求出电烤箱在高温挡正常工作时电路的电流，再根据欧姆定律计算出电路中$\\mathrm{R_{1}}$的阻值．\n（3）开关$\\mathrm{S_{1}}$闭合$\\mathrm{S_{2}}$断开时，两电阻串联，电烤箱在低温挡正常工作，根据公式$P=UI$可求电路电流，根据公式$P=I^{2}R_{1}$可求$\\mathrm{R_{1}}$的功率．\n解答：解：（1）电烤箱在高温挡正常工作$1000\\,\\mathrm{s}$所消耗的电能\n$W=P_{\\text{高}}\\,\\mathrm{t}=1100\\,\\mathrm{W}\\times 1000\\,\\mathrm{s}=1.1\\times 10^{6}\\,\\mathrm{J}$．\n答：该电烤箱消耗的电能是$1.1\\times 10^{6}\\,\\mathrm{J}$．\n（2）由$P_{\\text{高}}=UI$，得\nI=[图]$=$[图]$=5\\,\\mathrm{A}$，\n由欧姆定律知，$\\mathrm{R_{1}}$的阻值为\n$R_{1}=$[图]$=$[图]$=44\\,\\mathrm{\\Omega }$．\n答：电路中$\\mathrm{R_{1}}$的阻值是$44\\,\\mathrm{\\Omega }$．\n（3）设电烤箱在低温档正常工作时，电路中的电流为I′，则\n由$P_{\\text{低}}=UI$′，得I′$=$[图]$=$[图]$=2\\,\\mathrm{A}$，\n所以，电烤箱在低温档正常工作时，$\\mathrm{R_{1}}$的功率为\n$P_{1}=$（I′）$^{2}R_{1}=$（$2\\,\\mathrm{A}$）$^{2}\\times 44\\,\\mathrm{\\Omega }=176\\,\\mathrm{W}$．\n答：该电烤箱在低温档正常工作时，电路中的电流为$2\\,\\mathrm{A}$，$\\mathrm{R_{1}}$的功率为$176\\,\\mathrm{W}$．\n点评：本题考查消耗电能、电阻和功率的计算以及欧姆定律的应用，关键是公式及其变形的应用，难点是会分析开关断开与闭合时电路的连接情况，还要学会从所给信息中找到有用的数据．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_ST/images0.png",
+      "local": "images/69/6905a564aa30b97ca6a3b92460655a08d9bb9a89.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/0.png",
+      "local": "images/a6/a64873f99584aaa53ef4177648dca7023a897a05.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/1.png",
+      "local": "images/f6/f67f8e3681020b4248c935245f94595fcef8ded5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/2.png",
+      "local": "images/d8/d8c80c69dde93b24c1cf24516f24d5322e670d44.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/3.png",
+      "local": "images/cb/cbfe1a7ea2208752fc57052186bddddcdf662127.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/4.png",
+      "local": "images/7c/7c07c8c1fb6ac0ed449d18fd131ea4b9d1038f14.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/20131024142950824376610/SYS201310241429508243766027_DA/5.png",
+      "local": "images/cd/cdcd33bee4e59aad219be5315370e40e0f32132b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_bc619b8b49c8e58fa622323a36732c7f",
+  "textHash": "68a71d839a7a487193ab",
+  "crawledAt": "2026-12-12T08:49:32.491Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2d40c75c0b262bfe8173ff539c3cfb5e",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，电源电压恒为$6\\,\\mathrm{V}$。R1、R2电阻相同，均为10<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_ST/SYS201712301041410172353145_ST.001.png\" width=\"16\" height=\"15\" class=\"math-img\">。滑动变阻器R3最大电阻值为10<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_ST/SYS201712301041410172353145_ST.001.png\" width=\"16\" height=\"15\" class=\"math-img\">，滑片从最左端向右滑动的过程中，下列判断正确的是（ ）</p><p><img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_ST/SYS201712301041410172353145_ST.002.png\" width=\"154\" height=\"131\"></p><p>A. 电流表示数变大，电压表示数不变</p><p>B. R1的电功率减小，最大值为$0.4\\,\\mathrm{W}$</p><p>C. R2的电功率增大，最大值为$3.6\\,\\mathrm{W}$</p><p>D. 滑动变阻器R3的电功率先变大后变小，最大值为$0.45\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "BCD",
+  "analysis": "【解析】试题分析：依题意，电压表测电源电压，滑片无论移动与否，电压表的示数不变，电流表测量通过R1的电流，滑片由左端向右端滑动的过程中，滑动变阻器接入电路的电阻变小，电路中R1、R3并联后的电阻变小，电路中总电阻变小，根据欧姆定律可知电路中的总电流变大，由欧姆定律知R2分压变大，根据串联电路分压特点，R1两端的电压变小，由欧姆定律知，通过R1的电流变小，即电流表的示数变小，故A错；由以上分析知，R1两端的电压变小，通过R1的电流变小，故由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.001.png\" width=\"73\" height=\"22\" class=\"math-img\">知.R1的电功率减小，且当滑片在最左端时，R1的电功率最大，此时R1、R3并联后与R2串联，三个电阻均为10<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.002.png\" width=\"16\" height=\"15\" class=\"math-img\">，根据电压分配特点，则R1、R3两端的电压<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.003.png\" width=\"141\" height=\"33\" class=\"math-img\">，故<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.004.png\" width=\"217\" height=\"41\">，故B正确；由以上分析知，电路中的总电流变大，R2分压变大，当滑片滑到最右端时，R2的电功率最大，最大值为<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.005.png\" width=\"173\" height=\"38\">，故C正确；由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.006.png\" width=\"64\" height=\"22\" class=\"math-img\">知，电流变大，总电功率变大，由滑片从左向右移动过程中<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.007.png\" width=\"19\" height=\"22\" class=\"math-img\">变小，故由<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.008.png\" width=\"102\" height=\"22\" class=\"math-img\">知先<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.009.png\" width=\"19\" height=\"22\" class=\"math-img\">变大，又当滑片滑到最右端时<img src=\"https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.009.png\" width=\"19\" height=\"22\" class=\"math-img\">为零，故滑动变阻器R3的电功率先变大后变小，而且可求其最大值为$0.45\\,\\mathrm{W}$，故D正确，答案选BCD。</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压恒为$6\\,\\mathrm{V}$。R1、R2电阻相同，均为10[图]。滑动变阻器R3最大电阻值为10[图]，滑片从最左端向右滑动的过程中，下列判断正确的是（ ）\n[图]\nA. 电流表示数变大，电压表示数不变\nB. R1的电功率减小，最大值为$0.4\\,\\mathrm{W}$\nC. R2的电功率增大，最大值为$3.6\\,\\mathrm{W}$\nD. 滑动变阻器R3的电功率先变大后变小，最大值为$0.45\\,\\mathrm{W}$",
+  "answerText": "BCD 【解析】试题分析：依题意，电压表测电源电压，滑片无论移动与否，电压表的示数不变，电流表测量通过R1的电流，滑片由左端向右端滑动的过程中，滑动变阻器接入电路的电阻变小，电路中R1、R3并联后的电阻变小，电路中总电阻变小，根据欧姆定律可知电路中的总电流变大，由欧姆定律知R2分压变大，根据串联电路分压特点，R1两端的电压变小，由欧姆定律知，通过R1的电流变小，即电流表的示数变小，故A错；由以上分析知，R1两端的电压变小，通过R1的电流变小，故由[图]知.R1的电功率减小，且当滑片在最左端时，R1的电功率最大，此时R1、R3并联后与R2串联，三个电阻均为10[图]，根据电压分配特点，则R1、R3两端的电压[图]，故[图]，故B正确；由以上分析知，电路中的总电流变大，R2分压变大，当滑片滑到最右端时，R2的电功率最大，最大值为[图]，故C正确；由[图]知，电流变大，总电功率变大，由滑片从左向右移动过程中[图]变小，故由[图]知先[图]变大，又当滑片滑到最右端时[图]为零，故滑动变阻器R3的电功率先变大后变小，而且可求其最大值为$0.45\\,\\mathrm{W}$，故D正确，答案选BCD。",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_ST/SYS201712301041410172353145_ST.001.png",
+      "local": "images/fc/fc74d200774d29b3fef30301c80ef3a358961a12.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_ST/SYS201712301041410172353145_ST.002.png",
+      "local": "images/63/63ef6c8405d4365bdb65c89db22f729e48a598ba.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.001.png",
+      "local": "images/73/735444a9865e2ff647ce70692454c7d71867d78a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.002.png",
+      "local": "images/77/770c381236f6d200b8c8e81643d961cbcc674068.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.003.png",
+      "local": "images/30/3010ac28c55c10b94d8c8cf72f54f5ee87ddaf65.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.004.png",
+      "local": "images/cc/cc71132e3f86d1aaf4b92733128d5c5cca10c22d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.005.png",
+      "local": "images/d1/d1b58f669056e0c5655b89543a9a82df506019b8.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.006.png",
+      "local": "images/56/56bb969d8991c87335a7338a74e850fc87fad9f4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.007.png",
+      "local": "images/5a/5a910c7660e850663a71162f528e44c07d01f54e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.008.png",
+      "local": "images/7a/7a90f4a352c84ed746e10ef722a6da4b8330ead9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/questionBank/Upload/2017/12/30/10/3cb77857/SYS201712301041410172353145_DA/SYS201712301041410172353145_DA.009.png",
+      "local": "images/d6/d6bafe825f7a1e12f57c474f77c7ec9b1619c8d3.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 5,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_2d40c75c0b262bfe8173ff539c3cfb5e",
+  "textHash": "2a894d95b0332d7f15df",
+  "crawledAt": "2026-12-12T09:18:05.957Z"
+}

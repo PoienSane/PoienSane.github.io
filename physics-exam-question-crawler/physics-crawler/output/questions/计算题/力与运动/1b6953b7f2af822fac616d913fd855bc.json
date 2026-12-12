@@ -1,0 +1,33 @@
+{
+  "id": "1b6953b7f2af822fac616d913fd855bc",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "力与运动",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/5286519e67845.png\">如图所示，轻质杠杆OA可绕O点转动，$OA=0.3\\,\\mathrm{m}$，$OB=0.2\\,\\mathrm{m}$，在A点处挂有一个质量为2Kg的物体G，在B点处加一个竖直向上的力F，杠杆在水平位置平衡，则物体G的重力为多少牛顿？力F为多少N？</p>",
+  "options": [],
+  "answer": "解：物体的重力$G=mg=2\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=19.6\\,\\mathrm{N}$；<br>由杠杆平衡的条件可得：<br>$F\\times OB=G\\times OA$，即$F\\times 0.2\\,\\mathrm{m}=19.6\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}$，<br>解得：$F=29.4\\,\\mathrm{N}$．<br>答：物体G的重力是$19.6\\,\\mathrm{N}$，力F为$29.4\\,\\mathrm{N}$．<br>分析：已知物体的质量，由$G=mg$可以求出物体的重力，然后由杠杆平衡的条件求出力F的大小．<br>点评：本题直接利用公式即可求解，属于基础性的考查，需注意计算时有单位，常数g在题干中未注明时取值为$9.8\\,\\mathrm{N/kg}$．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图所示，轻质杠杆OA可绕O点转动，$OA=0.3\\,\\mathrm{m}$，$OB=0.2\\,\\mathrm{m}$，在A点处挂有一个质量为2Kg的物体G，在B点处加一个竖直向上的力F，杠杆在水平位置平衡，则物体G的重力为多少牛顿？力F为多少N？",
+  "answerText": "解：物体的重力$G=mg=2\\,\\mathrm{kg}\\times 9.8\\,\\mathrm{N/kg}=19.6\\,\\mathrm{N}$；\n由杠杆平衡的条件可得：\n$F\\times OB=G\\times OA$，即$F\\times 0.2\\,\\mathrm{m}=19.6\\,\\mathrm{N}\\times 0.3\\,\\mathrm{m}$，\n解得：$F=29.4\\,\\mathrm{N}$．\n答：物体G的重力是$19.6\\,\\mathrm{N}$，力F为$29.4\\,\\mathrm{N}$．\n分析：已知物体的质量，由$G=mg$可以求出物体的重力，然后由杠杆平衡的条件求出力F的大小．\n点评：本题直接利用公式即可求解，属于基础性的考查，需注意计算时有单位，常数g在题干中未注明时取值为$9.8\\,\\mathrm{N/kg}$．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/5286519e67845.png",
+      "local": "images/7c/7cc0bc01c65597566e9e96a0ca610fa5c77625a0.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_1b6953b7f2af822fac616d913fd855bc",
+  "textHash": "00966bed69672636f92b",
+  "crawledAt": "2026-12-12T08:42:42.964Z"
+}

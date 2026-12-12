@@ -1,0 +1,65 @@
+{
+  "id": "c361c81677021a2d2457645174e7beff",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2006年甘肃省兰州市中考物理试卷（解析版）",
+  "year": "2006",
+  "province": "甘肃",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "如图所示，电阻$R_{l}=R_{2}=4\\,\\mathrm{\\Omega }$，电源电压保持不变．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数为0.75 A，此时电路是 <u> </u>联电路，电路的总电阻是 <u> </u>$\\Omega$，当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电路的总电阻是 <u> </u>$\\Omega$，电流表的示数是 <u> </u>A．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>当开关都闭合时，两个灯泡并列连接，即两个灯泡连接方式为并联；然后根据并联电路总电阻的倒数等于各分电阻倒数之和求出总电阻；<br>已知$R_{l}$的电阻和通过$R_{l}$的电流，先根据$U=IR$求出$R_{l}$两端的电压，即为电源电压．<br>当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，为$\\mathrm{R_{1}}$的基本电路，电路的总电阻为$\\mathrm{R_{1}}$的阻值；已知电源电压和$\\mathrm{R_{1}}$的阻值，根据欧姆定律求出电路中的电流，即电流表的示数．<br><em>解答：</em>解：当开关都闭合时，两个电阻并联，此时电路的总电阻：<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/1.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/2.png\"><br>即<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/4.png\">+<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/5.png\"><br>$R=2\\,\\mathrm{\\Omega }$；<br>电源电压：$U=IR_{1}=0.75\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$．<br>当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，为$\\mathrm{R_{1}}$的基本电路；此时电路的总电阻：R′$=R_{1}=4\\,\\mathrm{\\Omega }$；<br>电流表的示数：I′$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/6.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/7.png\">$=0.75\\,\\mathrm{A}$．<br>故答案为 并，2，4，0.75．<br><em>点评：</em>会识别串并联电路，并且会根据电阻的并联以及欧姆定律进行相应的计算，识别电路是做题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电阻$R_{l}=R_{2}=4\\,\\mathrm{\\Omega }$，电源电压保持不变．当$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都闭合时，电流表的示数为0.75 A，此时电路是 联电路，电路的总电阻是 $\\Omega$，当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，电路的总电阻是 $\\Omega$，电流表的示数是 A．\n[图]",
+  "answerText": "分析：当开关都闭合时，两个灯泡并列连接，即两个灯泡连接方式为并联；然后根据并联电路总电阻的倒数等于各分电阻倒数之和求出总电阻；\n已知$R_{l}$的电阻和通过$R_{l}$的电流，先根据$U=IR$求出$R_{l}$两端的电压，即为电源电压．\n当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，为$\\mathrm{R_{1}}$的基本电路，电路的总电阻为$\\mathrm{R_{1}}$的阻值；已知电源电压和$\\mathrm{R_{1}}$的阻值，根据欧姆定律求出电路中的电流，即电流表的示数．\n解答：解：当开关都闭合时，两个电阻并联，此时电路的总电阻：[图]$=$[图]+[图]\n即[图]$=$[图]+[图]\n$R=2\\,\\mathrm{\\Omega }$；\n电源电压：$U=IR_{1}=0.75\\,\\mathrm{A}\\times 4\\,\\mathrm{\\Omega }=3\\,\\mathrm{V}$．\n当$\\mathrm{S_{1}}$闭合、$\\mathrm{S_{2}}$断开时，为$\\mathrm{R_{1}}$的基本电路；此时电路的总电阻：R′$=R_{1}=4\\,\\mathrm{\\Omega }$；\n电流表的示数：I′$=$[图]$=$[图]$=0.75\\,\\mathrm{A}$．\n故答案为 并，2，4，0.75．\n点评：会识别串并联电路，并且会根据电阻的并联以及欧姆定律进行相应的计算，识别电路是做题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_ST/images0.png",
+      "local": "images/e1/e1dedd313c3d7bd81f4cd7e2d5eca47e1be81e76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/0.png",
+      "local": "images/f8/f8e2652055e97e61a10b6cf8ad5d1a86c4a2c910.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/1.png",
+      "local": "images/f7/f7ba445a82dd8ca30f6a3688a884566bad01a2cb.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/2.png",
+      "local": "images/2b/2b80f93a57f68af6583a8bbb0f1a39efee6647e5.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/3.png",
+      "local": "images/0a/0a537f6bed1e274a75ba5109d6111778bb556e6c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/4.png",
+      "local": "images/89/89f1ccecb25ca09c009d5fac1afa37165534d4e4.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/5.png",
+      "local": "images/cb/cb3dbbd63cc3200291c140d67f1f7fc04398517a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/6.png",
+      "local": "images/4d/4d24e2e9ee7895ff7196540b012c1f686818c090.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102409042713793696/SYS201310240904271379369021_DA/7.png",
+      "local": "images/02/0213af14c253704ca5ae514d130d35e3dac61af9.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 27,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c361c81677021a2d2457645174e7beff",
+  "textHash": "d47ff0298a6d3ba28555",
+  "crawledAt": "2026-12-12T09:01:10.282Z"
+}

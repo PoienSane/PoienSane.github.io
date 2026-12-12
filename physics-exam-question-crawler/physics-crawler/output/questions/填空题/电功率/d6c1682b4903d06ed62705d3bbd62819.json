@@ -1,0 +1,41 @@
+{
+  "id": "d6c1682b4903d06ed62705d3bbd62819",
+  "subject": "初中物理",
+  "type": "填空题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>有一电度表，表盘上标有“$220\\,\\mathrm{V}$ $5\\,\\mathrm{A}$ $3000r/kWh$”字样，当用电器工作时，电表转盘在2分钟内转30转，则用电器的功率为________W．</p>",
+  "options": [],
+  "answer": "300",
+  "analysis": "分析：已知消耗$1\\,\\mathrm{kW}$?h的电能，电能表转3000转，可求当电能表的转数为30转时消耗的电能，还知道工作时间，根据公式P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">可求用电器在正常工作时的功率．<br>解答：每消耗$1\\,\\mathrm{kW}$?h的电能，电能表转3000转，若电能表转了30转，<br>则消耗的电能为：W=<img src=\"https://thumb.zyjl.cn/pic5/latex/240389.png\">kW?$h=0.01\\,\\mathrm{kW}$?$h=3.6\\times 10^{4}\\,\\mathrm{J}$，<br>而$t=2\\,\\mathrm{min}=120\\,\\mathrm{s}$，<br>∴用电器工作时的功率为：P=<img src=\"https://thumb.zyjl.cn/pic5/latex/19272.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/382470.png\">$=300\\,\\mathrm{W}$．<br>故答案为：300．<br>点评：本题考查消耗电能的计算和功率的计算，关键是公式及其变形的应用，要学会对电能表参数的理解，解题过程中要注意单位的换算，这是一个容易出错的地方．",
+  "answerIsImage": false,
+  "stemText": "有一电度表，表盘上标有“$220\\,\\mathrm{V}$ $5\\,\\mathrm{A}$ $3000r/kWh$”字样，当用电器工作时，电表转盘在2分钟内转30转，则用电器的功率为________W．",
+  "answerText": "300 分析：已知消耗$1\\,\\mathrm{kW}$?h的电能，电能表转3000转，可求当电能表的转数为30转时消耗的电能，还知道工作时间，根据公式P=[图]可求用电器在正常工作时的功率．\n解答：每消耗$1\\,\\mathrm{kW}$?h的电能，电能表转3000转，若电能表转了30转，\n则消耗的电能为：W=[图]kW?$h=0.01\\,\\mathrm{kW}$?$h=3.6\\times 10^{4}\\,\\mathrm{J}$，\n而$t=2\\,\\mathrm{min}=120\\,\\mathrm{s}$，\n∴用电器工作时的功率为：P=[图]$=$[图]$=300\\,\\mathrm{W}$．\n故答案为：300．\n点评：本题考查消耗电能的计算和功率的计算，关键是公式及其变形的应用，要学会对电能表参数的理解，解题过程中要注意单位的换算，这是一个容易出错的地方．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/19272.png",
+      "local": "images/e3/e3aa7754804b9f4a6e5669fa0c2fbc44307ddf2b.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/240389.png",
+      "local": "images/79/79c746d7b700410b9ac3c04985d5704d6e368119.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/382470.png",
+      "local": "images/52/520df3816c78c4706d810ce6aeff37619f43a627.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 10,
+  "formulaFailed": 0,
+  "listType": "填空题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_d6c1682b4903d06ed62705d3bbd62819",
+  "textHash": "cec345c6a4bdbc6ec7d0",
+  "crawledAt": "2026-12-12T09:25:21.460Z"
+}

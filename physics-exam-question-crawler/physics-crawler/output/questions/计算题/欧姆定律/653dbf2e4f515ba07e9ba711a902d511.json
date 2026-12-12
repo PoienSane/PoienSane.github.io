@@ -1,0 +1,45 @@
+{
+  "id": "653dbf2e4f515ba07e9ba711a902d511",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "欧姆定律",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第15章 电功和电热》2010年单元测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "如图所示，电源电压保持$12\\,\\mathrm{V}$不变，闭合开关S，滑动变阻器$\\mathrm{R_{2}}$的滑片P滑动到中点时，电压表的示数为$4\\,\\mathrm{V}$，电流表的示数为$0.4\\,\\mathrm{A}$，求：（1）定值电阻$\\mathrm{R_{1}}$的阻值．（2）将滑片P移动到最右端B时，$\\mathrm{R_{2}}$消耗的功率多大？<br><br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_ST/images0.png\">",
+  "options": [],
+  "answer": "<em>分析：</em>根据P在中点时的电流表和电压表的示数，可以利用欧姆定律求滑动变阻器连入阻值，再由串联电路的分压关系求解；当P在B端时，再利用欧姆定律求接I、$\\mathrm{P_{2}}$<br><em>解答：</em>解：（1）<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_DA/0.png\">，$R_{2}=2R_{1}=2\\times 10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$<br>∵两电阻串联<br>∴<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_DA/1.png\"><br>∴$R_{1}=20\\,\\mathrm{\\Omega }$<br>（2）当P在B端时，<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_DA/2.png\"><br>$P_{2}=$（I′）$^{2}R_{2}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{W}$<br>答：（1）定值电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$；<br>（2）将滑片P移动到最右端B时，$\\mathrm{R_{2}}$消耗的功率为$1.8\\,\\mathrm{W}$．<br><em>点评：</em>理解由于滑片的移动，当连入电阻变化时，电流也变化，会在不同状态下利用欧姆定律求解是关键",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，电源电压保持$12\\,\\mathrm{V}$不变，闭合开关S，滑动变阻器$\\mathrm{R_{2}}$的滑片P滑动到中点时，电压表的示数为$4\\,\\mathrm{V}$，电流表的示数为$0.4\\,\\mathrm{A}$，求：（1）定值电阻$\\mathrm{R_{1}}$的阻值．（2）将滑片P移动到最右端B时，$\\mathrm{R_{2}}$消耗的功率多大？\n[图]",
+  "answerText": "分析：根据P在中点时的电流表和电压表的示数，可以利用欧姆定律求滑动变阻器连入阻值，再由串联电路的分压关系求解；当P在B端时，再利用欧姆定律求接I、$\\mathrm{P_{2}}$\n解答：解：（1）[图]，$R_{2}=2R_{1}=2\\times 10\\,\\mathrm{\\Omega }=20\\,\\mathrm{\\Omega }$\n∵两电阻串联\n∴[图]\n∴$R_{1}=20\\,\\mathrm{\\Omega }$\n（2）当P在B端时，[图]\n$P_{2}=$（I′）$^{2}R_{2}=$（$0.3\\,\\mathrm{A}$）$^{2}\\times 20\\,\\mathrm{\\Omega }=1.8\\,\\mathrm{W}$\n答：（1）定值电阻$\\mathrm{R_{1}}$的阻值为$20\\,\\mathrm{\\Omega }$；\n（2）将滑片P移动到最右端B时，$\\mathrm{R_{2}}$消耗的功率为$1.8\\,\\mathrm{W}$．\n点评：理解由于滑片的移动，当连入电阻变化时，电流也变化，会在不同状态下利用欧姆定律求解是关键",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_ST/images0.png",
+      "local": "images/6f/6f17302e493ab94152c0fc1c7dfcec93b445e432.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_DA/0.png",
+      "local": "images/f4/f4b490d88a146f961b7bc4260bc83648e32e88fa.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_DA/1.png",
+      "local": "images/a2/a2f45cc86f5629856f9c7b16108c625805f445af.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271352493214466958/SYS201310271352493214466025_DA/2.png",
+      "local": "images/9e/9e271162e9de73078fb8e1bcb11aede17d3ed650.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 17,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_653dbf2e4f515ba07e9ba711a902d511",
+  "textHash": "23bdf02bb2bab35b6ebd",
+  "crawledAt": "2026-12-12T09:36:22.781Z"
+}

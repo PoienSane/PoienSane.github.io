@@ -1,0 +1,85 @@
+{
+  "id": "f6d0697b4cb8f6764a175a7f307bd84a",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "功和机械能",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201308/528477c9a85c4.png\">小明利用如图所示的滑轮组提起重为$900\\,\\mathrm{N}$的物体，绳子自由端拉力F为$400\\,\\mathrm{N}$，重物在拉力作用下匀速升高了$10\\,\\mathrm{m}$，绳子自由端移动的速度为$0.3\\,\\mathrm{m/s}$．（不计绳重和摩擦）<br>求：（1）小明所用的时间；<br>（2）提起重物所做的有用功和滑轮组的机械效率；<br>（3）若用该滑轮组将重为$1200\\,\\mathrm{N}$的物体B匀速提高，此时的机械效率是多少？</p>",
+  "options": [],
+  "answer": "已知：物重$G_{1}=900\\,\\mathrm{N}$，$G_{2}=1200\\,\\mathrm{N}$，拉力$F_{1}=400\\,\\mathrm{N}$，高度$h=10\\,\\mathrm{m}$，速度$v=0.3\\,\\mathrm{m/s}$，$n=3$<br>求：（1）小明所用的时间t=？；（2）提起重物所做的有用功$W_{\\text{有用}}=$？；滑轮组的机械效率$\\eta _{1}=$？；（3）机械效率$\\eta _{2}=$？<br>解：（1）拉力移动距离$s=3\\,\\mathrm{h}=3\\times 10\\,\\mathrm{m}=30\\,\\mathrm{m}$，<br>∵v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">，<br>∴时间t=<img src=\"https://thumb.zyjl.cn/pic5/latex/18761.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/472681.png\">$=100\\,\\mathrm{s}$；<br>（2）有用功$W_{\\text{有用}}=Gh=900\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=9000\\,\\mathrm{J}$；<br>机械效率$\\eta _{1}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249651.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/240517.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/320760.png\">$\\times 100\\%=75\\%$；<br>（3）∵F=<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">（$G+G_{\\text{动}}$）<br>∴动滑轮重$G_{\\text{动}}=3\\,\\mathrm{F}_{1}-G_{1}=3\\times 400\\,\\mathrm{N}-900\\,\\mathrm{N}=300\\,\\mathrm{N}$，<br>机械效率$\\eta _{2}=$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176643.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/359865.png\">$\\times 100\\%=$<img src=\"https://thumb.zyjl.cn/pic5/latex/472682.png\">$\\times 100\\%=80\\%$．<br>答：（1）小明所用的时间为$100\\,\\mathrm{s}$；<br>（2）提起重物所做的有用功为$9000\\,\\mathrm{J}$；滑轮组的机械效率为75%；<br>（3）此时的机械效率是80%．<br>分析：（1）根据$s=3\\,\\mathrm{h}$求出拉力移动距离，根据v=<img src=\"https://thumb.zyjl.cn/pic5/latex/18762.png\">求出时间；<br>（2）根据$W=Gh$求出有用功，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/249651.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/231342.png\">求出机械效率；<br>（3）根据F=<img src=\"https://thumb.zyjl.cn/pic5/latex/8.png\">（$G+G_{\\text{动}}$）求出动滑轮重，根据$\\eta =$<img src=\"https://thumb.zyjl.cn/pic5/latex/26908.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176643.png\">$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/176644.png\">求出机械效率．<br>点评：此题主要考查的是学生对速度、有用功、机械效率、滑轮组省力情况计算的理解和掌握，有一定难度，中考常见题型，注意变形公式的熟练运用．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]小明利用如图所示的滑轮组提起重为$900\\,\\mathrm{N}$的物体，绳子自由端拉力F为$400\\,\\mathrm{N}$，重物在拉力作用下匀速升高了$10\\,\\mathrm{m}$，绳子自由端移动的速度为$0.3\\,\\mathrm{m/s}$．（不计绳重和摩擦）\n求：（1）小明所用的时间；\n（2）提起重物所做的有用功和滑轮组的机械效率；\n（3）若用该滑轮组将重为$1200\\,\\mathrm{N}$的物体B匀速提高，此时的机械效率是多少？",
+  "answerText": "已知：物重$G_{1}=900\\,\\mathrm{N}$，$G_{2}=1200\\,\\mathrm{N}$，拉力$F_{1}=400\\,\\mathrm{N}$，高度$h=10\\,\\mathrm{m}$，速度$v=0.3\\,\\mathrm{m/s}$，$n=3$\n求：（1）小明所用的时间t=？；（2）提起重物所做的有用功$W_{\\text{有用}}=$？；滑轮组的机械效率$\\eta _{1}=$？；（3）机械效率$\\eta _{2}=$？\n解：（1）拉力移动距离$s=3\\,\\mathrm{h}=3\\times 10\\,\\mathrm{m}=30\\,\\mathrm{m}$，\n∵v=[图]，\n∴时间t=[图]$=$[图]$=100\\,\\mathrm{s}$；\n（2）有用功$W_{\\text{有用}}=Gh=900\\,\\mathrm{N}\\times 10\\,\\mathrm{m}=9000\\,\\mathrm{J}$；\n机械效率$\\eta _{1}=$[图]$\\times 100\\%=$[图]$\\times 100\\%=$[图]$\\times 100\\%=$[图]$\\times 100\\%=75\\%$；\n（3）∵F=[图]（$G+G_{\\text{动}}$）\n∴动滑轮重$G_{\\text{动}}=3\\,\\mathrm{F}_{1}-G_{1}=3\\times 400\\,\\mathrm{N}-900\\,\\mathrm{N}=300\\,\\mathrm{N}$，\n机械效率$\\eta _{2}=$[图]$\\times 100\\%=$[图]$\\times 100\\%=$[图]$\\times 100\\%=$[图]$\\times 100\\%=80\\%$．\n答：（1）小明所用的时间为$100\\,\\mathrm{s}$；\n（2）提起重物所做的有用功为$9000\\,\\mathrm{J}$；滑轮组的机械效率为75%；\n（3）此时的机械效率是80%．\n分析：（1）根据$s=3\\,\\mathrm{h}$求出拉力移动距离，根据v=[图]求出时间；\n（2）根据$W=Gh$求出有用功，根据$\\eta =$[图]$=$[图]$=$[图]求出机械效率；\n（3）根据F=[图]（$G+G_{\\text{动}}$）求出动滑轮重，根据$\\eta =$[图]$=$[图]$=$[图]求出机械效率．\n点评：此题主要考查的是学生对速度、有用功、机械效率、滑轮组省力情况计算的理解和掌握，有一定难度，中考常见题型，注意变形公式的熟练运用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201308/528477c9a85c4.png",
+      "local": "images/c5/c5ae92d20ca59540aa01b28183c0ee18dfab4241.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18762.png",
+      "local": "images/c7/c75fb46564abe24b8ba71a295fdd846048ee9802.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18761.png",
+      "local": "images/e8/e8f500dd275d9431d935638645df348e04d448e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/472681.png",
+      "local": "images/87/874c6a70393b84135856399956e2ec9b6acffec1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/26908.png",
+      "local": "images/fb/fb38618da42704cb0bf60275700df9b615af2a11.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/249651.png",
+      "local": "images/82/8221339b4731d3f2bfde4205d3a44686a3313392.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/240517.png",
+      "local": "images/af/af081751166b70b01915ac28ffd0bad68a80cb8a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/320760.png",
+      "local": "images/f2/f204b5400be4e7e3de5bb8493350075582b72a0e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/8.png",
+      "local": "images/ef/ef9ff01b38580e5abc2092da099b97f2b4aaed3f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176643.png",
+      "local": "images/7f/7f84864c4e1d403c473cf8de1eb04d3064f3d62c.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/359865.png",
+      "local": "images/1c/1cb12c8b2cb23e936442300738dafe77b643215d.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/472682.png",
+      "local": "images/37/376e87e61ed66a415fa0e37531d229a9a4b647a9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/231342.png",
+      "local": "images/8e/8ee94dba1d185b5ba0b7e677ea155f43f9eca442.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/176644.png",
+      "local": "images/ff/ff865ef5b30108c173f1148b9103e27383ddd928.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 41,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_f6d0697b4cb8f6764a175a7f307bd84a",
+  "textHash": "7cb951492f592dcd787e",
+  "crawledAt": "2026-12-12T09:15:40.579Z"
+}

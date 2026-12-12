@@ -1,0 +1,58 @@
+{
+  "id": "c5213d3a43870c692b0cb49505515923",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p><img src=\"https://thumb.zyjl.cn/pic5/upload/201303/51d6c7eb429a8.png\">如如图所示电路中，电源电压恒定．断开$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{2}}$，两电表均有示数；再断开$\\mathrm{S_{2}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，此时两电表的示数与前者相比</p>",
+  "options": [
+    {
+      "label": "A",
+      "html": "两表示数均变大"
+    },
+    {
+      "label": "B",
+      "html": "两表示数均变小"
+    },
+    {
+      "label": "C",
+      "html": "电流表示数变大，电压表示数变小"
+    },
+    {
+      "label": "D",
+      "html": "电流表示数变小，电压表示数变大"
+    }
+  ],
+  "answer": "A",
+  "analysis": "分析：断开$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{2}}$，电阻串联，电流表测量串联电路中的电流，电压表测量$\\mathrm{R_{1}}$两端的电压；<br>断开$\\mathrm{S_{2}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，电阻并联，电流表与$\\mathrm{R_{1}}$串联，电压表测量并联电路两端的电压；<br>根据串并联电路电压和电流的特点以及欧姆定律进行分析．<br>解答：电源电压不变，当断开$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{2}}$，电阻串联，电流表示数为I=<img src=\"https://thumb.zyjl.cn/pic5/latex/152115.png\">；电压表测量$\\mathrm{R_{1}}$两端的电压，即电压表示数U小于电源电压；<br>电源电压不变，当断开$\\mathrm{S_{2}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，电阻并联，电流表与$\\mathrm{R_{1}}$串联，电流表示数为I′$=$<img src=\"https://thumb.zyjl.cn/pic5/latex/18739.png\">；电压表测量并联电路两端的电压，即电压表示数U′等于电源电压；<br>因此I＜I′；U＜U′．<br>故选A<br>点评：本题考查学生识别电路的能力、欧姆定律的灵活应用以及电压表和电流表的正确使用；电学题的关键是识别电路，然后才是相关知识的应用．",
+  "answerIsImage": false,
+  "stemText": "[图]如如图所示电路中，电源电压恒定．断开$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{2}}$，两电表均有示数；再断开$\\mathrm{S_{2}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，此时两电表的示数与前者相比",
+  "answerText": "A 分析：断开$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{2}}$，电阻串联，电流表测量串联电路中的电流，电压表测量$\\mathrm{R_{1}}$两端的电压；\n断开$\\mathrm{S_{2}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，电阻并联，电流表与$\\mathrm{R_{1}}$串联，电压表测量并联电路两端的电压；\n根据串并联电路电压和电流的特点以及欧姆定律进行分析．\n解答：电源电压不变，当断开$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，闭合$\\mathrm{S_{2}}$，电阻串联，电流表示数为I=[图]；电压表测量$\\mathrm{R_{1}}$两端的电压，即电压表示数U小于电源电压；\n电源电压不变，当断开$\\mathrm{S_{2}}$，闭合$\\mathrm{S_{1}}$、$\\mathrm{S_{3}}$，电阻并联，电流表与$\\mathrm{R_{1}}$串联，电流表示数为I′$=$[图]；电压表测量并联电路两端的电压，即电压表示数U′等于电源电压；\n因此I＜I′；U＜U′．\n故选A\n点评：本题考查学生识别电路的能力、欧姆定律的灵活应用以及电压表和电流表的正确使用；电学题的关键是识别电路，然后才是相关知识的应用．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic5/upload/201303/51d6c7eb429a8.png",
+      "local": "images/44/442e3591a455c1feab6aff170bb9f4799e654b07.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/152115.png",
+      "local": "images/17/17fa9277e89430520d94fcdb6c2b7db3cdc3cf0a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic5/latex/18739.png",
+      "local": "images/d8/d866c9d29554a79d5fae14f83a5234c7a901e970.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 23,
+  "formulaFailed": 0,
+  "listType": "单选题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_c5213d3a43870c692b0cb49505515923",
+  "textHash": "e7481ed44f764279130a",
+  "crawledAt": "2026-12-12T09:07:56.347Z"
+}

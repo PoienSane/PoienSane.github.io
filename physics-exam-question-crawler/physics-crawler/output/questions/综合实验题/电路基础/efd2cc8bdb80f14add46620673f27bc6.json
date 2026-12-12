@@ -1,0 +1,73 @@
+{
+  "id": "efd2cc8bdb80f14add46620673f27bc6",
+  "subject": "初中物理",
+  "type": "综合实验题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2005年江苏省宿迁市中考物理试卷（解析版）",
+  "year": "2005",
+  "province": "江苏",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_ST/images0.png\">如图是“伏安法测电阻”的实验电路图．<br>（1）在图中的圆圈内填入电流表、电压表的符号；<br>（2）某同学规范操作，正确测量，测得3组实验数据分别是：$U_{1}=2.4\\,\\mathrm{V}$，$I_{1}=0.20\\,\\mathrm{A}$；$U_{2}=4.5\\,\\mathrm{V}$，$I_{2}=0.38\\,\\mathrm{A}$；$U_{3}=6.0\\,\\mathrm{V}$，$I_{3}=0.50\\,\\mathrm{A}$．请你在虚线框内为他设计一个表格，并把这些数据正确填写在你设计的表格内．<br>（3）根据表格中数据，请你算出待测电阻$R_{x}\\approx$______$\\Omega$．<br>（4）分析表格中的数据，你能得出的一个结论是：______．",
+  "options": [],
+  "answer": "<em>分析：</em>（1）根据两种仪表的使用方法进行判断：电流表要串联在电路中使用，电压表要与被测用电器并联．<br>（2）测量了三次数据，故要建立一个四行四列的表格，标次数、电压值、电流值、电阻值及其单位．<br>（3）将（2）测得的几次电阻值取平均值，即为$R_{x}$的阻值．<br>（4）由表格中的数据分析电阻、电压、电流的特点．<br><em>解答：</em>解：（1）与电阻并联的是电压表，与电阻串联的是电流表．<br><img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/images0.png\"><br>（2）由题意知：共测了3次，表格应有4行；而测量的内容有：次数、电压、电流、电阻，所以共4列．<br>由欧姆定律的变形式：R=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/0.png\">，得：<br>$R_{1}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/1.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/2.png\">$=12\\,\\mathrm{\\Omega }$；$R_{2}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/3.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/4.png\">$=11.84\\,\\mathrm{\\Omega }$；$R_{3}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/5.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/6.png\">$=12\\,\\mathrm{\\Omega }$；<br>故表格如下：<br><table><tbody><tr><td>次数</td><td>电压/U</td><td>电流/A</td><td>电阻$/\\Omega$</td></tr><tr><td>1</td><td>2.4</td><td>0.20</td><td>12</td></tr><tr><td>2</td><td>4.5</td><td>0.38</td><td>11.84</td></tr><tr><td>3</td><td>6.0</td><td>0.50</td><td>12</td></tr></tbody></table>（3）由（2）的测量结果，可得出电阻为：<br>$R_{x}=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/7.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/8.png\">$\\approx 12\\,\\mathrm{\\Omega }$．<br>故答案为：12．<br>（4）从表格知，当电阻一定时，导体中的电流与导体两端电压成正比．<br><em>点评：</em>本题考查了伏安法测电阻的实验的电路图和表格的设计和从数据中得到规律的能力．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "[图]如图是“伏安法测电阻”的实验电路图．\n（1）在图中的圆圈内填入电流表、电压表的符号；\n（2）某同学规范操作，正确测量，测得3组实验数据分别是：$U_{1}=2.4\\,\\mathrm{V}$，$I_{1}=0.20\\,\\mathrm{A}$；$U_{2}=4.5\\,\\mathrm{V}$，$I_{2}=0.38\\,\\mathrm{A}$；$U_{3}=6.0\\,\\mathrm{V}$，$I_{3}=0.50\\,\\mathrm{A}$．请你在虚线框内为他设计一个表格，并把这些数据正确填写在你设计的表格内．\n（3）根据表格中数据，请你算出待测电阻$R_{x}\\approx$______$\\Omega$．\n（4）分析表格中的数据，你能得出的一个结论是：______．",
+  "answerText": "分析：（1）根据两种仪表的使用方法进行判断：电流表要串联在电路中使用，电压表要与被测用电器并联．\n（2）测量了三次数据，故要建立一个四行四列的表格，标次数、电压值、电流值、电阻值及其单位．\n（3）将（2）测得的几次电阻值取平均值，即为$R_{x}$的阻值．\n（4）由表格中的数据分析电阻、电压、电流的特点．\n解答：解：（1）与电阻并联的是电压表，与电阻串联的是电流表．\n[图]\n（2）由题意知：共测了3次，表格应有4行；而测量的内容有：次数、电压、电流、电阻，所以共4列．\n由欧姆定律的变形式：R=[图]，得：\n$R_{1}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；$R_{2}=$[图]$=$[图]$=11.84\\,\\mathrm{\\Omega }$；$R_{3}=$[图]$=$[图]$=12\\,\\mathrm{\\Omega }$；\n故表格如下：\n次数 | 电压/U | 电流/A | 电阻$/\\Omega$ | \n1 | 2.4 | 0.20 | 12 | \n2 | 4.5 | 0.38 | 11.84 | \n3 | 6.0 | 0.50 | 12 | \n（3）由（2）的测量结果，可得出电阻为：\n$R_{x}=$[图]$=$[图]$\\approx 12\\,\\mathrm{\\Omega }$．\n故答案为：12．\n（4）从表格知，当电阻一定时，导体中的电流与导体两端电压成正比．\n点评：本题考查了伏安法测电阻的实验的电路图和表格的设计和从数据中得到规律的能力．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_ST/images0.png",
+      "local": "images/87/8785320d0ae9344795616189b0ef83612dd9a7b0.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/images0.png",
+      "local": "images/33/33c53dd6be23ce6dec9ae4dde15f1bfed849c682.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/0.png",
+      "local": "images/2d/2d5bf5ad70077771b62284d369306f5b56e3ce85.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/1.png",
+      "local": "images/d0/d0033da701fa9cc13ec149c5754ca5072290e06a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/2.png",
+      "local": "images/ac/acbc5b0346fc52dae6955059b944dcc2447e7588.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/3.png",
+      "local": "images/fe/feff1df3ebd5fa31c9490125b0fca6a2fdf2241e.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/4.png",
+      "local": "images/83/835b37efadd6b5641ed78cce97ac355aba4229e3.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/5.png",
+      "local": "images/33/33cacd831b0d0c7035d2d3c8441d58d29a4e7528.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/6.png",
+      "local": "images/f9/f9709022a74231a45c80231ba891b0abae1adc5a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/7.png",
+      "local": "images/80/803d47567fab5497024648161932550bc485df99.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/2013102310570212634713/SYS201310231057021263471027_DA/8.png",
+      "local": "images/18/181166f3fe38e27e0bbba4fe026d7a01b7e855ab.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_efd2cc8bdb80f14add46620673f27bc6",
+  "textHash": "449903b3aa0b2f088ca4",
+  "crawledAt": "2026-12-12T08:39:28.005Z"
+}

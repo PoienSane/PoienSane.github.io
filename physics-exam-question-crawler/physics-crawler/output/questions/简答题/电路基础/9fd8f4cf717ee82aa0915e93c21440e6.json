@@ -1,0 +1,33 @@
+{
+  "id": "9fd8f4cf717ee82aa0915e93c21440e6",
+  "subject": "初中物理",
+  "type": "简答题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "11．在如图1电路中，当闭合开关后，两个电压表指针偏转情况均如图2（a），两个电流表指针偏转情况均如图2（b），则灯L的两端电压为$2\\,\\mathrm{V}$，电阻$R_{2}=4\\,\\mathrm{\\Omega }$，灯L的功率为$3.2\\,\\mathrm{W}$．<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201501/284/0c1f8b64.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 由电路图可知，灯泡L与$\\mathrm{R_{1}}$并联后与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{2}}$测电源的电压，电压表$\\mathrm{V_{1}}$测L两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．根据串联电路的电压特点结合电压表指针位置相同确定量程，根据分度值读出两电压表的示数并求出$\\mathrm{R_{2}}$两端的电压；根据并联电路的电流特点结合电流表指针位置相同确定两电流表的量程，根据分度值读出示数并求出通过灯泡的电流；根据欧姆定律求出$\\mathrm{R_{2}}$的阻值，利用$P=UI$求出灯泡L的功率．</p><p><b>解答</b> 解：由电路图可知，灯泡L与$\\mathrm{R_{1}}$并联后与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{2}}$测电源的电压，电压表$\\mathrm{V_{1}}$测L两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．<br>因串联电路中总电压等于各分电压之和，且两电压表指针的位置相同，<br>所以，电压表$\\mathrm{V_{1}}$的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{V}$，$U_{\\text{并}}=U_{1}=U_{L}=2\\,\\mathrm{V}$，<br>电压表$\\mathrm{V_{2}}$的量程为0～$15\\,\\mathrm{V}$，分度值为$0.5\\,\\mathrm{V}$，$U=10\\,\\mathrm{V}$，<br>则$\\mathrm{R_{2}}$两端的电压：<br>$U_{2}=U-U_{1}=10\\,\\mathrm{V}-2\\,\\mathrm{V}=8\\,\\mathrm{V}$，<br>因并联电路中干路电流等于各支路电流之和，且两电流表指针的位置相同，<br>所以，电流表$\\mathrm{A_{1}}$的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，$I_{1}=0.4\\,\\mathrm{A}$，<br>电流表$\\mathrm{A_{2}}$的量程为0～$3\\,\\mathrm{A}$，分度值为$0.1\\,\\mathrm{A}$，$I=2\\,\\mathrm{A}$，<br>通过灯泡L的电流：<br>$I_{L}=I-I_{1}=2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=1.6\\,\\mathrm{A}$，<br>由I=$\\frac{U}{R}$可得，$\\mathrm{R_{2}}$的阻值：<br>$R_{2}=\\frac{{U}_{2}}{I}=\\frac{8V}{2A}=4\\,\\mathrm{\\Omega }$，<br>灯泡L的功率：<br>$P_{L}=U_{L}I_{L}=2\\,\\mathrm{V}\\times 1.6\\,\\mathrm{A}=3.2\\,\\mathrm{W}$．<br>故答案为：2；4；3.2．</p><p><b>点评</b> 本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的应用，分清电路的连接方式和电表所测的电路元件是解题的关键．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "11．在如图1电路中，当闭合开关后，两个电压表指针偏转情况均如图2（a），两个电流表指针偏转情况均如图2（b），则灯L的两端电压为$2\\,\\mathrm{V}$，电阻$R_{2}=4\\,\\mathrm{\\Omega }$，灯L的功率为$3.2\\,\\mathrm{W}$．\n[图]",
+  "answerText": "分析 由电路图可知，灯泡L与$\\mathrm{R_{1}}$并联后与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{2}}$测电源的电压，电压表$\\mathrm{V_{1}}$测L两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．根据串联电路的电压特点结合电压表指针位置相同确定量程，根据分度值读出两电压表的示数并求出$\\mathrm{R_{2}}$两端的电压；根据并联电路的电流特点结合电流表指针位置相同确定两电流表的量程，根据分度值读出示数并求出通过灯泡的电流；根据欧姆定律求出$\\mathrm{R_{2}}$的阻值，利用$P=UI$求出灯泡L的功率．\n解答 解：由电路图可知，灯泡L与$\\mathrm{R_{1}}$并联后与$\\mathrm{R_{2}}$串联，电压表$\\mathrm{V_{2}}$测电源的电压，电压表$\\mathrm{V_{1}}$测L两端的电压，电流表$\\mathrm{A_{1}}$测$\\mathrm{R_{1}}$支路的电流，电流表$\\mathrm{A_{2}}$测干路电流．\n因串联电路中总电压等于各分电压之和，且两电压表指针的位置相同，\n所以，电压表$\\mathrm{V_{1}}$的量程为0～$3\\,\\mathrm{V}$，分度值为$0.1\\,\\mathrm{V}$，$U_{\\text{并}}=U_{1}=U_{L}=2\\,\\mathrm{V}$，\n电压表$\\mathrm{V_{2}}$的量程为0～$15\\,\\mathrm{V}$，分度值为$0.5\\,\\mathrm{V}$，$U=10\\,\\mathrm{V}$，\n则$\\mathrm{R_{2}}$两端的电压：\n$U_{2}=U-U_{1}=10\\,\\mathrm{V}-2\\,\\mathrm{V}=8\\,\\mathrm{V}$，\n因并联电路中干路电流等于各支路电流之和，且两电流表指针的位置相同，\n所以，电流表$\\mathrm{A_{1}}$的量程为0～$0.6\\,\\mathrm{A}$，分度值为$0.02\\,\\mathrm{A}$，$I_{1}=0.4\\,\\mathrm{A}$，\n电流表$\\mathrm{A_{2}}$的量程为0～$3\\,\\mathrm{A}$，分度值为$0.1\\,\\mathrm{A}$，$I=2\\,\\mathrm{A}$，\n通过灯泡L的电流：\n$I_{L}=I-I_{1}=2\\,\\mathrm{A}-0.4\\,\\mathrm{A}=1.6\\,\\mathrm{A}$，\n由I=$\\frac{U}{R}$可得，$\\mathrm{R_{2}}$的阻值：\n$R_{2}=\\frac{{U}_{2}}{I}=\\frac{8V}{2A}=4\\,\\mathrm{\\Omega }$，\n灯泡L的功率：\n$P_{L}=U_{L}I_{L}=2\\,\\mathrm{V}\\times 1.6\\,\\mathrm{A}=3.2\\,\\mathrm{W}$．\n故答案为：2；4；3.2．\n点评 本题考查了串联电路和并联电路的特点以及欧姆定律、电功率公式的应用，分清电路的连接方式和电表所测的电路元件是解题的关键．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201501/284/0c1f8b64.png",
+      "local": "images/0b/0b81b347fe0a10f81aaed893c347f4eda25a8f5f.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 47,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_9fd8f4cf717ee82aa0915e93c21440e6",
+  "textHash": "850167ecbb06a6b4b118",
+  "crawledAt": "2026-12-12T09:53:40.982Z"
+}

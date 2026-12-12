@@ -1,0 +1,49 @@
+{
+  "id": "44f24f2f6e2edae7dacd7431e19baff8",
+  "subject": "初中物理",
+  "type": "综合应用题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图所示，是家用保温式电饭锅的电路原理图，S是手动、温控一体开关--必须用外力按下才能闭合，但当锅底温度达到大约$103^\\circ\\mathrm{C}$以上时，会自动弹起断开进入保温状态．已知$R_{2}=495\\,\\mathrm{\\Omega }$，电饭锅的额定加热功率为$880\\,\\mathrm{W}$．<br><img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500241766410607.png\"><br>（1）分析电路原理图或根据你的实际生活经验，如果不按下开关S，电饭锅煮熟饭（选填“能”或“不能”）<br>（2）当电饭锅处于正常加热状态时，电路中的电流是多大？<br>（3）当电饭锅处于保温状态时，保温功率是多大？</p>",
+  "options": [],
+  "answer": "<em> </em>（1）不能； （2）$4\\,\\mathrm{A}$； （3）$88\\,\\mathrm{W}$． </p><p><br>试题分析：（1）不按下开关，电路处于保温状态，电功率很小，饭不会熟；<br>（2）S闭合时为加热状态，此时电路中只有$\\mathrm{R_{1}}$，其功率为$880\\,\\mathrm{W}$，电流为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250024176801170.png\">；<br>（3）保温时，两电阻串联，$\\mathrm{R_{1}}$的阻值为：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250024177111460.png\">，<br>串联总电阻为<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002417727976.png\"><br>总功率为：<img src=\"https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250024177421429.png\">",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图所示，是家用保温式电饭锅的电路原理图，S是手动、温控一体开关--必须用外力按下才能闭合，但当锅底温度达到大约$103^\\circ\\mathrm{C}$以上时，会自动弹起断开进入保温状态．已知$R_{2}=495\\,\\mathrm{\\Omega }$，电饭锅的额定加热功率为$880\\,\\mathrm{W}$．\n[图]\n（1）分析电路原理图或根据你的实际生活经验，如果不按下开关S，电饭锅煮熟饭（选填“能”或“不能”）\n（2）当电饭锅处于正常加热状态时，电路中的电流是多大？\n（3）当电饭锅处于保温状态时，保温功率是多大？",
+  "answerText": "（1）不能； （2）$4\\,\\mathrm{A}$； （3）$88\\,\\mathrm{W}$． \n试题分析：（1）不按下开关，电路处于保温状态，电功率很小，饭不会熟；\n（2）S闭合时为加热状态，此时电路中只有$\\mathrm{R_{1}}$，其功率为$880\\,\\mathrm{W}$，电流为[图]；\n（3）保温时，两电阻串联，$\\mathrm{R_{1}}$的阻值为：[图]，\n串联总电阻为[图]\n总功率为：[图]",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/2014082500241766410607.png",
+      "local": "images/17/172617c0612719e654b8554e2c8cdeb852b00924.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250024176801170.png",
+      "local": "images/78/78b4288832213d4a55d9b6e0be4be8dcaaaaac4f.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250024177111460.png",
+      "local": "images/97/9714a86262192f7b803b7a735f74ebd3322009ed.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/20140825002417727976.png",
+      "local": "images/a3/a31cef795705776753f206f53c597852625a4339.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic2/upload/papers/20140825/201408250024177421429.png",
+      "local": "images/d5/d581f87b2d47d1c64222ea4dc18bc504da14f520.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 8,
+  "formulaFailed": 0,
+  "listType": "计算题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_44f24f2f6e2edae7dacd7431e19baff8",
+  "textHash": "416952807415ae174c76",
+  "crawledAt": "2026-12-12T09:04:29.097Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "5b87d146fc7a28fcb910dc13587a738a",
+  "subject": "初中物理",
+  "type": "实验探究题",
+  "topic": "电功率",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "《第15章 电功和电热》2010年单元测试卷（解析版）",
+  "year": "2010",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "资料1：电热淋浴器分为储水式和无水箱式两种．储水式淋浴器要用较长时间把水箱中的水加热，待水温达到要求后用水箱中的热水淋浴；无水箱式淋浴器是使冷水流过电热器就达到需要的温度，立即从喷头喷出供淋浴．<br>资料2：通常情况下，自来水的温度为$16^\\circ\\mathrm{C}$左右，淋浴所需热水温度为$38^\\circ\\mathrm{C}$左右，淋浴所需热水流量约$4\\times 10^{-3}\\,\\mathrm{m^{3}/min}$．比热容$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，家庭电路设计通过的最大电流一般不超过$10\\,\\mathrm{A}$．<br>请根据以上资料通过计算说明，家庭中不宜使用无水箱式电热淋浴器．",
+  "options": [],
+  "answer": "<em>分析：</em>根据公式$Q=cm\\Delta t$先计算水吸收的热量，水吸收的热量等于$1\\,\\mathrm{min}$内电流所做的功，进一步求出无水箱式电热淋浴器的功率，再通过公式$P=UI$求出家庭中的最大功率，二者进行比较．<br><em>解答：</em>解：$1\\,\\mathrm{min}$内流出水的质量$m=\\rho V=1000\\,\\mathrm{kg/m^{3}}\\times 4\\times 10^{-3}\\,\\mathrm{m^{3}}=4\\,\\mathrm{kg}$，<br>水吸收的热量等于电流所做的功$W=Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 4\\,\\mathrm{kg}\\times$（$38^\\circ\\mathrm{C}-16^\\circ\\mathrm{C}$）$=369600\\,\\mathrm{J}$，<br>无水箱式电热淋浴器的功率P=<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026020_DA/0.png\">$=$<img src=\"https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026020_DA/1.png\">$=6160\\,\\mathrm{W}$，<br>家庭电路最大功率$P_{1}=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$，<br>无水箱式电热器的电功率为$6160\\,\\mathrm{W}$，而家庭电路允许的最大电功率仅为$2200\\,\\mathrm{W}$，<br>$6160\\,\\mathrm{W}$＞$2200\\,\\mathrm{W}$，所以不宜使用．<br><em>点评：</em>本题考查热量和电功率的计算以及密度公式的应用，关键是知道水吸收的热量等于电流所做的功．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "资料1：电热淋浴器分为储水式和无水箱式两种．储水式淋浴器要用较长时间把水箱中的水加热，待水温达到要求后用水箱中的热水淋浴；无水箱式淋浴器是使冷水流过电热器就达到需要的温度，立即从喷头喷出供淋浴．\n资料2：通常情况下，自来水的温度为$16^\\circ\\mathrm{C}$左右，淋浴所需热水温度为$38^\\circ\\mathrm{C}$左右，淋浴所需热水流量约$4\\times 10^{-3}\\,\\mathrm{m^{3}/min}$．比热容$c_{\\text{水}}=4.2\\times 10^{3}\\,\\mathrm{J}/$，家庭电路设计通过的最大电流一般不超过$10\\,\\mathrm{A}$．\n请根据以上资料通过计算说明，家庭中不宜使用无水箱式电热淋浴器．",
+  "answerText": "分析：根据公式$Q=cm\\Delta t$先计算水吸收的热量，水吸收的热量等于$1\\,\\mathrm{min}$内电流所做的功，进一步求出无水箱式电热淋浴器的功率，再通过公式$P=UI$求出家庭中的最大功率，二者进行比较．\n解答：解：$1\\,\\mathrm{min}$内流出水的质量$m=\\rho V=1000\\,\\mathrm{kg/m^{3}}\\times 4\\times 10^{-3}\\,\\mathrm{m^{3}}=4\\,\\mathrm{kg}$，\n水吸收的热量等于电流所做的功$W=Q=cm\\Delta t=4.2\\times 10^{3}\\,\\mathrm{J}/$（$kg\\cdot ^\\circ\\mathrm{C}$）$\\times 4\\,\\mathrm{kg}\\times$（$38^\\circ\\mathrm{C}-16^\\circ\\mathrm{C}$）$=369600\\,\\mathrm{J}$，\n无水箱式电热淋浴器的功率P=[图]$=$[图]$=6160\\,\\mathrm{W}$，\n家庭电路最大功率$P_{1}=UI=220\\,\\mathrm{V}\\times 10\\,\\mathrm{A}=2200\\,\\mathrm{W}$，\n无水箱式电热器的电功率为$6160\\,\\mathrm{W}$，而家庭电路允许的最大电功率仅为$2200\\,\\mathrm{W}$，\n$6160\\,\\mathrm{W}$＞$2200\\,\\mathrm{W}$，所以不宜使用．\n点评：本题考查热量和电功率的计算以及密度公式的应用，关键是知道水吸收的热量等于电流所做的功．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026020_DA/0.png",
+      "local": "images/0f/0fd8d2bbf7cf64aa05dc8c12a1c63eabe91d0c76.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/czwl/web/STSource/201310271350436755026505/SYS201310271350436755026020_DA/1.png",
+      "local": "images/e2/e235b057e607e6a11d8192dd3ce4416ed8b71c2b.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 22,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_5b87d146fc7a28fcb910dc13587a738a",
+  "textHash": "e518a06f05b92fafbe9d",
+  "crawledAt": "2026-12-12T09:13:34.120Z"
+}

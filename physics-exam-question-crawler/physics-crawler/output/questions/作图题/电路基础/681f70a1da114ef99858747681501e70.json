@@ -1,0 +1,37 @@
+{
+  "id": "681f70a1da114ef99858747681501e70",
+  "subject": "初中物理",
+  "type": "作图题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "5．如图1所示，电流表$\\mathrm{A_{1}}$示数约为0.1～$0.4\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为1～$1.5\\,\\mathrm{A}$，根据电路图，用笔画线作导线把图2的实物连接起来．（导线不要交叉）<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201504/275/00c207b8.png\">",
+  "options": [],
+  "answer": "<b>分析</b> 根据电路图连接实物图时，可以根据电流流向法进行连接，先从电源的正极出发依次串联电路元件最多的支路，再把并联的部分串联到相应的位置，注意电流表的量程选择及电流方向．</p><p><b>解答</b> 解：<br>根据电流流向法，先从正极出发依次串联电流表$\\mathrm{A_{2}}$、灯泡$\\mathrm{L_{2}}$、电流表A1、开关S回到负极，然后灯泡$\\mathrm{L_{1}}$并联在灯泡$\\mathrm{L_{2}}$和电流表$\\mathrm{A_{1}}$的两端，其中电流表$\\mathrm{A_{2}}$选择大量程，$\\mathrm{A_{1}}$采用小量程．如下图所示：<br><img src=\"https://thumb.zyjl.cn/pic3/quiz/images/201505/13/0b7082fd.png\">．</p><p><b>点评</b> 本题考查了根据电路图连接实物图，实物连接图的关键在于看懂电路图，在连接过程中，注意各元件的次序及电流表的接法，导线不能交叉．",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "5．如图1所示，电流表$\\mathrm{A_{1}}$示数约为0.1～$0.4\\,\\mathrm{A}$，电流表$\\mathrm{A_{2}}$的示数为1～$1.5\\,\\mathrm{A}$，根据电路图，用笔画线作导线把图2的实物连接起来．（导线不要交叉）\n[图]",
+  "answerText": "分析 根据电路图连接实物图时，可以根据电流流向法进行连接，先从电源的正极出发依次串联电路元件最多的支路，再把并联的部分串联到相应的位置，注意电流表的量程选择及电流方向．\n解答 解：\n根据电流流向法，先从正极出发依次串联电流表$\\mathrm{A_{2}}$、灯泡$\\mathrm{L_{2}}$、电流表A1、开关S回到负极，然后灯泡$\\mathrm{L_{1}}$并联在灯泡$\\mathrm{L_{2}}$和电流表$\\mathrm{A_{1}}$的两端，其中电流表$\\mathrm{A_{2}}$选择大量程，$\\mathrm{A_{1}}$采用小量程．如下图所示：\n[图]．\n点评 本题考查了根据电路图连接实物图，实物连接图的关键在于看懂电路图，在连接过程中，注意各元件的次序及电流表的接法，导线不能交叉．",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201504/275/00c207b8.png",
+      "local": "images/31/31bc21ae09b21a35fe764c1fda46d684193cca19.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic3/quiz/images/201505/13/0b7082fd.png",
+      "local": "images/92/9221f3398221ea2b20eb18b900e8bdc7ba2a1bb6.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 11,
+  "formulaFailed": 0,
+  "listType": "解答题",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_681f70a1da114ef99858747681501e70",
+  "textHash": "fbb8fb589d5086e9bac7",
+  "crawledAt": "2026-12-12T10:00:18.567Z"
+}

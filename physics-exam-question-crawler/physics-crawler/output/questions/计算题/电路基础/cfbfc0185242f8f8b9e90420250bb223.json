@@ -1,0 +1,89 @@
+{
+  "id": "cfbfc0185242f8f8b9e90420250bb223",
+  "subject": "初中物理",
+  "type": "计算题",
+  "topic": "电路基础",
+  "tier": "C",
+  "tierDesc": "其它来源",
+  "source": "",
+  "year": "",
+  "province": "",
+  "isZhongkao": false,
+  "isFamous": false,
+  "stem": "<p>如图24所示，电源电压为$12\\,\\mathrm{V}$保持不变。当闭合开关$\\mathrm{S_{0}}$和$\\mathrm{S_{1}}$时，电流表$\\mathrm{A_{1}}$的示数为$0.8\\,\\mathrm{A}$；调整开关$\\mathrm{S_{0}}$、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$的开闭状态，发现某一状态时，电路消耗的电功率最大为<i>P</i>$_{1}$，电流表$\\mathrm{A_{2}}$的示数为$3.6\\,\\mathrm{A}$，<i>R</i>$_{3}$消耗的功率为<i>P</i>$_{2}$；当电路消耗的最小功率为<i>P</i>$_{3}$时，<i>R</i>$_{1}$和<i>R</i>$_{2}$消耗的总功率为<i>P</i>$_{4}$；已知<i>P</i>$_{1}$：<i>P</i>$_{3}=11$：1，求：</p> <p>（1<img src=\"https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image006.gif\" width=\"2\" height=\"2\" class=\"math-img\">）<i>R</i>$_{3}$的阻值； </p> <p>（2）当$\\mathrm{S_{0}}$闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电压表的示数；</p> <p>（3）<i>P</i>$_{2}$和<i>P</i>$_{4}$的比值。</p><p><img src=\"https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image027.gif\" width=\"301\" height=\"345\"></p>",
+  "options": [],
+  "answer": "解：（1）当闭合开关$\\mathrm{S_{0}}$和$\\mathrm{S_{1}}$时，等效电路如图4甲所示；可得</p> <p><i>R</i>$_{3}=_{}=_{}=15\\,\\mathrm{\\Omega }$ （2分）</p> <p><img src=\"https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image037.gif\" width=\"485\" height=\"147\"></p> <p>（2）当开关$\\mathrm{S_{0}}$、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，等效电路如图4乙所示，此时电路消耗的功率最大为<i>P</i>$_{1}$，干路电流<img src=\"https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image006.gif\" width=\"2\" height=\"2\" class=\"math-img\">为<i>I</i>$=3.6\\,\\mathrm{A}+0.8\\,\\mathrm{A}=4.4\\,\\mathrm{A}$；当开关$\\mathrm{S_{0}}$闭合，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，等效电<img src=\"https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image038.gif\" width=\"2\" height=\"3\" class=\"math-img\">路如图4丙所示，此时电路消耗的功率最小为<i>P</i>$_{3}$，电路中电流为<i>I´</i>。</p> <p>$_{}=_{}=_{}=_{}$ 解得：<i>I´</i>$=0.4\\,\\mathrm{A}$ （1分）</p> <p><i>U</i>$_{3}=$<i>I</i><i>´R</i>$_{3}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$ （1分）</p> <p>（3）<i>R</i>$_{1}$、<i>R</i>$_{2}$的电压之和为<i>U</i>´，解得</p> <p>$_{}=_{}=_{}=_{}=_{}$ （1分）</p> <p>注：正确画出等效电路图 （1分）</p> <p>（其他解法正确的，均可相应得分）",
+  "analysis": "",
+  "answerIsImage": false,
+  "stemText": "如图24所示，电源电压为$12\\,\\mathrm{V}$保持不变。当闭合开关$\\mathrm{S_{0}}$和$\\mathrm{S_{1}}$时，电流表$\\mathrm{A_{1}}$的示数为$0.8\\,\\mathrm{A}$；调整开关$\\mathrm{S_{0}}$、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$的开闭状态，发现某一状态时，电路消耗的电功率最大为P$_{1}$，电流表$\\mathrm{A_{2}}$的示数为$3.6\\,\\mathrm{A}$，R$_{3}$消耗的功率为P$_{2}$；当电路消耗的最小功率为P$_{3}$时，R$_{1}$和R$_{2}$消耗的总功率为P$_{4}$；已知P$_{1}$：P$_{3}=11$：1，求：\n （1[图]）R$_{3}$的阻值； \n （2）当$\\mathrm{S_{0}}$闭合，$\\mathrm{S_{1}}$、$\\mathrm{S_{2}}$都断开时，电压表的示数；\n （3）P$_{2}$和P$_{4}$的比值。\n[图]",
+  "answerText": "解：（1）当闭合开关$\\mathrm{S_{0}}$和$\\mathrm{S_{1}}$时，等效电路如图4甲所示；可得\n R$_{3}=_{}=_{}=15\\,\\mathrm{\\Omega }$ （2分）\n [图]\n （2）当开关$\\mathrm{S_{0}}$、$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都闭合时，等效电路如图4乙所示，此时电路消耗的功率最大为P$_{1}$，干路电流[图]为I$=3.6\\,\\mathrm{A}+0.8\\,\\mathrm{A}=4.4\\,\\mathrm{A}$；当开关$\\mathrm{S_{0}}$闭合，$\\mathrm{S_{1}}$和$\\mathrm{S_{2}}$都断开时，等效电[图]路如图4丙所示，此时电路消耗的功率最小为P$_{3}$，电路中电流为I´。\n $_{}=_{}=_{}=_{}$ 解得：I´$=0.4\\,\\mathrm{A}$ （1分）\n U$_{3}=$I´R$_{3}=0.4\\,\\mathrm{A}\\times 15\\,\\mathrm{\\Omega }=6\\,\\mathrm{V}$ （1分）\n （3）R$_{1}$、R$_{2}$的电压之和为U´，解得\n $_{}=_{}=_{}=_{}=_{}$ （1分）\n 注：正确画出等效电路图 （1分）\n （其他解法正确的，均可相应得分）",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image006.gif",
+      "local": "images/96/96d4637f89ef7709d28a8695e507d14354ba8e2d.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image027.gif",
+      "local": "images/bb/bbf9b731cff82580a5ffd216950a1c838581e32f.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image035.gif",
+      "local": "images/fc/fc7f118f3ddb14dcfe2087c743326a76d61fe823.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image036.gif",
+      "local": "images/71/7164a7119390059c0a032bd3dd9bae86d46f0cd6.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image037.gif",
+      "local": "images/47/47ddd0603ec60bcf625ec3c8b0cb3840ff8c9110.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image038.gif",
+      "local": "images/36/368aeedf1c012315dee58119f2a86af5c2a2b5e4.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image039.gif",
+      "local": "images/9f/9fae2892187723809436ad082a961198b2b91d51.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image040.gif",
+      "local": "images/51/510e56a27e439205191606e490a8488035c53d51.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image041.gif",
+      "local": "images/88/88fe1d0b0532c30f10f023fefb676aacb2dfbefa.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image042.gif",
+      "local": "images/e9/e91a3f68df7201dbb8f4dd2abd05a34ad4951ba9.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image043.gif",
+      "local": "images/a2/a20228cdb181c0a7613523b7341d76ac577e43a4.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image044.gif",
+      "local": "images/45/45e33cfce763ecbd3a3cbdffb487e2668b91d09b.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image045.gif",
+      "local": "images/95/95b9b2d3a109b7b443663393def08d5501a9a1f1.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image046.gif",
+      "local": "images/44/4484488fd10477e06522185eeb4c1b187f009c86.gif"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic1/2011/05/17/05/2011051705322857669974.files/image047.gif",
+      "local": "images/15/150a601474c7069147938307c22b0496b89add79.gif"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 44,
+  "formulaFailed": 0,
+  "listType": "",
+  "url": "https://www.1010jiajiao.com/czwl/shiti_id_cfbfc0185242f8f8b9e90420250bb223",
+  "textHash": "b109cfbe8ff114c9a72d",
+  "crawledAt": "2026-12-12T09:04:01.769Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "70f565c211fc865eee872dbbb0b2d200",
+  "subject": "初中物理",
+  "type": "选择题",
+  "topic": "电路基础",
+  "tier": "A",
+  "tierDesc": "中考真题/名校",
+  "source": "2014年初中毕业升学考试（四川眉山卷）物理（解析版）",
+  "year": "2014",
+  "province": "四川",
+  "isZhongkao": true,
+  "isFamous": false,
+  "stem": "<p>如图所示（甲）是某同学探究电流与电压关系的电路图，开关S闭合后，将滑动变阻器的滑片P从a端移至b端，电流表和电压表的示数变化关系如图（乙），则图象可知（ ）<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_ST/SYS201410220402043392216351_ST.001.png\"></p><p>A．电阻R0两端电压与通过R0的电流成正比 </p><p>B．R0的电阻值是$10\\,\\mathrm{\\Omega }$ </p><p>C．该电路最小功率$0.05\\,\\mathrm{W}$ </p><p>D．滑动变阻器R的电功率变化范围0﹣$0.45\\,\\mathrm{W}$</p>",
+  "options": [],
+  "answer": "D",
+  "analysis": "【解析】</p><p>试题分析：电路为串联电路，滑动变阻器阻值等于0时，电压表示数最大为电源电压，所以电源电压为<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.001.png\">。，电流表示数最大，此时可得电阻<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.002.png\">，选项B错。<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.003.png\">为定值电阻，其两端的电压和电流的比值不变，即R0的电流与<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.003.png\">两端的电压成正比，电压决定电流，不能说电流与电压成正比，选项A错。该电路的电流最小时，功率最小，最小功率<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.004.png\">，选项C错。滑动变阻器最大时，电流最小为<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.005.png\">，电路总电阻为<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.006.png\">，整理可得<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.007.png\">。那么电路电流<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.008.png\">,滑动变阻器的电功率<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.009.png\">，根据数学关系可知，当<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.010.png\">时，滑动变阻器消耗的电功率最大，最大为<img src=\"https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.011.png\">，选项D对。</p><p>考点：电功率 欧姆定律</p>",
+  "answerIsImage": false,
+  "stemText": "如图所示（甲）是某同学探究电流与电压关系的电路图，开关S闭合后，将滑动变阻器的滑片P从a端移至b端，电流表和电压表的示数变化关系如图（乙），则图象可知（ ）[图]\nA．电阻R0两端电压与通过R0的电流成正比 \nB．R0的电阻值是$10\\,\\mathrm{\\Omega }$ \nC．该电路最小功率$0.05\\,\\mathrm{W}$ \nD．滑动变阻器R的电功率变化范围0﹣$0.45\\,\\mathrm{W}$",
+  "answerText": "D 【解析】\n试题分析：电路为串联电路，滑动变阻器阻值等于0时，电压表示数最大为电源电压，所以电源电压为[图]。，电流表示数最大，此时可得电阻[图]，选项B错。[图]为定值电阻，其两端的电压和电流的比值不变，即R0的电流与[图]两端的电压成正比，电压决定电流，不能说电流与电压成正比，选项A错。该电路的电流最小时，功率最小，最小功率[图]，选项C错。滑动变阻器最大时，电流最小为[图]，电路总电阻为[图]，整理可得[图]。那么电路电流[图],滑动变阻器的电功率[图]，根据数学关系可知，当[图]时，滑动变阻器消耗的电功率最大，最大为[图]，选项D对。\n考点：电功率 欧姆定律",
+  "images": [
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_ST/SYS201410220402043392216351_ST.001.png",
+      "local": "images/8f/8f71e702dabd0f0c54b9a67f8a595b81aa83e141.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.001.png",
+      "local": "images/6d/6d0ae2ea42122ad10a7ad20fbfb615b55508f2c1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.002.png",
+      "local": "images/e7/e75d9ec3d84b0c456223d3e3226aa7e0c8b13c2a.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.003.png",
+      "local": "images/0a/0a18142870bea63d934ed18d033784eb304a40bd.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.004.png",
+      "local": "images/9c/9cff97a75b993b771d93ffec0609cf2b19eb0c62.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.005.png",
+      "local": "images/09/096aa037ffc19f65c2ddea69f895470ce1a005b9.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.006.png",
+      "local": "images/bf/bff34dfaade30ae22428cffc3dd59a58e1721b21.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.007.png",
+      "local": "images/ff/ff3c7f40464ec0c453eab5e4c722f9b8e2fa67e6.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.008.png",
+      "local": "images/b9/b93c120f6ce9dc7d88b8150a1ed754b60d776bd7.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.009.png",
+      "local": "images/c0/c03e3facd0b471241069166bf54d8b22a1ab4735.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.010.png",
+      "local": "images/61/61d5335a483590f91905b4a8bb7878776d0781a1.png"
+    },
+    {
+      "url": "https://thumb.zyjl.cn/pic6/res/CZWL/web/STSource/2014102204020304235892/SYS201410220402043392216351_DA/SYS201410220402043392216351_DA.011.png",
+      "local": "images/55/555e91a0b1f9e4d204e051d26aa318ea12560bdb.png"
+    }
+  ],
+  "hasImage": true,
+  "formulaCount": 3,
+  "formulaFailed": 0,
+  "listType": "选择题",
+  "url": "http://www.1010jiajiao.com/czwl/shiti_id_70f565c211fc865eee872dbbb0b2d200",
+  "textHash": "7f9b45366942650a8fc6",
+  "crawledAt": "2026-12-12T09:22:35.543Z"
+}
