@@ -4,6 +4,8 @@ import { ctcCollapse, Engine } from '../src/core/engine'
 import { rankPagesForReview } from '../src/core/ranking'
 import { virtualWindow } from '../src/core/virtualWindow'
 import { splitDictText } from '../src/core/dictParser'
+import { isMathLine, lineToLatex, toLatex } from '../src/core/math'
+import { monotonicProgress } from '../src/core/progress'
 import type { Page } from '../src/core/types'
 
 const page = (id: string, status: Page['status'] = 'done', flags: string[] = [], issueCount = 0): Page => ({
@@ -46,6 +48,28 @@ test('virtual page window stays bounded and preserves total scroll geometry', ()
   assert.equal(view.top + (view.end - view.start) * 80 + view.bottom, 10000 * 80)
   assert(view.end - view.start < 30)
   assert.deepEqual(virtualWindow(0, 0, 600), { start: 0, end: 0, top: 0, bottom: 0 })
+})
+
+test('math OCR formatting preserves TeX, converts common glyphs and flags equations', () => {
+  assert.equal(toLatex('v = 1.2 × 10³ kg/m³'), 'v=1.2 \\times 10^{3} kg/m^{3}')
+  assert.equal(toLatex('F ≤ 5 N'), 'F \\le 5 N')
+  assert.equal(toLatex('√(a+b)'), '\\sqrt{a+b}')
+  assert.equal(toLatex('√x'), '\\sqrt{x}')
+  assert.equal(toLatex('\\mathrm{kg}\\times a'), '\\mathrm{kg}\\times a')
+  const mathLine = { id: 'm', box: [0, 0, 20, 10] as [number, number, number, number], angle: 0, script: 'latin' as const, chars: [...'F=ma'].map((text, i) => ({ text, box: [i * 5, 0, i * 5 + 5, 10] as [number, number, number, number], conf: 1, alts: [], src: 'textlayer' as const, flags: [] })), e: 10, src: 'textlayer' as const }
+  assert(isMathLine(mathLine))
+  assert.equal(lineToLatex(mathLine), '$F=ma$')
+  const italicVariable = { ...mathLine, italic: true, chars: [{ ...mathLine.chars[0], text: 'a' }] }
+  assert.equal(lineToLatex(italicVariable), '$a$')
+})
+
+test('download byte progress never regresses across mirror retries', () => {
+  let progress = monotonicProgress(undefined, 43, 100)
+  progress = monotonicProgress(progress, 44, 100)
+  progress = monotonicProgress(progress, 43, 100)
+  assert.deepEqual(progress, { l: 44, total: 100 })
+  progress = monotonicProgress(progress, 48, 120)
+  assert.deepEqual(progress, { l: 48, total: 120 })
 })
 
 test('review ranking prioritizes errors and warnings, with stable tie order', () => {

@@ -199,14 +199,14 @@ export async function extractTextLayer(page: Page, scale: number): Promise<TextL
   const pg = await e.pdf.getPage(page.srcIndex + 1)
   const vp = pg.getViewport({ scale })
   const tc = await pg.getTextContent()
-  type It = { s: string; x: number; y: number; w: number; fs: number }
+  type It = { s: string; x: number; y: number; w: number; fs: number; font: string }
   let items: It[] = []
   for (const it of tc.items as Any[]) {
     if (!it.str || !it.str.trim() && it.str.length === 0) continue
     const m = pdfjs.Util.transform(vp.transform, it.transform)
     const fs = Math.hypot(m[2], m[3]) || Math.hypot(m[0], m[1])
     if (!fs) continue
-    items.push({ s: it.str, x: m[4], y: m[5], w: it.width * scale, fs })
+    items.push({ s: it.str, x: m[4], y: m[5], w: it.width * scale, fs, font: String(it.fontName ?? '') })
   }
   // L4：伪粗体 / 阴影字（同字形 + 位置距离 < 0.08em）
   const kept: It[] = []
@@ -228,15 +228,18 @@ export async function extractTextLayer(page: Page, scale: number): Promise<TextL
   const boxes: Box[] = []
   for (const row of rows) {
     row.sort((a, b) => a.x - b.x)
-    let cur: Char[] = [], curE = 0, lastX1 = -1e9
+    let cur: Char[] = [], curE = 0, lastX1 = -1e9, curBold = false, curItalic = false
     const flush = () => {
       while (cur.length && cur[cur.length - 1].text === ' ') cur.pop()
-      if (cur.length) lines.push({ id: nid('l'), box: lineBoxFromChars(cur), angle: 0, script: 'mixed', chars: cur, e: curE, src: 'textlayer' })
-      cur = []; curE = 0
+      if (cur.length) lines.push({ id: nid('l'), box: lineBoxFromChars(cur), angle: 0, script: 'mixed', chars: cur, e: curE, src: 'textlayer', bold: curBold, italic: curItalic })
+      cur = []; curE = 0; curBold = false; curItalic = false
     }
     for (const it of row) {
       const gap = it.x - lastX1
       if (cur.length && gap > 2.2 * it.fs) flush()
+      const family = String((tc.styles as Any)?.[it.font]?.fontFamily ?? it.font).toLowerCase()
+      curBold ||= /bold|black|heavy|demi|semibold/.test(family)
+      curItalic ||= /italic|oblique|math|cmmi|stix/.test(family)
       if (cur.length && gap > 0.18 * it.fs && cur[cur.length - 1].text !== ' ' && !it.s.startsWith(' ')) cur.push({ text: ' ', box: [lastX1, it.y - it.fs * 0.88, it.x, it.y + it.fs * 0.2], conf: 1, alts: [], src: 'space', flags: [] })
       const cs = [...it.s]
       const ws = cs.map(charW), sw = ws.reduce((a, b) => a + b, 0) || 1

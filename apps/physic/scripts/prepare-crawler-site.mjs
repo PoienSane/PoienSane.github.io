@@ -12,7 +12,7 @@ const source = path.resolve(process.argv[2] || path.join(repo, 'physics-exam-que
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'physics-site-'));
 const stage = path.join(temp, 'stage'), pub = path.join(temp, 'public');
 const reports = ['exam-main-manual-first-15.json','exam-main-manual-16-30.json','exam-main-manual-31-45.json'].map(x => path.join(app, 'data/reports', x));
-const env = { ...process.env, CRAWLER_ENRICH:'1', CRAWLER_MANUAL_REVIEWS:JSON.stringify(reports) };
+const env = { ...process.env, CRAWLER_ENRICH:'1', CRAWLER_REQUIRE_COMPLETE:'1', CRAWLER_MANUAL_REVIEWS:JSON.stringify(reports) };
 function run(program, args, extraEnv = {}) {
   const p = spawnSync(program, args, { cwd:app, stdio:'inherit', env:{...env,...extraEnv} });
   if (p.status !== 0) throw Error(`${path.basename(program)} 失败 (${p.status ?? p.signal})`);

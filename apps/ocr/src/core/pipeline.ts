@@ -130,7 +130,7 @@ export async function ocrImage(engine: Engine, base: Img, o: RunOpts, progress: 
   }
   await tick()
   progress('文本检测', 0.15)
-  const limit = o.detLimit ?? (o.mode === 'fast' ? 1280 : 1920)
+  const limit = o.detLimit ?? (o.mode === 'fast' ? 1280 : 2560)
   let det = await engine.detect(enh, { limit })
   if (!det.boxes.length) det = await engine.detect(base, { limit })
   const boxes = nmsBoxes(det.boxes).sort((a, b) => a.cy - b.cy || a.cx - b.cx)
