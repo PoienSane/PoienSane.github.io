@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:22:24.520Z",
+  "generated_at": "2026-12-13T09:33:09.729Z",
   "rubric": "rule_heuristic_v2",
   "label_count": 105,
   "label_system": {
@@ -10,7 +10,7 @@
   },
   "changes_this_run": {
     "reviewed": 7282,
-    "formulaEdits": 0,
+    "formulaEdits": 136,
     "fillAnswersExtracted": 0,
     "choiceKeysRecovered": 0,
     "typeChanges": 0,
@@ -32,12 +32,15 @@
       "作图": 503,
       "多选": 28
     },
-    "editsByKind": {}
+    "editsByKind": {
+      "lower-point-var": 117,
+      "lower-point-list": 19
+    }
   },
   "correction_summary": {
     "questions_rescored": 7282,
-    "formula_markup_edits": 14582,
-    "questions_with_formula_markup_edits": 2842,
+    "formula_markup_edits": 14718,
+    "questions_with_formula_markup_edits": 2878,
     "fill_answers_recovered": 546,
     "choice_keys_recovered": 3,
     "type_reclassifications": 28,
