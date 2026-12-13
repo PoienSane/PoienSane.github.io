@@ -1,7 +1,6 @@
 // OCR 客户端：优先 Worker，失败自动回退主线程
-import OcrWorker from './ocr.worker?worker&inline'
-import type { Req } from './ocrHost'
-import { OcrHost } from './ocrHost'
+import OcrWorker from './ocr.worker?worker'
+import type { OcrHost, Req } from './ocrHost'
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Ev = { t: string; [k: string]: any }
@@ -46,17 +45,18 @@ export class OcrClient {
       } catch { finish(false) }
     })
   }
-  private useMain() {
+  private async useMain() {
     this.mode = 'main'
     this.worker?.terminate(); this.worker = null
     for (const pending of this.pending.values()) pending.rej(new Error('Worker 已切换到主线程'))
     this.pending.clear()
     this.host?.dispose()
+    const { OcrHost } = await import('./ocrHost')
     this.host = new OcrHost((ev) => this.fire(ev))
   }
-  forceMain() { this.useMain(); this.ready = Promise.resolve() }
+  forceMain() { this.ready = this.useMain() }
   async start() {
-    if (!this.ready) this.ready = (async () => { if (!(await this.startWorker())) this.useMain() })()
+    if (!this.ready) this.ready = (async () => { if (!(await this.startWorker())) await this.useMain() })()
     return this.ready
   }
   private async send<T>(req: Req, transfer?: Transferable[]): Promise<T> {
@@ -74,7 +74,7 @@ export class OcrClient {
     catch (e) {
       const replayable = req.t === 'init' || req.t === 'load' || req.t === 'status' || req.t === 'temp'
       if (retry && this.mode === 'worker' && replayable) {
-        this.useMain()
+        await this.useMain()
         return this.send<T>(req)
       }
       throw e

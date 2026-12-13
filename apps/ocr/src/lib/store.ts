@@ -3,17 +3,18 @@ import { useShallow } from 'zustand/react/shallow'
 import { del as idbDel, get as idbGet, set as idbSet } from 'idb-keyval'
 import { defaultPre, PreOpts, analyzePage } from '../core/preprocess'
 import { defaultPost, PostOpts, postprocessLine } from '../core/post'
-import { defaultRun, RunOpts } from '../core/pipeline'
+import { defaultRun } from '../core/runOptions'
+import type { RunOpts } from '../core/runOptions'
 import { buildBlocks, lineBoxFromChars, markHeadersFooters, nid } from '../core/structure'
 import { scanPage } from '../core/fields'
+import { loadLexicon } from '../core/lexicon'
 import { rotate90 } from '../core/img'
 import type { Block, Box, Char, Doc, Line, Page } from '../core/types'
 import { allLines, lineText } from '../core/types'
 import { CATALOG, getModelBytes, isCached, NetEntry, PACKS } from './models'
 import { ocrClient } from './ocrClient'
 import { Golden, evalGolden, runBench, BenchResult, Metrics } from './bench'
-import { blobToImg, canvasToBlob, ensurePreview, extractTextLayer, imgToCanvas, importFile, inkOutside, pageAssets, renderPage, setPageImage, sources } from './sources'
-import { redactPage } from './exporters'
+import { blobToImg, canvasToBlob, dropPageAssets, ensurePreview, extractTextLayer, imgToCanvas, importFile, inkOutside, pageAssets, renderPage, setPageImage, sources } from './sources'
 
 /* ---------------- 设置 ---------------- */
 export interface Settings {
@@ -53,7 +54,10 @@ export function pickArm(learn: Learn, ctx: string): number {
 export type View = 'view' | 'proof' | 'compare'
 export type Sheet = null | 'export' | 'models' | 'bench' | 'learn' | 'find' | 'privacy' | 'tools' | 'settings' | 'cmd'
 interface Toast { id: number; msg: string; kind: 'info' | 'ok' | 'err' }
-interface UndoEntry { pageId: string; blocks: Block[]; issues: Page['issues']; edited?: boolean }
+interface UndoEntry {
+  pageId: string; blocks: Block[]; issues: Page['issues']; edited?: boolean; redacted?: boolean; imgVer?: number
+  asset?: { blob: Blob; enhBlob?: Blob } | null
+}
 interface Undo { entries: UndoEntry[] }
 
 export interface State {
@@ -146,8 +150,9 @@ export function wire() {
   })()
 }
 export async function refreshModels() {
+  const entries = await Promise.all(CATALOG.map(async (d) => [d.id, await isCached(d)] as const))
   const m: State['models'] = { ...S().models }
-  for (const d of CATALOG) if (m[d.id] !== 'ready') m[d.id] = (await isCached(d)) ? 'cached' : 'none'
+  for (const [id, cached] of entries) if (m[id] !== 'ready') m[id] = cached ? 'cached' : 'none'
   upd({ models: m })
 }
 let engineBackend = ''
@@ -218,6 +223,7 @@ async function processPage(page: Page) {
   page.status = 'running'; page.error = undefined; bump()
   const t0 = performance.now()
   if (entry.docxText) { page.status = 'done'; return }
+  await loadLexicon()
   const post = buildPost()
   let tlBlocks: Block[] = []
   let maskBoxes: Box[] | undefined
@@ -307,8 +313,15 @@ export async function runOcr(indices: number[]) {
 }
 
 /* ---------------- 编辑 / 撤销 ---------------- */
-function snapshotPages(pages: Page[]) {
-  const entries = pages.map((page) => ({ pageId: page.id, blocks: structuredClone(page.blocks), issues: structuredClone(page.issues), edited: page.edited }))
+function snapshotPages(pages: Page[], includeAssets = false) {
+  const entries = pages.map((page) => {
+    const asset = includeAssets ? pageAssets.get(page.id) : undefined
+    return {
+      pageId: page.id, blocks: structuredClone(page.blocks), issues: structuredClone(page.issues), edited: page.edited,
+      redacted: page.redacted, imgVer: page.imgVer,
+      asset: includeAssets ? asset ? { blob: asset.blob, enhBlob: asset.enhBlob } : null : undefined,
+    }
+  })
   if (entries.length) upd({ undo: [...S().undo.slice(-79), { entries }], redo: [] })
 }
 function snapshot(page: Page) { snapshotPages([page]) }
@@ -316,9 +329,21 @@ function restoreTransaction(source: Undo[], destination: Undo[], key: 'undo' | '
   const transaction = source[source.length - 1]; if (!transaction) return
   const targets = transaction.entries.map((entry) => ({ entry, page: S().doc.pages.find((page) => page.id === entry.pageId) })).filter((x): x is { entry: UndoEntry; page: Page } => !!x.page)
   if (!targets.length) { upd({ [key]: source.slice(0, -1) }); return }
-  const reverse = { entries: targets.map(({ page }) => ({ pageId: page.id, blocks: structuredClone(page.blocks), issues: structuredClone(page.issues), edited: page.edited })) }
+  const reverse = { entries: targets.map(({ entry, page }) => {
+    const asset = pageAssets.get(page.id)
+    return {
+      pageId: page.id, blocks: structuredClone(page.blocks), issues: structuredClone(page.issues), edited: page.edited,
+      redacted: page.redacted, imgVer: page.imgVer,
+      asset: entry.asset !== undefined ? asset ? { blob: asset.blob, enhBlob: asset.enhBlob } : null : undefined,
+    }
+  }) }
   for (const { entry, page } of targets) {
     page.blocks = entry.blocks; page.issues = entry.issues; page.edited = entry.edited
+    page.redacted = entry.redacted; page.imgVer = entry.imgVer ?? page.imgVer
+    if (entry.asset !== undefined) {
+      if (entry.asset) setPageImage(page.id, entry.asset.blob, entry.asset.enhBlob)
+      else dropPageAssets(page.id)
+    }
   }
   upd({ [key]: source.slice(0, -1), [key === 'undo' ? 'redo' : 'undo']: [...destination, reverse] })
   bump(); void persist()
@@ -522,8 +547,12 @@ export async function detectBlankPages(): Promise<number[]> {
   bump(); return out
 }
 export async function redactDoc(kinds: string[], pageIdx: number[]): Promise<number> {
+  const pages = [...new Map(pageIdx.map((i) => S().doc.pages[i]).filter((page): page is Page => !!page).map((page) => [page.id, page])).values()]
+  if (!pages.length) return 0
+  const { redactPage } = await import('./redaction')
+  snapshotPages(pages, true)
   let n = 0
-  for (const i of pageIdx) { const p = S().doc.pages[i]; if (p) { snapshot(p); n += await redactPage(p, kinds); p.issues = scanPage(p) } }
+  for (const page of pages) { n += await redactPage(page, kinds); page.issues = scanPage(page) }
   bump(); void persistSoon(); return n
 }
 

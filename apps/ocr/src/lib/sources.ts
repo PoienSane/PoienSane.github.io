@@ -1,17 +1,22 @@
 // 文件来源：PDF / 图片 / TIFF / HEIC / DOCX 导入、渲染、原生文字层提取
-import * as pdfjs from 'pdfjs-dist'
-import PdfWorker from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&inline'
 import type { Img } from '../core/img'
 import { lineBoxFromChars, nid } from '../core/structure'
+import { loadLexicon } from '../core/lexicon'
 import type { Box, Char, Line, Page, SourceFile } from '../core/types'
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Any = any
-let workerReady = false
-function ensurePdfWorker() {
-  if (workerReady) return
-  try { pdfjs.GlobalWorkerOptions.workerPort = new PdfWorker() } catch { /* 回退到 fake worker */ }
-  workerReady = true
+type PdfRuntime = typeof import('pdfjs-dist')
+let pdfRuntime: Promise<PdfRuntime> | null = null
+async function getPdfRuntime(): Promise<PdfRuntime> {
+  if (!pdfRuntime) pdfRuntime = Promise.all([
+    import('pdfjs-dist'),
+    import('pdfjs-dist/build/pdf.worker.min.mjs?worker'),
+  ]).then(([pdfjs, worker]) => {
+    try { pdfjs.GlobalWorkerOptions.workerPort = new worker.default() } catch { /* PDF.js may use its own worker fallback */ }
+    return pdfjs
+  }).catch((error) => { pdfRuntime = null; throw error })
+  return pdfRuntime
 }
 
 interface SourceEntry { file: SourceFile; blob: Blob; pdf?: Any; frames?: Blob[]; docxText?: string[] }
@@ -59,7 +64,7 @@ export async function importFile(file: File): Promise<{ source: SourceFile; page
   const name = file.name, lower = name.toLowerCase()
   const id = nid('s')
   if (lower.endsWith('.pdf') || file.type === 'application/pdf') {
-    ensurePdfWorker()
+    const pdfjs = await getPdfRuntime()
     const data = new Uint8Array(await file.arrayBuffer())
     const pdf = await pdfjs.getDocument({ data: data.slice(), isEvalSupported: false }).promise
     const src: SourceFile = { id, name, kind: 'pdf', size: file.size }
@@ -73,6 +78,7 @@ export async function importFile(file: File): Promise<{ source: SourceFile; page
     return { source: src, pages }
   }
   if (lower.endsWith('.docx')) {
+    await loadLexicon()
     const mammoth: Any = (await import('mammoth/mammoth.browser.js')).default ?? (await import('mammoth/mammoth.browser.js'))
     const r = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() })
     const paras: string[] = String(r.value).split(/\n{2,}|\n/).map((s: string) => s.trim()).filter(Boolean)
@@ -187,6 +193,7 @@ function charW(c: string): number {
 }
 
 export async function extractTextLayer(page: Page, scale: number): Promise<TextLayerResult> {
+  const pdfjs = await getPdfRuntime()
   const e = sources.get(page.srcId)
   if (!e?.pdf) return { lines: [], chars: 0, garbage: 0, boxes: [], reliable: false }
   const pg = await e.pdf.getPage(page.srcIndex + 1)

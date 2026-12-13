@@ -1,13 +1,16 @@
 // OCR 宿主：Worker 与主线程共用同一份逻辑
 import { Engine } from '../core/engine'
 import type { Img } from '../core/img'
-import { ocrImage, prepareBase, RunOpts } from '../core/pipeline'
+import { ocrImage, prepareBase } from '../core/pipeline'
+import type { RunOpts } from '../core/runOptions'
+import { loadLexicon } from '../core/lexicon'
 import type { PreOpts } from '../core/preprocess'
-import { byId, getModelBytes, onNet, parseDict } from './models'
+import { byId, getModelBytes, onNet } from './models'
+import { parseDict } from './dictionaries'
 
 // @ts-ignore 直接引用打包版 ORT（内嵌 wasm 加载器，仅 .wasm 需要外部提供）
 import * as ortWasm from '../vendor/ort.wasm.bundle.min.mjs'
-// @ts-ignore WebGPU 版（同样已去除 import.meta.url）；静态引入以保证 Worker 可打成单文件
+// @ts-ignore WebGPU 版（同样已去除 import.meta.url）；只在 OCR Worker / 主线程回退中加载
 import * as ortGpu from '../vendor/ort.webgpu.bundle.min.mjs'
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -60,11 +63,12 @@ export class OcrHost {
           if (this.loaded.has(id) || id === 'wasm' || id === 'wasmgpu') continue
           const def = byId(id)
           const bytes = await getModelBytes(def, (l, t, n) => this.emit({ t: 'dl', id, l, total: t, note: n }))
+          const dict = def.dict ? await parseDict(def.dict) : undefined
           const providers = this.backend === 'webgpu' ? ['webgpu', 'wasm'] : ['wasm']
           this.emit({ t: 'dl', id, l: def.size, total: def.size, note: '创建会话…' })
-          try { await this.engine!.load(id, bytes, def.dict ? parseDict(def.dict) : undefined, providers) }
+          try { await this.engine!.load(id, bytes, dict, providers) }
           catch (e) {
-            if (providers[0] === 'webgpu') await this.engine!.load(id, bytes, def.dict ? parseDict(def.dict) : undefined, ['wasm'])
+            if (providers[0] === 'webgpu') await this.engine!.load(id, bytes, dict, ['wasm'])
             else throw e
           }
           this.loaded.add(id)
@@ -78,6 +82,7 @@ export class OcrHost {
       case 'ocr': {
         if (!this.engine?.has('det') || !this.engine.has(req.opts.keyA)) throw new Error('模型未加载，请先在“模型管理”中下载')
         const opts = { ...req.opts, useB: req.opts.useB && this.engine.has(req.opts.keyB) }
+        await loadLexicon()
         const out = await ocrImage(this.engine, req.img, opts, (stage, frac) => this.emit({ t: 'progress', stage, frac }))
         const transfer: Transferable[] = []
         const res: any = { blocks: out.blocks, issues: out.issues, stats: out.stats, notes: out.notes, raw: out.raw }

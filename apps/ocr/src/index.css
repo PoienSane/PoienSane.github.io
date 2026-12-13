@@ -76,3 +76,27 @@ button, input, select, textarea { transition: background-color .12s ease-out, bo
 .sw[aria-checked="true"] { background: var(--c-success); }
 .sw[aria-checked="true"]::after { transform: translateX(12px); }
 input[type="range"] { accent-color: var(--c-accent); }
+
+.mobile-page-toggle, .mobile-page-backdrop { display: none; }
+@media (max-width: 1024px) {
+  .ocr-shell { grid-template-columns: 190px minmax(0, 1fr) !important; }
+  .ocr-shell > aside[aria-label="检查器"] { display: none; }
+}
+@media (max-width: 680px) {
+  .ocr-shell { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: 48px minmax(0, 1fr) 22px !important; }
+  .ocr-shell > aside[aria-label="检查器"] { display: none; }
+  .ocr-shell > aside.mobile-page-drawer { position: fixed; inset: 48px auto 22px 0; width: min(84vw, 310px); z-index: 31; transform: translateX(-105%); box-shadow: 12px 0 30px var(--c-shadow); transition: transform .18s ease-out; }
+  .ocr-shell > aside.mobile-page-drawer.mobile-open { transform: translateX(0); }
+  .mobile-page-backdrop { display: block; position: fixed; inset: 48px 0 22px; z-index: 30; border: 0; background: rgba(0,0,0,.32); }
+  .mobile-page-toggle { display: inline-flex; }
+  .ocr-shell header { gap: 4px; padding-inline: 6px; overflow: hidden; }
+  .ocr-shell header > div:first-child, .ocr-shell header .kbd { display: none; }
+  .ocr-shell header .btn { gap: 3px; padding-inline: 6px; font-size: 11px; }
+  .ocr-shell header .seg button { padding-inline: 6px; }
+  .ocr-shell header > div:nth-of-type(2) { flex: 1 1 0%; max-width: 100px; }
+  .ocr-shell header > div:nth-of-type(3) { flex: none; }
+  .ocr-shell header .toolbar-command, .ocr-shell header .toolbar-run, .ocr-shell header .toolbar-retry, .ocr-shell header .toolbar-export { width: 30px; padding-inline: 0; justify-content: center; font-size: 0; }
+  .ocr-shell footer { gap: 8px; padding-inline: 6px; overflow: hidden; white-space: nowrap; }
+  .ocr-shell footer > span:nth-child(2) { display: none; }
+  .ocr-shell footer > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+}
