@@ -1,25 +1,17 @@
 // OCR 主流水线：S1~S10
 import { Engine, DetBox, RecHyp } from './engine'
 import { Img, median, otsu, rotate90, sampleQuad, tick, toGray } from './img'
-import { analyzePage, defaultPre, enhance, estimateSkew, deskewImg, PreOpts, sharpen } from './preprocess'
-import { PostOpts, postprocessLine, defaultPost } from './post'
+import { analyzePage, enhance, estimateSkew, deskewImg, sharpen } from './preprocess'
+import type { PreOpts } from './preprocess'
+import { postprocessLine } from './post'
+import type { RunOpts } from './runOptions'
+export type { RunOpts } from './runOptions'
 import { Hyp, rover, VotedChar } from './rover'
 import { buildBlocks, detectGrids, lineBoxFromChars, mergeAdjacent, nid } from './structure'
 import { scanPage } from './fields'
 import type { Block, Box, Char, FieldIssue, Line, Page, PageStats } from './types'
 import { isHan } from './types'
 
-export interface RunOpts {
-  mode: 'fast' | 'precise'
-  useB: boolean; views: boolean; tau: number
-  lang: 'auto' | 'zh' | 'en'
-  pre: PreOpts; post: PostOpts
-  maskBoxes?: Box[]
-  keepRaw?: boolean
-  keyA: string; keyB: string
-  detLimit?: number
-}
-export const defaultRun: RunOpts = { mode: 'precise', useB: true, views: true, tau: 0.9, lang: 'auto', pre: defaultPre, post: defaultPost, keyA: 'A', keyB: 'B' }
 export type Progress = (stage: string, frac: number) => void
 
 export async function prepareBase(engine: Engine, img: Img, pre: PreOpts): Promise<{ img: Img; orient: number; skew: number; blank: boolean; crop: boolean }> {
@@ -248,4 +240,5 @@ export async function ocrImage(engine: Engine, base: Img, o: RunOpts, progress: 
   return { blocks, issues, stats, enh, notes, lines: merged, raw }
 }
 
-export { defaultPost }
+export { defaultPost } from './post'
+export { defaultRun } from './runOptions'

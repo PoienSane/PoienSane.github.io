@@ -2,6 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { ctcCollapse, Engine } from '../src/core/engine'
 import { rankPagesForReview } from '../src/core/ranking'
+import { virtualWindow } from '../src/core/virtualWindow'
+import { splitDictText } from '../src/core/dictParser'
 import type { Page } from '../src/core/types'
 
 const page = (id: string, status: Page['status'] = 'done', flags: string[] = [], issueCount = 0): Page => ({
@@ -32,6 +34,20 @@ test('CTC decoder handles both logits and normalized probabilities', () => {
   assert(fromProbs.chars.every((c) => c.p >= 0 && c.p <= 1))
 })
 
+test('lazy dictionary parser handles CRLF and a final newline without a phantom class', () => {
+  assert.deepEqual(splitDictText('甲\r\n乙\r\n'), ['甲', '乙'])
+  assert.deepEqual(splitDictText('甲\n乙'), ['甲', '乙'])
+})
+
+test('virtual page window stays bounded and preserves total scroll geometry', () => {
+  const view = virtualWindow(10000, 40000, 600, 80, 5)
+  assert.equal(view.start, 495)
+  assert.equal(view.end, 513)
+  assert.equal(view.top + (view.end - view.start) * 80 + view.bottom, 10000 * 80)
+  assert(view.end - view.start < 30)
+  assert.deepEqual(virtualWindow(0, 0, 600), { start: 0, end: 0, top: 0, bottom: 0 })
+})
+
 test('review ranking prioritizes errors and warnings, with stable tie order', () => {
   const rows = rankPagesForReview([
     page('clean'),
@@ -43,4 +59,6 @@ test('review ranking prioritizes errors and warnings, with stable tie order', ()
   assert.equal(rows[0].score, 100)
   assert.equal(rows[1].firstRisk?.lineId, 'l')
   assert(rows[1].unresolved > 0)
+  const severity = rankPagesForReview([page('low', 'done', ['lowconf']), page('critical', 'done', ['invalid'])])
+  assert.deepEqual(severity.map((row) => row.page.id), ['critical', 'low'])
 })

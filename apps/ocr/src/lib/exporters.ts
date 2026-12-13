@@ -1,12 +1,8 @@
 // 导出：TXT / Markdown / JSON / CSV / XLSX / DOCX / 可搜索 PDF；脱敏
-import { AlignmentType, Document, HeadingLevel, LeaderType, Packer, Paragraph, Tab, Table, TableCell, TableRow, TabStopType, TextRun, WidthType } from 'docx'
-import { PDFDocument, PDFName, PDFString } from 'pdf-lib'
-import * as XLSX from 'xlsx'
-import { scanLine } from '../core/fields'
 import { joinLines, paraText } from '../core/structure'
 import type { Block, Cell, Line, Page } from '../core/types'
 import { lineText } from '../core/types'
-import { blobToImg, canvasToBlob, dropPageAssets, imgToCanvas, pageAssets, setPageImage, sources } from './sources'
+import { blobToImg, canvasToBlob, imgToCanvas, pageAssets, sources } from './sources'
 
 export interface ExportOpts { pages: Page[]; dropHeaders: boolean; dpi: number; quality: number; scale: number; name: string }
 export const saveBlob = (blob: Blob, name: string) => {
@@ -96,7 +92,8 @@ export function toCsv(o: ExportOpts): string {
   const ts = mergedTables(o)
   return '\ufeff' + ts.map((t) => t.rows.map((r) => r.map((c) => (/[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c)).join(',')).join('\n')).join('\n\n')
 }
-export function toXlsx(o: ExportOpts): Blob {
+export async function toXlsx(o: ExportOpts): Promise<Blob> {
+  const XLSX = await import('xlsx')
   const wb = XLSX.utils.book_new()
   const ts = mergedTables(o)
   if (!ts.length) { XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([['（未识别到表格）']]), 'Sheet1') }
@@ -111,13 +108,14 @@ export function toXlsx(o: ExportOpts): Blob {
 
 /* ---------- DOCX ---------- */
 export async function toDocx(o: ExportOpts): Promise<Blob> {
-  const children: (Paragraph | Table)[] = []
+  const { AlignmentType, Document, HeadingLevel, LeaderType, Packer, Paragraph, Tab, Table, TableCell, TableRow, TabStopType, TextRun, WidthType } = await import('docx')
+  const children: (InstanceType<typeof Paragraph> | InstanceType<typeof Table>)[] = []
   const toc = /^(.*?)[.·…]{3,}\s*(\d+)$/
   o.pages.forEach((page, pi) => {
     if (pi > 0) children.push(new Paragraph({ pageBreakBefore: true, children: [] }))
     for (const it of items([page], o.dropHeaders)) {
       if (it.kind === 'table') {
-        const rowsC: TableRow[] = []
+        const rowsC: InstanceType<typeof TableRow>[] = []
         for (let r = 0; r < it.R; r++) {
           const cs = it.cells.filter((c) => c.r === r)
           rowsC.push(new TableRow({
@@ -179,6 +177,7 @@ function invisibleText(page: Page, H: number, fontTag: string): string {
 }
 
 export async function toPdf(o: ExportOpts, progress?: (f: number) => void): Promise<Blob> {
+  const { PDFDocument, PDFString } = await import('pdf-lib')
   const pdf = await PDFDocument.create({ updateMetadata: false })
   pdf.setProducer(''); pdf.setCreator(''); pdf.setTitle(''); pdf.setAuthor('')
   const ctx = pdf.context
@@ -196,7 +195,7 @@ export async function toPdf(o: ExportOpts, progress?: (f: number) => void): Prom
   const cid = ctx.register(ctx.obj({ Type: 'Font', Subtype: 'CIDFontType2', BaseFont: 'GlyphLessFont', CIDSystemInfo: { Registry: PDFString.of('Adobe'), Ordering: PDFString.of('Identity'), Supplement: 0 }, FontDescriptor: desc, DW: 1000, CIDToGIDMap: 'Identity' }))
   const toUni = ctx.register(ctx.stream(tu))
   const font = ctx.register(ctx.obj({ Type: 'Font', Subtype: 'Type0', BaseFont: 'GlyphLessFont', Encoding: 'Identity-H', DescendantFonts: [cid], ToUnicode: toUni }))
-  const srcDocs = new Map<string, PDFDocument>()
+  const srcDocs = new Map<string, import('pdf-lib').PDFDocument>()
   let n = 0
   for (const p of o.pages) {
     n++; progress?.(n / o.pages.length)
@@ -227,42 +226,6 @@ export async function toPdf(o: ExportOpts, progress?: (f: number) => void): Prom
       page.node.addContentStream(ctx.register(stream))
     }
   }
-  void PDFName
   const bytes = await pdf.save({ useObjectStreams: true })
   return new Blob([bytes as BlobPart], { type: 'application/pdf' })
-}
-
-/* ---------- F31 脱敏：删除文字与像素 ---------- */
-export async function redactPage(page: Page, kinds: string[]): Promise<number> {
-  const rects: [number, number, number, number][] = []
-  let removed = 0
-  const handle = (l: Line) => {
-    const { spans } = scanLine(l)
-    const kill = new Set<number>()
-    for (const s of spans) if (s.redact && kinds.includes(s.kind)) for (let i = s.s; i < s.e; i++) kill.add(i)
-    if (!kill.size) return
-    // 合并连续字符的框
-    let run: number[] = []
-    const flush = () => {
-      if (!run.length) return
-      const bs = run.map((i) => l.chars[i].box)
-      rects.push([Math.min(...bs.map((b) => b[0])) - 2, Math.min(...bs.map((b) => b[1])) - 2, Math.max(...bs.map((b) => b[2])) + 2, Math.max(...bs.map((b) => b[3])) + 2]); run = []
-    }
-    for (let i = 0; i < l.chars.length; i++) { if (kill.has(i)) run.push(i); else flush() }
-    flush()
-    removed += kill.size
-    l.chars = l.chars.filter((_, i) => !kill.has(i))
-    l.box = l.chars.length ? [Math.min(...l.chars.map((c) => c.box[0])), Math.min(...l.chars.map((c) => c.box[1])), Math.max(...l.chars.map((c) => c.box[2])), Math.max(...l.chars.map((c) => c.box[3]))] : l.box
-  }
-  for (const b of page.blocks) { b.lines.forEach(handle); b.table?.cells.forEach((c) => c.lines.forEach(handle)) }
-  const a = pageAssets.get(page.id)
-  if (a && rects.length) {
-    const img = await blobToImg(a.blob)
-    const c = imgToCanvas(img); const g = c.getContext('2d')!
-    g.fillStyle = '#000'; for (const r of rects) g.fillRect(r[0], r[1], r[2] - r[0], r[3] - r[1])
-    setPageImage(page.id, await canvasToBlob(c, 'image/jpeg', 0.92), undefined)
-  }
-  if (removed) { page.redacted = true; page.edited = true; page.imgVer++ }
-  void dropPageAssets
-  return removed
 }

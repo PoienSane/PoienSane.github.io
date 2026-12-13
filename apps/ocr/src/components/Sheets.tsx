@@ -3,23 +3,15 @@ import { scanLine, RULES } from '../core/fields'
 import { confGroups } from '../core/lexicon'
 import { allLines, lineText } from '../core/types'
 import { unitTests, Metrics } from '../lib/bench'
-import { saveBlob, toCsv, toDocx, toJson, toMarkdown, toPdf, toTxt, toXlsx, ExportOpts } from '../lib/exporters'
+import type { ExportOpts } from '../lib/exporters'
+import { saveBlob } from '../lib/download'
 import { CATALOG, deleteModel, PACKS } from '../lib/models'
-import { ocrClient } from '../lib/ocrClient'
-import { sources } from '../lib/sources'
+import { pickFiles } from '../lib/filePicker'
 import {
-  ARMS, addFiles, autoCropPage, commitLearning, deletePage, detectBlankPages, downloadOnly, downloadPack, findMatches, newDoc, redactDoc, refreshModels, replaceAll, resume,
+  ARMS, autoCropPage, commitLearning, deletePage, detectBlankPages, downloadOnly, downloadPack, findMatches, newDoc, redactDoc, refreshModels, replaceAll, resume,
   revertAll, rollbackPatch, rotatePage, runBenchmark, runOcr, saveLearn, saveSettings, toast, useStore, undo, loadModels, idsForMode,
 } from '../lib/store'
 import { Group, Icon, Row, Seg, Sheet, Switch, Tag, fmtBytes, pct } from './ui'
-
-export function pickFiles(dir = false) {
-  const i = document.createElement('input'); i.type = 'file'; i.multiple = true
-  i.accept = '.pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff,.heic,.heif,.docx,.bmp,.gif'
-  if (dir) (i as HTMLInputElement & { webkitdirectory: boolean }).webkitdirectory = true
-  i.onchange = () => { if (i.files?.length) void addFiles([...i.files]) }
-  i.click()
-}
 
 /* ---------------- 导出 ---------------- */
 type Fmt = 'pdf' | 'docx' | 'txt' | 'md' | 'json' | 'xlsx' | 'csv'
@@ -49,14 +41,15 @@ function ExportSheet({ close }: { close: () => void }) {
     try {
       const o: ExportOpts = { pages: idx.map((i) => doc.pages[i]), dropHeaders: drop, dpi: settings.exportDpi, quality: q, scale, name: doc.name }
       const base = doc.name.replace(/\.[^.]+$/, '')
+      const exporters = await import('../lib/exporters')
       let blob: Blob
-      if (fmt === 'pdf') blob = await toPdf(o, (f) => setBusy(`生成 PDF ${Math.round(f * 100)}%`))
-      else if (fmt === 'docx') blob = await toDocx(o)
-      else if (fmt === 'xlsx') blob = toXlsx(o)
-      else if (fmt === 'txt') blob = new Blob([toTxt(o)], { type: 'text/plain;charset=utf-8' })
-      else if (fmt === 'md') blob = new Blob([toMarkdown(o)], { type: 'text/markdown;charset=utf-8' })
-      else if (fmt === 'csv') blob = new Blob([toCsv(o)], { type: 'text/csv;charset=utf-8' })
-      else blob = new Blob([toJson(o)], { type: 'application/json' })
+      if (fmt === 'pdf') blob = await exporters.toPdf(o, (f) => setBusy(`生成 PDF ${Math.round(f * 100)}%`))
+      else if (fmt === 'docx') blob = await exporters.toDocx(o)
+      else if (fmt === 'xlsx') blob = await exporters.toXlsx(o)
+      else if (fmt === 'txt') blob = new Blob([exporters.toTxt(o)], { type: 'text/plain;charset=utf-8' })
+      else if (fmt === 'md') blob = new Blob([exporters.toMarkdown(o)], { type: 'text/markdown;charset=utf-8' })
+      else if (fmt === 'csv') blob = new Blob([exporters.toCsv(o)], { type: 'text/csv;charset=utf-8' })
+      else blob = new Blob([exporters.toJson(o)], { type: 'application/json' })
       saveBlob(blob, `${base}.${fmt === 'md' ? 'md' : fmt}`)
       setRes(`已导出 ${idx.length} 页 · ${fmtBytes(blob.size)}`)
     } catch (e) { toast('导出失败：' + (e as Error).message, 'err') } finally { setBusy('') }
@@ -290,7 +283,7 @@ function ToolsSheet({ close }: { close: () => void }) {
       <Group title="OCR 驱动的真脱敏（F31）">
         <Row label="类型">{RULES.filter((r) => r.redact).map((r) => <label key={r.kind} className="flex items-center gap-1"><input type="checkbox" checked={kinds.includes(r.kind)} onChange={(e) => setKinds(e.target.checked ? [...kinds, r.kind] : kinds.filter((k) => k !== r.kind))} />{r.kind}</label>)}</Row>
         <Row label="范围"><Seg value={scope} onChange={setScope} items={[['cur', '当前页'], ['all', '全部页']]} /></Row>
-        <Row label="将处理" hint="像素涂黑 + 文字层字符删除 + 导出时不写元数据，不可恢复（可 ⌘Z 撤销单页，仅限当前会话）"><span className="mono">{preview} 处</span><button className="btn btn-sm btn-danger" disabled={!preview} onClick={async () => { if (!confirm(`将永久移除 ${preview} 处敏感信息（图像与文字）。继续？`)) return; const n = await redactDoc(kinds, idx); setMsg(`已移除 ${n} 个字符及对应像素`) }}>执行脱敏</button></Row>
+        <Row label="将处理" hint="图像像素涂黑并删除文字层；⌘Z 可一次恢复本批所有页面（仅限当前会话），导出或刷新后不可撤销"><span className="mono">{preview} 处</span><button className="btn btn-sm btn-danger" disabled={!preview} onClick={async () => { if (!confirm(`将从图像和文字层移除 ${preview} 处敏感信息。可在当前会话用一次 ⌘Z 撤销本批。继续？`)) return; const n = await redactDoc(kinds, idx); setMsg(`已移除 ${n} 个字符及对应像素`) }}>执行脱敏</button></Row>
       </Group>
       <div className="text-[12px] text-muted">{msg}</div>
     </Sheet>
@@ -306,6 +299,7 @@ function CmdPalette({ close }: { close: () => void }) {
     { l: '导入文件…', h: '⌘O', f: () => pickFiles() }, { l: '导入文件夹…', f: () => pickFiles(true) },
     { l: '识别当前页', f: () => void runOcr([s.cur]) }, { l: '识别全部页面', h: '⌘R', f: () => void runOcr(s.doc.pages.map((_, i) => i)) },
     { l: '识别未处理页面', f: () => void runOcr(s.doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0)) },
+    ...(s.doc.pages.some((p) => p.status === 'error') ? [{ l: `重试失败页面（${s.doc.pages.filter((p) => p.status === 'error').length}）`, f: () => void runOcr(s.doc.pages.map((p, i) => p.status === 'error' ? i : -1).filter((i) => i >= 0)) }] : []),
     { l: '导出…', h: '⌘E', f: open('export') }, { l: '查找替换…', h: '⌘F', f: open('find') },
     { l: '视图：查看', h: '⌘1', f: () => s.set({ view: 'view' }) }, { l: '视图：校对', h: '⌘2', f: () => s.set({ view: 'proof' }) }, { l: '视图：对比', h: '⌘3', f: () => s.set({ view: 'compare' }) },
     { l: '模型管理 / 离线包', f: open('models') }, { l: '基准与回归', f: open('bench') }, { l: '学习 · 词库 · 保护区', f: open('learn') },
@@ -335,7 +329,6 @@ function CmdPalette({ close }: { close: () => void }) {
 export function Sheets() {
   const sheet = useStore((s) => s.sheet), set = useStore((s) => s.set)
   const close = () => set({ sheet: null })
-  void sources; void ocrClient
   switch (sheet) {
     case 'export': return <ExportSheet close={close} />
     case 'models': return <ModelsSheet close={close} />

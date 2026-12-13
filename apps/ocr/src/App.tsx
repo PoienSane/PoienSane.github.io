@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Icon, Group, Row, Seg, Switch, Tag, fmtBytes } from './components/ui'
-import { Sheets, pickFiles } from './components/Sheets'
-import { Viewer } from './components/Viewer'
+import { pickFiles } from './lib/filePicker'
+
+const LazySheets = lazy(() => import('./components/Sheets').then((m) => ({ default: m.Sheets })))
+const LazyViewer = lazy(() => import('./components/Viewer').then((m) => ({ default: m.Viewer })))
 import { renderSamples, SAMPLES } from './lib/bench'
 import { ensurePreview, imgToCanvas, canvasToBlob, pageAssets } from './lib/sources'
 import {
@@ -9,6 +11,7 @@ import {
 } from './lib/store'
 import type { Page } from './core/types'
 import { rankPagesForReview } from './core/ranking'
+import { virtualWindow } from './core/virtualWindow'
 
 /* ---------- 拖放（含文件夹） ---------- */
 async function collectDropped(dt: DataTransfer): Promise<File[]> {
@@ -53,26 +56,44 @@ function Thumb({ page }: { page: Page }) {
 }
 
 /* ---------- 左栏 ---------- */
-function Sidebar() {
+function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => void }) {
   const { doc, cur, rev } = useStore((s) => ({ doc: s.doc, cur: s.cur, rev: s.rev }))
   const set = useStore((s) => s.set)
   const [drag, setDrag] = useState<number | null>(null)
   const [riskSort, setRiskSort] = useState(false)
-  const ranked = riskSort ? rankPagesForReview(doc.pages) : doc.pages.map((page, index) => ({ page, index, score: 0, unresolved: 0, lowConfidence: 0, issueCount: 0 }))
-  void rev
+  const [onlyNeedsReview, setOnlyNeedsReview] = useState(false)
+  const listRef = useRef<HTMLDivElement>(null)
+  const [viewport, setViewport] = useState({ top: 0, height: 640 })
+  const [rankingRev, setRankingRev] = useState(rev)
+  useEffect(() => { const timer = setTimeout(() => setRankingRev(rev), 140); return () => clearTimeout(timer) }, [rev])
+  const riskRows = useMemo(() => rankPagesForReview(doc.pages), [doc.pages, rankingRev])
+  const sorted = riskSort || onlyNeedsReview
+  const ranked = (sorted ? riskRows : [...riskRows].sort((a, b) => a.index - b.index))
+    .filter((row) => !onlyNeedsReview || row.score > 0 || row.page.status !== 'done')
+  const rowPitch = 80
+  const windowed = virtualWindow(ranked.length, viewport.top, viewport.height, rowPitch, 5)
+  const firstVisible = windowed.start
+  const lastVisible = windowed.end
+  useEffect(() => {
+    const el = listRef.current; if (!el) return
+    const update = () => setViewport({ top: el.scrollTop, height: el.clientHeight })
+    update(); const observer = new ResizeObserver(update); observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
   return (
-    <aside className="flex flex-col min-h-0 border-r border-line bg-subtle" aria-label="页面">
-      <div className="flex items-center justify-between px-3 h-9 text-[11px] font-semibold uppercase tracking-wide text-muted flex-none"><span>页面 · {doc.pages.length}</span><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1.5 normal-case tracking-normal" aria-pressed={riskSort} title="按风险评分排序；评分用于复核优先级，并非错误概率" onClick={() => setRiskSort((v) => !v)}>{riskSort ? '原顺序' : '风险优先'}</button></div>
-      <div className="flex-1 overflow-auto px-1.5 pb-2">
-        {ranked.map(({ page: p, index: i, score }) => {
+    <aside className={`mobile-page-drawer flex flex-col min-h-0 border-r border-line bg-subtle ${mobileOpen ? 'mobile-open' : ''}`} aria-label="页面">
+      <div className="flex items-center justify-between gap-1 px-2 h-9 text-[11px] font-semibold uppercase tracking-wide text-muted flex-none"><span>页面 · {doc.pages.length}</span><div className="flex gap-1"><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={riskSort} title="按风险评分排序；评分是复核优先级，不是错误概率" onClick={() => setRiskSort((v) => !v)}>{riskSort ? '原顺序' : '风险优先'}</button><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={onlyNeedsReview} title="隐藏已完成且无风险提示的页面" onClick={() => setOnlyNeedsReview((v) => !v)}>{onlyNeedsReview ? '显示全部' : '仅复核'}</button></div></div>
+      <div ref={listRef} className="flex-1 overflow-auto px-1.5 pb-2" onScroll={(e) => setViewport((v) => ({ ...v, top: e.currentTarget.scrollTop }))}>
+        <div aria-hidden="true" style={{ height: windowed.top }} />
+        {ranked.slice(firstVisible, lastVisible).map(({ page: p, index: i, score }) => {
           const r = p.status === 'done' ? pageRisk(p) : null
           const bad = r ? r.low + r.issues : 0
           return (
-            <div key={p.id} draggable={!riskSort} onDragStart={() => setDrag(i)} onDragOver={(e) => e.preventDefault()} onDrop={() => { if (!riskSort && drag !== null && drag !== i) movePage(drag, i); setDrag(null) }}
-              onClick={() => set({ cur: i, sel: {} })} className="group flex items-center gap-2 p-1.5 rounded-md cursor-pointer mb-0.5" style={{ background: i === cur ? 'var(--c-sel)' : undefined, outline: i === cur ? '1px solid var(--c-accent)' : undefined }}>
+            <div key={p.id} draggable={!sorted} onDragStart={() => setDrag(i)} onDragOver={(e) => e.preventDefault()} onDrop={() => { if (!sorted && drag !== null && drag !== i) movePage(drag, i); setDrag(null) }}
+              onClick={() => { set({ cur: i, sel: {} }); onClose() }} className="group flex items-center gap-2 p-1.5 rounded-md cursor-pointer mb-0.5 h-[78px]" style={{ background: i === cur ? 'var(--c-sel)' : undefined, outline: i === cur ? '1px solid var(--c-accent)' : undefined }}>
               <Thumb page={p} />
               <div className="min-w-0 flex-1 text-[12px]">
-                <div className="flex items-center gap-1"><b>{i + 1}</b>{riskSort && p.status === 'done' && <span className="mono text-attention" title="复核优先级评分，不是错误概率">R{score}</span>}
+                <div className="flex items-center gap-1"><b>{i + 1}</b>{sorted && p.status === 'done' && <span className="mono text-attention" title="复核优先级评分，不是错误概率">R{score}</span>}
                   {p.status === 'running' && <span className="text-accent">识别中…</span>}
                   {p.status === 'error' && <span className="text-danger">失败</span>}
                   {p.status === 'idle' && <span className="text-muted">待识别</span>}
@@ -81,10 +102,10 @@ function Sidebar() {
                 </div>
                 <div className="text-muted text-[11px] truncate">{p.blank ? '空白页' : p.source === 'textlayer' && p.status === 'done' ? '文字层' : p.source === 'mixed' ? '混合页' : p.status === 'done' ? 'OCR' : doc.sources.find((s) => s.id === p.srcId)?.name}</div>
               </div>
-              <div className="hidden group-hover:flex flex-col gap-0.5">
+              {!sorted && <div className="hidden group-hover:flex flex-col gap-0.5">
                 <button className="btn btn-ghost btn-sm !h-5 !px-1" title="上移" onClick={(e) => { e.stopPropagation(); movePage(i, i - 1) }}><Icon n="up" s={11} /></button>
                 <button className="btn btn-ghost btn-sm !h-5 !px-1" title="下移" onClick={(e) => { e.stopPropagation(); movePage(i, i + 1) }}><Icon n="down" s={11} /></button>
-              </div>
+              </div>}
               <div className="hidden group-hover:flex flex-col gap-0.5">
                 <button className="btn btn-ghost btn-sm !h-5 !px-1" title="旋转" onClick={(e) => { e.stopPropagation(); void rotatePage(i, 1) }}><Icon n="rotate" s={11} /></button>
                 <button className="btn btn-ghost btn-sm !h-5 !px-1 btn-danger" title="删除" onClick={(e) => { e.stopPropagation(); deletePage(i) }}><Icon n="trash" s={11} /></button>
@@ -92,6 +113,8 @@ function Sidebar() {
             </div>
           )
         })}
+        <div aria-hidden="true" style={{ height: windowed.bottom }} />
+        {onlyNeedsReview && ranked.length === 0 && <div className="px-3 py-8 text-center text-[12px] text-muted">没有待复核页面，识别状态良好。</div>}
       </div>
       <div className="p-2 border-t border-line flex gap-1 flex-none">
         <button className="btn flex-1 justify-center" onClick={() => pickFiles()}><Icon n="plus" />导入</button>
@@ -179,22 +202,25 @@ function Empty() {
 }
 
 /* ---------- 顶栏 / 状态栏 ---------- */
-function Toolbar() {
+function Toolbar({ onTogglePages }: { onTogglePages: () => void }) {
   const { doc, view, running, progress, settings, dl } = useStore((s) => ({ doc: s.doc, view: s.view, running: s.running, progress: s.progress, settings: s.settings, dl: s.dl }))
   const dling = Object.entries(dl).find(([, v]) => v.l > 0 && v.l < v.total)
   const set = useStore((s) => s.set)
   const done = doc.pages.filter((p) => p.status === 'done').length
+  const failed = doc.pages.map((p, i) => p.status === 'error' ? i : -1).filter((i) => i >= 0)
   const dark = document.documentElement.dataset.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
   return (
     <header className="glass border-b border-line flex items-center gap-3 px-3 h-11 relative z-10" style={{ gridColumn: '1 / -1' }}>
       <div className="flex gap-1.5 mr-1" aria-hidden><i className="w-3 h-3 rounded-full" style={{ background: '#ff5f57' }} /><i className="w-3 h-3 rounded-full" style={{ background: '#febc2e' }} /><i className="w-3 h-3 rounded-full" style={{ background: '#28c840' }} /></div>
+      <button className="btn mobile-page-toggle" title="页面列表" aria-label="打开页面列表" onClick={onTogglePages}><Icon n="layers" /></button>
       <div className="min-w-0 flex items-baseline gap-2"><span className="font-semibold truncate max-w-[260px]">{doc.name}</span>{(doc.pages.length > 0 || dling) && <span className="text-muted text-[12px] whitespace-nowrap">· 已处理 {done}/{doc.pages.length}{dling ? ` · 下载模型 ${dling[0]} ${Math.round((dling[1].l / dling[1].total) * 100)}%` : running ? ` · ${progress.stage} ${Math.round(progress.frac * 100)}%` : ''}</span>}</div>
       <div className="flex-1 flex justify-center"><Seg value={view} onChange={(v) => set({ view: v })} items={[['view', '查看'], ['proof', '校对'], ['compare', '对比']]} /></div>
-      <button className="btn btn-ghost" onClick={() => set({ sheet: 'cmd' })} aria-label="命令面板"><Icon n="cmd" />命令 <span className="kbd">⌘K</span></button>
+      <button className="btn btn-ghost toolbar-command" onClick={() => set({ sheet: 'cmd' })} aria-label="命令面板"><Icon n="cmd" />命令 <span className="kbd">⌘K</span></button>
       {running
-        ? <button className="btn btn-danger" onClick={cancelRun}><Icon n="stop" />停止</button>
-        : <button className="btn btn-primary" disabled={!doc.pages.length} onClick={() => { const pend = doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0); void runOcr(pend.length ? pend : doc.pages.map((_, i) => i)) }}><Icon n="play" />识别</button>}
-      <button className="btn" disabled={!doc.pages.length} onClick={() => set({ sheet: 'export' })}><Icon n="download" />导出</button>
+        ? <button className="btn btn-danger toolbar-run" onClick={cancelRun} aria-label="停止识别"><Icon n="stop" />停止</button>
+        : <button className="btn btn-primary toolbar-run" disabled={!doc.pages.length} onClick={() => { const pend = doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0); void runOcr(pend.length ? pend : doc.pages.map((_, i) => i)) }} aria-label="识别页面"><Icon n="play" />识别</button>}
+      {!running && failed.length > 0 && <button className="btn btn-danger toolbar-retry" title="仅重新识别失败页面" aria-label={`重试失败页面 ${failed.length} 页`} onClick={() => void runOcr(failed)}><Icon n="warn" />重试 {failed.length}</button>}
+      <button className="btn toolbar-export" disabled={!doc.pages.length} onClick={() => set({ sheet: 'export' })}><Icon n="download" />导出</button>
       <button className="btn btn-ghost !px-1.5" aria-label="切换主题" onClick={() => saveSettings({ theme: dark ? 'light' : 'dark' })}><Icon n={dark ? 'sun' : 'moon'} /></button>
       <button className="btn btn-ghost !px-1.5" aria-label="设置" onClick={() => set({ sheet: 'settings' })}><Icon n="gear" /></button>
     </header>
@@ -219,14 +245,16 @@ function StatusBar() {
 
 /* ---------- App ---------- */
 export default function App() {
-  const { doc, settings, toasts } = useStore((s) => ({ doc: s.doc, settings: s.settings, toasts: s.toasts }))
+  const { doc, settings, toasts, sheet } = useStore((s) => ({ doc: s.doc, settings: s.settings, toasts: s.toasts, sheet: s.sheet }))
   const set = useStore((s) => s.set)
   const [over, setOver] = useState(false)
+  const [mobilePages, setMobilePages] = useState(false)
   useEffect(() => { wire(); if ('serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register('./sw.js').catch(() => {}) }, [])
   useEffect(() => { const r = document.documentElement; if (settings.theme === 'auto') delete r.dataset.theme; else r.dataset.theme = settings.theme }, [settings.theme])
   const onKey = useCallback((e: KeyboardEvent) => {
     const mod = e.metaKey || e.ctrlKey, s = useStore.getState()
     const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes((e.target as HTMLElement).tagName)
+    if (e.key === 'Escape' && mobilePages) { setMobilePages(false); return }
     if (mod && e.key.toLowerCase() === 'k') { e.preventDefault(); set({ sheet: s.sheet === 'cmd' ? null : 'cmd' }) }
     else if (mod && e.key.toLowerCase() === 'o') { e.preventDefault(); pickFiles() }
     else if (mod && e.key.toLowerCase() === 'e') { e.preventDefault(); set({ sheet: 'export' }) }
@@ -237,18 +265,19 @@ export default function App() {
     else if (!mod && !typing && s.view !== 'proof' && (e.key === 'ArrowRight' || e.key === 'PageDown')) set({ cur: Math.min(s.doc.pages.length - 1, s.cur + 1), sel: {} })
     else if (!mod && !typing && s.view !== 'proof' && (e.key === 'ArrowLeft' || e.key === 'PageUp')) set({ cur: Math.max(0, s.cur - 1), sel: {} })
     else if (!mod && !typing && (e.key === '[' || e.key === ']')) set({ cur: Math.max(0, Math.min(s.doc.pages.length - 1, s.cur + (e.key === ']' ? 1 : -1))), sel: {} })
-  }, [set])
+  }, [set, mobilePages])
   useEffect(() => { window.addEventListener('keydown', onKey); return () => window.removeEventListener('keydown', onKey) }, [onKey])
   return (
-    <div className="h-full grid" style={{ gridTemplateRows: '44px minmax(0,1fr) 22px', gridTemplateColumns: '216px minmax(0,1fr) 296px' }}
+    <div className="h-full grid ocr-shell" style={{ gridTemplateRows: '44px minmax(0,1fr) 22px', gridTemplateColumns: '216px minmax(0,1fr) 296px' }}
       onDragOver={(e) => { e.preventDefault(); setOver(true) }} onDragLeave={(e) => { if (e.currentTarget === e.target) setOver(false) }}
       onDrop={async (e) => { e.preventDefault(); setOver(false); await addFiles(await collectDropped(e.dataTransfer)) }}>
-      <Toolbar />
-      <Sidebar />
-      <main className="min-h-0 min-w-0 relative">{doc.pages.length ? <Viewer /> : <Empty />}</main>
+      <Toolbar onTogglePages={() => setMobilePages((v) => !v)} />
+      {mobilePages && <button className="mobile-page-backdrop" aria-label="关闭页面列表" onClick={() => setMobilePages(false)} />}
+      <Sidebar mobileOpen={mobilePages} onClose={() => setMobilePages(false)} />
+      <main className="min-h-0 min-w-0 relative"><Suspense fallback={<div className="h-full grid place-items-center text-muted">正在载入工作区…</div>}>{doc.pages.length ? <LazyViewer /> : <Empty />}</Suspense></main>
       <Inspector />
       <StatusBar />
-      <Sheets />
+      {sheet && <Suspense fallback={null}><LazySheets /></Suspense>}
       {over && <div className="fixed inset-0 z-50 flex items-center justify-center pointer-events-none fade-in" style={{ background: 'rgba(9,105,218,.12)', border: '3px dashed var(--c-accent)' }}><div className="glass border border-line rounded-xl px-6 py-4 text-[15px]">松开以导入文件或文件夹</div></div>}
       <div className="fixed bottom-8 left-1/2 -translate-x-1/2 z-[60] flex flex-col gap-2 items-center">
         {toasts.map((t) => <div key={t.id} className="sheet-in glass border rounded-lg px-3 py-1.5 text-[13px]" style={{ borderColor: t.kind === 'err' ? 'var(--c-danger)' : t.kind === 'ok' ? 'var(--c-success)' : 'var(--c-border)', boxShadow: '0 6px 20px var(--c-shadow)' }}>{t.msg}</div>)}

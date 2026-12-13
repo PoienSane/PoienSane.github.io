@@ -8,34 +8,47 @@ export interface ReviewRank {
   unresolved: number
   lowConfidence: number
   issueCount: number
+  riskPoints: number
   firstRisk?: { lineId: string; ci: number }
 }
 
-/**
- * Review priority is a transparent triage score, not a probability that OCR is wrong.
- * It combines character warning density, low-confidence density, validation issues,
- * and explicit failed-page status. Stable input order breaks ties.
- */
+const risky = (flags: string[]) => flags.some((flag) =>
+  flag === 'lowconf' || flag === 'confusable' || flag === 'dupcheck' || flag === 'invalid' || flag === 'disagree' || flag === 'autofix',
+)
+
+/** Transparent triage score, not a probability that OCR is wrong. */
 export function rankPageForReview(page: Page, index: number): ReviewRank {
+  let charCount = 0, lowConfidence = 0, warningCount = 0, riskPoints = 0
+  let firstRisk: ReviewRank['firstRisk']
   const lines = allLines(page)
-  const chars = lines.flatMap((line) => line.chars)
-  const lowConfidence = chars.filter((c) => c.flags.includes('lowconf')).length
-  const warningChars = chars.filter((c) => c.text.trim() && !c.flags.includes('user') && c.flags.some((f) =>
-    f === 'lowconf' || f === 'confusable' || f === 'dupcheck' || f === 'invalid' || f === 'disagree' || f === 'autofix',
-  ))
-  const issueCount = page.issues.filter((issue) => !issue.ok).length
-  const unresolved = warningChars.length + issueCount
-  const riskDensity = warningChars.length / Math.max(1, chars.length)
-  const lowRate = lowConfidence / Math.max(1, chars.length)
+  for (const line of lines) {
+    for (let ci = 0; ci < line.chars.length; ci++) {
+      const c = line.chars[ci]
+      charCount++
+      if (c.flags.includes('lowconf')) lowConfidence++
+      if (c.text.trim() && !c.flags.includes('user') && risky(c.flags)) {
+        warningCount++
+        if (c.flags.includes('lowconf')) riskPoints += 1
+        if (c.flags.includes('confusable')) riskPoints += 2
+        if (c.flags.includes('disagree')) riskPoints += 3
+        if (c.flags.includes('dupcheck')) riskPoints += 5
+        if (c.flags.includes('invalid')) riskPoints += 5
+        if (c.flags.includes('autofix')) riskPoints += 0.75
+        if (!firstRisk) firstRisk = { lineId: line.id, ci }
+      }
+    }
+  }
+  const issueCount = page.issues.reduce((n, issue) => n + Number(!issue.ok), 0)
+  const unresolved = warningCount + issueCount
+  const riskDensity = riskPoints / Math.max(1, charCount)
+  const lowRate = lowConfidence / Math.max(1, charCount)
   const issueRate = issueCount / Math.max(1, lines.length)
   const score = page.status === 'error' ? 100 : page.status !== 'done' ? 0 : Math.round(100 * Math.min(1,
-    0.45 * Math.min(1, riskDensity / 0.35)
-      + 0.30 * Math.min(1, lowRate / 0.25)
-      + 0.25 * Math.min(1, issueRate / 0.5),
+    0.45 * Math.min(1, riskDensity / 1.5)
+      + 0.10 * Math.min(1, lowRate / 0.25)
+      + 0.45 * Math.min(1, issueRate / 0.5),
   ))
-  const first = warningChars.length ? lines.flatMap((line) => line.chars.map((c, ci) => ({ lineId: line.id, ci, c })))
-    .find((x) => x.c.text.trim() && !x.c.flags.includes('user') && x.c.flags.some((f) => f === 'lowconf' || f === 'confusable' || f === 'dupcheck' || f === 'invalid' || f === 'disagree' || f === 'autofix')) : undefined
-  return { index, page, score, unresolved, lowConfidence, issueCount, firstRisk: first ? { lineId: first.lineId, ci: first.ci } : undefined }
+  return { index, page, score, unresolved, lowConfidence, issueCount, riskPoints, firstRisk }
 }
 
 export function rankPagesForReview(pages: Page[]): ReviewRank[] {

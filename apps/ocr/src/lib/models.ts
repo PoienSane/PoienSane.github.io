@@ -1,7 +1,4 @@
 // 模型目录、下载、SHA-256 校验、Cache Storage 持久化（下载一次，之后完全离线）
-import dictV4 from '../assets/dict_v4.txt?raw'
-import dictV5 from '../assets/dict_v5.txt?raw'
-
 export interface ModelDef {
   id: 'det' | 'A' | 'B' | 'C' | 'ori' | 'wasm' | 'wasmgpu'
   name: string; desc: string; size: number; sha256: string; urls: string[]
@@ -28,12 +25,6 @@ export const PACKS: { id: 'fast' | 'precise' | 'pro'; name: string; ids: ModelDe
   { id: 'precise', name: '精准包（推荐）', ids: ['wasm', 'det', 'A', 'B', 'ori'] },
   { id: 'pro', name: '专业包', ids: ['wasm', 'det', 'A', 'B', 'ori', 'C'] },
 ]
-
-export const parseDict = (kind: 'v4' | 'v5'): string[] => {
-  const d = (kind === 'v4' ? dictV4 : dictV5).split('\n').map((s) => s.replace('\r', ''))
-  if (d[d.length - 1] === '') d.pop()
-  return d
-}
 
 /* ---------- 网络请求日志（F35） ---------- */
 export interface NetEntry { t: number; url: string; kind: 'model' | 'runtime'; bytes: number; ok: boolean; ms: number; note?: string }
