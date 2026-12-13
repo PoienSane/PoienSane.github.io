@@ -19,12 +19,30 @@ const sha = (algorithm, x) => crypto.createHash(algorithm).update(x).digest('hex
 export function reviewedQuestionType(q, reviews = reviewedTypes) {
   const review = reviews[q.id];
   if (!review) return { type: q.type, stale: false, corrected: false };
-  const valid = ['填空题', '实验探究题', '作图题'].includes(review.type) &&
+  const valid = ['填空题', '实验探究题', '作图题', '综合分析题'].includes(review.type) &&
     review.fingerprint === sha('sha256', JSON.stringify(q));
   return valid ? { type: review.type, stale: false, corrected: true } :
     { type: q.type, stale: true, corrected: false };
 }
 const clean = html => cheerio.load(html || '', null, false).text().replace(/\s+/g, ' ').trim();
+
+// Some source records label an entire multipart exercise as a choice question
+// merely because one internal sub-question has A-D options. Keep the whole item
+// together and route it away from single-choice papers when it has several
+// numbered parts and multiple answer blanks. This is a conservative triage rule;
+// its output remains flagged for human type confirmation.
+export function inferCompositeChoiceType(q) {
+  if (q?.type !== '选择题' || (q.options || []).length) return null;
+  const text = (q.stem || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim()
+    .split(/复制答案|考点分析|相关试题推荐|查看答案/)[0];
+  const labels = [...text.matchAll(/(?:^|\s)([A-DＡ-Ｄ])[.．、:：]/g)]
+    .map(match => match[1].normalize('NFKC')).join('');
+  if (labels !== 'ABCD') return null;
+  const subquestions = matchCount(/(?:[（(][1-9][）)]|⑴|⑵|⑶|⑷|⑸|⑹|⑺|⑻|⑼)/g, text);
+  const blanks = matchCount(/_{3,}|＿{3,}/g, text);
+  if (subquestions < 2 || blanks < 2) return null;
+  return /实验|探究|测量/.test(text) ? '实验探究题' : '综合分析题';
+}
 function extractBlankAnswers(answer, expected) {
   if (!answer || !Number.isInteger(expected) || expected < 1 || expected > 20) return [];
   const plain = clean(answer);
@@ -262,8 +280,10 @@ export function convertQuestion(q, resolve) {
   const formulaReview = reviewedFormula(q);
   q = formulaReview.question;
   if (review.corrected) q = { ...q, type: review.type };
+  const inferredCompositeType = !review.corrected ? inferCompositeChoiceType(q) : null;
+  if (inferredCompositeType) q = { ...q, type: inferredCompositeType };
   const flags = new Set(), manifest = Array.isArray(q.images) ? q.images : [];
-  if (review.stale) flags.add('needs_review_type');
+  if (review.stale || inferredCompositeType) flags.add('needs_review_type');
   if (formulaReview.stale) flags.add('needs_review_formula_review_stale');
   const safe = h => sanitizeHtml(h, manifest, resolve, flags);
   const separated = separateLeakedTail(q.stem);
@@ -356,5 +376,5 @@ export function convertQuestion(q, resolve) {
   const year = /^\d{4}$/.test(q.year || '') ? +q.year : null;
   const rawSource = q.source || null, examType = rawSource && (/中考|学业水平/.test(rawSource) ? '中考' : /期末/.test(rawSource) ? '期末' : /期中/.test(rawSource) ? '期中' : /模拟/.test(rawSource) ? '模拟' : /月考/.test(rawSource) ? '月考' : null);
   const imageNames = [...new Set([...stem.matchAll(/\/api\/img\/([^"']+)/g), ...options.flatMap(o => [...o.html.matchAll(/\/api\/img\/([^"']+)/g)]), ...answer.matchAll(/\/api\/img\/([^"']+)/g), ...analysis.matchAll(/\/api\/img\/([^"']+)/g)].map(m => m[1]))];
-  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:blankAnswers, analysis, subs, difficulty, difficulty_source:'rule_heuristic_v2', difficulty_score:+score.toFixed(2), difficulty_reasons:difficultyReasons, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
+  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:blankAnswers, analysis, subs, difficulty, difficulty_source:'rule_heuristic_v2', difficulty_score:+score.toFixed(2), difficulty_reasons:difficultyReasons, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(inferredCompositeType ? [`自动识别为含多个小问和多个填空的综合题，暂按${inferredCompositeType}组卷；需人工确认题型。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
 }

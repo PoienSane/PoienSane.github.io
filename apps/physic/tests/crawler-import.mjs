@@ -3,16 +3,17 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { convertQuestion, splitChoice, separateLeakedTail, makeImageResolver, auditMath, choiceSplitPreservesContent, reviewedChoiceKey, reviewedQuestionType } from '../pipeline/crawler-import.mjs';
+import { convertQuestion, splitChoice, separateLeakedTail, makeImageResolver, auditMath, choiceSplitPreservesContent, reviewedChoiceKey, reviewedQuestionType, inferCompositeChoiceType } from '../pipeline/crawler-import.mjs';
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'physics-import-'));
 try {
   const rawTypeExample = { id:'type-sample', type:'选择题', stem:'电能为____J', options:[], answer:'5', analysis:'', images:[] };
   const typeFingerprint = crypto.createHash('sha256').update(JSON.stringify(rawTypeExample)).digest('hex');
   const typeReviews = { 'type-sample': { type:'填空题', fingerprint:typeFingerprint } };
   assert.deepEqual(reviewedQuestionType(rawTypeExample, typeReviews), { type:'填空题', stale:false, corrected:true });
+  assert.deepEqual(reviewedQuestionType(rawTypeExample, { 'type-sample': { type:'综合分析题', fingerprint:typeFingerprint } }), { type:'综合分析题', stale:false, corrected:true });
   assert.deepEqual(reviewedQuestionType({ ...rawTypeExample, stem:'内容已变____' }, typeReviews), { type:'选择题', stale:true, corrected:false });
   assert.equal(reviewedQuestionType(rawTypeExample, { 'type-sample': { type:'选择题', fingerprint:typeFingerprint } }).stale, true);
-  const rawSource = fs.readFileSync(new URL('../../../physics-crawler/output/all_questions.jsonl', import.meta.url), 'utf8').split('\n').filter(Boolean).map(JSON.parse);
+  const rawSource = fs.readFileSync(new URL('../../../physics-exam-question-crawler/physics-crawler/output/all_questions.jsonl', import.meta.url), 'utf8').split('\n').filter(Boolean).map(JSON.parse);
   const lowercasePoints = convertQuestion({
     id:'000a21c4bad85a5f5be975af4af14480', type:'填空题',
     stem:'<p>如右图所示在纯水中的a、b两点和盐水中的c点，________点的压强最小，________点的压强最大，纯水在b点向下的压强________（填“大于”或“小于”或“等于”）在b点向上的压强。</p>',
@@ -20,6 +21,34 @@ try {
   }, () => null);
   assert.match(lowercasePoints.stem, /纯水中的\$a,b\$两点和盐水中的\$c\$点/);
   assert.match(lowercasePoints.stem, /在\$b\$点向下的压强/);
+  const compositeChoiceRaw = rawSource.find(x => x.id === '8fe490e06e02f2beb24d0718fb323394');
+  assert(compositeChoiceRaw);
+  const compositeQuestion = convertQuestion(compositeChoiceRaw, () => null);
+  assert.equal(compositeQuestion.type, '综合分析');
+  assert.equal(compositeQuestion.crawler_original_type, '选择题');
+  assert.equal(compositeQuestion.options.length, 0);
+  assert.equal(compositeQuestion.choice_key, null);
+  assert(!compositeQuestion.quality_flags.includes('needs_review_choice_answer'));
+  assert(!compositeQuestion.quality_flags.includes('needs_review_type'));
+  const mirrorExperimentRaw = rawSource.find(x => x.id === 'a7a0a718419227c04e411e2b5eb00269');
+  assert(mirrorExperimentRaw);
+  assert.equal(inferCompositeChoiceType(mirrorExperimentRaw), '实验探究题');
+  const mirrorExperiment = convertQuestion(mirrorExperimentRaw, () => null);
+  assert.equal(mirrorExperiment.type, '实验探究');
+  assert.equal(mirrorExperiment.options.length, 0);
+  assert.equal(mirrorExperiment.choice_key, null);
+  assert(!mirrorExperiment.quality_flags.includes('needs_review_type'));
+  assert(mirrorExperiment.quality_notes.some(note => note.includes('已核对并将来源题型')));
+  const compositeCandidates = rawSource.filter(q => inferCompositeChoiceType(q));
+  assert.equal(compositeCandidates.length, 39, '更新完整快照时应复核组合题候选数');
+  for (const candidate of compositeCandidates) {
+    const result = convertQuestion(candidate, () => null);
+    assert.notEqual(result.type, '单选', `组合题误进入单选题组卷: ${candidate.id}`);
+    assert.equal(result.options.length, 0, `组合题被拆成选择题选项: ${candidate.id}`);
+  }
+  const contaminatedChoice = rawSource.find(x => x.id === '2d6d411a126929b77fb4fcfab207e77f');
+  assert(contaminatedChoice);
+  assert.equal(inferCompositeChoiceType(contaminatedChoice), null, '题目后附的推荐题不能触发组合题分类');
   const correctedRaw = rawSource.find(x => x.id === 'cff6e42e03fea13c731f1af1e376dba2');
   assert(correctedRaw);
   const correctedType = convertQuestion(correctedRaw, () => null);
