@@ -87,6 +87,8 @@ function loadTheme(): Theme {
 export default function App() {
   const offline = useOffline();
   const timer = useChessClock();
+  // 自定义棋钟：分钟 + 每步加秒。默认 10 分钟无加秒，和常见快棋接近。
+  const [customClock, setCustomClock] = useState({ minutes: 10, increment: 0 });
   const [engineGeneration, setEngineGeneration] = useState(0);
   const [theme, setTheme] = useState<Theme>(loadTheme);
   useEffect(() => { try { localStorage.setItem("chess-theme-v1", theme); } catch { /* 可继续使用 */ } }, [theme]);
@@ -796,8 +798,12 @@ export default function App() {
             </div>
           </div>
         </div>
-        {timer.clock.control !== "off" && <span className="chess-clock-time" aria-label={`${COLOR_ZH[color]}剩余时间`}>{clockText(timer.clock[color])}</span>}
-        {turn === color && !over && <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-zinc-300">走棋方</span>}
+        <div className="clock-slot">
+          {timer.clock.control !== "off"
+            ? <span className="chess-clock-time" aria-label={`${COLOR_ZH[color]}剩余时间`}>{clockText(timer.clock[color])}</span>
+            : <span className="chess-clock-time is-off" aria-hidden="true">-:--</span>}
+          <span className={"turn-badge" + (turn === color && !over ? " is-active" : "")} aria-hidden={!(turn === color && !over)}>走棋方</span>
+        </div>
       </div>
     );
   };
@@ -915,7 +921,12 @@ export default function App() {
           {resumeRequired && !recoverable && <div className="session-actions"><span>对局已暂停；恢复后 AI 对战仍需手动继续。</span><button className="file-action" onClick={() => setResumeRequired(false)}>继续对局</button></div>}
 
           <div className="clock-controls" aria-label="练习棋钟">
-            <label>棋钟 <select className="setting-select" aria-label="棋钟赛制" value={timer.clock.control} onChange={e => { if (timer.clock.running && !confirm("切换赛制会重置棋钟，确定继续？")) return; timer.select(e.target.value); }}>{CLOCKS.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label>
+            <label>棋钟 <select className="setting-select" aria-label="棋钟赛制" value={timer.clock.control} onChange={e => { if (timer.clock.running && !confirm("切换赛制会重置棋钟，确定继续？")) return; timer.select(e.target.value); }}>{CLOCKS.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}{timer.clock.control === "custom" && <option value="custom">自定义 {Math.round(timer.clock.w / 60000)} 分钟{ timer.clock.increment ? ` + ${timer.clock.increment / 1000} 秒` : ""}</option>}</select></label>
+            <label className="clock-custom">自定义
+              <input className="setting-input clock-num" type="number" min={1} max={180} step={1} value={customClock.minutes} aria-label="自定义用时分钟" onChange={e => setCustomClock(c => ({ ...c, minutes: Math.min(180, Math.max(1, Math.round(Number(e.target.value) || 1))) }))} /> 分钟
+              <input className="setting-input clock-num" type="number" min={0} max={60} step={1} value={customClock.increment} aria-label="自定义每步加秒" onChange={e => setCustomClock(c => ({ ...c, increment: Math.min(60, Math.max(0, Math.round(Number(e.target.value) || 0))) }))} /> 秒/步
+              <button type="button" className="file-action" onClick={() => { if (timer.clock.running && !confirm("切换赛制会重置棋钟，确定继续？")) return; timer.selectCustom(customClock.minutes, customClock.increment); }}>使用</button>
+            </label>
             {timer.clock.control !== "off" && <><button type="button" className="file-action" disabled={!!timer.clock.expired || over || !live || !!recoverable || resumeRequired || (humanColor === "ai" && aiPaused)} onClick={() => timer.clock.running ? timer.pause() : timer.start(turn)}>{timer.clock.running ? "暂停计时" : "开始计时"}</button><small>练习计时 · 刷新或新局重置；超时不自动判定胜负</small></>}
           </div>
           <PlayerBar color={opp(bottom)} />

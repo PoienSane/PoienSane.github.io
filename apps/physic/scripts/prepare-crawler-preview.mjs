@@ -53,7 +53,8 @@ const compact = rows.map(q => {
   buckets.get(bucket).push({id:q.id,answer:q.answer,analysis:q.analysis,ans_text:q.ans_text || '',images:q.images || []});
   // Keep a missing-answer-image sentinel so paper eligibility cannot hide it.
   const placeholder = /class\s*=\s*["'][^"']*\bimg-ph\b|题图(?:暂未导入|待核对)/i.test((q.answer||'')+' '+(q.analysis||''));
-  return {...q, answer:placeholder ? '<span class="img-ph">题图待核对</span>' : '', analysis:'', ans_text:'', images:[]};
+  // search 是题干+选项的拼接缓存，索引里不再重复存一份（客户端用题干/选项重建），省约 5MB。
+  return {...q, answer:placeholder ? '<span class="img-ph">题图待核对</span>' : '', analysis:'', ans_text:'', images:[], search:''};
 });
 const detailDir = path.join(target,'data','details',version);
 fs.mkdirSync(detailDir,{recursive:true});

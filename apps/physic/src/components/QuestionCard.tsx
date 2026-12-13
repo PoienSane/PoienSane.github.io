@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import renderMathInElement from "katex/contrib/auto-render";
 import type { Q } from "@/lib/types";
 import { blankEqual, choiceEqual } from "@/lib/grade";
+import { prefetchQuestion } from "@/lib/data";
 import { record, setNote, toggleFav, toggleMastered, useStore } from "@/lib/store";
 
 export const LV = ["", "L1", "L2 中档偏基础", "L3 中档", "L4 较难", "L5 规则高档"];
@@ -117,7 +118,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
   const needsReview = q.quality_flags.some((f) => f.startsWith("needs_review"));
 
   return (
-    <article id={"q-" + q.id} className={"card " + (focused ? "focus" : "")}>
+    <article id={"q-" + q.id} className={"card " + (focused ? "focus" : "")} onMouseEnter={() => prefetchQuestion(q)} onFocus={() => prefetchQuestion(q)}>
       {!hideMeta && (
         <div className="meta-row" style={{ color: "var(--mut)" }}>
           {no !== undefined && <span className="no">{no}</span>}

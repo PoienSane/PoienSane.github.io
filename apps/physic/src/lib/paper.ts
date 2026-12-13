@@ -108,7 +108,7 @@ const sections = (unit = false): SectionSpec[] => [
   S("四、计算题", "item", ["计算"], 2, unit ? 12 : 20, { long: true }),
   S("五、综合实验题", "item", ["实验探究"], 2, unit ? 16 : 28, { long: true, variant: "hardExperiment" }),
 ];
-const NOTE = "通用练习蓝图：12 道单选、2 道单问作图、3 道实验填空大题（每题至少 5 空）、2 道多问计算、2 道高难度多空综合实验（按题干任务信号优先，难度仍需人工复核）；不是某校原卷";
+const NOTE = "名校风格练习蓝图：12 道单选（基础/中档/较难约 1:2:1）、2 道单问作图、3 道实验填空大题（每题至少 5 空）、2 道多问计算、2 道高难度多空综合实验（优先 L5 压轴，按题干任务信号排序；难度为规则估计，仍需人工复核）；不是某校原卷";
 export const PRESETS: Record<string, BP> = {
   unit: { title: "单元测试", minutes: 60, total: 50, note: NOTE, sections: sections(true) },
   mid: { title: "期中考试", minutes: 90, total: 100, note: NOTE, sections: sections() },
@@ -117,7 +117,8 @@ export const PRESETS: Record<string, BP> = {
     domainShare: { 力: 0.36, 电: 0.32, 热: 0.12, 光: 0.09, 声: 0.04, 电磁: 0.07 } },
 };
 
-const DIFF_TARGET: Record<string, number> = { easy: 0.6, mid: 0.3, hard: 0.1 };
+// 名校月考/中考模拟的难度重心偏中上：基础题少、中档为主、压轴占比更高。
+const DIFF_TARGET: Record<string, number> = { easy: 0.25, mid: 0.45, hard: 0.3 };
 const clsOf = (d: number) => (d <= 2 ? "easy" : d === 3 ? "mid" : "hard");
 
 function hamming(a: string | null, b: string | null) {
@@ -276,8 +277,9 @@ export async function buildPaper(p: { preset: string; grade: string; unit?: stri
       const fresh = r.topics.reduce((a, t) => a + 1 / (1 + (topicHits.get(t) ?? 0)), 0) / r.topics.length;
       s += 1.5 * fresh;
     }
-    // 难度配额
+    // 难度配额；同条件下更难的题略有加成（压轴位仍然单独要求 L5）。
     s *= objective ? diffBonus(r) : subjectiveBonus(r);
+    s *= 1 + 0.16 * Math.max(0, r.difficulty - 3);
     // 板块缺口（仅中考）
     if (dShare && r.domain in dShare) {
       const target = dShare[r.domain] / Object.values(dShare).reduce((a, b) => a + b, 0);
