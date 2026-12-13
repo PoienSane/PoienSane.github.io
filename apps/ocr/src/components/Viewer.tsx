@@ -255,7 +255,7 @@ function DocumentToolbar({ fileKind, pageNumber, pageCount, zoom, setZoom, boxes
   continuous: boolean; setContinuous: (v: boolean) => void; onNavigate: (delta: number) => void
 }) {
   const set = useStore((s) => s.set)
-  const action = (title: string, icon: string, fn: () => void, pressed?: boolean) => <button key={title} className="doc-tool" title={title} aria-label={title} aria-pressed={pressed} onClick={fn}><Icon n={icon} s={15} /></button>
+  const action = (title: string, icon: string, fn: () => void, pressed?: boolean, disabled = false) => <button key={title} className="doc-tool" title={title} aria-label={title} aria-pressed={pressed} disabled={disabled} onClick={fn}><Icon n={icon} s={15} /></button>
   return <div className="document-toolbar" role="toolbar" aria-label="文档工具">
     <div className="document-toolbar-group"><span className="document-kind">{fileKind === 'pdf' ? 'PDF' : fileKind === 'docx' ? 'DOC' : 'IMG'}</span><button className="doc-tool" title="上一页" aria-label="上一页" onClick={() => onNavigate(-1)}>‹</button><span className="document-page-count">{pageNumber} / {pageCount}</span><button className="doc-tool" title="下一页" aria-label="下一页" onClick={() => onNavigate(1)}>›</button></div>
     <span className="document-toolbar-divider" />
@@ -267,8 +267,8 @@ function DocumentToolbar({ fileKind, pageNumber, pageCount, zoom, setZoom, boxes
     </div>
     <span className="document-toolbar-divider" />
     <div className="document-toolbar-group">
-      {action('左转 90°', 'rotateLeft', () => void rotatePage(useStore.getState().cur, -1))}
-      {action('自动裁边', 'crop', () => void autoCropPage(useStore.getState().cur))}
+      {action('左转 90°', 'rotateLeft', () => void rotatePage(useStore.getState().cur, -1), false, fileKind === 'docx')}
+      {action(fileKind === 'docx' ? '裁边仅适用于扫描图像' : '自动裁边', 'crop', () => void autoCropPage(useStore.getState().cur), false, fileKind === 'docx')}
       {action(boxes ? '隐藏文本框' : '显示文本框', 'box', () => setBoxes(!boxes), boxes)}
       {action(heatmap ? '关闭置信度热力图' : '置信度热力图', 'eye', () => setHeatmap(!heatmap), heatmap)}
     </div>

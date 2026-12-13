@@ -93,7 +93,8 @@ input[type="range"] { accent-color: var(--c-accent); }
 .document-kind { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 5px; background: var(--c-sel); color: var(--c-accent); font-size: 9px; font-weight: 700; }
 .document-page-count, .doc-zoom { min-width: 44px; text-align: center; color: var(--c-muted); font: 11px var(--font-mono); }
 .doc-tool { display: inline-grid; place-items: center; width: 28px; height: 28px; flex: none; border: 1px solid transparent; border-radius: 5px; color: var(--c-fg); background: transparent; cursor: pointer; }
-.doc-tool:hover, .doc-tool[aria-pressed="true"] { border-color: var(--c-border); background: var(--c-sel); color: var(--c-accent); }
+.doc-tool:hover:not(:disabled), .doc-tool[aria-pressed="true"] { border-color: var(--c-border); background: var(--c-sel); color: var(--c-accent); }
+.doc-tool:disabled { opacity: .35; cursor: not-allowed; }
 .continuous-document { scroll-behavior: smooth; scroll-padding-top: 8px; padding: 8px 10px 48px; background: var(--c-subtle); }
 .continuous-page { position: relative; width: 100%; min-height: 320px; padding: 0 0 10px; margin: 0 auto 10px; border-bottom: 1px solid var(--c-border); }
 .continuous-page-label { display: flex; justify-content: space-between; padding: 2px 6px 4px; color: var(--c-muted); font-size: 10px; }

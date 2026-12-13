@@ -119,7 +119,7 @@ function SourceTree({ onClose }: { onClose: () => void }) {
     const pageChildren = node.source ? pagesBySource.get(node.source.id) ?? [] : []
     const folderChildren = node.source ? [] : node.children
     const childCount = node.source ? pageChildren.length : folderChildren.length
-    const open = expanded[node.key] ?? (!node.source || childCount <= 1)
+    const open = expanded[node.key] ?? (!node.source || childCount <= 20)
     const currentInNode = node.source && doc.pages[cur]?.srcId === node.source.id
     return <div key={node.key}>
       <div className="flex items-center min-w-0 h-7" style={{ paddingLeft: depth * 12 }}>
