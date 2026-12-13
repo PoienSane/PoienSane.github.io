@@ -29,7 +29,10 @@ function canonical(html, q, source) {
   // 只比较“内容与顺序”：数学定界符、\mathrm/\text 包装、上下标写法属于排版，
   // 归一化会改写它们；数字和单位字符本身仍逐字比较。
   const text = flattenMath($.root().text()).normalize('NFKC');
-  return text.replace(/([A-D])[.、:]/g, '$1').replace(/\s/g,'');
+  // a、b两点 → $a,b$两点 is a notation-only change, not lost source content.
+  return text
+    .replace(/([a-z](?:[、，,][a-z]){1,5})(?=(?:两点|三点|四点|五点|各点|点))/g, m => m.replace(/[、，]/g, ','))
+    .replace(/([A-D])[.、:]/g, '$1').replace(/\s/g,'');
 }
 
 // 把 LaTeX 排版壳去掉，保留可读内容：\times 10^{3} 与 103 视为同一内容。

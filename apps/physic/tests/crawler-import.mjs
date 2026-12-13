@@ -13,6 +13,13 @@ try {
   assert.deepEqual(reviewedQuestionType({ ...rawTypeExample, stem:'内容已变____' }, typeReviews), { type:'选择题', stale:true, corrected:false });
   assert.equal(reviewedQuestionType(rawTypeExample, { 'type-sample': { type:'选择题', fingerprint:typeFingerprint } }).stale, true);
   const rawSource = fs.readFileSync(new URL('../../../physics-crawler/output/all_questions.jsonl', import.meta.url), 'utf8').split('\n').filter(Boolean).map(JSON.parse);
+  const lowercasePoints = convertQuestion({
+    id:'000a21c4bad85a5f5be975af4af14480', type:'填空题',
+    stem:'<p>如右图所示在纯水中的a、b两点和盐水中的c点，________点的压强最小，________点的压强最大，纯水在b点向下的压强________（填“大于”或“小于”或“等于”）在b点向上的压强。</p>',
+    answer:'a c 等于', analysis:'', options:[], images:[],
+  }, () => null);
+  assert.match(lowercasePoints.stem, /纯水中的\$a,b\$两点和盐水中的\$c\$点/);
+  assert.match(lowercasePoints.stem, /在\$b\$点向下的压强/);
   const correctedRaw = rawSource.find(x => x.id === 'cff6e42e03fea13c731f1af1e376dba2');
   assert(correctedRaw);
   const correctedType = convertQuestion(correctedRaw, () => null);

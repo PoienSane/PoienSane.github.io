@@ -341,7 +341,24 @@ export function normalizePlain(text, edits = []) {
       return "$^\\circ$";
     }));
 
-  // 6) 带数字下标的变量：R2、L1、t0（m2/m3 是面积、体积单位，不当下标）
+  // 6) 图中标注的点/端点小写字母：a、b两点、盐水中的c点 → $a,b$两点、$c$点。
+  // 只在“点”这一明确语境处理，避免把普通英文词（如 a/an）误标成公式。
+  out = outside(out, (s) => s.replace(
+    /(?<![A-Za-z0-9$])([a-z](?:\s*[、，,]\s*[a-z]){1,5})(?=(?:两点|三点|四点|五点|各点|点))/g,
+    (m) => {
+      const letters = m.replace(/\s/g, "").split(/[、，,]/).join(",");
+      const after = `$${letters}$`;
+      edits.push({ kind: "lower-point-list", before: m, after });
+      return after;
+    }
+  ));
+  out = outside(out, (s) => s.replace(/(?<![A-Za-z0-9$])([a-z])(?=点)/g, (m, letter) => {
+    const after = `$${letter}$`;
+    edits.push({ kind: "lower-point-var", before: m, after });
+    return after;
+  }));
+
+  // 7) 带数字下标的变量：R2、L1、t0（m2/m3 是面积、体积单位，不当下标）
   out = outside(out, (s) => s.replace(SUB_VAR_RE, (m, letter, sub, offset) => {
     if (/[0-9.．]/.test(s[offset - 1] || "")) return m;
     if (letter === "m" && (sub === "2" || sub === "3")) return m;
