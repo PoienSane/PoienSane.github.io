@@ -5,6 +5,7 @@ import readline from 'node:readline';
 import { convertQuestion, makeImageResolver } from '../pipeline/crawler-import.mjs';
 import { loadManualReviews, applyManualReview } from '../pipeline/crawler-manual-review.mjs';
 import { enrichQuestion, estimateDifficulty } from '../pipeline/crawler-enrichment.mjs';
+import { assignDifficultyLevels } from '../pipeline/difficulty-rubric.mjs';
 import { mathEditStats, resetMathEditStats } from '../pipeline/math-normalize.mjs';
 const [inputArg, outputArg] = process.argv.slice(2);
 if (!inputArg || !outputArg) throw Error('用法: node scripts/stage-crawler.mjs <physics-crawler/output> <新的空目录>');
@@ -34,15 +35,10 @@ for await (const line of lines) {
   stats.topicTagCount[n] = (stats.topicTagCount[n] || 0) + 1;
 }
 stats.copiedImages = fs.existsSync(path.join(output,'images')) ? fs.readdirSync(path.join(output,'images')).length : 0;
-// 难度分级按全库分数分布切档（30/30/22/12/6）：只做排序，不会让更难的题得到更低的等级。
-// 原始分仍保留在 difficulty_score，便于复核规则是否合理。
-const scores = rows.map(r => r.difficulty_score).sort((a, b) => a - b);
-const quantile = (p) => scores[Math.min(scores.length - 1, Math.max(0, Math.round(p * (scores.length - 1))))];
-const cuts = [quantile(0.30), quantile(0.60), quantile(0.82), quantile(0.94)];
-for (const r of rows) r.difficulty = 1 + cuts.filter(c => r.difficulty_score > c).length;
+// Fixed rubric bands keep ranks stable across imports; manual review values survive.
+stats.difficultyCuts = assignDifficultyLevels(rows);
 stats.difficulty = {};
-for (const r of rows) stats.difficulty[r.difficulty] = (stats.difficulty[r.difficulty] || 0) + 1;
-stats.difficultyCuts = cuts.map(c => +c.toFixed(2));
+for (const r of rows) if (Number.isInteger(r.difficulty)) stats.difficulty[r.difficulty] = (stats.difficulty[r.difficulty] || 0) + 1;
 // 公式排版改写统计：只统计自动修复的处数，不代表全部公式已人工核对。
 stats.mathEdits = mathEditStats();
 fs.writeFileSync(path.join(output,'questions.json'), JSON.stringify(rows));

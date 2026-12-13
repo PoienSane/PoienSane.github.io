@@ -117,7 +117,7 @@ try {
   const leaked = convertQuestion({...q, type:'填空题', stem:'问题____ 【解析】答案'},resolver);
   assert(leaked.quality_flags.includes('needs_review_answer_leak'));
   const tagging = convertQuestion({id:'3',type:'作图题',topic:'力与运动',stem:'请画出水平地面上物体受到重力的示意图。',answer:'',analysis:'',options:[],images:[]},resolver);
-  assert(!tagging.tags.topic_tags.includes('光学作图')); assert(!tagging.tags.topic_tags.some(x => x.startsWith('来源分类：'))); assert.equal(tagging.difficulty_source,'rule_heuristic_v2');
+  assert(!tagging.tags.topic_tags.includes('光学作图')); assert(!tagging.tags.topic_tags.some(x => x.startsWith('来源分类：'))); assert.equal(tagging.difficulty_source,'rule_heuristic_v3');
   const longer = convertQuestion({id:'3',type:'作图题',topic:'力与运动',stem:'请画出水平地面上物体受到重力的示意图。',answer:'很长的解析'.repeat(500),analysis:'',options:[],images:[]},resolver);
   assert.equal(tagging.difficulty,longer.difficulty); assert(tagging.difficulty_reasons.some(x=>x.includes('题型')));
   const optics = convertQuestion({id:'4',type:'作图题',stem:'请画出平面镜反射光线。',answer:'',analysis:'',options:[],images:[]},resolver);

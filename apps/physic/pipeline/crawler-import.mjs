@@ -9,6 +9,7 @@ import { validateBmp24 } from './bmp-validation.mjs';
 import { reviewedFormula } from './crawler-formula-review.mjs';
 import { normalizeHtml, recordMathEdits, mathIssues } from './math-normalize.mjs';
 import { UNITS, TOPICS, METHODS, SCENES } from './taxonomy.mjs';
+import { scoreDifficulty, difficultyLevel } from './difficulty-rubric.mjs';
 
 const reviewedChoices = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-reviewed-choices.json', import.meta.url)), 'utf8'));
 const knownIssues = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-known-issues.json', import.meta.url)), 'utf8'));
@@ -352,29 +353,11 @@ export function convertQuestion(q, resolve) {
   if (type === '填空' && blanks > 0 && blankAnswers.length !== blanks) flags.add('needs_review_blank_answer');
   if (type === '填空' && blanks === 0) flags.add('needs_review_blank_count');
   if (/\b([A-Z])\1\b/.test(text) && /[=<>+×/]/.test(text)) flags.add('needs_review_ocr_duplicate');
-  const features = [
-    ['多状态变化', /状态.{0,6}(变化|切换)|分别.{0,12}(当|时)|不同.{0,8}(情况下|状态)/],
-    ['极值范围推理', /最大|最小|取值范围|不超过|至少|至多|临界/],
-    ['实验设计或改进', /设计.{0,12}(实验|方案|电路)|改进.{0,8}(实验|装置)|实验步骤/],
-    ['关系式或推导', /求.{0,8}(表达式|关系式)|推导|多种.{0,6}方法/],
-    ['数据或图像分析', /根据.{0,12}(图像|图象|表格|数据)|图像|图象|表格/],
-    ['解释原因', /分析.{0,8}(原因|现象|变化)|说明.{0,8}(原因|理由)|解释.{0,8}(原因|现象)/],
-  ].filter(([,re]) => re.test(text));
-  const typeBase = {单选:.15,多选:.55,填空:.35,作图:.55,实验探究:.85,计算:.9,综合分析:.8}[type] ?? .55;
-  let score = 1.05 + typeBase + Math.min(subs*.18,.9) + Math.min(Math.max(0,blanks-1)*.10,.75)
-    + Math.min(features.length*.28,1.2) + Math.min(Math.max(0,tags.topic_tags.length-1)*.12,.48)
-    + Math.min(Math.max(0,tags.method_tags.length-1)*.10,.3) + (/<img\b/.test(stem)?.2:0)
-    + (text.length>500?.25:text.length>220?.12:0);
-  score = Math.max(1,Math.min(5,score));
-  const difficulty = score < 1.8 ? 1 : score < 2.45 ? 2 : score < 3.15 ? 3 : score < 3.9 ? 4 : 5;
-  const difficultyReasons = [`题型权重：${type}`,`题干长度：${text.length} 字`];
-  if (subs) difficultyReasons.push(`识别到 ${subs} 个小问`);
-  if (blanks) difficultyReasons.push(`识别到 ${blanks} 个空`);
-  if (features.length) difficultyReasons.push(...features.map(([name])=>name));
-  if (tags.topic_tags.length>1) difficultyReasons.push(`跨专题线索 ${tags.topic_tags.length} 项`);
-  if (/<img\b/.test(stem)) difficultyReasons.push('含题图（图像信息需结合题图核验）');
+  const difficultyEstimate = scoreDifficulty({ type, stem, options, subs, blanks_n:blanks, tags });
+  const difficulty = difficultyLevel(difficultyEstimate.score);
+  const difficultyReasons = difficultyEstimate.reasons;
   const year = /^\d{4}$/.test(q.year || '') ? +q.year : null;
   const rawSource = q.source || null, examType = rawSource && (/中考|学业水平/.test(rawSource) ? '中考' : /期末/.test(rawSource) ? '期末' : /期中/.test(rawSource) ? '期中' : /模拟/.test(rawSource) ? '模拟' : /月考/.test(rawSource) ? '月考' : null);
   const imageNames = [...new Set([...stem.matchAll(/\/api\/img\/([^"']+)/g), ...options.flatMap(o => [...o.html.matchAll(/\/api\/img\/([^"']+)/g)]), ...answer.matchAll(/\/api\/img\/([^"']+)/g), ...analysis.matchAll(/\/api\/img\/([^"']+)/g)].map(m => m[1]))];
-  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:blankAnswers, analysis, subs, difficulty, difficulty_source:'rule_heuristic_v2', difficulty_score:+score.toFixed(2), difficulty_reasons:difficultyReasons, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(inferredCompositeType ? [`自动识别为含多个小问和多个填空的综合题，暂按${inferredCompositeType}组卷；需人工确认题型。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
+  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:blankAnswers, analysis, subs, difficulty, difficulty_source:'rule_heuristic_v3', difficulty_score:difficultyEstimate.score, difficulty_reasons:difficultyReasons, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(inferredCompositeType ? [`自动识别为含多个小问和多个填空的综合题，暂按${inferredCompositeType}组卷；需人工确认题型。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
 }

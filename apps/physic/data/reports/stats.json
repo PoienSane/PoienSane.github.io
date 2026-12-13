@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:33:09.488Z",
+  "generated_at": "2026-12-13T12:38:41.464Z",
   "pages_cached": 6303,
   "parsed": 6296,
   "answer_missing_pending": 134,
@@ -30,11 +30,11 @@
     "多选": 28
   },
   "by_level": {
-    "L1": 3067,
-    "L2": 2041,
-    "L3": 1108,
-    "L4": 739,
-    "L5": 327
+    "L1": 2818,
+    "L2": 2104,
+    "L3": 1250,
+    "L4": 843,
+    "L5": 267
   },
   "by_domain": {
     "力": 2805,
@@ -242,5 +242,11 @@
     "scene": 8,
     "total": 105
   },
-  "difficulty_rubric": "rule_heuristic_v2"
+  "difficulty_rubric": "rule_heuristic_v3",
+  "difficulty_score_cuts": [
+    12,
+    19,
+    30,
+    44
+  ]
 }

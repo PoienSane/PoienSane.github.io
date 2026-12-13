@@ -14,5 +14,5 @@ const basic = estimateDifficulty(build('电流是电荷的____形成的。'));
 const longer = estimateDifficulty(build('电流是电荷的____形成的。','解析'.repeat(1000)));
 assert.equal(basic.difficulty,longer.difficulty);
 const complex = estimateDifficulty(build('设计实验，分析表格数据，并求电阻的最大取值范围____。'));
-assert(complex.difficulty > basic.difficulty); assert(complex.difficulty_reasons.includes('实验设计或改进'));
+assert(complex.difficulty > basic.difficulty); assert(complex.difficulty_reasons.some(reason => reason.startsWith('实验设计：')));
 console.log('crawler enrichment tests passed');
