@@ -18,23 +18,44 @@ async function json(path: string): Promise<unknown> {
   if (!response.ok) throw new Error(`题库加载失败（HTTP ${response.status}）`);
   return response.json();
 }
+// 清单版本缓存在 localStorage：回访时索引可以先发请求（通常命中 HTTP 缓存），少一个往返。
+const MANIFEST_KEY = "physic:manifest";
+function cachedManifest(): string | null {
+  try {
+    const v = localStorage.getItem(MANIFEST_KEY);
+    return v && /^[0-9a-f]{20}$/.test(v) ? v : null;
+  } catch { return null; }
+}
+function rememberManifest(v: string) {
+  try { localStorage.setItem(MANIFEST_KEY, v); } catch { /* 隐私模式忽略 */ }
+}
 export function loadBank(): Promise<Q[]> {
   if (bank) return Promise.resolve(bank);
   if (!pending) {
     pending = (async () => {
+      const cached = cachedManifest();
+      const early = cached ? json(`questions-index-${cached}.json`).then(rows => ({ version: cached, rows })).catch(() => null) : null;
       const res = await fetch(`${BASE_PATH}/data/questions-manifest.json`);
       // Legacy deployments and tests can still use the original complete file.
       if (res.status === 404) return await json('questions.json') as Q[];
       if (!res.ok) throw new Error(`题库清单加载失败（HTTP ${res.status}）`);
       const manifest = await res.json();
       if (manifest?.format !== 1 || !/^[0-9a-f]{20}$/.test(manifest.version) || !Number.isInteger(manifest.count) || manifest.count < 1) throw new Error('题库清单无效');
-      const rows = await json(`questions-index-${manifest.version}.json`);
+      const preloaded = early ? await early : null;
+      const rows = preloaded && preloaded.version === manifest.version ? preloaded.rows : await json(`questions-index-${manifest.version}.json`);
       if (!Array.isArray(rows) || rows.length !== manifest.count) throw new Error('题库索引不完整');
       version = manifest.version;
+      rememberManifest(manifest.version);
       return rows as Q[];
     })().then(arr => { bank = arr; return arr; }).catch((e: unknown) => { pending = null; version = null; throw e; });
   }
   return pending;
+}
+
+/** 悬停/预读时先把该题所在的详情分片拉下来，点开就不用再等。 */
+export function prefetchQuestion(q: Pick<Q, "id">): void {
+  if (!version || !/^crawler_[0-9a-f]{32}$/.test(q.id)) return;
+  void detailBucket(q.id.slice(8, 10)).catch(() => { /* 预取失败不影响正常加载 */ });
 }
 
 async function detailBucket(bucket: string): Promise<Map<string, Detail>> {

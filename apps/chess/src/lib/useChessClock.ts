@@ -17,6 +17,12 @@ export function useChessClock() {
   const [clock,setClock] = useState<Clock>(initial); const ref = useRef(clock); ref.current = clock;
   const update = useCallback((fn:(s:Clock)=>Clock) => { const next=fn(ref.current); ref.current=next; setClock(next); return next; }, []);
   const select = useCallback((id:string) => { const x=CLOCKS.find(c=>c.id===id) ?? CLOCKS[0]; update(()=>({control:x.id,w:x.base,b:x.base,increment:x.increment,running:null,since:0,expired:null})); },[update]);
+  // 自定义赛制：分钟数 1–180、每步加秒 0–60，统一按毫秒存。
+  const selectCustom = useCallback((minutes:number, incrementSeconds:number) => {
+    const m = Math.min(180, Math.max(1, Math.round(Number(minutes) || 1)));
+    const inc = Math.min(60, Math.max(0, Math.round(Number(incrementSeconds) || 0)));
+    update(()=>({control:'custom',w:m*60000,b:m*60000,increment:inc*1000,running:null,since:0,expired:null}));
+  },[update]);
   const pause = useCallback(() => update(s=>({...remaining(s,performance.now()),running:null})),[update]);
   const start = useCallback((turn:Color) => update(s=>s.control==='off'||s.expired||s.running ? s : {...s,running:turn,since:performance.now()}),[update]);
   const move = useCallback((side:Color) => {
@@ -27,6 +33,6 @@ export function useChessClock() {
     return true;
   },[update]);
   useEffect(()=>{ if (!clock.running) return; const id=window.setInterval(()=>update(s=>remaining(s,performance.now())),100); return ()=>clearInterval(id); },[clock.running,update]);
-  return {clock, select, pause, start, move};
+  return {clock, select, selectCustom, pause, start, move};
 }
 export function clockText(ms:number) { const s=Math.ceil(Math.max(0,ms)/1000); return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`; }

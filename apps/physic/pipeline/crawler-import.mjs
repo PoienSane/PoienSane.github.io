@@ -8,7 +8,7 @@ import katex from 'katex';
 import { validateBmp24 } from './bmp-validation.mjs';
 import { reviewedFormula } from './crawler-formula-review.mjs';
 import { normalizeHtml, recordMathEdits, mathIssues } from './math-normalize.mjs';
-import { UNITS, TOPICS, METHODS, SCENES, HARD } from './taxonomy.mjs';
+import { UNITS, TOPICS, METHODS, SCENES, HARD, UNIT_TAGS, SOURCE_TOPIC_TAGS, groupTagOf, FALLBACK_TOPIC } from './taxonomy.mjs';
 
 const reviewedChoices = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-reviewed-choices.json', import.meta.url)), 'utf8'));
 const knownIssues = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-known-issues.json', import.meta.url)), 'utf8'));
@@ -243,6 +243,29 @@ export function normalizeMathFields({ stem, answer, analysis, options }) {
   };
 }
 
+/** 从答案解析里抽取“故答案为：……”的分空答案；只有与可见空数完全一致才采用，避免猜。 */
+export function extractBlankAnswers(text, blanks) {
+  if (!blanks) return [];
+  const t = String(text || '').replace(/\s+/g, ' ').trim();
+  const marks = [...t.matchAll(/(?:故答案为|答案为|答案|答)[:：]?\s*/g)];
+  if (!marks.length) return [];
+  const last = marks[marks.length - 1];
+  let tail = t.slice(last.index + last[0].length).split(/点评|解析|分析|点睛/)[0].trim();
+  tail = tail.replace(/[。．.]\s*$/, '');
+  if (!tail) return [];
+  const clean = (part) => part
+    .replace(/^[（(【\[][0-9一二三四五六七八九十]+[）)】\]]\s*/, '')
+    .replace(/^[①-⑳]\s*/, '')
+    .replace(/^[0-9]+[、.．:：]\s*(?![0-9])/, '')
+    .replace(/^[、，,；;]\s*/, '')
+    .trim();
+  for (const sep of [/[；;]/, /[，,]/, /[（(][0-9]+[）)]/, /[①-⑳]/]) {
+    const parts = tail.split(sep).map(clean).filter(Boolean);
+    if (parts.length === blanks) return parts;
+  }
+  return [];
+}
+
 export function convertQuestion(q, resolve) {
   const originalType = q.type;
   const review = reviewedQuestionType(q);
@@ -285,6 +308,7 @@ export function convertQuestion(q, resolve) {
   ({ stem, answer, analysis, options } = normalizeMathFields({ stem, answer, analysis, options }));
   // ans_text 是答案/解析的纯文本投影，必须在归一化之后生成，否则和正文公式写法不一致。
   const ansText = clean(answer + ' ' + analysis);
+  const blankAnswers = extractBlankAnswers(ansText, (text.match(/_{2,}|＿{2,}/g) || []).length);
   for (const part of [stem, answer, analysis, ...options.map(o => o.html)]) auditMath(part, flags);
   const blanks = (text.match(/_{2,}|＿{2,}/g) || []).length;
   let subs = 0; for (const m of text.matchAll(/[（(]\s*([1-9])\s*[）)]/g)) if (+m[1] === subs + 1) subs++;
@@ -309,8 +333,14 @@ export function convertQuestion(q, resolve) {
   const hits = UNITS.map(u => ({ u, n: [...evidence.matchAll(u.re)].length })).sort((a,b) => b.n-a.n);
   const best = hits[0], unit = best.n ? best.u : null;
   const unitTags = hits.filter(h => h.n >= 1 && h.n >= best.n * .5).slice(0,4).map(h => h.u.name);
-  const tags = { unit_tags: unitTags, topic_tags: TOPICS.filter(([,re]) => re.test(evidence)).map(([n]) => n), method_tags: METHODS.filter(([,re]) => re.test(evidence)).map(([n]) => n), scene_tags: SCENES.filter(([,re]) => re.test(evidence)).map(([n]) => n) };
-  if (q.topic && q.topic !== '综合') tags.topic_tags.push(`来源分类：${q.topic}`);
+  // 每题最多 6 个专题；不足 2 个时按“单元代表标签 → 板块综合标签”补齐。
+  const topicTags = TOPICS.filter(([,re]) => re.test(evidence)).map(([n]) => n).slice(0, 6);
+  const addTopic = (t) => { if (t && topicTags.length < 2 && !topicTags.includes(t)) topicTags.push(t); };
+  if (topicTags.length < 2 && unit) for (const t of UNIT_TAGS[unit.key] || []) addTopic(t);
+  if (topicTags.length < 2 && q.topic) for (const t of SOURCE_TOPIC_TAGS[q.topic] || []) addTopic(t);
+  for (const t of [...topicTags]) addTopic(groupTagOf(t));
+  if (!topicTags.length) topicTags.push(FALLBACK_TOPIC);
+  const tags = { unit_tags: unitTags, topic_tags: topicTags, method_tags: METHODS.filter(([,re]) => re.test(evidence)).map(([n]) => n), scene_tags: SCENES.filter(([,re]) => re.test(evidence)).map(([n]) => n) };
   if (!unit) flags.add('needs_review_unit');
   // Difficulty is a transparent question-only estimate, never a claim about
   // historical correctness rates. Long solution prose must not raise it.
@@ -336,5 +366,5 @@ export function convertQuestion(q, resolve) {
   const year = /^\d{4}$/.test(q.year || '') ? +q.year : null;
   const rawSource = q.source || null, examType = rawSource && (/中考|学业水平/.test(rawSource) ? '中考' : /期末/.test(rawSource) ? '期末' : /期中/.test(rawSource) ? '期中' : /模拟/.test(rawSource) ? '模拟' : /月考/.test(rawSource) ? '月考' : null);
   const imageNames = [...new Set([...stem.matchAll(/\/api\/img\/([^"']+)/g), ...options.flatMap(o => [...o.html.matchAll(/\/api\/img\/([^"']+)/g)]), ...answer.matchAll(/\/api\/img\/([^"']+)/g), ...analysis.matchAll(/\/api\/img\/([^"']+)/g)].map(m => m[1]))];
-  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:[], analysis, subs, difficulty, difficulty_source:'rule_heuristic', difficulty_score:+score.toFixed(2), difficulty_reasons:reason, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
+  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers: blankAnswers, analysis, subs, difficulty, difficulty_source:'rule_heuristic', difficulty_score:+score.toFixed(2), difficulty_reasons:reason, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
 }
