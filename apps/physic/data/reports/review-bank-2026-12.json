@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-13T08:22:24.520Z",
+  "rubric": "rule_heuristic_v2",
+  "label_count": 105,
+  "label_system": {
+    "unit": 20,
+    "topic": 64,
+    "method": 13,
+    "scene": 8
+  },
+  "changes_this_run": {
+    "reviewed": 7282,
+    "formulaEdits": 0,
+    "fillAnswersExtracted": 0,
+    "choiceKeysRecovered": 0,
+    "typeChanges": 0,
+    "tagsChanged": 0,
+    "unresolved": 3600,
+    "difficulty": {
+      "L1": 3067,
+      "L2": 2041,
+      "L4": 739,
+      "L5": 327,
+      "L3": 1108
+    },
+    "types": {
+      "填空": 2019,
+      "单选": 1733,
+      "实验探究": 1320,
+      "计算": 501,
+      "综合分析": 1178,
+      "作图": 503,
+      "多选": 28
+    },
+    "editsByKind": {}
+  },
+  "correction_summary": {
+    "questions_rescored": 7282,
+    "formula_markup_edits": 14582,
+    "questions_with_formula_markup_edits": 2842,
+    "fill_answers_recovered": 546,
+    "choice_keys_recovered": 3,
+    "type_reclassifications": 28,
+    "tag_assignments_changed": 7167,
+    "difficulty_levels_changed": 2028
+  },
+  "current_corpus": {
+    "auto_gradable_blanks": 546,
+    "fill_questions": 2019,
+    "choice_questions_without_key": 111,
+    "questions_needing_review": 3600,
+    "repeated_capital_tokens_flagged": 10
+  },
+  "limitations": [
+    "全库重新运行了可复现的规则分类、公式排版归一和难度估计，不等同于逐题人工审校。",
+    "选择答案只有在选项结构和答案文本明确匹配时才恢复；图片内选项/答案继续标记待复核。",
+    "填空答案仅从明确的“答案为”结尾按可见空数严格提取，含歧义或不匹配时保留自评。",
+    "OCR 重复大写字母只标记复核，不自动删字，以免改变有效物理符号。"
+  ]
+}

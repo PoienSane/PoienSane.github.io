@@ -15,6 +15,8 @@ const REVIEW_LABELS: Record<string, string> = {
   needs_review_power_notation: "幂次格式待核", needs_review_formula_fallback: "公式转换待核",
   needs_review_formula_unbalanced: "公式定界符待核", needs_review_formula_review_stale: "公式修订需重新核对", needs_review_missing_value: "题目数值可能缺失",
   needs_review_answer_leak_separated: "已分离疑似答案，待核对",
+  needs_review_blank_answer: "填空答案数量或内容待核",
+  needs_review_ocr_duplicate: "疑似 OCR 重复字母",
 };
 function ReviewIcon() {
   return <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5m0 3v1"/></svg>;
@@ -125,7 +127,7 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
           <span className="mono" style={{ color: "var(--subtle)" }}>{q.id}</span>
           <button className="chip ac" onClick={() => onTag?.("type", q.type)}>{q.type}</button>
           <button className="chip" onClick={() => onTag?.("grade", q.grade)}>{q.grade}{q.grade_rj && q.grade_rj !== q.grade ? `（人教${q.grade_rj}）` : ""}</button>
-          <span className="chip" title={q.difficulty_source === "rule_heuristic" ? `规则估计，非实测：${(q.difficulty_reasons ?? []).join("；")}` : LV[q.difficulty]}><Dots lv={q.difficulty} />{LV[q.difficulty]}{q.difficulty_source === "rule_heuristic" ? " · 估计" : ""}</span>
+          <span className="chip" title={q.difficulty_source?.startsWith("rule_heuristic") ? `规则估计，非实测：${(q.difficulty_reasons ?? []).join("；")}` : LV[q.difficulty]}><Dots lv={q.difficulty} />{LV[q.difficulty]}{q.difficulty_source?.startsWith("rule_heuristic") ? " · 估计" : ""}</span>
           {judged !== null && <span className={"chip " + (judged ? "ok" : "bad")}>{judged ? "答对" : "答错"}</span>}
           {st.rec[q.id] && judged === null && <span className={"chip " + (st.rec[q.id].r ? "ok" : "bad")}>上次{st.rec[q.id].r ? "对" : "错"} · {st.rec[q.id].n} 次</span>}
           {needsReview && <span className="chip warn" title="题目内容或标签需要人工复核">待复核</span>}

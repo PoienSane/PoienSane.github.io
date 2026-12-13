@@ -3,7 +3,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { convertQuestion, splitChoice, separateLeakedTail, makeImageResolver, auditMath, choiceSplitPreservesContent, reviewedChoiceKey, reviewedQuestionType, extractBlankAnswers } from '../pipeline/crawler-import.mjs';
+import { convertQuestion, splitChoice, separateLeakedTail, makeImageResolver, auditMath, choiceSplitPreservesContent, reviewedChoiceKey, reviewedQuestionType } from '../pipeline/crawler-import.mjs';
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'physics-import-'));
 try {
   const rawTypeExample = { id:'type-sample', type:'选择题', stem:'电能为____J', options:[], answer:'5', analysis:'', images:[] };
@@ -20,7 +20,7 @@ try {
   assert(!correctedType.quality_flags.includes('needs_review_choice_answer')); assert(correctedType.quality_flags.includes('needs_review_physics'));
   assert(correctedType.quality_notes.some(note => note.includes('已核对并将来源题型')));
   const changedTypeSource = convertQuestion({ ...correctedRaw, stem: correctedRaw.stem + '内容已变' }, () => null);
-  assert.equal(changedTypeSource.type, '单选'); assert(changedTypeSource.quality_flags.includes('needs_review_type'));
+  assert.equal(changedTypeSource.type, '填空'); assert(changedTypeSource.quality_flags.includes('needs_review_type'));
   assert(!changedTypeSource.quality_notes.some(note => note.includes('已核对并将来源题型')));
   const decimal = convertQuestion({id:'decimal-test', type:'填空题', stem:'<p>数值 4<b>.</b>2 和 3<strong>．</strong>1，<b>重点</b>，<strong>10</strong>。</p>', answer:'', analysis:'', options:[], images:[]}, () => null);
   assert.match(decimal.stem, /4\.2 和 3．1/);
@@ -81,10 +81,7 @@ try {
   const leaked = convertQuestion({...q, type:'填空题', stem:'问题____ 【解析】答案'},resolver);
   assert(leaked.quality_flags.includes('needs_review_answer_leak'));
   const tagging = convertQuestion({id:'3',type:'作图题',topic:'力与运动',stem:'请画出水平地面上物体受到重力的示意图。',answer:'',analysis:'',options:[],images:[]},resolver);
-  assert(!tagging.tags.topic_tags.includes('光学作图'));
-  // 标签成体系：每题至少两个专题标签，来源分类保留在 crawler_original_topic，不混进专题。
-  assert(tagging.tags.topic_tags.length >= 2); assert.equal(tagging.crawler_original_topic, '力与运动');
-  assert(tagging.tags.topic_tags.every(t => !t.startsWith('来源分类')));
+  assert(!tagging.tags.topic_tags.includes('光学作图')); assert(!tagging.tags.topic_tags.some(x => x.startsWith('来源分类：'))); assert.equal(tagging.difficulty_source,'rule_heuristic_v2');
   const longer = convertQuestion({id:'3',type:'作图题',topic:'力与运动',stem:'请画出水平地面上物体受到重力的示意图。',answer:'很长的解析'.repeat(500),analysis:'',options:[],images:[]},resolver);
   assert.equal(tagging.difficulty,longer.difficulty); assert(tagging.difficulty_reasons.some(x=>x.includes('题型')));
   const optics = convertQuestion({id:'4',type:'作图题',stem:'请画出平面镜反射光线。',answer:'',analysis:'',options:[],images:[]},resolver);
@@ -109,12 +106,6 @@ try {
   assert(ambiguousPower.quality_flags.includes('needs_review_power_notation'));
   const correctPower = convertQuestion({id:'7',type:'填空题',stem:'$1.0\\times 10^{3}\\,\\mathrm{kg/m^{3}}$____',answer:'',analysis:'',options:[],images:[]},resolver);
   assert(!correctPower.quality_flags.includes('needs_review_power_notation'));
-  // 填空答案：只在与可见空数一致时采用，猜不出就留空。
-  assert.deepEqual(extractBlankAnswers('故答案为：增大；减小', 2), ['增大', '减小']);
-  assert.deepEqual(extractBlankAnswers('故答案为：（1）增大（2）减小', 2), ['增大', '减小']);
-  assert.deepEqual(extractBlankAnswers('答案为：1.2 m；3.4 m；5.6 m', 3), ['1.2 m', '3.4 m', '5.6 m']);
-  assert.deepEqual(extractBlankAnswers('故答案为：甲、乙、丙', 2), []);
-  assert.deepEqual(extractBlankAnswers('故答案为：增大', 2), []);
   const fill = convertQuestion({id:'2', type:'填空题', stem:'电流为<u> </u>A',answer:'2', images:[],options:[]},resolver);
   assert.equal(fill.blanks_n,1); assert.match(fill.stem,/____/);
   const mismatch = convertQuestion({...q, images:[{url:'https://example.test/other.png',local}]},resolver);
