@@ -6,12 +6,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeHtml, mathIssues } from '../pipeline/math-normalize.mjs';
 import { UNITS, TOPICS, METHODS, SCENES } from '../pipeline/taxonomy.mjs';
+import { scoreDifficulty, difficultyLevel, DIFFICULTY_CUTS } from '../pipeline/difficulty-rubric.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const bankPath = path.join(root, 'data/questions.json');
 const reportPath = path.join(root, 'data/reports/review-bank-2026-12.json');
 const bank = JSON.parse(fs.readFileSync(bankPath, 'utf8'));
-const rubricVersion = 'rule_heuristic_v2';
+const rubricVersion = 'rule_heuristic_v3';
 const stat = { reviewed: bank.length, formulaEdits: 0, fillAnswersExtracted: 0, choiceKeysRecovered: 0, typeChanges: 0, tagsChanged: 0, unresolved: 0, difficulty: {}, types: {}, editsByKind: {} };
 const allLabels = UNITS.length + TOPICS.length + METHODS.length + SCENES.length;
 
@@ -50,34 +51,6 @@ function classifyType(q, stem, validOptions, blankCount) {
   if (!validOptions && ['单选', '多选'].includes(q.type) && /填空题|填空大题/.test(q.crawler_original_type || '') && blankCount > 0) return '填空';
   return q.type;
 }
-function estimateDifficulty(q, stem, topicCount, methodCount, visibleBlanks) {
-  const typeBase = { '单选': .15, '多选': .55, '填空': .35, '作图': .55, '实验探究': .85, '计算': .9, '综合分析': .8 }[q.type] ?? .55;
-  const subs = Math.max(0, Math.min(6, Number(q.subs) || count(/[（(]\s*[1-9]\s*[）)]/g, stem)));
-  const blanks = Math.max(visibleBlanks, Number(q.blanks_n) || 0);
-  const independent = [
-    /最大|最小|取值范围|不超过|至少|至多|临界/.test(stem),
-    /分析.{0,8}(原因|现象|变化)|说明.{0,8}(原因|理由)|解释.{0,8}(原因|现象)/.test(stem),
-    /设计.{0,12}(实验|方案|电路)|改进.{0,8}(实验|装置)|实验步骤/.test(stem),
-    /根据.{0,12}(图像|图象|表格|数据)|图像|图象|表格/.test(stem),
-    /求.{0,8}(表达式|关系式)|推导|多种.{0,6}方法/.test(stem),
-    /状态.{0,6}(变化|切换)|分别.{0,12}(当|时)|不同.{0,8}(情况下|状态)/.test(stem),
-  ].filter(Boolean).length;
-  let score = 1.05 + typeBase + Math.min(subs * .18, .9) + Math.min(Math.max(0, blanks - 1) * .10, .75)
-    + Math.min(independent * .28, 1.2) + Math.min(Math.max(0, topicCount - 1) * .12, .48)
-    + Math.min(Math.max(0, methodCount - 1) * .10, .3) + (/<img\b/i.test(q.stem) ? .2 : 0)
-    + (stem.length > 500 ? .25 : stem.length > 220 ? .12 : 0);
-  score = Math.max(1, Math.min(5, score));
-  const level = score < 1.8 ? 1 : score < 2.45 ? 2 : score < 3.15 ? 3 : score < 3.9 ? 4 : 5;
-  const reasons = [`题型权重：${q.type}`, `题干长度：${stem.length} 字`];
-  if (subs) reasons.push(`识别到 ${subs} 个小问`);
-  if (blanks) reasons.push(`识别到 ${blanks} 个空`);
-  if (independent) reasons.push(`复杂任务信号 ${independent} 项`);
-  if (/设计.{0,12}(实验|方案|电路)|改进.{0,8}(实验|装置)|实验步骤/.test(stem)) reasons.push('实验设计或改进');
-  if (topicCount > 1) reasons.push(`跨专题线索 ${topicCount} 项`);
-  if (/<img\b/i.test(q.stem)) reasons.push('含题图（图像信息需结合题图核验）');
-  return { level, score: Number(score.toFixed(2)), reasons };
-}
-
 for (const q of bank) {
   const priorTags = JSON.stringify(q.tags);
   let changedFormula = false;
@@ -138,8 +111,8 @@ for (const q of bank) {
   if (JSON.stringify(q.tags) !== priorTags) stat.tagsChanged++;
   q.tag_confidence = maxUnit >= 4 ? 'high' : maxUnit >= 2 ? 'mid' : 'low';
 
-  const diff = estimateDifficulty(q, stemText, topicTags.length, methodTags.length, blankCount);
-  q.difficulty = diff.level;
+  const diff = scoreDifficulty(q);
+  q.difficulty = difficultyLevel(diff.score);
   q.difficulty_source = rubricVersion;
   q.difficulty_score = diff.score;
   q.difficulty_reasons = diff.reasons;
@@ -192,14 +165,14 @@ Object.assign(currentStats, {
   with_images: bank.filter(q => q.has_img || q.images?.length).length,
   labels: { unit: UNITS.length, topic: TOPICS.length, method: METHODS.length, scene: SCENES.length, total: allLabels },
   topics_under_15: Object.entries(tallyTags('topic_tags')).filter(([,n]) => n < 15).map(([name]) => name),
-  difficulty_rubric: rubricVersion,
+  difficulty_rubric: rubricVersion, difficulty_score_cuts: DIFFICULTY_CUTS,
 });
 fs.writeFileSync(statsPath, JSON.stringify(currentStats, null, 2) + '\n');
 fs.writeFileSync(bankPath, JSON.stringify(bank));
 let previousReview = {};
 try { previousReview = JSON.parse(fs.readFileSync(reportPath, 'utf8')); } catch { /* first run */ }
 const correctionSummary = previousReview.correction_summary ?? { questions_rescored: bank.length, formula_markup_edits: stat.formulaEdits, questions_with_formula_markup_edits: 0, fill_answers_recovered: stat.fillAnswersExtracted, choice_keys_recovered: stat.choiceKeysRecovered, type_reclassifications: stat.typeChanges, tag_assignments_changed: stat.tagsChanged, difficulty_levels_changed: 0 };
-const report = { generated_at: new Date().toISOString(), rubric: rubricVersion, label_count: allLabels, label_system: { unit: UNITS.length, topic: TOPICS.length, method: METHODS.length, scene: SCENES.length }, changes_this_run: stat, correction_summary: correctionSummary,
+const report = { generated_at: new Date().toISOString(), rubric: rubricVersion, difficulty_score_cuts: DIFFICULTY_CUTS, label_count: allLabels, label_system: { unit: UNITS.length, topic: TOPICS.length, method: METHODS.length, scene: SCENES.length }, changes_this_run: stat, correction_summary: correctionSummary,
   current_corpus: { auto_gradable_blanks: bank.filter(q => q.type === '填空' && q.blank_answers?.length === q.blanks_n && q.blanks_n > 0).length, fill_questions: bank.filter(q => q.type === '填空').length, choice_questions_without_key: bank.filter(q => ['单选','多选'].includes(q.type) && !q.choice_key).length, questions_needing_review: bank.filter(q => q.quality_flags?.some(x => x.startsWith('needs_review'))).length, repeated_capital_tokens_flagged: bank.filter(q => q.quality_flags?.includes('needs_review_ocr_duplicate')).length },
   limitations: ['全库重新运行了可复现的规则分类、公式排版归一和难度估计，不等同于逐题人工审校。', '选择答案只有在选项结构和答案文本明确匹配时才恢复；图片内选项/答案继续标记待复核。', '填空答案仅从明确的“答案为”结尾按可见空数严格提取，含歧义或不匹配时保留自评。', 'OCR 重复大写字母只标记复核，不自动删字，以免改变有效物理符号。'] };
 fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n');
