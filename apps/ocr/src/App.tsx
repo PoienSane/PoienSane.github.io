@@ -7,11 +7,15 @@ const LazyViewer = lazy(() => import('./components/Viewer').then((m) => ({ defau
 import { renderSamples, SAMPLES } from './lib/bench'
 import { ensurePreview, imgToCanvas, canvasToBlob, pageAssets } from './lib/sources'
 import {
-  addFiles, cancelRun, deletePage, movePage, pageRisk, redo, resume, revertAll, rotatePage, runOcr, saveSettings, undo, useStore, wire, clearSession,
+  addFiles, cancelRun, deletePage, movePage, pageRisk, redo, resume, revertAll, rotatePage, runOcr, saveSettings, undo, useStore, wire, clearSession, toggleTheme, toast,
 } from './lib/store'
 import type { Page } from './core/types'
 import { rankPagesForReview } from './core/ranking'
 import { virtualWindow } from './core/virtualWindow'
+import { pageFormulaLines } from './core/math'
+import { allLines, lineText } from './core/types'
+
+const LazyMathRenderer = lazy(() => import('./components/MathRenderer'))
 
 /* ---------- 拖放（含文件夹） ---------- */
 async function collectDropped(dt: DataTransfer): Promise<File[]> {
@@ -132,6 +136,7 @@ function Inspector() {
   const st = settings
   void rev
   const risk = page && page.status === 'done' ? pageRisk(page) : null
+  const formulas = page && page.status === 'done' ? pageFormulaLines(allLines(page)) : []
   return (
     <aside className="min-h-0 overflow-auto border-l border-line bg-subtle p-3" aria-label="检查器">
       <Group title="识别">
@@ -148,6 +153,17 @@ function Inspector() {
           <Row key={k} label={l}><Switch on={st.pre[k]} set={(v) => saveSettings({ pre: { ...st.pre, [k]: v } })} label={l} /></Row>
         ))}
       </Group>
+      {formulas.length > 0 && <Group title={`公式识别 · LaTeX / KaTeX (${formulas.length})`}>
+        <div className="p-2 space-y-2">
+          <p className="text-[11px] text-muted">公式转写为 LaTeX 源码并即时预览。图像 OCR 为自动推测，导出前请核对上下标、分数与运算符。</p>
+          {formulas.slice(0, 8).map(({ line, latex }) => <div key={line.id} className="rounded border border-line p-2 space-y-1">
+            <button className="w-full text-left text-[11px] text-muted truncate" title="在校对视图定位公式" onClick={() => set({ sel: { lineId: line.id }, view: 'proof' })}>{lineText(line)}</button>
+            <Suspense fallback={<div className="text-muted text-xs">公式预览加载中…</div>}><LazyMathRenderer latex={latex.slice(1, -1)} /></Suspense>
+            <div className="flex items-start gap-1"><code className="mono break-all flex-1">{latex}</code><button className="btn btn-sm" title="复制 LaTeX" onClick={() => { void navigator.clipboard?.writeText(latex).then(() => toast('LaTeX 已复制', 'ok')).catch(() => toast('复制失败，请手动选择公式源码', 'err')) }}>复制</button></div>
+          </div>)}
+          {formulas.length > 8 && <div className="text-[11px] text-muted">另有 {formulas.length - 8} 条公式未展开</div>}
+        </div>
+      </Group>}
       <Group title="本页风险" right={page?.status === 'done' && <button className="btn btn-ghost btn-sm !h-5" onClick={() => revertAll(page.id)}>还原修正</button>}>
         {!page || !risk ? <div className="row text-muted">{page ? '尚未识别' : '—'}</div> : <>
           <Row label="低置信字符"><Tag c={risk.low ? 'attention' : 'success'}>{risk.low}</Tag></Row>
@@ -208,7 +224,7 @@ function Toolbar({ onTogglePages }: { onTogglePages: () => void }) {
   const set = useStore((s) => s.set)
   const done = doc.pages.filter((p) => p.status === 'done').length
   const failed = doc.pages.map((p, i) => p.status === 'error' ? i : -1).filter((i) => i >= 0)
-  const dark = document.documentElement.dataset.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
+  const dark = settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
   return (
     <header className="glass border-b border-line flex items-center gap-3 px-3 h-11 relative z-10" style={{ gridColumn: '1 / -1' }}>
       <div className="flex gap-1.5 mr-1" aria-hidden><i className="w-3 h-3 rounded-full" style={{ background: '#ff5f57' }} /><i className="w-3 h-3 rounded-full" style={{ background: '#febc2e' }} /><i className="w-3 h-3 rounded-full" style={{ background: '#28c840' }} /></div>
@@ -221,7 +237,7 @@ function Toolbar({ onTogglePages }: { onTogglePages: () => void }) {
         : <button className="btn btn-primary toolbar-run" disabled={!doc.pages.length} onClick={() => { const pend = doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0); void runOcr(pend.length ? pend : doc.pages.map((_, i) => i)) }} aria-label="识别页面"><Icon n="play" />识别</button>}
       {!running && failed.length > 0 && <button className="btn btn-danger toolbar-retry" title="仅重新识别失败页面" aria-label={`重试失败页面 ${failed.length} 页`} onClick={() => void runOcr(failed)}><Icon n="warn" />重试 {failed.length}</button>}
       <button className="btn toolbar-export" disabled={!doc.pages.length} onClick={() => set({ sheet: 'export' })}><Icon n="download" />导出</button>
-      <button className="btn btn-ghost !px-1.5" aria-label="切换主题" onClick={() => saveSettings({ theme: dark ? 'light' : 'dark' })}><Icon n={dark ? 'sun' : 'moon'} /></button>
+      <button className="btn btn-ghost !px-1.5" aria-label="切换主题" onClick={toggleTheme}><Icon n={dark ? 'sun' : 'moon'} /></button>
       <button className="btn btn-ghost !px-1.5" aria-label="设置" onClick={() => set({ sheet: 'settings' })}><Icon n="gear" /></button>
     </header>
   )

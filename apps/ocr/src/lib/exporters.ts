@@ -1,7 +1,8 @@
 // 导出：TXT / Markdown / JSON / CSV / XLSX / DOCX / 可搜索 PDF；脱敏
-import { joinLines, paraText } from '../core/structure'
+import { joinLines } from '../core/structure'
 import type { Block, Cell, Line, Page } from '../core/types'
 import { lineText } from '../core/types'
+import { lineToLatex } from '../core/math'
 import { blobToImg, canvasToBlob, imgToCanvas, pageAssets, sources } from './sources'
 
 export interface ExportOpts { pages: Page[]; dropHeaders: boolean; dpi: number; quality: number; scale: number; name: string }
@@ -14,7 +15,13 @@ export const saveBlob = (blob: Blob, name: string) => {
 type Item =
   | { kind: 'para'; text: string; block: Block; para: Block['paras'][0]; line: Line; page: Page }
   | { kind: 'table'; rows: string[][]; cells: { r: number; c: number; rs: number; cs: number; text: string }[]; R: number; C: number; page: Page }
-const cellText = (c: Cell) => c.lines.reduce((s, l) => joinLines(s, lineText(l)), '')
+const exportLine = (line: Line) => lineToLatex(line) ?? lineText(line)
+const cellText = (c: Cell) => c.lines.reduce((s, l) => joinLines(s, exportLine(l)), '')
+const exportParaText = (lines: Line[], p: Block['paras'][0]) => {
+  let text = ''
+  for (let i = p.start; i <= p.end; i++) text = joinLines(text, exportLine(lines[i]))
+  return text
+}
 export function items(pages: Page[], dropHeaders: boolean): Item[] {
   const out: Item[] = []
   for (const page of pages) {
@@ -25,7 +32,7 @@ export function items(pages: Page[], dropHeaders: boolean): Item[] {
         const cells = b.table.cells.map((c) => ({ r: c.r, c: c.c, rs: c.rs, cs: c.cs, text: cellText(c) }))
         for (const c of cells) rows[c.r][c.c] = c.text
         out.push({ kind: 'table', rows, cells, R: b.table.rows, C: b.table.cols, page })
-      } else for (const p of b.paras) out.push({ kind: 'para', text: paraText(b.lines, p), block: b, para: p, line: b.lines[p.start], page })
+      } else for (const p of b.paras) out.push({ kind: 'para', text: exportParaText(b.lines, p), block: b, para: p, line: b.lines[p.start], page })
     }
   }
   return out
@@ -60,7 +67,7 @@ export function toJson(o: ExportOpts): string {
   }, (_k, v) => (typeof v === 'number' ? Math.round(v * 1000) / 1000 : v), 1)
 }
 const lineJson = (l: Line) => ({
-  id: l.id, text: lineText(l), bbox: l.box, angle: l.angle, em: l.e, bold: l.bold, source: l.src, engines: l.engines,
+  id: l.id, text: lineText(l), latex: lineToLatex(l) ?? undefined, bbox: l.box, angle: l.angle, em: l.e, bold: l.bold, italic: l.italic, source: l.src, engines: l.engines,
   chars: l.chars.map((c) => ({ t: c.text, box: c.box, conf: c.conf, alts: c.alts, src: c.src, flags: c.flags, fix: c.fix ? { kind: c.fix.kind, from: c.fix.from, to: c.fix.to, reason: c.fix.reason, gain: c.fix.gain, visP: c.fix.visP } : undefined })),
 })
 
@@ -145,7 +152,7 @@ export async function toDocx(o: ExportOpts): Promise<Blob> {
         tabStops: m ? [{ type: TabStopType.RIGHT, position: 8600, leader: LeaderType.DOT }] : undefined,
         children: m
           ? [new TextRun({ children: [m[1].trim(), new Tab(), m[2]], font, size })]
-          : [new TextRun({ text: it.text, font, size, bold: it.line.bold || isTitle })],
+          : [new TextRun({ text: it.text, font, size, bold: it.line.bold || isTitle, italics: it.line.italic })],
       }))
     }
   })

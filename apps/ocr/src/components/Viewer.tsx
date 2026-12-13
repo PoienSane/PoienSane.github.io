@@ -36,6 +36,7 @@ export function orderedLines(page: Page): { line: Line; block: Block; label?: st
 }
 const ulClass = (c: Char) => (c.flags.includes('invalid') || c.flags.includes('dupcheck') ? 'u-red' : c.flags.includes('lowconf') || c.flags.includes('confusable') ? 'u-low' : c.fix ? 'u-fix' : '')
 const ulColor = (c: Char) => (c.flags.includes('invalid') || c.flags.includes('dupcheck') ? 'var(--c-danger)' : c.flags.includes('lowconf') || c.flags.includes('confusable') ? 'var(--c-attention)' : c.fix ? 'var(--c-accent)' : '')
+const heatColor = (c: Char) => c.conf < 0.55 ? '#ef4444' : c.conf < 0.75 ? '#f97316' : c.conf < 0.9 ? '#eab308' : '#22c55e'
 function squiggle(x0: number, x1: number, y: number, a: number, step: number) {
   let d = `M${x0} ${y}`
   let up = true
@@ -44,7 +45,7 @@ function squiggle(x0: number, x1: number, y: number, a: number, step: number) {
 }
 
 /* ---------------- 页面画布 ---------------- */
-function PageCanvas({ page, url, z, focus, showBoxes, textOnly }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean }) {
+function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean; heatmap?: boolean }) {
   const box = useRef<HTMLDivElement>(null)
   const [cw, setCw] = useState(600)
   useLayoutEffect(() => {
@@ -71,6 +72,7 @@ function PageCanvas({ page, url, z, focus, showBoxes, textOnly }: { page: Page; 
           {!page.hasImage || textOnly ? lines.map(({ line }) => (
             <text key={line.id} x={line.box[0]} y={line.box[3] - line.e * 0.2} fontSize={line.e * 0.95} fill="#222" textLength={Math.max(1, line.box[2] - line.box[0])} lengthAdjust="spacingAndGlyphs">{lineText(line)}</text>
           )) : null}
+          {heatmap && lines.flatMap(({ line }) => line.chars.map((c, i) => <rect key={`heat-${line.id}-${i}`} x={c.box[0]} y={c.box[1]} width={Math.max(1, c.box[2] - c.box[0])} height={Math.max(1, c.box[3] - c.box[1])} fill={heatColor(c)} fillOpacity={0.28} pointerEvents="none" />))}
           {page.blocks.filter((b) => b.table).map((b) => b.table!.cells.map((c, i) => <rect key={b.id + i} x={c.box[0]} y={c.box[1]} width={c.box[2] - c.box[0]} height={c.box[3] - c.box[1]} fill="none" stroke="var(--c-success)" strokeWidth={1.5 / s} strokeDasharray={`${4 / s} ${3 / s}`} opacity={0.7} />))}
           {lines.map(({ line }) => {
             const sel = focus?.lineId === line.id
@@ -233,18 +235,20 @@ export function Viewer() {
   const url = usePageUrl(page)
   const [z, setZ] = useState(1)
   const [boxes, setBoxes] = useState(true)
+  const [heatmap, setHeatmap] = useState(false)
   if (!page) return null
   if (view === 'proof') return <ProofView page={page} />
   if (view === 'compare') return <CompareView page={page} />
   return (
     <div className="h-full relative">
-      <PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} />
+      <PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} heatmap={heatmap} />
       <div className="absolute bottom-3 left-1/2 -translate-x-1/2 glass border border-line rounded-lg flex items-center gap-1 px-1.5 py-1" style={{ boxShadow: '0 4px 14px var(--c-shadow)' }}>
         <button className="btn btn-ghost btn-sm" onClick={() => setZ((v) => Math.max(0.3, v / 1.25))} aria-label="缩小">−</button>
         <button className="btn btn-ghost btn-sm min-w-12 justify-center" onClick={() => setZ(1)}>{Math.round(z * 100)}%</button>
         <button className="btn btn-ghost btn-sm" onClick={() => setZ((v) => Math.min(6, v * 1.25))} aria-label="放大">+</button>
         <span className="w-px h-4 bg-line mx-1" />
         <button className="btn btn-ghost btn-sm" aria-pressed={boxes} onClick={() => setBoxes(!boxes)}><Icon n="box" s={14} />{boxes ? '隐藏框' : '显示框'}</button>
+        <button className="btn btn-ghost btn-sm" aria-pressed={heatmap} title="红色低置信，绿色高置信" onClick={() => setHeatmap((v) => !v)}>{heatmap ? '隐藏置信热力图' : '置信热力图'}</button>
       </div>
       {page.status === 'running' && <div className="absolute top-3 right-4 glass border border-line rounded-md px-2 py-1 text-[12px] fade-in">识别中…</div>}
       {page.status === 'error' && <div className="absolute top-3 right-4 border border-danger text-danger bg-canvas rounded-md px-2 py-1 text-[12px]">{page.error}</div>}

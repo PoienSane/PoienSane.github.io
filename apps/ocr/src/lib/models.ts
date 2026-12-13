@@ -48,7 +48,7 @@ export async function sha256Hex(buf: ArrayBuffer): Promise<string | null> {
 
 export type DlProgress = (loaded: number, total: number, note: string) => void
 /** 取得模型字节：先查缓存，否则逐镜像下载 → 校验 → 写缓存 */
-export async function getModelBytes(def: ModelDef, onProgress?: DlProgress): Promise<Uint8Array> {
+async function fetchModelBytes(def: ModelDef, onProgress?: DlProgress): Promise<Uint8Array> {
   let cache: Cache | null = null
   try { cache = await caches.open(CACHE) } catch { cache = null }
   if (cache) {
@@ -62,32 +62,64 @@ export async function getModelBytes(def: ModelDef, onProgress?: DlProgress): Pro
     }
   }
   let lastErr: unknown = null
+  let partial: Uint8Array[] = [], got = 0
   for (const url of def.urls) {
     const t0 = Date.now()
     try {
-      const res = await fetch(url, { mode: 'cors' })
+      const res = await fetch(url, { mode: 'cors', ...(got ? { headers: { Range: `bytes=${got}-` } } : {}) })
+      if (res.status === 416 && got) { partial = []; got = 0; throw new Error('镜像拒绝断点续传，已重置分片') }
       if (!res.ok || !res.body) throw new Error('HTTP ' + res.status)
-      const total = +(res.headers.get('content-length') ?? 0) || def.size
+      let resumed = got > 0
+      const contentRange = res.headers.get('content-range')
+      if (resumed && (res.status !== 206 || !contentRange?.startsWith(`bytes ${got}-`))) {
+        if (res.status === 200) { partial = []; got = 0; resumed = false }
+        else throw new Error(`断点续传响应不匹配（${contentRange ?? res.status}）`)
+      }
+      const rangeTotal = contentRange?.match(/\/(\d+)$/)?.[1]
+      const total = Number(rangeTotal) || (+(res.headers.get('content-length') ?? 0) || def.size) + (resumed ? got : 0)
+      onProgress?.(got, total, `${new URL(url).host}${resumed ? ' · 续传' : ''}`)
       const reader = res.body.getReader()
-      const chunks: Uint8Array[] = []
-      let got = 0
       for (;;) {
         const { done, value } = await reader.read()
         if (done) break
-        chunks.push(value); got += value.length
-        onProgress?.(got, total, new URL(url).host)
+        partial.push(value); got += value.length
+        onProgress?.(got, total, `${new URL(url).host}${resumed ? ' · 续传' : ''}`)
       }
+      if (got < total) throw new Error(`下载流提前结束（${got}/${total}），将从已收分片续传`)
       const out = new Uint8Array(got); let o = 0
-      for (const c of chunks) { out.set(c, o); o += c.length }
+      for (const c of partial) { out.set(c, o); o += c.length }
       const hex = await sha256Hex(out.buffer)
-      if (hex && hex !== def.sha256) throw new Error(`SHA-256 校验失败（${hex.slice(0, 12)}…）`)
+      if (hex && hex !== def.sha256) { partial = []; got = 0; throw new Error(`SHA-256 校验失败（${hex.slice(0, 12)}…），已丢弃错误分片`) }
       logNet({ t: Date.now(), url, kind: def.id === 'wasm' || def.id === 'wasmgpu' ? 'runtime' : 'model', bytes: got, ok: true, ms: Date.now() - t0, note: hex ? 'SHA-256 ✓' : '无 SubtleCrypto，跳过校验' })
-      if (cache) await cache.put(def.urls[0], new Response(out, { headers: { 'content-type': 'application/octet-stream' } }))
+      if (cache) {
+        try {
+          await cache.put(def.urls[0], new Response(out, { headers: { 'content-type': 'application/octet-stream' } }))
+          onProgress?.(got, total, '本地缓存已写入 · SHA-256 ✓')
+        } catch (e) {
+          const note = `已下载但缓存失败：${String((e as Error).message ?? e)}`
+          onProgress?.(got, total, note)
+          logNet({ t: Date.now(), url: def.urls[0], kind: 'model', bytes: got, ok: false, ms: 0, note })
+        }
+      } else onProgress?.(got, total, '已下载 · 浏览器缓存不可用')
       return out
     } catch (e) {
       lastErr = e
-      logNet({ t: Date.now(), url, kind: 'model', bytes: 0, ok: false, ms: Date.now() - t0, note: String((e as Error).message ?? e) })
+      logNet({ t: Date.now(), url, kind: def.id === 'wasm' || def.id === 'wasmgpu' ? 'runtime' : 'model', bytes: got, ok: false, ms: Date.now() - t0, note: String((e as Error).message ?? e) })
     }
   }
   throw new Error(`模型 ${def.name} 下载失败：${(lastErr as Error)?.message ?? lastErr}`)
+}
+const inflight = new Map<string, { promise: Promise<Uint8Array>; listeners: Set<DlProgress> }>()
+export function getModelBytes(def: ModelDef, onProgress?: DlProgress): Promise<Uint8Array> {
+  let task = inflight.get(def.id)
+  if (!task) {
+    const listeners = new Set<DlProgress>()
+    task = { promise: Promise.resolve(new Uint8Array()), listeners }
+    const current = task
+    current.promise = fetchModelBytes(def, (loaded, total, note) => current.listeners.forEach((fn) => fn(loaded, total, note)))
+      .finally(() => { if (inflight.get(def.id) === current) inflight.delete(def.id) })
+    inflight.set(def.id, current)
+  }
+  if (onProgress) task.listeners.add(onProgress)
+  return task.promise
 }

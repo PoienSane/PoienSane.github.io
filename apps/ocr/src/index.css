@@ -32,13 +32,14 @@
 
 html, body, #root { height: 100%; }
 body {
-  margin: 0; background: var(--c-canvas); color: var(--c-fg);
+  margin: 0; background: var(--c-canvas); color: var(--c-fg); transition: background-color .18s ease, color .18s ease;
   font: 13px/1.5 -apple-system, "SF Pro Text", "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
   overflow: hidden; -webkit-font-smoothing: antialiased;
 }
 * { scrollbar-width: thin; scrollbar-color: var(--c-border) transparent; }
 button { font: inherit; color: inherit; }
 button, input, select, textarea { transition: background-color .12s ease-out, border-color .12s ease-out, color .12s ease-out, opacity .12s ease-out; }
+.ocr-shell, .ocr-shell > aside, .ocr-shell > main, .glass, .group, .ocr-shell footer { transition: background-color .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease; }
 :focus-visible { outline: 2px solid var(--c-accent); outline-offset: 1px; }
 
 .glass { background: var(--c-glass); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }

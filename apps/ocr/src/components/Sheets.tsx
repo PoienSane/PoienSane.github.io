@@ -77,14 +77,32 @@ function ExportSheet({ close }: { close: () => void }) {
 /* ---------------- 模型管理 ---------------- */
 function ModelsSheet({ close }: { close: () => void }) {
   const { models, dl, settings, engine } = useStore((s) => ({ models: s.models, dl: s.dl, settings: s.settings, engine: s.engine }))
-  const [busy, setBusy] = useState(false)
-  const pack = async (id: 'fast' | 'precise' | 'pro') => { setBusy(true); await downloadPack(id); setBusy(false) }
+  const [busy, setBusy] = useState(false), [activePack, setActivePack] = useState<'fast' | 'precise' | 'pro' | null>(null)
+  const pack = async (id: 'fast' | 'precise' | 'pro') => {
+    if (busy) return
+    setBusy(true); setActivePack(id)
+    try { await downloadPack(id) } finally { setBusy(false); setActivePack(null) }
+  }
+  const idsInPack = PACKS.find((p) => p.id === activePack)?.ids ?? []
+  const activeModelId = idsInPack.find((id) => (dl[id]?.l ?? 0) < (dl[id]?.total ?? CATALOG.find((m) => m.id === id)!.size))
+  const activeDownload = activeModelId ? [activeModelId, dl[activeModelId]] as const : null
+  const packBytes = idsInPack.reduce((sum, id) => sum + (dl[id]?.l ?? 0), 0)
+  const packTotal = idsInPack.reduce((sum, id) => sum + CATALOG.find((m) => m.id === id)!.size, 0)
+  const packProgress = activePack ? Math.max(0, Math.min(100, Math.round(packBytes / packTotal * 100))) : null
   return (
     <Sheet title="模型管理 · 离线包" onClose={close} wide>
       <div className="flex gap-2 mb-3 flex-wrap">
-        {PACKS.map((p) => { const sz = p.ids.reduce((a, id) => a + CATALOG.find((m) => m.id === id)!.size, 0); return <button key={p.id} className={`btn ${p.id === 'precise' ? 'btn-primary' : ''}`} disabled={busy} onClick={() => pack(p.id)}><Icon n="download" />{p.name} · {fmtBytes(sz)}</button> })}
-        <button className="btn" onClick={() => void refreshModels()}>刷新状态</button>
+        {PACKS.map((p) => {
+          const sz = p.ids.reduce((a, id) => a + CATALOG.find((m) => m.id === id)!.size, 0)
+          const selected = p.id === (settings.mode === 'fast' ? 'fast' : settings.engineB === 'C' ? 'pro' : 'precise')
+          return <button key={p.id} type="button" className={`btn ${selected ? 'btn-primary' : ''}`} disabled={busy} aria-pressed={selected} onClick={() => void pack(p.id)}><Icon n="download" />{p.name} · {fmtBytes(sz)}{selected ? ' · 当前' : ''}</button>
+        })}
+        <button className="btn" type="button" onClick={() => void refreshModels()}>刷新状态</button>
       </div>
+      {busy && <div className="mb-3 rounded-md border border-line bg-subtle p-2 text-[12px]" role="status" aria-live="polite">
+        <div className="flex justify-between gap-2"><span>{activeDownload ? `下载 ${activeDownload[0]} · ${activeDownload[1].note}` : '正在初始化推理引擎 / 校验模型'}</span><b>{packProgress === null ? '…' : `${packProgress}%`}</b></div>
+        <div className="h-1.5 mt-1 bg-line rounded"><div className="h-1.5 bg-accent rounded transition-[width] duration-200" style={{ width: `${packProgress ?? 4}%` }} /></div>
+      </div>}
       <Group title="推理后端">
         <Row label="执行后端" hint={`当前：${engine.ready ? engine.backend : '未初始化'} · ${engine.mode === 'worker' ? 'Worker 线程' : engine.mode === 'main' ? '主线程' : '—'}。WebGPU 为实验性，失败自动回退 WASM`}><Seg value={settings.backend} onChange={(v) => saveSettings({ backend: v })} items={[['wasm', 'WASM (SIMD)'], ['webgpu', 'WebGPU']]} /></Row>
         <Row label="引擎 B（复核）" hint="B = PP-OCRv3（快）；C = PP-OCRv5 server（最准但慢，需专业包）"><Seg value={settings.engineB} onChange={(v) => saveSettings({ engineB: v })} items={[['B', 'B · v3'], ['C', 'C · v5']]} /></Row>
@@ -92,17 +110,24 @@ function ModelsSheet({ close }: { close: () => void }) {
       <Group title="模型文件（SHA-256 校验，存于浏览器 Cache Storage）">
         {CATALOG.map((m) => {
           const st = models[m.id] ?? 'none', d = dl[m.id]
+          const downloading = !!d && d.total > 0 && d.l < d.total
           return (
             <div key={m.id} className="row !items-start">
               <div className="min-w-0">
-                <div className="font-medium flex items-center gap-2">{m.name}{st === 'ready' ? <Tag c="success">已加载</Tag> : st === 'cached' ? <Tag c="accent">已缓存</Tag> : <Tag>未下载</Tag>}</div>
+                <div className="font-medium flex items-center gap-2">{m.name}{st === 'ready' ? <Tag c="success">已加载</Tag> : st === 'cached' ? <Tag c="accent">已下载 · 可切换</Tag> : downloading ? <Tag c="attention">下载中</Tag> : <Tag>未下载</Tag>}</div>
                 <div className="text-[11px] text-muted">{m.desc} · {fmtBytes(m.size)}</div>
                 <div className="mono text-[10px] text-muted truncate" title={m.sha256}>sha256 {m.sha256.slice(0, 20)}…</div>
-                {d && st === 'none' && d.l < d.total && <div className="h-1 mt-1 bg-line rounded"><div className="h-1 bg-accent rounded" style={{ width: `${(d.l / d.total) * 100}%` }} /></div>}
+                {d && downloading && <div className="mt-1.5"><div className="flex justify-between text-[10px] text-muted"><span>{d.note}</span><span>{Math.max(0, Math.min(100, Math.round((d.l / d.total) * 100)))}%</span></div><div className="h-1 mt-0.5 bg-line rounded"><div className="h-1 bg-accent rounded transition-[width] duration-200" style={{ width: `${Math.max(0, Math.min(100, (d.l / d.total) * 100))}%` }} /></div></div>}
               </div>
               <div className="flex gap-1 flex-none">
-                {st === 'none' && <button className="btn btn-sm" onClick={() => void downloadOnly(m.id)}>下载</button>}
-                {st !== 'none' && <button className="btn btn-sm btn-danger" onClick={async () => { await deleteModel(m); void refreshModels() }}>删除缓存</button>}
+                {st === 'none' && <button type="button" className="btn btn-sm" disabled={downloading} onClick={() => void downloadOnly(m.id)}>{downloading ? '下载中…' : '下载'}</button>}
+                {st !== 'none' && <button className="btn btn-sm btn-danger" onClick={async () => {
+                  await deleteModel(m)
+                  const current = useStore.getState()
+                  current.set({ models: { ...current.models, [m.id]: st === 'ready' ? 'ready' : 'none' }, dl: { ...current.dl, [m.id]: { l: 0, total: m.size, note: '缓存已删除' } } })
+                  toast(st === 'ready' ? '已删除本地缓存；当前会话仍在内存中可继续使用' : '已删除模型缓存', 'info')
+                  void refreshModels()
+                }}>删除缓存</button>}
               </div>
             </div>
           )

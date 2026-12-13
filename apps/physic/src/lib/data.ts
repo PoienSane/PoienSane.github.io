@@ -36,11 +36,17 @@ export function loadBank(): Promise<Q[]> {
       const cached = cachedManifest();
       const early = cached ? json(`questions-index-${cached}.json`).then(rows => ({ version: cached, rows })).catch(() => null) : null;
       const res = await fetch(`${BASE_PATH}/data/questions-manifest.json`);
-      // Legacy deployments and tests can still use the original complete file.
-      if (res.status === 404) return await json('questions.json') as Q[];
+      // Legacy deployments may use the monolith only when it is still the complete corpus.
+      // Never silently serve the old ~5k snapshot if the versioned 30k index is missing.
+      if (res.status === 404) {
+        const legacy = await json('questions.json') as Q[];
+        if (!Array.isArray(legacy) || legacy.length < 30_000) throw new Error(`当前静态部署仅含 ${legacy?.length ?? 0} 道题（预期至少 30,000）；请刷新页面或等待完整题库部署完成。`);
+        return legacy;
+      }
       if (!res.ok) throw new Error(`题库清单加载失败（HTTP ${res.status}）`);
       const manifest = await res.json();
       if (manifest?.format !== 1 || !/^[0-9a-f]{20}$/.test(manifest.version) || !Number.isInteger(manifest.count) || manifest.count < 1) throw new Error('题库清单无效');
+      if (process.env.NODE_ENV === 'production' && manifest.count < 30_000) throw new Error(`部署题库只有 ${manifest.count} 道题（预期 30,005）；拒绝回退到旧小题库，请刷新或等待完整部署。`);
       const preloaded = early ? await early : null;
       const rows = preloaded && preloaded.version === manifest.version ? preloaded.rows : await json(`questions-index-${manifest.version}.json`);
       if (!Array.isArray(rows) || rows.length !== manifest.count) throw new Error('题库索引不完整');

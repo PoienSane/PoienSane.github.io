@@ -4,6 +4,7 @@ import { del as idbDel, get as idbGet, set as idbSet } from 'idb-keyval'
 import { defaultPre, PreOpts, analyzePage } from '../core/preprocess'
 import { defaultPost, PostOpts, postprocessLine } from '../core/post'
 import { defaultRun } from '../core/runOptions'
+import { monotonicProgress } from '../core/progress'
 import type { RunOpts } from '../core/runOptions'
 import { buildBlocks, lineBoxFromChars, markHeadersFooters, nid } from '../core/structure'
 import { scanPage } from '../core/fields'
@@ -56,6 +57,7 @@ export type Sheet = null | 'export' | 'models' | 'bench' | 'learn' | 'find' | 'p
 interface Toast { id: number; msg: string; kind: 'info' | 'ok' | 'err' }
 interface UndoEntry {
   pageId: string; blocks: Block[]; issues: Page['issues']; edited?: boolean; redacted?: boolean; imgVer?: number
+  width?: number; height?: number; scale?: number; rotation?: number
   asset?: { blob: Blob; enhBlob?: Blob } | null
 }
 interface Undo { entries: UndoEntry[] }
@@ -95,6 +97,11 @@ export function toast(msg: string, kind: Toast['kind'] = 'info') {
 export function saveSettings(p: Partial<Settings>) {
   const s = { ...S().settings, ...p, pre: { ...S().settings.pre, ...(p.pre ?? {}) } }
   upd({ settings: s }); localStorage.setItem('omnidoc.settings', JSON.stringify(s))
+}
+export function toggleTheme() {
+  const current = S().settings.theme
+  const effectiveDark = current === 'dark' || (current === 'auto' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-color-scheme: dark)').matches)
+  saveSettings({ theme: effectiveDark ? 'light' : 'dark' })
 }
 export function saveLearn(l: Learn) { upd({ learn: l }); localStorage.setItem('omnidoc.learn', JSON.stringify(l)); void ocrClient.call({ t: 'temp', v: l.temp }).catch(() => {}) }
 
@@ -139,7 +146,10 @@ export function wire() {
   if (wired) return
   wired = true
   ocrClient.onEvent((ev) => {
-    if (ev.t === 'dl') upd({ dl: { ...S().dl, [ev.id]: { l: ev.l, total: ev.total, note: ev.note } } })
+    if (ev.t === 'dl') {
+      const progress = monotonicProgress(S().dl[ev.id], ev.l, ev.total)
+      upd({ dl: { ...S().dl, [ev.id]: { ...progress, note: ev.note } } })
+    }
     else if (ev.t === 'net') upd({ net: [...S().net, ev.e].slice(-200) })
     else if (ev.t === 'progress') upd({ progress: { ...S().progress, stage: ev.stage, frac: ev.frac } })
   })
@@ -151,8 +161,13 @@ export function wire() {
 }
 export async function refreshModels() {
   const entries = await Promise.all(CATALOG.map(async (d) => [d.id, await isCached(d)] as const))
-  const m: State['models'] = { ...S().models }
-  for (const [id, cached] of entries) if (m[id] !== 'ready') m[id] = cached ? 'cached' : 'none'
+  const state = S()
+  const m: State['models'] = { ...state.models }
+  for (const [id, cached] of entries) {
+    const progress = state.dl[id]
+    const verifiedThisSession = (progress?.total ?? 0) > 0 && progress!.l >= progress!.total && !progress!.note.includes('缓存失败') && !progress!.note.includes('缓存不可用')
+    if (m[id] !== 'ready' && !verifiedThisSession) m[id] = cached ? 'cached' : 'none'
+  }
   upd({ models: m })
 }
 let engineBackend = ''
@@ -161,7 +176,10 @@ async function ensureEngine() {
   if (!S().engine.ready || engineBackend !== st.backend) {
     const r = await ocrClient.call<{ backend: string }>({ t: 'init', backend: st.backend })
     engineBackend = st.backend
-    upd({ engine: { ready: true, backend: r.backend, mode: ocrClient.mode }, models: Object.fromEntries(Object.entries(S().models).map(([k, v]) => [k, v === 'ready' ? 'cached' : v])) as State['models'] })
+    upd({ engine: { ready: true, backend: r.backend, mode: ocrClient.mode }, models: Object.fromEntries(Object.entries(S().models).map(([k, v]) => {
+      const note = S().dl[k]?.note ?? ''
+      return [k, v === 'ready' ? note.includes('缓存失败') || note.includes('缓存不可用') || note.includes('缓存已删除') ? 'none' : 'cached' : v]
+    })) as State['models'] })
   }
 }
 export async function loadModels(ids: string[]) {
@@ -186,13 +204,43 @@ export const idsForMode = (): string[] => {
   if (st.mode === 'precise') { if (st.useB) ids.push(st.engineB); if (st.pre.orient) ids.push('ori') }
   return ids
 }
+let packTask: Promise<void> | null = null
 export async function downloadPack(pack: 'fast' | 'precise' | 'pro') {
-  const ids = PACKS.find((p) => p.id === pack)!.ids.filter((i) => i !== 'wasm')
-  try { await loadModels(ids); toast('模型已就绪，之后可完全离线运行', 'ok') } catch (e) { toast(String((e as Error).message), 'err') }
-  void refreshModels()
+  if (packTask) return packTask
+  const ids = PACKS.find((p) => p.id === pack)!.ids
+  packTask = (async () => {
+    try {
+      // Reset this intentional new run; retries within a run remain monotonic in wire().
+      const dl = { ...S().dl }
+      for (const id of ids) dl[id] = { l: 0, total: CATALOG.find((m) => m.id === id)!.size, note: '准备下载…' }
+      upd({ dl })
+      await loadModels(ids)
+      const modelChoice = pack === 'pro' ? 'C' : 'B'
+      saveSettings({ mode: pack === 'fast' ? 'fast' : 'precise', useB: pack !== 'fast', views: pack !== 'fast', engineB: modelChoice, tau: pack === 'pro' ? 0.96 : 0.92 })
+      toast(`${PACKS.find((p) => p.id === pack)!.name}已加载并启用`, 'ok')
+    } catch (e) {
+      const msg = String((e as Error).message ?? e)
+      toast(`离线包加载失败：${msg}`, 'err')
+    } finally {
+      packTask = null
+      void refreshModels()
+    }
+  })()
+  return packTask
 }
 export async function downloadOnly(id: string) {
-  try { await getModelBytes(CATALOG.find((m) => m.id === id)!, (l, total, note) => upd({ dl: { ...S().dl, [id]: { l, total, note } } })); void refreshModels() } catch (e) { toast(String((e as Error).message), 'err') }
+  const def = CATALOG.find((m) => m.id === id)
+  if (!def) { toast(`未知模型：${id}`, 'err'); return }
+  try {
+    const bytes = await getModelBytes(def, (l, total, note) => {
+      const progress = monotonicProgress(S().dl[id], l, total)
+      upd({ dl: { ...S().dl, [id]: { ...progress, note } } })
+    })
+    const cached = await isCached(def)
+    const m = { ...S().models, [id]: cached ? 'cached' as const : 'none' as const }
+    upd({ models: m, dl: { ...S().dl, [id]: { l: bytes.byteLength, total: bytes.byteLength, note: cached ? '本地缓存已写入 · SHA-256 ✓' : '已下载但未能写入本地缓存' } } })
+    toast(cached ? `${def.name}已下载、校验并缓存` : `${def.name}已下载，但浏览器未能保存缓存；关闭页面后需重新下载`, cached ? 'ok' : 'err')
+  } catch (e) { toast(`下载失败：${String((e as Error).message ?? e)}`, 'err') }
 }
 
 /* ---------------- 导入 ---------------- */
@@ -254,7 +302,8 @@ async function processPage(page: Page) {
   if (st.adaptive) arm = pickArm(S().learn, sizeCtx)
   const run = buildRun(st.adaptive ? ARMS[arm].patch : undefined)
   await loadModels(idsForMode())
-  const rendered = await renderPage(page, 300)
+  const renderDpi = st.mode === 'precise' && st.engineB === 'C' ? 360 : 300
+  const rendered = await renderPage(page, renderDpi)
   let img = rendered.img
   const pageScale = entry.pdf ? rendered.scale : img.w >= 2400 ? 300 / 72 : 150 / 72
   let orient = 0, skew = 0, blank = false
@@ -318,7 +367,7 @@ function snapshotPages(pages: Page[], includeAssets = false) {
     const asset = includeAssets ? pageAssets.get(page.id) : undefined
     return {
       pageId: page.id, blocks: structuredClone(page.blocks), issues: structuredClone(page.issues), edited: page.edited,
-      redacted: page.redacted, imgVer: page.imgVer,
+      redacted: page.redacted, imgVer: page.imgVer, width: page.width, height: page.height, scale: page.scale, rotation: page.rotation,
       asset: includeAssets ? asset ? { blob: asset.blob, enhBlob: asset.enhBlob } : null : undefined,
     }
   })
@@ -333,13 +382,14 @@ function restoreTransaction(source: Undo[], destination: Undo[], key: 'undo' | '
     const asset = pageAssets.get(page.id)
     return {
       pageId: page.id, blocks: structuredClone(page.blocks), issues: structuredClone(page.issues), edited: page.edited,
-      redacted: page.redacted, imgVer: page.imgVer,
+      redacted: page.redacted, imgVer: page.imgVer, width: page.width, height: page.height, scale: page.scale, rotation: page.rotation,
       asset: entry.asset !== undefined ? asset ? { blob: asset.blob, enhBlob: asset.enhBlob } : null : undefined,
     }
   }) }
   for (const { entry, page } of targets) {
     page.blocks = entry.blocks; page.issues = entry.issues; page.edited = entry.edited
     page.redacted = entry.redacted; page.imgVer = entry.imgVer ?? page.imgVer
+    page.width = entry.width ?? page.width; page.height = entry.height ?? page.height; page.scale = entry.scale ?? page.scale; page.rotation = entry.rotation ?? page.rotation
     if (entry.asset !== undefined) {
       if (entry.asset) setPageImage(page.id, entry.asset.blob, entry.asset.enhBlob)
       else dropPageAssets(page.id)
@@ -513,6 +563,7 @@ export async function rotatePage(i: number, k = 1) {
   const p = S().doc.pages[i]; if (!p) return
   await ensurePreview(p)
   const a = pageAssets.get(p.id); if (!a) return
+  snapshotPages([p], true)
   let img = await blobToImg(a.blob)
   for (let n = 0; n < ((k % 4) + 4) % 4; n++) {
     const H = img.h
@@ -531,6 +582,8 @@ export async function autoCropPage(i: number): Promise<boolean> {
   const an = analyzePage(img)
   const [x0, y0, x1, y1] = an.crop
   if (x0 === 0 && y0 === 0 && x1 === img.w && y1 === img.h) return false
+  if (x1 - x0 < 32 || y1 - y0 < 32) { toast('检测到异常裁切范围，已取消以避免丢失页面内容', 'err'); return false }
+  snapshotPages([p], true)
   const c = document.createElement('canvas'); c.width = x1 - x0; c.height = y1 - y0
   c.getContext('2d')!.drawImage(imgToCanvas(img), -x0, -y0)
   mapBoxes(p.blocks, (b) => [b[0] - x0, b[1] - y0, b[2] - x0, b[3] - y0])
