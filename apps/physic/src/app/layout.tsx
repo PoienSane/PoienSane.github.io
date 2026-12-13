@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { BASE_PATH } from "@/lib/base";
 import "katex/dist/katex.min.css";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/noto-sans-sc";
@@ -29,6 +30,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="zh-CN" data-theme="light" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        {/* 题库清单很小（几十字节），提前预取可以在 JS 解析前就开始下载 */}
+        <link rel="prefetch" href={`${BASE_PATH}/data/questions-manifest.json`} as="fetch" crossOrigin="anonymous" />
       </head>
       <body>
         <Shell>{children}</Shell>

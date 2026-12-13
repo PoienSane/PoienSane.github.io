@@ -167,7 +167,7 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .theme-switch button { display: grid; place-items: center; width: 29px; height: 27px; border-radius: 6px; color: #9eabba; }
 .theme-switch button[aria-pressed="true"] { color: #e8f0f8; background: #344152; }
 .theme-switch button:hover { color: #fff; }
-.playerbar { min-height: 40px; height: auto; padding-block: 3px; }
+.playerbar { min-height: 40px; height: auto; padding-block: 3px; flex-wrap: nowrap; }
 .player-name { flex-wrap: wrap; overflow: visible; line-height: 1.3; }
 .captured-pieces { min-height: 0; flex-wrap: wrap; }
 .captured-pieces:empty { display: none; }
@@ -539,19 +539,15 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .clock-controls label { display:flex; align-items:center; gap:6px; }
 .clock-controls .setting-select { width:auto; padding:4px 8px; font-size:12px; }
 .clock-controls small { color:#91a4b5; font-size:10px; }
-.clock-custom { display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; padding:5px 8px; border:1px solid rgba(139,160,181,.24); border-radius:8px; background:rgba(255,255,255,.035); }
-.clock-custom label { gap:5px; white-space:nowrap; }
-.clock-custom input { width:58px; min-height:28px; padding:3px 5px; border:1px solid rgba(139,160,181,.36); border-radius:6px; background:#101a24; color:#e6edf3; font-variant-numeric:tabular-nums; }
-.playerbar { display:grid !important; grid-template-columns:minmax(0,1fr) 82px 66px; align-items:center; gap:8px; min-height:48px; }
-.playerbar > :first-child { min-width:0; }
-.chess-clock-time { display:block; box-sizing:border-box; width:82px; min-width:82px; text-align:center; font:600 14px/1.2 "Inter Variable", sans-serif; font-variant-numeric:tabular-nums; padding:5px 7px; border-radius:7px; background:#263341; color:#e6edf3; letter-spacing:.02em; }
-.chess-clock-time[data-off="true"] { visibility:hidden; }
-.turn-indicator { display:block; box-sizing:border-box; width:66px; min-height:23px; text-align:center; white-space:nowrap; border-radius:999px; padding:4px 5px; font-size:10px; line-height:15px; color:transparent; }
-.turn-indicator[data-active="true"] { background:rgba(255,255,255,.1); color:#d1d5db; }
-.playerbar[data-active="true"] .chess-clock-time { box-shadow:0 0 0 1px rgba(110,231,183,.55), 0 0 12px rgba(52,211,153,.12); }
+.chess-clock-time { font:600 14px/1.2 "Inter Variable", sans-serif; font-variant-numeric:tabular-nums; padding:4px 7px; border-radius:6px; background:#263341; color:#e6edf3; }
+/* 棋钟位置固定：时间位数变化、切换“走棋方”徽标时都不再左右跳动。 */
+.clock-slot { display:flex; align-items:center; gap:6px; flex:0 0 auto; margin-left:auto; }
+.clock-slot .chess-clock-time { min-width:5.4ch; text-align:center; }
+.clock-slot .chess-clock-time.is-off { visibility:hidden; }
+.turn-badge { min-width:3.9em; text-align:center; border-radius:999px; padding:2px 8px; font-size:11px; color:#d4d4d8; background:rgba(255,255,255,.08); visibility:hidden; }
+.turn-badge.is-active { visibility:visible; }
+.clock-controls .clock-custom { gap:5px; }
+.clock-controls .clock-num { width:4.6em; padding:4px 6px; border:1px solid #465563; border-radius:7px; color:#e2eaf1; background:#25303a; font-size:12px; font-variant-numeric:tabular-nums; }
+.chess-app[data-theme="light"] .clock-controls .clock-num { color:#253748; border-color:#c7d4df; background:#f1f5f8; }
 .chess-app[data-theme="light"] .clock-controls, .chess-app[data-theme="light"] .clock-controls small { color:#536a7c; }
-.chess-app[data-theme="light"] .clock-custom { background:#f5f8fa; border-color:#c7d4dd; }
-.chess-app[data-theme="light"] .clock-custom input { color:#24384a; background:#fff; border-color:#b9c8d5; }
 .chess-app[data-theme="light"] .chess-clock-time { background:#dfeaf0; color:#263d4a; }
-.chess-app[data-theme="light"] .turn-indicator[data-active="true"] { color:#28435a; background:#e4edf4; }
-@media (max-width:420px) { .playerbar { grid-template-columns:minmax(0,1fr) 72px 56px; gap:5px; } .chess-clock-time { width:72px; min-width:72px; } .turn-indicator { width:56px; font-size:9px; } }
