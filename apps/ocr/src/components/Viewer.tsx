@@ -3,7 +3,7 @@ import { charRisk } from '../core/post'
 import type { Block, Char, Line, Page } from '../core/types'
 import { allLines, lineText } from '../core/types'
 import { ensurePreview, pageAssets } from '../lib/sources'
-import { addUserWord, chooseAlt, confirmChar, editLineText, findLine, revertFix, saveSettings, useStore } from '../lib/store'
+import { addUserWord, autoCropPage, chooseAlt, confirmChar, editLineText, findLine, revertFix, rotatePage, saveSettings, useStore } from '../lib/store'
 import { Icon, Tag } from './ui'
 
 /* ---------------- 工具 ---------------- */
@@ -45,7 +45,7 @@ function squiggle(x0: number, x1: number, y: number, a: number, step: number) {
 }
 
 /* ---------------- 页面画布 ---------------- */
-function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean; heatmap?: boolean }) {
+function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false, continuous = false }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean; heatmap?: boolean; continuous?: boolean }) {
   const box = useRef<HTMLDivElement>(null)
   const [cw, setCw] = useState(600)
   useLayoutEffect(() => {
@@ -65,7 +65,7 @@ function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false 
   }, [focus?.lineId, s]) // eslint-disable-line react-hooks/exhaustive-deps
   const W = page.width, H = page.height
   return (
-    <div ref={box} className="relative h-full overflow-auto bg-subtle">
+    <div ref={box} className={`relative bg-subtle ${continuous ? 'h-auto overflow-visible' : 'h-full overflow-auto'}`}>
       <div className="mx-auto my-4 relative bg-white shadow-sm" style={{ width: W * s, height: H * s, boxShadow: '0 1px 4px var(--c-shadow)' }}>
         {url && !textOnly && <img src={url} alt={`第 ${page.srcIndex + 1} 页`} className="absolute inset-0 w-full h-full select-none" draggable={false} />}
         <svg className="absolute inset-0" width={W * s} height={H * s} viewBox={`0 0 ${W} ${H}`} style={{ fontFamily: '"PingFang SC","Noto Sans SC",sans-serif' }}>
@@ -227,33 +227,95 @@ function CompareView({ page }: { page: Page }) {
   )
 }
 
+function ContinuousPage({ page, index, zoom, boxes, heatmap, onVisible, register }: { page: Page; index: number; zoom: number; boxes: boolean; heatmap: boolean; onVisible: (index: number) => void; register: (id: string, el: HTMLDivElement | null) => void }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [near, setNear] = useState(false)
+  const url = usePageUrl(near ? page : undefined)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) setNear(true)
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.22) onVisible(index)
+      }
+    }, { rootMargin: '500px 0px', threshold: [0, 0.22, 0.5] })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [index, onVisible])
+  return <div ref={(el) => { ref.current = el; register(page.id, el) }} className="continuous-page" style={{ aspectRatio: near ? undefined : `${page.width} / ${page.height}`, minHeight: near ? undefined : 320 }}>
+    <div className="continuous-page-label"><span>第 {page.srcIndex + 1} 页</span><span>{page.status === 'done' ? (page.source === 'textlayer' ? '文字层' : '已识别') : page.status === 'error' ? '识别失败' : '待识别'}</span></div>
+    {near ? <PageCanvas page={page} url={url} z={zoom} showBoxes={boxes} heatmap={heatmap} continuous /> : <div className="h-full grid place-items-center text-muted text-xs">滚动以载入预览…</div>}
+  </div>
+}
+
+function DocumentToolbar({ fileKind, pageNumber, pageCount, zoom, setZoom, boxes, setBoxes, heatmap, setHeatmap, continuous, setContinuous, onNavigate }: {
+  fileKind: string; pageNumber: number; pageCount: number; zoom: number; setZoom: (v: (value: number) => number) => void
+  boxes: boolean; setBoxes: (v: boolean) => void; heatmap: boolean; setHeatmap: (v: boolean) => void
+  continuous: boolean; setContinuous: (v: boolean) => void; onNavigate: (delta: number) => void
+}) {
+  const set = useStore((s) => s.set)
+  const action = (title: string, icon: string, fn: () => void, pressed?: boolean) => <button key={title} className="doc-tool" title={title} aria-label={title} aria-pressed={pressed} onClick={fn}><Icon n={icon} s={15} /></button>
+  return <div className="document-toolbar" role="toolbar" aria-label="文档工具">
+    <div className="document-toolbar-group"><span className="document-kind">{fileKind === 'pdf' ? 'PDF' : fileKind === 'docx' ? 'DOC' : 'IMG'}</span><button className="doc-tool" title="上一页" aria-label="上一页" onClick={() => onNavigate(-1)}>‹</button><span className="document-page-count">{pageNumber} / {pageCount}</span><button className="doc-tool" title="下一页" aria-label="下一页" onClick={() => onNavigate(1)}>›</button></div>
+    <span className="document-toolbar-divider" />
+    <div className="document-toolbar-group">
+      {action('缩小', 'zoomOut', () => setZoom((v) => Math.max(0.3, v / 1.2)))}
+      <button className="doc-tool doc-zoom" title="重置缩放" onClick={() => setZoom(() => 1)}>{Math.round(zoom * 100)}%</button>
+      {action('放大', 'zoomIn', () => setZoom((v) => Math.min(6, v * 1.2)))}
+      {action(continuous ? '关闭连续滚动' : '连续滚动', 'pages', () => setContinuous(!continuous), continuous)}
+    </div>
+    <span className="document-toolbar-divider" />
+    <div className="document-toolbar-group">
+      {action('左转 90°', 'rotateLeft', () => void rotatePage(useStore.getState().cur, -1))}
+      {action('自动裁边', 'crop', () => void autoCropPage(useStore.getState().cur))}
+      {action(boxes ? '隐藏文本框' : '显示文本框', 'box', () => setBoxes(!boxes), boxes)}
+      {action(heatmap ? '关闭置信度热力图' : '置信度热力图', 'eye', () => setHeatmap(!heatmap), heatmap)}
+    </div>
+    <span className="document-toolbar-divider" />
+    <div className="document-toolbar-group document-toolbar-end">
+      {action('查找与替换', 'search', () => set({ sheet: 'find' }))}
+      {action('页面整理 / 脱敏', 'edit', () => set({ sheet: 'tools' }))}
+      {action('导出、转换与拆分', 'download', () => set({ sheet: 'export' }))}
+      {action('更多命令', 'cmd', () => set({ sheet: 'cmd' }))}
+    </div>
+  </div>
+}
+
 /* ---------------- 查看视图 + 入口 ---------------- */
 export function Viewer() {
   const { doc, cur, view, sel, rev } = useStore((s) => ({ doc: s.doc, cur: s.cur, view: s.view, sel: s.sel, rev: s.rev }))
   void rev
   const page = doc.pages[cur]
-  const url = usePageUrl(page)
+  const set = useStore((s) => s.set)
   const [z, setZ] = useState(1)
   const [boxes, setBoxes] = useState(true)
   const [heatmap, setHeatmap] = useState(false)
-  if (!page) return null
+  const [continuous, setContinuous] = useState(true)
+  const pageEls = useRef(new Map<string, HTMLDivElement>())
+  const pages = useMemo(() => page ? doc.pages.map((item, index) => ({ item, index })).filter(({ item }) => item.srcId === page.srcId) : [], [doc.pages, page?.srcId])
+  const pageInSource = Math.max(0, pages.findIndex(({ index }) => index === cur))
+  const currentPage = page ?? pages[pageInSource]?.item
+  const url = usePageUrl(continuous ? undefined : page)
+  const onVisible = useCallback((index: number) => { if (useStore.getState().cur !== index) set({ cur: index, sel: {} }) }, [set])
+  const register = useCallback((id: string, element: HTMLDivElement | null) => { if (element) pageEls.current.set(id, element); else pageEls.current.delete(id) }, [])
+  const navigate = (delta: number) => {
+    const next = Math.max(0, Math.min(pages.length - 1, pageInSource + delta))
+    if (continuous) pageEls.current.get(pages[next]?.item.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    else set({ cur: pages[next]?.index ?? cur + delta, sel: {} })
+  }
+  if (!page || !currentPage) return null
   if (view === 'proof') return <ProofView page={page} />
   if (view === 'compare') return <CompareView page={page} />
-  return (
-    <div className="h-full relative">
-      <PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} heatmap={heatmap} />
-      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 glass border border-line rounded-lg flex items-center gap-1 px-1.5 py-1" style={{ boxShadow: '0 4px 14px var(--c-shadow)' }}>
-        <button className="btn btn-ghost btn-sm" onClick={() => setZ((v) => Math.max(0.3, v / 1.25))} aria-label="缩小">−</button>
-        <button className="btn btn-ghost btn-sm min-w-12 justify-center" onClick={() => setZ(1)}>{Math.round(z * 100)}%</button>
-        <button className="btn btn-ghost btn-sm" onClick={() => setZ((v) => Math.min(6, v * 1.25))} aria-label="放大">+</button>
-        <span className="w-px h-4 bg-line mx-1" />
-        <button className="btn btn-ghost btn-sm" aria-pressed={boxes} onClick={() => setBoxes(!boxes)}><Icon n="box" s={14} />{boxes ? '隐藏框' : '显示框'}</button>
-        <button className="btn btn-ghost btn-sm" aria-pressed={heatmap} title="红色低置信，绿色高置信" onClick={() => setHeatmap((v) => !v)}>{heatmap ? '隐藏置信热力图' : '置信热力图'}</button>
-      </div>
-      {page.status === 'running' && <div className="absolute top-3 right-4 glass border border-line rounded-md px-2 py-1 text-[12px] fade-in">识别中…</div>}
-      {page.status === 'error' && <div className="absolute top-3 right-4 border border-danger text-danger bg-canvas rounded-md px-2 py-1 text-[12px]">{page.error}</div>}
-    </div>
-  )
+  return <div className="h-full flex flex-col min-h-0 relative">
+    <DocumentToolbar fileKind={doc.sources.find((source) => source.id === currentPage.srcId)?.kind ?? 'image'} pageNumber={pageInSource + 1} pageCount={pages.length} zoom={z} setZoom={setZ} boxes={boxes} setBoxes={setBoxes} heatmap={heatmap} setHeatmap={setHeatmap} continuous={continuous} setContinuous={setContinuous} onNavigate={navigate} />
+    {continuous ? <div className="continuous-document flex-1 min-h-0 overflow-auto">
+      {pages.map(({ item, index }) => <ContinuousPage key={item.id} page={item} index={index} zoom={z} boxes={boxes} heatmap={heatmap} onVisible={onVisible} register={register} />)}
+    </div> : <div className="flex-1 min-h-0"><PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} heatmap={heatmap} />
+      {page.status === 'running' && <div className="absolute top-12 right-4 glass border border-line rounded-md px-2 py-1 text-[12px] fade-in">识别中…</div>}
+      {page.status === 'error' && <div className="absolute top-12 right-4 border border-danger text-danger bg-canvas rounded-md px-2 py-1 text-[12px]">{page.error}</div>}
+    </div>}
+  </div>
 }
 
 export { allLines }

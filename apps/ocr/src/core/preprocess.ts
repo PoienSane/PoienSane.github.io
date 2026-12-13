@@ -3,9 +3,9 @@ import { Img, boxBlur, otsu, rotateImg, toGray, grayToImg } from './img'
 
 export interface PreOpts {
   orient: boolean; deskew: boolean; bgNorm: boolean; stamp: boolean
-  watermark: boolean; showThrough: boolean; lines: boolean; denoise: boolean
+  watermark: boolean; showThrough: boolean; lines: boolean; denoise: boolean; smartSharp: boolean
 }
-export const defaultPre: PreOpts = { orient: true, deskew: true, bgNorm: true, stamp: true, watermark: false, showThrough: false, lines: true, denoise: false }
+export const defaultPre: PreOpts = { orient: true, deskew: true, bgNorm: true, stamp: true, watermark: false, showThrough: false, lines: true, denoise: false, smartSharp: true }
 
 /** 投影方差最大化估计倾斜角（弧度，图像坐标系下文字行斜率角） */
 export function estimateSkew(img: Img): number {
@@ -166,6 +166,16 @@ export function removeLines(g: Uint8Array, w: number, h: number, erase = true): 
 
 export interface EnhanceResult { enh: Img; masks: LineMasks | null; stampPx: number; notes: string[] }
 
+/** Variance of a sparse Laplacian sample: lower values indicate soft edges; blank pages stay near zero. */
+export function laplacianVariance(gray: Uint8Array, w: number, h: number): number {
+  let sum = 0, sumSq = 0, n = 0
+  for (let y = 2; y < h - 2; y += 3) for (let x = 2; x < w - 2; x += 3) {
+    const i = y * w + x, v = 4 * gray[i] - gray[i - 1] - gray[i + 1] - gray[i - w] - gray[i + w]
+    sum += v; sumSq += v * v; n++
+  }
+  return n ? Math.max(0, sumSq / n - (sum / n) ** 2) : 0
+}
+
 export function enhance(base: Img, o: PreOpts): EnhanceResult {
   const notes: string[] = []
   let img = base
@@ -183,6 +193,14 @@ export function enhance(base: Img, o: PreOpts): EnhanceResult {
     const b = boxBlur(gray, img.w, img.h, 1)
     for (let i = 0; i < gray.length; i++) gray[i] = gray[i] * 0.4 + b[i] * 0.6
     notes.push('去噪')
+  }
+  if (o.smartSharp) {
+    const score = laplacianVariance(gray, img.w, img.h)
+    if (score > 2 && score < 90) {
+      const blur = boxBlur(gray, img.w, img.h, 1)
+      for (let i = 0; i < gray.length; i++) gray[i] = Math.max(0, Math.min(255, gray[i] + (gray[i] - blur[i]) * 0.65))
+      notes.push(`模糊检测锐化（边缘方差 ${score.toFixed(0)}）`)
+    }
   }
   return { enh: grayToImg(gray, img.w, img.h), masks, stampPx, notes }
 }

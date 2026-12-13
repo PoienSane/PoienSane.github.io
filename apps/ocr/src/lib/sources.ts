@@ -61,12 +61,15 @@ const newPage = (srcId: string, idx: number, w: number, h: number, scale: number
 
 /* ---------------- 导入 ---------------- */
 export async function importFile(file: File): Promise<{ source: SourceFile; pages: Page[]; textPages?: Page[] }> {
-  const name = file.name, lower = name.toLowerCase()
+  const relativeName = file.webkitRelativePath || file.name
+  const name = relativeName, lower = file.name.toLowerCase()
   const id = nid('s')
+  try {
   if (lower.endsWith('.pdf') || file.type === 'application/pdf') {
     const pdfjs = await getPdfRuntime()
     const data = new Uint8Array(await file.arrayBuffer())
     const pdf = await pdfjs.getDocument({ data: data.slice(), isEvalSupported: false }).promise
+    if (!pdf.numPages) { await pdf.destroy(); throw new Error('PDF 中没有可读取页面') }
     const src: SourceFile = { id, name, kind: 'pdf', size: file.size }
     sources.set(id, { file: src, blob: file, pdf })
     const pages: Page[] = []
@@ -82,9 +85,12 @@ export async function importFile(file: File): Promise<{ source: SourceFile; page
     const mammoth: Any = (await import('mammoth/mammoth.browser.js')).default ?? (await import('mammoth/mammoth.browser.js'))
     const r = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() })
     const paras: string[] = String(r.value).split(/\n{2,}|\n/).map((s: string) => s.trim()).filter(Boolean)
+    if (!paras.length) throw new Error('Word 文档中没有可读取的文字内容')
     const src: SourceFile = { id, name, kind: 'docx', size: file.size }
+    const pages = docxPages(id, paras)
+    if (!pages.length) throw new Error('Word 文档没有可显示的页面')
     sources.set(id, { file: src, blob: file, docxText: paras })
-    return { source: src, pages: docxPages(id, paras) }
+    return { source: src, pages }
   }
   // 图片
   let blob: Blob = file
@@ -107,6 +113,7 @@ export async function importFile(file: File): Promise<{ source: SourceFile; page
       frames.push(await canvasToBlob(c, 'image/png'))
     }
   } else frames.push(blob)
+  if (!frames.length) throw new Error('图片中没有可解码的帧')
   const src: SourceFile = { id, name, kind: 'image', size: file.size }
   sources.set(id, { file: src, blob, frames })
   const pages: Page[] = []
@@ -116,6 +123,12 @@ export async function importFile(file: File): Promise<{ source: SourceFile; page
     bmp.close()
   }
   return { source: src, pages }
+  } catch (error) {
+    const partial = sources.get(id)
+    try { await partial?.pdf?.destroy?.() } catch { /* ignore cleanup error */ }
+    sources.delete(id)
+    throw error
+  }
 }
 
 function docxPages(srcId: string, paras: string[]): Page[] {
