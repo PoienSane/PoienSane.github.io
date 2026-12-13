@@ -20,7 +20,7 @@ try {
   assert(!correctedType.quality_flags.includes('needs_review_choice_answer')); assert(correctedType.quality_flags.includes('needs_review_physics'));
   assert(correctedType.quality_notes.some(note => note.includes('已核对并将来源题型')));
   const changedTypeSource = convertQuestion({ ...correctedRaw, stem: correctedRaw.stem + '内容已变' }, () => null);
-  assert.equal(changedTypeSource.type, '单选'); assert(changedTypeSource.quality_flags.includes('needs_review_type'));
+  assert.equal(changedTypeSource.type, '填空'); assert(changedTypeSource.quality_flags.includes('needs_review_type'));
   assert(!changedTypeSource.quality_notes.some(note => note.includes('已核对并将来源题型')));
   const decimal = convertQuestion({id:'decimal-test', type:'填空题', stem:'<p>数值 4<b>.</b>2 和 3<strong>．</strong>1，<b>重点</b>，<strong>10</strong>。</p>', answer:'', analysis:'', options:[], images:[]}, () => null);
   assert.match(decimal.stem, /4\.2 和 3．1/);
@@ -81,7 +81,7 @@ try {
   const leaked = convertQuestion({...q, type:'填空题', stem:'问题____ 【解析】答案'},resolver);
   assert(leaked.quality_flags.includes('needs_review_answer_leak'));
   const tagging = convertQuestion({id:'3',type:'作图题',topic:'力与运动',stem:'请画出水平地面上物体受到重力的示意图。',answer:'',analysis:'',options:[],images:[]},resolver);
-  assert(!tagging.tags.topic_tags.includes('光学作图')); assert(tagging.tags.topic_tags.includes('来源分类：力与运动'));
+  assert(!tagging.tags.topic_tags.includes('光学作图')); assert(!tagging.tags.topic_tags.some(x => x.startsWith('来源分类：'))); assert.equal(tagging.difficulty_source,'rule_heuristic_v2');
   const longer = convertQuestion({id:'3',type:'作图题',topic:'力与运动',stem:'请画出水平地面上物体受到重力的示意图。',answer:'很长的解析'.repeat(500),analysis:'',options:[],images:[]},resolver);
   assert.equal(tagging.difficulty,longer.difficulty); assert(tagging.difficulty_reasons.some(x=>x.includes('题型')));
   const optics = convertQuestion({id:'4',type:'作图题',stem:'请画出平面镜反射光线。',answer:'',analysis:'',options:[],images:[]},resolver);

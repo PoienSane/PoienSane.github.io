@@ -28,6 +28,7 @@ jobs:
         run: |
           npm run typecheck
           node tests/math-normalize.mjs
+          npm run test:taxonomy
           node tests/crawler-import.mjs
           node tests/crawler-manual-review.mjs
           node tests/crawler-enrichment.mjs

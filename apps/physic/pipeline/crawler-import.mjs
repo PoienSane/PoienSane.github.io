@@ -8,7 +8,7 @@ import katex from 'katex';
 import { validateBmp24 } from './bmp-validation.mjs';
 import { reviewedFormula } from './crawler-formula-review.mjs';
 import { normalizeHtml, recordMathEdits, mathIssues } from './math-normalize.mjs';
-import { UNITS, TOPICS, METHODS, SCENES, HARD } from './taxonomy.mjs';
+import { UNITS, TOPICS, METHODS, SCENES } from './taxonomy.mjs';
 
 const reviewedChoices = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-reviewed-choices.json', import.meta.url)), 'utf8'));
 const knownIssues = JSON.parse(fs.readFileSync(fileURLToPath(new URL('./crawler-known-issues.json', import.meta.url)), 'utf8'));
@@ -25,6 +25,19 @@ export function reviewedQuestionType(q, reviews = reviewedTypes) {
     { type: q.type, stale: true, corrected: false };
 }
 const clean = html => cheerio.load(html || '', null, false).text().replace(/\s+/g, ' ').trim();
+function extractBlankAnswers(answer, expected) {
+  if (!answer || !Number.isInteger(expected) || expected < 1 || expected > 20) return [];
+  const plain = clean(answer);
+  const matches = [...plain.matchAll(/(?:故)?(?:本题)?答案(?:为)?\s*[：:]\s*/g)];
+  if (!matches.length) return [];
+  const last = matches.at(-1);
+  let value = plain.slice(last.index + last[0].length).split(/点评\s*[:：]?|考点|分析\s*[:：]?/)[0].trim();
+  value = value.replace(/[。．.！!？?]+\s*$/, '').trim();
+  if (!value || value.length > 180 || /(?:因为|所以|可得|因此|解得|计算得)/.test(value)) return [];
+  const parts = value.split(/[；;、，,]/).map(x => x.trim().replace(/^[（(]|[）)]$/g, '').trim()).filter(Boolean);
+  return parts.length === expected && parts.every(x => x.length <= 60) ? parts : [];
+}
+function matchCount(re, text) { re.lastIndex = 0; const n = [...text.matchAll(re)].length; re.lastIndex = 0; return n; }
 function similarityHash(text) {
   const sig = text.replace(/[^\u4e00-\u9fa5A-Za-z0-9]/g, '');
   if (sig.length < 25) return '';
@@ -286,9 +299,12 @@ export function convertQuestion(q, resolve) {
   // ans_text 是答案/解析的纯文本投影，必须在归一化之后生成，否则和正文公式写法不一致。
   const ansText = clean(answer + ' ' + analysis);
   for (const part of [stem, answer, analysis, ...options.map(o => o.html)]) auditMath(part, flags);
-  const blanks = (text.match(/_{2,}|＿{2,}/g) || []).length;
+  const visibleUnderscores = matchCount(/_{2,}|＿{2,}/g, text);
+  const visibleEmptyFields = matchCount(/[（(]\s*[＿_…·.]{0,4}\s*[）)]/g, text);
+  const blanks = Math.max(visibleUnderscores, !options.length && q.type !== '选择题' ? visibleEmptyFields : 0);
   let subs = 0; for (const m of text.matchAll(/[（(]\s*([1-9])\s*[）)]/g)) if (+m[1] === subs + 1) subs++;
   let type = q.type === '选择题' ? (choiceKey && choiceKey.length > 1 ? '多选' : '单选') : q.type === '作图题' ? '作图' : ['实验探究题','综合实验题','填空大题'].includes(q.type) ? '实验探究' : q.type === '计算题' ? '计算' : q.type === '填空题' ? '填空' : '综合分析';
+  if (q.type === '选择题' && options.length < 2 && blanks > 0) { type = '填空'; choiceKey = null; flags.delete('needs_review_choice_answer'); flags.add('needs_review_type'); }
   if (q.type === '填空大题') {
     // The upstream category includes non-experimental questions; do not promote it blindly.
     type = /实验|探究|测量/.test(text) ? '实验探究' : blanks ? '填空' : '综合分析';
@@ -306,35 +322,39 @@ export function convertQuestion(q, resolve) {
   if (!q.source) flags.add('needs_review_source');
   // Tags describe what the question asks, not incidental claims in its solution.
   const evidence = clean(stem + ' ' + options.map(o => o.html).join(' '));
-  const hits = UNITS.map(u => ({ u, n: [...evidence.matchAll(u.re)].length })).sort((a,b) => b.n-a.n);
+  const hits = UNITS.map(u => ({ u, n: matchCount(u.re, evidence) })).sort((a,b) => b.n-a.n);
   const best = hits[0], unit = best.n ? best.u : null;
   const unitTags = hits.filter(h => h.n >= 1 && h.n >= best.n * .5).slice(0,4).map(h => h.u.name);
-  const tags = { unit_tags: unitTags, topic_tags: TOPICS.filter(([,re]) => re.test(evidence)).map(([n]) => n), method_tags: METHODS.filter(([,re]) => re.test(evidence)).map(([n]) => n), scene_tags: SCENES.filter(([,re]) => re.test(evidence)).map(([n]) => n) };
-  if (q.topic && q.topic !== '综合') tags.topic_tags.push(`来源分类：${q.topic}`);
+  const tagged = (rows) => rows.filter(([,re]) => { re.lastIndex = 0; const yes = re.test(evidence); re.lastIndex = 0; return yes; }).map(([name]) => name);
+  const tags = { unit_tags: unitTags, topic_tags: tagged(TOPICS), method_tags: tagged(METHODS), scene_tags: tagged(SCENES) };
   if (!unit) flags.add('needs_review_unit');
-  // Difficulty is a transparent question-only estimate, never a claim about
-  // historical correctness rates. Long solution prose must not raise it.
-  const hardSignals = [...new Set([...evidence.matchAll(HARD)].map(m => m[0]))];
-  const taskSignals = [
-    ['解释分析', /解释|分析.{0,8}(原因|现象|数据)|说明.{0,8}(原因|理由)/],
-    ['实验方案', /设计.{0,12}(实验|方案|电路)|实验步骤|改进.{0,8}(实验|装置)/],
-    ['推导表达式', /推导|表达式|关系式|用.{0,20}(表示|表达)/],
-    ['数据或图像', /根据.{0,16}(数据|表格|图像|图象)|分析.{0,12}(数据|图像|图象)/],
-    ['计算求解', /计算|求出|求得/],
-  ].filter(([,re]) => re.test(evidence)).map(([label]) => label);
-  const reason = [`题型：${type}`];
-  if (subs >= 2) reason.push(`${subs} 个连续小问`);
-  if (blanks >= 5) reason.push(`${blanks} 个可见空`);
-  if (hardSignals.length) reason.push(`题干复杂条件：${hardSignals.slice(0,4).join('、')}`);
-  if (taskSignals.length) reason.push(...taskSignals);
-  if (/<img\b/.test(stem)) reason.push('题干含图');
-  const bonus = {单选:0.2,多选:0.7,填空:0.35,作图:0.55,实验探究:1.0,计算:1.1,综合分析:0.6}[type];
-  const score = 1.1 + bonus + Math.min(Math.max(0,subs-1)*0.35,1.4) + (blanks>=5 ? 0.4 : 0)
-    + Math.min(hardSignals.length*0.25,1.0) + Math.min(taskSignals.length*0.3,0.9)
-    + (/<img\b/.test(stem) ? 0.25 : 0) + Math.min(evidence.length/600,0.5);
-  const difficulty = score < 2 ? 1 : score < 2.7 ? 2 : score < 3.4 ? 3 : score < 4.1 ? 4 : 5;
+  const blankAnswers = type === '填空' ? extractBlankAnswers(answer, blanks) : [];
+  if (type === '填空' && blanks > 0 && blankAnswers.length !== blanks) flags.add('needs_review_blank_answer');
+  if (type === '填空' && blanks === 0) flags.add('needs_review_blank_count');
+  if (/\b([A-Z])\1\b/.test(text) && /[=<>+×/]/.test(text)) flags.add('needs_review_ocr_duplicate');
+  const features = [
+    ['多状态变化', /状态.{0,6}(变化|切换)|分别.{0,12}(当|时)|不同.{0,8}(情况下|状态)/],
+    ['极值范围推理', /最大|最小|取值范围|不超过|至少|至多|临界/],
+    ['实验设计或改进', /设计.{0,12}(实验|方案|电路)|改进.{0,8}(实验|装置)|实验步骤/],
+    ['关系式或推导', /求.{0,8}(表达式|关系式)|推导|多种.{0,6}方法/],
+    ['数据或图像分析', /根据.{0,12}(图像|图象|表格|数据)|图像|图象|表格/],
+    ['解释原因', /分析.{0,8}(原因|现象|变化)|说明.{0,8}(原因|理由)|解释.{0,8}(原因|现象)/],
+  ].filter(([,re]) => re.test(text));
+  const typeBase = {单选:.15,多选:.55,填空:.35,作图:.55,实验探究:.85,计算:.9,综合分析:.8}[type] ?? .55;
+  let score = 1.05 + typeBase + Math.min(subs*.18,.9) + Math.min(Math.max(0,blanks-1)*.10,.75)
+    + Math.min(features.length*.28,1.2) + Math.min(Math.max(0,tags.topic_tags.length-1)*.12,.48)
+    + Math.min(Math.max(0,tags.method_tags.length-1)*.10,.3) + (/<img\b/.test(stem)?.2:0)
+    + (text.length>500?.25:text.length>220?.12:0);
+  score = Math.max(1,Math.min(5,score));
+  const difficulty = score < 1.8 ? 1 : score < 2.45 ? 2 : score < 3.15 ? 3 : score < 3.9 ? 4 : 5;
+  const difficultyReasons = [`题型权重：${type}`,`题干长度：${text.length} 字`];
+  if (subs) difficultyReasons.push(`识别到 ${subs} 个小问`);
+  if (blanks) difficultyReasons.push(`识别到 ${blanks} 个空`);
+  if (features.length) difficultyReasons.push(...features.map(([name])=>name));
+  if (tags.topic_tags.length>1) difficultyReasons.push(`跨专题线索 ${tags.topic_tags.length} 项`);
+  if (/<img\b/.test(stem)) difficultyReasons.push('含题图（图像信息需结合题图核验）');
   const year = /^\d{4}$/.test(q.year || '') ? +q.year : null;
   const rawSource = q.source || null, examType = rawSource && (/中考|学业水平/.test(rawSource) ? '中考' : /期末/.test(rawSource) ? '期末' : /期中/.test(rawSource) ? '期中' : /模拟/.test(rawSource) ? '模拟' : /月考/.test(rawSource) ? '月考' : null);
   const imageNames = [...new Set([...stem.matchAll(/\/api\/img\/([^"']+)/g), ...options.flatMap(o => [...o.html.matchAll(/\/api\/img\/([^"']+)/g)]), ...answer.matchAll(/\/api\/img\/([^"']+)/g), ...analysis.matchAll(/\/api\/img\/([^"']+)/g)].map(m => m[1]))];
-  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:[], analysis, subs, difficulty, difficulty_source:'rule_heuristic', difficulty_score:+score.toFixed(2), difficulty_reasons:reason, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
+  return { id: `crawler_${q.id}`, crawler_original_type:originalType || null, crawler_original_topic:q.topic || null, crawler_leaked_tail: separated.tail, source: { site:'精英家教网', site_domain:'1010jiajiao.com', url:q.url || '', fetched_at:q.crawledAt || '', exam_name:rawSource, school:null, region:q.province || null, year, exam_type:examType, tag_raw:rawSource }, textbook:['沪粤版','人教版'], grade:unit?.hy[0] || '中考综合', grade_rj:unit?.rj[0] || null, unit:unit?.hy[1] || null, unit_rj:unit?.rj[1] || null, unit_name:unit?.name || null, domain:unit?.domain || '综合', type, score:null, stem, options, answer, ans_text:ansText, choice_key:choiceKey, blanks_n:blanks, blank_answers:blankAnswers, analysis, subs, difficulty, difficulty_source:'rule_heuristic_v2', difficulty_score:+score.toFixed(2), difficulty_reasons:difficultyReasons, tags, tag_confidence:best.n >= 4 ? 'high' : best.n >= 2 ? 'mid' : 'low', answer_status: options.length && !choiceKey ? 'unverified' : answer || analysis ? 'unverified' : 'missing', quality_flags:[...flags], quality_notes:[...(formulaReview.corrected ? [`已人工核对公式：${formulaReview.evidence}`] : []), ...(formulaReview.stale ? ['公式修订与来源不匹配，未应用；需要重新核对。'] : []), ...(review.corrected ? [`已核对并将来源题型由${originalType}调整为${q.type}；其他疑点仍需复核。`] : []), ...(knownIssues[q.id] ? [knownIssues[q.id]] : [])], has_img:/<img\b/.test(stem + options.map(o=>o.html).join('')), images:imageNames.map(name=>({ name,w:0,h:0 })), simhash:similarityHash(clean(stem + ' ' + options.map(o=>o.html).join(' '))), search:clean(stem + ' ' + options.map(o=>o.html).join(' ')) };
 }

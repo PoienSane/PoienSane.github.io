@@ -87,6 +87,8 @@ function loadTheme(): Theme {
 export default function App() {
   const offline = useOffline();
   const timer = useChessClock();
+  const [customClockMinutes, setCustomClockMinutes] = useState(5);
+  const [customClockIncrement, setCustomClockIncrement] = useState(0);
   const [engineGeneration, setEngineGeneration] = useState(0);
   const [theme, setTheme] = useState<Theme>(loadTheme);
   useEffect(() => { try { localStorage.setItem("chess-theme-v1", theme); } catch { /* 可继续使用 */ } }, [theme]);
@@ -772,7 +774,7 @@ export default function App() {
     const engineThinking = !isHuman && thinking && !over && color === turn;
     const lv = LEVELS[humanColor === "ai" ? (color === "w" ? settings.aiWhiteLevel : settings.aiBlackLevel) : settings.level];
     return (
-      <div className="playerbar flex items-center justify-between gap-2 px-1">
+      <div className="playerbar flex items-center justify-between gap-2 px-1" data-active={turn === color && !over ? "true" : "false"}>
         <div className="flex min-w-0 items-center gap-2">
           <div className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-lg ${color === "w" ? "bg-zinc-100 text-zinc-800" : "bg-zinc-800 text-zinc-100 ring-1 ring-white/20"}`}>
             <Icon name={isHuman ? "user" : "engine"} />
@@ -796,8 +798,8 @@ export default function App() {
             </div>
           </div>
         </div>
-        {timer.clock.control !== "off" && <span className="chess-clock-time" aria-label={`${COLOR_ZH[color]}剩余时间`}>{clockText(timer.clock[color])}</span>}
-        {turn === color && !over && <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-zinc-300">走棋方</span>}
+        <span className="chess-clock-time" data-off={timer.clock.control === "off" ? "true" : "false"} aria-hidden={timer.clock.control === "off" ? true : undefined} aria-label={timer.clock.control === "off" ? undefined : `${COLOR_ZH[color]}剩余时间`}>{timer.clock.control === "off" ? "0:00" : clockText(timer.clock[color])}</span>
+        <span className="turn-indicator" data-active={turn === color && !over ? "true" : "false"}>{turn === color && !over ? "走棋方" : ""}</span>
       </div>
     );
   };
@@ -915,8 +917,17 @@ export default function App() {
           {resumeRequired && !recoverable && <div className="session-actions"><span>对局已暂停；恢复后 AI 对战仍需手动继续。</span><button className="file-action" onClick={() => setResumeRequired(false)}>继续对局</button></div>}
 
           <div className="clock-controls" aria-label="练习棋钟">
-            <label>棋钟 <select className="setting-select" aria-label="棋钟赛制" value={timer.clock.control} onChange={e => { if (timer.clock.running && !confirm("切换赛制会重置棋钟，确定继续？")) return; timer.select(e.target.value); }}>{CLOCKS.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label>
-            {timer.clock.control !== "off" && <><button type="button" className="file-action" disabled={!!timer.clock.expired || over || !live || !!recoverable || resumeRequired || (humanColor === "ai" && aiPaused)} onClick={() => timer.clock.running ? timer.pause() : timer.start(turn)}>{timer.clock.running ? "暂停计时" : "开始计时"}</button><small>练习计时 · 刷新或新局重置；超时不自动判定胜负</small></>}
+            <label>棋钟 <select className="setting-select" aria-label="棋钟赛制" value={timer.clock.control} onChange={e => {
+              if (timer.clock.running && !confirm("切换赛制会重置棋钟，确定继续？")) return;
+              if (e.target.value === "custom") timer.configureCustom(customClockMinutes, customClockIncrement);
+              else timer.select(e.target.value);
+            }}>{CLOCKS.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label>
+            {timer.clock.control === "custom" && <div className="clock-custom" role="group" aria-label="自定义棋钟">
+              <label>基础分钟 <input aria-label="自定义基础分钟" type="number" min="1" max="180" step="1" value={customClockMinutes} onChange={e => setCustomClockMinutes(Math.max(1, Math.min(180, Number(e.target.value) || 1)))} /></label>
+              <label>每步加秒 <input aria-label="自定义每步加秒" type="number" min="0" max="60" step="1" value={customClockIncrement} onChange={e => setCustomClockIncrement(Math.max(0, Math.min(60, Number(e.target.value) || 0)))} /></label>
+              <button type="button" className="file-action" onClick={() => { if (timer.clock.running && !confirm("应用自定义赛制会重置双方剩余时间，确定继续？")) return; timer.configureCustom(customClockMinutes, customClockIncrement); }}>应用并重置</button>
+            </div>}
+            {timer.clock.control !== "off" && <><button type="button" className="file-action" disabled={!!timer.clock.expired || over || !live || !!recoverable || resumeRequired || (humanColor === "ai" && aiPaused)} onClick={() => timer.clock.running ? timer.pause() : timer.start(turn)}>{timer.clock.running ? "暂停计时" : "开始计时"}</button><small>行棋后自动切换计时方 · 刷新或新局重置；超时不自动判定胜负</small></>}
           </div>
           <PlayerBar color={opp(bottom)} />
           <div className="flex items-stretch gap-2">

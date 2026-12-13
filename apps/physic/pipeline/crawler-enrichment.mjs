@@ -1,89 +1,52 @@
-// Optional additional topic suggestions; these are heuristic, not verified.
 import * as cheerio from 'cheerio';
-const TOPICS = [
-  // Fine-grained concepts supplement, rather than replace, the broader topics.
-  // Evidence is restricted to the question and options by the importer.
-  ['同种电荷相斥、异种电荷相吸', /同种电荷|异种电荷|电荷间的相互作用/],
-  ['摩擦起电', /摩擦起电|摩擦.{0,12}(带电|电荷)|摩擦过的.{0,8}(气球|塑料)/],
-  ['电流方向与电荷移动', /电流方向|电荷的定向移动|电荷定向移动/],
-  ['开路与短路', /开路|断路|短路/],
-  ['电压表测量对象', /电压表.{0,15}(测量|测的是|两端|示数)|电压表测|电压表的示数/],
-  ['电表量程与读数', /(?:电流表|电压表).{0,20}(?:量程|读数|示数)|(?:量程|示数).{0,12}(?:电流表|电压表)/],
-  ['杠杆力臂与平衡', /杠杆.{0,15}平衡|动力臂|阻力臂|杠杆.{0,10}力臂/],
-  ['光的折射与视深', /折射|看.{0,8}(?:池底|水底).{0,8}浅|池水.{0,8}(?:深|浅)/],
-  ['声音音调与频率', /音调|振动频率|频率.{0,8}(?:高低|声音)/],
-  ['天平调节与读数', /天平.{0,12}(?:平衡|游码|读数|砝码)|平衡螺母/],
-  ['能量转化与转移', /能量转化|能量转移|转化为.{0,8}能|(?:动能|势能|内能).{0,8}转化/],
-  ['燃料完全燃烧放热', /(?:燃料|木柴|煤油|汽油|酒精).{0,16}(?:热值|完全燃烧)|热值/],
-  ['液体压强计', /液体压强计|压强计|U形管.{0,10}(?:液面|高度差)/],
-  ['参照物与运动', /参照物|以.{0,10}为参照|相对于.{0,8}(?:静止|运动)/],
-  ['速度与路程时间', /平均速度|匀速直线运动|速度.{0,10}(?:路程|时间)|路程.{0,10}(?:速度|时间)/],
-  ['惯性现象', /惯性|惯性现象/],
-  ['摩擦力及影响因素', /摩擦力|增大摩擦|减小摩擦/],
-  ['重力及方向', /重力的方向|重力示意图|重力为|受到的重力/],
-  ['液体压强与深度', /液体内部压强|(?:液体|水).{0,12}(?:深度|水深).{0,12}压强|压强.{0,12}(?:水深|深度)/],
-  ['浮沉条件与浮力', /浮力|阿基米德原理|漂浮|悬浮/],
-  ['机械效率', /机械效率|有用功|总功|额外功/],
-  ['重力势能与动能', /动能|重力势能|机械能/],
-  ['密度公式与测量', /密度|测量.{0,8}质量.{0,8}体积/],
-  ['熔化与凝固', /熔化|凝固|熔点|凝固点/],
-  ['汽化与液化', /汽化|液化|蒸发|沸腾/],
-  ['升华与凝华', /升华|凝华/],
-  ['热传递与内能', /热传递|改变.{0,8}内能|内能.{0,8}(?:增大|减小|变化)/],
-  ['比热容与吸放热', /比热容|吸收.{0,8}热量|放出.{0,8}热量/],
-  ['光的反射', /光.{0,5}反射|反射.{0,5}光|反射角|平面镜/],
-  ['透镜成像', /凸透镜|凹透镜|透镜成像|焦距/],
-  ['声音传播', /声音.{0,10}(?:传播|介质)|传播.{0,8}声音|声速/],
-  ['音色与响度', /音色|响度/],
-  ['欧姆定律与电阻', /欧姆定律|电阻.{0,10}(?:电压|电流)|电流.{0,10}(?:电阻|电压)/],
-  ['电功率与电能', /电功率|电能表|额定功率|实际功率/],
-  ['磁场与磁极', /磁场|磁极|磁感线|磁体/],
-  ['电磁感应', /电磁感应|切割磁感线|发电机/],
-  ['刻度尺与测量误差', /刻度尺|测量误差|分度值|零刻度/],
-  ['声现象与振动发声', /声音.{0,12}振动|振动.{0,12}发声|声源.{0,8}振动/],
-  ['噪声防治', /噪声|减弱噪音|防治噪音/],
-  ['平面镜成像', /平面镜.{0,10}成像|平面镜中的像|镜中.{0,6}像/],
-  ['光沿直线传播', /光.{0,6}直线传播|小孔成像|日食|月食/],
-  ['比热容与温度变化', /比热容|相同质量.{0,20}(?:温度|升温)/],
-  ['电阻的影响因素', /电阻.{0,20}(?:材料|长度|横截面积|温度)|(?:材料|长度|横截面积).{0,20}电阻/],
-  ['电流表的连接和使用', /电流表.{0,15}(?:串联|接线柱|量程|读数)|(?:串联|接线柱|量程).{0,12}电流表/],
-  ['电压表的连接和使用', /电压表.{0,15}(?:并联|接线柱|量程|读数)|(?:并联|接线柱|量程).{0,12}电压表/],
-  ['家庭电路与触电防护', /家庭电路|安全用电|触电|火线|零线|试电笔/],
-  ['实验控制变量', /控制变量|控制其他.{0,8}(?:相同|不变)|其他条件.{0,8}(?:相同|不变)/],
-  ['实验误差与改进', /(?:实验|测量).{0,15}(?:误差|改进)|误差.{0,12}(?:原因|偏大|偏小)/],
-];
+import { TOPICS } from './taxonomy.mjs';
+
+// The same closed, canonical topic set is shared by every import path. Enrichment
+// only rechecks question-stem evidence; answers and explanations never add tags.
 export function enrichQuestion(row) {
   const html = row.stem + ' ' + row.options.map(x => x.html).join(' ');
   const text = cheerio.load(html, null, false).text().replace(/\s+/g, ' ');
-  row.tags.topic_tags = [...new Set([...row.tags.topic_tags, ...TOPICS.filter(([,re]) => re.test(text)).map(([name]) => name)])];
+  const tags = TOPICS.filter(([, re]) => {
+    re.lastIndex = 0;
+    const found = re.test(text);
+    re.lastIndex = 0;
+    return found;
+  }).map(([name]) => name);
+  row.tags.topic_tags = [...new Set(tags)];
   return row;
 }
 
-// Transparent estimates use task structure, not solution length, source category
-// or raw occurrences of words such as “最大”. A diagram is only a small signal. They remain
-// suggestions: a diagram may carry information that text alone cannot assess.
+// Shared, explainable v2 difficulty estimate. This is a rule-based estimate,
+// not a manual judgment or a measured item-difficulty statistic.
 export function estimateDifficulty(row) {
   const text = cheerio.load(row.stem + ' ' + row.options.map(o => o.html).join(' '), null, false).text().replace(/\s+/g, ' ');
+  const typeBase = { '单选': .15, '多选': .55, '填空': .35, '作图': .55, '实验探究': .85, '计算': .9, '综合分析': .8 }[row.type] ?? .55;
+  const subs = Math.max(0, Math.min(6, Number(row.subs) || 0));
+  const visibleBlanks = (text.match(/_{2,}|＿{2,}/g) || []).length;
+  const blanks = Math.max(visibleBlanks, Number(row.blanks_n) || 0);
   const features = [
-    ['多状态变化', /(?:闭合|断开).{0,35}(?:再|然后|改为|变化|另一个|再次)|(?:滑片|活塞).{0,20}(?:移动|向左|向右|变化)/, 0.55],
-    ['极值范围推理', /(?:求|计算|确定|分析|变化).{0,20}(?:最大|最小|范围|取值)|(?:最大|最小|范围|取值).{0,15}(?:求|计算|范围|阻值|功率)/, 0.55],
-    ['实验设计或改进', /设计.{0,18}(?:实验|方案|电路)|改进.{0,12}(?:实验|装置|方案)|实验步骤/, 0.65],
-    ['关系式或推导', /推导|表达式|关系式|用.{0,25}(?:表示|表达)/, 0.55],
-    ['数据或图像分析', /(?:分析|比较|根据).{0,18}(?:数据|表格|图像|图象|图线)|(?:数据|图像|图象).{0,18}(?:分析|比较|得出)/, 0.45],
-    ['解释原因', /解释|分析.{0,10}(?:原因|理由)|说明.{0,10}(?:原因|理由)/, 0.25],
-    ['定量计算', /计算|求出|求得|求[：:]/, 0.2],
-  ].filter(([,re]) => re.test(text));
-  const base = {单选:1.25,多选:1.75,填空:1.35,作图:1.55,实验探究:2.05,计算:2.05,综合分析:1.75}[row.type] ?? 1.75;
-  const subs = Math.min(Math.max(0, row.subs - 1) * 0.35, 1.4);
-  const blanks = row.blanks_n >= 5 ? 0.35 : row.blanks_n >= 2 ? 0.15 : 0;
-  // Diagram reading can add a small burden, but cannot establish its difficulty.
-  const diagram = /<img\b/.test(row.stem) ? 0.2 : 0;
-  const featureScore = Math.min(features.reduce((sum, [, , weight]) => sum + weight, 0), 1.6);
-  const score = base + subs + blanks + diagram + featureScore;
-  row.difficulty_score = +score.toFixed(2);
-  row.difficulty = score < 1.5 ? 1 : score < 2.55 ? 2 : score < 3.2 ? 3 : score < 3.9 ? 4 : 5;
-  row.difficulty_source = 'rule_heuristic';
-  row.difficulty_reasons = [`题型：${row.type}`, ...(row.subs >= 2 ? [`${row.subs} 个连续小问`] : []), ...(row.blanks_n >= 5 ? [`${row.blanks_n} 个可见空`] : []), ...features.map(([name]) => name)];
-  if (/<img\b/.test(row.stem)) row.difficulty_reasons.push('含图：规则无法理解图中信息，难度待核');
+    ['多状态变化', /状态.{0,6}(变化|切换)|分别.{0,12}(当|时)|不同.{0,8}(情况下|状态)/],
+    ['极值范围推理', /最大|最小|取值范围|不超过|至少|至多|临界/],
+    ['实验设计或改进', /设计.{0,12}(实验|方案|电路)|改进.{0,8}(实验|装置)|实验步骤/],
+    ['关系式或推导', /求.{0,8}(表达式|关系式)|推导|多种.{0,6}方法/],
+    ['数据或图像分析', /根据.{0,12}(图像|图象|表格|数据)|图像|图象|表格/],
+    ['解释原因', /分析.{0,8}(原因|现象|变化)|说明.{0,8}(原因|理由)|解释.{0,8}(原因|现象)/],
+  ].filter(([, re]) => re.test(text));
+  const topics = new Set(row.tags?.topic_tags || []).size;
+  const methods = new Set(row.tags?.method_tags || []).size;
+  let score = 1.05 + typeBase + Math.min(subs * .18, .9) + Math.min(Math.max(0, blanks - 1) * .10, .75)
+    + Math.min(features.length * .28, 1.2) + Math.min(Math.max(0, topics - 1) * .12, .48)
+    + Math.min(Math.max(0, methods - 1) * .10, .3) + (/<img\b/.test(row.stem) ? .2 : 0)
+    + (text.length > 500 ? .25 : text.length > 220 ? .12 : 0);
+  score = Math.max(1, Math.min(5, score));
+  row.difficulty_score = Number(score.toFixed(2));
+  row.difficulty = score < 1.8 ? 1 : score < 2.45 ? 2 : score < 3.15 ? 3 : score < 3.9 ? 4 : 5;
+  row.difficulty_source = 'rule_heuristic_v2';
+  row.difficulty_reasons = [`题型权重：${row.type}`, `题干长度：${text.length} 字`];
+  if (subs) row.difficulty_reasons.push(`识别到 ${subs} 个小问`);
+  if (blanks) row.difficulty_reasons.push(`识别到 ${blanks} 个空`);
+  if (features.length) row.difficulty_reasons.push(...features.map(([name]) => name));
+  if (topics > 1) row.difficulty_reasons.push(`跨专题线索 ${topics} 项`);
+  if (/<img\b/.test(row.stem)) row.difficulty_reasons.push('含题图（图像信息需结合题图核验）');
   return row;
 }

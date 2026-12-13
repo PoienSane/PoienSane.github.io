@@ -16,7 +16,7 @@ const md = `# QA_REPORT.md（自动生成，所有数字为实测）
 - 含图题 ${st.with_images}；题干自带年份/来源标注的题 **${st.with_source_tag}**（来源页不提供试卷名/学校，见 SOURCES.md）
 
 ## 2. 分布
-**年级（沪粤口径）**\n\n${tbl(st.by_grade)}\n\n**题型**\n\n${tbl(st.by_type)}\n\n**难度（规则得分按分位切档，非来源正确率）**\n\n${tbl(st.by_level)}\n\n**板块**\n\n${tbl(st.by_domain)}\n\n**单元标签**\n\n${tbl(st.by_unit)}\n\n**专题标签**\n\n${tbl(st.by_topic)}\n\n样本不足 15 题的专题标签：${st.topics_under_15.join('、') || '无'}
+**年级（沪粤口径）**\n\n${tbl(st.by_grade)}\n\n**题型**\n\n${tbl(st.by_type)}\n\n**难度（全库规则重评 L1~L5；题干结构与任务信号估计，非来源正确率或人工实测）**\n\n${tbl(st.by_level)}\n\n**板块**\n\n${tbl(st.by_domain)}\n\n**单元标签**\n\n${tbl(st.by_unit)}\n\n**专题标签**\n\n${tbl(st.by_topic)}\n\n样本不足 15 题的专题标签：${st.topics_under_15.join('、') || '无'}
 
 ## 3. 数据校验（scripts/qa.mjs）
 ${tbl({ '检查失败项(题数)': JSON.stringify(qa.checks), '引用图片总数': qa.images_referenced, '图片断链': qa.images_broken, 'KaTeX 解析错误': qa.katex.parse_errors + '（源站公式为图片，无 LaTeX；' + qa.katex.note.split('；')[1] + '）', '标签覆盖率(%)': qa.tag_coverage, '填空题总数': qa.blank_structured.fill_in_total, '可自动判分的填空题(空数=答案数)': qa.blank_structured.auto_gradable, '残留精确重复': qa.exact_dup_remaining, '使用上下标结构规则还原的页面数': qa.heuristic_script_pages })}
@@ -41,7 +41,7 @@ const bp = `# BLUEPRINT_REPORT.md
 **没有按“近 5 年深圳中考 + 名校卷真题统计”校准蓝图**：数据源（精英家教网单题页）不含试卷名、分值和题号，无法还原整卷结构。因此：
 1. 当前蓝图是**通用默认值**（单选10×3、填空6×3、作图2×3、实验3×22、计算2×16、综合1×8 = 100 分；期中/期末/单元测为缩略版），代码见 \`src/lib/paper.ts → PRESETS\`；
 2. 每份试卷在页面左侧输出“蓝图符合度报告”：题型题量、板块（力/电/热/光/声/磁）、难度档、均分、重复题数、缺口；
-3. 难度配比按分值 **易(L2):中(L3):难(L4-5) = 6:3:1** 做缺口最大者优先的贪心选择；题库无 L1，“易”由 L2 兜底（设计预期）；
+3. 难度配比按分值 **易(L1-2):中(L3):难(L4-5) = 6:3:1** 做缺口最大者优先的贪心选择；难度来自全库规则估计，不代表来源正确率或人工实测；
 4. 中考蓝图含板块目标比例（力38%/电32%/热12%/光8%/声3%/磁7%）为**默认假设值**，非统计结果。
 
 ## 约束求解（src/lib/paper.ts）

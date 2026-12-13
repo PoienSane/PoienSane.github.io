@@ -11,7 +11,7 @@ const imgRe = /\/api\/img\/([a-f0-9]{14}\.\w+)/g;
 let imgTotal = 0, imgBad = 0;
 for (const q of qs) {
   if (!q.source?.site || !q.source?.url || !q.source?.fetched_at) add('source_incomplete', q.id);
-  if (!(q.difficulty >= 2 && q.difficulty <= 5)) add('difficulty_out_of_L2_L5', q.id);
+  if (!(q.difficulty >= 1 && q.difficulty <= 5)) add('difficulty_out_of_L1_L5', q.id);
   if (!q.tags.unit_tags.length && !q.tags.topic_tags.length) add('no_tags', q.id);
   if (q.answer_status !== 'ok') add('answer_not_ok', q.id);
   if (q.options.length) {
