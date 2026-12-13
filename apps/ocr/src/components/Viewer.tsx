@@ -1,0 +1,255 @@
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { charRisk } from '../core/post'
+import type { Block, Char, Line, Page } from '../core/types'
+import { allLines, lineText } from '../core/types'
+import { ensurePreview, pageAssets } from '../lib/sources'
+import { addUserWord, chooseAlt, confirmChar, editLineText, findLine, revertFix, saveSettings, useStore } from '../lib/store'
+import { Icon, Tag } from './ui'
+
+/* ---------------- 工具 ---------------- */
+export function usePageUrl(page: Page | undefined, kind: 'img' | 'enh' = 'img') {
+  const [url, setUrl] = useState<string | null>(null)
+  const rev = useStore((s) => s.rev)
+  useEffect(() => {
+    let dead = false
+    if (!page) { setUrl(null); return }
+    const a = pageAssets.get(page.id)
+    if (a) { setUrl(kind === 'enh' ? a.enhUrl ?? null : a.url); return }
+    if (kind === 'img') ensurePreview(page).then((u) => { if (!dead) setUrl(u) }).catch(() => {})
+    return () => { dead = true }
+  }, [page?.id, page?.imgVer, rev, kind]) // eslint-disable-line react-hooks/exhaustive-deps
+  return url
+}
+export interface Risk { lineId: string; ci: number; risk: number }
+export function riskItems(page: Page): Risk[] {
+  const out: Risk[] = []
+  for (const l of orderedLines(page)) l.line.chars.forEach((c, ci) => { const r = charRisk(c); if (r > 0.25 && !c.flags.includes('user') && c.text.trim()) out.push({ lineId: l.line.id, ci, risk: r }) })
+  return out.sort((a, b) => b.risk - a.risk)
+}
+export function orderedLines(page: Page): { line: Line; block: Block; label?: string }[] {
+  const out: { line: Line; block: Block; label?: string }[] = []
+  for (const b of [...page.blocks].sort((a, b) => a.order - b.order)) {
+    for (const l of b.lines) out.push({ line: l, block: b })
+    if (b.table) for (const c of b.table.cells) for (const l of c.lines) out.push({ line: l, block: b, label: `表 R${c.r + 1}C${c.c + 1}` })
+  }
+  return out
+}
+const ulClass = (c: Char) => (c.flags.includes('invalid') || c.flags.includes('dupcheck') ? 'u-red' : c.flags.includes('lowconf') || c.flags.includes('confusable') ? 'u-low' : c.fix ? 'u-fix' : '')
+const ulColor = (c: Char) => (c.flags.includes('invalid') || c.flags.includes('dupcheck') ? 'var(--c-danger)' : c.flags.includes('lowconf') || c.flags.includes('confusable') ? 'var(--c-attention)' : c.fix ? 'var(--c-accent)' : '')
+function squiggle(x0: number, x1: number, y: number, a: number, step: number) {
+  let d = `M${x0} ${y}`
+  let up = true
+  for (let x = x0 + step; x < x1 + step; x += step) { d += ` L${Math.min(x, x1)} ${y + (up ? -a : a)}`; up = !up }
+  return d
+}
+
+/* ---------------- 页面画布 ---------------- */
+function PageCanvas({ page, url, z, focus, showBoxes, textOnly }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean }) {
+  const box = useRef<HTMLDivElement>(null)
+  const [cw, setCw] = useState(600)
+  useLayoutEffect(() => {
+    const el = box.current; if (!el) return
+    const ro = new ResizeObserver(() => setCw(el.clientWidth)); ro.observe(el); setCw(el.clientWidth); return () => ro.disconnect()
+  }, [])
+  const fit = Math.max(0.05, (cw - 32) / page.width)
+  const s = fit * z
+  const set = useStore((st) => st.set)
+  const lines = useMemo(() => orderedLines(page), [page, page.imgVer, useStore.getState().rev]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!focus?.lineId || !box.current) return
+    const f = lines.find((l) => l.line.id === focus.lineId); if (!f) return
+    const el = box.current
+    const cy = ((f.line.box[1] + f.line.box[3]) / 2) * s + 16
+    if (cy < el.scrollTop + 40 || cy > el.scrollTop + el.clientHeight - 40) el.scrollTo({ top: cy - el.clientHeight / 2, behavior: 'smooth' })
+  }, [focus?.lineId, s]) // eslint-disable-line react-hooks/exhaustive-deps
+  const W = page.width, H = page.height
+  return (
+    <div ref={box} className="relative h-full overflow-auto bg-subtle">
+      <div className="mx-auto my-4 relative bg-white shadow-sm" style={{ width: W * s, height: H * s, boxShadow: '0 1px 4px var(--c-shadow)' }}>
+        {url && !textOnly && <img src={url} alt={`第 ${page.srcIndex + 1} 页`} className="absolute inset-0 w-full h-full select-none" draggable={false} />}
+        <svg className="absolute inset-0" width={W * s} height={H * s} viewBox={`0 0 ${W} ${H}`} style={{ fontFamily: '"PingFang SC","Noto Sans SC",sans-serif' }}>
+          {!page.hasImage || textOnly ? lines.map(({ line }) => (
+            <text key={line.id} x={line.box[0]} y={line.box[3] - line.e * 0.2} fontSize={line.e * 0.95} fill="#222" textLength={Math.max(1, line.box[2] - line.box[0])} lengthAdjust="spacingAndGlyphs">{lineText(line)}</text>
+          )) : null}
+          {page.blocks.filter((b) => b.table).map((b) => b.table!.cells.map((c, i) => <rect key={b.id + i} x={c.box[0]} y={c.box[1]} width={c.box[2] - c.box[0]} height={c.box[3] - c.box[1]} fill="none" stroke="var(--c-success)" strokeWidth={1.5 / s} strokeDasharray={`${4 / s} ${3 / s}`} opacity={0.7} />))}
+          {lines.map(({ line }) => {
+            const sel = focus?.lineId === line.id
+            const runs: { d: string; col: string }[] = []
+            line.chars.forEach((c) => { const col = ulColor(c); if (col) runs.push({ d: squiggle(c.box[0], c.box[2], c.box[3] + line.e * 0.08, line.e * 0.05, Math.max(2, line.e * 0.13)), col }) })
+            return (
+              <g key={line.id} onClick={() => set({ sel: { lineId: line.id } })} style={{ cursor: 'pointer' }}>
+                <rect x={line.box[0] - 2} y={line.box[1] - 2} width={line.box[2] - line.box[0] + 4} height={line.box[3] - line.box[1] + 4} fill={sel ? 'var(--c-sel)' : 'transparent'} stroke={sel ? 'var(--c-accent)' : showBoxes ? 'var(--c-accent)' : 'none'} strokeWidth={(sel ? 2 : 1) / s} opacity={sel ? 1 : 0.55} rx={2} />
+                {runs.map((r, i) => <path key={i} d={r.d} fill="none" stroke={r.col} strokeWidth={1.6 / s} />)}
+                {sel && focus?.ci !== undefined && line.chars[focus.ci] && <rect x={line.chars[focus.ci].box[0]} y={line.box[1]} width={line.chars[focus.ci].box[2] - line.chars[focus.ci].box[0]} height={line.box[3] - line.box[1]} fill="none" stroke="var(--c-danger)" strokeWidth={2 / s} />}
+              </g>
+            )
+          })}
+        </svg>
+      </div>
+    </div>
+  )
+}
+
+/* ---------------- 行的文字渲染 ---------------- */
+const wsGlyph = (t: string) => (t === ' ' ? '·' : t === '　' ? '□' : t === '\t' ? '→' : null)
+function LineText({ line, selCi, onPick, showWs }: { line: Line; selCi?: number; onPick: (ci: number) => void; showWs: boolean }) {
+  return (
+    <span className="rec-text break-all">
+      {line.chars.map((c, i) => {
+        const g = wsGlyph(c.text)
+        if (g) return <span key={i} className={showWs ? 'ws' : ''} onClick={(e) => { e.stopPropagation(); onPick(i) }} style={{ background: selCi === i ? 'var(--c-sel)' : undefined }}>{showWs ? g : c.text === '\t' ? '\u2003' : c.text}</span>
+        return <span key={i} onClick={(e) => { e.stopPropagation(); onPick(i) }} className={`${ulClass(c)} cursor-pointer rounded-[2px]`} style={{ background: selCi === i ? 'var(--c-sel)' : undefined, outline: selCi === i ? '1px solid var(--c-accent)' : undefined }} title={`${(c.conf * 100).toFixed(0)}%`}>{c.text}</span>
+      })}
+      {showWs && <span className="ws"> ¶</span>}
+    </span>
+  )
+}
+
+/* ---------------- 校对视图 ---------------- */
+function Strip({ page, url, line }: { page: Page; url: string | null; line?: Line }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [w, setW] = useState(500)
+  useLayoutEffect(() => { const el = ref.current; if (!el) return; const ro = new ResizeObserver(() => setW(el.clientWidth)); ro.observe(el); setW(el.clientWidth); return () => ro.disconnect() }, [])
+  if (!line || !url) return <div className="h-[72px] flex items-center justify-center text-muted text-[12px] border-t border-line">选择一行以放大查看</div>
+  const pad = line.e * 0.4
+  const x0 = Math.max(0, line.box[0] - pad), y0 = Math.max(0, line.box[1] - pad), lw = line.box[2] - line.box[0] + 2 * pad, lh = line.box[3] - line.box[1] + 2 * pad
+  const k = Math.min(4, w / lw)
+  return (
+    <div ref={ref} className="border-t border-line bg-white flex-none" style={{ height: Math.min(180, Math.max(48, lh * k)) + 8 }}>
+      <div className="m-1" style={{ width: lw * k, height: lh * k, backgroundImage: `url(${url})`, backgroundSize: `${page.width * k}px ${page.height * k}px`, backgroundPosition: `-${x0 * k}px -${y0 * k}px`, backgroundRepeat: 'no-repeat', imageRendering: k > 2 ? 'auto' : 'auto' }} />
+    </div>
+  )
+}
+
+function ProofView({ page }: { page: Page }) {
+  const { sel, showWs, rev } = useStore((s) => ({ sel: s.sel, showWs: s.settings.showWs, rev: s.rev }))
+  const set = useStore((s) => s.set)
+  const url = usePageUrl(page)
+  const [editing, setEditing] = useState<string | null>(null)
+  const [draft, setDraft] = useState('')
+  const lines = useMemo(() => orderedLines(page), [page, rev]) // eslint-disable-line react-hooks/exhaustive-deps
+  const risks = useMemo(() => riskItems(page), [page, rev]) // eslint-disable-line react-hooks/exhaustive-deps
+  const selLine = sel.lineId ? findLine(page, sel.lineId)?.line : undefined
+  const selChar = selLine && sel.ci !== undefined ? selLine.chars[sel.ci] : undefined
+  const ridx = risks.findIndex((r) => r.lineId === sel.lineId && r.ci === sel.ci)
+  const go = useCallback((d: number) => {
+    if (!risks.length) return
+    const n = ridx < 0 ? (d > 0 ? 0 : risks.length - 1) : (ridx + d + risks.length) % risks.length
+    set({ sel: { lineId: risks[n].lineId, ci: risks[n].ci } })
+  }, [risks, ridx, set])
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement
+      if (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || e.metaKey || e.ctrlKey) return
+      if (e.key === 'ArrowDown' || e.key === 'j') { e.preventDefault(); go(1) }
+      else if (e.key === 'ArrowUp' || e.key === 'k') { e.preventDefault(); go(-1) }
+      else if (/^[1-5]$/.test(e.key) && selChar && sel.lineId) { const alts = selChar.alts.filter((a) => a.text !== selChar.text); const a = alts[+e.key - 1]; if (a) chooseAlt(page.id, sel.lineId, sel.ci!, a.text) }
+      else if (e.key === 'Tab' && selChar && sel.lineId) { e.preventDefault(); const a = selChar.alts.find((x) => x.text !== selChar.text); if (a) chooseAlt(page.id, sel.lineId, sel.ci!, a.text) }
+      else if (e.key === 'Enter' && selChar && sel.lineId) { confirmChar(page.id, sel.lineId, sel.ci!); go(1) }
+      else if (e.key === 'w') saveSettings({ showWs: !showWs })
+      else if (e.key === 'e' && selLine) { setEditing(selLine.id); setDraft(lineText(selLine)); e.preventDefault() }
+    }
+    window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k)
+  }, [go, selChar, sel, page.id, showWs, selLine])
+
+  const commit = () => { if (editing) editLineText(page.id, editing, draft); setEditing(null) }
+  return (
+    <div className="h-full grid" style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,1fr)', gridTemplateRows: 'minmax(0,1fr) auto' }}>
+      <div className="flex flex-col min-h-0 border-r border-line">
+        <div className="flex-1 min-h-0"><PageCanvas page={page} url={url} z={1} focus={sel} showBoxes={false} /></div>
+        <Strip page={page} url={url} line={selLine} />
+      </div>
+      <div className="flex flex-col min-h-0">
+        <div className="flex items-center gap-2 px-3 h-9 border-b border-line flex-none text-[12px]">
+          <span className="text-muted">风险队列</span><Tag c={risks.length ? 'attention' : 'success'}>{risks.length}</Tag>
+          <button className="btn btn-sm" onClick={() => go(-1)} aria-label="上一个风险"><Icon n="up" s={12} /></button>
+          <button className="btn btn-sm" onClick={() => go(1)} aria-label="下一个风险"><Icon n="down" s={12} /></button>
+          <label className="ml-auto flex items-center gap-1 cursor-pointer text-muted"><input type="checkbox" checked={showWs} onChange={(e) => saveSettings({ showWs: e.target.checked })} />显示空白符</label>
+        </div>
+        <div className="flex-1 overflow-auto">
+          {lines.length === 0 && <div className="p-6 text-muted text-center">本页暂无识别结果。点击工具栏「识别」开始。</div>}
+          {lines.map(({ line, label }, i) => (
+            <div key={line.id} onClick={() => set({ sel: { lineId: line.id } })} onDoubleClick={() => { setEditing(line.id); setDraft(lineText(line)) }}
+              className="flex gap-2 px-3 py-0.5 border-b border-transparent cursor-text" style={{ background: sel.lineId === line.id ? 'var(--c-sel)' : undefined }}>
+              <span className="mono text-muted w-7 text-right flex-none pt-1.5 select-none">{i + 1}</span>
+              <div className="min-w-0 flex-1">
+                {label && <span className="text-[10px] text-success mr-1">{label}</span>}
+                {editing === line.id
+                  ? <input autoFocus className="input w-full rec-text" style={{ height: 32 }} value={draft} onChange={(e) => setDraft(e.target.value)} onBlur={commit} onKeyDown={(e) => { if (e.key === 'Enter') commit(); if (e.key === 'Escape') setEditing(null); e.stopPropagation() }} />
+                  : <LineText line={line} selCi={sel.lineId === line.id ? sel.ci : undefined} showWs={showWs} onPick={(ci) => set({ sel: { lineId: line.id, ci } })} />}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="col-span-2 border-t border-line glass px-3 py-2 min-h-[44px] flex items-center gap-3 flex-wrap text-[12px]">
+        {selChar && sel.lineId ? (
+          <>
+            <span className="rec-text text-[22px] leading-none px-2 py-1 border border-line rounded-md bg-canvas">{wsGlyph(selChar.text) ?? selChar.text}</span>
+            <span className="text-muted">置信度 <b className="text-fg">{(selChar.conf * 100).toFixed(1)}%</b> · 来源 {selChar.src}</span>
+            <span className="text-muted">候选：</span>
+            {selChar.alts.filter((a) => a.text !== selChar.text).map((a, i) => (
+              <button key={a.text + i} className="btn btn-sm" onClick={() => chooseAlt(page.id, sel.lineId!, sel.ci!, a.text)}><span className="kbd">{i + 1}</span><span className="rec-text !text-[14px]">{wsGlyph(a.text) ?? a.text}</span><span className="text-muted">{(a.p * 100).toFixed(1)}%</span></button>
+            ))}
+            {selChar.alts.filter((a) => a.text !== selChar.text).length === 0 && <span className="text-muted">无其他候选</span>}
+            <button className="btn btn-sm" onClick={() => { confirmChar(page.id, sel.lineId!, sel.ci!); go(1) }}><span className="kbd">↵</span>确认无误</button>
+            {selChar.fix && <button className="btn btn-sm" onClick={() => revertFix(page.id, sel.lineId!, sel.ci!)}><Icon n="undo" s={12} />还原：{selChar.fix.reason.slice(0, 26)}…</button>}
+            <button className="btn btn-sm" onClick={() => { const t = lineText(selLine!); const m = [...t.matchAll(/\S+/g)].find((x) => x.index! <= sel.ci! && x.index! + x[0].length > sel.ci!); if (m) addUserWord(m[0], true) }}><Icon n="shield" s={12} />保持原样</button>
+            <button className="btn btn-sm" onClick={() => { const t = lineText(selLine!); const m = [...t.matchAll(/[\u3400-\u9fff]{2,}|[A-Za-z]{2,}/g)].find((x) => x.index! <= sel.ci! && x.index! + x[0].length > sel.ci!); if (m) addUserWord(m[0]) }}>加入词库</button>
+            {selChar.fix && <span className="text-muted basis-full">自动修正：{selChar.fix.from || '∅'} → {selChar.fix.to || '∅'} · {selChar.fix.reason}</span>}
+          </>
+        ) : <span className="text-muted flex items-center gap-2 flex-wrap"><span className="kbd">↑↓</span>切换风险点<span className="kbd">1–5</span>选候选<span className="kbd">Tab</span>接受首选<span className="kbd">↵</span>确认<span className="kbd">E</span>编辑行<span className="kbd">⌘Z</span>撤销<span className="kbd">W</span>空白符</span>}
+      </div>
+    </div>
+  )
+}
+
+/* ---------------- 对比视图 ---------------- */
+function CompareView({ page }: { page: Page }) {
+  const url = usePageUrl(page), enh = usePageUrl(page, 'enh')
+  const [mode, setMode] = useState<'enh' | 'text'>('enh')
+  return (
+    <div className="h-full grid grid-cols-2">
+      <div className="min-w-0 border-r border-line flex flex-col"><div className="h-8 px-3 flex items-center text-[12px] text-muted border-b border-line flex-none">原图（几何校正后）</div><div className="flex-1 min-h-0"><PageCanvas page={page} url={url} z={1} showBoxes={false} /></div></div>
+      <div className="min-w-0 flex flex-col">
+        <div className="h-8 px-3 flex items-center gap-2 text-[12px] border-b border-line flex-none">
+          <button className={`btn btn-sm ${mode === 'enh' ? 'btn-primary' : ''}`} onClick={() => setMode('enh')}>预处理视图</button>
+          <button className={`btn btn-sm ${mode === 'text' ? 'btn-primary' : ''}`} onClick={() => setMode('text')}>识别文字叠加</button>
+          <span className="text-muted">{mode === 'enh' && !enh ? '（运行识别后生成增强视图）' : ''}</span>
+        </div>
+        <div className="flex-1 min-h-0">
+          {mode === 'enh' ? <PageCanvas page={page} url={enh ?? url} z={1} showBoxes /> : <PageCanvas page={{ ...page, hasImage: false }} url={null} z={1} showBoxes textOnly />}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+/* ---------------- 查看视图 + 入口 ---------------- */
+export function Viewer() {
+  const { doc, cur, view, sel, rev } = useStore((s) => ({ doc: s.doc, cur: s.cur, view: s.view, sel: s.sel, rev: s.rev }))
+  void rev
+  const page = doc.pages[cur]
+  const url = usePageUrl(page)
+  const [z, setZ] = useState(1)
+  const [boxes, setBoxes] = useState(true)
+  if (!page) return null
+  if (view === 'proof') return <ProofView page={page} />
+  if (view === 'compare') return <CompareView page={page} />
+  return (
+    <div className="h-full relative">
+      <PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} />
+      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 glass border border-line rounded-lg flex items-center gap-1 px-1.5 py-1" style={{ boxShadow: '0 4px 14px var(--c-shadow)' }}>
+        <button className="btn btn-ghost btn-sm" onClick={() => setZ((v) => Math.max(0.3, v / 1.25))} aria-label="缩小">−</button>
+        <button className="btn btn-ghost btn-sm min-w-12 justify-center" onClick={() => setZ(1)}>{Math.round(z * 100)}%</button>
+        <button className="btn btn-ghost btn-sm" onClick={() => setZ((v) => Math.min(6, v * 1.25))} aria-label="放大">+</button>
+        <span className="w-px h-4 bg-line mx-1" />
+        <button className="btn btn-ghost btn-sm" aria-pressed={boxes} onClick={() => setBoxes(!boxes)}><Icon n="box" s={14} />{boxes ? '隐藏框' : '显示框'}</button>
+      </div>
+      {page.status === 'running' && <div className="absolute top-3 right-4 glass border border-line rounded-md px-2 py-1 text-[12px] fade-in">识别中…</div>}
+      {page.status === 'error' && <div className="absolute top-3 right-4 border border-danger text-danger bg-canvas rounded-md px-2 py-1 text-[12px]">{page.error}</div>}
+    </div>
+  )
+}
+
+export { allLines }
