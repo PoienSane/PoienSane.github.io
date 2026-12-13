@@ -42,6 +42,15 @@ jobs:
           STAGED_QUESTIONS=data/questions.json ./node_modules/.bin/tsx tests/crawler-paper.ts
           ./node_modules/.bin/tsx tests/paper-image-scope.ts
           ./node_modules/.bin/tsx tests/learning-insights.ts
+      - name: Install OCR dependencies
+        working-directory: apps/ocr
+        run: npm ci
+      - name: Test and build OCR
+        working-directory: apps/ocr
+        run: |
+          npm run typecheck
+          npm test
+          npm run build
       - name: Build static site
         working-directory: apps/physic
         run: |
