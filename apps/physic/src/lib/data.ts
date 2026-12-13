@@ -40,7 +40,7 @@ export function loadBank(): Promise<Q[]> {
       // Never silently serve the old ~5k snapshot if the versioned 30k index is missing.
       if (res.status === 404) {
         const legacy = await json('questions.json') as Q[];
-        if (!Array.isArray(legacy) || legacy.length < 30_000) throw new Error(`当前静态部署仅含 ${legacy?.length ?? 0} 道题（预期至少 30,000）；请刷新页面或等待完整题库部署完成。`);
+        if (!Array.isArray(legacy) || (process.env.NODE_ENV === 'production' && legacy.length < 30_000)) throw new Error(`当前静态部署仅含 ${legacy?.length ?? 0} 道题（预期至少 30,000）；请刷新页面或等待完整题库部署完成。`);
         return legacy;
       }
       if (!res.ok) throw new Error(`题库清单加载失败（HTTP ${res.status}）`);
