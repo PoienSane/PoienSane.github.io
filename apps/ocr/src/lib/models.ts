@@ -40,6 +40,15 @@ export async function isCached(def: ModelDef): Promise<boolean> {
 export async function deleteModel(def: ModelDef) {
   try { const c = await caches.open(CACHE); await c.delete(def.urls[0]) } catch { /* ignore */ }
 }
+export async function cacheModelFile(def: ModelDef, file: File): Promise<void> {
+  if (!file.size) throw new Error('所选文件为空')
+  const bytes = await file.arrayBuffer()
+  const hash = await sha256Hex(bytes)
+  if (!hash) throw new Error('当前浏览器不支持 SHA-256，无法安全导入模型文件')
+  if (hash !== def.sha256) throw new Error(`模型校验失败：文件不是 ${def.name} 的匹配版本`)
+  const cache = await caches.open(CACHE)
+  await cache.put(def.urls[0], new Response(bytes, { headers: { 'content-type': 'application/octet-stream' } }))
+}
 export async function sha256Hex(buf: ArrayBuffer): Promise<string | null> {
   if (!globalThis.crypto?.subtle) return null
   const h = new Uint8Array(await crypto.subtle.digest('SHA-256', buf))

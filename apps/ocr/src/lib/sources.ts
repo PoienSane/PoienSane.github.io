@@ -23,6 +23,24 @@ interface SourceEntry { file: SourceFile; blob: Blob; pdf?: Any; frames?: Blob[]
 export const sources = new Map<string, SourceEntry>()
 export const pageAssets = new Map<string, { blob: Blob; url: string; enhBlob?: Blob; enhUrl?: string }>()
 
+export interface DocumentOutlineEntry { title: string; pageIndex: number | null; children: DocumentOutlineEntry[] }
+export async function getDocumentOutline(sourceId: string): Promise<DocumentOutlineEntry[]> {
+  const pdf = sources.get(sourceId)?.pdf
+  if (!pdf?.getOutline) return []
+  const outline = await pdf.getOutline() as { title?: string; dest?: unknown; items?: unknown[] }[] | null
+  if (!outline?.length) return []
+  const visit = async (items: typeof outline): Promise<DocumentOutlineEntry[]> => Promise.all(items.map(async (item) => {
+    let pageIndex: number | null = null
+    try {
+      const destination = typeof item.dest === 'string' ? await pdf.getDestination(item.dest) : item.dest
+      const ref = Array.isArray(destination) ? destination[0] : null
+      if (ref !== null && ref !== undefined) pageIndex = await pdf.getPageIndex(ref)
+    } catch { /* PDF outline destinations are optional and may be malformed */ }
+    return { title: item.title?.trim() || '未命名书签', pageIndex, children: await visit((item.items ?? []) as typeof outline) }
+  }))
+  return visit(outline)
+}
+
 export function setPageImage(pageId: string, blob: Blob, enh?: Blob) {
   const old = pageAssets.get(pageId)
   if (old) { URL.revokeObjectURL(old.url); if (old.enhUrl) URL.revokeObjectURL(old.enhUrl) }

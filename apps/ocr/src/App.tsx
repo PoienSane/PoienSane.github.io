@@ -5,9 +5,9 @@ import { pickFiles } from './lib/filePicker'
 const LazySheets = lazy(() => import('./components/Sheets').then((m) => ({ default: m.Sheets })))
 const LazyViewer = lazy(() => import('./components/Viewer').then((m) => ({ default: m.Viewer })))
 import { renderSamples, SAMPLES } from './lib/bench'
-import { ensurePreview, imgToCanvas, canvasToBlob, pageAssets } from './lib/sources'
+import { ensurePreview, imgToCanvas, canvasToBlob, getDocumentOutline, pageAssets, type DocumentOutlineEntry } from './lib/sources'
 import {
-  addFiles, cancelRun, deletePage, movePage, pageRisk, redo, resume, revertAll, rotatePage, runOcr, saveSettings, undo, useStore, wire, clearSession, toggleTheme, toast,
+  addFiles, cancelRun, deletePage, movePage, pageRisk, redo, resume, revertAll, rotatePage, runOcr, saveSettings, toggleBookmark, undo, useStore, wire, clearSession, toggleTheme, toast,
 } from './lib/store'
 import type { Page, SourceFile } from './core/types'
 import { rankPagesForReview } from './core/ranking'
@@ -109,17 +109,20 @@ function SourceTree({ onClose }: { onClose: () => void }) {
   const { doc, cur, rev } = useStore((s) => ({ doc: s.doc, cur: s.cur, rev: s.rev }))
   const set = useStore((s) => s.set)
   const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const [query, setQuery] = useState('')
   const pagesBySource = useMemo(() => {
     const map = new Map<string, { page: Page; index: number }[]>()
     doc.pages.forEach((page, index) => { const list = map.get(page.srcId) ?? []; list.push({ page, index }); map.set(page.srcId, list) })
     return map
   }, [doc.pages, rev])
   const tree = useMemo(() => buildFileTree(doc.sources), [doc.sources])
+  const matchesQuery = (node: TreeNode): boolean => !query || node.name.toLocaleLowerCase().includes(query.toLocaleLowerCase()) || node.children.some(matchesQuery)
+  const visibleTree = tree.filter(matchesQuery)
   const renderNode = (node: TreeNode, depth: number): ReactNode => {
     const pageChildren = node.source ? pagesBySource.get(node.source.id) ?? [] : []
     const folderChildren = node.source ? [] : node.children
     const childCount = node.source ? pageChildren.length : folderChildren.length
-    const open = expanded[node.key] ?? (!node.source || childCount <= 20)
+    const open = query ? matchesQuery(node) : expanded[node.key] ?? (!node.source || childCount <= 20)
     const currentInNode = node.source && doc.pages[cur]?.srcId === node.source.id
     return <div key={node.key}>
       <div className="flex items-center min-w-0 h-7" style={{ paddingLeft: depth * 12 }}>
@@ -130,15 +133,59 @@ function SourceTree({ onClose }: { onClose: () => void }) {
         }}><span className="tree-glyph">{node.source ? (node.source.kind === 'pdf' ? '▤' : node.source.kind === 'docx' ? 'W' : '▧') : open ? '▾' : '▸'}</span><span className="truncate">{node.name}</span>{node.source && <span className="ml-auto text-[10px] text-muted">{pageChildren.length}</span>}</button>
       </div>
       {open && <div className="tree-branch">
-        {node.source ? pageChildren.map(({ page, index }) => <button key={page.id} className={`tree-page ${index === cur ? 'tree-current' : ''}`} style={{ paddingLeft: (depth + 1) * 12 + 14 }} title={`第 ${page.srcIndex + 1} 页`} onClick={() => { set({ cur: index, sel: {} }); onClose() }}><span className="text-muted">{page.status === 'error' ? '!' : page.status === 'done' ? '●' : '○'}</span><span>第 {page.srcIndex + 1} 页</span>{page.status === 'running' && <span className="ml-auto text-accent">处理中</span>}</button>) : folderChildren.map((child) => renderNode(child, depth + 1))}
+        {node.source ? pageChildren.map(({ page, index }) => <button key={page.id} className={`tree-page ${index === cur ? 'tree-current' : ''}`} style={{ paddingLeft: (depth + 1) * 12 + 14 }} title={`第 ${page.srcIndex + 1} 页`} onClick={() => { set({ cur: index, sel: {} }); onClose() }}><span className="text-muted">{page.status === 'error' ? '!' : page.status === 'done' ? '●' : '○'}</span>{page.bookmarked && <span className="text-attention">★</span>}<span>第 {page.srcIndex + 1} 页</span>{page.status === 'running' && <span className="ml-auto text-accent">处理中</span>}</button>) : folderChildren.map((child) => renderNode(child, depth + 1))}
       </div>}
     </div>
   }
-  if (!doc.sources.length) return null
-  return <section className="source-explorer flex-none max-h-[34%]" aria-label="文件目录">
-    <div className="flex items-center justify-between h-8 px-2 text-[10px] font-semibold uppercase tracking-wider text-muted"><span>资源管理器 · {doc.sources.length} 个文件</span><span className="flex gap-1"><button className="tree-action" title="导入文件" onClick={() => pickFiles()}>＋</button><button className="tree-action" title="导入文件夹" onClick={() => pickFiles(true)}>▧</button></span></div>
-    <div className="overflow-auto pb-1">{tree.map((node) => renderNode(node, 0))}</div>
+  const setAllExpanded = (open: boolean) => {
+    const keys: Record<string, boolean> = {}
+    const visit = (nodes: TreeNode[]) => nodes.forEach((node) => { keys[node.key] = open; visit(node.children) })
+    visit(tree); setExpanded(keys)
+  }
+  return <section className="source-explorer flex-1 min-h-0 flex flex-col" aria-label="文件资源管理器">
+    <div className="flex items-center justify-between h-9 px-2 text-[11px] font-semibold tracking-wide text-muted flex-none"><span>资源管理器 <span className="font-normal">· {doc.sources.length} 个文件</span></span><span className="flex gap-0.5"><button className="tree-action" title="导入文件" aria-label="导入文件" onClick={() => pickFiles()}>＋</button><button className="tree-action" title="导入文件夹" aria-label="导入文件夹" onClick={() => pickFiles(true)}>▧</button><button className="tree-action" title="全部展开" aria-label="全部展开" onClick={() => setAllExpanded(true)}>⊞</button><button className="tree-action" title="全部折叠" aria-label="全部折叠" onClick={() => setAllExpanded(false)}>⊟</button></span></div>
+    <div className="px-2 pb-1 flex-none"><input className="input w-full !h-7 !text-[12px]" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="筛选文件或文件夹…" aria-label="筛选文件树" /></div>
+    <div className="overflow-auto pb-2 flex-1 min-h-0">
+      {visibleTree.map((node) => renderNode(node, 0))}
+      {!doc.sources.length && <div className="px-3 py-8 text-center text-[12px] text-muted">导入文件或文件夹后，按项目结构浏览文档与页面。</div>}
+      {doc.sources.length > 0 && !visibleTree.length && <div className="px-3 py-6 text-center text-[12px] text-muted">没有匹配的文件。</div>}
+    </div>
   </section>
+}
+
+function OutlinePanel({ onClose }: { onClose: () => void }) {
+  const { doc, cur } = useStore((s) => ({ doc: s.doc, cur: s.cur }))
+  const set = useStore((s) => s.set)
+  const pdfSources = useMemo(() => doc.sources.filter((source) => source.kind === 'pdf'), [doc.sources])
+  const [outlines, setOutlines] = useState<Record<string, DocumentOutlineEntry[]>>({})
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
+  useEffect(() => {
+    let dead = false
+    if (!pdfSources.length) { setOutlines({}); setLoading(false); return }
+    setLoading(true); setError('')
+    void Promise.all(pdfSources.map(async (source) => [source.id, await getDocumentOutline(source.id)] as const))
+      .then((entries) => { if (!dead) setOutlines(Object.fromEntries(entries)) })
+      .catch((reason) => { if (!dead) setError(String((reason as Error).message ?? reason)) })
+      .finally(() => { if (!dead) setLoading(false) })
+    return () => { dead = true }
+  }, [pdfSources])
+  const renderItems = (items: DocumentOutlineEntry[], sourceId: string, depth = 0): ReactNode => items.map((item, i) => {
+    const pageIndex = item.pageIndex === null ? -1 : doc.pages.findIndex((page) => page.srcId === sourceId && page.srcIndex === item.pageIndex)
+    return <div key={`${sourceId}-${depth}-${i}`}>
+      <button className={`outline-row ${pageIndex === cur ? 'tree-current' : ''}`} style={{ paddingLeft: 10 + depth * 14 }} title={item.title} disabled={pageIndex < 0} onClick={() => { set({ cur: pageIndex, sel: {} }); onClose() }}><span className="truncate">{item.title}</span>{pageIndex >= 0 && <span className="ml-auto text-[10px] text-muted">{item.pageIndex! + 1}</span>}</button>
+      {item.children.length > 0 && renderItems(item.children, sourceId, depth + 1)}
+    </div>
+  })
+  return <div className="flex-1 min-h-0 overflow-auto" aria-label="文档大纲">
+    {!pdfSources.length && <div className="px-3 py-8 text-center text-[12px] text-muted">导入带书签目录的 PDF 后可从这里跳转章节。</div>}
+    {loading && <div className="px-3 py-4 text-[12px] text-muted">读取 PDF 大纲…</div>}
+    {error && <div className="px-3 py-3 text-[12px] text-danger">大纲读取失败：{error}</div>}
+    {pdfSources.map((source) => <section key={source.id} className="pb-2">
+      <div className="px-3 py-2 text-[11px] font-semibold text-muted truncate" title={source.name}>{source.name.split('/').pop()}</div>
+      {outlines[source.id]?.length ? renderItems(outlines[source.id], source.id) : !loading && <div className="px-3 py-2 text-[11px] text-muted">此 PDF 没有可用的书签大纲。</div>}
+    </section>)}
+  </div>
 }
 
 /* ---------- 左栏 ---------- */
@@ -146,8 +193,10 @@ function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => 
   const { doc, cur, rev } = useStore((s) => ({ doc: s.doc, cur: s.cur, rev: s.rev }))
   const set = useStore((s) => s.set)
   const [drag, setDrag] = useState<number | null>(null)
+  const [panel, setPanel] = useState<'files' | 'outline' | 'pages'>('files')
   const [riskSort, setRiskSort] = useState(false)
   const [onlyNeedsReview, setOnlyNeedsReview] = useState(false)
+  const [onlyBookmarked, setOnlyBookmarked] = useState(false)
   const listRef = useRef<HTMLDivElement>(null)
   const [viewport, setViewport] = useState({ top: 0, height: 640 })
   const [rankingRev, setRankingRev] = useState(rev)
@@ -155,7 +204,7 @@ function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => 
   const riskRows = useMemo(() => rankPagesForReview(doc.pages), [doc.pages, rankingRev])
   const sorted = riskSort || onlyNeedsReview
   const ranked = (sorted ? riskRows : [...riskRows].sort((a, b) => a.index - b.index))
-    .filter((row) => !onlyNeedsReview || row.score > 0 || row.page.status !== 'done')
+    .filter((row) => (!onlyNeedsReview || row.score > 0 || row.page.status !== 'done') && (!onlyBookmarked || row.page.bookmarked))
   const rowPitch = 80
   const windowed = virtualWindow(ranked.length, viewport.top, viewport.height, rowPitch, 5)
   const firstVisible = windowed.start
@@ -165,11 +214,14 @@ function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => 
     const update = () => setViewport({ top: el.scrollTop, height: el.clientHeight })
     update(); const observer = new ResizeObserver(update); observer.observe(el)
     return () => observer.disconnect()
-  }, [])
+  }, [panel])
   return (
-    <aside className={`mobile-page-drawer flex flex-col min-h-0 border-r border-line bg-subtle ${mobileOpen ? 'mobile-open' : ''}`} aria-label="页面">
-      <SourceTree onClose={onClose} />
-      <div className="flex items-center justify-between gap-1 px-2 h-9 text-[11px] font-semibold uppercase tracking-wide text-muted flex-none"><span>页面 · {doc.pages.length}</span><div className="flex gap-1"><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={riskSort} title="按风险评分排序；评分是复核优先级，不是错误概率" onClick={() => setRiskSort((v) => !v)}>{riskSort ? '原顺序' : '风险优先'}</button><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={onlyNeedsReview} title="隐藏已完成且无风险提示的页面" onClick={() => setOnlyNeedsReview((v) => !v)}>{onlyNeedsReview ? '显示全部' : '仅复核'}</button></div></div>
+    <aside className={`mobile-page-drawer flex flex-col min-h-0 border-r border-line bg-subtle ${mobileOpen ? 'mobile-open' : ''}`} aria-label="工作区侧栏">
+      <div className="sidebar-tabs" role="tablist" aria-label="工作区面板">
+        {([['files', '文件'], ['outline', '大纲'], ['pages', '页面']] as const).map(([id, label]) => <button key={id} role="tab" aria-selected={panel === id} className="sidebar-tab" onClick={() => setPanel(id)}>{label}{id === 'pages' ? ` ${doc.pages.length}` : id === 'files' ? ` ${doc.sources.length}` : ''}</button>)}
+      </div>
+      {panel === 'files' ? <SourceTree onClose={onClose} /> : panel === 'outline' ? <OutlinePanel onClose={onClose} /> : <div className="flex-1 min-h-0 flex flex-col">
+      <div className="flex items-center justify-between gap-1 px-2 h-9 text-[11px] font-semibold uppercase tracking-wide text-muted flex-none"><span>页面 · {doc.pages.length}</span><div className="flex gap-1"><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={riskSort} title="按风险评分排序；评分是复核优先级，不是错误概率" onClick={() => setRiskSort((v) => !v)}>{riskSort ? '原顺序' : '风险优先'}</button><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={onlyNeedsReview} title="隐藏已完成且无风险提示的页面" onClick={() => setOnlyNeedsReview((v) => !v)}>{onlyNeedsReview ? '显示全部' : '仅复核'}</button><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={onlyBookmarked} title="只显示已标记的页面" onClick={() => setOnlyBookmarked((v) => !v)}>{onlyBookmarked ? '全部书签' : '★'}</button></div></div>
       <div ref={listRef} className="flex-1 overflow-auto px-1.5 pb-2" onScroll={(e) => setViewport((v) => ({ ...v, top: e.currentTarget.scrollTop }))}>
         <div aria-hidden="true" style={{ height: windowed.top }} />
         {ranked.slice(firstVisible, lastVisible).map(({ page: p, index: i, score }) => {
@@ -180,7 +232,7 @@ function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => 
               onClick={() => { set({ cur: i, sel: {} }); onClose() }} className="group flex items-center gap-2 p-1.5 rounded-md cursor-pointer mb-0.5 h-[78px]" style={{ background: i === cur ? 'var(--c-sel)' : undefined, outline: i === cur ? '1px solid var(--c-accent)' : undefined }}>
               <Thumb page={p} />
               <div className="min-w-0 flex-1 text-[12px]">
-                <div className="flex items-center gap-1"><b>{i + 1}</b>{sorted && p.status === 'done' && <span className="mono text-attention" title="复核优先级评分，不是错误概率">R{score}</span>}
+                <div className="flex items-center gap-1"><b>{i + 1}</b><button className={`page-bookmark ${p.bookmarked ? 'is-bookmarked' : ''}`} title={p.bookmarked ? '移除书签' : '添加书签'} aria-label={p.bookmarked ? '移除书签' : '添加书签'} aria-pressed={!!p.bookmarked} onClick={(event) => { event.stopPropagation(); toggleBookmark(i) }}>★</button>{sorted && p.status === 'done' && <span className="mono text-attention" title="复核优先级评分，不是错误概率">R{score}</span>}
                   {p.status === 'running' && <span className="text-accent">识别中…</span>}
                   {p.status === 'error' && <span className="text-danger">失败</span>}
                   {p.status === 'idle' && <span className="text-muted">待识别</span>}
@@ -201,8 +253,9 @@ function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => 
           )
         })}
         <div aria-hidden="true" style={{ height: windowed.bottom }} />
-        {onlyNeedsReview && ranked.length === 0 && <div className="px-3 py-8 text-center text-[12px] text-muted">没有待复核页面，识别状态良好。</div>}
+        {(onlyNeedsReview || onlyBookmarked) && ranked.length === 0 && <div className="px-3 py-8 text-center text-[12px] text-muted">{onlyBookmarked ? '还没有书签页面。点击页面旁的星标即可收藏。' : '没有待复核页面，识别状态良好。'}</div>}
       </div>
+      </div>}
       <div className="p-2 border-t border-line flex gap-1 flex-none">
         <button className="btn flex-1 justify-center" onClick={() => pickFiles()}><Icon n="plus" />导入</button>
         <button className="btn" title="导入文件夹" onClick={() => pickFiles(true)}><Icon n="layers" /></button>
@@ -374,7 +427,7 @@ export default function App() {
   }, [set, mobilePages])
   useEffect(() => { window.addEventListener('keydown', onKey); return () => window.removeEventListener('keydown', onKey) }, [onKey])
   return (
-    <div className="h-full grid ocr-shell" style={{ gridTemplateRows: '44px minmax(0,1fr) 22px', gridTemplateColumns: '216px minmax(0,1fr) 296px' }}
+    <div className="h-full grid ocr-shell" style={{ gridTemplateRows: '44px minmax(0,1fr) 22px', gridTemplateColumns: 'clamp(210px, 17vw, 276px) minmax(0,1fr) clamp(280px, 23vw, 360px)' }}
       onDragOver={(e) => { e.preventDefault(); setOver(true) }} onDragLeave={(e) => { if (e.currentTarget === e.target) setOver(false) }}
       onDrop={async (e) => { e.preventDefault(); setOver(false); try { await addFiles(await collectDropped(e.dataTransfer)) } catch (error) { toast(`读取拖入文件失败：${String((error as Error).message ?? error)}`, 'err') } }}>
       <Toolbar onTogglePages={() => setMobilePages((v) => !v)} />

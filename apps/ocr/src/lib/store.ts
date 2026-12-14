@@ -11,7 +11,7 @@ import { buildBlocks, lineBoxFromChars, markHeadersFooters, nid } from '../core/
 import { scanPage } from '../core/fields'
 import { loadLexicon } from '../core/lexicon'
 import { rotate90 } from '../core/img'
-import type { Block, Box, Char, Doc, Line, Page } from '../core/types'
+import type { AnnotationStroke, Block, Box, Char, Doc, Line, Page } from '../core/types'
 import { allLines, lineText } from '../core/types'
 import { CATALOG, getModelBytes, isCached, NetEntry, PACKS } from './models'
 import { ocrClient } from './ocrClient'
@@ -120,6 +120,24 @@ export function buildRun(patch?: ArmPatch): RunOpts {
 
 /* ---------------- 页面工具函数 ---------------- */
 export const curPage = (): Page | undefined => S().doc.pages[S().cur]
+export function addAnnotation(pageId: string, stroke: AnnotationStroke) {
+  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: [...(page.annotations ?? []), stroke] } : page)
+  upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+}
+export function undoAnnotation(pageId: string) {
+  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: (page.annotations ?? []).slice(0, -1) } : page)
+  upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+}
+export function clearAnnotations(pageId: string) {
+  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: [] } : page)
+  upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+}
+export function toggleBookmark(index: number) {
+  const current = S().doc.pages[index]
+  if (!current) return
+  const pages = S().doc.pages.map((page, i) => i === index ? { ...page, bookmarked: !page.bookmarked } : page)
+  upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+}
 export function findLine(page: Page, id: string): { line: Line; block: Block } | null {
   for (const b of page.blocks) {
     for (const l of b.lines) if (l.id === id) return { line: l, block: b }
@@ -223,6 +241,14 @@ export async function downloadPack(pack: 'fast' | 'precise' | 'pro') {
       toast(`${PACKS.find((p) => p.id === pack)!.name}已加载并启用`, 'ok')
     } catch (e) {
       const msg = String((e as Error).message ?? e)
+      const dl = { ...S().dl }
+      for (const id of ids) {
+        if (S().models[id] !== 'ready') {
+          const size = CATALOG.find((model) => model.id === id)!.size
+          dl[id] = { l: 0, total: size, note: `上次失败，可重试 · ${msg.slice(0, 90)}` }
+        }
+      }
+      upd({ dl })
       toast(`离线包加载失败：${msg}`, 'err')
     } finally {
       packTask = null
@@ -243,7 +269,11 @@ export async function downloadOnly(id: string) {
     const m = { ...S().models, [id]: cached ? 'cached' as const : 'none' as const }
     upd({ models: m, dl: { ...S().dl, [id]: { l: bytes.byteLength, total: bytes.byteLength, note: cached ? '本地缓存已写入 · SHA-256 ✓' : '已下载但未能写入本地缓存' } } })
     toast(cached ? `${def.name}已下载、校验并缓存` : `${def.name}已下载，但浏览器未能保存缓存；关闭页面后需重新下载`, cached ? 'ok' : 'err')
-  } catch (e) { toast(`下载失败：${String((e as Error).message ?? e)}`, 'err') }
+  } catch (e) {
+    const msg = String((e as Error).message ?? e)
+    upd({ models: { ...S().models, [id]: 'none' }, dl: { ...S().dl, [id]: { l: 0, total: def.size, note: `下载失败，可重试 · ${msg.slice(0, 90)}` } } })
+    toast(`下载失败：${msg}。可在模型列表中重试；网络日志会保留详细错误。`, 'err')
+  }
 }
 
 /* ---------------- 导入 ---------------- */
@@ -647,15 +677,16 @@ export async function redactDoc(kinds: string[], pageIdx: number[]): Promise<num
 /* ---------------- 持久化（断点续跑） ---------------- */
 let timer: ReturnType<typeof setTimeout> | null = null
 export function persistSoon() { if (timer) clearTimeout(timer); timer = setTimeout(() => void persist(), 1200); return Promise.resolve() }
-export async function persist() {
+export async function persist(): Promise<boolean> {
   try {
     const d = S().doc
     await idbSet('omnidoc:doc', {
       name: d.name, sources: d.sources, pages: JSON.parse(JSON.stringify(d.pages)),
-      blobs: d.sources.map((s) => { const e = sources.get(s.id)!; return { id: s.id, blob: e.blob, frames: e.frames, docxText: e.docxText } }),
+      blobs: d.sources.flatMap((s) => { const e = sources.get(s.id); return e ? [{ id: s.id, blob: e.blob, frames: e.frames, docxText: e.docxText }] : [] }),
       assets: d.pages.map((p) => { const a = pageAssets.get(p.id); return a ? { id: p.id, blob: a.blob, enh: a.enhBlob } : null }).filter(Boolean),
     })
-  } catch { /* 配额不足时忽略 */ }
+    return true
+  } catch { return false /* 配额不足、隐私模式或 IndexedDB 不可用 */ }
 }
 export async function resume() {
   const d = (await idbGet('omnidoc:doc')) as { name: string; sources: Doc['sources']; pages: Page[]; blobs: { id: string; blob: Blob; frames?: Blob[]; docxText?: string[] }[]; assets: { id: string; blob: Blob; enh?: Blob }[] } | undefined

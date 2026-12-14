@@ -3,6 +3,7 @@ import { joinLines } from '../core/structure'
 import type { Block, Cell, Line, Page } from '../core/types'
 import { lineText } from '../core/types'
 import { lineToLatex } from '../core/math'
+import { toPdfAnnotationOps } from '../core/annotations'
 import { blobToImg, canvasToBlob, imgToCanvas, pageAssets, sources } from './sources'
 
 export interface ExportOpts { pages: Page[]; dropHeaders: boolean; dpi: number; quality: number; scale: number; name: string }
@@ -184,7 +185,7 @@ function invisibleText(page: Page, H: number, fontTag: string): string {
 }
 
 export async function toPdf(o: ExportOpts, progress?: (f: number) => void): Promise<Blob> {
-  const { PDFDocument, PDFString } = await import('pdf-lib')
+  const { PDFDocument, PDFString, rgb } = await import('pdf-lib')
   const pdf = await PDFDocument.create({ updateMetadata: false })
   pdf.setProducer(''); pdf.setCreator(''); pdf.setTitle(''); pdf.setAuthor('')
   const ctx = pdf.context
@@ -208,26 +209,34 @@ export async function toPdf(o: ExportOpts, progress?: (f: number) => void): Prom
     n++; progress?.(n / o.pages.length)
     const src = sources.get(p.srcId)
     const hasText = p.blocks.some((b) => b.lines.length || b.table)
+    const wPt = p.width / (p.scale || 1), hPt = p.height / (p.scale || 1)
+    let page: import('pdf-lib').PDFPage
+    let copiedOriginal = false
     if (src?.pdf && p.source === 'textlayer' && !p.redacted && !p.edited) {
       let sd = srcDocs.get(p.srcId)
       if (!sd) { sd = await PDFDocument.load(await src.blob.arrayBuffer(), { ignoreEncryption: true }); srcDocs.set(p.srcId, sd) }
-      const [cp] = await pdf.copyPages(sd, [p.srcIndex]); pdf.addPage(cp); continue
-    }
-    const wPt = p.width / (p.scale || 1), hPt = p.height / (p.scale || 1)
-    const page = pdf.addPage([wPt, hPt])
-    const a = pageAssets.get(p.id)
-    if (a) {
-      let blob = a.blob
-      if (o.scale < 1 || o.quality < 0.9) {
-        const img = await blobToImg(a.blob)
-        const c = document.createElement('canvas'); c.width = Math.round(img.w * o.scale); c.height = Math.round(img.h * o.scale)
-        c.getContext('2d')!.drawImage(imgToCanvas(img), 0, 0, c.width, c.height)
-        blob = await canvasToBlob(c, 'image/jpeg', o.quality)
+      const [cp] = await pdf.copyPages(sd, [p.srcIndex]); pdf.addPage(cp); page = cp; copiedOriginal = true
+    } else {
+      page = pdf.addPage([wPt, hPt])
+      const a = pageAssets.get(p.id)
+      if (a) {
+        let blob = a.blob
+        if (o.scale < 1 || o.quality < 0.9) {
+          const img = await blobToImg(a.blob)
+          const c = document.createElement('canvas'); c.width = Math.round(img.w * o.scale); c.height = Math.round(img.h * o.scale)
+          c.getContext('2d')!.drawImage(imgToCanvas(img), 0, 0, c.width, c.height)
+          blob = await canvasToBlob(c, 'image/jpeg', o.quality)
+        }
+        const jpg = await pdf.embedJpg(new Uint8Array(await blob.arrayBuffer()))
+        page.drawImage(jpg, { x: 0, y: 0, width: wPt, height: hPt })
       }
-      const jpg = await pdf.embedJpg(new Uint8Array(await blob.arrayBuffer()))
-      page.drawImage(jpg, { x: 0, y: 0, width: wPt, height: hPt })
     }
-    if (hasText) {
+    for (const op of toPdfAnnotationOps(p.annotations ?? [], p.scale, hPt)) {
+      const color = rgb(...op.color)
+      if (op.radius !== undefined) page.drawCircle({ x: op.start.x, y: op.start.y, size: op.radius, color, opacity: op.opacity })
+      else if (op.end) page.drawLine({ start: op.start, end: op.end, thickness: op.width, color, opacity: op.opacity, lineCap: 1 })
+    }
+    if (hasText && !copiedOriginal) {
       const fontName = page.node.newFontDictionary('F0', font).toString()
       const stream = ctx.stream(invisibleText(p, hPt, fontName))
       page.node.addContentStream(ctx.register(stream))

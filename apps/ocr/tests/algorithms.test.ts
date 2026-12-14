@@ -5,7 +5,7 @@ import { rankPagesForReview } from '../src/core/ranking'
 import { virtualWindow } from '../src/core/virtualWindow'
 import { splitDictText } from '../src/core/dictParser'
 import { isMathLine, lineToLatex, toLatex } from '../src/core/math'
-import { monotonicProgress } from '../src/core/progress'
+import { isTransferActive, monotonicProgress } from '../src/core/progress'
 import { laplacianVariance } from '../src/core/preprocess'
 import { smartCropBounds } from '../src/core/crop'
 import type { Page } from '../src/core/types'
@@ -100,6 +100,12 @@ test('download byte progress never regresses across mirror retries', () => {
   assert.deepEqual(progress, { l: 44, total: 100 })
   progress = monotonicProgress(progress, 48, 120)
   assert.deepEqual(progress, { l: 48, total: 120 })
+})
+
+test('failed model transfers are not left disabled as if they were still downloading', () => {
+  assert.equal(isTransferActive({ l: 0, total: 100, note: '下载中' }), true)
+  assert.equal(isTransferActive({ l: 0, total: 100, note: '下载失败，可重试' }), false)
+  assert.equal(isTransferActive({ l: 100, total: 100, note: '已完成' }), false)
 })
 
 test('review ranking prioritizes errors and warnings, with stable tie order', () => {
