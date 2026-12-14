@@ -300,7 +300,7 @@ function ToolsSheet({ close }: { close: () => void }) {
     <Sheet title="页面工具 · 脱敏" onClose={close}>
       <Group title="页面整理（F28 / F29）">
         <Row label={`当前页 ${cur + 1}`}><button className="btn btn-sm" onClick={() => void rotatePage(cur, -1)}><Icon n="rotate" s={12} />左转</button><button className="btn btn-sm" onClick={() => void rotatePage(cur, 1)}><Icon n="rotate" s={12} />右转</button><button className="btn btn-sm btn-danger" onClick={() => deletePage(cur)}><Icon n="trash" s={12} />删除</button></Row>
-        <Row label="自动裁边" hint="裁掉扫描产生的黑边（当前页）"><button className="btn btn-sm" onClick={async () => setMsg((await autoCropPage(cur)) ? '已裁边' : '未发现黑边')}>执行</button></Row>
+        <Row label="智能裁切" hint="根据文字/图像前景边界裁去宽空白，保留安全边距；⌘Z 可撤销"><button className="btn btn-sm" onClick={async () => setMsg((await autoCropPage(cur)) ? '智能裁切完成' : '未发现可安全去除的边距')}>执行</button></Row>
         <Row label="空白页清理" hint="检测墨迹占比极低的页面（双面扫描产生）"><button className="btn btn-sm" onClick={async () => { const b = await detectBlankPages(); setMsg(b.length ? `发现空白页：${b.map((i) => i + 1).join(', ')}` : '没有空白页'); if (b.length && confirm(`删除 ${b.length} 个空白页？`)) [...b].reverse().forEach((i) => deletePage(i)) }}>检测</button></Row>
         <Row label="合并文档" hint="继续导入文件即追加到当前文档"><button className="btn btn-sm" onClick={() => pickFiles()}>追加文件</button></Row>
         <Row label="拆分" hint="在导出面板选择“自定义页范围”即可拆分导出"><span className="text-muted">{page ? `共 ${doc.pages.length} 页` : ''}</span></Row>

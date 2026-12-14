@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 import { del as idbDel, get as idbGet, set as idbSet } from 'idb-keyval'
 import { defaultPre, PreOpts, analyzePage } from '../core/preprocess'
+import { smartCropBounds } from '../core/crop'
 import { defaultPost, PostOpts, postprocessLine } from '../core/post'
 import { defaultRun } from '../core/runOptions'
 import { monotonicProgress } from '../core/progress'
@@ -610,16 +611,19 @@ export async function autoCropPage(i: number): Promise<boolean> {
   await ensurePreview(p)
   const a = pageAssets.get(p.id); if (!a) return false
   const img = await blobToImg(a.blob)
-  const an = analyzePage(img)
-  const [x0, y0, x1, y1] = an.crop
-  if (x0 === 0 && y0 === 0 && x1 === img.w && y1 === img.h) return false
+  const [x0, y0, x1, y1] = smartCropBounds(img)
+  if (x0 === 0 && y0 === 0 && x1 === img.w && y1 === img.h) { toast('未检测到可安全去除的边距', 'info'); return false }
   if (x1 - x0 < 32 || y1 - y0 < 32) { toast('检测到异常裁切范围，已取消以避免丢失页面内容', 'err'); return false }
   snapshotPages([p], true)
   const c = document.createElement('canvas'); c.width = x1 - x0; c.height = y1 - y0
   c.getContext('2d')!.drawImage(imgToCanvas(img), -x0, -y0)
   mapBoxes(p.blocks, (b) => [b[0] - x0, b[1] - y0, b[2] - x0, b[3] - y0])
   p.width = c.width; p.height = c.height
-  setPageImage(p.id, await canvasToBlob(c, 'image/jpeg', 0.9)); p.imgVer++; bump(); return true
+  setPageImage(p.id, await canvasToBlob(c, 'image/jpeg', 0.9)); p.imgVer++; bump()
+  const keep = Math.round((c.width * c.height) / (img.w * img.h) * 100)
+  toast(`智能裁切完成，保留页面面积约 ${keep}% · ⌘Z 可撤销`, 'ok')
+  void persistSoon()
+  return true
 }
 export async function detectBlankPages(): Promise<number[]> {
   const out: number[] = []

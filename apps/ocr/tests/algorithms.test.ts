@@ -7,6 +7,7 @@ import { splitDictText } from '../src/core/dictParser'
 import { isMathLine, lineToLatex, toLatex } from '../src/core/math'
 import { monotonicProgress } from '../src/core/progress'
 import { laplacianVariance } from '../src/core/preprocess'
+import { smartCropBounds } from '../src/core/crop'
 import type { Page } from '../src/core/types'
 
 const page = (id: string, status: Page['status'] = 'done', flags: string[] = [], issueCount = 0): Page => ({
@@ -66,6 +67,17 @@ test('math OCR formatting preserves TeX, converts common glyphs and flags equati
   assert.equal(lineToLatex(mathLine), '$F=ma$')
   const italicVariable = { ...mathLine, italic: true, chars: [{ ...mathLine.chars[0], text: 'a' }] }
   assert.equal(lineToLatex(italicVariable), '$a$')
+})
+
+test('smart crop trims a document margin but leaves a blank or full-bleed page intact', () => {
+  const w = 240, h = 300
+  const make = () => new Uint8ClampedArray(w * h * 4).fill(255)
+  const page = make()
+  for (let y = 55; y < 245; y++) for (let x = 42; x < 198; x++) { const i = (y * w + x) * 4; page[i] = page[i + 1] = page[i + 2] = 20 }
+  const box = smartCropBounds({ w, h, data: page })
+  assert(box[0] > 0 && box[1] > 0 && box[2] < w && box[3] < h)
+  assert(box[0] <= 42 && box[1] <= 55 && box[2] >= 198 && box[3] >= 245)
+  assert.deepEqual(smartCropBounds({ w, h, data: make() }), [0, 0, w, h])
 })
 
 test('blur detector distinguishes sharp strokes from softened strokes and ignores blank scans', () => {
