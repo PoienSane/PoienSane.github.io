@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { useShallow } from 'zustand/react/shallow'
 import { del as idbDel, get as idbGet, set as idbSet } from 'idb-keyval'
 import { defaultPre, PreOpts, analyzePage } from '../core/preprocess'
+import { smartCropBounds } from '../core/crop'
 import { defaultPost, PostOpts, postprocessLine } from '../core/post'
 import { defaultRun } from '../core/runOptions'
 import { monotonicProgress } from '../core/progress'
@@ -29,6 +30,7 @@ export const defaultSettings: Settings = {
   pre: defaultPre, spaceMode: 'fidelity', spacedTitle: 'merge', lambda: 0.25, delta: 0.4, dropHeaders: true, showWs: false, theme: 'auto', exportDpi: 300, jpegQuality: 0.85, exportScale: 1,
 }
 const loadJson = <T,>(k: string, d: T): T => { try { const v = localStorage.getItem(k); return v ? { ...d, ...JSON.parse(v) } : d } catch { return d } }
+const loadSettings = (): Settings => { const saved = loadJson('omnidoc.settings', defaultSettings); return { ...saved, pre: { ...defaultPre, ...(saved.pre ?? {}) } } }
 
 /* ---------------- 学习（Loop B / C） ---------------- */
 export interface Patch { id: string; ts: number; label: string; status: 'applied' | 'rejected' | 'rolledback'; before?: Metrics; after?: Metrics; snap: { confBias: Record<string, number>; w: PostOpts['w']; userDict: string[]; temp: number } }
@@ -69,6 +71,7 @@ export interface State {
   models: Record<string, 'none' | 'cached' | 'ready'>; dl: Record<string, { l: number; total: number; note: string }>
   engine: { ready: boolean; backend: string; mode: string }
   running: boolean; progress: { pageId?: string; stage: string; frac: number; done: number; total: number }
+  importing: { done: number; total: number; current: string } | null
   net: NetEntry[]; toasts: Toast[]
   undo: Undo[]; redo: Undo[]
   bench: BenchResult | null; golden: Golden | null; benchBusy: string
@@ -78,8 +81,8 @@ export interface State {
 let toastId = 0
 const base = create<State>((set) => ({
   doc: { id: 'd1', name: '未命名文档', pages: [], sources: [], patchVersion: 'p0' }, cur: 0, rev: 0, view: 'view', sheet: null, sel: {},
-  settings: loadJson('omnidoc.settings', defaultSettings), learn: loadJson('omnidoc.learn', defaultLearn),
-  models: {}, dl: {}, engine: { ready: false, backend: '—', mode: '—' }, running: false, progress: { stage: '', frac: 0, done: 0, total: 0 },
+  settings: loadSettings(), learn: loadJson('omnidoc.learn', defaultLearn),
+  models: {}, dl: {}, engine: { ready: false, backend: '—', mode: '—' }, running: false, progress: { stage: '', frac: 0, done: 0, total: 0 }, importing: null,
   net: [], toasts: [], undo: [], redo: [], bench: null, golden: null, benchBusy: '', canResume: false,
   set: (p) => set(p),
 }))
@@ -244,21 +247,50 @@ export async function downloadOnly(id: string) {
 }
 
 /* ---------------- 导入 ---------------- */
-export async function addFiles(files: File[]) {
-  const ok = files.filter((f) => /\.(pdf|png|jpe?g|webp|tiff?|heic|heif|docx|bmp|gif)$/i.test(f.name) || f.type.startsWith('image/'))
-  if (!ok.length) { toast('没有可识别的文件类型', 'err'); return }
-  const doc = S().doc
-  const first = doc.pages.length
-  for (const f of ok) {
+let importQueue: Promise<void> = Promise.resolve()
+export function addFiles(files: File[]): Promise<void> {
+  const job = importQueue.then(() => addFilesNow(files))
+  importQueue = job.catch(() => {})
+  return job
+}
+async function addFilesNow(files: File[]) {
+  const supported = /\.(pdf|png|jpe?g|webp|tiff?|heic|heif|docx|bmp|gif)$/i
+  const ok = files.filter((f) => supported.test(f.name) || f.type.startsWith('image/'))
+    .sort((a, b) => (a.webkitRelativePath || a.name).localeCompare(b.webkitRelativePath || b.name, undefined, { numeric: true }))
+  const ignored = files.length - ok.length
+  if (!ok.length) { toast(`没有可识别的文件类型（忽略 ${ignored} 项）；支持 PDF、Word、图片和 TIFF`, 'err'); return }
+  if (ok.length > 3000) { toast(`本次选择 ${ok.length} 个文件，超过 3,000 个的安全上限；请分批导入`, 'err'); return }
+  const valid = ok.filter((f) => f.size > 0)
+  const failures: string[] = ok.filter((f) => f.size === 0).map((f) => `${f.name}（空文件）`)
+  if (!valid.length) { toast('所选文件为空或不可读', 'err'); return }
+  const importedSources: Awaited<ReturnType<typeof importFile>>['source'][] = []
+  const importedPages: Page[] = []
+  let lastProgress = 0
+  upd({ importing: { done: 0, total: valid.length, current: valid[0].webkitRelativePath || valid[0].name } })
+  for (let index = 0; index < valid.length; index++) {
+    const file = valid[index], fileName = file.webkitRelativePath || file.name
+    if (performance.now() - lastProgress > 100 || index === 0) {
+      upd({ importing: { done: index, total: valid.length, current: fileName } }); lastProgress = performance.now()
+    }
     try {
-      const r = await importFile(f)
-      doc.sources.push(r.source); doc.pages.push(...r.pages)
-      if (doc.pages.length === r.pages.length) doc.name = f.name
-    } catch (e) { toast(`导入 ${f.name} 失败：${(e as Error).message}`, 'err') }
+      const result = await importFile(file)
+      importedSources.push(result.source)
+      importedPages.push(...result.pages)
+    } catch (error) {
+      failures.push(`${fileName}（${String((error as Error).message ?? error)}）`)
+    }
   }
-  upd({ doc: { ...doc, pages: [...doc.pages] }, cur: Math.min(first, doc.pages.length - 1) })
-  bump(); toast(`已导入 ${doc.pages.length - first} 页`, 'ok')
-  void ensurePreview(doc.pages[S().cur]).then(bump)
+  upd({ importing: null })
+  if (!importedPages.length) { toast(`导入失败：${failures.slice(0, 2).join('；') || '文件中没有可读取页面'}`, 'err'); return }
+  const current = S().doc
+  const first = current.pages.length
+  const newName = current.pages.length === 0 ? importedSources[0].name.split('/').pop() || importedSources[0].name : current.name
+  const next = { ...current, name: newName, sources: [...current.sources, ...importedSources], pages: [...current.pages, ...importedPages] }
+  upd({ doc: next, cur: first })
+  bump()
+  toast(`成功导入 ${importedSources.length} 个文件 / ${importedPages.length} 页${failures.length ? `；${failures.length} 个文件失败` : ''}${ignored ? `；忽略 ${ignored} 个不支持的文件` : ''}`, failures.length ? 'info' : 'ok')
+  if (failures.length) toast(failures.slice(0, 2).join('；') + (failures.length > 2 ? `；另有 ${failures.length - 2} 个失败` : ''), 'err')
+  void ensurePreview(importedPages[0]).then(bump).catch((error) => toast(`页面预览失败：${String((error as Error).message ?? error)}`, 'err'))
   void persist()
 }
 
@@ -579,16 +611,19 @@ export async function autoCropPage(i: number): Promise<boolean> {
   await ensurePreview(p)
   const a = pageAssets.get(p.id); if (!a) return false
   const img = await blobToImg(a.blob)
-  const an = analyzePage(img)
-  const [x0, y0, x1, y1] = an.crop
-  if (x0 === 0 && y0 === 0 && x1 === img.w && y1 === img.h) return false
+  const [x0, y0, x1, y1] = smartCropBounds(img)
+  if (x0 === 0 && y0 === 0 && x1 === img.w && y1 === img.h) { toast('未检测到可安全去除的边距', 'info'); return false }
   if (x1 - x0 < 32 || y1 - y0 < 32) { toast('检测到异常裁切范围，已取消以避免丢失页面内容', 'err'); return false }
   snapshotPages([p], true)
   const c = document.createElement('canvas'); c.width = x1 - x0; c.height = y1 - y0
   c.getContext('2d')!.drawImage(imgToCanvas(img), -x0, -y0)
   mapBoxes(p.blocks, (b) => [b[0] - x0, b[1] - y0, b[2] - x0, b[3] - y0])
   p.width = c.width; p.height = c.height
-  setPageImage(p.id, await canvasToBlob(c, 'image/jpeg', 0.9)); p.imgVer++; bump(); return true
+  setPageImage(p.id, await canvasToBlob(c, 'image/jpeg', 0.9)); p.imgVer++; bump()
+  const keep = Math.round((c.width * c.height) / (img.w * img.h) * 100)
+  toast(`智能裁切完成，保留页面面积约 ${keep}% · ⌘Z 可撤销`, 'ok')
+  void persistSoon()
+  return true
 }
 export async function detectBlankPages(): Promise<number[]> {
   const out: number[] = []

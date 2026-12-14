@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Icon, Group, Row, Seg, Switch, Tag, fmtBytes } from './components/ui'
 import { pickFiles } from './lib/filePicker'
 
@@ -9,7 +9,7 @@ import { ensurePreview, imgToCanvas, canvasToBlob, pageAssets } from './lib/sour
 import {
   addFiles, cancelRun, deletePage, movePage, pageRisk, redo, resume, revertAll, rotatePage, runOcr, saveSettings, undo, useStore, wire, clearSession, toggleTheme, toast,
 } from './lib/store'
-import type { Page } from './core/types'
+import type { Page, SourceFile } from './core/types'
 import { rankPagesForReview } from './core/ranking'
 import { virtualWindow } from './core/virtualWindow'
 import { pageFormulaLines } from './core/math'
@@ -20,17 +20,43 @@ const LazyMathRenderer = lazy(() => import('./components/MathRenderer'))
 /* ---------- 拖放（含文件夹） ---------- */
 async function collectDropped(dt: DataTransfer): Promise<File[]> {
   const out: File[] = []
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const walk = async (entry: any) => {
-    if (entry.isFile) out.push(await new Promise<File>((res) => entry.file(res)))
-    else if (entry.isDirectory) {
-      const r = entry.createReader(); let batch: unknown[]
-      do { batch = await new Promise<unknown[]>((res) => r.readEntries(res)); for (const e of batch) await walk(e) } while (batch.length)
+  type Entry = { name: string; isFile?: boolean; isDirectory?: boolean; file?: (ok: (file: File) => void, fail?: (error: DOMException) => void) => void; createReader?: () => { readEntries: (ok: (entries: Entry[]) => void, fail?: (error: DOMException) => void) => void } }
+  const read = <T,>(start: (ok: (value: T) => void, fail: (error: DOMException) => void) => void) => new Promise<T>((resolve, reject) => start(resolve, reject))
+  const walk = async (entry: Entry, depth = 0, prefix = ''): Promise<void> => {
+    if (depth > 32) throw new Error('文件夹层级超过 32 层，已停止扫描')
+    if (entry.isFile && entry.file) {
+      const file = await read<File>((ok, fail) => entry.file!(ok, fail))
+      if (prefix) { try { Object.defineProperty(file, 'webkitRelativePath', { value: `${prefix}${file.name}`, configurable: true }) } catch { /* fallback to basename on locked-down browsers */ } }
+      out.push(file); return
+    }
+    if (!entry.isDirectory || !entry.createReader) return
+    const reader = entry.createReader(), nextPrefix = `${prefix}${entry.name}/`
+    for (;;) {
+      const batch = await read<Entry[]>((ok, fail) => reader.readEntries(ok, fail))
+      if (!batch.length) break
+      for (const child of batch) await walk(child, depth + 1, nextPrefix)
     }
   }
-  const entries = [...dt.items].map((i) => (i as DataTransferItem & { webkitGetAsEntry?: () => unknown }).webkitGetAsEntry?.()).filter(Boolean)
-  if (entries.length) for (const e of entries) await walk(e); else out.push(...dt.files)
-  return out.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }))
+  const entries: Entry[] = []
+  for (const item of Array.from(dt.items)) {
+    const entry = (item as DataTransferItem & { webkitGetAsEntry?: () => Entry | null }).webkitGetAsEntry?.()
+    if (entry) entries.push(entry)
+  }
+  if (entries.length) {
+    for (const entry of entries) await walk(entry)
+    // Merge files browsers expose outside the entry API too; suppress duplicate File records.
+    for (const file of Array.from(dt.files)) {
+      const path = file.webkitRelativePath || ''
+      const duplicate = out.some((item) => {
+        const itemPath = item.webkitRelativePath || ''
+        return item.size === file.size && item.lastModified === file.lastModified && (path && itemPath ? path === itemPath : !path && !itemPath && item.name === file.name)
+      })
+      if (!duplicate) out.push(file)
+    }
+  } else out.push(...Array.from(dt.files))
+  const unique = new Map<string, File>()
+  for (const file of out) unique.set(`${file.webkitRelativePath || file.name}:${file.size}:${file.lastModified}`, file)
+  return [...unique.values()].sort((a, b) => (a.webkitRelativePath || a.name).localeCompare(b.webkitRelativePath || b.name, undefined, { numeric: true }))
 }
 
 async function loadSample() {
@@ -57,6 +83,62 @@ function Thumb({ page }: { page: Page }) {
     return () => { dead = true }
   }, [vis, page.id, imgVer]) // eslint-disable-line react-hooks/exhaustive-deps
   return <div ref={ref} className="w-12 h-16 flex-none bg-white border border-line rounded-[3px] overflow-hidden flex items-center justify-center">{url ? <img src={url} alt="" className="w-full h-full object-cover object-top" /> : <span className="text-muted text-[10px]">{page.hasImage ? '…' : 'Aa'}</span>}</div>
+}
+
+type TreeNode = { key: string; name: string; source?: SourceFile; children: TreeNode[] }
+function buildFileTree(sources: SourceFile[]): TreeNode[] {
+  const root: TreeNode = { key: 'root', name: '', children: [] }
+  for (const source of sources) {
+    const parts = source.name.replace(/\\/g, '/').split('/').filter(Boolean)
+    let branch = root
+    parts.forEach((part, index) => {
+      const leaf = index === parts.length - 1
+      const key = leaf ? `file:${source.id}` : `${branch.key}/${part}`
+      let node = branch.children.find((item) => item.key === key)
+      if (!node) { node = { key, name: part, children: [] }; branch.children.push(node) }
+      if (leaf) node.source = source
+      branch = node
+    })
+  }
+  const sort = (nodes: TreeNode[]) => { nodes.sort((a, b) => Number(!!a.source) - Number(!!b.source) || a.name.localeCompare(b.name, undefined, { numeric: true })); nodes.forEach((n) => sort(n.children)) }
+  sort(root.children)
+  return root.children
+}
+
+function SourceTree({ onClose }: { onClose: () => void }) {
+  const { doc, cur, rev } = useStore((s) => ({ doc: s.doc, cur: s.cur, rev: s.rev }))
+  const set = useStore((s) => s.set)
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const pagesBySource = useMemo(() => {
+    const map = new Map<string, { page: Page; index: number }[]>()
+    doc.pages.forEach((page, index) => { const list = map.get(page.srcId) ?? []; list.push({ page, index }); map.set(page.srcId, list) })
+    return map
+  }, [doc.pages, rev])
+  const tree = useMemo(() => buildFileTree(doc.sources), [doc.sources])
+  const renderNode = (node: TreeNode, depth: number): ReactNode => {
+    const pageChildren = node.source ? pagesBySource.get(node.source.id) ?? [] : []
+    const folderChildren = node.source ? [] : node.children
+    const childCount = node.source ? pageChildren.length : folderChildren.length
+    const open = expanded[node.key] ?? (!node.source || childCount <= 20)
+    const currentInNode = node.source && doc.pages[cur]?.srcId === node.source.id
+    return <div key={node.key}>
+      <div className="flex items-center min-w-0 h-7" style={{ paddingLeft: depth * 12 }}>
+        <button className="tree-disclosure" aria-label={`${open ? '折叠' : '展开'} ${node.name}`} onClick={() => setExpanded((v) => ({ ...v, [node.key]: !open }))}>{childCount ? (open ? '⌄' : '›') : '·'}</button>
+        <button className={`tree-row ${currentInNode ? 'tree-current' : ''}`} title={node.name} onClick={() => {
+          if (node.source) { const first = pagesBySource.get(node.source.id)?.[0]?.index; if (first !== undefined) { set({ cur: first, sel: {} }); onClose() } }
+          else setExpanded((v) => ({ ...v, [node.key]: !open }))
+        }}><span className="tree-glyph">{node.source ? (node.source.kind === 'pdf' ? '▤' : node.source.kind === 'docx' ? 'W' : '▧') : open ? '▾' : '▸'}</span><span className="truncate">{node.name}</span>{node.source && <span className="ml-auto text-[10px] text-muted">{pageChildren.length}</span>}</button>
+      </div>
+      {open && <div className="tree-branch">
+        {node.source ? pageChildren.map(({ page, index }) => <button key={page.id} className={`tree-page ${index === cur ? 'tree-current' : ''}`} style={{ paddingLeft: (depth + 1) * 12 + 14 }} title={`第 ${page.srcIndex + 1} 页`} onClick={() => { set({ cur: index, sel: {} }); onClose() }}><span className="text-muted">{page.status === 'error' ? '!' : page.status === 'done' ? '●' : '○'}</span><span>第 {page.srcIndex + 1} 页</span>{page.status === 'running' && <span className="ml-auto text-accent">处理中</span>}</button>) : folderChildren.map((child) => renderNode(child, depth + 1))}
+      </div>}
+    </div>
+  }
+  if (!doc.sources.length) return null
+  return <section className="source-explorer flex-none max-h-[34%]" aria-label="文件目录">
+    <div className="flex items-center justify-between h-8 px-2 text-[10px] font-semibold uppercase tracking-wider text-muted"><span>资源管理器 · {doc.sources.length} 个文件</span><span className="flex gap-1"><button className="tree-action" title="导入文件" onClick={() => pickFiles()}>＋</button><button className="tree-action" title="导入文件夹" onClick={() => pickFiles(true)}>▧</button></span></div>
+    <div className="overflow-auto pb-1">{tree.map((node) => renderNode(node, 0))}</div>
+  </section>
 }
 
 /* ---------- 左栏 ---------- */
@@ -86,6 +168,7 @@ function Sidebar({ mobileOpen, onClose }: { mobileOpen: boolean; onClose: () => 
   }, [])
   return (
     <aside className={`mobile-page-drawer flex flex-col min-h-0 border-r border-line bg-subtle ${mobileOpen ? 'mobile-open' : ''}`} aria-label="页面">
+      <SourceTree onClose={onClose} />
       <div className="flex items-center justify-between gap-1 px-2 h-9 text-[11px] font-semibold uppercase tracking-wide text-muted flex-none"><span>页面 · {doc.pages.length}</span><div className="flex gap-1"><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={riskSort} title="按风险评分排序；评分是复核优先级，不是错误概率" onClick={() => setRiskSort((v) => !v)}>{riskSort ? '原顺序' : '风险优先'}</button><button type="button" className="btn btn-ghost btn-sm !h-6 !px-1 normal-case tracking-normal" aria-pressed={onlyNeedsReview} title="隐藏已完成且无风险提示的页面" onClick={() => setOnlyNeedsReview((v) => !v)}>{onlyNeedsReview ? '显示全部' : '仅复核'}</button></div></div>
       <div ref={listRef} className="flex-1 overflow-auto px-1.5 pb-2" onScroll={(e) => setViewport((v) => ({ ...v, top: e.currentTarget.scrollTop }))}>
         <div aria-hidden="true" style={{ height: windowed.top }} />
@@ -149,7 +232,7 @@ function Inspector() {
         <Row label="强制 OCR" hint="忽略 PDF 原生文字层"><Switch on={st.forceOcr} set={(v) => saveSettings({ forceOcr: v })} label="强制 OCR" /></Row>
       </Group>
       <Group title="预处理">
-        {([['orient', '方向判定'], ['deskew', '去倾斜 0.05°'], ['bgNorm', '去底色/阴影'], ['stamp', '红章分离'], ['lines', '表格线去除'], ['watermark', '水印抑制'], ['showThrough', '透字消除'], ['denoise', '去噪']] as const).map(([k, l]) => (
+        {([['orient', '方向判定'], ['deskew', '去倾斜 0.05°'], ['bgNorm', '去底色/阴影'], ['stamp', '红章分离'], ['lines', '表格线去除'], ['watermark', '水印抑制'], ['showThrough', '透字消除'], ['denoise', '去噪'], ['smartSharp', '模糊字智能锐化']] as const).map(([k, l]) => (
           <Row key={k} label={l}><Switch on={st.pre[k]} set={(v) => saveSettings({ pre: { ...st.pre, [k]: v } })} label={l} /></Row>
         ))}
       </Group>
@@ -219,25 +302,32 @@ function Empty() {
 
 /* ---------- 顶栏 / 状态栏 ---------- */
 function Toolbar({ onTogglePages }: { onTogglePages: () => void }) {
-  const { doc, view, running, progress, settings, dl } = useStore((s) => ({ doc: s.doc, view: s.view, running: s.running, progress: s.progress, settings: s.settings, dl: s.dl }))
+  const { doc, view, running, progress, settings, dl, importing } = useStore((s) => ({ doc: s.doc, view: s.view, running: s.running, progress: s.progress, settings: s.settings, dl: s.dl, importing: s.importing }))
   const dling = Object.entries(dl).find(([, v]) => v.l > 0 && v.l < v.total)
   const set = useStore((s) => s.set)
   const done = doc.pages.filter((p) => p.status === 'done').length
   const failed = doc.pages.map((p, i) => p.status === 'error' ? i : -1).filter((i) => i >= 0)
-  const dark = settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
+  const [systemDark, setSystemDark] = useState(() => typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)')
+    const update = (event: MediaQueryListEvent) => setSystemDark(event.matches)
+    setSystemDark(media.matches); media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [])
+  const dark = settings.theme === 'dark' || (settings.theme === 'auto' && systemDark)
   return (
     <header className="glass border-b border-line flex items-center gap-3 px-3 h-11 relative z-10" style={{ gridColumn: '1 / -1' }}>
       <div className="flex gap-1.5 mr-1" aria-hidden><i className="w-3 h-3 rounded-full" style={{ background: '#ff5f57' }} /><i className="w-3 h-3 rounded-full" style={{ background: '#febc2e' }} /><i className="w-3 h-3 rounded-full" style={{ background: '#28c840' }} /></div>
       <button className="btn mobile-page-toggle" title="页面列表" aria-label="打开页面列表" onClick={onTogglePages}><Icon n="layers" /></button>
-      <div className="min-w-0 flex items-baseline gap-2"><span className="font-semibold truncate max-w-[260px]">{doc.name}</span>{(doc.pages.length > 0 || dling) && <span className="text-muted text-[12px] whitespace-nowrap">· 已处理 {done}/{doc.pages.length}{dling ? ` · 下载模型 ${dling[0]} ${Math.round((dling[1].l / dling[1].total) * 100)}%` : running ? ` · ${progress.stage} ${Math.round(progress.frac * 100)}%` : ''}</span>}</div>
+      <div className="min-w-0 flex items-baseline gap-2"><span className="font-semibold truncate max-w-[260px]">{doc.name}</span>{(doc.pages.length > 0 || dling || importing) && <span className="text-muted text-[12px] whitespace-nowrap" aria-live="polite">· 已识别 {done}/{doc.pages.length}{importing ? ` · 导入 ${importing.done}/${importing.total} · ${importing.current}` : dling ? ` · 下载 ${dling[0]} ${Math.round((dling[1].l / dling[1].total) * 100)}%` : running ? ` · ${progress.stage} ${Math.round(progress.frac * 100)}%` : ''}</span>}</div>
       <div className="flex-1 flex justify-center"><Seg value={view} onChange={(v) => set({ view: v })} items={[['view', '查看'], ['proof', '校对'], ['compare', '对比']]} /></div>
       <button className="btn btn-ghost toolbar-command" onClick={() => set({ sheet: 'cmd' })} aria-label="命令面板"><Icon n="cmd" />命令 <span className="kbd">⌘K</span></button>
       {running
         ? <button className="btn btn-danger toolbar-run" onClick={cancelRun} aria-label="停止识别"><Icon n="stop" />停止</button>
-        : <button className="btn btn-primary toolbar-run" disabled={!doc.pages.length} onClick={() => { const pend = doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0); void runOcr(pend.length ? pend : doc.pages.map((_, i) => i)) }} aria-label="识别页面"><Icon n="play" />识别</button>}
+        : <button className="btn btn-primary toolbar-run" disabled={!doc.pages.length || !!importing} onClick={() => { const pend = doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0); void runOcr(pend.length ? pend : doc.pages.map((_, i) => i)) }} aria-label="识别页面"><Icon n="play" />识别</button>}
       {!running && failed.length > 0 && <button className="btn btn-danger toolbar-retry" title="仅重新识别失败页面" aria-label={`重试失败页面 ${failed.length} 页`} onClick={() => void runOcr(failed)}><Icon n="warn" />重试 {failed.length}</button>}
       <button className="btn toolbar-export" disabled={!doc.pages.length} onClick={() => set({ sheet: 'export' })}><Icon n="download" />导出</button>
-      <button className="btn btn-ghost !px-1.5" aria-label="切换主题" onClick={toggleTheme}><Icon n={dark ? 'sun' : 'moon'} /></button>
+      <button className="btn btn-ghost !px-1.5" aria-label={dark ? '切换到浅色主题' : '切换到深色主题'} title={dark ? '切换到浅色主题' : '切换到深色主题'} aria-pressed={dark} onClick={toggleTheme}><Icon n={dark ? 'sun' : 'moon'} /></button>
       <button className="btn btn-ghost !px-1.5" aria-label="设置" onClick={() => set({ sheet: 'settings' })}><Icon n="gear" /></button>
     </header>
   )
@@ -266,7 +356,7 @@ export default function App() {
   const [over, setOver] = useState(false)
   const [mobilePages, setMobilePages] = useState(false)
   useEffect(() => { wire(); if ('serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register('./sw.js').catch(() => {}) }, [])
-  useEffect(() => { const r = document.documentElement; if (settings.theme === 'auto') delete r.dataset.theme; else r.dataset.theme = settings.theme }, [settings.theme])
+  useLayoutEffect(() => { const root = document.documentElement; if (settings.theme === 'auto') delete root.dataset.theme; else root.dataset.theme = settings.theme }, [settings.theme])
   const onKey = useCallback((e: KeyboardEvent) => {
     const mod = e.metaKey || e.ctrlKey, s = useStore.getState()
     const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes((e.target as HTMLElement).tagName)
@@ -286,7 +376,7 @@ export default function App() {
   return (
     <div className="h-full grid ocr-shell" style={{ gridTemplateRows: '44px minmax(0,1fr) 22px', gridTemplateColumns: '216px minmax(0,1fr) 296px' }}
       onDragOver={(e) => { e.preventDefault(); setOver(true) }} onDragLeave={(e) => { if (e.currentTarget === e.target) setOver(false) }}
-      onDrop={async (e) => { e.preventDefault(); setOver(false); await addFiles(await collectDropped(e.dataTransfer)) }}>
+      onDrop={async (e) => { e.preventDefault(); setOver(false); try { await addFiles(await collectDropped(e.dataTransfer)) } catch (error) { toast(`读取拖入文件失败：${String((error as Error).message ?? error)}`, 'err') } }}>
       <Toolbar onTogglePages={() => setMobilePages((v) => !v)} />
       {mobilePages && <button className="mobile-page-backdrop" aria-label="关闭页面列表" onClick={() => setMobilePages(false)} />}
       <Sidebar mobileOpen={mobilePages} onClose={() => setMobilePages(false)} />

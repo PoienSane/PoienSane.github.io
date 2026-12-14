@@ -300,7 +300,7 @@ function ToolsSheet({ close }: { close: () => void }) {
     <Sheet title="页面工具 · 脱敏" onClose={close}>
       <Group title="页面整理（F28 / F29）">
         <Row label={`当前页 ${cur + 1}`}><button className="btn btn-sm" onClick={() => void rotatePage(cur, -1)}><Icon n="rotate" s={12} />左转</button><button className="btn btn-sm" onClick={() => void rotatePage(cur, 1)}><Icon n="rotate" s={12} />右转</button><button className="btn btn-sm btn-danger" onClick={() => deletePage(cur)}><Icon n="trash" s={12} />删除</button></Row>
-        <Row label="自动裁边" hint="裁掉扫描产生的黑边（当前页）"><button className="btn btn-sm" onClick={async () => setMsg((await autoCropPage(cur)) ? '已裁边' : '未发现黑边')}>执行</button></Row>
+        <Row label="智能裁切" hint="根据文字/图像前景边界裁去宽空白，保留安全边距；⌘Z 可撤销"><button className="btn btn-sm" onClick={async () => setMsg((await autoCropPage(cur)) ? '智能裁切完成' : '未发现可安全去除的边距')}>执行</button></Row>
         <Row label="空白页清理" hint="检测墨迹占比极低的页面（双面扫描产生）"><button className="btn btn-sm" onClick={async () => { const b = await detectBlankPages(); setMsg(b.length ? `发现空白页：${b.map((i) => i + 1).join(', ')}` : '没有空白页'); if (b.length && confirm(`删除 ${b.length} 个空白页？`)) [...b].reverse().forEach((i) => deletePage(i)) }}>检测</button></Row>
         <Row label="合并文档" hint="继续导入文件即追加到当前文档"><button className="btn btn-sm" onClick={() => pickFiles()}>追加文件</button></Row>
         <Row label="拆分" hint="在导出面板选择“自定义页范围”即可拆分导出"><span className="text-muted">{page ? `共 ${doc.pages.length} 页` : ''}</span></Row>
@@ -320,32 +320,41 @@ function CmdPalette({ close }: { close: () => void }) {
   const [q, setQ] = useState(''), [i, setI] = useState(0)
   const s = useStore.getState()
   const open = (sheet: NonNullable<ReturnType<typeof useStore.getState>['sheet']>) => () => s.set({ sheet })
-  const cmds: { l: string; h?: string; f: () => void }[] = [
-    { l: '导入文件…', h: '⌘O', f: () => pickFiles() }, { l: '导入文件夹…', f: () => pickFiles(true) },
-    { l: '识别当前页', f: () => void runOcr([s.cur]) }, { l: '识别全部页面', h: '⌘R', f: () => void runOcr(s.doc.pages.map((_, i) => i)) },
-    { l: '识别未处理页面', f: () => void runOcr(s.doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0)) },
-    ...(s.doc.pages.some((p) => p.status === 'error') ? [{ l: `重试失败页面（${s.doc.pages.filter((p) => p.status === 'error').length}）`, f: () => void runOcr(s.doc.pages.map((p, i) => p.status === 'error' ? i : -1).filter((i) => i >= 0)) }] : []),
-    { l: '导出…', h: '⌘E', f: open('export') }, { l: '查找替换…', h: '⌘F', f: open('find') },
-    { l: '视图：查看', h: '⌘1', f: () => s.set({ view: 'view' }) }, { l: '视图：校对', h: '⌘2', f: () => s.set({ view: 'proof' }) }, { l: '视图：对比', h: '⌘3', f: () => s.set({ view: 'compare' }) },
-    { l: '模型管理 / 离线包', f: open('models') }, { l: '基准与回归', f: open('bench') }, { l: '学习 · 词库 · 保护区', f: open('learn') },
-    { l: '隐私与网络日志', f: open('privacy') }, { l: '页面工具 · 脱敏', f: open('tools') }, { l: '设置', f: open('settings') },
-    { l: '撤销', h: '⌘Z', f: undo }, { l: '还原本页全部自动修正', f: () => { const p = s.doc.pages[s.cur]; if (p) revertAll(p.id) } },
-    { l: '切换显示空白符', f: () => saveSettings({ showWs: !s.settings.showWs }) },
-    { l: '切换精准 / 快速模式', f: () => saveSettings({ mode: s.settings.mode === 'precise' ? 'fast' : 'precise' }) },
-    { l: '预加载识别模型', f: () => void loadModels(idsForMode()).then(() => toast('模型已加载', 'ok')).catch((e) => toast(String(e.message), 'err')) },
-    ...(s.canResume ? [{ l: '恢复上次会话', f: () => void resume() }] : []),
-  ].filter((c) => !q || c.l.toLowerCase().includes(q.toLowerCase()))
-  const run = (k: number) => { const c = cmds[k]; if (c) { close(); setTimeout(c.f, 0) } }
+  const all: { l: string; h?: string; keywords?: string; f: () => void }[] = [
+    { l: '导入文件…', h: '⌘O', keywords: '打开 添加 pdf word 图片', f: () => pickFiles() }, { l: '导入文件夹…', keywords: '目录 批量 添加', f: () => pickFiles(true) },
+    { l: '识别当前页', keywords: 'OCR 扫描 本页', f: () => void runOcr([s.cur]) }, { l: '识别全部页面', h: '⌘R', keywords: 'OCR 扫描 全文', f: () => void runOcr(s.doc.pages.map((_, i) => i)) },
+    { l: '识别未处理页面', keywords: 'OCR 待处理', f: () => void runOcr(s.doc.pages.map((p, i) => (p.status !== 'done' ? i : -1)).filter((i) => i >= 0)) },
+    ...(s.doc.pages.some((p) => p.status === 'error') ? [{ l: `重试失败页面（${s.doc.pages.filter((p) => p.status === 'error').length}）`, keywords: 'OCR 错误 重新运行', f: () => void runOcr(s.doc.pages.map((p, i) => p.status === 'error' ? i : -1).filter((i) => i >= 0)) }] : []),
+    { l: '导出、转换与拆分…', h: '⌘E', keywords: 'PDF Word DOCX XLSX TXT Markdown', f: open('export') }, { l: '查找与替换…', h: '⌘F', keywords: '搜索 查找 文本', f: open('find') },
+    { l: '查看文档', h: '⌘1', keywords: '视图 PDF', f: () => s.set({ view: 'view' }) }, { l: '校对识别结果', h: '⌘2', keywords: '视图 文字', f: () => s.set({ view: 'proof' }) }, { l: '对比原图与结果', h: '⌘3', keywords: '视图', f: () => s.set({ view: 'compare' }) },
+    { l: '模型与离线包', keywords: '下载 引擎 精准', f: open('models') }, { l: '识别基准与回归', keywords: '性能 测试', f: open('bench') }, { l: '词库与识别学习', keywords: '字典 保护区', f: open('learn') },
+    { l: '隐私与网络日志', keywords: '安全', f: open('privacy') }, { l: '页面整理、裁切与脱敏', keywords: '旋转 删除 合并 页面', f: open('tools') }, { l: '偏好设置', keywords: '主题 快捷键 空格', f: open('settings') },
+    { l: '撤销上一步', h: '⌘Z', keywords: '恢复', f: undo }, { l: '还原本页自动修正', keywords: '撤回 OCR', f: () => { const p = s.doc.pages[s.cur]; if (p) revertAll(p.id) } },
+    { l: '切换空白符显示', keywords: '空格 格式', f: () => saveSettings({ showWs: !s.settings.showWs }) },
+    { l: '切换精准 / 快速识别', keywords: '模式 精度', f: () => saveSettings({ mode: s.settings.mode === 'precise' ? 'fast' : 'precise' }) },
+    { l: '预加载识别模型', keywords: '准备 离线', f: () => void loadModels(idsForMode()).then(() => toast('模型已加载', 'ok')).catch((e) => toast(String(e.message), 'err')) },
+    ...(s.canResume ? [{ l: '恢复上次会话', keywords: '项目 文档', f: () => void resume() }] : []),
+  ]
+  const query = q.trim().toLocaleLowerCase()
+  const cmds = all.filter((c) => !query || `${c.l} ${c.keywords ?? ''}`.toLocaleLowerCase().includes(query))
+  const fire = (c: typeof all[number]) => { try { localStorage.setItem('omnidoc.lastCommand', c.l) } catch { /* private mode */ } close(); setTimeout(c.f, 0) }
+  const run = (k: number) => { const c = cmds[k]; if (c) fire(c) }
   useEffect(() => setI(0), [q])
+  const quick = ['识别当前页', '导出、转换与拆分…', '查找与替换…'].map((label) => all.find((c) => c.l === label)).filter((c): c is typeof all[number] => !!c)
+  let last = ''
+  try { last = localStorage.getItem('omnidoc.lastCommand') ?? '' } catch { /* private mode */ }
   return (
-    <div className="fixed inset-0 z-50 flex justify-center pt-24 fade-in" style={{ background: 'rgba(1,4,9,.35)' }} onMouseDown={(e) => { if (e.target === e.currentTarget) close() }}>
-      <div className="sheet-in glass border border-line rounded-xl w-[560px] max-w-[92vw] self-start overflow-hidden" style={{ boxShadow: '0 12px 40px var(--c-shadow)' }}>
-        <input autoFocus className="w-full h-12 px-4 bg-transparent outline-none text-[15px] border-b border-line" placeholder="输入命令…" value={q} onChange={(e) => setQ(e.target.value)}
-          onKeyDown={(e) => { if (e.key === 'Escape') close(); else if (e.key === 'ArrowDown') { e.preventDefault(); setI((v) => Math.min(cmds.length - 1, v + 1)) } else if (e.key === 'ArrowUp') { e.preventDefault(); setI((v) => Math.max(0, v - 1)) } else if (e.key === 'Enter') run(i) }} />
-        <div className="max-h-[50vh] overflow-auto py-1">
-          {cmds.map((c, k) => <button key={c.l} className="w-full flex items-center justify-between px-4 h-8 text-left border-0 bg-transparent cursor-pointer" style={{ background: k === i ? 'var(--c-sel)' : 'transparent' }} onMouseEnter={() => setI(k)} onClick={() => run(k)}><span>{c.l}</span>{c.h && <span className="kbd">{c.h}</span>}</button>)}
-          {cmds.length === 0 && <div className="px-4 py-3 text-muted">无匹配命令</div>}
+    <div className="fixed inset-0 z-50 flex justify-center pt-16 fade-in" style={{ background: 'rgba(1,4,9,.35)' }} onMouseDown={(e) => { if (e.target === e.currentTarget) close() }}>
+      <div className="sheet-in glass border border-line rounded-xl w-[620px] max-w-[92vw] self-start overflow-hidden" style={{ boxShadow: '0 12px 40px var(--c-shadow)' }}>
+        <div className="flex items-center gap-2 px-3 border-b border-line"><Icon n="search" s={17} /><input autoFocus role="combobox" aria-expanded="true" aria-controls="command-list" aria-activedescendant={cmds[i] ? `command-${i}` : undefined} className="w-full h-12 bg-transparent outline-none text-[15px]" placeholder="你想做什么？搜索“识别、裁切、转换、主题…”" value={q} onChange={(e) => setQ(e.target.value)}
+          onKeyDown={(e) => { if (e.key === 'Escape') close(); else if (e.key === 'ArrowDown') { e.preventDefault(); setI((v) => Math.min(Math.max(0, cmds.length - 1), v + 1)) } else if (e.key === 'ArrowUp') { e.preventDefault(); setI((v) => Math.max(0, v - 1)) } else if (e.key === 'Enter') run(i) }} /></div>
+        {!query && <div className="px-3 py-2 border-b border-line"><div className="text-[10px] text-muted mb-1.5">常用操作</div><div className="grid grid-cols-3 gap-1.5">{quick.map((command) => <button key={command.l} className="command-quick" onClick={() => fire(command)}><Icon n={command.l.includes('识别') ? 'play' : command.l.includes('导出') ? 'download' : 'search'} s={14} /><span>{command.l}</span></button>)}</div></div>}
+        {last && !query && <div className="px-4 py-1.5 text-[10px] text-muted">最近使用：{last}</div>}
+        <div id="command-list" role="listbox" aria-label="可用命令" className="max-h-[48vh] overflow-auto py-1">
+          {cmds.map((c, k) => <button id={`command-${k}`} role="option" aria-selected={k === i} key={c.l} className="w-full flex items-center justify-between px-4 h-8 text-left border-0 bg-transparent cursor-pointer" style={{ background: k === i ? 'var(--c-sel)' : 'transparent' }} onMouseEnter={() => setI(k)} onClick={() => fire(c)}><span>{c.l}</span>{c.h && <span className="kbd">{c.h}</span>}</button>)}
+          {cmds.length === 0 && <div className="px-4 py-3 text-muted">没有匹配项。试试“OCR”“PDF”“主题”或“导出”。</div>}
         </div>
+        <div className="flex justify-end gap-2 px-3 py-1.5 border-t border-line text-[10px] text-muted"><span>↑↓ 选择</span><span>Enter 执行</span><span>Esc 关闭</span></div>
       </div>
     </div>
   )

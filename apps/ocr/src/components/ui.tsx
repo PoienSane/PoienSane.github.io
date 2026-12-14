@@ -7,6 +7,8 @@ const P: Record<string, string> = {
   up: 'M12 19V5M6 11l6-6 6 6', down: 'M12 5v14M6 13l6 6 6-6', shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z', check: 'M5 12l5 5 9-10',
   warn: 'M12 4l9 16H3zM12 10v4M12 17v.5', moon: 'M20 14A8 8 0 0110 4a8 8 0 1010 10z', layers: 'M12 3l9 5-9 5-9-5zM3 13l9 5 9-5', cmd: 'M9 9V6a3 3 0 10-3 3h12a3 3 0 10-3-3v12a3 3 0 103-3H6a3 3 0 103 3z',
   chart: 'M4 20V10M10 20V4M16 20v-8M22 20H2', spark: 'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3', lock: 'M6 11h12v9H6zM8 11V8a4 4 0 018 0v3',
+  folder: 'M3 6h7l2 2h9v11H3zM3 8h18', zoomIn: 'M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l5 5M11 7v6M8 10h6', zoomOut: 'M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l5 5M8 10h6',
+  pages: 'M7 3h12v15H7zM4 6v15h12M10 7h6M10 11h6M10 15h4', rotateLeft: 'M4 11a8 8 0 101-4M4 4v7h7',
   crop: 'M6 3v15h15M3 6h15v15', eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6z', edit: 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4',
   x: 'M6 6l12 12M18 6L6 18', box: 'M4 7l8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4M12 11v10', undo: 'M9 14L4 9l5-5M4 9h10a6 6 0 010 12h-3', sun: 'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5',
 }

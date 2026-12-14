@@ -6,6 +6,8 @@ import { virtualWindow } from '../src/core/virtualWindow'
 import { splitDictText } from '../src/core/dictParser'
 import { isMathLine, lineToLatex, toLatex } from '../src/core/math'
 import { monotonicProgress } from '../src/core/progress'
+import { laplacianVariance } from '../src/core/preprocess'
+import { smartCropBounds } from '../src/core/crop'
 import type { Page } from '../src/core/types'
 
 const page = (id: string, status: Page['status'] = 'done', flags: string[] = [], issueCount = 0): Page => ({
@@ -53,6 +55,10 @@ test('virtual page window stays bounded and preserves total scroll geometry', ()
 test('math OCR formatting preserves TeX, converts common glyphs and flags equations', () => {
   assert.equal(toLatex('v = 1.2 × 10³ kg/m³'), 'v=1.2 \\times 10^{3} kg/m^{3}')
   assert.equal(toLatex('F ≤ 5 N'), 'F \\le 5 N')
+  assert.equal(toLatex('x=1/2'), 'x=\\dfrac{1}{2}')
+  assert.equal(toLatex('a/b'), '\\dfrac{a}{b}')
+  assert.equal(toLatex('\\frac{a+b}{c}'), '\\dfrac{a+b}{c}')
+  assert.equal(toLatex('α₁+β²→γ'), '\\alpha _{1}+\\beta ^{2}\\rightarrow \\gamma')
   assert.equal(toLatex('√(a+b)'), '\\sqrt{a+b}')
   assert.equal(toLatex('√x'), '\\sqrt{x}')
   assert.equal(toLatex('\\mathrm{kg}\\times a'), '\\mathrm{kg}\\times a')
@@ -61,6 +67,30 @@ test('math OCR formatting preserves TeX, converts common glyphs and flags equati
   assert.equal(lineToLatex(mathLine), '$F=ma$')
   const italicVariable = { ...mathLine, italic: true, chars: [{ ...mathLine.chars[0], text: 'a' }] }
   assert.equal(lineToLatex(italicVariable), '$a$')
+})
+
+test('smart crop trims a document margin but leaves a blank or full-bleed page intact', () => {
+  const w = 240, h = 300
+  const make = () => new Uint8ClampedArray(w * h * 4).fill(255)
+  const page = make()
+  for (let y = 55; y < 245; y++) for (let x = 42; x < 198; x++) { const i = (y * w + x) * 4; page[i] = page[i + 1] = page[i + 2] = 20 }
+  const box = smartCropBounds({ w, h, data: page })
+  assert(box[0] > 0 && box[1] > 0 && box[2] < w && box[3] < h)
+  assert(box[0] <= 42 && box[1] <= 55 && box[2] >= 198 && box[3] >= 245)
+  assert.deepEqual(smartCropBounds({ w, h, data: make() }), [0, 0, w, h])
+})
+
+test('blur detector distinguishes sharp strokes from softened strokes and ignores blank scans', () => {
+  const w = 64, h = 64, sharp = new Uint8Array(w * h).fill(255)
+  for (let y = 10; y < 54; y++) sharp[y * w + 31] = sharp[y * w + 32] = 0
+  const soft = new Uint8Array(sharp.length)
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    let sum = 0, n = 0
+    for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) { const yy = y + dy, xx = x + dx; if (yy >= 0 && yy < h && xx >= 0 && xx < w) { sum += sharp[yy * w + xx]; n++ } }
+    soft[y * w + x] = Math.round(sum / n)
+  }
+  assert(laplacianVariance(sharp, w, h) > laplacianVariance(soft, w, h))
+  assert.equal(laplacianVariance(new Uint8Array(w * h).fill(255), w, h), 0)
 })
 
 test('download byte progress never regresses across mirror retries', () => {

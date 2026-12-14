@@ -83,6 +83,33 @@ input[type="range"] { accent-color: var(--c-accent); }
   .ocr-shell { grid-template-columns: 190px minmax(0, 1fr) !important; }
   .ocr-shell > aside[aria-label="检查器"] { display: none; }
 }
+/* Compact Acrobat-style document tool strip and continuous-page reader */
+.command-quick { display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0; height: 30px; padding: 0 7px; border: 1px solid var(--c-border); border-radius: 5px; background: var(--c-subtle); color: var(--c-fg); font-size: 11px; cursor: pointer; }
+.command-quick:hover { background: var(--c-sel); border-color: var(--c-accent); }
+.document-toolbar { display: flex; align-items: center; gap: 4px; min-height: 38px; padding: 3px 8px; overflow-x: auto; flex: none; border-bottom: 1px solid var(--c-border); background: var(--c-canvas); scrollbar-width: none; }
+.document-toolbar::-webkit-scrollbar { display: none; }
+.document-toolbar-group { display: flex; align-items: center; gap: 2px; flex: none; }
+.document-toolbar-divider { width: 1px; height: 20px; margin: 0 3px; background: var(--c-border); flex: none; }
+.document-kind { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 5px; background: var(--c-sel); color: var(--c-accent); font-size: 9px; font-weight: 700; }
+.document-page-count, .doc-zoom { min-width: 44px; text-align: center; color: var(--c-muted); font: 11px var(--font-mono); }
+.doc-tool { display: inline-grid; place-items: center; width: 28px; height: 28px; flex: none; border: 1px solid transparent; border-radius: 5px; color: var(--c-fg); background: transparent; cursor: pointer; }
+.doc-tool:hover:not(:disabled), .doc-tool[aria-pressed="true"] { border-color: var(--c-border); background: var(--c-sel); color: var(--c-accent); }
+.doc-tool:disabled { opacity: .35; cursor: not-allowed; }
+.continuous-document { scroll-behavior: smooth; scroll-padding-top: 8px; padding: 8px 10px 48px; background: var(--c-subtle); }
+.continuous-page { position: relative; width: 100%; min-height: 320px; padding: 0 0 10px; margin: 0 auto 10px; border-bottom: 1px solid var(--c-border); }
+.continuous-page-label { display: flex; justify-content: space-between; padding: 2px 6px 4px; color: var(--c-muted); font-size: 10px; }
+
+/* VS Code-like source tree: nested paths and page branches */
+.source-explorer { border-bottom: 1px solid var(--c-border); overflow-y: auto; }
+.tree-disclosure { width: 18px; height: 24px; flex: none; border: 0; background: transparent; color: var(--c-muted); cursor: pointer; font-size: 15px; line-height: 1; }
+.tree-row, .tree-page { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; height: 25px; padding-right: 8px; border: 0; border-radius: 4px; text-align: left; background: transparent; color: var(--c-fg); cursor: pointer; font-size: 11px; }
+.tree-row:hover, .tree-page:hover, .tree-current { background: var(--c-sel); }
+.tree-glyph { width: 15px; flex: none; color: var(--c-accent); text-align: center; font-size: 11px; font-weight: 700; }
+.tree-page { width: 100%; height: 23px; color: var(--c-muted); font-size: 10px; }
+.tree-branch { margin-left: 10px; border-left: 1px solid var(--c-border); }
+.tree-action { display: inline-grid; width: 22px; height: 22px; place-items: center; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--c-muted); cursor: pointer; }
+.tree-action:hover { border-color: var(--c-border); background: var(--c-sel); color: var(--c-fg); }
+
 @media (max-width: 680px) {
   .ocr-shell { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: 48px minmax(0, 1fr) 22px !important; }
   .ocr-shell > aside[aria-label="检查器"] { display: none; }
