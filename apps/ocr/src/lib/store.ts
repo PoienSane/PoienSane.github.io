@@ -13,6 +13,8 @@ import { loadLexicon } from '../core/lexicon'
 import { rotate90 } from '../core/img'
 import type { AnnotationStroke, Block, Box, Char, Doc, Line, Page } from '../core/types'
 import { allLines, lineText } from '../core/types'
+import { eraseAnnotationsAlongPath } from '../core/annotations'
+import type { AnnotationPoint } from '../core/annotations'
 import { CATALOG, getModelBytes, isCached, NetEntry, PACKS } from './models'
 import { ocrClient } from './ocrClient'
 import { Golden, evalGolden, runBench, BenchResult, Metrics } from './bench'
@@ -120,17 +122,67 @@ export function buildRun(patch?: ArmPatch): RunOpts {
 
 /* ---------------- 页面工具函数 ---------------- */
 export const curPage = (): Page | undefined => S().doc.pages[S().cur]
-export function addAnnotation(pageId: string, stroke: AnnotationStroke) {
-  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: [...(page.annotations ?? []), stroke] } : page)
+const annotationUndo = new Map<string, AnnotationStroke[][]>()
+const annotationRedo = new Map<string, AnnotationStroke[][]>()
+const sameStrokes = (a: AnnotationStroke[], b: AnnotationStroke[]) => a.length === b.length && a.every((stroke, i) => stroke === b[i])
+function rememberAnnotation(pageId: string, before: AnnotationStroke[]) {
+  const history = annotationUndo.get(pageId) ?? []
+  history.push(before)
+  if (history.length > 50) history.shift()
+  annotationUndo.set(pageId, history)
+  annotationRedo.delete(pageId)
+}
+function commitAnnotations(pageId: string, next: AnnotationStroke[]) {
+  const current = S().doc.pages.find((page) => page.id === pageId)
+  if (!current) return false
+  const before = current.annotations ?? []
+  if (sameStrokes(before, next)) return false
+  rememberAnnotation(pageId, before)
+  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: next } : page)
   upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+  return true
+}
+export function addAnnotation(pageId: string, stroke: AnnotationStroke) {
+  const current = S().doc.pages.find((page) => page.id === pageId)
+  if (current) commitAnnotations(pageId, [...(current.annotations ?? []), stroke])
+}
+export function eraseAnnotation(pageId: string, path: AnnotationPoint[], radius: number) {
+  const current = S().doc.pages.find((page) => page.id === pageId)
+  if (current) commitAnnotations(pageId, eraseAnnotationsAlongPath(current.annotations ?? [], path, radius))
+}
+export function canUndoAnnotation(pageId: string) {
+  const current = S().doc.pages.find((page) => page.id === pageId)
+  return (annotationUndo.get(pageId)?.length ?? 0) > 0 || (current?.annotations?.length ?? 0) > 0
+}
+export function canRedoAnnotation(pageId: string) {
+  return (annotationRedo.get(pageId)?.length ?? 0) > 0
 }
 export function undoAnnotation(pageId: string) {
-  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: (page.annotations ?? []).slice(0, -1) } : page)
+  const current = S().doc.pages.find((page) => page.id === pageId)
+  if (!current) return
+  const history = annotationUndo.get(pageId) ?? []
+  const next = history.pop() ?? (current.annotations ?? []).slice(0, -1)
+  if (history.length) annotationUndo.set(pageId, history); else annotationUndo.delete(pageId)
+  const redo = annotationRedo.get(pageId) ?? []
+  redo.push(current.annotations ?? [])
+  annotationRedo.set(pageId, redo)
+  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: next } : page)
+  upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+}
+export function redoAnnotation(pageId: string) {
+  const current = S().doc.pages.find((page) => page.id === pageId)
+  const history = annotationRedo.get(pageId) ?? []
+  const next = history.pop()
+  if (!current || !next) return
+  if (history.length) annotationRedo.set(pageId, history); else annotationRedo.delete(pageId)
+  const undo = annotationUndo.get(pageId) ?? []
+  undo.push(current.annotations ?? [])
+  annotationUndo.set(pageId, undo)
+  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: next } : page)
   upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
 }
 export function clearAnnotations(pageId: string) {
-  const pages = S().doc.pages.map((page) => page.id === pageId ? { ...page, annotations: [] } : page)
-  upd({ doc: { ...S().doc, pages } }); bump(); void persistSoon()
+  commitAnnotations(pageId, [])
 }
 export function toggleBookmark(index: number) {
   const current = S().doc.pages[index]
