@@ -3,7 +3,7 @@ import { charRisk } from '../core/post'
 import type { Block, Char, Line, Page } from '../core/types'
 import { allLines, lineText } from '../core/types'
 import { ensurePreview, pageAssets } from '../lib/sources'
-import { addAnnotation, addUserWord, autoCropPage, chooseAlt, confirmChar, editLineText, findLine, persist, revertFix, rotatePage, saveSettings, toast, toggleBookmark, undoAnnotation, useStore } from '../lib/store'
+import { addAnnotation, addUserWord, autoCropPage, canRedoAnnotation, canUndoAnnotation, chooseAlt, clearAnnotations, confirmChar, editLineText, eraseAnnotation, findLine, persist, redoAnnotation, revertFix, rotatePage, saveSettings, toast, toggleBookmark, undoAnnotation, useStore } from '../lib/store'
 import { Icon, Tag } from './ui'
 
 /* ---------------- 工具 ---------------- */
@@ -45,7 +45,7 @@ function squiggle(x0: number, x1: number, y: number, a: number, step: number) {
 }
 
 /* ---------------- 页面画布 ---------------- */
-function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false, continuous = false, annotationMode = null, annotationColor = '#e11d48' }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean; heatmap?: boolean; continuous?: boolean; annotationMode?: 'pen' | 'highlighter' | null; annotationColor?: string }) {
+function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false, continuous = false, annotationMode = null, annotationColor = '#e11d48', penSize = 4, eraserSize = 28 }: { page: Page; url: string | null; z: number; focus?: { lineId?: string; ci?: number }; showBoxes: boolean; textOnly?: boolean; heatmap?: boolean; continuous?: boolean; annotationMode?: 'pen' | 'highlighter' | 'eraser' | null; annotationColor?: string; penSize?: number; eraserSize?: number }) {
   const box = useRef<HTMLDivElement>(null)
   const [cw, setCw] = useState(600)
   useLayoutEffect(() => {
@@ -65,6 +65,7 @@ function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false,
   }, [focus?.lineId, s]) // eslint-disable-line react-hooks/exhaustive-deps
   const W = page.width, H = page.height
   const [draftStroke, setDraftStroke] = useState<[number, number][]>([])
+  const [eraserPoint, setEraserPoint] = useState<[number, number] | null>(null)
   const draftRef = useRef<[number, number][]>([])
   const pointAt = (event: React.PointerEvent<SVGSVGElement>): [number, number] => {
     const rect = event.currentTarget.getBoundingClientRect()
@@ -74,9 +75,16 @@ function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false,
     if (!draftRef.current.length) return
     const points = draftRef.current
     draftRef.current = []; setDraftStroke([])
-    const highlighter = annotationMode === 'highlighter'
-    const width = highlighter ? Math.max(14, W / 90) : Math.max(2.5, W / 550)
-    addAnnotation(page.id, { points, color: annotationColor, width, ...(highlighter ? { opacity: 0.28 } : {}) })
+    if (annotationMode === 'eraser') eraseAnnotation(page.id, points, eraserSize / 2)
+    else if (annotationMode) {
+      const highlighter = annotationMode === 'highlighter'
+      const width = highlighter ? Math.max(12, penSize * 3) : penSize
+      addAnnotation(page.id, { points, color: annotationColor, width, ...(highlighter ? { opacity: 0.3 } : {}) })
+    }
+    try { event.currentTarget.releasePointerCapture(event.pointerId) } catch { /* pointer 已释放 */ }
+  }
+  const cancelStroke = (event: React.PointerEvent<SVGSVGElement>) => {
+    draftRef.current = []; setDraftStroke([])
     try { event.currentTarget.releasePointerCapture(event.pointerId) } catch { /* pointer 已释放 */ }
   }
   return (
@@ -103,12 +111,28 @@ function PageCanvas({ page, url, z, focus, showBoxes, textOnly, heatmap = false,
           })}
         </svg>
         {((page.annotations?.length ?? 0) > 0 || annotationMode) && <svg className="absolute inset-0 z-10" width={W * s} height={H * s} viewBox={`0 0 ${W} ${H}`} aria-label="页面批注画布"
-          style={{ pointerEvents: annotationMode ? 'all' : 'none', touchAction: 'none', cursor: annotationMode ? 'crosshair' : 'default' }}
-          onPointerDown={(event) => { if (!annotationMode) return; event.preventDefault(); event.currentTarget.setPointerCapture(event.pointerId); const point = pointAt(event); draftRef.current = [point]; setDraftStroke([point]) }}
-          onPointerMove={(event) => { if (!annotationMode || !draftRef.current.length) return; const point = pointAt(event); const prev = draftRef.current[draftRef.current.length - 1]; if (Math.hypot(point[0] - prev[0], point[1] - prev[1]) < 1.5) return; draftRef.current = [...draftRef.current, point]; setDraftStroke(draftRef.current) }}
-          onPointerUp={finishStroke} onPointerCancel={finishStroke}>
-          {(page.annotations ?? []).map((stroke, index) => <polyline key={`annotation-${index}`} points={stroke.points.map(([x, y]) => `${x},${y}`).join(' ')} fill="none" stroke={stroke.color} strokeWidth={stroke.width} strokeOpacity={stroke.opacity ?? 1} strokeLinecap="round" strokeLinejoin="round" vectorEffect="none" />)}
-          {draftStroke.length > 0 && <polyline points={draftStroke.map(([x, y]) => `${x},${y}`).join(' ')} fill="none" stroke={annotationColor} strokeWidth={annotationMode === 'highlighter' ? Math.max(14, W / 90) : Math.max(2.5, W / 550)} strokeOpacity={annotationMode === 'highlighter' ? 0.28 : 1} strokeLinecap="round" strokeLinejoin="round" />}
+          style={{ pointerEvents: annotationMode ? 'all' : 'none', touchAction: annotationMode ? 'none' : 'auto', cursor: annotationMode === 'eraser' ? 'none' : annotationMode ? 'crosshair' : 'default' }}
+          onPointerDown={(event) => { if (!annotationMode) return; event.preventDefault(); event.currentTarget.setPointerCapture(event.pointerId); const point = pointAt(event); draftRef.current = [point]; setDraftStroke([point]); if (annotationMode === 'eraser') setEraserPoint(point) }}
+          onPointerMove={(event) => {
+            if (!annotationMode) return
+            const point = pointAt(event)
+            if (!draftRef.current.length) { if (annotationMode === 'eraser') setEraserPoint(point); return }
+            const prev = draftRef.current[draftRef.current.length - 1]
+            if (Math.hypot(point[0] - prev[0], point[1] - prev[1]) < 1.5) return
+            draftRef.current = [...draftRef.current, point]; setDraftStroke(draftRef.current)
+            if (annotationMode === 'eraser') setEraserPoint(point)
+          }}
+          onPointerLeave={() => { if (!draftRef.current.length) setEraserPoint(null) }}
+          onPointerUp={finishStroke} onPointerCancel={cancelStroke}>
+          {(page.annotations ?? []).map((stroke, index) => <g key={`annotation-${index}`} pointerEvents="none">
+            <polyline points={stroke.points.map(([x, y]) => `${x},${y}`).join(' ')} fill="none" stroke={stroke.color} strokeWidth={stroke.width} strokeOpacity={stroke.opacity ?? 1} strokeLinecap="round" strokeLinejoin="round" vectorEffect="none" />
+            {stroke.points.length === 1 && <circle cx={stroke.points[0][0]} cy={stroke.points[0][1]} r={stroke.width / 2} fill={stroke.color} fillOpacity={stroke.opacity ?? 1} />}
+          </g>)}
+          {draftStroke.length > 0 && annotationMode !== 'eraser' && <g pointerEvents="none">
+            <polyline points={draftStroke.map(([x, y]) => `${x},${y}`).join(' ')} fill="none" stroke={annotationColor} strokeWidth={annotationMode === 'highlighter' ? Math.max(12, penSize * 3) : penSize} strokeOpacity={annotationMode === 'highlighter' ? 0.3 : 1} strokeLinecap="round" strokeLinejoin="round" />
+            {draftStroke.length === 1 && <circle cx={draftStroke[0][0]} cy={draftStroke[0][1]} r={(annotationMode === 'highlighter' ? Math.max(12, penSize * 3) : penSize) / 2} fill={annotationColor} fillOpacity={annotationMode === 'highlighter' ? 0.3 : 1} />}
+          </g>}
+          {annotationMode === 'eraser' && eraserPoint && <circle cx={eraserPoint[0]} cy={eraserPoint[1]} r={eraserSize / 2} fill="rgba(255,255,255,.62)" stroke="var(--c-danger)" strokeWidth={Math.max(1, 1.5 / s)} strokeDasharray={`${3 / s} ${2 / s}`} pointerEvents="none" />}
         </svg>}
       </div>
     </div>
@@ -250,7 +274,7 @@ function CompareView({ page }: { page: Page }) {
   )
 }
 
-function ContinuousPage({ page, index, zoom, boxes, heatmap, annotationMode, annotationColor, onVisible, register }: { page: Page; index: number; zoom: number; boxes: boolean; heatmap: boolean; annotationMode: 'pen' | 'highlighter' | null; annotationColor: string; onVisible: (index: number) => void; register: (id: string, el: HTMLDivElement | null) => void }) {
+function ContinuousPage({ page, index, zoom, boxes, heatmap, annotationMode, annotationColor, penSize, eraserSize, onVisible, register }: { page: Page; index: number; zoom: number; boxes: boolean; heatmap: boolean; annotationMode: 'pen' | 'highlighter' | 'eraser' | null; annotationColor: string; penSize: number; eraserSize: number; onVisible: (index: number) => void; register: (id: string, el: HTMLDivElement | null) => void }) {
   const ref = useRef<HTMLDivElement>(null)
   const [near, setNear] = useState(false)
   const url = usePageUrl(near ? page : undefined)
@@ -268,29 +292,32 @@ function ContinuousPage({ page, index, zoom, boxes, heatmap, annotationMode, ann
   }, [index, onVisible])
   return <div ref={(el) => { ref.current = el; register(page.id, el) }} className="continuous-page" style={{ aspectRatio: near ? undefined : `${page.width} / ${page.height}`, minHeight: near ? undefined : 320 }}>
     <div className="continuous-page-label"><span>第 {page.srcIndex + 1} 页</span><span>{page.status === 'done' ? (page.source === 'textlayer' ? '文字层' : '已识别') : page.status === 'error' ? '识别失败' : '待识别'}</span></div>
-    {near ? <PageCanvas page={page} url={url} z={zoom} showBoxes={boxes} heatmap={heatmap} continuous annotationMode={annotationMode} annotationColor={annotationColor} /> : <div className="h-full grid place-items-center text-muted text-xs">滚动以载入预览…</div>}
+    {near ? <PageCanvas page={page} url={url} z={zoom} showBoxes={boxes} heatmap={heatmap} continuous annotationMode={annotationMode} annotationColor={annotationColor} penSize={penSize} eraserSize={eraserSize} /> : <div className="h-full grid place-items-center text-muted text-xs">滚动以载入预览…</div>}
   </div>
 }
 
-function DocumentToolbar({ fileKind, pageNumber, pageCount, zoom, setZoom, boxes, setBoxes, heatmap, setHeatmap, continuous, setContinuous, spread, setSpread, onNavigate, onGoTo, annotationMode, setAnnotationMode, annotationColor, setAnnotationColor, annotationCount, fitScale, bookmarked, onToggleBookmark, onUndoAnnotation, onSave }: {
+function DocumentToolbar({ fileKind, pageNumber, pageCount, zoom, setZoom, boxes, setBoxes, heatmap, setHeatmap, continuous, setContinuous, spread, setSpread, onNavigate, onGoTo, annotationMode, setAnnotationMode, annotationColor, setAnnotationColor, penSize, setPenSize, eraserSize, setEraserSize, annotationCount, canUndo, canRedo, fitScale, bookmarked, onToggleBookmark, onUndoAnnotation, onRedoAnnotation, onClearAnnotations, onSave }: {
   fileKind: string; pageNumber: number; pageCount: number; zoom: number; setZoom: (v: (value: number) => number) => void
   boxes: boolean; setBoxes: (v: boolean) => void; heatmap: boolean; setHeatmap: (v: boolean) => void
   continuous: boolean; setContinuous: (v: boolean) => void; spread: boolean; setSpread: (v: boolean) => void; onNavigate: (delta: number) => void; onGoTo: (page: number) => void
-  annotationMode: 'pen' | 'highlighter' | null; setAnnotationMode: (v: 'pen' | 'highlighter' | null) => void
-  annotationColor: string; setAnnotationColor: (v: string) => void; annotationCount: number; fitScale: number
-  bookmarked: boolean; onToggleBookmark: () => void; onUndoAnnotation: () => void; onSave: () => void
+  annotationMode: 'pen' | 'highlighter' | 'eraser' | null; setAnnotationMode: (v: 'pen' | 'highlighter' | 'eraser' | null) => void
+  annotationColor: string; setAnnotationColor: (v: string) => void; penSize: number; setPenSize: (v: number) => void; eraserSize: number; setEraserSize: (v: number) => void
+  annotationCount: number; canUndo: boolean; canRedo: boolean; fitScale: number
+  bookmarked: boolean; onToggleBookmark: () => void; onUndoAnnotation: () => void; onRedoAnnotation: () => void; onClearAnnotations: () => void; onSave: () => void
 }) {
   const set = useStore((s) => s.set)
   const [jumpValue, setJumpValue] = useState(String(pageNumber))
   useEffect(() => setJumpValue(String(pageNumber)), [pageNumber])
   const goToInput = () => { const value = Number(jumpValue); if (Number.isInteger(value) && value >= 1 && value <= pageCount) onGoTo(value); else setJumpValue(String(pageNumber)) }
-  const action = (title: string, icon: string, fn: () => void, pressed?: boolean, disabled = false) => <button key={title} className="doc-tool" title={title} aria-label={title} aria-pressed={pressed} disabled={disabled} onClick={fn}><Icon n={icon} s={15} /></button>
+  const action = (title: string, icon: string, fn: () => void, pressed?: boolean, disabled = false) => <button key={title} type="button" className="doc-tool" title={title} aria-label={title} aria-pressed={pressed} disabled={disabled} onClick={fn}><Icon n={icon} s={15} /></button>
+  const chooseTool = (tool: 'pen' | 'highlighter' | 'eraser') => setAnnotationMode(annotationMode === tool ? null : tool)
+  const activeSize = annotationMode === 'eraser' ? eraserSize : penSize
   return <div className="document-toolbar" role="toolbar" aria-label="文档工具">
-    <div className="document-toolbar-group"><span className="document-kind">{fileKind === 'pdf' ? 'PDF' : fileKind === 'docx' ? 'DOC' : 'IMG'}</span><button className="doc-tool" title="上一页" aria-label="上一页" onClick={() => onNavigate(-1)}>‹</button><input className="doc-page-input" aria-label="跳转页码" title="输入页码并按 Enter 跳转" type="number" min={1} max={pageCount} value={jumpValue} onChange={(event) => setJumpValue(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') goToInput() }} onBlur={goToInput} /><span className="document-page-count">/ {pageCount}</span><button className="doc-tool" title="下一页" aria-label="下一页" onClick={() => onNavigate(1)}>›</button>{action(bookmarked ? '移除书签' : '添加书签', 'bookmark', onToggleBookmark, bookmarked)}</div>
+    <div className="document-toolbar-group"><span className="document-kind">{fileKind === 'pdf' ? 'PDF' : fileKind === 'docx' ? 'DOC' : 'IMG'}</span><button type="button" className="doc-tool" title="上一页" aria-label="上一页" onClick={() => onNavigate(-1)}>‹</button><input className="doc-page-input" aria-label="跳转页码" title="输入页码并按 Enter 跳转" type="number" min={1} max={pageCount} value={jumpValue} onChange={(event) => setJumpValue(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter') goToInput() }} onBlur={goToInput} /><span className="document-page-count">/ {pageCount}</span><button type="button" className="doc-tool" title="下一页" aria-label="下一页" onClick={() => onNavigate(1)}>›</button>{action(bookmarked ? '移除书签' : '添加书签', 'bookmark', onToggleBookmark, bookmarked)}</div>
     <span className="document-toolbar-divider" />
     <div className="document-toolbar-group">
       {action('缩小', 'zoomOut', () => setZoom((v) => Math.max(0.1, v / 1.2)))}
-      <button className="doc-tool doc-zoom" title="缩放百分比按原始页面像素计算；点击切换 100% 原始尺寸 / 适合页面" onClick={() => setZoom(() => Math.abs(fitScale * zoom - 1) < 0.04 ? 1 : 1 / fitScale)}>{Math.round(fitScale * zoom * 100)}%</button>
+      <button type="button" className="doc-tool doc-zoom" title="缩放百分比按原始页面像素计算；点击切换 100% 原始尺寸 / 适合页面" onClick={() => setZoom(() => Math.abs(fitScale * zoom - 1) < 0.04 ? 1 : 1 / fitScale)}>{Math.round(fitScale * zoom * 100)}%</button>
       {action('放大', 'zoomIn', () => setZoom((v) => Math.min(20, v * 1.2)))}
       {action(spread ? '关闭双页并排' : '双页并排阅读', 'pages', () => { setSpread(!spread); if (!continuous) setContinuous(true) }, spread)}
       {action(continuous ? '关闭连续滚动' : '连续滚动', 'pages', () => setContinuous(!continuous), continuous)}
@@ -303,18 +330,23 @@ function DocumentToolbar({ fileKind, pageNumber, pageCount, zoom, setZoom, boxes
       {action(heatmap ? '关闭置信度热力图' : '置信度热力图', 'eye', () => setHeatmap(!heatmap), heatmap)}
     </div>
     <span className="document-toolbar-divider" />
-    <div className="document-toolbar-group document-annotation-tools" aria-label="画板批注">
-      {action(annotationMode === 'pen' ? '退出画笔' : '画笔批注', 'edit', () => setAnnotationMode(annotationMode === 'pen' ? null : 'pen'), annotationMode === 'pen')}
-      {action(annotationMode === 'highlighter' ? '退出荧光笔' : '荧光笔批注', 'highlighter', () => setAnnotationMode(annotationMode === 'highlighter' ? null : 'highlighter'), annotationMode === 'highlighter')}
-      <label className="doc-color" title="批注颜色"><span className="sr-only">批注颜色</span><input type="color" value={annotationColor} onChange={(event) => setAnnotationColor(event.target.value)} aria-label="批注颜色" /></label>
-      {action(`撤销当前页最后一笔（${annotationCount}）`, 'undo', onUndoAnnotation, false, annotationCount === 0)}
+    <div className="document-toolbar-group document-annotation-tools" role="group" aria-label="画笔和批注">
+      {action(annotationMode === 'pen' ? '退出画笔' : '画笔', 'edit', () => chooseTool('pen'), annotationMode === 'pen')}
+      {action(annotationMode === 'highlighter' ? '退出荧光笔' : '荧光笔', 'highlighter', () => chooseTool('highlighter'), annotationMode === 'highlighter')}
+      {action(annotationMode === 'eraser' ? '退出橡皮擦' : '橡皮擦：擦除笔迹经过的部分', 'eraser', () => chooseTool('eraser'), annotationMode === 'eraser')}
+      {annotationMode !== 'eraser' && <label className="doc-color" title="笔迹颜色"><span className="sr-only">笔迹颜色</span><input type="color" value={annotationColor} onChange={(event) => setAnnotationColor(event.target.value)} aria-label="笔迹颜色" /></label>}
+      {annotationMode && <label className="doc-brush" title={annotationMode === 'eraser' ? '橡皮擦直径' : '笔迹宽度'}><span>{annotationMode === 'eraser' ? '橡皮' : '笔宽'} {annotationMode === 'highlighter' ? Math.max(12, penSize * 3) : activeSize}px</span><input aria-label={annotationMode === 'eraser' ? '橡皮擦大小' : '画笔大小'} type="range" min={annotationMode === 'eraser' ? 8 : 1} max={annotationMode === 'eraser' ? 64 : 24} step={1} value={activeSize} onChange={(event) => annotationMode === 'eraser' ? setEraserSize(Number(event.target.value)) : setPenSize(Number(event.target.value))} /></label>}
+      <span className="annotation-count" title="当前页保留的笔迹段数">{annotationCount}</span>
+      {action('撤销批注操作', 'undo', onUndoAnnotation, false, !canUndo)}
+      {action('重做批注操作', 'redo', onRedoAnnotation, false, !canRedo)}
+      {action('清空本页批注', 'trash', onClearAnnotations, false, annotationCount === 0)}
     </div>
     <span className="document-toolbar-divider" />
     <div className="document-toolbar-group document-toolbar-end">
       {action('查找与替换', 'search', () => set({ sheet: 'find' }))}
       {action('页面整理 / 脱敏', 'edit', () => set({ sheet: 'tools' }))}
       {action('导出、转换与拆分', 'download', () => set({ sheet: 'export' }))}
-      <button className="btn btn-sm doc-save" title="保存工作区至此浏览器；导出 PDF 可将批注写入文件" onClick={onSave}><Icon n="save" s={14} />保存</button>
+      <button type="button" className="btn btn-sm doc-save" title="保存工作区至此浏览器；导出 PDF 可将批注写入文件" onClick={onSave}><Icon n="save" s={14} />保存</button>
       {action('更多命令', 'cmd', () => set({ sheet: 'cmd' }))}
     </div>
   </div>
@@ -331,8 +363,10 @@ export function Viewer() {
   const [heatmap, setHeatmap] = useState(false)
   const [continuous, setContinuous] = useState(true)
   const [spread, setSpread] = useState(false)
-  const [annotationMode, setAnnotationMode] = useState<'pen' | 'highlighter' | null>(null)
+  const [annotationMode, setAnnotationMode] = useState<'pen' | 'highlighter' | 'eraser' | null>(null)
   const [annotationColor, setAnnotationColor] = useState('#e11d48')
+  const [penSize, setPenSize] = useState(4)
+  const [eraserSize, setEraserSize] = useState(28)
   const viewerRef = useRef<HTMLDivElement>(null)
   const [viewerWidth, setViewerWidth] = useState(900)
   useLayoutEffect(() => {
@@ -365,10 +399,19 @@ export function Viewer() {
   if (view === 'proof') return <ProofView page={page} />
   if (view === 'compare') return <CompareView page={page} />
   return <div ref={viewerRef} className="h-full flex flex-col min-h-0 relative">
-    <DocumentToolbar fileKind={doc.sources.find((source) => source.id === currentPage.srcId)?.kind ?? 'image'} pageNumber={pageInSource + 1} pageCount={pages.length} zoom={z} setZoom={setZ} boxes={boxes} setBoxes={setBoxes} heatmap={heatmap} setHeatmap={setHeatmap} continuous={continuous} setContinuous={setContinuous} spread={spread} setSpread={setSpread} onNavigate={navigate} onGoTo={goTo} annotationMode={annotationMode} setAnnotationMode={setAnnotationMode} annotationColor={annotationColor} setAnnotationColor={setAnnotationColor} annotationCount={currentPage.annotations?.length ?? 0} fitScale={fitScale} bookmarked={!!currentPage.bookmarked} onToggleBookmark={() => toggleBookmark(cur)} onUndoAnnotation={() => undoAnnotation(currentPage.id)} onSave={async () => { const saved = await persist(); toast(saved ? '已保存到此浏览器；导出 PDF 可将批注写入文件' : '保存失败：浏览器存储空间不足或不可用', saved ? 'ok' : 'err') }} />
+    <DocumentToolbar
+      fileKind={doc.sources.find((source) => source.id === currentPage.srcId)?.kind ?? 'image'} pageNumber={pageInSource + 1} pageCount={pages.length}
+      zoom={z} setZoom={setZ} boxes={boxes} setBoxes={setBoxes} heatmap={heatmap} setHeatmap={setHeatmap}
+      continuous={continuous} setContinuous={setContinuous} spread={spread} setSpread={setSpread} onNavigate={navigate} onGoTo={goTo}
+      annotationMode={annotationMode} setAnnotationMode={setAnnotationMode} annotationColor={annotationColor} setAnnotationColor={setAnnotationColor}
+      penSize={penSize} setPenSize={setPenSize} eraserSize={eraserSize} setEraserSize={setEraserSize} annotationCount={currentPage.annotations?.length ?? 0}
+      canUndo={canUndoAnnotation(currentPage.id)} canRedo={canRedoAnnotation(currentPage.id)} fitScale={fitScale} bookmarked={!!currentPage.bookmarked}
+      onToggleBookmark={() => toggleBookmark(cur)} onUndoAnnotation={() => undoAnnotation(currentPage.id)} onRedoAnnotation={() => redoAnnotation(currentPage.id)}
+      onClearAnnotations={() => { if (window.confirm('确定清空当前页的所有批注？可以使用撤销恢复。')) clearAnnotations(currentPage.id) }}
+      onSave={async () => { const saved = await persist(); toast(saved ? '已保存到此浏览器；导出 PDF 可将批注写入文件' : '保存失败：浏览器存储空间不足或不可用', saved ? 'ok' : 'err') }} />
     {continuous ? <div className={`continuous-document flex-1 min-h-0 overflow-auto ${spread ? 'spread-layout' : ''}`}>
-      {pages.map(({ item, index }) => <ContinuousPage key={item.id} page={item} index={index} zoom={z} boxes={boxes} heatmap={heatmap} annotationMode={annotationMode} annotationColor={annotationColor} onVisible={onVisible} register={register} />)}
-    </div> : <div className="flex-1 min-h-0"><PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} heatmap={heatmap} annotationMode={annotationMode} annotationColor={annotationColor} />
+      {pages.map(({ item, index }) => <ContinuousPage key={item.id} page={item} index={index} zoom={z} boxes={boxes} heatmap={heatmap} annotationMode={annotationMode} annotationColor={annotationColor} penSize={penSize} eraserSize={eraserSize} onVisible={onVisible} register={register} />)}
+    </div> : <div className="flex-1 min-h-0"><PageCanvas page={page} url={url} z={z} focus={sel} showBoxes={boxes} heatmap={heatmap} annotationMode={annotationMode} annotationColor={annotationColor} penSize={penSize} eraserSize={eraserSize} />
       {page.status === 'running' && <div className="absolute top-12 right-4 glass border border-line rounded-md px-2 py-1 text-[12px] fade-in">识别中…</div>}
       {page.status === 'error' && <div className="absolute top-12 right-4 border border-danger text-danger bg-canvas rounded-md px-2 py-1 text-[12px]">{page.error}</div>}
     </div>}

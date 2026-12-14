@@ -143,6 +143,10 @@ button, input, select, textarea { font-family: inherit; }
 .document-page-count, .doc-zoom { min-width: 50px; font-size: 12px; font-variant-numeric: tabular-nums; }
 .doc-color { display: inline-grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--c-border); border-radius: 6px; background: var(--c-canvas); cursor: pointer; overflow: hidden; }
 .doc-color input { width: 22px; height: 22px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.doc-brush { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 7px; border: 1px solid var(--c-border); border-radius: 6px; background: var(--c-canvas); color: var(--c-muted); font-size: 10px; white-space: nowrap; }
+.doc-brush input { width: 64px; accent-color: var(--c-accent); cursor: pointer; }
+.annotation-count { min-width: 20px; padding: 2px 5px; border: 1px solid var(--c-border); border-radius: 999px; color: var(--c-muted); text-align: center; font: 10px var(--font-mono); font-variant-numeric: tabular-nums; }
+.document-annotation-tools .doc-tool[aria-pressed="true"] { background: color-mix(in srgb, var(--c-accent) 14%, var(--c-canvas)); color: var(--c-accent); }
 .doc-save { height: 26px; color: var(--c-accent); border-color: color-mix(in srgb, var(--c-accent) 38%, var(--c-border)); background: color-mix(in srgb, var(--c-accent) 7%, var(--c-canvas)); }
 .doc-save:hover { background: color-mix(in srgb, var(--c-accent) 14%, var(--c-canvas)); }
 .continuous-document { padding-top: 14px; }
