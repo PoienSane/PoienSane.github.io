@@ -21,4 +21,24 @@ fs.cpSync(path.join(repo,'markdown'),path.join(target,'markdown'),{recursive:tru
 fs.cpSync(path.join(repo,'apps/ocr/dist'),path.join(target,'ocr'),{recursive:true});
 fs.cpSync(out,path.join(target,'physic'),{recursive:true});
 fs.writeFileSync(path.join(target,'.nojekyll'),'');
-console.log(`站点预览打包至 ${target}；不含爬虫原始目录，也没有修改正式发布目录。`);
+
+// Catch the most common GitHub Pages 404 regression before creating an artifact:
+// the package must include both the root landing page and the OCR app at /ocr/,
+// and the app's relative entry assets must actually exist in the copied tree.
+const publishedOcr = path.join(target, 'ocr');
+const publishedOcrIndex = path.join(publishedOcr, 'index.html');
+if (!fs.existsSync(path.join(target, 'index.html')) || !fs.existsSync(publishedOcrIndex)) {
+  throw Error('发布包缺少站点首页或 /ocr/index.html；请检查 Pages 打包路径');
+}
+const ocrHtml = fs.readFileSync(publishedOcrIndex, 'utf8');
+const assetRefs = [...ocrHtml.matchAll(/(?:src|href)=["'](\.?\.?\/[^"']+)["']/g)].map((match) => match[1]);
+for (const ref of assetRefs) {
+  const assetPath = path.resolve(publishedOcr, ref);
+  if (!assetPath.startsWith(publishedOcr + path.sep) || !fs.existsSync(assetPath)) {
+    throw Error(`OCR 发布包引用了缺失或越界资源: ${ref}`);
+  }
+}
+if (!/href=["']ocr\/["']/.test(fs.readFileSync(path.join(target, 'index.html'), 'utf8'))) {
+  throw Error('站点首页缺少指向 /ocr/ 的导航链接');
+}
+console.log(`站点预览打包并通过路由检查：/、/ocr/；共检查 ${assetRefs.length} 个 OCR 入口资源。`);
