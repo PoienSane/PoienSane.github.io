@@ -29,6 +29,7 @@ export type BlockType = 'text' | 'table' | 'figure' | 'header' | 'footer' | 'tit
 export interface Block { id: string; type: BlockType; box: Box; order: number; lines: Line[]; paras: Para[]; table?: Table }
 export interface FieldIssue { kind: string; text: string; ok: boolean; msg: string; lineId?: string; suggestions?: string[]; start?: number }
 export interface PageStats { ms: number; lines: number; chars: number; lowconf: number; fixes: number; cascade: number; engine: string; backend: string; skew: number; orient: number; arm?: string }
+export interface AnnotationStroke { points: [number, number][]; color: string; width: number; opacity?: number }
 export type PageSource = 'textlayer' | 'ocr' | 'mixed'
 export type PageStatus = 'idle' | 'queued' | 'running' | 'done' | 'error'
 export interface Page {
@@ -39,6 +40,8 @@ export interface Page {
   blocks: Block[]
   issues: FieldIssue[]
   stats?: PageStats
+  annotations?: AnnotationStroke[]
+  bookmarked?: boolean
   blank?: boolean
   redacted?: boolean
   edited?: boolean
