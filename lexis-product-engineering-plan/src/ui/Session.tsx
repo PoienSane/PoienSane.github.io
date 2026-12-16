@@ -312,7 +312,7 @@ function Summary({ ses, onExit, setSes, embedded }: { ses: Session; onExit: () =
     if (ses.kind === 'learn') { const acc: Record<string, number> = {}; learnKeys.forEach((k) => { const b = byKey[k]; acc[k] = b ? b.ok / b.n : ses.known[k] ? 1 : 0.5; }); finishLearn(learnKeys, acc); sfx('chord'); haptic([20, 40, 60]); }
     if (ses.kind === 'test') {
       const tiers = [0, 0, 0, 0], cnt = [0, 0, 0, 0];
-      ses.tasks.forEach((tk, i) => { const m = tk.step?.match(/^t(\d)$/); const r = res.find((x) => x.key === tk.key && x.qt === tk.qt); void i; if (m && r) { cnt[+m[1]]++; if (r.ok) tiers[+m[1]]++; } });
+      ses.tasks.forEach((tk, i) => { const m = tk.step?.match(/^t(\d)$/); const r = res[i]; if (m && r?.key === tk.key && r.qt === tk.qt) { cnt[+m[1]]++; if (r.ok) tiers[+m[1]]++; } });
       mutate((st) => { st.plan.known = tiers.map((v, i) => (cnt[i] ? (v / cnt[i] >= 0.9 ? 0.9 : v / cnt[i] >= 0.75 ? 0.5 : 0) : 0)); st.plan.tested = true; st.flags.placementDone = 1; });
       receipt('已按体检校准起点', { scope: 'sum' });
     }
