@@ -95,7 +95,7 @@ export function Btn({ v = 'p', lg, children, onClick, disabled, why, className =
       <button type={type || 'button'} className={`btn btn-${v} ${lg ? 'lg' : ''} ${disabled ? 'dis' : ''} ${shake ? 'shake' : ''} ${wait ? 'wait' : ''} ${rest}`} aria-disabled={disabled}
         onClick={(e) => { if (disabled) { setShake(true); setMsg(why || '现在还不能用'); setTimeout(() => { setShake(false); setMsg(''); }, 1600); return; } haptic(8); onClick?.(e); }}
         onPointerDown={() => { lp.current = null; }}>{done ? <Icon n="check" s={18} /> : children}</button>
-      {msg && <span className="absolute left-0 top-full mt-1 text-xs whitespace-nowrap text-sub fade-in z-10">{msg}</span>}
+      {msg && <span className="absolute left-0 top-full mt-1 text-xs whitespace-nowrap text-sub fade-in z-10" role="status" aria-live="polite">{msg}</span>}
     </span>
   );
 }
@@ -109,9 +109,15 @@ export const Hair = () => <div style={{ height: 1, background: 'var(--line)' }} 
 
 /* ---------------- 回执(联动看得见,原位一行,可撤销) ---------------- */
 export function ReceiptLine({ scope }: { scope?: string }) {
-  const s = useS(); const [, tick] = useState(0);
-  useEffect(() => { const t = setInterval(() => tick((x) => x + 1), 700); return () => clearInterval(t); }, []);
-  const r = s.receipts[0]; if (!r || Date.now() - r.ts > 6000) return null;
+  const s = useS(); const r = s.receipts[0]; const [now, setNow] = useState(Date.now());
+  useEffect(() => {
+    if (!r) return;
+    const remaining = 6000 - (Date.now() - r.ts);
+    if (remaining <= 0) { setNow(Date.now()); return; }
+    const timer = window.setTimeout(() => setNow(Date.now()), remaining + 20);
+    return () => window.clearTimeout(timer);
+  }, [r?.id, r?.ts]);
+  if (!r || now - r.ts > 6000) return null;
   if (scope && r.scope && r.scope !== scope && scope !== '*') return null;
   return (
     <div className="flex items-center gap-2 text-[13px] px-2 py-1 rounded-lg fade-in" style={{ background: 'var(--accsoft)', color: 'var(--accent)' }} role="status" aria-live="polite">
