@@ -174,8 +174,9 @@ export function FontCard({ k, size = 'card', onClick, dblFav = true }: { k: stri
   if (size === 'mini') return <div className="flex items-center gap-2 flex-wrap">{ph ? <PhraseHead p={p!} size={26} /> : <WordHead w={w!} size={28} />}{!ph && <span className="f-ipa text-sub text-[15px]">/{w!.ipa}/</span>}<SpeakBtn text={ph ? p!.p : w!.w} /></div>;
   const hero = size === 'hero'; const fsz = (hero ? (big ? 72 : 48) : (big ? 44 : 36)) * ws; const pz = hero ? (big ? 44 : 30) : big ? 40 : 30;
   const tint = ph ? topicTint(5 + p!.t) : topicTint(w!.topic);
+  const cover = s.settings.cover === 'image' ? `radial-gradient(circle at 88% 16%, color-mix(in srgb, var(--accent) 40%, transparent) 0 18%, transparent 19%), radial-gradient(circle at 94% 108%, ${tint} 0 34%, transparent 35%), linear-gradient(135deg, color-mix(in srgb, var(--accent) 18%, var(--surface)), var(--card))` : tint;
   return (
-    <div className="relative rounded-2xl select-none tap" style={{ background: tint, padding: hero ? '20px 18px 16px' : '14px 14px 12px', border: '1px solid var(--line)' }} onClick={click} role="button" aria-label={`${ph ? p!.p : w!.w},单击发音,双击收藏`}>
+    <div className="relative rounded-2xl select-none tap" style={{ background: cover, padding: hero ? '20px 18px 16px' : '14px 14px 12px', border: '1px solid var(--line)' }} onClick={click} role="button" aria-label={`${ph ? p!.p : w!.w},单击发音,双击收藏`}>
       <div className="absolute top-3 right-3 flex items-center gap-2">{!ph && !hero ? <DiffDots D={w!.D} /> : null}<Ring st={st} s={hero ? 20 : 17} />{s.items[k]?.fav ? <Icon n="starOn" s={15} c="var(--warn)" /> : null}</div>
       <div className="pr-16" style={{ minHeight: hero ? 56 : 44 }}>{ph ? <PhraseHead p={p!} size={pz * ws} /> : <WordHead w={w!} size={fsz} color maxW={hero ? (typeof window !== 'undefined' && window.innerWidth >= 1024 ? 235 : Math.min(560, (typeof window !== 'undefined' ? window.innerWidth : 390) - 110)) : 230} />}</div>
       {!ph && hero && <div className="flex items-center gap-3 mt-3 text-sub"><DiffDots D={w!.D} /><span className="text-xs">{TIER_NAMES[w!.tier]} · {w!.cefr} · D{w!.D}</span></div>}

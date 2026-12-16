@@ -17,6 +17,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   const [menu, setMenu] = useState(false); const [wrongRun, setWrongRun] = useState(0); const [rest, setRest] = useState(false); const [exp, setExp] = useState(false); const inRef = useRef<HTMLInputElement>(null);
   const typing = q?.mode === 'type' && ses.phase === 'ask';
   useEffect(() => { started.current = Date.now(); setReveal(!st.settings.predict); setSelfTxt(''); setChecks([false, false, false]); setHintN(0); setExp(false); advancedAt.current = null; forceManual.current = false; hoverPause.current = false; pauseUntil.current = 0; setTimer(null); }, [ses.i]);
+  useEffect(() => { setExp(st.settings.feedback === 'high'); }, [ses.i, st.settings.feedback]);
   useEffect(() => { if (q?.speak && ses.phase === 'ask' && (q.qt === 'listen' || q.qt === 'dictation' || q.qt === 'pdictate')) { const id = setTimeout(() => speak(q.speak!), 250); return () => clearTimeout(id); } }, [ses.i]);
   useEffect(() => { if (ses.i === 0) return; setChoiceLock(true); const id = window.setTimeout(() => setChoiceLock(false), 150); return () => clearTimeout(id); }, [ses.i]);
   useEffect(() => { setUI({ input: !!typing }); return () => setUI({ input: false }); }, [typing]);
@@ -93,8 +94,8 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
     return () => { clearInterval(tick); document.removeEventListener('scroll', onScroll, true); document.removeEventListener('visibilitychange', onVisibility); window.removeEventListener('blur', onBlur); window.removeEventListener('focus', onFocus); };
   }, [ses.i, ses.phase, ses.fb?.ok, ses.fb?.near, ses.fb?.grade, ses.kind, t?.key, q?.mode, st.settings.tempo, st.settings.reduceMotion, rest]);
   useEffect(() => {
-    if (ses.phase === 'fb' && (ses.kind === 'learn' || (ses.fb?.grade || 0) <= 2 || item(t?.key || '').leech)) setExp(true);
-  }, [ses.i, ses.phase, ses.fb?.grade, ses.kind, t?.key]);
+    if (st.settings.feedback !== 'low' && ses.phase === 'fb' && (ses.kind === 'learn' || (ses.fb?.grade || 0) <= 2 || item(t?.key || '').leech)) setExp(true);
+  }, [ses.i, ses.phase, ses.fb?.grade, ses.kind, t?.key, st.settings.feedback]);
   const pinFeedback = () => { forceManual.current = true; };
   const undo = () => {
     const u = undoStack.current.pop(); if (!u) return; advancedAt.current = null; forceManual.current = true; setTimer(null);
@@ -115,7 +116,9 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
       if (!t) return;
       if (e.key === 'z' || e.key === 'Z') { undo(); return; }
       if (e.key === 'p' || e.key === 'P') { forceManual.current = true; return; }
-      if (t.kind === 'q' && ses.phase === 'ask' && q?.mode === 'choice' && /^[1-4]$/.test(e.key)) { pick(+e.key - 1); return; }
+      const choiceKeys = st.settings.keymap === 'vim' ? ['h', 'j', 'k', 'l'] : st.settings.keymap === 'single' ? (st.settings.hand === 'left' ? ['a', 's', 'd', 'f'] : ['j', 'k', 'l', ';']) : ['1', '2', '3', '4'];
+      const choiceIndex = choiceKeys.indexOf(e.key.toLowerCase());
+      if (t.kind === 'q' && ses.phase === 'ask' && q?.mode === 'choice' && choiceIndex >= 0) { pick(choiceIndex); return; }
       if (e.key === 'Enter') { if (t.kind === 'card') advance(); else if (t.kind === 'sum') return; else if (ses.phase === 'fb') advanceQ(); }
       if (e.key === ' ') { e.preventDefault(); speak(keyLabel(t.key).replace(/…/g, '')); }
       if (e.key === 'ArrowLeft' && ses.i > 0 && ses.phase === 'ask' && t.kind === 'card') setSes((s) => ({ ...s, i: Math.max(0, s.i - 1) }));
@@ -204,12 +207,13 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   );
   const typed = ses.typed; const tgt = q.answer;
   const lineMode = q.mode === 'type' && (isPhraseKey(t.key) || tgt.length > 14 || st.settings.boxMode === 'line');
+  const choiceKeyLabels = st.settings.keymap === 'vim' ? ['h', 'j', 'k', 'l'] : st.settings.keymap === 'single' ? (st.settings.hand === 'left' ? ['a', 's', 'd', 'f'] : ['j', 'k', 'l', ';']) : ['1', '2', '3', '4'];
   const diffBoxes = fb && q.mode === 'type' && !isPhraseKey(t.key);
   const answerArea = q.mode === 'choice' ? (
     <div className="space-y-1.5">
       {q.opts.map((o, i) => {
         const cls = fb ? (o.ok ? 'ok' : ses.sel === i ? 'bad' : 'dim') : ses.sel === i ? 'sel' : '';
-        return <button key={i} className={`opt ${cls}`} disabled={fb || choiceLock} onClick={() => pick(i)} aria-label={`选项 ${i + 1} ${o.label}`}><span className="keycap">{i + 1}</span><span className={`flex-1 ${q.qt === 'en2zh' || q.qt === 'upgrade' ? 'f-zh' : 'f-body'} text-[17px]`} style={q.qt === 'en2zh' ? { fontWeight: 500 } : undefined}>{o.label}</span>{fb && o.ok && <Icon n="check" c="var(--ok)" />}{fb && !o.ok && ses.sel === i && <Icon n="x" c="var(--bad)" />}</button>;
+        return <button key={i} className={`opt ${cls}`} disabled={fb || choiceLock} onClick={() => pick(i)} aria-label={`选项 ${i + 1} ${o.label}`}>{st.settings.showKeys && <span className="keycap">{choiceKeyLabels[i]}</span>}<span className={`flex-1 ${q.qt === 'en2zh' || q.qt === 'upgrade' ? 'f-zh' : 'f-body'} text-[17px]`} style={q.qt === 'en2zh' ? { fontWeight: 500 } : undefined}>{o.label}</span>{fb && o.ok && <Icon n="check" c="var(--ok)" />}{fb && !o.ok && ses.sel === i && <Icon n="x" c="var(--bad)" />}</button>;
       })}
     </div>
   ) : q.mode === 'type' ? (
@@ -241,7 +245,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
       <div className="flex items-center gap-2"><Icon n={ok ? 'check' : near ? 'check' : 'x'} c={ok ? 'var(--ok)' : near ? 'var(--warn)' : 'var(--bad)'} sw={2.2} /><b style={{ color: ok ? 'var(--ok)' : near ? 'var(--warn)' : 'var(--bad)' }}>{diffMsg}</b>{!ok && <span className="text-sm text-sub">正确:</span>}{!ok && <b className="f-body text-[17px]">{q.answer}</b>}</div>
       {it.leech && !ok && w?.mn && <div className="text-sm card p-2">助记 · {w.mn}</div>}
       <div className="f-zh text-[17px]">{w ? <><span className="italic text-xs mr-1" style={{ color: POS_COLOR[w.p] }}>{POS_SHORT[w.p]}</span>{w.zh}</> : p!.g}</div>
-      {ex && (!ok || exp) ? <Sent en={ex.en} zh={ex.zh} target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} /> : ex ? <Sent en={ex.en} zh="" target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} showZh={false} /> : null}
+      {ex && (!ok || exp) && (st.settings.feedback !== 'low' || exp) ? <Sent en={ex.en} zh={ex.zh} target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} /> : ex ? <Sent en={ex.en} zh="" target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} showZh={false} /> : null}
       {it.note && <div className="text-sm text-sub">笔记 · {it.note}</div>}
       <div className="flex items-center gap-1 flex-wrap"><button className="text-sm px-2 py-1 rounded-lg" aria-pressed={marked} onClick={() => setSes((s) => ({ ...s, marked: marked ? (s.marked || []).filter((k) => k !== t.key) : [...new Set([...(s.marked || []), t.key]) ] }))}>{marked ? '⚑ 已标记' : '⚑ 回头看'}</button><button className="ibtn" aria-label="收藏" onClick={() => toggleFlag(t.key, 'fav')}><Icon n={it.fav ? 'starOn' : 'star'} c={it.fav ? 'var(--warn)' : undefined} /></button><SpeakBtn text={keyLabel(t.key)} /><button className="ibtn" aria-label="笔记" onClick={() => setUI({ drawer: { type: 'notes', key: t.key } })}><Icon n="note" /></button><button className="ibtn" aria-label="再练这个" onClick={() => setUI({ drawer: { type: 'mini', key: t.key } })}><Icon n="drill" /></button><button className="text-sm text-sub px-2" onClick={() => setExp(!exp)}>{exp ? '收起' : '展开 ›'}</button>
         <button className="text-sm px-2" style={{ color: 'var(--accent)' }} onClick={() => openObj(t.key)}>词条</button></div>
