@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { WORDS, PHRASES, META, TIER_NAMES, wk, pk, isPhraseKey, keyId, getWord, getPhrase, keyLabel } from '../lib/data';
-import { useS, today, counts, dueKeys, mutate, receipt, snap, DAY, dayKey, DIM_NAMES, flushNow, rangeN, applyPatch, getS } from '../lib/store';
+import { useS, today, counts, dueKeys, mutate, receipt, snap, DAY, dayKey, DIM_NAMES, flushNow, rangeN, applyPatch, getS, PLAN_DRILLS } from '../lib/store';
 import { nextAction, buildLearn, buildReview, buildPlacement, buildTrain, startSession, TRAIN_INFO, TrainKind, SCOPES, planCalc, estMinutes, trainRecommend, weakSpots, scopeKeys, examDays, buildFromKeys, TRAIN_INFO as TI } from '../lib/engine';
 import { Icon, Btn, Chip, Seg, Ring, BigRing, Prog, Label, Empty, DimDots, setUI, ReceiptLine } from './kit';
 
@@ -41,6 +41,10 @@ export function Today() {
     { id: 'rev', icon: 'relearn', title: '复习', sub: due ? `${due} 项 · 约 ${estMinutes(0, 0, Math.min(due, 40))} 分钟` : '暂无到期', src: '到期', go: () => runAction('review', box), dis: !due },
     { id: 'new', icon: 'plus', title: '新内容', sub: `${s.settings.groupSize} 词 + ${s.settings.phraseGroup} 短语 · 约 ${estMinutes(s.settings.groupSize, s.settings.phraseGroup, 0)} 分钟`, src: '计划', go: () => runAction('learn', box), dis: false },
     { id: 'tr', icon: 'train', title: '训练推荐', sub: rec.text, src: '弱点', go: () => startSession(buildTrain(rec.kind, rec.kind === 'wrong' ? '错题' : '弱点', 15, '跟随设置')), dis: false },
+    ...PLAN_DRILLS.filter((drill) => s.settings.planDrills.includes(drill.id)).map((drill) => ({
+      id: `plan-${drill.id}`, icon: 'train', title: `${drill.label}训练`, sub: `${drill.desc} · 按薄弱项智能选题`, src: '学习计划',
+      go: () => startSession(buildTrain(drill.id, drill.id === 'wrong' ? '错题' : '弱点', 12, '跟随设置')), dis: false,
+    })),
   ];
   const list = [t.nw ? 0 : 1].length ? [] : [];
   void list;
@@ -68,6 +72,7 @@ export function Today() {
           <div className="flex gap-2 flex-wrap"><Btn v="s" onClick={() => startSession(buildLearn())}>加学一组</Btn><Btn v="s" onClick={() => startSession(buildTrain('recall', '今日已学', 15, '跟随设置'))}>回顾今天</Btn><Btn v="t" onClick={() => receipt('好好休息', { scope: 'today' })}>休息</Btn></div></div>}
       </div>
       <div className="hair card px-3">{tasks.map((x) => <button key={x.id} className="row hv" style={{ minHeight: 52 }} onClick={x.go}><Icon n={x.icon} c="var(--sub)" /><div className="flex-1 min-w-0"><div className="font-medium">{x.title}</div><div className="text-sm text-sub truncate">{x.sub}</div></div><Chip sm>{x.src}</Chip><Icon n="chev" s={16} c="var(--sub)" /></button>)}</div>
+      {!s.settings.planDrills.length && <button className="card p-3 w-full text-left flex items-center gap-2" onClick={() => { location.hash = '#/settings?q=训练计划'; }}><Icon n="settings" c="var(--accent)" /><span className="flex-1 text-sm">把常用训练加入每日学习计划</span><span className="text-xs text-sub">去设置</span><Icon n="chev" s={14} c="var(--sub)" /></button>}
       <div className="card p-3 flex items-center gap-4">
         <div className="flex gap-2">{[['var(--accent)', '新学'], ['var(--warn)', '复习'], ['var(--ok)', '专注']].map(([col, l], i) => <div key={l} className="flex flex-col items-center gap-0.5"><BigRing v={rings[i]} s={44} w={5} c={col}><span className="text-[10px] font-semibold">{Math.round(rings[i] * 100)}</span></BigRing><span className="text-[10px] text-sub">{l}</span></div>)}</div>
         <div className="flex-1 text-sm"><div className="font-semibold">本周 {Math.round(week * 100)}%</div><div className="text-sub">预计 {fmtDate(pc.finish)} 完成</div><div className="text-xs text-sub mt-0.5">已学 {c.w.learning + c.w.review + c.w.mastered} 词 · {c.p.learning + c.p.review + c.p.mastered} 短语</div></div>
@@ -149,6 +154,9 @@ export function Plan() {
         <div className="flex gap-6 items-end"><div><div className="f-head text-[28px]">{learnedW}<span className="text-sm text-sub"> / {goalW} 词</span></div><Prog v={learnedW / goalW} w="w-32" /></div><div><div className="f-head text-[28px]">{learnedP}<span className="text-sm text-sub"> / {pc.rn.p} 短语</span></div><Prog v={learnedP / pc.rn.p} w="w-32" c="var(--pos-v)" /></div></div>
         <div className="text-sm text-sub">预测 {fmtDate(pc.finish)} 完成 · 每日约 {pc.minutes} 分钟{pc.need && pc.need.w > s.settings.dailyNew ? ` · 考试前需每日新词 ${pc.need.w}` : ''}</div>
         {pc.need && pc.need.w > s.settings.dailyNew * 1.3 && <div className="card p-2 text-sm space-y-1.5"><div>按目前速度赶不上考试,选一个:</div><div className="flex flex-wrap gap-1.5"><Chip onClick={() => { mutate((st) => { st.plan.dailyMin += 20; st.settings.dailyNew = pc.need!.w; }); receipt('已提高每日量', { scope: 'plan' }); }}>增加时间 → 每日 {pc.need.w} 词</Chip><Chip onClick={() => { mutate((st) => { st.plan.target = '6.5'; }); receipt('已调整目标范围', { scope: 'plan' }); }}>调整目标范围</Chip><Chip onClick={() => (location.hash = '#/settings?focus=goal')}>延后考试</Chip></div></div>}
+      </div>
+      <div className="card p-3 space-y-2"><div className="flex items-center"><div className="font-semibold flex-1">每日训练计划</div><Btn v="s" onClick={() => { location.hash = '#/settings?q=训练计划'; }}>设置</Btn></div>
+        {s.settings.planDrills.length ? <div className="flex gap-1.5 flex-wrap">{PLAN_DRILLS.filter((drill) => s.settings.planDrills.includes(drill.id)).map((drill) => <Chip key={drill.id} sm onClick={() => startSession(buildTrain(drill.id, drill.id === 'wrong' ? '错题' : '弱点', 12, '跟随设置'))}>{drill.label} · 开始</Chip>)}</div> : <div className="text-sm text-sub">还没有安排训练。可在设置中选择训练项目，它们会同步出现在今日计划。</div>}
       </div>
       <div className="card p-3"><div className="font-semibold mb-2">里程碑</div><div className="flex flex-wrap gap-2">{ms.map((m) => <div key={m} className="flex flex-col items-center gap-0.5"><i className="dot" style={{ width: 22, height: 22, background: learnedW >= m ? 'var(--accent)' : 'var(--line)' }} /><span className="text-[11px] text-sub">{m}</span></div>)}<div className="flex flex-col items-center gap-0.5 ml-2"><i className="dot" style={{ width: 22, height: 22, background: learnedP >= 200 ? 'var(--pos-v)' : 'var(--line)' }} /><span className="text-[11px] text-sub">200 短语</span></div></div></div>
       <div className="card p-3 space-y-2"><div className="font-semibold">复习预测</div>

@@ -1,5 +1,5 @@
 import { ReactNode, useEffect, useRef, useState } from 'react';
-import { useS, mutate, receipt, DEFAULTS, Settings as SettingsT, exportData, importData, resetAll, flushNow, applyPatch, Plan } from '../lib/store';
+import { useS, mutate, receipt, DEFAULTS, Settings as SettingsT, exportData, importData, resetAll, flushNow, applyPatch, Plan, PLAN_DRILLS } from '../lib/store';
 import { planCalc, sfx, speak } from '../lib/engine';
 import { Btn, Chip, Seg, Switch, Slider, FontCard, Icon, ReceiptLine, setUI, Label } from './kit';
 
@@ -16,6 +16,7 @@ const DEFS: Def[] = [
   D('cover', '界面', '封面偏好', 'cover 配图 字体', (s, set) => <Seg v={s.cover} opts={[['font', '字体优先'], ['image', '配图优先']]} onChange={(v) => set('cover', v)} />, true),
   D('collapse', '界面', '词条详情默认折叠', 'collapse 折叠 展开 词条 内容', (s, set) => <Switch label="默认折叠" on={s.collapse} onChange={(v) => set('collapse', v)} />, true),
   D('daily', '学习与计划', '每日新词 / 新短语', 'daily 每日 新词 短语', (s, set) => <><Stepper v={s.dailyNew} min={5} max={80} step={5} onChange={(v) => set('dailyNew', v)} unit="词" /><Stepper v={s.dailyPhrase} min={2} max={32} step={2} onChange={(v) => set('dailyPhrase', v)} unit="短语" /></>, true),
+  D('plan-drills', '学习与计划', '加入每日学习计划的训练', '训练计划 训练 每日 安排 加入', (s, set) => <div className="flex gap-1.5 flex-wrap max-w-[360px]">{PLAN_DRILLS.map((drill) => { const on = s.planDrills.includes(drill.id); return <Chip key={drill.id} sm on={on} onClick={() => set('planDrills', on ? s.planDrills.filter((id) => id !== drill.id) : [...s.planDrills, drill.id])}>{drill.label}</Chip>; })}</div>, true),
   D('retention', '学习与计划', '目标保持率', 'retention 保持率 记忆', (s, set) => <><Slider label="保持率" v={s.retention} min={70} max={97} onChange={(v) => set('retention', v)} /><span className="w-10 text-right f-mono text-sm">{s.retention}%</span></>, true),
   D('spell', '学习与计划', '学习内默写', 'spell 默写 拼写', (s, set) => <Seg v={s.inlineSpell} opts={[['on', '开'], ['hard', '仅难词'], ['off', '关']]} onChange={(v) => set('inlineSpell', v)} />, true),
   D('tempo', '反馈', '答对后节奏', 'tempo 节奏 智能 手动 快速 自动前进', (s, set) => <Seg v={s.tempo} opts={[['smart', '智能'], ['manual', '手动'], ['quick', '快速']]} onChange={(v) => set('tempo', v)} />, true),
