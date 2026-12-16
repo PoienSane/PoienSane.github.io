@@ -11,19 +11,25 @@ export type Item = {
   dims: number[]; h: string; note?: string; last: number; cons: number; stable?: number; pend?: number; chk?: number; ts?: number; mn?: 1;
   cause?: string[];
 };
+export type PlanDrill = 'recall' | 'listen' | 'spell' | 'use' | 'confuse' | 'wrong';
+export const PLAN_DRILLS: { id: PlanDrill; label: string; desc: string }[] = [
+  { id: 'recall', label: '认忆', desc: '词义提取' }, { id: 'listen', label: '听辨', desc: '听音辨词' },
+  { id: 'spell', label: '默写', desc: '拼写回忆' }, { id: 'use', label: '语境运用', desc: '例句填空与搭配' },
+  { id: 'confuse', label: '易混辨析', desc: '区分相近词' }, { id: 'wrong', label: '错题重练', desc: '回顾近期错误' },
+];
 export type Settings = {
   theme: 'ink' | 'paper' | 'black' | 'contrast'; accent: string; fontPack: 'classic' | 'modern' | 'easy'; density: 'compact' | 'std' | 'loose'; lineAdj: number;
   cover: 'font' | 'image'; dailyNew: number; dailyPhrase: number; retention: number; inlineSpell: 'on' | 'hard' | 'off'; tempo: 'smart' | 'manual' | 'quick'; focus: 'balanced' | 'writing' | 'speaking';
   feedback: 'low' | 'std' | 'high'; hand: 'right' | 'left'; keymap: 'default' | 'single' | 'vim'; intel: 'suggest' | 'auto'; groupSize: number; phraseGroup: number; predict: boolean; sound: boolean; haptic: boolean;
   accent2: 'en-GB' | 'en-US'; night: boolean; reduceMotion: boolean; showAll: boolean; wordSize: 'S' | 'M' | 'L' | 'XL'; dailyReview: number; scheduler: 'fsrs' | 'classic' | 'sm2';
   leechAt: number; masterCheck: boolean; showKeys: boolean; swipeR: 'fav' | 'later'; boxMode: 'boxes' | 'line'; preset: 'relax' | 'std' | 'sprint' | 'custom';
-  hidden: string[]; pinned: string[]; collapse: boolean;
+  hidden: string[]; pinned: string[]; collapse: boolean; planDrills: PlanDrill[];
 };
 export const DEFAULTS: Settings = {
   theme: 'ink', accent: 'blue', fontPack: 'classic', density: 'std', lineAdj: 0, cover: 'font', dailyNew: 20, dailyPhrase: 8, retention: 90, inlineSpell: 'on', tempo: 'smart',
   focus: 'balanced', feedback: 'std', hand: 'right', keymap: 'default', intel: 'suggest', groupSize: 6, phraseGroup: 4, predict: true, sound: true, haptic: true, accent2: 'en-GB', night: true,
   reduceMotion: false, showAll: false, wordSize: 'M', dailyReview: 220, scheduler: 'fsrs', leechAt: 4, masterCheck: true, showKeys: false, swipeR: 'fav', boxMode: 'boxes', preset: 'std',
-  hidden: [], pinned: [], collapse: false,
+  hidden: [], pinned: [], collapse: false, planDrills: [],
 };
 export type Task = { key: string; kind: 'card' | 'q' | 'sum'; qt?: string; seed: number; src: string; step?: string; grp?: number; hint?: number };
 export type Session = {
@@ -61,6 +67,7 @@ function initial(): State {
 function normalizeSettings(saved: Partial<Settings> & { autoAdv?: number } = {}): Settings {
   const next = { ...DEFAULTS, ...saved, tempo: saved.tempo || (saved.autoAdv === 0 ? 'manual' : 'smart') } as Settings & { autoAdv?: number };
   delete next.autoAdv;
+  next.planDrills = Array.isArray(saved.planDrills) ? saved.planDrills.filter((id): id is PlanDrill => PLAN_DRILLS.some((drill) => drill.id === id)) : [];
   return next;
 }
 function load(): State {
@@ -168,6 +175,7 @@ export function importData(txt: string) {
   const data: unknown = JSON.parse(txt);
   const record = (value: unknown): value is Record<string, any> => !!value && typeof value === 'object' && !Array.isArray(value);
   if (!record(data) || !record(data.settings) || !record(data.plan) || !record(data.items) || !Array.isArray(data.lists)) throw new Error('备份结构不完整');
+  if (data.settings.planDrills !== undefined && (!Array.isArray(data.settings.planDrills) || data.settings.planDrills.some((id: unknown) => !PLAN_DRILLS.some((drill) => drill.id === id)))) throw new Error('备份中的计划训练设置无效');
   const settings = normalizeSettings(data.settings);
   const enums: [keyof Settings, string[]][] = [
     ['theme', ['ink', 'paper', 'black', 'contrast']], ['accent', ['blue', 'cyan', 'green', 'amber', 'rose', 'purple']],
@@ -183,6 +191,7 @@ export function importData(txt: string) {
     if (!Number.isFinite(settings[key]) || settings[key] < min || settings[key] > max) throw new Error(`备份中的数值超出范围：${key}`);
   }
   if (!Number.isFinite(settings.lineAdj) || settings.lineAdj < -0.06 || settings.lineAdj > 0.1 || !Array.isArray(settings.hidden) || !Array.isArray(settings.pinned) || [...settings.hidden, ...settings.pinned].some((id) => typeof id !== 'string')) throw new Error('备份中的界面设置格式有误');
+  if (!Array.isArray(settings.planDrills) || settings.planDrills.some((id) => !PLAN_DRILLS.some((drill) => drill.id === id))) throw new Error('备份中的计划训练设置无效');
   for (const key of ['predict', 'sound', 'haptic', 'night', 'reduceMotion', 'showAll', 'masterCheck', 'showKeys', 'collapse'] as const) if (typeof settings[key] !== 'boolean') throw new Error(`备份中的开关设置无效：${key}`);
   const validKey = (key: unknown) => { if (typeof key !== 'string') return false; const match = key.match(/^([wp])(\d+)$/); return !!match && +match[2] >= 1 && +match[2] <= (match[1] === 'w' ? 6000 : 2400); };
   const numericItemFields = ['due', 'S', 'dif', 'reps', 'lap', 'err', 'sp', 'spRecent', 'last', 'cons'];

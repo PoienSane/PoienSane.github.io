@@ -270,11 +270,27 @@ export function buildTrain(kind: TrainKind, scope: string, n: number, hint: stri
   const s = getS(); const info = TRAIN_INFO.find((t) => t.id === kind)!; const rnd = mulberry(sd());
   let keys = keysIn || scopeKeys(scope, s);
   if (kind === 'wrong') keys = scopeKeys('错题', s);
-  if (kind === 'spell') keys = keys.filter((k) => !isPhraseKey(k));
-  if (kind === 'confuse') keys = keys.filter((k) => !isPhraseKey(k));
-  if (kind === 'listen') keys = keys.filter((k) => !isPhraseKey(k) || true);
-  if (!keys.length) keys = Object.keys(s.items).filter((k) => s.items[k].st !== 'new');
-  keys = keys.slice(0, 400).sort(() => rnd() - 0.5).slice(0, n);
+  if (kind === 'spell' || kind === 'confuse') keys = keys.filter((k) => !isPhraseKey(k));
+  // Never silently widen an empty scope: a selected list/unit with no eligible items should stay empty.
+  keys = [...new Set(keys)].filter((k) => s.items[k] && s.items[k].st !== 'new' && !s.items[k].hid);
+  const dimFor = (k: string) => {
+    if (kind === 'listen') return 2;
+    if (kind === 'spell') return 3;
+    if (kind === 'use') return isPhraseKey(k) ? 2 : 4;
+    if (kind === 'recall' || kind === 'confuse') return 1;
+    return weakestDim(s.items[k], isPhraseKey(k));
+  };
+  const pairIds = new Set(s.confuse.flatMap(([a, b]) => [wk(a), wk(b)]));
+  const priority = (k: string) => {
+    const it = s.items[k]; const dim = Math.min(dimFor(k), it.dims.length - 1);
+    const recentWrong = it.h ? it.h.slice(-6).split('').filter((x) => x !== 'y').length / Math.min(6, it.h.length) : 0;
+    const overdue = it.due > 0 ? Math.max(0, Math.min(3, (Date.now() - it.due) / DAY)) : 0;
+    const spellRisk = !isPhraseKey(k) ? Math.min(1, (it.spRecent || 0) / 3) : 0;
+    const confusionRisk = pairIds.has(k) ? 1 : 0;
+    return (1 - (it.dims[dim] || 0)) * 3 + recentWrong * 2.2 + Math.min(it.err, 5) * 0.22 + overdue * 0.18 + (it.leech ? 0.8 : 0) + (kind === 'spell' ? spellRisk : 0) + (kind === 'confuse' ? confusionRisk * 2 : 0) + rnd() * 0.16;
+  };
+  const ranks = new Map(keys.map((k) => [k, priority(k)]));
+  keys.sort((a, b) => ranks.get(b)! - ranks.get(a)!).splice(Math.max(0, n));
   const tasks = keys.map((k) => {
     const ph = isPhraseKey(k); let qt: string;
     if (kind === 'wrong') qt = rnd() < 0.4 ? (ph ? 'pdictate' : 'spell') : qtForReview(k, rnd);
@@ -431,12 +447,26 @@ export function weakSpots(s = getS()) {
   return { dims, n, topics, poss, causes };
 }
 export function trainRecommend(s = getS()) {
-  const w = weakSpots(s); const spellN = Object.values(s.items).filter((i) => i.sp > 0 && i.spRecent > 0).length;
-  if (spellN >= 3) return { kind: 'spell' as TrainKind, text: `拼写偏弱 · ${spellN} 个待巩固默写`, n: spellN };
-  if (s.confuse.length >= 1) return { kind: 'confuse' as TrainKind, text: `易混对 ${s.confuse.length} 组 · 辨析练习`, n: s.confuse.length };
-  const wrong = scopeKeys('错题', s).length; if (wrong >= 3) return { kind: 'wrong' as TrainKind, text: `近期错题 ${wrong} 个`, n: wrong };
-  if (w.n >= 5) { const i = w.dims.slice(0, 4).indexOf(Math.min(...w.dims.slice(0, 4))); const kinds: TrainKind[] = ['recall', 'recall', 'listen', 'spell']; return { kind: kinds[i], text: `${['识别', '回忆', '听力', '拼写'][i]}偏弱`, n: 0 }; }
-  return { kind: 'recall' as TrainKind, text: '从认忆开始热身', n: 0 };
+  const weak = weakSpots(s);
+  const spellN = Object.values(s.items).filter((i) => i.sp > 0 && i.spRecent > 0).length;
+  const wrongN = scopeKeys('错题', s).length;
+  const dim = weak.dims; const confidence = weak.n >= 3 ? 1 : 0;
+  const known = scopeKeys('弱点', s);
+  const options = ([
+    { kind: 'recall', evidence: 0.3 + confidence * ((1 - (dim[0] || 0)) + (1 - (dim[1] || 0))) / 2, label: '认忆提取', count: known.length },
+    { kind: 'listen', evidence: 0.2 + confidence * (1 - (dim[2] || 0)), label: '听辨', count: known.filter((k) => !isPhraseKey(k)).length },
+    { kind: 'spell', evidence: 0.2 + confidence * (1 - (dim[3] || 0)) + Math.min(1.5, spellN / 8), label: '拼写回忆', count: known.filter((k) => !isPhraseKey(k)).length },
+    { kind: 'use', evidence: 0.2 + confidence * (1 - (dim[4] || 0)) + (s.settings.focus === 'writing' || s.settings.focus === 'speaking' ? 0.12 : 0), label: '语境运用', count: known.length },
+    { kind: 'confuse', evidence: Math.min(1.8, s.confuse.length / 5) + (s.confuse.length ? 0.35 : 0), label: '易混辨析', count: known.filter((k) => !isPhraseKey(k)).length },
+    { kind: 'wrong', evidence: Math.min(2, wrongN / 6) + 0.2, label: '错题重练', count: wrongN },
+  ] satisfies { kind: TrainKind; evidence: number; label: string; count: number }[]).filter((x) => x.count > 0);
+  if (!options.length) return { kind: 'recall' as TrainKind, text: '从认忆开始热身', n: 0 };
+  // Combine weak-skill evidence with actionable item volume. Saturation prevents one large backlog
+  // from permanently winning, while recent spelling misses and errors remain explicit signals.
+  const best = options.map((x) => ({ ...x, score: x.evidence + Math.min(0.65, Math.log1p(x.count) / 8) + (x.kind === 'wrong' ? wrongN * 0.025 : 0) + (x.kind === 'spell' ? spellN * 0.035 : 0) }))
+    .sort((a, b) => b.score - a.score)[0];
+  const detail = best.kind === 'wrong' ? `近期错题 ${wrongN} 个` : best.kind === 'spell' && spellN ? `${spellN} 个待巩固默写` : `${best.label}较弱 · ${best.count} 项可练`;
+  return { kind: best.kind, text: detail, n: best.count };
 }
 export type ActionId = 'continue' | 'yesterday' | 'placement' | 'review' | 'learn' | 'spell' | 'stage' | 'done';
 export function nextAction(s = getS()): { id: ActionId; label: string; sub: string } {
