@@ -7,7 +7,8 @@
     "validate:data": "node scripts/validate-data.mjs",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "translate:examples": "node scripts/translate-missing-examples.mjs --apply"
   },
   "dependencies": {
     "clsx": "2.1.1",
@@ -16,6 +17,7 @@
     "tailwind-merge": "3.4.0"
   },
   "devDependencies": {
+    "@browsermt/bergamot-translator": "^0.4.9",
     "@tailwindcss/vite": "4.1.17",
     "@types/node": "22.19.17",
     "@types/react": "19.2.7",

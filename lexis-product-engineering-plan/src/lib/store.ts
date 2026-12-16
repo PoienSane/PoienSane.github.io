@@ -14,14 +14,14 @@ export type Item = {
 export type Settings = {
   theme: 'ink' | 'paper' | 'black' | 'contrast'; accent: string; fontPack: 'classic' | 'modern' | 'easy'; density: 'compact' | 'std' | 'loose'; lineAdj: number;
   cover: 'font' | 'image'; dailyNew: number; dailyPhrase: number; retention: number; inlineSpell: 'on' | 'hard' | 'off'; tempo: 'smart' | 'manual' | 'quick'; focus: 'balanced' | 'writing' | 'speaking';
-  feedback: 'low' | 'std' | 'high'; hand: 'right' | 'left'; intel: 'suggest' | 'auto'; groupSize: number; phraseGroup: number; predict: boolean; sound: boolean; haptic: boolean;
+  feedback: 'low' | 'std' | 'high'; hand: 'right' | 'left'; keymap: 'default' | 'single' | 'vim'; intel: 'suggest' | 'auto'; groupSize: number; phraseGroup: number; predict: boolean; sound: boolean; haptic: boolean;
   accent2: 'en-GB' | 'en-US'; night: boolean; reduceMotion: boolean; showAll: boolean; wordSize: 'S' | 'M' | 'L' | 'XL'; dailyReview: number; scheduler: 'fsrs' | 'classic' | 'sm2';
-  leechAt: number; masterCheck: boolean; showKeys: boolean; swipeR: 'fav' | 'later'; boxMode: 'boxes' | 'line'; preset: 'relax' | 'std' | 'sprint';
+  leechAt: number; masterCheck: boolean; showKeys: boolean; swipeR: 'fav' | 'later'; boxMode: 'boxes' | 'line'; preset: 'relax' | 'std' | 'sprint' | 'custom';
   hidden: string[]; pinned: string[]; collapse: boolean;
 };
 export const DEFAULTS: Settings = {
   theme: 'ink', accent: 'blue', fontPack: 'classic', density: 'std', lineAdj: 0, cover: 'font', dailyNew: 20, dailyPhrase: 8, retention: 90, inlineSpell: 'on', tempo: 'smart',
-  focus: 'balanced', feedback: 'std', hand: 'right', intel: 'suggest', groupSize: 6, phraseGroup: 4, predict: true, sound: true, haptic: true, accent2: 'en-GB', night: true,
+  focus: 'balanced', feedback: 'std', hand: 'right', keymap: 'default', intel: 'suggest', groupSize: 6, phraseGroup: 4, predict: true, sound: true, haptic: true, accent2: 'en-GB', night: true,
   reduceMotion: false, showAll: false, wordSize: 'M', dailyReview: 220, scheduler: 'fsrs', leechAt: 4, masterCheck: true, showKeys: false, swipeR: 'fav', boxMode: 'boxes', preset: 'std',
   hidden: [], pinned: [], collapse: false,
 };
@@ -164,7 +164,41 @@ export function stateOf(k: string): 'new' | 'learning' | 'review' | 'mastered' |
 }
 export const STATE_NAMES: Record<string, string> = { new: '新词', learning: '学习中', review: '复习', mastered: '已掌握', leech: '顽固', hid: '隐藏', later: '稍后' };
 export function exportData() { return JSON.stringify(S); }
-export function importData(txt: string) { const s = JSON.parse(txt); S = { ...initial(), ...s, settings: normalizeSettings(s.settings) }; flushNow(); subs.forEach((f) => f()); }
+export function importData(txt: string) {
+  const data: unknown = JSON.parse(txt);
+  const record = (value: unknown): value is Record<string, any> => !!value && typeof value === 'object' && !Array.isArray(value);
+  if (!record(data) || !record(data.settings) || !record(data.plan) || !record(data.items) || !Array.isArray(data.lists)) throw new Error('备份结构不完整');
+  const settings = normalizeSettings(data.settings);
+  const enums: [keyof Settings, string[]][] = [
+    ['theme', ['ink', 'paper', 'black', 'contrast']], ['accent', ['blue', 'cyan', 'green', 'amber', 'rose', 'purple']],
+    ['fontPack', ['classic', 'modern', 'easy']], ['density', ['compact', 'std', 'loose']],
+    ['tempo', ['smart', 'manual', 'quick']], ['keymap', ['default', 'single', 'vim']],
+    ['scheduler', ['fsrs', 'classic', 'sm2']], ['boxMode', ['boxes', 'line']], ['cover', ['font', 'image']],
+    ['inlineSpell', ['on', 'hard', 'off']], ['focus', ['balanced', 'writing', 'speaking']], ['feedback', ['low', 'std', 'high']],
+    ['hand', ['right', 'left']], ['intel', ['suggest', 'auto']], ['accent2', ['en-GB', 'en-US']],
+    ['wordSize', ['S', 'M', 'L', 'XL']], ['swipeR', ['fav', 'later']], ['preset', ['relax', 'std', 'sprint', 'custom']],
+  ];
+  for (const [key, values] of enums) if (!values.includes(String(settings[key]))) throw new Error(`备份中的设置无效：${key}`);
+  for (const [key, min, max] of [['dailyNew', 5, 80], ['dailyPhrase', 2, 32], ['retention', 70, 97], ['dailyReview', 60, 500], ['groupSize', 4, 10], ['phraseGroup', 2, 8], ['leechAt', 3, 8]] as const) {
+    if (!Number.isFinite(settings[key]) || settings[key] < min || settings[key] > max) throw new Error(`备份中的数值超出范围：${key}`);
+  }
+  if (!Number.isFinite(settings.lineAdj) || settings.lineAdj < -0.06 || settings.lineAdj > 0.1 || !Array.isArray(settings.hidden) || !Array.isArray(settings.pinned) || [...settings.hidden, ...settings.pinned].some((id) => typeof id !== 'string')) throw new Error('备份中的界面设置格式有误');
+  for (const key of ['predict', 'sound', 'haptic', 'night', 'reduceMotion', 'showAll', 'masterCheck', 'showKeys', 'collapse'] as const) if (typeof settings[key] !== 'boolean') throw new Error(`备份中的开关设置无效：${key}`);
+  const validKey = (key: unknown) => { if (typeof key !== 'string') return false; const match = key.match(/^([wp])(\d+)$/); return !!match && +match[2] >= 1 && +match[2] <= (match[1] === 'w' ? 6000 : 2400); };
+  const numericItemFields = ['due', 'S', 'dif', 'reps', 'lap', 'err', 'sp', 'spRecent', 'last', 'cons'];
+  if (Object.keys(data.items).length > 8400 || Object.entries(data.items).some(([key, value]) => !validKey(key) || !record(value) || !['new', 'learning', 'review', 'mastered'].includes(value.st) || numericItemFields.some((field) => !Number.isFinite(value[field])) || !Array.isArray(value.dims) || value.dims.length < 3 || value.dims.some((n: unknown) => !Number.isFinite(n)))) throw new Error('备份中的学习记录格式有误');
+  for (const key of ['days', 'flags', 'suggestions', 'hidSuggest', 'hints'] as const) if (data[key] !== undefined && !record(data[key])) throw new Error(`备份中的统计数据格式有误：${key}`);
+  for (const key of ['receipts', 'log', 'confuse', 'recent'] as const) if (data[key] !== undefined && !Array.isArray(data[key])) throw new Error(`备份中的记录格式有误：${key}`);
+  if (data.schemes !== undefined && (!Array.isArray(data.schemes) || data.schemes.length > 8 || data.schemes.some((scheme: unknown) => !record(scheme) || typeof scheme.name !== 'string' || !record(scheme.s)))) throw new Error('备份中的方案格式有误');
+  const requiredLists = ['sys-recent', 'sys-leech', 'sys-later', 'sys-spell', 'sm-week', 'sm-forget'];
+  if (data.lists.length > 100 || data.lists.some((list: unknown) => !record(list) || typeof list.id !== 'string' || typeof list.name !== 'string' || !Array.isArray(list.keys) || list.keys.some((key: unknown) => !validKey(key))) || requiredLists.some((id) => !data.lists.some((list: any) => list.id === id))) throw new Error('备份中的清单格式有误');
+  const base = initial();
+  const plan = { ...base.plan, ...data.plan };
+  if (!['6.0', '6.5', '7.0', '7.5', '8.0'].includes(plan.target) || !['balanced', 'writing', 'speaking'].includes(plan.focus) || typeof plan.exam !== 'string' || (plan.exam && !/^\d{4}-\d{2}-\d{2}$/.test(plan.exam)) || !Number.isFinite(plan.dailyMin) || plan.dailyMin < 5 || plan.dailyMin > 600 || !Array.isArray(plan.known)) throw new Error('备份中的学习计划格式有误');
+  if (data.session !== null && data.session !== undefined && (!record(data.session) || !Array.isArray(data.session.tasks) || !Number.isInteger(data.session.i) || data.session.i < 0 || data.session.i > data.session.tasks.length || !data.session.tasks.every((task: unknown) => record(task) && validKey(task.key) && ['card', 'q', 'sum'].includes(task.kind)))) throw new Error('备份中的学习进度格式有误');
+  S = { ...base, ...data, settings, plan, items: data.items, lists: data.lists } as State;
+  flushNow(); subs.forEach((f) => f());
+}
 export function resetAll() { S = initial(); flushNow(); subs.forEach((f) => f()); }
 export function flag(name: string, v = 1) { if (!S.flags[name]) mutate((s) => { s.flags[name] = v; }); }
 export function labelOf(k: string) { return keyLabel(k); }

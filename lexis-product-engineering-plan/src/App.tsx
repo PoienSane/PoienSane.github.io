@@ -30,7 +30,7 @@ export default function App() {
     r.dataset.theme = st.theme; r.dataset.accent = st.accent; r.dataset.font = st.fontPack; r.dataset.density = st.density; r.dataset.night = st.night && (hour >= 22 || hour < 5) ? '1' : '0';
     r.style.setProperty('--la', String(st.lineAdj)); r.classList.toggle('reduce', st.reduceMotion);
     document.querySelector('meta[name=theme-color]')?.setAttribute('content', st.theme === 'paper' ? '#FAF7F2' : '#0A0D12');
-  }, [s.settings]);
+  }, [s.settings.theme, s.settings.accent, s.settings.fontPack, s.settings.density, s.settings.night, s.settings.lineAdj, s.settings.reduceMotion]);
   useEffect(() => { document.title = s.session ? `● 继续 ${s.session.i}/${s.session.tasks.length - 1} · Lexis` : 'Lexis · 雅思高阶 6000 词 + 2400 短语'; }, [s.session?.i, !!s.session]);
   /* ---------- 每日检查:考前模式 / 欢迎回来 / 连续未达标 ---------- */
   useEffect(() => {
@@ -100,7 +100,7 @@ export default function App() {
           <div className="hidden lg:block font-semibold">{!detail && route !== 'settings' ? LABEL[route] || '今日' : ''}</div>
           <div className="flex-1 flex justify-center">{showDock && <div className="hidden lg:block w-[360px]">{Dock}</div>}</div>
           <button className="ibtn" onClick={() => setUI({ guide: true })} aria-label="指引"><Icon n="guide" /></button>
-          <button className="ibtn" onClick={() => setUI({ cmd: true })} aria-label="命令"><Icon n="cmd" />{s.settings.showKeys || true ? <span className="kbd hidden md:inline-flex absolute -bottom-1 -right-2 bg-[var(--canvas)]">K</span> : null}</button>
+          <button className="ibtn" onClick={() => setUI({ cmd: true })} aria-label="命令"><Icon n="cmd" />{s.settings.showKeys && <span className="kbd hidden md:inline-flex absolute -bottom-1 -right-2 bg-[var(--canvas)]">K</span>}</button>
           <button className="ibtn" onClick={() => (location.hash = '#/settings')} aria-label="设置"><Icon n="settings" /></button>
         </header>
         {lost && <div className="flex items-center gap-2 px-3 py-1.5 text-sm fade-in" style={{ background: 'var(--accsoft)', color: 'var(--accent)' }}><span className="flex-1">要回到学习吗?</span><Btn v="t" onClick={() => { setLost(false); location.hash = '#/session'; }}>继续</Btn><Btn v="t" onClick={() => { setLost(false); mutate((x) => { x.flags.lostSnooze = Date.now(); }); }}>稍后</Btn></div>}

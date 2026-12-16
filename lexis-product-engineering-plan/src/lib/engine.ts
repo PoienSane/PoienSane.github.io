@@ -110,7 +110,7 @@ export function recordAnswer(_sess: Session, key: string, qt: string, ok: boolea
     if (!fresh && (wasDue || now - (it.ts || 0) > 6 * 3600000)) {
       const before = it.S; applyGrade(it, grade, wasDue, s); it.ts = now;
       if (!before || before < 7) { if (it.S >= 7 && !phrase) { const n = unlockCount(keyId(key)); if (n) notes.push(`解锁${n}条搭配短语`); } }
-      if (it.st === 'review' && it.S >= 60 && it.dims[0] > 0.8 && it.dims[1] > 0.8 && /yyy$/.test(it.h)) { it.st = 'mastered'; notes.push('已掌握'); }
+      if (it.st === 'review' && it.S >= 60 && it.dims[0] > 0.8 && it.dims[1] > 0.8 && /yyy$/.test(it.h) && (!s.settings.masterCheck || now - (it.stable || now) >= 30 * DAY)) { it.st = 'mastered'; notes.push('已掌握'); }
     } else if (fresh && !real) it.due = now;
     // 掌握验证(联动 22)
     if (it.pend && !phrase && ok && qt !== 'en2zh') { /* 验证在 Session 中单题处理 */ }
@@ -223,6 +223,7 @@ export function buildLearn(opts: { words?: number[]; phrases?: number[]; box?: n
 }
 export function buildReview(limit = 30, keys?: string[], light = false): Session {
   const s = getS(); const now = Date.now(); const rnd = mulberry(sd());
+  limit = Math.min(limit, s.settings.dailyReview);
   let due = keys || dueKeys(now, s);
   const nearExam = examDays(s) <= 14 && examDays(s) >= 0;
   // 关键度 = 遗忘风险 × 范围
