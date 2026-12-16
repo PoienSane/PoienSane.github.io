@@ -30,7 +30,7 @@ export default function App() {
     r.dataset.theme = st.theme; r.dataset.accent = st.accent; r.dataset.font = st.fontPack; r.dataset.density = st.density; r.dataset.night = st.night && (hour >= 22 || hour < 5) ? '1' : '0';
     r.style.setProperty('--la', String(st.lineAdj)); r.classList.toggle('reduce', st.reduceMotion);
     document.querySelector('meta[name=theme-color]')?.setAttribute('content', st.theme === 'paper' ? '#FAF7F2' : '#0A0D12');
-  }, [s.settings]);
+  }, [s.settings.theme, s.settings.accent, s.settings.fontPack, s.settings.density, s.settings.night, s.settings.lineAdj, s.settings.reduceMotion]);
   useEffect(() => { document.title = s.session ? `● 继续 ${s.session.i}/${s.session.tasks.length - 1} · Lexis` : 'Lexis · 雅思高阶 6000 词 + 2400 短语'; }, [s.session?.i, !!s.session]);
   /* ---------- 每日检查:考前模式 / 欢迎回来 / 连续未达标 ---------- */
   useEffect(() => {

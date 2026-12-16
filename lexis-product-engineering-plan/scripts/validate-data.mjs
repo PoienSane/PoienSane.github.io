@@ -9,6 +9,8 @@ const words = read('words.json');
 const phrases = read('phrases.json');
 const lock = read('lock.json');
 const fail = (message) => { console.error(`Lexis data validation failed: ${message}`); process.exitCode = 1; };
+let wordExamples = 0; let phraseExamples = 0;
+const hasChinese = (text) => /[\u3400-\u9fff]/u.test(text);
 
 if (words.length !== 6000 || lock.words !== 6000) fail(`expected 6,000 words; found ${words.length} (lock ${lock.words})`);
 if (phrases.length !== 2400 || lock.phrases !== 2400) fail(`expected 2,400 phrases; found ${phrases.length} (lock ${lock.phrases})`);
@@ -32,9 +34,19 @@ for (const p of phrases) {
   if (p.unit < 1 || p.unit > 120) fail(`phrase ${p.id} has invalid unit ${p.unit}`);
   else { phraseUnits[p.unit]++; if (p.k === 'a') anchoredUnits[p.unit]++; else freeUnits[p.unit]++; }
   for (const id of [...(p.anc || []), ...(p.rel || [])]) if (!words[id - 1] || words[id - 1].id !== id) fail(`phrase ${p.id} has invalid word anchor ${id}`);
-  for (const ex of p.ex || []) if (typeof ex.en !== 'string' || typeof ex.zh !== 'string') fail(`phrase ${p.id} has malformed example text`);
+  for (const ex of p.ex || []) {
+    phraseExamples++;
+    if (typeof ex.en !== 'string' || typeof ex.zh !== 'string') fail(`phrase ${p.id} has malformed example text`);
+    else if (!ex.en.trim() || !ex.zh.trim() || !hasChinese(ex.zh)) fail(`phrase ${p.id} has an untranslated or blank example`);
+  }
 }
-for (const w of words) for (const ex of w.ex || []) if (typeof ex.en !== 'string' || typeof ex.zh !== 'string') fail(`word ${w.id} has malformed example text`);
+for (const w of words) for (const ex of w.ex || []) {
+  wordExamples++;
+  if (typeof ex.en !== 'string' || typeof ex.zh !== 'string') fail(`word ${w.id} has malformed example text`);
+  else if (!ex.en.trim() || !ex.zh.trim() || !hasChinese(ex.zh)) fail(`word ${w.id} has an untranslated or blank example`);
+}
+if (wordExamples !== 12000) fail(`expected 12,000 word examples, found ${wordExamples}`);
+if (phraseExamples !== 2396) fail(`expected 2,396 phrase examples, found ${phraseExamples}`);
 for (let unit = 1; unit <= 120; unit++) {
   if (wordUnits[unit] !== 50) fail(`unit ${unit} has ${wordUnits[unit]} words, expected 50`);
   if (phraseUnits[unit] !== 20) fail(`unit ${unit} has ${phraseUnits[unit]} phrases, expected 20`);
