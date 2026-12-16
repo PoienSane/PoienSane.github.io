@@ -1,21 +1,24 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getWord, getPhrase, isPhraseKey, keyId, keyLabel, POS_COLOR, POS_SHORT, wk, WORDS, PTYPE_NAMES, formMap } from '../lib/data';
 import { useS, mutate, item, ensure, toggleFlag, snap, receipt, applyPatch, haptic, flushNow, today, Session, Task, bump, syncSys } from '../lib/store';
-import { makeQ, recordAnswer, judgeSpell, speak, sfx, finishLearn, QT_NAMES, SRC_NAMES, TRAIN_INFO } from '../lib/engine';
+import { makeQ, recordAnswer, judgeSpell, speak, sfx, finishLearn, buildFromKeys, startSession, QT_NAMES, SRC_NAMES, TRAIN_INFO } from '../lib/engine';
 import { Icon, Btn, Chip, FontCard, Ring, Sent, SpeakBtn, ReceiptLine, Prog, BigRing, setUI, openObj, useUI, useVV, PhraseHead } from './kit';
 
 const CAUSES: [string, string][] = [['nolisten', '没听清'], ['spell', '拼错'], ['confuse', '混淆'], ['unknown', '完全不会']];
 
 export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: Session; setSes: (f: (s: Session) => Session) => void; embedded?: boolean; onExit: () => void; onDone?: (ok: boolean) => void }) {
-  const st = useS(); const ui = useUI(); const vvh = useVV();
+  const st = useS(); const ui = useUI(); const vvh = useVV(); const drawerOpen = useRef(false); drawerOpen.current = !!ui.drawer;
   const tasks = ses.tasks; const t = tasks[ses.i] as Task | undefined;
   const q = useMemo(() => (t && t.kind === 'q' ? makeQ(t) : null), [t?.seed, t?.key, t?.qt, ses.i]);
-  const started = useRef(Date.now()); const undoStack = useRef<{ patch: any; i: number; resLen: number }[]>([]); const adv = useRef<any>(null);
+  const started = useRef(Date.now()); const undoStack = useRef<{ patch: any; i: number; resLen: number }[]>([]);
+  const advancedAt = useRef<number | null>(null); const hoverPause = useRef(false); const pauseUntil = useRef(0); const hiddenAt = useRef<number | null>(null); const forceManual = useRef(false);
+  const [timer, setTimer] = useState<{ total: number; left: number } | null>(null); const [choiceLock, setChoiceLock] = useState(false);
   const [reveal, setReveal] = useState(!st.settings.predict); const [selfTxt, setSelfTxt] = useState(''); const [checks, setChecks] = useState<boolean[]>([false, false, false]); const [hintN, setHintN] = useState(0);
   const [menu, setMenu] = useState(false); const [wrongRun, setWrongRun] = useState(0); const [rest, setRest] = useState(false); const [exp, setExp] = useState(false); const inRef = useRef<HTMLInputElement>(null);
   const typing = q?.mode === 'type' && ses.phase === 'ask';
-  useEffect(() => { started.current = Date.now(); setReveal(!st.settings.predict); setSelfTxt(''); setChecks([false, false, false]); setHintN(0); setExp(false); clearTimeout(adv.current); }, [ses.i]);
+  useEffect(() => { started.current = Date.now(); setReveal(!st.settings.predict); setSelfTxt(''); setChecks([false, false, false]); setHintN(0); setExp(false); advancedAt.current = null; forceManual.current = false; hoverPause.current = false; pauseUntil.current = 0; setTimer(null); }, [ses.i]);
   useEffect(() => { if (q?.speak && ses.phase === 'ask' && (q.qt === 'listen' || q.qt === 'dictation' || q.qt === 'pdictate')) { const id = setTimeout(() => speak(q.speak!), 250); return () => clearTimeout(id); } }, [ses.i]);
+  useEffect(() => { if (ses.i === 0) return; setChoiceLock(true); const id = window.setTimeout(() => setChoiceLock(false), 150); return () => clearTimeout(id); }, [ses.i]);
   useEffect(() => { setUI({ input: !!typing }); return () => setUI({ input: false }); }, [typing]);
   useEffect(() => { if (typing) setTimeout(() => inRef.current?.focus(), 60); }, [ses.i, typing]);
   // 学习内计时:仅前台活动
@@ -24,7 +27,6 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
 
   const next = (extra: Partial<Session> = {}) => setSes((s) => ({ ...s, i: s.i + 1, phase: 'ask', typed: '', sel: -1, last: Date.now(), fb: undefined, tries: 0, ...extra }));
   const advance = () => {
-    clearTimeout(adv.current);
     if (t?.kind === 'card') { markSeen(t.key); }
     next();
   };
@@ -41,20 +43,69 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
     const newWrong = ok || o.near ? 0 : wrongRun + 1; setWrongRun(newWrong);
     sfx(ok ? 'ok' : o.near ? 'soft' : 'bad'); haptic(ok ? 20 : [30, 40, 30]);
     setSes((s) => ({ ...s, phase: 'fb', fb: { ok, grade: r.grade, near: o.near }, typed: o.typed ?? s.typed, sel: s.sel, res: [...s.res, { key: t.key, qt: q.qt, ok: ok || !!o.near, ms, grade: o.selfGrade ?? r.grade, hint: q.mode === 'type' ? hintN : 0, cause }], tray: [...new Set([...s.tray, ...r.notes])], last: Date.now() }));
-    if (ok && st.settings.autoAdv > 0 && q.mode !== 'self' && !ses.known[t.key + '_x']) { adv.current = setTimeout(() => { advanceQ(); }, Math.max(400, st.settings.autoAdv + 300)); }
+    advancedAt.current = null;
     if (newWrong >= 5 && !rest) setRest(true);
   };
-  const advanceQ = () => { clearTimeout(adv.current); setSes((s) => ({ ...s, i: s.i + 1, phase: 'ask', typed: '', sel: -1, last: Date.now(), fb: undefined })); };
+  const advanceQ = () => {
+    if (ses.phase !== 'fb' || advancedAt.current === ses.i) return;
+    advancedAt.current = ses.i;
+    setSes((s) => s.i === ses.i && s.phase === 'fb' ? ({ ...s, i: s.i + 1, phase: 'ask', typed: '', sel: -1, last: Date.now(), fb: undefined }) : s);
+  };
+  useEffect(() => {
+    if (ses.phase === 'fb' && Date.now() - ses.last > 60000) { forceManual.current = true; setTimer(null); return; }
+    const lastAnswer = ses.res[ses.res.length - 1];
+    const eligible = ses.phase === 'fb' && !!ses.fb?.ok && !ses.fb?.near && (ses.fb?.grade || 0) > 2 && !lastAnswer?.hint && t?.kind === 'q' && q?.mode !== 'self'
+      && ses.kind !== 'learn' && ses.kind !== 'test' && st.settings.tempo !== 'manual' && !st.settings.reduceMotion && !rest && !forceManual.current;
+    if (!eligible || !t || !q) { setTimer(null); return; }
+    const word = isPhraseKey(t.key) ? null : getWord(keyId(t.key));
+    const phrase = isPhraseKey(t.key) ? getPhrase(keyId(t.key)) : null;
+    const gloss = word?.zh || phrase?.g || '';
+    const example = word?.ex.find((e) => !e.g) || word?.ex[0] || phrase?.ex[0];
+    const han = [...gloss].length + [...(example?.zh || '')].length * 0.6;
+    const englishWords = (example?.en.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*/g) || []).length;
+    let ms = Math.max(ses.fb?.grade === 4 ? 1200 : 2000, Math.min(6000, 800 + (han / 9 + englishWords / 3.5) * 1000));
+    if (ses.fb?.grade !== 4) ms *= ses.fb?.grade === 2 ? 1.5 : 1;
+    if (q.mode === 'type') ms *= 1.2;
+    if (st.settings.tempo === 'quick') ms = Math.max(1200, ms * 0.55);
+    ms = Math.min(6000, ms);
+    setTimer({ total: ms, left: ms });
+    let left = ms; let previous = Date.now(); const startAt = previous + 600;
+    const tick = window.setInterval(() => {
+      const now = Date.now();
+      const paused = now < startAt || document.hidden || !document.hasFocus() || hoverPause.current || now < pauseUntil.current
+        || forceManual.current || drawerOpen.current || ('speechSynthesis' in window && window.speechSynthesis.speaking);
+      if (!paused) left -= Math.max(0, now - previous);
+      previous = now;
+      if (left <= 0) { setTimer({ total: ms, left: 0 }); advanceQ(); }
+      else setTimer((old) => old && old.total === ms ? { ...old, left } : old);
+    }, 50);
+    const onScroll = () => { pauseUntil.current = Date.now() + 1500; };
+    const onVisibility = () => {
+      if (document.hidden) hiddenAt.current = Date.now();
+      else if (hiddenAt.current && Date.now() - hiddenAt.current > 60000) { forceManual.current = true; }
+      if (!document.hidden) hiddenAt.current = null;
+    };
+    const onBlur = () => { hoverPause.current = true; };
+    const onFocus = () => { hoverPause.current = false; pauseUntil.current = Date.now() + 1500; };
+    document.addEventListener('scroll', onScroll, true);
+    document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('blur', onBlur); window.addEventListener('focus', onFocus);
+    return () => { clearInterval(tick); document.removeEventListener('scroll', onScroll, true); document.removeEventListener('visibilitychange', onVisibility); window.removeEventListener('blur', onBlur); window.removeEventListener('focus', onFocus); };
+  }, [ses.i, ses.phase, ses.fb?.ok, ses.fb?.near, ses.fb?.grade, ses.kind, t?.key, q?.mode, st.settings.tempo, st.settings.reduceMotion, rest]);
+  useEffect(() => {
+    if (ses.phase === 'fb' && (ses.kind === 'learn' || (ses.fb?.grade || 0) <= 2 || item(t?.key || '').leech)) setExp(true);
+  }, [ses.i, ses.phase, ses.fb?.grade, ses.kind, t?.key]);
+  const pinFeedback = () => { forceManual.current = true; };
   const undo = () => {
-    const u = undoStack.current.pop(); if (!u) return; clearTimeout(adv.current);
+    const u = undoStack.current.pop(); if (!u) return; advancedAt.current = null; forceManual.current = true; setTimer(null);
     applyPatch(u.patch); setSes((s) => ({ ...s, i: u.i, phase: 'ask', typed: '', sel: -1, fb: undefined, res: s.res.slice(0, u.resLen) })); receipt('已撤销上一题', { scope: 'sess' });
   };
-  const pick = (i: number) => { if (!q || ses.phase !== 'ask' || q.mode !== 'choice') return; haptic(10); setSes((s) => ({ ...s, sel: i })); const o = q.opts[i]; answer(o.ok, { sel: o.label }); };
+  const pick = (i: number) => { if (!q || ses.phase !== 'ask' || q.mode !== 'choice' || choiceLock) return; haptic(10); setSes((s) => ({ ...s, sel: i })); const o = q.opts[i]; answer(o.ok, { sel: o.label }); };
   const submitType = () => {
     if (!q || !t) return; const txt = ses.typed.trim(); if (!txt) return;
-    const target = q.answer; const alts = isPhraseKey(t.key) ? [] : getWord(keyId(t.key)).forms.filter((f) => false && f);
+    const target = q.answer;
     if (isPhraseKey(t.key)) { const ok = txt.toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ') === target.toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' '); answer(ok, { typed: txt }); return; }
-    const j = judgeSpell(txt, target, alts); answer(j.ok, { near: j.near, typed: txt });
+    const j = judgeSpell(txt, target); answer(j.ok, { near: j.near, typed: txt });
   };
   // 键盘
   useEffect(() => {
@@ -63,6 +114,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
       if (typing || inInput) { if (e.key === 'Enter' && typing) { e.preventDefault(); submitType(); } else if (e.key === 'Tab' && typing && q?.hintText !== undefined) { e.preventDefault(); setHintN((h) => h + 1); } return; }
       if (!t) return;
       if (e.key === 'z' || e.key === 'Z') { undo(); return; }
+      if (e.key === 'p' || e.key === 'P') { forceManual.current = true; return; }
       if (t.kind === 'q' && ses.phase === 'ask' && q?.mode === 'choice' && /^[1-4]$/.test(e.key)) { pick(+e.key - 1); return; }
       if (e.key === 'Enter') { if (t.kind === 'card') advance(); else if (t.kind === 'sum') return; else if (ses.phase === 'fb') advanceQ(); }
       if (e.key === ' ') { e.preventDefault(); speak(keyLabel(t.key).replace(/…/g, '')); }
@@ -136,7 +188,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   if (!q) return null;
   const fb = ses.phase === 'fb'; const ok = !!ses.fb?.ok; const near = !!ses.fb?.near;
   const w = ph ? null : getWord(keyId(t.key)); const p = ph ? getPhrase(keyId(t.key)) : null;
-  const inferred = ses.res[ses.res.length - 1]?.cause;
+  const inferred = ses.res[ses.res.length - 1]?.cause; const marked = (ses.marked || []).includes(t.key);
   const ex = w ? w.ex.find((e) => !e.g) || w.ex[0] : p?.ex[0];
 
   /* ---------- 题干 ---------- */
@@ -157,7 +209,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
     <div className="space-y-1.5">
       {q.opts.map((o, i) => {
         const cls = fb ? (o.ok ? 'ok' : ses.sel === i ? 'bad' : 'dim') : ses.sel === i ? 'sel' : '';
-        return <button key={i} className={`opt ${cls}`} disabled={fb} onClick={() => pick(i)} aria-label={`选项 ${i + 1} ${o.label}`}><span className="keycap">{i + 1}</span><span className={`flex-1 ${q.qt === 'en2zh' || q.qt === 'upgrade' ? 'f-zh' : 'f-body'} text-[17px]`} style={q.qt === 'en2zh' ? { fontWeight: 500 } : undefined}>{o.label}</span>{fb && o.ok && <Icon n="check" c="var(--ok)" />}{fb && !o.ok && ses.sel === i && <Icon n="x" c="var(--bad)" />}</button>;
+        return <button key={i} className={`opt ${cls}`} disabled={fb || choiceLock} onClick={() => pick(i)} aria-label={`选项 ${i + 1} ${o.label}`}><span className="keycap">{i + 1}</span><span className={`flex-1 ${q.qt === 'en2zh' || q.qt === 'upgrade' ? 'f-zh' : 'f-body'} text-[17px]`} style={q.qt === 'en2zh' ? { fontWeight: 500 } : undefined}>{o.label}</span>{fb && o.ok && <Icon n="check" c="var(--ok)" />}{fb && !o.ok && ses.sel === i && <Icon n="x" c="var(--bad)" />}</button>;
       })}
     </div>
   ) : q.mode === 'type' ? (
@@ -181,20 +233,22 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
         {['形式正确', '介词对', '语域合适'].map((c, i) => <label key={c} className="flex items-center gap-2 text-sm"><input type="checkbox" checked={checks[i]} onChange={() => setChecks(checks.map((x, j) => (j === i ? !x : x)))} style={{ accentColor: 'var(--accent)' }} />{c}</label>)}</div>}
     </div>
   );
-  const diffMsg = near ? '差一点 · 不扣错次' : ok ? '答对了' : '答错了';
+  const diffMsg = near ? '差一点 · 不扣错次' : ok ? ses.kind === 'learn' ? '记住了 · 再写一遍?' : `对了 · ${keyLabel(t.key).slice(0, 10)}` : '答错了';
   const showCause = fb && !ok && !near;
+  const timerPaused = hoverPause.current || Date.now() < pauseUntil.current || document.hidden || !document.hasFocus() || drawerOpen.current || forceManual.current || ('speechSynthesis' in window && window.speechSynthesis.speaking);
   const feedback = fb && q.mode !== 'self' && (
-    <div className="mt-3 space-y-2 fade-in rise" aria-live="polite">
+    <div className="mt-3 space-y-2 fade-in rise" aria-live="polite" style={timer && timer.left <= 300 ? { opacity: 0.8, transition: 'opacity 200ms' } : undefined} onPointerEnter={() => { hoverPause.current = true; }} onPointerLeave={() => { hoverPause.current = false; pauseUntil.current = Date.now() + 1500; }} onClickCapture={pinFeedback} onFocusCapture={pinFeedback}>
       <div className="flex items-center gap-2"><Icon n={ok ? 'check' : near ? 'check' : 'x'} c={ok ? 'var(--ok)' : near ? 'var(--warn)' : 'var(--bad)'} sw={2.2} /><b style={{ color: ok ? 'var(--ok)' : near ? 'var(--warn)' : 'var(--bad)' }}>{diffMsg}</b>{!ok && <span className="text-sm text-sub">正确:</span>}{!ok && <b className="f-body text-[17px]">{q.answer}</b>}</div>
       {it.leech && !ok && w?.mn && <div className="text-sm card p-2">助记 · {w.mn}</div>}
       <div className="f-zh text-[17px]">{w ? <><span className="italic text-xs mr-1" style={{ color: POS_COLOR[w.p] }}>{POS_SHORT[w.p]}</span>{w.zh}</> : p!.g}</div>
-      {ex && (!ok || exp) ? <Sent en={ex.en} zh={ex.zh} target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} /> : ex ? <Sent en={ex.en} zh="" target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} /> : null}
+      {ex && (!ok || exp) ? <Sent en={ex.en} zh={ex.zh} target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} /> : ex ? <Sent en={ex.en} zh="" target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} showZh={false} /> : null}
       {it.note && <div className="text-sm text-sub">笔记 · {it.note}</div>}
-      <div className="flex items-center gap-1 flex-wrap"><button className="ibtn" aria-label="收藏" onClick={() => toggleFlag(t.key, 'fav')}><Icon n={it.fav ? 'starOn' : 'star'} c={it.fav ? 'var(--warn)' : undefined} /></button><SpeakBtn text={keyLabel(t.key)} /><button className="ibtn" aria-label="笔记" onClick={() => setUI({ drawer: { type: 'notes', key: t.key } })}><Icon n="note" /></button><button className="ibtn" aria-label="再练这个" onClick={() => setUI({ drawer: { type: 'mini', key: t.key } })}><Icon n="drill" /></button><button className="text-sm text-sub px-2" onClick={() => setExp(!exp)}>{exp ? '收起' : '展开 ›'}</button>
+      <div className="flex items-center gap-1 flex-wrap"><button className="text-sm px-2 py-1 rounded-lg" aria-pressed={marked} onClick={() => setSes((s) => ({ ...s, marked: marked ? (s.marked || []).filter((k) => k !== t.key) : [...new Set([...(s.marked || []), t.key]) ] }))}>{marked ? '⚑ 已标记' : '⚑ 回头看'}</button><button className="ibtn" aria-label="收藏" onClick={() => toggleFlag(t.key, 'fav')}><Icon n={it.fav ? 'starOn' : 'star'} c={it.fav ? 'var(--warn)' : undefined} /></button><SpeakBtn text={keyLabel(t.key)} /><button className="ibtn" aria-label="笔记" onClick={() => setUI({ drawer: { type: 'notes', key: t.key } })}><Icon n="note" /></button><button className="ibtn" aria-label="再练这个" onClick={() => setUI({ drawer: { type: 'mini', key: t.key } })}><Icon n="drill" /></button><button className="text-sm text-sub px-2" onClick={() => setExp(!exp)}>{exp ? '收起' : '展开 ›'}</button>
         <button className="text-sm px-2" style={{ color: 'var(--accent)' }} onClick={() => openObj(t.key)}>词条</button></div>
       {exp && w && <div className="text-sm space-y-1 fade-in">{w.syn.length > 0 && <div><span className="text-sub">近义 </span>{w.syn.join(' · ')}</div>}{w.ph[0] && <div><span className="text-sub">搭配 </span><span className="f-body">{getPhrase(w.ph[0]).p}</span></div>}{w.mn && <div><span className="text-sub">助记 </span>{w.mn}</div>}</div>}
       {showCause && <div className="flex flex-wrap items-center gap-1.5"><span className="text-xs text-sub">原因</span>{CAUSES.map(([id, l]) => <Chip key={id} sm on={inferred === id} onClick={() => { mutate((s) => { const x = ensure(s, t.key); x.cause = [...(x.cause || []).slice(0, -1), id]; if (id === 'confuse' && w) { const sel = q.opts[ses.sel]?.label; const o = sel && WORDS.find((z) => z.w === sel); if (o) { s.confuse.push([w.id, o.id]); } } }); setSes((s) => ({ ...s, res: s.res.map((r, i) => (i === s.res.length - 1 ? { ...r, cause: id } : r)) })); if (id === 'confuse') receipt('已记入易混对', { scope: 'sess' }); }}>{l}</Chip>)}</div>}
       <ReceiptLine scope="sess" />
+      {timer && <div className="h-[2px] overflow-hidden" role="progressbar" aria-label="自动继续倒计时" aria-valuemin={0} aria-valuemax={timer.total} aria-valuenow={Math.round(timer.left)}><div style={{ width: `${Math.max(0, timer.left / timer.total * 100)}%`, height: '100%', background: timerPaused ? 'var(--sub)' : 'var(--accent)', transition: 'width 50ms linear' }} /></div>}
     </div>
   );
   const typeBar = q.mode === 'type' && !fb;
@@ -262,6 +316,12 @@ function Summary({ ses, onExit, setSes, embedded }: { ses: Session; onExit: () =
   }, []);
   const spellWrong = res.filter((r) => !r.ok && (r.qt === 'spell' || r.qt === 'dictation' || r.qt === 'pdictate')).map((r) => r.key);
   const wrong = [...new Set(res.filter((r) => !r.ok).map((r) => r.key))];
+  const markedKeys = [...new Set(ses.marked || [])];
+  const slowOrHint = [...new Set(res.filter((r) => r.ok && (r.ms > 6000 || r.hint > 0 || r.grade <= 2) && !wrong.includes(r.key)).map((r) => r.key))];
+  const seenReview = new Set([...wrong, ...slowOrHint]);
+  const markedOnly = markedKeys.filter((k) => !seenReview.has(k)); markedOnly.forEach((k) => seenReview.add(k));
+  const allCorrect = [...new Set(res.filter((r) => r.ok).map((r) => r.key))].filter((k) => !seenReview.has(k));
+  const reviewGroups = [{ title: '答错', keys: wrong }, { title: '答对但慢或用了提示', keys: slowOrHint }, { title: '回头看', keys: markedOnly }, { title: '其他答对', keys: allCorrect }].filter((g) => g.keys.length);
   const times: Record<string, number[]> = {}; res.forEach((r) => (times[r.qt] = [...(times[r.qt] || []), r.ms]));
   const maxT = Math.max(1, ...Object.values(times).map((v) => v.reduce((a, b) => a + b, 0) / v.length));
   const suggest = spellWrong.length >= 3 ? { t: `拼写错 ${spellWrong.length} 个`, a: '加入错题默写', run: () => { setUI({ drawer: { type: 'lists', key: spellWrong[0] } }); } } : wrong.length ? { t: `${wrong.length} 个答错`, a: '再练这些', run: () => { setUI({ drawer: { type: 'mini', key: wrong[0] } }); } } : { t: '全部答对', a: '', run: () => { } };
@@ -278,6 +338,8 @@ function Summary({ ses, onExit, setSes, embedded }: { ses: Session; onExit: () =
       </> : <div className="flex justify-center py-2"><BigRing v={acc} s={96} w={9} c={acc >= 0.8 ? 'var(--ok)' : 'var(--warn)'}><b className="text-xl">{Math.round(acc * 100)}%</b></BigRing></div>}
       {ses.kind !== 'learn' && ses.kind !== 'test' && <div className="text-left space-y-1.5 max-w-sm mx-auto">{Object.entries(times).map(([qt, v]) => <div key={qt} className="flex items-center gap-2 text-xs"><span className="w-20 text-sub">{QT_NAMES[qt]}</span><div className="flex-1"><Prog v={v.reduce((a, b) => a + b, 0) / v.length / maxT} h={5} /></div><span className="w-10 text-right text-sub">{(v.reduce((a, b) => a + b, 0) / v.length / 1000).toFixed(1)}s</span></div>)}</div>}
       {ses.kind === 'test' && <p className="text-sub">已按结果校准起点,计划已更新。</p>}
+      {ses.kind === 'test' && <div className="text-left space-y-3 max-w-xl mx-auto">{reviewGroups.map((g) => <section key={g.title}><h3 className="text-sm font-semibold mb-1">{g.title} · {g.keys.length}</h3><div className="space-y-1">{g.keys.map((k) => <button key={k} className="row hv w-full text-left px-2 rounded-lg" onClick={() => openObj(k)}><span className="f-head text-lg">{keyLabel(k)}</span><span className="text-sm text-sub truncate">{isPhraseKey(k) ? getPhrase(keyId(k)).g : getWord(keyId(k)).zh}</span><span className="text-accent">›</span></button>)}</div></section>)}</div>}
+      {markedKeys.length > 0 && <div className="flex items-center justify-center gap-2"><span className="text-sm text-sub">回头看 · {markedKeys.length}</span><Btn v="s" onClick={() => startSession(buildFromKeys(markedKeys, '回头看复习'))}>复习标记项</Btn></div>}
       {near.length > 0 && <div><div className="text-xs text-sub mb-1">差一点的词</div><div className="flex gap-2 overflow-x-auto nosb justify-center">{near.map((k) => <div key={k} className="flex-none w-44"><FontCard k={k} size="card" dblFav={false} onClick={() => { }} /></div>)}</div></div>}
       {ses.tray.length > 0 && <div className="flex flex-wrap justify-center gap-1.5">{ses.tray.map((n) => <Chip key={n} sm on>{n}</Chip>)}</div>}
       {suggest.a && <div className="flex items-center justify-center gap-2 text-sm"><span className="text-sub">下一步 · {suggest.t}</span><Btn v="s" onClick={suggest.run}>{suggest.a}</Btn></div>}

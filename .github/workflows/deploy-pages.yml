@@ -51,6 +51,12 @@ jobs:
           npm run typecheck
           npm test
           npm run build
+      - name: Install and build Lexis
+        working-directory: lexis-product-engineering-plan
+        run: |
+          npm ci
+          npm run validate:data
+          npm run build
       - name: Build static site
         working-directory: apps/physic
         run: |

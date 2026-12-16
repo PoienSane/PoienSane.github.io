@@ -11,7 +11,7 @@ const out = path.resolve(outArg), target = path.resolve(targetArg);
 if (target === repo || target.startsWith(repo + path.sep)) throw Error('预览目标必须在仓库之外');
 if (target === out || target.startsWith(out + path.sep) || out.startsWith(target + path.sep)) throw Error('构建输出与目标不能重叠');
 if (fs.existsSync(target) && fs.readdirSync(target).length) throw Error('预览目标必须为空');
-for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html'), path.join(repo, 'apps/ocr/dist/index.html')]) {
+for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html'), path.join(repo, 'apps/ocr/dist/index.html'), path.join(repo, 'lexis-product-engineering-plan/dist/index.html')]) {
   if (!fs.existsSync(required)) throw Error(`缺少必需文件: ${required}`);
 }
 fs.mkdirSync(target, {recursive:true});
@@ -19,12 +19,13 @@ fs.copyFileSync(path.join(repo,'index.html'),path.join(target,'index.html'));
 fs.cpSync(path.join(repo,'chess'),path.join(target,'chess'),{recursive:true});
 fs.cpSync(path.join(repo,'markdown'),path.join(target,'markdown'),{recursive:true});
 fs.cpSync(path.join(repo,'apps/ocr/dist'),path.join(target,'ocr'),{recursive:true});
+fs.cpSync(path.join(repo,'lexis-product-engineering-plan/dist'),path.join(target,'lexis'),{recursive:true});
 fs.cpSync(out,path.join(target,'physic'),{recursive:true});
 fs.writeFileSync(path.join(target,'.nojekyll'),'');
 
 // Catch the most common GitHub Pages 404 regression before creating an artifact:
-// the package must include both the root landing page and the OCR app at /ocr/,
-// and the app's relative entry assets must actually exist in the copied tree.
+// the package must include the root landing page and both standalone apps,
+// and their local entry assets must exist in the copied tree.
 const publishedOcr = path.join(target, 'ocr');
 const publishedOcrIndex = path.join(publishedOcr, 'index.html');
 if (!fs.existsSync(path.join(target, 'index.html')) || !fs.existsSync(publishedOcrIndex)) {
@@ -41,4 +42,20 @@ for (const ref of assetRefs) {
 if (!/href=["']ocr\/["']/.test(fs.readFileSync(path.join(target, 'index.html'), 'utf8'))) {
   throw Error('站点首页缺少指向 /ocr/ 的导航链接');
 }
-console.log(`站点预览打包并通过路由检查：/、/ocr/；共检查 ${assetRefs.length} 个 OCR 入口资源。`);
+const publishedLexis = path.join(target, 'lexis');
+const publishedLexisIndex = path.join(publishedLexis, 'index.html');
+if (!fs.existsSync(publishedLexisIndex)) throw Error('发布包缺少 /lexis/index.html');
+const lexisHtml = fs.readFileSync(publishedLexisIndex, 'utf8');
+const lexisRefs = [...lexisHtml.matchAll(/(?:src|href)=["']([^"'#]+)["']/g)]
+  .map((match) => match[1])
+  .filter((ref) => !/^(?:[a-z][a-z\d+.-]*:|\/\/|\/)/i.test(ref));
+for (const ref of lexisRefs) {
+  const assetPath = path.resolve(publishedLexis, ref);
+  if (!assetPath.startsWith(publishedLexis + path.sep) || !fs.existsSync(assetPath)) {
+    throw Error(`Lexis 发布包引用了缺失或越界资源: ${ref}`);
+  }
+}
+if (!/href=["']lexis\/["']/.test(fs.readFileSync(path.join(target, 'index.html'), 'utf8'))) {
+  throw Error('站点首页缺少指向 /lexis/ 的导航链接');
+}
+console.log(`站点预览打包并通过路由检查：/、/ocr/、/lexis/；检查 ${assetRefs.length} 个 OCR 和 ${lexisRefs.length} 个 Lexis 入口资源。`);

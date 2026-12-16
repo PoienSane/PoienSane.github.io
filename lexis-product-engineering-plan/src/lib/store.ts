@@ -13,23 +13,23 @@ export type Item = {
 };
 export type Settings = {
   theme: 'ink' | 'paper' | 'black' | 'contrast'; accent: string; fontPack: 'classic' | 'modern' | 'easy'; density: 'compact' | 'std' | 'loose'; lineAdj: number;
-  cover: 'font' | 'image'; dailyNew: number; dailyPhrase: number; retention: number; inlineSpell: 'on' | 'hard' | 'off'; autoAdv: number; focus: 'balanced' | 'writing' | 'speaking';
+  cover: 'font' | 'image'; dailyNew: number; dailyPhrase: number; retention: number; inlineSpell: 'on' | 'hard' | 'off'; tempo: 'smart' | 'manual' | 'quick'; focus: 'balanced' | 'writing' | 'speaking';
   feedback: 'low' | 'std' | 'high'; hand: 'right' | 'left'; intel: 'suggest' | 'auto'; groupSize: number; phraseGroup: number; predict: boolean; sound: boolean; haptic: boolean;
   accent2: 'en-GB' | 'en-US'; night: boolean; reduceMotion: boolean; showAll: boolean; wordSize: 'S' | 'M' | 'L' | 'XL'; dailyReview: number; scheduler: 'fsrs' | 'classic' | 'sm2';
   leechAt: number; masterCheck: boolean; showKeys: boolean; swipeR: 'fav' | 'later'; boxMode: 'boxes' | 'line'; preset: 'relax' | 'std' | 'sprint';
-  hidden: string[]; pinned: string[];
+  hidden: string[]; pinned: string[]; collapse: boolean;
 };
 export const DEFAULTS: Settings = {
-  theme: 'ink', accent: 'blue', fontPack: 'classic', density: 'std', lineAdj: 0, cover: 'font', dailyNew: 20, dailyPhrase: 8, retention: 90, inlineSpell: 'on', autoAdv: 400,
+  theme: 'ink', accent: 'blue', fontPack: 'classic', density: 'std', lineAdj: 0, cover: 'font', dailyNew: 20, dailyPhrase: 8, retention: 90, inlineSpell: 'on', tempo: 'smart',
   focus: 'balanced', feedback: 'std', hand: 'right', intel: 'suggest', groupSize: 6, phraseGroup: 4, predict: true, sound: true, haptic: true, accent2: 'en-GB', night: true,
   reduceMotion: false, showAll: false, wordSize: 'M', dailyReview: 220, scheduler: 'fsrs', leechAt: 4, masterCheck: true, showKeys: false, swipeR: 'fav', boxMode: 'boxes', preset: 'std',
-  hidden: [], pinned: [],
+  hidden: [], pinned: [], collapse: false,
 };
 export type Task = { key: string; kind: 'card' | 'q' | 'sum'; qt?: string; seed: number; src: string; step?: string; grp?: number; hint?: number };
 export type Session = {
   id: string; kind: 'learn' | 'review' | 'train' | 'test' | 'mini' | 'light' | 'stage'; title: string; tasks: Task[]; i: number; phase: 'ask' | 'fb'; typed: string; sel: number; known: Record<string, number>;
   res: { key: string; qt: string; ok: boolean; ms: number; grade: number; hint: number; cause?: string }[]; start: number; active: number; paused?: number; box?: number; tray: string[]; sync: number; last: number;
-  fb?: { ok: boolean; grade: number; near?: boolean }; ret?: string; tries?: number; repeat?: number; sumDots?: number[];
+  fb?: { ok: boolean; grade: number; near?: boolean }; ret?: string; tries?: number; repeat?: number; sumDots?: number[]; marked?: string[];
 };
 export type Receipt = { id: string; text: string; ts: number; patch?: Patch; link?: string; scope?: string; log?: boolean };
 export type Patch = { items?: Record<string, Item | null>; lists?: List[]; settings?: Partial<Settings>; plan?: Plan };
@@ -58,10 +58,15 @@ function initial(): State {
     days: {}, session: null, receipts: [], log: [], confuse: [], flags: {}, recent: [], schemes: [], hints: {}, created: Date.now(), lastOpen: Date.now(), suggestions: {}, hidSuggest: {},
   };
 }
+function normalizeSettings(saved: Partial<Settings> & { autoAdv?: number } = {}): Settings {
+  const next = { ...DEFAULTS, ...saved, tempo: saved.tempo || (saved.autoAdv === 0 ? 'manual' : 'smart') } as Settings & { autoAdv?: number };
+  delete next.autoAdv;
+  return next;
+}
 function load(): State {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) { const s = JSON.parse(raw); const b = initial(); return { ...b, ...s, settings: { ...DEFAULTS, ...s.settings }, plan: { ...b.plan, ...s.plan } }; }
+    if (raw) { const s = JSON.parse(raw); const b = initial(); return { ...b, ...s, settings: normalizeSettings(s.settings), plan: { ...b.plan, ...s.plan } }; }
   } catch { /* ignore */ }
   return initial();
 }
@@ -159,7 +164,7 @@ export function stateOf(k: string): 'new' | 'learning' | 'review' | 'mastered' |
 }
 export const STATE_NAMES: Record<string, string> = { new: '新词', learning: '学习中', review: '复习', mastered: '已掌握', leech: '顽固', hid: '隐藏', later: '稍后' };
 export function exportData() { return JSON.stringify(S); }
-export function importData(txt: string) { const s = JSON.parse(txt); S = { ...initial(), ...s, settings: { ...DEFAULTS, ...s.settings } }; flushNow(); subs.forEach((f) => f()); }
+export function importData(txt: string) { const s = JSON.parse(txt); S = { ...initial(), ...s, settings: normalizeSettings(s.settings) }; flushNow(); subs.forEach((f) => f()); }
 export function resetAll() { S = initial(); flushNow(); subs.forEach((f) => f()); }
 export function flag(name: string, v = 1) { if (!S.flags[name]) mutate((s) => { s.flags[name] = v; }); }
 export function labelOf(k: string) { return keyLabel(k); }
