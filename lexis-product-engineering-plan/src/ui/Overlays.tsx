@@ -8,9 +8,18 @@ import { Icon, Btn, Chip, Seg, FontCard, Ring, Label, setUI, useUI, openObj, Rec
 type Res = { id: string; kind: string; label: string; sub?: string; k?: string; run: () => void; preview?: string; alt?: { l: string; run: () => void }[] };
 const PAGES: [string, string, string][] = [['今日', '#/', 'today'], ['词库', '#/lib?seg=words', 'lib'], ['短语', '#/lib?seg=phrases', 'lib'], ['地图', '#/lib?seg=map', 'map'], ['清单', '#/lib?seg=lists', 'list'], ['训练', '#/train', 'train'], ['计划', '#/plan', 'plan'], ['设置', '#/settings', 'settings']];
 const SETS: [string, string][] = [['主题', 'theme'], ['强调色', 'accent'], ['字体包', 'font'], ['每日新词', 'daily'], ['保持率', 'retention'], ['学习内默写', 'spell'], ['单手模式', 'hand'], ['导入导出', 'data']];
+const PARAM_GUIDE: [string, string][] = [['每日新词 25', '调整每日新词量'], ['考试 6月15日', '设置考试日期并查看倒计时'], ['学 is:new topic:环境', '按筛选条件开始学习'], ['默写 错题', '默写近 7 天错词'], ['侧重 写作', '可选：写作、口语、均衡']];
+const QUERY_GUIDE: [string, string][] = [
+  ['is:new', '状态：new / learning / review / mastered / leech / later / hidden'], ['kind:phrase', '对象类型：phrase 或 word'],
+  ['pos:n', '词性：n / v / adj / adv'], ['topic:环境', '按主题筛选'], ['tier:adv', '词库层级：base / core / adv / ext'],
+  ['unit:1-5', '单元编号或范围'], ['level:pro', '词条级别：pro / plus'], ['freq:<1000', '词频比较：<、>、<=、>='],
+  ['due:<=3', '到期时间（天）'], ['errors:>=2', '错题次数'], ['stability:<2', '记忆稳定度'], ['cause:拼写', '按记录的错因筛选'],
+  ['list:清单名', '指定清单'], ['fav:1', '收藏状态：1 或 0'], ['spell:any', '有拼写提示的词'], ['type:动词短语', '短语类型'],
+  ['use:写作', '短语用途：写作 / 口语 / 写作/口语'], ['reg:spoken', '语域：spoken / formal'], ['anchor:word', '含指定锚定词的短语'],
+];
 
 export function Command({ onClose }: { onClose: () => void }) {
-  const s = useS(); const [v, setV] = useState(''); const [scope, setScope] = useState('全部'); const [cur, setCur] = useState(0); const [menu, setMenu] = useState(false); const ref = useRef<HTMLInputElement>(null);
+  const s = useS(); const [v, setV] = useState(''); const [scope, setScope] = useState('全部'); const [cur, setCur] = useState(0); const [menu, setMenu] = useState(false); const [guideOpen, setGuideOpen] = useState(false); const ref = useRef<HTMLInputElement>(null);
   const na = nextAction(s);
   useEffect(() => { ref.current?.focus(); setUI({ input: true }); return () => setUI({ input: false }); }, []);
   const go = (fn: () => void) => () => { onClose(); setTimeout(fn, 0); };
@@ -42,21 +51,9 @@ export function Command({ onClose }: { onClose: () => void }) {
         ['轻量复习', '状态不佳时缩短今日任务', () => startSession(buildReview(10, undefined, true))],
       ];
       out.push({ group: '所有动作', items: actions.map(([label, sub, action]) => ({ id: `act-${label}`, kind: '动作', label, sub, run: go(action) })) });
-      const syntax: [string, string][] = [
-        ['每日新词 25', '调整每日新词量'], ['考试 6月15日', '设置考试日期并查看倒计时'], ['学 is:new topic:环境', '按筛选条件开始学习'],
-        ['默写 错题', '默写近 7 天错词'], ['侧重 写作', '可选：写作、口语、均衡'],
-      ];
-      out.push({ group: '参数命令 · 点选后补全', items: syntax.map(([sample, sub]) => ({ id: `syntax-${sample}`, kind: '格式', label: sample, sub, run: () => setV(sample) })) });
+      out.push({ group: '参数命令 · 点选后补全', items: PARAM_GUIDE.map(([sample, sub]) => ({ id: `syntax-${sample}`, kind: '格式', label: sample, sub, run: () => setV(sample) })) });
       out.push({ group: '所有设置入口', items: SETS.map(([label]) => ({ id: `st${label}`, kind: '设置', label, sub: '打开对应设置', run: go(() => { location.hash = '#/settings?q=' + encodeURIComponent(label); }) })) });
-      const querySyntax: [string, string][] = [
-        ['is:new', '状态：new / learning / review / mastered / leech / later / hidden'], ['kind:phrase', '对象类型：phrase 或 word'],
-        ['pos:n', '词性：n / v / adj / adv'], ['topic:环境', '按主题筛选'], ['tier:adv', '词库层级：base / core / adv / ext'],
-        ['unit:1-5', '单元编号或范围'], ['level:pro', '词条级别：pro / plus'], ['freq:<1000', '词频比较：<、>、<=、>='],
-        ['due:<=3', '到期时间（天）'], ['errors:>=2', '错题次数'], ['stability:<2', '记忆稳定度'], ['cause:拼写', '按记录的错因筛选'],
-        ['list:清单名', '指定清单'], ['fav:1', '收藏状态：1 或 0'], ['spell:any', '有拼写提示的词'], ['type:动词短语', '短语类型'],
-        ['use:写作', '短语用途：写作 / 口语 / 写作/口语'], ['reg:spoken', '语域：spoken / formal'], ['anchor:word', '含指定锚定词的短语'],
-      ];
-      out.push({ group: '筛选语法 · 点选查看结果', items: querySyntax.map(([query, sub]) => ({ id: `query-${query}`, kind: '筛选', label: `学 ${query}`, sub, run: () => setV(`学 ${query}`) })) });
+      out.push({ group: '筛选语法 · 点选查看结果', items: QUERY_GUIDE.map(([query, sub]) => ({ id: `query-${query}`, kind: '筛选', label: `学 ${query}`, sub, run: () => setV(`学 ${query}`) })) });
       return out;
     }
     if (scope === '全部' || scope === '词') { const r = WORDS.filter((w) => w.w.startsWith(q) || w.zh.includes(q) || (q.length > 2 && w.w.includes(q))).sort((a, b) => Number(b.w.startsWith(q)) - Number(a.w.startsWith(q))).slice(0, 5).map(wordRes); if (r.length) out.push({ group: '词', items: r }); }
@@ -86,11 +83,12 @@ export function Command({ onClose }: { onClose: () => void }) {
       <div className="pop relative flex flex-col w-full md:w-[680px] md:mt-[10vh] md:rounded-2xl fade-in" style={{ maxHeight: 'min(72vh, 600px)', height: typeof window !== 'undefined' && window.innerWidth < 768 ? '100%' : undefined, boxShadow: 'var(--shadow3)', background: 'var(--pop)' }}>
         <div className="flex items-center gap-2 px-3 h-14 flex-none" style={{ borderBottom: '1px solid var(--popline)' }}>
           <span className="f-mono text-xl" style={{ color: 'var(--accent)' }}>›</span>
-          <input ref={ref} value={v} onChange={(e) => setV(e.target.value)} onKeyDown={key} placeholder="搜索或跳转…" className="flex-1 bg-transparent min-w-0 text-[16px]" aria-label="命令输入" />
-          <button className="chip sm" onClick={() => setScope(SCOPES[(SCOPES.indexOf(scope) + 1) % SCOPES.length])}>{scope}</button><span className="kbd hidden md:inline-flex">Esc</span><button className="ibtn md:hidden" onClick={onClose} aria-label="关闭"><Icon n="x" /></button>
+          <input ref={ref} value={v} onChange={(e) => setV(e.target.value)} onKeyDown={key} placeholder="搜索词条、页面，或输入命令…" className="flex-1 bg-transparent min-w-0 text-[16px]" aria-label="搜索词条、页面或输入命令" />
+          <button className="chip sm" onClick={() => setGuideOpen((open) => !open)} aria-expanded={guideOpen} aria-controls="command-guide">指令表</button><button className="chip sm" onClick={() => setScope(SCOPES[(SCOPES.indexOf(scope) + 1) % SCOPES.length])} aria-label={`搜索范围：${scope}，点击切换`}>{scope}</button><span className="kbd hidden md:inline-flex">Esc</span><button className="ibtn md:hidden" onClick={onClose} aria-label="关闭"><Icon n="x" /></button>
         </div>
         <div className="flex flex-1 min-h-0">
           <div className="scroll flex-1 p-2">
+            {guideOpen && <section id="command-guide" className="card p-3 m-1 mb-3 space-y-3" aria-label="全部可用命令"><div className="flex items-center gap-2"><div className="font-semibold text-sm flex-1">指令速查</div><span className="text-[11px] text-sub">{PARAM_GUIDE.length} 条命令 · {QUERY_GUIDE.length} 个筛选字段</span><button className="ibtn" aria-label="关闭指令表" onClick={() => setGuideOpen(false)}><Icon n="x" s={14} /></button></div><p className="text-xs text-sub">点任一示例即可填入输入框；按回车查看结果或执行。</p><div><div className="text-xs text-sub font-semibold mb-1">快捷命令</div><div className="grid grid-cols-1 md:grid-cols-2 gap-1">{PARAM_GUIDE.map(([sample, description]) => <button key={sample} className="row rounded-lg px-2 text-left" style={{ minHeight: 38, background: 'var(--card)' }} onClick={() => { setV(sample); ref.current?.focus(); }}><code className="text-xs text-accent">{sample}</code><span className="text-xs text-sub ml-auto">{description}</span></button>)}</div></div><div><div className="text-xs text-sub font-semibold mb-1">完整筛选字段（输入“学 字段:值”）</div><div className="grid grid-cols-1 md:grid-cols-2 gap-1">{QUERY_GUIDE.map(([sample, description]) => <button key={sample} className="row rounded-lg px-2 text-left" style={{ minHeight: 38, background: 'var(--card)' }} onClick={() => { setV(`学 ${sample}`); ref.current?.focus(); }}><code className="text-xs text-accent">{sample}</code><span className="text-xs text-sub ml-auto">{description}</span></button>)}</div></div></section>}
             {param && <div className="mb-1"><div className="text-[11px] text-sub px-2 py-1 font-semibold">命令</div><button className="row" data-command-index={0} style={{ minHeight: 44, background: cur === 0 ? 'var(--hov)' : undefined }} onMouseEnter={() => setCur(0)} onClick={param.run}><Icon n="cmd" c="var(--accent)" /><div className="flex-1"><div className="font-medium">{param.label}</div><div className="text-sm" style={{ color: 'var(--accent)' }}>{param.preview}</div></div><span className="kbd">Enter</span></button>{param.alt?.map((a) => <Btn key={a.l} v="t" onClick={a.run}>{a.l}</Btn>)}</div>}
             {results.map((g) => <div key={g.group} className="mb-1"><div className="text-[11px] text-sub px-2 py-1 font-semibold">{g.group}</div>{g.items.map((r) => { const my = idx++; return (
               <div key={r.id}><button className="row" data-command-index={my} aria-current={cur === my ? 'true' : undefined} style={{ minHeight: window.innerWidth < 768 ? 44 : 36, background: cur === my ? 'var(--hov)' : undefined }} onMouseEnter={() => setCur(my)} onClick={r.run}>{r.k ? <><div className="flex-1 min-w-0"><FontCard k={r.k} size="list" /></div><span className="text-sub text-[13px] truncate max-w-[40%]">{r.sub}</span><Ring st={stateOf(r.k)} s={15} /></> : <><Icon n={r.kind === '页面' ? 'chev' : 'cmd'} s={16} c="var(--sub)" /><div className="flex-1">{r.label}{r.sub && <span className="text-sub text-sm ml-2">{r.sub}</span>}</div><span className="text-[11px] text-sub">{r.kind}</span></>}</button>
@@ -150,6 +148,7 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
   const apply = () => mutate((st) => { st.plan.target = target; st.plan.exam = exam; st.plan.focus = focus; st.settings.focus = focus; st.plan.start = Date.now(); });
   const chooseTheme = (theme: 'ink' | 'paper' | 'black' | 'contrast') => {
     document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme === 'paper' ? '#FAF7F2' : theme === 'black' || theme === 'contrast' ? '#000000' : '#0A0D12');
     mutate((st) => { st.settings.theme = theme; });
   };
   const pc = planCalc({ ...s, plan: { ...s.plan, target } });
@@ -165,7 +164,7 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
         {step === 1 && <div className="space-y-4 fade-in"><h1 className="text-2xl font-semibold">找到你的起点</h1><p className="text-sub">40 题自适应体检,约 3 分钟。也可以先跳过,直接学第一组。</p>
           <div className="card p-3 text-sm space-y-1"><div>按每日新词 {s.settings.dailyNew} 计算:约 <b>{pc.days}</b> 天学完 · 预计 {pc.finish.getMonth() + 1} 月 {pc.finish.getDate()} 日</div><div className="text-sub">词轨 {pc.remW} 词 · 短语轨 {pc.remP} 条 · 每日约 {pc.minutes} 分钟</div></div>
           <div className="flex gap-2"><Btn v="s" lg className="flex-1" onClick={() => setStep(2)}>跳过体检</Btn><Btn lg className="flex-[2]" onClick={() => finish(true)}>3 分钟体检</Btn></div></div>}
-        {step === 2 && <div className="space-y-4 fade-in"><h1 className="text-2xl font-semibold">主题与字体</h1><div className="space-y-2"><Label>颜色主题 · 选择后立即预览</Label><div className="flex gap-2 flex-wrap">{([['ink', '墨夜'], ['paper', '纸本'], ['black', '纯黑'], ['contrast', '高对比']] as const).map(([t, l]) => <Chip key={t} on={s.settings.theme === t} onClick={() => chooseTheme(t)}>{l}{s.settings.theme === t && <span aria-hidden="true">✓</span>}</Chip>)}</div><p className="text-xs text-sub" aria-live="polite">当前主题：{({ ink: '墨夜', paper: '纸本', black: '纯黑', contrast: '高对比' } as const)[s.settings.theme]} · 开始后会保留此选择</p></div>
+        {step === 2 && <div className="space-y-4 fade-in"><h1 className="text-2xl font-semibold">主题与字体</h1><div className="space-y-2"><Label>颜色主题 · 选择后立即预览</Label><div className="flex gap-2 flex-wrap">{([['ink', '墨夜'], ['paper', '纸本'], ['black', '纯黑'], ['contrast', '高对比']] as const).map(([t, l]) => <Chip key={t} on={s.settings.theme === t} onClick={() => chooseTheme(t)}>{l}{s.settings.theme === t && <span aria-hidden="true">✓</span>}</Chip>)}</div><p className="text-xs text-sub" role="status" aria-live="polite">已选择：{({ ink: '墨夜', paper: '纸本', black: '纯黑', contrast: '高对比' } as const)[s.settings.theme]} · 背景与下方预览即时更新，开始后会保留</p><div className="card p-3 space-y-2" role="region" aria-label="主题实时预览"><div className="flex items-center gap-2"><LogoMark s={20} /><span className="font-semibold">Lexis · 实时预览</span><span className="ml-auto text-xs text-sub">Aa 中文</span></div><div className="rounded-xl p-3 flex items-center gap-3" style={{ background: 'var(--canvas)', border: '1px solid var(--line)' }}><span className="dot" style={{ width: 10, height: 10, background: 'var(--accent)' }} /><span className="flex-1 text-sm">卡片、文字和强调色</span><span className="rounded-lg px-2 py-1 text-xs" style={{ background: 'var(--accent)', color: 'var(--acc-ink)' }}>选中</span></div></div></div>
           <div className="space-y-2"><Label>字体风格</Label><div className="flex gap-2 flex-wrap">{([['classic', '典藏'], ['modern', '现代'], ['easy', '易读']] as const).map(([t, l]) => <Chip key={t} on={s.settings.fontPack === t} onClick={() => mutate((st) => { st.settings.fontPack = t; })}>{l}{s.settings.fontPack === t && <span aria-hidden="true">✓</span>}</Chip>)}</div></div>
           <FontCard k="w1" size="card" /><Btn lg className="w-full" onClick={() => finish(false)}>开始第一组</Btn></div>}
         <div className="flex justify-center gap-1.5">{[0, 1, 2].map((i) => <i key={i} className="dot" style={{ background: i === step ? 'var(--accent)' : 'var(--line)' }} />)}</div>

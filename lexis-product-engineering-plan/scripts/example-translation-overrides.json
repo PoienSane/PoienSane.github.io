@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "words",
+    "id": 2,
+    "exampleIndex": 0,
+    "en": "I'm afraid you're in full denial about your own intellectual abilities.",
+    "zh": "恐怕你完全不肯承认自己的聪明才智。",
+    "reason": "自然表达 denial of one's own abilities，避免直译成不通顺的‘智力能力完全否认’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5988,
+    "exampleIndex": 0,
+    "en": "I remonstrated with him about his treatment of his children.",
+    "zh": "我就他对待孩子的方式向他提出了抗议。",
+    "reason": "修正 remonstrate 被误译成‘推荐’的问题。"
+  },
+  {
+    "dataset": "words",
+    "id": 5989,
+    "exampleIndex": 0,
+    "en": "I am assumed to be deputizing for the absent colleague.",
+    "zh": "大家以为我在替缺席的同事代班。",
+    "reason": "按 deputize for 的语境改为‘代班’，避免误写成‘做副职’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5990,
+    "exampleIndex": 0,
+    "en": "It is not easy to cadge in practice.",
+    "zh": "实际上，想白占便宜并不容易。",
+    "reason": "修正 cadge（讨要、占便宜）的词义错译。"
+  },
+  {
+    "dataset": "words",
+    "id": 5991,
+    "exampleIndex": 0,
+    "en": "The dictator arrogated judicial powers to himself.",
+    "zh": "独裁者把司法权力据为己有。",
+    "reason": "准确表达 arrogate power to oneself，而非‘自诩权力’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5993,
+    "exampleIndex": 0,
+    "en": "Defoliate the trees with pesticides.",
+    "zh": "用杀虫剂让树木落叶。",
+    "reason": "修正 defoliate 被误译为‘使树木变形’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5995,
+    "exampleIndex": 0,
+    "en": "He interpolated many false quotes into the document.",
+    "zh": "他在文件中插入了许多虚假的引语。",
+    "reason": "在此语境中 interpolate 是‘插入’，不是‘插话’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5997,
+    "exampleIndex": 0,
+    "en": "Tom's nonconformist tendencies grated on some people.",
+    "zh": "汤姆特立独行的倾向令一些人颇为不快。",
+    "reason": "修正 nonconformist 的机器误译并保留 grated on 的语气。"
+  },
+  {
+    "dataset": "words",
+    "id": 5997,
+    "exampleIndex": 1,
+    "en": "Tom will never stop being a nonconformist.",
+    "zh": "汤姆永远不会停止做一个特立独行的人。",
+    "reason": "修正 nonconformist 被误译成‘不合唱团’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5999,
+    "exampleIndex": 0,
+    "en": "His daughter importuned him to buy the doll.",
+    "zh": "他的女儿缠着他给自己买那个玩偶。",
+    "reason": "更准确体现 importune 的反复恳求语气。"
+  },
+  {
+    "dataset": "words",
+    "id": 6000,
+    "exampleIndex": 0,
+    "en": "I pushed him for a decision, but he constantly prevaricated.",
+    "zh": "我催他作出决定，但他一直含糊其辞。",
+    "reason": "修正 prevaricate 被误译为‘反复无常’。"
+  },
+  {
+    "dataset": "words",
+    "id": 5996,
+    "exampleIndex": 1,
+    "en": "The tradition of storytelling antedates the invention of writing itself.",
+    "zh": "讲故事的传统早于文字本身的发明。",
+    "reason": "修正 antedate 被误译为‘预应’。"
+  }
+]
