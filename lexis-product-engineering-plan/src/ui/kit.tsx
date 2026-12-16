@@ -204,7 +204,7 @@ export function MiniCard({ k, onClose }: { k: string; onClose?: () => void }) {
   );
 }
 export function Sent({ en, zh, target, forms, g, size = 17, showZh = true, locked, tts = true }: { en: string; zh?: string; target?: string; forms?: string[]; g?: number; size?: number; showZh?: boolean; locked?: boolean; tts?: boolean }) {
-  const [open, setOpen] = useState<string | null>(null); const [tr, setTr] = useState(false); const fm = formMap();
+  const [open, setOpen] = useState<string | null>(null); const fm = formMap();
   const tg = new Set([target, ...(forms || [])].filter(Boolean).map((x) => x!.toLowerCase()));
   const parts = en.split(/(\b[A-Za-z][A-Za-z'’-]*\b)/);
   return (
@@ -221,7 +221,7 @@ export function Sent({ en, zh, target, forms, g, size = 17, showZh = true, locke
         {tts && <SpeakBtn text={en} label="朗读句子" />}
       </div>
       {g ? <div className="text-[11px] text-sub mt-0.5">句型示意</div> : null}
-      {zh && showZh && <button className="text-left text-sub text-sm zh-note mt-0.5" onClick={() => setTr(!tr)}>{tr ? zh : '点击显示译文'}</button>}
+      {showZh && <div className={`text-sm zh-note mt-0.5 ${zh ? 'text-sub' : 'text-sub/70'}`}>{zh?.trim() || '暂无中文译文'}</div>}
       {open && <MiniCard k={open} onClose={() => setOpen(null)} />}
     </div>
   );

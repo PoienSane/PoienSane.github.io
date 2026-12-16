@@ -1,4 +1,4 @@
-import { ReactNode, useMemo, useRef, useState } from 'react';
+import { ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import { WORDS, PHRASES, Word, getWord, getPhrase, isPhraseKey, keyId, META, POS_COLOR, POS_SHORT, TIER_NAMES, PTYPE_NAMES, wk, pk, keyLabel, keyGloss } from '../lib/data';
 import { useS, toggleFlag, stateOf, STATE_NAMES, relearn, setNote, addToList, newList, receipt, snap, mutate, item, DIM_NAMES, PDIM_NAMES, DAY, haptic, ensure, Session } from '../lib/store';
 import { buildMini, buildSpell, startSession, speak, buildFromKeys } from '../lib/engine';
@@ -107,19 +107,19 @@ function Stars({ w }: { w: Word }) {
 /* ---------------- 词条 ---------------- */
 export function WordDetail({ id, embedded }: { id: number; embedded?: boolean }) {
   const s = useS(); const w = getWord(id); const k = wk(id); const it = s.items[k]; const st = stateOf(k);
-  const [exi, setExi] = useState(0); const [more, setMore] = useState(false); const [open, setOpen] = useState<string>('');
+  const [exi, setExi] = useState(0); const [more, setMore] = useState(true); const [openSet, setOpenSet] = useState<Set<string> | null>(null);
   const [cmini, setCmini] = useState<string | null>(null);
+  useEffect(() => { setExi(0); setMore(true); setOpenSet(null); setCmini(null); }, [id]);
   const spErr = (it?.sp || 0) > 0 && (it?.spRecent || 0) > 0;
   const ctx = useMemo(() => {
-    let order = ['syn', 'fam', 'write', 'mn', 'spell', 'mem', 'note']; let op = '';
+    let order = ['syn', 'fam', 'write', 'mn', 'spell', 'mem', 'note'];
     if (st === 'new' || st === 'learning') { order = ['spell', ...order.filter((x) => x !== 'spell')]; }
-    if (spErr) { order = ['spell', ...order.filter((x) => x !== 'spell')]; op = 'spell'; }
+    if (spErr) { order = ['spell', ...order.filter((x) => x !== 'spell')]; }
     else if (it && it.due <= Date.now() && st !== 'new') { order = ['mem', ...order.filter((x) => x !== 'mem')]; }
     if (s.settings.focus === 'writing') order = ['write', ...order.filter((x) => x !== 'write')];
-    if (it?.leech) { order = ['mn', ...order.filter((x) => x !== 'mn')]; op = 'mn'; }
-    return { order, op };
-  }, [id, st, spErr]);
-  const o = open === '' ? ctx.op : open === '-' ? '' : open;
+    if (it?.leech) { order = ['mn', ...order.filter((x) => x !== 'mn')]; }
+    return { order };
+  }, [id, st, spErr, it?.due, it?.leech, s.settings.focus]);
   const exs = w.ex; const ex = exs[exi % exs.length];
   const phr = w.ph.map(getPhrase);
   const nearW = WORDS.filter((x) => x.id !== w.id && x.p === w.p && Math.abs(x.tier - w.tier) <= 1 && x.w[0] === w.w[0] && x.w.length === w.w.length).slice(0, 1);
@@ -146,6 +146,12 @@ export function WordDetail({ id, embedded }: { id: number; embedded?: boolean })
       <div className="space-y-2 text-sm"><div className="flex items-center gap-2"><Ring st={st} /> {STATE_NAMES[st]}<span className="text-sub">稳定度 {it.S.toFixed(1)} 天</span></div><div className="flex items-center gap-3"><DimDots dims={it.dims} names={DIM_NAMES} /><span className="text-xs text-sub">{DIM_NAMES.join(' ')}</span></div><Curve S={it.S} /><div className="flex gap-1">{[...(it.h || '')].map((c, i) => <i key={i} className="dot" style={{ width: 9, height: 9, background: c === 'y' ? 'var(--ok)' : 'var(--bad)' }} />)}</div></div>) : <div className="text-sub text-sm">学习后这里显示五维度与遗忘曲线</div> },
     note: { icon: 'note', title: '笔记', pre: `${it?.note ? 1 : 0} 条笔记 · ${s.lists.filter((l) => l.keys.includes(k)).length} 个清单`, body: <div className="space-y-2 text-sm">{it?.note ? <div className="card p-2">{it.note}</div> : <div className="text-sub">还没有笔记</div>}<div className="flex flex-wrap gap-1">{s.lists.filter((l) => l.keys.includes(k)).map((l) => <Chip key={l.id} sm>{l.name}</Chip>)}</div><div className="text-xs text-sub">位置:单元 {w.unit} · {TIER_NAMES[w.tier]}层 · {META.topics[w.topic]}</div><Btn v="s" onClick={() => setUI({ drawer: { type: 'notes', key: k } })}>{it?.note ? '编辑笔记' : '写笔记'}</Btn></div> },
   };
+  const foldIsOpen = (id: string) => openSet ? openSet.has(id) : !s.settings.collapse;
+  const toggleFold = (id: string) => setOpenSet((current) => {
+    const next = current ? new Set(current) : new Set(Object.keys(folds).filter(() => !s.settings.collapse));
+    if (next.has(id)) next.delete(id); else next.add(id);
+    return next;
+  });
   const hiddenIds = s.settings.hidden; const pinned = s.settings.pinned;
   const order = [...ctx.order.filter((x) => pinned.includes(x)), ...ctx.order.filter((x) => !pinned.includes(x))].filter((x) => !hiddenIds.includes(x));
   const top = (
@@ -161,7 +167,7 @@ export function WordDetail({ id, embedded }: { id: number; embedded?: boolean })
           {phr.length > 3 && <Chip onClick={() => { location.hash = `#/lib?seg=phrases&q=anchor:${w.w}`; }}>全部 {phr.length} 条 ›</Chip>}</div></div>
     </>
   );
-  const bottom = <div className="hair">{order.map((id2) => <Fold key={id2} id={id2} {...folds[id2]} open={o === id2} onToggle={() => setOpen(o === id2 ? '-' : id2)} pinned={pinned.includes(id2)}>{folds[id2].body}</Fold>)}</div>;
+  const bottom = <div className="hair">{order.map((id2) => <Fold key={id2} id={id2} {...folds[id2]} open={foldIsOpen(id2)} onToggle={() => toggleFold(id2)} pinned={pinned.includes(id2)}>{folds[id2].body}</Fold>)}</div>;
   const act = mainAction(k);
   const core = (
     <>
@@ -194,7 +200,8 @@ function followRead(text: string) {
 /* ---------------- 短语页(与词条同构) ---------------- */
 export function PhraseDetail({ id, embedded }: { id: number; embedded?: boolean }) {
   const s = useS(); const p = getPhrase(id); const k = pk(id); const it = s.items[k]; const st = stateOf(k);
-  const [tab, setTab] = useState<'w' | 's'>(p.t === 4 ? 's' : 'w'); const [open, setOpen] = useState('');
+  const [tab, setTab] = useState<'w' | 's'>(p.t === 4 ? 's' : 'w'); const [openSet, setOpenSet] = useState<Set<string> | null>(null);
+  useEffect(() => { setTab(p.t === 4 ? 's' : 'w'); setOpenSet(null); }, [id]);
   const anchors = p.anc.concat(p.rel).map(getWord);
   const sim = PHRASES.filter((x) => x.id !== p.id && x.t === p.t && x.tk[0] === p.tk[0] && x.tk.length > 1).slice(0, 3);
   const ex = p.ex[tab === 'w' ? 0 : 1] || p.ex[0];
@@ -207,6 +214,12 @@ export function PhraseDetail({ id, embedded }: { id: number; embedded?: boolean 
     mem: { icon: 'plan', title: '我的记忆', pre: it && st !== 'new' ? STATE_NAMES[st] : '尚未学习', body: it ? <div className="space-y-2 text-sm"><div className="flex items-center gap-2"><DimDots dims={it.dims} names={PDIM_NAMES} /><span className="text-xs text-sub">{PDIM_NAMES.join(' ')}</span></div><Curve S={it.S} /></div> : <div className="text-sub text-sm">学习后显示三维点阵</div> },
     note: { icon: 'note', title: '笔记', pre: it?.note ? '1 条笔记' : '无笔记', body: <div className="space-y-2 text-sm">{it?.note ? <div className="card p-2">{it.note}</div> : <div className="text-sub">还没有笔记</div>}<Btn v="s" onClick={() => setUI({ drawer: { type: 'notes', key: k } })}>写笔记</Btn></div> },
   };
+  const foldIsOpen = (id: string) => openSet ? openSet.has(id) : !s.settings.collapse;
+  const toggleFold = (id: string) => setOpenSet((current) => {
+    const next = current ? new Set(current) : new Set(Object.keys(folds).filter(() => !s.settings.collapse));
+    if (next.has(id)) next.delete(id); else next.add(id);
+    return next;
+  });
   const core = <FontCard k={k} size="hero" />;
   const body = (
     <>
@@ -216,7 +229,7 @@ export function PhraseDetail({ id, embedded }: { id: number; embedded?: boolean 
         {ex ? <Sent en={ex.en} zh={ex.zh} target={p.tk[0]} forms={p.tk} /> : <div className="text-sm"><div className="f-body">{frame}</div><div className="text-[11px] text-sub mt-0.5">结构示意 · 暂无语料例句</div><SpeakBtn text={p.p} /></div>}</div>
       <div className="mt-3"><div className="text-xs text-sub mb-1">锚词与近义</div><div className="flex flex-wrap gap-1.5">{anchors.map((a) => <Chip key={a.id} onClick={() => openObj(wk(a.id))}><Ring st={stateOf(wk(a.id))} s={12} />{a.w}</Chip>)}{sim.map((x) => <Chip key={x.id} onClick={() => openObj(pk(x.id))}>{x.p}</Chip>)}{!anchors.length && !sim.length && <span className="text-sm text-sub">自由短语,无锚词</span>}</div></div>
       <ObjActions k={k} />
-      <div className="hair">{Object.entries(folds).map(([id2, f]) => <Fold key={id2} id={'p' + id2} {...f} open={open === id2} onToggle={() => setOpen(open === id2 ? '' : id2)}>{f.body}</Fold>)}</div>
+      <div className="hair">{Object.entries(folds).map(([id2, f]) => <Fold key={id2} id={'p' + id2} {...f} open={foldIsOpen(id2)} onToggle={() => toggleFold(id2)}>{f.body}</Fold>)}</div>
     </>
   );
   const btn = act && <Btn lg className="w-full" onClick={act.run}>{act.label}</Btn>;

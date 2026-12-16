@@ -13,10 +13,11 @@ const DEFS: Def[] = [
   D('font', '界面', '字体包', 'font 典藏 现代 易读', (s, set) => <Seg v={s.fontPack} opts={[['classic', '典藏'], ['modern', '现代'], ['easy', '易读']]} onChange={(v) => set('fontPack', v)} />, true),
   D('density', '界面', '密度与行距', 'density 紧凑 舒展 行距', (s, set) => <><Seg v={s.density} opts={[['compact', '紧凑'], ['std', '标准'], ['loose', '舒展']]} onChange={(v) => set('density', v)} /><Slider label="行距" v={s.lineAdj} min={-0.06} max={0.1} step={0.02} onChange={(v) => set('lineAdj', v)} /></>, true),
   D('cover', '界面', '封面偏好', 'cover 配图 字体', (s, set) => <Seg v={s.cover} opts={[['font', '字体优先'], ['image', '配图优先']]} onChange={(v) => set('cover', v)} />, true),
+  D('collapse', '界面', '词条详情默认折叠', 'collapse 折叠 展开 词条 内容', (s, set) => <Switch label="默认折叠" on={s.collapse} onChange={(v) => set('collapse', v)} />, true),
   D('daily', '学习与计划', '每日新词 / 新短语', 'daily 每日 新词 短语', (s, set) => <><Stepper v={s.dailyNew} min={5} max={80} step={5} onChange={(v) => set('dailyNew', v)} unit="词" /><Stepper v={s.dailyPhrase} min={2} max={32} step={2} onChange={(v) => set('dailyPhrase', v)} unit="短语" /></>, true),
   D('retention', '学习与计划', '目标保持率', 'retention 保持率 记忆', (s, set) => <><Slider label="保持率" v={s.retention} min={70} max={97} onChange={(v) => set('retention', v)} /><span className="w-10 text-right f-mono text-sm">{s.retention}%</span></>, true),
   D('spell', '学习与计划', '学习内默写', 'spell 默写 拼写', (s, set) => <Seg v={s.inlineSpell} opts={[['on', '开'], ['hard', '仅难词'], ['off', '关']]} onChange={(v) => set('inlineSpell', v)} />, true),
-  D('auto', '反馈', '答对自动前进', 'auto 自动 前进 延迟', (s, set) => <><Switch label="自动前进" on={s.autoAdv > 0} onChange={(v) => set('autoAdv', v ? 400 : 0)} />{s.autoAdv > 0 && <><Slider label="延迟" v={s.autoAdv} min={0} max={1500} step={100} onChange={(v) => set('autoAdv', v)} /><span className="w-14 text-right f-mono text-xs">{s.autoAdv}ms</span></>}</>, true),
+  D('tempo', '反馈', '答对后节奏', 'tempo 节奏 智能 手动 快速 自动前进', (s, set) => <Seg v={s.tempo} opts={[['smart', '智能'], ['manual', '手动'], ['quick', '快速']]} onChange={(v) => set('tempo', v)} />, true),
   D('focus', '学习与计划', '考试侧重', 'focus 写作 口语 均衡 侧重', (s, set) => <Seg v={s.focus} opts={[['balanced', '均衡'], ['writing', '写作'], ['speaking', '口语']]} onChange={(v) => { set('focus', v); mutate((st) => { st.plan.focus = v; }); }} />, true),
   D('feedback', '反馈', '反馈强度', 'feedback 反馈 精简 丰富', (s, set) => <Seg v={s.feedback} opts={[['low', '精简'], ['std', '标准'], ['high', '丰富']]} onChange={(v) => set('feedback', v)} />, true),
   D('hand', '界面', '单手模式', 'hand 左手 右手 单手', (s, set) => <Seg v={s.hand} opts={[['right', '右手'], ['left', '左手']]} onChange={(v) => set('hand', v)} />, true),
@@ -73,11 +74,11 @@ export function Settings({ params }: { params: URLSearchParams }) {
           <SR label="方案" desc="只保存配置,一键切换"><div className="flex gap-1 flex-wrap justify-end">{s.schemes.map((x, i) => <Chip key={i} sm onClick={() => { const old = { ...st }; mutate((y) => { y.settings = { ...y.settings, ...x.s }; }); receipt(`已切到「${x.name}」`, { patch: { settings: old }, scope: 'set' }); }}>{x.name}</Chip>)}<Chip sm onClick={() => { const nm = prompt('方案名称', s.schemes.length ? '日常' : '备考'); if (nm) mutate((y) => { y.schemes = [...y.schemes.slice(-2), { name: nm.slice(0, 6), s: { ...y.settings } }]; }); }}>+ 存为方案</Chip></div></SR>
           <SR label="重置全部进度" desc="需输入确认词 · 保留快照"><button className="btn btn-d" onClick={() => setUI({ dialog: { title: '重置全部进度?', body: '将清空学习记录、清单与设置。已自动保存一份快照。', confirm: '重置', word: '重置', run: doReset } })}>重置</button></SR>
           {msg && <div className="text-xs text-sub pb-2">{msg}</div>}</div> : null;
-        const items = DEFS.filter((d) => d.group === g && match(d) && (g !== '高级' || adv || ql || st.showAll || true));
+        const items = DEFS.filter((d) => d.group === g && match(d));
         const common = items.filter((d) => d.common); const rest = items.filter((d) => !d.common);
         if (!items.length) return null;
         if (g === '高级') return <div key={g} className="card px-3"><button className="row hv w-full" onClick={() => setAdv(!adv)} aria-expanded={adv}><span className="font-semibold flex-1">高级</span><span className="text-xs text-sub">{rest.length} 项</span><Icon n={adv ? 'down' : 'chev'} s={16} c="var(--sub)" /></button>
-          {(adv || ql) && <div className="pb-2">{rest.map((d) => <SR key={d.id} label={d.label}>{d.node(st, set)}</SR>)}
+          {(adv || ql || st.showAll) && <div className="pb-2">{rest.map((d) => <SR key={d.id} label={d.label}>{d.node(st, set)}</SR>)}
             <SR label="按键(默认预设)" desc="S 收藏 · B 稍后 · L 清单 · N 笔记 · Q 小练 · Z 撤销 · 1–4 选项 · Space 发音"><Chip sm on>默认</Chip><Chip sm>单手</Chip><Chip sm>Vim</Chip></SR>
             <SR label="手势练习" desc="向左/右滑动这一行"><div ref={swipeDemo.ref} {...swipeDemo.bind} className="select-none text-sm px-3 py-1.5 rounded-lg tap" style={{ background: 'var(--accsoft)', color: 'var(--accent)', transform: `translateX(${swipeDemo.dx}px)`, touchAction: 'pan-y' }}>{swipeDemo.msg}</div></SR>
             <SR label="恢复隐藏的折叠行" desc={`已隐藏 ${st.hidden.length} · 置顶 ${st.pinned.length}`}><Btn v="s" onClick={() => mutate((x) => { x.settings.hidden = []; x.settings.pinned = []; })}>恢复</Btn></SR>
