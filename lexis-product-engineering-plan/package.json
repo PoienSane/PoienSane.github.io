@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "validate:data": "node scripts/validate-data.mjs",
+    "fix:translations": "node scripts/apply-example-translation-overrides.mjs --apply",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",

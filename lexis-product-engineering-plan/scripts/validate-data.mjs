@@ -8,7 +8,13 @@ const read = (name) => JSON.parse(readFileSync(resolve(root, 'src/data', name), 
 const words = read('words.json');
 const phrases = read('phrases.json');
 const lock = read('lock.json');
+const overrides = JSON.parse(readFileSync(resolve(root, 'scripts/example-translation-overrides.json'), 'utf8'));
 const fail = (message) => { console.error(`Lexis data validation failed: ${message}`); process.exitCode = 1; };
+for (const item of overrides) {
+  const rows = item.dataset === 'words' ? words : item.dataset === 'phrases' ? phrases : [];
+  const row = rows[item.id - 1]; const example = row?.ex?.[item.exampleIndex];
+  if (!row || row.id !== item.id || example?.en !== item.en || example?.zh !== item.zh) fail(`curated translation mismatch: ${item.dataset} #${item.id} example ${item.exampleIndex + 1}`);
+}
 let wordExamples = 0; let phraseExamples = 0;
 const hasChinese = (text) => /[\u3400-\u9fff]/u.test(text);
 
