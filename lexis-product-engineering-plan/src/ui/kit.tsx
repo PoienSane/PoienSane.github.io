@@ -170,7 +170,7 @@ export function SpeakBtn({ text, lang, slow, label, tone }: { text: string; lang
   return <button className="ibtn tap" aria-label={label || '发音'} onClick={(e) => { e.stopPropagation(); speak(text, lang, slow ? 0.55 : 0.95); haptic(8); }} style={{ color: tone }}><Icon n={slow ? 'slow' : 'speaker'} s={18} /></button>;
 }
 export function RegLine({ v }: { v: number }) { return <span className="inline-flex items-center gap-1 text-[11px] text-sub" aria-label="语域"><span>口</span><span className="relative inline-block" style={{ width: 48, height: 2, background: 'var(--line)' }}><i className="dot absolute" style={{ left: `calc(${v * 100}% - 3px)`, top: -2, background: 'var(--accent)' }} /></span><span>书</span></span>; }
-export function FontCard({ k, size = 'card', onClick, dblFav = true }: { k: string; size?: Size; onClick?: () => void; dblFav?: boolean }) {
+export function FontCard({ k, size = 'card', onClick, dblFav = true, showMeaning = true }: { k: string; size?: Size; onClick?: () => void; dblFav?: boolean; showMeaning?: boolean }) {
   const s = useS(); const ph = isPhraseKey(k); const st = stateOf(k); const clicks = useRef(0); const timer = useRef<any>(null);
   const w = ph ? null : getWord(keyId(k)); const p = ph ? getPhrase(keyId(k)) : null;
   const big = typeof window !== 'undefined' && window.innerWidth >= 768; const ws = ({ S: 0.85, M: 1, L: 1.15, XL: 1.3 } as any)[s.settings.wordSize] || 1;
@@ -187,7 +187,7 @@ export function FontCard({ k, size = 'card', onClick, dblFav = true }: { k: stri
       <div className="pr-16" style={{ minHeight: hero ? 56 : 44 }}>{ph ? <PhraseHead p={p!} size={pz * ws} /> : <WordHead w={w!} size={fsz} color maxW={hero ? (typeof window !== 'undefined' && window.innerWidth >= 1024 ? 235 : Math.min(560, (typeof window !== 'undefined' ? window.innerWidth : 390) - 110)) : 230} />}</div>
       {!ph && hero && <div className="flex items-center gap-3 mt-3 text-sub"><DiffDots D={w!.D} /><span className="text-xs">{TIER_NAMES[w!.tier]} · {w!.cefr} · D{w!.D}</span></div>}
       {ph && <div className="flex items-center gap-3 mt-2.5 text-sub text-xs"><span className="inline-flex items-center gap-1.5"><Icon n="list" s={14} />{PTYPE_NAMES[p!.t]}</span><RegLine v={p!.rg} />{hero && <span>{TIER_NAMES[p!.tier]}</span>}</div>}
-      {!ph && !hero && <div className="mt-1.5 text-sm text-sub f-zh" style={{ fontWeight: 500 }}>{w!.zh}</div>}
+      {!ph && !hero && showMeaning && <div className="mt-1.5 text-sm text-sub f-zh" style={{ fontWeight: 500 }}>{w!.zh}</div>}
     </div>
   );
 }

@@ -13,10 +13,10 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   const started = useRef(Date.now()); const undoStack = useRef<{ patch: any; i: number; resLen: number }[]>([]);
   const advancedAt = useRef<number | null>(null); const hoverPause = useRef(false); const pauseUntil = useRef(0); const hiddenAt = useRef<number | null>(null); const forceManual = useRef(false);
   const [timer, setTimer] = useState<{ total: number; left: number } | null>(null); const [choiceLock, setChoiceLock] = useState(false);
-  const [reveal, setReveal] = useState(!st.settings.predict); const [selfTxt, setSelfTxt] = useState(''); const [checks, setChecks] = useState<boolean[]>([false, false, false]); const [hintN, setHintN] = useState(0);
+  const [reveal, setReveal] = useState(!st.settings.predict); const [detailOpened, setDetailOpened] = useState(false); const [selfTxt, setSelfTxt] = useState(''); const [checks, setChecks] = useState<boolean[]>([false, false, false]); const [hintN, setHintN] = useState(0);
   const [menu, setMenu] = useState(false); const [wrongRun, setWrongRun] = useState(0); const [rest, setRest] = useState(false); const [exp, setExp] = useState(false); const inRef = useRef<HTMLInputElement>(null);
   const typing = q?.mode === 'type' && ses.phase === 'ask';
-  useEffect(() => { started.current = Date.now(); setReveal(!st.settings.predict); setSelfTxt(''); setChecks([false, false, false]); setHintN(0); setExp(false); advancedAt.current = null; forceManual.current = false; hoverPause.current = false; pauseUntil.current = 0; setTimer(null); }, [ses.i]);
+  useEffect(() => { started.current = Date.now(); setReveal(!st.settings.predict); setDetailOpened(false); setSelfTxt(''); setChecks([false, false, false]); setHintN(0); setExp(false); advancedAt.current = null; forceManual.current = false; hoverPause.current = false; pauseUntil.current = 0; setTimer(null); }, [ses.i]);
   useEffect(() => { setExp(st.settings.feedback === 'high'); }, [ses.i, st.settings.feedback]);
   useEffect(() => { if (q?.speak && ses.phase === 'ask' && (q.qt === 'listen' || q.qt === 'dictation' || q.qt === 'pdictate')) { const id = setTimeout(() => speak(q.speak!), 250); return () => clearTimeout(id); } }, [ses.i]);
   useEffect(() => { if (ses.i === 0) return; setChoiceLock(true); const id = window.setTimeout(() => setChoiceLock(false), 150); return () => clearTimeout(id); }, [ses.i]);
@@ -26,7 +26,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   useEffect(() => { const id = setInterval(() => { if (!document.hidden) setSes((s) => ({ ...s, active: s.active + 1 })); }, 1000); return () => clearInterval(id); }, []);
   useEffect(() => { const f = () => { if (document.hidden) mutate(() => { }); }; document.addEventListener('visibilitychange', f); return () => document.removeEventListener('visibilitychange', f); }, []);
 
-  const next = (extra: Partial<Session> = {}) => setSes((s) => ({ ...s, i: s.i + 1, phase: 'ask', typed: '', sel: -1, last: Date.now(), fb: undefined, tries: 0, ...extra }));
+  const next = (extra: Partial<Session> = {}) => { setDetailOpened(false); setSes((s) => ({ ...s, i: s.i + 1, phase: 'ask', typed: '', sel: -1, last: Date.now(), fb: undefined, tries: 0, ...extra })); };
   const advance = () => {
     if (t?.kind === 'card') { markSeen(t.key); }
     next();
@@ -161,8 +161,9 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   if (t.kind === 'card') {
     const w = ph ? null : getWord(keyId(t.key)); const p = ph ? getPhrase(keyId(t.key)) : null;
     const known = (a: boolean) => {
-      if (a) { setSes((s) => { const idx = s.tasks.findIndex((x, i) => i > s.i && x.key === t.key && x.qt === 'en2zh'); let ts = s.tasks; if (idx >= 0) ts = s.tasks.filter((_, i) => i !== idx).map((x) => (x.key === t.key && x.qt === 'spell' ? { ...x, hint: 9 } : x)); return { ...s, tasks: ts, known: { ...s.known, [t.key]: 1 } }; }); }
-      markSeen(t.key); haptic(10); next();
+      markSeen(t.key); haptic(10);
+      if (a) { setSes((s) => ({ ...s, known: { ...s.known, [t.key]: 1 } })); next(); return; }
+      setReveal(true); setDetailOpened(true); openObj(t.key);
     };
     return (
       <div className="flex flex-col" style={rootStyle}>
@@ -183,7 +184,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
             </div>)}
         </div></div>
         <div className="p-3 safe-b flex gap-2 max-w-[720px] w-full mx-auto" style={{ flexDirection: st.settings.hand === 'left' ? 'row-reverse' : 'row' }}>
-          <Btn v="s" lg className="flex-[1]" onClick={() => known(false)}>不认识</Btn><Btn lg className="flex-[2]" onClick={() => { setReveal(true); known(true); }}>认识</Btn>
+          {detailOpened ? <><Btn v="s" lg className="flex-[1]" onClick={() => openObj(t.key)}>再看详解</Btn><Btn lg className="flex-[2]" onClick={() => next()}>开始小测</Btn></> : <><Btn v="s" lg className="flex-[1]" onClick={() => known(false)}>不会 · 看详解</Btn><Btn lg className="flex-[2]" onClick={() => known(true)}>会 · 开始小测</Btn></>}
         </div>
       </div>
     );
@@ -198,7 +199,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
   const stem = (
     <div className="text-center py-3">
       {(q.qt === 'listen' || q.qt === 'dictation' || q.qt === 'pdictate') ? <div className="flex flex-col items-center gap-2"><button className="rounded-full tap flex items-center justify-center" style={{ width: 72, height: 72, background: 'var(--accsoft)', color: 'var(--accent)' }} onClick={() => speak(q.speak!)} aria-label="播放"><Icon n="speaker" s={32} /></button><button className="text-xs text-sub" onClick={() => speak(q.speak!, undefined, 0.55)}>慢速</button></div>
-        : q.qt === 'en2zh' ? <div className="flex flex-col items-center gap-1"><div className="w-full text-left"><FontCard k={t.key} size="card" dblFav={false} /></div></div>
+        : q.qt === 'en2zh' ? <div className="flex flex-col items-center gap-1"><div className="w-full text-left"><FontCard k={t.key} size="card" dblFav={false} showMeaning={false} /></div></div>
         : q.qt === 'reorder' ? <div className="f-zh text-[22px]">{q.stem}</div>
         : q.qt === 'cloze' || q.qt === 'pcloze' || q.qt === 'collocate' ? <div><p className="f-body text-[20px] leading-snug">{q.stem}</p>{q.cn && fb && <p className="text-sub text-sm mt-1">{q.cn}</p>}{q.sub && <p className="text-sub text-sm mt-2 f-zh" style={{ fontWeight: 500 }}>{q.sub}</p>}</div>
         : q.qt === 'confuse' ? <div><p className="f-body text-[19px]">{q.stem}</p><p className="f-zh text-sub mt-1">{q.sub}</p></div>
@@ -213,7 +214,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
     <div className="space-y-1.5">
       {q.opts.map((o, i) => {
         const cls = fb ? (o.ok ? 'ok' : ses.sel === i ? 'bad' : 'dim') : ses.sel === i ? 'sel' : '';
-        return <button key={i} className={`opt ${cls}`} disabled={fb || choiceLock} onClick={() => pick(i)} aria-label={`选项 ${i + 1} ${o.label}`}>{st.settings.showKeys && <span className="keycap">{choiceKeyLabels[i]}</span>}<span className={`flex-1 ${q.qt === 'en2zh' || q.qt === 'upgrade' ? 'f-zh' : 'f-body'} text-[17px]`} style={q.qt === 'en2zh' ? { fontWeight: 500 } : undefined}>{o.label}</span>{fb && o.ok && <Icon n="check" c="var(--ok)" />}{fb && !o.ok && ses.sel === i && <Icon n="x" c="var(--bad)" />}</button>;
+        return <button key={i} className={`opt ${cls}`} disabled={fb || choiceLock} onClick={() => pick(i)} aria-label={`选项 ${i + 1} ${o.label}`}>{st.settings.showKeys && <span className="keycap">{choiceKeyLabels[i]}</span>}<span className={`flex-1 ${q.qt === 'en2zh' || q.qt === 'upgrade' ? 'f-zh' : 'f-body'} text-[17px]`} style={q.qt === 'en2zh' ? { fontWeight: 500 } : undefined}>{o.label}{q.qt === 'synonym' && o.sub && <span className="block f-zh text-xs text-sub mt-0.5">释义 · {o.sub}</span>}</span>{fb && o.ok && <Icon n="check" c="var(--ok)" />}{fb && !o.ok && ses.sel === i && <Icon n="x" c="var(--bad)" />}</button>;
       })}
     </div>
   ) : q.mode === 'type' ? (
@@ -244,7 +245,7 @@ export function SessionRunner({ ses, setSes, embedded, onExit, onDone }: { ses: 
     <div className="mt-3 space-y-2 fade-in rise" aria-live="polite" style={timer && timer.left <= 300 ? { opacity: 0.8, transition: 'opacity 200ms' } : undefined} onPointerEnter={() => { hoverPause.current = true; }} onPointerLeave={() => { hoverPause.current = false; pauseUntil.current = Date.now() + 1500; }} onClickCapture={pinFeedback} onFocusCapture={pinFeedback}>
       <div className="flex items-center gap-2"><Icon n={ok ? 'check' : near ? 'check' : 'x'} c={ok ? 'var(--ok)' : near ? 'var(--warn)' : 'var(--bad)'} sw={2.2} /><b style={{ color: ok ? 'var(--ok)' : near ? 'var(--warn)' : 'var(--bad)' }}>{diffMsg}</b>{!ok && <span className="text-sm text-sub">正确:</span>}{!ok && <b className="f-body text-[17px]">{q.answer}</b>}</div>
       {it.leech && !ok && w?.mn && <div className="text-sm card p-2">助记 · {w.mn}</div>}
-      <div className="f-zh text-[17px]">{w ? <><span className="italic text-xs mr-1" style={{ color: POS_COLOR[w.p] }}>{POS_SHORT[w.p]}</span>{w.zh}</> : p!.g}</div>
+      {q.qt === 'synonym' && w ? <div className="card p-2.5 space-y-1.5"><div className="text-[11px] text-sub font-semibold">词义对照</div><div className="f-zh text-sm"><b className="f-body">{w.w}</b><span className="text-sub"> · </span>{w.zh}</div><div className="f-zh text-sm"><b className="f-body">{q.opts.find((o) => o.ok)?.label}</b><span className="text-sub"> · </span>{q.opts.find((o) => o.ok)?.sub || w.zh}</div></div> : <div className="f-zh text-[17px]">{w ? <><span className="italic text-xs mr-1" style={{ color: POS_COLOR[w.p] }}>{POS_SHORT[w.p]}</span>{w.zh}</> : p!.g}</div>}
       {ex && (!ok || exp) && (st.settings.feedback !== 'low' || exp) ? <Sent en={ex.en} zh={ex.zh} target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} /> : ex ? <Sent en={ex.en} zh="" target={w?.w || p?.tk[0]} forms={w ? w.forms : p?.tk} g={ex.g} size={15} showZh={false} /> : null}
       {it.note && <div className="text-sm text-sub">笔记 · {it.note}</div>}
       <div className="flex items-center gap-1 flex-wrap"><button className="text-sm px-2 py-1 rounded-lg" aria-pressed={marked} onClick={() => setSes((s) => ({ ...s, marked: marked ? (s.marked || []).filter((k) => k !== t.key) : [...new Set([...(s.marked || []), t.key]) ] }))}>{marked ? '⚑ 已标记' : '⚑ 回头看'}</button><button className="ibtn" aria-label="收藏" onClick={() => toggleFlag(t.key, 'fav')}><Icon n={it.fav ? 'starOn' : 'star'} c={it.fav ? 'var(--warn)' : undefined} /></button><SpeakBtn text={keyLabel(t.key)} /><button className="ibtn" aria-label="笔记" onClick={() => setUI({ drawer: { type: 'notes', key: t.key } })}><Icon n="note" /></button><button className="ibtn" aria-label="再练这个" onClick={() => setUI({ drawer: { type: 'mini', key: t.key } })}><Icon n="drill" /></button><button className="text-sm text-sub px-2" onClick={() => setExp(!exp)}>{exp ? '收起' : '展开 ›'}</button>
