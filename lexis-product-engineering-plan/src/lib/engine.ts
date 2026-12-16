@@ -34,6 +34,7 @@ const TRANSFER = [[1, 0, 0, 0, 0], [.6, 1, 0, 0, 0], [.4, 0, 1, 0, 0], [.6, .8, 
 export const QT_WORD = ['en2zh', 'zh2en', 'listen', 'dictation', 'spell', 'cloze', 'synonym', 'confuse', 'morph'];
 export const QT_PHRASE = ['pcloze', 'collocate', 'reorder', 'upgrade', 'pdictate', 'produce'];
 export const QT_NAMES: Record<string, string> = { en2zh: '英选中', zh2en: '中选英', listen: '听音选词', dictation: '听写', spell: '默写', cloze: '例句填空', synonym: '同义替换', confuse: '易混辨析', morph: '词形转换', pcloze: '短语·补全', collocate: '短语·搭配', reorder: '短语·重组', upgrade: '短语·升级', pdictate: '短语·听写', produce: '短语·产出' };
+const WORD_BY_TEXT = new Map(WORDS.map((w) => [w.w.toLowerCase(), w]));
 const QDIM: Record<string, number> = { en2zh: 0, zh2en: 1, listen: 2, dictation: 3, spell: 3, cloze: 4, synonym: 4, confuse: 0, morph: 0 };
 const PQDIM: Record<string, number> = { pcloze: 1, collocate: 1, reorder: 1, upgrade: 0, pdictate: 1, produce: 2 };
 export const qDim = (key: string, qt: string) => (isPhraseKey(key) ? PQDIM[qt] ?? 0 : QDIM[qt] ?? 0);
@@ -131,13 +132,15 @@ export function recordAnswer(_sess: Session, key: string, qt: string, ok: boolea
 }
 function unlockCount(wid: number) { const w = getWord(wid); return w.ph.length; }
 
-/* 学习组完成:新词进入复习 */
+/* 学习组完成:次日清晨安排首轮复习，低正确率项可更早到期 */
 export function finishLearn(keys: string[], acc: Record<string, number>) {
+  const completedAt = Date.now();
+  const nextMorning = new Date(completedAt); nextMorning.setDate(nextMorning.getDate() + 1); nextMorning.setHours(4, 0, 0, 0);
   mutate((s) => {
     for (const k of keys) {
       const it = ensure(s, k); if (it.st !== 'new' && it.st !== 'learning') continue;
       const a = acc[k] ?? 1; const phrase = isPhraseKey(k);
-      it.st = 'review'; it.S = a >= 0.99 ? 2 : a >= 0.6 ? 1.2 : 0.7; it.due = Date.now() + (a >= 0.6 ? 1 : 0.5) * DAY; it.ts = Date.now();
+      it.st = 'review'; it.S = a >= 0.99 ? 2 : a >= 0.6 ? 1.2 : 0.7; it.due = Math.min(nextMorning.getTime(), completedAt + (a >= 0.6 ? DAY : 0.5 * DAY)); it.ts = completedAt;
       delete it.later; if (!it.leech) it.cons = Math.max(it.cons, 1);
       bump(s, phrase ? { np: 1 } : { nw: 1 });
     }
@@ -354,8 +357,9 @@ export function makeQ(task: Task): Q {
     return { ...base, stem: out, cn: ex.zh, sub: w.zh, answer: hit || w.w, opts: shuffle([{ label: w.w, ok: true }, ...d.map((x) => ({ label: x.w, ok: false }))], rnd) };
   }
   if (qt === 'synonym') {
-    const s0 = w.syn[0]; const d = dis(3).map((x) => x.w).filter((x) => !w.syn.includes(x));
-    return { ...base, stem: `与 ${w.w} 意思最接近`, sub: w.zh, answer: s0, opts: shuffle([{ label: s0, ok: true }, ...d.slice(0, 3).map((x) => ({ label: x, ok: false }))], rnd) };
+    const s0 = w.syn[0]; const d = dis(3).filter((x) => !w.syn.includes(x.w));
+    const synonymGloss = WORD_BY_TEXT.get(s0.toLowerCase())?.zh || w.zh;
+    return { ...base, stem: `与 ${w.w} 意思最接近`, sub: w.zh, answer: s0, opts: shuffle([{ label: s0, ok: true, sub: synonymGloss }, ...d.slice(0, 3).map((x) => ({ label: x.w, ok: false, sub: x.zh }))], rnd) };
   }
   if (qt === 'morph') {
     const roots = w.seg.filter((s) => s[1] === 'r').map((s) => s[0]); const ans = roots[0] || w.seg[0][0];
@@ -442,9 +446,8 @@ export function nextAction(s = getS()): { id: ActionId; label: string; sub: stri
   if (!s.flags.placementDone && !Object.keys(s.items).length) return { id: 'learn', label: '开始学习', sub: '直接学第一组 · 也可先做体检' };
   const crit = dueKeys(now, s).length;
   const t = today(s);
-  if (crit > 0 && (crit >= 8 || t.nw >= s.settings.dailyNew)) return { id: 'review', label: '先复习', sub: `${crit} 项 · 约 ${estMinutes(0, 0, Math.min(crit, 40))} 分钟` };
+  if (crit > 0) return { id: 'review', label: '先复习', sub: `${crit} 项到期 · 约 ${estMinutes(0, 0, Math.min(crit, 40))} 分钟` };
   if (t.nw < s.settings.dailyNew && examDays(s) > 7) return { id: 'learn', label: '学新内容', sub: `${Math.min(s.settings.groupSize, s.settings.dailyNew - t.nw)} 词 + ${s.settings.phraseGroup} 短语 · 约 ${estMinutes(s.settings.groupSize, s.settings.phraseGroup, 0)} 分钟` };
-  if (crit > 0) return { id: 'review', label: '先复习', sub: `${crit} 项 · 约 ${estMinutes(0, 0, crit)} 分钟` };
   const sp = Object.values(s.items).filter((i) => i.sp >= 2 && i.spRecent > 0).length;
   if (sp >= 3) return { id: 'spell', label: '巩固默写', sub: `${sp} 个 · 约 ${Math.max(2, Math.round(sp * 0.4))} 分钟` };
   const learned = counts(s).w; const lw = learned.learning + learned.review + learned.mastered;
