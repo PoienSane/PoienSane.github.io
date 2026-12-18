@@ -1,10 +1,14 @@
 {
-  "name": "react-vite-tailwind",
+  "name": "lexis",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.15.0",
+  "description": "Lexis · 雅思高阶 6000 词 + 2400 短语：浏览器本地间隔重复学习（PWA，离线可用）",
   "type": "module",
   "scripts": {
     "validate:data": "node scripts/validate-data.mjs",
+    "test:fixes": "node scripts/test-fixes.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run validate:data && npm run test:fixes && npm run typecheck",
     "fix:translations": "node scripts/apply-example-translation-overrides.mjs --apply",
     "dev": "vite",
     "build": "vite build",

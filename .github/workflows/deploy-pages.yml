@@ -55,7 +55,7 @@ jobs:
         working-directory: lexis-product-engineering-plan
         run: |
           npm ci
-          npm run validate:data
+          npm test
           npm run build
       - name: Build static site
         working-directory: apps/physic

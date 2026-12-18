@@ -46,7 +46,7 @@ export default function App() {
     }
   }, []);
   /* ---------- 返回栈 / 迷路识别 ---------- */
-  useEffect(() => { if (hist[hist.length - 1] !== h) hist.push(h); const t = Date.now(); changes.current = [...changes.current.filter((x) => t - x < 60000), t]; if (changes.current.length >= 5 && getS().session && route !== 'session' && !u.input) { if (!getS().flags.lostSnooze || t - getS().flags.lostSnooze > 600000) setLost(true); } window.scrollTo(0, 0); }, [h]);
+  useEffect(() => { if (hist[hist.length - 1] !== h) { hist.push(h); if (hist.length > 50) hist.splice(0, hist.length - 50); } const t = Date.now(); changes.current = [...changes.current.filter((x) => t - x < 60000), t]; if (changes.current.length >= 5 && getS().session && route !== 'session' && !u.input) { if (!getS().flags.lostSnooze || t - getS().flags.lostSnooze > 600000) setLost(true); } window.scrollTo(0, 0); }, [h]);
   /* ---------- 键盘 ---------- */
   useEffect(() => {
     const f = (e: KeyboardEvent) => {
