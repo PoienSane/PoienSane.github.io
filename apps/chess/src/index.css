@@ -551,3 +551,19 @@ body { font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif; backg
 .chess-app[data-theme="light"] .clock-controls .clock-num { color:#253748; border-color:#c7d4df; background:#f1f5f8; }
 .chess-app[data-theme="light"] .clock-controls, .chess-app[data-theme="light"] .clock-controls small { color:#536a7c; }
 .chess-app[data-theme="light"] .chess-clock-time { background:#dfeaf0; color:#263d4a; }
+
+/* Lexis-inspired polish: preserve the chess palette and compact workspace. */
+:root {
+  --lexis-fast: 120ms;
+  --lexis-ease: cubic-bezier(.2, 0, 0, 1);
+  --lexis-head: "Fraunces", "Newsreader", Georgia, "Noto Serif SC", serif;
+  --lexis-shadow: 0 1px 2px rgba(0, 0, 0, .18);
+}
+.chess-app .brand-text h1 { font-family: var(--lexis-head); font-weight: 600; letter-spacing: -.01em; }
+.chess-app .btn { border-radius: 10px; transition: background var(--lexis-fast) var(--lexis-ease), border-color var(--lexis-fast) var(--lexis-ease), transform 90ms var(--lexis-ease); }
+.chess-app .btn:active:not(:disabled) { transform: scale(.97); }
+.chess-app :is(.eval, .clock, .engine-badge, .score, .move-number) { font-variant-numeric: tabular-nums; }
+.chess-app ::selection { background: rgba(88, 166, 255, .25); }
+@media (prefers-reduced-motion: reduce) {
+  .chess-app *, .chess-app *::before, .chess-app *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

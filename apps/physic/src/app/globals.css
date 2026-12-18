@@ -609,3 +609,14 @@ button.chip:hover { border-color: var(--bd); color: var(--fg); background: var(-
 .img-load-error { display:inline-flex; align-items:center; gap:8px; margin:6px 0; padding:6px 9px; border:1px dashed var(--bd); border-radius:var(--r-sm); color:var(--mut); background:var(--bg2); font-size:.76rem; }
 .img-load-error button { color:var(--ac); text-decoration:underline; cursor:pointer; }
 .sheet .img-load-error { color:#333; border-color:#888; background:#fff; }
+
+/* Lexis-inspired polish: align interaction rhythm without changing the three theme palettes. */
+:root { --lexis-fast: 120ms; --lexis-ease: cubic-bezier(.2, 0, 0, 1); --lexis-head: "Fraunces", "Newsreader", Georgia, "Noto Serif SC", serif; --lexis-row-h: 36px; }
+.workspace-title h1, .section-heading h1 { font-family: var(--lexis-head); font-weight: 650; text-wrap: balance; }
+.btn { transition-duration: var(--lexis-fast); transition-timing-function: var(--lexis-ease); }
+.btn:active { transform: scale(.97); }
+:is(.score, .stat-value, .question-count, .progress-count) { font-variant-numeric: tabular-nums; }
+h1, h2 { text-wrap: balance; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

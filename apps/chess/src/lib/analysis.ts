@@ -1,6 +1,6 @@
 import { Chess } from "chess.js";
 import type { Color, EvalRec, Line, PieceType } from "./types";
-import { PIECE_ZH, pvToSan, COLOR_ZH } from "./chessutil";
+import { PIECE_ZH, pvToSan, COLOR_ZH, legalUciSet } from "./chessutil";
 
 /** FEN 可直接确认的终局；重复局面需要完整走法历史。 */
 export function terminalRec(fen: string): EvalRec | null {
@@ -100,8 +100,7 @@ export function classifyRootPair(
       best.mate !== undefined || played.mate !== undefined || best.cp === undefined || played.cp === undefined ||
       !Number.isFinite(best.cp) || !Number.isFinite(played.cp) || best.pv[0] !== bestMove || played.pv[0] !== playedMove) return null;
   try {
-    const c = new Chess(fenBefore);
-    const legal = new Set(c.moves({ verbose: true }).map(m => m.from + m.to + (m.promotion ?? "")));
+    const legal = legalUciSet(fenBefore);
     if (!legal.has(bestMove) || !legal.has(playedMove)) return null;
   } catch { return null; }
   // Large inversions expose search instability; never silently clamp a contradiction to "good".

@@ -41,6 +41,14 @@
         --warn: #9a6700;
         --radius: 16px;
         --radius-sm: 10px;
+        /* Lexis 设计语言（学习）：动效节拍、阴影、行高与展示字体 */
+        --t-fast: 120ms;
+        --ease: cubic-bezier(0.2, 0, 0, 1);
+        --row-h: 36px;
+        --shadow: 0 1px 2px rgba(31, 35, 40, 0.06);
+        --shadow2: 0 8px 24px rgba(31, 35, 40, 0.1);
+        --f-head: "Fraunces", "Newsreader", Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", "SimSun", serif;
+        --f-zh: "Noto Serif SC", "Songti SC", "SimSun", serif;
         --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
           "Microsoft YaHei", "Noto Sans SC", Helvetica, Arial, sans-serif;
         --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -60,6 +68,8 @@
         --accent-wash: rgba(68, 147, 248, 0.12);
         --success: #3fb950;
         --warn: #d29922;
+        --shadow: none;
+        --shadow2: 0 8px 28px rgba(0, 0, 0, 0.5);
       }
 
       @media (prefers-color-scheme: dark) {
@@ -106,10 +116,25 @@
         line-height: 1.55;
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
       }
 
       ::selection {
         background: var(--accent-wash);
+      }
+
+      /* Lexis 式焦点：2px 强调描边（键盘可见性） */
+      .btn:focus-visible,
+      .brand:focus-visible,
+      a.row:focus-visible,
+      .search input:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--border) transparent;
       }
 
       a {
@@ -204,7 +229,10 @@
         font-weight: 500;
         text-decoration: none;
         cursor: pointer;
-        transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+        transition: background var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease),
+          color var(--t-fast) var(--ease), transform 90ms var(--ease);
       }
 
       .btn:hover {
@@ -213,6 +241,7 @@
 
       .btn:active {
         background: var(--inset-strong);
+        transform: scale(0.97);
       }
 
       .btn svg {
@@ -270,9 +299,11 @@
 
       h1 {
         margin: 0;
+        /* Lexis 展示字体：衬线标题 + 无衬线正文，字号/字重/行高不变 */
+        font-family: var(--f-head);
         font-size: clamp(26px, 3.5vw, 33px);
-        font-weight: 660;
-        letter-spacing: -0.028em;
+        font-weight: 600;
+        letter-spacing: -0.01em;
         line-height: 1.28;
         text-wrap: balance;
         max-width: 22em;
@@ -280,7 +311,7 @@
 
       h1 .soft {
         color: var(--fg-subtle);
-        font-weight: 600;
+        font-weight: 500;
       }
 
       .lede {
@@ -307,6 +338,7 @@
         border: 1px solid var(--border);
         border-radius: var(--radius);
         background: var(--canvas);
+        box-shadow: var(--shadow);
         overflow: hidden;
       }
 

@@ -3,6 +3,21 @@ import type { Color, Piece, PieceType, Ply } from "./types";
 
 export const START_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
 export const fenKey = (fen: string) => fen.split(" ").slice(0, 5).join(" ");
+
+// Legal UCI moves depend only on the normalized position. Bound cache growth for analysis sessions.
+const legalMoveCache = new Map<string, ReadonlySet<string>>();
+export function legalUciSet(fen: string): ReadonlySet<string> {
+  const key = fenKey(fen);
+  const cached = legalMoveCache.get(key);
+  if (cached) { legalMoveCache.delete(key); legalMoveCache.set(key, cached); return cached; }
+  let moves: ReadonlySet<string>;
+  try {
+    moves = new Set(new Chess(fen).moves({ verbose: true }).map(m => m.from + m.to + (m.promotion ?? "")));
+  } catch { moves = new Set(); }
+  legalMoveCache.set(key, moves);
+  if (legalMoveCache.size > 256) legalMoveCache.delete(legalMoveCache.keys().next().value!);
+  return moves;
+}
 export const turnOf = (fen: string): Color => (fen.split(" ")[1] === "b" ? "b" : "w");
 
 export const FILES = "abcdefgh";
