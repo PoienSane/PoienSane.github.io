@@ -57,7 +57,14 @@ export function applyGrade(it: Item, grade: number, due: boolean, st: State) {
   }
   it.cons++; it.dif = Math.max(1, it.dif - (grade === 4 ? 0.3 : grade === 3 ? 0.1 : -0.2));
   let ns = it.S === 0 ? (grade === 4 ? 3 : grade === 3 ? 1.5 : 0.8) : it.S * (grade === 2 ? 1.15 : grade === 3 ? 1.9 + (6 - it.dif) * 0.12 : 2.8);
-  if (st.settings.scheduler === 'classic') { const L = [0.007, 1, 2, 4, 7, 15, 30, 60]; const idx = Math.max(0, L.findIndex((x) => x >= it.S)); ns = L[Math.min(L.length - 1, idx + (grade >= 3 ? 1 : 0))]; }
+  if (st.settings.scheduler === 'classic') {
+    // 经典阶梯:找 S 所在档;S 超过最大档(60)时 findIndex 返回 -1,必须钳到末档,
+    // 否则会回落到 0.007 天造成“已掌握词次日重现”的灾难性重置。
+    const L = [0.007, 1, 2, 4, 7, 15, 30, 60];
+    let idx = L.findIndex((x) => x >= it.S);
+    if (idx < 0) idx = L.length - 1;
+    ns = L[Math.min(L.length - 1, idx + (grade >= 3 ? 1 : 0))];
+  }
   if (!due && it.S > 0) ns = Math.min(ns, it.S * 1.25);
   it.S = +ns.toFixed(2);
   const jitter = 1 + (Math.random() - 0.5) * 0.1;
@@ -113,8 +120,6 @@ export function recordAnswer(_sess: Session, key: string, qt: string, ok: boolea
       if (!before || before < 7) { if (it.S >= 7 && !phrase) { const n = unlockCount(keyId(key)); if (n) notes.push(`解锁${n}条搭配短语`); } }
       if (it.st === 'review' && it.S >= 60 && it.dims[0] > 0.8 && it.dims[1] > 0.8 && /yyy$/.test(it.h) && (!s.settings.masterCheck || now - (it.stable || now) >= 30 * DAY)) { it.st = 'mastered'; notes.push('已掌握'); }
     } else if (fresh && !real) it.due = now;
-    // 掌握验证(联动 22)
-    if (it.pend && !phrase && ok && qt !== 'en2zh') { /* 验证在 Session 中单题处理 */ }
     // 联动 2/锚词:短语答对 -> 锚词运用加分
     if (phrase && real && (qt === 'pcloze' || qt === 'produce' || qt === 'collocate')) {
       const ph = getPhrase(keyId(key));
@@ -177,9 +182,7 @@ export function unlockedPhrases(s = getS()): Phrase[] {
 }
 export function pickNewPhrases(n: number, s = getS()): number[] {
   const pool = unlockedPhrases(s); const rnd = mulberry(sd());
-  const w: Record<string, number> = { balanced: 1, writing: 1, speaking: 1 };
   const weight = (p: Phrase) => (s.items[pk(p.id)]?.later ? 6 : 1) * (s.settings.focus === 'writing' && [1, 2, 3].includes(p.t) ? 1.5 : s.settings.focus === 'speaking' && [4, 5, 0].includes(p.t) ? 1.5 : 1) * (0.6 + rnd());
-  void w;
   return pool.map((p) => [p, weight(p)] as [Phrase, number]).sort((a, b) => b[1] - a[1]).slice(0, n).map(([p]) => p.id);
 }
 function weakestDim(it: Item, phrase: boolean) { const n = phrase ? 3 : 5; let m = 0; for (let i = 1; i < n; i++) if (it.dims[i] < it.dims[m]) m = i; return m; }
@@ -187,10 +190,9 @@ export function qtForReview(key: string, rnd: () => number): string {
   const it = item(key);
   if (isPhraseKey(key)) { const d = weakestDim(it, true); const p = getPhrase(keyId(key)); if (d === 2 && rnd() < 0.6) return 'produce'; const opts = ['pcloze', 'collocate', 'upgrade', 'reorder'].filter((q) => q !== 'collocate' || p.rl[0] === 'v'); return opts[Math.floor(rnd() * opts.length)]; }
   const w = getWord(keyId(key));
-  const d = rnd() < 0.55 ? 3 - 0 : weakestDim(it, false);
   const pick = (a: string[]) => a[Math.floor(rnd() * a.length)];
   const dd = weakestDim(it, false);
-  void d;
+  // 50% 针对最弱维度(自适应),50% 随机维度(保持交错与覆盖,避免只练一维)
   switch (rnd() < 0.5 ? dd : Math.floor(rnd() * 5)) {
     case 0: return pick(['en2zh', 'confuse']); case 1: return 'zh2en'; case 2: return pick(['listen', 'dictation']);
     case 3: return 'spell'; default: return w.ex.some((e) => !e.g) ? pick(['cloze', 'synonym']) : 'en2zh';
@@ -224,21 +226,40 @@ export function buildLearn(opts: { words?: number[]; phrases?: number[]; box?: n
   tasks.push(mk(wk(ws[0] || 1), 'sum', undefined, 'plan'));
   return newSession('learn', '学新内容', tasks, opts.box);
 }
-export function buildReview(limit = 30, keys?: string[], light = false): Session {
+/**
+ * 复习队列:默认做满每日配额(dailyReview),而不是固定 30/40 题。
+ * 科学依据:FSRS 类调度下,每日复习量应约为新词量的 7~10 倍(20 新词 → 140~200 复习);
+ * 旧版把 limit 写死为 30、调用方再钳到 40,导致到期积压越滚越大、遗忘曲线失控。
+ * 优先级 = 逾期天数 + 范围内加权 + 顽固词 + 历史错误;短语占比软上限 30%,
+ * 但某一类不足时用另一类补满,保证每轮都做满配额(除非到期本身不足)。
+ */
+export function buildReview(limit?: number, keys?: string[], light = false): Session {
   const s = getS(); const now = Date.now(); const rnd = mulberry(sd());
-  limit = Math.min(limit, s.settings.dailyReview);
+  const cap = s.settings.dailyReview;
+  const lim = Math.max(1, Math.min(limit ?? cap, cap));
   let due = keys || dueKeys(now, s);
   const nearExam = examDays(s) <= 14 && examDays(s) >= 0;
   // 关键度 = 遗忘风险 × 范围
   const rn = rangeN(s.plan);
   const score = (k: string) => { const it = s.items[k]; const od = (now - it.due) / DAY; const inR = isPhraseKey(k) ? keyId(k) <= rn.p : keyId(k) <= rn.w; return od + (inR ? 2 : 0) + (it.leech ? 2 : 0) + (it.err ? 0.5 : 0); };
   due = [...due].sort((a, b) => score(b) - score(a));
-  const phraseCap = Math.floor(limit * 0.3);
-  const w = due.filter((k) => !isPhraseKey(k)); const p = due.filter((k) => isPhraseKey(k)).slice(0, phraseCap);
-  let picked = [...w.slice(0, limit - Math.min(p.length, phraseCap)), ...p].slice(0, limit);
+  const phraseCap = Math.floor(lim * 0.3);
+  const wAll = due.filter((k) => !isPhraseKey(k));
+  const pAll = due.filter((k) => isPhraseKey(k));
+  // 先按 30% 软上限取短语,再用词补满;词不足时短语突破上限补满(避免整轮缩水)
+  const pPicked = pAll.slice(0, phraseCap);
+  let picked = [...wAll.slice(0, lim - pPicked.length), ...pPicked];
+  if (picked.length < lim) {
+    const used = new Set(picked);
+    for (const k of [...pAll, ...wAll]) {
+      if (picked.length >= lim) break;
+      if (!used.has(k)) { picked.push(k); used.add(k); }
+    }
+  }
+  picked = picked.slice(0, lim);
   if (light) picked = picked.slice(0, 10);
-  // 同锚词的词与短语间隔 ≥5 题:简单打散
-  picked.sort(() => rnd() - 0.5);
+  // Fisher-Yates 打散(旧版 sort(()=>rnd()-0.5) 有偏,靠前位置概率不均)
+  for (let i = picked.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [picked[i], picked[j]] = [picked[j], picked[i]]; }
   const tasks = picked.map((k) => mk(k, 'q', nearExam && !isPhraseKey(k) && rnd() < 0.4 ? 'spell' : qtForReview(k, rnd), s.items[k].leech ? 'err' : 'due'));
   tasks.push(mk(picked[0] || 'w1', 'sum', undefined, 'due'));
   return newSession(light ? 'light' : 'review', light ? '轻量日' : '复习', tasks);
@@ -315,14 +336,14 @@ export function buildFromKeys(keys: string[], title = '学这些'): Session {
   const s = getS(); const newW = keys.filter((k) => !isPhraseKey(k) && (!s.items[k] || s.items[k].st === 'new')).map(keyId).slice(0, 12);
   const newP = keys.filter((k) => isPhraseKey(k) && (!s.items[k] || s.items[k].st === 'new')).map(keyId).slice(0, 6);
   if (newW.length || newP.length) { const ses = buildLearn({ words: newW, phrases: newP }); ses.title = title; return ses; }
-  const ses = buildReview(40, keys.filter((k) => s.items[k]).slice(0, 40)); ses.title = title; return ses;
+  const ses = buildReview(s.settings.dailyReview, keys.filter((k) => s.items[k]).slice(0, s.settings.dailyReview)); ses.title = title; return ses;
 }
 export function buildPlacement(): Session {
   const rnd = mulberry(sd()); const tasks: Task[] = [];
   for (let t = 0; t < 4; t++) { const pool = WORDS.filter((w) => w.tier === t); for (let i = 0; i < 8; i++) tasks.push(mk(wk(pool[Math.floor(rnd() * pool.length)].id), 'q', i < 7 ? 'en2zh' : 'spell', 'plan', { step: 't' + t })); }
   for (let i = 0; i < 4; i++) tasks.push(mk(pk(PHRASES[Math.floor(rnd() * 600)].id), 'q', 'pcloze', 'plan', { step: 'p' }));
   for (let i = 0; i < 4; i++) tasks.push(mk(wk(WORDS[Math.floor(rnd() * 3000)].id), 'q', 'spell', 'plan', { step: 'w' }));
-  tasks.sort(() => rnd() - 0.5);
+  for (let i = tasks.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [tasks[i], tasks[j]] = [tasks[j], tasks[i]]; }
   tasks.push(mk('w1', 'sum', undefined, 'plan'));
   return newSession('test', '3 分钟体检', tasks);
 }
@@ -369,22 +390,30 @@ export function makeQ(task: Task): Q {
     return { ...base, mode: 'type', stem: w.zh, sub: (w.p === 'n' ? 'n. ' : w.p === 'v' ? 'v. ' : w.p === 'a' ? 'adj. ' : 'adv. ') + (lv < 3 ? w.en.slice(0, 60) : ''), boxes: w.w.length, hintText: lv === 1 ? w.w[0] : '', speak: undefined, sentence: String(lv) };
   }
   if (qt === 'cloze' && ex) {
+    // 例句填空:题干只给英文例句(中文译文 cn 仅在答后反馈展示),不标目标词中文,
+    // 否则变成“看中文选词”的匹配题,测不到语境提取。词义在反馈区统一呈现。
     const { out, hit } = maskSentence(ex.en, [w.w]); const d = dis(3, 'spell');
-    return { ...base, stem: out, cn: ex.zh, sub: w.zh, answer: hit || w.w, opts: shuffle([{ label: w.w, ok: true }, ...d.map((x) => ({ label: x.w, ok: false }))], rnd) };
+    return { ...base, stem: out, cn: ex.zh, sub: w.p === 'n' ? '名词' : w.p === 'v' ? '动词' : w.p === 'a' ? '形容词' : '副词', answer: hit || w.w, opts: shuffle([{ label: w.w, ok: true }, ...d.map((x) => ({ label: x.w, ok: false }))], rnd) };
   }
   if (qt === 'synonym') {
-    const s0 = w.syn[0]; const d = dis(3).filter((x) => !w.syn.includes(x.w));
-    const synonymGloss = WORD_BY_TEXT.get(s0.toLowerCase())?.zh || w.zh;
-    return { ...base, stem: `与 ${w.w} 意思最接近`, sub: w.zh, answer: s0, opts: shuffle([{ label: s0, ok: true, sub: synonymGloss }, ...d.slice(0, 3).map((x) => ({ label: x.w, ok: false, sub: x.zh }))], rnd) };
+    // 同义替换:纯英文→英文,作答前绝不出现任何中文(题干/选项均不标释义),
+    // 否则学生只需做中文匹配即可蒙对,测不到词义辨析。中文对照只在答后反馈展示。
+    // 优先选词库内近义词(反馈时有准确释义);词库外近义词不再借用目标词中文冒充。
+    const inDict = w.syn.filter((s) => WORD_BY_TEXT.has(s.toLowerCase()));
+    const s0 = inDict[0] || w.syn[0];
+    const d = dis(3).filter((x) => !w.syn.includes(x.w));
+    return { ...base, stem: `与 ${w.w} 意思最接近`, sub: w.p === 'n' ? '名词' : w.p === 'v' ? '动词' : w.p === 'a' ? '形容词' : '副词', answer: s0, opts: shuffle([{ label: s0, ok: true }, ...d.slice(0, 3).map((x) => ({ label: x.w, ok: false }))], rnd) };
   }
   if (qt === 'morph') {
     const roots = w.seg.filter((s) => s[1] === 'r').map((s) => s[0]); const ans = roots[0] || w.seg[0][0];
     const decoys = shuffle(['tion', 'ment', 'able', 'pre', 'ous', 'ize', 'dis', 'ness', 'ive'].filter((x) => x !== ans && !w.w.includes(x)), rnd).slice(0, 3);
     return { ...base, stem: w.w, sub: '这个词的词根是哪一段?', answer: ans, opts: shuffle([{ label: ans, ok: true }, ...decoys.map((x) => ({ label: x, ok: false }))], rnd) };
   }
-  // confuse
+  // confuse 易混辨析:题干给英文定义,作答前不标中文(同 synonym/cloze 的防泄露原则);
+  // 无英文定义时退化为“选出符合中文释义的词”,此时题干本身即中文,sub 只标词性。
   const d = dis(3, 'spell');
-  return { ...base, qt: 'confuse', stem: w.en ? w.en : w.zh, sub: w.zh, opts: shuffle([{ label: w.w, ok: true }, ...d.map((x) => ({ label: x.w, ok: false }))], rnd) };
+  const hasEn = !!w.en;
+  return { ...base, qt: 'confuse', stem: hasEn ? w.en : w.zh, sub: hasEn ? (w.p === 'n' ? '名词' : w.p === 'v' ? '动词' : w.p === 'a' ? '形容词' : '副词') : undefined, opts: shuffle([{ label: w.w, ok: true }, ...d.map((x) => ({ label: x.w, ok: false }))], rnd) };
 }
 function makePQ(task: Task, rnd: () => number): Q {
   const p = getPhrase(keyId(task.key)); let qt = task.qt || 'pcloze';
@@ -441,9 +470,8 @@ export function weakSpots(s = getS()) {
   const dims = dimSum.map((d) => (n ? d / n : 0));
   const topics = Object.entries(topic).filter(([, v]) => v[1] >= 3).map(([t, v]) => ({ t: +t, acc: v[0] / v[1], n: v[1] })).sort((a, b) => a.acc - b.acc);
   const poss = Object.entries(pos).filter(([, v]) => v[1] >= 3).map(([p, v]) => ({ p, acc: v[0] / v[1], n: v[1] })).sort((a, b) => a.acc - b.acc);
-  const causes: Record<string, number> = {}; const sp: Record<string, number> = {};
+  const causes: Record<string, number> = {};
   for (const it of Object.values(s.items)) for (const c of it.cause || []) causes[c] = (causes[c] || 0) + 1;
-  void sp;
   return { dims, n, topics, poss, causes };
 }
 export function trainRecommend(s = getS()) {
@@ -476,7 +504,11 @@ export function nextAction(s = getS()): { id: ActionId; label: string; sub: stri
   if (!s.flags.placementDone && !Object.keys(s.items).length) return { id: 'learn', label: '开始学习', sub: '直接学第一组 · 也可先做体检' };
   const crit = dueKeys(now, s).length;
   const t = today(s);
-  if (crit > 0) return { id: 'review', label: '先复习', sub: `${crit} 项到期 · 约 ${estMinutes(0, 0, Math.min(crit, 40))} 分钟` };
+  if (crit > 0) {
+    const round = Math.min(crit, s.settings.dailyReview);
+    const backlog = crit > round ? ` · 积压 ${crit - round} 项明日继续` : '';
+    return { id: 'review', label: '先复习', sub: `${crit} 项到期 · 本轮 ${round} 项 · 约 ${estMinutes(0, 0, round)} 分钟${backlog}` };
+  }
   if (t.nw < s.settings.dailyNew && examDays(s) > 7) return { id: 'learn', label: '学新内容', sub: `${Math.min(s.settings.groupSize, s.settings.dailyNew - t.nw)} 词 + ${s.settings.phraseGroup} 短语 · 约 ${estMinutes(s.settings.groupSize, s.settings.phraseGroup, 0)} 分钟` };
   const sp = Object.values(s.items).filter((i) => i.sp >= 2 && i.spRecent > 0).length;
   if (sp >= 3) return { id: 'spell', label: '巩固默写', sub: `${sp} 个 · 约 ${Math.max(2, Math.round(sp * 0.4))} 分钟` };
@@ -505,7 +537,13 @@ export function matchTerm(key: string, t: Term, s = getS()): boolean {
   switch (t.k) {
     case 'is': r = v === 'new' || v === '新词' ? st === 'new' : v === 'learning' || v === '学习中' ? st === 'learning' : v === 'review' || v === '复习' ? st === 'review' : v === 'mastered' || v === '已掌握' ? st === 'mastered' : v === 'leech' || v === '顽固' ? !!it?.leech : v === 'later' || v === '稍后' ? !!it?.later : v === 'hidden' || v === '隐藏' ? !!it?.hid : true; break;
     case 'kind': r = v === 'phrase' || v === '短语' ? ph : v === 'word' || v === '词' ? !ph : true; break;
-    case 'pos': r = ph ? false : w!.p === v[0] || (v === 'adj' && w!.p === 'a') || (v === 'adv' && w!.p === 'd'); break;
+    case 'pos': {
+      // 显式映射,避免 v[0] 误判:旧版 pos:adv 因 v[0]='a' 会把形容词也算进来。
+      const posMap: Record<string, string> = { n: 'n', noun: 'n', 名词: 'n', v: 'v', verb: 'v', 动词: 'v', a: 'a', adj: 'a', adjective: 'a', 形容词: 'a', d: 'd', adv: 'd', adverb: 'd', 副词: 'd' };
+      const want = posMap[v];
+      r = ph ? false : want !== undefined ? w!.p === want : w!.p === v[0];
+      break;
+    }
     case 'topic': r = ph ? false : META.topics[w!.topic].includes(t.v); break;
     case 'tier': r = (ph ? p!.tier : w!.tier) === TIER_ALIAS[v]; break;
     case 'unit': r = cmp(v, ph ? p!.unit : w!.unit); break;

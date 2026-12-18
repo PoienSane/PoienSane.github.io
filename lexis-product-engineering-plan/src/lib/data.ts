@@ -70,10 +70,11 @@ export function wordDistractors(w: Word, n: number, rnd: () => number, mode: 'an
   const pool: Word[] = [];
   for (let i = lo; i <= hi; i++) { const c = WORDS[i - 1]; if (c.id !== w.id && c.p === w.p && Math.abs(c.tier - w.tier) <= 1) pool.push(c); }
   if (mode === 'spell') {
-    const all = WORDS.filter((c) => c.id !== w.id && c.p === w.p && Math.abs(c.tier - w.tier) <= 1);
-    all.sort((a, b) => lev(a.w, w.w) - lev(b.w, w.w));
-    for (const c of all.slice(0, 12)) pool.unshift(c);
-    const near = all.slice(0, 8);
+    // 拼写干扰:只在同词性/同层候选中按编辑距离排序,候选池先按长度过滤,
+    // 避免对 6000 词全量计算 lev(移动端每题数百毫秒)。取最近 8 个随机抽 n 个。
+    const cand = pool.filter((c) => Math.abs(c.w.length - w.w.length) <= 3 && c.zh !== w.zh);
+    cand.sort((a, b) => lev(a.w, w.w) - lev(b.w, w.w));
+    const near = cand.slice(0, 8);
     while (out.length < n && near.length) out.push(near.splice(Math.floor(rnd() * near.length), 1)[0]);
   }
   while (out.length < n && pool.length) {

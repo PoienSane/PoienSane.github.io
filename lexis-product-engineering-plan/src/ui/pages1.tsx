@@ -9,7 +9,7 @@ export function runAction(id: string, box = 0) {
   const s = getS();
   if (id === 'continue' || id === 'yesterday') { location.hash = '#/session'; return; }
   if (id === 'placement') return startSession(buildPlacement());
-  if (id === 'review') return startSession(box ? boxed(box) : buildReview(Math.min(40, Math.max(10, dueKeys().length))));
+  if (id === 'review') return startSession(box ? boxed(box) : buildReview());
   if (id === 'learn') return startSession(box ? boxed(box) : buildLearn());
   if (id === 'spell') return startSession(buildTrain('spell', '弱点', 12, '跟随设置', Object.keys(s.items).filter((k) => s.items[k].sp >= 2 && s.items[k].spRecent > 0 && !isPhraseKey(k))));
   if (id === 'stage') { const ks = Object.keys(s.items).filter((k) => s.items[k].st === 'mastered' || s.items[k].st === 'review'); const ses = buildTrain('recall', '弱点', 25, '无', ks); ses.title = '阶段检测'; ses.kind = 'stage'; mutate((st) => { const n = Object.keys(st.items).filter((k) => !isPhraseKey(k) && st.items[k].st !== 'new').length; st.flags['stage' + Math.floor(n / 500)] = 1; }); return startSession(ses); }
@@ -32,13 +32,13 @@ export function Today() {
   const rings = [t.nw / Math.max(1, s.settings.dailyNew), t.rv / Math.max(1, t.rv + due), Math.min(1, (t.ms / 60000) / 20)];
   const ses = s.session; const yday = ses && Date.now() - ses.last >= DAY;
   const lightDay = () => {
-    const old = JSON.parse(JSON.stringify(s.plan)); const patch = { plan: old }; const eff = Math.max(1, Math.round(s.settings.dailyNew / 7));
+    const old = JSON.parse(JSON.stringify(s.plan)); const patch = { plan: old };
     mutate((st) => { st.plan.light = dayKey(); }); receipt('轻量日·明天不加倍', { patch, scope: 'today' });
-    startSession(buildReview(10, undefined, true)); void eff;
+    startSession(buildReview(10, undefined, true));
   };
   const done = na.id === 'done';
   const tasks = [
-    { id: 'rev', icon: 'relearn', title: '复习', sub: due ? `${due} 项 · 约 ${estMinutes(0, 0, Math.min(due, 40))} 分钟` : '暂无到期', src: '到期', go: () => runAction('review', box), dis: !due },
+    { id: 'rev', icon: 'relearn', title: '复习', sub: due ? `${due} 项到期 · 本轮 ${Math.min(due, s.settings.dailyReview)} 项 · 约 ${estMinutes(0, 0, Math.min(due, s.settings.dailyReview))} 分钟` : '暂无到期', src: '到期', go: () => runAction('review', box), dis: !due },
     { id: 'new', icon: 'plus', title: '新内容', sub: `${s.settings.groupSize} 词 + ${s.settings.phraseGroup} 短语 · 约 ${estMinutes(s.settings.groupSize, s.settings.phraseGroup, 0)} 分钟`, src: '计划', go: () => runAction('learn', box), dis: false },
     { id: 'tr', icon: 'train', title: '训练推荐', sub: rec.text, src: '弱点', go: () => startSession(buildTrain(rec.kind, rec.kind === 'wrong' ? '错题' : '弱点', 15, '跟随设置')), dis: false },
     ...PLAN_DRILLS.filter((drill) => s.settings.planDrills.includes(drill.id)).map((drill) => ({
@@ -46,8 +46,6 @@ export function Today() {
       go: () => startSession(buildTrain(drill.id, drill.id === 'wrong' ? '错题' : '弱点', 12, '跟随设置')), dis: false,
     })),
   ];
-  const list = [t.nw ? 0 : 1].length ? [] : [];
-  void list;
   const todo = [
     { done: !!s.flags.placementDone, text: '3 分钟体检', go: () => runAction('placement') },
     { done: Object.values(s.items).some((i) => i.st !== 'new'), text: '学完第一组', go: () => runAction('learn') },

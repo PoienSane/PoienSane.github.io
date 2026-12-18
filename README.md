@@ -13,6 +13,7 @@
 | `/physic` | 初中物理真题库 · 组卷 · 刷题 | `physic/`（源码在 `apps/physic`，构建产物发布到此） |
 | `/chess` | 棋弈大师：国际象棋人机对弈与复盘 | `apps/chess/`（源码）和 `chess/`（静态构建产物） |
 | `/ocr` | 墨识：浏览器本地 OCR、校对与文档导出 | `apps/ocr/`（源码与构建配置；Pages 工作流发布到 `ocr/`） |
+| `/lexis` | Lexis：雅思高阶 6000 词 + 2400 短语间隔重复学习 | `lexis-product-engineering-plan/`（源码；Pages 工作流发布到 `lexis/`） |
 
 需要构建的站点（如 `/physic`）源码放在 `apps/<名字>`，构建产物同步到根目录同名文件夹；纯静态站点直接新建同名文件夹并放入 `index.html`。上线后，在根 `index.html` 的站点列表里加一行：`data-key` 用于搜索匹配，`--i` 控制入场动画次序，站点达到 3 个后搜索框会自动出现。
 
@@ -58,6 +59,19 @@ npm run build:site     # 生成静态数据 + next build + 同步到仓库根 ph
 题库数据在 `apps/physic/data/`，流水线脚本在 `pipeline/`、`crawler/`、`scripts/`。移植细节见 [`apps/physic/docs/PORTING.md`](apps/physic/docs/PORTING.md)。
 
 **题目图片**：把题图丢进 `apps/physic/data/cache/`（文件名保持题库里的 hash 名最稳），重新 `npm run build:site` 即可自动认图、逐张替换 `<img>` 并复制到 `physic/img/`。匹配规则、缺图/冲突处理与自检见 [`apps/physic/docs/IMAGES.md`](apps/physic/docs/IMAGES.md)。未匹配到的图片只会把它自己换成「题图暂未导入」占位，不会错位或顶替成别的题图。
+
+### /lexis
+
+Lexis 是浏览器本地运行的雅思高阶词汇应用（PWA，离线可用）：6000 词 + 2400 短语、120 单元，类 FSRS 间隔重复调度 + 五维度自适应题型；每日复习默认做满 220 项配额（设置可调），同义/易混/填空题作答前不泄露中文。学习记录仅存当前浏览器，支持 JSON 导出/导入与本机快照。
+
+```bash
+cd lexis-product-engineering-plan
+npm ci
+npm test           # 数据校验 + 回归断言 + 类型检查
+npm run build      # 单文件构建到 dist/index.html
+```
+
+算法、便携性与数据说明见 [`lexis-product-engineering-plan/README.md`](lexis-product-engineering-plan/README.md)；Pages 工作流会把构建产物发布到 `/lexis/`。
 
 墨序是一款运行在浏览器中的算法学习与写作工具。你可以用 Markdown 整理题解，在 C++ 工作台编写代码、管理样例和进行对拍，也可以通过函数画板、几何工具和文件比较辅助分析。
 
