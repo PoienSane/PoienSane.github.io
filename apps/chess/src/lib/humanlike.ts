@@ -1,7 +1,7 @@
 import { Chess } from "chess.js";
 import type { EvalRec, Ply } from "./types";
 import { openingName } from "./openings";
-import { fenKey } from "./chessutil";
+import { fenKey, legalUciSet } from "./chessutil";
 
 export interface ThinkPlan {
   ms: number; // 本步预期总用时（实际受设备、搜索队列影响）
@@ -17,8 +17,7 @@ export function hasPairedDepth(rec: EvalRec | undefined, minDepth = 12, expected
   if (!rec || (expectedFen && fenKey(rec.fen) !== fenKey(expectedFen)) || !a || !b || a.depth < minDepth || a.depth !== b.depth ||
       !Number.isFinite(a.cp) || !Number.isFinite(b.cp) || !a.pv[0] || !b.pv[0] || a.pv[0] === b.pv[0]) return false;
   try {
-    const board = new Chess(expectedFen ?? rec.fen);
-    const moves = new Set(board.moves({verbose:true}).map(m => m.from + m.to + (m.promotion ?? "")));
+    const moves = legalUciSet(expectedFen ?? rec.fen);
     return moves.has(a.pv[0]) && moves.has(b.pv[0]);
   } catch { return false; }
 }

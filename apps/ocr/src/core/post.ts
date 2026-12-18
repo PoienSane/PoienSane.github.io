@@ -43,15 +43,24 @@ const iou = (a: Box, b: Box) => {
 }
 export const unionBox = (a: Box, b: Box): Box => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]
 
+const advanceCache = new WeakMap<Line, { chars: Char[]; byClass: Map<Cls, number> }>()
 function advanceOf(line: Line, c: string): number {
   const k = cls(c)
-  const ds: number[] = []
-  const cs = line.chars.filter((x) => cls(x.text) !== 'sp')
-  for (let i = 0; i + 1 < cs.length; i++) {
-    if (cls(cs[i].text) !== k || cls(cs[i + 1].text) !== k || cs[i].text === cs[i + 1].text) continue
-    ds.push(cx(cs[i + 1].box) - cx(cs[i].box))
+  let cached = advanceCache.get(line)
+  if (!cached || cached.chars !== line.chars) {
+    const byClass = new Map<Cls, number>()
+    const cs = line.chars.filter((x) => cls(x.text) !== 'sp')
+    for (const kind of ['cjk', 'cp', 'la', 'di', 'lp'] as Cls[]) {
+      const ds: number[] = []
+      for (let i = 0; i + 1 < cs.length; i++) {
+        if (cls(cs[i].text) === kind && cls(cs[i + 1].text) === kind && cs[i].text !== cs[i + 1].text)
+          ds.push(cx(cs[i + 1].box) - cx(cs[i].box))
+      }
+      byClass.set(kind, ds.length >= 2 ? median(ds) : kind === 'cjk' || kind === 'cp' ? line.e * 0.95 : line.e * 0.5)
+    }
+    cached = { chars: line.chars, byClass }; advanceCache.set(line, cached)
   }
-  let adv = ds.length >= 2 ? median(ds) : k === 'cjk' || k === 'cp' ? line.e * 0.95 : line.e * 0.5
+  let adv = cached.byClass.get(k) ?? line.e * 0.5
   if (k === 'la' || k === 'di' || k === 'lp') adv *= NARROW.has(c) ? 0.4 : SEMI.has(c) ? 0.7 : WIDE.has(c) ? 1.3 : 1
   return Math.max(adv, 2)
 }

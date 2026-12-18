@@ -121,15 +121,17 @@ export const PRESETS: Record<string, BP> = {
 const DIFF_TARGET: Record<string, number> = { easy: 0.25, mid: 0.45, hard: 0.3 };
 const clsOf = (d: number) => (d <= 2 ? "easy" : d === 3 ? "mid" : "hard");
 
+const POPCOUNT8 = Array.from({ length: 256 }, (_, n) => {
+  let x = n, count = 0
+  while (x) { count += x & 1; x >>>= 1 }
+  return count
+})
 function hamming(a: string | null, b: string | null) {
   if (!a || !b || !/^[0-9a-f]{16}$/i.test(a) || !/^[0-9a-f]{16}$/i.test(b)) return 99;
   let h = 0;
-  for (let i = 0; i < 16; i += 8) {
-    let x = (parseInt(a.slice(i, i + 8), 16) ^ parseInt(b.slice(i, i + 8), 16)) >>> 0;
-    while (x) {
-      h += x & 1;
-      x >>>= 1;
-    }
+  for (let i = 0; i < 16; i += 2) {
+    const x = parseInt(a.slice(i, i + 2), 16) ^ parseInt(b.slice(i, i + 2), 16)
+    h += POPCOUNT8[x]
   }
   return h;
 }
