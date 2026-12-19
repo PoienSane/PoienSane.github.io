@@ -207,7 +207,7 @@ export default function App() {
       >
         {dark ? <Sun /> : <Moon />}
       </button>
-      <i />
+      {open === true && <i />}
       {open === true && (
         <button onClick={() => dialog("help")}>
           <HelpCircle />
@@ -340,8 +340,7 @@ export default function App() {
               </p>
               <b>常用快捷键</b>
               <p>
-                Ctrl + K 搜索，空格预览，F2 重命名，Delete 移到回收站，Esc
-                关闭。
+                Ctrl + K 或 / 搜索文件名、目录路径和备注；空格预览，F2 重命名，Delete 移到回收站，Esc 关闭。
               </p>
               <button className="secondary" onClick={() => dialog("setup")}>
                 云端自检
