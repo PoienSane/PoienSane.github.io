@@ -137,14 +137,23 @@ export async function unlock(k: string) {
   admin = r === "admin";
   return admin;
 }
+const rowIndexes = new WeakMap<Item[], Map<string, Item>>();
+function rowIndex(list: Item[]) {
+  let index = rowIndexes.get(list);
+  if (!index) {
+    index = new Map(list.map((x) => [x.id, x]));
+    rowIndexes.set(list, index);
+  }
+  return index;
+}
 export function under(f: Item, id: string, list: Item[]) {
+  const index = rowIndex(list);
   let p: Item | undefined = f;
-  const seen = new Set();
+  const seen = new Set<string>();
   while (p && !seen.has(p.id)) {
     if (p.id === id) return true;
     seen.add(p.id);
-    const parent: string | null = p.parent;
-    p = list.find((x) => x.id === parent);
+    p = p.parent ? index.get(p.parent) : undefined;
   }
   return false;
 }
@@ -163,12 +172,18 @@ export async function load(): Promise<Item[]> {
     }
   }
   const rows = await values<Item>(db);
-  return admin
-    ? rows
-    : rows.filter(
-        (x) =>
-          !rows.some((y) => (y.hidden || y.deleted) && under(x, y.id, rows)),
-      );
+  if (admin) return rows;
+  const index = rowIndex(rows);
+  return rows.filter((x) => {
+    const seen = new Set<string>();
+    let item: Item | undefined = x;
+    while (item && !seen.has(item.id)) {
+      if (item.hidden || item.deleted) return false;
+      seen.add(item.id);
+      item = item.parent ? index.get(item.parent) : undefined;
+    }
+    return true;
+  });
 }
 export async function save(files: Item[]) {
   if (!admin) throw Error("仅管理员可编辑");

@@ -124,14 +124,50 @@ function unique(name: string, p: string | null, rows: Item[], ignore?: string) {
       (dot > 0 ? name.slice(dot) : "");
   return n;
 }
+const pathIndexes = new WeakMap<Item[], Map<string, Item>>();
 function path(x: Item, rows: Item[]) {
+  let index = pathIndexes.get(rows);
+  if (!index) {
+    index = new Map(rows.map((item) => [item.id, item]));
+    pathIndexes.set(rows, index);
+  }
   const a = [x];
   while (a[0].parent) {
-    const p = rows.find((f) => f.id === a[0].parent);
+    const p = index.get(a[0].parent);
     if (!p || a.includes(p)) break;
     a.unshift(p);
   }
   return a;
+}
+function loadHistory(admin: boolean) {
+  try {
+    const value: unknown = JSON.parse(
+      localStorage.getItem("history" + admin) || "[]",
+    );
+    return Array.isArray(value)
+      ? value
+          .filter((id): id is string => typeof id === "string")
+          .slice(0, 100)
+      : [];
+  } catch {
+    return [];
+  }
+}
+function highlight(text: string, query: string) {
+  const term = query.trim();
+  const index = term
+    ? text.toLocaleLowerCase().indexOf(term.toLocaleLowerCase())
+    : -1;
+  if (index < 0) return text;
+  return (
+    <>
+      {text.slice(0, index)}
+      <mark className="search-hit">
+        {text.slice(index, index + term.length)}
+      </mark>
+      {text.slice(index + term.length)}
+    </>
+  );
 }
 async function readEntry(e: any): Promise<File[]> {
   if (e.isFile) {
@@ -174,6 +210,9 @@ export default function Space({
     [menu, U] = useState(""),
     [toast, T] = useState(""),
     [loading, L] = useState(true),
+    [connection, connectionState] = useState<"checking" | "ready" | "error">(
+      cloud ? "checking" : "error",
+    ),
     [grid, G] = useState(localStorage.grid === "true"),
     [sort, order] = useState("名称"),
     [mobile, B] = useState(false),
@@ -188,9 +227,7 @@ export default function Space({
     [accent, C] = useState(localStorage.accent || "#2464ee"),
     [tasks, J] = useState<Record<string, string>>({}),
     [context, K] = useState([0, 0]),
-    [history, Z] = useState<string[]>(
-      JSON.parse(localStorage.getItem("history" + admin) || "[]"),
-    ),
+    [history, Z] = useState<string[]>(() => loadHistory(admin)),
     [pending, busy] = useState(false);
   const file = useRef<HTMLInputElement>(null),
     dir = useRef<HTMLInputElement>(null),
@@ -201,12 +238,24 @@ export default function Space({
     clip = useRef<{ mode: string; ids: string[] } | null>(null);
   const picked = rows.filter((f) => sel.includes(f.id)),
     one = picked[0],
-    bin = page === trash && !q,
+    bin = page === trash && !q.trim(),
     used = [...new Map(rows.map((x) => [x.hash, x.size])).values()].reduce(
       (a, b) => a + b,
       0,
     ),
     current = rows.find((f) => f.id === folder);
+  const connectionClass = !cloud
+    ? "local"
+    : connection === "ready"
+      ? "connected"
+      : connection;
+  const connectionLabel = !cloud
+    ? "本机存储"
+    : connection === "ready"
+      ? "云端已同步"
+      : connection === "checking"
+        ? "检查云端"
+        : "云端连接异常";
   const live = rows.filter((x) => !path(x, rows).some((y) => y.deleted)),
     visible = live.filter((x) => !path(x, rows).some((y) => y.hidden)),
     pool =
@@ -217,13 +266,14 @@ export default function Space({
   const copies = pool.filter(
     (x, i) => !x.folder && pool.findIndex((y) => y.hash === x.hash) !== i,
   );
+  const searchTerm = q.trim().toLocaleLowerCase();
+  const matchesQuery = (x: Item) =>
+    `${path(x, live).map((part) => part.name).join("/")} ${x.note}`
+      .toLocaleLowerCase()
+      .includes(searchTerm);
   const list = (
-    q
-      ? visible.filter(
-          (x) =>
-            x.name.toLowerCase().includes(q.toLowerCase()) ||
-            x.note.includes(q),
-        )
+    searchTerm
+      ? visible.filter(matchesQuery)
       : bin
         ? rows.filter((x) => x.deleted)
         : page === root
@@ -291,6 +341,7 @@ export default function Space({
         }
       }
       set(data);
+      if (cloud) connectionState("ready");
       if (initial) {
         const [, key, id] = location.hash.split("/");
         if (key === "s") {
@@ -302,6 +353,7 @@ export default function Space({
         }
       }
     } catch (e: any) {
+      if (cloud) connectionState("error");
       say(e.message);
     } finally {
       L(false);
@@ -315,8 +367,14 @@ export default function Space({
     [],
   );
   useEffect(() => {
-    const offline = () => say("网络已断开，云端操作暂不可用");
-    const online = () => say("网络已恢复");
+    const offline = () => {
+      if (cloud) connectionState("error");
+      say("网络已断开，云端操作暂不可用");
+    };
+    const online = () => {
+      say("网络已恢复，正在检查云端空间");
+      if (cloud) void refresh();
+    };
     window.addEventListener("offline", offline);
     window.addEventListener("online", online);
     route();
@@ -367,10 +425,12 @@ export default function Space({
     M("传输中心");
     const items = [...rows];
     let done = 0;
+    let processed = 0;
     try {
       for (const f of files) {
         while (held.current) await new Promise((r) => setTimeout(r, 200));
         if (stopped.current) break;
+        processed++;
         const name = f.webkitRelativePath || f.name;
         delete retry.current[name];
         fail(Object.keys(retry.current));
@@ -410,7 +470,17 @@ export default function Space({
     } finally {
       running.current = false;
       await refresh();
-      say(`已完成 ${done} 个，共 ${files.length} 个`);
+      const failedCount = files.filter(
+        (f) => retry.current[f.webkitRelativePath || f.name],
+      ).length;
+      const skipped = files.length - processed;
+      say(
+        stopped.current
+          ? `已停止后续上传 · 成功 ${done} 个${skipped ? ` · 跳过 ${skipped} 个` : ""}`
+          : failedCount
+            ? `上传完成 ${done}/${files.length} · ${failedCount} 个失败，可在传输中心重试`
+            : `上传完成 · ${done}/${files.length} 个文件`,
+      );
     }
   }
   async function down(a: Item[]) {
@@ -567,7 +637,9 @@ export default function Space({
       if (!visible.includes(x)) return say("隐藏文件不能分享");
       const link = location.href.split("#")[0] + "#/s/" + x.id;
       R(link);
-      QRCode.toDataURL(link).then(code);
+      QRCode.toDataURL(link)
+        .then(code)
+        .catch(() => say("二维码生成失败，可直接复制链接"));
     }
     A(a === "重命名" ? x.name : a === "详情与备注" ? x.note : "");
     H("");
@@ -671,9 +743,12 @@ export default function Space({
         }
         return;
       }
-      if (ctrl && ["k", "f", "a"].includes(k)) {
+      if (
+        (ctrl && ["k", "f", "a"].includes(k)) ||
+        (!ctrl && k === "/")
+      ) {
         e.preventDefault();
-        if (k === "a") S(list.map((x) => x.id));
+        if (ctrl && k === "a") S(list.map((x) => x.id));
         else search.current?.focus();
       } else if (k === "escape") {
         S([]);
@@ -835,7 +910,12 @@ export default function Space({
       }}
     >
       <header>
-        <button className="hamb" onClick={() => B(!mobile)}>
+        <button
+          className="hamb"
+          aria-label={mobile ? "关闭导航" : "打开导航"}
+          aria-expanded={mobile}
+          onClick={() => B(!mobile)}
+        >
           <Menu />
         </button>
         {logo}
@@ -843,22 +923,24 @@ export default function Space({
           <Search />
           <input
             ref={search}
+            type="search"
+            aria-label="搜索文件、路径或备注"
             value={q}
-            placeholder="搜索文件或备注"
+            placeholder="搜索文件、路径或备注"
             onChange={(e) => {
               Q(e.target.value);
               S([]);
             }}
           />
           {q ? (
-            <button onClick={() => Q("")}>
+            <button aria-label="清除搜索" onClick={() => Q("")}>
               <X />
             </button>
           ) : (
-            <kbd>Ctrl K</kbd>
+            <kbd>Ctrl K · /</kbd>
           )}
         </div>
-        <button title="刷新" onClick={() => refresh()}>
+        <button title="刷新" aria-label="刷新文件列表" onClick={() => refresh()}>
           <RefreshCw className={loading ? "animate-spin" : ""} />
         </button>
         {admin && (
@@ -918,6 +1000,69 @@ export default function Space({
         )}
       </aside>
       <main className="panel">
+        {[root, "最近使用", "我的收藏"].includes(page) && !folder && !searchTerm && (
+          <section className="repo-overview" aria-label="云盘概览">
+            <div className="repo-heading">
+              <div className="repo-mark">
+                <Cloud />
+              </div>
+              <div className="min-w-0">
+                <div className="repo-title">
+                  Pan <span className="repo-badge">私有文件空间</span>
+                </div>
+                <p className="repo-description">
+                  你的文件工作区 · 预览、整理并安全分享
+                </p>
+              </div>
+              <span
+                role="status"
+                className={`repo-connection ${connectionClass}`}
+              >
+                <i />
+                {connectionLabel}
+              </span>
+            </div>
+            <div className="repo-stats">
+              <span>
+                <FileIcon />
+                {live.filter((x) => !x.folder).length} 个文件
+              </span>
+              <span>
+                <Folder />
+                {live.filter((x) => x.folder).length} 个文件夹
+              </span>
+              <span>
+                <HardDrive />
+                {size(used)} / {size(cfg.DEFAULT_QUOTA)}
+              </span>
+            </div>
+            <nav className="repo-tabs" aria-label="云盘视图">
+              <button
+                aria-current={page === root ? "page" : undefined}
+                className={page === root ? "active" : ""}
+                onClick={() => go(root)}
+              >
+                <Folder />文件
+              </button>
+              <button
+                aria-current={page === "最近使用" ? "page" : undefined}
+                className={page === "最近使用" ? "active" : ""}
+                onClick={() => go("最近使用")}
+              >
+                <Clock />最近使用
+              </button>
+              {admin && (
+                <button
+                  aria-current={page === "我的收藏" ? "page" : undefined}
+                  className={page === "我的收藏" ? "active" : ""}
+                  onClick={() => go("我的收藏")}
+                >
+                  <Star />收藏
+                </button>
+              )}
+            </nav>
+          </section>
+        )}
         <div className="bar">
           {picked.length ? (
             <>
@@ -960,7 +1105,7 @@ export default function Space({
           ) : (
             <>
               <div className="crumb">
-                {q ? (
+                {searchTerm ? (
                   "搜索结果"
                 ) : current ? (
                   <>
@@ -1010,7 +1155,9 @@ export default function Space({
                   </button>
                 )}
                 <button
-                  title={"按" + sort + "排序"}
+                  className="secondary sort-button"
+                  aria-label={`当前按${sort}排序，点击切换`}
+                  title={`当前按${sort}排序，点击切换`}
                   onClick={() => {
                     const n =
                       sort === "名称"
@@ -1023,9 +1170,11 @@ export default function Space({
                   }}
                 >
                   <ArrowUpDown />
+                  <span>排序：{sort}</span>
                 </button>
                 <button
                   title="切换视图"
+                  aria-label={grid ? "切换到列表视图" : "切换到网格视图"}
                   onClick={() => {
                     localStorage.grid = String(!grid);
                     G(!grid);
@@ -1037,7 +1186,7 @@ export default function Space({
             </>
           )}
         </div>
-        {page === "空间清理" && !q && (
+        {page === "空间清理" && !searchTerm && (
           <div className="cleanup">
             {["全部", "大于 10 MB", "重复副本"].map((n) => (
               <button
@@ -1142,7 +1291,7 @@ export default function Space({
                 <Thumb x={x}>
                   <Pic x={x} />
                 </Thumb>
-                <span>{x.name}</span>
+                <span>{searchTerm ? highlight(x.name, searchTerm) : x.name}</span>
                 {x.star && <Star color="#e59b20" fill="#ffcf55" />}
                 {x.hidden && <EyeOff />}
                 {x.locked && <Lock />}
@@ -1183,7 +1332,7 @@ export default function Space({
               <h2>
                 {loading
                   ? "正在读取文件"
-                  : q
+                  : searchTerm
                     ? "没有匹配的文件"
                     : bin
                       ? "回收站是空的"
@@ -1191,7 +1340,18 @@ export default function Space({
                         ? "还没有文件"
                         : "暂无内容"}
               </h2>
-              {!loading && admin && page === root && !q && (
+              {!loading && searchTerm && (
+                <>
+                  <p>可按文件名、完整目录路径或备注搜索。</p>
+                  <button
+                    className="secondary empty-search-action"
+                    onClick={() => Q("")}
+                  >
+                    清除搜索
+                  </button>
+                </>
+              )}
+              {!loading && admin && page === root && !searchTerm && (
                 <>
                   <p>将文件拖到此处，或从设备上传</p>
                   <button
@@ -1249,12 +1409,16 @@ export default function Space({
           close={() => V(null)}
           step={(n) => {
             const files = list.filter((x) => !x.folder);
-            if (files.length)
+            if (files.length) {
+              const currentIndex = files.findIndex((x) => x.id === preview.id);
               V(
                 files[
-                  (files.indexOf(preview) + files.length + n) % files.length
+                  currentIndex < 0
+                    ? 0
+                    : (currentIndex + files.length + n) % files.length
                 ],
               );
+            }
           }}
           edit={
             admin && !preview.locked
@@ -1407,7 +1571,11 @@ export default function Space({
           ) : modal === "分享链接" ? (
             <div className="prose">
               <p>接收者仍需访问密钥，隐藏或删除后链接不可用。</p>
-              <img className="mx-auto" src={qr} />
+              {qr ? (
+                <img className="mx-auto" src={qr} alt="分享链接二维码" />
+              ) : (
+                <p role="status">正在生成二维码…</p>
+              )}
               <input readOnly value={share} />
               <button
                 className="primary mt-4"
@@ -1525,7 +1693,12 @@ export default function Space({
         </Modal>
       )}
       {toast && !modal && (
-        <div role="status" className="toast">
+        <div
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          className="toast"
+        >
           {toast}
           {!!undo.current.length && (
             <button onClick={() => update(undo.current, "已撤销")}>撤销</button>
