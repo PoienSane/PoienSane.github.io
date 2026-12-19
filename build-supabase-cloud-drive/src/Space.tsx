@@ -1,0 +1,1536 @@
+import { Thumb, Batch } from "./Extras";
+import VaultPanel from "./VaultPanel";
+import { vault } from "./vault";
+import { useState, useRef, useEffect, type ReactNode } from "react";
+import {
+  Folder,
+  Clock,
+  Star,
+  Image,
+  Video,
+  Music,
+  FileText,
+  FileArchive,
+  Files,
+  EyeOff,
+  Trash2,
+  HardDrive,
+  Search,
+  Menu,
+  Upload,
+  Plus,
+  ChevronDown,
+  ChevronRight,
+  Download,
+  Grid2X2,
+  List,
+  RefreshCw,
+  LogOut,
+  Settings,
+  Ellipsis,
+  ArrowUpDown,
+  FolderPlus,
+  Link,
+  FilePlus,
+  ArrowDownUp,
+  X,
+  Check,
+  File as FileIcon,
+  Lock,
+  Share2,
+  Cloud,
+  Monitor,
+  Undo2,
+  FolderOpen,
+} from "lucide-react";
+import { Modal, Preview } from "./App";
+import {
+  type Item,
+  blob,
+  cloud,
+  pauseTus,
+  resumeTus,
+  subscribe,
+  load,
+  node,
+  put,
+  save,
+  purge,
+  size,
+  under,
+  kind,
+  cfg,
+  download,
+  uid,
+} from "./drive";
+import { zipSync, strToU8 } from "fflate";
+import QRCode from "qrcode";
+const icons: Record<string, typeof FileIcon> = {
+  全部文件: Folder,
+  最近使用: Clock,
+  我的收藏: Star,
+  图片: Image,
+  视频: Video,
+  文档: FileText,
+  音频: Music,
+  压缩包: FileArchive,
+  其他: Files,
+  隐藏文件: EyeOff,
+  回收站: Trash2,
+  空间清理: HardDrive,
+  文件夹: Folder,
+};
+const colors: Record<string, string> = {
+  文件夹: "#f5ae30",
+  图片: "#13b599",
+  视频: "#975de9",
+  音频: "#ed6893",
+  压缩包: "#ba893d",
+  文档: "#397de9",
+};
+function Pic({ x }: { x: Item }) {
+  const I = icons[kind(x)] || FileIcon;
+  return (
+    <I
+      className="fileicon"
+      fill={x.folder ? "#ffcc56" : "none"}
+      color={/\.pdf$/i.test(x.name) ? "#ee544a" : colors[kind(x)] || "#86909c"}
+    />
+  );
+}
+const root = "全部文件",
+  trash = "回收站";
+const valid = (s: string) =>
+  s.trim() &&
+  s.length <= 240 &&
+  !/[\\/:*?"<>|\x00-\x1f]/.test(s) &&
+  ![".", ".."].includes(s.trim());
+function unique(name: string, p: string | null, rows: Item[], ignore?: string) {
+  let n = name,
+    i = 1;
+  const dot = name.lastIndexOf(".");
+  while (
+    rows.some(
+      (x) =>
+        !x.deleted &&
+        x.id !== ignore &&
+        x.parent === p &&
+        x.name.toLowerCase() === n.toLowerCase(),
+    )
+  )
+    n =
+      (dot > 0 ? name.slice(0, dot) : name) +
+      ` (${i++})` +
+      (dot > 0 ? name.slice(dot) : "");
+  return n;
+}
+function path(x: Item, rows: Item[]) {
+  const a = [x];
+  while (a[0].parent) {
+    const p = rows.find((f) => f.id === a[0].parent);
+    if (!p || a.includes(p)) break;
+    a.unshift(p);
+  }
+  return a;
+}
+async function readEntry(e: any): Promise<File[]> {
+  if (e.isFile) {
+    const f: File = await new Promise((res, rej) => e.file(res, rej));
+    Object.defineProperty(f, "webkitRelativePath", {
+      value: e.fullPath.slice(1),
+    });
+    return [f];
+  }
+  const r = e.createReader(),
+    files: File[] = [];
+  for (;;) {
+    const a: any[] = await new Promise((res, rej) => r.readEntries(res, rej));
+    if (!a.length) return files;
+    for (const v of a) files.push(...(await readEntry(v)));
+  }
+}
+export default function Space({
+  admin,
+  logo,
+  tools,
+}: {
+  admin: boolean;
+  logo: ReactNode;
+  tools: ReactNode;
+}) {
+  const [paused, pause] = useState(false),
+    [failed, fail] = useState<string[]>([]);
+  const held = useRef(false),
+    stopped = useRef(false),
+    retry = useRef<Record<string, File>>({});
+  const [rect, box] = useState<React.CSSProperties | null>(null),
+    [clean, filter] = useState("全部"),
+    [rows, set] = useState<Item[]>([]),
+    [page, P] = useState(root),
+    [folder, F] = useState<string | null>(null),
+    [q, Q] = useState(""),
+    [sel, S] = useState<string[]>([]),
+    [modal, M] = useState(""),
+    [menu, U] = useState(""),
+    [toast, T] = useState(""),
+    [loading, L] = useState(true),
+    [grid, G] = useState(localStorage.grid === "true"),
+    [sort, order] = useState("名称"),
+    [mobile, B] = useState(false),
+    [preview, V] = useState<Item | null>(null),
+    [value, A] = useState(""),
+    [doc, D] = useState(""),
+    [target, H] = useState(""),
+    [share, R] = useState(""),
+    [qr, code] = useState(""),
+    [drag, W] = useState(false),
+    [density, Y] = useState(localStorage.density || "标准"),
+    [accent, C] = useState(localStorage.accent || "#2464ee"),
+    [tasks, J] = useState<Record<string, string>>({}),
+    [context, K] = useState([0, 0]),
+    [history, Z] = useState<string[]>(
+      JSON.parse(localStorage.getItem("history" + admin) || "[]"),
+    ),
+    [pending, busy] = useState(false);
+  const file = useRef<HTMLInputElement>(null),
+    dir = useRef<HTMLInputElement>(null),
+    search = useRef<HTMLInputElement>(null),
+    timer = useRef(0),
+    running = useRef(false),
+    undo = useRef<Item[]>([]),
+    clip = useRef<{ mode: string; ids: string[] } | null>(null);
+  const picked = rows.filter((f) => sel.includes(f.id)),
+    one = picked[0],
+    bin = page === trash && !q,
+    used = [...new Map(rows.map((x) => [x.hash, x.size])).values()].reduce(
+      (a, b) => a + b,
+      0,
+    ),
+    current = rows.find((f) => f.id === folder);
+  const live = rows.filter((x) => !path(x, rows).some((y) => y.deleted)),
+    visible = live.filter((x) => !path(x, rows).some((y) => y.hidden)),
+    pool =
+      page === "隐藏文件" ||
+      (current && path(current, rows).some((y) => y.hidden))
+        ? live
+        : visible;
+  const copies = pool.filter(
+    (x, i) => !x.folder && pool.findIndex((y) => y.hash === x.hash) !== i,
+  );
+  const list = (
+    q
+      ? visible.filter(
+          (x) =>
+            x.name.toLowerCase().includes(q.toLowerCase()) ||
+            x.note.includes(q),
+        )
+      : bin
+        ? rows.filter((x) => x.deleted)
+        : page === root
+          ? pool.filter((x) => x.parent === folder)
+          : page === "隐藏文件"
+            ? live.filter((x) => x.hidden && !vault(x))
+            : page === "我的收藏"
+              ? pool.filter((x) => x.star)
+              : page === "最近使用"
+                ? pool.filter((x) => history.includes(x.id))
+                : page === "空间清理"
+                  ? clean === "重复副本"
+                    ? copies
+                    : pool.filter(
+                        (x) =>
+                          !x.folder &&
+                          (clean === "全部" || x.size >= 10 * 1048576),
+                      )
+                  : pool.filter((x) => kind(x) === page)
+  ).sort((a, b) =>
+    page === "最近使用"
+      ? history.indexOf(a.id) - history.indexOf(b.id)
+      : page === "空间清理" || sort === "大小"
+        ? b.size - a.size
+        : sort === "修改时间"
+          ? b.updated - a.updated
+          : Number(b.folder) - Number(a.folder) ||
+            a.name.localeCompare(b.name, "zh-CN", { numeric: true }),
+  );
+  function say(msg: string, restore: Item[] = []) {
+    undo.current = restore;
+    T(msg);
+    clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => T(""), 5000);
+  }
+  function route() {
+    const [, key, id] = location.hash.split("/");
+    P(key === "view" ? decodeURIComponent(id) : root);
+    F(key === "files" ? id || null : null);
+    Q("");
+    S([]);
+    B(false);
+    U("");
+    V(null);
+  }
+  function go(p: string, id?: string) {
+    location.hash =
+      p === root ? "/files/" + (id || "") : "/view/" + encodeURIComponent(p);
+    setTimeout(route);
+  }
+  async function refresh(initial = false) {
+    L(true);
+    try {
+      let data = await load();
+      if (initial && admin) {
+        const expired = data.filter(
+          (x) => x.deleted && Date.now() - x.deleted > 2592000000,
+        );
+        if (expired.length) {
+          await purge(
+            data.filter((x) => expired.some((y) => under(x, y.id, data))),
+            data,
+          );
+          data = await load();
+        }
+      }
+      set(data);
+      if (initial) {
+        const [, key, id] = location.hash.split("/");
+        if (key === "s") {
+          const x = data.find((y) => y.id === id);
+          if (!x || path(x, data).some((y) => y.hidden || y.deleted))
+            say("文件不可用");
+          else if (x.folder) go(root, x.id);
+          else V(x);
+        }
+      }
+    } catch (e: any) {
+      say(e.message);
+    } finally {
+      L(false);
+    }
+  }
+  useEffect(
+    () =>
+      subscribe(() => {
+        if (!running.current) void refresh();
+      }),
+    [],
+  );
+  useEffect(() => {
+    const offline = () => say("网络已断开，云端操作暂不可用");
+    const online = () => say("网络已恢复");
+    window.addEventListener("offline", offline);
+    window.addEventListener("online", online);
+    route();
+    refresh(true);
+    if (!cloud) say("当前是本机空间，文件不会同步到云端");
+    window.addEventListener("hashchange", route);
+    const warn = (e: BeforeUnloadEvent) => {
+      if (running.current) {
+        e.preventDefault();
+        e.returnValue = "";
+      }
+    };
+    window.addEventListener("beforeunload", warn);
+    return () => {
+      window.removeEventListener("offline", offline);
+      window.removeEventListener("online", online);
+      window.removeEventListener("hashchange", route);
+      window.removeEventListener("beforeunload", warn);
+    };
+  }, []);
+  async function update(changes: Item[], msg = "已保存", restore: Item[] = []) {
+    if (!admin || pending) return;
+    busy(true);
+    try {
+      await save(changes);
+      set((old) => [
+        ...old.filter((x) => !changes.some((y) => y.id === x.id)),
+        ...changes,
+      ]);
+      M("");
+      U("");
+      S([]);
+      say(msg, restore);
+    } catch (e: any) {
+      say("保存失败：" + e.message);
+    } finally {
+      busy(false);
+    }
+  }
+  async function upload(files: File[], replace?: Item) {
+    if (!admin || !files.length) return;
+    if (running.current) return say("请等待当前上传完成");
+    running.current = true;
+    held.current = false;
+    stopped.current = false;
+    pause(false);
+    U("");
+    M("传输中心");
+    const items = [...rows];
+    let done = 0;
+    try {
+      for (const f of files) {
+        while (held.current) await new Promise((r) => setTimeout(r, 200));
+        if (stopped.current) break;
+        const name = f.webkitRelativePath || f.name;
+        delete retry.current[name];
+        fail(Object.keys(retry.current));
+        const task = (s: string) => J((old) => ({ ...old, [name]: s }));
+        try {
+          let p = folder;
+          for (const n of name.split("/").slice(0, -1)) {
+            if (!valid(n)) throw Error("文件夹名称无效");
+            let d = items.find(
+              (x) => x.parent === p && x.name === n && x.folder && !x.deleted,
+            );
+            if (!d) {
+              d = node(unique(n, p, items), p);
+              await save([d]);
+              items.push(d);
+            }
+            p = d.id;
+          }
+          if (!valid(f.name)) throw Error("文件名包含非法字符");
+          task("校验中");
+          const x = await put(
+            f,
+            replace || node(unique(f.name, p, items), p, false),
+            items,
+            (n) => task(n + "%"),
+          );
+          task(items.some((y) => y.hash === x.hash) ? "秒传完成" : "已完成");
+          items.push(x);
+          done++;
+          set((old) => [...old.filter((y) => y.id !== x.id), x]);
+        } catch (e: any) {
+          retry.current[name] = f;
+          fail(Object.keys(retry.current));
+          task("失败：" + e.message);
+        }
+      }
+    } finally {
+      running.current = false;
+      await refresh();
+      say(`已完成 ${done} 个，共 ${files.length} 个`);
+    }
+  }
+  async function down(a: Item[]) {
+    try {
+      U("");
+      if (a.length === 1 && !a[0].folder) {
+        say("正在准备下载");
+        download(await blob(a[0]), a[0].name);
+      } else {
+        const files = live.filter((x) => a.some((y) => under(x, y.id, live)));
+        if (files.reduce((s, x) => s + x.size, 0) > 150 * 1048576)
+          throw Error("打包超过 150 MB，请分批下载");
+        say("正在打包");
+        const data: Record<string, Uint8Array> = Object.create(null);
+        for (const x of files) {
+          const parts = path(x, live);
+          const n = parts
+            .slice(parts.findIndex((p) => a.some((y) => y.id === p.id)))
+            .map((p) => p.name)
+            .join("/");
+          data[n + (x.folder ? "/" : "")] = x.folder
+            ? strToU8("")
+            : new Uint8Array(await (await blob(x)).arrayBuffer());
+        }
+        download(
+          new Blob([new Uint8Array(zipSync(data, { level: 0 }))]),
+          "云盘文件.zip",
+        );
+      }
+      say("已开始下载");
+    } catch (e: any) {
+      say(e.message);
+    }
+  }
+  function open(x: Item) {
+    if (bin) return;
+    if (x.folder) go(root, x.id);
+    else {
+      V(x);
+      Z((old) => {
+        const next = [x.id, ...old.filter((n) => n !== x.id)].slice(0, 100);
+        localStorage.setItem("history" + admin, JSON.stringify(next));
+        return next;
+      });
+    }
+  }
+  function choose(x: Item, shift = false) {
+    if (shift && sel.length) {
+      const a = list.findIndex((y) => y.id === sel[sel.length - 1]),
+        b = list.indexOf(x);
+      if (a >= 0) {
+        S(list.slice(Math.min(a, b), Math.max(a, b) + 1).map((y) => y.id));
+        return;
+      }
+    }
+    S(sel.includes(x.id) ? sel.filter((n) => n !== x.id) : [...sel, x.id]);
+  }
+  function transfer(mode: string, items: Item[], dest: string | null) {
+    if (!admin || !items.length) return;
+    if (
+      items.some(
+        (x) =>
+          x.locked ||
+          (dest && live.some((y) => y.id === dest && under(y, x.id, live))),
+      )
+    )
+      return say("文件已锁定或目标目录无效");
+    const changes: Item[] = [];
+    function add(x: Item, p: string | null) {
+      const y = {
+        ...x,
+        parent: p,
+        id: mode === "复制到" ? uid() : x.id,
+        name: unique(
+          x.name,
+          p,
+          [...rows, ...changes],
+          mode === "移动到" ? x.id : undefined,
+        ),
+        updated: Date.now(),
+      };
+      changes.push(y);
+      if (mode === "复制到" && x.folder)
+        live.filter((c) => c.parent === x.id).forEach((c) => add(c, y.id));
+    }
+    items
+      .filter((x) => !items.some((y) => x !== y && under(x, y.id, rows)))
+      .forEach((x) => add(x, dest));
+    update(changes, "操作完成");
+  }
+  const actions = bin
+    ? ["还原", "彻底删除"]
+    : [
+        "下载",
+        ...(admin
+          ? [
+              ...(picked.length === 1
+                ? ["重命名", "详情与备注", "分享链接"]
+                : ["批量重命名"]),
+              "移动到",
+              "复制到",
+              one?.star ? "取消收藏" : "收藏",
+              one?.hidden ? "取消隐藏" : "隐藏",
+              one?.locked ? "解锁" : "锁定",
+              "删除",
+            ]
+          : []),
+      ];
+  function act(a: string, items = picked) {
+    U("");
+    const x = items[0];
+    if (!x) return;
+    if (a === "下载") return down(items);
+    if (!admin) return;
+    if (
+      items.some((y) => y.locked) &&
+      !["解锁", "详情与备注", "分享链接"].includes(a)
+    )
+      return say("请先解锁文件");
+    if (a === "还原")
+      return update(
+        items.map((y) => ({
+          ...y,
+          deleted: null,
+          parent: live.some((p) => p.id === y.parent) ? y.parent : null,
+          name: unique(
+            y.name,
+            live.some((p) => p.id === y.parent) ? y.parent : null,
+            rows,
+          ),
+        })),
+        "已还原",
+      );
+    if (a === "删除")
+      return update(
+        items.map((y) => ({ ...y, deleted: Date.now() })),
+        "已移入回收站",
+        items,
+      );
+    if (["收藏", "取消收藏", "隐藏", "取消隐藏", "锁定", "解锁"].includes(a))
+      return update(
+        items.map((y) => ({
+          ...y,
+          [a.includes("收藏")
+            ? "star"
+            : a.includes("隐藏")
+              ? "hidden"
+              : "locked"]: ["收藏", "隐藏", "锁定"].includes(a),
+        })),
+        "操作完成",
+      );
+    if (a === "分享链接") {
+      if (!cloud) return say("本机文件无法生成云端链接");
+      if (!visible.includes(x)) return say("隐藏文件不能分享");
+      const link = location.href.split("#")[0] + "#/s/" + x.id;
+      R(link);
+      QRCode.toDataURL(link).then(code);
+    }
+    A(a === "重命名" ? x.name : a === "详情与备注" ? x.note : "");
+    H("");
+    M(a);
+  }
+  function create(a: string) {
+    U("");
+    A(
+      a === "新建文件夹"
+        ? "新建文件夹"
+        : a === "新建文档"
+          ? "新建文档.txt"
+          : "",
+    );
+    D("");
+    M(a);
+  }
+  async function submit() {
+    if (pending) return;
+    const v = value.trim();
+    if (modal === "移动到" || modal === "复制到")
+      return transfer(modal, picked, target || null);
+    if (modal === "详情与备注") return update([{ ...one, note: value }]);
+    if (modal === "彻底删除" || modal === "清空回收站") {
+      if (modal === "清空回收站" && v !== "清空") return say("请输入清空");
+      busy(true);
+      try {
+        await purge(
+          rows.filter((x) =>
+            (modal === "清空回收站" ? list : picked).some((y) =>
+              under(x, y.id, rows),
+            ),
+          ),
+          rows,
+        );
+        S([]);
+        M("");
+        say("已彻底删除");
+      } catch (e: any) {
+        say(e.message);
+      } finally {
+        busy(false);
+        refresh();
+      }
+      return;
+    }
+    if (modal === "链接导入") {
+      busy(true);
+      try {
+        const url = new URL(v);
+        if (!/^https?:$/.test(url.protocol)) throw Error();
+        const res = await fetch(url, {
+          credentials: "omit",
+          signal: AbortSignal.timeout(30000),
+        });
+        if (
+          !res.ok ||
+          Number(res.headers.get("content-length")) > cfg.MAX_FILE_SIZE
+        )
+          throw Error();
+        await upload([
+          new File(
+            [await res.blob()],
+            decodeURIComponent(url.pathname.split("/").pop() || "下载文件"),
+            { type: res.headers.get("content-type") || "" },
+          ),
+        ]);
+      } catch {
+        say("导入失败，请检查文件大小、地址和跨域访问权限");
+      } finally {
+        busy(false);
+      }
+      return;
+    }
+    if (!valid(v)) return say("请输入有效名称，不能包含路径符号");
+    if (modal === "重命名") {
+      if (unique(v, one.parent, rows, one.id) !== v) return say("该名称已存在");
+      return update([{ ...one, name: v, updated: Date.now() }]);
+    }
+    if (modal === "新建文档")
+      return upload([
+        new File([doc], /\.(md|txt)$/i.test(v) ? v : v + ".txt", {
+          type: "text/plain",
+        }),
+      ]);
+    update([node(unique(v, folder, rows), folder)], "文件夹已创建");
+  }
+  useEffect(() => {
+    function key(e: KeyboardEvent) {
+      if (
+        modal ||
+        /INPUT|TEXTAREA|SELECT/.test((e.target as HTMLElement).tagName)
+      )
+        return;
+      const k = e.key.toLowerCase(),
+        ctrl = e.ctrlKey || e.metaKey;
+      if (preview) {
+        if (k === " ") {
+          e.preventDefault();
+          V(null);
+        }
+        return;
+      }
+      if (ctrl && ["k", "f", "a"].includes(k)) {
+        e.preventDefault();
+        if (k === "a") S(list.map((x) => x.id));
+        else search.current?.focus();
+      } else if (k === "escape") {
+        S([]);
+        U("");
+      } else if (k === "backspace" && current) go(root, current.parent || "");
+      else if (ctrl && admin && k === "v" && clip.current && !bin) {
+        transfer(
+          clip.current.mode,
+          live.filter((x) => clip.current!.ids.includes(x.id)),
+          folder,
+        );
+        clip.current = null;
+      } else if (one) {
+        if (k === " " || k === "enter") {
+          e.preventDefault();
+          open(one);
+        } else if (admin && !bin) {
+          if (k === "f2" && sel.length === 1) act("重命名");
+          if (k === "delete") act("删除");
+          if (ctrl && ["x", "c"].includes(k)) {
+            clip.current = { mode: k === "x" ? "移动到" : "复制到", ids: sel };
+            say("在目标目录按 Ctrl + V 粘贴");
+          }
+        }
+      }
+    }
+    function paste(e: ClipboardEvent) {
+      if (!modal && e.clipboardData?.files.length)
+        upload([...e.clipboardData.files]);
+    }
+    window.addEventListener("keydown", key);
+    window.addEventListener("paste", paste);
+    return () => {
+      window.removeEventListener("keydown", key);
+      window.removeEventListener("paste", paste);
+    };
+  });
+  const nav = (arr: string[]) =>
+    arr.map((n) => {
+      const Icon = icons[n];
+      return (
+        <button
+          key={n}
+          className={page === n ? "active" : ""}
+          onClick={() => go(n)}
+        >
+          <Icon />
+          {n}
+        </button>
+      );
+    });
+  const creates = (
+    <>
+      <button onClick={() => file.current?.click()}>
+        <Upload />
+        上传文件
+      </button>
+      <button onClick={() => dir.current?.click()}>
+        <FolderOpen />
+        上传文件夹
+      </button>
+      {["新建文件夹", "新建文档", "链接导入"].map((n, i) => {
+        const I = [FolderPlus, FilePlus, Link][i];
+        return (
+          <button key={n} onClick={() => create(n)}>
+            <I />
+            {n}
+          </button>
+        );
+      })}
+    </>
+  );
+  const options = actions.map((a) => (
+    <button
+      key={a}
+      className={a.includes("删除") ? "red" : ""}
+      onClick={() => act(a)}
+    >
+      {a}
+    </button>
+  ));
+  const inputProps = {
+    value,
+    onChange: (e: React.ChangeEvent<HTMLInputElement>) => A(e.target.value),
+    autoFocus: true,
+  };
+  function marquee(e: React.MouseEvent<HTMLDivElement>) {
+    if (e.button || e.currentTarget !== e.target) return;
+    const area = e.currentTarget,
+      x = e.clientX,
+      y = e.clientY + area.scrollTop;
+    let moved = false;
+    const move = (v: MouseEvent) => {
+      const bounds = area.getBoundingClientRect();
+      if (v.clientY > bounds.bottom - 24) area.scrollTop += 14;
+      else if (v.clientY < bounds.top + 24) area.scrollTop -= 14;
+      const left = Math.min(x, v.clientX),
+        right = Math.max(x, v.clientX),
+        top = Math.min(y - area.scrollTop, v.clientY),
+        bottom = Math.max(y - area.scrollTop, v.clientY);
+      if (right - left + bottom - top < 5) return;
+      moved = true;
+      box({ left, top, width: right - left, height: bottom - top });
+      const ids = Array.from(area.querySelectorAll<HTMLElement>(".item"))
+        .filter((el) => {
+          const b = el.getBoundingClientRect();
+          return (
+            b.top < bottom && b.bottom > top && b.left < right && b.right > left
+          );
+        })
+        .map((el) => el.dataset.id!);
+      S(ids);
+    };
+    const up = () => {
+      if (moved)
+        area.addEventListener("click", (ev) => ev.stopPropagation(), {
+          capture: true,
+          once: true,
+        });
+      box(null);
+      window.removeEventListener("mousemove", move);
+    };
+    window.addEventListener("mousemove", move);
+    window.addEventListener("mouseup", up, { once: true });
+  }
+  return (
+    <div
+      className="space"
+      style={
+        {
+          "--accent": accent,
+          "--row":
+            density === "标准" ? "46px" : density === "紧凑" ? "37px" : "54px",
+        } as React.CSSProperties
+      }
+      onClick={() => U("")}
+      onDragOver={(e) => {
+        e.preventDefault();
+        if (admin && e.dataTransfer.types.includes("Files")) W(true);
+      }}
+      onDragLeave={(e) => {
+        if (!e.relatedTarget) W(false);
+      }}
+      onDrop={async (e) => {
+        e.preventDefault();
+        W(false);
+        try {
+          const es = Array.from(e.dataTransfer.items)
+            .map((i) => i.webkitGetAsEntry())
+            .filter(Boolean);
+          upload(
+            es.length
+              ? (await Promise.all(es.map(readEntry))).flat()
+              : [...e.dataTransfer.files],
+          );
+        } catch {
+          say("读取拖入文件失败");
+        }
+      }}
+    >
+      <header>
+        <button className="hamb" onClick={() => B(!mobile)}>
+          <Menu />
+        </button>
+        {logo}
+        <div className="search">
+          <Search />
+          <input
+            ref={search}
+            value={q}
+            placeholder="搜索文件或备注"
+            onChange={(e) => {
+              Q(e.target.value);
+              S([]);
+            }}
+          />
+          {q ? (
+            <button onClick={() => Q("")}>
+              <X />
+            </button>
+          ) : (
+            <kbd>Ctrl K</kbd>
+          )}
+        </div>
+        <button title="刷新" onClick={() => refresh()}>
+          <RefreshCw className={loading ? "animate-spin" : ""} />
+        </button>
+        {admin && (
+          <button title="传输中心" onClick={() => M("传输中心")}>
+            <ArrowDownUp />
+          </button>
+        )}
+        {tools}
+        <button title="偏好设置" onClick={() => M("设置")}>
+          <Settings />
+        </button>
+        <button title="锁定云盘" onClick={() => location.reload()}>
+          <LogOut />
+        </button>
+      </header>
+      {mobile && <div className="scrim" onClick={() => B(false)} />}
+      <aside className={mobile ? "show" : ""}>
+        <strong>
+          {admin ? "管理员" : "访客"}
+          <small>
+            {cloud ? <Cloud /> : <Monitor />}
+            {cloud ? "云端空间" : "本机空间"}
+          </small>
+        </strong>
+        {nav(admin ? [root, "最近使用", "我的收藏"] : [root, "最近使用"])}
+        <hr />
+        {nav(["图片", "视频", "文档", "音频", "压缩包", "其他"])}
+        {admin && (
+          <>
+            <hr />
+            {nav(["隐藏文件"])}
+            <button
+              onClick={() => {
+                B(false);
+                M("保险箱");
+              }}
+            >
+              <Lock />
+              保险箱
+            </button>
+            {nav([trash])}
+            <button className="capacity" onClick={() => go("空间清理")}>
+              <span>
+                <HardDrive />
+                空间清理
+              </span>
+              <progress max={cfg.DEFAULT_QUOTA} value={used} />
+              <small>
+                {size(used)} / {size(cfg.DEFAULT_QUOTA)}
+              </small>
+            </button>
+          </>
+        )}
+      </aside>
+      <main className="panel">
+        <div className="bar">
+          {picked.length ? (
+            <>
+              <button onClick={() => S([])}>
+                <X />
+                已选 {picked.length} 项
+              </button>
+              <button
+                className="secondary"
+                onClick={() => act(bin ? "还原" : "下载")}
+              >
+                {bin ? <Undo2 /> : <Download />}
+                {bin ? "还原" : "下载"}
+              </button>
+              {admin && (
+                <>
+                  <button
+                    className="red"
+                    onClick={() => act(bin ? "彻底删除" : "删除")}
+                  >
+                    <Trash2 />
+                    删除
+                  </button>
+                  <div className="relative">
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        U(menu ? "" : "actions");
+                      }}
+                    >
+                      <Ellipsis />
+                    </button>
+                    {menu === "actions" && (
+                      <div className="popup">{options}</div>
+                    )}
+                  </div>
+                </>
+              )}
+            </>
+          ) : (
+            <>
+              <div className="crumb">
+                {q ? (
+                  "搜索结果"
+                ) : current ? (
+                  <>
+                    <button onClick={() => go(root)}>全部文件</button>
+                    {path(current, rows).map((x) => (
+                      <span key={x.id}>
+                        <ChevronRight />
+                        <button onClick={() => go(root, x.id)}>{x.name}</button>
+                      </span>
+                    ))}
+                  </>
+                ) : (
+                  page
+                )}
+              </div>
+              <small>{list.length} 项</small>
+              <div className="flex ml-auto gap-1">
+                {admin && !bin && (
+                  <>
+                    <button
+                      title="新建文件夹"
+                      onClick={() => create("新建文件夹")}
+                    >
+                      <FolderPlus />
+                    </button>
+                    <div className="relative">
+                      <button
+                        className="primary"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          U(menu ? "" : "new");
+                        }}
+                      >
+                        <Upload />
+                        上传
+                        <ChevronDown />
+                      </button>
+                      {menu === "new" && (
+                        <div className="popup right-0">{creates}</div>
+                      )}
+                    </div>
+                  </>
+                )}
+                {bin && admin && list.length > 0 && (
+                  <button className="red" onClick={() => create("清空回收站")}>
+                    清空回收站
+                  </button>
+                )}
+                <button
+                  title={"按" + sort + "排序"}
+                  onClick={() => {
+                    const n =
+                      sort === "名称"
+                        ? "修改时间"
+                        : sort === "修改时间"
+                          ? "大小"
+                          : "名称";
+                    order(n);
+                    say("按" + n + "排序");
+                  }}
+                >
+                  <ArrowUpDown />
+                </button>
+                <button
+                  title="切换视图"
+                  onClick={() => {
+                    localStorage.grid = String(!grid);
+                    G(!grid);
+                  }}
+                >
+                  {grid ? <List /> : <Grid2X2 />}
+                </button>
+              </div>
+            </>
+          )}
+        </div>
+        {page === "空间清理" && !q && (
+          <div className="cleanup">
+            {["全部", "大于 10 MB", "重复副本"].map((n) => (
+              <button
+                key={n}
+                className={clean === n ? "active" : ""}
+                onClick={() => {
+                  filter(n);
+                  S([]);
+                }}
+              >
+                {n}
+              </button>
+            ))}
+            {clean === "重复副本" && copies.length > 0 && (
+              <button className="secondary" onClick={() => act("删除", copies)}>
+                每组仅保留一份
+              </button>
+            )}
+            <small>同内容副本共享存储</small>
+          </div>
+        )}
+        <div className="tablehead row">
+          <input
+            type="checkbox"
+            aria-label="全选"
+            checked={!!list.length && list.every((x) => sel.includes(x.id))}
+            onChange={(e) => S(e.target.checked ? list.map((x) => x.id) : [])}
+          />
+          <button onClick={() => order("名称")}>文件名</button>
+          <button onClick={() => order("大小")}>大小</button>
+          <button onClick={() => order("修改时间")}>
+            {bin ? "剩余保留时间" : "修改时间"}
+          </button>
+          <div />
+        </div>
+        {rect && <div className="marquee" style={rect} />}
+        <div
+          onMouseDown={marquee}
+          className={"contentsArea " + (grid ? "tiles" : "")}
+          onContextMenu={(e) => {
+            if (admin && !bin) {
+              e.preventDefault();
+              K([e.clientX, e.clientY]);
+              U("blank");
+            }
+          }}
+          onClick={(e) => {
+            if (e.target === e.currentTarget) S([]);
+          }}
+        >
+          {list.map((x) => (
+            <div
+              key={x.id}
+              data-id={x.id}
+              draggable={admin && !bin}
+              onDragStart={(e) => e.dataTransfer.setData("pan", x.id)}
+              onDrop={(e) => {
+                const id = e.dataTransfer.getData("pan");
+                if (id && x.folder) {
+                  e.stopPropagation();
+                  e.preventDefault();
+                  transfer(
+                    "移动到",
+                    sel.includes(id) ? picked : rows.filter((y) => y.id === id),
+                    x.id,
+                  );
+                }
+              }}
+              className={
+                "row item " +
+                (clip.current?.mode === "移动到" &&
+                clip.current.ids.includes(x.id)
+                  ? "cut "
+                  : "") +
+                (sel.includes(x.id) ? "selected" : "")
+              }
+              onClick={(e) => choose(x, e.shiftKey)}
+              onContextMenu={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                if (!sel.includes(x.id)) S([x.id]);
+                K([e.clientX, e.clientY]);
+                U("ctx");
+              }}
+            >
+              <input
+                aria-label={"选择" + x.name}
+                type="checkbox"
+                checked={sel.includes(x.id)}
+                readOnly
+              />
+              <button
+                className="filename"
+                title={x.name}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (bin || e.shiftKey || e.metaKey || e.ctrlKey)
+                    choose(x, e.shiftKey);
+                  else open(x);
+                }}
+              >
+                <Thumb x={x}>
+                  <Pic x={x} />
+                </Thumb>
+                <span>{x.name}</span>
+                {x.star && <Star color="#e59b20" fill="#ffcf55" />}
+                {x.hidden && <EyeOff />}
+                {x.locked && <Lock />}
+              </button>
+              <small>{x.folder ? "文件夹" : size(x.size)}</small>
+              <small>
+                {bin && x.deleted
+                  ? Math.max(
+                      0,
+                      Math.ceil(
+                        (x.deleted + 2592000000 - Date.now()) / 86400000,
+                      ),
+                    ) + " 天"
+                  : new Date(x.updated).toLocaleString("zh-CN", {
+                      month: "2-digit",
+                      day: "2-digit",
+                      hour: "2-digit",
+                      minute: "2-digit",
+                    })}
+              </small>
+              <button
+                title="更多操作"
+                className="more"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  S([x.id]);
+                  K([e.clientX, e.clientY]);
+                  U("ctx");
+                }}
+              >
+                <Ellipsis />
+              </button>
+            </div>
+          ))}
+          {!list.length && (
+            <div className="empty">
+              <FolderOpen />
+              <h2>
+                {loading
+                  ? "正在读取文件"
+                  : q
+                    ? "没有匹配的文件"
+                    : bin
+                      ? "回收站是空的"
+                      : page === root
+                        ? "还没有文件"
+                        : "暂无内容"}
+              </h2>
+              {!loading && admin && page === root && !q && (
+                <>
+                  <p>将文件拖到此处，或从设备上传</p>
+                  <button
+                    className="primary"
+                    onClick={() => file.current?.click()}
+                  >
+                    <Plus />
+                    选择文件
+                  </button>
+                </>
+              )}
+            </div>
+          )}
+        </div>
+      </main>
+      {["ctx", "blank"].includes(menu) && (
+        <div
+          className="popup fixedmenu"
+          style={{
+            left: Math.max(8, Math.min(context[0], innerWidth - 168)),
+            top: Math.max(8, Math.min(context[1], innerHeight - 424)),
+          }}
+        >
+          {menu === "ctx" ? options : creates}
+        </div>
+      )}
+      <input
+        hidden
+        ref={file}
+        type="file"
+        multiple
+        onChange={(e) => {
+          upload([...(e.target.files || [])]);
+          e.target.value = "";
+        }}
+      />
+      <input
+        hidden
+        ref={dir}
+        type="file"
+        multiple
+        {...{ webkitdirectory: "" }}
+        onChange={(e) => {
+          upload([...(e.target.files || [])]);
+          e.target.value = "";
+        }}
+      />
+      {drag && (
+        <div className="drop">松开即可上传到{current?.name || root}</div>
+      )}
+      {preview && (
+        <Preview
+          key={preview.id}
+          x={preview}
+          close={() => V(null)}
+          step={(n) => {
+            const files = list.filter((x) => !x.folder);
+            if (files.length)
+              V(
+                files[
+                  (files.indexOf(preview) + files.length + n) % files.length
+                ],
+              );
+          }}
+          edit={
+            admin && !preview.locked
+              ? (f) => {
+                  V(null);
+                  upload([f], preview);
+                }
+              : undefined
+          }
+        />
+      )}
+      {modal && (
+        <Modal title={modal} close={() => M("")}>
+          {modal === "批量重命名" ? (
+            <Batch
+              items={picked}
+              submit={(changes) => {
+                const other = rows.filter((x) => !sel.includes(x.id));
+                if (
+                  changes.some(
+                    (x) =>
+                      !valid(x.name) ||
+                      unique(x.name, x.parent, [...other, ...changes], x.id) !==
+                        x.name,
+                  )
+                )
+                  return say("名称无效或重复，请调整");
+                update(changes, "已批量修改名称");
+              }}
+            />
+          ) : modal === "保险箱" ? (
+            <VaultPanel
+              rows={rows}
+              refresh={() => refresh()}
+              remove={(x) => act("删除", [x])}
+            />
+          ) : modal === "传输中心" ? (
+            <div className="prose">
+              {running.current && (
+                <div className="flex gap-2 mb-3">
+                  <button
+                    className="secondary"
+                    onClick={() => {
+                      held.current = !paused;
+                      pause(!paused);
+                      if (paused) resumeTus();
+                      else void pauseTus();
+                    }}
+                  >
+                    {paused ? "继续上传" : "暂停队列"}
+                  </button>
+                  <button
+                    onClick={() => {
+                      stopped.current = true;
+                      held.current = false;
+                      resumeTus();
+                      pause(false);
+                      say("当前文件结束后停止");
+                    }}
+                  >
+                    停止后续上传
+                  </button>
+                </div>
+              )}
+              {Object.entries(tasks).map(([n, s]) => (
+                <div className="mb-3" key={n}>
+                  {n}：{s}
+                  {s.endsWith("%") && (
+                    <progress value={parseInt(s)} max={100} />
+                  )}
+                  {failed.includes(n) && (
+                    <button
+                      disabled={running.current}
+                      onClick={() => upload([retry.current[n]])}
+                    >
+                      重试
+                    </button>
+                  )}
+                </div>
+              ))}
+              {!Object.keys(tasks).length ? (
+                "暂无传输任务"
+              ) : (
+                <button
+                  disabled={running.current}
+                  className="secondary"
+                  onClick={() => {
+                    J({});
+                    fail([]);
+                    retry.current = {};
+                  }}
+                >
+                  清除记录
+                </button>
+              )}
+            </div>
+          ) : modal === "设置" ? (
+            <div className="prose">
+              <b>主题色</b>
+              <div className="flex gap-3 my-3">
+                {["#2464ee", "#7042db", "#008578", "#c75608"].map((c) => (
+                  <button
+                    key={c}
+                    aria-label={c}
+                    style={{ background: c, color: "white", width: 36 }}
+                    onClick={() => {
+                      localStorage.accent = c;
+                      C(c);
+                    }}
+                  >
+                    {accent === c && <Check />}
+                  </button>
+                ))}
+              </div>
+              <b>列表密度</b>
+              <div className="flex gap-3 my-3">
+                {["舒适", "标准", "紧凑"].map((d) => (
+                  <button
+                    key={d}
+                    className={density === d ? "primary" : "secondary"}
+                    onClick={() => {
+                      localStorage.density = d;
+                      Y(d);
+                    }}
+                  >
+                    {d}
+                  </button>
+                ))}
+              </div>
+              <p>
+                {cloud
+                  ? "已连接私有云盘"
+                  : "仅保存在此浏览器，清除站点数据将丢失文件。本机模式不是安全隔离环境。"}
+              </p>
+              <p>GitHub Pages 同账号站点共享浏览器存储，建议使用独立域名。</p>
+              {admin && (
+                <button
+                  className="secondary"
+                  onClick={() =>
+                    download(
+                      new Blob([JSON.stringify(rows, null, 2)]),
+                      "云盘清单.json",
+                    )
+                  }
+                >
+                  导出文件清单
+                </button>
+              )}
+            </div>
+          ) : modal === "分享链接" ? (
+            <div className="prose">
+              <p>接收者仍需访问密钥，隐藏或删除后链接不可用。</p>
+              <img className="mx-auto" src={qr} />
+              <input readOnly value={share} />
+              <button
+                className="primary mt-4"
+                onClick={() =>
+                  navigator.clipboard
+                    .writeText(share)
+                    .then(() => {
+                      M("");
+                      say("链接已复制");
+                    })
+                    .catch(() => say("请手动复制"))
+                }
+              >
+                <Share2 />
+                复制链接
+              </button>
+            </div>
+          ) : (
+            <form
+              className="prose"
+              onSubmit={(e) => {
+                e.preventDefault();
+                submit();
+              }}
+            >
+              {modal === "移动到" || modal === "复制到" ? (
+                <select value={target} onChange={(e) => H(e.target.value)}>
+                  <option value="">全部文件</option>
+                  {live
+                    .filter(
+                      (x) =>
+                        x.folder && !picked.some((y) => under(x, y.id, live)),
+                    )
+                    .map((x) => (
+                      <option key={x.id} value={x.id}>
+                        {path(x, live)
+                          .map((y) => y.name)
+                          .join(" / ")}
+                      </option>
+                    ))}
+                </select>
+              ) : modal === "彻底删除" ? (
+                <p>将永久删除选中的 {picked.length} 项及其内容，无法恢复。</p>
+              ) : (
+                <>
+                  {modal === "清空回收站" && (
+                    <p>所有回收站文件将永久删除。请输入“清空”确认。</p>
+                  )}
+                  {modal === "详情与备注" && one && (
+                    <>
+                      <p>
+                        {path(one, rows)
+                          .map((y) => y.name)
+                          .join(" / ")}
+                      </p>
+                      <p>
+                        {kind(one)}，
+                        {size(
+                          one.folder
+                            ? live
+                                .filter((x) => under(x, one.id, live))
+                                .reduce((s, x) => s + x.size, 0)
+                            : one.size,
+                        )}
+                      </p>
+                      <p>{one.hash}</p>
+                    </>
+                  )}
+                  <input
+                    {...inputProps}
+                    onFocus={(e) =>
+                      e.target.setSelectionRange(
+                        0,
+                        modal === "重命名" && value.lastIndexOf(".") > 0
+                          ? value.lastIndexOf(".")
+                          : value.length,
+                      )
+                    }
+                    placeholder={
+                      modal === "链接导入"
+                        ? "https://"
+                        : modal === "详情与备注"
+                          ? "添加备注"
+                          : "请输入内容"
+                    }
+                  />
+                  {modal === "新建文档" && (
+                    <textarea
+                      value={doc}
+                      onChange={(e) => D(e.target.value)}
+                      placeholder="输入正文"
+                    />
+                  )}
+                </>
+              )}
+              <div className="flex gap-2 mt-5 justify-end">
+                <button
+                  type="button"
+                  className="secondary"
+                  onClick={() => M("")}
+                >
+                  取消
+                </button>
+                <button className="primary" disabled={pending}>
+                  {pending ? "处理中" : "确认"}
+                </button>
+              </div>
+            </form>
+          )}
+          {toast && (
+            <p role="status" className="mt-3">
+              {toast}
+            </p>
+          )}
+        </Modal>
+      )}
+      {toast && !modal && (
+        <div role="status" className="toast">
+          {toast}
+          {!!undo.current.length && (
+            <button onClick={() => update(undo.current, "已撤销")}>撤销</button>
+          )}
+          <button onClick={() => T("")}>
+            <X />
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}

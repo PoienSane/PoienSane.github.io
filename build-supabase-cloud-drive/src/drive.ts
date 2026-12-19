@@ -1,0 +1,351 @@
+import { createClient } from "@supabase/supabase-js";
+import { get, set, del, values, createStore } from "idb-keyval";
+import { Upload } from "tus-js-client";
+export const cfg = {
+  APP_NAME: "云盘",
+  BUCKET: "pan",
+  MAX_FILE_SIZE: 52428800,
+  DEFAULT_QUOTA: 1073741824,
+  ...(window as any).DRIVE,
+};
+export function validProject(url: string, key: string) {
+  return (
+    /^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(url) &&
+    /^sb_publishable_[A-Za-z0-9_-]+$/.test(key)
+  );
+}
+export const configured = validProject(
+  cfg.SUPABASE_URL,
+  cfg.SUPABASE_PUBLISHABLE_KEY,
+);
+if (!configured) location.hash = "/setup";
+export type Item = {
+  id: string;
+  name: string;
+  parent: string | null;
+  folder: boolean;
+  hash: string | null;
+  size: number;
+  mime: string;
+  updated: number;
+  deleted: number | null;
+  hidden: boolean;
+  star: boolean;
+  note: string;
+  locked: boolean;
+};
+export const uid = () => crypto.randomUUID();
+export function node(name: string, parent: string | null, folder = true): Item {
+  return {
+    id: uid(),
+    name,
+    parent,
+    folder,
+    hash: null,
+    size: 0,
+    mime: "",
+    updated: Date.now(),
+    deleted: null,
+    hidden: false,
+    star: false,
+    note: "",
+    locked: false,
+  };
+}
+const db = createStore("pan-meta", "files");
+const client = createClient(
+  configured ? cfg.SUPABASE_URL : "https://not-configured.invalid",
+  configured ? cfg.SUPABASE_PUBLISHABLE_KEY : "not-configured",
+  {
+    auth: { persistSession: false, detectSessionInUrl: false },
+    global: {
+      fetch: (input, init) =>
+        fetch(input, {
+          ...init,
+          signal: init?.signal || AbortSignal.timeout(12000),
+        }),
+    },
+  },
+);
+const storage = client.storage.from(cfg.BUCKET);
+export let cloud = false;
+let admin = false;
+const hex = (x: ArrayBuffer) =>
+  Array.from(new Uint8Array(x), (b) => b.toString(16).padStart(2, "0")).join(
+    "",
+  );
+const enc = new TextEncoder();
+async function role(k: string) {
+  const key = await crypto.subtle.importKey(
+    "raw",
+    enc.encode(k),
+    "PBKDF2",
+    false,
+    ["deriveBits"],
+  );
+  const s = hex(
+    await crypto.subtle.deriveBits(
+      {
+        name: "PBKDF2",
+        salt: enc.encode("pan-v1"),
+        iterations: 210000,
+        hash: "SHA-256",
+      },
+      key,
+      256,
+    ),
+  );
+  return s ===
+    "e0a940dde8a57c602559d26c0ec7a49518f7942f23f4f0b984eb8a359f4f318b"
+    ? "admin"
+    : s === "8b994fa9971d5f4200fd56138aecee795dc57820d0c01f7a9eced621d16af4f7"
+      ? "guest"
+      : "";
+}
+export async function health() {
+  if (!configured) throw Error("请先下载并替换 config.js");
+  const { data, error } = await client.rpc("app_health");
+  if (error) throw Error(error.message);
+  if (data !== "pan-ready") throw Error("请完成私有存储和密钥配置");
+  return true;
+}
+export async function unlock(k: string) {
+  let r = await role(k);
+  const required = localStorage.cloudReady === "yes" || cfg.CLOUD_ONLY;
+  try {
+    cloud = await Promise.race([
+      health(),
+      new Promise<boolean>((_, reject) =>
+        setTimeout(reject, required ? 8000 : 1800),
+      ),
+    ]);
+    localStorage.cloudReady = "yes";
+  } catch {
+    if (required) throw Error("云端连接失败，请检查网络或配置");
+    cloud = false;
+  }
+  if (cloud) {
+    const auth = (await client.auth.getSession()).data.session
+      ? { error: null }
+      : await client.auth.signInAnonymously();
+    if (auth.error) throw Error("请先在 Supabase 启用匿名访问");
+    const { data, error } = await client.rpc("pan_unlock", { pass: k });
+    if (error) throw Error(error.message);
+    r = data;
+  }
+  if (r !== "admin" && r !== "guest") throw Error("访问密钥不正确，请重试");
+  admin = r === "admin";
+  return admin;
+}
+export function under(f: Item, id: string, list: Item[]) {
+  let p: Item | undefined = f;
+  const seen = new Set();
+  while (p && !seen.has(p.id)) {
+    if (p.id === id) return true;
+    seen.add(p.id);
+    const parent: string | null = p.parent;
+    p = list.find((x) => x.id === parent);
+  }
+  return false;
+}
+export async function load(): Promise<Item[]> {
+  if (cloud) {
+    const rows: Item[] = [];
+    for (let i = 0; ; i += 200) {
+      const { data, error } = await client
+        .from("pan_files")
+        .select("*")
+        .order("id")
+        .range(i, i + 199);
+      if (error) throw Error(error.message);
+      rows.push(...data);
+      if (data.length < 200) return rows;
+    }
+  }
+  const rows = await values<Item>(db);
+  return admin
+    ? rows
+    : rows.filter(
+        (x) =>
+          !rows.some((y) => (y.hidden || y.deleted) && under(x, y.id, rows)),
+      );
+}
+export async function save(files: Item[]) {
+  if (!admin) throw Error("仅管理员可编辑");
+  if (!files.length) return;
+  if (cloud) {
+    const { error } = await client.from("pan_files").upsert(files);
+    if (error) throw Error(error.message);
+  } else await Promise.all(files.map((x) => set(x.id, x, db)));
+}
+export async function purge(files: Item[], all: Item[]) {
+  if (!admin) throw Error("仅管理员可删除");
+  const ids = files.map((x) => x.id);
+  if (cloud) {
+    const { error } = await client.from("pan_files").delete().in("id", ids);
+    if (error) throw Error(error.message);
+  } else await Promise.all(ids.map((x) => del(x, db)));
+  const unused = [
+    ...new Set(
+      files
+        .map((x) => x.hash)
+        .filter(
+          (h): h is string =>
+            !!h && !all.some((y) => y.hash === h && !ids.includes(y.id)),
+        ),
+    ),
+  ];
+  if (unused.length) {
+    if (cloud) {
+      const { error } = await storage.remove(unused);
+      if (error) throw Error(error.message);
+    } else await Promise.all(unused.map((x) => del(x)));
+  }
+}
+export async function blob(x: Item): Promise<Blob> {
+  if (!x.hash) throw Error("没有文件内容");
+  if (!cloud) {
+    const b = await get(x.hash);
+    if (!b) throw Error("本机文件不存在");
+    return b;
+  }
+  const { data, error } = await storage.createSignedUrl(x.hash, 120);
+  if (error) throw Error(error.message);
+  const res = await fetch(data.signedUrl);
+  if (!res.ok) throw Error("文件读取失败");
+  return res.blob();
+}
+let currentTask: Upload | null = null;
+export async function pauseTus() {
+  if (currentTask) await currentTask.abort(false);
+}
+export function resumeTus() {
+  currentTask?.start();
+}
+export function subscribe(cb: () => void) {
+  if (!cloud || !admin) return () => {};
+  let id = 0;
+  const channel = client
+    .channel("pan-files")
+    .on(
+      "postgres_changes",
+      { event: "*", schema: "public", table: "pan_files" },
+      () => {
+        clearTimeout(id);
+        id = window.setTimeout(cb, 500);
+      },
+    )
+    .subscribe();
+  return () => {
+    clearTimeout(id);
+    void client.removeChannel(channel);
+  };
+}
+export async function put(
+  file: File,
+  item: Item,
+  rows: Item[],
+  progress: (n: number) => void,
+) {
+  if (!admin) throw Error("无编辑权限");
+  if (file.size > cfg.MAX_FILE_SIZE) throw Error("文件超过单个上传限制");
+  const hash = hex(
+    await crypto.subtle.digest("SHA-256", await file.arrayBuffer()),
+  );
+  progress(10);
+  const used = new Map(rows.map((x) => [x.hash, x.size]));
+  if (!used.has(hash)) {
+    if (
+      [...used.values()].reduce((s, n) => s + n, 0) + file.size >
+      cfg.DEFAULT_QUOTA
+    )
+      throw Error("空间不足，请先清理文件");
+    if (!cloud) await set(hash, file);
+    else if (file.size <= 6291456) {
+      const { error } = await storage.upload(hash, file);
+      if (error && !/already exists|duplicate/i.test(error.message))
+        throw Error(error.message);
+    } else {
+      const { data } = await client.auth.getSession();
+      await new Promise<void>((resolve, reject) => {
+        const task = new Upload(file, {
+          endpoint: cfg.SUPABASE_URL + "/storage/v1/upload/resumable",
+          headers: {
+            authorization: "Bearer " + data.session?.access_token,
+            apikey: cfg.SUPABASE_PUBLISHABLE_KEY,
+          },
+          metadata: {
+            bucketName: cfg.BUCKET,
+            objectName: hash,
+            contentType: file.type || "application/octet-stream",
+            cacheControl: "3600",
+          },
+          chunkSize: 6291456,
+          retryDelays: [0, 1000, 3000, 5000, 10000],
+          uploadDataDuringCreation: true,
+          removeFingerprintOnSuccess: true,
+          onProgress: (a, b) => progress(Math.floor(10 + (85 * a) / b)),
+          onSuccess: () => {
+            currentTask = null;
+            resolve();
+          },
+          onError: (e) => {
+            currentTask = null;
+            reject(e);
+          },
+        });
+        currentTask = task;
+        task
+          .findPreviousUploads()
+          .then((prev) => {
+            const match = prev.find((v) => v.metadata?.objectName === hash);
+            if (match) task.resumeFromPreviousUpload(match);
+            task.start();
+          })
+          .catch(reject);
+      });
+    }
+  }
+  const row = {
+    ...item,
+    folder: false,
+    size: file.size,
+    mime: file.type,
+    hash,
+    updated: Date.now(),
+  };
+  await save([row]);
+  progress(100);
+  return row;
+}
+export function download(b: Blob, name: string) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(b);
+  a.download = name;
+  a.hidden = true;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+}
+export const size = (n: number) =>
+  n >= 1073741824
+    ? (n / 1073741824).toFixed(1) + " GB"
+    : n >= 1048576
+      ? (n / 1048576).toFixed(1) + " MB"
+      : n >= 1024
+        ? (n / 1024).toFixed(1) + " KB"
+        : n + " B";
+export function kind(x: Item) {
+  if (x.folder) return "文件夹";
+  const e = x.name.split(".").pop()?.toLowerCase() || "";
+  return (
+    Object.entries({
+      图片: "png jpg jpeg webp avif gif bmp",
+      视频: "mp4 webm mov m4v mkv",
+      音频: "mp3 wav ogg m4a flac",
+      文档: "pdf txt md doc docx xls xlsx ppt pptx csv json xml html svg js css ts py",
+      压缩包: "zip rar gz 7z tar",
+    }).find(([, v]) => v.split(" ").includes(e))?.[0] || "其他"
+  );
+}
