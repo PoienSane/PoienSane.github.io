@@ -475,6 +475,28 @@ aside small,
 aside small svg {
   width: 14px;
 }
+.space-mode {
+  padding: 4px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 1;
+}
+.space-mode.cloud {
+  color: #087a56;
+  background: #e5f6ef;
+}
+.space-mode.local {
+  color: #a65c00;
+  background: #fff1d5;
+}
+.dark .space-mode.cloud {
+  color: #81e0bc;
+  background: #17382e;
+}
+.dark .space-mode.local {
+  color: #ffd18a;
+  background: #3c2e18;
+}
 aside button {
   justify-content: flex-start;
   gap: 12px;
@@ -831,7 +853,7 @@ progress::-webkit-progress-value {
     padding: 0 6px;
     gap: 0;
   }
-  .space .tools button:last-child,
+  .space .tools button:first-child,
   .space .brand,
   .space kbd,
   .space header > button[title="刷新"] {

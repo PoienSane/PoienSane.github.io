@@ -1,6 +1,6 @@
 # 安全模型与边界
 
-- 站点静态，前端 URL 和 publishable key 本来就是公开的。旧策略 Allow all for pan 允许绕开前端；启用前先审阅并执行 setup.sql。普通文件只应存入私有桶，使用短期签名。不可在网页、配置文件或 Git 中放数据库密码或特权密钥。
+- 站点静态，前端 URL 和 Supabase publishable key 本来就是公开的；它不是 service-role/secret key。访客界面不渲染“使用帮助”和“云端自检”，避免访客从应用界面查看或下载配置；但静态站点的源码、配置和发布资源均可被技术用户直接读取，因此前端隐藏不是密钥保密边界。绝不可把数据库密码或 service-role/secret key 放进网页、配置文件或 Git。旧策略 Allow all for pan 允许绕开前端；启用前先审阅并执行 setup.sql。普通文件只应存入私有桶，使用短期签名。
 - 上线务必改为 CLOUD_ONLY: true。本机空间仅用于单人试用：授权是界面限制，能访问同一浏览器配置文件或同源脚本的人可以读 IndexedDB 中的未加密文件。不要用本机模式实现多人隔离。普通隐藏、锁定、回收站与加密是不同概念。
 - 云端角色基于匿名 JWT 的 uid，应用不持久化登录。数据库授予最长 8 小时，刷新后要重新输入密钥，但旧令牌在有效期内不是立即吊销的。异常时管理员可在 SQL Editor 清空 pan_private.sessions。密钥错误按 uid 限流，重新匿名登录能得到新 uid，另需 Auth 频率限制。匿名用户会积累，不要直接批量删除其他业务的账号。
 - 初始密钥按指定值设置，发布包包含本机验证摘要和初始化 SQL 中的 bcrypt 摘要，存在离线猜测风险。强烈建议正式部署后更换为不曾在聊天或其他网站使用的长随机密钥。请在私有数据库管理环境通过参数化语句更新 pan_private.keys 中 admin/guest 对应的 digest，使用 extensions.crypt 和 extensions.gen_salt('bf', 11)，并清除旧会话。不要将新明文放入仓库。云端角色以数据库为准。重跑 setup.sql 不更新已有密钥。

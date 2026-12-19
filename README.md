@@ -14,6 +14,7 @@
 | `/chess` | 棋弈大师：国际象棋人机对弈与复盘 | `apps/chess/`（源码）和 `chess/`（静态构建产物） |
 | `/ocr` | 墨识：浏览器本地 OCR、校对与文档导出 | `apps/ocr/`（源码与构建配置；Pages 工作流发布到 `ocr/`） |
 | `/lexis` | Lexis：雅思高阶 6000 词 + 2400 短语间隔重复学习 | `lexis-product-engineering-plan/`（源码；Pages 工作流发布到 `lexis/`） |
+| `/pan` | 私人云盘：Supabase 私有文件空间、访客只读与加密保险箱 | `build-supabase-cloud-drive/`（源码；Pages 工作流发布到 `pan/`） |
 
 需要构建的站点（如 `/physic`）源码放在 `apps/<名字>`，构建产物同步到根目录同名文件夹；纯静态站点直接新建同名文件夹并放入 `index.html`。上线后，在根 `index.html` 的站点列表里加一行：`data-key` 用于搜索匹配，`--i` 控制入场动画次序，站点达到 3 个后搜索框会自动出现。
 
@@ -72,6 +73,19 @@ npm run build      # 单文件构建到 dist/index.html
 ```
 
 算法、便携性与数据说明见 [`lexis-product-engineering-plan/README.md`](lexis-product-engineering-plan/README.md)；Pages 工作流会把构建产物发布到 `/lexis/`。
+
+### /pan
+
+私人云盘发布在 `/pan/`，使用 Supabase 私有存储；正式构建中的 `config.js` 强制 `CLOUD_ONLY: true`，连接失败时不会退回本机存储。侧栏状态应显示“云端空间”。访客仅能浏览公开给访客的内容，并且看不到“使用帮助”及含配置密钥的“云端自检”界面；管理员验证后可打开帮助与自检。浏览器端只配置 Supabase **publishable** 公钥，绝不能放 service-role/secret key。部署说明与安全边界见 [`build-supabase-cloud-drive/README.md`](build-supabase-cloud-drive/README.md) 和 [`build-supabase-cloud-drive/SECURITY.md`](build-supabase-cloud-drive/SECURITY.md)。
+
+```bash
+cd build-supabase-cloud-drive
+npm ci
+npm run typecheck
+npm run build
+```
+
+Pages 工作流将构建产物自动发布到 `/pan/`，并在打包阶段校验生产配置启用了云端专用模式。
 
 墨序是一款运行在浏览器中的算法学习与写作工具。你可以用 Markdown 整理题解，在 C++ 工作台编写代码、管理样例和进行对拍，也可以通过函数画板、几何工具和文件比较辅助分析。
 

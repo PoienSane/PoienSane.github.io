@@ -20,7 +20,7 @@ import {
   ZoomIn,
   ZoomOut,
 } from "lucide-react";
-import { blob, cfg, health, kind, size, unlock, type Item } from "./drive";
+import { blob, cfg, configured, health, kind, size, unlock, type Item } from "./drive";
 import Space from "./Space";
 export function Modal({
   title,
@@ -176,7 +176,7 @@ export default function App() {
     [show, setShow] = useState(false),
     [busy, setBusy] = useState(false),
     [err, error] = useState(""),
-    [modal, dialog] = useState(location.hash === "#/setup" ? "setup" : ""),
+    [modal, dialog] = useState(location.hash === "#/setup" && !configured ? "setup" : ""),
     [status, test] = useState("");
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => {
@@ -208,10 +208,12 @@ export default function App() {
         {dark ? <Sun /> : <Moon />}
       </button>
       <i />
-      <button onClick={() => dialog("help")}>
-        <HelpCircle />
-        使用帮助
-      </button>
+      {open === true && (
+        <button onClick={() => dialog("help")}>
+          <HelpCircle />
+          使用帮助
+        </button>
+      )}
     </div>
   );
   return (
@@ -317,7 +319,7 @@ export default function App() {
       ) : (
         <Space admin={open} logo={logo} tools={tools} />
       )}
-      {modal && (
+      {modal && (open === true || (!configured && modal === "setup")) && (
         <Modal
           title={modal === "help" ? "使用帮助" : "云端自检"}
           close={() => {

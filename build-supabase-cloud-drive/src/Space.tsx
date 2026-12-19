@@ -878,7 +878,11 @@ export default function Space({
       <aside className={mobile ? "show" : ""}>
         <strong>
           {admin ? "管理员" : "访客"}
-          <small>
+          <small
+            className={cloud ? "space-mode cloud" : "space-mode local"}
+            role="status"
+            aria-label={cloud ? "已连接云端空间" : "本机空间，文件不会同步到云端"}
+          >
             {cloud ? <Cloud /> : <Monitor />}
             {cloud ? "云端空间" : "本机空间"}
           </small>
