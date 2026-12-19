@@ -57,6 +57,12 @@ jobs:
           npm ci
           npm test
           npm run build
+      - name: Install and build Pan cloud drive
+        working-directory: build-supabase-cloud-drive
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
       - name: Build static site
         working-directory: apps/physic
         run: |

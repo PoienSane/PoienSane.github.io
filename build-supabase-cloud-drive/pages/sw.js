@@ -1,4 +1,4 @@
-const cacheName = "pan-shell-v1:" + self.registration.scope;
+const cacheName = "pan-shell-v2:" + self.registration.scope;
 const shell = [
   "./",
   "./index.html",
