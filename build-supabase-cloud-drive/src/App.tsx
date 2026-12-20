@@ -172,7 +172,7 @@ export default function App() {
   const [url, changeURL] = useState(cfg.SUPABASE_URL || ""),
     [publish, changeKey] = useState(cfg.SUPABASE_PUBLISHABLE_KEY || "");
   const [dark, theme] = useState(localStorage.theme === "dark"),
-    [open, setOpen] = useState<boolean | null>(null),
+    [open, setOpen] = useState<boolean | "share" | null>(null),
     [show, setShow] = useState(false),
     [busy, setBusy] = useState(false),
     [err, error] = useState(""),
@@ -258,8 +258,8 @@ export default function App() {
                 <LockKeyhole />
               </div>
               <h1>访问云盘</h1>
-              <p>请输入访问密钥以继续</p>
-              <label htmlFor="key">Access Key</label>
+              <p>输入管理员 / 访客密钥，或 8 位限时分享 Key</p>
+              <label htmlFor="key">Access Key / Share Key</label>
               <div className={"field " + (err ? "bad" : "")}>
                 <KeyRound />
                 <input
@@ -317,7 +317,12 @@ export default function App() {
           </article>
         </main>
       ) : (
-        <Space admin={open} logo={logo} tools={tools} />
+        <Space
+          admin={open === true}
+          shareMode={open === "share"}
+          logo={logo}
+          tools={tools}
+        />
       )}
       {modal && (open === true || (!configured && modal === "setup")) && (
         <Modal
@@ -392,8 +397,7 @@ export default function App() {
               <br />
               <b>第二步：启用服务并执行 SQL</b>
               <p>
-                在 Supabase 启用匿名访问，在 SQL Editor
-                执行部署脚本。自检使用站点当前的 config.js。
+                在 Supabase 启用匿名访问，并在 SQL Editor 重新执行新版 setup.sql（含限时分享与下载次数限制）。不要执行全开放 Allow all 策略。自检使用站点当前的 config.js。
               </p>
               <p>当前项目：{cfg.SUPABASE_URL || "未配置"}</p>
               <b>第三步：检查连接</b>

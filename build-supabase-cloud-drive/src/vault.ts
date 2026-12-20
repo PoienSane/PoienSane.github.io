@@ -1,4 +1,4 @@
-import { blob, download, node, put, type Item, uid } from "./drive";
+import { blob, node, put, type Item, uid } from "./drive";
 const encoder = new TextEncoder();
 const magic = encoder.encode("PAN1");
 async function derive(password: string, salt: Uint8Array<ArrayBuffer>) {
@@ -46,26 +46,21 @@ export async function seal(
     progress,
   );
 }
-export async function unseal(item: Item, password: string) {
+export async function decrypt(item: Item, password: string) {
   const bytes = new Uint8Array(await (await blob(item)).arrayBuffer());
-  if (!magic.every((v, i) => bytes[i] === v)) throw Error("文件头无效");
+  if (bytes.length < 33 || !magic.every((v, i) => bytes[i] === v))
+    throw Error("文件头无效");
   const key = await derive(password, bytes.slice(4, 20));
-  try {
-    const raw = new Uint8Array(
-      await crypto.subtle.decrypt(
-        { name: "AES-GCM", iv: bytes.slice(20, 32) },
-        key,
-        bytes.slice(32),
-      ),
-    );
-    const i = raw.indexOf(0);
-    download(
-      new Blob([raw.slice(i + 1)]),
-      new TextDecoder().decode(raw.slice(0, i)),
-    );
-  } catch {
-    throw Error("密码不正确或文件已损坏");
-  }
+  const raw = new Uint8Array(
+    await crypto.subtle.decrypt(
+      { name: "AES-GCM", iv: bytes.slice(20, 32) },
+      key,
+      bytes.slice(32),
+    ),
+  );
+  const i = raw.indexOf(0);
+  if (i < 1) throw Error("加密内容无效");
+  return { name: new TextDecoder().decode(raw.slice(0, i)), content: raw.slice(i + 1) };
 }
 export const vault = (x: Item) =>
   x.hidden && x.note === "pan-vault-v1" && x.name.endsWith(".panvault");
