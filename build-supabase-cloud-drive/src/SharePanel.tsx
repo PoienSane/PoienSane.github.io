@@ -7,7 +7,7 @@ import {
   KeyRound,
   ShieldCheck,
 } from "lucide-react";
-import { createShare } from "./drive";
+import { createShare, errorText } from "./drive";
 export default function SharePanel({ ids }: { ids: string[] }) {
   const [hours, setHours] = useState(24);
   const [limit, setLimit] = useState(5);
@@ -27,8 +27,8 @@ export default function SharePanel({ ids }: { ids: string[] }) {
       setMessage(
         "Key 已生成。数据库不保存明文；请立即复制并安全发送给接收者。",
       );
-    } catch (e: any) {
-      setMessage(e.message || "创建失败");
+    } catch (e: unknown) {
+      setMessage(errorText(e, "创建失败，请稍后重试"));
     } finally {
       setBusy(false);
     }
@@ -73,7 +73,7 @@ export default function SharePanel({ ids }: { ids: string[] }) {
             <label>
               <span>
                 <Download />
-                最多下载次数
+                文件下载次数
               </span>
               <input
                 type="number"
@@ -86,6 +86,7 @@ export default function SharePanel({ ids }: { ids: string[] }) {
                   )
                 }
               />
+              <small>每个文件下载计 1 次</small>
             </label>
           </div>
           <div className="share-security-note">

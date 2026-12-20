@@ -49,6 +49,7 @@ import {
   type Item,
   blob,
   cloud,
+  errorText,
   pauseTus,
   resumeTus,
   subscribe,
@@ -341,9 +342,9 @@ export default function Space({
       }
       set(data);
       if (cloud) connectionState("ready");
-    } catch (e: any) {
+    } catch (e: unknown) {
       if (cloud) connectionState("error");
-      say(e.message);
+      say(errorText(e, "云端读取失败，请检查连接后重试"));
     } finally {
       L(false);
     }
@@ -449,9 +450,9 @@ export default function Space({
           items.push(x);
           done++;
           set((old) => [...old.filter((y) => y.id !== x.id), x]);
-        } catch (e: any) {
+        } catch (e: unknown) {
           retry.current[name] = f;
-          task("失败：" + e.message);
+          task("失败：" + errorText(e, "上传失败，请检查连接后重试"));
         }
       }
     } finally {
@@ -498,8 +499,8 @@ export default function Space({
         );
       }
       say("已开始下载");
-    } catch (e: any) {
-      say(e.message);
+    } catch (e: unknown) {
+      say(errorText(e, "下载失败，请稍后重试"));
     }
   }
   function open(x: Item) {
@@ -994,7 +995,7 @@ export default function Space({
             <span>
               <strong>限时访问空间</strong>
               <small>
-                此 Key 仅能访问管理员选定的文件；到期或下载次数用尽后自动失效。
+                仅访问管理员选定的文件；不会自动加载图片预览，每个文件下载计 1 次，额度用尽或到期后失效。
               </small>
             </span>
           </div>
@@ -1287,7 +1288,7 @@ export default function Space({
                   else open(x);
                 }}
               >
-                <Thumb x={x}>
+                <Thumb x={x} enabled={!shareMode}>
                   <Pic x={x} />
                 </Thumb>
                 <span>{searchTerm ? highlight(x.name, searchTerm) : x.name}</span>

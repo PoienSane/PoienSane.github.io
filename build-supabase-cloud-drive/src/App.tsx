@@ -20,7 +20,7 @@ import {
   ZoomIn,
   ZoomOut,
 } from "lucide-react";
-import { blob, cfg, configured, health, kind, size, unlock, type Item } from "./drive";
+import { blob, cfg, configured, errorText, health, kind, size, unlock, type Item } from "./drive";
 import Space from "./Space";
 export function Modal({
   title,
@@ -246,8 +246,8 @@ export default function App() {
                 setShow(false);
                 try {
                   setOpen(await unlock(k));
-                } catch (e: any) {
-                  error(e.message);
+                } catch (e: unknown) {
+                  error(errorText(e, "无法验证访问 Key，请稍后重试"));
                   input.current?.select();
                 } finally {
                   setBusy(false);
@@ -427,8 +427,8 @@ export default function App() {
                     try {
                       await health();
                       test("私有桶和访问密钥已配置");
-                    } catch (e: any) {
-                      test("未就绪：" + e.message);
+                    } catch (e: unknown) {
+                      test("未就绪：" + errorText(e, "连接检查失败"));
                     }
                   }}
                 >

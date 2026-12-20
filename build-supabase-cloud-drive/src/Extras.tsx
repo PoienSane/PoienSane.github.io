@@ -1,11 +1,19 @@
 import { useEffect, useState, useRef, type ReactNode } from "react";
 import { blob, kind, type Item } from "./drive";
 /** Resolve previews only as an image approaches the viewport. */
-export function Thumb({ x, children }: { x: Item; children: ReactNode }) {
+export function Thumb({
+  x,
+  children,
+  enabled = true,
+}: {
+  x: Item;
+  children: ReactNode;
+  enabled?: boolean;
+}) {
   const el = useRef<HTMLDivElement>(null),
     [url, change] = useState("");
   useEffect(() => {
-    if (!el.current || kind(x) !== "图片" || x.size > 12 * 1048576) return;
+    if (!enabled || !el.current || kind(x) !== "图片" || x.size > 12 * 1048576) return;
     let alive = true,
       src = "";
     const observer = new IntersectionObserver(
@@ -39,7 +47,7 @@ export function Thumb({ x, children }: { x: Item; children: ReactNode }) {
       observer.disconnect();
       URL.revokeObjectURL(src);
     };
-  }, [x.hash]);
+  }, [enabled, x.hash]);
   return (
     <div className="shrink-0" ref={el}>
       {url ? <img className="thumb" alt="" src={url} /> : children}
