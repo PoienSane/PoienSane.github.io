@@ -1,6 +1,7 @@
 import { Thumb, Batch } from "./Extras";
 import VaultPanel from "./VaultPanel";
 import SharePanel from "./SharePanel";
+import UploadKeyPanel from "./UploadKeyPanel";
 import TransferPanel from "./TransferPanel";
 import { vault } from "./vault";
 import { useState, useRef, useEffect, type ReactNode } from "react";
@@ -64,6 +65,8 @@ import {
   cfg,
   download,
   uid,
+  uploadIncoming,
+  UPLOAD_INBOX_ID,
 } from "./drive";
 import { zipSync, strToU8 } from "fflate";
 const icons: Record<string, typeof FileIcon> = {
@@ -79,6 +82,10 @@ const icons: Record<string, typeof FileIcon> = {
   隐藏文件: EyeOff,
   回收站: Trash2,
   空间清理: HardDrive,
+  保险箱: Lock,
+  传输中心: ArrowDownUp,
+  访客文件: FolderOpen,
+  上传文件: Upload,
   文件夹: Folder,
 };
 const colors: Record<string, string> = {
@@ -189,11 +196,13 @@ async function readEntry(e: any): Promise<File[]> {
 export default function Space({
   admin,
   shareMode = false,
+  uploadMode = false,
   logo,
   tools,
 }: {
   admin: boolean;
   shareMode?: boolean;
+  uploadMode?: boolean;
   logo: ReactNode;
   tools: ReactNode;
 }) {
@@ -204,7 +213,7 @@ export default function Space({
   const [rect, box] = useState<React.CSSProperties | null>(null),
     [clean, filter] = useState("全部"),
     [rows, set] = useState<Item[]>([]),
-    [page, P] = useState(root),
+    [page, P] = useState(uploadMode ? "上传文件" : root),
     [folder, F] = useState<string | null>(null),
     [q, Q] = useState(""),
     [sel, S] = useState<string[]>([]),
@@ -273,7 +282,10 @@ export default function Space({
       .includes(searchTerm);
   const list = (
     searchTerm
-      ? visible.filter(matchesQuery)
+      ? visible.filter((x) =>
+          (page !== "访客文件" || x.parent === UPLOAD_INBOX_ID) &&
+          matchesQuery(x),
+        )
       : bin
         ? rows.filter((x) => x.deleted)
         : page === root
@@ -284,15 +296,17 @@ export default function Space({
               ? pool.filter((x) => x.star)
               : page === "最近使用"
                 ? pool.filter((x) => history.includes(x.id))
-                : page === "空间清理"
-                  ? clean === "重复副本"
-                    ? copies
-                    : pool.filter(
-                        (x) =>
-                          !x.folder &&
-                          (clean === "全部" || x.size >= 10 * 1048576),
-                      )
-                  : pool.filter((x) => kind(x) === page)
+                : page === "访客文件"
+                  ? live.filter((x) => x.parent === UPLOAD_INBOX_ID)
+                  : page === "空间清理"
+                    ? clean === "重复副本"
+                      ? copies
+                      : pool.filter(
+                          (x) =>
+                            !x.folder &&
+                            (clean === "全部" || x.size >= 10 * 1048576),
+                        )
+                    : pool.filter((x) => kind(x) === page)
   ).sort((a, b) =>
     page === "最近使用"
       ? history.indexOf(a.id) - history.indexOf(b.id)
@@ -311,7 +325,15 @@ export default function Space({
   }
   function route() {
     const [, key, id] = location.hash.split("/");
-    P(key === "view" ? decodeURIComponent(id) : root);
+    P(
+      uploadMode
+        ? key === "view" && ["上传文件", "传输中心"].includes(decodeURIComponent(id || ""))
+          ? decodeURIComponent(id || "")
+          : "上传文件"
+        : key === "view"
+          ? decodeURIComponent(id)
+          : root,
+    );
     F(key === "files" ? id || null : null);
     Q("");
     S([]);
@@ -404,7 +426,41 @@ export default function Space({
       busy(false);
     }
   }
+  async function uploadIncomingFiles(files: File[]) {
+    if (!files.length) return;
+    if (running.current) return say("请等待当前文件处理完成");
+    if (!cloud) return say("访客上传仅支持云端模式");
+    running.current = true;
+    U("");
+    const seen = new Map<string, number>();
+    let completed = 0;
+    try {
+      for (const file of files) {
+        const prior = Object.keys(retry.current).find((name) => retry.current[name] === file);
+        const count = (seen.get(file.name) || 0) + 1;
+        seen.set(file.name, count);
+        const name = prior || (count === 1 ? file.name : `${file.name} (${count})`);
+        const task = (state: string) => J((old) => ({ ...old, [name]: state }));
+        try {
+          task("校验中");
+          await uploadIncoming(file, (percent) => task(`${percent}%`));
+          task("已完成");
+          Object.keys(retry.current).forEach((key) => {
+            if (retry.current[key] === file) delete retry.current[key];
+          });
+          completed++;
+        } catch (error: unknown) {
+          retry.current[name] = file;
+          task("失败：" + errorText(error, "上传失败，请检查网络后重试"));
+        }
+      }
+    } finally {
+      running.current = false;
+      say(`访客上传处理完成：成功 ${completed}/${files.length} 个文件；失败项可在传输中心重试`);
+    }
+  }
   async function upload(files: File[], replace?: Item) {
+    if (uploadMode) return uploadIncomingFiles(files);
     if (!admin || !files.length) return;
     if (running.current) return say("请等待当前上传完成");
     running.current = true;
@@ -412,7 +468,7 @@ export default function Space({
     stopped.current = false;
     pause(false);
     U("");
-    M("传输中心");
+    go("传输中心");
     const items = [...rows];
     let done = 0;
     let processed = 0;
@@ -789,6 +845,35 @@ export default function Space({
         </button>
       );
     });
+  const transferCenter = () => (
+    <TransferPanel
+      tasks={tasks}
+      running={running.current}
+      paused={paused}
+      canControl={admin}
+      onPause={() => {
+        held.current = !paused;
+        pause(!paused);
+        if (paused) resumeTus();
+        else void pauseTus();
+      }}
+      onStop={() => {
+        stopped.current = true;
+        held.current = false;
+        resumeTus();
+        pause(false);
+        say("当前文件结束后停止后续上传");
+      }}
+      onClear={() => {
+        J({});
+        retry.current = {};
+      }}
+      onRetry={(name) => {
+        const file = retry.current[name];
+        if (file) void upload([file]);
+      }}
+    />
+  );
   const creates = (
     <>
       <button onClick={() => file.current?.click()}>
@@ -932,8 +1017,8 @@ export default function Space({
         <button title="刷新" aria-label="刷新文件列表" onClick={() => refresh()}>
           <RefreshCw className={loading ? "animate-spin" : ""} />
         </button>
-        {admin && (
-          <button title="传输中心" onClick={() => M("传输中心")}>
+        {(admin || uploadMode) && (
+          <button title="传输中心" aria-label="打开传输中心" onClick={() => go("传输中心")}>
             <ArrowDownUp />
           </button>
         )}
@@ -948,7 +1033,7 @@ export default function Space({
       {mobile && <div className="scrim" onClick={() => B(false)} />}
       <aside className={mobile ? "show" : ""}>
         <strong>
-          {admin ? "管理员" : shareMode ? "限时访问" : "访客"}
+          {admin ? "管理员" : uploadMode ? "访客上传" : shareMode ? "限时访问" : "访客"}
           <small
             className={cloud ? "space-mode cloud" : "space-mode local"}
             role="status"
@@ -958,33 +1043,32 @@ export default function Space({
             {cloud ? "云端空间" : "本机空间"}
           </small>
         </strong>
-        {nav(admin ? [root, "最近使用", "我的收藏"] : [root, "最近使用"])}
-        <hr />
-        {nav(["图片", "视频", "文档", "音频", "压缩包", "其他"])}
-        {admin && (
+        {uploadMode ? (
+          <div className="side-nav" aria-label="上传工作区">
+            {nav(["上传文件", "传输中心"])}
+          </div>
+        ) : (
           <>
+            {nav(admin ? [root, "最近使用", "我的收藏"] : [root, "最近使用"])}
             <hr />
-            {nav(["隐藏文件"])}
-            <button
-              onClick={() => {
-                B(false);
-                M("保险箱");
-              }}
-            >
-              <Lock />
-              保险箱
-            </button>
-            {nav([trash])}
-            <button className="capacity" onClick={() => go("空间清理")}>
-              <span>
-                <HardDrive />
-                空间清理
-              </span>
-              <progress max={cfg.DEFAULT_QUOTA} value={used} />
-              <small>
-                {size(used)} / {size(cfg.DEFAULT_QUOTA)}
-              </small>
-            </button>
+            {nav(["图片", "视频", "文档", "音频", "压缩包", "其他"])}
+            {admin && (
+              <>
+                <hr />
+                {nav(["隐藏文件", "保险箱", "传输中心", "访客文件"])}
+                {nav([trash])}
+                <button className="capacity" onClick={() => go("空间清理")}>
+                  <span>
+                    <HardDrive />
+                    空间清理
+                  </span>
+                  <progress max={cfg.DEFAULT_QUOTA} value={used} />
+                  <small>
+                    {size(used)} / {size(cfg.DEFAULT_QUOTA)}
+                  </small>
+                </button>
+              </>
+            )}
           </>
         )}
       </aside>
@@ -1063,6 +1147,42 @@ export default function Space({
             </nav>
           </section>
         )}
+        {admin && page === "访客文件" && <UploadKeyPanel />}
+        {uploadMode ? (
+          page === "传输中心" ? (
+            <section className="workspace-page">
+              <div className="workspace-page-heading">
+                <ArrowDownUp />
+                <div><h1>传输中心</h1><p>查看上传状态；失败的文件可以安全重试。</p></div>
+              </div>
+              {transferCenter()}
+            </section>
+          ) : (
+            <section className="guest-upload-page">
+              <div className="guest-upload-heading">
+                <span><Upload /></span>
+                <div><h1>提交文件</h1><p>文件将安全上传至管理员的“访客文件”目录。此 Key 只允许上传，不能查看或下载云盘内容。</p></div>
+              </div>
+              <div className="guest-upload-drop" onDragOver={(event) => event.preventDefault()} onDrop={(event) => { event.preventDefault(); upload([...event.dataTransfer.files]); }}>
+                <Upload />
+                <strong>将文件拖放到这里</strong>
+                <span>单个文件最大 {size(cfg.MAX_FILE_SIZE)}；可一次选择多个文件</span>
+                <button className="primary" onClick={() => file.current?.click()}>选择文件</button>
+              </div>
+            </section>
+          )
+        ) : admin && page === "保险箱" ? (
+          <section className="workspace-page">
+            <div className="workspace-page-heading"><Lock /><div><h1>保险箱</h1><p>文件名与内容在本机加密，使用上传时设置的密码解锁。</p></div></div>
+            <VaultPanel rows={rows} refresh={() => refresh()} remove={(x) => act("删除", [x])} />
+          </section>
+        ) : admin && page === "传输中心" ? (
+          <section className="workspace-page">
+            <div className="workspace-page-heading"><ArrowDownUp /><div><h1>传输中心</h1><p>查看上传状态；失败的文件可以安全重试。</p></div></div>
+            {transferCenter()}
+          </section>
+        ) : (
+          <>
         <div className="bar">
           {picked.length ? (
             <>
@@ -1366,6 +1486,8 @@ export default function Space({
             </div>
           )}
         </div>
+          </>
+        )}
       </main>
       {["ctx", "blank"].includes(menu) && (
         <div
@@ -1433,7 +1555,6 @@ export default function Space({
       {modal && (
         <Modal
           title={modal}
-          wide={modal === "保险箱" || modal === "传输中心"}
           close={() => M("")}
         >
           {modal === "批量重命名" ? (
@@ -1451,39 +1572,6 @@ export default function Space({
                 )
                   return say("名称无效或重复，请调整");
                 update(changes, "已批量修改名称");
-              }}
-            />
-          ) : modal === "保险箱" ? (
-            <VaultPanel
-              rows={rows}
-              refresh={() => refresh()}
-              remove={(x) => act("删除", [x])}
-            />
-          ) : modal === "传输中心" ? (
-            <TransferPanel
-              tasks={tasks}
-              running={running.current}
-              paused={paused}
-              onPause={() => {
-                held.current = !paused;
-                pause(!paused);
-                if (paused) resumeTus();
-                else void pauseTus();
-              }}
-              onStop={() => {
-                stopped.current = true;
-                held.current = false;
-                resumeTus();
-                pause(false);
-                say("当前文件结束后停止后续上传");
-              }}
-              onClear={() => {
-                J({});
-                retry.current = {};
-              }}
-              onRetry={(name) => {
-                const file = retry.current[name];
-                if (file) void upload([file]);
               }}
             />
           ) : modal === "设置" ? (

@@ -18,6 +18,7 @@ type TransferPanelProps = {
   onStop: () => void;
   onClear: () => void;
   onRetry: (name: string) => void;
+  canControl?: boolean;
 };
 export default function TransferPanel({
   tasks,
@@ -27,6 +28,7 @@ export default function TransferPanel({
   onStop,
   onClear,
   onRetry,
+  canControl = true,
 }: TransferPanelProps) {
   const [view, setView] = useState("全部");
   const entries = Object.entries(tasks);
@@ -86,7 +88,7 @@ export default function TransferPanel({
           ))}
         </div>
         <div className="transfer-controls">
-          {running && (
+          {running && canControl && (
             <>
               <button className="secondary" onClick={onPause}>
                 {paused ? <Play /> : <Pause />}

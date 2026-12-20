@@ -1735,13 +1735,19 @@ progress::-webkit-progress-value {
   font-size: 12px;
   font-weight: 600;
 }
-.share-result code {
-  padding: 8px 16px;
-  border: 1px dashed var(--line);
+.share-result code,
+.upload-key-result code {
+  min-width: 228px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--paper);
-  font: 700 24px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
-  letter-spacing: 5px;
+  color: var(--ink);
+  font: 700 22px/1.2 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.16em;
+  text-align: center;
+  user-select: all;
 }
 .share-result-meta {
   display: flex;
@@ -1848,5 +1854,204 @@ progress::-webkit-progress-value {
   }
   .share-access-banner {
     margin: 8px;
+  }
+}
+
+/* Full-page admin workspaces and the limited guest-upload experience. */
+.side-nav {
+  display: flex;
+  flex-direction: column;
+}
+.workspace-page,
+.guest-upload-page {
+  width: min(1080px, 100%);
+  margin: 0 auto;
+  padding: 18px 22px 28px;
+}
+.workspace-page-heading,
+.guest-upload-heading,
+.upload-key-intro {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.workspace-page-heading {
+  margin: 2px 0 17px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.workspace-page-heading > svg,
+.guest-upload-heading > span,
+.upload-key-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--paper));
+  color: var(--accent);
+}
+.workspace-page-heading > div,
+.guest-upload-heading > div,
+.upload-key-intro > div {
+  min-width: 0;
+}
+.workspace-page-heading h1,
+.guest-upload-heading h1,
+.upload-key-intro h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+}
+.workspace-page-heading p,
+.guest-upload-heading p,
+.upload-key-intro p {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.guest-upload-page {
+  max-width: 800px;
+  padding-top: 30px;
+}
+.guest-upload-heading {
+  margin-bottom: 18px;
+}
+.guest-upload-drop {
+  display: grid;
+  min-height: 245px;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  padding: 24px;
+  border: 1px dashed color-mix(in srgb, var(--accent) 42%, var(--line));
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 3%, var(--paper));
+  text-align: center;
+  transition: border-color .15s, background .15s;
+}
+.guest-upload-drop:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, var(--paper));
+}
+.guest-upload-drop > svg {
+  width: 30px;
+  height: 30px;
+  color: var(--accent);
+}
+.guest-upload-drop strong {
+  font-size: 14px;
+}
+.guest-upload-drop span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.upload-key-panel {
+  display: grid;
+  gap: 14px;
+  margin: 14px 0;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+}
+.upload-key-icon {
+  display: grid;
+}
+.upload-key-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.upload-key-fields label {
+  display: grid;
+  gap: 6px;
+}
+.upload-key-fields label > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.upload-key-fields label > span svg {
+  width: 15px;
+  height: 15px;
+}
+.upload-key-fields input {
+  height: 36px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.upload-key-fields input:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.upload-key-fields small {
+  white-space: normal;
+  font-size: 11px;
+}
+.upload-key-result {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, #1a7f37 28%, var(--line));
+  border-radius: 8px;
+  background: color-mix(in srgb, #1a7f37 4%, var(--paper));
+}
+.upload-key-result > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1a7f37;
+  font-size: 12px;
+  font-weight: 600;
+}
+.upload-key-result code {
+  justify-self: center;
+}
+.upload-key-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.upload-key-again {
+  min-height: 28px;
+  padding: 0 7px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.upload-key-status {
+  min-height: 18px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+@media (max-width: 640px) {
+  .workspace-page,
+  .guest-upload-page {
+    padding: 12px 10px 20px;
+  }
+  .upload-key-fields {
+    grid-template-columns: 1fr;
+  }
+  .guest-upload-drop {
+    min-height: 210px;
+    padding: 16px;
+  }
+  .share-result code,
+  .upload-key-result code {
+    min-width: min(228px, 100%);
+    font-size: 20px;
+    letter-spacing: .12em;
   }
 }
