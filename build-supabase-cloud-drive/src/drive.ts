@@ -26,14 +26,14 @@ export function errorText(error: unknown, fallback = "操作失败，请重试")
     const item = error as Record<string, unknown>;
     const diagnostic = `${item.message || ""} ${item.code || ""} ${item.details || ""}`;
     if (/row-level security|permission denied|not authorized|unauthorized/i.test(diagnostic))
-      return "访问被拒绝：请确认分享 Key 有效、额度未用尽，并且云端已运行新版 setup.sql";
+      return "访问被拒绝：请确认 Key 未过期、额度仍有效，并确认云端已运行新版 setup.sql";
     for (const key of ["message", "error_description", "details", "hint"]) {
       if (typeof item[key] === "string" && item[key].trim())
         return errorText(item[key], fallback);
     }
     const status = item.status;
     if (status === 401 || status === 403 || /row-level security|permission denied/i.test(String(item.code || "")))
-      return "访问被拒绝：请确认分享 Key 有效、额度未用尽，并且云端已运行新版 setup.sql";
+      return "访问被拒绝：请确认 Key 未过期、额度仍有效，并确认云端已运行新版 setup.sql";
   }
   return fallback;
 }
@@ -48,6 +48,7 @@ export const configured = validProject(
   cfg.SUPABASE_PUBLISHABLE_KEY,
 );
 if (!configured) location.hash = "/setup";
+export const UPLOAD_INBOX_ID = "ffffffff-ffff-4fff-8fff-ffffffffffff";
 export type Item = {
   id: string;
   name: string;
@@ -90,6 +91,8 @@ const client = createClient(
   },
 );
 const storage = client.storage.from(cfg.BUCKET);
+let activeUploadKey = "";
+let activeLimitedShare = false;
 export let cloud = false;
 let admin = false;
 const hex = (x: ArrayBuffer) =>
@@ -128,10 +131,10 @@ export async function health() {
   if (!configured) throw Error("请先下载并替换 config.js");
   const { data, error } = await client.rpc("app_health");
   if (error) throw Error(error.message);
-  if (data !== "pan-ready") throw Error("请重新执行新版 setup.sql，完成私有存储、密钥和限时分享配置");
+  if (data !== "pan-ready") throw Error("请在 Supabase SQL Editor 执行新版 setup.sql，配置私有存储、限时分享和访客上传");
   return true;
 }
-export async function unlock(k: string): Promise<boolean | "share"> {
+export async function unlock(k: string): Promise<boolean | "share" | "upload"> {
   let r = await role(k);
   const required = localStorage.cloudReady === "yes" || cfg.CLOUD_ONLY;
   try {
@@ -155,10 +158,12 @@ export async function unlock(k: string): Promise<boolean | "share"> {
     if (error) throw Error(error.message);
     r = data;
   }
-  if (r !== "admin" && r !== "guest" && r !== "share")
-    throw Error("访问密钥不正确、已过期或次数已用尽");
+  if (r !== "admin" && r !== "guest" && r !== "share" && r !== "upload")
+    throw Error("访问 Key 无效、已过期或额度已用尽；请核对完整字符后重试");
   admin = r === "admin";
-  return r === "share" ? "share" : admin;
+  activeUploadKey = r === "upload" ? k : "";
+  activeLimitedShare = r === "share";
+  return r === "share" || r === "upload" ? r : admin;
 }
 const rowIndexes = new WeakMap<Item[], Map<string, Item>>();
 function rowIndex(list: Item[]) {
@@ -220,6 +225,71 @@ export async function createShare(fileIds: string[], hours: number, downloads: n
   if (!result?.access_key) throw Error("分享 key 创建失败");
   return result as { access_key: string; share_id: string; expires_at: string };
 }
+export async function createUploadKey(hours: number, maxFiles: number) {
+  if (!cloud || !admin) throw Error("只有云端管理员可以创建访客上传 Key");
+  const { data, error } = await client.rpc("pan_create_upload_key", {
+    valid_hours: hours,
+    max_files: maxFiles,
+  });
+  if (error) throw Error(errorText(error, "创建访客上传 Key 失败"));
+  const result = Array.isArray(data) ? data[0] : data;
+  if (!result?.access_key || !result?.expires_at)
+    throw Error("上传 Key 创建失败，请确认云端已更新访客上传 SQL");
+  return result as { access_key: string; expires_at: string };
+}
+export async function uploadIncoming(
+  file: File,
+  progress: (percent: number) => void,
+) {
+  if (!cloud) throw Error("访客上传仅支持云端模式");
+  if (file.size > cfg.MAX_FILE_SIZE)
+    throw Error("每个上传文件不能超过 50 MiB");
+  if (
+    !file.name.trim() ||
+    file.name.length > 240 ||
+    /[\\/:*?\"<>|\x00-\x1f]/.test(file.name) ||
+    [".", ".."].includes(file.name.trim())
+  )
+    throw Error("文件名无效，请重命名后重试");
+  if (!activeUploadKey) throw Error("请重新输入有效的访客上传 Key");
+  const hash = hex(
+    await crypto.subtle.digest("SHA-256", await file.arrayBuffer()),
+  );
+  const requestDigest = hex(
+    await crypto.subtle.digest(
+      "SHA-256",
+      enc.encode(`${activeUploadKey}:${hash}`),
+    ),
+  );
+  const requestId = `${requestDigest.slice(0, 8)}-${requestDigest.slice(8, 12)}-5${requestDigest.slice(13, 16)}-8${requestDigest.slice(17, 20)}-${requestDigest.slice(20, 32)}`;
+  const { error: reserveError } = await client.rpc("pan_reserve_upload", {
+    object_path: hash,
+    request_id: requestId,
+  });
+  if (reserveError) throw Error(errorText(reserveError, "无法预留上传额度"));
+  progress(10);
+  const { error: storageError } = await storage.upload(hash, file, {
+    contentType: file.type || "application/octet-stream",
+    upsert: false,
+  });
+  if (storageError && !/already exists|duplicate/i.test(storageError.message)) {
+    await client.rpc("pan_cancel_upload", { request_id: requestId });
+    throw Error(errorText(storageError, "文件上传失败，请检查网络后重试"));
+  }
+  progress(85);
+  const { data, error } = await client.rpc("pan_register_upload", {
+    object_path: hash,
+    request_id: requestId,
+    display_name: file.name,
+    object_size: file.size,
+    object_mime: file.type || "application/octet-stream",
+  });
+  if (error)
+    throw Error(errorText(error, "云端登记失败；保留此上传任务并重试即可"));
+  if (!data) throw Error("云端未确认收到文件，请在传输中心重试");
+  progress(100);
+  return data as string;
+}
 export async function save(files: Item[]) {
   if (!admin) throw Error("仅管理员可编辑");
   if (!files.length) return;
@@ -260,13 +330,33 @@ export async function blob(x: Item): Promise<Blob> {
     return b;
   }
   if (!/^[a-f0-9]{64}$/i.test(x.hash)) throw Error("文件云端标识无效，无法下载");
-  const { data, error } = await storage.download(x.hash);
-  if (error)
-    throw Error(errorText(error, "下载失败，请确认分享 Key 未过期且额度仍有剩余"));
-  if (!(data instanceof Blob)) throw Error("云端未返回有效文件内容，请稍后重试");
-  if (x.size > 0 && data.size !== x.size)
-    throw Error("下载内容不完整，请检查网络后重试；本次未保存文件");
-  return data;
+  let reserved = false;
+  if (activeLimitedShare) {
+    const { data: authorized, error: authError } = await client.rpc(
+      "pan_authorize_download",
+      { object_path: x.hash },
+    );
+    if (authError) throw Error(errorText(authError, "分享 Key 无法授权此文件下载"));
+    if (!authorized) throw Error("分享 Key 无法授权此文件下载，请重新登录后重试");
+    reserved = true;
+  }
+  try {
+    const { data, error } = await storage.download(x.hash);
+    if (error)
+      throw Error(errorText(error, "下载失败，请确认分享 Key 未过期且仍有额度"));
+    if (!(data instanceof Blob)) throw Error("云端未返回有效文件内容，请稍后重试");
+    if (x.size > 0 && data.size !== x.size)
+      throw Error("下载内容不完整，请检查网络后重试；本次未保存文件");
+    return data;
+  } finally {
+    if (reserved) {
+      try {
+        await client.rpc("pan_finish_download", { object_path: x.hash });
+      } catch {
+        // The database authorization expires automatically after five minutes.
+      }
+    }
+  }
 }
 let currentTask: Upload | null = null;
 export async function pauseTus() {

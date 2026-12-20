@@ -172,7 +172,7 @@ export default function App() {
   const [url, changeURL] = useState(cfg.SUPABASE_URL || ""),
     [publish, changeKey] = useState(cfg.SUPABASE_PUBLISHABLE_KEY || "");
   const [dark, theme] = useState(localStorage.theme === "dark"),
-    [open, setOpen] = useState<boolean | "share" | null>(null),
+    [open, setOpen] = useState<boolean | "share" | "upload" | null>(null),
     [show, setShow] = useState(false),
     [busy, setBusy] = useState(false),
     [err, error] = useState(""),
@@ -258,8 +258,8 @@ export default function App() {
                 <LockKeyhole />
               </div>
               <h1>访问云盘</h1>
-              <p>输入管理员 / 访客密钥，或 8 位限时分享 Key</p>
-              <label htmlFor="key">Access Key / Share Key</label>
+              <p>输入管理员 / 访客 Key，或限时分享、访客上传 Key</p>
+              <label htmlFor="key">Access Key / Temporary Key</label>
               <div className={"field " + (err ? "bad" : "")}>
                 <KeyRound />
                 <input
@@ -320,6 +320,7 @@ export default function App() {
         <Space
           admin={open === true}
           shareMode={open === "share"}
+          uploadMode={open === "upload"}
           logo={logo}
           tools={tools}
         />
@@ -342,6 +343,10 @@ export default function App() {
               <b>访问权限</b>
               <p>
                 管理员可以管理全部文件。访客只能浏览、预览和下载公开给访客的文件。
+              </p>
+              <b>访客上传</b>
+              <p>
+                管理员可在“访客文件”页面创建限时上传 Key，限定有效期与文件数量。持 Key 的访客只可提交文件；收到的文件集中显示在“访客文件”目录，单文件最大 50 MiB。
               </p>
               <b>常用快捷键</b>
               <p>
