@@ -106,10 +106,10 @@ export async function health() {
   if (!configured) throw Error("请先下载并替换 config.js");
   const { data, error } = await client.rpc("app_health");
   if (error) throw Error(error.message);
-  if (data !== "pan-ready") throw Error("请完成私有存储和密钥配置");
+  if (data !== "pan-ready") throw Error("请重新执行新版 setup.sql，完成私有存储、密钥和限时分享配置");
   return true;
 }
-export async function unlock(k: string) {
+export async function unlock(k: string): Promise<boolean | "share"> {
   let r = await role(k);
   const required = localStorage.cloudReady === "yes" || cfg.CLOUD_ONLY;
   try {
@@ -133,9 +133,10 @@ export async function unlock(k: string) {
     if (error) throw Error(error.message);
     r = data;
   }
-  if (r !== "admin" && r !== "guest") throw Error("访问密钥不正确，请重试");
+  if (r !== "admin" && r !== "guest" && r !== "share")
+    throw Error("访问密钥不正确、已过期或次数已用尽");
   admin = r === "admin";
-  return admin;
+  return r === "share" ? "share" : admin;
 }
 const rowIndexes = new WeakMap<Item[], Map<string, Item>>();
 function rowIndex(list: Item[]) {
@@ -185,6 +186,18 @@ export async function load(): Promise<Item[]> {
     return true;
   });
 }
+export async function createShare(fileIds: string[], hours: number, downloads: number) {
+  if (!cloud || !admin) throw Error("只有云端管理员可以创建限时分享");
+  const { data, error } = await client.rpc("pan_create_share", {
+    file_ids: fileIds,
+    valid_hours: hours,
+    max_downloads: downloads,
+  });
+  if (error) throw Error(error.message);
+  const result = Array.isArray(data) ? data[0] : data;
+  if (!result?.access_key) throw Error("分享 key 创建失败");
+  return result as { access_key: string; share_id: string; expires_at: string };
+}
 export async function save(files: Item[]) {
   if (!admin) throw Error("仅管理员可编辑");
   if (!files.length) return;
@@ -224,11 +237,9 @@ export async function blob(x: Item): Promise<Blob> {
     if (!b) throw Error("本机文件不存在");
     return b;
   }
-  const { data, error } = await storage.createSignedUrl(x.hash, 120);
+  const { data, error } = await storage.download(x.hash);
   if (error) throw Error(error.message);
-  const res = await fetch(data.signedUrl);
-  if (!res.ok) throw Error("文件读取失败");
-  return res.blob();
+  return data;
 }
 let currentTask: Upload | null = null;
 export async function pauseTus() {

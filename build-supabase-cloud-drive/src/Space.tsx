@@ -1,5 +1,7 @@
 import { Thumb, Batch } from "./Extras";
 import VaultPanel from "./VaultPanel";
+import SharePanel from "./SharePanel";
+import TransferPanel from "./TransferPanel";
 import { vault } from "./vault";
 import { useState, useRef, useEffect, type ReactNode } from "react";
 import {
@@ -37,7 +39,6 @@ import {
   Check,
   File as FileIcon,
   Lock,
-  Share2,
   Cloud,
   Monitor,
   Undo2,
@@ -64,7 +65,6 @@ import {
   uid,
 } from "./drive";
 import { zipSync, strToU8 } from "fflate";
-import QRCode from "qrcode";
 const icons: Record<string, typeof FileIcon> = {
   全部文件: Folder,
   最近使用: Clock,
@@ -187,15 +187,16 @@ async function readEntry(e: any): Promise<File[]> {
 }
 export default function Space({
   admin,
+  shareMode = false,
   logo,
   tools,
 }: {
   admin: boolean;
+  shareMode?: boolean;
   logo: ReactNode;
   tools: ReactNode;
 }) {
-  const [paused, pause] = useState(false),
-    [failed, fail] = useState<string[]>([]);
+  const [paused, pause] = useState(false);
   const held = useRef(false),
     stopped = useRef(false),
     retry = useRef<Record<string, File>>({});
@@ -220,10 +221,8 @@ export default function Space({
     [value, A] = useState(""),
     [doc, D] = useState(""),
     [target, H] = useState(""),
-    [share, R] = useState(""),
-    [qr, code] = useState(""),
     [drag, W] = useState(false),
-    [density, Y] = useState(localStorage.density || "标准"),
+    [density, Y] = useState(localStorage.density || "紧凑"),
     [accent, C] = useState(localStorage.accent || "#2464ee"),
     [tasks, J] = useState<Record<string, string>>({}),
     [context, K] = useState([0, 0]),
@@ -342,16 +341,6 @@ export default function Space({
       }
       set(data);
       if (cloud) connectionState("ready");
-      if (initial) {
-        const [, key, id] = location.hash.split("/");
-        if (key === "s") {
-          const x = data.find((y) => y.id === id);
-          if (!x || path(x, data).some((y) => y.hidden || y.deleted))
-            say("文件不可用");
-          else if (x.folder) go(root, x.id);
-          else V(x);
-        }
-      }
     } catch (e: any) {
       if (cloud) connectionState("error");
       say(e.message);
@@ -433,7 +422,6 @@ export default function Space({
         processed++;
         const name = f.webkitRelativePath || f.name;
         delete retry.current[name];
-        fail(Object.keys(retry.current));
         const task = (s: string) => J((old) => ({ ...old, [name]: s }));
         try {
           let p = folder;
@@ -463,7 +451,6 @@ export default function Space({
           set((old) => [...old.filter((y) => y.id !== x.id), x]);
         } catch (e: any) {
           retry.current[name] = f;
-          fail(Object.keys(retry.current));
           task("失败：" + e.message);
         }
       }
@@ -518,7 +505,9 @@ export default function Space({
   function open(x: Item) {
     if (bin) return;
     if (x.folder) go(root, x.id);
-    else {
+    else if (shareMode) {
+      void down([x]);
+    } else {
       V(x);
       Z((old) => {
         const next = [x.id, ...old.filter((n) => n !== x.id)].slice(0, 100);
@@ -578,8 +567,9 @@ export default function Space({
         ...(admin
           ? [
               ...(picked.length === 1
-                ? ["重命名", "详情与备注", "分享链接"]
+                ? ["重命名", "详情与备注"]
                 : ["批量重命名"]),
+              "创建限时分享",
               "移动到",
               "复制到",
               one?.star ? "取消收藏" : "收藏",
@@ -597,7 +587,7 @@ export default function Space({
     if (!admin) return;
     if (
       items.some((y) => y.locked) &&
-      !["解锁", "详情与备注", "分享链接"].includes(a)
+      !["解锁", "详情与备注"].includes(a)
     )
       return say("请先解锁文件");
     if (a === "还原")
@@ -632,14 +622,12 @@ export default function Space({
         })),
         "操作完成",
       );
-    if (a === "分享链接") {
-      if (!cloud) return say("本机文件无法生成云端链接");
-      if (!visible.includes(x)) return say("隐藏文件不能分享");
-      const link = location.href.split("#")[0] + "#/s/" + x.id;
-      R(link);
-      QRCode.toDataURL(link)
-        .then(code)
-        .catch(() => say("二维码生成失败，可直接复制链接"));
+    if (a === "创建限时分享") {
+      if (!cloud) return say("本机文件无法创建限时分享");
+      if (items.some((item) => item.hidden || item.deleted))
+        return say("隐藏或已删除项目不能分享");
+      M(a);
+      return;
     }
     A(a === "重命名" ? x.name : a === "详情与备注" ? x.note : "");
     H("");
@@ -959,7 +947,7 @@ export default function Space({
       {mobile && <div className="scrim" onClick={() => B(false)} />}
       <aside className={mobile ? "show" : ""}>
         <strong>
-          {admin ? "管理员" : "访客"}
+          {admin ? "管理员" : shareMode ? "限时访问" : "访客"}
           <small
             className={cloud ? "space-mode cloud" : "space-mode local"}
             role="status"
@@ -1000,6 +988,17 @@ export default function Space({
         )}
       </aside>
       <main className="panel">
+        {shareMode && (
+          <div className="share-access-banner">
+            <Lock />
+            <span>
+              <strong>限时访问空间</strong>
+              <small>
+                此 Key 仅能访问管理员选定的文件；到期或下载次数用尽后自动失效。
+              </small>
+            </span>
+          </div>
+        )}
         {[root, "最近使用", "我的收藏"].includes(page) && !folder && !searchTerm && (
           <section className="repo-overview" aria-label="云盘概览">
             <div className="repo-heading">
@@ -1431,7 +1430,11 @@ export default function Space({
         />
       )}
       {modal && (
-        <Modal title={modal} close={() => M("")}>
+        <Modal
+          title={modal}
+          wide={modal === "保险箱" || modal === "传输中心"}
+          close={() => M("")}
+        >
           {modal === "批量重命名" ? (
             <Batch
               items={picked}
@@ -1456,65 +1459,32 @@ export default function Space({
               remove={(x) => act("删除", [x])}
             />
           ) : modal === "传输中心" ? (
-            <div className="prose">
-              {running.current && (
-                <div className="flex gap-2 mb-3">
-                  <button
-                    className="secondary"
-                    onClick={() => {
-                      held.current = !paused;
-                      pause(!paused);
-                      if (paused) resumeTus();
-                      else void pauseTus();
-                    }}
-                  >
-                    {paused ? "继续上传" : "暂停队列"}
-                  </button>
-                  <button
-                    onClick={() => {
-                      stopped.current = true;
-                      held.current = false;
-                      resumeTus();
-                      pause(false);
-                      say("当前文件结束后停止");
-                    }}
-                  >
-                    停止后续上传
-                  </button>
-                </div>
-              )}
-              {Object.entries(tasks).map(([n, s]) => (
-                <div className="mb-3" key={n}>
-                  {n}：{s}
-                  {s.endsWith("%") && (
-                    <progress value={parseInt(s)} max={100} />
-                  )}
-                  {failed.includes(n) && (
-                    <button
-                      disabled={running.current}
-                      onClick={() => upload([retry.current[n]])}
-                    >
-                      重试
-                    </button>
-                  )}
-                </div>
-              ))}
-              {!Object.keys(tasks).length ? (
-                "暂无传输任务"
-              ) : (
-                <button
-                  disabled={running.current}
-                  className="secondary"
-                  onClick={() => {
-                    J({});
-                    fail([]);
-                    retry.current = {};
-                  }}
-                >
-                  清除记录
-                </button>
-              )}
-            </div>
+            <TransferPanel
+              tasks={tasks}
+              running={running.current}
+              paused={paused}
+              onPause={() => {
+                held.current = !paused;
+                pause(!paused);
+                if (paused) resumeTus();
+                else void pauseTus();
+              }}
+              onStop={() => {
+                stopped.current = true;
+                held.current = false;
+                resumeTus();
+                pause(false);
+                say("当前文件结束后停止后续上传");
+              }}
+              onClear={() => {
+                J({});
+                retry.current = {};
+              }}
+              onRetry={(name) => {
+                const file = retry.current[name];
+                if (file) void upload([file]);
+              }}
+            />
           ) : modal === "设置" ? (
             <div className="prose">
               <b>主题色</b>
@@ -1568,31 +1538,8 @@ export default function Space({
                 </button>
               )}
             </div>
-          ) : modal === "分享链接" ? (
-            <div className="prose">
-              <p>接收者仍需访问密钥，隐藏或删除后链接不可用。</p>
-              {qr ? (
-                <img className="mx-auto" src={qr} alt="分享链接二维码" />
-              ) : (
-                <p role="status">正在生成二维码…</p>
-              )}
-              <input readOnly value={share} />
-              <button
-                className="primary mt-4"
-                onClick={() =>
-                  navigator.clipboard
-                    .writeText(share)
-                    .then(() => {
-                      M("");
-                      say("链接已复制");
-                    })
-                    .catch(() => say("请手动复制"))
-                }
-              >
-                <Share2 />
-                复制链接
-              </button>
-            </div>
+          ) : modal === "创建限时分享" ? (
+            <SharePanel ids={picked.map((item) => item.id)} />
           ) : (
             <form
               className="prose"
