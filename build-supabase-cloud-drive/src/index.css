@@ -1691,6 +1691,16 @@ progress::-webkit-progress-value {
   border: 1px solid var(--line);
   border-radius: 7px;
   background: var(--paper);
+  color: var(--ink);
+}
+.share-options input:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.share-options label > small {
+  white-space: normal;
+  font-size: 11px;
+  line-height: 1.4;
 }
 .share-security-note {
   display: flex;

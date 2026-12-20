@@ -8,6 +8,35 @@ export const cfg = {
   DEFAULT_QUOTA: 1073741824,
   ...(window as any).DRIVE,
 };
+export function errorText(error: unknown, fallback = "操作失败，请重试") {
+  const text = error instanceof Error ? error.message : error;
+  if (typeof text === "string" && text.trim()) {
+    if (/abort|timed? ?out|signal timed out/i.test(`${error instanceof Error ? error.name : ""} ${text}`))
+      return "网络请求超时，请检查连接后重试";
+    try {
+      const parsed: unknown = JSON.parse(text);
+      if (parsed && typeof parsed === "object") return errorText(parsed, fallback);
+      if (parsed === null || parsed === "{}") return fallback;
+    } catch {
+      // Keep ordinary server messages intact.
+    }
+    if (text.trim() !== "{}" && text.trim() !== "[object Object]") return text;
+  }
+  if (error && typeof error === "object") {
+    const item = error as Record<string, unknown>;
+    const diagnostic = `${item.message || ""} ${item.code || ""} ${item.details || ""}`;
+    if (/row-level security|permission denied|not authorized|unauthorized/i.test(diagnostic))
+      return "访问被拒绝：请确认分享 Key 有效、额度未用尽，并且云端已运行新版 setup.sql";
+    for (const key of ["message", "error_description", "details", "hint"]) {
+      if (typeof item[key] === "string" && item[key].trim())
+        return errorText(item[key], fallback);
+    }
+    const status = item.status;
+    if (status === 401 || status === 403 || /row-level security|permission denied/i.test(String(item.code || "")))
+      return "访问被拒绝：请确认分享 Key 有效、额度未用尽，并且云端已运行新版 setup.sql";
+  }
+  return fallback;
+}
 export function validProject(url: string, key: string) {
   return (
     /^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(url) &&
@@ -58,13 +87,6 @@ const client = createClient(
   configured ? cfg.SUPABASE_PUBLISHABLE_KEY : "not-configured",
   {
     auth: { persistSession: false, detectSessionInUrl: false },
-    global: {
-      fetch: (input, init) =>
-        fetch(input, {
-          ...init,
-          signal: init?.signal || AbortSignal.timeout(12000),
-        }),
-    },
   },
 );
 const storage = client.storage.from(cfg.BUCKET);
@@ -193,7 +215,7 @@ export async function createShare(fileIds: string[], hours: number, downloads: n
     valid_hours: hours,
     max_downloads: downloads,
   });
-  if (error) throw Error(error.message);
+  if (error) throw Error(errorText(error, "创建限时访问 Key 失败"));
   const result = Array.isArray(data) ? data[0] : data;
   if (!result?.access_key) throw Error("分享 key 创建失败");
   return result as { access_key: string; share_id: string; expires_at: string };
@@ -237,8 +259,13 @@ export async function blob(x: Item): Promise<Blob> {
     if (!b) throw Error("本机文件不存在");
     return b;
   }
+  if (!/^[a-f0-9]{64}$/i.test(x.hash)) throw Error("文件云端标识无效，无法下载");
   const { data, error } = await storage.download(x.hash);
-  if (error) throw Error(error.message);
+  if (error)
+    throw Error(errorText(error, "下载失败，请确认分享 Key 未过期且额度仍有剩余"));
+  if (!(data instanceof Blob)) throw Error("云端未返回有效文件内容，请稍后重试");
+  if (x.size > 0 && data.size !== x.size)
+    throw Error("下载内容不完整，请检查网络后重试；本次未保存文件");
   return data;
 }
 let currentTask: Upload | null = null;
