@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Chess } from "chess.js";
 import { positionInsights } from "../lib/positionInsights";
 import { positionLesson, moveLesson } from "../lib/coach";
@@ -155,6 +155,7 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
         </div>
       )}
 
+      {!gameOver && <Tactics key={fen} fen={fen}/> }
       {level >= 2 && position && <section className="position-coach" aria-label="局面点评">
         <div className="position-coach-title">局面点评 <span>规则观察</span></div>
         <div className="position-facts">{position.facts.map(fact => <span key={fact}>{fact}</span>)}</div>
@@ -232,4 +233,30 @@ export default function AnalysisPanel({ level, rec, fen, depthCap, running, revi
       <p className="text-[11px] text-zinc-500">白方视角 · 显示约每秒更新，棋评和胜和负为估计，不含重复局面历史。</p>
     </div>
   );
+}
+
+function Tactics({fen}:{fen:string}){
+ const key='study:'+fen
+ const [show,toggle]=useState(false),[note,edit]=useState(()=>{try{return localStorage.getItem(key)||''}catch{return ''}}),[status,msg]=useState('')
+ const report=useMemo(()=>{
+ if(!show)return null
+ const game=new Chess(fen),wins:string[]=[],risks:string[]=[],checks:string[]=[],draw:string[]=[]
+ const options=game.moves({verbose:true})
+ for(const m of options){
+ if(m.san.endsWith('#')){wins.push(m.san);continue}
+ if(m.san.endsWith('+'))checks.push(m.san)
+ game.move(m);const replies=game.moves()
+ if(game.isDraw())draw.push(m.san)
+ else for(const r of replies)if(r.endsWith('#'))risks.push(m.san+' → '+r)
+ game.undo()
+ }
+ return [['一步杀',wins],['允许对方一步杀',risks],['其余将军',checks],['触发和棋条件',draw]] as const
+ },[fen,show])
+ return <details style={{border:'1px solid #829aba55',borderRadius:14,padding:12,fontSize:13,lineHeight:1.8}}>
+ <summary style={{cursor:'pointer',fontWeight:600}}>战术自测 · 局面笔记</summary>
+ <p>先找将杀，再排除让对手一步将杀的走法。</p>
+ <button style={{background:'#3469d5',color:'white',borderRadius:8,padding:'4px 12px',margin:'6px 0'}} onClick={()=>toggle(!show)}>{show?'隐藏结果':'检查全部合法着法'}</button>
+ {report && <div aria-live="polite">{report.map(([title,rows])=><p key={title}><b>{title}</b> · {rows.join('，')||'无'}</p>)}<small>仅计算两层，不含之前的重复历史；未列入不代表安全。</small></div>}
+ <textarea rows={2} maxLength={2000} value={note} placeholder="记录此局面的计划…" style={{width:'100%',padding:8,background:'#8ba0ba18',borderRadius:8,marginTop:10}} onChange={e=>{edit(e.target.value);msg('未保存')}}/>
+ <button style={{textDecoration:'underline'}} onClick={()=>{try{note?localStorage.setItem(key,note):localStorage.removeItem(key);msg(note?'已保存至本机':'已清除')}catch{msg('浏览器存储不可用')}}}>保存笔记</button>　<span role="status">{status}</span></details>
 }

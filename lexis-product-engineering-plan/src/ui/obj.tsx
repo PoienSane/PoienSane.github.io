@@ -160,6 +160,7 @@ export function WordDetail({ id, embedded }: { id: number; embedded?: boolean })
         {w.en && <div className="f-body text-sub text-[15px] mt-0.5">{w.en}</div>}
         {w.zhAll.length > 0 && <button className="text-sm text-sub mt-1" onClick={() => setMore(!more)}>{more ? '收起义项' : `另 ${w.zhAll.length} 个义项 ›`}</button>}
         {more && <div className="mt-1 space-y-0.5 fade-in">{w.zhAll.map((z, i) => <div key={i} className="text-sm"><span className="text-sub mr-1.5">{z.p}</span>{z.t}</div>)}</div>}</div>
+      <Spell key={w.w} answer={w.w}/>
       <div className="mt-3"><Sent key={exi} en={ex.en} zh={ex.zh} target={w.w} forms={w.forms} g={ex.g} />{exs.length > 1 && <button className="text-sm mt-1 font-medium" style={{ color: 'var(--accent)' }} onClick={() => setExi(exi + 1)}>再看一句</button>}</div>
       <div className="mt-3"><div className="text-xs text-sub mb-1">常搭配</div>
         <div className="flex flex-wrap gap-1.5">{phr.slice(0, 3).map((p) => <button key={p.id} className="chip" style={{ height: 30 }} onClick={() => openObj(pk(p.id))}><Icon n="list" s={13} /><span className="f-body text-ink">{p.p}</span><Ring st={stateOf(pk(p.id))} s={13} /></button>)}
@@ -223,7 +224,7 @@ export function PhraseDetail({ id, embedded }: { id: number; embedded?: boolean 
   const core = <FontCard k={k} size="hero" />;
   const body = (
     <>
-      <div className="mt-2 flex items-baseline gap-2"><span className="f-zh text-[20px]">{p.g}</span></div>
+      <div className="mt-2 flex items-baseline gap-2"><span className="f-zh text-[20px]">{p.g}</span></div><Spell key={p.p} answer={p.p}/>
       <div className="text-sm text-sub mt-0.5">{PTYPE_NAMES[p.t]} · {TIER_NAMES[p.tier]}层 · 单元 {p.unit}{p.k === 'a' ? ' · 锚定' : ' · 自由'}</div>
       <div className="mt-3"><div className="seg mb-2"><button className={tab === 'w' ? 'on' : ''} onClick={() => setTab('w')}>写作</button><button className={tab === 's' ? 'on' : ''} onClick={() => setTab('s')}>口语</button></div>
         {ex ? <Sent en={ex.en} zh={ex.zh} target={p.tk[0]} forms={p.tk} /> : <div className="text-sm"><div className="f-body">{frame}</div><div className="text-[11px] text-sub mt-0.5">结构示意 · 暂无语料例句</div><SpeakBtn text={p.p} /></div>}</div>
@@ -272,3 +273,9 @@ function MasterDrawer({ k, onClose }: { k: string; onClose: () => void }) {
   return <DrawerShell title="一道验证题" onClose={onClose}><p className="text-sm text-sub mb-2">无提示答对,才会进入已掌握。</p><SessionRunner ses={st} setSes={(f: (x: Session) => Session) => setSes((x) => f(x))} embedded onExit={onClose} onDone={(ok: boolean) => { if (ok) { mutate((s) => { const x = ensure(s, k); x.st = 'mastered'; x.S = Math.max(x.S, 30); x.due = Date.now() + 30 * DAY; x.chk = x.due; delete x.leech; }); receipt('已掌握·30天后抽检', { scope: 'act' }); } else receipt('没通过·继续复习', { scope: 'act' }); }} /></DrawerShell>;
 }
 export { buildFromKeys, startSession, Empty, DiffDots, WordHead, PhraseHead, RegLine, keyGloss, Hair };
+
+function Spell({answer}:{answer:string}){
+ const [draft,change]=useState(''),[result,set]=useState('');
+ function check(){const norm=(s:string)=>s.trim().toLowerCase().replace(/[‘’]/g,"'").replace(/\s+/g,' ');const x=norm(draft),y=norm(answer);let i=0;while(i<x.length&&x[i]===y[i])i++;set(x===y?'拼写正确！':`从第 ${i+1} 个字符开始不同 · ${i===y.length?'末尾多了内容':i===x.length?'还没写完':'再想想'}`)}
+ return <details className="mt-3 card p-3 text-sm"><summary className="cursor-pointer">拼写自测 · 不计入学习进度</summary><div className="flex gap-2 mt-2"><input className="min-w-0 flex-1 rounded-lg px-2" style={{background:'var(--bg)'}} placeholder="试着拼写…" autoComplete="off" spellCheck={false} value={draft} onChange={e=>{change(e.target.value);set('')}} onKeyDown={e=>{e.stopPropagation();if(e.key==='Enter'&&!e.nativeEvent.isComposing)check()}}/><button className="p-2" style={{color:'var(--accent)'}} onClick={check}>检查</button><button onClick={()=>{change('');set('')}}>重来</button></div><div role="status">{result}</div></details>
+}

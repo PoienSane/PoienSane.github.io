@@ -86,8 +86,8 @@ export async function importFile(file: File): Promise<{ source: SourceFile; page
   if (lower.endsWith('.pdf') || file.type === 'application/pdf') {
     const pdfjs = await getPdfRuntime()
     const data = new Uint8Array(await file.arrayBuffer())
-    const pdf = await pdfjs.getDocument({ data: data.slice(), isEvalSupported: false }).promise
-    if (!pdf.numPages) { await pdf.destroy(); throw new Error('PDF 中没有可读取页面') }
+    const pdf = await pdfjs.getDocument({ data: data.slice() }).promise
+    if (!pdf.numPages) { await pdf.loadingTask.destroy(); throw new Error('PDF 中没有可读取页面') }
     const src: SourceFile = { id, name, kind: 'pdf', size: file.size }
     sources.set(id, { file: src, blob: file, pdf })
     const pages: Page[] = []

@@ -272,9 +272,16 @@ function Inspector() {
   const st = settings
   void rev
   const risk = page && page.status === 'done' ? pageRisk(page) : null
-  const formulas = page && page.status === 'done' ? pageFormulaLines(allLines(page)) : []
+  const plain = useMemo(() => page?.status === 'done' ? allLines(page).map(lineText).join('\n') : '', [page, rev])
+  const plainChars = useMemo(() => Array.from(plain.replace(/\s/g, '')).length, [plain])
+  const plainLines = useMemo(() => plain ? plain.split('\n').length : 0, [plain])
+  const suspiciousTokens = useMemo(() => Array.from(new Set(plain.match(/\b\w*\d[OlI]\w*\b|\b\w*[OlI]\d\w*\b/g) || [])).slice(0, 10), [plain])
+  const formulas = useMemo(() => page?.status === 'done' ? pageFormulaLines(allLines(page)) : [], [page, rev])
   return (
     <aside className="min-h-0 overflow-auto border-l border-line bg-subtle p-3" aria-label="检查器">
+      {plain.trim() && <Group title="当前页 · 校对摘要"><div className="p-2 text-sm">{plainChars} 字符 · {plainLines} 行
+      <button className="btn ml-2" onClick={async()=>{try{await navigator.clipboard.writeText(plain);toast('已复制当前页文字','ok')}catch{toast('复制失败，请手动选择文字','err')}}}>复制本页</button>
+      {suspiciousTokens.map(s=><div key={s} className="text-xs mt-2 break-all">核对字母与数字：{s}</div>)}</div></Group>}
       <Group title="识别">
         <Row label="模式"><Seg value={st.mode} onChange={(v) => saveSettings({ mode: v })} items={[['fast', '快速'], ['precise', '精准']]} /></Row>
         <Row label="语言"><select className="input" value={st.lang} onChange={(e) => saveSettings({ lang: e.target.value as typeof st.lang })}><option value="auto">中英混排</option><option value="zh">中文为主</option><option value="en">英文为主</option></select></Row>
@@ -334,8 +341,8 @@ function Empty() {
   return (
     <div className="h-full flex items-center justify-center p-8">
       <div className="max-w-[560px] text-center">
-        <div className="mx-auto w-14 h-14 rounded-2xl border border-line bg-subtle flex items-center justify-center text-accent mb-4"><Icon n="file" s={28} /></div>
-        <h1 className="text-[22px] font-semibold mb-1">拖入扫描件、照片或 PDF</h1>
+        <div className="mx-auto w-16 h-16 rounded-2xl border border-line bg-subtle shadow-sm flex items-center justify-center text-accent mb-4"><Icon n="file" s={28} /></div>
+        <h1 className="text-[26px] font-semibold mb-2">拖入扫描件、照片或 PDF</h1>
         <p className="text-muted mb-5">纯本地识别，文字、空格、缩进、段落、表格尽量一次到位；<br />有原生文字层的 PDF 不做 OCR，从根上避免重复字符。</p>
         <div className="flex gap-2 justify-center flex-wrap mb-6">
           <button className="btn btn-primary" onClick={() => pickFiles()}><Icon n="plus" />选择文件</button>

@@ -225,6 +225,7 @@ export default function Space({
       cloud ? "checking" : "error",
     ),
     [grid, G] = useState(localStorage.grid === "true"),
+    [reverse, setReverse] = useState(false),
     [sort, order] = useState("名称"),
     [mobile, B] = useState(false),
     [preview, V] = useState<Item | null>(null),
@@ -273,13 +274,13 @@ export default function Space({
         ? live
         : visible;
   const copies = pool.filter(
-    (x, i) => !x.folder && pool.findIndex((y) => y.hash === x.hash) !== i,
+    (x, i) => !x.folder && !!x.hash && pool.findIndex((y) => !y.folder && y.hash === x.hash && y.size === x.size) !== i,
   );
   const searchTerm = q.trim().toLocaleLowerCase();
-  const matchesQuery = (x: Item) =>
+  const matchesQuery = (x: Item) => searchTerm.split(/\s+/).every(token=>
     `${path(x, live).map((part) => part.name).join("/")} ${x.note}`
       .toLocaleLowerCase()
-      .includes(searchTerm);
+      .includes(token));
   const list = (
     searchTerm
       ? visible.filter((x) =>
@@ -317,6 +318,7 @@ export default function Space({
           : Number(b.folder) - Number(a.folder) ||
             a.name.localeCompare(b.name, "zh-CN", { numeric: true }),
   );
+  if(reverse)list.reverse();
   function say(msg: string, restore: Item[] = []) {
     undo.current = restore;
     T(msg);
@@ -1306,6 +1308,7 @@ export default function Space({
             </>
           )}
         </div>
+        {!loading && <div className="file-summary"><span aria-live="polite">{list.length} 项 · 文件合计 {size(list.reduce((n,x)=>n+(x.folder?0:x.size),0))}</span><button onClick={()=>setReverse(!reverse)} aria-pressed={reverse}>{reverse?'↑ 恢复排序':'↓ 反转排序'}</button></div>}
         {page === "空间清理" && !searchTerm && (
           <div className="cleanup">
             {["全部", "大于 10 MB", "重复副本"].map((n) => (

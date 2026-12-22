@@ -42,6 +42,23 @@ jobs:
           STAGED_QUESTIONS=data/questions.json ./node_modules/.bin/tsx tests/crawler-paper.ts
           ./node_modules/.bin/tsx tests/paper-image-scope.ts
           ./node_modules/.bin/tsx tests/learning-insights.ts
+      - name: Install and build Chess
+        working-directory: apps/chess
+        run: |
+          npm ci
+          npm run typecheck
+          npm test
+          npm run build
+      - name: Validate integrated portal package
+        working-directory: comprehensive-website-overhaul-request
+        env:
+          DATABASE_URL: postgresql://build:build@127.0.0.1:5432/build
+        run: |
+          python3 -m py_compile scripts/rebuild.py scripts/package.py scripts/review.py
+          npm ci
+          npm run typecheck
+          npm run lint
+          npm run build
       - name: Install OCR dependencies
         working-directory: apps/ocr
         run: npm ci

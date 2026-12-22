@@ -104,7 +104,7 @@ export async function toXlsx(o: ExportOpts): Promise<Blob> {
   const XLSX = await import('xlsx')
   const wb = XLSX.utils.book_new()
   const ts = mergedTables(o)
-  if (!ts.length) { XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([['（未识别到表格）']]), 'Sheet1') }
+  if (!ts.length) XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet([['（未识别到表格）']]), 'Sheet1')
   ts.forEach((t, i) => {
     const ws = XLSX.utils.aoa_to_sheet(t.rows)
     ws['!merges'] = t.merges.map((m) => ({ s: { r: m.r, c: m.c }, e: { r: m.r + m.rs - 1, c: m.c + m.cs - 1 } }))

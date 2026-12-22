@@ -1,0 +1,14 @@
+node_modules/
+.next/
+bank/*.dat
+
+out/
+public/upgrade.zip
+next-env.d.ts
+coverage/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

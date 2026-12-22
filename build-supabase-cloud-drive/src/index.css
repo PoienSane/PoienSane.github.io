@@ -2055,3 +2055,5 @@ progress::-webkit-progress-value {
     letter-spacing: .12em;
   }
 }
+
+:root:not(.dark){--accent:#2564dc;--line:#e2e9f3;--soft:#f5f8fc;--ink:#182b49;--hover:#eaf2ff}.gate,.dark .gate{background:radial-gradient(ellipse at 26% 32%,#519aff24,transparent 62%),var(--soft)}.gate article{border-radius:24px;box-shadow:0 25px 80px #23467c1c,0 0 0 1px var(--line)}.gate h1{letter-spacing:.025em}.gate .lock{border-radius:15px;background:var(--hover)}.gate .field,.gate .enter{border-radius:12px;min-height:46px}.gate .enter{box-shadow:0 6px 16px #1960c527}.gate .error{min-height:24px}.file-summary{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px;padding:2px 18px;border-bottom:1px solid var(--line);background:var(--paper)}.file-summary button{font-size:12px;color:var(--accent)}.space button,.popup button,dialog button{border-radius:10px}button:focus-visible{outline:3px solid #689dff;outline-offset:2px}button:active:not(:disabled){transform:translateY(1px)}.popup,dialog{border-radius:16px;box-shadow:var(--shadow)}
