@@ -138,6 +138,10 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
         </div>
       )}
 
+      {!exam && !hideMeta && <details className="calibration"><summary>分类与难度依据 · {q.unit_name || '单元待核'}</summary>
+      <div>{q.difficulty_source==='manual_review'?'人工复核':'规则估计，非实测正确率'} · L{q.difficulty}　{q.difficulty_reasons?.join('；') || '原题库未提供分步说明'}</div>
+      {q.quality_notes?.filter(n=>n.startsWith('主单元估计')).map(n=><div key={n}>{n}</div>)}
+      <div>关联考点：{q.tags.topic_tags.join(' / ') || '待补充'}</div><ReportIssue key={q.id} id={q.id}/></details>}
       {hideMeta && no !== undefined && <div className="exam-number">第 {no} 题</div>}
       {!exam && needsReview && <details className="mb-2 text-[0.8rem]" style={{ color: "var(--mut)" }}>
         <summary className="inline-flex cursor-pointer items-center gap-1"><ReviewIcon /> 查看待复核事项</summary>
@@ -236,4 +240,13 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
       )}
     </article>
   );
+}
+
+function ReportIssue({id}:{id:string}){
+ const [issue,change]=useState('单元或标签有误'),[message,set]=useState(''),[busy,wait]=useState(false)
+ async function submit(){wait(true);set('正在提交…');try{
+ const res=await fetch('/api/reports',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:id,issue})});
+ if(!res.ok)throw Error();const result=await res.json();if(!result.ok)throw Error();set(result.created?'已加入复核队列':'此问题已在复核队列中');
+ }catch{set('提交失败，请稍后重试')}finally{wait(false)}}
+ return <div className="flex gap-2 flex-wrap items-center mt-2"><select disabled={busy} aria-label="待复核问题" value={issue} onChange={e=>{change(e.target.value);set('')}}>{['难度偏高','难度偏低','单元或标签有误','题干或配图异常','答案有误'].map(x=><option key={x}>{x}</option>)}</select><button className="btn sm" type="button" disabled={busy} onClick={submit}>反馈问题</button><span role="status">{message}</span></div>
 }

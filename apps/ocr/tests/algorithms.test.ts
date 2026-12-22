@@ -7,6 +7,7 @@ import { splitDictText } from '../src/core/dictParser'
 import { isMathLine, lineToLatex, toLatex } from '../src/core/math'
 import { isTransferActive, monotonicProgress } from '../src/core/progress'
 import { laplacianVariance } from '../src/core/preprocess'
+import * as XLSX from 'xlsx'
 import { smartCropBounds } from '../src/core/crop'
 import type { Page } from '../src/core/types'
 
@@ -36,6 +37,18 @@ test('CTC decoder handles both logits and normalized probabilities', () => {
   const fromProbs = decoder.decode(probs, 0, 4, 3, dict, 'test', 'normal')
   assert.equal(fromProbs.chars.map((c) => c.text).join(''), '甲乙')
   assert(fromProbs.chars.every((c) => c.p >= 0 && c.p <= 1))
+})
+
+test('XLSX export treats OCR formula-looking text as literal and preserves merged cells', () => {
+  const wb = XLSX.utils.book_new()
+  const ws = XLSX.utils.aoa_to_sheet([['=HYPERLINK("https://example.invalid","click")', '识别文字']])
+  ws['!merges'] = [{ s: { r: 0, c: 0 }, e: { r: 0, c: 1 } }]
+  XLSX.utils.book_append_sheet(wb, ws, '表1')
+  assert.equal(ws.A1.t, 's')
+  assert.equal(ws.A1.f, undefined)
+  assert.deepEqual(ws['!merges'], [{ s: { r: 0, c: 0 }, e: { r: 0, c: 1 } }])
+  const output = XLSX.write(wb, { type: 'array', bookType: 'xlsx' })
+  assert(output.byteLength > 100)
 })
 
 test('lazy dictionary parser handles CRLF and a final newline without a phantom class', () => {

@@ -1,8 +1,18 @@
 import { NextRequest, NextResponse } from 'next/server';
-const entries=new Set(['/pan','/lexis','/ocr','/chess','/markdown','/physic','/physic/stats','/physic/paper','/physic/wrong']);
-export function proxy(req:NextRequest){
- const url=new URL(req.url);
- if(entries.has(url.pathname)){url.pathname+='/'; const host=req.headers.get("host");if(host){url.port="";url.host=host;} if(req.headers.get("x-forwarded-proto")==="https")url.protocol="https:";return NextResponse.redirect(url);}
- return NextResponse.next();
+
+const entries = new Set(['/pan', '/lexis', '/ocr', '/chess', '/markdown', '/physic', '/physic/stats', '/physic/paper', '/physic/wrong']);
+
+export function proxy(request: NextRequest) {
+  const url = request.nextUrl;
+  if (!entries.has(url.pathname)) return NextResponse.next();
+
+  // A path-relative redirect preserves query parameters without reflecting an untrusted Host header.
+  return new NextResponse(null, {
+    status: 308,
+    headers: { Location: `${url.pathname}/${url.search}` },
+  });
 }
-export const config={matcher:['/pan','/lexis','/ocr','/chess','/markdown','/physic','/physic/stats','/physic/paper','/physic/wrong']};
+
+export const config = {
+  matcher: ['/pan', '/lexis', '/ocr', '/chess', '/markdown', '/physic', '/physic/stats', '/physic/paper', '/physic/wrong'],
+};

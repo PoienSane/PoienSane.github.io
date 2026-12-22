@@ -169,6 +169,7 @@ export function Preview({
   );
 }
 export default function App() {
+  const [caps, setCaps] = useState(false);
   const [url, changeURL] = useState(cfg.SUPABASE_URL || ""),
     [publish, changeKey] = useState(cfg.SUPABASE_PUBLISHABLE_KEY || "");
   const [dark, theme] = useState(localStorage.theme === "dark"),
@@ -187,10 +188,11 @@ export default function App() {
     document.title = cfg.APP_NAME + " - 私人文件空间";
     const hide = () => setShow(false);
     window.addEventListener("blur", hide);
-    window.addEventListener("pageshow", (e) => {
+    const restore = (e:PageTransitionEvent) => {
       if (e.persisted) location.reload();
-    });
-    return () => window.removeEventListener("blur", hide);
+    };
+    window.addEventListener("pageshow",restore);
+    return () => {window.removeEventListener("blur", hide);window.removeEventListener("pageshow",restore)};
   }, []);
   const logo = (
     <div className="brand">
@@ -241,6 +243,7 @@ export default function App() {
                   input.current?.focus();
                   return;
                 }
+                if(!navigator.onLine){ error("当前设备离线，请联网后重试");return; }
                 setBusy(true);
                 error("");
                 setShow(false);
@@ -258,12 +261,12 @@ export default function App() {
                 <LockKeyhole />
               </div>
               <h1>访问云盘</h1>
-              <p>输入管理员 / 访客 Key，或限时分享、访客上传 Key</p>
-              <label htmlFor="key">Access Key / Temporary Key</label>
+              <p>使用管理、访客或临时密钥进入文件空间</p>
+              <label htmlFor="key">访问密钥</label>
               <div className={"field " + (err ? "bad" : "")}>
                 <KeyRound />
                 <input
-                  id="key"
+                  id="key" onKeyUp={e=>setCaps(e.getModifierState("CapsLock"))} onBlur={()=>setCaps(false)}
                   ref={input}
                   type={show ? "text" : "password"}
                   placeholder="请输入访问密钥"
@@ -294,7 +297,7 @@ export default function App() {
                 </button>
               </div>
               <div className="error" role="alert">
-                {err}
+                {err || (caps ? "大写锁定已开启" : "")}
               </div>
               <button className="primary enter" disabled={busy}>
                 {busy ? (
