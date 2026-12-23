@@ -11,11 +11,16 @@ const out = path.resolve(outArg), target = path.resolve(targetArg);
 if (target === repo || target.startsWith(repo + path.sep)) throw Error('预览目标必须在仓库之外');
 if (target === out || target.startsWith(out + path.sep) || out.startsWith(target + path.sep)) throw Error('构建输出与目标不能重叠');
 if (fs.existsSync(target) && fs.readdirSync(target).length) throw Error('预览目标必须为空');
-for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html'), path.join(repo, 'apps/ocr/dist/index.html'), path.join(repo, 'lexis-product-engineering-plan/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/config.js')]) {
+for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'lake.jpg'), path.join(repo, 'review.txt'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html'), path.join(repo, 'apps/ocr/dist/index.html'), path.join(repo, 'lexis-product-engineering-plan/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/config.js')]) {
   if (!fs.existsSync(required)) throw Error(`缺少必需文件: ${required}`);
 }
+// /chess/ 发布的是仓库内的构建产物；源码改了却没重新生成时在此报错，避免线上悄悄停留在旧版。
+const builtChess = path.join(repo, 'apps/chess/dist/index.html');
+if (fs.existsSync(builtChess) && fs.readFileSync(builtChess, 'utf8') !== fs.readFileSync(path.join(repo, 'chess/index.html'), 'utf8')) {
+  throw Error('chess/ 与 apps/chess 源码构建结果不一致；请在 apps/chess 运行 npm run build:site 并提交 chess/');
+}
 fs.mkdirSync(target, {recursive:true});
-fs.copyFileSync(path.join(repo,'index.html'),path.join(target,'index.html'));
+for (const file of ['index.html','lake.jpg','review.txt']) fs.copyFileSync(path.join(repo,file),path.join(target,file));
 fs.cpSync(path.join(repo,'chess'),path.join(target,'chess'),{recursive:true});
 fs.cpSync(path.join(repo,'markdown'),path.join(target,'markdown'),{recursive:true});
 fs.cpSync(path.join(repo,'apps/ocr/dist'),path.join(target,'ocr'),{recursive:true});

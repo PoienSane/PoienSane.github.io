@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { CalendarClock, Check, Copy, FileUp, KeyRound, ShieldCheck } from "lucide-react";
-import { createUploadKey, errorText } from "./drive";
+import { createUploadKey, errorText, expiryText } from "./drive";
 
 export default function UploadKeyPanel() {
   const [hours, setHours] = useState(24);
@@ -67,7 +67,7 @@ export default function UploadKeyPanel() {
           <button className="secondary" onClick={() => void copy()}><Copy />复制 Key</button>
           <div className="upload-key-meta">
             <span>最多接收 {limit} 个文件</span>
-            <span>到期：{new Date(result.expires_at).toLocaleString()}</span>
+            <span>到期：{expiryText(result.expires_at)}</span>
           </div>
           <button className="upload-key-again" onClick={() => { setResult(undefined); setMessage(""); }}>创建另一把 Key</button>
         </div>

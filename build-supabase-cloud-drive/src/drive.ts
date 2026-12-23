@@ -64,6 +64,15 @@ export type Item = {
   note: string;
   locked: boolean;
 };
+/** 失效时间带上时区，避免跨时区接收者误读。 */
+export const expiryText = (at: string) =>
+  new Date(at).toLocaleString("zh-CN", {
+    dateStyle: "medium",
+    timeStyle: "short",
+  }) +
+  `（${new Intl.DateTimeFormat("zh-CN", { timeZoneName: "short" })
+    .formatToParts(new Date(at))
+    .find((p) => p.type === "timeZoneName")?.value}）`;
 export const uid = () => crypto.randomUUID();
 export function node(name: string, parent: string | null, folder = true): Item {
   return {
