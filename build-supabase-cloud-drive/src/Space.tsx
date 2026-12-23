@@ -113,6 +113,26 @@ const valid = (s: string) =>
   s.length <= 240 &&
   !/[\\/:*?"<>|\x00-\x1f]/.test(s) &&
   ![".", ".."].includes(s.trim());
+type ConflictChoice = "keep" | "skip" | "replace" | null;
+/** 上传路径对应的现有同名文件；中间文件夹不存在时不会冲突。 */
+function sameNameFile(f: File, base: string | null, rows: Item[]) {
+  const parts = (f.webkitRelativePath || f.name).split("/").slice(0, -1);
+  let p = base;
+  for (const n of parts) {
+    const d = rows.find(
+      (x) => x.folder && !x.deleted && x.parent === p && x.name === n,
+    );
+    if (!d) return;
+    p = d.id;
+  }
+  return rows.find(
+    (x) =>
+      !x.folder &&
+      !x.deleted &&
+      x.parent === p &&
+      x.name.toLowerCase() === f.name.toLowerCase(),
+  );
+}
 function unique(name: string, p: string | null, rows: Item[], ignore?: string) {
   let n = name,
     i = 1;
@@ -238,7 +258,11 @@ export default function Space({
     [tasks, J] = useState<Record<string, string>>({}),
     [context, K] = useState([0, 0]),
     [history, Z] = useState<string[]>(() => loadHistory(admin)),
-    [pending, busy] = useState(false);
+    [pending, busy] = useState(false),
+    [conflict, askConflict] = useState<{
+      names: string[];
+      done: (choice: ConflictChoice) => void;
+    } | null>(null);
   const file = useRef<HTMLInputElement>(null),
     dir = useRef<HTMLInputElement>(null),
     search = useRef<HTMLInputElement>(null),
@@ -466,6 +490,28 @@ export default function Space({
     if (!admin || !files.length) return;
     if (running.current) return say("请等待当前上传完成");
     running.current = true;
+    const existing = new Map<File, Item>();
+    if (!replace)
+      for (const f of files) {
+        const found = sameNameFile(f, folder, rows);
+        if (found) existing.set(f, found);
+      }
+    if (existing.size) {
+      const choice = await new Promise<ConflictChoice>((done) =>
+        askConflict({
+          names: [...existing.keys()].map((f) => f.webkitRelativePath || f.name),
+          done,
+        }),
+      );
+      askConflict(null);
+      if (choice === "skip") files = files.filter((f) => !existing.has(f));
+      if (choice !== "replace") existing.clear();
+      if (!choice || !files.length) {
+        running.current = false;
+        say(choice ? "同名文件已全部跳过" : "已取消上传");
+        return;
+      }
+    }
     held.current = false;
     stopped.current = false;
     pause(false);
@@ -498,16 +544,46 @@ export default function Space({
           }
           if (!valid(f.name)) throw Error("文件名包含非法字符");
           task("校验中");
-          const x = await put(
+          // 锁定文件不可替换，仍按“保留两份”处理。
+          const found = existing.get(f);
+          const old = found && !found.locked ? found : undefined;
+          let x = await put(
             f,
-            replace || node(unique(f.name, p, items), p, false),
+            replace || {
+              ...node(unique(f.name, p, items), p, false),
+              ...(old && { star: old.star, note: old.note, hidden: old.hidden }),
+            },
             items,
             (n) => task(n + "%"),
           );
-          task(items.some((y) => y.hash === x.hash) ? "秒传完成" : "已完成");
+          let status = items.some((y) => y.hash === x.hash)
+            ? "秒传完成"
+            : "已完成";
+          let gone: Item | undefined;
+          if (old) {
+            // 同目录不允许重名，所以先以副本名写入，成功后再一次性换名：
+            // 旧文件进回收站，新文件接管原名。换名失败时两份都保留。
+            const trashed = { ...old, deleted: Date.now() };
+            const renamed = { ...x, name: old.name };
+            try {
+              await save([trashed, renamed]);
+              x = renamed;
+              gone = trashed;
+              const i = items.findIndex((y) => y.id === trashed.id);
+              if (i >= 0) items[i] = trashed;
+              status = "已替换，旧文件在回收站";
+            } catch {
+              status = "替换未完成，已保留两份";
+            }
+          }
           items.push(x);
           done++;
-          set((old) => [...old.filter((y) => y.id !== x.id), x]);
+          const changed = gone ? [gone, x] : [x];
+          set((prev) => [
+            ...prev.filter((y) => !changed.some((z) => z.id === y.id)),
+            ...changed,
+          ]);
+          task(status);
         } catch (e: unknown) {
           retry.current[name] = f;
           task("失败：" + errorText(e, "上传失败，请检查连接后重试"));
@@ -1729,6 +1805,32 @@ export default function Space({
               {toast}
             </p>
           )}
+        </Modal>
+      )}
+      {conflict && (
+        <Modal title="已有同名文件" close={() => conflict.done(null)}>
+          <div className="prose">
+            <p>
+              当前位置已有 {conflict.names.length} 个同名文件：
+              {conflict.names.slice(0, 5).join("、")}
+              {conflict.names.length > 5 ? " 等" : ""}
+            </p>
+            <p>选择会应用于本次全部同名文件。替换时，旧文件会在新文件上传成功后移入回收站。</p>
+            <div className="flex flex-wrap gap-2 mt-5 justify-end">
+              <button className="secondary" onClick={() => conflict.done(null)}>
+                取消上传
+              </button>
+              <button className="secondary" onClick={() => conflict.done("skip")}>
+                跳过
+              </button>
+              <button className="secondary" onClick={() => conflict.done("replace")}>
+                替换
+              </button>
+              <button className="primary" onClick={() => conflict.done("keep")}>
+                保留两份
+              </button>
+            </div>
+          </div>
         </Modal>
       )}
       {toast && !modal && (

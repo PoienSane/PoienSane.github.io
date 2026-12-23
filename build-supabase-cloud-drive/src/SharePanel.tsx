@@ -7,7 +7,7 @@ import {
   KeyRound,
   ShieldCheck,
 } from "lucide-react";
-import { createShare, errorText } from "./drive";
+import { createShare, errorText, expiryText } from "./drive";
 export default function SharePanel({ ids }: { ids: string[] }) {
   const [hours, setHours] = useState(24);
   const [limit, setLimit] = useState(5);
@@ -118,7 +118,7 @@ export default function SharePanel({ ids }: { ids: string[] }) {
           <div className="share-result-meta">
             <span>可下载 {limit} 次</span>
             <span>
-              失效时间：{new Date(result.expires_at).toLocaleString()}
+              失效时间：{expiryText(result.expires_at)}
             </span>
           </div>
           <p>

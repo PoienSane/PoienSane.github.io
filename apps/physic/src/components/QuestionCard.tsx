@@ -242,11 +242,32 @@ export default function QuestionCard({ q, focused, revealed, onToggle, onTag, on
   );
 }
 
-function ReportIssue({id}:{id:string}){
- const [issue,change]=useState('单元或标签有误'),[message,set]=useState(''),[busy,wait]=useState(false)
- async function submit(){wait(true);set('正在提交…');try{
- const res=await fetch('/api/reports',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:id,issue})});
- if(!res.ok)throw Error();const result=await res.json();if(!result.ok)throw Error();set(result.created?'已加入复核队列':'此问题已在复核队列中');
- }catch{set('提交失败，请稍后重试')}finally{wait(false)}}
- return <div className="flex gap-2 flex-wrap items-center mt-2"><select disabled={busy} aria-label="待复核问题" value={issue} onChange={e=>{change(e.target.value);set('')}}>{['难度偏高','难度偏低','单元或标签有误','题干或配图异常','答案有误'].map(x=><option key={x}>{x}</option>)}</select><button className="btn sm" type="button" disabled={busy} onClick={submit}>反馈问题</button><span role="status">{message}</span></div>
+const REPORT_TYPES = ["难度偏高", "难度偏低", "单元或标签有误", "题干或配图异常", "答案有误"];
+
+// 站点是纯静态托管，没有接收反馈的服务端：带题号打开预填的 GitHub Issue，由用户确认后提交。
+function ReportIssue({ id }: { id: string }) {
+  const [issue, setIssue] = useState(REPORT_TYPES[2]);
+  const [message, setMessage] = useState("");
+  const query = new URLSearchParams({
+    title: `[题库反馈] ${issue} · ${id}`,
+    body: `题号：${id}\n问题类型：${issue}\n\n补充说明（可选）：\n`,
+  });
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(id);
+      setMessage("题号已复制");
+    } catch {
+      setMessage(`复制失败，请手动记录：${id}`);
+    }
+  }
+  return (
+    <div className="mt-2 flex flex-wrap items-center gap-2">
+      <select aria-label="待复核问题" value={issue} onChange={(e) => setIssue(e.target.value)}>
+        {REPORT_TYPES.map((x) => <option key={x}>{x}</option>)}
+      </select>
+      <a className="btn sm" href={`https://github.com/PoienSane/PoienSane.github.io/issues/new?${query}`} target="_blank" rel="noopener noreferrer">在 GitHub 反馈 ↗</a>
+      <button className="btn sm" type="button" onClick={copy}>复制题号</button>
+      <span role="status">{message}</span>
+    </div>
+  );
 }
