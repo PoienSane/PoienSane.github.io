@@ -1,0 +1,287 @@
+"use client";
+import { createClient, type Session, type SupabaseClient } from "@supabase/supabase-js";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { compare, saved, sets, watchlist, type Watch } from "./user";
+import { settings, store, toast } from "./util";
+
+// publishable key 可以公开；写权限由 RLS 控制。环境变量可覆盖。
+export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://uvtjqjupolxopneaeftd.supabase.co";
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_mLD2VlvRwavz_ti5yEXCyA_pIcN5ZyP";
+
+let client: SupabaseClient | null = null;
+export function sb(): SupabaseClient {
+  if (!client) {
+    client = createClient(SUPABASE_URL, KEY, { auth: { flowType: "pkce" } });
+    client.auth.onAuthStateChange((_e, s) => {
+      const fresh = !session && s;
+      session = s;
+      if (!s) syncing = false;
+      als.forEach((l) => l());
+      if (fresh) setTimeout(() => void pull(), 0); // 避免在回调内直接调用 supabase
+    });
+  }
+  return client;
+}
+
+// ---------- 通用异步数据 hook，带内存缓存 ----------
+const memo = new Map<string, unknown>();
+export function useAsync<T>(key: string | null, fn: () => Promise<T>) {
+  const [s, set] = useState<{ key: string | null; data?: T; loading: boolean }>(() => ({ key, data: key ? (memo.get(key) as T) : undefined, loading: true }));
+  useEffect(() => {
+    let live = true;
+    if (!key) {
+      set({ key, loading: false });
+      return;
+    }
+    if (memo.has(key)) {
+      set({ key, data: memo.get(key) as T, loading: false });
+      return;
+    }
+    set({ key, loading: true });
+    fn()
+      .then((d) => {
+        if (d != null) memo.set(key, d);
+        if (live) set({ key, data: d, loading: false });
+      })
+      .catch(() => live && set({ key, loading: false }));
+    return () => {
+      live = false;
+    };
+  }, [key]);
+  return s.key === key ? s : { key, data: undefined, loading: true };
+}
+export const clearCache = () => memo.clear();
+
+// ---------- 数据库状态 ----------
+export interface DbStatus {
+  state: "ready" | "missing" | "offline";
+  db_mb?: number;
+  tracked?: number;
+  first_sample?: string;
+  jobs?: { job: string; ran_at: string; ok: boolean; rows: number }[];
+}
+export async function dbStatus(): Promise<DbStatus> {
+  const { data, error } = await sb().rpc("pp_status");
+  if (!error) return { state: "ready", ...(data as object) };
+  return { state: error.code === "PGRST202" || error.code === "42883" ? "missing" : "offline" };
+}
+export async function recentRuns() {
+  const { data } = await sb().from("pp_runs").select("job,ran_at,ok,rows,error").order("ran_at", { ascending: false }).limit(120);
+  return (data ?? []) as { job: string; ran_at: string; ok: boolean; rows: number; error: string | null }[];
+}
+
+export async function live<T>(appid: number, kind: string): Promise<T | null> {
+  const { data, error } = await sb().rpc("pp_live", { p_appid: appid, p_kind: kind });
+  return error ? null : (data as T);
+}
+
+const sec = (s: string) => Math.floor(new Date(s).getTime() / 1000);
+
+export async function appHistory(appid: number) {
+  const since = new Date(Date.now() - 30 * 86400000).toISOString();
+  const [raw, daily, price, review, hours] = await Promise.all([
+    sb().from("pp_player_counts").select("ts,players").eq("appid", appid).gte("ts", since).order("ts", { ascending: false }).limit(1000),
+    sb().from("pp_player_daily").select("day,avg_players,peak").eq("appid", appid).order("day", { ascending: false }).limit(1000),
+    sb().from("pp_price_history").select("ts,price,original,discount").eq("appid", appid).order("ts").limit(500),
+    sb().from("pp_review_daily").select("day,total,pct,cn_pct").eq("appid", appid).order("day").limit(400),
+    sb().rpc("pp_weekhour", { p_appid: appid }),
+  ]);
+  return {
+    players: (raw.data ?? []).map((r) => [sec(r.ts), r.players] as [number, number]).reverse(),
+    daily: (daily.data ?? []).map((r) => [sec(r.day), r.avg_players, r.peak] as [number, number, number]).reverse(),
+    price: (price.data ?? []).map((r) => [sec(r.ts), r.price, r.discount] as [number, number, number]),
+    review: (review.data ?? []).map((r) => [sec(r.day), r.pct, r.total, r.cn_pct] as [number, number, number, number]),
+    weekhour: (hours.data ?? []) as { dow: number; hour: number; players: number }[],
+  };
+}
+
+export async function siteHistory() {
+  const [recent, long] = await Promise.all([
+    sb().from("pp_site_stats").select("ts,online,ingame").order("ts", { ascending: false }).limit(1000),
+    // pp_site_daily 由 03 号 SQL 创建；未执行时返回错误，忽略即可
+    sb().from("pp_site_daily").select("day,online_peak").order("day").limit(1000),
+  ]);
+  const rows = (recent.data ?? []).map((r) => [sec(r.ts), r.online, r.ingame] as [number, number, number]).reverse();
+  return {
+    online: rows.map((r) => [r[0], r[1]] as [number, number]),
+    ingame: rows.map((r) => [r[0], r[2]] as [number, number]),
+    daily: ((long.data ?? []) as { day: string; online_peak: number }[]).map((r) => [sec(r.day), r.online_peak] as [number, number]),
+  };
+}
+
+// ---------- 云端增量：在线异动 / 价格变化 / 评测增长 ----------
+export interface Mover {
+  id: number;
+  now: number;
+  base: number;
+  peak: number;
+  delta: number;
+  ratio: number;
+  series: [number, number][];
+}
+export async function movers(hours: number): Promise<{ list: Mover[]; from: number; to: number; samples: number }> {
+  const since = new Date(Date.now() - hours * 3600000).toISOString();
+  const rows: { appid: number; ts: string; players: number }[] = [];
+  for (let page = 0; page < 20; page++) {
+    const { data, error } = await sb()
+      .from("pp_player_counts")
+      .select("appid,ts,players")
+      .gte("ts", since)
+      .order("ts", { ascending: false })
+      .order("appid")
+      .range(page * 1000, page * 1000 + 999);
+    if (error) throw error;
+    rows.push(...data);
+    if (data.length < 1000) break;
+  }
+  const map = new Map<number, [number, number][]>();
+  let from = Infinity, to = 0;
+  for (let i = rows.length - 1; i >= 0; i--) {
+    const r = rows[i];
+    const t = sec(r.ts);
+    from = Math.min(from, t);
+    to = Math.max(to, t);
+    let a = map.get(r.appid);
+    if (!a) map.set(r.appid, (a = []));
+    a.push([t, r.players]);
+  }
+  const list: Mover[] = [];
+  for (const [id, series] of map) {
+    if (series.length < 2) continue;
+    const base = series[0][1], now = series[series.length - 1][1];
+    list.push({ id, now, base, peak: Math.max(...series.map((p) => p[1])), delta: now - base, ratio: base > 0 ? (now - base) / base : 0, series });
+  }
+  return { list, from: from === Infinity ? 0 : from, to, samples: rows.length };
+}
+
+export async function priceMoves() {
+  const { data, error } = await sb().from("pp_price_history").select("appid,ts,price,original,discount").order("ts", { ascending: false }).limit(1000);
+  if (error) throw error;
+  const by = new Map<number, typeof data>();
+  data.forEach((r) => by.set(r.appid, [...(by.get(r.appid) ?? []), r]));
+  return [...by.entries()]
+    .filter(([, l]) => l.length > 1)
+    .map(([id, l]) => ({ id, ts: sec(l[0].ts), now: l[0].price as number, prev: l[1].price as number, discount: l[0].discount as number }));
+}
+
+export async function reviewMoves() {
+  const since = new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10);
+  const { data, error } = await sb().from("pp_review_daily").select("appid,day,total,pct").gte("day", since).order("day").limit(1000);
+  if (error) throw error;
+  const by = new Map<number, typeof data>();
+  data.forEach((r) => by.set(r.appid, [...(by.get(r.appid) ?? []), r]));
+  return [...by.entries()]
+    .filter(([, l]) => l.length > 1)
+    .map(([id, l]) => ({ id, days: l.length, added: l[l.length - 1].total - l[0].total, pct: l[l.length - 1].pct as number, dp: l[l.length - 1].pct - l[0].pct }))
+    .sort((a, b) => b.added - a.added);
+}
+
+// ---------- 意见反馈（需要 03 号 SQL） ----------
+export async function sendFeedback(kind: string, message: string, page: string) {
+  const { error } = await sb().from("pp_feedback").insert({ kind, message, page });
+  return error;
+}
+
+// ---------- 登录与云同步 ----------
+let session: Session | null = null;
+const als = new Set<() => void>();
+const subAuth = (l: () => void) => {
+  sb();
+  als.add(l);
+  return () => void als.delete(l);
+};
+export const useSession = () => useSyncExternalStore(subAuth, () => session, () => null);
+export const syncState = store<{ at: number; error: string }>(null, { at: 0, error: "" });
+
+let syncing = false;
+let synced: number[] = [];
+let timer: ReturnType<typeof setTimeout> | undefined;
+
+async function pull() {
+  const [w, p] = await Promise.all([
+    sb().from("pp_watchlist").select("appid,target_price,created_at"),
+    sb().from("pp_prefs").select("data").maybeSingle(),
+  ]);
+  if (w.error) {
+    syncState.set({ at: 0, error: w.error.message });
+    return toast("云端同步失败，请检查数据库脚本是否已执行");
+  }
+  const prefs = (p.data?.data ?? {}) as {
+    notes?: Record<string, Pick<Watch, "status" | "note">>;
+    saved?: { name: string; hash: string }[];
+    sets?: { name: string; ids: number[] }[];
+    compare?: number[];
+  };
+  const map = new Map<number, Watch>(watchlist.get().map((x) => [x.id, x]));
+  for (const r of w.data) {
+    const local = map.get(r.appid);
+    map.set(r.appid, {
+      ...local,
+      id: r.appid,
+      target: r.target_price ?? local?.target,
+      at: Date.parse(r.created_at),
+      price: local?.price ?? -1,
+      status: local?.status ?? prefs.notes?.[r.appid]?.status,
+      note: local?.note ?? prefs.notes?.[r.appid]?.note,
+    });
+  }
+  synced = w.data.map((r) => r.appid);
+  const uniq = <T,>(list: T[], key: (x: T) => string) => [...new Map(list.map((x) => [key(x), x])).values()];
+  saved.set(uniq([...(prefs.saved ?? []), ...saved.get()], (x) => x.name));
+  sets.set(uniq([...(prefs.sets ?? []), ...sets.get()], (x) => x.name));
+  if (!compare.get().length && prefs.compare) compare.set(prefs.compare);
+  syncing = true;
+  watchlist.set([...map.values()]);
+}
+
+async function push() {
+  if (!session || !syncing) return;
+  const list = watchlist.get();
+  const ids = new Set(list.map((w) => w.id));
+  const gone = synced.filter((id) => !ids.has(id));
+  synced = [...ids];
+  const uid = session.user.id;
+  const errors: string[] = [];
+  if (gone.length) {
+    const { error } = await sb().from("pp_watchlist").delete().in("appid", gone);
+    if (error) errors.push(error.message);
+  }
+  if (list.length) {
+    const { error } = await sb().from("pp_watchlist").upsert(list.map((w) => ({ user_id: uid, appid: w.id, target_price: w.target ?? null })), { onConflict: "user_id,appid" });
+    if (error) errors.push(error.message);
+  }
+  const notes = Object.fromEntries(list.filter((w) => w.status || w.note).map((w) => [w.id, { status: w.status, note: w.note }]));
+  const { error } = await sb()
+    .from("pp_prefs")
+    .upsert({ user_id: uid, data: { notes, saved: saved.get(), sets: sets.get(), compare: compare.get(), theme: settings.get().theme }, updated_at: new Date().toISOString() });
+  if (error) errors.push(error.message);
+  syncState.set({ at: Math.floor(Date.now() / 1000), error: errors[0] ?? "" });
+}
+const schedule = () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => void push(), 800);
+};
+watchlist.subscribe(schedule);
+saved.subscribe(schedule);
+sets.subscribe(schedule);
+compare.subscribe(schedule);
+
+export async function wipeCloud() {
+  if (!session) return;
+  syncing = false;
+  await Promise.all([sb().from("pp_watchlist").delete().eq("user_id", session.user.id), sb().from("pp_prefs").delete().eq("user_id", session.user.id)]);
+  synced = [];
+}
+
+const redirectTo = () => location.origin + location.pathname;
+export const signInGitHub = () => sb().auth.signInWithOAuth({ provider: "github", options: { redirectTo: redirectTo() } });
+export const signInEmail = (email: string) => sb().auth.signInWithOtp({ email, options: { emailRedirectTo: redirectTo() } });
+export const signOut = () => sb().auth.signOut();
+export async function githubEnabled() {
+  try {
+    const r = await fetch(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: KEY } });
+    return !!(await r.json())?.external?.github;
+  } catch {
+    return false;
+  }
+}
