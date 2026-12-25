@@ -1,7 +1,7 @@
 // PlayPulse 数据构建：从 Steam 公开接口抓取全量游戏目录（无需任何 Key），输出静态分片。
 // 用法：node collector/build-data.mjs            （全量）
 //       LIMIT=3000 node collector/build-data.mjs （快速试跑）
-import { mkdir, writeFile, rm, rename } from "node:fs/promises";
+import { mkdir, writeFile, readFile, rm, rename } from "node:fs/promises";
 
 const OUT = "public/data.tmp";
 const FINAL = "public/data";
@@ -317,6 +317,13 @@ await writeFile(
     rows: core.filter((r) => seedIds.has(r[0])),
   }),
 );
+// 上一次的增量文件由 collector/diff.mjs 生成，采集本身不产出；换目录前先保住它，
+// 否则单独跑一次采集会把已经在站点上的动态数据删掉。
+try {
+  await writeFile(`${OUT}/changes.json`, await readFile(`${FINAL}/changes.json`));
+} catch {
+  /* 没有旧文件就不管 */
+}
 await rm(FINAL, { recursive: true, force: true });
 await rename(OUT, FINAL);
 console.log(`完成：${byPop.length} 款，core ${core.length}，分片 ${shards.length}，用时 ${Math.round((Date.now() - t0) / 1000)}s`);
