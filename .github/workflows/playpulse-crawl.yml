@@ -1,0 +1,48 @@
+name: PlayPulse data refresh
+# 重新采集 Steam 全库数据并提交回当前分支；与本文件在 main 上时，每周一自动运行一次。
+# 提交后触发 Deploy static site 发布新数据（GITHUB_TOKEN 的 push 不自动触发其他工作流，故显式 dispatch）。
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: playpulse-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 采集 Steam 全库（目录 + 在线 + 详情）
+        working-directory: steam-game-database-roadmap
+        run: node collector/build-data.mjs
+        timeout-minutes: 40
+      - name: 提交新数据
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add steam-game-database-roadmap/public steam-game-database-roadmap/src/data/seed.json
+          if git diff --cached --quiet; then
+            echo "数据无变化，跳过提交"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Refresh PlayPulse Steam data"
+          git push origin "HEAD:${{ github.ref_name }}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: 触发站点重新部署（仅 main）
+        if: steps.commit.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "Deploy static site" --ref main

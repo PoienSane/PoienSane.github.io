@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "collect": "node collector/build-data.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

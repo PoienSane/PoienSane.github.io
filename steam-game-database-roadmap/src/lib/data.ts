@@ -9,6 +9,7 @@ export interface Game {
 }
 export interface Meta {
   updatedAt: number; total: number; onSale: number; free: number; cn: number; coreCount: number; shards: number[];
+  details?: number; richDetails?: number;
   tags: Record<string, string>;
   concurrent: [number, number, number][];
   mostPlayed: [number, number, number, number][];
@@ -118,6 +119,60 @@ export function loadAll(): Promise<void> {
 
 export const loadStaticDetail = (id: number) => json<Detail>(`d/${id}.json`).catch(() => null);
 
+// ---------- 实时详情兜底：静态文件里没有的游戏，打开详情时直接向 Steam 商店接口取 ----------
+// 商店接口公开可跨域读取；任一项失败都不影响其余项，整体失败时返回 null，由页面降级显示。
+async function fetchJSON(url: string): Promise<any> {
+  try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; }
+}
+// 与详情页 LANG 数组一一对应的语言名（Steam 商店页 supported_languages 里的英文名）
+const LANG_BY_NAME: Record<string, number> = {
+  English: 0, German: 1, French: 2, Italian: 3, Korean: 4, "Spanish - Spain": 5, "Simplified Chinese": 6, "Traditional Chinese": 7,
+  Russian: 8, Thai: 9, Japanese: 10, Portuguese: 11, Polish: 12, Danish: 13, Dutch: 14, Finnish: 15, Norwegian: 16, Swedish: 17,
+  Hungarian: 18, Czech: 19, Romanian: 20, Turkish: 21, "Portuguese - Brazil": 22, Bulgarian: 23, Greek: 24, Arabic: 25,
+  Ukrainian: 26, "Spanish - Latin America": 27, Vietnamese: 28, Indonesian: 29,
+};
+export async function loadLiveDetail(id: number): Promise<Detail | null> {
+  const [app, hist, news, ach] = await Promise.all([
+    fetchJSON(`https://store.steampowered.com/api/appdetails?appids=${id}&cc=cn&l=schinese`),
+    fetchJSON(`https://store.steampowered.com/appreviewhistogram/${id}?l=schinese`),
+    fetchJSON(`https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${id}&count=12&maxlength=180&feeds=steam_community_announcements`),
+    fetchJSON(`https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=${id}`),
+  ]);
+  const d = app?.[String(id)]?.data;
+  const rollups: [number, number, number][] = (hist?.results?.rollups || []).map((r: any) => [r.date, r.recommendations_up, r.recommendations_down]);
+  const newsList: [number, string, string][] = (news?.appnews?.newsitems || []).map((n: any) => [n.date, n.title, n.url]);
+  const achList: number[] = (ach?.achievementpercentages?.achievements || []).map((a: any) => Math.round(Number(a.percent) * 10) / 10);
+  if (!d) return rollups.length || newsList.length ? { desc: "", dev: [], pub: [], shots: [], langs: [], hero: "", hist: rollups, news: newsList, ach: achList } : null;
+  const langs: Detail["langs"] = [];
+  for (const part of String(d.supported_languages || "").split(",")) {
+    const idx = LANG_BY_NAME[part.replace(/<[^>]*>/g, "").trim()];
+    if (idx === undefined || langs.some((x) => x[0] === idx)) continue;
+    langs.push([idx, 1, part.includes("<b>*</b>") ? 1 : 0, 0]); // 商店页带 * 表示完整配音；字幕信息接口不提供，记 0
+  }
+  const marker = "/store_item_assets/";
+  const shots = ((d.screenshots || []) as any[]).map((s) => {
+    const full = s?.path_full as string | undefined;
+    if (!full) return "";
+    const at = full.indexOf(marker);
+    return at >= 0 ? full.slice(at + marker.length) : full;
+  }).filter(Boolean).slice(0, 8);
+  return {
+    desc: d.short_description || "",
+    dev: Array.isArray(d.developers) ? d.developers.map(String) : [],
+    pub: Array.isArray(d.publishers) ? d.publishers.map(String) : [],
+    shots,
+    langs,
+    hero: typeof d.assets?.library_hero === "string" ? d.assets.library_hero : "",
+    hist: rollups,
+    news: newsList,
+    ach: achList,
+  };
+}
+export async function loadLivePlayers(id: number): Promise<{ players: number; ts: number } | null> {
+  const j = await fetchJSON(`https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=${id}`);
+  return j?.response?.result === 1 ? { players: j.response.player_count, ts: Math.floor(Date.now() / 1000) } : null;
+}
+
 /** 去掉尚未结束的最后一个月，避免曲线末端假性下跌 */
 export function completeHist(h: [number, number, number][] = []) {
   if (h.length < 3) return h;
@@ -130,13 +185,17 @@ const CDN = ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps
 export const asset = (id: number, file: string) => `${CDN[0]}/${id}/${file}`;
 export function imageChain(g: Pick<Game, "id" | "header">, kind: "wide" | "portrait" | "hero" = "wide") {
   const dir = g.header?.includes("/") ? g.header.split("/")[0] + "/" : "";
-  const list: string[] = [];
-  if (kind === "portrait") list.push(asset(g.id, "library_600x900.jpg"));
-  if (kind === "hero") list.push(asset(g.id, "library_hero.jpg"));
-  if (g.header) list.push(asset(g.id, g.header));
-  list.push(asset(g.id, "header.jpg"), `${CDN[1]}/${g.id}/header.jpg`, asset(g.id, `${dir}capsule_231x87.jpg`), asset(g.id, "capsule_231x87.jpg"));
+  const files: string[] = [];
+  if (kind === "portrait") files.push("library_600x900.jpg");
+  if (kind === "hero") files.push("library_hero.jpg");
+  if (g.header) files.push(g.header);
+  // 616x353 主图分辨率高于 460 的 header，优先于普通 header.jpg；两家 CDN 依次回退
+  files.push("capsule_616x353.jpg", "header.jpg", `${dir}capsule_231x87.jpg`, "capsule_231x87.jpg");
+  const list = CDN.flatMap((base) => files.map((f) => `${base}/${g.id}/${f}`));
   return [...new Set(list)];
 }
+/** 截图地址：静态数据里是相对路径，实时接口给的是完整 URL，两种都接受 */
+export const shotUrl = (s: string) => (s.startsWith("http") ? s : `https://shared.akamai.steamstatic.com/store_item_assets/${s}`);
 export const iconUrl = (g: Game) => (g.icon ? `https://shared.akamai.steamstatic.com/community_assets/images/apps/${g.id}/${g.icon}.jpg` : "");
 
 // ---------- 搜索（支持拼音首字母） ----------

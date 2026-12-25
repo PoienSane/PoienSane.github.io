@@ -15,6 +15,7 @@
 | `/ocr` | 墨识：浏览器本地 OCR、校对与文档导出 | `apps/ocr/`（源码与构建配置；Pages 工作流发布到 `ocr/`） |
 | `/lexis` | Lexis：雅思高阶 6000 词 + 2400 短语间隔重复学习 | `lexis-product-engineering-plan/`（源码；Pages 工作流发布到 `lexis/`） |
 | `/pan` | 私人云盘：Supabase 私有文件空间、访客只读与加密保险箱 | `build-supabase-cloud-drive/`（源码；Pages 工作流发布到 `pan/`） |
+| `/playpulse` | PlayPulse：Steam 全库游戏数据（在线、折扣、好评、对比与洞察） | `steam-game-database-roadmap/`（源码与静态数据；Pages 工作流发布到 `playpulse/`） |
 
 需要构建的站点（如 `/physic`）源码放在 `apps/<名字>`，构建产物同步到根目录同名文件夹；纯静态站点直接新建同名文件夹并放入 `index.html`。上线后，在根 `index.html` 里复制一个 `<article>`：`data-id` 与目录同名，`data-key` 是额外搜索词。首页的收藏、最近使用和外观偏好只保存在当前浏览器。
 
@@ -90,6 +91,20 @@ npm run build
 ```
 
 Pages 工作流将构建产物自动发布到 `/pan/`，并在打包阶段校验生产配置启用了云端专用模式。
+
+### /playpulse
+
+PlayPulse 是 Steam 游戏数据站：收录全库游戏的在线人数、国区价格与折扣、全球及中文区好评、Steam Deck 状态与语言支持，并提供实时在线/周榜/飙升/新游等榜单、筛选与对比、发售日历和市场洞察。数据由 `steam-game-database-roadmap/collector/build-data.mjs` 从 Steam 公开接口采集（无需密钥）：目录约 18.5 万款，在线人数覆盖热门与评测靠前的约 8000 款，详情（简介、截图、开发商、语言、评价历史、公告、成就）覆盖约 4000 款；其余游戏打开详情时会实时向 Steam 商店接口取简介与截图，失败则降级显示目录信息。游戏图片走 Steam CDN 多级回退链（本地化头图、616 头图、头图、双 CDN），加载失败显示占位，不影响列表。
+
+```bash
+cd steam-game-database-roadmap
+npm ci
+npm run typecheck
+npm run collect   # 重新采集全库数据（输出到 public/data/，约数分钟）
+npm run build
+```
+
+数据刷新：Actions 页可手动运行 **PlayPulse data refresh**，也会每周一自动运行并把新数据提交回 `main`、重新部署。实时历史曲线与登录同步等可选功能见站内“部署与设置”页（需在 Supabase 执行 `supabase/sql/` 里的 SQL；不执行也能正常浏览全部目录数据）。
 
 墨序是一款运行在浏览器中的算法学习与写作工具。你可以用 Markdown 整理题解，在 C++ 工作台编写代码、管理样例和进行对拍，也可以通过函数画板、几何工具和文件比较辅助分析。
 

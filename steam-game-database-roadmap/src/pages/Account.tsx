@@ -123,7 +123,7 @@ export function Status() {
       </Section>
       <Section title="数据口径" icon={<ILibrary />}>
         <ul className="list-disc space-y-1 pl-5 text-mute">
-          <li>目录、价格、评测来自 Steam 商店接口（国区、简体中文；国区未发售的游戏由美区目录补齐，不显示价格），过滤了纯成人内容。部署后每 6 小时自动重新采集。</li>
+          <li>目录、价格、评测来自 Steam 商店接口（国区、简体中文；国区未发售的游戏由美区与日本区目录补齐，不显示价格），过滤了纯成人内容。每周一自动重新采集，也可在仓库 Actions 手动运行 PlayPulse data refresh。</li>
           <li>修正好评率为 Wilson 95% 置信下界。入手分 = 口碑 60% + 折扣力度 25% + 价格门槛 15%。</li>
           <li>价格位置 =（当前价 − 记录最低）÷（记录最高 − 记录最低），记录不足 30 天不下结论。</li>
           <li>在线与价格历史从数据库开始采集那天累积，不使用任何模拟数据。评价历史来自 Steam 官方直方图。</li>
@@ -161,11 +161,11 @@ export function Setup() {
         </div>
       </Section>
       <Section title="第 2 步：发布到 GitHub Pages">
-        <ol className="list-decimal space-y-1 pl-5 text-mute"><li>新建公开仓库，把项目全部文件推到 main 分支。</li><li>仓库 Settings → Pages → Source 选择 GitHub Actions。</li><li>Actions 页运行 “Deploy PlayPulse”。之后每 6 小时自动刷新全库数据。</li></ol>
+        <ol className="list-decimal space-y-1 pl-5 text-mute"><li>本站已集成在 PoienSane.github.io 的 /playpulse/ 下，随主站提交到 main 后自动发布。</li><li>仓库 Settings → Pages → Source 选择 GitHub Actions（已选择则无需再动）。</li><li>需要刷新数据时，在 Actions 页手动运行 “PlayPulse data refresh”；每周一也会自动运行，并把新数据提交回 main。</li></ol>
       </Section>
       <Section title="第 3 步（可选）：登录功能">
         <ol className="list-decimal space-y-1 pl-5 text-mute">
-          <li>Supabase → Authentication → URL Configuration：Site URL 与 Redirect URLs 填你的 Pages 地址。</li>
+          <li>Supabase → Authentication → URL Configuration：Site URL 与 Redirect URLs 填本站地址（https://poiensane.github.io/playpulse/）。</li>
           <li>邮箱链接登录默认可用。GitHub 登录需在 GitHub 创建 OAuth App，回调地址 https://uvtjqjupolxopneaeftd.supabase.co/auth/v1/callback，再把 Client ID 与 Secret 填到 Supabase → Providers → GitHub。</li>
         </ol>
       </Section>

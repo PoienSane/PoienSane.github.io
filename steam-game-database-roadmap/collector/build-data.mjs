@@ -6,10 +6,12 @@ import { mkdir, writeFile, rm, rename } from "node:fs/promises";
 const OUT = "public/data.tmp";
 const FINAL = "public/data";
 const LIMIT = Number(process.env.LIMIT || 0);
-const CORE_SIZE = 8000;
+const CORE_SIZE = 15000;
 const SHARD_SIZE = 25000;
-const DETAIL_COUNT = Number(process.env.DETAILS || 600);
-const PLAYER_COUNT = Number(process.env.PLAYERS || 3000);
+// 详情覆盖：标准档（简介/截图/语言，批量接口）约 DETAIL_COUNT 款；精细档（评价历史/公告/成就，逐款接口）约 RICH_COUNT 款。
+const DETAIL_COUNT = Number(process.env.DETAILS || 4000);
+const RICH_COUNT = Number(process.env.RICH_DETAILS || 900);
+const PLAYER_COUNT = Number(process.env.PLAYERS || 8000);
 const API = "https://api.steampowered.com";
 const STORE = "https://store.steampowered.com";
 const ctx = { language: "schinese", country_code: "CN" };
@@ -123,18 +125,23 @@ async function catalog() {
     if (++done % 25 === 0) console.log(`  ${done}/${starts.length + 1} 页，${rows.size} 款`);
   });
   if (failed > starts.length * 0.05) throw new Error("失败页过多，保留旧数据");
-  // 第二遍用美区目录补齐国区未发售的游戏（价格记为不可购买）
-  const before = rows.size;
-  const us = await query(0, "US");
-  const usTotal = LIMIT ? Math.min(LIMIT, us.metadata.total_matching_records) : us.metadata.total_matching_records;
-  const addUS = (r) => r.store_items?.forEach((s) => { if (!rows.has(s.appid)) addRestricted(rows, s); });
-  addUS(us);
-  const usStarts = [];
-  for (let s = 1000; s < usTotal; s += 1000) usStarts.push(s);
-  await pool(usStarts, 5, async (s) => {
-    try { addUS(await query(s, "US")); } catch (e) { console.warn("美区分页失败", s, e.message); }
-  });
-  console.log("国区未发售补充", rows.size - before);
+  // 再用美区、日本区目录补齐国区未发售的游戏（价格记为不可购买）：Steam 商店按地区上架，
+  // 只采国区会漏掉在美/日上架但国区不可见的游戏。补充只新增表中没有的 AppID，单区失败不影响主目录。
+  for (const cc of ["US", "JP"]) {
+    const before = rows.size;
+    try {
+      const firstCC = await query(0, cc);
+      const ccTotal = LIMIT ? Math.min(LIMIT, firstCC.metadata.total_matching_records) : firstCC.metadata.total_matching_records;
+      const addCC = (r) => r.store_items?.forEach((s) => { if (!rows.has(s.appid)) addRestricted(rows, s); });
+      addCC(firstCC);
+      const ccStarts = [];
+      for (let s = 1000; s < ccTotal; s += 1000) ccStarts.push(s);
+      await pool(ccStarts, 5, async (s) => {
+        try { addCC(await query(s, cc)); } catch (e) { console.warn(`${cc} 分页失败`, s, e.message); }
+      });
+      console.log(`${cc} 目录补充`, rows.size - before);
+    } catch (e) { console.warn(`${cc} 目录补充失败（跳过）`, e.message); }
+  }
   return rows;
 }
 
@@ -197,35 +204,53 @@ try {
   site = { online: num(now.users_online), ingame: num(now.users_ingame), series: hist[0].data.map(([t, v]) => [Math.floor(t / 1000), v]) };
 } catch (e) { console.warn("全站在线获取失败", e.message); }
 
-// 热门游戏详情（简介、截图、评价历史、新闻、成就）
-const detailIds = [...new Set([...chartIds, ...byPop.slice(0, DETAIL_COUNT).map((r) => r[0])])].filter((id) => rows.has(id));
+// 游戏详情分两档：
+//  - 标准档（DETAIL_COUNT 款 + 近 90 天新作 + 榜单）：简介、截图、开发商、语言、主图，走批量 GetItems（80 款/请求），覆盖广；
+//  - 精细档（RICH_COUNT 款：榜单 + 评测靠前的游戏）：额外抓评价历史、官方公告、成就达成率——这三项是逐款请求，只给头部游戏做。
+// 其余游戏打开详情时由前端实时向 Steam 商店接口获取（src/lib/data.ts 的 loadLiveDetail）。
+const todayDay = Math.floor(Date.now() / 86400000);
+const recentIds = byPop.filter((r) => r[2] > todayDay - 90 && r[2] <= todayDay && r[4] >= 20).slice(0, 800).map((r) => r[0]);
+const detailIds = [...new Set([...chartIds, ...byPop.slice(0, DETAIL_COUNT).map((r) => r[0]), ...recentIds])].filter((id) => rows.has(id));
+const richSet = new Set([...chartIds, ...byPop.slice(0, RICH_COUNT).map((r) => r[0])]);
+const richIds = detailIds.filter((id) => richSet.has(id));
 const info = new Map();
-for (const [ids, cc] of [...chunk(detailIds, 40).map((c) => [c, "CN"]), [null, "US"]]) {
-  const want = ids || detailIds.filter((id) => !info.get(id)?.basic_info);
-  if (!want.length) continue;
-  try {
-    const j = await getJSON(
-      `${API}/IStoreBrowseService/GetItems/v1/?input_json=${input({
-        ids: want.slice(0, 80).map((appid) => ({ appid })),
-        context: { ...ctx, country_code: cc },
-        data_request: { include_basic_info: true, include_screenshots: true, include_supported_languages: true, include_assets: true },
-      })}`,
-    );
-    j.response.store_items?.forEach((s) => info.set(s.appid, s));
-  } catch (e) { console.warn("详情批次失败", e.message); }
+const fetchInfo = async (ids, cc) => {
+  const j = await getJSON(
+    `${API}/IStoreBrowseService/GetItems/v1/?input_json=${input({
+      ids: ids.map((appid) => ({ appid })),
+      context: { ...ctx, country_code: cc },
+      data_request: { include_basic_info: true, include_screenshots: true, include_supported_languages: true, include_assets: true },
+    })}`,
+  );
+  j.response.store_items?.forEach((s) => info.set(s.appid, s));
+};
+await pool(chunk(detailIds, 80), 4, async (batch) => {
+  try { await fetchInfo(batch, "CN"); } catch (e) { console.warn("详情批次失败", e.message); }
+});
+const missingInfo = detailIds.filter((id) => !info.get(id)?.basic_info);
+if (missingInfo.length) {
+  await pool(chunk(missingInfo, 80), 4, async (batch) => {
+    try { await fetchInfo(batch, "US"); } catch (e) { console.warn("详情批次（美区补齐）失败", e.message); }
+  });
 }
+console.log(`详情基础信息 ${detailIds.filter((id) => info.get(id)?.basic_info).length}/${detailIds.length} 款（精细档 ${richIds.length} 款）`);
 const trends = {};
 let dn = 0;
 await pool(detailIds, 6, async (id) => {
   const s = info.get(id) || {};
-  const [hist, news, ach] = await Promise.all([
-    getJSON(`${STORE}/appreviewhistogram/${id}?l=schinese`, 3).catch(() => null),
-    getJSON(`${API}/ISteamNews/GetNewsForApp/v2/?appid=${id}&count=12&maxlength=180&feeds=steam_community_announcements`, 3).catch(() => null),
-    getJSON(`${API}/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=${id}`, 2).catch(() => null),
-  ]);
-  const rollups = (hist?.results?.rollups || []).map((r) => [r.date, r.recommendations_up, r.recommendations_down]);
-  trends[id] = rollups.slice(-13, -1).map((r) => r[1] + r[2]);
   const b = s.basic_info || {};
+  let rollups = [], newsItems = [], achList = [];
+  if (richSet.has(id)) {
+    const [hist, news, ach] = await Promise.all([
+      getJSON(`${STORE}/appreviewhistogram/${id}?l=schinese`, 3).catch(() => null),
+      getJSON(`${API}/ISteamNews/GetNewsForApp/v2/?appid=${id}&count=12&maxlength=180&feeds=steam_community_announcements`, 3).catch(() => null),
+      getJSON(`${API}/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=${id}`, 2).catch(() => null),
+    ]);
+    rollups = (hist?.results?.rollups || []).map((r) => [r.date, r.recommendations_up, r.recommendations_down]);
+    trends[id] = rollups.slice(-13, -1).map((r) => r[1] + r[2]);
+    newsItems = (news?.appnews?.newsitems || []).map((n) => [n.date, n.title, n.url]);
+    achList = (ach?.achievementpercentages?.achievements || []).map((a) => Math.round(Number(a.percent) * 10) / 10);
+  }
   await write(`d/${id}.json`, {
     desc: b.short_description || "",
     dev: (b.developers || []).map((x) => x.name),
@@ -234,12 +259,12 @@ await pool(detailIds, 6, async (id) => {
     langs: (s.supported_languages || []).filter((l) => l.elanguage >= 0).map((l) => [l.elanguage, l.supported ? 1 : 0, l.full_audio ? 1 : 0, l.subtitles ? 1 : 0]),
     hero: s.assets?.library_hero || "",
     hist: rollups,
-    news: (news?.appnews?.newsitems || []).map((n) => [n.date, n.title, n.url]),
-    ach: (ach?.achievementpercentages?.achievements || []).map((a) => Math.round(Number(a.percent) * 10) / 10),
+    news: newsItems,
+    ach: achList,
   });
-  if (++dn % 100 === 0) console.log("  详情", dn, "/", detailIds.length);
+  if (++dn % 200 === 0) console.log("  详情", dn, "/", detailIds.length);
 });
-
+console.log(`详情完成 ${detailIds.length} 款（精细 ${richIds.length} / 标准 ${detailIds.length - richIds.length}）`);
 // ---------- 输出 ----------
 const now = Math.floor(Date.now() / 1000);
 const today = Math.floor(now / 86400);
@@ -269,6 +294,8 @@ const meta = {
   free: byPop.filter((r) => r[10] & 32).length,
   cn: byPop.filter((r) => r[10] & 8).length,
   coreCount: core.length,
+  details: detailIds.length,
+  richDetails: richIds.length,
   shards: shards.map((s) => s.length),
   tags: Object.fromEntries(tagList.filter((t) => used.has(t.tagid)).map((t) => [t.tagid, t.name])),
   concurrent: conc.response.ranks.map((r) => [r.appid, r.concurrent_in_game, r.peak_in_game]),

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { cn } from "../utils/cn";
 import { ago, compare, dateOf, dateOfDay, num, settings, setQuery, toast, toggleCompare, toggleWatch, useRoute, watchlist, yuan } from "../lib/app";
-import { F, asset, completeHist, deckOf, imageChain, loadAll, loadStaticDetail, similar, useData, type Detail as D, type Game } from "../lib/data";
+import { F, asset, completeHist, deckOf, imageChain, loadAll, loadLiveDetail, loadLivePlayers, loadStaticDetail, shotUrl, similar, useData, type Detail as D, type Game } from "../lib/data";
 import { appHistory, live, useAsync } from "../lib/supabase";
 import { Bars, HBars, LineChart, WeekHour } from "../components/charts";
 import { Empty, GameCard, GameImage, Section, Skeleton, Stat, Tabs } from "../components/ui";
@@ -73,13 +73,27 @@ function Body({ g }: { g: Game }) {
   settings.use();
   const det = useAsync(`detail${g.id}`, async () => {
     const s = await loadStaticDetail(g.id);
-    if (s) return s;
+    if (s?.hist?.length) return s; // 精细档静态详情（评价历史齐全）直接用，不再多发请求
     const [item, hist, news, ach] = await Promise.all([live<D>(g.id, "item"), live<{ hist: D["hist"] }>(g.id, "histogram"), live<{ news: D["news"] }>(g.id, "news"), live<{ ach: number[] }>(g.id, "achievements")]);
-    if (!item && !hist) return null;
-    return { desc: "", dev: [], pub: [], shots: [], hero: "", langs: [], ...item, ...hist, ...news, ...ach } as D;
+    const base = (s ?? { desc: "", dev: [], pub: [], shots: [], hero: "", langs: [], ...item, ...hist, ...news, ...ach }) as D;
+    if ((base.desc || base.shots?.length) && base.hist?.length) return base;
+    // 静态文件 / 数据库都没有的字段（如长尾游戏的简介与截图），直接向 Steam 商店接口实时取
+    const liveD = await loadLiveDetail(g.id);
+    if (!liveD) return s || item || hist ? base : null;
+    return {
+      desc: base.desc || liveD.desc,
+      dev: base.dev?.length ? base.dev : liveD.dev,
+      pub: base.pub?.length ? base.pub : liveD.pub,
+      shots: base.shots?.length ? base.shots : liveD.shots,
+      langs: base.langs?.length ? base.langs : liveD.langs,
+      hero: base.hero || liveD.hero,
+      hist: base.hist?.length ? base.hist : liveD.hist,
+      news: base.news?.length ? base.news : liveD.news,
+      ach: base.ach?.length ? base.ach : liveD.ach,
+    };
   });
   const hist = useAsync(`hist${g.id}`, () => appHistory(g.id));
-  const now = useAsync(`now${g.id}`, () => live<{ players: number; ts: number }>(g.id, "players"));
+  const now = useAsync(`now${g.id}`, async () => (await live<{ players: number; ts: number }>(g.id, "players")) ?? (await loadLivePlayers(g.id)));
   const [shot, setShot] = useState<number | null>(null);
   const d = det.data;
   const h = hist.data;
@@ -105,7 +119,7 @@ function Body({ g }: { g: Game }) {
   const recentPct = recent[0] + recent[1] >= 10 ? Math.round((recent[0] / (recent[0] + recent[1])) * 100) : null;
   const markers = (d?.news ?? []).map((n) => [n[0], n[1]] as [number, string]);
   const sim = useMemo(() => similar(g, 8), [g.id, data.games.length]);
-  const hero = d?.hero ? asset(g.id, d.hero) : imageChain(g, "hero")[0];
+  const hero = d?.hero ? (d.hero.startsWith("http") ? d.hero : asset(g.id, d.hero)) : imageChain(g, "hero")[0];
   const names = g.tags.map((t) => [t, data.meta.tags[t]] as const).filter((x) => x[1]);
 
   return (
@@ -176,11 +190,11 @@ function Body({ g }: { g: Game }) {
         <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_340px]">
           <div className="min-w-0 space-y-4">
             <Section title="简介" icon={<IInfo />}>
-              {d?.desc ? <p className="whitespace-pre-line leading-7 text-mute">{d.desc}</p> : <p className="text-mute">该游戏的简介与截图需要实时查询，请执行 <a className="text-accent" href="#/setup">02_collector.sql</a> 后查看。</p>}
+              {d?.desc ? <p className="whitespace-pre-line leading-7 text-mute">{d.desc}</p> : <p className="text-mute">这次没能取到该游戏的简介与截图（Steam 接口暂时不可用时可刷新重试，或执行 <a className="text-accent" href="#/setup">02_collector.sql</a> 启用数据库实时查询）。其余内容可在 <a className="text-accent" href={`https://store.steampowered.com/app/${g.id}`} target="_blank" rel="noreferrer">Steam 商店页</a> 查看。</p>}
               {!!d?.shots.length && (
                 <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
                   {d.shots.slice(0, 8).map((s, i) => {
-                    const url = `https://shared.akamai.steamstatic.com/store_item_assets/${s}`;
+                    const url = shotUrl(s);
                     return <button key={s} onClick={() => setShot(i)} aria-label={`截图 ${i + 1}`}><img src={url.replace(".jpg", ".600x338.jpg")} onError={(e) => (e.currentTarget.src.includes(".600x338") ? (e.currentTarget.src = url) : null)} loading="lazy" alt="" className="aspect-video w-full rounded-lg object-cover hover:opacity-80" /></button>;
                   })}
                 </div>
@@ -272,7 +286,7 @@ function Body({ g }: { g: Game }) {
           </Section>
         </div>
       )}
-      {shot !== null && d && <Lightbox shots={d.shots.slice(0, 8).map((s) => `https://shared.akamai.steamstatic.com/store_item_assets/${s}`)} start={shot} close={() => setShot(null)} />}
+      {shot !== null && d && <Lightbox shots={d.shots.slice(0, 8).map(shotUrl)} start={shot} close={() => setShot(null)} />}
     </>
   );
 }

@@ -86,6 +86,22 @@ export default function Home() {
 
   return (
     <>
+      <div className="card relative overflow-hidden">
+        <div className="absolute inset-0 hidden grid-cols-3 sm:grid" aria-hidden>
+          {d.online.slice(0, 3).map((r) => <GameImage key={r.g.id} g={r.g} className="h-full w-full !rounded-none" />)}
+        </div>
+        <div className="absolute inset-0" style={{ background: "linear-gradient(90deg, var(--surface) 20%, color-mix(in srgb, var(--surface) 84%, transparent) 55%, color-mix(in srgb, var(--surface) 38%, transparent))" }} aria-hidden />
+        <div className="relative max-w-xl p-5 sm:p-7">
+          <span className="chip !h-6 bg-surface/70">Steam 全库 · {num(meta.total)} 款{meta.details ? ` · ${num(meta.details)} 款含详情与截图` : ""}</span>
+          <h1 className="mt-3 text-2xl font-semibold leading-snug sm:text-3xl">下一款想玩的游戏，在这里找</h1>
+          <p className="mt-2 leading-6 text-mute">实时在线、折扣好评与中文支持一张表看全：{num(meta.onSale)} 款正在打折，{num(meta.cn)} 款支持简体中文。</p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <a className="btn btn-primary" href="#/library">浏览全库</a>
+            <a className="btn bg-surface/80" href="#/deals"><ITag size={16} />今日折扣</a>
+            <a className="btn bg-surface/80" href="#/rank"><IFlame size={16} />热门榜单</a>
+          </div>
+        </div>
+      </div>
       <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_340px]">
         <Section title="Steam 全站在线人数" icon={<IPeople />} info="数据来自 Steam 官方统计，近 48 小时为官方曲线；接入 Supabase 后会持续累积更长历史。"
           extra={<span className="text-2xl font-semibold">{num(series.at(-1)?.[1] ?? meta.site.online)}</span>}>
