@@ -8,15 +8,23 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// https://vite.dev/config/
+// 发布在站点根目录的 /playpulse/ 子路径下，相对基准保证入口与 data/ 分片在任何挂载点都能加载
 export default defineConfig({
-  // 发布在站点根目录的 /playpulse/ 子路径下，相对基准保证入口与 data/ 分片在任何挂载点都能加载
   base: "./",
-  server: { host: "0.0.0.0", allowedHosts: [".e2b.app", "localhost"] },
+  server: { host: "0.0.0.0", allowedHosts: [".e2b.app", ".e2b.dev", "localhost", "127.0.0.1"] },
+  preview: { host: "0.0.0.0", allowedHosts: [".e2b.app", ".e2b.dev", "localhost", "127.0.0.1"] },
   plugins: [react(), tailwindcss(), viteSingleFile()],
+  define: {
+    __BUILD__: JSON.stringify(new Date().toISOString().slice(0, 10)),
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
     },
+  },
+  build: {
+    target: "es2020",
+    cssCodeSplit: false,
+    chunkSizeWarningLimit: 1600,
   },
 });

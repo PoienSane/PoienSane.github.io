@@ -1,15 +1,31 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>PlayPulse · Steam 游戏数据站</title>
-    <meta name="description" content="收录 18 万+ Steam 游戏：在线人数、折扣、好评、对比与推荐。" />
+    <meta name="description" content="收录 18 万+ Steam 游戏：在线人数、折扣、好评、增量动态、对比、收藏与降价提醒。" />
+    <meta name="theme-color" content="#0d0e12" />
     <meta property="og:title" content="PlayPulse · Steam 游戏数据站" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234c8dff' stroke-width='2.5'%3E%3Cpath d='M2 12h4l3-8 6 16 3-8h4'/%3E%3C/svg%3E" />
+    <meta property="og:description" content="实时在线、折扣好评、中文支持与增量动态，一张表看全。" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234a54d8'/%3E%3Cpath d='M6 17h5l3-8 5 15 3-7h4' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <script>
+      // 首帧前套用主题，避免白屏闪烁
+      try {
+        var s = JSON.parse(localStorage.getItem("pp.settings") || "{}");
+        var dark = s.theme === "dark" || (s.theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        var e = document.documentElement;
+        e.classList.toggle("dark", dark);
+        e.dataset.accent = s.accent || "indigo";
+        e.dataset.motion = s.motion === false ? "off" : "on";
+        e.dataset.density = s.density || "compact";
+      } catch (_) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>PlayPulse 需要启用 JavaScript 才能读取 Steam 数据。</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
