@@ -181,21 +181,31 @@ export function completeHist(h: [number, number, number][] = []) {
 }
 
 // ---------- 图片 ----------
-const CDN = ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps", "https://cdn.cloudflare.steamstatic.com/steam/apps"];
-export const asset = (id: number, file: string) => `${CDN[0]}/${id}/${file}`;
+const CDN = [
+  (id: number) => `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}`,
+  // Mirror used by the planning/demo app; it serves the same Steam asset paths from a separate edge network.
+  (id: number) => `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}`,
+  (id: number) => `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}`,
+];
+export const asset = (id: number, file: string) => `${CDN[0](id)}/${file}`;
 export function imageChain(g: Pick<Game, "id" | "header">, kind: "wide" | "portrait" | "hero" = "wide") {
   const dir = g.header?.includes("/") ? g.header.split("/")[0] + "/" : "";
   const files: string[] = [];
   if (kind === "portrait") files.push("library_600x900.jpg");
   if (kind === "hero") files.push("library_hero.jpg");
   if (g.header) files.push(g.header);
-  // 616x353 主图分辨率高于 460 的 header，优先于普通 header.jpg；两家 CDN 依次回退
+  // Preserve game-specific localized/alternate artwork first, then try standard Steam capsule assets.
   files.push("capsule_616x353.jpg", "header.jpg", `${dir}capsule_231x87.jpg`, "capsule_231x87.jpg");
-  const list = CDN.flatMap((base) => files.map((f) => `${base}/${g.id}/${f}`));
-  return [...new Set(list)];
+  // Interleave mirrors per candidate: a blocked/broken primary URL immediately tries the same asset
+  // on Fastly and Cloudflare before silently settling for a generic image.
+  return [...new Set(files.flatMap((file) => CDN.map((base) => `${base(g.id)}/${file}`)))];
 }
-/** 截图地址：静态数据里是相对路径，实时接口给的是完整 URL，两种都接受 */
+/** Screenshots can be direct Steam URLs or store_item_assets-relative paths. */
 export const shotUrl = (s: string) => (s.startsWith("http") ? s : `https://shared.akamai.steamstatic.com/store_item_assets/${s}`);
+export const shotChain = (s: string) => {
+  if (s.startsWith("http")) return [...new Set([s, s.replace("shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com")])];
+  return ["shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com"].map((host) => `https://${host}/store_item_assets/${s}`);
+};
 export const iconUrl = (g: Game) => (g.icon ? `https://shared.akamai.steamstatic.com/community_assets/images/apps/${g.id}/${g.icon}.jpg` : "");
 
 // ---------- 搜索（支持拼音首字母） ----------

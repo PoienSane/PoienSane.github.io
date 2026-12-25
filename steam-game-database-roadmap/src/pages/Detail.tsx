@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { cn } from "../utils/cn";
 import { ago, compare, dateOf, dateOfDay, num, settings, setQuery, toast, toggleCompare, toggleWatch, useRoute, watchlist, yuan } from "../lib/app";
-import { F, asset, completeHist, deckOf, imageChain, loadAll, loadLiveDetail, loadLivePlayers, loadStaticDetail, shotUrl, similar, useData, type Detail as D, type Game } from "../lib/data";
+import { F, asset, completeHist, deckOf, imageChain, loadAll, loadLiveDetail, loadLivePlayers, loadStaticDetail, shotChain, similar, useData, type Detail as D, type Game } from "../lib/data";
 import { appHistory, live, useAsync } from "../lib/supabase";
 import { Bars, HBars, LineChart, WeekHour } from "../components/charts";
 import { Empty, GameCard, GameImage, Section, Skeleton, Stat, Tabs } from "../components/ui";
@@ -12,6 +12,15 @@ const LANG = ["英语", "德语", "法语", "意大利语", "韩语", "西班牙
 const DECK = ["未知", "不支持", "可运行", "已验证"];
 const REGIONS: [string, string, string][] = [["cn", "中国", "CNY"], ["hk", "中国香港", "HKD"], ["us", "美国", "USD"], ["jp", "日本", "JPY"], ["kr", "韩国", "KRW"], ["gb", "英国", "GBP"], ["de", "欧元区", "EUR"], ["ru", "俄罗斯", "RUB"], ["in", "印度", "INR"], ["br", "巴西", "BRL"]];
 type Tab = "overview" | "players" | "price" | "reviews" | "news";
+
+function ShotImage({ path, alt }: { path: string; alt: string }) {
+  const urls = useMemo(() => shotChain(path).flatMap((url) => url.includes(".jpg") ? [url.replace(/\\.jpg(?=[?#]|$)/, ".600x338.jpg"), url] : [url]), [path]);
+  const [index, setIndex] = useState(0);
+  useEffect(() => setIndex(0), [urls]);
+  return index < urls.length
+    ? <img src={urls[index]} onError={() => setIndex((i) => i + 1)} loading="lazy" alt={alt} className="aspect-video w-full rounded-lg bg-raise object-cover hover:opacity-80" />
+    : <div className="grid aspect-video place-items-center rounded-lg bg-raise px-2 text-center text-xs text-faint">截图暂不可用</div>;
+}
 
 function Regions({ g }: { g: Game }) {
   const r = useAsync(`regions${g.id}`, async () => {
@@ -33,8 +42,10 @@ function Regions({ g }: { g: Game }) {
   );
 }
 
-function Lightbox({ shots, start, close }: { shots: string[]; start: number; close: () => void }) {
+function Lightbox({ shots, start, close }: { shots: string[][]; start: number; close: () => void }) {
   const [i, setI] = useState(start);
+  const [mirror, setMirror] = useState(0);
+  useEffect(() => setMirror(0), [i]);
   const move = (d: number) => setI((x) => (x + d + shots.length) % shots.length);
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if (e.key === "Escape") close(); if (e.key === "ArrowLeft") move(-1); if (e.key === "ArrowRight") move(1); };
@@ -44,7 +55,7 @@ function Lightbox({ shots, start, close }: { shots: string[]; start: number; clo
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center gap-2 bg-black/90 p-4" onClick={close}>
       <button className="icon-btn !text-white" aria-label="上一张" onClick={(e) => { e.stopPropagation(); move(-1); }}><ILeft /></button>
-      <img src={shots[i]} alt="" className="max-h-full min-w-0 max-w-full rounded-lg" onClick={(e) => e.stopPropagation()} />
+      {mirror < (shots[i]?.length ?? 0) ? <img src={shots[i][mirror]} alt="" className="max-h-full min-w-0 max-w-full rounded-lg" onError={() => setMirror((n) => n + 1)} onClick={(e) => e.stopPropagation()} /> : <div className="rounded-lg bg-neutral-900 px-8 py-12 text-sm text-white/70">截图暂不可用</div>}
       <button className="icon-btn !text-white" aria-label="下一张" onClick={(e) => { e.stopPropagation(); move(1); }}><IRight /></button>
       <button className="icon-btn !absolute right-3 top-3 !text-white" aria-label="关闭"><IClose /></button>
     </div>
@@ -194,8 +205,7 @@ function Body({ g }: { g: Game }) {
               {!!d?.shots.length && (
                 <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
                   {d.shots.slice(0, 8).map((s, i) => {
-                    const url = shotUrl(s);
-                    return <button key={s} onClick={() => setShot(i)} aria-label={`截图 ${i + 1}`}><img src={url.replace(".jpg", ".600x338.jpg")} onError={(e) => (e.currentTarget.src.includes(".600x338") ? (e.currentTarget.src = url) : null)} loading="lazy" alt="" className="aspect-video w-full rounded-lg object-cover hover:opacity-80" /></button>;
+                    return <button key={s} onClick={() => setShot(i)} aria-label={`截图 ${i + 1}`}><ShotImage path={s} alt={`${g.name} 截图 ${i + 1}`} /></button>;
                   })}
                 </div>
               )}
@@ -286,7 +296,7 @@ function Body({ g }: { g: Game }) {
           </Section>
         </div>
       )}
-      {shot !== null && d && <Lightbox shots={d.shots.slice(0, 8).map(shotUrl)} start={shot} close={() => setShot(null)} />}
+      {shot !== null && d && <Lightbox shots={d.shots.slice(0, 8).map(shotChain)} start={shot} close={() => setShot(null)} />}
     </>
   );
 }

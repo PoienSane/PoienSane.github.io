@@ -5,9 +5,9 @@ import { F, completeHist, loadAll, loadStaticDetail, today, useData, type Game }
 import { live, useAsync } from "../lib/supabase";
 import { FilterBar, GameList, applyFilters, sortGames, useFilters, type SortKey } from "../components/list";
 import { Bars, CalendarHeat, COLORS, HBars, LineChart, Radar, Scatter } from "../components/charts";
-import { Empty, GameImage, Price, Rating, Section, Tabs } from "../components/ui";
+import { Empty, GameCard, GameImage, Price, Rating, Section, Tabs } from "../components/ui";
 import { Preview, ShareButton } from "../components/Layout";
-import { ICalendar, IClose, IDice, IDownload, IInsight, IScatter, ITable, IThumb, IFlame, ICompare, ISpark } from "../components/icons";
+import { ICalendar, IClose, IDice, IDownload, IInsight, IScatter, ITable, IThumb, IFlame, ICompare, ISpark, IGrid } from "../components/icons";
 
 export function Discover() {
   const data = useData();
@@ -17,15 +17,29 @@ export function Discover() {
   const sort = (route.q.get("sort") as SortKey) || "rank";
   const [preview, setPreview] = useState<Game | null>(null);
   const [brush, setBrush] = useState<number[]>([]);
+  const [limit, setLimit] = useState(48);
+  useEffect(() => setLimit(48), [route.q.toString()]);
   const list = useMemo(() => applyFilters(data.games.filter((g) => g.count >= 50), f).sort((a, b) => b.count - a.count), [data.version, route.q.toString()]);
+  const stats = useMemo(() => {
+    let rated = 0, total = 0, highlyRated = 0;
+    for (const game of list) if (game.pct >= 0) { rated++; total += game.pct; if (game.pct >= 90) highlyRated++; }
+    return { average: rated ? Math.round(total / rated) : 0, highlyRated };
+  }, [list]);
+  const sortedList = useMemo(() => sortGames(list, sort), [list, sort]);
   // 散点抽样：热门全取，长尾等距抽样
   const dots = useMemo(() => {
     const step = Math.max(1, Math.floor(list.length / 900));
-    return list.filter((_, i) => i < 150 || i % step === 0).map((g) => ({
-      id: g.id, x: Math.max(g.pct, 30), y: g.count,
-      r: g.players > 0 ? Math.max(3, Math.min(16, Math.log10(g.players + 1) ** 2 / 2)) : 3, color: g.pct >= 90 && g.count < 2000 ? "var(--c2)" : "var(--accent)",
-      label: `${g.name} · 好评 ${g.pct}% · ${num(g.count)} 评测${g.players >= 0 ? ` · 在线 ${num(g.players)}` : ""} · ${yuan(g.price)}`,
-    }));
+    return list.filter((_, i) => i < 150 || i % step === 0).map((g) => {
+      // Ratings are integer percentages in Steam's catalogue. Deterministic sub-point spread keeps
+      // equal scores from drawing a single opaque stripe without changing the displayed true rating.
+      const spread = ((((g.id * 2654435761) >>> 0) / 4294967295) - 0.5) * 1.6;
+      const plottedRate = Math.max(30, Math.min(99.9, g.pct + spread));
+      return {
+        id: g.id, x: plottedRate, y: g.count,
+        r: g.players > 0 ? Math.max(3, Math.min(16, Math.log10(g.players + 1) ** 2 / 2)) : 3, color: g.pct >= 90 && g.count < 2000 ? "var(--c2)" : "var(--accent)",
+        label: `${g.name} · 好评 ${g.pct}% · ${num(g.count)} 评测${g.players >= 0 ? ` · 在线 ${num(g.players)}` : ""} · ${yuan(g.price)}`,
+      };
+    });
   }, [list]);
   const dist = Array.from({ length: 10 }, (_, i) => {
     const lo = 50 + i * 5;
@@ -41,16 +55,36 @@ export function Discover() {
   const mine = saved.use();
   return (
     <>
-      <div className="flex flex-wrap items-end justify-between gap-2"><h1 className="text-xl font-semibold">发现</h1><span className="text-xs text-mute">纵轴为评测数，气泡越大当前在线越多；青绿色是高口碑的小众游戏。框选气泡可批量加入对比。</span></div>
+      <section className="relative isolate overflow-hidden rounded-2xl border border-line bg-surface p-5 sm:p-7">
+        <div aria-hidden className="pointer-events-none absolute -right-16 -top-24 -z-10 size-80 rounded-full bg-accent/15 blur-3xl" />
+        <div aria-hidden className="pointer-events-none absolute bottom-[-7rem] right-[22%] -z-10 size-64 rounded-full bg-c2/10 blur-3xl" />
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div className="max-w-2xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[.2em] text-accent">PLAYPULSE · DISCOVER</span>
+            <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">发现下一款，真正适合你的游戏</h1>
+            <p className="mt-2 max-w-xl text-sm leading-6 text-mute">从 Steam 全库里找高口碑、值得入手或正在升温的作品。分布图会轻微错开相同整数评分，悬停仍显示 Steam 原始好评率。</p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <button className="btn btn-primary" onClick={lucky}><IDice size={16} />给我一个惊喜</button>
+            <button className="btn" onClick={() => { const name = data.meta.tags[f.tag[0]] ?? `方案 ${mine.length + 1}`; saved.set([...mine, { name, hash: location.hash }]); toast("筛选方案已保存"); }}>保存筛选方案</button>
+          </div>
+        </div>
+        <div className="mt-5 grid grid-cols-2 gap-2 border-t border-line pt-4 sm:grid-cols-4">
+          {[["当前结果", list.length.toLocaleString()], ["平均好评", `${stats.average}%`], ["高口碑 90%+", stats.highlyRated.toLocaleString()], ["数据覆盖", data.loadingAll ? "全库载入中" : `${data.games.length.toLocaleString()} / ${data.meta.total.toLocaleString()}`]].map(([label, value]) => <div key={label}><div className="text-xs text-faint">{label}</div><div className="mt-1 text-lg font-semibold tabular-nums">{value}</div></div>)}
+        </div>
+      </section>
       <FilterBar showSearch showDisc />
-      <div className="flex flex-wrap gap-2">
-        <button className="btn btn-primary" onClick={lucky}><IDice size={16} />手气不错</button>
-        <button className="btn" onClick={() => { const name = data.meta.tags[f.tag[0]] ?? `方案 ${mine.length + 1}`; saved.set([...mine, { name, hash: location.hash }]); toast("筛选方案已保存"); }}>保存筛选方案</button>
+      <div className="flex flex-wrap items-center gap-2 rounded-xl border border-line bg-surface p-2">
+        <span className="mr-auto px-1 text-xs text-mute">{list.length.toLocaleString()} 款符合条件</span>
         {mine.map((s, i) => <span key={i} className="chip !h-[34px]"><a href={s.hash}>{s.name}</a><button aria-label="删除方案" onClick={() => saved.set(mine.filter((_, k) => k !== i))}><IClose size={12} /></button></span>)}
-        <div className="ml-auto flex gap-1">
-          <button className="chip" data-on={view === "chart"} onClick={() => setQuery({ view: null })}><IScatter size={14} />散点</button>
-          <button className="chip" data-on={view === "list"} onClick={() => setQuery({ view: "list" })}><ITable size={14} />列表</button>
-          <button className="chip" onClick={() => void loadAll()}>{data.loadingAll ? "载入中…" : "纳入全库"}</button>
+        <div className="flex flex-wrap gap-1">
+          <select className="field !h-[30px]" aria-label="游戏排序" value={sort} onChange={(e) => setQuery({ sort: e.target.value })}>
+            {[["rank", "默认排序"], ["value", "值得入手"], ["players", "当前在线"], ["count", "评测热度"], ["pct", "Wilson 好评"], ["price", "价格"], ["discount", "折扣"], ["date", "发售时间"]].map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+          </select>
+          <button className="chip" data-on={view === "chart"} onClick={() => setQuery({ view: null })}><IScatter size={14} />分布图</button>
+          <button className="chip" data-on={view === "grid"} onClick={() => setQuery({ view: "grid" })}><IGrid size={14} />游戏卡片</button>
+          <button className="chip" data-on={view === "list"} onClick={() => setQuery({ view: "list" })}><ITable size={14} />数据表</button>
+          <button className="chip" onClick={() => void loadAll()} disabled={data.loadingAll || data.games.length >= data.meta.total}>{data.loadingAll ? "载入中…" : data.games.length >= data.meta.total ? "已加载全库" : "载入全库"}</button>
         </div>
       </div>
       <Section title={`好评率分布 · ${list.length.toLocaleString()} 款`} icon={<IThumb />} info="点击柱子设置最低好评率"><Bars data={dist} height={56} /></Section>
@@ -66,7 +100,12 @@ export function Discover() {
             </div>
           )}
         </Section>
-      ) : <GameList games={sortGames(list, sort)} sort={sort} onSort={(k) => setQuery({ sort: k })} name="discover" onPreview={setPreview} />}
+      ) : view === "grid" ? (
+        <>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">{sortedList.slice(0, limit).map((g) => <GameCard key={g.id} g={g} sub={<span className="text-xs text-mute">潜力 {g.value} · {g.players > 0 ? `${num(g.players)} 在线` : `${num(g.count)} 条评测`}</span>} />)}</div>
+          {limit < list.length && <div className="text-center"><button className="btn" onClick={() => setLimit((n) => n + 48)}>再看 48 款</button></div>}
+        </>
+      ) : <GameList games={sortedList} sort={sort} onSort={(k) => setQuery({ sort: k })} name="discover" onPreview={setPreview} />}
       {preview && <Preview g={preview} close={() => setPreview(null)} />}
     </>
   );
