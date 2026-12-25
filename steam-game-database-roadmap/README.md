@@ -23,6 +23,7 @@ npm run build
 | `collector/build-data.mjs` | 抓全量目录（国区 + 美区/日本区补齐）、热门榜、全站在线、约 8000 款当前在线、约 4000 款详情（精细档约 900 款含评价历史/公告/成就），输出 `public/data/`（`DETAILS`/`RICH_DETAILS`/`PLAYERS`/`LIMIT` 环境变量可调） |
 | 仓库根 `.github/workflows/playpulse-crawl.yml` | 每周一（或手动）重新采集、提交数据回 main 并触发部署 |
 | 前端实时详情兜底 | 静态详情未覆盖的游戏，打开详情时直接向 Steam 商店接口取简介、截图、语言与评价历史 |
+| 游戏图片 | 目录 `core.json` 的 `header` 字段保存 Steam 资源路径；前端按游戏专属图、标准胶囊图的顺序，逐个尝试 Akamai、Fastly、Cloudflare 镜像。截图同样支持 CDN 回退。图片不存 Supabase 数据表，也不需要图片字段迁移。 |
 | `supabase/sql/02_collector.sql` | pg_cron 在数据库内采集历史（在线、价格、评测），`pp_live` 提供任意游戏实时查询 |
 
 ## 数据口径
