@@ -1,0 +1,30 @@
+name: Collect Steam data
+on:
+  schedule:
+    - cron: "7,37 * * * *" # 每 30 分钟：在线人数与价格
+    - cron: "17 19 * * *" # 每天北京时间 03:17：全量
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [full, live]
+        default: full
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: 检查密钥
+        run: test -n "$SUPABASE_SECRET_KEY" || { echo "请先添加仓库 Secret SUPABASE_SECRET_KEY"; exit 1; }
+      - run: node collector/collect.mjs ${{ github.event.inputs.mode || (github.event.schedule == '17 19 * * *' && 'full') || 'live' }}
