@@ -30,9 +30,35 @@ async function load(dir) {
 export async function diff(oldDir, newDir, outFile = `${newDir}/changes.json`) {
   const prev = await load(oldDir);
   const next = await load(newDir);
-  if (!prev || !next) {
-    console.warn("缺少可比较的旧数据，跳过增量生成");
+  if (!next) {
+    console.warn("本次数据缺失，无法生成增量");
     return null;
+  }
+  if (!prev) {
+    // 首次采集（或旧数据被清空）：仍写一份空增量，保证站点上 data/changes.json 始终存在，
+    // 只是各分类计数为 0，动态页会显示「暂无变化」。
+    const totals = (s, f) => {
+      let n = 0;
+      for (const r of s.rows.values()) if (f(r)) n++;
+      return n;
+    };
+    const out = {
+      from: next.meta.updatedAt,
+      to: next.meta.updatedAt,
+      counts: Object.fromEntries(["added", "priceDown", "priceUp", "saleStart", "saleEnd", "released", "playersUp", "playersDown", "reviewsUp", "ratingUp", "ratingDown"].map((k) => [k, 0])),
+      lists: Object.fromEntries(["added", "priceDown", "priceUp", "saleStart", "saleEnd", "released", "playersUp", "playersDown", "reviewsUp", "ratingUp", "ratingDown"].map((k) => [k, []])),
+      totals: {
+        total: [next.rows.size, next.rows.size],
+        onSale: [totals(next, (r) => r[7] > 0), totals(next, (r) => r[7] > 0)],
+        free: [totals(next, (r) => r[10] & F_FREE), totals(next, (r) => r[10] & F_FREE)],
+        cn: [totals(next, (r) => r[10] & F_CN), totals(next, (r) => r[10] & F_CN)],
+        online: [next.meta.site?.online || 0, next.meta.site?.online || 0],
+      },
+      runs: [{ at: next.meta.updatedAt, total: next.rows.size, added: 0, priceDown: 0, priceUp: 0, saleStart: 0, saleEnd: 0 }],
+    };
+    await writeFile(outFile, JSON.stringify(out));
+    console.log("没有旧数据，已写入空增量 changes.json");
+    return out;
   }
   const lists = Object.fromEntries(["added", "priceDown", "priceUp", "saleStart", "saleEnd", "released", "playersUp", "playersDown", "reviewsUp", "ratingUp", "ratingDown"].map((k) => [k, []]));
   const item = (r, a, b) => ({ i: r[0], n: r[1], h: r[11], p: r[5], d: r[7], pc: r[3], c: r[4], ...(a === undefined ? {} : { a, b }) });
