@@ -23,10 +23,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: 备份上一次数据（用于增量对比）
+        run: |
+          if [ -f steam-game-database-roadmap/public/data/meta.json ]; then
+            cp -r steam-game-database-roadmap/public/data "$RUNNER_TEMP/prev-data"
+            echo "previous=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "没有旧数据，跳过增量对比"
+          fi
+        id: prev
       - name: 采集 Steam 全库（目录 + 在线 + 详情）
         working-directory: steam-game-database-roadmap
         run: node collector/build-data.mjs
         timeout-minutes: 40
+      - name: 生成增量 changes.json
+        if: steps.prev.outputs.previous == 'true'
+        working-directory: steam-game-database-roadmap
+        run: node collector/diff.mjs "$RUNNER_TEMP/prev-data" public/data public/data/changes.json
       - name: 提交新数据
         id: commit
         run: |

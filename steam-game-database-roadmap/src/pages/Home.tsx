@@ -1,44 +1,156 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { go, num } from "../lib/app";
-import { useData, today, type Game } from "../lib/data";
-import { siteHistory, useAsync } from "../lib/supabase";
-import { CalendarHeat, LineChart, Spark, Treemap } from "../components/charts";
-import { Delta, GameCard, GameImage, Rating, Section, Stat } from "../components/ui";
-import { ICalendar, IFlame, ILeft, IPeople, IRight, ISpark, ITag, ITrend, IDiscover } from "../components/icons";
+import { ArrowRight, ChevronLeft, ChevronRight, Dices, Timer } from "lucide-react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { siteHistory, useAsync } from "../lib/cloud";
+import { F, isNew, loadChanges, useData, type Changes, type Game } from "../lib/data";
+import { recent } from "../lib/user";
+import { ago, cn, countdown, dateOfDay, go, num, signed, today, useNow } from "../lib/util";
+import { CalendarHeat, LineChart, Spark, Treemap, type Series } from "../components/charts";
+import { Actions, GameCard, GameImage, GameRow, Price, Rating } from "../components/games";
+import { Delta, Empty, Section, Seg, Stat } from "../components/ui";
 
-function MiniRank({ title, icon, rows, to }: { title: string; icon: React.ReactNode; to: string; rows: { g: Game; delta?: number | null; value: React.ReactNode }[] }) {
-  const { meta } = useData();
+const More = ({ to, label = "全部" }: { to: string; label?: string }) => (
+  <a href={`#${to}`} className="flex items-center gap-0.5 text-[11.5px] text-mute hover:text-accent">{label}<ArrowRight size={12} /></a>
+);
+
+function Hero({ list }: { list: { why: string; g: Game }[] }) {
+  const [i, setI] = useState(0);
+  const [hold, setHold] = useState(false);
+  useEffect(() => {
+    if (hold || list.length < 2) return;
+    const t = setInterval(() => setI((x) => (x + 1) % list.length), 6500);
+    return () => clearInterval(t);
+  }, [hold, list.length]);
+  const cur = list[i % Math.max(1, list.length)];
+  if (!cur) return null;
+  const g = cur.g;
   return (
-    <Section title={title} icon={icon} extra={<a href={`#${to}`} className="flex items-center text-xs text-mute hover:text-accent">完整榜单<IRight size={14} /></a>}>
-      <ol>
-        {rows.map((r, i) => (
-          <li key={r.g.id}>
-            <button className="flex w-full items-center gap-2 border-t border-line/70 py-1.5 text-left hover:bg-raise" onClick={() => go(`/game/${r.g.id}`)}>
-              <span className="w-5 shrink-0 text-center text-xs font-semibold text-faint">{i + 1}</span>
-              <GameImage g={r.g} className="h-8 w-16" />
-              <span className="min-w-0 flex-1 truncate" title={r.g.name}>{r.g.name}</span>
-              {r.delta !== undefined && <span className="w-9 text-right"><Delta v={r.delta} /></span>}
-              <span className="hidden 2xl:block"><Spark data={meta.trends[r.g.id]} w={56} h={22} /></span>
-              <span className="w-16 text-right text-xs font-semibold">{r.value}</span>
-            </button>
-          </li>
+    <div className="card relative overflow-hidden" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}>
+      <div className="grid md:grid-cols-[minmax(0,1fr)_300px] lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div key={g.id} className="rise flex min-w-0 flex-col justify-center gap-1.5 px-4 py-3.5 sm:px-5">
+          <div className="flex items-center gap-2"><span className="text-[11px] font-medium text-accent">今日推荐</span><span className="text-[11px] text-faint">{cur.why}</span></div>
+          <button className="line-clamp-2 text-left text-[21px] font-semibold leading-tight tracking-tight hover:text-accent sm:text-[24px]" onClick={() => go(`/game/${g.id}`)}>{g.name}</button>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px]">
+            <Rating pct={g.pct} count={g.count} />
+            <Price g={g} />
+            {g.players > 0 && <span className="text-mute">{num(g.players)} 人在玩</span>}
+            {g.discountEnd * 1000 > Date.now() && g.discount > 0 && <span className="text-mute">折扣 {dateOfDay(Math.floor(g.discountEnd / 86400))} 结束</span>}
+          </div>
+          <div className="mt-1 flex flex-wrap items-center gap-1.5">
+            <a className="btn btn-primary !h-8" href={`#/game/${g.id}`}>查看详情</a>
+            <a className="btn !h-8" href="#/discover"><Dices size={13} />帮我挑</a>
+            <Actions g={g} />
+            <div className="ml-1 flex items-center gap-1">
+              {list.map((x, k) => (
+                <button
+                  key={x.why}
+                  aria-label={`推荐 ${x.why}`}
+                  onClick={() => setI(k)}
+                  className={cn("h-1 rounded-full transition-all", k === i % list.length ? "w-5 bg-accent" : "w-2 bg-line-strong hover:bg-faint")}
+                />
+              ))}
+            </div>
+          </div>
+        </div>
+        <button className="relative order-first h-[128px] overflow-hidden md:order-last md:h-auto" onClick={() => go(`/game/${g.id}`)} aria-label={g.name}>
+          <GameImage key={g.id} g={g} kind="hero" rounded="rounded-none" className="fade-in absolute inset-0 h-full w-full" />
+          <span className="absolute inset-0 hidden bg-gradient-to-r from-[var(--surface)] via-transparent to-transparent md:block" />
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function ChangeStrip({ c }: { c: Changes }) {
+  const items: [string, number, string, string][] = [
+    ["新收录", c.counts.added, "added", "var(--c1)"],
+    ["降价", c.counts.priceDown, "priceDown", "var(--c2)"],
+    ["涨价", c.counts.priceUp, "priceUp", "var(--c4)"],
+    ["开始打折", c.counts.saleStart, "saleStart", "var(--c3)"],
+    ["折扣结束", c.counts.saleEnd, "saleEnd", "var(--c5)"],
+    ["新发售", c.counts.released, "released", "var(--c6)"],
+  ];
+  return (
+    <Section
+      title="本次爬取增量"
+      sub={`${ago(c.to)}更新 · 与 ${Math.max(1, Math.round((c.to - c.from) / 3600))} 小时前的快照比较`}
+      extra={<More to="/pulse" label="增量动态" />}
+      dense
+    >
+      <div className="grid grid-cols-3 gap-1.5 lg:grid-cols-6">
+        {items.map(([label, n, tab, color]) => (
+          <a key={tab} href={`#/pulse?tab=${tab}`} className="rounded-lg border border-line px-2 py-1.5 transition-colors hover:border-line-strong hover:bg-raise/60">
+            <div className="flex items-center gap-1 text-[10.5px] text-mute"><i className="h-1.5 w-1.5 rounded-full" style={{ background: color }} />{label}</div>
+            <div className="text-[17px] font-semibold leading-6 tracking-tight">{n.toLocaleString()}</div>
+          </a>
         ))}
-      </ol>
+      </div>
     </Section>
   );
+}
+
+function MiniRank({ title, to, rows, hint }: { title: string; to: string; rows: { g: Game; delta?: number | null; value: ReactNode }[]; hint?: string }) {
+  const trends = useData().meta.trends;
+  return (
+    <Section title={title} extra={<More to={to} />} dense info={hint}>
+      <div className="-mx-1">
+        {rows.length ? rows.map((r, i) => (
+          <GameRow
+            key={r.g.id}
+            g={r.g}
+            index={i}
+            right={
+              <span className="flex items-center gap-1.5">
+                {r.delta !== undefined && <span className="w-7 text-right"><Delta v={r.delta} /></span>}
+                <span className="hidden 2xl:inline"><Spark data={trends[r.g.id]} w={44} h={18} /></span>
+                <span className="inline-block w-14 text-right">{r.value}</span>
+              </span>
+            }
+          />
+        )) : <Empty compact title="暂无数据" />}
+      </div>
+    </Section>
+  );
+}
+
+function SaleCountdown({ end }: { end: number }) {
+  const now = useNow(1000);
+  return <span className="inline-flex items-center gap-1 font-medium text-gold"><Timer size={12} />{countdown(end - now / 1000)}</span>;
 }
 
 export default function Home() {
   const data = useData();
   const { meta, games, byId } = data;
   const hist = useAsync("site", siteHistory);
+  const changes = useAsync("changes", loadChanges);
   const scroller = useRef<HTMLDivElement>(null);
-  const [count, setCount] = useState<number | null>(null);
+  const [day, setDay] = useState<number | null>(null);
+  const [mode, setMode] = useState<"online" | "compare" | "long">("online");
+
   const series = useMemo(() => {
     const m = new Map<number, number>(meta.site.series);
-    hist.data?.forEach(([t, v]) => m.set(t, v));
+    hist.data?.online.forEach(([t, v]) => m.set(t, v));
     return [...m.entries()].sort((a, b) => a[0] - b[0]);
   }, [meta, hist.data]);
+
+  const chart = useMemo<Series[]>(() => {
+    if (mode === "compare") {
+      const last = series.at(-1)?.[0] ?? 0;
+      const cur = series.filter((p) => p[0] > last - 86400);
+      const prev = series.filter((p) => p[0] > last - 2 * 86400 && p[0] <= last - 86400).map((p) => [p[0] + 86400, p[1]] as [number, number]);
+      return [{ name: "最近 24 小时", data: cur }, { name: "前一天同期", data: prev, dashed: true, color: "var(--faint)" }];
+    }
+    if (mode === "long") {
+      const m = new Map<number, number>();
+      for (const [t, v] of series) {
+        const d = Math.floor(t / 86400) * 86400;
+        m.set(d, Math.max(m.get(d) || 0, v));
+      }
+      hist.data?.daily.forEach(([t, v]) => m.set(t, Math.max(m.get(t) || 0, v)));
+      return [{ name: "每日峰值", data: [...m].sort((a, b) => a[0] - b[0]) }];
+    }
+    const ingame = hist.data?.ingame ?? [];
+    return [{ name: "在线用户", data: series }, ...(ingame.length > 5 ? [{ name: "游戏中", data: ingame, color: "var(--c2)" }] : [])];
+  }, [series, mode, hist.data]);
 
   const d = useMemo(() => {
     const t = today();
@@ -46,124 +158,157 @@ export default function Home() {
     const rising = meta.mostPlayed
       .map(([id, rank, last]) => ({ g: byId.get(id)!, d: last > 0 ? last - rank : null, rank }))
       .filter((r) => r.g && (r.d === null || r.d > 0))
-      .sort((a, b) => (b.d ?? 999) - (a.d ?? 999)).slice(0, 8)
+      .sort((a, b) => (b.d ?? 999) - (a.d ?? 999))
+      .slice(0, 8)
       .map((r) => ({ g: r.g, delta: r.d, value: `第 ${r.rank}` }));
-    const fresh = games.filter((g) => g.day > t - 30 && g.day <= t && g.count >= 20).sort((a, b) => b.count - a.count);
-    const deals = games.filter((g) => g.discount >= 30 && g.count >= 1000 && g.pct >= 80).sort((a, b) => b.value + Math.log10(b.count) * 4 - a.value - Math.log10(a.count) * 4).slice(0, 18);
-    // 每天固定的一组推荐
+    const fresh = games.filter((g) => isNew(g) && g.count >= 20).sort((a, b) => b.count - a.count);
+    const deals = games
+      .filter((g) => g.discount >= 30 && g.count >= 1000 && g.pct >= 80)
+      .sort((a, b) => b.value + Math.log10(b.count) * 4 - a.value - Math.log10(a.count) * 4)
+      .slice(0, 18);
     const pick = (list: Game[]) => list[t % Math.max(1, Math.min(list.length, 40))];
     const picks = [
       { why: "高口碑冷门佳作", g: pick(games.filter((g) => g.pct >= 95 && g.count >= 300 && g.count <= 3000)) },
       { why: "本月新品口碑出众", g: pick(fresh.filter((g) => g.pct >= 90)) },
       { why: "半价以下且好评如潮", g: pick(games.filter((g) => g.discount >= 50 && g.pct >= 95 && g.count >= 2000)) },
-      { why: "免费也能玩得尽兴", g: pick(games.filter((g) => g.flags & 32 && g.pct >= 90 && g.count >= 5000)) },
+      { why: "免费也能玩得尽兴", g: pick(games.filter((g) => g.flags & F.free && g.pct >= 90 && g.count >= 5000)) },
     ].filter((p) => p.g);
-    const tagHeat = new Map<number, number>();
-    games.slice(0, 3000).forEach((g) => g.players > 0 && g.tags.slice(0, 3).forEach((tg) => tagHeat.set(tg, (tagHeat.get(tg) || 0) + g.players)));
-    const tags = [...tagHeat.entries()].sort((a, b) => b[1] - a[1]).slice(0, 16);
+    const heat = new Map<number, number>();
+    games.slice(0, 3000).forEach((g) => g.players > 0 && g.tags.slice(0, 3).forEach((tg) => heat.set(tg, (heat.get(tg) || 0) + g.players)));
+    const tags = [...heat].sort((a, b) => b[1] - a[1]).slice(0, 20);
+    const ends = new Map<number, number>();
+    games.slice(0, 2000).forEach((g) => g.discountEnd * 1000 > Date.now() && ends.set(g.discountEnd, (ends.get(g.discountEnd) || 0) + 1));
     return {
       online, rising, fresh, deals, picks, tags,
+      sale: [...ends].sort((a, b) => b[1] - a[1])[0],
       freshGood: fresh.filter((g) => g.pct >= 90).length,
       big: games.filter((g) => g.discount >= 75).length,
+      gems: games.filter((g) => g.pct >= 93 && g.count >= 100 && g.count <= 3000).length,
     };
-  }, [data.version]);
+  }, [games, meta]);
 
-  const peak = Math.max(...series.map((p) => p[1]), meta.site.online);
-  const low = Math.min(...series.map((p) => p[1]));
+  const online = series.at(-1)?.[1] ?? meta.site.online;
+  const dayAgo = series.length
+    ? series.reduce((best, p) => (Math.abs(p[0] - (series.at(-1)![0] - 86400)) < Math.abs(best[0] - (series.at(-1)![0] - 86400)) ? p : best), series[0])
+    : null;
+  const delta = dayAgo && series.at(-1)! [0] - dayAgo[0] > 80000 ? online - dayAgo[1] : null;
   const releases = Array.from({ length: 30 }, (_, i) => meta.calendar[today() - 29 + i] || 0);
-  const picked = count ?? today() - 1;
-  const onDay = games.filter((g) => g.day === picked).sort((a, b) => b.count - a.count).slice(0, 6);
-
-  // 特卖倒计时：仅使用折扣接口给出的真实结束时间
-  const [now, setNow] = useState(Date.now());
-  useEffect(() => { const i = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(i); }, []);
-  const ends = useMemo(() => {
-    const m = new Map<number, number>();
-    d.deals.concat(games.slice(0, 1500)).forEach((g) => g.discountEnd * 1000 > Date.now() && m.set(g.discountEnd, (m.get(g.discountEnd) || 0) + 1));
-    return [...m.entries()].sort((a, b) => b[1] - a[1])[0];
-  }, [data.version]);
-  const left = ends ? Math.max(0, ends[0] - now / 1000) : 0;
+  const picked = day ?? today() - 1;
+  const onDay = useMemo(() => games.filter((g) => g.day === picked).sort((a, b) => b.count - a.count).slice(0, 8), [games, picked]);
+  const rec = (recent.use().map((id) => byId.get(id)).filter(Boolean) as Game[]).slice(0, 7);
 
   return (
     <>
-      <div className="card relative overflow-hidden">
-        <div className="absolute inset-0 hidden grid-cols-3 sm:grid" aria-hidden>
-          {d.online.slice(0, 3).map((r) => <GameImage key={r.g.id} g={r.g} className="h-full w-full !rounded-none" />)}
-        </div>
-        <div className="absolute inset-0" style={{ background: "linear-gradient(90deg, var(--surface) 20%, color-mix(in srgb, var(--surface) 84%, transparent) 55%, color-mix(in srgb, var(--surface) 38%, transparent))" }} aria-hidden />
-        <div className="relative max-w-xl p-5 sm:p-7">
-          <span className="chip !h-6 bg-surface/70">Steam 全库 · {num(meta.total)} 款{meta.details ? ` · ${num(meta.details)} 款含详情与截图` : ""}</span>
-          <h1 className="mt-3 text-2xl font-semibold leading-snug sm:text-3xl">下一款想玩的游戏，在这里找</h1>
-          <p className="mt-2 leading-6 text-mute">实时在线、折扣好评与中文支持一张表看全：{num(meta.onSale)} 款正在打折，{num(meta.cn)} 款支持简体中文。</p>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <a className="btn btn-primary" href="#/library">浏览全库</a>
-            <a className="btn bg-surface/80" href="#/deals"><ITag size={16} />今日折扣</a>
-            <a className="btn bg-surface/80" href="#/rank"><IFlame size={16} />热门榜单</a>
+      <Hero list={d.picks} />
+
+      <div className="grid grid-cols-2 gap-2 lg:grid-cols-5">
+        <Stat label="Steam 当前在线" value={num(online)} sub={delta != null ? `较昨日同期 ${signed(delta)}` : "官方实时统计"}>
+          <Spark data={series.filter((_, i) => i % 6 === 0).map((p) => p[1])} w={110} h={20} />
+        </Stat>
+        <Stat label="收录游戏" value={num(meta.total)} sub={`${num(meta.cn)} 款支持简中`} onClick={() => go("/library")} />
+        <Stat label="正在打折" value={num(meta.onSale)} sub={`${num(d.big)} 款 -75% 以上`} onClick={() => go("/deals")} />
+        <Stat label="30 天好评新作" value={num(d.freshGood)} sub={`近 30 天共 ${num(d.fresh.length)} 款新游`} onClick={() => go("/rank?tab=new")} />
+        <Stat label="冷门佳作" value={num(d.gems)} sub="好评 93%+ 且 100–3000 评测" onClick={() => go("/rank?tab=gem")} />
+      </div>
+
+      {changes.data && <ChangeStrip c={changes.data} />}
+
+      <div className="grid gap-3 xl:grid-cols-[minmax(0,1fr)_330px]">
+        <Section
+          title="Steam 全站在线"
+          info="数据来自 Steam 官方统计：近 48 小时为官方曲线，更长的历史来自 Supabase 采集；未连接数据库时只显示官方区间。"
+          extra={<Seg value={mode} onChange={setMode} items={[["online", "实时"], ["compare", "对比昨日"], ["long", "每日峰值"]]} />}
+          dense
+        >
+          <div className="mb-1 flex flex-wrap items-baseline gap-2">
+            <span className="text-[24px] font-semibold tracking-tight">{num(online)}</span>
+            <span className="text-[11px] text-faint">区间峰值 {num(Math.max(...series.map((p) => p[1]), online))} · 低谷 {num(Math.min(...series.map((p) => p[1]), online))}</span>
+            {hist.loading && <span className="text-[11px] text-accent">同步云端历史…</span>}
           </div>
-        </div>
-      </div>
-      <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_340px]">
-        <Section title="Steam 全站在线人数" icon={<IPeople />} info="数据来自 Steam 官方统计，近 48 小时为官方曲线；接入 Supabase 后会持续累积更长历史。"
-          extra={<span className="text-2xl font-semibold">{num(series.at(-1)?.[1] ?? meta.site.online)}</span>}>
-          <LineChart series={[{ name: "在线", data: series }]} height={280} ranges name="steam-online" />
+          <LineChart series={chart} height={196} ranges name={`steam-online-${mode}`} />
         </Section>
-        <div className="card grid grid-cols-2 [&>*]:flex [&>*]:flex-col [&>*]:justify-center [&>*]:border-line [&>*:nth-child(-n+2)]:border-b [&>*:nth-child(odd)]:border-r">
-          <Stat label="区间峰值" value={num(peak)} sub={`低谷 ${num(low)}`}><Spark data={series.filter((_, i) => i % 12 === 0).map((p) => p[1])} w={120} /></Stat>
-          <Stat label="昨日发售" value={num(releases[28])} sub="款游戏"><Spark data={releases.slice(0, 29)} w={120} /></Stat>
-          <Stat label="75% 以上折扣" value={num(d.big)} sub={<a href="#/deals?disc=75" className="hover:text-accent">查看大折扣</a>} />
-          <Stat label="近 30 天好评新作" value={num(d.freshGood)} sub="好评率 90%+，20+ 评测" />
-          <Stat label="支持中文" value={num(meta.cn)} sub={`占全库 ${Math.round((meta.cn / meta.total) * 100)}%`} />
-          <Stat label="免费游戏" value={num(meta.free)} sub={<a href="#/library?free=1&sort=count" className="hover:text-accent">浏览免费游戏</a>} />
+        <div className="grid grid-cols-2 gap-2 content-start">
+          <Section title="发售节奏" dense className="col-span-2">
+            <div className="mb-1 flex items-center justify-between text-[11px] text-faint">
+              <span>近 30 天每日发售数量，点击查看当天</span>
+              <span>{dateOfDay(picked)} · {num(games.filter((g) => g.day === picked).length)} 款</span>
+            </div>
+            <Spark data={releases} w={280} h={34} />
+            <div className="mt-1.5 grid gap-0.5">
+              {onDay.slice(0, 4).map((g) => (
+                <button key={g.id} className="row-hover flex items-center gap-1.5 rounded px-1 py-0.5 text-left" onClick={() => go(`/game/${g.id}`)}>
+                  <GameImage g={g} kind="thumb" className="h-6 w-11" />
+                  <span className="min-w-0 flex-1 truncate text-[11.5px]">{g.name}</span>
+                  <Rating pct={g.pct} count={g.count} showCount={false} className="text-[10.5px]" />
+                </button>
+              ))}
+            </div>
+          </Section>
+          <Stat label="特卖倒计时" value={d.sale ? <SaleCountdown end={d.sale[0]} /> : "—"} sub={d.sale ? `${num(d.sale[1])} 款同期结束` : "暂无进行中的大批折扣"} onClick={() => go("/deals")} />
+          <Stat label="昨日发售" value={num(releases[29] ?? 0)} sub="款新游戏" onClick={() => go("/rank?tab=new&span=7")} />
         </div>
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-3">
-        <MiniRank title="在线榜" icon={<IFlame />} to="/rank?tab=online" rows={d.online} />
-        <MiniRank title="周榜飙升" icon={<ITrend size={16} />} to="/rank?tab=rising" rows={d.rising} />
-        <MiniRank title="新游热度" icon={<ISpark />} to="/rank?tab=new" rows={d.fresh.slice(0, 8).map((g) => ({ g, value: g.players > 0 ? num(g.players) : `${num(g.count)} 评` }))} />
+      <div className="grid gap-3 lg:grid-cols-3">
+        <MiniRank title="实时在线榜" to="/rank?tab=online" rows={d.online} hint="按当前在线人数排序，覆盖热门榜与评测数靠前的约 8000 款。" />
+        <MiniRank title="周榜飙升" to="/rank?tab=rising" rows={d.rising} hint="Steam 官方周榜中名次上升的游戏，Δ 为相对上周的名次变化。" />
+        <MiniRank title="新游热度" to="/rank?tab=new" rows={d.fresh.slice(0, 8).map((g) => ({ g, value: g.players > 0 ? num(g.players) : `${num(g.count)} 评` }))} hint="发售 30 天内，按评测数排序。" />
       </div>
 
-      <Section title="今天值得看" icon={<IDiscover />} info="每天固定一组，按规则从全库挑选">
-        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-          {d.picks.map((p) => <GameCard key={p.why} g={p.g} sub={<span className="text-accent">{p.why}</span>} />)}
+      <Section title="今天值得看" sub="每天固定一组，按规则从全库挑选" extra={<More to="/discover" label="选游台" />} dense>
+        <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
+          {d.picks.map((p) => (
+            <GameCard key={p.why} g={p.g} sub={<span className="text-accent">{p.why}</span>} />
+          ))}
         </div>
       </Section>
 
-      <Section title="今日折扣精选" icon={<ITag />} extra={
-        <div className="flex">
-          <button className="icon-btn" aria-label="向左" onClick={() => scroller.current?.scrollBy({ left: -600, behavior: "smooth" })}><ILeft /></button>
-          <button className="icon-btn" aria-label="向右" onClick={() => scroller.current?.scrollBy({ left: 600, behavior: "smooth" })}><IRight /></button>
-          <a href="#/deals" className="btn !h-8">全部折扣</a>
-        </div>}>
-        <div ref={scroller} className="no-scrollbar flex snap-x gap-3 overflow-x-auto pb-1">
-          {d.deals.map((g) => <div key={g.id} className="w-60 shrink-0 snap-start"><GameCard g={g} sub={<span>入手分 <b className="text-fg">{g.value}</b></span>} /></div>)}
+      <Section
+        title="今日折扣精选"
+        sub={`${num(meta.onSale)} 款正在打折 · 按入手分与热度排序`}
+        extra={
+          <div className="flex items-center">
+            <button className="icon-btn !h-7 !w-7" aria-label="向左" onClick={() => scroller.current?.scrollBy({ left: -560, behavior: "smooth" })}><ChevronLeft size={14} /></button>
+            <button className="icon-btn !h-7 !w-7" aria-label="向右" onClick={() => scroller.current?.scrollBy({ left: 560, behavior: "smooth" })}><ChevronRight size={14} /></button>
+            <More to="/deals" label="全部折扣" />
+          </div>
+        }
+        dense
+      >
+        <div ref={scroller} className="no-scrollbar flex snap-x gap-2 overflow-x-auto pb-0.5">
+          {d.deals.map((g) => (
+            <div key={g.id} className="w-[168px] shrink-0 snap-start"><GameCard g={g} sub={<span>入手分 <b className="text-fg">{g.value}</b></span>} /></div>
+          ))}
         </div>
       </Section>
 
-      <div className="grid gap-4 xl:grid-cols-2">
-        <Section title="热门标签" icon={<IFlame />} info="按热门游戏当前在线人数汇总（每款取前 3 个标签）。点击查看该标签游戏。">
-          <Treemap height={230} data={d.tags.map(([t, v]) => ({ label: meta.tags[t] ?? String(t), value: v, onClick: () => go(`/library?tag=${t}&sort=players`) }))} />
+      <div className="grid gap-3 xl:grid-cols-2">
+        <Section title="热门标签" info="按热门游戏当前在线人数汇总（每款取前 3 个标签），点击进入对应标签的游戏库。" dense>
+          <Treemap height={196} data={d.tags.map(([t, v]) => ({ label: meta.tags[t] ?? String(t), value: v, onClick: () => go(`/library?tag=${t}&sort=players`) }))} />
         </Section>
-        <Section title="发售日历" icon={<ICalendar />} info="近 12 个月全库每日发售数量。点击方块查看当天游戏。">
-          <CalendarHeat data={meta.calendar} picked={picked} onPick={setCount} />
-          <div className="mt-3 grid gap-1 sm:grid-cols-2">
-            {onDay.map((g) => (
-              <button key={g.id} className="flex min-w-0 items-center gap-2 rounded-lg p-1 text-left hover:bg-raise" onClick={() => go(`/game/${g.id}`)}>
-                <GameImage g={g} className="h-8 w-16" /><span className="min-w-0 flex-1 truncate">{g.name}</span><Rating pct={g.pct} count={g.count} showCount={false} />
+        <Section title="发售日历" info="近 12 个月全库每日发售数量，点击方块查看当天游戏。" dense extra={<a href="#/rank?tab=new" className="text-[11.5px] text-mute hover:text-accent">新游榜</a>}>
+          <CalendarHeat data={meta.calendar} picked={picked} onPick={setDay} />
+          <div className="mt-2 grid gap-1 sm:grid-cols-2">
+            {onDay.slice(0, 6).map((g) => (
+              <button key={g.id} className="row-hover flex min-w-0 items-center gap-1.5 rounded px-1 py-0.5 text-left" onClick={() => go(`/game/${g.id}`)}>
+                <GameImage g={g} kind="thumb" className="h-6 w-11" />
+                <span className="min-w-0 flex-1 truncate text-[11.5px]">{g.name}</span>
+                <Rating pct={g.pct} count={g.count} showCount={false} className="text-[10.5px]" />
               </button>
             ))}
+            {!onDay.length && <span className="col-span-2 text-[11px] text-faint">这一天没有收录到发售的新游戏，换一天试试。</span>}
           </div>
-          {!onDay.length && <div className="py-3 text-center text-xs text-faint">当天游戏在长尾分片中，前往“全库”加载后可见</div>}
         </Section>
       </div>
 
-      {ends && (
-        <div className="card flex flex-wrap items-center gap-x-6 gap-y-2 p-4">
-          <span className="flex items-center gap-2 font-semibold"><ICalendar />当前特惠批次</span>
-          <span className="text-xl font-semibold text-accent">{Math.floor(left / 86400)} 天 {new Date((left % 86400) * 1000).toISOString().slice(11, 19)}</span>
-          <span className="text-xs text-mute">热门游戏中有 {ends[1]} 款折扣在 {new Date(ends[0] * 1000).toLocaleString("zh-CN")} 结束</span>
-          <a href="#/deals?tab=ending" className="btn ml-auto">即将结束</a>
-        </div>
+      {rec.length > 0 && (
+        <Section title="继续看看" sub="最近浏览过的游戏" extra={<button className="text-[11.5px] text-mute hover:text-accent" onClick={() => recent.set([])}>清除记录</button>} dense>
+          <div className="no-scrollbar flex gap-2 overflow-x-auto pb-0.5">
+            {rec.map((g) => (
+              <div key={g.id} className="w-[160px] shrink-0"><GameCard g={g} /></div>
+            ))}
+          </div>
+        </Section>
       )}
     </>
   );

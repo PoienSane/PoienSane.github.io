@@ -11,7 +11,7 @@ const out = path.resolve(outArg), target = path.resolve(targetArg);
 if (target === repo || target.startsWith(repo + path.sep)) throw Error('预览目标必须在仓库之外');
 if (target === out || target.startsWith(out + path.sep) || out.startsWith(target + path.sep)) throw Error('构建输出与目标不能重叠');
 if (fs.existsSync(target) && fs.readdirSync(target).length) throw Error('预览目标必须为空');
-for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'lake.jpg'), path.join(repo, 'review.txt'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html'), path.join(repo, 'apps/ocr/dist/index.html'), path.join(repo, 'lexis-product-engineering-plan/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/config.js'), path.join(repo, 'steam-game-database-roadmap/dist/index.html'), path.join(repo, 'steam-game-database-roadmap/dist/data/meta.json'), path.join(repo, 'steam-game-database-roadmap/dist/data/core.json')]) {
+for (const required of [path.join(out, 'index.html'), path.join(out, 'data/questions.json'), path.join(repo, 'index.html'), path.join(repo, 'lake.jpg'), path.join(repo, 'review.txt'), path.join(repo, 'chess/index.html'), path.join(repo, 'markdown/index.html'), path.join(repo, 'apps/ocr/dist/index.html'), path.join(repo, 'lexis-product-engineering-plan/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/index.html'), path.join(repo, 'build-supabase-cloud-drive/dist/config.js'), path.join(repo, 'steam-game-database-roadmap/dist/index.html'), path.join(repo, 'steam-game-database-roadmap/dist/data/meta.json'), path.join(repo, 'steam-game-database-roadmap/dist/data/core.json'), path.join(repo, 'steam-game-database-roadmap/dist/data/changes.json')]) {
   if (!fs.existsSync(required)) throw Error(`缺少必需文件: ${required}`);
 }
 // /chess/ 发布的是仓库内的构建产物；源码改了却没重新生成时在此报错，避免线上悄悄停留在旧版。
@@ -79,6 +79,6 @@ if (!/href=["']lexis\/["']/.test(fs.readFileSync(path.join(target, 'index.html')
   throw Error('站点首页缺少指向 /lexis/ 的导航链接');
 }
 const publishedPlaypulse = path.join(target, 'playpulse');
-if (!fs.existsSync(path.join(publishedPlaypulse, 'index.html')) || !fs.existsSync(path.join(publishedPlaypulse, 'data/meta.json')) || !fs.existsSync(path.join(publishedPlaypulse, 'data/core.json'))) throw Error('发布包缺少 /playpulse/index.html 或 data/meta.json、core.json');
+if (!fs.existsSync(path.join(publishedPlaypulse, 'index.html')) || !fs.existsSync(path.join(publishedPlaypulse, 'data/meta.json')) || !fs.existsSync(path.join(publishedPlaypulse, 'data/core.json')) || !fs.existsSync(path.join(publishedPlaypulse, 'data/changes.json'))) throw Error('发布包缺少 /playpulse/index.html 或 data/meta.json、core.json、changes.json');
 if (!/href=["']playpulse\//.test(fs.readFileSync(path.join(target, 'index.html'), 'utf8'))) throw Error('站点首页缺少指向 /playpulse/ 的导航链接');
 console.log(`站点预览打包并通过路由检查：/、/ocr/、/lexis/、/pan/、/playpulse/；检查 ${assetRefs.length} 个 OCR 和 ${lexisRefs.length} 个 Lexis 入口资源，并确认 Pan 使用云端专用配置。`);

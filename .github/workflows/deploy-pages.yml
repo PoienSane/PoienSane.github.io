@@ -86,6 +86,8 @@ jobs:
         run: |
           npm ci
           npm run typecheck
+          npm run smoke
+          npm run interact
           npm run build
       - name: Build static site
         working-directory: apps/physic
