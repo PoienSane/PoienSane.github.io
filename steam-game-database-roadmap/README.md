@@ -5,22 +5,24 @@
 ## 运行
 ```
 npm install
-node collector/build-data.mjs   # 可选：重新抓取全库（约 1-3 分钟）
+node collector/build-data.mjs   # 可选：重新抓取全库（输出 public/data/，约数分钟；LIMIT=3000 可快速试跑）
 npm run dev
 npm run build
 ```
 
-## 部署
-1. 在 Supabase SQL Editor 依次执行 `supabase/sql/01_schema.sql`、`supabase/sql/02_collector.sql`。
-2. 建公开仓库，推送到 `main`（文件较多，建议用 git 或 GitHub Desktop）。
-3. Settings → Pages → Source 选 GitHub Actions。
-4. （可选登录）Supabase → Authentication → URL Configuration 填 Pages 地址；GitHub 登录另需 OAuth App，回调 `https://uvtjqjupolxopneaeftd.supabase.co/auth/v1/callback`。
+## 部署（已集成到主站）
+本站源码位于 PoienSane.github.io 仓库，随主站的 Deploy static site 工作流构建并发布到 `/playpulse/`，数据文件在 `public/data/` 打包进站点。不要单独把某个子目录部署到 Pages。
+1. （可选）登录/实时历史：到用户自己的 Supabase SQL Editor 依次执行 `supabase/sql/01_schema.sql`、`02_collector.sql`。
+2. 仓库 Settings → Pages → Source 选 GitHub Actions（主站已选择）。
+3. 数据刷新：Actions 页运行 `PlayPulse data refresh`，或等每周一自动运行；它采集后把数据提交回 main 并重新部署。
+4. （可选登录）Supabase → Authentication → URL Configuration 填 `https://poiensane.github.io/playpulse/`；GitHub 登录另需 OAuth App，回调 `https://uvtjqjupolxopneaeftd.supabase.co/auth/v1/callback`。
 
 ## 架构
 | 部分 | 说明 |
 |---|---|
-| `collector/build-data.mjs` | 抓全量目录、热门榜、全站在线、约 600 款详情，输出 `public/data/` |
-| `.github/workflows/deploy.yml` | 每 6 小时重新采集并发布 |
+| `collector/build-data.mjs` | 抓全量目录（国区 + 美区/日本区补齐）、热门榜、全站在线、约 8000 款当前在线、约 4000 款详情（精细档约 900 款含评价历史/公告/成就），输出 `public/data/`（`DETAILS`/`RICH_DETAILS`/`PLAYERS`/`LIMIT` 环境变量可调） |
+| 仓库根 `.github/workflows/playpulse-crawl.yml` | 每周一（或手动）重新采集、提交数据回 main 并触发部署 |
+| 前端实时详情兜底 | 静态详情未覆盖的游戏，打开详情时直接向 Steam 商店接口取简介、截图、语言与评价历史 |
 | `supabase/sql/02_collector.sql` | pg_cron 在数据库内采集历史（在线、价格、评测），`pp_live` 提供任意游戏实时查询 |
 
 ## 数据口径

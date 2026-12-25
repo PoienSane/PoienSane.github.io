@@ -84,7 +84,7 @@ export function GameCard({ g, sub }: { g: Game; sub?: ReactNode }) {
           <Rating pct={g.pct} count={g.count} />
           <Price g={g} />
         </div>
-        <div className="flex h-4 items-center justify-between gap-2 text-xs text-faint">{sub ?? <TagList g={g} />}</div>
+        <div className="flex h-4 items-center justify-between gap-2 text-xs text-faint">{sub ?? <><TagList g={g} />{g.players > 0 && <span className="flex shrink-0 items-center gap-1" title="当前在线"><i className="live-dot" />{num(g.players)} 在线</span>}</>}</div>
       </div>
     </div>
   );

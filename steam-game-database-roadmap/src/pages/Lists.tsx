@@ -18,7 +18,7 @@ function usePreview() {
 type Tab = "online" | "weekly" | "rising" | "new" | "top" | "cnlove" | "gem" | "evergreen" | "soon";
 const TABS: [Tab, string][] = [["online", "实时在线"], ["weekly", "周榜热玩"], ["rising", "飙升"], ["new", "新游"], ["top", "好评"], ["cnlove", "中文区口碑"], ["gem", "冷门佳作"], ["evergreen", "长青"], ["soon", "即将发售"]];
 const DESC: Record<Tab, string> = {
-  online: "按当前在线人数排序（覆盖 Steam 热门榜和评测数靠前的约 3000 款）。",
+  online: "按当前在线人数排序（覆盖 Steam 热门榜和评测数靠前的约 8000 款）。",
   weekly: "Steam 官方周度最热玩榜，变化为相对上周的名次。",
   rising: "周榜中名次上升和新上榜的游戏。",
   new: "发售 30 天内（可切换 90 天），按评测数排序。",

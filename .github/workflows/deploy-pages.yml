@@ -81,6 +81,12 @@ jobs:
           npm run typecheck
           npm run test:rls
           npm run build
+      - name: Install and build PlayPulse
+        working-directory: steam-game-database-roadmap
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
       - name: Build static site
         working-directory: apps/physic
         run: |

@@ -161,6 +161,7 @@ export function Layout({ children }: { children: ReactNode }) {
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 12h4l3-8 6 16 3-8h4" /></svg>
             PlayPulse
           </a>
+          <a href="../" className="hidden shrink-0 text-xs text-faint hover:text-accent xl:block" title="返回 PoienSane 首页">PoienSane 首页</a>
           <nav className="ml-4 hidden items-center gap-1 md:flex">
             {NAV.slice(1).map(([p, l]) => <a key={p} href={`#/${p}`} className={cn("rounded-lg px-2.5 py-1.5 text-sm", current === p ? "bg-raise font-semibold" : "text-mute hover:text-fg")}>{l}</a>)}
           </nav>
@@ -176,7 +177,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <main className={cn("fade mx-auto max-w-[1440px] space-y-4 p-3 sm:p-4", cmp.length && current !== "compare" && "pb-24")} key={current + (route.parts[1] ?? "")}>{children}</main>
       <footer className="mx-auto flex max-w-[1440px] flex-wrap gap-x-4 gap-y-1 px-4 py-8 text-xs text-faint">
         <span>数据来自 Steam 公开接口，本站与 Valve 无关联。价格为国区人民币，仅供参考，以 Steam 为准。</span>
-        <a href="#/status" className="hover:text-fg">数据状态</a><a href="#/setup" className="hover:text-fg">部署与设置</a><button className="hover:text-fg" onClick={() => setHelp(true)}>快捷键 ?</button>
+        <a href="../" className="hover:text-fg">PoienSane 首页</a><a href="#/status" className="hover:text-fg">数据状态</a><a href="#/setup" className="hover:text-fg">部署与设置</a><button className="hover:text-fg" onClick={() => setHelp(true)}>快捷键 ?</button>
       </footer>
 
       {cmp.length > 0 && current !== "compare" && (
