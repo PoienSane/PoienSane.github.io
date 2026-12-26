@@ -4,7 +4,7 @@ import { F, deckOf, isNew, loadAll, search, useData, yearOf, type Game } from ".
 import { MAX_COMPARE, compare, rememberSearch, searches, watchlist } from "../lib/user";
 import { cn, go, median, num, setQuery, share, toast, useRoute, yuan } from "../lib/util";
 import { Bars, Donut, HBars, LineChart, Scatter, StackBars, type Dot } from "../components/charts";
-import { FilterBar, GameCard, GameList, GameRow, Preview, Rating, applyFilters, sortGames, useFilters, type SortKey } from "../components/games";
+import { FilterBar, GameCard, GameList, GameRow, Preview, applyFilters, sortGames, useFilters, type SortKey } from "../components/games";
 import { Empty, PageHead, Section, Seg, Stat } from "../components/ui";
 
 const MOODS: [string, Record<string, string>][] = [
@@ -480,7 +480,8 @@ export function TagPage() {
   return (
     <>
       <PageHead
-        title={`#${name}`}
+        title={name}
+        badge={<span className="chip !h-6">标签</span>}
         sub={`${num(s.n)} 款收录 · 中位好评 ${Math.round(s.rating)}% · 在线合计 ${num(s.online)} · 点击任意游戏查看详情`}
       >
         <button className="btn !h-8" onClick={() => void share({ title: `#${name}` })}><Share2 size={12} />分享</button>
@@ -527,24 +528,14 @@ export function TagPage() {
       </Section>
 
       <div className="grid gap-2.5 xl:grid-cols-2">
-        <Section title="口碑最好" sub="Wilson 修正后排序（至少 100 条评测）" dense>
+        <Section title="口碑最好" sub="Wilson 修正后排序（至少 100 条评测）" dense extra={<a className="text-[12px] text-mute hover:text-accent" href={`#/library?tag=${id}&sort=wilson`}>全部</a>}>
           <div className="grid gap-2.5 sm:grid-cols-2">
-            {s.best.slice(0, 2).map((g) => <GameCard key={g.id} g={g} />)}
-          </div>
-          <div className="mt-1.5">
-            {s.best.slice(2, 7).map((g, i) => (
-              <GameRow key={g.id} g={g} index={i + 2} right={<Rating pct={g.pct} count={g.count} />} />
-            ))}
+            {s.best.slice(0, 4).map((g) => <GameCard key={g.id} g={g} />)}
           </div>
         </Section>
-        <Section title="最近发售" sub="近 120 天新作" dense>
+        <Section title="最近发售" sub="近 120 天新作" dense extra={<a className="text-[12px] text-mute hover:text-accent" href={`#/library?tag=${id}&sort=new`}>全部</a>}>
           <div className="grid gap-2.5 sm:grid-cols-2">
-            {s.fresh.slice(0, 2).map((g) => <GameCard key={g.id} g={g} sub={`${g.day ? new Date(g.day * 86400000).toLocaleDateString("zh-CN") : ""} 发售`} />)}
-          </div>
-          <div className="mt-1.5">
-            {s.fresh.slice(2, 7).map((g, i) => (
-              <GameRow key={g.id} g={g} index={i + 2} sub={g.day ? new Date(g.day * 86400000).toLocaleDateString("zh-CN") : ""} right={<span>{yuan(g.price)}</span>} />
-            ))}
+            {s.fresh.slice(0, 4).map((g) => <GameCard key={g.id} g={g} sub={`${g.day ? new Date(g.day * 86400000).toLocaleDateString("zh-CN") : ""} 发售`} />)}
           </div>
         </Section>
       </div>
