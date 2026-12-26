@@ -1,5 +1,5 @@
 import {
-  ArrowLeft, ArrowUpRight, Bell, Camera, Check, ChevronRight, ExternalLink, Pencil, Share2, Timer, Trash2, X,
+  ArrowLeft, ArrowUpRight, Bell, Camera, Check, ChevronRight, ExternalLink, Pencil, Scale, Share2, Timer, Trash2, X,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { appHistory, live, useAsync } from "../lib/cloud";
@@ -17,7 +17,7 @@ type Tab = "overview" | "players" | "price" | "reviews" | "langs" | "news" | "ac
 const TABS: [Tab, string][] = [["overview", "概览"], ["players", "在线"], ["price", "价格"], ["reviews", "评测"], ["langs", "语言"], ["news", "动态"], ["ach", "成就"]];
 
 function Shot({ path, alt, onClick }: { path: string; alt: string; onClick: () => void }) {
-  const urls = useMemo(() => shotChain(path), [path]);
+  const urls = useMemo(() => shotChain(path).flatMap((u) => (u.includes(".jpg") ? [u.replace(/\.jpg(?=[?#]|$)/, ".600x338.jpg"), u] : [u])), [path]);
   const [i, setI] = useState(0);
   useEffect(() => setI(0), [urls]);
   return i < urls.length ? (
@@ -149,6 +149,28 @@ function NotePanel({ g }: { g: Game }) {
   );
 }
 
+const REGIONS: [string, string, string][] = [["cn", "中国", "CNY"], ["us", "美国", "USD"], ["jp", "日本", "JPY"], ["kr", "韩国", "KRW"], ["hk", "中国香港", "HKD"], ["gb", "英国", "GBP"], ["de", "欧元区", "EUR"], ["ru", "俄罗斯", "RUB"], ["in", "印度", "INR"], ["br", "巴西", "BRL"]];
+
+function Regions({ g }: { g: Game }) {
+  const r = useAsync(`regions-${g.id}`, async () => {
+    const [prices, fx] = await Promise.all([
+      Promise.all(REGIONS.map(async ([cc, label, cur]) => ({ cc, label, cur, p: await live<{ cents: number; text: string }>(g.id, `price_${cc}`) }))),
+      fetch("https://open.er-api.com/v6/latest/CNY").then((x) => x.json()).catch(() => null),
+    ]);
+    const rows = prices.filter((x) => x.p && fx?.rates?.[x.cur]).map((x) => ({ ...x, cny: x.p!.cents / 100 / fx.rates[x.cur] }));
+    return rows.length ? rows : null;
+  });
+  if (r.loading) return <Skeleton h={180} />;
+  if (!r.data) return <Empty compact title="暂时拿不到地区价格" hint="免费或未发售游戏没有价格；其余情况请稍后重试（数据库限流每分钟 90 次）。" />;
+  const rows = [...r.data].sort((a, b) => a.cny - b.cny);
+  return (
+    <>
+      <HBars format={(v) => `¥${v.toFixed(1)}`} data={rows.map((x, i) => ({ key: x.cc, label: x.label, note: x.p!.text, value: x.cny, color: x.cc === "cn" ? "var(--c1)" : i === 0 ? "var(--c3)" : "var(--line-strong)" }))} />
+      <p className="mt-2 text-[11.5px] text-faint">按 open.er-api.com 汇率折合人民币，仅供参考，以 Steam 为准。</p>
+    </>
+  );
+}
+
 export default function Detail() {
   const route = useRoute();
   const id = Number(route.parts[1]);
@@ -242,6 +264,19 @@ function Body({ g }: { g: Game }) {
       .filter((x) => x.id !== g.id && x.players > 0 && x.tags.some((t) => mine.has(t)))
       .sort((a, b) => b.players - a.players)
       .slice(0, 6);
+  }, [g.id, data.games.length]);
+
+  // 同类对位：在同标签游戏里口碑/热度/价格各处于什么位置
+  const peerPos = useMemo(() => {
+    const main = g.tags[0];
+    const list = data.games.filter((x) => x.tags.includes(main) && x.count >= 50);
+    if (!list.length) return null;
+    const below = (f: (x: Game) => number) => Math.round((list.filter((x) => f(x) < f(g)).length / list.length) * 100);
+    return {
+      tag: data.meta.tags[main], n: list.length,
+      rating: below((x) => x.wilson), heat: below((x) => x.count),
+      cheap: Math.round((list.filter((x) => x.price > g.price).length / list.length) * 100),
+    };
   }, [g.id, data.games.length]);
 
   const playersView = useMemo(() => {
@@ -381,7 +416,7 @@ function Body({ g }: { g: Game }) {
               )}
             </Section>
 
-            <Section title="相似游戏" sub="大图 + 描述：同标签、同价位、口碑接近的作品" dense extra={<a className="text-[12px] text-mute hover:text-accent" href={`#/library?tag=${g.tags[0] ?? ""}`}>同标签更多<ChevronRight size={11} className="inline" /></a>}>
+            <Section title="相似游戏" sub="大图 + 描述：同标签、同价位、口碑接近的作品" dense extra={<span className="flex items-center gap-2">{sim.length > 1 && <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => { compare.set([g.id, ...sim.slice(0, 3).map((s) => s.g.id)]); go("/compare"); }}><Scale size={12} />与前三款对比</button>}<a className="text-[12px] text-mute hover:text-accent" href={`#/library?tag=${g.tags[0] ?? ""}`}>同标签更多<ChevronRight size={11} className="inline" /></a></span>}>
               {sim.length ? (
                 <SimilarCards items={sim} tags={data.meta.tags} />
               ) : (
@@ -410,6 +445,11 @@ function Body({ g }: { g: Game }) {
                 ))}
               </dl>
             </Section>
+            {peerPos && (
+              <Section title="同类对位" sub={peerPos.tag ? `${peerPos.tag} · ${num(peerPos.n)} 款热门游戏中` : undefined} dense>
+                <HBars format={(v) => `超过 ${v}%`} data={[{ label: "口碑", value: peerPos.rating }, { label: "热度", value: peerPos.heat, color: "var(--c2)" }, { label: "价格更低", value: peerPos.cheap, color: "var(--c3)" }]} />
+              </Section>
+            )}
             {reviewTrend.length > 1 && (
               <Section title="评测走势" dense sub="Steam 评测直方图按月汇总的当月好评率，最近 24 个月" extra={<button className="btn-ghost !h-6" onClick={() => setQuery({ tab: "reviews" })}>评测页</button>}>
                 <LineChart
@@ -507,6 +547,7 @@ function Body({ g }: { g: Game }) {
       )}
 
       {tab === "price" && (
+        <>
         <div className="grid gap-2.5 xl:grid-cols-[minmax(0,1fr)_320px]">
           <Section title="价格历史" info="只在价格变化时写入记录；数据从开始采集起累积，不做插值。" dense>
             {hist.loading ? <Skeleton h={240} /> : prices.length > 1 ? (
@@ -533,6 +574,27 @@ function Body({ g }: { g: Game }) {
                 <button className={cn("btn !h-7 !px-2 !text-[11.5px]", watch && "!border-accent/50 !text-accent")} onClick={() => toggleWatch(g.id, g.price)}>{watch ? "已收藏" : "收藏并设目标价"}</button>
               </div>
               {watch && <p className="mt-1 text-[11.5px] text-faint">目标价在「我的记录」里设置；到价后会在通知中心提醒。</p>}
+              {watch && g.price > 0 && (
+                <div className="mt-2.5 border-t border-line/70 pt-2">
+                  <div className="mb-1.5 text-[11.5px] text-mute">快捷目标价（按原价折扣）</div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {[20, 50, 75].map((off) => {
+                      const v = Math.round(((g.original || g.price) * (1 - off / 100)) / 100) * 100;
+                      return (
+                        <button key={off} className={cn("btn !h-7 !px-2 !text-[11.5px]", watch.target === v && "!border-accent !text-accent")} onClick={() => { patchWatch(g.id, { target: v }); toast(`目标价设为 ${yuan(v)}`); }}>
+                          -{off}% · {yuan(v)}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {watch.target != null && (
+                    <p className="mt-1.5 text-[11.5px] text-faint">
+                      当前目标 {yuan(watch.target)} · {g.price <= watch.target ? "已经到价，可以入手" : `还差 ${yuan(g.price - watch.target)}`}
+                      <button className="ml-2 text-bad hover:underline" onClick={() => patchWatch(g.id, { target: undefined })}>清除</button>
+                    </p>
+                  )}
+                </div>
+              )}
             </Section>
             <Section title="记录区间" dense>
               <dl className="grid grid-cols-2 gap-2 text-[12.5px]">
@@ -554,6 +616,10 @@ function Body({ g }: { g: Game }) {
             </Section>
           </div>
         </div>
+        <Section title="地区价格对比" dense info="同一款游戏在各区域商店的售价，按汇率折合人民币后从低到高排列；国区用主色标出。">
+          <Regions g={g} />
+        </Section>
+        </>
       )}
 
       {tab === "reviews" && (

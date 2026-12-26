@@ -1,12 +1,12 @@
 import { Crown, Download, Plus, Save, Search, Share2, Trash2, X } from "lucide-react";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { appHistory, useAsync } from "../lib/cloud";
-import { DECK, deckOf, loadAll, search, useData, type Game } from "../lib/data";
+import { appHistory, live, useAsync } from "../lib/cloud";
+import { DECK, completeHist, deckOf, loadAll, loadStaticDetail, search, useData, type Game } from "../lib/data";
 import { MAX_COMPARE, compare, sets } from "../lib/user";
 import { cn, dateOfDay, exportCSV, go, num, share, toast, today, useRoute, yuan } from "../lib/util";
-import { LineChart, Radar } from "../components/charts";
+import { HBars, LineChart, Radar, type Series } from "../components/charts";
 import { GameImage, Price, Rating } from "../components/games";
-import { Empty, PageHead, Section, Skeleton } from "../components/ui";
+import { Empty, PageHead, Section, Seg, Skeleton } from "../components/ui";
 
 function Adder() {
   const data = useData();
@@ -84,7 +84,9 @@ export default function Compare() {
   const ids = compare.use();
   const mySets = sets.use();
   const [saveName, setSaveName] = useState("");
-  const [liveOn, setLiveOn] = useState(false);
+  const [align, setAlign] = useState<"date" | "age">("date");
+  const [metric, setMetric] = useState<"count" | "rate">("count");
+  const [diffOnly, setDiffOnly] = useState(false);
 
   // 支持分享链接：#/compare?ids=730,570
   useEffect(() => {
@@ -99,10 +101,23 @@ export default function Compare() {
 
   const games = ids.map((id) => data.byId.get(id)).filter(Boolean) as Game[];
   const missing = ids.length - games.length;
-  const histories = useAsync(liveOn && games.length ? `cmp-${games.map((g) => g.id).join("-")}` : null, async () => {
-    const out = await Promise.all(games.map((g) => appHistory(g.id).catch(() => null)));
-    return out;
+
+  // 云端历史（在线/价格）：选了至少 2 款就自动读取，没配置数据库时安静地为空
+  const histories = useAsync(games.length >= 2 ? `cmp-${games.map((g) => g.id).join("-")}` : null, async () => {
+    return Promise.all(games.map((g) => appHistory(g.id).catch(() => null)));
   });
+  // 评测直方图（静态详情优先，缺失时实时补一次）
+  const detHist = useAsync(games.length >= 2 ? `cmpdet-${games.map((g) => g.id).join("-")}` : null, async () => {
+    return Promise.all(
+      games.map(async (g) => {
+        const s = await loadStaticDetail(g.id).catch(() => null);
+        if (s?.hist?.length) return s.hist;
+        const l = await live<{ hist: [number, number, number][] }>(g.id, "histogram").catch(() => null);
+        return l?.hist ?? [];
+      }),
+    );
+  });
+
   const radar = useMemo(() => {
     if (games.length < 2) return null;
     const maxP = Math.max(...games.map((g) => g.players), 1);
@@ -125,6 +140,60 @@ export default function Compare() {
   }, [games]);
 
   const shareUrl = `${location.origin}${location.pathname}#/compare?ids=${ids.join(",")}`;
+
+  const bestOf = (m: Metric) => {
+    if (!m.value || m.best === "none" || games.length < 2) return null;
+    const vals = games.map((g) => m.value(g)).filter((v): v is number => v != null);
+    if (vals.length < 2) return null;
+    return m.best === "high" ? Math.max(...vals) : Math.min(...vals);
+  };
+  const winnerName = (label: string) => {
+    const m = METRICS.find((x) => x.label === label);
+    if (!m?.value) return null;
+    const best = bestOf(m);
+    if (best == null) return null;
+    const hit = games.find((g) => m.value(g) === best);
+    return hit?.name ?? null;
+  };
+  const rowKey = (m: Metric, g: Game) => (m.value ? String(m.value(g)) : [g.flags & 1 ? 1 : 0, g.flags & 2 ? 1 : 0, g.flags & 4 ? 1 : 0].join(""));
+  const commonTags = games.length > 1 ? games[0].tags.filter((t) => games.every((g) => g.tags.includes(t))) : [];
+
+  const playerSeries: Series[] = games
+    .map((g, i) => ({ name: g.name, color: `var(--c${(i % 6) + 1})`, data: (histories.data?.[i]?.players ?? []) as [number, number][] }))
+    .filter((s) => s.data.length > 1);
+  const priceSeries: Series[] = games
+    .map((g, i) => {
+      const p = histories.data?.[i]?.price ?? [];
+      const pts = p.map((x) => [x[0], x[1] / 100] as [number, number]);
+      if (pts.length && g.price >= 0) pts.push([Math.floor(Date.now() / 1000), g.price / 100]);
+      return { name: g.name, color: `var(--c${(i % 6) + 1})`, data: pts };
+    })
+    .filter((s) => s.data.length > 1);
+  const reviewSeries: Series[] = games.map((g, i) => {
+    const full = completeHist(detHist.data?.[i] ?? []);
+    const h = (align === "age" ? full.slice(0, 36) : full.slice(-36)).filter((r) => r[1] + r[2] > 0);
+    return {
+      name: g.name,
+      color: `var(--c${(i % 6) + 1})`,
+      data: h.map((r, k) => [
+        align === "age" ? k + 1 : r[0],
+        metric === "count" ? r[1] + r[2] : (r[1] / (r[1] + r[2])) * 100,
+      ] as [number, number]),
+    };
+  });
+  const hasReview = reviewSeries.some((s) => s.data.length > 1);
+
+  // 可以一起比较：与共同标签相近的热门游戏
+  const suggestions = useMemo(() => {
+    if (games.length < MAX_COMPARE && games.length >= 1) {
+      const poolTags = commonTags.length ? commonTags : games[0].tags;
+      return data.games
+        .filter((x) => !ids.includes(x.id) && x.count > 5000 && poolTags.filter((t) => x.tags.includes(t)).length >= Math.min(2, poolTags.length || 2))
+        .slice(0, 6);
+    }
+    return [];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [games.length, ids.join(","), data.games]);
 
   if (!ids.length) {
     return (
@@ -164,16 +233,12 @@ export default function Compare() {
     );
   }
 
-  const bestOf = (m: Metric) => {
-    if (!m.value || m.best === "none" || games.length < 2) return null;
-    const vals = games.map((g) => m.value(g)).filter((v): v is number => v != null);
-    if (vals.length < 2) return null;
-    return m.best === "high" ? Math.max(...vals) : Math.min(...vals);
-  };
-
   return (
     <>
       <PageHead title="对比" sub={`${games.length} 款游戏${missing > 0 ? `（另有 ${missing} 款还在载入）` : ""} · 高亮为该行最优`}>
+        <label className="flex items-center gap-1.5 text-[12px] text-mute">
+          <input type="checkbox" checked={diffOnly} onChange={(e) => setDiffOnly(e.target.checked)} />只看差异项
+        </label>
         <button className="btn !h-8" onClick={() => void share({ title: "PlayPulse 对比" })}><Share2 size={12} />分享对比</button>
         <button
           className="btn !h-8"
@@ -210,7 +275,9 @@ export default function Compare() {
             </thead>
             <tbody>
               {METRICS.map((m) => {
+                if (diffOnly && games.length > 1 && new Set(games.map((g) => rowKey(m, g))).size < 2) return null;
                 const best = bestOf(m);
+                const max = m.value ? Math.max(0, ...games.map((g) => m.value(g) ?? 0)) : 0;
                 return (
                   <tr key={m.label} className="border-b border-line/70 last:border-0">
                     <th className="px-2 py-1 text-left font-normal text-mute" title={m.tip}>{m.label}{m.tip && <span className="ml-1 text-[10px] text-faint">?</span>}</th>
@@ -220,6 +287,11 @@ export default function Compare() {
                       return (
                         <td key={g.id} className={cn("px-2 py-1", hit && "font-medium text-accent")}>
                           <span className="inline-flex items-center gap-1">{m.show(g)}{hit && <Crown size={11} />}</span>
+                          {m.best !== "none" && max > 0 && v != null && (
+                            <span className="mt-1 block h-[3px] w-16 max-w-full overflow-hidden rounded-full bg-raise">
+                              <span className="grow-x block h-full rounded-full opacity-70" style={{ width: `${Math.min(100, (v / max) * 100)}%` }} />
+                            </span>
+                          )}
                         </td>
                       );
                     })}
@@ -249,27 +321,95 @@ export default function Compare() {
           {radar ? <Radar axes={radar.axes} series={radar.series} size={260} /> : <Skeleton h={200} />}
           <p className="mt-1 text-[11px] text-faint">评测热度与在线按组内最大值归一化，仅用于相对比较。</p>
         </Section>
-        <Section
-          title="在线曲线叠加"
-          sub="需要 Supabase 采集数据"
-          extra={!liveOn ? <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => setLiveOn(true)}>读取云端历史</button> : null}
-          dense
-        >
-          {!liveOn ? (
-            <Empty compact title="尚未读取云端历史" hint="对比组中游戏的 30 天在线曲线可以叠加显示，需要执行数据库脚本并等待采集。" action={<button className="btn" onClick={() => setLiveOn(true)}>读取</button>} />
-          ) : histories.loading ? <Skeleton h={200} /> : histories.data?.some(Boolean) ? (
-            <LineChart
-              height={220}
-              name="compare-players"
-              series={games.map((g, i) => ({
-                name: g.name,
-                color: `var(--c${(i % 6) + 1})`,
-                data: (histories.data?.[i]?.players ?? []) as [number, number][],
-              })).filter((s) => s.data.length > 1)}
-            />
-          ) : <Empty compact title="还没有在线历史" hint="数据库开始记录后，这里会叠加显示对比组游戏的在线曲线。" />}
+        <Section title="在线曲线叠加" sub="Supabase 近 30 天采样" dense>
+          {histories.loading ? <Skeleton h={200} /> : playerSeries.length ? (
+            <LineChart height={220} area={false} ranges name="compare-players" series={playerSeries} />
+          ) : (
+            <Empty compact title="还没有在线历史" hint="打开任意一款的详情页后，它会进入追踪名单，采样会自动开始；在「数据状态」页可确认数据库是否已初始化。" />
+          )}
         </Section>
       </div>
+
+      {games.length > 1 && (
+        <div className="grid gap-2.5 lg:grid-cols-2">
+          <Section title="一句话结论" dense>
+            <ul className="text-[13px]">
+              {([["最受玩家认可", "好评率"], ["口碑最稳", "入手分"], ["现在最热闹", "当前在线"], ["最省钱", "现价"], ["折扣最深", "折扣"], ["评测最多", "评测数"]] as const).map(([q, label]) => (
+                <li key={q} className="flex items-baseline justify-between gap-4 border-b border-line/70 py-2 last:border-0">
+                  <span className="shrink-0 text-mute">{q}</span>
+                  <span className="truncate font-medium">{winnerName(label) ?? "持平 / 数据不足"}</span>
+                </li>
+              ))}
+              <li className="flex items-baseline justify-between gap-4 py-2">
+                <span className="shrink-0 text-mute">共同标签</span>
+                <span className="truncate">{commonTags.map((t) => data.meta.tags[t]).filter(Boolean).join("、") || "没有"}</span>
+              </li>
+            </ul>
+          </Section>
+          <Section title="好评与热度" dense>
+            <div className="grid gap-4 md:grid-cols-2">
+              <HBars format={(v) => `${v}%`} data={games.map((g, i) => ({ key: g.id, label: g.name, value: Math.max(0, g.pct), color: `var(--c${(i % 6) + 1})` }))} />
+              <HBars data={games.map((g, i) => ({ key: g.id, label: g.name, value: Math.max(0, g.players), color: `var(--c${(i % 6) + 1})` }))} />
+            </div>
+          </Section>
+        </div>
+      )}
+
+      {games.length > 1 && (
+        <Section
+          title="评测走势"
+          sub={align === "age" ? "按发售后第 N 个月对齐，比较首发期表现" : "按自然月（Steam 评测直方图）"}
+          dense
+          extra={
+            <>
+              <Seg value={metric} onChange={setMetric} items={[["count", "评测量"], ["rate", "好评率"]]} />
+              <Seg value={align} onChange={setAlign} items={[["date", "按日期"], ["age", "发售对齐"]]} />
+            </>
+          }
+        >
+          {detHist.loading ? <Skeleton h={260} /> : hasReview ? (
+            <LineChart
+              key={align + metric}
+              height={300}
+              area={false}
+              name="compare-reviews"
+              series={reviewSeries}
+              format={metric === "rate" ? (v) => `${v.toFixed(0)}%` : num}
+              normalizable={metric === "count"}
+              xFormat={align === "age" ? (x) => `第 ${x} 月` : undefined}
+            />
+          ) : (
+            <Empty compact title="暂时拿不到评测走势" hint="这几款的评测直方图还没有缓存到本地，稍后再试或打开任意一款详情页预热。" />
+          )}
+        </Section>
+      )}
+
+      {games.length > 1 && (histories.loading || priceSeries.length > 0) && (
+        <Section title="价格走势" sub="本站数据库记录（国区人民币）；当前点为本次爬取价格" dense>
+          {histories.loading ? <Skeleton h={220} /> : (
+            <LineChart height={240} step zero area={false} name="compare-price" format={(v) => `¥${v.toFixed(0)}`} series={priceSeries} />
+          )}
+        </Section>
+      )}
+
+      {suggestions.length > 0 && (
+        <Section title="可以一起比较" sub="标签相近的热门游戏" dense>
+          <div className="grid gap-x-3 gap-y-1 sm:grid-cols-2 xl:grid-cols-3">
+            {suggestions.map((g) => (
+              <div key={g.id} className="flex items-center gap-1">
+                <button className="flex min-w-0 flex-1 items-center gap-2 text-left" onClick={() => go(`/game/${g.id}`)}>
+                  <GameImage g={g} kind="thumb" className="h-7 w-12 shrink-0" />
+                  <span className="min-w-0">
+                    <span className="block truncate text-[12.5px] hover:text-accent">{g.name}</span>
+                    <span className="block text-[11px] text-faint">{g.pct}% · {num(g.count)} 评测</span>
+                  </span>
+                </button>
+                <button className="icon-btn !h-7 !w-7" aria-label={`把 ${g.name} 加入对比`} onClick={() => compare.set([...ids, g.id])}><Plus size={13} /></button>
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
 
       <Section title="保存 / 载入对比组" dense>
         <div className="flex flex-wrap items-end gap-2">
@@ -310,7 +450,7 @@ export default function Compare() {
           <button className="btn !h-7 !px-2 !text-[11.5px]" disabled={data.loadingAll} onClick={() => void loadAll()}>{data.loadingAll ? "载入中…" : "载入全库"}</button>
         </div>
       )}
-      <p className="text-[11px] text-faint">对比中的价格与好评来自本次爬取快照；在线曲线与价格历史需要数据库采集，缺失时不影响其余指标。</p>
+      <p className="text-[11px] text-faint">对比中的价格与好评来自本次爬取快照；在线与价格走势来自数据库采集，缺失时不影响其余指标。</p>
     </>
   );
 }

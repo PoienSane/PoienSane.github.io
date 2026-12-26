@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { F, deckOf, isNew, loadAll, search, useData, yearOf, type Game } from "../lib/data";
 import { MAX_COMPARE, compare, rememberSearch, searches, watchlist } from "../lib/user";
 import { cn, go, median, num, setQuery, share, toast, useRoute, yuan } from "../lib/util";
-import { Bars, Donut, HBars, LineChart, Scatter, StackBars, type Dot } from "../components/charts";
+import { Bars, Donut, HBars, LineChart, Scatter, StackBars, Treemap, type Dot } from "../components/charts";
 import { FilterBar, GameCard, GameList, GameRow, Preview, applyFilters, sortGames, useFilters, type SortKey } from "../components/games";
 import { Empty, PageHead, Section, Seg, Stat } from "../components/ui";
 
@@ -175,6 +175,7 @@ export function Insights() {
       cn: support.map(([y, l]) => [y, rate(l, (g) => g.flags & F.cnUI)] as [number, number]),
       audio: support.map(([y, l]) => [y, rate(l, (g) => g.flags & F.cnAudio)] as [number, number]),
       deck: support.map(([y, l]) => [y, rate(l, (g) => deckOf(g) >= 2)] as [number, number]),
+      pad: support.map(([y, l]) => [y, rate(l, (g) => g.flags & F.pad)] as [number, number]),
       rating: support.map(([y, l]) => [y, median(l.map((g) => g.pct))] as [number, number]),
       medPrice: support.map(([y, l]) => [y, median(l.filter((g) => g.price > 0).map((g) => g.original || g.price)) / 100] as [number, number]),
     };
@@ -227,6 +228,12 @@ export function Insights() {
         <Stat label="中位评测数" value={num(Math.round(median(games.map((g) => g.count))))} />
         <Stat label="付费游戏中位价" value={yuan(Math.round(median(games.filter((g) => g.price > 0).map((g) => g.original || g.price))))} sub="按原价计" />
       </div>
+      <Section title="Steam 全库每年发售数量" sub="全库目录口径；当年为未完整年份" dense>
+        <Bars height={220} data={Object.entries(data.meta.yearly ?? {}).filter(([y]) => +y >= 2015).sort((a, b) => +a[0] - +b[0]).map(([y, v]) => ({ label: y.slice(2), value: v as number, hint: `${y} 年发售 ${num(v as number)} 款` }))} />
+      </Section>
+      <Section title="功能支持的普及" sub="按发售年份统计支持比例（样本库口径）" dense>
+        <LineChart height={220} name="功能支持趋势" format={(v) => `${v.toFixed(0)}%`} xFormat={(y) => `${y}`} zero series={[{ name: "简体中文", data: s.cn }, { name: "Deck 可运行", data: s.deck }, { name: "手柄支持", data: s.pad }]} />
+      </Section>
       <div className="grid gap-2.5 xl:grid-cols-2">
         <Section title="价格带与口碑" sub="每个价格区间的中位好评率、评测数与入手分" dense>
           <div className="overflow-x-auto">
@@ -287,6 +294,7 @@ export function Insights() {
 export function Tags() {
   const data = useData();
   const [sort, setSort] = useState<"count" | "rating" | "players" | "price">("count");
+  const [picked, setPicked] = useState<number[]>([]);
   const [q, setQ] = useState("");
   const rows = useMemo(() => {
     const stat = new Map<number, { id: number; name: string; n: number; p: number[]; pl: number; price: number[]; disc: number }>();
@@ -314,6 +322,15 @@ export function Tags() {
     return list.sort(key).filter((s) => !q || s.name.toLowerCase().includes(q.toLowerCase()));
   }, [data.games, data.meta, sort, q]);
 
+  const comps = picked.map((id) => rows.find((r) => r.id === id)).filter((r): r is NonNullable<typeof r> => !!r);
+  const dims: [string, (c: (typeof comps)[number]) => number, (v: number) => string][] = [
+    ["款数", (c) => c.n, num],
+    ["口碑（中位好评）", (c) => Math.round(c.rating), (v) => `${v}%`],
+    ["在线合计", (c) => c.pl, num],
+    ["中位价格", (c) => Math.round(c.med), (v) => yuan(v)],
+    ["打折比例", (c) => Math.round(c.saleShare), (v) => `${v}%`],
+  ];
+
   return (
     <>
       <PageHead title="标签" sub="每个标签覆盖多少款游戏、口碑如何、价格中位数与打折比例。点击标签直接筛选游戏库。">
@@ -325,11 +342,15 @@ export function Tags() {
           <input className="input !h-8 !pl-7 !text-[12.5px]" placeholder="搜索标签" value={q} onChange={(e) => setQ(e.target.value)} aria-label="搜索标签" />
         </label>
       </div>
+      <Section title="标签版图" sub="面积 = 合计在线人数；点击进入标签页" dense>
+        <Treemap height={280} data={[...rows].sort((a, b) => b.pl - a.pl).slice(0, 30).map((r) => ({ label: r.name, value: r.pl, note: `${num(r.pl)} 在线`, onClick: () => go(`/tag/${r.id}`) }))} />
+      </Section>
       <Section title={`共 ${rows.length} 个标签`} dense>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[430px] text-[12.5px]">
             <thead className="text-left text-faint">
               <tr>
+                <th className="py-1 font-normal"><span className="sr-only">对比</span></th>
                 <th className="py-1 font-normal">标签</th>
                 <th className="py-1 text-right font-normal">款数</th>
                 <th className="py-1 text-right font-normal">中位好评</th>
@@ -341,6 +362,9 @@ export function Tags() {
             <tbody>
               {rows.slice(0, 300).map((s) => (
                 <tr key={s.id} className="row-hover cursor-pointer border-t border-line/70" onClick={() => go(`/tag/${s.id}`)}>
+                  <td className="py-1 pr-1" onClick={(e) => e.stopPropagation()}>
+                    <input type="checkbox" aria-label={`把 ${s.name} 加入标签对比`} checked={picked.includes(s.id)} onChange={() => setPicked((v) => (v.includes(s.id) ? v.filter((i) => i !== s.id) : v.length >= 4 ? (toast("最多比较 4 个标签", undefined, "warn"), v) : [...v, s.id]))} />
+                  </td>
                   <td className="py-1"><span className="hover:text-accent">{s.name}</span></td>
                   <td className="py-1 text-right">{num(s.n)}</td>
                   <td className="py-1 text-right">{s.rating ? `${Math.round(s.rating)}%` : "—"}</td>
@@ -354,6 +378,18 @@ export function Tags() {
         </div>
         {!rows.length && <Empty compact title="没有这个标签" hint="试试更短的关键词。" />}
       </Section>
+      {comps.length > 1 && (
+        <Section title="标签对比" sub="勾选表格左侧复选框可加入（最多 4 个），点「清除选择」全部去掉" dense extra={<button className="btn-ghost !h-7" onClick={() => setPicked([])}>清除选择</button>}>
+          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {dims.map(([label, get, fmt]) => (
+              <div key={label}>
+                <div className="mb-1.5 text-[11.5px] text-mute">{label}</div>
+                <HBars format={fmt} data={comps.map((c, i) => ({ key: c.id, label: c.name, value: get(c), color: `var(--c${(i % 6) + 1})` }))} />
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
     </>
   );
 }
