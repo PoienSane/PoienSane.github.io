@@ -335,3 +335,21 @@ export async function githubEnabled() {
     return false;
   }
 }
+
+// ---------- 05 号 SQL：榜单聚合与新游雷达（未执行 SQL 时自动回退到旧查询） ----------
+export interface BoardRow { id: number; now: number; peak: number; series: [number, number][] }
+export async function board(hours: number, limit = 150): Promise<{ rows: BoardRow[]; at: number; source: "rpc" | "raw" }> {
+  const { data, error } = await sb().rpc("pp_board", { p_hours: hours, p_limit: limit });
+  if (!error && data?.rows?.length) {
+    const rows = (data.rows as [number, number, number, [number, number][]][]).map(([id, now, peak, series]) => ({ id, now, peak, series }));
+    return { rows, at: data.at as number, source: "rpc" };
+  }
+  const m = await movers(Math.min(hours, 72));
+  return { rows: m.list.map((x) => ({ id: x.id, now: x.now, peak: x.peak, series: x.series })).sort((a, b) => b.now - a.now), at: m.to, source: "raw" };
+}
+
+export async function newGames() {
+  const { data, error } = await sb().from("pp_new_games").select("*").order("release", { ascending: false }).limit(1000);
+  if (error) return null;
+  return data as import("./data").NewRow[];
+}

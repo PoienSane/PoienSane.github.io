@@ -49,20 +49,29 @@ export function store<T>(key: string | null, init: T) {
 }
 
 export type Density = "compact" | "cozy" | "roomy";
+export type Accent = "blue" | "teal" | "violet" | "rose" | "amber" | "green";
 export interface Settings {
   theme: "system" | "dark" | "light";
   unit: "cn" | "km";
-  accent: "indigo" | "teal" | "rose" | "amber" | "blue";
+  accent: Accent | "indigo";
   view: "list" | "grid";
   density: Density;
   motion: boolean;
   art: boolean;
   showTags: boolean;
 }
+export const ACCENTS: [Accent, string, string][] = [
+  ["blue", "海蓝", "#4ea1ff"],
+  ["teal", "青碧", "#2ec4b6"],
+  ["violet", "雾紫", "#a78bfa"],
+  ["rose", "蔷薇", "#fb7185"],
+  ["amber", "琥珀", "#f5b942"],
+  ["green", "苔绿", "#48c78e"],
+];
 export const DEFAULT_SETTINGS: Settings = {
-  theme: "system",
+  theme: "dark",
   unit: "cn",
-  accent: "indigo",
+  accent: "blue",
   view: "list",
   density: "compact",
   motion: true,
@@ -70,14 +79,26 @@ export const DEFAULT_SETTINGS: Settings = {
   showTags: true,
 };
 export const settings = store<Settings>("pp.settings", DEFAULT_SETTINGS);
+/** 强调色的历史值（旧版本存的是 indigo）统一映射到 blue */
+export const accentOf = (s: Settings): Accent => (s.accent === "indigo" ? "blue" : s.accent);
+
+/** 把偏好写到 <html data-*> 上，CSS 变量据此切换主题 / 强调色 / 密度 */
+export function applyPrefs(s: Settings = settings.get()) {
+  const root = document.documentElement;
+  const light = s.theme === "light" || (s.theme === "system" && matchMedia("(prefers-color-scheme: light)").matches);
+  root.dataset.theme = light ? "light" : "dark";
+  root.dataset.accent = accentOf(s);
+  root.dataset.density = s.density;
+  root.dataset.motion = s.motion ? "on" : "off";
+}
 
 /** 行高 / 缩略图尺寸随密度变化，列表与卡片共用 */
-export const density = (d: Density): { row: number; thumb: string; cardMin: number; gap: number } =>
+export const density = (d: Density): { row: number; thumb: string; cardMin: number } =>
   d === "compact"
-    ? { row: 52, thumb: "h-10 w-[78px]", cardMin: 232, gap: 10 }
+    ? { row: 48, thumb: "h-9 w-[70px]", cardMin: 200 }
     : d === "cozy"
-      ? { row: 64, thumb: "h-12 w-[96px]", cardMin: 272, gap: 12 }
-      : { row: 80, thumb: "h-16 w-[124px]", cardMin: 320, gap: 14 };
+      ? { row: 60, thumb: "h-11 w-[88px]", cardMin: 232 }
+      : { row: 74, thumb: "h-14 w-[112px]", cardMin: 268 };
 
 // ---------- 格式化 ----------
 export function num(n: number | null | undefined): string {
@@ -274,44 +295,11 @@ export const useIsMobile = () => useMedia("(max-width: 767px)");
 export function useDebounced<T>(value: T, ms = 180) {
   const [v, set] = useState(value);
   useEffect(() => {
-    const t = setTimeout(() => set(v), ms);
+    // 注意：必须把最新的 value 传进去，写 set(v) 会闭包住旧值导致永远不更新
+    const t = setTimeout(() => set(() => value), ms);
     return () => clearTimeout(t);
   }, [value, ms]);
   return v;
-}
-
-/** 只在标签页可见时按时刷新：用于在线人数、增量、价格等「活数据」 */
-export function useLive(ms: number, enabled = true) {
-  const [tick, setTick] = useState(0);
-  useEffect(() => {
-    if (!enabled) return;
-    let id: ReturnType<typeof setInterval> | undefined;
-    const start = () => {
-      clearInterval(id);
-      id = setInterval(() => {
-        if (document.visibilityState === "visible") setTick((t) => t + 1);
-      }, ms);
-    };
-    const onVis = () => { clearInterval(id); if (document.visibilityState === "visible") start(); };
-    start();
-    document.addEventListener("visibilitychange", onVis);
-    return () => { clearInterval(id); document.removeEventListener("visibilitychange", onVis); };
-  }, [ms, enabled]);
-  return tick;
-}
-
-/** 数字变化时的轻微高亮：返回本轮是否变化过，配合 .flash 使用 */
-export function useFlash(value: number) {
-  const [prev, setPrev] = useState(value);
-  const [on, setOn] = useState(false);
-  useEffect(() => {
-    if (value === prev) return;
-    setPrev(value);
-    setOn(true);
-    const t = setTimeout(() => setOn(false), 900);
-    return () => clearTimeout(t);
-  }, [value, prev]);
-  return on;
 }
 
 // ---------- 简易模糊匹配（搜索高亮用） ----------

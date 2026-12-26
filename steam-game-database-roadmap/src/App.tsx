@@ -1,141 +1,262 @@
-import { Component, useEffect, type ComponentType, type ReactNode } from "react";
-import { Shell, TITLES } from "./components/shell";
-import { Empty, Skeleton } from "./components/ui";
-import { initData, prefetchAll, retryInit, useData } from "./lib/data";
-import { go, useRoute } from "./lib/util";
+import { BarChart3, GitCompareArrows, Heart, Home as HomeIcon, Library as LibIcon, Moon, Percent, Rocket, Search, Settings as SettingsIcon, Sun, Trophy, X } from "lucide-react";
+import { Component, useEffect, useMemo, useRef, useState, type ComponentType, type ReactNode } from "react";
+import { Empty, Img, Price, Score, Skel } from "./components/ui";
+import { initData, retryInit, search, useData } from "./lib/data";
+import { compare, rememberSearch, searches, seenNotes, toggleCompare, watchlist } from "./lib/user";
+import { applyPrefs, cn, go, notifySupported, num, settings, toast, toasts, useDebounced, useRoute, yuan } from "./lib/util";
 import Compare from "./pages/Compare";
+import Deals from "./pages/Deals";
 import Detail from "./pages/Detail";
-import { Discover, Insights, SearchPage, Tags, TagPage } from "./pages/Explore";
 import Home from "./pages/Home";
-import { Deals, Library, Rank } from "./pages/Lists";
-import Pulse from "./pages/Pulse";
+import Insights from "./pages/Insights";
+import Library from "./pages/Library";
+import Radar from "./pages/Radar";
+import { useNewGames } from "./lib/hooks";
+import Rank from "./pages/Rank";
 import Shelf from "./pages/Shelf";
-import { HelpPage, SettingsPage, StatusPage } from "./pages/System";
+import System from "./pages/System";
 
 const PAGES: Record<string, ComponentType> = {
-  "": Home,
-  pulse: Pulse,
-  rank: Rank,
-  deals: Deals,
-  library: Library,
-  game: Detail,
-  discover: Discover,
-  compare: Compare,
-  tags: Tags,
-  tag: TagPage,
-  insights: Insights,
-  search: SearchPage,
-  shelf: Shelf,
-  status: StatusPage,
-  settings: SettingsPage,
-  help: HelpPage,
+  "": Home, rank: Rank, library: Library, deals: Deals, insights: Insights, new: Radar, pulse: Radar, game: Detail, compare: Compare,
+  shelf: Shelf, settings: System,
   // 兼容旧版链接
-  me: Shelf,
-  setup: StatusPage,
-  fav: Shelf,
+  discover: Library, search: Library, tags: Insights, me: Shelf, fav: Shelf, status: System, setup: System, help: System,
 };
-// 这些页面不依赖游戏目录，数据没准备好也能打开
-const OFFLINE_OK = new Set(["settings", "help", "status", "setup"]);
+const NAV = [
+  ["", "首页", HomeIcon], ["rank", "排行榜", Trophy], ["new", "新游雷达", Rocket], ["deals", "特惠", Percent],
+  ["library", "游戏库", LibIcon], ["insights", "数据洞察", BarChart3], ["shelf", "我的", Heart],
+] as const;
 
-class Boundary extends Component<{ children: ReactNode; onHome: () => void }, { err: string }> {
+class Boundary extends Component<{ children: ReactNode }, { err: string }> {
   state = { err: "" };
-  static getDerivedStateFromError(e: Error) {
-    return { err: e.message || "未知错误" };
-  }
+  static getDerivedStateFromError(e: Error) { return { err: e.message || "未知错误" }; }
   render() {
     if (!this.state.err) return this.props.children;
-    return (
-      <div className="card">
-        <Empty
-          title="这个页面出错了"
-          hint={`${this.state.err}。可以返回首页重试；如果反复出现，请在「帮助与反馈」里告诉我们当时的操作。`}
-          action={
-            <>
-              <button className="btn btn-primary" onClick={this.props.onHome}>返回首页</button>
-              <button className="btn" onClick={() => location.reload()}>重新加载</button>
-            </>
-          }
-        />
-      </div>
-    );
+    return <Empty title="这个页面出错了">{this.state.err}<div className="mt-3"><button className="btn btn-main" onClick={() => location.reload()}>重新加载</button></div></Empty>;
   }
 }
 
-function DataError() {
+function SearchBox() {
   const data = useData();
+  const [q, setQ] = useState("");
+  const [open, setOpen] = useState(false);
+  const [sel, setSel] = useState(0);
+  const input = useRef<HTMLInputElement>(null);
+  const history = searches.use();
+  const dq = useDebounced(q, 120);
+  const hits = useMemo(() => (dq.trim() ? search(dq, 10) : []), [dq, data.games.length]);
+  const stale = dq !== q;
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => {
+      const typing = /INPUT|TEXTAREA|SELECT/.test((e.target as HTMLElement).tagName);
+      if (((e.metaKey || e.ctrlKey) && e.key === "k") || (e.key === "/" && !typing)) { e.preventDefault(); input.current?.focus(); }
+    };
+    addEventListener("keydown", key);
+    return () => removeEventListener("keydown", key);
+  }, []);
+  const done = () => { rememberSearch(q); setOpen(false); setQ(""); input.current?.blur(); };
+  const submit = () => {
+    if (hits[sel]) go(`/game/${hits[sel].id}`);
+    else if (q.trim()) go(`/library?q=${encodeURIComponent(q.trim())}`);
+    done();
+  };
   return (
-    <div className="card">
-      <Empty
-        title="游戏目录加载失败"
-        hint={`${data.loadError || "网络请求被拦截"}。可能是网络不稳定，或部署时 data/ 目录缺失；重试通常就能恢复。`}
-        action={
-          <>
-            <button className="btn btn-primary" onClick={() => { void retryInit().then(() => void initData()); }}>重试</button>
-            <button className="btn" onClick={() => location.reload()}>刷新页面</button>
-          </>
-        }
-      />
+    <div className="relative min-w-0 flex-1 lg:max-w-[460px]">
+      <Search size={16} className="pointer-events-none absolute left-2.5 top-[9px] text-faint" />
+      <input ref={input} className="input w-full !pl-8 !pr-16" value={q} placeholder={`搜索 ${data.meta.total ? num(data.meta.total) : ""} 款游戏 · 名称 / 拼音 / AppID`}
+        aria-label="搜索游戏" role="combobox" aria-expanded={open} aria-autocomplete="list"
+        onFocus={() => setOpen(true)} onBlur={() => setTimeout(() => setOpen(false), 160)}
+        onChange={(e) => { setQ(e.target.value); setSel(0); setOpen(true); }}
+        onKeyDown={(e) => {
+          if (e.key === "ArrowDown") { e.preventDefault(); setSel((s) => Math.min(hits.length - 1, s + 1)); }
+          if (e.key === "ArrowUp") { e.preventDefault(); setSel((s) => Math.max(0, s - 1)); }
+          if (e.key === "Enter" && !e.nativeEvent.isComposing) submit();
+          if (e.key === "Escape") { if (q) setQ(""); else input.current?.blur(); }
+        }} />
+      {q ? (
+        <button className="absolute right-1.5 top-1.5 grid h-6 w-6 place-items-center rounded text-faint hover:bg-raise hover:text-fg" aria-label="清空搜索" onMouseDown={(e) => { e.preventDefault(); setQ(""); input.current?.focus(); }}><X size={13} /></button>
+      ) : (
+        <kbd className="pointer-events-none absolute right-2 top-[7px] hidden sm:block">/</kbd>
+      )}
+      {open && (hits.length > 0 || (!q && history.length > 0)) && (
+        <div className="fade panel absolute inset-x-0 top-10 z-50 max-h-[70vh] overflow-auto p-1.5 shadow-2xl max-sm:fixed max-sm:inset-x-2 max-sm:top-14">
+          {!q && (
+            <div className="space-y-1.5 p-1.5">
+              {history.length > 0 && (
+                <div>
+                  <div className="px-0.5 pb-1 text-[11.5px] text-faint">最近搜索</div>
+                  <div className="flex flex-wrap gap-1.5">{history.map((h) => <button key={h} className="tag border-0" onMouseDown={(e) => { e.preventDefault(); setQ(h); }}>{h}</button>)}</div>
+                </div>
+              )}
+              <div>
+                <div className="px-0.5 pb-1 text-[11.5px] text-faint">快捷筛选</div>
+                <div className="flex flex-wrap gap-1.5">
+                  {[["免费开玩", "/library?price=free&rate=80"], ["正在打折", "/deals"], ["近 30 天新作", "/new"], ["好评如潮", "/rank?board=rated"], ["中文配音", "/library?f=dub"]].map(([label, href]) => (
+                    <a key={href} href={`#${href}`} onClick={done} className="tag border-0">{label}</a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+          {hits.map((g, i) => (
+            <a key={g.id} href={`#/game/${g.id}`} onClick={done} onMouseEnter={() => setSel(i)} className={cn("flex items-center gap-2.5 rounded-lg p-1.5", i === sel && "bg-raise")}>
+              <Img g={g} className="h-[52px] w-[112px] shrink-0 rounded" />
+              <div className="min-w-0 flex-1"><div className="truncate font-medium">{g.name}</div><div className="flex gap-2 text-[13px]"><Score g={g} /><Price g={g} /></div></div>
+              {g.players > 0 && <span className="num text-[13px] text-mute">{num(g.players)} 在线</span>}
+            </a>
+          ))}
+          {q.trim() && (
+            <a href={`#/library?q=${encodeURIComponent(q.trim())}`} onClick={done} className="row block px-2 py-1.5 text-center text-[13px] text-accent">
+              {stale ? "搜索中…" : hits.length ? `在游戏库中查看全部结果（${num(data.games.length)} 款可搜）→` : "没有匹配，去游戏库里按条件筛 →"}
+            </a>
+          )}
+        </div>
+      )}
     </div>
   );
 }
 
-function Loading() {
+function CompareTray() {
+  const ids = compare.use();
+  const data = useData();
+  const route = useRoute();
+  if (!ids.length || route.parts[0] === "compare") return null;
   return (
-    <>
-      <div className="grid grid-cols-2 gap-2 lg:grid-cols-5">
-        {[0, 1, 2, 3, 4].map((i) => <Skeleton key={i} h={62} />)}
+    <div className="fade panel fixed bottom-16 left-1/2 z-40 flex max-w-[95vw] -translate-x-1/2 items-center gap-2 p-2 shadow-2xl xl:bottom-3">
+      <div className="no-bar flex gap-2 overflow-x-auto">
+        {ids.map((id) => {
+          const g = data.byId.get(id);
+          return g && (
+            <div key={id} className="relative shrink-0">
+              <Img g={g} className="h-10 w-[86px] rounded" />
+              <button aria-label={`移除 ${g.name}`} className="absolute -right-1 -top-1 grid h-4 w-4 place-items-center rounded-full border-0 bg-bg p-0" onClick={() => toggleCompare(id)}><X size={11} /></button>
+            </div>
+          );
+        })}
       </div>
-      <Skeleton h={190} />
-      <div className="grid gap-2 lg:grid-cols-3">
-        <Skeleton h={240} />
-        <Skeleton h={240} />
-        <Skeleton h={240} />
-      </div>
-      <Skeleton h={300} />
-    </>
+      <a className="btn btn-main btn-sm" href="#/compare"><GitCompareArrows size={14} />对比 {ids.length}</a>
+    </div>
   );
 }
 
 export default function App() {
   const route = useRoute();
   const data = useData();
+  const prefs = settings.use();
+  const watch = watchlist.use();
+  const notes = toasts.use();
   const key = route.parts[0] ?? "";
   useEffect(() => { void initData(); }, []);
-  // 首屏渲染完再在后台补齐长尾分片，让「19.5 万款」真正能用
+  useNewGames();
   useEffect(() => {
-    const idle = (cb: () => void) => (typeof requestIdleCallback === "function" ? requestIdleCallback(cb, { timeout: 4000 }) : setTimeout(cb, 2500));
-    const id = idle(() => void prefetchAll());
-    return () => {
-      if (typeof cancelIdleCallback === "function") cancelIdleCallback(id as number);
-      else clearTimeout(id as number);
-    };
-  }, []);
+    const mq = matchMedia("(prefers-color-scheme: light)");
+    const apply = () => applyPrefs(prefs);
+    apply();
+    mq.addEventListener("change", apply);
+    return () => mq.removeEventListener("change", apply);
+  }, [prefs.theme, prefs.motion, prefs.accent, prefs.density]);
+  // 到价提醒：收藏里设了目标价的游戏跌到目标价时，提示一次并（已授权时）发浏览器通知
   useEffect(() => {
-    const game = key === "game" ? data.byId.get(Number(route.parts[1]))?.name : undefined;
-    document.title = `${game ?? TITLES[key] ?? "页面"} · PlayPulse`;
-  }, [key, route.path, data.status]);
+    if (data.status !== "ready" || !data.games.length) return;
+    const list = watchlist.get();
+    if (!list.length) return;
+    const seen = seenNotes.get();
+    const fresh = list
+      .filter((w) => w.target != null)
+      .map((w) => ({ w, g: data.byId.get(w.id) }))
+      .filter((x) => !!x.g && x.g.price >= 0 && x.g.price <= (x.w.target ?? 0) && !seen.includes(`price:${x.w.id}:${x.w.target}`));
+    if (!fresh.length) return;
+    seenNotes.set((l) => [...l, ...fresh.map((x) => `price:${x.w.id}:${x.w.target}`)].slice(-400));
+    const names = fresh.slice(0, 3).map((x) => x.g!.name).join("、");
+    toast(fresh.length > 1 ? `${fresh.length} 款收藏已到目标价：${names}` : `${names} 已到目标价`, () => go("/shelf"));
+    try {
+      if (notifySupported() && Notification.permission === "granted") {
+        new Notification("PlayPulse · 到价提醒", { body: fresh.slice(0, 3).map((x) => `${x.g!.name} ${yuan(x.g!.price)}`).join("\n"), tag: "pp-price" });
+      }
+    } catch { /* 部分浏览器禁止页面内通知 */ }
+  }, [data.status, data.loadedShards]);
+
+  useEffect(() => {
+    scrollTo(0, 0);
+    const name = key === "game" ? data.byId.get(Number(route.parts[1]))?.name : NAV.find((n) => n[0] === key)?.[1];
+    document.title = `${name || "Steam 游戏数据"} · PlayPulse`;
+  }, [route.path, data.status]);
 
   const Page = PAGES[key];
-  let body: ReactNode;
-  if (!Page) {
-    body = (
-      <div className="card">
-        <Empty
-          title="404 · 页面不存在"
-          hint={`没有找到「${route.path}」对应的页面。可以回到总览，或按 ⌘K 搜索游戏。`}
-          action={<><button className="btn btn-primary" onClick={() => go("/")}>返回总览</button><button className="btn" onClick={() => go("/library")}>浏览游戏库</button></>}
-        />
-      </div>
-    );
-  } else if (data.status === "ready" || OFFLINE_OK.has(key) || data.games.length > 0) body = <Page />;
-  else if (data.status === "loading") body = <Loading />;
-  else body = <DataError />;
+  const loaded = data.games.length;
+  const total = data.meta.total;
+  const loading = data.status === "ready" && data.loadedShards < data.meta.shards.length;
+  const ready = data.status === "ready" || data.games.length > 0 || key === "settings";
 
   return (
-    <Shell>
-      <Boundary key={route.path} onHome={() => go("/")}>
-        <div className="page space-y-2.5">{body}</div>
-      </Boundary>
-    </Shell>
+    <div className="min-h-screen pb-16 xl:pb-4">
+      <header className="sticky top-0 z-40 border-b border-line bg-panel/95 backdrop-blur">
+        <div className="mx-auto flex h-13 max-w-[1680px] items-center gap-3 px-3 py-2">
+          <a href="#/" className="flex shrink-0 items-center gap-1.5 text-[18px] font-extrabold tracking-tight">
+            <span className="grid h-7 w-7 place-items-center rounded-md bg-accent text-[var(--accent-ink)]">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M2 13h4l3-8 5 14 3-9 2 3h3" /></svg>
+            </span>
+            <span className="max-sm:hidden">PlayPulse</span>
+          </a>
+          <nav className="hidden items-center xl:flex">
+            {NAV.map(([p, label]) => (
+              <a key={p} href={`#/${p}`} aria-current={key === p ? "page" : undefined}
+                className={cn("rounded-lg px-2.5 py-1.5 text-[14.5px] transition-colors", key === p ? "bg-accent/12 font-semibold text-accent" : "text-mute hover:bg-raise hover:text-fg")}>
+                {label}{p === "shelf" && watch.length > 0 && <span className="num ml-1 text-[12px] text-accent">{watch.length}</span>}
+              </a>
+            ))}
+          </nav>
+          <div className="ml-auto flex min-w-0 flex-1 justify-end"><SearchBox /></div>
+          <button className="btn !px-2" aria-label="切换深浅色" onClick={() => settings.set((s) => ({ ...s, theme: document.documentElement.dataset.theme === "light" ? "dark" : "light" }))}>
+            {prefs.theme === "light" ? <Moon size={16} /> : <Sun size={16} />}
+          </button>
+          <a className="btn !px-2" href="#/settings" aria-label="设置与账号"><SettingsIcon size={16} /></a>
+        </div>
+        {loading && (
+          <div className="relative h-[3px] bg-line" title={`正在加载全库 ${num(loaded)} / ${num(total)}`}>
+            <div className="h-full bg-accent transition-all duration-500" style={{ width: `${(loaded / (total || 1)) * 100}%` }} />
+          </div>
+        )}
+      </header>
+
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[90] focus:rounded-lg focus:bg-panel focus:px-3 focus:py-1.5">跳到主要内容</a>
+      <main id="main" className="mx-auto max-w-[1680px] space-y-2.5 px-3 py-2.5">
+        {data.status === "fallback" && (
+          <div className="panel flex items-center gap-3 p-2.5"><span>目录加载失败（{data.loadError}），当前仅显示内置样本。</span><button className="btn btn-sm ml-auto" onClick={() => void retryInit()}>重试</button></div>
+        )}
+        <Boundary key={route.path}>
+          {!Page ? <Empty title="页面不存在"><a className="btn btn-main mt-2" href="#/">返回首页</a></Empty>
+            : ready ? <div className="fade space-y-2.5"><Page /></div>
+            : <><Skel h={340} /><Skel h={90} /><Skel h={300} /></>}
+        </Boundary>
+        <footer className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 border-t border-line py-4 text-[12.5px] text-faint">
+          <span>目录 {num(loaded)} / {num(total)} 款{loading ? "（加载中）" : ""}</span>
+          <span className="flex items-center gap-1.5"><i className={cn("h-1.5 w-1.5 rounded-full", data.status === "fallback" ? "bg-down" : "bg-up")} />{data.status === "fallback" ? "离线样本" : data.status === "loading" ? "连接中" : "数据正常"}</span>
+          <span>采集于 {data.meta.updatedAt ? new Date(data.meta.updatedAt * 1000).toLocaleString("zh-CN", { hour12: false, month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "—"}</span>
+          <a className="hover:text-accent" href="#/settings">设置</a>
+          <a className="hover:text-accent" href="#/help">帮助</a>
+          <span>数据来自 Steam 公开接口 · 与 Valve 无关联</span>
+        </footer>
+      </main>
+
+      <CompareTray />
+      <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-7 border-t border-line bg-panel xl:hidden">
+        {NAV.map(([p, label, Icon]) => (
+          <a key={p} href={`#/${p}`} aria-current={key === p ? "page" : undefined}
+            className={cn("relative flex flex-col items-center gap-0.5 py-1.5 text-[11px]", key === p ? "text-accent" : "text-faint")}>
+            {key === p && <i className="absolute inset-x-3 top-0 h-[2px] rounded-full bg-accent" />}
+            <Icon size={18} strokeWidth={key === p ? 2.4 : 1.9} />{label}
+          </a>
+        ))}
+      </nav>
+      <div className="fixed right-3 top-16 z-[80] space-y-2" role="status">
+        {notes.map((t) => (
+          <div key={t.id} className="fade panel flex items-center gap-3 px-3 py-2 shadow-2xl" style={{ borderColor: t.kind === "bad" ? "var(--down)" : t.kind === "warn" ? "var(--warn)" : "var(--up)", boxShadow: "var(--shadow-pop)" }}>
+            {t.text}
+            {t.undo && <button className="border-0 bg-transparent p-0 text-accent" onClick={() => { t.undo!(); toasts.set((l) => l.filter((x) => x.id !== t.id)); }}>撤销</button>}
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }

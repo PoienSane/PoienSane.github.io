@@ -1,10 +1,10 @@
 import { LayoutGrid, List, RotateCcw, SlidersHorizontal, Star } from "lucide-react";
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Columns } from "../components/charts";
 import { Actions, Cover, Line, More, Panel, Wide, released } from "../components/ui";
 import { F, deckOf, search, useData, yearOf, type Game } from "../lib/data";
 import { saved } from "../lib/user";
-import { cn, num, setQuery, today, toast, useRoute } from "../lib/util";
+import { cn, num, setQuery, today, toast, useDebounced, useRoute } from "../lib/util";
 
 export const SORTS: [string, string, (a: Game, b: Game) => number][] = [
   ["hot", "热门（评测数）", (a, b) => b.count - a.count],
@@ -32,7 +32,7 @@ const FLAGS: [string, string, (g: Game) => boolean][] = [
 export default function Library() {
   const data = useData();
   const route = useRoute();
-  const qs = useDeferredValue(route.q.toString());
+  const qs = useDebounced(route.q.toString(), 120);
   const q = new URLSearchParams(qs);
   const text = q.get("q") ?? "";
   const tags = (q.get("tags") ?? "").split(",").filter(Boolean).map(Number);
@@ -122,14 +122,26 @@ export default function Library() {
       {views.length > 0 && <div className="flex flex-wrap gap-1.5">{views.map((v) => <span key={v.name} className="tag gap-1.5"><a href={v.hash}>{v.name}</a><button className="border-0 bg-transparent p-0 text-faint" aria-label="删除" onClick={() => saved.set((l) => l.filter((x) => x.name !== v.name))}>×</button></span>)}</div>}
 
       <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-[270px_minmax(0,1fr)]">
-        <aside className={cn("panel self-start p-3 lg:sticky lg:top-16 lg:block lg:max-h-[calc(100vh-76px)] lg:overflow-y-auto", !drawer && "hidden")}>{filters}</aside>
+        <aside className={cn("panel self-start p-3 lg:sticky lg:top-[calc(var(--hdr)+8px)] lg:block lg:max-h-[calc(100vh-var(--hdr)-16px)] lg:overflow-y-auto", !drawer && "hidden")}>{filters}</aside>
         <div className="min-w-0 space-y-3">
           <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
             <Panel><div className="text-[13px] font-bold">发售年份</div><Columns height={72} data={Array.from({ length: 14 }, (_, i) => { const y = maxYear - 13 + i; return { key: String(y), label: `${y % 100}`, value: facets.years.get(y) ?? 0 }; })} onPick={(b) => setQuery({ year: year === Number(b.key) ? "" : b.key! })} active={(b) => !year || Number(b.key) === year} /></Panel>
             <Panel><div className="text-[13px] font-bold">价格分布</div><Columns height={72} data={PRICE.map(([k, label], i) => ({ key: k, label: label.replace("¥", ""), value: facets.prices[i] }))} onPick={(b) => setQuery({ price: price === b.key ? "" : b.key! })} active={(b) => !price || b.key === price} /></Panel>
             <Panel><div className="text-[13px] font-bold">好评率分布（≥10 评测）</div><Columns height={72} color="var(--up)" data={facets.scores.map((v, i) => ({ label: `${i * 10}`, value: v }))} onPick={(_, i) => setQuery({ rate: i * 10 })} active={(_, i) => !rate || i * 10 >= rate - 9} /></Panel>
           </div>
-          {year > 0 && <button className="tag tag-on border-0" onClick={() => setQuery({ year: "" })}>{year} 年发售 ×</button>}
+          {(active > 0 || year > 0) && (
+            <div className="flex flex-wrap items-center gap-1.5 text-[12.5px] text-faint">
+              <span>已选</span>
+              {text && <button className="tag tag-on border-0" onClick={() => setQuery({ q: "" })}>“{text}” ×</button>}
+              {tags.map((t) => <button key={t} className="tag tag-on border-0" onClick={() => toggle("tags", tags, t)}>{data.meta.tags[t] ?? t} ×</button>)}
+              {flags.map((f) => <button key={f} className="tag tag-on border-0" onClick={() => toggle("f", flags, f)}>{FLAGS.find((x) => x[0] === f)?.[1] ?? f} ×</button>)}
+              {price && <button className="tag tag-on border-0" onClick={() => setQuery({ price: "" })}>{PRICE.find((x) => x[0] === price)?.[1] ?? price} ×</button>}
+              {rate > 0 && <button className="tag tag-on border-0" onClick={() => setQuery({ rate: 0 })}>好评 {rate}%+ ×</button>}
+              {min > 0 && <button className="tag tag-on border-0" onClick={() => setQuery({ min: 0 })}>评测 {min}+ ×</button>}
+              {year > 0 && <button className="tag tag-on border-0" onClick={() => setQuery({ year: "" })}>{year} 年 ×</button>}
+              <button className="ml-1 text-accent hover:underline" onClick={() => (location.hash = "#/library")}>全部清除</button>
+            </div>
+          )}
           {view === "cover" && <div className="wides">{rows.slice(0, n).map((g) => <Cover key={g.id} g={g} />)}</div>}
           {view === "wide" && <div className="wides">{rows.slice(0, n).map((g) => <Wide key={g.id} g={g} desc />)}</div>}
           {view === "list" && <div className="panel p-1">{rows.slice(0, n).map((g) => <Line key={g.id} g={g} right={<span className="flex items-center gap-3"><span className="num text-[13px] text-mute max-sm:hidden">{g.day && g.day <= today() ? new Date(g.day * 86400000).getUTCFullYear() : "未发售"}{g.players > 0 ? ` · ${num(g.players)} 在线` : ""}</span><Actions g={g} /></span>} />)}</div>}

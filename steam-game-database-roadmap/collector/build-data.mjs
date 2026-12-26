@@ -9,9 +9,9 @@ const LIMIT = Number(process.env.LIMIT || 0);
 const CORE_SIZE = 15000;
 const SHARD_SIZE = 25000;
 // 详情覆盖：标准档（简介/截图/语言，批量接口）约 DETAIL_COUNT 款；精细档（评价历史/公告/成就，逐款接口）约 RICH_COUNT 款。
-const DETAIL_COUNT = Number(process.env.DETAILS || 8000);
-const RICH_COUNT = Number(process.env.RICH_DETAILS || 1500);
-const PLAYER_COUNT = Number(process.env.PLAYERS || 12000);
+const DETAIL_COUNT = Number(process.env.DETAILS || 4000);
+const RICH_COUNT = Number(process.env.RICH_DETAILS || 900);
+const PLAYER_COUNT = Number(process.env.PLAYERS || 8000);
 const API = "https://api.steampowered.com";
 const STORE = "https://store.steampowered.com";
 const ctx = { language: "schinese", country_code: "CN" };
@@ -297,7 +297,7 @@ const meta = {
   details: detailIds.length,
   richDetails: richIds.length,
   shards: shards.map((s) => s.length),
-  tags: Object.fromEntries(tagList.filter((t) => used.has(t.tagid)).map((t) => [t.tagid, t.name])),
+  tags: Object.fromEntries(tagList.map((t) => [t.tagid, t.name])),
   concurrent: conc.response.ranks.map((r) => [r.appid, r.concurrent_in_game, r.peak_in_game]),
   mostPlayed: most.response.ranks.map((r) => [r.appid, r.rank, r.last_week_rank, r.peak_in_game]),
   site,
