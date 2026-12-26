@@ -1,11 +1,11 @@
 import { Component, useEffect, type ComponentType, type ReactNode } from "react";
 import { Shell, TITLES } from "./components/shell";
 import { Empty, Skeleton } from "./components/ui";
-import { initData, retryInit, useData } from "./lib/data";
+import { initData, prefetchAll, retryInit, useData } from "./lib/data";
 import { go, useRoute } from "./lib/util";
 import Compare from "./pages/Compare";
 import Detail from "./pages/Detail";
-import { Discover, Insights, SearchPage, Tags } from "./pages/Explore";
+import { Discover, Insights, SearchPage, Tags, TagPage } from "./pages/Explore";
 import Home from "./pages/Home";
 import { Deals, Library, Rank } from "./pages/Lists";
 import Pulse from "./pages/Pulse";
@@ -22,6 +22,7 @@ const PAGES: Record<string, ComponentType> = {
   discover: Discover,
   compare: Compare,
   tags: Tags,
+  tag: TagPage,
   insights: Insights,
   search: SearchPage,
   shelf: Shelf,
@@ -100,6 +101,15 @@ export default function App() {
   const data = useData();
   const key = route.parts[0] ?? "";
   useEffect(() => { void initData(); }, []);
+  // 首屏渲染完再在后台补齐长尾分片，让「19.5 万款」真正能用
+  useEffect(() => {
+    const idle = (cb: () => void) => (typeof requestIdleCallback === "function" ? requestIdleCallback(cb, { timeout: 4000 }) : setTimeout(cb, 2500));
+    const id = idle(() => void prefetchAll());
+    return () => {
+      if (typeof cancelIdleCallback === "function") cancelIdleCallback(id as number);
+      else clearTimeout(id as number);
+    };
+  }, []);
   useEffect(() => {
     const game = key === "game" ? data.byId.get(Number(route.parts[1]))?.name : undefined;
     document.title = `${game ?? TITLES[key] ?? "页面"} · PlayPulse`;
@@ -124,7 +134,7 @@ export default function App() {
   return (
     <Shell>
       <Boundary key={route.path} onHome={() => go("/")}>
-        <div className="page space-y-3">{body}</div>
+        <div className="page space-y-2.5">{body}</div>
       </Boundary>
     </Shell>
   );

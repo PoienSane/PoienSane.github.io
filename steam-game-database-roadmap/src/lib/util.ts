@@ -72,12 +72,12 @@ export const DEFAULT_SETTINGS: Settings = {
 export const settings = store<Settings>("pp.settings", DEFAULT_SETTINGS);
 
 /** 行高 / 缩略图尺寸随密度变化，列表与卡片共用 */
-export const density = (d: Density): { row: number; thumb: string; cardMin: number } =>
+export const density = (d: Density): { row: number; thumb: string; cardMin: number; gap: number } =>
   d === "compact"
-    ? { row: 48, thumb: "h-9 w-[70px]", cardMin: 200 }
+    ? { row: 52, thumb: "h-10 w-[78px]", cardMin: 232, gap: 10 }
     : d === "cozy"
-      ? { row: 60, thumb: "h-11 w-[88px]", cardMin: 232 }
-      : { row: 74, thumb: "h-14 w-[112px]", cardMin: 268 };
+      ? { row: 64, thumb: "h-12 w-[96px]", cardMin: 272, gap: 12 }
+      : { row: 80, thumb: "h-16 w-[124px]", cardMin: 320, gap: 14 };
 
 // ---------- 格式化 ----------
 export function num(n: number | null | undefined): string {
@@ -278,6 +278,40 @@ export function useDebounced<T>(value: T, ms = 180) {
     return () => clearTimeout(t);
   }, [value, ms]);
   return v;
+}
+
+/** 只在标签页可见时按时刷新：用于在线人数、增量、价格等「活数据」 */
+export function useLive(ms: number, enabled = true) {
+  const [tick, setTick] = useState(0);
+  useEffect(() => {
+    if (!enabled) return;
+    let id: ReturnType<typeof setInterval> | undefined;
+    const start = () => {
+      clearInterval(id);
+      id = setInterval(() => {
+        if (document.visibilityState === "visible") setTick((t) => t + 1);
+      }, ms);
+    };
+    const onVis = () => { clearInterval(id); if (document.visibilityState === "visible") start(); };
+    start();
+    document.addEventListener("visibilitychange", onVis);
+    return () => { clearInterval(id); document.removeEventListener("visibilitychange", onVis); };
+  }, [ms, enabled]);
+  return tick;
+}
+
+/** 数字变化时的轻微高亮：返回本轮是否变化过，配合 .flash 使用 */
+export function useFlash(value: number) {
+  const [prev, setPrev] = useState(value);
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    if (value === prev) return;
+    setPrev(value);
+    setOn(true);
+    const t = setTimeout(() => setOn(false), 900);
+    return () => clearTimeout(t);
+  }, [value, prev]);
+  return on;
 }
 
 // ---------- 简易模糊匹配（搜索高亮用） ----------

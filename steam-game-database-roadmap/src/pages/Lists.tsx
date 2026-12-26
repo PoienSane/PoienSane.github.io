@@ -1,8 +1,8 @@
 import { Share2, Timer } from "lucide-react";
 import { useEffect, useMemo } from "react";
-import { F, deckOf, isNew, loadAll, useData, type Game } from "../lib/data";
-import { countdown, dateOfDay, num, setQuery, share, today, useNow, useRoute, yuan } from "../lib/util";
-import { Bars, HBars } from "../components/charts";
+import { F, deckOf, isNew, loadAll, useLiveSeries, useData, type Game } from "../lib/data";
+import { ago, cn, countdown, dateOfDay, go, median, num, setQuery, share, toast, today, useNow, useRoute, yuan } from "../lib/util";
+import { Bars, Donut, HBars, LineChart, Scatter, Spark, type Dot, type Series } from "../components/charts";
 import { FilterBar, GameList, applyFilters, sortGames, useFilters, type SortKey } from "../components/games";
 import { Empty, PageHead, Section, Seg, Stat, Tabs } from "../components/ui";
 
@@ -61,29 +61,107 @@ export function Rank() {
 
   const list = useMemo(() => sortGames(applyFilters(base, f), sort), [base, route.q.toString(), sort]);
   const top = list.slice(0, 12);
-  const metric = (g: Game) =>
-    tab === "top" || tab === "gem" ? Math.round(g.wilson * 1000) / 10 : tab === "cnlove" ? g.cnPct : tab === "new" ? g.count : Math.max(0, g.players);
+  const tracking = useMemo(() => (tab === "online" || tab === "weekly" || tab === "rising" || tab === "new" ? top.slice(0, 6).map((g) => g.id) : []), [tab, top.map((g) => g.id).join(",")]);
+  const live = useLiveSeries(tracking, 60000);
+  const withLive = useMemo(() => {
+    if (!Object.keys(live.series).length) return list;
+    return list.map((g) => (live.series[g.id]?.length ? { ...g, players: live.series[g.id][live.series[g.id].length - 1][1] } : g));
+  }, [list, live.tick]);
+  const liveTop = withLive.slice(0, 12);
+  const metric = (g: Game) => (tab === "top" || tab === "gem" ? Math.round(g.wilson * 1000) / 10 : tab === "cnlove" ? g.cnPct : tab === "new" ? g.count : Math.max(0, g.players));
   const fmt = tab === "top" || tab === "gem" || tab === "cnlove" ? (v: number) => `${v}%` : num;
+  const series: Series[] = tracking
+    .map((id, i) => {
+      const g = data.byId.get(id);
+      return { name: g?.name ?? String(id), data: live.series[id] ?? [], color: `var(--c${(i % 6) + 1})` };
+    })
+    .filter((x) => x.data.length > 1);
+  const changes = tracking.map((id) => {
+    const arr = live.series[id] ?? [];
+    return { id, g: data.byId.get(id), first: arr[0]?.[1], last: arr[arr.length - 1]?.[1], n: arr.length };
+  });
+  const covered = data.loadedShards >= data.meta.shards.length;
 
   return (
     <>
       <PageHead title="榜单" sub={DESC[tab]}>
         {tab === "new" && <Seg value={String(span) as "7" | "30" | "90"} onChange={(v) => setQuery({ span: v === "30" ? null : v })} items={[["7", "7 天"], ["30", "30 天"], ["90", "90 天"]]} />}
+        <span className="chip !h-8" title="当前可用的目录范围">
+          {covered ? "全库" : "热门库"} {num(data.games.length)} / {num(data.meta.total)} 款
+        </span>
+        {!covered && <button className="btn !h-8" onClick={() => void loadAll()}>{data.loadingAll ? "载入中…" : "载入全库"}</button>}
         <ShareBtn />
       </PageHead>
       <Tabs items={TABS} value={tab} onChange={(v) => setQuery({ tab: v === "online" ? null : v, sort: null })} />
-      {tab !== "soon" && top.length > 2 && (
-        <Section title="前 12 名对比" sub={tab === "top" || tab === "gem" ? "Wilson 修正好评率（%）" : tab === "cnlove" ? "中文区好评率（%）" : tab === "new" ? "评测数" : "当前在线"} dense>
+
+      {tracking.length > 0 && (
+        <div className="grid gap-2.5 xl:grid-cols-[minmax(0,1fr)_340px]">
+          <Section
+            title="实时在线曲线"
+            sub={`前 ${tracking.length} 名 · 每分钟向 Steam 官方拉取一次；曲线随停留时间变长${live.at ? ` · ${ago(live.at)}更新` : ""}`}
+            extra={<span className="chip !h-6" data-on="true"><i className="live-dot" />LIVE</span>}
+            dense
+          >
+            {series.length ? (
+              <LineChart series={series} height={220} name={`rank-live-${tab}`} live xFormat={(t) => new Date(t * 1000).toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" })} />
+            ) : (
+              <div className="space-y-2">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[12.5px] text-mute">
+                  <span>正在积累实时样本：每个点就代表一次刷新，多停留几分钟就能看到走势。</span>
+                  <span className="text-faint">{live.at ? `最近一次 ${ago(live.at)}` : "首次拉取中…"}</span>
+                </div>
+                <div className="grid gap-2 sm:grid-cols-3">
+                  {tracking.slice(0, 3).map((id) => {
+                    const g = data.byId.get(id);
+                    if (!g) return null;
+                    return (
+                      <div key={id} className="rounded-md border border-line p-2">
+                        <div className="truncate text-[12.5px] text-mute">{g.name}</div>
+                        <div className="mt-0.5 flex items-baseline gap-2">
+                          <span className="metric">{num(live.series[id]?.at(-1)?.[1] ?? g.players)}</span>
+                          <Spark data={data.meta.trends[id]} w={64} h={20} area />
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+          </Section>
+          <Section title="实时变化" sub="本次停留期间的在线人数变化" dense>
+            {changes.filter((c) => c.g).length ? (
+              <ul className="divide-y divide-line">
+                {changes.filter((c) => c.g).map((c) => {
+                  const delta = c.first != null && c.last != null ? c.last - c.first : null;
+                  return (
+                    <li key={c.id} className="flex items-center gap-2 py-1">
+                      <button className="min-w-0 flex-1 truncate text-left text-[13px] hover:text-accent" onClick={() => go(`/game/${c.id}`)}>{c.g!.name}</button>
+                      <span className="shrink-0 tabular-nums text-[12.5px]">{c.last != null ? num(c.last) : "—"}</span>
+                      <span className={cn("w-14 shrink-0 text-right text-[11.5px]", delta == null || delta === 0 ? "text-faint" : delta > 0 ? "text-good" : "text-bad")}>
+                        {delta == null ? `${c.n} 点` : delta === 0 ? "持平" : `${delta > 0 ? "+" : ""}${num(delta)}`}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : <Empty compact title="正在拉取" hint="Steam 官方接口有时会限流，稍后会自己重试。" />}
+          </Section>
+        </div>
+      )}
+
+      {tab !== "soon" && liveTop.length > 2 && (
+        <Section title={`前 ${Math.min(12, liveTop.length)} 名${tracking.length ? "（实时）" : ""}`} sub={tab === "top" || tab === "gem" ? "Wilson 修正好评率（%）" : tab === "cnlove" ? "中文区好评率（%）" : tab === "new" ? "评测数" : "当前在线"} dense>
           <Bars
-            height={168}
+            height={160}
             format={fmt}
-            data={top.map((g, i) => ({ label: `#${i + 1}`, value: metric(g), hint: g.name, onClick: () => { location.hash = `/game/${g.id}`; } }))}
+            data={liveTop.map((g, i) => ({ label: `#${i + 1}`, value: metric(g), hint: g.name, onClick: () => go(`/game/${g.id}`) }))}
           />
         </Section>
       )}
+
       <FilterBar search />
       <GameList
-        games={list}
+        games={withLive}
         sort={sort}
         onSort={setSort}
         name={`rank-${tab}`}
@@ -97,7 +175,9 @@ export function Rank() {
               ? (g) => `中文区 ${g.cnPct}% · ${num(g.cnCount)} 条中文评测`
               : tab === "soon"
                 ? (g) => (g.day ? `预计 ${dateOfDay(g.day)} 发售` : "发售日期未定")
-                : undefined
+                : tracking.length
+                  ? (g) => `实时在线 ${num(g.players)}${live.at ? ` · ${ago(live.at)}更新` : ""}`
+                  : undefined
         }
       />
     </>
@@ -144,6 +224,23 @@ export function Deals() {
   }, [list]);
 
   const bands: [string, number, number][] = [["1–20", 1, 20], ["21–40", 21, 40], ["41–60", 41, 60], ["61–74", 61, 74], ["75–89", 75, 89], ["90+", 90, 100]];
+  const scatterDots = useMemo<Dot[]>(() => {
+    const pool = list.filter((g) => g.pct >= 0 && g.count >= 30);
+    const step = Math.max(1, Math.floor(pool.length / 260));
+    return pool
+      .filter((_, i) => i % step === 0)
+      .slice(0, 260)
+      .map((g) => ({ id: g.id, x: g.pct, y: g.discount, r: Math.max(2, Math.min(9, Math.log10(g.count + 1) * 1.7)), color: g.pct >= 90 ? "var(--good)" : g.pct >= 75 ? "var(--c3)" : "var(--c1)", label: g.name }));
+  }, [list]);
+  const ending = useMemo(() => {
+    const now = new Date();
+    const base = Math.floor(now.getTime() / 86400000);
+    return Array.from({ length: 7 }, (_, i) => {
+      const day = base + i;
+      const n = list.filter((g) => g.discountEnd > 0 && Math.floor((g.discountEnd * 1000) / 86400000) === day).length;
+      return [i === 0 ? "今天" : i === 1 ? "明天" : new Date(day * 86400000).toLocaleDateString("zh-CN", { month: "numeric", day: "numeric" }), n] as [string, number];
+    });
+  }, [list]);
   const nextEnd = useMemo(() => {
     const now = Date.now() / 1000;
     const m = new Map<number, number>();
@@ -167,6 +264,8 @@ export function Deals() {
     <>
       <PageHead title="折扣" sub="默认按「入手分 + 热度」排序：口碑好、折扣深、价格低的排在前面。">
         {nextEnd && <span className="chip !h-8">最近一批结束 <SaleTicker end={nextEnd} /></span>}
+        <span className="chip !h-8">{data.loadedShards >= data.meta.shards.length ? "全库" : "热门库"} {num(data.games.length)} / {num(data.meta.total)} 款</span>
+        {data.loadedShards < data.meta.shards.length && <button className="btn !h-8" onClick={() => void loadAll()}>{data.loadingAll ? "载入中…" : "载入全库"}</button>}
         <ShareBtn />
       </PageHead>
       <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
@@ -175,7 +274,7 @@ export function Deals() {
         <Stat label="高口碑 90%+" value={num(stats.good)} sub="且 100+ 评测" />
         <Stat label="48 小时内结束" value={num(stats.ending)} sub={`${num(stats.deep)} 款 -75% 以上`} />
       </div>
-      <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="grid gap-2.5 lg:grid-cols-[minmax(0,1fr)_320px]">
         <Section title="折扣力度分布" sub="点击柱子按最低折扣筛选" dense>
           <Bars
             height={132}
@@ -189,6 +288,25 @@ export function Deals() {
         </Section>
         <Section title="打折最多的标签" dense>
           <HBars format={(v) => `${Math.round(v)}%`} data={tagDiscount} />
+        </Section>
+      </div>
+      <div className="grid gap-2.5 xl:grid-cols-[minmax(0,1fr)_360px]">
+        <Section title="口碑 × 折扣" sub="横轴好评率，纵轴折扣力度，点越大评测越多；框选可以直接筛掉一半噪声" dense>
+          <Scatter
+            height={240}
+            xLabel="好评率 %"
+            yLabel="折扣 %"
+            dots={scatterDots}
+            onClick={(id) => go(`/game/${id}`)}
+            onBrush={(ids) => { if (ids.length) toast(`已选中 ${ids.length} 款，可在下方列表继续筛选`); }}
+          />
+        </Section>
+        <Section title="折扣结束时间" sub="未来 7 天每天有多少款折扣到期" dense>
+          <Bars
+            height={140}
+            data={ending.map(([label, n]) => ({ label, value: n }))}
+          />
+          <p className="mt-1 text-[12px] text-mute">折扣结束后价格通常回到原价，收藏后可以在到价时收到提醒。</p>
         </Section>
       </div>
       <Tabs
@@ -236,10 +354,28 @@ export function Library() {
     return { win, mac, linux, cn, audio, deck, pad, free };
   }, [list]);
   const rate = (n: number) => (list.length ? (n / list.length) * 100 : 0);
+  const overview = useMemo(() => {
+    const withPct = list.filter((g) => g.pct >= 0);
+    const paid = list.filter((g) => g.price > 0);
+    const tagCount = new Map<number, number>();
+    for (const g of list) for (const t of g.tags.slice(0, 3)) tagCount.set(t, (tagCount.get(t) || 0) + 1);
+    const topTags = [...tagCount]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 8)
+      .map(([t, n], i) => ({ label: data.meta.tags[t] ?? String(t), value: n, color: `var(--c${(i % 6) + 1})`, onClick: () => setQuery({ tag: String(t) }) }));
+    return {
+      rating: withPct.length ? median(withPct.map((g) => g.pct)) : 0,
+      price: paid.length ? median(paid.map((g) => g.price)) : 0,
+      online: list.reduce((a, g) => a + Math.max(0, g.players), 0),
+      fresh: list.filter((g) => isNew(g, 30)).length,
+      sale: list.filter((g) => g.discount > 0).length,
+      topTags,
+    };
+  }, [list, data.meta]);
 
   return (
     <>
-      <PageHead title="游戏库" sub={`收录 ${num(data.meta.total)} 款 Steam 游戏。默认载入热门库 ${num(data.meta.coreCount)} 款，长尾游戏滚动或筛选时按需加载。`}>
+      <PageHead title="游戏库" sub={`全库 ${num(data.meta.total)} 款 Steam 游戏全部可筛选：搜索、价格、好评、中文、Deck、平台、发售年份，条件会写进地址栏。`}>
         {data.loadedShards < data.meta.shards.length && (
           <button className="btn !h-8" disabled={data.loadingAll} onClick={() => void loadAll()}>
             {data.loadingAll ? `载入中 ${data.loadedShards}/${data.meta.shards.length}` : "载入全库"}
@@ -248,16 +384,27 @@ export function Library() {
         <ShareBtn />
       </PageHead>
       {pctLoaded < 100 && (
-        <div className="card flex flex-wrap items-center gap-2 px-2.5 py-2 text-[11.5px]">
+        <div className="card flex flex-wrap items-center gap-2 px-2.5 py-2 text-[12px]">
           <span className="text-mute">{data.loadingAll ? "正在载入长尾游戏" : "已载入"} {num(data.games.length)} / {num(data.meta.total)}</span>
           <span className="h-1.5 min-w-24 flex-1 overflow-hidden rounded-full bg-raise">
             <span className="block h-full rounded-full bg-accent transition-all" style={{ width: `${pctLoaded}%` }} />
           </span>
-          {!data.loadingAll && <button className="btn !h-7 !px-2 !text-[11px]" onClick={() => void loadAll()}>继续载入</button>}
+          {!data.loadingAll && <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => void loadAll()}>继续载入</button>}
         </div>
       )}
       <FilterBar search disc />
-      <div className="grid gap-3 xl:grid-cols-2">
+      <div className="grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
+        <Stat label="当前结果" value={num(list.length)} sub={`占全库 ${data.meta.total ? ((list.length / data.meta.total) * 100).toFixed(1) : 0}%`} />
+        <Stat label="中位好评" value={`${Math.round(overview.rating)}%`} sub="有评测的游戏" />
+        <Stat label="中位价格" value={overview.price ? yuan(Math.round(overview.price)) : "—"} sub="付费游戏中位" />
+        <Stat label="在线合计" value={num(overview.online)} sub="当前 Steam 在线" />
+        <Stat label="近 30 天新游" value={num(overview.fresh)} sub="按发售日" />
+        <Stat label="正在打折" value={`${list.length ? Math.round((overview.sale / list.length) * 100) : 0}%`} sub={`${num(overview.sale)} 款`} />
+      </div>
+      <div className="grid gap-2.5 xl:grid-cols-3">
+        <Section title="类型构成" sub="按当前结果里每款游戏的前 3 个标签统计" dense>
+          {overview.topTags.length ? <Donut data={overview.topTags} size={168} center={num(list.length)} sub="款" /> : <Empty compact title="没有结果" />}
+        </Section>
         <Section title="当前结果的支持情况" sub={`${list.length.toLocaleString()} 款`} dense>
           <div className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
             <HBars format={(v) => `${v.toFixed(1)}%`} data={[

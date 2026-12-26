@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import seed from "../data/seed.json";
 import { today } from "./util";
 
@@ -198,6 +198,32 @@ export function loadAll(): Promise<void> {
 }
 export const allLoaded = () => state.loadedShards >= state.meta.shards.length;
 
+/** 目录覆盖情况：页面用来显示「已载入 x / 19.5 万」 */
+export const coverage = () => ({
+  loaded: state.games.length,
+  total: state.meta.total,
+  shards: state.loadedShards,
+  shardTotal: state.meta.shards.length,
+  complete: state.loadedShards >= state.meta.shards.length,
+  loading: state.loadingAll,
+});
+
+/**
+ * 空闲时后台把长尾分片全部载入，让所有页面的数量、筛选、搜索都覆盖 19.5 万款。
+ * 省流量模式、慢速移动网络下不自动载入（页面里仍有「载入全库」按钮）。
+ */
+export function prefetchAll(): Promise<void> {
+  if (allPromise) return allPromise;
+  try {
+    const conn = (navigator as unknown as { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    if (conn?.saveData) return Promise.resolve();
+    if (matchMedia("(max-width: 767px)").matches && !/4g/.test(conn?.effectiveType ?? "4g")) return Promise.resolve();
+  } catch {
+    /* 老浏览器没有这些接口 */
+  }
+  return loadAll();
+}
+
 export const loadStaticDetail = (id: number) => fetchJSON<Detail>(`${base}d/${id}.json`).catch(() => null);
 
 // ---------- 实时详情兜底：静态文件里没有的游戏，打开详情时直接向 Steam 商店接口取 ----------
@@ -287,6 +313,72 @@ export async function loadDetail(id: number): Promise<{ detail: Detail | null; l
     },
     live: true,
   };
+}
+
+// ---------- 实时在线序列（页面打开期间逐分钟累积，并保存在本机） ----------
+const LIVE_KEY = "pp.live";
+type LiveStore = Record<string, [number, number][]>;
+function readLive(): LiveStore {
+  try {
+    return JSON.parse(localStorage.getItem(LIVE_KEY) || "{}") as LiveStore;
+  } catch {
+    return {};
+  }
+}
+let liveStore: LiveStore | null = null;
+function liveWrite(id: number, ts: number, players: number) {
+  liveStore ??= readLive();
+  const list = (liveStore[String(id)] ??= []);
+  if (list.length && list[list.length - 1][0] >= ts) return;
+  list.push([ts, players]);
+  liveStore[String(id)] = list.slice(-240);
+  try {
+    localStorage.setItem(LIVE_KEY, JSON.stringify(liveStore));
+  } catch {
+    /* 存储满了就只保留内存 */
+  }
+}
+
+/**
+ * 榜单 / 详情用的实时在线：首次读取本机历史，随后每隔 ms 拉一次 Steam 官方人数，
+ * 累积成一条会「长出来」的曲线。页面不可见时暂停。
+ */
+export function useLiveSeries(ids: number[], ms = 60000) {
+  const key = ids.slice(0, 8).join(",");
+  const [tick, setTick] = useState(0);
+  const [series, setSeries] = useState<Record<number, [number, number][]>>(() => {
+    liveStore ??= readLive();
+    const out: Record<number, [number, number][]> = {};
+    for (const id of ids.slice(0, 8)) out[id] = [...(liveStore[String(id)] ?? [])];
+    return out;
+  });
+  const [at, setAt] = useState(0);
+  const list = useMemo(() => key.split(",").filter(Boolean).map(Number), [key]);
+  useEffect(() => {
+    if (!list.length) return;
+    let live = true;
+    const pull = async () => {
+      const res = await Promise.all(list.map(async (id) => [id, await loadLivePlayers(id)] as const));
+      if (!live) return;
+      const next: Record<number, [number, number][]> = {};
+      for (const [id, r] of res) {
+        if (r) liveWrite(id, r.ts, r.players);
+        next[id] = [...(liveStore?.[String(id)] ?? [])];
+      }
+      setSeries(next);
+      setAt(Math.floor(Date.now() / 1000));
+      setTick((t) => t + 1);
+    };
+    void pull();
+    const timer = setInterval(() => {
+      if (document.visibilityState === "visible") void pull();
+    }, ms);
+    return () => {
+      live = false;
+      clearInterval(timer);
+    };
+  }, [key, ms]);
+  return { series, at, tick };
 }
 
 // ---------- 爬取增量 ----------

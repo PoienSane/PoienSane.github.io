@@ -39,12 +39,12 @@ function Adder() {
       {q && (
         <div className="absolute left-0 right-0 top-10 z-20 rounded-xl border border-line bg-surface p-1 shadow-pop">
           {hits.map((g, k) => (
-            <button key={g.id} className={cn("flex w-full items-center gap-2 rounded-lg px-1.5 py-1 text-left text-[12px]", k === i && "bg-raise")} onMouseEnter={() => setI(k)} onClick={() => add(g)}>
+            <button key={g.id} className={cn("flex w-full items-center gap-2 rounded-lg px-1.5 py-1 text-left text-[12.5px]", k === i && "bg-raise")} onMouseEnter={() => setI(k)} onClick={() => add(g)}>
               <GameImage g={g} kind="thumb" className="h-7 w-12" /><span className="min-w-0 flex-1 truncate">{g.name}</span><Plus size={13} className="text-faint" />
             </button>
           ))}
           {!hits.length && (
-            <p className="px-2 py-2 text-[11.5px] text-faint">
+            <p className="px-2 py-2 text-[12px] text-faint">
               没有匹配的游戏。
               <button className="ml-1 text-accent hover:underline" onClick={() => void loadAll()}>载入全库再搜</button>
             </p>
@@ -139,7 +139,7 @@ export default function Compare() {
               const pool = data.games.filter((g) => g.count >= 1000).slice(0, 400);
               const pick = [0, 1, 2, 3].map((k) => pool[(k * 97 + today()) % Math.max(1, pool.length)]).filter(Boolean);
               return pick.map((g) => (
-                <button key={g.id} className="flex items-center gap-1.5 rounded-lg border border-line px-1.5 py-1 text-[11.5px] hover:border-accent/50" onClick={() => compare.set([...ids, g.id])}>
+                <button key={g.id} className="flex items-center gap-1.5 rounded-lg border border-line px-1.5 py-1 text-[12px] hover:border-accent/50" onClick={() => compare.set([...ids, g.id])}>
                   <GameImage g={g} kind="thumb" className="h-6 w-10" />{g.name}<Plus size={11} className="text-faint" />
                 </button>
               ));
@@ -147,7 +147,7 @@ export default function Compare() {
           </div>
           {mySets.length > 0 && (
             <div className="mt-3 border-t border-line pt-2">
-              <div className="mb-1 text-[11px] text-mute">我的对比组</div>
+              <div className="mb-1 text-[11.5px] text-mute">我的对比组</div>
               <div className="flex flex-wrap gap-1.5">
                 {mySets.map((s) => (
                   <span key={s.name} className="chip !h-7">
@@ -190,7 +190,7 @@ export default function Compare() {
 
       <div className="card overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[520px] text-[12px]">
+          <table className="w-full min-w-[520px] text-[12.5px]">
             <thead>
               <tr className="border-b border-line">
                 <th className="w-28 px-2 py-2 text-left font-normal text-faint">指标</th>
@@ -199,7 +199,7 @@ export default function Compare() {
                     <div className="flex items-start gap-1.5">
                       <button className="min-w-0 flex-1 text-left" onClick={() => go(`/game/${g.id}`)}>
                         <GameImage g={g} className="mb-1 aspect-[460/215] w-full max-w-[170px]" />
-                        <span className="block truncate text-[12.5px] font-medium hover:text-accent" title={g.name}>{g.name}</span>
+                        <span className="block truncate text-[13px] font-medium hover:text-accent" title={g.name}>{g.name}</span>
                       </button>
                       <button className="icon-btn !h-6 !w-6" aria-label={`移除 ${g.name}`} onClick={() => compare.set(ids.filter((x) => x !== g.id))}><X size={12} /></button>
                     </div>
@@ -232,8 +232,8 @@ export default function Compare() {
                 {games.map((g) => (
                   <td key={g.id} className="px-2 py-1.5">
                     <div className="flex flex-wrap gap-1">
-                      <button className="btn !h-7 !px-2 !text-[11px]" onClick={() => go(`/game/${g.id}`)}>详情</button>
-                      <a className="btn !h-7 !px-2 !text-[11px]" href={`https://store.steampowered.com/app/${g.id}`} target="_blank" rel="noreferrer">Steam</a>
+                      <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => go(`/game/${g.id}`)}>详情</button>
+                      <a className="btn !h-7 !px-2 !text-[11.5px]" href={`https://store.steampowered.com/app/${g.id}`} target="_blank" rel="noreferrer">Steam</a>
                     </div>
                   </td>
                 ))}
@@ -244,15 +244,15 @@ export default function Compare() {
         </div>
       </div>
 
-      <div className="grid gap-3 xl:grid-cols-[300px_minmax(0,1fr)]">
+      <div className="grid gap-2.5 xl:grid-cols-[300px_minmax(0,1fr)]">
         <Section title="五维雷达" sub="按当前对比组归一化" dense>
           {radar ? <Radar axes={radar.axes} series={radar.series} size={260} /> : <Skeleton h={200} />}
-          <p className="mt-1 text-[10.5px] text-faint">评测热度与在线按组内最大值归一化，仅用于相对比较。</p>
+          <p className="mt-1 text-[11px] text-faint">评测热度与在线按组内最大值归一化，仅用于相对比较。</p>
         </Section>
         <Section
           title="在线曲线叠加"
           sub="需要 Supabase 采集数据"
-          extra={!liveOn ? <button className="btn !h-7 !px-2 !text-[11px]" onClick={() => setLiveOn(true)}>读取云端历史</button> : null}
+          extra={!liveOn ? <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => setLiveOn(true)}>读取云端历史</button> : null}
           dense
         >
           {!liveOn ? (
@@ -298,19 +298,19 @@ export default function Compare() {
             </div>
           )}
         </div>
-        <p className="mt-2 text-[10.5px] text-faint">分享链接形如 <code>#/compare?ids={ids.join(",")}</code>，打开后会自动还原这一组对比。</p>
+        <p className="mt-2 text-[11px] text-faint">分享链接形如 <code>#/compare?ids={ids.join(",")}</code>，打开后会自动还原这一组对比。</p>
       </Section>
 
       {games.length === 1 && (
         <div className="card"><Empty compact title="再选一款才能对比" hint="对比至少需要 2 款游戏。" action={<button className="btn btn-primary" onClick={() => go("/library")}>继续挑</button>} /></div>
       )}
       {missing > 0 && (
-        <div className="card flex items-center gap-2 px-2.5 py-2 text-[11.5px] text-mute">
+        <div className="card flex items-center gap-2 px-2.5 py-2 text-[12px] text-mute">
           <span>有 {missing} 款还没在本地目录中找到。</span>
-          <button className="btn !h-7 !px-2 !text-[11px]" disabled={data.loadingAll} onClick={() => void loadAll()}>{data.loadingAll ? "载入中…" : "载入全库"}</button>
+          <button className="btn !h-7 !px-2 !text-[11.5px]" disabled={data.loadingAll} onClick={() => void loadAll()}>{data.loadingAll ? "载入中…" : "载入全库"}</button>
         </div>
       )}
-      <p className="text-[10.5px] text-faint">对比中的价格与好评来自本次爬取快照；在线曲线与价格历史需要数据库采集，缺失时不影响其余指标。</p>
+      <p className="text-[11px] text-faint">对比中的价格与好评来自本次爬取快照；在线曲线与价格历史需要数据库采集，缺失时不影响其余指标。</p>
     </>
   );
 }
