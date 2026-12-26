@@ -346,27 +346,43 @@ function liveWrite(id: number, ts: number, players: number) {
 export function useLiveSeries(ids: number[], ms = 60000) {
   const key = ids.slice(0, 8).join(",");
   const [tick, setTick] = useState(0);
+  const [at, setAt] = useState(0);
+  const [err, setErr] = useState(0);
   const [series, setSeries] = useState<Record<number, [number, number][]>>(() => {
     liveStore ??= readLive();
     const out: Record<number, [number, number][]> = {};
     for (const id of ids.slice(0, 8)) out[id] = [...(liveStore[String(id)] ?? [])];
     return out;
   });
-  const [at, setAt] = useState(0);
   const list = useMemo(() => key.split(",").filter(Boolean).map(Number), [key]);
   useEffect(() => {
     if (!list.length) return;
-    let live = true;
+    let alive = true;
+    // 没有本机样本时，先用最近一次采集到的在线人数打底，图表不会从空开始
+    liveStore ??= readLive();
+    const store = liveStore;
+    const now = Math.floor(Date.now() / 1000);
+    for (const id of list) {
+      if (store[String(id)]?.length) continue;
+      const g = getData()?.byId.get(id);
+      if (g && g.players > 0) store[String(id)] = [[now, g.players]];
+    }
+    setSeries(Object.fromEntries(list.map((id) => [id, [...(store[String(id)] ?? [])]])));
     const pull = async () => {
       const res = await Promise.all(list.map(async (id) => [id, await loadLivePlayers(id)] as const));
-      if (!live) return;
+      if (!alive) return;
+      let ok = 0;
       const next: Record<number, [number, number][]> = {};
       for (const [id, r] of res) {
-        if (r) liveWrite(id, r.ts, r.players);
-        next[id] = [...(liveStore?.[String(id)] ?? [])];
+        if (r) {
+          ok++;
+          liveWrite(id, r.ts, r.players);
+        }
+        next[id] = [...(store[String(id)] ?? [])];
       }
       setSeries(next);
-      setAt(Math.floor(Date.now() / 1000));
+      setErr(ok ? 0 : (n) => n + 1);
+      if (ok) setAt(Math.floor(Date.now() / 1000));
       setTick((t) => t + 1);
     };
     void pull();
@@ -374,11 +390,11 @@ export function useLiveSeries(ids: number[], ms = 60000) {
       if (document.visibilityState === "visible") void pull();
     }, ms);
     return () => {
-      live = false;
+      alive = false;
       clearInterval(timer);
     };
   }, [key, ms]);
-  return { series, at, tick };
+  return { series, at, tick, err };
 }
 
 // ---------- 爬取增量 ----------
