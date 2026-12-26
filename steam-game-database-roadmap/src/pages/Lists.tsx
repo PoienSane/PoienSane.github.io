@@ -98,7 +98,7 @@ export function Rank() {
         <div className="grid gap-2.5 xl:grid-cols-[minmax(0,1fr)_340px]">
           <Section
             title="实时在线曲线"
-            sub={`前 ${tracking.length} 名 · 每分钟向 Steam 官方拉取一次；曲线随停留时间变长${live.at ? ` · ${ago(live.at)}更新` : ""}`}
+            sub={`前 ${tracking.length} 名 · 停留期间每分钟向 Steam 官方取一次在线人数，首个点是最近一次采集值${live.at ? ` · ${ago(live.at)}更新` : ""}${live.err ? " · 接口暂时没响应，正在重试" : ""}`}
             extra={<span className="chip !h-6" data-on="true"><i className="live-dot" />LIVE</span>}
             dense
           >
@@ -107,8 +107,8 @@ export function Rank() {
             ) : (
               <div className="space-y-2">
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[12.5px] text-mute">
-                  <span>正在积累实时样本：每个点就代表一次刷新，多停留几分钟就能看到走势。</span>
-                  <span className="text-faint">{live.at ? `最近一次 ${ago(live.at)}` : "首次拉取中…"}</span>
+                  <span>曲线正在积累：每个点就是一次刷新，多停留几分钟就能看出走势。</span>
+                  <span className="text-faint">{live.at ? `最近一次 ${ago(live.at)}` : live.err ? "Steam 在线接口这次没响应，会自动重试" : "首次拉取中…"}</span>
                 </div>
                 <div className="grid gap-2 sm:grid-cols-3">
                   {tracking.slice(0, 3).map((id) => {

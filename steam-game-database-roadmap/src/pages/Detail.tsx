@@ -250,7 +250,21 @@ function Body({ g }: { g: Game }) {
     return merged.filter((p) => p[0] >= cut);
   }, [merged, range]);
 
-  const windowPct = pos == null ? null : Math.round((1 - pos) * 100);
+  const windowPct = prices.length < 5 || pos == null ? null : Math.round((1 - pos) * 100);
+  // 评测走势：把 Steam 的评测直方图按月汇总成「当月好评率」，让详情页有一条真正的曲线
+  const reviewTrend = useMemo(() => {
+    const months = new Map<number, [number, number]>();
+    for (const [date, up, down] of d?.hist ?? []) {
+      const t = new Date(date * 1000);
+      const k = Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), 1) / 1000;
+      const cur = months.get(k) ?? [0, 0];
+      months.set(k, [cur[0] + up, cur[1] + down]);
+    }
+    return [...months]
+      .sort((a, b) => a[0] - b[0])
+      .slice(-24)
+      .map(([k, [up, down]]) => [k, Math.round((up / Math.max(1, up + down)) * 100)] as [number, number]);
+  }, [d]);
   const plat = [g.flags & F.win && "Windows", g.flags & F.mac && "macOS", g.flags & F.linux && "Linux"].filter(Boolean) as string[];
 
   return (
@@ -342,7 +356,7 @@ function Body({ g }: { g: Game }) {
         <Stat label="好评率" value={g.pct >= 0 ? `${g.pct}%` : "—"} sub={`Wilson 修正 ${(g.wilson * 100).toFixed(1)}%`} />
         <Stat label="中文区口碑" value={g.cnCount > 0 ? `${g.cnPct}%` : "—"} sub={g.cnCount > 0 ? `${g.cnPct - g.pct >= 0 ? "+" : ""}${g.cnPct - g.pct} 对比总体` : "暂无中文评测"} />
         <Stat label="发售" value={g.day ? dateOfDay(g.day).slice(0, 7) : "未定"} sub={g.day ? `${Math.max(0, Math.round((today() - g.day) / 365))} 年前` : "待定"} />
-        <Stat label="记录价格" value={minPrice != null ? yuan(minPrice) : yuan(g.price)} sub={windowPct != null ? `当前处于历史 ${windowPct}% 分位` : "暂无价格历史"} />
+        <Stat label="记录价格" value={minPrice != null ? yuan(minPrice) : yuan(g.price)} sub={windowPct != null ? `当前处于记录区间 ${windowPct}% 分位` : "记录不足，先按原价看"} />
       </div>
 
       <Tabs items={TABS} value={tab} onChange={(v) => setQuery({ tab: v === "overview" ? null : v })} />
@@ -396,6 +410,18 @@ function Body({ g }: { g: Game }) {
                 ))}
               </dl>
             </Section>
+            {reviewTrend.length > 1 && (
+              <Section title="评测走势" dense sub="Steam 评测直方图按月汇总的当月好评率，最近 24 个月" extra={<button className="btn-ghost !h-6" onClick={() => setQuery({ tab: "reviews" })}>评测页</button>}>
+                <LineChart
+                  height={132}
+                  name={`detail-review-${g.id}`}
+                  series={[{ name: "当月好评率", data: reviewTrend, color: "var(--c1)" }]}
+                  format={(v) => `${Math.round(v)}%`}
+                  xFormat={(t) => `${new Date(t * 1000).getFullYear()}/${new Date(t * 1000).getMonth() + 1}`}
+                  markers={[[Math.floor(Date.now() / 1000), "今天"]]}
+                />
+              </Section>
+            )}
             <Section title="真实价格判断" dense info="依据站内记录的历史价格区间计算，区间越短越不准。">
               <div className="flex items-baseline gap-2">
                 <span className="text-[20px] font-semibold">{yuan(g.price)}</span>
