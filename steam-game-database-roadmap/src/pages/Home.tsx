@@ -145,7 +145,7 @@ export default function Home() {
 
       <div className="grid grid-cols-1 gap-2.5 xl:grid-cols-[minmax(0,1fr)_510px]">
         <Spotlight list={ranks.slice(0, 7)} />
-        <Panel title={<span className="flex items-center gap-2"><i className="live-dot" />实时在线前 10</span>} extra={<>{at ? <span>采样于 {ago(at)}</span> : loading ? "连接中…" : "热榜快照"}<a className="text-accent" href="#/rank">完整榜单 →</a></>}>
+        <Panel title={<span className="flex items-center gap-2"><i className="live-dot" />实时在线前 10</span>} extra={<>{at ? <span>采样于 {ago(at)}</span> : loading ? (ranks.length ? "热榜快照" : "连接中…") : "热榜快照"}<a className="text-accent" href="#/rank">完整榜单 →</a></>}>
           <div className="flex flex-1 flex-col justify-between">
             {ranks.slice(0, 10).map((r, i) => (
               <Line key={r.g.id} rank={i + 1} g={r.g} sub={<><span className="text-faint">峰值 <span className="num">{num(r.peak)}</span></span>{r.series.length > 1 && <Delta v={r.change} />}</>}
