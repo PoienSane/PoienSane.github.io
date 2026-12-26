@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { PALETTE, Spark, TimeChart } from "../components/charts";
-import { Actions, Card, Delta, Grid, Head, Img, Kpi, Line, Live, Panel, Price, Score, Seg, Skel, released, releaseText } from "../components/ui";
+import { Actions, Card, Delta, Grid, Head, Img, Kpi, Line, Live, Panel, Price, Rail, Score, Seg, Skel, released, releaseText } from "../components/ui";
 import { useAsync } from "../lib/cloud";
 import { F, loadChanges, loadInfo, shotChain, useData, type ChangeKind, type Game, type Info } from "../lib/data";
 import { useBoard, useSite, type Ranked } from "../lib/hooks";
-import { recent } from "../lib/user";
+import { recent, watchlist } from "../lib/user";
 import { ago, dateOf, num, today } from "../lib/util";
 
 function Spotlight({ list }: { list: Ranked[] }) {
@@ -83,6 +83,20 @@ export default function Home() {
     };
   }, [data.games]);
   const recents = recent.use().map((id) => data.byId.get(id)).filter((x): x is Game => !!x);
+  // 按收藏 + 最近浏览的口味（前三个标签的偏好度）推荐，冷启动时不显示
+  const own = watchlist.use();
+  const forYou = useMemo(() => {
+    const seed = [...own.map((w) => data.byId.get(w.id)), ...recents].filter((g): g is Game => !!g);
+    if (seed.length < 2) return [];
+    const weight = new Map<number, number>();
+    seed.forEach((g) => g.tags.slice(0, 3).forEach((t) => weight.set(t, (weight.get(t) ?? 0) + 1)));
+    const top = [...weight].sort((a, b) => b[1] - a[1]).slice(0, 4).map((x) => x[0]);
+    const skip = new Set(seed.map((g) => g.id));
+    return data.games
+      .filter((g) => !skip.has(g.id) && g.count > 500 && g.pct >= 80 && g.tags.filter((t) => top.includes(t)).length >= 2)
+      .sort((a, b) => b.wilson * Math.log10(b.count + 10) - a.wilson * Math.log10(a.count + 10))
+      .slice(0, 12);
+  }, [own, recents, data.games.length]);
   const movers = useMemo(() => ranks.filter((m) => m.base > 800 && m.series.length > 2).sort((a, b) => b.change - a.change), [ranks]);
   // 类型入口：一次遍历同时统计款数并挑一张封面，避免 12 次全表扫描
   const genres = useMemo(() => {
@@ -187,6 +201,15 @@ export default function Home() {
           </a>
         ))}
       </div>
+
+      {forYou.length > 0 && (
+        <>
+          <Head title="按你的口味推荐" more="/shelf">
+            <span className="text-[12.5px] text-faint">来自收藏与最近浏览的标签偏好</span>
+          </Head>
+          <Rail>{forYou.slice(0, 10).map((g) => <Card key={g.id} g={g} />)}</Rail>
+        </>
+      )}
 
       {recents.length > 0 && (<><Head title="最近浏览" /><div className="wides">{recents.slice(0, 6).map((g) => <Card key={g.id} g={g} />)}</div></>)}
     </>

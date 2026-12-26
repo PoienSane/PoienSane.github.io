@@ -102,7 +102,7 @@ export function TimeChart({ series, height = 260, fmt = num, area, zero = true, 
       {!all.length ? (
         <div style={{ height }} className="grid place-items-center text-faint">暂无可绘制的数据</div>
       ) : (
-        <svg width={w} height={height} className="block touch-pan-y"
+        <svg width={w} height={height} className="block touch-pan-y" role="img" aria-label="时间序列曲线，可左右移动查看读数"
           onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setHx(Math.max(L, Math.min(w - R, e.clientX - r.left))); }}
           onPointerLeave={() => setHx(null)}>
           {[0, 1, 2, 3, 4].map((i) => {
@@ -134,7 +134,7 @@ export function TimeChart({ series, height = 260, fmt = num, area, zero = true, 
         </svg>
       )}
       {hx != null && rows.length > 0 && (
-        <div className="pointer-events-none absolute top-2 z-10 rounded-lg border border-line bg-bg/95 px-2.5 py-1.5 text-[13px] shadow-xl" style={hx > w / 2 ? { right: w - hx + 12 } : { left: hx + 12 }}>
+        <div className="pointer-events-none absolute top-2 z-10 max-h-[calc(100%-16px)] overflow-hidden rounded-lg border border-line bg-bg/95 px-2.5 py-1.5 text-[13px] shadow-xl" style={hx > w / 2 ? { right: w - hx + 12 } : { left: hx + 12 }}>
           <div className="text-faint">{stamp(rows[0].p[0], Math.min(x1 - x0, 3 * 86400))}</div>
           {rows.slice(0, 10).map(({ s, p }) => (
             <div key={s.name} className="flex items-center gap-2 whitespace-nowrap">

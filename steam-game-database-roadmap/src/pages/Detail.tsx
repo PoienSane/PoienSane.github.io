@@ -142,13 +142,17 @@ const REGIONS: [string, string][] = [["cn", "国区"], ["us", "美区"], ["jp", 
 function Regions({ id }: { id: number }) {
   const r = useAsync(`regions-${id}`, () => Promise.all(REGIONS.map(([k]) => live<{ text: string; discount: number }>(id, `price_${k}`))));
   if (r.loading) return <Skel h={70} />;
+  const empty = !r.data || r.data.every((x) => !x);
   return (
-    <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-5">
-      {REGIONS.map(([k, name], i) => {
-        const p = r.data?.[i];
-        return <div key={k} className="rounded-lg bg-raise px-2.5 py-1.5"><div className="text-[12.5px] text-faint">{name}{p?.discount ? <span className="num ml-1 text-up">-{p.discount}%</span> : null}</div><div className="num truncate text-[16px] font-bold">{p?.text ?? "—"}</div></div>;
-      })}
-    </div>
+    <>
+      <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-5">
+        {REGIONS.map(([k, name], i) => {
+          const p = r.data?.[i];
+          return <div key={k} className="rounded-lg bg-raise px-2.5 py-1.5"><div className="text-[12.5px] text-faint">{name}{p?.discount ? <span className="num ml-1 text-up">-{p.discount}%</span> : null}</div><div className="num truncate text-[16px] font-bold">{p?.text ?? "—"}</div></div>;
+        })}
+      </div>
+      {empty && <p className="m-0 mt-1.5 text-[12px] leading-relaxed text-faint">各区实时价来自云端查询（Supabase + Steam 接口），当前连不上时显示「—」；国区价格仍取自本地目录。</p>}
+    </>
   );
 }
 
