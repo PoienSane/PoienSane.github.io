@@ -148,7 +148,7 @@ if (inBtn) {
 
 // 4. 搜索：输入关键词后结果即时更新，且写进 URL
 await nav("/search?q=");
-const searchInput = rootEl.querySelector('input[type="search"], input[placeholder*="搜索"], input');
+const searchInput = rootEl.querySelector('input[aria-label="搜索游戏"]') ?? rootEl.querySelector('main input, .page input, input[placeholder*="例如"]') ?? rootEl.querySelector('input');
 if (searchInput) {
   await type(searchInput, "dota");
   const t = text();

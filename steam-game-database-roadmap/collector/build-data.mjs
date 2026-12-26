@@ -9,9 +9,9 @@ const LIMIT = Number(process.env.LIMIT || 0);
 const CORE_SIZE = 15000;
 const SHARD_SIZE = 25000;
 // 详情覆盖：标准档（简介/截图/语言，批量接口）约 DETAIL_COUNT 款；精细档（评价历史/公告/成就，逐款接口）约 RICH_COUNT 款。
-const DETAIL_COUNT = Number(process.env.DETAILS || 4000);
-const RICH_COUNT = Number(process.env.RICH_DETAILS || 900);
-const PLAYER_COUNT = Number(process.env.PLAYERS || 8000);
+const DETAIL_COUNT = Number(process.env.DETAILS || 6000);
+const RICH_COUNT = Number(process.env.RICH_DETAILS || 1200);
+const PLAYER_COUNT = Number(process.env.PLAYERS || 12000);
 const API = "https://api.steampowered.com";
 const STORE = "https://store.steampowered.com";
 const ctx = { language: "schinese", country_code: "CN" };

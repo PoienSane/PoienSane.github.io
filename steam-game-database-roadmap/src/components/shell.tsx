@@ -16,7 +16,7 @@ export const NAV: { group: string; items: [string, string, typeof Home, string][
 ];
 export const TITLES: Record<string, string> = {
   "": "总览", pulse: "增量动态", rank: "榜单", deals: "折扣", library: "游戏库", discover: "选游台", compare: "对比", tags: "标签",
-  insights: "市场洞察", shelf: "收藏夹", status: "数据状态", settings: "设置", help: "帮助与反馈", game: "游戏详情", search: "搜索",
+  insights: "市场洞察", shelf: "收藏夹", status: "数据状态", settings: "设置", help: "帮助与反馈", game: "游戏详情", search: "搜索", tag: "标签详情",
 };
 
 export function useTheme() {
@@ -94,7 +94,7 @@ function Notifications({ open, onClose, notes }: { open: boolean; onClose: () =>
       ) : (
         <div className="space-y-1">
           <div className="flex items-center justify-between pb-1">
-            <span className="text-[11px] text-faint">{notes.length} 条 · 未读 {notes.filter((n) => !seen.includes(n.key)).length}</span>
+            <span className="text-[11.5px] text-faint">{notes.length} 条 · 未读 {notes.filter((n) => !seen.includes(n.key)).length}</span>
             <button className="btn-ghost" onClick={() => seenNotes.set(notes.map((n) => n.key))}>全部标记已读</button>
           </div>
           {notes.map((n) => (
@@ -105,10 +105,10 @@ function Notifications({ open, onClose, notes }: { open: boolean; onClose: () =>
             >
               <GameImage g={n.g} kind="thumb" className="h-9 w-[64px]" />
               <span className="min-w-0 flex-1">
-                <span className="block truncate text-[12.5px]">{n.g.name}</span>
-                <span className="block truncate text-[10.5px] text-faint">{n.detail}</span>
+                <span className="block truncate text-[13px]">{n.g.name}</span>
+                <span className="block truncate text-[11px] text-faint">{n.detail}</span>
               </span>
-              <span className={cn("shrink-0 text-[11px]", n.tone === "good" ? "text-good" : n.tone === "bad" ? "text-bad" : "text-accent")}>{n.title}</span>
+              <span className={cn("shrink-0 text-[11.5px]", n.tone === "good" ? "text-good" : n.tone === "bad" ? "text-bad" : "text-accent")}>{n.title}</span>
               {!seen.includes(n.key) && <i className="h-1.5 w-1.5 shrink-0 rounded-full bg-bad" />}
             </button>
           ))}
@@ -123,12 +123,12 @@ function Toasts() {
   return (
     <div className="pointer-events-none fixed bottom-20 right-3 z-[70] flex flex-col items-end gap-1.5 sm:bottom-6" role="status" aria-live="polite">
       {list.map((t) => (
-        <div key={t.id} className="rise pointer-events-auto flex max-w-[88vw] items-center gap-2.5 rounded-xl border border-line bg-surface px-3 py-2 text-[12.5px] shadow-pop">
+        <div key={t.id} className="rise pointer-events-auto flex max-w-[88vw] items-center gap-2.5 rounded-xl border border-line bg-surface px-3 py-2 text-[13px] shadow-pop">
           <span className={cn("h-1.5 w-1.5 rounded-full", t.kind === "bad" ? "bg-bad" : t.kind === "warn" ? "bg-gold" : "bg-good")} />
           <span className="min-w-0">{t.text}</span>
           {t.undo && (
             <button
-              className="ml-1 shrink-0 text-[12px] text-accent hover:underline"
+              className="ml-1 shrink-0 text-[12.5px] text-accent hover:underline"
               onClick={() => { t.undo!(); toasts.set((l) => l.filter((x) => x.id !== t.id)); }}
             >
               撤销
@@ -145,7 +145,7 @@ function Nav({ notes, changes, onPick }: { notes: number; changes: Changes | nul
   const cur = route.parts[0] ?? "";
   const cmp = compare.use().length;
   return (
-    <nav className="space-y-3">
+    <nav className="space-y-2.5">
       {NAV.map((g) => (
         <div key={g.group}>
           <div className="px-2 pb-1 text-[10px] font-medium tracking-[0.14em] text-faint">{g.group}</div>
@@ -158,10 +158,8 @@ function Nav({ notes, changes, onPick }: { notes: number; changes: Changes | nul
                 href={`#/${path}`}
                 onClick={onPick}
                 aria-current={on ? "page" : undefined}
-                className={cn(
-                  "flex items-center gap-2 rounded-lg px-2 py-[5px] text-[12.5px] transition-colors",
-                  on ? "bg-accent/10 font-medium text-accent" : "text-mute hover:bg-raise hover:text-fg",
-                )}
+                className="rail-link"
+                data-on={on}
               >
                 <Icon size={15} strokeWidth={1.7} />
                 {label}
@@ -201,12 +199,12 @@ function Onboarding({ onOpenHelp }: { onOpenHelp: () => void }) {
     setShow(false);
   };
   return (
-    <div className="card rise flex flex-wrap items-center gap-x-4 gap-y-1.5 px-3 py-2 text-[11.5px] text-mute">
-      <b className="text-[12px] font-semibold text-fg">三步上手</b>
+    <div className="card rise flex flex-wrap items-center gap-x-4 gap-y-1.5 px-3 py-2 text-[12px] text-mute">
+      <b className="text-[12.5px] font-semibold text-fg">三步上手</b>
       <button className="flex items-center gap-1 hover:text-fg" onClick={onOpenHelp}><kbd className="kbd">⌘K</kbd> 搜索游戏、页面与操作</button>
       <span className="flex items-center gap-1"><Bookmark size={12} />收藏后可设目标价，到价提醒</span>
       <span className="flex items-center gap-1"><Scale size={12} />最多 6 款并排对比</span>
-      <button className="btn ml-auto !h-6 !px-2 !text-[11px]" onClick={done}>知道了</button>
+      <button className="btn ml-auto !h-6 !px-2 !text-[11.5px]" onClick={done}>知道了</button>
     </div>
   );
 }
@@ -272,7 +270,7 @@ function Palette({ close, openHelp }: { close: () => void; openHelp: () => void 
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="搜索游戏、页面或操作（支持拼音首字母、AppID）"
-            className="h-8 flex-1 bg-transparent text-[13px] outline-none placeholder:text-faint"
+            className="h-8 flex-1 bg-transparent text-[13.5px] outline-none placeholder:text-faint"
             aria-label="搜索"
             onKeyDown={(e) => {
               if (e.key === "ArrowDown") { e.preventDefault(); setI((x) => Math.min(x + 1, items.length - 1)); }
@@ -292,14 +290,14 @@ function Palette({ close, openHelp }: { close: () => void; openHelp: () => void 
                 {rec.slice(0, 6).map((g) => (
                   <button key={g.id} className="group w-[92px] shrink-0 text-left" onClick={() => run({ key: `r${g.id}`, label: g.name, kind: "游戏", icon: null, run: () => go(`/game/${g.id}`) })}>
                     <GameImage g={g} className="aspect-[460/215] w-full transition-opacity group-hover:opacity-80" />
-                    <span className="mt-0.5 block truncate text-[10.5px] text-mute">{g.name}</span>
+                    <span className="mt-0.5 block truncate text-[11px] text-mute">{g.name}</span>
                   </button>
                 ))}
               </div>
             </>
           )}
           {items.length === 0 ? (
-            <div className="px-3 py-6 text-center text-[12px] text-faint">
+            <div className="px-3 py-6 text-center text-[12.5px] text-faint">
               没有匹配结果。
               <button className="ml-1 text-accent hover:underline" onClick={() => { close(); void loadAll().then(() => toast("全库已载入，再搜一次")); }}>载入全库再搜</button>
             </div>
@@ -313,8 +311,8 @@ function Palette({ close, openHelp }: { close: () => void; openHelp: () => void 
               >
                 <span className="grid h-7 w-11 shrink-0 place-items-center overflow-hidden rounded text-faint">{c.icon}</span>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate text-[12.5px]">{c.label}</span>
-                  {c.hint && <span className="block truncate text-[10.5px] text-faint">{c.hint}</span>}
+                  <span className="block truncate text-[13px]">{c.label}</span>
+                  {c.hint && <span className="block truncate text-[11px] text-faint">{c.hint}</span>}
                 </span>
                 <span className="shrink-0 text-[10px] text-faint">{c.kind}</span>
                 {k === i && <CornerDownLeft size={12} className="shrink-0 text-faint" />}
@@ -322,11 +320,149 @@ function Palette({ close, openHelp }: { close: () => void; openHelp: () => void 
             ))
           )}
         </div>
-        <div className="flex flex-wrap items-center gap-3 border-t border-line px-3 py-1.5 text-[10.5px] text-faint">
+        <div className="flex flex-wrap items-center gap-2.5 border-t border-line px-3 py-1.5 text-[11px] text-faint">
           <span className="flex items-center gap-1"><kbd className="kbd">↑</kbd><kbd className="kbd">↓</kbd> 选择</span>
           <span className="flex items-center gap-1"><kbd className="kbd">Enter</kbd> 打开</span>
           <button className="ml-auto flex items-center gap-1 hover:text-fg" onClick={() => { close(); openHelp(); }}><Keyboard size={11} />全部快捷键</button>
         </div>
+      </div>
+    </div>
+  );
+}
+
+/** 顶部实时搜索：输入即出结果，Enter 进入搜索页，⌘K 仍可打开命令面板 */
+function QuickSearch() {
+  const data = useData();
+  const [q, setQ] = useState("");
+  const [open, setOpen] = useState(false);
+  const [i, setI] = useState(0);
+  const debounced = useDebounced(q, 110);
+  const hits = useMemo(() => (debounced.trim() ? search(debounced, 6) : []), [debounced, data.version]);
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const away = (e: MouseEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
+    addEventListener("mousedown", away);
+    return () => removeEventListener("mousedown", away);
+  }, []);
+  useEffect(() => setI(0), [debounced]);
+  const pick = (id?: number) => {
+    setOpen(false);
+    setQ("");
+    if (id) go(`/game/${id}`);
+  };
+  const submit = () => {
+    if (!q.trim()) return;
+    setOpen(false);
+    go(`/search?q=${encodeURIComponent(q.trim())}`);
+  };
+  return (
+    <div ref={box} className="relative hidden w-full max-w-[420px] sm:block">
+      <div className={cn("flex h-8 items-center gap-1.5 rounded-lg border bg-surface px-2 transition-colors", open ? "border-accent/60" : "border-line")}>
+        <Search size={14} className="shrink-0 text-faint" />
+        <input
+          value={q}
+          onChange={(e) => { setQ(e.target.value); setOpen(true); }}
+          onFocus={() => setOpen(true)}
+          onKeyDown={(e) => {
+            if (e.key === "ArrowDown") { e.preventDefault(); setI((x) => Math.min(x + 1, hits.length - 1)); }
+            else if (e.key === "ArrowUp") { e.preventDefault(); setI((x) => Math.max(x - 1, 0)); }
+            else if (e.key === "Enter" && !e.nativeEvent.isComposing) { if (hits[i] && open) pick(hits[i].id); else submit(); }
+            else if (e.key === "Escape") { setOpen(false); (e.target as HTMLInputElement).blur(); }
+          }}
+          placeholder="搜索游戏名、拼音首字母或 AppID"
+          aria-label="全站搜索"
+          className="min-w-0 flex-1 bg-transparent text-[13.5px] outline-none placeholder:text-faint"
+        />
+        <button className="shrink-0" title="打开命令面板" aria-label="打开命令面板" onClick={() => document.dispatchEvent(new KeyboardEvent("keydown", { key: "k", metaKey: true, bubbles: true }))}>
+          <kbd className="kbd">⌘K</kbd>
+        </button>
+      </div>
+      {open && q.trim() && (
+        <div className="absolute left-0 right-0 top-[38px] z-40 overflow-hidden rounded-lg border border-line bg-surface shadow-pop">
+          {!hits.length ? (
+            <div className="px-3 py-3 text-[12.5px] text-mute">
+              没有匹配「{q.trim()}」的游戏
+              <button className="ml-2 text-accent hover:underline" onClick={submit}>进入搜索页</button>
+            </div>
+          ) : (
+            hits.map((g, idx) => (
+              <button
+                key={g.id}
+                onMouseEnter={() => setI(idx)}
+                onClick={() => pick(g.id)}
+                className={cn("flex w-full items-center gap-2 px-2 py-1.5 text-left", idx === i ? "bg-raise" : "hover:bg-raise/70")}
+              >
+                <GameImage g={g} kind="thumb" className="h-7 w-12" />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-[13px]">{g.name}</span>
+                  <span className="block text-[11.5px] text-faint">{g.count ? `${num(g.count)} 评测 · ${g.pct}%` : "暂无评测"}</span>
+                </span>
+                <span className="shrink-0 text-[12px] text-mute">{yuan(g.price)}</span>
+              </button>
+            ))
+          )}
+          <button className="flex w-full items-center justify-between border-t border-line px-2 py-1.5 text-[12px] text-mute hover:bg-raise" onClick={submit}>
+            <span>搜索「{q.trim()}」的全部结果</span>
+            <span className="text-faint">Enter</span>
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** 目录载入进度：后台把长尾分片补齐，让所有页面都能覆盖 19.5 万款 */
+function CatalogChip() {
+  const data = useData();
+  const done = data.meta.shards.length > 0 && data.loadedShards >= data.meta.shards.length;
+  const pct = done ? 100 : Math.round((data.loadedShards / Math.max(1, data.meta.shards.length)) * 100);
+  return (
+    <button
+      className="hidden items-center gap-1.5 rounded-md px-1.5 py-1 text-[12px] text-mute transition-colors hover:text-fg md:inline-flex"
+      title={done ? `已载入全库 ${num(data.games.length)} 款` : `长尾数据载入中：${data.loadedShards}/${data.meta.shards.length} 个分片`}
+      onClick={() => void loadAll().then(() => toast(`全库 ${num(data.games.length)} 款已就绪`))}
+    >
+      <span className="relative grid h-3.5 w-3.5 place-items-center">
+        <svg viewBox="0 0 12 12" className="absolute inset-0 -rotate-90">
+          <circle cx="6" cy="6" r="5" fill="none" stroke="var(--line)" strokeWidth="2" />
+          <circle cx="6" cy="6" r="5" fill="none" stroke="var(--accent)" strokeWidth="2" strokeDasharray={`${(pct / 100) * 31.4} 31.4`} strokeLinecap="round" />
+        </svg>
+      </span>
+      <span className="tabular-nums">{num(data.games.length)}</span>
+      <span className="hidden text-faint lg:inline">/ {num(data.meta.total)} 款</span>
+    </button>
+  );
+}
+
+/** 头部数据条：在线、折扣、新游、增量，一屏之内交代「现在发生了什么」 */
+function LiveStrip({ changes }: { changes: Changes | null }) {
+  const data = useData();
+  useNow(30000);
+  const meta = data.meta;
+  const series = meta.site.series;
+  const dayAgo = series.find((p) => p[0] >= Date.now() / 1000 - 86400 - 1800);
+  const delta = dayAgo ? meta.site.online - dayAgo[1] : null;
+  const todayN = meta.calendar[String(Math.floor(Date.now() / 86400000))] ?? 0;
+  const items: [ReactNode, ReactNode, string | undefined][] = [
+    [<span key="o" className="flex items-center gap-1.5"><i className="live-dot" />全站在线</span>, <b key="ov" className="flash rounded px-1 tabular-nums">{num(meta.site.online)}</b>, undefined],
+    [<span key="d">正在打折</span>, <a key="dv" href="#/deals" className="tabular-nums hover:text-accent">{num(meta.onSale)}</a>, undefined],
+    [<span key="n">今日发售</span>, <a key="nv" href="#/rank?tab=new" className="tabular-nums hover:text-accent">{num(todayN)}</a>, undefined],
+    changes ? [<span key="c">本次增量</span>, <a key="cv" href="#/pulse" className="tabular-nums hover:text-accent">+{num(changes.counts.added)} 新收录 · {num(changes.counts.priceDown)} 降价</a>, undefined] : [<span key="c2">目录</span>, <a key="cv2" href="#/status" className="hover:text-accent">{num(meta.total)} 款 · {ago(meta.updatedAt)}更新</a>, undefined],
+  ];
+  return (
+    <div className="border-b border-line bg-surface/40">
+      <div className="no-scrollbar mx-auto flex max-w-[1480px] items-center gap-x-4 overflow-x-auto px-2.5 py-1 text-[12px] text-mute lg:px-5">
+        {items.map(([label, value], i) => (
+          <span key={i} className="flex shrink-0 items-center gap-1.5">
+            {i > 0 && <i className="h-2.5 w-px bg-line-strong" />}
+            {label}
+            {value}
+            {i === 0 && delta != null && delta !== 0 && (
+              <span className={cn("text-[11.5px]", delta > 0 ? "text-good" : "text-bad")}>{delta > 0 ? "▲" : "▼"}{num(Math.abs(delta))}</span>
+            )}
+          </span>
+        ))}
+        <span className="ml-auto hidden shrink-0 text-[11.5px] text-faint lg:inline">数据来自 Steam 公开接口 · 每日自动刷新</span>
       </div>
     </div>
   );
@@ -338,7 +474,7 @@ function CompareTray() {
   if (!ids.length) return null;
   return (
     <div className="fixed bottom-[62px] left-1/2 z-30 flex max-w-[calc(100vw-16px)] -translate-x-1/2 items-center gap-1.5 rounded-xl border border-line bg-surface/95 p-1.5 shadow-pop backdrop-blur lg:bottom-4">
-      <span className="hidden pl-1 text-[11px] text-mute sm:block">对比</span>
+      <span className="hidden pl-1 text-[11.5px] text-mute sm:block">对比</span>
       {ids.map((id) => {
         const g = data.byId.get(id);
         return (
@@ -368,8 +504,8 @@ function Shortcuts({ open, close }: { open: boolean; close: () => void }) {
       <dl className="space-y-2">
         {rows.map(([k, v]) => (
           <div key={k} className="flex flex-wrap items-baseline gap-2 border-b border-line pb-1.5 last:border-0">
-            <dt className="min-w-28 font-mono text-[11.5px] text-accent">{k}</dt>
-            <dd className="min-w-0 flex-1 text-[12px] text-mute">{v}</dd>
+            <dt className="min-w-28 font-mono text-[12px] text-accent">{k}</dt>
+            <dd className="min-w-0 flex-1 text-[12.5px] text-mute">{v}</dd>
           </div>
         ))}
       </dl>
@@ -444,11 +580,11 @@ export function Shell({ children }: { children: ReactNode }) {
   const ThemeIcon = theme === "dark" ? Moon : theme === "light" ? Sun : Monitor;
   const cur = route.parts[0] ?? "";
   return (
-    <div className="min-h-screen lg:pl-[206px]">
-      <aside className="fixed bottom-0 left-0 top-0 z-20 hidden w-[206px] flex-col border-r border-line bg-surface/70 backdrop-blur lg:flex">
-        <div className="px-3.5 py-3"><Logo /></div>
+    <div className="min-h-screen lg:pl-[214px]">
+      <aside className="fixed bottom-0 left-0 top-0 z-20 hidden w-[214px] flex-col border-r border-line bg-surface/60 backdrop-blur lg:flex">
+        <div className="px-3 py-2"><Logo /></div>
         <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-2 pb-3"><Nav notes={unread} changes={changes} /></div>
-        <div className="border-t border-line px-3.5 py-2.5 text-[10.5px] leading-4 text-faint">
+        <div className="border-t border-line px-3.5 py-2 text-[11px] leading-4 text-faint">
           {data.status === "loading" && data.games.length === 0 ? "正在读取数据…" : (
             <>
               <div className="flex items-center gap-1.5">
@@ -463,21 +599,15 @@ export function Shell({ children }: { children: ReactNode }) {
         </div>
       </aside>
 
-      <header className="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur-xl">
-        <div className="mx-auto flex h-14 max-w-[1400px] items-center gap-2 px-3 lg:px-6">
+      <header className="sticky top-0 z-30 border-b border-line bg-bg/90 backdrop-blur-xl">
+        <div className="mx-auto flex h-[54px] max-w-[1480px] items-center gap-2 px-2.5 lg:px-5">
           <button className="icon-btn lg:!hidden" aria-label="菜单" onClick={() => setMenu(true)}><Menu size={18} /></button>
           <div className="lg:hidden"><Logo compact /></div>
-          <button
-            onClick={() => setPalette(true)}
-            className="ml-auto flex h-8 items-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 text-[11.5px] text-faint transition-colors hover:border-accent/40 hover:text-mute lg:ml-0 lg:w-72"
-          >
-            <Search size={13} />
-            <span className="hidden sm:inline">搜索游戏、页面与操作</span>
-            <kbd className="kbd ml-auto hidden lg:inline">⌘K</kbd>
-          </button>
-          <div className="flex items-center gap-0.5 lg:ml-auto">
+          <QuickSearch />
+          <div className="ml-auto flex items-center gap-0.5">
+            <CatalogChip />
             {changes && (
-              <a href="#/pulse" className="chip !h-7 hidden !border-0 !bg-transparent hover:!text-accent md:inline-flex" title="本次爬取的变化">
+              <a href="#/pulse" className="hidden items-center gap-1.5 rounded-md px-1.5 py-1 text-[12px] text-mute transition-colors hover:text-accent md:inline-flex" title="最近一次爬取的变化">
                 <i className="live-dot" />
                 {ago(changes.to)}更新
               </a>
@@ -492,7 +622,7 @@ export function Shell({ children }: { children: ReactNode }) {
             </button>
             <button className="icon-btn relative" aria-label={`通知，${unread} 条未读`} onClick={() => setBell(true)}>
               <Bell size={15} />
-              {unread > 0 && <span className="absolute right-1.5 top-1.5 grid h-3 min-w-3 place-items-center rounded-full bg-bad px-0.5 text-[8px] font-semibold text-white">{unread > 9 ? "9+" : unread}</span>}
+              {unread > 0 && <span className="absolute right-1 top-1 grid h-3 min-w-3 place-items-center rounded-full bg-bad px-0.5 text-[8px] font-semibold text-white">{unread > 9 ? "9+" : unread}</span>}
             </button>
             <button className="icon-btn hidden sm:grid" aria-label="快捷键" title="快捷键（?）" onClick={() => setHelp(true)}><Keyboard size={15} /></button>
             <a className="icon-btn" aria-label="设置" title="设置" href="#/settings"><Settings size={15} /></a>
@@ -501,14 +631,16 @@ export function Shell({ children }: { children: ReactNode }) {
         {(data.status === "loading" || data.loadingAll) && <div className="loading-bar" />}
       </header>
 
+      <LiveStrip changes={changes} />
+
       {!online && (
-        <div className="bg-gold/15 px-3 py-1 text-center text-[11.5px] text-gold">当前处于离线状态：已加载的目录仍可浏览，实时数据与云端同步会稍后重试。</div>
+        <div className="bg-gold/15 px-3 py-1 text-center text-[12px] text-gold">当前处于离线状态：已加载的目录仍可浏览，实时数据与云端同步会稍后重试。</div>
       )}
 
-      <main className="mx-auto w-full max-w-[1400px] space-y-3 px-3 pb-28 pt-3 lg:px-6 lg:pb-16">
+      <main className="mx-auto w-full max-w-[1480px] space-y-2.5 px-2.5 pb-28 pt-2.5 lg:px-5 lg:pb-12">
         {cur === "" && <Onboarding onOpenHelp={() => setHelp(true)} />}
         {children}
-        <footer className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-line pt-3 pb-1 text-[10.5px] text-faint">
+        <footer className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-line pt-3 pb-1 text-[11px] text-faint">
           <span>PlayPulse · 数据来自 Steam 公开接口</span>
           <span>目录 {num(data.meta.total)} 款 · 详情 {num(data.meta.details ?? 0)} 款</span>
           <a className="hover:text-accent" href="https://store.steampowered.com/" target="_blank" rel="noreferrer">Steam</a>
@@ -531,7 +663,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <div className="slide-in absolute bottom-0 left-0 top-0 w-64 overflow-y-auto border-r border-line bg-surface p-3">
             <div className="mb-3 flex items-center justify-between"><Logo /><button className="icon-btn" aria-label="关闭菜单" onClick={() => setMenu(false)}><X size={16} /></button></div>
             <Nav notes={unread} changes={changes} onPick={() => setMenu(false)} />
-            <div className="mt-3 border-t border-line pt-2 text-[10.5px] text-faint">更新于 {ago(data.meta.updatedAt)} · {num(data.meta.total)} 款</div>
+            <div className="mt-3 border-t border-line pt-2 text-[11px] text-faint">更新于 {ago(data.meta.updatedAt)} · {num(data.meta.total)} 款</div>
           </div>
         </div>
       )}

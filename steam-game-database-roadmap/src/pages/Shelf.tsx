@@ -114,7 +114,7 @@ export default function Shelf() {
           />
         </div>
         <Section title="提醒是怎么算的" dense>
-          <ul className="space-y-1 text-[11.5px] leading-[1.6] text-mute">
+          <ul className="space-y-1 text-[12px] leading-[1.6] text-mute">
             <li>· 设了目标价：现价低于目标价时提醒，并显示差额。</li>
             <li>· 没设目标价：折扣 ≥ 50%、或比收藏时更便宜、或收藏的未发售游戏今天发售时提醒。</li>
             <li>· 标记为「已拥有 / 已通关」的游戏不会打扰你。</li>
@@ -154,38 +154,38 @@ export default function Shelf() {
         <Stat label="已拥有 / 通关" value={num((counts.get("own") ?? 0) + (counts.get("done") ?? 0))} sub={`在玩 ${counts.get("playing") ?? 0} 款`} />
       </div>
 
-      <div className="grid gap-3 xl:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="grid gap-2.5 xl:grid-cols-[minmax(0,1fr)_320px]">
         <Section title="状态分布" dense>
-          <div className="grid gap-3 sm:grid-cols-[180px_minmax(0,1fr)]">
+          <div className="grid gap-2.5 sm:grid-cols-[180px_minmax(0,1fr)]">
             <Donut size={150} center={String(items.length)} sub="款" data={STATUS_ORDER.map((s, i) => ({ label: STATUS[s], value: counts.get(s) ?? 0, color: `var(--c${(i % 6) + 1})`, onClick: () => setTab(s) }))} />
             <div className="space-y-1.5">
               <HBars
                 format={num}
                 data={wish.filter((x) => x.g.price > 0).slice(0, 200).map((x) => ({ label: x.g.name, value: x.g.price, onClick: () => go(`/game/${x.g.id}`) })).sort((a, b) => b.value - a.value).slice(0, 5)}
               />
-              <p className="text-[10.5px] text-faint">最贵的 5 款想买游戏；点击条形进入详情。</p>
+              <p className="text-[11px] text-faint">最贵的 5 款想买游戏；点击条形进入详情。</p>
             </div>
           </div>
         </Section>
         <Section title="预算规划" info="在预算内挑选「入手分 × 热度」总和最大的一组（0/1 背包，只看想买清单）。" dense extra={<Wallet size={13} className="text-faint" />}>
           <div className="flex items-center gap-2">
             <input className="range w-full" type="range" min={0} max={1000} step={10} value={budget} onChange={(e) => { setBudget(Number(e.target.value)); setPlanned(null); }} aria-label="预算" />
-            <span className="w-16 shrink-0 text-right text-[12px] font-medium">{yuan(budget * 100)}</span>
+            <span className="w-16 shrink-0 text-right text-[12.5px] font-medium">{yuan(budget * 100)}</span>
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-            <button className="btn btn-primary !h-7 !px-2 !text-[11px]" onClick={() => setPlanned(plan(wish, budget))}><Sparkles size={11} />算一组</button>
-            {planned && <span className="text-[11px] text-mute">{planned.length} 款 · 合计 {yuan(planned.reduce((a, x) => a + Math.max(0, x.g.price), 0))}</span>}
+            <button className="btn btn-primary !h-7 !px-2 !text-[11.5px]" onClick={() => setPlanned(plan(wish, budget))}><Sparkles size={11} />算一组</button>
+            {planned && <span className="text-[11.5px] text-mute">{planned.length} 款 · 合计 {yuan(planned.reduce((a, x) => a + Math.max(0, x.g.price), 0))}</span>}
           </div>
           {planned && (
             <div className="mt-1.5 space-y-0.5">
               {planned.slice(0, 8).map((x) => (
                 <button key={x.g.id} className="row-hover flex w-full items-center gap-1.5 rounded px-1 py-0.5 text-left" onClick={() => go(`/game/${x.g.id}`)}>
                   <GameImage g={x.g} kind="thumb" className="h-6 w-11" />
-                  <span className="min-w-0 flex-1 truncate text-[11.5px]">{x.g.name}</span>
-                  <span className="text-[11px] text-mute">{yuan(x.g.price)}</span>
+                  <span className="min-w-0 flex-1 truncate text-[12px]">{x.g.name}</span>
+                  <span className="text-[11.5px] text-mute">{yuan(x.g.price)}</span>
                 </button>
               ))}
-              {planned.length > 8 && <p className="text-[10.5px] text-faint">还有 {planned.length - 8} 款…</p>}
+              {planned.length > 8 && <p className="text-[11px] text-faint">还有 {planned.length - 8} 款…</p>}
               <div className="flex items-center gap-1.5 pt-1">
                 <button className="btn-ghost !h-7" onClick={() => { compare.set(planned.slice(0, MAX_COMPARE).map((x) => x.g.id)); go("/compare"); }}><Scale size={11} />对比前 {Math.min(MAX_COMPARE, planned.length)} 款</button>
                 <button className="btn-ghost !h-7" onClick={() => setPlanned(null)}>收起</button>
@@ -202,9 +202,9 @@ export default function Shelf() {
       />
 
       <div className="card flex flex-wrap items-center gap-1.5 px-2.5 py-2">
-        <input className="input !h-8 max-w-56 flex-1 !text-[12px]" placeholder="在收藏夹里筛选" value={q} onChange={(e) => setQ(e.target.value)} aria-label="筛选收藏" />
+        <input className="input !h-8 max-w-56 flex-1 !text-[12.5px]" placeholder="在收藏夹里筛选" value={q} onChange={(e) => setQ(e.target.value)} aria-label="筛选收藏" />
         <Seg value={sort} onChange={(v) => setSort(v)} items={[["added", "最近加入"], ["gap", "最接近目标价"], ["disc", "折扣"], ["price", "价格"]]} />
-        <span className="ml-auto text-[11px] text-faint">共 {shown.length} 项</span>
+        <span className="ml-auto text-[11.5px] text-faint">共 {shown.length} 项</span>
       </div>
 
       <div className="card divide-y divide-line/70">
@@ -217,8 +217,8 @@ export default function Shelf() {
                 <GameImage g={x.g} kind="thumb" className="h-9 w-[68px]" />
               </button>
               <div className="min-w-0 flex-1">
-                <button className="block max-w-full truncate text-left text-[12.5px] hover:text-accent" onClick={() => go(`/game/${x.g.id}`)}>{x.g.name}</button>
-                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[10.5px] text-faint">
+                <button className="block max-w-full truncate text-left text-[13px] hover:text-accent" onClick={() => go(`/game/${x.g.id}`)}>{x.g.name}</button>
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-faint">
                   <Rating pct={x.g.pct} count={x.g.count} />
                   <span>{yuan(x.g.price)}</span>
                   {x.target != null && <span className={cn(reach && "text-good")}>目标 {yuan(x.target)}</span>}
@@ -231,10 +231,10 @@ export default function Shelf() {
                   )}
                   <span className="hidden sm:inline">加入于 {dateOf(x.at / 1000)}</span>
                 </div>
-                {x.note && <p className="mt-0.5 line-clamp-1 text-[10.5px] text-mute">{x.note}</p>}
+                {x.note && <p className="mt-0.5 line-clamp-1 text-[11px] text-mute">{x.note}</p>}
               </div>
               <select
-                className="select !h-7 !text-[11px]"
+                className="select !h-7 !text-[11.5px]"
                 value={watchStatus(x)}
                 aria-label="状态"
                 onChange={(e) => patchWatch(x.g.id, { status: e.target.value as Status })}
@@ -249,7 +249,7 @@ export default function Shelf() {
           );
         })}
       </div>
-      <p className="text-[10.5px] text-faint">收藏、状态与笔记默认只保存在本机；登录后与 Supabase 同步。想批量导入？备份的 JSON 可在「设置」里恢复。</p>
+      <p className="text-[11px] text-faint">收藏、状态与笔记默认只保存在本机；登录后与 Supabase 同步。想批量导入？备份的 JSON 可在「设置」里恢复。</p>
     </>
   );
 }

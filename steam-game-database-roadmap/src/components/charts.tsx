@@ -144,9 +144,10 @@ function nearest(d: Point[], t: number) {
 const RANGES: [string, number][] = [["24H", 1], ["3天", 3], ["7天", 7], ["30天", 30], ["1年", 365], ["全部", 0]];
 
 export function LineChart({
-  series, height = 300, format = num, step, ranges, name = "chart", markers = [], zero, xFormat, normalizable, area = true,
+  series, height = 300, format = num, step, ranges, name = "chart", markers = [], zero, xFormat, normalizable, area = true, live = false,
 }: {
   series: Series[];
+  live?: boolean;
   height?: number;
   format?: (v: number) => string;
   step?: boolean;
@@ -361,6 +362,15 @@ export function LineChart({
                     )}
                     <path d={s.d} fill="none" stroke={s.color} strokeWidth={1.5} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={s.dashed ? "4 4" : undefined} />
                     {s.pts.length === 1 && <circle cx={s.pts[0][0]} cy={s.pts[0][1]} r={3.5} fill={s.color} />}
+                    {live && s.pts.length > 1 && i === 0 && (
+                      <g>
+                        <circle cx={s.pts[s.pts.length - 1][0]} cy={s.pts[s.pts.length - 1][1]} r={5.5} fill={s.color} opacity={0.22}>
+                          <animate attributeName="r" values="3;8;3" dur="2.4s" repeatCount="indefinite" />
+                          <animate attributeName="opacity" values="0.3;0.05;0.3" dur="2.4s" repeatCount="indefinite" />
+                        </circle>
+                        <circle cx={s.pts[s.pts.length - 1][0]} cy={s.pts[s.pts.length - 1][1]} r={2.6} fill={s.color} />
+                      </g>
+                    )}
                   </g>
                 ))}
                 {drag && <rect x={X(Math.min(...drag))} y={pad.t} width={Math.abs(X(drag[1]) - X(drag[0]))} height={ih} fill="var(--c1)" opacity={0.1} />}
@@ -391,14 +401,16 @@ export function LineChart({
   );
 }
 
-export function Spark({ data, w = 80, h = 26, color }: { data?: number[]; w?: number; h?: number; color?: string }) {
+export function Spark({ data, w = 80, h = 26, color, area = false }: { data?: number[]; w?: number; h?: number; color?: string; area?: boolean }) {
   if (!data || data.length < 2) return <span className="inline-block" style={{ width: w, height: h }} />;
   const lo = Math.min(...data), hi = Math.max(...data);
   const pts = data.map((v, i) => [(i / (data.length - 1)) * (w - 2) + 1, h - 2 - ((v - lo) / (hi - lo || 1)) * (h - 4)] as [number, number]);
   const c = color ?? (data[data.length - 1] >= data[0] ? "var(--good)" : "var(--bad)");
   return (
     <svg width={w} height={h} aria-hidden className="shrink-0">
-      <path d={smoothPath(pts)} fill="none" stroke={c} strokeWidth={1.25} strokeLinecap="round" />
+      {area && <path d={`${smoothPath(pts)}L${w - 1},${h}L1,${h}Z`} fill={c} opacity={0.13} />}
+      <path d={smoothPath(pts)} fill="none" stroke={c} strokeWidth={1.3} strokeLinecap="round" />
+      <circle cx={pts[pts.length - 1][0]} cy={pts[pts.length - 1][1]} r={1.6} fill={c} />
     </svg>
   );
 }
@@ -463,7 +475,7 @@ export function HBars({ data, format = num }: { data: { key?: string | number; l
       {data.map((d, i) => (
         <li key={d.key ?? i}>
           <button className={cn("block w-full text-left", d.onClick ? "group" : "cursor-default")} onClick={d.onClick} tabIndex={d.onClick ? 0 : -1}>
-            <div className="mb-1 flex items-baseline justify-between gap-3 text-xs">
+            <div className="mb-1 flex items-baseline justify-between gap-2.5 text-xs">
               <span className={cn("min-w-0 truncate", d.onClick && "group-hover:text-accent")}>{d.label}</span>
               <span className="shrink-0 text-mute">{d.note}<b className="ml-2 font-medium text-fg">{format(d.value)}</b></span>
             </div>
@@ -474,6 +486,72 @@ export function HBars({ data, format = num }: { data: { key?: string | number; l
         </li>
       ))}
     </ul>
+  );
+}
+
+
+/** 半环仪表：用于入手分、好评率这类 0–100 的单个分数 */
+export function Gauge({ value, label, sub, size = 148, max = 100, color }: { value: number; label?: string; sub?: string; size?: number; max?: number; color?: string }) {
+  const v = Math.max(0, Math.min(max, value));
+  const r = size / 2 - 9;
+  const C = Math.PI * r;
+  const tone = color ?? (v / max >= 0.75 ? "var(--good)" : v / max >= 0.5 ? "var(--c3)" : "var(--bad)");
+  return (
+    <div className="flex flex-col items-center" style={{ width: size }}>
+      <svg width={size} height={size / 2 + 12} viewBox={`0 0 ${size} ${size / 2 + 12}`} role="img" aria-label={`${label ?? ""} ${v}`}>
+        <g transform={`translate(${size / 2} ${size / 2})`}>
+          <path d={`M${-r},0 A${r},${r} 0 0 1 ${r},0`} fill="none" stroke="var(--raise)" strokeWidth={9} strokeLinecap="round" />
+          <path
+            d={`M${-r},0 A${r},${r} 0 0 1 ${r},0`}
+            fill="none" stroke={tone} strokeWidth={9} strokeLinecap="round"
+            strokeDasharray={`${(v / max) * C} ${C}`}
+            style={{ transition: "stroke-dasharray 0.6s cubic-bezier(0.2,0.7,0.2,1)" }}
+          />
+        </g>
+        <text x="50%" y={size / 2 - 6} textAnchor="middle" fontSize={22} fontWeight={680} fill="var(--fg)">{Math.round(v)}</text>
+        <text x="50%" y={size / 2 + 8} textAnchor="middle" fontSize={11} fill="var(--faint)">{sub ?? `/ ${max}`}</text>
+      </svg>
+      {label && <span className="mt-0.5 text-[12px] text-mute">{label}</span>}
+    </div>
+  );
+}
+
+/** 横向堆叠条：好评档位、语言支持、平台分布等「构成」类数据 */
+export function StackBars({
+  rows, keys, colors, format = num,
+}: {
+  rows: { label: string; values: number[]; onClick?: () => void }[]; keys: string[]; colors?: string[]; format?: (v: number) => string;
+}) {
+  if (!rows.length) return <ChartEmpty height={120} />;
+  return (
+    <div className="space-y-2">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11.5px] text-mute">
+        {keys.map((k, i) => (
+          <span key={k} className="inline-flex items-center gap-1.5">
+            <i className="h-2 w-2 rounded-sm" style={{ background: colors?.[i] ?? COLORS[i % COLORS.length] }} />{k}
+          </span>
+        ))}
+      </div>
+      {rows.map((row) => {
+        const total = row.values.reduce((a, b) => a + b, 0) || 1;
+        return (
+          <div key={row.label}>
+            <div className="mb-0.5 flex items-baseline justify-between gap-2 text-[12px]">
+              <button className={cn("truncate text-left", row.onClick && "hover:text-accent")} onClick={row.onClick}>{row.label}</button>
+              <span className="shrink-0 text-faint">{format(total)}</span>
+            </div>
+            <div className="flex h-2.5 overflow-hidden rounded-sm bg-raise">
+              {row.values.map((v, i) => (
+                <span
+                  key={i} title={`${keys[i]} ${format(v)}`}
+                  style={{ width: `${(v / total) * 100}%`, background: colors?.[i] ?? COLORS[i % COLORS.length], transition: "width 0.4s ease" }}
+                />
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </div>
   );
 }
 
@@ -681,7 +759,7 @@ export function Treemap({ data, height = 300 }: { data: Cell[]; height?: number 
           className="absolute overflow-hidden rounded-lg p-2 text-left transition-[filter] hover:brightness-95 dark:hover:brightness-125"
           style={{ left: c.x + 2, top: c.y + 2, width: Math.max(0, c.w - 4), height: Math.max(0, c.h - 4), background: `color-mix(in srgb, ${c.color ?? COLORS[i % COLORS.length]} ${i < 6 ? 16 : 10}%, var(--surface))` }}>
           {c.w > 46 && c.h > 28 && <span className="block truncate text-xs">{c.label}</span>}
-          {c.w > 60 && c.h > 48 && <span className="block truncate text-[11px] text-mute">{c.note ?? num(c.value)}</span>}
+          {c.w > 60 && c.h > 48 && <span className="block truncate text-[11.5px] text-mute">{c.note ?? num(c.value)}</span>}
         </button>
       ))}
     </div>

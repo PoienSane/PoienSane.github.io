@@ -1,10 +1,10 @@
 import { Dices, Scale, Search, Share2, Sparkles, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
-import { F, deckOf, loadAll, search, useData, type Game } from "../lib/data";
+import { F, deckOf, isNew, loadAll, search, useData, yearOf, type Game } from "../lib/data";
 import { MAX_COMPARE, compare, rememberSearch, searches, watchlist } from "../lib/user";
 import { cn, go, median, num, setQuery, share, toast, useRoute, yuan } from "../lib/util";
-import { Bars, HBars, LineChart, Scatter, type Dot } from "../components/charts";
-import { FilterBar, GameCard, GameList, GameRow, Preview, applyFilters, sortGames, useFilters, type SortKey } from "../components/games";
+import { Bars, Donut, HBars, LineChart, Scatter, StackBars, type Dot } from "../components/charts";
+import { FilterBar, GameCard, GameList, GameRow, Preview, Rating, applyFilters, sortGames, useFilters, type SortKey } from "../components/games";
 import { Empty, PageHead, Section, Seg, Stat } from "../components/ui";
 
 const MOODS: [string, Record<string, string>][] = [
@@ -83,7 +83,7 @@ export function Discover() {
         {MOODS.map(([label, q]) => {
           const on = Object.entries(q).every(([k, v]) => route.q.get(k) === v);
           return (
-            <button key={label} className={cn("btn !h-8 shrink-0 !text-[11.5px]", on && "!border-accent/60 !text-accent")} onClick={() => setQuery({ ...CLEAR, ...(on ? {} : q) })}>
+            <button key={label} className={cn("btn !h-8 shrink-0 !text-[12px]", on && "!border-accent/60 !text-accent")} onClick={() => setQuery({ ...CLEAR, ...(on ? {} : q) })}>
               <Sparkles size={12} />{label}
             </button>
           );
@@ -95,8 +95,8 @@ export function Discover() {
           title="抽到了这几款"
           extra={
             <>
-              <button className="btn !h-7 !px-2 !text-[11px]" onClick={lucky}>换一批</button>
-              <button className="btn !h-7 !px-2 !text-[11px]" onClick={() => { compare.set(picks.map((p) => p.id).slice(0, MAX_COMPARE)); go("/compare"); }}><Scale size={12} />对比它们</button>
+              <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={lucky}>换一批</button>
+              <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => { compare.set(picks.map((p) => p.id).slice(0, MAX_COMPARE)); go("/compare"); }}><Scale size={12} />对比它们</button>
               <button className="icon-btn !h-7 !w-7" aria-label="关闭" onClick={() => setPicks([])}><X size={14} /></button>
             </>
           }
@@ -113,7 +113,7 @@ export function Discover() {
       </div>
       <div className="flex flex-wrap items-center gap-2">
         <Seg value={view} onChange={(v) => setQuery({ view: v === "chart" ? null : v })} items={[["chart", "气泡图"], ["list", "列表"]]} />
-        <span className="text-[11px] text-faint">气泡大小 = 当前在线；黄色为 50%+ 折扣，青色为高分小众</span>
+        <span className="text-[11.5px] text-faint">气泡大小 = 当前在线；黄色为 50%+ 折扣，青色为高分小众</span>
       </div>
       {view === "chart" ? (
         <>
@@ -121,9 +121,9 @@ export function Discover() {
             <Scatter height={420} dots={dots} onClick={(id) => setPreview(data.byId.get(id) ?? null)} onBrush={setBrush} />
             {brush.length > 0 && (
               <div className="rise mt-2 border-t border-line pt-2">
-                <div className="mb-1 flex flex-wrap items-center gap-1.5 text-[11.5px] text-mute">
+                <div className="mb-1 flex flex-wrap items-center gap-1.5 text-[12px] text-mute">
                   框选了 {brush.length} 款
-                  <button className="btn !h-7 !px-2 !text-[11px]" onClick={() => { compare.set(brush.slice(0, MAX_COMPARE)); go("/compare"); }}><Scale size={12} />对比前 {Math.min(MAX_COMPARE, brush.length)} 款</button>
+                  <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => { compare.set(brush.slice(0, MAX_COMPARE)); go("/compare"); }}><Scale size={12} />对比前 {Math.min(MAX_COMPARE, brush.length)} 款</button>
                   <button className="btn-ghost !h-7" onClick={() => setBrush([])}><X size={12} />取消框选</button>
                 </div>
                 <div className="grid max-h-64 gap-x-3 overflow-y-auto sm:grid-cols-2 xl:grid-cols-3">
@@ -181,6 +181,40 @@ export function Insights() {
   }, [games]);
   const total = games.length;
   const mono = (d: [number, number][]) => [{ name: "", data: d.length ? d : [] }];
+  const extra = useMemo(() => {
+    const bands = [
+      { label: "不打折", lo: 0, hi: 0 },
+      { label: "-1~25%", lo: 1, hi: 25 },
+      { label: "-26~50%", lo: 26, hi: 50 },
+      { label: "-51~75%", lo: 51, hi: 75 },
+      { label: "-76%+", lo: 76, hi: 100 },
+    ];
+    const disc = bands.map((b) => ({ label: b.label, value: games.filter((g) => g.discount >= b.lo && g.discount <= b.hi).length }));
+    const months = Array.from({ length: 12 }, (_, m) => ({ label: `${m + 1} 月`, value: games.filter((g) => g.day && new Date(g.day * 86400000).getUTCMonth() === m).length }));
+    const buckets = [
+      { label: "0–100", lo: 0, hi: 100 },
+      { label: "100–1k", lo: 101, hi: 1000 },
+      { label: "1k–1 万", lo: 1001, hi: 10000 },
+      { label: "1 万–10 万", lo: 10001, hi: 100000 },
+      { label: "10 万+", lo: 100001, hi: Infinity },
+    ];
+    const reviews = buckets.map((b) => ({ label: b.label, value: games.filter((g) => g.count >= b.lo && g.count <= b.hi).length }));
+    const plat = [
+      { label: "Windows", value: games.filter((g) => g.flags & F.win).length },
+      { label: "macOS", value: games.filter((g) => g.flags & F.mac).length, color: "var(--c2)" },
+      { label: "Linux / SteamOS", value: games.filter((g) => g.flags & F.linux).length, color: "var(--c2)" },
+      { label: "Steam Deck 已验证", value: games.filter((g) => deckOf(g) === 3).length, color: "var(--c3)" },
+      { label: "完整手柄支持", value: games.filter((g) => g.flags & F.pad).length, color: "var(--c5)" },
+      { label: "VR", value: games.filter((g) => g.flags & F.vr).length, color: "var(--c6)" },
+    ];
+    const sample = games.filter((g) => g.pct >= 0 && g.count >= 30);
+    const step = Math.max(1, Math.floor(sample.length / 240));
+    const dots = sample.filter((_, i) => i % step === 0).slice(0, 240).map((g) => ({
+      id: g.id, x: g.pct, y: Math.log10(g.count + 1) * 20, r: Math.max(2, Math.min(7, Math.log10(g.players + 2) * 1.6)), label: g.name,
+      color: g.pct >= 90 ? "var(--good)" : g.pct >= 70 ? "var(--c3)" : "var(--bad)",
+    }));
+    return { disc, months, reviews, plat, dots };
+  }, [games]);
 
   return (
     <>
@@ -193,10 +227,10 @@ export function Insights() {
         <Stat label="中位评测数" value={num(Math.round(median(games.map((g) => g.count))))} />
         <Stat label="付费游戏中位价" value={yuan(Math.round(median(games.filter((g) => g.price > 0).map((g) => g.original || g.price))))} sub="按原价计" />
       </div>
-      <div className="grid gap-3 xl:grid-cols-2">
+      <div className="grid gap-2.5 xl:grid-cols-2">
         <Section title="价格带与口碑" sub="每个价格区间的中位好评率、评测数与入手分" dense>
           <div className="overflow-x-auto">
-            <table className="w-full text-[11.5px]">
+            <table className="w-full text-[12px]">
               <thead className="text-left text-faint">
                 <tr><th className="py-1 font-normal">价格带</th><th className="py-1 text-right font-normal">款数</th><th className="py-1 text-right font-normal">中位好评</th><th className="py-1 text-right font-normal">中位评测</th><th className="py-1 text-right font-normal">中位入手分</th></tr>
               </thead>
@@ -228,6 +262,21 @@ export function Insights() {
         </Section>
         <Section title="原价中位数随年份" sub="发售年份 → 中位原价（元）" dense>
           <LineChart height={168} name="price" series={mono(s.medPrice)} />
+        </Section>
+        <Section title="折扣文化" sub="样本里当前处于各折扣区间的款数" dense>
+          <Bars height={168} data={extra.disc} />
+        </Section>
+        <Section title="发售月份" sub="一年之中哪几个月新游最多" dense>
+          <Bars height={168} data={extra.months.map((m) => ({ ...m, onClick: () => go(`/library?year=${new Date().getUTCFullYear()}`) }))} />
+        </Section>
+        <Section title="评测量分布" sub="按评测数分组：长尾有多长" dense>
+          <Bars height={168} data={extra.reviews} />
+        </Section>
+        <Section title="平台与硬件支持" sub="各平台 / 外设的支持款数" dense>
+          <HBars data={extra.plat} />
+        </Section>
+        <Section title="口碑 × 评测量" sub="点越高评测越多，越绿口碑越好；颜色区分 90%+ / 70%+ / 更低" dense>
+          <Scatter height={240} dots={extra.dots} onClick={(id) => go(`/game/${id}`)} xLabel="好评率 %" yLabel="评测量（对数）" />
         </Section>
       </div>
     </>
@@ -273,12 +322,12 @@ export function Tags() {
       <div className="card px-2.5 py-2">
         <label className="relative block max-w-xs">
           <Search size={13} className="absolute left-2.5 top-1/2 -translate-y-1/2 text-faint" />
-          <input className="input !h-8 !pl-7 !text-[12px]" placeholder="搜索标签" value={q} onChange={(e) => setQ(e.target.value)} aria-label="搜索标签" />
+          <input className="input !h-8 !pl-7 !text-[12.5px]" placeholder="搜索标签" value={q} onChange={(e) => setQ(e.target.value)} aria-label="搜索标签" />
         </label>
       </div>
       <Section title={`共 ${rows.length} 个标签`} dense>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[430px] text-[12px]">
+          <table className="w-full min-w-[430px] text-[12.5px]">
             <thead className="text-left text-faint">
               <tr>
                 <th className="py-1 font-normal">标签</th>
@@ -291,7 +340,7 @@ export function Tags() {
             </thead>
             <tbody>
               {rows.slice(0, 300).map((s) => (
-                <tr key={s.id} className="row-hover cursor-pointer border-t border-line/70" onClick={() => go(`/library?tag=${s.id}&sort=pct`)}>
+                <tr key={s.id} className="row-hover cursor-pointer border-t border-line/70" onClick={() => go(`/tag/${s.id}`)}>
                   <td className="py-1"><span className="hover:text-accent">{s.name}</span></td>
                   <td className="py-1 text-right">{num(s.n)}</td>
                   <td className="py-1 text-right">{s.rating ? `${Math.round(s.rating)}%` : "—"}</td>
@@ -336,14 +385,14 @@ export function SearchPage() {
       </PageHead>
       <form className="card flex items-center gap-2 px-2.5 py-2" onSubmit={(e) => { e.preventDefault(); setQuery({ q: text.trim() || null }); }}>
         <Search size={14} className="text-faint" />
-        <input autoFocus className="h-8 flex-1 bg-transparent text-[13px] outline-none" placeholder="例如：艾尔登法环 / elden / 黑神话 / 730" value={text} onChange={(e) => setText(e.target.value)} aria-label="搜索游戏" />
+        <input autoFocus className="h-8 flex-1 bg-transparent text-[13.5px] outline-none" placeholder="例如：艾尔登法环 / elden / 黑神话 / 730" value={text} onChange={(e) => setText(e.target.value)} aria-label="搜索游戏" />
         {text && <button type="button" className="icon-btn !h-7 !w-7" aria-label="清空" onClick={() => { setText(""); setQuery({ q: null }); }}><X size={13} /></button>}
         <button className="btn btn-primary !h-8">搜索</button>
       </form>
       {!q ? (
         <>
           {history.length > 0 && (
-            <Section title="最近搜索" dense extra={<button className="text-[11px] text-mute hover:text-accent" onClick={() => searches.set([])}>清除</button>}>
+            <Section title="最近搜索" dense extra={<button className="text-[11.5px] text-mute hover:text-accent" onClick={() => searches.set([])}>清除</button>}>
               <div className="flex flex-wrap gap-1.5">
                 {history.map((h) => <button key={h} className="chip hover:!text-accent" onClick={() => setQuery({ q: h })}>{h}</button>)}
               </div>
@@ -355,7 +404,7 @@ export function SearchPage() {
                 <button key={k} className="chip hover:!text-accent" onClick={() => setQuery({ q: k })}>{k}</button>
               ))}
             </div>
-            <p className="mt-2 text-[11px] text-faint">当前索引 {num(pool)} 款{data.loadedShards < data.meta.shards.length ? "（热门库；" : "（全库）"}{data.loadedShards < data.meta.shards.length && <button className="text-accent hover:underline" onClick={() => void loadAll()}>载入全库以搜索长尾游戏</button>}</p>
+            <p className="mt-2 text-[11.5px] text-faint">当前索引 {num(pool)} 款{data.loadedShards < data.meta.shards.length ? "（热门库；" : "（全库）"}{data.loadedShards < data.meta.shards.length && <button className="text-accent hover:underline" onClick={() => void loadAll()}>载入全库以搜索长尾游戏</button>}</p>
           </Section>
         </>
       ) : !hits.length ? (
@@ -378,6 +427,145 @@ export function SearchPage() {
           </div>
         </Section>
       )}
+    </>
+  );
+}
+
+// ---------- 标签详情：一个标签就是一个小型市场报告 ----------
+export function TagPage() {
+  const route = useRoute();
+  const id = Number(route.parts[1]);
+  const data = useData();
+  const name = data.meta.tags[id];
+  const list = useMemo(() => data.games.filter((g) => g.tags.includes(id)), [data.games, id]);
+
+  const s = useMemo(() => {
+    const withPct = list.filter((g) => g.pct >= 0);
+    const paid = list.filter((g) => g.price > 0);
+    const year = new Date().getUTCFullYear();
+    const years = Array.from({ length: 12 }, (_, i) => year - 11 + i);
+    const byYear = years.map((y) => [y, list.filter((g) => yearOf(g) === y).length] as [number, number]);
+    const bands: [string, number, number][] = [["免费", 0, 0], ["¥1–30", 1, 3000], ["¥31–70", 3001, 7000], ["¥71–150", 7001, 15000], ["¥151+", 15001, 1e9]];
+    const price = bands.map(([label, lo, hi]) => ({ label, value: list.filter((g) => g.price >= lo && g.price <= hi).length }));
+    const tier = [
+      { label: "好评如潮 95%+", value: withPct.filter((g) => g.pct >= 95).length, color: "var(--good)" },
+      { label: "特别好评 80–94%", value: withPct.filter((g) => g.pct >= 80 && g.pct < 95).length, color: "var(--c2)" },
+      { label: "多半好评 70–79%", value: withPct.filter((g) => g.pct >= 70 && g.pct < 80).length, color: "var(--c3)" },
+      { label: "褒贬不一 <70%", value: withPct.filter((g) => g.pct >= 0 && g.pct < 70).length, color: "var(--bad)" },
+    ];
+    const top = [...list].filter((g) => g.count >= 50).sort((a, b) => b.players - a.players || b.count - a.count).slice(0, 8);
+    const best = [...list].filter((g) => g.count >= 100).sort((a, b) => b.wilson - a.wilson || b.count - a.count).slice(0, 8);
+    const fresh = [...list].filter((g) => isNew(g, 120)).sort((a, b) => b.day - a.day).slice(0, 8);
+    const deals = [...list].filter((g) => g.discount >= 25).sort((a, b) => b.value - a.value).slice(0, 8);
+    const rel = new Map<number, number>();
+    list.forEach((g) => g.tags.forEach((t) => t !== id && rel.set(t, (rel.get(t) || 0) + 1)));
+    const related = [...rel].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([t, n]) => ({ t, n, name: data.meta.tags[t] })).filter((x) => x.name);
+    return {
+      n: list.length,
+      rating: withPct.length ? median(withPct.map((g) => g.pct)) : 0,
+      online: list.reduce((a, g) => a + Math.max(0, g.players), 0),
+      med: paid.length ? median(paid.map((g) => g.price)) : 0,
+      sale: list.filter((g) => g.discount > 0).length,
+      cn: list.filter((g) => g.flags & F.cnUI).length,
+      deck: list.filter((g) => deckOf(g) >= 2).length,
+      byYear, price, tier, top, best, fresh, deals, related,
+      freshN: list.filter((g) => isNew(g, 30)).length,
+    };
+  }, [list, data.meta.tags, id]);
+
+  if (!name) {
+    return <div className="card"><Empty title="没有这个标签" hint={`标签 ${id} 不在目录里，可能已被 Steam 移除。`} action={<button className="btn btn-primary" onClick={() => go("/tags")}>全部标签</button>} /></div>;
+  }
+
+  return (
+    <>
+      <PageHead
+        title={`#${name}`}
+        sub={`${num(s.n)} 款收录 · 中位好评 ${Math.round(s.rating)}% · 在线合计 ${num(s.online)} · 点击任意游戏查看详情`}
+      >
+        <button className="btn !h-8" onClick={() => void share({ title: `#${name}` })}><Share2 size={12} />分享</button>
+        <button className="btn btn-primary !h-8" onClick={() => go(`/library?tag=${id}`)}>在游戏库里筛选</button>
+      </PageHead>
+
+      <div className="grid grid-cols-2 gap-2 lg:grid-cols-6">
+        <Stat label="收录款数" value={num(s.n)} sub={`近 30 天新增 ${num(s.freshN)}`} />
+        <Stat label="中位好评" value={`${Math.round(s.rating)}%`} sub="有评测的游戏" />
+        <Stat label="在线合计" value={num(s.online)} sub="当前 Steam 在线" />
+        <Stat label="中位价格" value={s.med ? yuan(Math.round(s.med)) : "免费为主"} sub="按现价" />
+        <Stat label="正在打折" value={`${s.n ? Math.round((s.sale / s.n) * 100) : 0}%`} sub={`${num(s.sale)} 款有折扣`} />
+        <Stat label="中文 / Deck" value={`${s.n ? Math.round((s.cn / s.n) * 100) : 0}%`} sub={`Deck 可玩 ${s.n ? Math.round((s.deck / s.n) * 100) : 0}%`} />
+      </div>
+
+      <div className="grid gap-2.5 xl:grid-cols-3">
+        <Section title="口碑构成" sub="按 Steam 官方档位分组" dense>
+          <StackBars
+            rows={[{ label: name, values: s.tier.map((t) => t.value) }]}
+            keys={s.tier.map((t) => t.label)}
+            colors={s.tier.map((t) => t.color)}
+          />
+          <div className="mt-2 grid grid-cols-2 gap-1 text-[12.5px]">
+            {s.tier.map((t) => (
+              <span key={t.label} className="flex items-center justify-between gap-2 rounded border border-line px-1.5 py-0.5">
+                <span className="truncate text-mute">{t.label}</span>
+                <b>{num(t.value)}</b>
+              </span>
+            ))}
+          </div>
+        </Section>
+        <Section title="价格分布" sub="现价区间（含折扣）" dense>
+          <Donut data={s.price.map((p, i) => ({ label: p.label, value: p.value, color: `var(--c${(i % 6) + 1})` }))} center={num(s.n)} sub="款" size={160} />
+        </Section>
+        <Section title="发售年份" sub="近 12 年每年收录数量" dense>
+          <Bars height={168} data={s.byYear.map(([y, n]) => ({ label: String(y).slice(2), value: n, onClick: () => go(`/library?tag=${id}&year=${y}`) }))} />
+        </Section>
+      </div>
+
+      <Section title="当前最热" sub="按当前在线人数排序" dense extra={<a className="text-[12px] text-mute hover:text-accent" href={`#/library?tag=${id}&sort=players`}>全部</a>}>
+        <div className="grid gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
+          {s.top.slice(0, 4).map((g) => <GameCard key={g.id} g={g} />)}
+        </div>
+      </Section>
+
+      <div className="grid gap-2.5 xl:grid-cols-2">
+        <Section title="口碑最好" sub="Wilson 修正后排序（至少 100 条评测）" dense>
+          <div className="grid gap-2.5 sm:grid-cols-2">
+            {s.best.slice(0, 2).map((g) => <GameCard key={g.id} g={g} />)}
+          </div>
+          <div className="mt-1.5">
+            {s.best.slice(2, 7).map((g, i) => (
+              <GameRow key={g.id} g={g} index={i + 2} right={<Rating pct={g.pct} count={g.count} />} />
+            ))}
+          </div>
+        </Section>
+        <Section title="最近发售" sub="近 120 天新作" dense>
+          <div className="grid gap-2.5 sm:grid-cols-2">
+            {s.fresh.slice(0, 2).map((g) => <GameCard key={g.id} g={g} sub={`${g.day ? new Date(g.day * 86400000).toLocaleDateString("zh-CN") : ""} 发售`} />)}
+          </div>
+          <div className="mt-1.5">
+            {s.fresh.slice(2, 7).map((g, i) => (
+              <GameRow key={g.id} g={g} index={i + 2} sub={g.day ? new Date(g.day * 86400000).toLocaleDateString("zh-CN") : ""} right={<span>{yuan(g.price)}</span>} />
+            ))}
+          </div>
+        </Section>
+      </div>
+
+      <div className="grid gap-2.5 xl:grid-cols-[minmax(0,1fr)_320px]">
+        <Section title="折扣中" sub="按入手分排序" dense extra={<a className="text-[12px] text-mute hover:text-accent" href={`#/deals?tag=${id}`}>全部折扣</a>}>
+          {s.deals.length ? (
+            <div className="grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
+              {s.deals.slice(0, 6).map((g) => <GameCard key={g.id} g={g} sub={<span>入手分 <b className="text-fg">{g.value}</b> · 省 {yuan(g.original - g.price)}</span>} />)}
+            </div>
+          ) : <Empty compact title="这个标签目前没有折扣" hint="收藏几款，打折时会在通知里提醒。" />}
+        </Section>
+        <Section title="常一起出现" dense sub="同一款游戏里的其他标签">
+          <div className="flex flex-wrap gap-1">
+            {s.related.map((r) => (
+              <button key={r.t} className="chip" onClick={() => go(`/tag/${r.t}`)}>{r.name}<span className="text-faint">{num(r.n)}</span></button>
+            ))}
+          </div>
+          <p className="mt-2 text-[12.5px] leading-[1.55] text-mute">标签来自 Steam 官方分类。相关标签可以帮你沿着「同类」一路找下去，比如 类魂 → 黑暗奇幻 → 动作角色扮演。</p>
+        </Section>
+      </div>
     </>
   );
 }

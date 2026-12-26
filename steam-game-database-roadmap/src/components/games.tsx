@@ -3,7 +3,7 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
-  DECK, F, allLoaded, deckOf, iconUrl, imageChain, loadAll, loadDetail, reviewColor, useData, yearOf, type Detail, type Game,
+  DECK, F, allLoaded, deckOf, iconUrl, imageChain, isNew, loadAll, loadDetail, reviewColor, useData, yearOf, type Detail, type Game,
 } from "../lib/data";
 import { compare, saved, toggleCompare, toggleWatch, watchlist } from "../lib/user";
 import {
@@ -13,12 +13,13 @@ import { useInView } from "./charts";
 import { Drawer, Empty, Seg, useMore } from "./ui";
 
 export function GameImage({
-  g, className, kind = "wide", rounded = "rounded-md",
+  g, className, kind = "wide", rounded = "rounded-md", scrim = false, sizes = "(max-width: 640px) 45vw, (max-width: 1280px) 22vw, 300px",
 }: {
-  g: { id: number; header: string; name?: string; icon?: string }; className?: string; kind?: "wide" | "hero" | "portrait" | "thumb"; rounded?: string;
+  g: { id: number; header: string; name?: string; icon?: string }; className?: string; kind?: "wide" | "hero" | "portrait" | "thumb" | "shot";
+  rounded?: string; scrim?: boolean; sizes?: string;
 }) {
   const art = settings.use().art;
-  const urls = useMemo(() => (art ? imageChain(g, kind) : []), [g.id, g.header, kind, art]);
+  const urls = useMemo(() => (art ? imageChain(g, kind === "shot" ? "hero" : kind) : []), [g.id, g.header, kind, art]);
   const [i, setI] = useState(0);
   const [ok, setOk] = useState(false);
   useEffect(() => {
@@ -28,12 +29,12 @@ export function GameImage({
   const hue = (g.id * 47) % 360;
   return (
     <span
-      className={cn("relative block shrink-0 overflow-hidden bg-raise", rounded, className)}
-      style={art ? undefined : { background: `linear-gradient(135deg,hsl(${hue} 28% 34%),hsl(${(hue + 42) % 360} 32% 22%))` }}
+      className={cn("relative block shrink-0 overflow-hidden bg-raise", rounded, scrim && "media", className)}
+      style={art ? undefined : { background: `linear-gradient(135deg,hsl(${hue} 26% 32%),hsl(${(hue + 46) % 360} 30% 20%))` }}
     >
       {!ok && (
-        <span className="absolute inset-0 grid place-items-center text-[11px] font-semibold text-white/70">
-          {art ? (i >= urls.length ? <ImageOff size={13} /> : "") : (g.name?.slice(0, 2) ?? "")}
+        <span className="absolute inset-0 grid place-items-center text-[12.5px] font-semibold text-white/75">
+          {art ? (i >= urls.length ? <ImageOff size={14} /> : "") : (g.name?.slice(0, 2) ?? "")}
         </span>
       )}
       {i < urls.length && (
@@ -42,9 +43,10 @@ export function GameImage({
           alt={g.name ? `${g.name} 封面` : ""}
           loading="lazy"
           decoding="async"
+          sizes={sizes}
           onLoad={() => setOk(true)}
           onError={() => setI((x) => x + 1)}
-          className={cn("absolute inset-0 h-full w-full object-cover transition-opacity duration-300", ok ? "opacity-100" : "opacity-0")}
+          className={cn("absolute inset-0 h-full w-full object-cover", ok ? "opacity-100" : "opacity-0")}
         />
       )}
     </span>
@@ -55,8 +57,8 @@ export function Price({ g, className }: { g: Pick<Game, "price" | "discount" | "
   if (g.flags & F.soon) return <span className={cn("text-mute", className)}>未发售</span>;
   return (
     <span className={cn("inline-flex items-center justify-end gap-1 whitespace-nowrap", className)}>
-      {g.discount > 0 && <span className="rounded bg-good/12 px-1 py-px text-[10.5px] font-medium text-good">-{g.discount}%</span>}
-      {g.discount > 0 && g.original > 0 && <s className="hidden text-[10.5px] text-faint sm:inline">{yuan(g.original)}</s>}
+      {g.discount > 0 && <span className="rounded bg-good/12 px-1 py-px text-[11px] font-medium text-good">-{g.discount}%</span>}
+      {g.discount > 0 && g.original > 0 && <s className="hidden text-[11px] text-faint sm:inline">{yuan(g.original)}</s>}
       <span className="font-medium">{yuan(g.price)}</span>
     </span>
   );
@@ -68,7 +70,7 @@ export function Rating({ pct, count, showCount = true, className }: { pct: numbe
     <span className={cn("inline-flex items-center gap-1 whitespace-nowrap", className)}>
       <i className="h-1.5 w-1.5 rounded-full" style={{ background: reviewColor(pct) }} />
       <span>{pct}%</span>
-      {showCount && <span className="text-[10.5px] text-faint">{count < 10 ? "样本少" : num(count)}</span>}
+      {showCount && <span className="text-[11px] text-faint">{count < 10 ? "样本少" : num(count)}</span>}
     </span>
   );
 }
@@ -102,9 +104,11 @@ export function Actions({ g, className, compact }: { g: Game; className?: string
   );
 }
 
-/** 卡片：图片按容器宽度等比，高度受密度控制，信息两行内说完 */
-export function GameCard({ g, sub, badge }: { g: Game; sub?: ReactNode; badge?: ReactNode }) {
-  const d = density(settings.use().density);
+/** 卡片：大封面 + 一行名称 + 一行数据，底部留给标签或推荐理由 */
+export function GameCard({ g, sub, badge, tag }: { g: Game; sub?: ReactNode; badge?: ReactNode; tag?: ReactNode }) {
+  const meta = useData().meta;
+  const showTags = settings.use().showTags;
+  const tags = showTags ? g.tags.slice(0, 3).map((t) => meta.tags[t]).filter(Boolean) : [];
   return (
     <article
       className="card lift group flex min-w-0 cursor-pointer flex-col overflow-hidden"
@@ -113,40 +117,89 @@ export function GameCard({ g, sub, badge }: { g: Game; sub?: ReactNode; badge?: 
       role="link"
       onKeyDown={(e) => e.key === "Enter" && go(`/game/${g.id}`)}
     >
-      <div className="relative overflow-hidden">
-        <GameImage g={g} rounded="rounded-none" className="aspect-[460/215] w-full transition-transform duration-500 group-hover:scale-[1.04]" />
-        {badge && <span className="absolute left-1.5 top-1.5">{badge}</span>}
-        {g.discount > 0 && (
-          <span className="absolute bottom-1.5 left-1.5 rounded bg-black/65 px-1.5 py-px text-[10.5px] font-semibold text-white backdrop-blur-sm">
-            -{g.discount}%
-          </span>
-        )}
+      <div className="relative">
+        <GameImage g={g} rounded="rounded-none" scrim className="aspect-[460/215] w-full" />
+        {badge && <span className="on-media left-1.5 top-1.5">{badge}</span>}
+        <span className="on-media left-1.5 bottom-1.5 flex items-center gap-1.5 text-[11.5px]">
+          {g.discount > 0 && <span className="rounded bg-bad px-1 py-px text-[11px] font-semibold text-white">-{g.discount}%</span>}
+          {g.flags & F.free ? <span className="rounded bg-black/45 px-1 py-px backdrop-blur-sm">免费</span> : null}
+          {deckOf(g) >= 2 ? <span className="rounded bg-black/45 px-1 py-px backdrop-blur-sm">Deck</span> : null}
+        </span>
+        <span className="on-media bottom-1.5 right-1.5 flex items-baseline gap-1">
+          {g.discount > 0 && g.original > 0 && <s className="text-[11px] text-white/60">{yuan(g.original)}</s>}
+          <span className={cn("text-[13.5px] font-semibold", g.discount > 0 && "text-[#8ff0c0]")}>{yuan(g.price)}</span>
+        </span>
+        <span className="absolute right-1 top-1 z-10 opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100">
+          <span className="rounded-md bg-black/45 p-0.5 backdrop-blur-sm"><Actions g={g} compact /></span>
+        </span>
       </div>
-      <div className="flex flex-1 flex-col gap-1 px-2.5 py-2">
-        <h3 className="truncate text-[12.5px] font-medium leading-4" title={g.name}>{g.name}</h3>
-        <div className="flex items-center justify-between gap-1.5 text-[11.5px]">
+      <div className="flex min-w-0 flex-col gap-0.5 px-2.5 pb-2 pt-1.5">
+        <h3 className="truncate text-[14px] font-semibold leading-5" title={g.name}>{g.name}</h3>
+        <div className="flex min-w-0 items-center gap-1.5 text-[12px] leading-4 text-mute">
           <Rating pct={g.pct} count={g.count} />
-          <span className="font-medium">{yuan(g.price)}</span>
+          {g.players > 0 && <><i className="h-2.5 w-px bg-line-strong" /><span className="truncate text-faint">{num(g.players)} 在线</span></>}
         </div>
-        {d.cardMin > 200 && g.tags.length > 0 && <CardTags g={g} />}
-        <div className="mt-auto flex items-center justify-between gap-1 pt-0.5">
-          <span className="min-w-0 truncate text-[10.5px] text-mute">{sub ?? (g.players > 0 ? `${num(g.players)} 人在玩` : g.day ? dateOfDay(g.day) : "")}</span>
-          <Actions g={g} compact className="-mr-1" />
-        </div>
+        {sub != null ? (
+          <div className="line-clamp-2 text-[12px] leading-[1.45] text-mute">{sub}</div>
+        ) : tags.length ? (
+          <div className="mt-0.5 flex flex-wrap gap-1 overflow-hidden">{tags.map((n) => <span key={n} className="tag-mini">{n}</span>)}</div>
+        ) : null}
+        {tag}
       </div>
     </article>
   );
 }
 
-function CardTags({ g }: { g: Game }) {
-  const { meta } = useData();
-  const showTags = settings.use().showTags;
-  if (!showTags) return null;
+/** 相似 / 推荐：大图 + 描述文字，不用小列表 */
+export function SimilarCards({ items, tags, columns = 2 }: { items: { g: Game; common: number[]; near: boolean }[]; tags: Record<string, string>; columns?: 2 | 3 }) {
+  const [desc, setDesc] = useState<Record<number, string>>({});
+  useEffect(() => {
+    let live = true;
+    items.slice(0, 6).forEach(({ g }) => {
+      void loadDetail(g.id).then((r) => {
+        const text = r?.detail?.desc?.trim();
+        if (live && text) setDesc((d) => (d[g.id] ? d : { ...d, [g.id]: text }));
+      });
+    });
+    return () => {
+      live = false;
+    };
+  }, [items.map((x) => x.g.id).join(",")]);
+
   return (
-    <div className="flex flex-wrap gap-1 overflow-hidden">
-      {g.tags.slice(0, 3).map((t) => meta.tags[t]).filter(Boolean).map((n) => (
-        <span key={n} className="rounded bg-raise px-1 py-px text-[10px] text-mute">{n}</span>
-      ))}
+    <div className={cn("grid gap-2.5", columns === 3 ? "sm:grid-cols-2 xl:grid-cols-3" : "sm:grid-cols-2")}>
+      {items.map(({ g, common, near }) => {
+        const names = common.slice(0, 2).map((t) => tags[t]).filter(Boolean);
+        const why = [
+          names.length ? `同为「${names.join("」「")}」` : "",
+          near && g.price > 0 ? "同价位段" : "",
+          g.pct >= 90 ? "高口碑" : "",
+          isNew(g) ? "近期新作" : "",
+        ].filter(Boolean).join(" · ");
+        return (
+          <article key={g.id} className="card lift group flex min-w-0 cursor-pointer flex-col overflow-hidden" onClick={() => go(`/game/${g.id}`)} role="link" tabIndex={0} onKeyDown={(e) => e.key === "Enter" && go(`/game/${g.id}`)}>
+            <GameImage g={g} kind="hero" rounded="rounded-none" scrim className="aspect-[460/215] w-full" />
+            <div className="flex flex-col gap-1 px-2.5 pb-2.5 pt-2">
+              <div className="flex items-start justify-between gap-2">
+                <h4 className="min-w-0 truncate text-[14px] font-semibold" title={g.name}>{g.name}</h4>
+                <Price g={g} className="shrink-0 text-[12.5px]" />
+              </div>
+              <div className="flex items-center gap-1.5 text-[12px] text-mute">
+                <Rating pct={g.pct} count={g.count} />
+                {g.players > 0 && <><i className="h-2.5 w-px bg-line-strong" /><span className="text-faint">{num(g.players)} 在线</span></>}
+                {g.day ? <><i className="h-2.5 w-px bg-line-strong" /><span className="text-faint">{dateOfDay(g.day)}</span></> : null}
+              </div>
+              <p className="line-clamp-2 min-h-[2.9em] text-[12.5px] leading-[1.45] text-mute">
+                {desc[g.id] ?? why ?? ""}
+              </p>
+              <div className="flex items-center justify-between gap-2">
+                <span className="truncate text-[11.5px] font-medium text-accent">{why}</span>
+                <span className="shrink-0 text-[11.5px] text-faint">入手分 {g.value}</span>
+              </div>
+            </div>
+          </article>
+        );
+      })}
     </div>
   );
 }
@@ -159,7 +212,7 @@ export function GameRow({
   index?: number; right?: ReactNode; sub?: ReactNode; onClick?: () => void; actions?: boolean; dense?: boolean;
 }) {
   const d = density(settings.use().density);
-  const thumb = dense ? "h-7 w-[54px]" : d.thumb;
+  const thumb = dense ? "h-8 w-[64px]" : d.thumb;
   return (
     <div
       className="row-hover flex w-full min-w-0 cursor-pointer items-center gap-2 rounded-lg px-1.5 py-[3px] text-left"
@@ -168,13 +221,13 @@ export function GameRow({
       tabIndex={0}
       onKeyDown={(e) => e.key === "Enter" && (onClick ? onClick() : go(`/game/${g.id}`))}
     >
-      {index !== undefined && <span className={cn("w-4 shrink-0 text-center text-[10.5px]", index < 3 ? "font-semibold text-accent" : "text-faint")}>{index + 1}</span>}
+      {index !== undefined && <span className={cn("w-4 shrink-0 text-center text-[11px]", index < 3 ? "font-semibold text-accent" : "text-faint")}>{index + 1}</span>}
       <GameImage g={g} kind="thumb" className={thumb} />
       <span className="min-w-0 flex-1">
-        <span className="block truncate text-[12.5px] leading-4">{g.name}</span>
-        {sub != null && <span className="block truncate text-[10.5px] leading-4 text-faint">{sub}</span>}
+        <span className="block truncate text-[13.5px] leading-[1.35]">{g.name}</span>
+        {sub != null && <span className="block truncate text-[11.5px] leading-[1.35] text-faint">{sub}</span>}
       </span>
-      {right && <span className="shrink-0 text-right text-[11.5px] leading-4">{right}</span>}
+      {right && <span className="shrink-0 text-right text-[12px] leading-4">{right}</span>}
       {actions && <Actions g={g as Game} compact className="-mr-1 hidden sm:inline-flex" />}
     </div>
   );
@@ -272,7 +325,7 @@ function Select({ label, value, onChange, options, icon }: { label: string; valu
   return (
     <label className={cn("relative inline-flex items-center", value && "text-accent")}>
       <span className="sr-only">{label}</span>
-      <select className={cn("select !h-8 !pl-2 !pr-6 !text-[12px]", value && "!border-accent/50")} value={value} onChange={(e) => onChange(e.target.value)}>
+      <select className={cn("select !h-8 !pl-2 !pr-6 !text-[12.5px]", value && "!border-accent/50")} value={value} onChange={(e) => onChange(e.target.value)}>
         <option value="">{label}</option>
         {options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
       </select>
@@ -318,7 +371,7 @@ export function FilterBar({ search, disc }: { search?: boolean; disc?: boolean }
           <label className="relative min-w-40 flex-1 sm:max-w-64">
             <Search size={13} className="absolute left-2.5 top-1/2 -translate-y-1/2 text-faint" />
             <input
-              className="input !h-8 !pl-7 !text-[12px]"
+              className="input !h-8 !pl-7 !text-[12.5px]"
               placeholder="按名称 / AppID 过滤"
               value={q}
               onChange={(e) => {
@@ -365,7 +418,7 @@ export function FilterBar({ search, disc }: { search?: boolean; disc?: boolean }
         )}
         {views.length > 0 && (
           <div className="ml-auto flex flex-wrap items-center gap-1">
-            <span className="text-[10.5px] text-faint">我的视图</span>
+            <span className="text-[11px] text-faint">我的视图</span>
             {views.map((v) => (
               <span key={v.name} className="chip !h-6">
                 <button type="button" onClick={() => go(v.hash)}>{v.name}</button>
@@ -445,7 +498,7 @@ export function GameList({
   return (
     <div>
       <div className="mb-2 flex flex-wrap items-center gap-1.5">
-        <span className="text-[11.5px] text-mute">共 <b className="text-fg">{games.length.toLocaleString()}</b> 款</span>
+        <span className="text-[12px] text-mute">共 <b className="text-fg">{games.length.toLocaleString()}</b> 款</span>
         {data.loadingAll && <span className="chip !h-6 !text-accent">正在载入长尾 {data.loadedShards}/{data.meta.shards.length}</span>}
         {toolbar}
         <div className="ml-auto flex flex-wrap items-center gap-1.5">
@@ -455,7 +508,7 @@ export function GameList({
             onChange={(v) => settings.set((x) => ({ ...x, view: v }))}
             items={[["list", <List key="l" size={13} aria-label="表格视图" />], ["grid", <LayoutGrid key="g" size={13} aria-label="卡片视图" />]]}
           />
-          <button type="button" className="btn !h-8 !px-2 !text-[11.5px]" onClick={csv} title="导出当前筛选结果（最多 2 万行）"><Download size={12} />CSV</button>
+          <button type="button" className="btn !h-8 !px-2 !text-[12px]" onClick={csv} title="导出当前筛选结果（最多 2 万行）"><Download size={12} />CSV</button>
         </div>
       </div>
 
@@ -474,13 +527,13 @@ export function GameList({
           />
         </div>
       ) : s.view === "grid" ? (
-        <div className="grid gap-2.5" style={{ gridTemplateColumns: `repeat(auto-fill,minmax(${d.cardMin}px,1fr))` }}>
+        <div className="grid" style={{ gap: d.gap, gridTemplateColumns: `repeat(auto-fill,minmax(${d.cardMin}px,1fr))` }}>
           {shown.map((g) => <GameCard key={g.id} g={g} sub={extra?.(g)} badge={badgeOf?.(g)} />)}
         </div>
       ) : (
         <div className="card overflow-hidden">
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[430px] border-collapse text-[12px]">
+            <table className="w-full min-w-[460px] border-collapse text-[13px]">
               <thead className="sticky-head border-b border-line text-left text-faint">
                 <tr>
                   <th className="w-8 px-1.5 py-1.5 text-center font-normal">#</th>
@@ -500,13 +553,13 @@ export function GameList({
                     style={{ height: d.row }}
                     onClick={() => (mobile ? go(`/game/${g.id}`) : setPreview(g))}
                   >
-                    <td className={cn("text-center text-[10.5px]", i < 3 && sort === "rank" ? "font-semibold text-accent" : "text-faint")}>{i + 1}</td>
+                    <td className={cn("text-center text-[11.5px]", i < 3 && sort === "rank" ? "font-semibold text-accent" : "text-faint")}>{i + 1}</td>
                     <td className="max-w-0 px-1.5">
                       <div className="flex items-center gap-2">
                         <GameImage g={g} kind="thumb" className={d.thumb} />
                         <div className="min-w-0">
-                          <a href={`#/game/${g.id}`} onClick={(e) => e.stopPropagation()} className="block truncate text-[12.5px] hover:text-accent" title={g.name}>{g.name}</a>
-                          <div className="truncate text-[10.5px] leading-4 text-faint">
+                          <a href={`#/game/${g.id}`} onClick={(e) => e.stopPropagation()} className="block truncate text-[13.5px] font-medium hover:text-accent" title={g.name}>{g.name}</a>
+                          <div className="truncate text-[11.5px] leading-[1.35] text-faint">
                             {extra?.(g) ?? defaultSub(g, data.meta.tags)}
                           </div>
                         </div>
@@ -515,7 +568,7 @@ export function GameList({
                     <td className="hidden px-2 text-right md:table-cell">{g.players >= 0 ? num(g.players) : <span className="text-faint">—</span>}</td>
                     <td className="hidden px-2 sm:table-cell"><Rating pct={g.pct} count={g.count} /></td>
                     <td className="px-2 text-right"><Price g={g} /></td>
-                    <td className="hidden px-2 text-right text-[10.5px] text-faint xl:table-cell">{g.day ? dateOfDay(g.day) : "—"}</td>
+                    <td className="hidden px-2 text-right text-[11px] text-faint xl:table-cell">{g.day ? dateOfDay(g.day) : "—"}</td>
                     <td className="hidden w-px px-1 lg:table-cell"><Actions g={g} compact /></td>
                   </tr>
                 ))}
@@ -534,7 +587,7 @@ export function GameList({
               {data.loadingAll ? `载入全库 ${data.loadedShards}/${data.meta.shards.length}…` : "当前为热门库，载入全库 18 万+ 款"}
             </button>
           ) : (
-            <span className="text-[11px] text-faint">已到末尾 · {route.path.slice(1) || "home"} · 共 {games.length.toLocaleString()} 款</span>
+            <span className="text-[11.5px] text-faint">已到末尾 · {route.path.slice(1) || "home"} · 共 {games.length.toLocaleString()} 款</span>
           )}
         </div>
       )}
@@ -572,16 +625,16 @@ export function Preview({ g, close }: { g: Game | null; close: () => void }) {
   return (
     <Drawer open={!!g} onClose={close} title={g?.name ?? ""}>
       {g && (
-        <div className="space-y-3">
+        <div className="space-y-2.5">
           <GameImage g={g} className="aspect-[460/215] w-full !rounded-lg" />
           {loading && <div className="shimmer h-12 rounded-md" />}
-          {d?.desc && <p className="text-[12px] leading-[1.6] text-mute">{d.desc}</p>}
+          {d?.desc && <p className="text-[12.5px] leading-[1.6] text-mute">{d.desc}</p>}
           <div className="flex flex-wrap gap-1">
             {g.tags.slice(0, 6).map((t) => data.meta.tags[t] && (
               <button key={t} className="chip" onClick={() => { close(); go(`/library?tag=${t}`); }}>{data.meta.tags[t]}</button>
             ))}
           </div>
-          <dl className="grid grid-cols-2 gap-x-3 gap-y-2 text-[12.5px]">
+          <dl className="grid grid-cols-2 gap-x-3 gap-y-2 text-[13px]">
             {([
               ["价格", <Price key="p" g={g} />],
               ["好评", <Rating key="r" pct={g.pct} count={g.count} />],
@@ -591,7 +644,7 @@ export function Preview({ g, close }: { g: Game | null; close: () => void }) {
               ["Steam Deck", DECK[deckOf(g)]],
             ] as [string, ReactNode][]).map(([k, v]) => (
               <div key={k} className="min-w-0">
-                <dt className="text-[10.5px] text-faint">{k}</dt>
+                <dt className="text-[11px] text-faint">{k}</dt>
                 <dd className="mt-0.5 truncate">{v}</dd>
               </div>
             ))}

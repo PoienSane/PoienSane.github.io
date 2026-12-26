@@ -100,7 +100,7 @@ function Crawl() {
           <Stat key={k} label={label} value={num(c.totals[k][1])} delta={c.totals[k][1] - c.totals[k][0]} sub={`上次 ${num(c.totals[k][0])}`} />
         ))}
       </div>
-      <div className="grid gap-3 lg:grid-cols-2">
+      <div className="grid gap-2.5 lg:grid-cols-2">
         <Section title="变化构成" sub={`${timeOf(c.from)} → ${timeOf(c.to)}（${hours} 小时）`} dense>
           <Donut sub="项变化" size={170} data={KINDS.slice(0, 6).map(([k, label, color]) => ({ label, color, value: c.counts[k], onClick: () => setQuery({ tab: k }) }))} />
         </Section>
@@ -129,10 +129,10 @@ function Crawl() {
         />
         <div className="my-2 flex flex-wrap items-center gap-1.5">
           <Seg value={sort} onChange={(v) => setQuery({ sort: v === "default" ? null : v })} items={[["default", "按变化"], ["pop", "按热度"], ["rate", "按好评"]]} />
-          <button className={cn("btn !h-7 !px-2 !text-[11px]", mine && "!border-accent/50 !text-accent")} aria-pressed={mine} onClick={() => setMine((v) => !v)}>只看我的收藏</button>
-          <span className="text-[10.5px] text-faint">{c.counts[tab] > list.length ? `这一类共 ${num(c.counts[tab])} 项，此处保留 ${list.length} 项` : ""}</span>
+          <button className={cn("btn !h-7 !px-2 !text-[11.5px]", mine && "!border-accent/50 !text-accent")} aria-pressed={mine} onClick={() => setMine((v) => !v)}>只看我的收藏</button>
+          <span className="text-[11px] text-faint">{c.counts[tab] > list.length ? `这一类共 ${num(c.counts[tab])} 项，此处保留 ${list.length} 项` : ""}</span>
           <button
-            className="btn !ml-auto !h-7 !px-2 !text-[11px]"
+            className="btn !ml-auto !h-7 !px-2 !text-[11.5px]"
             onClick={() =>
               exportCSV(`playpulse-${tab}.csv`, [
                 ["AppID", "名称", "变化前", "变化后", "现价(元)", "折扣%", "好评%", "评测数"],
@@ -163,8 +163,8 @@ function Crawl() {
             })}
           </div>
         )}
-        {!more.done && <div className="mt-2 text-center"><button className="btn !h-7 !px-2 !text-[11px]" onClick={more.more}>显示更多（{more.n} / {list.length}）</button></div>}
-        {data.status !== "ready" && <p className="mt-2 text-[10.5px] text-faint">目录还在载入，游戏名与详情稍后补齐。</p>}
+        {!more.done && <div className="mt-2 text-center"><button className="btn !h-7 !px-2 !text-[11.5px]" onClick={more.more}>显示更多（{more.n} / {list.length}）</button></div>}
+        {data.status !== "ready" && <p className="mt-2 text-[11px] text-faint">目录还在载入，游戏名与详情稍后补齐。</p>}
       </Section>
     </>
   );
@@ -243,8 +243,8 @@ function Cloud() {
     <>
       <div className="flex flex-wrap items-center gap-1.5">
         <Seg value={hours} onChange={setHours} items={[["6", "6 小时"], ["24", "24 小时"], ["72", "3 天"], ["168", "7 天"]]} />
-        <span className="text-[10.5px] text-faint">{m.samples.toLocaleString()} 条样本 · {m.list.length} 款 · 实际跨度约 {span} 小时{m.to ? ` · 最新 ${ago(m.to)}` : ""}</span>
-        <button className="btn !ml-auto !h-7 !px-2 !text-[11px]" onClick={() => { clearCache("movers"); clearCache("pricemoves"); clearCache("reviewmoves"); setTick((t) => t + 1); }}><RefreshCw size={11} />刷新</button>
+        <span className="text-[11px] text-faint">{m.samples.toLocaleString()} 条样本 · {m.list.length} 款 · 实际跨度约 {span} 小时{m.to ? ` · 最新 ${ago(m.to)}` : ""}</span>
+        <button className="btn !ml-auto !h-7 !px-2 !text-[11.5px]" onClick={() => { clearCache("movers"); clearCache("pricemoves"); clearCache("reviewmoves"); setTick((t) => t + 1); }}><RefreshCw size={11} />刷新</button>
       </div>
       {!m.list.length ? (
         <div className="card"><Empty title="这个时间段还没有采样" hint="数据库每 30 分钟采集一次在线人数，稍后再来看；也可以在数据状态页手动触发。" /></div>
@@ -254,16 +254,16 @@ function Cloud() {
             <LineChart height={230} name="tracked-online" series={[{ name: "合计在线", data: total }]} />
           </Section>
           <div className="flex items-center gap-2">
-            <h2 className="text-[13.5px] font-semibold">在线异动</h2>
+            <h2 className="text-[14px] font-semibold">在线异动</h2>
             <span className="ml-auto"><Seg value={by} onChange={setBy} items={[["ratio", "按幅度"], ["delta", "按人数"]]} /></span>
           </div>
-          <div className="grid gap-3 lg:grid-cols-2">
+          <div className="grid gap-2.5 lg:grid-cols-2">
             <Section title={<span className="text-good">上升最快</span>} dense>{sorted.up.length ? <MoverList list={sorted.up} /> : <ChartEmpty height={100} text="这个时间段没有明显上涨" />}</Section>
             <Section title={<span className="text-bad">回落最多</span>} dense>{sorted.down.length ? <MoverList list={sorted.down} /> : <ChartEmpty height={100} text="这个时间段没有明显回落" />}</Section>
           </div>
         </>
       )}
-      <div className="grid gap-3 lg:grid-cols-2">
+      <div className="grid gap-2.5 lg:grid-cols-2">
         <Section title="云端记录到的价格变动" dense>
           {price.loading ? <Skeleton h={90} /> : price.data?.length ? (
             <div className="-mx-1">
