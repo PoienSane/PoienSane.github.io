@@ -277,7 +277,7 @@ export default function Home() {
             </div>
           </Section>
           <Stat label="特卖倒计时" value={d.sale ? <SaleCountdown end={d.sale[0]} /> : "—"} sub={d.sale ? `${num(d.sale[1])} 款同期结束` : "暂无进行中的大批折扣"} onClick={() => go("/deals")} />
-          <Stat label="昨日发售" value={num(releases[29] ?? 0)} sub="款新游戏" onClick={() => go("/rank?tab=new&span=7")} />
+          <Stat label="昨日发售" value={num(releases[28] ?? 0)} sub={`款新游戏 · 今天 ${num(releases[29] ?? 0)} 款`} onClick={() => go("/rank?tab=new&span=7")} />
         </div>
       </div>
 
