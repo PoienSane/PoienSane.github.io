@@ -1,0 +1,97 @@
+import { X } from "lucide-react";
+import { useMemo, useState } from "react";
+import { PALETTE, TimeChart, type Pt } from "../components/charts";
+import { Empty, Img, Panel, Price, Score } from "../components/ui";
+import { live, useAsync } from "../lib/cloud";
+import { DECK, F, completeHist, deckOf, loadStaticDetail, search, useData, type Game } from "../lib/data";
+import { useBoard } from "../lib/hooks";
+import { MAX_COMPARE, compare, sets, toggleCompare } from "../lib/user";
+import { dateOfDay, num, share, toast, useRoute, yuan } from "../lib/util";
+
+export default function Compare() {
+  const data = useData();
+  const route = useRoute();
+  const stored = compare.use();
+  const saved = sets.use();
+  const shared = (route.q.get("ids") ?? "").split(",").map(Number).filter(Boolean);
+  const ids = (shared.length ? shared : stored).slice(0, MAX_COMPARE);
+  const games = ids.map((id) => data.byId.get(id)).filter((g): g is Game => !!g);
+  const [q, setQ] = useState("");
+  const hits = useMemo(() => (q.trim() ? search(q, 6) : []), [q, data.games.length]);
+  const { ranks } = useBoard(168);
+  const hist = useAsync(`cmp-${games.map((g) => g.id)}`, () => Promise.all(games.map(async (g) => (await live<{ hist: [number, number, number][] }>(g.id, "histogram"))?.hist ?? (await loadStaticDetail(g.id))?.hist ?? [])));
+
+  const add = (id: number) => {
+    if (shared.length) { compare.set(shared); location.hash = "#/compare"; }
+    if (!compare.get().includes(id)) toggleCompare(id);
+    setQ("");
+  };
+  const metrics: [string, (g: Game) => number, (v: number) => string, "high" | "low"][] = [
+    ["好评率", (g) => g.pct, (v) => (v < 0 ? "—" : `${v}%`), "high"],
+    ["评测数", (g) => g.count, num, "high"],
+    ["中文好评率", (g) => (g.cnCount ? g.cnPct : -1), (v) => (v < 0 ? "—" : `${v}%`), "high"],
+    ["在线人数", (g) => ranks.find((r) => r.g.id === g.id)?.now ?? g.players, num, "high"],
+    ["现价", (g) => g.price, yuan, "low"],
+    ["折扣", (g) => g.discount, (v) => (v ? `-${v}%` : "无"), "high"],
+  ];
+
+  return (
+    <>
+      <div className="flex flex-wrap items-center gap-2">
+        <h1 className="m-0 text-[20px] font-extrabold">对比</h1>
+        <div className="relative">
+          <input className="input w-64" placeholder="添加游戏…" value={q} onChange={(e) => setQ(e.target.value)} />
+          {hits.length > 0 && <div className="panel absolute left-0 top-10 z-30 w-80 p-1 shadow-2xl">{hits.map((g) => <button key={g.id} className="row flex w-full items-center gap-2 border-0 bg-transparent p-1 text-left" onClick={() => add(g.id)}><Img g={g} className="h-9 w-20 rounded" /><span className="truncate">{g.name}</span></button>)}</div>}
+        </div>
+        {games.length > 1 && (
+          <span className="ml-auto flex gap-2">
+            <button className="btn" onClick={() => { history.replaceState(null, "", `#/compare?ids=${ids.join(",")}`); void share({ title: "游戏对比" }); }}>分享对比</button>
+            <button className="btn" onClick={() => { const name = games.map((g) => g.name.slice(0, 6)).join(" vs "); sets.set((l) => [{ name, ids, at: Date.now() }, ...l.filter((x) => x.name !== name)].slice(0, 10)); toast("已保存对比组"); }}>保存组合</button>
+          </span>
+        )}
+      </div>
+      {saved.length > 0 && <div className="flex flex-wrap gap-1.5">{saved.map((s) => <span key={s.name} className="tag gap-1.5"><button className="border-0 bg-transparent p-0" onClick={() => { compare.set(s.ids); location.hash = "#/compare"; }}>{s.name}</button><button className="border-0 bg-transparent p-0 text-faint" aria-label="删除" onClick={() => sets.set((l) => l.filter((x) => x.name !== s.name))}>×</button></span>)}</div>}
+
+      {!games.length ? <Empty title="还没有要对比的游戏">在上方搜索添加，或在任意游戏卡片上点对比按钮，最多 {MAX_COMPARE} 款。</Empty> : (
+        <>
+          <div className="panel overflow-x-auto p-3">
+            <div className="grid gap-x-3" style={{ gridTemplateColumns: `90px repeat(${games.length}, minmax(180px, 1fr))` }}>
+              <span />
+              {games.map((g, i) => (
+                <div key={g.id} className="relative min-w-0 border-t-4 pt-2" style={{ borderColor: PALETTE[i] }}>
+                  <a href={`#/game/${g.id}`}><Img g={g} className="aspect-[616/353] w-full rounded-lg" /><div className="mt-1.5 truncate text-[15px] font-bold">{g.name}</div></a>
+                  <button className="btn btn-sm absolute right-1 top-3 !px-1.5" aria-label="移除" onClick={() => { if (shared.length) { compare.set(shared.filter((x) => x !== g.id)); location.hash = "#/compare"; } else toggleCompare(g.id); }}><X size={13} /></button>
+                  <div className="flex justify-between text-[13px]"><Score g={g} /><Price g={g} /></div>
+                </div>
+              ))}
+              {metrics.map(([label, get, fmt, dir]) => {
+                const vals = games.map(get);
+                const valid = vals.filter((v) => v >= 0);
+                const best = dir === "high" ? Math.max(...valid) : Math.min(...valid);
+                const max = Math.max(1, ...valid);
+                return (
+                  <div key={label} className="contents">
+                    <span className="border-t border-line py-2 text-mute">{label}</span>
+                    {vals.map((v, i) => (
+                      <div key={games[i].id} className="border-t border-line py-2">
+                        <b className="num text-[18px]" style={{ color: v === best && games.length > 1 ? "var(--accent)" : undefined }}>{fmt(v)}</b>
+                        <div className="mt-1 h-1.5 rounded-full bg-raise"><div className="h-full rounded-full transition-all duration-700" style={{ width: `${(Math.max(0, v) / max) * 100}%`, background: PALETTE[i] }} /></div>
+                      </div>
+                    ))}
+                  </div>
+                );
+              })}
+              {([["发售日", (g: Game) => (g.flags & F.soon ? "未发售" : dateOfDay(g.day))], ["中文", (g: Game) => (g.flags & F.cnAudio ? "界面 + 配音" : g.flags & F.cnUI ? "界面 / 字幕" : "无")], ["Deck", (g: Game) => DECK[deckOf(g)]], ["类型", (g: Game) => g.tags.map((t) => data.meta.tags[t]).filter(Boolean).join("、")]] as const).map(([label, f]) => (
+                <div key={label} className="contents"><span className="border-t border-line py-2 text-mute">{label}</span>{games.map((g) => <span key={g.id} className="border-t border-line py-2 text-[13.5px]">{f(g)}</span>)}</div>
+              ))}
+            </div>
+          </div>
+          <div className="grid grid-cols-1 gap-2.5 xl:grid-cols-2">
+            <Panel title="近 7 天在线人数"><TimeChart series={games.map((g, i) => ({ name: g.name, color: PALETTE[i], data: ranks.find((r) => r.g.id === g.id)?.series ?? [] }))} legend /></Panel>
+            <Panel title="评测增长（每期新增）"><TimeChart series={games.map((g, i) => ({ name: g.name, color: PALETTE[i], data: completeHist(hist.data?.[i]).slice(-24).map((r) => [r[0], r[1] + r[2]] as Pt) }))} legend /></Panel>
+          </div>
+        </>
+      )}
+    </>
+  );
+}
