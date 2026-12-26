@@ -4,6 +4,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "17 19 * * *" # 北京时间每天 03:17 刷新数据并发布
 permissions:
   contents: read
 concurrency:
@@ -12,7 +14,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -81,6 +83,39 @@ jobs:
           npm run typecheck
           npm run test:rls
           npm run build
+      # —— PlayPulse：数据缓存在 Actions Cache 里，每天刷新，不再往仓库提交大文件 ——
+      - name: 恢复 PlayPulse 数据缓存
+        uses: actions/cache/restore@v4
+        with:
+          path: .pp-cache
+          key: pp-data-${{ github.run_id }}
+          restore-keys: pp-data-
+      - name: 使用缓存中较新的目录
+        working-directory: steam-game-database-roadmap
+        run: |
+          if [ -f ../.pp-cache/meta.json ]; then
+            if node -e "const r=p=>require(p).updatedAt;process.exit(r('../.pp-cache/meta.json')>r('./public/data/meta.json')?0:1)"; then
+              cp -r ../.pp-cache/. public/data/
+            else
+              for f in dx art.json.gz dev.json.gz dx.json; do [ -e "../.pp-cache/$f" ] && cp -r "../.pp-cache/$f" public/data/ || true; done
+            fi
+          fi
+      - name: 每日全库采集（仅定时 / 手动触发）
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 70
+        working-directory: steam-game-database-roadmap
+        run: |
+          rm -rf "$RUNNER_TEMP/prev" && cp -r public/data "$RUNNER_TEMP/prev"
+          PLAYERS=20000 node collector/build-data.mjs
+          # build-data 会重建目录，把上次的详情分桶拷回来做增量
+          for f in dx art.json.gz dev.json.gz dx.json; do [ -e "$RUNNER_TEMP/prev/$f" ] && cp -r "$RUNNER_TEMP/prev/$f" public/data/ || true; done
+          node collector/diff.mjs "$RUNNER_TEMP/prev" public/data public/data/changes.json
+      - name: 补齐全库详情（增量）
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        working-directory: steam-game-database-roadmap
+        run: MAX_MINUTES=35 node collector/details-all.mjs public/data
       - name: Install and build PlayPulse
         working-directory: steam-game-database-roadmap
         run: |
@@ -89,6 +124,13 @@ jobs:
           npm run smoke
           npm run interact
           npm run build
+          rm -rf ../.pp-cache && cp -r public/data ../.pp-cache
+      - name: 保存 PlayPulse 数据缓存
+        if: github.ref == 'refs/heads/main'
+        uses: actions/cache/save@v4
+        with:
+          path: .pp-cache
+          key: pp-data-${{ github.run_id }}
       - name: Build static site
         working-directory: apps/physic
         run: |

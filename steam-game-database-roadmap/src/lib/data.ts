@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { useSyncExternalStore } from "react";
 import seed from "../data/seed.json";
 import { today } from "./util";
 
@@ -149,6 +149,8 @@ export function initData(): Promise<void> {
         base = b;
         const games = rows.map(toGame);
         set({ meta, games, byId: new Map(games.map((g) => [g.id, g])), status: "ready", loadedShards: 0, loadError: "" });
+        void loadArt();
+        setTimeout(() => void loadAll(), 30); // 默认加载全库，而不是只给核心子集
         return;
       } catch (e) {
         set({ loadError: e instanceof Error ? e.message : String(e) });
@@ -198,204 +200,63 @@ export function loadAll(): Promise<void> {
 }
 export const allLoaded = () => state.loadedShards >= state.meta.shards.length;
 
-/** 目录覆盖情况：页面用来显示「已载入 x / 19.5 万」 */
-export const coverage = () => ({
-  loaded: state.games.length,
-  total: state.meta.total,
-  shards: state.loadedShards,
-  shardTotal: state.meta.shards.length,
-  complete: state.loadedShards >= state.meta.shards.length,
-  loading: state.loadingAll,
-});
-
-/**
- * 空闲时后台把长尾分片全部载入，让所有页面的数量、筛选、搜索都覆盖 19.5 万款。
- * 省流量模式、慢速移动网络下不自动载入（页面里仍有「载入全库」按钮）。
- */
-export function prefetchAll(): Promise<void> {
-  if (allPromise) return allPromise;
-  try {
-    const conn = (navigator as unknown as { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
-    if (conn?.saveData) return Promise.resolve();
-    if (matchMedia("(max-width: 767px)").matches && !/4g/.test(conn?.effectiveType ?? "4g")) return Promise.resolve();
-  } catch {
-    /* 老浏览器没有这些接口 */
-  }
-  return loadAll();
-}
-
 export const loadStaticDetail = (id: number) => fetchJSON<Detail>(`${base}d/${id}.json`).catch(() => null);
 
-// ---------- 实时详情兜底：静态文件里没有的游戏，打开详情时直接向 Steam 商店接口取 ----------
-// 商店接口公开可跨域读取；任一项失败都不影响其余项，整体失败时返回 null，由页面降级显示。
-async function softJSON<T>(url: string): Promise<T | null> {
+// ---------- 全库详情分桶（collector/details-all.mjs 生成） ----------
+/** 读取可能经过 gzip 的 JSON：有些静态服务器会自动解压，所以按文件头判断 */
+async function fetchGz<T>(url: string): Promise<T> {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const buf = new Uint8Array(await r.arrayBuffer());
+  if (buf[0] === 0x1f && buf[1] === 0x8b) {
+    const stream = new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"));
+    return (await new Response(stream).json()) as T;
+  }
+  return JSON.parse(new TextDecoder().decode(buf)) as T;
+}
+type Raw = [string, string[], string[], string[], number[], number[], string];
+const buckets = new Map<number, Promise<Record<string, Raw>>>();
+export interface Info {
+  desc: string;
+  dev: string[];
+  pub: string[];
+  shots: string[];
+  /** [语言, 界面, 配音, 字幕] */
+  langs: [number, number, number, number][];
+  tags: number[];
+  hero: string;
+}
+export async function loadInfo(id: number): Promise<Info | null> {
+  const b = id % 1024;
+  if (!buckets.has(b)) buckets.set(b, fetchGz<Record<string, Raw>>(`${base}dx/${b}.json.gz`).catch(() => ({})));
+  const r = (await buckets.get(b)!)[String(id)];
+  if (!r) return null;
+  const [desc, dev, pub, shots, langs, tags, hero] = r;
+  return {
+    desc, dev, pub, tags, hero,
+    shots: shots.map((f) => `steam/apps/${id}/${f}`),
+    langs: langs.map((v) => [v >> 3, v & 1, (v >> 1) & 1, (v >> 2) & 1]),
+  };
+}
+let devPromise: Promise<Record<string, number[]>> | null = null;
+export const loadDevs = () => (devPromise ??= fetchGz<Record<string, number[]>>(`${base}dev.json.gz`).catch(() => ({})));
+
+/** 非默认路径的封面：id → [横版 capsule, 竖版封面（"-" 表示没有）] */
+export let art: Record<string, [string, string]> = {};
+async function loadArt() {
   try {
-    const r = await fetch(url);
-    return r.ok ? ((await r.json()) as T) : null;
+    art = await fetchGz<typeof art>(`${base}art.json.gz`);
+    set({});
   } catch {
-    return null;
+    /* 没有该文件时走默认路径 */
   }
 }
-// 与详情页 LANG 数组一一对应的语言名（Steam 商店页 supported_languages 里的英文名）
-const LANG_BY_NAME: Record<string, number> = {
-  English: 0, German: 1, French: 2, Italian: 3, Korean: 4, "Spanish - Spain": 5, "Simplified Chinese": 6, "Traditional Chinese": 7,
-  Russian: 8, Thai: 9, Japanese: 10, Portuguese: 11, Polish: 12, Danish: 13, Dutch: 14, Finnish: 15, Norwegian: 16, Swedish: 17,
-  Hungarian: 18, Czech: 19, Romanian: 20, Turkish: 21, "Portuguese - Brazil": 22, Bulgarian: 23, Greek: 24, Arabic: 25,
-  Ukrainian: 26, "Spanish - Latin America": 27, Vietnamese: 28, Indonesian: 29,
-};
+
 export const LANG_NAMES = [
   "英语", "德语", "法语", "意大利语", "韩语", "西班牙语", "简体中文", "繁体中文", "俄语", "泰语", "日语", "葡萄牙语", "波兰语",
   "丹麦语", "荷兰语", "芬兰语", "挪威语", "瑞典语", "匈牙利语", "捷克语", "罗马尼亚语", "土耳其语", "葡萄牙语（巴西）", "保加利亚语",
   "希腊语", "阿拉伯语", "乌克兰语", "西班牙语（拉美）", "越南语", "印尼语",
 ];
-
-export async function loadLiveDetail(id: number): Promise<Detail | null> {
-  const [app, hist, news, ach] = await Promise.all([
-    softJSON<Record<string, { success: boolean; data?: Record<string, unknown> }>>(`https://store.steampowered.com/api/appdetails?appids=${id}&cc=cn&l=schinese`),
-    softJSON<{ results?: { rollups?: { date: number; recommendations_up: number; recommendations_down: number }[] } }>(`https://store.steampowered.com/appreviewhistogram/${id}?l=schinese`),
-    softJSON<{ appnews?: { newsitems?: { date: number; title: string; url: string }[] } }>(`https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${id}&count=12&maxlength=180&feeds=steam_community_announcements`),
-    softJSON<{ achievementpercentages?: { achievements?: { percent: string }[] } }>(`https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=${id}`),
-  ]);
-  const d = app?.[String(id)]?.data as Record<string, unknown> | undefined;
-  const rollups: [number, number, number][] = (hist?.results?.rollups || []).map((r) => [r.date, r.recommendations_up, r.recommendations_down]);
-  const newsList: [number, string, string][] = (news?.appnews?.newsitems || []).map((n) => [n.date, n.title, n.url]);
-  const achList: number[] = (ach?.achievementpercentages?.achievements || []).map((a) => Math.round(Number(a.percent) * 10) / 10);
-  if (!d) return rollups.length || newsList.length ? { desc: "", dev: [], pub: [], shots: [], langs: [], hero: "", hist: rollups, news: newsList, ach: achList } : null;
-  const langs: Detail["langs"] = [];
-  for (const part of String(d.supported_languages || "").split(",")) {
-    const clean = part.replace(/<[^>]*>/g, "").trim();
-    const idx = LANG_BY_NAME[clean];
-    if (idx === undefined || langs.some((x) => x[0] === idx)) continue;
-    langs.push([idx, 1, part.includes("<b>*</b>") ? 1 : 0, 0]); // 商店页带 * 表示完整配音；字幕信息接口不提供，记 0
-  }
-  const marker = "/store_item_assets/";
-  const shots = ((d.screenshots || []) as { path_full?: string }[])
-    .map((s) => {
-      const full = s?.path_full;
-      if (!full) return "";
-      const at = full.indexOf(marker);
-      return at >= 0 ? full.slice(at + marker.length) : full;
-    })
-    .filter(Boolean)
-    .slice(0, 10);
-  const dev = Array.isArray(d.developers) ? (d.developers as string[]).map(String) : [];
-  const pub = Array.isArray(d.publishers) ? (d.publishers as string[]).map(String) : [];
-  const hero = (d.assets as { library_hero?: string } | undefined)?.library_hero;
-  return {
-    desc: String(d.short_description || ""),
-    dev, pub, shots, langs,
-    hero: typeof hero === "string" ? hero : "",
-    hist: rollups, news: newsList, ach: achList,
-  };
-}
-export async function loadLivePlayers(id: number): Promise<{ players: number; ts: number } | null> {
-  const j = await softJSON<{ response?: { result: number; player_count: number } }>(`https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=${id}`);
-  return j?.response?.result === 1 ? { players: j.response.player_count, ts: Math.floor(Date.now() / 1000) } : null;
-}
-/** 静态详情优先，缺失的字段用 Steam 实时接口补齐 */
-export async function loadDetail(id: number): Promise<{ detail: Detail | null; live: boolean }> {
-  const s = await loadStaticDetail(id);
-  if (s && s.desc && s.shots?.length && s.hist?.length) return { detail: s, live: false };
-  const l = await loadLiveDetail(id);
-  if (!s) return { detail: l, live: !!l };
-  if (!l) return { detail: s, live: false };
-  return {
-    detail: {
-      desc: s.desc || l.desc,
-      dev: s.dev?.length ? s.dev : l.dev,
-      pub: s.pub?.length ? s.pub : l.pub,
-      shots: s.shots?.length ? s.shots : l.shots,
-      langs: s.langs?.length ? s.langs : l.langs,
-      hero: s.hero || l.hero,
-      hist: s.hist?.length ? s.hist : l.hist,
-      news: s.news?.length ? s.news : l.news,
-      ach: s.ach?.length ? s.ach : l.ach,
-    },
-    live: true,
-  };
-}
-
-// ---------- 实时在线序列（页面打开期间逐分钟累积，并保存在本机） ----------
-const LIVE_KEY = "pp.live";
-type LiveStore = Record<string, [number, number][]>;
-function readLive(): LiveStore {
-  try {
-    return JSON.parse(localStorage.getItem(LIVE_KEY) || "{}") as LiveStore;
-  } catch {
-    return {};
-  }
-}
-let liveStore: LiveStore | null = null;
-function liveWrite(id: number, ts: number, players: number) {
-  liveStore ??= readLive();
-  const list = (liveStore[String(id)] ??= []);
-  if (list.length && list[list.length - 1][0] >= ts) return;
-  list.push([ts, players]);
-  liveStore[String(id)] = list.slice(-240);
-  try {
-    localStorage.setItem(LIVE_KEY, JSON.stringify(liveStore));
-  } catch {
-    /* 存储满了就只保留内存 */
-  }
-}
-
-/**
- * 榜单 / 详情用的实时在线：首次读取本机历史，随后每隔 ms 拉一次 Steam 官方人数，
- * 累积成一条会「长出来」的曲线。页面不可见时暂停。
- */
-export function useLiveSeries(ids: number[], ms = 60000) {
-  const key = ids.slice(0, 8).join(",");
-  const [tick, setTick] = useState(0);
-  const [at, setAt] = useState(0);
-  const [err, setErr] = useState(0);
-  const [series, setSeries] = useState<Record<number, [number, number][]>>(() => {
-    liveStore ??= readLive();
-    const out: Record<number, [number, number][]> = {};
-    for (const id of ids.slice(0, 8)) out[id] = [...(liveStore[String(id)] ?? [])];
-    return out;
-  });
-  const list = useMemo(() => key.split(",").filter(Boolean).map(Number), [key]);
-  useEffect(() => {
-    if (!list.length) return;
-    let alive = true;
-    // 没有本机样本时，先用最近一次采集到的在线人数打底，图表不会从空开始
-    liveStore ??= readLive();
-    const store = liveStore;
-    const now = Math.floor(Date.now() / 1000);
-    for (const id of list) {
-      if (store[String(id)]?.length) continue;
-      const g = getData()?.byId.get(id);
-      if (g && g.players > 0) store[String(id)] = [[now, g.players]];
-    }
-    setSeries(Object.fromEntries(list.map((id) => [id, [...(store[String(id)] ?? [])]])));
-    const pull = async () => {
-      const res = await Promise.all(list.map(async (id) => [id, await loadLivePlayers(id)] as const));
-      if (!alive) return;
-      let ok = 0;
-      const next: Record<number, [number, number][]> = {};
-      for (const [id, r] of res) {
-        if (r) {
-          ok++;
-          liveWrite(id, r.ts, r.players);
-        }
-        next[id] = [...(store[String(id)] ?? [])];
-      }
-      setSeries(next);
-      setErr(ok ? 0 : (n) => n + 1);
-      if (ok) setAt(Math.floor(Date.now() / 1000));
-      setTick((t) => t + 1);
-    };
-    void pull();
-    const timer = setInterval(() => {
-      if (document.visibilityState === "visible") void pull();
-    }, ms);
-    return () => {
-      alive = false;
-      clearInterval(timer);
-    };
-  }, [key, ms]);
-  return { series, at, tick, err };
-}
 
 // ---------- 爬取增量 ----------
 export interface ChangeItem {
@@ -446,32 +307,26 @@ export function completeHist(h: [number, number, number][] = []) {
 const CDN = [
   (id: number) => `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}`,
   (id: number) => `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}`,
-  (id: number) => `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}`,
 ];
 export const asset = (id: number, file: string) => `${CDN[0](id)}/${file}`;
 export function imageChain(g: { id: number; header: string }, kind: "wide" | "portrait" | "hero" | "thumb" = "wide") {
+  const x = art[g.id];
   const dir = g.header?.includes("/") ? g.header.split("/")[0] + "/" : "";
+  const header = g.header || "header.jpg";
   const files: string[] = [];
-  if (kind === "portrait") files.push("library_600x900.jpg");
-  if (kind === "hero") files.push("library_hero.jpg");
-  if (g.header) files.push(g.header);
-  if (kind === "thumb") files.push(`${dir}capsule_231x87.jpg`, "capsule_231x87.jpg", "capsule_616x353.jpg", "header.jpg");
-  else files.push("capsule_616x353.jpg", "header.jpg", `${dir}capsule_231x87.jpg`, "capsule_231x87.jpg");
-  // 同一资源按镜像顺序交错尝试，坏图立即换下一个镜像
-  return [...new Set(files.flatMap((file) => CDN.map((b) => `${b(g.id)}/${file}`)))];
+  if (kind === "portrait" && x?.[1] !== "-") files.push(x?.[1] || "library_600x900.jpg");
+  if (kind === "hero") files.push("library_hero.jpg", "page_bg_raw.jpg");
+  if (kind === "thumb") files.push(`${dir}capsule_231x87.jpg`, header);
+  else files.push(x?.[0] || `${dir}capsule_616x353.jpg`, header);
+  files.push("header.jpg");
+  return [...new Set(files)].flatMap((file) => CDN.map((b) => `${b(g.id)}/${file}`));
 }
-/** 截图：优先 600×338 缩略图，失败再回退原图与另一镜像 */
-export const shotChain = (s: string) => {
-  const hosts = ["shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com"];
-  if (s.startsWith("http")) {
-    const small = s.replace(/\.jpg(?=[?#]|$)/, ".600x338.jpg");
-    return [...new Set([small, s, s.replace("shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com")])];
-  }
-  return hosts.flatMap((host) => {
+/** 截图链：small=true 时优先 600×338 缩略图 */
+export const shotChain = (s: string, small = true) =>
+  ["shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com"].flatMap((host) => {
     const full = `https://${host}/store_item_assets/${s}`;
-    return [full.replace(/\.jpg(?=[?#]|$)/, ".600x338.jpg"), full];
+    return small ? [full.replace(/\.jpg$/, ".600x338.jpg"), full] : [full];
   });
-};
 export const iconUrl = (g: { id: number; icon: string }) =>
   g.icon ? `https://shared.akamai.steamstatic.com/community_assets/images/apps/${g.id}/${g.icon}.jpg` : "";
 
@@ -550,10 +405,20 @@ export function similar(g: Game, n = 8) {
     .slice(0, n);
 }
 
+/** 标签在整个目录里的出现次数（IDF 用）；按数据版本缓存，避免每次进详情都全表扫一遍 */
+let dfCache: { version: number; map: Map<number, number> } = { version: -1, map: new Map() };
+export function tagFrequency() {
+  if (dfCache.version === state.version) return dfCache.map;
+  const map = new Map<number, number>();
+  for (const g of state.games) for (const t of g.tags) map.set(t, (map.get(t) ?? 0) + 1);
+  dfCache = { version: state.version, map };
+  return map;
+}
+
 // ---------- 口径 ----------
 export const isNew = (g: Game, days = 30) => g.day > today() - days && g.day <= today() && !(g.flags & F.soon);
 export const reviewTone = (pct: number) => (pct < 0 ? "none" : pct >= 95 ? "好评如潮" : pct >= 80 ? "特别好评" : pct >= 70 ? "多半好评" : pct >= 40 ? "褒贬不一" : "差评如潮");
-export const reviewColor = (pct: number) => (pct < 0 ? "var(--faint)" : pct >= 80 ? "var(--good)" : pct >= 65 ? "var(--c3)" : "var(--bad)");
+export const reviewColor = (pct: number) => (pct < 0 ? "var(--faint)" : pct >= 80 ? "var(--up)" : pct >= 65 ? "var(--warn)" : "var(--down)");
 export const tagNames = (g: Game, tags: Record<string, string>, n = 4) =>
   g.tags
     .slice(0, n)
@@ -592,3 +457,26 @@ export function priceVerdict(g: Game, pos: number | null): Verdict {
 }
 
 export const yearOf = (g: Game) => (g.day ? new Date(g.day * 86400000).getUTCFullYear() : 0);
+
+// ---------- 新游雷达：把云端刚抓到的新游戏并入目录（GitHub 每日全量之外的增量） ----------
+export interface NewRow {
+  appid: number; name: string; release: number; soon: boolean; price: number; original: number; discount: number;
+  header: string; pct: number; total: number; tags: number[]; flags: number; first_seen: string;
+}
+export function mergeNew(rows: NewRow[]) {
+  const add: Game[] = [];
+  let changed = false;
+  for (const r of rows) {
+    const day = r.release ? Math.floor(r.release / 86400) : 0;
+    const old = state.byId.get(r.appid);
+    if (!old) {
+      const g = toGame([r.appid, r.name, day, r.pct, r.total, r.price, r.original, r.discount, 0, r.tags ?? [], r.flags, r.header, -1, 0, -1, ""]);
+      state.byId.set(g.id, g);
+      add.push(g);
+    } else if (old.count < r.total || old.price !== r.price) {
+      Object.assign(old, { price: r.price, original: r.original, discount: r.discount, pct: r.pct >= 0 ? r.pct : old.pct, count: Math.max(old.count, r.total), flags: (old.flags & ~F.soon) | (r.flags & F.soon), wilson: wilson(r.pct >= 0 ? r.pct : old.pct, Math.max(old.count, r.total)) });
+      changed = true;
+    }
+  }
+  if (add.length || changed) set({ games: state.games.concat(add) });
+}
