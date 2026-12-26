@@ -49,6 +49,7 @@ npm run diff -- <旧data目录> <新data目录>   # 生成增量 changes.json
 1. （可选，云端历史/登录）Supabase → SQL Editor 依次执行：
    - `supabase/sql/01_schema.sql`：表结构与权限
    - `supabase/sql/02_collector.sql`：库内采集函数、pg_cron、`pp_status` / `pp_live` / `pp_weekhour`
+   - `supabase/sql/03_plus.sql`：反馈限流、长期在线日汇总（`pp_site_daily` + cron）、收藏自动进入高优先级追踪名单；站内「数据状态」页也可一键复制这四份脚本
    - `supabase/sql/04_feedback_and_indexes.sql`：意见反馈表、查询索引、偏好表触发器（结尾会打印自检结果）
 2. Settings → Pages → Source 选 GitHub Actions（主站已选）。
 3. 数据刷新：Actions 运行 `PlayPulse data refresh`，或等每周一自动运行；采集 → 生成 `changes.json` → 提交回 main → 触发部署。

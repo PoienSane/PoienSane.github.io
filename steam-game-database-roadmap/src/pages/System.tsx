@@ -110,7 +110,7 @@ export function StatusPage() {
             <Empty
               compact
               title={st?.state === "ready" ? "还没有采集记录" : "未检测到数据库"}
-              hint={st?.state === "ready" ? "执行 02 号 SQL 后，pg_cron 每 10–30 分钟会写入记录。" : "在 Supabase SQL Editor 依次执行 supabase/sql 下的 01_schema.sql、02_collector.sql、04_feedback_and_indexes.sql 后，这里会显示任务记录。"}
+              hint={st?.state === "ready" ? "执行 02 号 SQL 后，pg_cron 每 10–30 分钟会写入记录。" : "在 Supabase SQL Editor 执行 supabase/sql 下的脚本后，这里会显示任务记录。"}
               action={<a className="btn" href="https://supabase.com/dashboard" target="_blank" rel="noreferrer">打开 Supabase<ExternalLink size={11} /></a>}
             />
           ) : (
@@ -160,12 +160,31 @@ export function StatusPage() {
 
           <Section title="要让云端功能上线" dense>
             <ol className="space-y-1 text-[12px] leading-[1.6] text-mute">
-              <li>1. 打开 Supabase → SQL Editor，依次执行仓库里的两个文件：<code className="rounded bg-raise px-1">supabase/sql/01_schema.sql</code>、<code className="rounded bg-raise px-1">02_collector.sql</code>。</li>
-              <li>2. 再执行 <code className="rounded bg-raise px-1">supabase/sql/04_feedback_and_indexes.sql</code>：它负责反馈表、查询索引和偏好表触发器，结尾会打印自检结果（全部 true 即完成）。</li>
+              <li>1. 打开 Supabase → SQL Editor，依次执行基础脚本：<code className="rounded bg-raise px-1">supabase/sql/01_schema.sql</code>、<code className="rounded bg-raise px-1">02_collector.sql</code>。</li>
+              <li>2. 再执行 <code className="rounded bg-raise px-1">supabase/sql/03_plus.sql</code>（反馈限流、长期在线日汇总、收藏自动进入优先采集名单）和 <code className="rounded bg-raise px-1">supabase/sql/04_feedback_and_indexes.sql</code>（反馈表、查询索引、偏好表触发器；结尾会打印自检结果，全部 true 即完成）。</li>
               <li>3. 执行后 pg_cron 会自动采集；等 30 分钟就能看到在线异动与价格历史。</li>
               <li>4. 账号同步需要 Authentication → URL Configuration 里填入本站地址（见帮助页）。</li>
             </ol>
             <a className="btn mt-1.5 !h-8" href="#/help">查看完整部署步骤</a>
+          </Section>
+
+          <Section title="数据库脚本一键复制" sub="在 Supabase 控制台 → SQL Editor 里按顺序执行；全部脚本可重复运行，不会删除已有数据" dense>
+            {SQL_SCRIPTS.map(([file, desc, tag]) => (
+              <Row key={file} title={file} hint={`${desc} · ${tag}`}>
+                <button
+                  className="btn !h-7 !px-2 !text-[11.5px]"
+                  onClick={async () => {
+                    try {
+                      const r = await fetch(`sql/${file}`);
+                      if (!r.ok) throw new Error();
+                      await copyText(await r.text(), `${file} 已复制，去 SQL Editor 粘贴执行`);
+                    } catch {
+                      toast("读取脚本失败", undefined, "warn");
+                    }
+                  }}
+                ><Copy size={11} />复制</button>
+              </Row>
+            ))}
           </Section>
         </div>
       </div>
@@ -174,6 +193,13 @@ export function StatusPage() {
     </>
   );
 }
+
+const SQL_SCRIPTS: [string, string, string][] = [
+  ["01_schema.sql", "表结构与访问权限（收藏同步、偏好、追踪名单）", "基础"],
+  ["02_collector.sql", "数据库内定时采集（在线 / 价格 / 评测）", "基础"],
+  ["03_plus.sql", "反馈限流、长期在线日汇总、收藏优先采集", "增量"],
+  ["04_feedback_and_indexes.sql", "反馈表、查询索引、偏好表触发器", "增量"],
+];
 
 function latestByJob(runs: { job: string; ran_at: string; ok: boolean; rows: number }[]) {
   const map = new Map<string, { job: string; at: number; ok: boolean; rows: number }>();
@@ -339,7 +365,7 @@ const FAQ: [string, ReactNode][] = [
   ["入手分怎么算？", <>口碑 60% + 折扣力度 25% + 价格门槛 15%，满分 100。它只是排序参考，不构成推荐或投资建议。</>],
   ["收藏和提醒存在哪里？", <>默认保存在浏览器 localStorage；登录后收藏、状态、笔记、对比组与筛选视图会同步到 Supabase 的 pp_watchlist / pp_prefs，受行级权限保护，只有你自己能读写。</>],
   ["为什么对比栏在手机上挡内容？", <>对比栏只在你选了游戏后出现，位于底部导航之上；点右侧的 × 可以清空，或用设置里的「清空对比」操作。</>],
-  ["如何让云端功能上线？", <>在 Supabase SQL Editor 依次执行 01_schema.sql、02_collector.sql、04_feedback_and_indexes.sql，然后在 Authentication → URL Configuration 里把本站地址（例如 https://poiensane.github.io/playpulse/）加入 Site URL 与 Redirect URLs。GitHub 登录还需要一个 OAuth App，回调地址是 Supabase 的 /auth/v1/callback。</>],
+  ["如何让云端功能上线？", <>在 Supabase SQL Editor 依次执行 01_schema.sql、02_collector.sql、03_plus.sql、04_feedback_and_indexes.sql，然后在 Authentication → URL Configuration 里把本站地址（例如 https://poiensane.github.io/playpulse/）加入 Site URL 与 Redirect URLs。GitHub 登录还需要一个 OAuth App，回调地址是 Supabase 的 /auth/v1/callback。</>],
   ["数据口径与限制", <>价格为国区人民币，国区未发售的游戏不显示价格；全库约 18.5 万款，已过滤纯成人内容；在线人数覆盖 Steam 热门榜与评测数靠前的约 8000 款，其余游戏显示 —。历史只从开始采集起累积，不做插值或模拟。</>],
 ];
 
@@ -400,7 +426,7 @@ export function HelpPage() {
             <ol className="space-y-1 text-[11.5px] leading-[1.6] text-mute">
               <li>1. 仓库根目录的 Deploy static site 工作流会构建本站并发布到 /playpulse/。</li>
               <li>2. 数据刷新：运行 Actions 里的 PlayPulse data refresh，或每周一自动跑。</li>
-              <li>3. Supabase：执行 supabase/sql 下的 01_schema.sql、02_collector.sql、04_feedback_and_indexes.sql。</li>
+              <li>3. Supabase：按顺序执行 supabase/sql 下的 01_schema.sql、02_collector.sql、03_plus.sql、04_feedback_and_indexes.sql（全部可重复运行）。</li>
               <li>4. 本地预览：在目录里 npm install && npm run dev。</li>
             </ol>
           </Section>

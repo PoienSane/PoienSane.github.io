@@ -4,7 +4,7 @@ import { loadAll, useData, type Game } from "../lib/data";
 import { MAX_COMPARE, STATUS, STATUS_ORDER, clearWatch, compare, patchWatch, removeWatch, watchlist, watchStatus, type Status, type Watch } from "../lib/user";
 import { askNotify, cn, dateOf, downloadFile, exportCSV, go, notifySupported, num, signed, toast, yuan } from "../lib/util";
 import { Donut, HBars } from "../components/charts";
-import { GameImage, Rating } from "../components/games";
+import { GameCard, GameImage, Rating } from "../components/games";
 import { Empty, PageHead, Section, Seg, Stat, Tabs } from "../components/ui";
 
 type Item = Watch & { g: Game };
@@ -38,6 +38,7 @@ export default function Shelf() {
   const [budget, setBudget] = useState(300);
   const [planned, setPlanned] = useState<Item[] | null>(null);
   const [q, setQ] = useState("");
+  const [sel, setSel] = useState<number[]>([]);
 
   const items = useMemo(() => list.map((w) => ({ ...w, g: data.byId.get(w.id) })).filter((x): x is Item => !!x.g), [list, data.games]);
   useEffect(() => { if (data.status === "ready" && list.some((w) => !data.byId.has(w.id))) void loadAll(); }, [data.status, list.length]);
@@ -72,6 +73,23 @@ export default function Shelf() {
     return m;
   }, [items]);
 
+  const taste = useMemo(() => {
+    const m = new Map<number, number>();
+    items.forEach((x) => x.g.tags.forEach((t, i) => m.set(t, (m.get(t) || 0) + (5 - i))));
+    return [...m].filter(([t]) => data.meta.tags[t]).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  }, [items]);
+  const recos = useMemo(() => {
+    if (!taste.length) return [];
+    const have = new Set(list.map((w) => w.id));
+    const weight = new Map(taste);
+    return data.games
+      .filter((g) => !have.has(g.id) && g.count >= 500 && g.pct >= 85)
+      .map((g) => ({ g, s: g.tags.reduce((a, t) => a + (weight.get(t) || 0), 0) * g.wilson ** 2 * (1 + g.discount / 200), why: g.tags.filter((t) => weight.has(t)).slice(0, 2) }))
+      .filter((r) => r.s > 0)
+      .sort((a, b) => b.s - a.s)
+      .slice(0, 8);
+  }, [taste, data.games, list]);
+
   const shown = useMemo(() => {
     let l = items.filter((x) => (tab === "all" ? true : watchStatus(x) === tab));
     if (q.trim()) {
@@ -89,6 +107,29 @@ export default function Shelf() {
     };
     return [...l].sort(cmp[sort]);
   }, [items, tab, sort, q]);
+
+  const importFile = async (file?: File) => {
+    if (!file) return;
+    try {
+      const raw = JSON.parse(await file.text());
+      const rows: Watch[] = (Array.isArray(raw) ? raw : raw.watchlist ?? raw.watch).filter((x: Watch) => Number.isInteger(x?.id));
+      if (!rows.length) throw new Error("empty");
+      const before = watchlist.get();
+      const per = new Map(before.map((w) => [w.id, w]));
+      rows.forEach((r) => per.set(r.id, { ...per.get(r.id), ...r, id: r.id, at: r.at || Date.now(), price: r.price ?? -1 }));
+      watchlist.set([...per.values()]);
+      toast(`导入了 ${rows.length} 款收藏`, () => watchlist.set(before));
+    } catch {
+      toast("文件格式不对，需要本站导出的收藏备份 JSON", undefined, "warn");
+    }
+  };
+
+  const bulk = (fn: (l: Watch[]) => Watch[], msg: string) => {
+    const before = watchlist.get();
+    watchlist.set(fn(before));
+    toast(msg, () => watchlist.set(before));
+    setSel([]);
+  };
 
   const notify = async () => {
     if (!notifySupported()) return toast("这个浏览器不支持桌面通知", undefined, "warn");
@@ -140,6 +181,7 @@ export default function Shelf() {
         >
           <Download size={12} />导出 CSV
         </button>
+        <label className="btn !h-8 cursor-pointer"><Upload size={12} />导入备份<input type="file" accept="application/json" className="sr-only" onChange={(e) => { void importFile(e.target.files?.[0]); e.target.value = ""; }} /></label>
         <button className="btn !h-8" onClick={() => downloadFile("playpulse-shelf.json", JSON.stringify({ watch: list, at: Date.now() }, null, 2), "application/json")}>
           <Upload size={12} className="rotate-180" />备份 JSON
         </button>
@@ -207,12 +249,26 @@ export default function Shelf() {
         <span className="ml-auto text-[11.5px] text-faint">共 {shown.length} 项</span>
       </div>
 
+      {sel.length > 0 && (
+        <div className="card rise flex flex-wrap items-center gap-2 px-2.5 py-2 text-[12.5px]">
+          <span className="text-mute">已选 {sel.length} 款</span>
+          <select className="select !h-7 !text-[11.5px]" aria-label="批量改状态" value="" onChange={(e) => bulk((l) => l.map((w) => (sel.includes(w.id) ? { ...w, status: e.target.value as Status } : w)), "状态已更新")}>
+            <option value="" disabled>改为…</option>
+            {STATUS_ORDER.map((k) => <option key={k} value={k}>{STATUS[k]}</option>)}
+          </select>
+          <button className="btn !h-7 !px-2 !text-[11.5px]" onClick={() => { compare.set(sel.slice(0, MAX_COMPARE)); go("/compare"); }}><Scale size={12} />对比所选</button>
+          <button className="btn !h-7 !px-2 !text-[11.5px] !text-bad" onClick={() => bulk((l) => l.filter((w) => !sel.includes(w.id)), `已移除 ${sel.length} 款`)}><Trash2 size={12} />移除所选</button>
+          <button className="btn-ghost !h-7 ml-auto" onClick={() => setSel([])}>取消选择</button>
+        </div>
+      )}
+
       <div className="card divide-y divide-line/70">
         {!shown.length && <Empty compact title="这个分组里没有游戏" hint="切换其它状态，或清空筛选。" />}
         {shown.map((x) => {
           const reach = x.target != null && x.g.price >= 0 && x.g.price <= x.target;
           return (
             <div key={x.g.id} className="flex flex-wrap items-center gap-2 px-2 py-1.5 sm:flex-nowrap">
+              <input type="checkbox" className="shrink-0" aria-label={`选择 ${x.g.name}`} checked={sel.includes(x.g.id)} onChange={() => setSel((v) => (v.includes(x.g.id) ? v.filter((i) => i !== x.g.id) : [...v, x.g.id]))} />
               <button className="shrink-0" onClick={() => go(`/game/${x.g.id}`)} aria-label={x.g.name}>
                 <GameImage g={x.g} kind="thumb" className="h-9 w-[68px]" />
               </button>
@@ -249,7 +305,14 @@ export default function Shelf() {
           );
         })}
       </div>
-      <p className="text-[11px] text-faint">收藏、状态与笔记默认只保存在本机；登录后与 Supabase 同步。想批量导入？备份的 JSON 可在「设置」里恢复。</p>
+      {recos.length > 0 && (
+        <Section title="按你的口味推荐" sub={`根据你收藏的标签（${taste.slice(0, 3).map(([t]) => data.meta.tags[t]).filter(Boolean).join("、")}）挑选的好评佳作，排除已收藏`} dense>
+          <div className="grid gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
+            {recos.map((r) => <GameCard key={r.g.id} g={r.g} sub={r.why.length ? `因为你喜欢 ${r.why.map((t) => data.meta.tags[t]).filter(Boolean).join("、")}` : undefined} />)}
+          </div>
+        </Section>
+      )}
+      <p className="text-[11px] text-faint">收藏、状态与笔记默认只保存在本机；登录后与 Supabase 同步。用页面右上角「导入备份」可以把导出的 JSON 合并回来（同 AppID 以文件为准）。</p>
     </>
   );
 }
