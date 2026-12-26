@@ -214,7 +214,8 @@ export function Live({ value, fmt = num, className }: { value: number; fmt?: (n:
     const t0 = performance.now();
     let raf = 0;
     const tick = (t: number) => {
-      const k = Math.min(1, (t - t0) / 700);
+      // 夹在起点与终点之间：rAF 时间戳与 performance.now() 不同源时也不会过冲成负数
+      const k = Math.max(0, Math.min(1, (t - t0) / 700));
       setShown(Math.round(from + (value - from) * k));
       if (k < 1) raf = requestAnimationFrame(tick);
     };
@@ -222,7 +223,7 @@ export function Live({ value, fmt = num, className }: { value: number; fmt?: (n:
     const c = setTimeout(() => setDir(""), 1600);
     return () => { cancelAnimationFrame(raf); clearTimeout(c); };
   }, [value]);
-  return <span className={cn("num", dir, className)}>{fmt(shown)}</span>;
+  return <span className={cn("num", dir, className)}>{fmt(Number.isFinite(shown) ? shown : value)}</span>;
 }
 
 export const Delta = ({ v }: { v: number }) => (

@@ -51,10 +51,16 @@ export function useSite() {
     const since = new Date(Date.now() - 72 * 3600_000).toISOString();
     const { data, error } = await sb().from("pp_site_stats").select("ts,online,ingame").gte("ts", since).order("ts", { ascending: false }).limit(1000);
     const base = getData().meta.site;
-    const cloud = error ? [] : (data ?? []).reverse().map((r: { ts: string; online: number; ingame: number }) => [Math.floor(Date.parse(r.ts) / 1000), r.online, r.ingame] as [number, number, number]);
+    // 云端日汇总表偶尔会写入异常值（负数、量级不对的差值），这里只接受与本地快照同量级的样本，
+    // 否则图表会出现 -139 万这种数字。
+    const ok = (v: number, ref: number) => Number.isFinite(v) && v > 0 && (ref <= 0 || (v > ref * 0.35 && v < ref * 2.6));
+    const cloud = error ? [] : (data ?? [])
+      .reverse()
+      .map((r: { ts: string; online: number; ingame: number }) => [Math.floor(Date.parse(r.ts) / 1000), r.online, r.ingame] as [number, number, number])
+      .filter((c) => ok(c[1], base.online));
     const first = cloud[0]?.[0] ?? Infinity;
     const online: [number, number][] = [...base.series.filter((p) => p[0] < first), ...cloud.map((c) => [c[0], c[1]] as [number, number])];
-    const ingame: [number, number][] = cloud.map((c) => [c[0], c[2]]);
+    const ingame: [number, number][] = cloud.filter((c) => ok(c[2], base.ingame)).map((c) => [c[0], c[2]]);
     return { online, ingame, now: cloud.at(-1)?.[1] ?? base.online, playing: cloud.at(-1)?.[2] ?? base.ingame };
   }, 60_000, [getData().meta.updatedAt]);
 }
