@@ -9,7 +9,7 @@ import { gzipSync, gunzipSync } from "node:zlib";
 const DIR = process.argv[2] || "public/data";
 const BUCKETS = 1024;
 const BATCH = 80;
-const CONCURRENCY = Number(process.env.CONCURRENCY || 8);
+const CONCURRENCY = Math.max(1, Math.min(12, Number(process.env.CONCURRENCY) || 4));
 // 到时间就停止取新批次并落盘，下次运行接着抓
 const DEADLINE = Date.now() + Number(process.env.MAX_MINUTES || 600) * 60_000;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -44,11 +44,17 @@ async function fetchBatch(batch, cc) {
   for (let i = 0; ; i++) {
     try {
       const r = await fetch(url, { signal: AbortSignal.timeout(60000) });
-      if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status });
-      return (await r.json()).response.store_items || [];
+      if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status, retryAfter: r.headers.get("retry-after") });
+      const body = await r.json();
+      if (!Array.isArray(body?.response?.store_items)) throw new Error("Steam 详情响应缺少 store_items");
+      return body.response.store_items;
     } catch (e) {
-      if (i >= 4) throw e;
-      await sleep(e.status === 429 ? 20000 * (i + 1) : 1500 * 2 ** i);
+      if (i >= 4 || [400, 401, 403, 404, 422].includes(e.status)) throw e;
+      const retrySeconds = Number(e.retryAfter);
+      const wait = e.status === 429 && Number.isFinite(retrySeconds) && retrySeconds > 0
+        ? Math.min(retrySeconds * 1000, 60000)
+        : e.status === 429 ? Math.min(20000 * (i + 1), 60000) : Math.min(1500 * 2 ** i, 24000);
+      await sleep(wait);
     }
   }
 }
@@ -92,12 +98,19 @@ await run(todo, "CN", "CN");
 // 国区不可见的游戏用美区补齐
 await run(ids.filter((id) => !out[id % BUCKETS][id]), "US", "US");
 
-await mkdir(`${DIR}/dx`, { recursive: true });
+const idSet = new Set(ids.map(String));
 let covered = 0;
+for (const bucket of out) for (const id of Object.keys(bucket)) if (!idSet.has(id)) delete bucket[id];
+for (const id of Object.keys(art)) if (!idSet.has(id)) delete art[id];
+for (const bucket of out) covered += Object.keys(bucket).length;
+if (process.env.REFRESH && covered < ids.length * 0.8) {
+  throw new Error(`全量详情只覆盖 ${covered}/${ids.length}，拒绝用不完整结果覆盖现有文件`);
+}
+
+await mkdir(`${DIR}/dx`, { recursive: true });
 const devs = new Map();
 for (let b = 0; b < BUCKETS; b++) {
   for (const [id, v] of Object.entries(out[b])) {
-    covered++;
     for (const d of new Set(v[1])) {
       if (!devs.has(d)) devs.set(d, []);
       devs.get(d).push(+id);

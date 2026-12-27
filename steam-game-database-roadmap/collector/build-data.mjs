@@ -21,11 +21,17 @@ async function getJSON(url, tries = 5) {
   for (let i = 0; ; i++) {
     try {
       const r = await fetch(url, { signal: AbortSignal.timeout(45000) });
-      if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status });
+      if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status, retryAfter: r.headers.get("retry-after") });
       return await r.json();
     } catch (e) {
-      if (i >= tries - 1 || e.status === 404) throw e;
-      await sleep(e.status === 429 ? 15000 * (i + 1) : 1000 * 2 ** i);
+      // Respect Steam throttling; retry transient network/5xx errors with bounded backoff,
+      // but fail immediately for permanent client errors instead of wasting the crawl window.
+      if (i >= tries - 1 || [400, 401, 403, 404, 422].includes(e.status)) throw e;
+      const retrySeconds = Number(e.retryAfter);
+      const wait = e.status === 429 && Number.isFinite(retrySeconds) && retrySeconds > 0
+        ? Math.min(retrySeconds * 1000, 60000)
+        : e.status === 429 ? Math.min(15000 * (i + 1), 60000) : Math.min(1000 * 2 ** i, 16000);
+      await sleep(wait);
     }
   }
 }
@@ -119,7 +125,11 @@ function toRow(s) {
 async function catalog() {
   const rows = new Map();
   const first = await query(0);
-  const total = LIMIT ? Math.min(LIMIT, first.metadata.total_matching_records) : first.metadata.total_matching_records;
+  const reportedTotal = Number(first?.metadata?.total_matching_records);
+  if (!Number.isFinite(reportedTotal) || reportedTotal <= 0 || !Array.isArray(first?.store_items) || !first.store_items.length) {
+    throw new Error("Steam 目录首批响应无效，停止采集并保留现有数据");
+  }
+  const total = LIMIT ? Math.min(LIMIT, reportedTotal) : reportedTotal;
   console.log("目录总数", first.metadata.total_matching_records);
   const add = (r) => r.store_items?.forEach((s) => { const row = toRow(s); if (row) rows.set(row[0], row); });
   add(first);
@@ -127,10 +137,16 @@ async function catalog() {
   for (let s = 1000; s < total; s += 1000) starts.push(s);
   let done = 1, failed = 0;
   await pool(starts, 8, async (s) => {
-    try { add(await query(s)); } catch (e) { failed++; console.warn("分页失败", s, e.message); }
+    try {
+      const page = await query(s);
+      if (!Array.isArray(page?.store_items) || !page.store_items.length) throw new Error("响应缺少 store_items");
+      add(page);
+    } catch (e) { failed++; console.warn("分页失败", s, e.message); }
     if (++done % 25 === 0) console.log(`  ${done}/${starts.length + 1} 页，${rows.size} 款`);
   });
-  if (failed > starts.length * 0.05) throw new Error("失败页过多，保留旧数据");
+  // A partial catalog is more harmful than a failed run: retries have already happened in getJSON.
+  // Reject the snapshot when more than one percent of the directory pages remain missing.
+  if (failed > Math.max(0, Math.floor(starts.length * 0.01))) throw new Error(`目录分页失败 ${failed}/${starts.length}，拒绝发布不完整数据`);
   // 再用美区、日本区目录补齐国区未发售的游戏（价格记为不可购买）：Steam 商店按地区上架，
   // 只采国区会漏掉在美/日上架但国区不可见的游戏。补充只新增表中没有的 AppID，单区失败不影响主目录。
   for (const cc of ["US", "JP"]) {

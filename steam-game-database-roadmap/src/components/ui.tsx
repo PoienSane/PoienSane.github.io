@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight, GitCompareArrows, Heart } from "lucide-react";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type MouseEventHandler, type ReactNode } from "react";
 import { F, art, imageChain, isAdult, isNew, loadInfo, shotChain, useData, type Game, type Info } from "../lib/data";
 import { compare, toggleCompare, toggleWatch, watchlist } from "../lib/user";
 import { cn, countdown, dateOfDay, go, num, settings, today, yuan } from "../lib/util";
@@ -9,16 +9,16 @@ export const toneName = (p: number, n: number) =>
   p < 0 || !n ? "暂无评测" : n < 10 ? "评测不足" : p >= 95 && n >= 500 ? "好评如潮" : p >= 80 ? (n >= 50 ? "特别好评" : "好评") : p >= 70 ? "多半好评" : p >= 40 ? "褒贬不一" : n >= 500 ? "差评如潮" : "多半差评";
 
 /** 按备用链依次尝试图片；竖版位置拿到横图时改为完整显示并垫模糊底 */
-export function Img({ g, kind = "wide", className, alt, eager }: { g: { id: number; header: string; name?: string }; kind?: "wide" | "portrait" | "hero" | "thumb"; className?: string; alt?: string; eager?: boolean }) {
+export function Img({ g, kind = "wide", className, alt, eager, preferred }: { g: { id: number; header: string; name?: string }; kind?: "wide" | "portrait" | "hero" | "thumb"; className?: string; alt?: string; eager?: boolean; preferred?: string }) {
   useData(); // art 索引加载完成后重新取链
-  const urls = useMemo(() => imageChain(g, kind), [g.id, g.header, kind, art]);
+  const urls = useMemo(() => imageChain(g, kind, preferred), [g.id, g.header, kind, art, preferred]);
   const [i, setI] = useState(0);
   const [flat, setFlat] = useState(false);
   useEffect(() => { setI(0); setFlat(false); }, [urls[0]]);
   if (!settings.get().art || i >= urls.length)
     return <div className={cn("grid place-items-center overflow-hidden bg-raise p-1 text-center text-[12.5px] text-faint", className)}>{kind === "hero" ? "" : (g.name ?? "无封面")}</div>;
   const img = (
-    <img src={urls[i]} alt={alt ?? g.name ?? ""} loading={eager ? "eager" : "lazy"} decoding="async" onError={() => setI((x) => x + 1)}
+    <img src={urls[i]} alt={alt ?? g.name ?? ""} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "auto"} decoding="async" onError={() => setI((x) => x + 1)}
       onLoad={(e) => kind === "portrait" && setFlat(e.currentTarget.naturalWidth > e.currentTarget.naturalHeight)}
       className={flat ? "relative h-auto w-full" : cn("object-cover", className)} />
   );
@@ -29,6 +29,15 @@ export function Img({ g, kind = "wide", className, alt, eager }: { g: { id: numb
       {img}
     </div>
   );
+}
+
+/** Screenshot with sequential Steam CDN fallback; keeps the selected frame stable while retries happen. */
+export function Shot({ src, alt, className, small = true, eager, onClick }: { src: string; alt: string; className?: string; small?: boolean; eager?: boolean; onClick?: MouseEventHandler<HTMLImageElement> }) {
+  const urls = useMemo(() => shotChain(src, small), [src, small]);
+  const [i, setI] = useState(0);
+  useEffect(() => setI(0), [urls[0]]);
+  if (i >= urls.length) return <div className={cn("grid place-items-center bg-raise px-2 text-center text-[12px] text-faint", className)} role={alt ? "img" : undefined} aria-label={alt ? `${alt}：截图暂不可用` : undefined} aria-hidden={alt ? undefined : true}>截图暂不可用</div>;
+  return <img src={urls[i]} alt={alt} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "auto"} decoding="async" onError={() => setI((x) => x + 1)} onClick={onClick} className={className} />;
 }
 
 export const open = (id: number) => go(`/game/${id}`);
@@ -81,7 +90,7 @@ function useHover(g: Game) {
     return () => clearInterval(s);
   }, [on, info]);
   return {
-    shot: on && info?.shots.length ? shotChain(info.shots[i % info.shots.length])[0] : "",
+    shot: on && info?.shots.length ? info.shots[i % info.shots.length] : "",
     n: on && info ? Math.min(5, info.shots.length) : 0, i,
     handlers: {
       onMouseEnter: () => { t.current = setTimeout(() => { setOn(true); void loadInfo(g.id).then(setInfo); }, 250); },
@@ -117,7 +126,7 @@ export function Card({ g, desc, note, rank }: { g: Game; desc?: boolean; note?: 
     <a ref={ref} href={`#/game/${g.id}`} className="card group" {...h.handlers}>
       <div className="relative aspect-[616/353] overflow-hidden bg-raise">
         <Img g={g} className="h-full w-full" />
-        {h.shot && <img src={h.shot} alt="" className="absolute inset-0 h-full w-full object-cover" />}
+        {h.shot && <Shot src={h.shot} alt="" className="absolute inset-0 h-full w-full object-cover" />}
         {h.n > 1 && <div className="absolute inset-x-2 bottom-1 flex gap-1">{Array.from({ length: h.n }, (_, k) => <i key={k} className="h-[3px] flex-1 rounded-full" style={{ background: k === h.i ? "#fff" : "#ffffff55" }} />)}</div>}
         {rank != null && <span className="num absolute left-0 top-0 rounded-br-md bg-black/80 px-2 text-[13px] font-bold text-white">{rank}</span>}
         <div className="absolute right-1 top-1 flex gap-1">

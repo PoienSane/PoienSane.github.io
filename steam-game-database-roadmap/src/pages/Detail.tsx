@@ -1,10 +1,10 @@
 import { Check, ChevronLeft, ChevronRight, ExternalLink, Share2, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { Columns, Donut, Heat, PALETTE, PeerScatter, TimeChart, type Pt } from "../components/charts";
-import { Actions, Card, Countdown, Empty, Img, Kpi, Live, Panel, Price, Seg, Skel, toneName, toneOf, released, releaseText } from "../components/ui";
+import { Actions, Card, Countdown, Empty, Img, Kpi, Live, Panel, Price, Seg, Shot, Skel, toneName, toneOf, released, releaseText } from "../components/ui";
 import { appHistory, live, steamApp, useAsync } from "../lib/cloud";
 import {
-  DECK, F, LANG_NAMES, completeHist, deckOf, isAdult, loadAll, loadDevs, loadInfo, loadStaticDetail, shotChain, tagFrequency, useData, yearOf, type Game, type Info,
+  DECK, F, LANG_NAMES, completeHist, deckOf, isAdult, loadAll, loadDevs, loadInfo, loadStaticDetail, tagFrequency, useData, yearOf, type Game, type Info,
 } from "../lib/data";
 import { usePoll } from "../lib/hooks";
 import { STATUS, STATUS_ORDER, patchWatch, toggleWatch, visit, watchlist } from "../lib/user";
@@ -121,7 +121,7 @@ function Theatre({ shots, name }: { shots: string[]; name: string }) {
   return (
     <div className="min-w-0">
       <div className="group relative aspect-video overflow-hidden rounded-lg bg-black">
-        <img key={shots[i]} src={shotChain(shots[i], false)[0]} alt={`${name} 截图 ${i + 1}`} className="fade h-full w-full cursor-zoom-in object-contain" onClick={() => setZoom(true)} />
+        <Shot key={shots[i]} src={shots[i]} small={false} alt={`${name} 截图 ${i + 1}`} className="fade h-full w-full cursor-zoom-in object-contain" onClick={() => setZoom(true)} />
         <button className={cn(arrow, "left-2")} aria-label="上一张" onClick={() => move(-1)}><ChevronLeft /></button>
         <button className={cn(arrow, "right-2")} aria-label="下一张" onClick={() => move(1)}><ChevronRight /></button>
         <span className="num absolute bottom-2 right-2 rounded bg-black/70 px-2 text-[13px] text-white">{i + 1} / {shots.length}</span>
@@ -129,13 +129,13 @@ function Theatre({ shots, name }: { shots: string[]; name: string }) {
       <div className="no-bar mt-1.5 grid grid-flow-col gap-1.5 overflow-x-auto" style={{ gridAutoColumns: "minmax(104px, 1fr)" }}>
         {shots.map((s, n) => (
           <button key={s} onClick={() => { setI(n); setAuto(false); }} className="aspect-video overflow-hidden rounded-md border-2 bg-raise p-0" style={{ borderColor: n === i ? "var(--accent)" : "transparent", opacity: n === i ? 1 : 0.6 }}>
-            <img src={shotChain(s)[0]} alt="" loading="lazy" className="h-full w-full object-cover" />
+            <Shot src={s} alt="" className="h-full w-full object-cover" />
           </button>
         ))}
       </div>
       {zoom && (
         <div className="fixed inset-0 z-[90] grid place-items-center bg-black/95 p-3" onClick={() => setZoom(false)}>
-          <img src={shotChain(shots[i], false)[0]} alt="" className="max-h-full max-w-full" onClick={(e) => { e.stopPropagation(); move(1); }} />
+          <Shot src={shots[i]} small={false} alt={`${name} 截图`} className="max-h-full max-w-full" onClick={(e) => { e.stopPropagation(); move(1); }} />
           <button className="btn absolute right-3 top-3" aria-label="关闭"><X size={16} /></button>
         </div>
       )}
@@ -361,7 +361,7 @@ function Body({ g }: { g: Game }) {
       <div id="overview" className="grid scroll-mt-28 grid-cols-1 gap-2.5 lg:grid-cols-[minmax(0,1.55fr)_minmax(320px,1fr)]">
         <div className="panel p-1.5">{info.loading ? <Skel h={460} /> : d?.shots.length ? <Theatre shots={d.shots} name={g.name} /> : <Img g={g} kind="hero" className="aspect-video w-full rounded-md" />}</div>
         <aside className="panel flex flex-col overflow-hidden">
-          <Img g={g} eager className="aspect-[616/300] w-full" />
+          <Img g={g} kind="hero" preferred={d?.hero || undefined} eager className="aspect-[616/300] w-full" />
           <div className="flex flex-1 flex-col gap-2 p-2.5">
             <p className="m-0 text-[13.5px] leading-relaxed text-mute">{info.loading ? "正在读取简介…" : d?.desc || "这款游戏没有提供简介。"}</p>
             <div>

@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { PALETTE, Spark, TimeChart } from "../components/charts";
-import { Actions, Card, Delta, Grid, Head, Img, Kpi, Line, Live, Panel, Price, Rail, Score, Seg, Skel, released, releaseText } from "../components/ui";
+import { Actions, Card, Delta, Grid, Head, Img, Kpi, Line, Live, Panel, Price, Rail, Score, Seg, Shot, Skel, released, releaseText } from "../components/ui";
 import { useAsync } from "../lib/cloud";
-import { F, loadChanges, loadInfo, shotChain, useData, type ChangeKind, type Game, type Info } from "../lib/data";
+import { F, loadChanges, loadInfo, useData, type ChangeKind, type Game, type Info } from "../lib/data";
 import { useBoard, useSite, type Ranked } from "../lib/hooks";
 import { recent, watchlist } from "../lib/user";
 import { ago, dateOf, num, today } from "../lib/util";
@@ -29,12 +29,12 @@ function Spotlight({ list }: { list: Ranked[] }) {
   }, [cur?.g.id]);
   if (!cur) return <Skel h={430} />;
   const g = cur.g;
-  const picture = shot >= 0 && info?.shots[shot] ? shotChain(info.shots[shot], false)[0] : "";
+  const picture = shot >= 0 && info?.shots[shot] ? info.shots[shot] : "";
   return (
     <div className="panel flex min-w-0 flex-col overflow-hidden" onMouseEnter={() => setPaused(true)} onMouseLeave={() => { setPaused(false); setShot(-1); }}>
       <a href={`#/game/${g.id}`} className="relative block min-h-[260px] flex-1 overflow-hidden bg-black text-white sm:min-h-[340px]">
         <div key={g.id} className="fade absolute inset-0">
-          {picture ? <img src={picture} alt="" className="h-full w-full object-cover" /> : <Img g={g} kind="hero" eager className="kenburns h-full w-full" />}
+          {picture ? <Shot src={picture} alt="" small={false} eager className="h-full w-full object-cover" /> : <Img g={g} kind="hero" preferred={info?.hero || undefined} eager className="kenburns h-full w-full" />}
         </div>
         <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/25 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-3">
@@ -52,7 +52,7 @@ function Spotlight({ list }: { list: Ranked[] }) {
         <div className="hidden auto-cols-fr grid-flow-col gap-1 p-1 sm:grid">
           {info.shots.slice(0, 6).map((s, k) => (
             <button key={s} onMouseEnter={() => setShot(k)} aria-label={`截图 ${k + 1}`} className="aspect-video overflow-hidden rounded border-0 bg-raise p-0" style={{ outline: shot === k ? "2px solid var(--accent)" : "none" }}>
-              <img src={shotChain(s)[0]} alt="" loading="lazy" className="h-full w-full object-cover" />
+              <Shot src={s} alt="" className="h-full w-full object-cover" />
             </button>
           ))}
         </div>
