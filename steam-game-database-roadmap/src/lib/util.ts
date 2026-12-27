@@ -342,7 +342,9 @@ export async function share(extra?: { title?: string; text?: string }) {
 export function useNow(ms = 1000) {
   const [n, set] = useState(() => Date.now());
   useEffect(() => {
-    const i = setInterval(() => set(Date.now()), ms);
+    const i = setInterval(() => {
+      if (document.visibilityState === "visible") set(Date.now());
+    }, ms);
     return () => clearInterval(i);
   }, [ms]);
   return n;

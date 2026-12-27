@@ -87,8 +87,11 @@ function NotIndexed({ id }: { id: number }) {
 async function getInfo(id: number): Promise<Info | null> {
   const local = await loadInfo(id);
   if (local) return local;
-  const c = await live<{ desc: string; dev: string[]; pub: string[]; shots: string[]; langs: [number, number, number, number][]; hero: string }>(id, "item");
-  return c ? { ...c, tags: [] } : null;
+  // 分桶未覆盖时（部署时按时长只补齐一部分）退回仓库静态详情，再退到实时接口
+  const stat = await loadStaticDetail(id);
+  if (stat) return { desc: stat.desc, dev: stat.dev, pub: stat.pub, shots: stat.shots, langs: stat.langs, tags: [], hero: stat.hero };
+  const s = await steamApp(id);
+  return s ? { desc: s.long || s.desc, dev: s.dev, pub: s.pub, shots: s.shots, langs: [], tags: [], hero: s.header } : null;
 }
 type Extra = { hist: [number, number, number][]; news: [number, string, string][]; ach: number[] };
 async function getExtra(id: number): Promise<Extra> {
@@ -202,9 +205,15 @@ function Verdicts({ g, extra, ranks, history }: { g: Game; extra?: Extra; ranks:
   );
 }
 
-const REGIONS: [string, string][] = [["cn", "国区"], ["us", "美区"], ["jp", "日区"], ["kr", "韩区"], ["hk", "港区"], ["ru", "俄区"], ["in", "印度"], ["br", "巴西"], ["gb", "英国"], ["de", "德国"]];
+const REGIONS: [string, string, string][] = [["cn", "国区", "CNY"], ["us", "美区", "USD"], ["jp", "日区", "JPY"], ["kr", "韩区", "KRW"], ["hk", "港区", "HKD"], ["ru", "俄区", "RUB"], ["in", "印度", "INR"], ["br", "巴西", "BRL"], ["gb", "英国", "GBP"], ["de", "德国", "EUR"]];
 function Regions({ id }: { id: number }) {
-  const r = useAsync(`regions-${id}`, () => Promise.all(REGIONS.map(([k]) => live<{ text: string; discount: number }>(id, `price_${k}`))));
+  const r = useAsync(`regions-${id}`, async () => {
+    const [prices, fx] = await Promise.all([
+      Promise.all(REGIONS.map(([k]) => live<{ cents?: number; text: string; discount: number }>(id, `price_${k}`))),
+      fetch("https://open.er-api.com/v6/latest/CNY", { signal: AbortSignal.timeout(6000) }).then((x) => x.json()).catch(() => null),
+    ]);
+    return prices.map((p, i) => (p ? { ...p, cny: p.cents != null && fx?.rates?.[REGIONS[i][2]] ? p.cents / 100 / fx.rates[REGIONS[i][2]] : undefined } : p));
+  });
   if (r.loading) return <Skel h={70} />;
   const empty = !r.data || r.data.every((x) => !x);
   return (
@@ -212,7 +221,7 @@ function Regions({ id }: { id: number }) {
       <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-5">
         {REGIONS.map(([k, name], i) => {
           const p = r.data?.[i];
-          return <div key={k} className="rounded-lg bg-raise px-2.5 py-1.5"><div className="text-[12.5px] text-faint">{name}{p?.discount ? <span className="num ml-1 text-up">-{p.discount}%</span> : null}</div><div className="num truncate text-[16px] font-bold">{p?.text ?? "—"}</div></div>;
+          return <div key={k} className="rounded-lg bg-raise px-2.5 py-1.5"><div className="text-[12.5px] text-faint">{name}{p?.discount ? <span className="num ml-1 text-up">-{p.discount}%</span> : null}</div><div className="num truncate text-[16px] font-bold">{p?.text ?? "—"}{p?.cny != null ? <span className="ml-1 text-[11px] font-normal text-faint">≈¥{p.cny >= 100 ? Math.round(p.cny) : p.cny.toFixed(2)}</span> : null}</div></div>;
         })}
       </div>
       {empty && <p className="m-0 mt-1.5 text-[12px] leading-relaxed text-faint">各区实时价来自云端查询（Supabase + Steam 接口），当前连不上时显示「—」；国区价格仍取自本地目录。</p>}
