@@ -41,12 +41,19 @@ npm run diff -- <旧data目录> <新data目录>   # 生成增量 changes.json
 源码在 PoienSane.github.io 仓库，随主站 `Deploy static site` 工作流构建并发布到 `/playpulse/`，
 `public/data/` 里的数据文件一起打包。不要单独把子目录部署到 Pages。
 
-1. （可选，云端历史/登录）Supabase → SQL Editor 依次执行：
-   - `supabase/sql/01_schema.sql`：表结构与权限
-   - `supabase/sql/02_collector.sql`：库内采集函数、pg_cron、`pp_status` / `pp_live` / `pp_weekhour`
-   - `supabase/sql/04_feedback_and_indexes.sql`：意见反馈表、查询索引、偏好表触发器（结尾会打印自检结果）
+1. （可选，云端历史/登录）Supabase → SQL Editor **按顺序**依次整段粘贴执行（每个都幂等、可重复跑、不删数据）：
+
+   | 顺序 | 文件 | 内容 |
+   |---|---|---|
+   | 1 | `supabase/sql/01_schema.sql` | 表结构与权限（追踪表、在线采样、日汇总、价格历史、偏好） |
+   | 2 | `supabase/sql/02_collector.sql` | 库内采集函数 + pg_cron 定时任务 + `pp_live` / `pp_weekhour` / `pp_status` |
+   | 3 | `supabase/sql/03_plus.sql` | 意见反馈、按需缓存与全局限流 |
+   | 4 | `supabase/sql/04_feedback_and_indexes.sql` | 反馈索引、查询优化、偏好表维护（结尾打印自检结果） |
+   | 5 | `supabase/sql/05_expand_and_new_games.sql` | 扩大采集区间、新游雷达、榜单聚合与各区价格 |
+
+   也可以直接在站内「设置 → 云端数据库（可选）」点开这五个文件（`/playpulse/sql/…`）。
 2. Settings → Pages → Source 选 GitHub Actions（主站已选）。
-3. 数据刷新：Actions 运行 `PlayPulse data refresh`，或等每周一自动运行；采集 → 生成 `changes.json` → 提交回 main → 触发部署。
+3. 数据刷新：`Deploy static site` 每天北京时间 03:17 自动重采集（也可在 Actions 里手动 `Run workflow`）；采集 → 生成 `changes.json` → 缓存并部署。
 4. 登录：Supabase → Authentication → URL Configuration 填 `https://poiensane.github.io/playpulse/`；
    GitHub 登录另需 OAuth App，回调 `https://uvtjqjupolxopneaeftd.supabase.co/auth/v1/callback`。
 
@@ -62,6 +69,24 @@ npm run diff -- <旧data目录> <新data目录>   # 生成增量 changes.json
 | `src/lib/user.ts` | 收藏夹、对比、保存视图、对比组、最近浏览（localStorage，登录后可同步） |
 | 前端实时详情兜底 | 静态详情未覆盖的游戏，打开详情时直接向 Steam 商店接口取简介、截图、语言与评价历史 |
 | 游戏图片 | 目录里的 `header` 字段保存 Steam 资源路径；前端按游戏专属图 → 标准胶囊图顺序尝试 Akamai / Fastly / Cloudflare 镜像。图片不写进 Supabase，也不需要迁移 |
+
+## 数据从哪来（为什么不需要手动维护 JSON）
+
+`public/data/` 里的 `core.json` / `shard-*.json` / `d/<id>.json` / `changes.json` **不是手写数据库，而是构建产物**：
+
+1. 每天北京时间 03:17，`deploy-pages.yml` 的定时任务跑 `collector/build-data.mjs` 重新抓全量目录，rebuild 整个 `public/data/`；
+2. 再跑 `collector/details-all.mjs` 增量补齐详情分桶（`d/`），`diff.mjs` 生成 `changes.json`；
+3. 结果存进 Actions Cache（也顺便提交在仓库里作为构建种子），随后打包发布。所以 **JSON 永远不会“比数据库旧很多”**，它就是数据库的每日快照。
+
+那么“今天刚上架、还没进快照”的游戏会不会炸？不会，有三层兜底：
+
+| 场景 | 表现 |
+|---|---|
+| 目录里没有这个 AppID | 详情页不报错，实时向 Steam 商店接口拉名称/简介/截图/价格/发售日，照样能看、能收藏、能加入对比 |
+| 搜索框输入纯数字 | 直接给出「打开 AppID xxx」入口，进得去 |
+| 云端表里已有这款 | 新游雷达 / 涨幅榜从 Supabase 读到，下一次采集就进目录，页面自动补全在线走势与评价分布 |
+
+需要云端的部分（10 分钟在线采样、各区实时价、价格历史、跨设备同步、反馈）都是**可选**的，见上面「部署」一节的 SQL 执行顺序；没部署时页面只是少几个实时模块，不会白屏。
 
 ## 数据口径
 
@@ -113,6 +138,27 @@ npm run diff -- <旧data目录> <新data目录>   # 生成增量 changes.json
 
 - 新的分层阴影、圆角、卡片悬浮与封面缓动、滚动条与焦点环样式；强调色统一驱动高亮、按钮与图表；深色背景加了一层很淡的顶部光晕。
 - 顶部导航改为胶囊高亮，底部移动端导航加上顶部指示条；新增「跳到主要内容」链接与更多 `aria-*` 标注。
+
+## 3.2 优化记录
+
+**修掉的 bug**
+
+- 排行榜表格的吸顶表头会**相对面板偏移 53px**、把第一行压住（截图里的白条）：根因是 `position: sticky` 的祖先带 `overflow: hidden`，粘性偏移量变成相对这个“永不滚动”的容器计算。改为 `overflow: clip`（仍能裁圆角，但不构成滚动容器），表头 `z-index: 30`（低于顶部导航 40），吸附时加一层投影过渡。
+- 分片加载改成 4 路并发（原来逐个串行），全库 19 万款的首屏时间明显缩短；某个分片失败不再让详情页永远停在骨架屏，而是进入兜底页并可重试。
+- 特惠页原来用整页 1 秒 `setState` 驱动倒计时，现在倒计时收敛成一个独立组件，避免整页每秒重渲染。
+- 数字滚动（`Live`）夹在起止值之间，云端日汇总的异常样本（负数 / 量级不对）会被过滤，不再出现「-139 万在线」。
+
+**新增能力**
+
+- 目录里没有的 AppID：详情页直接向 Steam 拉资料（名称、简介、截图、各区形态、发售日），可收藏 / 加对比 / 跳 Store；`pp_live` 作为第二道兜底。
+- 搜索框输入纯数字 = AppID 直达，并提示“目录里有没有这款”。
+- 排行榜：前三名奖牌配色、每个榜单的一句话排序说明、勾选 ≥2 款可直接「对比这几款」。
+- 设置页新增「云端数据库（可选）」面板：五个 SQL 的一键下载链接与执行顺序说明，不用再翻仓库。
+
+**审美**
+
+- 榜单行悬停时左侧出现强调色细条，表头吸附后有柔和投影，行高与数字对齐更稳。
+- 奖牌色（金 / 银 / 铜）替代原来的统一强调色，前三名一眼可辨。
 
 ## 本次大改版（3.x）
 

@@ -148,6 +148,9 @@ export function initData(): Promise<void> {
         const [meta, rows] = await Promise.all([fetchJSON<Meta>(b + "meta.json"), fetchJSON<Row[]>(b + "core.json")]);
         base = b;
         const games = rows.map(toGame);
+        // 重新初始化时把分片进度一起清掉，否则 retryInit 之后只会剩下 core 里的游戏
+        doneShards.clear();
+        allPromise = null;
         set({ meta, games, byId: new Map(games.map((g) => [g.id, g])), status: "ready", loadedShards: 0, loadError: "" });
         void loadArt();
         setTimeout(() => void loadAll(), 30); // 默认加载全库，而不是只给核心子集
@@ -168,7 +171,9 @@ export const retryInit = () => {
 };
 
 let allPromise: Promise<void> | null = null;
-/** 加载全库分片（长尾游戏） */
+/** 已完整加载的分片编号：并行加载时用来累计进度与去重 */
+const doneShards = new Set<number>();
+/** 加载全库分片（长尾游戏）：并发 4 路，比逐个串行快得多 */
 export function loadAll(): Promise<void> {
   if (allPromise) return allPromise;
   allPromise = (async () => {
@@ -177,27 +182,41 @@ export function loadAll(): Promise<void> {
       allPromise = null;
       return;
     }
-    if (state.loadedShards >= state.meta.shards.length) return;
-    set({ loadingAll: true });
-    try {
-      for (let i = state.loadedShards; i < state.meta.shards.length; i++) {
-        const rows = await fetchJSON<Row[]>(`${base}shard-${i}.json`);
-        const add: Game[] = [];
-        for (const r of rows) {
-          const g = toGame(r);
-          if (!state.byId.has(g.id)) add.push(g);
-        }
-        add.forEach((g) => state.byId.set(g.id, g));
-        set({ games: state.games.concat(add), loadedShards: i + 1 });
-      }
-    } catch (e) {
-      set({ loadError: e instanceof Error ? e.message : String(e) });
-      allPromise = null;
+    const total = state.meta.shards.length;
+    const todo = Array.from({ length: total }, (_, i) => i).filter((i) => !doneShards.has(i));
+    if (!todo.length) {
+      set({ loadedShards: doneShards.size });
+      return;
     }
+    set({ loadingAll: true, loadError: "" });
+    let idx = 0;
+    let failed = false;
+    const worker = async () => {
+      while (idx < todo.length) {
+        const i = todo[idx++];
+        try {
+          const rows = await fetchJSON<Row[]>(`${base}shard-${i}.json`);
+          const add: Game[] = [];
+          for (const r of rows) {
+            const g = toGame(r);
+            if (!state.byId.has(g.id)) add.push(g);
+          }
+          add.forEach((g) => state.byId.set(g.id, g));
+          doneShards.add(i);
+          set({ games: state.games.concat(add), loadedShards: doneShards.size });
+        } catch (e) {
+          failed = true;
+          set({ loadError: e instanceof Error ? e.message : String(e) });
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(4, todo.length) }, worker));
     set({ loadingAll: false });
+    if (failed) allPromise = null; // 允许重试失败的分片
   })();
   return allPromise;
 }
+
 export const allLoaded = () => state.loadedShards >= state.meta.shards.length;
 
 export const loadStaticDetail = (id: number) => fetchJSON<Detail>(`${base}d/${id}.json`).catch(() => null);

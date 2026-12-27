@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Columns } from "../components/charts";
-import { Cover, Kpi, More, Panel, Seg, Wide, Head } from "../components/ui";
+import { Countdown, Cover, Kpi, More, Panel, Seg, Wide, Head } from "../components/ui";
 import { useData, type Game } from "../lib/data";
-import { countdown, num } from "../lib/util";
+import { num } from "../lib/util";
 
 type Sort = "smart" | "off" | "hot" | "rating" | "cheap" | "end";
 
@@ -13,8 +13,6 @@ export default function Deals() {
   const [q, setQ] = useState(80);
   const [sort, setSort] = useState<Sort>("smart");
   const [n, setN] = useState(48);
-  const [, tick] = useState(0);
-  useEffect(() => { const t = setInterval(() => tick((x) => x + 1), 1000); return () => clearInterval(t); }, []);
   useEffect(() => setN(48), [off, cap, q, sort]);
   const now = Date.now() / 1000;
 
@@ -46,7 +44,7 @@ export default function Deals() {
       {ending.length > 0 && (
         <>
           <Head title="好评大作 · 最快结束" />
-          <div className="wides">{ending.map((g) => <Wide key={g.id} g={g} note={<span className="text-accent">剩余 <b className="num">{countdown(g.discountEnd - now)}</b></span>} />)}</div>
+          <div className="wides">{ending.map((g) => <Wide key={g.id} g={g} note={<Countdown end={g.discountEnd} inline />} />)}</div>
         </>
       )}
       <div className="flex flex-wrap items-center gap-2 pt-1">

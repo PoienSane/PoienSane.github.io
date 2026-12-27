@@ -1,4 +1,4 @@
-import { BarChart3, GitCompareArrows, Heart, Home as HomeIcon, Library as LibIcon, Moon, Percent, Rocket, Search, Settings as SettingsIcon, Sun, Trophy, X } from "lucide-react";
+import { BarChart3, GitCompareArrows, Hash, Heart, Home as HomeIcon, Library as LibIcon, Moon, Percent, Rocket, Search, Settings as SettingsIcon, Sun, Trophy, X } from "lucide-react";
 import { Component, useEffect, useMemo, useRef, useState, type ComponentType, type ReactNode } from "react";
 import { Empty, Img, Price, Score, Skel } from "./components/ui";
 import { initData, retryInit, search, useData } from "./lib/data";
@@ -55,8 +55,12 @@ function SearchBox() {
     return () => removeEventListener("keydown", key);
   }, []);
   const done = () => { rememberSearch(q); setOpen(false); setQ(""); input.current?.blur(); };
+  // 纯数字当 AppID 处理：目录里没有也能打开（详情页会实时向 Steam 要资料）
+  const appid = /^\d{3,9}$/.test(q.trim()) ? Number(q.trim()) : 0;
+  const inCatalog = appid > 0 && !!data.byId.get(appid);
   const submit = () => {
     if (hits[sel]) go(`/game/${hits[sel].id}`);
+    else if (appid) go(`/game/${appid}`);
     else if (q.trim()) go(`/library?q=${encodeURIComponent(q.trim())}`);
     done();
   };
@@ -78,7 +82,7 @@ function SearchBox() {
       ) : (
         <kbd className="pointer-events-none absolute right-2 top-[7px] hidden sm:block">/</kbd>
       )}
-      {open && (hits.length > 0 || (!q && history.length > 0)) && (
+      {open && (hits.length > 0 || (!q && history.length > 0) || appid > 0) && (
         <div className="fade panel absolute inset-x-0 top-10 z-50 max-h-[70vh] overflow-auto p-1.5 shadow-2xl max-sm:fixed max-sm:inset-x-2 max-sm:top-14">
           {!q && (
             <div className="space-y-1.5 p-1.5">
@@ -97,6 +101,16 @@ function SearchBox() {
                 </div>
               </div>
             </div>
+          )}
+          {appid > 0 && !hits.some((h) => h.id === appid) && (
+            <a href={`#/game/${appid}`} onClick={done} className="flex items-center gap-2.5 rounded-lg p-1.5 hover:bg-raise">
+              <span className="grid h-[52px] w-[52px] shrink-0 place-items-center rounded bg-raise text-faint"><Hash size={18} /></span>
+              <div className="min-w-0 flex-1">
+                <div className="font-medium">打开 AppID {appid}</div>
+                <div className="text-[12.5px] text-faint">{inCatalog ? "目录里有这款游戏，直接进详情页" : "目录里还没有：详情页会实时向 Steam 拉取资料"}</div>
+              </div>
+              <kbd>↵</kbd>
+            </a>
           )}
           {hits.map((g, i) => (
             <a key={g.id} href={`#/game/${g.id}`} onClick={done} onMouseEnter={() => setSel(i)} className={cn("flex items-center gap-2.5 rounded-lg p-1.5", i === sel && "bg-raise")}>

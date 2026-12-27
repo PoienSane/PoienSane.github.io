@@ -1,5 +1,5 @@
 import { LineChart } from "lucide-react";
-import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { BumpChart, PALETTE, Spark, TimeChart } from "../components/charts";
 import { Actions, Cover, Delta, Img, Live, More, Panel, Price, Score, Seg, Skel, released } from "../components/ui";
 import { useData, type Game } from "../lib/data";
@@ -9,6 +9,20 @@ import { ago, cn, go, num, setQuery, today, useRoute } from "../lib/util";
 type Board = "live" | "peak" | "rising" | "week" | "rated" | "reviews" | "fresh" | "year" | "value" | "cn";
 const BOARDS: [Board, string][] = [["live", "实时在线"], ["peak", "区间峰值"], ["rising", "飙升榜"], ["week", "周热玩"], ["fresh", "新品热度"], ["rated", "好评榜"], ["year", "年度佳作"], ["value", "性价比"], ["cn", "中文口碑"], ["reviews", "评测总量"]];
 const GENRES = [19, 122, 9, 599, 597, 701, 699, 492, 1662, 1667, 1695, 3959, 1663, 113];
+const MEDAL = ["#e8a33d", "#9aa8bb", "#c8804c"];
+/** 每个榜单一句话说明排序依据，避免“凭什么它第一”的疑问 */
+const HINT: Record<Board, string> = {
+  live: "按当前在线人数排序，每分钟刷新",
+  peak: "所选区间内出现过的最高在线人数",
+  rising: "与区间起点相比的在线人数涨幅",
+  week: "Steam 官方近一周累计游玩时长",
+  fresh: "近 90 天新作，按评测量 × 好评加权",
+  rated: "1000+ 评测，按平滑后的好评率排序",
+  year: "近一年发售，口碑优先、热度次之",
+  value: "好评率⁴ × 评测量 ÷ 价格，衡量每块钱的快乐",
+  cn: "中文评测 1000+，按好评率与样本量排序",
+  reviews: "按评测总量排序",
+};
 
 const COLS = "grid-cols-[40px_92px_minmax(0,1fr)_78px] md:grid-cols-[44px_132px_minmax(0,1fr)_120px_96px] xl:grid-cols-[48px_132px_minmax(0,1fr)_150px_130px_160px_100px_110px]";
 
@@ -39,6 +53,16 @@ export default function Rank() {
   const [hours, setHours] = useState(24);
   const [n, setN] = useState(50);
   const [picked, setPicked] = useState<number[]>([]);
+  // 表头吸附到顶部导航下沿时加一点投影，滚动时过渡更自然
+  const [stuck, setStuck] = useState(false);
+  const sentinel = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = sentinel.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([e]) => setStuck(!e.isIntersecting), { rootMargin: "-54px 0px 0px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [board, view]);
   const { ranks, at, loading, source } = useBoard(hours);
   const site = useSite();
   const live = board === "live" || board === "peak" || board === "rising";
@@ -81,6 +105,7 @@ export default function Rank() {
       <div className="flex flex-wrap items-center gap-2">
         <h1 className="m-0 text-[20px] font-extrabold">排行榜</h1>
         <Seg value={board} options={BOARDS} onChange={(b) => { setQuery({ board: b }); setN(50); }} />
+        <span className="hidden text-[12.5px] text-faint 2xl:inline">{HINT[board]}</span>
         <span className="ml-auto flex flex-wrap items-center gap-2">
           <span className="flex items-center gap-1.5 text-[12.5px] text-mute"><i className="live-dot" />{at ? `采样于 ${ago(at)}` : loading ? "读取中" : "热榜快照"} · 每分钟刷新</span>
           <select className="input !h-[30px] text-[13px]" aria-label="按类型筛选" value={tag} onChange={(e) => { setQuery({ tag: Number(e.target.value) || "" }); setN(50); }}>
@@ -94,6 +119,7 @@ export default function Rank() {
       {live && (
         <div className="grid grid-cols-1 gap-2.5 xl:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
           <Panel title={picked.length ? "自选游戏在线曲线" : "榜首 8 款在线曲线"} extra={<>
+            {picked.length > 1 && <a className="btn btn-sm btn-on" href={`#/compare?ids=${picked.join(",")}`}>对比这 {picked.length} 款</a>}
             {picked.length > 0 && <button className="btn btn-sm" onClick={() => setPicked([])}>恢复默认</button>}
             <Seg value={hours} onChange={setHours} options={[[6, "6 时"], [24, "24 时"], [168, "7 天"], [720, "30 天"]]} />
           </>}>
@@ -111,8 +137,9 @@ export default function Rank() {
           {shown.map((g, i) => <Cover key={g.id} g={g} rank={i + 1} desc note={live ? `${num(byId.get(g.id)?.now ?? g.players)} 人在线` : undefined} />)}
         </div>
       ) : (
-        <div className="panel overflow-hidden">
-          <div className={cn("tbl-head max-md:hidden", COLS)}>
+        <div className="panel overflow-clip">
+          <div ref={sentinel} aria-hidden className="h-px" />
+          <div className={cn("tbl-head max-md:hidden", stuck && "is-stuck", COLS)}>
             <span className="text-center">名次</span><span /><span>游戏</span><span className="max-md:hidden">评价</span>
             <span className="text-right max-xl:hidden">价格</span><span className="max-xl:hidden">{live ? "在线走势" : "近 12 个月评测"}</span>
             <span className="text-right">{metricLabel}</span><span className="max-xl:hidden" />
@@ -128,7 +155,7 @@ export default function Rank() {
                 <a key={g.id} data-flip={g.id} href={`#/game/${g.id}`} className={cn("tbl-row relative bg-panel", COLS)}>
                   {live && board !== "rising" && <span className="pointer-events-none absolute bottom-0 left-0 h-[2px] bg-accent/60 transition-all duration-700" style={{ width: `${((board === "peak" ? r?.peak ?? 0 : players) / max) * 100}%` }} />}
                   <span className="text-center leading-tight">
-                    <span className={cn("num block text-[18px]", i < 3 ? "font-bold text-accent" : "text-mute")}>{i + 1}</span>
+                    <span className={cn("num block text-[18px]", i < 3 ? "font-extrabold" : "text-mute")} style={i < 3 ? { color: MEDAL[i] } : undefined}>{i + 1}</span>
                     {delta !== undefined && <span className="num block text-[12px]" style={{ color: delta == null ? "var(--accent)" : delta > 0 ? "var(--up)" : delta < 0 ? "var(--down)" : "var(--faint)" }}>{delta == null ? "新" : delta > 0 ? `▲${delta}` : delta < 0 ? `▼${-delta}` : "—"}</span>}
                   </span>
                   <Img g={g} className="aspect-[616/353] w-full rounded" />

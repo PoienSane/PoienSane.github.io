@@ -1,12 +1,19 @@
 import { useState } from "react";
-import { Check, LayoutGrid, RotateCcw } from "lucide-react";
+import { Check, Database, Download, LayoutGrid, RotateCcw } from "lucide-react";
 import { Kpi, Panel, Seg } from "../components/ui";
 import { dbStatus, forceSync, githubEnabled, sendFeedback, signInEmail, signInGitHub, signOut, syncState, useAsync, useSession, wipeCloud } from "../lib/cloud";
-import { useData } from "../lib/data";
+import { loadAll, retryInit, useData } from "../lib/data";
 import { compare, recent, saved, searches, sets, watchlist } from "../lib/user";
 import { ACCENTS, DEFAULT_SETTINGS, ago, applyPrefs, bytes, downloadFile, num, settings, storageBytes, toast, type Accent, type Density } from "../lib/util";
 
 const DENSITY: [Density, string][] = [["compact", "紧凑"], ["cozy", "舒适"], ["roomy", "宽松"]];
+const SQL_FILES: [string, string, string][] = [
+  ["01_schema.sql", "01 · 建表", "追踪表、在线采样、日汇总、价格历史"],
+  ["02_collector.sql", "02 · 采集与定时任务", "pg_cron 每 10 分钟采样、pp_live 实时查询"],
+  ["03_plus.sql", "03 · 增量功能", "意见反馈、按需缓存、限流"],
+  ["04_feedback_and_indexes.sql", "04 · 索引与体检", "反馈索引、pp_status 自检"],
+  ["05_expand_and_new_games.sql", "05 · 扩展与新游", "更长区间、新游、各区价格"],
+];
 
 export default function System() {
   const data = useData();
@@ -106,6 +113,28 @@ export default function System() {
         </Panel>
       </div>
 
+      <Panel title="云端数据库（可选）" extra={<span className="text-[12.5px] text-faint">{db.data?.state === "ready" ? "已连上" : "未部署也能用"}</span>}>
+        <p className="m-0 text-[13px] leading-relaxed text-mute">
+          不做任何事也能用：目录、榜单、特惠、详情都来自每天定时重建的静态数据。部署下面几个脚本后，才会多出
+          <b> 每 10 分钟的在线采样、各区实时价、价格历史、跨设备同步与意见反馈</b>。
+          在 Supabase 控制台的 <b>SQL Editor</b> 里按顺序整段粘贴运行即可，脚本可重复执行、不会删数据。
+        </p>
+        <div className="mt-2 grid gap-1.5 md:grid-cols-2">
+          {SQL_FILES.map(([file, title, desc]) => (
+            <a key={file} href={`sql/${file}`} target="_blank" rel="noreferrer" className="flex min-w-0 items-start gap-2 rounded-lg bg-raise px-2.5 py-2 hover:brightness-110">
+              <Download size={14} className="mt-0.5 shrink-0 text-accent" />
+              <span className="min-w-0">
+                <span className="block text-[13px] font-semibold">{title}</span>
+                <span className="block text-[12.5px] leading-snug text-faint">{desc} · <span className="num">{file}</span></span>
+              </span>
+            </a>
+          ))}
+        </div>
+        <p className="m-0 mt-2 flex items-center gap-1.5 text-[12.5px] leading-relaxed text-faint">
+          <Database size={12} /> 顺序：01 → 02 → 03 → 04 → 05；02 会建 pg_cron 定时任务，需要项目已开启该扩展。
+        </p>
+      </Panel>
+
       <Panel title="数据状态" extra={db.data?.state === "ready" ? "云端正常" : db.loading ? "检查中…" : "云端不可用"}>
         <div className="grid grid-cols-2 gap-2 md:grid-cols-5">
           <Kpi label="目录游戏" value={num(data.meta.total)} sub={`已载入 ${num(data.games.length)}`} />
@@ -114,6 +143,12 @@ export default function System() {
           <Kpi label="数据库占用" value={db.data?.db_mb != null ? `${db.data.db_mb} MB` : "—"} />
           <Kpi label="历史起点" value={db.data?.first_sample ? new Date(db.data.first_sample).toLocaleDateString("zh-CN") : "—"} />
         </div>
+        {data.loadError ? (
+          <div className="mt-2 flex flex-wrap items-center gap-2 rounded-lg border border-line bg-raise px-2.5 py-2 text-[12.5px]">
+            <span className="text-down">部分分片没载入（{data.loadError}），已载入 {num(data.games.length)} 款。</span>
+            <button className="btn btn-sm" onClick={() => { void retryInit().then(() => loadAll()); }}>重新加载目录</button>
+          </div>
+        ) : null}
         <div className="mt-2 flex flex-wrap gap-1.5">{db.data?.jobs?.map((j) => <span key={j.job} className="tag"><i className="mr-1.5 h-2 w-2 rounded-full" style={{ background: j.ok ? "var(--up)" : "var(--down)" }} />{j.job} · {ago(Date.parse(j.ran_at) / 1000)}</span>)}</div>
         <p className="mb-0 mt-2 text-[12.5px] leading-relaxed text-faint">
           快捷键：<kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd> 搜索，<kbd>Esc</kbd> 关闭弹层，<kbd>←</kbd>/<kbd>→</kbd> 切换截图。

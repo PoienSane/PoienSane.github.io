@@ -90,6 +90,64 @@ export async function recentRuns() {
   }
 }
 
+/** 目录里还没有的游戏：直接找 Steam 商店接口要一份基础资料（浏览器直连，允许 CORS） */
+export interface SteamApp {
+  id: number;
+  name: string;
+  header: string;
+  desc: string;
+  long: string;
+  dev: string[];
+  pub: string[];
+  genres: string[];
+  release: string;
+  comingSoon: boolean;
+  free: boolean;
+  price?: { cents: number; text: string; original: string; discount: number };
+  shots: string[];
+}
+
+export async function steamApp(appid: number): Promise<SteamApp | null> {
+  if (!Number.isFinite(appid) || appid <= 0) return null;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 6000);
+    const r = await fetch(`https://store.steampowered.com/api/appdetails?appids=${appid}&l=schinese&cc=cn`, { signal: ctrl.signal });
+    clearTimeout(timer);
+    if (!r.ok) return null;
+    const all = (await r.json()) as Record<string, { success?: boolean; data?: Record<string, unknown> }>;
+    const d = all?.[String(appid)]?.data;
+    if (!d) return null;
+    const po = d.price_overview as { final?: number; final_formatted?: string; initial_formatted?: string; discount_percent?: number } | undefined;
+    const rel = d.release_date as { date?: string; coming_soon?: boolean } | undefined;
+    const names = (xs: unknown) => Array.isArray(xs) ? (xs as { description?: string; name?: string }[]).map((x) => x.description ?? x.name ?? "").filter(Boolean) : [];
+    return {
+      id: appid,
+      name: String(d.name ?? `AppID ${appid}`),
+      header: String(d.header_image ?? ""),
+      desc: String(d.short_description ?? ""),
+      long: String(d.about_the_game ?? d.detailed_description ?? ""),
+      dev: names(d.developers),
+      pub: names(d.publishers),
+      genres: names(d.genres),
+      release: rel?.date ?? "",
+      comingSoon: !!rel?.coming_soon,
+      free: !!d.is_free,
+      price: po?.final != null ? { cents: po.final, text: po.final_formatted ?? "", original: po.initial_formatted ?? "", discount: po.discount_percent ?? 0 } : undefined,
+      shots: Array.isArray(d.screenshots) ? (d.screenshots as { path_full?: string; path_thumbnail?: string }[]).map((x) => x.path_full ?? x.path_thumbnail ?? "").filter(Boolean).slice(0, 8) : [],
+    };
+  } catch {
+    // appdetails 不通（CORS / 地区限制）时退回云端 pp_live，至少能给出简介与截图
+    const info = await live<{ desc: string; dev: string[]; pub: string[]; shots: string[]; hero: string }>(appid, "item");
+    if (!info || (!info.desc && !info.hero)) return null;
+    return {
+      id: appid, name: `AppID ${appid}`, header: info.hero ?? "", desc: info.desc ?? "", long: "",
+      dev: info.dev ?? [], pub: info.pub ?? [], genres: [], release: "", comingSoon: false, free: false,
+      shots: info.shots ?? [],
+    };
+  }
+}
+
 export async function live<T>(appid: number, kind: string): Promise<T | null> {
   try {
     const { data, error } = await sb().rpc("pp_live", { p_appid: appid, p_kind: kind });
