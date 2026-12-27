@@ -13,6 +13,8 @@ const SQL_FILES: [string, string, string][] = [
   ["03_plus.sql", "03 · 增量功能", "意见反馈、按需缓存、限流"],
   ["04_feedback_and_indexes.sql", "04 · 索引与体检", "反馈索引、pp_status 自检"],
   ["05_expand_and_new_games.sql", "05 · 扩展与新游", "更长区间、新游、各区价格"],
+  ["06_full_catalog.sql", "06 · 全库持续爬取", "分钟级发现新游、降价动态（写入量较大）"],
+  ["07_records.sql", "07 · 历史记录", "观测峰值与记录最低价"],
 ];
 
 export default function System() {
@@ -48,7 +50,7 @@ export default function System() {
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">设置与账号</h1>
+        <h1 className="page-title">设置与账号</h1>
         <span className="text-[13px] text-mute">外观、数据与同步都在这里</span>
         <button className="btn btn-sm ml-auto" onClick={() => { settings.set(DEFAULT_SETTINGS); applyPrefs(DEFAULT_SETTINGS); toast("已恢复默认外观"); }}><RotateCcw size={13} />恢复默认外观</button>
       </div>

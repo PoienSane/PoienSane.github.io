@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
-import { Bubbles, Columns, Donut, HBars, Heat, PALETTE, TimeChart, Treemap, type Pt } from "../components/charts";
+import { Columns, Donut, HBars, Heat, PALETTE, TimeChart, Treemap, type Pt } from "../components/charts";
 import { Kpi, Panel, Seg, released } from "../components/ui";
+import TagGalaxy from "../components/TagGalaxy";
 import { F, deckOf, loadDevs, useData, yearOf, type Game } from "../lib/data";
 import { useAsync } from "../lib/cloud";
 import { go, median, num, setQuery, today, useRoute } from "../lib/util";
@@ -10,6 +11,7 @@ export default function Insights() {
   const route = useRoute();
   const tag = Number(route.q.get("tag") ?? 0);
   const [devSort, setDevSort] = useState<"reviews" | "games" | "rating">("reviews");
+  const [focus, setFocus] = useState(tag);
   const devs = useAsync<Record<string, number[]>>("devs", loadDevs);
   const games = useMemo(() => (tag ? data.games.filter((g) => g.tags.includes(tag)) : data.games), [data.games, tag]);
 
@@ -97,7 +99,7 @@ export default function Insights() {
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">数据洞察</h1>
+        <h1 className="page-title">数据洞察</h1>
         <span className="text-mute">基于 {num(games.length)} 款游戏实时计算</span>
         <select className="input ml-auto" value={tag} onChange={(e) => setQuery({ tag: e.target.value })} aria-label="按类型查看">
           <option value={0}>全部类型</option>
@@ -112,12 +114,16 @@ export default function Insights() {
         <Kpi label="待发售" value={num(stats.soon)} />
       </div>
 
+      <Panel title="类型星图" extra="供给 × 口碑 × 热度">
+        <TagGalaxy stats={tagStats} selected={focus || tag} onSelect={setFocus} onApply={(t) => { setFocus(t); setQuery({ tag: t }); scrollTo({ top: 0, behavior: "smooth" }); }} />
+      </Panel>
+
       <div className="grid grid-cols-1 gap-2.5 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
         <Panel title="类型版图" extra="面积 = 游戏数 · 绿色口碑高、红色偏低 · 点击按类型重算">
           <Treemap height={330} onPick={(c) => setQuery({ tag: c.key })} data={tagStats.slice(0, 40).map((s) => ({ key: String(s.t), label: data.meta.tags[s.t], value: s.n, sub: `${num(s.n)} 款 · 中位 ${Math.round(s.pct)}%`, color: `hsl(${Math.max(0, Math.min(1, (s.pct - 66) / 20)) * 135} 48% 33%)` }))} />
         </Panel>
         <Panel title="价格带 × 好评档" extra="≥50 评测 · 每列内占比">
-          <div className="grid flex-1 gap-1 text-[12.5px]" style={{ gridTemplateColumns: "58px repeat(6,minmax(0,1fr))" }}>
+          <div className="grid flex-1 gap-1 text-[12.5px]" style={{ gridTemplateColumns: "48px repeat(6,minmax(0,1fr))", gridTemplateRows: "auto repeat(6,minmax(34px,1fr))" }}>
             <span />{["免费", "<¥30", "¥30+", "¥70+", "¥150+", "¥250+"].map((x) => <span key={x} className="text-center text-faint">{x}</span>)}
             {["95%+", "90%+", "80%+", "70%+", "40%+", "<40%"].map((row, r) => [
               <span key={row} className="self-center text-faint">{row}</span>,
@@ -134,7 +140,7 @@ export default function Insights() {
         <Panel title="每年发售数量"><Columns data={yr((v) => v.n)} onPick={(b) => go(`/library?year=${b.key}${tag ? `&tags=${tag}` : ""}`)} /></Panel>
         <Panel title="每年出圈作品（评测 ≥1000）"><Columns color="var(--up)" data={yr((v) => v.hit)} /></Panel>
         <Panel title="中文支持率与免费占比" extra="按发售年份">
-          <TimeChart height={200} fmt={(v) => `${v.toFixed(0)}%`} series={[{ name: "支持中文", color: PALETTE[0], data: line((v) => (v.cn / v.n) * 100) }, { name: "免费", color: PALETTE[1], data: line((v) => (v.free / v.n) * 100) }]} />
+          <TimeChart height={200} max={100} fmt={(v) => `${v.toFixed(0)}%`} series={[{ name: "支持中文", color: PALETTE[0], data: line((v) => (v.cn / v.n) * 100) }, { name: "免费", color: PALETTE[1], data: line((v) => (v.free / v.n) * 100) }]} />
         </Panel>
         <Panel title="付费游戏中位原价" extra="按发售年份（元）">
           <TimeChart height={200} area fmt={(v) => `¥${v.toFixed(0)}`} series={[{ name: "中位价", color: PALETTE[2], data: line((v) => median(v.prices) / 100) }]} />
@@ -143,20 +149,16 @@ export default function Insights() {
         <Panel title="好评率分布" extra="≥10 评测"><Columns color="var(--up)" data={stats.score.map((v, i) => ({ label: `${i * 5}%`, value: v }))} /></Panel>
         <Panel title="评测数量分布" extra="长尾有多长"><Columns color={PALETTE[4]} data={stats.volume.map((v, i) => ({ label: `${num(stats.vol[i])}`, value: v, hint: "评测数起点" }))} /></Panel>
         <Panel title="平台支持率" extra="按发售年份">
-          <TimeChart height={180} fmt={(v) => `${v.toFixed(0)}%`} series={[{ name: "Windows", color: PALETTE[1], data: line((v) => (v.win / v.n) * 100) }, { name: "macOS", color: PALETTE[4], data: line((v) => (v.mac / v.n) * 100) }, { name: "Linux", color: PALETTE[0], data: line((v) => (v.linux / v.n) * 100) }]} />
+          <TimeChart height={180} max={100} fmt={(v) => `${v.toFixed(0)}%`} series={[{ name: "Windows", color: PALETTE[1], data: line((v) => (v.win / v.n) * 100) }, { name: "macOS", color: PALETTE[4], data: line((v) => (v.mac / v.n) * 100) }, { name: "Linux", color: PALETTE[0], data: line((v) => (v.linux / v.n) * 100) }]} />
         </Panel>
       </div>
 
       <div className="grid grid-cols-1 gap-2.5 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <Panel title="近一年发售日历" extra="颜色越亮当天上架越多">
-          <Heat size={11} cols={53} rowLabels={["一", "", "三", "", "五", "", "日"]} cells={[...stats.cal].filter(([d]) => d >= start && d <= t).map(([d, v]) => ({ r: (d - start) % 7, c: Math.floor((d - start) / 7), v, title: `${new Date(d * 86400000).toISOString().slice(0, 10)}：${v} 款` }))} />
+          <Heat size={11} cols={53} colLabel={(c) => { const d = new Date((start + c * 7) * 86400000); return d.getUTCDate() <= 7 ? `${d.getUTCMonth() + 1}月` : ""; }} rowLabels={["一", "", "三", "", "五", "", "日"]} cells={[...stats.cal].filter(([d]) => d >= start && d <= t).map(([d, v]) => ({ r: (d - start) % 7, c: Math.floor((d - start) / 7), v, title: `${new Date(d * 86400000).toISOString().slice(0, 10)}：${v} 款` }))} />
         </Panel>
         <Panel title="Steam Deck 兼容性"><Donut data={[{ label: "已验证", value: stats.deck[3], color: "var(--up)" }, { label: "可运行", value: stats.deck[2], color: "var(--accent)" }, { label: "不支持", value: stats.deck[1], color: "var(--down)" }, { label: "未测试", value: stats.deck[0], color: "var(--line)" }]} /></Panel>
       </div>
-
-      <Panel title="类型气泡：供给 × 口碑" extra="圆越大累计评测越多 · 点击按该类型重算本页">
-        <Bubbles xLabel="游戏数量" yLabel="中位好评率" data={tagStats.slice(0, 45).map((s) => ({ key: String(s.t), label: data.meta.tags[s.t], x: s.n, y: s.pct, r: s.rev }))} onPick={(d) => setQuery({ tag: d.key })} />
-      </Panel>
 
       <div className="grid grid-cols-1 gap-2.5 xl:grid-cols-3">
         <Panel title="数量最多的类型"><HBars data={tagStats.slice(0, 20).map((s) => ({ key: String(s.t), label: data.meta.tags[s.t], value: s.n }))} onPick={(b) => setQuery({ tag: b.key! })} /></Panel>

@@ -1,7 +1,7 @@
 {
   "name": "playpulse",
   "private": true,
-  "version": "2.0.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,7 +11,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "smoke": "node scripts/smoke.mjs",
-    "interact": "node scripts/interact.mjs"
+    "interact": "node scripts/interact.mjs",
+    "charts": "node collector/charts.mjs public/data",
+    "history": "node collector/history.mjs public/data"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { board, newGames, sb } from "./cloud";
-import { adultHidden, getData, isAdult, mergeNew, useData, type Game, type NewRow } from "./data";
+import { board, delta, newGames, sb } from "./cloud";
+import { adultHidden, getData, isAdult, mergeDelta, mergeNew, useData, type Game, type NewRow } from "./data";
 
 /** 按间隔重复拉取；页面不可见时暂停。刷新时保留旧数据，避免闪烁 */
 export function usePoll<T>(fn: () => Promise<T>, ms: number, deps: unknown[] = []) {
@@ -67,6 +67,16 @@ export function useSite() {
 
 let lastNew: NewRow[] = [];
 /** 新游雷达：每 5 分钟拉一次，并并入目录 */
+/** 全库爬取（06 号 SQL）启用时，把快照之后的新游与调价并进目录；全库分片加载完才合并，避免被分片覆盖 */
+export function useCatalogDelta() {
+  const d = useData();
+  const ready = d.status === "ready" && d.loadedShards >= d.meta.shards.length;
+  useEffect(() => {
+    if (!ready || !d.meta.updatedAt) return;
+    void delta(d.meta.updatedAt).then((rows) => { if (rows.length) mergeDelta(rows); });
+  }, [ready, d.meta.updatedAt]);
+}
+
 export function useNewGames() {
   const data = useData();
   const q = usePoll(async () => {

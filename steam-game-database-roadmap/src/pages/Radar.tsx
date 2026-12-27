@@ -1,16 +1,54 @@
 import { useMemo, useState } from "react";
 import { Columns, Spark } from "../components/charts";
-import { Card, Delta, Empty, Grid, Kpi, Line, More, Panel, Seg, Skel, released, releaseText } from "../components/ui";
-import { priceMoves, reviewMoves, useAsync } from "../lib/cloud";
+import { Card, Delta, Empty, Grid, Img, Kpi, Line, More, Panel, Seg, Skel, released, releaseText } from "../components/ui";
+import { events, priceMoves, reviewMoves, useAsync, type EventRow } from "../lib/cloud";
 import { F, loadChanges, useData, type ChangeKind, type Game } from "../lib/data";
-import { useBoard, useNewGames } from "../lib/hooks";
+import { useBoard, useNewGames, usePoll } from "../lib/hooks";
 import { ago, dateOf, num, setQuery, signed, today, useRoute, yuan } from "../lib/util";
 
-type Tab = "today" | "new" | "soon" | "moves" | "changes";
+type Tab = "today" | "new" | "soon" | "moves" | "changes" | "feed";
 const KINDS: [ChangeKind, string][] = [
   ["saleStart", "开始打折"], ["priceDown", "降价"], ["released", "新发售"], ["added", "新收录"], ["playersUp", "人气上升"], ["reviewsUp", "评测猛增"],
   ["ratingUp", "口碑上升"], ["ratingDown", "口碑下滑"], ["playersDown", "人气下降"], ["priceUp", "涨价"], ["saleEnd", "折扣结束"],
 ];
+
+const FEED: Record<EventRow["kind"], [string, string]> = { new: ["新上架", "var(--accent)"], drop: ["降价", "var(--up)"], released: ["发售", "var(--gold)"] };
+function Feed() {
+  const data = useData();
+  const q = usePoll(events, 60_000);
+  const [kind, setKind] = useState<"all" | EventRow["kind"]>("all");
+  const [n, setN] = useState(60);
+  if (!q.at) return <Skel h={360} />;
+  if (q.data === null) {
+    return <Empty title="分钟级动态还没启用">在 Supabase 控制台运行 06_full_catalog.sql 后，数据库会每 3 分钟发现新游戏、记录降价与发售。脚本在「设置 → 云端数据库」里可以打开。</Empty>;
+  }
+  const list = (q.data ?? []).filter((e) => kind === "all" || e.kind === kind);
+  return (
+    <>
+      <Seg value={kind} onChange={setKind} options={[["all", "全部"], ["new", "新上架"], ["drop", "降价"], ["released", "发售"]]} />
+      {!list.length ? <Empty title="暂时没有动态">数据库刚启用时需要先扫完一轮全库（约 1～2 小时）。</Empty> : (
+        <div className="panel p-1.5">
+          {list.slice(0, n).map((e) => {
+            const g = data.byId.get(e.appid);
+            return (
+              <a key={e.id} href={`#/game/${e.appid}`} className="row flex items-center gap-2.5 p-1.5">
+                <Img g={g ?? { id: e.appid, header: e.header, name: e.name }} className="h-[43px] w-[92px] shrink-0 rounded-md" />
+                <span className="w-12 shrink-0 text-[12.5px] font-bold" style={{ color: FEED[e.kind][1] }}>{FEED[e.kind][0]}</span>
+                <b className="min-w-0 flex-1 truncate text-[13.5px] font-medium">{e.name}</b>
+                <span className="num shrink-0 text-[13px]">
+                  {e.kind === "drop" && e.old_value != null && <s className="mr-1.5 text-faint">{yuan(e.old_value)}</s>}
+                  {e.new_value != null && e.new_value >= 0 ? yuan(e.new_value) : ""}
+                </span>
+                <span className="num w-20 shrink-0 text-right text-[12px] text-faint max-sm:hidden">{ago(Date.parse(e.ts) / 1000)}</span>
+              </a>
+            );
+          })}
+          <More total={list.length} shown={Math.min(n, list.length)} onMore={() => setN((x) => x + 60)} />
+        </div>
+      )}
+    </>
+  );
+}
 
 export default function Radar() {
   const data = useData();
@@ -49,8 +87,8 @@ export default function Radar() {
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">新游雷达</h1>
-        <Seg value={tab} onChange={(v) => { setQuery({ tab: v }); setN(30); }} options={[["new", "新发售"], ["today", "云端刚发现"], ["soon", "即将推出"], ["moves", "实时异动"], ["changes", "目录变化"]]} />
+        <h1 className="page-title">新游雷达</h1>
+        <Seg value={tab} onChange={(v) => { setQuery({ tab: v }); setN(30); }} options={[["new", "新发售"], ["today", "云端刚发现"], ["soon", "即将推出"], ["moves", "实时异动"], ["changes", "目录变化"], ["feed", "分钟级动态"]]} />
         <span className="ml-auto flex items-center gap-1.5 text-[12.5px] text-mute"><i className="live-dot" />{cloud.rows?.length ? `云端追踪新品 ${cloud.rows.length} 款，每 30 分钟更新` : cloud.loaded ? "云端新游雷达未启用（执行 05 号 SQL）" : "连接云端…"}</span>
       </div>
 
@@ -60,6 +98,8 @@ export default function Radar() {
         <Kpi label="未来 30 天定档" value={num(base.soon30)} />
         <Panel className="!py-1" ><Columns height={34} data={base.perDay.map((v, i) => ({ key: String(i), label: i % 7 === 1 ? new Date((t - 29 + i) * 86400000).toISOString().slice(5, 10) : "", value: v, hint: new Date((t - 29 + i) * 86400000).toISOString().slice(0, 10) }))} fmt={(v) => `${v} 款`} /></Panel>
       </div>
+
+      {tab === "feed" && <Feed />}
 
       {(tab === "new" || tab === "soon") && (
         <>

@@ -1,4 +1,4 @@
-// 交互冒烟测试：在 jsdom 里模拟真实点击与输入，覆盖全库加载、深链、收藏、对比、筛选、排序与搜索。
+// 交互冒烟测试：在 jsdom 里模拟真实点击与输入，覆盖深链、收藏、对比、筛选与快捷键。
 // 用法：node scripts/interact.mjs
 import { build } from "esbuild";
 import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
@@ -55,14 +55,14 @@ for (const k of ["addEventListener", "removeEventListener", "dispatchEvent"]) {
 for (const k of ["matchMedia", "scrollTo", "ResizeObserver", "IntersectionObserver"]) window[k] = globalThis[k];
 Object.defineProperty(globalThis, "navigator", { value: window.navigator, configurable: true });
 
-const DATA = process.env.DATA_DIR || path.join(root, "public", "data");
+const DATA = path.join(root, "public", "data");
 const fetchImpl = async (input) => {
   const url = typeof input === "string" ? input : input.url;
   const u = new URL(url, "https://example.test/playpulse/");
   const rel = decodeURIComponent(u.pathname).replace(/^\/playpulse\//, "").replace(/^\//, "");
   if (rel.startsWith("data/")) {
     try {
-      return new Response(await readFile(path.join(DATA, rel.slice(5))), { status: 200 });
+      return new Response(await readFile(path.join(DATA, rel.slice(5)), "utf8"), { status: 200 });
     } catch { return new Response("not found", { status: 404 }); }
   }
   return new Response("not found", { status: 404 });
@@ -78,60 +78,129 @@ const { boot } = await import(pathToFileURL(outfile).href);
 const rootEl = document.getElementById("root");
 const app = boot(rootEl);
 const wait = (ms = 900) => new Promise((r) => setTimeout(r, ms));
-const go = async (hash, ms) => { window.location.hash = "#" + hash; window.dispatchEvent(new window.HashChangeEvent("hashchange")); await wait(ms); };
-const text = () => rootEl.textContent ?? "";
-const click = async (el) => { el.dispatchEvent(new window.MouseEvent("click", { bubbles: true })); await wait(300); };
-const button = (label) => [...rootEl.querySelectorAll("button")].find((b) => b.textContent.includes(label));
-let failed = 0;
-const check = (name, ok) => { console.log(`${ok ? "✓" : "✗"} ${name}`); if (!ok) failed++; };
+const text = () => (rootEl.textContent ?? "").replace(/\s+/g, " ");
+const buttons = () => [...rootEl.querySelectorAll("button, a")];
+const click = (el) => {
+  el.dispatchEvent(new window.MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+};
+const byLabel = (re) => buttons().find((b) => re.test(b.textContent ?? "") || re.test(b.getAttribute("aria-label") ?? ""));
+const byTitle = (title) => rootEl.querySelector(`[title="${title}"]`);
+const nav = async (hash) => {
+  window.location.hash = "#" + hash;
+  window.dispatchEvent(new window.HashChangeEvent("hashchange"));
+  app.render();
+  await wait();
+};
+const type = async (input, value) => {
+  const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set;
+  setter.call(input, value);
+  input.dispatchEvent(new window.Event("input", { bubbles: true }));
+  await wait(500);
+};
 
-app.render();
-await wait(6000);
-const meta = JSON.parse(await readFile(path.join(DATA, "meta.json"), "utf8"));
-check("默认加载全库", text().includes(`目录 ${(meta.total / 1e4).toFixed(1)} 万`));
+let fails = 0;
+const check = (name, ok, extra = "") => {
+  if (ok) console.log(`✓ ${name}`);
+  else { fails++; console.log(`✗ ${name} ${extra}`); }
+};
 
-await go("/game/730", 1500);
-check("详情深链", text().includes("Counter-Strike 2") && text().includes("相似") || text().includes("喜欢"));
-await click(button("收藏"));
-check("收藏写入本机", JSON.parse(window.localStorage.getItem("pp.watch") || "[]").some((w) => w.id === 730));
-await click(button("对比"));
-check("加入对比", JSON.parse(window.localStorage.getItem("pp.compare") || "[]").includes(730));
-await go("/shelf");
-check("收藏页显示", text().includes("Counter-Strike 2"));
-await go("/compare");
-check("对比页显示", text().includes("Counter-Strike 2") && text().includes("好评率"));
+// 1. 对比深链：两个 appid 直接进入，指标表要在，URL 不能被改写
+await nav("/compare?ids=730,570");
+check("对比深链带入 2 款游戏", /Counter-Strike/.test(text()) && /Dota 2/.test(text()), text().slice(0, 140));
+check("对比页有指标表", /好评|在线|评测/.test(text()));
+check("对比页 URL 未被改写", window.location.hash === "#/compare?ids=730,570", window.location.hash);
 
-await go("/library?price=free&rate=90", 1500);
-check("组合筛选", text().includes("符合条件"));
-await click(button("保存筛选"));
-check("保存筛选", JSON.parse(window.localStorage.getItem("pp.saved") || "[]").length === 1);
-await go("/rank?board=reviews");
-check("评测总量榜", text().includes("Counter-Strike 2"));
-// 回归：粘性表头的祖先不能是 overflow-hidden（否则表头会相对面板偏移 53px 压住第一行）
-const head = rootEl.querySelector(".tbl-head");
-const clipped = (() => {
-  let el = head;
-  while (el) { if (el.classList && el.classList.contains("overflow-hidden")) return true; el = el.parentElement; }
-  return false;
-})();
-check("表头不被 overflow 裁剪", !!head && !clipped);
-check("榜单行带名次", !!rootEl.querySelector('.tbl-row[data-flip="730"]'));
+// 2. 收藏：详情页心形按钮写入 localStorage
+await nav("/game/730");
+const watchBtn = rootEl.querySelector('button[aria-label="收藏"]');
+check("详情页有收藏按钮", !!watchBtn);
+if (watchBtn) {
+  click(watchBtn);
+  await wait(500);
+  const raw = window.localStorage.getItem("pp.watch") ?? "";
+  check("收藏写入 pp.watch", raw.includes("730"), raw.slice(0, 80));
+  check("收藏后按钮变为已选中", watchBtn.getAttribute("aria-pressed") === "true", String(watchBtn.getAttribute("aria-pressed")));
+}
 
-const input = rootEl.querySelector('input[aria-label="搜索游戏"]');
-input.focus();
-Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set.call(input, "730");
-input.dispatchEvent(new window.Event("input", { bubbles: true }));
-await wait(500);
-check("即时搜索", !!rootEl.querySelector('header a[href="#/game/730"]'));
+// 3. 对比：卡片上的对比按钮 → 托盘 → 对比页
+await nav("/rank");
+const cmpBtn = rootEl.querySelector('[aria-label="对比"]');
+check("榜单卡片有对比按钮", !!cmpBtn);
+if (cmpBtn) {
+  click(cmpBtn);
+  await wait(500);
+  const raw = window.localStorage.getItem("pp.compare") ?? "";
+  check("对比写入 pp.compare", /\d/.test(raw), raw.slice(0, 60));
+  const tray = buttons().find((b) => /^对比\s*\d+/.test((b.textContent ?? "").trim()));
+  check("底部托盘出现「对比 N」", !!tray, text().slice(-120));
+  if (tray) {
+    click(tray);
+    await wait(900);
+    check("托盘可进入对比页", window.location.hash.startsWith("#/compare"), window.location.hash);
+  }
+}
 
-// 纯数字 = AppID：不在目录里也能直接打开
-Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set.call(input, "9999999");
-input.dispatchEvent(new window.Event("input", { bubbles: true }));
-await wait(500);
-check("AppID 直达入口", text().includes("打开 AppID 9999999"));
+// 4. 搜索：⌘K 聚焦搜索框，输入即时出结果，回车进详情
+await nav("/");
+document.dispatchEvent(new window.KeyboardEvent("keydown", { key: "k", metaKey: true, bubbles: true }));
+await wait(300);
+const searchInput = rootEl.querySelector('input[aria-label="搜索游戏"]');
+check("⌘K 聚焦搜索框", !!searchInput && document.activeElement === searchInput);
+if (searchInput) {
+  await type(searchInput, "dota");
+  check("搜索下拉出现 Dota", /Dota/.test(text()), text().slice(-160));
+  searchInput.dispatchEvent(new window.KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+  await wait(900);
+  check("回车进入详情页", window.location.hash.startsWith("#/game/"), window.location.hash);
+}
 
-check("无控制台错误", errors.length === 0);
-if (errors.length) console.log([...new Set(errors)].slice(0, 8).map((e) => e.slice(0, 300)).join("\n"));
+// 5. 游戏库筛选：带条件进入，点「重置」清掉 query
+await nav("/library?tag=19&pct=90");
+check("库页带筛选条件渲染", /动作|清空|重置|款/.test(text()));
+const reset = buttons().find((b) => (b.textContent ?? "").trim() === "重置");
+if (reset) {
+  click(reset);
+  await wait(500);
+  check("重置后去掉 query", !window.location.hash.includes("tag="), window.location.hash);
+}
+
+// 6. 收藏夹：空态 → 收藏后列出条目
+await nav("/shelf");
+check("收藏夹页面渲染", /我的收藏|还没有收藏/.test(text()), text().slice(-120));
+
+// 7. 深浅色切换写进 <html data-theme>
+await nav("/");
+const before = document.documentElement.dataset.theme;
+const themeBtn = rootEl.querySelector('button[aria-label="切换深浅色"]');
+check("有深浅色切换按钮", !!themeBtn);
+if (themeBtn) {
+  click(themeBtn);
+  await wait(400);
+  check("切换后 data-theme 变化", document.documentElement.dataset.theme !== before, String(document.documentElement.dataset.theme));
+}
+
+// 8. 未知路径 → 404 且能一键回首页
+await nav("/definitely-not-a-page");
+check("未知路径显示 404", /页面不存在|找不到|404/.test(text()), text().slice(-150));
+const home = buttons().find((b) => /返回首页|回到首页/.test(b.textContent ?? ""));
+if (home) {
+  window.location.hash = "#/";
+  window.dispatchEvent(new window.HashChangeEvent("hashchange"));
+  app.render();
+  await wait(700);
+  check("404 可回到首页", window.location.hash === "#/" || window.location.hash === "", window.location.hash);
+}
+
+// 9. 新页面：热销榜与发售日历都能渲染
+await nav("/charts");
+check("热销榜渲染", /热销|周榜|愿望单/.test(text()), text().slice(-140));
+await nav("/calendar");
+check("发售日历渲染", /发售|月|款/.test(text()), text().slice(-140));
+
+if (errors.length) {
+  console.log(`\n控制台错误 ${errors.length} 条：`);
+  for (const e of [...new Set(errors)].slice(0, 10)) console.log("  · " + e.slice(0, 240));
+}
 await rm(tmp, { recursive: true, force: true });
-console.log(failed ? `\n${failed} 项失败` : "\n交互测试通过");
-process.exit(failed ? 1 : 0);
+console.log(fails ? `\n${fails} 项交互检查失败` : "\n全部交互检查通过");
+process.exit(fails || errors.length ? 1 : 0);

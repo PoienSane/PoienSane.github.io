@@ -97,7 +97,7 @@ jobs:
             if node -e "const r=p=>require(p).updatedAt;process.exit(r('../.pp-cache/meta.json')>r('./public/data/meta.json')?0:1)"; then
               cp -r ../.pp-cache/. public/data/
             else
-              for f in dx art.json.gz dev.json.gz dx.json; do [ -e "../.pp-cache/$f" ] && cp -r "../.pp-cache/$f" public/data/ || true; done
+              for f in dx art.json.gz dev.json.gz dx.json charts.json records.json history; do [ -e "../.pp-cache/$f" ] && cp -r "../.pp-cache/$f" public/data/ || true; done
             fi
           fi
       - name: 每日全库采集（仅定时 / 手动触发）
@@ -109,13 +109,21 @@ jobs:
           rm -rf "$RUNNER_TEMP/prev" && cp -r public/data "$RUNNER_TEMP/prev"
           PLAYERS=20000 node collector/build-data.mjs
           # build-data 会重建目录，把上次的详情分桶拷回来做增量
-          for f in dx art.json.gz dev.json.gz dx.json; do [ -e "$RUNNER_TEMP/prev/$f" ] && cp -r "$RUNNER_TEMP/prev/$f" public/data/ || true; done
+          for f in dx art.json.gz dev.json.gz dx.json charts.json records.json history; do [ -e "$RUNNER_TEMP/prev/$f" ] && cp -r "$RUNNER_TEMP/prev/$f" public/data/ || true; done
           node collector/diff.mjs "$RUNNER_TEMP/prev" public/data public/data/changes.json
       - name: 补齐全库详情（增量）
         if: github.event_name != 'pull_request'
         continue-on-error: true
         working-directory: steam-game-database-roadmap
         run: MAX_MINUTES=35 node collector/details-all.mjs public/data
+      - name: 刷新 PlayPulse 商店榜单与历史记录
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        timeout-minutes: 12
+        working-directory: steam-game-database-roadmap
+        run: |
+          node collector/charts.mjs public/data
+          node collector/history.mjs public/data
       - name: Install and build PlayPulse
         working-directory: steam-game-database-roadmap
         run: |

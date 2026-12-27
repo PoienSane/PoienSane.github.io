@@ -3,11 +3,12 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { BumpChart, PALETTE, Spark, TimeChart } from "../components/charts";
 import { Actions, Cover, Delta, Img, Live, More, Panel, Price, Score, Seg, Skel, released } from "../components/ui";
 import { useData, type Game } from "../lib/data";
+import { dbRating, useRecords } from "../lib/extra";
 import { useBoard, useSite, type Ranked } from "../lib/hooks";
 import { ago, cn, go, num, setQuery, today, topBy, useRoute } from "../lib/util";
 
-type Board = "live" | "peak" | "rising" | "week" | "rated" | "reviews" | "fresh" | "year" | "value" | "cn";
-const BOARDS: [Board, string][] = [["live", "实时在线"], ["peak", "区间峰值"], ["rising", "飙升榜"], ["week", "周热玩"], ["fresh", "新品热度"], ["rated", "好评榜"], ["year", "年度佳作"], ["value", "性价比"], ["cn", "中文口碑"], ["reviews", "评测总量"]];
+type Board = "live" | "peak" | "rising" | "week" | "rated" | "db" | "record" | "reviews" | "fresh" | "year" | "value" | "cn";
+const BOARDS: [Board, string][] = [["live", "实时在线"], ["peak", "区间峰值"], ["rising", "飙升榜"], ["week", "周热玩"], ["fresh", "新品热度"], ["rated", "好评榜"], ["db", "综合评分"], ["record", "记录峰值"], ["year", "年度佳作"], ["value", "性价比"], ["cn", "中文口碑"], ["reviews", "评测总量"]];
 const GENRES = [19, 122, 9, 599, 597, 701, 699, 492, 1662, 1667, 1695, 3959, 1663, 113];
 const MEDAL = ["#e8a33d", "#9aa8bb", "#c8804c"];
 /** 每个榜单一句话说明排序依据，避免“凭什么它第一”的疑问 */
@@ -21,6 +22,8 @@ const HINT: Record<Board, string> = {
   year: "近一年发售，口碑优先、热度次之",
   value: "好评率⁴ × 评测量 ÷ 价格，衡量每块钱的快乐",
   cn: "中文评测 1000+，按好评率与样本量排序",
+  db: "SteamDB 公开评分算法：评测越少越向 50% 收缩",
+  record: "本站累积观测到的最高在线人数",
   reviews: "按评测总量排序",
 };
 
@@ -64,6 +67,7 @@ export default function Rank() {
     return () => io.disconnect();
   }, [board, view]);
   const { ranks, at, loading, source } = useBoard(hours);
+  const records = useRecords();
   const site = useSite();
   const live = board === "live" || board === "peak" || board === "rising";
   const byId = useMemo(() => new Map<number, Ranked>(ranks.map((r) => [r.g.id, r])), [ranks]);
@@ -91,6 +95,8 @@ export default function Rank() {
       case "rising": return fromLive(ranks.filter((r) => r.base > 500 && r.series.length > 2).sort((a, b) => b.change - a.change));
       case "week": return data.meta.mostPlayed.map((r) => data.byId.get(r[0])).filter((g): g is Game => !!g && has(g));
       case "rated": return pick((g) => g.count >= 1000, (g) => g.wilson);
+      case "db": return pick((g) => g.count >= 200, (g) => dbRating(g.pct, g.count));
+      case "record": return pick((g) => !!records?.peaks[g.id], (g) => records!.peaks[g.id][0]);
       case "reviews": return pick((g) => g.count > 0, (g) => g.count);
       case "fresh": return pick((g) => released(g) && g.day > t - 90 && g.count >= 20, (g) => g.count * (0.4 + g.wilson));
       case "year": return pick((g) => released(g) && g.day > t - 365 && g.count >= 500, (g) => g.wilson * 10 + Math.log10(g.count));
@@ -98,7 +104,7 @@ export default function Rank() {
       case "cn": return pick((g) => g.cnCount >= 1000, (g) => g.cnPct + Math.log10(g.cnCount));
       default: return fromLive(ranks);
     }
-  }, [board, data.games, ranks, tag]);
+  }, [board, data.games, ranks, tag, records]);
 
   const shown = rows.slice(0, n);
   const flip = useFlip(shown.map((g) => g.id).join());
@@ -107,12 +113,12 @@ export default function Rank() {
   const chart = chartIds.map((id) => byId.get(id)).filter((r): r is Ranked => !!r && r.series.length > 1);
   const max = Math.max(1, ...rows.slice(0, 1).map((g) => byId.get(g.id)?.[board === "peak" ? "peak" : "now"] ?? 0));
   const togglePick = (id: number) => setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id].slice(-10)));
-  const metricLabel = board === "cn" ? "中文好评" : board === "rated" || board === "year" || board === "value" ? "好评率" : board === "reviews" || board === "fresh" ? "评测数" : board === "peak" ? "区间峰值" : board === "rising" ? "涨跌幅" : "当前在线";
+  const metricLabel = board === "db" ? "综合评分" : board === "record" ? "记录峰值" : board === "cn" ? "中文好评" : board === "rated" || board === "year" || board === "value" ? "好评率" : board === "reviews" || board === "fresh" ? "评测数" : board === "peak" ? "区间峰值" : board === "rising" ? "涨跌幅" : "当前在线";
 
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">排行榜</h1>
+        <h1 className="page-title">排行榜</h1>
         <Seg value={board} options={BOARDS} onChange={(b) => { setQuery({ board: b }); setN(50); }} />
         <span className="hidden text-[12.5px] text-faint 2xl:inline">{HINT[board]}</span>
         <span className="ml-auto flex flex-wrap items-center gap-2">
@@ -179,7 +185,9 @@ export default function Rank() {
                   <div className="text-right max-xl:hidden"><Price g={g} /></div>
                   <div className="max-xl:hidden"><Spark data={live ? (r?.series.map((p) => p[1]) ?? []) : (trend ?? [])} width={158} height={32} /></div>
                   <div className="text-right">
-                    {board === "rated" || board === "year" || board === "value" ? <b className="num text-[17px]">{g.pct}%</b>
+                    {board === "db" ? <b className="num text-[17px] text-accent">{dbRating(g.pct, g.count).toFixed(1)}</b>
+                      : board === "record" ? <b className="num text-[17px] text-[var(--gold)]">{num(records?.peaks[g.id]?.[0] ?? 0)}</b>
+                      : board === "rated" || board === "year" || board === "value" ? <b className="num text-[17px]">{g.pct}%</b>
                       : board === "cn" ? <b className="num text-[17px]">{g.cnPct}%</b>
                       : board === "reviews" || board === "fresh" ? <b className="num text-[17px]">{num(g.count)}</b>
                       : board === "rising" ? <Delta v={r?.change ?? 0} />

@@ -111,7 +111,7 @@ export default function Library() {
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">游戏库</h1>
+        <h1 className="page-title">游戏库</h1>
         <span className="text-mute">符合条件 <b className="num text-[18px] text-accent">{num(total)}</b> / {num(data.games.length)} 款</span>
         <input className="input w-44" placeholder="名称内筛选" value={route.q.get("q") ?? ""} onChange={(e) => setQuery({ q: e.target.value })} />
         <span className="ml-auto flex flex-wrap items-center gap-2">
