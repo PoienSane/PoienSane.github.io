@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Check, Database, Download, LayoutGrid, RotateCcw } from "lucide-react";
 import { Kpi, Panel, Seg } from "../components/ui";
 import { dbStatus, forceSync, githubEnabled, sendFeedback, signInEmail, signInGitHub, signOut, syncState, useAsync, useSession, wipeCloud } from "../lib/cloud";
-import { useData } from "../lib/data";
+import { loadAll, retryInit, useData } from "../lib/data";
 import { compare, recent, saved, searches, sets, watchlist } from "../lib/user";
 import { ACCENTS, DEFAULT_SETTINGS, ago, applyPrefs, bytes, downloadFile, num, settings, storageBytes, toast, type Accent, type Density } from "../lib/util";
 
@@ -143,6 +143,12 @@ export default function System() {
           <Kpi label="数据库占用" value={db.data?.db_mb != null ? `${db.data.db_mb} MB` : "—"} />
           <Kpi label="历史起点" value={db.data?.first_sample ? new Date(db.data.first_sample).toLocaleDateString("zh-CN") : "—"} />
         </div>
+        {data.loadError ? (
+          <div className="mt-2 flex flex-wrap items-center gap-2 rounded-lg border border-line bg-raise px-2.5 py-2 text-[12.5px]">
+            <span className="text-down">部分分片没载入（{data.loadError}），已载入 {num(data.games.length)} 款。</span>
+            <button className="btn btn-sm" onClick={() => { void retryInit().then(() => loadAll()); }}>重新加载目录</button>
+          </div>
+        ) : null}
         <div className="mt-2 flex flex-wrap gap-1.5">{db.data?.jobs?.map((j) => <span key={j.job} className="tag"><i className="mr-1.5 h-2 w-2 rounded-full" style={{ background: j.ok ? "var(--up)" : "var(--down)" }} />{j.job} · {ago(Date.parse(j.ran_at) / 1000)}</span>)}</div>
         <p className="mb-0 mt-2 text-[12.5px] leading-relaxed text-faint">
           快捷键：<kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd> 搜索，<kbd>Esc</kbd> 关闭弹层，<kbd>←</kbd>/<kbd>→</kbd> 切换截图。

@@ -148,6 +148,9 @@ export function initData(): Promise<void> {
         const [meta, rows] = await Promise.all([fetchJSON<Meta>(b + "meta.json"), fetchJSON<Row[]>(b + "core.json")]);
         base = b;
         const games = rows.map(toGame);
+        // 重新初始化时把分片进度一起清掉，否则 retryInit 之后只会剩下 core 里的游戏
+        doneShards.clear();
+        allPromise = null;
         set({ meta, games, byId: new Map(games.map((g) => [g.id, g])), status: "ready", loadedShards: 0, loadError: "" });
         void loadArt();
         setTimeout(() => void loadAll(), 30); // 默认加载全库，而不是只给核心子集
