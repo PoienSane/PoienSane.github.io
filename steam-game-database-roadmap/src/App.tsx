@@ -1,9 +1,11 @@
-import { BarChart3, GitCompareArrows, Hash, Heart, Home as HomeIcon, Library as LibIcon, Moon, Percent, Rocket, Search, Settings as SettingsIcon, Sun, Trophy, X } from "lucide-react";
+import { ArrowUp, BarChart3, CalendarDays, Dices, Ellipsis, Flame, GitCompareArrows, Hash, Heart, Home as HomeIcon, Library as LibIcon, Moon, Percent, Rocket, Search, Settings as SettingsIcon, Sun, Trophy, X } from "lucide-react";
 import { Component, useEffect, useMemo, useRef, useState, type ComponentType, type ReactNode } from "react";
 import { Empty, Img, Price, Score, Skel } from "./components/ui";
 import { initData, retryInit, search, useData } from "./lib/data";
 import { compare, rememberSearch, searches, seenNotes, toggleCompare, watchlist } from "./lib/user";
 import { applyPrefs, cn, go, notifySupported, num, settings, toast, toasts, useDebounced, useRoute, yuan } from "./lib/util";
+import Calendar from "./pages/Calendar";
+import Charts from "./pages/Charts";
 import Compare from "./pages/Compare";
 import Deals from "./pages/Deals";
 import Detail from "./pages/Detail";
@@ -11,21 +13,72 @@ import Home from "./pages/Home";
 import Insights from "./pages/Insights";
 import Library from "./pages/Library";
 import Radar from "./pages/Radar";
-import { useNewGames } from "./lib/hooks";
+import { useCatalogDelta, useNewGames } from "./lib/hooks";
 import Rank from "./pages/Rank";
 import Shelf from "./pages/Shelf";
 import System from "./pages/System";
 
 const PAGES: Record<string, ComponentType> = {
-  "": Home, rank: Rank, library: Library, deals: Deals, insights: Insights, new: Radar, pulse: Radar, game: Detail, compare: Compare,
+  "": Home, rank: Rank, charts: Charts, calendar: Calendar, library: Library, deals: Deals, insights: Insights, new: Radar, pulse: Radar, game: Detail, compare: Compare,
   shelf: Shelf, settings: System,
   // 兼容旧版链接
   discover: Library, search: Library, tags: Insights, me: Shelf, fav: Shelf, status: System, setup: System, help: System,
 };
 const NAV = [
-  ["", "首页", HomeIcon], ["rank", "排行榜", Trophy], ["new", "新游雷达", Rocket], ["deals", "特惠", Percent],
+  ["", "首页", HomeIcon], ["rank", "排行榜", Trophy], ["charts", "热销榜", Flame], ["new", "新游雷达", Rocket], ["calendar", "发售日历", CalendarDays], ["deals", "特惠", Percent],
   ["library", "游戏库", LibIcon], ["insights", "数据洞察", BarChart3], ["shelf", "我的", Heart],
 ] as const;
+/** 手机底栏放不下全部入口：常用四个直接放，其余收进“更多” */
+const DOCK = ["", "rank", "charts", "deals"];
+
+function MobileNav({ current }: { current: string }) {
+  const [open, setOpen] = useState(false);
+  useEffect(() => setOpen(false), [current]);
+  const item = (p: string, label: string, Icon: typeof HomeIcon) => (
+    <a key={p} href={`#/${p}`} aria-current={current === p ? "page" : undefined} onClick={() => setOpen(false)}
+      className={cn("relative flex flex-col items-center gap-0.5 py-1.5 text-[11px]", current === p ? "text-accent" : "text-faint")}>
+      {current === p && <i className="absolute inset-x-4 top-0 h-[2px] rounded-full bg-accent" />}
+      <Icon size={19} strokeWidth={current === p ? 2.4 : 1.9} />{label}
+    </a>
+  );
+  const more = !DOCK.includes(current);
+  return (
+    <div className="xl:hidden">
+      {open && <button aria-label="关闭菜单" className="fixed inset-0 z-40 border-0 bg-black/50" onClick={() => setOpen(false)} />}
+      {open && (
+        <div className="fade panel fixed inset-x-2 bottom-[62px] z-50 grid grid-cols-3 gap-1 p-2 shadow-2xl">
+          {NAV.filter((n) => !DOCK.includes(n[0])).map(([p, label, Icon]) => item(p, label, Icon))}
+          {item("settings", "设置", SettingsIcon)}
+        </div>
+      )}
+      <nav className="fixed inset-x-0 bottom-0 bg-panel/[.97] backdrop-blur z-50 grid grid-cols-5 border-t border-line pb-[env(safe-area-inset-bottom)]">
+        {NAV.filter((n) => DOCK.includes(n[0])).map(([p, label, Icon]) => item(p, label, Icon))}
+        <button onClick={() => setOpen((o) => !o)} aria-expanded={open} className={cn("flex flex-col items-center gap-0.5 border-0 bg-transparent py-1.5 text-[11px]", open || more ? "text-accent" : "text-faint")}>
+          <Ellipsis size={19} />更多
+        </button>
+      </nav>
+    </div>
+  );
+}
+
+function ToTop() {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const on = () => setShow((window.scrollY || 0) > 900);
+    on();
+    addEventListener("scroll", on, { passive: true });
+    return () => removeEventListener("scroll", on);
+  }, []);
+  if (!show) return null;
+  return <button className="btn fade fixed bottom-[72px] right-3 z-30 !h-10 !w-10 !rounded-full !p-0 shadow-xl xl:bottom-5 xl:right-5" aria-label="回到顶部" onClick={() => scrollTo({ top: 0, behavior: "smooth" })}><ArrowUp size={17} /></button>;
+}
+
+/** 随机挑一款口碑过硬的游戏，逛累了换换口味 */
+function lucky(games: { id: number; pct: number; count: number }[]) {
+  const pool = games.filter((g) => g.pct >= 90 && g.count >= 500);
+  if (pool.length) go(`/game/${pool[Math.floor(Math.random() * pool.length)].id}`);
+  else toast("游戏库还在加载，稍等一下");
+}
 
 class Boundary extends Component<{ children: ReactNode }, { err: string }> {
   state = { err: "" };
@@ -67,7 +120,7 @@ function SearchBox() {
   return (
     <div className="relative min-w-0 flex-1 lg:max-w-[460px]">
       <Search size={16} className="pointer-events-none absolute left-2.5 top-[9px] text-faint" />
-      <input ref={input} className="input w-full !pl-8 !pr-16" value={q} placeholder={`搜索 ${data.meta.total ? num(data.meta.total) : ""} 款游戏 · 名称 / 拼音 / AppID`}
+      <input ref={input} className="input w-full !pl-8 !pr-16" value={q} placeholder={typeof matchMedia === "function" && matchMedia("(max-width: 639px)").matches ? "搜索游戏 / AppID" : `搜索 ${data.meta.total ? num(data.meta.total) : ""} 款游戏 · 名称 / 拼音 / AppID`}
         aria-label="搜索游戏" role="combobox" aria-expanded={open} aria-autocomplete="list"
         onFocus={() => setOpen(true)} onBlur={() => setTimeout(() => setOpen(false), 160)}
         onChange={(e) => { setQ(e.target.value); setSel(0); setOpen(true); }}
@@ -162,6 +215,7 @@ export default function App() {
   const key = route.parts[0] ?? "";
   useEffect(() => { void initData(); }, []);
   useNewGames();
+  useCatalogDelta();
   useEffect(() => {
     const mq = matchMedia("(prefers-color-scheme: light)");
     const apply = () => applyPrefs(prefs);
@@ -229,23 +283,23 @@ export default function App() {
 
   return (
     <div className="min-h-screen pb-16 xl:pb-4">
-      <header className="sticky top-0 z-40 border-b border-line bg-panel/95 backdrop-blur">
-        <div className="mx-auto flex h-13 max-w-[1680px] items-center gap-3 px-3 py-2">
-          <a href="#/" className="flex shrink-0 items-center gap-1.5 text-[18px] font-extrabold tracking-tight">
-            <span className="grid h-7 w-7 place-items-center rounded-md bg-accent text-[var(--accent-ink)]">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M2 13h4l3-8 5 14 3-9 2 3h3" /></svg>
+      <header className="glass sticky top-0 z-40 border-b border-line">
+        <div className="mx-auto flex h-13 max-w-[1680px] items-center gap-2 px-3 py-2 sm:gap-3">
+          <a href="#/" aria-label="PlayPulse 首页" className="flex shrink-0 items-center gap-2 text-[17.5px] font-extrabold tracking-tight">
+            <span className="grid h-7 w-7 place-items-center rounded-lg text-white shadow-lg" style={{ background: "linear-gradient(140deg, var(--accent), color-mix(in srgb, var(--accent) 45%, #7c3aed))" }}>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round"><path d="M2 13h4l3-8 5 14 3-9 2 3h3" /></svg>
             </span>
             <span className="max-sm:hidden">PlayPulse</span>
           </a>
-          <nav className="hidden items-center xl:flex">
+          <nav className="hidden items-center gap-0.5 xl:flex">
             {NAV.map(([p, label]) => (
-              <a key={p} href={`#/${p}`} aria-current={key === p ? "page" : undefined}
-                className={cn("rounded-lg px-2.5 py-1.5 text-[14.5px] transition-colors", key === p ? "bg-accent/12 font-semibold text-accent" : "text-mute hover:bg-raise hover:text-fg")}>
-                {label}{p === "shelf" && watch.length > 0 && <span className="num ml-1 text-[12px] text-accent">{watch.length}</span>}
+              <a key={p} href={`#/${p}`} aria-current={key === p ? "page" : undefined} className="nav-link max-2xl:!px-2">
+                {label}{p === "shelf" && watch.length > 0 && <span className="num ml-1 rounded-full bg-accent/20 px-1.5 text-[11px] font-bold text-accent">{watch.length}</span>}
               </a>
             ))}
           </nav>
           <div className="ml-auto flex min-w-0 flex-1 justify-end"><SearchBox /></div>
+          <button className="btn !px-2 max-sm:hidden" aria-label="随机一款好游戏" title="随机一款好游戏" onClick={() => lucky(data.games)}><Dices size={16} /></button>
           <button className="btn !px-2" aria-label="切换深浅色" onClick={() => settings.set((s) => ({ ...s, theme: document.documentElement.dataset.theme === "light" ? "dark" : "light" }))}>
             {prefs.theme === "light" ? <Moon size={16} /> : <Sun size={16} />}
           </button>
@@ -279,15 +333,8 @@ export default function App() {
       </main>
 
       <CompareTray />
-      <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-7 border-t border-line bg-panel xl:hidden">
-        {NAV.map(([p, label, Icon]) => (
-          <a key={p} href={`#/${p}`} aria-current={key === p ? "page" : undefined}
-            className={cn("relative flex flex-col items-center gap-0.5 py-1.5 text-[11px]", key === p ? "text-accent" : "text-faint")}>
-            {key === p && <i className="absolute inset-x-3 top-0 h-[2px] rounded-full bg-accent" />}
-            <Icon size={18} strokeWidth={key === p ? 2.4 : 1.9} />{label}
-          </a>
-        ))}
-      </nav>
+      <ToTop />
+      <MobileNav current={key} />
       <div className="fixed right-3 top-16 z-[80] space-y-2" role="status">
         {notes.map((t) => (
           <div key={t.id} className="fade panel flex items-center gap-3 px-3 py-2 shadow-2xl" style={{ borderColor: t.kind === "bad" ? "var(--down)" : t.kind === "warn" ? "var(--warn)" : "var(--up)", boxShadow: "var(--shadow-pop)" }}>

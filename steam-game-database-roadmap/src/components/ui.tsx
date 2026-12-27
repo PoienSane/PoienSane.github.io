@@ -1,7 +1,8 @@
 import { ChevronLeft, ChevronRight, GitCompareArrows, Heart } from "lucide-react";
-import { useEffect, useMemo, useRef, useState, type MouseEventHandler, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEventHandler, type ReactNode } from "react";
 import { F, art, imageChain, isAdult, isNew, loadInfo, shotChain, useData, type Game, type Info } from "../lib/data";
 import { compare, toggleCompare, toggleWatch, watchlist } from "../lib/user";
+import { atRecordLow, useRecords } from "../lib/extra";
 import { cn, countdown, dateOfDay, go, num, settings, today, yuan } from "../lib/util";
 
 export const toneOf = (p: number) => (p < 0 ? "var(--faint)" : p >= 80 ? "var(--up)" : p >= 70 ? "#b9cc4d" : p >= 40 ? "var(--warn)" : "var(--down)");
@@ -122,6 +123,7 @@ export function Card({ g, desc, note, rank }: { g: Game; desc?: boolean; note?: 
   const h = useHover(g);
   const data = useData();
   const [ref, text] = useDesc(g.id, !!desc);
+  const records = useRecords();
   return (
     <a ref={ref} href={`#/game/${g.id}`} className="card group" {...h.handlers}>
       <div className="relative aspect-[616/353] overflow-hidden bg-raise">
@@ -129,6 +131,7 @@ export function Card({ g, desc, note, rank }: { g: Game; desc?: boolean; note?: 
         {h.shot && <Shot src={h.shot} alt="" className="absolute inset-0 h-full w-full object-cover" />}
         {h.n > 1 && <div className="absolute inset-x-2 bottom-1 flex gap-1">{Array.from({ length: h.n }, (_, k) => <i key={k} className="h-[3px] flex-1 rounded-full" style={{ background: k === h.i ? "#fff" : "#ffffff55" }} />)}</div>}
         {rank != null && <span className="num absolute left-0 top-0 rounded-br-md bg-black/80 px-2 text-[13px] font-bold text-white">{rank}</span>}
+        {atRecordLow(g, records) && <span className="badge-low absolute bottom-1.5 left-1.5 shadow">史低</span>}
         <div className="absolute right-1 top-1 flex gap-1">
           {isNew(g, 21) && <span className="rounded-[3px] bg-accent px-1 text-[12px] font-bold text-[var(--accent-ink)]">新</span>}
           {isAdult(g) && <span className="rounded-[3px] bg-[#c0392b] px-1 text-[11.5px] font-bold text-white" title="Steam 标记为成人内容">18+</span>}
@@ -168,10 +171,10 @@ export function Line({ g, rank, right, sub }: { g: Game; rank?: number; right?: 
 
 export function Panel({ title, extra, children, className, id }: { title?: ReactNode; extra?: ReactNode; children: ReactNode; className?: string; id?: string }) {
   return (
-    <section id={id} className={cn("panel flex scroll-mt-28 flex-col p-2.5", className)}>
+    <section id={id} className={cn("panel flex scroll-mt-28 flex-col p-3", className)}>
       {(title || extra) && (
-        <header className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="m-0 text-[14.5px] font-bold">{title}</h2>
+        <header className="mb-2 flex min-h-[26px] flex-wrap items-center justify-between gap-2">
+          <h2 className="panel-title">{title}</h2>
           <div className="flex flex-wrap items-center gap-1.5 text-[12.5px] text-mute">{extra}</div>
         </header>
       )}
@@ -202,13 +205,13 @@ export function Seg<T extends string | number>({ value, options, onChange }: { v
 
 export function Kpi({ label, value, sub, color, chart }: { label: ReactNode; value: ReactNode; sub?: ReactNode; color?: string; chart?: ReactNode }) {
   return (
-    <div className="panel flex min-w-0 items-end gap-2 px-2.5 py-1.5">
+    <div className="panel kpi flex min-w-0 items-start gap-2 px-3 py-2" style={color ? ({ "--kpi": color } as CSSProperties) : undefined}>
       <div className="min-w-0 flex-1">
         <div className="truncate text-[12.5px] text-mute">{label}</div>
-        <div className="num truncate text-[20px] font-bold leading-tight" style={{ color }}>{value}</div>
+        <div className="num truncate text-[21px] font-bold leading-[1.35]" style={{ color }}>{value}</div>
         {sub && <div className="truncate text-[12.5px] text-faint">{sub}</div>}
       </div>
-      {chart && <div className="shrink-0 max-2xl:hidden">{chart}</div>}
+      {chart && <div className="shrink-0 self-center max-2xl:hidden">{chart}</div>}
     </div>
   );
 }

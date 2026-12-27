@@ -323,6 +323,19 @@ export const LANG_NAMES = [
   "希腊语", "阿拉伯语", "乌克兰语", "西班牙语（拉美）", "越南语", "印尼语",
 ];
 
+/** 依次尝试各数据源读取一个附加文件；都没有时返回 null（功能降级而不是报错） */
+export async function loadExtra<T>(file: string): Promise<T | null> {
+  await initData();
+  for (const b of [...new Set([base, ...BASES])]) {
+    try {
+      return file.endsWith(".gz") ? await fetchGz<T>(b + file) : await fetchJSON<T>(b + file, { timeout: 15000 });
+    } catch {
+      /* 下一个 */
+    }
+  }
+  return null;
+}
+
 // ---------- 爬取增量 ----------
 export interface ChangeItem {
   i: number;
@@ -574,6 +587,24 @@ export function warmSearchIndex() {
 export interface NewRow {
   appid: number; name: string; release: number; soon: boolean; price: number; original: number; discount: number;
   header: string; pct: number; total: number; tags: number[]; flags: number; first_seen: string;
+}
+export function mergeDelta(rows: Row[]) {
+  const add: Game[] = [];
+  let changed = false;
+  for (const r of rows) {
+    const next = toGame(r);
+    const old = state.byId.get(next.id);
+    if (!old) { state.byId.set(next.id, next); add.push(next); continue; }
+    if (old.price === next.price && old.discount === next.discount && old.count >= next.count) continue;
+    Object.assign(old, {
+      price: next.price, original: next.original, discount: next.discount, discountEnd: next.discountEnd, flags: next.flags,
+      pct: next.pct >= 0 ? next.pct : old.pct, count: Math.max(old.count, next.count),
+    });
+    old.wilson = wilson(old.pct, old.count);
+    old.value = valueScore(old.wilson, old.price, old.discount);
+    changed = true;
+  }
+  if (add.length || changed) set({ games: state.games.concat(add.filter(visible)) });
 }
 export function mergeNew(rows: NewRow[]) {
   const add: Game[] = [];

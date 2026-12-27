@@ -200,7 +200,7 @@ export async function appHistory(appid: number) {
     quiet(sb().rpc("pp_weekhour", { p_appid: appid })),
   ]);
   return {
-    players: (raw.data ?? []).map((r) => [sec(r.ts), r.players] as [number, number]).reverse(),
+    players: despike((raw.data ?? []).map((r) => [sec(r.ts), r.players] as [number, number]).reverse()),
     daily: (daily.data ?? []).map((r) => [sec(r.day), r.avg_players, r.peak] as [number, number, number]).reverse(),
     price: (price.data ?? []).map((r) => [sec(r.ts), r.price, r.discount] as [number, number, number]),
     review: (review.data ?? []).map((r) => [sec(r.day), r.pct, r.total, r.cn_pct] as [number, number, number, number]).reverse(),
@@ -433,14 +433,53 @@ export async function githubEnabled() {
 
 // ---------- 05 号 SQL：榜单聚合与新游雷达（未执行 SQL 时自动回退到旧查询） ----------
 export interface BoardRow { id: number; now: number; peak: number; series: [number, number][] }
+/**
+ * 去掉孤立的异常采样：某个点相对前后两侧同时偏离超过三成，多半是采集瞬间 Steam 返回了残缺值。
+ * 末尾点只有一侧邻居，用更严的阈值；小体量（<2000）本来就波动大，不处理。
+ */
+export function despike(series: [number, number][]) {
+  if (series.length < 3) return series;
+  const out: [number, number][] = [series[0]];
+  for (let i = 1; i < series.length; i++) {
+    const prev = out[out.length - 1][1];
+    const v = series[i][1];
+    const next = series[i + 1]?.[1];
+    const big = prev > 2000;
+    const lone = next != null && ((v < prev * 0.7 && v < next * 0.7) || (v > prev * 1.5 && v > next * 1.5));
+    const tail = next == null && v < prev * 0.6;
+    if (!(big && (lone || tail))) out.push(series[i]);
+  }
+  return out;
+}
+
 export async function board(hours: number, limit = 150): Promise<{ rows: BoardRow[]; at: number; source: "rpc" | "raw" }> {
   const { data, error } = await sb().rpc("pp_board", { p_hours: hours, p_limit: limit });
   if (!error && data?.rows?.length) {
-    const rows = (data.rows as [number, number, number, [number, number][]][]).map(([id, now, peak, series]) => ({ id, now, peak, series }));
+    const rows = (data.rows as [number, number, number, [number, number][]][]).map(([id, now, peak, series]) => ({ id, now, peak, series: despike(series) }));
     return { rows, at: data.at as number, source: "rpc" };
   }
   const m = await movers(Math.min(hours, 72));
-  return { rows: m.list.map((x) => ({ id: x.id, now: x.now, peak: x.peak, series: x.series })).sort((a, b) => b.now - a.now), at: m.to, source: "raw" };
+  return { rows: m.list.map((x) => ({ id: x.id, now: x.now, peak: x.peak, series: despike(x.series) })).sort((a, b) => b.now - a.now), at: m.to, source: "raw" };
+}
+
+// ---------- 06 号 SQL：全库持续爬取（未执行时返回 null，页面自行降级） ----------
+export interface EventRow { id: number; ts: string; kind: "new" | "drop" | "released"; appid: number; name: string; header: string; old_value: number | null; new_value: number | null }
+export async function events(): Promise<EventRow[] | null> {
+  try {
+    const { data, error } = await sb().from("pp_events").select("*").order("ts", { ascending: false }).limit(150);
+    return error ? null : (data as EventRow[]);
+  } catch {
+    return null;
+  }
+}
+/** 静态快照之后新增或调价的游戏，行格式与 core.json 一致 */
+export async function delta(since: number): Promise<(string | number | number[])[][]> {
+  try {
+    const { data, error } = await sb().rpc("pp_delta", { p_since: since, p_limit: 8000 });
+    return error || !Array.isArray(data) ? [] : data;
+  } catch {
+    return [];
+  }
 }
 
 export async function newGames() {

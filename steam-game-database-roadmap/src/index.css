@@ -15,13 +15,15 @@
 
 :root {
   color-scheme: dark;
-  --bg: #0b0f15;
-  --panel: #121822;
-  --raise: #1a2230;
-  --line: #223044;
-  --fg: #e9eef6;
-  --mute: #a3b0c3;
-  --faint: #6e7d94;
+  --bg: #0a0e14;
+  --panel: #111722;
+  --raise: #19212f;
+  --line: #212c3e;
+  --fg: #e8edf5;
+  --mute: #a5b1c4;
+  --faint: #707e95;
+  --gold: #f0c15a;
+  --font: "Inter Variable", "Inter PP", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans SC", "Noto Sans CJK SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
   --accent: #4ea1ff;
   --accent-ink: #04101f;
   --up: #49d17d;
@@ -46,7 +48,8 @@
   --line: #d9e0ea;
   --fg: #11161f;
   --mute: #485363;
-  --faint: #748197;
+  --faint: #6b7890;
+  --gold: #a87400;
   --accent: #1668d6;
   --accent-ink: #ffffff;
   --up: #0f7a45;
@@ -81,12 +84,15 @@ body {
     radial-gradient(1200px 600px at 50% -12%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 70%),
     var(--bg);
   color: var(--fg);
-  font: 14px/1.45 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  font: 14px/1.5 var(--font);
+  font-feature-settings: "cv05", "cv11";
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3 { letter-spacing: .005em; }
+svg text { font-family: var(--font); font-variant-numeric: tabular-nums; }
 button { cursor: pointer; }
 button:disabled { opacity: .45; cursor: default; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
@@ -101,8 +107,8 @@ kbd { display: inline-block; min-width: 18px; padding: 0 5px; border: 1px solid 
 }
 
 @layer components {
-  .num { font-family: "Bahnschrift", "DIN Alternate", "Roboto Condensed", -apple-system, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
-  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; box-shadow: var(--shadow); }
+  .num { font-variant-numeric: tabular-nums; letter-spacing: -0.005em; }
+  .panel { background: linear-gradient(180deg, color-mix(in srgb, var(--fg) 2.2%, var(--panel)), var(--panel) 64px); border: 1px solid var(--line); border-radius: 12px; min-width: 0; box-shadow: var(--shadow); }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 32px; padding: 0 11px; border-radius: 7px; background: var(--raise); border: 1px solid var(--line); font-size: 13.5px; white-space: nowrap; transition: border-color .12s, background .12s, transform .06s, box-shadow .12s; }
   .btn:hover:not(:disabled) { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: color-mix(in srgb, var(--accent) 6%, var(--raise)); }
   .btn:active:not(:disabled) { transform: translateY(1px); }
@@ -118,7 +124,7 @@ kbd { display: inline-block; min-width: 18px; padding: 0 5px; border: 1px solid 
   .row { border-radius: 7px; transition: background .12s, transform .12s; }
   .row:hover { background: var(--raise); }
   .skel { background: linear-gradient(90deg, var(--panel), var(--raise), var(--panel)); background-size: 200% 100%; animation: skel 1.2s linear infinite; border-radius: 10px; }
-  .card { display: flex; flex-direction: column; min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); transition: border-color .15s, transform .15s, box-shadow .15s; }
+  .card { display: flex; flex-direction: column; min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: border-color .15s, transform .15s, box-shadow .15s; }
   .card:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); transform: translateY(-2px); box-shadow: var(--shadow-pop); }
   .card img { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
   .card:hover img { transform: scale(1.045); }
@@ -166,3 +172,33 @@ kbd { display: inline-block; min-width: 18px; padding: 0 5px; border: 1px solid 
 @media (min-width: 1024px) { .fullbleed { margin-inline: 0; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto !important; } }
 :root[data-motion="off"] * { animation: none !important; transition: none !important; }
+
+/* ---------- 3.0 视觉层 ---------- */
+/* 拉丁与数字统一用 Inter；中文走各系统最好的黑体 */
+@font-face { font-family: "Inter PP"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/files/inter-latin-wght-normal.woff2") format("woff2"); }
+
+@layer components {
+  .panel-title { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14.5px; font-weight: 700; line-height: 1.35; }
+  .panel-title::before { content: ""; width: 3px; height: 13px; border-radius: 3px; background: var(--accent); flex-shrink: 0; }
+  .page-title { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25; letter-spacing: .01em; }
+  .kpi { position: relative; overflow: hidden; }
+  .kpi::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 2px; background: var(--kpi, transparent); opacity: .8; }
+  .glass { background: color-mix(in srgb, var(--panel) 82%, transparent); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); }
+  .nav-link { position: relative; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: var(--mute); white-space: nowrap; transition: color .15s, background .15s; }
+  .nav-link:hover { color: var(--fg); background: var(--raise); }
+  .nav-link[aria-current="page"] { color: var(--fg); font-weight: 600; background: color-mix(in srgb, var(--accent) 14%, transparent); }
+  .nav-link[aria-current="page"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -11px; height: 2px; border-radius: 2px; background: var(--accent); }
+  .badge-low { display: inline-flex; align-items: center; gap: 3px; border-radius: 4px; padding: 0 5px; font-size: 11.5px; font-weight: 700; line-height: 18px; color: #1a1200; background: var(--gold); white-space: nowrap; }
+  :root[data-theme="light"] .badge-low { color: #fff; }
+  .hoverlift { transition: transform .16s, border-color .16s, box-shadow .16s; }
+  .hoverlift:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); box-shadow: var(--shadow-pop); }
+}
+@keyframes pop { from { opacity: 0; transform: scale(.6); } }
+.pop { animation: pop .45s cubic-bezier(.2,.8,.2,1) both; transform-box: fill-box; transform-origin: center; }
+:root[data-motion="off"] * { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .001ms !important; transition-duration: .001ms !important; } }
+
+/* 压在封面图上的内容：无论深浅主题都按深色底配色，避免浅色下文字与按钮看不见 */
+.on-image { --fg: #fff; --mute: #d3dae6; --faint: #a9b4c6; --up: #5be390; --down: #ff8a8a; --warn: #ffc857; --raise: rgb(255 255 255 / .14); --line: rgb(255 255 255 / .22); --accent: #7cbcff; }
+.on-image .btn { background: rgb(12 16 24 / .6); border-color: rgb(255 255 255 / .22); color: #fff; }
+.on-image .btn-on { border-color: var(--accent); color: var(--accent); }

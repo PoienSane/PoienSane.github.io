@@ -63,7 +63,7 @@ export default function Compare() {
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">对比</h1>
+        <h1 className="page-title">对比</h1>
         <div className="relative">
           <input className="input w-64" placeholder="添加游戏…" value={q} onChange={(e) => setQ(e.target.value)} />
           {hits.length > 0 && <div className="panel absolute left-0 top-10 z-30 w-80 p-1 shadow-2xl">{hits.map((g) => <button key={g.id} className="row flex w-full items-center gap-2 border-0 bg-transparent p-1 text-left" onClick={() => add(g.id)}><Img g={g} className="h-9 w-20 rounded" /><span className="truncate">{g.name}</span></button>)}</div>}

@@ -11,7 +11,7 @@ import "./index.css";
  * 只要宿主把请求回落到 index.html，这里就能把它翻译成正确的 hash 路由，
  * 用 replace 记录，避免在浏览器历史里多出一条。
  */
-const ROUTES = "game|search|rank|deals|library|pulse|compare|shelf|insights|tags|discover|status|settings|help|me|setup|fav";
+const ROUTES = "game|search|rank|charts|calendar|new|deals|library|pulse|compare|shelf|insights|tags|discover|status|settings|help|me|setup|fav";
 function normalizeEntry() {
   if (location.hash) return;
   const match = new RegExp(`/(${ROUTES})(?:/([^/?#]*))?/?$`).exec(location.pathname.replace(/index\.html$/, ""));

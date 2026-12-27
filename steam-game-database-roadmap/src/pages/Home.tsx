@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { PALETTE, Spark, TimeChart } from "../components/charts";
 import { Actions, Card, Delta, Grid, Head, Img, Kpi, Line, Live, Panel, Price, Rail, Score, Seg, Shot, Skel, released, releaseText } from "../components/ui";
 import { useAsync } from "../lib/cloud";
+import { loadCharts } from "../lib/extra";
 import { F, loadChanges, loadInfo, useData, type ChangeKind, type Game, type Info } from "../lib/data";
 import { useBoard, useSite, type Ranked } from "../lib/hooks";
 import { recent, watchlist } from "../lib/user";
@@ -32,7 +33,7 @@ function Spotlight({ list }: { list: Ranked[] }) {
   const picture = shot >= 0 && info?.shots[shot] ? info.shots[shot] : "";
   return (
     <div className="panel flex min-w-0 flex-col overflow-hidden" onMouseEnter={() => setPaused(true)} onMouseLeave={() => { setPaused(false); setShot(-1); }}>
-      <a href={`#/game/${g.id}`} className="relative block min-h-[260px] flex-1 overflow-hidden bg-black text-white sm:min-h-[340px]">
+      <a href={`#/game/${g.id}`} className="on-image relative block min-h-[260px] flex-1 overflow-hidden bg-black text-white sm:min-h-[340px]">
         <div key={g.id} className="fade absolute inset-0">
           {picture ? <Shot src={picture} alt="" small={false} eager className="h-full w-full object-cover" /> : <Img g={g} kind="hero" preferred={info?.hero || undefined} eager className="kenburns h-full w-full" />}
         </div>
@@ -123,6 +124,9 @@ export default function Home() {
   }, [data.games]);
 
   const changes = useAsync("changes", loadChanges);
+  const charts = useAsync("charts", loadCharts);
+  const sellers = (charts.data?.cn?.rows ?? []).slice(0, 12);
+  const wishes = (charts.data?.wishlist ?? []).map(([id]) => data.byId.get(id)).filter((x): x is Game => !!x).slice(0, 12);
   const ch = changes.data;
   const KINDS: [ChangeKind, string][] = [["saleStart", "开始打折"], ["priceDown", "降价"], ["released", "新发售"], ["reviewsUp", "评测猛增"], ["playersUp", "人气上升"]];
   const inc = useMemo(() => KINDS.map(([k, label]) => ({ k, label, n: ch?.counts[k] ?? 0 })).filter((x) => x.n > 0), [ch]);
@@ -178,6 +182,25 @@ export default function Home() {
           {!movers.length && <div className="grid flex-1 place-items-center text-faint">{loading ? "读取中…" : "采样满一段时间后显示"}</div>}
         </Panel>
       </div>
+
+      {sellers.length > 0 && (
+        <>
+          <Head title="本周热销 · 国区" more="/charts" />
+          <Rail min={216}>
+            {sellers.map(([id, rank, last, weeks, name]) => {
+              const g = data.byId.get(id);
+              if (!g) return <a key={id} href={`#/game/${id}`} className="card justify-center p-3 text-center text-mute">#{rank} {name}</a>;
+              return <Card key={id} g={g} rank={rank} note={!last ? (weeks > 1 ? "本周回榜" : "本周新上榜") : last === rank ? `连续 ${weeks} 周 · 名次持平` : `较上周 ${last > rank ? "▲" : "▼"}${Math.abs(last - rank)} · 连续 ${weeks} 周`} />;
+            })}
+          </Rail>
+        </>
+      )}
+      {wishes.length > 0 && (
+        <>
+          <Head title="万众期待" more="/charts?tab=wishlist" />
+          <Rail min={216}>{wishes.map((g, i) => <Card key={g.id} g={g} rank={i + 1} note={releaseText(g)} />)}</Rail>
+        </>
+      )}
 
       <Head title="新游雷达" more="/new">
         <Seg value={newTab} onChange={setNewTab} options={[["new", "近期热门新作"], ["soon", "即将发售"], ["gem", "冷门佳作"]]} />

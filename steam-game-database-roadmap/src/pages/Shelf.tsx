@@ -45,7 +45,7 @@ export default function Shelf() {
   return (
     <>
       <div className="flex flex-wrap items-center gap-2">
-        <h1 className="m-0 text-[20px] font-extrabold">我的收藏</h1>
+        <h1 className="page-title">我的收藏</h1>
         <a className="text-[13px] text-mute hover:text-accent" href="#/settings">{session ? `已同步：${session.user.email ?? "已登录"}` : "数据保存在本机 · 登录可云同步 →"}</a>
         <span className="ml-auto flex items-center gap-1.5">
           {list.length > 0 && <Notify />}

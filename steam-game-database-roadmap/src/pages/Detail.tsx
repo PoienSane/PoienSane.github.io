@@ -3,6 +3,8 @@ import { useEffect, useMemo, useState } from "react";
 import { Columns, Donut, Heat, PALETTE, PeerScatter, TimeChart, type Pt } from "../components/charts";
 import { Actions, Card, Countdown, Empty, Img, Kpi, Live, Panel, Price, Seg, Shot, Skel, toneName, toneOf, released, releaseText } from "../components/ui";
 import { appHistory, live, steamApp, useAsync } from "../lib/cloud";
+import RecordPanel from "../components/RecordPanel";
+import { atRecordLow, dbRating, useRecords } from "../lib/extra";
 import {
   DECK, F, LANG_NAMES, completeHist, deckOf, isAdult, loadAll, loadDevs, loadInfo, loadStaticDetail, tagFrequency, useData, yearOf, type Game, type Info,
 } from "../lib/data";
@@ -229,7 +231,7 @@ function Regions({ id }: { id: number }) {
   );
 }
 
-const SECTIONS = [["overview", "总览"], ["similar", "相似游戏"], ["players", "在线人数"], ["reviews", "评测分析"], ["price", "价格"], ["ach", "成就"], ["support", "语言支持"], ["news", "更新动态"]] as const;
+const SECTIONS = [["overview", "总览"], ["similar", "相似游戏"], ["players", "在线人数"], ["records", "历史记录"], ["reviews", "评测分析"], ["price", "价格"], ["ach", "成就"], ["support", "语言支持"], ["news", "更新动态"]] as const;
 
 function useDailyDetail(id: number) {
   const hist = useAsync(`hist-${id}`, () => appHistory(id));
@@ -278,6 +280,7 @@ const Fact = ({ k, children }: { k: string; children: React.ReactNode }) => (
 );
 
 function Body({ g }: { g: Game }) {
+  const records = useRecords();
   const data = useData();
   const info = useAsync(`info-${g.id}`, () => getInfo(g.id));
   const extra = useAsync(`extra-${g.id}`, () => getExtra(g.id));
@@ -358,10 +361,13 @@ function Body({ g }: { g: Game }) {
         </span>
       </div>
 
-      <div id="overview" className="grid scroll-mt-28 grid-cols-1 gap-2.5 lg:grid-cols-[minmax(0,1.55fr)_minmax(320px,1fr)]">
-        <div className="panel p-1.5">{info.loading ? <Skel h={460} /> : d?.shots.length ? <Theatre shots={d.shots} name={g.name} /> : <Img g={g} kind="hero" className="aspect-video w-full rounded-md" />}</div>
+      <div id="overview" className="grid scroll-mt-28 grid-cols-1 items-start gap-2.5 lg:grid-cols-[minmax(0,1.6fr)_minmax(320px,1fr)]">
+        <div className="panel min-w-0 p-1.5">
+          {info.loading ? <Skel h={460} /> : d?.shots.length ? <Theatre shots={d.shots} name={g.name} /> : <Img g={g} kind="hero" className="aspect-video w-full rounded-md" />}
+          <div className="flex flex-wrap gap-1 px-1 pb-0.5 pt-2">{tagIds.slice(0, 16).map((t) => tagName(t) && <a key={t} href={`#/library?tags=${t}`} className="tag">{tagName(t)}</a>)}</div>
+        </div>
         <aside className="panel flex flex-col overflow-hidden">
-          <Img g={g} kind="hero" preferred={d?.hero || undefined} eager className="aspect-[616/300] w-full" />
+          <Img g={g} eager className="aspect-[616/353] w-full" />
           <div className="flex flex-1 flex-col gap-2 p-2.5">
             <p className="m-0 text-[13.5px] leading-relaxed text-mute">{info.loading ? "正在读取简介…" : d?.desc || "这款游戏没有提供简介。"}</p>
             <div>
@@ -371,9 +377,8 @@ function Body({ g }: { g: Game }) {
               <Fact k="中文">{g.flags & F.cnAudio ? "界面 / 字幕 + 配音" : g.flags & F.cnUI ? "界面 / 字幕" : "不支持"}</Fact>
               <Fact k="Deck">{DECK[deckOf(g)]}</Fact>
             </div>
-            <div className="flex flex-wrap gap-1">{tagIds.slice(0, 16).map((t) => tagName(t) && <a key={t} href={`#/library?tags=${t}`} className="tag">{tagName(t)}</a>)}</div>
             <div className="mt-auto space-y-1.5 rounded-md bg-raise p-2">
-              <div className="flex items-center justify-between gap-2"><Price g={g} big />{g.discountEnd > 0 && <Countdown end={g.discountEnd} />}</div>
+              <div className="flex items-center justify-between gap-2"><span className="flex items-center gap-2"><Price g={g} big />{atRecordLow(g, records) && <span className="badge-low">史低</span>}</span>{g.discountEnd > 0 && <Countdown end={g.discountEnd} />}</div>
               <a className="btn btn-main w-full" href={`https://store.steampowered.com/app/${g.id}`} target="_blank" rel="noreferrer">在 Steam 商店打开<ExternalLink size={14} /></a>
             </div>
             {watch && (
@@ -387,7 +392,7 @@ function Body({ g }: { g: Game }) {
         </aside>
       </div>
 
-      <div className="grid grid-cols-2 gap-2 md:grid-cols-4 2xl:grid-cols-8">
+      <div className="grid grid-cols-2 gap-2 md:grid-cols-5">
         <Kpi label="此刻在线" value={players == null ? "—" : <Live value={players} fmt={(v) => v.toLocaleString("zh-CN")} />} color="var(--up)" sub={ranks.players ? `全站第 ${num(ranks.players)} 名` : "—"} />
         <Kpi label="24 小时峰值" value={peak24 ? num(peak24) : "—"} sub={peak24 && players != null ? `当前为峰值 ${Math.round((players / peak24) * 100)}%` : "采样积累中"} />
         <Kpi label={toneName(g.pct, g.count)} value={g.pct >= 0 && g.count ? `${g.pct}%` : "—"} color={toneOf(g.pct)} sub={ranks.beat != null ? `超过 ${ranks.beat}% 同量级` : "好评率"} />
@@ -395,6 +400,8 @@ function Body({ g }: { g: Game }) {
         <Kpi label="评测总数" value={num(g.count)} sub={g.count ? `全库第 ${num(ranks.reviews)} 名` : "—"} />
         <Kpi label="近期好评" value={recent.pct != null ? `${recent.pct}%` : "—"} color={toneOf(recent.pct ?? -1)} sub={recent.n ? `近 1 个月 ${num(recent.n)} 条` : "暂无"} />
         <Kpi label="估算销量" value={g.count > 50 && g.price > 0 ? `${num(g.count * 30)}+` : "—"} sub={g.count > 50 && g.price > 0 ? `区间 ${num(g.count * 20)}–${num(g.count * 50)}` : "免费或样本太少"} />
+        <Kpi label="综合评分" value={g.count ? dbRating(g.pct, g.count).toFixed(1) : "—"} color="var(--accent)" sub="SteamDB 公开算法" />
+        <Kpi label="记录峰值在线" value={records?.peaks[g.id] ? num(records.peaks[g.id][0]) : "—"} color="var(--gold)" sub={records?.peaks[g.id] ? `观测于 ${dateOf(records.peaks[g.id][1])}` : "暂无记录"} />
         <Kpi label="日均新增评测" value={age > 0 && g.count ? (g.count / age >= 10 ? num(Math.round(g.count / age)) : (g.count / age).toFixed(1)) : "—"} sub="发售至今平均" />
       </div>
 
@@ -452,6 +459,8 @@ function Body({ g }: { g: Game }) {
           </div>
         )}
       </Panel>
+
+      <RecordPanel g={g} />
 
       <Panel id="reviews" title="评测分析" extra={<>{best && <span>评测最多：{label(best[0])}（{num(best[1] + best[2])} 条）</span>}<Seg value={span} onChange={setSpan} options={[[12, "1 年"], [36, "3 年"], [999, "全部"]]} /></>}>
         {extra.loading ? <Skel h={220} /> : !extra.data?.hist.length ? <div className="text-mute">暂时没有评测时间分布。</div> : (

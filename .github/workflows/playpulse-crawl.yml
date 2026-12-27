@@ -33,6 +33,13 @@ jobs:
         working-directory: steam-game-database-roadmap
         run: node collector/build-data.mjs
         timeout-minutes: 65
+      - name: 商店榜单与历史记录
+        working-directory: steam-game-database-roadmap
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          node collector/charts.mjs public/data
+          node collector/history.mjs public/data
       - name: 生成增量 changes.json
         working-directory: steam-game-database-roadmap
         run: node collector/diff.mjs "$RUNNER_TEMP/prev-data" public/data public/data/changes.json
