@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 import seed from "../data/seed.json";
-import { today } from "./util";
+import { settings, today } from "./util";
 
 export interface Game {
   id: number;
@@ -30,6 +30,8 @@ export interface Meta {
   onSale: number;
   free: number;
   cn: number;
+  /** 被 Steam 标记为成人内容（分级 3/4）的条目数，老数据可能没有 */
+  adult?: number;
   coreCount: number;
   shards: number[];
   details?: number;
@@ -54,7 +56,8 @@ export interface Detail {
   ach?: number[];
 }
 
-export const F = { win: 1, mac: 2, linux: 4, cnUI: 8, cnAudio: 16, free: 32, soon: 64, vr: 512, pad: 1024 };
+export const F = { win: 1, mac: 2, linux: 4, cnUI: 8, cnAudio: 16, free: 32, soon: 64, vr: 512, pad: 1024, adult: 2048 };
+export const isAdult = (g: { flags: number }) => (g.flags & F.adult) !== 0;
 export const DECK = ["未知", "不支持", "可运行", "已验证"];
 export const deckOf = (g: { flags: number }) => (g.flags >> 7) & 3;
 
@@ -147,7 +150,7 @@ export function initData(): Promise<void> {
       try {
         const [meta, rows] = await Promise.all([fetchJSON<Meta>(b + "meta.json"), fetchJSON<Row[]>(b + "core.json")]);
         base = b;
-        const games = rows.map(toGame);
+        const games = rows.map(toGame).filter((g) => visible(g));
         // 重新初始化时把分片进度一起清掉，否则 retryInit 之后只会剩下 core 里的游戏
         doneShards.clear();
         allPromise = null;
@@ -203,7 +206,7 @@ export function loadAll(): Promise<void> {
           }
           add.forEach((g) => state.byId.set(g.id, g));
           doneShards.add(i);
-          set({ games: state.games.concat(add), loadedShards: doneShards.size });
+          set({ games: state.games.concat(add.filter((g) => visible(g))), loadedShards: doneShards.size });
         } catch (e) {
           failed = true;
           set({ loadError: e instanceof Error ? e.message : String(e) });
@@ -218,6 +221,14 @@ export function loadAll(): Promise<void> {
 }
 
 export const allLoaded = () => state.loadedShards >= state.meta.shards.length;
+
+/** 是否隐藏成人内容（设置项，默认显示）。byId 始终保留全量，只改变对外可见的 games 列表 */
+let hideAdult = !settings.get().adult;
+const visible = (g: Game) => !hideAdult || !(g.flags & F.adult);
+export function setAdultVisible(show: boolean) {
+  hideAdult = !show;
+  set({ games: [...state.byId.values()].filter(visible) });
+}
 
 export const loadStaticDetail = (id: number) => fetchJSON<Detail>(`${base}d/${id}.json`).catch(() => null);
 

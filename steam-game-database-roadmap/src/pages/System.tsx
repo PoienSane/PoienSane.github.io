@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Check, Database, Download, LayoutGrid, RotateCcw } from "lucide-react";
 import { Kpi, Panel, Seg } from "../components/ui";
 import { dbStatus, forceSync, githubEnabled, sendFeedback, signInEmail, signInGitHub, signOut, syncState, useAsync, useSession, wipeCloud } from "../lib/cloud";
-import { loadAll, retryInit, useData } from "../lib/data";
+import { loadAll, retryInit, setAdultVisible, useData } from "../lib/data";
 import { compare, recent, saved, searches, sets, watchlist } from "../lib/user";
 import { ACCENTS, DEFAULT_SETTINGS, ago, applyPrefs, bytes, downloadFile, num, settings, storageBytes, toast, type Accent, type Density } from "../lib/util";
 
@@ -70,6 +70,7 @@ export default function System() {
             <Row label="动画过渡"><Seg value={prefs.motion ? 1 : 0} onChange={(v) => set("motion", !!v)} options={[[1, "开"], [0, "关"]]} /></Row>
             <Row label="封面图"><Seg value={prefs.art ? 1 : 0} onChange={(v) => set("art", !!v)} options={[[1, "显示"], [0, "隐藏（省流量）"]]} /></Row>
             <Row label="卡片标签"><Seg value={prefs.showTags ? 1 : 0} onChange={(v) => set("showTags", !!v)} options={[[1, "显示"], [0, "隐藏"]]} /></Row>
+            <Row label="成人内容"><Seg value={prefs.adult ? 1 : 0} onChange={(v) => { set("adult", !!v); setAdultVisible(!!v); }} options={[[1, "显示"], [0, "隐藏"]]} /></Row>
             <p className="m-0 rounded-md bg-raise px-2 py-1.5 text-[12.5px] leading-relaxed text-faint">
               <LayoutGrid size={12} className="mr-1 inline" />隐藏封面图后，弱网或流量受限时页面会更轻；密度只改变间距与卡片宽度，不改变信息本身。
             </p>
@@ -136,11 +137,12 @@ export default function System() {
       </Panel>
 
       <Panel title="数据状态" extra={db.data?.state === "ready" ? "云端正常" : db.loading ? "检查中…" : "云端不可用"}>
-        <div className="grid grid-cols-2 gap-2 md:grid-cols-5">
+        <div className="grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
           <Kpi label="目录游戏" value={num(data.meta.total)} sub={`已载入 ${num(data.games.length)}`} />
           <Kpi label="数据快照" value={data.meta.updatedAt ? snapTime(data.meta.updatedAt) : "—"} sub={data.meta.updatedAt ? ago(data.meta.updatedAt) : undefined} />
           <Kpi label="云端追踪游戏" value={num(db.data?.tracked)} />
           <Kpi label="数据库占用" value={db.data?.db_mb != null ? `${db.data.db_mb} MB` : "—"} />
+          <Kpi label="成人内容 18+" value={data.meta.adult != null ? num(data.meta.adult) : "—"} sub="可在外观里隐藏" />
           <Kpi label="历史起点" value={db.data?.first_sample ? new Date(db.data.first_sample).toLocaleDateString("zh-CN") : "—"} />
         </div>
         {data.loadError ? (
@@ -158,7 +160,7 @@ export default function System() {
         </p>
         <p className="mb-0 mt-2 text-[12.5px] leading-relaxed text-faint">
           快捷键：<kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd> 搜索，<kbd>Esc</kbd> 关闭弹层，<kbd>←</kbd>/<kbd>→</kbd> 切换截图。
-          目录每天全量采集；执行 05 号 SQL 后，热门游戏在线人数每 10 分钟、其余轮换采样，价格每半小时、新游每半小时由 Supabase 定时任务更新。已过滤成人内容。
+          目录每天全量采集；执行 05 号 SQL 后，热门游戏在线人数每 10 分钟、其余轮换采样，价格每半小时、新游每半小时由 Supabase 定时任务更新。目录包含成人内容（标 18+），可在上面关掉。
         </p>
       </Panel>
     </>
