@@ -131,7 +131,7 @@ begin
     continue when j is null;
     for x in select * from jsonb_array_elements(coalesce(j->'response'->'store_items', '[]'::jsonb)) loop
       continue when x->>'appid' is null or coalesce(x->>'name', '') = '' or coalesce(x->>'type', '0') <> '0';
-      continue when coalesce(x->'content_descriptorids', '[]'::jsonb) @> '[3]' or coalesce(x->'content_descriptorids', '[]'::jsonb) @> '[4]';
+      -- 不再跳过成人内容：只在 flags 里打 2048 标记（前端显示 18+ 并可一键隐藏）
       po := x->'best_purchase_option';
       rv := x->'reviews'->'summary_filtered';
       d := coalesce((po->>'discount_pct')::int, 0);
@@ -141,7 +141,8 @@ begin
          + (case when exists (select 1 from jsonb_array_elements(coalesce(x->'supported_languages', '[]'::jsonb)) l
                   where l->>'elanguage' = '6' and (coalesce((l->>'supported')::boolean, false) or coalesce((l->>'subtitles')::boolean, false))) then 8 else 0 end)
          + (case when (x->>'is_free')::boolean then 32 else 0 end)
-         + (case when (x->'release'->>'is_coming_soon')::boolean then 64 else 0 end);
+         + (case when (x->'release'->>'is_coming_soon')::boolean then 64 else 0 end)
+         + (case when coalesce(x->'content_descriptorids', '[]'::jsonb) @> '[3]' or coalesce(x->'content_descriptorids', '[]'::jsonb) @> '[4]' then 2048 else 0 end);
       insert into pp_new_games as g (appid, name, release, soon, price, original, discount, header, pct, total, tags, flags, updated_at)
       values (
         (x->>'appid')::int, x->>'name',

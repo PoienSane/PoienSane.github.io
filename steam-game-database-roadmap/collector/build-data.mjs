@@ -66,9 +66,13 @@ const headerKey = (a) => {
   return !h || h === "header.jpg" ? "" : h;
 };
 
+// Steam 内容分级描述符：1 = 少量裸露/性内容，3 = 仅限成人的性内容，4 = 频繁裸露/性内容，5 = 成人内容
+// 现在不再过滤，只在 flags 里标记（2048 = 成人内容），前端可标 18+ 并按需隐藏。
+const ADULT_BIT = 2048;
+
 function toRow(s) {
   const d = s.content_descriptorids || [];
-  if (d.includes(3) || d.includes(4) || !s.appid || !s.name) return null; // 过滤成人内容
+  if (!s.appid || !s.name) return null;
   const rv = s.reviews?.summary_filtered;
   const cn = s.reviews?.summary_language_specific;
   const rel = s.release || {};
@@ -89,6 +93,7 @@ function toRow(s) {
   flags |= (p.steam_deck_compat_category || 0) << 7; // 7-8 位
   if (p.vr_support?.vrhmd) flags |= 512;
   if (s.categories?.controller_categoryids?.includes(28)) flags |= 1024;
+  if (d.includes(3) || d.includes(4)) flags |= ADULT_BIT;
   const disc = po?.discount_pct || 0;
   return [
     s.appid,
@@ -159,7 +164,7 @@ const t0 = Date.now();
 
 const tagList = await getJSON(`${STORE}/tagdata/populartags/schinese`);
 const rows = await catalog();
-console.log("目录完成", rows.size);
+console.log("目录完成", rows.size, "（含成人内容", [...rows.values()].filter((r) => r[10] & ADULT_BIT).length, "款）");
 
 const [conc, most] = await Promise.all([
   getJSON(`${API}/ISteamChartsService/GetGamesByConcurrentPlayers/v1/`),
@@ -293,6 +298,7 @@ const meta = {
   onSale: byPop.filter((r) => r[7] > 0).length,
   free: byPop.filter((r) => r[10] & 32).length,
   cn: byPop.filter((r) => r[10] & 8).length,
+  adult: byPop.filter((r) => r[10] & ADULT_BIT).length,
   coreCount: core.length,
   details: detailIds.length,
   richDetails: richIds.length,

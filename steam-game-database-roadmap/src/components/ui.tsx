@@ -1,6 +1,6 @@
 import { ChevronLeft, ChevronRight, GitCompareArrows, Heart } from "lucide-react";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { F, art, imageChain, isNew, loadInfo, shotChain, useData, type Game, type Info } from "../lib/data";
+import { F, art, imageChain, isAdult, isNew, loadInfo, shotChain, useData, type Game, type Info } from "../lib/data";
 import { compare, toggleCompare, toggleWatch, watchlist } from "../lib/user";
 import { cn, countdown, dateOfDay, go, num, settings, today, yuan } from "../lib/util";
 
@@ -120,7 +120,10 @@ export function Card({ g, desc, note, rank }: { g: Game; desc?: boolean; note?: 
         {h.shot && <img src={h.shot} alt="" className="absolute inset-0 h-full w-full object-cover" />}
         {h.n > 1 && <div className="absolute inset-x-2 bottom-1 flex gap-1">{Array.from({ length: h.n }, (_, k) => <i key={k} className="h-[3px] flex-1 rounded-full" style={{ background: k === h.i ? "#fff" : "#ffffff55" }} />)}</div>}
         {rank != null && <span className="num absolute left-0 top-0 rounded-br-md bg-black/80 px-2 text-[13px] font-bold text-white">{rank}</span>}
-        {isNew(g, 21) && <span className="absolute right-1 top-1 rounded-[3px] bg-accent px-1 text-[12px] font-bold text-[var(--accent-ink)]">新</span>}
+        <div className="absolute right-1 top-1 flex gap-1">
+          {isNew(g, 21) && <span className="rounded-[3px] bg-accent px-1 text-[12px] font-bold text-[var(--accent-ink)]">新</span>}
+          {isAdult(g) && <span className="rounded-[3px] bg-[#c0392b] px-1 text-[11.5px] font-bold text-white" title="Steam 标记为成人内容">18+</span>}
+        </div>
         <div className="absolute bottom-1.5 right-1.5 opacity-0 transition group-hover:opacity-100 group-focus-within:opacity-100 max-sm:hidden"><Actions g={g} /></div>
       </div>
       <div className="flex flex-1 flex-col gap-1 px-2 py-1.5">

@@ -59,6 +59,8 @@ export interface Settings {
   motion: boolean;
   art: boolean;
   showTags: boolean;
+  /** 是否显示成人内容（18+）。默认显示，关掉后目录里不再出现被 Steam 标记为成人内容的条目 */
+  adult: boolean;
 }
 export const ACCENTS: [Accent, string, string][] = [
   ["blue", "海蓝", "#4ea1ff"],
@@ -77,6 +79,7 @@ export const DEFAULT_SETTINGS: Settings = {
   motion: true,
   art: true,
   showTags: true,
+  adult: true,
 };
 export const settings = store<Settings>("pp.settings", DEFAULT_SETTINGS);
 /** 强调色的历史值（旧版本存的是 indigo）统一映射到 blue */

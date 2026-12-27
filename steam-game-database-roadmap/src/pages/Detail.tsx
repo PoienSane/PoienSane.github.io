@@ -4,7 +4,7 @@ import { Columns, Donut, Heat, PALETTE, PeerScatter, TimeChart, type Pt } from "
 import { Actions, Card, Countdown, Empty, Img, Kpi, Live, Panel, Price, Seg, Skel, toneName, toneOf, released, releaseText } from "../components/ui";
 import { appHistory, live, steamApp, useAsync } from "../lib/cloud";
 import {
-  DECK, F, LANG_NAMES, completeHist, deckOf, loadAll, loadDevs, loadInfo, loadStaticDetail, shotChain, tagFrequency, useData, yearOf, type Game, type Info,
+  DECK, F, LANG_NAMES, completeHist, deckOf, isAdult, loadAll, loadDevs, loadInfo, loadStaticDetail, shotChain, tagFrequency, useData, yearOf, type Game, type Info,
 } from "../lib/data";
 import { usePoll } from "../lib/hooks";
 import { STATUS, STATUS_ORDER, patchWatch, toggleWatch, visit, watchlist } from "../lib/user";
@@ -331,6 +331,7 @@ function Body({ g }: { g: Game }) {
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
         <h1 className="m-0 text-[24px] font-extrabold leading-tight sm:text-[28px]">{g.name}</h1>
         <span className="text-[13px] text-mute">{releaseText(g)}{age > 0 ? ` · ${age > 365 ? `${(age / 365).toFixed(1)} 年前` : `${age} 天前`}` : ""} · AppID {g.id}</span>
+        {isAdult(g) && <span className="rounded bg-[#c0392b] px-1.5 py-0.5 text-[11.5px] font-bold text-white" title="Steam 内容分级包含成人内容">18+</span>}
         <span className="ml-auto flex flex-wrap gap-1">
           <Actions g={g} text />
           <button className="btn btn-sm" onClick={async () => { await share({ title: g.name }); setCopied(true); setTimeout(() => setCopied(false), 1500); }}>{copied ? <Check size={14} /> : <Share2 size={14} />}{copied ? "已复制" : "分享"}</button>

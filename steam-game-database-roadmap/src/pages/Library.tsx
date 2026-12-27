@@ -27,6 +27,7 @@ const FLAGS: [string, string, (g: Game) => boolean][] = [
   ["cn", "中文", (g) => !!(g.flags & F.cnUI)], ["dub", "中文配音", (g) => !!(g.flags & F.cnAudio)], ["sale", "打折中", (g) => g.discount > 0],
   ["deck", "Deck 验证", (g) => deckOf(g) === 3], ["pad", "手柄", (g) => !!(g.flags & F.pad)], ["mac", "Mac", (g) => !!(g.flags & F.mac)],
   ["linux", "Linux", (g) => !!(g.flags & F.linux)], ["vr", "VR", (g) => !!(g.flags & F.vr)], ["soon", "即将发售", (g) => !!(g.flags & F.soon)], ["out", "已发售", released],
+  ["adult", "成人 18+", (g) => !!(g.flags & F.adult)],
 ];
 
 export default function Library() {
