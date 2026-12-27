@@ -73,7 +73,14 @@ export function useAsync<T>(key: string | null, fn: () => Promise<T>) {
     set({ key, loading: true });
     fn()
       .then((d) => {
-        if (d != null) memo.set(key, d);
+        if (d != null) {
+          // 缓存设上限：一路点进几十款游戏后，详情/截图/历史会一直堆在内存里
+          if (memo.size >= 400 && !memo.has(key)) {
+            const old = memo.keys().next().value;
+            if (old !== undefined) memo.delete(old);
+          }
+          memo.set(key, d);
+        }
         if (live) set({ key, data: d, loading: false });
       })
       .catch((e: unknown) => live && set({ key, loading: false, error: e instanceof Error ? e.message : String(e) }));
@@ -111,6 +118,64 @@ export async function recentRuns() {
     return (data ?? []) as { job: string; ran_at: string; ok: boolean; rows: number; error: string | null }[];
   } catch {
     return [];
+  }
+}
+
+/** 目录里还没有的游戏：直接找 Steam 商店接口要一份基础资料（浏览器直连，允许 CORS） */
+export interface SteamApp {
+  id: number;
+  name: string;
+  header: string;
+  desc: string;
+  long: string;
+  dev: string[];
+  pub: string[];
+  genres: string[];
+  release: string;
+  comingSoon: boolean;
+  free: boolean;
+  price?: { cents: number; text: string; original: string; discount: number };
+  shots: string[];
+}
+
+export async function steamApp(appid: number): Promise<SteamApp | null> {
+  if (!Number.isFinite(appid) || appid <= 0) return null;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 6000);
+    const r = await fetch(`https://store.steampowered.com/api/appdetails?appids=${appid}&l=schinese&cc=cn`, { signal: ctrl.signal });
+    clearTimeout(timer);
+    if (!r.ok) return null;
+    const all = (await r.json()) as Record<string, { success?: boolean; data?: Record<string, unknown> }>;
+    const d = all?.[String(appid)]?.data;
+    if (!d) return null;
+    const po = d.price_overview as { final?: number; final_formatted?: string; initial_formatted?: string; discount_percent?: number } | undefined;
+    const rel = d.release_date as { date?: string; coming_soon?: boolean } | undefined;
+    const names = (xs: unknown) => Array.isArray(xs) ? (xs as { description?: string; name?: string }[]).map((x) => x.description ?? x.name ?? "").filter(Boolean) : [];
+    return {
+      id: appid,
+      name: String(d.name ?? `AppID ${appid}`),
+      header: String(d.header_image ?? ""),
+      desc: String(d.short_description ?? ""),
+      long: String(d.about_the_game ?? d.detailed_description ?? ""),
+      dev: names(d.developers),
+      pub: names(d.publishers),
+      genres: names(d.genres),
+      release: rel?.date ?? "",
+      comingSoon: !!rel?.coming_soon,
+      free: !!d.is_free,
+      price: po?.final != null ? { cents: po.final, text: po.final_formatted ?? "", original: po.initial_formatted ?? "", discount: po.discount_percent ?? 0 } : undefined,
+      shots: Array.isArray(d.screenshots) ? (d.screenshots as { path_full?: string; path_thumbnail?: string }[]).map((x) => x.path_full ?? x.path_thumbnail ?? "").filter(Boolean).slice(0, 8) : [],
+    };
+  } catch {
+    // appdetails 不通（CORS / 地区限制）时退回云端 pp_live，至少能给出简介与截图
+    const info = await live<{ desc: string; dev: string[]; pub: string[]; shots: string[]; hero: string }>(appid, "item");
+    if (!info || (!info.desc && !info.hero)) return null;
+    return {
+      id: appid, name: `AppID ${appid}`, header: info.hero ?? "", desc: info.desc ?? "", long: "",
+      dev: info.dev ?? [], pub: info.pub ?? [], genres: [], release: "", comingSoon: false, free: false,
+      shots: info.shots ?? [],
+    };
   }
 }
 
@@ -364,4 +429,22 @@ export async function githubEnabled() {
   } catch {
     return false;
   }
+}
+
+// ---------- 05 号 SQL：榜单聚合与新游雷达（未执行 SQL 时自动回退到旧查询） ----------
+export interface BoardRow { id: number; now: number; peak: number; series: [number, number][] }
+export async function board(hours: number, limit = 150): Promise<{ rows: BoardRow[]; at: number; source: "rpc" | "raw" }> {
+  const { data, error } = await sb().rpc("pp_board", { p_hours: hours, p_limit: limit });
+  if (!error && data?.rows?.length) {
+    const rows = (data.rows as [number, number, number, [number, number][]][]).map(([id, now, peak, series]) => ({ id, now, peak, series }));
+    return { rows, at: data.at as number, source: "rpc" };
+  }
+  const m = await movers(Math.min(hours, 72));
+  return { rows: m.list.map((x) => ({ id: x.id, now: x.now, peak: x.peak, series: x.series })).sort((a, b) => b.now - a.now), at: m.to, source: "raw" };
+}
+
+export async function newGames() {
+  const { data, error } = await sb().from("pp_new_games").select("*").order("release", { ascending: false }).limit(1000);
+  if (error) return null;
+  return data as import("./data").NewRow[];
 }

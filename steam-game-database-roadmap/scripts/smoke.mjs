@@ -102,7 +102,7 @@ for (const k of ["matchMedia", "scrollTo", "ResizeObserver", "IntersectionObserv
   try { window[k] = globalThis[k]; } catch { /* ignore */ }
 }
 
-const DATA = path.join(root, "public", "data");
+const DATA = process.env.DATA_DIR || path.join(root, "public", "data");
 const fileFor = (url) => {
   const u = new URL(url, "https://example.test/playpulse/");
   const rel = decodeURIComponent(u.pathname).replace(/^\/playpulse\//, "").replace(/^\//, "");
@@ -115,8 +115,7 @@ globalThis.fetch = async (input) => {
   const file = fileFor(url);
   if (file) {
     try {
-      const text = await readFile(file, "utf8");
-      return new Response(text, { status: 200, headers: { "content-type": "application/json" } });
+      return new Response(await readFile(file), { status: 200 });
     } catch {
       return new Response("not found", { status: 404 });
     }
@@ -137,10 +136,9 @@ console.error = (...a) => {
 process.on("unhandledRejection", (e) => errors.push(`[unhandledRejection] ${String(e)}`));
 
 const routes = process.argv.includes("--routes") ? process.argv.slice(process.argv.indexOf("--routes") + 1) : [
-  "/", "/pulse", "/pulse?source=cloud", "/rank", "/rank?tab=weekly", "/rank?tab=new", "/rank?tab=gem", "/rank?tab=soon",
-  "/deals", "/deals?disc=50", "/library", "/library?tag=19&pct=90", "/discover", "/discover?view=list",
-  "/insights", "/tags", "/compare", "/shelf", "/status", "/settings", "/help", "/search?q=730", "/search?q=zzzz",
-  "/game/730", "/game/570", "/game/999999999", "/nope", "/me", "/setup",
+  "/", "/pulse", "/rank", "/rank?board=rated", "/rank?board=week", "/deals", "/library", "/library?tags=19&rate=90", "/library?q=730",
+  "/discover", "/insights", "/insights?tag=19", "/compare?ids=730,570", "/compare", "/shelf", "/settings", "/status", "/help",
+  "/game/730", "/game/1145360", "/game/999999999", "/nope", "/me", "/setup",
 ];
 
 let failed = 0;
@@ -150,6 +148,7 @@ for (const route of routes) {
   app.render();
   await new Promise((r) => setTimeout(r, Number(process.env.SMOKE_WAIT ?? 900)));
   const text = rootEl.textContent ?? "";
+  // 全库分片加载完再看下一条
   const bad = /这个页面出错了|页面出错了/.test(text);
   const ok = text.length > 120;
   if (bad || !ok) {

@@ -22,7 +22,11 @@ export default defineConfig({
       "@": path.resolve(__dirname, "src"),
     },
   },
+  // OUT_DIR：把构建产物写到别处（本仓库预览用），此时 data/ 已在目标目录，不再复制 public/
+  publicDir: process.env.OUT_DIR ? false : "public",
   build: {
+    outDir: process.env.OUT_DIR || "dist",
+    emptyOutDir: !process.env.OUT_DIR,
     target: "es2020",
     cssCodeSplit: false,
     chunkSizeWarningLimit: 1600,

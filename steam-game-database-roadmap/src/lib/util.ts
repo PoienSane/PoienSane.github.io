@@ -49,35 +49,59 @@ export function store<T>(key: string | null, init: T) {
 }
 
 export type Density = "compact" | "cozy" | "roomy";
+export type Accent = "blue" | "teal" | "violet" | "rose" | "amber" | "green";
 export interface Settings {
   theme: "system" | "dark" | "light";
   unit: "cn" | "km";
-  accent: "indigo" | "teal" | "rose" | "amber" | "blue";
+  accent: Accent | "indigo";
   view: "list" | "grid";
   density: Density;
   motion: boolean;
   art: boolean;
   showTags: boolean;
+  /** 是否显示成人内容（18+）。默认显示，关掉后目录里不再出现被 Steam 标记为成人内容的条目 */
+  adult: boolean;
 }
+export const ACCENTS: [Accent, string, string][] = [
+  ["blue", "海蓝", "#4ea1ff"],
+  ["teal", "青碧", "#2ec4b6"],
+  ["violet", "雾紫", "#a78bfa"],
+  ["rose", "蔷薇", "#fb7185"],
+  ["amber", "琥珀", "#f5b942"],
+  ["green", "苔绿", "#48c78e"],
+];
 export const DEFAULT_SETTINGS: Settings = {
-  theme: "system",
+  theme: "dark",
   unit: "cn",
-  accent: "indigo",
+  accent: "blue",
   view: "list",
   density: "compact",
   motion: true,
   art: true,
   showTags: true,
+  adult: true,
 };
 export const settings = store<Settings>("pp.settings", DEFAULT_SETTINGS);
+/** 强调色的历史值（旧版本存的是 indigo）统一映射到 blue */
+export const accentOf = (s: Settings): Accent => (s.accent === "indigo" ? "blue" : s.accent);
+
+/** 把偏好写到 <html data-*> 上，CSS 变量据此切换主题 / 强调色 / 密度 */
+export function applyPrefs(s: Settings = settings.get()) {
+  const root = document.documentElement;
+  const light = s.theme === "light" || (s.theme === "system" && matchMedia("(prefers-color-scheme: light)").matches);
+  root.dataset.theme = light ? "light" : "dark";
+  root.dataset.accent = accentOf(s);
+  root.dataset.density = s.density;
+  root.dataset.motion = s.motion ? "on" : "off";
+}
 
 /** 行高 / 缩略图尺寸随密度变化，列表与卡片共用 */
-export const density = (d: Density): { row: number; thumb: string; cardMin: number; gap: number } =>
+export const density = (d: Density): { row: number; thumb: string; cardMin: number } =>
   d === "compact"
-    ? { row: 52, thumb: "h-10 w-[78px]", cardMin: 232, gap: 10 }
+    ? { row: 48, thumb: "h-9 w-[70px]", cardMin: 200 }
     : d === "cozy"
-      ? { row: 64, thumb: "h-12 w-[96px]", cardMin: 272, gap: 12 }
-      : { row: 80, thumb: "h-16 w-[124px]", cardMin: 320, gap: 14 };
+      ? { row: 60, thumb: "h-11 w-[88px]", cardMin: 232 }
+      : { row: 74, thumb: "h-14 w-[112px]", cardMin: 268 };
 
 // ---------- 格式化 ----------
 export function num(n: number | null | undefined): string {
@@ -121,6 +145,66 @@ export function countdown(secondsLeft: number) {
   return d > 0 ? `${d} 天 ${pad(h)}:${pad(m)}` : `${pad(h)}:${pad(m)}:${pad(sec)}`;
 }
 export const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n));
+/** 二分：小于 v 的元素个数（数组必须已升序） */
+export function lowerBound(a: readonly number[], v: number) {
+  let lo = 0, hi = a.length;
+  while (lo < hi) {
+    const m = (lo + hi) >> 1;
+    if (a[m] < v) lo = m + 1; else hi = m;
+  }
+  return lo;
+}
+/**
+ * 0/1 背包：在预算内让总价值最大（收藏夹预算规划用，替代原来的贪心装箱）。
+ * 价格按 ¥1 量化并截断容量上限，保证最坏情况下的时间/内存可控。
+ */
+export function knapsack<T>(items: readonly T[], cap: number, price: (x: T) => number, value: (x: T) => number): T[] {
+  if (cap <= 0 || !items.length) return [];
+  const W = Math.min(20000, Math.floor(cap / 100));
+  if (W <= 0) return [];
+  const n = Math.min(items.length, 160);
+  const w = new Int32Array(n), v = new Float64Array(n);
+  for (let i = 0; i < n; i++) {
+    w[i] = Math.max(1, Math.ceil(price(items[i]) / 100));
+    v[i] = Math.max(0, value(items[i]));
+  }
+  const dp = new Float64Array(W + 1);
+  const take = new Uint8Array((n + 1) * (W + 1));
+  for (let i = 0; i < n; i++) {
+    const wi = w[i], vi = v[i], row = (i + 1) * (W + 1);
+    for (let c = W; c >= wi; c--) {
+      const cand = dp[c - wi] + vi;
+      if (cand > dp[c]) { dp[c] = cand; take[row + c] = 1; }
+    }
+  }
+  const out: T[] = [];
+  let c = W;
+  for (let i = n; i > 0; i--) {
+    if (take[i * (W + 1) + c]) { out.push(items[i - 1]); c -= w[i - 1]; }
+  }
+  return out.reverse();
+}
+/**
+ * 只要前 k 个时的取法：O(n) 插入到长度 ≤ k 的有序表，避免对十几万条做全排序。
+ * cmp 返回负数表示 a 排在 b 前面（和 Array#sort 一致）。
+ */
+export function topBy<T>(arr: readonly T[], cmp: (a: T, b: T) => number, k: number): T[] {
+  if (k <= 0 || !arr.length) return [];
+  if (arr.length <= k) return [...arr].sort(cmp);
+  const out: T[] = [];
+  for (const x of arr) {
+    if (out.length < k) {
+      out.push(x);
+      if (out.length === k) out.sort(cmp);
+      continue;
+    }
+    if (cmp(x, out[k - 1]) >= 0) continue;
+    let i = k - 1;
+    while (i > 0 && cmp(x, out[i - 1]) < 0) { out[i] = out[i - 1]; i--; }
+    out[i] = x;
+  }
+  return out;
+}
 export const median = (a: number[]) => {
   if (!a.length) return 0;
   const s = [...a].sort((x, y) => x - y);
@@ -170,7 +254,11 @@ const onHash = (l: () => void) => {
 export const useRoute = () => useSyncExternalStore(onHash, parseRoute, () => EMPTY);
 export function go(to: string, replace = false) {
   const next = to.startsWith("#") ? to.slice(1) : to;
-  if (parseRoute().path === next) return;
+  // 只有「路径 + 查询串」都一致才算原地跳转；否则从 /library?q=x 回 /library 会清不掉筛选
+  const r = parseRoute();
+  const curQ = r.q.toString();
+  const [np, nq = ""] = next.split("?");
+  if (r.path === np && nq === curQ) return;
   if (replace) {
     history.replaceState(history.state, "", `#${next}`);
     dispatchEvent(new HashChangeEvent("hashchange"));
@@ -276,44 +364,11 @@ export const useIsMobile = () => useMedia("(max-width: 767px)");
 export function useDebounced<T>(value: T, ms = 180) {
   const [v, set] = useState(value);
   useEffect(() => {
-    const t = setTimeout(() => set(v), ms);
+    // 注意：必须把最新的 value 传进去，写 set(v) 会闭包住旧值导致永远不更新
+    const t = setTimeout(() => set(() => value), ms);
     return () => clearTimeout(t);
   }, [value, ms]);
   return v;
-}
-
-/** 只在标签页可见时按时刷新：用于在线人数、增量、价格等「活数据」 */
-export function useLive(ms: number, enabled = true) {
-  const [tick, setTick] = useState(0);
-  useEffect(() => {
-    if (!enabled) return;
-    let id: ReturnType<typeof setInterval> | undefined;
-    const start = () => {
-      clearInterval(id);
-      id = setInterval(() => {
-        if (document.visibilityState === "visible") setTick((t) => t + 1);
-      }, ms);
-    };
-    const onVis = () => { clearInterval(id); if (document.visibilityState === "visible") start(); };
-    start();
-    document.addEventListener("visibilitychange", onVis);
-    return () => { clearInterval(id); document.removeEventListener("visibilitychange", onVis); };
-  }, [ms, enabled]);
-  return tick;
-}
-
-/** 数字变化时的轻微高亮：返回本轮是否变化过，配合 .flash 使用 */
-export function useFlash(value: number) {
-  const [prev, setPrev] = useState(value);
-  const [on, setOn] = useState(false);
-  useEffect(() => {
-    if (value === prev) return;
-    setPrev(value);
-    setOn(true);
-    const t = setTimeout(() => setOn(false), 900);
-    return () => clearTimeout(t);
-  }, [value, prev]);
-  return on;
 }
 
 // ---------- 简易模糊匹配（搜索高亮用） ----------

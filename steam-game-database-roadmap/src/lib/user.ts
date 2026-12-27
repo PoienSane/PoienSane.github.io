@@ -35,6 +35,8 @@ export const sets = store<CompareSet[]>("pp.sets", []);
 export const recent = store<number[]>("pp.recent", []);
 export const seenNotes = store<string[]>("pp.seen", []);
 export const searches = store<string[]>("pp.searches", []);
+/** 收藏夹预算规划使用的预算（分） */
+export const budget = store<number>(null, 0);
 export const MAX_COMPARE = 6;
 
 export function toggleWatch(id: number, price: number) {

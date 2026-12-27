@@ -3,3 +3,9 @@ dist
 .env
 .env.*
 public/data.tmp
+# 全库详情：部署时由 collector/details-all.mjs 生成
+public/data/dx/
+public/data/dx.json
+public/data/art.json.gz
+public/data/dev.json.gz
+!.env.example
