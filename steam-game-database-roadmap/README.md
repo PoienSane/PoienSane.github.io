@@ -70,13 +70,23 @@ npm run diff -- <旧data目录> <新data目录>   # 生成增量 changes.json
 | 前端实时详情兜底 | 静态详情未覆盖的游戏，打开详情时直接向 Steam 商店接口取简介、截图、语言与评价历史 |
 | 游戏图片 | 目录里的 `header` 字段保存 Steam 资源路径；前端按游戏专属图 → 标准胶囊图顺序尝试 Akamai / Fastly / Cloudflare 镜像。图片不写进 Supabase，也不需要迁移 |
 
-## 数据从哪来（为什么不需要手动维护 JSON）
+## 数据从哪来（仓库里的 JSON 为什么看起来一直不变）
 
-`public/data/` 里的 `core.json` / `shard-*.json` / `d/<id>.json` / `changes.json` **不是手写数据库，而是构建产物**：
+`public/data/` 里的 `core.json` / `shard-*.json` / `d/<id>.json` / `changes.json` **不是手写数据库，是构建产物**：
 
-1. 每天北京时间 03:17，`deploy-pages.yml` 的定时任务跑 `collector/build-data.mjs` 重新抓全量目录，rebuild 整个 `public/data/`；
-2. 再跑 `collector/details-all.mjs` 增量补齐详情分桶（`d/`），`diff.mjs` 生成 `changes.json`；
-3. 结果存进 Actions Cache（也顺便提交在仓库里作为构建种子），随后打包发布。所以 **JSON 永远不会“比数据库旧很多”**，它就是数据库的每日快照。
+1. 每天北京时间 03:17，`Deploy static site` 定时运行：先从 Actions 缓存恢复上次的数据，再跑 `collector/build-data.mjs` 重新抓全量目录，`details-all.mjs` 增量补齐详情分桶，`diff.mjs` 生成 `changes.json`；
+2. 结果只发布到 Pages 产物 + 存回 Actions 缓存（`pp-data-*`），**不提交仓库**——否则每天要往 Git 里塞几十 MB、几千个文件；
+3. 因此仓库里的 `public/data/` 是**种子基线**，只在手动运行 `PlayPulse data refresh` 工作流时才会被提交更新。**GitHub 上这几个文件长期不变是正常的**，不代表线上数据旧。
+
+想确认线上数据新不新，看这三处（都直接来自线上产物）：
+
+| 位置 | 看什么 |
+|---|---|
+| 页面页脚 / 设置 → 数据状态 | 「数据快照」的绝对时间 + 相对时间 |
+| `https://poiensane.github.io/playpulse/data/meta.json` | `updatedAt`（Unix 秒）与 `total` |
+| 仓库里的 `steam-game-database-roadmap/data-status.json` | 每次定时采集后自动提交的一行元信息（时间、条数、对应 run 链接），几百字节，只为在 GitHub 上能核对新鲜度 |
+
+工作流还会在每次非 PR 构建时把「数据快照 X 小时前」写进运行摘要，**超过 36 小时会打出 warning**，避免悄悄拿旧快照发布。
 
 那么“今天刚上架、还没进快照”的游戏会不会炸？不会，有三层兜底：
 
@@ -86,7 +96,7 @@ npm run diff -- <旧data目录> <新data目录>   # 生成增量 changes.json
 | 搜索框输入纯数字 | 直接给出「打开 AppID xxx」入口，进得去 |
 | 云端表里已有这款 | 新游雷达 / 涨幅榜从 Supabase 读到，下一次采集就进目录，页面自动补全在线走势与评价分布 |
 
-需要云端的部分（10 分钟在线采样、各区实时价、价格历史、跨设备同步、反馈）都是**可选**的，见上面「部署」一节的 SQL 执行顺序；没部署时页面只是少几个实时模块，不会白屏。
+需要云端的部分（10 分钟在线采样、各区实时价、价格历史、跨设备同步、反馈）都是**可选**的，执行顺序见上面「部署」一节；没部署时页面只是少几个实时模块，不会白屏。
 
 ## 数据口径
 
