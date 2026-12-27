@@ -107,6 +107,15 @@ await click(button("保存筛选"));
 check("保存筛选", JSON.parse(window.localStorage.getItem("pp.saved") || "[]").length === 1);
 await go("/rank?board=reviews");
 check("评测总量榜", text().includes("Counter-Strike 2"));
+// 回归：粘性表头的祖先不能是 overflow-hidden（否则表头会相对面板偏移 53px 压住第一行）
+const head = rootEl.querySelector(".tbl-head");
+const clipped = (() => {
+  let el = head;
+  while (el) { if (el.classList && el.classList.contains("overflow-hidden")) return true; el = el.parentElement; }
+  return false;
+})();
+check("表头不被 overflow 裁剪", !!head && !clipped);
+check("榜单行带名次", !!rootEl.querySelector('.tbl-row[data-flip="730"]'));
 
 const input = rootEl.querySelector('input[aria-label="搜索游戏"]');
 input.focus();
@@ -114,6 +123,12 @@ Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set.
 input.dispatchEvent(new window.Event("input", { bubbles: true }));
 await wait(500);
 check("即时搜索", !!rootEl.querySelector('header a[href="#/game/730"]'));
+
+// 纯数字 = AppID：不在目录里也能直接打开
+Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set.call(input, "9999999");
+input.dispatchEvent(new window.Event("input", { bubbles: true }));
+await wait(500);
+check("AppID 直达入口", text().includes("打开 AppID 9999999"));
 
 check("无控制台错误", errors.length === 0);
 if (errors.length) console.log([...new Set(errors)].slice(0, 8).map((e) => e.slice(0, 300)).join("\n"));

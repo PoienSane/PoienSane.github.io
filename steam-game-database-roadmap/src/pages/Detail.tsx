@@ -1,14 +1,14 @@
 import { Check, ChevronLeft, ChevronRight, ExternalLink, Share2, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { Columns, Donut, Heat, PALETTE, PeerScatter, TimeChart, type Pt } from "../components/charts";
-import { Actions, Card, Empty, Img, Kpi, Live, Panel, Price, Seg, Skel, toneName, toneOf, released, releaseText } from "../components/ui";
-import { appHistory, live, useAsync } from "../lib/cloud";
+import { Actions, Card, Countdown, Empty, Img, Kpi, Live, Panel, Price, Seg, Skel, toneName, toneOf, released, releaseText } from "../components/ui";
+import { appHistory, live, steamApp, useAsync } from "../lib/cloud";
 import {
   DECK, F, LANG_NAMES, completeHist, deckOf, loadAll, loadDevs, loadInfo, loadStaticDetail, shotChain, tagFrequency, useData, yearOf, type Game, type Info,
 } from "../lib/data";
 import { usePoll } from "../lib/hooks";
-import { STATUS, STATUS_ORDER, patchWatch, visit, watchlist } from "../lib/user";
-import { cn, countdown, dateOf, go, num, share, today, useRoute, yuan } from "../lib/util";
+import { STATUS, STATUS_ORDER, patchWatch, toggleWatch, visit, watchlist } from "../lib/user";
+import { cn, dateOf, go, num, share, today, useRoute, yuan } from "../lib/util";
 
 export default function Detail() {
   const id = Number(useRoute().parts[1]);
@@ -16,8 +16,71 @@ export default function Detail() {
   const g = data.byId.get(id);
   useEffect(() => { if (!g && data.status === "ready") void loadAll(); }, [id, data.status]);
   if (g) return <Body key={g.id} g={g} />;
-  if (data.status === "loading" || data.loadingAll || data.loadedShards < data.meta.shards.length) return <><Skel h={360} /><Skel h={80} /><Skel h={400} /></>;
-  return <Empty title="目录里没有这款游戏">AppID {id} 可能是新上架、DLC 或被过滤的内容。<div className="mt-3"><a className="btn btn-main" href={`https://store.steampowered.com/app/${id}`} target="_blank" rel="noreferrer">在 Steam 查看<ExternalLink size={14} /></a></div></Empty>;
+  // 分片加载失败时不要再无限骨架屏，直接进入兜底页（里面可以重新读取）
+  if (data.status === "loading" || data.loadingAll || (!data.loadError && data.loadedShards < data.meta.shards.length)) return <><Skel h={360} /><Skel h={80} /><Skel h={400} /></>;
+  return <NotIndexed id={id} />;
+}
+
+/** 目录里还没有的游戏（刚上架 / DLC / 被过滤）：实时向 Steam 要一份资料，至少能看、能收藏 */
+function NotIndexed({ id }: { id: number }) {
+  const [nonce, setNonce] = useState(0);
+  const app = useAsync(`steam-${id}-${nonce}`, () => steamApp(id));
+  const np = useAsync(`np-${id}`, () => live<{ players: number }>(id, "players"));
+  const own = watchlist.use();
+  const watched = own.some((w) => w.id === id);
+  const a = app.data;
+  const steam = `https://store.steampowered.com/app/${id}`;
+  if (app.loading) return <><Skel h={300} /><Skel h={110} /></>;
+  if (!a) {
+    return (
+      <Empty title="目录里没有这款游戏">
+        AppID {id} 可能是刚上架、DLC、原声带或被过滤的内容；Steam 商店接口也没有返回资料。
+        <div className="mt-3 flex flex-wrap justify-center gap-2">
+          <a className="btn btn-main" href={steam} target="_blank" rel="noreferrer">在 Steam 查看<ExternalLink size={14} /></a>
+          <button className="btn" onClick={() => setNonce((x) => x + 1)}>重新读取</button>
+        </div>
+        <p className="mb-0 mt-3 text-[12.5px] leading-relaxed text-faint">目录由采集脚本每天重建一次，新收录的游戏会自动补上完整详情。</p>
+      </Empty>
+    );
+  }
+  return (
+    <>
+      <div className="panel overflow-hidden">
+        <div className="relative aspect-[460/215] max-h-[240px] w-full overflow-hidden bg-raise">
+          {a.header ? <img src={a.header} alt="" className="h-full w-full object-cover" /> : null}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 p-3 text-white">
+            <div className="text-[12.5px] text-white/75">未收录 · 资料实时来自 Steam 商店</div>
+            <h1 className="m-0 text-[22px] font-extrabold leading-tight [text-shadow:0_1px_12px_rgb(0_0_0/.5)]">{a.name}</h1>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-1.5 p-3">
+          {a.release ? <span className="tag">{a.release}</span> : null}
+          {a.dev.length > 0 ? <span className="tag">开发 {a.dev.join(" / ")}</span> : null}
+          {a.pub.length > 0 ? <span className="tag">发行 {a.pub.join(" / ")}</span> : null}
+          {a.genres.slice(0, 3).map((t) => <span key={t} className="tag">{t}</span>)}
+          {a.free ? <span className="tag">免费</span> : a.price ? <span className="tag">{a.price.discount ? <><s className="mr-1 text-faint">{a.price.original}</s>-{a.price.discount}% </> : null}{yuan(a.price.cents)}</span> : null}
+          {np.data?.players != null ? <span className="tag">当前在线 {num(np.data.players)}</span> : null}
+          <span className="ml-auto flex flex-wrap gap-1.5">
+            <button className={cn("btn btn-sm", watched && "btn-on")} onClick={() => toggleWatch(id, a.price?.cents ?? 0)}>{watched ? "已在收藏夹" : "加入收藏"}</button>
+            <a className="btn btn-sm" href={`#/compare?ids=${id}`}>加入对比</a>
+            <a className="btn btn-sm" href={steam} target="_blank" rel="noreferrer">Steam<ExternalLink size={13} /></a>
+          </span>
+        </div>
+      </div>
+      {a.desc ? <Panel title="简介" extra={<span className="text-[12.5px] text-faint">Steam 商店原文</span>}><p className="m-0 whitespace-pre-line text-[14.5px] leading-relaxed text-mute">{a.desc}</p></Panel> : null}
+      {a.shots.length > 0 ? (
+        <Panel title="截图">
+          <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
+            {a.shots.map((src) => <a key={src} href={src} target="_blank" rel="noreferrer" className="overflow-hidden rounded-lg bg-raise"><img src={src} alt="" loading="lazy" className="aspect-video w-full object-cover transition-transform hover:scale-[1.03]" /></a>)}
+          </div>
+        </Panel>
+      ) : null}
+      <p className="m-0 text-[12.5px] leading-relaxed text-faint">
+        采集脚本每天北京时间 03:17 重建一次目录（在线人数、评价分布、价格历史都在其中）。这款游戏还没进目录，所以先给出 Steam 上的资料；收录后这里会自动变成完整详情页。
+      </p>
+    </>
+  );
 }
 
 /** 详情文本优先用全库分桶；缺失时走云端 pp_live 实时查询 */
@@ -154,13 +217,6 @@ function Regions({ id }: { id: number }) {
       {empty && <p className="m-0 mt-1.5 text-[12px] leading-relaxed text-faint">各区实时价来自云端查询（Supabase + Steam 接口），当前连不上时显示「—」；国区价格仍取自本地目录。</p>}
     </>
   );
-}
-
-function Countdown({ end }: { end: number }) {
-  const [, tick] = useState(0);
-  useEffect(() => { const t = setInterval(() => tick((x) => x + 1), 1000); return () => clearInterval(t); }, []);
-  const left = end - Date.now() / 1000;
-  return left > 0 ? <div className="text-[13px] text-accent">优惠剩余 <b className="num">{countdown(left)}</b></div> : null;
 }
 
 const SECTIONS = [["overview", "总览"], ["similar", "相似游戏"], ["players", "在线人数"], ["reviews", "评测分析"], ["price", "价格"], ["ach", "成就"], ["support", "语言支持"], ["news", "更新动态"]] as const;

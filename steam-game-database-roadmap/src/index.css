@@ -123,9 +123,14 @@ kbd { display: inline-block; min-width: 18px; padding: 0 5px; border: 1px solid 
   .card img { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
   .card:hover img { transform: scale(1.045); }
   .tbl { width: 100%; }
-  .tbl-row { display: grid; align-items: center; column-gap: 12px; padding: var(--row-pad) 10px; border-top: 1px solid var(--line); transition: background .12s; }
-  .tbl-row:hover { background: var(--raise); }
-  .tbl-head { display: grid; align-items: center; column-gap: 12px; padding: 6px 10px; font-size: 12.5px; color: var(--faint); position: sticky; top: var(--hdr); z-index: 10; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .tbl-row { position: relative; display: grid; align-items: center; column-gap: 12px; padding: var(--row-pad) 10px; border-top: 1px solid var(--line); transition: background .12s; }
+  .tbl-row:hover { background: color-mix(in srgb, var(--accent) 7%, var(--raise)); }
+  /* 表头吸顶：需要页面级滚动容器（父级不能是 overflow:hidden，否则 sticky 会相对父级偏移把首行压住），
+     所以承载表头的 panel 用 overflow: clip；z-index 低于顶部导航（40），高于行（0） */
+  .tbl-head { display: grid; align-items: center; column-gap: 12px; padding: 6px 10px; font-size: 12.5px; color: var(--faint); position: sticky; top: var(--hdr); z-index: 30; background: var(--panel); border-bottom: 1px solid var(--line); transition: box-shadow .18s; }
+  .tbl-head.is-stuck { box-shadow: 0 12px 18px -16px rgb(0 0 0 / .55), 0 1px 0 var(--line); }
+  .tbl-row::after { content: ""; position: absolute; left: 0; top: 4px; bottom: 4px; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent); opacity: 0; transition: opacity .14s; }
+  .tbl-row:hover::after { opacity: .95; }
   .tip-card { border-radius: 9px; border: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 94%, transparent); box-shadow: var(--shadow-pop); backdrop-filter: blur(8px); }
 }
 

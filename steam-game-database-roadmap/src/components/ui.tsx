@@ -2,7 +2,7 @@ import { ChevronLeft, ChevronRight, GitCompareArrows, Heart } from "lucide-react
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { F, art, imageChain, isNew, loadInfo, shotChain, useData, type Game, type Info } from "../lib/data";
 import { compare, toggleCompare, toggleWatch, watchlist } from "../lib/user";
-import { cn, dateOfDay, go, num, settings, today, yuan } from "../lib/util";
+import { cn, countdown, dateOfDay, go, num, settings, today, yuan } from "../lib/util";
 
 export const toneOf = (p: number) => (p < 0 ? "var(--faint)" : p >= 80 ? "var(--up)" : p >= 70 ? "#b9cc4d" : p >= 40 ? "var(--warn)" : "var(--down)");
 export const toneName = (p: number, n: number) =>
@@ -270,3 +270,16 @@ export const releaseText = (g: Game) => (g.flags & F.soon ? (g.day >= today() ? 
 /** 别名：旧页面仍用 Cover / Wide */
 export const Cover = Card;
 export const Wide = Card;
+
+/** 倒计时：只让自己每秒重渲染，避免整页 refresh */
+export function Countdown({ end, prefix = "剩余", inline = false, className }: { end: number; prefix?: string; inline?: boolean; className?: string }) {
+  const [, tick] = useState(0);
+  useEffect(() => {
+    const t = setInterval(() => tick((x) => x + 1), 1000);
+    return () => clearInterval(t);
+  }, []);
+  const left = end - Date.now() / 1000;
+  if (left <= 0) return null;
+  const body = <>{prefix} <b className="num">{countdown(left)}</b></>;
+  return inline ? <span className={cn("text-accent", className)}>{body}</span> : <div className={cn("text-[13px] text-accent", className)}>{body}</div>;
+}
