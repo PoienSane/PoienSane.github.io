@@ -75,14 +75,15 @@ export default function Insights() {
     if (!devs.data) return [];
     const out: { name: string; games: number; reviews: number; rating: number; top: number }[] = [];
     for (const [name, ids] of Object.entries(devs.data)) {
-      let reviews = 0, pos = 0, best: Game | undefined;
+      let reviews = 0, ratedReviews = 0, positive = 0, best: Game | undefined;
       for (const id of ids) {
         const g = data.byId.get(id);
         if (!g || (tag && !g.tags.includes(tag))) continue;
-        reviews += g.count; pos += (g.count * Math.max(0, g.pct)) / 100;
+        reviews += g.count;
+        if (g.count > 0 && g.pct >= 0) { ratedReviews += g.count; positive += (g.count * g.pct) / 100; }
         if (!best || g.count > best.count) best = g;
       }
-      if (best && reviews >= 5000) out.push({ name, games: ids.length, reviews, rating: Math.round((pos / reviews) * 100), top: best.id });
+      if (best && reviews >= 5000) out.push({ name, games: ids.length, reviews, rating: ratedReviews ? Math.round((positive / ratedReviews) * 100) : 0, top: best.id });
     }
     return out.sort((a, b) => b[devSort] - a[devSort] || b.reviews - a.reviews).slice(0, 20);
   }, [devs.data, data.games, devSort, tag]);
@@ -106,7 +107,7 @@ export default function Insights() {
       <div className="grid grid-cols-2 gap-2 md:grid-cols-5">
         <Kpi label="游戏总数" value={games.length.toLocaleString("zh-CN")} />
         <Kpi label="累计评测" value={num(stats.reviews)} />
-        <Kpi label="付费游戏中位价" value={`¥${(stats.medPrice / 100).toFixed(0)}`} />
+        <Kpi label="付费游戏中位价" value={stats.medPrice > 0 ? `¥${(stats.medPrice / 100).toFixed(0)}` : "暂无"} sub={stats.medPrice > 0 ? "按当前已知价格统计" : "当前筛选下没有可比的付费价格"} />
         <Kpi label="不足 10 评测" value={`${((stats.noReview / (stats.out || 1)) * 100).toFixed(0)}%`} sub="已发售作品中" color="var(--down)" />
         <Kpi label="待发售" value={num(stats.soon)} />
       </div>

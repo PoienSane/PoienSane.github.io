@@ -253,7 +253,7 @@ export function Donut({ data, size = 148, center }: { data: { label: string; val
 }
 
 export interface Dot { x: number; y: number; r: number; label: string; key: string }
-/** 气泡图：x 游戏数量（对数）、y 好评率、面积 = 总评测数 */
+/** 气泡图：x 游戏数量（对数）、y 好评率、面积 = 总评测数；标签只在指向时显示，避免密集类型名互相压住。 */
 export function Bubbles({ data, height = 330, onPick, xLabel, yLabel }: { data: Dot[]; height?: number; onPick?: (d: Dot) => void; xLabel: string; yLabel: string }) {
   const [ref, w] = useWidth<HTMLDivElement>();
   const [h, setH] = useState<Dot | null>(null);
@@ -261,37 +261,54 @@ export function Bubbles({ data, height = 330, onPick, xLabel, yLabel }: { data: 
   if (!data.length) return <div ref={ref} style={{ height }} className="grid place-items-center text-faint">暂无可绘制的数据</div>;
   const lx = data.map((d) => Math.log10(Math.max(1, d.x)));
   const x0 = Math.min(...lx), x1 = Math.max(...lx);
-  const y0 = Math.floor(Math.min(...data.map((d) => d.y)) - 2), y1 = Math.ceil(Math.max(...data.map((d) => d.y)) + 2);
+  const y0 = Math.max(0, Math.floor(Math.min(...data.map((d) => d.y)) - 3));
+  const y1 = Math.min(100, Math.ceil(Math.max(...data.map((d) => d.y)) + 3));
   const rm = Math.max(...data.map((d) => d.r), 1);
-  const L = 46, R = 14;
+  const L = 46, R = 14, T = 18, B = 34;
   const X = (x: number) => L + ((Math.log10(Math.max(1, x)) - x0) / (x1 - x0 || 1)) * (w - L - R);
-  const Y = (y: number) => 16 + (1 - (y - y0) / (y1 - y0 || 1)) * (height - 46);
-  const radius = (d: Dot) => 5 + Math.sqrt(d.r / rm) * 22;
+  const Y = (y: number) => T + (1 - (y - y0) / (y1 - y0 || 1)) * (height - T - B);
+  // Radius follows square-root scale (area, not diameter, tracks review volume) with a tighter cap
+  // so the biggest tags do not swallow nearby data points on narrow screens.
+  const radius = (d: Dot) => 4 + Math.sqrt(d.r / rm) * Math.min(18, Math.max(13, w * 0.025));
   const xticks = [0, 0.25, 0.5, 0.75, 1].map((k) => 10 ** (x0 + (x1 - x0) * k));
   return (
     <div ref={ref} className="relative min-w-0 select-none" style={{ height }}>
-      <svg width={w} height={height} className="block" onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setAt({ x: e.clientX - r.left, y: e.clientY - r.top }); }} onPointerLeave={() => setH(null)}>
+      <svg width={w} height={height} className="block touch-pan-y" role="group" aria-label={`${xLabel}与${yLabel}气泡图。圆面积表示评测量，聚焦或指向圆点查看详情。`}
+        onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setAt({ x: e.clientX - r.left, y: e.clientY - r.top }); }} onPointerLeave={() => setH(null)}>
         {[0, 1, 2, 3, 4].map((i) => {
           const v = y0 + ((y1 - y0) * i) / 4;
-          return <g key={i}><line x1={L} x2={w - R} y1={Y(v)} y2={Y(v)} stroke="var(--line)" /><text x={L - 7} y={Y(v) + 4} fontSize="12" fill="var(--faint)" textAnchor="end">{v.toFixed(0)}%</text></g>;
+          return <g key={i}><line x1={L} x2={w - R} y1={Y(v)} y2={Y(v)} stroke="var(--line)" strokeDasharray={i === 0 ? undefined : "2 4"} /><text x={L - 7} y={Y(v) + 4} fontSize="12" fill="var(--faint)" textAnchor="end">{v.toFixed(0)}%</text></g>;
         })}
-        {xticks.map((v, i) => <text key={i} x={X(v)} y={height - 20} fontSize="12" fill="var(--faint)" textAnchor="middle">{num(Math.round(v))}</text>)}
-        {data.map((d, i) => (
-          <g key={d.key} onPointerEnter={() => setH(d)} onClick={() => onPick?.(d)} className="cursor-pointer">
-            <circle cx={X(d.x)} cy={Y(d.y)} r={radius(d)} fill={PALETTE[i % PALETTE.length]} fillOpacity={h?.key === d.key ? 0.85 : 0.32} stroke={PALETTE[i % PALETTE.length]} strokeWidth={h?.key === d.key ? 2 : 1} />
-            {(w > 640 ? i < 22 : i < 8) && <text x={X(d.x)} y={Y(d.y) + 4} fontSize="12" textAnchor="middle" fill={h?.key === d.key ? "#fff" : "var(--fg)"} className="pointer-events-none">{d.label}</text>}
-          </g>
-        ))}
+        {xticks.map((v, i) => <text key={i} x={X(v)} y={height - 20} fontSize="12" fill="var(--faint)" textAnchor={i === 0 ? "start" : i === xticks.length - 1 ? "end" : "middle"}>{num(Math.round(v))}</text>)}
+        {data.map((d, i) => {
+          const active = h?.key === d.key;
+          const color = PALETTE[i % PALETTE.length];
+          return (
+            <g key={d.key} className="cursor-pointer outline-none" role="button" tabIndex={0}
+              aria-label={`${d.label}：${num(d.x)} 款，中位好评 ${d.y.toFixed(0)}%，累计 ${num(d.r)} 条评测`}
+              onPointerEnter={() => setH(d)} onFocus={() => setH(d)} onBlur={() => setH(null)} onClick={() => onPick?.(d)}
+              onKeyDown={(e) => { if ((e.key === "Enter" || e.key === " ") && onPick) { e.preventDefault(); onPick(d); } }}>
+              <circle cx={X(d.x)} cy={Y(d.y)} r={radius(d)} fill={color} fillOpacity={active ? 0.82 : 0.42}
+                stroke={active ? "var(--fg)" : "var(--panel)"} strokeWidth={active ? 2 : 1.5} style={{ transition: "fill-opacity .14s, r .14s" }} />
+              <title>{d.label} · {num(d.x)} 款 · 中位好评 {d.y.toFixed(0)}% · {num(d.r)} 条评测</title>
+            </g>
+          );
+        })}
         <text x={w - R} y={height - 4} textAnchor="end" fontSize="11.5" fill="var(--faint)">{xLabel} →</text>
         <text x={2} y={11} fontSize="11.5" fill="var(--faint)">↑ {yLabel}</text>
       </svg>
       {h && (
         <FollowTip x={at.x} y={at.y} width={w} height={height}>
-          <b>{h.label}</b>
+          <b className="block max-w-[220px] truncate">{h.label}</b>
           <div className="mt-0.5 text-mute">{num(h.x)} 款 · 中位好评 {h.y.toFixed(0)}%</div>
           <div className="text-faint">累计 {num(h.r)} 条评测</div>
+          {onPick && <div className="mt-0.5 text-[11.5px] text-accent">点击查看该类型 →</div>}
         </FollowTip>
       )}
+      <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1 text-[11.5px] text-mute" aria-label="游戏数量最多的类型">
+        {data.slice(0, 8).map((d, i) => <span key={d.key} className="inline-flex max-w-full items-center gap-1"><i className="size-2 shrink-0 rounded-full" style={{ background: PALETTE[i % PALETTE.length] }} /><span className="max-w-[150px] truncate">{d.label}</span></span>)}
+        {data.length > 8 && <span className="text-faint">其余类型可指向气泡查看</span>}
+      </div>
     </div>
   );
 }
@@ -391,17 +408,20 @@ export function Treemap({ data, height = 320, onPick }: { data: Cell[]; height?:
     if (bw >= bh) { split(list.slice(0, i), x, y, bw * k, bh); split(list.slice(i), x + bw * k, y, bw * (1 - k), bh); }
     else { split(list.slice(0, i), x, y, bw, bh * k); split(list.slice(i), x, y + bh * k, bw, bh * (1 - k)); }
   };
-  split([...data].sort((a, b) => b.value - a.value), 0, 0, w, height);
+  split([...data].filter((d) => Number.isFinite(d.value) && d.value > 0).sort((a, b) => b.value - a.value), 0, 0, w, height);
   return (
-    <div ref={ref} className="relative min-w-0" style={{ height }}>
-      {boxes.map((b) => (
-        <button key={b.key} onClick={() => onPick?.(b)} title={`${b.label} · ${b.sub}`}
-          className="absolute overflow-hidden rounded-[4px] border-2 border-[var(--panel)] p-1 text-left text-white hover:brightness-125"
+    <div ref={ref} className="relative min-w-0 overflow-hidden rounded-lg" style={{ height }} role="group" aria-label="游戏类型矩形版图；面积代表数量，颜色代表指标">
+      {boxes.map((b) => {
+        const showSub = b.w >= 112 && b.h >= 52;
+        const showName = b.w >= 58 && b.h >= 28;
+        return <button key={b.key} type="button" onClick={() => onPick?.(b)} title={`${b.label} · ${b.sub}`} aria-label={`${b.label}：${b.sub}`}
+          className="absolute flex min-w-0 flex-col justify-center overflow-hidden rounded-[5px] border border-[var(--panel)]/80 px-1.5 text-left text-white transition-[filter,box-shadow] hover:z-10 hover:brightness-110 hover:shadow-lg focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-accent"
           style={{ left: b.x, top: b.y, width: b.w, height: b.h, background: b.color }}>
-          {b.w > 46 && b.h > 22 && <div className="truncate text-[12.5px] font-bold leading-tight">{b.label}</div>}
-          {b.w > 70 && b.h > 40 && <div className="num truncate text-[12px] opacity-80">{b.sub}</div>}
-        </button>
-      ))}
+          {showName && <span className="block truncate text-[11px] font-bold leading-tight sm:text-[12px]">{b.label}</span>}
+          {showSub && <span className="num mt-0.5 block truncate text-[10.5px] leading-tight opacity-85">{b.sub}</span>}
+        </button>;
+      })}
+      {!boxes.length && <div className="grid h-full place-items-center text-sm text-faint">暂无可展示的类型</div>}
     </div>
   );
 }

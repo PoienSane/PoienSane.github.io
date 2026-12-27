@@ -378,26 +378,47 @@ export function completeHist(h: [number, number, number][] = []) {
 const CDN = [
   (id: number) => `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}`,
   (id: number) => `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${id}`,
+  (id: number) => `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}`,
 ];
-export const asset = (id: number, file: string) => `${CDN[0](id)}/${file}`;
-export function imageChain(g: { id: number; header: string }, kind: "wide" | "portrait" | "hero" | "thumb" = "wide") {
+function assetCandidates(id: number, file: string) {
+  if (/^https?:\/\//i.test(file)) {
+    const match = file.match(/\/store_item_assets\/steam\/apps\/\d+\/(.+)$/);
+    const urls = [file, file.replace("shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com")];
+    if (match) urls.push(`${CDN[2](id)}/${match[1]}`);
+    return [...new Set(urls)];
+  }
+  const path = file.replace(/^\/?(?:store_item_assets\/)?steam\/apps\/[0-9]+\//, "").replace(/^\/+/, "");
+  return CDN.map((base) => `${base(id)}/${path}`);
+}
+export const asset = (id: number, file: string) => assetCandidates(id, file)[0];
+export function imageChain(g: { id: number; header: string }, kind: "wide" | "portrait" | "hero" | "thumb" = "wide", preferred?: string) {
   const x = art[g.id];
   const dir = g.header?.includes("/") ? g.header.split("/")[0] + "/" : "";
   const header = g.header || "header.jpg";
   const files: string[] = [];
+  if (preferred) files.push(preferred);
   if (kind === "portrait" && x?.[1] !== "-") files.push(x?.[1] || "library_600x900.jpg");
   if (kind === "hero") files.push("library_hero.jpg", "page_bg_raw.jpg");
   if (kind === "thumb") files.push(`${dir}capsule_231x87.jpg`, header);
   else files.push(x?.[0] || `${dir}capsule_616x353.jpg`, header);
   files.push("header.jpg");
-  return [...new Set(files)].flatMap((file) => CDN.map((b) => `${b(g.id)}/${file}`));
+  return [...new Set(files.flatMap((file) => assetCandidates(g.id, file)))];
 }
-/** 截图链：small=true 时优先 600×338 缩略图 */
-export const shotChain = (s: string, small = true) =>
-  ["shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com"].flatMap((host) => {
-    const full = `https://${host}/store_item_assets/${s}`;
-    return small ? [full.replace(/\.jpg$/, ".600x338.jpg"), full] : [full];
-  });
+/** 截图链：先试 600×338 缩略图（正确保留 Steam 的 ?t= 查询串），再试原图与 CDN 镜像。 */
+export const shotChain = (s: string, small = true) => {
+  const path = s.replace(/^https?:\/\/[^/]+\//i, "").replace(/^\/?(?:store_item_assets\/)?/, "");
+  const direct = /^https?:\/\//i.test(s);
+  const appPath = path.match(/^steam\/apps\/(\d+)\/(.+)$/);
+  const variants = (url: string) => small ? [url.replace(/\.jpg(?=[?#]|$)/i, ".600x338.jpg"), url] : [url];
+  if (direct) {
+    const urls = [s, s.replace("shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com")];
+    if (appPath) urls.push(`https://cdn.cloudflare.steamstatic.com/steam/apps/${appPath[1]}/${appPath[2]}`);
+    return [...new Set(urls.flatMap(variants))];
+  }
+  const urls = ["shared.akamai.steamstatic.com", "shared.fastly.steamstatic.com"].map((host) => `https://${host}/store_item_assets/${path}`);
+  if (appPath) urls.push(`https://cdn.cloudflare.steamstatic.com/steam/apps/${appPath[1]}/${appPath[2]}`);
+  return [...new Set(urls.flatMap(variants))];
+};
 export const iconUrl = (g: { id: number; icon: string }) =>
   g.icon ? `https://shared.akamai.steamstatic.com/community_assets/images/apps/${g.id}/${g.icon}.jpg` : "";
 
