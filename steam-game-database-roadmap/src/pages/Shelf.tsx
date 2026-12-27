@@ -5,7 +5,7 @@ import { Empty, Head, Kpi, Line, Panel, Seg, Wide } from "../components/ui";
 import { useSession } from "../lib/cloud";
 import { useData, type Game } from "../lib/data";
 import { STATUS, STATUS_ORDER, budget, clearWatch, recent, watchStatus, watchSummary, watchlist, type Status } from "../lib/user";
-import { askNotify, cn, notifySupported, num, signed, toast, yuan } from "../lib/util";
+import { askNotify, cn, knapsack, notifySupported, num, signed, toast, yuan } from "../lib/util";
 
 export default function Shelf() {
   const data = useData();
@@ -29,15 +29,17 @@ export default function Shelf() {
       .map((w) => ({ w, g: data.byId.get(w.id) }))
       .filter((x): x is { w: typeof list[number]; g: Game } => !!x.g && x.g.price > 0)
       .sort((a, b) => b.g.value - a.g.value || b.g.wilson - a.g.wilson);
-    if (!cap) return { picks: [], total: 0, saved: 0, left: 0, all: pool.length };
+    if (!cap) return { picks: [], total: 0, saved: 0, left: 0, all: pool.length, gain: 0 };
+    // 贪心（按入手分依次装入）作为对照，DP 结果一定不差于它
     let left = cap;
-    const picks: typeof pool = [];
-    for (const x of pool) {
-      if (x.g.price <= left) { picks.push(x); left -= x.g.price; }
-    }
+    let greedy = 0;
+    for (const x of pool) if (x.g.price <= left) { greedy += x.g.value; left -= x.g.price; }
+    // 0/1 背包：同样预算下最大化总入手分
+    const picks = knapsack(pool, cap, (x) => x.g.price, (x) => x.g.value).sort((a, b) => b.g.value - a.g.value);
     const total = picks.reduce((a, x) => a + x.g.price, 0);
     const saved = picks.reduce((a, x) => a + Math.max(0, (x.g.original || x.g.price) - x.g.price), 0);
-    return { picks, total, saved, left, all: pool.length };
+    const gain = picks.reduce((a, x) => a + x.g.value, 0) - greedy;
+    return { picks, total, saved, left: cap - total, all: pool.length, gain };
   }, [list, cap, data.games.length]);
 
   return (
@@ -76,6 +78,7 @@ export default function Shelf() {
                   <span>合计 <b className="num text-fg">{yuan(plan.total)}</b></span>
                   <span className="text-up">省 {yuan(plan.saved)}</span>
                   <span>剩余 <b className="num">{yuan(plan.left)}</b></span>
+                  {plan.gain > 0 && <span className="text-accent" title="同样的预算，背包最优解比按分数顺次装箱多出来的总入手分">最优 +{plan.gain} 入手分</span>}
                 </div>
                 {plan.picks.length ? (
                   <div className="max-h-52 overflow-y-auto">

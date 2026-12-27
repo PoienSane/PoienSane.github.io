@@ -145,6 +145,66 @@ export function countdown(secondsLeft: number) {
   return d > 0 ? `${d} 天 ${pad(h)}:${pad(m)}` : `${pad(h)}:${pad(m)}:${pad(sec)}`;
 }
 export const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n));
+/** 二分：小于 v 的元素个数（数组必须已升序） */
+export function lowerBound(a: readonly number[], v: number) {
+  let lo = 0, hi = a.length;
+  while (lo < hi) {
+    const m = (lo + hi) >> 1;
+    if (a[m] < v) lo = m + 1; else hi = m;
+  }
+  return lo;
+}
+/**
+ * 0/1 背包：在预算内让总价值最大（收藏夹预算规划用，替代原来的贪心装箱）。
+ * 价格按 ¥1 量化并截断容量上限，保证最坏情况下的时间/内存可控。
+ */
+export function knapsack<T>(items: readonly T[], cap: number, price: (x: T) => number, value: (x: T) => number): T[] {
+  if (cap <= 0 || !items.length) return [];
+  const W = Math.min(20000, Math.floor(cap / 100));
+  if (W <= 0) return [];
+  const n = Math.min(items.length, 160);
+  const w = new Int32Array(n), v = new Float64Array(n);
+  for (let i = 0; i < n; i++) {
+    w[i] = Math.max(1, Math.ceil(price(items[i]) / 100));
+    v[i] = Math.max(0, value(items[i]));
+  }
+  const dp = new Float64Array(W + 1);
+  const take = new Uint8Array((n + 1) * (W + 1));
+  for (let i = 0; i < n; i++) {
+    const wi = w[i], vi = v[i], row = (i + 1) * (W + 1);
+    for (let c = W; c >= wi; c--) {
+      const cand = dp[c - wi] + vi;
+      if (cand > dp[c]) { dp[c] = cand; take[row + c] = 1; }
+    }
+  }
+  const out: T[] = [];
+  let c = W;
+  for (let i = n; i > 0; i--) {
+    if (take[i * (W + 1) + c]) { out.push(items[i - 1]); c -= w[i - 1]; }
+  }
+  return out.reverse();
+}
+/**
+ * 只要前 k 个时的取法：O(n) 插入到长度 ≤ k 的有序表，避免对十几万条做全排序。
+ * cmp 返回负数表示 a 排在 b 前面（和 Array#sort 一致）。
+ */
+export function topBy<T>(arr: readonly T[], cmp: (a: T, b: T) => number, k: number): T[] {
+  if (k <= 0 || !arr.length) return [];
+  if (arr.length <= k) return [...arr].sort(cmp);
+  const out: T[] = [];
+  for (const x of arr) {
+    if (out.length < k) {
+      out.push(x);
+      if (out.length === k) out.sort(cmp);
+      continue;
+    }
+    if (cmp(x, out[k - 1]) >= 0) continue;
+    let i = k - 1;
+    while (i > 0 && cmp(x, out[i - 1]) < 0) { out[i] = out[i - 1]; i--; }
+    out[i] = x;
+  }
+  return out;
+}
 export const median = (a: number[]) => {
   if (!a.length) return 0;
   const s = [...a].sort((x, y) => x - y);
@@ -194,7 +254,11 @@ const onHash = (l: () => void) => {
 export const useRoute = () => useSyncExternalStore(onHash, parseRoute, () => EMPTY);
 export function go(to: string, replace = false) {
   const next = to.startsWith("#") ? to.slice(1) : to;
-  if (parseRoute().path === next) return;
+  // 只有「路径 + 查询串」都一致才算原地跳转；否则从 /library?q=x 回 /library 会清不掉筛选
+  const r = parseRoute();
+  const curQ = r.q.toString();
+  const [np, nq = ""] = next.split("?");
+  if (r.path === np && nq === curQ) return;
   if (replace) {
     history.replaceState(history.state, "", `#${next}`);
     dispatchEvent(new HashChangeEvent("hashchange"));

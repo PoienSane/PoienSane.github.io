@@ -190,16 +190,41 @@ export default function App() {
     } catch { /* 部分浏览器禁止页面内通知 */ }
   }, [data.status, data.loadedShards]);
 
+  const pageTitle = key === "game"
+    ? data.byId.get(Number(route.parts[1]))?.name
+    : (NAV.find((n) => n[0] === key)?.[1] ?? (key === "settings" ? "设置" : key === "compare" ? "对比" : ""));
   useEffect(() => {
+    document.title = `${pageTitle || "Steam 游戏数据"} · PlayPulse`;
+    // 游戏资料是异步补进来的，标题要在拿到名字后再刷一次
+  }, [route.path, data.status, pageTitle]);
+
+  // 记住每个页面离开时的滚动位置：从详情返回长列表不会被打回顶部
+  const scrolls = useRef(new Map<string, number>());
+  const lastY = useRef(0);
+  const prevPath = useRef<string | null>(null);
+  useEffect(() => {
+    const onScroll = () => { lastY.current = scrollY; };
+    addEventListener("scroll", onScroll, { passive: true });
+    return () => removeEventListener("scroll", onScroll);
+  }, []);
+  useEffect(() => {
+    const prev = prevPath.current;
+    if (prev === route.path) return;
+    if (prev !== null) scrolls.current.set(prev, lastY.current);
+    const y = scrolls.current.get(route.path) ?? 0;
+    prevPath.current = route.path;
+    lastY.current = 0;
     scrollTo(0, 0);
-    const name = key === "game" ? data.byId.get(Number(route.parts[1]))?.name : NAV.find((n) => n[0] === key)?.[1];
-    document.title = `${name || "Steam 游戏数据"} · PlayPulse`;
-  }, [route.path, data.status]);
+    if (y > 0) requestAnimationFrame(() => { scrollTo(0, y); lastY.current = y; });
+  }, [route.path]);
 
   const Page = PAGES[key];
   const loaded = data.games.length;
   const total = data.meta.total;
   const loading = data.status === "ready" && data.loadedShards < data.meta.shards.length;
+  // 进度按「已加载分片」算：隐藏成人内容时 games.length 永远到不了 meta.total，用条数会卡在 95%
+  const shards = data.meta.shards.length;
+  const progress = shards ? data.loadedShards / shards : 0;
   const ready = data.status === "ready" || data.games.length > 0 || key === "settings";
 
   return (
@@ -227,8 +252,8 @@ export default function App() {
           <a className="btn !px-2" href="#/settings" aria-label="设置与账号"><SettingsIcon size={16} /></a>
         </div>
         {loading && (
-          <div className="relative h-[3px] bg-line" title={`正在加载全库 ${num(loaded)} / ${num(total)}`}>
-            <div className="h-full bg-accent transition-all duration-500" style={{ width: `${(loaded / (total || 1)) * 100}%` }} />
+          <div className="relative h-[3px] bg-line" title={`正在加载全库 ${num(loaded)} / ${num(total)}（分片 ${data.loadedShards}/${shards}）`}>
+            <div className="h-full bg-accent transition-all duration-500" style={{ width: `${Math.max(4, progress * 100)}%` }} />
           </div>
         )}
       </header>

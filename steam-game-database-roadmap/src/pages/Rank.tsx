@@ -4,7 +4,7 @@ import { BumpChart, PALETTE, Spark, TimeChart } from "../components/charts";
 import { Actions, Cover, Delta, Img, Live, More, Panel, Price, Score, Seg, Skel, released } from "../components/ui";
 import { useData, type Game } from "../lib/data";
 import { useBoard, useSite, type Ranked } from "../lib/hooks";
-import { ago, cn, go, num, setQuery, today, useRoute } from "../lib/util";
+import { ago, cn, go, num, setQuery, today, topBy, useRoute } from "../lib/util";
 
 type Board = "live" | "peak" | "rising" | "week" | "rated" | "reviews" | "fresh" | "year" | "value" | "cn";
 const BOARDS: [Board, string][] = [["live", "实时在线"], ["peak", "区间峰值"], ["rising", "飙升榜"], ["week", "周热玩"], ["fresh", "新品热度"], ["rated", "好评榜"], ["year", "年度佳作"], ["value", "性价比"], ["cn", "中文口碑"], ["reviews", "评测总量"]];
@@ -75,7 +75,16 @@ export default function Rank() {
   const rows = useMemo(() => {
     const t = today();
     const has = (g: Game) => !tag || g.tags.includes(tag);
-    const pick = (f: (g: Game) => boolean, key: (g: Game) => number) => data.games.filter((g) => has(g) && f(g)).map((g) => [key(g), g] as const).sort((a, b) => b[0] - a[0]).slice(0, 500).map((x) => x[1]);
+    // 只取前 500：先算分数（单次遍历），再用定长有序表挑，避免给十万条建元组再整表排序
+    const pick = (f: (g: Game) => boolean, key: (g: Game) => number) => {
+      const ids: number[] = [], ks: number[] = [];
+      for (const g of data.games) {
+        if (!has(g) || !f(g)) continue;
+        ids.push(g.id); ks.push(key(g));
+      }
+      const order = topBy(ids.map((_, i) => i), (a, b) => ks[b] - ks[a], 500);
+      return order.map((i) => data.byId.get(ids[i])).filter((g): g is Game => !!g);
+    };
     const fromLive = (l: Ranked[]) => l.map((r) => r.g).filter(has);
     switch (board) {
       case "peak": return fromLive([...ranks].sort((a, b) => b.peak - a.peak));

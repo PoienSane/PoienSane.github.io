@@ -19,7 +19,14 @@ function Spotlight({ list }: { list: Ranked[] }) {
     const t = setTimeout(() => { setI((x) => (x + 1) % list.length); setShot(-1); }, 7000);
     return () => clearTimeout(t);
   }, [i, paused, list.length]);
-  useEffect(() => { setInfo(null); if (cur) void loadInfo(cur.g.id).then(setInfo); }, [cur?.g.id]);
+  // 切换焦点游戏时取消上一次请求的回填，否则上一款的简介/截图会盖到新游戏上
+  useEffect(() => {
+    setInfo(null);
+    if (!cur) return;
+    let alive = true;
+    void loadInfo(cur.g.id).then((x) => { if (alive) setInfo(x); });
+    return () => { alive = false; };
+  }, [cur?.g.id]);
   if (!cur) return <Skel h={430} />;
   const g = cur.g;
   const picture = shot >= 0 && info?.shots[shot] ? shotChain(info.shots[shot], false)[0] : "";
@@ -82,7 +89,9 @@ export default function Home() {
       newCount: g.reduce((n, x) => n + (released(x) && x.day > t - 30 ? 1 : 0), 0),
     };
   }, [data.games]);
-  const recents = recent.use().map((id) => data.byId.get(id)).filter((x): x is Game => !!x);
+  const recentIds = recent.use();
+  // 这里必须缓存：每次渲染都 .map 出新数组会让下面的 forYou 全表扫描每帧重算
+  const recents = useMemo(() => recentIds.map((id) => data.byId.get(id)).filter((x): x is Game => !!x), [recentIds, data.byId]);
   // 按收藏 + 最近浏览的口味（前三个标签的偏好度）推荐，冷启动时不显示
   const own = watchlist.use();
   const forYou = useMemo(() => {
@@ -96,7 +105,7 @@ export default function Home() {
       .filter((g) => !skip.has(g.id) && g.count > 500 && g.pct >= 80 && g.tags.filter((t) => top.includes(t)).length >= 2)
       .sort((a, b) => b.wilson * Math.log10(b.count + 10) - a.wilson * Math.log10(a.count + 10))
       .slice(0, 12);
-  }, [own, recents, data.games.length]);
+  }, [own, recents, data.games]);
   const movers = useMemo(() => ranks.filter((m) => m.base > 800 && m.series.length > 2).sort((a, b) => b.change - a.change), [ranks]);
   // 类型入口：一次遍历同时统计款数并挑一张封面，避免 12 次全表扫描
   const genres = useMemo(() => {

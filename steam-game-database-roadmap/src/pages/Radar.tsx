@@ -86,7 +86,8 @@ function CloudNew({ rows }: { rows: ReturnType<typeof useNewGames>["rows"] }) {
   const data = useData();
   const [n, setN] = useState(30);
   if (!rows?.length) return <Empty title="云端还没有新品记录">在 Supabase 执行 05 号 SQL 后，定时任务每 30 分钟抓取一次 Steam 最新发售与热门预告。</Empty>;
-  const list = [...rows].sort((a, b) => Date.parse(b.first_seen) - Date.parse(a.first_seen) || b.release - a.release);
+  // 时间戳先算一遍：原来在比较函数里 Date.parse，每次比较都解析两次字符串
+  const list = rows.map((r) => ({ r, t: Date.parse(r.first_seen) || 0 })).sort((a, b) => b.t - a.t || b.r.release - a.r.release).map((x) => x.r);
   return (
     <>
       <div className="wides">

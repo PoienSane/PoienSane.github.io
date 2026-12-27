@@ -4,7 +4,7 @@ import { Columns } from "../components/charts";
 import { Actions, Cover, Line, More, Panel, Wide, released } from "../components/ui";
 import { F, deckOf, search, useData, yearOf, type Game } from "../lib/data";
 import { saved } from "../lib/user";
-import { cn, num, setQuery, today, toast, useDebounced, useRoute } from "../lib/util";
+import { cn, exportCSV, num, setQuery, today, toast, useDebounced, useRoute } from "../lib/util";
 
 export const SORTS: [string, string, (a: Game, b: Game) => number][] = [
   ["hot", "热门（评测数）", (a, b) => b.count - a.count],
@@ -21,6 +21,11 @@ export const PRICE: [string, string, (g: Game) => boolean][] = [
   ["free", "免费", (g) => g.price === 0], ["0-20", "¥20 内", (g) => g.price > 0 && g.price <= 2000], ["20-50", "¥20-50", (g) => g.price > 2000 && g.price <= 5000],
   ["50-100", "¥50-100", (g) => g.price > 5000 && g.price <= 10000], ["100-200", "¥100-200", (g) => g.price > 10000 && g.price <= 20000], ["200+", "¥200+", (g) => g.price > 20000],
 ];
+/** 价格分档：直接算下标，比每个游戏跑一遍 6 个闭包快得多 */
+const priceBin = (g: Game) =>
+  g.price === 0 ? 0 : g.price < 0 ? -1 : g.price <= 2000 ? 1 : g.price <= 5000 ? 2 : g.price <= 10000 ? 3 : g.price <= 20000 ? 4 : 5;
+const VIEWS = ["cover", "wide", "list"] as const;
+type View = (typeof VIEWS)[number];
 const RATES: [number, string][] = [[0, "不限"], [70, "70%+"], [80, "80%+"], [90, "90%+"], [95, "95%+"]];
 const REVIEWS: [number, string][] = [[0, "不限"], [10, "10+"], [100, "100+"], [1000, "1千+"], [10000, "1万+"]];
 const FLAGS: [string, string, (g: Game) => boolean][] = [
@@ -43,7 +48,11 @@ export default function Library() {
   const min = Number(q.get("min") ?? 0);
   const year = Number(q.get("year") ?? 0);
   const sort = q.get("sort") ?? (text ? "match" : "hot");
-  const [view, setView] = useState<"cover" | "wide" | "list">(() => (localStorage.getItem("pp.libview") as "cover") || "cover");
+  const [view, setView] = useState<View>(() => {
+    const v = localStorage.getItem("pp.libview");
+    // 校验存储值：旧版本 / 手工写入的非法值会让三种视图都不渲染，页面空白
+    return v && (VIEWS as readonly string[]).includes(v) ? (v as View) : "cover";
+  });
   const [n, setN] = useState(60);
   const [allTags, setAllTags] = useState(false);
   const [tagQ, setTagQ] = useState("");
@@ -52,7 +61,7 @@ export default function Library() {
   useEffect(() => setN(60), [qs]);
   useEffect(() => localStorage.setItem("pp.libview", view), [view]);
 
-  const { rows, facets } = useMemo(() => {
+  const { rows, total, all, facets } = useMemo(() => {
     const base = text ? search(text, 3000) : data.games;
     const pf = PRICE.find((p) => p[0] === price)?.[2];
     const ff = FLAGS.filter((f) => flags.includes(f[0])).map((f) => f[2]);
@@ -67,12 +76,14 @@ export default function Library() {
       for (const t of g.tags) tagCount.set(t, (tagCount.get(t) ?? 0) + 1);
       const y = yearOf(g);
       if (y) years.set(y, (years.get(y) ?? 0) + 1);
-      const p = PRICE.findIndex((x) => x[2](g));
+      const p = priceBin(g);
       if (p >= 0) prices[p]++;
       if (g.pct >= 0 && g.count >= 10) scores[Math.min(9, Math.floor(g.pct / 10))]++;
     }
     const cmp = SORTS.find((s) => s[0] === sort)?.[2];
-    return { rows: cmp ? [...out].sort(cmp) : out, facets: { tags: [...tagCount].sort((a, b) => b[1] - a[1]), years, prices, scores } };
+    // 整表排一次即可：继续加载只是 slice，不再重算（原来每次换筛选 / 加载都要整表排序）
+    const rows = cmp ? [...out].sort(cmp) : out;
+    return { rows, total: out.length, all: out, facets: { tags: [...tagCount].sort((a, b) => b[1] - a[1]), years, prices, scores } };
   }, [data.games, qs]);
 
   const toggle = (key: "tags" | "f", list: (string | number)[], v: string | number) => setQuery({ [key]: (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]).join(",") });
@@ -101,7 +112,7 @@ export default function Library() {
     <>
       <div className="flex flex-wrap items-center gap-2">
         <h1 className="m-0 text-[20px] font-extrabold">游戏库</h1>
-        <span className="text-mute">符合条件 <b className="num text-[18px] text-accent">{rows.length.toLocaleString("zh-CN")}</b> / {num(data.games.length)} 款</span>
+        <span className="text-mute">符合条件 <b className="num text-[18px] text-accent">{num(total)}</b> / {num(data.games.length)} 款</span>
         <input className="input w-44" placeholder="名称内筛选" value={route.q.get("q") ?? ""} onChange={(e) => setQuery({ q: e.target.value })} />
         <span className="ml-auto flex flex-wrap items-center gap-2">
           <button className="btn lg:hidden" onClick={() => setDrawer(!drawer)}><SlidersHorizontal size={14} />筛选{active ? ` ${active}` : ""}</button>
@@ -112,6 +123,16 @@ export default function Library() {
           <span className="inline-flex gap-1">
             {([["cover", LayoutGrid, "封面"], ["wide", Star, "大图详情"], ["list", List, "紧凑列表"]] as const).map(([v, Icon, label]) => <button key={v} title={label} aria-label={label} className={cn("btn !px-2", view === v && "btn-on")} onClick={() => setView(v)}><Icon size={15} /></button>)}
           </span>
+          {total > 0 && (
+            <button className="btn" title="把当前筛选结果导出为 CSV" onClick={() => {
+              const list = all.slice(0, 20000);
+              exportCSV(`playpulse-${today()}-${list.length}.csv`, [
+                ["名称", "AppID", "发售日", "好评率%", "评测数", "现价(分)", "原价(分)", "折扣%", "在线", "标签"],
+                ...list.map((g) => [g.name, g.id, g.day ? new Date(g.day * 86400000).toISOString().slice(0, 10) : "", g.pct, g.count, g.price, g.original, g.discount, g.players, g.tags.map((t) => data.meta.tags[t] ?? t).join("|")]),
+              ]);
+              toast(`已导出 ${num(list.length)} 款`);
+            }}>导出 CSV</button>
+          )}
           {active > 0 && (
             <>
               <button className="btn" onClick={() => { const name = [...tags.map((t) => data.meta.tags[t]), text, price].filter(Boolean).join(" ") || `筛选 ${views.length + 1}`; saved.set((l) => [{ name, hash: location.hash, at: Date.now() }, ...l.filter((x) => x.name !== name)].slice(0, 12)); toast("已保存筛选"); }}>保存筛选</button>
@@ -146,7 +167,7 @@ export default function Library() {
           {view === "cover" && <div className="wides">{rows.slice(0, n).map((g) => <Cover key={g.id} g={g} />)}</div>}
           {view === "wide" && <div className="wides">{rows.slice(0, n).map((g) => <Wide key={g.id} g={g} desc />)}</div>}
           {view === "list" && <div className="panel p-1">{rows.slice(0, n).map((g) => <Line key={g.id} g={g} right={<span className="flex items-center gap-3"><span className="num text-[13px] text-mute max-sm:hidden">{g.day && g.day <= today() ? new Date(g.day * 86400000).getUTCFullYear() : "未发售"}{g.players > 0 ? ` · ${num(g.players)} 在线` : ""}</span><Actions g={g} /></span>} />)}</div>}
-          <More total={rows.length} shown={Math.min(n, rows.length)} onMore={() => setN((x) => x + 60)} />
+          <More total={total} shown={Math.min(n, total)} onMore={() => setN((x) => x + 60)} />
         </div>
       </div>
     </>
