@@ -231,7 +231,7 @@ function Cloud() {
       <div className="card">
         <Empty
           title="暂时连不上 Supabase"
-          hint="云端实时异动需要数据库脚本（supabase/sql 下的 01、02、04）已执行，并且采集任务已运行。检查网络后再试。"
+          hint="云端实时异动需要数据库脚本（supabase/sql 下的 01、02、03、04）已执行，并且采集任务已运行。检查网络后再试。"
           action={<><button className="btn btn-primary" onClick={() => { clearCache(); setTick((t) => t + 1); }}>重试</button><a className="btn" href="#/status">数据状态</a></>}
         />
       </div>

@@ -8,10 +8,34 @@ const env = (import.meta as unknown as { env?: Record<string, string> }).env ?? 
 export const SUPABASE_URL = env.VITE_SUPABASE_URL || "https://uvtjqjupolxopneaeftd.supabase.co";
 const KEY = env.VITE_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_mLD2VlvRwavz_ti5yEXCyA_pIcN5ZyP";
 
+// 所有请求统一 10 秒超时：网络挂起时不要让页面骨架屏无限转圈
+async function fetchWithTimeout(input: RequestInfo | URL, init?: RequestInit): Promise<Response> {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 10000);
+  const onAbort = () => ctrl.abort();
+  const upstream = init?.signal as AbortSignal | undefined;
+  upstream?.addEventListener?.("abort", onAbort, { once: true });
+  try {
+    return await fetch(input, { ...init, signal: ctrl.signal });
+  } finally {
+    clearTimeout(timer);
+    upstream?.removeEventListener?.("abort", onAbort);
+  }
+}
+
+/** 单个查询失败（网络/超时）时返回空数据，不影响同一批里的其它查询 */
+async function quiet<T>(p: PromiseLike<T>): Promise<T> {
+  try {
+    return await p;
+  } catch {
+    return { data: null } as unknown as T;
+  }
+}
+
 let client: SupabaseClient | null = null;
 export function sb(): SupabaseClient {
   if (!client) {
-    client = createClient(SUPABASE_URL, KEY, { auth: { flowType: "pkce" } });
+    client = createClient(SUPABASE_URL, KEY, { auth: { flowType: "pkce" }, global: { fetch: fetchWithTimeout as typeof fetch } });
     client.auth.onAuthStateChange((_e, s) => {
       const fresh = !session && s;
       session = s;
@@ -104,11 +128,11 @@ const sec = (s: string) => Math.floor(new Date(s).getTime() / 1000);
 export async function appHistory(appid: number) {
   const since = new Date(Date.now() - 30 * 86400000).toISOString();
   const [raw, daily, price, review, hours] = await Promise.all([
-    sb().from("pp_player_counts").select("ts,players").eq("appid", appid).gte("ts", since).order("ts", { ascending: false }).limit(1000),
-    sb().from("pp_player_daily").select("day,avg_players,peak").eq("appid", appid).order("day", { ascending: false }).limit(1000),
-    sb().from("pp_price_history").select("ts,price,original,discount").eq("appid", appid).order("ts").limit(500),
-    sb().from("pp_review_daily").select("day,total,pct,cn_pct").eq("appid", appid).order("day").limit(400),
-    sb().rpc("pp_weekhour", { p_appid: appid }),
+    quiet(sb().from("pp_player_counts").select("ts,players").eq("appid", appid).gte("ts", since).order("ts", { ascending: false }).limit(1000)),
+    quiet(sb().from("pp_player_daily").select("day,avg_players,peak").eq("appid", appid).order("day", { ascending: false }).limit(1000)),
+    quiet(sb().from("pp_price_history").select("ts,price,original,discount").eq("appid", appid).order("ts").limit(500)),
+    quiet(sb().from("pp_review_daily").select("day,total,pct,cn_pct").eq("appid", appid).order("day").limit(400)),
+    quiet(sb().rpc("pp_weekhour", { p_appid: appid })),
   ]);
   return {
     players: (raw.data ?? []).map((r) => [sec(r.ts), r.players] as [number, number]).reverse(),
@@ -121,9 +145,9 @@ export async function appHistory(appid: number) {
 
 export async function siteHistory() {
   const [recent, long] = await Promise.all([
-    sb().from("pp_site_stats").select("ts,online,ingame").order("ts", { ascending: false }).limit(1000),
+    quiet(sb().from("pp_site_stats").select("ts,online,ingame").order("ts", { ascending: false }).limit(1000)),
     // pp_site_daily 由 03 号 SQL 创建；未执行时返回错误，忽略即可
-    sb().from("pp_site_daily").select("day,online_peak").order("day").limit(1000),
+    quiet(sb().from("pp_site_daily").select("day,online_peak").order("day").limit(1000)),
   ]);
   const rows = (recent.data ?? []).map((r) => [sec(r.ts), r.online, r.ingame] as [number, number, number]).reverse();
   return {
@@ -154,8 +178,8 @@ export async function movers(hours: number): Promise<{ list: Mover[]; from: numb
       .order("ts", { ascending: false })
       .order("appid")
       .range(page * 1000, page * 1000 + 999);
-    if (error) throw error;
-    rows.push(...data);
+    if (error) throw new Error(error.message);
+    rows.push(...(data ?? []));
     if (data.length < 1000) break;
   }
   const map = new Map<number, [number, number][]>();
@@ -182,9 +206,10 @@ export async function movers(hours: number): Promise<{ list: Mover[]; from: numb
 
 export async function priceMoves() {
   const { data, error } = await sb().from("pp_price_history").select("appid,ts,price,original,discount").order("ts", { ascending: false }).limit(1000);
-  if (error) throw error;
-  const by = new Map<number, typeof data>();
-  data.forEach((r) => by.set(r.appid, [...(by.get(r.appid) ?? []), r]));
+  if (error) throw new Error(error.message);
+  const rows = data ?? [];
+  const by = new Map<number, typeof rows>();
+  rows.forEach((r) => by.set(r.appid, [...(by.get(r.appid) ?? []), r]));
   return [...by.entries()]
     .filter(([, l]) => l.length > 1)
     .map(([id, l]) => ({ id, ts: sec(l[0].ts), now: l[0].price as number, prev: l[1].price as number, discount: l[0].discount as number }));
@@ -193,9 +218,10 @@ export async function priceMoves() {
 export async function reviewMoves() {
   const since = new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10);
   const { data, error } = await sb().from("pp_review_daily").select("appid,day,total,pct").gte("day", since).order("day").limit(1000);
-  if (error) throw error;
-  const by = new Map<number, typeof data>();
-  data.forEach((r) => by.set(r.appid, [...(by.get(r.appid) ?? []), r]));
+  if (error) throw new Error(error.message);
+  const rows = data ?? [];
+  const by = new Map<number, typeof rows>();
+  rows.forEach((r) => by.set(r.appid, [...(by.get(r.appid) ?? []), r]));
   return [...by.entries()]
     .filter(([, l]) => l.length > 1)
     .map(([id, l]) => ({ id, days: l.length, added: l[l.length - 1].total - l[0].total, pct: l[l.length - 1].pct as number, dp: l[l.length - 1].pct - l[0].pct }))
@@ -228,8 +254,8 @@ export const currentSession = () => session;
 let timer: ReturnType<typeof setTimeout> | undefined;
 let synced: number[] = [];
 
-async function pull() {
-  if (!session) return;
+async function pull(): Promise<boolean> {
+  if (!session) return false;
   syncState.set((s) => ({ ...s, busy: true }));
   const [w, p] = await Promise.all([
     sb().from("pp_watchlist").select("appid,target_price,created_at"),
@@ -238,7 +264,7 @@ async function pull() {
   if (w.error) {
     syncState.set({ at: 0, error: w.error.message, busy: false });
     toast("云端同步失败，请检查数据库脚本是否已执行", undefined, "bad");
-    return;
+    return false;
   }
   const prefs = ((p.data?.data ?? {}) as {
     notes?: Record<string, Pick<Watch, "status" | "note">>;
@@ -247,7 +273,7 @@ async function pull() {
     compare?: number[];
   }) ?? {};
   const map = new Map<number, Watch>(watchlist.get().map((x) => [x.id, x]));
-  for (const r of w.data) {
+  for (const r of w.data ?? []) {
     const local = map.get(r.appid);
     map.set(r.appid, {
       ...local,
@@ -259,7 +285,7 @@ async function pull() {
       note: local?.note ?? prefs.notes?.[r.appid]?.note,
     });
   }
-  synced = w.data.map((r) => r.appid);
+  synced = (w.data ?? []).map((r) => r.appid);
   const uniq = <T,>(list: T[], key: (x: T) => string) => [...new Map(list.map((x) => [key(x), x])).values()];
   saved.set(uniq([...(prefs.saved ?? []), ...saved.get()], (x) => x.name));
   sets.set(uniq([...(prefs.sets ?? []), ...sets.get()], (x) => x.name));
@@ -268,6 +294,7 @@ async function pull() {
   syncReady = true;
   syncState.set({ at: Math.floor(Date.now() / 1000), error: "", busy: false });
   await push();
+  return true;
 }
 
 async function push() {
@@ -275,6 +302,7 @@ async function push() {
   const list = watchlist.get();
   const ids = new Set(list.map((w) => w.id));
   const gone = synced.filter((id) => !ids.has(id));
+  const prevSynced = synced;
   synced = [...ids];
   const uid = session.user.id;
   const errors: string[] = [];
@@ -297,11 +325,13 @@ async function push() {
   } catch (e) {
     errors.push(e instanceof Error ? e.message : String(e));
   }
+  if (errors.length) synced = prevSynced; // 失败时恢复，下次变更会重新比对补推
   syncState.set({ at: Math.floor(Date.now() / 1000), error: errors[0] ?? "", busy: false });
 }
 
 const schedule = () => {
   if (!session) return;
+  syncState.set((s) => ({ ...s, busy: true }));
   clearTimeout(timer);
   timer = setTimeout(() => void push(), 900);
 };
@@ -319,8 +349,8 @@ export async function wipeCloud() {
 }
 export const forceSync = async () => {
   if (!session) return toast("先登录才能同步", undefined, "warn");
-  await pull();
-  toast("已与云端同步");
+  const ok = await pull();
+  if (ok) toast("已与云端同步");
 };
 
 const redirectTo = () => location.origin + location.pathname;
@@ -329,7 +359,7 @@ export const signInEmail = (email: string) => sb().auth.signInWithOtp({ email, o
 export const signOut = () => sb().auth.signOut();
 export async function githubEnabled() {
   try {
-    const r = await fetch(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: KEY } });
+    const r = await fetchWithTimeout(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: KEY } });
     return !!((await r.json()) as { external?: { github?: boolean } })?.external?.github;
   } catch {
     return false;

@@ -92,7 +92,7 @@ export default function Compare() {
   useEffect(() => {
     const raw = route.q.get("ids");
     if (!raw) return;
-    const list = raw.split(",").map(Number).filter((n) => Number.isFinite(n) && n > 0).slice(0, MAX_COMPARE);
+    const list = [...new Set(raw.split(",").map(Number).filter((n) => Number.isFinite(n) && n > 0))].slice(0, MAX_COMPARE);
     if (list.length && list.join(",") !== ids.join(",")) compare.set(list);
   }, [route.q.toString()]);
   useEffect(() => {

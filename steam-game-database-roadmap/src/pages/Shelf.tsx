@@ -211,8 +211,8 @@ export default function Shelf() {
         </Section>
         <Section title="预算规划" info="在预算内挑选「入手分 × 热度」总和最大的一组（0/1 背包，只看想买清单）。" dense extra={<Wallet size={13} className="text-faint" />}>
           <div className="flex items-center gap-2">
-            <input className="range w-full" type="range" min={0} max={1000} step={10} value={budget} onChange={(e) => { setBudget(Number(e.target.value)); setPlanned(null); }} aria-label="预算" />
-            <span className="w-16 shrink-0 text-right text-[12.5px] font-medium">{yuan(budget * 100)}</span>
+            <input className="range flex-1" type="range" min={0} max={2000} step={10} value={Math.min(2000, budget)} onChange={(e) => { setBudget(Number(e.target.value)); setPlanned(null); }} aria-label="预算" />
+            <label className="flex shrink-0 items-center gap-1 text-[12px] text-mute">¥<input type="number" min={0} max={20000} className="input !h-7 w-20" value={budget} aria-label="预算金额（元）" onChange={(e) => { setBudget(Math.max(0, Number(e.target.value) || 0)); setPlanned(null); }} /></label>
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
             <button className="btn btn-primary !h-7 !px-2 !text-[11.5px]" onClick={() => setPlanned(plan(wish, budget))}><Sparkles size={11} />算一组</button>

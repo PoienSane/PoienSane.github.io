@@ -90,20 +90,21 @@ function toRow(s) {
   if (p.vr_support?.vrhmd) flags |= 512;
   if (s.categories?.controller_categoryids?.includes(28)) flags |= 1024;
   const disc = po?.discount_pct || 0;
+  const pctOf = (o) => (o?.review_count && o.percent_positive != null ? o.percent_positive : -1);
   return [
     s.appid,
     s.name,
     ts ? Math.floor(ts / 86400) : 0,
-    rv?.review_count ? rv.percent_positive : -1,
+    pctOf(rv),
     rv?.review_count || 0,
     free ? 0 : po?.final_price_in_cents != null ? Number(po.final_price_in_cents) : -1,
-    disc ? Number(po.original_price_in_cents || 0) : 0,
+    disc ? Number(po.original_price_in_cents || po.final_price_in_cents || 0) : 0,
     disc,
     disc ? po.active_discounts?.[0]?.discount_end_date || 0 : 0,
     s.tagids?.slice(0, 5) || [],
     flags,
     headerKey(s.assets),
-    cn?.review_count ? cn.percent_positive : -1,
+    pctOf(cn),
     cn?.review_count || 0,
     -1, // 当前在线
     s.assets?.community_icon || "",
@@ -120,7 +121,7 @@ async function catalog() {
   const starts = [];
   for (let s = 1000; s < total; s += 1000) starts.push(s);
   let done = 1, failed = 0;
-  await pool(starts, 5, async (s) => {
+  await pool(starts, 8, async (s) => {
     try { add(await query(s)); } catch (e) { failed++; console.warn("分页失败", s, e.message); }
     if (++done % 25 === 0) console.log(`  ${done}/${starts.length + 1} 页，${rows.size} 款`);
   });
@@ -136,7 +137,7 @@ async function catalog() {
       addCC(firstCC);
       const ccStarts = [];
       for (let s = 1000; s < ccTotal; s += 1000) ccStarts.push(s);
-      await pool(ccStarts, 5, async (s) => {
+      await pool(ccStarts, 8, async (s) => {
         try { addCC(await query(s, cc)); } catch (e) { console.warn(`${cc} 分页失败`, s, e.message); }
       });
       console.log(`${cc} 目录补充`, rows.size - before);
@@ -165,7 +166,7 @@ const [conc, most] = await Promise.all([
   getJSON(`${API}/ISteamChartsService/GetGamesByConcurrentPlayers/v1/`),
   getJSON(`${API}/ISteamChartsService/GetMostPlayedGames/v1/`),
 ]);
-const chartIds = [...new Set([...conc.response.ranks, ...most.response.ranks].map((r) => r.appid))];
+const chartIds = [...new Set([...(conc.response?.ranks ?? []), ...(most.response?.ranks ?? [])].map((r) => r.appid))];
 
 // 榜单里但目录缺失的补齐
 const missing = chartIds.filter((id) => !rows.has(id));
@@ -177,7 +178,7 @@ if (missing.length) {
       data_request: { include_reviews: true, include_release: true, include_platforms: true, include_tag_count: 5, include_assets: true, include_supported_languages: true },
     })}`,
   );
-  j.response.store_items?.forEach((s) => { if (s.type === 0) addRestricted(rows, s); });
+  j.response?.store_items?.forEach((s) => { if (s.type === 0) addRestricted(rows, s); });
 }
 
 const byPop = [...rows.values()].sort((a, b) => b[4] - a[4] || b[2] - a[2]);
@@ -196,12 +197,21 @@ console.log("在线人数", got);
 // 全站在线
 let site = { online: 0, ingame: 0, series: [] };
 try {
-  const [now, hist] = await Promise.all([
+  // 当前值与历史曲线分别兜底：任一失败不拖累另一个
+  const [nowR, histR] = await Promise.allSettled([
     getJSON("https://www.valvesoftware.com/en/about/stats"),
     getJSON(`${STORE}/stats/userdata.json`),
   ]);
   const num = (s) => Number(String(s || 0).replace(/,/g, ""));
-  site = { online: num(now.users_online), ingame: num(now.users_ingame), series: hist[0].data.map(([t, v]) => [Math.floor(t / 1000), v]) };
+  if (nowR.status === "fulfilled") {
+    site.online = num(nowR.value?.users_online);
+    site.ingame = num(nowR.value?.users_ingame);
+  }
+  if (histR.status === "fulfilled") {
+    site.series = (histR.value?.[0]?.data ?? []).map(([t, v]) => [Math.floor(t / 1000), v]);
+  }
+  if (nowR.status === "rejected") console.warn("全站在线当前值获取失败", nowR.reason?.message);
+  if (histR.status === "rejected") console.warn("全站在线历史获取失败", histR.reason?.message);
 } catch (e) { console.warn("全站在线获取失败", e.message); }
 
 // 游戏详情分两档：
@@ -298,8 +308,8 @@ const meta = {
   richDetails: richIds.length,
   shards: shards.map((s) => s.length),
   tags: Object.fromEntries(tagList.filter((t) => used.has(t.tagid)).map((t) => [t.tagid, t.name])),
-  concurrent: conc.response.ranks.map((r) => [r.appid, r.concurrent_in_game, r.peak_in_game]),
-  mostPlayed: most.response.ranks.map((r) => [r.appid, r.rank, r.last_week_rank, r.peak_in_game]),
+  concurrent: (conc.response?.ranks ?? []).map((r) => [r.appid, r.concurrent_in_game, r.peak_in_game]),
+  mostPlayed: (most.response?.ranks ?? []).map((r) => [r.appid, r.rank, r.last_week_rank, r.peak_in_game]),
   site,
   calendar,
   yearly,

@@ -92,11 +92,19 @@ const env = (import.meta as unknown as { env?: Record<string, string> }).env ?? 
 const BASES = [env.VITE_DATA_BASE || LOCAL, REMOTE].filter(Boolean);
 let base = BASES[0];
 
-async function fetchJSON<T>(url: string): Promise<T> {
-  const r = await fetch(url, { cache: "no-cache" });
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  return r.json() as Promise<T>;
+async function fetchJSON<T>(url: string, opts?: { timeout?: number; noCache?: boolean }): Promise<T> {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), opts?.timeout ?? 15000);
+  try {
+    const r = await fetch(url, { signal: ctrl.signal, ...(opts?.noCache === false ? {} : { cache: "no-cache" as RequestCache }) });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return (await r.json()) as T;
+  } finally {
+    clearTimeout(timer);
+  }
 }
+/** 分片/详情按数据版本加查询参数：同一版数据可长期走浏览器缓存，换版自动失效 */
+const vq = () => (state.meta.updatedAt ? `?v=${state.meta.updatedAt}` : "");
 
 export interface DataState {
   meta: Meta;
@@ -145,7 +153,8 @@ export function initData(): Promise<void> {
     set({ status: "loading", loadError: "" });
     for (const b of BASES) {
       try {
-        const [meta, rows] = await Promise.all([fetchJSON<Meta>(b + "meta.json"), fetchJSON<Row[]>(b + "core.json")]);
+        const meta = await fetchJSON<Meta>(b + "meta.json", { timeout: 12000 });
+        const rows = await fetchJSON<Row[]>(b + `core.json?v=${meta.updatedAt || ""}`, { timeout: 20000, noCache: false });
         base = b;
         const games = rows.map(toGame);
         set({ meta, games, byId: new Map(games.map((g) => [g.id, g])), status: "ready", loadedShards: 0, loadError: "" });
@@ -156,7 +165,7 @@ export function initData(): Promise<void> {
     }
     started = null;
     // 远端也失败时保留内置样本，页面仍然可用
-    set({ status: state.games.length ? "fallback" : "fallback" });
+    set({ status: "fallback" });
   })();
   return started;
 }
@@ -178,15 +187,19 @@ export function loadAll(): Promise<void> {
     if (state.loadedShards >= state.meta.shards.length) return;
     set({ loadingAll: true });
     try {
-      for (let i = state.loadedShards; i < state.meta.shards.length; i++) {
-        const rows = await fetchJSON<Row[]>(`${base}shard-${i}.json`);
+      const from = state.loadedShards;
+      // 先并行下载全部分片（顺序仍按编号应用，进度计数不变）
+      const pending: Promise<Row[]>[] = [];
+      for (let i = from; i < state.meta.shards.length; i++) pending.push(fetchJSON<Row[]>(`${base}shard-${i}.json${vq()}`, { timeout: 30000, noCache: false }));
+      for (let k = 0; k < pending.length; k++) {
+        const rows = await pending[k];
         const add: Game[] = [];
         for (const r of rows) {
           const g = toGame(r);
           if (!state.byId.has(g.id)) add.push(g);
         }
         add.forEach((g) => state.byId.set(g.id, g));
-        set({ games: state.games.concat(add), loadedShards: i + 1 });
+        set({ games: state.games.concat(add), loadedShards: from + k + 1 });
       }
     } catch (e) {
       set({ loadError: e instanceof Error ? e.message : String(e) });
@@ -224,16 +237,36 @@ export function prefetchAll(): Promise<void> {
   return loadAll();
 }
 
-export const loadStaticDetail = (id: number) => fetchJSON<Detail>(`${base}d/${id}.json`).catch(() => null);
+const detailCache = new Map<number, Promise<Detail | null>>();
+export const loadStaticDetail = (id: number): Promise<Detail | null> => {
+  let p = detailCache.get(id);
+  if (!p) {
+    p = fetchJSON<Detail>(`${base}d/${id}.json${vq()}`, { timeout: 12000, noCache: false }).catch(() => null);
+    // 失败（多半是数据基址还没切到可用源）不缓存，下次重试还有机会
+    void p.then((r) => {
+      if (!r) detailCache.delete(id);
+    });
+    detailCache.set(id, p);
+    if (detailCache.size > 300) {
+      const oldest = detailCache.keys().next().value;
+      if (oldest !== undefined) detailCache.delete(oldest);
+    }
+  }
+  return p;
+};
 
 // ---------- 实时详情兜底：静态文件里没有的游戏，打开详情时直接向 Steam 商店接口取 ----------
 // 商店接口公开可跨域读取；任一项失败都不影响其余项，整体失败时返回 null，由页面降级显示。
 async function softJSON<T>(url: string): Promise<T | null> {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 8000);
   try {
-    const r = await fetch(url);
+    const r = await fetch(url, { signal: ctrl.signal });
     return r.ok ? ((await r.json()) as T) : null;
   } catch {
     return null;
+  } finally {
+    clearTimeout(timer);
   }
 }
 // 与详情页 LANG 数组一一对应的语言名（Steam 商店页 supported_languages 里的英文名）
@@ -421,17 +454,23 @@ export interface Changes {
 }
 let changesPromise: Promise<Changes | null> | null = null;
 export function loadChanges() {
-  changesPromise ??= (async () => {
-    // 本次部署自带的增量优先，其次是线上站点
-    for (const b of BASES) {
-      try {
-        return await fetchJSON<Changes>(b + "changes.json");
-      } catch {
-        /* 下一个 */
+  if (!changesPromise) {
+    changesPromise = (async () => {
+      // 本次部署自带的增量优先，其次是线上站点
+      for (const b of BASES) {
+        try {
+          return await fetchJSON<Changes>(b + "changes.json", { timeout: 12000 });
+        } catch {
+          /* 下一个 */
+        }
       }
-    }
-    return null;
-  })();
+      return null;
+    })();
+    // 两个源都失败时别把 null 永久缓存，否则此后断网恢复也看不到动态页数据
+    void changesPromise.then((r) => {
+      if (!r) changesPromise = null;
+    });
+  }
   return changesPromise;
 }
 

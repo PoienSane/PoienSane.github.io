@@ -155,7 +155,7 @@ function Regions({ g }: { g: Game }) {
   const r = useAsync(`regions-${g.id}`, async () => {
     const [prices, fx] = await Promise.all([
       Promise.all(REGIONS.map(async ([cc, label, cur]) => ({ cc, label, cur, p: await live<{ cents: number; text: string }>(g.id, `price_${cc}`) }))),
-      fetch("https://open.er-api.com/v6/latest/CNY").then((x) => x.json()).catch(() => null),
+      fetch("https://open.er-api.com/v6/latest/CNY", { signal: AbortSignal.timeout(6000) }).then((x) => x.json()).catch(() => null),
     ]);
     const rows = prices.filter((x) => x.p && fx?.rates?.[x.cur]).map((x) => ({ ...x, cny: x.p!.cents / 100 / fx.rates[x.cur] }));
     return rows.length ? rows : null;
