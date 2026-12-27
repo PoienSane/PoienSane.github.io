@@ -22,7 +22,10 @@ export interface Game {
   icon: string;
   wilson: number;
   value: number;
+  /** 拼音首字母（搜索用，惰性计算） */
   ini?: string;
+  /** 发售年份（惰性计算并缓存：原来每次筛选都 new Date，20 万次很贵） */
+  yr?: number;
 }
 export interface Meta {
   updatedAt: number;
@@ -113,11 +116,18 @@ export interface DataState {
   loadError: string;
 }
 
+/** 是否隐藏成人内容（设置项，默认显示）。byId 始终保留全量，只改变对外可见的 games 列表 */
+let hideAdult = !settings.get().adult;
+const visible = (g: Game) => !hideAdult || !(g.flags & F.adult);
+/** 当前是否隐藏了成人内容（byId 里仍保留，供深链与收藏使用） */
+export const adultHidden = () => hideAdult;
 const seedMeta = (seed.meta as unknown as Meta) ?? null;
 const seedRows = (seed.rows as unknown as Row[]) ?? [];
 function build(meta: Meta, rows: Row[], status: DataState["status"]): DataState {
-  const games = rows.map(toGame);
-  return { meta, games, byId: new Map(games.map((g) => [g.id, g])), version: 1, status, loadedShards: 0, loadingAll: false, loadError: "" };
+  const all = rows.map(toGame);
+  return {
+    meta, games: all.filter(visible), byId: new Map(all.map((g) => [g.id, g])), version: 1, status, loadedShards: 0, loadingAll: false, loadError: "",
+  };
 }
 const initial: DataState = seedMeta && seedRows.length
   ? build({ ...seedMeta, shards: [] }, seedRows, "loading")
@@ -150,12 +160,14 @@ export function initData(): Promise<void> {
       try {
         const [meta, rows] = await Promise.all([fetchJSON<Meta>(b + "meta.json"), fetchJSON<Row[]>(b + "core.json")]);
         base = b;
-        const games = rows.map(toGame).filter((g) => visible(g));
+        const all = rows.map(toGame);
         // 重新初始化时把分片进度一起清掉，否则 retryInit 之后只会剩下 core 里的游戏
         doneShards.clear();
         allPromise = null;
-        set({ meta, games, byId: new Map(games.map((g) => [g.id, g])), status: "ready", loadedShards: 0, loadError: "" });
+        // byId 保存全量（含成人内容）：隐藏开关只影响列表，详情页 / 深链仍然能查到
+        set({ meta, games: all.filter(visible), byId: new Map(all.map((g) => [g.id, g])), status: "ready", loadedShards: 0, loadError: "" });
         void loadArt();
+        setTimeout(() => warmSearchIndex(), 600);
         setTimeout(() => void loadAll(), 30); // 默认加载全库，而不是只给核心子集
         return;
       } catch (e) {
@@ -215,6 +227,7 @@ export function loadAll(): Promise<void> {
     };
     await Promise.all(Array.from({ length: Math.min(4, todo.length) }, worker));
     set({ loadingAll: false });
+    warmSearchIndex();
     if (failed) allPromise = null; // 允许重试失败的分片
   })();
   return allPromise;
@@ -222,9 +235,6 @@ export function loadAll(): Promise<void> {
 
 export const allLoaded = () => state.loadedShards >= state.meta.shards.length;
 
-/** 是否隐藏成人内容（设置项，默认显示）。byId 始终保留全量，只改变对外可见的 games 列表 */
-let hideAdult = !settings.get().adult;
-const visible = (g: Game) => !hideAdult || !(g.flags & F.adult);
 export function setAdultVisible(show: boolean) {
   hideAdult = !show;
   set({ games: [...state.byId.values()].filter(visible) });
@@ -486,7 +496,27 @@ export function priceVerdict(g: Game, pos: number | null): Verdict {
   return { text: "原价中，可关注等待折扣", tone: "mute" };
 }
 
-export const yearOf = (g: Game) => (g.day ? new Date(g.day * 86400000).getUTCFullYear() : 0);
+export function yearOf(g: Game) {
+  if (g.yr === undefined) g.yr = g.day ? new Date(g.day * 86400000).getUTCFullYear() : 0;
+  return g.yr;
+}
+
+// ---------- 搜索索引预热：中文名拼音首字母在空闲时段算好，首次输入不再卡顿 ----------
+let warming = false;
+export function warmSearchIndex() {
+  if (warming) return;
+  const todo = state.games.filter((g) => g.ini === undefined && g.count > 2000 && /[\u4e00-\u9fff]/.test(g.name));
+  if (!todo.length) return;
+  let i = 0;
+  const idle: (cb: () => void) => void = (globalThis as { requestIdleCallback?: (cb: () => void) => void }).requestIdleCallback ?? ((cb) => setTimeout(cb, 24));
+  const tick = () => {
+    const end = Math.min(todo.length, i + 1200);
+    for (; i < end; i++) todo[i].ini = initials(todo[i].name);
+    if (i < todo.length) idle(tick); else warming = false;
+  };
+  warming = true;
+  idle(tick);
+}
 
 // ---------- 新游雷达：把云端刚抓到的新游戏并入目录（GitHub 每日全量之外的增量） ----------
 export interface NewRow {
@@ -508,5 +538,5 @@ export function mergeNew(rows: NewRow[]) {
       changed = true;
     }
   }
-  if (add.length || changed) set({ games: state.games.concat(add) });
+  if (add.length || changed) set({ games: state.games.concat(add.filter(visible)) });
 }

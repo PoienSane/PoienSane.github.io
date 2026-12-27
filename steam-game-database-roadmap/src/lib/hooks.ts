@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { board, newGames, sb } from "./cloud";
-import { getData, mergeNew, useData, type Game, type NewRow } from "./data";
+import { adultHidden, getData, isAdult, mergeNew, useData, type Game, type NewRow } from "./data";
 
 /** 按间隔重复拉取；页面不可见时暂停。刷新时保留旧数据，避免闪烁 */
 export function usePoll<T>(fn: () => Promise<T>, ms: number, deps: unknown[] = []) {
@@ -33,7 +33,7 @@ export function useBoard(hours: number) {
     const out: Ranked[] = [];
     for (const id of new Set([...cloud.keys(), ...snap.keys()])) {
       const g = d.byId.get(id);
-      if (!g) continue;
+      if (!g || (adultHidden() && isAdult(g))) continue;
       const m = cloud.get(id);
       const series = m?.series ?? [];
       const now = m?.now ?? snap.get(id)!.c;

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Columns } from "../components/charts";
 import { Countdown, Cover, Kpi, More, Panel, Seg, Wide, Head } from "../components/ui";
 import { useData, type Game } from "../lib/data";
-import { num } from "../lib/util";
+import { num, topBy } from "../lib/util";
 
 type Sort = "smart" | "off" | "hot" | "rating" | "cheap" | "end";
 
@@ -17,16 +17,23 @@ export default function Deals() {
   const now = Date.now() / 1000;
 
   const sale = useMemo(() => data.games.filter((g) => g.discount > 0 && g.price > 0), [data.games]);
-  const rows = useMemo(() => {
+  const { rows, total } = useMemo(() => {
     const smart = (g: Game) => g.wilson ** 3 * (0.4 + g.discount / 100) * Math.log10(g.count + 10);
     const by: Record<Sort, (a: Game, b: Game) => number> = {
       smart: (a, b) => smart(b) - smart(a), off: (a, b) => b.discount - a.discount || b.count - a.count, hot: (a, b) => b.count - a.count,
       rating: (a, b) => b.wilson - a.wilson, cheap: (a, b) => a.price - b.price || b.count - a.count, end: (a, b) => (a.discountEnd || 1e12) - (b.discountEnd || 1e12) || b.count - a.count,
     };
-    return sale.filter((g) => g.discount >= off && (!cap || g.price <= cap * 100) && (!q || (g.pct >= q && g.count >= 50)) && (sort !== "end" || g.discountEnd > now)).sort(by[sort]);
-  }, [sale, off, cap, q, sort]);
+    const list = sale.filter((g) => g.discount >= off && (!cap || g.price <= cap * 100) && (!q || (g.pct >= q && g.count >= 50)) && (sort !== "end" || g.discountEnd > now));
+    // 只排前 n 条，免得每次换筛选都对几万条整表排序
+    return { rows: topBy(list, by[sort], n), total: list.length };
+  }, [sale, off, cap, q, sort, n]);
   const ending = useMemo(() => sale.filter((g) => g.discountEnd > now && g.count > 3000 && g.pct >= 85).sort((a, b) => a.discountEnd - b.discountEnd || b.count - a.count).slice(0, 8), [sale]);
-  const bins = useMemo(() => Array.from({ length: 10 }, (_, i) => ({ label: `${i * 10}%`, value: sale.filter((g) => Math.min(9, Math.floor(g.discount / 10)) === i).length })), [sale]);
+  // 一次遍历统计 10 个折扣档，原来每档各扫一遍全表
+  const bins = useMemo(() => {
+    const bins = Array.from({ length: 10 }, (_, i) => ({ label: `${i * 10}%`, value: 0 }));
+    for (const g of sale) bins[Math.min(9, Math.floor(g.discount / 10))].value++;
+    return bins;
+  }, [sale]);
   const great = useMemo(() => sale.filter((g) => g.discount >= 75 && g.pct >= 90 && g.count >= 500).length, [sale]);
 
   return (
@@ -52,10 +59,10 @@ export default function Deals() {
         <Seg value={off} onChange={setOff} options={[[0, "全部折扣"], [50, "≥50%"], [70, "≥70%"], [90, "≥90%"]]} />
         <Seg value={cap} onChange={setCap} options={[[0, "不限价"], [10, "¥10"], [30, "¥30"], [60, "¥60"], [120, "¥120"]]} />
         <Seg value={q} onChange={setQ} options={[[0, "全部口碑"], [70, "70%+"], [80, "80%+"], [90, "90%+"]]} />
-        <span className="ml-auto text-mute"><b className="num text-fg">{num(rows.length)}</b> 款</span>
+        <span className="ml-auto text-mute"><b className="num text-fg">{num(total)}</b> 款</span>
       </div>
-      <div className="wides">{rows.slice(0, n).map((g) => <Cover key={g.id} g={g} note={g.discountEnd > now ? `剩 ${Math.ceil((g.discountEnd - now) / 86400)} 天` : undefined} />)}</div>
-      <More total={rows.length} shown={Math.min(n, rows.length)} onMore={() => setN((x) => x + 48)} />
+      <div className="wides">{rows.map((g) => <Cover key={g.id} g={g} note={g.discountEnd > now ? `剩 ${Math.ceil((g.discountEnd - now) / 86400)} 天` : undefined} />)}</div>
+      <More total={total} shown={rows.length} onMore={() => setN((x) => x + 48)} />
     </>
   );
 }

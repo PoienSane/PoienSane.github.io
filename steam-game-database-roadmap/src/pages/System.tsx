@@ -33,10 +33,13 @@ export default function System() {
     if (!file) return;
     try {
       const j = JSON.parse(await file.text());
-      if (Array.isArray(j.watch)) watchlist.set(j.watch.filter((x: { id?: unknown }) => typeof x.id === "number"));
-      if (Array.isArray(j.compare)) compare.set(j.compare);
-      if (Array.isArray(j.saved)) saved.set(j.saved);
-      if (Array.isArray(j.sets)) sets.set(j.sets);
+      // 备份文件可能来自旧版本或被改坏：逐项校验，别让非法值把界面搞崩
+      const ids = (v: unknown) => Array.isArray(v) && v.filter((x): x is number => typeof x === "number" && x > 0);
+      if (Array.isArray(j.watch)) watchlist.set(j.watch.filter((x: { id?: unknown }) => typeof x.id === "number" && (x.id as number) > 0));
+      const cmp = ids(j.compare);
+      if (cmp) compare.set(cmp.slice(0, 6));
+      if (Array.isArray(j.saved)) saved.set(j.saved.filter((x: { name?: unknown; hash?: unknown }) => typeof x?.name === "string" && typeof x?.hash === "string"));
+      if (Array.isArray(j.sets)) sets.set(j.sets.filter((x: { name?: unknown; ids?: unknown }) => typeof x?.name === "string" && Array.isArray(x?.ids)));
       if (j.settings && typeof j.settings === "object") settings.set((s) => ({ ...s, ...j.settings }));
       toast("已导入");
     } catch { toast("文件格式不正确", undefined, "bad"); }

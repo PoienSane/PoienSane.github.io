@@ -49,7 +49,14 @@ export function useAsync<T>(key: string | null, fn: () => Promise<T>) {
     set({ key, loading: true });
     fn()
       .then((d) => {
-        if (d != null) memo.set(key, d);
+        if (d != null) {
+          // 缓存设上限：一路点进几十款游戏后，详情/截图/历史会一直堆在内存里
+          if (memo.size >= 400 && !memo.has(key)) {
+            const old = memo.keys().next().value;
+            if (old !== undefined) memo.delete(old);
+          }
+          memo.set(key, d);
+        }
         if (live) set({ key, data: d, loading: false });
       })
       .catch((e: unknown) => live && set({ key, loading: false, error: e instanceof Error ? e.message : String(e) }));
