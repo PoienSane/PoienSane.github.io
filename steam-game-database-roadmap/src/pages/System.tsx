@@ -138,7 +138,7 @@ export default function System() {
       <Panel title="数据状态" extra={db.data?.state === "ready" ? "云端正常" : db.loading ? "检查中…" : "云端不可用"}>
         <div className="grid grid-cols-2 gap-2 md:grid-cols-5">
           <Kpi label="目录游戏" value={num(data.meta.total)} sub={`已载入 ${num(data.games.length)}`} />
-          <Kpi label="目录更新" value={data.meta.updatedAt ? ago(data.meta.updatedAt) : "—"} />
+          <Kpi label="数据快照" value={data.meta.updatedAt ? snapTime(data.meta.updatedAt) : "—"} sub={data.meta.updatedAt ? ago(data.meta.updatedAt) : undefined} />
           <Kpi label="云端追踪游戏" value={num(db.data?.tracked)} />
           <Kpi label="数据库占用" value={db.data?.db_mb != null ? `${db.data.db_mb} MB` : "—"} />
           <Kpi label="历史起点" value={db.data?.first_sample ? new Date(db.data.first_sample).toLocaleDateString("zh-CN") : "—"} />
@@ -150,6 +150,12 @@ export default function System() {
           </div>
         ) : null}
         <div className="mt-2 flex flex-wrap gap-1.5">{db.data?.jobs?.map((j) => <span key={j.job} className="tag"><i className="mr-1.5 h-2 w-2 rounded-full" style={{ background: j.ok ? "var(--up)" : "var(--down)" }} />{j.job} · {ago(Date.parse(j.ran_at) / 1000)}</span>)}</div>
+        <p className="m-0 mt-2 rounded-md bg-raise px-2.5 py-2 text-[12.5px] leading-relaxed text-mute">
+          <b>数据怎么来：</b>每天北京时间 03:17，GitHub Actions 会重新采集全量目录、补齐详情分桶后发布；数据本体走 Actions 缓存与 Pages 产物，
+          <b>不会提交仓库</b>（否则每天几十 MB）。所以仓库里的 <span className="num">public/data/</span> 只是种子基线，判断新不新要看上面这个「数据快照」时间，
+          或直接打开 <a className="text-accent" href="data/meta.json" target="_blank" rel="noreferrer">data/meta.json</a> 看 <span className="num">updatedAt</span>。
+          超过 2 天没更新，说明每日采集失败了，可在 <a className="text-accent" href="https://github.com/PoienSane/PoienSane.github.io/actions/workflows/deploy-pages.yml" target="_blank" rel="noreferrer">Actions</a> 里手动重跑。
+        </p>
         <p className="mb-0 mt-2 text-[12.5px] leading-relaxed text-faint">
           快捷键：<kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd> 搜索，<kbd>Esc</kbd> 关闭弹层，<kbd>←</kbd>/<kbd>→</kbd> 切换截图。
           目录每天全量采集；执行 05 号 SQL 后，热门游戏在线人数每 10 分钟、其余轮换采样，价格每半小时、新游每半小时由 Supabase 定时任务更新。已过滤成人内容。
@@ -164,6 +170,9 @@ const clearAll = () => {
   watchlist.set([]);
   toast(`已清空 ${before.length} 项收藏`, () => watchlist.set(before));
 };
+
+/** 快照时间用绝对时间（北京时间），相对时间放在副标题，避免“3 小时前”看不出是哪天的 */
+const snapTime = (t: number) => new Date(t * 1000).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false });
 
 const Row = ({ label, children }: { label: string; children: React.ReactNode }) => (
   <div className="flex flex-wrap items-center justify-between gap-2"><span className="text-mute">{label}</span>{children}</div>

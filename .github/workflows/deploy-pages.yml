@@ -7,7 +7,7 @@ on:
   schedule:
     - cron: "17 19 * * *" # 北京时间每天 03:17 刷新数据并发布
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -131,6 +131,50 @@ jobs:
         with:
           path: .pp-cache
           key: pp-data-${{ github.run_id }}
+      # 数据快照的“体检”：把时间与条数写进运行摘要，超过 36 小时给出警告，避免悄悄用旧快照发布
+      - name: 检查数据新鲜度
+        if: github.event_name != 'pull_request'
+        working-directory: steam-game-database-roadmap
+        run: |
+          node -e '
+            const fs = require("fs");
+            const m = require("./public/data/meta.json");
+            const h = (Date.now() / 1000 - m.updatedAt) / 3600;
+            const line = "数据快照 " + new Date(m.updatedAt * 1000).toISOString() + " · " + m.total + " 款 · " + h.toFixed(1) + " 小时前";
+            console.log(line);
+            if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, "- " + line + "\n");
+            if (h > 36) console.log("::warning::" + line + "（超过 36 小时：采集可能失败或 Actions 缓存被清，已回落到旧快照）");
+          '
+      # 每天往仓库写一行元信息（几百字节），这样在 GitHub 上能直接看到数据在更新；
+      # 真正的数据仍只走 Actions 缓存 + Pages 产物，不往仓库塞几十 MB。
+      - name: 记录数据快照（仅定时 / 手动）
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        continue-on-error: true
+        working-directory: steam-game-database-roadmap
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const m = require("./public/data/meta.json");
+            const out = {
+              updatedAt: m.updatedAt,
+              updatedAtISO: new Date(m.updatedAt * 1000).toISOString(),
+              total: m.total,
+              shards: m.shards.length,
+              collectedBy: process.env.RUN_URL || "",
+              note: "数据本体在 Actions 缓存与 Pages 产物里；本文件只是方便在 GitHub 上核对新鲜度。",
+            };
+            fs.writeFileSync("data-status.json", JSON.stringify(out, null, 2) + "\n");
+            console.log("写入 data-status.json：", out.updatedAtISO, out.total);
+          '
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data-status.json
+          if git diff --cached --quiet; then echo "快照未变化，跳过提交"; exit 0; fi
+          git commit -m "chore(data): 更新数据快照 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
       - name: Build static site
         working-directory: apps/physic
         run: |
