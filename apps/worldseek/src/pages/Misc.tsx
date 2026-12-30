@@ -1,0 +1,13 @@
+import { useEffect, useState } from "react";
+import { Link } from "@/router";
+import StartButton from "@/components/StartButton";
+import Atlas from "@/components/Atlas";
+import { apiFetch } from "@/lib/api";
+import { tier } from "@/lib/tiers";
+
+export function Challenge({id}:{id:string}){return <div className="mx-auto mt-20 max-w-md px-4 text-center"><div className="eyebrow">同题异步对战</div><h1 className="my-3 text-3xl font-bold">有人向你发起挑战</h1><p className="mb-6 text-muted">同一组题目、同一套规则与评分尺度。完成后可以看到双方分数。</p><StartButton body={{challengeOf:id}}>接受挑战</StartButton></div>}
+export function AtlasPage(){return <Atlas/>}
+export function About(){return <div className="mx-auto max-w-3xl px-4 py-8 pb-24 md:pb-8"><h1 className="mb-4 text-3xl font-bold">关于与版权署名</h1>{[["街景影像","生产题库仅使用经逐项许可核验的 Wikimedia Commons 开放许可 360° 全景；Mapillary 文件名本身不被视为许可证明。每题揭晓后显示作者、许可与原图链接。本仓库不附带生产实景题库；生产部署应导入并审核授权实景。离线演示影像仅用于界面验证，不代表真实街景。"],["地图与地理数据","矢量瓦片 © OpenFreeMap、© OpenMapTiles、数据 © OpenStreetMap 贡献者（ODbL）。行政边界：Natural Earth 10m（公有领域），经简化处理，仅用于评分和地图显示；当前构建尚未包含中国 county-level ADM3 几何。"],["关于地图上的边界","本站不绘制数据源中标记为争议或海上的边界线。本地图未经测绘主管部门审核、没有审图号，不代表官方标准地图，不应用于面向中国大陆的公开地图服务。"],["隐私与公约","只保存匿名标识、昵称和游戏记录；不接入第三方统计。可在设置页导出或删除全部数据。发现人脸、车牌或不当内容请在结果页位置标签举报；同一题达到 3 人举报会自动下架，待审核。"]] .map(([t,d])=><section key={t} className="card mb-4 p-5"><h2 className="mb-2 font-semibold">{t}</h2><p className="text-sm text-muted">{d}</p></section>)}<Link className="btn" href="/">返回首页</Link></div>}
+type Row={id:number;name:string;v:string};
+export function Leaderboard(){const [rows,setRows]=useState<Row[]>([]);const [me,setMe]=useState<number>();useEffect(()=>{apiFetch("/api/leaderboard").then(r=>r.json()).then(j=>{setRows(j.rows??[]);setMe(j.me)}).catch(()=>{})},[]);return <div className="mx-auto max-w-4xl px-4 py-8 pb-24 md:pb-8"><div className="eyebrow">排行榜</div><h1 className="mb-6 text-3xl font-bold">旅人榜单</h1><section className="card p-5"><h2 className="font-semibold">寻界等级 SR</h2><p className="mb-3 text-xs text-faint">至少完成 10 题；离线演示数据仅保存在当前浏览器。</p>{rows.length===0&&<p className="py-6 text-center text-sm text-muted">暂无上榜数据</p>}{rows.map((r,i)=><div key={r.id} className={`flex justify-between border-b border-line py-2 text-sm ${r.id===me?"text-brand":""}`}><span><span className="num mr-3 inline-block w-5 text-faint">{i+1}</span>{r.name} {tier(parseInt(r.v))}</span><span className="num">{r.v}</span></div>)}</section></div>}
+export function NotFound(){return <div className="mx-auto max-w-md px-4 py-24 text-center"><div className="eyebrow">404</div><h1 className="my-3 text-3xl font-bold">这条经纬线不存在</h1><p className="mb-6 text-muted">页面可能已迁移，或者挑战链接不完整。</p><Link className="btn btn-primary" href="/">回到训练场</Link></div>}

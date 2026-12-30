@@ -1,0 +1,40 @@
+import { useEffect } from "react";
+import GameClient from "@/components/GameClient";
+import { Nav } from "@/components/Nav";
+import { usePathname } from "@/router";
+import { ensureIdentity } from "@/lib/identity";
+import Home from "@/pages/Home";
+import Play from "@/pages/Play";
+import Daily from "@/pages/Daily";
+import Campaign from "@/pages/Campaign";
+import { LearnChina, LearnCountry, LearnDrill, LearnIndex } from "@/pages/Learn";
+import Scoring from "@/pages/Scoring";
+import Settings from "@/pages/Settings";
+import Admin from "@/pages/Admin";
+import Lab from "@/pages/Lab";
+import { About, AtlasPage, Challenge, Leaderboard, NotFound } from "@/pages/Misc";
+
+export default function App() {
+  const path = usePathname(), clean = path.split("?")[0];
+  useEffect(() => { ensureIdentity().catch(() => {}); }, []);
+  if (clean.startsWith("/game/")) return <GameClient id={decodeURIComponent(clean.slice("/game/".length))} />;
+  let page: React.ReactNode;
+  if (clean === "/") page = <Home/>;
+  else if (clean === "/play") page = <Play/>;
+  else if (clean === "/daily") page = <Daily/>;
+  else if (clean === "/campaign") page = <Campaign/>;
+  else if (clean === "/atlas") page = <AtlasPage/>;
+  else if (clean === "/lab") page = <Lab/>;
+  else if (clean === "/learn") page = <LearnIndex/>;
+  else if (clean === "/learn/cn") page = <LearnChina/>;
+  else if (clean === "/learn/drill") page = <LearnDrill/>;
+  else if (clean.startsWith("/learn/country/")) page = <LearnCountry code={decodeURIComponent(clean.slice("/learn/country/".length))}/>;
+  else if (clean === "/scoring") page = <Scoring/>;
+  else if (clean === "/settings") page = <Settings/>;
+  else if (clean === "/admin") page = <Admin/>;
+  else if (clean === "/leaderboard") page = <Leaderboard/>;
+  else if (clean === "/about") page = <About/>;
+  else if (clean.startsWith("/challenge/")) page = <Challenge id={decodeURIComponent(clean.slice("/challenge/".length))}/>;
+  else page = <NotFound/>;
+  return <><Nav/><main className="min-h-[calc(100vh-4rem)]">{page}</main></>;
+}
