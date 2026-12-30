@@ -143,9 +143,15 @@ const P = `
 export const CN_FACTS: CnFact[] = P.trim().split("\n").map((l) => {
   const [key, plate, climate, tips] = l.split("|");
   const trad = ["台湾", "香港", "澳门"].includes(key);
-  return { key, name: key === "内蒙" ? "内蒙古" : key === "黑龙" ? "黑龙江" : key, plate, climate, drive: key === "香港" || key === "澳门" ? "L" : "R", script: trad ? "繁体汉字" : "简体汉字", sign: key === "香港" || key === "澳门" ? "维也纳（亚洲）" : "中国国标", tips: tips.split("；") };
+  return { key, name: key === "内蒙" ? "内蒙古" : key === "黑龙" ? "黑龙江" : key, plate, climate, drive: ["香港", "澳门", "台湾"].includes(key) ? "L" : "R", script: trad ? "繁体汉字" : "简体汉字", sign: key === "香港" || key === "澳门" ? "维也纳（亚洲）" : "中国国标", tips: tips.split("；") };
 });
-export const cnFact = (provinceZh: string) => CN_FACTS.find((f) => provinceZh.startsWith(f.key));
+export const cnFact = (provinceZh: string) => {
+  // Natural Earth uses full administrative names, while the compact knowledge
+  // catalogue uses two historical short keys. Normalize before matching so
+  // Inner Mongolia and Heilongjiang do not silently fall back to generic clues.
+  const normalized = provinceZh.startsWith("内蒙古") ? "内蒙" : provinceZh.startsWith("黑龙江") ? "黑龙" : provinceZh;
+  return CN_FACTS.find((f) => normalized.startsWith(f.key));
+};
 
 export const CONFUSION_GROUPS: string[][] = [
   ["SE", "NO", "FI"], ["DK", "NL", "BE"], ["DE", "AT", "CH"], ["CZ", "SK", "PL", "HU"], ["EE", "LV", "LT"], ["RS", "HR", "SI", "BG"], ["RU", "UA", "BY"], ["ES", "PT", "IT"], ["GB", "IE"],
@@ -176,6 +182,10 @@ export function envOf(cc: string, provinceZh: string, lat: number): Env {
 }
 
 export function confusable(truthCc: string, truthP: string, guessCc: string, guessP: string): boolean {
-  if (truthCc === "CN" && guessCc === "CN") return CN_CONFUSION.some((g) => g.some((k) => truthP.startsWith(k)) && g.some((k) => guessP.startsWith(k)));
+  if (truthCc === "CN" && guessCc === "CN") {
+    const truthKey = cnFact(truthP)?.key ?? truthP;
+    const guessKey = cnFact(guessP)?.key ?? guessP;
+    return CN_CONFUSION.some((g) => g.some((k) => truthKey.startsWith(k)) && g.some((k) => guessKey.startsWith(k)));
+  }
   return CONFUSION_GROUPS.some((g) => g.includes(truthCc) && g.includes(guessCc));
 }

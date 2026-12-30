@@ -3,7 +3,7 @@
  * the server (authoritative), in the /scoring simulator and in the test suite.
  * Bump ENGINE_VERSION whenever any constant or formula changes.
  */
-export const ENGINE_VERSION = "seek-sigma-2.0.0";
+export const ENGINE_VERSION = "seek-sigma-2.0.1";
 
 export type LatLon = { lat: number; lon: number };
 export type Scheme = "classic" | "composite" | "strict" | "study" | "confidence" | "region";
@@ -146,7 +146,7 @@ export function hierarchyCredit(levels: LevelInput[]): { fraction: number; level
 export type Env = { script: string; sign: string; climate: string; drive: "L" | "R"; lat: number };
 export type Channel = { key: string; label: string; weight: number; sim: number; truth: string; guess: string };
 
-const SCRIPT_FAMILY: Record<string, string> = { 简体汉字: "cjk", 繁体汉字: "cjk", 日文: "cjk", 韩文: "ea", 拉丁: "lat", 西里尔: "cyr", 希腊: "cyr", 格鲁吉亚: "cau", 亚美尼亚: "cau", 阿拉伯: "arab", 希伯来: "arab", 泰文: "indic", 天城文: "indic", 高棉文: "indic", 缅文: "indic", 老挝文: "indic" };
+const SCRIPT_FAMILY: Record<string, string> = { 简体汉字: "cjk", 繁体汉字: "cjk", 日文: "cjk", 韩文: "ea", 拉丁: "lat", 西里尔: "cyr", 希腊: "greek", 格鲁吉亚: "cau", 亚美尼亚: "cau", 阿拉伯: "arab", 希伯来: "arab", 泰文: "indic", 天城文: "indic", 高棉文: "indic", 缅文: "indic", 老挝文: "indic" };
 export const CLIMATE_POS: Record<string, [number, number]> = {
   热带雨林: [0, 1], 热带季风: [0.4, 0.9], 热带草原: [0.8, 0.55], 荒漠: [2.2, 0], 半干旱: [2.6, 0.2], 亚热带湿润: [2, 0.85], 地中海: [2.5, 0.45], 温带海洋: [3.4, 0.8], 温带季风: [3.4, 0.65], 温带大陆: [4, 0.45], 寒带: [5.4, 0.4], 高原高山: [5, 0.2],
 };

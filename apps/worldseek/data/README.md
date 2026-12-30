@@ -11,7 +11,9 @@ it is never imported into the production bank.
    `LicenseShortName`; unknown, NC/ND and missing licences are rejected. Neighbour
    references are filtered to images that passed the same checks.
 4. `npm run build:admin` — rebuilds Natural Earth scoring geometry
-5. `npm run import:bank` — imports only into the `worldseek` schema
+5. `npm run build:centers` — rebuilds deduplicated approximate demo centres
+   from admin-0/admin-1 data (not camera coordinates)
+6. `npm run import:bank` — imports only into the `worldseek` schema
 
 New rows are imported as `pending` and require admin approval before they become
 `live`. Re-importing an existing file ignores the conflict, preserving plays,

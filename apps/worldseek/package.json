@@ -17,6 +17,7 @@
     "enrich": "node scripts/enrich-neighbors.mjs",
     "build:questions": "node scripts/build-questions.mjs",
     "build:admin": "python3 scripts/build-admin.py",
+    "build:centers": "python3 scripts/build-centers.py",
     "import:bank": "node scripts/import-bank.mjs"
   },
   "dependencies": {

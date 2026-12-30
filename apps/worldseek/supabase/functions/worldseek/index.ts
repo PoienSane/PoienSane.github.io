@@ -1,6 +1,6 @@
 import { db, requireDb, rows, one, type Game, type Guess, type Loc, type Player } from "./db.ts";
 import { currentPlayer, deletePlayer, GameError, gameState, hint, history, loadGame, move, panoNode, panoUrl, requirePlayer, restorePlayer, rivals, srOf, startGame, submitGuess, today } from "./game.ts";
-import { distanceM, envSimilarity, hierarchyCredit } from "./shared/engine.ts";
+import { distanceM, ENGINE_VERSION, envSimilarity, hierarchyCredit } from "./shared/engine.ts";
 import { confusable, envOf } from "./shared/knowledge.ts";
 import { hierarchyInputs, locate, featuresForPlace, ADMIN } from "./geo.ts";
 import { issueAdminTicket, verifyAdminTicket, verifyTicket } from "./tickets.ts";
@@ -141,7 +141,7 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   const url = new URL(req.url), route = url.searchParams.get("route") || url.pathname, token = req.headers.get("x-ws-token") || url.searchParams.get("token");
   try {
-    if (route === "/api/health") { if (!db) return json({ ok: false, error: "server environment is not configured" }, 503); await requireDb().from("meta").select("key").limit(1); return json({ ok: true, mode: "supabase", engine: "seek-sigma-2.0.0" }); }
+    if (route === "/api/health") { if (!db) return json({ ok: false, error: "server environment is not configured" }, 503); await requireDb().from("meta").select("key").limit(1); return json({ ok: true, mode: "supabase", engine: ENGINE_VERSION }); }
     if (route === "/api/me") return await me(req, url, token);
     if (route === "/api/game" || route.startsWith("/api/game/")) return await gameRoute(req, url, token);
     if (route === "/api/pano") return await pano(req, url, token);

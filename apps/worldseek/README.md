@@ -93,6 +93,7 @@ service-role key is never sent to the browser.
 
 ```bash
 npm run build:admin       # Natural Earth 10m -> public/data/admin.json.gz
+npm run build:centers     # deduplicated admin-0/admin-1 demo centres
 node scripts/harvest.mjs 40
 node scripts/harvest.mjs 10 cn
 node scripts/enrich-neighbors.mjs 20

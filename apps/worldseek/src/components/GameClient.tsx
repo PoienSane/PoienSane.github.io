@@ -14,6 +14,7 @@ import { supabaseConfigured } from "@/lib/config";
 
 const SIZES = ["h-[210px] w-[300px]", "h-[300px] w-[430px]", "h-[460px] w-[660px]", "h-[calc(100vh-90px)] w-[calc(100vw-24px)]"];
 const compassName = (d: number) => ["北", "东北", "东", "东南", "南", "西南", "西", "西北"][Math.round(d / 45) % 8];
+const coordinateDigits = (metersPerPixel: number) => Math.max(4, Math.min(7, Math.ceil(-Math.log10(Math.max(metersPerPixel, 0.001) / 111320))));
 
 function Compass({ heading }: { heading: number }) {
   const ticks = [];
@@ -259,7 +260,7 @@ export default function GameClient({ id }: { id: string }) {
           )}
           <div className="num pointer-events-none absolute bottom-9 left-2 rounded-md bg-black/65 px-2 py-1 text-[11px] text-white">
             {rules.circle ? `置信半径 ${circleKm} km` : `精度 ±${fmtDistance(view.rho, settings.unit)}`} · 1px={fmtDistance(view.mpp, settings.unit)}
-            {pin && <div>{pin.lat.toFixed(view.zoom > 12 ? 7 : 4)}, {pin.lon.toFixed(view.zoom > 12 ? 7 : 4)}</div>}
+            {pin && <div>{pin.lat.toFixed(coordinateDigits(view.mpp))}, {pin.lon.toFixed(coordinateDigits(view.mpp))}</div>}
           </div>
         </div>
         {rules.circle && (
