@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+data/harvest.jsonl
+data/harvest.done
+data/source/
+data/*.json
+data/*.json.gz
+!.gitkeep

@@ -1,0 +1,42 @@
+{
+  "name": "worldseek",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "sync:function": "node scripts/sync-function-shared.mjs",
+    "pretypecheck": "node scripts/sync-function-shared.mjs",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/sync-function-shared.mjs",
+    "test": "tsx --test tests/*.test.mjs",
+    "prebuild": "node scripts/sync-function-shared.mjs",
+    "harvest": "node scripts/harvest.mjs",
+    "enrich": "node scripts/enrich-neighbors.mjs",
+    "build:questions": "node scripts/build-questions.mjs",
+    "build:admin": "python3 scripts/build-admin.py",
+    "import:bank": "node scripts/import-bank.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "maplibre-gl": "^6.23.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "22.19.15",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "tsx": "^4.23.18",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
